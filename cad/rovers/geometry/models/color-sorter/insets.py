@@ -102,7 +102,7 @@ def side(parts):
 
 
 def alignment(parts):
-    out=Image.new('RGB',(668,324),'white')
+    out=Image.new('RGB',(728,324),'white')
     for n,(i,j,sgn) in enumerate([(205,216,1),(210,223,-1)]):
         v=parts[j][2][:3,3]+[0,-60,0]
         items=pose(parts,[i])+pose(parts,[j],[0,40,0],highlight=[j])
@@ -115,8 +115,37 @@ def alignment(parts):
             x,y,_=draw.camera(eye)@xyz
             x,y=(x-cx)*4+166,(y-cy)*4+90
             d.ellipse((x-36,y-36,x+36,y+36),outline=draw.GREEN,width=6)
-        out.paste(panel,(334*n,0))
+        out.paste(panel,(396*n,0))
+    ImageDraw.Draw(out).line((364,4,364,320), fill=(120,200,165), width=5)
     return out
+
+
+def elbow_face(parts, start):
+    """Look into the inner face of the elbow before sliding it over the axle."""
+    side = 1 if start==335 else -1
+    eye = [-side,0,0]
+    socket = parts[start+2][2]
+    up = -socket[:3,1]
+    centre = socket[:3,3] + np.array(eye)*10
+    items = pose(parts,range(start,start+4),highlight=range(start,start+4))
+    x,y,_ = draw.camera(eye,up) @ centre
+    pic,_ = draw.raster(items,eye,404,312,(x-38,y-26,5.6),2,up)
+    face = Image.fromarray(pic.astype('uint8'))
+    outline = draw.socket_marks.cross_outline(centre,np.array(eye),socket[:3,1])
+    points = [tuple(((draw.camera(eye,up)@v)[:2]-[x-38,y-26])*5.6) for v in outline]
+    ink = ImageDraw.Draw(face)
+    ink.polygon(points,fill=draw.GREEN)
+    ink.line([*points,points[0]],fill="white",width=5,joint="curve")
+    return face
+
+
+def console_wires(parts, plan, frame):
+    items = pose(parts,frame.assembled,highlight=frame.step['join'])
+    for name in ('colour','one'):
+        route = plan['routes'][name]
+        tube = draw.tube('console-'+name,wiring.route(route))
+        items.append((tube,route['colour'],np.eye(4),True))
+    return draw.straight(items,[.2,1,-.32],1100,495)
 
 
 def guard(parts,spec):
@@ -131,6 +160,21 @@ def guard(parts,spec):
     return pic
 
 
+def gear_pair(parts):
+    """Show the roller knob in the gap at the right-angle mesh, then tip to tip."""
+    out = Image.new("RGB", (810, 322), "white")
+    for i in (0, 1):
+        name, colour, m = parts[105]
+        wheel = m.copy()
+        if i:
+            wheel[:3, :3] = np.eye(3)
+        items = [(*parts[100], False), (name, colour, wheel, True)]
+        view = draw.straight(items, [-1, -.42, 1], 375, 302)
+        out.paste(view, (i*405+18, 10))
+        draw.tick(out, not i, (i*405+5, 6))
+    return out
+
+
 def additions(image,parts,frames,num,plan):
     if not num:
         return image
@@ -143,13 +187,19 @@ def additions(image,parts,frames,num,plan):
     for pin in spec['refs']:
         if pin in choices:
             pics.append(pin_end(parts,pin,*choices[pin]))
+    if key=='console-seat':
+        pics.append(console_wires(parts,plan,frames[num-1]))
+    if key=='chute':
+        pics.append(pin_end(parts,281,276,False))
+    if key=='mesh':
+        pics.append(gear_pair(parts))
     if key=='chute-seat':
         pics.append(swing(parts))
     if key=='crossbar':
         pics.append(draw.straight(pose(parts,[163,164,165,166],highlight=[165,166]),[-1,-.42,.37],610,294))
     if key in ('conveyor','front-bridge-seat'):
         frame=frames[num-1]
-        pics.append(draw.straight(pose(parts,frame.assembled,highlight=spec['join']),[.22,-.73,1],676,332))
+        pics.append(draw.straight(pose(parts,frame.assembled,highlight=spec['join']),[.22,-.73,1],1030,465))
     if key in ('panel-18','panel-17'):
         pics.append(panel_approach(parts,spec))
     if key in ('return-run','top-run'):
@@ -167,6 +217,7 @@ def additions(image,parts,frames,num,plan):
         pics.append(wires(parts,plan,key))
     if key in ('guard-seat-335','guard-seat-340'):
         pics.append(guard(parts,spec))
+        pics.append(elbow_face(parts,335 if key=='guard-seat-335' else 340))
     if key in ('cap-pins-323','cap-pins-330'):
         ids=frames[num-1].assembled
         pics.append(draw.straight(pose(parts,ids,highlight=spec['refs']),[.2,-.83,.55],532,300))
@@ -224,15 +275,31 @@ def panel_approach(parts,spec):
     sign=1 if i==339 else -1
     start=335 if i==339 else 340
     ids=[*range(start,start+4),288,283,285]
-    p,c,m=parts[i]
-    panel=Image.new('RGB',(970,371),'white')
+    axis = np.array([0., .6, .8])
+    panel=Image.new('RGB',(1220,600),'white')
     for k,offset in enumerate(((sign*100,-21,-28),(0,-21,-28))):
         items=pose(parts,ids,highlight=[start+1])+pose(parts,[i],offset,highlight=[i])
         eye=[sign*.67,-.91,1.]
-        view=draw.straight(items,eye,458,364)
-        panel.paste(view,(k*511,3))
+        if k==0:
+            view=draw.straight(items,eye,550,432)
+            panel.paste(view,(0,3))
+        else:
+            view=draw.straight(items,[sign,.24,-.18],452,580,up=-axis)
+            panel.paste(view,(614,5))
     d=ImageDraw.Draw(panel)
-    d.text((480,185),'→',font=draw.F(58),fill=draw.GREEN,anchor='mm')
+    d.text((564,215),'→',font=draw.F(74),fill=draw.GREEN,anchor='mm')
+    # The mounting pin follows the slope. Show the axial opening
+    # separately from the broadside approach, with a measured stroke.
+    # Centre the axial view on the actual mouth of the receiving bore.
+    mouth = parts[start+1][2][:3,3] - 45*axis
+    x,y,_ = draw.camera(axis) @ mouth
+    close,_ = draw.raster(pose(parts,[i],[0,-21,-28],highlight=[i]),
+                          axis,202,194,(x-20,y-20,5),2)
+    panel.paste(Image.fromarray(close.astype("uint8")),(420,400))
+    d.ellipse((482,462,558,538),outline=draw.GREEN,width=8)
+    d.line((1120,221,1120,372),fill=draw.GREEN,width=10)
+    d.polygon([(1120,396),(1097,353),(1143,353)], fill=draw.GREEN)
+    d.text((1118,171),'14 mm',font=draw.F(43),fill=draw.DARK,anchor='mm')
     return panel
 
 

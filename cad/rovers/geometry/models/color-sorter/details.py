@@ -123,11 +123,20 @@ def zero_check(parts, num):
             d.polygon([(x+75,t),(x+115,t-18),(x+115,t+18)],fill=draw.GREEN)
         else:
             hinge = items[3][2][:3,3]
-            for x in (300,hinge[0]):
-                d.line([point(x,0),point(x,-60)],fill=(221,64,32),width=5)
-            x,t = point((hinge[0]+300)/2,-60)
-            d.rounded_rectangle((x-92,t-50,x+92,t+8),10,fill='white',outline=draw.DARK,width=3)
-            d.text((x,t-22),'3 mm',anchor='mm',font=draw.F(40),fill=draw.DARK)
+            # Measure to the hinge nearest the switch, not to the mounting
+            # peg at the centre of the link. Keep the label off both centres.
+            axle = point(300, 0)
+            joint = point(*hinge[:2])
+            datum = y + 50
+            ink = (218, 66, 28)
+            for x, t in (axle, joint):
+                d.line([(x, t-12), (x, datum-22)], fill="white", width=9)
+                d.line([(x, t-12), (x, datum-22)], fill=ink, width=5)
+                d.ellipse((x-12,t-12,x+12,t+12), fill=ink, outline="white",width=3)
+            for (x, _), sign in ((axle, -1), (joint, 1)):
+                d.line([(x+sign*100,datum),(x+sign*25,datum)],fill=ink,width=6)
+                d.polygon([(x,datum),(x+sign*29,datum-12),(x+sign*29,datum+12)],fill=ink)
+            d.text((axle[0]-120,datum),'3 mm',anchor='rm',font=draw.F(52),fill=draw.DARK)
     return im
 
 
@@ -269,6 +278,12 @@ def mount_sockets(base, ids, spec, parts):
         'back-post-seat': [(272,2),(272,3)],
         'belt-mounts': [(i,j) for i in (234,238) for j in (0,1)],
     }.get(spec['id'])
+    # A slotted axle end is not a receiving socket. The 32054 takes
+    # the axle in its open end. Its other end is a split pin.
+    if spec['id'] in ('red-sockets', 'spacers', 'rocker-shaft'):
+        def entrances(rows, shift):
+            return [mark for mark in base(rows,shift) if mark[2].part=='32054']
+        return entrances
     if not targets:
         return base
 

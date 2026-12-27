@@ -86,6 +86,15 @@ def render(directory, plan, rows, frames, chosen, cover):
         else:
             new = [] if number else [(*parts[i], np.zeros(3)) for i in spec['refs']]
             draw.step(file, number, old, new, spec['eye'], **opts)
+        if key == 'motor-mount':
+            # The two blue pins enter from the back. Show their full
+            # approaches from that side as well as the black pin in front.
+            other = file.with_suffix('.back.png')
+            draw.auto(other, None, old, groups, [-1,-.48,.71], view=False,
+                      W=855, H=490, boxparts=[])
+            with Image.open(file) as first, Image.open(other) as second:
+                panel = details.place(first.convert('RGB'),second.convert('RGB'))
+            panel.save(file)
         with Image.open(file) as image:
             if key in plan['sections']:
                 pic = details.section(parts, plan['sections'][key],key)
