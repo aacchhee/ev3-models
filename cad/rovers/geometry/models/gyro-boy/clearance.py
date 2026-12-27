@@ -116,12 +116,42 @@ def check_support(key, line, model):
         raise ValueError(f'Check support for {key}')
 
 
-def check_cables(routes, model, frames):
+def check_sections(model):
+    """Measure the exposed ends shown in the stand and carrier sections."""
+    def span(key, axis):
+        coords = model[key][:, :, axis]
+        return np.array([coords.min(), coords.max()])
+
+    # Axle meshes are chamfered by half an LDU at both ends.
+    for shaft, overhang in ((44, 20), (45, 40)):
+        ends = span(shaft, 0)
+        if (not np.allclose(ends - span(46, 0), [-overhang, overhang], atol=.51, rtol=0)
+                or abs(ends[1] - span(43, 0)[1] - (overhang-20)) > .51):
+            raise ValueError(f'Check centred stand axle {shaft}')
+    for black in (107, 115):
+        if not np.allclose(span(black, 2), [-70, -30], atol=.01, rtol=0):
+            raise ValueError(f'Check black pin {black}')
+        for red in (black+1, black+2):
+            if not np.allclose(span(red, 2), [-70, -10], atol=.01, rtol=0):
+                raise ValueError(f'Check red collar {red}')
+    print('Stand 3L and 5L centred, near ends of both black pins flush with red collars')
+
+
+def check_cables(plan, model, frames):
+    routes = plan['routes']
+    by_name = {frame.step['id']: frame for frame in frames}
+    # Before the blue beam goes in, the leads rise through its future position.
+    # Check these temporary holds against only the parts in place at each stage.
+    temporary = {}
+    for step, keys in [('cross-mount', ('gyro', 'touch')),
+                       ('tread-hinge', ('2-lift', '3-lift', '2-swing', '3-swing'))]:
+        assembled = scene(model[k] for k in by_name[step].assembled)
+        temporary.update(dict.fromkeys(keys, assembled))
     view = scene(model.values())
     brick = scene([model[205], model[283]])
     paths = {}
-    plugs = {'gyro': '2', 'touch': '3', 'A-free': 'A', 'D-free': 'D',
-             'colour-free': '1', 'range-free': '4'}
+    plugs = {'gyro': '2', 'touch': '3', 'A-free': 'A', '2-lift': '2', '3-lift': '3',
+             '2-swing': '2', '3-swing': '3', 'colour-free': '1', 'range-free': '4'}
     staged = [p+'-rest' for p in 'AD2314']
     plugs.update({k: k[0] for k in staged})
     for key, route in routes.items():
@@ -129,13 +159,14 @@ def check_cables(routes, model, frames):
         paths[key], free, length, bend = path(route['points'])
         check_support(key, paths[key], model)
         loose = key in ('colour-free', 'range-free')
-        gap = clearance(brick if loose else view, free)
+        gap = clearance(brick if loose else temporary.get(key, view), free)
         print(f'{key}: {length:.2f}/{stock} cm, least sampled bend radius {bend*.4:.2f} mm, '
               f'surface gap {gap*.4:.2f} mm')
         if length > stock or gap <= 0 or bend <= RADIUS:
             raise ValueError(f'Check cable {key}')
     # Loose leads are held clear of each other before the final connections.
-    for stage in [['gyro', 'touch', 'A-free', 'D-free'], ['colour-free', 'range-free'],
+    for stage in [['gyro', 'touch'], ['2-lift', '3-lift'], ['2-rest', '3-rest', 'A-free'],
+                  ['colour-free', 'range-free'],
                   staged, ['A', 'D', *staged[2:]], ['A', 'D', '2', '3', *staged[4:]],
                   ['A', 'D', '2', '3', '1', '4-rest'], list(LENGTHS)]:
         gap, pair = min((cKDTree(paths[i]).query(paths[j])[0].min(), i+' / '+j)
@@ -143,28 +174,76 @@ def check_cables(routes, model, frames):
         print(f'Closest centrelines {pair}: {gap*.4:.2f} mm')
         if gap <= 2*RADIUS:
             raise ValueError(f'Check crossing {pair}')
-    check_joins(frames, model, paths)
+    check_moves(by_name, model, paths)
+    check_joins(plan, by_name, model, paths)
     check_arms(routes, model, paths['C'])
 
 
-def check_joins(frames, model, paths):
-    # Rigidly carry preconnected leads with their unit. In the relative frame
-    # the incoming leads move forward, and the existing leads move backwards.
-    sensors = ['gyro', 'touch']
-    one_drive = sensors + ['A-free']
-    drives = one_drive + ['D-free']
+def check_moves(by_name, model, paths):
+    """Screen the changes of hold with the axle, hinge or bars already in place.
+
+    Interpolate between matching fractions of each span. This checks a
+    corridor for each end, without attempting to model the changing slack.
+    """
+    def sample(key):
+        line = paths[key]
+        distance = np.r_[0, np.linalg.norm(np.diff(line, axis=0), axis=1).cumsum()]
+        along = np.linspace(0, distance[-1], 701)
+        return np.column_stack([np.interp(along, distance, v) for v in line.T])
+
+    for name, moves in [
+            ('cross-mount', [('gyro', '2-lift'), ('touch', '3-lift')]),
+            ('tread-hinge', [('2-lift', '2-swing'), ('3-lift', '3-swing')]),
+            ('tread-hinge', [('2-swing', '2-rest'), ('3-swing', '3-rest')]),
+            ('bridge-mount', [('A-free', 'A-rest')])]:
+        target = scene(model[k] for k in by_name[name].assembled)
+        samples, gaps = [], []
+        for start, end in moves:
+            old, new = sample(start), sample(end)
+            if not np.allclose(old[0], new[0]):
+                raise ValueError(f'Detached plug between {start} and {end}')
+            positions = np.linspace(old, new, 51)
+            samples.append(positions)
+            # Skip the seated plug and enlarge the last 5% for the loose plug.
+            gaps.append(clearance(target, positions[:, 33:]))
+            gaps.append(clearance(target, positions[:, -36:]) - (8 - RADIUS))
+        for a, b in combinations(samples, 2):
+            gaps.extend(cKDTree(u).query(v)[0].min() - 2*RADIUS for u, v in zip(a, b))
+        print(f'{name} to {moves[0][1]}: sampled change of hold gap {min(gaps)*.4:.3f} mm')
+        if min(gaps) <= 0:
+            raise ValueError(f'Check change of hold after {name}')
+
+
+def check_joins(plan, by_name, model, paths):
+    """Sweep the actual incoming solids against each pictured temporary lead.
+
+    Move fixed leads backwards in the incoming part's frame. Also move any
+    lead travelling with a subassembly against the receiving parts and leads.
+    """
+    sensors = ['2-rest', '3-rest']
+    drives = ['A-rest', 'D-rest', *sensors]
     rails = ['A', 'D', '2', '3', '1-rest', '4-rest']
-    joins = {'mount-motor': (sensors, ['touch']),
-             'right-slope': (one_drive, []), 'left-upright': (one_drive, []),
-             'left-slope': (drives, []),
-             'seat-ev3': (['A-rest', 'D-rest', '2-rest', '3-rest'], ['1-rest', '4-rest']),
-             'right-rail': (rails, []), 'right-lower': (rails, []), 'right-cover': (rails, [])}
-    by_name = {frame.step['id']: frame for frame in frames}
-    for name, (fixed, moving) in joins.items():
-        fixed = [k for k in fixed if k not in moving]
+    joins = {
+        'mount-motor': ['gyro', 'touch'], 'cross-mount': ['gyro', 'touch'],
+        **dict.fromkeys(('guide-mount', 'tread-front', 'tread-hinge'), ['2-lift', '3-lift']),
+        **dict.fromkeys(('gear-mount', 'gear-pair', 'rear-mount', 'right-upright'), sensors),
+        'right-slope': [*sensors, 'A-free'], 'bridge-mount': [*sensors, 'A-free'],
+        'left-upright': [*sensors, 'A-rest'],
+        **dict.fromkeys(('left-slope', 'left-grey', 'left-cover'), drives),
+        'seat-ev3': [*drives, '1-rest', '4-rest'],
+        **dict.fromkeys(('right-rail', 'right-lower', 'right-cover'), rails),
+    }
+    for name, leads in joins.items():
         frame = by_name[name]
         (group, offset), = frame.pull
-        steps = int(np.ceil(np.linalg.norm(offset)/2))
+        anchors = plan['mutedRoutes'][name]
+        if set(anchors) != set(leads):
+            raise ValueError(f'Check pictured leads at {name}')
+        moving = [k for k in leads if anchors[k] in group]
+        fixed = [k for k in leads if not anchors[k]]
+        if len(fixed) + len(moving) != len(leads):
+            raise ValueError(f'Check lead anchors at {name}')
+        steps = int(np.ceil(np.linalg.norm(offset)))
         shifts = np.linspace([0, 0, 0], offset, steps+1)
         gaps = []
         for keys, against, sign in ((fixed, group, -1), (moving, frame.before, 1)):
@@ -245,7 +324,8 @@ def main():
     if not np.allclose([right_edge, left_edge], [10, 10], atol=.001, rtol=0):
         raise ValueError('Check the flexible bumper against the right elbow')
     check_stance(model)
-    check_cables(plan['routes'], model, frames)
+    check_sections(model)
+    check_cables(plan, model, frames)
 
 
 if __name__ == '__main__':

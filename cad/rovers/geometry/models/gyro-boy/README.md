@@ -5,10 +5,24 @@ Use the [illustrated guide](BUILD.md) or the [reader data](../../../../../robots
 links to the corresponding PDF page. This sequence builds small units separately,
 fits the two sensor carriers before their long pins, and routes cables in stages.
 
+From step 66 a helper holds the robot upright with both tyres on the table.
+Grip a drive motor housing at a yellow mark in the detail, clear of loose
+cables, moving parts and pins. Keep holding during separate table builds,
+while using the stand at 137–147 and after removing it for the arms.
+
 At steps 73 and 79, hold the carrier against the motor tabs and push both long
 blue pins all the way in from outside. LEGO starts the pins on page 41 and
 finishes them on pages 43 and 45. Here the carrier goes in first so the
 holes can be aligned before the long tips enter.
+
+At steps 93–97, hold leads 2 and 3 straight up above the gyro while fitting
+the long axle in front of them. At 98, bring both forwards over the axle
+between the blocks. Hold the ends up as the blue beam and both tread links
+go on. At 101, swing the ends high over the hinge and down the front.
+Keep both leads clear of the knob wheels. At 125 and 130 drape the drive
+leads over the red collars, inside the posts. Keep any spare cable in loose
+curves away from the tyres. The coloured lines show positions for the leads
+as you work, including the two changes of grip before the joins.
 
 At steps 149–153 and 175–179, fit the black ring from inside the opening,
 then snap on the fork. LEGO pages 84–85 and 100–101 show the red stop started
@@ -109,8 +123,6 @@ insertion. It checks all three layers on each of the 23 pins, including
 the loose stand pads and the later shoulder frames. The wheel and arm
 check compares swept radii about parallel axes.
 
-At steps 137–147, use the stand and keep supporting the robot by hand.
-Ask someone to steady it while you lift the EV3 if you need both hands.
 At step 140, keep A and D against the motors and drape them over the rear
 bars. Rest 2 and 3 over the front guide and spread 1 and 4 on the table.
 Watch the edge of the battery as you slide the EV3 into place at step 141.
@@ -119,7 +131,13 @@ Stop if a cable catches.
 The cable check samples loose and connected routes at 60 intervals per
 spline segment. It measures bend radius and surface clearance for a
 1.44 mm radius wire, excluding the plugs from the free span. It also
-samples relative travel during the motor, brace, post, EV3 and rail joins.
+tests the moving solids against the held leads at intervals of at most
+1 LDU (0.4 mm) along each modelled insertion. The four changes of hold
+after 97, 101 and 125 use 51 poses between adjacent paths, interpolated
+at matching fractions of their lengths. The extra forward arc at 101 takes
+the free plugs over the new hinge. These poses describe the route and
+can shorten the drawn span as the free end travels. Real slack, flex and
+the force needed to clip the hinge are outside this check.
 It checks the loose brick separately, with the battery flat on the table.
 The staging check measures each lead against its support and models the
 plug ends as 3.2 mm radius cylinders for table height. Actual cable stiffness,

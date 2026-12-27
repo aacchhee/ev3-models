@@ -1360,7 +1360,7 @@
 
 :::
 
-[LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=15)
+[LEGO 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=14) · [LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=15)
 
 ::: {.views}
 
@@ -1421,6 +1421,7 @@
 ## 31 · The separate stand
 
 1. Centre the block on both axles.
+2. Leave one stud free on each side of the 3L axle and two on each side of the 5L axle.
 
 :::
 
@@ -1429,6 +1430,7 @@
 ## 31 · Det løse stativet
 
 1. Sentrer klossen på begge akslingene.
+2. La én tapp stikke ut på hver side av 3L-akslingen og to på hver side av 5L-akslingen.
 
 :::
 
@@ -1437,6 +1439,7 @@
 ## 31 · Отдельная подставка
 
 1. Поместите блок по центру обеих осей.
+2. Оставьте с каждой стороны по одному модулю оси 3L и по два модуля оси 5L.
 
 :::
 
@@ -1445,6 +1448,7 @@
 ## 31 · Der separate Ständer
 
 1. Setze den Block mittig auf beide Achsen.
+2. Lass bei der 3er-Achse auf jeder Seite eine Noppe frei, bei der 5er-Achse je zwei.
 
 :::
 
@@ -1453,6 +1457,8 @@
 ::: {.views}
 
 ![31](../../../../../robots/gyro-boy/guide/31.webp)
+
+![31 · +](../../../../../robots/gyro-boy/guide/31-d.webp)
 
 :::
 
@@ -1464,8 +1470,9 @@
 
 ## 32 · The separate stand
 
-1. At the white L, put the short axle in the end hole and the longer axle nearer the bend.
-2. Press both axles in together and leave the longer end sticking out.
+1. Fit the short axle in the end hole of the white L, the long one nearer the bend.
+2. Push both in until the short axle is flush on the far side.
+3. The long axle projects one stud there.
 
 :::
 
@@ -1474,7 +1481,8 @@
 ## 32 · Det løse stativet
 
 1. Sett den korte akslingen i endehullet på den hvite L-bjelken og den lengste nærmere bøyen.
-2. Trykk begge akslingene inn samtidig og la den lengste stikke ut.
+2. Trykk begge inn til den korte akslingen er i flukt med utsiden av L-bjelken.
+3. Den lange skal stikke én tapp ut på den siden.
 
 :::
 
@@ -1483,7 +1491,8 @@
 ## 32 · Отдельная подставка
 
 1. Вставьте короткую ось в крайнее отверстие белой Г-образной балки, а длинную ближе к изгибу.
-2. Вставьте обе оси одновременно, оставив длинную ось выступать.
+2. Вставьте обе оси до тех пор, пока короткая не встанет вровень с дальней стороной балки.
+3. С этой стороны длинная ось должна выступать на один модуль.
 
 :::
 
@@ -1492,7 +1501,8 @@
 ## 32 · Der separate Ständer
 
 1. Stecke die kurze Achse ins Endloch des weißen L-Balkens und die längere näher an den Knick.
-2. Drücke beide Achsen gleichzeitig hinein und lass die längere herausragen.
+2. Drücke beide hinein, bis die kurze Achse außen bündig mit dem Winkel abschließt.
+3. Die lange Achse ragt dort eine Noppe heraus.
 
 :::
 
@@ -1501,6 +1511,8 @@
 ::: {.views}
 
 ![32](../../../../../robots/gyro-boy/guide/32.webp)
+
+![32 · +](../../../../../robots/gyro-boy/guide/32-d.webp)
 
 :::
 
@@ -3109,7 +3121,8 @@
 ## 66 · Drive wheels
 
 1. Press the second motor into the free ends of both beams.
-2. Hold the chassis upright with both tyres on the table.
+2. Set both tyres on the table.
+3. From now on, a helper holds the robot upright by either motor case marked in yellow.
 
 :::
 
@@ -3118,7 +3131,8 @@
 ## 66 · Drivhjul
 
 1. Trykk den andre motoren inn i de frie endene av begge bjelkene.
-2. Hold understellet oppreist med begge dekkene på bordet.
+2. Sett begge dekkene på bordet.
+3. Fra nå av holder en hjelper roboten oppreist i ett av motorhusene merket med gult.
 
 :::
 
@@ -3127,7 +3141,8 @@
 ## 66 · Ведущие колёса
 
 1. Прижмите второй мотор к свободным концам обеих балок.
-2. Придерживайте шасси вертикально, поставив обе шины на стол.
+2. Поставьте оба колеса на стол.
+3. Теперь помощник держит робота вертикально за один из отмеченных жёлтым корпусов моторов.
 
 :::
 
@@ -3136,7 +3151,8 @@
 ## 66 · Antriebsräder
 
 1. Drücke den zweiten Motor in die freien Enden beider Balken.
-2. Halte das Fahrgestell aufrecht mit beiden Reifen auf dem Tisch.
+2. Stelle beide Reifen auf den Tisch.
+3. Ab jetzt hält dein Helfer den Roboter an einem der gelb markierten Motorgehäuse aufrecht.
 
 :::
 
@@ -3145,6 +3161,8 @@
 ::: {.views}
 
 ![66](../../../../../robots/gyro-boy/guide/66.webp)
+
+![66 · +](../../../../../robots/gyro-boy/guide/66-d.webp)
 
 :::
 
@@ -3307,7 +3325,8 @@
 ## 70 · Gyro and rear motor
 
 1. Fit red pins in the outer holes and a black pin in the middle.
-2. With the red collars facing you, bring the black tip level with the red tips.
+2. Face the red collars towards you.
+3. Press the black pin until its near end is flush with both red collars.
 
 :::
 
@@ -3316,7 +3335,8 @@
 ## 70 · Gyro og bakre motor
 
 1. Sett røde pinner i ytterhullene og en svart i midten.
-2. La de røde kragene vende mot deg og den svarte spissen stikke like langt ut som de røde.
+2. Vend de røde kragene mot deg.
+3. Trykk inn den svarte pinnen til enden nærmest deg er i flukt med begge de røde kragene.
 
 :::
 
@@ -3325,7 +3345,8 @@
 ## 70 · Гироскоп и задний мотор
 
 1. Вставьте красные штифты по краям, чёрный в середину.
-2. Направьте красные буртики к себе и выровняйте конец чёрного штифта с концами красных.
+2. Поверните красные буртики к себе.
+3. Вдавите чёрный штифт так, чтобы ближний к вам конец был вровень с обоими красными буртиками.
 
 :::
 
@@ -3334,7 +3355,8 @@
 ## 70 · Gyrosensor und hinterer Motor
 
 1. Stecke rote Stifte außen und einen schwarzen in die Mitte.
-2. Lass die roten Kragen zu dir zeigen und die schwarze Spitze so weit wie die roten herausragen.
+2. Die roten Kragen zeigen zu dir.
+3. Drücke den schwarzen Stift hinein, bis das Ende auf deiner Seite bündig mit beiden roten Kragen ist.
 
 :::
 
@@ -3343,6 +3365,8 @@
 ::: {.views}
 
 ![70](../../../../../robots/gyro-boy/guide/70.webp)
+
+![70 · +](../../../../../robots/gyro-boy/guide/70-d.webp)
 
 :::
 
@@ -3398,8 +3422,9 @@
 
 ## 72 · Gyro and rear motor
 
-1. Slide the two dark blocks between the motor tabs from behind.
-2. Align both holes and hold the blocks in place.
+1. Have your helper steady the motor cases.
+2. Slide the two dark blocks between the motor tabs from behind.
+3. Align both holes and hold the blocks in place.
 
 :::
 
@@ -3407,8 +3432,9 @@
 
 ## 72 · Gyro og bakre motor
 
-1. Skyv begge de mørke klossene mellom motorfestene bakfra.
-2. Still hullene på linje og hold klossene på plass.
+1. Be hjelperen holde motorhusene stødig.
+2. Skyv begge de mørke klossene mellom motorfestene bakfra.
+3. Still hullene på linje og hold klossene på plass.
 
 :::
 
@@ -3416,8 +3442,9 @@
 
 ## 72 · Гироскоп и задний мотор
 
-1. Вставьте оба тёмных блока между выступами мотора сзади.
-2. Совместите оба отверстия и придерживайте блоки.
+1. Пусть помощник придерживает корпуса моторов.
+2. Вставьте оба тёмных блока между выступами мотора сзади.
+3. Совместите оба отверстия и придерживайте блоки.
 
 :::
 
@@ -3425,8 +3452,9 @@
 
 ## 72 · Gyrosensor und hinterer Motor
 
-1. Schiebe beide dunklen Blöcke von hinten zwischen die Motorlaschen.
-2. Richte beide Löcher aus und halte die Blöcke fest.
+1. Dein Helfer hält die Motorgehäuse fest.
+2. Schiebe beide dunklen Blöcke von hinten zwischen die Motorlaschen.
+3. Richte beide Löcher aus und halte die Blöcke fest.
 
 :::
 
@@ -3603,7 +3631,8 @@
 ## 76 · Gyro and rear motor
 
 1. Fit red pins in the outer holes and a black pin in the middle.
-2. With the red collars facing you, bring the black tip level with the red tips.
+2. Face the red collars towards you.
+3. Press the black pin until its near end is flush with both red collars.
 
 :::
 
@@ -3612,7 +3641,8 @@
 ## 76 · Gyro og bakre motor
 
 1. Sett røde pinner i ytterhullene og en svart i midten.
-2. La de røde kragene vende mot deg og den svarte spissen stikke like langt ut som de røde.
+2. Vend de røde kragene mot deg.
+3. Trykk inn den svarte pinnen til enden nærmest deg er i flukt med begge de røde kragene.
 
 :::
 
@@ -3621,7 +3651,8 @@
 ## 76 · Гироскоп и задний мотор
 
 1. Вставьте красные штифты по краям, чёрный в середину.
-2. Направьте красные буртики к себе и выровняйте конец чёрного штифта с концами красных.
+2. Поверните красные буртики к себе.
+3. Вдавите чёрный штифт так, чтобы ближний к вам конец был вровень с обоими красными буртиками.
 
 :::
 
@@ -3630,7 +3661,8 @@
 ## 76 · Gyrosensor und hinterer Motor
 
 1. Stecke rote Stifte außen und einen schwarzen in die Mitte.
-2. Lass die roten Kragen zu dir zeigen und die schwarze Spitze so weit wie die roten herausragen.
+2. Die roten Kragen zeigen zu dir.
+3. Drücke den schwarzen Stift hinein, bis das Ende auf deiner Seite bündig mit beiden roten Kragen ist.
 
 :::
 
@@ -3639,6 +3671,8 @@
 ::: {.views}
 
 ![76](../../../../../robots/gyro-boy/guide/76.webp)
+
+![76 · +](../../../../../robots/gyro-boy/guide/76-d.webp)
 
 :::
 
@@ -3698,8 +3732,9 @@
 
 ## 78 · Gyro and rear motor
 
-1. Slide the two dark blocks between the motor tabs from behind.
-2. Align both holes and hold the blocks in place.
+1. Have your helper steady the motor cases.
+2. Slide the two dark blocks between the motor tabs from behind.
+3. Align both holes and hold the blocks in place.
 
 :::
 
@@ -3707,8 +3742,9 @@
 
 ## 78 · Gyro og bakre motor
 
-1. Skyv begge de mørke klossene mellom motorfestene bakfra.
-2. Still hullene på linje og hold klossene på plass.
+1. Be hjelperen holde motorhusene stødig.
+2. Skyv begge de mørke klossene mellom motorfestene bakfra.
+3. Still hullene på linje og hold klossene på plass.
 
 :::
 
@@ -3716,8 +3752,9 @@
 
 ## 78 · Гироскоп и задний мотор
 
-1. Вставьте оба тёмных блока между выступами мотора сзади.
-2. Совместите оба отверстия и придерживайте блоки.
+1. Пусть помощник придерживает корпуса моторов.
+2. Вставьте оба тёмных блока между выступами мотора сзади.
+3. Совместите оба отверстия и придерживайте блоки.
 
 :::
 
@@ -3725,8 +3762,9 @@
 
 ## 78 · Gyrosensor und hinterer Motor
 
-1. Schiebe beide dunklen Blöcke von hinten zwischen die Motorlaschen.
-2. Richte beide Löcher aus und halte die Blöcke fest.
+1. Dein Helfer hält die Motorgehäuse fest.
+2. Schiebe beide dunklen Blöcke von hinten zwischen die Motorlaschen.
+3. Richte beide Löcher aus und halte die Blöcke fest.
 
 :::
 
@@ -3937,7 +3975,8 @@
 ## 83 · Gyro and rear motor
 
 1. Plug a 25 cm cable into the gyro.
-2. Lead it up between the motors and hold the free end in front for port 2.
+2. Have your helper hold lead 2 straight up above the gyro.
+3. Leave the loose end high and clear of the rear brackets.
 
 :::
 
@@ -3946,7 +3985,8 @@
 ## 83 · Gyro og bakre motor
 
 1. Koble en 25 cm kabel til gyroen.
-2. Før kabelen opp mellom motorene og hold den frie enden foran til port 2.
+2. Be hjelperen holde kabel 2 rett opp over gyrosensoren.
+3. Hold den løse enden høyt og unna de bakre festene.
 
 :::
 
@@ -3955,7 +3995,8 @@
 ## 83 · Гироскоп и задний мотор
 
 1. Подключите кабель 25 см к гироскопу.
-2. Проведите кабель вверх между моторами и держите свободный конец спереди для порта 2.
+2. Пусть помощник держит кабель 2 вертикально над гиродатчиком.
+3. Держите свободный конец высоко над задними креплениями.
 
 :::
 
@@ -3964,7 +4005,8 @@
 ## 83 · Gyrosensor und hinterer Motor
 
 1. Stecke ein 25 cm langes Kabel in den Gyro.
-2. Führe das Kabel zwischen den Motoren hoch und halte das freie Ende vorne für Anschluss 2 bereit.
+2. Dein Helfer hält Kabel 2 senkrecht über dem Gyrosensor.
+3. Halte das freie Ende hoch über den hinteren Haltern.
 
 :::
 
@@ -3984,7 +4026,7 @@
 
 ## 84 · Gyro and rear motor
 
-1. Set the model aside.
+1. Build the next unit on the table.
 2. Press a red axle into the medium motor.
 3. Leave one stud exposed.
 
@@ -3994,7 +4036,7 @@
 
 ## 84 · Gyro og bakre motor
 
-1. Sett modellen til side.
+1. Bygg neste del på bordet.
 2. Trykk en rød aksling inn i den mellomstore motoren.
 3. La én enhet stikke ut.
 
@@ -4004,7 +4046,7 @@
 
 ## 84 · Гироскоп и задний мотор
 
-1. Отложите модель в сторону.
+1. Соберите следующий узел на столе.
 2. Вставьте красную ось в средний мотор.
 3. Оставьте один модуль снаружи.
 
@@ -4014,7 +4056,7 @@
 
 ## 84 · Gyrosensor und hinterer Motor
 
-1. Lege das Modell zur Seite.
+1. Baue die nächste Baugruppe auf dem Tisch.
 2. Stecke eine rote Achse in den mittleren Motor.
 3. Lass eine Einheit frei.
 
@@ -4373,7 +4415,7 @@
 ## 92 · Gyro and rear motor
 
 1. Plug a 25 cm cable into the touch sensor for port 3.
-2. Bring the loose end up past the knob wheel and hold it in front.
+2. Lift lead 3 in front of the black knob wheel, clear of its knobs.
 
 :::
 
@@ -4382,7 +4424,7 @@
 ## 92 · Gyro og bakre motor
 
 1. Koble en 25 cm kabel til trykksensoren for port 3.
-2. Før den frie enden opp forbi knotthjulet og hold den foran.
+2. Løft kabel 3 foran det svarte knotthjulet, unna knottene.
 
 :::
 
@@ -4391,7 +4433,7 @@
 ## 92 · Гироскоп и задний мотор
 
 1. Подключите кабель 25 см к датчику касания для порта 3.
-2. Поднимите свободный конец мимо кулачкового колеса и держите спереди.
+2. Поднимите кабель 3 перед чёрным кулачковым колесом, не касаясь выступов.
 
 :::
 
@@ -4400,7 +4442,7 @@
 ## 92 · Gyrosensor und hinterer Motor
 
 1. Stecke ein 25 cm langes Kabel für Anschluss 3 in den Berührungssensor.
-2. Führe das freie Ende am Knopfrad vorbei nach oben und halte es vorne.
+2. Hebe Kabel 3 vor dem schwarzen Knopfrad an und halte es von den Nocken fern.
 
 :::
 
@@ -4420,8 +4462,9 @@
 
 ## 93 · Gyro and rear motor
 
-1. Hold both leads above the drive motors, clear of the knob wheel.
-2. Seat the four corner pins in the grey L beams.
+1. Your helper steadies the motor case with one hand and holds lead 2 up with the other.
+2. Bring lead 3 up beside 2, clear of the knob wheel.
+3. Seat the four corner pins in the grey L beams.
 
 :::
 
@@ -4429,8 +4472,9 @@
 
 ## 93 · Gyro og bakre motor
 
-1. Hold begge kablene over drivmotorene, unna knotthjulet.
-2. Trykk de fire hjørnepinnene inn i de grå L-bjelkene.
+1. Hjelperen holder motorhuset med én hånd og kabel 2 opp med den andre.
+2. Før kabel 3 opp ved siden av 2, unna knotthjulet.
+3. Trykk de fire hjørnepinnene inn i de grå L-bjelkene.
 
 :::
 
@@ -4438,8 +4482,9 @@
 
 ## 93 · Гироскоп и задний мотор
 
-1. Держите оба кабеля над ходовыми моторами, в стороне от кулачкового колеса.
-2. Вставьте четыре угловых штифта в серые Г-образные балки.
+1. Пусть помощник одной рукой держит корпус мотора, а другой поднимает кабель 2.
+2. Проведите кабель 3 вверх рядом с кабелем 2, в стороне от кулачкового колеса.
+3. Вставьте четыре угловых штифта в серые Г-образные балки.
 
 :::
 
@@ -4447,8 +4492,9 @@
 
 ## 93 · Gyrosensor und hinterer Motor
 
-1. Halte beide Kabel über den Antriebsmotoren vom Knopfrad fern.
-2. Drücke die vier Eckstifte in die grauen L-Balken.
+1. Dein Helfer hält mit einer Hand das Motorgehäuse fest und mit der anderen Kabel 2 hoch.
+2. Führe Kabel 3 neben Kabel 2 hoch, weg vom Knopfrad.
+3. Drücke die vier Eckstifte in die grauen L-Balken.
 
 :::
 
@@ -4561,6 +4607,8 @@
 ## 96 · Gyro and rear motor
 
 1. Add both light grey blocks, three holes facing down.
+2. Before fitting the axle, have your helper hold 2 and 3 straight up together over the gyro.
+3. Keep both leads between the black pins and the knob wheel.
 
 :::
 
@@ -4569,6 +4617,8 @@
 ## 96 · Gyro og bakre motor
 
 1. Sett på begge lysegrå klossene med de tre hullene ned.
+2. Før du setter på akslingen, be hjelperen holde 2 og 3 samlet rett opp over gyrosensoren.
+3. Hold begge kablene mellom de svarte pinnene og knotthjulet.
 
 :::
 
@@ -4577,6 +4627,8 @@
 ## 96 · Гироскоп и задний мотор
 
 1. Наденьте светло-серые блоки тремя отверстиями вниз.
+2. Перед установкой оси попросите помощника держать кабели 2 и 3 вместе вертикально над гиродатчиком.
+3. Оба кабеля должны быть между чёрными штифтами и кулачковым колесом.
 
 :::
 
@@ -4585,14 +4637,18 @@
 ## 96 · Gyrosensor und hinterer Motor
 
 1. Stecke beide hellgrauen Blöcke mit den drei Löchern nach unten auf.
+2. Vor dem Einbau der Achse hält dein Helfer 2 und 3 zusammen senkrecht über dem Gyrosensor.
+3. Beide Kabel bleiben zwischen den schwarzen Stiften und dem Knopfrad.
 
 :::
 
-[LEGO 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=59)
+[LEGO 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=59) · [LEGO 60](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=60)
 
 ::: {.views}
 
 ![96](../../../../../robots/gyro-boy/guide/96.webp)
+
+![96 · +](../../../../../robots/gyro-boy/guide/96-d.webp)
 
 :::
 
@@ -4604,7 +4660,9 @@
 
 ## 97 · Gyro and rear motor
 
-1. Press both grey blocks onto the black and blue pins.
+1. Lower the axle in front of the raised leads.
+2. Press both grey blocks onto the black and blue pins.
+3. Check that neither cable is trapped.
 
 :::
 
@@ -4612,7 +4670,9 @@
 
 ## 97 · Gyro og bakre motor
 
-1. Trykk begge grå klossene på de svarte og blå pinnene.
+1. Senk akslingen foran de løftede kablene.
+2. Trykk begge grå klossene på de svarte og blå pinnene.
+3. Sjekk at ingen av kablene er i klem.
 
 :::
 
@@ -4620,7 +4680,9 @@
 
 ## 97 · Гироскоп и задний мотор
 
-1. Наденьте оба серых блока на чёрные и синие штифты.
+1. Опустите ось перед поднятыми кабелями.
+2. Наденьте оба серых блока на чёрные и синие штифты.
+3. Проверьте, что оба кабеля свободны.
 
 :::
 
@@ -4628,7 +4690,9 @@
 
 ## 97 · Gyrosensor und hinterer Motor
 
-1. Drücke beide grauen Blöcke auf die schwarzen und blauen Stifte.
+1. Senke die Achse vor den hochgehaltenen Kabeln ab.
+2. Drücke beide grauen Blöcke auf die schwarzen und blauen Stifte.
+3. Prüfe, ob beide Kabel frei sind.
 
 :::
 
@@ -4649,6 +4713,8 @@
 ## 98 · Gyro and rear motor
 
 1. Fit a black pin in each end of the blue beam.
+2. Bring 2 and 3 forwards over the axle, between the dark blocks.
+3. Your helper holds them up behind the two grey pins.
 
 :::
 
@@ -4657,6 +4723,8 @@
 ## 98 · Gyro og bakre motor
 
 1. Sett en svart pinne i hver ende av den blå bjelken.
+2. Før 2 og 3 frem over akslingen mellom de mørke klossene.
+3. Hjelperen holder dem opp bak de to grå pinnene.
 
 :::
 
@@ -4665,6 +4733,8 @@
 ## 98 · Гироскоп и задний мотор
 
 1. Вставьте по чёрному штифту в концы синей балки.
+2. Проведите кабели 2 и 3 вперёд над осью между тёмными блоками.
+3. Пусть помощник держит их поднятыми за двумя серыми штифтами.
 
 :::
 
@@ -4673,6 +4743,8 @@
 ## 98 · Gyrosensor und hinterer Motor
 
 1. Stecke einen schwarzen Stift in jedes Ende des blauen Balkens.
+2. Führe 2 und 3 zwischen den dunklen Blöcken über die Achse nach vorn.
+3. Dein Helfer hält sie hinter den beiden grauen Stiften hoch.
 
 :::
 
@@ -4681,6 +4753,8 @@
 ::: {.views}
 
 ![98](../../../../../robots/gyro-boy/guide/98.webp)
+
+![98 · +](../../../../../robots/gyro-boy/guide/98-d.webp)
 
 :::
 
@@ -4692,7 +4766,8 @@
 
 ## 99 · Gyro and rear motor
 
-1. Press the pins into the top holes of the dark blocks.
+1. Keep 2 and 3 low between the blocks, under the blue beam.
+2. Press the pins into the top holes of the dark blocks.
 
 :::
 
@@ -4700,7 +4775,8 @@
 
 ## 99 · Gyro og bakre motor
 
-1. Trykk pinnene inn i de øverste hullene i de mørke klossene.
+1. Hold 2 og 3 nede mellom klossene, under den blå bjelken.
+2. Trykk pinnene inn i de øverste hullene i de mørke klossene.
 
 :::
 
@@ -4708,7 +4784,8 @@
 
 ## 99 · Гироскоп и задний мотор
 
-1. Вставьте штифты в верхние отверстия тёмных блоков.
+1. Уложите кабели 2 и 3 между блоками под синей балкой.
+2. Вставьте штифты в верхние отверстия тёмных блоков.
 
 :::
 
@@ -4716,7 +4793,8 @@
 
 ## 99 · Gyrosensor und hinterer Motor
 
-1. Drücke die Stifte in die oberen Löcher der dunklen Blöcke.
+1. Halte 2 und 3 zwischen den Blöcken unter dem blauen Balken.
+2. Drücke die Stifte in die oberen Löcher der dunklen Blöcke.
 
 :::
 
@@ -4736,7 +4814,8 @@
 
 ## 100 · Gyro and rear motor
 
-1. Press the tread link onto the two grey pins, hinge forward.
+1. Keep the free ends up by the blue beam, away from both grey pins.
+2. Press the tread link onto the two grey pins, hinge forward.
 
 :::
 
@@ -4744,7 +4823,8 @@
 
 ## 100 · Gyro og bakre motor
 
-1. Trykk belteleddet på de to grå pinnene med hengslet frem.
+1. Hold de løse endene oppe ved den blå bjelken, unna begge de grå pinnene.
+2. Trykk belteleddet på de to grå pinnene med hengslet frem.
 
 :::
 
@@ -4752,7 +4832,8 @@
 
 ## 100 · Гироскоп и задний мотор
 
-1. Наденьте звено гусеницы на два серых штифта шарниром вперёд.
+1. Держите свободные концы вверху у синей балки, подальше от серых штифтов.
+2. Наденьте звено гусеницы на два серых штифта шарниром вперёд.
 
 :::
 
@@ -4760,7 +4841,8 @@
 
 ## 100 · Gyrosensor und hinterer Motor
 
-1. Drücke das Kettenglied mit dem Gelenk nach vorne auf die zwei grauen Stifte.
+1. Halte die freien Enden am blauen Balken hoch, weg von den grauen Stiften.
+2. Drücke das Kettenglied mit dem Gelenk nach vorne auf die zwei grauen Stifte.
 
 :::
 
@@ -4780,8 +4862,9 @@
 
 ## 101 · Gyro and rear motor
 
-1. Clip the second link onto the first.
-2. Fold it down to guide the cables.
+1. Keep 2 and 3 up as you clip on the second link and fold it down.
+2. Swing both ends forward high over the hinge.
+3. Drape them over the links, clear of the joint and the tyres.
 
 :::
 
@@ -4789,8 +4872,9 @@
 
 ## 101 · Gyro og bakre motor
 
-1. Klikk det andre leddet på det første.
-2. Brett det ned som kabelfører.
+1. Hold 2 og 3 oppe mens du klikker på det andre leddet og bretter det ned.
+2. Før begge endene frem i en høy bue over hengslet.
+3. Legg dem over leddene, unna hengslet og dekkene.
 
 :::
 
@@ -4798,8 +4882,9 @@
 
 ## 101 · Гироскоп и задний мотор
 
-1. Защёлкните второе звено на первом.
-2. Отогните его вниз для укладки кабелей.
+1. Удерживая кабели 2 и 3 вверху, защёлкните второе звено и отогните его вниз.
+2. Перенесите оба конца вперёд по высокой дуге над шарниром.
+3. Уложите их поверх звеньев, не задевая шарнир и шины.
 
 :::
 
@@ -4807,8 +4892,9 @@
 
 ## 101 · Gyrosensor und hinterer Motor
 
-1. Klipse das zweite Glied an das erste.
-2. Klappe es als Kabelführung nach unten.
+1. Halte 2 und 3 hoch, während du das zweite Glied anklipst und nach unten klappst.
+2. Schwenke beide Enden in einem hohen Bogen über das Gelenk nach vorn.
+3. Lege sie über die Glieder, weg von Gelenk und Reifen.
 
 :::
 
@@ -4817,6 +4903,8 @@
 ::: {.views}
 
 ![101](../../../../../robots/gyro-boy/guide/101.webp)
+
+![101 · +](../../../../../robots/gyro-boy/guide/101-d.webp)
 
 :::
 
@@ -4972,7 +5060,7 @@
 
 1. Fit the unit onto the black pin and long axle.
 2. Turn the side wheel so its knobs enter the gaps of the middle wheel.
-3. Check that the side wheel turns with the middle wheel.
+3. Check the wheels turn together without touching 2 or 3.
 
 :::
 
@@ -4982,7 +5070,7 @@
 
 1. Sett enheten på den svarte pinnen og den lange akslingen.
 2. Drei sidehjulet så knottene går inn mellom knottene på midthjulet.
-3. Sjekk at sidehjulet dreier med midthjulet.
+3. Sjekk at hjulene dreier sammen uten å berøre 2 eller 3.
 
 :::
 
@@ -4992,7 +5080,7 @@
 
 1. Установите узел на чёрный штифт и длинную ось.
 2. Поверните боковую шестерню выступами между выступами средней.
-3. Проверьте, что боковая шестерня вращается вместе со средней.
+3. Проверьте, что колёса вращаются вместе и не задевают кабели 2 и 3.
 
 :::
 
@@ -5002,7 +5090,7 @@
 
 1. Stecke die Einheit auf den schwarzen Stift und die lange Achse.
 2. Drehe das Seitenrad, bis seine Knöpfe in die Lücken des mittleren Rads greifen.
-3. Prüfe, ob sich das Seitenrad mit dem mittleren Rad dreht.
+3. Prüfe, ob sich die Räder zusammen drehen, ohne 2 oder 3 zu berühren.
 
 :::
 
@@ -5011,6 +5099,8 @@
 ::: {.views}
 
 ![105](../../../../../robots/gyro-boy/guide/105.webp)
+
+![105 · +](../../../../../robots/gyro-boy/guide/105-d.webp)
 
 :::
 
@@ -5166,7 +5256,7 @@
 
 1. Fit the unit onto the black pin and long axle.
 2. Turn the side wheel so its knobs enter the gaps of the middle wheel.
-3. Check that the side wheel turns with the middle wheel.
+3. Check the wheels turn together without touching 2 or 3.
 
 :::
 
@@ -5176,7 +5266,7 @@
 
 1. Sett enheten på den svarte pinnen og den lange akslingen.
 2. Drei sidehjulet så knottene går inn mellom knottene på midthjulet.
-3. Sjekk at sidehjulet dreier med midthjulet.
+3. Sjekk at hjulene dreier sammen uten å berøre 2 eller 3.
 
 :::
 
@@ -5186,7 +5276,7 @@
 
 1. Установите узел на чёрный штифт и длинную ось.
 2. Поверните боковую шестерню выступами между выступами средней.
-3. Проверьте, что боковая шестерня вращается вместе со средней.
+3. Проверьте, что колёса вращаются вместе и не задевают кабели 2 и 3.
 
 :::
 
@@ -5196,7 +5286,7 @@
 
 1. Stecke die Einheit auf den schwarzen Stift und die lange Achse.
 2. Drehe das Seitenrad, bis seine Knöpfe in die Lücken des mittleren Rads greifen.
-3. Prüfe, ob sich das Seitenrad mit dem mittleren Rad dreht.
+3. Prüfe, ob sich die Räder zusammen drehen, ohne 2 oder 3 zu berühren.
 
 :::
 
@@ -5205,6 +5295,8 @@
 ::: {.views}
 
 ![109](../../../../../robots/gyro-boy/guide/109.webp)
+
+![109 · +](../../../../../robots/gyro-boy/guide/109-d.webp)
 
 :::
 
@@ -5651,7 +5743,8 @@
 ## 119 · Tilted EV3 brick
 
 1. Plug a 25 cm lead for A into the right motor by the yellow beam.
-2. Take the cable up inside the post, then hold its end behind the post.
+2. Guide A up inside the post.
+3. Have your helper hold it high behind the post.
 
 :::
 
@@ -5660,7 +5753,8 @@
 ## 119 · Skrå EV3-kloss
 
 1. Koble en 25 cm kabel for A til høyre motor ved den gule bjelken.
-2. Før kabelen opp på innsiden av støtten og hold enden bak støtten.
+2. Før A opp på innsiden av stolpen.
+3. Be hjelperen holde kabelen høyt bak stolpen.
 
 :::
 
@@ -5669,7 +5763,8 @@
 ## 119 · Наклонный блок EV3
 
 1. Подключите кабель 25 см для порта A к правому мотору у жёлтой балки.
-2. Проведите кабель вверх с внутренней стороны стойки и держите конец за ней.
+2. Проведите кабель A вверх с внутренней стороны стойки.
+3. Пусть помощник держит кабель высоко позади стойки.
 
 :::
 
@@ -5678,7 +5773,8 @@
 ## 119 · Geneigter EV3-Stein
 
 1. Stecke das 25-cm-Kabel für A in den rechten Motor am gelben Balken.
-2. Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze.
+2. Führe A innen am Pfosten hoch.
+3. Dein Helfer hält das Kabel hoch hinter dem Pfosten.
 
 :::
 
@@ -5790,7 +5886,8 @@
 
 ## 122 · Tilted EV3 brick
 
-1. Fit the lower cross hole onto the long axle and the upper pin into the upright.
+1. Keep A inside the post, away from the upper hole.
+2. Fit the lower cross hole onto the long axle and the upper pin into the upright.
 
 :::
 
@@ -5798,7 +5895,8 @@
 
 ## 122 · Skrå EV3-kloss
 
-1. Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen.
+1. Hold A innenfor stolpen, unna det øvre hullet.
+2. Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen.
 
 :::
 
@@ -5806,7 +5904,8 @@
 
 ## 122 · Наклонный блок EV3
 
-1. Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку.
+1. Держите кабель A с внутренней стороны стойки, подальше от верхнего отверстия.
+2. Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку.
 
 :::
 
@@ -5814,7 +5913,8 @@
 
 ## 122 · Geneigter EV3-Stein
 
-1. Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze.
+1. Halte A innen am Pfosten, weg vom oberen Loch.
+2. Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze.
 
 :::
 
@@ -5930,8 +6030,9 @@
 
 ## 125 · Tilted EV3 brick
 
-1. Press both bars into the outer holes of the black T.
-2. Leave them parallel.
+1. Keep A raised above both bars.
+2. Press both bars into the outer holes of the black T.
+3. Drape A over both red collars by the post and down behind the motor.
 
 :::
 
@@ -5939,8 +6040,9 @@
 
 ## 125 · Skrå EV3-kloss
 
-1. Trykk begge stengene inn i ytterhullene på den svarte T-bjelken.
-2. Hold dem parallelle.
+1. Hold A oppe over begge stengene.
+2. Trykk begge stengene inn i ytterhullene på den svarte T-bjelken.
+3. Legg A over begge de røde kragene ved stolpen og ned bak motoren.
 
 :::
 
@@ -5948,8 +6050,9 @@
 
 ## 125 · Наклонный блок EV3
 
-1. Вставьте обе перекладины в крайние отверстия чёрной Т-балки.
-2. Они должны быть параллельны.
+1. Держите кабель A над обеими перекладинами.
+2. Вставьте обе перекладины в крайние отверстия чёрной Т-балки.
+3. Перекиньте кабель A через оба красных буртика у стойки и опустите его за мотором.
 
 :::
 
@@ -5957,8 +6060,9 @@
 
 ## 125 · Geneigter EV3-Stein
 
-1. Drücke beide Stangen in die äußeren Löcher des schwarzen T.
-2. Halte sie parallel.
+1. Halte A hoch über beiden Stangen.
+2. Drücke beide Stangen in die äußeren Löcher des schwarzen T.
+3. Lege A über beide roten Kragen am Pfosten und lass das Ende hinter dem Motor hängen.
 
 :::
 
@@ -5967,6 +6071,8 @@
 ::: {.views}
 
 ![125](../../../../../robots/gyro-boy/guide/125.webp)
+
+![125 · +](../../../../../robots/gyro-boy/guide/125-d.webp)
 
 :::
 
@@ -6177,7 +6283,8 @@
 ## 130 · Tilted EV3 brick
 
 1. Plug a 25 cm lead for D into the left motor by the gyro.
-2. Take the cable up inside the post, then hold its end behind the post.
+2. Guide D up inside the new post and over both red collars by it.
+3. Let the end hang behind the motor.
 
 :::
 
@@ -6186,7 +6293,8 @@
 ## 130 · Skrå EV3-kloss
 
 1. Koble en 25 cm kabel for D til venstre motor ved gyrosensoren.
-2. Før kabelen opp på innsiden av støtten og hold enden bak støtten.
+2. Før D opp på innsiden av den nye stolpen og over begge de røde kragene ved den.
+3. La enden henge bak motoren.
 
 :::
 
@@ -6195,7 +6303,8 @@
 ## 130 · Наклонный блок EV3
 
 1. Подключите кабель 25 см для порта D к левому мотору у гироскопа.
-2. Проведите кабель вверх с внутренней стороны стойки и держите конец за ней.
+2. Проведите кабель D вверх с внутренней стороны новой стойки и поверх обоих красных буртиков у неё.
+3. Оставьте конец свисать за мотором.
 
 :::
 
@@ -6204,7 +6313,8 @@
 ## 130 · Geneigter EV3-Stein
 
 1. Stecke das 25-cm-Kabel für D in den linken Motor am Gyrosensor.
-2. Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze.
+2. Führe D innen am neuen Pfosten hoch und über die beiden roten Kragen daneben.
+3. Lass das Ende hinter dem Motor hängen.
 
 :::
 
@@ -6316,7 +6426,8 @@
 
 ## 133 · Tilted EV3 brick
 
-1. Fit the lower cross hole onto the long axle and the upper pin into the upright.
+1. Keep D inside the post, away from the upper hole.
+2. Fit the lower cross hole onto the long axle and the upper pin into the upright.
 
 :::
 
@@ -6324,7 +6435,8 @@
 
 ## 133 · Skrå EV3-kloss
 
-1. Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen.
+1. Hold D innenfor stolpen, unna det øvre hullet.
+2. Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen.
 
 :::
 
@@ -6332,7 +6444,8 @@
 
 ## 133 · Наклонный блок EV3
 
-1. Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку.
+1. Держите кабель D с внутренней стороны стойки, подальше от верхнего отверстия.
+2. Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку.
 
 :::
 
@@ -6340,7 +6453,8 @@
 
 ## 133 · Geneigter EV3-Stein
 
-1. Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze.
+1. Halte D innen am Pfosten, weg vom oberen Loch.
+2. Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze.
 
 :::
 
@@ -6496,9 +6610,9 @@
 
 ## 137 · Tilted EV3 brick
 
-1. Press the white L onto both pins.
-2. Its own pin points inwards.
-3. Hold the rear sensor housing on the stand’s black block, red beams towards the wheels.
+1. Press the white L onto both pins with its own pin pointing inwards.
+2. Slide the stand’s black block under the rear sensor housing, red beams towards the wheels.
+3. Your helper keeps the robot upright on the stand while you prepare the EV3.
 
 :::
 
@@ -6506,9 +6620,9 @@
 
 ## 137 · Skrå EV3-kloss
 
-1. Trykk den hvite L-bjelken på begge pinnene.
-2. Den nye pinnen peker innover.
-3. Hold huset til den bakre sensoren på stativets svarte kloss med de røde bjelkene mot hjulene.
+1. Trykk den hvite L-bjelken på begge pinnene med sin egen pinne vendt innover.
+2. Skyv den svarte klossen på stativet under det bakre sensorhuset, med røde bjelker mot hjulene.
+3. Hjelperen holder roboten oppreist på stativet mens du gjør klar EV3.
 
 :::
 
@@ -6516,9 +6630,9 @@
 
 ## 137 · Наклонный блок EV3
 
-1. Наденьте белый уголок на оба штифта.
-2. Новый штифт смотрит внутрь.
-3. Придерживайте корпус заднего датчика на чёрном блоке подставки, направив красные балки к колёсам.
+1. Наденьте белый уголок на оба штифта, направив его штифт внутрь.
+2. Подведите чёрный блок подставки под корпус заднего датчика, красными балками к колёсам.
+3. Пока вы готовите EV3, помощник держит робота вертикально на подставке.
 
 :::
 
@@ -6526,9 +6640,9 @@
 
 ## 137 · Geneigter EV3-Stein
 
-1. Drücke den weißen Winkel auf beide Stifte.
-2. Sein eigener Stift zeigt nach innen.
-3. Halte das hintere Sensorgehäuse auf dem schwarzen Block des Ständers, die roten Balken zu den Rädern.
+1. Drücke den weißen Winkel mit seinem Stift nach innen auf beide Stifte.
+2. Schiebe den schwarzen Block des Ständers unter das hintere Sensorgehäuse, die roten Balken zu den Rädern.
+3. Dein Helfer hält den Roboter auf dem Ständer aufrecht, während du den EV3 vorbereitest.
 
 :::
 
@@ -6700,7 +6814,7 @@
 
 ## 141 · Tilted EV3 brick
 
-1. Keep the robot steady on the stand.
+1. Your helper holds the robot steady on the stand.
 2. Slide the EV3 onto both pins with the buttons towards the wheels.
 3. Stop and free any cable that catches, especially under the battery.
 
@@ -6710,7 +6824,7 @@
 
 ## 141 · Skrå EV3-kloss
 
-1. Hold roboten stødig på stativet.
+1. Hjelperen holder roboten stødig på stativet.
 2. Skyv EV3 inn på begge pinnene med tastene mot hjulene.
 3. Stopp og løsne kabler som kommer i klem, særlig under batteriet.
 
@@ -6720,7 +6834,7 @@
 
 ## 141 · Наклонный блок EV3
 
-1. Придерживайте робота на подставке.
+1. Пусть помощник придерживает робота на подставке.
 2. Надвиньте EV3 на оба штифта кнопками к колёсам.
 3. Остановитесь и освободите зацепившийся кабель, особенно под аккумулятором.
 
@@ -6730,7 +6844,7 @@
 
 ## 141 · Geneigter EV3-Stein
 
-1. Halte den Roboter auf dem Ständer fest.
+1. Dein Helfer hält den Roboter auf dem Ständer fest.
 2. Schiebe den EV3 mit den Tasten zu den Rädern auf beide Stifte.
 3. Halte an und befreie eingeklemmte Kabel, besonders unter dem Akku.
 
@@ -6986,7 +7100,7 @@
 
 1. Press the white L onto the three pins.
 2. Check the EV3 sits firmly on both sides.
-3. Keep hold of the robot and set the stand aside.
+3. Remove the stand while your helper holds the robot upright by a motor case.
 
 :::
 
@@ -6996,7 +7110,7 @@
 
 1. Trykk den hvite L-bjelken på de tre pinnene.
 2. Sjekk at EV3 sitter fast på begge sider.
-3. Hold fast i roboten og sett stativet til side.
+3. Ta bort stativet mens hjelperen holder roboten oppreist i et motorhus.
 
 :::
 
@@ -7006,7 +7120,7 @@
 
 1. Наденьте белый уголок на три штифта.
 2. Проверьте крепление EV3 с обеих сторон.
-3. Продолжайте придерживать робота и отставьте подставку.
+3. Уберите подставку, пока помощник держит робота вертикально за корпус мотора.
 
 :::
 
@@ -7016,7 +7130,7 @@
 
 1. Drücke den weißen Winkel auf die drei Stifte.
 2. Prüfe den festen Sitz des EV3 auf beiden Seiten.
-3. Halte den Roboter weiter fest und stelle den Ständer beiseite.
+3. Nimm den Ständer weg, während dein Helfer den Roboter am Motorgehäuse aufrecht hält.
 
 :::
 
@@ -7036,7 +7150,7 @@
 
 ## 148 · Colour sensor arm
 
-1. Start a shoulder on the table.
+1. Build the shoulder on the table while your helper steadies the robot.
 2. Insert two black pins from inside the frame.
 3. Leave the rear hole free for the red pin until the frame is on the robot.
 
@@ -7046,7 +7160,7 @@
 
 ## 148 · Arm med fargesensor
 
-1. Start på en skulder på bordet.
+1. Bygg skulderen på bordet mens hjelperen holder roboten stødig.
 2. Sett inn to svarte pinner fra innsiden av rammen.
 3. La det bakre hullet til den røde pinnen stå åpent til rammen sitter på roboten.
 
@@ -7056,7 +7170,7 @@
 
 ## 148 · Рука с датчиком цвета
 
-1. Соберите плечо на столе.
+1. Соберите плечо на столе, пока помощник придерживает робота.
 2. Вставьте два чёрных штифта изнутри рамы.
 3. Оставьте заднее отверстие для красного штифта свободным до установки рамы на робота.
 
@@ -7066,7 +7180,7 @@
 
 ## 148 · Arm mit Farbsensor
 
-1. Beginne eine Schulter auf dem Tisch.
+1. Baue die Schulter auf dem Tisch, während dein Helfer den Roboter festhält.
 2. Stecke zwei schwarze Stifte von innen in den Rahmen.
 3. Lass das hintere Loch für den roten Stift frei, bis der Rahmen am Roboter sitzt.
 
@@ -7890,7 +8004,7 @@
 
 :::
 
-[LEGO 93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=93)
+[LEGO 93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=93) · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=94)
 
 ::: {.views}
 
@@ -8134,7 +8248,7 @@
 
 :::
 
-[LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=96)
+[LEGO 95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=95) · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=96)
 
 ::: {.views}
 
@@ -8250,6 +8364,7 @@
 
 1. Connect the 35 cm lead from 1 to the sensor.
 2. Leave a loop behind the arm, clear of the wheel.
+3. Gently move the arm a little. The cable should stay slack.
 
 :::
 
@@ -8259,6 +8374,7 @@
 
 1. Koble kabelen på 35 cm fra 1 til sensoren.
 2. La en løkke ligge bak armen, unna hjulet.
+3. Beveg armen litt og forsiktig. Kabelen skal være slakk.
 
 :::
 
@@ -8268,6 +8384,7 @@
 
 1. Подключите кабель 35 см от порта 1 к датчику.
 2. Оставьте петлю позади руки подальше от колеса.
+3. Слегка покачайте руку. Кабель не должен натягиваться.
 
 :::
 
@@ -8277,6 +8394,7 @@
 
 1. Verbinde das 35 cm lange Kabel von 1 mit dem Sensor.
 2. Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern.
+3. Bewege den Arm vorsichtig ein wenig. Das Kabel muss locker bleiben.
 
 :::
 
@@ -8296,7 +8414,7 @@
 
 ## 174 · Ultrasonic arm and stand
 
-1. Start a shoulder on the table.
+1. Build the shoulder on the table while your helper steadies the robot.
 2. Insert two black pins from inside the frame.
 3. Leave the rear hole free for the red pin until the frame is on the robot.
 
@@ -8306,7 +8424,7 @@
 
 ## 174 · Ultralydarm og stativ
 
-1. Start på en skulder på bordet.
+1. Bygg skulderen på bordet mens hjelperen holder roboten stødig.
 2. Sett inn to svarte pinner fra innsiden av rammen.
 3. La det bakre hullet til den røde pinnen stå åpent til rammen sitter på roboten.
 
@@ -8316,7 +8434,7 @@
 
 ## 174 · Ультразвуковой датчик и подставка
 
-1. Соберите плечо на столе.
+1. Соберите плечо на столе, пока помощник придерживает робота.
 2. Вставьте два чёрных штифта изнутри рамы.
 3. Оставьте заднее отверстие для красного штифта свободным до установки рамы на робота.
 
@@ -8326,7 +8444,7 @@
 
 ## 174 · Ultraschallarm und Ständer
 
-1. Beginne eine Schulter auf dem Tisch.
+1. Baue die Schulter auf dem Tisch, während dein Helfer den Roboter festhält.
 2. Stecke zwei schwarze Stifte von innen in den Rahmen.
 3. Lass das hintere Loch für den roten Stift frei, bis der Rahmen am Roboter sitzt.
 
@@ -9150,7 +9268,7 @@
 
 :::
 
-[LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=109)
+[LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=109) · [LEGO 110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=110)
 
 ::: {.views}
 
@@ -9394,7 +9512,7 @@
 
 :::
 
-[LEGO 112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=112)
+[LEGO 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=111) · [LEGO 112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=112)
 
 ::: {.views}
 
@@ -9510,6 +9628,7 @@
 
 1. Connect the 35 cm lead from 4 to the sensor.
 2. Leave a loop behind the arm, clear of the wheel.
+3. Gently move the arm a little. The cable should stay slack.
 
 :::
 
@@ -9519,6 +9638,7 @@
 
 1. Koble kabelen på 35 cm fra 4 til sensoren.
 2. La en løkke ligge bak armen, unna hjulet.
+3. Beveg armen litt og forsiktig. Kabelen skal være slakk.
 
 :::
 
@@ -9528,6 +9648,7 @@
 
 1. Подключите кабель 35 см от порта 4 к датчику.
 2. Оставьте петлю позади руки подальше от колеса.
+3. Слегка покачайте руку. Кабель не должен натягиваться.
 
 :::
 
@@ -9537,6 +9658,7 @@
 
 1. Verbinde das 35 cm lange Kabel von 4 mit dem Sensor.
 2. Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern.
+3. Bewege den Arm vorsichtig ein wenig. Das Kabel muss locker bleiben.
 
 :::
 
@@ -9610,8 +9732,9 @@
 
 ## 201 · Ultrasonic arm and stand
 
-1. Hold the robot upright on a flat table.
-2. Slide the stand under the touch sensor housing with the red beams towards the wheels.
+1. Your helper holds the robot upright on a flat table.
+2. Keep the loop from C above the stand.
+3. Slide the stand under the touch sensor housing with the red beams towards the wheels.
 
 :::
 
@@ -9619,8 +9742,9 @@
 
 ## 201 · Ultralydarm og stativ
 
-1. Hold roboten loddrett på et flatt bord.
-2. Skyv stativet under huset til trykksensoren med de røde bjelkene mot hjulene.
+1. Hjelperen holder roboten oppreist på et flatt bord.
+2. Hold løkken fra C over stativet.
+3. Skyv stativet under huset til trykksensoren med de røde bjelkene mot hjulene.
 
 :::
 
@@ -9628,8 +9752,9 @@
 
 ## 201 · Ультразвуковой датчик и подставка
 
-1. Держите робота вертикально на ровном столе.
-2. Подведите подставку под корпус датчика касания красными балками к колёсам.
+1. Пусть помощник держит робота вертикально на ровном столе.
+2. Держите петлю кабеля C над подставкой.
+3. Подведите подставку под корпус датчика касания красными балками к колёсам.
 
 :::
 
@@ -9637,8 +9762,9 @@
 
 ## 201 · Ultraschallarm und Ständer
 
-1. Halte den Roboter auf einem ebenen Tisch aufrecht.
-2. Schiebe den Ständer unter das Gehäuse des Berührungssensors, die roten Balken zu den Rädern.
+1. Dein Helfer hält den Roboter auf einem ebenen Tisch aufrecht.
+2. Halte die Schlaufe von C über dem Ständer.
+3. Schiebe den Ständer unter das Gehäuse des Berührungssensors, die roten Balken zu den Rädern.
 
 :::
 
@@ -9658,9 +9784,9 @@
 
 ## 202 · Ultrasonic arm and stand
 
-1. Keep holding the robot with both tyres on the table.
+1. Hold the robot still with both tyres on the table and the motors off.
 2. Let the housing settle gently onto the black block between the white beams without pressing the red button.
-3. Hold it still at startup with motors off.
+3. Keep holding at startup. LEGO’s balancing program is a separate exercise.
 
 :::
 
@@ -9668,9 +9794,9 @@
 
 ## 202 · Ultralydarm og stativ
 
-1. Fortsett å holde roboten med begge dekkene på bordet.
+1. Hold roboten i ro med begge dekkene på bordet og motorene av.
 2. La huset hvile forsiktig på den svarte klossen mellom de hvite bjelkene uten å trykke på den røde knappen.
-3. Hold roboten i ro ved oppstart med motorene av.
+3. Hold fortsatt fast ved oppstart. Balanseprogrammet fra LEGO er en egen øvelse.
 
 :::
 
@@ -9678,9 +9804,9 @@
 
 ## 202 · Ультразвуковой датчик и подставка
 
-1. Продолжайте держать робота обеими шинами на столе.
+1. Держите робота неподвижно, оба колеса на столе, моторы выключены.
 2. Осторожно опустите корпус на чёрный блок между белыми балками, не нажимая красную кнопку.
-3. При запуске удерживайте робота неподвижно с выключенными моторами.
+3. Не отпускайте робота при запуске. Балансировка по программе LEGO — отдельное упражнение.
 
 :::
 
@@ -9688,9 +9814,9 @@
 
 ## 202 · Ultraschallarm und Ständer
 
-1. Halte den Roboter weiter mit beiden Reifen auf dem Tisch.
+1. Halte den Roboter mit beiden Reifen auf dem Tisch und ausgeschalteten Motoren still.
 2. Lass das Gehäuse vorsichtig auf den schwarzen Block zwischen den weißen Balken sinken, ohne den roten Knopf zu drücken.
-3. Halte ihn beim Start mit ausgeschalteten Motoren still.
+3. Halte ihn beim Start weiter fest. Das LEGO-Balancierprogramm ist eine eigene Übung.
 
 :::
 

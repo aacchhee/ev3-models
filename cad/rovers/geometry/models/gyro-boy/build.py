@@ -83,6 +83,7 @@ def publication(plan, doc):
           'Build the stand separately. Count 48 pieces for the stand and 235 for the robot,',
           'including the pack. Reserve four 25 cm, two 35 cm and one 50 cm cable.',
           'The drawings use coloured lines to distinguish the black cables.',
+          'From step 66 a helper holds the robot upright while you work.',
           '', f'![Gyro Boy]({LINK}cover.webp)', '', doc['credit'][0], '',
           f'[LEGO guide]({manual}) · [Credits](CREDITS.md) · [Drawing licence]({doc["license"]})',
           '· [Parts](PARTS.md) · [Rebuild and check](README.md)', '']

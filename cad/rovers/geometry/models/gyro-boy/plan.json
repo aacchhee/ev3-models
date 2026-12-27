@@ -384,7 +384,7 @@
   "stand-other-foot": "11",
   "stand-corner-38": "12",
   "stand-lock-38": "13",
-  "stand-seat": "15",
+  "stand-seat": "14, 15",
   "stand-cap": "16",
   "stand-crosspiece": "17",
   "stand-brace": "17",
@@ -451,7 +451,7 @@
   "mount-motor": "56",
   "cross-axle": "57",
   "cross-posts": "58",
-  "cross-feet": "59",
+  "cross-feet": "59, 60",
   "cross-mount": "60",
   "front-guide": "61",
   "guide-mount": "61",
@@ -520,12 +520,12 @@
   "colour-wrist-pins": "91",
   "colour-wrist": "92",
   "colour-wrist-insert": "93",
-  "colour-wrist-axle": "93",
+  "colour-wrist-axle": "93, 94",
   "colour-guard": "94",
   "colour-hand": "95",
   "colour-hand-eye": "95",
   "colour-hand-seat": "96",
-  "colour-hand-axle": "96",
+  "colour-hand-axle": "95, 96",
   "colour-panel": "97",
   "colour-arm": "98",
   "colour-wire": "99",
@@ -546,12 +546,12 @@
   "range-wrist-pins": "107",
   "range-wrist": "108",
   "range-wrist-insert": "109",
-  "range-wrist-axle": "109",
+  "range-wrist-axle": "109, 110",
   "range-guard": "110",
   "range-hand": "111",
   "range-hand-eye": "111",
   "range-hand-seat": "112",
-  "range-hand-axle": "112",
+  "range-hand-axle": "111, 112",
   "range-panel": "113",
   "range-arm": "114",
   "range-wire": "115",
@@ -1169,43 +1169,53 @@
     ],
     [
      -5,
-     -260,
-     -3
-    ],
-    [
-     -5,
-     -260,
-     25
-    ],
-    [
-     -5,
-     -256,
-     55
-    ],
-    [
-     -5,
-     -265,
-     96
+     -283,
+     -20
     ],
     [
      -6,
-     -262,
-     139
+     -345,
+     -20
     ],
     [
-     0,
-     -239,
-     197
+     -12,
+     -401,
+     -28
     ],
     [
-     18,
-     -226,
-     251
+     -22,
+     -453,
+     -48
     ],
     [
-     27,
-     -231,
-     268
+     -42,
+     -484,
+     -83
+    ],
+    [
+     -77,
+     -498,
+     -124
+    ],
+    [
+     -119,
+     -481,
+     -167
+    ],
+    [
+     -153,
+     -445,
+     -193
+    ],
+    [
+     -178,
+     -400,
+     -209
+    ],
+    [
+     -200,
+     -356,
+     -216
     ]
    ],
    "colour": 4
@@ -1249,38 +1259,48 @@
     ],
     [
      5,
-     -260,
-     0
+     -283,
+     -20
     ],
     [
-     5,
-     -260,
-     23
+     6,
+     -345,
+     -20
     ],
     [
-     5,
-     -256,
-     55
+     12,
+     -401,
+     -28
     ],
     [
-     5,
-     -265,
-     99
+     22,
+     -453,
+     -48
     ],
     [
-     10,
-     -270,
-     137
+     42,
+     -484,
+     -83
     ],
     [
-     14,
-     -266,
-     198
+     77,
+     -498,
+     -124
     ],
     [
-     8,
-     -264,
-     237
+     119,
+     -481,
+     -167
+    ],
+    [
+     153,
+     -445,
+     -193
+    ],
+    [
+     168,
+     -422,
+     -207
     ]
    ],
    "colour": 901
@@ -1294,17 +1314,17 @@
     ],
     [
      -60,
-     -260,
+     -259,
      57
     ],
     [
      -60,
-     -273,
+     -270,
      49
     ],
     [
      -49,
-     -283,
+     -281,
      21
     ],
     [
@@ -1314,17 +1334,17 @@
     ],
     [
      -22,
-     -330,
+     -338,
      -45
     ],
     [
-     -20,
-     -350,
-     -86
+     -21,
+     -364,
+     -93
     ],
     [
      -24,
-     -408,
+     -407,
      -149
     ],
     [
@@ -1346,74 +1366,19 @@
      -170,
      -450,
      -167
+    ],
+    [
+     -192,
+     -410,
+     -143
+    ],
+    [
+     -205,
+     -373,
+     -130
     ]
    ],
    "colour": 901
-  },
-  "D-free": {
-   "points": [
-    [
-     60,
-     -239,
-     57
-    ],
-    [
-     60,
-     -260,
-     57
-    ],
-    [
-     60,
-     -273,
-     49
-    ],
-    [
-     49,
-     -283,
-     21
-    ],
-    [
-     26,
-     -311,
-     -13
-    ],
-    [
-     22,
-     -330,
-     -45
-    ],
-    [
-     20,
-     -350,
-     -86
-    ],
-    [
-     24,
-     -408,
-     -149
-    ],
-    [
-     50,
-     -454,
-     -199
-    ],
-    [
-     94,
-     -477,
-     -214
-    ],
-    [
-     141,
-     -472,
-     -202
-    ],
-    [
-     170,
-     -450,
-     -167
-    ]
-   ],
-   "colour": 902
   },
   "colour-free": {
    "points": [
@@ -2034,6 +1999,341 @@
     ]
    ],
    "colour": 902
+  },
+  "2-lift": {
+   "points": [
+    [
+     -4,
+     -189,
+     -20
+    ],
+    [
+     -4,
+     -220,
+     -20
+    ],
+    [
+     -5,
+     -243,
+     -20
+    ],
+    [
+     -5,
+     -260,
+     -3
+    ],
+    [
+     -5,
+     -268,
+     23
+    ],
+    [
+     -6,
+     -295,
+     41
+    ],
+    [
+     -10,
+     -352,
+     47
+    ],
+    [
+     -18,
+     -414,
+     48
+    ],
+    [
+     -27,
+     -465,
+     38
+    ],
+    [
+     -35,
+     -505,
+     -3
+    ],
+    [
+     -45,
+     -520,
+     -55
+    ],
+    [
+     -56,
+     -515,
+     -111
+    ],
+    [
+     -73,
+     -519,
+     -150
+    ],
+    [
+     -95,
+     -519,
+     -180
+    ],
+    [
+     -119,
+     -514,
+     -203
+    ]
+   ],
+   "colour": 4
+  },
+  "3-lift": {
+   "points": [
+    [
+     0,
+     -156,
+     -111
+    ],
+    [
+     0,
+     -156,
+     -92
+    ],
+    [
+     0,
+     -161,
+     -81
+    ],
+    [
+     0,
+     -181,
+     -68
+    ],
+    [
+     0,
+     -208,
+     -45
+    ],
+    [
+     5,
+     -224,
+     -22
+    ],
+    [
+     5,
+     -244,
+     -20
+    ],
+    [
+     5,
+     -260,
+     -3
+    ],
+    [
+     5,
+     -268,
+     23
+    ],
+    [
+     6,
+     -295,
+     41
+    ],
+    [
+     10,
+     -352,
+     47
+    ],
+    [
+     18,
+     -414,
+     48
+    ],
+    [
+     27,
+     -465,
+     38
+    ],
+    [
+     35,
+     -505,
+     -3
+    ],
+    [
+     45,
+     -520,
+     -55
+    ],
+    [
+     56,
+     -515,
+     -111
+    ],
+    [
+     65,
+     -494,
+     -154
+    ]
+   ],
+   "colour": 901
+  },
+  "2-swing": {
+   "points": [
+    [
+     -4,
+     -189,
+     -20
+    ],
+    [
+     -4,
+     -220,
+     -20
+    ],
+    [
+     -5,
+     -243,
+     -20
+    ],
+    [
+     -5,
+     -260,
+     -3
+    ],
+    [
+     -5,
+     -268,
+     23
+    ],
+    [
+     -5,
+     -291,
+     63
+    ],
+    [
+     -11,
+     -318,
+     120
+    ],
+    [
+     -19,
+     -336,
+     170
+    ],
+    [
+     -25,
+     -341,
+     236
+    ],
+    [
+     -37,
+     -328,
+     297
+    ],
+    [
+     -51,
+     -294,
+     345
+    ],
+    [
+     -65,
+     -251,
+     370
+    ],
+    [
+     -74,
+     -210,
+     390
+    ],
+    [
+     -80,
+     -177,
+     404
+    ]
+   ],
+   "colour": 4
+  },
+  "3-swing": {
+   "points": [
+    [
+     0,
+     -156,
+     -111
+    ],
+    [
+     0,
+     -156,
+     -92
+    ],
+    [
+     0,
+     -161,
+     -81
+    ],
+    [
+     0,
+     -181,
+     -68
+    ],
+    [
+     0,
+     -208,
+     -45
+    ],
+    [
+     5,
+     -224,
+     -22
+    ],
+    [
+     5,
+     -244,
+     -20
+    ],
+    [
+     5,
+     -260,
+     -3
+    ],
+    [
+     5,
+     -268,
+     23
+    ],
+    [
+     5,
+     -291,
+     63
+    ],
+    [
+     11,
+     -318,
+     120
+    ],
+    [
+     19,
+     -336,
+     170
+    ],
+    [
+     25,
+     -341,
+     236
+    ],
+    [
+     37,
+     -328,
+     297
+    ],
+    [
+     51,
+     -294,
+     345
+    ],
+    [
+     65,
+     -251,
+     370
+    ],
+    [
+     68,
+     -240,
+     375
+    ]
+   ],
+   "colour": 901
   }
  },
  "sections": {
@@ -3281,6 +3581,946 @@
     -0.23,
     -0.22
    ]
+  },
+  "stand-crosspiece": {
+   "type": "axle",
+   "parts": [
+    46
+   ],
+   "shaft": 44,
+   "also": [
+    45
+   ],
+   "eye": [
+    0,
+    -1,
+    0
+   ],
+   "narrow": true
+  },
+  "stand-brace": {
+   "type": "axle",
+   "parts": [
+    46,
+    43
+   ],
+   "shaft": 44,
+   "also": [
+    45
+   ],
+   "eye": [
+    0,
+    -1,
+    0
+   ],
+   "narrow": true
+  },
+  "yellow-pins": {
+   "type": "axle",
+   "parts": [
+    106
+   ],
+   "shaft": 107,
+   "also": [
+    108,
+    109
+   ],
+   "eye": [
+    1,
+    0,
+    0
+   ],
+   "narrow": true
+  },
+  "gyro-pins": {
+   "type": "axle",
+   "parts": [
+    114
+   ],
+   "shaft": 115,
+   "also": [
+    116,
+    117
+   ],
+   "eye": [
+    -1,
+    0,
+    0
+   ],
+   "narrow": true,
+   "flip": true
+  },
+  "left-bars": {
+   "type": "grip",
+   "parts": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "eye": [
+    -0.55,
+    -0.32,
+    1
+   ],
+   "tags": [
+    [
+     "",
+     [
+      -60,
+      -158,
+      109
+     ],
+     0,
+     0,
+     14
+    ],
+    [
+     "",
+     [
+      60,
+      -158,
+      109
+     ],
+     0,
+     0,
+     14
+    ]
+   ]
+  },
+  "cross-feet": {
+   "type": "handling",
+   "parts": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136
+   ],
+   "eye": [
+    -0.54,
+    -0.79,
+    0.8
+   ],
+   "routes": [
+    "gyro",
+    "touch"
+   ],
+   "centre": [
+    0,
+    -262,
+    -33
+   ],
+   "span": [
+    165,
+    128
+   ]
+  },
+  "front-guide": {
+   "type": "handling",
+   "parts": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142
+   ],
+   "eye": [
+    -0.75,
+    -0.76,
+    0.58
+   ],
+   "routes": [
+    "2-lift",
+    "3-lift"
+   ],
+   "centre": [
+    0,
+    -276,
+    10
+   ],
+   "span": [
+    154,
+    128
+   ]
+  },
+  "tread-hinge": {
+   "type": "handling",
+   "parts": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+   ],
+   "eye": [
+    -0.84,
+    -0.6,
+    0.48
+   ],
+   "routes": [
+    "2-rest",
+    "3-rest"
+   ],
+   "centre": [
+    0,
+    -244,
+    53
+   ],
+   "span": [
+    176,
+    127
+   ],
+   "seated": [
+    147
+   ]
+  },
+  "gear-mount": {
+   "type": "handling",
+   "parts": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153
+   ],
+   "eye": [
+    0.08,
+    -1,
+    -0.29
+   ],
+   "routes": [
+    "2-rest",
+    "3-rest"
+   ],
+   "centre": [
+    0,
+    -251,
+    -38
+   ],
+   "span": [
+    95,
+    73
+   ],
+   "seated": [
+    152
+   ]
+  },
+  "gear-pair": {
+   "type": "handling",
+   "parts": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159
+   ],
+   "eye": [
+    -0.08,
+    -1,
+    -0.29
+   ],
+   "routes": [
+    "2-rest",
+    "3-rest"
+   ],
+   "centre": [
+    0,
+    -251,
+    -38
+   ],
+   "span": [
+    95,
+    73
+   ],
+   "seated": [
+    158
+   ]
+  },
+  "bridge-mount": {
+   "type": "handling",
+   "parts": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187
+   ],
+   "eye": [
+    0.61,
+    -1,
+    -0.45
+   ],
+   "routes": [
+    "A-rest",
+    "2-rest",
+    "3-rest"
+   ],
+   "centre": [
+    0,
+    -299,
+    -34
+   ],
+   "span": [
+    180,
+    137
+   ],
+   "seated": [
+    182,
+    183,
+    184,
+    185,
+    186,
+    187
+   ]
   }
  },
  "steps": [
@@ -4418,9 +5658,9 @@
     33
    ],
    "eye": [
-    -1.0,
-    -0.56,
-    0.72
+    -1,
+    -0.72,
+    -0.49
    ],
    "text": [
     [
@@ -4948,16 +6188,20 @@
    ],
    "text": [
     [
-     "Centre the block on both axles."
+     "Centre the block on both axles.",
+     "Leave one stud free on each side of the 3L axle and two on each side of the 5L axle."
     ],
     [
-     "Sentrer klossen på begge akslingene."
+     "Sentrer klossen på begge akslingene.",
+     "La én tapp stikke ut på hver side av 3L-akslingen og to på hver side av 5L-akslingen."
     ],
     [
-     "Поместите блок по центру обеих осей."
+     "Поместите блок по центру обеих осей.",
+     "Оставьте с каждой стороны по одному модулю оси 3L и по два модуля оси 5L."
     ],
     [
-     "Setze den Block mittig auf beide Achsen."
+     "Setze den Block mittig auf beide Achsen.",
+     "Lass bei der 3er-Achse auf jeder Seite eine Noppe frei, bei der 5er-Achse je zwei."
     ]
    ],
    "pull": [
@@ -4995,20 +6239,24 @@
    ],
    "text": [
     [
-     "At the white L, put the short axle in the end hole and the longer axle nearer the bend.",
-     "Press both axles in together and leave the longer end sticking out."
+     "Fit the short axle in the end hole of the white L, the long one nearer the bend.",
+     "Push both in until the short axle is flush on the far side.",
+     "The long axle projects one stud there."
     ],
     [
      "Sett den korte akslingen i endehullet på den hvite L-bjelken og den lengste nærmere bøyen.",
-     "Trykk begge akslingene inn samtidig og la den lengste stikke ut."
+     "Trykk begge inn til den korte akslingen er i flukt med utsiden av L-bjelken.",
+     "Den lange skal stikke én tapp ut på den siden."
     ],
     [
      "Вставьте короткую ось в крайнее отверстие белой Г-образной балки, а длинную ближе к изгибу.",
-     "Вставьте обе оси одновременно, оставив длинную ось выступать."
+     "Вставьте обе оси до тех пор, пока короткая не встанет вровень с дальней стороной балки.",
+     "С этой стороны длинная ось должна выступать на один модуль."
     ],
     [
      "Stecke die kurze Achse ins Endloch des weißen L-Balkens und die längere näher an den Knick.",
-     "Drücke beide Achsen gleichzeitig hinein und lass die längere herausragen."
+     "Drücke beide hinein, bis die kurze Achse außen bündig mit dem Winkel abschließt.",
+     "Die lange Achse ragt dort eine Noppe heraus."
     ]
    ],
    "pull": [
@@ -7186,19 +8434,23 @@
    "text": [
     [
      "Press the second motor into the free ends of both beams.",
-     "Hold the chassis upright with both tyres on the table."
+     "Set both tyres on the table.",
+     "From now on, a helper holds the robot upright by either motor case marked in yellow."
     ],
     [
      "Trykk den andre motoren inn i de frie endene av begge bjelkene.",
-     "Hold understellet oppreist med begge dekkene på bordet."
+     "Sett begge dekkene på bordet.",
+     "Fra nå av holder en hjelper roboten oppreist i ett av motorhusene merket med gult."
     ],
     [
      "Прижмите второй мотор к свободным концам обеих балок.",
-     "Придерживайте шасси вертикально, поставив обе шины на стол."
+     "Поставьте оба колеса на стол.",
+     "Теперь помощник держит робота вертикально за один из отмеченных жёлтым корпусов моторов."
     ],
     [
      "Drücke den zweiten Motor in die freien Enden beider Balken.",
-     "Halte das Fahrgestell aufrecht mit beiden Reifen auf dem Tisch."
+     "Stelle beide Reifen auf den Tisch.",
+     "Ab jetzt hält dein Helfer den Roboter an einem der gelb markierten Motorgehäuse aufrecht."
     ]
    ],
    "pull": [
@@ -7535,19 +8787,23 @@
    "text": [
     [
      "Fit red pins in the outer holes and a black pin in the middle.",
-     "With the red collars facing you, bring the black tip level with the red tips."
+     "Face the red collars towards you.",
+     "Press the black pin until its near end is flush with both red collars."
     ],
     [
      "Sett røde pinner i ytterhullene og en svart i midten.",
-     "La de røde kragene vende mot deg og den svarte spissen stikke like langt ut som de røde."
+     "Vend de røde kragene mot deg.",
+     "Trykk inn den svarte pinnen til enden nærmest deg er i flukt med begge de røde kragene."
     ],
     [
      "Вставьте красные штифты по краям, чёрный в середину.",
-     "Направьте красные буртики к себе и выровняйте конец чёрного штифта с концами красных."
+     "Поверните красные буртики к себе.",
+     "Вдавите чёрный штифт так, чтобы ближний к вам конец был вровень с обоими красными буртиками."
     ],
     [
      "Stecke rote Stifte außen und einen schwarzen in die Mitte.",
-     "Lass die roten Kragen zu dir zeigen und die schwarze Spitze so weit wie die roten herausragen."
+     "Die roten Kragen zeigen zu dir.",
+     "Drücke den schwarzen Stift hinein, bis das Ende auf deiner Seite bündig mit beiden roten Kragen ist."
     ]
    ],
    "pull": [
@@ -7627,18 +8883,22 @@
    ],
    "text": [
     [
+     "Have your helper steady the motor cases.",
      "Slide the two dark blocks between the motor tabs from behind.",
      "Align both holes and hold the blocks in place."
     ],
     [
+     "Be hjelperen holde motorhusene stødig.",
      "Skyv begge de mørke klossene mellom motorfestene bakfra.",
      "Still hullene på linje og hold klossene på plass."
     ],
     [
+     "Пусть помощник придерживает корпуса моторов.",
      "Вставьте оба тёмных блока между выступами мотора сзади.",
      "Совместите оба отверстия и придерживайте блоки."
     ],
     [
+     "Dein Helfer hält die Motorgehäuse fest.",
      "Schiebe beide dunklen Blöcke von hinten zwischen die Motorlaschen.",
      "Richte beide Löcher aus und halte die Blöcke fest."
     ]
@@ -7975,19 +9235,23 @@
    "text": [
     [
      "Fit red pins in the outer holes and a black pin in the middle.",
-     "With the red collars facing you, bring the black tip level with the red tips."
+     "Face the red collars towards you.",
+     "Press the black pin until its near end is flush with both red collars."
     ],
     [
      "Sett røde pinner i ytterhullene og en svart i midten.",
-     "La de røde kragene vende mot deg og den svarte spissen stikke like langt ut som de røde."
+     "Vend de røde kragene mot deg.",
+     "Trykk inn den svarte pinnen til enden nærmest deg er i flukt med begge de røde kragene."
     ],
     [
      "Вставьте красные штифты по краям, чёрный в середину.",
-     "Направьте красные буртики к себе и выровняйте конец чёрного штифта с концами красных."
+     "Поверните красные буртики к себе.",
+     "Вдавите чёрный штифт так, чтобы ближний к вам конец был вровень с обоими красными буртиками."
     ],
     [
      "Stecke rote Stifte außen und einen schwarzen in die Mitte.",
-     "Lass die roten Kragen zu dir zeigen und die schwarze Spitze so weit wie die roten herausragen."
+     "Die roten Kragen zeigen zu dir.",
+     "Drücke den schwarzen Stift hinein, bis das Ende auf deiner Seite bündig mit beiden roten Kragen ist."
     ]
    ],
    "pull": [
@@ -8071,18 +9335,22 @@
    ],
    "text": [
     [
+     "Have your helper steady the motor cases.",
      "Slide the two dark blocks between the motor tabs from behind.",
      "Align both holes and hold the blocks in place."
     ],
     [
+     "Be hjelperen holde motorhusene stødig.",
      "Skyv begge de mørke klossene mellom motorfestene bakfra.",
      "Still hullene på linje og hold klossene på plass."
     ],
     [
+     "Пусть помощник придерживает корпуса моторов.",
      "Вставьте оба тёмных блока между выступами мотора сзади.",
      "Совместите оба отверстия и придерживайте блоки."
     ],
     [
+     "Dein Helfer hält die Motorgehäuse fest.",
      "Schiebe beide dunklen Blöcke von hinten zwischen die Motorlaschen.",
      "Richte beide Löcher aus und halte die Blöcke fest."
     ]
@@ -8568,26 +9836,30 @@
    "id": "gyro-lead",
    "refs": [],
    "eye": [
-    1.0,
-    -1.0,
-    -0.65
+    1,
+    -0.75,
+    -0.45
    ],
    "text": [
     [
      "Plug a 25 cm cable into the gyro.",
-     "Lead it up between the motors and hold the free end in front for port 2."
+     "Have your helper hold lead 2 straight up above the gyro.",
+     "Leave the loose end high and clear of the rear brackets."
     ],
     [
      "Koble en 25 cm kabel til gyroen.",
-     "Før kabelen opp mellom motorene og hold den frie enden foran til port 2."
+     "Be hjelperen holde kabel 2 rett opp over gyrosensoren.",
+     "Hold den løse enden høyt og unna de bakre festene."
     ],
     [
      "Подключите кабель 25 см к гироскопу.",
-     "Проведите кабель вверх между моторами и держите свободный конец спереди для порта 2."
+     "Пусть помощник держит кабель 2 вертикально над гиродатчиком.",
+     "Держите свободный конец высоко над задними креплениями."
     ],
     [
      "Stecke ein 25 cm langes Kabel in den Gyro.",
-     "Führe das Kabel zwischen den Motoren hoch und halte das freie Ende vorne für Anschluss 2 bereit."
+     "Dein Helfer hält Kabel 2 senkrecht über dem Gyrosensor.",
+     "Halte das freie Ende hoch über den hinteren Haltern."
     ]
    ],
    "pull": [],
@@ -8648,12 +9920,12 @@
     [
      "2",
      [
-      27,
-      -231,
-      268
+      -200,
+      -356,
+      -216
      ],
      0,
-     -35,
+     38,
      4
     ]
    ]
@@ -8671,22 +9943,22 @@
    ],
    "text": [
     [
-     "Set the model aside.",
+     "Build the next unit on the table.",
      "Press a red axle into the medium motor.",
      "Leave one stud exposed."
     ],
     [
-     "Sett modellen til side.",
+     "Bygg neste del på bordet.",
      "Trykk en rød aksling inn i den mellomstore motoren.",
      "La én enhet stikke ut."
     ],
     [
-     "Отложите модель в сторону.",
+     "Соберите следующий узел на столе.",
      "Вставьте красную ось в средний мотор.",
      "Оставьте один модуль снаружи."
     ],
     [
-     "Lege das Modell zur Seite.",
+     "Baue die nächste Baugruppe auf dem Tisch.",
      "Stecke eine rote Achse in den mittleren Motor.",
      "Lass eine Einheit frei."
     ]
@@ -9100,19 +10372,19 @@
    "text": [
     [
      "Plug a 25 cm cable into the touch sensor for port 3.",
-     "Bring the loose end up past the knob wheel and hold it in front."
+     "Lift lead 3 in front of the black knob wheel, clear of its knobs."
     ],
     [
      "Koble en 25 cm kabel til trykksensoren for port 3.",
-     "Før den frie enden opp forbi knotthjulet og hold den foran."
+     "Løft kabel 3 foran det svarte knotthjulet, unna knottene."
     ],
     [
      "Подключите кабель 25 см к датчику касания для порта 3.",
-     "Поднимите свободный конец мимо кулачкового колеса и держите спереди."
+     "Поднимите кабель 3 перед чёрным кулачковым колесом, не касаясь выступов."
     ],
     [
      "Stecke ein 25 cm langes Kabel für Anschluss 3 in den Berührungssensor.",
-     "Führe das freie Ende am Knopfrad vorbei nach oben und halte es vorne."
+     "Hebe Kabel 3 vor dem schwarzen Knopfrad an und halte es von den Nocken fern."
     ]
    ],
    "pull": [],
@@ -9136,12 +10408,12 @@
     [
      "3",
      [
-      8,
-      -264,
-      237
+      168,
+      -422,
+      -207
      ],
      0,
-     -35,
+     38,
      901
     ]
    ]
@@ -9156,19 +10428,23 @@
    ],
    "text": [
     [
-     "Hold both leads above the drive motors, clear of the knob wheel.",
+     "Your helper steadies the motor case with one hand and holds lead 2 up with the other.",
+     "Bring lead 3 up beside 2, clear of the knob wheel.",
      "Seat the four corner pins in the grey L beams."
     ],
     [
-     "Hold begge kablene over drivmotorene, unna knotthjulet.",
+     "Hjelperen holder motorhuset med én hånd og kabel 2 opp med den andre.",
+     "Før kabel 3 opp ved siden av 2, unna knotthjulet.",
      "Trykk de fire hjørnepinnene inn i de grå L-bjelkene."
     ],
     [
-     "Держите оба кабеля над ходовыми моторами, в стороне от кулачкового колеса.",
+     "Пусть помощник одной рукой держит корпус мотора, а другой поднимает кабель 2.",
+     "Проведите кабель 3 вверх рядом с кабелем 2, в стороне от кулачкового колеса.",
      "Вставьте четыре угловых штифта в серые Г-образные балки."
     ],
     [
-     "Halte beide Kabel über den Antriebsmotoren vom Knopfrad fern.",
+     "Dein Helfer hält mit einer Hand das Motorgehäuse fest und mit der anderen Kabel 2 hoch.",
+     "Führe Kabel 3 neben Kabel 2 hoch, weg vom Knopfrad.",
      "Drücke die vier Eckstifte in die grauen L-Balken."
     ]
    ],
@@ -9377,16 +10653,24 @@
    ],
    "text": [
     [
-     "Add both light grey blocks, three holes facing down."
+     "Add both light grey blocks, three holes facing down.",
+     "Before fitting the axle, have your helper hold 2 and 3 straight up together over the gyro.",
+     "Keep both leads between the black pins and the knob wheel."
     ],
     [
-     "Sett på begge lysegrå klossene med de tre hullene ned."
+     "Sett på begge lysegrå klossene med de tre hullene ned.",
+     "Før du setter på akslingen, be hjelperen holde 2 og 3 samlet rett opp over gyrosensoren.",
+     "Hold begge kablene mellom de svarte pinnene og knotthjulet."
     ],
     [
-     "Наденьте светло-серые блоки тремя отверстиями вниз."
+     "Наденьте светло-серые блоки тремя отверстиями вниз.",
+     "Перед установкой оси попросите помощника держать кабели 2 и 3 вместе вертикально над гиродатчиком.",
+     "Оба кабеля должны быть между чёрными штифтами и кулачковым колесом."
     ],
     [
-     "Stecke beide hellgrauen Blöcke mit den drei Löchern nach unten auf."
+     "Stecke beide hellgrauen Blöcke mit den drei Löchern nach unten auf.",
+     "Vor dem Einbau der Achse hält dein Helfer 2 und 3 zusammen senkrecht über dem Gyrosensor.",
+     "Beide Kabel bleiben zwischen den schwarzen Stiften und dem Knopfrad."
     ]
    ],
    "pull": [
@@ -9428,16 +10712,24 @@
    ],
    "text": [
     [
-     "Press both grey blocks onto the black and blue pins."
+     "Lower the axle in front of the raised leads.",
+     "Press both grey blocks onto the black and blue pins.",
+     "Check that neither cable is trapped."
     ],
     [
-     "Trykk begge grå klossene på de svarte og blå pinnene."
+     "Senk akslingen foran de løftede kablene.",
+     "Trykk begge grå klossene på de svarte og blå pinnene.",
+     "Sjekk at ingen av kablene er i klem."
     ],
     [
-     "Наденьте оба серых блока на чёрные и синие штифты."
+     "Опустите ось перед поднятыми кабелями.",
+     "Наденьте оба серых блока на чёрные и синие штифты.",
+     "Проверьте, что оба кабеля свободны."
     ],
     [
-     "Drücke beide grauen Blöcke auf die schwarzen und blauen Stifte."
+     "Senke die Achse vor den hochgehaltenen Kabeln ab.",
+     "Drücke beide grauen Blöcke auf die schwarzen und blauen Stifte.",
+     "Prüfe, ob beide Kabel frei sind."
     ]
    ],
    "pull": [
@@ -9531,16 +10823,24 @@
    ],
    "text": [
     [
-     "Fit a black pin in each end of the blue beam."
+     "Fit a black pin in each end of the blue beam.",
+     "Bring 2 and 3 forwards over the axle, between the dark blocks.",
+     "Your helper holds them up behind the two grey pins."
     ],
     [
-     "Sett en svart pinne i hver ende av den blå bjelken."
+     "Sett en svart pinne i hver ende av den blå bjelken.",
+     "Før 2 og 3 frem over akslingen mellom de mørke klossene.",
+     "Hjelperen holder dem opp bak de to grå pinnene."
     ],
     [
-     "Вставьте по чёрному штифту в концы синей балки."
+     "Вставьте по чёрному штифту в концы синей балки.",
+     "Проведите кабели 2 и 3 вперёд над осью между тёмными блоками.",
+     "Пусть помощник держит их поднятыми за двумя серыми штифтами."
     ],
     [
-     "Stecke einen schwarzen Stift in jedes Ende des blauen Balkens."
+     "Stecke einen schwarzen Stift in jedes Ende des blauen Balkens.",
+     "Führe 2 und 3 zwischen den dunklen Blöcken über die Achse nach vorn.",
+     "Dein Helfer hält sie hinter den beiden grauen Stiften hoch."
     ]
    ],
    "pull": [
@@ -9578,15 +10878,19 @@
    ],
    "text": [
     [
+     "Keep 2 and 3 low between the blocks, under the blue beam.",
      "Press the pins into the top holes of the dark blocks."
     ],
     [
+     "Hold 2 og 3 nede mellom klossene, under den blå bjelken.",
      "Trykk pinnene inn i de øverste hullene i de mørke klossene."
     ],
     [
+     "Уложите кабели 2 и 3 между блоками под синей балкой.",
      "Вставьте штифты в верхние отверстия тёмных блоков."
     ],
     [
+     "Halte 2 und 3 zwischen den Blöcken unter dem blauen Balken.",
      "Drücke die Stifte in die oberen Löcher der dunklen Blöcke."
     ]
    ],
@@ -9673,15 +10977,19 @@
    ],
    "text": [
     [
+     "Keep the free ends up by the blue beam, away from both grey pins.",
      "Press the tread link onto the two grey pins, hinge forward."
     ],
     [
+     "Hold de løse endene oppe ved den blå bjelken, unna begge de grå pinnene.",
      "Trykk belteleddet på de to grå pinnene med hengslet frem."
     ],
     [
+     "Держите свободные концы вверху у синей балки, подальше от серых штифтов.",
      "Наденьте звено гусеницы на два серых штифта шарниром вперёд."
     ],
     [
+     "Halte die freien Enden am blauen Balken hoch, weg von den grauen Stiften.",
      "Drücke das Kettenglied mit dem Gelenk nach vorne auf die zwei grauen Stifte."
     ]
    ],
@@ -9754,26 +11062,30 @@
     147
    ],
    "eye": [
-    0.6,
-    -0.6,
-    1.0
+    0.82,
+    -0.54,
+    0.48
    ],
    "text": [
     [
-     "Clip the second link onto the first.",
-     "Fold it down to guide the cables."
+     "Keep 2 and 3 up as you clip on the second link and fold it down.",
+     "Swing both ends forward high over the hinge.",
+     "Drape them over the links, clear of the joint and the tyres."
     ],
     [
-     "Klikk det andre leddet på det første.",
-     "Brett det ned som kabelfører."
+     "Hold 2 og 3 oppe mens du klikker på det andre leddet og bretter det ned.",
+     "Før begge endene frem i en høy bue over hengslet.",
+     "Legg dem over leddene, unna hengslet og dekkene."
     ],
     [
-     "Защёлкните второе звено на первом.",
-     "Отогните его вниз для укладки кабелей."
+     "Удерживая кабели 2 и 3 вверху, защёлкните второе звено и отогните его вниз.",
+     "Перенесите оба конца вперёд по высокой дуге над шарниром.",
+     "Уложите их поверх звеньев, не задевая шарнир и шины."
     ],
     [
-     "Klipse das zweite Glied an das erste.",
-     "Klappe es als Kabelführung nach unten."
+     "Halte 2 und 3 hoch, während du das zweite Glied anklipst und nach unten klappst.",
+     "Schwenke beide Enden in einem hohen Bogen über das Gelenk nach vorn.",
+     "Lege sie über die Glieder, weg von Gelenk und Reifen."
     ]
    ],
    "pull": [
@@ -9841,14 +11153,14 @@
    "arrows": [
     [
      [
-      0.0,
-      -228.0,
-      216.0
+      0,
+      -244,
+      212
      ],
      [
-      0.0,
-      -232.0,
-      136.0
+      0,
+      -244,
+      117
      ]
     ]
    ]
@@ -10030,22 +11342,22 @@
     [
      "Fit the unit onto the black pin and long axle.",
      "Turn the side wheel so its knobs enter the gaps of the middle wheel.",
-     "Check that the side wheel turns with the middle wheel."
+     "Check the wheels turn together without touching 2 or 3."
     ],
     [
      "Sett enheten på den svarte pinnen og den lange akslingen.",
      "Drei sidehjulet så knottene går inn mellom knottene på midthjulet.",
-     "Sjekk at sidehjulet dreier med midthjulet."
+     "Sjekk at hjulene dreier sammen uten å berøre 2 eller 3."
     ],
     [
      "Установите узел на чёрный штифт и длинную ось.",
      "Поверните боковую шестерню выступами между выступами средней.",
-     "Проверьте, что боковая шестерня вращается вместе со средней."
+     "Проверьте, что колёса вращаются вместе и не задевают кабели 2 и 3."
     ],
     [
      "Stecke die Einheit auf den schwarzen Stift und die lange Achse.",
      "Drehe das Seitenrad, bis seine Knöpfe in die Lücken des mittleren Rads greifen.",
-     "Prüfe, ob sich das Seitenrad mit dem mittleren Rad dreht."
+     "Prüfe, ob sich die Räder zusammen drehen, ohne 2 oder 3 zu berühren."
     ]
    ],
    "pull": [
@@ -10302,22 +11614,22 @@
     [
      "Fit the unit onto the black pin and long axle.",
      "Turn the side wheel so its knobs enter the gaps of the middle wheel.",
-     "Check that the side wheel turns with the middle wheel."
+     "Check the wheels turn together without touching 2 or 3."
     ],
     [
      "Sett enheten på den svarte pinnen og den lange akslingen.",
      "Drei sidehjulet så knottene går inn mellom knottene på midthjulet.",
-     "Sjekk at sidehjulet dreier med midthjulet."
+     "Sjekk at hjulene dreier sammen uten å berøre 2 eller 3."
     ],
     [
      "Установите узел на чёрный штифт и длинную ось.",
      "Поверните боковую шестерню выступами между выступами средней.",
-     "Проверьте, что боковая шестерня вращается вместе со средней."
+     "Проверьте, что колёса вращаются вместе и не задевают кабели 2 и 3."
     ],
     [
      "Stecke die Einheit auf den schwarzen Stift und die lange Achse.",
      "Drehe das Seitenrad, bis seine Knöpfe in die Lücken des mittleren Rads greifen.",
-     "Prüfe, ob sich das Seitenrad mit dem mittleren Rad dreht."
+     "Prüfe, ob sich die Räder zusammen drehen, ohne 2 oder 3 zu berühren."
     ]
    ],
    "pull": [
@@ -11027,19 +12339,23 @@
    "text": [
     [
      "Plug a 25 cm lead for A into the right motor by the yellow beam.",
-     "Take the cable up inside the post, then hold its end behind the post."
+     "Guide A up inside the post.",
+     "Have your helper hold it high behind the post."
     ],
     [
      "Koble en 25 cm kabel for A til høyre motor ved den gule bjelken.",
-     "Før kabelen opp på innsiden av støtten og hold enden bak støtten."
+     "Før A opp på innsiden av stolpen.",
+     "Be hjelperen holde kabelen høyt bak stolpen."
     ],
     [
      "Подключите кабель 25 см для порта A к правому мотору у жёлтой балки.",
-     "Проведите кабель вверх с внутренней стороны стойки и держите конец за ней."
+     "Проведите кабель A вверх с внутренней стороны стойки.",
+     "Пусть помощник держит кабель высоко позади стойки."
     ],
     [
      "Stecke das 25-cm-Kabel für A in den rechten Motor am gelben Balken.",
-     "Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
+     "Führe A innen am Pfosten hoch.",
+     "Dein Helfer hält das Kabel hoch hinter dem Pfosten."
     ]
    ],
    "pull": [],
@@ -11100,12 +12416,12 @@
     [
      "A",
      [
-      -170,
-      -450,
-      -167
+      -205,
+      -373,
+      -130
      ],
      0,
-     -35,
+     38,
      901
     ]
    ]
@@ -11229,15 +12545,19 @@
    ],
    "text": [
     [
+     "Keep A inside the post, away from the upper hole.",
      "Fit the lower cross hole onto the long axle and the upper pin into the upright."
     ],
     [
+     "Hold A innenfor stolpen, unna det øvre hullet.",
      "Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen."
     ],
     [
+     "Держите кабель A с внутренней стороны стойки, подальше от верхнего отверстия.",
      "Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку."
     ],
     [
+     "Halte A innen am Pfosten, weg vom oberen Loch.",
      "Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze."
     ]
    ],
@@ -11454,20 +12774,24 @@
    ],
    "text": [
     [
+     "Keep A raised above both bars.",
      "Press both bars into the outer holes of the black T.",
-     "Leave them parallel."
+     "Drape A over both red collars by the post and down behind the motor."
     ],
     [
+     "Hold A oppe over begge stengene.",
      "Trykk begge stengene inn i ytterhullene på den svarte T-bjelken.",
-     "Hold dem parallelle."
+     "Legg A over begge de røde kragene ved stolpen og ned bak motoren."
     ],
     [
+     "Держите кабель A над обеими перекладинами.",
      "Вставьте обе перекладины в крайние отверстия чёрной Т-балки.",
-     "Они должны быть параллельны."
+     "Перекиньте кабель A через оба красных буртика у стойки и опустите его за мотором."
     ],
     [
+     "Halte A hoch über beiden Stangen.",
      "Drücke beide Stangen in die äußeren Löcher des schwarzen T.",
-     "Halte sie parallel."
+     "Lege A über beide roten Kragen am Pfosten und lass das Ende hinter dem Motor hängen."
     ]
    ],
    "pull": [
@@ -11822,19 +13146,23 @@
    "text": [
     [
      "Plug a 25 cm lead for D into the left motor by the gyro.",
-     "Take the cable up inside the post, then hold its end behind the post."
+     "Guide D up inside the new post and over both red collars by it.",
+     "Let the end hang behind the motor."
     ],
     [
      "Koble en 25 cm kabel for D til venstre motor ved gyrosensoren.",
-     "Før kabelen opp på innsiden av støtten og hold enden bak støtten."
+     "Før D opp på innsiden av den nye stolpen og over begge de røde kragene ved den.",
+     "La enden henge bak motoren."
     ],
     [
      "Подключите кабель 25 см для порта D к левому мотору у гироскопа.",
-     "Проведите кабель вверх с внутренней стороны стойки и держите конец за ней."
+     "Проведите кабель D вверх с внутренней стороны новой стойки и поверх обоих красных буртиков у неё.",
+     "Оставьте конец свисать за мотором."
     ],
     [
      "Stecke das 25-cm-Kabel für D in den linken Motor am Gyrosensor.",
-     "Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
+     "Führe D innen am neuen Pfosten hoch und über die beiden roten Kragen daneben.",
+     "Lass das Ende hinter dem Motor hängen."
     ]
    ],
    "pull": [],
@@ -11889,15 +13217,15 @@
     48
    ],
    "routes": [
-    "D-free"
+    "D-rest"
    ],
    "tags": [
     [
      "D",
      [
-      170,
-      -450,
-      -167
+      96,
+      -66,
+      -245
      ],
      0,
      -35,
@@ -12024,15 +13352,19 @@
    ],
    "text": [
     [
+     "Keep D inside the post, away from the upper hole.",
      "Fit the lower cross hole onto the long axle and the upper pin into the upright."
     ],
     [
+     "Hold D innenfor stolpen, unna det øvre hullet.",
      "Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen."
     ],
     [
+     "Держите кабель D с внутренней стороны стойки, подальше от верхнего отверстия.",
      "Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку."
     ],
     [
+     "Halte D innen am Pfosten, weg vom oberen Loch.",
      "Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze."
     ]
    ],
@@ -12318,24 +13650,24 @@
    ],
    "text": [
     [
-     "Press the white L onto both pins.",
-     "Its own pin points inwards.",
-     "Hold the rear sensor housing on the stand’s black block, red beams towards the wheels."
+     "Press the white L onto both pins with its own pin pointing inwards.",
+     "Slide the stand’s black block under the rear sensor housing, red beams towards the wheels.",
+     "Your helper keeps the robot upright on the stand while you prepare the EV3."
     ],
     [
-     "Trykk den hvite L-bjelken på begge pinnene.",
-     "Den nye pinnen peker innover.",
-     "Hold huset til den bakre sensoren på stativets svarte kloss med de røde bjelkene mot hjulene."
+     "Trykk den hvite L-bjelken på begge pinnene med sin egen pinne vendt innover.",
+     "Skyv den svarte klossen på stativet under det bakre sensorhuset, med røde bjelker mot hjulene.",
+     "Hjelperen holder roboten oppreist på stativet mens du gjør klar EV3."
     ],
     [
-     "Наденьте белый уголок на оба штифта.",
-     "Новый штифт смотрит внутрь.",
-     "Придерживайте корпус заднего датчика на чёрном блоке подставки, направив красные балки к колёсам."
+     "Наденьте белый уголок на оба штифта, направив его штифт внутрь.",
+     "Подведите чёрный блок подставки под корпус заднего датчика, красными балками к колёсам.",
+     "Пока вы готовите EV3, помощник держит робота вертикально на подставке."
     ],
     [
-     "Drücke den weißen Winkel auf beide Stifte.",
-     "Sein eigener Stift zeigt nach innen.",
-     "Halte das hintere Sensorgehäuse auf dem schwarzen Block des Ständers, die roten Balken zu den Rädern."
+     "Drücke den weißen Winkel mit seinem Stift nach innen auf beide Stifte.",
+     "Schiebe den schwarzen Block des Ständers unter das hintere Sensorgehäuse, die roten Balken zu den Rädern.",
+     "Dein Helfer hält den Roboter auf dem Ständer aufrecht, während du den EV3 vorbereitest."
     ]
    ],
    "pull": [
@@ -12578,22 +13910,22 @@
    ],
    "text": [
     [
-     "Keep the robot steady on the stand.",
+     "Your helper holds the robot steady on the stand.",
      "Slide the EV3 onto both pins with the buttons towards the wheels.",
      "Stop and free any cable that catches, especially under the battery."
     ],
     [
-     "Hold roboten stødig på stativet.",
+     "Hjelperen holder roboten stødig på stativet.",
      "Skyv EV3 inn på begge pinnene med tastene mot hjulene.",
      "Stopp og løsne kabler som kommer i klem, særlig under batteriet."
     ],
     [
-     "Придерживайте робота на подставке.",
+     "Пусть помощник придерживает робота на подставке.",
      "Надвиньте EV3 на оба штифта кнопками к колёсам.",
      "Остановитесь и освободите зацепившийся кабель, особенно под аккумулятором."
     ],
     [
-     "Halte den Roboter auf dem Ständer fest.",
+     "Dein Helfer hält den Roboter auf dem Ständer fest.",
      "Schiebe den EV3 mit den Tasten zu den Rädern auf beide Stifte.",
      "Halte an und befreie eingeklemmte Kabel, besonders unter dem Akku."
     ]
@@ -12876,22 +14208,22 @@
     [
      "Press the white L onto the three pins.",
      "Check the EV3 sits firmly on both sides.",
-     "Keep hold of the robot and set the stand aside."
+     "Remove the stand while your helper holds the robot upright by a motor case."
     ],
     [
      "Trykk den hvite L-bjelken på de tre pinnene.",
      "Sjekk at EV3 sitter fast på begge sider.",
-     "Hold fast i roboten og sett stativet til side."
+     "Ta bort stativet mens hjelperen holder roboten oppreist i et motorhus."
     ],
     [
      "Наденьте белый уголок на три штифта.",
      "Проверьте крепление EV3 с обеих сторон.",
-     "Продолжайте придерживать робота и отставьте подставку."
+     "Уберите подставку, пока помощник держит робота вертикально за корпус мотора."
     ],
     [
      "Drücke den weißen Winkel auf die drei Stifte.",
      "Prüfe den festen Sitz des EV3 auf beiden Seiten.",
-     "Halte den Roboter weiter fest und stelle den Ständer beiseite."
+     "Nimm den Ständer weg, während dein Helfer den Roboter am Motorgehäuse aufrecht hält."
     ]
    ],
    "pull": [
@@ -12921,22 +14253,22 @@
    ],
    "text": [
     [
-     "Start a shoulder on the table.",
+     "Build the shoulder on the table while your helper steadies the robot.",
      "Insert two black pins from inside the frame.",
      "Leave the rear hole free for the red pin until the frame is on the robot."
     ],
     [
-     "Start på en skulder på bordet.",
+     "Bygg skulderen på bordet mens hjelperen holder roboten stødig.",
      "Sett inn to svarte pinner fra innsiden av rammen.",
      "La det bakre hullet til den røde pinnen stå åpent til rammen sitter på roboten."
     ],
     [
-     "Соберите плечо на столе.",
+     "Соберите плечо на столе, пока помощник придерживает робота.",
      "Вставьте два чёрных штифта изнутри рамы.",
      "Оставьте заднее отверстие для красного штифта свободным до установки рамы на робота."
     ],
     [
-     "Beginne eine Schulter auf dem Tisch.",
+     "Baue die Schulter auf dem Tisch, während dein Helfer den Roboter festhält.",
      "Stecke zwei schwarze Stifte von innen in den Rahmen.",
      "Lass das hintere Loch für den roten Stift frei, bis der Rahmen am Roboter sitzt."
     ]
@@ -14618,19 +15950,23 @@
    "text": [
     [
      "Connect the 35 cm lead from 1 to the sensor.",
-     "Leave a loop behind the arm, clear of the wheel."
+     "Leave a loop behind the arm, clear of the wheel.",
+     "Gently move the arm a little. The cable should stay slack."
     ],
     [
      "Koble kabelen på 35 cm fra 1 til sensoren.",
-     "La en løkke ligge bak armen, unna hjulet."
+     "La en løkke ligge bak armen, unna hjulet.",
+     "Beveg armen litt og forsiktig. Kabelen skal være slakk."
     ],
     [
      "Подключите кабель 35 см от порта 1 к датчику.",
-     "Оставьте петлю позади руки подальше от колеса."
+     "Оставьте петлю позади руки подальше от колеса.",
+     "Слегка покачайте руку. Кабель не должен натягиваться."
     ],
     [
      "Verbinde das 35 cm lange Kabel von 1 mit dem Sensor.",
-     "Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern."
+     "Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern.",
+     "Bewege den Arm vorsichtig ein wenig. Das Kabel muss locker bleiben."
     ]
    ],
    "pull": [],
@@ -14715,22 +16051,22 @@
    ],
    "text": [
     [
-     "Start a shoulder on the table.",
+     "Build the shoulder on the table while your helper steadies the robot.",
      "Insert two black pins from inside the frame.",
      "Leave the rear hole free for the red pin until the frame is on the robot."
     ],
     [
-     "Start på en skulder på bordet.",
+     "Bygg skulderen på bordet mens hjelperen holder roboten stødig.",
      "Sett inn to svarte pinner fra innsiden av rammen.",
      "La det bakre hullet til den røde pinnen stå åpent til rammen sitter på roboten."
     ],
     [
-     "Соберите плечо на столе.",
+     "Соберите плечо на столе, пока помощник придерживает робота.",
      "Вставьте два чёрных штифта изнутри рамы.",
      "Оставьте заднее отверстие для красного штифта свободным до установки рамы на робота."
     ],
     [
-     "Beginne eine Schulter auf dem Tisch.",
+     "Baue die Schulter auf dem Tisch, während dein Helfer den Roboter festhält.",
      "Stecke zwei schwarze Stifte von innen in den Rahmen.",
      "Lass das hintere Loch für den roten Stift frei, bis der Rahmen am Roboter sitzt."
     ]
@@ -16412,19 +17748,23 @@
    "text": [
     [
      "Connect the 35 cm lead from 4 to the sensor.",
-     "Leave a loop behind the arm, clear of the wheel."
+     "Leave a loop behind the arm, clear of the wheel.",
+     "Gently move the arm a little. The cable should stay slack."
     ],
     [
      "Koble kabelen på 35 cm fra 4 til sensoren.",
-     "La en løkke ligge bak armen, unna hjulet."
+     "La en løkke ligge bak armen, unna hjulet.",
+     "Beveg armen litt og forsiktig. Kabelen skal være slakk."
     ],
     [
      "Подключите кабель 35 см от порта 4 к датчику.",
-     "Оставьте петлю позади руки подальше от колеса."
+     "Оставьте петлю позади руки подальше от колеса.",
+     "Слегка покачайте руку. Кабель не должен натягиваться."
     ],
     [
      "Verbinde das 35 cm lange Kabel von 4 mit dem Sensor.",
-     "Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern."
+     "Lass hinter dem Arm eine Schlaufe frei und halte sie vom Rad fern.",
+     "Bewege den Arm vorsichtig ein wenig. Das Kabel muss locker bleiben."
     ]
    ],
    "pull": [],
@@ -16603,19 +17943,23 @@
    ],
    "text": [
     [
-     "Hold the robot upright on a flat table.",
+     "Your helper holds the robot upright on a flat table.",
+     "Keep the loop from C above the stand.",
      "Slide the stand under the touch sensor housing with the red beams towards the wheels."
     ],
     [
-     "Hold roboten loddrett på et flatt bord.",
+     "Hjelperen holder roboten oppreist på et flatt bord.",
+     "Hold løkken fra C over stativet.",
      "Skyv stativet under huset til trykksensoren med de røde bjelkene mot hjulene."
     ],
     [
-     "Держите робота вертикально на ровном столе.",
+     "Пусть помощник держит робота вертикально на ровном столе.",
+     "Держите петлю кабеля C над подставкой.",
      "Подведите подставку под корпус датчика касания красными балками к колёсам."
     ],
     [
-     "Halte den Roboter auf einem ebenen Tisch aufrecht.",
+     "Dein Helfer hält den Roboter auf einem ebenen Tisch aufrecht.",
+     "Halte die Schlaufe von C über dem Ständer.",
      "Schiebe den Ständer unter das Gehäuse des Berührungssensors, die roten Balken zu den Rädern."
     ]
    ],
@@ -16633,6 +17977,9 @@
       -239.0
      ]
     ]
+   ],
+   "routes": [
+    "C"
    ]
   },
   {
@@ -16645,24 +17992,24 @@
    ],
    "text": [
     [
-     "Keep holding the robot with both tyres on the table.",
+     "Hold the robot still with both tyres on the table and the motors off.",
      "Let the housing settle gently onto the black block between the white beams without pressing the red button.",
-     "Hold it still at startup with motors off."
+     "Keep holding at startup. LEGO’s balancing program is a separate exercise."
     ],
     [
-     "Fortsett å holde roboten med begge dekkene på bordet.",
+     "Hold roboten i ro med begge dekkene på bordet og motorene av.",
      "La huset hvile forsiktig på den svarte klossen mellom de hvite bjelkene uten å trykke på den røde knappen.",
-     "Hold roboten i ro ved oppstart med motorene av."
+     "Hold fortsatt fast ved oppstart. Balanseprogrammet fra LEGO er en egen øvelse."
     ],
     [
-     "Продолжайте держать робота обеими шинами на столе.",
+     "Держите робота неподвижно, оба колеса на столе, моторы выключены.",
      "Осторожно опустите корпус на чёрный блок между белыми балками, не нажимая красную кнопку.",
-     "При запуске удерживайте робота неподвижно с выключенными моторами."
+     "Не отпускайте робота при запуске. Балансировка по программе LEGO — отдельное упражнение."
     ],
     [
-     "Halte den Roboter weiter mit beiden Reifen auf dem Tisch.",
+     "Halte den Roboter mit beiden Reifen auf dem Tisch und ausgeschalteten Motoren still.",
      "Lass das Gehäuse vorsichtig auf den schwarzen Block zwischen den weißen Balken sinken, ohne den roten Knopf zu drücken.",
-     "Halte ihn beim Start mit ausgeschalteten Motoren still."
+     "Halte ihn beim Start weiter fest. Das LEGO-Balancierprogramm ist eine eigene Übung."
     ]
    ],
    "pull": [],
@@ -16688,7 +18035,9 @@
   "colour-wrist-axle": 1450,
   "colour-hand-axle": 1450,
   "range-wrist-axle": 1450,
-  "range-hand-axle": 1450
+  "range-hand-axle": 1450,
+  "gear-mount": 980,
+  "gear-pair": 980
  },
  "leadTrays": {
   "gyro-lead": [
@@ -16778,6 +18127,93 @@
    "3": 0,
    "1-rest": 0,
    "4-rest": 0
+  },
+  "cross-mount": {
+   "gyro": 0,
+   "touch": 0
+  },
+  "guide-mount": {
+   "2-lift": 0,
+   "3-lift": 0
+  },
+  "tread-front": {
+   "2-lift": 0,
+   "3-lift": 0
+  },
+  "tread-hinge": {
+   "2-lift": 0,
+   "3-lift": 0
+  },
+  "gear-mount": {
+   "2-rest": 0,
+   "3-rest": 0
+  },
+  "gear-pair": {
+   "2-rest": 0,
+   "3-rest": 0
+  },
+  "rear-mount": {
+   "2-rest": 0,
+   "3-rest": 0
+  },
+  "right-upright": {
+   "2-rest": 0,
+   "3-rest": 0
+  },
+  "right-drive": {
+   "2-rest": 0,
+   "3-rest": 0
+  },
+  "right-slope": {
+   "2-rest": 0,
+   "3-rest": 0,
+   "A-free": 0
+  },
+  "bridge-mount": {
+   "2-rest": 0,
+   "3-rest": 0,
+   "A-free": 0
+  },
+  "left-upright": {
+   "2-rest": 0,
+   "3-rest": 0,
+   "A-rest": 0
+  },
+  "left-drive": {
+   "2-rest": 0,
+   "3-rest": 0,
+   "A-rest": 0
+  },
+  "left-slope": {
+   "2-rest": 0,
+   "3-rest": 0,
+   "A-rest": 0,
+   "D-rest": 0
+  },
+  "left-grey": {
+   "2-rest": 0,
+   "3-rest": 0,
+   "A-rest": 0,
+   "D-rest": 0
+  },
+  "left-cover": {
+   "2-rest": 0,
+   "3-rest": 0,
+   "A-rest": 0,
+   "D-rest": 0
+  }
+ },
+ "closeViews": {
+  "tread-hinge": {
+   "centre": [
+    0,
+    -248,
+    126
+   ],
+   "span": [
+    180,
+    106
+   ]
   }
  }
 }

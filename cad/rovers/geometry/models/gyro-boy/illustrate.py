@@ -67,6 +67,11 @@ def placement(line):
     return Path(name).stem, int(fields[1]), transform
 
 
+def window(spec, eye):
+    centre = (draw.camera(eye) @ spec['centre'])[:2]
+    return centre - spec['span'], centre + spec['span']
+
+
 def section(spec, parts, dest, plan):
     """Section through the final seated axle, or a pair of contrasting rim views."""
     size = (860, 388)
@@ -88,6 +93,20 @@ def section(spec, parts, dest, plan):
             image = draw.step(dest, None, [parts[k] for k in keys], [], spec['eye'],
                               boxparts=[], cables=[(wire['points'], wire['colour'])],
                               focus=(middle-span, middle+span), W=850, H=550)
+        size = image.size
+    elif spec['type'] in ('handling', 'grip'):
+        # A loose table build may share the step with a change of grip on the chassis.
+        # Show the chassis just before the join, without the approaching assembly.
+        draw.coloured.cache_clear()
+        leads = [plan['routes'][k] for k in spec.get('routes', [])]
+        focus = window(spec, spec['eye']) if 'centre' in spec else None
+        highlight = spec.get('seated', [])
+        seated = [(*parts[k], np.zeros(3)) for k in highlight]
+        earlier = [parts[k] for k in spec['parts'] if k not in highlight]
+        image = draw.step(dest, None, earlier, seated,
+                          spec['eye'], boxparts=[], W=920, H=720, focus=focus,
+                          cables=[(r['points'], r['colour']) for r in leads],
+                          tags=spec.get('tags', []))
         size = image.size
     elif spec['type'] in ('support', 'drape'):
         draw.coloured.cache_clear()
@@ -262,12 +281,18 @@ def render(folder, numbers):
             options['cables'] = [(r['points'], r['colour']) for r in routes]
         if muted := plan['mutedRoutes'].get(step['id']):
             # Transport an attached lead with its subassembly during a join.
-            draw.PAL[907] = '97acbd'
+            draw.PAL.update({907: '97acbd', 908: 'ea8a84', 909: '79a7dc', 910: 'e5a06d'})
+            # Unnumbered second views reuse cable names across steps.
+            draw.coloured.cache_clear()
             offsets = {k: np.asarray(o) for keys, o in frame.pull for k in keys}
             for route, anchor in muted.items():
                 offset = offsets[anchor] if anchor else np.zeros(3)
                 line = (np.array(plan['routes'][route]['points']) + offset).tolist()
-                options.setdefault('cables', []).append((line, 907))
+                colour = 907
+                if route in ('gyro', 'touch', '2-lift', '3-lift', 'A-free', 'A-rest', 'D-rest',
+                             '2-rest', '3-rest') and step['id'] not in ('seat-ev3', 'drive-ports'):
+                    colour = {4: 908, 901: 909, 902: 910}[plan['routes'][route]['colour']]
+                options.setdefault('cables', []).append((line, colour))
         options['tags'] = step.get('tags', [])
         moving = None
         if step['id'] in plan['localJoints']:
@@ -289,6 +314,12 @@ def render(folder, numbers):
             picture.paste(chassis)
             picture.paste(brick, (690, 154))
             ImageDraw.Draw(picture).line((684, 148, 684, 841), fill=(201, 216, 229), width=3)
+        elif close := plan['closeViews'].get(step['id']):
+            # The tread hinge clips onto a lip rather than into a hole.
+            # Keep the lip and raised leads large while the free ends remain aloft.
+            items = [(*part, np.array(offset)) for group, offset in groups for part in group]
+            picture = draw.step(dest, n, prior, items, step['eye'],
+                                focus=window(close, step['eye']), arrows=step['arrows'], **options)
         elif groups:
             scale = draw.SMALL
             try:
