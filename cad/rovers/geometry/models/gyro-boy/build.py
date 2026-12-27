@@ -2,7 +2,10 @@
 from math import dist
 from pathlib import Path
 
-import layout
+import sys
+sys.path[:0] = [str(Path(__file__).resolve().parents[i]) for i in (1, 4)]
+from step_plan import load
+import home_steps
 from home_steps import Build
 
 MANUAL = ("https://assets.education.lego.com/v3/assets/blt293eea581807678a/"
@@ -13,33 +16,6 @@ INTRO = ("Start with loose parts from 45544 and its rechargeable pack. Reserve f
          "Build the separate stand first. New parts appear in colour, earlier parts in pale grey. "
          "Each list gives LDraw IDs. L counts holes on a beam or studs along an axle. "
          "Follow each linked LEGO drawing for the insertion order and cable paths.")
-
-
-class GyroBoy(Build):
-    def __init__(self):
-        super().__init__(__file__, kit=45544, title="Gyro Boy", manual=MANUAL, intro=INTRO)
-        self.script = {}
-        title = None
-        lines = Path(__file__).with_name("instructions.txt").read_text(encoding="utf8").splitlines()
-        for line in lines:
-            if not line:
-                continue
-            if line.startswith("# "):
-                title = line[2:]
-            else:
-                number, pages, text = line.split(" ", 2)
-                if int(number) != len(self.script) + 1:
-                    raise ValueError(line)
-                self.script[int(number)] = title, pages, text
-                title = None
-
-    def stage(self, number, eye, start=1):
-        if number != len(self.pages) + 1:
-            raise ValueError(number)
-        title, pages, text = self.script[number]
-        if title:
-            self.chapter(title)
-        self.step(pages, text, eye=eye, start=start)
 
 
 def check_fasteners(rows):
@@ -59,8 +35,8 @@ def check_fasteners(rows):
         if part not in lengths:
             continue
         length = lengths[part]
-        centre = layout.V(*map(float, fields[2:5])) * .05
-        axis = layout.V(*map(float, fields[5:14:3]))
+        centre = home_steps.Vec(*map(float, fields[2:5])) * .05
+        axis = home_steps.Vec(*map(float, fields[5:14:3]))
         for k in range(length):
             pos = centre + axis * (k - (length - 1) / 2)
             for old, index, other, direction in points:
@@ -80,11 +56,19 @@ def check_fasteners(rows):
 
 
 def main():
-    book = GyroBoy()
-    for assemble in (layout.stand, layout.drive, layout.gyro, layout.motor, layout.head, layout.arms):
-        assemble(book)
-    if len(book.pages) != len(book.script):
-        raise ValueError("Unexpected number of stages")
+    plan, rows, frames = load(Path(__file__).parent)
+    book = Build(__file__, kit=45544, title="Gyro Boy", manual=MANUAL, intro=INTRO)
+    for number, frame in enumerate(frames, 1):
+        step = frame.step
+        key = step["id"]
+        if key in plan["chapters"]:
+            book.chapter("|".join(plan["chapters"][key]))
+        first = next((i for i, f in enumerate(frames, 1)
+                      if f.step["refs"][0] not in step.get("away", [])))
+        book.step(plan["pages"][key], "|".join(t[0] for t in step["text"]),
+                  eye=step["eye"], start=first)
+        for i in step["refs"]:
+            book.rows.extend([f"0 !BRICKSTUDIO ID {i}", rows[i]])
     check_fasteners(book.rows)
     book.finish()
     from checks import verify
