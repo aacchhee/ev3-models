@@ -1,5 +1,11 @@
 """Building-step drawings: pale placed parts, pulled-out new parts, green arrows, counted parts box."""
 
+from pathlib import Path
+import sys
+
+sys.path.append(str(Path(__file__).resolve().parents[3] / 'tools'))
+import socket_marks
+
 import numpy as np
 import assembly as g
 import open3d as o3d
@@ -392,6 +398,10 @@ def step(
                 )
             )
         )
+        if hole.arm is not None:
+            points = [tuple(P(point) * k) for point in socket_marks.cross_outline(c0, n, hole.arm)]
+            def mark(pen):
+                socket_marks.draw_cross(pen, points, GREEN, int(max(3, 1.1 * s) * k))
         seen[hole] = max(seen[hole], layer(mark, zf, lambda Y, X: np.ones(Y.shape, bool), 0.35))
     step.scale = s
     step.busy = NW.copy()
@@ -469,36 +479,8 @@ from sight import Sight, plan
 from sight import tips
 
 
-def lines_(part):
-    """hole lines of a part: holes on one line are one place for a pin"""
-    L = []
-    for a, b in g.lib.holes(part + ".dat"):
-        a, b = np.array(a, float), np.array(b, float)
-        u = (b - a) / np.linalg.norm(b - a)
-        if not any(abs(u @ v) > 0.999 and np.linalg.norm(np.cross(a - c, v)) < 1 for c, v in L):
-            L.append((a, u))
-    return L
-
-
 def marks(rows, sh):
-    """rings on every hole that takes a part in this step, at both mouths. None where every hole of the part is used: nothing can go wrong there."""
-    J = []
-    used = {}
-    for i, h, ax, _, so in _p.joints(g.lib, rows):
-        if np.linalg.norm(sh[i] - sh[h]) < 0.1:
-            continue
-        a, b = (np.array(x) + sh[h] for x in so)
-        u = (b - a) / np.linalg.norm(b - a)
-        J.append((h, a, b, u))
-        L = used.setdefault(h, [])
-        if not any(abs(u @ v) > 0.999 and np.linalg.norm(np.cross(a - c, v)) < 1 for c, v in L):
-            L.append((a, u))
-    out = []
-    for h, a, b, u in J:
-        if len(used[h]) < len(lines_(rows[h][0])):
-            at = (h, rows[h][0], tuple(((a + b) / 2).round().tolist()))
-            out += [(a, -u, at), (b, u, at)]
-    return out
+    return socket_marks.marks(g.lib, rows, sh, _p.joints(g.lib, rows))
 
 
 REPORT = {}

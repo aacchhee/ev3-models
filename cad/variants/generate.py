@@ -35,7 +35,25 @@ def check_counts(steps, lines):
 
 
 def sugo_files(guide):
-    from design import FULL, FLAG, SECOND
+    from design import CW, FAX, FULL, FLAG, SECOND, SPIN2
+    from assembly import lib
+    from pull import joints
+    import numpy as np
+
+    # The support pin goes through the outermost motor hole away from the 13L beam.
+    # Check the actual LDraw joint and the final seating of the axle in the drive socket.
+    beam, motor = CW[2], CW[-1]
+    parts = [motor, *SPIN2, beam, *FAX]
+    rows = [[key, colour, m[:3, 3], m[:3, :3]] for key, colour, m in parts]
+    sockets = {(m, h): np.asarray(ends) for m, h, _, _, ends in joints(lib, rows)}
+    if not {(1, 0), (3, 0), (3, 2)}.issubset(sockets):
+        raise ValueError("Check motor support and the flag axle path through the beam into the hub")
+    if not np.isclose(abs(beam[2][0, 3] - sockets[1, 0][:, 0].mean()), 80):
+        raise ValueError("The support pin belongs four studs from the long beam")
+    # The 5L axle seats through the entire drive socket, not just the beam.
+    endpoints = lib.pin_axis(FAX[0][0] + ".dat") @ FAX[0][2][:3, :3].T + FAX[0][2][:3, 3]
+    if abs(endpoints[:, 0].min() - sockets[3, 0][:, 0].min()) > 1.5:
+        raise ValueError("Check the insertion depth of the flag axle")
 
     def lines(parts):
         for part, color, matrix in parts:

@@ -69,6 +69,38 @@ CABD = [
 ]
 
 
+def motor_depth(width=508, height=196):
+    """Side view parallel to the floor, cut through the axle centre."""
+    from PIL import ImageFilter
+    motor, beam = CW[-1], CW[2]
+    eye, up = (0, 0, -1), (0, -1, 0)
+    scale = 2.34
+    centre = FAX[0][2][:3, 3]
+    box = (-32, centre[1] + 11 - height / (2 * scale), scale)
+    items = [(*motor, True), (*beam, False)] + [(*part, True) for part in CW[3:5]]
+    k = 3
+    def view(parts):
+        pixels, mask = raster(parts, eye, width, height, box, k, up)
+        return Image.fromarray(pixels.astype(np.uint8)), mask
+    image, _ = view(items)
+    # Suppress the raster outline that wraps from the motor at the opposite edge.
+    image.paste("white", (width - 3, 0, width, height))
+    # Axle section shown in the final position through the beam and into the drive hub.
+    def section(parts, ink):
+        surface, mask = view(parts)
+        silhouette = Image.fromarray(mask.astype(np.uint8) * 255)
+        image.paste(surface, mask=silhouette.resize(image.size, Image.LANCZOS))
+        edge = mask & ~np.asarray(silhouette.filter(ImageFilter.MinFilter(13)), dtype=bool)
+        stroke = Image.fromarray(edge.astype(np.uint8) * 255).resize(image.size, Image.LANCZOS)
+        image.paste(ink, (0, 0, width, height), stroke)
+    section([(*beam, False)], (64, 75, 84))
+    # The red drive hub is a nested LDraw part, already seated inside the motor.
+    hub = next(m for name, m in g.lib.refs(motor[0] + ".dat") if name == "99543.dat")
+    section([("99543", 4, motor[2] @ hub, True)], (147, 37, 38))
+    section([(*part, True) for part in FAX], (64, 75, 84))
+    return image
+
+
 def build(directory, numbers):
     # The special steps below share intermediate assemblies, but only selected
     # steps need the expensive visibility calculation and rasterisation.
@@ -158,6 +190,19 @@ def build(directory, numbers):
         ev,
         cables=MOTOR + SENS,
     )
+    if 36 in numbers:
+        with Image.open(out + "36.png") as source:
+            page = source.copy()
+        # Show only the seated axle here. The main view identifies the hole.
+        detail = motor_depth()
+        left = page.width - detail.width - 24
+        border = (left - 4, 20, left + detail.width + 4, 24 + detail.height + 4)
+        if page.crop(border).getextrema() != ((255, 255),) * 3:
+            raise ValueError("Step 36 needs room for the axle depth view")
+        page.paste(detail, (left, 24))
+        ImageDraw.Draw(page).rounded_rectangle(border, 12, outline=(120, 200, 165), width=4)
+        page.save(out + "36.png")
+        REPORT[36] = (*REPORT[36], "in main view. Check the seated axle in the side cutaway.")
     auto(
         out + "37.png",
         37,

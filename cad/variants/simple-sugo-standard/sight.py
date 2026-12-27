@@ -1,7 +1,13 @@
 """Can the builder see every hole that takes a new part? Finds a view where they can.
 
 rings: (mouth centre, outward normal, hole id). A hole counts as seen when one of its mouths faces the viewer
-and three quarters of a ring round it are free. A new part counts as seen when half of what it would show alone is free."""
+and three quarters of its circle or cross are visible. A new part counts as seen when half of what it would show alone is free."""
+
+from pathlib import Path
+import sys
+
+sys.path.append(str(Path(__file__).resolve().parents[3] / 'tools'))
+import socket_marks
 
 import numpy as np, open3d as o3d
 
@@ -24,8 +30,11 @@ class Sight:
         )
         self.rings = rings
         R = []
-        for c, n, _ in rings:
+        for c, n, hole in rings:
             n = unit(n)
+            if hole.arm is not None:
+                R.append(socket_marks.cross_samples(c, n, hole.arm))
+                continue
             e1 = unit(np.cross(n, [1, 0, 0] if abs(n[0]) < 0.9 else [0, 1, 0]))
             e2 = np.cross(n, e1)
             a = np.linspace(0, 2 * np.pi, 24, endpoint=False)

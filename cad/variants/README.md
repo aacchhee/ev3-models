@@ -49,6 +49,8 @@ The selector accepts one-based step numbers and inclusive ranges. It checks the 
 
 Review the visibility output, including any hidden attachment or fixed view, and compare every changed image with the reader at phone and desktop widths. Include the inset views. Only copy reviewed assets to the guide folder. Keep any unresolved finding open in the work record. Use a full rebuild when a change affects every step.
 
+In Simple SuGO Standard step 36 the long beam hides the socket of the medium motor in the main view. Keep the green circle on the beam, the cross and circle on the black two-hole liftarm, and one side cutaway with the axle fully seated in the red hub. The visibility report covers the main view, so inspect the cutaway separately. The CAD check verifies both the axle path and the support pin four studs from the long beam. Rebuild with `python cad/variants/generate.py simple-sugo-standard --only 36 --output build/review`.
+
 ## Credits
 
 Compact Maze Rover, Frame Clock, Twin-track Sled and Upright Rover are Brick Studio designs inspired by Fllcasts. Simple SuGO is adapted from [Phil Malone and GEARS](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf), © 2020 EV3Lessons.com. Redrawn by Brick Studio for core set parts under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The drawings use [LDraw.org parts](../../ldraw/AUTHORS.md) under CC BY 2.0 and 4.0.
