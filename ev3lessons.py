@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-from guidance import ClassroomBase, check_wiring
+from guidance import ClassroomBase, Inputs, _value, check_wiring
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, command, brick_method
 from vehicle import TwoWheelVehicle
@@ -11,29 +11,45 @@ from vehicle import TwoWheelVehicle
 class _ModularBase(TwoWheelVehicle):
     """EV3Lessons chassis. Supply measured geometry only for distance and arc commands."""
 
+    tool_motor = "A"
+
     def __init__(self, *, wheel_diameter=None, track_width=None):
         super().__init__("BC", wheel_diameter=wheel_diameter, track_width=track_width)
 
     @command
     def tool(self, degrees):
         """Move the optional front motor by signed motor degrees."""
-        self.motor("A", degrees=travel(degrees, 180), speed=15 if degrees > 0 else -15)
+        self.motor(self.tool_motor, degrees=travel(degrees, 180), speed=15 if degrees > 0 else -15)
 
 
-class Enterprise(ClassroomBase, _ModularBase):
+class _StripeReadings:
+    @_value
+    def left_reflection(self):
+        """Read the downward color sensor at the left edge of the stripe."""
+        return self._colors()[0]
+
+    @_value
+    def right_reflection(self):
+        """Read the downward color sensor at the right edge of the stripe."""
+        return self._colors()[1]
+
+
+class Enterprise(_StripeReadings, ClassroomBase, _ModularBase):
     """EV3Lessons Home build. Proximity is a relative infrared reading."""
 
     range_sensor = "infrared"
 
 
-class Discovery(ClassroomBase, _ModularBase):
+class Discovery(_StripeReadings, ClassroomBase, _ModularBase):
     """EV3Lessons Education build. Ultrasonic distance is measured in mm."""
 
     range_sensor = "ultrasonic"
 
 
-class DroidBot2(_ModularBase):
-    """Mount the two downward sensors on 1 and 3. A is the attachment motor."""
+class DroidBot2(_StripeReadings, Inputs, _ModularBase):
+    """Use both downward color sensors, with an optional attachment motor."""
+
+    sensors = {"color": (1, 3), "gyro": (2,), "ultrasonic": (4,)}
 
 
 class Cor3(Robot):
@@ -300,14 +316,33 @@ def _community(kit, robot):
                   "3": "color", "4": robot.range_sensor}, "A1234")
 
 
+def _rover(name, robot, lesson, optional, *, dual_color=False):
+    port_one_role, port_one_type = ("left_color", "color") if dual_color else ("touch", "touch")
+    layout = {
+        "tool_motor": ("A", "medium"),
+        "left_motor": ("B", "large"),
+        "right_motor": ("C", "large"),
+        port_one_role: ("1", port_one_type),
+        "gyro": ("2", "gyro"),
+        "right_color": ("3", "color"),
+        "ultrasonic": ("4", "ultrasonic"),
+    }
+    return Model(45544, name, robot, lesson, dict(layout.values()), optional,
+                 roles={role: socket for role, (socket, _) in layout.items()})
+
+
 MODULAR = {
     "enterprise": _community(31313, Enterprise),
-    "discovery": _community(45544, Discovery),
+    "discovery": _rover("Discovery", Discovery, "discovery", "A1234"),
 }
 
 
 def _configurations(model):
     """Keep the two sensor configurations distinct from the bare robot."""
+    if model.lesson == "discovery":
+        yield _rover("Discovery range", Discovery, "discovery-range", "A123")
+        yield _rover("Discovery dual", Discovery, "discovery-dual", "A24", dual_color=True)
+        return
     yield Model(model.kit, model.name + " range", model.robot, model.lesson + "-range",
                 model.wiring, "A123")
     yield Model(model.kit, model.name + " dual", model.robot, model.lesson + "-dual",
@@ -323,14 +358,12 @@ def _builds():
     yield from MODULAR.values()
     tool = {"A": "medium", **BASE}
     large_tool = {"A": "large", **BASE}
-    yield Model(45544, "DroidBot 2.0", DroidBot2, "droidbot-2",
-                {**tool, "1": "color", "2": "gyro", "3": "color", "4": "ultrasonic"}, "A24")
+    yield _rover("DroidBot 2.0", DroidBot2, "droidbot-2", "A24", dual_color=True)
     yield Model(45544, "COR3", Cor3, "cor3", tool)
     yield Model(31313, "DroidBot Jr", DroidBotJr, "droidbot-jr",
                 {**tool, "1": "touch", "3": "color", "4": "infrared"}, "A13")
     yield Model(31313, "HOMI3", Homi3, "homi3", {**tool, "1": "color"}, "A")
-    yield Model(45544, "Endeavour", Endeavour, "endeavour",
-                {**tool, "1": "touch", "2": "gyro", "3": "color", "4": "ultrasonic"}, "A23")
+    yield _rover("Endeavour", Endeavour, "endeavour", "A23")
     yield Model(31313, "Driving Bas3", DrivingBas3, "driving-bas3", tool)
     yield Model(45544, "Compact Bot", CompactBot, "compact-bot", {**large_tool, "2": "gyro"}, "2")
 
