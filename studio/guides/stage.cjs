@@ -141,11 +141,54 @@ module.exports = function stage(dist) {
   const needs=yaml.parse(get('lessons/needs.yml')), variants=yaml.parse(get('lessons/variants.yml'));
   const sets=Object.fromEntries(Object.entries(yaml.parse(get('lessons/sets.yml'))).map(([id,list])=>[id,list.split(' ')]));
   for (const [id,list] of Object.entries(sets))
-    assert.ok(items.some(item=>item.profiles.some(p=>p.id===id)) && list.every(set=>['core','home','two','more'].includes(set)),id);
+    assert.ok(items.some(item=>item.profiles.some(p=>p.id===id)) && list.every(set=>Object.hasOwn(labels,'short-'+set)),id);
   const versions=items.filter(item=>item.profiles.length>1).flatMap(item=>item.profiles.map(p=>p.id));
   for (const id of versions) assert.ok(translated(variants[id]?.name) && (!variants[id].about || translated(variants[id].about)),id);
   assert.equal(Object.keys(variants).length,versions.length);
-  for (const [id,note] of Object.entries(needs)) assert.ok((introductions[id] || own[id]) && translated(note),id);
+  // Bundle the small reference pictures so even a single offline guide can identify its parts.
+  const stock=JSON.parse(get('part-inventory.json')).sets;
+  const partCards={}, partAliases={'20896':'55981'};
+  for (const [stem,name] of Object.entries(yaml.parse(get('lessons/parts.yml')))) {
+    const [number]=stem.split('-');
+    assert.ok(/^\d+-\d+$/.test(stem) && translated(name) && !partCards[number],stem);
+    const kits=['45544','31313','45560'].filter(kit=>stock[kit][number]>0);
+    const picture=fs.readFileSync('guides/own/parts/'+stem+'.webp').toString('base64');
+    partCards[number]={name,kits,picture};
+  }
+  // Resolve the actual optional devices in the illustrated build, independently of the live brick.
+  const deviceNumbers={medium:'99455',large:'95658',touch:'95648',gyro:'99380',
+    color:'95650',ultrasonic:'95652',infrared:'95654'};
+  for (const {profiles} of items) for (const profile of profiles) {
+    profile.optionalParts={};
+    for (const port of profile.optional) {
+      const device=profile.ports[port];
+      const nxt=profile.kit==='NXT+EV3' && ['large','motor'].includes(device);
+      const number=nxt?'53787':deviceNumbers[device];
+      assert.ok(partCards[number],profile.id+' missing optional part for '+device);
+      profile.optionalParts[port]=number;
+    }
+  }
+  const setNumbers=new Set([...Object.keys(stock),'9797']);
+  // A short note has one string per language. Longer notes keep each row and heading together.
+  for (const [id,note] of Object.entries(needs)) {
+    assert.ok(sets[id],id);
+    if (translated(note)) {
+      const columns=note.map(text=>text.split('\n'));
+      assert.ok(columns.every(column=>column.length===columns[0].length),id);
+      needs[id]={base:columns[0].map((_,i)=>columns.map(column=>column[i]))};
+    }
+    const first=Object.keys(needs[id])[0];
+    assert.ok(['base','sets','choose','devices'].includes(first),id+' starting equipment');
+    for (const [key,rows] of Object.entries(needs[id])) {
+      assert.ok(Object.hasOwn(labels,'need-'+key),id+' '+key);
+      assert.ok(Array.isArray(rows) && rows.length && rows.every(translated),id+' '+key);
+      for (const row of rows) for (const text of row) {
+        for (const number of text.match(/\b\d{4,5}\b/g) || [])
+          assert.ok(setNumbers.has(number) || partCards[partAliases[number] || number],id+' needs a picture for '+number);
+        assert.doesNotMatch(text,/(?:^|[^\p{L}])(?:buy(?:ing)?|purchase|kjøp|kauf|купить|купите|покупа)/iu,id);
+      }
+    }
+  }
   const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
   for (const key of Object.keys(activities)) {
     if (!publishedProjects.has(key)) {
@@ -195,9 +238,9 @@ module.exports = function stage(dist) {
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(items.map(({id})=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

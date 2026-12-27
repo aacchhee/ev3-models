@@ -113,7 +113,7 @@ def pages(key, original, check):
     output, parts = document(key, original)
     publish(output, parts, check)
     lengths = json.loads((GUIDES / 'lengths.json').read_text())
-    needs = yaml.safe_load((LESSONS / 'needs.yml').read_text(encoding='utf8'))[key]
+    needs = yaml.safe_load((LESSONS / 'rover-intros.yml').read_text(encoding='utf8'))[key]
     variants = yaml.safe_load((LESSONS / 'variants.yml').read_text(encoding='utf8'))
     kit = profile['profiles'][0]['kit']
     books = []
