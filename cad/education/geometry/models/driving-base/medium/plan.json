@@ -971,6 +971,16 @@
         "parts": [18, 613],
         "size": [470, 210]
       }
+    },
+    "medium-pivot": {
+      "mountedDepth": {
+        "axle": 620,
+        "rightMargin": 485,
+        "parts": [618, 619, 621],
+        "size": [500, 198],
+        "colourSleeves": true,
+        "include": [621]
+      }
     }
   },
   "leadTrays": {

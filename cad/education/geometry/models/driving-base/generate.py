@@ -93,7 +93,7 @@ def section(draw, detail, parts):
     support = [(*parts[key], detail.get("colourSleeves", False)) for key in detail["parts"]]
     shaft = [(*parts[i], True) for i in detail.get("shaftPair", [detail["axle"]])]
     w, h = detail["size"]
-    lo, hi = draw.frame(shaft, eye)
+    lo, hi = draw.frame(shaft + [(*parts[i], True) for i in detail.get("include", [])], eye)
     centre = (lo + hi) / 2
     scale = min((w - 106)/(hi[0] - lo[0]), (h - 80)/(hi[1] - lo[1]), 4.3)
     box = (*list(centre - np.array([w,h])/(2*scale)), scale)
@@ -295,16 +295,21 @@ def render(groups, rows, output, selection, cover):
                     if not draw.inset(page, panel, draw.step.busy):
                         raise ValueError("Check the pack inset")
                 if step["id"] == "medium-ready":
-                    # Use the lift axle as the origin for the home and upper angles.
+                    # Draw the two actual arm poses, including the offset
+                    # between the pivot and the long section of each fork.
                     items = [(*parts[i], i in (633, 636)) for i in f.assembled if i >= 601]
+                    pivot = parts[620][2][:3, 3]
+                    c = np.sqrt(.5)
+                    raised = np.eye(4)
+                    raised[1:3, 1:3] = [[c, -c], [c, c]]
+                    raised[:3, 3] = pivot - raised[:3, :3] @ pivot
+                    name, colour, seat = parts[636]
+                    items.append((name, colour, raised @ seat, True))
                     data, _ = draw.raster(items, (-1, 0, 0), 540, 360, (-399, -256, 1.27), 2, (0, -1, -.028923))
                     inset = Image.fromarray(data.astype("uint8"))
                     ink = ImageDraw.Draw(inset)
-                    for angle, label in ((0, "0°"), (45, "45°")):
-                        x = 303 - round(193*np.cos(np.radians(angle)))
-                        y = 224 - round(193*np.sin(np.radians(angle)))
-                        ink.line((303, 224, x, y), fill="#00875f", width=6)
-                        ink.text((x-9, y-2), label, fill=draw.DARK, font=draw.F(34), anchor="rm")
+                    for x, y, label in ((79, 318, "0°"), (108, 80, "45°")):
+                        ink.text((x, y), label, fill=draw.DARK, font=draw.F(36), anchor="rm")
                     page = place(page, inset)
                 if spec.get("sample"):
                     finished = [(*parts[i], True) for i in frames[-1].assembled]
