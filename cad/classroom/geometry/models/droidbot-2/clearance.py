@@ -29,7 +29,7 @@ def clearances(rows, routes):
     print(f'Pitch {degrees(tilt):.2f}°, sensor cases {gap[203]:.1f}, {gap[127]:.1f} mm above floor')
 
     # Use the centres of drawing tube rings, including the first and last.
-    # The drawn plugs are schematic. Check the 3.6 LDU cable with a 4 LDU radius.
+    # Include the wider plug sleeves, not just the flexible cable body.
     triangles = np.concatenate(list(geometry.values())).astype(np.float32)
     scene = o3d.t.geometry.RaycastingScene()
     scene.add_triangles(o3d.core.Tensor(triangles.reshape(-1, 3)),
@@ -42,12 +42,18 @@ def clearances(rows, routes):
         lateral = mesh[:-28].reshape(-1, 14, 2, 3, 3)
         points = lateral[:, :, 0, 0].mean(axis=1)
         path = np.vstack([points, route['points'][-1]])
-        paths[name] = path
-        length = np.linalg.norm(np.diff(path, axis=0), axis=1).sum() * .04
+        arc = np.r_[0, np.cumsum(np.linalg.norm(np.diff(path, axis=0), axis=1))]
+        radius = np.where((arc < 24) | (arc > arc[-1] - 24), 8., 4.)
+        paths[name] = path, radius
+        length = arc[-1] * .04
         dist = scene.compute_distance(o3d.core.Tensor(path.astype(np.float32))).numpy()
         print(f"{name}: {length:.1f} / {route['lengthCm']} cm, nearest surface {dist.min()*.4:.2f} mm")
-        if length > route['lengthCm'] or dist.min() < 4:
+        print('    minimum radial margin %.2f LDU' % np.min(dist - radius))
+        if length > route['lengthCm'] or np.min(dist - radius) < 0:
             raise ValueError('Check cable route ' + name)
     for a, b in combinations(paths, 2):
-        if cKDTree(paths[a]).query(paths[b])[0].min() < 8:
-            raise ValueError(f'Cables too close: {a}, {b}')
+        pa, ra = paths[a]
+        pb, rb = paths[b]
+        for r in (4., 8.):
+            if np.any(cKDTree(pa[ra == r]).query(pb)[0] < rb + r):
+                raise ValueError(f'Cables too close: {a}, {b}')

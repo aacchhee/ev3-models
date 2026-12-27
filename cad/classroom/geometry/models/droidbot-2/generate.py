@@ -35,7 +35,10 @@ def lessons():
         key = frame.step['id']
         if key in chapters:
             lines.extend([f'    - title: {encode(chapters[key])}', '      steps:'])
-        lines.append(f'        - page: {PLAN["pages"][key]}')
+        if PLATES.get(key, {}).get('adaptedOrder'):
+            lines.append('        -')
+        else:
+            lines.append(f'        - page: {PLAN["pages"][key]}')
         if key in PLATES:
             lines.append('          plate: ' + plate(key))
             if PLATES[key]['kind'] != 'fit':
@@ -52,7 +55,8 @@ def lessons():
 def stage(path, output):
     """The routine checker reads type-1 placements in order, grouped with STEP."""
     path.mkdir(parents=True, exist_ok=True)
-    originals(path, set(PLAN['pages'].values()))
+    originals(path, {page for key, page in PLAN['pages'].items()
+                     if not PLATES.get(key, {}).get('adaptedOrder')})
     drawings = path / 'cad-tracked'
     drawings.mkdir(exist_ok=True)
     reader = step_plan.reader(PLAN, ROWS)
@@ -67,6 +71,8 @@ def stage(path, output):
         page = PLAN['pages'][key]
         photos = Path('ev3lessons') / MODEL
         row['pictures'] = [str(photos / f'{page}.webp')]
+        if PLATES.get(key, {}).get('adaptedOrder'):
+            row['pictures'] = []
         if key in PLATES:
             file = Path('cad-tracked') / (plate(key) + '.png')
             (path / file).write_bytes((output / file).read_bytes())
@@ -91,6 +97,7 @@ def fit_column(image):
         return image
     margin = 25
     column = image.crop((body[0]-margin, 0, body[2]+margin, image.height))
+    column.paste('white', (0, 0, column.width, 128))
     column.paste(image.crop(header), (margin, header[1]))
     return column
 
@@ -131,6 +138,28 @@ def render(output, selected):
     def pieces(keys):
         return [parts[i] for i in keys]
 
+
+    def bearing_fit(path, n, frame, groups, eye, info):
+        # 48989 includes two moulded studs on each face. They are not
+        # separate pin instances, so include their two sockets explicitly.
+        from socket_marks import Socket
+        (moving, delta), = groups
+        old = pieces(frame.before)
+        normal = np.array([0, np.sign(delta[1]), 0])
+        rings, arrows = [], []
+        for beam, xs, z, start, stop in info['contacts']:
+            for x in xs:
+                c = (x, stop, z)
+                shaft = (x, start, z)
+                ring = Socket(frame.step['draw'].index(beam), parts[beam][0], c, None)
+                rings.append((np.array(c), normal, ring))
+                arrows.append((np.array(shaft), np.array(c)))
+        image = draw.step(path, n, old, [(*p, np.array(delta)) for p in moving],
+                          eye, arrows=arrows, rings=rings, boxparts=[])
+        if draw.step.hidden:
+            raise ValueError(f'Hidden bearing targets at step {n}')
+        print(n, 'visible bearing targets', len(rings), flush=True)
+        return image
 
     def through_shaft(path, n, old_keys, groups, eye, info):
         # An axle through three already touching parts has one exposed entrance.
@@ -192,6 +221,42 @@ def render(output, selected):
             image.paste((62, 75, 83), (0, 0, *size), stroke)
         return image
 
+
+    def latch_section(image, info):
+        # Look through the latch along the cables. At the pin plane, show the
+        # two wire cross sections in their actual positions under the beam.
+        pins = info['latch']
+        centre = parts[pins[0]][2][:3, 3]
+        items = [(*p, True) for p in pieces([77, 75, 148, 150, *pins])]
+        for key in ('tool', 'gyro'):
+            route = ROUTES[key]
+            name = draw.tube('section-' + key, route['points'])
+            rings = draw.TUBE[name + '.dat'][0][:-28].reshape(-1, 14, 2, 3, 3)
+            line = rings[:, :, 0, 0].mean(axis=1)
+            i = np.flatnonzero(line[:, 0] < centre[0])[0]
+            a, b = line[i-1], line[i]
+            p = a + (b-a) * ((centre[0]-a[0]) / (b[0]-a[0]))
+            stub = draw.tube('end-' + key, [p, p + [1, 0, 0]], plug=0)
+            items.append((stub, route['colour'], np.eye(4), True))
+
+        width, height, scale = 1120, 490, 5.5
+        view = [1, 0, 0]
+        origin = (centre[2] - 60, centre[1] - 35, scale)
+        rgb, _ = draw.raster(items, view, width, height, origin, 2, (0, -1, 0))
+        panel = Image.fromarray(rgb.astype(np.uint8))
+        pen = ImageDraw.Draw(panel)
+        x = int((parts[pins[1]][2][2, 3] + 24 - origin[0]) * scale)
+        # The pin centre is 10 LDU below the beam's top face.
+        top, bottom = int(5*scale), int(25*scale)
+        pen.line([(x-52, top), (x, top), (x, bottom), (x-52, bottom)],
+                 fill=draw.GREEN, width=6)
+        pen.text((x+14, (top+bottom)//2), '1', font=draw.F(52), anchor='lm', fill=draw.DARK)
+        pen.rounded_rectangle((2, 2, width-2, height-2), 14, outline=(120, 200, 165), width=4)
+        out = Image.new('RGB', (image.width, image.height + height + 36), 'white')
+        out.paste(image)
+        out.paste(panel, ((image.width-width)//2, image.height + 18))
+        return out
+
     for name in selected:
         if name == 'cover':
             path = output / 'cad-covers' / (MODEL + '.png')
@@ -214,7 +279,15 @@ def render(output, selected):
                 part, colour, original = parts[key]
                 parts[key] = part, colour, g.rotation(angle, 'x', pivot) @ original
             groups = [(pieces(keys), shift) for keys, shift in frame.pull]
-            if 'depth' in info and len(info['depth']) == 4 and len(groups) == 1:
+            if info.get('through'):
+                # The aligned motor tab conceals the second bore in the frame.
+                # Mark the entrance and expose the inner stop in section.
+                fixed, shaft = groups
+                keys = frame.before + frame.pull[0][0]
+                image = through_shaft(path, n, keys, [shaft], eye, info)
+            elif 'contacts' in info:
+                image = bearing_fit(path, n, frame, groups, eye, info)
+            elif 'depth' in info and len(info['depth']) == 4 and len(groups) == 1:
                 image = through_shaft(path, n, frame.before, groups, eye, info)
             else:
                 image = draw.auto(path, n, pieces(frame.before), groups, eye, boxparts=[],
@@ -235,8 +308,34 @@ def render(output, selected):
                     ImageDraw.Draw(canvas).rounded_rectangle((x-5,y-5,x+detail.width+5,y+detail.height+5),
                                                            12, outline=(120,200,165), width=4)
                     image = canvas
+            if info.get('enlarge'):
+                # Frame the small pair of upper sockets once, alongside the full fit.
+                main = fit_column(image)
+                w, h = main.size
+                detail = main.crop((w*0.25, h*0.30, w*0.69, h*0.70))
+                detail = detail.resize((round(detail.width*2.3), round(detail.height*2.3)), Image.Resampling.LANCZOS)
+                image = Image.new('RGB', (w+detail.width+48, h), 'white')
+                image.paste(main)
+                x, y = w+18, (h-detail.height)//2
+                image.paste(detail, (x, y))
+                ImageDraw.Draw(image).rectangle((x-4,y-4,x+detail.width+4,y+detail.height+4),
+                                                outline=(0,166,109), width=4)
+            if 'latch' in info:
+                image = latch_section(image, info)
             if info.get('repeat') == 2:
                 ImageDraw.Draw(image).text((190, 41), '2×', font=draw.F(56), fill=draw.DARK)
+            image.save(path)
+        elif info['kind'] == 'approach':
+            # This is a sideways positioning move. No pin enters a hole until
+            # the following vertical movement. Keep the full rail together.
+            raised = np.asarray(info['raised'])
+            side = np.asarray(info['side'])
+            new = [(*part, raised + side) for part in pieces(info['unit'])]
+            targets = [parts[k][2][:3, 3] + raised for k in (9, 12)]
+            arrows = [(p + side, p) for p in targets]
+            image = draw.step(path, n, pieces(info['support']), new, eye,
+                              arrows=arrows, boxparts=[])
+            ImageDraw.Draw(image).text((190, 41), '2×', font=draw.F(56), fill=draw.DARK)
             image.save(path)
         elif info['kind'] == 'rim':
             image = Image.new('RGB', (1500, 805), 'white')

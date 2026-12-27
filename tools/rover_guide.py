@@ -145,7 +145,7 @@ def pages(key, original, check):
                 raise ValueError(f'Check the reader captions at step {n}')
             if 'plate' in row:
                 images.append(LESSONS / 'cad-tracked' / (row['plate'] + '.png'))
-            if key == 'droidbot-2':
+            if key == 'droidbot-2' and row.get('page'):
                 images.append(LESSONS / 'ev3lessons' / key / f"{row['page']}.webp")
         if not images or not all(f.is_file() for f in images):
             raise ValueError(f'Check the image paths at step {n}: {images}')

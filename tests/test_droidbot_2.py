@@ -64,6 +64,26 @@ class DroidBotAssembly(TestCase):
         for pin in (87, 102, 104, 107):
             self.assertEqual(point(pin, (30, 0, 0))[0], -140)
 
+    def test_colour_sensor_insertion_order(self):
+        steps = {s['id']: n for n, s in enumerate(PLAN['steps'])}
+        def stage(key):
+            return PLAN['steps'][steps[key]]
+
+        # The cross sockets must already be seated on the fixed blue axles.
+        # Sliding forward engages the round holes before the rear axles lock.
+        self.assertLess(steps['lock-sensors'], steps['slide-sensors'])
+        self.assertLess(steps['slide-sensors'], steps['rear-axles'])
+        self.assertCountEqual(stage('lock-sensors')['refs'], [125, 205])
+        self.assertCountEqual(stage('rear-axles')['refs'], [129, 200])
+        group, pull = stage('slide-sensors')['pull'][0]
+        self.assertTrue(set(group) <= set(stage('slide-sensors')['join']))
+        self.assertEqual(pull[1:], [0, 0])
+        self.assertLess(pull[0], -20)
+        for front, pin, hinge in ((125, 124, 126), (205, 206, 204)):
+            x, y, z = point(front)
+            self.assertEqual(point(pin), (x, y+10, z))
+            self.assertEqual(point(hinge), (x-20, y, z + (20 if z < 0 else -20)))
+
     def test_rail_holes(self):
         for bearing, upper, lower in ((8, 9, 10), (114, 113, 115)):
             # The bearing's moulded pins are two studs apart.

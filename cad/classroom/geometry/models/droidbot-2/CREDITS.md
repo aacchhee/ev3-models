@@ -18,6 +18,17 @@ Additional illustrations show obscured joints, axle depth, sensor orientation,
 the marker lock and the seven cable paths. In a view marked 2×, repeat the
 operation on the opposite side. Close views omit parts outside the joint.
 The cable illustrations use different colours to distinguish the leads.
+The complete source manual remains available. Where its assembly order or
+cabling differs, use the drawings and captions for this version.
+
+Fit the right brace from the open side after lowering the EV3 (23–28).
+Mount the tail without the lower beams, then press each beam onto both
+supports (76–81). The short arms of the grey angles point back (85).
+Keep the sensor rails separate from the white front beam. Seat the front
+connector on the blue axle pin first. Slide the sensor forward before
+inserting its vertical rear axle (94–96). Fit the white beam alone, then
+bring the rails in from the sides above the wheel bearings and lower them
+straight onto the pins (97–99). There is no need to flex the rails.
 
 The [LDraw file](model.ldr) keeps the original design on a stud grid. Each motor
 and touch switch counts once. The four retired device components are listed in its
@@ -73,6 +84,7 @@ cp "$out"/cad-tracked/droidbot-2-*.png studio/guides/lessons/cad-tracked/
 cp "$out/cad-covers/droidbot-2.png" studio/guides/lessons/cad-covers/
 python tools/rover_guide.py droidbot-2
 python tools/rover_guide.py droidbot-2 --check
+python "$model/insertion.py"
 python "$model/generate.py" --check --clearance --stage "$out/routine"
 python tools/routine-check/routine.py "$out/routine/model.ldr" --sets 45544x2
 python tools/routine-check/count_guide.py "$model/model.ldr" --sets 45544
@@ -83,7 +95,7 @@ python -O -m unittest tests.test_droidbot_2
 
 The routine check reads the rigid assembly and its photo selection. The guide
 publisher also checks the flexible leads. The clearance check samples the
-drawn lead centre lines against the final assembly and one another. Leave
+drawn lead centre lines and plug envelopes against the final assembly and one another. Leave
 slack above the frame and check both wheels turn freely after wiring. These
 estimates do not model cable stiffness, plug latches or tyre compression.
 
