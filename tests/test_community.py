@@ -9,12 +9,14 @@ from unittest.mock import patch
 
 from examples import community as c
 from examples.__main__ import main, replay
+from examples.catalog import DEMOS
 from inspect_brick import snapshot
-from models import COMMUNITY_PROFILES, Discovery, Enterprise, MODELS
+from models import COMMUNITY_PROFILES, Discovery, Enterprise, MODELS, robot_for
 from outcomes import Result
 from ev3libs.testing import simulate
 from ev3libs.testing import INPUT_READS, MOTOR_READS, MOTORS, brick, sensor
 from tests.test_models import moves
+from tests.test_profiles import snippet
 
 
 class CommunityProfiles(unittest.TestCase):
@@ -41,6 +43,58 @@ class CommunityProfiles(unittest.TestCase):
             self.assertIn(expected, snapshot(device, COMMUNITY_PROFILES[name]))
             self.assertEqual([call.args[0] for call in device.send_direct_cmd.call_args_list],
                              [MOTOR_READS, INPUT_READS])
+
+    def test_rover_demos_and_profile_share_named_wiring(self):
+        settings = dict(left_motor="D", right_motor="A", tool_motor="C",
+                        gyro=None, right_color=2, ultrasonic=1)
+        for alias in ("discovery", "discovery-range", "discovery-dual", "droidbot-2", "endeavour"):
+            with self.subTest(alias=alias):
+                dual = alias in ("discovery-dual", "droidbot-2")
+                first = "left_color" if dual else "touch"
+                wiring = dict(settings, **{first: 4})
+                robot = robot_for(alias, **wiring)
+                self.assertEqual(robot.profile.roles, {
+                    "left_motor": "D", "right_motor": "A", "tool_motor": "C",
+                    first: "4", "right_color": "2", "ultrasonic": "1",
+                })
+                self.assertEqual(robot.profile.wiring, {
+                    "A": "large", "D": "large", "C": "medium", "4": "color" if dual else "touch",
+                    "2": "color", "1": "ultrasonic",
+                })
+                self.assertEqual("left_reflection" in robot.api(), dual)
+                self.assertEqual(DEMOS[alias].lesson(**wiring).compile(),
+                                 snippet(robot, ["r.mission()"]).compile())
+
+    def test_named_roles_reject_invalid_wiring(self):
+        for alias, wiring in (
+            ("discovery", {"left_motor": "C"}), ("discovery", {"tool_motor": "B"}),
+            ("discovery", {"right_color": 2}), ("discovery", {"left_motor": "2"}),
+            ("discovery", {"touch": "B"}), ("discovery", {"gyro": True}),
+            ("discovery", {"right_motor": None}), ("discovery", {"left_motor": None}),
+            ("discovery", {"left_motor": "D", "ports": {"B": "D"}}),
+            ("discovery-range", {"ultrasonic": None}), ("endeavour", {"ultrasonic": None}),
+            ("endeavour", {"touch": None}), ("discovery-dual", {"left_color": None}),
+            ("droidbot-2", {"right_color": None}), ("droidbot-2", {"touch": 1}),
+        ):
+            with self.subTest(alias=alias, wiring=wiring), self.assertRaises(ValueError):
+                robot_for(alias, **wiring)
+
+    def test_remapped_profile_checks_device_types_and_disabled_accessories(self):
+        rover = robot_for("discovery-range", left_motor="D", right_motor="B", tool_motor=None,
+                          gyro=None, ultrasonic=2)
+        self.assertEqual(rover.profile.mismatches({"D": 7, "B": 7, "2": 30}), [])
+        self.assertEqual(rover.profile.mismatches({"D": 8, "B": 8, "2": 33}),
+                         ["D expects large", "B expects large", "2 expects ultrasonic"])
+        self.assertEqual(rover.profile.mismatches({"B": 7}), ["D expects large", "2 expects ultrasonic"])
+        self.assertNotIn("tool", rover.api())
+        self.assertNotIn("use_tool_on_enter", rover.api())
+        with self.assertRaisesRegex(ValueError, "motor A is not configured"):
+            snippet(rover, ["r.tool(20)"])
+        for kind, reason in ((126, Result.NO_MOTOR), (8, Result.MIXED)):
+            events, status, _ = simulate(snippet(rover, ["r.mission()"]),
+                                         inputs={2: (30, [600])}, motor_types={1: 7, 3: kind})
+            self.assertEqual(status[-1], reason)
+            self.assertFalse(moves(events))
 
     @patch("ev3libs.transport.ev.EV3", side_effect=AssertionError("unexpected connection"))
     def test_community_cli_and_local_files(self, connection):
@@ -87,6 +141,9 @@ class CommunityLessons(unittest.TestCase):
         self.assertEqual(home.image, core.image)
         self.assertEqual(moves(home.events), [(6, 20, 180), (6, -20, 180)])
         self.assertIn(("stop", 0, 6, 0), home.events)
+        events, status, _ = simulate(c.discovery(), inputs={}, motor_types={0: 126, 3: 126})
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(6, 20, 180), (6, -20, 180)])
 
     def test_range_boundaries_and_no_echo(self):
         for lesson, kind, label, field, limit in (
@@ -125,6 +182,23 @@ class CommunityLessons(unittest.TestCase):
         self.assertEqual([row[3:] for row in home.data.rows], [(20, s) for s in steering] + [(0, 0)])
         self.assertEqual([e for e in home.events if e[0] == "sync"],
                          [("sync", 0, 6, 20, -s, 150, 1) for s in steering])
+
+    def test_remapped_stripe_retains_left_and_right_when_motor_order_reverses(self):
+        inputs = {2: (29, [60, 30, 10]), 4: (29, [30, 60, 10])}
+        settings = dict(left_motor="D", right_motor="A", tool_motor="C",
+                        gyro=None, left_color=4, right_color=2, ultrasonic=1)
+        for alias in ("discovery-dual", "droidbot-2"):
+            with self.subTest(alias=alias):
+                lesson = DEMOS[alias].lesson(**settings)
+                events, status, data = simulate(lesson, inputs=inputs, motor_types={0: 7, 2: 126, 3: 7})
+                self.assertEqual(status[-1], Result.DONE)
+                self.assertEqual([r[1:] for r in data.rows], [(30, 60, 20, 60), (60, 30, 20, -60),
+                                                           (10, 10, 0, 0)])
+                self.assertEqual([e for e in events if e[0] == "sync"],
+                                 [("sync", 0, 9, 20, 60, 150, 1), ("sync", 0, 9, 20, -60, 150, 1)])
+                events, status, _ = simulate(lesson, inputs={**inputs, 4: (16, [100])})
+                self.assertEqual(status[2:], [4, Result.NO_COLOR])
+                self.assertFalse(moves(events))
 
     def test_ambiguous_stripe_ends_before_first_move(self):
         for left, right in ((20, 10), (75, 70)):

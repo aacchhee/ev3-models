@@ -28,8 +28,10 @@ class Examples(unittest.TestCase):
                 if run.data:
                     self.assertTrue(run.data.complete)
                     self.assertTrue(0 < len(run.data.rows) <= 100)
-                if demo.lesson().motor_mask:
-                    self.assertIn(("stop", 0, demo.lesson().motor_mask, 0), run.events)
+                motor_mask = demo.lesson().motor_mask
+                if motor_mask:
+                    self.assertTrue(any(event[0] == "stop" and event[1] == 0 and event[3] == 0
+                                        and (event[2] & motor_mask) == motor_mask for event in run.events))
                     self.assertIn("Maximum driving time", run.steps[-1])
         connection.assert_not_called()
 

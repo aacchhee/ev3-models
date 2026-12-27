@@ -53,8 +53,8 @@ ARGS = {
 VALUES = set("""
     across_stripe angle at_edge at_home at_intersection bin_number bumped button clear_ahead
     color count_marks direction distance_mm drifted fret gyro_rate has_piece heading line_error
-    matches nearest_mm obstacle_ahead on_line path_clear pressed proximity read_card ready
-    read_code letter_number seek dial_x dial_y
+    left_reflection matches nearest_mm obstacle_ahead on_line path_clear pressed proximity read_card
+    ready read_code right_reflection letter_number seek dial_x dial_y
     reflection remote score_side tipping unlocked vibrating
 """.split())
 
