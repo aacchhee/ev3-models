@@ -258,3 +258,6 @@ Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a
 [Step 238](guide/238.webp)
 [Step 239](guide/239.webp)
 [Step 240](guide/240.webp)
+[Step 241](guide/241.webp)
+[Step 242](guide/242.webp)
+[Step 243](guide/243.webp)

@@ -29,6 +29,35 @@ def cut(triangles, colours, centre, eye):
     return np.concatenate([triangles[keep], mesh]), np.r_[colours[keep], shades]
 
 
+# The rails beside each roller or the sleeve on its axle, and the pieces that arrive in that step.
+ROLLERS = {'drive-rollers-seat': ([64], [78,79,80]), 'motor-side-close': ([64,81], [81]),
+           'return-rollers-seat': ([133], [147,148,149]), 'return-side-close': ([133,150], [150])}
+SLEEVES = {'rocker-sleeve': ([232], [232])}
+
+
+def axle_tips(parts, cuts, half, centre, unit, up, point, ink, size=(10,6,10), expected=7.8):
+    """Outline the cut pieces and measure how much of the axle stands outside each one."""
+    # Half the thickness along the axle, then the inner and outer edge of the cut wall.
+    width, inner, outer = size
+    for i in cuts:
+        middle = (parts[i][2][:3,3]-centre) @ unit
+        for v in (-1,1):
+            a = point(centre+(middle-width)*unit+v*inner*up)
+            b = point(centre+(middle+width)*unit+v*outer*up)
+            ink.rectangle((min(a[0],b[0]),min(a[1],b[1]),max(a[0],b[0]),max(a[1],b[1])),
+                          outline=draw.DARK,width=3)
+        # A centred sleeve leaves the same length on both sides.
+        for side in ((-1,1) if abs(middle) < .01 else (np.sign(middle),)):
+            face, tip = middle+side*width, side*half
+            if abs(abs(tip-face)*.4-expected) > .01:
+                raise ValueError(('Axle beyond the cut piece',i,face,tip))
+            a, b = point(centre+face*unit-17*up), point(centre+tip*unit-17*up)
+            ink.line([a,b],fill=draw.DARK,width=3)
+            for x,y in (a,b):
+                ink.line((x,y-10,x,y+10),fill=draw.DARK,width=3)
+            ink.text(((a[0]+b[0])/2,a[1]+14),f'{expected:.0f} mm',anchor='mt',font=draw.F(26),fill=draw.DARK)
+
+
 def section(parts, spec, key):
     first, bodies, shafts = spec
     if key == 'retainer':
@@ -59,13 +88,21 @@ def section(parts, spec, key):
         if not len(mesh[0]):
             continue
         draw.TUBE[name+'.dat'] = mesh
-        items.append((name,colour,np.eye(4),False))
+        items.append((name,colour,np.eye(4),i in {**ROLLERS,**SLEEVES}.get(key,([],[]))[1]))
     items.extend([(*parts[i],True) for i in [first,*shafts]])
     w, h = 610, 255
     s = min((w-30)/(x.max()-x.min()+18), (h-22)/54)
     cx, cy, _ = draw.camera(eye, up) @ centre
     image, _ = draw.raster(items, eye, w, h, (cx-w/2/s, cy-h/2/s, s), 2, up)
-    return Image.fromarray(image.astype(np.uint8))
+    image = Image.fromarray(image.astype(np.uint8))
+    if key in ROLLERS or key in SLEEVES:
+        rows = draw.camera(eye, up)[:2]
+        def point(v):
+            return tuple((rows @ v-[cx,cy])*s+[w/2,h/2])
+        cuts = (ROLLERS.get(key) or SLEEVES[key])[0]
+        sizes = {} if key in ROLLERS else dict(size=(20,6,10), expected=27.8)
+        axle_tips(parts, cuts, (x.max()-x.min())/2, centre, unit, up/np.linalg.norm(up), point, ImageDraw.Draw(image), **sizes)
+    return image
 
 
 def place(image, pic):

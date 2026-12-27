@@ -50,21 +50,81 @@ def orientation(parts,spec):
 
 
 def post_ends(parts, spec):
-    """Compare aligned round holes with one end turned around on the shaft."""
+    """Both round ends point sideways from the three-hole block. Beside it, both turned a
+    quarter and one turned around on the shaft."""
     from assembly import rotation
-    a,b=spec['refs']
+    ends=spec['refs']
     block,shaft=(259,260) if spec['id']=='front-post-ends' else (272,273)
-    out=Image.new('RGB',(680,300),'white')
-    for k in (0,1):
-        items=pose(parts,[block,shaft,a],highlight=[a])
-        name,colour,mat=parts[b]
-        if k:
-            mat=rotation(180,'y',mat[:3,3])@mat
-        items.append((name,colour,mat,True))
-        view=draw.straight(items,[spec['eye'][0],-.28,.46],334,290)
-        draw.tick(view,k==0,(4,3))
-        out.paste(view,(k*340+3,5))
+    centre=parts[shaft][2][:3,3]
+    # The round ends and the three-hole row lie along local Y of their parts.
+    # Turn the ends away from the row for the first wrong view.
+    row=parts[block][2][:3,1]
+    quarter=next(a for a in (90,-90) if
+                 np.allclose(rotation(a,'y',centre)[:3,:3]@parts[ends[0]][2][:3,1],-row,atol=.001))
+    out=Image.new('RGB',(350,820),'white')
+    for k,turns in enumerate([(0,0),(quarter,quarter),(0,180)]):
+        items=pose(parts,[block,shaft],highlight=[])
+        for i,turn in zip(ends,turns):
+            name,colour,mat=parts[i]
+            items.append((name,colour,rotation(turn,'y',centre)@mat,True))
+        # Look down at an angle. The right build makes a corner with the block.
+        view=draw.straight(items,[spec['eye'][0]*.34,-.8,.72],270,262)
+        draw.tick(view,k==0,(3,3))
+        out.paste(view,(40,k*274+4))
     return out
+
+
+def contact(parts, frame):
+    """Cut through the bridge just before its white beam meets the pins and axles.
+
+    The red pins already hold the grey beam. The four black tips and both
+    axle tips then arrive together, so all six enter in one movement.
+    """
+    gap=22
+    front=parts[173][2][2,3]-10+gap
+    tip={}
+    for i in (65,66,134,135,77,146,169,172):
+        p,_,m=parts[i]
+        ends=np.array(draw.g.lib.pin_axis(p+'.dat'))@m[:3,:3].T+m[:3,3]
+        tip[i]=ends[:,2].max()
+    six=[tip[i] for i in (65,66,134,135,77,146)]
+    if max(six)-min(six)>1 or front-max(six)<1 or min(tip[169],tip[172])-(parts[174][2][2,3]-10+gap)<8:
+        raise ValueError(('Check the first contact',tip,front))
+    eye=np.array([0.,-1.,0.])
+    up=[0.,0.,-1.]
+    items=[]
+    moving=(173,174,175,176)
+    for i in (65,66,134,135,77,146,167,169,170,172,64,133,*moving):
+        p,c,m=parts[i]
+        if i in moving:
+            m=m.copy()
+            m[2,3]+=gap
+        if i in (64,133,173,174):
+            tri,colour=draw.coloured(p+'.dat')
+            name=f'bridge-contact-{i}'
+            draw.TUBE[name+'.dat']=cut(tri@m[:3,:3].T+m[:3,3],colour,np.zeros(3),eye)
+            items.append((name,c,np.eye(4),i in moving))
+        else:
+            items.append((p,c,m,i in moving or i in (65,66,134,135,77,146,169,172)))
+    w,h,scale=1080,372,3.2
+    centre=np.array([0.,0.,62.])
+    cam=draw.camera(eye,up)
+    x,y,_=cam@centre
+    box=(x-w/2/scale,y-h/2/scale,scale)
+    pix,_=draw.raster(items,eye,w,h,box,2,up)
+    view=Image.fromarray(pix)
+    ink=ImageDraw.Draw(view)
+    def spot(at):
+        u,v,_=cam@np.array(at,float)
+        return (u-box[0])*scale,(v-box[1])*scale
+    # Numbers match the lines of the instructions.
+    for number,at in (('2',(0,0,32)),('3',(120,0,104)),('3',(-120,0,104))):
+        u,v=spot(at)
+        ink.ellipse((u-27,v-27,u+27,v+27),fill=draw.GREEN)
+        ink.text((u,v),number,anchor='mm',font=draw.F(40),fill='white')
+    return view
+
+
 
 
 def detail(parts, ids, eye, centre, width, scale, keep):
@@ -309,7 +369,15 @@ def additions(image,parts,frames,num,plan):
         pics.append(draw.straight(pose(parts,[163,164,165,166],highlight=[165,166]),[-1,-.42,.37],610,294))
     if key in ('conveyor','front-bridge-seat'):
         frame=frames[num-1]
-        pics.append(draw.straight(pose(parts,frame.assembled,highlight=spec['join']),[.22,-.73,1],1030,465))
+        seated=draw.straight(pose(parts,frame.assembled,highlight=spec['join']),[.22,-.73,1],
+                             *((1030,465) if key=='conveyor' else (610,372)))
+        if key=='front-bridge-seat':
+            strip=Image.new('RGB',(1715,372),'white')
+            strip.paste(contact(parts,frame),(0,0))
+            strip.paste(seated,(1100,0))
+            ImageDraw.Draw(strip).line((1088,8,1088,364),fill=(120,200,165),width=4)
+            seated=strip
+        pics.append(seated)
     if key in ('panel-18','panel-17'):
         pics.append(panel_approach(parts,spec))
     if key in ('return-run-join','top-run-join'):

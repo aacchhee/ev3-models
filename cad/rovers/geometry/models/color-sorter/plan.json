@@ -462,6 +462,9 @@
     "return": 114,
     "scan": 115,
     "load": 115,
+    "direction-start": 115,
+    "direction-belt": 115,
+    "direction-gate": 115,
     "release": 115,
     "return-sleeve": 49,
     "return-run-join": 111,
@@ -530,6 +533,12 @@
       "Koble og still inn for hånd",
       "Подключение и ручная установка",
       "Verkabeln und von Hand einstellen"
+    ],
+    "240": [
+      "Test the motors empty",
+      "Test motorene uten last",
+      "Проверка моторов без груза",
+      "Motoren ohne Last prüfen"
     ]
   },
   "reader": {
@@ -584,10 +593,10 @@
         "Verwende die beiden Proben jeder Farbe für längere Projekte mehrmals. Für drei Farben nimm Blau, Grün und Gelb in Schalen 1–3. Rot gehört in Schale 4."
       ],
       [
-        "The last checks are Brick Studio trials. Run no program during them. Before any powered lesson verify the motor directions empty, keep hands clear and never seek the switch under power.",
-        "De siste kontrollene er forsøk fra Brick Studio. Ikke kjør programmer da. Før en motorøvelse må du teste retningen uten last og holde hendene unna. Søk aldri etter bryteren med motoren.",
-        "Последние проверки предложены Brick Studio. Не запускайте программы. Перед работой с приводом проверьте направления моторов без груза и уберите руки. Не ищите датчик с помощью мотора.",
-        "Die letzten Prüfungen sind Versuche von Brick Studio. Starte dabei kein Programm. Prüfe vor Motorversuchen die Drehrichtungen ohne Last und halte die Hände fern. Suche den Taster nie mit Motorantrieb."
+        "Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the switch under power.",
+        "Trinn 234–243 er forsøk fra Brick Studio. Kjør motorene bare i trinn 241 og 242, med tom renne og hendene unna. Søk aldri etter bryteren med motoren.",
+        "Шаги 234–243 предложены Brick Studio. Включайте моторы только на шагах 241 и 242, с пустым лотком и убрав руки. Не ищите датчик с помощью мотора.",
+        "Die Schritte 234–243 sind Versuche von Brick Studio. Starte Motoren nur in den Schritten 241 und 242, mit leerer Rutsche und ohne Hände in der Nähe. Suche den Taster nie mit Motorantrieb."
       ]
     ]
   },
@@ -3971,23 +3980,23 @@
       "text": [
         [
           "Have a helper hold both ends level, grey side of the new beam inwards.",
-          "Start the two red pins, then line up each axle tip between its two black pins.",
-          "Guide the four black pins and both axles in together and press evenly."
+          "Start only the two red pins.",
+          "Line up each axle between its two black pins, then press all six in together."
         ],
         [
-          "La en hjelper holde begge ender på samme høyde, med gråsiden av den nye bjelken innover.",
-          "Før de to røde pinnene litt inn og rett inn hver akselspiss mellom de to svarte pinnene.",
-          "Før de fire svarte pinnene og begge akslene inn samtidig og trykk jevnt."
+          "La en hjelper holde begge ender på samme høyde, gråsiden innover.",
+          "Sett først bare de to røde pinnene litt inn.",
+          "Rett inn hver aksel mellom de to svarte pinnene og trykk alle seks inn samtidig."
         ],
         [
-          "Пусть помощник держит оба конца на одном уровне, серой стороной новой балки внутрь.",
-          "Наживите два красных штифта и направьте конец каждой оси между двумя чёрными штифтами.",
-          "Вставьте четыре чёрных штифта и обе оси одновременно, нажимая равномерно."
+          "Пусть помощник держит оба конца на одном уровне, серой стороной внутрь.",
+          "Сначала наживите только два красных штифта.",
+          "Выровняйте каждую ось между двумя чёрными штифтами и вдавите все шесть одновременно."
         ],
         [
-          "Lass beide Enden auf gleicher Höhe halten, mit der grauen Balkenseite nach innen.",
-          "Setze die beiden roten Stifte an und richte jede Achsspitze zwischen den beiden schwarzen Stiften aus.",
-          "Führe alle vier schwarzen Stifte und beide Achsen gleichzeitig ein und drücke gleichmäßig."
+          "Lass beide Enden auf gleicher Höhe halten, graue Seite nach innen.",
+          "Setze zuerst nur die beiden roten Stifte an.",
+          "Richte jede Achse zwischen ihren zwei schwarzen Stiften aus und drücke alle sechs gleichzeitig ein."
         ]
       ]
     },
@@ -5880,16 +5889,20 @@
       ],
       "text": [
         [
-          "Slide the grey connectors onto the axle with both round holes on the same side."
+          "Slide the grey connectors onto the axle.",
+          "Point both round ends the same way, out to the side of the three-hole block."
         ],
         [
-          "Tre de grå koblingene på akselen med begge runde hull på samme side."
+          "Tre de grå koblingene på akselen.",
+          "La begge de runde endene peke samme vei, ut til siden for klossen med tre hull."
         ],
         [
-          "Наденьте серые соединители на ось круглыми отверстиями в одну сторону."
+          "Наденьте серые соединители на ось.",
+          "Направьте оба круглых конца в одну сторону, вбок от блока с тремя отверстиями."
         ],
         [
-          "Schiebe die grauen Verbinder mit beiden runden Löchern zur gleichen Seite auf die Achse."
+          "Schiebe die grauen Verbinder auf die Achse.",
+          "Richte beide runden Enden gleich aus, seitlich vom Block mit drei Löchern."
         ]
       ]
     },
@@ -6049,16 +6062,20 @@
       ],
       "text": [
         [
-          "Slide the grey connectors onto the axle with both round holes on the same side."
+          "Slide the grey connectors onto the axle.",
+          "Point both round ends the same way, out to the side of the three-hole block."
         ],
         [
-          "Tre de grå koblingene på akselen med begge runde hull på samme side."
+          "Tre de grå koblingene på akselen.",
+          "La begge de runde endene peke samme vei, ut til siden for klossen med tre hull."
         ],
         [
-          "Наденьте серые соединители на ось круглыми отверстиями в одну сторону."
+          "Наденьте серые соединители на ось.",
+          "Направьте оба круглых конца в одну сторону, вбок от блока с тремя отверстиями."
         ],
         [
-          "Schiebe die grauen Verbinder mit beiden runden Löchern zur gleichen Seite auf die Achse."
+          "Schiebe die grauen Verbinder auf die Achse.",
+          "Richte beide runden Enden gleich aus, seitlich vom Block mit drei Löchern."
         ]
       ]
     },
@@ -8567,28 +8584,112 @@
       ]
     },
     {
+      "id": "direction-start",
+      "refs": [],
+      "eye": [0, -0.28, 1],
+      "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
+      "text": [
+        [
+          "Keep the EV3 off, the chute empty and the cam down.",
+          "Roll the outlet by hand to the yellow cup, 102 mm from the mark.",
+          "Keep hands clear for the two motor tests that follow."
+        ],
+        [
+          "La EV3 være av, rennen tom og kammen nede.",
+          "Rull utløpet for hånd til den gule koppen, 102 mm fra merket.",
+          "Hold hendene unna under de to motortestene som følger."
+        ],
+        [
+          "Оставьте EV3 выключенным, лоток пустым, а кулачок опущенным.",
+          "Вручную подведите выход к жёлтой чашке, 102 мм от отметки.",
+          "Во время двух следующих проверок моторов держите руки в стороне."
+        ],
+        [
+          "Lass den EV3 aus, die Rutsche leer und den Nocken unten.",
+          "Rolle den Auslass von Hand zur gelben Schale, 102 mm von der Markierung.",
+          "Halte bei den beiden folgenden Motortests die Hände fern."
+        ]
+      ]
+    },
+    {
+      "id": "direction-belt",
+      "refs": [],
+      "eye": [0, -0.28, 1],
+      "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
+      "text": [
+        [
+          "Switch on and run one block once, motor D for 36° at 10 %.",
+          "The chute must roll one link (12 mm) away from the switch.",
+          "If it goes towards the switch, sticks or stays put, press Back and stop here."
+        ],
+        [
+          "Slå på og kjør én kloss én gang, motor D i 36° med fart 10 %.",
+          "Rennen skal rulle ett ledd (12 mm) bort fra bryteren.",
+          "Går den mot bryteren, setter seg fast eller står stille, trykk Tilbake og stopp her."
+        ],
+        [
+          "Включите питание и один раз запустите один блок, мотор D на 36° со скоростью 10 %.",
+          "Лоток должен отъехать от датчика касания на одно звено (12 мм).",
+          "Если он едет к датчику, застрял или стоит, нажмите «Назад» и прекратите проверку."
+        ],
+        [
+          "Schalte ein und starte einmal nur einen Block, Motor D um 36° mit 10 % Tempo.",
+          "Die Rutsche muss ein Glied (12 mm) vom Taster wegrollen.",
+          "Rollt sie zum Taster, klemmt sie oder bleibt sie stehen, drücke Zurück und brich ab."
+        ]
+      ]
+    },
+    {
+      "id": "direction-gate",
+      "refs": [],
+      "eye": [0, -0.36, -1],
+      "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
+      "text": [
+        [
+          "Run A for 10° at 10 %, wait 2 s, then A for 10° at −10 %.",
+          "From behind, the round end of the black arm must first swing 2 mm towards the switch.",
+          "If it does anything else, press Back and stop here."
+        ],
+        [
+          "Kjør A i 10° med fart 10 %, vent 2 s, kjør så A i 10° med fart −10 %.",
+          "Sett bakfra skal den runde enden av den svarte armen først svinge 2 mm mot bryteren.",
+          "Gjør den noe annet, trykk Tilbake og stopp her."
+        ],
+        [
+          "Запустите A на 10° со скоростью 10 %, подождите 2 с, затем A на 10° со скоростью −10 %.",
+          "Если смотреть сзади, круглый конец чёрного рычага сначала сдвигается на 2 мм к датчику касания.",
+          "Если происходит что-то другое, нажмите «Назад» и прекратите проверку."
+        ],
+        [
+          "Starte A um 10° mit 10 % Tempo, warte 2 s, dann A um 10° mit −10 % Tempo.",
+          "Von hinten gesehen muss das runde Ende des schwarzen Arms zuerst 2 mm zum Taster schwenken.",
+          "Macht es etwas anderes, drücke Zurück und brich ab."
+        ]
+      ]
+    },
+    {
       "id": "release",
       "refs": [],
       "eye": [0, -0.25, 1],
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
       "text": [
         [
-          "Keep power off and leave the chute empty.",
+          "Switch off and check that the chute is empty and the cam points down.",
           "Before any lesson, repeat step 237 by hand and finish at the first click.",
           "If there is no click before the 10 mm limit, stop and recheck step 235."
         ],
         [
-          "La strømmen være av og rennen være tom.",
+          "Slå av og sjekk at rennen er tom og kammen peker ned.",
           "Før en øvelse må du gjenta trinn 237 for hånd og avslutte ved første klikk.",
           "Stopp og sjekk trinn 235 på nytt hvis du ikke hører et klikk før grensen på 10 mm."
         ],
         [
-          "Оставьте питание выключенным, а лоток пустым.",
+          "Выключите питание и проверьте, что лоток пуст, а кулачок направлен вниз.",
           "Перед занятием повторите шаг 237 вручную и остановитесь при первом щелчке.",
           "Если до предела 10 мм нет щелчка, остановитесь и вернитесь к шагу 235."
         ],
         [
-          "Lass den Strom aus und die Rutsche leer.",
+          "Schalte aus und prüfe, ob die Rutsche leer ist und der Nocken nach unten zeigt.",
           "Wiederhole vor jeder Übung Schritt 237 von Hand und stoppe beim ersten Klick.",
           "Bleibt der Klick vor der Grenze von 10 mm aus, stoppe und prüfe Schritt 235 erneut."
         ]

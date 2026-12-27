@@ -11,7 +11,7 @@ The cups are separate. Keep the power off during assembly and hand checks.
 Blue part numbers show lengths in studs and cable lengths are in cm. Coloured lines trace black leads.
 Count 392 items including the pack and four leads. Keep a ruler handy. Close-ups omit parts and leads for clarity. Leave them attached.
 Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in cups 1–3. Red goes in cup 4.
-The last checks are Brick Studio trials. Run no program during them. Before any powered lesson verify the motor directions empty, keep hands clear and never seek the switch under power.
+Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the switch under power.
 
 The 387 placements include eight loose colour samples and one EV3 with its pack. Count the brick and pack separately for 388 pieces. Add four black leads for 392 items.
 
@@ -22,7 +22,7 @@ The 387 placements include eight loose colour samples and one EV3 with its pack.
 | 1 | Touch sensor at the switch end | 35 cm |
 | 3 | Colour sensor beside the screen | 25 cm |
 
-Keep the feed gate empty during the hand checks. The cup positions, motor directions, cam travel and switch click need a trial on the physical model. Index the belt by hand.
+Keep the feed gate empty during the hand checks and the motor test. The cup positions, motor directions, cam travel and switch click need a trial on the physical model. Index the belt by hand.
 
 ## Samples and console
 
@@ -856,8 +856,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 ### 103 · [LEGO p. 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=55)
 
 1. Have a helper hold both ends level, grey side of the new beam inwards.
-2. Start the two red pins, then line up each axle tip between its two black pins.
-3. Guide the four black pins and both axles in together and press evenly.
+2. Start only the two red pins.
+3. Line up each axle between its two black pins, then press all six in together.
 
 ![Step 103](../../../../../robots/color-sorter/guide/103.webp)
 
@@ -1320,7 +1320,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 161 · [LEGO p. 83](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=83)
 
-1. Slide the grey connectors onto the axle with both round holes on the same side.
+1. Slide the grey connectors onto the axle.
+2. Point both round ends the same way, out to the side of the three-hole block.
 
 2 × `6536-71`
 
@@ -1358,7 +1359,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 166 · [LEGO p. 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=86)
 
-1. Slide the grey connectors onto the axle with both round holes on the same side.
+1. Slide the grey connectors onto the axle.
+2. Point both round ends the same way, out to the side of the three-hole block.
 
 2 × `6536-71`
 
@@ -1969,10 +1971,36 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ![Step 239](../../../../../robots/color-sorter/guide/239.webp)
 
+## Test the motors empty
+
 ### 240 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
 
-1. Keep power off and leave the chute empty.
+1. Keep the EV3 off, the chute empty and the cam down.
+2. Roll the outlet by hand to the yellow cup, 102 mm from the mark.
+3. Keep hands clear for the two motor tests that follow.
+
+![Step 240](../../../../../robots/color-sorter/guide/240.webp)
+
+### 241 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
+
+1. Switch on and run one block once, motor D for 36° at 10 %.
+2. The chute must roll one link (12 mm) away from the switch.
+3. If it goes towards the switch, sticks or stays put, press Back and stop here.
+
+![Step 241](../../../../../robots/color-sorter/guide/241.webp)
+
+### 242 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
+
+1. Run A for 10° at 10 %, wait 2 s, then A for 10° at −10 %.
+2. From behind, the round end of the black arm must first swing 2 mm towards the switch.
+3. If it does anything else, press Back and stop here.
+
+![Step 242](../../../../../robots/color-sorter/guide/242.webp)
+
+### 243 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
+
+1. Switch off and check that the chute is empty and the cam points down.
 2. Before any lesson, repeat step 237 by hand and finish at the first click.
 3. If there is no click before the 10 mm limit, stop and recheck step 235.
 
-![Step 240](../../../../../robots/color-sorter/guide/240.webp)
+![Step 243](../../../../../robots/color-sorter/guide/243.webp)

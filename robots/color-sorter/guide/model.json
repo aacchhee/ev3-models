@@ -50,10 +50,10 @@
    "Verwende die beiden Proben jeder Farbe für längere Projekte mehrmals. Für drei Farben nimm Blau, Grün und Gelb in Schalen 1–3. Rot gehört in Schale 4."
   ],
   [
-   "The last checks are Brick Studio trials. Run no program during them. Before any powered lesson verify the motor directions empty, keep hands clear and never seek the switch under power.",
-   "De siste kontrollene er forsøk fra Brick Studio. Ikke kjør programmer da. Før en motorøvelse må du teste retningen uten last og holde hendene unna. Søk aldri etter bryteren med motoren.",
-   "Последние проверки предложены Brick Studio. Не запускайте программы. Перед работой с приводом проверьте направления моторов без груза и уберите руки. Не ищите датчик с помощью мотора.",
-   "Die letzten Prüfungen sind Versuche von Brick Studio. Starte dabei kein Programm. Prüfe vor Motorversuchen die Drehrichtungen ohne Last und halte die Hände fern. Suche den Taster nie mit Motorantrieb."
+   "Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the switch under power.",
+   "Trinn 234–243 er forsøk fra Brick Studio. Kjør motorene bare i trinn 241 og 242, med tom renne og hendene unna. Søk aldri etter bryteren med motoren.",
+   "Шаги 234–243 предложены Brick Studio. Включайте моторы только на шагах 241 и 242, с пустым лотком и убрав руки. Не ищите датчик с помощью мотора.",
+   "Die Schritte 234–243 sind Versuche von Brick Studio. Starte Motoren nur in den Schritten 241 und 242, mit leerer Rutsche und ohne Hände in der Nähe. Suche den Taster nie mit Motorantrieb."
   ]
  ],
  "steps": [
@@ -1085,10 +1085,10 @@
   },
   {
    "text": [
-    "Have a helper hold both ends level, grey side of the new beam inwards.\nStart the two red pins, then line up each axle tip between its two black pins.\nGuide the four black pins and both axles in together and press evenly.",
-    "La en hjelper holde begge ender på samme høyde, med gråsiden av den nye bjelken innover.\nFør de to røde pinnene litt inn og rett inn hver akselspiss mellom de to svarte pinnene.\nFør de fire svarte pinnene og begge akslene inn samtidig og trykk jevnt.",
-    "Пусть помощник держит оба конца на одном уровне, серой стороной новой балки внутрь.\nНаживите два красных штифта и направьте конец каждой оси между двумя чёрными штифтами.\nВставьте четыре чёрных штифта и обе оси одновременно, нажимая равномерно.",
-    "Lass beide Enden auf gleicher Höhe halten, mit der grauen Balkenseite nach innen.\nSetze die beiden roten Stifte an und richte jede Achsspitze zwischen den beiden schwarzen Stiften aus.\nFühre alle vier schwarzen Stifte und beide Achsen gleichzeitig ein und drücke gleichmäßig."
+    "Have a helper hold both ends level, grey side of the new beam inwards.\nStart only the two red pins.\nLine up each axle between its two black pins, then press all six in together.",
+    "La en hjelper holde begge ender på samme høyde, gråsiden innover.\nSett først bare de to røde pinnene litt inn.\nRett inn hver aksel mellom de to svarte pinnene og trykk alle seks inn samtidig.",
+    "Пусть помощник держит оба конца на одном уровне, серой стороной внутрь.\nСначала наживите только два красных штифта.\nВыровняйте каждую ось между двумя чёрными штифтами и вдавите все шесть одновременно.",
+    "Lass beide Enden auf gleicher Höhe halten, graue Seite nach innen.\nSetze zuerst nur die beiden roten Stifte an.\nRichte jede Achse zwischen ihren zwei schwarzen Stiften aus und drücke alle sechs gleichzeitig ein."
    ],
    "parts": "",
    "page": 55
@@ -1669,10 +1669,10 @@
   },
   {
    "text": [
-    "Slide the grey connectors onto the axle with both round holes on the same side.",
-    "Tre de grå koblingene på akselen med begge runde hull på samme side.",
-    "Наденьте серые соединители на ось круглыми отверстиями в одну сторону.",
-    "Schiebe die grauen Verbinder mit beiden runden Löchern zur gleichen Seite auf die Achse."
+    "Slide the grey connectors onto the axle.\nPoint both round ends the same way, out to the side of the three-hole block.",
+    "Tre de grå koblingene på akselen.\nLa begge de runde endene peke samme vei, ut til siden for klossen med tre hull.",
+    "Наденьте серые соединители на ось.\nНаправьте оба круглых конца в одну сторону, вбок от блока с тремя отверстиями.",
+    "Schiebe die grauen Verbinder auf die Achse.\nRichte beide runden Enden gleich aus, seitlich vom Block mit drei Löchern."
    ],
    "parts": "6536-71:2",
    "page": 83
@@ -1719,10 +1719,10 @@
   },
   {
    "text": [
-    "Slide the grey connectors onto the axle with both round holes on the same side.",
-    "Tre de grå koblingene på akselen med begge runde hull på samme side.",
-    "Наденьте серые соединители на ось круглыми отверстиями в одну сторону.",
-    "Schiebe die grauen Verbinder mit beiden runden Löchern zur gleichen Seite auf die Achse."
+    "Slide the grey connectors onto the axle.\nPoint both round ends the same way, out to the side of the three-hole block.",
+    "Tre de grå koblingene på akselen.\nLa begge de runde endene peke samme vei, ut til siden for klossen med tre hull.",
+    "Наденьте серые соединители на ось.\nНаправьте оба круглых конца в одну сторону, вбок от блока с тремя отверстиями.",
+    "Schiebe die grauen Verbinder auf die Achse.\nRichte beide runden Enden gleich aus, seitlich vom Block mit drei Löchern."
    ],
    "parts": "6536-71:2",
    "page": 86
@@ -2459,10 +2459,40 @@
   },
   {
    "text": [
-    "Keep power off and leave the chute empty.\nBefore any lesson, repeat step 237 by hand and finish at the first click.\nIf there is no click before the 10 mm limit, stop and recheck step 235.",
-    "La strømmen være av og rennen være tom.\nFør en øvelse må du gjenta trinn 237 for hånd og avslutte ved første klikk.\nStopp og sjekk trinn 235 på nytt hvis du ikke hører et klikk før grensen på 10 mm.",
-    "Оставьте питание выключенным, а лоток пустым.\nПеред занятием повторите шаг 237 вручную и остановитесь при первом щелчке.\nЕсли до предела 10 мм нет щелчка, остановитесь и вернитесь к шагу 235.",
-    "Lass den Strom aus und die Rutsche leer.\nWiederhole vor jeder Übung Schritt 237 von Hand und stoppe beim ersten Klick.\nBleibt der Klick vor der Grenze von 10 mm aus, stoppe und prüfe Schritt 235 erneut."
+    "Keep the EV3 off, the chute empty and the cam down.\nRoll the outlet by hand to the yellow cup, 102 mm from the mark.\nKeep hands clear for the two motor tests that follow.",
+    "La EV3 være av, rennen tom og kammen nede.\nRull utløpet for hånd til den gule koppen, 102 mm fra merket.\nHold hendene unna under de to motortestene som følger.",
+    "Оставьте EV3 выключенным, лоток пустым, а кулачок опущенным.\nВручную подведите выход к жёлтой чашке, 102 мм от отметки.\nВо время двух следующих проверок моторов держите руки в стороне.",
+    "Lass den EV3 aus, die Rutsche leer und den Nocken unten.\nRolle den Auslass von Hand zur gelben Schale, 102 mm von der Markierung.\nHalte bei den beiden folgenden Motortests die Hände fern."
+   ],
+   "parts": "",
+   "page": 115
+  },
+  {
+   "text": [
+    "Switch on and run one block once, motor D for 36° at 10 %.\nThe chute must roll one link (12 mm) away from the switch.\nIf it goes towards the switch, sticks or stays put, press Back and stop here.",
+    "Slå på og kjør én kloss én gang, motor D i 36° med fart 10 %.\nRennen skal rulle ett ledd (12 mm) bort fra bryteren.\nGår den mot bryteren, setter seg fast eller står stille, trykk Tilbake og stopp her.",
+    "Включите питание и один раз запустите один блок, мотор D на 36° со скоростью 10 %.\nЛоток должен отъехать от датчика касания на одно звено (12 мм).\nЕсли он едет к датчику, застрял или стоит, нажмите «Назад» и прекратите проверку.",
+    "Schalte ein und starte einmal nur einen Block, Motor D um 36° mit 10 % Tempo.\nDie Rutsche muss ein Glied (12 mm) vom Taster wegrollen.\nRollt sie zum Taster, klemmt sie oder bleibt sie stehen, drücke Zurück und brich ab."
+   ],
+   "parts": "",
+   "page": 115
+  },
+  {
+   "text": [
+    "Run A for 10° at 10 %, wait 2 s, then A for 10° at −10 %.\nFrom behind, the round end of the black arm must first swing 2 mm towards the switch.\nIf it does anything else, press Back and stop here.",
+    "Kjør A i 10° med fart 10 %, vent 2 s, kjør så A i 10° med fart −10 %.\nSett bakfra skal den runde enden av den svarte armen først svinge 2 mm mot bryteren.\nGjør den noe annet, trykk Tilbake og stopp her.",
+    "Запустите A на 10° со скоростью 10 %, подождите 2 с, затем A на 10° со скоростью −10 %.\nЕсли смотреть сзади, круглый конец чёрного рычага сначала сдвигается на 2 мм к датчику касания.\nЕсли происходит что-то другое, нажмите «Назад» и прекратите проверку.",
+    "Starte A um 10° mit 10 % Tempo, warte 2 s, dann A um 10° mit −10 % Tempo.\nVon hinten gesehen muss das runde Ende des schwarzen Arms zuerst 2 mm zum Taster schwenken.\nMacht es etwas anderes, drücke Zurück und brich ab."
+   ],
+   "parts": "",
+   "page": 115
+  },
+  {
+   "text": [
+    "Switch off and check that the chute is empty and the cam points down.\nBefore any lesson, repeat step 237 by hand and finish at the first click.\nIf there is no click before the 10 mm limit, stop and recheck step 235.",
+    "Slå av og sjekk at rennen er tom og kammen peker ned.\nFør en øvelse må du gjenta trinn 237 for hånd og avslutte ved første klikk.\nStopp og sjekk trinn 235 på nytt hvis du ikke hører et klikk før grensen på 10 mm.",
+    "Выключите питание и проверьте, что лоток пуст, а кулачок направлен вниз.\nПеред занятием повторите шаг 237 вручную и остановитесь при первом щелчке.\nЕсли до предела 10 мм нет щелчка, остановитесь и вернитесь к шагу 235.",
+    "Schalte aus und prüfe, ob die Rutsche leer ist und der Nocken nach unten zeigt.\nWiederhole vor jeder Übung Schritt 237 von Hand und stoppe beim ersten Klick.\nBleibt der Klick vor der Grenze von 10 mm aus, stoppe und prüfe Schritt 235 erneut."
    ],
    "parts": "",
    "page": 115

@@ -192,6 +192,38 @@ def directions():
     print(f'{checks} collar approaches, {len(ARROWS)} multi-socket views and rocker hole numbers checked')
 
 
+def references():
+    """Keep the step numbers and the direction test values in the captions current."""
+    import re
+    import trials
+    plan, _, _ = load(HERE)
+    number = {s['id']:n for n,s in enumerate(plan['steps'],1)}
+    text = {s['id']:[' '.join(t) for t in s['text']] for s in plan['steps']}
+    word = r'(?:step|trinn|шаг\w*|Schritt)'
+    links = {'socket-three':['console-front'],'belt-motor':['brace-seat'],
+             'touch-wire':['console-front'],'route':['feet-lock'],'retainer':['retainer-seat'],
+             'slider':['crank-seat','top-triangles-seat'],'lay-feeder':['close-loop'],
+             'find-index':['lay-feeder'],'return':['index'],'release':['return','index']}
+    for key,rows in text.items():
+        for language,row in enumerate(rows):
+            found = [int(n) for n in re.findall(word+r' (\d+)',row)]
+            if found!=[number[k] for k in links.get(key,[])]:
+                raise ValueError(('Step reference',key,language,found))
+    ends = [number[k] for k in ('find-index','release','direction-belt','direction-gate')]
+    for row in plan['reader']['use'][-1]:
+        if [int(n) for n in re.findall(r'\d+',row)]!=ends:
+            raise ValueError(('Trial steps',row))
+    values = {'direction-start':[trials.START],
+              'direction-belt':[trials.BELT,trials.POWER,trials.LINK],
+              'direction-gate':[trials.GATE,trials.POWER,2,trials.GATE,trials.POWER,2]}
+    for key,expected in values.items():
+        for row in text[key]:
+            found = [int(n) for n in re.findall(r'(?<!EV)\d+',row)]
+            if found!=expected:
+                raise ValueError(('Direction test values',key,found))
+    print('Step references and direction test values agree in all four languages')
+
+
 def inventory(rows):
     """Reconcile colour and design, including separate battery and leads."""
     from collections import Counter
@@ -330,6 +362,7 @@ def review(report, index):
     motion.exposed(parts,frames)
     motion.presentation(parts)
     motion.feed(parts)
+    motion.trial(parts)
     motion.guards(parts,frames)
     motion.cables(parts,plan)
     print('Full geometry, motion and guide checks passed')
@@ -348,6 +381,7 @@ if __name__ == '__main__':
     joint_seats()
     drawing_depths()
     directions()
+    references()
     model, ids = model_files()
     drawings(model)
     if args.full:

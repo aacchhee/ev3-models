@@ -36,7 +36,7 @@ def render(directory, plan, rows, frames, chosen, cover):
     import numpy as np
     from PIL import Image
     import draw
-    import fast, details, fitting, wiring, insets, treads
+    import fast, details, fitting, wiring, insets, treads, trials
     fast.install()
     from connections import reference
 
@@ -86,6 +86,8 @@ def render(directory, plan, rows, frames, chosen, cover):
             details.zero_check(parts, number, key == 'find-index').save(file)
         elif key in ('stroke','return'):
             details.bins(parts, number, key=='return').save(file)
+        elif key in ('direction-start','direction-belt','direction-gate'):
+            trials.picture(parts, number, key).save(file)
         elif key == 'release':
             index = next(n for n, f in enumerate(frames, 1) if f.step['id'] == 'index')
             details.ready(parts, number, index).save(file)
@@ -96,6 +98,9 @@ def render(directory, plan, rows, frames, chosen, cover):
             if key == 'front-bridge-seat':
                 # The full seated conveyor appears below the two working views.
                 opts.update(W=1760, H=820, overview=False)
+            elif key == 'rocker-sleeve':
+                # One open end is enough. The section shows the centred sleeve.
+                opts.update(view=False)
             draw.auto(file, number, old, groups, spec['eye'], hand=spec.get('arrows', []),
                       whole=spec.get('whole', False), **opts)
         else:
@@ -186,7 +191,7 @@ def manual(plan, data):
         '| D | Large motor for the belt | 50 cm |',
         '| 1 | Touch sensor at the switch end | 35 cm |',
         '| 3 | Colour sensor beside the screen | 25 cm |', '',
-        'Keep the feed gate empty during the hand checks. The cup positions, motor directions, '
+        'Keep the feed gate empty during the hand checks and the motor test. The cup positions, motor directions, '
         'cam travel and switch click need a trial on the physical model. Index the belt by hand.', '',
     ]
     for n,(spec,row) in enumerate(zip(plan['steps'],data['steps'],strict=True),1):

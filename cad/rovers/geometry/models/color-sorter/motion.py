@@ -250,6 +250,62 @@ def feed(parts):
     print('Feeder sampled every 15 degrees with a 19 LDU follower rise')
 
 
+def trial(parts):
+    """The empty direction test, including both wrong directions, before anything can touch."""
+    from open3d.t.geometry import RaycastingScene
+    import trials
+    placed3 = {i:(p,None,m) for i,(p,m) in parts.items()}
+    base = np.linalg.inv(parts[192][1])
+    local = {i:(p,base@m) for i,(p,m) in parts.items() if 192<=i<=344}
+    turning = {193,194,199,200,201}
+
+    def blocked(angle):
+        q = g.rotation(angle,'z',[0,0,0])
+        for i in (200,201):
+            for j in set(local)-turning:
+                hit = g.shared((local[i][0],q@local[i][1]),local[j])
+                if hit and hit[0]>5:
+                    return j
+    for angle in range(-trials.GATE,trials.GATE+1):
+        if blocked(angle):
+            raise ValueError(('Arm in the direction test',angle,blocked(angle)))
+    stop = next(a for a in range(trials.GATE,91) if blocked(-a))
+    if stop-trials.GATE<5 or any(blocked(a) for a in range(0,91,5)):
+        raise ValueError(('Reverse margin',stop))
+    # A wrong sign on D moves one link towards the switch, far short of contact.
+    mm = trials.START-trials.LINK
+    if trials.BELT*120/360!=trials.LINK or mm<50 or trials.START+trials.LINK>150:
+        raise ValueError('Check the starting position')
+    dx = [trials.carriage(placed3,trials.START+s*trials.LINK) for s in (-1,1)]
+    if min(dx)<-360 or max(dx)>0:
+        raise ValueError(('Outside the sampled hopper stroke',dx))
+    # From behind and slightly above, the round end stays in view over the EV3.
+    eye = np.array([0,-.36,-1])/np.linalg.norm([0,-.36,-1])
+    seen = []
+    for angle in (0,trials.GATE):
+        world = RaycastingScene(nthreads=1)
+        shift = g.shift(trials.carriage(placed3,trials.START),0,0)
+        for i,(p,m) in parts.items():
+            if i<33:
+                continue
+            if 192<=i<=344 and i not in trials.BELT_LINKS:
+                m = shift@(trials.cam(placed3,angle)@m if i in turning else m)
+            v = placed(g._triangles(p+'.dat').reshape(-1,3),m).astype('float32')
+            k = world.add_triangles(v,np.arange(len(v),dtype='uint32').reshape(-1,3))
+            if i==200:
+                arm = k
+        a = np.linspace(0,2*np.pi,24,endpoint=False)
+        ring = np.column_stack([7.5*np.cos(a),-20+7.5*np.sin(a),np.full(24,-100.),np.ones(24)])
+        points = (shift@trials.cam(placed3,angle)@parts[192][1]@ring.T).T[:,:3]
+        rays = np.column_stack([points+eye*3000,np.tile(-eye,(24,1))]).astype('float32')
+        ids = world.cast_rays(rays,nthreads=1)['geometry_ids'].numpy()
+        seen.append(float((ids==arm).mean()))
+    if min(seen)<.6:
+        raise ValueError(('Round end hidden from behind',seen))
+    print(f'Direction test: {mm} mm left before the switch after a wrong D sign, arm clear for '
+          f'{stop-1}° the wrong way, {min(seen):.0%} of the round end in view from behind')
+
+
 def cables(parts,plan):
     """Sample route lengths and clearance against the fixed and moving meshes."""
     from open3d.core import Tensor
