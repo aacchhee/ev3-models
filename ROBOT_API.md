@@ -48,7 +48,7 @@ and the [complete method implementations](behaviors.py).
 
 | Build | Try | What the brick does |
 |---|---|---|
-| `driving-base`, `robot-arm` | `lift(30)`, `at_home()` | Raise the fitted lift or test both arm home indicators |
+| `driving-base`, `robot-arm` | `lift(30)`, `at_home()` | Raise and return the fitted lift or test both arm home indicators |
 | `color-sorter` | `bin_number()`, `sort_if_home()` | Resolve a color to a slot and guard the feeder |
 | `gripp3r`, `track3r-claw` | `grip_on_contact()`, `engage()` | Act on contact or move the selected attachment |
 | `enterprise-dual`, `discovery-dual` | `follow_line_dual(2)`, `align_to_line()` | Steer on the two readings and square up |

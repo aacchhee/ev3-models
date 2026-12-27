@@ -42,14 +42,24 @@ class Education(unittest.TestCase):
             base = robot_for("driving-base", roles=layout)
             self.assertIn("lift", base.api())
             self.assertNotIn("lift_on_contact", base.api())
-            for degrees in (0, True, -46, 46, 12.5):
+            for degrees in (0, True, -46, -45, -1, 46, 12.5):
                 with self.assertRaises(ValueError):
                     base().lift(degrees)
-            run = snippet(base, ["r.drive_turn(90)", "r.lift(45)", "r.lift(-45)"])
+            run = snippet(base, ["r.drive_turn(90)", "r.lift(45)"])
             events, status, _ = simulate(run, motor_types=types(base.profile))
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(moves(events), [(9, 25, 193), (4, 15, 45), (4, -15, 45)])
             self.assertEqual([e[4] for e in events if e[0] == "step_sync"], [200])
+
+    def test_lift_strokes_always_return_to_level(self):
+        base = robot_for("driving-base", roles={"lift": "A"})
+        for degrees in (-45, -25, -1, 0, 46):
+            with self.assertRaises(ValueError):
+                snippet(base, [f"r.lift({degrees})"])
+        run = snippet(base, ["r.lift(30)", "r.lift(1)", "r.lift_cycle()"])
+        events, status, _ = simulate(run, motor_types=types(base.profile))
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(1, s, d) for d in (30, 1, 45) for s in (15, -15)])
 
     def test_sorter_device_types_and_return(self):
         cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))

@@ -18,8 +18,6 @@ class Load:
     def lift_cycle(self):
         """From the horizontal guide pose, raise once and return to the same angle."""
         self.lift(45)
-        self.wait(0.3)
-        self.lift(-45)
 
 
 class Sort:

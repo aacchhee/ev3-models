@@ -32,8 +32,13 @@ class DrivingBase(TwoWheelVehicle):
 
     @command
     def lift(self, degrees=45):
-        """Raise from the guide pose or lower by the same amount from the raised pose."""
-        self.motor(self.roles["lift"], degrees=travel(degrees, 45), speed=15 if degrees > 0 else -15)
+        """From level, lift through 1 to 45 degrees, pause and return to level."""
+        if type(degrees) is not int or not 1 <= degrees <= 45:
+            raise ValueError("lift from level by 1 to 45 whole degrees")
+        port = self.roles["lift"]
+        self.motor(port, degrees=degrees, speed=15)
+        self.wait(0.3)
+        self.motor(port, degrees=degrees, speed=-15)
 
 
 class ColorSorter(Mechanism):
