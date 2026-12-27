@@ -1592,7 +1592,7 @@
 
 ## 35 · Drive wheels
 
-1. This is the right drive.
+1. This is the right drive as the robot faces forward.
 2. Put the cross end of the tan pin into the middle hole of the lug.
 
 :::
@@ -1601,7 +1601,7 @@
 
 ## 35 · Drivhjul
 
-1. Dette er høyre drivmotor.
+1. Dette er høyre drivmotor sett i kjøreretningen.
 2. Sett kryssenden av den beige pinnen i det midterste hullet på festet.
 
 :::
@@ -1610,7 +1610,7 @@
 
 ## 35 · Ведущие колёса
 
-1. Это правый привод.
+1. Это правый привод по ходу движения робота.
 2. Вставьте крестообразный конец бежевого штифта в среднее отверстие выступа.
 
 :::
@@ -1619,7 +1619,7 @@
 
 ## 35 · Antriebsräder
 
-1. Das ist der rechte Antrieb.
+1. Dies ist der rechte Antrieb in Fahrtrichtung.
 2. Stecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche.
 
 :::
@@ -2348,7 +2348,7 @@
 
 ## 51 · Drive wheels
 
-1. Build the left drive separately on the table.
+1. Build the left drive separately, again looking in the direction of travel.
 2. Put the cross end of the tan pin into the middle hole of the lug.
 
 :::
@@ -2357,7 +2357,7 @@
 
 ## 51 · Drivhjul
 
-1. Bygg venstre drivverk separat på bordet.
+1. Bygg venstre drivverk separat, sett i kjøreretningen.
 2. Sett kryssenden av den beige pinnen i det midterste hullet på festet.
 
 :::
@@ -2366,7 +2366,7 @@
 
 ## 51 · Ведущие колёса
 
-1. Соберите левый привод отдельно на столе.
+1. Отдельно соберите левый привод по ходу движения робота.
 2. Вставьте крестообразный конец бежевого штифта в среднее отверстие выступа.
 
 :::
@@ -2375,7 +2375,7 @@
 
 ## 51 · Antriebsräder
 
-1. Baue den linken Antrieb separat auf dem Tisch.
+1. Baue den in Fahrtrichtung linken Antrieb separat.
 2. Stecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche.
 
 :::
@@ -4480,7 +4480,7 @@
 
 ## 95 · Гироскоп и задний мотор
 
-1. Сдвиньте тёмные блоки к втулке отверстиями вверх.
+1. Сдвиньте тёмные блоки к втулке так, чтобы круглые отверстия были над осью.
 
 :::
 
@@ -4488,7 +4488,7 @@
 
 ## 95 · Gyrosensor und hinterer Motor
 
-1. Schiebe die dunklen Blöcke mit den Löchern nach oben an die Buchse.
+1. Schiebe die dunklen Blöcke an die Buchse. Die runden Löcher liegen über der Achse.
 
 :::
 
@@ -5598,7 +5598,7 @@
 
 ## 119 · Tilted EV3 brick
 
-1. Plug a 25 cm cable into the right large motor for port A.
+1. Plug a 25 cm lead for A into the right motor by the yellow beam.
 2. Take the cable up inside the post, then hold its end behind the post.
 
 :::
@@ -5607,7 +5607,7 @@
 
 ## 119 · Skrå EV3-kloss
 
-1. Koble en 25 cm kabel til den høyre store motoren for port A.
+1. Koble en 25 cm kabel for A til høyre motor ved den gule bjelken.
 2. Før kabelen opp på innsiden av støtten og hold enden bak støtten.
 
 :::
@@ -5616,7 +5616,7 @@
 
 ## 119 · Наклонный блок EV3
 
-1. Подключите к правому большому мотору кабель 25 см для порта A.
+1. Подключите кабель 25 см для порта A к правому мотору у жёлтой балки.
 2. Проведите кабель вверх с внутренней стороны стойки и держите конец за ней.
 
 :::
@@ -5625,7 +5625,7 @@
 
 ## 119 · Geneigter EV3-Stein
 
-1. Stecke ein 25 cm langes Kabel für Anschluss A in den rechten großen Motor.
+1. Stecke das 25-cm-Kabel für A in den rechten Motor am gelben Balken.
 2. Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze.
 
 :::
@@ -5694,7 +5694,7 @@
 
 ## 121 · Tilted EV3 brick
 
-1. Insert the blue pin, cross end first, at the top.
+1. Insert the blue pin in the upper hole, cross end first.
 
 :::
 
@@ -5702,7 +5702,7 @@
 
 ## 121 · Skrå EV3-kloss
 
-1. Sett den blå pinnen i toppen med kryssenden først.
+1. Sett den blå pinnen i det øverste hullet med kryssenden først.
 
 :::
 
@@ -5710,7 +5710,7 @@
 
 ## 121 · Наклонный блок EV3
 
-1. Вставьте синий штифт сверху крестовым концом.
+1. Вставьте синий штифт в верхнее отверстие крестовым концом вперёд.
 
 :::
 
@@ -5718,7 +5718,7 @@
 
 ## 121 · Geneigter EV3-Stein
 
-1. Stecke den blauen Stift oben mit dem Kreuzende voran ein.
+1. Stecke den blauen Stift mit dem Kreuzende voran ins obere Loch.
 
 :::
 
@@ -6116,7 +6116,7 @@
 
 ## 130 · Tilted EV3 brick
 
-1. Plug a 25 cm cable into the left large motor for port D.
+1. Plug a 25 cm lead for D into the left motor by the gyro.
 2. Take the cable up inside the post, then hold its end behind the post.
 
 :::
@@ -6125,7 +6125,7 @@
 
 ## 130 · Skrå EV3-kloss
 
-1. Koble en 25 cm kabel til den venstre store motoren for port D.
+1. Koble en 25 cm kabel for D til venstre motor ved gyrosensoren.
 2. Før kabelen opp på innsiden av støtten og hold enden bak støtten.
 
 :::
@@ -6134,7 +6134,7 @@
 
 ## 130 · Наклонный блок EV3
 
-1. Подключите к левому большому мотору кабель 25 см для порта D.
+1. Подключите кабель 25 см для порта D к левому мотору у гироскопа.
 2. Проведите кабель вверх с внутренней стороны стойки и держите конец за ней.
 
 :::
@@ -6143,7 +6143,7 @@
 
 ## 130 · Geneigter EV3-Stein
 
-1. Stecke ein 25 cm langes Kabel für Anschluss D in den linken großen Motor.
+1. Stecke das 25-cm-Kabel für D in den linken Motor am Gyrosensor.
 2. Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze.
 
 :::
@@ -6212,7 +6212,7 @@
 
 ## 132 · Tilted EV3 brick
 
-1. Insert the blue pin, cross end first, at the top.
+1. Insert the blue pin in the upper hole, cross end first.
 
 :::
 
@@ -6220,7 +6220,7 @@
 
 ## 132 · Skrå EV3-kloss
 
-1. Sett den blå pinnen i toppen med kryssenden først.
+1. Sett den blå pinnen i det øverste hullet med kryssenden først.
 
 :::
 
@@ -6228,7 +6228,7 @@
 
 ## 132 · Наклонный блок EV3
 
-1. Вставьте синий штифт сверху крестовым концом.
+1. Вставьте синий штифт в верхнее отверстие крестовым концом вперёд.
 
 :::
 
@@ -6236,7 +6236,7 @@
 
 ## 132 · Geneigter EV3-Stein
 
-1. Stecke den blauen Stift oben mit dem Kreuzende voran ein.
+1. Stecke den blauen Stift mit dem Kreuzende voran ins obere Loch.
 
 :::
 
@@ -6632,7 +6632,7 @@
 
 ## 141 · Tilted EV3 brick
 
-1. Connect the right motor to A and the left motor to D.
+1. Connect the motor by the yellow beam to A and the motor by the gyro to D.
 2. Run both leads up the back, keeping A closer to the EV3 where they cross.
 
 :::
@@ -6641,7 +6641,7 @@
 
 ## 141 · Skrå EV3-kloss
 
-1. Koble høyre motor til A og venstre motor til D.
+1. Koble motoren ved den gule bjelken til A og motoren ved gyrosensoren til D.
 2. Før begge kablene opp bak med A nærmest EV3 der de krysser hverandre.
 
 :::
@@ -6650,7 +6650,7 @@
 
 ## 141 · Наклонный блок EV3
 
-1. Подключите правый мотор к A, левый к D.
+1. Подключите мотор у жёлтой балки к порту A, а мотор у гироскопа к D.
 2. Проведите оба кабеля сзади вверх, оставив A ближе к блоку EV3 в месте пересечения.
 
 :::
@@ -6659,7 +6659,7 @@
 
 ## 141 · Geneigter EV3-Stein
 
-1. Verbinde den rechten Motor mit A und den linken mit D.
+1. Verbinde den Motor am gelben Balken mit A und den Motor am Gyrosensor mit D.
 2. Führe beide Kabel hinten hoch und halte A an der Kreuzung näher am EV3.
 
 :::
@@ -9434,7 +9434,7 @@
 
 1. Plug the 50 cm lead into the medium motor.
 2. Loop it behind the EV3 and under the rear guard, clear of the red button.
-3. Bring the end up to C, clear of both wheels.
+3. Plug the other end into C. Keep the cable clear of both wheels.
 
 :::
 
@@ -9444,7 +9444,7 @@
 
 1. Koble kabelen på 50 cm til den mellomstore motoren.
 2. Legg en løkke bak EV3 og under den bakre bøylen, unna den røde knappen.
-3. Før enden opp til C, unna begge hjulene.
+3. Koble den andre enden til C. Hold kabelen unna begge hjulene.
 
 :::
 
@@ -9454,7 +9454,7 @@
 
 1. Подключите кабель 50 см к среднему мотору.
 2. Заведите петлю за EV3 и под заднюю скобу, в стороне от красной кнопки.
-3. Поднимите конец к порту C подальше от колёс.
+3. Подключите другой конец к порту C. Кабель не должен касаться колёс.
 
 :::
 
@@ -9464,7 +9464,7 @@
 
 1. Stecke das 50 cm lange Kabel in den mittleren Motor.
 2. Lege die Schlaufe hinter den EV3 und unter den hinteren Bügel, weg vom roten Knopf.
-3. Führe das Ende zu C hoch, weg von beiden Rädern.
+3. Stecke das andere Ende in C. Halte das Kabel von beiden Rädern fern.
 
 :::
 
@@ -9545,7 +9545,7 @@
 ## 201 · Ultralydarm og stativ
 
 1. La huset til trykksensoren hvile på stativet med begge dekkene på bordet.
-2. Hold roboten oppreist og helt i ro når den starter.
+2. Hold roboten oppreist og helt i ro med hånden når den starter.
 3. La motorene være slått av.
 
 :::

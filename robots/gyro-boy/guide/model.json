@@ -365,10 +365,10 @@
   },
   {
    "text": [
-    "This is the right drive.\nPut the cross end of the tan pin into the middle hole of the lug.",
-    "Dette er høyre drivmotor.\nSett kryssenden av den beige pinnen i det midterste hullet på festet.",
-    "Это правый привод.\nВставьте крестообразный конец бежевого штифта в среднее отверстие выступа.",
-    "Das ist der rechte Antrieb.\nStecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
+    "This is the right drive as the robot faces forward.\nPut the cross end of the tan pin into the middle hole of the lug.",
+    "Dette er høyre drivmotor sett i kjøreretningen.\nSett kryssenden av den beige pinnen i det midterste hullet på festet.",
+    "Это правый привод по ходу движения робота.\nВставьте крестообразный конец бежевого штифта в среднее отверстие выступа.",
+    "Dies ist der rechte Antrieb in Fahrtrichtung.\nStecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
    ],
    "parts": "95658-15:1 3749-19:1",
    "page": 20
@@ -527,10 +527,10 @@
   },
   {
    "text": [
-    "Build the left drive separately on the table.\nPut the cross end of the tan pin into the middle hole of the lug.",
-    "Bygg venstre drivverk separat på bordet.\nSett kryssenden av den beige pinnen i det midterste hullet på festet.",
-    "Соберите левый привод отдельно на столе.\nВставьте крестообразный конец бежевого штифта в среднее отверстие выступа.",
-    "Baue den linken Antrieb separat auf dem Tisch.\nStecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
+    "Build the left drive separately, again looking in the direction of travel.\nPut the cross end of the tan pin into the middle hole of the lug.",
+    "Bygg venstre drivverk separat, sett i kjøreretningen.\nSett kryssenden av den beige pinnen i det midterste hullet på festet.",
+    "Отдельно соберите левый привод по ходу движения робота.\nВставьте крестообразный конец бежевого штифта в среднее отверстие выступа.",
+    "Baue den in Fahrtrichtung linken Antrieb separat.\nStecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
    ],
    "parts": "95658-15:1 3749-19:1",
    "page": 30
@@ -977,8 +977,8 @@
    "text": [
     "Slide the dark blocks up to the bush, holes above the axle.",
     "Skyv de mørke klossene inn til bøssingen med hullene over akslingen.",
-    "Сдвиньте тёмные блоки к втулке отверстиями вверх.",
-    "Schiebe die dunklen Blöcke mit den Löchern nach oben an die Buchse."
+    "Сдвиньте тёмные блоки к втулке так, чтобы круглые отверстия были над осью.",
+    "Schiebe die dunklen Blöcke an die Buchse. Die runden Löcher liegen über der Achse."
    ],
    "parts": "42003-72:2",
    "page": 58
@@ -1218,10 +1218,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm cable into the right large motor for port A.\nTake the cable up inside the post, then hold its end behind the post.",
-    "Koble en 25 cm kabel til den høyre store motoren for port A.\nFør kabelen opp på innsiden av støtten og hold enden bak støtten.",
-    "Подключите к правому большому мотору кабель 25 см для порта A.\nПроведите кабель вверх с внутренней стороны стойки и держите конец за ней.",
-    "Stecke ein 25 cm langes Kabel für Anschluss A in den rechten großen Motor.\nFühre das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
+    "Plug a 25 cm lead for A into the right motor by the yellow beam.\nTake the cable up inside the post, then hold its end behind the post.",
+    "Koble en 25 cm kabel for A til høyre motor ved den gule bjelken.\nFør kabelen opp på innsiden av støtten og hold enden bak støtten.",
+    "Подключите кабель 25 см для порта A к правому мотору у жёлтой балки.\nПроведите кабель вверх с внутренней стороны стойки и держите конец за ней.",
+    "Stecke das 25-cm-Kabel für A in den rechten Motor am gelben Balken.\nFühre das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
    ],
    "parts": "",
    "page": 70
@@ -1238,10 +1238,10 @@
   },
   {
    "text": [
-    "Insert the blue pin, cross end first, at the top.",
-    "Sett den blå pinnen i toppen med kryssenden først.",
-    "Вставьте синий штифт сверху крестовым концом.",
-    "Stecke den blauen Stift oben mit dem Kreuzende voran ein."
+    "Insert the blue pin in the upper hole, cross end first.",
+    "Sett den blå pinnen i det øverste hullet med kryssenden først.",
+    "Вставьте синий штифт в верхнее отверстие крестовым концом вперёд.",
+    "Stecke den blauen Stift mit dem Kreuzende voran ins obere Loch."
    ],
    "parts": "43093-1:1",
    "page": 71
@@ -1329,10 +1329,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm cable into the left large motor for port D.\nTake the cable up inside the post, then hold its end behind the post.",
-    "Koble en 25 cm kabel til den venstre store motoren for port D.\nFør kabelen opp på innsiden av støtten og hold enden bak støtten.",
-    "Подключите к левому большому мотору кабель 25 см для порта D.\nПроведите кабель вверх с внутренней стороны стойки и держите конец за ней.",
-    "Stecke ein 25 cm langes Kabel für Anschluss D in den linken großen Motor.\nFühre das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
+    "Plug a 25 cm lead for D into the left motor by the gyro.\nTake the cable up inside the post, then hold its end behind the post.",
+    "Koble en 25 cm kabel for D til venstre motor ved gyrosensoren.\nFør kabelen opp på innsiden av støtten og hold enden bak støtten.",
+    "Подключите кабель 25 см для порта D к левому мотору у гироскопа.\nПроведите кабель вверх с внутренней стороны стойки и держите конец за ней.",
+    "Stecke das 25-cm-Kabel für D in den linken Motor am Gyrosensor.\nFühre das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
    ],
    "parts": "",
    "page": 74
@@ -1349,10 +1349,10 @@
   },
   {
    "text": [
-    "Insert the blue pin, cross end first, at the top.",
-    "Sett den blå pinnen i toppen med kryssenden først.",
-    "Вставьте синий штифт сверху крестовым концом.",
-    "Stecke den blauen Stift oben mit dem Kreuzende voran ein."
+    "Insert the blue pin in the upper hole, cross end first.",
+    "Sett den blå pinnen i det øverste hullet med kryssenden først.",
+    "Вставьте синий штифт в верхнее отверстие крестовым концом вперёд.",
+    "Stecke den blauen Stift mit dem Kreuzende voran ins obere Loch."
    ],
    "parts": "43093-1:1",
    "page": 75
@@ -1439,10 +1439,10 @@
   },
   {
    "text": [
-    "Connect the right motor to A and the left motor to D.\nRun both leads up the back, keeping A closer to the EV3 where they cross.",
-    "Koble høyre motor til A og venstre motor til D.\nFør begge kablene opp bak med A nærmest EV3 der de krysser hverandre.",
-    "Подключите правый мотор к A, левый к D.\nПроведите оба кабеля сзади вверх, оставив A ближе к блоку EV3 в месте пересечения.",
-    "Verbinde den rechten Motor mit A und den linken mit D.\nFühre beide Kabel hinten hoch und halte A an der Kreuzung näher am EV3."
+    "Connect the motor by the yellow beam to A and the motor by the gyro to D.\nRun both leads up the back, keeping A closer to the EV3 where they cross.",
+    "Koble motoren ved den gule bjelken til A og motoren ved gyrosensoren til D.\nFør begge kablene opp bak med A nærmest EV3 der de krysser hverandre.",
+    "Подключите мотор у жёлтой балки к порту A, а мотор у гироскопа к D.\nПроведите оба кабеля сзади вверх, оставив A ближе к блоку EV3 в месте пересечения.",
+    "Verbinde den Motor am gelben Balken mit A und den Motor am Gyrosensor mit D.\nFühre beide Kabel hinten hoch und halte A an der Kreuzung näher am EV3."
    ],
    "parts": "",
    "page": 81
@@ -2031,10 +2031,10 @@
   },
   {
    "text": [
-    "Plug the 50 cm lead into the medium motor.\nLoop it behind the EV3 and under the rear guard, clear of the red button.\nBring the end up to C, clear of both wheels.",
-    "Koble kabelen på 50 cm til den mellomstore motoren.\nLegg en løkke bak EV3 og under den bakre bøylen, unna den røde knappen.\nFør enden opp til C, unna begge hjulene.",
-    "Подключите кабель 50 см к среднему мотору.\nЗаведите петлю за EV3 и под заднюю скобу, в стороне от красной кнопки.\nПоднимите конец к порту C подальше от колёс.",
-    "Stecke das 50 cm lange Kabel in den mittleren Motor.\nLege die Schlaufe hinter den EV3 und unter den hinteren Bügel, weg vom roten Knopf.\nFühre das Ende zu C hoch, weg von beiden Rädern."
+    "Plug the 50 cm lead into the medium motor.\nLoop it behind the EV3 and under the rear guard, clear of the red button.\nPlug the other end into C. Keep the cable clear of both wheels.",
+    "Koble kabelen på 50 cm til den mellomstore motoren.\nLegg en løkke bak EV3 og under den bakre bøylen, unna den røde knappen.\nKoble den andre enden til C. Hold kabelen unna begge hjulene.",
+    "Подключите кабель 50 см к среднему мотору.\nЗаведите петлю за EV3 и под заднюю скобу, в стороне от красной кнопки.\nПодключите другой конец к порту C. Кабель не должен касаться колёс.",
+    "Stecke das 50 cm lange Kabel in den mittleren Motor.\nLege die Schlaufe hinter den EV3 und unter den hinteren Bügel, weg vom roten Knopf.\nStecke das andere Ende in C. Halte das Kabel von beiden Rädern fern."
    ],
    "parts": "",
    "detail": 1,
@@ -2053,7 +2053,7 @@
   {
    "text": [
     "Rest the touch sensor housing on the stand with both tyres on the table.\nHold the robot upright and still by hand at startup.\nKeep the motors off.",
-    "La huset til trykksensoren hvile på stativet med begge dekkene på bordet.\nHold roboten oppreist og helt i ro når den starter.\nLa motorene være slått av.",
+    "La huset til trykksensoren hvile på stativet med begge dekkene på bordet.\nHold roboten oppreist og helt i ro med hånden når den starter.\nLa motorene være slått av.",
     "Поставьте корпус датчика касания на подставку так, чтобы обе шины касались стола.\nПри запуске удерживайте робота рукой вертикально и неподвижно.\nОставьте моторы выключенными.",
     "Lege das Gehäuse des Berührungssensors auf den Ständer, beide Reifen auf dem Tisch.\nHalte den Roboter beim Start mit der Hand aufrecht und still.\nLass die Motoren ausgeschaltet."
    ],

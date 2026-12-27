@@ -4092,19 +4092,19 @@
    ],
    "text": [
     [
-     "This is the right drive.",
+     "This is the right drive as the robot faces forward.",
      "Put the cross end of the tan pin into the middle hole of the lug."
     ],
     [
-     "Dette er høyre drivmotor.",
+     "Dette er høyre drivmotor sett i kjøreretningen.",
      "Sett kryssenden av den beige pinnen i det midterste hullet på festet."
     ],
     [
-     "Это правый привод.",
+     "Это правый привод по ходу движения робота.",
      "Вставьте крестообразный конец бежевого штифта в среднее отверстие выступа."
     ],
     [
-     "Das ist der rechte Antrieb.",
+     "Dies ist der rechte Antrieb in Fahrtrichtung.",
      "Stecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
     ]
    ],
@@ -5284,19 +5284,19 @@
    ],
    "text": [
     [
-     "Build the left drive separately on the table.",
+     "Build the left drive separately, again looking in the direction of travel.",
      "Put the cross end of the tan pin into the middle hole of the lug."
     ],
     [
-     "Bygg venstre drivverk separat på bordet.",
+     "Bygg venstre drivverk separat, sett i kjøreretningen.",
      "Sett kryssenden av den beige pinnen i det midterste hullet på festet."
     ],
     [
-     "Соберите левый привод отдельно на столе.",
+     "Отдельно соберите левый привод по ходу движения робота.",
      "Вставьте крестообразный конец бежевого штифта в среднее отверстие выступа."
     ],
     [
-     "Baue den linken Antrieb separat auf dem Tisch.",
+     "Baue den in Fahrtrichtung linken Antrieb separat.",
      "Stecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
     ]
    ],
@@ -8233,10 +8233,10 @@
      "Skyv de mørke klossene inn til bøssingen med hullene over akslingen."
     ],
     [
-     "Сдвиньте тёмные блоки к втулке отверстиями вверх."
+     "Сдвиньте тёмные блоки к втулке так, чтобы круглые отверстия были над осью."
     ],
     [
-     "Schiebe die dunklen Blöcke mit den Löchern nach oben an die Buchse."
+     "Schiebe die dunklen Blöcke an die Buchse. Die runden Löcher liegen über der Achse."
     ]
    ],
    "pull": [
@@ -9928,19 +9928,19 @@
    ],
    "text": [
     [
-     "Plug a 25 cm cable into the right large motor for port A.",
+     "Plug a 25 cm lead for A into the right motor by the yellow beam.",
      "Take the cable up inside the post, then hold its end behind the post."
     ],
     [
-     "Koble en 25 cm kabel til den høyre store motoren for port A.",
+     "Koble en 25 cm kabel for A til høyre motor ved den gule bjelken.",
      "Før kabelen opp på innsiden av støtten og hold enden bak støtten."
     ],
     [
-     "Подключите к правому большому мотору кабель 25 см для порта A.",
+     "Подключите кабель 25 см для порта A к правому мотору у жёлтой балки.",
      "Проведите кабель вверх с внутренней стороны стойки и держите конец за ней."
     ],
     [
-     "Stecke ein 25 cm langes Kabel für Anschluss A in den rechten großen Motor.",
+     "Stecke das 25-cm-Kabel für A in den rechten Motor am gelben Balken.",
      "Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
     ]
    ],
@@ -10090,16 +10090,16 @@
    ],
    "text": [
     [
-     "Insert the blue pin, cross end first, at the top."
+     "Insert the blue pin in the upper hole, cross end first."
     ],
     [
-     "Sett den blå pinnen i toppen med kryssenden først."
+     "Sett den blå pinnen i det øverste hullet med kryssenden først."
     ],
     [
-     "Вставьте синий штифт сверху крестовым концом."
+     "Вставьте синий штифт в верхнее отверстие крестовым концом вперёд."
     ],
     [
-     "Stecke den blauen Stift oben mit dem Kreuzende voran ein."
+     "Stecke den blauen Stift mit dem Kreuzende voran ins obere Loch."
     ]
    ],
    "pull": [
@@ -10715,19 +10715,19 @@
    ],
    "text": [
     [
-     "Plug a 25 cm cable into the left large motor for port D.",
+     "Plug a 25 cm lead for D into the left motor by the gyro.",
      "Take the cable up inside the post, then hold its end behind the post."
     ],
     [
-     "Koble en 25 cm kabel til den venstre store motoren for port D.",
+     "Koble en 25 cm kabel for D til venstre motor ved gyrosensoren.",
      "Før kabelen opp på innsiden av støtten og hold enden bak støtten."
     ],
     [
-     "Подключите к левому большому мотору кабель 25 см для порта D.",
+     "Подключите кабель 25 см для порта D к левому мотору у гироскопа.",
      "Проведите кабель вверх с внутренней стороны стойки и держите конец за ней."
     ],
     [
-     "Stecke ein 25 cm langes Kabel für Anschluss D in den linken großen Motor.",
+     "Stecke das 25-cm-Kabel für D in den linken Motor am Gyrosensor.",
      "Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze."
     ]
    ],
@@ -10877,16 +10877,16 @@
    ],
    "text": [
     [
-     "Insert the blue pin, cross end first, at the top."
+     "Insert the blue pin in the upper hole, cross end first."
     ],
     [
-     "Sett den blå pinnen i toppen med kryssenden først."
+     "Sett den blå pinnen i det øverste hullet med kryssenden først."
     ],
     [
-     "Вставьте синий штифт сверху крестовым концом."
+     "Вставьте синий штифт в верхнее отверстие крестовым концом вперёд."
     ],
     [
-     "Stecke den blauen Stift oben mit dem Kreuzende voran ein."
+     "Stecke den blauen Stift mit dem Kreuzende voran ins obere Loch."
     ]
    ],
    "pull": [
@@ -11533,19 +11533,19 @@
    ],
    "text": [
     [
-     "Connect the right motor to A and the left motor to D.",
+     "Connect the motor by the yellow beam to A and the motor by the gyro to D.",
      "Run both leads up the back, keeping A closer to the EV3 where they cross."
     ],
     [
-     "Koble høyre motor til A og venstre motor til D.",
+     "Koble motoren ved den gule bjelken til A og motoren ved gyrosensoren til D.",
      "Før begge kablene opp bak med A nærmest EV3 der de krysser hverandre."
     ],
     [
-     "Подключите правый мотор к A, левый к D.",
+     "Подключите мотор у жёлтой балки к порту A, а мотор у гироскопа к D.",
      "Проведите оба кабеля сзади вверх, оставив A ближе к блоку EV3 в месте пересечения."
     ],
     [
-     "Verbinde den rechten Motor mit A und den linken mit D.",
+     "Verbinde den Motor am gelben Balken mit A und den Motor am Gyrosensor mit D.",
      "Führe beide Kabel hinten hoch und halte A an der Kreuzung näher am EV3."
     ]
    ],
@@ -15659,22 +15659,22 @@
     [
      "Plug the 50 cm lead into the medium motor.",
      "Loop it behind the EV3 and under the rear guard, clear of the red button.",
-     "Bring the end up to C, clear of both wheels."
+     "Plug the other end into C. Keep the cable clear of both wheels."
     ],
     [
      "Koble kabelen på 50 cm til den mellomstore motoren.",
      "Legg en løkke bak EV3 og under den bakre bøylen, unna den røde knappen.",
-     "Før enden opp til C, unna begge hjulene."
+     "Koble den andre enden til C. Hold kabelen unna begge hjulene."
     ],
     [
      "Подключите кабель 50 см к среднему мотору.",
      "Заведите петлю за EV3 и под заднюю скобу, в стороне от красной кнопки.",
-     "Поднимите конец к порту C подальше от колёс."
+     "Подключите другой конец к порту C. Кабель не должен касаться колёс."
     ],
     [
      "Stecke das 50 cm lange Kabel in den mittleren Motor.",
      "Lege die Schlaufe hinter den EV3 und unter den hinteren Bügel, weg vom roten Knopf.",
-     "Führe das Ende zu C hoch, weg von beiden Rädern."
+     "Stecke das andere Ende in C. Halte das Kabel von beiden Rädern fern."
     ]
    ],
    "pull": [],
@@ -15803,7 +15803,7 @@
     ],
     [
      "La huset til trykksensoren hvile på stativet med begge dekkene på bordet.",
-     "Hold roboten oppreist og helt i ro når den starter.",
+     "Hold roboten oppreist og helt i ro med hånden når den starter.",
      "La motorene være slått av."
     ],
     [
