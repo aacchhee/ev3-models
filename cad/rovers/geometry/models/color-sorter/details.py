@@ -1,0 +1,293 @@
+"""Sized side sections, seating comparisons and end-of-build checks from the same CAD."""
+import numpy as np
+from PIL import Image, ImageDraw
+
+import draw
+from assembly import placed, lib
+
+
+def cut(triangles, colours, centre, eye):
+    """Keep the half beyond the shaft axis. Split triangles crossing the cut plane."""
+    depth = (triangles-centre) @ eye
+    keep = (depth <= 0).all(axis=1)
+    cross = np.flatnonzero((depth <= 0).any(axis=1) & ~keep)
+    mesh, shades = [], []
+    for index in cross:
+        tri = triangles[index]
+        d = depth[index]
+        section = []
+        for j in range(3):
+            if (d[j-1] <= 0) != (d[j] <= 0):
+                section.append(tri[j-1]+(tri[j]-tri[j-1])*d[j-1]/(d[j-1]-d[j]))
+            if d[j] <= 0:
+                section.append(tri[j])
+        for k in range(2, len(section)):
+            mesh.append([section[0],section[k-1],section[k]])
+            shades.append(colours[index])
+    if not mesh:
+        return triangles[keep], colours[keep]
+    return np.concatenate([triangles[keep], mesh]), np.r_[colours[keep], shades]
+
+
+def section(parts, spec, key):
+    first, bodies, shafts = spec
+    axis = []
+    for i in [first,*shafts]:
+        p, _, t = parts[i]
+        axis.extend(placed(np.array(lib.pin_axis(p+'.dat')), t))
+    unit = axis[1]-axis[0]
+    unit /= np.linalg.norm(unit)
+    x = np.array(axis) @ unit
+    centre = axis[0] + ((x.min()+x.max())/2-x[0])*unit
+    eye = np.array([0.,0.,1.]) if abs(unit[0]) > .99 else np.array([1.,0.,0.])
+    if abs(unit @ eye) > .0001 or max(np.linalg.norm(np.cross(axis-centre,unit),axis=1)) > .002:
+        raise ValueError(f'Off-axis section at {key}')
+    up = np.cross(eye,unit)
+    if up[1] > 0:
+        up *= -1
+    items = []
+    for i in bodies:
+        name, colour, matrix = parts[i]
+        t, k = draw.coloured(name+'.dat')
+        name = f'section-{key}-{i}'
+        mesh = cut(placed(t,matrix), k, centre, eye)
+        if not len(mesh[0]):
+            continue
+        draw.TUBE[name+'.dat'] = mesh
+        items.append((name,colour,np.eye(4),False))
+    items.extend([(*parts[i],True) for i in [first,*shafts]])
+    w, h = 610, 255
+    s = min((w-30)/(x.max()-x.min()+18), (h-22)/54)
+    cx, cy, _ = draw.camera(eye, up) @ centre
+    image, _ = draw.raster(items, eye, w, h, (cx-w/2/s, cy-h/2/s, s), 2, up)
+    return Image.fromarray(image.astype(np.uint8))
+
+
+def place(image, pic):
+    busy = (np.asarray(image)[:,:,:3] < 248).any(axis=2)
+    if draw.inset(image, pic, busy):
+        return image
+    out = Image.new('RGB', (image.width,image.height+pic.height+22),'white')
+    out.paste(image)
+    x = (image.width-pic.width)//2
+    out.paste(pic,(x,image.height+5))
+    ImageDraw.Draw(out).rounded_rectangle((x-4,image.height+1,x+pic.width+4,out.height-13),
+                                         15,outline=(120,200,165),width=4)
+    return out
+
+
+def pose(parts, ids, translation=None, highlight=()):
+    items = []
+    for i in ids:
+        p, c, m = parts[i]
+        if translation is not None:
+            m = m.copy()
+            m[:3,3] += translation
+        items.append((p,c,m,i in highlight))
+    return items
+
+
+def zero_check(parts, num):
+    """Stop at the first click. The second plate is an upper bound only."""
+    from manual import limit_pose, home_pose
+
+    flat = [(p,c,m[:3,3],m[:3,:3].ravel()) for i,(p,c,m) in sorted(parts.items())]
+
+    def full(rows):
+        result = []
+        for p,c,centre,rotation in rows:
+            m = np.eye(4)
+            m[:3,3],m[:3,:3] = centre,np.reshape(rotation,(3,3))
+            result.append((p,c,m,True))
+        return result
+
+    im = Image.new('RGB', (1500,1200),'white')
+    d = ImageDraw.Draw(im)
+    d.text((36,22),str(num),font=draw.F(84),fill=draw.DARK)
+    for y, items, centre, scale in [
+        (130,full(home_pose(flat)),(337,-78,0),5.2),
+        (700,full(limit_pose(flat)),(300,-24,0),3.3),
+    ]:
+        cam = draw.camera([0,0,1])
+        x0, y0, _ = cam @ centre
+        pic, _ = draw.raster(items, [0,0,1], 1410, 455,
+                              (x0-705/scale,y0-227/scale,scale),2)
+        im.paste(Image.fromarray(pic.astype(np.uint8)), (45,y))
+        d.rounded_rectangle((42,y-2,1457,y+461),14,outline=(120,200,165),width=4)
+        def point(x, y1):
+            return (750+(centre[0]-x)*scale, y+227+(y1-centre[1])*scale)
+        if y == 130:
+            x,t = point(320,-100)
+            d.ellipse((x-56,t-56,x+56,t+56),outline=draw.GREEN,width=8)
+            d.line([(x+105,t),(x+243,t)],fill=draw.GREEN,width=9)
+            d.polygon([(x+75,t),(x+115,t-18),(x+115,t+18)],fill=draw.GREEN)
+        else:
+            hinge = items[3][2][:3,3]
+            for x in (300,hinge[0]):
+                d.line([point(x,0),point(x,-60)],fill=(221,64,32),width=5)
+            x,t = point((hinge[0]+300)/2,-60)
+            d.rounded_rectangle((x-92,t-50,x+92,t+8),10,fill='white',outline=draw.DARK,width=3)
+            d.text((x,t-22),'3 mm',anchor='mm',font=draw.F(40),fill=draw.DARK)
+    return im
+
+
+def bins(parts, num, angles):
+    """Locations from the manual click, which lies between first contact and the limit."""
+    im = Image.new('RGB',(1500,1200),'white')
+    d = ImageDraw.Draw(im)
+    d.text((36,22),str(num),font=draw.F(84),fill=draw.DARK)
+    centre = (170,-154,0)
+    eye = [0,-.28,1]
+    cam = draw.camera(eye)
+    cx,cy,_ = cam @ centre
+    scale = 1.48
+    # Draw the entire left-to-right working span. Ghost the fixed structure.
+    base = pose(parts,range(33,192),highlight=[121,117])
+    from manual import approach_phase
+    # Ghost all 50 links as context. Put the outlet and its bumpers at first touch.
+    x0 = parts[121][2][0,3]-80
+    dx = x0-parts[244][2][0,3]-10
+    flat = [(p,c,m[:3,3],m[:3,:3].ravel()) for i,(p,c,m) in sorted(parts.items())]
+    phase,dy = approach_phase(flat,dx)
+    tray = [i for i in range(192,345) if i not in range(233,240)]
+    base += pose(parts,tray,[dx,dy,0],highlight=list(range(276,345)))
+    base += pose(parts,range(233,240))
+    base += pose(parts,range(345,388))
+    pts, _ = draw.raster(base,eye,1460,750,(-730/scale,cy-375/scale,scale),2)
+    im.paste(Image.fromarray(pts.astype(np.uint8)),(20,120))
+    x0 = 750-(parts[192][2][0,3]+dx)*scale
+    d.line([(x0,755),(x0,1090)],fill=draw.DARK,width=4)
+    d.text((x0-30,925),'0°' if angles else '0 mm',anchor='rm',font=draw.F(37),fill=draw.DARK)
+    y = 897
+    x1 = x0+150*2.5*scale+90
+    a,b = (x1,x0) if angles else (x0,x1)
+    direction = np.sign(b-a)
+    d.line([(a,y),(b,y)],fill=draw.GREEN,width=8)
+    d.polygon([(b,y),(b-direction*35,y-14),(b-direction*35,y+14)],fill=draw.GREEN)
+    for colour,mm in zip((1,2,14,4),(6,54,102,150),strict=True):
+        x = x0+mm*2.5*scale
+        tint = '#'+draw.PAL[colour]
+        d.line([(x,919),(x,964)],fill=tint,width=6)
+        d.polygon([(x-84,965),(x-65,1070),(x+65,1070),(x+84,965)],fill=tint)
+        d.ellipse((x-84,945,x+84,985),fill='white',outline=tint,width=7)
+        d.text((x,1116),f'{mm*3}°' if angles else f'{mm} mm',anchor='mm',
+               font=draw.F(37),fill=draw.DARK)
+    return im
+
+
+def sample(file, parts, num, spec, old):
+    scan = spec['id']=='scan'
+    motor = parts[192][2]
+    T = np.eye(4)
+    if scan:
+        # Turn the unperforated long face down over the upward lens.
+        T[:3,:3] = [[1,0,0],[0,0,-1],[0,1,0]]
+        centre = [-120,-226,-286]
+        dest = [-120,-175,-286]
+    else:
+        T[:3,:3] = motor[:3,:3]
+        centre = placed(np.array([[0.,145,170]]),motor)[0]
+        dest = placed(np.array([[0.,60,170]]),motor)[0]
+    T[:3,3] = centre-T[:3,:3] @ np.array([-120,100,200])
+    new = [(p,c,T @ m,np.zeros(3)) for p,c,m in [parts[i] for i in range(25,29)]]
+    return draw.step(file,num,old,new,spec['eye'],boxparts=[],arrows=[(centre,dest)])
+
+
+def cam_turn(parts, num):
+    """Rotation about the medium motor's local z axis. View from the outlet."""
+    im = Image.new('RGB',(1500,1200),'white')
+    d = ImageDraw.Draw(im)
+    d.text((36,22),str(num),font=draw.F(84),fill=draw.DARK)
+    world = np.linalg.inv(parts[192][2])
+    for n, degree in enumerate([0,90,180]):
+        angle = np.radians(degree)
+        c,s = np.cos(angle),np.sin(angle)
+        rotation = np.array([[c,-s,0,0],[s,c,0,0],[0,0,1,0],[0,0,0,1]])
+        items = []
+        for i in [195,197,198,199,200,202,203,204,316]:
+            p,k,m = parts[i]
+            m = world @ m
+            if i in (199,200):
+                m = rotation @ m
+            if i >= 308 and degree == 180:
+                m[1,3] += 19
+            items.append((p,k,m,i in (200,203,204,317)))
+        x = 15+n*495
+        eye, up = [.12,.05,-1],[0,1,0]
+        p = draw.straight(items,eye,475,825,up=up)
+        im.paste(p,(x,150))
+        d.rounded_rectangle((x,145,x+470,983),19,outline=(120,200,165),width=4)
+        d.text((x+235,1036),str(degree)+'°',anchor='mm',fill=draw.DARK,font=draw.F(55))
+    for x,y,z in [(560,100,940),(940,1136,560)]:
+        d.line([(x,y),(z,y)],fill=draw.GREEN,width=10)
+        k = np.sign(z-x)
+        d.polygon([(z,y),(z-k*40,y-18),(z-k*40,y+18)],fill=draw.GREEN)
+    return im
+
+
+def compare_pin(parts):
+    """Round end out, key in the black elbow. Reversed pin shown beside it."""
+    p,c,t = parts[114]
+    flip = t.copy()
+    flip[:3,:3] = t[:3,:3] @ np.diag([-1,1,-1])
+    out = Image.new('RGB',(620,240),'white')
+    for n,m in enumerate((t,flip)):
+        moved = m.copy()
+        moved[0,3] -= 32
+        panel = draw.straight([(*parts[112],False),(p,c,moved,True)],[-.68,-.6,1],303,224)
+        draw.tick(panel,n==0,(6,6))
+        out.paste(panel,(n*310+4,6))
+    return out
+
+
+def battery(file,num,parts,spec):
+    """Explode the two actual children of the rechargeable EV3 shortcut."""
+    p,c,t = parts[45]
+    from connections import reference
+    items = []
+    for line in lib.text(p+'.dat').splitlines():
+        if line.startswith('1 '):
+            fields = line.split()
+            name, matrix = reference(fields)
+            items.append((name[:-4],c if fields[1]=='16' else int(fields[1]),t @ matrix))
+    body,pack = items
+    offset = t[:3,1]*240
+    target = pack[2][:3,3]
+    draw.step(file,num,[],[(*body,np.zeros(3)),(*pack,offset)],spec['eye'],
+              arrows=[(target+offset,target)],boxparts=[parts[45][:2]])
+
+
+def mount_sockets(base, ids, spec, parts):
+    """Include built-in corner pegs and link clips absent from the generic joint list."""
+    targets = {
+        'drive-rollers-outer': [(74,None)],
+        'drive-rollers-inner': [(78,None)],
+        'return-rollers-outer': [(143,None)],
+        'return-rollers-inner': [(147,None)],
+        'link-222': [(208,1)],
+        'link-229': [(213,1)],
+        'belt-mounts': [(i,j) for i in (234,238) for j in (0,1)],
+    }.get(spec['id'])
+    if not targets:
+        return base
+
+    def marks(rows, shift):
+        result = base(rows,shift)
+        for target,k in targets:
+            name,c,m = parts[target]
+            # 3648b builds its + profile from eight copies of s/3648s02.dat.
+            # The cylinder detector only reports the four peripheral holes.
+            if k is None and name=='3648b':
+                local = [[0,0,-9.625],[0,0,9.625]]
+            else:
+                local = lib.holes(name+'.dat')[k]
+            ends = placed(np.array(local),m)
+            index = ids.index(target)
+            a,b = ends+shift[index]
+            unit = (b-a)/np.linalg.norm(b-a)
+            arm = tuple(m[:3,0]) if k is None else draw.socket_marks.cross_arm(lib,rows[index],ends)
+            key = draw.socket_marks.Socket(index,name,tuple(((a+b)/2).round(3).tolist()),arm)
+            if not any(q==key for _,_,q in result):
+                result.extend(((a,-unit,key),(b,unit,key)))
+        return result
+    return marks

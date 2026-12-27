@@ -1,0 +1,166 @@
+"""Make the Color Sorter assembly guide from stable LDraw references."""
+import argparse
+import json
+import os
+from pathlib import Path
+import sys
+from tempfile import TemporaryDirectory
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[4]
+CAD = ROOT / 'cad'
+VARIANTS = CAD / 'variants'
+SAVED = ROOT / 'robots' / HERE.name / 'guide'
+sys.path[:0] = [str(CAD), str(VARIANTS), str(VARIANTS / 'simple-sugo-standard')]
+from step_plan import load, reader
+from generate import select_steps
+
+
+def trim(path):
+    """Keep a small, consistent white edge around the step and its tray."""
+    from PIL import Image, ImageChops
+    with Image.open(path) as image:
+        rgb = image.convert('RGB')
+    diff = ImageChops.difference(rgb,Image.new('RGB',rgb.size,'white'))
+    box = diff.convert('L').point(lambda v: 255 if v > 8 else 0).getbbox()
+    if not box:
+        raise ValueError(f'Blank illustration {path}')
+    l,t,r,b = box
+    if r-l < rgb.width*.9 or b-t < rgb.height*.9:
+        rgb.crop((max(l-20,0),max(t-20,0),min(rgb.width,r+20),min(rgb.height,b+20))).save(
+            path, quality=94,method=4)
+
+
+def render(directory, plan, rows, frames, chosen, cover):
+    import numpy as np
+    from PIL import Image
+    import draw
+    import fast, details
+    fast.install()
+    from connections import reference
+
+    draw.PAL[28] = 'a38866'
+    def placement(line):
+        fields = line.split()
+        name, matrix = reference(fields)
+        return Path(name).stem, int(fields[1]), matrix
+
+    parts = {i: placement(row) for i, row in rows.items()}
+
+    def picture(file, number, old, groups, spec):
+        cables = [plan['routes'][name] for name in spec.get('routes', [])]
+        opts = dict(boxparts=[parts[i][:2] for i in spec.get('refs', [])] if number else [],
+                    tags=spec.get('tags', []), cables=[(r['points'],r['colour']) for r in cables])
+        key = spec.get('id')
+        if key == 'battery':
+            details.battery(file, number, parts, spec)
+        elif key == 'index':
+            details.zero_check(parts, number).save(file)
+        elif key in ('stroke','return'):
+            details.bins(parts, number, key=='return').save(file)
+        elif key == 'release':
+            details.cam_turn(parts, number).save(file)
+        elif key in ('scan','load'):
+            left = [parts[i] for i in spec['draw'] if i not in range(25,29)]
+            details.sample(file, parts, number, spec, left)
+        elif groups:
+            draw.auto(file, number, old, groups, spec['eye'], hand=spec.get('arrows', []),
+                      whole=spec.get('whole', False), **opts)
+        else:
+            new = [] if number else [(*parts[i], np.zeros(3)) for i in spec['refs']]
+            draw.step(file, number, old, new, spec['eye'], **opts)
+        with Image.open(file) as image:
+            if key in plan['sections']:
+                pic = details.section(parts, plan['sections'][key],key)
+                image = details.place(image.convert('RGB'),pic)
+            elif key == 'motor-mount':
+                image = details.place(image.convert('RGB'),details.compare_pin(parts))
+            image.save(directory / (file.stem + '.webp'), quality=90, method=4)
+        trim(directory / (file.stem + '.webp'))
+
+    with TemporaryDirectory(dir=directory) as tmp:
+        if cover:
+            picture(Path(tmp) / 'cover.png', None, [], [], plan['cover'])
+        for n in chosen:
+            f = frames[n-1]
+            old = [parts[i] for i in f.before]
+            groups = [([parts[i] for i in ids], offset) for ids, offset in f.pull]
+            ids = list(f.before)+[i for group,_ in f.pull for i in group]
+            default = draw.marks
+            draw.marks = details.mount_sockets(default,ids,f.step,parts)
+            try:
+                picture(Path(tmp) / f'{n}.png', n, old, groups, f.step)
+            finally:
+                draw.marks = default
+            print(n, f.step['id'], *draw.REPORT.get(n, ()), flush=True)
+
+
+def manual(plan, data):
+    folder = '../../../../../robots/color-sorter/guide'
+    result = [
+        '# Color Sorter · LEGO Education 45544', '',
+        '[Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json)', '',
+        data['credit'][0], '',
+        f'![Completed Color Sorter]({folder}/cover.webp)', '',
+        *(t[0] for t in data['use']), '',
+        'The 387 placements include eight loose colour samples and one EV3 with its pack. '
+        'Count the brick and pack separately for 388 pieces. Add four black leads for 392 items.', '',
+        '| EV3 port | Device | Cable |', '| --- | --- | --- |',
+        '| A | Medium motor for the feed gate | 35 cm |',
+        '| D | Large motor for the belt | 50 cm |',
+        '| 1 | Touch sensor at the switch end | 35 cm |',
+        '| 3 | Colour sensor beside the screen | 25 cm |', '',
+        'Keep the feed gate empty until the final check. The cup positions, motor directions, '
+        'cam travel and switch click need a trial on the physical model. Index the belt by hand.', '',
+    ]
+    for n,(spec,row) in enumerate(zip(plan['steps'],data['steps'],strict=True),1):
+        if str(n) in plan['chapters']:
+            result.extend(['## '+plan['chapters'][str(n)][0], ''])
+        page = row['page']
+        result.extend([f"### {n} · [LEGO p. {page}]({plan['original']}#page={page})", ''])
+        for k,line in enumerate(row['text'][0].splitlines(),1):
+            result.append(f'{k}. {line}')
+        if row['parts']:
+            labels = []
+            for entry in row['parts'].split():
+                code,count = entry.split(':')
+                labels.append(f'{count} × `{code}`')
+            result.extend(['', ' · '.join(labels)])
+        result.extend(['',f'![Step {n}]({folder}/{n}.webp)',''])
+    return '\n'.join(result)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=ROOT/'build'/'color-sorter')
+    parser.add_argument('--check', action='store_true')
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--only')
+    group.add_argument('--images', action='store_true')
+    group.add_argument('--cover', action='store_true')
+    args = parser.parse_args()
+    plan, rows, frames = load(HERE)
+    data = reader(plan, rows)
+    for step, frame in zip(data['steps'], frames, strict=True):
+        step['page'] = plan['sourcePages'][frame.step['id']]
+    if args.check and data != json.loads((SAVED/'model.json').read_text(encoding='utf8')):
+        raise ValueError('Guide differs from plan')
+    book = manual(plan, data)
+    if args.check and book != (HERE/'BUILD.md').read_text(encoding='utf8'):
+        raise ValueError('BUILD.md differs from plan')
+    chosen = list(range(1, len(frames)+1)) if args.images else []
+    if args.only:
+        chosen = select_steps(args.only, len(frames), {f.step['id']:i for i,f in enumerate(frames, 1)})
+    directory = args.output
+    directory.mkdir(exist_ok=True, parents=True)
+    if not args.only:
+        (directory/'BUILD.md').write_text(book, encoding='utf8')
+        (directory/'model.json').write_text(json.dumps(data, indent=1, ensure_ascii=False)+'\n', encoding='utf8')
+    if chosen or args.images or args.cover:
+        render(directory, plan, rows, frames, chosen, args.images or args.cover)
+    print(f'{len(frames)} steps, {len(rows)} pieces')
+
+
+if __name__ == '__main__':
+    os.environ['OMP_NUM_THREADS'] = os.environ['OPENBLAS_NUM_THREADS'] = '1'
+    main()

@@ -8,10 +8,20 @@ from zipfile import ZipFile
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.parent), str(HERE.parents[2])]
 import prepare
-from render import stages
+sys.path.insert(0, str(HERE.parents[3]))
+from step_plan import part_rows
 
 
-groups = stages(HERE / "model.ldr")
+def decode(line):
+    f = line.split()
+    return f[-1][:-4], int(f[1]), list(map(float, f[2:5])), list(map(float, f[5:14]))
+
+
+# The original 29 modules keep the same placement IDs even as drawing steps change.
+by_id = {i: decode(row) for i, row in part_rows((HERE/'model.ldr').read_text().splitlines())}
+starts = (1,33,45,50,64,73,81,93,106,117,120,129,133,150,167,
+          177,192,205,216,233,250,263,276,292,300,308,318,335,345,388)
+groups = [(a, [by_id[i] for i in range(a,b)]) for a,b in zip(starts, starts[1:])]
 
 
 def rows(pid, *steps):
@@ -97,7 +107,7 @@ def gate():
     motor = one(99455)
     # Local +Z of the medium motor is uphill and +Y points out of the bed.
     for r, z in ((rows(32062, 17)[0], 0), (one(59443, 17), -20),
-                 (one(6590, 17), -50), (one(3705, 17), -60),
+                 (one(3713, 17), -50), (one(3705, 17), -60),
                  (one(60483, 17), -90)):
         near(point(r), point(motor, 0, 0, z), "motor shaft")
     near(point(one(32073, 23)), point(motor, 0, 40, 50), "5L through motor bracket")
@@ -230,7 +240,7 @@ def foot_ties(meshes):
     for r in feet + straps:
         near(r[3][1::3], (-1, 0, 0), "foot or strap hole axis")
     match([point(s, x) for s in shafts for x in (-60, 60)],
-          [point(f, 0, 0, z) for f in feet for z in (-60, 0)], "foot holes 2 and 5 from rear")
+          [point(f, 0, 0, z) for f in feet for z in (-40, 20)], "foot holes 3 and 6 from rear")
     match([point(s, x) for s in shafts for x in (-75, 75)],
           [point(r, 0, 0, z) for r in straps for z in (-30, 30)], "both strap ends")
     # +Y is down in LDraw. The entire lower straight run must pass above both ties.

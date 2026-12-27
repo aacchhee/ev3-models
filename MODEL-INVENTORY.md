@@ -10,7 +10,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Bevel-wing Bird](robots/bevel-wing-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-646/model.ldr) |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
 | [Braill3 Mk2](robots/jander-braill3-mk2) | Candidate | [LDraw](cad/licensed/geometry/models/jander-braill3-mk2/model.ldr) |
-| [Color Sorter](robots/color-sorter) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
+| [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [Compact Maze Rover](robots/compact-maze-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-393/model.ldr) |
 | [Compact Maze Rover, core + Home set](robots/compact-maze-rover-home) | Work in progress | [LDraw](cad/variants/compact-maze-rover-home/model.ldr) |
