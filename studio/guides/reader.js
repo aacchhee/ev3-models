@@ -537,6 +537,7 @@ function showCourse() {
     for (const span of step.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
     numberLines(step);
     progress.set(section,position);
+    el('guideWiring').open=position===route.length-1;
     // The introduction has done its job once building starts.
     el('detail').classList.toggle('stepping',position>0);
     el('needs').hidden=position>0 || !el('partsList').childElementCount;
@@ -994,6 +995,7 @@ function show() {
   el('sure').open=false;
   sure();
   el('guideWiring').hidden=!Object.keys(p.ports).length;
+  el('guideWiring').open=false;
   el('ports').replaceChildren();
   for (const port of 'ABCD1234') {
     if (!p.ports[port]) continue;
@@ -1023,6 +1025,7 @@ function turn(n) {
   current = Math.min(pages.length,Math.max(1,Math.round(n)||1));
   closeOverview();
   sourceLink(current);
+  el('guideWiring').open=current===pages.length;
   const extra=el('pageDetail');
   extra.hidden=!pageViews[section]?.[current];
   extra.replaceChildren();
@@ -1092,6 +1095,7 @@ function translate() {
   if (!selected) drawCards();
   else {
     cataloguePending=true;
+    const portsOpen=el('guideWiring').open;
     const reading=!el('reader').hidden && courses.has(section);
     const page=current;
     options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],el('module').value);
@@ -1101,6 +1105,7 @@ function translate() {
       el('reader').hidden=false;
       turn(page);
     }
+    el('guideWiring').open=portsOpen;
   }
 }
 // The pack is data only. Never insert its strings into HTML or use its keys as URLs.
