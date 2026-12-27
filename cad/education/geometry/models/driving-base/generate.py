@@ -290,6 +290,12 @@ def render(groups, rows, output, selection, cover):
                             cables=cables(plan, (["B","C"] if step["id"].endswith("-ready") and key != HERE.name and key != "cuboid" else []) + step.get("routes", [])), tags=step.get("tags", []))
                 spec = plan.get("illustrations", {}).get(step["id"], {})
                 draw.SMALL = 100 if step["id"] in ("gyro-02", "gyro-left-seat", "gyro-right-seat") else 56
+                if step["id"] == "ultrasonic-under":
+                    # Leave the brick end loose beside the rear of the base.
+                    # The next step shows it seated in input 4.
+                    lead = plan["routes"]["ultrasonic"]
+                    loose = lead["points"][:5] + lead["looseEnd"]
+                    opts["cables"] = [(loose, lead["colour"])]
                 if "roll" in spec:
                     # Rotate the projection in its own plane. The eye, sockets
                     # and verified line of sight stay together.
@@ -322,6 +328,18 @@ def render(groups, rows, output, selection, cover):
                     page.paste(inset, (x,y))
                     ImageDraw.Draw(page).rounded_rectangle((x-4,y-4,x+inset.width+4,y+inset.height+4),
                                                            12, outline=(120,200,165), width=4)
+                if step["id"] == "ultrasonic-under":
+                    # Rear socket view with the chassis omitted.
+                    sensor = [(*parts[i], False) for i in range(501, 511)]
+                    eye = (.7, .4, -1)
+                    lo, hi = draw.frame(sensor, eye, 0, (0, -1, 0))
+                    centre = (lo + hi) / 2
+                    scale = min(440 / (hi[0]-lo[0]), 340 / (hi[1]-lo[1]))
+                    box = (centre[0]-240/scale, centre[1]-190/scale, scale)
+                    wire = draw.tube("sensorend", loose)
+                    sensor.append((wire, lead["colour"], np.eye(4), True))
+                    data, _ = draw.raster(sensor, eye, 480, 380, box, 2)
+                    page = place(page, Image.fromarray(data.astype("uint8")))
                 if step["id"] in ("medium-thread", "medium-mount"):
                     # Look down through the brick and battery, with the forks
                     # towards the bottom of the page. Show the final bend before

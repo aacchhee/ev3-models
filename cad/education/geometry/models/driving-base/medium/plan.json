@@ -694,9 +694,9 @@
       "refs": [632],
       "text": [
         ["Add the other half bush.", "Turn the gears gently to check the mesh."],
-        ["Sett på den andre halvforingen.", "Drei hjulene forsiktig og sjekk inngrepet."],
+        ["Sett på den andre halvforingen.", "Drei knasthjulene forsiktig og sjekk inngrepet."],
         ["Наденьте вторую полувтулку.", "Осторожно поверните шестерни и проверьте зацепление."],
-        ["Stecke den zweiten halben Stopper auf.", "Drehe die Räder vorsichtig und prüfe den Eingriff."]
+        ["Stecke den zweiten halben Stopper auf.", "Drehe die Knopfräder vorsichtig und prüfe den Eingriff."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,

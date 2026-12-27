@@ -1172,10 +1172,10 @@
     },
     {
       "text": [
-        "Plug the 25 cm lead into the ultrasonic sensor.\nTurn the model over.\nRun the cable under the motors, clear of the ball.",
-        "Koble kabelen på 25 cm til ultralydsensoren.\nSnu modellen.\nFør kabelen under motorene, unna kulen.",
-        "Подключите кабель длиной 25 см к ультразвуковому датчику.\nПереверните модель.\nПроведите кабель под моторами в обход шарика.",
-        "Stecke das 25 cm lange Kabel in den Ultraschallsensor.\nDrehe das Modell um.\nFühre das Kabel unter den Motoren entlang, mit Abstand zur Kugel."
+        "Plug the 25 cm lead into the ultrasonic sensor.\nTurn the model over and leave the other plug loose.\nRun the cable under the motors, clear of the ball.",
+        "Koble kabelen på 25 cm til ultralydsensoren.\nSnu modellen og la den andre pluggen være løs.\nFør kabelen under motorene, unna kulen.",
+        "Подключите кабель длиной 25 см к ультразвуковому датчику.\nПереверните модель, оставив второй штекер свободным.\nПроведите кабель под моторами в обход шарика.",
+        "Stecke das 25 cm lange Kabel in den Ultraschallsensor.\nDrehe das Modell um und lass den zweiten Stecker frei.\nFühre das Kabel unter den Motoren entlang, mit Abstand zur Kugel."
       ],
       "parts": "",
       "optional": 5,
@@ -1196,7 +1196,7 @@
       "text": [
         "Keep both eyes clear.\nRoll by hand to check the lead clears the ball and floor.\nRemove this bracket before fitting the lift.",
         "Hold begge øynene fri.\nTrill for hånd og sjekk at kabelen går klar av kulen og gulvet.\nTa av festet før du monterer løfteren.",
-        "Оба «глаза» датчика должны оставаться открытыми.\nПри движении кабель не должен касаться шарика и пола.\nПеред установкой подъёмника снимите это крепление.",
+        "Оба «глаза» датчика должны оставаться открытыми.\nПрокатите модель рукой и проверьте, что кабель не задевает шарик и пол.\nПеред установкой подъёмника снимите это крепление.",
         "Halte beide Augen frei.\nBeim Schieben darf das Kabel weder Kugel noch Boden berühren.\nEntferne diese Halterung vor dem Einbau des Hebers."
       ],
       "parts": "",
@@ -1481,9 +1481,9 @@
     {
       "text": [
         "Add the other half bush.\nTurn the gears gently to check the mesh.",
-        "Sett på den andre halvforingen.\nDrei hjulene forsiktig og sjekk inngrepet.",
+        "Sett på den andre halvforingen.\nDrei knasthjulene forsiktig og sjekk inngrepet.",
         "Наденьте вторую полувтулку.\nОсторожно поверните шестерни и проверьте зацепление.",
-        "Stecke den zweiten halben Stopper auf.\nDrehe die Räder vorsichtig und prüfe den Eingriff."
+        "Stecke den zweiten halben Stopper auf.\nDrehe die Knopfräder vorsichtig und prüfe den Eingriff."
       ],
       "parts": "32123a-14:1",
       "optional": 6,

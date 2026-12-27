@@ -321,6 +321,18 @@ def meshes():
             check((option, name, "cable body"), min(distance[free]) > 3.6)
             for other, previous in lines.items():
                 check((option, name, other, "lead clearance"), cdist(path, previous).min() > 7.2)
+            if name == "ultrasonic":
+                # Before the spare plug is inserted into the brick, the
+                # last three waypoints lead out behind the rolling base.
+                lead = routes[name]
+                loose = np.array(list(trace(lead["points"][:5] + lead["looseEnd"])))
+                along = np.r_[0, np.cumsum(np.linalg.norm(np.diff(loose, axis=0), axis=1))]
+                gap = scene.compute_distance(loose.astype(np.float32), nthreads=1).numpy()
+                check((option, "loose length"), along[-1] * .4 <= lead["mm"])
+                check((option, "loose body"), min(gap[along >= 24]) > 3.6)
+                check((option, "loose plug"), min(gap[along > along[-1]-24]) > 8)
+                for other, previous in lines.items():
+                    check((option, "loose", other), cdist(loose, previous).min() > 7.2)
             lines[name] = path
         print(f"{option}: {len(lines)} cable paths clear")
 
