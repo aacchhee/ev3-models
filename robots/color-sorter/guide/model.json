@@ -252,7 +252,7 @@
     "Plug the 35 cm lead into 1.\nLeave it plugged in and curve the wire down after the plug.",
     "Koble kabelen på 35 cm til 1.\nLa den stå i og bøy ledningen ned etter pluggen.",
     "Подключите кабель 35 см к порту 1.\nОставьте кабель подключённым и направьте провод вниз за штекером.",
-    "Stecke das 35-cm-Kabel in 1.\nLass ihn eingesteckt und führe das Kabel hinter dem Stecker nach unten."
+    "Stecke das 35-cm-Kabel in 1.\nLass es eingesteckt und führe das Kabel hinter dem Stecker nach unten."
    ],
    "parts": "",
    "page": 10
@@ -1169,10 +1169,10 @@
   },
   {
    "text": [
-    "Turn the frame over.\nLay the lead between the feet, clear of the two axle holes.",
-    "Snu rammen.\nFør kabelen mellom føttene, klar av de to akselhullene.",
-    "Переверните раму.\nПроведите кабель между ножками в обход отверстий для осей.",
-    "Drehe den Rahmen um.\nLege das Kabel zwischen die Füße und halte die beiden Achslöcher frei."
+    "Turn the frame over.\nRoute the lead behind the feet, clear of both axle holes.",
+    "Snu rammen.\nFør kabelen bak føttene, klar av begge akselhullene.",
+    "Переверните раму.\nПроложите кабель за ножками, оставив оба отверстия для осей свободными.",
+    "Drehe den Rahmen um.\nFühre das Kabel hinter den Füßen entlang und halte beide Achslöcher frei."
    ],
    "parts": "",
    "page": 59
@@ -1199,10 +1199,10 @@
   },
   {
    "text": [
-    "Stand the frame up.\nConnect the large motor to D with 50 cm.\nKeep the lead below the outlet.",
-    "Reis rammen.\nKoble den store motoren til D med 50 cm.\nHold kabelen under utløpet.",
-    "Поставьте раму.\nПодключите большой мотор кабелем 50 см к D.\nКабель ниже выхода.",
-    "Stelle den Rahmen auf.\nVerbinde den großen Motor mit D über 50 cm.\nHalte das Kabel unter dem Auslass."
+    "Stand the frame up.\nConnect the large motor to D with 50 cm.\nKeep the lead clear of the gears.",
+    "Reis rammen.\nKoble den store motoren til D med 50 cm.\nHold kabelen unna tannhjulene.",
+    "Поставьте раму.\nПодключите большой мотор кабелем 50 см к D.\nСледите, чтобы кабель не касался шестерён.",
+    "Stelle den Rahmen auf.\nVerbinde den großen Motor mit D über 50 cm.\nHalte das Kabel von den Zahnrädern fern."
    ],
    "parts": "",
    "page": 61
@@ -1849,10 +1849,10 @@
   },
   {
    "text": [
-    "Fit the black beam on the pin.\nCentre the short axle in the end holes.\nLeave the axle flush outside and one stud free for the other side.",
-    "Fest den svarte bjelken på pinnen.\nSentrer den korte akselen i endehullene.\nLa akselen flukte på utsiden med én knott fri på den andre siden.",
-    "Наденьте чёрную балку на штифт.\nВставьте короткую ось в крайние отверстия по центру.\nОставьте ось заподлицо снаружи и один модуль свободным с другой стороны.",
-    "Setze den schwarzen Balken auf den Stift.\nZentriere die kurze Achse in den Endlöchern.\nLass die Achse außen bündig und auf der anderen Seite eine Noppe frei."
+    "Fit the black beam on the pin.\nSlide the short axle through both end holes.\nLeave the axle flush outside and one stud free for the other side.",
+    "Fest den svarte bjelken på pinnen.\nTre den korte akselen gjennom begge endehullene.\nLa akselen flukte på utsiden med én knott fri på den andre siden.",
+    "Наденьте чёрную балку на штифт.\nПроденьте короткую ось через оба крайних отверстия.\nОставьте ось заподлицо снаружи и один модуль свободным с другой стороны.",
+    "Setze den schwarzen Balken auf den Stift.\nSchiebe die kurze Achse durch beide Endlöcher.\nLass die Achse außen bündig und auf der anderen Seite eine Noppe frei."
    ],
    "parts": "60483-0:1 4519-71:1",
    "page": 95
@@ -2039,10 +2039,10 @@
   },
   {
    "text": [
-    "Drop the slide between the red sides with the blue tip pointing downhill.\nIt rests loose above the black cam.\nKeep the chute upright and hold the slide until the triangles are fitted.",
-    "Senk skyveren mellom de røde sidene med blå spiss nedover.\nDen ligger løst over den svarte kammen.\nHold rennen oppreist og støtt skyveren til trekantene er på.",
-    "Опустите задвижку между красными бортами синим концом вниз по склону.\nОна свободно лежит над чёрным кулачком.\nДержите лоток вертикально и придерживайте задвижку до установки треугольников.",
-    "Setze den Schieber mit der blauen Spitze hangabwärts zwischen die roten Seiten.\nEr liegt lose über dem schwarzen Nocken.\nHalte die Rutsche aufrecht und stütze den Schieber, bis die Dreiecke sitzen."
+    "Lower the slide between the light grey rails with the blue tip pointing downhill.\nIt rests loose above the black cam.\nKeep this side up and hold the slide until both triangles are in place.",
+    "Senk skyveren mellom de lysegrå skinnene med den blå spissen nedover.\nDen ligger løst over den svarte kammen.\nHold denne siden opp og støtt skyveren til begge trekantene er på.",
+    "Опустите задвижку между светло-серыми направляющими синим концом вниз по склону.\nОна свободно лежит над чёрным кулачком.\nНе переворачивайте лоток и придерживайте задвижку до установки обоих треугольников.",
+    "Setze den Schieber mit der blauen Spitze hangabwärts zwischen die hellgrauen Schienen.\nEr liegt lose über dem schwarzen Nocken.\nLass diese Seite oben und halte den Schieber fest, bis beide Dreiecke sitzen."
    ],
    "parts": "",
    "page": 102
@@ -2059,7 +2059,7 @@
   },
   {
    "text": [
-    "Fit the triangle to the red ends.\nClear the slide.",
+    "Fit the triangle to the red ends.\nLet the slide move freely.",
     "Sett trekanten på de røde endene.\nLa skyveren gå fritt.",
     "Закрепите треугольник на красных концах.\nПроверьте свободный ход задвижки.",
     "Setze das Dreieck auf die roten Enden.\nDer Schieber muss frei bleiben."
@@ -2322,7 +2322,7 @@
     "Turn the rollers slowly by hand.\nSeat both rows of teeth on each wheel.\nStop if a link catches.",
     "Drei rullene sakte for hånd.\nSett begge tannradene på plass på alle hjul.\nStopp hvis et ledd hekter.",
     "Медленно прокрутите ролики рукой.\nСовместите оба ряда зубьев на каждом колесе.\nЕсли звено цепляется, остановитесь.",
-    "Drehe die Rollen langsam von Hand.\nBeide Zahnreihen müssen auf jedem Rad greifen.\nHalte bei einem Haken an."
+    "Drehe die Rollen langsam von Hand.\nBeide Zahnreihen müssen auf jedem Rad greifen.\nHalte an, wenn ein Glied hakt."
    ],
    "parts": "",
    "page": 112
@@ -2339,20 +2339,20 @@
   },
   {
    "text": [
-    "Check all four cables.\nMove the chute slowly by hand and stop if a plug pulls or the belt rubs.\nKeep the chute empty and check for rocking at both ends.",
-    "Kontroller alle fire kabler.\nFlytt rennen sakte for hånd og stopp hvis en plugg trekkes eller beltet gnisser.\nHold rennen tom og se etter vipping i begge ender.",
-    "Проверьте четыре кабеля.\nДвигайте лоток рукой и остановитесь при натяжении кабеля или трении ленты.\nОставьте лоток пустым и проверьте устойчивость с обоих концов.",
-    "Prüfe alle vier Kabel.\nBewege die Rutsche von Hand und halte bei Zug am Stecker oder Reiben des Bands an.\nLass die Rutsche leer und prüfe beide Enden auf Kippeln."
+    "Check all four cables.\nMove the empty chute just a little by hand.\nStop if a plug pulls, the belt rubs or the chute rocks.",
+    "Kontroller alle fire kabler.\nFlytt den tomme rennen bare litt for hånd.\nStopp hvis en kabel strammer, beltet gnisser eller rennen vipper.",
+    "Проверьте четыре кабеля.\nСлегка сдвиньте пустой лоток рукой.\nОстановитесь, если кабель натянулся, лента трётся или лоток качается.",
+    "Prüfe alle vier Kabel.\nBewege die leere Rutsche nur ein kleines Stück von Hand.\nHalte bei Zug am Stecker, Reiben des Bands oder Kippeln der Rutsche an."
    ],
    "parts": "",
    "page": 114
   },
   {
    "text": [
-    "Power off and roll by hand to the first switch click.\nStop even without a click when the mounting hinge is 3 mm from the wheel centre.\nIf it stays silent, stop and check the red stop before retrying.",
-    "Slå av og rull for hånd til første klikk.\nStopp selv uten klikk når festeleddet er 3 mm fra hjulsenteret.\nUten klikk må du stoppe og sjekke den røde stopperen før nytt forsøk.",
-    "Выключите питание и подвиньте лоток рукой до первого щелчка.\nДаже без щелчка остановитесь за 3 мм до центра колеса по оси крепёжного звена.\nЕсли щелчка нет, остановитесь и проверьте красный упор.",
-    "Schalte aus und rolle von Hand bis zum ersten Klicken.\nHalte auch ohne Klicken an, wenn das Befestigungsgelenk 3 mm vor der Radmitte steht.\nOhne Klicken anhalten und den roten Anschlag vor dem nächsten Versuch prüfen."
+    "Switch off. Roll by hand towards the switch until the first click.\nStop even without a click when the mounting hinge is 3 mm from the wheel centre.\nIf it stays silent, stop and check the red stop before retrying.",
+    "Slå av. Rull for hånd mot bryteren til første klikk.\nStopp selv uten klikk når festeleddet er 3 mm fra hjulsenteret.\nUten klikk må du stoppe og sjekke den røde stopperen før nytt forsøk.",
+    "Выключите питание. Вручную двигайте лоток к датчику касания до первого щелчка.\nДаже без щелчка остановитесь за 3 мм до центра колеса по оси крепёжного звена.\nЕсли щелчка нет, остановитесь и проверьте красный упор.",
+    "Schalte aus. Rolle von Hand bis zum ersten Klick auf den Taster zu.\nHalte auch ohne Klicken an, wenn das Befestigungsgelenk 3 mm vor der Radmitte steht.\nOhne Klicken anhalten und den roten Anschlag vor dem nächsten Versuch prüfen."
    ],
    "parts": "",
    "page": 114
@@ -2369,10 +2369,10 @@
   },
   {
    "text": [
-    "Check empty travel to each cup by hand, about 18°, 162°, 306° and 450° at D.\nReturn by hand to the first click with the cam down.\nNever seek the switch under power.",
-    "Prøv uten last for hånd til hver kopp, omtrent 18°, 162°, 306° og 450° på D.\nGå tilbake for hånd til første klikk med kammen nede.\nSøk aldri etter bryteren med motoren.",
-    "Проверьте ход без груза до каждой чашки вручную, примерно 18°, 162°, 306° и 450° для D.\nВручную вернитесь к первому щелчку с опущенным кулачком.\nНе ищите датчик с помощью мотора.",
-    "Prüfe den Leerweg zu jeder Schale von Hand, etwa 18°, 162°, 306° und 450° an D.\nKehre mit abgesenktem Nocken von Hand zum ersten Klick zurück.\nSuche den Taster nie mit Motorantrieb."
+    "Check empty travel to each cup by hand, about 18°, 162°, 306° and 450° at D.\nWith the cam down, roll back by hand to the first click or the 3 mm limit in step 230.\nNever seek the switch under power.",
+    "Prøv uten last for hånd til hver kopp, omtrent 18°, 162°, 306° og 450° på D.\nMed kammen nede, rull tilbake for hånd til første klikk eller 3 mm-grensen i trinn 230.\nSøk aldri etter bryteren med motoren.",
+    "Проверьте ход без груза до каждой чашки вручную, примерно 18°, 162°, 306° и 450° для D.\nС опущенным кулачком вручную вернитесь до первого щелчка или предела 3 мм из шага 230.\nНе ищите датчик с помощью мотора.",
+    "Prüfe den Leerweg zu jeder Schale von Hand, etwa 18°, 162°, 306° und 450° an D.\nMit gesenktem Nocken von Hand bis zum ersten Klick oder zur 3-mm-Grenze aus Schritt 230 zurückrollen.\nSuche den Taster nie mit Motorantrieb."
    ],
    "parts": "",
    "page": 114
@@ -2389,10 +2389,10 @@
   },
   {
    "text": [
-    "Turn off the EV3 and move the empty feeder by hand above the yellow cup.\nLay that sample flat between the red rails.\nLet it reach the gate and withdraw your hands.",
-    "Slå av EV3 og flytt den tomme materen for hånd over den gule koppen.\nLegg prøven flatt mellom de røde skinnene.\nLa den nå porten og trekk hendene unna.",
-    "Выключите EV3 и вручную переместите пустой податчик над жёлтой чашкой.\nПоложите этот образец плашмя между красными направляющими.\nДождитесь, пока образец дойдёт до заслонки, и уберите руки.",
-    "Schalte den EV3 aus und schiebe die leere Zuführung von Hand über die gelbe Schale.\nLege diese Probe flach zwischen die roten Schienen.\nLass die Probe bis zum Schieber gleiten und ziehe die Hände zurück."
+    "Turn off the EV3 and move the empty feeder by hand above the yellow cup.\nLay the sample flat between the light grey rails.\nLet it reach the gate and withdraw your hands.",
+    "Slå av EV3 og flytt den tomme materen for hånd over den gule koppen.\nLegg prøven flatt mellom de lysegrå skinnene.\nLa den nå porten og trekk hendene unna.",
+    "Выключите EV3 и вручную переместите пустой податчик над жёлтой чашкой.\nПоложите образец плашмя между светло-серыми направляющими.\nДождитесь, пока образец дойдёт до заслонки, и уберите руки.",
+    "Schalte den EV3 aus und schiebe die leere Zuführung von Hand über die gelbe Schale.\nLege die Probe flach zwischen die hellgrauen Schienen.\nLass die Probe bis zum Schieber gleiten und ziehe die Hände zurück."
    ],
    "parts": "",
    "page": 115

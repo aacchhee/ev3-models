@@ -919,7 +919,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 112 · [LEGO p. 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=59)
 
 1. Turn the frame over.
-2. Lay the lead between the feet, clear of the two axle holes.
+2. Route the lead behind the feet, clear of both axle holes.
 
 ![Step 112](../../../../../robots/color-sorter/guide/112.webp)
 
@@ -946,7 +946,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 
 1. Stand the frame up.
 2. Connect the large motor to D with 50 cm.
-3. Keep the lead below the outlet.
+3. Keep the lead clear of the gears.
 
 ![Step 115](../../../../../robots/color-sorter/guide/115.webp)
 
@@ -1462,7 +1462,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 180 · [LEGO p. 95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=95)
 
 1. Fit the black beam on the pin.
-2. Centre the short axle in the end holes.
+2. Slide the short axle through both end holes.
 3. Leave the axle flush outside and one stud free for the other side.
 
 1 × `60483-0` · 1 × `4519-71`
@@ -1614,9 +1614,9 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 
 ### 199 · [LEGO p. 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=102)
 
-1. Drop the slide between the red sides with the blue tip pointing downhill.
+1. Lower the slide between the light grey rails with the blue tip pointing downhill.
 2. It rests loose above the black cam.
-3. Keep the chute upright and hold the slide until the triangles are fitted.
+3. Keep this side up and hold the slide until both triangles are in place.
 
 ![Step 199](../../../../../robots/color-sorter/guide/199.webp)
 
@@ -1631,7 +1631,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 201 · [LEGO p. 103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=103)
 
 1. Fit the triangle to the red ends.
-2. Clear the slide.
+2. Let the slide move freely.
 
 ![Step 201](../../../../../robots/color-sorter/guide/201.webp)
 
@@ -1866,14 +1866,14 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 229 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
 1. Check all four cables.
-2. Move the chute slowly by hand and stop if a plug pulls or the belt rubs.
-3. Keep the chute empty and check for rocking at both ends.
+2. Move the empty chute just a little by hand.
+3. Stop if a plug pulls, the belt rubs or the chute rocks.
 
 ![Step 229](../../../../../robots/color-sorter/guide/229.webp)
 
 ### 230 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Power off and roll by hand to the first switch click.
+1. Switch off. Roll by hand towards the switch until the first click.
 2. Stop even without a click when the mounting hinge is 3 mm from the wheel centre.
 3. If it stays silent, stop and check the red stop before retrying.
 
@@ -1890,7 +1890,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 232 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
 1. Check empty travel to each cup by hand, about 18°, 162°, 306° and 450° at D.
-2. Return by hand to the first click with the cam down.
+2. With the cam down, roll back by hand to the first click or the 3 mm limit in step 230.
 3. Never seek the switch under power.
 
 ![Step 232](../../../../../robots/color-sorter/guide/232.webp)
@@ -1906,7 +1906,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 234 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
 
 1. Turn off the EV3 and move the empty feeder by hand above the yellow cup.
-2. Lay that sample flat between the red rails.
+2. Lay the sample flat between the light grey rails.
 3. Let it reach the gate and withdraw your hands.
 
 ![Step 234](../../../../../robots/color-sorter/guide/234.webp)

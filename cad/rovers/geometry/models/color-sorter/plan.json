@@ -1237,7 +1237,7 @@
         ],
         [
           "Stecke das 35-cm-Kabel in 1.",
-          "Lass ihn eingesteckt und führe das Kabel hinter dem Stecker nach unten."
+          "Lass es eingesteckt und führe das Kabel hinter dem Stecker nach unten."
         ]
       ]
     },
@@ -4164,19 +4164,19 @@
       "text": [
         [
           "Turn the frame over.",
-          "Lay the lead between the feet, clear of the two axle holes."
+          "Route the lead behind the feet, clear of both axle holes."
         ],
         [
           "Snu rammen.",
-          "Før kabelen mellom føttene, klar av de to akselhullene."
+          "Før kabelen bak føttene, klar av begge akselhullene."
         ],
         [
           "Переверните раму.",
-          "Проведите кабель между ножками в обход отверстий для осей."
+          "Проложите кабель за ножками, оставив оба отверстия для осей свободными."
         ],
         [
           "Drehe den Rahmen um.",
-          "Lege das Kabel zwischen die Füße und halte die beiden Achslöcher frei."
+          "Führe das Kabel hinter den Füßen entlang und halte beide Achslöcher frei."
         ]
       ]
     },
@@ -4278,22 +4278,22 @@
         [
           "Stand the frame up.",
           "Connect the large motor to D with 50 cm.",
-          "Keep the lead below the outlet."
+          "Keep the lead clear of the gears."
         ],
         [
           "Reis rammen.",
           "Koble den store motoren til D med 50 cm.",
-          "Hold kabelen under utløpet."
+          "Hold kabelen unna tannhjulene."
         ],
         [
           "Поставьте раму.",
           "Подключите большой мотор кабелем 50 см к D.",
-          "Кабель ниже выхода."
+          "Следите, чтобы кабель не касался шестерён."
         ],
         [
           "Stelle den Rahmen auf.",
           "Verbinde den großen Motor mit D über 50 cm.",
-          "Halte das Kabel unter dem Auslass."
+          "Halte das Kabel von den Zahnrädern fern."
         ]
       ]
     },
@@ -6387,22 +6387,22 @@
       "text": [
         [
           "Fit the black beam on the pin.",
-          "Centre the short axle in the end holes.",
+          "Slide the short axle through both end holes.",
           "Leave the axle flush outside and one stud free for the other side."
         ],
         [
           "Fest den svarte bjelken på pinnen.",
-          "Sentrer den korte akselen i endehullene.",
+          "Tre den korte akselen gjennom begge endehullene.",
           "La akselen flukte på utsiden med én knott fri på den andre siden."
         ],
         [
           "Наденьте чёрную балку на штифт.",
-          "Вставьте короткую ось в крайние отверстия по центру.",
+          "Проденьте короткую ось через оба крайних отверстия.",
           "Оставьте ось заподлицо снаружи и один модуль свободным с другой стороны."
         ],
         [
           "Setze den schwarzen Balken auf den Stift.",
-          "Zentriere die kurze Achse in den Endlöchern.",
+          "Schiebe die kurze Achse durch beide Endlöcher.",
           "Lass die Achse außen bündig und auf der anderen Seite eine Noppe frei."
         ]
       ]
@@ -6977,24 +6977,24 @@
       ],
       "text": [
         [
-          "Drop the slide between the red sides with the blue tip pointing downhill.",
+          "Lower the slide between the light grey rails with the blue tip pointing downhill.",
           "It rests loose above the black cam.",
-          "Keep the chute upright and hold the slide until the triangles are fitted."
+          "Keep this side up and hold the slide until both triangles are in place."
         ],
         [
-          "Senk skyveren mellom de røde sidene med blå spiss nedover.",
+          "Senk skyveren mellom de lysegrå skinnene med den blå spissen nedover.",
           "Den ligger løst over den svarte kammen.",
-          "Hold rennen oppreist og støtt skyveren til trekantene er på."
+          "Hold denne siden opp og støtt skyveren til begge trekantene er på."
         ],
         [
-          "Опустите задвижку между красными бортами синим концом вниз по склону.",
+          "Опустите задвижку между светло-серыми направляющими синим концом вниз по склону.",
           "Она свободно лежит над чёрным кулачком.",
-          "Держите лоток вертикально и придерживайте задвижку до установки треугольников."
+          "Не переворачивайте лоток и придерживайте задвижку до установки обоих треугольников."
         ],
         [
-          "Setze den Schieber mit der blauen Spitze hangabwärts zwischen die roten Seiten.",
+          "Setze den Schieber mit der blauen Spitze hangabwärts zwischen die hellgrauen Schienen.",
           "Er liegt lose über dem schwarzen Nocken.",
-          "Halte die Rutsche aufrecht und stütze den Schieber, bis die Dreiecke sitzen."
+          "Lass diese Seite oben und halte den Schieber fest, bis beide Dreiecke sitzen."
         ]
       ]
     },
@@ -7045,7 +7045,7 @@
       "text": [
         [
           "Fit the triangle to the red ends.",
-          "Clear the slide."
+          "Let the slide move freely."
         ],
         [
           "Sett trekanten på de røde endene.",
@@ -7971,7 +7971,7 @@
         [
           "Drehe die Rollen langsam von Hand.",
           "Beide Zahnreihen müssen auf jedem Rad greifen.",
-          "Halte bei einem Haken an."
+          "Halte an, wenn ein Glied hakt."
         ]
       ]
     },
@@ -8027,23 +8027,23 @@
       "text": [
         [
           "Check all four cables.",
-          "Move the chute slowly by hand and stop if a plug pulls or the belt rubs.",
-          "Keep the chute empty and check for rocking at both ends."
+          "Move the empty chute just a little by hand.",
+          "Stop if a plug pulls, the belt rubs or the chute rocks."
         ],
         [
           "Kontroller alle fire kabler.",
-          "Flytt rennen sakte for hånd og stopp hvis en plugg trekkes eller beltet gnisser.",
-          "Hold rennen tom og se etter vipping i begge ender."
+          "Flytt den tomme rennen bare litt for hånd.",
+          "Stopp hvis en kabel strammer, beltet gnisser eller rennen vipper."
         ],
         [
           "Проверьте четыре кабеля.",
-          "Двигайте лоток рукой и остановитесь при натяжении кабеля или трении ленты.",
-          "Оставьте лоток пустым и проверьте устойчивость с обоих концов."
+          "Слегка сдвиньте пустой лоток рукой.",
+          "Остановитесь, если кабель натянулся, лента трётся или лоток качается."
         ],
         [
           "Prüfe alle vier Kabel.",
-          "Bewege die Rutsche von Hand und halte bei Zug am Stecker oder Reiben des Bands an.",
-          "Lass die Rutsche leer und prüfe beide Enden auf Kippeln."
+          "Bewege die leere Rutsche nur ein kleines Stück von Hand.",
+          "Halte bei Zug am Stecker, Reiben des Bands oder Kippeln der Rutsche an."
         ]
       ]
     },
@@ -8054,22 +8054,22 @@
       "draw": [75, 120, 121, 208, 216, 217, 233, 234, 235, 243, 244, 345, 385, 386, 387],
       "text": [
         [
-          "Power off and roll by hand to the first switch click.",
+          "Switch off. Roll by hand towards the switch until the first click.",
           "Stop even without a click when the mounting hinge is 3 mm from the wheel centre.",
           "If it stays silent, stop and check the red stop before retrying."
         ],
         [
-          "Slå av og rull for hånd til første klikk.",
+          "Slå av. Rull for hånd mot bryteren til første klikk.",
           "Stopp selv uten klikk når festeleddet er 3 mm fra hjulsenteret.",
           "Uten klikk må du stoppe og sjekke den røde stopperen før nytt forsøk."
         ],
         [
-          "Выключите питание и подвиньте лоток рукой до первого щелчка.",
+          "Выключите питание. Вручную двигайте лоток к датчику касания до первого щелчка.",
           "Даже без щелчка остановитесь за 3 мм до центра колеса по оси крепёжного звена.",
           "Если щелчка нет, остановитесь и проверьте красный упор."
         ],
         [
-          "Schalte aus und rolle von Hand bis zum ersten Klicken.",
+          "Schalte aus. Rolle von Hand bis zum ersten Klick auf den Taster zu.",
           "Halte auch ohne Klicken an, wenn das Befestigungsgelenk 3 mm vor der Radmitte steht.",
           "Ohne Klicken anhalten und den roten Anschlag vor dem nächsten Versuch prüfen."
         ]
@@ -8111,22 +8111,22 @@
       "text": [
         [
           "Check empty travel to each cup by hand, about 18°, 162°, 306° and 450° at D.",
-          "Return by hand to the first click with the cam down.",
+          "With the cam down, roll back by hand to the first click or the 3 mm limit in step 230.",
           "Never seek the switch under power."
         ],
         [
           "Prøv uten last for hånd til hver kopp, omtrent 18°, 162°, 306° og 450° på D.",
-          "Gå tilbake for hånd til første klikk med kammen nede.",
+          "Med kammen nede, rull tilbake for hånd til første klikk eller 3 mm-grensen i trinn 230.",
           "Søk aldri etter bryteren med motoren."
         ],
         [
           "Проверьте ход без груза до каждой чашки вручную, примерно 18°, 162°, 306° и 450° для D.",
-          "Вручную вернитесь к первому щелчку с опущенным кулачком.",
+          "С опущенным кулачком вручную вернитесь до первого щелчка или предела 3 мм из шага 230.",
           "Не ищите датчик с помощью мотора."
         ],
         [
           "Prüfe den Leerweg zu jeder Schale von Hand, etwa 18°, 162°, 306° und 450° an D.",
-          "Kehre mit abgesenktem Nocken von Hand zum ersten Klick zurück.",
+          "Mit gesenktem Nocken von Hand bis zum ersten Klick oder zur 3-mm-Grenze aus Schritt 230 zurückrollen.",
           "Suche den Taster nie mit Motorantrieb."
         ]
       ]
@@ -8167,22 +8167,22 @@
       "text": [
         [
           "Turn off the EV3 and move the empty feeder by hand above the yellow cup.",
-          "Lay that sample flat between the red rails.",
+          "Lay the sample flat between the light grey rails.",
           "Let it reach the gate and withdraw your hands."
         ],
         [
           "Slå av EV3 og flytt den tomme materen for hånd over den gule koppen.",
-          "Legg prøven flatt mellom de røde skinnene.",
+          "Legg prøven flatt mellom de lysegrå skinnene.",
           "La den nå porten og trekk hendene unna."
         ],
         [
           "Выключите EV3 и вручную переместите пустой податчик над жёлтой чашкой.",
-          "Положите этот образец плашмя между красными направляющими.",
+          "Положите образец плашмя между светло-серыми направляющими.",
           "Дождитесь, пока образец дойдёт до заслонки, и уберите руки."
         ],
         [
           "Schalte den EV3 aus und schiebe die leere Zuführung von Hand über die gelbe Schale.",
-          "Lege diese Probe flach zwischen die roten Schienen.",
+          "Lege die Probe flach zwischen die hellgrauen Schienen.",
           "Lass die Probe bis zum Schieber gleiten und ziehe die Hände zurück."
         ]
       ]

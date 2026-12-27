@@ -4488,7 +4488,7 @@
 
 ## 95 · Gyrosensor und hinterer Motor
 
-1. Schiebe die dunklen Blöcke an die Buchse. Die runden Löcher liegen über der Achse.
+1. Schiebe die dunklen Blöcke mit den runden Löchern oberhalb der Achse an die Buchse.
 
 :::
 
