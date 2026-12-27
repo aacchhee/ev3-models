@@ -64,6 +64,22 @@ def render(directory, plan, rows, frames, chosen, cover):
             m[1,3]+=1
             parts[i]=(name,c,m)
 
+    def visible_arrows(automatic, eye):
+        """Keep the heads of far-side arrows in the gap before the beam."""
+        def pull(library, rows, moves):
+            moved, lines = automatic(library, rows, moves)
+            adjusted = []
+            for start, end in lines:
+                direction = np.subtract(end, start)
+                # Allow for the depth of the beam as well as the width of
+                # the green socket outline on the near side.
+                margin = 24 if direction @ eye > 0 else 11
+                gap = np.linalg.norm(direction)
+                end = np.asarray(end) - min(.48, margin / gap) * direction
+                adjusted.append((start, end))
+            return moved, adjusted
+        return pull
+
     def picture(file, number, old, groups, spec):
         cables = [plan['routes'][name] for name in spec.get('routes', [])]
         opts = dict(boxparts=[parts[i][:2] for i in spec.get('refs', [])] if number else [],
@@ -132,9 +148,21 @@ def render(directory, plan, rows, frames, chosen, cover):
             if key in fitting.ARROWS:
                 draw._p.joints = fitting.joints(joints,ids,key,parts)
                 draw._p.pull = fitting.arrows(pull,draw._p.joints,key)
+            spec = f.step.copy()
+            reverse = ("braces","other-brace","straps","gate-frame","second-frame")
+            below = ("triangles","top-triangles")
+            if key in reverse:
+                eye = np.array(f.step["eye"],float)
+                eye[0] *= -1
+                spec["eye"] = eye.tolist()
+            if key in below:
+                spec["eye"] = [.15,.92,.37]
+            if key in reverse + below + ("console-left","console-right","front-leg","rear-leg","return-leg",
+                       "return-foot","front-post","back-post","outlet-shaft"):
+                draw._p.pull = visible_arrows(draw._p.pull, spec["eye"])
             draw.marks = details.mount_sockets(default,ids,f.step,parts)
             try:
-                picture(Path(tmp) / f'{n}.png', n, old, groups, f.step)
+                picture(Path(tmp) / f'{n}.png', n, old, groups, spec)
             finally:
                 draw.marks = default
                 draw._p.pull, draw._p.joints = pull, joints
