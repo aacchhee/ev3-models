@@ -1,16 +1,23 @@
-# Which sets can build each guide, for the "Sets" filter. core = one 45544, home = one 31313, two = two sets,
-# more = three or more sets, a part no set has, or NXT parts. Robots we only link to are not counted.
-compact-bot: two
+# One entry per version. A few loose parts are extras, even if a second set contains them.
+# core/home = just the set. -plus = a few extras. -colour = one extra colour sensor
+# under the same + extras filter. Reserve two for substantial use of two sets.
+# more = larger combinations, NXT or special parts. See needs.yml for the actual list.
+bobb3e: home
+compact-bot: core-plus
 cor3: core
 cyberbot: more
 discovery: core
+discovery-range: core
+discovery-dual: core-colour
 domabot: more
 driving-bas3: home
-droidbot-2: two
+droidbot-2: core-colour
 droidbot-jr: home
 east3r-bunny: home
 endeavour: core
 enterprise: home
+enterprise-range: home
+enterprise-dual: home-colour
 flipper-sumo: home
 four-wheel-sumo: more
 homi3: home
@@ -19,16 +26,20 @@ nxt-camp-bot: more
 nxt-driving-base: more
 nxt-rov3r: more
 nxtbot: more
-porter: two
+plott3r: home
+porter: home-plus
 quadcopter: two
 rac3r: home
+robodoz3r: home
+robot-arm: core
 roost3r: home
 sambot: more
-seesaw: more
-simple-sugo: more
+seesaw: two
+simple-sugo: core-plus
 track3r: home
-triple-torque: two
+track3r-ball: home
+track3r-claw: home
+track3r-hammer: home
+track3r-spinner: home
+triple-torque: core-plus
 wytch3: home
-bobb3e: home
-robodoz3r: home
-plott3r: home

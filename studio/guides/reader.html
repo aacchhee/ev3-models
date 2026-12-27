@@ -78,7 +78,7 @@
   <div id="instructions" role="tabpanel" aria-labelledby="buildTab">
   <section id="workshop" hidden>
     <nav id="chapters"></nav>
-    <section id="needs" hidden><h2></h2><p></p></section>
+    <section id="needs" hidden aria-labelledby="needsTitle"><h2 id="needsTitle"></h2><div id="partsList"></div></section>
     <div id="guideContent"><!--QUARTO--></div>
     <p id="frameHint" hidden></p>
     <div id="drawings"></div>
@@ -93,6 +93,15 @@
       <button id="savePictures" hidden></button>
     </div>
   </section>
+  <dialog id="partCard" aria-labelledby="partName" aria-describedby="partNumber partSets">
+    <div>
+      <div class="bar"><strong id="partNumber"></strong><button id="closePart" type="button" autofocus>×</button></div>
+      <img id="partPicture" alt="">
+      <span class="length" id="partLength"></span>
+      <h2 id="partName"></h2>
+      <p id="partSets"></p>
+    </div>
+  </dialog>
   <dialog id="largeDrawing" aria-labelledby="drawingTitle">
     <div class="bar"><b id="drawingTitle"></b><button id="fitDetail"></button><button id="closeDetail">×</button></div>
     <div id="detailScroll" tabindex="0"></div>

@@ -59,3 +59,9 @@ is reused: `connections.py` (the CAD tree's joint checker), `pull.py`, `holetext
 `step-drawings`), `joints.py`, `insert.py`, `insert2.py`, `audit_geometry.py`, `lib.py`, `vox.py`,
 `count_guide.py` and `sets.json` (from `guide-sets/tool`, with the beacon 72156 and the tube alias
 75535 = 62462 added).
+
+## Set references for guide cards
+
+The model checks and the reader use the same counts in [sets.json](sets.json). Cross-check against the LEGO inventories for [Core 45544](https://brickset.com/inventories/45544-1), [Home 31313](https://brickset.com/inventories/31313-1) and [Expansion 45560](https://brickset.com/inventories/45560-1). The 45560 list here is still partial. The card checks added the tall tyre, six-pair rim, both halves of the drive joint and the studded axle to that list.
+
+Element 6031821 is the studded 3L axle [6587, also 13670](https://www.bricklink.com/v2/catalog/catalogitem.page?P=6587). The [Core element survey](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd9e811d9ff83b385/5f8801d5887a311d8fa19812/45544_element_survey.pdf) lists two. Home has four and Expansion has sixteen. The joint [32494](https://www.bricklink.com/v2/catalog/catalogitem.page?P=32494) also appears as 53673. The [yellow rim 55981](https://www.bricklink.com/v2/catalog/catalogitem.page?P=55981) also appears as 20896. Its round hole distinguishes it from 55982, which has a cross hole.
