@@ -2,7 +2,9 @@
 
 Illustrated
 
-[LDraw model](../../cad/lessons/geometry/models/discovery/model.ldr)
+[LDraw model](../../cad/lessons/geometry/models/discovery/assembly.ldr)
+
+[Step plan](../../cad/lessons/geometry/models/discovery/plan.json) · [Editing instructions](../../STEP-PLANS.md)
 
 Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf)
 

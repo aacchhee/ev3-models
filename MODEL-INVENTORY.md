@@ -19,7 +19,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
 | [Desert Walker](robots/desert-walker) | Work in progress | [LDraw](cad/animals/geometry/models/fll-416/model.ldr) |
 | [DINOR3X](robots/dinor3x) | Red · incomplete steps | [LDraw](cad/dinor3x/geometry/models/dinor3x/model.ldr) |
-| [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/model.ldr) |
+| [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
 | [DomaBot](robots/domabot) | Red · incomplete steps | [LDraw](cad/projects/geometry/models/domabot/model.ldr) |
 | [Driving Bas3](robots/driving-bas3) | Illustrated | [LDraw](cad/classroom/geometry/models/driving-bas3/model.ldr) |
 | [DroidBot 2.0](robots/droidbot-2) | Illustrated | [LDraw](cad/classroom/geometry/models/droidbot-2/model.ldr) |
