@@ -1,10 +1,65 @@
 """Hole registration and linkage checks on the assembled Gyro Boy."""
-from math import sqrt
+from math import dist, sqrt
+import json
+import home_steps
 from home_steps import X, Y, Z
 from seats import Model, match, close, parallel
 
 
+def check_fasteners(rows):
+    """Sample one centre per stud of selected straight fasteners in this pose."""
+    lengths = {
+        "3673": 2, "2780": 2, "43093": 2, "3749": 2, "32054": 3, "6558": 3,
+        "87083": 4, "3705": 4, "4519": 3, "32062": 2, "32073": 5,
+        "44294": 7, "55013": 8, "60485": 9,
+    }
+    points = []
+    contacts = set()
+    for part_id, line in rows.items():
+        fields = line.split()
+        part = fields[-1].removesuffix(".dat")
+        if part not in lengths:
+            continue
+        length = lengths[part]
+        centre = home_steps.Vec(*map(float, fields[2:5])) * .05
+        axis = home_steps.Vec(*map(float, fields[5:14:3]))
+        for k in range(length):
+            pos = centre + axis * (k - (length - 1) / 2)
+            for prior, old, index, other, direction in points:
+                if dist(pos, other) >= .7:
+                    continue
+                # The tie and the two bridges seat axles in the stop bushes.
+                pair = {old: index, part: k}
+                if (pair.get("32054") == 0 and
+                        (pair.get("43093") == 1 or pair.get("4519") in (0, 2)) and
+                        dist(pos, other) < 1e-6 and dist(axis.cross(direction), (0, 0, 0)) < 1e-6):
+                    contacts.add((part_id, prior) if part == '32054' else (prior, part_id))
+                    continue
+                raise ValueError(f"Check {part} against {old} near {pos}")
+            points.append((part_id, part, k, pos, axis))
+    return contacts
+
+
 def verify(path):
+    lines = path.read_text().splitlines()
+    rows = {int(line.split()[3]): lines[i+1] for i, line in enumerate(lines)
+            if line.startswith('0 !BRICKSTUDIO ID ')}
+    exceptions = json.loads(path.with_name('joint-exceptions.json').read_text())
+    expected = {(e['finding'], tuple(e['placements'])) for e in exceptions}
+    contacts = check_fasteners(rows)
+    if len(contacts) != 8 or len(exceptions) != 9:
+        raise ValueError('Expected eight stop bush contacts and one flexible link')
+    actual = {('solid-plastic', pair) for pair in contacts}
+    # The flexible 45590 at the centre of the bumper ends at ±10 LDU.
+    # Its right face must meet the inner end of the right elbow exactly.
+    for key, design, at in [(161, '45590.dat', [0, -220, -260]),
+                            (166, '32014.dat', [40, -220, -260])]:
+        fields = rows[key].split()
+        if fields[-1] != design or list(map(float, fields[2:5])) != at:
+            raise ValueError('Inspect flexible link and elbow')
+    actual.add(('overlap', (161, 166)))
+    if expected != actual:
+        raise ValueError(f'Unverified exceptions: {actual ^ expected}')
     m = Model(path)
     # Pairs in the stand, gyro carrier and feet, plus long pins by assembly.
     if [p.stage for p in m.parts(63869)] != [5,5,14,15,19,19]:
@@ -57,7 +112,14 @@ def verify(path):
     parallel("motor key", gear.x, m.one(99455).x)
     close("input shaft", gear.p, m.one(32062, 17).at(x=.5))
     parallel("input axle key", gear.x, m.one(32062, 17).y)
-    brick = m.one("95646c01")
+    brick = m.one("99141c01")
+    pack = m.one(95656)
+    close('pack centre', pack.p, brick.at(y=4.5))
+    for a, b in zip((brick.x, brick.y, brick.z), (pack.x, pack.y, pack.z)):
+        close('pack orientation', a, b)
+    rubber = m.one(45590)
+    elbow = max(m.parts(32014), key=lambda part: part.p.x)
+    close('joiner end', rubber.at(z=.5), elbow.at(y=-1.5))
     match("EV3 sides", [p.p for p in m.parts(2780, 27)[-2:] + m.parts(2780, 29)],
           [brick.at(x,y,z) for x in (-4.5,4.5) for y,z in ((2,4),(2,-4))])
     for s, post, arm in ((1,26,30),(-1,23,37)):
@@ -110,9 +172,8 @@ def verify(path):
         match("elbow clips", [elbow.at(0,i,s) for i in (-1,1)],
               [lift.at(z=3), lift.at(1.6,0,4.2)])
         guard = m.one(57518, arm+4)
-        bent = m.one(6629, arm+3)
         match("tread", [guard.at(i,-.7,-.85) for i in (-1,1)],
-              [bent.at(z=i)+.5*elbow.x for i in (0,2)])
+              [elbow.at(0,i,-.5*s) for i in (-1,1)])
 
         # Two parallel 3L axles run one stud apart through the two 42003
         # holes. The grey eye holds the guard and stays off the axle path.

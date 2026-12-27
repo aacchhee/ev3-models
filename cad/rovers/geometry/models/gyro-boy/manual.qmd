@@ -63,7 +63,8 @@ footer {font-size: .88rem; margin-top: 1rem; border-top: 1px solid #c9d0d4; padd
 
 ## Before you start
 
-Lay out the loose parts from the 45544 kit. Start with the stand. New parts are in colour. Read the small assembly first, then fit it as shown in the large view. Keep the EV3 off and support the robot by hand.
+Use one 45544 set with its rechargeable pack. Reserve four 25 cm, two 35 cm and one 50 cm cable. Start with the stand. Keep the EV3 off and support the robot by hand. Coloured lines show where the black cables go.
+Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0).
 
 :::
 
@@ -71,7 +72,8 @@ Lay out the loose parts from the 45544 kit. Start with the stand. New parts are 
 
 ## Før du begynner
 
-Legg ut delene fra sett 45544. Begynn med stativet. Nye deler vises i farger. Bygg først den lille enheten og monter den som vist i det store bildet. Hold EV3 avslått og støtt roboten med hånden.
+Bruk ett sett 45544 med batteripakken. Legg av fire kabler på 25 cm, to på 35 cm og én på 50 cm. Begynn med stativet. Hold EV3 avslått og støtt roboten med hånden. Fargede linjer viser hvor de svarte kablene skal gå.
+Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0).
 
 :::
 
@@ -79,7 +81,8 @@ Legg ut delene fra sett 45544. Begynn med stativet. Nye deler vises i farger. By
 
 ## Перед началом
 
-Разложите детали набора 45544. Начните с подставки. Новые детали показаны в цвете. Сначала соберите узел на малом рисунке, затем установите его, как показано на большом. Оставьте EV3 выключенным и придерживайте робота рукой.
+Возьмите набор 45544 с аккумулятором. Отложите четыре кабеля по 25 см, два по 35 см и один на 50 см. Начните с подставки. Оставьте EV3 выключенным и придерживайте робота рукой. Цветные линии показывают путь чёрных кабелей.
+Оригинальная модель LEGO. Иллюстрации заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0).
 
 :::
 
@@ -87,13 +90,14 @@ Legg ut delene fra sett 45544. Begynn med stativet. Nye deler vises i farger. By
 
 ## Vor dem Bau
 
-Lege die Einzelteile aus Set 45544 bereit. Beginne mit dem Ständer. Neue Teile sind farbig. Baue zuerst die kleine Baugruppe und montiere sie wie im großen Bild. Lass den EV3 ausgeschaltet und halte den Roboter fest.
+Verwende ein Set 45544 mit Akku. Lege vier Kabel mit 25 cm, zwei mit 35 cm und eins mit 50 cm bereit. Beginne mit dem Ständer. Lass den EV3 ausgeschaltet und halte den Roboter fest. Farbige Linien zeigen den Verlauf der schwarzen Kabel.
+Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0).
 
 :::
 
 ::: {.views}
 
-![Gyro Boy](overview.png)
+![Gyro Boy](../../../../../robots/gyro-boy/guide/cover.webp)
 
 :::
 
@@ -106,7 +110,7 @@ Lege die Einzelteile aus Set 45544 bereit. Beginne mit dem Ständer. Neue Teile 
 <footer>
 LEGO Education · Gyro Boy · 45544 ·
 <a href="https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us">LEGO PDF</a> ·
-CAD © Brick Studio ·
+<a href="https://creativecommons.org/licenses/by-sa/4.0/">© Brick Studio · CC BY-SA 4.0</a> ·
 <a href="https://library.ldraw.org/documentation/licenses-and-legal/legal-information">LDraw.org</a>
 </footer>
 <script>

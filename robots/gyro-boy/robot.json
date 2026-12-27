@@ -4,6 +4,6 @@
   "api": [
     "gyro-boy"
   ],
-  "guide": "incomplete",
+  "guide": "illustrated",
   "model": "cad/rovers/geometry/models/gyro-boy/model.ldr"
 }

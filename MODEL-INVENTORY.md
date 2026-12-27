@@ -46,7 +46,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Geared Mantis](robots/geared-mantis) | Work in progress | [LDraw](cad/animals/geometry/models/fll-680/model.ldr) |
 | [Geared Rim Rover](robots/geared-rim-rover) | Work in progress | [LDraw](cad/rovers/geometry/models/fll-412/model.ldr) |
 | [GRIPP3R](robots/gripp3r) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/gripp3r/model.ldr) |
-| [Gyro Boy](robots/gyro-boy) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
+| [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | [LDraw](cad/classroom/geometry/models/homi3/model.ldr) |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
 | [KRAZ3](robots/kraz3) | Red · incomplete steps | [LDraw](cad/kraz3/geometry/models/kraz3/model.ldr) |
