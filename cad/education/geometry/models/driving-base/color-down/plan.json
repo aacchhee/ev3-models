@@ -170,6 +170,7 @@
     }
   ],
   "illustrations": {
+    "color-down-02": {"boxEye": [0.55, -0.45, -1]},
     "color-down-lever": {
       "mouths": [
         [

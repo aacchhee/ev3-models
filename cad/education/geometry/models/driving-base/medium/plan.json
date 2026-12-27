@@ -960,6 +960,15 @@
     }
   ],
   "illustrations": {
+    "medium-mesh": {
+      "mountedDepth": {
+        "axle": 623,
+        "parts": [620, 621, 624],
+        "highlight": [621],
+        "include": [620],
+        "size": [590, 230]
+      }
+    },
     "medium-07": {
       "mountedDepth": {
         "axle": 640,

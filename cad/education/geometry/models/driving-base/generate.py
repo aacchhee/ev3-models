@@ -300,6 +300,8 @@ def render(groups, rows, output, selection, cover):
                     lead = plan["routes"]["ultrasonic"]
                     loose = lead["points"][:5] + lead["looseEnd"]
                     opts["cables"] = [(loose, lead["colour"])]
+                if "boxEye" in spec:
+                    opts["box_eye"] = spec["boxEye"]
                 if "roll" in spec:
                     # Rotate the projection in its own plane. The eye, sockets
                     # and verified line of sight stay together.

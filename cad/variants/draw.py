@@ -257,6 +257,7 @@ def step(
     cables=(),
     tags=(),
     rings=(),
+    box_eye=None,
 ):
     """placed_: (part,colour,matrix). new: (part,colour,matrix,offset). arrows: (from,to) world points. extra: (text, world point, dx, dy)."""
     items = [(p, c, m, False) for p, c, m in placed_]
@@ -271,7 +272,8 @@ def step(
     img = Image.new("RGB", (W, H), "white")
     d = ImageDraw.Draw(img)
     th = [
-        (thumb(p, c), n, lengths.length(g.lib.text(p + ".dat").splitlines()[0]))
+        (thumb(p, c, box_eye) if box_eye is not None else thumb(p, c),
+         n, lengths.length(g.lib.text(p + ".dat").splitlines()[0]))
         for (p, c), n in tray.items()
     ]
     x = 36
