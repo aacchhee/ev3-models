@@ -1085,10 +1085,10 @@
   },
   {
    "text": [
-    "Have a helper hold both ends level, grey side of the new beam inwards.\nStart both red and all four black pins without pressing them home.\nGuide both axle tips between the black pins and press evenly.",
-    "La en hjelper holde begge ender på samme høyde, med gråsiden av den nye bjelken innover.\nFør inn begge røde og alle fire svarte pinner et lite stykke.\nFør begge akselspissene mellom de svarte pinnene og trykk jevnt.",
-    "Пусть помощник держит оба конца на одном уровне, серой стороной новой балки внутрь.\nСлегка вставьте оба красных и все четыре чёрных штифта.\nНаправьте концы осей в отверстия между чёрными штифтами и прижмите равномерно.",
-    "Lass beide Enden auf gleicher Höhe halten, mit der grauen Balkenseite nach innen.\nSetze beide roten und alle vier schwarzen Stifte locker an.\nFühre beide Achsspitzen zwischen die schwarzen Stifte und drücke gleichmäßig."
+    "Have a helper hold both ends level, grey side of the new beam inwards.\nStart the two red pins, then line up each axle tip between its two black pins.\nGuide the four black pins and both axles in together and press evenly.",
+    "La en hjelper holde begge ender på samme høyde, med gråsiden av den nye bjelken innover.\nFør de to røde pinnene litt inn og rett inn hver akselspiss mellom de to svarte pinnene.\nFør de fire svarte pinnene og begge akslene inn samtidig og trykk jevnt.",
+    "Пусть помощник держит оба конца на одном уровне, серой стороной новой балки внутрь.\nНаживите два красных штифта и направьте конец каждой оси между двумя чёрными штифтами.\nВставьте четыре чёрных штифта и обе оси одновременно, нажимая равномерно.",
+    "Lass beide Enden auf gleicher Höhe halten, mit der grauen Balkenseite nach innen.\nSetze die beiden roten Stifte an und richte jede Achsspitze zwischen den beiden schwarzen Stiften aus.\nFühre alle vier schwarzen Stifte und beide Achsen gleichzeitig ein und drücke gleichmäßig."
    ],
    "parts": "",
    "page": 55
@@ -1276,7 +1276,7 @@
   {
    "text": [
     "Insert the red axle into the block beside the grey bush.\nBefore connecting the motor, turn the black arm 180° towards the yellow bushes and back down.\nIf it sticks, stop and check the grey bush for play.",
-    "Sett den røde akselen i klossen ved den grå foringen.\nFør du kobler til motoren, drei den svarte armen 180° mot de gule bøssingene og tilbake ned.\nHvis armen går tregt, stopp og sjekk at den grå bøssingen har litt klaring.",
+    "Sett den røde akselen i klossen ved den grå foringen.\nFør du kobler til motoren, drei den svarte armen 180° mot de gule halvforingene og tilbake ned.\nHvis armen går tregt, stopp og sjekk at den grå foringen har litt klaring.",
     "Вставьте красную ось в блок у серой втулки.\nДо соединения с мотором поверните чёрный рычаг на 180° в сторону жёлтых втулок и верните вниз.\nЕсли рычаг заедает, остановитесь и проверьте зазор у серой втулки.",
     "Stecke die rote Achse neben der grauen Buchse in den Verbinder.\nDrehe den schwarzen Arm vor dem Anbau des Motors um 180° zu den gelben Buchsen und wieder nach unten.\nKlemmt der Arm, halte an und prüfe das Spiel der grauen Buchse."
    ],
@@ -1416,7 +1416,7 @@
   {
    "text": [
     "Fit the bushed shaft in hole 3 from the bottom of the 9L arm.",
-    "Sett akselen med bøssinger i hull 3 nedenfra på 9L-armen.",
+    "Sett akselen med foringer i hull 3 nedenfra på 9L-armen.",
     "Вставьте ось со втулками в отверстие 3 снизу на рычаге 9L.",
     "Führe die Achse mit Buchsen von unten gezählt in Loch 3 des 9L-Arms."
    ],

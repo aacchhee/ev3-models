@@ -856,8 +856,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 ### 103 · [LEGO p. 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=55)
 
 1. Have a helper hold both ends level, grey side of the new beam inwards.
-2. Start both red and all four black pins without pressing them home.
-3. Guide both axle tips between the black pins and press evenly.
+2. Start the two red pins, then line up each axle tip between its two black pins.
+3. Guide the four black pins and both axles in together and press evenly.
 
 ![Step 103](../../../../../robots/color-sorter/guide/103.webp)
 

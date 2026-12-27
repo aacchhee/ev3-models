@@ -3971,23 +3971,23 @@
       "text": [
         [
           "Have a helper hold both ends level, grey side of the new beam inwards.",
-          "Start both red and all four black pins without pressing them home.",
-          "Guide both axle tips between the black pins and press evenly."
+          "Start the two red pins, then line up each axle tip between its two black pins.",
+          "Guide the four black pins and both axles in together and press evenly."
         ],
         [
           "La en hjelper holde begge ender på samme høyde, med gråsiden av den nye bjelken innover.",
-          "Før inn begge røde og alle fire svarte pinner et lite stykke.",
-          "Før begge akselspissene mellom de svarte pinnene og trykk jevnt."
+          "Før de to røde pinnene litt inn og rett inn hver akselspiss mellom de to svarte pinnene.",
+          "Før de fire svarte pinnene og begge akslene inn samtidig og trykk jevnt."
         ],
         [
           "Пусть помощник держит оба конца на одном уровне, серой стороной новой балки внутрь.",
-          "Слегка вставьте оба красных и все четыре чёрных штифта.",
-          "Направьте концы осей в отверстия между чёрными штифтами и прижмите равномерно."
+          "Наживите два красных штифта и направьте конец каждой оси между двумя чёрными штифтами.",
+          "Вставьте четыре чёрных штифта и обе оси одновременно, нажимая равномерно."
         ],
         [
           "Lass beide Enden auf gleicher Höhe halten, mit der grauen Balkenseite nach innen.",
-          "Setze beide roten und alle vier schwarzen Stifte locker an.",
-          "Führe beide Achsspitzen zwischen die schwarzen Stifte und drücke gleichmäßig."
+          "Setze die beiden roten Stifte an und richte jede Achsspitze zwischen den beiden schwarzen Stiften aus.",
+          "Führe alle vier schwarzen Stifte und beide Achsen gleichzeitig ein und drücke gleichmäßig."
         ]
       ]
     },
@@ -4618,8 +4618,8 @@
         ],
         [
           "Sett den røde akselen i klossen ved den grå foringen.",
-          "Før du kobler til motoren, drei den svarte armen 180° mot de gule bøssingene og tilbake ned.",
-          "Hvis armen går tregt, stopp og sjekk at den grå bøssingen har litt klaring."
+          "Før du kobler til motoren, drei den svarte armen 180° mot de gule halvforingene og tilbake ned.",
+          "Hvis armen går tregt, stopp og sjekk at den grå foringen har litt klaring."
         ],
         [
           "Вставьте красную ось в блок у серой втулки.",
@@ -5077,7 +5077,7 @@
           "Fit the bushed shaft in hole 3 from the bottom of the 9L arm."
         ],
         [
-          "Sett akselen med bøssinger i hull 3 nedenfra på 9L-armen."
+          "Sett akselen med foringer i hull 3 nedenfra på 9L-armen."
         ],
         [
           "Вставьте ось со втулками в отверстие 3 снизу на рычаге 9L."
