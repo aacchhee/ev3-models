@@ -16,8 +16,8 @@ def add_leads(page, number, plan, step):
     y = 20
     # Leave the entire illustration intact even on a narrow cable view.
     if page.crop((x, y, x+416, y+105)).convert('L').getextrema()[0] < 248:
-        expanded = Image.new('RGB', (page.width, page.height+112), 'white')
-        expanded.paste(page, (0, 112))
+        expanded = Image.new('RGB', (max(page.width, 452), page.height+128), 'white')
+        expanded.paste(page, (0, 128))
         page, x = expanded, 36
     ink = ImageDraw.Draw(page)
     ink.rounded_rectangle((x, y, x+414, y+100), 15, fill=(223, 242, 232), outline=green, width=3)
