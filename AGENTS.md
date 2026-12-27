@@ -15,3 +15,7 @@ Start with a small, dependable classroom set. Prioritise the Education Core Set 
 Define all physical motor and sensor assignments together at the beginning of the program. Use names for roles and pass them through the configuration. Keep physical socket literals out of behaviour functions. Reject duplicate sockets, wrong port families and missing required devices. Test remapping, unplugged optional devices and both sensor and motor errors. A port scan identifies device types only. Leave wheel sides, direction and placement to the builder.
 
 Keep internal reports, private source material, unpublished artwork and tooling conversations out of the public tree and history. Use Andrey Chesnokov <aacchhee@gmail.com> for commits with no co-author trailers.
+
+## Licences
+
+Use CC BY-SA 4.0 for our independently created drawings. Apply the source terms to adaptations, including CC BY-NC-SA 4.0 where required. Preserve design, source and LDraw credits. See DRAWINGS.md. Our original software uses GPL-3.0-or-later.

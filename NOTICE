@@ -1,0 +1,18 @@
+SPDX-License-Identifier: GPL-3.0-or-later
+
+The original software in ev3_models is free software. You can redistribute
+it and/or modify it under the terms of the GNU General Public License
+as published by the Free Software Foundation, either version 3 of the
+License, or (at your option) any later version.
+
+This software is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY, without even the implied warranty of MERCHANTABILITY
+or FITNESS FOR A PARTICULAR PURPOSE. See LICENSE for the full terms.
+
+Third-party software, model designs, manuals, artwork and parts retain
+their own licences and attribution requirements.
+
+Our original, independently created robot drawings and illustrations are
+licensed under Creative Commons Attribution-ShareAlike 4.0 International
+(CC BY-SA 4.0). https://creativecommons.org/licenses/by-sa/4.0/
+See DRAWINGS.md for credits, exceptions and adaptations.

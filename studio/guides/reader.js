@@ -420,6 +420,7 @@ function showCourse() {
   const hasPlates=!!course.querySelector('[data-plate]');
   const credit=info?.designer ? info.designer+' · LEGO · '+t('redrawnGuide') : info?.own && !info.license ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
   el('credits').textContent=redrawn||hasPlates ? credit+' · '+t('redraw') : credit;
+  el('drawingTerms').hidden=!info?.own || !!info.license;
   el('licence').hidden=!!info && !info.license && !info.own;
   el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
   el('licence').textContent=info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
