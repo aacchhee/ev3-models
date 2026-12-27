@@ -203,7 +203,7 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 <img src="trays/cable-latch.png" alt="2× 6558" width="106">
 
 1. Før begge kablene bakover mellom de røde hjørnene.
-2. Trykk de korte endene inn i de røde hjørnene så 2 knotter stikker opp.
+2. Trykk de korte endene av de lange blå pinnene inn i de røde hjørnene så 2 knotter stikker opp.
 
 ![Trinn 20](../../studio/guides/lessons/ev3lessons/droidbot-2/26.webp)
 

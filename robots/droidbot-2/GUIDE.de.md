@@ -203,7 +203,7 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 <img src="trays/cable-latch.png" alt="2× 6558" width="106">
 
 1. Führe beide Kabel zwischen den roten Ecken nach hinten.
-2. Stecke die kurzen Enden in die roten Ecken, sodass oben 2 Noppen herausragen.
+2. Stecke die kurzen Enden der langen blauen Stifte in die roten Ecken, sodass oben 2 Noppen herausragen.
 
 ![Schritt 20](../../studio/guides/lessons/ev3lessons/droidbot-2/26.webp)
 

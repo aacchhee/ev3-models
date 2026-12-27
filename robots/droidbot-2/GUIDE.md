@@ -203,7 +203,7 @@ With only one colour sensor, build Discovery with the right sensor instead.
 <img src="trays/cable-latch.png" alt="2× 6558" width="106">
 
 1. Feed both cables back between the red corners.
-2. Push the short ends into the red corners, leaving 2 studs above.
+2. Push the short ends of the long blue pins into the red corners, leaving 2 studs above.
 
 ![Step 20](../../studio/guides/lessons/ev3lessons/droidbot-2/26.webp)
 

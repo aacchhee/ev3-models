@@ -71,7 +71,7 @@ droidbot-2:
           text: ["Use 25 cm for the medium motor and 35 cm for the gyro.\nKeep the touch socket empty.", "Bruk 25 cm til den mellomstore motoren og 35 cm til gyrosensoren.\nLa kontakten på trykksensoren være tom.", "К среднему мотору подключите кабель 25 см, к гироскопу — 35 см.\nОставьте гнездо датчика касания пустым.", "Nimm 25 cm für den mittleren Motor und 35 cm für den Gyrosensor.\nDie Buchse am Tastsensor bleibt frei."]
         - page: 26
           tray: 6558-1:2
-          text: ["Feed both cables back between the red corners.\nPush the short ends into the red corners, leaving 2 studs above.", "Før begge kablene bakover mellom de røde hjørnene.\nTrykk de korte endene inn i de røde hjørnene så 2 knotter stikker opp.", "Протяните оба кабеля назад между красными уголками.\nВставьте короткие концы в красные уголки, оставив сверху по 2 деления.", "Führe beide Kabel zwischen den roten Ecken nach hinten.\nStecke die kurzen Enden in die roten Ecken, sodass oben 2 Noppen herausragen."]
+          text: ["Feed both cables back between the red corners.\nPush the short ends of the long blue pins into the red corners, leaving 2 studs above.", "Før begge kablene bakover mellom de røde hjørnene.\nTrykk de korte endene av de lange blå pinnene inn i de røde hjørnene så 2 knotter stikker opp.", "Протяните оба кабеля назад между красными уголками.\nВставьте длинные синие штифты короткими концами в красные уголки, оставив сверху по 2 деления.", "Führe beide Kabel zwischen den roten Ecken nach hinten.\nStecke die kurzen Enden der langen blauen Stifte in die roten Ecken, sodass oben 2 Noppen herausragen."]
         - page: 27
           plate: droidbot-2-close-latch-p27
           tray: 32316-71:1
