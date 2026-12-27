@@ -101,7 +101,7 @@
       steps:
         - plate: endeavour-step-25
           tray: 32316-71:1 2780-0:2 6558-1:2
-          hint: moduleView
+          hint: moduleView secondFront
           text: ["Push a black pin into each end hole of a grey 5-hole beam.\nFrom the other side, push two long blue pins into the second and fourth holes, short end first.", "Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull.\nSkyv to lange blå pinner inn i det andre og fjerde hullet fra motsatt side, med den korte enden først.", "Вставьте по чёрному штифту в крайние отверстия серой балки на 5 отверстий.\nС другой стороны вставьте два длинных синих штифта коротким концом во второе и четвёртое отверстия.", "Stecke in jedes Endloch eines grauen Balkens mit 5 Löchern einen schwarzen Stift.\nStecke von der anderen Seite zwei lange blaue Stifte mit dem kurzen Ende voran in das zweite und vierte Loch."]
         - plate: endeavour-step-26
           hint: fromBehind secondBehind
