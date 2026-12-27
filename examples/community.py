@@ -1,18 +1,35 @@
 """EV3Lessons Enterprise and Discovery. Use python -m examples community for wiring."""
 
-from models import Discovery, Enterprise
+from functools import wraps
+
+from models import Enterprise, robot_for
+from outcomes import MOTION_LIMIT
 from robot import brick_lesson
 
 
+def _mission(robot):
+    robot.mission()
+
+
+def rover_lesson(profile, body):
+    """Bind a rover demo to the same wiring setup as a custom lesson."""
+    @wraps(body)
+    def lesson(**settings):
+        return brick_lesson(_mission, robot=robot_for(profile, **settings))()
+
+    lesson.max_iterations = MOTION_LIMIT
+    return lesson
+
+
 def out_and_back(robot):
-    """The bare chassis needs only B and C. Travel is in wheel rotations."""
+    """The bare chassis needs only its drive pair. Travel is in wheel rotations."""
     robot.drive(rotations=0.5, speed=20)
     robot.wait(0.3)
     robot.drive(rotations=0.5, speed=-20)
 
 
 enterprise = brick_lesson(out_and_back, robot=Enterprise)
-discovery = brick_lesson(out_and_back, robot=Discovery)
+discovery = rover_lesson("discovery", out_and_back)
 
 
 @brick_lesson(robot=Enterprise)
@@ -27,11 +44,10 @@ def enterprise_range(robot):
         robot.drive(0.2, speed=15)
 
 
-@brick_lesson(robot=Discovery)
 def discovery_range(robot):
     """Stop on no echo as well as on a nearby object."""
     for _ in range(8):
-        mm = robot.distance_mm(4)
+        mm = robot.distance_mm()
         robot.log(mm)
         if mm == 2550:
             robot.show("No echo")
@@ -42,11 +58,14 @@ def discovery_range(robot):
         robot.drive(0.2, speed=15)
 
 
+discovery_range = rover_lesson("discovery-range", discovery_range)
+
+
 def follow_stripe(robot):
     """Assume a broad dark stripe, with one sensor near each edge."""
     for _ in range(8):
-        left = robot.reflection(1)
-        right = robot.reflection(3)
+        left = robot.left_reflection()
+        right = robot.right_reflection()
         if min(left, right) >= 70 or max(left, right) <= 20:
             # Log the reason for the last sample without requesting zero-speed motion.
             speed = 0
@@ -62,4 +81,4 @@ def follow_stripe(robot):
 
 
 enterprise_dual = brick_lesson(follow_stripe, robot=Enterprise.configure(left_color=1, right_color=3))
-discovery_dual = brick_lesson(follow_stripe, robot=Discovery.configure(left_color=1, right_color=3))
+discovery_dual = rover_lesson("discovery-dual", follow_stripe)
