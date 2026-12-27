@@ -1,5 +1,6 @@
 {
   "name": "Robot Arm H25",
+  "youtube": "https://www.youtube.com/watch?v=derDp3yYQyI",
   "api": [
     "robot-arm"
   ],

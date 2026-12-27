@@ -1,5 +1,5 @@
 egg-decorator:
-  credit: ["Video by Filipp Sudanov. Follow the version for the EV3 Education set 45544.", "Video av Filipp Sudanov. Følg versjonen for EV3 Education-sett 45544.", "Видео Филиппа Суданова. Используйте версию для набора EV3 Education 45544.", "Video von Filipp Sudanov. Folge der Version für das EV3 Education Set 45544."]
+  credit: ["YouTube · Video by Filipp Sudanov. Follow the version for the EV3 Education set 45544.", "YouTube · Video av Filipp Sudanov. Følg versjonen for EV3 Education-sett 45544.", "YouTube · Видео Филиппа Суданова. Используйте версию для набора EV3 Education 45544.", "YouTube · Video von Filipp Sudanov. Folge der Version für das EV3 Education Set 45544."]
   chapters:
     - title: ["What to look for in the video", "Se etter dette i videoen", "На что обратить внимание в видео", "Worauf du im Video achten kannst"]
       steps:
