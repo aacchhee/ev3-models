@@ -2,9 +2,13 @@
 
 Illustrated
 
+[Building guide](GUIDE.md) · [Norsk bokmål](GUIDE.nb.md) · [Русский](GUIDE.ru.md) · [Deutsch](GUIDE.de.md)
+
 [LDraw model](../../cad/classroom/geometry/models/droidbot-2/model.ldr)
 
 [Step plan](../../cad/classroom/geometry/models/droidbot-2/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+[Parts and cables](PARTS.md)
 
 Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf)
 
