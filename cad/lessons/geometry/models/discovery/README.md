@@ -80,13 +80,26 @@ cover were compared with a fresh render at conversion before revising the drawin
   stop-bush connections are listed in [joint-exceptions.json](joint-exceptions.json).
   Both blue axle ends enter the red stop bushes at the rear, as on page 3.
   The routine checker can flag the rim contact at 45 and 50 and the repeated
-  cutaway at 91 and 97. Both colour sensors take the same centred axle.
+  cutaway at 94 and 100. Both colour sensors take the same centred axle.
+- The LXF places the 9L axle in step 6 about 0.8 mm off the centre line.
+  The two free ends measure approximately 8.6 and 7 mm at the motor tabs.
+  Centre it by eye, with both L-beams fully seated. On the drive wheels,
+  the section shows the seated position before allowing slight end play.
+- At 67 hold knob wheel 54 against angle 48. At 68 advance axle 51 to the
+  far face of the wheel. The plan's `shaftStages` keeps the axle 100 LDU
+  short of its final position while bushes 53 and 52 go in at 69. Step 70
+  pushes it through both bushes and angle 32. The renderer and insertion
+  sweep use these stops. The common LDraw snapshot uses the final transform
+  for each part in the tray.
 - The gear check samples a 90° period in 3° increments. The cable test follows
   the drawn spline between sockets, with a thicker plug at each end, against
-  the meshes and other simultaneous leads. Free slack and bends are schematic.
+  the meshes and other simultaneous leads. It also checks the loose plug
+  positions in the motor and sensor mounting views. Slack loops and bends
+  are schematic. Confirm that each plug can turn through its gap and latch.
   Route surplus cable beside the brick. Keep it clear of tyres, gears and the caster.
 - Check the front beam clearance physically before driving. The narrowest nominal
-  gap to the swept 56 mm tyres is about 0.6 mm. The two downward sensors are
+  gap to the swept 56 mm tyres is about 0.6 mm at the beam and roughly
+  0.4 mm at the colour sensors. The two downward sensors are
   96 mm apart, with approximately 9 mm lens clearance on a flat floor.
   Tyre seating, axle end play and caster height affect these gaps.
 

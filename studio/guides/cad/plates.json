@@ -67,7 +67,10 @@
    "33 49",
    "32 48",
    "31 47",
-   "54 53 52 51",
+   "54",
+   "51",
+   "53 52",
+   "",
    "55 50",
    "",
    "",
@@ -195,45 +198,51 @@
     "side-axles",
     "section"
    ],
-   "67": [
+   "68": [
     "gear-shaft",
-    "preparation",
-    "reverse",
     "section"
    ],
    "70": [
+    "gear-seat",
+    "section"
+   ],
+   "73": [
     "fit-module",
     "reverse"
    ],
-   "72": [
+   "75": [
     "touch-axle",
     "section"
    ],
-   "76": [
+   "79": [
     "touch-pins",
     "section"
    ],
-   "81": [
+   "84": [
     "gyro",
     "reverse"
    ],
-   "84": [
+   "87": [
     "range-axle",
     "section"
    ],
-   "90": [
+   "92": [
+    "range",
+    "reverse"
+   ],
+   "93": [
     "range-cable",
     "complete"
    ],
-   "91": [
+   "94": [
     "colour-right-axle",
     "section"
    ],
-   "97": [
+   "100": [
     "colour-left-axle",
     "section"
    ],
-   "102": [
+   "105": [
     "colour-left-cable",
     "complete"
    ]

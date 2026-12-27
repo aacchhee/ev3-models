@@ -19,8 +19,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 - [1 · Motor frame and caster](#step-1)
 - [25 · Brick and wheels](#step-25)
 - [56 · Tool and touch sensor](#step-56)
-- [78 · Gyro and front sensors](#step-78)
-- [103 · Final checks](#step-103)
+- [81 · Gyro and front sensors](#step-81)
+- [106 · Final checks](#step-106)
 
 ## Motor frame and caster
 
@@ -85,7 +85,7 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 1. Turn the motors upright.
 2. Slide the 9L axle through both raised cross holes.
-3. Leave one stud exposed on each side.
+3. Centre it with about one stud (7–9 mm) out on each side.
 
 ![Step 6](../../studio/guides/lessons/cad/discovery-6-d1.png)
 
@@ -460,8 +460,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 ### Step 48
 
 1. Pass the axle through the fourth hole from the top and into the centre cross of the red hub.
-2. Leave a hairline gap at the bush.
-3. Spin the wheel to check for rubbing.
+2. Pull the wheel back slightly to leave a hairline gap between the bush and the 5L beam.
+3. Check for slight play and a free turn.
 
 ![Step 48](../../studio/guides/lessons/cad/discovery-48-d1.png)
 
@@ -513,8 +513,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 ### Step 53
 
 1. Pass the axle through the fourth hole from the top and into the centre cross of the red hub.
-2. Leave a hairline gap at the bush.
-3. Spin the wheel to check for rubbing.
+2. Pull the wheel back slightly to leave a hairline gap between the bush and the 5L beam.
+3. Check for slight play and a free turn.
 
 ![Step 53](../../studio/guides/lessons/cad/discovery-53-d1.png)
 
@@ -534,8 +534,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 ### Step 55
 
 1. Connect the left motor to B and the right to C.
-2. Base (92 pieces) goes to step 103. Counts exclude cables.
-3. For range (99 pieces) or dual (106) without extras, go to step 83.
+2. For the base (92 pieces excluding cables), go to step 106.
+3. For range (99 pieces) or dual (106) without extras, go to step 86.
 
 ![Step 55](../../studio/guides/lessons/cad/discovery-55.png)
 
@@ -545,7 +545,7 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 <img src="trays/medium-motor.png" alt="1× 99455, 4× 43093" width="212">
 
-1. To omit the front tool and touch sensor, skip to step 78.
+1. To omit the front tool and touch sensor, skip to step 81.
 2. Place the medium motor on the table, tabs up.
 3. Press the round ends into the holes next to the red hub.
 
@@ -656,43 +656,37 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 ### Step 67
 
-<img src="trays/gear-shaft.png" alt="1× 32072, 2× 6590, 1× 60485 (9)" width="318">
+<img src="trays/gear-wheel.png" alt="1× 32072" width="106">
 
-1. From the left in the picture, push the 9L axle through one angle.
-2. Thread on the knob wheel and two bushes, then pass the axle through the other angle.
-3. Mesh the knobs and centre the axle.
-
-![Step 67](../../studio/guides/lessons/cad/discovery-67-d1.png)
-
-![Step 67](../../studio/guides/lessons/cad/discovery-67-d2.png)
-
-![Step 67](../../studio/guides/lessons/cad/discovery-67-d3.png)
+1. Hold the second knob wheel against the angle on the left in the picture.
+2. Mesh the knobs and line up the axle holes.
 
 ![Step 67](../../studio/guides/lessons/cad/discovery-67.png)
 
 ### Step 68
 
-<img src="trays/outside-bushes.png" alt="2× 6590" width="106">
+<img src="trays/gear-shaft.png" alt="1× 60485 (9)" width="106">
 
-1. Fit the outer bushes, leaving one stud free at each end.
-2. Turn the axle gently to check that both wheels move together.
+1. From the left in the picture, slide the 9L axle through the angle and the knob wheel.
+2. Stop when the tip is flush with the far side of the wheel.
+
+![Step 68](../../studio/guides/lessons/cad/discovery-68-d1.png)
 
 ![Step 68](../../studio/guides/lessons/cad/discovery-68.png)
 
 ### Step 69
 
-<img src="trays/prewire.png" alt="1× 25 cm" width="106">
+<img src="trays/gear-bushes.png" alt="2× 6590" width="106">
 
-1. Plug a 25 cm cable into the motor before fitting the tool.
-2. Feed the free plug through the upright frame and out on the USB side.
+1. Hold the two bushes side by side between the wheel and the other angle.
+2. Align both cross holes with the tip of the axle.
 
 ![Step 69](../../studio/guides/lessons/cad/discovery-69.png)
 
 ### Step 70
 
-1. Slide both axles through the T-beams as the motor enters the frame.
-2. Press both black pins home above the white beam.
-3. Pull the cable through as you go.
+1. Push the axle through both bushes and the second angle.
+2. Centre it with two studs free on each side.
 
 ![Step 70](../../studio/guides/lessons/cad/discovery-70-d1.png)
 
@@ -700,122 +694,124 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 ### Step 71
 
-1. Loop the cable above the tyre to A.
-2. To omit touch, as in the dual version, skip to step 78.
+<img src="trays/outside-bushes.png" alt="2× 6590" width="106">
+
+1. Fit the outer bushes, leaving one stud free at each end.
+2. Turn the axle gently to check that both wheels move together.
 
 ![Step 71](../../studio/guides/lessons/cad/discovery-71.png)
 
 ### Step 72
 
-<img src="trays/touch-axle.png" alt="1× 95648, 1× 4519 (3)" width="212">
+<img src="trays/prewire.png" alt="1× 25 cm" width="106">
 
-1. On the table, centre a 3L axle in the touch sensor with its button forward.
-
-![Step 72](../../studio/guides/lessons/cad/discovery-72-d1.png)
+1. Plug a 25 cm cable into the motor before fitting the tool.
+2. Keep the free plug ready for the upright frame.
 
 ![Step 72](../../studio/guides/lessons/cad/discovery-72.png)
 
 ### Step 73
+
+1. Feed the free plug through the middle of the upright frame and out on the USB side.
+2. Pull the slack through as both axles slide into the T-beams.
+3. Press both black pins home above the white beam.
+
+![Step 73](../../studio/guides/lessons/cad/discovery-73-d1.png)
+
+![Step 73](../../studio/guides/lessons/cad/discovery-73.png)
+
+### Step 74
+
+1. Loop the cable above the tyre to A.
+2. To omit touch, as in the dual version, skip to step 81.
+
+![Step 74](../../studio/guides/lessons/cad/discovery-74.png)
+
+### Step 75
+
+<img src="trays/touch-axle.png" alt="1× 95648, 1× 4519 (3)" width="212">
+
+1. On the table, centre a 3L axle in the touch sensor with its button forward.
+
+![Step 75](../../studio/guides/lessons/cad/discovery-75-d1.png)
+
+![Step 75](../../studio/guides/lessons/cad/discovery-75.png)
+
+### Step 76
 
 <img src="trays/touch-ends.png" alt="2× 6536" width="106">
 
 1. Fit the cross sockets onto both ends of the axle.
 2. The round openings face forward.
 
-![Step 73](../../studio/guides/lessons/cad/discovery-73.png)
+![Step 76](../../studio/guides/lessons/cad/discovery-76.png)
 
-### Step 74
+### Step 77
 
 <img src="trays/touch-plug.png" alt="1× 25 cm" width="106">
 
 1. Plug a 25 cm cable into the touch sensor before mounting.
 
-![Step 74](../../studio/guides/lessons/cad/discovery-74.png)
-
-### Step 75
-
-1. Lower both connectors into the opening in the tool frame.
-2. Line up their holes with the front bar, button forward.
-
-![Step 75](../../studio/guides/lessons/cad/discovery-75.png)
-
-### Step 76
-
-<img src="trays/touch-pins.png" alt="2× 2780" width="106">
-
-1. From the front, push both black pins through the frame into the connectors.
-
-![Step 76](../../studio/guides/lessons/cad/discovery-76-d1.png)
-
-![Step 76](../../studio/guides/lessons/cad/discovery-76.png)
-
-### Step 77
-
-1. Run the cable beside the brick to port 1.
-2. Press the button and let it spring back.
-
 ![Step 77](../../studio/guides/lessons/cad/discovery-77.png)
-
-## Gyro and front sensors
 
 ### Step 78
 
-<img src="trays/gyro-beam.png" alt="1× 32523, 2× 2780" width="212">
-
-1. Without a gyro, go to step 83.
-2. On the table, put black pins on opposite sides of the red beam.
-3. Leave one end free.
+1. Lower both connectors into the opening in the tool frame.
+2. Line up their holes with the front bar, button forward.
+3. Guide the free plug out on the USB side.
 
 ![Step 78](../../studio/guides/lessons/cad/discovery-78.png)
 
 ### Step 79
 
-<img src="trays/gyro-holder.png" alt="1× 6558" width="106">
+<img src="trays/touch-pins.png" alt="2× 2780" width="106">
 
-1. Push the long end through the free hole towards the middle pin’s tip.
+1. From the front, push both black pins through the frame into the connectors.
+
+![Step 79](../../studio/guides/lessons/cad/discovery-79-d1.png)
 
 ![Step 79](../../studio/guides/lessons/cad/discovery-79.png)
 
 ### Step 80
+
+1. Run the cable beside the brick to port 1.
+2. Press the button and let it spring back.
+
+![Step 80](../../studio/guides/lessons/cad/discovery-80.png)
+
+## Gyro and front sensors
+
+### Step 81
+
+<img src="trays/gyro-beam.png" alt="1× 32523, 2× 2780" width="212">
+
+1. Without a gyro, go to step 86.
+2. On the table, put black pins on opposite sides of the red beam.
+3. Leave one end free.
+
+![Step 81](../../studio/guides/lessons/cad/discovery-81.png)
+
+### Step 82
+
+<img src="trays/gyro-holder.png" alt="1× 6558" width="106">
+
+1. Push the long end through the free hole towards the middle pin’s tip.
+
+![Step 82](../../studio/guides/lessons/cad/discovery-82.png)
+
+### Step 83
 
 <img src="trays/gyro-body.png" alt="1× 99380" width="106">
 
 1. Press the gyro onto the short blue end and the end pin.
 2. Arrows face up, socket towards the caster.
 
-![Step 80](../../studio/guides/lessons/cad/discovery-80.png)
-
-### Step 81
-
-1. Press both pins into the top row on the speaker side beside the rear support.
-2. The tool is hidden here.
-
-![Step 81](../../studio/guides/lessons/cad/discovery-81-d1.png)
-
-![Step 81](../../studio/guides/lessons/cad/discovery-81.png)
-
-### Step 82
-
-<img src="trays/gyro-cable.png" alt="1× 25 cm" width="106">
-
-1. Loop a 25 cm cable at the rear to port 2.
-2. Keep it clear of the caster.
-
-![Step 82](../../studio/guides/lessons/cad/discovery-82.png)
-
-### Step 83
-
-1. With tool and gyro hidden, add the range sensor next.
-2. For colour sensing without range, go to step 91.
-3. Without more sensors, go to step 103.
-
 ![Step 83](../../studio/guides/lessons/cad/discovery-83.png)
 
 ### Step 84
 
-<img src="trays/range-axle.png" alt="1× 95652, 1× 4519 (3)" width="212">
-
-1. On the table, centre a 3L axle above the ultrasonic sensor with its eyes forward.
+1. Press both pins into the top row on the speaker side beside the rear support.
+2. The tool is hidden here.
 
 ![Step 84](../../studio/guides/lessons/cad/discovery-84-d1.png)
 
@@ -823,157 +819,186 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 ### Step 85
 
+<img src="trays/gyro-cable.png" alt="1× 25 cm" width="106">
+
+1. Loop a 25 cm cable at the rear to port 2.
+2. Tuck the loop beside the brick on the speaker side, clear of the caster.
+
+![Step 85](../../studio/guides/lessons/cad/discovery-85.png)
+
+### Step 86
+
+1. With tool and gyro hidden, add the range sensor next.
+2. For colour sensing without range, go to step 94.
+3. Without more sensors, go to step 106.
+
+![Step 86](../../studio/guides/lessons/cad/discovery-86.png)
+
+### Step 87
+
+<img src="trays/range-axle.png" alt="1× 95652, 1× 4519 (3)" width="212">
+
+1. On the table, centre a 3L axle above the ultrasonic sensor with its eyes forward.
+
+![Step 87](../../studio/guides/lessons/cad/discovery-87-d1.png)
+
+![Step 87](../../studio/guides/lessons/cad/discovery-87.png)
+
+### Step 88
+
 <img src="trays/range-ends.png" alt="2× 6536" width="106">
 
 1. Fit the cross sockets onto both ends of the axle.
 2. The round openings face forward.
 
-![Step 85](../../studio/guides/lessons/cad/discovery-85.png)
+![Step 88](../../studio/guides/lessons/cad/discovery-88.png)
 
-### Step 86
+### Step 89
 
 <img src="trays/range-pins.png" alt="2× 6558" width="106">
 
 1. Insert the long blue ends through the connectors.
 2. One stud sticks out on each side.
 
-![Step 86](../../studio/guides/lessons/cad/discovery-86.png)
+![Step 89](../../studio/guides/lessons/cad/discovery-89.png)
 
-### Step 87
+### Step 90
 
 <img src="trays/range-bar.png" alt="1× 32523" width="106">
 
 1. Push the three-hole beam onto the short ends at the front.
 
-![Step 87](../../studio/guides/lessons/cad/discovery-87.png)
+![Step 90](../../studio/guides/lessons/cad/discovery-90.png)
 
-### Step 88
+### Step 91
 
 <img src="trays/range-plug.png" alt="1× 50 cm" width="106">
 
 1. Plug a 50 cm cable into the ultrasonic sensor before mounting.
 
-![Step 88](../../studio/guides/lessons/cad/discovery-88.png)
+![Step 91](../../studio/guides/lessons/cad/discovery-91.png)
 
-### Step 89
+### Step 92
 
-1. Feed the cable back between the motors.
+1. Feed the plug between the motors and pull it out below on the USB side.
 2. Press both pins into holes 7 and 9 of the white beam.
 3. The eyes face forward below it.
 
-![Step 89](../../studio/guides/lessons/cad/discovery-89.png)
+![Step 92](../../studio/guides/lessons/cad/discovery-92-d1.png)
 
-### Step 90
+![Step 92](../../studio/guides/lessons/cad/discovery-92.png)
 
-1. Lead the cable between the motors to port 4.
-2. Keep the loop clear of the caster and floor.
-3. For range alone, go to step 103.
+### Step 93
 
-![Step 90](../../studio/guides/lessons/cad/discovery-90-d1.png)
+1. Pull up the slack and connect to port 4.
+2. Tuck the loop behind cable B, clear of the caster and floor.
+3. For range alone, go to step 106.
 
-![Step 90](../../studio/guides/lessons/cad/discovery-90.png)
+![Step 93](../../studio/guides/lessons/cad/discovery-93-d1.png)
 
-### Step 91
+![Step 93](../../studio/guides/lessons/cad/discovery-93.png)
+
+### Step 94
 
 <img src="trays/colour-right-axle.png" alt="1× 95650, 1× 4519 (3)" width="212">
 
 1. On the table, centre a 3L axle through the colour sensor.
 2. Point the lens down and the socket up.
 
-![Step 91](../../studio/guides/lessons/cad/discovery-91-d1.png)
+![Step 94](../../studio/guides/lessons/cad/discovery-94-d1.png)
 
-![Step 91](../../studio/guides/lessons/cad/discovery-91.png)
+![Step 94](../../studio/guides/lessons/cad/discovery-94.png)
 
-### Step 92
+### Step 95
 
 <img src="trays/colour-right-ends.png" alt="2× 42003" width="106">
 
 1. Fit the cross sockets onto both ends of the axle.
 2. The round openings face forward.
 
-![Step 92](../../studio/guides/lessons/cad/discovery-92.png)
+![Step 95](../../studio/guides/lessons/cad/discovery-95.png)
 
-### Step 93
+### Step 96
 
 <img src="trays/colour-right-pins.png" alt="2× 6558" width="106">
 
 1. Insert the long blue ends through the connectors.
 2. One stud sticks out on each side.
 
-![Step 93](../../studio/guides/lessons/cad/discovery-93.png)
+![Step 96](../../studio/guides/lessons/cad/discovery-96.png)
 
-### Step 94
+### Step 97
 
 <img src="trays/colour-right-bar.png" alt="1× 32523" width="106">
 
 1. Push the three-hole beam onto the short ends at the front.
 
-![Step 94](../../studio/guides/lessons/cad/discovery-94.png)
+![Step 97](../../studio/guides/lessons/cad/discovery-97.png)
 
-### Step 95
+### Step 98
 
 1. Viewed from behind, mount this sensor at the right end of the white beam, on the speaker side.
 2. Use the first and third holes from the end.
 3. The range sensor is hidden.
 
-![Step 95](../../studio/guides/lessons/cad/discovery-95.png)
+![Step 98](../../studio/guides/lessons/cad/discovery-98.png)
 
-### Step 96
+### Step 99
 
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
 1. Connect the right sensor to port 3 with a 25 cm cable above the tyre.
-2. With one colour sensor (145 pieces with all extras), go to step 103.
+2. With one colour sensor (145 pieces with all extras), go to step 106.
 3. For dual, unplug both ends of the touch cable if fitted.
 
-![Step 96](../../studio/guides/lessons/cad/discovery-96.png)
+![Step 99](../../studio/guides/lessons/cad/discovery-99.png)
 
-### Step 97
+### Step 100
 
 <img src="trays/colour-left-axle.png" alt="1× 95650, 1× 4519 (3)" width="212">
 
 1. Dual needs one extra EV3 colour sensor, from another 45544 or a Home set 31313.
 2. Centre the 3L axle as before, lens down.
 
-![Step 97](../../studio/guides/lessons/cad/discovery-97-d1.png)
+![Step 100](../../studio/guides/lessons/cad/discovery-100-d1.png)
 
-![Step 97](../../studio/guides/lessons/cad/discovery-97.png)
+![Step 100](../../studio/guides/lessons/cad/discovery-100.png)
 
-### Step 98
+### Step 101
 
 <img src="trays/colour-left-ends.png" alt="2× 42003" width="106">
 
 1. Fit the cross sockets onto both ends of the axle.
 2. The round openings face forward.
 
-![Step 98](../../studio/guides/lessons/cad/discovery-98.png)
+![Step 101](../../studio/guides/lessons/cad/discovery-101.png)
 
-### Step 99
+### Step 102
 
 <img src="trays/colour-left-pins.png" alt="2× 6558" width="106">
 
 1. Insert the long blue ends through the connectors.
 2. One stud sticks out on each side.
 
-![Step 99](../../studio/guides/lessons/cad/discovery-99.png)
+![Step 102](../../studio/guides/lessons/cad/discovery-102.png)
 
-### Step 100
+### Step 103
 
 <img src="trays/colour-left-bar.png" alt="1× 32523" width="106">
 
 1. Push the three-hole beam onto the short ends at the front.
 
-![Step 100](../../studio/guides/lessons/cad/discovery-100.png)
+![Step 103](../../studio/guides/lessons/cad/discovery-103.png)
 
-### Step 101
+### Step 104
 
 1. Fit the second sensor at the left end on the USB side, seen from behind.
 2. Use the first and third holes from that end.
 3. Both lenses point down.
 
-![Step 101](../../studio/guides/lessons/cad/discovery-101.png)
+![Step 104](../../studio/guides/lessons/cad/discovery-104.png)
 
-### Step 102
+### Step 105
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
@@ -981,32 +1006,32 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 2. Lead a 25 cm cable from the left sensor above the tyre to port 1.
 3. Leave the right sensor on 3 and the touch sensor unplugged.
 
-![Step 102](../../studio/guides/lessons/cad/discovery-102-d1.png)
+![Step 105](../../studio/guides/lessons/cad/discovery-105-d1.png)
 
-![Step 102](../../studio/guides/lessons/cad/discovery-102.png)
+![Step 105](../../studio/guides/lessons/cad/discovery-105.png)
 
 ## Final checks
 
-### Step 103
+### Step 106
 
-1. For the base alone, finish with these checks.
+1. Keep attachments fitted even where they are hidden here.
 2. Check B on the left and C on the right from behind.
-3. Turn both wheels by hand and check that the ball rolls.
+3. Compare range with step 93 and dual with step 105.
 
-![Step 103](../../studio/guides/lessons/cad/discovery-103.png)
+![Step 106](../../studio/guides/lessons/cad/discovery-106.png)
 
-### Step 104
+### Step 107
 
-1. This underside shows all attachments.
-2. Check that tyres clear the white beam, sensors and cables.
-3. Keep the lenses above the floor.
+1. After fitting any extras, turn each wheel fully and roll the ball.
+2. Check that both tyres clear the white beam, sensors and cables.
+3. Keep lenses and cables above the floor.
 
-![Step 104](../../studio/guides/lessons/cad/discovery-104.png)
+![Step 107](../../studio/guides/lessons/cad/discovery-107.png)
 
-### Step 105
+### Step 108
 
 1. Dual with all extras has 146 pieces, or 152 with touch mounted but unplugged.
 2. Keep cable loops away from gears, buttons and the display.
 3. For driving, use 56 mm wheels and about 118 mm between tyre centres.
 
-![Step 105](../../studio/guides/lessons/cad/discovery-105.png)
+![Step 108](../../studio/guides/lessons/cad/discovery-108.png)

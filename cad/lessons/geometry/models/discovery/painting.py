@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from labels import save
-from pictures import plan, frames, stage, preparation, parts, draw, raster, g, triangles, joints
+from pictures import plan, frames, stage, parts, draw, raster, g, triangles, joints
 
 # draw.step uses num for both printed numbers and its tube mesh names.
 # Reader numbers are external. Give each distinct mesh a new name instead.
@@ -26,7 +26,8 @@ def section(spec):
     scale and registration of every layer, including the real motor hub."""
     axle = spec['shaft']
     eye = spec['eye']
-    v = triangles(axle).reshape(-1, 3) @ draw.camera(eye).T
+    offset = spec.get('offset', [0, 0, 0])
+    v = (triangles(axle).reshape(-1, 3) + offset) @ draw.camera(eye).T
     edge = v[:, :2].min(axis=0)
     span = np.ptp(v[:, :2], axis=0)
     if span[0] < span[1]:
@@ -37,6 +38,9 @@ def section(spec):
     drawing = Image.new('RGB', (w, h), 'white')
     for key in [*spec['through'], axle]:
         name, colour, pose = parts[key]
+        if key == axle:
+            pose = pose.copy()
+            pose[:3,3] += offset
         highlight = key in (axle, 36)
         if key in (6,8) and axle in (156,18):
             ref, m = next((p,m) for p,m in g.lib.refs(name+'.dat') if p == '99617c01.dat')
@@ -89,7 +93,13 @@ def view(frame, eye, complete=False):
     step = frame.step
     name = step['id']
     split = 0 if complete or name in plan['checks'] else len(frame.before)
-    old = [parts[k] for k in ids[:split]]
+    old = []
+    for k, shift in zip(ids[:split], shifts):
+        typ, colour, pose = parts[k]
+        if np.any(shift):
+            pose = pose.copy()
+            pose[:3, 3] += shift
+        old.append((typ, colour, pose))
     new = [(*parts[k], shifts[i]) for i,k in enumerate(ids) if i>=split]
     routes = plan['routes']
     cables = [(routes[k]['points'], routes[k]['colour']) for k in step.get('routes', [])]
@@ -100,9 +110,19 @@ def view(frame, eye, complete=False):
         point = route['points'][0 if rear else -1]
         dx,dy = (0,60) if rear else (0,-68)
         tags.append((route['port'], point, dx, dy, route['colour']))
+    # For a push at the exposed end or a pull on a plug, include the
+    # whole arrow in the frame, even where it extends past the parts.
+    focus = None
+    if name in ('gear-seat', 'range'):
+        camera = draw.camera(eye)[:2]
+        extent = [(triangles(k).reshape(-1, 3)+v) @ camera.T for k, v in zip(ids, shifts)]
+        extent.append(np.array(arrows).reshape(-1, 3) @ camera.T)
+        extent.extend(np.asarray(points) @ camera.T for points, _ in cables)
+        corners = np.vstack(extent)
+        focus = (corners.min(axis=0) - 10, corners.max(axis=0) + 10)
     file = BytesIO()
     file.name = 'page.png'
-    image = draw.step(file, None, old, new, eye, arrows=arrows, rings=rings, boxparts=[],
+    image = draw.step(file, None, old, new, eye, arrows=arrows, rings=rings, boxparts=[], focus=focus,
                       W=1500, H=1320, cables=cables, tags=tags,
                       up=(0,1,0) if name in plan['inverted'] else (0,-1,0))
     return trim(image), {h for h in draw.step.hidden}
@@ -120,11 +140,6 @@ def render(n, folder):
     if options := plan['comparisons'].get(name):
         variant = replace(frame, step={**step, **options, 'tags':[]})
         extras.append(view(variant, options['eye'], complete=True)[0])
-    if prep := preparation(frame):
-        image, missed = view(prep, prep.step['eye'])
-        if missed:
-            raise ValueError(f'Hidden sockets in preparation for {name}')
-        extras.append(image)
     if name in plan['otherEyes']:
         image, obscured = view(frame, plan['otherEyes'][name])
         hidden &= obscured

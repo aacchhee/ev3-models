@@ -1,4 +1,5 @@
 """Discovery views. The shared drawing rules and LDraw library live with the variants."""
+from dataclasses import replace
 from functools import cache
 from pathlib import Path
 import sys
@@ -18,6 +19,15 @@ import step_plan
 from native import raster
 
 plan, lines, frames = step_plan.load(HERE)
+# A shaft already counted at the first bearing moves again when the two
+# inner bushes are in position. Draw this second insertion using the
+# same part. The common plan keeps the final transform and the tray.
+for i, frame in enumerate(frames):
+    stage_spec = plan['shaftStages'].get(frame.step['id'], {})
+    if 'push' in stage_spec:
+        before = frame.before.copy()
+        before.remove(51)
+        frames[i] = replace(frame, before=before, pull=[([51], stage_spec['push'])])
 draw.raster = raster
 rows, parts = {}, {}
 for k, line in lines.items():
@@ -68,6 +78,11 @@ def stage(frame):
         for k in group:
             sh[order[k]] = v
     local = [(order[a], order[b], u, x, y) for a, b, u, x, y in joints() if a in order and b in order]
+    advance = plan['shaftStages'].get(frame.step['id'])
+    if advance:
+        local = [joint for joint in local if ids[joint[0]] != 51 or ids[joint[1]] in advance['supports']]
+        if 'held' in advance:
+            sh[order[51]] = advance['held']
     rings = socket_marks.marks(g.lib, [rows[i] for i in ids], sh, local)
     arrows = frame.step.get('arrows', []).copy()
     # Point along each occupied axis to the nearest open mouth. Ignore the
@@ -88,6 +103,9 @@ def stage(frame):
         a = ends[0][np.argmin(ends[0]@n)]
         b = ends[1][np.argmax(ends[1]@n)]
         dist = (a-b)@n
+        if advance and 'push' in advance:
+            # The advancing end is inside the stack. Push at the exposed end.
+            continue
         if dist < 10:
             raise ValueError(f'Short arrow {ids[i]} {ids[j]} ({dist:.1f} LDU)')
         key = tuple(np.round(np.r_[np.cross(a, n), n], 0))
@@ -99,7 +117,7 @@ def stage(frame):
 
 def visibility(frame, ids, sh, joints, rings):
     step = frame.step
-    moving = [i for i, v in enumerate(sh) if np.any(v)]
+    moving = [i for i, v in enumerate(sh) if np.any(v) and i>=len(frame.before)]
     old = range(len(frame.before))
     joint_tips = sight.tips(joints, sh, range(len(ids)) if step.get('whole') else old)
     seen = sight.Sight([triangles(i)+v for i, v in zip(ids,sh)],
@@ -128,24 +146,9 @@ def visibility(frame, ids, sh, joints, rings):
     return len(hidden), len(joint_tips)
 
 
-def preparation(frame):
-    """Show how the loose stack enters the gap before the axle passes through."""
-    name = frame.step['id']
-    if name in plan['preparation']:
-        spec = plan['preparation'][name]
-        refs = [key for group, _ in spec['pull'] for key in group]
-        if not set(refs) <= set(frame.step['refs']):
-            raise ValueError(f"Invalid preparation for {name}")
-        return step_plan.Frame(dict(spec, id=name+'-prep', refs=refs), frame.before,
-                               spec['pull'], frame.before+refs)
-
-
 def check():
     sockets = internal = tips = 0
     for n, f in enumerate(frames, 1):
-        if prep := preparation(f):
-            ids, shifts, local, rings, _ = stage(prep)
-            visibility(prep, ids, shifts, local, rings)
         if not f.pull:
             continue
         ids, shifts, local, rings, arrows = stage(f)

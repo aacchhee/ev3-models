@@ -42,10 +42,10 @@
 [Повторите на втором моторе.<br>Найдите красный штифт у разъёма кабеля.<br>Вставьте синий штифт крестовым концом, круглый конец оставьте снаружи.]{lang="ru"}
 [Wiederhole dies am anderen Motor.<br>Nimm den roten Stift an der Kabelbuchse.<br>Drücke das blaue Kreuzende hinein, das runde Ende steht heraus.]{lang="de"}]{.step data-step="5" data-page="3"}
 
-[[Turn the motors upright.<br>Slide the 9L axle through both raised cross holes.<br>Leave one stud exposed on each side.]{lang="en"}
-[Snu motorene riktig vei.<br>Skyv 9L-akslingen gjennom begge de hevede krysshullene.<br>La én knott stikke ut på hver side.]{lang="nb"}
-[Переверните моторы рамой вниз.<br>Проденьте ось 9L в оба крестовых отверстия на выступах.<br>Оставьте по одному делению с каждого края.]{lang="ru"}
-[Drehe die Motoren um.<br>Schiebe die 9L-Achse durch beide erhöhten Kreuzlöcher.<br>Lass auf jeder Seite eine Noppenlänge frei.]{lang="de"}]{.step data-step="6" data-page="3"}
+[[Turn the motors upright.<br>Slide the 9L axle through both raised cross holes.<br>Centre it with about one stud (7–9 mm) out on each side.]{lang="en"}
+[Snu motorene riktig vei.<br>Skyv 9L-akslingen gjennom begge de hevede krysshullene.<br>Sentrer den med omtrent én knott (7–9 mm) fri på hver side.]{lang="nb"}
+[Переверните моторы рамой вниз.<br>Проденьте ось 9L в оба крестовых отверстия на выступах.<br>Выровняйте ось, оставив с каждой стороны примерно одно деление (7–9 мм).]{lang="ru"}
+[Drehe die Motoren um.<br>Schiebe die 9L-Achse durch beide erhöhten Kreuzlöcher.<br>Zentriere sie mit etwa einer Noppenlänge (7–9 mm) Überstand auf jeder Seite.]{lang="de"}]{.step data-step="6" data-page="3"}
 
 [[On the table, fit three pins on the inner face of the white L-beam.<br>Keep the end of its long arm free.]{lang="en"}
 [Sett tre pinner på innsiden av den hvite L-bjelken på bordet.<br>La enden av den lange armen være fri.]{lang="nb"}
@@ -258,10 +258,10 @@
 [С внутренней стороны надвиньте серую втулку до обода.<br>Белый зубец должен лежать в наружном углублении.]{lang="ru"}
 [Schiebe innen eine graue Buchse bis zur Felge auf.<br>Der weiße Zahn liegt außen in der Vertiefung.]{lang="de"}]{.step data-step="47" data-page="5"}
 
-[[Pass the axle through the fourth hole from the top and into the centre cross of the red hub.<br>Leave a hairline gap at the bush.<br>Spin the wheel to check for rubbing.]{lang="en"}
-[Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.<br>La det være litt klaring ved bøssingen.<br>Drei hjulet og sjekk at det ikke gnisser.]{lang="nb"}
-[Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.<br>Оставьте небольшой зазор у втулки.<br>Проверните колесо и проверьте, что оно не задевает балку.]{lang="ru"}
-[Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.<br>Lass an der Buchse ein wenig Spiel.<br>Drehe das Rad und prüfe, ob es schleift.]{lang="de"}]{.step data-step="48" data-page="5"}
+[[Pass the axle through the fourth hole from the top and into the centre cross of the red hub.<br>Pull the wheel back slightly to leave a hairline gap between the bush and the 5L beam.<br>Check for slight play and a free turn.]{lang="en"}
+[Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.<br>Trekk hjulet litt ut så det blir en liten glipe mellom bøssingen og 5L-bjelken.<br>Sjekk at hjulet har litt slark og snurrer fritt.]{lang="nb"}
+[Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.<br>Чуть вытяните колесо, оставив узкий зазор между втулкой и балкой 5L.<br>Проверьте, что у колеса есть небольшой люфт и оно вращается свободно.]{lang="ru"}
+[Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.<br>Ziehe das Rad leicht zurück, bis zwischen Buchse und 5L-Balken ein schmaler Spalt bleibt.<br>Prüfe, ob das Rad etwas Spiel hat und frei läuft.]{lang="de"}]{.step data-step="48" data-page="5"}
 
 [[Now fit the right wheel as seen from the rear.<br>Hang the 5L beam from the last white-arm pin.<br>Line up the hole just above the bottom one with the red hub.]{lang="en"}
 [Monter høyre hjul sett bakfra.<br>Heng 5L-bjelken på den siste pinnen i den hvite armen.<br>Rett hullet rett over det nederste inn mot det røde navet.]{lang="nb"}
@@ -283,20 +283,20 @@
 [С внутренней стороны надвиньте серую втулку до обода.<br>Белый зубец должен лежать в наружном углублении.]{lang="ru"}
 [Schiebe innen eine graue Buchse bis zur Felge auf.<br>Der weiße Zahn liegt außen in der Vertiefung.]{lang="de"}]{.step data-step="52" data-page="5"}
 
-[[Pass the axle through the fourth hole from the top and into the centre cross of the red hub.<br>Leave a hairline gap at the bush.<br>Spin the wheel to check for rubbing.]{lang="en"}
-[Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.<br>La det være litt klaring ved bøssingen.<br>Drei hjulet og sjekk at det ikke gnisser.]{lang="nb"}
-[Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.<br>Оставьте небольшой зазор у втулки.<br>Проверните колесо и проверьте, что оно не задевает балку.]{lang="ru"}
-[Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.<br>Lass an der Buchse ein wenig Spiel.<br>Drehe das Rad und prüfe, ob es schleift.]{lang="de"}]{.step data-step="53" data-page="5"}
+[[Pass the axle through the fourth hole from the top and into the centre cross of the red hub.<br>Pull the wheel back slightly to leave a hairline gap between the bush and the 5L beam.<br>Check for slight play and a free turn.]{lang="en"}
+[Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.<br>Trekk hjulet litt ut så det blir en liten glipe mellom bøssingen og 5L-bjelken.<br>Sjekk at hjulet har litt slark og snurrer fritt.]{lang="nb"}
+[Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.<br>Чуть вытяните колесо, оставив узкий зазор между втулкой и балкой 5L.<br>Проверьте, что у колеса есть небольшой люфт и оно вращается свободно.]{lang="ru"}
+[Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.<br>Ziehe das Rad leicht zurück, bis zwischen Buchse und 5L-Balken ein schmaler Spalt bleibt.<br>Prüfe, ob das Rad etwas Spiel hat und frei läuft.]{lang="de"}]{.step data-step="53" data-page="5"}
 
 [[Viewed from the rear, plug 35 cm cables into the left and right motors.<br>Loop both up the sides above the tyres.]{lang="en"}
 [Sett 35 cm kabler i venstre og høyre motor sett bakfra.<br>Legg dem opp langs sidene over dekkene.]{lang="nb"}
 [Если смотреть сзади, вставьте кабели 35 см в левый и правый моторы.<br>Проложите их по бокам выше шин.]{lang="ru"}
 [Stecke von hinten gesehen 35 cm lange Kabel in den linken und rechten Motor.<br>Führe beide seitlich über den Reifen nach oben.]{lang="de"}]{.step data-step="54" data-page="5"}
 
-[[Connect the left motor to B and the right to C.<br>Base (92 pieces) goes to step 103. Counts exclude cables.<br>For range (99 pieces) or dual (106) without extras, go to step 83.]{lang="en"}
-[Koble venstre motor til B og høyre til C.<br>Grunnmodellen (92 deler) går til trinn 103. Kabler telles utenom.<br>For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83.]{lang="nb"}
-[Подключите левый мотор к B, правый к C.<br>Базовая модель (92 детали) — к шагу 103. Кабели считаются отдельно.<br>Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 83.]{lang="ru"}
-[Verbinde den linken Motor mit B und den rechten mit C.<br>Grundmodell (92 Teile) weiter mit Schritt 103. Kabel zählen extra.<br>Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83.]{lang="de"}]{.step data-step="55" data-page="5"}
+[[Connect the left motor to B and the right to C.<br>For the base (92 pieces excluding cables), go to step 106.<br>For range (99 pieces) or dual (106) without extras, go to step 86.]{lang="en"}
+[Koble venstre motor til B og høyre til C.<br>For basen (92 deler uten kabler) går du til trinn 106.<br>For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 86.]{lang="nb"}
+[Подключите левый мотор к B, правый к C.<br>Для базы (92 детали без кабелей) перейдите к шагу 106.<br>Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 86.]{lang="ru"}
+[Verbinde den linken Motor mit B und den rechten mit C.<br>Für die Basis (92 Teile ohne Kabel) gehe zu Schritt 106.<br>Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 86.]{lang="de"}]{.step data-step="55" data-page="5"}
 
 ::::
 
@@ -304,10 +304,10 @@
 
 ## [Tool and touch sensor]{lang="en"} [Verktøy og trykksensor]{lang="nb"} [Передний привод инструмента и датчик касания]{lang="ru"} [Vorderes Werkzeug und Berührungssensor]{lang="de"} {#discovery-front}
 
-[[To omit the front tool and touch sensor, skip to step 78.<br>Place the medium motor on the table, tabs up.<br>Press the round ends into the holes next to the red hub.]{lang="en"}
-[Uten verktøy og trykksensor går du til trinn 78.<br>Legg den mellomstore motoren på bordet med festene opp.<br>Trykk de runde endene inn i hullene ved det røde navet.]{lang="nb"}
-[Без переднего привода инструмента и датчика касания перейдите к шагу 78.<br>Положите средний мотор на стол выступами вверх.<br>Вставьте круглые концы в отверстия у красной ступицы.]{lang="ru"}
-[Ohne vorderes Werkzeug und Berührungssensor gehe zu Schritt 78.<br>Lege den mittleren Motor mit den Laschen nach oben auf den Tisch.<br>Drücke die runden Enden in die Löcher neben der roten Nabe.]{lang="de"}]{.step data-step="56" data-page="6"}
+[[To omit the front tool and touch sensor, skip to step 81.<br>Place the medium motor on the table, tabs up.<br>Press the round ends into the holes next to the red hub.]{lang="en"}
+[Uten verktøy og trykksensor går du til trinn 81.<br>Legg den mellomstore motoren på bordet med festene opp.<br>Trykk de runde endene inn i hullene ved det røde navet.]{lang="nb"}
+[Без переднего привода инструмента и датчика касания перейдите к шагу 81.<br>Положите средний мотор на стол выступами вверх.<br>Вставьте круглые концы в отверстия у красной ступицы.]{lang="ru"}
+[Ohne vorderes Werkzeug und Berührungssensor gehe zu Schritt 81.<br>Lege den mittleren Motor mit den Laschen nach oben auf den Tisch.<br>Drücke die runden Enden in die Löcher neben der roten Nabe.]{lang="de"}]{.step data-step="56" data-page="6"}
 
 [[Press both black connectors onto the cross ends.<br>The middle holes face forward.]{lang="en"}
 [Trykk begge svarte koblinger på kryssendene.<br>Midthullene vender fremover.]{lang="nb"}
@@ -359,60 +359,75 @@
 [Со стороны кабеля проденьте обе оси 7L через чёрные соединители в уголки.<br>Вставьте до упора, оставив по пять делений за каждым соединителем.]{lang="ru"}
 [Schiebe beide 7L-Achsen von der Buchsenseite durch die schwarzen Verbinder in die Winkel.<br>Drücke bis zum Anschlag, hinter jedem Verbinder bleiben fünf Noppenlängen frei.]{lang="de"}]{.step data-step="66" data-page="6"}
 
-[[From the left in the picture, push the 9L axle through one angle.<br>Thread on the knob wheel and two bushes, then pass the axle through the other angle.<br>Mesh the knobs and centre the axle.]{lang="en"}
-[Fra venstre på bildet, skyv 9L-akslingen gjennom den ene vinkelen.<br>Tre på knasthjulet og to bøssinger før den andre vinkelen.<br>La hjulene gripe inn i hverandre og sentrer akslingen.]{lang="nb"}
-[Слева на рисунке вставьте ось 9L в первый уголок.<br>Наденьте кулачковое колесо и две втулки, затем проденьте ось через второй уголок.<br>Сцепите колёса и выровняйте ось.]{lang="ru"}
-[Schiebe die 9L-Achse im Bild von links durch einen Winkel.<br>Fädle das Nockenrad und zwei Buchsen vor dem zweiten Winkel auf.<br>Verzahne die Räder und zentriere die Achse.]{lang="de"}]{.step data-step="67" data-page="6"}
+[[Hold the second knob wheel against the angle on the left in the picture.<br>Mesh the knobs and line up the axle holes.]{lang="en"}
+[Hold det andre knasthjulet mot vinkelen til venstre på bildet.<br>La hjulene gripe inn i hverandre og rett inn akselhullene.]{lang="nb"}
+[Прижмите второе кулачковое колесо к левому уголку на рисунке.<br>Сцепите колёса и совместите отверстия для оси.]{lang="ru"}
+[Halte das zweite Nockenrad an den im Bild linken Winkel.<br>Verzahne die Räder und richte die Achslöcher aus.]{lang="de"}]{.step data-step="67" data-page="6"}
+
+[[From the left in the picture, slide the 9L axle through the angle and the knob wheel.<br>Stop when the tip is flush with the far side of the wheel.]{lang="en"}
+[Fra venstre på bildet skyver du 9L-akslingen gjennom vinkelen og knasthjulet.<br>Stopp når tuppen er i flukt med den andre siden av hjulet.]{lang="nb"}
+[Слева на рисунке проденьте ось 9L через уголок и кулачковое колесо.<br>Остановитесь, когда конец оси окажется вровень с дальней стороной колеса.]{lang="ru"}
+[Schiebe die 9L-Achse im Bild von links durch den Winkel und das Nockenrad.<br>Halte an, wenn die Spitze mit der anderen Radseite bündig ist.]{lang="de"}]{.step data-step="68" data-page="6"}
+
+[[Hold the two bushes side by side between the wheel and the other angle.<br>Align both cross holes with the tip of the axle.]{lang="en"}
+[Hold de to bøssingene ved siden av hverandre mellom hjulet og den andre vinkelen.<br>Rett begge krysshullene inn mot akselspissen.]{lang="nb"}
+[Удерживайте две втулки рядом между колесом и вторым уголком.<br>Совместите оба крестовых отверстия с концом оси.]{lang="ru"}
+[Halte die beiden Buchsen nebeneinander zwischen Rad und zweitem Winkel.<br>Richte beide Kreuzlöcher an der Achsspitze aus.]{lang="de"}]{.step data-step="69" data-page="6"}
+
+[[Push the axle through both bushes and the second angle.<br>Centre it with two studs free on each side.]{lang="en"}
+[Skyv akslingen gjennom begge bøssingene og den andre vinkelen.<br>Sentrer den med to knotter fri på hver side.]{lang="nb"}
+[Проденьте ось через обе втулки и второй уголок.<br>Выровняйте ось, оставив с каждой стороны по два деления.]{lang="ru"}
+[Schiebe die Achse durch beide Buchsen und den zweiten Winkel.<br>Zentriere sie mit zwei Noppenlängen Überstand auf jeder Seite.]{lang="de"}]{.step data-step="70" data-page="6"}
 
 [[Fit the outer bushes, leaving one stud free at each end.<br>Turn the axle gently to check that both wheels move together.]{lang="en"}
 [Sett på de ytre bøssingene og la én knott være fri i hver ende.<br>Drei akslingen forsiktig og sjekk at begge hjulene går sammen.]{lang="nb"}
 [Наденьте наружные втулки, оставив по одному делению с краёв.<br>Осторожно поверните ось и проверьте, что оба колеса вращаются вместе.]{lang="ru"}
-[Stecke die äußeren Buchsen auf und lasse an beiden Enden eine Noppenlänge frei.<br>Drehe die Achse vorsichtig und prüfe beide Räder auf gemeinsamen Lauf.]{lang="de"}]{.step data-step="68" data-page="6"}
+[Stecke die äußeren Buchsen auf und lasse an beiden Enden eine Noppenlänge frei.<br>Drehe die Achse vorsichtig und prüfe beide Räder auf gemeinsamen Lauf.]{lang="de"}]{.step data-step="71" data-page="6"}
 
-[[Plug a 25 cm cable into the motor before fitting the tool.<br>Feed the free plug through the upright frame and out on the USB side.]{lang="en"}
-[Koble en kabel på 25 cm til motoren før du monterer verktøyet.<br>Før pluggen gjennom den oppreiste rammen og ut på USB-siden.]{lang="nb"}
-[Перед установкой привода инструмента подключите к мотору кабель 25 см.<br>Пропустите свободный разъём через вертикальную раму и выведите со стороны USB.]{lang="ru"}
-[Stecke vor dem Anbau ein 25 cm langes Kabel in den Motor.<br>Führe den freien Stecker durch den aufrechten Rahmen zur USB-Seite hinaus.]{lang="de"}]{.step data-step="69" data-page="6"}
+[[Plug a 25 cm cable into the motor before fitting the tool.<br>Keep the free plug ready for the upright frame.]{lang="en"}
+[Koble en kabel på 25 cm til motoren før du monterer verktøyet.<br>Hold den frie pluggen klar ved den stående rammen.]{lang="nb"}
+[Перед установкой привода инструмента подключите к мотору кабель 25 см.<br>Подведите свободный штекер к вертикальной раме.]{lang="ru"}
+[Stecke vor dem Anbau ein 25 cm langes Kabel in den Motor.<br>Halte den freien Stecker am aufrechten Rahmen bereit.]{lang="de"}]{.step data-step="72" data-page="6"}
 
-[[Slide both axles through the T-beams as the motor enters the frame.<br>Press both black pins home above the white beam.<br>Pull the cable through as you go.]{lang="en"}
-[Skyv begge akslingene gjennom T-bjelkene mens motoren går inn i rammen.<br>Trykk begge svarte pinner på plass over den hvite bjelken.<br>Trekk kabelen gjennom underveis.]{lang="nb"}
-[Проденьте обе оси в Т-образные балки, вставляя мотор в раму.<br>Вдавите оба чёрных штифта над белой балкой.<br>Подтягивайте кабель по мере установки.]{lang="ru"}
-[Schiebe beide Achsen beim Einsetzen des Motors durch die T-Balken.<br>Drücke beide schwarzen Stifte über dem weißen Balken ein.<br>Ziehe dabei das Kabel nach.]{lang="de"}]{.step data-step="70" data-page="6"}
+[[Feed the free plug through the middle of the upright frame and out on the USB side.<br>Pull the slack through as both axles slide into the T-beams.<br>Press both black pins home above the white beam.]{lang="en"}
+[Før den frie pluggen gjennom midten av den stående rammen og ut på USB-siden.<br>Trekk kabelen etter mens begge akslingene glir inn i T-bjelkene.<br>Trykk begge svarte pinner på plass over den hvite bjelken.]{lang="nb"}
+[Проденьте штекер через середину вертикальной рамы и выведите со стороны USB.<br>Подтягивайте кабель, вставляя обе оси в Т-образные балки.<br>Вдавите оба чёрных штифта над белой балкой.]{lang="ru"}
+[Führe den Stecker durch die Mitte des aufrechten Rahmens zur USB-Seite hinaus.<br>Ziehe das Kabel nach, während beide Achsen in die T-Balken gleiten.<br>Drücke beide schwarzen Stifte über dem weißen Balken ein.]{lang="de"}]{.step data-step="73" data-page="6"}
 
-[[Loop the cable above the tyre to A.<br>To omit touch, as in the dual version, skip to step 78.]{lang="en"}
-[Legg kabelen over dekket til A.<br>Uten trykksensor, som ved to fargesensorer, gå til trinn 78.]{lang="nb"}
-[Проложите кабель над шиной к A.<br>Без датчика касания, как в версии с двумя датчиками цвета, перейдите к шагу 78.]{lang="ru"}
-[Führe das Kabel über dem Reifen zu A.<br>Ohne Berührungssensor wie bei der Version mit zwei Farbsensoren gehe zu Schritt 78.]{lang="de"}]{.step data-step="71" data-page="6"}
+[[Loop the cable above the tyre to A.<br>To omit touch, as in the dual version, skip to step 81.]{lang="en"}
+[Legg kabelen over dekket til A.<br>Uten trykksensor, som ved to fargesensorer, gå til trinn 81.]{lang="nb"}
+[Проложите кабель над шиной к A.<br>Без датчика касания, как в версии с двумя датчиками цвета, перейдите к шагу 81.]{lang="ru"}
+[Führe das Kabel über dem Reifen zu A.<br>Ohne Berührungssensor wie bei der Version mit zwei Farbsensoren gehe zu Schritt 81.]{lang="de"}]{.step data-step="74" data-page="6"}
 
 [[On the table, centre a 3L axle in the touch sensor with its button forward.]{lang="en"}
 [Sentrer en 3L-aksling i trykksensoren på bordet med knappen fremover.]{lang="nb"}
 [На столе выровняйте ось 3L в датчике касания кнопкой вперёд.]{lang="ru"}
-[Zentriere auf dem Tisch eine 3L-Achse im Berührungssensor, der Knopf zeigt nach vorn.]{lang="de"}]{.step data-step="72" data-page="6"}
+[Zentriere auf dem Tisch eine 3L-Achse im Berührungssensor, der Knopf zeigt nach vorn.]{lang="de"}]{.step data-step="75" data-page="6"}
 
 [[Fit the cross sockets onto both ends of the axle.<br>The round openings face forward.]{lang="en"}
 [Sett krysshullene på begge ender av akslingen.<br>De runde åpningene vender fremover.]{lang="nb"}
 [Наденьте соединители крестовыми гнёздами на концы оси.<br>Круглые отверстия смотрят вперёд.]{lang="ru"}
-[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="73" data-page="6"}
+[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="76" data-page="6"}
 
 [[Plug a 25 cm cable into the touch sensor before mounting.]{lang="en"}
 [Koble en kabel på 25 cm til trykksensoren før montering.]{lang="nb"}
 [До установки подключите к датчику касания кабель 25 см.]{lang="ru"}
-[Stecke vor der Montage ein 25 cm langes Kabel in den Berührungssensor.]{lang="de"}]{.step data-step="74" data-page="6"}
+[Stecke vor der Montage ein 25 cm langes Kabel in den Berührungssensor.]{lang="de"}]{.step data-step="77" data-page="6"}
 
-[[Lower both connectors into the opening in the tool frame.<br>Line up their holes with the front bar, button forward.]{lang="en"}
-[Senk begge koblingene ned i åpningen i verktøyrammen.<br>Rett hullene inn med tverrbjelken foran, med knappen fremover.]{lang="nb"}
-[Опустите оба соединителя в проём рамы привода инструмента.<br>Совместите отверстия с передней перекладиной, кнопкой вперёд.]{lang="ru"}
-[Senke beide Verbinder in die Öffnung des Rahmens.<br>Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn.]{lang="de"}]{.step data-step="75" data-page="6"}
+[[Lower both connectors into the opening in the tool frame.<br>Line up their holes with the front bar, button forward.<br>Guide the free plug out on the USB side.]{lang="en"}
+[Senk begge koblingene ned i åpningen i verktøyrammen.<br>Rett hullene inn med tverrbjelken foran, med knappen fremover.<br>Før den frie pluggen ut på USB-siden.]{lang="nb"}
+[Опустите оба соединителя в проём рамы привода инструмента.<br>Совместите отверстия с передней перекладиной, кнопкой вперёд.<br>Выведите свободный штекер со стороны USB.]{lang="ru"}
+[Senke beide Verbinder in die Öffnung des Rahmens.<br>Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn.<br>Führe den freien Stecker auf der USB-Seite heraus.]{lang="de"}]{.step data-step="78" data-page="6"}
 
 [[From the front, push both black pins through the frame into the connectors.]{lang="en"}
 [Skyv begge svarte pinner forfra gjennom rammen og inn i koblingene.]{lang="nb"}
 [Спереди вставьте оба чёрных штифта через раму в соединители.]{lang="ru"}
-[Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder.]{lang="de"}]{.step data-step="76" data-page="6"}
+[Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder.]{lang="de"}]{.step data-step="79" data-page="6"}
 
 [[Run the cable beside the brick to port 1.<br>Press the button and let it spring back.]{lang="en"}
 [Før kabelen langs klossen til port 1.<br>Trykk inn knappen og la den sprette tilbake.]{lang="nb"}
 [Проложите кабель вдоль блока к порту 1.<br>Нажмите и отпустите кнопку.]{lang="ru"}
-[Lege das Kabel neben dem Stein zu Anschluss 1.<br>Drücke den Knopf und lass ihn zurückfedern.]{lang="de"}]{.step data-step="77" data-page="6"}
+[Lege das Kabel neben dem Stein zu Anschluss 1.<br>Drücke den Knopf und lass ihn zurückfedern.]{lang="de"}]{.step data-step="80" data-page="6"}
 
 ::::
 
@@ -420,130 +435,130 @@
 
 ## [Gyro and front sensors]{lang="en"} [Gyro og sensorer foran]{lang="nb"} [Гироскоп и передние датчики]{lang="ru"} [Gyrosensor und Frontsensoren]{lang="de"} {#discovery-sensors}
 
-[[Without a gyro, go to step 83.<br>On the table, put black pins on opposite sides of the red beam.<br>Leave one end free.]{lang="en"}
-[Uten gyro går du til trinn 83.<br>Sett svarte pinner på motsatte sider av den røde bjelken på bordet.<br>La én ende være fri.]{lang="nb"}
-[Без гироскопа перейдите к шагу 83.<br>На столе вставьте чёрные штифты с разных сторон красной балки.<br>Оставьте один конец свободным.]{lang="ru"}
-[Ohne Gyrosensor gehe zu Schritt 83.<br>Setze auf dem Tisch schwarze Stifte von verschiedenen Seiten in den roten Balken.<br>Lass ein Ende frei.]{lang="de"}]{.step data-step="78" data-page="6"}
+[[Without a gyro, go to step 86.<br>On the table, put black pins on opposite sides of the red beam.<br>Leave one end free.]{lang="en"}
+[Uten gyro går du til trinn 86.<br>Sett svarte pinner på motsatte sider av den røde bjelken på bordet.<br>La én ende være fri.]{lang="nb"}
+[Без гироскопа перейдите к шагу 86.<br>На столе вставьте чёрные штифты с разных сторон красной балки.<br>Оставьте один конец свободным.]{lang="ru"}
+[Ohne Gyrosensor gehe zu Schritt 86.<br>Setze auf dem Tisch schwarze Stifte von verschiedenen Seiten in den roten Balken.<br>Lass ein Ende frei.]{lang="de"}]{.step data-step="81" data-page="6"}
 
 [[Push the long end through the free hole towards the middle pin’s tip.]{lang="en"}
 [Skyv den lange enden gjennom det ledige hullet mot tuppen på den midterste pinnen.]{lang="nb"}
 [Введите длинный конец в свободное отверстие в сторону кончика среднего штифта.]{lang="ru"}
-[Schiebe das lange Ende durch das freie Loch in Richtung der mittleren Stiftspitze.]{lang="de"}]{.step data-step="79" data-page="6"}
+[Schiebe das lange Ende durch das freie Loch in Richtung der mittleren Stiftspitze.]{lang="de"}]{.step data-step="82" data-page="6"}
 
 [[Press the gyro onto the short blue end and the end pin.<br>Arrows face up, socket towards the caster.]{lang="en"}
 [Trykk gyroen på den korte blå enden og endepinnen.<br>Pilene vender opp, kontakten mot kulehjulet.]{lang="nb"}
 [Наденьте гироскоп на короткий синий конец и крайний штифт.<br>Стрелки смотрят вверх, разъём к шаровой опоре.]{lang="ru"}
-[Drücke den Gyrosensor auf das kurze blaue Ende und den äußeren Stift.<br>Die Pfeile zeigen nach oben und die Buchse zur Kugelrolle.]{lang="de"}]{.step data-step="80" data-page="6"}
+[Drücke den Gyrosensor auf das kurze blaue Ende und den äußeren Stift.<br>Die Pfeile zeigen nach oben und die Buchse zur Kugelrolle.]{lang="de"}]{.step data-step="83" data-page="6"}
 
 [[Press both pins into the top row on the speaker side beside the rear support.<br>The tool is hidden here.]{lang="en"}
 [Trykk begge pinner inn i øverste rad på høyttalersiden ved bakstøtten.<br>Verktøyet er skjult her.]{lang="nb"}
 [Вставьте оба штифта в верхний ряд рядом с задней стойкой со стороны динамика.<br>Привод инструмента здесь скрыт.]{lang="ru"}
-[Drücke beide Stifte neben der hinteren Stütze in die obere Reihe auf der Lautsprecherseite.<br>Das Werkzeug ist hier ausgeblendet.]{lang="de"}]{.step data-step="81" data-page="6"}
+[Drücke beide Stifte neben der hinteren Stütze in die obere Reihe auf der Lautsprecherseite.<br>Das Werkzeug ist hier ausgeblendet.]{lang="de"}]{.step data-step="84" data-page="6"}
 
-[[Loop a 25 cm cable at the rear to port 2.<br>Keep it clear of the caster.]{lang="en"}
-[Legg en kabel på 25 cm i en løkke bak til port 2.<br>Hold den unna kulehjulet.]{lang="nb"}
-[Проложите кабель 25 см петлёй сзади к порту 2.<br>Не допускайте касания шаровой опоры.]{lang="ru"}
-[Lege ein 25 cm langes Kabel hinten in einer Schlaufe zu Anschluss 2.<br>Halte Abstand zur Kugelrolle.]{lang="de"}]{.step data-step="82" data-page="6"}
+[[Loop a 25 cm cable at the rear to port 2.<br>Tuck the loop beside the brick on the speaker side, clear of the caster.]{lang="en"}
+[Legg en kabel på 25 cm i en løkke bak til port 2.<br>Legg løkken inntil klossen på høyttalersiden, unna kulehjulet.]{lang="nb"}
+[Проложите кабель 25 см петлёй сзади к порту 2.<br>Уложите петлю у блока со стороны динамика, подальше от шаровой опоры.]{lang="ru"}
+[Lege ein 25 cm langes Kabel hinten in einer Schlaufe zu Anschluss 2.<br>Lege die Schlaufe auf der Lautsprecherseite dicht an den Stein, weg von der Kugelrolle.]{lang="de"}]{.step data-step="85" data-page="6"}
 
-[[With tool and gyro hidden, add the range sensor next.<br>For colour sensing without range, go to step 91.<br>Without more sensors, go to step 103.]{lang="en"}
-[Verktøy og gyro er skjult mens du monterer avstandssensoren.<br>For fargemåling uten avstandssensor går du til trinn 91.<br>Uten flere sensorer går du til trinn 103.]{lang="nb"}
-[При установке дальномера привод инструмента и гироскоп скрыты.<br>Для датчиков цвета без дальномера перейдите к шагу 91.<br>Без дополнительных датчиков перейдите к шагу 103.]{lang="ru"}
-[Bei der Montage des Abstandssensors sind Werkzeug und Gyrosensor ausgeblendet.<br>Für Farbsensoren ohne Abstandssensor gehe zu Schritt 91.<br>Ohne weitere Sensoren gehe zu Schritt 103.]{lang="de"}]{.step data-step="83" data-page="7"}
+[[With tool and gyro hidden, add the range sensor next.<br>For colour sensing without range, go to step 94.<br>Without more sensors, go to step 106.]{lang="en"}
+[Verktøy og gyro er skjult mens du monterer avstandssensoren.<br>For fargemåling uten avstandssensor går du til trinn 94.<br>Uten flere sensorer går du til trinn 106.]{lang="nb"}
+[При установке дальномера привод инструмента и гироскоп скрыты.<br>Для датчиков цвета без дальномера перейдите к шагу 94.<br>Без дополнительных датчиков перейдите к шагу 106.]{lang="ru"}
+[Bei der Montage des Abstandssensors sind Werkzeug und Gyrosensor ausgeblendet.<br>Für Farbsensoren ohne Abstandssensor gehe zu Schritt 94.<br>Ohne weitere Sensoren gehe zu Schritt 106.]{lang="de"}]{.step data-step="86" data-page="7"}
 
 [[On the table, centre a 3L axle above the ultrasonic sensor with its eyes forward.]{lang="en"}
 [Sentrer en 3L-aksling over ultralydsensoren på bordet med øynene fremover.]{lang="nb"}
 [На столе выровняйте ось 3L над ультразвуковым датчиком глазами вперёд.]{lang="ru"}
-[Zentriere auf dem Tisch eine 3L-Achse über dem Ultraschallsensor mit den Augen nach vorn.]{lang="de"}]{.step data-step="84" data-page="7"}
+[Zentriere auf dem Tisch eine 3L-Achse über dem Ultraschallsensor mit den Augen nach vorn.]{lang="de"}]{.step data-step="87" data-page="7"}
 
 [[Fit the cross sockets onto both ends of the axle.<br>The round openings face forward.]{lang="en"}
 [Sett krysshullene på begge ender av akslingen.<br>De runde åpningene vender fremover.]{lang="nb"}
 [Наденьте соединители крестовыми гнёздами на концы оси.<br>Круглые отверстия смотрят вперёд.]{lang="ru"}
-[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="85" data-page="7"}
+[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="88" data-page="7"}
 
 [[Insert the long blue ends through the connectors.<br>One stud sticks out on each side.]{lang="en"}
 [Før de lange blå endene gjennom koblingene.<br>Én knott stikker ut på hver side.]{lang="nb"}
 [Проденьте длинные синие концы через соединители.<br>С каждой стороны выступает по одному делению.]{lang="ru"}
-[Schiebe die langen blauen Enden durch die Verbinder.<br>Auf jeder Seite steht eine Noppenlänge heraus.]{lang="de"}]{.step data-step="86" data-page="7"}
+[Schiebe die langen blauen Enden durch die Verbinder.<br>Auf jeder Seite steht eine Noppenlänge heraus.]{lang="de"}]{.step data-step="89" data-page="7"}
 
 [[Push the three-hole beam onto the short ends at the front.]{lang="en"}
 [Trykk trehullsbjelken inn på de korte endene foran.]{lang="nb"}
 [Наденьте балку с тремя отверстиями спереди на короткие концы.]{lang="ru"}
-[Drücke den Dreilochbalken vorn auf die kurzen Enden.]{lang="de"}]{.step data-step="87" data-page="7"}
+[Drücke den Dreilochbalken vorn auf die kurzen Enden.]{lang="de"}]{.step data-step="90" data-page="7"}
 
 [[Plug a 50 cm cable into the ultrasonic sensor before mounting.]{lang="en"}
 [Koble en kabel på 50 cm til ultralydsensoren før montering.]{lang="nb"}
 [До установки подключите к дальномеру кабель 50 см.]{lang="ru"}
-[Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.]{lang="de"}]{.step data-step="88" data-page="7"}
+[Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.]{lang="de"}]{.step data-step="91" data-page="7"}
 
-[[Feed the cable back between the motors.<br>Press both pins into holes 7 and 9 of the white beam.<br>The eyes face forward below it.]{lang="en"}
-[Før kabelen bakover mellom motorene.<br>Trykk pinnene inn i hull 7 og 9 på den hvite bjelken.<br>Øynene peker fremover under bjelken.]{lang="nb"}
-[Проведите кабель назад между моторами.<br>Вдавите штифты в отверстия 7 и 9 белой балки.<br>Глазки смотрят вперёд под балкой.]{lang="ru"}
-[Führe das Kabel zwischen den Motoren nach hinten.<br>Drücke die Stifte in Loch 7 und 9 des weißen Balkens.<br>Die Augen zeigen darunter nach vorn.]{lang="de"}]{.step data-step="89" data-page="7"}
+[[Feed the plug between the motors and pull it out below on the USB side.<br>Press both pins into holes 7 and 9 of the white beam.<br>The eyes face forward below it.]{lang="en"}
+[Før pluggen mellom motorene og trekk den ut under på USB-siden.<br>Trykk pinnene inn i hull 7 og 9 på den hvite bjelken.<br>Øynene peker fremover under bjelken.]{lang="nb"}
+[Пропустите штекер между моторами и выведите снизу со стороны USB.<br>Вдавите штифты в отверстия 7 и 9 белой балки.<br>Глазки смотрят вперёд под балкой.]{lang="ru"}
+[Führe den Stecker zwischen den Motoren hindurch und ziehe ihn unten auf der USB-Seite heraus.<br>Drücke die Stifte in Loch 7 und 9 des weißen Balkens.<br>Die Augen zeigen darunter nach vorn.]{lang="de"}]{.step data-step="92" data-page="7"}
 
-[[Lead the cable between the motors to port 4.<br>Keep the loop clear of the caster and floor.<br>For range alone, go to step 103.]{lang="en"}
-[Før kabelen mellom motorene til port 4.<br>Løkken må gå klar av kulehjulet og gulvet.<br>For bare avstand går du til trinn 103.]{lang="nb"}
-[Проведите кабель между моторами к порту 4.<br>Петля не должна касаться опоры и пола.<br>Только для дальномера перейдите к шагу 103.]{lang="ru"}
-[Lege das Kabel zwischen den Motoren zu Anschluss 4.<br>Halte die Schlaufe von Kugelrolle und Boden fern.<br>Nur für Abstand gehe zu Schritt 103.]{lang="de"}]{.step data-step="90" data-page="7"}
+[[Pull up the slack and connect to port 4.<br>Tuck the loop behind cable B, clear of the caster and floor.<br>For range alone, go to step 106.]{lang="en"}
+[Trekk kabelen opp og koble den til port 4.<br>Legg løkken bak kabel B, unna kulehjulet og gulvet.<br>For bare avstand går du til trinn 106.]{lang="nb"}
+[Подтяните кабель вверх и подключите к порту 4.<br>Подложите петлю под кабель B, чтобы она не касалась шаровой опоры и пола.<br>Только для дальномера перейдите к шагу 106.]{lang="ru"}
+[Ziehe das Kabel hoch und stecke es in Anschluss 4.<br>Schiebe die Schlaufe hinter Kabel B, weg von Kugelrolle und Boden.<br>Nur für Abstand gehe zu Schritt 106.]{lang="de"}]{.step data-step="93" data-page="7"}
 
 [[On the table, centre a 3L axle through the colour sensor.<br>Point the lens down and the socket up.]{lang="en"}
 [Sentrer en 3L-aksling gjennom fargesensoren på bordet.<br>Vend linsen ned og kontakten opp.]{lang="nb"}
 [На столе выровняйте ось 3L в датчике цвета.<br>Направьте объектив вниз, разъём вверх.]{lang="ru"}
-[Zentriere auf dem Tisch eine 3L-Achse im Farbsensor.<br>Die Linse zeigt nach unten, die Buchse nach oben.]{lang="de"}]{.step data-step="91" data-page="7"}
+[Zentriere auf dem Tisch eine 3L-Achse im Farbsensor.<br>Die Linse zeigt nach unten, die Buchse nach oben.]{lang="de"}]{.step data-step="94" data-page="7"}
 
 [[Fit the cross sockets onto both ends of the axle.<br>The round openings face forward.]{lang="en"}
 [Sett krysshullene på begge ender av akslingen.<br>De runde åpningene vender fremover.]{lang="nb"}
 [Наденьте соединители крестовыми гнёздами на концы оси.<br>Круглые отверстия смотрят вперёд.]{lang="ru"}
-[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="92" data-page="7"}
+[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="95" data-page="7"}
 
 [[Insert the long blue ends through the connectors.<br>One stud sticks out on each side.]{lang="en"}
 [Før de lange blå endene gjennom koblingene.<br>Én knott stikker ut på hver side.]{lang="nb"}
 [Проденьте длинные синие концы через соединители.<br>С каждой стороны выступает по одному делению.]{lang="ru"}
-[Schiebe die langen blauen Enden durch die Verbinder.<br>Auf jeder Seite steht eine Noppenlänge heraus.]{lang="de"}]{.step data-step="93" data-page="7"}
+[Schiebe die langen blauen Enden durch die Verbinder.<br>Auf jeder Seite steht eine Noppenlänge heraus.]{lang="de"}]{.step data-step="96" data-page="7"}
 
 [[Push the three-hole beam onto the short ends at the front.]{lang="en"}
 [Trykk trehullsbjelken inn på de korte endene foran.]{lang="nb"}
 [Наденьте балку с тремя отверстиями спереди на короткие концы.]{lang="ru"}
-[Drücke den Dreilochbalken vorn auf die kurzen Enden.]{lang="de"}]{.step data-step="94" data-page="7"}
+[Drücke den Dreilochbalken vorn auf die kurzen Enden.]{lang="de"}]{.step data-step="97" data-page="7"}
 
 [[Viewed from behind, mount this sensor at the right end of the white beam, on the speaker side.<br>Use the first and third holes from the end.<br>The range sensor is hidden.]{lang="en"}
 [Sett bakfra skal sensoren på høyre ende av den hvite bjelken ved høyttaleren.<br>Bruk første og tredje hull fra enden.<br>Avstandssensoren er skjult.]{lang="nb"}
 [Если смотреть сзади, установите датчик справа на белой балке со стороны динамика.<br>Используйте первое и третье отверстия от края.<br>Дальномер скрыт.]{lang="ru"}
-[Von hinten gesehen sitzt der Sensor rechts am weißen Balken auf der Lautsprecherseite.<br>Nimm das erste und dritte Loch vom Ende.<br>Der Abstandssensor ist ausgeblendet.]{lang="de"}]{.step data-step="95" data-page="7"}
+[Von hinten gesehen sitzt der Sensor rechts am weißen Balken auf der Lautsprecherseite.<br>Nimm das erste und dritte Loch vom Ende.<br>Der Abstandssensor ist ausgeblendet.]{lang="de"}]{.step data-step="98" data-page="7"}
 
-[[Connect the right sensor to port 3 with a 25 cm cable above the tyre.<br>With one colour sensor (145 pieces with all extras), go to step 103.<br>For dual, unplug both ends of the touch cable if fitted.]{lang="en"}
-[Koble høyre sensor til port 3 med en kabel på 25 cm over dekket.<br>Med én fargesensor (145 deler med alt utstyr) går du til trinn 103.<br>Med to fargesensorer, trekk ut begge endene av en eventuell trykksensorkabel.]{lang="nb"}
-[Подключите правый датчик к порту 3 кабелем 25 см над шиной.<br>С одним датчиком цвета (145 деталей со всеми модулями) перейдите к шагу 103.<br>Для двух датчиков цвета отсоедините кабель датчика касания с обоих концов, если он подключён.]{lang="ru"}
-[Verbinde den rechten Sensor über dem Reifen mit einem 25 cm langen Kabel mit Anschluss 3.<br>Mit einem Farbsensor (145 Teile mit allem Zubehör) gehe zu Schritt 103.<br>Für zwei Farbsensoren ziehe das Kabel des Berührungssensors an beiden Enden ab, falls vorhanden.]{lang="de"}]{.step data-step="96" data-page="7"}
+[[Connect the right sensor to port 3 with a 25 cm cable above the tyre.<br>With one colour sensor (145 pieces with all extras), go to step 106.<br>For dual, unplug both ends of the touch cable if fitted.]{lang="en"}
+[Koble høyre sensor til port 3 med en kabel på 25 cm over dekket.<br>Med én fargesensor (145 deler med alt utstyr) går du til trinn 106.<br>Med to fargesensorer, trekk ut begge endene av en eventuell trykksensorkabel.]{lang="nb"}
+[Подключите правый датчик к порту 3 кабелем 25 см над шиной.<br>С одним датчиком цвета (145 деталей со всеми модулями) перейдите к шагу 106.<br>Для двух датчиков цвета отсоедините кабель датчика касания с обоих концов, если он подключён.]{lang="ru"}
+[Verbinde den rechten Sensor über dem Reifen mit einem 25 cm langen Kabel mit Anschluss 3.<br>Mit einem Farbsensor (145 Teile mit allem Zubehör) gehe zu Schritt 106.<br>Für zwei Farbsensoren ziehe das Kabel des Berührungssensors an beiden Enden ab, falls vorhanden.]{lang="de"}]{.step data-step="99" data-page="7"}
 
 [[Dual needs one extra EV3 colour sensor, from another 45544 or a Home set 31313.<br>Centre the 3L axle as before, lens down.]{lang="en"}
 [To fargesensorer krever en ekstra EV3-fargesensor fra et annet 45544 eller hjemmesettet 31313.<br>Sentrer 3L-akslingen som før med linsen ned.]{lang="nb"}
 [Для двух датчиков цвета нужен ещё один датчик EV3 из второго набора 45544 или домашнего набора 31313.<br>Выровняйте ось 3L как прежде, объективом вниз.]{lang="ru"}
-[Für zwei Farbsensoren brauchst du einen weiteren EV3-Farbsensor aus einem zweiten 45544 oder einem Heimset 31313.<br>Zentriere die 3L-Achse wie zuvor, Linse nach unten.]{lang="de"}]{.step data-step="97" data-page="7"}
+[Für zwei Farbsensoren brauchst du einen weiteren EV3-Farbsensor aus einem zweiten 45544 oder einem Heimset 31313.<br>Zentriere die 3L-Achse wie zuvor, Linse nach unten.]{lang="de"}]{.step data-step="100" data-page="7"}
 
 [[Fit the cross sockets onto both ends of the axle.<br>The round openings face forward.]{lang="en"}
 [Sett krysshullene på begge ender av akslingen.<br>De runde åpningene vender fremover.]{lang="nb"}
 [Наденьте соединители крестовыми гнёздами на концы оси.<br>Круглые отверстия смотрят вперёд.]{lang="ru"}
-[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="98" data-page="7"}
+[Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="101" data-page="7"}
 
 [[Insert the long blue ends through the connectors.<br>One stud sticks out on each side.]{lang="en"}
 [Før de lange blå endene gjennom koblingene.<br>Én knott stikker ut på hver side.]{lang="nb"}
 [Проденьте длинные синие концы через соединители.<br>С каждой стороны выступает по одному делению.]{lang="ru"}
-[Schiebe die langen blauen Enden durch die Verbinder.<br>Auf jeder Seite steht eine Noppenlänge heraus.]{lang="de"}]{.step data-step="99" data-page="7"}
+[Schiebe die langen blauen Enden durch die Verbinder.<br>Auf jeder Seite steht eine Noppenlänge heraus.]{lang="de"}]{.step data-step="102" data-page="7"}
 
 [[Push the three-hole beam onto the short ends at the front.]{lang="en"}
 [Trykk trehullsbjelken inn på de korte endene foran.]{lang="nb"}
 [Наденьте балку с тремя отверстиями спереди на короткие концы.]{lang="ru"}
-[Drücke den Dreilochbalken vorn auf die kurzen Enden.]{lang="de"}]{.step data-step="100" data-page="7"}
+[Drücke den Dreilochbalken vorn auf die kurzen Enden.]{lang="de"}]{.step data-step="103" data-page="7"}
 
 [[Fit the second sensor at the left end on the USB side, seen from behind.<br>Use the first and third holes from that end.<br>Both lenses point down.]{lang="en"}
 [Sett den andre sensoren på venstre ende ved USB, sett bakfra.<br>Bruk første og tredje hull fra den enden.<br>Begge linsene peker ned.]{lang="nb"}
 [Установите второй датчик слева со стороны USB, если смотреть сзади.<br>Используйте первое и третье отверстия с этого края.<br>Оба объектива смотрят вниз.]{lang="ru"}
-[Setze von hinten gesehen den zweiten Sensor links an der USB-Seite ein.<br>Nimm das erste und dritte Loch von diesem Ende.<br>Beide Linsen zeigen nach unten.]{lang="de"}]{.step data-step="101" data-page="7"}
+[Setze von hinten gesehen den zweiten Sensor links an der USB-Seite ein.<br>Nimm das erste und dritte Loch von diesem Ende.<br>Beide Linsen zeigen nach unten.]{lang="de"}]{.step data-step="104" data-page="7"}
 
 [[Reuse the touch lead if you have fitted one.<br>Lead a 25 cm cable from the left sensor above the tyre to port 1.<br>Leave the right sensor on 3 and the touch sensor unplugged.]{lang="en"}
 [Bruk kabelen fra trykksensoren hvis du har koblet den til.<br>Før en kabel på 25 cm fra venstre sensor over dekket til port 1.<br>La høyre sensor stå på 3 og trykksensoren være frakoblet.]{lang="nb"}
 [Если вы подключали датчик касания, используйте его кабель.<br>Проложите кабель 25 см от левого датчика над шиной к порту 1.<br>Оставьте правый датчик на 3, датчик касания отключённым.]{lang="ru"}
-[Verwende das Kabel des Berührungssensors, falls vorhanden.<br>Führe ein 25 cm langes Kabel vom linken Sensor über den Reifen zu Anschluss 1.<br>Lass den rechten Sensor an 3 und den Berührungssensor ausgesteckt.]{lang="de"}]{.step data-step="102" data-page="7"}
+[Verwende das Kabel des Berührungssensors, falls vorhanden.<br>Führe ein 25 cm langes Kabel vom linken Sensor über den Reifen zu Anschluss 1.<br>Lass den rechten Sensor an 3 und den Berührungssensor ausgesteckt.]{lang="de"}]{.step data-step="105" data-page="7"}
 
 ::::
 
@@ -551,20 +566,20 @@
 
 ## [Final checks]{lang="en"} [Sluttkontroll]{lang="nb"} [Последняя проверка]{lang="ru"} [Abschlusskontrolle]{lang="de"} {#discovery-finish}
 
-[[For the base alone, finish with these checks.<br>Check B on the left and C on the right from behind.<br>Turn both wheels by hand and check that the ball rolls.]{lang="en"}
-[For bare basen avslutter du med disse kontrollene.<br>Sjekk B til venstre og C til høyre sett bakfra.<br>Drei hjulene for hånd og sjekk at kulen ruller.]{lang="nb"}
-[Для базовой версии завершите сборку этими проверками.<br>Если смотреть сзади, проверьте B слева и C справа.<br>Проверните колёса вручную и убедитесь, что шар катается.]{lang="ru"}
-[Bei der Basis allein schließe mit diesen Prüfungen ab.<br>Prüfe von hinten B links und C rechts.<br>Drehe beide Räder von Hand und prüfe, ob die Kugel rollt.]{lang="de"}]{.step data-step="103" data-page="8"}
+[[Keep attachments fitted even where they are hidden here.<br>Check B on the left and C on the right from behind.<br>Compare range with step 93 and dual with step 105.]{lang="en"}
+[La tilbehøret sitte på selv om det er skjult her.<br>Sjekk B til venstre og C til høyre sett bakfra.<br>Sammenlign avstand med trinn 93 og to fargesensorer med trinn 105.]{lang="nb"}
+[Оставьте на месте все модули, даже если они здесь скрыты.<br>Если смотреть сзади, проверьте B слева и C справа.<br>Сверьте дальномер с шагом 93, два датчика цвета с шагом 105.]{lang="ru"}
+[Lass die Anbauten montiert, auch wenn sie hier ausgeblendet sind.<br>Prüfe von hinten gesehen B links und C rechts.<br>Vergleiche die Abstandsvariante mit Schritt 93 und zwei Farbsensoren mit Schritt 105.]{lang="de"}]{.step data-step="106" data-page="8"}
 
-[[This underside shows all attachments.<br>Check that tyres clear the white beam, sensors and cables.<br>Keep the lenses above the floor.]{lang="en"}
-[Her ser du undersiden med alt utstyret.<br>Sjekk at dekkene går klar av den hvite bjelken, sensorene og kablene.<br>Linsene skal være over gulvet.]{lang="nb"}
-[Здесь показан вид снизу со всеми модулями.<br>Проверьте, что шины не задевают белую балку, датчики и кабели.<br>Объективы должны быть над полом.]{lang="ru"}
-[Hier siehst du die Unterseite mit allen Anbauten.<br>Prüfe, ob die Reifen frei von weißem Balken, Sensoren und Kabeln laufen.<br>Die Linsen müssen über dem Boden bleiben.]{lang="de"}]{.step data-step="104" data-page="8"}
+[[After fitting any extras, turn each wheel fully and roll the ball.<br>Check that both tyres clear the white beam, sensors and cables.<br>Keep lenses and cables above the floor.]{lang="en"}
+[Etter at tilbehøret er montert, drei hvert hjul en hel runde og rull kulen.<br>Sjekk at begge dekk går klar av den hvite bjelken, sensorene og kablene.<br>Hold linser og kabler over gulvet.]{lang="nb"}
+[После установки выбранных модулей проверните каждое колесо на полный оборот и покатайте шарик.<br>Убедитесь, что обе шины не задевают белую балку, датчики и кабели.<br>Проверьте, что линзы и кабели не касаются пола.]{lang="ru"}
+[Drehe nach der Montage des Zubehörs jedes Rad einmal ganz herum und rolle die Kugel.<br>Prüfe, ob beide Reifen frei an weißem Balken, Sensoren und Kabeln vorbeilaufen.<br>Halte Linsen und Kabel vom Boden fern.]{lang="de"}]{.step data-step="107" data-page="8"}
 
 [[Dual with all extras has 146 pieces, or 152 with touch mounted but unplugged.<br>Keep cable loops away from gears, buttons and the display.<br>For driving, use 56 mm wheels and about 118 mm between tyre centres.]{lang="en"}
 [Med to fargesensorer og alt tilbehør blir det 146 deler, eller 152 med montert, frakoblet trykksensor.<br>Hold kabelløkker unna tannhjul, knapper og skjerm.<br>For kjøring bruker du hjul på 56 mm og omtrent 118 mm mellom dekksentrene.]{lang="nb"}
 [С двумя датчиками цвета и всеми модулями нужно 146 деталей, с установленным, но отключённым датчиком касания — 152.<br>Уберите петли кабелей от шестерён, кнопок и экрана.<br>Для движения задайте диаметр колёс 56 мм и около 118 мм между центрами шин.]{lang="ru"}
-[Mit zwei Farbsensoren und allem Zubehör sind es 146 Teile, mit montiertem, ausgestecktem Berührungssensor 152.<br>Halte Kabelschlaufen von Zahnrädern, Tasten und Bildschirm fern.<br>Verwende zum Fahren 56 mm Raddurchmesser und etwa 118 mm Spurweite.]{lang="de"}]{.step data-step="105" data-page="8"}
+[Mit zwei Farbsensoren und allem Zubehör sind es 146 Teile, mit montiertem, ausgestecktem Berührungssensor 152.<br>Halte Kabelschlaufen von Zahnrädern, Tasten und Bildschirm fern.<br>Verwende zum Fahren 56 mm Raddurchmesser und etwa 118 mm Spurweite.]{lang="de"}]{.step data-step="108" data-page="8"}
 
 ::::
 

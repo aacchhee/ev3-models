@@ -20,12 +20,17 @@ def test_pulls(parts, np):
     for number, frame in enumerate(frames, 1):
         step = frame.step
         old = step.get('only', mounted).copy()
-        prep = plan['preparation'].get(step['id'], {})
-        for group, shift in prep.get('pull', []):
-            cases.append((number, group, old.copy(), np.array(shift)))
+        # The knob wheel is held in position before the first part of
+        # the axle stroke. Hold the axle flush while placing the bushes.
+        stage = plan['shaftStages'].get(step['id'], {})
+        offset = stage.get('end', stage.get('held'))
+        if 'push' in stage:
+            old.remove(51)
+            cases.append((number, [51], old, np.array(stage['push']), None))
         for group, shift in frame.pull:
             if np.linalg.norm(shift) and step['id'] not in ('wheels', 'other-wheel', 'caster'):
-                cases.append((number, group, old.copy(), np.array(shift)))
+                delta = np.array(shift) - np.array(stage.get('end', [0, 0, 0]))
+                cases.append((number, group, old.copy(), delta, offset))
             old.extend(group)
         if 'only' not in step:
             mounted.extend(step['refs']+step.get('join', []))
@@ -33,13 +38,18 @@ def test_pulls(parts, np):
     for version in ('95646c01', '95646'):
         world = World([(key, 1, version if key == 75 else name, colour, pose)
                        for key, (name, colour, pose) in parts.items()])
-        for n, group, old, shift in cases:
+        for n, group, old, shift, offset in cases:
             if version == '95646' and 75 not in group:
                 old = [j for j in old if j == 75]
             if not old:
                 continue
             travel = np.linalg.norm(shift)
-            volume, part, obstruction, at = world.path(group, old, shift/travel, reach=travel)
+            scene = world
+            if offset is not None:
+                from vox import shiftm
+                scene = World([(key, 1, name, colour, shiftm(pose, np.array(offset)) if key == 51 else pose)
+                               for key, (name, colour, pose) in parts.items() if key in old + group])
+            volume, part, obstruction, at = scene.path(group, old, shift/travel, reach=travel)
             if volume > TOL:
                 raise ValueError(f'Step {n}, placement {part} hits {obstruction} at {at} LDU with {version}')
             total += 1
@@ -56,38 +66,61 @@ def curve(points, np):
     return np.vstack([path.reshape(-1,3),q[-1]])
 
 
+def check_route(name, scene, np):
+    route = plan['routes'][name]
+    path = curve(route['points'], np)
+    length = np.r_[0,np.cumsum(np.linalg.norm(np.diff(path,axis=0),axis=1))]
+    if length[-1]*.04 > route['cm']:
+        raise ValueError(f'{name} cable exceeds {route["cm"]} cm')
+    radius = np.where((length<24)|(length>length[-1]-24), 8., 3.6)
+    distances = scene.compute_distance(path.astype(np.float32),nthreads=1).numpy()-radius
+    if distances.min()<0:
+        raise ValueError(f'{name} intersects model near {path[distances.argmin()]}')
+    print(f'{name} to {route["port"]}: {length[-1]*.04:.1f} of {route["cm"]} cm')
+    return path, radius
+
+
 def test_cables(pictures, np):
     import open3d as o3
     from scipy.spatial.distance import cdist
-    p = pictures
-    scene = o3.t.geometry.RaycastingScene()
-    for k, (name, colour, pose) in p.parts.items():
-        surfaces = [p.triangles(k)]
-        if k==75:
-            pack, _ = p.draw.coloured('95646c01.dat')
-            surfaces.append(p.g.placed(pack, pose))
-        for surface in surfaces:
-            v = surface.reshape((-1,3)).astype(np.float32)
-            scene.add_triangles(v,np.arange(len(v),dtype=np.uint32).reshape(-1,3))
+
+    def scene_for(placements):
+        scene = o3.t.geometry.RaycastingScene()
+        for key, offset in placements.items():
+            surfaces = [pictures.triangles(key)]
+            if key == 75:
+                pack, _ = pictures.draw.coloured('95646c01.dat')
+                surfaces.append(pictures.g.placed(pack, pictures.parts[key][2]))
+            for surface in surfaces:
+                v = (surface.reshape((-1,3))+offset).astype(np.float32)
+                scene.add_triangles(v,np.arange(len(v),dtype=np.uint32).reshape(-1,3))
+        return scene
+
     paths = {}
+    scene = scene_for(dict.fromkeys(pictures.parts, 0))
     for name in sum(plan['trays'].values(), []):
-        route = plan['routes'][name]
-        path = curve(route['points'], np)
-        length = np.r_[0,np.cumsum(np.linalg.norm(np.diff(path,axis=0),axis=1))]
-        if length[-1]*.04 > route['cm']:
-            raise ValueError(f'{name} cable exceeds {route["cm"]} cm')
-        r = np.where((length<24)|(length>length[-1]-24), 8., 3.6)
-        distances = scene.compute_distance(path.astype(np.float32),nthreads=1).numpy()-r
-        if distances.min()<0:
-            raise ValueError(f'{name} intersects model near {path[distances.argmin()]}')
+        path, r = check_route(name, scene, np)
         for key, (other,radius) in paths.items():
-            if route['port'] == plan['routes'][key]['port']:
+            if plan['routes'][name]['port'] == plan['routes'][key]['port']:
                 continue
             gap = cdist(path, other)-r[:,None]-radius[None,:]
             if gap.min()<0:
                 raise ValueError(f'Cables {name} and {key} intersect')
         paths[name] = path,r
-        print(f'{name} to {route["port"]}: {length[-1]*.04:.1f} of {route["cm"]} cm')
+
+    # Check the loose plugs before mounting, including the exact offsets
+    # of the motor and sensor units in their insertion drawings.
+    staged = set(plan['routes']) - paths.keys()
+    for frame in frames:
+        for name in frame.step.get('routes', []):
+            if name not in staged:
+                continue
+            offsets = dict.fromkeys(frame.before, 0)
+            offsets.update({k:v for group,v in frame.pull for k in group})
+            check_route(name, scene_for(offsets), np)
+            staged.remove(name)
+    if staged:
+        raise ValueError(f'Unused leads: {sorted(staged)}')
 
 
 def test_gears(pictures):

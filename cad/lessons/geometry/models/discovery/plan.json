@@ -50,13 +50,13 @@
       "points": [[-120, -87, 49], [-120, -87, 85], [-164, -98, 88], [-207, -152, 52], [-227, -204, -60], [-209, -235, -180], [-155, -272, -266], [-68, -279, -286], [-59, -250, -266], [-59, -250, -229]]
     },
     "A": {
-      "colour": 904,
+      "colour": 905,
       "cm": 25,
       "port": "A",
       "points": [[-60, -130, -139], [-60, -130, -105], [-53, -151, -83], [4, -151, -85], [74, -164, -97], [76, -199, -174], [51, -218, -239], [17, -225, -269], [-3, -250, -263], [-3, -250, -229]]
     },
     "start": {
-      "colour": 904,
+      "colour": 905,
       "cm": 25,
       "port": "A",
       "points": [[-60, -130, -139], [-60, -130, -105], [-53, -151, -83], [4, -151, -85], [90, -149, -70], [124, -178, -96]]
@@ -77,13 +77,13 @@
       "colour": 906,
       "cm": 25,
       "port": "2",
-      "points": [[-180, -314, -21], [-180, -314, 15], [-167, -318, 78], [-119, -313, 135], [-46, -302, 137], [-41, -250, 96], [-41, -250, 49]]
+      "points": [[-180, -314, -21], [-180, -314, 15], [-167, -318, 78], [-194, -295, 114], [-220, -270, 94], [-224, -238, 35], [-190, -223, 51], [-137, -251, 116], [-86, -285, 133], [-41, -250, 96], [-41, -250, 49]]
     },
     "range": {
       "colour": 904,
       "cm": 50,
       "port": "4",
-      "points": [[-60, -26, -241], [-60, -26, -204], [-60, -20, -133], [-60, -3, -83], [-47, 10, -50], [6, 16, -24], [52, 1, 31], [72, -64, 134], [43, -165, 180], [-81, -214, 174], [-117, -250, 115], [-117, -250, 49]]
+      "points": [[-60, -26, -241], [-60, -26, -204], [-60, -20, -133], [-60, -3, -83], [-47, 10, -50], [6, 16, -24], [52, 1, 31], [71, -67, 94], [76, -146, 56], [78, -183, 1], [77, -191, -53], [94, -181, -83], [123, -170, -78], [138, -154, -20], [113, -123, 25], [61, -140, 106], [-81, -214, 143], [-117, -250, 115], [-117, -250, 49]]
     },
     "rangeStart": {
       "colour": 904,
@@ -102,6 +102,30 @@
       "cm": 25,
       "port": "1",
       "points": [[60, -79, -314], [60, -118, -314], [72, -157, -271], [105, -171, -174], [121, -192, -44], [102, -223, 26], [46, -228, 78], [-3, -250, 82], [-3, -250, 49]]
+    },
+    "toolFeed": {
+      "colour": 905,
+      "cm": 25,
+      "port": "A",
+      "points": [[-60, -130, -364], [-60, -130, -325], [-60, -130, -238], [-60, -130, -168], [-60, -130, -105], [-53, -151, -83], [4, -151, -85], [74, -164, -97], [130, -189, -132], [169, -209, -141]]
+    },
+    "rangeFeed": {
+      "colour": 904,
+      "cm": 50,
+      "port": "4",
+      "points": [[-60, -26, -396], [-60, -26, -353], [-60, -26, -256], [-60, -26, -204], [-60, -20, -133], [-60, -3, -83], [-47, 10, -50], [6, 16, -24], [52, 1, 31], [88, -48, 116], [122, -90, 135]]
+    },
+    "touchLift": {
+      "colour": 905,
+      "cm": 25,
+      "port": "1",
+      "points": [[-60, -349, -301], [-60, -349, -268], [-38, -326, -252], [14, -280, -243], [50, -248, -213], [107, -229, -192]]
+    },
+    "touchLoose": {
+      "colour": 905,
+      "cm": 25,
+      "port": "1",
+      "points": [[-60, -234, -301], [-60, -234, -277], [-37, -213, -259], [40, -211, -258], [81, -231, -198], [118, -240, -146], [145, -245, -119]]
     }
   },
   "printedStep": {
@@ -171,7 +195,10 @@
     "front-pins": 14,
     "angle-blocks": 14,
     "side-axles": 14,
+    "gear-wheel": 14,
     "gear-shaft": 14,
+    "gear-bushes": 14,
+    "gear-seat": 14,
     "outside-bushes": 14,
     "prewire": 14,
     "fit-module": 14,
@@ -253,7 +280,7 @@
       "refs": [7],
       "eye": [1.0, -0.68, -0.65],
       "pull": [[[7], [255, 0, 0]]],
-      "text": [["Turn the motors upright.", "Slide the 9L axle through both raised cross holes.", "Leave one stud exposed on each side."], ["Snu motorene riktig vei.", "Skyv 9L-akslingen gjennom begge de hevede krysshullene.", "La én knott stikke ut på hver side."], ["Переверните моторы рамой вниз.", "Проденьте ось 9L в оба крестовых отверстия на выступах.", "Оставьте по одному делению с каждого края."], ["Drehe die Motoren um.", "Schiebe die 9L-Achse durch beide erhöhten Kreuzlöcher.", "Lass auf jeder Seite eine Noppenlänge frei."]]
+      "text": [["Turn the motors upright.", "Slide the 9L axle through both raised cross holes.", "Centre it with about one stud (7–9 mm) out on each side."], ["Snu motorene riktig vei.", "Skyv 9L-akslingen gjennom begge de hevede krysshullene.", "Sentrer den med omtrent én knott (7–9 mm) fri på hver side."], ["Переверните моторы рамой вниз.", "Проденьте ось 9L в оба крестовых отверстия на выступах.", "Выровняйте ось, оставив с каждой стороны примерно одно деление (7–9 мм)."], ["Drehe die Motoren um.", "Schiebe die 9L-Achse durch beide erhöhten Kreuzlöcher.", "Zentriere sie mit etwa einer Noppenlänge (7–9 mm) Überstand auf jeder Seite."]]
     },
     {
       "id": "white-arm",
@@ -587,7 +614,7 @@
       "refs": [],
       "eye": [0.7284, -0.4953, -0.4734],
       "pull": [[[3, 4, 2, 156, 1], [172, 0, 0]]],
-      "text": [["Pass the axle through the fourth hole from the top and into the centre cross of the red hub.", "Leave a hairline gap at the bush.", "Spin the wheel to check for rubbing."], ["Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.", "La det være litt klaring ved bøssingen.", "Drei hjulet og sjekk at det ikke gnisser."], ["Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.", "Оставьте небольшой зазор у втулки.", "Проверните колесо и проверьте, что оно не задевает балку."], ["Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.", "Lass an der Buchse ein wenig Spiel.", "Drehe das Rad und prüfe, ob es schleift."]],
+      "text": [["Pass the axle through the fourth hole from the top and into the centre cross of the red hub.", "Pull the wheel back slightly to leave a hairline gap between the bush and the 5L beam.", "Check for slight play and a free turn."], ["Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.", "Trekk hjulet litt ut så det blir en liten glipe mellom bøssingen og 5L-bjelken.", "Sjekk at hjulet har litt slark og snurrer fritt."], ["Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.", "Чуть вытяните колесо, оставив узкий зазор между втулкой и балкой 5L.", "Проверьте, что у колеса есть небольшой люфт и оно вращается свободно."], ["Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.", "Ziehe das Rad leicht zurück, bis zwischen Buchse und 5L-Balken ein schmaler Spalt bleibt.", "Prüfe, ob das Rad etwas Spiel hat und frei läuft."]],
       "join": [3, 4, 2, 156, 1],
       "whole": true
     },
@@ -629,7 +656,7 @@
       "refs": [],
       "eye": [-0.7284, -0.4953, -0.4734],
       "pull": [[[21, 22, 19, 18, 20], [-172, 0, 0]]],
-      "text": [["Pass the axle through the fourth hole from the top and into the centre cross of the red hub.", "Leave a hairline gap at the bush.", "Spin the wheel to check for rubbing."], ["Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.", "La det være litt klaring ved bøssingen.", "Drei hjulet og sjekk at det ikke gnisser."], ["Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.", "Оставьте небольшой зазор у втулки.", "Проверните колесо и проверьте, что оно не задевает балку."], ["Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.", "Lass an der Buchse ein wenig Spiel.", "Drehe das Rad und prüfe, ob es schleift."]],
+      "text": [["Pass the axle through the fourth hole from the top and into the centre cross of the red hub.", "Pull the wheel back slightly to leave a hairline gap between the bush and the 5L beam.", "Check for slight play and a free turn."], ["Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.", "Trekk hjulet litt ut så det blir en liten glipe mellom bøssingen og 5L-bjelken.", "Sjekk at hjulet har litt slark og snurrer fritt."], ["Проденьте ось через четвёртое отверстие сверху в центральный крест красной ступицы.", "Чуть вытяните колесо, оставив узкий зазор между втулкой и балкой 5L.", "Проверьте, что у колеса есть небольшой люфт и оно вращается свободно."], ["Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.", "Ziehe das Rad leicht zurück, bis zwischen Buchse und 5L-Balken ein schmaler Spalt bleibt.", "Prüfe, ob das Rad etwas Spiel hat und frei läuft."]],
       "join": [21, 22, 19, 18, 20],
       "whole": true
     },
@@ -647,7 +674,7 @@
       "refs": [],
       "eye": [-0.72, -0.52, -1],
       "pull": [],
-      "text": [["Connect the left motor to B and the right to C.", "Base (92 pieces) goes to step 103. Counts exclude cables.", "For range (99 pieces) or dual (106) without extras, go to step 83."], ["Koble venstre motor til B og høyre til C.", "Grunnmodellen (92 deler) går til trinn 103. Kabler telles utenom.", "For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83."], ["Подключите левый мотор к B, правый к C.", "Базовая модель (92 детали) — к шагу 103. Кабели считаются отдельно.", "Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 83."], ["Verbinde den linken Motor mit B und den rechten mit C.", "Grundmodell (92 Teile) weiter mit Schritt 103. Kabel zählen extra.", "Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83."]],
+      "text": [["Connect the left motor to B and the right to C.", "For the base (92 pieces excluding cables), go to step 106.", "For range (99 pieces) or dual (106) without extras, go to step 86."], ["Koble venstre motor til B og høyre til C.", "For basen (92 deler uten kabler) går du til trinn 106.", "For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 86."], ["Подключите левый мотор к B, правый к C.", "Для базы (92 детали без кабелей) перейдите к шагу 106.", "Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 86."], ["Verbinde den linken Motor mit B und den rechten mit C.", "Für die Basis (92 Teile ohne Kabel) gehe zu Schritt 106.", "Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 86."]],
       "routes": ["B", "C"],
       "tags": ["B", "C"]
     },
@@ -656,7 +683,7 @@
       "refs": [37, 36, 40, 42, 43, 45],
       "eye": [0.5383, -0.3888, -0.7477],
       "pull": [[[37, 36], [0, 0, 0]], [[40, 42], [76, 0, 0]], [[43, 45], [-76, 0, 0]]],
-      "text": [["To omit the front tool and touch sensor, skip to step 78.", "Place the medium motor on the table, tabs up.", "Press the round ends into the holes next to the red hub."], ["Uten verktøy og trykksensor går du til trinn 78.", "Legg den mellomstore motoren på bordet med festene opp.", "Trykk de runde endene inn i hullene ved det røde navet."], ["Без переднего привода инструмента и датчика касания перейдите к шагу 78.", "Положите средний мотор на стол выступами вверх.", "Вставьте круглые концы в отверстия у красной ступицы."], ["Ohne vorderes Werkzeug und Berührungssensor gehe zu Schritt 78.", "Lege den mittleren Motor mit den Laschen nach oben auf den Tisch.", "Drücke die runden Enden in die Löcher neben der roten Nabe."]],
+      "text": [["To omit the front tool and touch sensor, skip to step 81.", "Place the medium motor on the table, tabs up.", "Press the round ends into the holes next to the red hub."], ["Uten verktøy og trykksensor går du til trinn 81.", "Legg den mellomstore motoren på bordet med festene opp.", "Trykk de runde endene inn i hullene ved det røde navet."], ["Без переднего привода инструмента и датчика касания перейдите к шагу 81.", "Положите средний мотор на стол выступами вверх.", "Вставьте круглые концы в отверстия у красной ступицы."], ["Ohne vorderes Werkzeug und Berührungssensor gehe zu Schritt 81.", "Lege den mittleren Motor mit den Laschen nach oben auf den Tisch.", "Drücke die runden Enden in die Löcher neben der roten Nabe."]],
       "only": []
     },
     {
@@ -741,12 +768,39 @@
       "only": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48]
     },
     {
+      "id": "gear-wheel",
+      "refs": [54],
+      "eye": [-0.42, 0.72, -1],
+      "pull": [[[54], [0, 0, -106]]],
+      "text": [["Hold the second knob wheel against the angle on the left in the picture.", "Mesh the knobs and line up the axle holes."], ["Hold det andre knasthjulet mot vinkelen til venstre på bildet.", "La hjulene gripe inn i hverandre og rett inn akselhullene."], ["Прижмите второе кулачковое колесо к левому уголку на рисунке.", "Сцепите колёса и совместите отверстия для оси."], ["Halte das zweite Nockenrad an den im Bild linken Winkel.", "Verzahne die Räder und richte die Achslöcher aus."]],
+      "only": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47],
+      "arrows": [[[-80, -130, -431], [-80, -130, -374]]]
+    },
+    {
       "id": "gear-shaft",
-      "refs": [54, 53, 52, 51],
-      "eye": [-0.7284, -0.4953, -0.4734],
-      "pull": [[[54, 53, 52], [0, 0, 0]], [[51], [-230, 0, 0]]],
-      "text": [["From the left in the picture, push the 9L axle through one angle.", "Thread on the knob wheel and two bushes, then pass the axle through the other angle.", "Mesh the knobs and centre the axle."], ["Fra venstre på bildet, skyv 9L-akslingen gjennom den ene vinkelen.", "Tre på knasthjulet og to bøssinger før den andre vinkelen.", "La hjulene gripe inn i hverandre og sentrer akslingen."], ["Слева на рисунке вставьте ось 9L в первый уголок.", "Наденьте кулачковое колесо и две втулки, затем проденьте ось через второй уголок.", "Сцепите колёса и выровняйте ось."], ["Schiebe die 9L-Achse im Bild von links durch einen Winkel.", "Fädle das Nockenrad und zwei Buchsen vor dem zweiten Winkel auf.", "Verzahne die Räder und zentriere die Achse."]],
-      "only": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47]
+      "refs": [51],
+      "eye": [-0.68, 0.6, -1],
+      "pull": [[[51], [-218, 0, 0]]],
+      "text": [["From the left in the picture, slide the 9L axle through the angle and the knob wheel.", "Stop when the tip is flush with the far side of the wheel."], ["Fra venstre på bildet skyver du 9L-akslingen gjennom vinkelen og knasthjulet.", "Stopp når tuppen er i flukt med den andre siden av hjulet."], ["Слева на рисунке проденьте ось 9L через уголок и кулачковое колесо.", "Остановитесь, когда конец оси окажется вровень с дальней стороной колеса."], ["Schiebe die 9L-Achse im Bild von links durch den Winkel und das Nockenrad.", "Halte an, wenn die Spitze mit der anderen Radseite bündig ist."]],
+      "only": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54]
+    },
+    {
+      "id": "gear-bushes",
+      "refs": [53, 52],
+      "eye": [-0.42, 0.72, -1],
+      "pull": [[[53, 52], [0, 0, -100]]],
+      "text": [["Hold the two bushes side by side between the wheel and the other angle.", "Align both cross holes with the tip of the axle."], ["Hold de to bøssingene ved siden av hverandre mellom hjulet og den andre vinkelen.", "Rett begge krysshullene inn mot akselspissen."], ["Удерживайте две втулки рядом между колесом и вторым уголком.", "Совместите оба крестовых отверстия с концом оси."], ["Halte die beiden Buchsen nebeneinander zwischen Rad und zweitem Winkel.", "Richte beide Kreuzlöcher an der Achsspitze aus."]],
+      "only": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 51],
+      "arrows": [[[-60, -130, -433], [-60, -130, -370]], [[-40, -130, -433], [-40, -130, -370]]]
+    },
+    {
+      "id": "gear-seat",
+      "refs": [],
+      "eye": [0.66, 0.7, -1],
+      "pull": [],
+      "text": [["Push the axle through both bushes and the second angle.", "Centre it with two studs free on each side."], ["Skyv akslingen gjennom begge bøssingene og den andre vinkelen.", "Sentrer den med to knotter fri på hver side."], ["Проденьте ось через обе втулки и второй уголок.", "Выровняйте ось, оставив с каждой стороны по два деления."], ["Schiebe die Achse durch beide Buchsen und den zweiten Winkel.", "Zentriere sie mit zwei Noppenlängen Überstand auf jeder Seite."]],
+      "only": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 51, 53, 52],
+      "arrows": [[[-315, -130, -350], [-260, -130, -350]]]
     },
     {
       "id": "outside-bushes",
@@ -761,7 +815,7 @@
       "refs": [],
       "eye": [0.64, -0.6, 1],
       "pull": [],
-      "text": [["Plug a 25 cm cable into the motor before fitting the tool.", "Feed the free plug through the upright frame and out on the USB side."], ["Koble en kabel på 25 cm til motoren før du monterer verktøyet.", "Før pluggen gjennom den oppreiste rammen og ut på USB-siden."], ["Перед установкой привода инструмента подключите к мотору кабель 25 см.", "Пропустите свободный разъём через вертикальную раму и выведите со стороны USB."], ["Stecke vor dem Anbau ein 25 cm langes Kabel in den Motor.", "Führe den freien Stecker durch den aufrechten Rahmen zur USB-Seite hinaus."]],
+      "text": [["Plug a 25 cm cable into the motor before fitting the tool.", "Keep the free plug ready for the upright frame."], ["Koble en kabel på 25 cm til motoren før du monterer verktøyet.", "Hold den frie pluggen klar ved den stående rammen."], ["Перед установкой привода инструмента подключите к мотору кабель 25 см.", "Подведите свободный штекер к вертикальной раме."], ["Stecke vor dem Anbau ein 25 cm langes Kabel in den Motor.", "Halte den freien Stecker am aufrechten Rahmen bereit."]],
       "only": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50],
       "routes": ["start"]
     },
@@ -770,16 +824,18 @@
       "refs": [],
       "eye": [-0.5383, -0.3888, -0.7477],
       "pull": [[[37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50], [0, 0, -225]]],
-      "text": [["Slide both axles through the T-beams as the motor enters the frame.", "Press both black pins home above the white beam.", "Pull the cable through as you go."], ["Skyv begge akslingene gjennom T-bjelkene mens motoren går inn i rammen.", "Trykk begge svarte pinner på plass over den hvite bjelken.", "Trekk kabelen gjennom underveis."], ["Проденьте обе оси в Т-образные балки, вставляя мотор в раму.", "Вдавите оба чёрных штифта над белой балкой.", "Подтягивайте кабель по мере установки."], ["Schiebe beide Achsen beim Einsetzen des Motors durch die T-Balken.", "Drücke beide schwarzen Stifte über dem weißen Balken ein.", "Ziehe dabei das Kabel nach."]],
+      "text": [["Feed the free plug through the middle of the upright frame and out on the USB side.", "Pull the slack through as both axles slide into the T-beams.", "Press both black pins home above the white beam."], ["Før den frie pluggen gjennom midten av den stående rammen og ut på USB-siden.", "Trekk kabelen etter mens begge akslingene glir inn i T-bjelkene.", "Trykk begge svarte pinner på plass over den hvite bjelken."], ["Проденьте штекер через середину вертикальной рамы и выведите со стороны USB.", "Подтягивайте кабель, вставляя обе оси в Т-образные балки.", "Вдавите оба чёрных штифта над белой балкой."], ["Führe den Stecker durch die Mitte des aufrechten Rahmens zur USB-Seite hinaus.", "Ziehe das Kabel nach, während beide Achsen in die T-Balken gleiten.", "Drücke beide schwarzen Stifte über dem weißen Balken ein."]],
       "join": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50],
-      "whole": true
+      "whole": true,
+      "routes": ["toolFeed"],
+      "arrows": [[[175, -211, -141], [230, -236, -141]]]
     },
     {
       "id": "tool-cable",
       "refs": [],
       "eye": [1, -0.68, -0.65],
       "pull": [],
-      "text": [["Loop the cable above the tyre to A.", "To omit touch, as in the dual version, skip to step 78."], ["Legg kabelen over dekket til A.", "Uten trykksensor, som ved to fargesensorer, gå til trinn 78."], ["Проложите кабель над шиной к A.", "Без датчика касания, как в версии с двумя датчиками цвета, перейдите к шагу 78."], ["Führe das Kabel über dem Reifen zu A.", "Ohne Berührungssensor wie bei der Version mit zwei Farbsensoren gehe zu Schritt 78."]],
+      "text": [["Loop the cable above the tyre to A.", "To omit touch, as in the dual version, skip to step 81."], ["Legg kabelen over dekket til A.", "Uten trykksensor, som ved to fargesensorer, gå til trinn 81."], ["Проложите кабель над шиной к A.", "Без датчика касания, как в версии с двумя датчиками цвета, перейдите к шагу 81."], ["Führe das Kabel über dem Reifen zu A.", "Ohne Berührungssensor wie bei der Version mit zwei Farbsensoren gehe zu Schritt 81."]],
       "routes": ["A"],
       "tags": ["A"]
     },
@@ -813,17 +869,19 @@
       "refs": [],
       "eye": [0.44, -1.0, -0.45],
       "pull": [[[149, 151, 152, 153], [0, -115, 0]]],
-      "text": [["Lower both connectors into the opening in the tool frame.", "Line up their holes with the front bar, button forward."], ["Senk begge koblingene ned i åpningen i verktøyrammen.", "Rett hullene inn med tverrbjelken foran, med knappen fremover."], ["Опустите оба соединителя в проём рамы привода инструмента.", "Совместите отверстия с передней перекладиной, кнопкой вперёд."], ["Senke beide Verbinder in die Öffnung des Rahmens.", "Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn."]],
+      "text": [["Lower both connectors into the opening in the tool frame.", "Line up their holes with the front bar, button forward.", "Guide the free plug out on the USB side."], ["Senk begge koblingene ned i åpningen i verktøyrammen.", "Rett hullene inn med tverrbjelken foran, med knappen fremover.", "Før den frie pluggen ut på USB-siden."], ["Опустите оба соединителя в проём рамы привода инструмента.", "Совместите отверстия с передней перекладиной, кнопкой вперёд.", "Выведите свободный штекер со стороны USB."], ["Senke beide Verbinder in die Öffnung des Rahmens.", "Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn.", "Führe den freien Stecker auf der USB-Seite heraus."]],
       "join": [149, 151, 152, 153],
       "whole": true,
-      "arrows": [[[-40, -257, -330], [-40, -191, -330]], [[-80, -257, -330], [-80, -191, -330]]]
+      "arrows": [[[-40, -257, -330], [-40, -191, -330]], [[-80, -257, -330], [-80, -191, -330]]],
+      "routes": ["touchLift"]
     },
     {
       "id": "touch-pins",
       "refs": [148, 154],
       "eye": [-0.5383, -0.3888, -0.7477],
       "pull": [[[148, 154], [0, 0, -93]]],
-      "text": [["From the front, push both black pins through the frame into the connectors."], ["Skyv begge svarte pinner forfra gjennom rammen og inn i koblingene."], ["Спереди вставьте оба чёрных штифта через раму в соединители."], ["Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder."]]
+      "text": [["From the front, push both black pins through the frame into the connectors."], ["Skyv begge svarte pinner forfra gjennom rammen og inn i koblingene."], ["Спереди вставьте оба чёрных штифта через раму в соединители."], ["Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder."]],
+      "routes": ["touchLoose"]
     },
     {
       "id": "touch-cable",
@@ -839,7 +897,7 @@
       "refs": [77, 78, 80],
       "eye": [-1.0, -0.7, 0.65],
       "pull": [[[77], [0, 0, 0]], [[78], [-70, 0, 0]], [[80], [70, 0, 0]]],
-      "text": [["Without a gyro, go to step 83.", "On the table, put black pins on opposite sides of the red beam.", "Leave one end free."], ["Uten gyro går du til trinn 83.", "Sett svarte pinner på motsatte sider av den røde bjelken på bordet.", "La én ende være fri."], ["Без гироскопа перейдите к шагу 83.", "На столе вставьте чёрные штифты с разных сторон красной балки.", "Оставьте один конец свободным."], ["Ohne Gyrosensor gehe zu Schritt 83.", "Setze auf dem Tisch schwarze Stifte von verschiedenen Seiten in den roten Balken.", "Lass ein Ende frei."]],
+      "text": [["Without a gyro, go to step 86.", "On the table, put black pins on opposite sides of the red beam.", "Leave one end free."], ["Uten gyro går du til trinn 86.", "Sett svarte pinner på motsatte sider av den røde bjelken på bordet.", "La én ende være fri."], ["Без гироскопа перейдите к шагу 86.", "На столе вставьте чёрные штифты с разных сторон красной балки.", "Оставьте один конец свободным."], ["Ohne Gyrosensor gehe zu Schritt 86.", "Setze auf dem Tisch schwarze Stifte von verschiedenen Seiten in den roten Balken.", "Lass ein Ende frei."]],
       "only": []
     },
     {
@@ -873,7 +931,7 @@
       "refs": [],
       "eye": [-1, -0.7, 0.65],
       "pull": [],
-      "text": [["Loop a 25 cm cable at the rear to port 2.", "Keep it clear of the caster."], ["Legg en kabel på 25 cm i en løkke bak til port 2.", "Hold den unna kulehjulet."], ["Проложите кабель 25 см петлёй сзади к порту 2.", "Не допускайте касания шаровой опоры."], ["Lege ein 25 cm langes Kabel hinten in einer Schlaufe zu Anschluss 2.", "Halte Abstand zur Kugelrolle."]],
+      "text": [["Loop a 25 cm cable at the rear to port 2.", "Tuck the loop beside the brick on the speaker side, clear of the caster."], ["Legg en kabel på 25 cm i en løkke bak til port 2.", "Legg løkken inntil klossen på høyttalersiden, unna kulehjulet."], ["Проложите кабель 25 см петлёй сзади к порту 2.", "Уложите петлю у блока со стороны динамика, подальше от шаровой опоры."], ["Lege ein 25 cm langes Kabel hinten in einer Schlaufe zu Anschluss 2.", "Lege die Schlaufe auf der Lautsprecherseite dicht an den Stein, weg von der Kugelrolle."]],
       "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154],
       "routes": ["gyro"],
       "tags": ["gyro"]
@@ -883,7 +941,7 @@
       "refs": [],
       "eye": [0.72, -0.52, -1],
       "pull": [],
-      "text": [["With tool and gyro hidden, add the range sensor next.", "For colour sensing without range, go to step 91.", "Without more sensors, go to step 103."], ["Verktøy og gyro er skjult mens du monterer avstandssensoren.", "For fargemåling uten avstandssensor går du til trinn 91.", "Uten flere sensorer går du til trinn 103."], ["При установке дальномера привод инструмента и гироскоп скрыты.", "Для датчиков цвета без дальномера перейдите к шагу 91.", "Без дополнительных датчиков перейдите к шагу 103."], ["Bei der Montage des Abstandssensors sind Werkzeug und Gyrosensor ausgeblendet.", "Für Farbsensoren ohne Abstandssensor gehe zu Schritt 91.", "Ohne weitere Sensoren gehe zu Schritt 103."]],
+      "text": [["With tool and gyro hidden, add the range sensor next.", "For colour sensing without range, go to step 94.", "Without more sensors, go to step 106."], ["Verktøy og gyro er skjult mens du monterer avstandssensoren.", "For fargemåling uten avstandssensor går du til trinn 94.", "Uten flere sensorer går du til trinn 106."], ["При установке дальномера привод инструмента и гироскоп скрыты.", "Для датчиков цвета без дальномера перейдите к шагу 94.", "Без дополнительных датчиков перейдите к шагу 106."], ["Bei der Montage des Abstandssensors sind Werkzeug und Gyrosensor ausgeblendet.", "Für Farbsensoren ohne Abstandssensor gehe zu Schritt 94.", "Ohne weitere Sensoren gehe zu Schritt 106."]],
       "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79]
     },
     {
@@ -930,19 +988,21 @@
     {
       "id": "range",
       "refs": [],
-      "eye": [0.72, -0.52, -1.0],
+      "eye": [0.52, 0.79, -1.0],
       "pull": [[[63, 64, 65, 66, 60, 62, 61], [0, 0, -155]]],
-      "text": [["Feed the cable back between the motors.", "Press both pins into holes 7 and 9 of the white beam.", "The eyes face forward below it."], ["Før kabelen bakover mellom motorene.", "Trykk pinnene inn i hull 7 og 9 på den hvite bjelken.", "Øynene peker fremover under bjelken."], ["Проведите кабель назад между моторами.", "Вдавите штифты в отверстия 7 и 9 белой балки.", "Глазки смотрят вперёд под балкой."], ["Führe das Kabel zwischen den Motoren nach hinten.", "Drücke die Stifte in Loch 7 und 9 des weißen Balkens.", "Die Augen zeigen darunter nach vorn."]],
+      "text": [["Feed the plug between the motors and pull it out below on the USB side.", "Press both pins into holes 7 and 9 of the white beam.", "The eyes face forward below it."], ["Før pluggen mellom motorene og trekk den ut under på USB-siden.", "Trykk pinnene inn i hull 7 og 9 på den hvite bjelken.", "Øynene peker fremover under bjelken."], ["Пропустите штекер между моторами и выведите снизу со стороны USB.", "Вдавите штифты в отверстия 7 и 9 белой балки.", "Глазки смотрят вперёд под балкой."], ["Führe den Stecker zwischen den Motoren hindurch und ziehe ihn unten auf der USB-Seite heraus.", "Drücke die Stifte in Loch 7 und 9 des weißen Balkens.", "Die Augen zeigen darunter nach vorn."]],
       "join": [63, 64, 65, 66, 60, 62, 61],
       "whole": true,
-      "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79]
+      "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79],
+      "routes": ["rangeFeed"],
+      "arrows": [[[126, -95, 135], [155, -156, 135]]]
     },
     {
       "id": "range-cable",
       "refs": [],
       "eye": [0.4, 0.9, 0.7],
       "pull": [],
-      "text": [["Lead the cable between the motors to port 4.", "Keep the loop clear of the caster and floor.", "For range alone, go to step 103."], ["Før kabelen mellom motorene til port 4.", "Løkken må gå klar av kulehjulet og gulvet.", "For bare avstand går du til trinn 103."], ["Проведите кабель между моторами к порту 4.", "Петля не должна касаться опоры и пола.", "Только для дальномера перейдите к шагу 103."], ["Lege das Kabel zwischen den Motoren zu Anschluss 4.", "Halte die Schlaufe von Kugelrolle und Boden fern.", "Nur für Abstand gehe zu Schritt 103."]],
+      "text": [["Pull up the slack and connect to port 4.", "Tuck the loop behind cable B, clear of the caster and floor.", "For range alone, go to step 106."], ["Trekk kabelen opp og koble den til port 4.", "Legg løkken bak kabel B, unna kulehjulet og gulvet.", "For bare avstand går du til trinn 106."], ["Подтяните кабель вверх и подключите к порту 4.", "Подложите петлю под кабель B, чтобы она не касалась шаровой опоры и пола.", "Только для дальномера перейдите к шагу 106."], ["Ziehe das Kabel hoch und stecke es in Anschluss 4.", "Schiebe die Schlaufe hinter Kabel B, weg von Kugelrolle und Boden.", "Nur für Abstand gehe zu Schritt 106."]],
       "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79],
       "routes": ["range"],
       "tags": ["range"]
@@ -994,7 +1054,7 @@
       "refs": [],
       "eye": [-1, -0.7, 0.65],
       "pull": [],
-      "text": [["Connect the right sensor to port 3 with a 25 cm cable above the tyre.", "With one colour sensor (145 pieces with all extras), go to step 103.", "For dual, unplug both ends of the touch cable if fitted."], ["Koble høyre sensor til port 3 med en kabel på 25 cm over dekket.", "Med én fargesensor (145 deler med alt utstyr) går du til trinn 103.", "Med to fargesensorer, trekk ut begge endene av en eventuell trykksensorkabel."], ["Подключите правый датчик к порту 3 кабелем 25 см над шиной.", "С одним датчиком цвета (145 деталей со всеми модулями) перейдите к шагу 103.", "Для двух датчиков цвета отсоедините кабель датчика касания с обоих концов, если он подключён."], ["Verbinde den rechten Sensor über dem Reifen mit einem 25 cm langen Kabel mit Anschluss 3.", "Mit einem Farbsensor (145 Teile mit allem Zubehör) gehe zu Schritt 103.", "Für zwei Farbsensoren ziehe das Kabel des Berührungssensors an beiden Enden ab, falls vorhanden."]],
+      "text": [["Connect the right sensor to port 3 with a 25 cm cable above the tyre.", "With one colour sensor (145 pieces with all extras), go to step 106.", "For dual, unplug both ends of the touch cable if fitted."], ["Koble høyre sensor til port 3 med en kabel på 25 cm over dekket.", "Med én fargesensor (145 deler med alt utstyr) går du til trinn 106.", "Med to fargesensorer, trekk ut begge endene av en eventuell trykksensorkabel."], ["Подключите правый датчик к порту 3 кабелем 25 см над шиной.", "С одним датчиком цвета (145 деталей со всеми модулями) перейдите к шагу 106.", "Для двух датчиков цвета отсоедините кабель датчика касания с обоих концов, если он подключён."], ["Verbinde den rechten Sensor über dem Reifen mit einem 25 cm langen Kabel mit Anschluss 3.", "Mit einem Farbsensor (145 Teile mit allem Zubehör) gehe zu Schritt 106.", "Für zwei Farbsensoren ziehe das Kabel des Berührungssensors an beiden Enden ab, falls vorhanden."]],
       "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79, 63, 64, 65, 66, 60, 62, 61],
       "routes": ["right"],
       "tags": ["right"]
@@ -1056,7 +1116,7 @@
       "refs": [],
       "eye": [0.64, -0.82, -1],
       "pull": [],
-      "text": [["For the base alone, finish with these checks.", "Check B on the left and C on the right from behind.", "Turn both wheels by hand and check that the ball rolls."], ["For bare basen avslutter du med disse kontrollene.", "Sjekk B til venstre og C til høyre sett bakfra.", "Drei hjulene for hånd og sjekk at kulen ruller."], ["Для базовой версии завершите сборку этими проверками.", "Если смотреть сзади, проверьте B слева и C справа.", "Проверните колёса вручную и убедитесь, что шар катается."], ["Bei der Basis allein schließe mit diesen Prüfungen ab.", "Prüfe von hinten B links und C rechts.", "Drehe beide Räder von Hand und prüfe, ob die Kugel rollt."]],
+      "text": [["Keep attachments fitted even where they are hidden here.", "Check B on the left and C on the right from behind.", "Compare range with step 93 and dual with step 105."], ["La tilbehøret sitte på selv om det er skjult her.", "Sjekk B til venstre og C til høyre sett bakfra.", "Sammenlign avstand med trinn 93 og to fargesensorer med trinn 105."], ["Оставьте на месте все модули, даже если они здесь скрыты.", "Если смотреть сзади, проверьте B слева и C справа.", "Сверьте дальномер с шагом 93, два датчика цвета с шагом 105."], ["Lass die Anbauten montiert, auch wenn sie hier ausgeblendet sind.", "Prüfe von hinten gesehen B links und C rechts.", "Vergleiche die Abstandsvariante mit Schritt 93 und zwei Farbsensoren mit Schritt 105."]],
       "draw": [6, 8, 106, 104, 120, 121, 129, 105, 122, 7, 16, 24, 27, 131, 83, 132, 28, 29, 57, 58, 67, 30, 56, 74, 130, 23, 72, 73, 17, 26, 88, 118, 155, 111, 119, 109, 110, 107, 108, 112, 114, 115, 117, 113, 116, 127, 128, 11, 14, 10, 12, 13, 15, 92, 91, 95, 96, 93, 94, 90, 89, 97, 98, 99, 75, 101, 100, 102, 103, 81, 84, 82, 125, 124, 126, 123, 85, 87, 86, 59, 133, 3, 4, 2, 156, 1, 25, 21, 22, 19, 18, 20],
       "routes": ["B", "C"],
       "tags": ["B", "C"]
@@ -1066,7 +1126,8 @@
       "refs": [],
       "eye": [0.3, 1, -0.86],
       "pull": [],
-      "text": [["This underside shows all attachments.", "Check that tyres clear the white beam, sensors and cables.", "Keep the lenses above the floor."], ["Her ser du undersiden med alt utstyret.", "Sjekk at dekkene går klar av den hvite bjelken, sensorene og kablene.", "Linsene skal være over gulvet."], ["Здесь показан вид снизу со всеми модулями.", "Проверьте, что шины не задевают белую балку, датчики и кабели.", "Объективы должны быть над полом."], ["Hier siehst du die Unterseite mit allen Anbauten.", "Prüfe, ob die Reifen frei von weißem Balken, Sensoren und Kabeln laufen.", "Die Linsen müssen über dem Boden bleiben."]]
+      "text": [["After fitting any extras, turn each wheel fully and roll the ball.", "Check that both tyres clear the white beam, sensors and cables.", "Keep lenses and cables above the floor."], ["Etter at tilbehøret er montert, drei hvert hjul en hel runde og rull kulen.", "Sjekk at begge dekk går klar av den hvite bjelken, sensorene og kablene.", "Hold linser og kabler over gulvet."], ["После установки выбранных модулей проверните каждое колесо на полный оборот и покатайте шарик.", "Убедитесь, что обе шины не задевают белую балку, датчики и кабели.", "Проверьте, что линзы и кабели не касаются пола."], ["Drehe nach der Montage des Zubehörs jedes Rad einmal ganz herum und rolle die Kugel.", "Prüfe, ob beide Reifen frei an weißem Balken, Sensoren und Kabeln vorbeilaufen.", "Halte Linsen und Kabel vom Boden fern."]],
+      "routes": ["B", "C", "A", "gyro", "range", "left", "right"]
     },
     {
       "id": "check-top",
@@ -1196,13 +1257,6 @@
       "eye": [1, 0, 0],
       "internal": [32, 48]
     },
-    "gear-shaft": {
-      "kind": "section",
-      "shaft": 51,
-      "through": [48, 54, 53, 52, 32],
-      "eye": [0, 0, -1],
-      "internal": [52, 53, 54]
-    },
     "touch-axle": {
       "kind": "section",
       "shaft": 151,
@@ -1233,6 +1287,21 @@
       "shaft": 136,
       "through": [138],
       "eye": [0, 0, -1]
+    },
+    "gear-shaft": {
+      "kind": "section",
+      "shaft": 51,
+      "through": [48, 54],
+      "eye": [0, 0, -1],
+      "internal": [54],
+      "offset": [-100, 0, 0]
+    },
+    "gear-seat": {
+      "kind": "section",
+      "shaft": 51,
+      "through": [48, 54, 53, 52, 32],
+      "eye": [0, 0, -1],
+      "internal": [53, 52, 32]
     }
   },
   "trays": {
@@ -1252,19 +1321,12 @@
     "fit-wheel-right": [0.3918, -0.3746, -0.8403],
     "medium-motor": [-0.3462, -0.5736, -0.7424],
     "angle-blocks": [0.5318, -0.3746, -0.7595],
-    "gear-shaft": [0.3462, -0.5736, -0.7424],
     "fit-module": [0.3462, -0.5736, -0.7424],
-    "gyro": [-0.3462, -0.5736, 0.7424]
+    "gyro": [-0.3462, -0.5736, 0.7424],
+    "range": [0.72, -0.52, -1.0]
   },
   "checks": ["choose", "final", "check-under", "check-top"],
   "inverted": ["drive-frame", "lock-1", "lock-2", "blue-1", "blue-2"],
-  "preparation": {
-    "gear-shaft": {
-      "eye": [-0.34, 0.72, -1],
-      "pull": [[[54, 53, 52], [0, 0, -130]]],
-      "arrows": [[[-80, -130, -448], [-80, -130, -380]], [[-60, -130, -448], [-60, -130, -380]], [[-40, -130, -448], [-40, -130, -380]]]
-    }
-  },
   "comparisons": {
     "range-cable": {
       "eye": [0.75, -0.68, -1],
@@ -1273,6 +1335,20 @@
     "colour-left-cable": {
       "eye": [0.47, -0.68, -1],
       "routes": ["B", "C", "right", "left"]
+    }
+  },
+  "shaftStages": {
+    "gear-shaft": {
+      "end": [-100, 0, 0],
+      "supports": [48, 54]
+    },
+    "gear-bushes": {
+      "held": [-100, 0, 0],
+      "supports": []
+    },
+    "gear-seat": {
+      "push": [-100, 0, 0],
+      "supports": [53, 52, 32]
     }
   }
 }

@@ -19,8 +19,8 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 - [1 · Motorramme og kulehjul](#trinn-1)
 - [25 · Kloss og hjul](#trinn-25)
 - [56 · Verktøy og trykksensor](#trinn-56)
-- [78 · Gyro og sensorer foran](#trinn-78)
-- [103 · Sluttkontroll](#trinn-103)
+- [81 · Gyro og sensorer foran](#trinn-81)
+- [106 · Sluttkontroll](#trinn-106)
 
 ## Motorramme og kulehjul
 
@@ -85,7 +85,7 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 1. Snu motorene riktig vei.
 2. Skyv 9L-akslingen gjennom begge de hevede krysshullene.
-3. La én knott stikke ut på hver side.
+3. Sentrer den med omtrent én knott (7–9 mm) fri på hver side.
 
 ![Trinn 6](../../studio/guides/lessons/cad/discovery-6-d1.png)
 
@@ -460,8 +460,8 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 ### Trinn 48
 
 1. Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.
-2. La det være litt klaring ved bøssingen.
-3. Drei hjulet og sjekk at det ikke gnisser.
+2. Trekk hjulet litt ut så det blir en liten glipe mellom bøssingen og 5L-bjelken.
+3. Sjekk at hjulet har litt slark og snurrer fritt.
 
 ![Trinn 48](../../studio/guides/lessons/cad/discovery-48-d1.png)
 
@@ -513,8 +513,8 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 ### Trinn 53
 
 1. Før akslingen gjennom det fjerde hullet ovenfra og inn i krysset midt i det røde navet.
-2. La det være litt klaring ved bøssingen.
-3. Drei hjulet og sjekk at det ikke gnisser.
+2. Trekk hjulet litt ut så det blir en liten glipe mellom bøssingen og 5L-bjelken.
+3. Sjekk at hjulet har litt slark og snurrer fritt.
 
 ![Trinn 53](../../studio/guides/lessons/cad/discovery-53-d1.png)
 
@@ -534,8 +534,8 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 ### Trinn 55
 
 1. Koble venstre motor til B og høyre til C.
-2. Grunnmodellen (92 deler) går til trinn 103. Kabler telles utenom.
-3. For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83.
+2. For basen (92 deler uten kabler) går du til trinn 106.
+3. For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 86.
 
 ![Trinn 55](../../studio/guides/lessons/cad/discovery-55.png)
 
@@ -545,7 +545,7 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 <img src="trays/medium-motor.png" alt="1× 99455, 4× 43093" width="212">
 
-1. Uten verktøy og trykksensor går du til trinn 78.
+1. Uten verktøy og trykksensor går du til trinn 81.
 2. Legg den mellomstore motoren på bordet med festene opp.
 3. Trykk de runde endene inn i hullene ved det røde navet.
 
@@ -656,43 +656,37 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 ### Trinn 67
 
-<img src="trays/gear-shaft.png" alt="1× 32072, 2× 6590, 1× 60485 (9)" width="318">
+<img src="trays/gear-wheel.png" alt="1× 32072" width="106">
 
-1. Fra venstre på bildet, skyv 9L-akslingen gjennom den ene vinkelen.
-2. Tre på knasthjulet og to bøssinger før den andre vinkelen.
-3. La hjulene gripe inn i hverandre og sentrer akslingen.
-
-![Trinn 67](../../studio/guides/lessons/cad/discovery-67-d1.png)
-
-![Trinn 67](../../studio/guides/lessons/cad/discovery-67-d2.png)
-
-![Trinn 67](../../studio/guides/lessons/cad/discovery-67-d3.png)
+1. Hold det andre knasthjulet mot vinkelen til venstre på bildet.
+2. La hjulene gripe inn i hverandre og rett inn akselhullene.
 
 ![Trinn 67](../../studio/guides/lessons/cad/discovery-67.png)
 
 ### Trinn 68
 
-<img src="trays/outside-bushes.png" alt="2× 6590" width="106">
+<img src="trays/gear-shaft.png" alt="1× 60485 (9)" width="106">
 
-1. Sett på de ytre bøssingene og la én knott være fri i hver ende.
-2. Drei akslingen forsiktig og sjekk at begge hjulene går sammen.
+1. Fra venstre på bildet skyver du 9L-akslingen gjennom vinkelen og knasthjulet.
+2. Stopp når tuppen er i flukt med den andre siden av hjulet.
+
+![Trinn 68](../../studio/guides/lessons/cad/discovery-68-d1.png)
 
 ![Trinn 68](../../studio/guides/lessons/cad/discovery-68.png)
 
 ### Trinn 69
 
-<img src="trays/prewire.png" alt="1× 25 cm" width="106">
+<img src="trays/gear-bushes.png" alt="2× 6590" width="106">
 
-1. Koble en kabel på 25 cm til motoren før du monterer verktøyet.
-2. Før pluggen gjennom den oppreiste rammen og ut på USB-siden.
+1. Hold de to bøssingene ved siden av hverandre mellom hjulet og den andre vinkelen.
+2. Rett begge krysshullene inn mot akselspissen.
 
 ![Trinn 69](../../studio/guides/lessons/cad/discovery-69.png)
 
 ### Trinn 70
 
-1. Skyv begge akslingene gjennom T-bjelkene mens motoren går inn i rammen.
-2. Trykk begge svarte pinner på plass over den hvite bjelken.
-3. Trekk kabelen gjennom underveis.
+1. Skyv akslingen gjennom begge bøssingene og den andre vinkelen.
+2. Sentrer den med to knotter fri på hver side.
 
 ![Trinn 70](../../studio/guides/lessons/cad/discovery-70-d1.png)
 
@@ -700,122 +694,124 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 ### Trinn 71
 
-1. Legg kabelen over dekket til A.
-2. Uten trykksensor, som ved to fargesensorer, gå til trinn 78.
+<img src="trays/outside-bushes.png" alt="2× 6590" width="106">
+
+1. Sett på de ytre bøssingene og la én knott være fri i hver ende.
+2. Drei akslingen forsiktig og sjekk at begge hjulene går sammen.
 
 ![Trinn 71](../../studio/guides/lessons/cad/discovery-71.png)
 
 ### Trinn 72
 
-<img src="trays/touch-axle.png" alt="1× 95648, 1× 4519 (3)" width="212">
+<img src="trays/prewire.png" alt="1× 25 cm" width="106">
 
-1. Sentrer en 3L-aksling i trykksensoren på bordet med knappen fremover.
-
-![Trinn 72](../../studio/guides/lessons/cad/discovery-72-d1.png)
+1. Koble en kabel på 25 cm til motoren før du monterer verktøyet.
+2. Hold den frie pluggen klar ved den stående rammen.
 
 ![Trinn 72](../../studio/guides/lessons/cad/discovery-72.png)
 
 ### Trinn 73
+
+1. Før den frie pluggen gjennom midten av den stående rammen og ut på USB-siden.
+2. Trekk kabelen etter mens begge akslingene glir inn i T-bjelkene.
+3. Trykk begge svarte pinner på plass over den hvite bjelken.
+
+![Trinn 73](../../studio/guides/lessons/cad/discovery-73-d1.png)
+
+![Trinn 73](../../studio/guides/lessons/cad/discovery-73.png)
+
+### Trinn 74
+
+1. Legg kabelen over dekket til A.
+2. Uten trykksensor, som ved to fargesensorer, gå til trinn 81.
+
+![Trinn 74](../../studio/guides/lessons/cad/discovery-74.png)
+
+### Trinn 75
+
+<img src="trays/touch-axle.png" alt="1× 95648, 1× 4519 (3)" width="212">
+
+1. Sentrer en 3L-aksling i trykksensoren på bordet med knappen fremover.
+
+![Trinn 75](../../studio/guides/lessons/cad/discovery-75-d1.png)
+
+![Trinn 75](../../studio/guides/lessons/cad/discovery-75.png)
+
+### Trinn 76
 
 <img src="trays/touch-ends.png" alt="2× 6536" width="106">
 
 1. Sett krysshullene på begge ender av akslingen.
 2. De runde åpningene vender fremover.
 
-![Trinn 73](../../studio/guides/lessons/cad/discovery-73.png)
+![Trinn 76](../../studio/guides/lessons/cad/discovery-76.png)
 
-### Trinn 74
+### Trinn 77
 
 <img src="trays/touch-plug.png" alt="1× 25 cm" width="106">
 
 1. Koble en kabel på 25 cm til trykksensoren før montering.
 
-![Trinn 74](../../studio/guides/lessons/cad/discovery-74.png)
-
-### Trinn 75
-
-1. Senk begge koblingene ned i åpningen i verktøyrammen.
-2. Rett hullene inn med tverrbjelken foran, med knappen fremover.
-
-![Trinn 75](../../studio/guides/lessons/cad/discovery-75.png)
-
-### Trinn 76
-
-<img src="trays/touch-pins.png" alt="2× 2780" width="106">
-
-1. Skyv begge svarte pinner forfra gjennom rammen og inn i koblingene.
-
-![Trinn 76](../../studio/guides/lessons/cad/discovery-76-d1.png)
-
-![Trinn 76](../../studio/guides/lessons/cad/discovery-76.png)
-
-### Trinn 77
-
-1. Før kabelen langs klossen til port 1.
-2. Trykk inn knappen og la den sprette tilbake.
-
 ![Trinn 77](../../studio/guides/lessons/cad/discovery-77.png)
-
-## Gyro og sensorer foran
 
 ### Trinn 78
 
-<img src="trays/gyro-beam.png" alt="1× 32523, 2× 2780" width="212">
-
-1. Uten gyro går du til trinn 83.
-2. Sett svarte pinner på motsatte sider av den røde bjelken på bordet.
-3. La én ende være fri.
+1. Senk begge koblingene ned i åpningen i verktøyrammen.
+2. Rett hullene inn med tverrbjelken foran, med knappen fremover.
+3. Før den frie pluggen ut på USB-siden.
 
 ![Trinn 78](../../studio/guides/lessons/cad/discovery-78.png)
 
 ### Trinn 79
 
-<img src="trays/gyro-holder.png" alt="1× 6558" width="106">
+<img src="trays/touch-pins.png" alt="2× 2780" width="106">
 
-1. Skyv den lange enden gjennom det ledige hullet mot tuppen på den midterste pinnen.
+1. Skyv begge svarte pinner forfra gjennom rammen og inn i koblingene.
+
+![Trinn 79](../../studio/guides/lessons/cad/discovery-79-d1.png)
 
 ![Trinn 79](../../studio/guides/lessons/cad/discovery-79.png)
 
 ### Trinn 80
+
+1. Før kabelen langs klossen til port 1.
+2. Trykk inn knappen og la den sprette tilbake.
+
+![Trinn 80](../../studio/guides/lessons/cad/discovery-80.png)
+
+## Gyro og sensorer foran
+
+### Trinn 81
+
+<img src="trays/gyro-beam.png" alt="1× 32523, 2× 2780" width="212">
+
+1. Uten gyro går du til trinn 86.
+2. Sett svarte pinner på motsatte sider av den røde bjelken på bordet.
+3. La én ende være fri.
+
+![Trinn 81](../../studio/guides/lessons/cad/discovery-81.png)
+
+### Trinn 82
+
+<img src="trays/gyro-holder.png" alt="1× 6558" width="106">
+
+1. Skyv den lange enden gjennom det ledige hullet mot tuppen på den midterste pinnen.
+
+![Trinn 82](../../studio/guides/lessons/cad/discovery-82.png)
+
+### Trinn 83
 
 <img src="trays/gyro-body.png" alt="1× 99380" width="106">
 
 1. Trykk gyroen på den korte blå enden og endepinnen.
 2. Pilene vender opp, kontakten mot kulehjulet.
 
-![Trinn 80](../../studio/guides/lessons/cad/discovery-80.png)
-
-### Trinn 81
-
-1. Trykk begge pinner inn i øverste rad på høyttalersiden ved bakstøtten.
-2. Verktøyet er skjult her.
-
-![Trinn 81](../../studio/guides/lessons/cad/discovery-81-d1.png)
-
-![Trinn 81](../../studio/guides/lessons/cad/discovery-81.png)
-
-### Trinn 82
-
-<img src="trays/gyro-cable.png" alt="1× 25 cm" width="106">
-
-1. Legg en kabel på 25 cm i en løkke bak til port 2.
-2. Hold den unna kulehjulet.
-
-![Trinn 82](../../studio/guides/lessons/cad/discovery-82.png)
-
-### Trinn 83
-
-1. Verktøy og gyro er skjult mens du monterer avstandssensoren.
-2. For fargemåling uten avstandssensor går du til trinn 91.
-3. Uten flere sensorer går du til trinn 103.
-
 ![Trinn 83](../../studio/guides/lessons/cad/discovery-83.png)
 
 ### Trinn 84
 
-<img src="trays/range-axle.png" alt="1× 95652, 1× 4519 (3)" width="212">
-
-1. Sentrer en 3L-aksling over ultralydsensoren på bordet med øynene fremover.
+1. Trykk begge pinner inn i øverste rad på høyttalersiden ved bakstøtten.
+2. Verktøyet er skjult her.
 
 ![Trinn 84](../../studio/guides/lessons/cad/discovery-84-d1.png)
 
@@ -823,157 +819,186 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 ### Trinn 85
 
+<img src="trays/gyro-cable.png" alt="1× 25 cm" width="106">
+
+1. Legg en kabel på 25 cm i en løkke bak til port 2.
+2. Legg løkken inntil klossen på høyttalersiden, unna kulehjulet.
+
+![Trinn 85](../../studio/guides/lessons/cad/discovery-85.png)
+
+### Trinn 86
+
+1. Verktøy og gyro er skjult mens du monterer avstandssensoren.
+2. For fargemåling uten avstandssensor går du til trinn 94.
+3. Uten flere sensorer går du til trinn 106.
+
+![Trinn 86](../../studio/guides/lessons/cad/discovery-86.png)
+
+### Trinn 87
+
+<img src="trays/range-axle.png" alt="1× 95652, 1× 4519 (3)" width="212">
+
+1. Sentrer en 3L-aksling over ultralydsensoren på bordet med øynene fremover.
+
+![Trinn 87](../../studio/guides/lessons/cad/discovery-87-d1.png)
+
+![Trinn 87](../../studio/guides/lessons/cad/discovery-87.png)
+
+### Trinn 88
+
 <img src="trays/range-ends.png" alt="2× 6536" width="106">
 
 1. Sett krysshullene på begge ender av akslingen.
 2. De runde åpningene vender fremover.
 
-![Trinn 85](../../studio/guides/lessons/cad/discovery-85.png)
+![Trinn 88](../../studio/guides/lessons/cad/discovery-88.png)
 
-### Trinn 86
+### Trinn 89
 
 <img src="trays/range-pins.png" alt="2× 6558" width="106">
 
 1. Før de lange blå endene gjennom koblingene.
 2. Én knott stikker ut på hver side.
 
-![Trinn 86](../../studio/guides/lessons/cad/discovery-86.png)
+![Trinn 89](../../studio/guides/lessons/cad/discovery-89.png)
 
-### Trinn 87
+### Trinn 90
 
 <img src="trays/range-bar.png" alt="1× 32523" width="106">
 
 1. Trykk trehullsbjelken inn på de korte endene foran.
 
-![Trinn 87](../../studio/guides/lessons/cad/discovery-87.png)
+![Trinn 90](../../studio/guides/lessons/cad/discovery-90.png)
 
-### Trinn 88
+### Trinn 91
 
 <img src="trays/range-plug.png" alt="1× 50 cm" width="106">
 
 1. Koble en kabel på 50 cm til ultralydsensoren før montering.
 
-![Trinn 88](../../studio/guides/lessons/cad/discovery-88.png)
+![Trinn 91](../../studio/guides/lessons/cad/discovery-91.png)
 
-### Trinn 89
+### Trinn 92
 
-1. Før kabelen bakover mellom motorene.
+1. Før pluggen mellom motorene og trekk den ut under på USB-siden.
 2. Trykk pinnene inn i hull 7 og 9 på den hvite bjelken.
 3. Øynene peker fremover under bjelken.
 
-![Trinn 89](../../studio/guides/lessons/cad/discovery-89.png)
+![Trinn 92](../../studio/guides/lessons/cad/discovery-92-d1.png)
 
-### Trinn 90
+![Trinn 92](../../studio/guides/lessons/cad/discovery-92.png)
 
-1. Før kabelen mellom motorene til port 4.
-2. Løkken må gå klar av kulehjulet og gulvet.
-3. For bare avstand går du til trinn 103.
+### Trinn 93
 
-![Trinn 90](../../studio/guides/lessons/cad/discovery-90-d1.png)
+1. Trekk kabelen opp og koble den til port 4.
+2. Legg løkken bak kabel B, unna kulehjulet og gulvet.
+3. For bare avstand går du til trinn 106.
 
-![Trinn 90](../../studio/guides/lessons/cad/discovery-90.png)
+![Trinn 93](../../studio/guides/lessons/cad/discovery-93-d1.png)
 
-### Trinn 91
+![Trinn 93](../../studio/guides/lessons/cad/discovery-93.png)
+
+### Trinn 94
 
 <img src="trays/colour-right-axle.png" alt="1× 95650, 1× 4519 (3)" width="212">
 
 1. Sentrer en 3L-aksling gjennom fargesensoren på bordet.
 2. Vend linsen ned og kontakten opp.
 
-![Trinn 91](../../studio/guides/lessons/cad/discovery-91-d1.png)
+![Trinn 94](../../studio/guides/lessons/cad/discovery-94-d1.png)
 
-![Trinn 91](../../studio/guides/lessons/cad/discovery-91.png)
+![Trinn 94](../../studio/guides/lessons/cad/discovery-94.png)
 
-### Trinn 92
+### Trinn 95
 
 <img src="trays/colour-right-ends.png" alt="2× 42003" width="106">
 
 1. Sett krysshullene på begge ender av akslingen.
 2. De runde åpningene vender fremover.
 
-![Trinn 92](../../studio/guides/lessons/cad/discovery-92.png)
+![Trinn 95](../../studio/guides/lessons/cad/discovery-95.png)
 
-### Trinn 93
+### Trinn 96
 
 <img src="trays/colour-right-pins.png" alt="2× 6558" width="106">
 
 1. Før de lange blå endene gjennom koblingene.
 2. Én knott stikker ut på hver side.
 
-![Trinn 93](../../studio/guides/lessons/cad/discovery-93.png)
+![Trinn 96](../../studio/guides/lessons/cad/discovery-96.png)
 
-### Trinn 94
+### Trinn 97
 
 <img src="trays/colour-right-bar.png" alt="1× 32523" width="106">
 
 1. Trykk trehullsbjelken inn på de korte endene foran.
 
-![Trinn 94](../../studio/guides/lessons/cad/discovery-94.png)
+![Trinn 97](../../studio/guides/lessons/cad/discovery-97.png)
 
-### Trinn 95
+### Trinn 98
 
 1. Sett bakfra skal sensoren på høyre ende av den hvite bjelken ved høyttaleren.
 2. Bruk første og tredje hull fra enden.
 3. Avstandssensoren er skjult.
 
-![Trinn 95](../../studio/guides/lessons/cad/discovery-95.png)
+![Trinn 98](../../studio/guides/lessons/cad/discovery-98.png)
 
-### Trinn 96
+### Trinn 99
 
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
 1. Koble høyre sensor til port 3 med en kabel på 25 cm over dekket.
-2. Med én fargesensor (145 deler med alt utstyr) går du til trinn 103.
+2. Med én fargesensor (145 deler med alt utstyr) går du til trinn 106.
 3. Med to fargesensorer, trekk ut begge endene av en eventuell trykksensorkabel.
 
-![Trinn 96](../../studio/guides/lessons/cad/discovery-96.png)
+![Trinn 99](../../studio/guides/lessons/cad/discovery-99.png)
 
-### Trinn 97
+### Trinn 100
 
 <img src="trays/colour-left-axle.png" alt="1× 95650, 1× 4519 (3)" width="212">
 
 1. To fargesensorer krever en ekstra EV3-fargesensor fra et annet 45544 eller hjemmesettet 31313.
 2. Sentrer 3L-akslingen som før med linsen ned.
 
-![Trinn 97](../../studio/guides/lessons/cad/discovery-97-d1.png)
+![Trinn 100](../../studio/guides/lessons/cad/discovery-100-d1.png)
 
-![Trinn 97](../../studio/guides/lessons/cad/discovery-97.png)
+![Trinn 100](../../studio/guides/lessons/cad/discovery-100.png)
 
-### Trinn 98
+### Trinn 101
 
 <img src="trays/colour-left-ends.png" alt="2× 42003" width="106">
 
 1. Sett krysshullene på begge ender av akslingen.
 2. De runde åpningene vender fremover.
 
-![Trinn 98](../../studio/guides/lessons/cad/discovery-98.png)
+![Trinn 101](../../studio/guides/lessons/cad/discovery-101.png)
 
-### Trinn 99
+### Trinn 102
 
 <img src="trays/colour-left-pins.png" alt="2× 6558" width="106">
 
 1. Før de lange blå endene gjennom koblingene.
 2. Én knott stikker ut på hver side.
 
-![Trinn 99](../../studio/guides/lessons/cad/discovery-99.png)
+![Trinn 102](../../studio/guides/lessons/cad/discovery-102.png)
 
-### Trinn 100
+### Trinn 103
 
 <img src="trays/colour-left-bar.png" alt="1× 32523" width="106">
 
 1. Trykk trehullsbjelken inn på de korte endene foran.
 
-![Trinn 100](../../studio/guides/lessons/cad/discovery-100.png)
+![Trinn 103](../../studio/guides/lessons/cad/discovery-103.png)
 
-### Trinn 101
+### Trinn 104
 
 1. Sett den andre sensoren på venstre ende ved USB, sett bakfra.
 2. Bruk første og tredje hull fra den enden.
 3. Begge linsene peker ned.
 
-![Trinn 101](../../studio/guides/lessons/cad/discovery-101.png)
+![Trinn 104](../../studio/guides/lessons/cad/discovery-104.png)
 
-### Trinn 102
+### Trinn 105
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
@@ -981,32 +1006,32 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 2. Før en kabel på 25 cm fra venstre sensor over dekket til port 1.
 3. La høyre sensor stå på 3 og trykksensoren være frakoblet.
 
-![Trinn 102](../../studio/guides/lessons/cad/discovery-102-d1.png)
+![Trinn 105](../../studio/guides/lessons/cad/discovery-105-d1.png)
 
-![Trinn 102](../../studio/guides/lessons/cad/discovery-102.png)
+![Trinn 105](../../studio/guides/lessons/cad/discovery-105.png)
 
 ## Sluttkontroll
 
-### Trinn 103
+### Trinn 106
 
-1. For bare basen avslutter du med disse kontrollene.
+1. La tilbehøret sitte på selv om det er skjult her.
 2. Sjekk B til venstre og C til høyre sett bakfra.
-3. Drei hjulene for hånd og sjekk at kulen ruller.
+3. Sammenlign avstand med trinn 93 og to fargesensorer med trinn 105.
 
-![Trinn 103](../../studio/guides/lessons/cad/discovery-103.png)
+![Trinn 106](../../studio/guides/lessons/cad/discovery-106.png)
 
-### Trinn 104
+### Trinn 107
 
-1. Her ser du undersiden med alt utstyret.
-2. Sjekk at dekkene går klar av den hvite bjelken, sensorene og kablene.
-3. Linsene skal være over gulvet.
+1. Etter at tilbehøret er montert, drei hvert hjul en hel runde og rull kulen.
+2. Sjekk at begge dekk går klar av den hvite bjelken, sensorene og kablene.
+3. Hold linser og kabler over gulvet.
 
-![Trinn 104](../../studio/guides/lessons/cad/discovery-104.png)
+![Trinn 107](../../studio/guides/lessons/cad/discovery-107.png)
 
-### Trinn 105
+### Trinn 108
 
 1. Med to fargesensorer og alt tilbehør blir det 146 deler, eller 152 med montert, frakoblet trykksensor.
 2. Hold kabelløkker unna tannhjul, knapper og skjerm.
 3. For kjøring bruker du hjul på 56 mm og omtrent 118 mm mellom dekksentrene.
 
-![Trinn 105](../../studio/guides/lessons/cad/discovery-105.png)
+![Trinn 108](../../studio/guides/lessons/cad/discovery-108.png)

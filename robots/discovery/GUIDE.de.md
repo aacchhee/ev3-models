@@ -19,8 +19,8 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 - [1 · Motorrahmen und Kugelrolle](#schritt-1)
 - [25 · Stein und Räder](#schritt-25)
 - [56 · Vorderes Werkzeug und Berührungssensor](#schritt-56)
-- [78 · Gyrosensor und Frontsensoren](#schritt-78)
-- [103 · Abschlusskontrolle](#schritt-103)
+- [81 · Gyrosensor und Frontsensoren](#schritt-81)
+- [106 · Abschlusskontrolle](#schritt-106)
 
 ## Motorrahmen und Kugelrolle
 
@@ -85,7 +85,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 1. Drehe die Motoren um.
 2. Schiebe die 9L-Achse durch beide erhöhten Kreuzlöcher.
-3. Lass auf jeder Seite eine Noppenlänge frei.
+3. Zentriere sie mit etwa einer Noppenlänge (7–9 mm) Überstand auf jeder Seite.
 
 ![Schritt 6](../../studio/guides/lessons/cad/discovery-6-d1.png)
 
@@ -460,8 +460,8 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 ### Schritt 48
 
 1. Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.
-2. Lass an der Buchse ein wenig Spiel.
-3. Drehe das Rad und prüfe, ob es schleift.
+2. Ziehe das Rad leicht zurück, bis zwischen Buchse und 5L-Balken ein schmaler Spalt bleibt.
+3. Prüfe, ob das Rad etwas Spiel hat und frei läuft.
 
 ![Schritt 48](../../studio/guides/lessons/cad/discovery-48-d1.png)
 
@@ -513,8 +513,8 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 ### Schritt 53
 
 1. Führe die Achse durch das vierte Loch von oben ins mittlere Kreuz der roten Nabe.
-2. Lass an der Buchse ein wenig Spiel.
-3. Drehe das Rad und prüfe, ob es schleift.
+2. Ziehe das Rad leicht zurück, bis zwischen Buchse und 5L-Balken ein schmaler Spalt bleibt.
+3. Prüfe, ob das Rad etwas Spiel hat und frei läuft.
 
 ![Schritt 53](../../studio/guides/lessons/cad/discovery-53-d1.png)
 
@@ -534,8 +534,8 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 ### Schritt 55
 
 1. Verbinde den linken Motor mit B und den rechten mit C.
-2. Grundmodell (92 Teile) weiter mit Schritt 103. Kabel zählen extra.
-3. Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83.
+2. Für die Basis (92 Teile ohne Kabel) gehe zu Schritt 106.
+3. Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 86.
 
 ![Schritt 55](../../studio/guides/lessons/cad/discovery-55.png)
 
@@ -545,7 +545,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 <img src="trays/medium-motor.png" alt="1× 99455, 4× 43093" width="212">
 
-1. Ohne vorderes Werkzeug und Berührungssensor gehe zu Schritt 78.
+1. Ohne vorderes Werkzeug und Berührungssensor gehe zu Schritt 81.
 2. Lege den mittleren Motor mit den Laschen nach oben auf den Tisch.
 3. Drücke die runden Enden in die Löcher neben der roten Nabe.
 
@@ -656,43 +656,37 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 ### Schritt 67
 
-<img src="trays/gear-shaft.png" alt="1× 32072, 2× 6590, 1× 60485 (9)" width="318">
+<img src="trays/gear-wheel.png" alt="1× 32072" width="106">
 
-1. Schiebe die 9L-Achse im Bild von links durch einen Winkel.
-2. Fädle das Nockenrad und zwei Buchsen vor dem zweiten Winkel auf.
-3. Verzahne die Räder und zentriere die Achse.
-
-![Schritt 67](../../studio/guides/lessons/cad/discovery-67-d1.png)
-
-![Schritt 67](../../studio/guides/lessons/cad/discovery-67-d2.png)
-
-![Schritt 67](../../studio/guides/lessons/cad/discovery-67-d3.png)
+1. Halte das zweite Nockenrad an den im Bild linken Winkel.
+2. Verzahne die Räder und richte die Achslöcher aus.
 
 ![Schritt 67](../../studio/guides/lessons/cad/discovery-67.png)
 
 ### Schritt 68
 
-<img src="trays/outside-bushes.png" alt="2× 6590" width="106">
+<img src="trays/gear-shaft.png" alt="1× 60485 (9)" width="106">
 
-1. Stecke die äußeren Buchsen auf und lasse an beiden Enden eine Noppenlänge frei.
-2. Drehe die Achse vorsichtig und prüfe beide Räder auf gemeinsamen Lauf.
+1. Schiebe die 9L-Achse im Bild von links durch den Winkel und das Nockenrad.
+2. Halte an, wenn die Spitze mit der anderen Radseite bündig ist.
+
+![Schritt 68](../../studio/guides/lessons/cad/discovery-68-d1.png)
 
 ![Schritt 68](../../studio/guides/lessons/cad/discovery-68.png)
 
 ### Schritt 69
 
-<img src="trays/prewire.png" alt="1× 25 cm" width="106">
+<img src="trays/gear-bushes.png" alt="2× 6590" width="106">
 
-1. Stecke vor dem Anbau ein 25 cm langes Kabel in den Motor.
-2. Führe den freien Stecker durch den aufrechten Rahmen zur USB-Seite hinaus.
+1. Halte die beiden Buchsen nebeneinander zwischen Rad und zweitem Winkel.
+2. Richte beide Kreuzlöcher an der Achsspitze aus.
 
 ![Schritt 69](../../studio/guides/lessons/cad/discovery-69.png)
 
 ### Schritt 70
 
-1. Schiebe beide Achsen beim Einsetzen des Motors durch die T-Balken.
-2. Drücke beide schwarzen Stifte über dem weißen Balken ein.
-3. Ziehe dabei das Kabel nach.
+1. Schiebe die Achse durch beide Buchsen und den zweiten Winkel.
+2. Zentriere sie mit zwei Noppenlängen Überstand auf jeder Seite.
 
 ![Schritt 70](../../studio/guides/lessons/cad/discovery-70-d1.png)
 
@@ -700,122 +694,124 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 ### Schritt 71
 
-1. Führe das Kabel über dem Reifen zu A.
-2. Ohne Berührungssensor wie bei der Version mit zwei Farbsensoren gehe zu Schritt 78.
+<img src="trays/outside-bushes.png" alt="2× 6590" width="106">
+
+1. Stecke die äußeren Buchsen auf und lasse an beiden Enden eine Noppenlänge frei.
+2. Drehe die Achse vorsichtig und prüfe beide Räder auf gemeinsamen Lauf.
 
 ![Schritt 71](../../studio/guides/lessons/cad/discovery-71.png)
 
 ### Schritt 72
 
-<img src="trays/touch-axle.png" alt="1× 95648, 1× 4519 (3)" width="212">
+<img src="trays/prewire.png" alt="1× 25 cm" width="106">
 
-1. Zentriere auf dem Tisch eine 3L-Achse im Berührungssensor, der Knopf zeigt nach vorn.
-
-![Schritt 72](../../studio/guides/lessons/cad/discovery-72-d1.png)
+1. Stecke vor dem Anbau ein 25 cm langes Kabel in den Motor.
+2. Halte den freien Stecker am aufrechten Rahmen bereit.
 
 ![Schritt 72](../../studio/guides/lessons/cad/discovery-72.png)
 
 ### Schritt 73
+
+1. Führe den Stecker durch die Mitte des aufrechten Rahmens zur USB-Seite hinaus.
+2. Ziehe das Kabel nach, während beide Achsen in die T-Balken gleiten.
+3. Drücke beide schwarzen Stifte über dem weißen Balken ein.
+
+![Schritt 73](../../studio/guides/lessons/cad/discovery-73-d1.png)
+
+![Schritt 73](../../studio/guides/lessons/cad/discovery-73.png)
+
+### Schritt 74
+
+1. Führe das Kabel über dem Reifen zu A.
+2. Ohne Berührungssensor wie bei der Version mit zwei Farbsensoren gehe zu Schritt 81.
+
+![Schritt 74](../../studio/guides/lessons/cad/discovery-74.png)
+
+### Schritt 75
+
+<img src="trays/touch-axle.png" alt="1× 95648, 1× 4519 (3)" width="212">
+
+1. Zentriere auf dem Tisch eine 3L-Achse im Berührungssensor, der Knopf zeigt nach vorn.
+
+![Schritt 75](../../studio/guides/lessons/cad/discovery-75-d1.png)
+
+![Schritt 75](../../studio/guides/lessons/cad/discovery-75.png)
+
+### Schritt 76
 
 <img src="trays/touch-ends.png" alt="2× 6536" width="106">
 
 1. Stecke die Kreuzlöcher auf beide Achsenden.
 2. Die runden Öffnungen zeigen nach vorn.
 
-![Schritt 73](../../studio/guides/lessons/cad/discovery-73.png)
+![Schritt 76](../../studio/guides/lessons/cad/discovery-76.png)
 
-### Schritt 74
+### Schritt 77
 
 <img src="trays/touch-plug.png" alt="1× 25 cm" width="106">
 
 1. Stecke vor der Montage ein 25 cm langes Kabel in den Berührungssensor.
 
-![Schritt 74](../../studio/guides/lessons/cad/discovery-74.png)
-
-### Schritt 75
-
-1. Senke beide Verbinder in die Öffnung des Rahmens.
-2. Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn.
-
-![Schritt 75](../../studio/guides/lessons/cad/discovery-75.png)
-
-### Schritt 76
-
-<img src="trays/touch-pins.png" alt="2× 2780" width="106">
-
-1. Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder.
-
-![Schritt 76](../../studio/guides/lessons/cad/discovery-76-d1.png)
-
-![Schritt 76](../../studio/guides/lessons/cad/discovery-76.png)
-
-### Schritt 77
-
-1. Lege das Kabel neben dem Stein zu Anschluss 1.
-2. Drücke den Knopf und lass ihn zurückfedern.
-
 ![Schritt 77](../../studio/guides/lessons/cad/discovery-77.png)
-
-## Gyrosensor und Frontsensoren
 
 ### Schritt 78
 
-<img src="trays/gyro-beam.png" alt="1× 32523, 2× 2780" width="212">
-
-1. Ohne Gyrosensor gehe zu Schritt 83.
-2. Setze auf dem Tisch schwarze Stifte von verschiedenen Seiten in den roten Balken.
-3. Lass ein Ende frei.
+1. Senke beide Verbinder in die Öffnung des Rahmens.
+2. Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn.
+3. Führe den freien Stecker auf der USB-Seite heraus.
 
 ![Schritt 78](../../studio/guides/lessons/cad/discovery-78.png)
 
 ### Schritt 79
 
-<img src="trays/gyro-holder.png" alt="1× 6558" width="106">
+<img src="trays/touch-pins.png" alt="2× 2780" width="106">
 
-1. Schiebe das lange Ende durch das freie Loch in Richtung der mittleren Stiftspitze.
+1. Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder.
+
+![Schritt 79](../../studio/guides/lessons/cad/discovery-79-d1.png)
 
 ![Schritt 79](../../studio/guides/lessons/cad/discovery-79.png)
 
 ### Schritt 80
+
+1. Lege das Kabel neben dem Stein zu Anschluss 1.
+2. Drücke den Knopf und lass ihn zurückfedern.
+
+![Schritt 80](../../studio/guides/lessons/cad/discovery-80.png)
+
+## Gyrosensor und Frontsensoren
+
+### Schritt 81
+
+<img src="trays/gyro-beam.png" alt="1× 32523, 2× 2780" width="212">
+
+1. Ohne Gyrosensor gehe zu Schritt 86.
+2. Setze auf dem Tisch schwarze Stifte von verschiedenen Seiten in den roten Balken.
+3. Lass ein Ende frei.
+
+![Schritt 81](../../studio/guides/lessons/cad/discovery-81.png)
+
+### Schritt 82
+
+<img src="trays/gyro-holder.png" alt="1× 6558" width="106">
+
+1. Schiebe das lange Ende durch das freie Loch in Richtung der mittleren Stiftspitze.
+
+![Schritt 82](../../studio/guides/lessons/cad/discovery-82.png)
+
+### Schritt 83
 
 <img src="trays/gyro-body.png" alt="1× 99380" width="106">
 
 1. Drücke den Gyrosensor auf das kurze blaue Ende und den äußeren Stift.
 2. Die Pfeile zeigen nach oben und die Buchse zur Kugelrolle.
 
-![Schritt 80](../../studio/guides/lessons/cad/discovery-80.png)
-
-### Schritt 81
-
-1. Drücke beide Stifte neben der hinteren Stütze in die obere Reihe auf der Lautsprecherseite.
-2. Das Werkzeug ist hier ausgeblendet.
-
-![Schritt 81](../../studio/guides/lessons/cad/discovery-81-d1.png)
-
-![Schritt 81](../../studio/guides/lessons/cad/discovery-81.png)
-
-### Schritt 82
-
-<img src="trays/gyro-cable.png" alt="1× 25 cm" width="106">
-
-1. Lege ein 25 cm langes Kabel hinten in einer Schlaufe zu Anschluss 2.
-2. Halte Abstand zur Kugelrolle.
-
-![Schritt 82](../../studio/guides/lessons/cad/discovery-82.png)
-
-### Schritt 83
-
-1. Bei der Montage des Abstandssensors sind Werkzeug und Gyrosensor ausgeblendet.
-2. Für Farbsensoren ohne Abstandssensor gehe zu Schritt 91.
-3. Ohne weitere Sensoren gehe zu Schritt 103.
-
 ![Schritt 83](../../studio/guides/lessons/cad/discovery-83.png)
 
 ### Schritt 84
 
-<img src="trays/range-axle.png" alt="1× 95652, 1× 4519 (3)" width="212">
-
-1. Zentriere auf dem Tisch eine 3L-Achse über dem Ultraschallsensor mit den Augen nach vorn.
+1. Drücke beide Stifte neben der hinteren Stütze in die obere Reihe auf der Lautsprecherseite.
+2. Das Werkzeug ist hier ausgeblendet.
 
 ![Schritt 84](../../studio/guides/lessons/cad/discovery-84-d1.png)
 
@@ -823,157 +819,186 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 ### Schritt 85
 
+<img src="trays/gyro-cable.png" alt="1× 25 cm" width="106">
+
+1. Lege ein 25 cm langes Kabel hinten in einer Schlaufe zu Anschluss 2.
+2. Lege die Schlaufe auf der Lautsprecherseite dicht an den Stein, weg von der Kugelrolle.
+
+![Schritt 85](../../studio/guides/lessons/cad/discovery-85.png)
+
+### Schritt 86
+
+1. Bei der Montage des Abstandssensors sind Werkzeug und Gyrosensor ausgeblendet.
+2. Für Farbsensoren ohne Abstandssensor gehe zu Schritt 94.
+3. Ohne weitere Sensoren gehe zu Schritt 106.
+
+![Schritt 86](../../studio/guides/lessons/cad/discovery-86.png)
+
+### Schritt 87
+
+<img src="trays/range-axle.png" alt="1× 95652, 1× 4519 (3)" width="212">
+
+1. Zentriere auf dem Tisch eine 3L-Achse über dem Ultraschallsensor mit den Augen nach vorn.
+
+![Schritt 87](../../studio/guides/lessons/cad/discovery-87-d1.png)
+
+![Schritt 87](../../studio/guides/lessons/cad/discovery-87.png)
+
+### Schritt 88
+
 <img src="trays/range-ends.png" alt="2× 6536" width="106">
 
 1. Stecke die Kreuzlöcher auf beide Achsenden.
 2. Die runden Öffnungen zeigen nach vorn.
 
-![Schritt 85](../../studio/guides/lessons/cad/discovery-85.png)
+![Schritt 88](../../studio/guides/lessons/cad/discovery-88.png)
 
-### Schritt 86
+### Schritt 89
 
 <img src="trays/range-pins.png" alt="2× 6558" width="106">
 
 1. Schiebe die langen blauen Enden durch die Verbinder.
 2. Auf jeder Seite steht eine Noppenlänge heraus.
 
-![Schritt 86](../../studio/guides/lessons/cad/discovery-86.png)
+![Schritt 89](../../studio/guides/lessons/cad/discovery-89.png)
 
-### Schritt 87
+### Schritt 90
 
 <img src="trays/range-bar.png" alt="1× 32523" width="106">
 
 1. Drücke den Dreilochbalken vorn auf die kurzen Enden.
 
-![Schritt 87](../../studio/guides/lessons/cad/discovery-87.png)
+![Schritt 90](../../studio/guides/lessons/cad/discovery-90.png)
 
-### Schritt 88
+### Schritt 91
 
 <img src="trays/range-plug.png" alt="1× 50 cm" width="106">
 
 1. Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.
 
-![Schritt 88](../../studio/guides/lessons/cad/discovery-88.png)
+![Schritt 91](../../studio/guides/lessons/cad/discovery-91.png)
 
-### Schritt 89
+### Schritt 92
 
-1. Führe das Kabel zwischen den Motoren nach hinten.
+1. Führe den Stecker zwischen den Motoren hindurch und ziehe ihn unten auf der USB-Seite heraus.
 2. Drücke die Stifte in Loch 7 und 9 des weißen Balkens.
 3. Die Augen zeigen darunter nach vorn.
 
-![Schritt 89](../../studio/guides/lessons/cad/discovery-89.png)
+![Schritt 92](../../studio/guides/lessons/cad/discovery-92-d1.png)
 
-### Schritt 90
+![Schritt 92](../../studio/guides/lessons/cad/discovery-92.png)
 
-1. Lege das Kabel zwischen den Motoren zu Anschluss 4.
-2. Halte die Schlaufe von Kugelrolle und Boden fern.
-3. Nur für Abstand gehe zu Schritt 103.
+### Schritt 93
 
-![Schritt 90](../../studio/guides/lessons/cad/discovery-90-d1.png)
+1. Ziehe das Kabel hoch und stecke es in Anschluss 4.
+2. Schiebe die Schlaufe hinter Kabel B, weg von Kugelrolle und Boden.
+3. Nur für Abstand gehe zu Schritt 106.
 
-![Schritt 90](../../studio/guides/lessons/cad/discovery-90.png)
+![Schritt 93](../../studio/guides/lessons/cad/discovery-93-d1.png)
 
-### Schritt 91
+![Schritt 93](../../studio/guides/lessons/cad/discovery-93.png)
+
+### Schritt 94
 
 <img src="trays/colour-right-axle.png" alt="1× 95650, 1× 4519 (3)" width="212">
 
 1. Zentriere auf dem Tisch eine 3L-Achse im Farbsensor.
 2. Die Linse zeigt nach unten, die Buchse nach oben.
 
-![Schritt 91](../../studio/guides/lessons/cad/discovery-91-d1.png)
+![Schritt 94](../../studio/guides/lessons/cad/discovery-94-d1.png)
 
-![Schritt 91](../../studio/guides/lessons/cad/discovery-91.png)
+![Schritt 94](../../studio/guides/lessons/cad/discovery-94.png)
 
-### Schritt 92
+### Schritt 95
 
 <img src="trays/colour-right-ends.png" alt="2× 42003" width="106">
 
 1. Stecke die Kreuzlöcher auf beide Achsenden.
 2. Die runden Öffnungen zeigen nach vorn.
 
-![Schritt 92](../../studio/guides/lessons/cad/discovery-92.png)
+![Schritt 95](../../studio/guides/lessons/cad/discovery-95.png)
 
-### Schritt 93
+### Schritt 96
 
 <img src="trays/colour-right-pins.png" alt="2× 6558" width="106">
 
 1. Schiebe die langen blauen Enden durch die Verbinder.
 2. Auf jeder Seite steht eine Noppenlänge heraus.
 
-![Schritt 93](../../studio/guides/lessons/cad/discovery-93.png)
+![Schritt 96](../../studio/guides/lessons/cad/discovery-96.png)
 
-### Schritt 94
+### Schritt 97
 
 <img src="trays/colour-right-bar.png" alt="1× 32523" width="106">
 
 1. Drücke den Dreilochbalken vorn auf die kurzen Enden.
 
-![Schritt 94](../../studio/guides/lessons/cad/discovery-94.png)
+![Schritt 97](../../studio/guides/lessons/cad/discovery-97.png)
 
-### Schritt 95
+### Schritt 98
 
 1. Von hinten gesehen sitzt der Sensor rechts am weißen Balken auf der Lautsprecherseite.
 2. Nimm das erste und dritte Loch vom Ende.
 3. Der Abstandssensor ist ausgeblendet.
 
-![Schritt 95](../../studio/guides/lessons/cad/discovery-95.png)
+![Schritt 98](../../studio/guides/lessons/cad/discovery-98.png)
 
-### Schritt 96
+### Schritt 99
 
 <img src="trays/colour-right-cable.png" alt="1× 25 cm" width="106">
 
 1. Verbinde den rechten Sensor über dem Reifen mit einem 25 cm langen Kabel mit Anschluss 3.
-2. Mit einem Farbsensor (145 Teile mit allem Zubehör) gehe zu Schritt 103.
+2. Mit einem Farbsensor (145 Teile mit allem Zubehör) gehe zu Schritt 106.
 3. Für zwei Farbsensoren ziehe das Kabel des Berührungssensors an beiden Enden ab, falls vorhanden.
 
-![Schritt 96](../../studio/guides/lessons/cad/discovery-96.png)
+![Schritt 99](../../studio/guides/lessons/cad/discovery-99.png)
 
-### Schritt 97
+### Schritt 100
 
 <img src="trays/colour-left-axle.png" alt="1× 95650, 1× 4519 (3)" width="212">
 
 1. Für zwei Farbsensoren brauchst du einen weiteren EV3-Farbsensor aus einem zweiten 45544 oder einem Heimset 31313.
 2. Zentriere die 3L-Achse wie zuvor, Linse nach unten.
 
-![Schritt 97](../../studio/guides/lessons/cad/discovery-97-d1.png)
+![Schritt 100](../../studio/guides/lessons/cad/discovery-100-d1.png)
 
-![Schritt 97](../../studio/guides/lessons/cad/discovery-97.png)
+![Schritt 100](../../studio/guides/lessons/cad/discovery-100.png)
 
-### Schritt 98
+### Schritt 101
 
 <img src="trays/colour-left-ends.png" alt="2× 42003" width="106">
 
 1. Stecke die Kreuzlöcher auf beide Achsenden.
 2. Die runden Öffnungen zeigen nach vorn.
 
-![Schritt 98](../../studio/guides/lessons/cad/discovery-98.png)
+![Schritt 101](../../studio/guides/lessons/cad/discovery-101.png)
 
-### Schritt 99
+### Schritt 102
 
 <img src="trays/colour-left-pins.png" alt="2× 6558" width="106">
 
 1. Schiebe die langen blauen Enden durch die Verbinder.
 2. Auf jeder Seite steht eine Noppenlänge heraus.
 
-![Schritt 99](../../studio/guides/lessons/cad/discovery-99.png)
+![Schritt 102](../../studio/guides/lessons/cad/discovery-102.png)
 
-### Schritt 100
+### Schritt 103
 
 <img src="trays/colour-left-bar.png" alt="1× 32523" width="106">
 
 1. Drücke den Dreilochbalken vorn auf die kurzen Enden.
 
-![Schritt 100](../../studio/guides/lessons/cad/discovery-100.png)
+![Schritt 103](../../studio/guides/lessons/cad/discovery-103.png)
 
-### Schritt 101
+### Schritt 104
 
 1. Setze von hinten gesehen den zweiten Sensor links an der USB-Seite ein.
 2. Nimm das erste und dritte Loch von diesem Ende.
 3. Beide Linsen zeigen nach unten.
 
-![Schritt 101](../../studio/guides/lessons/cad/discovery-101.png)
+![Schritt 104](../../studio/guides/lessons/cad/discovery-104.png)
 
-### Schritt 102
+### Schritt 105
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
@@ -981,32 +1006,32 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 2. Führe ein 25 cm langes Kabel vom linken Sensor über den Reifen zu Anschluss 1.
 3. Lass den rechten Sensor an 3 und den Berührungssensor ausgesteckt.
 
-![Schritt 102](../../studio/guides/lessons/cad/discovery-102-d1.png)
+![Schritt 105](../../studio/guides/lessons/cad/discovery-105-d1.png)
 
-![Schritt 102](../../studio/guides/lessons/cad/discovery-102.png)
+![Schritt 105](../../studio/guides/lessons/cad/discovery-105.png)
 
 ## Abschlusskontrolle
 
-### Schritt 103
+### Schritt 106
 
-1. Bei der Basis allein schließe mit diesen Prüfungen ab.
-2. Prüfe von hinten B links und C rechts.
-3. Drehe beide Räder von Hand und prüfe, ob die Kugel rollt.
+1. Lass die Anbauten montiert, auch wenn sie hier ausgeblendet sind.
+2. Prüfe von hinten gesehen B links und C rechts.
+3. Vergleiche die Abstandsvariante mit Schritt 93 und zwei Farbsensoren mit Schritt 105.
 
-![Schritt 103](../../studio/guides/lessons/cad/discovery-103.png)
+![Schritt 106](../../studio/guides/lessons/cad/discovery-106.png)
 
-### Schritt 104
+### Schritt 107
 
-1. Hier siehst du die Unterseite mit allen Anbauten.
-2. Prüfe, ob die Reifen frei von weißem Balken, Sensoren und Kabeln laufen.
-3. Die Linsen müssen über dem Boden bleiben.
+1. Drehe nach der Montage des Zubehörs jedes Rad einmal ganz herum und rolle die Kugel.
+2. Prüfe, ob beide Reifen frei an weißem Balken, Sensoren und Kabeln vorbeilaufen.
+3. Halte Linsen und Kabel vom Boden fern.
 
-![Schritt 104](../../studio/guides/lessons/cad/discovery-104.png)
+![Schritt 107](../../studio/guides/lessons/cad/discovery-107.png)
 
-### Schritt 105
+### Schritt 108
 
 1. Mit zwei Farbsensoren und allem Zubehör sind es 146 Teile, mit montiertem, ausgestecktem Berührungssensor 152.
 2. Halte Kabelschlaufen von Zahnrädern, Tasten und Bildschirm fern.
 3. Verwende zum Fahren 56 mm Raddurchmesser und etwa 118 mm Spurweite.
 
-![Schritt 105](../../studio/guides/lessons/cad/discovery-105.png)
+![Schritt 108](../../studio/guides/lessons/cad/discovery-108.png)

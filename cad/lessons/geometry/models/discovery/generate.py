@@ -66,8 +66,6 @@ def plate_index():
         views = []
         if key in plan['comparisons']:
             views.append('complete')
-        if key in plan['preparation']:
-            views.append('preparation')
         if key in plan['otherEyes']:
             views.append('reverse')
         if key in plan['details']:

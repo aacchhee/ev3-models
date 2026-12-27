@@ -93,3 +93,54 @@ class DiscoveryBuild(TestCase):
             types.update({'left':'color'} if suffix=='-dual' else {'touch':'touch'})
             self.assertEqual({routes[k]['port']:v for k,v in types.items()}, profile['ports'])
             self.assertEqual(Counter(routes[k]['cm'] for k in types), {25:4,35:2,50:1})
+
+    def test_gear_shaft_stops_before_inner_bushes(self):
+        steps = self.plan['steps']
+        first = next(i for i, s in enumerate(steps) if s['id']=='gear-wheel')
+        names = ('gear-wheel','gear-shaft','gear-bushes','gear-seat','outside-bushes')
+        self.assertEqual([s['id'] for s in steps[first:first+5]], list(names))
+        self.assertEqual([s['refs'] for s in steps[first:first+5]],
+                         [[54], [51], [53,52], [], [55,50]])
+        stages = self.plan['shaftStages']
+        offset = stages['gear-shaft']['end']
+        self.assertEqual(offset, stages['gear-bushes']['held'])
+        self.assertEqual(offset, stages['gear-seat']['push'])
+        self.assertEqual(offset, self.plan['details']['gear-shaft']['offset'])
+        self.assertEqual(stages['gear-shaft']['supports'], [48,54])
+        self.assertEqual(stages['gear-seat']['supports'], [53,52,32])
+        # The first stroke ends at the wheel's far face. The second leaves
+        # two studs outside each of the two angle blocks before capping.
+        def x(k):
+            return float(self.parts[k].split()[2])
+        tip = x(51) + 90 + offset[0]
+        self.assertAlmostEqual(tip, x(54) + 10)
+        self.assertAlmostEqual(tip, x(53) - 10)
+        self.assertAlmostEqual(x(48) - 10 - (x(51) - 90), 40)
+        self.assertAlmostEqual(x(51) + 90 - (x(32) + 10), 40)
+
+    def test_cable_plugs_move_with_modules(self):
+        steps = {s['id']: s for s in self.plan['steps']}
+        routes = self.plan['routes']
+        for mount, lead in [('fit-module','A'), ('touch','touch'), ('range','range')]:
+            step = steps[mount]
+            group, shift = step['pull'][0]
+            self.assertEqual(group, step['join'])
+            route, = step['routes']
+            before = routes[route]
+            after = routes[lead]
+            self.assertEqual(before['points'][0], [a+b for a,b in zip(after['points'][0],shift)])
+            self.assertEqual((before['cm'],before['port']), (after['cm'],after['port']))
+        self.assertIn('touchLoose', steps['touch-pins']['routes'])
+        self.assertCountEqual(steps['check-under']['routes'], steps['check-top']['routes'])
+
+    def test_translated_jump_targets(self):
+        positions = {s['id']: n for n,s in enumerate(self.plan['steps'],1)}
+        jumps = {'base': ('final','choose'), 'medium-motor': ('gyro-beam',),
+                 'tool-cable': ('gyro-beam',), 'gyro-beam': ('choose',),
+                 'choose': ('colour-right-axle','final'), 'range-cable': ('final',),
+                 'colour-right-cable': ('final',), 'final': ('range-cable','colour-left-cable')}
+        for name, targets in jumps.items():
+            for actions, word in zip(self.plan['steps'][positions[name]-1]['text'],
+                                     ('step','trinn','шаг(?:у|ом)?','Schritt')):
+                for target in targets:
+                    self.assertRegex(' '.join(actions), rf'{word} {positions[target]}\b')
