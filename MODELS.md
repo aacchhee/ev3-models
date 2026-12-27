@@ -96,8 +96,9 @@ The [five lessons](examples/core.py) use these starting assumptions.
   At step 122, while the crank is exposed and disconnected, turn it
   halfway towards the yellow bushes and back down. After assembly, keep
   hands out of the mechanism. With power off, verify the cam points down
-  and roll the empty carriage by hand as in steps 235 and 238. Stop at
-  the first switch click or the 3 mm limit in step 233. Without a click,
+  and roll the empty carriage by hand as in steps 237 and 240. Stop at
+  the first switch click or when the horizontal distance between the two
+  marked centres reaches 10 mm (step 235), whichever comes first. Without a click,
   leave the power off and check the linkage.
   The nominal conveyor offsets from that click are 18°, 162°, 306° and
   450° (6 mm initial offset, then 48 mm per bin at 120 mm per turn).

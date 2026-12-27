@@ -169,6 +169,46 @@ def underpass(parts):
     for i in ties:
         x,y=point(parts[i][2][:3,3])
         ring(d,(x,y),48,ORANGE)
-    x,y=point([0,78,-10])
-    arrow(d,x,y+107,0,-100)
+    return view
+
+
+def wrap(parts, number):
+    """Engage the straight run, then roll five pitches to the top of the wheel."""
+    from fitting import around
+    out=Image.new('RGB',(1500,1220),'white')
+    d=ImageDraw.Draw(out)
+    d.text((36,22),str(number),font=draw.F(84),fill=draw.DARK)
+    for n,degrees in enumerate((0,180)):
+        items=pose(parts,[75,79,121,190,191],highlight=[121])
+        for i in range(363,388):
+            m=around(i,degrees)
+            if n==0:
+                m[1,3]+=16
+            items.append((*parts[i][:2],m,True))
+        view,point=panel(items,[0,0,1],[285,-9,0],2.66,672,560)
+        ink=ImageDraw.Draw(view)
+        ring(ink,point((m@np.array([0.,0.,-30.,1.]))[:3]),42,ORANGE)
+        x,y=point([300,0,0])
+        if n:
+            ink.arc((x-226,y-226,x+226,y+226),88,229,fill=draw.GREEN,width=11)
+            ink.polygon([(x-112,y-197),(x-159,y-190),(x-139,y-158)],fill=draw.GREEN)
+        else:
+            for px in [x+123,x+299]:
+                arrow(ink,px,553,0,-69)
+        out.paste(view,(51+n*726,111))
+    d.line([(750,111),(750,679)],fill=(120,200,165),width=4)
+    out.paste(turn(parts),(60,714))
+    d.rounded_rectangle((55,709,1445,1193),14,outline=(120,200,165),width=4)
+    return out
+
+
+def last_gap(parts):
+    """After the four-link turn only one space remains, at the upper teeth."""
+    ids=[144,356,357,*range(359,365)]
+    items=pose(parts,ids,highlight=range(359,363))
+    view,point=panel(items,[0,.14,1],[-290,0,0],3.1,692,432)
+    d=ImageDraw.Draw(view)
+    ring(d,point(parts[359][2][:3,3]),34,ORANGE)
+    end=parts[357][2]@np.array([0,0,-30,1])
+    ring(d,point(end[:3]),34,draw.GREEN)
     return view

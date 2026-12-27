@@ -73,6 +73,44 @@ def joint_seats():
     print('Verified ten axle tips in 32054 stops and two swivel pin seats in 87082')
 
 
+def drawing_depths():
+    """Compare the section planes and visible ruler marks to the actual LDraw bores."""
+    import numpy as np
+    from assembly import lib, reference, placed
+    plan, lines, _ = load(HERE)
+    parts = {i:reference(row.split()) for i,row in lines.items()}
+    steps = {s['id']:s for s in plan['steps']}
+
+    def position(i, basis, hole=None):
+        name,mat = parts[i]
+        ends = lib.pin_axis(name) if hole is None else lib.holes(name)[hole]
+        return placed(np.array(ends),np.linalg.inv(parts[basis][1])@mat)
+
+    def check(actual, expected, key):
+        if not np.allclose(actual,expected,atol=.002):
+            raise ValueError((key,actual,expected))
+
+    for key,pin,panel in [('panel-18',336,339),('panel-17',341,344)]:
+        (ids,pull), = steps[key]['pull']
+        check(ids,[panel],key)
+        check(parts[pin][1][:3,:3].T@pull,[35,0,0],key)
+        bore = position(panel,pin,4)
+        check(bore,[[10,0,0],[30,0,0]],key)
+        shoulder = max(position(pin+1,pin,0)[:,0])
+        tip = max(position(pin,pin)[:,0])
+        start = bore[0,0]+np.linalg.norm(pull)
+        check([.4*(start-tip),.4*(start-shoulder)],[6,14],key)
+
+    check(position(200,199,0),[[20,0,0],[40,0,0]],'cam')
+    check(position(199,199),[[-39.5,0,0],[39.5,0,0]],'cam')
+    for shaft, z in [(310,0),(311,20),(312,60)]:
+        check(position(shaft,308),[[0,-49.5,z],[0,9.5,z]],'retainer')
+    check(position(308,308,3),[[0,-10,40],[0,10,40]],'empty hole')
+    check(position(256,256,0).mean(axis=0),[0,0,0],'ruler hole')
+    check(parts[256][1][0,3],parts[208][1][0,3],'foot and mount')
+    print('Cam, three slide axles, both 6 mm air gaps and 14 mm slides, ruler hole checked')
+
+
 def directions():
     """Check the side of each fixed pin collar and the named rocker holes."""
     import re
@@ -198,8 +236,14 @@ def drawings(model):
         summary.append(result)
     if len(parts)!=387 or len(data['steps'])!=len(frames) or set(plan['sourcePages'])!={s['id'] for s in plan['steps']}:
         raise ValueError('Check size and page map')
-    if any(not 3<=s['page']<=115 for s in data['steps']):
-        raise ValueError('Page outside the source manual')
+    for frame, row in zip(frames, data['steps'], strict=True):
+        key = frame.step['id']
+        pages = [row['page'], *row.get('extraPages', [])]
+        if len(set(pages)) != len(pages) or any(not 3<=i<=115 for i in pages):
+            raise ValueError(('Check pages',key,pages))
+    if plan['extraPages'] != {'drive-rollers-outer':[21],'return-rollers-outer':[46],
+                              'seat-hinges':[69,72]}:
+        raise ValueError('Check merged source references')
     if set(plan['sections'])-{f.step['id'] for f in frames}:
         raise ValueError('Orphan section')
     for f in frames:
@@ -302,6 +346,7 @@ if __name__ == '__main__':
     subprocess.run([sys.executable, str(HERE/'illustrate.py'), '--check'], check=True)
     subprocess.run([sys.executable, str(HERE/'check_fit.py')], check=True)
     joint_seats()
+    drawing_depths()
     directions()
     model, ids = model_files()
     drawings(model)

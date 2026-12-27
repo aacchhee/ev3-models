@@ -11,19 +11,19 @@
  "optional": "",
  "designer": "LEGO Education",
  "credit": [
-  "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio adapted the order and wiring and added the calibration checks.",
-  "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio tilpasset rekkefølgen og kabelføringen og la til kalibreringskontrollene.",
-  "Исходная модель LEGO Education, © 2013 The LEGO Group. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Brick Studio изменила порядок сборки и прокладку кабелей и добавила проверки калибровки.",
-  "Originalentwurf von LEGO Education, © 2013 The LEGO Group. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat die Reihenfolge und die Kabelführung angepasst und die Kalibrierungsprüfungen ergänzt."
+  "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and cable paths and added the switch limits, cup positions, motor angles and return checks.",
+  "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio endret byggerekkefølgen og kabelføringen og la til stoppgrenser ved bryteren, koppplasseringer, motorvinkler og returkontroller.",
+  "Исходная модель LEGO Education, © 2013 The LEGO Group. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Brick Studio изменила порядок сборки и прокладку кабелей и добавила пределы хода у датчика касания, расположение чашек, углы поворота мотора и проверки возврата.",
+  "Originalentwurf von LEGO Education, © 2013 The LEGO Group. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat die Baureihenfolge und die Kabelführung geändert und die Stoppgrenzen am Taster, Schalenpositionen, Motorwinkel und Rückkehrtests ergänzt."
  ],
  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
  "boxed": true,
  "use": [
   [
-   "Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups for sorting.",
-   "Bruk ett LEGO Education EV3-grunnsett 45544 med oppladbart batteri. Finn fire lave kopper til sorteringen.",
-   "Возьмите базовый набор LEGO Education EV3 45544 с аккумулятором и четыре низкие чашки для сортировки.",
-   "Nimm ein LEGO Education EV3 Basis-Set 45544 mit Akku und vier flache Schalen zum Sortieren."
+   "Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups, each 40 mm in diameter.",
+   "Bruk ett LEGO Education EV3-grunnsett 45544 med oppladbart batteri. Finn fire lave kopper med diameter 40 mm.",
+   "Возьмите базовый набор LEGO Education EV3 45544 с аккумулятором и четыре низкие чашки диаметром 40 мм.",
+   "Nimm ein LEGO Education EV3 Basis-Set 45544 mit Akku und vier flache Schalen mit je 40 mm Durchmesser."
   ],
   [
    "The cups are separate. Keep the power off during assembly and hand checks.",
@@ -169,10 +169,10 @@
   },
   {
    "text": [
-    "Press the red and blue pins into the marked side holes.\nRaise the free arm.",
-    "Trykk den røde og den blå pinnen inn i de merkede sidehullene.\nLøft den frie armen.",
-    "Вставьте красный и синий штифты в отмеченные боковые отверстия.\nПоднимите свободное плечо.",
-    "Drücke den roten und den blauen Stift in die markierten Seitenlöcher.\nHebe den freien Arm an."
+    "Point the free end of the white arm upwards.\nPress the red and blue pins into the marked side holes.",
+    "La den frie enden av den hvite armen peke opp.\nTrykk den røde og den blå pinnen inn i de merkede sidehullene.",
+    "Направьте свободный конец белого рычага вверх.\nВставьте красный и синий штифты в отмеченные боковые отверстия.",
+    "Richte das freie Ende des weißen Arms nach oben.\nDrücke den roten und den blauen Stift in die markierten Seitenlöcher."
    ],
    "parts": "",
    "page": 5
@@ -199,10 +199,10 @@
   },
   {
    "text": [
-    "Press the red and blue pins into the marked side holes.\nRaise the free arm.",
-    "Trykk den røde og den blå pinnen inn i de merkede sidehullene.\nLøft den frie armen.",
-    "Вставьте красный и синий штифты в отмеченные боковые отверстия.\nПоднимите свободное плечо.",
-    "Drücke den roten und den blauen Stift in die markierten Seitenlöcher.\nHebe den freien Arm an."
+    "Point the free end of the white arm upwards.\nPress the red and blue pins into the marked side holes.",
+    "La den frie enden av den hvite armen peke opp.\nTrykk den røde og den blå pinnen inn i de merkede sidehullene.",
+    "Направьте свободный конец белого рычага вверх.\nВставьте красный и синий штифты в отмеченные боковые отверстия.",
+    "Richte das freie Ende des weißen Arms nach oben.\nDrücke den roten und den blauen Stift in die markierten Seitenlöcher."
    ],
    "parts": "",
    "page": 6
@@ -299,10 +299,10 @@
   },
   {
    "text": [
-    "Push the long pin through the bend and the axle through the short tip.\nLeave the axle flush outside, projecting inward.\nInsert the blue pin short end first.",
-    "Skyv den lange pinnen gjennom svingen og akselen gjennom den korte spissen.\nLa akselen flukte på utsiden og stikke ut innover.\nSett den blå pinnen inn med kortenden først.",
-    "Вставьте длинный штифт в сгиб, а ось в конец короткого плеча.\nОставьте ось заподлицо снаружи, выступом внутрь.\nВставьте синий штифт коротким концом вперёд.",
-    "Schiebe den langen Stift in den Knick und die Achse in die kurze Spitze.\nLass die Achse außen bündig und innen überstehen.\nStecke den blauen Stift mit dem kurzen Ende zuerst ein."
+    "Insert the short end of the long blue pin at the bend.\nFit the axle at the short tip, flush outside and sticking out inwards.",
+    "Sett kortenden av den lange blå pinnen inn i bøyen.\nSett akselen i enden av den korte armen, i flukt på utsiden og med den frie enden innover.",
+    "Вставьте длинный синий штифт коротким концом в сгиб.\nВставьте ось в конец короткого плеча вровень с внешней стороной, выступом внутрь.",
+    "Stecke das kurze Ende des langen blauen Stifts in den Knick.\nSetze die Achse am kurzen Arm außen bündig ein, sodass sie innen übersteht."
    ],
    "parts": "32271-71:1 6558-1:1 4519-71:1",
    "page": 14
@@ -329,10 +329,10 @@
   },
   {
    "text": [
-    "Push the long pin through the bend and the axle through the short tip.\nLeave the axle flush outside, projecting inward.\nInsert the blue pin short end first.",
-    "Skyv den lange pinnen gjennom svingen og akselen gjennom den korte spissen.\nLa akselen flukte på utsiden og stikke ut innover.\nSett den blå pinnen inn med kortenden først.",
-    "Вставьте длинный штифт в сгиб, а ось в конец короткого плеча.\nОставьте ось заподлицо снаружи, выступом внутрь.\nВставьте синий штифт коротким концом вперёд.",
-    "Schiebe den langen Stift in den Knick und die Achse in die kurze Spitze.\nLass die Achse außen bündig und innen überstehen.\nStecke den blauen Stift mit dem kurzen Ende zuerst ein."
+    "Insert the short end of the long blue pin at the bend.\nFit the axle at the short tip, flush outside and sticking out inwards.",
+    "Sett kortenden av den lange blå pinnen inn i bøyen.\nSett akselen i enden av den korte armen, i flukt på utsiden og med den frie enden innover.",
+    "Вставьте длинный синий штифт коротким концом в сгиб.\nВставьте ось в конец короткого плеча вровень с внешней стороной, выступом внутрь.",
+    "Stecke das kurze Ende des langen blauen Stifts in den Knick.\nSetze die Achse am kurzen Arm außen bündig ein, sodass sie innen übersteht."
    ],
    "parts": "32271-71:1 6558-1:1 4519-71:1",
    "page": 13
@@ -455,7 +455,10 @@
     "Schiebe das dunkle Zahnrad mit 24 Zähnen, das Kettenrad und das helle Zahnrad mit 16 Zähnen nacheinander auf.\nSchiebe alle drei Teile zusammen bis an die Schiene."
    ],
    "parts": "3648b-72:1 57519-0:1 94925-71:1",
-   "page": 20
+   "page": 20,
+   "extraPages": [
+    21
+   ]
   },
   {
    "text": [
@@ -739,10 +742,10 @@
   },
   {
    "text": [
-    "Thread the long axle through the end hole beside the touch sensor socket.\nStop when the short end is flush with the sensor casing.",
-    "Tre akselen gjennom endehullet ved kontakten på trykksensoren.\nStopp når kortenden ligger i flukt med sensorhuset.",
-    "Наденьте датчик касания на ось через крайнее отверстие у разъёма.\nКороткий конец должен быть вровень с корпусом датчика.",
-    "Schiebe den Berührungssensor über das Endloch an der Buchse auf die Achse.\nSchiebe das kurze Ende bündig zum Sensorgehäuse."
+    "Thread the long axle through the end hole beside the touch sensor socket.\nStop level with the outer side of the case, one stud beyond the lug.",
+    "Tre akselen gjennom endehullet ved kontakten på trykksensoren.\nStopp i flukt med utsiden av huset, én knott forbi festet.",
+    "Наденьте датчик касания на ось через крайнее отверстие у разъёма.\nОстановитесь вровень с боковой стенкой корпуса, на один модуль за ушком.",
+    "Schiebe den Berührungssensor über das Endloch an der Buchse auf die Achse.\nStoppe bündig mit der Gehäuseseite, eine Noppe hinter der Lasche."
    ],
    "parts": "3737-0:1 95648-15:1",
    "page": 38
@@ -885,7 +888,10 @@
     "Schiebe das dunkle Zahnrad mit 24 Zähnen, das Kettenrad und das helle Zahnrad mit 16 Zähnen nacheinander auf.\nSchiebe alle drei Teile zusammen bis an die Schiene."
    ],
    "parts": "3648b-72:1 57519-0:1 94925-71:1",
-   "page": 45
+   "page": 45,
+   "extraPages": [
+    46
+   ]
   },
   {
    "text": [
@@ -1079,10 +1085,10 @@
   },
   {
    "text": [
-    "Rest both ends level with the grey side of the new beam facing inwards.\nStart both red and all four black pins without pressing them home.\nGuide both axle tips between the black pins and press evenly.",
-    "Sett begge ender på et plant underlag med gråsiden av den nye bjelken innover.\nFør inn begge røde og alle fire svarte pinner et lite stykke.\nFør begge akselspissene mellom de svarte pinnene og trykk jevnt.",
-    "Поставьте оба конца на ровную поверхность, серой стороной новой балки внутрь.\nСлегка вставьте оба красных и все четыре чёрных штифта.\nНаправьте концы осей в отверстия между чёрными штифтами и прижмите равномерно.",
-    "Stelle beide Enden eben auf und richte die graue Seite des neuen Balkens nach innen.\nSetze beide roten und alle vier schwarzen Stifte locker an.\nFühre beide Achsspitzen zwischen die schwarzen Stifte und drücke gleichmäßig."
+    "Have a helper hold both ends level, grey side of the new beam inwards.\nStart both red and all four black pins without pressing them home.\nGuide both axle tips between the black pins and press evenly.",
+    "La en hjelper holde begge ender på samme høyde, med gråsiden av den nye bjelken innover.\nFør inn begge røde og alle fire svarte pinner et lite stykke.\nFør begge akselspissene mellom de svarte pinnene og trykk jevnt.",
+    "Пусть помощник держит оба конца на одном уровне, серой стороной новой балки внутрь.\nСлегка вставьте оба красных и все четыре чёрных штифта.\nНаправьте концы осей в отверстия между чёрными штифтами и прижмите равномерно.",
+    "Lass beide Enden auf gleicher Höhe halten, mit der grauen Balkenseite nach innen.\nSetze beide roten und alle vier schwarzen Stifte locker an.\nFühre beide Achsspitzen zwischen die schwarzen Stifte und drücke gleichmäßig."
    ],
    "parts": "",
    "page": 55
@@ -1169,10 +1175,10 @@
   },
   {
    "text": [
-    "Ask a helper to hold both ends of the frame upside down above the table.\nKeep the screen and switch off the table and support both leads.\nGuide the leads behind the feet and clear of both axle holes.",
-    "Be en hjelper holde begge ender av rammen opp ned over bordet.\nHold skjermen og bryteren over bordet og støtt begge kablene.\nFør kablene bak føttene og utenom begge akselhullene.",
-    "Попросите помощника держать раму за оба конца над столом ножками вверх.\nНе опирайтесь на экран и датчик, придерживайте оба провода.\nПроведите кабели за опорами, оставив свободными оба отверстия для осей.",
-    "Lass die umgedrehte Konstruktion an beiden Rahmenenden über dem Tisch halten.\nHalte Display und Taster vom Tisch fern und stütze beide Kabel.\nFühre die Kabel hinter die Füße und halte beide Achslöcher frei."
+    "Have a helper hold both ends upside down until the frame is locked in step 114.\nSupport both leads with the screen and switch clear of the table.\nGuide the leads behind the feet and clear of both axle holes.",
+    "La en hjelper holde begge ender opp ned til rammen er låst i trinn 114.\nStøtt begge kablene og hold skjermen og bryteren over bordet.\nFør kablene bak føttene og utenom begge akselhullene.",
+    "Попросите помощника держать раму за оба конца ножками вверх до закрепления в шаге 114.\nПоддерживайте оба кабеля, не опираясь экраном или датчиком касания на стол.\nПроведите кабели за опорами, оставив свободными оба отверстия для осей.",
+    "Lass die umgedrehte Konstruktion an beiden Enden festhalten, bis sie in Schritt 114 gesichert ist.\nStütze beide Kabel und halte Display und Taster vom Tisch fern.\nFühre die Kabel hinter die Füße und halte beide Achslöcher frei."
    ],
    "parts": "",
    "page": 59
@@ -1189,10 +1195,10 @@
   },
   {
    "text": [
-    "Use holes 3 and 6 on each foot, counting from the EV3 end.\nPass both axles through the long frame too.\nClose with the second strip.",
-    "Bruk hull 3 og 6 på hver fot, telt fra EV3-enden.\nFør begge akslene gjennom den lange rammen også.\nLukk med den andre listen.",
-    "Используйте отверстия 3 и 6 в каждой опоре, считая со стороны EV3.\nПроведите обе оси и через длинную рамку.\nЗакрепите второй планкой.",
-    "Nimm Loch 3 und 6 an jedem Fuß, vom EV3 aus gezählt.\nFühre beide Achsen auch durch den langen Rahmen.\nSetze den zweiten Streifen auf."
+    "Use holes 3 and 6 on each foot, counting from the EV3 end.\nPass both axles through the long frame too.\nFit the second strip before your helper lets go.",
+    "Bruk hull 3 og 6 på hver fot, telt fra EV3-enden.\nFør begge akslene gjennom den lange rammen også.\nSett på den andre listen før hjelperen slipper.",
+    "Используйте отверстия 3 и 6 в каждой опоре, считая со стороны EV3.\nПроведите обе оси и через длинную рамку.\nЗакрепите второй планкой, затем помощник может отпустить раму.",
+    "Nimm Loch 3 und 6 an jedem Fuß, vom EV3 aus gezählt.\nFühre beide Achsen auch durch den langen Rahmen.\nStecke den zweiten Streifen auf, bevor dein Helfer loslässt."
    ],
    "parts": "32449-0:1",
    "page": 60
@@ -1219,10 +1225,10 @@
   },
   {
    "text": [
-    "Centre the tan pin on the four-peg block.\nInsert each 3L pin long end first, up to the collar.",
-    "Sentrer den beige pinnen i klossen med fire tapper.\nSett hver 3L-pinne inn med langenden først helt til kragen.",
-    "Вставьте бежевый штифт по центру блока с четырьмя выступами.\nВставьте каждый штифт 3L длинным концом вперёд до упора буртика.",
-    "Setze den beigen Stift mittig in den Verbinder mit vier Zapfen.\nStecke jeden 3L-Stift mit dem langen Ende voran bis zum Kragen ein."
+    "Centre the tan 3L pin in the four-peg block, long end first up to the collar.",
+    "Sentrer den beige 3L-pinnen i klossen med fire tapper, med langenden først til kragen.",
+    "Вставьте бежевый штифт 3L по центру блока с четырьмя выступами длинным концом до буртика.",
+    "Stecke den beigen 3L-Stift mittig in den Verbinder mit vier Zapfen, langes Ende voran bis zum Kragen."
    ],
    "parts": "48989-71:1 32556-19:1",
    "page": 63
@@ -1289,10 +1295,10 @@
   },
   {
    "text": [
-    "Fit the blue pin at the bend and the grey pin in hole 3 from the long tip.\nInsert each 3L pin long end first, up to the collar.",
-    "Sett den blå pinnen i bøyen og den grå i hull 3 fra den lange spissen.\nSett hver 3L-pinne inn med langenden først helt til kragen.",
-    "Вставьте синий штифт в сгиб, а серый в отверстие 3 от длинного конца.\nВставьте каждый штифт 3L длинным концом вперёд до упора буртика.",
-    "Stecke den blauen Stift in den Knick und den grauen in Loch 3 vom langen Ende.\nStecke jeden 3L-Stift mit dem langen Ende voran bis zum Kragen ein."
+    "Fit the blue 3L pin at the bend, long end first up to the collar.\nFit the shorter grey pin in hole 3 from the long tip.",
+    "Sett den blå 3L-pinnen i bøyen, med langenden først til kragen.\nSett den kortere grå pinnen i hull 3 fra enden av den lange armen.",
+    "Вставьте синий штифт 3L в сгиб длинным концом до буртика.\nВставьте короткий серый штифт в отверстие 3 от конца длинного плеча.",
+    "Stecke den blauen 3L-Stift in den Knick, langes Ende voran bis zum Kragen.\nStecke den kürzeren grauen Stift in Loch 3 vom langen Ende aus."
    ],
    "parts": "32271-71:1 6558-1:1 3673-71:1",
    "page": 65
@@ -1329,10 +1335,10 @@
   },
   {
    "text": [
-    "Fit the blue pin at the bend and the grey pin in hole 3 from the long tip.\nInsert each 3L pin long end first, up to the collar.",
-    "Sett den blå pinnen i bøyen og den grå i hull 3 fra den lange spissen.\nSett hver 3L-pinne inn med langenden først helt til kragen.",
-    "Вставьте синий штифт в сгиб, а серый в отверстие 3 от длинного конца.\nВставьте каждый штифт 3L длинным концом вперёд до упора буртика.",
-    "Stecke den blauen Stift in den Knick und den grauen in Loch 3 vom langen Ende.\nStecke jeden 3L-Stift mit dem langen Ende voran bis zum Kragen ein."
+    "Fit the blue 3L pin at the bend, long end first up to the collar.\nFit the shorter grey pin in hole 3 from the long tip.",
+    "Sett den blå 3L-pinnen i bøyen, med langenden først til kragen.\nSett den kortere grå pinnen i hull 3 fra enden av den lange armen.",
+    "Вставьте синий штифт 3L в сгиб длинным концом до буртика.\nВставьте короткий серый штифт в отверстие 3 от конца длинного плеча.",
+    "Stecke den blauen 3L-Stift in den Knick, langes Ende voran bis zum Kragen.\nStecke den kürzeren grauen Stift in Loch 3 vom langen Ende aus."
    ],
    "parts": "32271-71:1 6558-1:1 3673-71:1",
    "page": 67
@@ -1455,7 +1461,11 @@
     "Drücke beide roten Stifte ein.\nPrüfe, ob sich die Arme zusammen bewegen."
    ],
    "parts": "32054-4:2",
-   "page": 73
+   "page": 73,
+   "extraPages": [
+    69,
+    72
+   ]
   },
   {
    "text": [
@@ -1809,10 +1819,10 @@
   },
   {
    "text": [
-    "Centre a tan pin and the 7L axle in the short black beam.\nInsert each 3L pin long end first, up to the collar.",
-    "Sentrer en beige pinne og 7L-akselen i den korte svarte bjelken.\nSett hver 3L-pinne inn med langenden først helt til kragen.",
-    "Вставьте по центру короткой чёрной балки бежевый штифт и ось 7L.\nВставьте каждый штифт 3L длинным концом вперёд до упора буртика.",
-    "Setze einen beigen Stift und die 7L-Achse mittig in den kurzen schwarzen Balken.\nStecke jeden 3L-Stift mit dem langen Ende voran bis zum Kragen ein."
+    "Centre the tan 3L pin in the round hole, long end first up to the collar.\nCentre the 7L axle in the cross hole.",
+    "Sentrer den beige 3L-pinnen i det runde hullet, med langenden først til kragen.\nSentrer 7L-akselen i krysshullet.",
+    "Вставьте бежевый штифт 3L в круглое отверстие длинным концом до буртика, оставив равные концы.\nВыровняйте ось 7L по центру крестового отверстия.",
+    "Stecke den beigen 3L-Stift mittig ins runde Loch, langes Ende voran bis zum Kragen.\nSetze die 7L-Achse mittig ins Kreuzloch."
    ],
    "parts": "60483-0:1 32556-19:1 44294-71:1",
    "page": 93
@@ -1979,10 +1989,10 @@
   },
   {
    "text": [
-    "Fit three equal axles through the red elbow.\nLeave one hole free in the middle.\nKeep all three axle ends flush with the outer face.",
-    "Tre tre like aksler gjennom den røde vinkelen.\nLa ett hull stå ledig i midten.\nLa alle tre akselendene ligge i flukt med yttersiden.",
-    "Вставьте три одинаковые оси в красный уголок.\nОставьте одно отверстие в середине свободным.\nВыровняйте все три конца осей по внешней стороне.",
-    "Stecke drei gleiche Achsen durch den roten Winkel.\nLasse ein Loch in der Mitte frei.\nLass alle drei Achsenden bündig mit der Außenseite abschließen."
+    "Lay the red elbow flat and insert all three axles down to the table.\nLeave the hole next to the bend on the long arm empty.\nKeep the ends flush against the table until step 197.",
+    "Legg den røde vinkelen flatt og sett alle tre akslene ned til bordet.\nLa hullet nærmest bøyen på den lange armen stå tomt.\nLa endene ligge i flukt med undersiden mot bordet til trinn 197.",
+    "Положите красный уголок плашмя и вставьте три оси до стола.\nОставьте свободным отверстие у сгиба на длинном плече.\nОставьте торцы осей вровень с нижней стороной на столе до шага 197.",
+    "Lege den roten Winkel flach hin und stecke alle drei Achsen bis zur Tischplatte ein.\nLass am langen Arm das Loch direkt neben dem Knick frei.\nLass die Enden bis Schritt 197 bündig auf dem Tisch aufliegen."
    ],
    "parts": "32140-4:1 4519-71:3",
    "page": 101
@@ -2019,10 +2029,10 @@
   },
   {
    "text": [
-    "Slide both blocks into place with the blue end downhill.",
-    "Skyv begge klossene på plass med den blå enden nedover.",
-    "Вставьте оба блока синим концом вниз по склону.",
-    "Schiebe beide Verbinder mit dem blauen Ende hangabwärts auf."
+    "Steady the red elbow as you fit both blocks.\nThe long blue end points away from the short arm.",
+    "Hold den røde vinkelen i ro når du setter på begge klossene.\nDen lange blå enden peker bort fra den korte armen.",
+    "Придерживайте красный уголок, надевая оба блока.\nДлинный синий конец направлен в сторону от короткого плеча.",
+    "Halte den roten Winkel fest, während du beide Verbinder aufschiebst.\nDas lange blaue Ende zeigt vom kurzen Arm weg."
    ],
    "parts": "",
    "page": 101
@@ -2209,20 +2219,20 @@
   },
   {
    "text": [
-    "Bring panel 18 in from the side so its hole sits 14 mm uphill of the free blue tip.\nSlide it 14 mm downhill onto that pin and leave the channel clear.",
-    "Før skjerm 18 inn fra siden med hullet 14 mm oppover fra den frie blå spissen.\nSkyv den 14 mm nedover på pinnen og hold rennen åpen.",
-    "Подведите панель 18 сбоку, расположив отверстие на 14 мм выше по склону от свободного синего конца.\nСдвиньте её на 14 мм вниз по склону на штифт, оставив канал открытым.",
-    "Führe Verkleidung 18 von der Seite heran, das Loch 14 mm bergauf von der freien blauen Spitze.\nSchiebe sie 14 mm abwärts auf diesen Stift und halte die Rinne frei."
+    "Bring panel 18 in from the side with its hole about 6 mm clear of the blue tip.\nSlide it 14 mm downhill onto the pin until it sits against the grey elbow.\nKeep the chute clear.",
+    "Før skjerm 18 inn fra siden med ca. 6 mm mellom hullkanten og den blå spissen.\nSkyv den 14 mm nedover på pinnen til den ligger an mot den grå vinkelen.\nHold rennen åpen.",
+    "Подведите панель 18 сбоку, оставив около 6 мм между краем отверстия и синим кончиком штифта.\nСдвиньте панель на 14 мм вниз по штифту до серого уголка.\nОставьте лоток свободным.",
+    "Führe Verkleidung 18 seitlich heran, mit etwa 6 mm Luft zwischen Lochrand und blauer Spitze.\nSchiebe sie 14 mm bergab auf den Stift, bis sie am grauen Winkel anliegt.\nHalte die Rutsche frei."
    ],
    "parts": "64682-0:1",
    "page": 110
   },
   {
    "text": [
-    "Bring panel 17 in from the side so its hole sits 14 mm uphill of the free blue tip.\nSlide it 14 mm downhill onto that pin and leave the channel clear.",
-    "Før skjerm 17 inn fra siden med hullet 14 mm oppover fra den frie blå spissen.\nSkyv den 14 mm nedover på pinnen og hold rennen åpen.",
-    "Подведите панель 17 сбоку, расположив отверстие на 14 мм выше по склону от свободного синего конца.\nСдвиньте её на 14 мм вниз по склону на штифт, оставив канал открытым.",
-    "Führe Verkleidung 17 von der Seite heran, das Loch 14 mm bergauf von der freien blauen Spitze.\nSchiebe sie 14 mm abwärts auf diesen Stift und halte die Rinne frei."
+    "Bring panel 17 in from the side with its hole about 6 mm clear of the blue tip.\nSlide it 14 mm downhill onto the pin until it sits against the grey elbow.\nKeep the chute clear.",
+    "Før skjerm 17 inn fra siden med ca. 6 mm mellom hullkanten og den blå spissen.\nSkyv den 14 mm nedover på pinnen til den ligger an mot den grå vinkelen.\nHold rennen åpen.",
+    "Подведите панель 17 сбоку, оставив около 6 мм между краем отверстия и синим кончиком штифта.\nСдвиньте панель на 14 мм вниз по штифту до серого уголка.\nОставьте лоток свободным.",
+    "Führe Verkleidung 17 seitlich heran, mit etwa 6 mm Luft zwischen Lochrand und blauer Spitze.\nSchiebe sie 14 mm bergab auf den Stift, bis sie am grauen Winkel anliegt.\nHalte die Rutsche frei."
    ],
    "parts": "64392-0:1",
    "page": 110
@@ -2261,7 +2271,7 @@
    "text": [
     "Snap on another 5 links to make 25.\nFlex each joint and keep the clips at the leading end towards the switch.",
     "Klikk på 5 ledd til så du får 25.\nBøy hvert ledd og hold klipsene foran mot bryteren.",
-    "Добавьте ещё 5 звеньев, чтобы получилось 25.\nСогните каждый шарнир и направьте передний конец с зажимами к датчику.",
+    "Добавьте ещё 5 звеньев, чтобы получилось 25.\nСогните каждый шарнир и направьте конец с зажимами к датчику касания.",
     "Klipse weitere 5 Glieder an, bis es 25 sind.\nBewege jedes Gelenk und richte das vordere Ende mit den Clips zum Taster."
    ],
    "parts": "57518-0:5",
@@ -2269,20 +2279,30 @@
   },
   {
    "text": [
-    "From the end without a switch, feed the clips first under all four wheels and above both cross axles.\nLift onto the teeth and roll 5 links around the switch wheel by hand.\nLeave 20 links below and the clips free at the top.",
-    "Før klipsene først inn fra enden uten bryter, under alle fire hjul og over begge tverrakslene.\nLøft remsen til tennene og rull 5 ledd rundt bryterhjulet for hånd.\nLa 20 ledd ligge under og klipsene være frie øverst.",
-    "Со стороны без датчика введите ленту зажимами вперёд под все четыре колеса и над обеими поперечными осями.\nПрижмите ленту к зубьям и вручную обведите 5 звеньев вокруг колеса у датчика.\nОставьте 20 звеньев снизу, а зажимы свободными наверху.",
-    "Schiebe die Clips vom Ende ohne Taster unter allen vier Rädern und über beiden Querachsen voran.\nHebe den Streifen auf die Zähne und drehe 5 Glieder von Hand um das Tasterrad.\nLass 20 Glieder unten und die Clips oben frei."
+    "Start at the end without the touch switch, clips first.\nFeed the strip under all four wheels and above both cross axles.",
+    "Begynn i enden uten trykksensor, med klipsene først.\nFør remsen under alle fire hjulene og over begge tverrakslene.",
+    "Начните со стороны без датчика касания, зажимами вперёд.\nПроведите ленту под всеми четырьмя колёсами и над обеими поперечными осями.",
+    "Beginne am Ende ohne Tastsensor, mit den Clips voran.\nFühre den Streifen unter allen vier Rädern und über beiden Querachsen hindurch."
    ],
    "parts": "",
    "page": 111
   },
   {
    "text": [
-    "Have a helper hold the feeder upright with the outlet facing you.\nSupport the belt as your helper lowers link 2 from the right onto the inner wheel nearest the switch.\nKeep the feeder upright and support both free ends until step 229.",
-    "Be en hjelper holde materen oppreist med utløpet mot deg.\nStøtt beltet mens hjelperen senker ledd 2 fra høyre ned på det indre hjulet nærmest bryteren.\nHold materen oppreist og støtt begge frie ender til trinn 229.",
-    "Попросите помощника держать податчик вертикально, выходом к вам.\nПридерживайте ленту, пока помощник опускает звено 2 справа на внутреннее колесо со стороны датчика.\nУдерживайте податчик вертикально и поддерживайте оба свободных конца до шага 229.",
-    "Lass die Zuführung aufrecht mit dem Auslass zu dir halten.\nStütze das Band, während dein Helfer Glied 2 von rechts auf das innere Rad näher am Taster senkt.\nHaltet die Zuführung aufrecht und stützt beide freien Enden bis Schritt 229."
+    "Lift the strip onto the teeth.\nRoll 5 links around the wheel at the touch switch by hand.\nLeave 20 links below and the clips free at the top.",
+    "Løft remsen opp på tennene.\nRull 5 ledd for hånd rundt hjulet ved trykksensoren.\nLa 20 ledd ligge under og klipsene være frie øverst.",
+    "Поднимите ленту на зубья.\nВручную обведите 5 звеньев вокруг колеса у датчика касания.\nОставьте 20 звеньев снизу, а зажимы свободными наверху.",
+    "Hebe den Streifen auf die Zähne.\nDrehe von Hand 5 Glieder um das Rad am Tastsensor.\nLass 20 Glieder unten und die Clips oben frei."
+   ],
+   "parts": "",
+   "page": 111
+  },
+  {
+   "text": [
+    "Have a helper hold the feeder upright with the outlet facing you.\nSupport the belt as your helper lowers link 2 from the right onto the inner wheel nearest the switch.\nHave your helper keep the feeder upright until the belt closes in step 230.",
+    "Be en hjelper holde materen oppreist med utløpet mot deg.\nStøtt beltet mens hjelperen senker ledd 2 fra høyre ned på det indre hjulet nærmest bryteren.\nLa hjelperen holde materen oppreist til beltet lukkes i trinn 230.",
+    "Попросите помощника держать податчик вертикально, выходом к вам.\nПридерживайте ленту, пока помощник опускает звено 2 справа на внутреннее колесо со стороны датчика касания.\nПусть помощник удерживает податчик вертикально до замыкания ленты на шаге 230.",
+    "Lass die Zuführung aufrecht mit dem Auslass zu dir halten.\nStütze das Band, während dein Helfer Glied 2 von rechts auf das innere Rad näher am Taster senkt.\nDein Helfer hält die Zuführung aufrecht, bis das Band in Schritt 230 geschlossen ist."
    ],
    "parts": "",
    "page": 111
@@ -2291,7 +2311,7 @@
    "text": [
     "Support the clips at the switch and the free bar on the feeder.\nSnap the new link between them with its raised holes up.\nCount 33 links including the first seven.",
     "Støtt klipsene ved bryteren og den frie stangen på materen.\nKlikk det nye leddet mellom dem med de opphøyde hullene opp.\nTell 33 ledd med de første sju.",
-    "Придерживайте зажимы у датчика и свободный стержень податчика.\nЗащёлкните новое звено между ними выступающими отверстиями вверх.\nНасчитайте 33 звена вместе с первыми семью.",
+    "Придерживайте зажимы у датчика касания и свободный стержень податчика.\nЗащёлкните новое звено между ними выступающими отверстиями вверх.\nНасчитайте 33 звена вместе с первыми семью.",
     "Stützt die Clips am Taster und den freien Steg der Zuführung.\nKlipse das neue Glied mit den erhöhten Löchern oben dazwischen.\nZähle 33 Glieder einschließlich der ersten sieben."
    ],
    "parts": "57518-0:1",
@@ -2329,20 +2349,20 @@
   },
   {
    "text": [
-    "Wrap four more links up around the far wheel.\nThere are now 49 links.",
-    "Legg fire ledd til opp rundt det siste hjulet.\nNå er det 49 ledd.",
-    "Добавьте четыре звена, огибая крайнее колесо снизу вверх.\nТеперь в ленте 49 звеньев.",
-    "Lege vier weitere Glieder von unten um das letzte Rad.\nJetzt sind es 49 Glieder."
+    "Start at the lower bar and wrap four more links up around the far wheel.\nCount 49 links with one gap at the top.",
+    "Begynn ved den nedre stangen og legg fire ledd til opp rundt det siste hjulet.\nTell 49 ledd med ett mellomrom øverst.",
+    "Начните с нижнего стержня и добавьте четыре звена вокруг крайнего колеса снизу вверх.\nНасчитайте 49 звеньев с промежутком для одного звена наверху.",
+    "Beginne am unteren Steg und lege vier weitere Glieder von unten um das letzte Rad.\nZähle 49 Glieder mit einer Lücke oben."
    ],
    "parts": "57518-0:4",
    "page": 111
   },
   {
    "text": [
-    "Keep the feeder upright while your helper lines up the ends at the teeth.\nSnap in the last link without stretching the belt.\nLet go only when all 50 links are seated.",
-    "Hold materen oppreist mens hjelperen retter inn endene ved tennene.\nKlikk på det siste leddet uten å strekke beltet.\nSlipp først når alle 50 ledd sitter på plass.",
-    "Держите податчик вертикально, пока помощник выравнивает концы ленты у зубьев.\nЗащёлкните последнее звено, не растягивая ленту.\nОтпустите податчик, только когда все 50 звеньев встанут на место.",
-    "Halte die Zuführung aufrecht, während dein Helfer die Enden an den Zähnen ausrichtet.\nKlipse das letzte Glied ein, ohne das Band zu dehnen.\nLasst erst los, wenn alle 50 Glieder sitzen."
+    "While your helper holds the feeder upright, align the clips and bar above the wheel.\nSnap in the last link without stretching the belt.\nLet go only when all 50 links are seated.",
+    "Rett inn klipsene og stangen over hjulet mens hjelperen holder materen oppreist.\nKlikk på det siste leddet uten å strekke beltet.\nSlipp først når alle 50 ledd sitter på plass.",
+    "Пока помощник держит податчик вертикально, совместите зажимы и стержень над колесом.\nЗащёлкните последнее звено, не растягивая ленту.\nОтпустите податчик, только когда все 50 звеньев встанут на место.",
+    "Richte Clips und Steg über dem Rad aus, während dein Helfer die Zuführung aufrecht hält.\nKlipse das letzte Glied ein, ohne das Band zu dehnen.\nLasst erst los, wenn alle 50 Glieder sitzen."
    ],
    "parts": "57518-0:1",
    "page": 111
@@ -2371,7 +2391,7 @@
    "text": [
     "Check all four cables.\nWith power off, roll the empty chute one link towards the end without a switch and back.\nStop if a plug pulls, the belt rubs or the chute rocks.",
     "Kontroller alle fire kabler.\nMed strømmen av, rull den tomme rennen ett ledd mot enden uten bryter og tilbake.\nStopp hvis en kabel strammer, beltet gnisser eller rennen vipper.",
-    "Проверьте четыре кабеля.\nПри выключенном питании вручную сдвиньте пустой лоток на одно звено к концу без датчика и обратно.\nОстановитесь, если кабель натянулся, лента трётся или лоток качается.",
+    "Проверьте четыре кабеля.\nПри выключенном питании вручную сдвиньте пустой лоток на одно звено к концу без датчика касания и обратно.\nОстановитесь, если кабель натянулся, лента трётся или лоток качается.",
     "Prüfe alle vier Kabel.\nRolle die leere Rutsche bei ausgeschaltetem Strom um ein Glied zum Ende ohne Taster und zurück.\nHalte bei Zug am Stecker, Reiben des Bands oder Kippeln der Rutsche an."
    ],
    "parts": "",
@@ -2379,30 +2399,40 @@
   },
   {
    "text": [
-    "Power off, roll by hand towards the switch until it clicks.\nStop at a 3 mm horizontal gap from wheel axis to link 6’s switch-side hinge even without a click.\nWithout a click, check the switch, bumper, link positions and clearance before retrying.",
-    "Slå av og rull for hånd mot bryteren til den klikker.\nStopp uansett ved 3 mm vannrett avstand fra hjulaksen til hengselet på ledd 6 nærmest bryteren.\nUten klikk må du sjekke bryteren, støtfangeren, leddenes plassering og klaringen før nytt forsøk.",
-    "Отключите питание и катите вручную к кнопке до щелчка.\nОбязательно остановитесь при зазоре 3 мм по горизонтали от оси колеса до ближнего к кнопке шарнира звена 6.\nБез щелчка проверьте кнопку, упор, положение звеньев и зазор перед новой попыткой.",
-    "Schalte aus und rolle von Hand bis zum Klicken des Tasters.\nStoppe spätestens bei 3 mm waagerechtem Abstand zwischen Radachse und tasterseitigem Gelenk von Glied 6.\nBleibt das Klicken aus, prüfe vor dem nächsten Versuch Taster, Anschlag, Gliederstellung und Spiel."
+    "Find link 6 of the first seven, counting from the right as in step 224.\nFace the axle end and the first hole in the dark grey foot at this switch-side mount.\nHold a ruler horizontally in front of the marked centres.",
+    "Finn ledd 6 av de sju første, telt fra høyre som i trinn 224.\nSe rett mot akselenden og det første hullet i den mørkegrå foten ved festet nærmest bryteren.\nHold en linjal vannrett foran de merkede midtpunktene.",
+    "Найдите звено 6 из первых семи, считая справа как на шаге 224.\nСмотрите прямо на торец оси и первое отверстие тёмно-серой опоры у крепления со стороны датчика касания.\nДержите линейку горизонтально перед отмеченными центрами.",
+    "Suche Glied 6 der ersten sieben, von rechts gezählt wie in Schritt 224.\nBlicke gerade auf das Achsende und das erste Loch im dunkelgrauen Fuß an der tasterseitigen Halterung.\nHalte ein Lineal waagerecht vor die markierten Mittelpunkte."
    ],
    "parts": "",
    "page": 114
   },
   {
    "text": [
-    "Only after a click, mark the outlet centre.\nSpace 40 mm cups on 48 mm centres, 68 mm before the belt centreline.\nMeasure away from the switch, blue 6 mm, green 54, yellow 102, red 150.",
-    "Fortsett bare ved klikk og merk utløpets midtpunkt.\nPlasser 40 mm kopper med 48 mm senteravstand 68 mm foran beltets midtlinje.\nMål bort fra bryteren, blå 6 mm, grønn 54, gul 102 og rød 150.",
-    "Продолжайте только после щелчка и отметьте центр выхода в этом положении.\nПоставьте чашки диаметром 40 мм на 68 мм перед осевой линией ленты, между центрами 48 мм.\nОтмерьте от отметки в сторону от кнопки для синей чашки 6 мм, зелёной 54, жёлтой 102, красной 150.",
-    "Erst nach dem Klicken die Mitte des Auslasses markieren.\nStelle 40-mm-Schalen 68 mm vor die Bandmittellinie, mit 48 mm Abstand zwischen den Mittelpunkten.\nMiss vom Taster weg, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
+    "With power off, roll slowly by hand towards the switch until the first click.\nStop at 10 mm horizontally between the marked centres, or sooner if unsure.\nWithout a click, check the switch, bumper, belt and clearance before retrying.",
+    "Med strømmen av, rull sakte for hånd mot bryteren til første klikk.\nStopp ved 10 mm vannrett avstand mellom de merkede midtpunktene, eller før hvis du er usikker.\nUten klikk må du sjekke bryteren, støtfangeren, beltet og klaringen før nytt forsøk.",
+    "При выключенном питании медленно катите вручную к датчику касания до первого щелчка.\nОстановитесь при расстоянии 10 мм по горизонтали между отмеченными центрами, а при сомнении раньше.\nЕсли щелчка нет, перед новой попыткой проверьте датчик касания, упор, ленту и зазор.",
+    "Rolle bei ausgeschaltetem Strom langsam von Hand zum Taster bis zum ersten Klick.\nStoppe bei 10 mm waagerechtem Abstand zwischen den markierten Mittelpunkten, im Zweifel früher.\nBleibt der Klick aus, prüfe vor dem nächsten Versuch Taster, Anschlag, Band und Spiel."
    ],
    "parts": "",
    "page": 114
   },
   {
    "text": [
-    "Leave power off and the cam down.\nRoll the empty outlet by hand to each cup centre in turn.\nReturn after each trip to the first click and stop the test at 3 mm without a click as in step 233.",
-    "La strømmen være av og kammen nede.\nRull det tomme utløpet for hånd til midten av hver kopp etter tur.\nRull tilbake til første klikk etter hver tur og avbryt ved 3 mm uten klikk som i trinn 233.",
-    "Оставьте питание выключенным, а кулачок опущенным.\nВручную подведите выход пустого лотка по очереди к центру каждой чашки.\nКаждый раз возвращайте до первого щелчка, а при зазоре 3 мм без щелчка прервите проверку, как в шаге 233.",
-    "Lass den EV3 aus und den Nocken unten.\nRolle den leeren Auslass von Hand nacheinander über jede Schalenmitte.\nKehre jedes Mal bis zum ersten Klicken zurück und brich ohne Klicken bei 3 mm ab wie in Schritt 233."
+    "Only after a click, mark the outlet centre at that position.\nSet the cup centres 68 mm in front of the belt centreline and 48 mm apart.\nMeasure from the mark away from the switch, blue 6 mm, green 54, yellow 102, red 150.",
+    "Merk midten av utløpet der det står ved første klikk.\nSett koppene med midtpunktene 68 mm foran beltets midtlinje og 48 mm fra hverandre.\nMål fra merket bort fra bryteren, blå 6 mm, grønn 54, gul 102 og rød 150.",
+    "Продолжайте только после щелчка и отметьте центр выхода в этом положении.\nРасположите центры чашек на 68 мм перед осевой линией ленты с интервалом 48 мм.\nОтмерьте от отметки в сторону от датчика касания для синей чашки 6 мм, зелёной 54, жёлтой 102, красной 150.",
+    "Markiere erst nach dem Klick die Mitte des Auslasses an dieser Stelle.\nSetze die Schalenmitten 68 mm vor die Bandmittellinie und 48 mm auseinander.\nMiss von der Markierung weg vom Taster, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
+   ],
+   "parts": "",
+   "page": 114
+  },
+  {
+   "text": [
+    "Leave power off and the cam down (angles show expected motor D travel).\nRoll the empty outlet by hand to each cup centre in turn.\nReturn each time to the first click or stop at 10 mm without a click as in step 235.",
+    "La strømmen være av og kammen nede (vinklene viser forventet dreining av motor D).\nRull det tomme utløpet for hånd til midten av hver kopp etter tur.\nRull tilbake til første klikk hver gang eller stopp ved 10 mm uten klikk som i trinn 235.",
+    "Оставьте питание выключенным, а кулачок опущенным (углы показывают расчётный поворот мотора D).\nВручную подведите выход пустого лотка по очереди к центру каждой чашки.\nКаждый раз возвращайте до первого щелчка или остановитесь при 10 мм без щелчка, как в шаге 235.",
+    "Lass den Strom aus und den Nocken unten (Winkel für die erwartete Drehung von Motor D).\nRolle den leeren Auslass von Hand nacheinander über jede Schalenmitte.\nKehre jedes Mal bis zum ersten Klick zurück oder stoppe ohne Klick bei 10 mm wie in Schritt 235."
    ],
    "parts": "",
    "page": 114
@@ -2429,10 +2459,10 @@
   },
   {
    "text": [
-    "Keep power off and leave the chute empty.\nBefore any lesson, repeat step 235 by hand and finish at the first click.\nIf there is no click before the 3 mm limit, stop and recheck step 233.",
-    "La strømmen være av og rennen være tom.\nFør en øvelse må du gjenta trinn 235 for hånd og avslutte ved første klikk.\nStopp og sjekk trinn 233 på nytt hvis du ikke hører et klikk før grensen på 3 mm.",
-    "Оставьте питание выключенным, а лоток пустым.\nПеред занятием повторите шаг 235 вручную и остановитесь при первом щелчке.\nЕсли до предела 3 мм нет щелчка, остановитесь и вернитесь к шагу 233.",
-    "Lass den Strom aus und die Rutsche leer.\nWiederhole vor jeder Übung Schritt 235 von Hand und stoppe beim ersten Klick.\nBleibt der Klick vor der Grenze von 3 mm aus, stoppe und prüfe Schritt 233 erneut."
+    "Keep power off and leave the chute empty.\nBefore any lesson, repeat step 237 by hand and finish at the first click.\nIf there is no click before the 10 mm limit, stop and recheck step 235.",
+    "La strømmen være av og rennen være tom.\nFør en øvelse må du gjenta trinn 237 for hånd og avslutte ved første klikk.\nStopp og sjekk trinn 235 på nytt hvis du ikke hører et klikk før grensen på 10 mm.",
+    "Оставьте питание выключенным, а лоток пустым.\nПеред занятием повторите шаг 237 вручную и остановитесь при первом щелчке.\nЕсли до предела 10 мм нет щелчка, остановитесь и вернитесь к шагу 235.",
+    "Lass den Strom aus und die Rutsche leer.\nWiederhole vor jeder Übung Schritt 237 von Hand und stoppe beim ersten Klick.\nBleibt der Klick vor der Grenze von 10 mm aus, stoppe und prüfe Schritt 235 erneut."
    ],
    "parts": "",
    "page": 115

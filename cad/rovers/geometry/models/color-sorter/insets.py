@@ -295,7 +295,14 @@ def additions(image,parts,frames,num,plan):
     if key in ('return-run-join','top-run-join'):
         pics.append(treads.joined(parts,key=='return-run-join'))
     if key in ('return-run','top-run'):
-        pics.append(counted_strip(parts,key))
+        # Put the one-strip count next to the total in the tray.
+        copy = counted_strip(parts,key)
+        x,y = 580,25
+        if (np.asarray(image)[y-6:y+copy.height+6,x-6:x+copy.width+6,:3]<248).any():
+            raise ValueError(('No room beside the tread tray',key))
+        image.paste(copy,(x,y))
+        ImageDraw.Draw(image).rounded_rectangle((x-5,y-5,x+copy.width+5,y+copy.height+5),
+                                                14,outline=(120,200,165),width=4)
     if key=='stroke':
         pics.append(targets())
     if key in ('triangles','top-triangles'):
@@ -328,8 +335,8 @@ def additions(image,parts,frames,num,plan):
         for x,dx in [(0,45),(710,-336)]:
             strip.paste(loop(parts,plan,dx),(x,0))
         pics.append(strip)
-    if key=='thread':
-        pics.append(treads.turn(parts))
+    if key=='left-wrap':
+        pics.append(treads.last_gap(parts))
     for pic in pics:
         image=place(image.convert('RGB'),pic)
     return image
@@ -365,36 +372,63 @@ def counted_strip(parts,key):
 
 
 def panel_approach(parts,spec):
+    """Show the bore, the clear gap and the movement of its lower edge to the stop."""
+    from treads import ring, arrow
     i,=spec['refs']
-    sign=1 if i==339 else -1
-    start=335 if i==339 else 340
-    ids=[*range(start,start+4),288,283,285]
-    axis = np.array([0., .6, .8])
-    panel=Image.new('RGB',(1220,600),'white')
-    for k,offset in enumerate(((sign*100,-21,-28),(0,-21,-28))):
-        items=pose(parts,ids,highlight=[start+1])+pose(parts,[i],offset,highlight=[i])
-        eye=[sign*.67,-.91,1.]
-        if k==0:
-            view=draw.straight(items,eye,550,432)
-            panel.paste(view,(0,3))
-        else:
-            view=draw.straight(items,[sign,.24,-.18],452,580,up=-axis)
-            panel.paste(view,(614,5))
-    d=ImageDraw.Draw(panel)
-    d.text((564,215),'→',font=draw.F(74),fill=draw.GREEN,anchor='mm')
-    # The mounting pin follows the slope. Show the axial opening
-    # separately from the broadside approach, with a measured stroke.
-    # Centre the axial view on the actual mouth of the receiving bore.
-    mouth = parts[start+1][2][:3,3] - 45*axis
-    x,y,_ = draw.camera(axis) @ mouth
-    close,_ = draw.raster(pose(parts,[i],[0,-21,-28],highlight=[i]),
-                          axis,202,194,(x-20,y-20,5),2)
-    panel.paste(Image.fromarray(close.astype("uint8")),(420,400))
-    d.ellipse((482,462,558,538),outline=draw.GREEN,width=8)
-    d.line((1120,221,1120,372),fill=draw.GREEN,width=10)
-    d.polygon([(1120,396),(1097,353),(1143,353)], fill=draw.GREEN)
-    d.text((1118,171),'14 mm',font=draw.F(43),fill=draw.DARK,anchor='mm')
-    return panel
+    start = 335 if i == 339 else 340
+    sign = 1 if i == 339 else -1
+    ids = [*range(start,start+4),288,283,285]
+    pin = start + 1
+    axis = parts[pin][2][:3,0]
+    slide = np.asarray(spec['pull'][0][1])
+    sheet = Image.new('RGB',(1360,710),'white')
+    ink = ImageDraw.Draw(sheet)
+    # Approach from the side. The second view looks into the panel along
+    # the pin, keeping the neighbouring holes in view for identification.
+    items = pose(parts,ids,highlight=[pin])+pose(parts,[i],slide+[sign*94,0,0],highlight=[i])
+    sheet.paste(draw.straight(items,[sign*.67,-.91,1.],516,319),(5,4))
+    mouth = parts[pin][2][:3,3]+slide+axis*10
+    centre = mouth+parts[pin][2][:3,2]*-19
+    up = [1,0,0]
+    x,y,_ = draw.camera(-axis,up)@centre
+    pixel,_ = draw.raster(pose(parts,[i],slide,highlight=[i]),-axis,492,328,(x-57,y-38,4.3),2,up)
+    sheet.paste(Image.fromarray(pixel),(18,359))
+    mx,my,_ = draw.camera(-axis,up)@mouth
+    ring(ink,(18+4.3*(mx-x+57),359+4.3*(my-y+38)),41,draw.GREEN)
+    arrow(ink,261-35*sign,175,70*sign,0)
+    ink.line((531,10,531,700),fill=(120,200,165),width=4)
+    # In pin coordinates the exposed tip is at +30. Once seated, the
+    # moving edge is at +10, touching the outer face of the grey elbow.
+    frame = np.linalg.inv(parts[pin][2])
+    eye,up = np.array([0.,-sign,0.]),[0.,0.,sign]
+    scale = 7.2
+    def x_pixel(x):
+        return 555 + (x+36)*scale
+    for k,move in enumerate((slide,np.zeros(3))):
+        items=[]
+        for ref in (start,start+2,i):
+            p,c,m=parts[ref]
+            t,shade = draw.coloured(p+'.dat')
+            tri = t@m[:3,:3].T+m[:3,3]
+            if ref==i:
+                tri+=move
+            tri=tri@frame[:3,:3].T+frame[:3,3]
+            name=f'panel-bore-{i}-{ref}-{k}'
+            draw.TUBE[name+'.dat']=cut(tri,shade,np.zeros(3),eye)
+            items.append((name,c,np.eye(4),ref==i))
+        items.append((*parts[pin][:2],np.eye(4),True))
+        view,_=draw.raster(items,eye,784,232,(-36,-16,scale),2,up)
+        sheet.paste(Image.fromarray(view),(555,86+348*k))
+    for y,xa,xb,label in [(53,30,45,'6 mm'),(376,10,45,'14 mm')]:
+        a,b=x_pixel(xa),x_pixel(xb)
+        ink.line((a,y,b,y),fill=draw.DARK,width=4)
+        for x in [a,b]:
+            ink.line((x,y-14,x,y+14),fill=draw.DARK,width=5)
+        ink.text(((a+b)/2,y-22),label,anchor='ms',font=draw.F(35),fill=draw.DARK)
+    # Project the same socket edge to the two ends of the stroke dimension.
+    for x,top,bottom in [(30,58,145),(45,58,92),(45,312,370),(10,381,447)]:
+        ink.line((x_pixel(x),top,x_pixel(x),bottom),fill=draw.DARK,width=3)
+    return sheet
 
 
 def swing(parts):

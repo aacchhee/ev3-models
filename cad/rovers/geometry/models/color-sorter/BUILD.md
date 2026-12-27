@@ -2,11 +2,11 @@
 
 [Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json) · [Parts by colour and length](PARTS.md)
 
-Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio adapted the order and wiring and added the calibration checks.
+Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and cable paths and added the switch limits, cup positions, motor angles and return checks.
 
 ![Completed Color Sorter](../../../../../robots/color-sorter/guide/cover.webp)
 
-Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups for sorting.
+Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups, each 40 mm in diameter.
 The cups are separate. Keep the power off during assembly and hand checks.
 Blue part numbers show lengths in studs and cable lengths are in cm. Coloured lines trace black leads.
 Count 392 items including the pack and four leads. Keep a ruler handy. Close-ups omit parts and leads for clarity. Leave them attached.
@@ -125,8 +125,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 12 · [LEGO p. 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=5)
 
-1. Press the red and blue pins into the marked side holes.
-2. Raise the free arm.
+1. Point the free end of the white arm upwards.
+2. Press the red and blue pins into the marked side holes.
 
 ![Step 12](../../../../../robots/color-sorter/guide/12.webp)
 
@@ -149,8 +149,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 15 · [LEGO p. 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=6)
 
-1. Press the red and blue pins into the marked side holes.
-2. Raise the free arm.
+1. Point the free end of the white arm upwards.
+2. Press the red and blue pins into the marked side holes.
 
 ![Step 15](../../../../../robots/color-sorter/guide/15.webp)
 
@@ -231,9 +231,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 25 · [LEGO p. 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=14)
 
-1. Push the long pin through the bend and the axle through the short tip.
-2. Leave the axle flush outside, projecting inward.
-3. Insert the blue pin short end first.
+1. Insert the short end of the long blue pin at the bend.
+2. Fit the axle at the short tip, flush outside and sticking out inwards.
 
 1 × `32271-71` · 1 × `6558-1` · 1 × `4519-71`
 
@@ -256,9 +255,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 28 · [LEGO p. 13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=13)
 
-1. Push the long pin through the bend and the axle through the short tip.
-2. Leave the axle flush outside, projecting inward.
-3. Insert the blue pin short end first.
+1. Insert the short end of the long blue pin at the bend.
+2. Fit the axle at the short tip, flush outside and sticking out inwards.
 
 1 × `32271-71` · 1 × `6558-1` · 1 × `4519-71`
 
@@ -588,7 +586,7 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 ### 69 · [LEGO p. 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=38)
 
 1. Thread the long axle through the end hole beside the touch sensor socket.
-2. Stop when the short end is flush with the sensor casing.
+2. Stop level with the outer side of the case, one stud beyond the lug.
 
 1 × `3737-0` · 1 × `95648-15`
 
@@ -857,7 +855,7 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 103 · [LEGO p. 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=55)
 
-1. Rest both ends level with the grey side of the new beam facing inwards.
+1. Have a helper hold both ends level, grey side of the new beam inwards.
 2. Start both red and all four black pins without pressing them home.
 3. Guide both axle tips between the black pins and press evenly.
 
@@ -927,8 +925,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 112 · [LEGO p. 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=59)
 
-1. Ask a helper to hold both ends of the frame upside down above the table.
-2. Keep the screen and switch off the table and support both leads.
+1. Have a helper hold both ends upside down until the frame is locked in step 114.
+2. Support both leads with the screen and switch clear of the table.
 3. Guide the leads behind the feet and clear of both axle holes.
 
 ![Step 112](../../../../../robots/color-sorter/guide/112.webp)
@@ -946,7 +944,7 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 1. Use holes 3 and 6 on each foot, counting from the EV3 end.
 2. Pass both axles through the long frame too.
-3. Close with the second strip.
+3. Fit the second strip before your helper lets go.
 
 1 × `32449-0`
 
@@ -973,8 +971,7 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 117 · [LEGO p. 63](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=63)
 
-1. Centre the tan pin on the four-peg block.
-2. Insert each 3L pin long end first, up to the collar.
+1. Centre the tan 3L pin in the four-peg block, long end first up to the collar.
 
 1 × `48989-71` · 1 × `32556-19`
 
@@ -1032,8 +1029,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 124 · [LEGO p. 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=65)
 
-1. Fit the blue pin at the bend and the grey pin in hole 3 from the long tip.
-2. Insert each 3L pin long end first, up to the collar.
+1. Fit the blue 3L pin at the bend, long end first up to the collar.
+2. Fit the shorter grey pin in hole 3 from the long tip.
 
 1 × `32271-71` · 1 × `6558-1` · 1 × `3673-71`
 
@@ -1064,8 +1061,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 128 · [LEGO p. 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=67)
 
-1. Fit the blue pin at the bend and the grey pin in hole 3 from the long tip.
-2. Insert each 3L pin long end first, up to the collar.
+1. Fit the blue 3L pin at the bend, long end first up to the collar.
+2. Fit the shorter grey pin in hole 3 from the long tip.
 
 1 × `32271-71` · 1 × `6558-1` · 1 × `3673-71`
 
@@ -1153,7 +1150,7 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ![Step 139](../../../../../robots/color-sorter/guide/139.webp)
 
-### 140 · [LEGO p. 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=73)
+### 140 · [LEGO p. 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=73) · [LEGO p. 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=69) · [LEGO p. 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=72)
 
 1. Press both red pins in.
 2. Check that the arms pivot together.
@@ -1442,8 +1439,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 176 · [LEGO p. 93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=93)
 
-1. Centre a tan pin and the 7L axle in the short black beam.
-2. Insert each 3L pin long end first, up to the collar.
+1. Centre the tan 3L pin in the round hole, long end first up to the collar.
+2. Centre the 7L axle in the cross hole.
 
 1 × `60483-0` · 1 × `32556-19` · 1 × `44294-71`
 
@@ -1583,9 +1580,9 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 193 · [LEGO p. 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=101)
 
-1. Fit three equal axles through the red elbow.
-2. Leave one hole free in the middle.
-3. Keep all three axle ends flush with the outer face.
+1. Lay the red elbow flat and insert all three axles down to the table.
+2. Leave the hole next to the bend on the long arm empty.
+3. Keep the ends flush against the table until step 197.
 
 1 × `32140-4` · 3 × `4519-71`
 
@@ -1618,7 +1615,8 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 197 · [LEGO p. 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=101)
 
-1. Slide both blocks into place with the blue end downhill.
+1. Steady the red elbow as you fit both blocks.
+2. The long blue end points away from the short arm.
 
 ![Step 197](../../../../../robots/color-sorter/guide/197.webp)
 
@@ -1771,8 +1769,9 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 216 · [LEGO p. 110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=110)
 
-1. Bring panel 18 in from the side so its hole sits 14 mm uphill of the free blue tip.
-2. Slide it 14 mm downhill onto that pin and leave the channel clear.
+1. Bring panel 18 in from the side with its hole about 6 mm clear of the blue tip.
+2. Slide it 14 mm downhill onto the pin until it sits against the grey elbow.
+3. Keep the chute clear.
 
 1 × `64682-0`
 
@@ -1780,8 +1779,9 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 217 · [LEGO p. 110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=110)
 
-1. Bring panel 17 in from the side so its hole sits 14 mm uphill of the free blue tip.
-2. Slide it 14 mm downhill onto that pin and leave the channel clear.
+1. Bring panel 17 in from the side with its hole about 6 mm clear of the blue tip.
+2. Slide it 14 mm downhill onto the pin until it sits against the grey elbow.
+3. Keep the chute clear.
 
 1 × `64392-0`
 
@@ -1822,21 +1822,28 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 222 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-1. From the end without a switch, feed the clips first under all four wheels and above both cross axles.
-2. Lift onto the teeth and roll 5 links around the switch wheel by hand.
-3. Leave 20 links below and the clips free at the top.
+1. Start at the end without the touch switch, clips first.
+2. Feed the strip under all four wheels and above both cross axles.
 
 ![Step 222](../../../../../robots/color-sorter/guide/222.webp)
 
 ### 223 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-1. Have a helper hold the feeder upright with the outlet facing you.
-2. Support the belt as your helper lowers link 2 from the right onto the inner wheel nearest the switch.
-3. Keep the feeder upright and support both free ends until step 229.
+1. Lift the strip onto the teeth.
+2. Roll 5 links around the wheel at the touch switch by hand.
+3. Leave 20 links below and the clips free at the top.
 
 ![Step 223](../../../../../robots/color-sorter/guide/223.webp)
 
 ### 224 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
+
+1. Have a helper hold the feeder upright with the outlet facing you.
+2. Support the belt as your helper lowers link 2 from the right onto the inner wheel nearest the switch.
+3. Have your helper keep the feeder upright until the belt closes in step 230.
+
+![Step 224](../../../../../robots/color-sorter/guide/224.webp)
+
+### 225 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
 1. Support the clips at the switch and the free bar on the feeder.
 2. Snap the new link between them with its raised holes up.
@@ -1844,120 +1851,128 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 1 × `57518-0`
 
-![Step 224](../../../../../robots/color-sorter/guide/224.webp)
+![Step 225](../../../../../robots/color-sorter/guide/225.webp)
 
-### 225 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
+### 226 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
 1. Snap 4 links together with the raised holes up and the clips to the right.
 2. Make 3 identical strips using 12 links in total.
 
 12 × `57518-0`
 
-![Step 225](../../../../../robots/color-sorter/guide/225.webp)
-
-### 226 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
-
-1. Join the 3 strips end to end with the holes up.
-2. Count 12 links.
-
 ![Step 226](../../../../../robots/color-sorter/guide/226.webp)
 
 ### 227 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-1. Snap the exposed bar of the 12-link strip into the clips on the feeder.
-2. Lower the strip onto the teeth and count 45 links.
+1. Join the 3 strips end to end with the holes up.
+2. Count 12 links.
 
 ![Step 227](../../../../../robots/color-sorter/guide/227.webp)
 
 ### 228 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-1. Wrap four more links up around the far wheel.
-2. There are now 49 links.
-
-4 × `57518-0`
+1. Snap the exposed bar of the 12-link strip into the clips on the feeder.
+2. Lower the strip onto the teeth and count 45 links.
 
 ![Step 228](../../../../../robots/color-sorter/guide/228.webp)
 
 ### 229 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-1. Keep the feeder upright while your helper lines up the ends at the teeth.
+1. Start at the lower bar and wrap four more links up around the far wheel.
+2. Count 49 links with one gap at the top.
+
+4 × `57518-0`
+
+![Step 229](../../../../../robots/color-sorter/guide/229.webp)
+
+### 230 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
+
+1. While your helper holds the feeder upright, align the clips and bar above the wheel.
 2. Snap in the last link without stretching the belt.
 3. Let go only when all 50 links are seated.
 
 1 × `57518-0`
 
-![Step 229](../../../../../robots/color-sorter/guide/229.webp)
+![Step 230](../../../../../robots/color-sorter/guide/230.webp)
 
-### 230 · [LEGO p. 112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=112)
+### 231 · [LEGO p. 112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=112)
 
 1. Turn the rollers slowly by hand.
 2. Seat both rows of teeth on each wheel.
 3. Stop if a link catches.
 
-![Step 230](../../../../../robots/color-sorter/guide/230.webp)
+![Step 231](../../../../../robots/color-sorter/guide/231.webp)
 
 ## Wire and index by hand
 
-### 231 · [LEGO p. 113](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=113)
+### 232 · [LEGO p. 113](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=113)
 
 1. Connect A to the medium motor with the 35 cm lead.
 2. Keep the ends straight and form a high, wide loop behind the chute.
 3. Allow room for the loop to open and close without tugging either plug.
 
-![Step 231](../../../../../robots/color-sorter/guide/231.webp)
+![Step 232](../../../../../robots/color-sorter/guide/232.webp)
 
-### 232 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
+### 233 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
 1. Check all four cables.
 2. With power off, roll the empty chute one link towards the end without a switch and back.
 3. Stop if a plug pulls, the belt rubs or the chute rocks.
 
-![Step 232](../../../../../robots/color-sorter/guide/232.webp)
-
-### 233 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
-
-1. Power off, roll by hand towards the switch until it clicks.
-2. Stop at a 3 mm horizontal gap from wheel axis to link 6’s switch-side hinge even without a click.
-3. Without a click, check the switch, bumper, link positions and clearance before retrying.
-
 ![Step 233](../../../../../robots/color-sorter/guide/233.webp)
 
 ### 234 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Only after a click, mark the outlet centre.
-2. Space 40 mm cups on 48 mm centres, 68 mm before the belt centreline.
-3. Measure away from the switch, blue 6 mm, green 54, yellow 102, red 150.
+1. Find link 6 of the first seven, counting from the right as in step 224.
+2. Face the axle end and the first hole in the dark grey foot at this switch-side mount.
+3. Hold a ruler horizontally in front of the marked centres.
 
 ![Step 234](../../../../../robots/color-sorter/guide/234.webp)
 
 ### 235 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Leave power off and the cam down.
-2. Roll the empty outlet by hand to each cup centre in turn.
-3. Return after each trip to the first click and stop the test at 3 mm without a click as in step 233.
+1. With power off, roll slowly by hand towards the switch until the first click.
+2. Stop at 10 mm horizontally between the marked centres, or sooner if unsure.
+3. Without a click, check the switch, bumper, belt and clearance before retrying.
 
 ![Step 235](../../../../../robots/color-sorter/guide/235.webp)
 
-### 236 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
+### 236 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Turn on the EV3 with motors stopped and open Port View on input 3 in Colour mode.
-2. Hold the solid yellow face just above the lens.
-3. Stop if it misses yellow.
+1. Only after a click, mark the outlet centre at that position.
+2. Set the cup centres 68 mm in front of the belt centreline and 48 mm apart.
+3. Measure from the mark away from the switch, blue 6 mm, green 54, yellow 102, red 150.
 
 ![Step 236](../../../../../robots/color-sorter/guide/236.webp)
 
-### 237 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
+### 237 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Switch off and check the chute is empty.
-2. Hold the yellow sample flat across the upper entrance with the solid face up.
-3. Keep hold of it and lift it away before it slides.
+1. Leave power off and the cam down (angles show expected motor D travel).
+2. Roll the empty outlet by hand to each cup centre in turn.
+3. Return each time to the first click or stop at 10 mm without a click as in step 235.
 
 ![Step 237](../../../../../robots/color-sorter/guide/237.webp)
 
 ### 238 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
 
-1. Keep power off and leave the chute empty.
-2. Before any lesson, repeat step 235 by hand and finish at the first click.
-3. If there is no click before the 3 mm limit, stop and recheck step 233.
+1. Turn on the EV3 with motors stopped and open Port View on input 3 in Colour mode.
+2. Hold the solid yellow face just above the lens.
+3. Stop if it misses yellow.
 
 ![Step 238](../../../../../robots/color-sorter/guide/238.webp)
+
+### 239 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
+
+1. Switch off and check the chute is empty.
+2. Hold the yellow sample flat across the upper entrance with the solid face up.
+3. Keep hold of it and lift it away before it slides.
+
+![Step 239](../../../../../robots/color-sorter/guide/239.webp)
+
+### 240 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
+
+1. Keep power off and leave the chute empty.
+2. Before any lesson, repeat step 237 by hand and finish at the first click.
+3. If there is no click before the 10 mm limit, stop and recheck step 235.
+
+![Step 240](../../../../../robots/color-sorter/guide/240.webp)

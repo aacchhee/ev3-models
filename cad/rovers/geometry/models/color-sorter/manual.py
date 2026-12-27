@@ -19,9 +19,14 @@ def shifted(flat, numbers, dx, dy):
         yield pid, colour, (x+dx, y+dy, z), matrix
 
 
+def ruler_travel(axle, foot):
+    """The visible 10 mm horizontal spacing is 25 LDU at 0.4 mm per LDU."""
+    return axle-foot-25
+
+
 def limit_pose(flat):
-    """Side view at +45 LDU, the manual limit. Keep the two tray links level."""
-    dx = 45
+    """Side view at the ruler limit. Keep the two tray links level."""
+    dx = ruler_travel(flat[72][2][0],flat[255][2][0])
     phase, dy = approach_phase(flat, dx)
     pitch_angle = pi/5
     # The top hinge at rest is 345, two pitches ahead of 234 at +9 degrees.

@@ -36,7 +36,7 @@ def render(directory, plan, rows, frames, chosen, cover):
     import numpy as np
     from PIL import Image
     import draw
-    import fast, details, fitting, wiring, insets
+    import fast, details, fitting, wiring, insets, treads
     fast.install()
     from connections import reference
 
@@ -80,12 +80,15 @@ def render(directory, plan, rows, frames, chosen, cover):
         key = spec.get('id')
         if key == 'battery':
             details.battery(file, number, parts, spec)
-        elif key == 'index':
-            details.zero_check(parts, number).save(file)
+        elif key == 'switch-wrap':
+            treads.wrap(parts, number).save(file)
+        elif key in ('find-index', 'index'):
+            details.zero_check(parts, number, key == 'find-index').save(file)
         elif key in ('stroke','return'):
             details.bins(parts, number, key=='return').save(file)
         elif key == 'release':
-            details.ready(parts, number).save(file)
+            index = next(n for n, f in enumerate(frames, 1) if f.step['id'] == 'index')
+            details.ready(parts, number, index).save(file)
         elif key in ('scan','load'):
             left = [parts[i] for i in spec['draw'] if i not in range(25,29)]
             details.sample(file, parts, number, spec, left)
@@ -189,8 +192,7 @@ def manual(plan, data):
     for n,(spec,row) in enumerate(zip(plan['steps'],data['steps'],strict=True),1):
         if str(n) in plan['chapters']:
             result.extend(['## '+plan['chapters'][str(n)][0], ''])
-        page = row['page']
-        pages = [page,page+1] if spec['id'] in ('drive-rollers-outer','return-rollers-outer') else [page]
+        pages = [row['page'], *row.get('extraPages', [])]
         references = ' · '.join(f"[LEGO p. {i}]({plan['original']}#page={i})" for i in pages)
         result.extend([f"### {n} · {references}", ''])
         for k,line in enumerate(row['text'][0].splitlines(),1):
@@ -217,7 +219,10 @@ def main():
     plan, rows, frames = load(HERE)
     data = reader(plan, rows)
     for step, frame in zip(data['steps'], frames, strict=True):
-        step['page'] = plan['sourcePages'][frame.step['id']]
+        key = frame.step['id']
+        step['page'] = plan['sourcePages'][key]
+        if key in plan['extraPages']:
+            step['extraPages'] = plan['extraPages'][key]
     if args.check and data != json.loads((SAVED/'model.json').read_text(encoding='utf8')):
         raise ValueError('Guide differs from plan')
     book = manual(plan, data)

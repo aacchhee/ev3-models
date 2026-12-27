@@ -31,6 +31,8 @@ def cut(triangles, colours, centre, eye):
 
 def section(parts, spec, key):
     first, bodies, shafts = spec
+    if key == 'retainer':
+        return retainer_section(parts, first, bodies, shafts)
     axis = []
     for i in [first,*shafts]:
         p, _, t = parts[i]
@@ -87,9 +89,10 @@ def pose(parts, ids, translation=None, highlight=()):
     return items
 
 
-def zero_check(parts, num):
-    """Stop at the first click. The second plate is an upper bound only."""
-    from manual import limit_pose, home_pose
+def zero_check(parts, num, locate=False):
+    """First show where the foot attaches, then measure from the exposed axle end."""
+    from manual import limit_pose, home_pose, approach_phase, ruler_travel
+    from treads import panel, ring, arrow, ORANGE
 
     flat = [(p,c,m[:3,3],m[:3,:3].ravel()) for i,(p,c,m) in sorted(parts.items())]
 
@@ -104,39 +107,57 @@ def zero_check(parts, num):
     im = Image.new('RGB', (1500,1200),'white')
     d = ImageDraw.Draw(im)
     d.text((36,22),str(num),font=draw.F(84),fill=draw.DARK)
-    for y, items, centre, scale in [
-        (130,full(home_pose(flat)),(337,-78,0),5.2),
-        (700,full(limit_pose(flat)),(300,-24,0),3.3),
-    ]:
-        cam = draw.camera([0,0,1])
-        x0, y0, _ = cam @ centre
-        pic, _ = draw.raster(items, [0,0,1], 1410, 455,
-                              (x0-705/scale,y0-227/scale,scale),2)
-        im.paste(Image.fromarray(pic.astype(np.uint8)), (45,y))
+    eye = [0,0,1]
+    if locate:
+        links = range(233,240)
+        items = pose(parts,[75,79,121,*links,208,213],highlight=[121,208,234])
+        tile,xy = panel(items,eye,[222,-39,0],3.32,1410,455)
+        ink = ImageDraw.Draw(tile)
+        for i in links:
+            x,_ = xy(parts[i][2][:3,3] + [-15,0,0])
+            ink.ellipse((x-30,21,x+30,81),fill=draw.GREEN if i==234 else draw.DARK)
+            ink.text((x,51),str(240-i),font=draw.F(42),fill='white',anchor='mm')
+        ring(ink,xy(parts[234][2][:3,3]),33,draw.GREEN)
+        dx,dy = 0,0
+        base = pose(parts,range(33,388),highlight=[73,250,255,256])
+    else:
+        tile,xy = panel(full(home_pose(flat)),eye,[337,-78,0],5.2,1410,455)
+        ink = ImageDraw.Draw(tile)
+        x,t = xy([320,-100,-60])
+        ring(ink,(x,t),56,draw.GREEN)
+        arrow(ink,x+243,t,-168,0)
+        dx = ruler_travel(parts[73][2][0,3],parts[256][2][0,3])
+        _,dy = approach_phase(flat,dx)
+        # Keep the neighbouring supports and the frame in front of the belt.
+        # The housing is out of the crop. Its moving plunger is shown above.
+        base = pose(parts,[i for i in range(33,192) if i not in (75,121)],highlight=[73])
+        tray = [i for i in range(192,345) if i not in (208,213,*range(233,240))]
+        base += pose(parts,tray,[dx,dy,0],highlight=[250,255,256])
+        base += full(limit_pose(flat))
+    im.paste(tile,(45,130))
+    # Look squarely at the front foot. Its inner open hole shares the X
+    # coordinate of the attachment for link 6. Measure horizontally only.
+    tile,xy = panel(base,eye,[270,-21,0],4.85,1410,455)
+    ink = ImageDraw.Draw(tile)
+    axle = xy(parts[73][2][:3,3])
+    hole = xy(parts[256][2][:3,3]+[dx,dy,0])
+    for x,t in (axle,hole):
+        ring(ink,(x,t),44,ORANGE)
+        ink.ellipse((x-9,t-9,x+9,t+9),fill=ORANGE,outline='white',width=2)
+        if not locate:
+            for c,w in (('white',9),(ORANGE,5)):
+                ink.line([(x,t+8),(x,394)],fill=c,width=w)
+    if not locate:
+        left,right = axle[0],hole[0]
+        ink.rounded_rectangle((left-65,368,right+324,448),12,fill='white',outline=draw.DARK,width=3)
+        for mm in range(11):
+            x = left+(right-left)*mm/10
+            ink.line((x,369,x,369+(38 if mm%5==0 else 18)),fill=draw.DARK,width=3)
+        ink.text((left,426),'0',anchor='mm',font=draw.F(33),fill=draw.DARK)
+        ink.text((right+20,408),'10 mm',anchor='lm',font=draw.F(55),fill=ORANGE)
+    im.paste(tile,(45,700))
+    for y in (130,700):
         d.rounded_rectangle((42,y-2,1457,y+461),14,outline=(120,200,165),width=4)
-        def point(x, y1):
-            return (750+(centre[0]-x)*scale, y+227+(y1-centre[1])*scale)
-        if y == 130:
-            x,t = point(320,-100)
-            d.ellipse((x-56,t-56,x+56,t+56),outline=draw.GREEN,width=8)
-            d.line([(x+105,t),(x+243,t)],fill=draw.GREEN,width=9)
-            d.polygon([(x+75,t),(x+115,t-18),(x+115,t+18)],fill=draw.GREEN)
-        else:
-            hinge = items[3][2][:3,3]
-            # Measure to the hinge nearest the switch, not to the mounting
-            # peg at the centre of the link. Keep the label off both centres.
-            axle = point(300, 0)
-            joint = point(*hinge[:2])
-            datum = y + 50
-            ink = (218, 66, 28)
-            for x, t in (axle, joint):
-                d.line([(x, t-12), (x, datum-22)], fill="white", width=9)
-                d.line([(x, t-12), (x, datum-22)], fill=ink, width=5)
-                d.ellipse((x-12,t-12,x+12,t+12), fill=ink, outline="white",width=3)
-            for (x, _), sign in ((axle, -1), (joint, 1)):
-                d.line([(x+sign*100,datum),(x+sign*25,datum)],fill=ink,width=6)
-                d.polygon([(x,datum),(x+sign*29,datum-12),(x+sign*29,datum+12)],fill=ink)
-            d.text((axle[0]-120,datum),'3 mm',anchor='rm',font=draw.F(52),fill=draw.DARK)
     return im
 
 
@@ -165,7 +186,7 @@ def bins(parts, num, angles):
     im.paste(Image.fromarray(pts.astype(np.uint8)),(20,120))
     x0 = 750-(parts[192][2][0,3]+dx)*scale
     d.line([(x0,755),(x0,1090)],fill=draw.DARK,width=4)
-    d.text((x0-30,925),'0°' if angles else '0 mm',anchor='rm',font=draw.F(37),fill=draw.DARK)
+    d.text((x0-30,925),'D   0°' if angles else '0 mm',anchor='rm',font=draw.F(41),fill=draw.DARK)
     y = 897
     x1 = x0+150*2.5*scale+90
     a,b = (x1,x0) if angles else (x0,x1)
@@ -178,8 +199,8 @@ def bins(parts, num, angles):
         d.line([(x,919),(x,964)],fill=tint,width=6)
         d.polygon([(x-84,965),(x-65,1070),(x+65,1070),(x+84,965)],fill=tint)
         d.ellipse((x-84,945,x+84,985),fill='white',outline=tint,width=7)
-        d.text((x,1116),f'{mm*3}°' if angles else f'{mm} mm',anchor='mm',
-               font=draw.F(37),fill=draw.DARK)
+        d.text((x,1116),f'D {mm*3}°' if angles else f'{mm} mm',anchor='mm',
+               font=draw.F(35),fill=draw.DARK)
     return im
 
 
@@ -228,7 +249,7 @@ def cam_turn(parts,ids):
     return im
 
 
-def ready(parts,num):
+def ready(parts,num,index):
     """Empty carriage returning to the switch, with the same two limits as at indexing."""
     out=Image.new('RGB',(1500,1370),'white')
     d=ImageDraw.Draw(out)
@@ -248,8 +269,8 @@ def ready(parts,num):
     for i,y in enumerate((120,690)):
         tile=inset.crop((35,y,1465,y+480)).resize((719,241),Image.Resampling.LANCZOS)
         out.paste(tile,(23+735*i,954))
-    d.text((375,1262),'233',anchor='mm',font=draw.F(50),fill=draw.GREEN)
-    d.text((1110,1262),'3 mm',anchor='mm',font=draw.F(50),fill='#c64812')
+    d.text((375,1262),str(index),anchor='mm',font=draw.F(50),fill=draw.GREEN)
+    d.text((1110,1262),'10 mm',anchor='mm',font=draw.F(50),fill='#c64812')
     return out
 
 
@@ -373,3 +394,31 @@ def mount_sockets(base, ids, spec, parts):
                 result.extend(((a,-unit,key),(b,unit,key)))
         return result
     return marks
+
+
+def retainer_section(parts, first, bodies, shafts):
+    """Cut the full row of sockets. The table keeps the two loose axles level."""
+    elbow, = bodies
+    frame = np.linalg.inv(parts[elbow][2])
+    p,c,_ = parts[elbow]
+    eye, up = np.array([1.,0,0]), [0,-1,0]
+    tri,k = draw.coloured(p+'.dat')
+    draw.TUBE['retainer-section.dat'] = cut(tri,k,np.zeros(3),eye)
+    items = [('retainer-section',c,np.eye(4),True)]
+    for i in [first,*shafts]:
+        p,c,m = parts[i]
+        items.append((p,c,frame@m,True))
+    # The tabletop is tangent to the outer face of the elbow at local Y = 10.
+    pic,_ = draw.raster(items,eye,684,440,(-27,-57,6),2,up)
+    view = Image.fromarray(pic)
+    ink = ImageDraw.Draw(view)
+    ink.rectangle((14,402,670,426),fill='#e4ebee')
+    ink.line((14,402,670,402), fill=draw.DARK,width=4)
+    # Fingertips steady the edges while the axles stand in their holes.
+    for x, sign in [(109,-1),(575,1)]:
+        ink.rounded_rectangle((x-83*(sign<0),179,x+83*(sign>0),396),
+                              radius=40,fill='#fae1c9',outline='#935f40',width=3)
+        middle = x+sign*41
+        ink.rounded_rectangle((middle-24,297,middle+24,357),radius=17,
+                              fill='#ffeede', outline='#af7f5e',width=2)
+    return view

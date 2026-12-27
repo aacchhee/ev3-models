@@ -283,7 +283,7 @@ def travel(meshes):
           f"first mounting link at {mount_turn:+.4f} LDU")
 
     # The unloaded switch and stops meet during the manual approach.
-    # Stop at the first click or 6 mm beyond the working stroke.
+    # Stop at the first click or at 10 mm between the two visible centres.
     sensor = one(95648)
     nose = list(surface(sensor, meshes))
     x, cy, cz = point(sensor, 0, -40, -80)
@@ -291,15 +291,19 @@ def travel(meshes):
     stops = [max(rows(pid, 20), key=lambda r: point(r)[0]) for pid in (48989, 32140)]
     edges = [max(v[0] for v in surface(r, meshes)) for r in stops]
     contact = x - max(edges)
-    cap = hi + 15
-    if not hi < free_turn < contact < cap < mount_turn:
+    from manual import home_pose, limit_pose, ruler_travel
+    axle, foot = point(by_id[73])[0], point(by_id[256])[0]
+    cap = ruler_travel(axle,foot)
+    near((axle,), (right,), "exposed front axle")
+    near((axle-foot-contact,axle-foot-cap), (30,25), "12 and 10 mm front references")
+    near((axle-point(mount)[0]-cap,), (8,), "3.2 mm hidden hinge offset")
+    if not hi < free_turn < contact < cap < hi+15 < mount_turn:
         raise ValueError(("manual switch approach", hi, free_turn, contact, cap, mount_turn))
     if any(px < max(edges)+cap and (abs(py-cy) > 10 or abs(pz-cz) > 10) for px, py, pz in nose):
         raise ValueError("Stop reaches beyond button into switch body")
     print(f"Switch gap {contact-hi:.4f} LDU, first touch {contact:+.4f}, limit {cap:+.1f} LDU")
 
-    from manual import home_pose, limit_pose
-
+    print("Front marks 12 mm at plunger contact, 10 mm at stop, hidden hinge 3.2 mm clear")
     flat = [r for _, group in groups for r in group]
     radius = 15/sin(pi/10)
     for dx in (contact, cap):

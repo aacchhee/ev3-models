@@ -151,7 +151,9 @@ def drive(parts):
                 if line.startswith('1 ')]
     if {name for name,t in children} != {'99385c01.dat','99386.dat'}:
         raise ValueError('Recheck touch sensor children')
-    for dx in [*range(-360,46,6),contact,45]:
+    from manual import ruler_travel
+    limit = ruler_travel(parts[73][1][0,3],parts[256][1][0,3])
+    for dx in [*range(-360,46,6),contact,limit,45]:
         travel = max(0,dx-contact)
         if travel>5.6:
             raise ValueError(('Plunger overtravel',travel))
@@ -326,7 +328,9 @@ def cables(parts,plan):
 
     entry()
     static = []
-    travel = [*range(-360,46,9),30,39.4065]
+    from manual import ruler_travel
+    limit = ruler_travel(parts[73][1][0,3],parts[256][1][0,3])
+    travel = [*range(-360,46,9),30,39.4065,limit]
     for key,nominal in [('touch',350),('colour',250),('drive',500),('feeder',350)]:
         minimum = float('inf')
         for dx in (travel if key=='feeder' else [0]):
