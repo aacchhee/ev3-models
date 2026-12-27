@@ -474,7 +474,9 @@ function showCredits(course) {
   if (video.hidden) video.removeAttribute('href');
   else video.href=selected.youtube;
   const changes=link.hidden ? '' : credit.slice(byline.length);
-  el('changes').textContent=changes+(redrawn||hasPlates ? ' · '+t('redraw') : '');
+  const rover=['discovery','endeavour','droidbot-2'].includes(section);
+  const addCredit=(redrawn||hasPlates) && !(rover && credit.includes('LDraw.org'));
+  el('changes').textContent=changes+(addCredit ? ' · '+t(rover ? 'roverRedraw' : 'redraw') : '');
   el('drawingTerms').hidden=!info?.own || !!info.license;
   el('licence').hidden=!course || !!info && !info.license && !info.own;
   el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
@@ -614,7 +616,11 @@ function showCourse() {
       thumb.classList.add('drawing');
       thumb.prepend(node('b',t('original')+' · '+page));
       el('drawings').append(thumb);
-    } else el('drawings').append(...companionPage(page,openPage));
+    } else {
+      // A counted tray can accompany an unaltered page of the original manual.
+      el('drawings').append(...companionPage(page,openPage));
+      if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
+    }
     el('toSteps').onclick=()=>{
       closeOverview();
       el('reader').hidden=true;
@@ -717,8 +723,15 @@ function drawCards() {
   const [set,level,colour]=filters.map(select=>select.value);
   const found=Object.fromEntries(Object.keys(kinds).map(id=>[id,{cards:[]}]));
   for (const item of items) {
-    // A version counts when it passes every filter on its own.
-    const fitting=item.profiles.filter(p=>(!set || sets[p.id]?.some(kit=>setFilter(kit)===set)) &&
+    let profiles=item.profiles;
+    // Discovery shares one guide. Match a version name or kit number
+    // (e.g. 95650) on the same profile as the set and colour filters.
+    if (searching && item.id==='discovery') {
+      const matches=profiles.map(p=>[p.name,profileName(p),p.id,p.kit,...variants[p.id].name].join(' ').toLowerCase().split(/\s+/));
+      const specific=term.filter(w=>matches.some(words=>words.includes(w)));
+      profiles=profiles.filter((p,i)=>specific.every(w=>matches[i].includes(w)));
+    }
+    const fitting=profiles.filter(p=>(!set || sets[p.id]?.some(kit=>setFilter(kit)===set)) &&
       (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.id)===colour))
       .sort((a,b)=>rank(b.id)-rank(a.id))[0];
     if (!fitting) continue;
@@ -989,7 +1002,9 @@ function show() {
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
-    const name=t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
+    const pair=(version==='discovery-dual' || version==='droidbot-2') && p.ports[port]==='color';
+    const name=pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
+      t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
     const number=p.optionalParts[port];
     const device=number==='53787'?partCards[number].name[locale]:name;
     box.append(pin,number ? partLine('span',device+' '+number+' · '+t('optional')) : node('span',name));

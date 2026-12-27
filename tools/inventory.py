@@ -38,6 +38,9 @@ def documents():
         folder = ROOT / "robots" / key
         name, state = r["name"].replace("|", "·"), STATES[r["guide"]]
         page = ["# " + name, "", state, ""]
+        if (folder / "GUIDE.md").is_file():
+            page += ["[Building guide](GUIDE.md) · [Norsk bokmål](GUIDE.nb.md) · "
+                     "[Русский](GUIDE.ru.md) · [Deutsch](GUIDE.de.md)", ""]
         model = r.get("model")
         if model:
             path = ROOT / model
@@ -49,6 +52,8 @@ def documents():
                          "[Editing instructions](../../STEP-PLANS.md)", ""]
             if (path.parent / "BUILD.md").is_file():
                 page += [f"[Build notes](../../{path.parent.relative_to(ROOT)}/BUILD.md)", ""]
+        if (folder / "PARTS.md").is_file():
+            page += ["[Parts and cables](PARTS.md)", ""]
         if key in catalogue:
             source = catalogue[key]
             if source != load(folder / "profile.json") or r["api"] != [x["id"] for x in source["profiles"]]:

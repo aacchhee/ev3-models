@@ -1,0 +1,111 @@
+"""Pull the new parts of a step back along their insertion line and aim the arrows.
+
+A drawing row is [part id, colour, position, matrix], as in render.stages. A move is
+(indices, vector): these rows, counted from 0, are drawn shifted by the vector. The
+straight way home is the reverse of it. Each line of pins, axles and holes on which parts
+come together gets one arrow for every shift. A vector across such a line is an error.
+Pins moulded onto a connector, such as those of 48989, are unknown here. Add their arrows by hand.
+"""
+
+import numpy as np
+
+from connections import placed
+
+GAP = 12  # Shortest gap in LDU in which an arrow still reads as one.
+
+
+def joints(library, rows):
+    """Yield (row in the hole, row with the hole, axis, inside ends, hole ends)."""
+    parts = [f"{row[0]}.dat" for row in rows]
+    frames = []
+    for _, _, position, matrix in rows:
+        frame = np.eye(4)
+        frame[:3, :3], frame[:3, 3] = np.reshape(matrix, (3, 3)), position
+        frames.append(frame)
+    holes = [
+        (i, *placed(np.array(ends), frames[i]))
+        for i, part in enumerate(parts)
+        for ends in library.holes(part)
+    ]
+    if not holes:
+        return
+    owner = np.array([h[0] for h in holes])
+    start, end = (np.array([h[k] for h in holes]) for k in (1, 2))
+    for i, part in enumerate(parts):
+        if not library.male(part):
+            continue
+        a, b = placed(library.pin_axis(part), frames[i])
+        length = np.linalg.norm(b - a)
+        axis = (b - a) / length
+        far = np.linalg.norm(np.cross(start - a, axis), axis=1)
+        s, e = (start - a) @ axis, (end - a) @ axis
+        along = np.abs(e - s) / np.linalg.norm(end - start, axis=1) > 0.99985
+        inside = np.minimum(np.maximum(s, e), length) - np.maximum(np.minimum(s, e), 0)
+        for k in np.flatnonzero((owner != i) & (far < 1) & along & (inside > 3)):
+            yield i, int(owner[k]), axis, (a, b), (start[k], end[k])
+
+
+def pull(library, rows, moves):
+    """Return the shifted rows and the arrows as pairs of points."""
+    shift = np.zeros((len(rows), 3))
+    for indices, vector in moves:
+        if not np.any(vector):
+            raise ValueError("A move needs a direction")
+        for i in indices:
+            if shift[i].any():
+                raise ValueError(f"Row {i} moves twice")
+            shift[i] = vector
+    lines = []  # (a point, axis, {row: (from, to) along the axis after the shift})
+    for male, hole, axis, pin, socket in joints(library, rows):
+        apart = shift[male] - shift[hole]
+        distance = np.linalg.norm(apart)
+        pair = f"rows {male} ({rows[male][0]}) and {hole} ({rows[hole][0]})"
+        if abs(apart @ axis) < 0.9998 * distance:
+            raise ValueError(f"{pair} cannot slide along {apart.round(1).tolist()}")
+        for point, direction, parts in lines:
+            if (
+                abs(direction @ axis) > 0.9998
+                and np.linalg.norm(np.cross(pin[0] - point, direction)) < 1
+            ):
+                break
+        else:
+            point, direction, parts = pin[0], axis, {}
+            lines.append((point, direction, parts))
+        spans = [
+            sorted(float((end + shift[i] - point) @ direction) for end in ends)
+            for i, ends in ((male, pin), (hole, socket))
+        ]
+        if (
+            distance > 0.1
+            and (short := min(spans[0][1], spans[1][1]) - max(spans[0][0], spans[1][0])) > 0
+        ):
+            raise ValueError(f"{pair} still overlap by {short:.0f} LDU, pull further")
+        for i, (low, high) in zip((male, hole), spans):
+            known = parts.get(i, (low, high))
+            parts[i] = min(low, known[0]), max(high, known[1])
+    arrows = []
+    for point, axis, parts in lines:
+        for vector in sorted({tuple(shift[i]) for i in parts if shift[i].any()}):
+            if abs(vector @ axis) < 0.9998 * np.linalg.norm(vector):
+                continue
+            sign = -np.sign(vector @ axis)
+            mine = [i for i in parts if tuple(shift[i]) == vector]
+            tip = max(max(sign * end for end in parts[i]) for i in mine)
+            ahead = [
+                near
+                for i in parts
+                if i not in mine
+                if (near := min(sign * end for end in parts[i])) > tip - 1
+            ]
+            if not ahead:
+                continue
+            if min(ahead) - tip < GAP:
+                raise ValueError(
+                    f"Pull row {mine[0]} ({rows[mine[0]][0]}) {GAP + tip - min(ahead):.0f} LDU further"
+                )
+            arrows.append([(point + axis * sign * place).tolist() for place in (tip, min(ahead) - 2)])
+    moved = [
+        [pid, colour, (np.array(position) + shift[i]).tolist(), matrix]
+        for i, (pid, colour, position, matrix) in enumerate(rows)
+    ]
+    return moved, arrows

@@ -128,6 +128,7 @@ header>#guideNav .guideChoice{min-width:0;flex-wrap:nowrap}
 header>#guideNav select{min-width:2rem}
 header>#guideNav [role=tablist],header:has(>#guideNav) #back{flex:none;white-space:nowrap}
 header:has(>#guideNav) #lang{flex:none;width:clamp(6.7rem,14vw,8rem);padding-inline:.45rem}
+@media(min-width:901px){:root:lang(nb) header:has(>#guideNav) #lang{width:9rem}}
 header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 @media(max-width:900px){
   header:has(#variantsTab:not([hidden])){column-gap:.3rem}
@@ -497,6 +498,11 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .lead{position:relative;grid-template-rows:1fr}
 #drawings .lead>b{position:absolute;inset:.35rem .5rem auto;z-index:1}
 .side #drawings>.lead{align-self:start}
+/* Rover plates use the top corners for step numbers and insertion details. */
+#workshop:has(:is(#guide-discovery,#guide-endeavour,#guide-droidbot-2):not([hidden])) #drawings>.lead{
+  grid-template-rows:auto 1fr;gap:.25rem;
+}
+#workshop:has(:is(#guide-discovery,#guide-endeavour,#guide-droidbot-2):not([hidden])) #drawings>.lead>b{position:static}
 
 /* The catalogue: kinds first, then one row of filters, then robots. */
 /* The kinds wrap into full rows, at any width, zoom or language. Nothing scrolls out of sight. */

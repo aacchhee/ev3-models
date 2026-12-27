@@ -4,5 +4,6 @@
     "endeavour"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/endeavour/model.ldr"
+  "model": "cad/lessons/geometry/models/endeavour/model.ldr",
+  "plan": "cad/lessons/geometry/models/endeavour/plan.json"
 }

@@ -11,10 +11,10 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [COR3](robots/cor3) | Illustrated | — |
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
 | [DINOR3X](robots/dinor3x) | Red · incomplete steps | — |
-| [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/model.ldr) |
+| [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
 | [DomaBot](robots/domabot) | Red · incomplete steps | — |
 | [Driving Bas3](robots/driving-bas3) | Illustrated | — |
-| [DroidBot 2.0](robots/droidbot-2) | Illustrated | — |
+| [DroidBot 2.0](robots/droidbot-2) | Illustrated | [LDraw](cad/classroom/geometry/models/droidbot-2/model.ldr) |
 | [DroidBot Jr](robots/droidbot-jr) | Illustrated | [LDraw](cad/lessons/geometry/models/droidbot-jr/model.ldr) |
 | [East3r Bunny](robots/east3r-bunny) | Illustrated | — |
 | [Egg Decorator](robots/egg-decorator) | Red · incomplete steps | — |

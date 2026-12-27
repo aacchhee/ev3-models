@@ -96,7 +96,8 @@ if (require.main===module) for (const [key, rows] of Object.entries(models)) {
   const pieces = rows.map(place);
   check(key, pieces);
   const complete = key === 'droidbot-2' ? require('./droidbot-caster.cjs')(pieces) : pieces;
-  const file = path.join(out, key + '.png');
+  const folder = require('../planned.cjs')(key) ? build : out;
+  const file = path.join(folder, key + '.png');
   render(complete, views[key], 1440, file, 2);
   console.log(key, complete.length, 'components', fs.statSync(file).size, 'bytes');
   if (key === 'triple-torque') {
