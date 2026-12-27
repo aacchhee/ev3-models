@@ -420,6 +420,11 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
   .guideChoice{flex:1 1 auto}
   #drawings .lead .plate{height:clamp(13rem,calc(var(--screen) - 33rem),30rem)}
 }
+/* Keep the Core Set actions together with the drawing, above the longer kit notes. */
+#workshop.coreBuild>#needs{order:3}
+@media(max-width:580px){
+  .coreBuild #drawings .lead .plate{height:clamp(10rem,calc(var(--screen) - 38rem),26rem)}
+}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media(max-height:29.99rem){.stepBar{position:relative}}
 

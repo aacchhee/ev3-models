@@ -506,6 +506,8 @@ function showCourse() {
     const hide=item!==course;
     if (item.hidden!==hide) item.hidden=hide;
   }
+  const coreBuild=['driving-base','color-sorter','gyro-boy'].includes(guide);
+  el('workshop').classList.toggle('coreBuild',coreBuild);
   const info=supplements[section];
   el('chapters').hidden=!!info?.own;
   const chapters = [...course.querySelectorAll('.chapter')];
@@ -547,7 +549,8 @@ function showCourse() {
     el('guideWiring').open=position===route.length-1;
     // The introduction has done its job once building starts.
     el('detail').classList.toggle('stepping',position>0);
-    el('needs').hidden=position>0 || !el('partsList').childElementCount;
+    el('needs').hidden=position>0 || !el('partsList').childElementCount ||
+      (guide==='driving-base' && section!==guide);
     select.parentElement.style.setProperty('--done',(position+1)/route.length);
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
@@ -581,7 +584,8 @@ function showCourse() {
     el('seePage').hidden=!!plate;
     if (supplements[section]?.own) {
       el('seePage').hidden=true;
-      el('frameHint').hidden=false;
+      // The last drawing in each Core Set sequence is a check of the finished assembly.
+      el('frameHint').hidden=coreBuild && position===route.length-1;
       el('frameHint').textContent=t('added');
       el('drawings').append(...ownAssembly(index+1,Number(step.dataset.step)));
     } else if(plate) {
@@ -898,7 +902,8 @@ function showParts() {
   }
 }
 function introduction(id) {
-  const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
+  const {summary}=introductions[id], {projects,use:notes=[]}=introductions[guide] || introductions[id];
+  const use=guide==='color-sorter' ? [...notes,...needs[guide].code] : notes;
   el('summary').textContent=summary[locale];
   // Limits and motor directions of our own models belong beside the tasks, where the program is written.
   el('use').hidden=!use.length;
