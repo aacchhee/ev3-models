@@ -1,0 +1,2293 @@
+{
+  "source": "assembly.ldr",
+  "reader": {
+    "kit": 45544,
+    "source": "https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf",
+    "title": "Discovery",
+    "designer": "Sanjay and Arvind Seshan",
+    "license": "CC BY-NC-SA 4.0"
+  },
+  "cover": {
+    "eye": [
+      0.74,
+      -0.58,
+      -1
+    ],
+    "refs": [
+      156,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      37,
+      36,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      151,
+      152,
+      153,
+      154,
+      155
+    ]
+  },
+  "steps": [
+    {
+      "id": "drive-frame",
+      "refs": [
+        6,
+        8,
+        104,
+        105,
+        106,
+        120,
+        121,
+        122,
+        129
+      ],
+      "eye": [
+        0,
+        1,
+        1e-05
+      ],
+      "text": [
+        [
+          "Pin the two large motors to the rectangular frame with four red stop pins. Line up the red wheel hubs. On each side, find the red pin nearest the cable sockets. Push the cross-shaped end of a blue pin into its hollow end. The round blue end sticks out, as in the close-up."
+        ],
+        [
+          "Fest de to store motorene til den rektangulære rammen med fire røde stoppinner. De røde hjulnavene skal stå rett overfor hverandre. Finn den røde pinnen nærmest kabelkontaktene på hver side. Stikk den kryssformede enden av en blå pinne inn i den hule enden. Den runde blå enden skal stikke ut, som på detaljbildet."
+        ],
+        [
+          "Закрепите два больших мотора на прямоугольной раме четырьмя красными штифтами с упором. Выровняйте красные ступицы колёс. С каждой стороны найдите красный штифт, который ближе к разъёмам для кабелей. Вставьте в его полый конец крестообразный конец синего штифта. Круглый синий конец должен выступать наружу, как на крупном плане."
+        ],
+        [
+          "Befestige die beiden großen Motoren mit vier roten Stoppstiften am rechteckigen Rahmen. Richte die roten Radnaben aufeinander aus. Suche auf jeder Seite den roten Stift, der näher an den Kabelbuchsen sitzt. Stecke das kreuzförmige Ende eines blauen Stifts in sein hohles Ende. Das runde blaue Ende steht heraus wie in der Detailansicht."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            6,
+            8,
+            104,
+            105,
+            106,
+            120,
+            121,
+            122,
+            129
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "white-arm",
+      "refs": [
+        7,
+        16,
+        24,
+        27,
+        131,
+        132,
+        83
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Turn the motors over, so that the frame is underneath. Push the long light grey axle through the cross-shaped middle hole of the raised part on top of each motor. Put five black pins into a white L-shaped beam, as in the small picture. Three pins point towards the middle of the robot and two point outwards. Slide the end hole of the long arm onto the axle and pin the beam to the outside of the motor. The other end of the axle stays free."
+        ],
+        [
+          "Snu motorene, slik at rammen ligger under. Skyv den lange lysegrå akslingen gjennom det kryssformede hullet midt i den opphøyde delen oppå hver motor. Sett fem svarte pinner i en hvit L-formet bjelke, som på det lille bildet. Tre pinner skal peke inn mot midten av roboten og to utover. Skyv endehullet i den lange armen inn på akslingen og fest bjelken på utsiden av motoren. Den andre enden av akslingen skal være fri."
+        ],
+        [
+          "Переверните моторы так, чтобы рама оказалась снизу. Проденьте длинную светло-серую ось через крестообразное отверстие в середине выступа сверху на каждом моторе. Вставьте в белую Г-образную балку пять чёрных штифтов, как на маленьком рисунке. Три штифта смотрят к середине робота, а два наружу. Наденьте крайнее отверстие длинного плеча на ось и закрепите балку снаружи мотора. Другой конец оси остаётся свободным."
+        ],
+        [
+          "Drehe die Motoren um, sodass der Rahmen unten liegt. Schiebe die lange hellgraue Achse durch das Kreuzloch in der Mitte des erhöhten Teils oben auf jedem Motor. Stecke fünf schwarze Stifte in einen weißen L-förmigen Balken wie im kleinen Bild. Drei Stifte zeigen zur Mitte des Roboters, zwei nach außen. Schiebe das Endloch des langen Schenkels auf die Achse und befestige den Balken außen am Motor. Das andere Ende der Achse bleibt frei."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            7,
+            16,
+            24,
+            27,
+            131,
+            132,
+            83
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "front-frame",
+      "refs": [
+        28,
+        29,
+        30,
+        56,
+        57,
+        58,
+        67,
+        74,
+        130
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Take the smaller rectangular frame. Fix two black T-shaped beams to it with two black pins and two long blue pins, as in the small pictures. Put two more black pins in the top edge, pointing up. Push the frame sideways onto the two free pins of the white beam. The frame stands upright in front of the motors and the T-shaped beams face forward."
+        ],
+        [
+          "Ta den mindre rektangulære rammen. Fest to svarte T-formede bjelker til den med to svarte pinner og to lange blå pinner, som på de små bildene. Sett to svarte pinner til i overkanten, slik at de peker opp. Skyv rammen sidelengs inn på de to ledige pinnene i den hvite bjelken. Rammen skal stå loddrett foran motorene, med de T-formede bjelkene vendt fremover."
+        ],
+        [
+          "Возьмите прямоугольную раму меньшего размера. Закрепите на ней две чёрные Т-образные балки двумя чёрными и двумя длинными синими штифтами, как на маленьких рисунках. Ещё два чёрных штифта вставьте в верхнюю грань, чтобы они смотрели вверх. Наденьте раму сбоку на два свободных штифта белой балки. Рама стоит вертикально перед моторами, а Т-образные балки смотрят вперёд."
+        ],
+        [
+          "Nimm den kleineren rechteckigen Rahmen. Befestige daran zwei schwarze T-förmige Balken mit zwei schwarzen und zwei langen blauen Stiften wie in den kleinen Bildern. Stecke zwei weitere schwarze Stifte in die Oberkante, sie zeigen nach oben. Schiebe den Rahmen seitlich auf die beiden freien Stifte des weißen Balkens. Der Rahmen steht aufrecht vor den Motoren, die T-förmigen Balken zeigen nach vorne."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            28,
+            29,
+            30,
+            56,
+            57,
+            58,
+            67,
+            74,
+            130
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "second-pins",
+      "refs": [
+        23,
+        72,
+        73
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Put three black pins on the other side for the next white beam. One goes into the motor, in the hole in front of the long axle. Two go into the two lower holes in the side of the front frame."
+        ],
+        [
+          "Sett tre svarte pinner på den andre siden til den neste hvite bjelken. Én skal i motoren, i hullet foran den lange akslingen. To skal i de to nederste hullene i siden av frontrammen."
+        ],
+        [
+          "С другой стороны вставьте три чёрных штифта для второй белой балки. Один вставьте в мотор, в отверстие перед длинной осью. Два вставьте в два нижних отверстия в боковой стороне передней рамы."
+        ],
+        [
+          "Stecke auf der anderen Seite drei schwarze Stifte für den nächsten weißen Balken ein. Einer kommt in den Motor, in das Loch vor der langen Achse. Zwei kommen in die beiden unteren Löcher an der Seite des vorderen Rahmens."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            23,
+            72,
+            73
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "second-arm",
+      "refs": [
+        17,
+        26,
+        88
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Push the second white L-shaped beam onto the three pins and the end of the long axle. Put the two new black pins into its long arm so that they point outwards, just as on the first side. You will need them later."
+        ],
+        [
+          "Skyv den andre hvite L-formede bjelken inn på de tre pinnene og enden av den lange akslingen. Sett de to nye svarte pinnene i den lange armen slik at de peker utover, akkurat som på den første siden. Du trenger dem senere."
+        ],
+        [
+          "Наденьте вторую белую Г-образную балку на три штифта и на конец длинной оси. Два новых чёрных штифта вставьте в её длинное плечо, чтобы они смотрели наружу, как с первой стороны. Они понадобятся позже."
+        ],
+        [
+          "Schiebe den zweiten weißen L-förmigen Balken auf die drei Stifte und das Ende der langen Achse. Stecke die beiden neuen schwarzen Stifte so in seinen langen Schenkel, dass sie nach außen zeigen, genau wie auf der ersten Seite. Du brauchst sie später."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            17,
+            26,
+            88
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "caster-brackets",
+      "refs": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        127,
+        128
+      ],
+      "eye": [
+        0.51,
+        0.68,
+        1
+      ],
+      "text": [
+        [
+          "Put two blue pins and one black pin into each black three-hole connector, as in the small picture. Lift the robot and look at its back from below, as in the large picture. Put one connector on each motor. Its black pin goes into the middle hole below the cable socket. The round blue ends point down."
+        ],
+        [
+          "Sett to blå pinner og én svart pinne i hver svart kobling med tre hull, som på det lille bildet. Løft roboten og se på baksiden nedenfra, som på det store bildet. Sett én kobling på hver motor. Den svarte pinnen skal inn i det midterste hullet under kabelkontakten. De runde blå endene skal peke ned."
+        ],
+        [
+          "Вставьте в каждый чёрный соединитель с тремя отверстиями два синих и один чёрный штифт, как на маленьком рисунке. Поднимите робота и посмотрите на него сзади снизу, как на большом рисунке. Закрепите на каждом моторе по одному соединителю. Его чёрный штифт входит в среднее отверстие под разъёмом для кабеля. Круглые синие концы смотрят вниз."
+        ],
+        [
+          "Stecke zwei blaue Stifte und einen schwarzen Stift in jeden schwarzen Verbinder mit drei Löchern wie im kleinen Bild. Hebe den Roboter an und schau ihn von hinten unten an wie im großen Bild. Befestige an jedem Motor einen Verbinder. Sein schwarzer Stift kommt in das mittlere Loch unter der Kabelbuchse. Die runden blauen Enden zeigen nach unten."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            112,
+            113,
+            114,
+            115,
+            116,
+            117,
+            127,
+            128
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "caster",
+      "refs": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        118,
+        119,
+        155
+      ],
+      "eye": [
+        1,
+        -0.83,
+        1
+      ],
+      "text": [
+        [
+          "Press the steel ball firmly into the dark grey socket. Then build the ball caster in the order of the first three small pictures. Take the two black connectors from step 6 off again. Push their blue pins into the top of the grey connectors, as in the fourth small picture. Now push everything onto the rear of the robot together. The black pins go into the motors and the grey pins into the frame. Check that the ball rolls."
+        ],
+        [
+          "Trykk stålkulen godt inn i den mørkegrå holderen. Bygg så kulehjulet i samme rekkefølge som på de tre første små bildene. Ta av de to svarte koblingene fra trinn 6 igjen. Trykk de blå pinnene ned i de grå koblingene, som på det fjerde lille bildet. Skyv så alt samlet inn bak på roboten. De svarte pinnene skal inn i motorene og de grå pinnene inn i rammen. Sjekk at kulen ruller."
+        ],
+        [
+          "Плотно вставьте стальной шар в тёмно-серое гнездо. Затем соберите шаровую опору в порядке первых трёх маленьких рисунков. Снова снимите два чёрных соединителя из шага 6. Вставьте их синие штифты сверху в серые соединители, как на четвёртом маленьком рисунке. Теперь установите всё вместе на робота сзади. Чёрные штифты входят в моторы, а серые в раму. Проверьте, что шар катается."
+        ],
+        [
+          "Drücke die Stahlkugel fest in die dunkelgraue Fassung. Baue dann die Kugelrolle in der Reihenfolge der ersten drei kleinen Bilder. Nimm die beiden schwarzen Verbinder aus Schritt 6 wieder ab. Stecke ihre blauen Stifte von oben in die grauen Verbinder wie im vierten kleinen Bild. Schiebe dann alles zusammen hinten an den Roboter. Die schwarzen Stifte kommen in die Motoren, die grauen Stifte in den Rahmen. Prüfe, ob die Kugel rollt."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            107,
+            108,
+            109,
+            110,
+            111,
+            118,
+            119,
+            155
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "rear-brackets",
+      "refs": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "eye": [
+        1,
+        -0.83,
+        1
+      ],
+      "text": [
+        [
+          "Put two blue pins into each black three-hole connector. Push the round blue ends into the two outer holes above the cable socket of each motor. The middle hole of the connector points up."
+        ],
+        [
+          "Sett to blå pinner i hver svart kobling med tre hull. Skyv de runde blå endene inn i de to ytterste hullene over kabelkontakten på hver motor. Det midterste hullet i koblingen skal peke opp."
+        ],
+        [
+          "Вставьте по два синих штифта в каждый чёрный соединитель с тремя отверстиями. Круглые синие концы вставьте в два крайних отверстия над разъёмом для кабеля на каждом моторе. Среднее отверстие соединителя смотрит вверх."
+        ],
+        [
+          "Stecke zwei blaue Stifte in jeden schwarzen Verbinder mit drei Löchern. Schiebe die runden blauen Enden bei jedem Motor in die beiden äußeren Löcher über der Kabelbuchse. Das mittlere Loch des Verbinders zeigt nach oben."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "rear-support",
+      "refs": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Lay the two light grey nine-hole beams on top of each other and join them with three black pins. Put two black pins in the bottom and four in the top, as in the small pictures. Press the two bottom pins into the middle holes of the black connectors."
+        ],
+        [
+          "Legg de to lysegrå bjelkene med ni hull oppå hverandre og fest dem sammen med tre svarte pinner. Sett to svarte pinner på undersiden og fire på oversiden, som på de små bildene. Trykk de to nederste pinnene ned i de midterste hullene i de svarte koblingene."
+        ],
+        [
+          "Положите две светло-серые балки с девятью отверстиями одну на другую и соедините тремя чёрными штифтами. Вставьте два чёрных штифта снизу и четыре сверху, как на маленьких рисунках. Вставьте два нижних штифта в средние отверстия чёрных соединителей."
+        ],
+        [
+          "Lege die beiden hellgrauen Balken mit neun Löchern aufeinander und verbinde sie mit drei schwarzen Stiften. Stecke unten zwei und oben vier schwarze Stifte ein wie in den kleinen Bildern. Drücke die beiden unteren Stifte in die mittleren Löcher der schwarzen Verbinder."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "mount-brick",
+      "refs": [
+        75,
+        100,
+        101,
+        102,
+        124,
+        125,
+        126
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Put the battery in the EV3 brick first, because later the motors are in the way. Put two long blue pins into each red three-hole beam. Push one red beam onto each side of the brick, near ports 1 to 4. Press the brick down onto the six upright black pins. The display faces up and ports A to D face the front."
+        ],
+        [
+          "Sett først batteriet i EV3-klossen, for senere er motorene i veien. Sett to lange blå pinner i hver rød bjelke med tre hull. Fest én rød bjelke på hver side av klossen, ved port 1 til 4. Trykk klossen ned på de seks svarte pinnene som peker opp. Skjermen skal vende opp og port A til D fremover."
+        ],
+        [
+          "Сначала вставьте аккумулятор в блок EV3, потом будут мешать моторы. Вставьте по два длинных синих штифта в каждую красную балку с тремя отверстиями. Закрепите по одной красной балке с каждой стороны блока рядом с портами 1–4. Наденьте блок сверху на шесть чёрных штифтов, которые смотрят вверх. Экран смотрит вверх, а порты A–D вперёд."
+        ],
+        [
+          "Setze zuerst den Akku in den EV3-Stein ein, später sind die Motoren im Weg. Stecke zwei lange blaue Stifte in jeden roten Balken mit drei Löchern. Befestige je einen roten Balken an jeder Seite des Steins bei den Anschlüssen 1 bis 4. Drücke den Stein von oben auf die sechs schwarzen Stifte, die nach oben zeigen. Der Bildschirm zeigt nach oben, die Anschlüsse A bis D zeigen nach vorne."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            75,
+            100,
+            101,
+            102,
+            124,
+            125,
+            126
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "uprights",
+      "refs": [
+        81,
+        82,
+        84,
+        85,
+        86,
+        87,
+        103,
+        123
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Push a 13-hole beam onto the blue pins at the rear on each side. Its bottom hole goes onto the blue pin from step 1. Pin an 11-hole beam to each side of the brick at the front with two black pins. Its bottom hole goes onto the rear one of the two free black pins on the white beam."
+        ],
+        [
+          "Skyv en bjelke med 13 hull inn på de blå pinnene bak på hver side. Det nederste hullet skal inn på den blå pinnen fra trinn 1. Fest en bjelke med 11 hull foran på hver side av klossen med to svarte pinner. Det nederste hullet skal inn på den bakerste av de to ledige svarte pinnene på den hvite bjelken."
+        ],
+        [
+          "С каждой стороны наденьте сзади балку с 13 отверстиями на синие штифты. Её нижнее отверстие надевается на синий штифт из шага 1. Спереди с каждой стороны закрепите на блоке балку с 11 отверстиями двумя чёрными штифтами. Её нижнее отверстие надевается на задний из двух свободных чёрных штифтов белой балки."
+        ],
+        [
+          "Schiebe auf jeder Seite hinten einen Balken mit 13 Löchern auf die blauen Stifte. Sein unterstes Loch kommt auf den blauen Stift aus Schritt 1. Befestige auf jeder Seite vorne einen Balken mit 11 Löchern mit zwei schwarzen Stiften am Stein. Sein unterstes Loch kommt auf den hinteren der beiden freien schwarzen Stifte am weißen Balken."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            81,
+            82,
+            84,
+            85,
+            86,
+            87,
+            103,
+            123
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "crossbeam",
+      "refs": [
+        59
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Push the long white crossbeam onto the two blue pins at the front. It sticks out by the same length on both sides."
+        ],
+        [
+          "Skyv den lange hvite tverrbjelken inn på de to blå pinnene foran. Den skal stikke like langt ut på begge sider."
+        ],
+        [
+          "Наденьте длинную белую поперечную балку на два синих штифта спереди. Она должна одинаково выступать с обеих сторон."
+        ],
+        [
+          "Schiebe den langen weißen Querbalken vorne auf die beiden blauen Stifte. Er steht auf beiden Seiten gleich weit über."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            59
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "wheels",
+      "refs": [
+        156,
+        1,
+        2,
+        3,
+        4,
+        18,
+        19,
+        20,
+        21,
+        22,
+        25,
+        133
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Push each tyre onto a rim. Slide a white pointed piece onto a dark grey axle, up to its wide end. Add the wheel, a light grey bush and a light grey five-hole beam. The axle goes through the fourth hole from the top of the beam. Push the axle into the red hub and the top hole of the beam onto the free black pin. The last small picture shows this without the wheel. Do the same on the other side."
+        ],
+        [
+          "Tre hvert dekk på en felg. Skyv en hvit spiss del inn på en mørkegrå aksling, helt til den brede enden. Sett på hjulet, en lysegrå hylse og en lysegrå bjelke med fem hull. Akslingen skal gå gjennom det fjerde hullet ovenfra i bjelken. Skyv akslingen inn i det røde navet og det øverste hullet i bjelken inn på den ledige svarte pinnen. Det siste lille bildet viser dette uten hjulet. Gjør det samme på den andre siden."
+        ],
+        [
+          "Наденьте каждую шину на обод. Наденьте белую заострённую деталь на тёмно-серую ось до её широкого конца. Затем добавьте колесо, светло-серую втулку и светло-серую балку с пятью отверстиями. Ось проходит через четвёртое отверстие балки сверху. Вставьте ось в красную ступицу, а верхнее отверстие балки наденьте на свободный чёрный штифт. На последнем маленьком рисунке это показано без колеса. Повторите с другой стороны."
+        ],
+        [
+          "Ziehe jeden Reifen auf eine Felge. Schiebe ein weißes spitzes Teil auf eine dunkelgraue Achse, bis an ihr breites Ende. Stecke dann das Rad, eine hellgraue Buchse und einen hellgrauen Balken mit fünf Löchern auf. Die Achse geht durch das vierte Loch des Balkens von oben. Schiebe die Achse in die rote Nabe und das oberste Loch des Balkens auf den freien schwarzen Stift. Das letzte kleine Bild zeigt das ohne Rad. Mache dasselbe auf der anderen Seite."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            156,
+            1,
+            2,
+            3,
+            4,
+            18,
+            19,
+            20,
+            21,
+            22,
+            25,
+            133
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "motor-brackets",
+      "refs": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Now build a module with the medium motor on the table. Take two black three-hole connectors. Push the cross-shaped ends of two blue pins into the outer holes of each one. The round blue ends of the two connectors point towards each other."
+        ],
+        [
+          "Nå bygger du en modul med den mellomstore motoren på bordet. Ta to svarte koblinger med tre hull. Skyv de kryssformede endene av to blå pinner inn i de ytterste hullene i hver av dem. De runde blå endene på de to koblingene skal peke mot hverandre."
+        ],
+        [
+          "Теперь соберите на столе модуль со средним мотором. Возьмите два чёрных соединителя с тремя отверстиями. В крайние отверстия каждого вставьте крестообразные концы двух синих штифтов. Круглые синие концы двух соединителей смотрят друг на друга."
+        ],
+        [
+          "Baue jetzt auf dem Tisch ein Modul mit dem mittleren Motor. Nimm zwei schwarze Verbinder mit drei Löchern. Stecke in die äußeren Löcher von jedem die kreuzförmigen Enden von zwei blauen Stiften. Die runden blauen Enden der beiden Verbinder zeigen zueinander."
+        ]
+      ],
+      "only": [],
+      "pull": [
+        [
+          [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "medium-motor",
+      "refs": [
+        37,
+        36,
+        38,
+        39
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Hold the medium motor so that its two raised parts with holes are on top. Push one connector onto each side, next to the red part that the motor turns. Push the short red axle into this red part. Put a black wheel with four knobs on the axle."
+        ],
+        [
+          "Hold den mellomstore motoren slik at de to opphøyde delene med hull er øverst. Skyv én kobling inn på hver side, ved den røde delen som motoren dreier. Skyv den korte røde akslingen inn i denne røde delen. Sett et svart hjul med fire knaster på akslingen."
+        ],
+        [
+          "Держите средний мотор так, чтобы два выступа с отверстиями были сверху. Закрепите с каждой стороны по соединителю, рядом с красной вращающейся частью. Вставьте в эту красную часть короткую красную ось. Наденьте на ось чёрное колесо с четырьмя кулачками."
+        ],
+        [
+          "Halte den mittleren Motor so, dass die beiden erhöhten Teile mit Löchern oben sind. Stecke auf jede Seite einen Verbinder, neben das rote Teil, das der Motor dreht. Schiebe die kurze rote Achse in dieses rote Teil. Stecke ein schwarzes Rad mit vier Nocken auf die Achse."
+        ]
+      ],
+      "only": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "pull": [
+        [
+          [
+            37,
+            36,
+            38,
+            39
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "module-frame",
+      "refs": [
+        34,
+        35,
+        46,
+        68,
+        69,
+        70,
+        71
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Push two black pins into the outer holes of one short side of the rectangular frame. Lay the frame on top of the motor. The black pins are at the end with the cable socket. Fix the frame with two red stop pins on each side. Use the middle side hole and the one closer to the black pins."
+        ],
+        [
+          "Skyv to svarte pinner inn i de ytterste hullene på den ene kortsiden av den rektangulære rammen. Legg rammen oppå motoren. De svarte pinnene skal være i samme ende som kabelkontakten. Fest rammen med to røde stoppinner på hver side. Bruk det midterste sidehullet og det som er nærmest de svarte pinnene."
+        ],
+        [
+          "Вставьте два чёрных штифта в крайние отверстия на короткой стороне прямоугольной рамы. Положите раму на мотор. Чёрные штифты должны быть с той стороны, где разъём для кабеля. Закрепите раму двумя красными штифтами с упором с каждой стороны. Используйте среднее боковое отверстие и то, что ближе к чёрным штифтам."
+        ],
+        [
+          "Stecke zwei schwarze Stifte in die äußeren Löcher einer kurzen Seite des rechteckigen Rahmens. Lege den Rahmen auf den Motor. Die schwarzen Stifte liegen am Ende mit der Kabelbuchse. Befestige den Rahmen auf jeder Seite mit zwei roten Stoppstiften. Nimm das mittlere Seitenloch und das Loch, das näher an den schwarzen Stiften liegt."
+        ]
+      ],
+      "only": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        37,
+        36,
+        38,
+        39
+      ],
+      "pull": [
+        [
+          [
+            34,
+            35,
+            46,
+            68,
+            69,
+            70,
+            71
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "front-pins",
+      "refs": [
+        33,
+        49
+      ],
+      "eye": [
+        1,
+        0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Turn the module over, so that the frame is underneath. Push the round ends of two blue pins into the front corners of the frame. The front is the end with the black wheel. The cross-shaped ends point up."
+        ],
+        [
+          "Snu modulen opp ned, slik at rammen ligger under. Skyv de runde endene av to blå pinner inn i de fremre hjørnene av rammen. Foran er enden med det svarte hjulet. De kryssformede endene skal peke opp."
+        ],
+        [
+          "Переверните модуль так, чтобы рама оказалась снизу. Вставьте круглые концы двух синих штифтов в передние углы рамы. Спереди находится чёрное колесо. Крестообразные концы смотрят вверх."
+        ],
+        [
+          "Drehe das Modul um, sodass der Rahmen unten liegt. Stecke die runden Enden von zwei blauen Stiften in die vorderen Ecken des Rahmens. Vorne ist das Ende mit dem schwarzen Rad. Die kreuzförmigen Enden zeigen nach oben."
+        ]
+      ],
+      "only": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        37,
+        36,
+        38,
+        39,
+        34,
+        35,
+        46,
+        68,
+        69,
+        70,
+        71
+      ],
+      "pull": [
+        [
+          [
+            33,
+            49
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "angle-blocks",
+      "refs": [
+        32,
+        48
+      ],
+      "eye": [
+        1,
+        0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Put a black corner connector on each cross-shaped end. Its other arm points back to the middle hole of the black three-hole connector."
+        ],
+        [
+          "Sett en svart hjørnekobling på hver kryssformet ende. Den andre armen skal peke bakover mot det midterste hullet i den svarte koblingen med tre hull."
+        ],
+        [
+          "Наденьте на каждый крестообразный конец чёрный угловой соединитель. Другой его конец смотрит назад, на среднее отверстие чёрного соединителя с тремя отверстиями."
+        ],
+        [
+          "Setze auf jedes kreuzförmige Ende einen schwarzen Eckverbinder. Sein anderer Arm zeigt nach hinten auf das mittlere Loch des schwarzen Verbinders mit drei Löchern."
+        ]
+      ],
+      "only": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        37,
+        36,
+        38,
+        39,
+        34,
+        35,
+        46,
+        68,
+        69,
+        70,
+        71,
+        33,
+        49
+      ],
+      "pull": [
+        [
+          [
+            32,
+            48
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "side-axles",
+      "refs": [
+        31,
+        47
+      ],
+      "eye": [
+        0.2,
+        0.9,
+        0.9
+      ],
+      "text": [
+        [
+          "Look at the module from behind. Take the two light grey axles that are seven holes long. Push one along each side of the motor, through the middle hole of the black three-hole connector and into the corner connector. Stop when you feel the end. Both axles stick out by the same length."
+        ],
+        [
+          "Se på modulen bakfra. Ta de to lysegrå akslingene som er sju hull lange. Skyv én langs hver side av motoren, gjennom det midterste hullet i den svarte koblingen med tre hull og inn i hjørnekoblingen. Stopp når du kjenner at den ikke går lenger. Begge akslingene skal stikke like langt ut."
+        ],
+        [
+          "Посмотрите на модуль сзади. Возьмите две светло-серые оси длиной семь отверстий. Вставьте по одной вдоль каждой стороны мотора через среднее отверстие чёрного соединителя с тремя отверстиями в угловой соединитель до упора. Обе оси должны выступать одинаково."
+        ],
+        [
+          "Schau von hinten auf das Modul. Nimm die beiden hellgrauen Achsen, die sieben Löcher lang sind. Schiebe auf jeder Seite des Motors eine Achse durch das mittlere Loch des schwarzen Verbinders mit drei Löchern bis zum Anschlag in den Eckverbinder. Beide Achsen stehen gleich weit heraus."
+        ]
+      ],
+      "only": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        37,
+        36,
+        38,
+        39,
+        34,
+        35,
+        46,
+        68,
+        69,
+        70,
+        71,
+        33,
+        49,
+        32,
+        48
+      ],
+      "pull": [
+        [
+          [
+            31,
+            47
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "gear-shaft",
+      "refs": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Turn the module back, so that the frame is on top. Push the light grey axle that is nine holes long through both corner connectors from the side. Between them, put the second black wheel and two light grey bushes on the axle. The knobs of the two black wheels fit between each other. Add a bush on the outside of each corner connector."
+        ],
+        [
+          "Snu modulen tilbake, slik at rammen er øverst. Skyv den lysegrå akslingen som er ni hull lang, fra siden gjennom begge hjørnekoblingene. Mellom dem setter du det andre svarte hjulet og to lysegrå hylser på akslingen. Knastene på de to svarte hjulene skal gripe inn i hverandre. Sett en hylse på utsiden av hver hjørnekobling."
+        ],
+        [
+          "Переверните модуль обратно, чтобы рама была сверху. Проденьте сбоку через оба угловых соединителя светло-серую ось длиной девять отверстий. Между ними наденьте на ось второе чёрное колесо и две светло-серые втулки. Кулачки одного чёрного колеса входят между кулачками другого. Снаружи каждого углового соединителя наденьте ещё по втулке."
+        ],
+        [
+          "Drehe das Modul wieder zurück, sodass der Rahmen oben liegt. Schiebe die hellgraue Achse, die neun Löcher lang ist, von der Seite durch beide Eckverbinder. Stecke dazwischen das zweite schwarze Rad und zwei hellgraue Buchsen auf die Achse. Die Nocken der beiden schwarzen Räder greifen ineinander. Stecke außen an jeden Eckverbinder noch eine Buchse."
+        ]
+      ],
+      "only": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        37,
+        36,
+        38,
+        39,
+        34,
+        35,
+        46,
+        68,
+        69,
+        70,
+        71,
+        33,
+        49,
+        32,
+        48,
+        31,
+        47
+      ],
+      "pull": [
+        [
+          [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fit-module",
+      "refs": [],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "First plug a cable into the medium motor, because its socket ends up under the EV3 brick. Feed the free end of the cable through the front frame. Push the two black pins at the back of the module into the front frame of the robot, above the white crossbeam. At the same time the two light grey axles beside the motor slide into the holes of the black T-shaped beams. The small picture shows the back of the module. Lead the cable out on the USB side and connect it to port A. It must not touch the tyre."
+        ],
+        [
+          "Koble først en kabel til den mellomstore motoren, for kontakten havner under EV3-klossen. Før den ledige enden av kabelen gjennom frontrammen. Skyv de to svarte pinnene bak på modulen inn i frontrammen på roboten, over den hvite tverrbjelken. Samtidig skal de to lysegrå akslingene langs motoren inn i hullene i de svarte T-formede bjelkene. Det lille bildet viser baksiden av modulen. Før kabelen ut på USB-siden og koble den til port A. Den skal ikke ta borti dekket."
+        ],
+        [
+          "Сначала подключите кабель к среднему мотору, потому что его разъём окажется под блоком EV3. Проденьте свободный конец кабеля через переднюю раму. Вставьте два чёрных штифта с задней стороны модуля в переднюю раму робота, над белой поперечной балкой. Одновременно две светло-серые оси по бокам мотора входят в отверстия чёрных Т-образных балок. На маленьком рисунке показана задняя сторона модуля. Выведите кабель со стороны USB и подключите его к порту A. Он не должен касаться шины."
+        ],
+        [
+          "Stecke zuerst ein Kabel in den mittleren Motor, denn seine Buchse liegt später unter dem EV3-Stein. Führe das freie Ende des Kabels durch den vorderen Rahmen. Schiebe die beiden schwarzen Stifte an der Rückseite des Moduls in den vorderen Rahmen des Roboters, über dem weißen Querbalken. Gleichzeitig gleiten die beiden hellgrauen Achsen neben dem Motor in die Löcher der schwarzen T-förmigen Balken. Das kleine Bild zeigt die Rückseite des Moduls. Führe das Kabel auf der USB-Seite heraus und schließe es an Anschluss A an. Es darf den Reifen nicht berühren."
+        ]
+      ],
+      "join": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        37,
+        36,
+        38,
+        39,
+        34,
+        35,
+        46,
+        68,
+        69,
+        70,
+        71,
+        33,
+        49,
+        32,
+        48,
+        31,
+        47,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "pull": [
+        [
+          [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            37,
+            36,
+            38,
+            39,
+            34,
+            35,
+            46,
+            68,
+            69,
+            70,
+            71,
+            33,
+            49,
+            32,
+            48,
+            31,
+            47,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "touch",
+      "refs": [
+        148,
+        149,
+        151,
+        152,
+        153,
+        154
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Fit the axle, the two grey connectors and the two black pins to the touch sensor, as in the small picture. Lower it into the opening of the frame on top of the motor module. Slide it forward so that the two black pins go into the front bar of the frame. The red button faces forward. Connect the sensor to port 1."
+        ],
+        [
+          "Sett akslingen, de to grå koblingene og de to svarte pinnene på trykksensoren, som på det lille bildet. Senk den ned i åpningen i rammen oppå motormodulen. Skyv den fremover slik at de to svarte pinnene går inn i den fremre delen av rammen. Den røde knappen skal peke fremover. Koble sensoren til port 1."
+        ],
+        [
+          "Установите на датчик касания ось, два серых соединителя и два чёрных штифта, как на маленьком рисунке. Опустите его в проём рамы сверху на моторном модуле. Сдвиньте датчик вперёд, чтобы два чёрных штифта вошли в переднюю сторону рамы. Красная кнопка должна смотреть вперёд. Подключите датчик к порту 1."
+        ],
+        [
+          "Stecke die Achse, die beiden grauen Verbinder und die beiden schwarzen Stifte an den Berührungssensor wie im kleinen Bild. Senke ihn in die Öffnung des Rahmens oben auf dem Motormodul. Schiebe ihn nach vorne, sodass die beiden schwarzen Stifte in die vordere Seite des Rahmens gehen. Der rote Knopf zeigt nach vorne. Schließe den Sensor an Anschluss 1 an."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            148,
+            149,
+            151,
+            152,
+            153,
+            154
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "gyro",
+      "refs": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Build the gyro sensor and its red three-hole beam as in the small picture. Push the two pins into the speaker side of the brick, near the top and next to the tall rear beam. The arrows on the sensor face up. Connect the sensor to port 2."
+        ],
+        [
+          "Bygg gyrosensoren med den røde bjelken med tre hull som på det lille bildet. Skyv de to pinnene inn i klossen på høyttalersiden, øverst og ved siden av den høye bjelken bak. Pilene på sensoren skal vende opp. Koble sensoren til port 2."
+        ],
+        [
+          "Соберите гироскоп с красной балкой с тремя отверстиями, как на маленьком рисунке. Вставьте два штифта в блок со стороны динамика, вверху рядом с высокой задней балкой. Стрелки на датчике смотрят вверх. Подключите датчик к порту 2."
+        ],
+        [
+          "Baue den Gyrosensor mit dem roten Balken mit drei Löchern wie im kleinen Bild. Stecke die beiden Stifte auf der Lautsprecherseite in den Stein, oben neben dem hohen hinteren Balken. Die Pfeile auf dem Sensor zeigen nach oben. Schließe den Sensor an Anschluss 2 an."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            76,
+            77,
+            78,
+            79,
+            80
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "range",
+      "refs": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Build the ultrasonic sensor and its red three-hole beam as in the small picture. Push the two long blue pins into the middle of the white crossbeam from the front. Both round openings face forward. Connect the sensor to port 4."
+        ],
+        [
+          "Bygg ultralydsensoren med den røde bjelken med tre hull som på det lille bildet. Skyv de to lange blå pinnene inn midt i den hvite tverrbjelken forfra. Begge de runde åpningene skal peke fremover. Koble sensoren til port 4."
+        ],
+        [
+          "Соберите ультразвуковой датчик с красной балкой с тремя отверстиями, как на маленьком рисунке. Вставьте два длинных синих штифта спереди в середину белой поперечной балки. Оба круглых отверстия смотрят вперёд. Подключите датчик к порту 4."
+        ],
+        [
+          "Baue den Ultraschallsensor mit dem roten Balken mit drei Löchern wie im kleinen Bild. Stecke die beiden langen blauen Stifte von vorne in die Mitte des weißen Querbalkens. Beide runden Öffnungen zeigen nach vorne. Schließe den Sensor an Anschluss 4 an."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "colour-right",
+      "refs": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Build the first colour sensor and its holder as in the small picture. Push the two long blue pins into the end of the white crossbeam on the same side as the gyro sensor. Use the end hole and the third hole. The lens points at the floor. Connect the sensor to port 3."
+        ],
+        [
+          "Bygg den første fargesensoren med festet som på det lille bildet. Skyv de to lange blå pinnene inn i enden av den hvite tverrbjelken på samme side som gyrosensoren. Bruk det ytterste og det tredje hullet. Linsen skal peke mot gulvet. Koble sensoren til port 3."
+        ],
+        [
+          "Соберите первый датчик цвета с креплением, как на маленьком рисунке. Вставьте два длинных синих штифта в конец белой поперечной балки с той же стороны, где гироскоп. Используйте крайнее и третье отверстия. Линза должна смотреть в пол. Подключите датчик к порту 3."
+        ],
+        [
+          "Baue den ersten Farbsensor mit seiner Halterung wie im kleinen Bild. Stecke die beiden langen blauen Stifte in das Ende des weißen Querbalkens auf der Seite des Gyrosensors. Nimm das äußerste und das dritte Loch. Die Linse zeigt zum Boden. Schließe den Sensor an Anschluss 3 an."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            141,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "colour-left",
+      "refs": [
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "eye": [
+        -1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "The version with two colour sensors needs one extra sensor. Build it like the first one and push it into the other end of the white crossbeam. Again use the end hole and the third hole. In Brick Studio, connect this sensor to port 1 and the one on the gyro side to port 3. The touch sensor is then not connected."
+        ],
+        [
+          "Modellen med to fargesensorer trenger én ekstra sensor. Bygg den som den første og fest den i den andre enden av den hvite tverrbjelken. Bruk det ytterste og det tredje hullet her også. I Brick Studio kobler du denne sensoren til port 1 og den på gyrosiden til port 3. Da er trykksensoren ikke tilkoblet."
+        ],
+        [
+          "Для версии с двумя датчиками цвета нужен ещё один датчик. Соберите его как первый и закрепите на другом конце белой поперечной балки. Здесь тоже используйте крайнее и третье отверстия. Для Brick Studio подключите этот датчик к порту 1, а датчик со стороны гироскопа к порту 3. Датчик касания в этой версии не подключают."
+        ],
+        [
+          "Die Variante mit zwei Farbsensoren braucht einen zusätzlichen Sensor. Baue ihn wie den ersten und stecke ihn in das andere Ende des weißen Querbalkens. Nimm auch hier das äußerste und das dritte Loch. Schließe ihn für Brick Studio an Anschluss 1 an und den Sensor auf der Gyroseite an Anschluss 3. Der Berührungssensor ist dann nicht angeschlossen."
+        ]
+      ],
+      "pull": [
+        [
+          [
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "final",
+      "refs": [],
+      "eye": [
+        1,
+        -0.83,
+        -1
+      ],
+      "text": [
+        [
+          "Compare your robot with both pictures, from above and from below. The pictures show the version with two colour sensors. You need no new parts. Seen from behind, connect the left large motor to port B and the right one to port C. Turn both wheels by hand. They must not touch the white crossbeam or the sensors. If a tyre rubs, pull the sensor or the crossbeam forward a little on its blue pins. Check that the sensors do not touch the floor and that the ball at the rear rolls. For your own programs: the wheel diameter is 56 mm and the track width about 118 mm."
+        ],
+        [
+          "Sammenlign roboten med begge bildene, ovenfra og nedenfra. Bildene viser modellen med to fargesensorer. Du trenger ingen nye deler. Sett bakfra kobler du den venstre store motoren til port B og den høyre til port C. Drei begge hjulene for hånd. De skal ikke ta borti den hvite tverrbjelken eller sensorene. Hvis et dekk gnisser, trekker du sensoren eller tverrbjelken litt fremover på de blå pinnene. Sjekk at sensorene ikke tar borti gulvet, og at kulen bak ruller. Til egne programmer: Hjuldiameteren er 56 mm og sporvidden omtrent 118 mm."
+        ],
+        [
+          "Сравните робота с обоими рисунками, сверху и снизу. На рисунках показана версия с двумя датчиками цвета. Новые детали не нужны. Если смотреть сзади, левый большой мотор подключите к порту B, а правый к порту C. Поверните оба колеса рукой. Они не должны касаться белой поперечной балки и датчиков. Если шина трётся, немного сдвиньте датчик или поперечную балку вперёд по синим штифтам. Проверьте, что датчики не касаются пола и что шар сзади катается. Для своих программ: диаметр колеса 56 мм, ширина колеи около 118 мм."
+        ],
+        [
+          "Vergleiche deinen Roboter mit beiden Bildern, von oben und von unten. Die Bilder zeigen die Variante mit zwei Farbsensoren. Du brauchst keine neuen Teile. Schließe von hinten gesehen den linken großen Motor an Anschluss B und den rechten an Anschluss C an. Drehe beide Räder von Hand. Sie dürfen weder den weißen Querbalken noch die Sensoren berühren. Wenn ein Reifen schleift, ziehe den Sensor oder den Querbalken auf den blauen Stiften ein wenig nach vorne. Prüfe, dass die Sensoren den Boden nicht berühren und dass die Kugel hinten rollt. Für eigene Programme: Der Raddurchmesser ist 56 mm, die Spurweite etwa 118 mm."
+        ]
+      ]
+    }
+  ],
+  "printedStep": {
+    "drive-frame": 1,
+    "white-arm": 2,
+    "front-frame": 3,
+    "second-pins": 4,
+    "second-arm": 5,
+    "caster-brackets": 6,
+    "caster": 7,
+    "rear-brackets": 8,
+    "rear-support": 9,
+    "mount-brick": 10,
+    "uprights": 11,
+    "crossbeam": 12,
+    "wheels": 13,
+    "motor-brackets": 14,
+    "medium-motor": 14,
+    "module-frame": 14,
+    "front-pins": 14,
+    "angle-blocks": 14,
+    "side-axles": 14,
+    "gear-shaft": 14,
+    "fit-module": 14,
+    "touch": 15,
+    "gyro": 16,
+    "range": 17,
+    "colour-right": 18,
+    "colour-left": 19,
+    "final": 20
+  },
+  "views": {
+    "drive-frame": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "front-pins": [
+      [
+        1,
+        0.83,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "angle-blocks": [
+      [
+        1,
+        0.83,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "side-axles": [
+      [
+        0.2,
+        0.9,
+        0.9
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "details": {
+    "drive-frame": [
+      {
+        "refs": [
+          104,
+          105,
+          120
+        ],
+        "view": [
+          [
+            1,
+            -0.83,
+            1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "white-arm": [
+      {
+        "refs": [
+          16,
+          24,
+          27,
+          83,
+          131,
+          132
+        ],
+        "view": [
+          [
+            1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "front-frame": [
+      {
+        "refs": [
+          28,
+          29,
+          57,
+          74,
+          130
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          28,
+          29,
+          57,
+          74,
+          130,
+          30,
+          56,
+          58,
+          67
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "caster-brackets": [
+      {
+        "refs": [
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          127,
+          128
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "caster": [
+      {
+        "refs": [
+          107,
+          110,
+          111,
+          119
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          107,
+          110,
+          111,
+          119,
+          118,
+          155
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          107,
+          110,
+          111,
+          119,
+          118,
+          155,
+          108,
+          109
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          107,
+          110,
+          111,
+          119,
+          118,
+          155,
+          108,
+          109,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          127,
+          128
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "rear-support": [
+      {
+        "refs": [
+          92,
+          93,
+          94,
+          91,
+          95,
+          96
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "wheels": [
+      {
+        "refs": [
+          18,
+          19
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          25
+        ],
+        "view": [
+          [
+            1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          156,
+          1,
+          2,
+          3,
+          4,
+          133
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      },
+      {
+        "refs": [
+          6,
+          16,
+          83,
+          132,
+          133,
+          156,
+          1
+        ],
+        "view": [
+          [
+            1,
+            -0.83,
+            1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "fit-module": [
+      {
+        "refs": [
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          37,
+          36,
+          38,
+          39,
+          34,
+          35,
+          46,
+          68,
+          69,
+          70,
+          71,
+          33,
+          49,
+          32,
+          48,
+          31,
+          47,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55
+        ],
+        "view": [
+          [
+            1,
+            -0.83,
+            1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "touch": [
+      {
+        "refs": [
+          148,
+          149,
+          151,
+          152,
+          153,
+          154
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "gyro": [
+      {
+        "refs": [
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "view": [
+          [
+            1,
+            -0.83,
+            1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "range": [
+      {
+        "refs": [
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "colour-right": [
+      {
+        "refs": [
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "colour-left": [
+      {
+        "refs": [
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140
+        ],
+        "view": [
+          [
+            -1,
+            -0.83,
+            -1
+          ]
+        ],
+        "size": 900
+      }
+    ],
+    "final": [
+      {
+        "refs": [
+          6,
+          8,
+          104,
+          105,
+          106,
+          120,
+          121,
+          122,
+          129,
+          7,
+          16,
+          24,
+          27,
+          131,
+          132,
+          83,
+          28,
+          29,
+          30,
+          56,
+          57,
+          58,
+          67,
+          74,
+          130,
+          23,
+          72,
+          73,
+          17,
+          26,
+          88,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          127,
+          128,
+          107,
+          108,
+          109,
+          110,
+          111,
+          118,
+          119,
+          155,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          75,
+          100,
+          101,
+          102,
+          124,
+          125,
+          126,
+          81,
+          82,
+          84,
+          85,
+          86,
+          87,
+          103,
+          123,
+          59,
+          156,
+          1,
+          2,
+          3,
+          4,
+          18,
+          19,
+          20,
+          21,
+          22,
+          25,
+          133,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          37,
+          36,
+          38,
+          39,
+          34,
+          35,
+          46,
+          68,
+          69,
+          70,
+          71,
+          33,
+          49,
+          32,
+          48,
+          31,
+          47,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          148,
+          149,
+          151,
+          152,
+          153,
+          154,
+          76,
+          77,
+          78,
+          79,
+          80,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140
+        ],
+        "view": [
+          [
+            -0.6,
+            1,
+            -0.8
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "size": 1440
+      }
+    ]
+  }
+}
