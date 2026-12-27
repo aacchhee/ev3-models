@@ -109,7 +109,7 @@ DEMOS = {
     "east3r-bunny": Demo(el.east3r_bunny, EV3L, "Twitch and flex on Enter", buttons=(2,)),
     "driving-base": Demo(core.driving_base, "45544", "Drive 20 cm, turn left, drive 10 cm"),
     "color-sorter": Demo(core.color_sorter, "45544", "Route a yellow piece and check the belt",
-                         {1: (16, (100, 100, 100)), 3: (29, (4,))}, (0, 2)),
+                         {1: (16, (100,) * 2 + (0,) * 20 + (100,)), 3: (29, (4,))}, (0, 2)),
     "gyro-boy": Demo(core.gyro_boy, "45544", "Sensor decisions and PC-only balancing",
                      {1: (29, (5, 3, 3, 4, 2, 6, 3, 3, 3, 5, 5, 0)),
                       2: (32, (0, 3, 2, -2, -3, 0, 1, 1, -1, 0, 0, 0)),

@@ -86,7 +86,9 @@ def fixture(cls, name):
         if p in "ABCD":
             continue
         value = {"touch": 100, "gyro": 0, "color": 5, "ultrasonic": 125, "infrared": 5}[kind]
-        if name == "wait_for_touch":
+        if cls.profile.lesson == "color-sorter" and name == "sort_bin" and kind == "touch":
+            samples = [100, 0, 0, 0, 0, 100]
+        elif name == "wait_for_touch":
             samples = [0, 100]
         elif name in ("scan_sticker", "rgb"):
             samples = repeat((500, 400, 300))
@@ -221,8 +223,12 @@ class Mechanics(TestCase):
 
     def test_real_decisions_from_synthetic_samples(self):
         for color, travel in ((0, 0), (2, 18), (3, 162), (4, 306), (5, 450), (6, 0)):
-            events, _, _ = simulate(examples.sort(), buttons=[0, 2], inputs={1: (16, [100, 100]), 3: (29, [color])})
-            self.assertEqual([m[2] for m in moves(events) if m[0] == 8], [travel]*2 if travel else [])
+            contact = [100]*3 + [0]*(3 + travel//18) + [100]
+            events, _, _ = simulate(examples.sort(), buttons=[0, 2],
+                                    inputs={1: (16, contact), 3: (29, [color])})
+            belt = [(speed, angle) for mask, speed, angle in moves(events) if mask == 8]
+            expected = [(20, travel)] + [(-10, 18)] * (travel//18-1) + [(-10, 6)] * 3
+            self.assertEqual(belt, expected if travel else [])
         for left, right, turns in ((200, 400, [-100]), (400, 250, [100]), (170, 210, []),
                                    (100, 500, []), (2550, 200, [])):
             events, _, _ = simulate(examples.aim(), inputs={2: (30, [left]), 4: (30, [right])})

@@ -9,6 +9,7 @@ from types import MappingProxyType
 from builders import BUILDERS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from fllcasts import FLL_MODELS
+from logic import Assign, Block, Compare, Expr
 from model_base import BASE, KINDS, Mechanism, Model, travel
 from robot import Robot, command
 from robotsquare import BONUS_MODELS
@@ -51,6 +52,16 @@ class ColorSorter(Mechanism):
     # carriage and feeder manually before using a sample.
     bin_angles = (18, 162, 306, 450)
 
+    def _check_index(self, expected):
+        # Emit a fresh test on the brick. A mismatch terminates this run,
+        # including any later commands, without trying to find the switch.
+        socket = self._sensor_port("pressed", self.roles["index"], self.roles["index"])
+        closed = Expr("pressed", socket - 1)
+        valid = closed if expected else Expr("-", args=(Expr("int", 1), closed))
+        label = "Check first click" if expected else "Check switch released"
+        self._record(Assign("goal.result", valid, label))
+        self._require_target()
+
     @command
     def sort_bin(self, number):
         """From a manually indexed belt and feeder, deposit one piece and return."""
@@ -58,10 +69,28 @@ class ColorSorter(Mechanism):
             raise ValueError("choose bin 1 to 4")
         position = self.bin_angles[number - 1]
         feeder, belt = self.roles["feeder"], self.roles["conveyor"]
+        self._check_index(True)
         self.motor(belt, degrees=position, speed=20)
+        self._check_index(False)
         self.motor(feeder, degrees=180, speed=20)
         self.motor(feeder, degrees=180, speed=-20)
-        self.motor(belt, degrees=position, speed=-20)
+
+        # One half pitch per step away from the stop, then three slow
+        # 2 mm steps through the final 6 mm. Sample while stopped before
+        # every step. The travel budget never increases to seek a click.
+        remaining = Expr("var", "belt.remaining")
+        self._record(Assign(remaining.value, Expr("int", position), "Return angle left"))
+        start = len(self._actions) + 1
+        self._record(Block("while", "Return in checked steps",
+                           Compare(remaining, ">", Expr("int", 0)), limit=position//18 + 2))
+        self._check_index(False)
+        gap = Expr("-", args=(remaining, Expr("int", 18)))
+        stride = Expr("min", args=(Expr("int", 18), Expr("max", args=(Expr("int", 6), gap))))
+        self.motor(belt, degrees=stride, speed=-10)
+        decrement = Expr("-", args=(remaining, stride))
+        self._record(Assign(remaining.value, decrement, "Subtract checked return angle"))
+        self._finish_loop(start)
+        self._check_index(True)
 
 
 class Puppy(Robot):

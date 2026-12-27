@@ -77,7 +77,12 @@ The [five lessons](examples/core.py) use these starting assumptions.
   the sample in the chute. Clear both hands, then hold Enter. The example
   checks Enter after eight seconds and checks the home switch again.
   To cancel, leave Enter released. An unknown colour also skips movement. This is manual indexing. A pressed switch cannot establish
-  the feeder position. The lesson checks it again after the return trip.
+  the feeder position. The direct bin command checks the switch before
+  travel, requires release before feeding and checks again between reverse
+  steps. The return covers at most the outbound angle, in 18° increments
+  followed by three 6° increments. An incorrect switch state ends the run.
+  A switch cannot interrupt an individual increment. After any fault, switch
+  off and check both starting positions again. Check the cup by eye.
   With power off, check the crank clears the chute through a half turn
   towards the yellow bushes and back. Stop at the first switch click.
   The nominal conveyor offsets from that click are 18°, 162°, 306° and

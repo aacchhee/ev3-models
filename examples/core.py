@@ -30,8 +30,6 @@ def color_sorter(robot):
         robot.wait(8)
         if not robot.button(2):
             robot.show("Sort cancelled")
-        elif not robot.pressed():
-            robot.show("Check belt home")
         else:
             if slot == 1:
                 robot.sort_bin(1)
@@ -41,10 +39,7 @@ def color_sorter(robot):
                 robot.sort_bin(3)
             else:
                 robot.sort_bin(4)
-            if robot.pressed():
-                robot.show("Sorted", slot)
-            else:
-                robot.show("Belt off home")
+            robot.show("Home. Check cup", slot)
     robot.wait(1)
 
 

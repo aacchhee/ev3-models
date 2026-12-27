@@ -70,12 +70,25 @@ class Education(unittest.TestCase):
                 cls().sort_bin(number)
         for shade, position in enumerate((18, 162, 306, 450), 2):
             events, status, _ = simulate(snippet(cls, ["r.mission()"]), buttons=[0, 2],
-                                         inputs={4: (16, [100, 100, 0]), 2: (29, [shade])},
+                                         inputs={4: (16, [100]*2 + [0]*(3 + position//18) + [100]), 2: (29, [shade])},
                                          motor_types=types(cls.profile))
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(moves(events), [(4, 20, position), (2, 20, 180),
-                                             (2, -20, 180), (4, -20, position)])
-            self.assertIn(("show", "Belt off home", 0), events)
+                                             (2, -20, 180)] +
+                             [(4, -10, 18)] * (position//18 - 1) + [(4, -10, 6)] * 3)
+            self.assertIn(("show", "Home. Check cup", 0, shade - 1), events)
+
+    def test_sorter_contact_fault_stops_the_run(self):
+        cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))
+        run = snippet(cls, ["r.sort_bin(2)", "r.sort_bin(1)"])
+        for samples, count in (([0], 0), ([100, 100], 1), ([100, 0, 100], 3),
+                               ([100, 0, 0, 100], 4), ([100, 0, 0, 0, 100], 5),
+                               ([100] + [0]*13, 14)):
+            events, status, _ = simulate(run, inputs={4: (16, samples)},
+                                         motor_types=types(cls.profile))
+            self.assertEqual(status[-1], Result.TARGET)
+            self.assertEqual(len(moves(events)), count)
+            self.assertIn(("stop", 0, 6, 0), events)
 
     def test_sorter_invalid_read_exhausts_retries_without_motion(self):
         for shade in (-1, 8, 255):

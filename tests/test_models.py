@@ -92,10 +92,10 @@ class ModelProfiles(unittest.TestCase):
 class Lessons(unittest.TestCase):
     def test_eight_color_ids_and_home_switch(self):
         for shade, position in enumerate((0, 0, 18, 162, 306, 450, 0, 0)):
-            events, _, data = simulate(core.color_sorter(), inputs={1: (16, [100, 100, 100]),
+            events, _, data = simulate(core.color_sorter(), inputs={1: (16, [100]*2 + [0]*(3 + position//18) + [100]),
                                        3: (29, [shade])}, buttons=[0, 2], motor_types={0: 8, 3: 7})
             self.assertEqual(data.rows[0][2], shade)
-            expected = [(8, 20, position), (1, 20, 180), (1, -20, 180), (8, -20, position)]
+            expected = [(8, 20, position), (1, 20, 180), (1, -20, 180)] + [(8, -10, 18)] * (position//18 - 1) + [(8, -10, 6)] * 3
             self.assertEqual(moves(events), expected if position else [])
         for home, key in ((0, 2), (100, 0)):
             events, _, _ = simulate(core.color_sorter(), inputs={1: (16, [home]), 3: (29, [5])},
@@ -103,7 +103,7 @@ class Lessons(unittest.TestCase):
             self.assertFalse(moves(events))
 
     def test_belt_stall_cancels_feeder_and_releases_both(self):
-        events, status, data = simulate(core.color_sorter(), inputs={1: (16, [100, 100]), 3: (29, [4])},
+        events, status, data = simulate(core.color_sorter(), inputs={1: (16, [100, 100, 100]), 3: (29, [4])},
                                          buttons=[0, 2], counts=lambda i, t: 0)
         self.assertEqual(status[2:], [4, Result.NO_ROTATION])
         self.assertEqual(moves(events), [(8, 20, 306)])
