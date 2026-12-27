@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ev3-models"
-version = "1.1.1"
+version = "1.1.2"
 description = "Robot profiles and example programs for LEGO Mindstorms EV3"
 readme = "README.md"
 requires-python = ">=3.10"

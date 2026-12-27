@@ -1,7 +1,8 @@
-# How sure we are of each guide that Brick Studio shows. Texts are English, Norwegian Bokmål, Russian and German.
-# Green: an author's guide exists, we found no errors in it, and ours follows it. Yellow: seems right, but it is our own.
-# Red: something is still uncertain. When unsure, use the more careful colour.
-# After somebody has built a model and reported it, move it to a green reason.
+# One reason per profile ID, even when several versions use the same guide.
+# See BUILDING-GUIDE-RULES.md, section 4. Use the current version's evidence.
+# Green requires exact manual agreement or a successful real build from these steps.
+# Yellow requires our complete, error-free, independently checked steps and no build yet.
+# Otherwise use red. Translations are en, nb, ru and de.
 author:
   colour: green
   text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
@@ -22,34 +23,14 @@ built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
   models: []
-steps:
+checked:
   colour: yellow
-  text: ["The author shared a 3D model. The building steps are ours.", "Forfatteren har delt en 3D-modell. Byggetrinnene er våre.", "Автор опубликовал 3D-модель. Шаги сборки составили мы.", "Der Autor hat ein 3D-Modell veröffentlicht. Die Bauschritte sind von uns."]
-  models: [track3r, triple-torque, flipper-sumo, endeavour, compact-bot, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot]
-drawn:
-  colour: yellow
-  text: ["There is an author's guide. Our own drawings of it still need a second check.", "Det finnes en veiledning fra forfatteren. Tegningene våre av den må kontrolleres en gang til.", "Есть инструкция автора. Наши рисунки к ней ещё нужно проверить второй раз.", "Es gibt eine Anleitung des Autors. Unsere Zeichnungen dazu brauchen noch eine zweite Prüfung."]
+  text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
   models: []
-own-fix:
-  colour: yellow
-  text: ["We drew the author's guide again in small steps. The arms would be a little too short, so one pin on each side goes into the next hole. Nobody has tried it yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. Armene ville blitt litt for korte, så én pinne på hver side går i hullet ved siden av. Ingen har prøvd det ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Руки были бы чуть коротки, поэтому с каждой стороны один штифт стоит в соседнем отверстии. Этого ещё никто не пробовал.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Die Arme wären etwas zu kurz, darum steckt auf jeder Seite ein Stift im Loch daneben. Das hat noch niemand ausprobiert."]
-  models: [seesaw]
-own-option:
-  colour: yellow
-  text: ["We drew the author's guide again in small steps. The last two steps are our own: they show where an EV3 brick goes. We calculated it, nobody has tried it yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. De to siste trinnene er våre egne: De viser hvor en EV3-kloss skal sitte. Vi har regnet på det, men ingen har prøvd det ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Последние два шага наши: они показывают, куда ставить блок EV3. Мы это рассчитали, но никто ещё не пробовал.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Die letzten zwei Schritte sind von uns: Sie zeigen, wo ein EV3-Stein hinkommt. Wir haben es berechnet, ausprobiert hat es noch niemand."]
-  models: [nxt-driving-base]
-own-order:
-  colour: yellow
-  text: ["These are the author's own pages. In a few steps we put the parts together in another order, because the printed order does not work. Nobody has tried it yet.", "Dette er forfatterens egne sider. I noen få trinn setter vi delene sammen i en annen rekkefølge, for den trykte rekkefølgen går ikke. Ingen har prøvd det ennå.", "Это страницы самого автора. В нескольких шагах мы собираем детали в другом порядке, потому что напечатанный порядок не подходит. Этого ещё никто не пробовал.", "Das sind die Seiten des Autors. In wenigen Schritten setzen wir die Teile in einer anderen Reihenfolge zusammen, weil die gedruckte nicht geht. Noch hat das niemand ausprobiert."]
-  models: [enterprise, discovery]
-redrawn-order:
-  colour: yellow
-  text: ["We drew the author's guide again in small steps. Some steps come in another order, because the printed one is blocked or hard to do. Nobody has tried it yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. Noen trinn kommer i en annen rekkefølge, fordi den trykte er sperret eller vanskelig. Ingen har prøvd det ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Некоторые шаги идут в другом порядке, потому что напечатанный порядок не проходит или неудобен. Этого ещё никто не пробовал.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Einige Schritte kommen in einer anderen Reihenfolge, weil die gedruckte blockiert oder schwierig ist. Noch hat das niemand ausprobiert."]
-  models: [droidbot-jr, im-possible-too]
-design:
-  colour: yellow
-  text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]
-  models: []
+review-pending:
+  colour: red
+  text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
+  models: [track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, triple-torque, flipper-sumo, endeavour, compact-bot, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, enterprise, enterprise-range, enterprise-dual, discovery, discovery-range, discovery-dual, droidbot-jr, im-possible-too]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -93,4 +74,4 @@ small:
 incomplete:
   colour: red
   text: ["The Python API is available. Our building steps are incomplete. Use the original instructions.", "Python-API-et er tilgjengelig. Byggetrinnene våre er ufullstendige. Bruk originalveiledningen.", "Python API доступен. Наши шаги сборки пока неполные. Используйте инструкцию автора.", "Die Python-API ist verfügbar. Unsere Bauanleitung ist noch unvollständig. Bitte verwende die Originalanleitung."]
-  models: [balanc3r, color-sorter, dinor3x, domabot, driving-base, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, gripp3r, gyro-boy, kraz3, mr-b3am, puppy, r3ptar, sh3ll-game, spik3r, wack3m]
+  models: [balanc3r, balanc3r-remote, color-sorter, dinor3x, domabot, driving-base, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, gyro-boy, kraz3, mr-b3am, puppy, r3ptar, sh3ll-game, spik3r, wack3m]

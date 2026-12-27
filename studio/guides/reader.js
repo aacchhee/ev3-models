@@ -85,12 +85,21 @@ const sheets = new Map([...courses].map(([id,course])=>[id,[...course.querySelec
 const bundled=new Map(Object.entries(supplements).filter(([,v])=>v.pages).map(([id,v])=>[id,Array(v.pages)]));
 const pagesFor = key=>sheets.get(key) || bundled.get(key) || book?.sections.get(key);
 const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key) || !!supplements[key]?.cover || !!supplements[key]?.own;
-// The surest guides come first.
-const colourOf=id=>reasons[status[id]]?.colour;
-const markOf=id=>t(status[id]==='built' ? 'realBuild' : colourOf(id));
-// The surest guides come first, and among them the easiest.
-const catalogue = items.slice().sort((a,b)=>['red','yellow','green'].indexOf(colourOf(b.id))-['red','yellow','green'].indexOf(colourOf(a.id))
-  || (levels[a.id]?.work||0)-(levels[b.id]?.work||0));
+// A shared drawing can cover versions with different checks and build reports.
+const colourOf=id=>reasons[status[id]].colour;
+const markOf=id=>t(status[id]==='built' ? 'realBuild' : colourOf(id)==='green' ? 'official' : colourOf(id));
+const rank=id=>({green:2, yellow:1, red:0})[colourOf(id)];
+function versionMark(id,withText=false) {
+  const mark=node('span',withText ? markOf(id) : '');
+  mark.className='mark';
+  mark.dataset.colour=colourOf(id);
+  mark.title=reasons[status[id]].text[locale];
+  if (!withText) {
+    mark.setAttribute('role','img');
+    mark.setAttribute('aria-label',markOf(id));
+  }
+  return mark;
+}
 const progress = new Map();
 // Captions and quantity labels stay as text even when a drawing is enlarged.
 function art(src,alt='') {
@@ -131,7 +140,7 @@ function partTray(inventory,folder='cad',type='.png') {
       const size=node('span',lengths[number]);
       size.className='length';
       size.title=t('length');
-      item.append(' ',size);
+      item.append(size);
     }
     list.append(item);
   }
@@ -607,33 +616,24 @@ const PREVIEW=6;
 const filters=['kit','level','colour'].map(el);
 // One card: the robot, how hard it is and which set it takes. The mark says how sure we are of the guide.
 function card(item,fitting) {
-  const profile=item.profiles[0], ready=hasPictures(item.id);
+  const shown=fitting.guide || item.id, ready=hasPictures(shown);
   const button=node('button','');
   button.dataset.id=item.id;
   const title=node('span','');
   title.className='modelName';
-  title.append(node('b',profileName(profile)));
-  const shown=fitting?.guide || item.id, colour=colourOf(shown);
+  title.append(node('b',profileName(item.profiles[0])),versionMark(fitting.id));
   if (ready) button.append(cataloguePicture(shown));
-  const mark=node('span','');
-  mark.className='mark';
-  mark.dataset.colour=colour;
-  mark.title=markOf(shown);
-  mark.setAttribute('role','img');
-  mark.setAttribute('aria-label',markOf(shown));
-  title.append(mark);
   button.append(title);
-  const set=(fitting ? sets[fitting.id] : sets[item.id])?.map(set=>t('short-'+set)).join(' / ');
-  button.append(node('small',status[shown]==='incomplete' ? t('partial') :
+  const set=sets[fitting.id]?.map(set=>t('short-'+set)).join(' / ');
+  button.append(node('small',status[fitting.id]==='incomplete' ? t('partial') :
     [levels[shown] && t('level-'+levels[shown].level),set].filter(Boolean).join(' · ')));
   button.onclick=()=>{
     selected=item;
-    // With a set chosen, open the version that set can build.
-    version=(fitting || profile).id;
+    version=fitting.id;
     options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
     view(true);
     selectTab(el('buildTab'));
-    el('portrait').replaceChildren(...(ready ? [cataloguePicture(item.id)] : []));
+    el('portrait').replaceChildren(...(ready ? [cataloguePicture(shown)] : []));
     show();
     el('title').focus();
     scrollTo(0,0);
@@ -644,15 +644,20 @@ function drawCards() {
   const term=el('find').value.toLowerCase().trim().split(/\s+/), searching=!!term[0];
   const [set,level,colour]=filters.map(select=>select.value);
   const found=Object.fromEntries(Object.keys(kinds).map(id=>[id,{cards:[]}]));
-  for (const item of catalogue) {
+  for (const item of items) {
     // A version counts when it passes every filter on its own.
-    const fitting=item.profiles.find(p=>(!set || sets[p.id]?.includes(set)) &&
-      (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.guide || item.id)===colour));
+    const fitting=item.profiles.filter(p=>(!set || sets[p.id]?.includes(set)) &&
+      (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.id)===colour))
+      .sort((a,b)=>rank(b.id)-rank(a.id))[0];
     if (!fitting) continue;
     const words=[item.group,item.author,introductions[item.id].summary[locale],introductions[item.id].summary[0],kinds[kindOf[item.id]].name[locale],...item.profiles.flatMap(p=>
       [p.name,profileName(p),...(variants[p.id]?.name || []),p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
     if (!term.every(w=>words.includes(w))) continue;
-    found[kindOf[item.id]].cards.push([item,set || level || colour ? fitting : undefined]);
+    found[kindOf[item.id]].cards.push([item,fitting]);
+  }
+  for (const {cards} of Object.values(found)) {
+    const work=([item,p])=>levels[p.guide || item.id]?.work || 0;
+    cards.sort((a,b)=>rank(b[1].id)-rank(a[1].id) || work(a)-work(b));
   }
   const all=Object.values(found).flatMap(({cards})=>cards), narrowed=searching || filters.some(select=>select.value);
   el('cards').querySelectorAll('img').forEach(img=>URL.revokeObjectURL(img.src));
@@ -740,7 +745,7 @@ function showVersions() {
     button.dataset.version=p.id;
     button.setAttribute('aria-pressed',String(p.id===version));
     if (profiles.some(p=>p.guide)) button.append(cataloguePicture(p.guide || selected.id));
-    button.append(node('b',name[locale]),node('span',about?.[locale] || ''),
+    button.append(node('b',name[locale]),versionMark(p.id,true),node('span',about?.[locale] || ''),
       node('small',[p.id===version && '✓ '+t('variantNow'),p.kit!=='EV3' && p.kit].filter(Boolean).join(' · ')));
     button.onclick=()=>{
       version=p.id;
@@ -795,10 +800,10 @@ function introduction(id) {
 }
 // A yellow or red guide asks for the one thing we cannot do here: somebody building it.
 function sure() {
-  const reason=reasons[status[guide]];
+  const reason=reasons[status[version]];
   el('sure').hidden=!reason;
   if (!reason) return;
-  el('mark').textContent=markOf(guide);
+  el('mark').textContent=markOf(version);
   el('mark').dataset.colour=reason.colour;
   el('why').textContent=reason.text[locale];
   el('builtIt').textContent='✓ '+t('builtIt');
@@ -829,7 +834,7 @@ function openReport(kind) {
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
     const at=el('reportStep').hidden ? '' : ' · step '+step.value;
     const body=['**'+name+'**'+(at&&' · '+t('step')+' '+step.value),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
-      '`'+section+' · '+editions[guide]+' · '+colourOf(guide)+'`'].join('\n');
+      '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
     url.searchParams.set('body',body);
@@ -1129,9 +1134,7 @@ let wanted;
 try { wanted=new URLSearchParams(parent.location.search).get('robot'); } catch {}
 const linked=wanted && items.find(item=>item.profiles.some(p=>p.id===wanted));
 if (linked) {
-  card(linked).click();
-  version=wanted;
-  show();
+  card(linked,linked.profiles.find(p=>p.id===wanted)).click();
 }
 if (window!==parent) parent.postMessage({guide:'ready'},'*');
 storedPack().then(async file=>{

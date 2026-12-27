@@ -1,6 +1,6 @@
 # Rules for building guides
 
-These rules apply to every guide and variant.
+Use this standard when writing, drawing and independently reviewing every guide and variant. The requirements for new drawings apply to our own artwork. Keep clear, complete and properly credited original pages and photos.
 
 For the catalogue, pair a tested API with complete build instructions. Keep existing API entries with incomplete steps red. Our drafts awaiting an API have individual links under Work in progress. Proprietary references share one links page. See [the repository workflow](AGENTS.md).
 
@@ -19,7 +19,7 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 3. New parts: full colour, pulled out from where they go.
 4. Green arrows show where each new part goes in. The drawing alone must show exactly which hole each pin or part goes into. Every hole used in the step gets a green ring, and a script checks that each one can be seen. When a finished unit is mounted, the pins or axles that make the connection must be visible too. Where one is hidden, the view is turned or zoomed, a second view is added, or the step is split.
 5. Outline only on new white and light grey parts: thin and dark grey. Never violet.
-6. Every step has a parts box with counts. Longer parts also show their length there: straight beams from 5 holes in holes, axles from 3 studs in studs. Show it as in LEGO's parts overview for set 45544: only the number, blue in a small black square. The number comes from the part itself, by script (`ev3-tools/hole-marks/lengths.py`). It is a white square with a black outline and a blue number, below the count.
+6. Give each drawn step a parts box with counts. Below each count, show the length of straight beams from 5 holes and axles from 3 studs. Use just the blue number in a white square with a black border as in the set 45544 parts overview. Generate lengths from LDraw with [the parts box helper](tools/hole-marks/lengths.py) for embedded boxes or [the reader generator](studio/guides/lengths.py) for web trays.
 7. Where a part can go in wrongly (such as pins in a wheel rim), show the right and the wrong way side by side.
 
 ## 3. Sets and parts
@@ -30,17 +30,17 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 
 ## 4. Names and colour marks
 1. Robots and their projects have names, not numbers, in all four languages (English, Norwegian, Russian, German).
-2. Green: follows an author's guide completely, no errors found.
-3. Yellow: seems OK, but is our own design.
-4. Red: uncertain, or steps are missing. When unsure, use the more cautious colour.
-5. A mark may turn green after someone has built the robot.
+2. **Green** means the version follows the official manual without deviations or someone has successfully built it with real bricks using our instructions. Compare the parts, attachment points, orientation, order and wiring page by page for the first route. For the second, record which version and options the builder used. Use the built reason when confirmed.
+3. **Yellow** means the instructions are ours, complete, and nobody has built this version from them yet. All applicable automated checks and independent audits of the current instructions must have passed without errors. A changed assembly sequence is our own instruction even when it uses the original illustrations.
+4. **Red** means neither rule is met. Use red for incomplete guides, missing checks on our unbuilt instructions, unresolved errors or uncertain evidence. Correct and recheck the affected steps before clearing a warning. A simulation, a test of an isolated motor or a build of another version cannot establish a successful build of this one.
+5. Rate each version separately in [status.yml](studio/guides/status.yml), including versions that share pictures. The catalogue shows and opens the best matching version, green before yellow before red. The Versions tab shows each version's own mark and text. Filters apply to one version at a time. A colour never waives the API, complete guide or review requirements for publication.
 6. Credits, in all four languages:
    - Guides we redrew: the copyright line says "Redrawn by Brick Studio". The original designer, the link to the original and the LDraw credit stay beside it, for example "Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)".
    - Robots of our own design: "Drawn by Brick Studio", with the LDraw credit. "Model inspired by Fllcasts" stays where it is used.
    - Photos and pages by the original authors: only the author's credit.
 
 ## 5. Checks before a guide counts as finished
-1. Every guide we create gets an independent audit.
+1. Every guide we create gets an independent audit. Scripted drawing revisions also require independent visual review of all changed views. Follow the [drawing revision workflow](AGENTS.md#drawing-revisions).
 2. The auditor follows our steps and counts the parts. Parts boxes, total, 3D model and named sets must agree.
 3. The auditor reports steps with too much in them.
 4. Findings from real builds go back into the guide, and into other guides with the same parts.

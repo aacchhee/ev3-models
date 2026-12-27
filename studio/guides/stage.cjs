@@ -151,7 +151,7 @@ module.exports = function stage(dist) {
       urls['project/'+key]=sources[key][1];
     }
   }
-  // Every guide with pictures of its own says how sure we are of it.
+  // Each version carries its own assessment, even for shared instructions.
   const status={}, reasons={};
   for (const [reason,{colour,text,models}] of Object.entries(yaml.parse(get('status.yml')))) {
     assert.ok(['green','yellow','red'].includes(colour) && translated(text),reason);
@@ -163,8 +163,11 @@ module.exports = function stage(dist) {
   }
   const illustrated=items.flatMap(item=>[item.id,...item.profiles.flatMap(p=>p.guide||[])]).filter(id=>
     pieces[id] || supplements[id]?.pages || supplements[id]?.cover || supplements[id]?.own);
-  assert.deepEqual(Object.keys(status).sort(), items.map(item=>item.id).sort(), 'Every model needs a status');
-  for (const {id} of items) assert.equal(status[id]==='incomplete', !illustrated.includes(id), id);
+  const profileIds=items.flatMap(item=>item.profiles.map(p=>p.id));
+  assert.deepEqual(Object.keys(status).sort(),profileIds.sort(),'Every version needs one status');
+  for (const item of items) for (const p of item.profiles) {
+    if (!illustrated.includes(p.guide || item.id)) assert.equal(status[p.id],'incomplete',p.id);
+  }
   // The catalogue: a kind for every robot, and how much work each guide is.
   const kinds=yaml.parse(get('lessons/kinds.yml')), levels={}, kindOf={};
   for (const [kind,{name,cover,robots}] of Object.entries(kinds)) {
