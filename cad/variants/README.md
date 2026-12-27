@@ -36,6 +36,19 @@ python cad/variants/generate.py simple-sugo-standard --images
 
 `--cover` renders just the cover. `--images` draws the cover and every guide step. Use `--output DIRECTORY` to choose a different parent folder. The renderer works on the CPU and can take several minutes per model.
 
+## Selected steps
+
+Render a few views from the same recipe used by a full build. Use a fresh output folder for each review.
+
+```sh
+python cad/variants/generate.py simple-sugo-standard --only 5,7,27-29,36 --output build/review
+python cad/variants/generate.py frame-clock-home --only 1,3 --output build/review
+```
+
+The selector accepts one-based step numbers and inclusive ranges. It checks the saved CAD and tray counts first. It writes only the requested numbered WebP files below `build/review/<id>/`. It leaves the cover, saved geometry, captions and other steps untouched. For Simple SuGO Standard the source is `simple-sugo-standard/` with `design.py`, `steps.py`, `pictures.py`, `draw.py` and `sight.py`. For other variants use `sets/` and each model’s `cameras.json`. The reader step data lives under `robots/<id>/guide/model.json`.
+
+Review the visibility output, including any hidden attachment or fixed view, and compare every changed image with the reader at phone and desktop widths. Include the inset views. Only copy reviewed assets to the guide folder. Keep any unresolved finding open in the work record. Use a full rebuild when a change affects every step.
+
 ## Credits
 
 Compact Maze Rover, Frame Clock, Twin-track Sled and Upright Rover are Brick Studio designs inspired by Fllcasts. Simple SuGO is adapted from [Phil Malone and GEARS](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf), © 2020 EV3Lessons.com. Redrawn by Brick Studio for core set parts under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The drawings use [LDraw.org parts](../../ldraw/AUTHORS.md) under CC BY 2.0 and 4.0.

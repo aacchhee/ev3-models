@@ -3,7 +3,7 @@
 import re
 
 BLUE = (0, 85, 191)
-BLACK = (20, 24, 28)
+BLACK = (0, 0, 0)
 
 
 def length(text):
@@ -18,5 +18,5 @@ def length(text):
 
 def badge(d, x, y, n, font, r=20):
     w = max(r, int(d.textlength(n, font=font) / 2) + 7)
-    d.rectangle((x - w, y - r, x + w, y + r), fill="white", outline=BLACK, width=4)
+    d.rectangle((x - w, y - w, x + w, y + w), fill="white", outline=BLACK, width=4)
     d.text((x, y), n, font=font, fill=BLUE, anchor="mm")

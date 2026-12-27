@@ -113,7 +113,21 @@ def set_cover(model, name, destination):
     Image.fromarray(pixels.astype(np.uint8)).save(destination, quality=90)
 
 
-def render(model, guide, output, all_steps):
+def select_steps(spec, count):
+    """Expand 2,5-7 in build order, rejecting invalid steps before rendering."""
+    numbers = set()
+    for span in spec.split(","):
+        start, dash, stop = span.partition("-")
+        if not start.isdecimal() or (dash and not stop.isdecimal()):
+            raise ValueError(f"Invalid step selection {span!r}")
+        lo, hi = int(start), int(stop or start)
+        if not 1 <= lo <= hi <= count:
+            raise ValueError(f"Expected steps 1 to {count}, got {span!r}")
+        numbers.update(range(lo, hi + 1))
+    return sorted(numbers)
+
+
+def render(model, guide, output, numbers, include_cover):
     from PIL import Image
 
     cover = output / "cover.webp"
@@ -122,27 +136,30 @@ def render(model, guide, output, all_steps):
         if model == SUGO:
             import pictures
 
-            pictures.cover(temp / "cover.png")
-            Image.open(temp / "cover.png").save(cover, quality=90)
-            if all_steps:
-                pictures.frames(temp)
-        else:
+            if include_cover:
+                pictures.cover(temp / "cover.png")
+                with Image.open(temp / "cover.png") as picture:
+                    picture.save(cover, quality=90)
+            if numbers:
+                pictures.frames(temp, numbers)
+                for number, result in sorted(pictures.REPORT.items()):
+                    print(f"Step {number}:", *result)
+        elif include_cover:
             set_cover(model, guide["variantOf"], cover)
-        if all_steps:
-            for number in range(1, len(guide["steps"]) + 1):
-                frame = temp / f"{number}.png"
-                if model != SUGO:
-                    from steps import picture
+        for number in numbers:
+            frame = temp / f"{number}.png"
+            if model != SUGO:
+                from steps import picture
 
-                    picture(guide["variantOf"], number, frame)
-                with Image.open(frame) as rendered:
-                    destination = output / f"{number}.webp"
-                    if model == SUGO:
-                        rendered.save(destination, quality=90, method=4)
-                    else:
-                        from steps import reader_picture
+                picture(guide["variantOf"], number, frame)
+            with Image.open(frame) as rendered:
+                destination = output / f"{number}.webp"
+                if model == SUGO:
+                    rendered.save(destination, quality=90, method=4)
+                else:
+                    from steps import reader_picture
 
-                        reader_picture(rendered, guide["steps"][number - 1], destination)
+                    reader_picture(rendered, guide["steps"][number - 1], destination)
 
 
 def main():
@@ -155,13 +172,22 @@ def main():
     draw = parser.add_mutually_exclusive_group()
     draw.add_argument("--cover", action="store_true", help="also render the cover")
     draw.add_argument("--images", action="store_true", help="also render the cover and all steps")
+    draw.add_argument("--only", metavar="STEPS", help="check CAD and render only these steps, e.g. 3,7-9")
     args = parser.parse_args()
     model = args.model
     sys.path.insert(0, str(HERE / (SUGO if model == SUGO else "sets")))
     guide = json.loads((GUIDES / model / "guide" / "model.json").read_text(encoding="utf8"))
+    count = len(guide["steps"])
+    numbers = range(1, count + 1) if args.images else []
+    if args.only is not None:
+        try:
+            numbers = select_steps(args.only, count)
+        except ValueError as exc:
+            parser.error(str(exc))
+        args.check = True
     files = sugo_files(guide) if model == SUGO else set_files(guide)
     output = args.output / model
-    if not args.check or args.cover or args.images:
+    if not args.check or args.cover or numbers:
         output.mkdir(parents=True, exist_ok=True)
     for name, lines in files.items():
         text = "\n".join(lines).rstrip() + "\n"
@@ -170,8 +196,10 @@ def main():
                 raise ValueError(f"{model}/{name} differs from the generated model")
         else:
             (output / name).write_text(text, encoding="utf8")
-    if args.images or args.cover:
-        render(model, guide, output, args.images)
+    if numbers or args.cover:
+        render(model, guide, output, numbers, args.images or args.cover)
+        if args.only:
+            print("Rendered only", ", ".join(map(str, numbers)), "in", output)
     print(f"{model}: {len(guide['steps'])} steps, {sum(tray_counts(guide['steps']).values())} parts")
 
 

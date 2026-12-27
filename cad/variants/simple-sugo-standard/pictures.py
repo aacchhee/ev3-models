@@ -1,3 +1,4 @@
+import draw
 from draw import *
 from steps import *
 
@@ -68,7 +69,16 @@ CABD = [
 ]
 
 
-def build(directory):
+def build(directory, numbers):
+    # The special steps below share intermediate assemblies, but only selected
+    # steps need the expensive visibility calculation and rasterisation.
+    def selected(render):
+        def render_selected(path, number, *args, **kwargs):
+            if number in numbers:
+                render(path, number, *args, **kwargs)
+        return render_selected
+
+    step, auto = selected(draw.step), selected(draw.auto)
     out = str(directory) + "/"
     step(
         out + "24.png",
@@ -173,6 +183,8 @@ def build(directory):
     cut = BALL + CW + SPIN + SARM
     auto(out + "28.png", 28, cut, [(SPIN2, (0, 0, 45)), (SBLK, (0, 0, 95))], [-0.5, -0.55, 0.75])
     auto(out + "29.png", 29, UPTO26 + SPIN + SARM + SPIN2 + SBLK, [(SAX, (0, -75, 0))], es, cables=MOTOR)
+    if not {4, 5, 7}.intersection(numbers):
+        return
     rim = W[1]["rim"][0]
     ty = W[1]["tyre"][0]
     it = [rim + (True,)]
@@ -224,10 +236,11 @@ def build(directory):
         H=1200,
         view=False,
     )
-    side(
-        out + "5.png",
-        [straight(it, e, 520, 520, [(N(h), "ring") for h in use] + [(mid, "line"), (mid, "cross")])],
-    )
+    if 5 in numbers:
+        side(
+            out + "5.png",
+            [straight(it, e, 520, 520, [(N(h), "ring") for h in use] + [(mid, "line"), (mid, "cross")])],
+        )
     back = [q + (True,) for q in wh(1)]
 
     def turned(a):
@@ -250,13 +263,14 @@ def build(directory):
         view=False,
         whole=True,
     )
-    side(
-        out + "7.png",
-        [
-            tick(straight(turned(0), e, 430, 430, zoom=4.2), True),
-            tick(straight(turned(60), e, 430, 430, zoom=4.2), False),
-        ],
-    )
+    if 7 in numbers:
+        side(
+            out + "7.png",
+            [
+                tick(straight(turned(0), e, 430, 430, zoom=4.2), True),
+                tick(straight(turned(60), e, 430, 430, zoom=4.2), False),
+            ],
+        )
 
 
 def cover(file):
@@ -277,8 +291,10 @@ def regular(file, index, number):
     auto(file, number, old, groups, eye, boxparts=box, whole=tray is not None, **options)
 
 
-def frames(directory):
+def frames(directory, numbers):
+    REPORT.clear()
     for index in [1, 2, 3, 5, *range(7, 18), 19, 20, 21]:
         number = index + (index >= 4) + (index >= 19)
-        regular(directory / f"{number}.png", index, number)
-    build(directory)
+        if number in numbers:
+            regular(directory / f"{number}.png", index, number)
+    build(directory, numbers)
