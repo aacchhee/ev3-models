@@ -262,7 +262,7 @@ PROFILES = {**EXAMPLE_PROFILES, **STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS
 
 
 def robot_for(name, **settings):
-    """Choose an existing catalog profile for @brick_lesson or a student subclass."""
+    """Choose a catalog profile, with named rover roles or a physical port map."""
     if name not in PROFILES:
         raise ValueError(f"unknown robot profile {name!r}")
     return PROFILES[name].configure(**settings)

@@ -24,18 +24,34 @@ function view(detail) {
 }
 let book, selected, version, guide, section, current = 1, image, scale = 100;
 function placeGuideNav() {
-  if (!tabbed) return;
-  const nav=el('guideNav'), language=el('lang');
-  const fits=!el('detail').hidden && innerWidth*100/scale>=760;
+  const nav=el('guideNav'), language=el('lang'), header=document.querySelector('header');
+  const detail=!el('detail').hidden, width=innerWidth*100/scale;
+  const fits=tabbed && detail && width>=760;
+  const narrow=width<=700;
   const focused=document.activeElement;
-  if (fits && nav.parentElement!==language.parentElement) language.before(nav);
+  if (fits && nav.parentElement!==header) language.before(nav);
   if (!fits && nav.parentElement!==el('detail')) el('intro').before(nav);
+  const module=el('module'), moduleHome=narrow ? nav : nav.querySelector('.guideChoice');
+  if (module.parentElement!==moduleHome) moduleHome.append(module);
+  const tools=el('guideTabs'), languageHome=narrow && detail && !tabbed && !embedded ? tools : header;
+  if (language.parentElement!==languageHome) languageHome.append(language);
   const changed=root.classList.contains('compact-guide')!==fits;
   root.classList.toggle('compact-guide',fits);
-  el('back').hidden=language.hidden=!fits;
-  const zoom=el('guideZoom');
-  const home=fits ? language.parentElement : el(el('detail').hidden?'results':'guideNav');
-  if (zoom.parentElement!==home) home.append(zoom);
+  root.classList.toggle('narrow-guide',narrow);
+  if (tabbed) el('back').hidden=language.hidden=!fits;
+  const zoom=el('guideZoom'), menu=el('zoomMenu'), controls=el('zoomControls');
+  const home=detail && !fits && (tabbed || narrow) ? tools : tabbed && !detail ? el('results') : header;
+  if (zoom.parentElement!==home) {
+    zoom.open=!narrow;
+    if (languageHome===tools) language.before(zoom);
+    else home.append(zoom);
+  }
+  if (menu.hidden===narrow) {
+    menu.hidden=!narrow;
+    zoom.open=!narrow;
+    if (focused===menu && !narrow) el('scale').focus({preventScroll:true});
+    if (narrow && controls.contains(focused)) menu.focus({preventScroll:true});
+  }
   if (changed) parent.postMessage({guide:'compact',active:fits},'*');
   if (focused!==document.activeElement && focused.getClientRects().length)
     focused.focus({preventScroll:true});
@@ -63,6 +79,8 @@ function zoom(value) {
   document.documentElement.style.setProperty('--zoom',String(scale/100));
   el('scale').textContent = scale+'%';
   el('scale').setAttribute('aria-label',t('resetZoom')+' · '+scale+'%');
+  el('zoomMenu').firstElementChild.textContent=scale+'%';
+  el('zoomMenu').setAttribute('aria-label',t('zoom')+' · '+scale+'%');
   el('less').disabled = scale === 100;
   el('more').disabled = scale === 300;
   placeGuideNav();
@@ -739,7 +757,6 @@ for (const tab of tabs) {
 function showVersions() {
   const {profiles}=selected;
   el('variantsTab').hidden=profiles.length===1;
-  el('variantsTab').textContent=t('variantsTab');
   el('variantsHint').textContent=t('variantsHint');
   el('versions').replaceChildren(...profiles.length===1 ? [] : profiles.map(p=>{
     const {name,about}=variants[p.id], button=node('button','');
@@ -760,8 +777,6 @@ function showVersions() {
 function introduction(id) {
   const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
   el('summary').textContent=summary[locale];
-  el('buildTab').textContent=t('buildTab');
-  el('ideasTab').textContent=t('ideasTab');
   // Limits and motor directions of our own models belong beside the tasks, where the program is written.
   el('use').hidden=!use.length;
   el('useTitle').textContent=t('useTitle');
@@ -803,13 +818,13 @@ function introduction(id) {
 function sure() {
   const reason=reasons[status[version]];
   el('sure').hidden=!reason;
+  el('feedback').hidden=!reason || reason.colour==='green';
   if (!reason) return;
-  el('mark').textContent=markOf(version);
+  el('statusLabel').textContent=markOf(version);
   el('mark').dataset.colour=reason.colour;
   el('why').textContent=reason.text[locale];
-  el('builtIt').textContent='✓ '+t('builtIt');
-  el('problem').textContent='! '+t('problem');
-  el('builtIt').parentElement.hidden=reason.colour==='green';
+  el('builtIt').textContent=t('builtIt');
+  el('problem').textContent=t('problem');
 }
 const ticks={builtIt:['builtHolds','builtSame','builtMoves','builtRuns'],
   problem:['issueFit','issuePicture','issueParts','issueText','issueLoose']};
@@ -863,6 +878,7 @@ function show() {
   el('title').textContent = p.guide ? profileName(selected.profiles[0])+' · '+variants[p.id].name[locale] : profileName(p);
   if (selected.profiles.some(p=>p.guide)) el('portrait').replaceChildren(cataloguePicture(guide));
   introduction(selected.id);
+  el('sure').open=false;
   sure();
   el('credit').textContent = [...new Set([selected.group,sheets.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,selected.own?'':p.id].filter(Boolean))].join(' · ');
   el('link').href = guides.get(section) || guides.get(selected.id) || '#';
@@ -928,8 +944,15 @@ function translate() {
   el('moreRobots').href='proprietary.html?lang='+id;
   document.title = 'Brick Studio · '+t('heading');
   zoom(scale);
+  el('zoomControls').setAttribute('aria-label',t('zoom'));
   for (const id of ['heading','link','wiring','note','credits']) el(id).textContent=t(id);
-  for (const id of ['back','list']) el(id).textContent='← '+t(id);
+  el('back').textContent='← '+t('back');
+  for (const id of ['list','buildTab','ideasTab','variantsTab']) {
+    const button=el(id);
+    button.querySelector('span').textContent=t(id);
+    button.setAttribute('aria-label',t(id));
+    button.title=t(id);
+  }
   for (const id of ['prev','next','focus','overview']) {
     el(id).title=t(id);
     el(id).setAttribute('aria-label',t(id));
@@ -1147,6 +1170,16 @@ storedPack().then(async file=>{
 document.addEventListener('keydown',event=>{
   if (el('wiringDialog').open || el('largeDrawing').open || el('report').open) return;
   if (event.key==='Escape') {
+    if (!el('zoomMenu').hidden && el('guideZoom').open) {
+      el('guideZoom').open=false;
+      el('zoomMenu').focus({preventScroll:true});
+      return;
+    }
+    if (el('sure').open) {
+      el('sure').open=false;
+      el('sure').querySelector('summary').focus({preventScroll:true});
+      return;
+    }
     if (!el('thumbs').hidden) closeOverview();
     else if (document.body.classList.contains('reading')) el('focus').click();
     else if (selected && !el('projects').hidden) {
@@ -1163,4 +1196,8 @@ document.addEventListener('keydown',event=>{
   if (!stepMode && el('reader').hidden) return;
   if (event.key==='ArrowRight') el(stepMode?'stepNext':'next').click();
   if (event.key==='ArrowLeft') el(stepMode?'stepPrev':'prev').click();
+});
+document.addEventListener('click',event=>{
+  const zoom=el('guideZoom');
+  if (!el('zoomMenu').hidden && zoom.open && !zoom.contains(event.target)) zoom.open=false;
 });
