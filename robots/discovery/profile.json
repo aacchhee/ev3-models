@@ -48,7 +48,7 @@
     {
       "id": "discovery-dual",
       "name": "Discovery dual",
-      "kit": 45544,
+      "kit": "45544 + 95650",
       "lesson": "discovery-dual",
       "ports": {
         "A": "medium",
