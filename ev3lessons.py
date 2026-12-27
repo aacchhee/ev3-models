@@ -1,10 +1,13 @@
 """EV3Lessons builds. NXT chassis use an EV3 brick, motors and compatible inputs."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 
-from guidance import ClassroomBase, Inputs, _value, check_wiring
+from guidance import ClassroomBase, Inputs, _integer, _predicate, _value, check_wiring
+from logic import Assign, Block, Compare, Expr, Logic, Marker, Test
 from model_base import BASE, Mechanism, Model, rock, travel
-from robot import Robot, command, brick_method
+from motion import STEP_TIMEOUT_MS, Drive
+from robot import Robot, _PORTS, _Zero, command, brick_method
+from sensors import REFLECTION
 from vehicle import TwoWheelVehicle
 
 
@@ -76,10 +79,42 @@ class DrivingBas3(_ModularBase):
         rock(self, "A", 35)
 
 
+@dataclass(frozen=True, kw_only=True)
+class CompactWiring:
+    """Assign the entire chassis at setup. Pass ports() to robot_for."""
+
+    left_motor: str = "B"
+    right_motor: str = "C"
+    tool_motor: str = "A"
+    gyro: int | None = 2
+
+    def __post_init__(self):
+        check_wiring({"gyro": () if self.gyro is None else (self.gyro,)},
+                     [self.left_motor, self.right_motor, self.tool_motor])
+
+    def ports(self):
+        return {COMPACT.left_motor: self.left_motor, COMPACT.right_motor: self.right_motor,
+                COMPACT.tool_motor: self.tool_motor, COMPACT.gyro: self.gyro}
+
+
+COMPACT = CompactWiring()
+
+
 class CompactBot(Robot):
+    wiring = COMPACT
+
+    def __init__(self, motors=COMPACT.left_motor + COMPACT.right_motor):
+        super().__init__(motors)
+        self.wiring = CompactWiring(left_motor=motors[0], right_motor=motors[1],
+                                    tool_motor=self.wiring.tool_motor, gyro=self.wiring.gyro)
+
     @command
     def try_attachment(self):
-        rock(self, "A", 20)
+        rock(self, self.wiring.tool_motor, 20)
+
+    @command
+    def attachment(self, degrees=20):
+        self.motor(self.wiring.tool_motor, degrees=travel(degrees, 90), speed=15 if degrees > 0 else -15)
 
 
 class Cyberbot(Robot):
@@ -124,8 +159,88 @@ class DomaBot(Robot):
         self.led("off")
 
 
+@dataclass(frozen=True, kw_only=True)
+class TorqueWiring:
+    """Assign the entire chassis at setup. Pass ports() to robot_for."""
+
+    left_motor: str = "B"
+    right_motor: str = "C"
+    lift_motor: str = "A"
+    left_edge: int = 3
+    right_edge: int = 1
+    range_sensor: int = 4
+
+    def __post_init__(self):
+        check_wiring({"color": (self.left_edge, self.right_edge), "ultrasonic": (self.range_sensor,)},
+                     [self.left_motor, self.right_motor, self.lift_motor])
+
+    def ports(self):
+        return {TORQUE.left_motor: self.left_motor, TORQUE.right_motor: self.right_motor,
+                TORQUE.lift_motor: self.lift_motor, TORQUE.left_edge: self.left_edge,
+                TORQUE.right_edge: self.right_edge, TORQUE.range_sensor: self.range_sensor}
+
+
+TORQUE = TorqueWiring()
+
+
 class TripleTorque(Robot):
-    ratio = -3
+    wiring = TORQUE
+
+    def __init__(self, motors=None):
+        configured = self.wiring.left_motor + self.wiring.right_motor
+        super().__init__(configured if motors is None else motors)
+        if motors is not None and motors != configured:
+            self.wiring = replace(self.wiring, left_motor=motors[0], right_motor=motors[1])
+
+    # The motors are inverted. One external 12:36 mesh restores forward travel.
+    ratio = 3
+
+    @_value
+    def left_border_light(self):
+        """Read the configured left downward color sensor."""
+        return Expr("reflection", self._sensor_port("reflection", self.wiring.left_edge, None) - 1)
+
+    @_value
+    def right_border_light(self):
+        """Read the configured right downward color sensor."""
+        return Expr("reflection", self._sensor_port("reflection", self.wiring.right_edge, None) - 1)
+
+    @_value
+    def front_distance_mm(self):
+        """Read the configured ultrasonic sensor in millimeters."""
+        return Expr("distance_mm", self._sensor_port("distance_mm", self.wiring.range_sensor, None) - 1)
+
+    @_predicate
+    def at_edge(self, level=60):
+        """Test the configured border sensors at a fixed reflection level (0–100)."""
+        level = _integer(level, 0, 100, "reflection threshold")
+        return Logic("or", tuple(
+            Test(REFLECTION, self._sensor_port("reflection", pin, None) - 1, ">=", level)
+            for pin in (self.wiring.left_edge, self.wiring.right_edge)))
+
+    @brick_method
+    def mission(self):
+        # Brake between short moves, sampling both edges before each restart.
+        for _ in range(9):
+            left = self.left_border_light()
+            right = self.right_border_light()
+            mm = self.front_distance_mm()
+            self.log(left, right, mm)
+            if max(left, right) >= 60:
+                self.show("Edge")
+                break
+            if mm == 2550:
+                self.show("No echo")
+                break
+            if mm <= 200:
+                if self.button(2):
+                    self.try_flipper()
+                break
+            self.advance_step()
+
+    @command
+    def advance_step(self):
+        self._drive_wheels(degrees=30, speed=15)
 
     @command
     def quarter_wheel(self):
@@ -134,7 +249,7 @@ class TripleTorque(Robot):
 
     @command
     def try_flipper(self):
-        rock(self, "A", 20)
+        rock(self, self.wiring.lift_motor, 10)
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -170,6 +285,10 @@ class SumoWiring:
 ORIGINAL_SUGO = SumoWiring(left_motor="A", right_motor="D", edge_sensor=1, second_edge=4)
 
 
+STANDARD_SUGO = SumoWiring(left_motor="B", right_motor="C", edge_sensor=3,
+                           second_edge=1, ultrasonic=4, flag_motor="D")
+
+
 class _SumoDrive(Robot):
     def __init__(self):
         super().__init__(self.wiring.left_motor + self.wiring.right_motor)
@@ -179,15 +298,120 @@ class _SumoDrive(Robot):
         self._drive_wheels(degrees=60, speed=-15)
 
 
-def sumo_class(layout):
-    """Bind scalar defaults for the lesson compiler. No socket numbers in the actions."""
+class _FlagZero(_Zero):
+    """Software zero established by the explicit upright command."""
+
+
+class _FlagMove(Drive):
+    """Motor movement preceded by the flag's encoder limits."""
+
+
+class _SumoFlag:
+    _flag_min = -80
+    _flag_max = 30
+
+    def _record(self, action):
+        if isinstance(action, (Drive, _Zero)) and not isinstance(action, (_FlagMove, _FlagZero)):
+            ports = action.ports if isinstance(action, Drive) else (action.port,)
+            if self._encoder_port(self.wiring.flag_motor) in ports:
+                raise ValueError("use zero_flag() and move_flag() for the flag motor")
+        super()._record(action)
+
+    @command
+    def zero_flag(self):
+        """Record the current position as upright at the start of the lesson."""
+        if self._actions:
+            raise ValueError("put zero_flag() first, with the flag upright by hand")
+        self._record(_FlagZero(self._encoder_port(self.wiring.flag_motor)))
+
+    @command
+    def motor_to(self, port, angle, *, speed=15, tolerance=3):
+        """Move another motor to a position relative to its software zero."""
+        if port == self.wiring.flag_motor:
+            raise ValueError("use zero_flag() and move_flag() for the flag motor")
+        super().motor_to(port, angle, speed=speed, tolerance=tolerance)
+
+    @command
+    def move_flag(self, degrees=15):
+        """Move by signed degrees, staying between −80° and +30° from upright."""
+        amount = travel(degrees, self._flag_max - self._flag_min)
+        if not self._actions or not isinstance(self._actions[0], _FlagZero):
+            raise ValueError("put zero_flag() first, with the flag upright by hand")
+        self._check_flag_position(max(self._flag_min, self._flag_min - degrees),
+                                  min(self._flag_max, self._flag_max - degrees))
+        self._record(_FlagMove(15 if degrees > 0 else -15, STEP_TIMEOUT_MS,
+                               (_PORTS[self.wiring.flag_motor],), degrees=amount))
+        self._check_flag_position(self._flag_min, self._flag_max)
+
+    def _check_flag_position(self, lower, upper):
+        reading = self._motor_angle(self.wiring.flag_motor)
+        position = Expr("var", "flag.position")
+        self._record(Assign(position.value, reading, "Read flag angle from upright"))
+        out_of_range = Logic("or", (Compare(position, "<", Expr("int", lower)),
+                                    Compare(position, ">", Expr("int", upper))))
+        start = len(self._actions) + 1
+        self._record(Block("if", "if flag travel is outside −80° to +30°", out_of_range))
+        self._record(Assign("goal.result", Expr("int", 0), "Flag travel outside limits"))
+        self._require_target()
+        self._record(Marker("end", start))
+
+
+def sumo_class(layout, *, standard=False):
+    """Bind the setup layout to lesson methods for the selected chassis."""
     if not isinstance(layout, SumoWiring):
         raise TypeError("use SumoWiring for Simple SuGO")
 
-    class SimpleSuGo(_SumoDrive):
+    bases = (_SumoDrive,) if layout.flag_motor is None else (_SumoFlag, _SumoDrive)
+
+    class SimpleSuGo(*bases):
         wiring = layout
 
-        if layout.second_edge is None:
+        if standard:
+            @_value
+            def left_border_light(self):
+                """Read the configured primary downward color sensor."""
+                return Expr("reflection", self._sensor_port("reflection", self.wiring.edge_sensor, None) - 1)
+
+            if layout.second_edge is None:
+                @_predicate
+                def at_edge(self, level=60):
+                    """Test the configured border sensors at a fixed reflection level (0–100)."""
+                    level = _integer(level, 0, 100, "reflection threshold")
+                    pin = self._sensor_port("reflection", self.wiring.edge_sensor, None)
+                    return Test(REFLECTION, pin - 1, ">=", level)
+
+                @brick_method
+                def mission(self):
+                    light = self.left_border_light()
+                    self.log(light)
+                    if light >= 60:
+                        self.retreat()
+                    else:
+                        self.show("Inside ring")
+            else:
+                @_value
+                def right_border_light(self):
+                    """Read the configured second downward color sensor."""
+                    return Expr("reflection", self._sensor_port("reflection", self.wiring.second_edge, None) - 1)
+
+                @_predicate
+                def at_edge(self, level=60):
+                    """Test the configured border sensors at a fixed reflection level (0–100)."""
+                    level = _integer(level, 0, 100, "reflection threshold")
+                    return Logic("or", tuple(
+                        Test(REFLECTION, self._sensor_port("reflection", pin, None) - 1, ">=", level)
+                        for pin in (self.wiring.edge_sensor, self.wiring.second_edge)))
+
+                @brick_method
+                def mission(self):
+                    left = self.left_border_light()
+                    right = self.right_border_light()
+                    self.log(left, right)
+                    if max(left, right) >= 60:
+                        self.retreat()
+                    else:
+                        self.show("Inside ring")
+        elif layout.second_edge is None:
             @brick_method
             def at_edge(self, level=60, *, edge=layout.edge_sensor):
                 return self.reflection(edge) >= level
@@ -215,16 +439,12 @@ def sumo_class(layout):
                 else:
                     self.show("Inside ring")
 
-        if layout.flag_motor is not None:
-            @command
-            def move_flag(self, degrees=15):
-                self.motor(self.wiring.flag_motor, degrees=travel(degrees, 90),
-                           speed=15 if degrees > 0 else -15)
-
     return SimpleSuGo
 
 
 SimpleSuGo = sumo_class(ORIGINAL_SUGO)
+SimpleSuGoStandard = sumo_class(STANDARD_SUGO, standard=True)
+SimpleSuGoStandard.__name__ = "SimpleSuGoStandard"
 
 
 class SamBot(Robot):
@@ -358,7 +578,6 @@ NXT = {"B": "motor", "C": "motor"}
 def _builds():
     yield from MODULAR.values()
     tool = {"A": "medium", **BASE}
-    large_tool = {"A": "large", **BASE}
     yield _rover("DroidBot 2.0", DroidBot2, "droidbot-2", "A24", dual_color=True)
     yield Model(45544, "COR3", Cor3, "cor3", tool)
     yield Model(31313, "DroidBot Jr", DroidBotJr, "droidbot-jr",
@@ -366,7 +585,9 @@ def _builds():
     yield Model(31313, "HOMI3", Homi3, "homi3", {**tool, "1": "color"}, "A")
     yield _rover("Endeavour", Endeavour, "endeavour", "A23", color_role="center_color")
     yield Model(31313, "Driving Bas3", DrivingBas3, "driving-bas3", tool)
-    yield Model(45544, "Compact Bot", CompactBot, "compact-bot", {**large_tool, "2": "gyro"}, "2")
+    yield Model("45544 + 1 large motor", "Compact Bot", CompactBot, "compact-bot",
+                {COMPACT.tool_motor: "large", COMPACT.left_motor: "large", COMPACT.right_motor: "large",
+                 str(COMPACT.gyro): "gyro"}, str(COMPACT.gyro))
 
     yield Model("NXT+EV3", "Cyberbot", Cyberbot, "cyberbot",
                 {**NXT, "A": "motor", "1": "touch", "3": "color", "4": "ultrasonic"}, "A34")
@@ -377,11 +598,15 @@ def _builds():
     yield Model("NXT+EV3", "NXT Camp Bot", NxtCampBot, "nxt-camp-bot", NXT)
     yield Model("NXT+EV3", "DomaBot", DomaBot, "domabot", {**BASE, "1": "touch"})
 
-    edges = {"1": "color", "3": "color"}
-    yield Model(45544, "Triple Torque Battlebot", TripleTorque, "triple-torque",
-                {**large_tool, **edges, "4": "ultrasonic"})
+    yield Model("45544 + 1 large motor + 1 colour sensor", "Triple Torque Battlebot", TripleTorque, "triple-torque",
+                {TORQUE.lift_motor: "large", TORQUE.left_motor: "large", TORQUE.right_motor: "large",
+                 str(TORQUE.left_edge): "color", str(TORQUE.right_edge): "color",
+                 str(TORQUE.range_sensor): "ultrasonic"})
     yield Model("EV3", "Simple SuGo Bot", SimpleSuGo, "simple-sugo",
                 ORIGINAL_SUGO.devices())
+    yield Model(45544, "Simple SuGO with standard parts", SimpleSuGoStandard,
+                "simple-sugo-standard", STANDARD_SUGO.devices(),
+                STANDARD_SUGO.flag_motor + str(STANDARD_SUGO.second_edge))
     yield Model("EV3", "SamBot", SamBot, "sambot", {**BASE, "2": "ultrasonic", "4": "ultrasonic"})
     yield Model("NXT+EV3", "4WD Sumo Bot", FourWheelSumo, "four-wheel-sumo",
                 {**NXT, "3": "color", "4": "ultrasonic"})

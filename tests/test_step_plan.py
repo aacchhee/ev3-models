@@ -19,10 +19,18 @@ class StepPlan(TestCase):
     def test_rebuild_saved_guide(self):
         saved = ROOT / "robots/simple-sugo-standard/guide/model.json"
         self.assertEqual(reader(self.plan, self.rows), json.loads(saved.read_text(encoding="utf8")))
-        self.assertEqual(len(self.frames), 38)
+        self.assertEqual(len(self.frames), 39)
         self.assertEqual(len(self.rows), 138)
         self.assertEqual([sum(len(f.step["refs"]) for f in self.frames if f.step.get("optional") == k)
                           for k in (None, 1, 2)], [111, 6, 21])
+
+    def test_wheels_and_optional_boundaries(self):
+        steps = self.plan["steps"]
+        self.assertEqual([s["id"] for s in steps[5:8]], ["wheel-discs", "wheel-blue-pins", "mount-wheels"])
+        self.assertCountEqual(steps[5]["refs"], [43, 33])
+        self.assertCountEqual(steps[6]["refs"], [44, 45, 34, 35])
+        self.assertEqual(steps[36]["id"], "flag-axle")
+        self.assertEqual([s.get("optional") for s in steps], [None]*31 + [1]*3 + [2]*5)
 
     def test_stable_part_ids_and_drawing_subset(self):
         frame = next(f for f in self.frames if f.step["id"] == "flag-axle")
@@ -37,22 +45,23 @@ class StepPlan(TestCase):
 
     def test_split_and_rejoin_preserve_ids_after_the_edit(self):
         split = deepcopy(self.plan)
-        original = split["steps"][35]
+        at = next(i for i, s in enumerate(split["steps"]) if s["id"] == "flag-axle")
+        original = split["steps"][at]
         first = {**original, "refs": [129], "pull": original["pull"][:1]}
         second = {**original, "id": "flag-arm", "refs": [130, 131], "pull": original["pull"][1:]}
         del second["detail"]
-        split["steps"][35:36] = [first, second]
+        split["steps"][at:at+1] = [first, second]
         frames = resolve(split, set(self.rows))
-        self.assertEqual(frames[36].assembled, self.frames[35].assembled)
-        self.assertEqual(frames[37], self.frames[36])
-        split["steps"][35:37] = [original]
+        self.assertEqual(frames[at+1].assembled, self.frames[at].assembled)
+        self.assertEqual(frames[at+2], self.frames[at+1])
+        split["steps"][at:at+2] = [original]
         self.assertEqual(resolve(split, set(self.rows)), self.frames)
 
     def test_invalid_references(self):
         for key, value in (("id", "drive-motors"), ("join", [111]), ("refs", [129, 129, 131]),
                            ("refs", [129, 130, 300]), ("pull", []), ("text", [[], [], [], []])):
             plan = deepcopy(self.plan)
-            plan["steps"][35][key] = value
+            next(s for s in plan["steps"] if s["id"] == "flag-axle")[key] = value
             with self.subTest(key=key), self.assertRaisesRegex(ValueError, "Step "):
                 resolve(plan, set(self.rows))
         with self.assertRaisesRegex(ValueError, "unused parts"):

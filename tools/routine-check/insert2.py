@@ -6,7 +6,7 @@ leave in another direction. Changed here: takes a model file, returns its findin
 the new ones are joined to (by the end of the step) are in the way, so units built on the table are free.
 """
 from insert import *
-from geometry import welds
+from geometry import motor_bearings, welds
 
 
 def run2(path, aa_to=None, only=None, tol=350., table=()):
@@ -30,7 +30,13 @@ def run2(path, aa_to=None, only=None, tol=350., table=()):
             elif (lo+hi)/2<mid: al=[(j['u'],hi)]
             else: al=[(-j['u'],L-lo)]
             PIN[a,b].append(al)
-    for a,b in welds([r for r in R]):
+    # A split EV3 motor is inserted as one unit. Preserve the real rotation axis.
+    for a,b in motor_bearings(R):
+        n,o=R[a][0],R[b][0]
+        if W.step[n]!=W.step[o]:
+            raise ValueError(f"Insert motor case #{n} and rotor #{o} in the same step")
+        E[n].add(o); E[o].add(n); WELD[n]=o
+    for a,b in welds(R):
         n,o=R[a][0],R[b][0]
         if 'Tyre' in title(R[a][2]) or R[a][2]=='99948':
             W.base[(min(n,o),max(n,o))]=1e9; E[n].add(o);E[o].add(n)

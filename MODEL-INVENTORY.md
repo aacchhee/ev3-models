@@ -91,7 +91,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Short Reach](robots/short-reach) | Work in progress | [LDraw](cad/machines/geometry/models/fll-976/model.ldr) |
 | [Simple EV3 chassis](robots/techmonkey-simple-chassis) | Candidate | [LDraw](cad/licensed/geometry/models/techmonkey-simple-chassis/model.ldr) |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | [LDraw](cad/classroom/geometry/models/simple-sugo/model.ldr) |
-| [Simple SuGO with standard parts](robots/simple-sugo-standard) | Work in progress | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
+| [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
 | [Six-foot Crawler](robots/six-foot-crawler) | Work in progress | [LDraw](cad/animals/geometry/models/fll-372/model.ldr) |
 | [Snow Scout](robots/snow-scout) | Work in progress | [LDraw](cad/animals/geometry/models/fll-431/model.ldr) |
 | [SPIK3R](robots/spik3r) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/spik3r/model.ldr) |

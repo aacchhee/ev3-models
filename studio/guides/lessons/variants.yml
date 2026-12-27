@@ -44,3 +44,9 @@ balanc3r:
 balanc3r-remote:
   name: ["Remote control", "Fjernstyring", "С пультом", "Fernsteuerung"]
   about: ["You drive the robot with the infrared remote.", "Du kjører roboten med den infrarøde fjernkontrollen.", "Вы ведёте робота инфракрасным пультом.", "Du steuerst den Roboter mit der Infrarot-Fernsteuerung."]
+simple-sugo:
+  name: ["Original", "Original", "Оригинал", "Original"]
+  about: ["Author’s pages. Drive on A and D.", "Forfatterens sider. Kjør med A og D.", "Страницы автора. Привод на A и D.", "Seiten des Autors. Antrieb an A und D."]
+simple-sugo-standard:
+  name: ["Standard parts", "Standarddeler", "Стандартные детали", "Standardteile"]
+  about: ["Steel ball, drive on B and C, optional second colour sensor and flag.", "Stålkule, drift på B og C, valgfri ekstra fargesensor og flagg.", "Стальной шарик, привод на B и C. Можно добавить второй датчик цвета и флаг.", "Stahlkugel, Antrieb an B und C, optional zweiter Farbsensor und Flagge."]

@@ -20,9 +20,9 @@ class Direction(TestCase):
     def test_triple_torque_default(self):
         lesson = snippet(robot_for("triple-torque"),
                          ["r.move(1, speed=20)", "r.drive_until_dark(timeout=1)"])
-        events, status, _ = simulate(lesson, inputs={1: (29, [60, 40, 20])})
+        events, status, _ = simulate(lesson, inputs={3: (29, [60, 40, 20])})
         self.assertEqual(status[-1], Result.DONE)
-        self.assertEqual([v for _, v, _ in moves(events)], [-20, -20])
+        self.assertEqual([v for _, v, _ in moves(events)], [20, 20])
 
     def test_negative_ratio_on_every_guided_profile(self):
         for name, model in PROFILES.items():

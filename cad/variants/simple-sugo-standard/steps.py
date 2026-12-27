@@ -39,7 +39,9 @@ def scene(frame):
     options = {"boxparts": [PARTS[key][:2] for key in step["refs"]]}
     routes = [PLAN["routes"][key] for key in step.get("routes", [])]
     if routes:
-        options["cables"] = [(r["points"], r["colour"]) for r in routes]
+        active = {tag[-1] for tag in step.get("tags", [])}
+        options["cables"] = [(r["points"], r["colour"], r["cm"] if r["colour"] in active else 0)
+                             for r in routes]
     if step.get("tags"):
         options["tags"] = step["tags"]
     if groups:
@@ -47,4 +49,13 @@ def scene(frame):
                        whole=step.get("whole", False), view=not step.get("alone", False))
         if "width" in step.get("detail", {}):
             options["W"] = step["detail"]["width"]
+        settings = PLAN.get("drawing", {}).get(step["id"], {})
+        options["reverse"] = settings.get("reverse")
+        options["near_side_only"] = settings.get("nearSideOnly", False)
+        options["arrow_gap"] = settings.get("arrowGap", 0)
+        options["reserved"] = settings.get("section")
+        if step.get("detail", {}).get("kind") == "cutaway":
+            width, height = step["detail"]["size"]
+            options["reserved"] = {"size": [width, height], "at": [1500 - width - 24, 24]}
+        options["fixed_count"] = len(step.get("fixed", []))
     return pieces(frame.before), groups, step["eye"], options

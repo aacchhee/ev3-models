@@ -32,22 +32,27 @@ def joints(library, rows):
     owner = np.array([h[0] for h in holes])
     start, end = (np.array([h[k] for h in holes]) for k in (1, 2))
     for i, part in enumerate(parts):
-        if not library.male(part):
-            continue
-        a, b = placed(library.pin_axis(part), frames[i])
-        length = np.linalg.norm(b-a)
-        axis = (b-a)/length
-        far = np.linalg.norm(np.cross(start-a, axis), axis=1)
-        s, e = (start-a) @ axis, (end-a) @ axis
-        along = np.abs(e-s)/np.linalg.norm(end-start, axis=1) > .99985
-        inside = np.minimum(np.maximum(s, e), length)-np.maximum(np.minimum(s, e), 0)
-        for k in np.flatnonzero((owner != i) & (far < 1) & along & (inside > 3)):
-            yield i, int(owner[k]), axis, (a, b), (start[k], end[k])
+        if hasattr(library, "pin_axes"):
+            shafts = library.pin_axes(part)
+        else:
+            shafts = [library.pin_axis(part)] if library.male(part) else []
+        for shaft in shafts:
+            a, b = placed(shaft, frames[i])
+            length = np.linalg.norm(b-a)
+            axis = (b-a)/length
+            far = np.linalg.norm(np.cross(start-a, axis), axis=1)
+            s, e = (start-a) @ axis, (end-a) @ axis
+            along = np.abs(e-s)/np.linalg.norm(end-start, axis=1) > .99985
+            inside = np.minimum(np.maximum(s, e), length)-np.maximum(np.minimum(s, e), 0)
+            for k in np.flatnonzero((owner != i) & (far < 1) & along & (inside > 3)):
+                yield i, int(owner[k]), axis, (a, b), (start[k], end[k])
 
 
 def stopped(library, rows, shift):
     """Yield (pin or axle, part with the hole) where a collar or stop would have to pass the hole on the drawn way home."""
     for male, hole, axis, pin, socket in joints(library, rows):
+        if not library.male(f"{rows[male][0]}.dat"):
+            continue  # A moulded peg ends at its own connector.
         way = (np.array(shift[hole], float)-np.array(shift[male], float)) @ axis  # The pin goes this way into the hole.
         if abs(way) < 1:
             continue

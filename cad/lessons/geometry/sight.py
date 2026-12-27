@@ -127,8 +127,10 @@ def marks(library, rows, shift):
     out, seen, places = [], set(), []
     for male, hole, a, b, way, arm in sorted(found, key=lambda f: f[2] @ np.array(f[4])):
         u, middle = unit(b-a), (a+b)/2
-        first = (male, way) not in seen
-        seen.add((male, way))
+        # Several parallel pins can belong to one moulded connector.
+        joint = (male, way, tuple(np.cross(middle, u).round(2))) if rows[male][0] == "55615" else (male, way)
+        first = joint not in seen
+        seen.add(joint)
         if any(h == hole and np.linalg.norm(m-middle) < 1 for h, m, *_ in places):
             continue
         same = [name for h, m, v, name in places if h == hole and abs(u @ v) > .999

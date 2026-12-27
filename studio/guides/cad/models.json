@@ -20,15 +20,7 @@
   "triple-torque": [
     15,
     "TripleTorqueBattlebot.png",
-    "drive",
-    [
-      "-5",
-      "-11",
-      "-18",
-      "-19",
-      "-28",
-      ""
-    ]
+    "drive"
   ],
   "cyberbot": [
     9,

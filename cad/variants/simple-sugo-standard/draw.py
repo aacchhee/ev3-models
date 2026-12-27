@@ -36,7 +36,7 @@ PAL = {
     151: "d8dce2",
     901: "1662c8",
     902: "d35400",
-    903: "7b3fa0",
+    903: "00628c",
     904: "00875f",
     905: "b0306a",
     906: "27323b",
@@ -206,6 +206,15 @@ def raster(items, eye, W, H, box, ss, up=(0, -1, 0)):
         for dy in range(-k, k + 1):
             if dx * dx + dy * dy <= k * k:
                 q = np.roll(lo, (dy, dx), (0, 1))
+                # A cropped beam at one edge must not cast an outline on the opposite edge.
+                if dx > 0:
+                    q[:, :dx] = -1
+                elif dx < 0:
+                    q[:, dx:] = -1
+                if dy > 0:
+                    q[:dy] = -1
+                elif dy < 0:
+                    q[dy:] = -1
                 out |= (q >= 0) & (q != O) & (np.roll(d, (dy, dx), (0, 1)) < d + 1)
     img[out] = INK
     img = img.reshape(H, ss, W, ss, 3).mean((1, 3))
@@ -255,14 +264,16 @@ def step(
     cables=(),
     tags=(),
     rings=(),
+    fixed_count=0,
 ):
     """placed_: (part,colour,matrix). new: (part,colour,matrix,offset). arrows: (from,to) world points. extra: (text, world point, dx, dy)."""
-    items = [(p, c, m, False) for p, c, m in placed_]
+    items = [(p, c, m, i >= len(placed_) - fixed_count) for i, (p, c, m) in enumerate(placed_)]
     for p, c, m, o in new:
         m = m.copy()
         m[:3, 3] += o
         items.append((p, c, m, True))
-    items += [(tube(f"cable{num}{i}", pts), c, np.eye(4), True) for i, (pts, c) in enumerate(cables)]
+    items += [(tube(f"cable{num}{i}", pts), c, np.eye(4), bool(length))
+              for i, (pts, c, length) in enumerate(cables)]
     tray = {}
     for p, c in boxparts if boxparts is not None else [(p, c) for p, c, _, _ in new]:
         tray[(p, c)] = tray.get((p, c), 0) + 1
@@ -277,6 +288,18 @@ def step(
         d.text((36, 22), str(num), font=F(84), fill=DARK)
         x += int(d.textlength(str(num), font=F(84))) + 30
     bh = 0
+    leads = [length for _, _, length in cables if length]
+    if leads and num is not None:
+        if th or len(set(leads)) != 1:
+            raise ValueError("Use a wiring step for cables of one length")
+        d.rounded_rectangle((x, 26, x + 340, 112), 14, fill=(223, 242, 232),
+                            outline=(120, 200, 165), width=2)
+        # A short lead with both plugs, separate from the counted construction pieces.
+        d.line([(x+40, 64), (x+65, 64), (x+87, 81), (x+119, 81)], fill=DARK, width=9)
+        for a,b in ((x+18, 51), (x+116, 68)):
+            d.rectangle((a,b,a+30,b+25), fill="white", outline=DARK, width=3)
+            d.line((a+6,b+6,a+24,b+6), fill=DARK, width=3)
+        d.text((x+240, 69), f"{len(leads)}× {leads[0]} cm", font=F(32), fill=DARK, anchor="mm")
     if th:
         gap = 30
         ws = [
@@ -308,7 +331,8 @@ def step(
     top = max(26 + bh + 24, 130) if num is not None or th else 10
     lo, hi = (
         frame(
-            [i for i in items if i[3] and not i[0].startswith("cable")] if focus == "new" else items,
+            [i for i in items[len(placed_):] if i[3] and not i[0].startswith("cable")]
+            if focus == "new" else items,
             eye,
             0,
             up,
@@ -480,7 +504,25 @@ from sight import tips
 
 
 def marks(rows, sh):
-    return socket_marks.marks(g.lib, rows, sh, _p.joints(g.lib, rows))
+    openings = socket_marks.marks(g.lib, rows, sh, _p.joints(g.lib, rows))
+    result = []
+    for point, normal, socket in openings:
+        # In 54725.dat the cylindrical pin bore runs from 12 to 28 LDU along
+        # the hub axis. The counterbore opens at 30, level with the axle socket.
+        if socket.part == "95658" and socket.arm is None:
+            local = np.reshape(rows[socket.row][3], (3, 3)).T @ (
+                socket.centre - sh[socket.row] - rows[socket.row][2])
+            if np.allclose(np.abs(local), (20, 0, 20)):
+                point = point + 2 * normal
+        # The near face of rim 56908 is a recessed axle entry. Place the
+        # cross at its outer lip, aligned with the cross bore further in.
+        if socket.part == "56908" and socket.arm is not None:
+            origin = np.asarray(rows[socket.row][2]) + sh[socket.row]
+            depth = (point - origin) @ normal
+            if depth < 2:
+                point = point + (20 - depth) * normal
+        result.append((point, normal, socket))
+    return result
 
 
 REPORT = {}
@@ -501,7 +543,8 @@ def inset(im, pic, busy, size=None):
     return False
 
 
-def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=False, **kw):
+def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=False, reverse=None,
+         reserved=None, arrow_gap=0, near_side_only=False, **kw):
     """groups: list of (list of (part,colour,matrix), offset). Arrows and direction check come from pull.py.
     view: check that all holes and new parts can be seen, change the camera or add a second view if not. view=False: only report. whole: the groups are units built before, their inner parts may be hidden."""
     rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()] for p, c, m in old]
@@ -525,6 +568,10 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
             )[1]
     else:
         ar = _p.pull(g.lib, rows, mv)[1] if mv else []
+    if arrow_gap:
+        # Stop just before the socket mark, measured along the insertion axis.
+        ar = [(a, b - arrow_gap * (b - a) / np.linalg.norm(b - a)) for a, b in
+              ((np.asarray(x), np.asarray(y)) for x, y in ar)]
     sh = np.zeros((len(rows), 3))
     for ii, o in mv:
         sh[ii] = o
@@ -541,7 +588,14 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
     h, q = S.look(eye)
     if view:
         e0 = eye
-        eye, two, left = plan(S, eye)
+        if reverse is not None:
+            two = reverse
+            other_holes, other_parts = S.look(two)
+            if other_parts & q:
+                raise ValueError(f"Step {num}: hidden connection tips in both views")
+            left = other_holes & h
+        else:
+            eye, two, left = plan(S, eye)
         hid = S.look(eye)
         REPORT[num] = (
             len(h),
@@ -554,8 +608,15 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
         )
     else:
         REPORT[num] = (len(h), len(q), "fixed view")
+    def arrows_for(direction):
+        # Opposing wheels have their own views. Only point into sockets
+        # facing this camera, never through the body to the far hub.
+        if near_side_only:
+            return [(a, b) for a, b in ar if np.dot(np.subtract(a, b), direction) > 0]
+        return ar
+
     call = lambda f=file, n=num, e=eye, **more: step(
-        f, n, old, new, e, arrows=[*ar, *hand], **{"rings": rg, **kw, **more}
+        f, n, old, new, e, **{"arrows": [*arrows_for(e), *hand], "rings": rg, **kw, **more}
     )
     W0, H0 = kw.pop("W", 1500), kw.pop("H", 1200)
     W = W0 - 580 if two is not None else W0
@@ -590,7 +651,11 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
         q = (np.array(pts) @ cam.T)[:, :2]
         lo, hi = q.min(0) - 45, q.max(0) + 45
         f = str(file) + ".2.png"
-        b = call(f, None, two, W=552, H=560, focus=(lo, hi), boxparts=[], tags=())
+        # The back of a through hole is a reference. An arrow from the hidden
+        # axle would end on the motor housing in the underside view.
+        detail_arrows = [] if reserved and len(groups) == 1 else arrows_for(two)
+        b = call(f, None, two, W=552, H=560, focus=(lo, hi), boxparts=[], tags=(),
+                 arrows=detail_arrows)
         y = max(190, (H0 - 560) // 2)
         im.paste(b, (W0 - 576, y))
         D = ImageDraw.Draw(im)
@@ -602,6 +667,10 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
 
         os.remove(f)
     if near:
+        if reserved:
+            x, y = reserved["at"]
+            w, h = reserved["size"]
+            busy[y - 4:y + h + 4, x - 4:x + w + 4] = True
         pic = straight(
             [(p, c, m, False) for p, c, m in old] + [(p, c, m, True) for p, c, m in moved], eye, 400, 330
         )
@@ -636,7 +705,7 @@ def straight(items, eye, W, H, marks=(), zoom=None, up=(0, -1, 0)):
                         q[0] + a * 7 * s * k,
                         q[1] + b * 7 * s * k,
                     ),
-                    fill=(230, 110, 0, 255),
+                    fill=GREEN + (255,),
                     width=int(3.6 * s * k),
                 )
         if kind == "line":

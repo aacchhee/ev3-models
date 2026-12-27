@@ -8,7 +8,9 @@ module.exports = function stage(dist) {
   const labels = yaml.parse(get('labels.yml'));
   for (const row of Object.values(labels)) assert.ok(row.length===4 && row.every(v=>typeof v==='string' && v));
   const inventory = JSON.parse(get('catalogue.json'));
-  const items=inventory, urls={};
+  // Separately packaged builds keep their own API records but share a family card.
+  const items=inventory.filter(({id})=>!fs.existsSync('guides/own/'+id+'/model.json') ||
+    !JSON.parse(get('own/'+id+'/model.json')).variantOf), urls={};
   const links=require('./proprietary/links.json');
   const pending=require('./work-in-progress.json');
   const excluded=new Set([...links.map(row=>row.id), ...Object.keys(pending)]);
@@ -31,7 +33,12 @@ module.exports = function stage(dist) {
     if (variantOf) {
       const item=items.find(item=>item.id===variantOf);
       assert.ok(item && !Object.hasOwn(urls,id),id);
-      item.profiles.push({id,name,kit,lesson,ports,optional,guide:id});
+      const profile=inventory.find(row=>row.id===id)?.profiles.find(p=>p.id===id);
+      assert.ok(profile,id);
+      assert.deepEqual(profile.ports,ports,id);
+      assert.equal(profile.optional,optional,id);
+      assert.equal(profile.lesson,lesson,id);
+      item.profiles.push({...profile,guide:id});
       continue;
     }
     // Our drawings of a robot from the catalogue. Its designer, ports and link stay as they are there.
@@ -120,7 +127,7 @@ module.exports = function stage(dist) {
       introductions[id]={summary,projects};
     }
   }
-  assert.deepEqual(Object.keys(introductions).sort(),inventory.map(i=>i.id).sort());
+  assert.deepEqual(Object.keys(introductions).sort(),items.map(i=>i.id).sort());
   // A version of a robot can add projects of its own.
   for (const {variantOf,projects} of Object.values(own)) if (variantOf && projects) projects.forEach(key=>used.add(key));
 
@@ -236,7 +243,7 @@ module.exports = function stage(dist) {
   // Beams and axles that show their length in the parts box (lengths.py).
   const lengths=Object.fromEntries(Object.entries(require('./lengths.json')).filter(([,size])=>size));
   // A report names the text it is about, so an old one is easy to recognise.
-  const editions=Object.fromEntries(items.map(({id})=>[id,createHash('sha256')
+  const editions=Object.fromEntries(inventory.map(({id})=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
   const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])

@@ -26,6 +26,8 @@ module.exports=function stage(dist,supplements,models){
   fs.mkdirSync(steps,{recursive:true});
   const ends={'triple-torque':[5,11,18,19,28,35],'flipper-sumo':[0,7,22,30,35,44]};
   for(const [id,order] of Object.entries(require('./order.json'))){
+    // A guide converted to individual plates no longer expands its old milestone views.
+    if (!models[id]?.[3]) continue;
     const ranges=sequences[id]=ends[id].map(()=>[]);
     assert.equal(models[id][3].length,ranges.length);
     const refs=new Set();

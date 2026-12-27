@@ -246,6 +246,12 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
     return '.';
   }).join(''));
   additions.size=[w,h];additions.scale=scale/ss;
+  if(options.tags) {
+    additions.labels = Object.fromEntries(Object.entries(options.tags).map(([name,p])=>{
+      const [x,y]=rot(camera,p);
+      return [name,[(x-xmin)*scale/ss+6,(y-ymin)*scale/ss+6]];
+    }));
+  }
   if(!file)return additions;  // Only the visible areas are wanted, to compare views.
   const png=Buffer.concat([
     Buffer.from('89504e470d0a1a0a','hex'),
