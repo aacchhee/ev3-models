@@ -34,64 +34,31 @@ def check_counts(steps, lines):
         raise ValueError(f"Box count mismatch. Missing {expected - actual}, extra {actual - expected}")
 
 
-def sugo_files(guide):
-    from design import CW, FAX, FULL, FLAG, SECOND, SPIN2
+def sugo_guide():
+    """Read the checked-in placements and build the guide from the same plan as the pictures."""
+    from steps import GUIDE, PARTS, PLAN, ROWS
     from assembly import lib
     from pull import joints
     import numpy as np
 
-    # The support pin goes through the outermost motor hole away from the 13L beam.
-    # Check the actual LDraw joint and the final seating of the axle in the drive socket.
-    beam, motor = CW[2], CW[-1]
-    parts = [motor, *SPIN2, beam, *FAX]
-    rows = [[key, colour, m[:3, 3], m[:3, :3]] for key, colour, m in parts]
+    # Check the actual joints separately from ordering and visible part selection.
+    detail = PLAN["flagDrive"]
+    motor, beam, axle = (PARTS[detail[name]] for name in ("motor", "beam", "axle"))
+    support = PARTS[detail["supportPin"]]
+    rows = [[key, colour, m[:3, 3], m[:3, :3]] for key, colour, m in [motor, support, beam, axle]]
     sockets = {(m, h): np.asarray(ends) for m, h, _, _, ends in joints(lib, rows)}
     if not {(1, 0), (3, 0), (3, 2)}.issubset(sockets):
         raise ValueError("Check motor support and the flag axle path through the beam into the hub")
     if not np.isclose(abs(beam[2][0, 3] - sockets[1, 0][:, 0].mean()), 80):
         raise ValueError("The support pin belongs four studs from the long beam")
-    # The 5L axle seats through the entire drive socket, not just the beam.
-    endpoints = lib.pin_axis(FAX[0][0] + ".dat") @ FAX[0][2][:3, :3].T + FAX[0][2][:3, 3]
+    endpoints = lib.pin_axis(axle[0] + ".dat") @ axle[2][:3, :3].T + axle[2][:3, 3]
     if abs(endpoints[:, 0].min() - sockets[3, 0][:, 0].min()) > 1.5:
         raise ValueError("Check the insertion depth of the flag axle")
-
-    def lines(parts):
-        for part, color, matrix in parts:
-            values = [*matrix[:3, 3], *matrix[:3, :3].ravel()]
-            pose = " ".join(f"{value:.5g}" for value in values)
-            yield f"1 {color} {pose} {part}.dat"
-
-    base = list(lines(FULL))
-    sensor = list(lines(SECOND))
-    flag = list(lines(FLAG))
-    steps = guide["steps"]
-    check_counts(steps[:30], base)
-    check_counts(steps[30:33], sensor)
-    check_counts(steps[33:], flag)
-    credit = [
-        "0 Author: Brick Studio, after Phil Malone / GEARS",
-        "0 Original Simple SuGo (c) 2020 EV3Lessons.com. Redrawn by Brick Studio.",
-        "0 https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf",
-        "0 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/",
-        "0 +Z front, +Y down",
-    ]
-    return {
-        "model.ldr": [
-            "0 Simple SuGO, standard parts (45544)",
-            "0 Name: model.ldr",
-            *credit,
-            *base,
-            "0 STEP",
-            "0 // optional victory flag",
-            *flag,
-        ],
-        "second-sensor.ldr": [
-            "0 Simple SuGO, optional second colour sensor",
-            "0 Name: second-sensor.ldr",
-            *credit,
-            *sensor,
-        ],
-    }
+    for option in (None, 1, 2):
+        steps = [step for step in PLAN["steps"] if step.get("optional") == option]
+        check_counts([row for row in GUIDE["steps"] if row.get("optional") == option],
+                     [ROWS[i] for step in steps for i in step["refs"]])
+    return GUIDE
 
 
 def set_files(guide):
@@ -131,10 +98,13 @@ def set_cover(model, name, destination):
     Image.fromarray(pixels.astype(np.uint8)).save(destination, quality=90)
 
 
-def select_steps(spec, count):
+def select_steps(spec, count, ids=None):
     """Expand 2,5-7 in build order, rejecting invalid steps before rendering."""
     numbers = set()
     for span in spec.split(","):
+        if ids and span in ids:
+            numbers.add(ids[span])
+            continue
         start, dash, stop = span.partition("-")
         if not start.isdecimal() or (dash and not stop.isdecimal()):
             raise ValueError(f"Invalid step selection {span!r}")
@@ -185,28 +155,40 @@ def main():
     parser.add_argument("model", choices=MODELS)
     parser.add_argument("--output", type=Path, default=ROOT / "build" / "variants")
     parser.add_argument(
-        "--check", action="store_true", help="compare generated CAD with the saved files"
+        "--check", action="store_true", help="compare generated reader or CAD with the saved files"
     )
     draw = parser.add_mutually_exclusive_group()
     draw.add_argument("--cover", action="store_true", help="also render the cover")
     draw.add_argument("--images", action="store_true", help="also render the cover and all steps")
-    draw.add_argument("--only", metavar="STEPS", help="check CAD and render only these steps, e.g. 3,7-9")
+    draw.add_argument("--only", metavar="STEPS", help="render step numbers or stable IDs, e.g. 3,7-9 or flag-axle")
     args = parser.parse_args()
     model = args.model
     sys.path.insert(0, str(HERE / (SUGO if model == SUGO else "sets")))
-    guide = json.loads((GUIDES / model / "guide" / "model.json").read_text(encoding="utf8"))
+    saved_guide = GUIDES / model / "guide" / "model.json"
+    guide = sugo_guide() if model == SUGO else json.loads(saved_guide.read_text(encoding="utf8"))
     count = len(guide["steps"])
     numbers = range(1, count + 1) if args.images else []
     if args.only is not None:
         try:
-            numbers = select_steps(args.only, count)
+            ids = {}
+            if model == SUGO:
+                from steps import PLAN
+                ids = {step["id"]: i for i, step in enumerate(PLAN["steps"], 1)}
+            numbers = select_steps(args.only, count, ids)
         except ValueError as exc:
             parser.error(str(exc))
-        args.check = True
-    files = sugo_files(guide) if model == SUGO else set_files(guide)
+        if model != SUGO:
+            args.check = True
+    files = {} if model == SUGO else set_files(guide)
     output = args.output / model
     if not args.check or args.cover or numbers:
         output.mkdir(parents=True, exist_ok=True)
+    if model == SUGO:
+        if args.check:
+            if guide != json.loads(saved_guide.read_text(encoding="utf8")):
+                raise ValueError(f"{model}/guide/model.json differs from plan.json")
+        elif not args.only:
+            (output / "model.json").write_text(json.dumps(guide, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     for name, lines in files.items():
         text = "\n".join(lines).rstrip() + "\n"
         if args.check:

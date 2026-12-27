@@ -1,6 +1,6 @@
 # Set variants
 
-Each folder contains a base assembly and a generated `model.ldr`. The set recipes in [sets](sets) build four variants from those assemblies. [Simple SuGO](simple-sugo-standard) has its own recipe and includes a separate second sensor option. The [guide files](../../robots) provide the translated instructions and counts for each parts tray.
+Follow the [LDraw and JSON standard](../../STEP-PLANS.md) for new and converted guides. Each variant has a base assembly and a `model.ldr`. The set recipes in [sets](sets) build four variants from those assemblies. [Simple SuGO](simple-sugo-standard) has its own recipe and includes a separate second sensor option. The [reader files](../../robots) contain the translated instructions and counts for each parts tray. For converted models, edit the plan and regenerate those files.
 
 | Model | Folder | Steps | Parts |
 | --- | --- | ---: | ---: |
@@ -22,7 +22,7 @@ python cad/variants/generate.py upright-rover-core --check
 python ldraw/check.py cad/variants
 ```
 
-The generator checks each set variant against the part counts in the guide. Simple SuGO is checked separately for the main assembly, sensor and flag. The default output is `build/variants/<folder>`. With `--check`, the generator compares the result with the saved CAD and leaves the originals intact.
+The generator checks each set variant against the part counts in the guide. Simple SuGO is checked separately for the main assembly, sensor and flag. For Simple SuGO, [model.ldr](simple-sugo-standard/model.ldr), [second-sensor.ldr](simple-sugo-standard/second-sensor.ldr) and [plan.json](simple-sugo-standard/plan.json) are the editable inputs. Python builds the reader's `model.json` and the drawings. The earlier `base.ldr`, `ball.py` and `design.py` preserve the origins of the placements. They do not drive the current guide. The default output is `build/variants/<folder>`. With `--check`, the generator compares the result with the saved reader for Simple SuGO or the saved CAD for the earlier recipes. The originals stay intact.
 
 ## Drawings
 
@@ -41,15 +41,16 @@ python cad/variants/generate.py simple-sugo-standard --images
 Render a few views from the same recipe used by a full build. Use a fresh output folder for each review.
 
 ```sh
-python cad/variants/generate.py simple-sugo-standard --only 5,7,27-29,36 --output build/review
+python cad/step_plan.py cad/variants/simple-sugo-standard --step flag-axle --output build/review/flag-axle.ldr
+python cad/variants/generate.py simple-sugo-standard --check --only 5,7,27-29,flag-axle --output build/review
 python cad/variants/generate.py frame-clock-home --only 1,3 --output build/review
 ```
 
-The selector accepts one-based step numbers and inclusive ranges. It checks the saved CAD and tray counts first. It writes only the requested numbered WebP files below `build/review/<id>/`. It leaves the cover, saved geometry, captions and other steps untouched. For Simple SuGO Standard the source is `simple-sugo-standard/` with `design.py`, `steps.py`, `pictures.py`, `draw.py` and `sight.py`. For other variants use `sets/` and each model’s `cameras.json`. The reader step data lives under `robots/<id>/guide/model.json`.
+The selector accepts one-based step numbers, inclusive ranges and stable IDs for converted guides. With `--check`, it checks the saved output and tray counts first. It writes only the requested numbered WebP files below `build/review/<id>/`. It leaves the cover, saved geometry, captions and other steps untouched. For Simple SuGO Standard the source is `simple-sugo-standard/` with its LDraw sources, JSON plan, `steps.py`, `pictures.py`, `draw.py` and `sight.py`. For other variants use `sets/` and each model’s `cameras.json`. The reader step data lives under `robots/<id>/guide/model.json`.
 
 Review the visibility output, including any hidden attachment or fixed view, and compare every changed image with the reader at phone and desktop widths. Include the inset views. Only copy reviewed assets to the guide folder. Keep any unresolved finding open in the work record. Use a full rebuild when a change affects every step.
 
-In Simple SuGO Standard step 36 the long beam hides the socket of the medium motor in the main view. Keep the green circle on the beam, the cross and circle on the black two-hole liftarm, and one side cutaway with the axle fully seated in the red hub. The visibility report covers the main view, so inspect the cutaway separately. The CAD check verifies both the axle path and the support pin four studs from the long beam. Rebuild with `python cad/variants/generate.py simple-sugo-standard --only 36 --output build/review`.
+In Simple SuGO Standard step 36 the long beam hides the socket of the medium motor in the main view. Keep the green circle on the beam, the cross and circle on the black two-hole liftarm, and one side cutaway with the axle fully seated in the red hub. The visibility report covers the main view, so inspect the cutaway separately. The CAD check verifies both the axle path and the support pin four studs from the long beam. Rebuild with `python cad/variants/generate.py simple-sugo-standard --check --only flag-axle --output build/review`.
 
 ## Credits
 
