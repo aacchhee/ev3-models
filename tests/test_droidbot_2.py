@@ -76,6 +76,18 @@ class DroidBotAssembly(TestCase):
         self.assertEqual(slide['pull'], [[slide['join'], [20, 0, 0]]])
         self.assertIn(34, approach['support'])
 
+    def test_roller_collars(self):
+        steps = {s['id']: s for s in PLAN['steps']}
+        rear = steps['tail-rollers']['pull']
+        self.assertEqual([group for group, _ in rear], [[213], [215], [214]])
+        # The axle pin comes down from above. The pulley and bush
+        # start farther up the shaft, beyond its cross-shaped end.
+        pin, pulley, bush = [delta[1] for _, delta in rear]
+        self.assertLess(pin, -20)
+        self.assertLess(pulley, pin - 20)
+        self.assertLess(bush, pulley - 10)
+        self.assertGreater(steps['nose-rollers']['pull'][0][1][1], 20)
+
     def test_colour_sensor_insertion_order(self):
         steps = {s['id']: n for n, s in enumerate(PLAN['steps'])}
         def stage(key):

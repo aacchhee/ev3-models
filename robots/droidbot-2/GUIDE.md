@@ -711,7 +711,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 <img src="trays/tail-rollers.png" alt="2× 32526, 2× 6562, 2× 4185a, 2× 32123a" width="424">
 
-1. Make two mirrored corners with a tan pin through each bend.
+1. Make two mirrored corners and push a tan pin round end first into each bend from above.
 2. Fit the pulleys above the corners.
 3. Add a yellow half bush on top of each pulley.
 

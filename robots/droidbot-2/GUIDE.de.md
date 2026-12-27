@@ -711,7 +711,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 <img src="trays/tail-rollers.png" alt="2× 32526, 2× 6562, 2× 4185a, 2× 32123a" width="424">
 
-1. Baue zwei gespiegelte Winkel mit einem beigen Stift in jedem Knick.
+1. Lege die Winkel spiegelbildlich hin und drücke je einen beigen Stift mit dem runden Ende von oben in den Knick.
 2. Setze die Rollen oben auf die Winkel.
 3. Stecke auf jede Rolle eine gelbe Halbbuchse.
 

@@ -1,11 +1,12 @@
-"""Check the straight insertion paths of the large preassembled units."""
+"""Check pin collars and insertion paths of the large preassembled units."""
 import sys
-
-import numpy as np
 from pathlib import Path
 
-from generate import PLAN, ROOT, ROWS
+import numpy as np
+
+from generate import FRAMES, PLAN, ROOT, ROWS
 import assembly
+import pull
 
 sys.path.insert(0, str(ROOT / 'tools/routine-check'))
 import geometry
@@ -53,7 +54,35 @@ def sonar_path(world, moving, installed, step):
             raise ValueError(f'Blocked insertion in {label}: {worst}')
 
 
+def check_collars(frames):
+    """A pin collar cannot travel through the beam to reach its final face."""
+    checked = 0
+    for frame in frames:
+        moves = {k: np.asarray(offset) for group, offset in frame.pull for k in group}
+        if not moves:
+            continue
+        keys = list(frame.before) + list(moves)
+        rows = []
+        for key in keys:
+            _, _, design, colour, matrix = part(key)
+            rows.append([design, colour, matrix[:3, 3], matrix[:3, :3]])
+        for pin, hole, axis, _, ends in pull.joints(assembly.lib, rows):
+            # The local origin on these pins is the central stop.
+            if rows[pin][0] not in ('6562', '3749', '43093', '6558', '2780'):
+                continue
+            relative = moves.get(keys[pin], 0) - moves.get(keys[hole], 0)
+            if not np.any(relative):
+                continue
+            offset = relative @ axis
+            a, b = sorted((end - rows[pin][2]) @ axis for end in ends)
+            if (a > -1 and offset > 0) or (b < 1 and offset < 0):
+                raise ValueError(f"{frame.step['id']}: pin {keys[pin]} enters {keys[hole]} from the wrong side")
+            checked += 1
+    return checked
+
+
 def check():
+    print(check_collars(FRAMES), 'moving pin contacts checked', flush=True)
     geometry.init(str(ROOT / 'ldraw/used-parts.zip'))
     world = World([part(k) for k in ROWS])
     installed = set()

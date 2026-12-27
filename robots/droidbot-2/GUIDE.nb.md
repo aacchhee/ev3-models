@@ -711,7 +711,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 <img src="trays/tail-rollers.png" alt="2× 32526, 2× 6562, 2× 4185a, 2× 32123a" width="424">
 
-1. Lag to speilvendte vinkler med en beige pinne i hver knekk.
+1. Lag to speilvendte vinkler og trykk den runde enden av en beige pinne ned i hver knekk.
 2. Sett trinsehjulene over vinklene.
 3. Sett en gul halvbøssing oppå hvert hjul.
 
