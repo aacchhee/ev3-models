@@ -63,7 +63,8 @@ The [five lessons](examples/core.py) use these starting assumptions.
 - **Driving Base.** The nominal tyres are 56 mm across. Their centres are 300 LDraw units (120 mm) apart.
   Override `wheel_diameter` and `track_width` in metres for your build.
   Choose either the downward or the forward colour sensor. For the cuboid
-  remove the front accessories and fit the lift. The two knob wheels give
+  remove the front accessories and fit the lift. The port map lists the
+  alternatives. One program cannot use both the lift and front sensors. The two knob wheels give
   a 1:1 ratio. Check the sign by hand first. Start with the long arms level
   as shown in the final lift drawing. Use `lift_cycle()` for one 45° rise
   and return. For a shorter stroke use `lift(30)`. Each call raises the forks
@@ -222,7 +223,9 @@ device types with the Puppy profile using the existing two read requests.
 It never launches a program or changes modes. Optional attachments are
 marked with an asterisk. Missing optional devices are allowed. A wrong
 device on an optional port is reported. NXT touch is compatible in a
-touch position. The sorter profile accepts either EV3 motor size.
+touch position. For Color Sorter the profile requires a medium
+feeder and large conveyor. Check the profile against a fresh device scan
+before transfer. The stock individual motor opcode alone accepts either size.
 
 Device types cannot establish orientation, cable swaps between identical
 motors, sensor alignment, gearing or mechanism position. The inspector

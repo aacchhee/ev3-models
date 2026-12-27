@@ -11,6 +11,7 @@ from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterpri
 from fllcasts import FLL_MODELS
 from logic import Assign, Block, Compare, Expr
 from model_base import BASE, KINDS, Mechanism, Model, travel
+from motion import Drive
 from robot import Robot, command
 from robotsquare import BONUS_MODELS
 from vehicle import TwoWheelVehicle
@@ -23,13 +24,54 @@ SORTER = MappingProxyType(dict(feeder="A", conveyor="D", index=1, color=3))
 GYRO_BOY = MappingProxyType(dict(left="D", right="A", arms="C", color=1, gyro=2, support=3, ultrasonic=4))
 
 
-class DrivingBase(TwoWheelVehicle):
+class _EducationMotors:
+    def compile_with_ports(self):
+        """Tighten the compiler's generic EV3 output checks to the fitted sizes."""
+        image, ports = super().compile_with_ports()
+        mapping = getattr(self, "connections", {})
+        for role, size in self.motor_sizes.items():
+            logical = self.roles[role]
+            socket = mapping.get(logical) if mapping else logical
+            if socket in ports.devices:
+                ports.devices[socket] = KINDS[size]
+        return image, ports
+
+
+class DrivingBase(_EducationMotors, TwoWheelVehicle):
     """Robot Educator with a choice of lift or sensor modules."""
     roles = EDUCATOR
+    motor_sizes = {"left": "large", "right": "large", "lift": "medium"}
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("set the forks level by hand with power off")
 
     def __init__(self, *, wheel_diameter=0.056, track_width=0.120):
         super().__init__(self.roles["left"] + self.roles["right"],
                          wheel_diameter=wheel_diameter, track_width=track_width)
+
+    def _accessory(self, position):
+        # The legacy port map lists alternatives. A single program must
+        # still be buildable, including commands in separate branches.
+        if getattr(self, "_front", position) != position:
+            raise ValueError("remove front sensors before fitting the lift")
+        self._front = position
+
+    def _sensor_port(self, method, port, default):
+        if method not in ("angle", "gyro_rate"):
+            self._accessory("sensors")
+        return super()._sensor_port(method, port, default)
+
+    def _wait_for(self, *args, **kwargs):
+        self._accessory("sensors")
+        return super()._wait_for(*args, **kwargs)
+
+    def _record(self, action):
+        if isinstance(action, Drive):
+            lift = self.roles["lift"]
+            socket = getattr(self, "connections", {lift: lift}).get(lift)
+            if socket and self._output(socket) in action.ports:
+                self._accessory("lift")
+        super()._record(action)
 
     @command
     def lift(self, degrees=45):
@@ -42,8 +84,9 @@ class DrivingBase(TwoWheelVehicle):
         self.motor(port, degrees=degrees, speed=-15)
 
 
-class ColorSorter(Mechanism):
+class ColorSorter(_EducationMotors, Mechanism):
     roles = SORTER
+    motor_sizes = {"feeder": "medium", "conveyor": "large"}
 
     def home_motor(self, *args, **kwargs):
         raise ValueError("index the conveyor by hand at the first switch click")

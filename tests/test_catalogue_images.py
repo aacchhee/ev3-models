@@ -12,7 +12,7 @@ class CatalogueImages(TestCase):
         # Digest generated from main 13b481e before changing the compiler. Renewed when the lessons of
         # DroidBot Jr, I'm Possible Too and NXTBot changed, and again for
         # ROBODOZ3R, WACK3M and MR. B3AM, then Robot Educator and Color Sorter.
-        # The other images were compared one by one: no change.
+        # The checked belt return now uses a loop. Other loop-free images are unchanged.
         digest = sha256()
         count = 0
         for name, demo in sorted(DEMOS.items()):
@@ -21,7 +21,7 @@ class CatalogueImages(TestCase):
                 continue
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             count += 1
-        self.assertEqual(count, 73)
-        self.assertEqual(digest.hexdigest(), "3400cfc146f8984f47ec66282757add72c0f393a5db28bb10f0d37dda90f6d46")
+        self.assertEqual(count, 72)
+        self.assertEqual(digest.hexdigest(), "3ac154f6dc370b3c9afabf52364aa887ba1630670f9fdd19b090dbd5310254ed")
 
 

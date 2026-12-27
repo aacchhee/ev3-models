@@ -4,8 +4,8 @@ import unittest
 from itertools import product
 
 from ev3libs.testing import simulate
-from examples import core
-from models import ColorSorter, GyroBoy, KINDS, robot_for
+from examples import classroom, core
+from models import ColorSorter, DrivingBase, GyroBoy, KINDS, robot_for
 from outcomes import Result
 from tests.test_models import moves
 from tests.test_profiles import snippet, types
@@ -28,6 +28,21 @@ class Education(unittest.TestCase):
             events, status, _ = simulate(run, motor_types=types(base.profile))
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(moves(events), [(6, 25, 205), (6, 25, 193)])
+
+    def test_front_sensor_programs_exclude_lift_motion(self):
+        for cls in (DrivingBase, robot_for("driving-base"),
+                    robot_for("driving-base", ports={"A": "D", "4": 3, "3": 4})):
+            for sample in ("value = r.distance_mm()", "value = r.pressed()",
+                           "value = r.color()", "r.wait_for_touch()"):
+                for commands in ([sample, "r.lift()"], ["r.lift()", sample]):
+                    with self.assertRaisesRegex(ValueError, "front sensors"):
+                        snippet(cls, commands)
+            snippet(cls, ["value = r.gyro_rate()", "r.lift()"]).compile()
+        run = classroom.ultrasonic()
+        self.assertEqual(run.motor_mask, 6)
+        events, status, _ = simulate(run, inputs={4: (30, [80, 35])})
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertIn(("show", "Block detected", 0), events)
 
     def test_named_attachments(self):
         self.assertEqual(robot_for("driving-base", roles={}).profile.wiring, {"B":"large", "C":"large"})
@@ -60,6 +75,22 @@ class Education(unittest.TestCase):
         events, status, _ = simulate(run, motor_types=types(base.profile))
         self.assertEqual(status[-1], Result.DONE)
         self.assertEqual(moves(events), [(1, s, d) for d in (30, 1, 45) for s in (15, -15)])
+
+    def test_compiled_ports_require_the_fitted_motor_sizes(self):
+        base = robot_for("driving-base", roles={"left": "A", "right": "D"})
+        lesson = snippet(base, ["r.drive_turn(90)"])
+        self.assertEqual(lesson.compile_with_ports()[1].devices, {"A": (7,), "D": (7,)})
+        with self.assertRaises(ValueError):
+            snippet(robot_for("driving-base"), ['r.home_motor("A", speed=-10)'])
+        self.assertNotIn("home_motor", robot_for("driving-base").api())
+        cls = robot_for("color-sorter", roles={"feeder": "D", "conveyor": "A", "index": 4})
+        program = snippet(cls, ["r.sort_bin(2)"])
+        image, ports = program.compile_with_ports()
+        self.assertEqual(image, program.compile())
+        self.assertEqual(ports.devices["D"], (8,))
+        self.assertEqual(ports.devices["A"], (7,))
+        self.assertIsNotNone(ports.mismatch({"D": 7, "A": 8, "4": 16}))
+        self.assertIsNone(ports.mismatch({"D": 8, "A": 7, "4": 16}))
 
     def test_sorter_device_types_and_return(self):
         cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))

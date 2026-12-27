@@ -39,6 +39,8 @@ class _Bound:
 
     def _sensor_port(self, method, port, default=None):
         logical = super()._sensor_port(method, port, default)
+        if self.profile.lesson == "driving-base" and KINDS[method] != "gyro":
+            self._accessory("sensors")
         return int(self.connections[str(logical)])
 
     def _encoder_port(self, port):

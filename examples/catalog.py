@@ -124,7 +124,7 @@ DEMOS = {
     "gyro-square": Demo(c.square_gyro, ED + "square-gyro.py", "Turn until the gyro changes by 90 degrees",
                         {2: (32, tuple(-90*i - d for i in range(4) for d in (0, 40, 90)))}),
     "touch": Demo(c.touch, ED + "touch.py", "Back away from a bumper hit", {1: (16, (0, 0, 100))}),
-    "ultrasonic": Demo(c.ultrasonic, ED + "ultrasonic.py", "Retrieve a block with motor A",
+    "ultrasonic": Demo(c.ultrasonic, ED + "ultrasonic.py", "Approach a block with the front range sensor",
                        {4: (30, (180, 75, 36, 35))}),
     "distance-motor": Demo(c.distance_motor, "platform/brickpi3-motor-and-sensor.py",
                            "Select motor direction at 500 mm", {1: (30, (501, 500, 499, 70, 740, 2550))}),

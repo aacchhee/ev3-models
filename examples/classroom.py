@@ -2,7 +2,7 @@
 
 from math import atan2, degrees, hypot
 
-from models import MindCub3r
+from models import DrivingBase, MindCub3r
 from robot import Robot, brick_lesson
 from vehicle import TwoWheelVehicle
 
@@ -65,20 +65,17 @@ def touch(robot):
         robot.drive(0.15, speed=10)
 
 
-@brick_lesson
+@brick_lesson(robot=DrivingBase)
 def ultrasonic(robot):
-    """Stop within 35 mm, lower A, pull the cuboid, raise A and reverse."""
+    """Stop within 35 mm. The range bracket occupies the lift mounting."""
     for _ in range(10):
-        mm = robot.distance_mm(4)
+        mm = robot.distance_mm()
         robot.log(mm)
         if mm == 2550:
             robot.show("No echo")
             break
         if mm <= 35:
-            robot.motor("A", degrees=90, speed=-10)
-            robot.drive(2, speed=-20)
-            robot.motor("A", degrees=90, speed=10)
-            robot.drive(2, speed=-20)
+            robot.show("Block detected")
             break
         robot.drive(0.1, speed=10)
 
