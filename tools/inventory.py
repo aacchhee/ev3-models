@@ -38,6 +38,9 @@ def documents():
         folder = ROOT / "robots" / key
         name, state = r["name"].replace("|", "·"), STATES[r["guide"]]
         page = ["# " + name, "", state, ""]
+        if (folder / "GUIDE.md").is_file():
+            page += ["[Building guide](GUIDE.md) · [Norsk bokmål](GUIDE.nb.md) · "
+                     "[Русский](GUIDE.ru.md) · [Deutsch](GUIDE.de.md)", ""]
         model = r.get("model")
         if model:
             path = ROOT / model
