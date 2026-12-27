@@ -26,20 +26,23 @@ GYRO_BOY = MappingProxyType(dict(left="D", right="A", arms="C", color=1, gyro=2,
 
 
 class _EducationMotors:
+    def _angle_label(self, port):
+        return getattr(self, "connections", {}).get(port, port)
+
     def _remember_angle(self, port, name, reach):
-        self._record(Assign(name, self._motor_angle(port), f"Remember motor {port} angle"))
+        self._record(Assign(name, self._motor_angle(port), f"Remember motor {self._angle_label(port)} angle"))
         # Check the highest planned reading before either motor moves.
         # The lesson VM faults if the sum leaves its signed integer range.
         start = Expr("var", name)
         end = Expr("+", args=(start, reach))
-        self._record(Assign("axis.endpoint", end, f"Check motor {port} range"))
+        self._record(Assign("axis.endpoint", end, f"Check motor {self._angle_label(port)} range"))
         return start
 
     def _check_angle(self, port, start, offset):
         travelled = Expr("-", args=(self._motor_angle(port), start))
         error = Expr("abs", args=(Expr("-", args=(travelled, offset)),))
         valid = Expr("-", args=(Expr("int", 1), Expr("min", args=(Expr("int", 1), error))))
-        self._record(Assign("goal.result", valid, f"Check motor {port} travel"))
+        self._record(Assign("goal.result", valid, f"Check motor {self._angle_label(port)} travel"))
         self._require_target()
 
     def compile_with_ports(self):

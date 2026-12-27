@@ -104,6 +104,18 @@ class Education(unittest.TestCase):
                 self.assertIn(("stop", 0, 8, 0), events)
                 self.assertNotIn(("show", "Complete", 0), events)
 
+    def test_encoder_instructions_use_the_connected_motor(self):
+        for cls, cmd, ports in (
+            (robot_for("driving-base", roles={"lift": "D"}), "r.lift()", "D"),
+            (robot_for("color-sorter", roles={"feeder": "B", "conveyor": "C"}), "r.sort_bin(2)", "CB"),
+        ):
+            steps = snippet(cls, [cmd]).steps()
+            notes = [line.split(" motor ")[1] for line in steps
+                     if "Remember motor " in line or "Check motor " in line]
+            self.assertEqual([text[0] for text in notes if text.endswith(" angle")], list(ports))
+            for task in ("range", "travel"):
+                self.assertEqual({text[0] for text in notes if text.endswith(task)}, set(ports))
+
     def test_encoder_range_before_any_motion(self):
         lift = robot_for("driving-base", roles={"lift": "D"})
         sorter = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4))
