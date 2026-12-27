@@ -155,6 +155,19 @@ module.exports = function stage(dist) {
     const picture=fs.readFileSync('guides/own/parts/'+stem+'.webp').toString('base64');
     partCards[number]={name,kits,picture};
   }
+  // Resolve the actual optional devices in the illustrated build, independently of the live brick.
+  const deviceNumbers={medium:'99455',large:'95658',touch:'95648',gyro:'99380',
+    color:'95650',ultrasonic:'95652',infrared:'95654'};
+  for (const {profiles} of items) for (const profile of profiles) {
+    profile.optionalParts={};
+    for (const port of profile.optional) {
+      const device=profile.ports[port];
+      const nxt=profile.kit==='NXT+EV3' && ['large','motor'].includes(device);
+      const number=nxt?'53787':deviceNumbers[device];
+      assert.ok(partCards[number],profile.id+' missing optional part for '+device);
+      profile.optionalParts[port]=number;
+    }
+  }
   const setNumbers=new Set([...Object.keys(stock),'9797']);
   // A short note has one string per language. Longer notes keep each row and heading together.
   for (const [id,note] of Object.entries(needs)) {

@@ -988,7 +988,9 @@ function show() {
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
     const name=t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
-    box.append(pin,node('span',name+(p.optional.includes(port)?' · '+t('optional'):'')));
+    const number=p.optionalParts[port];
+    const device=number==='53787'?partCards[number].name[locale]:name;
+    box.append(pin,number ? partLine('span',device+' '+number+' · '+t('optional')) : node('span',name));
     el('ports').append(box);
   }
   showCourse();
