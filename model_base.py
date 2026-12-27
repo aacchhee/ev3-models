@@ -1,6 +1,6 @@
 """Device checks and common commands shared by model collections."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from ev3libs.devices import DEVICE_TYPES as KINDS
 
@@ -34,6 +34,7 @@ class Model:
     lesson: str
     wiring: dict[str, str]
     optional: str = ""
+    roles: dict[str, str] = field(default_factory=dict)
 
     def configure(self, **settings):
         """Make a lesson class bound to this build and its logical wiring."""

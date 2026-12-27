@@ -46,6 +46,50 @@ See the [Enterprise and Discovery guide](MODELS.md#enterprise-and-discovery)
 for measuring wheels, using the optional motor and interpreting steering.
 The extra color sensor can come from your other set.
 
+## Set up the classroom rovers
+
+Looking forward from the brick, connect the large left and right drive
+motors to B and C. Positive drive speed moves both wheels forward. Connect
+the optional medium tool motor to A and the optional gyro to 2. The stock
+wiring for sensors on 1, 3 and 4 depends on the lesson.
+
+| Profile | Input 1 | Input 3 | Input 4 |
+|---|---|---|---|
+| `discovery` | Touch, optional | Right color, optional | Forward ultrasonic, optional |
+| `discovery-range` | Touch, optional | Right color, optional | Forward ultrasonic, required |
+| `discovery-dual` and `droidbot-2` | Left color, required | Right color, required | Forward ultrasonic, optional |
+| `endeavour` | Front right touch, required | Right color, optional | Front left ultrasonic, required |
+
+The two dual-color builds need a second EV3 color sensor. Unplug the touch
+sensor before connecting the left color sensor. Both color sensors face the
+floor. The Endeavour lesson checks the bumper and range between five
+150 ms forward moves. It brakes and stops on touch, a range of 200 mm or
+less, no echo (2550 mm), or when all five moves have been used.
+
+Pass named socket assignments at setup. For example, this Endeavour uses D
+and B for the drive, touch on 2 and range on 1. Use `None` for an optional role
+you want to omit from the configuration.
+
+```python
+from models import robot_for
+from robot import brick_lesson
+
+Rover = robot_for("endeavour", left_motor="D", right_motor="B", tool_motor=None,
+                  touch=2, gyro=None, ultrasonic=1)
+
+@brick_lesson(robot=Rover)
+def approach(robot):
+    robot.mission()
+
+print(*approach().steps(), sep="\n")
+```
+
+The built-in Python demos accept the same named assignments. For the dual-color
+profiles use `left_color` and `right_color`. Their lessons use `left_reflection()`
+and `right_reflection()` to keep the stripe readings in physical left-to-right
+order when the cables are swapped. The `ports` map remains available in
+`robot_for` and can be used on its own.
+
 ## NXT designs converted for the EV3
 
 **All seven conversions require an EV3 brick.** They target the chassis

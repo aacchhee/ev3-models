@@ -15,13 +15,23 @@ button:hover,a:hover{border-color:#6256c7;background:#f8f7ff}
 :focus-visible{outline:3px solid #ed9a30;outline-offset:2px}
 /* The title only takes focus so that a screen reader starts there. */
 #title:focus{outline:none}
-#guideZoom{display:grid;grid-template-columns:1fr 1.55fr 1fr;width:9.9rem;max-width:100%;margin-left:auto}
+#guideZoom{position:relative;width:9.9rem;max-width:100%;margin-left:auto}
+#zoomControls{display:grid;grid-template-columns:minmax(2.75rem,1fr) minmax(max-content,1.55fr) minmax(2.75rem,1fr)}
+#guideZoom:not([open]) #zoomControls{display:none}
 #guideZoom button{white-space:nowrap;padding-inline:0;font-weight:600;font-variant-numeric:tabular-nums}
-#guideZoom button+button{margin-left:-1px}
+#zoomControls button+button{margin-left:-1px}
 #guideZoom button:focus-visible{position:relative;z-index:1}
 #less{border-radius:.65rem 0 0 .65rem}
 #scale{border-radius:0}
 #more{border-radius:0 .65rem .65rem 0}
+.narrow-guide #zoomControls{position:absolute;z-index:5;inset:calc(100% + .3rem) 0 auto auto;width:10rem;padding:.35rem;border:1px solid #cbd4e3;
+  border-radius:.85rem;background:white;box-shadow:0 .3rem 1rem #19284626}
+#zoomMenu{display:flex;align-items:center;justify-content:center;gap:.2rem;width:100%;min-height:2.8rem;padding-inline:.25rem;
+  list-style:none;border:1px solid #cbd4e3;border-radius:.65rem;background:white;cursor:pointer;touch-action:manipulation;
+  font-size:.9rem;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+#zoomMenu::-webkit-details-marker{display:none}
+#zoomMenu::after{content:'';width:.35rem;height:.35rem;flex:none;margin-top:-.2rem;
+  border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
 #next,a{background:#5142be;border:none;color:white;font-weight:600}
 #back{color:#172541;background:#8be6cf}
 main{max-width:78rem;margin:auto;padding:1.15rem}
@@ -99,11 +109,15 @@ h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
   padding:.45rem;background:white;border:1px solid #d9dfee;border-radius:.85rem;margin-bottom:.7rem}
 .guideChoice{display:flex;flex-wrap:wrap;align-items:center;gap:.36rem;max-width:100%}
 .guideChoice select{max-width:100%;text-overflow:ellipsis}
-#list{white-space:nowrap}
+#list{display:flex;align-items:center;justify-content:center;gap:.3rem;white-space:nowrap}
+#guideNav svg{width:1.2rem;height:1.2rem;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#guideNav [role=tab] svg{display:none}
+#guideTabs{display:flex;align-items:center;gap:.4rem;max-width:100%}
 #guideNav [role=tablist]{display:flex;gap:.25rem;max-width:100%;padding:.18rem;background:#eef2f8;border-radius:.7rem}
-#guideNav [role=tab]{border:0;border-radius:.58rem;background:transparent;font-weight:600;padding-inline:.8rem}
+#guideNav [role=tab]{border:0;border-radius:.58rem;background:transparent;font-weight:600;padding-inline:.8rem;white-space:nowrap}
+#guideTabs #guideZoom{flex:none}
 #guideNav [aria-selected=true]{background:#146759;color:white}
-header:has(>#guideNav){column-gap:.45rem;flex-wrap:nowrap}
+header:has(>#guideNav){column-gap:.45rem;flex-wrap:nowrap;container-type:inline-size}
 header:has(>#guideNav) strong{display:none}
 header>#guideNav{flex:0 1 auto;min-width:0;flex-wrap:nowrap;margin:0;padding:0;border:0;border-radius:0}
 header>#guideNav .guideChoice{min-width:0;flex-wrap:nowrap}
@@ -115,14 +129,40 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
   header:has(#variantsTab:not([hidden])){column-gap:.3rem}
   header:has(#variantsTab:not([hidden]))>#guideNav{gap:.3rem}
   header:has(#variantsTab:not([hidden])) :is([role=tab],#back,#list){padding-inline:.45rem}
-  header:has(#variantsTab:not([hidden])) #guideZoom{width:7.4rem}
   header:has(#variantsTab:not([hidden])) #lang{flex:0 1 8rem;width:6.4rem;min-width:6rem}
 }
+@container(max-width:54rem){
+  header>#guideNav #list{flex:none;min-width:2.75rem;padding-inline:0}
+  header>#guideNav #list span{display:none}
+}
+.narrow-guide main{padding-inline:calc(.65rem / var(--zoom))}
+/* The drawings can grow without pushing the fixed-size controls out of the viewport. */
+.narrow-guide :is(header,#guideNav,#results,.guideTitle,#feedback,#report,#wiringDialog){zoom:calc(1 / var(--zoom))}
+.narrow-guide body:has(#guideTabs>#lang) header{display:none}
+.narrow-guide #guideNav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3rem;padding:.25rem;margin-bottom:.3rem}
+.narrow-guide #guideNav:has(#guideTabs>#lang){column-gap:.2rem;padding-inline:.2rem}
+.narrow-guide #guideNav .guideChoice{display:contents}
+.narrow-guide #guideNav #module{grid-column:1/-1;width:100%;padding-inline:.45rem}
+.narrow-guide #guideNav :is(#list,[role=tab]){display:grid;place-items:center;min-width:2.75rem;padding-inline:0}
+.narrow-guide #guideNav :is(#list,[role=tab]) span{display:none}
+.narrow-guide #guideNav [role=tab] svg{display:block}
+.narrow-guide #guideTabs [role=tablist]{gap:.12rem;padding:.12rem}
+.narrow-guide #guideTabs:has(>#lang){gap:.2rem}
+.narrow-guide #guideTabs:has(>#lang) [role=tablist]{gap:.05rem;padding:.08rem}
+.narrow-guide #guideTabs:has(>#lang) #guideZoom{width:3.45rem}
+.narrow-guide #guideTabs>#lang{appearance:none;flex:none;width:2.75rem;padding:0;color:transparent;
+  background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23192846' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cellipse cx='12' cy='12' rx='4' ry='9'/%3E%3Cpath d='M3 12h18'/%3E%3C/svg%3E") center/1.25rem no-repeat}
+.narrow-guide #guideTabs>#lang option{color:#192846}
+.narrow-guide #guideZoom{width:3.85rem}
+.narrow-guide #results #guideZoom{width:3.85rem;justify-self:end}
+.narrow-guide #intro #portrait{display:none}
+.narrow-guide #detail #intro #title{font-size:1rem;letter-spacing:-.025em}
 #intro{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
 #portrait{flex:0 1 15rem;max-width:100%;margin:auto}
 #portrait:empty{display:none}
 #intro>div:last-child{flex:1 1 18rem;min-width:0}
 #intro h1{margin:0;line-height:1.15}
+.guideTitle{display:flex;align-items:center;position:relative;max-width:100%}
 #summary{font-size:1.12rem;margin:.55rem 0 1rem;max-width:58ch}
 #use{padding:.9rem 1rem;border-radius:1rem;background:#fdf3d0;color:#3b3312}
 #use h2{margin:0;font-size:1.1rem}
@@ -302,8 +342,8 @@ main:has(>#detail:not([hidden])){max-width:120rem}
 #drawings .drawing:not(.lead) img{mix-blend-mode:multiply}
 #drawings .lead .plate{height:clamp(15rem,calc(var(--screen) - 29rem),46rem);max-height:none}
 #drawings .inventory{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.4rem 1.1rem}
-#drawings .inventory>span{flex:0 0 auto;text-align:center}
-#drawings .inventory img{width:4.6rem;height:3.6rem}
+#drawings .inventory>span{flex:0 0 auto;width:min(100%,4.6rem);text-align:center}
+#drawings .inventory img{height:3.6rem}
 #drawings .insets img{height:clamp(8rem,calc(var(--screen) * .2),13rem)}
 .stepBar{margin-top:.6rem}
 #needs{margin:.6rem 0;padding:.6rem .8rem;border-radius:.65rem;background:#fdf3d0;color:#3b3312}
@@ -352,10 +392,18 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 .mark[data-colour=green]::before{content:'✓';background:#1c7f55}
 .mark[data-colour=yellow]::before{content:'~';background:#f3c02c;color:#33270a}
 .mark[data-colour=red]::before{content:'?';background:#c43a31}
-#sure{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin:.6rem 0;padding:.55rem .8rem;
-  background:white;border:1px solid #d9dfee;border-radius:.85rem}
-#sure p{flex:1 1 22rem;margin:0}
-#sure .mark{margin-right:.3rem;vertical-align:middle}
+#sure{flex:none;color:#475874}
+#sure summary{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:.65rem;cursor:pointer;list-style:none}
+#sure summary::-webkit-details-marker{display:none}
+#sure summary:hover,#sure[open] summary{background:#eef2f8}
+#statusLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#why{position:absolute;z-index:3;inset:100% auto auto 0;width:min(100%,26rem);margin:0;padding:.6rem .75rem;
+  border:1px solid #cbd4e3;border-radius:.65rem;background:white;box-shadow:0 .3rem 1rem #19284626;font-size:.9rem}
+#sure:not([open]) #why{display:none}
+#feedback{display:flex;align-items:center;gap:.4rem;margin:.75rem 0 0}
+#feedback button{min-height:2.75rem;padding:.3rem .55rem;background:transparent;font-size:.875rem}
+#feedback button:hover{background:#f8f7ff}
+.narrow-guide #feedback button{padding-inline:.4rem}
 #report{width:min(94vw,30rem);max-height:95dvh;border:0;border-radius:1rem;padding:1rem;color:#192846}
 #report::backdrop{background:#0f1938b8}
 #report h2{flex:1;margin:0;font-size:1.2rem;line-height:1.25}
@@ -367,14 +415,6 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 #reportHelp{margin:.4rem 0 .9rem;color:#475874;font-size:.94rem}
 #reportOpen{display:inline-block;text-decoration:none;background:#8be6cf;color:#103a33}
 #reportOpen:hover{background:#b3ffed}
-/* While building, the drawing matters more than our explanation. */
-@media(max-width:700px){
-  .stepping #why{display:none}
-  .stepping #sure{padding:.4rem .6rem;gap:.35rem .6rem}
-  .stepping #sure p{flex:0 1 auto}
-  .stepping #sure .bar{margin:0;gap:.35rem;flex:1 1 auto}
-  .stepping #sure button{padding:.3rem .55rem;font-size:.9rem;min-height:2.75rem}
-}
 
 /* The drawing is what people build from, so it gets every bit of height that the buttons leave. */
 :root{--lead:clamp(15rem,calc(var(--screen) - 27rem),46rem)}
@@ -397,15 +437,6 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 .side #chapters{margin-bottom:.1rem;padding-block:.1rem .3rem}
 .side #workshop>#references{margin-top:.6rem;gap:.1rem .8rem}
 #savePictures{font-size:.93rem}
-/* Beside a step, the model name and its colour share one quiet line. */
-.side .stepping:has(#projects[hidden]){display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:1rem}
-.side .stepping:has(#projects[hidden])>*{grid-column:1/-1;min-width:0}
-.side .stepping:has(#projects[hidden])>#intro{grid-column:1;align-self:center}
-.side .stepping:has(#projects[hidden])>#sure{grid-column:2;margin:0;padding:0;border:0;background:none;flex-wrap:nowrap}
-.side .stepping:has(#projects[hidden])>#sure p{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.side .stepping:has(#projects[hidden])>#sure .bar{margin:0;flex-wrap:nowrap}
-.side .stepping:has(#projects[hidden])>#sure button{min-height:2.2rem;padding:.2rem .6rem;font-size:.9rem;white-space:nowrap}
-@media(pointer:coarse){.side .stepping:has(#projects[hidden])>#sure button{min-height:2.75rem}}
 .side.compact-guide main{padding:.4rem .7rem}
 .cutout i{position:absolute}
 .panes.split{display:flex;gap:.6rem;align-items:center;justify-content:center;width:100%;border-radius:.5rem}
@@ -421,7 +452,6 @@ html:not(.side) #drawings .lead{order:-1}
 .side #detail:not(.stepping):has(#projects[hidden]) #intro>div:last-child{display:flex;align-items:baseline;gap:.2rem 1rem;flex-wrap:wrap}
 .side #detail:not(.stepping):has(#projects[hidden]) #intro h1{font-size:1.25rem}
 .side #detail:not(.stepping):has(#projects[hidden]) #summary{font-size:1rem;margin:0;max-width:none}
-.side #detail:not(.stepping):has(#projects[hidden]) #sure{margin:.2rem 0;padding:0;border:0;background:none}
 .side #detail:not(.stepping){--lead:clamp(11rem,calc(var(--screen) - 18.2rem),80rem)}
 .side #detail:not(.stepping):has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 24.4rem),80rem)}
 #drawings .lead{position:relative;grid-template-rows:1fr}
@@ -494,7 +524,7 @@ h2+.grid{margin-top:0}
 .grid button:has(.mark[data-colour=red]):not(:has(.portrait)) small{color:#9f2826;font-weight:600}
 #wireStart{background:#383487;color:white;border-color:#383487;font-weight:600}
 #wireStart:hover{background:#28246c}
-#intro .guideActions{display:flex;gap:.4rem;flex-wrap:wrap;margin:.25rem 0}
+.guideResources{display:flex;gap:.4rem;flex-wrap:wrap;margin:.75rem 0 0}
 #wiringDialog{color:#192846;border:0;border-radius:1rem;width:min(96vw,34rem);max-height:94dvh;padding:1rem}
 #wiringDialog::backdrop{background:#101b3db3}
 #wiringDialog h2{font-size:1.2rem;line-height:1.2;margin:0;flex:1}
