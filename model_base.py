@@ -35,6 +35,7 @@ class Model:
     wiring: dict[str, str]
     optional: str = ""
     roles: dict[str, str] = field(default_factory=dict)
+    _bound_wiring: bool = field(default=False, repr=False, compare=False)
 
     def configure(self, **settings):
         """Make a lesson class bound to this build and its logical wiring."""
