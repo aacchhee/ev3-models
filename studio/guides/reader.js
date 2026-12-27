@@ -76,7 +76,6 @@ for (const item of items) {
 }
 function zoom(value) {
   scale = Math.max(100,Math.min(300,Number(value) || 100));
-  document.documentElement.style.zoom = scale/100;
   // Viewport units ignore the zoom above, so drawings divide by it.
   document.documentElement.style.setProperty('--zoom',String(scale/100));
   el('scale').textContent = scale+'%';
