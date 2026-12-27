@@ -254,7 +254,7 @@ def battery(file,num,parts,spec):
     offset = t[:3,1]*240
     target = pack[2][:3,3]
     draw.step(file,num,[],[(*body,np.zeros(3)),(*pack,offset)],spec['eye'],
-              arrows=[(target+offset,target)],boxparts=[parts[45][:2]])
+              arrows=[(target+offset,target)],boxparts=[body[:2],pack[:2]])
 
 
 def mount_sockets(base, ids, spec, parts):
@@ -266,6 +266,8 @@ def mount_sockets(base, ids, spec, parts):
         'return-rollers-inner': [(147,None)],
         'link-222': [(208,1)],
         'link-229': [(213,1)],
+        'front-post-seat': [(259,2),(259,3)],
+        'back-post-seat': [(272,2),(272,3)],
         'belt-mounts': [(i,j) for i in (234,238) for j in (0,1)],
     }.get(spec['id'])
     if not targets:

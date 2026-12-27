@@ -36,10 +36,17 @@ def render(directory, plan, rows, frames, chosen, cover):
     import numpy as np
     from PIL import Image
     import draw
-    import fast, details
+    import fast, details, fitting, wiring, insets
     fast.install()
     from connections import reference
 
+    tube = draw.tube
+
+    def cable(name,points):
+        # The input 1 plug has a short exposed barrel beside the frame.
+        tip = 13 if abs(points[0][0]-57)<.1 and abs(points[0][1]-23)<.1 else 24
+        return tube(name,points,plug=tip)
+    draw.tube = cable
     draw.PAL[28] = 'a38866'
     def placement(line):
         fields = line.split()
@@ -48,10 +55,19 @@ def render(directory, plan, rows, frames, chosen, cover):
 
     parts = {i: placement(row) for i, row in rows.items()}
 
+    base_parts = parts.copy()
+
+    def display_samples():
+        for i in range(1,33):
+            name,c,m=parts[i]
+            m=m.copy()
+            m[1,3]+=1
+            parts[i]=(name,c,m)
+
     def picture(file, number, old, groups, spec):
         cables = [plan['routes'][name] for name in spec.get('routes', [])]
         opts = dict(boxparts=[parts[i][:2] for i in spec.get('refs', [])] if number else [],
-                    tags=spec.get('tags', []), cables=[(r['points'],r['colour']) for r in cables])
+                    tags=spec.get('tags', []), cables=[(wiring.route(r)+([0,-155,0] if spec.get('id')=='tilt' else np.zeros(3)),r['colour']) for r in cables])
         key = spec.get('id')
         if key == 'battery':
             details.battery(file, number, parts, spec)
@@ -76,23 +92,44 @@ def render(directory, plan, rows, frames, chosen, cover):
                 image = details.place(image.convert('RGB'),pic)
             elif key == 'motor-mount':
                 image = details.place(image.convert('RGB'),details.compare_pin(parts))
+            image = insets.additions(image,base_parts,frames,number,plan)
             add_leads(image, number, plan, spec).save(directory / (file.stem + '.webp'), quality=90, method=4)
         trim(directory / (file.stem + '.webp'))
 
     with TemporaryDirectory(dir=directory) as tmp:
         if cover:
+            display_samples()
             picture(Path(tmp) / 'cover.png', None, [], [], plan['cover'])
+            parts.update(base_parts)
         for n in chosen:
             f = frames[n-1]
+            key = f.step['id']
+            saved = parts.copy()
+            if key=='loom':
+                display_samples()
+            if key in ('right-wrap','thread'):
+                for i in range(363,388):
+                    parts[i]=(*parts[i][:2],fitting.around(i,0))
+            if key=='chute-seat':
+                q = fitting.tilt(parts[192][2],30)
+                for i in f.step['join']:
+                    part,colour,m=parts[i]
+                    parts[i]=(part,colour,q@m)
             old = [parts[i] for i in f.before]
             groups = [([parts[i] for i in ids], offset) for ids, offset in f.pull]
             ids = list(f.before)+[i for group,_ in f.pull for i in group]
             default = draw.marks
+            pull, joints = draw._p.pull, draw._p.joints
+            if key in fitting.ARROWS:
+                draw._p.joints = fitting.joints(joints,ids,key,parts)
+                draw._p.pull = fitting.arrows(pull,draw._p.joints,key)
             draw.marks = details.mount_sockets(default,ids,f.step,parts)
             try:
                 picture(Path(tmp) / f'{n}.png', n, old, groups, f.step)
             finally:
                 draw.marks = default
+                draw._p.pull, draw._p.joints = pull, joints
+                parts.update(saved)
             print(n, f.step['id'], *draw.REPORT.get(n, ()), flush=True)
 
 

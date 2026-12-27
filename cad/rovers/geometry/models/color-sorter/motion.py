@@ -21,42 +21,110 @@ def poses():
     return parts,plan,frames
 
 
-def insertion(parts, frames, actions):
-    """Generic insertion sees only the final model and cannot separate nested subassemblies."""
+def insertion(parts, frames):
+    """Replay the physical groups, including joins hidden by cropped detail views."""
     bounds = {i: np.array(g.bounds(*part)) for i,part in parts.items()}
     checked = set()
-    for number,frame in enumerate(frames,1):
-        if number not in actions:
-            continue
-        delta = {i: np.array(v,float) for group,v in frame.pull for i in group}
-        if not delta:
-            raise ValueError(('Missing pull',number))
-        for i,v in delta.items():
-            if not np.any(v):
-                continue
-            for j in frame.assembled:
-                if i == j or (j in delta and j < i and delta[j].any()):
-                    continue
-                move = v - delta.get(j,0)
-                size = np.linalg.norm(move)
-                if size == 0:
-                    continue
-                lo,hi = bounds[i]
-                a,b = bounds[j]
-                if np.any(np.minimum(hi+np.maximum(move,0),b)-np.maximum(lo+np.minimum(move,0),a)<1.5):
-                    continue
+    snaps = set()
+
+    def contact(i,j,m,step):
+        hit = g.shared((parts[i][0],m @ parts[i][1]),parts[j])
+        if not hit or hit[0]<350:
+            return
+        if parts[i][0]==parts[j][0]=='57518' and step<=12:
+            # Only a neighbouring hinge can flex to accept a pin.
+            ends = [placed(np.array([[0.,0,0],[0,0,-30]]),parts[k][1]) for k in (i,j)]
+            if min(np.linalg.norm(a-b) for a,b in zip(ends[0],ends[1][::-1]))<.002:
+                snaps.add(tuple(sorted((i,j))))
+                return
+        raise ValueError((number,key,i,j,round(step,2),hit))
+
+    def sweep(ids, fixed, moves):
+        lo,hi = np.stack([bounds[i] for i in fixed],axis=1)
+        for move,step in moves:
+            for i in ids:
                 name,m = parts[i]
-                for step in np.arange(1.5,size,3):
-                    u = move*step/size
-                    if np.any(np.minimum(hi+u,b)-np.maximum(lo+u,a)<1.5):
+                a,b = g.bounds(name,move@m)
+                for n in np.flatnonzero(np.all(np.minimum(hi,b)-np.maximum(lo,a)>=3,axis=1)):
+                    contact(i,fixed[n],move,step)
+
+    for number,frame in enumerate(frames,1):
+        key = frame.step['id']
+        if not frame.pull or key in ('battery','chassis'):
+            continue
+        delta = {i:np.array(v,float) for group,v in frame.pull for i in group}
+        if not any(np.any(d) for d in delta.values()):
+            raise ValueError(('Missing path',key))
+        if key=='conveyor':
+            for i in frame.step['join']:
+                delta[i]=delta[133]
+        # The first eight steps each repeat a four-piece loose build twice.
+        all_ids = [i for i in frame.assembled if i>32]
+        if number<=8:
+            delta.update({i+4:v for i,v in delta.items()})
+            all_ids = sorted({i+j for i in frame.step['draw'] for j in [0,4]})
+        fixed = [i for i in all_ids if i not in delta]
+        if key=='chute-seat':
+            from fitting import tilt
+            motor = parts[192][1]
+            raised = tilt(motor,30)
+            moves = [(g.shift(dx,0,0)@raised,dx) for dx in range(106,0,-2)]
+            moves += [(tilt(motor,a),a) for a in range(30,0,-2)]
+            sweep(list(delta), fixed, moves)
+        elif key=='thread':
+            from fitting import around
+            # Introduce the straight strip from the end opposite the motor.
+            # All 25 treads repeat the same path. Check one full traversal.
+            lead=387
+            start=825
+            shift=int(delta[lead][1])
+            straight=around(lead,0)@np.linalg.inv(parts[lead][1])
+            sweep([lead],fixed,[(g.shift(-dx,shift,0)@straight,dx) for dx in range(start,0,-2)])
+            for i in delta:
+                transform=around(i,0)@np.linalg.inv(parts[i][1])
+                sweep([i],fixed,[(g.shift(0,y,0)@transform,y) for y in range(shift,0,-2)])
+                if not np.allclose(around(i,180),parts[i][1],atol=.002):
+                    raise ValueError(('Tread phase',i))
+            roll(parts,fixed)
+        elif key=='right-wrap':
+            # Both groups are laid out flat before threading.
+            from fitting import around
+            for dx in np.arange(1.5,104,3):
+                a=(parts[383][0],g.shift(dx,0,0)@around(383,0))
+                b=(parts[382][0],around(382,0))
+                hit=g.shared(a,b)
+                if hit and hit[0]>=350 and dx>8:
+                    raise ValueError(('End clip',dx,hit))
+        else:
+            if key in ('panel-18','panel-17'):
+                i,=delta
+                side=1 if i==339 else -1
+                sweep([i],fixed,[(g.shift(*(delta[i]+[side*x,0,0])),x) for x in range(140,0,-2)])
+            for i,v in delta.items():
+                if not v.any():
+                    continue
+                for j in all_ids:
+                    if number<=8 and (i-1)//4!=(j-1)//4:
                         continue
-                    volume = g.shared((name, g.shift(*u) @ m), parts[j])
-                    if volume and volume[0] >= 350:
-                        raise ValueError((number,frame.step['id'],i,j,round(step,2),volume))
-        print('Insertion', number, frame.step['id'], flush=True)
-        checked.add(number)
-    if checked != actions:
-        raise ValueError(('Missing insertion',actions-checked))
+                    if i==j or (j in delta and j<i and delta[j].any()):
+                        continue
+                    move = v-delta.get(j,0)
+                    size = np.linalg.norm(move)
+                    if size==0:
+                        continue
+                    lo,hi = bounds[i]
+                    a,b = bounds[j]
+                    if np.any(np.minimum(hi+np.maximum(move,0),b)-np.maximum(lo+np.minimum(move,0),a)<3):
+                        continue
+                    spacing = 2 if key in ('hinges','panel-18','panel-17') else 3
+                    for step in np.arange(spacing/2,size,spacing):
+                        u = move*step/size
+                        if np.any(np.minimum(hi+u,b)-np.maximum(lo+u,a)<3):
+                            continue
+                        contact(i,j,g.shift(*u),step)
+        print('Insertion', number, key, flush=True)
+        checked.add(key)
+    print('Swept',len(checked),'actions. Hinge snap contacts',sorted(snaps))
 
 
 def drive(parts):
@@ -122,7 +190,6 @@ def cables(parts,plan):
     """Sample route lengths and clearance against the fixed and moving meshes."""
     from open3d.core import Tensor
     from open3d.t.geometry import RaycastingScene
-    import draw
 
     def scene(ids):
         world = RaycastingScene(nthreads=1)
@@ -140,28 +207,103 @@ def cables(parts,plan):
     first = frame.cast_rays(ray,nthreads=1)
     if fixed[int(first['geometry_ids'].numpy()[0])] != 63:
         raise ValueError('Blocked sensor lens')
-    travel = [-360,-300,-240,-180,-120,-60,0,30,45]
+    from wiring import centreline, route
+    from scipy.spatial import cKDTree
+
+    def closest(world,ids,line,radii,ports=()):
+        res = world.compute_closest_points(line.astype('float32'),nthreads=1)
+        d = np.linalg.norm(line-res['points'].numpy(),axis=1)
+        near = set(np.asarray(ids)[res['geometry_ids'].numpy()][d<radii])
+        if near-set(ports):
+            raise ValueError(('Cable',key,near-set(ports),line[np.argmin(d-radii)]))
+
+    static = []
+    travel = [*range(-360,46,9),30,39.4065]
     for key,nominal in [('touch',350),('colour',250),('drive',500),('feeder',350)]:
-        maximum = 0
+        minimum = float('inf')
         for dx in (travel if key=='feeder' else [0]):
-            points = np.array(plan['routes'][key]['points'],float)
+            dy = 0
+            if dx>37:
+                radius = 15/np.sin(np.pi/10)
+                dy = -np.sqrt(radius**2-(parts[234][1][0,3]+dx-300)**2)-parts[234][1][1,3]
+            line = centreline(route(plan['routes'][key],dx,dy))
+            arc = np.r_[0,np.cumsum(np.linalg.norm(np.diff(line,axis=0),axis=1))]
+            length = arc[-1]*.4
+            plug = 13 if key=='touch' else 24
+            radii = np.where((arc<plug)|(arc>arc[-1]-plug),8.,3.6)
+            port = {'touch':121,'colour':63,'drive':117,'feeder':192}[key]
+            closest(frame,fixed,line,radii,[45,port])
+            offsets = travel if key!='feeder' else [dx]
+            shifted = np.vstack([line-[off,dy,0] for off in offsets])
+            closest(tray,moving,shifted,np.tile(radii,len(offsets)),[port])
+            for other,samples,gauge in static:
+                gap,i=cKDTree(samples).query(line)
+                if np.min(gap-radii-gauge[i])<0:
+                    raise ValueError(('Leads meet',other,key,dx))
+            if key=='touch':
+                # Lower the equipped EV3 into the console. Test the exposed
+                # barrel, 90° bend and loose end against the already fixed frame.
+                ids=list(range(33,45))
+                path=line[arc<=96]
+                descent=np.arange(0,156,2)
+                closest(scene(ids),ids,np.vstack([path-[0,y,0] for y in descent]),
+                        np.tile(radii[:len(path)],len(descent)))
+                axis=np.array([0.,.6,.8])
+                if np.max(np.linalg.norm(np.cross(line[arc<=13]-line[0],axis),axis=1))>.1:
+                    raise ValueError('Bent input plug')
             if key=='feeder':
-                points[-4:,0] += dx
-            draw.tube(key,points)
-            triangles = draw.TUBE[key+'.dat'][0]
-            # In the shared drawing each slice has 14 vertices, followed by two end caps.
-            centres = triangles[:-28:2,0].reshape(-1,14,3).mean(axis=1)
-            length = .4*np.linalg.norm(np.diff(centres,axis=0),axis=1).sum()
-            maximum = max(maximum,length)
-            for world,ids in [(frame,fixed),(tray,moving)]:
-                for offset in (travel if world is tray and key!='feeder' else [dx]):
-                    line = (centres-[offset if world is tray else 0,0,0]).astype('float32')
-                    res = world.compute_closest_points(line,nthreads=1)
-                    d = np.linalg.norm(line-res['points'].numpy(),axis=1)
-                    near = set(np.array(ids)[res['geometry_ids'].numpy()][d<3.6])
-                    ports = {45,{'touch':121,'colour':63,'drive':117,'feeder':192}[key]}
-                    if near-ports:
-                        raise ValueError(('Cable',key,offset,near-ports))
-        if nominal-maximum < 12:
-            raise ValueError(('Cable reserve',key,maximum))
-        print(f'{key} cable up to {maximum:.1f} mm of {nominal} mm')
+                if abs(350-length)>.15:
+                    raise ValueError(('Length changed',dx,length))
+                # Curvature from successive chord pairs, including plug exits.
+                v=np.diff(line,axis=0)
+                u,w=v[1:],v[:-1]
+                norm=lambda a:np.linalg.norm(a,axis=1)
+                r=norm(u)*norm(w)*norm(u+w)/np.maximum(2*norm(np.cross(u,w)),1e-12)
+                minimum=min(minimum,min(r))
+                if minimum<30:
+                    raise ValueError(('Tight bend',dx,minimum))
+            elif nominal-length<12:
+                raise ValueError(('Cable reserve',key,length))
+            else:
+                static.append((key,line,radii))
+        print(f'{key} cable {length:.1f} mm of {nominal} mm')
+    print(f'Moving loop at {len(travel)} positions, minimum radius {minimum*.4:.1f} mm')
+
+
+def roll(parts,fixed):
+    """Sample one tooth on the straight return and all five around the drive wheel."""
+    from fitting import around
+    rotating = [74,75,76,78,79,80,143,144,145,147,148,149]
+    for degrees in range(0,181,3):
+        objects=[(k,parts[k][0],g.rotation(-degrees,'z',parts[k][1][:3,3])@parts[k][1]
+                  if k in rotating else parts[k][1]) for k in fixed]
+        lo,hi=np.stack([g.bounds(name,m) for _,name,m in objects],axis=1)
+        # Straight motion repeats after a pitch. The last five links change angle.
+        for i in range(363 if degrees<=36 or degrees==180 else 383,388):
+            a=(parts[i][0],around(i,degrees))
+            u,v=g.bounds(*a)
+            for n in np.flatnonzero(np.all(np.minimum(v,hi)-np.maximum(u,lo)>=3,axis=1)):
+                j,name,m=objects[n]
+                hit=g.shared(a,(name,m))
+                if hit and hit[0]>=350:
+                    raise ValueError(('Roll',degrees,i,j,hit))
+    print('Threaded 25 treads from the free end and rolled five pitches at 3° intervals')
+
+
+def guards(parts,frames):
+    """Swing each short guard inward from its own side around the 87082 pin."""
+    for panel,pivot,side in [(338,335,-1),(343,340,1)]:
+        frame=next(f for f in frames if panel in f.step.get('join',[]))
+        fixed=[k for k in frame.assembled if k!=panel]
+        lo,hi=np.stack([g.bounds(*parts[k]) for k in fixed],axis=1)
+        axis=parts[pivot][1]
+        for degrees in range(30,-1,-3):
+            turn=axis@g.rotation(side*degrees,'x',[0,0,0])@np.linalg.inv(axis)
+            item=parts[panel][0],turn@parts[panel][1]
+            a,b=g.bounds(*item)
+            for n in np.flatnonzero(np.all(np.minimum(b,hi)-np.maximum(lo,a)>=3,axis=1)):
+                j=fixed[n]
+                hit=g.shared(item,parts[j])
+                if hit and hit[0]>=80:
+                    raise ValueError(('Guard',panel,degrees,j,hit))
+    print('Swivel panels clear from 30° out to upright')

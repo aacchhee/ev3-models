@@ -1,0 +1,275 @@
+"""Seated details for occluded parts and the changes of direction in the instructions."""
+import numpy as np
+from PIL import Image, ImageDraw
+
+import draw
+from details import cut, pose, place
+import wiring
+
+# These pictures show a small area of the partly built feeder.
+CONTEXT = {'front-post-seat','back-post-seat','chute-seat','five-shaft','outlet-shaft',
+           'outlet-shaft-seat','lower-close','slider','triangles','triangles-seat',
+           'top-triangles','top-triangles-seat','hinges','seat-hinges'}
+
+
+def context(parts, frames, num):
+    f = frames[num-1]
+    key = f.step['id']
+    # For a loose assembly, show the supported motor next to the new build.
+    prev = {'outlet-shaft':'five-shaft', 'triangles':'slider',
+            'top-triangles':'triangles-seat'}.get(key)
+    step = next(x for x in frames if x.step['id']==prev) if prev else f
+    ids = step.assembled
+    highlight = step.step['refs'] + step.step.get('join',[])
+    eye = [.8,-.62,.95] if key not in ('back-post-seat','lower-close') else [-.8,-.62,.95]
+    if key=='front-post-seat':
+        eye=[1,-.4,1]
+    return draw.straight(pose(parts,ids,highlight=highlight),eye,520,414)
+
+
+def orientation(parts,spec):
+    """One pitch remains exposed on both sides. Show the leading end against the support."""
+    pins = [i for i in spec['refs'] if parts[i][0] in ('6558','32556')]
+    body = spec['refs'][0]
+    pin = pins[0]
+    p,c,m = parts[pin]
+    v = next(np.array(v,float) for group,v in spec['pull'] if pin in group)
+    if v @ m[:3,0] >= 0:
+        raise ValueError(('Short end leading',pin))
+    out = Image.new('RGB',(680,250),'white')
+    eye = [1,-.55,.35] if abs(v[2])>0 else [.28,-.5,1]
+    for k in (0,1):
+        moved=m.copy()
+        if k:
+            moved[:3,:3]=m[:3,:3]@np.diag([-1,1,-1])
+        moved[:3,3]-=m[:3,0]*52
+        view=draw.straight([(*parts[body],False),(p,c,moved,True)],eye,334,240)
+        draw.tick(view,k==0,(4,3))
+        out.paste(view,(k*340+3,5))
+    return out
+
+
+def detail(parts, ids, eye, centre, width, scale, keep):
+    cam=draw.camera(eye)
+    cx,cy,_=cam@centre
+    items=pose(parts,ids,highlight=keep)
+    pix,_=draw.raster(items,eye,width,342,(cx-width/2/scale,cy-171/scale,scale),2)
+    return Image.fromarray(pix.astype('uint8'))
+
+
+def wires(parts, plan, key):
+    if key=='tilt':
+        eye=[1,.16,.12]
+        items=pose(parts,[44,45])
+        cable=draw.tube('entry',wiring.route(plan['routes']['one']))
+        items.append((cable,901,np.eye(4),True))
+        cx,cy,_=draw.camera(eye)@[57,32,-99]
+        pix,_=draw.raster(items,eye,560,330,(cx-56,cy-33,5),2)
+        return Image.fromarray(pix.astype('uint8'))
+    items=pose(parts,list(range(33,183))+list(range(184,189)))
+    for name in ['colour','touch']:
+        pts=plan['routes'][name]
+        items.append((draw.tube(name+'-routing',wiring.route(pts)),pts['colour'],np.eye(4),True))
+    return draw.straight(items,[.12,1,.45],660,324)
+
+
+def loop(parts,plan,dx):
+    """Feeder lead at the hand limit and the far end of the working stroke."""
+    spec=plan['routes']['feeder']
+    motor=pose(parts,[i for i in range(192,345) if i not in range(233,240)],[dx,0,0],highlight=[192])
+    base=pose(parts,range(33,192))
+    path=draw.tube('reach-'+str(dx),wiring.route(spec,dx))
+    items=base+motor+[(path,905,np.eye(4),True)]
+    return draw.straight(items,[0,-.43,-1],690,448)
+
+
+def side(parts):
+    """Slice down the centre of the rails, past one side of the sliding gate."""
+    eye = np.array([1.,0.,0.])
+    centre = parts[192][2][:3,3]+[0,40,80]
+    items=[]
+    for i in (192,195,196,197,198,199,200,201,202,203,204,*range(308,322),328):
+        p,c,m=parts[i]
+        tri,colour=draw.coloured(p+'.dat')
+        clipped=cut(tri@m[:3,:3].T+m[:3,3],colour,centre+[4,0,0],eye)
+        if len(clipped[0]):
+            p=f'slide-side-{i}'
+            draw.TUBE[p+'.dat']=clipped
+            items.append((p,c,np.eye(4),i in (200,203,204) or i>=308))
+    cx,cy,_=draw.camera(eye)@centre
+    pix,_=draw.raster(items,eye,694,412,(cx-115,cy-68,3),2)
+    return Image.fromarray(pix.astype('uint8'))
+
+
+def alignment(parts):
+    out=Image.new('RGB',(668,324),'white')
+    for n,(i,j,sgn) in enumerate([(205,216,1),(210,223,-1)]):
+        v=parts[j][2][:3,3]+[0,-60,0]
+        items=pose(parts,[i])+pose(parts,[j],[0,40,0],highlight=[j])
+        eye=[sgn,0,.28]
+        cx,cy,_=draw.camera(eye)@v
+        pix,_=draw.raster(items,eye,332,324,(cx-41.5,cy-22.5,4),2)
+        panel=Image.fromarray(pix.astype('uint8'))
+        d=ImageDraw.Draw(panel)
+        for xyz in [v+[sgn*9,40,0],v+[-sgn*11,0,0]]:
+            x,y,_=draw.camera(eye)@xyz
+            x,y=(x-cx)*4+166,(y-cy)*4+90
+            d.ellipse((x-36,y-36,x+36,y+36),outline=draw.GREEN,width=6)
+        out.paste(panel,(334*n,0))
+    return out
+
+
+def guard(parts,spec):
+    side=1 if '335' in spec['id'] else -1
+    start=335 if side==1 else 340
+    ids=[288,283,285,290,*range(start,start+4)]
+    pic=draw.straight(pose(parts,ids,highlight=range(start,start+4)),[side,-.04,.25],542,346)
+    d=ImageDraw.Draw(pic)
+    x=450 if side==1 else 92
+    d.arc((x-75,110,x+75,260),270 if side==1 else 90,450 if side==1 else 270,draw.GREEN,width=7)
+    d.polygon([(x,96),(x,132),(x-side*29,114)],fill=draw.GREEN)
+    return pic
+
+
+def additions(image,parts,frames,num,plan):
+    if not num:
+        return image
+    spec=frames[num-1].step
+    key=spec['id']
+    pics=[]
+    choices={47:(45,True),52:(50,True),58:(56,True),116:(112,False),125:(124,True),
+             131:(129,False),175:(173,False),279:(284,True),317:(316,True),
+             333:(332,False),336:(335,True),341:(340,True)}
+    for pin in spec['refs']:
+        if pin in choices:
+            pics.append(pin_end(parts,pin,*choices[pin]))
+    if key=='chute-seat':
+        pics.append(swing(parts))
+    if key=='crossbar':
+        pics.append(draw.straight(pose(parts,[163,164,165,166],highlight=[165,166]),[-1,-.42,.37],610,294))
+    if key in ('conveyor','front-bridge-seat'):
+        frame=frames[num-1]
+        pics.append(draw.straight(pose(parts,frame.assembled,highlight=spec['join']),[.22,-.73,1],676,332))
+    if key in ('panel-18','panel-17'):
+        pics.append(panel_approach(parts,spec))
+    if key in ('return-run','top-run'):
+        pics.append(counted_strip(parts,key))
+    if key=='stroke':
+        pics.append(targets())
+    if key in CONTEXT:
+        pics.append(context(parts,frames,num))
+    if key in ('hinges','seat-hinges'):
+        pics.append(alignment(parts))
+    if key in ('front-leg','rear-leg','return-leg','return-foot','front-post','back-post',
+               'gate-frame','second-frame','crank','chute','outlet-shaft'):
+        pics.append(orientation(parts,spec))
+    if key in ('tilt','straps','feet-lock'):
+        pics.append(wires(parts,plan,key))
+    if key in ('guard-seat-335','guard-seat-340'):
+        pics.append(guard(parts,spec))
+    if key in ('cap-pins-323','cap-pins-330'):
+        ids=frames[num-1].assembled
+        pics.append(draw.straight(pose(parts,ids,highlight=spec['refs']),[.2,-.83,.55],532,300))
+    if key in ('slider','triangles-seat','top-triangles-seat'):
+        if key=='slider':
+            pics.append(detail(parts,list(range(192,205))+list(range(283,318)),[.36,-.95,1],
+                               [170,-140,76],660,2.3,range(308,318)))
+        else:
+            pics.append(side(parts))
+    if key in ('feeder-wire','loom','stroke'):
+        strip=Image.new('RGB',(1400,448),'white')
+        for x,dx in [(0,45),(710,-336)]:
+            strip.paste(loop(parts,plan,dx),(x,0))
+        pics.append(strip)
+    if key=='thread':
+        ids=[75,79,144,148,190,191,*range(363,388)]
+        pix=draw.straight(pose(parts,ids,highlight=range(363,388)),[0,0,1],1250,370)
+        pics.append(pix)
+    for pic in pics:
+        image=place(image.convert('RGB'),pic)
+    return image
+
+
+def targets():
+    """Plan view. Positive Z runs from the belt towards the chute outlet."""
+    panel=Image.new('RGB',(1240,484),'white')
+    ink=ImageDraw.Draw(panel)
+    ink.rounded_rectangle((110,63,1130,163),16,fill=(222,233,236),outline=draw.DARK,width=4)
+    ink.line([(110,113),(1130,113)],fill=draw.DARK,width=3)
+    ink.polygon([(254,114),(360,114),(360,239),(306,270),(254,239)],fill=(244,245,242),outline=draw.DARK,width=4)
+    for x,k in zip((330,522,714,906),(1,2,14,4)):
+        ink.ellipse((x-80,305,x+80,465),outline='#'+draw.PAL[k],width=8)
+    for x,y,w,h,label in [(330,280,522,280,'48 mm'),(1078,113,1078,385,'68 mm')]:
+        ink.line([(x,y),(w,h)],fill=draw.DARK,width=4)
+        for u,v in [(x,y),(w,h)]:
+            ink.line([(u-9*(x==w),v-9*(y==h)),(u+9*(x==w),v+9*(y==h))],fill=draw.DARK,width=4)
+        ink.text(((x+w)/2+80*(x==w),(y+h)/2-30*(y==h)),label,fill=draw.DARK,font=draw.F(35),anchor='mm')
+    return panel
+
+
+def counted_strip(parts,key):
+    length,times,first = (5,4,363) if key=='return-run' else (4,3,346)
+    panel=Image.new('RGB',(750,272),'white')
+    view=draw.straight(pose(parts,range(first,first+length),highlight=range(first,first+length)),
+                       [.25,.83 if first==363 else -.83,1],492,250)
+    panel.paste(view,(0,10))
+    ink=ImageDraw.Draw(panel)
+    ink.text((620,110),f'{times} × {length}',font=draw.F(56),fill=draw.DARK,anchor='mm')
+    ink.text((620,186),f'= {times*length}',font=draw.F(47),fill=draw.DARK,anchor='mm')
+    return panel
+
+
+def panel_approach(parts,spec):
+    i,=spec['refs']
+    sign=1 if i==339 else -1
+    start=335 if i==339 else 340
+    ids=[*range(start,start+4),288,283,285]
+    p,c,m=parts[i]
+    panel=Image.new('RGB',(970,371),'white')
+    for k,offset in enumerate(((sign*100,-21,-28),(0,-21,-28))):
+        items=pose(parts,ids,highlight=[start+1])+pose(parts,[i],offset,highlight=[i])
+        eye=[sign*.67,-.91,1.]
+        view=draw.straight(items,eye,458,364)
+        panel.paste(view,(k*511,3))
+    d=ImageDraw.Draw(panel)
+    d.text((480,185),'→',font=draw.F(58),fill=draw.GREEN,anchor='mm')
+    return panel
+
+
+def swing(parts):
+    from fitting import tilt
+    swing_ids=[276,277,278,281,282,283]
+    fixed=pose(parts,[192,195,196,197])
+    im=Image.new('RGB',(810,435),'white')
+    for j,a in enumerate([30,0]):
+        t=tilt(parts[192][2],a)
+        items=[(p,c,t@m,True) for p,c,m,_ in pose(parts,swing_ids)]
+        section=draw.straight(fixed+items,[1.,-.13,.12],385,409)
+        im.paste(section,(5+j*415,10))
+    d=ImageDraw.Draw(im)
+    d.text((400,155),'30°',font=draw.F(46),fill=draw.DARK,anchor='mm')
+    d.text((400,223),'→',font=draw.F(80),fill=draw.GREEN,anchor='mm')
+    return im
+
+
+def pin_end(parts,pin,body,short):
+    """Close comparison at the first receiver, including the exposed pin collar."""
+    p,c,m=parts[pin]
+    end=-1 if short else 1
+    frame=np.linalg.inv(m)
+    out=Image.new('RGB',(792,234),'white')
+    for k,reverse in enumerate([False,True]):
+        name,colour,base=parts[body]
+        moved=np.eye(4)
+        moved[:3,3]=[-20 if short else 0,0,0]
+        moved[0,3]-=end*54
+        if reverse:
+            moved[:3,:3]=np.diag([-1,1,-1])
+        items=[(name,colour,frame@base,False),(p,c,moved,True)]
+        eye=[-end*.24,-.26,1]
+        cx,cy,_=draw.camera(eye)@(moved[:3,3]+[end*20,0,0])
+        pic,_=draw.raster(items,eye,388,225,(cx-58,cy-33,3.35),2)
+        view=Image.fromarray(pic.astype('uint8'))
+        draw.tick(view,not reverse,(3,3))
+        out.paste(view,(k*396+3,4))
+    return out

@@ -73,6 +73,87 @@ def joint_seats():
     print('Verified ten axle tips in 32054 stops and two swivel pin seats in 87082')
 
 
+def directions():
+    """Check the side of each fixed pin collar and the named rocker holes."""
+    import re
+    import numpy as np
+    from assembly import lib, reference
+    from pull import joints
+    from connections import placed
+    from fitting import ARROWS, joints as marked, tilt, arrows
+    from pull import pull
+    _, lines, frames = load(HERE)
+    parts={}
+    for i,line in lines.items():
+        fields=line.split()
+        p,m=reference(fields)
+        parts[i]=(p[:-4],int(fields[1]),m)
+
+    def row(part):
+        p,c,m=part
+        return p,c,m[:3,3],m[:3,:3]
+
+    # Local X is the centre line of these pins. The annular shoulder must
+    # stay on its own side of each receiving beam throughout the move.
+    shoulder={'2780':0,'3673':0,'3749':-1,'43093':-1,'6558':-10,'32556':-10}
+    seats=[]
+    ids=list(parts)
+    for i,j,_,_,ends in joints(lib,[row(x) for x in parts.values()]):
+        p,_,m=parts[ids[i]]
+        if p in shoulder:
+            v=m[:3,0]
+            offset=(np.mean(ends,axis=0)-m[:3,3])@v-shoulder[p]
+            seats.append((ids[i],ids[j],v,offset))
+
+    # Hole numbers and their occupants on both 9L rocker arms, counting upwards.
+    for beam, pins in [(216,(219,217,231,218)),(223,(226,224,231,225))]:
+        p,_,m=parts[beam]
+        holes=placed(np.array(lib.holes(p+'.dat')),m).mean(axis=1)
+        holes=holes[np.argsort(-holes[:,1])]
+        for pin,n in zip(pins,[1,2,3,8]):
+            if np.linalg.norm(holes[n-1,1:]-parts[pin][2][1:3,3])>.002:
+                raise ValueError(('Rocker hole',beam,n,pin))
+    names={'rocker':2,'other-rocker':2,'rocker-shaft-seat':1,'rocker-seat':3,'hinges':8}
+    checks=0
+    for f in frames:
+        key=f.step['id']
+        if key in names:
+            for lines in f.step['text']:
+                numbers=re.findall(r'\d+', ' '.join(lines))
+                if [n for n in numbers if n!='9']!=[str(names[key])]:
+                    raise ValueError(('Hole number',key,lines))
+        deltas={i:np.array(v) for group,v in f.pull for i in group}
+        if set(f.step.get('join',[]))-set(deltas):
+            raise ValueError(('Partial group move',key))
+        known=set(f.assembled)
+        for pin,socket,v,side in seats:
+            if pin in known and socket in known:
+                motion=deltas.get(pin,np.zeros(3))-deltas.get(socket,np.zeros(3))
+                if np.any(motion):
+                    checks+=1
+                    if side*(motion@v)>.01:
+                        raise ValueError(('Reversed collar',key,pin,socket))
+        if key in ARROWS:
+            example=parts.copy()
+            if key=='chute-seat':
+                t=tilt(parts[192][2],30)
+                for i in f.step['join']:
+                    p,c,m=parts[i]
+                    example[i]=(p,c,t@m)
+            ids=list(f.before)+list(deltas)
+            each=marked(joints,ids,key,example)
+            view=[row(example[i]) for i in ids]
+            # Generate straight insertion arrows for these actual peg/shaft joints.
+            import pull as module
+            module.joints=each
+            try:
+                arrows(pull,each,key)(lib,view,[([ids.index(i) for i in group],v)
+                                                for group,v in f.pull if any(v)])
+            finally:
+                module.joints=joints
+    print(f'{checks} collar approaches, {len(ARROWS)} multi-socket views and rocker hole numbers checked')
+
+
 def inventory(rows):
     """Reconcile colour and design, including separate battery and leads."""
     from collections import Counter
@@ -200,10 +281,10 @@ def review(report, index):
         if findings[name]['findings']:
             raise ValueError((name,findings[name]['findings'][:6]))
     parts,plan,frames = motion.poses()
-    disputed = {item['step'] for item in findings['insertion']['findings']}
-    motion.insertion(parts,frames,disputed)
+    motion.insertion(parts,frames)
     motion.drive(parts)
     motion.feed(parts)
+    motion.guards(parts,frames)
     motion.cables(parts,plan)
     print('Full geometry, motion and guide checks passed')
 
@@ -219,6 +300,7 @@ if __name__ == '__main__':
     subprocess.run([sys.executable, str(HERE/'illustrate.py'), '--check'], check=True)
     subprocess.run([sys.executable, str(HERE/'check_fit.py')], check=True)
     joint_seats()
+    directions()
     model, ids = model_files()
     drawings(model)
     if args.full:
