@@ -1,0 +1,8 @@
+{
+  "name": "EXPLOR3R",
+  "api": [
+    "explor3r",
+    "explor3r-remote"
+  ],
+  "guide": "incomplete"
+}

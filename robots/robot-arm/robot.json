@@ -1,0 +1,7 @@
+{
+  "name": "Robot Arm H25",
+  "api": [
+    "robot-arm"
+  ],
+  "guide": "illustrated"
+}

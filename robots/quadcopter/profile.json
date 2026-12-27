@@ -1,0 +1,25 @@
+{
+  "id": "quadcopter",
+  "group": "EV3Lessons",
+  "author": "Seshan brothers",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf",
+  "kind": "pages",
+  "modules": {
+    "controller": "https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf"
+  },
+  "profiles": [
+    {
+      "id": "quadcopter",
+      "name": "Quadcopter",
+      "kit": 45544,
+      "lesson": "quadcopter",
+      "ports": {
+        "A": "large",
+        "B": "large",
+        "C": "large",
+        "D": "large"
+      },
+      "optional": ""
+    }
+  ]
+}

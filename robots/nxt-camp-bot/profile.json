@@ -1,0 +1,24 @@
+{
+  "id": "nxt-camp-bot",
+  "group": "EV3Lessons",
+  "author": "Sam Last",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "nxt-camp-bot",
+      "name": "NXT Camp Bot",
+      "kit": "NXT+EV3",
+      "lesson": "nxt-camp-bot",
+      "ports": {
+        "B": "motor",
+        "C": "motor"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

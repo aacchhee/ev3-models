@@ -1,0 +1,25 @@
+{
+  "id": "domabot",
+  "group": "EV3Lessons",
+  "author": "Damien Kee",
+  "url": "https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/",
+  "kind": "site",
+  "profiles": [
+    {
+      "id": "domabot",
+      "name": "DomaBot",
+      "kit": "NXT+EV3",
+      "lesson": "domabot",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "1": "touch"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

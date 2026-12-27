@@ -1,0 +1,27 @@
+{
+  "id": "robodoz3r",
+  "group": "Robotsquare",
+  "author": "Mark Crosbie, Philippe “Philo” Hurbain",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "robodoz3r",
+      "name": "ROBODOZ3R",
+      "kit": 31313,
+      "lesson": "robodoz3r",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared",
+        "1": "touch"
+      },
+      "optional": "",
+      "drive": [
+        "C",
+        "B"
+      ]
+    }
+  ]
+}

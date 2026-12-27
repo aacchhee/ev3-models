@@ -1,0 +1,8 @@
+{
+  "name": "BALANC3R",
+  "api": [
+    "balanc3r",
+    "balanc3r-remote"
+  ],
+  "guide": "incomplete"
+}

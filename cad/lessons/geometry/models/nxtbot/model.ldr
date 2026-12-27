@@ -1,0 +1,247 @@
+0 NXTBot - Brick Studio cover assembly
+0 Name: model.ldr
+0 Author: Brick Studio, after Tim, Team Cassapeia
+0 // Original design (c) 2020 EV3Lessons.com
+0 // https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf
+0 // Adaptation under CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 // LXF placements converted to LDraw for cad-covers/nxtbot.png with simplified colours.
+0 // Part shapes remain under the LDraw library terms https://library.ldraw.org/
+0 // Reference pose only. No flexible cable runs or physical fit verification.
+0 // Includes the ten NXT plug ends. LDraw flags touch button 55968 as 'Needs Work'.
+0 // Building order by Brick Studio, not by the original designer. Not built with real parts.
+0 // Changed by Brick Studio: ports 1 front touch, 2 rear touch, 3 colour (author: 1 colour, 2 front touch, 3 rear touch), cables of 20 and 35 cm instead of 25 cm
+0 // Step 1. The orange hubs are at the front, left and right are the robot's own, seen from behind. Press a grey corner block onto each end of a light grey 7-hole beam: its pegs go into the first and third hole from the end.
+1 151 30 70 30 0 -1 0 -1 0 0 0 0 -1 32524.dat
+1 71 50 70 -30 0 -1 0 1 0 0 0 0 1 55615.dat
+1 71 50 70 90 0 -1 0 -1 0 0 0 0 -1 55615.dat
+0 STEP
+0 // Step 2. Press the right motor onto the two pegs on the right. They go into the first and the last of its three upper holes. The orange hub is at the front and the cable socket at the back.
+1 151 110 110 -50 0 0 1 0 -1 0 1 0 0 54715c01.dat
+1 25 110 110 -50 0 0 1 0 -1 0 1 0 0 54725c01.dat
+0 STEP
+0 // Step 3. Look at the inner side of the motor from behind and find the three low holes. Push the round end of a blue axle pin into the middle one and a black pin into the rear one.
+1 1 -50 130 -20 0 1 0 0 0 1 1 0 0 43093.dat
+1 0 -70 130 -20 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Step 4. Press a small dark grey L-beam on, with its cross hole on the blue pin. The short arm points down at the back.
+1 72 -50 130 -10 0 0 -1 1 0 0 0 -1 0 32140.dat
+0 STEP
+0 // Step 5. Push a grey axle, 5 holes long, into the lowest hole of the L-beam. Slide on a bush, the small grey wheel and a second bush. The axle is still loose, hold it until step 8.
+1 71 -110 150 30 0 0 1 0 1 0 -1 0 0 32073.dat
+1 71 -110 150 10 0 1 0 -1 0 0 0 0 1 6590.dat
+1 71 -110 150 30 1 0 0 0 1 0 0 0 1 42610.dat
+1 71 -110 150 50 0 -1 0 -1 0 0 0 0 -1 6590.dat
+0 STEP
+0 // Step 6. Put a blue axle pin and a black pin into another L-beam in the same way, the cross end in the cross hole.
+1 72 -50 130 70 0 0 -1 1 0 0 0 -1 0 32140.dat
+1 1 -50 130 80 0 -1 0 0 0 1 -1 0 0 43093.dat
+1 0 -70 130 80 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Step 8. Press the left motor on from the left, straight towards the right one. Line up all four points at once: the two grey pegs in the upper holes, the blue and the black pin in the low holes at the back. The small wheel must still turn.
+1 151 110 110 110 0 0 1 0 -1 0 1 0 0 54715c01.dat
+1 25 110 110 110 0 0 1 0 -1 0 1 0 0 54725c01.dat
+0 STEP
+0 // Step 9. Push black pins into the first and third hole from each end of a light grey 11-hole beam.
+1 151 -110 110 30 0 1 0 -1 0 0 0 0 1 32525.dat
+1 0 -100 110 -70 -1 0 0 0 0 1 0 1 0 2780.dat
+1 0 -100 110 -30 -1 0 0 0 0 1 0 1 0 2780.dat
+1 0 -100 110 90 -1 0 0 0 0 1 0 1 0 2780.dat
+1 0 -100 110 130 -1 0 0 0 0 1 0 1 0 2780.dat
+0 STEP
+0 // Step 11. Build the rear on the table. Press a grey corner block onto the inner side of each of two light grey 7-hole beams, into the first and third hole from the rear end. The two free pegs of each block point backwards.
+1 151 -110 130 -50 0 0 -1 -1 0 0 0 1 0 32524.dat
+1 71 -170 130 -30 0 0 1 -1 0 0 0 -1 0 55615.dat
+1 151 -110 130 110 0 0 -1 -1 0 0 0 1 0 32524.dat
+1 71 -170 130 90 0 0 1 1 0 0 0 1 0 55615.dat
+0 STEP
+0 // Step 12. Join the two sides with a third light grey 7-hole beam. Black pins in its end holes go down into the front hole of each corner block.
+1 151 -130 110 30 -1 0 0 0 -1 0 0 0 1 32524.dat
+1 0 -130 120 90 0 0 -1 -1 0 0 0 1 0 2780.dat
+1 0 -130 120 -30 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Step 13. Then press a grey block with four pegs onto the two pegs at the back of each corner block. Its own pegs point up and down.
+1 71 -190 130 -10 -1 0 0 0 0 1 0 1 0 48989.dat
+1 71 -190 130 70 -1 0 0 0 0 1 0 1 0 48989.dat
+0 STEP
+0 // Step 14. Push the short ends of two long blue pins from below into the second hole from each end of a light grey 13-hole beam.
+1 151 -190 110 30 -1 0 0 0 1 0 0 0 -1 41239.dat
+1 1 -190 130 130 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 -190 130 -70 0 1 0 1 0 0 0 0 -1 6558.dat
+0 STEP
+0 // Step 16. Fix a dark grey L-beam, 3 by 5 holes, on top with two black pins, in the third and fifth hole from the left. Its long arm points forwards.
+1 0 -190 100 70 0 0.9999999403953552 0 1 0 0 0 0 -0.9999998807907104 2780.dat
+1 0 -190 100 110 0 0.9999999403953552 0 1 0 0 0 0 -0.9999998807907104 2780.dat
+1 72 -110 90 70 0 0 -1 0 0.9999998807907104 0 0.9999998807907104 0 0 32526.dat
+0 STEP
+0 // Step 17. Push two black pins into the long arm from above: one in the front end hole, one two holes further back.
+1 0 -150 80 70 0 0.9999999403953552 0 1 0 0 0 0 -0.9999998807907104 2780.dat
+1 0 -110 80 70 0 0.9999999403953552 0 1 0 0 0 0 -0.9999998807907104 2780.dat
+0 STEP
+0 // Step 18. Press the foot of a touch sensor onto them, with its two outer holes. The orange button points backwards and sticks out behind the beam.
+1 151 -130 70 70 0 0 0.9999999403953552 0.9999997615814209 0 0 0 0.9999997615814209 0 53793c00.dat
+1 25 -220 70 30 0 0.9999999403953552 0 0 0 0.9999997615814209 0.9999997615814209 0 0 55968.dat
+0 STEP
+0 // Step 19. Plug a 20, 25 or 35 cm cable into this touch sensor now. Later the motors and the brick are in the way.
+1 47 -108.5 70.37 34.8 0 0 1 0.9999997615814209 0 0 0 0.9999997615814209 0 933c01.dat
+0 STEP
+0 // Step 21. Push two long blue pins from the outside through each motor and beam, long end first, in the middle and the rear of the three low holes. The short ends stick out.
+1 1 -50 130 -70 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -70 130 -70 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -50 130 130 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -70 130 130 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Step 22. Set the robot aside and build the holder for the colour sensor, shown here from behind on the left. Join two grey blocks with four pegs: the flat-lying pegs of one go into the side holes of the other.
+1 71 70 50 -30 0 -1 0 0 0 1 -1 0 0 48989.dat
+1 71 70 50 -10 0 1 0 -1 0 0 0 0 1 48989.dat
+0 STEP
+0 // Step 23. Press a dark grey L-beam, 3 by 5 holes, onto the two upright pegs, with the second and fourth hole from the end of its long arm.
+1 72 30 30 -30 0 0 1 0 -1 0 1 0 0 32526.dat
+0 STEP
+0 // Step 24. Shown from the front. Push the short ends of two long blue pins into the outer holes of the short arm and slide a dark grey 3-hole beam down over them.
+1 1 110 10 -30 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 110 10 10 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 72 110 10 -10 -1 0 0 0 1 0 0 0 -1 32523.dat
+0 STEP
+0 // Step 25. Press a second dark grey L-beam onto the two flat-lying pegs, with the first and third hole from the end of its long arm. The short arm points down at the front.
+1 72 50 50 10 0 0 1 1 0 0 0 1 0 32526.dat
+0 STEP
+0 // Step 26. Push two black pins into the outer holes of the short arm from the robot's right and press the colour sensor onto them, lens down and cable socket up. For the task Count the stripes you need the EV3 colour sensor here. By our calculation, not tested, it fits on the same two pins.
+1 0 130 90 0 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 130 50 0 0 0 -1 0 1 0 1 0 0 2780.dat
+1 151 130 70 -10 0 -1 0 0 0 -1 1 0 0 64892.dat
+0 STEP
+0 // Step 28. Set the robot aside. The front group starts with a light grey 7-hole beam. Push the short ends of two long blue pins into the first and third hole from the rear, from above. If your NXT has the rechargeable battery, use two black pins instead of these two: the battery is 8 mm thicker and would hit the long ones. The EV3 battery fits beside the long pins.
+1 151 110 50 90 0 0 1 0 1 0 -1 0 0 32524.dat
+1 1 50 30 90 0 -1 0 -1 0 0 0 0 -1 6558.dat
+1 1 90 30 90 0 -1 0 -1 0 0 0 0 -1 6558.dat
+0 STEP
+0 // Step 29. From below, push the short end of a third long blue pin into the front hole and a black pin into the third hole from the front.
+1 1 170 70 90 0 1 0 1 0 0 0 0 -1 6558.dat
+1 0 130 60 90 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Step 30. Shown from below. Press the foot of the second touch sensor onto the two lower pins, orange button to the front.
+1 151 150 70 90 0 0 -1 -1 0 0 0 1 0 53793c00.dat
+1 25 240 70 50 0 -1 0 0 0 -1 1 0 0 55968.dat
+0 STEP
+0 // Step 31. Shown from below. Push the round end of a blue axle pin into the free middle hole. Press a small dark grey L-beam on: its cross hole on the axle pin, the next hole on the long blue pin.
+1 1 150 80 90 0 -1 0 1 0 0 0 0 1 43093.dat
+1 72 150 90 90 0 0 1 0 -1 0 1 0 0 32140.dat
+0 STEP
+0 // Step 32. Slide a dark grey L-beam, 3 by 5 holes, over the two upright pins, with the second and fourth hole from the end of its long arm. The short arm points to the right, behind the sensor and above it.
+1 72 30 30 90 0 0 1 0 1 0 -1 0 0 32526.dat
+0 STEP
+0 // Step 33. Push the short ends of two long blue pins into the outer holes of the short arm and slide a dark grey 3-hole beam over them.
+1 1 110 10 50 0 -1 0 -1 0 0 0 0 -1 6558.dat
+1 1 110 10 90 0 -1 0 -1 0 0 0 0 -1 6558.dat
+1 72 110 10 70 -1 0 0 0 1 0 0 0 -1 32523.dat
+0 STEP
+0 // Step 34. Plug a 25 or 35 cm cable into this touch sensor now. Later the brick covers the socket.
+1 47 128.5 69.63 54.8 0 0 -1 -1 0 0 0 1 0 933c01.dat
+0 STEP
+0 // Step 35. Shown from below. Put charged batteries in the brick first. Press the sensor group on under ports A and B. The two blue pins from the dark grey 3-hole beam go into the outer holes of the front left group of three. The other two pins only reach up to the underside of the brick.
+1 151 -10 0 30 0 0 1 0 1 0 -1 0 0 53788.dat
+0 STEP
+0 // Step 36. Plug a 35 cm cable into each motor and one into the top of the colour sensor.
+1 47 -123.09 67.09 -50.42 0 0 -1 0 -1 0 -1 0 0 933c01.dat
+1 47 -123.09 67.09 109.58 0 0 -1 0 -1 0 -1 0 0 933c01.dat
+1 47 165.31 48.5 -9.7 0 -1 0 0 0 -1 1 0 0 933c01.dat
+0 STEP
+0 // Step 38. The drawing shows the left arm from the front. Join the long end of a dark grey double-bent beam to the outer side of an L-beam, 3 by 5 holes. A black pin goes into the lowest hole of the L-beam. A blue axle pin goes into the hole above it, its cross end in the cross hole of the double-bent beam.
+1 72 -110 130 150 1 0 0 0 0 1 0 -1 0 32009.dat
+1 72 -110 -10 130 1 0 0 0 0 -1 0 1 0 32526.dat
+1 0 -110 -10 140 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -110 -30 140 0 1 0 0 0 1 1 0 0 43093.dat
+0 STEP
+0 // Step 39. Build a second arm as a mirror image.
+1 72 -110 130 -90 1 0 0 0 0 1 0 -1 0 32009.dat
+1 72 -110 -10 -70 1 0 0 0 0 -1 0 1 0 32526.dat
+1 0 -110 -10 -80 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -110 -30 -80 0 -1 0 0 0 1 -1 0 0 43093.dat
+0 STEP
+0 // Step 40. All other pins point inwards, towards the robot. At the top, push two black pins into the short arm of each L-beam, in the front hole and the middle hole.
+1 0 -90 -90 120 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -70 -90 120 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -70 -90 -60 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -90 -90 -60 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Step 41. At the bottom, push the cross end of a blue axle pin into the cross hole of each double-bent beam.
+1 1 -30 130 140 0 1 0 0 0 1 1 0 0 43093.dat
+1 1 -30 130 -80 0 -1 0 0 0 1 -1 0 0 43093.dat
+0 STEP
+0 // Step 43. Push a black pin into each end hole of a light grey 9-hole beam. Press it on upright from the left. The upper pin goes into the front hole of the top row on the side of the brick, the lower pin into the middle one of the three upper motor holes.
+1 0 70 70 120 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 70 -90 120 0 0 -1 0 1 0 1 0 0 2780.dat
+1 151 70 -10 130 1 0 0 0 0 -1 0 1 0 40490.dat
+0 STEP
+0 // Step 44. Do the same on the right side.
+1 0 70 70 -60 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 70 -90 -60 0 0 -1 0 1 0 1 0 0 2780.dat
+1 151 70 -10 -70 1 0 0 0 0 -1 0 1 0 40490.dat
+0 STEP
+0 // Step 46. Connect the left motor to port B and the right motor to port C. Follow each cable with your finger so that you do not mix them up.
+1 47 121.19 -74.01 11.3 0 0 1 0 -1 0 1 0 0 933c01.dat
+1 47 121.19 -74.01 49.3 0 0 1 0 -1 0 1 0 0 933c01.dat
+0 STEP
+0 // Step 47. Connect the front touch sensor to port 1, the rear touch sensor to port 2 and the colour sensor to port 3. Tuck loose cable under the brick, away from the small wheel and the orange hubs.
+1 47 -141.49 -73.92 86.18 0 0 -1 0 -1 0 -1 0 0 933c01.dat
+1 47 -141.49 -73.92 48.18 0 0 -1 0 -1 0 -1 0 0 933c01.dat
+1 47 -141.49 -73.91 10.18 0 0 -1.0000001192092896 0 -1.0000001192092896 0 -1.0000001192092896 0 0 933c01.dat
+0 STEP
+0 // Step 48. Make two of these beams for the frame. Push a black pin into each end hole of a light grey 11-hole beam. Push the round end of a blue axle pin into the third and the seventh hole from the front.
+1 151 -10 110 -130 0 0 -1 0 -1 0 -1 0 0 32525.dat
+1 0 -110 120 -130 0 1 0 -1 0 0 0 0 1 2780.dat
+1 1 -30 120 -130 0 0 1 1 0 0 0 1 0 43093.dat
+1 1 50 120 -130 0 1 0 1 0 0 0 0 -1 43093.dat
+1 0 90 120 -130 0 0 -1 -1 0 0 0 1 0 2780.dat
+1 151 -10 110 190 0 0 -1 0 -1 0 -1 0 0 32525.dat
+1 0 -110 120 190 0 1 0 -1 0 0 0 0 1 2780.dat
+1 1 -30 120 190 0 0 1 1 0 0 0 1 0 43093.dat
+1 1 50 120 190 0 1 0 1 0 0 0 0 -1 43093.dat
+1 0 90 120 190 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Step 49. Shown from below. Press four grey double-bent beams onto the pins. The cross hole at the end of each long arm goes on a blue axle pin, the black pin goes into the same arm. All short arms point inwards.
+1 71 -190 130 -130 0 0 -1 0 1 0 1 0 0 32009.dat
+1 71 210 130 -130 0 0 1 0 -1 0 1 0 0 32009.dat
+1 71 -190 130 190 0 0 -1 0 -1 0 -1 0 0 32009.dat
+1 71 210 130 190 0 0 1 0 1 0 -1 0 0 32009.dat
+0 STEP
+0 // Step 50. Push the short ends of two long blue pins into the end holes of a light grey 13-hole beam.
+1 151 210 110 30 -1 0 0 0 1 0 0 0 -1 41239.dat
+1 1 210 130 -90 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 210 130 150 0 1 0 1 0 0 0 0 -1 6558.dat
+0 STEP
+0 // Step 52. Push the round ends of two blue axle pins into a second 13-hole beam, in the third hole from each end.
+1 151 210 150 30 -1 0 0 0 1 0 0 0 -1 41239.dat
+1 1 210 140 -50 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 210 140 110 0 1 0 -1 0 0 0 0 1 43093.dat
+0 STEP
+0 // Step 54. Press a grey block with four pegs onto each side, right in front of the 11-hole beam, with one free hole between its pegs.
+1 71 130 110 -130 0 -1 0 0 0 1 -1 0 0 48989.dat
+1 71 130 110 190 0 -1 0 0 0 1 -1 0 0 48989.dat
+0 STEP
+0 // Step 55. Push two black pins into the front beam, in the third and fourth hole counted from the robot's left (on the right in the drawing). Push one black pin into each rear corner, in the hole beside the bend.
+1 0 -190 120 -90 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 -190 120 150 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 210 100 110 0 0 -1 -1 0 0 0 1 0 2780.dat
+1 0 210 100 90 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Step 58. Press the last light grey 13-hole beam onto the four grey pegs and the two long blue pins. They fill every second hole, starting with the second. Press until the beam lies flat on the corners.
+1 151 -190 150 30 -1 0 0 0 1 0 0 0 -1 41239.dat
+0 STEP
+0 // Step 59. Make two wheels: fit a tyre onto each rim.
+1 71 110 110 -100 0 1 0 1 0 0 0 0 -1 56904.dat
+1 0 110 110 -100 1 0 0 0 1 0 0 0 1 56898.dat
+1 71 110 110 160 0 -1 0 1 0 0 0 0 1 56904.dat
+1 0 110 110 160 1 0 0 0 1 0 0 0 1 56898.dat
+0 STEP
+0 // Step 60. Turn the robot upright and lay a booklet about 2 mm thick under the front of the frame, the wheels reach lower than the frame. Lay a grey bush in the deep side of the right wheel. Lower the wheel from above between the right orange hub and the grey block, deep side out.
+1 71 110 110 -110 0 1 0 -1 0 0 0 0 1 6590.dat
+0 STEP
+0 // Step 61. Take a black axle that is 6 holes long. Push it in from the outside: through the rear side hole of the block, the bush and the wheel, into the hub. Stop when it is level with the block.
+1 0 110 110 -80 0 0 1 0 1 0 -1 0 0 3706.dat
+0 STEP
+0 // Step 62. Lay a grey bush in the left wheel and lower it into place in the same way.
+1 71 110 110 170 0 1 0 -1 0 0 0 0 1 6590.dat
+0 STEP
+0 // Step 63. Push the second black axle in from the outside, until it is level with the block.
+1 0 110 110 140 0 0 1 0 1 0 -1 0 0 3706.dat

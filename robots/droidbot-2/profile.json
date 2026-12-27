@@ -1,0 +1,29 @@
+{
+  "id": "droidbot-2",
+  "group": "EV3Lessons",
+  "author": "Seshan brothers",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "droidbot-2",
+      "name": "DroidBot 2.0",
+      "kit": 45544,
+      "lesson": "droidbot-2",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "color",
+        "2": "gyro",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "A24",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

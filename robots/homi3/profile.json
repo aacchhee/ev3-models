@@ -1,0 +1,26 @@
+{
+  "id": "homi3",
+  "group": "EV3Lessons",
+  "author": "Markus Böge",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "homi3",
+      "name": "HOMI3",
+      "kit": 31313,
+      "lesson": "homi3",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "color"
+      },
+      "optional": "A",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

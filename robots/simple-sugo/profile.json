@@ -1,0 +1,26 @@
+{
+  "id": "simple-sugo",
+  "group": "EV3Lessons",
+  "author": "Phil Malone",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "simple-sugo",
+      "name": "Simple SuGo Bot",
+      "kit": "EV3",
+      "lesson": "simple-sugo",
+      "ports": {
+        "A": "large",
+        "D": "large",
+        "1": "color",
+        "4": "color"
+      },
+      "optional": "",
+      "drive": [
+        "A",
+        "D"
+      ]
+    }
+  ]
+}

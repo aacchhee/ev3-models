@@ -1,0 +1,69 @@
+{
+  "id": "discovery",
+  "group": "EV3Lessons",
+  "author": "Seshan brothers",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "discovery",
+      "name": "Discovery",
+      "kit": 45544,
+      "lesson": "discovery",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "2": "gyro",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "A1234",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "discovery-range",
+      "name": "Discovery range",
+      "kit": 45544,
+      "lesson": "discovery-range",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "2": "gyro",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "A123",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "discovery-dual",
+      "name": "Discovery dual",
+      "kit": 45544,
+      "lesson": "discovery-dual",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "color",
+        "2": "gyro",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "A24",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Enterprise",
+  "api": [
+    "enterprise",
+    "enterprise-range",
+    "enterprise-dual"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/enterprise/model.ldr"
+}

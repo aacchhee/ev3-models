@@ -1,0 +1,26 @@
+{
+  "id": "compact-bot",
+  "group": "EV3Lessons",
+  "author": "Brian Wheeler",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "compact-bot",
+      "name": "Compact Bot",
+      "kit": 45544,
+      "lesson": "compact-bot",
+      "ports": {
+        "A": "large",
+        "B": "large",
+        "C": "large",
+        "2": "gyro"
+      },
+      "optional": "2",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

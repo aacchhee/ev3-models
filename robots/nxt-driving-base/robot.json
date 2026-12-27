@@ -1,0 +1,8 @@
+{
+  "name": "NXT Driving Base",
+  "api": [
+    "nxt-driving-base"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/nxt-driving-base/model.ldr"
+}

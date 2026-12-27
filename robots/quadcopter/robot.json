@@ -1,0 +1,7 @@
+{
+  "name": "Quadcopter",
+  "api": [
+    "quadcopter"
+  ],
+  "guide": "illustrated"
+}

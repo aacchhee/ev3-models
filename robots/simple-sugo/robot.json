@@ -1,0 +1,7 @@
+{
+  "name": "Simple SuGo Bot",
+  "api": [
+    "simple-sugo"
+  ],
+  "guide": "illustrated"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "sambot",
+  "group": "EV3Lessons",
+  "author": "Anderson Harayashiki Moreira",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "sambot",
+      "name": "SamBot",
+      "kit": "EV3",
+      "lesson": "sambot",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "2": "ultrasonic",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

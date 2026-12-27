@@ -1,0 +1,43 @@
+{
+  "id": "explor3r",
+  "group": "Robotsquare",
+  "author": "Laurens Valk",
+  "url": "https://robotsquare.com/2015/10/06/explor3r-building-instructions/",
+  "kind": "site",
+  "profiles": [
+    {
+      "id": "explor3r",
+      "name": "EXPLOR3R",
+      "kit": "EV3",
+      "lesson": "explore",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "explor3r-remote",
+      "name": "EXPLOR3R remote",
+      "kit": "EV3",
+      "lesson": "explorer-remote",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

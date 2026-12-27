@@ -1,0 +1,25 @@
+{
+  "id": "driving-bas3",
+  "group": "EV3Lessons",
+  "author": "Ahmad Sahar",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "driving-bas3",
+      "name": "Driving Bas3",
+      "kit": 31313,
+      "lesson": "driving-bas3",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

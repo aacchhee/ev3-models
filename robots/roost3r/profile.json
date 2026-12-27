@@ -1,0 +1,20 @@
+{
+  "id": "roost3r",
+  "group": "EV3Lessons",
+  "author": "Ahmad Sahar",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "roost3r",
+      "name": "Roost3r",
+      "kit": 31313,
+      "lesson": "roost3r",
+      "ports": {
+        "B": "large",
+        "4": "infrared"
+      },
+      "optional": ""
+    }
+  ]
+}

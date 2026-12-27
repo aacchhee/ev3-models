@@ -1,0 +1,10 @@
+{
+  "name": "Discovery",
+  "api": [
+    "discovery",
+    "discovery-range",
+    "discovery-dual"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/discovery/model.ldr"
+}

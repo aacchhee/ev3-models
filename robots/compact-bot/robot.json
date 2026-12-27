@@ -1,0 +1,8 @@
+{
+  "name": "Compact Bot",
+  "api": [
+    "compact-bot"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/compact-bot/model.ldr"
+}

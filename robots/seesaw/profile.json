@@ -1,0 +1,20 @@
+{
+  "id": "seesaw",
+  "group": "EV3Lessons",
+  "author": "Young-jun Yi",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "seesaw",
+      "name": "Seesaw",
+      "kit": "45544 + 45560",
+      "lesson": "seesaw",
+      "ports": {
+        "B": "large",
+        "C": "large"
+      },
+      "optional": ""
+    }
+  ]
+}

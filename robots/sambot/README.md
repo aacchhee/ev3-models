@@ -1,0 +1,13 @@
+# SamBot
+
+Illustrated
+
+[LDraw model](../../cad/lessons/geometry/models/sambot/model.ldr)
+
+[Build notes](../../cad/lessons/geometry/models/sambot/BUILD.md)
+
+Source · [Anderson Harayashiki Moreira](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf)
+
+[Python profiles](profile.json) · `sambot`
+
+[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bsambot%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/sambot)

@@ -1,0 +1,21 @@
+{
+  "id": "plott3r",
+  "group": "Robotsquare",
+  "author": "Ralph Hempel",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "plott3r",
+      "name": "PLOTT3R",
+      "kit": 31313,
+      "lesson": "plott3r",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large"
+      },
+      "optional": ""
+    }
+  ]
+}

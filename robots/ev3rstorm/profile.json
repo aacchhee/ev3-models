@@ -1,0 +1,28 @@
+{
+  "id": "ev3rstorm",
+  "group": "LEGO",
+  "author": "LEGO",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "ev3rstorm",
+      "name": "EV3RSTORM",
+      "kit": 31313,
+      "lesson": "storm",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared",
+        "1": "touch",
+        "3": "color"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

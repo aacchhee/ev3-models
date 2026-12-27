@@ -1,0 +1,8 @@
+{
+  "name": "NXT Camp Bot",
+  "api": [
+    "nxt-camp-bot"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/nxt-camp-bot/model.ldr"
+}

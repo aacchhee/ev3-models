@@ -1,0 +1,21 @@
+{
+  "id": "egg-decorator",
+  "group": "YouTube",
+  "author": "Filipp Sudanov",
+  "url": "https://www.youtube.com/watch?v=1yc62Ku6-4I",
+  "kind": "video",
+  "profiles": [
+    {
+      "id": "egg-decorator",
+      "name": "Egg Decorator",
+      "kit": 45544,
+      "lesson": "egg-decorator",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large"
+      },
+      "optional": ""
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Triple Torque",
+  "api": [
+    "triple-torque"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/triple-torque/model.ldr"
+}

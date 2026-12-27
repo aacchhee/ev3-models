@@ -1,0 +1,180 @@
+  chapters:
+    - title: ["Right side", "Høyre side", "Правая сторона", "Rechte Seite"]
+      steps:
+        - plate: nxt-driving-base-step-01
+          page: 1
+          tray: 53787-151:1 6558-1:1 2780-0:1
+          hint: fromFront mirrored added rings
+          text: ["Hold an NXT motor so that the orange hub points forwards and the three holes in a row are above it. This is the right motor.\nFrom the right, push a black pin into the front hole and a long blue pin, short end first, into the rear one.", "Hold en NXT-motor slik at det oransje navet peker framover og de tre hullene på rad er over det. Dette er høyre motor.\nSkyv fra høyre en svart pinne inn i det fremste hullet og en lang blå pinne, med den korte enden først, inn i det bakerste.", "Держите мотор NXT оранжевой ступицей вперёд так, чтобы три отверстия в ряд были над ней. Это правый мотор.\nСправа вставьте в переднее отверстие чёрный штифт, а в заднее длинный синий штифт, коротким концом внутрь.", "Halte einen NXT-Motor so, dass die orange Nabe nach vorn zeigt und die drei Löcher in einer Reihe darüber sind. Das ist der rechte Motor.\nStecke von rechts einen schwarzen Stift in das vordere Loch und einen langen blauen Stift, das kurze Ende voran, in das hintere."]
+        - plate: nxt-driving-base-step-02
+          page: 1
+          tray: 3707-0:1 3705-0:1 32123a-14:1
+          hint: fromFront mirrored
+          text: ["Push a 4L axle from the right through the middle hole, until about 4 mm sticks out on the inside.\nPush a yellow half bush onto that end.\nPush an 8L axle from the right through the orange hub, until its inner end is level with the hub.", "Skyv en 4L-aksling fra høyre gjennom det midterste hullet, til omtrent 4 mm stikker ut på innsiden.\nSett en gul halvbøssing på den enden.\nSkyv en 8L-aksling fra høyre gjennom det oransje navet, til den indre enden er i flukt med navet.", "Вставьте ось 4L справа в среднее отверстие, чтобы с внутренней стороны выступало около 4 мм.\nНаденьте на этот конец жёлтую полувтулку.\nВставьте справа в оранжевую ступицу ось 8L так, чтобы её внутренний конец был вровень со ступицей.", "Schiebe eine 4L-Achse von rechts durch das mittlere Loch, bis sie innen etwa 4 mm heraussteht.\nStecke auf dieses Ende eine gelbe Halbbuchse.\nSchiebe eine 8L-Achse von rechts durch die orange Nabe, bis ihr inneres Ende bündig mit der Nabe ist."]
+        - plate: nxt-driving-base-step-03
+          page: 2
+          tray: 6629-72:1
+          hint: fromFront
+          text: ["Push a dark grey bent beam onto the 4L axle and the black pin.\nThe cross hole at the end of its long side goes on the axle. The other end points down at the front.", "Skyv en mørkegrå, bøyd bjelke inn på 4L-akslingen og den svarte pinnen.\nKrysshullet ytterst på den lange siden skal på akslingen. Den andre enden peker ned foran.", "Наденьте тёмно-серую изогнутую балку на ось 4L и чёрный штифт.\nКрестовое отверстие на конце длинной части садится на ось. Другой конец смотрит спереди вниз.", "Schiebe einen dunkelgrauen geknickten Balken auf die 4L-Achse und den schwarzen Stift.\nDas Kreuzloch am Ende der langen Seite kommt auf die Achse. Das andere Ende zeigt vorn nach unten."]
+        - plate: nxt-driving-base-step-04
+          page: 2
+          tray: 32009-72:1 32123a-14:1
+          hint: fromFront
+          text: ["Push a tall beam with two bends onto the 4L axle and the long blue pin. Its long side stands upright: this is the post.\nPush a yellow half bush onto the axle to lock both beams.", "Skyv en høy bjelke med to bøyer inn på 4L-akslingen og den lange blå pinnen. Den lange siden står rett opp: Dette er stolpen.\nSkyv en gul halvbøssing inn på akslingen, så begge bjelkene er låst.", "Наденьте высокую балку с двумя изгибами на ось 4L и длинный синий штифт. Длинная часть стоит вертикально: это стойка.\nЗакрепите обе балки: наденьте на ось жёлтую полувтулку.", "Schiebe einen hohen Balken mit zwei Knicken auf die 4L-Achse und den langen blauen Stift. Die lange Seite steht senkrecht: Das ist die Stütze.\nSchiebe eine gelbe Halbbuchse auf die Achse, damit beide Balken fest sind."]
+        - plate: nxt-driving-base-step-05
+          page: 3
+          tray: 32526-72:1 32523-72:1 2780-0:5
+          hint: moduleView
+          text: ["Push three black pins into the short arm of a dark grey L-beam.\nFrom the other side, push two black pins into the second and fourth holes of the long arm.\nPress a 3-hole beam onto these two pins.", "Skyv tre svarte pinner inn i den korte armen på en mørkegrå L-bjelke.\nSkyv to svarte pinner inn i hull 2 og hull 4 på den lange armen, fra den andre siden.\nTrykk en bjelke med 3 hull på disse to pinnene.", "В короткое плечо тёмно-серой Г-образной балки вставьте три чёрных штифта.\nС обратной стороны вставьте два чёрных штифта в отверстия 2 и 4 длинного плеча.\nНаденьте на эти два штифта балку на 3 отверстия.", "Stecke drei schwarze Stifte in den kurzen Arm eines dunkelgrauen L-Balkens.\nStecke von der anderen Seite zwei schwarze Stifte in die Löcher 2 und 4 des langen Arms.\nDrücke einen 3-Loch-Balken auf diese zwei Stifte."]
+        - plate: nxt-driving-base-step-06
+          page: 4
+          hint: fromFront
+          text: ["Slide the middle hole of the long arm over the 8L axle.\nPress the three pins into the bent beam. The 3-hole beam is on the outside.", "Skyv det midterste hullet i den lange armen inn på 8L-akslingen.\nTrykk de tre pinnene inn i den bøyde bjelken. Bjelken med 3 hull er ytterst.", "Наденьте длинное плечо средним отверстием на ось 8L.\nВставьте три штифта в изогнутую балку. Балка на 3 отверстия находится снаружи.", "Schiebe das mittlere Loch des langen Arms auf die 8L-Achse.\nDrücke die drei Stifte in den geknickten Balken. Der 3-Loch-Balken ist außen."]
+        - plate: nxt-driving-base-step-07
+          page: 5
+          tray: 6629-72:1 2780-0:2 32209-72:1
+          hint: moduleView
+          text: ["Push the short end of an axle with a stop into the cross hole at the end of the long side of a dark grey bent beam.\nFrom the same side, push two black pins into the two middle holes of the short side.", "Skyv den korte enden av en aksling med stopper inn i krysshullet ytterst på den lange siden av en mørkegrå, bøyd bjelke.\nSkyv to svarte pinner inn i de to midterste hullene på den korte siden, fra samme side.", "Вставьте ось с упором коротким концом в крестовое отверстие на конце длинной части тёмно-серой изогнутой балки.\nС той же стороны вставьте два чёрных штифта в два средних отверстия короткой части.", "Stecke das kurze Ende einer Achse mit Anschlag in das Kreuzloch am Ende der langen Seite eines dunkelgrauen geknickten Balkens.\nStecke von derselben Seite zwei schwarze Stifte in die zwei mittleren Löcher der kurzen Seite."]
+        - plate: nxt-driving-base-step-08
+          page: 6
+          hint: fromFront mirrored
+          text: ["Press this front arm onto the inside of the bent beam with its two pins.\nThe axle at the front points to the right.", "Trykk denne frontarmen på innsiden av den bøyde bjelken med de to pinnene.\nAkslingen foran peker mot høyre.", "Прикрепите этот передний кронштейн двумя штифтами к внутренней стороне изогнутой балки.\nОсь спереди смотрит вправо.", "Drücke diesen vorderen Arm mit den zwei Stiften innen an den geknickten Balken.\nDie Achse vorn zeigt nach rechts."]
+        - plate: nxt-driving-base-step-09
+          page: 7
+          hint: fromFront mirrored
+          text: ["This is the finished right side, seen from the inside.\nCompare your model with the drawing.", "Dette er den ferdige høyresiden, sett fra innsiden.\nSammenlign modellen din med tegningen.", "Это готовая правая сторона, вид изнутри.\nСравните свою модель с рисунком.", "Das ist die fertige rechte Seite, von innen gesehen.\nVergleiche dein Modell mit der Zeichnung."]
+    - title: ["Cross axle", "Tverraksling", "Поперечная ось", "Querachse"]
+      steps:
+        - plate: nxt-driving-base-step-10
+          page: 8
+          tray: 32034-0:1 4519-71:4 59443-0:2
+          hint: moduleView
+          text: ["Push a grey 3L axle into each end of the straight black connector, one hole deep.\nPush a black sleeve onto each axle, one hole deep.\nPush another 3L axle into each sleeve. A short grey piece stays visible at every joint.", "Skyv en grå 3L-aksling inn i hver ende av den rette, svarte koblingen, ett hull dypt.\nSkyv en svart hylse på hver aksling, ett hull dypt.\nSkyv en 3L-aksling til inn i hver hylse. Et lite grått stykke er synlig i hver skjøt.", "С каждого конца прямого чёрного соединителя вставьте серую ось 3L на глубину одного отверстия.\nНа каждую ось наденьте чёрную муфту на глубину одного отверстия.\nВ каждую муфту вставьте ещё одну ось 3L. На каждом стыке виден короткий серый участок.", "Stecke in jedes Ende des geraden schwarzen Verbinders eine graue 3L-Achse, ein Loch tief.\nStecke auf jede Achse eine schwarze Buchse, ein Loch tief.\nStecke in jede Buchse noch eine 3L-Achse. An jeder Verbindung bleibt ein kurzes graues Stück sichtbar."]
+        - plate: nxt-driving-base-step-11
+          page: 9
+          hint: fromBehind
+          text: ["From the inside, push one end through the rear cross hole of the post, behind the long blue pin.\nStop when the black sleeve touches the post.", "Skyv fra innsiden den ene enden gjennom det bakre krysshullet i stolpen, bak den lange blå pinnen.\nStopp når den svarte hylsen ligger inntil stolpen.", "Вставьте один конец изнутри в заднее крестовое отверстие стойки, позади длинного синего штифта.\nОстановитесь, когда чёрная муфта упрётся в стойку.", "Schiebe von innen ein Ende durch das hintere Kreuzloch der Stütze, hinter dem langen blauen Stift.\nHöre auf, wenn die schwarze Buchse an der Stütze anliegt."]
+    - title: ["Left side", "Venstre side", "Левая сторона", "Linke Seite"]
+      steps:
+        - plate: nxt-driving-base-step-12
+          page: 10
+          tray: 53787-151:1 6558-1:1 2780-0:1
+          hint: moduleView fromFront mirrored
+          text: ["The left side is a mirror image of the right side. Hold the second motor in the same way.\nFrom the left, push a black pin into the front hole and a long blue pin, short end first, into the rear one.", "Venstre side er speilbildet av høyre side. Hold den andre motoren på samme måte.\nSkyv fra venstre en svart pinne inn i det fremste hullet og en lang blå pinne, med den korte enden først, inn i det bakerste.", "Левая сторона зеркальна правой. Держите второй мотор так же.\nСлева вставьте в переднее отверстие чёрный штифт, а в заднее длинный синий штифт, коротким концом внутрь.", "Die linke Seite ist das Spiegelbild der rechten. Halte den zweiten Motor genauso.\nStecke von links einen schwarzen Stift in das vordere Loch und einen langen blauen Stift, das kurze Ende voran, in das hintere."]
+        - plate: nxt-driving-base-step-13
+          page: 10
+          tray: 3707-0:1 3705-0:1 32123a-14:1
+          hint: moduleView fromFront mirrored
+          text: ["Push a 4L axle from the left through the middle hole, until about 4 mm sticks out on the inside.\nPush a yellow half bush onto that end.\nPush an 8L axle from the left through the orange hub, until its inner end is level with the hub.", "Skyv en 4L-aksling fra venstre gjennom det midterste hullet, til omtrent 4 mm stikker ut på innsiden.\nSett en gul halvbøssing på den enden.\nSkyv en 8L-aksling fra venstre gjennom det oransje navet, til den indre enden er i flukt med navet.", "Вставьте ось 4L слева в среднее отверстие, чтобы с внутренней стороны выступало около 4 мм.\nНаденьте на этот конец жёлтую полувтулку.\nВставьте слева в оранжевую ступицу ось 8L так, чтобы её внутренний конец был вровень со ступицей.", "Schiebe eine 4L-Achse von links durch das mittlere Loch, bis sie innen etwa 4 mm heraussteht.\nStecke auf dieses Ende eine gelbe Halbbuchse.\nSchiebe eine 8L-Achse von links durch die orange Nabe, bis ihr inneres Ende bündig mit der Nabe ist."]
+        - plate: nxt-driving-base-step-14
+          page: 10
+          tray: 6629-72:1
+          hint: moduleView fromFront
+          text: ["Push a dark grey bent beam onto the 4L axle and the black pin.\nThe cross hole at the end of its long side goes on the axle. The other end points down at the front.", "Skyv en mørkegrå, bøyd bjelke inn på 4L-akslingen og den svarte pinnen.\nKrysshullet ytterst på den lange siden skal på akslingen. Den andre enden peker ned foran.", "Наденьте тёмно-серую изогнутую балку на ось 4L и чёрный штифт.\nКрестовое отверстие на конце длинной части садится на ось. Другой конец смотрит спереди вниз.", "Schiebe einen dunkelgrauen geknickten Balken auf die 4L-Achse und den schwarzen Stift.\nDas Kreuzloch am Ende der langen Seite kommt auf die Achse. Das andere Ende zeigt vorn nach unten."]
+        - plate: nxt-driving-base-step-15
+          page: 11
+          tray: 32009-72:1 32123a-14:1
+          hint: moduleView fromFront
+          text: ["Push the second tall beam onto the 4L axle and the long blue pin, long side up.\nLock both beams with a yellow half bush on the axle.", "Skyv den andre høye bjelken inn på 4L-akslingen og den lange blå pinnen, med den lange siden opp.\nLås begge bjelkene med en gul halvbøssing på akslingen.", "Наденьте вторую высокую балку на ось 4L и длинный синий штифт, длинной частью вверх.\nЗакрепите обе балки: наденьте на ось жёлтую полувтулку.", "Schiebe den zweiten hohen Balken auf die 4L-Achse und den langen blauen Stift, lange Seite nach oben.\nSichere beide Balken mit einer gelben Halbbuchse auf der Achse."]
+        - plate: nxt-driving-base-step-16
+          page: 12
+          tray: 6629-72:1 2780-0:2 32209-72:1
+          hint: moduleView
+          text: ["Build the left front arm as a mirror image of the right one.\nPush the short end of an axle with a stop into the cross hole at the end of the long side of a bent beam.\nFrom the same side, push two black pins into the two middle holes of the short side.", "Bygg den venstre frontarmen som speilbildet av den høyre.\nSkyv den korte enden av en aksling med stopper inn i krysshullet ytterst på den lange siden av en bøyd bjelke.\nSkyv to svarte pinner inn i de to midterste hullene på den korte siden, fra samme side.", "Соберите левый передний кронштейн зеркально правому.\nВставьте ось с упором коротким концом в крестовое отверстие на конце длинной части изогнутой балки.\nС той же стороны вставьте два чёрных штифта в два средних отверстия короткой части.", "Baue den linken vorderen Arm als Spiegelbild des rechten.\nStecke das kurze Ende einer Achse mit Anschlag in das Kreuzloch am Ende der langen Seite eines geknickten Balkens.\nStecke von derselben Seite zwei schwarze Stifte in die zwei mittleren Löcher der kurzen Seite."]
+        - plate: nxt-driving-base-step-17
+          page: 13
+          hint: moduleView fromFront mirrored
+          text: ["Press the front arm onto the inside of the bent beam. Its axle points to the left.", "Trykk frontarmen på innsiden av den bøyde bjelken. Akslingen peker mot venstre.", "Прикрепите передний кронштейн к внутренней стороне изогнутой балки. Его ось смотрит влево.", "Drücke den vorderen Arm innen an den geknickten Balken. Seine Achse zeigt nach links."]
+        - plate: nxt-driving-base-step-18
+          page: 14
+          tray: 32526-72:1 32523-72:1 2780-0:5
+          hint: moduleView
+          text: ["Push three black pins into the short arm of the second dark grey L-beam.\nFrom the other side, push two black pins into the second and fourth holes of the long arm. Mind the mirror image.\nPress a 3-hole beam onto these two pins.", "Skyv tre svarte pinner inn i den korte armen på den andre mørkegrå L-bjelken.\nSkyv to svarte pinner inn i hull 2 og hull 4 på den lange armen, fra den andre siden. Husk speilbildet.\nTrykk en bjelke med 3 hull på disse to pinnene.", "В короткое плечо второй тёмно-серой Г-образной балки вставьте три чёрных штифта.\nС обратной стороны вставьте два чёрных штифта в отверстия 2 и 4 длинного плеча. Не забудьте: деталь зеркальная.\nНаденьте на эти два штифта балку на 3 отверстия.", "Stecke drei schwarze Stifte in den kurzen Arm des zweiten dunkelgrauen L-Balkens.\nStecke von der anderen Seite zwei schwarze Stifte in die Löcher 2 und 4 des langen Arms. Achte auf das Spiegelbild.\nDrücke einen 3-Loch-Balken auf diese zwei Stifte."]
+        - plate: nxt-driving-base-step-19
+          page: 15
+          hint: moduleView fromFront
+          text: ["Slide the middle hole of the long arm over the 8L axle.\nPress the three pins into the bent beam. The 3-hole beam is on the outside.", "Skyv det midterste hullet i den lange armen inn på 8L-akslingen.\nTrykk de tre pinnene inn i den bøyde bjelken. Bjelken med 3 hull er ytterst.", "Наденьте длинное плечо средним отверстием на ось 8L.\nВставьте три штифта в изогнутую балку. Балка на 3 отверстия находится снаружи.", "Schiebe das mittlere Loch des langen Arms auf die 8L-Achse.\nDrücke die drei Stifte in den geknickten Balken. Der 3-Loch-Balken ist außen."]
+        - plate: nxt-driving-base-step-20
+          page: 16
+          hint: fromBehind
+          text: ["Push the rear cross hole of the left post onto the free end of the cross axle.\nStop when the sleeve touches the post. Both front arms point forwards.", "Skyv det bakre krysshullet i den venstre stolpen inn på den frie enden av tverrakslingen.\nStopp når hylsen ligger inntil stolpen. Begge frontarmene peker framover.", "Наденьте левую стойку задним крестовым отверстием на свободный конец поперечной оси.\nОстановитесь, когда муфта упрётся в стойку. Оба передних кронштейна смотрят вперёд.", "Schiebe die linke Stütze mit dem hinteren Kreuzloch auf das freie Ende der Querachse.\nHöre auf, wenn die Buchse an der Stütze anliegt. Beide vorderen Arme zeigen nach vorn."]
+    - title: ["Rear beam and wheels", "Bakre bjelke og hjul", "Задняя балка и колёса", "Hinterer Balken und Räder"]
+      steps:
+        - plate: nxt-driving-base-step-21
+          page: 17
+          tray: 40490-72:1 2780-0:4
+          hint: moduleView
+          text: ["Push four black pins into holes 2, 3, 7 and 8 of a dark grey 9-hole beam, all from the same side.", "Skyv fire svarte pinner inn i hull 2, 3, 7 og 8 på en mørkegrå bjelke med 9 hull, alle fra samme side.", "В отверстия 2, 3, 7 и 8 тёмно-серой балки на 9 отверстий вставьте четыре чёрных штифта, все с одной стороны.", "Stecke vier schwarze Stifte in die Löcher 2, 3, 7 und 8 eines dunkelgrauen 9-Loch-Balkens, alle von derselben Seite."]
+        - plate: nxt-driving-base-step-22
+          page: 18
+          hint: fromBehind secondBelow
+          text: ["Press the beam onto the backs of both motors, below the cable sockets.", "Trykk bjelken bak på begge motorene, under kabelkontaktene.", "Прикрепите балку сзади к обоим моторам, под разъёмами для кабеля.", "Drücke den Balken hinten an beide Motoren, unter den Kabelbuchsen."]
+        - plate: nxt-driving-base-step-23
+          page: 18
+          tray: 43093-1:2 2780-0:2
+          hint: fromBehind
+          text: ["Push a blue axle pin into the top hole of each post from the inside, cross end first.\nPush a black pin into the third hole from the top, also from the inside.", "Skyv en blå akselpinne inn i det øverste hullet i hver stolpe fra innsiden, med kryssenden først.\nSkyv en svart pinne inn i det tredje hullet ovenfra, også fra innsiden.", "В верхнее отверстие каждой стойки вставьте изнутри синий штифт с осью, сначала крестовым концом.\nВ третье отверстие сверху вставьте, тоже изнутри, чёрный штифт.", "Stecke von innen in das oberste Loch jeder Stütze einen blauen Achsstift, mit dem Kreuzende voran.\nStecke, auch von innen, einen schwarzen Stift in das dritte Loch von oben."]
+        - plate: nxt-driving-base-step-24
+          page: 19
+          tray: 56145-71:2 55976-0:2
+          hint: moduleView
+          text: ["Pull a large block tyre, about 56 mm across, onto a grey rim.\nMake two wheels. With smaller tyres the robot would lean forwards.", "Sett et stort knastdekk, omtrent 56 mm i diameter, på en grå felg.\nLag to hjul. Med mindre dekk ville roboten helle framover.", "Наденьте на серый обод большую шину с крупным протектором, диаметром около 56 мм.\nСоберите два колеса. С шинами поменьше робот наклонился бы вперёд.", "Ziehe einen großen Stollenreifen mit etwa 56 mm Durchmesser auf eine graue Felge.\nBaue zwei Räder. Mit kleineren Reifen würde sich der Roboter nach vorn neigen."]
+        - plate: nxt-driving-base-step-25
+          page: 19
+          hint: fromBehind
+          text: ["Slide each wheel all the way onto its 8L axle, deep side of the rim outwards.\nThen pull it 1 to 2 mm outwards again.", "Skyv hvert hjul helt inn på 8L-akslingen, med den dype siden av felgen ut.\nTrekk det så 1 til 2 mm utover igjen.", "Наденьте каждое колесо на ось 8L до упора, глубокой стороной обода наружу.\nЗатем сдвиньте его на 1–2 мм обратно наружу.", "Schiebe jedes Rad bis zum Anschlag auf seine 8L-Achse, die tiefe Seite der Felge nach außen.\nZiehe es dann wieder 1 bis 2 mm nach außen."]
+        - plate: nxt-driving-base-step-26
+          page: 19
+          tray: 33299b-71:2
+          hint: fromBehind
+          text: ["Push the end hole of a grey lever onto each axle, peg outwards.\nTurn both wheels. The tyres must not rub on the yellow half bushes.", "Skyv endehullet på en grå spak inn på hver aksling, med tappen utover.\nDrei på begge hjulene. Dekkene må ikke gnisse mot de gule halvbøssingene.", "На каждую ось наденьте крайним отверстием серый рычаг, штырём наружу.\nПоверните оба колеса. Шины не должны тереться о жёлтые полувтулки.", "Stecke einen grauen Hebel mit dem Endloch auf jede Achse, den Zapfen nach außen.\nDrehe beide Räder. Die Reifen dürfen nicht an den gelben Halbbuchsen schleifen."]
+    - title: ["Brick and cables", "Kloss og kabler", "Блок и кабели", "Stein und Kabel"]
+      steps:
+        - plate: nxt-driving-base-step-27
+          page: 20
+          tray: 53788-151:1
+          hint: fromBehind
+          text: ["Using an EV3 brick? Look at steps 35 and 36 first.\nPut batteries in the NXT brick first. Later the lid sits just above the motors.\nTurn ports A, B and C to the front.", "Bruker du en EV3-kloss? Se på trinn 35 og 36 først.\nSett batterier i NXT-klossen først. Lokket blir sittende rett over motorene.\nVend port A, B og C framover.", "У вас блок EV3? Сначала посмотрите шаги 35 и 36.\nСначала вставьте в блок NXT батареи. Потом его крышка окажется прямо над моторами.\nПоверните порты A, B и C вперёд.", "Nimmst du einen EV3-Stein? Sieh dir zuerst die Schritte 35 und 36 an.\nSetze zuerst Batterien in den NXT-Stein ein. Der Deckel liegt später dicht über den Motoren.\nDrehe die Anschlüsse A, B und C nach vorn."]
+        - plate: nxt-driving-base-step-28
+          page: 20
+          hint: fromRight
+          text: ["On each side, use the upright row of three holes nearest ports A, B and C. The pins go in the top and the bottom hole.\nPull each post about 1 cm outwards at the top, until the brick clicks onto the four pins.", "Bruk den loddrette raden med tre hull nærmest port A, B og C på hver side. Pinnene skal i det øverste og det nederste hullet.\nBøy hver stolpe omtrent 1 cm utover øverst, til klossen klikker på de fire pinnene.", "С каждой стороны возьмите вертикальный ряд из трёх отверстий, ближайший к портам A, B и C. Штифты входят в верхнее и нижнее отверстия.\nОтведите верх каждой стойки примерно на 1 см наружу, чтобы блок защёлкнулся на четырёх штифтах.", "Nimm auf jeder Seite die senkrechte Reihe aus drei Löchern, die den Anschlüssen A, B und C am nächsten ist. Die Stifte kommen in das oberste und das unterste Loch.\nBiege jede Stütze oben etwa 1 cm nach außen, bis der Stein auf den vier Stiften einrastet."]
+        - plate: nxt-driving-base-step-29
+          page: 20
+          hint: fromBehind secondBelow
+          text: ["Only if the posts are too stiff: take off the rear beam and pull the left side off the cross axle.\nPush the brick onto the pins of the right post.\nThen push the left side and the rear beam back on.", "Bare hvis stolpene er for stive: Ta av den bakre bjelken og trekk venstre side av tverrakslingen.\nSkyv klossen inn på pinnene i den høyre stolpen.\nSkyv så venstre side og den bakre bjelken på igjen.", "Только если стойки слишком жёсткие: снимите заднюю балку и стяните левую сторону с поперечной оси.\nНаденьте блок на штифты правой стойки.\nЗатем верните на место левую сторону и заднюю балку.", "Nur wenn die Stützen zu steif sind: Nimm den hinteren Balken ab und ziehe die linke Seite von der Querachse.\nSchiebe den Stein auf die Stifte der rechten Stütze.\nSchiebe dann die linke Seite und den hinteren Balken wieder an."]
+        - plate: nxt-driving-base-step-30
+          page: 20
+          tray: 11146-0:2
+          hint: fromFront mirrored secondRight
+          text: ["Connect the left motor to port B and the right motor to port C, each with a 35 cm cable.\nKeep the cables clear of the wheels.", "Koble venstre motor til port B og høyre motor til port C, hver med en kabel på 35 cm.\nHold kablene unna hjulene.", "Подключите левый мотор к порту B, а правый к порту C, каждый кабелем 35 см.\nКабели не должны задевать колёса.", "Verbinde den linken Motor mit Anschluss B und den rechten mit Anschluss C, jeweils mit einem 35-cm-Kabel.\nHalte die Kabel von den Rädern fern."]
+    - title: ["Rollers", "Trinser", "Ролики", "Rollen"]
+      steps:
+        - plate: nxt-driving-base-step-31
+          page: 21
+          tray: 32140-72:1 2780-0:2 3749-19:1 4185a-71:1
+          hint: moduleView
+          text: ["Push two black pins into the two middle holes of the long arm of a small L-beam.\nFrom the other side, push the round end of a tan axle pin into the end hole of the short arm.\nPush a grey roller onto its cross end.", "Skyv to svarte pinner inn i de to midterste hullene på den lange armen på en liten L-bjelke.\nSkyv fra den andre siden den runde enden av en beige akselpinne inn i endehullet på den korte armen.\nSkyv en grå trinse inn på kryssenden.", "В два средних отверстия длинного плеча маленькой Г-образной балки вставьте два чёрных штифта.\nС обратной стороны вставьте в крайнее отверстие короткого плеча бежевый штифт с осью, круглым концом.\nНаденьте на его крестовый конец серый ролик.", "Stecke zwei schwarze Stifte in die zwei mittleren Löcher am langen Arm eines kleinen L-Balkens.\nStecke von der anderen Seite das runde Ende eines beigen Achsstifts in das Endloch des kurzen Arms.\nStecke eine graue Rolle auf sein Kreuzende."]
+        - plate: nxt-driving-base-step-32
+          page: 22
+          hint: fromBehind
+          text: ["Press this roller holder onto the left motor: its pins go in the second and third low side holes, counted from the front.\nThe roller is on the outside, at the back.", "Trykk dette trinsefestet på venstre motor: Pinnene skal i det andre og tredje nedre sidehullet, talt forfra.\nTrinsen er på utsiden, bak.", "Закрепите этот держатель ролика на левом моторе: штифты входят во второе и третье нижние боковые отверстия, считая спереди.\nРолик находится снаружи, сзади.", "Drücke diesen Rollenhalter an den linken Motor: Die Stifte kommen in das zweite und dritte untere Seitenloch, von vorn gezählt.\nDie Rolle ist außen, hinten."]
+        - plate: nxt-driving-base-step-33
+          page: 23
+          tray: 32140-72:1 2780-0:2 3749-19:1 4185a-71:1
+          hint: moduleView fromBehind
+          text: ["Build the right roller holder as a mirror image of the left one.", "Bygg det høyre trinsefestet som speilbildet av det venstre.", "Соберите правый держатель ролика зеркально левому.", "Baue den rechten Rollenhalter als Spiegelbild des linken."]
+        - plate: nxt-driving-base-step-34
+          page: 24
+          hint: fromBehind
+          text: ["Press it onto the right motor, in the same two holes.\nCheck that both rollers turn freely.", "Trykk det på høyre motor, i de samme to hullene.\nSjekk at begge trinsene roterer fritt.", "Закрепите его на правом моторе, в тех же двух отверстиях.\nПроверьте, что оба ролика свободно вращаются.", "Drücke ihn an den rechten Motor, in dieselben zwei Löcher.\nPrüfe, ob sich beide Rollen frei drehen."]
+    - title: ["EV3 brick instead", "EV3-kloss i stedet", "Блок EV3 вместо NXT", "EV3-Stein stattdessen"]
+      steps:
+        - plate: nxt-driving-base-step-35
+          tray: 95646-15:1
+          hint: fromRight
+          text: ["Our programs need an EV3 brick. Put batteries in it first, then use it instead of the NXT brick, with ports A to D at the front.\nOn each side, use the upright row of three holes nearest ports A to D. The pins go in the top and the bottom hole.\nPut it on as in steps 28 and 29. By our calculation it fits. Nobody has tried it yet.", "Programmene våre trenger en EV3-kloss. Sett batterier i den først, og bruk den i stedet for NXT-klossen, med port A til D foran.\nBruk den loddrette raden med tre hull nærmest port A til D på hver side. Pinnene skal i det øverste og det nederste hullet.\nSett den på som i trinn 28 og 29. Etter våre beregninger passer den. Ingen har prøvd det ennå.", "Нашим программам нужен блок EV3. Сначала вставьте в него батареи, затем поставьте его вместо блока NXT, портами A–D вперёд.\nС каждой стороны возьмите вертикальный ряд из трёх отверстий, ближайший к портам A–D. Штифты входят в верхнее и нижнее отверстия.\nНаденьте его так же, как в шагах 28 и 29. По нашим расчётам, он подходит. Этого ещё никто не пробовал.", "Unsere Programme brauchen einen EV3-Stein. Setze zuerst Batterien ein und nimm ihn dann statt des NXT-Steins, mit den Anschlüssen A bis D vorn.\nNimm auf jeder Seite die senkrechte Reihe aus drei Löchern, die den Anschlüssen A bis D am nächsten ist. Die Stifte kommen in das oberste und das unterste Loch.\nSetze ihn auf wie in den Schritten 28 und 29. Nach unserer Berechnung passt er. Noch hat das niemand ausprobiert."]
+        - plate: nxt-driving-base-step-36
+          tray: 11146-0:2
+          hint: fromFront mirrored secondRight
+          text: ["Connect the cables: left motor to port B, right motor to port C, each with a 35 cm cable.\nKeep the cables clear of the wheels.", "Koble til kablene: venstre motor til port B, høyre motor til port C, hver med en kabel på 35 cm.\nHold kablene unna hjulene.", "Подключите кабели: левый мотор к порту B, правый к порту C, каждый кабелем 35 см.\nКабели не должны задевать колёса.", "Schließe die Kabel an: linker Motor an Anschluss B, rechter Motor an Anschluss C, jeweils mit einem 35-cm-Kabel.\nHalte die Kabel von den Rädern fern."]

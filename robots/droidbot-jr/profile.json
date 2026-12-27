@@ -1,0 +1,28 @@
+{
+  "id": "droidbot-jr",
+  "group": "EV3Lessons",
+  "author": "Seshan brothers",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "droidbot-jr",
+      "name": "DroidBot Jr",
+      "kit": 31313,
+      "lesson": "droidbot-jr",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "3": "color",
+        "4": "infrared"
+      },
+      "optional": "A13",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

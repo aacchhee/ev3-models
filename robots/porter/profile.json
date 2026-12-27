@@ -1,0 +1,21 @@
+{
+  "id": "porter",
+  "group": "EV3Lessons",
+  "author": "Young-jun Yi",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "porter",
+      "name": "Porter Robot",
+      "kit": 31313,
+      "lesson": "porter",
+      "ports": {
+        "A": "medium",
+        "D": "large",
+        "4": "infrared"
+      },
+      "optional": ""
+    }
+  ]
+}

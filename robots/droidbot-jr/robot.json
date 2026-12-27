@@ -1,0 +1,8 @@
+{
+  "name": "DroidBot Jr",
+  "api": [
+    "droidbot-jr"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/droidbot-jr/model.ldr"
+}

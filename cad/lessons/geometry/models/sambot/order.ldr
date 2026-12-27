@@ -1,0 +1,269 @@
+0 SamBot
+0 Name: model.ldr
+0 Author: Brick Studio, after Anderson Harayashiki Moreira
+0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.
+0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf
+0 See CREDITS.md for placement assumptions. +Z front, +Y down.
+0 Pages 2-5. Large motors and rear frames
+0 Pages 6-10. Crossbar and lower frames
+0 Pages 11-12. First front beam
+0 Pages 13-14. Second front beam
+0 Pages 15-19. Two fork supports
+0 Pages 20-25. Projecting frame and paired T brackets
+0 Pages 26-29. Side braces and uprights
+0 Page 30. First bent arm
+0 Pages 31-32. Tilted controller and second arm
+0 Pages 33-36. Scoop made with eight brick separators
+0 Pages 37-40. Reinforced underside
+0 Pages 41-43. Three weights and baseplate
+0 Page 44. Two axles of different length
+0 Page 45. Wheels
+0 Pages 46-49. Vertical ultrasonic sensors
+0 Page 50. Touch sensor beside the screen
+0 // Building order by Brick Studio, not by the original designer. Not built with real parts.
+0 // Step 1. Stand one large motor with its cable socket up. This is the motor in the middle.
+1 15 0 0 0 1 0 0 0 0 1 0 -1 0 95658.dat
+0 STEP
+0 // Step 2. Push two black pins into each side of the motor, at the back.
+1 0 -30 -180 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -140 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -180 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -140 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 3. Build an outer motor. Push two long blue pins into its right side, short end first. Put a blue 3-hole beam on them.
+1 15 100 0 0 1 0 0 0 0 1 0 -1 0 95658.dat
+1 1 140 -180 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 140 -140 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 140 -160 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Step 4. Hold the grey frame behind the motor, one hole too far out. Move it forward. Then slide it inwards onto the pins.
+1 71 100 -160 0 0 0 1 1 0 0 0 1 0 64179.dat
+0 STEP
+0 // Step 6. Build the left motor as a mirror image: two long blue pins and a blue 3-hole beam on its left side.
+1 15 -100 0 0 1 0 0 0 0 1 0 -1 0 95658.dat
+1 1 -140 -180 0 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -140 -140 0 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -140 -160 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Step 7. Slide the second grey frame on in the same way.
+1 71 -100 -160 0 0 0 1 1 0 0 0 1 0 64179.dat
+0 STEP
+0 // Step 9. Push two black pins into the two outer holes on top of each motor, just behind the cable socket.
+1 0 -120 -210 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -80 -210 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 -210 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -210 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 80 -210 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 120 -210 20 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Step 10. Press a 13-hole beam onto the six pins.
+1 71 0 -220 20 0 0 1 0 1 0 -1 0 0 41239.dat
+0 STEP
+0 // Step 11. Turn the model round so that you see it from the front. Push two long blue pins into the lower part of each outer motor. Push from outside, short end first.
+1 1 -120 -80 60 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -120 -40 60 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 120 -80 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 120 -40 60 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Step 12. Push two long blue pins through the motor in the middle, long end first. They stick out one hole on each side.
+1 1 0 -80 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -40 60 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Step 13. Put an L-beam on the outside of each side. The long arm is at the bottom and points forward.
+1 71 -120 -40 140 0 -1 0 -1 0 0 0 0 -1 32526.dat
+1 71 120 -40 140 0 -1 0 -1 0 0 0 0 -1 32526.dat
+0 STEP
+0 // Step 14. Hold each frame in front of the motors, one hole too far out. Move it back. Then slide it inwards onto the blue pins.
+1 71 -80 -60 60 0 0 1 1 0 0 0 1 0 64179.dat
+1 71 80 -60 60 0 0 1 1 0 0 0 1 0 64179.dat
+0 STEP
+0 // Step 15. Push two black pins into the front of each frame, in the first and last hole of the top row.
+1 0 -140 -100 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -20 -100 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 20 -100 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 140 -100 70 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Step 16. Press a 15-hole beam onto the four black pins: holes 1, 7, 9 and 15.
+1 71 0 -100 80 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Step 17. Push two black pins into holes 2 and 14 of this beam.
+1 0 -120 -100 90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 120 -100 90 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Step 18. Press a second 15-hole beam onto these two pins.
+1 71 0 -100 100 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Step 19. On each side, push two long blue pins through the L-beam from outside, long end first. Use the hole right in front of the grey frame and the last hole.
+1 1 -120 -40 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -120 -40 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 120 -40 80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 120 -40 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Step 20. Push two more long blue pins into holes 6 and 10 of the front beams, long end first.
+1 1 -40 -100 100 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 40 -100 100 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Step 21. Put a new L-beam on the inside of each side, with the short arm down.
+1 71 -100 -40 80 0 -1 0 1 0 0 0 0 1 32526.dat
+1 71 100 -40 80 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Step 22. From outside, press a grey connector with four pins onto the short arm of each new L-beam.
+1 71 -120 -20 160 0 0 1 0 1 0 -1 0 0 48989.dat
+1 71 120 -20 160 0 0 1 0 1 0 -1 0 0 48989.dat
+0 STEP
+0 // Step 23. Press another L-beam onto each side from outside, with the short arm down. It goes onto the two blue pins and the grey connector.
+1 71 -140 -40 80 0 -1 0 1 0 0 0 0 1 32526.dat
+1 71 140 -40 80 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Step 24. Push a black pin into the upper front hole of each connector. Push a long blue pin into the lower one, long end first.
+1 0 -120 -40 170 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -120 0 160 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 120 -40 170 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 120 0 160 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Step 25. Push the long open frame onto the two long blue pins at the front.
+1 71 0 -100 160 0 0 1 0 1 0 -1 0 0 64178.dat
+0 STEP
+0 // Step 26. On each side, push two long blue pins from outside into the cross bar of the frame, short end first. The middle hole of the cross bar stays empty.
+1 1 -80 -100 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -80 -100 180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 80 -100 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 80 -100 180 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Step 27. Put a black T-beam onto the two pins on each side. The foot of the T points up.
+1 0 -80 -140 160 0 1 0 0 0 1 1 0 0 60484.dat
+1 0 80 -140 160 0 1 0 0 0 1 1 0 0 60484.dat
+0 STEP
+0 // Step 28. Put a second black T-beam onto the same pins. The foot of this T points down.
+1 0 -100 -60 160 0 -1 0 0 0 -1 1 0 0 60484.dat
+1 0 100 -60 160 0 -1 0 0 0 -1 1 0 0 60484.dat
+0 STEP
+0 // Step 29. Press a grey connector with four pins onto each outer T-beam.
+1 71 -120 -80 160 0 0 1 0 1 0 -1 0 0 48989.dat
+1 71 120 -80 160 0 0 1 0 1 0 -1 0 0 48989.dat
+0 STEP
+0 // Step 30. Press an L-beam onto each connector, with the short arm up. The long arm lies on top of the lower L-beam.
+1 71 -140 -60 80 0 1 0 -1 0 0 0 0 1 32526.dat
+1 71 140 -60 80 0 1 0 -1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Step 31. Push a blue axle pin into the cross hole of a small L-beam, cross end first. Push three black pins into the round holes. The hole next to the corner on the long arm stays empty.
+1 71 -160 -60 60 0 -1 0 1 0 0 0 0 1 32140.dat
+1 1 -150 -60 60 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -150 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 -40 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 33. Build a second small L-beam with four pins as a mirror image.
+1 71 160 -60 60 0 -1 0 1 0 0 0 0 1 32140.dat
+1 1 150 -60 60 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 150 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -40 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 35. At the front, each side has two short arms: one points up and one points down. Push a black pin from outside into the middle hole of each short arm.
+1 0 -150 -80 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 -20 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -80 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -20 160 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 36. Press an upright 7-hole beam onto the two pins on each side: second and fifth hole from the top.
+1 71 -160 -40 160 0 1 0 0 0 1 1 0 0 32524.dat
+1 71 160 -40 160 0 1 0 0 0 1 1 0 0 32524.dat
+0 STEP
+0 // Step 37. Push a blue axle pin into each end hole of a black bent beam, cross end first. Push a black pin into the second hole from the lower end and another into the first hole above the bend.
+1 0 100 -120 160 0 -1 0 0 0 -1 1 0 0 6629.dat
+1 1 90 -120 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 90 -256 208 1 0 0 0 -0.6 -0.8 0 0.8 -0.6 43093.dat
+1 0 90 -140 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -232 176 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 39. Put the batteries into the EV3 first. Later the lid is covered. Press it onto the two upper pins of the arm, with the USB side against the arm. Use the first and the third hole of the short row next to ports 1 to 4, counted from the screen side.
+1 15 0 -320 160 -1 0 0 0 0.6 -0.8 0 -0.8 -0.6 95646c01.dat
+0 STEP
+0 // Step 40. Build the second arm as a mirror image. Leave the model standing on the table. Until the next step only one arm holds the EV3.
+1 0 -100 -120 160 0 -1 0 0 0 -1 1 0 0 6629.dat
+1 1 -90 -120 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 -90 -256 208 -1 0 0 0 -0.6 0.8 0 0.8 0.6 43093.dat
+1 0 -90 -140 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -232 176 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 42. Build a scoop. Hold a grey 16-stud brick with the studs down.
+1 71 0 10 180 -1 0 0 0 -1 0 0 0 1 3703.dat
+0 STEP
+0 // Step 43. Set eight orange brick separators on it side by side, with the thin ends forward.
+1 25 -140 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+1 25 -100 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+1 25 -60 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+1 25 -20 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+1 25 20 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+1 25 60 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+1 25 100 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+1 25 140 -14 180 -1 0 0 0 -1 0 0 0 1 96874.dat
+0 STEP
+0 // Step 44. Press a second 16-stud brick on top, also with the studs down.
+1 71 0 -30 180 -1 0 0 0 -1 0 0 0 1 3703.dat
+0 STEP
+0 // Step 46. Turn the model upside down and hold it. It does not stand on its own. From behind, push a 16-stud brick onto the rear ends of the two blue pins that hold the scoop: second hole from each end. Its studs point the same way as the studs of the scoop.
+1 71 0 10 140 -1 0 0 0 -1 0 0 0 1 3703.dat
+0 STEP
+0 // Step 47. Push two black pins into the outermost holes of this brick.
+1 0 -140 0 130 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 140 0 130 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Step 48. Press another 16-stud brick onto these pins, with the studs the same way.
+1 71 0 10 120 -1 0 0 0 -1 0 0 0 1 3703.dat
+0 STEP
+0 // Step 49. Press four 2 × 4 plates across the scoop and both bricks. Counted from one end, they cover studs 3–4, 6–7, 10–11 and 13–14.
+1 71 -100 18 150 0 0 -1 0 -1 0 -1 0 0 3020.dat
+1 71 -40 18 150 0 0 -1 0 -1 0 -1 0 0 3020.dat
+1 71 40 18 150 0 0 -1 0 -1 0 -1 0 0 3020.dat
+1 71 100 18 150 0 0 -1 0 -1 0 -1 0 0 3020.dat
+0 STEP
+0 // Step 50. Put two black weights end to end with the studs up. Press the third one under the middle.
+1 0 0 -30 90 -1 0 0 0 -1 0 0 0 1 73090b.dat
+1 0 -60 18 90 -1 0 0 0 -1 0 0 0 1 73090b.dat
+1 0 60 18 90 -1 0 0 0 -1 0 0 0 1 73090b.dat
+0 STEP
+0 // Step 52. Press the 6 × 12 plate over the weights and the four small plates.
+1 71 0 26 130 -1 0 0 0 -1 0 0 0 1 3028.dat
+0 STEP
+0 // Step 53. Push the long black 10L axle into the red hub of the left motor. Push on until it is through the hub of the motor in the middle too. Does it stop? Turn a red hub a little.
+1 0 -70 0 0 1 0 0 0 1 0 0 0 1 3737.dat
+0 STEP
+0 // Step 54. Push the grey 5L axle into the hub of the right motor. Each axle must stick out 16 mm on the outside. The wheels go there.
+1 71 120 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+0 STEP
+0 // Step 55. Pull a tyre onto a black rim. Make two wheels.
+1 0 -150 0 0 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -150 0 0 0 0 -1 0 1 0 1 0 0 55978.dat
+1 0 150 0 0 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 150 0 0 0 0 1 0 1 0 -1 0 0 55978.dat
+0 STEP
+0 // Step 57. Turn the robot the right way up. Push two black pins into the top of the left motor: into the middle hole and into the hole nearest the outside of the robot.
+1 0 -100 -210 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 -210 100 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Step 58. Push a blue axle pin into the cross hole of a small L-beam, cross end first. Leave one hole empty. Push a black pin into the next one, from the same side.
+1 71 -120 -220 160 1 0 0 0 -1 0 0 0 -1 32140.dat
+1 1 -120 -210 160 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 -120 -210 120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Step 59. Press an ultrasonic sensor on from below. Its two eyes stand one above the other and look forward.
+1 15 -120 -200 140 0 1 0 1 0 0 0 0 -1 95652.dat
+0 STEP
+0 // Step 61. Push two black pins into the right motor in the same way: into the middle hole and into the outer hole.
+1 0 100 -210 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 120 -210 100 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Step 62. Build the second ultrasonic sensor with its L-beam as a mirror image.
+1 71 120 -220 160 -1 0 0 0 1 0 0 0 -1 32140.dat
+1 1 120 -210 160 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 120 -210 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 120 -200 140 0 -1 0 -1 0 0 0 0 -1 95652.dat
+0 STEP
+0 // Step 64. Push two long blue pins, short end first, into the outer holes of the touch sensor. Slide a grey 3-hole beam onto the pins.
+1 1 -100 -384 112 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -100 -352 136 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -100 -368 124 0 -1 0 0.6 0 0.8 -0.8 0 0.6 32523.dat
+1 15 -120 -368 124 1 0 0 0 0.6 0.8 0 -0.8 0.6 95648.dat

@@ -1,0 +1,8 @@
+{
+  "name": "Four-wheel Sumo",
+  "api": [
+    "four-wheel-sumo"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/four-wheel-sumo/model.ldr"
+}

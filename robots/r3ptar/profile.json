@@ -1,0 +1,22 @@
+{
+  "id": "r3ptar",
+  "group": "LEGO",
+  "author": "LEGO",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "r3ptar",
+      "name": "R3PTAR",
+      "kit": 31313,
+      "lesson": "snake",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "D": "large",
+        "4": "infrared"
+      },
+      "optional": ""
+    }
+  ]
+}

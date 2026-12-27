@@ -1,0 +1,56 @@
+# Sources and Python profiles
+
+| Robot | Designer and source | Profile IDs |
+|---|---|---|
+| [BALANC3R](../../robots/balanc3r) | [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/) | `balanc3r`, `balanc3r-remote` |
+| [BOBB3E](../../robots/bobb3e) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) | `bobb3e` |
+| [Color Sorter](../../robots/color-sorter) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us) | `color-sorter` |
+| [Compact Bot](../../robots/compact-bot) | [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | `compact-bot` |
+| [COR3](../../robots/cor3) | [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) | `cor3` |
+| [CyberBot](../../robots/cyberbot) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf) | `cyberbot` |
+| [DINOR3X](../../robots/dinor3x) | [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf) | `dinor3x` |
+| [Discovery](../../robots/discovery) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | `discovery`, `discovery-range`, `discovery-dual` |
+| [DomaBot](../../robots/domabot) | [Damien Kee](https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/) | `domabot` |
+| [Driving Bas3](../../robots/driving-bas3) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) | `driving-bas3` |
+| [DroidBot 2.0](../../robots/droidbot-2) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf) | `droidbot-2` |
+| [DroidBot Jr](../../robots/droidbot-jr) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) | `droidbot-jr` |
+| [East3r Bunny](../../robots/east3r-bunny) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) | `east3r-bunny` |
+| [Egg Decorator](../../robots/egg-decorator) | [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) | `egg-decorator` |
+| [EL3CTRIC GUITAR](../../robots/el3ctric-guitar) | [Daniele Benedettelli](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) | `el3ctric-guitar` |
+| [Endeavour](../../robots/endeavour) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) | `endeavour` |
+| [Enterprise](../../robots/enterprise) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | `enterprise`, `enterprise-range`, `enterprise-dual` |
+| [EV3D4](../../robots/ev3d4) | [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf) | `ev3d4` |
+| [EV3MEG](../../robots/ev3meg) | [Martijn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) | `ev3meg` |
+| [EV3RSTORM](../../robots/ev3rstorm) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) | `ev3rstorm` |
+| [EXPLOR3R](../../robots/explor3r) | [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/) | `explor3r`, `explor3r-remote` |
+| [Flipper Sumo](../../robots/flipper-sumo) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | `flipper-sumo` |
+| [Four-wheel Sumo](../../robots/four-wheel-sumo) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/4WheelDriveSumoBot.lxf) | `four-wheel-sumo` |
+| [GRIPP3R](../../robots/gripp3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf) | `gripp3r` |
+| [Gyro Boy](../../robots/gyro-boy) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us) | `gyro-boy` |
+| [HOMI3](../../robots/homi3) | [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) | `homi3` |
+| [I'm Possible Too](../../robots/im-possible-too) | [Stu Nicholls](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | `im-possible-too` |
+| [KRAZ3](../../robots/kraz3) | [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf) | `kraz3` |
+| [MR B3AM](../../robots/mr-b3am) | [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) | `mr-b3am` |
+| [NXT Camp Bot](../../robots/nxt-camp-bot) | [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) | `nxt-camp-bot` |
+| [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
+| [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
+| [NXTBot](../../robots/nxtbot) | [Tim, Team Cassapeia](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) | `nxtbot` |
+| [PLOTT3R](../../robots/plott3r) | [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) | `plott3r` |
+| [Porter Robot](../../robots/porter) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | `porter` |
+| [Puppy](../../robots/puppy) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us) | `puppy` |
+| [Quadcopter](../../robots/quadcopter) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) | `quadcopter` |
+| [R3PTAR](../../robots/r3ptar) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) | `r3ptar` |
+| [RAC3R](../../robots/rac3r) | [Laurens Valk](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) | `rac3r` |
+| [ROBODOZ3R](../../robots/robodoz3r) | [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) | `robodoz3r` |
+| [Robot Arm H25](../../robots/robot-arm) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) | `robot-arm` |
+| [Robot Educator](../../robots/driving-base) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) | `driving-base` |
+| [Roost3r](../../robots/roost3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) | `roost3r` |
+| [SamBot](../../robots/sambot) | [Anderson Harayashiki Moreira](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) | `sambot` |
+| [Seesaw](../../robots/seesaw) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) | `seesaw` |
+| [SH3LL Game](../../robots/sh3ll-game) | [Ricardo Oliveira](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) | `sh3ll-game` |
+| [Simple SuGo Bot](../../robots/simple-sugo) | [Phil Malone](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) | `simple-sugo` |
+| [SPIK3R](../../robots/spik3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) | `spik3r` |
+| [TRACK3R](../../robots/track3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) | `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner` |
+| [Triple Torque](../../robots/triple-torque) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | `triple-torque` |
+| [WACK3M](../../robots/wack3m) | [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf) | `wack3m` |
+| [Wytch3](../../robots/wytch3) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) | `wytch3` |

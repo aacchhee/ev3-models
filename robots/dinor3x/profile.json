@@ -1,0 +1,24 @@
+{
+  "id": "dinor3x",
+  "group": "Robotsquare",
+  "author": "Lasse Lauesen",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "dinor3x",
+      "name": "DINOR3X",
+      "kit": 31313,
+      "lesson": "dinosaur",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "3": "color",
+        "4": "infrared"
+      },
+      "optional": ""
+    }
+  ]
+}

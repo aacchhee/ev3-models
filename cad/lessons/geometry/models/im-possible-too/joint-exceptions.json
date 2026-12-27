@@ -1,0 +1,20 @@
+[
+  {
+    "model": "im-possible-too/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      173,
+      172
+    ],
+    "reason": "I'm Possible Too PDF pages 45 and 46 push the grey 3L axle through the side hole of the black pin connector 15100. The model laid over page 46 agrees. The checker extends the pin axis of 15100 across its side hole, so it meets the correctly seated axle."
+  },
+  {
+    "model": "im-possible-too/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      181,
+      180
+    ],
+    "reason": "I'm Possible Too PDF page 48 (x2) calls for a second copy of the bar from pages 45 to 48, with the same 3L axle through the side hole of 15100. The checker extends the pin axis of 15100 across its side hole, so it meets the correctly seated axle."
+  }
+]

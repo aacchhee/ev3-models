@@ -1,0 +1,7 @@
+{
+  "name": "NXT Rov3r",
+  "api": [
+    "nxt-rov3r"
+  ],
+  "guide": "illustrated"
+}

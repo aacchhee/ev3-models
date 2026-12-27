@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Studio · More robots</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:2rem 5vw 4rem;max-width:76rem;color:#172541;background:#f3f6fa;font:1rem/1.5 "Segoe UI",sans-serif}
+h1{line-height:1.18;margin-bottom:.5rem}h2{font-size:1.23rem}p{max-width:62ch;margin-top:0}
+section{margin-top:1.25rem;padding:1rem 1.5rem;border:1px solid #d9dfee;border-radius:.8rem;background:white}
+section h2{margin:0 0 .5rem}ul{columns:17rem;column-gap:2rem;padding:0;margin:0;list-style:none}
+li{break-inside:avoid;padding:.35rem 0;overflow-wrap:anywhere}a{color:#39348a;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #ed9a30;outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem;font-weight:600}
+</style>
+<nav><a id="back" href="../?view=guides">← Brick Studio</a><a href="#work" id="jump"></a></nav>
+<h1 id="title"></h1><p id="note"></p>
+<!--sources-->
+<section id="work"><h2 id="pending"></h2><p id="info"></p><ul><!--drafts--></ul></section>
+<script>
+const copy={
+ en:['More proprietary robots','These links open the original designs. Some require a book or subscription.','Work in progress','These Brick Studio guides are awaiting API support. The links open the development files.'],
+ nb:['Flere roboter fra andre utgivere','Lenkene åpner originalene. Noen krever bok eller abonnement.','Under arbeid','Disse byggeveiledningene fra Brick Studio venter på API-støtte. Lenkene åpner utviklingsfilene.'],
+ ru:['Другие авторские модели','Ссылки ведут к оригиналам. Для некоторых нужна книга или подписка.','В разработке','Для этих инструкций Brick Studio ещё нет поддержки API. Ссылки ведут к рабочим файлам.'],
+ de:['Weitere proprietäre Roboter','Die Links führen zu den Originalen. Einige erfordern ein Buch oder ein Abonnement.','In Arbeit','Für diese Bauanleitungen von Brick Studio fehlt noch die API-Unterstützung. Die Links führen zu den Entwicklungsdateien.']
+};
+const lang=new URLSearchParams(location.search).get('lang');
+document.documentElement.lang=Object.hasOwn(copy,lang)?lang:'en';
+const texts=copy[document.documentElement.lang];
+['title','note','pending','info'].forEach((id,i)=>document.getElementById(id).textContent=texts[i]);
+document.getElementById('jump').textContent=texts[2];
+document.getElementById('back').href+='&lang='+document.documentElement.lang;
+document.title='Brick Studio · '+texts[0];
+</script>
+</html>

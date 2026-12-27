@@ -1,0 +1,20 @@
+[
+  {
+    "model": "discovery/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      103,
+      104
+    ],
+    "reason": "PDF page 3, printed build step 1, shows the cross-shaped axle end of the blue pin pushed into the cross hole of the red pin's stop bush, with the round blue end sticking out. The LXF pose agrees. The red pin bounding axis spans this opening."
+  },
+  {
+    "model": "discovery/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      120,
+      121
+    ],
+    "reason": "PDF page 3, printed build step 1, shows the cross-shaped axle end of the blue pin pushed into the cross hole of the red pin's stop bush, with the round blue end sticking out. The LXF pose agrees. The red pin bounding axis spans this opening."
+  }
+]

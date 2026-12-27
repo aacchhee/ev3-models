@@ -1,0 +1,8 @@
+{
+  "name": "Seesaw",
+  "api": [
+    "seesaw"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/seesaw/model.ldr"
+}

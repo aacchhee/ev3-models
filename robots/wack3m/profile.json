@@ -1,0 +1,23 @@
+{
+  "id": "wack3m",
+  "group": "Robotsquare",
+  "author": "Martyn Boogaarts",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "wack3m",
+      "name": "WACK3M",
+      "kit": 31313,
+      "lesson": "wack3m",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared",
+        "1": "touch"
+      },
+      "optional": ""
+    }
+  ]
+}

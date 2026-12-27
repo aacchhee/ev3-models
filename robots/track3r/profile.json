@@ -1,0 +1,94 @@
+{
+  "id": "track3r",
+  "group": "LEGO",
+  "author": "LEGO",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "track3r",
+      "name": "TRACK3R",
+      "kit": 31313,
+      "lesson": "tracker",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared"
+      },
+      "optional": "A",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "track3r-ball",
+      "name": "TRACK3R ball",
+      "kit": 31313,
+      "lesson": "ball",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "track3r-claw",
+      "name": "TRACK3R claw",
+      "kit": 31313,
+      "lesson": "claw",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "track3r-hammer",
+      "name": "TRACK3R hammer",
+      "kit": 31313,
+      "lesson": "hammer",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "track3r-spinner",
+      "name": "TRACK3R spinner",
+      "kit": 31313,
+      "lesson": "spinner",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

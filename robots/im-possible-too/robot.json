@@ -1,0 +1,8 @@
+{
+  "name": "I'm Possible Too",
+  "api": [
+    "im-possible-too"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/im-possible-too/model.ldr"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cyberbot",
+  "group": "EV3Lessons",
+  "author": "Seshan brothers",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "cyberbot",
+      "name": "Cyberbot",
+      "kit": "NXT+EV3",
+      "lesson": "cyberbot",
+      "ports": {
+        "B": "motor",
+        "C": "motor",
+        "A": "motor",
+        "1": "touch",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "A34",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "BOBB3E",
+  "api": [
+    "bobb3e"
+  ],
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/bobb3e/model.ldr"
+}

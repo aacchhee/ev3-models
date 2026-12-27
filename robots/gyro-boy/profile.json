@@ -1,0 +1,24 @@
+{
+  "id": "gyro-boy",
+  "group": "LEGO",
+  "author": "LEGO",
+  "url": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "gyro-boy",
+      "name": "Gyro Boy",
+      "kit": 45544,
+      "lesson": "gyro-boy",
+      "ports": {
+        "A": "large",
+        "C": "medium",
+        "D": "large",
+        "1": "color",
+        "2": "gyro",
+        "4": "ultrasonic"
+      },
+      "optional": ""
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# BALANC3R
+
+Red · incomplete steps
+
+Source · [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/)
+
+[Python profiles](profile.json) · `balanc3r`, `balanc3r-remote`
+
+[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bbalanc3r%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/balanc3r)

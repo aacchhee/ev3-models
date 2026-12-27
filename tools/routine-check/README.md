@@ -1,0 +1,61 @@
+# routine-check
+
+Every check a script can do on an EV3 building guide, in one command. Run it and repair what it
+finds before a reviewer starts; the reviewer then looks at what a script cannot see.
+
+    python3 -B routine.py MODEL.ldr [READER.json] [--sets 45544,45560] [--library ZIP] [--quick] [--json OUT]
+
+- `MODEL.ldr`: one part per type-1 line, steps split by `0 STEP`, no submodels. `#n` in the output is
+  the nth type-1 line, from 1.
+- `READER.json`: `{"kit": 31313, "steps": [{"text": [en, nb, ru, de], "parts": {"2780-0": 2}, "pictures": ["steps/01.png"]}]}`.
+  A `reader.json` beside the model is used without being named. Without one, checks 3, 5 and 6 are skipped.
+- `--sets`: `45544,45560`, `45544x2` and so on. Default: `kit` in the reader file.
+- `--library`: LDraw library ZIP. Default: `../ldraw-library.zip` beside this folder.
+- `--quick`: leaves out insertion and shared volume (a little over half the time).
+- `--json OUT`: every finding (the screen shows six per check).
+
+**Needs** Python with numpy, scipy and open3d for checks 1 to 3 (not python-fcl). Checks 4 to 7 need
+only the standard library; Pillow adds the blank and margin tests for pictures.
+
+**Result.** One line per check: OK, LOOK (judge it), FAULT (repair it) or SKIP. Exit code 1 with a
+FAULT, else 2 if a check could not run, else 0. One process, one core: about a minute for 300 to 400
+parts. Part shapes are cached in the system temp folder (`EV3_CHECK_CACHE` moves it).
+
+## The checks
+
+| Check | FAULT | LOOK |
+|---|---|---|
+| 1 joints | pin or axle in no hole, round end in a cross hole, pin through plastic, crooked or overlapping holes, floating parts, an axle through the wall of a straight joiner (59443, 6538), shared volume from 700 LDU³ | a beam or panel held on one pin line, the EV3 only clashing with one battery, flexible parts |
+| 2 insertion | a new part has no straight way to its place | only while earlier steps are loose, only if built apart, only with the rechargeable battery, tilted or flexible parts (often false) |
+| 3 hole names | | "holes 3 and 5" in the English text fits no beam joined in that step |
+| 4 counts | a part twice in one place, parts box differs from the model, sets do not hold the parts | only colour or mould differs, at most two pins short, set list incomplete (45560) |
+| 5 texts | a language missing | more than 3 sentences or 45 words in a step, a sentence over 25 words, numbers, sentence counts or left/right differ between languages, "optional", "original"/source words, work notes, robot numbers, a part named that the model does not yet have |
+| 6 pictures | step without picture, file missing, empty, unreadable or blank | under 700 or over 6000 px, over 25 % empty margin, same picture twice, unused files |
+| 7 step size | | more than 8 new parts, a repeated pin counted once and track links not at all |
+
+Documented joint exceptions are read from `joint-exceptions.json` two folders above the model folder
+(the CAD tree layout). They name parts by number, so adding a part line above them shifts them.
+
+## What it cannot see
+
+- **Pictures:** whether they show the step, the right side, the new parts or the arrows.
+- **Texts:** whether they are true, clear and well translated. Sentences stand in for "actions".
+  Left/right is compared between languages, not with the model. Parts names are checked in English
+  only, and only for lengths, colours and tooth counts.
+- **Insertion:** straight lines, one step at a time, with at most one change of direction. No turning
+  a part in, bending or wiggling. When a finished unit is put on the model, that move is not checked.
+- **Units built apart:** a step is excused if its parts go in on a unit that starts at a text such as
+  "on the table" or "Build the ..." (up to 15 steps back). It does not know when the unit was joined to
+  the robot. The summary lists these steps: check them.
+- **Joints:** friction, strength, stiffness, gear mesh, moving parts colliding, cables, balance, and
+  whether the robot works. An axle in a cross hole at the wrong angle is not found.
+- **Counts:** colours against the sets; cables. The set lists are partly read by eye.
+- A wrong part that fits just as well, and anything that differs from the original manual.
+
+## Files
+
+`routine.py` command and report. `geometry.py` checks 1 to 3, `guidefiles.py` checks 4 to 7. The rest
+is reused: `connections.py` (the CAD tree's joint checker), `pull.py`, `holetext.py` (from
+`step-drawings`), `joints.py`, `insert.py`, `insert2.py`, `audit_geometry.py`, `lib.py`, `vox.py`,
+`count_guide.py` and `sets.json` (from `guide-sets/tool`, with the beacon 72156 and the tube alias
+75535 = 62462 added).

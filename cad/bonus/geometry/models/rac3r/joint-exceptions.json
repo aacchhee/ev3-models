@@ -1,0 +1,11 @@
+[
+  {
+    "model": "rac3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      60,
+      41
+    ],
+    "reason": "The 9L steering axle runs through the round centre hole of the 3L double pin 87082 on RAC3R PDF page 8, printed step 13. The meshes share no volume. The flagged pin centreline crosses this empty hole."
+  }
+]

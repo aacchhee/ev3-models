@@ -1,0 +1,9 @@
+# MR B3AM
+
+Red · incomplete steps
+
+Source · [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf)
+
+[Python profiles](profile.json) · `mr-b3am`
+
+[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bmr-b3am%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/mr-b3am)

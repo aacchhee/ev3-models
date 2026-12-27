@@ -1,0 +1,13 @@
+# Compact Bot
+
+Illustrated
+
+[LDraw model](../../cad/lessons/geometry/models/compact-bot/model.ldr)
+
+[Build notes](../../cad/lessons/geometry/models/compact-bot/BUILD.md)
+
+Source · [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf)
+
+[Python profiles](profile.json) · `compact-bot`
+
+[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bcompact-bot%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/compact-bot)

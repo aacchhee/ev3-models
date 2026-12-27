@@ -1,0 +1,8 @@
+{
+  "name": "PLOTT3R",
+  "api": [
+    "plott3r"
+  ],
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/plott3r/model.ldr"
+}

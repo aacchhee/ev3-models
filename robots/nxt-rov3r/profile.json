@@ -1,0 +1,27 @@
+{
+  "id": "nxt-rov3r",
+  "group": "EV3Lessons",
+  "author": "Ahmad Sahar",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "nxt-rov3r",
+      "name": "NXT Rov3r",
+      "kit": "NXT+EV3",
+      "lesson": "nxt-rov3r",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "2": "touch",
+        "A": "large"
+      },
+      "optional": "A",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

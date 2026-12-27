@@ -1,0 +1,579 @@
+0 BOBB3E | LEGO MINDSTORMS EV3 31313 | static review
+0 Name: model.ldr
+0 // Design by Kenneth R. Madsen
+0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf
+0 // PDF SHA256 8342770709d5a5b17e7bee04adc6821bbfecb1b65b2b8de510fe888ca45131ff
+0 // See CREDITS.md for scope and inferences.
+0 // 1 | PDF 2-2 | Lay both motors on their backs, sockets to the rear. Put the small grey frame between their feet. Push the long blue pins in from outside, long end first.
+1 15 -60 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 60 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 71 0 0 -160 0 0 -1 0 1 0 1 0 0 64179.dat
+1 1 -80 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -80 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 80 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 80 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // 2 | PDF 3-3 | Turn the model over. Push two long blue pins into each T beam, short end first. Fit the T beams from the middle, one after the other (small picture). Press the red blocks with their black pins on from behind, cross holes at the top.
+1 0 40 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
+1 1 60 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 60 -60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -40 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
+1 1 -60 -60 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -60 -60 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 4 -40 -120 -220 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 -40 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 40 -120 -220 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 40 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // 3 | PDF 4-4 | Build the right track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.
+1 0 120 0 -140 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 130 0 -260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 120 0 -220 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 120 0 -100 1 0 0 0 1 0 0 0 1 6558.dat
+1 72 90 0 0 1 0 0 0 1 0 0 0 1 87083.dat
+1 0 100 0 0 0 0 1 0 1 0 -1 0 0 32270.dat
+0 STEP
+0 // 4 | PDF 5-5 | Push the axle end of the blue axle pin into the cross hole at the end of the bent beam. Set this end right behind the 5-hole beam, so that the bend points up at the rear. The rear 3-hole beam sticks out one hole.
+1 0 140 0 -40 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 140 0 -280 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 140 0 -160 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 100 0 -140 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 100 0 -360 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 1 110 0 -200 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // 5 | PDF 6-6 | Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.
+1 0 100 0 -40 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 32269.dat
+1 72 147 0 -40 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 32209.dat
+1 0 160 0 -40 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 56145.dat
+1 14 185 0 -40 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 32123b.dat
+0 STEP
+0 // 6 | PDF 7-7 | Push the short end of the long blue pin into the middle of the large grey connector. Count the holes of the 7-hole beam from the front. The small connector goes into 2 and 3, the large one into 4 and 6.
+1 71 160 0 -180 0 0 1 1 0 0 0 1 0 48989.dat
+1 1 180 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
+0 STEP
+0 // 7 | PDF 8-8 | Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.
+1 0 150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
+1 0 160 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 56145.dat
+1 14 185 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 32123b.dat
+1 0 180 0 -160 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 190 0 -220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 0 -100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 8 | PDF 9-9 | The outer 15-hole beam sits one hole further back than the inner one. Press it onto all pins. Both rims must turn freely.
+1 0 200 0 -160 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // 9 | PDF 10-10 | Turn the motors around. Push the track onto the two blue motor pins and its axle into the cross hole of the red hub. If the axle does not go in, turn the hub a little.
+0 STEP
+0 // 10 | PDF 11-11 | Build the brace on the table. Count the holes of the 9-hole beam from the end with the grey connector: the long blue pins go through 6 and 7. All upright pins point up.
+1 0 100 20 -180 0 0 1 1 0 0 0 1 0 40490.dat
+1 71 40 20 -200 0 1 0 -1 0 0 0 0 1 48989.dat
+1 0 40 20 -220 0 0 1 1 0 0 0 1 0 32523.dat
+1 1 120 20 -180 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 140 20 -180 0 0 -1 0 1 0 1 0 0 6558.dat
+1 4 140 20 -160 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 160 10 -160 0 1 0 1 0 0 0 0 -1 43093.dat
+1 4 140 20 -200 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 160 10 -200 0 1 0 1 0 0 0 0 -1 43093.dat
+1 0 20 10 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 10 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // 11 | PDF 11-11 | Look at the model from below. Press the brace on from below. The black pins go into the grey frame, the blue ones into the large grey connector of the track.
+0 STEP
+0 // 12 | PDF 12-12 | Build the ladder on the table. The hollow bushes of the red pins go over the axle ends. Push everything together without a gap, the long arms of the L beams point up.
+1 4 0 0 -260 0 0 -1 0 1 0 1 0 0 32034.dat
+1 4 0 0 -300 0 0 -1 0 1 0 1 0 0 32034.dat
+1 71 -40 0 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -40 0 -300 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -40 0 -280 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 -80 0 -260 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 -80 0 -300 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 0 -80 -80 -300 0 1 0 0 0 1 1 0 0 32526.dat
+1 71 40 0 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 40 0 -300 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 40 0 -280 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 80 0 -260 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 80 0 -300 1 0 0 0 1 0 0 0 1 32054.dat
+1 0 80 -80 -300 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // 13 | PDF 12-12 | Turn the model upright with its rear towards you. Push the two right pins of the ladder into the right track. The L beams stand at the rear.
+0 STEP
+0 // 14 | PDF 13-13 | Build the left track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.
+1 0 -120 0 -140 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -130 0 -260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -120 0 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -120 0 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 72 -90 0 0 -1 0 0 0 1 0 0 0 -1 87083.dat
+1 0 -100 0 0 0 0 -1 0 1 0 1 0 0 32270.dat
+0 STEP
+0 // 15 | PDF 14-14 | Push the axle end of the blue axle pin into the cross hole at the end of the bent beam. Set this end right behind the 5-hole beam, so that the bend points up at the rear. The rear 3-hole beam sticks out one hole.
+1 0 -140 0 -40 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -140 0 -280 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -140 0 -160 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 -100 0 -140 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 -100 0 -360 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 1 -110 0 -200 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // 16 | PDF 15-15 | Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.
+1 0 -100 0 -40 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 32269.dat
+1 72 -147 0 -40 -1 0 0 0 0.987688 0.156434 0 0.156434 -0.987688 32209.dat
+1 0 -160 0 -40 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 56145.dat
+1 14 -185 0 -40 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 32123b.dat
+0 STEP
+0 // 17 | PDF 16-16 | Push the short end of the long blue pin into the middle of the large grey connector. Count the holes of the 7-hole beam from the front. The small connector goes into 2 and 3, the large one into 4 and 6.
+1 71 -160 0 -180 0 0 1 1 0 0 0 1 0 48989.dat
+1 1 -180 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 -160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
+0 STEP
+0 // 18 | PDF 17-17 | Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.
+1 0 -150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
+1 0 -160 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 56145.dat
+1 14 -185 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 32123b.dat
+1 0 -180 0 -160 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 -190 0 -220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -190 0 -100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 19 | PDF 18-18 | The outer 15-hole beam sits one hole further back than the inner one. Press it onto all pins. Both rims must turn freely.
+1 0 -200 0 -160 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // 20 | PDF 19-19 | Turn the model around. Push the left track onto the two blue motor pins and the two red pins of the ladder. The axle goes into the cross hole of the red hub.
+0 STEP
+0 // 21 | PDF 20-20 | Build the second brace as a mirror image of the first. The long blue pins go through holes 6 and 7 again, counted from the grey connector.
+1 0 -100 20 -180 0 0 1 1 0 0 0 1 0 40490.dat
+1 71 -40 20 -200 0 1 0 -1 0 0 0 0 1 48989.dat
+1 0 -40 20 -220 0 0 1 1 0 0 0 1 0 32523.dat
+1 1 -120 20 -180 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -140 20 -180 0 0 -1 0 1 0 1 0 0 6558.dat
+1 4 -140 20 -160 0 1 0 -1 0 0 0 0 1 42003.dat
+1 1 -160 10 -160 0 1 0 1 0 0 0 0 -1 43093.dat
+1 4 -140 20 -200 0 1 0 -1 0 0 0 0 1 42003.dat
+1 1 -160 10 -200 0 1 0 1 0 0 0 0 -1 43093.dat
+1 0 -20 10 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -60 10 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // 22 | PDF 20-20 | Look at the model from below. Press the second brace onto the left side in the same way.
+0 STEP
+0 // 23 | PDF 21-21 | Turn the model upright. Stretch one belt around both rims on each side, each belt is a single piece. Roll it by hand, its teeth must stay in the middle of the rims.
+1 256 -160 0 -50 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -70 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -90 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -110 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -130 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -150 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -170 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -190 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -210 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -230 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -250 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -270 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 -160 0 -280 0 0 -1 0 1 0 1 0 0 53992k02.dat
+1 256 -160 0 -280 0 0 -1 -0.5 0.866025 0 0.866025 0.5 0 53992k02.dat
+1 256 -160 0 -280 0 0 -1 -0.866025 0.5 0 0.5 0.866025 0 53992k02.dat
+1 256 -160 0 -280 0 0 -1 -1 0 0 0 1 0 53992k02.dat
+1 256 -160 0 -280 0 0 -1 -0.866025 -0.5 0 -0.5 0.866025 0 53992k02.dat
+1 256 -160 0 -280 0 0 -1 -0.5 -0.866025 0 -0.866025 0.5 0 53992k02.dat
+1 256 -160 0 -50 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -70 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -90 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -110 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -130 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -150 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -170 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -190 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -210 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -230 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -250 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -270 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 -160 0 -40 0 0 -1 0 -1 0 -1 0 0 53992k02.dat
+1 256 -160 0 -40 0 0 -1 0.5 -0.866025 0 -0.866025 -0.5 0 53992k02.dat
+1 256 -160 0 -40 0 0 -1 0.866025 -0.5 0 -0.5 -0.866025 0 53992k02.dat
+1 256 -160 0 -40 0 0 -1 1 0 0 0 -1 0 53992k02.dat
+1 256 -160 0 -40 0 0 -1 0.866025 0.5 0 0.5 -0.866025 0 53992k02.dat
+1 256 -160 0 -40 0 0 -1 0.5 0.866025 0 0.866025 -0.5 0 53992k02.dat
+1 256 160 0 -50 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -70 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -90 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -110 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -130 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -150 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -170 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -190 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -210 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -230 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -250 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -270 0 0 -1 0 1 0 1 0 0 53992k01.dat
+1 256 160 0 -280 0 0 -1 0 1 0 1 0 0 53992k02.dat
+1 256 160 0 -280 0 0 -1 -0.5 0.866025 0 0.866025 0.5 0 53992k02.dat
+1 256 160 0 -280 0 0 -1 -0.866025 0.5 0 0.5 0.866025 0 53992k02.dat
+1 256 160 0 -280 0 0 -1 -1 0 0 0 1 0 53992k02.dat
+1 256 160 0 -280 0 0 -1 -0.866025 -0.5 0 -0.5 0.866025 0 53992k02.dat
+1 256 160 0 -280 0 0 -1 -0.5 -0.866025 0 -0.866025 0.5 0 53992k02.dat
+1 256 160 0 -50 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -70 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -90 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -110 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -130 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -150 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -170 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -190 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -210 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -230 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -250 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -270 0 0 -1 0 -1 0 -1 0 0 53992k01.dat
+1 256 160 0 -40 0 0 -1 0 -1 0 -1 0 0 53992k02.dat
+1 256 160 0 -40 0 0 -1 0.5 -0.866025 0 -0.866025 -0.5 0 53992k02.dat
+1 256 160 0 -40 0 0 -1 0.866025 -0.5 0 -0.5 -0.866025 0 53992k02.dat
+1 256 160 0 -40 0 0 -1 1 0 0 0 -1 0 53992k02.dat
+1 256 160 0 -40 0 0 -1 0.866025 0.5 0 0.5 -0.866025 0 53992k02.dat
+1 256 160 0 -40 0 0 -1 0.5 0.866025 0 0.866025 -0.5 0 53992k02.dat
+0 STEP
+0 // 24 | PDF 22-22 | Build the right tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the long blue pins into holes 1 and 3 from the top, long end first. The blue axle pin goes into the cross hole at the bottom.
+1 0 80 -140 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 1 80 -200 -220 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 80 -160 -220 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 70 -200 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 70 -140 -220 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // 25 | PDF 23-23 | Both inner beams point to the rear. Push the grey pin into the middle hole of the other 5-hole beam. Set this beam upright on the blue pins with holes 2 and 4, the top hole stays free.
+1 0 60 -200 -260 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 60 -120 -300 0 1 0 -1 0 0 0 0 1 32526.dat
+1 0 100 -180 -220 0 1 0 0 0 1 1 0 0 32316.dat
+1 71 110 -180 -220 1 0 0 0 1 0 0 0 1 3673.dat
+0 STEP
+0 // 26 | PDF 24-24 | Count the holes of the 9-hole beam from the top and push black pins into 2, 3, 4 and 8 from inside. Press the beam upright onto the rear ends of both inner beams. The two upper pins stay free.
+1 0 80 -180 -300 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 70 -240 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -220 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -200 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 27 | PDF 25-25 | Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+1 0 100 -220 -300 0 1 0 0 0 -1 -1 0 0 32009.dat
+1 0 90 -180 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 90 -60 -300 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 110 -140 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 100 -100 -300 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 4 60 -240 -300 0 0 -1 0 1 0 1 0 0 42003.dat
+1 1 60 -260 -310 0 0 -1 0 1 0 1 0 0 43093.dat
+0 STEP
+0 // 28 | PDF 26-26 | Turn the model around, rear towards you. Push the right tower from outside onto the upright L beam of the ladder. Its two lowest pins go into the two upper holes of the L beam.
+0 STEP
+0 // 29 | PDF 27-27 | Turn the model around. Press the small red block with its black pin onto the right motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.
+1 4 80 -120 -220 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 80 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 28 61 -120 -220 1 0 0 0 1 0 0 0 1 6587.dat
+0 STEP
+0 // 30 | PDF 28-28 | Build the left tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the long blue pins into holes 1 and 3 from the top, long end first. The blue axle pin goes into the cross hole at the bottom.
+1 0 -80 -140 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 1 -80 -200 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -80 -160 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -70 -200 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -70 -140 -220 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // 31 | PDF 29-29 | Both inner beams point to the rear. Push the grey pin into the middle hole of the other 5-hole beam. Set this beam upright on the blue pins with holes 2 and 4, the top hole stays free.
+1 0 -60 -200 -260 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 -60 -120 -300 0 1 0 -1 0 0 0 0 1 32526.dat
+1 0 -100 -180 -220 0 1 0 0 0 1 1 0 0 32316.dat
+1 71 -110 -180 -220 -1 0 0 0 1 0 0 0 -1 3673.dat
+0 STEP
+0 // 32 | PDF 30-30 | Count the holes of the 9-hole beam from the top and push black pins into 2, 3, 4 and 8 from inside. Press the beam upright onto the rear ends of both inner beams. The two upper pins stay free.
+1 0 -80 -180 -300 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 -70 -240 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -220 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -200 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 33 | PDF 31-31 | Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+1 0 -100 -220 -300 0 1 0 0 0 -1 -1 0 0 32009.dat
+1 0 -90 -180 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -80 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -90 -60 -300 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -110 -140 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 -100 -300 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 -60 -240 -300 0 0 -1 0 1 0 1 0 0 42003.dat
+1 1 -60 -260 -310 0 0 -1 0 1 0 1 0 0 43093.dat
+0 STEP
+0 // 34 | PDF 32-32 | Turn the model around, left side towards you. Push the left tower from outside onto the other L beam of the ladder in the same way.
+0 STEP
+0 // 35 | PDF 33-33 | Press the small red block with its black pin onto the left motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.
+1 4 -80 -120 -220 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 -80 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 28 -61 -120 -220 -1 0 0 0 1 0 0 0 -1 6587.dat
+0 STEP
+0 // 36 | PDF 34-34 | Turn the rear of the model towards you. Plug a 25 cm lead into each drive motor and lead it up between the towers. Seen from the rear, the left lead goes to port B later and the right one to port C.
+0 STEP
+0 // 37 | PDF 35-35 | Lay a third 25 cm lead from the top between the towers and out at the front between the motors. It joins port A and the lift motor. Lay a fourth one from below up behind the motors, for port 4 and the infrared sensor.
+0 STEP
+0 // 38 | PDF 36-36 | Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.
+1 15 0 -140 -400 1 0 0 0 0 -1 0 1 0 95646.dat
+0 STEP
+0 // 39 | PDF 37-37 | The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture), the sensor lead into 4 at the bottom.
+1 4 -100 -60 -360 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -100 -220 -360 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 100 -60 -360 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 100 -220 -360 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // 40 | PDF 38-38 | Push two black pins into each long white panel. Press the panels onto the sides of the EV3, points up and smooth sides out. The two panels are mirror images.
+1 15 -100 -20 -400 0 1 0 0 0 -1 -1 0 0 64681.dat
+1 0 -90 -60 -400 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -100 -400 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 100 -20 -400 0 -1 0 0 0 -1 1 0 0 64393.dat
+1 0 90 -60 -400 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -100 -400 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 41 | PDF 39-39 | Turn the model around, right side towards you. Press the grey connector between the 3-hole beam and the long white panel first. Then push the unit from outside onto the black pin and the long blue pin of the tower.
+1 71 120 -120 -300 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 120 -120 -320 1 0 0 0 0 1 0 -1 0 32523.dat
+1 15 120 -60 -280 -1 0 0 0 0 -1 0 -1 0 64393.dat
+0 STEP
+0 // 42 | PDF 40-40 | Turn the model around, left side towards you. Build the same unit as a mirror image and push it onto the left tower.
+1 71 -120 -120 -300 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 -120 -120 -320 1 0 0 0 0 1 0 -1 0 32523.dat
+1 15 -120 -60 -280 -1 0 0 0 0 -1 0 -1 0 64681.dat
+0 STEP
+0 // 43 | PDF 41-41 | Build the lift unit on the table. Hold the black gear and the grey sleeve side by side inside the long frame. Push the 7L axle in from the sleeve side until it sticks out the same length on both sides.
+1 71 0 -220 -220 1 0 0 0 0.8 0.6 0 -0.6 0.8 64178.dat
+1 0 -20 -220 -220 0 0 1 0 1 0 -1 0 0 32498.dat
+1 71 10 -220 -220 1 0 0 0 0.8 0.6 0 -0.6 0.8 62462.dat
+1 71 0 -220 -220 1 0 0 0 1 0 0 0 1 44294.dat
+0 STEP
+0 // 44 | PDF 42-42 | Hold the small tan gear inside the frame, its flat side against the crossbar. Push the tan axle through both, long ribbed end first. Push the red joiners halfway onto the long axle. Turn this axle by hand, the small gear must follow without skipping.
+1 4 -70 -220 -220 0 0 -1 0 1 0 1 0 0 59443.dat
+1 4 70 -220 -220 0 0 1 0 1 0 -1 0 0 59443.dat
+1 19 0 -191.8 -182.4 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 6589.dat
+1 19 0 -190 -180 0 0 -1 0.6 0.8 0 0.8 -0.6 0 99008.dat
+0 STEP
+0 // 45 | PDF 43-43 | Count the holes in the sides of the frame from the motor end. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.
+1 0 -50 -196 -188 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 1 -60 -160 -140 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 6558.dat
+1 0 50 -196 -188 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 1 60 -160 -140 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 0 -20 -178 -164 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
+1 0 20 -178 -164 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
+0 STEP
+0 // 46 | PDF 44-44 | Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (small picture). Then push the red pins through the blocks into the motor.
+1 15 0 -178 -164 1 0 0 0 0.8 0.6 0 -0.6 0.8 99455.dat
+1 4 -40 -168 -184 0 0 1 0.8 0.6 0 -0.6 0.8 0 6536.dat
+1 1 -40 -176 -178 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
+1 4 40 -168 -184 0 0 1 0.8 0.6 0 -0.6 0.8 0 6536.dat
+1 1 40 -176 -178 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
+1 4 -40 -156 -168 1 0 0 0 0.8 0.6 0 -0.6 0.8 32054.dat
+1 4 40 -156 -168 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 32054.dat
+0 STEP
+0 // 47 | PDF 45-45 | Push two blue axle pins into each red cross block, axle end first, one to each side. The inner pin goes into the motor lug, the outer one points outwards.
+1 4 -40 -120 -120 1 0 0 0 0.8 0.6 0 -0.6 0.8 32184.dat
+1 1 -30 -104 -132 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 43093.dat
+1 1 -50 -136 -108 1 0 0 0 0.8 0.6 0 -0.6 0.8 43093.dat
+1 4 40 -120 -120 1 0 0 0 0.8 0.6 0 -0.6 0.8 32184.dat
+1 1 30 -104 -132 1 0 0 0 0.8 0.6 0 -0.6 0.8 43093.dat
+1 1 50 -136 -108 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 43093.dat
+0 STEP
+0 // 48 | PDF 46-46 | Count the holes of each 11-hole beam from the gear end. Push black pins into holes 5 and 7, pointing outwards. The beam goes onto the pins of the unit with holes 1, 4 and 6.
+1 4 -60 -136 -108 0 1 0 -0.8 0 0.6 0.6 0 0.8 32525.dat
+1 0 -70 -148 -124 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 -70 -124 -92 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 4 60 -136 -108 0 1 0 -0.8 0 0.6 0.6 0 0.8 32525.dat
+1 0 70 -148 -124 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 70 -124 -92 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+0 STEP
+0 // 49 | PDF 47-47 | Turn the unit back over. Push a blue axle pin into each red cross block, axle end first, so that it points up. Fit the blocks onto the long blue pin and the black pin beside it.
+1 4 -80 -148 -124 0 0 1 -0.8 -0.6 0 0.6 -0.8 0 42003.dat
+1 1 -80 -144 -102 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
+1 4 80 -148 -124 0 0 1 -0.8 -0.6 0 0.6 -0.8 0 42003.dat
+1 1 80 -144 -102 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
+0 STEP
+0 // 50 | PDF 48-48 | Fit the two small red blocks with their blue axle pins onto the last black pins. All four blue pins point up. They carry the side panels later.
+1 4 -80 -112 -76 0 0 1 -0.8 -0.6 0 0.6 -0.8 0 6536.dat
+1 1 -80 -120 -70 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
+1 4 80 -112 -76 0 0 1 -0.8 -0.6 0 0.6 -0.8 0 6536.dat
+1 1 80 -120 -70 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
+0 STEP
+0 // 51 | PDF 49-49 | Build the cover on the table. Count the holes of the bent beam from its cross hole at the straight end. The grey axle goes through 1, the long blue pin through 5. Both stick out one hole's width on each side.
+1 0 0 -292 -216 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 32009.dat
+1 1 0 -244 -152 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 71 0 -196 -88 1 0 0 0 0.8 0.6 0 -0.6 0.8 4519.dat
+0 STEP
+0 // 52 | PDF 50-50 | The two left shells have the same shape. Join them with two black pins in the two upper holes at the end of the rear shell. Push two more black pins into the rear shell from below.
+1 15 -40 -200 -160 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 64683.dat
+1 0 -20 -226 -128 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
+1 0 -20 -210 -140 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
+1 0 -40 -240 -230 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 2780.dat
+1 0 -40 -216 -198 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 2780.dat
+1 15 -20 -220 -120 0 1 0 -0.8 0 0.6 0.6 0 0.8 64683.dat
+0 STEP
+0 // 53 | PDF 50-50 | Slide the pair onto the left side of the beam. The blue pin and the grey axle go into its holes.
+0 STEP
+0 // 54 | PDF 51-51 | Push the grey axle through the cross hole at the end of the small L beam. Push the long blue pin through the hole next to it. Slide the beam into the shells, short arm down. The two axles sit side by side.
+1 0 0 -184 -72 0 -1 0 0.8 0 0.6 -0.6 0 0.8 32140.dat
+1 1 0 -172 -56 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 71 0 -184 -72 1 0 0 0 0.8 0.6 0 -0.6 0.8 4519.dat
+0 STEP
+0 // 55 | PDF 52-52 | Join the two right shells as a mirror image of the left ones.
+1 15 40 -200 -160 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 64391.dat
+1 0 20 -226 -128 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
+1 0 20 -210 -140 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
+1 0 40 -240 -230 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 2780.dat
+1 0 40 -216 -198 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 2780.dat
+1 15 20 -220 -120 0 -1 0 0.8 0 0.6 -0.6 0 0.8 64391.dat
+0 STEP
+0 // 56 | PDF 52-52 | Slide the pair on from the right. Press both sides together until no gap is left.
+0 STEP
+0 // 57 | PDF 53-53 | Press the cover onto the lift unit. Its four black pins go into the frame beside the large gear. The bent end of the long beam points to the rear, away from the motor.
+0 STEP
+0 // 58 | PDF 54-54 | Build the left panel first. Push the black ball pin into the middle hole of its end. Push the blue axle pin into the tooth, axle end first, then into the outer lower hole at the corner. Turn the tooth inwards over the end.
+1 15 -80 -104 -32 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 64681.dat
+1 0 -60 -114 -12 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 6628.dat
+1 1 -80 -98 -24 0 -0.34202 -0.939693 0.6 0.751754 -0.273616 0.8 -0.563816 0.205212 43093.dat
+1 15 -80 -92 -16 0.939693 0 -0.34202 0.273616 -0.6 0.751754 -0.205212 -0.8 -0.563816 41669.dat
+0 STEP
+0 // 59 | PDF 55-55 | Build the right panel as a mirror image and press it down onto the other two blue pins. Both teeth lean inwards.
+1 15 80 -104 -32 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 64393.dat
+1 0 60 -114 -12 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 6628.dat
+1 1 80 -98 -24 0 0.34202 -0.939693 0.6 0.751754 0.273616 0.8 -0.563816 -0.205212 43093.dat
+1 15 80 -92 -16 0.939693 0 0.34202 -0.273616 -0.6 0.751754 0.205212 -0.8 -0.563816 41669.dat
+0 STEP
+0 // 60 | PDF 56-56 | Build the head on the table. Stand the small L beam on its short arm. The grey axle goes through the cross hole at the top, the long blue pin through the third hole from the top. Both stick out one hole's width on each side.
+1 0 0 -316 -248 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32140.dat
+1 71 0 -316 -248 1 0 0 0 0.8 0.6 0 -0.6 0.8 4519.dat
+1 1 0 -284 -272 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+0 STEP
+0 // 61 | PDF 57-57 | Push the grey axle through the cross hole in the foot of the infrared sensor, the long blue pin through the round hole. Press a bent beam onto the left side of the L beam, bent end at the top and forward. Push the sensor into the bent end, looking forward.
+1 0 -20 -268 -284 0 -1 0 0.6 0 -0.8 0.8 0 0.6 32271.dat
+1 15 0 -364 -212 -1 0 0 0 1 0 0 0 -1 95654.dat
+1 71 0 -364 -212 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 0 -364 -192 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // 62 | PDF 58-58 | Press the second bent beam onto the right side. It holds the L beam and the sensor together.
+1 0 20 -268 -284 0 -1 0 0.6 0 -0.8 0.8 0 0.6 32271.dat
+0 STEP
+0 // 63 | PDF 59-59 | Look at the unit from behind and below. Stand the head in the rear end of the frame, the short arm of the L beam to the rear. Push the rear axle through the L beam with a red bush on each side. Push the front axle through both bent beams.
+1 4 -20 -280 -300 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
+1 4 20 -280 -300 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
+1 71 0 -280 -300 1 0 0 0 0.8 0.6 0 -0.6 0.8 32073.dat
+1 71 0 -268 -284 1 0 0 0 0.8 0.6 0 -0.6 0.8 32073.dat
+0 STEP
+0 // 64 | PDF 60-60 | Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams.
+0 STEP
+0 // 65 | PDF 60-60 | Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture).
+1 71 -100 -220 -220 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 -60 -100 -60 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 100 -220 -220 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 60 -100 -60 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // 66 | PDF 61-61 | Press a T beam onto the three blue pins on each side, stem up. Keep both leads clear of the gears.
+1 0 -80 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
+1 0 80 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
+0 STEP
+0 // 67 | PDF 62-62 | Build the small right panel. Push the blue axle pin into the grey connector, axle end first. Push two black pins into the connector and press the white panel onto them.
+1 71 40 -404 -212 0 0.707107 0.707107 0 -0.707107 0.707107 1 0 0 63869.dat
+1 1 40 -404 -202 0 0.707107 0.707107 0 0.707107 -0.707107 -1 0 0 43093.dat
+1 0 47.071068 -425.213203 -232 0.707107 0.707107 0 0.707107 -0.707107 0 0 0 -1 2780.dat
+1 0 47.071068 -425.213203 -192 0.707107 0.707107 0 0.707107 -0.707107 0 0 0 -1 2780.dat
+1 15 40 -432.284271 -212 0.707107 -0.707107 0 0.707107 0.707107 0 0 0 1 61071.dat
+0 STEP
+0 // 68 | PDF 62-62 | Turn the model around, screen towards you. Push the blue pin from behind into the hole on the right of the sensor. Then turn the panel 45° inwards over the sensor.
+0 STEP
+0 // 69 | PDF 63-63 | Build the small left panel as a mirror image.
+1 71 -40 -404 -212 0 -0.707107 -0.707107 0 -0.707107 0.707107 -1 0 0 63869.dat
+1 1 -40 -404 -202 0 -0.707107 0.707107 0 0.707107 0.707107 -1 0 0 43093.dat
+1 0 -47.071068 -425.213203 -232 -0.707107 0.707107 0 0.707107 0.707107 0 0 0 -1 2780.dat
+1 0 -47.071068 -425.213203 -192 -0.707107 0.707107 0 0.707107 0.707107 0 0 0 -1 2780.dat
+1 15 -40 -432.284271 -212 0.707107 0.707107 0 -0.707107 0.707107 0 0 0 1 61070.dat
+0 STEP
+0 // 70 | PDF 63-63 | Turn the model a little. Fit the left panel in the same way and turn it 45° inwards. Both lenses at the front stay clear.
+0 STEP
+0 // 71 | PDF 64-64 | Turn the model around, right side towards you. Join the 13-hole and the 5-hole beam with two black pins so that they overlap by two holes. Push the last hole of the 5-hole beam onto the grey pin of the right tower.
+1 0 100 -180 -40 0 1 0 -1 0 0 0 0 1 41239.dat
+1 0 110 -180 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -180 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 120 -180 -180 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // 72 | PDF 65-65 | Join the bent beam and the other 13-hole beam with two black pins so that they overlap by four holes. Push the cross hole at the rear onto the grey lift axle. Both 13-hole beams must lie parallel.
+1 0 100 -220 -40 0 1 0 -1 0 0 0 0 1 41239.dat
+1 0 110 -220 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -220 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 120 -220 -220 0 -1 0 1 0 0 0 0 1 32271.dat
+0 STEP
+0 // 73 | PDF 66-66 | Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first.
+1 0 -60 -200 80 0 1 0 0 0 1 1 0 0 32524.dat
+1 1 -60 -240 80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -60 -200 80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -60 -160 80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -70 -260 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 19 -80 -220 80 -1 0 0 0 1 0 0 0 -1 32556.dat
+1 19 -80 -180 80 -1 0 0 0 1 0 0 0 -1 32556.dat
+1 0 -80 -240 80 0 1 0 0 0 1 1 0 0 32523.dat
+1 0 -80 -200 80 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // 74 | PDF 66-66 | Stand the second small grey frame on end. Push the three blue pins of the side into the three side holes of the frame. The foot of the L beam points forward.
+1 71 0 -200 80 1 0 0 0 0 1 0 -1 0 64179.dat
+0 STEP
+0 // 75 | PDF 67-67 | Build the right side as a mirror image. The pins go into the same holes.
+1 0 60 -200 80 0 1 0 0 0 1 1 0 0 32524.dat
+1 1 60 -240 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 60 -200 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 60 -160 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 70 -260 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 19 80 -220 80 1 0 0 0 1 0 0 0 1 32556.dat
+1 19 80 -180 80 1 0 0 0 1 0 0 0 1 32556.dat
+1 0 80 -240 80 0 1 0 0 0 1 1 0 0 32523.dat
+1 0 80 -200 80 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // 76 | PDF 67-67 | Turn the carriage around. Push the right side into the frame. The tan pins point outwards on both sides, both feet point forward.
+0 STEP
+0 // 77 | PDF 68-68 | Build the left tine on the table. Count the holes of the 9-hole beam from one end, this end becomes the rear. Push black pins into 1, 2, 3 and 7, all from the same side.
+1 0 -100 -120 180 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 -90 -120 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 78 | PDF 68-68 | Push a blue axle pin into the cross hole of the 2-hole beam and a black pin into its round hole (small picture). Press the 5-hole beam onto the pins in 3 and 7. Push the 2-hole beam into holes 8 and 9, the blue pin into 8.
+1 0 -80 -120 240 0 1 0 -1 0 0 0 0 1 60483.dat
+1 1 -90 -120 240 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -90 -120 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -80 -120 180 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // 79 | PDF 68-68 | Build the right tine as a mirror image. Black pins go into holes 1, 2, 3 and 7 again, counted from the rear.
+1 0 100 -120 180 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 90 -120 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 80 | PDF 68-68 | Add both short beams as on the left tine. The 5-hole beam goes onto 3 and 7, the 2-hole beam into 8 and 9 with the blue pin in 8.
+1 0 80 -120 240 0 1 0 -1 0 0 0 0 1 60483.dat
+1 1 90 -120 240 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 90 -120 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 80 -120 180 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // 81 | PDF 68-68 | Push the two free pins of each tine from outside into the foot of the carriage. Both tines lie level.
+0 STEP
+0 // 82 | PDF 69-69 | Hold the carriage at the front of the model, tines forward. Push its two right tan pins into the front holes of the two right links.
+0 STEP
+0 // 83 | PDF 70-70 | Turn the model around, left side towards you. Join a 13-hole and a 5-hole beam as on the right, overlapping by two holes. Push the rear hole onto the grey pin of the left tower and the front hole onto the lower tan pin.
+1 0 -100 -180 -40 0 1 0 -1 0 0 0 0 1 41239.dat
+1 0 -110 -180 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -180 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -120 -180 -180 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // 84 | PDF 71-72 | Build the last link as on the right and push it onto the lift axle and the upper tan pin. From here the forks go about 30° down and 60° up. Stop before the carriage touches the red hubs or the links touch each other.
+1 0 -100 -220 -40 0 1 0 -1 0 0 0 0 1 41239.dat
+1 0 -110 -220 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -220 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -120 -220 -220 0 -1 0 1 0 0 0 0 1 32271.dat

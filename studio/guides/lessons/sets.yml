@@ -1,0 +1,34 @@
+# Which sets can build each guide, for the "Sets" filter. core = one 45544, home = one 31313, two = two sets,
+# more = three or more sets, a part no set has, or NXT parts. Robots we only link to are not counted.
+compact-bot: two
+cor3: core
+cyberbot: more
+discovery: core
+domabot: more
+driving-bas3: home
+droidbot-2: two
+droidbot-jr: home
+east3r-bunny: home
+endeavour: core
+enterprise: home
+flipper-sumo: home
+four-wheel-sumo: more
+homi3: home
+im-possible-too: more
+nxt-camp-bot: more
+nxt-driving-base: more
+nxt-rov3r: more
+nxtbot: more
+porter: two
+quadcopter: two
+rac3r: home
+roost3r: home
+sambot: more
+seesaw: more
+simple-sugo: more
+track3r: home
+triple-torque: two
+wytch3: home
+bobb3e: home
+robodoz3r: home
+plott3r: home

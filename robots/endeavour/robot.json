@@ -1,0 +1,8 @@
+{
+  "name": "Endeavour",
+  "api": [
+    "endeavour"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/endeavour/model.ldr"
+}

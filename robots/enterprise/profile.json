@@ -1,0 +1,69 @@
+{
+  "id": "enterprise",
+  "group": "EV3Lessons",
+  "author": "Seshan brothers",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "enterprise",
+      "name": "Enterprise",
+      "kit": 31313,
+      "lesson": "enterprise",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "2": "gyro",
+        "3": "color",
+        "4": "infrared"
+      },
+      "optional": "A1234",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "enterprise-range",
+      "name": "Enterprise range",
+      "kit": 31313,
+      "lesson": "enterprise-range",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "2": "gyro",
+        "3": "color",
+        "4": "infrared"
+      },
+      "optional": "A123",
+      "drive": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "enterprise-dual",
+      "name": "Enterprise dual",
+      "kit": 31313,
+      "lesson": "enterprise-dual",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "color",
+        "2": "gyro",
+        "3": "color",
+        "4": "infrared"
+      },
+      "optional": "A24",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

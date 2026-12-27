@@ -1,0 +1,26 @@
+{
+  "id": "bobb3e",
+  "group": "Robotsquare",
+  "author": "Kenneth R. Madsen",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "bobb3e",
+      "name": "BOBB3E",
+      "kit": 31313,
+      "lesson": "bobb3e",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "C",
+        "B"
+      ]
+    }
+  ]
+}

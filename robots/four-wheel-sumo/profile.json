@@ -1,0 +1,26 @@
+{
+  "id": "four-wheel-sumo",
+  "group": "EV3Lessons",
+  "author": "Sam Last",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/4WheelDriveSumoBot.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "four-wheel-sumo",
+      "name": "4WD Sumo Bot",
+      "kit": "NXT+EV3",
+      "lesson": "four-wheel-sumo",
+      "ports": {
+        "B": "motor",
+        "C": "motor",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

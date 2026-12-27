@@ -1,0 +1,23 @@
+{
+  "id": "spik3r",
+  "group": "LEGO",
+  "author": "LEGO",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "spik3r",
+      "name": "SPIK3R",
+      "kit": 31313,
+      "lesson": "scorpion",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "D": "large",
+        "4": "infrared",
+        "1": "touch"
+      },
+      "optional": ""
+    }
+  ]
+}

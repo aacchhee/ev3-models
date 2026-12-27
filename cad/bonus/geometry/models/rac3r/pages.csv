@@ -1,0 +1,93 @@
+step,page,parts_box,holes,note
+1,3,same,same,LEGO 1
+2,3,same,same,LEGO 2
+3,3,same,same,"LEGO 3, insets 1 and 2 in one step"
+4,3,same,same,"LEGO 3, unit goes in"
+5,4,same,same,LEGO 4
+6,4,same,same,"LEGO 5, insets 1 and 2 on the truck"
+7,5,same,same,LEGO 6
+8,5,same,same,"LEGO 7, inset 1"
+9,5,same,same,"LEGO 7, inset 2"
+10,5,same,same,"LEGO 7, inset 3"
+11,5,same,same,"LEGO 7, inset 4"
+12,5,same,same,"LEGO 7, unit goes in"
+13,6,same,same,LEGO 8
+14,6,same,same,LEGO 9
+15,7,same,same,LEGO 10
+16,7,same,same,LEGO 11
+17,8,same,same,LEGO 12
+18,8,same,same,LEGO 13
+19,9,same,same,"LEGO 14, inset 1. The three pins were upside down before this round. Their collar sits just above the lower T beam"
+20,9,same,same,"LEGO 14, inset 2"
+21,9,same,same,"LEGO 14, inset 3"
+22,9,same,same,"LEGO 14, unit goes in"
+23,10,same,same,LEGO 15
+24,10,same,same,"LEGO 16, inset and beam in one step"
+25,11,same,same,"LEGO 17, inset 1"
+26,11,same,same,"LEGO 17, inset 2. Pins wait 20 LDU further in"
+27,11,same,same,"LEGO 17, inset 3. Pins wait 20 LDU further in"
+28,11,same,same,"LEGO 17, unit goes in"
+29,11,same,same,"LEGO 17, green arrows. Own step, because the pins can only be pushed when the unit is on the truck"
+30,12,same,same,LEGO inset 1
+31,12,same,same,LEGO inset 2
+32,12,same,same,LEGO inset 3
+33,12,same,same,LEGO inset 4
+34,13,same,same,"LEGO 18, axle unit goes in"
+35,13,same,same,LEGO 19
+36,14,same,same,LEGO inset 1. Red pin waits 20 LDU further back
+37,14,same,same,LEGO inset 2
+38,14,same,same,LEGO inset 3
+39,14,same,same,LEGO inset 4
+40,14,same,same,LEGO inset 5
+41,15,same,same,"LEGO 20, unit goes in, then the red pin"
+42,16,same,same,LEGO inset 1. Red pin waits 20 LDU further back
+43,16,same,same,LEGO inset 2
+44,16,same,same,LEGO inset 3
+45,16,same,same,LEGO inset 4
+46,16,same,same,LEGO inset 5
+47,17,same,same,"LEGO 21, unit goes in, then the red pin"
+48,18,same,same,"LEGO 22, inset 1"
+49,18,same,same,"LEGO 22, inset 2"
+50,18,same,same,"LEGO 22, wheels go in"
+51,19,same,same,"LEGO 23, inset 1"
+52,19,same,same,"LEGO 23, inset 2"
+53,19,same,same,"LEGO 23, inset 3"
+54,19,same,same,"LEGO 23, inset 4"
+55,19,same,same,"LEGO 23, bumper goes in"
+56,20,same,same,LEGO 24. The second picture shows the way of the cable
+57,21,same,same,"LEGO 25, insets 1 and 2 in one step"
+58,21,same,same,"LEGO 25, unit goes in"
+59,21,same,same,"LEGO 26, inset and hub in one step"
+60,22,same,same,LEGO inset 1
+61,22,same,same,LEGO inset 2
+62,22,same,same,LEGO inset 3
+63,22,same,same,"LEGO inset 4, small insets 1 to 3 in one step"
+64,22,same,same,LEGO inset 4
+65,22,same,same,"LEGO inset 5, small insets for both mirrors in one step"
+66,22,same,same,LEGO inset 5
+67,23,same,same,LEGO inset 1
+68,23,same,same,LEGO inset 2
+69,23,same,same,"LEGO inset 3, small inset 1"
+70,23,same,same,"LEGO inset 3, small inset 2"
+71,23,same,same,LEGO inset 3. Its drawing also shows the ball pins
+72,23,same,same,LEGO inset 6. The booklet has no 4 and 5
+73,24,same,same,LEGO 27
+74,24,same,same,LEGO 28
+75,25,same,same,LEGO 29
+76,25,same,same,LEGO 30
+77,26,same,same,LEGO inset 1
+78,26,same,same,LEGO inset 2
+79,26,same,same,LEGO inset 3
+80,26,same,same,"LEGO inset 4, small insets 1 and 2 in one step"
+81,26,same,same,LEGO inset 4
+82,27,same,same,LEGO inset 5
+83,27,same,same,"LEGO inset 6, small insets 1 and 2 in one step"
+84,27,same,same,LEGO inset 6
+85,28,same,same,LEGO inset 7
+86,28,same,same,"LEGO inset 8, both small insets in one step"
+87,28,same,same,LEGO inset 8
+88,29,same,same,LEGO 31
+89,29,same,same,LEGO 32
+90,30,same,same,LEGO 33 (photo). The arrow shows the way of the cable
+91,31,same,same,LEGO 34 and 35 (photos) in one step
+92,32,same,same,LEGO 36 and 37 (photos) in one step

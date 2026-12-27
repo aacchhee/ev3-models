@@ -1,0 +1,12 @@
+{
+  "name": "TRACK3R",
+  "api": [
+    "track3r",
+    "track3r-ball",
+    "track3r-claw",
+    "track3r-hammer",
+    "track3r-spinner"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/track3r/model.ldr"
+}

@@ -1,0 +1,267 @@
+0 Seesaw - reconstructed reference assembly
+0 Name: model.ldr
+0 Author: Brick Studio, after Young-jun Yi, Funers / JUNA Studio
+0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.
+0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf
+0 See CREDITS.md for placement assumptions. +Y down.
+0 // Building order by Brick Studio, not by the original designer. Not built with real parts.
+0 // Step 1. Push four long blue pins, short end first, into the long arm of a grey bent beam: holes 2, 4, 6 and 7 from the end. Push two more into the short arm, in the two holes nearest the bend.
+1 71 -20 60 -440 0 1 0 0 0 1 1 0 0 32009.dat
+1 1 0 -80 -440 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -40 -440 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 0 -440 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 20 -440 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 -400 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 -380 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Step 2. Hold a large motor with the cable socket up. Push the two upper pins through the two holes in the front edge of the motor neck. The short arm of the beam points forwards.
+1 15 0 0 -500 1 0 0 0 0 1 0 -1 0 99550c01.dat
+1 4 0 0 -500 1 0 0 0 -0.207912 0.978148 0 -0.978148 -0.207912 99617c01.dat
+0 STEP
+0 // Step 3. Push the white bent beam onto the two lower motor pins, short arm up. Its long arm points backwards. Push the white 15-hole beam onto the other two pins with its third and fourth holes. The long end points forwards.
+1 15 0 60 -440 0 1 0 -1 0 0 0 0 1 32009.dat
+1 15 0 60 -300 0 -1 0 1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Step 4. Push the second grey bent beam onto all six pins. Press everything together until there are no gaps.
+1 71 20 60 -440 0 1 0 0 0 1 1 0 0 32009.dat
+0 STEP
+0 // Step 5. On each side of the motor, near the cable socket, there are three holes in a row. Push a black pin into the top and the bottom one.
+1 0 -30 -180 -500 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -140 -500 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -180 -500 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -140 -500 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 6. Press a grey 9-hole beam onto the two black pins on each side, with its first and third holes from the top. Push a grey pin into the fifth and the seventh hole of each beam, from the outside. The author's page shows hole 4. By our calculation the arm would then be about 2 mm too short.
+1 71 -40 -100 -500 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 -50 -100 -500 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -50 -60 -500 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 40 -100 -500 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 50 -100 -500 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 50 -60 -500 1 0 0 0 1 0 0 0 1 3673.dat
+0 STEP
+0 // Step 7. Push a blue axle pin into the centre of the red hub on each side, cross end first. Turn the hubs until one round hole points forwards. Push a long blue pin into that hole, short end first, on both sides.
+1 1 -30 0 -500 1 0 0 0 0.978148 0.207912 0 -0.207912 0.978148 43093.dat
+1 1 -40 4.158234 -480.437048 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 30 0 -500 -1 0 0 0 0.978148 -0.207912 0 -0.207912 -0.978148 43093.dat
+1 1 40 4.158234 -480.437048 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Step 8. Push a black pin into the fifth hole of a grey 7-hole beam. Push a grey pin into the seventh hole, from the same side. Make two of these.
+1 71 -40 12.474701 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
+1 71 -50 24.949403 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
+1 0 -50 16.632935 -421.748192 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 40 12.474701 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
+1 71 50 24.949403 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
+1 0 50 16.632935 -421.748192 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 10. Put the first hole of a 7-hole beam on the lower grey pin of the back beam. Push a grey pin into its last hole, from the outside. Do the same on the other side.
+1 71 -60 -47.525299 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
+1 71 -70 -35.050597 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 60 -47.525299 -441.311144 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32524.dat
+1 71 70 -35.050597 -382.622288 1 0 0 0 1 0 0 0 1 3673.dat
+0 STEP
+0 // Step 11. Push black pins into holes 1, 2, 4 and 7 of a 7-hole beam, all from the same side. Make two of these.
+1 71 -60 44.949403 -382.622288 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 -70 -15.050597 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 4.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 44.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 104.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 60 44.949403 -382.622288 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 70 -15.050597 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 4.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 44.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 104.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 13. Press a 5-hole beam onto the lower beam on each side, onto the long blue pin and the black pin. Holes 2 and 5 go on the pins. The back ends of the two beams are level.
+1 71 -60 8.316468 -460.874096 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32316.dat
+1 71 60 8.316468 -460.874096 0 -1 0 0.978148 0 0.207912 -0.207912 0 0.978148 32316.dat
+0 STEP
+0 // Step 14. Fit a 3-hole beam as a knee on each side. Its top hole goes on the grey pin of the upper beam, the other two on the two upper black pins.
+1 71 -80 -15.050597 -382.622288 0 1 0 0 0 1 1 0 0 32523.dat
+1 71 80 -15.050597 -382.622288 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Step 15. Push two black pins into the short arm of an L-beam: into the corner hole and the end hole. Press a 3-hole beam onto the pins. Build the second foot as a mirror image.
+1 71 -80 44.949403 -382.622288 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 -70 124.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 124.949403 -342.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -60 124.949403 -362.622288 0 -1 0 1 0 0 0 0 1 32523.dat
+1 71 80 44.949403 -382.622288 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 70 124.949403 -382.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 124.949403 -342.622288 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 60 124.949403 -362.622288 0 -1 0 1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Step 17. Push one long blue pin through hole 6 and one through hole 8 of the white beam, counted from the motor end. Both ends stick out equally far.
+1 1 0 60 -340 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 -300 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Step 18. Press an L-beam onto the two pins on each side. The long arm stands up, on the side of the motor.
+1 71 -20 -20 -340 0 1 0 0 0 1 1 0 0 32526.dat
+1 71 20 -20 -340 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // Step 19. Hold a grey bush between the two top holes. Push a 5L axle through both beams and the bush. Both ends stick out equally far.
+1 71 0 -20 -340 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 0 -20 -340 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Step 20. Push a red joiner onto each end of the axle. Push a blue axle pin into each joiner, cross end first.
+1 4 -50 -20 -340 0 0 1 0 1 0 -1 0 0 59443.dat
+1 1 -70 -20 -340 1 0 0 0 1 0 0 0 1 43093.dat
+1 4 50 -20 -340 0 0 1 0 1 0 -1 0 0 59443.dat
+1 1 70 -20 -340 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Step 21. Push the cross end of a tan axle pin into the cross hole of a small L-beam. Push the end hole of a 7-hole beam onto the round end of the pin. Build the second arm as a mirror image.
+1 71 -60 -81.926095 -442.786942 0 -1 0 0.953551 0 0.301232 -0.301232 0 0.953551 32524.dat
+1 19 -70 -63.8523 -385.57385 -1 0 0 0 0.902869 -0.429916 0 -0.429916 -0.902869 3749.dat
+1 71 -80 -63.8523 -385.57385 0 -1 0 0.902869 0 0.429916 -0.429916 0 0.902869 32140.dat
+1 71 60 -81.926095 -442.786942 0 -1 0 0.953551 0 0.301232 -0.301232 0 0.953551 32524.dat
+1 19 70 -63.8523 -385.57385 1 0 0 0 0.902869 0.429916 0 -0.429916 0.902869 3749.dat
+1 71 80 -63.8523 -385.57385 0 -1 0 0.902869 0 0.429916 -0.429916 0 0.902869 32140.dat
+0 STEP
+0 // Step 23. Build a second rider in exactly the same way, steps 1 to 22.
+1 15 0 0 500 -1 0 0 0 0 1 0 1 0 99550c01.dat
+1 4 0 0 500 -1 0 0 0 -0.207912 0.978148 0 0.978148 0.207912 99617c01.dat
+1 71 20 60 440 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 1 0 -80 440 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 -40 440 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 0 440 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 20 440 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 60 400 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 60 380 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 15 0 60 440 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 15 0 60 300 0 1 0 1 0 0 0 0 -1 32278.dat
+1 71 -20 60 440 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 0 30 -180 500 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 30 -140 500 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 40 -100 500 0 -1 0 0 0 1 -1 0 0 40490.dat
+1 71 50 -100 500 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 71 50 -60 500 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 1 30 0 500 -1 0 0 0 0.978148 0.207912 0 0.207912 -0.978148 43093.dat
+1 1 40 4.158234 480.437048 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -30 -180 500 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -30 -140 500 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 -40 -100 500 0 -1 0 0 0 1 -1 0 0 40490.dat
+1 71 -50 -100 500 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 71 -50 -60 500 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 1 -30 0 500 1 0 0 0 0.978148 -0.207912 0 0.207912 0.978148 43093.dat
+1 1 -40 4.158234 480.437048 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 40 12.474701 441.311144 0 1 0 0.978148 0 0.207912 0.207912 0 -0.978148 32524.dat
+1 71 60 -47.525299 441.311144 0 1 0 0.978148 0 0.207912 0.207912 0 -0.978148 32524.dat
+1 71 50 24.949403 382.622288 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 71 70 -35.050597 382.622288 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 0 50 16.632935 421.748192 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 60 44.949403 382.622288 0 -1 0 0 0 1 -1 0 0 32524.dat
+1 0 70 -15.050597 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 70 4.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 70 44.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 70 104.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 -40 12.474701 441.311144 0 1 0 0.978148 0 0.207912 0.207912 0 -0.978148 32524.dat
+1 71 -60 -47.525299 441.311144 0 1 0 0.978148 0 0.207912 0.207912 0 -0.978148 32524.dat
+1 71 -50 24.949403 382.622288 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 71 -70 -35.050597 382.622288 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 0 -50 16.632935 421.748192 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 -60 44.949403 382.622288 0 -1 0 0 0 1 -1 0 0 32524.dat
+1 0 -70 -15.050597 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -70 4.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -70 44.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -70 104.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 60 8.316468 460.874096 0 1 0 0.978148 0 0.207912 0.207912 0 -0.978148 32316.dat
+1 71 80 -15.050597 382.622288 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 71 80 44.949403 382.622288 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 70 124.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 70 124.949403 342.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 60 124.949403 362.622288 0 1 0 1 0 0 0 0 -1 32523.dat
+1 71 -60 8.316468 460.874096 0 1 0 0.978148 0 0.207912 0.207912 0 -0.978148 32316.dat
+1 71 -80 -15.050597 382.622288 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 71 -80 44.949403 382.622288 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -70 124.949403 382.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -70 124.949403 342.622288 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 71 -60 124.949403 362.622288 0 1 0 1 0 0 0 0 -1 32523.dat
+1 1 0 60 340 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 60 300 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 20 -20 340 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 71 -20 -20 340 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 71 0 -20 340 -1 0 0 0 1 0 0 0 -1 32073.dat
+1 71 0 -20 340 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 50 -20 340 0 0 -1 0 1 0 1 0 0 59443.dat
+1 1 70 -20 340 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 71 60 -81.926095 442.786942 0 1 0 0.953551 0 0.301232 0.301232 0 -0.953551 32524.dat
+1 19 70 -63.8523 385.57385 1 0 0 0 0.902869 -0.429916 0 0.429916 0.902869 3749.dat
+1 71 80 -63.8523 385.57385 0 1 0 0.902869 0 0.429916 0.429916 0 -0.902869 32140.dat
+1 4 -50 -20 340 0 0 -1 0 1 0 1 0 0 59443.dat
+1 1 -70 -20 340 1 0 0 0 1 0 0 0 1 43093.dat
+1 71 -60 -81.926095 442.786942 0 1 0 0.953551 0 0.301232 0.301232 0 -0.953551 32524.dat
+1 19 -70 -63.8523 385.57385 -1 0 0 0 0.902869 0.429916 0 0.429916 -0.902869 3749.dat
+1 71 -80 -63.8523 385.57385 0 1 0 0.902869 0 0.429916 0.429916 0 -0.902869 32140.dat
+0 STEP
+0 // Step 24. Push four long blue pins, short end first, into a grey 5-hole beam: into holes 1, 2, 3 and 5. Make two of these.
+1 71 -20 60 -140 0 -1 0 1 0 0 0 0 1 32316.dat
+1 1 0 60 -100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 -160 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 -180 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -20 60 140 0 -1 0 1 0 0 0 0 1 32316.dat
+1 1 0 60 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 160 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 180 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Step 25. Push a white 15-hole beam onto two pins of each grey beam: hole 1 on the third pin, hole 3 on the last pin. Two pins stay free beyond each end.
+1 15 0 60 0 0 -1 0 1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Step 27. Now from the other side: press a grey 5-hole beam onto the pin ends of each joint.
+1 71 20 60 -140 0 -1 0 1 0 0 0 0 1 32316.dat
+1 71 20 60 140 0 -1 0 1 0 0 0 0 1 32316.dat
+0 STEP
+0 // Step 28. Push a 5L axle through the free hole of each joint. Both ends stick out equally far.
+1 71 0 60 -120 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 0 60 120 1 0 0 0 1 0 0 0 1 32073.dat
+0 STEP
+0 // Step 29. Push a long blue pin into the round hole of a black corner connector. Two thirds of it stick out. Make four of these.
+1 0 -60 60 -120 0 0 -1 -1 0 0 0 1 0 32013.dat
+1 1 -60 40 -120 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 60 60 -120 0 0 1 1 0 0 0 1 0 32013.dat
+1 1 60 40 -120 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 -60 60 120 0 0 -1 -1 0 0 0 1 0 32013.dat
+1 1 -60 40 120 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 60 60 120 0 0 1 1 0 0 0 1 0 32013.dat
+1 1 60 40 120 0 1 0 -1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Step 31. Press a 7-hole beam across each pair of pins, with its end holes.
+1 71 0 40 -120 0 0 1 0 1 0 -1 0 0 32524.dat
+1 71 0 40 120 0 0 1 0 1 0 -1 0 0 32524.dat
+0 STEP
+0 // Step 32. Put charged batteries in the EV3 first. The lid is out of reach later. Press the EV3 down onto the four blue pins, screen up.
+1 15 0 -60 0 -1 0 0 0 1 0 0 0 -1 95646.dat
+0 STEP
+0 // Step 33. Push the cross end of a blue axle pin into the end hole of the short arm of a white bent beam. Push a long blue pin through the hole nearest the bend, until it sticks out on both sides. Make two of these.
+1 15 -20 220 0 0 1 0 0 0 1 1 0 0 32009.dat
+1 1 -10 220 80 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 -20 220 40 1 0 0 0 1 0 0 0 1 6558.dat
+1 15 20 220 0 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 1 10 220 -80 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 20 220 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Step 34. Press the two bent beams onto the sides of a white 15-hole beam. Both posts stand at its middle hole, the short arms point in opposite directions.
+1 15 0 220 0 0 -1 0 1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Step 35. Press a grey connector with four pins into the beam on each side. It goes into holes 1 and 3 at the end where the bent beam leaves the side free.
+1 71 -20 220 -120 0 0 1 1 0 0 0 1 0 48989.dat
+1 71 20 220 120 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // Step 36. Press a white 15-hole beam onto each side, onto the long blue pin and the grey connector. The ends of all three beams are level.
+1 15 -40 220 0 0 -1 0 1 0 0 0 0 1 32278.dat
+1 15 40 220 0 0 -1 0 1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Step 37. Push two black pins into each outer beam: into holes 3 and 12. Count from the end that is nearer to the blue pin.
+1 0 -50 220 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 220 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 220 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 220 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Step 38. Press a grey 5 by 11 frame onto the two pins on each side, with holes 1 and 10 of its long side. The middle of the frame is beside the posts. The frames keep the stand from tipping over.
+1 71 -100 220 0 1 0 0 0 1 0 0 0 1 64178.dat
+1 71 100 220 0 1 0 0 0 1 0 0 0 1 64178.dat
+0 STEP
+0 // Step 40. Push a grey bush onto one end of a 5L axle. Push the axle through the first post, the middle hole and the second post. Push the second bush onto the other end. The riders are left out of the drawing.
+1 71 0 60 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 -40 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 40 60 0 0 0 1 0 1 0 -1 0 0 3713.dat

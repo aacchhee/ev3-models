@@ -1,0 +1,27 @@
+{
+  "id": "nxtbot",
+  "group": "EV3Lessons",
+  "author": "Tim, Team Cassapeia",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "nxtbot",
+      "name": "NXTBot",
+      "kit": "NXT+EV3",
+      "lesson": "nxtbot",
+      "ports": {
+        "B": "motor",
+        "C": "motor",
+        "1": "touch",
+        "2": "touch",
+        "3": "color"
+      },
+      "optional": "3",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "CyberBot",
+  "api": [
+    "cyberbot"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/cyberbot/model.ldr"
+}

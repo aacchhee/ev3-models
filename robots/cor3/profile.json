@@ -1,0 +1,25 @@
+{
+  "id": "cor3",
+  "group": "EV3Lessons",
+  "author": "Michael Buss Andersen",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "cor3",
+      "name": "COR3",
+      "kit": 45544,
+      "lesson": "cor3",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

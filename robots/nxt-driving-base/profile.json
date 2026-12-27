@@ -1,0 +1,24 @@
+{
+  "id": "nxt-driving-base",
+  "group": "EV3Lessons",
+  "author": "Muhannad Al-Khodari",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "nxt-driving-base",
+      "name": "NXT Driving Base",
+      "kit": "NXT+EV3",
+      "lesson": "nxt-driving-base",
+      "ports": {
+        "B": "motor",
+        "C": "motor"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

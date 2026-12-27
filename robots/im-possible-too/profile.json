@@ -1,0 +1,19 @@
+{
+  "id": "im-possible-too",
+  "group": "EV3Lessons",
+  "author": "Stu Nicholls",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "im-possible-too",
+      "name": "I'm Possible Too",
+      "kit": "EV3",
+      "lesson": "im-possible-too",
+      "ports": {
+        "A": "medium"
+      },
+      "optional": ""
+    }
+  ]
+}

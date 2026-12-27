@@ -1,0 +1,131 @@
+  chapters:
+    - title: ["Motors and frames", "Motorer og rammer", "Моторы и рамы", "Motoren und Rahmen"]
+      steps:
+        - plate: nxt-camp-bot-step-01
+          tray: 64178-71:1 2780-0:4
+          hint: fromFront mirrored secondFront added rings
+          text: ["Left and right are the robot's own, seen from behind. The wheels are at the front.\nPush two black pins into each long side of the large grey frame: into the middle side hole and the next one towards the back.", "Høyre og venstre er robotens egne, sett bakfra. Hjulene er foran.\nSkyv to svarte pinner inn i hver langside på den store grå rammen: i det midterste sidehullet og det neste bakover.", "Лево и право указаны для самого робота, если смотреть сзади. Колёса находятся спереди.\nВ каждую длинную сторону большой серой рамы вставьте два чёрных штифта: в среднее боковое отверстие и в следующее ближе к задней части.", "Links und rechts gelten vom Roboter aus, von hinten gesehen. Die Räder sind vorn.\nStecke in jede Längsseite des großen grauen Rahmens zwei schwarze Stifte: in das mittlere Seitenloch und in das nächste nach hinten."]
+        - plate: nxt-camp-bot-step-02
+          tray: 53787-151:1
+          hint: fromFront mirrored
+          text: ["Press the first and last of the three low side holes of the left motor onto the two pins on the left.\nThe orange hub is at the front and the cable socket at the back.\nHere you see the robot from the front, so its left side is on the right of the picture.", "Trykk den venstre motoren inn på de to pinnene på venstre side, med det første og det siste av de tre nederste sidehullene.\nDet oransje navet er foran, og kabelkontakten er bak.\nHer ser du roboten forfra, så venstre side er til høyre på bildet.", "Наденьте левый мотор на два штифта слева первым и последним из трёх нижних боковых отверстий.\nОранжевая ступица смотрит вперёд, разъём для кабеля назад.\nЗдесь робот показан спереди, поэтому его левая сторона на рисунке справа.", "Drücke den linken Motor mit dem ersten und dem letzten seiner drei unteren Seitenlöcher auf die beiden Stifte links.\nDie orange Nabe ist vorn, die Kabelbuchse hinten.\nHier siehst du den Roboter von vorn, seine linke Seite ist also rechts im Bild."]
+        - plate: nxt-camp-bot-step-03
+          tray: 64179-71:1 6558-1:2
+          hint: fromFront
+          text: ["Hold a short side of the small grey frame against the inner side of the motor.\nPush two long blue pins from the outside, long end first, through the two front holes of the three upper motor holes into the middle and front holes of the frame.\nLarge EV3 motors, on both sides: the front pin passes in front of the motor, the other one goes through the front upper hole.", "Hold en kortside av den lille grå rammen mot innsiden av motoren.\nSkyv to lange blå pinner inn utenfra med den lange enden først, gjennom de to fremste av de tre øvre motorhullene og inn i det midterste og det fremste hullet i rammen.\nStore EV3-motorer, på begge sider: Den fremste pinnen går foran motoren, den andre går gjennom det fremste av de øvre hullene.", "Приложите маленькую серую раму короткой стороной к внутренней стороне мотора.\nВставьте снаружи два длинных синих штифта длинным концом вперёд через два передних из трёх верхних отверстий мотора в среднее и переднее отверстия рамы.\nБольшие моторы EV3, с обеих сторон: передний штифт проходит перед мотором, второй проходит через переднее из верхних отверстий.", "Halte den kleinen grauen Rahmen mit einer kurzen Seite innen an den Motor.\nSchiebe zwei lange blaue Stifte von außen, das lange Ende voran, durch die beiden vorderen der drei oberen Motorlöcher in das mittlere und das vordere Loch des Rahmens.\nGroße EV3-Motoren, auf beiden Seiten: Der vordere Stift geht vor dem Motor vorbei, der andere durch das vordere der oberen Löcher."]
+        - plate: nxt-camp-bot-step-04
+          tray: 6558-1:2
+          hint: fromFront mirrored
+          text: ["Push the short ends of two long blue pins into the right side of the small frame, in the middle hole and the hole in front of it.\nThey sit straight opposite the pins on the left.", "Skyv de korte endene av to lange blå pinner inn i høyre side av den lille rammen, i det midterste hullet og hullet foran det.\nDe sitter rett overfor pinnene på venstre side.", "Вставьте короткие концы двух длинных синих штифтов в правую сторону маленькой рамы: в среднее отверстие и в отверстие перед ним.\nОни стоят прямо напротив левых штифтов.", "Stecke die kurzen Enden von zwei langen blauen Stiften in die rechte Seite des kleinen Rahmens, in das mittlere Loch und in das Loch davor.\nSie sitzen genau gegenüber den Stiften links."]
+        - plate: nxt-camp-bot-step-05
+          tray: 53787-151:1
+          hint: fromFront mirrored
+          text: ["Line up the right motor with all four pins, two blue and two black, and press it on.\nThe blue pins stick out one hole on the outside.\nBoth hubs are at the front.", "Rett den høyre motoren inn mot alle fire pinnene, to blå og to svarte, og trykk den på.\nDe blå pinnene stikker ett hull ut på utsiden.\nBegge navene er foran.", "Совместите правый мотор со всеми четырьмя штифтами, двумя синими и двумя чёрными, и наденьте его.\nСиние штифты выступают снаружи на одно отверстие.\nОбе ступицы спереди.", "Richte den rechten Motor an allen vier Stiften aus, zwei blauen und zwei schwarzen, und drücke ihn auf.\nDie blauen Stifte stehen außen ein Loch weit heraus.\nBeide Naben sind vorn."]
+    - title: ["Rear beam and feet", "Bakre bjelke og føtter", "Задняя балка и опоры", "Hinterer Balken und Füße"]
+      steps:
+        - plate: nxt-camp-bot-step-06
+          tray: 32525-151:1 2780-0:2
+          hint: moduleView
+          text: ["Set the motors aside and build the rear beam on the table. Take a light grey 11-hole beam.\nPush a black pin into each end hole from the front.", "Legg motorene til side og bygg den bakre bjelken på bordet. Ta en lysegrå 11-hulls bjelke.\nSkyv en svart pinne inn i hvert endehull forfra.", "Отложите моторы и соберите заднюю балку на столе. Возьмите светло-серую балку на 11 отверстий.\nВ каждое крайнее отверстие вставьте чёрный штифт спереди.", "Lege die Motoren beiseite und baue den hinteren Balken auf dem Tisch. Nimm einen hellgrauen Balken mit 11 Löchern.\nStecke in jedes Endloch von vorn einen schwarzen Stift."]
+        - plate: nxt-camp-bot-step-07
+          tray: 2780-0:2
+          hint: moduleView
+          text: ["From the back, push a black pin into the second hole from each end.", "Skyv en svart pinne inn i det andre hullet fra hver ende bakfra.", "Во второе отверстие от каждого конца вставьте чёрный штифт сзади.", "Stecke von hinten je einen schwarzen Stift in das zweite Loch von jedem Ende."]
+        - plate: nxt-camp-bot-step-08
+          tray: 42003-72:2 6558-1:2
+          hint: moduleView
+          text: ["Make two.\nPush the short end of a long blue pin into the round end hole of each dark grey block.", "Lag to.\nSkyv den korte enden av en lang blå pinne inn i det runde endehullet på hver mørkegrå blokk.", "Соберите две штуки.\nВставьте короткий конец длинного синего штифта в круглое крайнее отверстие каждого тёмно-серого соединителя.", "Baue zwei Stück.\nStecke das kurze Ende eines langen blauen Stifts in das runde Endloch jedes dunkelgrauen Blocks."]
+        - plate: nxt-camp-bot-step-09
+          hint: moduleView
+          text: ["Slide each block onto the beam: its middle hole on the black pin, the blue pin through the third hole of the beam.\nThe cross holes are at the outer ends.", "Skyv blokkene inn på bjelken: midthullet på den svarte pinnen og den blå pinnen gjennom det tredje hullet i bjelken.\nKrysshullene er ytterst.", "Наденьте соединители на балку: средним отверстием на чёрный штифт, синим штифтом через третье отверстие балки.\nКрестовые отверстия находятся на внешних концах.", "Schiebe die Blöcke auf den Balken: das mittlere Loch auf den schwarzen Stift, den blauen Stift durch das dritte Loch des Balkens.\nDie Kreuzlöcher sind außen."]
+        - plate: nxt-camp-bot-step-10
+          tray: 6143-0:2 2654a-4:2 4519-71:2 32123a-14:2
+          hint: moduleView
+          text: ["Make two feet.\nPress a red dish under each round black brick, push an axle 3 holes long in from above and add a yellow half bush.\nNo such bricks? Instead put a yellow half bush, a grey bush and a grey pulley wheel (4185) on the axle, all pushed up to the block (calculated, not tested).", "Lag to føtter.\nTrykk en rød skål under hver runde svarte kloss, skyv en 3 hull lang aksling inn ovenfra og sett på en gul halvbøssing.\nHar du ikke slike klosser? Sett i stedet en gul halvbøssing, en grå bøssing og en grå remskive (4185) på akslingen, alt skjøvet helt opp til blokken (beregnet, ikke testet).", "Соберите две опоры.\nПрижмите снизу к каждому круглому чёрному кубику красную тарелочку, вставьте сверху ось длиной 3 отверстия и наденьте жёлтую полувтулку.\nНет таких кубиков? Вместо них наденьте на ось жёлтую полувтулку, серую втулку и серый шкив (4185) вплотную к соединителю (рассчитано, но не проверено).", "Baue zwei Füße.\nDrücke unter jeden runden schwarzen Stein eine rote Schale, stecke von oben eine 3 Löcher lange Achse hinein und setze eine gelbe Halbbuchse auf.\nKeine solchen Steine? Stecke stattdessen eine gelbe Halbbuchse, eine graue Buchse und eine graue Riemenscheibe (4185) auf die Achse, alles bis an den Block geschoben (berechnet, nicht erprobt)."]
+        - plate: nxt-camp-bot-step-11
+          hint: moduleView
+          text: ["Push each axle up into a cross hole until the yellow half bush touches the block.\nBoth feet must be at the same height.", "Skyv hver aksling opp i et krysshull til den gule halvbøssingen ligger inntil blokken.\nBegge føttene må stå like høyt.", "Вставьте каждую ось снизу в крестовое отверстие, пока жёлтая полувтулка не упрётся в соединитель.\nОбе опоры должны быть на одной высоте.", "Schiebe jede Achse von unten in ein Kreuzloch, bis die gelbe Halbbuchse am Block anliegt.\nBeide Füße müssen gleich hoch stehen."]
+        - plate: nxt-camp-bot-step-12
+          tray: 48989-71:2
+          hint: moduleView
+          text: ["Press the pegs of one grey block with four pegs down into a second one.", "Trykk tappene på en grå blokk med fire tapper ned i en annen blokk av samme type.", "Возьмите два серых соединителя с четырьмя штырями и вставьте штыри одного сверху в другой.", "Nimm zwei graue Blöcke mit je vier Zapfen und drücke die Zapfen des einen von oben in den anderen."]
+        - plate: nxt-camp-bot-step-13
+          tray: 2780-0:2
+          hint: moduleView
+          text: ["Push two black pins into the front of the upper block.", "Skyv to svarte pinner inn foran i den øverste blokken.", "В верхний соединитель вставьте спереди два чёрных штифта.", "Stecke zwei schwarze Stifte von vorn in den oberen Block."]
+        - plate: nxt-camp-bot-step-14
+          hint: moduleView
+          text: ["From the front, push the pegs of the lower block into the fifth hole from each end of the beam.\nThe black pins point forwards, away from the beam.", "Skyv tappene på den nederste blokken forfra inn i det femte hullet fra hver ende av bjelken.\nDe svarte pinnene peker fremover, bort fra bjelken.", "Вставьте штыри нижнего соединителя спереди в пятое отверстие от каждого конца балки.\nЧёрные штифты смотрят вперёд, от балки.", "Stecke die Zapfen des unteren Blocks von vorn in das fünfte Loch von jedem Ende des Balkens.\nDie schwarzen Stifte zeigen nach vorn, vom Balken weg."]
+        - plate: nxt-camp-bot-step-15
+          hint: fromBehind secondBelow
+          text: ["Take the motors again, with the cable sockets towards you. Push the beam forwards onto the motors.\nThe two black pins and the two long blue pins go into the holes at the back of the motors. On EV3 motors use the lower row.\nThe grey blocks slide in between the motors, above the large frame.", "Ta motorene igjen, med kabelkontaktene mot deg. Skyv bjelken forover inn på motorene.\nDe to svarte og de to lange blå pinnene går inn i hullene bak på motorene. På EV3-motorer bruker du den nederste raden.\nDe grå blokkene glir inn mellom motorene, over den store rammen.", "Снова возьмите моторы и поверните их разъёмами для кабеля к себе. Наденьте балку на моторы движением вперёд.\nДва чёрных и два длинных синих штифта входят в отверстия на задней стороне моторов. У моторов EV3 используйте нижний ряд.\nСерые соединители проходят между моторами над большой рамой.", "Nimm wieder die Motoren, die Kabelbuchsen zu dir. Schiebe den Balken nach vorn auf die Motoren.\nDie zwei schwarzen und die zwei langen blauen Stifte gehen in die Löcher hinten an den Motoren. Bei EV3-Motoren nimmst du die untere Reihe.\nDie grauen Blöcke gleiten zwischen die Motoren, über den großen Rahmen."]
+    - title: ["Tower for the brick", "Tårn til klossen", "Стойка для блока", "Turm für den Stein"]
+      steps:
+        - plate: nxt-camp-bot-step-16
+          tray: 48989-71:2
+          hint: moduleView
+          text: ["Build the tower for the brick on the table.\nPress two more grey blocks together in the same way.", "Bygg tårnet til klossen på bordet.\nTrykk sammen to nye grå blokker på samme måte.", "Соберите на столе стойку для блока.\nСоедините так же ещё два серых соединителя.", "Baue den Turm für den Stein auf dem Tisch.\nDrücke zwei weitere graue Blöcke genauso zusammen."]
+        - plate: nxt-camp-bot-step-17
+          tray: 2780-0:2
+          hint: moduleView
+          text: ["This time push the two black pins into the back of the upper block.", "Denne gangen skyver du de to svarte pinnene inn bak i den øverste blokken.", "На этот раз вставьте два чёрных штифта в верхний соединитель сзади.", "Stecke diesmal die zwei schwarzen Stifte von hinten in den oberen Block."]
+        - plate: nxt-camp-bot-step-18
+          tray: 32524-71:2
+          hint: moduleView
+          text: ["Press two grey 7-hole beams onto the back.\nThe top hole of each beam goes on a black pin, the second hole on the grey peg below it.\nThe beams hang straight down, side by side.", "Trykk to grå 7-hulls bjelker på baksiden.\nDet øverste hullet i hver bjelke går på en svart pinne, det andre hullet på den grå tappen under.\nBjelkene henger rett ned ved siden av hverandre.", "Наденьте сзади две серые балки на 7 отверстий.\nВерхнее отверстие каждой балки надевается на чёрный штифт, второе на серый штырь под ним.\nБалки свисают прямо вниз рядом друг с другом.", "Drücke zwei graue Balken mit 7 Löchern auf die Rückseite.\nDas oberste Loch jedes Balkens kommt auf einen schwarzen Stift, das zweite Loch auf den grauen Zapfen darunter.\nDie Balken hängen nebeneinander gerade nach unten."]
+        - plate: nxt-camp-bot-step-19
+          hint: fromFront mirrored
+          text: ["Hold the tower with its beams at the back and lower it between the motors, just in front of the two black pins and the two grey pegs.\nIts ends reach into the large frame. The drawing leaves out the right motor.\nThen push the tower backwards until all four sit in the second and third holes from the bottom.", "Hold tårnet med bjelkene bak og senk det ned mellom motorene, rett foran de to svarte pinnene og de to grå tappene.\nEndene går ned i den store rammen. Tegningen viser ikke den høyre motoren.\nSkyv så tårnet bakover til alle fire sitter i det andre og tredje hullet nedenfra.", "Держите стойку балками назад и опустите её между моторами прямо перед двумя чёрными штифтами и двумя серыми штырями.\nКонцы балок входят внутрь большой рамы. Правый мотор на рисунке не показан.\nЗатем сдвиньте стойку назад, чтобы все четыре вошли во второе и третье отверстия снизу.", "Halte den Turm mit den Balken nach hinten und senke ihn zwischen die Motoren, knapp vor die zwei schwarzen Stifte und die zwei grauen Zapfen.\nDie Balkenenden reichen in den großen Rahmen. Die Zeichnung zeigt den rechten Motor nicht.\nSchiebe den Turm dann nach hinten, bis alle vier im zweiten und dritten Loch von unten sitzen."]
+    - title: ["Brick, arms and wheels", "Kloss, armer og hjul", "Блок, рычаги и колёса", "Stein, Arme und Räder"]
+      steps:
+        - plate: nxt-camp-bot-step-20
+          tray: 53788-151:1 43093-1:2
+          hint: moduleView secondFront
+          text: ["Put charged batteries in the NXT brick first. In the finished robot you only reach the lid by taking the brick off.\nThe drawing shows it from below, with the sensor ports 1 to 4 at the back.\nOn each long side, find the front row of three holes and push the round end of a blue axle pin into the middle one.", "Sett ladede batterier i NXT-klossen først. På den ferdige roboten kommer du bare til lokket ved å ta av klossen.\nTegningen viser den nedenfra, med sensorportene 1 til 4 bak.\nFinn den fremste raden med tre hull på hver langside, og skyv den runde enden av en blå akselpinne inn i det midterste hullet.", "Сначала вставьте в блок NXT заряженные батареи. В готовом роботе до крышки не добраться, не сняв блок.\nНа рисунке он показан снизу, порты датчиков 1–4 сзади.\nНа каждой длинной стороне найдите передний ряд из трёх отверстий и вставьте в среднее круглый конец синего осевого штифта.", "Setze zuerst geladene Batterien in den NXT-Stein ein. Am fertigen Roboter kommst du nur an den Deckel, wenn du den Stein abnimmst.\nDie Zeichnung zeigt ihn von unten, die Sensoranschlüsse 1 bis 4 sind hinten.\nSuche an jeder Längsseite die vordere Reihe mit drei Löchern und stecke das runde Ende eines blauen Achsstifts in das mittlere Loch."]
+        - plate: nxt-camp-bot-step-21
+          hint: fromFront
+          text: ["Lower the brick onto the two upright pegs of the tower, with the two inner holes at the back of its underside.\nSupport the front with your hand until the next step.", "Senk klossen ned på de to tappene som peker opp fra tårnet, inn i de to innerste hullene bak på undersiden.\nStøtt klossen foran med hånden til neste trinn.", "Опустите блок на два штыря, торчащих вверх из стойки: они входят в два внутренних отверстия у заднего края нижней стороны.\nДо следующего шага поддерживайте блок спереди рукой.", "Senke den Stein mit den zwei inneren Löchern hinten an seiner Unterseite auf die zwei Zapfen, die oben aus dem Turm ragen.\nStütze ihn bis zum nächsten Schritt vorn mit der Hand."]
+        - plate: nxt-camp-bot-step-22
+          tray: 32009-71:2
+          hint: fromFront
+          text: ["Fix the front of the brick with two bent grey arms, one on each side.\nThe cross hole at the top goes on the blue axle pin.\nThe two round holes at the bottom go on the two long blue pins. The cross hole at the bottom end stays empty.", "Fest klossen foran med to bøyde grå armer, én på hver side.\nKrysshullet øverst går på den blå akselpinnen.\nDe to runde hullene nederst går på de to lange blå pinnene. Krysshullet i den nederste enden er tomt.", "Закрепите переднюю часть блока двумя изогнутыми серыми рычагами, по одному с каждой стороны.\nВерхнее крестовое отверстие надевается на синий осевой штифт.\nДва круглых отверстия внизу надеваются на два длинных синих штифта. Крестовое отверстие на нижнем конце остаётся пустым.", "Befestige den Stein vorn mit zwei geknickten grauen Armen, einer auf jeder Seite.\nDas Kreuzloch oben kommt auf den blauen Achsstift.\nDie zwei runden Löcher unten kommen auf die beiden langen blauen Stifte. Das Kreuzloch am unteren Ende bleibt leer."]
+        - plate: nxt-camp-bot-step-23
+          tray: 44294-71:2
+          hint: fromFront secondFront
+          text: ["Push a grey axle, 7 holes long, through each orange hub from the outside.\nAbout half a hole sticks out on the inner side.", "Skyv en grå, 7 hull lang aksling gjennom hvert oransje nav utenfra.\nOmtrent et halvt hull stikker ut på innsiden.", "Вставьте снаружи в каждую оранжевую ступицу серую ось длиной 7 отверстий.\nС внутренней стороны она выступает примерно на половину отверстия.", "Schiebe von außen eine graue, 7 Löcher lange Achse durch jede orange Nabe.\nInnen steht sie etwa ein halbes Loch heraus."]
+        - plate: nxt-camp-bot-step-24
+          tray: 6590-71:2
+          hint: fromFront
+          text: ["Slide a grey bush onto each axle, against the hub.", "Skyv en grå bøssing inn på hver aksling, inntil navet.", "Наденьте на каждую ось серую втулку вплотную к ступице.", "Schiebe auf jede Achse eine graue Buchse bis an die Nabe."]
+        - plate: nxt-camp-bot-step-25
+          tray: 56145-71:2 44309-0:2
+          hint: moduleView
+          text: ["Fit the tyres on the rims.\nNo such wheels (rim 56145, tyre 44309)? Two wheels of a core set 45544 (rim 56908, tyre 41897) fit too (calculated, not tested).", "Sett dekkene på felgene.\nIngen slike hjul (felg 56145, dekk 44309)? To hjul fra et grunnsett 45544 (felg 56908, dekk 41897) passer også (beregnet, ikke prøvd).", "Наденьте шины на диски.\nНет таких колёс (обод 56145, шина 44309)? Подойдут и два колеса из базового набора 45544 (обод 56908, шина 41897; рассчитано, не проверено).", "Ziehe die Reifen auf die Felgen.\nKeine solchen Räder (Felge 56145, Reifen 44309)? Zwei Räder aus einem Basis-Set 45544 (Felge 56908, Reifen 41897) passen auch (berechnet, nicht getestet)."]
+        - plate: nxt-camp-bot-step-26
+          hint: fromFront
+          text: ["Push the wheels on up to the bushes, with the deep side of the rims facing out.\nIf a wheel creeps outwards, push a yellow half bush onto the end of the axle.\nWith large EV3 motors the wheels sit 8 mm lower, and the robot leans back a little.", "Skyv hjulene inn til bøssingene, med den dype siden av felgene ut.\nHvis et hjul glir utover, skyver du en gul halvbøssing inn på enden av akslingen.\nMed store EV3-motorer sitter hjulene 8 mm lavere, og roboten heller litt bakover.", "Насадите колёса до втулок, глубокой стороной дисков наружу.\nЕсли колесо сползает наружу, наденьте на конец оси жёлтую полувтулку.\nС большими моторами EV3 колёса стоят на 8 мм ниже, и робот немного наклонён назад.", "Schiebe die Räder bis an die Buchsen, die tiefe Seite der Felgen nach außen.\nWenn ein Rad nach außen wandert, schiebe eine gelbe Halbbuchse auf das Achsende.\nMit großen EV3-Motoren sitzen die Räder 8 mm tiefer, und der Roboter neigt sich etwas nach hinten."]
+        - plate: nxt-camp-bot-step-27
+          tray: 11146-0:2
+          hint: fromBehind
+          text: ["Plug a 35 cm cable into each motor.", "Sett en kabel på 35 cm i hver motor.", "Подключите к каждому мотору кабель 35 см.", "Stecke in jeden Motor ein 35-cm-Kabel."]
+        - plate: nxt-camp-bot-step-28
+          hint: fromFront
+          text: ["Lead both cables forwards over the motors.\nPass them under the brick, between the bent arms, clear of the tyres.\nThe drawing leaves out the brick.", "Legg begge kablene forover over motorene.\nFør dem under klossen, mellom de bøyde armene, unna dekkene.\nTegningen viser ikke klossen.", "Проведите оба кабеля вперёд над моторами.\nПроведите их под блоком, между изогнутыми рычагами, подальше от шин.\nБлок на рисунке не показан.", "Führe beide Kabel über die Motoren nach vorn.\nFühre sie unter dem Stein zwischen den geknickten Armen hindurch, weg von den Reifen.\nDie Zeichnung zeigt den Stein nicht."]
+        - plate: nxt-camp-bot-step-29
+          hint: fromFront mirrored
+          text: ["Connect the left motor to port B.\nConnect the right motor to port C.", "Koble den venstre motoren til port B.\nKoble den høyre motoren til port C.", "Подключите левый мотор к порту B.\nПодключите правый мотор к порту C.", "Verbinde den linken Motor mit Port B.\nVerbinde den rechten Motor mit Port C."]
+        - plate: nxt-camp-bot-step-30
+          page: 1
+          hint: fromFront
+          text: ["Turn both wheels by hand with the power off: you feel the motor, but nothing may rub.", "Drei begge hjulene for hånd med strømmen av: Du kjenner motoren, men ingenting skal gnisse.", "При выключенном питании поверните оба колеса рукой: чувствуется сопротивление мотора, но ничто не должно тереться.", "Drehe beide Räder bei ausgeschaltetem Strom von Hand: Du spürst den Motor, aber nichts darf schleifen."]
+    - title: ["Changing the batteries", "Bytte batterier", "Замена батареек", "Batterien wechseln"]
+      steps:
+        - plate: nxt-camp-bot-step-31
+          hint: fromFront takeOff
+          text: ["To change batteries later, unplug both cables from the brick.\nPull off both wheels. They are in the way of the arms.", "Når du skal bytte batterier senere, trekker du begge kablene ut av klossen.\nTrekk av begge hjulene. De er i veien for armene.", "Чтобы позже заменить батарейки, отсоедините от блока оба кабеля.\nСнимите оба колеса: они мешают снять рычаги.", "Zum Batteriewechsel ziehst du später beide Kabel aus dem Stein.\nZiehe beide Räder ab. Sie sind den Armen im Weg."]
+        - plate: nxt-camp-bot-step-32
+          hint: fromFront takeOff
+          text: ["Pull both bent arms off sideways.", "Trekk begge de bøyde armene av til siden.", "Снимите оба изогнутых рычага в стороны.", "Ziehe beide geknickten Arme seitlich ab."]
+        - plate: nxt-camp-bot-step-33
+          hint: fromFront takeOff
+          text: ["Lift the brick off the tower.\nChange the batteries. Then put the brick back as in steps 21 and 22, fit the wheels and plug in the cables.", "Løft klossen av tårnet.\nBytt batteriene. Sett så klossen på igjen som i trinn 21 og 22, sett på hjulene og koble til kablene.", "Поднимите блок со стойки.\nЗамените батарейки. Затем верните блок, как в шагах 21 и 22, наденьте колёса и подключите кабели.", "Hebe den Stein vom Turm.\nWechsle die Batterien. Setze den Stein dann wie in Schritt 21 und 22 wieder auf, montiere die Räder und stecke die Kabel ein."]

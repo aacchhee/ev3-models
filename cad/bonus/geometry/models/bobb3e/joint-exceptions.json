@@ -1,0 +1,38 @@
+[
+  {
+    "model": "bobb3e/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      66,
+      63
+    ],
+    "reason": "The front left 3L axle passes through the red block and its tip enters the hollow cross bush of the red 3L pin. BOBB3E PDF page 12, printed step 5, shows this joint. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "bobb3e/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      67,
+      64
+    ],
+    "reason": "The rear left 3L axle passes through the red block and its tip enters the hollow cross bush of the red 3L pin. BOBB3E PDF page 12, printed step 5, shows this joint. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "bobb3e/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      72,
+      69
+    ],
+    "reason": "The front right 3L axle passes through the red block and its tip enters the hollow cross bush of the red 3L pin. BOBB3E PDF page 12, printed step 5, shows this joint. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "bobb3e/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      73,
+      70
+    ],
+    "reason": "The rear right 3L axle passes through the red block and its tip enters the hollow cross bush of the red 3L pin. BOBB3E PDF page 12, printed step 5, shows this joint. The red pin's bounding axis spans the hollow end."
+  }
+]

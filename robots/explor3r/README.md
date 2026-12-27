@@ -1,0 +1,9 @@
+# EXPLOR3R
+
+Red · incomplete steps
+
+Source · [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/)
+
+[Python profiles](profile.json) · `explor3r`, `explor3r-remote`
+
+[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bexplor3r%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/explor3r)

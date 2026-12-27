@@ -1,0 +1,28 @@
+{
+  "id": "kraz3",
+  "group": "Robotsquare",
+  "author": "Marc-André Bazergui",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "kraz3",
+      "name": "KRAZ3",
+      "kit": 31313,
+      "lesson": "kraz3",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "3": "color",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "C",
+        "B"
+      ]
+    }
+  ]
+}

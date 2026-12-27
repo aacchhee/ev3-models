@@ -1,0 +1,26 @@
+{
+  "id": "ev3meg",
+  "group": "Robotsquare",
+  "author": "Martijn Boogaarts",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "ev3meg",
+      "name": "EV3MEG",
+      "kit": 31313,
+      "lesson": "ev3meg",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "3": "color",
+        "4": "infrared"
+      },
+      "optional": "",
+      "drive": [
+        "C",
+        "B"
+      ]
+    }
+  ]
+}

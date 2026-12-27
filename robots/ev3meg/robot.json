@@ -1,0 +1,7 @@
+{
+  "name": "EV3MEG",
+  "api": [
+    "ev3meg"
+  ],
+  "guide": "incomplete"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "mr-b3am",
+  "group": "Robotsquare",
+  "author": "Kenneth R. Madsen",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "mr-b3am",
+      "name": "MR. B3AM",
+      "kit": 31313,
+      "lesson": "mr-b3am",
+      "ports": {
+        "A": "medium",
+        "3": "color"
+      },
+      "optional": ""
+    }
+  ]
+}

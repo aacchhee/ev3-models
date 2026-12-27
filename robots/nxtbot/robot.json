@@ -1,0 +1,8 @@
+{
+  "name": "NXTBot",
+  "api": [
+    "nxtbot"
+  ],
+  "guide": "illustrated",
+  "model": "cad/lessons/geometry/models/nxtbot/model.ldr"
+}

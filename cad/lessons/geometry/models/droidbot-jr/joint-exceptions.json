@@ -1,0 +1,20 @@
+[
+  {
+    "model": "droidbot-jr/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      53,
+      54
+    ],
+    "reason": "DroidBot Jr PDF page 24, printed step 22, shows the cross-shaped axle end of the blue pin pushed into the cross hole of the red pin's stop bush, with the round blue end sticking out. The model laid over that page agrees. The red pin bounding axis spans this opening."
+  },
+  {
+    "model": "droidbot-jr/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      55,
+      56
+    ],
+    "reason": "DroidBot Jr PDF page 24, printed step 22, shows the same joint on the second red pin: cross-shaped axle end of the blue pin in the stop bush, round blue end sticking out. The model laid over that page agrees. The red pin bounding axis spans this opening."
+  }
+]

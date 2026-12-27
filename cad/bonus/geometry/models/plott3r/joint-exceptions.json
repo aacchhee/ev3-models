@@ -1,0 +1,29 @@
+[
+  {
+    "model": "plott3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      144,
+      143
+    ],
+    "reason": "BANNER PRINT3R p. 32 insets 1-2. The offset motor 3673 passes through the 20 LDU transverse bore of 87082. The checker projects the two opposed shanks across this open eye."
+  },
+  {
+    "model": "plott3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      235,
+      239
+    ],
+    "reason": "BANNER PRINT3R p. 49 insets 4-5. The first carriage 2780 passes through the 20 LDU transverse bore of 87082. The checker projects the two opposed shanks across this open eye."
+  },
+  {
+    "model": "plott3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      236,
+      240
+    ],
+    "reason": "BANNER PRINT3R p. 49 insets 4-5. The second carriage 2780 passes through the 20 LDU transverse bore of 87082. The checker projects the two opposed shanks across this open eye."
+  }
+]

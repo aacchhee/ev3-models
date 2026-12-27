@@ -1,0 +1,21 @@
+{
+  "id": "east3r-bunny",
+  "group": "EV3Lessons",
+  "author": "Ahmad Sahar",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "east3r-bunny",
+      "name": "East3r Bunny",
+      "kit": 31313,
+      "lesson": "east3r-bunny",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large"
+      },
+      "optional": ""
+    }
+  ]
+}

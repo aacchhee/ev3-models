@@ -1,0 +1,2207 @@
+{
+ "name": "PLOTT3R (BANNER PRINT3R)",
+ "designer": "Ralph Hempel",
+ "source": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf",
+ "kit": 31313,
+ "cables": {
+  "25 cm": 1,
+  "35 cm": 1,
+  "50 cm": 1
+ },
+ "ports": {
+  "A": [
+   "medium motor, moves the pen carriage",
+   "mellomstor motor, flytter pennevognen",
+   "средний мотор, двигает каретку с фломастером",
+   "mittlerer Motor, bewegt den Stiftschlitten"
+  ],
+  "B": [
+   "large motor next to the EV3, lifts the pen",
+   "stor motor ved siden av EV3, løfter pennen",
+   "большой мотор рядом с EV3, поднимает фломастер",
+   "großer Motor neben dem EV3, hebt den Stift"
+  ],
+  "C": [
+   "large motor on the gear side, feeds the paper",
+   "stor motor på tannhjulssiden, mater papiret",
+   "большой мотор со стороны шестерён, подаёт бумагу",
+   "großer Motor auf der Zahnradseite, zieht das Papier ein"
+  ]
+ },
+ "steps": [
+  {
+   "text": [
+    "Start with the rail on the gear side. Push a blue axle pin into each end of three red blocks, cross end first. The round ends point down.",
+    "Begynn med skinnen på tannhjulssiden. Skyv en blå akselpinne inn i hver ende av tre røde klosser, kryssenden først. De runde endene peker ned.",
+    "Начните с балки, на которой будут шестерни. Вставьте синий осевой штифт в каждый конец трёх красных блоков крестовым концом. Круглые концы смотрят вниз.",
+    "Beginne mit der Schiene auf der Zahnradseite. Stecke einen blauen Achsstift in jedes Ende von drei roten Blöcken, das Kreuzende zuerst. Die runden Enden zeigen nach unten."
+   ],
+   "pages": [
+    2,
+    2
+   ],
+   "parts": {
+    "32184-4": 3,
+    "43093-1": 6
+   },
+   "pictures": [
+    "steps/plott3r-01.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the blocks onto a 15-hole beam. Three holes stay free at each end.",
+    "Trykk klossene på en bjelke med 15 hull. Tre hull står tomme i hver ende.",
+    "Наденьте блоки на балку с 15 отверстиями. С каждого края остаются пустыми три отверстия.",
+    "Drücke die Blöcke auf einen Träger mit 15 Löchern. An jedem Ende bleiben drei Löcher frei."
+   ],
+   "pages": [
+    2,
+    2
+   ],
+   "parts": {
+    "32278-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-02.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the 4L axle with stop through the middle block until the stop touches it. Slide the 12-tooth gear up to the block on the other side.",
+    "Skyv 4L-akselen med stopp gjennom den midterste klossen til stoppen ligger inntil. Skyv tannhjulet med 12 tenner inntil klossen på den andre siden.",
+    "Проденьте ось 4L с упором через средний блок, пока упор не коснётся его. С другой стороны придвиньте к блоку шестерню на 12 зубьев.",
+    "Schiebe die 4L-Achse mit Anschlag durch den mittleren Block, bis der Anschlag anliegt. Schiebe auf der anderen Seite das Zahnrad mit 12 Zähnen bis an den Block."
+   ],
+   "pages": [
+    2,
+    2
+   ],
+   "parts": {
+    "32270-0": 1,
+    "87083-72": 1
+   },
+   "pictures": [
+    "steps/plott3r-03.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into the last hole at each end, from below.",
+    "Skyv en svart pinne inn i det siste hullet i hver ende, nedenfra.",
+    "Вставьте снизу по чёрному штифту в крайние отверстия балки.",
+    "Stecke von unten je einen schwarzen Stift in das letzte Loch an jedem Ende."
+   ],
+   "pages": [
+    2,
+    2
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-04.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the first roller on the table. Push the 7L axle halfway into a red joiner.",
+    "Bygg den første rullen på bordet. Skyv 7L-akselen halvveis inn i en rød kobling.",
+    "Соберите на столе первый валик. Вставьте ось 7L в красную муфту до середины.",
+    "Baue die erste Walze auf dem Tisch. Schiebe die 7L-Achse bis zur Mitte in einen roten Verbinder."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "44294-71": 1,
+    "59443-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-05.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the 5L axle in from the other side until the axles meet. Slide a red bush along the 7L axle, all the way to the joiner.",
+    "Skyv 5L-akselen inn fra den andre siden til akslene møtes. Skyv en rød bøssing langs 7L-akselen, helt inntil koblingen.",
+    "С другой стороны вставьте ось 5L, пока оси не встретятся. По оси 7L придвиньте красную втулку вплотную к муфте.",
+    "Schiebe die 5L-Achse von der anderen Seite ein, bis sich die Achsen berühren. Schiebe eine rote Buchse auf der 7L-Achse ganz an den Verbinder."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "32073-71": 1,
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-06.png"
+   ]
+  },
+  {
+   "text": [
+    "Pull a tyre onto a rim. Slide the wheel onto the 7L axle, right up to the bush. The deep side of the rim faces the joiner.",
+    "Trekk et dekk på en felg. Skyv hjulet inn på 7L-akselen, helt inntil bøssingen. Den dype siden av felgen vender mot koblingen.",
+    "Наденьте шину на обод. Наденьте колесо на ось 7L вплотную к втулке. Глубокая сторона обода обращена к муфте.",
+    "Ziehe einen Reifen auf eine Felge. Schiebe das Rad auf der 7L-Achse bis an die Buchse. Die tiefe Seite der Felge zeigt zum Verbinder."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "44309-0": 1,
+    "56145-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-07.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the second wheel from the other side, deep side of the rim towards the joiner. Hold it with a red bush.",
+    "Sett på det andre hjulet fra den andre siden, med den dype siden av felgen mot koblingen. Hold det på plass med en rød bøssing.",
+    "Наденьте второе колесо с другой стороны, глубокой стороной обода к муфте. Закрепите его красной втулкой.",
+    "Setze das zweite Rad von der anderen Seite auf, die tiefe Seite der Felge zum Verbinder. Sichere es mit einer roten Buchse."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "3713-4": 1,
+    "44309-0": 1,
+    "56145-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-08.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the last red bush onto the long end, up to the wheel.",
+    "Skyv den siste røde bøssingen inn på den lange enden, helt inntil hjulet.",
+    "На длинный конец наденьте последнюю красную втулку вплотную к колесу.",
+    "Schiebe die letzte rote Buchse auf das lange Ende bis an das Rad."
+   ],
+   "pages": [
+    3,
+    3
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-09.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the long axle end through the round middle hole of an outer block. The small gear and the long axle end are on the same side of the rail.",
+    "Skyv den lange akselenden gjennom det runde midthullet i en av de ytre klossene. Det lille tannhjulet og den lange akselenden er på samme side av skinnen.",
+    "Проденьте длинный конец оси через круглое среднее отверстие крайнего блока. Малая шестерня и длинный конец оси находятся с одной стороны балки.",
+    "Schiebe das lange Achsende durch das runde Mittelloch eines äußeren Blocks. Das kleine Zahnrad und das lange Achsende liegen auf derselben Seite der Schiene."
+   ],
+   "pages": [
+    4,
+    4
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-10.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the second rail on the table. Push a blue axle pin into each end of three red blocks, cross end first. The round ends point down.",
+    "Bygg den andre skinnen på bordet. Skyv en blå akselpinne inn i hver ende av tre røde klosser, kryssenden først. De runde endene peker ned.",
+    "Соберите на столе вторую балку. Вставьте синий осевой штифт в каждый конец трёх красных блоков крестовым концом. Круглые концы смотрят вниз.",
+    "Baue die zweite Schiene auf dem Tisch. Stecke einen blauen Achsstift in jedes Ende von drei roten Blöcken, das Kreuzende zuerst. Die runden Enden zeigen nach unten."
+   ],
+   "pages": [
+    5,
+    5
+   ],
+   "parts": {
+    "32184-4": 3,
+    "43093-1": 6
+   },
+   "pictures": [
+    "steps/plott3r-11.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the blocks onto a 15-hole beam. Three holes stay free at each end.",
+    "Trykk klossene på en bjelke med 15 hull. Tre hull står tomme i hver ende.",
+    "Наденьте блоки на балку с 15 отверстиями. С каждого края остаются пустыми три отверстия.",
+    "Drücke die Blöcke auf einen Träger mit 15 Löchern. An jedem Ende bleiben drei Löcher frei."
+   ],
+   "pages": [
+    5,
+    5
+   ],
+   "parts": {
+    "32278-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-12.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into the last hole at each end, from below.",
+    "Skyv en svart pinne inn i det siste hullet i hver ende, nedenfra.",
+    "Вставьте снизу по чёрному штифту в крайние отверстия балки.",
+    "Stecke von unten je einen schwarzen Stift in das letzte Loch an jedem Ende."
+   ],
+   "pages": [
+    5,
+    5
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-13.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the second roller on the table. Push the 7L axle halfway into a red joiner.",
+    "Bygg den andre rullen på bordet. Skyv 7L-akselen halvveis inn i en rød kobling.",
+    "Соберите на столе второй валик. Вставьте ось 7L в красную муфту до середины.",
+    "Baue die zweite Walze auf dem Tisch. Schiebe die 7L-Achse bis zur Mitte in einen roten Verbinder."
+   ],
+   "pages": [
+    6,
+    6
+   ],
+   "parts": {
+    "44294-71": 1,
+    "59443-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-14.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the 5L axle in from the other side until the axles meet. Slide a red bush along the 7L axle, all the way to the joiner.",
+    "Skyv 5L-akselen inn fra den andre siden til akslene møtes. Skyv en rød bøssing langs 7L-akselen, helt inntil koblingen.",
+    "С другой стороны вставьте ось 5L, пока оси не встретятся. По оси 7L придвиньте красную втулку вплотную к муфте.",
+    "Schiebe die 5L-Achse von der anderen Seite ein, bis sich die Achsen berühren. Schiebe eine rote Buchse auf der 7L-Achse ganz an den Verbinder."
+   ],
+   "pages": [
+    6,
+    6
+   ],
+   "parts": {
+    "32073-71": 1,
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-15.png"
+   ]
+  },
+  {
+   "text": [
+    "Pull a tyre onto a rim. Slide the wheel onto the 7L axle, right up to the bush. The deep side of the rim faces the joiner.",
+    "Trekk et dekk på en felg. Skyv hjulet inn på 7L-akselen, helt inntil bøssingen. Den dype siden av felgen vender mot koblingen.",
+    "Наденьте шину на обод. Наденьте колесо на ось 7L вплотную к втулке. Глубокая сторона обода обращена к муфте.",
+    "Ziehe einen Reifen auf eine Felge. Schiebe das Rad auf der 7L-Achse bis an die Buchse. Die tiefe Seite der Felge zeigt zum Verbinder."
+   ],
+   "pages": [
+    6,
+    6
+   ],
+   "parts": {
+    "44309-0": 1,
+    "56145-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-16.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the second wheel from the other side, deep side of the rim towards the joiner. Hold it with a red bush.",
+    "Sett på det andre hjulet fra den andre siden, med den dype siden av felgen mot koblingen. Hold det på plass med en rød bøssing.",
+    "Наденьте второе колесо с другой стороны, глубокой стороной обода к муфте. Закрепите его красной втулкой.",
+    "Setze das zweite Rad von der anderen Seite auf, die tiefe Seite der Felge zum Verbinder. Sichere es mit einer roten Buchse."
+   ],
+   "pages": [
+    6,
+    6
+   ],
+   "parts": {
+    "3713-4": 1,
+    "44309-0": 1,
+    "56145-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-17.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the last red bush onto the long end, up to the wheel.",
+    "Skyv den siste røde bøssingen inn på den lange enden, helt inntil hjulet.",
+    "На длинный конец наденьте последнюю красную втулку вплотную к колесу.",
+    "Schiebe die letzte rote Buchse auf das lange Ende bis an das Rad."
+   ],
+   "pages": [
+    6,
+    6
+   ],
+   "parts": {
+    "3713-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-18.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the long end of the second roller through the other outer block. Slide the second rail onto both short axle ends. The rollers must turn freely.",
+    "Skyv den lange enden av den andre rullen gjennom den andre ytre klossen. Skyv den andre skinnen inn på begge de korte akselendene. Rullene skal gå lett rundt.",
+    "Проденьте длинный конец второго валика через другой крайний блок. Наденьте вторую балку на оба коротких конца осей. Валики должны свободно вращаться.",
+    "Schiebe das lange Ende der zweiten Walze durch den anderen äußeren Block. Schiebe die zweite Schiene auf beide kurzen Achsenden. Die Walzen müssen sich leicht drehen."
+   ],
+   "pages": [
+    7,
+    7
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-19.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around, gears towards you. Slide a grey frame over the ends of both rails on each side, then lift it onto the black pins.",
+    "Snu modellen så tannhjulet vender mot deg. Skyv en grå ramme over endene av begge skinnene på hver side, og løft den opp på de svarte pinnene.",
+    "Поверните модель шестернёй к себе. С каждой стороны наденьте серую раму на концы обеих балок и поднимите её на чёрные штифты.",
+    "Drehe das Modell um, das Zahnrad zu dir. Schiebe auf jeder Seite einen grauen Rahmen über die Enden beider Schienen und hebe ihn auf die schwarzen Stifte."
+   ],
+   "pages": [
+    8,
+    8
+   ],
+   "parts": {
+    "64178-71": 2
+   },
+   "pictures": [
+    "steps/plott3r-20.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the two 36-tooth gears onto the roller axles, up to the red blocks. Their teeth sit in the small gear. Turn it: both rollers go the same way.",
+    "Skyv de to tannhjulene med 36 tenner inn på rulleakslene, helt inntil de røde klossene. Tennene griper i det lille tannhjulet. Drei på det: Begge rullene går samme vei.",
+    "Наденьте две шестерни на 36 зубьев на оси валиков вплотную к красным блокам. Их зубья входят в малую шестерню. Поверните её: оба валика крутятся в одну сторону.",
+    "Schiebe die zwei Zahnräder mit 36 Zähnen auf die Walzenachsen bis an die roten Blöcke. Ihre Zähne greifen in das kleine Zahnrad. Drehe es: Beide Walzen laufen gleich herum."
+   ],
+   "pages": [
+    9,
+    9
+   ],
+   "parts": {
+    "32498-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-21.png"
+   ]
+  },
+  {
+   "text": [
+    "Pin a 5-hole beam to the end hole of the frame, in line with the frame. Push a red pin into the second hole from its outer end, from below and only halfway. You push it home in step 90.",
+    "Fest en bjelke med 5 hull til endehullet i rammen, inntil skinnen. Skyv en rød pinne halvveis inn i det andre hullet fra den ytre enden, nedenfra. Du skyver den helt inn i trinn 90.",
+    "Закрепите балку с 5 отверстиями в крайнем отверстии рамы рядом с балкой валиков. Во второе отверстие от её свободного конца вставьте снизу красный штифт только до половины. До конца он входит на шаге 90.",
+    "Stecke einen Träger mit 5 Löchern in das Endloch des Rahmens, neben die Schiene. Stecke von unten einen roten Stift nur halb in das zweite Loch vom freien Ende. Ganz hinein kommt er in Schritt 90."
+   ],
+   "pages": [
+    9,
+    9
+   ],
+   "parts": {
+    "2780-0": 1,
+    "32054-4": 1,
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-22.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, red bushes towards the wheels. The pins go home in step 92.",
+    "Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull. Skyv bjelken inn på de tre akselendene med de røde kragene mot hjulene. Pinnene skyves helt inn i trinn 92.",
+    "Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями. Наденьте балку на три конца осей красными втулками к колёсам. До конца штифты входят на шаге 92.",
+    "Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern. Schiebe den Träger auf die drei Achsenden, die roten Köpfe zu den Rädern. Ganz hinein kommen die Stifte in Schritt 92."
+   ],
+   "pages": [
+    10,
+    10
+   ],
+   "parts": {
+    "32054-4": 2,
+    "41239-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-23.png"
+   ]
+  },
+  {
+   "text": [
+    "Join a 5-hole and a 9-hole beam with two long blue pins, short ends up. Press them into the frame from below. Push the red pin only halfway into the third hole from the free end, until step 90.",
+    "Sett sammen en bjelke med 5 hull og en med 9 hull med to lange blå pinner, de korte endene opp. Trykk dem inn i rammen nedenfra. Skyv den røde pinnen bare halvveis inn i det tredje hullet fra den frie enden, fram til trinn 90.",
+    "Соедините балки с 5 и 9 отверстиями двумя длинными синими штифтами, короткие концы вверх. Вставьте их снизу в раму. Красный штифт вставьте в третье отверстие от свободного конца только до половины, до шага 90.",
+    "Verbinde einen Träger mit 5 Löchern und einen mit 9 Löchern durch zwei lange blaue Stifte, die kurzen Enden nach oben. Drücke sie von unten in den Rahmen. Stecke den roten Stift bis Schritt 90 nur halb in das dritte Loch vom freien Ende."
+   ],
+   "pages": [
+    11,
+    11
+   ],
+   "parts": {
+    "32054-4": 1,
+    "32316-0": 1,
+    "40490-0": 1,
+    "6558-1": 2
+   },
+   "pictures": [
+    "steps/plott3r-24.png"
+   ]
+  },
+  {
+   "text": [
+    "Push four black pins into the four holes at the front of the upper part of the frame.",
+    "Skyv fire svarte pinner inn i de fire hullene foran på den øvre delen av rammen.",
+    "Вставьте четыре чёрных штифта в четыре передних отверстия верхней части рамы.",
+    "Stecke vier schwarze Stifte in die vier vorderen Löcher im oberen Teil des Rahmens."
+   ],
+   "pages": [
+    12,
+    12
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/plott3r-25.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 5-hole beam onto each pair of pins. The outer ends are level with the frame.",
+    "Trykk en bjelke med 5 hull på hvert par pinner. De ytre endene er jevne med rammen.",
+    "Наденьте на каждую пару штифтов балку с 5 отверстиями. Наружные концы вровень с рамой.",
+    "Drücke auf jedes Stiftpaar einen Träger mit 5 Löchern. Die äußeren Enden schließen mit dem Rahmen ab."
+   ],
+   "pages": [
+    13,
+    13
+   ],
+   "parts": {
+    "32316-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-26.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two blue axle pins into the two middle holes at the front of the lower part, round end first. Push a black pin into the next hole on each side.",
+    "Skyv to blå akselpinner inn i de to midterste hullene foran på den nedre delen, den runde enden først. Skyv en svart pinne inn i det neste hullet på hver side.",
+    "В два средних передних отверстия нижней части рамы вставьте круглым концом два синих осевых штифта. С каждой стороны вставьте в соседнее отверстие по чёрному штифту.",
+    "Stecke zwei blaue Achsstifte in die zwei mittleren vorderen Löcher im unteren Teil, das runde Ende zuerst. Stecke auf jeder Seite einen schwarzen Stift in das nächste Loch."
+   ],
+   "pages": [
+    14,
+    14
+   ],
+   "parts": {
+    "2780-0": 2,
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/plott3r-27.png"
+   ]
+  },
+  {
+   "text": [
+    "Press on two bent legs. The cross hole at the short end of the leg goes onto the blue pin.",
+    "Trykk på to bøyde bein. Krysshullet i den korte enden av beinet går på den blå pinnen.",
+    "Наденьте две изогнутые ноги. Крестовое отверстие на коротком конце ноги надевается на синий штифт.",
+    "Drücke zwei gebogene Beine auf. Das Kreuzloch am kurzen Ende des Beins kommt auf den blauen Stift."
+   ],
+   "pages": [
+    15,
+    15
+   ],
+   "parts": {
+    "32271-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-28.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around. Push two blue axle pins and two black pins into the other frame in the same way.",
+    "Snu modellen. Skyv to blå akselpinner og to svarte pinner inn i den andre rammen på samme måte.",
+    "Поверните модель. Так же вставьте два синих осевых и два чёрных штифта в другую раму.",
+    "Drehe das Modell um. Stecke genauso zwei blaue Achsstifte und zwei schwarze Stifte in den anderen Rahmen."
+   ],
+   "pages": [
+    16,
+    16
+   ],
+   "parts": {
+    "2780-0": 2,
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/plott3r-29.png"
+   ]
+  },
+  {
+   "text": [
+    "Press on the other two legs. The model now stands on four feet.",
+    "Trykk på de to andre beina. Nå står modellen på fire føtter.",
+    "Наденьте две другие ноги. Теперь модель стоит на четырёх ногах.",
+    "Drücke die beiden anderen Beine auf. Jetzt steht das Modell auf vier Füßen."
+   ],
+   "pages": [
+    17,
+    17
+   ],
+   "parts": {
+    "32271-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-30.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around, gears towards you. Push a black pin into the end hole at every upper corner.",
+    "Snu modellen så tannhjulene vender mot deg. Skyv en svart pinne inn i endehullet i hvert øvre hjørne.",
+    "Поверните модель шестернями к себе. Вставьте сверху по чёрному штифту в крайнее отверстие каждого угла.",
+    "Drehe das Modell um, die Zahnräder zu dir. Stecke oben an jeder Ecke einen schwarzen Stift in das Endloch."
+   ],
+   "pages": [
+    18,
+    18
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/plott3r-31.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 15-hole beam onto the pins on each side.",
+    "Trykk en bjelke med 15 hull på pinnene på hver side.",
+    "Наденьте на штифты с каждой стороны балку с 15 отверстиями.",
+    "Drücke auf jeder Seite einen Träger mit 15 Löchern auf die Stifte."
+   ],
+   "pages": [
+    19,
+    19
+   ],
+   "parts": {
+    "32278-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-32.png"
+   ]
+  },
+  {
+   "text": [
+    "Build two links on the table. Snap a ball pin into each end of both 9L links.",
+    "Bygg to stag på bordet. Klikk en kulepinne inn i hver ende av begge 9L-stagene.",
+    "Соберите на столе две тяги. Вставьте со щелчком шаровые штифты в оба конца каждой тяги 9L.",
+    "Baue zwei Stangen auf dem Tisch. Drücke in jedes Ende der beiden 9L-Stangen einen Kugelstift, bis er einrastet."
+   ],
+   "pages": [
+    20,
+    20
+   ],
+   "parts": {
+    "32293-0": 2,
+    "6628-0": 4
+   },
+   "pictures": [
+    "steps/plott3r-33.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model upside down. Lay the links across the two roller rails. Press their pins into the third hole from each end of both rails.",
+    "Snu modellen opp ned. Legg stagene på tvers over de to rulleskinnene. Trykk pinnene inn i tredje hull fra hver ende av begge skinnene.",
+    "Переверните модель вверх дном. Положите тяги поперёк обеих балок валиков. Вставьте их штифты в третье отверстие от каждого конца обеих балок.",
+    "Drehe das Modell auf den Kopf. Lege die Stangen quer über die beiden Walzenschienen. Drücke ihre Stifte in das dritte Loch von jedem Ende beider Schienen."
+   ],
+   "pages": [
+    20,
+    20
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-34.png"
+   ]
+  },
+  {
+   "text": [
+    "Roll the flat side of both links towards the tyres. Turn the rollers by hand. If a link brakes a roller, move both its pins to the empty holes beside the frame.",
+    "Vri den flate siden av begge stagene mot dekkene. Drei rullene for hånd. Hvis et stag bremser en rulle, flytter du begge pinnene til de tomme hullene ved rammen.",
+    "Поверните обе тяги плоской стороной к шинам. Покрутите валики рукой. Если тяга тормозит валик, переставьте оба её штифта в пустые отверстия у рамы.",
+    "Drehe die flache Seite beider Stangen zu den Reifen. Drehe die Walzen von Hand. Bremst eine Stange eine Walze, setze ihre beiden Stifte in die leeren Löcher am Rahmen."
+   ],
+   "pages": [
+    21,
+    21
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-35.png"
+   ]
+  },
+  {
+   "text": [
+    "Put the model aside. Build the first pen guide on the table. Push a black pin into the middle hole of a grey block with four pins, from above.",
+    "Sett modellen til side. Bygg den første penneføringen på bordet. Skyv en svart pinne ned i midthullet i en grå kloss med fire pinner.",
+    "Отложите модель. Соберите на столе первую направляющую фломастера. Вставьте сверху чёрный штифт в среднее отверстие серого блока с четырьмя штифтами.",
+    "Stelle das Modell beiseite. Baue die erste Stiftführung auf dem Tisch. Stecke von oben einen schwarzen Stift in das mittlere Loch eines grauen Blocks mit vier Stiften."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "2780-0": 1,
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-36.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the end holes of a red 11-hole beam onto one pin of this block and one pin of a second block. Both blocks point the same way.",
+    "Trykk endehullene i en rød bjelke med 11 hull på én pinne i denne klossen og én pinne i en ny kloss. Begge klossene peker samme vei.",
+    "Наденьте красную балку с 11 отверстиями крайними отверстиями на один штифт этого блока и один штифт второго блока. Оба блока смотрят в одну сторону.",
+    "Drücke die Endlöcher eines roten Trägers mit 11 Löchern auf einen Stift dieses Blocks und einen Stift eines zweiten Blocks. Beide Blöcke zeigen in dieselbe Richtung."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "32525-4": 1,
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-37.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two black pins into the outer side of the second block.",
+    "Skyv to svarte pinner inn i yttersiden av den andre klossen.",
+    "Снаружи вставьте во второй блок два чёрных штифта.",
+    "Stecke zwei schwarze Stifte außen in den zweiten Block."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-38.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the middle hole of a 3-hole beam onto each black pin. Both beams stand upright.",
+    "Trykk midthullet i en bjelke med 3 hull på hver svarte pinne. Begge bjelkene står på høykant.",
+    "На каждый чёрный штифт наденьте средним отверстием балку с 3 отверстиями. Обе балки стоят вертикально.",
+    "Drücke das mittlere Loch eines Trägers mit 3 Löchern auf jeden schwarzen Stift. Beide Träger stehen aufrecht."
+   ],
+   "pages": [
+    22,
+    22
+   ],
+   "parts": {
+    "32523-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-39.png"
+   ]
+  },
+  {
+   "text": [
+    "Stand the model on its feet, side without gears towards you. Press the pen guide onto both upper beams. The red beam lies over the second hole from the middle, the upright beams on the side without gears.",
+    "Sett modellen på føttene med siden uten tannhjul mot deg. Trykk penneføringen på begge de øvre bjelkene. Den røde bjelken ligger over andre hull fra midten, de stående bjelkene er på siden uten tannhjul.",
+    "Поставьте модель на ноги стороной без шестерён к себе. Наденьте направляющую на обе верхние балки. Красная балка лежит над вторым отверстием от середины, вертикальные балки находятся на стороне без шестерён.",
+    "Stelle das Modell auf die Füße, die Seite ohne Zahnräder zu dir. Drücke die Stiftführung auf beide oberen Träger. Der rote Träger liegt über dem zweiten Loch von der Mitte, die stehenden Träger auf der Seite ohne Zahnräder."
+   ],
+   "pages": [
+    23,
+    23
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-40.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the cross brace on the table. Push a blue axle pin into the cross hole of a red block, cross end first. It points down.",
+    "Bygg tverrstaget på bordet. Skyv en blå akselpinne inn i krysshullet i en rød kloss, kryssenden først. Den peker ned.",
+    "Соберите на столе поперечину. Вставьте синий осевой штифт крестовым концом в крестовое отверстие красного блока. Он смотрит вниз.",
+    "Baue die Querstrebe auf dem Tisch. Stecke einen blauen Achsstift in das Kreuzloch eines roten Blocks, das Kreuzende zuerst. Er zeigt nach unten."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "42003-4": 1,
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/plott3r-41.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two long blue pins through the last two holes at each end of a 9-hole beam, long end first. Press the red block onto one pair.",
+    "Skyv to lange blå pinner gjennom de to siste hullene i hver ende av en bjelke med 9 hull, den lange enden først. Trykk den røde klossen på det ene paret.",
+    "Проденьте по два длинных синих штифта через два последних отверстия с каждого края балки с 9 отверстиями, длинным концом вперёд. На одну пару наденьте красный блок.",
+    "Stecke je zwei lange blaue Stifte durch die letzten zwei Löcher an jedem Ende eines Trägers mit 9 Löchern, das lange Ende zuerst. Drücke den roten Block auf ein Paar."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "40490-0": 1,
+    "6558-1": 4
+   },
+   "pictures": [
+    "steps/plott3r-42.png"
+   ]
+  },
+  {
+   "text": [
+    "Put a blue axle pin into another red block and press the block onto the other side of the same pair.",
+    "Sett en blå akselpinne i en ny rød kloss og trykk klossen på den andre siden av det samme paret.",
+    "Вставьте синий осевой штифт в другой красный блок и наденьте блок на ту же пару с другой стороны.",
+    "Stecke einen blauen Achsstift in einen weiteren roten Block und drücke den Block von der anderen Seite auf dasselbe Paar."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "42003-4": 1,
+    "43093-1": 1
+   },
+   "pictures": [
+    "steps/plott3r-43.png"
+   ]
+  },
+  {
+   "text": [
+    "Do the same at the other end. All four blue axle pins point down.",
+    "Gjør det samme i den andre enden. Alle fire blå akselpinner peker ned.",
+    "Сделайте то же самое на другом конце. Все четыре синих осевых штифта смотрят вниз.",
+    "Mache dasselbe am anderen Ende. Alle vier blauen Achsstifte zeigen nach unten."
+   ],
+   "pages": [
+    24,
+    24
+   ],
+   "parts": {
+    "42003-4": 2,
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/plott3r-44.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the cross brace onto the upper beams, right next to the red beam. The blue pins go into the holes on each side of the middle hole.",
+    "Trykk tverrstaget på de øvre bjelkene, rett ved siden av den røde bjelken. De blå pinnene går i hullene på hver side av midthullet.",
+    "Наденьте поперечину на верхние балки рядом с красной балкой. Синие штифты входят в отверстия по обе стороны от среднего.",
+    "Drücke die Querstrebe auf die oberen Träger, direkt neben den roten Träger. Die blauen Stifte kommen in die Löcher links und rechts vom Mittelloch."
+   ],
+   "pages": [
+    25,
+    25
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-45.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the second pen guide on the table. Push two blue axle pins into the side of a grey block, round end first. Press the cross hole of a 2-hole beam onto each. The beams hang down.",
+    "Bygg den andre penneføringen på bordet. Skyv to blå akselpinner inn i siden av en grå kloss, den runde enden først. Trykk krysshullet i en bjelke med 2 hull på hver av dem. Bjelkene henger ned.",
+    "Соберите на столе вторую направляющую. Вставьте сбоку в серый блок два синих осевых штифта круглым концом. На каждый наденьте крестовым отверстием балку с 2 отверстиями. Балки свисают вниз.",
+    "Baue die zweite Stiftführung auf dem Tisch. Stecke zwei blaue Achsstifte seitlich in einen grauen Block, das runde Ende zuerst. Drücke auf jeden das Kreuzloch eines Trägers mit 2 Löchern. Die Träger hängen nach unten."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {
+    "43093-1": 2,
+    "48989-71": 1,
+    "60483-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-46.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the end holes of a red 11-hole beam onto one pin of this block and one pin of a second block. Both blocks point the same way. Push two black pins into the outer side of the second block.",
+    "Trykk endehullene i en rød bjelke med 11 hull på én pinne i denne klossen og én pinne i en ny kloss. Begge klossene peker samme vei. Skyv to svarte pinner inn i yttersiden av den andre klossen.",
+    "Наденьте красную балку с 11 отверстиями крайними отверстиями на один штифт этого блока и один штифт второго блока. Оба блока смотрят в одну сторону. Снаружи вставьте во второй блок два чёрных штифта.",
+    "Drücke die Endlöcher eines roten Trägers mit 11 Löchern auf einen Stift dieses Blocks und einen Stift eines zweiten Blocks. Beide Blöcke zeigen in dieselbe Richtung. Stecke zwei schwarze Stifte außen in den zweiten Block."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {
+    "2780-0": 2,
+    "32525-4": 1,
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-47.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the middle hole of a 3-hole beam onto each black pin. Both beams stand upright.",
+    "Trykk midthullet i en bjelke med 3 hull på hver svarte pinne. Begge bjelkene står på høykant.",
+    "На каждый чёрный штифт наденьте средним отверстием балку с 3 отверстиями. Обе балки стоят вертикально.",
+    "Drücke das mittlere Loch eines Trägers mit 3 Löchern auf jeden schwarzen Stift. Beide Träger stehen aufrecht."
+   ],
+   "pages": [
+    26,
+    26
+   ],
+   "parts": {
+    "32523-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-48.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the second pen guide onto the upper beams, parallel to the first. The 2-hole beams hang on the gear side.",
+    "Trykk den andre penneføringen på de øvre bjelkene, parallelt med den første. Bjelkene med 2 hull henger på tannhjulssiden.",
+    "Наденьте вторую направляющую на верхние балки параллельно первой. Балки с 2 отверстиями висят со стороны шестерён.",
+    "Drücke die zweite Stiftführung auf die oberen Träger, parallel zur ersten. Die Träger mit 2 Löchern hängen auf der Zahnradseite."
+   ],
+   "pages": [
+    27,
+    27
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-49.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the paper motor. Hold a red block between the two ears of a large motor, its round hole on the side of the red hub. Push the 3L axle with stop through all three.",
+    "Bygg papirmotoren. Hold en rød kloss mellom de to ørene på en stor motor med det runde hullet mot det røde navet. Skyv 3L-akselen med stopp gjennom alle tre.",
+    "Соберите мотор подачи бумаги. Поместите красный блок между двумя проушинами большого мотора круглым отверстием в сторону красной ступицы. Проденьте через всё ось 3L с упором.",
+    "Baue den Papiermotor. Halte einen roten Block zwischen die zwei Laschen eines großen Motors, das runde Loch zur roten Nabe hin. Schiebe die 3L-Achse mit Anschlag durch alle drei."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "6536-4": 1,
+    "6587-28": 1,
+    "95658-15": 1
+   },
+   "pictures": [
+    "steps/plott3r-50.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the 20-tooth gear against the motor hub. Push the 4L axle with stop through both, until its stop is one hole (8 mm) from the gear. The feed axle needs the rest of the hub.",
+    "Hold tannhjulet med 20 tenner inntil motornavet. Skyv 4L-akselen med stopp gjennom begge til stoppen er ett hull (8 mm) fra tannhjulet. Resten av navet trengs til mateakselen.",
+    "Приложите шестерню на 20 зубьев к ступице мотора. Проденьте через них ось 4L с упором, пока до упора не останется один шаг (8 мм). Остальное место в ступице нужно для оси подачи.",
+    "Halte das Zahnrad mit 20 Zähnen an die Motornabe. Schiebe die 4L-Achse mit Anschlag durch beide, bis der Anschlag noch ein Loch (8 mm) vom Zahnrad entfernt ist. Den Rest der Nabe braucht die Einzugsachse."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "32269-0": 1,
+    "87083-72": 1
+   },
+   "pictures": [
+    "steps/plott3r-51.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the motor over. Press a grey block with four pins into the two outer holes on top of the motor, on the side without the gear.",
+    "Snu motoren. Trykk en grå kloss med fire pinner inn i de to ytre hullene øverst på motoren, på siden uten tannhjul.",
+    "Переверните мотор. Вставьте серый блок с четырьмя штифтами в два крайних отверстия сверху мотора, со стороны без шестерни.",
+    "Drehe den Motor um. Drücke einen grauen Block mit vier Stiften in die zwei äußeren Löcher oben am Motor, auf der Seite ohne Zahnrad."
+   ],
+   "pages": [
+    28,
+    28
+   ],
+   "parts": {
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-52.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around, gears towards you. Slide the motor onto the axle of the small gear and the grey block into the 2-hole beams. Hold the motor until its stand is on.",
+    "Snu modellen så tannhjulene vender mot deg. Skyv motoren inn på akselen til det lille tannhjulet og den grå klossen inn i bjelkene med 2 hull. Hold motoren til stativet er på.",
+    "Поверните модель шестернями к себе. Наденьте мотор на ось малой шестерни, а серый блок вставьте в балки с 2 отверстиями. Держите мотор, пока не будет стойки.",
+    "Drehe das Modell um, die Zahnräder zu dir. Schiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern. Halte den Motor, bis sein Ständer sitzt."
+   ],
+   "pages": [
+    29,
+    30
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-53.png"
+   ]
+  },
+  {
+   "text": [
+    "Build a stand for the motor on the table. Push black pins into a 5-hole beam: second and fourth holes on one side, both end holes on the other.",
+    "Bygg et stativ til motoren på bordet. Skyv svarte pinner inn i en bjelke med 5 hull: andre og fjerde hull på den ene siden, begge endehullene på den andre.",
+    "Соберите на столе стойку для мотора. Вставьте чёрные штифты в балку с 5 отверстиями: во второе и четвёртое с одной стороны, в оба крайних с другой.",
+    "Baue auf dem Tisch einen Ständer für den Motor. Stecke schwarze Stifte in einen Träger mit 5 Löchern: zweites und viertes Loch auf einer Seite, beide Endlöcher auf der anderen."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {
+    "2780-0": 4,
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-54.png"
+   ]
+  },
+  {
+   "text": [
+    "Push four black pins into a red 11-hole beam, into the last two holes at each end.",
+    "Skyv fire svarte pinner inn i en rød bjelke med 11 hull, i de to siste hullene i hver ende.",
+    "Вставьте четыре чёрных штифта в красную балку с 11 отверстиями, в два последних отверстия с каждого края.",
+    "Stecke vier schwarze Stifte in einen roten Träger mit 11 Löchern, in die letzten zwei Löcher an jedem Ende."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {
+    "2780-0": 4,
+    "32525-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-55.png"
+   ]
+  },
+  {
+   "text": [
+    "Press two double-bent legs onto the pins. The 5-hole beam goes to the second hole from the top, the round one. The cross hole above stays empty and the feet point outwards.",
+    "Trykk to dobbeltbøyde bein på pinnene. Bjelken med 5 hull sitter i andre hull ovenfra, det runde. Krysshullet over står tomt, og føttene peker utover.",
+    "Наденьте на штифты две ноги с двойным изгибом. Балка с 5 отверстиями крепится ко второму сверху, круглому отверстию. Крестовое отверстие над ним остаётся пустым, ступни смотрят наружу.",
+    "Drücke zwei doppelt gebogene Beine auf die Stifte. Der Träger mit 5 Löchern sitzt im zweiten, runden Loch von oben. Das Kreuzloch darüber bleibt leer, die Füße zeigen nach außen."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {
+    "32009-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-56.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the stand into the two holes of the outer ear at the back of the motor. The motor now stands on it.",
+    "Trykk stativet inn i de to hullene i det ytre øret bak på motoren. Nå står motoren på det.",
+    "Вставьте стойку в два отверстия наружной проушины сзади на моторе. Теперь мотор стоит на ней.",
+    "Drücke den Ständer in die zwei Löcher der äußeren Lasche hinten am Motor. Jetzt steht der Motor darauf."
+   ],
+   "pages": [
+    31,
+    31
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-57.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the pen lift motor on the table. Turn the red hub of the second large motor until one of its holes is straight below the middle. Push a light grey pin into this hole.",
+    "Bygg motoren som løfter pennen, på bordet. Drei det røde navet på den andre store motoren til ett av hullene er rett under midten. Skyv en lysegrå pinne inn i dette hullet.",
+    "Соберите на столе мотор, поднимающий фломастер. Поверните красную ступицу второго большого мотора, чтобы одно отверстие оказалось точно под центром. Вставьте в него светло-серый штифт.",
+    "Baue den Motor für den Stifthub auf dem Tisch. Drehe die rote Nabe des zweiten großen Motors, bis ein Loch genau unter der Mitte liegt. Stecke einen hellgrauen Stift in dieses Loch."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {
+    "3673-71": 1,
+    "95658-15": 1
+   },
+   "pictures": [
+    "steps/plott3r-58.png"
+   ]
+  },
+  {
+   "text": [
+    "Hang a grey double pin on it by its middle hole, one end up and one down. Push the grey tube onto the upper end.",
+    "Heng en grå dobbeltpinne på den etter midthullet, med én ende opp og én ned. Skyv det grå røret på den øvre enden.",
+    "Наденьте на него средним отверстием серый двойной штифт, один конец вверх, другой вниз. На верхний конец наденьте серую трубку.",
+    "Hänge einen grauen Doppelstift mit seinem Mittelloch daran, ein Ende nach oben, eines nach unten. Stecke das graue Rohr auf das obere Ende."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {
+    "62462-71": 1,
+    "87082-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-59.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a second grey double pin into the top of the tube. Press the middle hole of a red joiner onto it, lying along the motor.",
+    "Skyv en grå dobbeltpinne til ned i toppen av røret. Trykk midthullet i en rød kobling på den, slik at den ligger langs motoren.",
+    "Вставьте сверху в трубку второй серый двойной штифт. Наденьте на него средним отверстием красный соединитель вдоль мотора.",
+    "Stecke einen zweiten grauen Doppelstift oben in das Rohr. Drücke das Mittelloch eines roten Verbinders darauf, er liegt längs zum Motor."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {
+    "32034-4": 1,
+    "87082-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-60.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two black pins into the upper holes of a grey block. Press the block into the two outer holes on top of the motor.",
+    "Skyv to svarte pinner inn i de øvre hullene i en grå kloss. Trykk klossen inn i de to ytre hullene øverst på motoren.",
+    "Вставьте два чёрных штифта в верхние отверстия серого блока. Вставьте блок в два крайних отверстия сверху мотора.",
+    "Stecke zwei schwarze Stifte in die oberen Löcher eines grauen Blocks. Drücke den Block in die zwei äußeren Löcher oben am Motor."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {
+    "2780-0": 2,
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-61.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 9-hole beam onto the two black pins, first and third holes. It reaches out over the red hub.",
+    "Trykk en bjelke med 9 hull på de to svarte pinnene, første og tredje hull. Den stikker ut over det røde navet.",
+    "Наденьте балку с 9 отверстиями первым и третьим отверстиями на два чёрных штифта. Она выступает над красной ступицей.",
+    "Drücke einen Träger mit 9 Löchern mit dem ersten und dritten Loch auf die zwei schwarzen Stifte. Er ragt über die rote Nabe hinaus."
+   ],
+   "pages": [
+    33,
+    33
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-62.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the motor around. Push two black pins up into the free end of the beam, first and third holes.",
+    "Snu motoren. Skyv to svarte pinner opp i den frie enden av bjelken, første og tredje hull.",
+    "Поверните мотор. Вставьте снизу два чёрных штифта в свободный конец балки, в первое и третье отверстия.",
+    "Drehe den Motor um. Stecke zwei schwarze Stifte von unten in das freie Ende des Trägers, erstes und drittes Loch."
+   ],
+   "pages": [
+    33,
+    33
+   ],
+   "parts": {
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-63.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a second grey block onto these pins from below.",
+    "Trykk en grå kloss til på disse pinnene nedenfra.",
+    "Снизу наденьте на эти штифты второй серый блок.",
+    "Drücke von unten einen zweiten grauen Block auf diese Stifte."
+   ],
+   "pages": [
+    33,
+    33
+   ],
+   "parts": {
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-64.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 3L axle into the red hub. One hole of its length sticks out.",
+    "Skyv en 3L-aksel inn i det røde navet. Ett hull av lengden stikker ut.",
+    "Вставьте ось 3L в красную ступицу. Наружу выступает один шаг.",
+    "Schiebe eine 3L-Achse in die rote Nabe. Sie ragt ein Loch weit heraus."
+   ],
+   "pages": [
+    33,
+    33
+   ],
+   "parts": {
+    "4519-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-65.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a 20-tooth gear onto the axle. It is a handle for turning the motor.",
+    "Skyv et tannhjul med 20 tenner inn på akselen. Det er et håndtak for å dreie motoren.",
+    "Наденьте на ось шестерню на 20 зубьев. Это ручка, чтобы поворачивать мотор.",
+    "Schiebe ein Zahnrad mit 20 Zähnen auf die Achse. Es ist ein Griff zum Drehen des Motors."
+   ],
+   "pages": [
+    33,
+    33
+   ],
+   "parts": {
+    "32269-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-66.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around, side without gears towards you. Push both grey blocks into the lower holes of the four upright beams. Hold the motor until its stand is on.",
+    "Snu modellen med siden uten tannhjul mot deg. Skyv begge de grå klossene inn i de nederste hullene i de fire stående bjelkene. Hold motoren til stativet er på.",
+    "Поверните модель стороной без шестерён к себе. Вставьте оба серых блока в нижние отверстия четырёх вертикальных балок. Держите мотор, пока не будет стойки.",
+    "Drehe das Modell um, die Seite ohne Zahnräder zu dir. Drücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger. Halte den Motor, bis sein Ständer sitzt."
+   ],
+   "pages": [
+    34,
+    35
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-67.png"
+   ]
+  },
+  {
+   "text": [
+    "Build a second stand on the table. Push black pins into a 5-hole beam: second and fourth holes on one side, both end holes on the other.",
+    "Bygg et stativ til på bordet. Skyv svarte pinner inn i en bjelke med 5 hull: andre og fjerde hull på den ene siden, begge endehullene på den andre.",
+    "Соберите на столе вторую стойку. Вставьте чёрные штифты в балку с 5 отверстиями: во второе и четвёртое с одной стороны, в оба крайних с другой.",
+    "Baue auf dem Tisch einen zweiten Ständer. Stecke schwarze Stifte in einen Träger mit 5 Löchern: zweites und viertes Loch auf einer Seite, beide Endlöcher auf der anderen."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "2780-0": 4,
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-68.png"
+   ]
+  },
+  {
+   "text": [
+    "Push four black pins into a red 11-hole beam, into the last two holes at each end.",
+    "Skyv fire svarte pinner inn i en rød bjelke med 11 hull, i de to siste hullene i hver ende.",
+    "Вставьте четыре чёрных штифта в красную балку с 11 отверстиями, в два последних отверстия с каждого края.",
+    "Stecke vier schwarze Stifte in einen roten Träger mit 11 Löchern, in die letzten zwei Löcher an jedem Ende."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "2780-0": 4,
+    "32525-4": 1
+   },
+   "pictures": [
+    "steps/plott3r-69.png"
+   ]
+  },
+  {
+   "text": [
+    "Press two double-bent legs onto the pins. The 5-hole beam goes to the second hole from the top, the round one. The cross hole above stays empty and the feet point outwards.",
+    "Trykk to dobbeltbøyde bein på pinnene. Bjelken med 5 hull sitter i andre hull ovenfra, det runde. Krysshullet over står tomt, og føttene peker utover.",
+    "Наденьте на штифты две ноги с двойным изгибом. Балка с 5 отверстиями крепится ко второму сверху, круглому отверстию. Крестовое отверстие над ним остаётся пустым, ступни смотрят наружу.",
+    "Drücke zwei doppelt gebogene Beine auf die Stifte. Der Träger mit 5 Löchern sitzt im zweiten, runden Loch von oben. Das Kreuzloch darüber bleibt leer, die Füße zeigen nach außen."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {
+    "32009-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-70.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the stand onto the back of the second motor.",
+    "Trykk stativet på baksiden av den andre motoren.",
+    "Наденьте стойку сзади на второй мотор.",
+    "Drücke den Ständer hinten an den zweiten Motor."
+   ],
+   "pages": [
+    36,
+    36
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-71.png"
+   ]
+  },
+  {
+   "text": [
+    "Build a bridge on the table. Push two black pins into two 9-hole beams each: first and third holes from the outer end.",
+    "Bygg en bro på bordet. Skyv to svarte pinner inn i hver av to bjelker med 9 hull: første og tredje hull fra den ytre enden.",
+    "Соберите на столе перемычку. В каждую из двух балок с 9 отверстиями вставьте по два чёрных штифта: в первое и третье отверстия от наружного конца.",
+    "Baue auf dem Tisch eine Brücke. Stecke in zwei Träger mit 9 Löchern je zwei schwarze Stifte: erstes und drittes Loch vom äußeren Ende."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {
+    "2780-0": 4,
+    "40490-0": 2
+   },
+   "pictures": [
+    "steps/plott3r-72.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two more pins into the inner end of each beam, first and third holes.",
+    "Skyv to pinner til inn i den indre enden av hver bjelke, første og tredje hull.",
+    "Вставьте ещё по два штифта во внутренний конец каждой балки, в первое и третье отверстия.",
+    "Stecke zwei weitere Stifte in das innere Ende jedes Trägers, erstes und drittes Loch."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/plott3r-73.png"
+   ]
+  },
+  {
+   "text": [
+    "Join both beams with a 7-hole beam. Its middle hole stays empty.",
+    "Skjøt bjelkene med en bjelke med 7 hull. Midthullet står tomt.",
+    "Соедините обе балки балкой с 7 отверстиями. Её среднее отверстие остаётся пустым.",
+    "Verbinde beide Träger mit einem Träger mit 7 Löchern. Sein Mittelloch bleibt leer."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {
+    "32524-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-74.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the bridge into both large motors, just above their sockets.",
+    "Trykk broen inn i begge de store motorene, rett over kontaktene.",
+    "Вставьте перемычку в оба больших мотора, прямо над разъёмами.",
+    "Drücke die Brücke in beide großen Motoren, direkt über ihren Buchsen."
+   ],
+   "pages": [
+    37,
+    37
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-75.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the carriage motor on the table. Push the red 2L axle into the medium motor. Slide on the tan gear, teeth outwards.",
+    "Bygg vognmotoren på bordet. Skyv den røde 2L-akselen inn i den mellomstore motoren. Sett på det lysebrune tannhjulet med tennene utover.",
+    "Соберите на столе мотор каретки. Вставьте красную ось 2L в средний мотор. Наденьте бежевую шестерню зубьями наружу.",
+    "Baue den Schlittenmotor auf dem Tisch. Schiebe die rote 2L-Achse in den mittleren Motor. Setze das beige Zahnrad auf, Zähne nach außen."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "32062-4": 1,
+    "6589-19": 1,
+    "99455-15": 1
+   },
+   "pictures": [
+    "steps/plott3r-76.png"
+   ]
+  },
+  {
+   "text": [
+    "Push three black pins into the round holes of the two ears, and two into the side of the motor. In the near ear, the round hole next to the tan gear stays empty.",
+    "Skyv tre svarte pinner inn i de runde hullene i de to ørene, og to inn i siden av motoren. I det nærmeste øret står det runde hullet ved det lysebrune tannhjulet tomt.",
+    "Вставьте три чёрных штифта в круглые отверстия двух проушин и ещё два сбоку в мотор. В ближней проушине круглое отверстие рядом с бежевой шестернёй остаётся пустым.",
+    "Stecke drei schwarze Stifte in die runden Löcher der zwei Laschen und zwei seitlich in den Motor. In der vorderen Lasche bleibt das runde Loch neben dem beigen Zahnrad leer."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "2780-0": 5
+   },
+   "pictures": [
+    "steps/plott3r-77.png",
+    "steps/plott3r-77a.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 9-hole beam onto the two pins of the far ear, with its second and fourth holes from the socket end. Push black pins into its first and fifth holes from the other end.",
+    "Trykk en bjelke med 9 hull på de to pinnene i det bakre øret, med andre og fjerde hull fra kontaktenden. Skyv svarte pinner inn i første og femte hull fra den andre enden.",
+    "Наденьте балку с 9 отверстиями на два штифта дальней проушины вторым и четвёртым отверстиями со стороны разъёма. С другого конца вставьте чёрные штифты в первое и пятое отверстия.",
+    "Drücke einen Träger mit 9 Löchern mit dem zweiten und vierten Loch von der Buchse her auf die zwei Stifte der hinteren Lasche. Stecke vom anderen Ende her schwarze Stifte in das erste und fünfte Loch."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "2780-0": 2,
+    "40490-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-78.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 5-hole beam onto these two pins.",
+    "Trykk en bjelke med 5 hull på disse to pinnene.",
+    "Наденьте на эти два штифта балку с 5 отверстиями.",
+    "Drücke einen Träger mit 5 Löchern auf diese zwei Stifte."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-79.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into the upper hole of a grey block that is nearer the motor. Press the block into the second and fourth holes of the 5-hole beam.",
+    "Skyv en svart pinne inn i det øvre hullet i en grå kloss som er nærmest motoren. Trykk klossen inn i andre og fjerde hull i bjelken med 5 hull.",
+    "Вставьте чёрный штифт в верхнее отверстие серого блока, ближнее к мотору. Вставьте блок во второе и четвёртое отверстия балки с 5 отверстиями.",
+    "Stecke einen schwarzen Stift in das obere Loch eines grauen Blocks, das näher am Motor liegt. Drücke den Block in das zweite und vierte Loch des Trägers mit 5 Löchern."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "2780-0": 1,
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-80.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a second 5-hole beam onto the grey block, level with the first. Push black pins into its two end holes.",
+    "Trykk en bjelke med 5 hull til på den grå klossen, jevnt med den første. Skyv svarte pinner inn i de to endehullene.",
+    "Наденьте на серый блок вторую балку с 5 отверстиями вровень с первой. Вставьте чёрные штифты в её крайние отверстия.",
+    "Drücke einen zweiten Träger mit 5 Löchern auf den grauen Block, bündig mit dem ersten. Stecke schwarze Stifte in seine zwei Endlöcher."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "2780-0": 2,
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-81.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the second 9-hole beam onto the three pins, level with the first.",
+    "Trykk den andre bjelken med 9 hull på de tre pinnene, jevnt med den første.",
+    "Наденьте на три штифта вторую балку с 9 отверстиями вровень с первой.",
+    "Drücke den zweiten Träger mit 9 Löchern auf die drei Stifte, bündig mit dem ersten."
+   ],
+   "pages": [
+    38,
+    38
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-82.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a 4L axle with stop through the third hole from the socket end of the beam and the cross holes of both ears, up to its stop.",
+    "Skyv en 4L-aksel med stopp gjennom tredje hull fra kontaktenden av bjelken og krysshullene i begge ørene, helt inn til stoppen.",
+    "Проденьте ось 4L с упором через третье отверстие балки со стороны разъёма и крестовые отверстия обеих проушин до упора.",
+    "Schiebe eine 4L-Achse mit Anschlag durch das dritte Loch des Trägers von der Buchse her und die Kreuzlöcher beider Laschen bis zum Anschlag."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "87083-72": 1
+   },
+   "pictures": [
+    "steps/plott3r-83.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into the upper hole of a grey block that is further from the socket. Press the block into the fourth and sixth holes of the beam, counted from the gears.",
+    "Skyv en svart pinne inn i det øvre hullet i en grå kloss som er lengst fra kontakten. Trykk klossen inn i fjerde og sjette hull i bjelken, talt fra tannhjulsenden.",
+    "Вставьте чёрный штифт в верхнее отверстие серого блока, дальнее от разъёма. Вставьте блок в четвёртое и шестое отверстия балки, считая от конца с шестернёй.",
+    "Stecke einen schwarzen Stift in das obere Loch eines grauen Blocks, das weiter von der Buchse weg ist. Drücke den Block in das vierte und sechste Loch des Trägers, vom Zahnradende gezählt."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "2780-0": 1,
+    "48989-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-84.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the third and fifth holes of a 5-hole beam onto the grey block. Push black pins into its second and fourth holes.",
+    "Trykk tredje og femte hull i en bjelke med 5 hull på den grå klossen. Skyv svarte pinner inn i andre og fjerde hull.",
+    "Наденьте балку с 5 отверстиями третьим и пятым отверстиями на серый блок. Вставьте чёрные штифты во второе и четвёртое отверстия.",
+    "Drücke das dritte und fünfte Loch eines Trägers mit 5 Löchern auf den grauen Block. Stecke schwarze Stifte in das zweite und vierte Loch."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "2780-0": 2,
+    "32316-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-85.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the crank on the table. Push the ball pin into the short end of the elbow, ball up.",
+    "Bygg sveiven på bordet. Skyv kulepinnen inn i den korte enden av vinkelen, med kulen opp.",
+    "Соберите на столе кривошип. Вставьте шаровой штифт в короткий конец уголка, шариком вверх.",
+    "Baue die Kurbel auf dem Tisch. Stecke den Kugelstift in das kurze Ende des Winkels, die Kugel nach oben."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "32140-0": 1,
+    "6628-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-86.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the 36-tooth gear in under the grey block until it meshes with the tan gear. Push the 4L axle with stop down through crank, 20-tooth gear, grey block and large gear. The crank turns freely above the beams.",
+    "Skyv tannhjulet med 36 tenner inn under den grå klossen til det griper i det lysebrune. Skyv 4L-akselen med stopp ned gjennom sveiven, tannhjulet med 20 tenner, den grå klossen og det store tannhjulet. Sveiven går fritt over bjelkene.",
+    "Задвиньте шестерню на 36 зубьев под серый блок до зацепления с бежевой. Проденьте сверху ось 4L с упором через кривошип, шестерню на 20 зубьев, серый блок и большую шестерню. Кривошип свободно вращается над балками.",
+    "Schiebe das Zahnrad mit 36 Zähnen unter den grauen Block, bis es in das beige greift. Schiebe die 4L-Achse mit Anschlag von oben durch Kurbel, Zahnrad mit 20 Zähnen, grauen Block und großes Zahnrad. Die Kurbel dreht frei über den Trägern."
+   ],
+   "pages": [
+    39,
+    39
+   ],
+   "parts": {
+    "32269-0": 1,
+    "32498-0": 1,
+    "87083-72": 1
+   },
+   "pictures": [
+    "steps/plott3r-87.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the small grey frame upright and press it onto the two pins in the side of the motor: its corner hole goes on the upper pin. The frame reaches down below the motor.",
+    "Hold den lille grå rammen på høykant og trykk den på de to pinnene i siden av motoren: Hjørnehullet skal på den øvre pinnen. Rammen stikker ned under motoren.",
+    "Держите малую серую раму вертикально и наденьте её на два штифта сбоку в моторе: угловое отверстие на верхний штифт. Рама выступает вниз под мотором.",
+    "Halte den kleinen grauen Rahmen hochkant und drücke ihn auf die zwei Stifte seitlich im Motor: Das Eckloch kommt auf den oberen Stift. Der Rahmen reicht unter den Motor."
+   ],
+   "pages": [
+    40,
+    40
+   ],
+   "parts": {
+    "64179-71": 1
+   },
+   "pictures": [
+    "steps/plott3r-88.png",
+    "steps/plott3r-88a.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around, gears towards you. Push the two black pins into the grey block below the red beam. The small frame stands on the lower 9-hole beam.",
+    "Snu modellen så tannhjulene vender mot deg. Skyv de to svarte pinnene inn i den grå klossen under den røde bjelken. Den lille rammen står på den nederste bjelken med 9 hull.",
+    "Поверните модель шестернями к себе. Вставьте два чёрных штифта в серый блок под красной балкой. Малая рама стоит на нижней балке с 9 отверстиями.",
+    "Drehe das Modell um, die Zahnräder zu dir. Drücke die zwei schwarzen Stifte in den grauen Block unter dem roten Träger. Der kleine Rahmen steht auf dem unteren Träger mit 9 Löchern."
+   ],
+   "pages": [
+    41,
+    41
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-89.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the two red pins at the bottom all the way up. One locks the small frame, the other the large motor.",
+    "Skyv de to røde pinnene på undersiden helt opp. Den ene låser den lille rammen, den andre den store motoren.",
+    "Вдвиньте два нижних красных штифта вверх до конца. Один фиксирует малую раму, другой большой мотор.",
+    "Drücke die zwei roten Stifte unten ganz nach oben. Einer hält den kleinen Rahmen, der andere den großen Motor."
+   ],
+   "pages": [
+    42,
+    42
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-90.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a 9-hole beam onto the three upright black pins: first, fourth and sixth holes from the outer end.",
+    "Trykk en bjelke med 9 hull på de tre stående svarte pinnene: første, fjerde og sjette hull fra den ytre enden.",
+    "Наденьте балку с 9 отверстиями на три вертикальных чёрных штифта: первым, четвёртым и шестым отверстиями от наружного конца.",
+    "Drücke einen Träger mit 9 Löchern auf die drei stehenden schwarzen Stifte: erstes, viertes und sechstes Loch vom äußeren Ende."
+   ],
+   "pages": [
+    43,
+    43
+   ],
+   "parts": {
+    "40490-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-91.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around. Push the two red pins sideways into the large motor on the gear side, until their bushes touch the 13-hole beam.",
+    "Snu modellen. Skyv de to røde pinnene sidelengs inn i den store motoren på tannhjulssiden, til kragene ligger mot bjelken med 13 hull.",
+    "Поверните модель. Вдвиньте два красных штифта вбок в большой мотор со стороны шестерён, пока их втулки не коснутся балки с 13 отверстиями.",
+    "Drehe das Modell um. Drücke die zwei roten Stifte seitlich in den großen Motor auf der Zahnradseite, bis ihre Köpfe am Träger mit 13 Löchern anliegen."
+   ],
+   "pages": [
+    44,
+    45
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-92.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the paper guide on the table. Push two 5L axles into a red joiner, as far as they go.",
+    "Bygg papirføringen på bordet. Skyv to 5L-aksler inn i en rød kobling, så langt de går.",
+    "Соберите на столе направляющую для бумаги. Вставьте две оси 5L в красный соединитель до упора.",
+    "Baue die Papierführung auf dem Tisch. Schiebe zwei 5L-Achsen bis zum Anschlag in einen roten Verbinder."
+   ],
+   "pages": [
+    46,
+    46
+   ],
+   "parts": {
+    "32034-4": 1,
+    "32073-71": 2
+   },
+   "pictures": [
+    "steps/plott3r-93.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide a red bush onto each end. Slide a double-bent arm onto one end by its second hole, the round one, so that it swings freely.",
+    "Skyv en rød bøssing inn på hver ende. Skyv en dobbeltbøyd arm inn på den ene enden gjennom det andre hullet, det runde, slik at den svinger fritt.",
+    "Наденьте на каждый конец по красной втулке. На один конец наденьте рычаг с двойным изгибом вторым, круглым отверстием, чтобы он свободно качался.",
+    "Schiebe auf jedes Ende eine rote Buchse. Schiebe einen doppelt gebogenen Arm mit seinem zweiten, runden Loch auf ein Ende, sodass er frei schwingt."
+   ],
+   "pages": [
+    46,
+    46
+   ],
+   "parts": {
+    "32009-0": 1,
+    "3713-4": 2
+   },
+   "pictures": [
+    "steps/plott3r-94.png"
+   ]
+  },
+  {
+   "text": [
+    "Join two more 5L axles in the same way. Push them through the cross hole at the far end of the arm.",
+    "Skjøt to 5L-aksler til på samme måte. Skyv dem gjennom krysshullet i den andre enden av armen.",
+    "Так же соедините ещё две оси 5L. Проденьте их через крестовое отверстие на дальнем конце рычага.",
+    "Verbinde zwei weitere 5L-Achsen genauso. Schiebe sie durch das Kreuzloch am anderen Ende des Arms."
+   ],
+   "pages": [
+    46,
+    46
+   ],
+   "parts": {
+    "32034-4": 1,
+    "32073-71": 2
+   },
+   "pictures": [
+    "steps/plott3r-95.png"
+   ]
+  },
+  {
+   "text": [
+    "Slide the second arm onto both axles, parallel to the first. Push a red block onto each end of the lower axle, its round hole pointing up and down.",
+    "Skyv den andre armen inn på begge akslene, parallelt med den første. Skyv en rød kloss inn på hver ende av den nedre akselen, med det runde hullet loddrett.",
+    "Наденьте второй рычаг на обе оси параллельно первому. На концы нижней оси наденьте по красному блоку круглым отверстием вертикально.",
+    "Schiebe den zweiten Arm auf beide Achsen, parallel zum ersten. Schiebe auf jedes Ende der unteren Achse einen roten Block, das runde Loch senkrecht."
+   ],
+   "pages": [
+    46,
+    46
+   ],
+   "parts": {
+    "32009-0": 1,
+    "6536-4": 2
+   },
+   "pictures": [
+    "steps/plott3r-96.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model around, gears towards you. Press the two red blocks onto the free grey pins beside the front red beam. Swing the arms by hand: they move up and down together.",
+    "Snu modellen så tannhjulene vender mot deg. Trykk de to røde klossene på de ledige grå pinnene ved den fremste røde bjelken. Sving armene for hånd: De går opp og ned sammen.",
+    "Поверните модель шестернями к себе. Наденьте два красных блока на свободные серые штифты у передней красной балки. Покачайте рычаги рукой: они поднимаются и опускаются вместе.",
+    "Drehe das Modell um, die Zahnräder zu dir. Drücke die zwei roten Blöcke auf die freien grauen Stifte am vorderen roten Träger. Schwenke die Arme von Hand: Sie gehen gemeinsam auf und ab."
+   ],
+   "pages": [
+    47,
+    48
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-97.png"
+   ]
+  },
+  {
+   "text": [
+    "Build the pen carriage on the table. Push four long blue pins through the feet of two T pieces, long end first, and into a 13-hole beam: second, fourth, sixth and eighth holes.",
+    "Bygg pennevognen på bordet. Skyv fire lange blå pinner gjennom føttene på to T-stykker, den lange enden først, og inn i en bjelke med 13 hull: andre, fjerde, sjette og åttende hull.",
+    "Соберите на столе каретку. Проденьте четыре длинных синих штифта длинным концом через ножки двух Т-образных балок в балку с 13 отверстиями: во второе, четвёртое, шестое и восьмое отверстия.",
+    "Baue den Stiftschlitten auf dem Tisch. Stecke vier lange blaue Stifte, langes Ende zuerst, durch die Füße von zwei T-Stücken in einen Träger mit 13 Löchern: zweites, viertes, sechstes und achtes Loch."
+   ],
+   "pages": [
+    49,
+    49
+   ],
+   "parts": {
+    "41239-0": 1,
+    "60484-0": 2,
+    "6558-1": 4
+   },
+   "pictures": [
+    "steps/plott3r-98.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the second 13-hole beam onto the pins, level with the first.",
+    "Trykk den andre bjelken med 13 hull på pinnene, jevnt med den første.",
+    "Наденьте на штифты вторую балку с 13 отверстиями вровень с первой.",
+    "Drücke den zweiten Träger mit 13 Löchern auf die Stifte, bündig mit dem ersten."
+   ],
+   "pages": [
+    49,
+    49
+   ],
+   "parts": {
+    "41239-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-99.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a long blue pin, long end first, through the top hole of each T piece and into the middle hole of a red block. The cross hole of the block is at the bottom.",
+    "Skyv en lang blå pinne, den lange enden først, gjennom det øverste hullet i hvert T-stykke og inn i midthullet i en rød kloss. Krysshullet i klossen er nederst.",
+    "Проденьте длинный синий штифт длинным концом через верхнее отверстие каждой Т-образной балки в среднее отверстие красного блока. Крестовое отверстие блока внизу.",
+    "Stecke einen langen blauen Stift, langes Ende zuerst, durch das obere Loch jedes T-Stücks in das Mittelloch eines roten Blocks. Das Kreuzloch des Blocks ist unten."
+   ],
+   "pages": [
+    49,
+    49
+   ],
+   "parts": {
+    "42003-4": 2,
+    "6558-1": 2
+   },
+   "pictures": [
+    "steps/plott3r-100.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a grey double pin into the upper hole of each red block. The hole in its middle points up.",
+    "Skyv en grå dobbeltpinne inn i det øvre hullet i hver røde kloss. Hullet i midten peker opp.",
+    "Вставьте серый двойной штифт в верхнее отверстие каждого красного блока. Отверстие в его середине смотрит вверх.",
+    "Stecke einen grauen Doppelstift in das obere Loch jedes roten Blocks. Das Loch in seiner Mitte zeigt nach oben."
+   ],
+   "pages": [
+    49,
+    49
+   ],
+   "parts": {
+    "87082-71": 2
+   },
+   "pictures": [
+    "steps/plott3r-101.png"
+   ]
+  },
+  {
+   "text": [
+    "Press the other two red blocks onto the pins, cross holes at the bottom. Push a black pin down into each grey hole.",
+    "Trykk de to andre røde klossene på pinnene med krysshullene nederst. Skyv en svart pinne ned i hvert grå hull.",
+    "Наденьте на штифты два других красных блока крестовыми отверстиями вниз. В каждое серое отверстие вставьте сверху чёрный штифт.",
+    "Drücke die beiden anderen roten Blöcke auf die Stifte, Kreuzlöcher unten. Stecke von oben einen schwarzen Stift in jedes graue Loch."
+   ],
+   "pages": [
+    49,
+    49
+   ],
+   "parts": {
+    "2780-0": 2,
+    "42003-4": 2
+   },
+   "pictures": [
+    "steps/plott3r-102.png"
+   ]
+  },
+  {
+   "text": [
+    "Set a red split block around the cross hole of each red block on one side. Push an 8L axle with stop through two flat red blocks, then through everything on this side. The flat blocks go on the end near the T piece.",
+    "Sett en rød gaffelkloss rundt krysshullet i hver røde kloss på den ene siden. Skyv en 8L-aksel med stopp gjennom to flate røde klosser og så gjennom alt på denne siden. De flate klossene sitter i enden ved T-stykket.",
+    "С одной стороны поставьте красные вилки вокруг крестовых отверстий красных блоков. Проденьте ось 8L с упором через два плоских красных блока, затем через всё на этой стороне. Плоские блоки стоят у того конца, где Т-образная балка.",
+    "Setze auf einer Seite einen roten Gabelblock um das Kreuzloch jedes roten Blocks. Schiebe eine 8L-Achse mit Anschlag durch zwei flache rote Blöcke und dann durch alles auf dieser Seite. Die flachen Blöcke sitzen am Ende beim T-Stück."
+   ],
+   "pages": [
+    50,
+    50
+   ],
+   "parts": {
+    "32184-4": 2,
+    "41678-4": 2,
+    "55013-72": 1
+   },
+   "pictures": [
+    "steps/plott3r-103.png"
+   ]
+  },
+  {
+   "text": [
+    "Do the same on the other side with two split blocks and the second 8L axle. The stops of both axles touch the outer flat block.",
+    "Gjør det samme på den andre siden med to gaffelklosser og den andre 8L-akselen. Stoppene på begge akslene ligger mot den ytre flate klossen.",
+    "Сделайте то же самое на другой стороне с двумя вилками и второй осью 8L. Упоры обеих осей прилегают к наружному плоскому блоку.",
+    "Mache dasselbe auf der anderen Seite mit zwei Gabelblöcken und der zweiten 8L-Achse. Die Anschläge beider Achsen liegen am äußeren flachen Block an."
+   ],
+   "pages": [
+    50,
+    50
+   ],
+   "parts": {
+    "41678-4": 2,
+    "55013-72": 1
+   },
+   "pictures": [
+    "steps/plott3r-104.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a grey clamp piece onto each black pin, open sides facing each other. Push a 5L axle through the inner cross holes of each piece.",
+    "Trykk et grått klemmestykke på hver svarte pinne med åpningene mot hverandre. Skyv en 5L-aksel gjennom de indre krysshullene i hvert stykke.",
+    "Наденьте на каждый чёрный штифт серую половину зажима, открытыми сторонами друг к другу. Проденьте через внутренние крестовые отверстия каждой половины ось 5L.",
+    "Drücke auf jeden schwarzen Stift ein graues Klemmstück, die offenen Seiten zueinander. Schiebe durch die inneren Kreuzlöcher jedes Stücks eine 5L-Achse."
+   ],
+   "pages": [
+    50,
+    50
+   ],
+   "parts": {
+    "32073-71": 2,
+    "92907-71": 2
+   },
+   "pictures": [
+    "steps/plott3r-105.png"
+   ]
+  },
+  {
+   "text": [
+    "Join both axles with a red block on each side, right up to the grey pieces. The axle ends stick out 4 mm.",
+    "Koble sammen begge akslene med en rød kloss på hver side, helt inntil de grå stykkene. Akselendene stikker 4 mm ut.",
+    "Соедините обе оси с каждой стороны красным блоком вплотную к серым половинам. Концы осей выступают на 4 мм.",
+    "Verbinde beide Achsen auf jeder Seite mit einem roten Block, ganz an den grauen Stücken. Die Achsenden stehen 4 mm über."
+   ],
+   "pages": [
+    50,
+    50
+   ],
+   "parts": {
+    "32184-4": 2
+   },
+   "pictures": [
+    "steps/plott3r-106.png"
+   ]
+  },
+  {
+   "text": [
+    "Push the last ball pin into the middle hole of the outer flat block, ball up. Snap the short link onto it.",
+    "Skyv den siste kulepinnen inn i midthullet i den ytre flate klossen, med kulen opp. Klikk det korte staget på den.",
+    "Вставьте последний шаровой штифт в среднее отверстие наружного плоского блока, шариком вверх. Защёлкните на нём короткую тягу.",
+    "Stecke den letzten Kugelstift in das Mittelloch des äußeren flachen Blocks, Kugel nach oben. Raste die kurze Stange darauf ein."
+   ],
+   "pages": [
+    51,
+    51
+   ],
+   "parts": {
+    "32005-0": 1,
+    "6628-0": 1
+   },
+   "pictures": [
+    "steps/plott3r-107.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a felt pen about 11 mm thick down between the grey pieces, until its tip is level with the underside of the long beams. The pen is not in the set. Wrap tape around a thinner pen.",
+    "Skyv en tusj som er omtrent 11 mm tykk, ned mellom de grå stykkene til spissen er jevn med undersiden av de lange bjelkene. Tusjen følger ikke med settet. Surr teip rundt en tynnere tusj.",
+    "Вставьте сверху между серыми половинами фломастер толщиной около 11 мм, чтобы наконечник был вровень с нижней стороной длинных балок. Фломастера в наборе нет. Более тонкий фломастер обмотайте клейкой лентой.",
+    "Schiebe einen etwa 11 mm dicken Filzstift zwischen die grauen Stücke, bis die Spitze bündig mit der Unterseite der langen Träger ist. Der Stift ist nicht im Set. Umwickle einen dünneren Stift mit Klebeband."
+   ],
+   "pages": [
+    51,
+    51
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-108.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model, side without gears towards you. Set the carriage on the red beams, its 13-hole beams between them. Snap the free end of the link onto the ball of the crank.",
+    "Snu modellen med siden uten tannhjul mot deg. Sett vognen på de røde bjelkene, med bjelkene med 13 hull mellom dem. Klikk den frie enden av staget på kulen på sveiven.",
+    "Поверните модель стороной без шестерён к себе. Поставьте каретку на красные балки так, чтобы балки с 13 отверстиями были между ними. Защёлкните свободный конец тяги на шарике кривошипа.",
+    "Drehe das Modell, die Seite ohne Zahnräder zu dir. Setze den Schlitten auf die roten Träger, seine Träger mit 13 Löchern dazwischen. Raste das freie Ende der Stange auf der Kugel der Kurbel ein."
+   ],
+   "pages": [
+    52,
+    52
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-109.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the model a little, the crank towards you. Turn the large gear below the crank one full turn by hand. The carriage must run back and forth without touching anything.",
+    "Drei modellen litt, med sveiven mot deg. Drei det store tannhjulet under sveiven en hel runde for hånd. Vognen skal gå fram og tilbake uten å ta borti noe.",
+    "Немного поверните модель кривошипом к себе. Поверните рукой большую шестерню под кривошипом на полный оборот. Каретка должна ходить туда и обратно, ничего не задевая.",
+    "Drehe das Modell ein wenig, die Kurbel zu dir. Drehe das große Zahnrad unter der Kurbel von Hand einmal ganz herum. Der Schlitten muss hin- und herlaufen, ohne etwas zu berühren."
+   ],
+   "pages": [
+    52,
+    52
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-110.png"
+   ]
+  },
+  {
+   "text": [
+    "Work on the side of the EV3 with the loudspeaker. Push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.",
+    "Arbeid på siden av EV3 med høyttaleren. Skyv tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.",
+    "Работайте с той стороны EV3, где динамик. Вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.",
+    "Arbeite an der Seite des EV3 mit dem Lautsprecher. Stecke an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst."
+   ],
+   "pages": [
+    53,
+    53
+   ],
+   "parts": {
+    "2780-0": 6,
+    "6558-1": 2,
+    "95646-15": 1
+   },
+   "pictures": [
+    "steps/plott3r-111.png"
+   ]
+  },
+  {
+   "text": [
+    "Press on four elbows. At each end the upper one holds the blue pin and points down, the lower one points up. They fit into each other around the three black pins.",
+    "Trykk på fire vinkler. I hver ende holder den øvre den blå pinnen og peker ned, den nedre peker opp. De griper inn i hverandre rundt de tre svarte pinnene.",
+    "Наденьте четыре уголка. На каждом конце верхний уголок держит синий штифт и смотрит вниз, нижний смотрит вверх. Вместе они охватывают три чёрных штифта.",
+    "Drücke vier Winkel auf. An jedem Ende hält der obere den blauen Stift und zeigt nach unten, der untere zeigt nach oben. Sie greifen um die drei schwarzen Stifte ineinander."
+   ],
+   "pages": [
+    53,
+    53
+   ],
+   "parts": {
+    "32140-0": 4
+   },
+   "pictures": [
+    "steps/plott3r-112.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two black pins into the elbows below each blue pin.",
+    "Skyv to svarte pinner inn i vinklene under hver blå pinne.",
+    "Вставьте в уголки под каждым синим штифтом по два чёрных.",
+    "Stecke unter jedem blauen Stift zwei schwarze Stifte in die Winkel."
+   ],
+   "pages": [
+    54,
+    54
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/plott3r-113.png"
+   ]
+  },
+  {
+   "text": [
+    "Turn the EV3 around with the screen up. The ports A to D point the same way as the motor sockets. Press the pins into the three lowest holes of the straight part of each leg, the blue pin on top.",
+    "Snu EV3 med skjermen opp. Portene A til D peker samme vei som motorkontaktene. Trykk pinnene inn i de tre nederste hullene i den rette delen av hvert bein, med den blå pinnen øverst.",
+    "Поверните EV3 экраном вверх. Порты A–D смотрят туда же, куда разъёмы моторов. Вставьте штифты в три нижних отверстия прямой части каждой ноги, синий штифт сверху.",
+    "Drehe den EV3 mit dem Display nach oben um. Die Anschlüsse A bis D zeigen in dieselbe Richtung wie die Motorbuchsen. Drücke die Stifte in die drei unteren Löcher im geraden Teil jedes Beins, der blaue Stift oben."
+   ],
+   "pages": [
+    55,
+    55
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-114.png"
+   ]
+  },
+  {
+   "text": [
+    "Connect the 50 cm lead to port A. Take it under the printer to the medium motor on the far side.",
+    "Koble 50 cm-kabelen til port A. Før den under skriveren til den mellomstore motoren på den andre siden.",
+    "Подключите кабель 50 см к порту A. Проведите его под принтером к среднему мотору на дальней стороне.",
+    "Stecke das 50-cm-Kabel in Anschluss A. Führe es unter dem Drucker zum mittleren Motor auf der anderen Seite."
+   ],
+   "pages": [
+    56,
+    56
+   ],
+   "parts": {},
+   "cables": {
+    "50 cm": 1
+   },
+   "pictures": [
+    "steps/plott3r-115.png",
+    "steps/plott3r-115a.png"
+   ]
+  },
+  {
+   "text": [
+    "Connect the 25 cm lead to port B and to the large motor next to the EV3.",
+    "Koble 25 cm-kabelen til port B og til den store motoren ved siden av EV3.",
+    "Подключите кабель 25 см к порту B и к большому мотору рядом с EV3.",
+    "Stecke das 25-cm-Kabel in Anschluss B und in den großen Motor neben dem EV3."
+   ],
+   "pages": [
+    57,
+    57
+   ],
+   "parts": {},
+   "cables": {
+    "25 cm": 1
+   },
+   "pictures": [
+    "steps/plott3r-116.png"
+   ]
+  },
+  {
+   "text": [
+    "Connect the 35 cm lead to port C and to the large motor on the gear side. Port D stays empty. Keep all leads clear of the wheels, gears and paper.",
+    "Koble 35 cm-kabelen til port C og til den store motoren på tannhjulssiden. Port D står tom. Hold alle kablene unna hjul, tannhjul og papir.",
+    "Подключите кабель 35 см к порту C и к большому мотору со стороны шестерён. Порт D остаётся пустым. Кабели не должны задевать колёса, шестерни и бумагу.",
+    "Stecke das 35-cm-Kabel in Anschluss C und in den großen Motor auf der Zahnradseite. Anschluss D bleibt leer. Halte alle Kabel von Rädern, Zahnrädern und Papier fern."
+   ],
+   "pages": [
+    58,
+    58
+   ],
+   "parts": {},
+   "cables": {
+    "35 cm": 1
+   },
+   "pictures": [
+    "steps/plott3r-117.png"
+   ]
+  },
+  {
+   "text": [
+    "Look at the printer from the other end of the EV3. Turn the handle from step 66 until the grey rod under the carriage is at its lowest. Slide the pen up or down until its tip just touches the paper.",
+    "Se på skriveren fra den andre enden av EV3. Drei håndtaket fra trinn 66 til den grå stangen under vognen er helt nede. Skyv tusjen opp eller ned til spissen så vidt berører papiret.",
+    "Посмотрите на принтер с другого конца EV3. Поверните ручку из шага 66, пока серый стержень под кареткой не окажется в самом низу. Сдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.",
+    "Schau den Drucker vom anderen Ende des EV3 an. Drehe den Griff aus Schritt 66, bis die graue Stange unter dem Schlitten ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt."
+   ],
+   "pages": [
+    58,
+    58
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-118.png"
+   ]
+  },
+  {
+   "text": [
+    "Your BANNER PRINT3R is ready. Design by Ralph Hempel. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.",
+    "Din BANNER PRINT3R er ferdig. Konstruksjon av Ralph Hempel. Original byggeveiledning av Ralph Hempel og Philippe «Philo» Hurbain.",
+    "Ваш BANNER PRINT3R готов. Конструкция: Ralph Hempel. Оригинальная инструкция: Ralph Hempel и Philippe «Philo» Hurbain.",
+    "Dein BANNER PRINT3R ist fertig. Entwurf von Ralph Hempel. Originalbauanleitung von Ralph Hempel und Philippe „Philo“ Hurbain."
+   ],
+   "pages": [
+    59,
+    59
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/plott3r-119.png",
+    "steps/plott3r-119a.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "endeavour",
+  "group": "EV3Lessons",
+  "author": "Seshan brothers",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "endeavour",
+      "name": "Endeavour",
+      "kit": 45544,
+      "lesson": "endeavour",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "1": "touch",
+        "2": "gyro",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "A23",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

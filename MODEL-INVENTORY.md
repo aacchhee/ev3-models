@@ -1,0 +1,60 @@
+# Model inventory
+
+See the [guide rules](BUILDING-GUIDE-RULES.md) and [source credits](studio/guides/INVENTORY.md). A drawing alone cannot confirm a physical build.
+
+| Robot | Instructions | CAD |
+|---|---|---|
+| [BALANC3R](robots/balanc3r) | Red · incomplete steps | — |
+| [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
+| [Color Sorter](robots/color-sorter) | Red · incomplete steps | — |
+| [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
+| [COR3](robots/cor3) | Illustrated | — |
+| [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
+| [DINOR3X](robots/dinor3x) | Red · incomplete steps | — |
+| [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/model.ldr) |
+| [DomaBot](robots/domabot) | Red · incomplete steps | — |
+| [Driving Bas3](robots/driving-bas3) | Illustrated | — |
+| [DroidBot 2.0](robots/droidbot-2) | Illustrated | — |
+| [DroidBot Jr](robots/droidbot-jr) | Illustrated | [LDraw](cad/lessons/geometry/models/droidbot-jr/model.ldr) |
+| [East3r Bunny](robots/east3r-bunny) | Illustrated | — |
+| [Egg Decorator](robots/egg-decorator) | Red · incomplete steps | — |
+| [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Red · incomplete steps | — |
+| [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
+| [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/model.ldr) |
+| [EV3D4](robots/ev3d4) | Red · incomplete steps | — |
+| [EV3MEG](robots/ev3meg) | Red · incomplete steps | — |
+| [EV3RSTORM](robots/ev3rstorm) | Red · incomplete steps | — |
+| [EXPLOR3R](robots/explor3r) | Red · incomplete steps | — |
+| [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
+| [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
+| [GRIPP3R](robots/gripp3r) | Red · incomplete steps | — |
+| [Gyro Boy](robots/gyro-boy) | Red · incomplete steps | — |
+| [HOMI3](robots/homi3) | Illustrated | — |
+| [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
+| [KRAZ3](robots/kraz3) | Red · incomplete steps | — |
+| [MR B3AM](robots/mr-b3am) | Red · incomplete steps | — |
+| [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
+| [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
+| [NXT Rov3r](robots/nxt-rov3r) | Illustrated | — |
+| [NXTBot](robots/nxtbot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxtbot/model.ldr) |
+| [PLOTT3R](robots/plott3r) | Illustrated | [LDraw](cad/bonus/geometry/models/plott3r/model.ldr) |
+| [Porter Robot](robots/porter) | Illustrated | — |
+| [Puppy](robots/puppy) | Red · incomplete steps | — |
+| [Quadcopter](robots/quadcopter) | Illustrated | — |
+| [R3PTAR](robots/r3ptar) | Red · incomplete steps | — |
+| [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
+| [ROBODOZ3R](robots/robodoz3r) | Illustrated | [LDraw](cad/bonus/geometry/models/robodoz3r/model.ldr) |
+| [Robot Arm H25](robots/robot-arm) | Illustrated | — |
+| [Robot Educator](robots/driving-base) | Red · incomplete steps | — |
+| [Roost3r](robots/roost3r) | Illustrated | — |
+| [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
+| [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
+| [SH3LL Game](robots/sh3ll-game) | Red · incomplete steps | — |
+| [Simple SuGo Bot](robots/simple-sugo) | Illustrated | — |
+| [SPIK3R](robots/spik3r) | Red · incomplete steps | — |
+| [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
+| [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
+| [WACK3M](robots/wack3m) | Red · incomplete steps | — |
+| [Wytch3](robots/wytch3) | Illustrated | — |
+
+[Work in progress](https://github.com/aacchhee/ev3_models/tree/development/robots) · [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)

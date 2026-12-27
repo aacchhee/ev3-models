@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ev3-models"
+version = "1.0.0"
+description = "Robot profiles and example programs for LEGO Mindstorms EV3"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = ["ev3-lib==1.0.0"]
+
+[tool.setuptools]
+packages = ["examples"]
+py-modules = [
+    "behaviors", "builders", "ev3lessons", "fllcasts", "guidance", "inspect_model",
+    "model_base", "models", "profiles", "robotsquare"
+]
+
+[tool.setuptools.package-data]
+examples = ["remote.html"]

@@ -1,0 +1,8 @@
+{
+  "name": "ROBODOZ3R",
+  "api": [
+    "robodoz3r"
+  ],
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/robodoz3r/model.ldr"
+}

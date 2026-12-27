@@ -1,0 +1,26 @@
+{
+  "id": "wytch3",
+  "group": "EV3Lessons",
+  "author": "Ahmad Sahar",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "wytch3",
+      "name": "Wytch3",
+      "kit": 31313,
+      "lesson": "wytch3",
+      "ports": {
+        "A": "medium",
+        "B": "large",
+        "C": "large",
+        "4": "infrared"
+      },
+      "optional": "A",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

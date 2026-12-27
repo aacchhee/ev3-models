@@ -1,0 +1,28 @@
+{
+  "id": "triple-torque",
+  "group": "EV3Lessons",
+  "author": "David Luders",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf",
+  "kind": "model",
+  "profiles": [
+    {
+      "id": "triple-torque",
+      "name": "Triple Torque Battlebot",
+      "kit": 45544,
+      "lesson": "triple-torque",
+      "ports": {
+        "A": "large",
+        "B": "large",
+        "C": "large",
+        "1": "color",
+        "3": "color",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

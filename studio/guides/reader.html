@@ -1,0 +1,120 @@
+<header>
+  <button id="back" hidden>←</button>
+  <strong id="heading"></strong>
+  <select id="lang"></select>
+  <div id="guideZoom"><button id="less">−</button><button id="scale">100%</button><button id="more">+</button></div>
+</header>
+<main>
+<section id="library">
+  <div id="kinds" role="group"></div>
+  <div class="filters" id="results">
+    <input id="find" type="search">
+    <select id="kit"></select>
+    <select id="level"></select>
+    <select id="colour"></select>
+    <button id="clear" type="button" hidden></button>
+  </div>
+  <div id="cards" aria-live="polite"></div>
+  <button id="downloadGuides" type="button" aria-live="polite" hidden></button>
+  <footer><a id="moreRobots" href="proprietary.html" target="_blank" rel="noopener noreferrer"></a></footer>
+</section>
+<section id="detail" hidden>
+  <nav id="guideNav" aria-labelledby="title">
+    <div class="guideChoice">
+      <button id="list">←</button>
+      <select id="module"></select>
+    </div>
+    <div role="tablist" aria-labelledby="title">
+      <button id="buildTab" role="tab" aria-controls="instructions" aria-selected="true"></button>
+      <button id="ideasTab" role="tab" aria-controls="projects" aria-selected="false" tabindex="-1"></button>
+      <button id="variantsTab" role="tab" aria-controls="variants" aria-selected="false" tabindex="-1" hidden></button>
+    </div>
+  </nav>
+  <div id="intro">
+    <div id="portrait"></div>
+    <div>
+      <h1 id="title" tabindex="-1"></h1>
+      <p id="summary"></p>
+      <div class="guideActions">
+        <button id="wireStart" type="button" aria-haspopup="dialog"></button>
+        <a id="modelDirectory" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+    </div>
+  </div>
+  <div id="sure" hidden>
+    <p><b id="mark" class="mark"></b> <span id="why"></span></p>
+    <div class="bar"><button id="builtIt" aria-haspopup="dialog"></button><button id="problem" aria-haspopup="dialog"></button></div>
+  </div>
+  <dialog id="report" aria-labelledby="reportTitle">
+    <div class="bar"><h2 id="reportTitle"></h2><button id="closeReport">×</button></div>
+    <label id="reportStep"><span></span> <select></select></label>
+    <div id="reportTicks"></div>
+    <p id="reportHelp"></p>
+    <a id="reportOpen" target="_blank" rel="noopener noreferrer"></a>
+  </dialog>
+  <div id="projects" role="tabpanel" aria-labelledby="ideasTab" tabindex="0" hidden>
+    <section id="use" hidden><h2 id="useTitle"></h2></section>
+    <ol id="ideas"></ol>
+  </div>
+  <div id="variants" role="tabpanel" aria-labelledby="variantsTab" tabindex="0" hidden>
+    <p id="variantsHint"></p>
+    <div id="versions"></div>
+  </div>
+  <div id="instructions" role="tabpanel" aria-labelledby="buildTab">
+  <section id="workshop" hidden>
+    <nav id="chapters"></nav>
+    <section id="needs" hidden><h2></h2><p></p></section>
+    <div id="guideContent"><!--QUARTO--></div>
+    <p id="frameHint" hidden></p>
+    <div id="drawings"></div>
+    <div class="stepBar">
+      <button id="stepPrev"></button>
+      <select id="stepNumber"></select>
+      <button id="stepNext"></button>
+    </div>
+    <div class="bar" id="references">
+      <button id="summaryView" hidden></button>
+      <button id="seePage"></button>
+      <button id="savePictures" hidden></button>
+    </div>
+  </section>
+  <dialog id="largeDrawing" aria-labelledby="drawingTitle">
+    <div class="bar"><b id="drawingTitle"></b><button id="fitDetail"></button><button id="closeDetail">×</button></div>
+    <div id="detailScroll" tabindex="0"></div>
+  </dialog>
+  <div id="reader" hidden>
+    <button id="toSteps" hidden></button>
+    <div class="bar">
+      <button id="prev">←</button>
+      <input type="number" min="1" id="page">
+      <span id="pages"></span>
+      <button id="next">→</button>
+      <button id="magnify"></button>
+      <button id="overview" aria-expanded="false" aria-controls="thumbs"></button>
+      <button id="focus" aria-pressed="false">⛶</button>
+    </div>
+    <div id="pageDetail" hidden></div>
+    <div id="compare" hidden></div>
+    <div id="thumbs" hidden></div>
+    <div id="sheet"><img id="picture" alt=""></div>
+    <input id="jump" type="range" min="1" value="1">
+    <div id="lens"><p></p><div tabindex="0"><img alt=""></div></div>
+  </div>
+  </div>
+  <div id="credit"></div>
+  <aside id="attribution" hidden><span id="credits"></span> <a id="licence" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+    <div id="plateSource" hidden><a href="https://library.ldraw.org/omr/sets/1018" target="_blank" rel="noopener noreferrer">TRACK3R · Philippe Hurbain</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></div>
+    <div id="cadSources" class="bar"><a id="description" target="_blank" rel="noopener noreferrer"></a><a id="originalPicture" target="_blank" rel="noopener noreferrer"></a></div>
+  </aside>
+  <div class="source"><p id="access"></p><a id="link" target="_blank" rel="noopener noreferrer"></a></div>
+  <article>
+    <h2 id="wiring" tabindex="-1"></h2>
+    <p id="note"></p>
+    <div id="ports"></div>
+    <p id="lesson"></p>
+  </article>
+</section>
+</main>
+<dialog id="wiringDialog" aria-labelledby="wireQuestion"></dialog>
+<script>/*DATA*/</script>
+<script>/*JS*/</script>

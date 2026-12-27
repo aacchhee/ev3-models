@@ -1,0 +1,21 @@
+{
+  "id": "el3ctric-guitar",
+  "group": "Robotsquare",
+  "author": "Daniele Benedettelli",
+  "url": "https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "el3ctric-guitar",
+      "name": "EL3CTRIC GUITAR",
+      "kit": 31313,
+      "lesson": "guitar",
+      "ports": {
+        "D": "medium",
+        "1": "touch",
+        "4": "infrared"
+      },
+      "optional": "D"
+    }
+  ]
+}

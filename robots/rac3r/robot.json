@@ -1,0 +1,8 @@
+{
+  "name": "RAC3R",
+  "api": [
+    "rac3r"
+  ],
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/rac3r/model.ldr"
+}

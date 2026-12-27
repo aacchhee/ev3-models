@@ -1,0 +1,9 @@
+# DINOR3X
+
+Red · incomplete steps
+
+Source · [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf)
+
+[Python profiles](profile.json) · `dinor3x`
+
+[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bdinor3x%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/dinor3x)
