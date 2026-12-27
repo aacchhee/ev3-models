@@ -76,10 +76,10 @@ def check_leads(label, plan):
     needed = {
         "driving-base": {"left-cable": [35, 1], "right-cable": [35, 1]},
         "color-down": {"color-down-wire": [25, 1]},
-        "color-front": {"color-front-wire": [25, 1]},
-        "touch": {"touch-wire": [25, 1]},
+        "color-front": {"color-front-plug": [25, 1]},
+        "touch": {"touch-plug": [25, 1]},
         "ultrasonic": {"ultrasonic-under": [25, 1]},
-        "gyro": {"gyro-wire": [50, 1]},
+        "gyro": {"gyro-plug": [50, 1]},
         "medium": {"medium-plug": [25, 1]},
         "cuboid": {},
         "color-sorter": {"socket-one": [35, 1], "socket-three": [25, 1],
