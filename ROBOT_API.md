@@ -82,7 +82,7 @@ Sumo = robot_for("simple-sugo", wiring=wiring)
 
 Omit the flag or range sensor if absent. Use `second_edge` for a second
 colour sensor. The original two-sensor build remains the default.
-For other models use the wiring snippet from **Set up wiring**.
+For other models, open **Map ports** in the Brick Studio editor’s EV3 robot menu. Select the model and copy the Python snippet into your EV3 Models program. The static build guide shows the suggested wiring.
 For example, on Enterprise with only wheels and a colour sensor attached,
 
 ```python

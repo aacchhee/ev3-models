@@ -6,7 +6,7 @@ Red · incomplete steps
 
 [Build notes](../../cad/projects/geometry/models/explor3r/BUILD.md)
 
-Source · [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/)
+Source · [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/) · [YouTube](https://www.youtube.com/watch?v=_cFDC3chuXM)
 
 [Python profiles](profile.json) · `explor3r`, `explor3r-remote`
 

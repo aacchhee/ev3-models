@@ -6,7 +6,7 @@ Illustrated
 
 [Build notes](../../cad/bonus/geometry/models/robodoz3r/BUILD.md)
 
-Source · [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf)
+Source · [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · [YouTube](https://www.youtube.com/watch?v=zO1199WfaQQ)
 
 [Python profiles](profile.json) · `robodoz3r`
 

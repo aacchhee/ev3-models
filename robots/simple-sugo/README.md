@@ -6,7 +6,7 @@ Illustrated
 
 [Build notes](../../cad/classroom/geometry/models/simple-sugo/BUILD.md)
 
-Source · [Phil Malone](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf)
+Source · [Phil Malone](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · [YouTube](https://www.youtube.com/watch?v=WTfB839J_Ew)
 
 [Python profiles](profile.json) · `simple-sugo`
 
