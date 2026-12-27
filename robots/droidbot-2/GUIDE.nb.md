@@ -6,7 +6,7 @@ Design av [Sanjay & Arvind Seshan](https://ev3lessons.com/RobotDesigns/instructi
 
 Tegnet på nytt av Brick Studio med deler fra [LDraw.org](../../ldraw/AUTHORS.md) (CC BY 2.0 & 4.0)
 
-**[45544 · Deler](PARTS.md)**
+**[45544 + 95650 · Deler](PARTS.md)**
 
 Bruk ett sett 45544 og en ekstra fargesensor (95650) fra et annet 45544 eller 31313.
 Begge fargesensorene skal vende ned. La trykksensoren være frakoblet.

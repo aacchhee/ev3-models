@@ -6,7 +6,7 @@ Design by [Sanjay & Arvind Seshan](https://ev3lessons.com/RobotDesigns/instructi
 
 Redrawn by Brick Studio with parts from [LDraw.org](../../ldraw/AUTHORS.md) (CC BY 2.0 & 4.0)
 
-**[45544 · Parts](PARTS.md)**
+**[45544 + 95650 · Parts](PARTS.md)**
 
 Use one 45544 and a second colour sensor (95650) from another 45544 or 31313.
 Both colour sensors must face down. Leave the touch sensor unplugged.

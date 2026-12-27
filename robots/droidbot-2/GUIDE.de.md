@@ -6,7 +6,7 @@ Entwurf von [Sanjay & Arvind Seshan](https://ev3lessons.com/RobotDesigns/instruc
 
 Von Brick Studio neu gezeichnet mit Teilen von [LDraw.org](../../ldraw/AUTHORS.md) (CC BY 2.0 & 4.0)
 
-**[45544 · Teile](PARTS.md)**
+**[45544 + 95650 · Teile](PARTS.md)**
 
 Du brauchst ein Set 45544 und einen weiteren Farbsensor (95650) aus einem zweiten Set 45544 oder 31313.
 Richte beide Farbsensoren nach unten. Lass den Berührungssensor ausgesteckt.

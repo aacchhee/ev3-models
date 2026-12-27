@@ -115,6 +115,7 @@ def pages(key, original, check):
     lengths = json.loads((GUIDES / 'lengths.json').read_text())
     needs = yaml.safe_load((LESSONS / 'needs.yml').read_text(encoding='utf8'))[key]
     variants = yaml.safe_load((LESSONS / 'variants.yml').read_text(encoding='utf8'))
+    kit = profile['profiles'][0]['kit']
     books = []
     for j in range(4):
         links = ' · '.join(f'[{name}]({file})' for name, file in zip(NAMES, FILES))
@@ -122,7 +123,7 @@ def pages(key, original, check):
                   + (' · ' + ['Photos by', 'Foto av', 'Фото', 'Fotos von'][j] + ' XCode Monks' if key == 'droidbot-2' else ''))
         lines = [f"# {record['name']}", '', links, '', credit + ' · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)',
                  '', f'{ART[j]} [LDraw.org](../../ldraw/AUTHORS.md) (CC BY 2.0 & 4.0)', '',
-                 '**[45544 · ' + ['Parts', 'Deler', 'Детали', 'Teile'][j] + '](PARTS.md)**', '', needs[j], '']
+                 f'**[{kit} · ' + ['Parts', 'Deler', 'Детали', 'Teile'][j] + '](PARTS.md)**', '', needs[j], '']
         if len(record['api']) > 1:
             for version in record['api']:
                 choice = variants[version]
