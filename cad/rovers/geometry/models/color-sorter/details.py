@@ -180,8 +180,7 @@ def sample(file, parts, num, spec, old):
     motor = parts[192][2]
     T = np.eye(4)
     if scan:
-        # Turn the unperforated long face down over the upward lens.
-        T[:3,:3] = [[1,0,0],[0,0,-1],[0,1,0]]
+        # The sample already lies on a solid face, with the pin holes horizontal.
         centre = [-120,-226,-286]
         dest = [-120,-175,-286]
     else:
