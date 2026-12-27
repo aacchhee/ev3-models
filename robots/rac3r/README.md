@@ -10,7 +10,7 @@ Source · [Laurens Valk](https://www.lego.com/cdn/product-assets/product.bi.addi
 
 [Python profiles](profile.json) · `rac3r`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Brac3r%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/rac3r)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Brac3r%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/rac3r)
 
 [Step descriptions and parts](guide/model.json)
 

@@ -9,7 +9,7 @@ Find the robot in the [inventory](../MODEL-INVENTORY.md). The colour belongs to 
 
 ## Check and draw
 
-From the repository root, run the following offline checks. Python 3.10 or later is required. For drawing tools install NumPy, Pillow, PyYAML and Node.js 22. Some camera and geometry tools need Open3D. See the [variant instructions](https://github.com/aacchhee/ev3_models/blob/development/cad/variants/README.md) for tested versions.
+From the repository root, run the following offline checks. Python 3.10 or later is required. For drawing tools install NumPy, Pillow, PyYAML and Node.js 22. Some camera and geometry tools need Open3D. See the [variant instructions](https://github.com/aacchhee/ev3-models/blob/development/cad/variants/README.md) for tested versions.
 
 ```sh
 python ldraw/check.py cad

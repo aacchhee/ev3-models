@@ -33,7 +33,7 @@ python -B ldraw/check.py cad
 ```
 
 Find each robot in [robots](robots). The main branch contains the catalogue.
-The [development branch](https://github.com/aacchhee/ev3_models/tree/development/robots)
+The [development branch](https://github.com/aacchhee/ev3-models/tree/development/robots)
 also holds drafts. Reports link to the permanent main folder and identify
 the variant and step when available. See [the workflow](AGENTS.md).
 

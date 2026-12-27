@@ -15,7 +15,7 @@ module.exports=(dist,links,pending)=>{
   }
   const sections=[...groups].map(([author,rows])=>'<section><h2>'+escape(author)+'</h2><ul>'+rows.join('')+'</ul></section>');
   const drafts=Object.entries(pending).sort((a,b)=>a[1].localeCompare(b[1],'en')).map(([id,name])=>
-    '<li id="'+escape(id)+'">'+link(name,'https://github.com/aacchhee/ev3_models/tree/development/robots/'+encodeURIComponent(id))+'</li>');
+    '<li id="'+escape(id)+'">'+link(name,'https://github.com/aacchhee/ev3-models/tree/development/robots/'+encodeURIComponent(id))+'</li>');
   const html=fs.readFileSync(__dirname+'/page.html','utf8').replace('<!--sources-->',()=>sections.join('\n')).replace('<!--drafts-->',()=>drafts.join(''));
   fs.writeFileSync(dist+'/proprietary.html',html);
 };

@@ -6,4 +6,4 @@ Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.e
 
 [Python profiles](profile.json) · `spik3r`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bspik3r%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/spik3r)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bspik3r%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/spik3r)

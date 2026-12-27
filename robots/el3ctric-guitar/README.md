@@ -6,4 +6,4 @@ Source · [Daniele Benedettelli](https://www.lego.com/cdn/product-assets/product
 
 [Python profiles](profile.json) · `el3ctric-guitar`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bel3ctric-guitar%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/el3ctric-guitar)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bel3ctric-guitar%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/el3ctric-guitar)

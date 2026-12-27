@@ -8,7 +8,7 @@ simulator. Only a person at the brick can verify the physical results.
 ## Prepare once
 
 Use Windows PowerShell at the repository root on the revision containing
-[this plan's lessons](tests/bench_cases.py). Use the [Windows setup](https://github.com/aacchhee/ev3_lib#transfer-from-windows)
+[this plan's lessons](tests/bench_cases.py). Use the [Windows setup](https://github.com/aacchhee/ev3-libs#transfer-from-windows)
 if the virtual environment or Bluetooth pairing is missing. Close EV3
 Classroom, disable iPhone/iPad mode and keep the brick at its menu.
 

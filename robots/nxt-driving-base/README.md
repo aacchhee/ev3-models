@@ -10,4 +10,4 @@ Source · [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions
 
 [Python profiles](profile.json) · `nxt-driving-base`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bnxt-driving-base%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/nxt-driving-base)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bnxt-driving-base%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/nxt-driving-base)

@@ -10,4 +10,4 @@ Source · [Anderson Harayashiki Moreira](https://ev3lessons.com/RobotDesigns/ins
 
 [Python profiles](profile.json) · `sambot`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bsambot%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/sambot)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bsambot%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/sambot)

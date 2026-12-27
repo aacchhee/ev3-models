@@ -10,4 +10,4 @@ Source · [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compa
 
 [Python profiles](profile.json) · `compact-bot`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bcompact-bot%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/compact-bot)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bcompact-bot%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/compact-bot)

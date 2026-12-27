@@ -10,4 +10,4 @@ Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.e
 
 [Python profiles](profile.json) · `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Btrack3r%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/track3r)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Btrack3r%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/track3r)

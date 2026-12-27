@@ -6,4 +6,4 @@ Source · [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.add
 
 [Python profiles](profile.json) · `dinor3x`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bdinor3x%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/dinor3x)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bdinor3x%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/dinor3x)

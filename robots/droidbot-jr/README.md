@@ -10,4 +10,4 @@ Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Dro
 
 [Python profiles](profile.json) · `droidbot-jr`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bdroidbot-jr%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/droidbot-jr)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bdroidbot-jr%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/droidbot-jr)

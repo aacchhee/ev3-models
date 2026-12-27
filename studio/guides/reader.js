@@ -830,7 +830,7 @@ function openReport(kind) {
     const at=el('reportStep').hidden ? '' : ' · step '+step.value;
     const body=['**'+name+'**'+(at&&' · '+t('step')+' '+step.value),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+section+' · '+editions[guide]+' · '+colourOf(guide)+'`'].join('\n');
-    const url=new URL('https://github.com/aacchhee/ev3_models/issues/new');
+    const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
     url.searchParams.set('body',body);
     el('reportOpen').href=url.href;
@@ -849,7 +849,7 @@ function show() {
   el('wireStart').textContent=t('wireSetup');
   el('wireStart').onclick=()=>wireSetup(p);
   if (el('wiringDialog').open) wireSetup(p);
-  el('modelDirectory').href = 'https://github.com/aacchhee/ev3_models/tree/main/robots/' + encodeURIComponent(guide);
+  el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(guide);
   el('modelDirectory').textContent = t('modelDirectory') + ' ↗';
   section = p.guide || el('module').value;
   el('module').hidden = !selected.modules || !!p.guide;

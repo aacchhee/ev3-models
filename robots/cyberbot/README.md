@@ -10,4 +10,4 @@ Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/cyb
 
 [Python profiles](profile.json) · `cyberbot`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bcyberbot%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/cyberbot)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bcyberbot%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/cyberbot)

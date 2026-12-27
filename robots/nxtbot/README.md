@@ -10,4 +10,4 @@ Source · [Tim, Team Cassapeia](https://ev3lessons.com/RobotDesigns/instructions
 
 [Python profiles](profile.json) · `nxtbot`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bnxtbot%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/nxtbot)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bnxtbot%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/nxtbot)

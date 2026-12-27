@@ -62,7 +62,7 @@ classroom wiring. The catalog counts each shared exercise once.
 Use `--csv name.csv` for **simulated** readings and `--build name.rbf`
 for a local image. Both require a new filename. The image reads real
 inputs when eventually launched. It never embeds the simulated data.
-The [transfer guide](https://github.com/aacchhee/ev3_lib/blob/main/SENSORS.md) explains how to fetch the log after
+The [transfer guide](https://github.com/aacchhee/ev3-libs/blob/main/SENSORS.md) explains how to fetch the log after
 a future run. A new logging run replaces the previous log on the EV3.
 
 | Expression | Default input | Data |

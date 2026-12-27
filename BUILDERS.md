@@ -57,4 +57,4 @@ on the brick LCD. Values must be integer literals or named lesson variables.
 Coordinates start at the upper left and end at (177, 127). Out-of-range
 variables fault before narrowing. See the [lessons](examples/builders.py),
 [reusable controls](builders.py), [tests](tests/test_builders.py) and
-[independent assembly fixture](https://github.com/aacchhee/ev3_lib/blob/main/tests/reference/Sketch.lms).
+[independent assembly fixture](https://github.com/aacchhee/ev3-libs/blob/main/tests/reference/Sketch.lms).
