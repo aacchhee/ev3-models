@@ -27,6 +27,8 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 
    For example, an axle passes through a round beam hole into a motor. Mark the beam hole with a green circle in the main picture. Show the axle seated in the hub in the cutaway. This is enough for a hidden socket with only one possible destination.
 9. **Optional view from above.** When the builder could mistake the socket or its orientation, a small top-down view can show which one to use. Look straight into the opening and align a green cross with the arms of the actual axle socket. If the socket faces sideways, look along the axle instead. Keep the circle on the round opening in the main view. Omit the extra view when the main picture and cutaway already make the connection clear.
+10. **EV3 and NXT leads.** In new or revised wiring drawings, show the flat cable and the keyed plug with its offset latch. Show which way the latch faces, where the plug seats and how the cable leaves it. On a straight lead the two latches sit on [opposite faces along the same edge](https://philohome.com/nxtcables/nxtcable.htm). Use a close-up if the socket is hidden. Colour traces may distinguish leads. Explain that the colours identify routes and label the ports so the builder can follow the wires without relying on colour.
+    Check the plug’s insertion path and room to release the latch. Check the cable’s width, thickness, bends, twist and slack through the permitted travel. Use the connector model’s cable exit as a reference and identify any estimated clearances. A simplified length symbol in the parts box is fine.
 
 ## 3. Sets and parts
 
