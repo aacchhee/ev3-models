@@ -26,11 +26,11 @@ built:
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: []
+  models: [discovery, discovery-range, discovery-dual, endeavour, droidbot-2]
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, triple-torque, flipper-sumo, endeavour, compact-bot, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, enterprise, enterprise-range, enterprise-dual, discovery, discovery-range, discovery-dual, droidbot-2, droidbot-jr, im-possible-too]
+  models: [track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, triple-torque, flipper-sumo, compact-bot, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, enterprise, enterprise-range, enterprise-dual, droidbot-jr, im-possible-too]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
