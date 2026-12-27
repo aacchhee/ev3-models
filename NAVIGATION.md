@@ -121,7 +121,7 @@ Keep actuator settings literal except where `drive` accepts expressions.
 `robot.log(mm)` stores a timestamp and named values. All calls in one
 lesson share the same schema, including calls in helpers. Up to 100 rows
 and six values fit. A later logging lesson replaces the brick log.
-The [readings guide](https://github.com/aacchhee/ev3_lib/blob/main/SENSORS.md) covers the CLI. With an existing idle
+The [readings guide](https://github.com/aacchhee/ev3-libs/blob/main/SENSORS.md) covers the CLI. With an existing idle
 `ev3_dc.FileSystem` connection after a future approved run, the PC code is
 
 ```python

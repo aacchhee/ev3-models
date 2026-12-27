@@ -10,4 +10,4 @@ Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a
 
 [Python profiles](profile.json) · `driving-base`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bdriving-base%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/driving-base)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bdriving-base%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/driving-base)

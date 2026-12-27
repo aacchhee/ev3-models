@@ -117,4 +117,4 @@ See the [guide rules](BUILDING-GUIDE-RULES.md) and [source credits](studio/guide
 | [WACK3M](robots/wack3m) | Red · incomplete steps | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |
 
-[Work in progress](https://github.com/aacchhee/ev3_models/tree/development/robots) · [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)
+[Work in progress](https://github.com/aacchhee/ev3-models/tree/development/robots) · [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)

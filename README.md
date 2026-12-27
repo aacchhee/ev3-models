@@ -1,5 +1,7 @@
 # EV3 Models
 
+[**GPL-3.0-or-later**](NOTICE) · [Full licence text](LICENSE)
+
 Building guides, CAD files and example programs for LEGO MINDSTORMS EV3.
 Open [Brick Studio](https://aacchhee.github.io/brickstudio/?view=guides)
 to choose a guide, or see the [model inventory](MODEL-INVENTORY.md)
@@ -31,7 +33,7 @@ python -B ldraw/check.py cad
 ```
 
 Find each robot in [robots](robots). The main branch contains the catalogue.
-The [development branch](https://github.com/aacchhee/ev3_models/tree/development/robots)
+The [development branch](https://github.com/aacchhee/ev3-models/tree/development/robots)
 also holds drafts. Reports link to the permanent main folder and identify
 the variant and step when available. See [the workflow](AGENTS.md).
 
@@ -39,5 +41,6 @@ A new catalogue entry needs a Python API and complete instructions. Existing
 API entries awaiting steps carry a red warning. [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)
 lists external designs and a separate group of our own works in progress.
 
-Original software is licensed under [GPL-3.0-or-later](LICENSE). Guides,
-drawings and LDraw parts carry their own designer credits and licence notices.
+Our original drawings use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+[Drawing credits and exceptions](DRAWINGS.md) cover EV3Lessons adaptations,
+external manuals and LDraw parts.

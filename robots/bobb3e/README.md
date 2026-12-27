@@ -10,7 +10,7 @@ Source · [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi
 
 [Python profiles](profile.json) · `bobb3e`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bbobb3e%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/bobb3e)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bbobb3e%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/bobb3e)
 
 [Step descriptions and parts](guide/model.json)
 

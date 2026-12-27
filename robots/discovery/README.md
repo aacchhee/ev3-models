@@ -8,4 +8,4 @@ Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/dis
 
 [Python profiles](profile.json) · `discovery`, `discovery-range`, `discovery-dual`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bdiscovery%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/discovery)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bdiscovery%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/discovery)

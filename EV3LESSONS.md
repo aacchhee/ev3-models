@@ -19,7 +19,7 @@ locally. They do not connect to an EV3. Each replay uses fixed samples from
 [the catalog](examples/catalog.py). `--keys` takes one IR remote code for
 Porter, Wytch3 and Flipper SumoBot. Try 0 for idle, 5 for forward or 9 for
 the alternate action. Enter in the table means one simulated press of
-the brick's center button. [CSV files](https://github.com/aacchhee/ev3_lib/blob/main/SENSORS.md) record synthetic data
+the brick's center button. [CSV files](https://github.com/aacchhee/ev3-libs/blob/main/SENSORS.md) record synthetic data
 here. If a lesson is later run on an EV3 it reads real inputs.
 
 ## Choose a chassis

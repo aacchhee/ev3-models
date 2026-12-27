@@ -19,7 +19,7 @@ python -m examples fll-1059 --steps
 Search is case insensitive and matches the name, number, device or
 shared lesson. Each row includes the exact material alias and shared
 exercise. `fll-554` and `fll-align` compile the same code. Example CSVs
-are simulated and require a new filename. See the [sensor guide](https://github.com/aacchhee/ev3_lib/blob/main/SENSORS.md)
+are simulated and require a new filename. See the [sensor guide](https://github.com/aacchhee/ev3-libs/blob/main/SENSORS.md)
 for the format of logs from future bench work.
 
 Start with the [SUV](https://www.fllcasts.com/materials/554-suv-competition-box-robot-from-lego-mindstorms-ev3).

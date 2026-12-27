@@ -8,4 +8,4 @@ Source · [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Triple
 
 [Python profiles](profile.json) · `triple-torque`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Btriple-torque%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/triple-torque)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Btriple-torque%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/triple-torque)

@@ -8,4 +8,4 @@ Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Ent
 
 [Python profiles](profile.json) · `enterprise`, `enterprise-range`, `enterprise-dual`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Benterprise%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/enterprise)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Benterprise%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/enterprise)

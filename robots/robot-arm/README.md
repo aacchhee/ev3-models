@@ -10,4 +10,4 @@ Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a
 
 [Python profiles](profile.json) · `robot-arm`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Brobot-arm%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/robot-arm)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Brobot-arm%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/robot-arm)

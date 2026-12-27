@@ -420,6 +420,7 @@ function showCourse() {
   const hasPlates=!!course.querySelector('[data-plate]');
   const credit=info?.designer ? info.designer+' · LEGO · '+t('redrawnGuide') : info?.own && !info.license ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
   el('credits').textContent=redrawn||hasPlates ? credit+' · '+t('redraw') : credit;
+  el('drawingTerms').hidden=!info?.own || !!info.license;
   el('licence').hidden=!!info && !info.license && !info.own;
   el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
   el('licence').textContent=info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
@@ -829,7 +830,7 @@ function openReport(kind) {
     const at=el('reportStep').hidden ? '' : ' · step '+step.value;
     const body=['**'+name+'**'+(at&&' · '+t('step')+' '+step.value),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+section+' · '+editions[guide]+' · '+colourOf(guide)+'`'].join('\n');
-    const url=new URL('https://github.com/aacchhee/ev3_models/issues/new');
+    const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
     url.searchParams.set('body',body);
     el('reportOpen').href=url.href;
@@ -848,7 +849,7 @@ function show() {
   el('wireStart').textContent=t('wireSetup');
   el('wireStart').onclick=()=>wireSetup(p);
   if (el('wiringDialog').open) wireSetup(p);
-  el('modelDirectory').href = 'https://github.com/aacchhee/ev3_models/tree/main/robots/' + encodeURIComponent(guide);
+  el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(guide);
   el('modelDirectory').textContent = t('modelDirectory') + ' ↗';
   section = p.guide || el('module').value;
   el('module').hidden = !selected.modules || !!p.guide;

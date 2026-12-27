@@ -10,7 +10,7 @@ Source · [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/
 
 [Python profiles](profile.json) · `robodoz3r`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Brobodoz3r%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/robodoz3r)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Brobodoz3r%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/robodoz3r)
 
 [Step descriptions and parts](guide/model.json)
 

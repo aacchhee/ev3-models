@@ -10,4 +10,4 @@ Source · [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT
 
 [Python profiles](profile.json) · `nxt-camp-bot`
 
-[Report a problem](https://github.com/aacchhee/ev3_models/issues/new?title=%5Bnxt-camp-bot%5D%20&body=https://github.com/aacchhee/ev3_models/tree/main/robots/nxt-camp-bot)
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bnxt-camp-bot%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/nxt-camp-bot)

@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 GUIDES = ROOT / "studio/guides"
-URL = "https://github.com/aacchhee/ev3_models"
+URL = "https://github.com/aacchhee/ev3-models"
 STATES = {"illustrated": "Illustrated", "incomplete": "Red · incomplete steps",
           "work-in-progress": "Work in progress", "candidate": "Candidate"}
 
