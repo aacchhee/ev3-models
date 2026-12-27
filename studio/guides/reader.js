@@ -74,7 +74,6 @@ for (const item of items) {
 }
 function zoom(value) {
   scale = Math.max(100,Math.min(300,Number(value) || 100));
-  document.documentElement.style.zoom = scale/100;
   // Viewport units ignore the zoom above, so drawings divide by it.
   document.documentElement.style.setProperty('--zoom',String(scale/100));
   el('scale').textContent = scale+'%';
@@ -251,16 +250,31 @@ function showFrame(index,n,step,overview,last){
   assembly.firstChild.textContent+=' · '+name;
   el('drawings').append(assembly);
 }
+// A variant with its own drawings can share its parent's original instructions.
+function sourceId() {
+  return guides.has(section) ? section : selected.id;
+}
 function sourceLink(page) {
-  if (!guides.get(section)) return;
-  const url=new URL(guides.get(section));
+  const source=guides.get(sourceId());
+  const link=el('link');
+  link.hidden=!source;
+  if (!source) {
+    link.removeAttribute('href');
+    return;
+  }
+  const url=new URL(source);
   if (!args.has('native') && page && /\.pdf$/i.test(url.pathname)) url.hash='page='+page;
-  el('link').href=url.href;
+  link.href=url.href;
 }
 function companionPage(page,open) {
   const available=page>0 && page<=pagesFor(section)?.length;
   const button=el('seePage');
-  button.textContent=available ? t('fullPage')+' '+page : el('link').textContent+(page?' · '+t('page')+' '+page:'');
+  // Unnumbered external sources already open from the credit below.
+  if (!page && !available) {
+    button.hidden=true;
+    return [];
+  }
+  button.textContent=available ? t('fullPage')+' '+page : t(selected.kind==='pages' ? 'pdf':'link')+(page?' · '+t('page')+' '+page:'');
   button.onclick=available ? open : ()=>el('link').click();
   if (!available) return [];
   const thumb=node('button','');
@@ -434,22 +448,37 @@ function numberLines(step) {
     show(span,all.slice(0,starts[0]).join(' '),starts.map((from,i)=>all.slice(from,starts[i+1]).join(' ')),plan.numbered);
   }
 }
-function showCourse() {
-  const course = courses.get(section);
-  downloadControl();
-  el('workshop').hidden = !course;
-  el('toSteps').hidden = el('attribution').hidden = !course;
-  el('detail').classList.remove('stepping');
-  if (!course) return;
-  for (const item of courses.values()) item.hidden = item!==course;
+function showCredits(course) {
   const info=supplements[section];
+  sourceLink();
+  const link=el('link');
   const redrawn=models[section]||pageViews[section];
-  const hasPlates=!!course.querySelector('[data-plate]');
-  const credit=info?.designer ? info.designer+' · LEGO · '+t('redrawnGuide') : info?.own && !info.license ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
-  const attribution=['discovery','endeavour','droidbot-2'].includes(section) ? 'roverRedraw' : 'redraw';
-  el('credits').textContent=(redrawn||hasPlates) && !(attribution==='roverRedraw' && credit.includes('LDraw.org')) ? credit+' · '+t(attribution) : credit;
+  const hasPlates=!!course?.querySelector('[data-plate]');
+  let credit;
+  if (!course) credit=selected.author || selected.group;
+  else if (info?.designer) credit=info.designer+' · LEGO · '+t('redrawnGuide');
+  else if (info?.own && !info.license) credit=t('ownCredit');
+  else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
+
+  // Copyright ends the original byline. Changes to the guide stay outside the link.
+  let byline=credit;
+  if (info?.designer) byline=info.designer+' · LEGO';
+  else if (credit.includes('©')) byline=credit.match(/^.*?©[^·]+/u)[0].trimEnd();
+  else if (selected.kind==='video') byline=credit.split('. ')[0];
+  el('creditText').textContent=link.hidden ? credit : '';
+  link.textContent=link.hidden ? '' : byline;
+  link.title=t(selected.kind==='model' ? 'model' : 'originalVersion');
+  // Only a regular link. No player, thumbnails or requests to the video host.
+  const video=el('videoLink');
+  video.hidden=!selected.youtube || guide!==selected.id;
+  if (video.hidden) video.removeAttribute('href');
+  else video.href=selected.youtube;
+  const changes=link.hidden ? '' : credit.slice(byline.length);
+  const rover=['discovery','endeavour','droidbot-2'].includes(section);
+  const addCredit=(redrawn||hasPlates) && !(rover && credit.includes('LDraw.org'));
+  el('changes').textContent=changes+(addCredit ? ' · '+t(rover ? 'roverRedraw' : 'redraw') : '');
   el('drawingTerms').hidden=!info?.own || !!info.license;
-  el('licence').hidden=!!info && !info.license && !info.own;
+  el('licence').hidden=!course || !!info && !info.license && !info.own;
   el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
   el('licence').textContent=info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
   el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(section);
@@ -460,6 +489,23 @@ function showCourse() {
   }
   el('description').textContent=t('description');
   el('originalPicture').textContent=t('originalPicture');
+}
+function showCourse() {
+  const course = courses.get(section);
+  downloadControl();
+  el('workshop').hidden = !course;
+  el('toSteps').hidden = !course;
+  showCredits(course);
+  el('detail').classList.remove('stepping');
+  if (!course) return;
+  // Only the open guide needs a translation. Updating the entire catalogue
+  // on each language switch can stall the tablet browser.
+  if (course.dataset.translated!==root.lang) {
+    for (const span of course.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
+    course.dataset.translated=root.lang;
+  }
+  for (const item of courses.values()) item.hidden = item!==course;
+  const info=supplements[section];
   el('chapters').hidden=!!info?.own;
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
@@ -871,11 +917,8 @@ function show() {
   const p = selected.profiles.find(p=>p.id===version);
   // Most versions share the robot's guide. A few have drawings of their own.
   guide = p.guide || selected.id;
-  el('wireStart').textContent=t('wireSetup');
-  el('wireStart').onclick=()=>wireSetup(p);
-  if (el('wiringDialog').open) wireSetup(p);
   el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(guide);
-  el('modelDirectory').textContent = t('modelDirectory') + ' ↗';
+  el('modelDirectory').querySelector('span').textContent=t('modelDirectory');
   section = p.guide || el('module').value;
   el('module').hidden = !selected.modules || !!p.guide;
   showVersions();
@@ -884,24 +927,19 @@ function show() {
   introduction(selected.id);
   el('sure').open=false;
   sure();
-  el('credit').textContent = [...new Set([selected.group,sheets.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,selected.own?'':p.id].filter(Boolean))].join(' · ');
-  el('link').href = guides.get(section) || guides.get(selected.id) || '#';
-  document.querySelector('.source').hidden=!!selected.own;
-  document.querySelector('#detail article').hidden=!!selected.own && !Object.keys(p.ports).length;
-  el('link').textContent = t(selected.kind==='pages' ? 'pdf':'link');
-  el('access').textContent = t(selected.kind);
+  el('guideWiring').hidden=!Object.keys(p.ports).length;
   el('ports').replaceChildren();
   for (const port of 'ABCD1234') {
     if (!p.ports[port]) continue;
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
-    box.append(pin,node('span',t(p.ports[port])+(p.optional.includes(port)?' · '+t('optional'):'')));
+    const side=p.drive?.indexOf(port) ?? -1;
+    const name=t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
+    box.append(pin,node('span',name+(p.optional.includes(port)?' · '+t('optional'):'')));
     el('ports').append(box);
   }
-  el('lesson').textContent = p.lesson;
   showCourse();
   el('reader').hidden = courses.has(section) || !pagesFor(section);
-  if (!el('reader').hidden) el('access').textContent=tabbed?t('pages'):t('ready')+' · '+t('pages');
   el('sheet').classList.remove('big');
   magnify(false);
   if (!el('reader').hidden) {
@@ -943,13 +981,12 @@ function turn(n) {
 function translate() {
   const id=Object.keys(languages)[locale];
   document.documentElement.lang = el('lang').value = id;
-  for (const span of document.querySelectorAll('#guideContent span[lang]')) span.hidden=span.lang!==id;
   el('moreRobots').textContent=t('moreRobots');
   el('moreRobots').href='proprietary.html?lang='+id;
   document.title = 'Brick Studio · '+t('heading');
   zoom(scale);
   el('zoomControls').setAttribute('aria-label',t('zoom'));
-  for (const id of ['heading','link','wiring','note','credits']) el(id).textContent=t(id);
+  for (const id of ['heading','wiring']) el(id).textContent=t(id);
   el('back').textContent='← '+t('back');
   for (const id of ['list','buildTab','ideasTab','variantsTab']) {
     const button=el(id);
@@ -1074,7 +1111,7 @@ el('back').hidden=!embedded;
 el('back').onclick=()=>parent.postMessage({guide:'close'},'*');
 if (args.has('native')) el('link').onclick=e=>{
   e.preventDefault();
-  parent.postMessage({guide:'source',id:section},'*');
+  parent.postMessage({guide:'source',id:sourceId()},'*');
 };
 el('list').onclick=()=>{
   closeOverview();
@@ -1172,7 +1209,7 @@ storedPack().then(async file=>{
   }
 }).catch(()=>{});
 document.addEventListener('keydown',event=>{
-  if (el('wiringDialog').open || el('largeDrawing').open || el('report').open) return;
+  if (el('largeDrawing').open || el('report').open) return;
   if (event.key==='Escape') {
     if (!el('zoomMenu').hidden && el('guideZoom').open) {
       el('guideZoom').open=false;

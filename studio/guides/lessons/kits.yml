@@ -1,7 +1,7 @@
 # English, Norwegian Bokmål, Russian and German. Page 1 is the cover for PDF guides.
 
 driving-base:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Twin motors", "To motorer", "Два мотора", "Zwei Motoren"]
       steps:
@@ -23,7 +23,7 @@ driving-base:
           text: ["Follow the two cable drawings to B and C. Tuck the loops above the wheels.", "Følg de to kabeltegningene til B og C. Legg kabelbuene over hjulene.", "По двум рисункам подключите моторы к B и C. Поднимите петли кабелей над колёсами.", "Verbinde die Motoren wie abgebildet mit B und C. Lege die Kabelschlaufen über die Räder."]
 
 driving-base/color-down:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Look at the floor", "Se ned mot gulvet", "Датчик смотрит вниз", "Blick zum Boden"]
       steps:
@@ -35,7 +35,7 @@ driving-base/color-down:
           text: ["Connect to input 3. Keep the cable away from the tyre.", "Koble til inngang 3. Hold kabelen unna dekket.", "Подключите датчик ко входу 3. Отведите кабель от шины.", "Verbinde den Sensor mit Eingang 3. Halte das Kabel vom Reifen fern."]
 
 driving-base/color-front:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Look ahead", "Se fremover", "Датчик смотрит вперёд", "Blick nach vorn"]
       steps:
@@ -47,7 +47,7 @@ driving-base/color-front:
           text: ["Lead the cable back to input 3. Leave the space in front of the lens clear.", "Før kabelen tilbake til inngang 3. Pass på at ingenting dekker linsen.", "Протяните кабель назад ко входу 3. Оставьте окошко открытым.", "Führe das Kabel zurück zu Eingang 3. Lass den Bereich vor der Linse frei."]
 
 driving-base/cuboid:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["A separate colour block", "En løs fargekloss", "Отдельный цветной блок", "Ein eigener Farbquader"]
       steps:
@@ -59,7 +59,7 @@ driving-base/cuboid:
           text: ["Stand the block on a grey frame so the coloured sides face out. Keep it separate from the robot.", "Sett klossen på en grå ramme med fargene ut. Den skal stå løst ved siden av roboten.", "Поставьте блок на серую раму цветными сторонами наружу. К роботу его крепить не нужно.", "Stelle den Quader mit den Farben nach außen auf einen grauen Rahmen. Er bleibt vom Roboter getrennt."]
 
 driving-base/gyro:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Gyro bracket", "Gyrofeste", "Крепление гироскопа", "Halter für den Gyrosensor"]
       steps:
@@ -71,7 +71,7 @@ driving-base/gyro:
           text: ["Plug the gyro into 2. The bracket should sit level without wobbling.", "Koble gyrosensoren til 2. Festet skal sitte vannrett uten å vippe.", "Подключите гироскоп ко входу 2. Крепление должно стоять ровно и не шататься.", "Schließe den Gyrosensor an 2 an. Der Halter soll waagerecht sitzen und nicht wackeln."]
 
 driving-base/medium:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Lifting frame", "Løfteramme", "Подъёмная рамка", "Hubrahmen"]
       steps:
@@ -85,7 +85,7 @@ driving-base/medium:
           text: ["Plug in the motor cable before sliding the frame onto the front of the base. Secure it and connect to A.", "Sett i motorkabelen før du skyver rammen på foran. Fest den og koble til A.", "Вставьте кабель в мотор, затем надвиньте рамку на переднюю часть шасси. Закрепите и подключите к A.", "Stecke das Motorkabel ein und schiebe den Rahmen vorn auf das Fahrgestell. Befestige ihn und schließe ihn an A an."]
 
 driving-base/touch:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Front button", "Knapp foran", "Передняя кнопка", "Taste an der Front"]
       steps:
@@ -97,7 +97,7 @@ driving-base/touch:
           text: ["Connect to 1. Press the button gently and make sure it springs back.", "Koble til 1. Trykk forsiktig på knappen og se at den spretter tilbake.", "Подключите ко входу 1. Слегка нажмите кнопку и проверьте, что она возвращается назад.", "Schließe den Sensor an 1 an. Drücke die Taste vorsichtig und prüfe, ob sie zurückfedert."]
 
 driving-base/ultrasonic:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Two eyes at the front", "To øyne foran", "Два глаза спереди", "Zwei Augen vorn"]
       steps:
@@ -109,7 +109,7 @@ driving-base/ultrasonic:
           text: ["Turn the base over to route the cable. Bring it up to input 4, clear of the wheels.", "Snu understellet for å legge kabelen. Før den opp til inngang 4 uten at den berører hjulene.", "Переверните шасси и проложите кабель. Подведите его ко входу 4 в обход колёс.", "Drehe das Fahrgestell zum Verlegen des Kabels um. Führe es an den Rädern vorbei hoch zu Eingang 4."]
 
 color-sorter:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Tiles and rail", "Brikker og skinne", "Плитки и рельс", "Plättchen und Schiene"]
       steps:
@@ -135,7 +135,7 @@ color-sorter:
           text: ["Seat the carriage on the rail as in the end view. Route the cables above it so it can travel.", "Sett vognen på skinnen som vist fra enden. Legg kablene over vognen så den kan bevege seg.", "Поставьте каретку на рельс по виду с торца. Проложите кабели сверху, оставив запас для хода.", "Setze den Wagen wie in der Stirnansicht auf die Schiene. Führe die Kabel mit Spiel darüber."]
 
 gyro-boy:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Stand and wheels", "Stativ og hjul", "Подставка и колёса", "Ständer und Räder"]
       steps:
@@ -157,7 +157,7 @@ gyro-boy:
           text: ["Set Gyro Boy onto its stand. Keep it supported throughout the build check.", "Sett Gyro Boy på stativet. La den stå støttet under hele kontrollen.", "Поставьте Gyro Boy на подставку. Проверяйте сборку только с опорой.", "Stelle Gyro Boy auf den Ständer. Lass ihn während der ganzen Kontrolle abgestützt."]
 
 puppy:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   chapters:
     - title: ["Neck and body", "Hals og kropp", "Шея и туловище", "Hals und Körper"]
       steps:
@@ -179,7 +179,7 @@ puppy:
           text: ["Fit the EV3 with its display facing forward. Connect the leads and finish with the two black ears.", "Fest EV3-klossen med skjermen frem. Koble til kablene og avslutt med de to svarte ørene.", "Установите блок EV3 экраном вперёд. Подключите кабели и закрепите два чёрных уха.", "Setze den EV3 mit dem Display nach vorn ein. Schließe die Kabel an und ergänze die beiden schwarzen Ohren."]
 
 robot-arm:
-  credit: ["LEGO Education. Follow the original drawings alongside these notes. Open the source if the pictures are missing.","LEGO Education. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.","LEGO Education. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.","LEGO Education. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
   cover: robot-arm-reference
   chapters:
     - title: ["Loads and feet","Last og føtter","Грузы и опоры","Lasten und Füße"]
@@ -332,7 +332,7 @@ track3r:
           text: ["The last version has the spinner again. Mount the colour sensor below it and route the lead to 3.", "Den siste varianten har rotoren igjen. Fest fargesensoren under den og før kabelen til 3.", "В последнем варианте снова стоит ротор. Закрепите под ним датчик цвета и подключите ко входу 3.", "Die letzte Variante trägt wieder den Rotor. Montiere darunter den Farbsensor und führe sein Kabel zu 3."]
 
 gripp3r:
-  credit: ["LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
   chapters:
     - title: ["Six fingers", "Seks fingre", "Шесть пальцев", "Sechs Finger"]
       steps:
@@ -354,7 +354,7 @@ gripp3r:
           text: ["Fit the red crest. Turn the robot over and fit the touch sensor in the circled gap under the claw.", "Sett på den røde kammen. Snu roboten og monter trykksensoren i den markerte åpningen under kloen.", "Установите красный гребень. Переверните робота и вставьте датчик касания в отмеченный проём под захватом.", "Setze den roten Kamm auf. Drehe den Roboter um und befestige den Berührungssensor in der markierten Lücke unter dem Greifer."]
 
 ev3rstorm:
-  credit: ["LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
   chapters:
     - title: ["Two tracked feet", "To føtter med belter", "Две стопы с гусеницами", "Zwei Kettenfüße"]
       steps:
@@ -376,7 +376,7 @@ ev3rstorm:
           text: ["The next tool replaces the rotor. Build it empty, then make the small wheeled model separately.", "Det neste verktøyet erstatter rotoren. Bygg det uten kuler og lag den lille hjulmodellen for seg.", "Следующая насадка заменяет ротор. Соберите её без шариков, а маленькую колёсную модель — отдельно.", "Das nächste Werkzeug ersetzt den Rotor. Baue es ohne Bälle und das kleine Radmodell getrennt davon."]
 
 r3ptar:
-  credit: ["LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
   chapters:
     - title: ["Tail and belly", "Hale og buk", "Хвост и туловище", "Schwanz und Bauch"]
       steps:
@@ -398,7 +398,7 @@ r3ptar:
           text: ["Mount the infrared sensor at the top. Add the side links and loop the cable loosely behind the neck.", "Fest IR-sensoren øverst. Sett på sidestagene og legg kabelen i en løs bue bak halsen.", "Закрепите ИК-датчик сверху. Добавьте боковые тяги и свободно уложите кабель за шеей.", "Setze den Infrarotsensor oben auf. Ergänze die Seitenstreben und lege das Kabel locker hinter den Hals."]
 
 spik3r:
-  credit: ["LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
   chapters:
     - title: ["Curved tail", "Buet hale", "Изогнутый хвост", "Gebogener Schwanz"]
       steps:
@@ -420,7 +420,7 @@ spik3r:
           text: ["Build the two front pincers. Mount the infrared eyes between them and build the separate beacon holder last.", "Bygg begge klørne foran. Fest IR-øynene mellom dem og bygg den løse holderen til IR-senderen til slutt.", "Соберите передние клешни. Между ними поставьте ИК-датчик. В конце соберите отдельную подставку для маяка.", "Baue beide Scheren vorn. Setze die Infrarotaugen dazwischen und baue zuletzt den separaten Halter für die Fernsteuerung."]
 
 dinor3x:
-  credit: ["Lasse Lauesen · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Lasse Lauesen · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Lasse Lauesen · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Lasse Lauesen · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Lasse Lauesen · LEGO · 31313", "Lasse Lauesen · LEGO · 31313", "Lasse Lauesen · LEGO · 31313", "Lasse Lauesen · LEGO · 31313"]
   chapters:
     - title: ["Four walking legs", "Fire gåbein", "Четыре ноги", "Vier Laufbeine"]
       steps:
@@ -444,7 +444,7 @@ dinor3x:
           text: ["Follow the coloured cable paths. Keep the loops above the moving leg joints.", "Følg de fargede kabelstrekene. Legg buene over de bevegelige beinleddene.", "Проложите кабели по цветным линиям. Оставьте петли над подвижными суставами ног.", "Folge den farbigen Kabelwegen. Lege die Schlaufen über die beweglichen Beingelenke."]
 
 ev3d4:
-  credit: ["Vassilis Chryssanthakopoulos · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Vassilis Chryssanthakopoulos · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Vassilis Chryssanthakopoulos · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Vassilis Chryssanthakopoulos · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313", "Vassilis Chryssanthakopoulos · LEGO · 31313"]
   chapters:
     - title: ["Three feet", "Tre føtter", "Три опоры", "Drei Füße"]
       steps:
@@ -466,7 +466,7 @@ ev3d4:
           text: ["Use the infrared beacon for the separate little vehicle. Fit its white sides, wheels and black underside.", "Bruk IR-senderen til det lille kjøretøyet som bygges for seg. Sett på de hvite sidene, hjulene og den svarte undersiden.", "Соберите отдельную машинку вокруг ИК-маяка. Добавьте белые борта, колёса и чёрное днище.", "Baue das kleine Fahrzeug separat um die Infrarotfernbedienung. Montiere die weißen Seiten, Räder und die schwarze Unterseite."]
 
 ev3meg:
-  credit: ["Martijn Boogaarts · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Martijn Boogaarts · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Martijn Boogaarts · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Martijn Boogaarts · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313", "Martijn Boogaarts · LEGO · 31313"]
   chapters:
     - title: ["Four wheels", "Fire hjul", "Четыре колеса", "Vier Räder"]
       steps:
@@ -488,7 +488,7 @@ ev3meg:
           text: ["Build each arm from the fingertips back to the shoulder. Attach both with the fingers curving inwards.", "Bygg hver arm fra fingertuppene til skulderen. Fest begge med fingrene bøyd innover.", "Соберите руки от кончиков пальцев к плечам. Установите обе руки, направив изгибы пальцев внутрь.", "Baue jeden Arm von den Fingerspitzen zur Schulter. Befestige beide mit den Fingern nach innen gebogen."]
 
 kraz3:
-  credit: ["Marc-André Bazergui · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Marc-André Bazergui · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Marc-André Bazergui · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Marc-André Bazergui · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313"]
   chapters:
     - title: ["Triangular tracks", "Trekantede belter", "Треугольные гусеницы", "Dreieckige Ketten"]
       steps:
@@ -510,7 +510,7 @@ kraz3:
           text: ["Add the long side arms. Build the separate beacon frame last, with two red blades pointing up.", "Fest de lange armene på sidene. Bygg den løse rammen til senderen til slutt med to røde blader opp.", "Добавьте длинные боковые рычаги. Напоследок соберите отдельную рамку маяка с двумя красными лопастями вверх.", "Bringe die langen Seitenarme an. Baue zuletzt den separaten Rahmen der Fernsteuerung mit zwei roten Blättern nach oben."]
 
 mr-b3am:
-  credit: ["Kenneth R. Madsen · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Kenneth R. Madsen · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Kenneth R. Madsen · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Kenneth R. Madsen · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313"]
   chapters:
     - title: ["Feed rollers", "Matevalser", "Подающие ролики", "Einzugsrollen"]
       steps:
@@ -532,7 +532,7 @@ mr-b3am:
           text: ["Extend the two rails to support the EV3. Attach the brick at an angle and follow the blue and green cable paths.", "Forleng de to skinnene til støtte for EV3. Fest klossen på skrå og følg de blå og grønne kabellinjene.", "Удлините две опорные рейки для EV3. Установите блок под углом и проведите кабели по синей и зелёной линиям.", "Verlängere beide Schienen als Stütze für den EV3. Bringe ihn schräg an und folge den blauen und grünen Kabelwegen."]
 
 wack3m:
-  credit: ["Martyn Boogaarts · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Martyn Boogaarts · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Martyn Boogaarts · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Martyn Boogaarts · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313", "Martyn Boogaarts · LEGO · 31313"]
   chapters:
     - title: ["Three targets", "Tre mål", "Три мишени", "Drei Ziele"]
       steps:
@@ -554,7 +554,7 @@ wack3m:
           text: ["Connect the touch sensor to 1. Mount the support at the EV3 end and check that the red button can spring back.", "Koble trykksensoren til 1. Fest støtten ved EV3 og sjekk at den røde knappen spretter tilbake.", "Подключите датчик касания ко входу 1. Закрепите опору у блока EV3 и убедитесь, что красная кнопка возвращается назад.", "Schließe den Berührungssensor an 1 an. Befestige die Stütze am EV3-Ende und prüfe, ob die rote Taste zurückfedert."]
 
 sh3ll-game:
-  credit: ["Ricardo Oliveira · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Ricardo Oliveira · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Ricardo Oliveira · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Ricardo Oliveira · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313", "Ricardo Oliveira · LEGO · 31313"]
   chapters:
     - title: ["Frame with three motors", "Ramme med tre motorer", "Рама с тремя моторами", "Rahmen mit drei Motoren"]
       steps:
@@ -574,7 +574,7 @@ sh3ll-game:
           text: ["Fit the two grey gears. Make three cups from tyres and hubs and line them up as shown. Set the red ball aside.", "Fest de to grå tannhjulene. Lag tre kopper av dekk og nav og sett dem på rekke som vist. Legg den røde kulen til side.", "Поставьте две серые шестерни. Соберите три стаканчика из шин и дисков и поставьте их в ряд по рисунку. Отложите красный шарик.", "Setze die beiden grauen Zahnräder ein. Baue drei Becher aus Reifen und Felgen und stelle sie wie gezeigt auf. Lege die rote Kugel beiseite."]
 
 el3ctric-guitar:
-  credit: ["Daniele Benedettelli · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Daniele Benedettelli · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Daniele Benedettelli · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Daniele Benedettelli · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313", "Daniele Benedettelli · LEGO · 31313"]
   chapters:
     - title: ["Guitar body", "Gitarkropp", "Корпус гитары", "Gitarrenkorpus"]
       steps:
@@ -596,7 +596,7 @@ el3ctric-guitar:
           text: ["Build the separate stand on its grey base. Add the red uprights and rest the guitar between the black arms.", "Bygg stativet for seg på den grå sokkelen. Sett på de røde støttene og la gitaren hvile mellom de svarte armene.", "Соберите отдельную подставку на сером основании. Установите красные стойки и поставьте гитару между чёрными опорами.", "Baue den separaten Ständer auf seinem grauen Sockel. Ergänze die roten Stützen und stelle die Gitarre zwischen die schwarzen Arme."]
 
 explor3r:
-  credit: ["Laurens Valk · Robotsquare. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Laurens Valk · Robotsquare. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Laurens Valk · Robotsquare. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Laurens Valk · Robotsquare. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare"]
   chapters:
     - title: ["Wheels and swivel support", "Hjul og svingstøtte", "Колёса и поворотная опора", "Räder und Schwenkstütze"]
       steps:
@@ -620,7 +620,7 @@ explor3r:
           text: ["For the colour version, remove the bumper and mount the colour sensor facing the floor in its place.", "Til fargevarianten tar du av støtfangeren og setter fargesensoren på samme sted med linsen mot gulvet.", "Для варианта с датчиком цвета снимите бампер и установите на его место датчик окошком к полу.", "Entferne für die Farbvariante die Stoßstange und montiere an ihrer Stelle den Farbsensor mit Blick zum Boden."]
 
 balanc3r:
-  credit: ["Laurens Valk · Robotsquare. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Laurens Valk · Robotsquare. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Laurens Valk · Robotsquare. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Laurens Valk · Robotsquare. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare", "Laurens Valk · Robotsquare"]
   chapters:
     - title: ["Wheel pair and body", "Hjulpar og kropp", "Пара колёс и корпус", "Radpaar und Körper"]
       steps:

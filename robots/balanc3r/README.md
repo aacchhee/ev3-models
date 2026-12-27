@@ -6,7 +6,7 @@ Red · incomplete steps
 
 [Build notes](../../cad/projects/geometry/models/balanc3r/BUILD.md)
 
-Source · [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/)
+Source · [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18)
 
 [Python profiles](profile.json) · `balanc3r`, `balanc3r-remote`
 

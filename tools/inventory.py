@@ -60,6 +60,8 @@ def documents():
                 raise ValueError("Stale profile " + key)
             ids = ", ".join(f"`{i}`" for i in r["api"])
             credit = f"[{source['author']}]({source['url']})"
+            if "youtube" in source:
+                credit += f" · [YouTube]({source['youtube']})"
             sources.append(f"| [{name}](../../robots/{key}) | {credit} | {ids} |")
             page += [f"Source · {credit}", "", f"[Python profiles](profile.json) · {ids}",
                      "", f"[Report a problem]({URL}/issues/new?title=%5B{key}%5D%20&body={URL}/tree/main/robots/{key})", ""]
