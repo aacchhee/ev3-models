@@ -36,7 +36,7 @@ CAPTIVE = {'99543', '99617c01', '99386'}
 def trays(key):
     if key == 'discovery':
         return json.loads((GUIDES / 'cad/step-parts.json').read_text())[key]
-    lesson = yaml.safe_load((GUIDES / 'lessons/ev3lessons.yml').read_text(encoding='utf8'))[key]
+    lesson = yaml.load((GUIDES / 'lessons/ev3lessons.yml').read_text(encoding='utf8'), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))[key]
     return [step.get('tray', '') for chapter in lesson['chapters'] for step in chapter['steps']]
 
 
