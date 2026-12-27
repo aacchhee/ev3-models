@@ -863,7 +863,7 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 104 · [LEGO p. 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=56)
 
-1. Press the console frame onto both blue pins behind the belt.
+1. Press the console frame onto both blue pins behind the row of rollers.
 2. Keep both leads outside the pins and clear of the rails.
 
 ![Step 104](../../../../../robots/color-sorter/guide/104.webp)
@@ -912,7 +912,7 @@ Keep the feed gate empty during the hand checks. The cup positions, motor direct
 
 ### 110 · [LEGO p. 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=58)
 
-1. Press the front frame onto both blue pins with the feet under the belt.
+1. Press the front frame onto both blue pins with the feet under the belt path.
 
 ![Step 110](../../../../../robots/color-sorter/guide/110.webp)
 

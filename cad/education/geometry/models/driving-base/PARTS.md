@@ -61,6 +61,6 @@ The final column gives the quantity in one 45544 set by shape across all colours
 | 99948 | 80 | Technic Steel Ball 18mm for Ball Castor | · | 1 | · | · | · | · | · | · | 1 |
 | **Total** | | | | 86 | 4 | 4 | 12 | 10 | 43 | 34 | |
 
-Use two 35 cm cables for the base. Add a 50 cm cable for the gyro and one 25 cm cable for each other mounted device. The four-sensor build uses all six leads. Cables are separate from the piece totals.
+Use two 35 cm cables for the base. Add a 50 cm cable for the gyro and one 25 cm cable for each other mounted device. The four-sensor build uses six leads, leaving one 25 cm lead spare. Cables are separate from the piece totals.
 
 [Building guide](BUILD.md) · [Source and drawing credits](CREDITS.md)
