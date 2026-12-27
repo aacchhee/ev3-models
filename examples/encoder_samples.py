@@ -26,10 +26,18 @@ def sorter_travel(position, *, feeder="A", conveyor="D", delay_ms=8000):
     """Sample an ideal carriage and feeder at the tracer's one poll per STEP."""
     if not position:
         return ()
-    moves = (
-        (conveyor, position), (feeder, 180), (feeder, -180),
-        *((conveyor, -18),) * (position // 18 - 1),
-        *((conveyor, -6),) * 3,
-    )
+    moves = ((conveyor, position), (feeder, 180), (feeder, -180))
+    moves += ((conveyor, -18),) * (position // 18 - 1) + ((conveyor, -6),) * 3
     return tuple((delay_ms + step * POLL_MS, port, degrees)
                  for step, (port, degrees) in enumerate(moves, 1))
+
+
+def lift_travel(*angles, port="A", delay_ms=0):
+    """Sample each raised and lowered endpoint around the 300 ms lift pause."""
+    cycle_ms = 2 * POLL_MS + 300
+    samples = []
+    for angle in angles:
+        samples.append((delay_ms + POLL_MS, port, angle))
+        delay_ms += cycle_ms
+        samples.append((delay_ms, port, -angle))
+    return tuple(samples)

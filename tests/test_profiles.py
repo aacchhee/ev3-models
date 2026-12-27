@@ -10,6 +10,7 @@ from unittest.mock import patch
 from examples import profile as examples
 from examples.__main__ import main
 from examples.catalog import DEMOS
+from examples.encoder_samples import encoder_counts, lift_travel, sorter_travel
 from models import KINDS, PROFILES, robot_for
 from outcomes import Result
 from robot import brick_lesson
@@ -99,7 +100,12 @@ def fixture(cls, name):
         else:
             samples = repeat(value)
         inputs[int(p)] = (KINDS[kind][0], samples)
-    return dict(inputs=inputs, buttons=repeat(2), motor_types=types(cls.profile))
+    hardware = dict(inputs=inputs, buttons=repeat(2), motor_types=types(cls.profile))
+    if cls.profile.lesson == "color-sorter" and name == "sort_bin":
+        hardware["counts"] = encoder_counts(sorter_travel(18, delay_ms=0), cls.connections)
+    if cls.profile.lesson == "driving-base" and name in ("lift", "lift_cycle"):
+        hardware["counts"] = encoder_counts(lift_travel(45, port=cls.connections[cls.roles["lift"]]))
+    return hardware
 
 
 @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
@@ -112,7 +118,8 @@ class Catalog(TestCase):
                 cls = robot_for(alias)
                 lesson = brick_lesson(examples.mission, robot=cls)()
                 self.assertEqual(lesson.compile(), demo.lesson().compile())
-                original = simulate(lesson, inputs=demo.inputs, buttons=demo.buttons, motor_types=types(model))
+                original = simulate(lesson, inputs=demo.inputs, buttons=demo.buttons, motor_types=types(model),
+                                    counts=encoder_counts(demo.encoder_travel))
                 self.assertEqual(original[1][-1], Result.DONE)
                 # Reverse all output numbers and all inputs. Keep logical left/right order.
                 ports = {p: dict(zip("ABCD1234", "DCBA4321"))[p] for p in model.wiring}
@@ -120,7 +127,8 @@ class Catalog(TestCase):
                 copy = brick_lesson(examples.mission, robot=wired)()
                 inputs = {int(ports[str(p)]): data for p, data in (demo.inputs or {}).items()}
                 events, status, data = simulate(copy, inputs=inputs, buttons=demo.buttons,
-                                                motor_types=types(wired.profile))
+                                                motor_types=types(wired.profile),
+                                                counts=encoder_counts(demo.encoder_travel, ports))
                 self.assertEqual(status, original[1])
                 self.assertEqual(data, original[2])
                 self.assertEqual([(int(f"{mask:04b}"[::-1], 2), speed, amount)
@@ -223,9 +231,11 @@ class Mechanics(TestCase):
 
     def test_real_decisions_from_synthetic_samples(self):
         for color, travel in ((0, 0), (2, 18), (3, 162), (4, 306), (5, 450), (6, 0)):
-            contact = [100]*3 + [0]*(3 + travel//18) + [100]
-            events, _, _ = simulate(examples.sort(), buttons=[0, 2],
-                                    inputs={1: (16, contact), 3: (29, [color])})
+            contact = [100]*2 + [0]*(3 + travel//18) + [100]
+            events, status, _ = simulate(examples.sort(), buttons=[0, 2],
+                                         inputs={1: (16, contact), 3: (29, [color])},
+                                         counts=encoder_counts(sorter_travel(travel)))
+            self.assertEqual(status[-1], Result.DONE)
             belt = [(speed, angle) for mask, speed, angle in moves(events) if mask == 8]
             expected = [(20, travel)] + [(-10, 18)] * (travel//18-1) + [(-10, 6)] * 3
             self.assertEqual(belt, expected if travel else [])

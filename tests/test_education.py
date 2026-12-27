@@ -5,8 +5,10 @@ from itertools import product
 
 from ev3libs.testing import simulate
 from examples import classroom, core
+from examples.encoder_samples import encoder_counts, lift_travel, sorter_travel
 from models import ColorSorter, DrivingBase, GyroBoy, KINDS, robot_for
 from outcomes import Result
+from robot import POLL_MS
 from tests.test_models import moves
 from tests.test_profiles import snippet, types
 
@@ -64,7 +66,8 @@ class Education(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     base().lift(degrees)
             run = snippet(base, ["r.drive_turn(90)", "r.lift(45)"])
-            events, status, _ = simulate(run, motor_types=types(base.profile))
+            events, status, _ = simulate(run, motor_types=types(base.profile), counts=encoder_counts(
+                lift_travel(45, port="C", delay_ms=POLL_MS)))
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(moves(events), [(9, 25, 193), (4, 15, 45), (4, -15, 45)])
             self.assertEqual([e[4] for e in events if e[0] == "step_sync"], [200])
@@ -74,10 +77,32 @@ class Education(unittest.TestCase):
         for degrees in (-45, -25, -1, 0, 46):
             with self.assertRaises(ValueError):
                 snippet(base, [f"r.lift({degrees})"])
-        run = snippet(base, ["r.lift(30)", "r.lift(1)", "r.lift_cycle()"])
-        events, status, _ = simulate(run, motor_types=types(base.profile))
+        run = snippet(base, ["r.lift(30)", "r.lift(1)", "r.lift_cycle()",
+                             'end = r.motor_angle("A")', "r.log(end)"])
+        feedback = encoder_counts(((0, "A", 1200), *lift_travel(30, 1, 45)))
+        events, status, data = simulate(run, motor_types=types(base.profile), counts=feedback)
         self.assertEqual(status[-1], Result.DONE)
         self.assertEqual(moves(events), [(1, s, d) for d in (30, 1, 45) for s in (15, -15)])
+        self.assertEqual(data.rows[0][-1], 1200)
+
+    def test_lift_detects_short_reversed_or_drifting_strokes(self):
+        cls = robot_for("driving-base", roles={"lift": "D"})
+        run = snippet(cls, ["r.lift(45)", 'r.show("Complete")'])
+        pause_end = POLL_MS + 300
+        for name, samples, result, count in (
+            ("stalled", ((0, "D", 0),), Result.NO_ROTATION, 1),
+            ("short rise", ((POLL_MS, "D", 5),), Result.TARGET, 1),
+            ("reversed rise", ((POLL_MS, "D", -45),), Result.TARGET, 1),
+            ("drift before lowering", ((POLL_MS, "D", 45), (pause_end, "D", -1)), Result.TARGET, 1),
+            ("short descent", ((POLL_MS, "D", 45), (pause_end + POLL_MS, "D", -5)), Result.TARGET, 2),
+        ):
+            with self.subTest(name=name):
+                events, status, _ = simulate(run, motor_types=types(cls.profile),
+                                             counts=encoder_counts(samples))
+                self.assertEqual(status[-1], result)
+                self.assertEqual(moves(events), [(8, 15, 45), (8, -15, 45)][:count])
+                self.assertIn(("stop", 0, 8, 0), events)
+                self.assertNotIn(("show", "Complete", 0), events)
 
     def test_compiled_ports_require_the_fitted_motor_sizes(self):
         base = robot_for("driving-base", roles={"left": "A", "right": "D"})
@@ -105,7 +130,8 @@ class Education(unittest.TestCase):
         for shade, position in enumerate((18, 162, 306, 450), 2):
             events, status, _ = simulate(snippet(cls, ["r.mission()"]), buttons=[0, 2],
                                          inputs={4: (16, [100]*2 + [0]*(3 + position//18) + [100]), 2: (29, [shade])},
-                                         motor_types=types(cls.profile))
+                                         motor_types=types(cls.profile), counts=encoder_counts(
+                                             sorter_travel(position, feeder="B", conveyor="C")))
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(moves(events), [(4, 20, position), (2, 20, 180),
                                              (2, -20, 180)] +
@@ -115,14 +141,43 @@ class Education(unittest.TestCase):
     def test_sorter_contact_fault_stops_the_run(self):
         cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))
         run = snippet(cls, ["r.sort_bin(2)", "r.sort_bin(1)"])
+        feedback = encoder_counts(sorter_travel(162, feeder="B", conveyor="C", delay_ms=0))
         for samples, count in (([0], 0), ([100, 100], 1), ([100, 0, 100], 3),
                                ([100, 0, 0, 100], 4), ([100, 0, 0, 0, 100], 5),
                                ([100] + [0]*13, 14)):
             events, status, _ = simulate(run, inputs={4: (16, samples)},
-                                         motor_types=types(cls.profile))
+                                         motor_types=types(cls.profile), counts=feedback)
             self.assertEqual(status[-1], Result.TARGET)
             self.assertEqual(len(moves(events)), count)
             self.assertIn(("stop", 0, 6, 0), events)
+
+    def test_sorter_rejects_short_travel_before_the_next_stroke(self):
+        cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))
+        run = snippet(cls, ["r.sort_bin(2)", 'r.show("Complete")'])
+        nominal = sorter_travel(162, feeder="B", conveyor="C", delay_ms=0)
+        motions = [(4, 20, 162), (2, 20, 180), (2, -20, 180)]
+        motions += [(4, -10, 18)] * 8 + [(4, -10, 6)] * 3
+        for index, degrees in ((0, 1), (0, -162), (1, 1), (2, -1), (3, -1), (13, -1)):
+            with self.subTest(stroke=index, degrees=degrees):
+                samples = list(nominal)
+                elapsed, port, _ = samples[index]
+                samples[index] = elapsed, port, degrees
+                events, status, _ = simulate(run, inputs={4: (16, [100] + [0]*12 + [100])},
+                                             motor_types=types(cls.profile), counts=encoder_counts(samples))
+                self.assertEqual(status[-1], Result.TARGET)
+                self.assertEqual(moves(events), motions[:index + 1])
+                self.assertIn(("stop", 0, 6, 0), events)
+                self.assertNotIn(("show", "Complete", 0), events)
+
+    def test_sorter_rechecks_carriage_after_the_feeder_cycles(self):
+        cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))
+        run = snippet(cls, ["r.sort_bin(2)"])
+        samples = (*sorter_travel(162, feeder="B", conveyor="C", delay_ms=0), (3 * POLL_MS, "C", -1))
+        events, status, _ = simulate(run, inputs={4: (16, [100] + [0]*12 + [100])},
+                                     motor_types=types(cls.profile), counts=encoder_counts(samples))
+        self.assertEqual(status[-1], Result.TARGET)
+        self.assertEqual(moves(events), [(4, 20, 162), (2, 20, 180), (2, -20, 180)])
+        self.assertIn(("stop", 0, 6, 0), events)
 
     def test_sorter_invalid_read_exhausts_retries_without_motion(self):
         for shade in (-1, 8, 255):
@@ -155,7 +210,8 @@ class Education(unittest.TestCase):
         self.assertNotIn("lift_on_contact", robot_for("driving-base").api())
         self.assertNotIn("lift_cycle", robot_for("driving-base", roles={}).api())
         cls = robot_for("driving-base", roles={"lift": "D"})
-        events, _, _ = simulate(snippet(cls, ["r.lift_cycle()"]), motor_types=types(cls.profile))
+        events, _, _ = simulate(snippet(cls, ["r.lift_cycle()"]), motor_types=types(cls.profile),
+                                 counts=encoder_counts(lift_travel(45, port="D")))
         self.assertEqual(moves(events), [(8, 15, 45), (8, -15, 45)])
 
     def test_passive_lesson_cannot_brake_unassigned_motors(self):

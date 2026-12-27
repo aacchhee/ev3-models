@@ -8,6 +8,7 @@ from unittest.mock import patch
 from examples import core
 from examples.__main__ import main, replay
 from examples.catalog import DEMOS
+from examples.encoder_samples import encoder_counts, sorter_travel
 from inspect_brick import snapshot
 from models import ColorSorter, GyroBoy, KINDS, PROFILES, Puppy, RobotArmH25, STANDARD_MODELS
 from outcomes import Result
@@ -92,8 +93,11 @@ class ModelProfiles(unittest.TestCase):
 class Lessons(unittest.TestCase):
     def test_eight_color_ids_and_home_switch(self):
         for shade, position in enumerate((0, 0, 18, 162, 306, 450, 0, 0)):
-            events, _, data = simulate(core.color_sorter(), inputs={1: (16, [100]*2 + [0]*(3 + position//18) + [100]),
-                                       3: (29, [shade])}, buttons=[0, 2], motor_types={0: 8, 3: 7})
+            inputs = {1: (16, [100]*2 + [0]*(3 + position//18) + [100]), 3: (29, [shade])}
+            events, status, data = simulate(core.color_sorter(), inputs=inputs, buttons=[0, 2],
+                                            motor_types={0: 8, 3: 7},
+                                            counts=encoder_counts(sorter_travel(position)))
+            self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(data.rows[0][2], shade)
             expected = [(8, 20, position), (1, 20, 180), (1, -20, 180)] + [(8, -10, 18)] * (position//18 - 1) + [(8, -10, 6)] * 3
             self.assertEqual(moves(events), expected if position else [])
