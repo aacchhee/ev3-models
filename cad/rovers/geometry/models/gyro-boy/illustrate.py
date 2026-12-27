@@ -8,9 +8,10 @@ from PIL import Image, ImageDraw
 
 HERE = Path(__file__).resolve().parent
 CAD = HERE.parents[3]
-sys.path[:0] = [str(CAD), str(CAD / 'variants'), str(CAD / 'variants/simple-sugo-standard')]
+sys.path[:0] = [str(HERE), str(CAD), str(CAD / 'variants'), str(CAD / 'variants/simple-sugo-standard')]
 import assembly as g
 import draw
+import leads
 from lead_tray import add_leads
 from step_plan import load
 from generate import select_steps
@@ -76,6 +77,12 @@ def placement(line):
     return Path(name).stem, int(fields[1]), transform
 
 
+def wires(plan, parts, keys, colour=None, offset=(0, 0, 0)):
+    """Flat leads for the shared renderer, in their route colours unless one is given."""
+    routes = plan['routes']
+    return [((key, routes[key], parts, np.asarray(offset)), colour or routes[key]['colour']) for key in keys]
+
+
 def window(spec, eye):
     centre = (draw.camera(eye) @ spec['centre'])[:2]
     return centre - spec['span'], centre + spec['span']
@@ -117,6 +124,25 @@ def wheel(dest, n, prior, groups, eye, spec, W, H, **options):
     return image
 
 
+def plugs(spec, parts, dest, plan, W, H):
+    """Show keyed plugs in line with their sockets, latches in view, before they are pushed home."""
+    draw.coloured.cache_clear()
+    items, arrows, ends = [], [], []
+    for i, (key, end) in enumerate(spec['ends']):
+        route = plan['routes'][key]
+        pose = leads.ends(key, route, parts)[end]
+        out = pose[:3, 2]
+        name = leads.register(f'plug{i}', (key, route, parts), end, spec['pull'])
+        items.append((name, route['colour'], np.eye(4), np.zeros(3)))
+        # From the tip of the housing to just outside the socket mouth.
+        arrows.append((pose[:3, 3] + (spec['pull'] - 21) * out, pose[:3, 3] + 10 * out))
+        ends += [pose[:3, 3] - 12 * out, pose[:3, 3] + (spec['pull'] + 40) * out]
+    flat = np.array(ends) @ draw.camera(spec['eye']).T
+    lo, hi = flat[:, :2].min(0) - spec['margin'], flat[:, :2].max(0) + spec['margin']
+    return draw.step(dest, None, [parts[k] for k in spec['parts']], items, spec['eye'], boxparts=[],
+                     focus=(lo, hi), arrows=arrows, W=W, H=H, tags=spec.get('tags', []))
+
+
 def section(spec, parts, dest, plan):
     """Section through the final seated axle, or a pair of contrasting rim views."""
     size = (860, 388)
@@ -127,30 +153,40 @@ def section(spec, parts, dest, plan):
         keys = spec['parts']
         if spec['type'] == 'parked':
             items = [(*parts[k], np.zeros(3)) for k in keys]
-            leads = [(plan['routes'][p]['points'], 906) for p in plan['steps'][-1]['routes']]
             image = draw.step(dest, None, [], items, spec['eye'], boxparts=[],
-                              cables=leads, W=850, H=850)
+                              cables=wires(plan, parts, plan['steps'][-1]['routes'], 906), W=850, H=850)
         else:
             # Crop around the return loop where it passes below the rear rail.
-            wire = plan['routes']['C']
             middle = (draw.camera(spec['eye']) @ [0, -232, -218])[:2]
             span = np.array([170, 108])
             image = draw.step(dest, None, [parts[k] for k in keys], [], spec['eye'],
-                              boxparts=[], cables=[(wire['points'], wire['colour'])],
+                              boxparts=[], cables=wires(plan, parts, ['C']),
                               focus=(middle-span, middle+span), W=850, H=550)
+            if 'ends' in spec:
+                # Both plugs of the 50 cm lead below its return loop.
+                sheet = Image.new('RGB', (850, 960), 'white')
+                sheet.paste(image)
+                for i, view in enumerate(spec['ends']):
+                    sheet.paste(plugs({**spec, **view}, parts, dest, plan, 415, 390), (435*i, 570))
+                lines = ImageDraw.Draw(sheet)
+                lines.line((24, 560, 826, 560), fill=(201, 216, 229), width=3)
+                lines.line((425, 582, 425, 936), fill=(201, 216, 229), width=3)
+                image = sheet
+        size = image.size
+    elif spec['type'] == 'plug':
+        image = plugs(spec, parts, dest, plan, 1000, 640)
         size = image.size
     elif spec['type'] in ('handling', 'grip'):
         # A loose table build may share the step with a change of grip on the chassis.
         # Show the chassis just before the join, without the approaching assembly.
         draw.coloured.cache_clear()
-        leads = [plan['routes'][k] for k in spec.get('routes', [])]
         focus = window(spec, spec['eye']) if 'centre' in spec else None
         highlight = spec.get('seated', [])
         seated = [(*parts[k], np.zeros(3)) for k in highlight]
         earlier = [parts[k] for k in spec['parts'] if k not in highlight]
         image = draw.step(dest, None, earlier, seated,
                           spec['eye'], boxparts=[], W=920, H=720, focus=focus,
-                          cables=[(r['points'], r['colour']) for r in leads],
+                          cables=wires(plan, parts, spec.get('routes', [])),
                           tags=spec.get('tags', []))
         size = image.size
     elif spec['type'] in ('support', 'drape'):
@@ -164,10 +200,9 @@ def section(spec, parts, dest, plan):
                               W=725, H=715)
         else:
             stage = next(s for s in plan['steps'] if s['id'] == 'sort-leads')
-            leads = [plan['routes'][k] for k in stage['routes']]
             image = draw.step(dest, None, [parts[k] for k in spec['parts']], [],
                               spec['eye'], boxparts=[], W=890, H=740,
-                              cables=[(r['points'], r['colour']) for r in leads])
+                              cables=wires(plan, parts, stage['routes']))
         size = image.size
     elif spec['type'] == 'choice':
         # Viewed along the axle, the two round holes flank a cross socket.
@@ -209,6 +244,23 @@ def section(spec, parts, dest, plan):
         for i, view in enumerate(('face', 'eye')):
             inset = draw.straight(items, spec[view], 415, 364, up=spec['up'])
             image.paste(inset, (12 + 420*i, 12))
+    elif spec['type'] == 'turned':
+        # The pins fit either way round. Compare the seated part with a half turn about them.
+        name, colour, matrix = parts[spec['new']]
+        axis = parts[spec['pins'][0]][2][:3, 0]
+        pivot = np.mean([parts[k][2][:3, 3] for k in spec['pins']], axis=0)
+        half = np.eye(4)
+        half[:3, :3] = 2 * np.outer(axis, axis) - np.eye(3)
+        half[:3, 3] = pivot - half[:3, :3] @ pivot
+        views = [[(name, colour, pose, True), *[(*parts[k], False) for k in spec['parts']]]
+                 for pose in (matrix, half @ matrix)]
+        spans = [np.subtract(*reversed(draw.frame(view, spec['eye']))) for view in views]
+        zoom = min(min(380/w, 334/h) for w, h, *_ in spans)
+        for i, view in enumerate(views):
+            inset = draw.straight(view, spec['eye'], 410, 364, zoom=zoom)
+            draw.tick(inset, not i, (10, 5))
+            image.paste(inset, (10 + 430*i, 12))
+        ImageDraw.Draw(image).line((430, 18, 430, 370), fill=(201, 216, 229), width=3)
     elif spec['type'] == 'rim':
         # Keep the sprocket at the same end in both panels. Enlarge each
         # opening along the axle axis on its own side of the tyre.
@@ -276,7 +328,7 @@ def section(spec, parts, dest, plan):
         axis = shaft[0][2][:3, 0]
         if abs(eye @ axis) > .001:
             raise ValueError(f'End-on view of {spec["shaft"]}')
-        up = np.cross(axis, eye) * (-1 if spec.get('flip') else 1)
+        up = spec.get('up', np.cross(axis, eye) * (-1 if spec.get('flip') else 1))
         lo, hi = draw.frame(shaft, eye, 0, up)
         if spec.get('narrow'):
             size = (716, 716)
@@ -316,6 +368,12 @@ def section(spec, parts, dest, plan):
                 turn = matrix.copy()
                 if i:
                     turn[:3, :2] *= -1
+                if 'up' in spec:
+                    # Upright pins stand side by side.
+                    pin = draw.straight([(name, colour, turn, True)], eye, 130, 330, up=up)
+                    holder.paste(pin, (size[0]+20 + 165*i, size[1]//2 - 230))
+                    draw.tick(holder, not i, (size[0]+57 + 165*i, size[1]//2 + 125))
+                    continue
                 pin = draw.straight([(name, colour, turn, True)], eye, 241, 166, up=up)
                 y = size[1]//2 - 180 + 180*i
                 holder.paste(pin, (size[0]+29, y))
@@ -341,10 +399,11 @@ def wrist_ends(part):
 
 def cover(folder, plan, rows):
     spec = plan['cover']
-    items = [(*placement(rows[k]), np.zeros(3)) for k in spec['refs']]
-    leads = [(plan['routes'][k]['points'], 906) for k in plan['steps'][-1]['routes']]
+    parts = {key: placement(line) for key, line in rows.items()}
+    items = [(*parts[k], np.zeros(3)) for k in spec['refs']]
     dest = folder / 'cover.webp'
-    image = draw.step(dest, None, [], items, spec['eye'], boxparts=[], cables=leads, W=1100, H=1080)
+    image = draw.step(dest, None, [], items, spec['eye'], boxparts=[],
+                      cables=wires(plan, parts, plan['steps'][-1]['routes'], 906), W=1100, H=1080)
     image.save(dest, quality=91, method=4)
     trim(dest)
 
@@ -354,6 +413,7 @@ def render(folder, numbers):
     parts = {key: placement(line) for key, line in rows.items()}
     folder.mkdir(parents=True, exist_ok=True)
     joints = draw._p.joints
+    draw.tube = leads.register
     sections_only = numbers == 'sections'
     for n in range(1, len(frames)+1) if sections_only else numbers:
         if n == 0:
@@ -369,9 +429,8 @@ def render(folder, numbers):
         prior = [parts[key] for key in frame.before]
         groups = [([parts[i] for i in keys], offset) for keys, offset in frame.pull]
         options = dict(W=plan['widths'].get(step['id'], 1100), H=880, boxparts=[parts[key][:2] for key in step['refs']])
-        routes = [plan['routes'][key] for key in step.get('routes', [])]
-        if routes:
-            options['cables'] = [(r['points'], r['colour']) for r in routes]
+        if step.get('routes'):
+            options['cables'] = wires(plan, parts, step['routes'])
         if muted := plan['mutedRoutes'].get(step['id']):
             # Transport an attached lead with its subassembly during a join.
             draw.PAL.update({907: '97acbd', 908: 'ea8a84', 909: '79a7dc', 910: 'e5a06d'})
@@ -380,12 +439,11 @@ def render(folder, numbers):
             offsets = {k: np.asarray(o) for keys, o in frame.pull for k in keys}
             for route, anchor in muted.items():
                 offset = offsets[anchor] if anchor else np.zeros(3)
-                line = (np.array(plan['routes'][route]['points']) + offset).tolist()
                 colour = 907
                 if route in ('gyro', 'touch', '2-lift', '3-lift', 'D-free', 'A-rest', 'D-rest',
                              '2-rest', '3-rest') and step['id'] not in ('seat-ev3', 'drive-ports'):
                     colour = {4: 908, 901: 909, 902: 910}[plan['routes'][route]['colour']]
-                options.setdefault('cables', []).append((line, colour))
+                options.setdefault('cables', []).extend(wires(plan, parts, [route], colour, offset))
         options['tags'] = step.get('tags', [])
         moving = None
         if step['id'] in plan['localJoints']:
@@ -410,10 +468,9 @@ def render(folder, numbers):
                                 cables=options['cables'], tags=options['tags'], boxparts=[])
             loose = frames[n-2]
             draw.coloured.cache_clear()
-            leads = [plan['routes'][key] for key in loose.step['routes']]
             brick = draw.step(dest, None, [parts[k] for k in loose.before], [],
                               loose.step['eye'], W=730, H=690, boxparts=[],
-                              cables=[(r['points'], r['colour']) for r in leads],
+                              cables=wires(plan, parts, loose.step['routes']),
                               tags=loose.step['tags'])
             picture = Image.new('RGB', (1430, 890), 'white')
             picture.paste(chassis)

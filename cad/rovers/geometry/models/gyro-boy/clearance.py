@@ -6,25 +6,34 @@ import sys
 
 import numpy as np
 import open3d as o3d
-from scipy.interpolate import CubicHermiteSpline
 from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 
 HERE = Path(__file__).resolve().parent
 CAD = HERE.parents[3]
-sys.path[:0] = [str(CAD), str(CAD / 'variants')]
-from assembly import lib, reference, placed
+sys.path[:0] = [str(HERE), str(CAD), str(CAD / 'variants')]
+from assembly import lib, reference, placed, shift
+import leads
+from flat_cable import surface
 from step_plan import load
 from pull import joints
 
 # Distances in LDraw units. One stud is 20 LDU, 1 cm is 25 LDU.
-RADIUS = 3.6
+# A lead is measured from tip to tip. The housing is 31 LDU up to its cable exit.
+HOUSING = 31
 LENGTHS = {'A': 25, 'D': 25, 'C': 50, '1': 35, '2': 25, '3': 25, '4': 35}
 
 
 def mesh(row):
     name, pose = reference(row.split())
     return placed(lib.triangles(name), pose)
+
+
+def placement(row):
+    """Design, colour and pose, as the illustrator uses them."""
+    fields = row.split()
+    name, pose = reference(fields)
+    return Path(name).stem, int(fields[1]), pose
 
 
 def check_collars(parts, frames):
@@ -69,50 +78,93 @@ def scene(meshes):
 
 
 def clearance(view, points):
-    distance = view.compute_distance(o3d.core.Tensor(points.astype(np.float32))).numpy()
-    return float(distance.min()) - RADIUS
+    points = np.asarray(points, np.float32).reshape(-1, 3)
+    return float(view.compute_distance(o3d.core.Tensor(points)).numpy().min())
 
 
-def path(points):
-    """Sample the same Catmull-Rom knots as draw.tube, at higher resolution."""
-    p = np.asarray(points, float)
-    curve = CubicHermiteSpline(np.arange(len(p)), p, np.gradient(p, axis=0))
-    t = np.linspace(0, len(p)-1, (len(p)-1)*60+1)
-    q, v, a = curve(t), curve(t, 1), curve(t, 2)
-    speed = np.linalg.norm(v, axis=1)
-    curvature = np.linalg.norm(np.cross(v, a), axis=1)/speed**3
-    if not np.all(np.isfinite(curvature)):
-        raise ValueError('Degenerate cable centreline')
-    arc = np.r_[0, np.linalg.norm(np.diff(q, axis=0), axis=1).cumsum()]
-    # Only the end plugs are excluded from the free span.
-    free = q[(arc >= 24) & (arc <= arc[-1]-24)]
-    return q, free, arc[-1]/25, 1/curvature.max()
+def crosses(view, rings):
+    """True if any line along the cable passes through a surface. Distance alone is unsigned."""
+    start, travel = rings[:-1].reshape(-1, 3), np.diff(rings, axis=0).reshape(-1, 3)
+    rays = np.concatenate([start, travel], axis=1).astype(np.float32)
+    return bool((view.cast_rays(o3d.core.Tensor(rays))['t_hit'].numpy() < 1).any())
 
 
-def check_support(key, line, model):
+def sample(triangles, step):
+    """Points no more than about one step apart over a mesh."""
+    out = []
+    for a, b, c in triangles:
+        n = max(1, int(np.ceil(max(np.linalg.norm(b-a), np.linalg.norm(c-a), np.linalg.norm(c-b))/step)))
+        out.extend(a + (b-a)*i/n + (c-a)*j/n for i in range(n+1) for j in range(n+1-i))
+    return np.unique(np.round(out, 1), axis=0)
+
+
+SHELL = sample(lib.triangles(leads.PLUG), 4)
+
+
+def housing(pose, points=SHELL):
+    return points @ pose[:3, :3].T + pose[:3, 3]
+
+
+def outline(rings):
+    """Close each 18-point section with points across its two flat faces."""
+    t = np.linspace(0, 1, 6)[1:-1, None]
+    faces = [rings[:, i, None] * (1-t) + rings[:, j, None] * t for i, j in ((8, 9), (17, 0))]
+    return np.concatenate([rings, *faces], axis=1)
+
+
+class Lead:
+    """A flat cable with its two housings, and the bends in and across its flat faces."""
+
+    def __init__(self, key, route, parts):
+        self.key = key
+        line, rings, self.plugs = leads.lead(key, route, parts)
+        arc = np.r_[0, np.linalg.norm(np.diff(line, axis=0), axis=1).cumsum()]
+        self.rings = outline(rings)
+        self.mesh = surface(rings)
+        # The first and last 8 LDU stay in the moulded relief or its opening.
+        self.free = self.rings[4:-4]
+        self.length = (arc[-1] + 2*HOUSING) / 25
+        along = np.gradient(line, arc, axis=0)
+        along /= np.linalg.norm(along, axis=1)[:, None]
+        bend = np.gradient(along, arc, axis=0)
+        width = rings[:, 4] - rings[:, 13]
+        width /= np.linalg.norm(width, axis=1)[:, None]
+        edge = (bend * width).sum(1)
+        flat = np.linalg.norm(bend - edge[:, None] * width, axis=1)
+        self.flat, self.edge = 1/flat.max(), 1/abs(edge).max()
+
+    def points(self):
+        """Cable and both housings. The seated housing is left out by the caller."""
+        return np.concatenate([self.free.reshape(-1, 3), *map(housing, self.plugs)])
+
+    def gap(self, other):
+        mesh = scene([other.mesh])
+        return 0 if crosses(mesh, self.rings) else clearance(mesh, self.rings)
+
+
+def check_support(lead, model):
     """Use the loose brick's own back plane before it moves onto the chassis."""
-    rests = {'D-rest': 183, 'A-rest': 184, '2-rest': 147, '3-rest': 147}
+    key = lead.key
+    rests = {'D-rest': (183, 186), 'A-rest': (184, 187), '2-rest': (146, 147), '3-rest': (146, 147)}
     loose = key in ('colour-free', 'range-free')
     if loose:
         # Screen upwards, battery on the table. Local Y points into the desk.
         normal = np.array([0, .8, -.6])
         floor = (model[283] @ normal).max()
-        height = floor - line @ normal
     else:
+        normal = np.array([0, 1, 0])
         floor = model[61][:, :, 1].max()
-        height = floor - line[:, 1]
-    arc = np.r_[0, np.linalg.norm(np.diff(line, axis=0), axis=1).cumsum()]
-    radius = np.where((arc < 24) | (arc > arc[-1]-24), 8, RADIUS)
-    if (height < radius).any():
-        raise ValueError(f'{key} crosses the tabletop')
+    height = floor - lead.points() @ normal
+    if height.min() < 0:
+        raise ValueError(f'{key} crosses the tabletop by {-height.min()*.4:.2f} mm')
     if key in rests:
-        gap = clearance(scene([model[rests[key]]]), line)
+        gap = clearance(scene(model[k] for k in rests[key]), lead.free)
     elif loose or key in ('1-rest', '4-rest'):
-        gap = height[-1] - radius[-1]
+        gap = height.min()
     else:
         return
     print(f'{key}: support gap {gap*.4:.3f} mm')
-    if not 0 <= gap <= .25:
+    if not 0 < gap <= 1:
         raise ValueError(f'Check support for {key}')
 
 
@@ -137,56 +189,73 @@ def check_sections(model):
     print('Stand 3L and 5L centred, near ends of both black pins flush with red collars')
 
 
-def check_cables(plan, model, frames):
+def check_cables(plan, model, parts, frames):
     routes = plan['routes']
     # The tread guide is forward (+Z) and up is -Y, so the robot's right is +X.
     # Check both ends of each drive lead, including the loose stages.
     for port, motor, side, jack in [('A', 73, 1, 57), ('D', 49, -1, -27)]:
-        start = [60 * side, -239, 57]
-        end = [jack, -487, -83]
-        if (routes[port]['points'][-1] != end
-                or any(routes[key]['points'][0] != start for key in routes
-                       if key == port or key.startswith(port + '-'))
-                or np.sign(model[motor][:, :, 0].mean()) != side):
-            raise ValueError(f'Check motor {motor} and port {port}')
+        for key in routes:
+            if leads.port(key) == port:
+                first, last = leads.ends(key, routes[key], parts)
+                if (not np.allclose(first[:3, 3], [60*side, -230, 59], atol=.1)
+                        or (key == port and abs(last[0, 3] - jack) > .1)):
+                    raise ValueError(f'Check motor {motor} and port {port}')
+        if np.sign(model[motor][:, :, 0].mean()) != side:
+            raise ValueError(f'Check the side of motor {motor}')
     by_name = {frame.step['id']: frame for frame in frames}
     # Before the blue beam goes in, the leads rise through its future position.
-    # Check these temporary holds against only the parts in place at each stage.
-    temporary = {}
-    for step, keys in [('cross-mount', ('gyro', 'touch')),
-                       ('tread-hinge', ('2-lift', '3-lift', '2-swing', '3-swing'))]:
-        assembled = scene(model[k] for k in by_name[step].assembled)
-        temporary.update(dict.fromkeys(keys, assembled))
+    # Check each hold against only the parts in place at that stage.
+    stages = {'gyro': 'cross-mount', 'touch': 'cross-mount'}
+    stages.update({f'{p}-{hold}': 'tread-hinge' for p in '23' for hold in ('lift', 'swing')})
+    views = {name: scene(model[k] for k in by_name[name].assembled) for name in set(stages.values())}
     view = scene(model.values())
     brick = scene([model[205], model[283]])
-    paths = {}
-    plugs = {'gyro': '2', 'touch': '3', 'D-free': 'D', '2-lift': '2', '3-lift': '3',
-             '2-swing': '2', '3-swing': '3', 'colour-free': '1', 'range-free': '4'}
-    staged = [p+'-rest' for p in 'AD2314']
-    plugs.update({k: k[0] for k in staged})
-    for key, route in routes.items():
-        stock = LENGTHS[plugs.get(key, key)]
-        paths[key], free, length, bend = path(route['points'])
-        check_support(key, paths[key], model)
+    paths = {key: Lead(key, route, parts) for key, route in routes.items()}
+    for key, lead in paths.items():
+        stock = LENGTHS[leads.port(key)]
+        check_support(lead, model)
         loose = key in ('colour-free', 'range-free')
-        gap = clearance(brick if loose else temporary.get(key, view), free)
-        print(f'{key}: {length:.2f}/{stock} cm, least sampled bend radius {bend*.4:.2f} mm, '
-              f'surface gap {gap*.4:.2f} mm')
-        if length > stock or gap <= 0 or bend <= RADIUS:
+        around = brick if loose else views[stages[key]] if key in stages else view
+        gap = 0 if crosses(around, lead.free) else clearance(around, lead.free)
+        print(f'{key}: {lead.length:.2f}/{stock} cm tip to tip, least bend radius {lead.flat*.4:.1f} mm '
+              f'over the flat and {lead.edge*.4:.1f} mm on edge, surface gap {gap*.4:.2f} mm')
+        if lead.length > stock or gap <= 0 or lead.flat*.4 < 3.5 or lead.edge*.4 < 8:
             raise ValueError(f'Check cable {key}')
     # Loose leads are held clear of each other before the final connections.
-    for stage in [['gyro', 'touch'], ['2-lift', '3-lift'], ['2-rest', '3-rest', 'D-free'],
+    staged = [p+'-rest' for p in 'AD2314']
+    for stage in [['gyro', 'touch'], ['2-lift', '3-lift'], ['2-swing', '3-swing'], ['2-rest', '3-rest', 'D-free'],
                   ['colour-free', 'range-free'],
                   staged, ['A', 'D', *staged[2:]], ['A', 'D', '2', '3', *staged[4:]],
                   ['A', 'D', '2', '3', '1', '4-rest'], list(LENGTHS)]:
-        gap, pair = min((cKDTree(paths[i]).query(paths[j])[0].min(), i+' / '+j)
-                        for i, j in combinations(stage, 2))
-        print(f'Closest centrelines {pair}: {gap*.4:.2f} mm')
-        if gap <= 2*RADIUS:
+        gap, pair = min((paths[i].gap(paths[j]), i+' / '+j) for i, j in combinations(stage, 2))
+        print(f'Closest flat faces {pair}: {gap*.4:.2f} mm')
+        if gap <= 0:
             raise ValueError(f'Check crossing {pair}')
+    check_plugs(model, parts, by_name)
     check_moves(by_name, model, paths)
     check_joins(plan, by_name, model, paths)
-    check_arms(routes, model, paths['C'])
+    check_arms(routes, model, parts, paths['C'])
+
+
+def check_plugs(model, parts, by_name):
+    """Slide each keyed housing straight into its socket past the parts in place at that step."""
+    fine = sample(lib.triangles(leads.PLUG), 2)
+    latch = fine[fine[:, 1] > 9]
+    for step, port, own in [
+            ('gyro-lead', '2', 118), ('touch-lead', '3', 136), ('right-drive', 'D', 49), ('left-drive', 'A', 73),
+            ('sensor-leads', '1', 205), ('sensor-leads', '4', 205), ('drive-ports', 'A', 205),
+            ('drive-ports', 'D', 205), ('input-ports', '2', 205), ('input-ports', '3', 205),
+            ('colour-wire', '1', 240), ('range-wire', '4', 276), ('arm-lead', 'C', 126), ('arm-lead', 'C', 205)]:
+        x = (leads.ENDS[port][1], port) if own == 205 else None
+        pose = leads.seated(parts[own], x)
+        others = [k for k in by_name[step].before if k != own]
+        near = scene(model[k] for k in others)
+        gaps = [clearance(near, housing(shift(*(pull*pose[:3, 2])) @ pose, fine)) for pull in range(0, 61, 3)]
+        finger = clearance(near, housing(pose, latch))
+        print(f'{step}, port {port} at {parts[own][0]}: housing passes with {min(gaps)*.4:.1f} mm, '
+              f'{finger*.4:.1f} mm beside the seated latch')
+        if min(gaps) <= 0 or finger*.4 < 3:
+            raise ValueError(f'Check plug access at {step}')
 
 
 def check_moves(by_name, model, paths):
@@ -195,11 +264,11 @@ def check_moves(by_name, model, paths):
     Interpolate between matching fractions of each span. This checks a
     corridor for each end, without attempting to model the changing slack.
     """
-    def sample(key):
-        line = paths[key]
+    def stations(lead):
+        line = lead.rings.mean(1)
         distance = np.r_[0, np.linalg.norm(np.diff(line, axis=0), axis=1).cumsum()]
-        along = np.linspace(0, distance[-1], 701)
-        return np.column_stack([np.interp(along, distance, v) for v in line.T])
+        pick = np.linspace(0, distance[-1], 221)
+        return lead.rings[np.abs(distance[:, None] - pick).argmin(0)]
 
     for name, moves in [
             ('cross-mount', [('gyro', '2-lift'), ('touch', '3-lift')]),
@@ -209,16 +278,18 @@ def check_moves(by_name, model, paths):
         target = scene(model[k] for k in by_name[name].assembled)
         samples, gaps = [], []
         for start, end in moves:
-            old, new = sample(start), sample(end)
-            if not np.allclose(old[0], new[0]):
+            old, new = paths[start], paths[end]
+            if not np.allclose(old.plugs[0], new.plugs[0]):
                 raise ValueError(f'Detached plug between {start} and {end}')
-            positions = np.linspace(old, new, 51)
+            positions = np.linspace(stations(old), stations(new), 51)
             samples.append(positions)
-            # Skip the seated plug and enlarge the last 5% for the loose plug.
-            gaps.append(clearance(target, positions[:, 33:]))
-            gaps.append(clearance(target, positions[:, -36:]) - (8 - RADIUS))
+            gaps.append(clearance(target, positions[:, 4:]))
+            if any(crosses(target, pose[4:]) for pose in positions):
+                gaps.append(0)
+            gaps.append(clearance(target, np.linspace(housing(old.plugs[1]), housing(new.plugs[1]), 51)))
         for a, b in combinations(samples, 2):
-            gaps.extend(cKDTree(u).query(v)[0].min() - 2*RADIUS for u, v in zip(a, b))
+            # Sections lie 4 LDU apart and their points 2.5 LDU, so allow for the spacing.
+            gaps.extend(cKDTree(u.reshape(-1, 3)).query(v.reshape(-1, 3))[0].min() - .8 for u, v in zip(a, b))
         print(f'{name} to {moves[0][1]}: sampled change of hold gap {min(gaps)*.4:.3f} mm')
         if min(gaps) <= 0:
             raise ValueError(f'Check change of hold after {name}')
@@ -243,35 +314,34 @@ def check_joins(plan, by_name, model, paths):
         'seat-ev3': [*drives, '1-rest', '4-rest'],
         **dict.fromkeys(('right-rail', 'right-lower', 'right-cover'), rails),
     }
-    for name, leads in joins.items():
+    for name, keys in joins.items():
         frame = by_name[name]
         (group, offset), = frame.pull
         anchors = plan['mutedRoutes'][name]
-        if set(anchors) != set(leads):
+        if set(anchors) != set(keys):
             raise ValueError(f'Check pictured leads at {name}')
-        moving = [k for k in leads if anchors[k] in group]
-        fixed = [k for k in leads if not anchors[k]]
-        if len(fixed) + len(moving) != len(leads):
+        moving = [k for k in keys if anchors[k] in group]
+        fixed = [k for k in keys if not anchors[k]]
+        if len(fixed) + len(moving) != len(keys):
             raise ValueError(f'Check lead anchors at {name}')
-        steps = int(np.ceil(np.linalg.norm(offset)))
+        steps = int(np.ceil(np.linalg.norm(offset) / 2))
         shifts = np.linspace([0, 0, 0], offset, steps+1)
         gaps = []
-        for keys, against, sign in ((fixed, group, -1), (moving, frame.before, 1)):
-            if not keys:
+        for travel, against, sign in ((fixed, group, -1), (moving, frame.before, 1)):
+            if not travel:
                 continue
             target = scene(model[k] for k in against)
-            for k in keys:
-                sweep = (paths[k] + sign*shifts[:, None, :]).reshape(-1, 3)
+            for k in travel:
+                sweep = paths[k].free[::2].reshape(-1, 3) + sign*shifts[:, None, :]
                 gaps.append(clearance(target, sweep))
                 if sign == 1:
-                    tree = cKDTree(sweep)
-                    gaps += [tree.query(paths[j])[0].min()-2*RADIUS for j in fixed]
+                    gaps += [clearance(scene([paths[j].mesh]), sweep) for j in fixed]
         print(f'{name}: minimum sampled moving cable gap {min(gaps)*.4:.2f} mm')
         if min(gaps) <= 0:
             raise ValueError(f'Check lead routing during {name}')
 
 
-def check_arms(routes, model, rear):
+def check_arms(routes, model, parts, rear):
     """Screen modest opposite shoulder motion, with one flexible control point per lead."""
     pivot = np.array([0, -240, -40])
     for key, side, start in [('1', 1, 216), ('4', -1, 252)]:
@@ -279,18 +349,24 @@ def check_arms(routes, model, rear):
         arm = scene(model[k] for k in moving)
         frame = scene(m for k, m in model.items() if k not in moving)
         gaps, lengths, rear_gaps = [], [], []
+        device = leads.ENDS[key][0]
         for degrees in range(-20, 21, 5):
             turn = Rotation.from_euler('x', degrees*side, degrees=True)
             knots = np.array(routes[key]['points'], float)
             knots[:3] = turn.apply(knots[:3]-pivot)+pivot
             knots[3] = (knots[3]+turn.apply(knots[3]-pivot)+pivot)/2
-            _, free, length, bend = path(knots)
-            lengths.append(length)
+            about = np.eye(4)
+            about[:3, :3] = turn.as_matrix()
+            about = shift(*pivot) @ about @ shift(*-pivot)
+            name, colour, pose = parts[device]
+            lead = Lead(key, {**routes[key], 'points': knots}, {**parts, device: (name, colour, about @ pose)})
+            lengths.append(lead.length)
+            free = lead.free.reshape(-1, 3)
             gaps.extend([clearance(arm, turn.inv().apply(free-pivot)+pivot),
-                         clearance(frame, free), bend-RADIUS])
-            rear_gaps.append(clearance(arm, turn.inv().apply(rear-pivot)+pivot))
-        print(f'Arm {key}: maximum lead length {max(lengths):.2f} cm, '
-              f'minimum gap to C {min(rear_gaps)*.4:.2f} mm')
+                         clearance(frame, free), lead.flat-3.5/.4])
+            rear_gaps.append(clearance(arm, turn.inv().apply(rear.rings.reshape(-1, 3)-pivot)+pivot))
+        print(f'Arm {key}: maximum lead length {max(lengths):.2f} cm, minimum gap {min(gaps)*.4:.2f} mm, '
+              f'to C {min(rear_gaps)*.4:.2f} mm')
         if max(lengths) > LENGTHS[key] or min(gaps+rear_gaps) <= 0:
             raise ValueError(f'Check arm lead {key}')
 
@@ -335,7 +411,8 @@ def main():
         raise ValueError('Check the flexible bumper against the right elbow')
     check_stance(model)
     check_sections(model)
-    check_cables(plan, model, frames)
+    parts = {key: placement(line) for key, line in rows.items()}
+    check_cables(plan, model, parts, frames)
 
 
 if __name__ == '__main__':

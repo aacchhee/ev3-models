@@ -21,8 +21,13 @@ between the blocks. Hold the ends up as the blue beam and both tread links
 go on. At 101, swing the ends high over the hinge and down the front.
 Keep both leads clear of the knob wheels. At 125 and 130 drape the drive
 leads over the red collars, inside the posts. Keep any spare cable in loose
-curves away from the tyres. The coloured lines show positions for the leads
+curves away from the tyres. The coloured cables show positions for the leads
 as you work, including the two changes of grip before the joins.
+
+Every step that connects a lead has a close-up of the open socket with the
+plug in line and its offset latch in view. Slide the plug in
+straight until the latch clicks. Press the latch to release it. Step 202
+labels all seven leads with their ports.
 
 At steps 149–153 and 175–179, fit the black ring from inside the opening,
 then snap on the fork. LEGO pages 84–85 and 100–101 show the red stop started
@@ -33,8 +38,9 @@ can enter the grey beam directly.
 
 Build the stand from 48 pieces and the body from 235, including the EV3 and
 rechargeable pack counted separately. All come from one 45544 set. The seven
-black leads are counted separately. The coloured paths in the guide identify
-connections. They show one way to leave a loop clear of the mechanisms.
+black leads are counted separately. The colours in the guide tell the routes
+apart, and the port labels let you follow them without relying on colour.
+The paths show one way to leave a loop clear of the mechanisms.
 
 | Port | Device | Length |
 | --- | --- | --- |
@@ -96,6 +102,10 @@ Edit placements in model.ldr. Its numbered placement IDs remain stable while
 plan.json controls the 202 reader steps. The LDraw STEP separators group
 mechanical checks independently of the assembly order. The plan also holds
 captions, pages, camera directions, pulls, sections and cable control points.
+[leads.py](leads.py) seats a moulded plug in each socket and draws the flat
+cable between the two plugs with [flat_cable.py](../../../../flat_cable.py).
+A route may set the direction of the flat face at a control point under flat.
+Under level it may set the up direction for the latch of a loose plug.
 The renderer uses the common drawing and socket tools. The optional Quarto
 manual includes the generated four-language _steps.qmd. After importing
 the checked drawings and step text, run the following from the repository
@@ -143,23 +153,30 @@ bars. Rest 2 and 3 over the front guide and spread 1 and 4 on the table.
 Watch the edge of the battery as you slide the EV3 into place at step 141.
 Stop if a cable catches.
 
-The cable check samples loose and connected routes at 60 intervals per
-spline segment. It measures bend radius and surface clearance for a
-1.44 mm radius wire, excluding the plugs from the free span. It also
-tests the moving solids against the held leads at intervals of at most
-1 LDU (0.4 mm) along each modelled insertion. The four changes of hold
-after 97, 101 and 125 use 51 poses between adjacent paths, interpolated
-at matching fractions of their lengths. The extra forward arc at 101 takes
-the free plugs over the new hinge. These poses describe the route and
-can shorten the drawn span as the free end travels. Real slack, flex and
-the force needed to clip the hinge are outside this check.
-It checks the loose brick separately, with the battery flat on the table.
-The staging check measures each lead against its support and models the
-plug ends as 3.2 mm radius cylinders for table height. Actual cable stiffness,
-plug housings and changes to slack as the brick is lifted need a physical check.
+The cable check follows each flat ribbon, 6.4 mm wide and 2.4 mm thick, from
+plug to plug every 2 LDU (0.8 mm). It reports the length from tip to tip, the
+least bend radius over the flat face and on edge, the gap to every part in
+place at that step and any crossing with a part or another lead. The limits
+are the stock length, 3.5 mm over the flat and 8 mm on edge. These are working
+limits for the drawings, since LEGO publishes no bend radius for these leads.
+Both plug housings of each loose lead are included in the table height.
 
-For a short arm sweep the check moves the first three cable points with
-each sensor, allows the next point to move halfway and holds the rest
+The plug check slides each of the 14 connected housings 60 LDU (24 mm) along
+its socket past the parts in place at that step. It also measures the room
+beside the seated latch. Reach past nearby parts with a fingertip or a thin
+tool still needs a trial on the kit.
+
+The join check moves the incoming solids against the held leads at intervals
+of at most 2 LDU (0.8 mm) along each modelled insertion. The four changes of
+hold after 97, 101 and 125 use 51 poses between adjacent paths, interpolated
+at matching fractions of their lengths. The extra forward arc at 101 takes
+the free plugs over the new hinge. These poses describe the route and can
+shorten the drawn span as the free end travels. Real slack, stiffness and the
+force needed to clip the hinge are outside this check. It checks the loose
+brick separately, with the battery flat on the table.
+
+For a short arm sweep the check moves the plug and the first three cable
+points with each sensor, allows the next point to move halfway and holds the rest
 fixed. It samples opposite shoulder angles from −20° to +20° every 5°.
 Check plug access, cable flex, grip, gear backlash, stand contact and
 balance on the actual kit before attempting powered motion.
