@@ -137,7 +137,7 @@ function wireSetup(profile) {
     reset.onclick();
     try {
       detected=await reader.readBrickPorts?.();
-      if (!detected) return;
+      if (!detected) { info.textContent=t('wireFailed')+' '+t('wireRecheck'); return; }
       reset.hidden=false;
       info.textContent=t('wireScan');
       for (const row of rows) {

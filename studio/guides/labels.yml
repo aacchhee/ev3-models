@@ -173,7 +173,7 @@ wireEmpty: ["Unplugged", "Ikke tilkoblet", "Не подключено", "Nicht v
 wireMissing: ["Choose a port for", "Velg en port for", "Выберите порт для", "Anschluss wählen für"]
 wireConflict: ["Port {port} is used twice. Choose different ports.", "Port {port} er valgt flere ganger. Velg ulike porter.", "Порт {port} занят несколькими устройствами. Выберите разные порты.", "Anschluss {port} ist mehrfach belegt. Bitte unterschiedliche Anschlüsse wählen."]
 wireReady: ["Each cable has its own port.", "Hver kabel har sin egen port.", "Каждому кабелю назначен отдельный порт.", "Jedes Kabel hat einen eigenen Anschluss."]
-wirePython: ["Start your EV3 Models Python file with this setup. It does not change the block program or detect cables.", "Start Python-filen for EV3 Models med dette oppsettet. Det endrer ikke blokkprogrammet og oppdager ikke kabler.", "Вставьте настройку в начало файла Python для EV3 Models. Она не меняет программу из блоков и не определяет подключение автоматически.", "Beginne deine Python-Datei für EV3 Models mit dieser Konfiguration. Sie ändert das Blockprogramm nicht und erkennt keine Kabel."]
+wirePython: ["Paste this at the start of your EV3 Models Python file. Your block program stays unchanged.", "Lim dette inn øverst i Python-filen for EV3 Models. Blokkprogrammet forblir uendret.", "Вставьте этот код в начало файла Python для EV3 Models. Программа из блоков не изменится.", "Füge dies am Anfang deiner Python-Datei für EV3 Models ein. Dein Blockprogramm bleibt unverändert."]
 wireLeft: ["Left motor", "Venstre motor", "Левый мотор", "Linker Motor"]
 wireRight: ["Right motor", "Høyre motor", "Правый мотор", "Rechter Motor"]
 wireCopy: ["Copy Python", "Kopier Python", "Копировать Python", "Python kopieren"]
