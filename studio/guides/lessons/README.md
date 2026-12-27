@@ -1,5 +1,7 @@
 # Illustrated guides
 
+For new or revised drawings, see [the step plan standard](../../../STEP-PLANS.md) and [guide rules](../../../BUILDING-GUIDE-RULES.md).
+
 The original [Enterprise](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf)
 and [Discovery](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) manuals
 and drawings are by Sanjay and Arvind Seshan, © 2020 [EV3Lessons](https://ev3lessons.com/en/RobotDesigns.html).

@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/cyberbot/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/cyberbot/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/cyberbot/BUILD.md)
 
 Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf)

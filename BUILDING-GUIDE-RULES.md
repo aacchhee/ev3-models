@@ -1,5 +1,7 @@
 # Rules for building guides
 
+Use the [step plan standard](STEP-PLANS.md) for the source of every new or converted guide. Split or merge steps in the plan. Keep surviving part and step IDs stable and regenerate the reader before checking the drawings.
+
 Use this standard when writing, drawing and independently reviewing every guide and variant. The requirements for new drawings apply to our own artwork. Keep clear, complete and properly credited original pages and photos.
 
 For the catalogue, pair a tested API with complete build instructions. Keep existing API entries with incomplete steps red. Our drafts awaiting an API have individual links under Work in progress. Proprietary references share one links page. See [the repository workflow](AGENTS.md).

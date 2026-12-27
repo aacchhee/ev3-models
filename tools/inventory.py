@@ -29,9 +29,9 @@ def documents():
     drafts = {key: r["name"] for key, r in records.items() if r["guide"] == "work-in-progress"}
     if drafts and drafts != wip:
         raise ValueError("Check work-in-progress links")
-    sources = ["# Sources and Python profiles", "",
+    sources = ["# Sources and Python profiles", "", "[Editing instructions](../../STEP-PLANS.md)", "",
                "| Robot | Designer and source | Profile IDs |", "|---|---|---|"]
-    index = ["# Model inventory", "", "See the [guide rules](BUILDING-GUIDE-RULES.md) and "
+    index = ["# Model inventory", "", "See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.md) and "
              "[source credits](studio/guides/INVENTORY.md). A drawing alone cannot confirm a physical build.", "",
              "| Robot | Instructions | CAD |", "|---|---|---|"]
     for key, r in sorted(records.items(), key=lambda item: item[1]["name"].casefold()):
@@ -44,6 +44,9 @@ def documents():
             if not path.is_file():
                 raise ValueError("Missing " + model)
             page += [f"[LDraw model](../../{model})", ""]
+            if (path.parent / "plan.json").is_file():
+                page += [f"[Step plan](../../{path.parent.relative_to(ROOT)}/plan.json) · "
+                         "[Editing instructions](../../STEP-PLANS.md)", ""]
             if (path.parent / "BUILD.md").is_file():
                 page += [f"[Build notes](../../{path.parent.relative_to(ROOT)}/BUILD.md)", ""]
         if key in catalogue:

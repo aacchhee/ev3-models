@@ -1,5 +1,7 @@
 # Robots for the two standard EV3 sets
 
+For editable building instructions see the [LDraw and JSON step plan standard](STEP-PLANS.md).
+
 The five entries for 45544 cover the [LEGO Education Core Set models
 and Robot Educator](https://education.lego.com/en-us/product-resources/mindstorms-ev3/downloads/building-instructions/).
 The five entries for 31313 are the [main Home set builds](https://www.lego.com/en-gb/product/lego-mindstorms-ev3-31313).

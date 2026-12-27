@@ -1,5 +1,7 @@
 # Guide tools
 
+For original and converted guides see [the step plan standard](../STEP-PLANS.md) and [the plan checker](../cad/step_plan.py).
+
 Run the commands from the root of the models checkout. Use a separate working copy when importing or rendering, since the importers replace existing guide assets. Review the diff before merging.
 
 - `prepare_drawings.py` creates the local part library folders. See the [drawing instructions](../cad/README.md).

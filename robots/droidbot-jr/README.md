@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/droidbot-jr/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/droidbot-jr/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/droidbot-jr/BUILD.md)
 
 Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf)

@@ -1,5 +1,7 @@
 # LDraw parts
 
+Keep stable part IDs beside the placements in our assembly files. See the [step plan standard](../STEP-PLANS.md). Leave the upstream library definitions intact.
+
 The offline [parts archive](used-parts.zip) contains the original part definitions, subparts and primitives used across the robot folders, plus the colour configuration and licence files. [Authors and licences](AUTHORS.md) apply to these files. The original library release is **2026-11**, dated 29 November 2026. The full release is kept outside Git.
 
 Run these commands from the repository root. They need only Python 3.10 or newer.

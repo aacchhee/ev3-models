@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/compact-bot/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/compact-bot/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/compact-bot/BUILD.md)
 
 Source · [Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf)

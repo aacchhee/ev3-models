@@ -1,5 +1,7 @@
 # Sources and Python profiles
 
+[Editing instructions](../../STEP-PLANS.md)
+
 | Robot | Designer and source | Profile IDs |
 |---|---|---|
 | [BALANC3R](../../robots/balanc3r) | [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/) | `balanc3r`, `balanc3r-remote` |

@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/im-possible-too/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/im-possible-too/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/im-possible-too/BUILD.md)
 
 Source · [Stu Nicholls](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf)

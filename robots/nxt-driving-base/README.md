@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/nxt-driving-base/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/nxt-driving-base/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/nxt-driving-base/BUILD.md)
 
 Source · [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf)
