@@ -183,6 +183,7 @@
       "mountedDepth": {
         "axle": 17,
         "parts": [202, 203, 204],
+        "sectionView": {"eye": [0, 1, 0], "up": [0, 0, 1]},
         "size": [470, 230]
       }
     }

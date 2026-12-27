@@ -92,11 +92,13 @@ def section(draw, detail, parts):
     axis = matrix[:3, 0]
     eye = (0, 0, 1) if abs(axis[2]) < .5 else (1, 0, 0)
     up = (0, -1, 0)
+    if view := detail.get("sectionView"):
+        eye, up = view["eye"], view["up"]
     support = [(*parts[key], detail.get("colourSleeves", False) or key in detail.get("highlight", []))
                for key in detail["parts"]]
     shaft = [(*parts[i], True) for i in detail.get("shaftPair", [detail["axle"]])]
     w, h = detail["size"]
-    lo, hi = draw.frame(shaft + [(*parts[i], True) for i in detail.get("include", [])], eye)
+    lo, hi = draw.frame(shaft + [(*parts[i], True) for i in detail.get("include", [])], eye, up=up)
     centre = (lo + hi) / 2
     scale = min((w - 106)/(hi[0] - lo[0]), (h - 80)/(hi[1] - lo[1]), 4.3)
     box = (*list(centre - np.array([w,h])/(2*scale)), scale)

@@ -10,6 +10,8 @@ Stable numbers in the LDraw files identify individual pieces. Edit `steps` to sp
 
 Use `roll` in degrees to rotate a view in the image plane. Set `fullInset` to keep the whole loose unit and its sockets in the second view. The `close` direction centres the picture on the joint and adds an orientation view. Step 134 uses `opposite` to show both outer entries into the sleeves and a single section through the seated bar.
 
+For a cutaway, set `sectionView.eye` perpendicular to the shaft and `sectionView.up` towards the top of the inset. Step 69 looks up from the floor so that the sensor housing leaves the beam, sensor foot and lever visible around the axle.
+
 ## Regeneration
 
 From the repository root, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0, Open3D CPU 0.19.0 and DejaVu Sans. [LDraw](../../../../../ldraw/README.md) is pinned by [used-parts.sha256](../../../../../ldraw/used-parts.sha256). The renderer reads this archive directly.
