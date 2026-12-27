@@ -8,6 +8,8 @@ The [building instructions](BUILD.md) cover one 45544 set, using the rechargeabl
 
 Stable numbers in the LDraw files identify individual pieces. Edit `steps` to split an action or change the order. Preserve the step IDs and adjust `sourcePages`. A loose module joins the chassis when its `join` step leaves the table. The `illustrations` entries identify moulded pin seats, special assembly arrows and cutaways through the base axle of a mounted sensor. Their coordinates are in LDraw units. The green marks use the projected socket shapes. A side view shows the fitted shaft over its supports when a hole lies between two opaque faces.
 
+Use `roll` in degrees to rotate a view in the image plane. Set `fullInset` to keep the whole loose unit and its sockets in the second view. The `close` direction centres the picture on the joint and adds an orientation view. Step 134 uses `opposite` to show both outer entries into the sleeves and a single section through the seated bar.
+
 ## Regeneration
 
 From the repository root, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0, Open3D CPU 0.19.0 and DejaVu Sans. [LDraw](../../../../../ldraw/README.md) is pinned by [used-parts.sha256](../../../../../ldraw/used-parts.sha256). The renderer reads this archive directly.
@@ -34,7 +36,7 @@ The shared renderer checks socket visibility before adding the cutaway. It repor
 
 ## Fit checks
 
-The model uses a 0.4 mm LDraw unit and a 20-unit stud pitch. Its 56 mm tyres and steel ball share one floor. The crossbar is the datum for lift travel. Measure from the illustrated position with the long white arms parallel to the motor. The identical knob wheels give a nominal one-to-one ratio. Clockwise shaft rotation seen from the output raises the fork. The model samples the unloaded mechanism from the illustrated position to 90 degrees up. Do not run it down past the illustrated position. The arms intersect the sensor mounts by 25 degrees below it. The simulation samples the gears and nearby supports. It cannot measure motor backlash, cable stiffness or how much load the fork can carry.
+The model uses a 0.4 mm LDraw unit and a 20-unit stud pitch. Its 56 mm tyres and steel ball share one floor. The crossbar is the datum for lift travel. Measure from the illustrated position with the long white arms parallel to the motor. The identical knob wheels give a nominal one-to-one ratio. Clockwise shaft rotation seen from the output raises the fork. For the unpowered check in step 143 start at 0° and lift only to 45°. Stop immediately at any resistance. The CAD clearance test samples a wider arc up to 90° to examine the gear mesh. Do not run it down past the illustrated position. The arms intersect the sensor mounts by 25 degrees below it. The simulation samples the gears and nearby supports. It cannot measure motor backlash, cable stiffness or how much load the fork can carry.
 
 Before powering the model, verify that the ball rolls, the tyres spin without rubbing, the battery clicks in and the leads stay clear of all wheels. Check the gyro loop behind the mast and the downward sensor clearance. Move the unloaded fork gently to check the mesh and stop at any resistance.
 

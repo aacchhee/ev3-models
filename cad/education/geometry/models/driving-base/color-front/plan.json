@@ -159,10 +159,10 @@
       "id": "color-front-ready",
       "refs": [],
       "text": [
-        ["Leave the view ahead of the lens clear."],
-        ["Hold området foran linsen åpent."],
-        ["Не закрывайте обзор перед линзой."],
-        ["Halte den Bereich vor der Linse frei."]
+        ["Leave the view ahead of the lens clear.", "Check that you can reach both plug tabs.", "The cable must clear the turning tyre."],
+        ["Hold området foran linsen åpent.", "Sjekk at du når begge låseflikene.", "Kabelen må ikke subbe mot dekket."],
+        ["Не закрывайте обзор перед линзой.", "Проверьте доступ к защёлкам обоих штекеров.", "Кабель не должен задевать шину."],
+        ["Halte den Bereich vor der Linse frei.", "Prüfe, ob du beide Rastnasen erreichst.", "Das Kabel darf nicht am Reifen schleifen."]
       ],
       "eye": [1, -0.46, 1],
       "optional": 2,

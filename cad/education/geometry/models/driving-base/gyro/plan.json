@@ -305,10 +305,10 @@
       "id": "gyro-ready",
       "refs": [],
       "text": [
-        ["Keep the sensor level and still when you switch on."],
-        ["Hold sensoren vannrett og i ro ved oppstart."],
-        ["При включении держите датчик горизонтально и неподвижно."],
-        ["Halte den Sensor beim Einschalten waagerecht und ruhig."]
+        ["Check that you can reach both plug tabs.", "Keep the loop clear of the ball.", "Keep the sensor level and still when you switch on."],
+        ["Sjekk at du når begge låseflikene.", "Hold løkken unna kulen.", "Hold sensoren vannrett og i ro ved oppstart."],
+        ["Проверьте доступ к защёлкам обоих штекеров.", "Петля не должна задевать шарик.", "При включении держите датчик горизонтально и неподвижно."],
+        ["Prüfe, ob du beide Rastnasen erreichst.", "Halte die Schlaufe von der Kugel fern.", "Halte den Sensor beim Einschalten waagerecht und ruhig."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 4,

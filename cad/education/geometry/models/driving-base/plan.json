@@ -1612,10 +1612,10 @@
       "id": "base-ready",
       "refs": [],
       "text": [
-        ["Both tyres and the ball must touch the floor.", "Stop here for the bare base.", "Choose extras from the module menu."],
-        ["Begge dekkene og kulen skal berøre gulvet.", "Stopp her for bare understellet.", "Velg tilvalg i modulmenyen."],
-        ["Обе шины и шарик должны касаться пола.", "Шасси готово.", "Выберите дополнения в меню модулей."],
-        ["Beide Reifen und die Kugel müssen den Boden berühren.", "Das Fahrgestell ist fertig.", "Wähle Erweiterungen im Modulmenü."]
+        ["Both tyres and the ball must touch the floor.", "Roll by hand to check for rubbing cables.", "Stop here or choose a module."],
+        ["Begge dekkene og kulen skal berøre gulvet.", "Trill for hånd og sjekk at kablene ikke subber.", "Stopp her eller velg en modul."],
+        ["Обе шины и шарик должны касаться пола.", "Прокатите шасси вручную, чтобы проверить, не задевают ли кабели колёса.", "На этом можно закончить или выбрать модуль."],
+        ["Beide Reifen und die Kugel müssen den Boden berühren.", "Prüfe beim Schieben, ob die Kabel frei bleiben.", "Höre hier auf oder wähle ein Modul."]
       ],
       "eye": [-1, -0.57, 0.85],
       "routes": ["B", "C"]

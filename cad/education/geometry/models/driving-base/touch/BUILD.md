@@ -48,7 +48,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 83 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=7)
 
-1. Press and release the button.
-2. It must spring back.
+1. Check that the button springs back when released.
+2. Check that you can reach both plug tabs.
+3. The cable must clear the turning tyre.
 
 ![Touch sensor step 83](../../../../../../robots/driving-base/guide/83.webp)

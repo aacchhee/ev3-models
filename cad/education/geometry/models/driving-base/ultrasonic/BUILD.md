@@ -68,6 +68,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 105 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=9)
 
 1. Keep both eyes clear.
-2. Remove this bracket before fitting the lift.
+2. Roll by hand to check the lead clears the ball and floor.
+3. Remove this bracket before fitting the lift.
 
 ![Ultrasonic sensor step 105](../../../../../../robots/driving-base/guide/105.webp)

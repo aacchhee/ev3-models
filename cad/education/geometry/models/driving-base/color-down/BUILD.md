@@ -49,5 +49,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 71 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=7)
 
 1. Check that the lens sits about 9 mm above the floor.
+2. Check that you can reach both plug tabs.
+3. The cable must clear the turning tyre.
 
 ![Colour sensor down step 71](../../../../../../robots/driving-base/guide/71.webp)

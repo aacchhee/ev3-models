@@ -49,5 +49,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 77 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=7)
 
 1. Leave the view ahead of the lens clear.
+2. Check that you can reach both plug tabs.
+3. The cable must clear the turning tyre.
 
 ![Colour sensor forward step 77](../../../../../../robots/driving-base/guide/77.webp)

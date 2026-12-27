@@ -159,10 +159,10 @@
       "id": "color-down-ready",
       "refs": [],
       "text": [
-        ["Check that the lens sits about 9 mm above the floor."],
-        ["Sjekk at linsen er omtrent 9 mm over gulvet."],
-        ["Проверьте зазор под линзой, около 9 мм."],
-        ["Prüfe den Abstand der Linse zum Boden, etwa 9 mm."]
+        ["Check that the lens sits about 9 mm above the floor.", "Check that you can reach both plug tabs.", "The cable must clear the turning tyre."],
+        ["Sjekk at linsen er omtrent 9 mm over gulvet.", "Sjekk at du når begge låseflikene.", "Kabelen må ikke subbe mot dekket."],
+        ["Проверьте зазор под линзой, около 9 мм.", "Проверьте доступ к защёлкам обоих штекеров.", "Кабель не должен задевать шину."],
+        ["Prüfe den Abstand der Linse zum Boden, etwa 9 mm.", "Prüfe, ob du beide Rastnasen erreichst.", "Das Kabel darf nicht am Reifen schleifen."]
       ],
       "eye": [1, 0.18, 1],
       "optional": 1,

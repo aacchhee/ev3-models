@@ -755,10 +755,10 @@
     },
     {
       "text": [
-        "Both tyres and the ball must touch the floor.\nStop here for the bare base.\nChoose extras from the module menu.",
-        "Begge dekkene og kulen skal berøre gulvet.\nStopp her for bare understellet.\nVelg tilvalg i modulmenyen.",
-        "Обе шины и шарик должны касаться пола.\nШасси готово.\nВыберите дополнения в меню модулей.",
-        "Beide Reifen und die Kugel müssen den Boden berühren.\nDas Fahrgestell ist fertig.\nWähle Erweiterungen im Modulmenü."
+        "Both tyres and the ball must touch the floor.\nRoll by hand to check for rubbing cables.\nStop here or choose a module.",
+        "Begge dekkene og kulen skal berøre gulvet.\nTrill for hånd og sjekk at kablene ikke subber.\nStopp her eller velg en modul.",
+        "Обе шины и шарик должны касаться пола.\nПрокатите шасси вручную, чтобы проверить, не задевают ли кабели колёса.\nНа этом можно закончить или выбрать модуль.",
+        "Beide Reifen und die Kugel müssen den Boden berühren.\nPrüfe beim Schieben, ob die Kabel frei bleiben.\nHöre hier auf oder wähle ein Modul."
       ],
       "parts": "",
       "page": 46
@@ -820,10 +820,10 @@
     },
     {
       "text": [
-        "Check that the lens sits about 9 mm above the floor.",
-        "Sjekk at linsen er omtrent 9 mm over gulvet.",
-        "Проверьте зазор под линзой, около 9 мм.",
-        "Prüfe den Abstand der Linse zum Boden, etwa 9 mm."
+        "Check that the lens sits about 9 mm above the floor.\nCheck that you can reach both plug tabs.\nThe cable must clear the turning tyre.",
+        "Sjekk at linsen er omtrent 9 mm over gulvet.\nSjekk at du når begge låseflikene.\nKabelen må ikke subbe mot dekket.",
+        "Проверьте зазор под линзой, около 9 мм.\nПроверьте доступ к защёлкам обоих штекеров.\nКабель не должен задевать шину.",
+        "Prüfe den Abstand der Linse zum Boden, etwa 9 mm.\nPrüfe, ob du beide Rastnasen erreichst.\nDas Kabel darf nicht am Reifen schleifen."
       ],
       "parts": "",
       "optional": 1,
@@ -886,10 +886,10 @@
     },
     {
       "text": [
-        "Leave the view ahead of the lens clear.",
-        "Hold området foran linsen åpent.",
-        "Не закрывайте обзор перед линзой.",
-        "Halte den Bereich vor der Linse frei."
+        "Leave the view ahead of the lens clear.\nCheck that you can reach both plug tabs.\nThe cable must clear the turning tyre.",
+        "Hold området foran linsen åpent.\nSjekk at du når begge låseflikene.\nKabelen må ikke subbe mot dekket.",
+        "Не закрывайте обзор перед линзой.\nПроверьте доступ к защёлкам обоих штекеров.\nКабель не должен задевать шину.",
+        "Halte den Bereich vor der Linse frei.\nPrüfe, ob du beide Rastnasen erreichst.\nDas Kabel darf nicht am Reifen schleifen."
       ],
       "parts": "",
       "optional": 2,
@@ -952,10 +952,10 @@
     },
     {
       "text": [
-        "Press and release the button.\nIt must spring back.",
-        "Trykk inn knappen og slipp.\nDen skal sprette tilbake.",
-        "Нажмите и отпустите кнопку.\nОна должна вернуться на место.",
-        "Drücke den Taster und lass los.\nEr muss zurückspringen."
+        "Check that the button springs back when released.\nCheck that you can reach both plug tabs.\nThe cable must clear the turning tyre.",
+        "Sjekk at knappen spretter tilbake når du slipper den.\nSjekk at du når begge låseflikene.\nKabelen må ikke subbe mot dekket.",
+        "Проверьте, возвращается ли кнопка на место после нажатия.\nПроверьте доступ к защёлкам обоих штекеров.\nКабель не должен задевать шину.",
+        "Prüfe, ob der Taster beim Loslassen zurückspringt.\nPrüfe, ob du beide Rastnasen erreichst.\nDas Kabel darf nicht am Reifen schleifen."
       ],
       "parts": "",
       "optional": 3,
@@ -1095,10 +1095,10 @@
     },
     {
       "text": [
-        "Keep the sensor level and still when you switch on.",
-        "Hold sensoren vannrett og i ro ved oppstart.",
-        "При включении держите датчик горизонтально и неподвижно.",
-        "Halte den Sensor beim Einschalten waagerecht und ruhig."
+        "Check that you can reach both plug tabs.\nKeep the loop clear of the ball.\nKeep the sensor level and still when you switch on.",
+        "Sjekk at du når begge låseflikene.\nHold løkken unna kulen.\nHold sensoren vannrett og i ro ved oppstart.",
+        "Проверьте доступ к защёлкам обоих штекеров.\nПетля не должна задевать шарик.\nПри включении держите датчик горизонтально и неподвижно.",
+        "Prüfe, ob du beide Rastnasen erreichst.\nHalte die Schlaufe von der Kugel fern.\nHalte den Sensor beim Einschalten waagerecht und ruhig."
       ],
       "parts": "",
       "optional": 4,
@@ -1194,10 +1194,10 @@
     },
     {
       "text": [
-        "Keep both eyes clear.\nRemove this bracket before fitting the lift.",
-        "Hold begge øynene fri.\nTa av festet før du monterer løfteren.",
-        "Оба «глаза» датчика должны оставаться открытыми.\nПеред установкой подъёмника снимите это крепление.",
-        "Halte beide Augen frei.\nEntferne diese Halterung vor dem Einbau des Hebers."
+        "Keep both eyes clear.\nRoll by hand to check the lead clears the ball and floor.\nRemove this bracket before fitting the lift.",
+        "Hold begge øynene fri.\nTrill for hånd og sjekk at kabelen går klar av kulen og gulvet.\nTa av festet før du monterer løfteren.",
+        "Оба «глаза» датчика должны оставаться открытыми.\nПри движении кабель не должен касаться шарика и пола.\nПеред установкой подъёмника снимите это крепление.",
+        "Halte beide Augen frei.\nBeim Schieben darf das Kabel weder Kugel noch Boden berühren.\nEntferne diese Halterung vor dem Einbau des Hebers."
       ],
       "parts": "",
       "optional": 5,
@@ -1492,9 +1492,9 @@
     {
       "text": [
         "Slide the short end onto the axle.\nTurn the gear gently until the long section points forward, parallel to the motor.",
-        "Tre den korte enden på akselen.\nDrei drevet forsiktig til den lange armen ligger parallelt med motoren.",
-        "Наденьте короткое плечо на ось.\nОсторожно поверните шестерню, чтобы длинное плечо стало параллельно мотору.",
-        "Schiebe das kurze Ende auf die Achse.\nDrehe das Zahnrad vorsichtig, bis der lange Arm parallel zum Motor steht."
+        "Tre den korte enden på akselen.\nDrei drevet forsiktig til den lange armen peker fremover, parallelt med motoren.",
+        "Наденьте короткое плечо на ось.\nОсторожно поверните шестерню, чтобы длинное плечо смотрело вперёд параллельно мотору.",
+        "Schiebe das kurze Ende auf die Achse.\nDrehe das Zahnrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."
       ],
       "parts": "32009-15:1",
       "optional": 6,
@@ -1546,10 +1546,10 @@
     },
     {
       "text": [
-        "Plug a 25 cm lead into the motor now.\nKeep the other end loose.",
-        "Sett en 25 cm kabel i motoren nå.\nLa den andre enden være løs.",
-        "Сейчас подключите кабель 25 см к мотору.\nОставьте другой конец свободным.",
-        "Stecke jetzt ein 25 cm langes Kabel in den Motor.\nLass das andere Ende frei."
+        "Plug a 25 cm lead into the motor now.\nLeave room to press the plug tab.\nKeep the other end loose.",
+        "Sett en 25 cm kabel i motoren nå.\nLa det være plass til å trykke på låsefliken.\nLa den andre enden være løs.",
+        "Сейчас подключите кабель 25 см к мотору.\nОставьте место, чтобы нажать на защёлку штекера.\nОставьте другой конец свободным.",
+        "Stecke jetzt ein 25 cm langes Kabel in den Motor.\nLass Platz zum Drücken der Rastnase.\nLass das andere Ende frei."
       ],
       "parts": "",
       "optional": 6,
@@ -1601,10 +1601,10 @@
     },
     {
       "text": [
-        "Connect to A.\nKeep the cable away from the wheel and gears.",
-        "Koble til A.\nHold kabelen unna hjulet og drevene.",
-        "Подключите к A.\nОтведите кабель от колеса и шестерён.",
-        "Schließe das Kabel an A an.\nHalte es von Rad und Getriebe fern."
+        "Switch off the EV3.\nConnect the cable to A.\nKeep it clear of the wheel and gears.",
+        "Slå av EV3.\nKoble kabelen til A.\nHold den unna hjulet og drevene.",
+        "Выключите EV3.\nПодключите кабель к порту A.\nОтведите его от колеса и шестерён.",
+        "Schalte den EV3 aus.\nStecke das Kabel in A.\nHalte es von Rad und Getriebe fern."
       ],
       "parts": "",
       "optional": 6,
@@ -1612,10 +1612,10 @@
     },
     {
       "text": [
-        "Switch off the EV3. Start with the arms at 0° as shown.\nRaise gently to 45° at most.\nLower only to 0°. Stop if anything catches.",
-        "Slå av EV3. Start med armene i 0°-stillingen som vist.\nLøft forsiktig til høyst 45°.\nSenk bare tilbake til 0°. Stopp hvis noe hekter seg.",
-        "Выключите EV3. Установите рычаги в положение 0°, как на рисунке.\nОсторожно поднимите их не выше отметки 45°.\nОпустите только до 0°. При заедании остановитесь.",
-        "Schalte den EV3 aus. Beginne wie gezeigt mit den Armen bei 0°.\nHebe die Arme vorsichtig bis höchstens 45° an.\nSenke sie nur bis 0° ab. Halte an, wenn etwas klemmt."
+        "Stop at any resistance.\nLift the arms by hand from 0° to at most 45°.\nLower only to 0°.",
+        "Stopp ved motstand.\nLøft armene for hånd fra 0° til høyst 45°.\nSenk dem bare til 0°.",
+        "При сопротивлении остановитесь.\nПоднимите рычаги вручную от 0° максимум до 45°.\nОпустите их только до 0°.",
+        "Stoppe bei Widerstand.\nHebe die Arme von Hand von 0° bis höchstens 45°.\nSenke sie nur bis 0° ab."
       ],
       "parts": "",
       "optional": 6,

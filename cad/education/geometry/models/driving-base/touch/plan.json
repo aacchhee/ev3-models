@@ -159,10 +159,10 @@
       "id": "touch-ready",
       "refs": [],
       "text": [
-        ["Press and release the button.", "It must spring back."],
-        ["Trykk inn knappen og slipp.", "Den skal sprette tilbake."],
-        ["Нажмите и отпустите кнопку.", "Она должна вернуться на место."],
-        ["Drücke den Taster und lass los.", "Er muss zurückspringen."]
+        ["Check that the button springs back when released.", "Check that you can reach both plug tabs.", "The cable must clear the turning tyre."],
+        ["Sjekk at knappen spretter tilbake når du slipper den.", "Sjekk at du når begge låseflikene.", "Kabelen må ikke subbe mot dekket."],
+        ["Проверьте, возвращается ли кнопка на место после нажатия.", "Проверьте доступ к защёлкам обоих штекеров.", "Кабель не должен задевать шину."],
+        ["Prüfe, ob der Taster beim Loslassen zurückspringt.", "Prüfe, ob du beide Rastnasen erreichst.", "Das Kabel darf nicht am Reifen schleifen."]
       ],
       "eye": [-1, -0.46, 1],
       "optional": 3,

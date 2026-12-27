@@ -481,7 +481,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 65 · [PDF page 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=46)
 
 1. Both tyres and the ball must touch the floor.
-2. Stop here for the bare base.
-3. Choose extras from the module menu.
+2. Roll by hand to check for rubbing cables.
+3. Stop here or choose a module.
 
 ![Robot Educator step 65](../../../../../robots/driving-base/guide/65.webp)

@@ -92,6 +92,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 96 · [PDF page 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=10)
 
-1. Keep the sensor level and still when you switch on.
+1. Check that you can reach both plug tabs.
+2. Keep the loop clear of the ball.
+3. Keep the sensor level and still when you switch on.
 
 ![Gyro sensor step 96](../../../../../../robots/driving-base/guide/96.webp)

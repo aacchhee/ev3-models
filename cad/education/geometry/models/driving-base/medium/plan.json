@@ -713,9 +713,9 @@
       "refs": [633],
       "text": [
         ["Slide the short end onto the axle.", "Turn the gear gently until the long section points forward, parallel to the motor."],
-        ["Tre den korte enden på akselen.", "Drei drevet forsiktig til den lange armen ligger parallelt med motoren."],
-        ["Наденьте короткое плечо на ось.", "Осторожно поверните шестерню, чтобы длинное плечо стало параллельно мотору."],
-        ["Schiebe das kurze Ende auf die Achse.", "Drehe das Zahnrad vorsichtig, bis der lange Arm parallel zum Motor steht."]
+        ["Tre den korte enden på akselen.", "Drei drevet forsiktig til den lange armen peker fremover, parallelt med motoren."],
+        ["Наденьте короткое плечо на ось.", "Осторожно поверните шестерню, чтобы длинное плечо смотрело вперёд параллельно мотору."],
+        ["Schiebe das kurze Ende auf die Achse.", "Drehe das Zahnrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -834,10 +834,10 @@
       "id": "medium-plug",
       "refs": [],
       "text": [
-        ["Plug a 25 cm lead into the motor now.", "Keep the other end loose."],
-        ["Sett en 25 cm kabel i motoren nå.", "La den andre enden være løs."],
-        ["Сейчас подключите кабель 25 см к мотору.", "Оставьте другой конец свободным."],
-        ["Stecke jetzt ein 25 cm langes Kabel in den Motor.", "Lass das andere Ende frei."]
+        ["Plug a 25 cm lead into the motor now.", "Leave room to press the plug tab.", "Keep the other end loose."],
+        ["Sett en 25 cm kabel i motoren nå.", "La det være plass til å trykke på låsefliken.", "La den andre enden være løs."],
+        ["Сейчас подключите кабель 25 см к мотору.", "Оставьте место, чтобы нажать на защёлку штекера.", "Оставьте другой конец свободным."],
+        ["Stecke jetzt ein 25 cm langes Kabel in den Motor.", "Lass Platz zum Drücken der Rastnase.", "Lass das andere Ende frei."]
       ],
       "eye": [-0.8, -0.58, -1],
       "optional": 6,
@@ -924,10 +924,10 @@
       "id": "medium-08",
       "refs": [],
       "text": [
-        ["Connect to A.", "Keep the cable away from the wheel and gears."],
-        ["Koble til A.", "Hold kabelen unna hjulet og drevene."],
-        ["Подключите к A.", "Отведите кабель от колеса и шестерён."],
-        ["Schließe das Kabel an A an.", "Halte es von Rad und Getriebe fern."]
+        ["Switch off the EV3.", "Connect the cable to A.", "Keep it clear of the wheel and gears."],
+        ["Slå av EV3.", "Koble kabelen til A.", "Hold den unna hjulet og drevene."],
+        ["Выключите EV3.", "Подключите кабель к порту A.", "Отведите его от колеса и шестерён."],
+        ["Schalte den EV3 aus.", "Stecke das Kabel in A.", "Halte es von Rad und Getriebe fern."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -946,10 +946,10 @@
       "id": "medium-ready",
       "refs": [],
       "text": [
-        ["Switch off the EV3. Start with the arms at 0° as shown.", "Raise gently to 45° at most.", "Lower only to 0°. Stop if anything catches."],
-        ["Slå av EV3. Start med armene i 0°-stillingen som vist.", "Løft forsiktig til høyst 45°.", "Senk bare tilbake til 0°. Stopp hvis noe hekter seg."],
-        ["Выключите EV3. Установите рычаги в положение 0°, как на рисунке.", "Осторожно поднимите их не выше отметки 45°.", "Опустите только до 0°. При заедании остановитесь."],
-        ["Schalte den EV3 aus. Beginne wie gezeigt mit den Armen bei 0°.", "Hebe die Arme vorsichtig bis höchstens 45° an.", "Senke sie nur bis 0° ab. Halte an, wenn etwas klemmt."]
+        ["Stop at any resistance.", "Lift the arms by hand from 0° to at most 45°.", "Lower only to 0°."],
+        ["Stopp ved motstand.", "Løft armene for hånd fra 0° til høyst 45°.", "Senk dem bare til 0°."],
+        ["При сопротивлении остановитесь.", "Поднимите рычаги вручную от 0° максимум до 45°.", "Опустите их только до 0°."],
+        ["Stoppe bei Widerstand.", "Hebe die Arme von Hand von 0° bis höchstens 45°.", "Senke sie nur bis 0° ab."]
       ],
       "eye": [1, -0.57, 0.85],
       "optional": 6,

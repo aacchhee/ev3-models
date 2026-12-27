@@ -221,7 +221,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 137 · [PDF page 17](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=17)
 
 1. Plug a 25 cm lead into the motor now.
-2. Keep the other end loose.
+2. Leave room to press the plug tab.
+3. Keep the other end loose.
 
 ![Motorised lift step 137](../../../../../../robots/driving-base/guide/137.webp)
 
@@ -255,15 +256,16 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 142 · [PDF page 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=20)
 
-1. Connect to A.
-2. Keep the cable away from the wheel and gears.
+1. Switch off the EV3.
+2. Connect the cable to A.
+3. Keep it clear of the wheel and gears.
 
 ![Motorised lift step 142](../../../../../../robots/driving-base/guide/142.webp)
 
 ### 143 · [PDF page 21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=21)
 
-1. Switch off the EV3. Start with the arms at 0° as shown.
-2. Raise gently to 45° at most.
-3. Lower only to 0°. Stop if anything catches.
+1. Stop at any resistance.
+2. Lift the arms by hand from 0° to at most 45°.
+3. Lower only to 0°.
 
 ![Motorised lift step 143](../../../../../../robots/driving-base/guide/143.webp)
