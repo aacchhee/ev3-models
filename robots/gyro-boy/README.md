@@ -219,3 +219,4 @@ Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a
 [Step 199](guide/199.webp)
 [Step 200](guide/200.webp)
 [Step 201](guide/201.webp)
+[Step 202](guide/202.webp)
