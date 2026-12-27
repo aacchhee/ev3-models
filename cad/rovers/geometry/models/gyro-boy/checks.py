@@ -85,9 +85,12 @@ def verify(path):
             parallel("upright centre slot", disc.x, Y)
             match("opposite disc holes", [disc.at(y=i) for i in (-1,1)],
                   [p.p + (disc.p.x-p.p.x)*X for p in pins])
-    gyro = m.one(99380)
-    close("gyro arrow axis", gyro.y, X)
+    # LEGO pages 43-45. Yellow on the robot's right (+X), gyro on its left,
+    # with the printed arrows (local -Y) facing right.
+    gyro, spacer = m.one(99380), m.parts(32523, 14)[0]
+    close("gyro arrows face right", -gyro.y, X)
     close("gyro socket", gyro.z, -Y)
+    close("gyro and yellow beam on opposite sides", spacer.p - gyro.p, 4*X)
     match("gyro tab holes", [gyro.at(z=i) for i in (-1,1)],
           [p.at(x=1) for p in m.parts(32054, 15)])
     tie = m.one(32525, 16)

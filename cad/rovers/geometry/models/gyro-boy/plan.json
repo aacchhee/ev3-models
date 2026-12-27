@@ -563,86 +563,6 @@
   "A": {
    "points": [
     [
-     -60,
-     -239,
-     57
-    ],
-    [
-     -60,
-     -260,
-     57
-    ],
-    [
-     -60,
-     -273,
-     49
-    ],
-    [
-     -49,
-     -283,
-     21
-    ],
-    [
-     -26,
-     -311,
-     -13
-    ],
-    [
-     -22,
-     -330,
-     -45
-    ],
-    [
-     -20,
-     -350,
-     -86
-    ],
-    [
-     -24,
-     -408,
-     -149
-    ],
-    [
-     -22,
-     -458,
-     -172
-    ],
-    [
-     -11,
-     -497,
-     -157
-    ],
-    [
-     21,
-     -526,
-     -159
-    ],
-    [
-     47,
-     -540,
-     -151
-    ],
-    [
-     57,
-     -526,
-     -135
-    ],
-    [
-     57,
-     -506,
-     -108
-    ],
-    [
-     57,
-     -487,
-     -83
-    ]
-   ],
-   "colour": 901
-  },
-  "D": {
-   "points": [
-    [
      60,
      -239,
      57
@@ -683,19 +603,99 @@
      -149
     ],
     [
-     22,
-     -460,
-     -214
+     37,
+     -457,
+     -185
     ],
     [
-     8,
-     -503,
-     -228
+     57,
+     -488,
+     -205
     ],
     [
-     -16,
-     -539,
-     -173
+     72,
+     -520,
+     -202
+    ],
+    [
+     71,
+     -542,
+     -165
+    ],
+    [
+     57,
+     -526,
+     -135
+    ],
+    [
+     57,
+     -506,
+     -108
+    ],
+    [
+     57,
+     -487,
+     -83
+    ]
+   ],
+   "colour": 901
+  },
+  "D": {
+   "points": [
+    [
+     -60,
+     -239,
+     57
+    ],
+    [
+     -60,
+     -260,
+     57
+    ],
+    [
+     -60,
+     -273,
+     49
+    ],
+    [
+     -49,
+     -283,
+     21
+    ],
+    [
+     -26,
+     -311,
+     -13
+    ],
+    [
+     -22,
+     -330,
+     -45
+    ],
+    [
+     -20,
+     -350,
+     -86
+    ],
+    [
+     -24,
+     -408,
+     -149
+    ],
+    [
+     -40,
+     -464,
+     -209
+    ],
+    [
+     -55,
+     -512,
+     -212
+    ],
+    [
+     -46,
+     -538,
+     -174
     ],
     [
      -27,
@@ -838,59 +838,59 @@
   "2": {
    "points": [
     [
-     -4,
+     4,
      -189,
      -20
     ],
     [
-     -4,
+     4,
      -220,
      -20
     ],
     [
-     -5,
+     5,
      -243,
      -20
     ],
     [
-     -5,
+     5,
      -260,
      -3
     ],
     [
-     -5,
+     5,
      -260,
      25
     ],
     [
-     -5,
+     5,
      -256,
      55
     ],
     [
-     -5,
+     5,
      -265,
      96
     ],
     [
-     -6,
+     6,
      -262,
      139
     ],
     [
-     0,
+     13,
      -239,
      197
     ],
     [
-     18,
-     -226,
-     251
+     24,
+     -228,
+     247
     ],
     [
      31,
      -261,
-     272
+     268
     ],
     [
      26,
@@ -938,42 +938,42 @@
      -45
     ],
     [
-     5,
+     -5,
      -224,
      -22
     ],
     [
-     5,
+     -5,
      -244,
      -20
     ],
     [
-     5,
+     -5,
      -260,
      0
     ],
     [
-     5,
+     -5,
      -260,
      23
     ],
     [
-     5,
+     -5,
      -256,
      55
     ],
     [
-     5,
+     -5,
      -265,
      99
     ],
     [
-     8,
+     -8,
      -278,
      135
     ],
     [
-     -5,
+     -14,
      -288,
      173
     ],
@@ -1153,108 +1153,18 @@
   "gyro": {
    "points": [
     [
-     -4,
+     4,
      -189,
      -20
     ],
     [
-     -4,
+     4,
      -220,
      -20
     ],
     [
-     -5,
+     5,
      -243,
-     -20
-    ],
-    [
-     -5,
-     -283,
-     -20
-    ],
-    [
-     -6,
-     -345,
-     -20
-    ],
-    [
-     -12,
-     -401,
-     -28
-    ],
-    [
-     -22,
-     -453,
-     -48
-    ],
-    [
-     -42,
-     -484,
-     -83
-    ],
-    [
-     -77,
-     -498,
-     -124
-    ],
-    [
-     -119,
-     -481,
-     -167
-    ],
-    [
-     -153,
-     -445,
-     -193
-    ],
-    [
-     -178,
-     -400,
-     -209
-    ],
-    [
-     -200,
-     -356,
-     -216
-    ]
-   ],
-   "colour": 4
-  },
-  "touch": {
-   "points": [
-    [
-     0,
-     -156,
-     -111
-    ],
-    [
-     0,
-     -156,
-     -92
-    ],
-    [
-     0,
-     -161,
-     -81
-    ],
-    [
-     0,
-     -181,
-     -68
-    ],
-    [
-     0,
-     -208,
-     -45
-    ],
-    [
-     5,
-     -224,
-     -22
-    ],
-    [
-     5,
-     -244,
      -20
     ],
     [
@@ -1298,14 +1208,104 @@
      -193
     ],
     [
-     168,
+     178,
+     -400,
+     -209
+    ],
+    [
+     200,
+     -356,
+     -216
+    ]
+   ],
+   "colour": 4
+  },
+  "touch": {
+   "points": [
+    [
+     0,
+     -156,
+     -111
+    ],
+    [
+     0,
+     -156,
+     -92
+    ],
+    [
+     0,
+     -161,
+     -81
+    ],
+    [
+     0,
+     -181,
+     -68
+    ],
+    [
+     0,
+     -208,
+     -45
+    ],
+    [
+     -5,
+     -224,
+     -22
+    ],
+    [
+     -5,
+     -244,
+     -20
+    ],
+    [
+     -5,
+     -283,
+     -20
+    ],
+    [
+     -6,
+     -345,
+     -20
+    ],
+    [
+     -12,
+     -401,
+     -28
+    ],
+    [
+     -22,
+     -453,
+     -48
+    ],
+    [
+     -42,
+     -484,
+     -83
+    ],
+    [
+     -77,
+     -498,
+     -124
+    ],
+    [
+     -119,
+     -481,
+     -167
+    ],
+    [
+     -153,
+     -445,
+     -193
+    ],
+    [
+     -168,
      -422,
      -207
     ]
    ],
    "colour": 901
   },
-  "A-free": {
+  "D-free": {
    "points": [
     [
      -60,
@@ -1378,7 +1378,7 @@
      -130
     ]
    ],
-   "colour": 901
+   "colour": 902
   },
   "colour-free": {
    "points": [
@@ -1543,81 +1543,6 @@
   "A-rest": {
    "points": [
     [
-     -60,
-     -239,
-     57
-    ],
-    [
-     -60,
-     -259,
-     57
-    ],
-    [
-     -60,
-     -270,
-     49
-    ],
-    [
-     -49,
-     -281,
-     21
-    ],
-    [
-     -26,
-     -311,
-     -13
-    ],
-    [
-     -22,
-     -327.6,
-     -45
-    ],
-    [
-     -22,
-     -333.4,
-     -96
-    ],
-    [
-     -22,
-     -328,
-     -145
-    ],
-    [
-     -48,
-     -317,
-     -196
-    ],
-    [
-     -66,
-     -278,
-     -238
-    ],
-    [
-     -85,
-     -220,
-     -252
-    ],
-    [
-     -94,
-     -155,
-     -252
-    ],
-    [
-     -99,
-     -103,
-     -250
-    ],
-    [
-     -96,
-     -66,
-     -245
-    ]
-   ],
-   "colour": 901
-  },
-  "D-rest": {
-   "points": [
-    [
      60,
      -239,
      57
@@ -1688,129 +1613,109 @@
      -245
     ]
    ],
+   "colour": 901
+  },
+  "D-rest": {
+   "points": [
+    [
+     -60,
+     -239,
+     57
+    ],
+    [
+     -60,
+     -259,
+     57
+    ],
+    [
+     -60,
+     -270,
+     49
+    ],
+    [
+     -49,
+     -281,
+     21
+    ],
+    [
+     -26,
+     -311,
+     -13
+    ],
+    [
+     -22,
+     -327.6,
+     -45
+    ],
+    [
+     -22,
+     -333.4,
+     -96
+    ],
+    [
+     -22,
+     -328,
+     -145
+    ],
+    [
+     -48,
+     -317,
+     -196
+    ],
+    [
+     -66,
+     -278,
+     -238
+    ],
+    [
+     -85,
+     -220,
+     -252
+    ],
+    [
+     -94,
+     -155,
+     -252
+    ],
+    [
+     -99,
+     -103,
+     -250
+    ],
+    [
+     -96,
+     -66,
+     -245
+    ]
+   ],
    "colour": 902
   },
   "2-rest": {
    "points": [
     [
-     -4,
+     4,
      -189,
      -20
     ],
     [
-     -4,
+     4,
      -220,
      -20
     ],
     [
-     -5,
+     5,
      -243,
      -20
     ],
     [
-     -5,
+     5,
      -260,
      -3
     ],
     [
-     -5,
+     5,
      -260,
      25
-    ],
-    [
-     -5,
-     -256,
-     55
-    ],
-    [
-     -5,
-     -254,
-     106
-    ],
-    [
-     -12,
-     -243,
-     148
-    ],
-    [
-     -31,
-     -197,
-     166
-    ],
-    [
-     -47,
-     -140,
-     169
-    ],
-    [
-     -63,
-     -83,
-     169
-    ],
-    [
-     -69,
-     -44,
-     165
-    ],
-    [
-     -74,
-     10,
-     163
-    ],
-    [
-     -77,
-     36,
-     160
-    ]
-   ],
-   "colour": 4
-  },
-  "3-rest": {
-   "points": [
-    [
-     0,
-     -156,
-     -111
-    ],
-    [
-     0,
-     -156,
-     -92
-    ],
-    [
-     0,
-     -161,
-     -81
-    ],
-    [
-     0,
-     -181,
-     -68
-    ],
-    [
-     0,
-     -208,
-     -45
-    ],
-    [
-     5,
-     -224,
-     -22
-    ],
-    [
-     5,
-     -244,
-     -20
-    ],
-    [
-     5,
-     -260,
-     0
-    ],
-    [
-     5,
-     -260,
-     23
     ],
     [
      5,
@@ -1854,6 +1759,101 @@
     ],
     [
      77,
+     36,
+     160
+    ]
+   ],
+   "colour": 4
+  },
+  "3-rest": {
+   "points": [
+    [
+     0,
+     -156,
+     -111
+    ],
+    [
+     0,
+     -156,
+     -92
+    ],
+    [
+     0,
+     -161,
+     -81
+    ],
+    [
+     0,
+     -181,
+     -68
+    ],
+    [
+     0,
+     -208,
+     -45
+    ],
+    [
+     -5,
+     -224,
+     -22
+    ],
+    [
+     -5,
+     -244,
+     -20
+    ],
+    [
+     -5,
+     -260,
+     0
+    ],
+    [
+     -5,
+     -260,
+     23
+    ],
+    [
+     -5,
+     -256,
+     55
+    ],
+    [
+     -5,
+     -254,
+     106
+    ],
+    [
+     -12,
+     -243,
+     148
+    ],
+    [
+     -31,
+     -197,
+     166
+    ],
+    [
+     -47,
+     -140,
+     169
+    ],
+    [
+     -63,
+     -83,
+     169
+    ],
+    [
+     -69,
+     -44,
+     165
+    ],
+    [
+     -74,
+     10,
+     163
+    ],
+    [
+     -77,
      36,
      160
     ]
@@ -2003,118 +2003,18 @@
   "2-lift": {
    "points": [
     [
-     -4,
+     4,
      -189,
      -20
     ],
     [
-     -4,
+     4,
      -220,
      -20
     ],
     [
-     -5,
+     5,
      -243,
-     -20
-    ],
-    [
-     -5,
-     -260,
-     -3
-    ],
-    [
-     -5,
-     -268,
-     23
-    ],
-    [
-     -6,
-     -295,
-     41
-    ],
-    [
-     -10,
-     -352,
-     47
-    ],
-    [
-     -18,
-     -414,
-     48
-    ],
-    [
-     -27,
-     -465,
-     38
-    ],
-    [
-     -35,
-     -505,
-     -3
-    ],
-    [
-     -45,
-     -520,
-     -55
-    ],
-    [
-     -56,
-     -515,
-     -111
-    ],
-    [
-     -73,
-     -519,
-     -150
-    ],
-    [
-     -95,
-     -519,
-     -180
-    ],
-    [
-     -119,
-     -514,
-     -203
-    ]
-   ],
-   "colour": 4
-  },
-  "3-lift": {
-   "points": [
-    [
-     0,
-     -156,
-     -111
-    ],
-    [
-     0,
-     -156,
-     -92
-    ],
-    [
-     0,
-     -161,
-     -81
-    ],
-    [
-     0,
-     -181,
-     -68
-    ],
-    [
-     0,
-     -208,
-     -45
-    ],
-    [
-     5,
-     -224,
-     -22
-    ],
-    [
-     5,
-     -244,
      -20
     ],
     [
@@ -2163,89 +2063,24 @@
      -111
     ],
     [
-     65,
-     -494,
-     -154
-    ]
-   ],
-   "colour": 901
-  },
-  "2-swing": {
-   "points": [
-    [
-     -4,
-     -189,
-     -20
+     73,
+     -519,
+     -150
     ],
     [
-     -4,
-     -220,
-     -20
+     95,
+     -519,
+     -180
     ],
     [
-     -5,
-     -243,
-     -20
-    ],
-    [
-     -5,
-     -260,
-     -3
-    ],
-    [
-     -5,
-     -268,
-     23
-    ],
-    [
-     -5,
-     -291,
-     63
-    ],
-    [
-     -11,
-     -318,
-     120
-    ],
-    [
-     -19,
-     -336,
-     170
-    ],
-    [
-     -25,
-     -341,
-     236
-    ],
-    [
-     -37,
-     -328,
-     297
-    ],
-    [
-     -51,
-     -294,
-     345
-    ],
-    [
-     -65,
-     -251,
-     370
-    ],
-    [
-     -74,
-     -210,
-     390
-    ],
-    [
-     -80,
-     -177,
-     404
+     119,
+     -514,
+     -203
     ]
    ],
    "colour": 4
   },
-  "3-swing": {
+  "3-lift": {
    "points": [
     [
      0,
@@ -2273,13 +2108,83 @@
      -45
     ],
     [
-     5,
+     -5,
      -224,
      -22
     ],
     [
-     5,
+     -5,
      -244,
+     -20
+    ],
+    [
+     -5,
+     -260,
+     -3
+    ],
+    [
+     -5,
+     -268,
+     23
+    ],
+    [
+     -6,
+     -295,
+     41
+    ],
+    [
+     -10,
+     -352,
+     47
+    ],
+    [
+     -18,
+     -414,
+     48
+    ],
+    [
+     -27,
+     -465,
+     38
+    ],
+    [
+     -35,
+     -505,
+     -3
+    ],
+    [
+     -45,
+     -520,
+     -55
+    ],
+    [
+     -56,
+     -515,
+     -111
+    ],
+    [
+     -65,
+     -494,
+     -154
+    ]
+   ],
+   "colour": 901
+  },
+  "2-swing": {
+   "points": [
+    [
+     4,
+     -189,
+     -20
+    ],
+    [
+     4,
+     -220,
+     -20
+    ],
+    [
+     5,
+     -243,
      -20
     ],
     [
@@ -2328,7 +2233,102 @@
      370
     ],
     [
-     68,
+     74,
+     -210,
+     390
+    ],
+    [
+     80,
+     -177,
+     404
+    ]
+   ],
+   "colour": 4
+  },
+  "3-swing": {
+   "points": [
+    [
+     0,
+     -156,
+     -111
+    ],
+    [
+     0,
+     -156,
+     -92
+    ],
+    [
+     0,
+     -161,
+     -81
+    ],
+    [
+     0,
+     -181,
+     -68
+    ],
+    [
+     0,
+     -208,
+     -45
+    ],
+    [
+     -5,
+     -224,
+     -22
+    ],
+    [
+     -5,
+     -244,
+     -20
+    ],
+    [
+     -5,
+     -260,
+     -3
+    ],
+    [
+     -5,
+     -268,
+     23
+    ],
+    [
+     -5,
+     -291,
+     63
+    ],
+    [
+     -11,
+     -318,
+     120
+    ],
+    [
+     -19,
+     -336,
+     170
+    ],
+    [
+     -25,
+     -341,
+     236
+    ],
+    [
+     -37,
+     -328,
+     297
+    ],
+    [
+     -51,
+     -294,
+     345
+    ],
+    [
+     -65,
+     -251,
+     370
+    ],
+    [
+     -68,
      -240,
      375
     ]
@@ -2445,7 +2445,7 @@
   "yellow-retain": {
    "type": "axle",
    "parts": [
-    49,
+    73,
     103,
     104
    ],
@@ -2463,7 +2463,7 @@
   "gyro-retain": {
    "type": "axle",
    "parts": [
-    73,
+    49,
     111,
     112
    ],
@@ -2646,7 +2646,7 @@
    ],
    "shaft": 105,
    "eye": [
-    -1,
+    1,
     0,
     0
    ]
@@ -2660,7 +2660,7 @@
    ],
    "shaft": 113,
    "eye": [
-    1,
+    -1,
     0,
     0
    ]
@@ -3630,11 +3630,12 @@
     109
    ],
    "eye": [
-    1,
+    -1,
     0,
     0
    ],
-   "narrow": true
+   "narrow": true,
+   "flip": true
   },
   "gyro-pins": {
    "type": "axle",
@@ -3647,12 +3648,11 @@
     117
    ],
    "eye": [
-    -1,
+    1,
     0,
     0
    ],
-   "narrow": true,
-   "flip": true
+   "narrow": true
   },
   "left-bars": {
    "type": "grip",
@@ -3827,7 +3827,7 @@
     136
    ],
    "eye": [
-    -0.54,
+    0.54,
     -0.79,
     0.8
    ],
@@ -3944,7 +3944,7 @@
     142
    ],
    "eye": [
-    -0.75,
+    0.75,
     -0.76,
     0.58
    ],
@@ -4066,7 +4066,7 @@
     147
    ],
    "eye": [
-    -0.84,
+    0.84,
     -0.6,
     0.48
    ],
@@ -4504,7 +4504,7 @@
     -0.45
    ],
    "routes": [
-    "A-rest",
+    "D-rest",
     "2-rest",
     "3-rest"
    ],
@@ -4551,7 +4551,7 @@
    ],
    "shaft": 105,
    "eye": [
-    -1,
+    1,
     0,
     0
    ]
@@ -4563,7 +4563,7 @@
    ],
    "shaft": 113,
    "eye": [
-    1,
+    -1,
     0,
     0
    ]
@@ -6623,19 +6623,19 @@
    ],
    "text": [
     [
-     "This is the right drive as the robot faces forward.",
+     "This is the left drive as the robot faces forward.",
      "Put the cross end of the tan pin into the middle hole of the lug."
     ],
     [
-     "Dette er høyre drivmotor sett i kjøreretningen.",
+     "Dette er venstre drivmotor sett i kjøreretningen.",
      "Sett kryssenden av den beige pinnen i det midterste hullet på festet."
     ],
     [
-     "Это правый привод по ходу движения робота.",
+     "Это левый привод по ходу движения робота.",
      "Вставьте крестообразный конец бежевого штифта в среднее отверстие выступа."
     ],
     [
-     "Dies ist der rechte Antrieb in Fahrtrichtung.",
+     "Dies ist der linke Antrieb in Fahrtrichtung.",
      "Stecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
     ]
    ],
@@ -7835,19 +7835,19 @@
    ],
    "text": [
     [
-     "Build the left drive separately, again looking in the direction of travel.",
+     "Build the right drive separately, again looking in the direction of travel.",
      "Put the cross end of the tan pin into the middle hole of the lug."
     ],
     [
-     "Bygg venstre drivverk separat, sett i kjøreretningen.",
+     "Bygg høyre drivverk separat, sett i kjøreretningen.",
      "Sett kryssenden av den beige pinnen i det midterste hullet på festet."
     ],
     [
-     "Отдельно соберите левый привод по ходу движения робота.",
+     "Отдельно соберите правый привод по ходу движения робота.",
      "Вставьте крестообразный конец бежевого штифта в среднее отверстие выступа."
     ],
     [
-     "Baue den in Fahrtrichtung linken Antrieb separat.",
+     "Baue den in Fahrtrichtung rechten Antrieb separat.",
      "Stecke das Kreuzende des beigen Stifts ins mittlere Loch der Lasche."
     ]
    ],
@@ -8887,7 +8887,7 @@
     105
    ],
    "eye": [
-    -0.7,
+    0.7,
     -1.0,
     -0.57
    ],
@@ -8915,7 +8915,7 @@
       104
      ],
      [
-      0.0,
+      0,
       0.0,
       0.0
      ]
@@ -8925,7 +8925,7 @@
       105
      ],
      [
-      -0.0,
+      0,
       -105.0,
       -0.0
      ]
@@ -8940,7 +8940,7 @@
     103
    ],
    "eye": [
-    -0.88,
+    0.88,
     -1.04,
     -1
    ],
@@ -9001,7 +9001,7 @@
     109
    ],
    "eye": [
-    -0.5,
+    0.5,
     -0.5,
     -1.0
    ],
@@ -9035,7 +9035,7 @@
       109
      ],
      [
-      -0.0,
+      0,
       -0.0,
       -110.0
      ]
@@ -9054,7 +9054,7 @@
     110
    ],
    "eye": [
-    -0.7,
+    0.7,
     -0.5,
     1.0
    ],
@@ -9078,7 +9078,7 @@
       110
      ],
      [
-      0.0,
+      0,
       0.0,
       95.0
      ]
@@ -9098,7 +9098,7 @@
    "id": "yellow-seat",
    "refs": [],
    "eye": [
-    -1,
+    1,
     -0.16,
     -0.4
    ],
@@ -9207,24 +9207,24 @@
    "arrows": [
     [
      [
-      -60.0,
+      60.0,
       -140.0,
       -115
      ],
      [
-      -60.0,
+      60.0,
       -140.0,
       -11.0
      ]
     ],
     [
      [
-      -60.0,
+      60.0,
       -180.0,
       -115
      ],
      [
-      -60.0,
+      60.0,
       -180.0,
       -11.0
      ]
@@ -9238,7 +9238,7 @@
     98
    ],
    "eye": [
-    -1.0,
+    1.0,
     -0.42,
     -0.8
    ],
@@ -9271,7 +9271,7 @@
       98
      ],
      [
-      -105.0,
+      105.0,
       -0.0,
       -0.0
      ]
@@ -9335,7 +9335,7 @@
     113
    ],
    "eye": [
-    0.7,
+    -0.7,
     -1.0,
     -0.57
    ],
@@ -9363,7 +9363,7 @@
       112
      ],
      [
-      0.0,
+      0,
       0.0,
       0.0
      ]
@@ -9373,7 +9373,7 @@
       113
      ],
      [
-      -0.0,
+      0,
       -105.0,
       -0.0
      ]
@@ -9388,7 +9388,7 @@
     111
    ],
    "eye": [
-    0.88,
+    -0.88,
     -1.04,
     -1
    ],
@@ -9449,7 +9449,7 @@
     117
    ],
    "eye": [
-    0.5,
+    -0.5,
     -0.5,
     -1.0
    ],
@@ -9483,7 +9483,7 @@
       117
      ],
      [
-      -0.0,
+      0,
       -0.0,
       -110.0
      ]
@@ -9502,7 +9502,7 @@
     118
    ],
    "eye": [
-    0.7,
+    -0.7,
     -0.5,
     1.0
    ],
@@ -9530,7 +9530,7 @@
       118
      ],
      [
-      0.0,
+      0,
       0.0,
       95.0
      ]
@@ -9550,7 +9550,7 @@
    "id": "gyro-seat",
    "refs": [],
    "eye": [
-    1,
+    -1,
     -0.16,
     -0.4
    ],
@@ -9659,24 +9659,24 @@
    "arrows": [
     [
      [
-      60.0,
+      -60.0,
       -140.0,
       -115
      ],
      [
-      60.0,
+      -60.0,
       -140.0,
       -11.0
      ]
     ],
     [
      [
-      60.0,
+      -60.0,
       -180.0,
       -115
      ],
      [
-      60.0,
+      -60.0,
       -180.0,
       -11.0
      ]
@@ -9690,7 +9690,7 @@
     102
    ],
    "eye": [
-    1.0,
+    -1.0,
     -0.42,
     -0.8
    ],
@@ -9723,7 +9723,7 @@
       102
      ],
      [
-      105.0,
+      -105.0,
       0.0,
       0.0
      ]
@@ -10057,7 +10057,7 @@
    "id": "gyro-lead",
    "refs": [],
    "eye": [
-    1,
+    -1,
     -0.75,
     -0.45
    ],
@@ -10141,7 +10141,7 @@
     [
      "2",
      [
-      -200,
+      200,
       -356,
       -216
      ],
@@ -10586,7 +10586,7 @@
    "id": "touch-lead",
    "refs": [],
    "eye": [
-    -0.6,
+    0.6,
     0.47,
     1.0
    ],
@@ -10629,7 +10629,7 @@
     [
      "3",
      [
-      168,
+      -168,
       -422,
       -207
      ],
@@ -11283,7 +11283,7 @@
     147
    ],
    "eye": [
-    0.82,
+    -0.82,
     -0.54,
     0.48
    ],
@@ -12559,23 +12559,23 @@
    ],
    "text": [
     [
-     "Plug a 25 cm lead for A into the right motor by the yellow beam.",
-     "Guide A up inside the post.",
+     "Plug a 25 cm lead for D into the left motor by the gyro.",
+     "Guide D up inside the post.",
      "Have your helper hold it high behind the post."
     ],
     [
-     "Koble en 25 cm kabel for A til høyre motor ved den gule bjelken.",
-     "Før A opp på innsiden av stolpen.",
+     "Koble en 25 cm kabel for D til venstre motor ved gyrosensoren.",
+     "Før D opp på innsiden av stolpen.",
      "Be hjelperen holde kabelen høyt bak stolpen."
     ],
     [
-     "Подключите кабель 25 см для порта A к правому мотору у жёлтой балки.",
-     "Проведите кабель A вверх с внутренней стороны стойки.",
+     "Подключите кабель 25 см для порта D к левому мотору у гироскопа.",
+     "Проведите кабель D вверх с внутренней стороны стойки.",
      "Пусть помощник держит кабель высоко позади стойки."
     ],
     [
-     "Stecke das 25-cm-Kabel für A in den rechten Motor am gelben Balken.",
-     "Führe A innen am Pfosten hoch.",
+     "Stecke das 25-cm-Kabel für D in den linken Motor am Gyrosensor.",
+     "Führe D innen am Pfosten hoch.",
      "Dein Helfer hält das Kabel hoch hinter dem Pfosten."
     ]
    ],
@@ -12631,11 +12631,11 @@
     48
    ],
    "routes": [
-    "A-free"
+    "D-free"
    ],
    "tags": [
     [
-     "A",
+     "D",
      [
       -205,
       -373,
@@ -12643,7 +12643,7 @@
      ],
      0,
      38,
-     901
+     902
     ]
    ]
   },
@@ -12766,19 +12766,19 @@
    ],
    "text": [
     [
-     "Keep A inside the post, away from the upper hole.",
+     "Keep D inside the post, away from the upper hole.",
      "Fit the lower cross hole onto the long axle and the upper pin into the upright."
     ],
     [
-     "Hold A innenfor stolpen, unna det øvre hullet.",
+     "Hold D innenfor stolpen, unna det øvre hullet.",
      "Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen."
     ],
     [
-     "Держите кабель A с внутренней стороны стойки, подальше от верхнего отверстия.",
+     "Держите кабель D с внутренней стороны стойки, подальше от верхнего отверстия.",
      "Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку."
     ],
     [
-     "Halte A innen am Pfosten, weg vom oberen Loch.",
+     "Halte D innen am Pfosten, weg vom oberen Loch.",
      "Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze."
     ]
    ],
@@ -12995,24 +12995,24 @@
    ],
    "text": [
     [
-     "Keep A raised above both bars.",
+     "Keep D raised above both bars.",
      "Press both bars into the outer holes of the black T.",
-     "Drape A over both red collars by the post and down behind the motor."
+     "Drape D over both red collars by the post and down behind the motor."
     ],
     [
-     "Hold A oppe over begge stengene.",
+     "Hold D oppe over begge stengene.",
      "Trykk begge stengene inn i ytterhullene på den svarte T-bjelken.",
-     "Legg A over begge de røde kragene ved stolpen og ned bak motoren."
+     "Legg D over begge de røde kragene ved stolpen og ned bak motoren."
     ],
     [
-     "Держите кабель A над обеими перекладинами.",
+     "Держите кабель D над обеими перекладинами.",
      "Вставьте обе перекладины в крайние отверстия чёрной Т-балки.",
-     "Перекиньте кабель A через оба красных буртика у стойки и опустите его за мотором."
+     "Перекиньте кабель D через оба красных буртика у стойки и опустите его за мотором."
     ],
     [
-     "Halte A hoch über beiden Stangen.",
+     "Halte D hoch über beiden Stangen.",
      "Drücke beide Stangen in die äußeren Löcher des schwarzen T.",
-     "Lege A über beide roten Kragen am Pfosten und lass das Ende hinter dem Motor hängen."
+     "Lege D über beide roten Kragen am Pfosten und lass das Ende hinter dem Motor hängen."
     ]
    ],
    "pull": [
@@ -13366,23 +13366,23 @@
    ],
    "text": [
     [
-     "Plug a 25 cm lead for D into the left motor by the gyro.",
-     "Guide D up inside the new post and over both red collars by it.",
+     "Plug a 25 cm lead for A into the right motor by the yellow beam.",
+     "Guide A up inside the new post and over both red collars by it.",
      "Let the end hang behind the motor."
     ],
     [
-     "Koble en 25 cm kabel for D til venstre motor ved gyrosensoren.",
-     "Før D opp på innsiden av den nye stolpen og over begge de røde kragene ved den.",
+     "Koble en 25 cm kabel for A til høyre motor ved den gule bjelken.",
+     "Før A opp på innsiden av den nye stolpen og over begge de røde kragene ved den.",
      "La enden henge bak motoren."
     ],
     [
-     "Подключите кабель 25 см для порта D к левому мотору у гироскопа.",
-     "Проведите кабель D вверх с внутренней стороны новой стойки и поверх обоих красных буртиков у неё.",
+     "Подключите кабель 25 см для порта A к правому мотору у жёлтой балки.",
+     "Проведите кабель A вверх с внутренней стороны новой стойки и поверх обоих красных буртиков у неё.",
      "Оставьте конец свисать за мотором."
     ],
     [
-     "Stecke das 25-cm-Kabel für D in den linken Motor am Gyrosensor.",
-     "Führe D innen am neuen Pfosten hoch und über die beiden roten Kragen daneben.",
+     "Stecke das 25-cm-Kabel für A in den rechten Motor am gelben Balken.",
+     "Führe A innen am neuen Pfosten hoch und über die beiden roten Kragen daneben.",
      "Lass das Ende hinter dem Motor hängen."
     ]
    ],
@@ -13438,11 +13438,11 @@
     48
    ],
    "routes": [
-    "D-rest"
+    "A-rest"
    ],
    "tags": [
     [
-     "D",
+     "A",
      [
       96,
       -66,
@@ -13450,7 +13450,7 @@
      ],
      0,
      -35,
-     902
+     901
     ]
    ]
   },
@@ -13573,19 +13573,19 @@
    ],
    "text": [
     [
-     "Keep D inside the post, away from the upper hole.",
+     "Keep A inside the post, away from the upper hole.",
      "Fit the lower cross hole onto the long axle and the upper pin into the upright."
     ],
     [
-     "Hold D innenfor stolpen, unna det øvre hullet.",
+     "Hold A innenfor stolpen, unna det øvre hullet.",
      "Sett det nederste krysshullet på den lange akslingen og den øvre pinnen i stolpen."
     ],
     [
-     "Держите кабель D с внутренней стороны стойки, подальше от верхнего отверстия.",
+     "Держите кабель A с внутренней стороны стойки, подальше от верхнего отверстия.",
      "Наденьте нижнее крестообразное отверстие на длинную ось и вставьте верхний штифт в стойку."
     ],
     [
-     "Halte D innen am Pfosten, weg vom oberen Loch.",
+     "Halte A innen am Pfosten, weg vom oberen Loch.",
      "Setze das untere Kreuzloch auf die lange Achse und stecke den oberen Stift in die Stütze."
     ]
    ],
@@ -14069,14 +14069,14 @@
    ],
    "pull": [],
    "routes": [
-    "A-rest",
     "D-rest",
+    "A-rest",
     "2-rest",
     "3-rest"
    ],
    "tags": [
     [
-     "A",
+     "D",
      [
       -96,
       -66,
@@ -14084,10 +14084,10 @@
      ],
      48,
      0,
-     901
+     902
     ],
     [
-     "D",
+     "A",
      [
       96,
       -66,
@@ -14095,27 +14095,27 @@
      ],
      -48,
      0,
-     902
+     901
     ],
     [
      "2",
-     [
-      -77,
-      36,
-      160
-     ],
-     53,
-     0,
-     4
-    ],
-    [
-     "3",
      [
       77,
       36,
       160
      ],
      -53,
+     0,
+     4
+    ],
+    [
+     "3",
+     [
+      -77,
+      36,
+      160
+     ],
+     53,
      0,
      901
     ]
@@ -14180,23 +14180,23 @@
    ],
    "text": [
     [
-     "Connect the motor by the yellow beam to A and the motor by the gyro to D.",
-     "Run both leads up the back, keeping A closer to the EV3 where they cross.",
+     "Plug the right motor by the yellow beam into A and the left motor by the gyro into D.",
+     "Run the leads up the back without crossing them.",
      "Check that both leads curve loosely over the red bars."
     ],
     [
-     "Koble motoren ved den gule bjelken til A og motoren ved gyrosensoren til D.",
-     "Før begge kablene opp bak med A nærmest EV3 der de krysser hverandre.",
+     "Koble høyre motor ved den gule bjelken til A og venstre motor ved gyrosensoren til D.",
+     "Før kablene opp langs baksiden uten å krysse dem.",
      "Sjekk at begge kablene ligger i løse buer over de røde stengene."
     ],
     [
-     "Подключите мотор у жёлтой балки к порту A, а мотор у гироскопа к D.",
-     "Проведите оба кабеля сзади вверх, оставив A ближе к блоку EV3 в месте пересечения.",
+     "Подключите правый мотор у жёлтой балки к порту A, а левый у гироскопа к порту D.",
+     "Проведите кабели сзади вверх, не перекрещивая их.",
      "Проверьте, что оба кабеля свободно огибают красные перекладины."
     ],
     [
-     "Verbinde den Motor am gelben Balken mit A und den Motor am Gyrosensor mit D.",
-     "Führe beide Kabel hinten hoch und halte A an der Kreuzung näher am EV3.",
+     "Verbinde den rechten Motor am gelben Balken mit A und den linken am Gyrosensor mit D.",
+     "Führe beide Kabel hinten nach oben, ohne sie zu kreuzen.",
      "Prüfe, ob beide Kabel locker über den roten Stangen liegen."
     ]
    ],
@@ -14536,19 +14536,19 @@
    "text": [
     [
      "From inside the frame, slide the black ring up onto both pin tips.",
-     "Keep the teeth outside the frame, facing out on the robot’s left."
+     "Keep the teeth outside the frame, facing out on the robot’s right."
     ],
     [
      "Skyv den svarte ringen opp på begge pinnene fra innsiden av rammen.",
-     "La tennene vende ut fra rammen på robotens venstre side."
+     "La tennene vende ut fra rammen på robotens høyre side."
     ],
     [
      "Изнутри рамки надвиньте чёрное кольцо вверх на концы обоих штифтов.",
-     "Зубья должны выступать наружу с левой стороны робота."
+     "Зубья должны выступать наружу с правой стороны робота."
     ],
     [
      "Schiebe den schwarzen Ring von innen im Rahmen nach oben auf beide Stiftenden.",
-     "Die Zähne zeigen auf der linken Roboterseite aus dem Rahmen nach außen."
+     "Die Zähne zeigen auf der rechten Roboterseite aus dem Rahmen nach außen."
     ]
    ],
    "pull": [
@@ -16346,19 +16346,19 @@
    "text": [
     [
      "From inside the frame, slide the black ring up onto both pin tips.",
-     "Keep the teeth outside the frame, facing out on the robot’s right."
+     "Keep the teeth outside the frame, facing out on the robot’s left."
     ],
     [
      "Skyv den svarte ringen opp på begge pinnene fra innsiden av rammen.",
-     "La tennene vende ut fra rammen på robotens høyre side."
+     "La tennene vende ut fra rammen på robotens venstre side."
     ],
     [
      "Изнутри рамки надвиньте чёрное кольцо вверх на концы обоих штифтов.",
-     "Зубья должны выступать наружу с правой стороны робота."
+     "Зубья должны выступать наружу с левой стороны робота."
     ],
     [
      "Schiebe den schwarzen Ring von innen im Rahmen nach oben auf beide Stiftenden.",
-     "Die Zähne zeigen auf der rechten Roboterseite aus dem Rahmen nach außen."
+     "Die Zähne zeigen auf der linken Roboterseite aus dem Rahmen nach außen."
     ]
    ],
    "pull": [
@@ -18343,8 +18343,8 @@
    "touch": 136
   },
   "seat-ev3": {
-   "A-rest": 0,
    "D-rest": 0,
+   "A-rest": 0,
    "2-rest": 0,
    "3-rest": 0,
    "1-rest": 205,
@@ -18425,40 +18425,40 @@
   "right-slope": {
    "2-rest": 0,
    "3-rest": 0,
-   "A-free": 0
+   "D-free": 0
   },
   "bridge-mount": {
    "2-rest": 0,
    "3-rest": 0,
-   "A-free": 0
+   "D-free": 0
   },
   "left-upright": {
    "2-rest": 0,
    "3-rest": 0,
-   "A-rest": 0
+   "D-rest": 0
   },
   "left-drive": {
    "2-rest": 0,
    "3-rest": 0,
-   "A-rest": 0
+   "D-rest": 0
   },
   "left-slope": {
    "2-rest": 0,
    "3-rest": 0,
-   "A-rest": 0,
-   "D-rest": 0
+   "D-rest": 0,
+   "A-rest": 0
   },
   "left-grey": {
    "2-rest": 0,
    "3-rest": 0,
-   "A-rest": 0,
-   "D-rest": 0
+   "D-rest": 0,
+   "A-rest": 0
   },
   "left-cover": {
    "2-rest": 0,
    "3-rest": 0,
-   "A-rest": 0,
-   "D-rest": 0
+   "D-rest": 0,
+   "A-rest": 0
   }
  },
  "closeViews": {

@@ -382,7 +382,7 @@ def render(folder, numbers):
                 offset = offsets[anchor] if anchor else np.zeros(3)
                 line = (np.array(plan['routes'][route]['points']) + offset).tolist()
                 colour = 907
-                if route in ('gyro', 'touch', '2-lift', '3-lift', 'A-free', 'A-rest', 'D-rest',
+                if route in ('gyro', 'touch', '2-lift', '3-lift', 'D-free', 'A-rest', 'D-rest',
                              '2-rest', '3-rest') and step['id'] not in ('seat-ev3', 'drive-ports'):
                     colour = {4: 908, 901: 909, 902: 910}[plan['routes'][route]['colour']]
                 options.setdefault('cables', []).append((line, colour))

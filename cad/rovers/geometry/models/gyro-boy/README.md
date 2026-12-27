@@ -38,15 +38,22 @@ connections. They show one way to leave a loop clear of the mechanisms.
 
 | Port | Device | Length |
 | --- | --- | --- |
-| A | Right large motor, ultrasonic side | 25 cm |
-| D | Left large motor, colour side | 25 cm |
+| A | Right large motor, yellow beam and colour sensor side | 25 cm |
+| D | Left large motor, gyro and ultrasonic side | 25 cm |
 | C | Medium motor driving the two shoulders | 50 cm |
-| 1 | Colour sensor on the left arm | 35 cm |
-| 2 | Gyro, socket up and rotation axis parallel to the wheel axles | 25 cm |
+| 1 | Colour sensor on the right arm | 35 cm |
+| 2 | Gyro on the left motor, socket up and arrows facing right | 25 cm |
 | 3 | Rear touch sensor | 25 cm |
-| 4 | Ultrasonic sensor on the right arm | 35 cm |
+| 4 | Ultrasonic sensor on the left arm | 35 cm |
 
 Directions use the robot's left and right as it faces forward. Keep B free.
+The yellow beam is on the robot's right and the gyro on its left, as on LEGO
+pages 43 and 45. The printed arrows face right, so the sensor turns about the
+wheel axle line. Turning it around would reverse the sign of its reading.
+This guide connects the left drive to D first, then the right drive to A.
+Keep the leads on their own sides.
+The historical step IDs with left and right in their names identify the
+subassemblies as viewed from the front. Use the directions above for wiring.
 Fit the rechargeable battery shown on page 78. AA cells and their cover
 change the mass distribution and need a separate balance check.
 

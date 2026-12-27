@@ -91,7 +91,7 @@ def path(points):
 
 def check_support(key, line, model):
     """Use the loose brick's own back plane before it moves onto the chassis."""
-    rests = {'A-rest': 183, 'D-rest': 184, '2-rest': 147, '3-rest': 147}
+    rests = {'D-rest': 183, 'A-rest': 184, '2-rest': 147, '3-rest': 147}
     loose = key in ('colour-free', 'range-free')
     if loose:
         # Screen upwards, battery on the table. Local Y points into the desk.
@@ -139,6 +139,16 @@ def check_sections(model):
 
 def check_cables(plan, model, frames):
     routes = plan['routes']
+    # The tread guide is forward (+Z) and up is -Y, so the robot's right is +X.
+    # Check both ends of each drive lead, including the loose stages.
+    for port, motor, side, jack in [('A', 73, 1, 57), ('D', 49, -1, -27)]:
+        start = [60 * side, -239, 57]
+        end = [jack, -487, -83]
+        if (routes[port]['points'][-1] != end
+                or any(routes[key]['points'][0] != start for key in routes
+                       if key == port or key.startswith(port + '-'))
+                or np.sign(model[motor][:, :, 0].mean()) != side):
+            raise ValueError(f'Check motor {motor} and port {port}')
     by_name = {frame.step['id']: frame for frame in frames}
     # Before the blue beam goes in, the leads rise through its future position.
     # Check these temporary holds against only the parts in place at each stage.
@@ -150,7 +160,7 @@ def check_cables(plan, model, frames):
     view = scene(model.values())
     brick = scene([model[205], model[283]])
     paths = {}
-    plugs = {'gyro': '2', 'touch': '3', 'A-free': 'A', '2-lift': '2', '3-lift': '3',
+    plugs = {'gyro': '2', 'touch': '3', 'D-free': 'D', '2-lift': '2', '3-lift': '3',
              '2-swing': '2', '3-swing': '3', 'colour-free': '1', 'range-free': '4'}
     staged = [p+'-rest' for p in 'AD2314']
     plugs.update({k: k[0] for k in staged})
@@ -165,7 +175,7 @@ def check_cables(plan, model, frames):
         if length > stock or gap <= 0 or bend <= RADIUS:
             raise ValueError(f'Check cable {key}')
     # Loose leads are held clear of each other before the final connections.
-    for stage in [['gyro', 'touch'], ['2-lift', '3-lift'], ['2-rest', '3-rest', 'A-free'],
+    for stage in [['gyro', 'touch'], ['2-lift', '3-lift'], ['2-rest', '3-rest', 'D-free'],
                   ['colour-free', 'range-free'],
                   staged, ['A', 'D', *staged[2:]], ['A', 'D', '2', '3', *staged[4:]],
                   ['A', 'D', '2', '3', '1', '4-rest'], list(LENGTHS)]:
@@ -195,7 +205,7 @@ def check_moves(by_name, model, paths):
             ('cross-mount', [('gyro', '2-lift'), ('touch', '3-lift')]),
             ('tread-hinge', [('2-lift', '2-swing'), ('3-lift', '3-swing')]),
             ('tread-hinge', [('2-swing', '2-rest'), ('3-swing', '3-rest')]),
-            ('bridge-mount', [('A-free', 'A-rest')])]:
+            ('bridge-mount', [('D-free', 'D-rest')])]:
         target = scene(model[k] for k in by_name[name].assembled)
         samples, gaps = [], []
         for start, end in moves:
@@ -221,14 +231,14 @@ def check_joins(plan, by_name, model, paths):
     lead travelling with a subassembly against the receiving parts and leads.
     """
     sensors = ['2-rest', '3-rest']
-    drives = ['A-rest', 'D-rest', *sensors]
+    drives = ['D-rest', 'A-rest', *sensors]
     rails = ['A', 'D', '2', '3', '1-rest', '4-rest']
     joins = {
         'mount-motor': ['gyro', 'touch'], 'cross-mount': ['gyro', 'touch'],
         **dict.fromkeys(('guide-mount', 'tread-front', 'tread-hinge'), ['2-lift', '3-lift']),
         **dict.fromkeys(('gear-mount', 'gear-pair', 'rear-mount', 'right-upright'), sensors),
-        'right-slope': [*sensors, 'A-free'], 'bridge-mount': [*sensors, 'A-free'],
-        'left-upright': [*sensors, 'A-rest'],
+        'right-slope': [*sensors, 'D-free'], 'bridge-mount': [*sensors, 'D-free'],
+        'left-upright': [*sensors, 'D-rest'],
         **dict.fromkeys(('left-slope', 'left-grey', 'left-cover'), drives),
         'seat-ev3': [*drives, '1-rest', '4-rest'],
         **dict.fromkeys(('right-rail', 'right-lower', 'right-cover'), rails),
@@ -292,7 +302,7 @@ def check_stance(model):
     # A full turn about each shoulder stays inside this cylinder. Compare its
     # bounding radius with the axle separation less the wheel swept radius.
     floor = points(range(1, 49))[:, 1].max()
-    for side, tyre, start in [('right', 61, 252), ('left', 85, 216)]:
+    for side, tyre, start in [('left', 61, 252), ('right', 85, 216)]:
         wheel = points(range(tyre-3, tyre+5))
         rim = points([tyre])
         radius = np.linalg.norm(wheel[:, 1:], axis=1).max()
