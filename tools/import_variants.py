@@ -39,6 +39,12 @@ for robot,(suffix,name,about,which,first,firstAbout) in V.items():
     variants[ID]=f'\n  name: {j(name)}\n  about: {j(about)}'
 rows(L/'needs.yml',needs); rows(L/'sets.yml',sets); rows(L/'variants.yml',variants)
 p=G/'status.yml'; s=p.read_text(encoding='utf8')
-a=re.search(r'(?ms)^design:.*?models: \[([^\]]*)\]',s); have=a[1].split(', ')
-s=s[:a.start(1)]+', '.join(have+[i for i in ids if i not in have])+s[a.end(1):]
+# Importing drawings supplies no review evidence. Even an existing variant needs a fresh check.
+def remove_imported(match):
+    return ', '.join(key for key in match[0].split(', ') if key not in ids)
+s=re.sub(r'(?<=  models: \[)[^\]\n]+', remove_imported, s)
+pending=re.search(r'(?m)^review-pending:\n  colour: red\n  text: .*\n  models: \[([^\]]*)\]',s)
+if not pending:
+    raise ValueError("Missing review-pending status")
+s=s[:pending.start(1)]+', '.join([*filter(None,pending[1].split(', ')),*ids])+s[pending.end(1):]
 p.write_text(s,encoding='utf8')
