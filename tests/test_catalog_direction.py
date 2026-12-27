@@ -9,10 +9,10 @@ from models import PROFILES, robot_for
 from motion import Drive
 from outcomes import Result
 from robot import brick_method
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 from tests.test_profiles import fixture, method_source, settings, snippet, types
-from ev3_lib.testing import run_both
+from ev3libs.testing import run_both
 
 
 class CatalogDirection(TestCase):

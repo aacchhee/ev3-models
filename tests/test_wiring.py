@@ -2,7 +2,7 @@
 from unittest import TestCase
 
 from ev3lessons import SumoWiring
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from models import robot_for
 from outcomes import Result
 from tests.test_models import moves

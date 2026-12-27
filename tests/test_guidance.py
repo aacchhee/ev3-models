@@ -13,7 +13,7 @@ from guidance import RED
 from outcomes import Result
 from readings import download_data
 from robot import brick_lesson, brick_method
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 
 

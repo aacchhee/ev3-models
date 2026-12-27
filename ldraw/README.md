@@ -13,7 +13,7 @@ The first command prints the verified archive path for drawing scripts. The seco
 
 ## Adding a part
 
-1. Run `python ldraw/library.py --full` to download the [official library](https://library.ldraw.org/library/updates/complete.zip) once. The downloader validates the pinned SHA-256 on every use. It caches the full ZIP in `$XDG_CACHE_HOME/ev3_models/2026-11/` or `~/.cache/ev3_models/2026-11/`.
+1. Run `python ldraw/library.py --full` to download the [official library](https://library.ldraw.org/library/updates/complete.zip) once. The downloader validates the pinned SHA-256 on every use. It caches the full ZIP in `$XDG_CACHE_HOME/ev3-models/2026-11/` or `~/.cache/ev3-models/2026-11/`.
 2. Add the part name, including its `.dat` extension, on a line in `ldraw/parts.txt`. Keep existing names for other robot folders. Parts designed for just one robot belong beside its model.
 3. Run `python ldraw/preserve.py`, then `python ldraw/check.py` with the affected CAD directories. Review the archive, checksum, credits and redrawn steps together.
 

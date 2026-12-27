@@ -6,7 +6,7 @@ from unittest.mock import patch
 from ev3lessons import Discovery
 from outcomes import Result
 from robot import Robot, brick_lesson, brick_method
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 
 

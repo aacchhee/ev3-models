@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 
-from ev3_lib.devices import DEVICE_TYPES as KINDS
+from ev3libs.devices import DEVICE_TYPES as KINDS
 
 from robot import Robot
 

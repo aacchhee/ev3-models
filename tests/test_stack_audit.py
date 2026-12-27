@@ -10,10 +10,10 @@ from motion import Drive
 from outcomes import MAGIC, Result
 from robot import Robot, brick_lesson, brick_method
 from runner import _InvalidResult, _monitor
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 from tests.test_profiles import method_source, snippet
-from ev3_lib.testing import ACTIVE, RUNNING, STOPPED, fake_brick, run_both
+from ev3libs.testing import ACTIVE, RUNNING, STOPPED, fake_brick, run_both
 
 
 class Direction(TestCase):

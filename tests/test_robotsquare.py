@@ -10,7 +10,7 @@ from examples.__main__ import main, replay
 from examples.catalog import DEMOS
 from outcomes import Result
 from robotsquare import BONUS_MODELS, El3ctricGuitar, Rac3r, Wack3m
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 
 

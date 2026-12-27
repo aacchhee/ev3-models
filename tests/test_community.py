@@ -12,8 +12,8 @@ from examples.__main__ import main, replay
 from inspect_brick import snapshot
 from models import COMMUNITY_PROFILES, Discovery, Enterprise, MODELS
 from outcomes import Result
-from ev3_lib.testing import simulate
-from ev3_lib.testing import INPUT_READS, MOTOR_READS, MOTORS, brick, sensor
+from ev3libs.testing import simulate
+from ev3libs.testing import INPUT_READS, MOTOR_READS, MOTORS, brick, sensor
 from tests.test_models import moves
 
 
@@ -42,7 +42,7 @@ class CommunityProfiles(unittest.TestCase):
             self.assertEqual([call.args[0] for call in device.send_direct_cmd.call_args_list],
                              [MOTOR_READS, INPUT_READS])
 
-    @patch("ev3_lib.transport.ev.EV3", side_effect=AssertionError("unexpected connection"))
+    @patch("ev3libs.transport.ev.EV3", side_effect=AssertionError("unexpected connection"))
     def test_community_cli_and_local_files(self, connection):
         with patch("sys.argv", ["examples", "community"]), redirect_stdout(StringIO()) as out:
             main()

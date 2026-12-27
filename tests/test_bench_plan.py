@@ -5,7 +5,7 @@ from unittest import TestCase
 
 from outcomes import Result
 from tests.bench_cases import CASES
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 
 
