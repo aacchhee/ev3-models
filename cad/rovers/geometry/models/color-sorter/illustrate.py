@@ -90,6 +90,9 @@ def render(directory, plan, rows, frames, chosen, cover):
             left = [parts[i] for i in spec['draw'] if i not in range(25,29)]
             details.sample(file, parts, number, spec, left)
         elif groups:
+            if key == 'front-bridge-seat':
+                # The full seated conveyor appears below the two working views.
+                opts.update(W=1760, H=820, overview=False)
             draw.auto(file, number, old, groups, spec['eye'], hand=spec.get('arrows', []),
                       whole=spec.get('whole', False), **opts)
         else:

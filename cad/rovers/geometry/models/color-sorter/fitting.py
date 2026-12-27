@@ -26,7 +26,7 @@ STUDS = {
 ARROWS = {'motor-side-close':2, 'return-side-close':2, 'rear-leg-seat':2,
           'return-foot-seat':2, 'parallel':2, 'white-brace':2, 'crank-sides':4, 'bumper-243':2,
           'bumper-248':2, 'bumper-seat-243':2, 'bumper-seat-248':2,
-          'chute-seat':1, 'lower-close':5}
+          'chute-seat':1, 'lower-close':5, 'front-bridge-seat':8}
 
 
 def joints(base, ids, key, parts):

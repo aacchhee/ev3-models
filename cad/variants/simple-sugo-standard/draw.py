@@ -501,7 +501,7 @@ def inset(im, pic, busy, size=None):
     return False
 
 
-def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=False, full_inset=False, **kw):
+def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=False, full_inset=False, overview=True, **kw):
     """groups: list of (list of (part,colour,matrix), offset). Arrows and direction check come from pull.py.
     view: check that all holes and new parts can be seen, change the camera or add a second view if not. view=False: only report. whole: the groups are units built before, their inner parts may be hidden."""
     rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()] for p, c, m in old]
@@ -606,7 +606,7 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
         import os
 
         os.remove(f)
-    if near:
+    if near and overview:
         pic = straight(
             [(p, c, m, False) for p, c, m in old] + [(p, c, m, True) for p, c, m in moved], eye, 400, 330
         )
