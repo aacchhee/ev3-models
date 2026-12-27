@@ -6,7 +6,7 @@ Illustrated
 
 [Build notes](../../cad/bonus/geometry/models/plott3r/BUILD.md)
 
-Source · [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf)
+Source · [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) · [YouTube](https://www.youtube.com/watch?v=ixobQ1VvOUk)
 
 [Python profiles](profile.json) · `plott3r`
 

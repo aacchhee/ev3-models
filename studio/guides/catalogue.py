@@ -79,6 +79,12 @@ def catalogue():
             continue
         if spec["api"] != [p["id"] for p in entry["profiles"]]:
             raise ValueError(f"Check API profile IDs in {record}")
+        if "youtube" in spec:
+            link = spec["youtube"]
+            if entry["kind"] == "video" or not isinstance(link, str) or not re.fullmatch(
+                    r"https://www\.youtube\.com/watch\?v=[a-zA-Z0-9_-]{11}", link):
+                raise ValueError(f"Check the YouTube link in {record}")
+            entry["youtube"] = link
         for profile in entry["profiles"]:
             cls = robot_for(profile["id"])
             if cls.chassis == "differential":

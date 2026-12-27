@@ -6,7 +6,7 @@ Illustrated
 
 [Build notes](../../cad/lessons/geometry/models/track3r/BUILD.md)
 
-Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf)
+Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=gxCQ3Chke2U)
 
 [Python profiles](profile.json) · `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner`
 
