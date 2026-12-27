@@ -26,9 +26,14 @@ GYRO_BOY = MappingProxyType(dict(left="D", right="A", arms="C", color=1, gyro=2,
 
 
 class _EducationMotors:
-    def _remember_angle(self, port, name):
+    def _remember_angle(self, port, name, reach):
         self._record(Assign(name, self._motor_angle(port), f"Remember motor {port} angle"))
-        return Expr("var", name)
+        # Check the highest planned reading before either motor moves.
+        # The lesson VM faults if the sum leaves its signed integer range.
+        start = Expr("var", name)
+        end = Expr("+", args=(start, reach))
+        self._record(Assign("axis.endpoint", end, f"Check motor {port} range"))
+        return start
 
     def _check_angle(self, port, start, offset):
         travelled = Expr("-", args=(self._motor_angle(port), start))
@@ -96,7 +101,7 @@ class DrivingBase(_EducationMotors, TwoWheelVehicle):
         if type(degrees) is not int or not 1 <= degrees <= 45:
             raise ValueError("lift from level by 1 to 45 whole degrees")
         port = self.roles["lift"]
-        start = self._remember_angle(port, "lift.start")
+        start = self._remember_angle(port, "lift.start", Expr("int", degrees))
         self.motor(port, degrees=degrees, speed=15)
         self._check_angle(port, start, Expr("int", degrees))
         self.wait(0.3)
@@ -173,11 +178,12 @@ class ColorSorter(_EducationMotors, Mechanism):
     def _sort(self, position, limit):
         self._check_index(True)
         feeder, belt = self.roles["feeder"], self.roles["conveyor"]
-        start = self._remember_angle(belt, "belt.start")
+        start = self._remember_angle(belt, "belt.start", position)
+        feeder_start = self._remember_angle(feeder, "feeder.start", Expr("int", 180))
         self.motor(belt, degrees=position, speed=20)
         self._check_angle(belt, start, position)
         self._check_index(False)
-        feeder_start = self._remember_angle(feeder, "feeder.start")
+        self._check_angle(feeder, feeder_start, Expr("int", 0))
         self.motor(feeder, degrees=180, speed=20)
         self._check_angle(feeder, feeder_start, Expr("int", 180))
         self.motor(feeder, degrees=180, speed=-20)

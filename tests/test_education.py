@@ -104,6 +104,19 @@ class Education(unittest.TestCase):
                 self.assertIn(("stop", 0, 8, 0), events)
                 self.assertNotIn(("show", "Complete", 0), events)
 
+    def test_encoder_range_before_any_motion(self):
+        lift = robot_for("driving-base", roles={"lift": "D"})
+        sorter = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4))
+        for cls, cmd, port, reach in ((lift, "r.lift()", "D", 45),
+                                      (sorter, "r.sort_bin(4)", "C", 450),
+                                      (sorter, "r.sort_bin(4)", "B", 180)):
+            with self.subTest(port=port):
+                feedback = encoder_counts(((0, port, 32768 - reach),))
+                events, status, _ = simulate(snippet(cls, [cmd]), counts=feedback,
+                                             motor_types=types(cls.profile), inputs={4: (16, [100])})
+                self.assertEqual(status[-1], Result.MATH)
+                self.assertEqual(moves(events), [])
+
     def test_compiled_ports_require_the_fitted_motor_sizes(self):
         base = robot_for("driving-base", roles={"left": "A", "right": "D"})
         lesson = snippet(base, ["r.drive_turn(90)"])

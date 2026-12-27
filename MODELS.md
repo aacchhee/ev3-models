@@ -103,6 +103,9 @@ The [five lessons](examples/core.py) use these starting assumptions.
   for a one-degree difference. No physical tolerance is established.
   The encoder measures shaft rotation. Inspect the linkage and belt
   for slipping and check the actual end positions separately.
+  The starting angle and full stroke must fit within ±32767°. An out-of-range
+  reading or target ends the run. After checking the resting position by hand,
+  you can set a software zero with `reset_motor_angle` before the sequence.
 - **[Gyro Boy](https://pybricks.com/ev3-micropython/examples/gyro_boy.html).**
   Use the support stand. The sensor lesson logs angular rate, color,
   distance and a command every half second. Red or no echo requests
