@@ -50,6 +50,15 @@ def fitted(drawer, library, rows, moving=None):
         # 32054 bush, never the reverse.
         if rows[j][0] == '4519':
             continue
+        # The horizontal pair on this drive is at local Y = ±20. The
+        # pin bore in 54725 runs from 12 to 28. Its two recessed mouths
+        # open at 10 and 30, where the wheel pins meet the motor hub.
+        if rows[j][0] == '95658':
+            a, b = socket
+            local = np.reshape(rows[j][3], (3, 3)).T @ ((a + b) / 2 - rows[j][2])
+            if np.allclose(abs(local), (20, 20, 0)):
+                lip = 2 * (b - a) / np.linalg.norm(b - a)
+                socket = a - lip, b + lip
         # The 45590 through-hole primitive extends 20 LDU beyond the rubber.
         if rows[j][0] == '45590':
             a, b = socket
@@ -70,6 +79,42 @@ def placement(line):
 def window(spec, eye):
     centre = (draw.camera(eye) @ spec['centre'])[:2]
     return centre - spec['span'], centre + spec['span']
+
+
+def wheel(dest, n, prior, groups, eye, spec, W, H, **options):
+    """Show the socket mouths in front and all three tips from below."""
+    (unit, offset), = groups
+    moving = [(*piece, np.asarray(offset)) for piece in unit]
+    rows = [[p, c, m[:3, 3], m[:3, :3]] for p, c, m in prior + unit]
+    shifts = np.zeros((len(rows), 3))
+    shifts[len(prior):] = offset
+    path = [(range(len(prior), len(rows)), offset)]
+    _, arrows = draw._p.pull(g.lib, rows, path)
+    rings = draw.marks(rows, shifts)
+    tips = draw.tips(draw._p.joints(g.lib, rows), shifts, range(len(rows)))
+    triangles = [g.placed(draw.coloured(p + '.dat')[0], g.shift(*s) @ m)
+                 for (p, _, m), s in zip(prior + unit, shifts)]
+    sight = draw.Sight(triangles, [], rings, tips=tips)
+    other = spec['pinView']
+    if len(tips) != 3 or len(arrows) != 3 or sight.look(eye)[0] or sight.look(other)[1]:
+        raise ValueError(f'Check wheel sockets and tips at step {n}')
+    # Leave the circular marks and the central cross clear of arrowheads.
+    arrows = [(a, b - spec['arrowGap'] * (b - a) / np.linalg.norm(b - a))
+              for a, b in np.asarray(arrows)]
+    image = Image.new('RGB', (W, H), 'white')
+    main = draw.step(dest, n, prior, moving, eye, arrows=arrows, rings=rings,
+                     W=W-580, H=H, **options)
+    image.paste(main)
+    ends = (np.array(arrows).reshape(-1, 3) @ draw.camera(other).T)[:, :2]
+    focus = (ends.min(0)-60, ends.max(0)+60)
+    side = draw.step(dest, None, prior, moving, other, arrows=arrows, rings=rings,
+                     boxparts=[], W=552, H=500, focus=focus)
+    y = (H-side.height)//2
+    image.paste(side, (W-576, y))
+    ImageDraw.Draw(image).rounded_rectangle((W-580, y-4, W-20, y+504), 14,
+                                           outline=(120, 200, 165), width=4)
+    draw.REPORT[n] = ('3 hub sockets visible, 3 pin and axle tips visible',)
+    return image
 
 
 def section(spec, parts, dest, plan):
@@ -333,7 +378,9 @@ def render(folder, numbers):
         if step['id'] in plan['localJoints']:
             moving = range(len(prior), len(prior) + len(step['join']))
         draw._p.joints = partial(fitted, joints, moving=moving)
-        if step['id'] == 'touch':
+        if spec and spec.get('hub'):
+            picture = wheel(dest, n, prior, groups, step['eye'], spec, **options)
+        elif step['id'] == 'touch':
             # Mark the bore that the axle will cross after the tabs align.
             # Its seated centre comes from the axle in the following step.
             centre = parts[spec['alignWith']][2][:3, 3]

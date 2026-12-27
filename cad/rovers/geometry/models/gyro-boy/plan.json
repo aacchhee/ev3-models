@@ -2366,6 +2366,8 @@
     65
    ],
    "hub": -1,
+   "arrowGap": 16,
+   "pinView": [-0.17, 1, 0.55],
    "flip": true
   },
   "left-disc": {
@@ -2396,7 +2398,9 @@
     88,
     89
    ],
-   "hub": 1
+   "hub": 1,
+   "arrowGap": 16,
+   "pinView": [0.17, 1, 0.55]
   },
   "motor-hub": {
    "type": "axle",
