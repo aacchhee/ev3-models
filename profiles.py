@@ -209,7 +209,27 @@ def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_widt
         if unknown:
             raise ValueError(f"unknown role for {model.name}: {', '.join(sorted(unknown))}")
         ports = {model.roles[role]: socket for role, socket in roles.items()}
-    if wiring is not None:
+    if model.lesson == "simple-sugo-standard":
+        from ev3lessons import STANDARD_SUGO, SumoWiring, sumo_class
+
+        if wiring is not None:
+            if ports is not None or not isinstance(wiring, SumoWiring) or wiring.ultrasonic is None:
+                raise ValueError("use a Standard layout with a range sensor or a port map")
+            optional = (wiring.flag_motor or "") + (str(wiring.second_edge) if wiring.second_edge else "")
+            model = replace(model, robot=sumo_class(wiring, standard=True), wiring=wiring.devices(), optional=optional)
+        else:
+            # The reference profile includes the optional sockets. Start with
+            # the base and expose each accessory only when explicitly mapped.
+            ports = dict(ports) if ports is not None else {}
+            for socket in model.optional:
+                if socket not in ports and not (socket.isdigit() and int(socket) in ports):
+                    ports[socket] = None
+            enabled, _ = _wiring(model, ports)
+            layout = replace(STANDARD_SUGO,
+                             second_edge=STANDARD_SUGO.second_edge if str(STANDARD_SUGO.second_edge) in enabled else None,
+                             flag_motor=STANDARD_SUGO.flag_motor if STANDARD_SUGO.flag_motor in enabled else None)
+            model = replace(model, robot=sumo_class(layout, standard=True))
+    elif wiring is not None:
         from ev3lessons import sumo_class
         if model.lesson != "simple-sugo" or ports is not None:
             raise ValueError("choose either a Simple SuGO wiring layout or a port map")
@@ -255,7 +275,12 @@ def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_widt
     base.append(original)
 
     demo = DEMOS[model.lesson].lesson
-    if model.lesson == "simple-sugo":
+    # Order paired sensors by physical side, independently of socket numbers.
+    if model.lesson == "triple-torque":
+        sensors = MappingProxyType({**sensors, "color": (original.wiring.left_edge, original.wiring.right_edge)})
+    if model.lesson == "simple-sugo-standard" and original.wiring.second_edge is not None:
+        sensors = MappingProxyType({**sensors, "color": (original.wiring.edge_sensor, original.wiring.second_edge)})
+    if model.lesson in ("simple-sugo", "simple-sugo-standard", "triple-torque"):
         mission = original.mission
     else:
         mission = wheel_method(demo.__wrapped__)

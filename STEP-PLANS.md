@@ -6,7 +6,7 @@ Use this format for every new guide we draw. Convert an existing guide when revi
 
 ## Find the source
 
-Start at [the inventory](MODEL-INVENTORY.md) and follow the robot's CAD link. Store the plan beside its placements. See the [Simple SuGO Standard example](https://github.com/aacchhee/ev3-models/tree/development/cad/variants/simple-sugo-standard) on development. The original Simple SuGO is a separate guide.
+Start at [the inventory](MODEL-INVENTORY.md) and follow the robot's CAD link. Store the plan beside its placements. See the [Simple SuGO Standard example](cad/variants/simple-sugo-standard). The original Simple SuGO is a separate guide.
 
 | File | What to edit |
 | --- | --- |

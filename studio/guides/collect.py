@@ -17,6 +17,8 @@ MAGIC = b"EV3BOOK1"
 def publications():
     for entry in json.loads((HERE / "catalogue.json").read_text(encoding="utf-8")):
         key = entry["id"]
+        if key == "simple-sugo-standard":  # Its own drawings share the original PDF source.
+            continue
         yield key, entry["url"] if entry["kind"] == "pages" else None
         for name, url in entry.get("modules", {}).items():
             yield key + "/" + name, url

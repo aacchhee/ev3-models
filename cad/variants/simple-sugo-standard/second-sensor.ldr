@@ -1,0 +1,19 @@
+0 Simple SuGO, optional second colour sensor
+0 Name: second-sensor.ldr
+0 Author: Brick Studio, after Phil Malone / GEARS
+0 Original Simple SuGo (c) GEARS, Inc. (c) 2020 EV3Lessons.com. Redrawn by Brick Studio.
+0 https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf
+0 CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 +Z front, +Y down
+0 !BRICKSTUDIO ID 133
+1 1 120 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+0 !BRICKSTUDIO ID 134
+1 0 110 0 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 135
+1 4 120 60 140 0 1 0 0 0 -1 -1 0 0 32140.dat
+0 !BRICKSTUDIO ID 136
+1 0 130 40 140 1 0 0 0 1 0 0 0 1 2780.dat
+0 !BRICKSTUDIO ID 137
+1 15 140 60 140 -1 0 0 0 0 -1 0 -1 0 95650.dat
+0 !BRICKSTUDIO ID 138
+1 4 130 60 140 1 0 0 0 1 0 0 0 1 32062.dat

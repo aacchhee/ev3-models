@@ -1,18 +1,21 @@
+  credit: ["Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Redrawn by Brick Studio with ball, wheel retainers and a spacer option · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0", "Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio med kule, hjullåser og avstandsstykke som valg · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0", "Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Перерисовано Brick Studio с добавлением шарика, фиксаторов колёс и варианта с проставкой · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0", "Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio mit Kugel, Radsicherung und Abstandhalter als Alternative · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0"]
+  license: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  pages: 1
   chapters:
     - title: ["Middle motor and ball", "Midtmotor og kule", "Центральный мотор и шар", "Motor in der Mitte und Kugel"]
       steps:
         - plate: compact-bot-step-01
           tray: 95658-15:1 87083-72:1
           hint: fromFront mirrored added rings
-          text: ["Use 3 large motors in total.\nThis one goes in the middle, with its red hub at the front.\nPush a 4-long axle with a stop through the hub from the right. Left and right are the robot's own, seen from behind.", "Bruk 3 store motorer i alt.\nDenne skal stå i midten, med det røde navet foran.\nSkyv en aksling med lengde 4 og stoppkant gjennom navet fra høyre. Høyre og venstre er robotens egne, sett bakfra.", "Всего нужно 3 больших мотора.\nЭтот стоит посередине, красной ступицей вперёд.\nПроденьте через ступицу справа ось длиной 4 с упором. Лево и право указаны для самого робота, если смотреть сзади.", "Insgesamt brauchst du 3 große Motoren.\nDieser kommt in die Mitte, die rote Nabe zeigt nach vorn.\nSchiebe von rechts eine 4er-Achse mit Anschlag durch die Nabe. Links und rechts gelten vom Roboter aus, von hinten gesehen."]
+          text: ["Use 3 large motors in total.\nThe red hub marks the front and faces you.\nInsert the 4L stop axle from the robot’s right.", "Bruk 3 store motorer i alt.\nDet røde navet viser hvor fronten er og vender mot deg.\nSkyv inn 4L-akslingen med stoppkant fra robotens høyre side.", "Всего нужно 3 больших мотора.\nКрасная ступица спереди, она обращена к вам.\nВставьте ось 4L с упором с правой стороны робота.", "Insgesamt brauchst du 3 große Motoren.\nDie rote Nabe ist vorn und zeigt zu dir.\nSchiebe die 4L-Achse mit Anschlag von der rechten Roboterseite ein."]
         - plate: compact-bot-step-02
           tray: 2780-0:2
           hint: fromFront
           text: ["Push two black pins into the holes in front of the axle and behind it.", "Skyv to svarte pinner inn i hullene foran og bak akslingen.", "Вставьте два чёрных штифта в отверстия перед осью и за ней.", "Stecke zwei schwarze Stifte in die Löcher vor und hinter der Achse."]
         - plate: compact-bot-step-03
           tray: 32523-0:1
-          hint: fromFront mirrored
-          text: ["Press the black 3-hole beam onto the two pins.\nIt covers the stop, so the axle cannot slide out.\nA short end of the axle sticks out on the left. A tool of your own can go there later.", "Trykk den svarte bjelken med 3 hull på de to pinnene.\nDen dekker stoppkanten, så akslingen ikke kan gli ut.\nEn kort ende av akslingen stikker ut på venstre side. Der kan du sette ditt eget redskap senere.", "Наденьте чёрную балку на 3 отверстия на два штифта.\nОна закрывает упор, и ось не сможет выскользнуть.\nСлева торчит короткий конец оси. Позже туда можно надеть свой инструмент.", "Drücke den schwarzen Balken mit 3 Löchern auf die zwei Stifte.\nEr verdeckt den Anschlag, so kann die Achse nicht herausrutschen.\nLinks steht ein kurzes Ende der Achse heraus. Dort passt später dein eigenes Werkzeug hin."]
+          hint: fromFront
+          text: ["Press the black 3-hole beam onto the two pins.\nIt covers the stop, so the axle cannot slide out.", "Trykk den svarte bjelken med 3 hull på de to pinnene.\nDen dekker stoppkanten, så akslingen ikke kan gli ut.", "Наденьте чёрную балку на 3 отверстия на два штифта.\nОна закрывает упор, и ось не сможет выскользнуть.", "Drücke den schwarzen Balken mit 3 Löchern auf die zwei Stifte.\nEr verdeckt den Anschlag, so kann die Achse nicht herausrutschen."]
         - plate: compact-bot-step-04
           tray: 42003-72:1 6558-1:1
           hint: moduleView
@@ -20,7 +23,7 @@
         - plate: compact-bot-step-05
           tray: 42003-72:1
           hint: fromFront mirrored
-          text: ["From the right, push the pin through the front hole of the bracket on top of the motor.\nPress the second block on from the left.", "Skyv pinnen fra høyre gjennom det fremre hullet i braketten oppå motoren.\nTrykk den andre blokken på fra venstre.", "Проденьте штифт справа через переднее отверстие кронштейна сверху на моторе.\nСлева наденьте второй блок.", "Schiebe den Stift von rechts durch das vordere Loch der Halterung oben am Motor.\nDrücke von links den zweiten Block auf."]
+          text: ["From the robot’s right, push the pin through the front hole of the top bracket.\nFit the second block from the robot’s left.", "Skyv pinnen fra robotens høyre side gjennom det fremre hullet i den øvre braketten.\nTrykk den andre blokken på fra robotens venstre side.", "С правой стороны робота вставьте штифт в переднее отверстие верхнего кронштейна.\nНаденьте второй блок с левой стороны робота.", "Schiebe den Stift von der rechten Roboterseite durch das vordere Loch der oberen Halterung.\nDrücke den zweiten Block von der linken Roboterseite auf."]
         - plate: compact-bot-step-06
           tray: 4519-71:1
           hint: fromFront
@@ -28,7 +31,7 @@
         - plate: compact-bot-step-07
           tray: 41239-71:2 55013-72:2
           hint: moduleView
-          text: ["Make two of these long beams.\nPush an 8-long axle with a stop through the end hole of a grey 13-hole beam until the stop meets the beam.", "Lag to slike lange bjelker.\nSkyv en aksling med lengde 8 og stoppkant gjennom endehullet i en grå bjelke med 13 hull til stoppkanten møter bjelken.", "Соберите две такие длинные балки.\nПроденьте ось длиной 8 с упором через крайнее отверстие серой балки на 13 отверстий, пока упор не коснётся балки.", "Baue zwei solche langen Balken.\nSchiebe eine 8er-Achse mit Anschlag durch das Endloch eines grauen Balkens mit 13 Löchern, bis der Anschlag am Balken anliegt."]
+          text: ["Build two long rails on the table.\nPush an 8-long axle with a stop through the end hole of a grey 13-hole beam until the stop meets the beam.", "Bygg to lange bjelker på bordet.\nSkyv en aksling med lengde 8 og stoppkant gjennom endehullet i en grå bjelke med 13 hull til stoppkanten møter bjelken.", "Соберите на столе две длинные направляющие.\nПроденьте ось длиной 8 с упором через крайнее отверстие серой балки на 13 отверстий, пока упор не коснётся балки.", "Baue auf dem Tisch zwei lange Träger.\nSchiebe eine 8er-Achse mit Anschlag durch das Endloch eines grauen Balkens mit 13 Löchern, bis der Anschlag am Balken anliegt."]
         - plate: compact-bot-step-08
           tray: 2780-0:4
           hint: moduleView
@@ -38,199 +41,214 @@
           hint: moduleView
           text: ["Now the other side of both beams, where the stops are.\nCount from the axle again.\nPush four black pins into each beam, in holes 3, 5, 11 and 13.", "Så den andre siden av begge bjelkene, der stoppkantene er.\nTell fra akslingen igjen.\nSkyv fire svarte pinner inn i hver bjelke, i hull 3, 5, 11 og 13.", "Теперь другая сторона обеих балок, где находятся упоры.\nСнова считайте от оси.\nВ каждую балку вставьте четыре чёрных штифта: в отверстия 3, 5, 11 и 13.", "Nun die andere Seite beider Balken, auf der die Anschläge sitzen.\nZähle wieder von der Achse aus.\nStecke in jeden Balken vier schwarze Stifte, in die Löcher 3, 5, 11 und 13."]
         - plate: compact-bot-step-10
-          hint: fromBehind
-          text: ["Take one of the two long beams. Its axle is at the front and points to the right.\nPress it onto the right side of the middle motor.\nThe pins in holes 3 and 5 go into the outer two holes of the bracket under the motor.", "Ta en av de to lange bjelkene. Akslingen skal være foran og peke mot høyre.\nTrykk den på høyre side av midtmotoren.\nPinnene i hull 3 og 5 går inn i de to ytterste hullene i braketten under motoren.", "Возьмите одну из двух длинных балок. Её ось должна быть спереди и смотреть вправо.\nПрижмите её справа к центральному мотору.\nШтифты в отверстиях 3 и 5 входят в два крайних отверстия кронштейна под мотором.", "Nimm einen der zwei langen Balken. Seine Achse ist vorn und zeigt nach rechts.\nDrücke ihn rechts an den Motor in der Mitte.\nDie Stifte in den Löchern 3 und 5 kommen in die zwei äußeren Löcher der Halterung unter dem Motor."]
+          hint: fromBehind secondBehind
+          text: ["Point one rail’s axle to the right at the front.\nPress the rail against the middle motor’s right side.\nPins 3 and 5 enter the outer holes of the lower bracket.", "La akslingen på én bjelke peke mot høyre foran.\nTrykk bjelken mot høyre side av midtmotoren.\nPinnene 3 og 5 går i de ytterste hullene på den nedre braketten.", "Спереди направьте ось одной балки вправо.\nПрижмите балку к центральному мотору справа.\nШтифты 3 и 5 входят в крайние отверстия нижнего крепления.", "Die Achse eines Trägers zeigt vorn nach rechts.\nDrücke den Träger rechts an den Motor in der Mitte.\nStifte 3 und 5 kommen in die äußeren Löcher der unteren Halterung."]
         - plate: compact-bot-step-11
           tray: 32524-71:1 6558-1:2
           hint: moduleView
-          text: ["Push the short ends of two long blue pins into a grey 7-hole beam, in holes 1 and 3 from the rear end.", "Skyv de korte endene av to lange blå pinner inn i en grå bjelke med 7 hull, i hull 1 og 3 fra den bakre enden.", "Вставьте короткие концы двух длинных синих штифтов в серую балку на 7 отверстий: в отверстия 1 и 3 от заднего конца.", "Stecke die kurzen Enden von zwei langen blauen Stiften in einen grauen Balken mit 7 Löchern, in die Löcher 1 und 3 vom hinteren Ende aus."]
+          text: ["Build the ball holder separately on the table.\nCount from the rear of a grey 7-hole beam.\nPush the short ends of two long blue pins into holes 1 and 3.", "Bygg kuleholderen for seg på bordet.\nTell bakfra på en grå bjelke med 7 hull.\nSett de korte endene av to lange blå pinner i hull 1 og 3.", "Отдельно соберите на столе держатель шара.\nСчитайте сзади на серой балке с 7 отверстиями.\nВставьте короткие концы двух длинных синих штифтов в отверстия 1 и 3.", "Baue den Kugelhalter separat auf dem Tisch.\nZähle am grauen Balken mit 7 Löchern von hinten.\nStecke die kurzen Enden zweier langer blauer Stifte in die Löcher 1 und 3."]
         - plate: compact-bot-step-12
-          tray: 92911-72:1 32524-71:1
+          tray: 92911-72:1
           hint: moduleView
-          text: ["Slide the dark grey ball socket onto the pins, with the open cup down.\nPress a second 7-hole beam onto the blue pins from the other side.", "Skyv den mørkegrå kuleskålen inn på pinnene, med åpningen ned.\nTrykk en bjelke til med 7 hull på de blå pinnene fra den andre siden.", "Наденьте на штифты тёмно-серое гнездо для шара открытой чашей вниз.\nС другой стороны наденьте на синие штифты вторую балку на 7 отверстий.", "Schiebe die dunkelgraue Kugelaufnahme auf die Stifte, die offene Schale zeigt nach unten.\nDrücke von der anderen Seite einen zweiten Balken mit 7 Löchern auf die blauen Stifte."]
+          text: ["Slide the dark grey ball socket onto the pins, with the open cup down.", "Skyv den mørkegrå kuleskålen inn på pinnene, med åpningen ned.", "Наденьте на штифты тёмно-серое гнездо для шара открытой чашей вниз.", "Schiebe die dunkelgraue Kugelaufnahme auf die Stifte, die offene Schale zeigt nach unten."]
         - plate: compact-bot-step-13
+          tray: 32524-71:1
+          hint: moduleView
+          text: ["Press a second 7-hole beam onto the blue pins from the other side.", "Trykk en bjelke til med 7 hull på de blå pinnene fra den andre siden.", "С другой стороны наденьте на синие штифты вторую балку на 7 отверстий.", "Drücke von der anderen Seite einen zweiten Balken mit 7 Löchern auf die blauen Stifte."]
+        - plate: compact-bot-step-14
           tray: 99948-494:1
           hint: moduleView
           text: ["Press the steel ball from the set into the cup from below until it snaps in.\nIt must roll freely.", "Trykk stålkulen fra settet inn i skålen nedenfra til den smekker på plass.\nDen må rulle fritt.", "Вставьте в чашу снизу стальной шар из набора до щелчка.\nОн должен свободно катиться.", "Drücke die Stahlkugel aus dem Set von unten in die Schale, bis sie einrastet.\nSie muss frei rollen."]
-        - plate: compact-bot-step-14
-          hint: fromBehind
-          text: ["Press the ball holder from the left onto the two rear pins of the long beam.\nThey go into the first and third hole from the front.\nThe ball sits at the very back.", "Trykk kuleholderen fra venstre på de to bakerste pinnene på den lange bjelken.\nDe går inn i det første og det tredje hullet forfra.\nKulen sitter helt bak.", "Наденьте держатель шара слева на два задних штифта длинной балки.\nОни входят в первое и третье отверстия, считая спереди.\nШар находится в самом конце сзади.", "Drücke den Kugelhalter von links auf die zwei hinteren Stifte des langen Balkens.\nSie kommen in das erste und dritte Loch von vorn.\nDie Kugel sitzt ganz hinten."]
         - plate: compact-bot-step-15
           hint: fromBehind
+          text: ["Press the ball holder from the left onto the two rear pins of the long beam.\nThey go into the first and third hole from the front.\nThe ball sits at the very back.", "Trykk kuleholderen fra venstre på de to bakerste pinnene på den lange bjelken.\nDe går inn i det første og det tredje hullet forfra.\nKulen sitter helt bak.", "Наденьте держатель шара слева на два задних штифта длинной балки.\nОни входят в первое и третье отверстия, считая спереди.\nШар находится в самом конце сзади.", "Drücke den Kugelhalter von links auf die zwei hinteren Stifte des langen Balkens.\nSie kommen in das erste und dritte Loch von vorn.\nDie Kugel sitzt ganz hinten."]
+        - plate: compact-bot-step-16
+          hint: fromBehind secondBehind
           text: ["Press the second long beam on from the left, with its axle pointing to the left.\nFour pins go in at the same time: two into the motor bracket and two into the ball holder.\nPress until no gaps are left.", "Trykk den andre lange bjelken på fra venstre, med akslingen pekende mot venstre.\nFire pinner går inn samtidig: to i braketten på motoren og to i kuleholderen.\nTrykk til det ikke er noen spalter igjen.", "Слева прижмите вторую длинную балку, её ось смотрит влево.\nЧетыре штифта входят одновременно: два в кронштейн мотора и два в держатель шара.\nПрижимайте, пока не исчезнут зазоры.", "Drücke den zweiten langen Balken von links an, seine Achse zeigt nach links.\nVier Stifte gehen gleichzeitig hinein: zwei in die Motorhalterung und zwei in den Kugelhalter.\nDrücke, bis keine Spalte mehr zu sehen ist."]
     - title: ["The two drive motors", "De to drivmotorene", "Два приводных мотора", "Die zwei Antriebsmotoren"]
       steps:
-        - plate: compact-bot-step-16
+        - plate: compact-bot-step-17
           tray: 40490-71:2 2780-0:8
           hint: moduleView
-          text: ["Make two of these top beams.\nPush four black pins into one side of a grey 9-hole beam, in holes 1, 2, 6 and 8 from the front.", "Lag to slike bjelker til oversiden.\nSkyv fire svarte pinner inn på den ene siden av en grå bjelke med 9 hull, i hull 1, 2, 6 og 8 forfra.", "Соберите две такие верхние балки.\nВставьте четыре чёрных штифта с одной стороны серой балки на 9 отверстий: в отверстия 1, 2, 6 и 8, считая спереди.", "Baue zwei solche obere Balken.\nStecke auf einer Seite eines grauen Balkens mit 9 Löchern vier schwarze Stifte in die Löcher 1, 2, 6 und 8 von vorn."]
-        - plate: compact-bot-step-17
+          text: ["Build two top beams on the table.\nPush four black pins into one side of a grey 9-hole beam, in holes 1, 2, 6 and 8 from the front.", "Bygg to toppbjelker på bordet.\nSkyv fire svarte pinner inn på den ene siden av en grå bjelke med 9 hull, i hull 1, 2, 6 og 8 forfra.", "Соберите на столе две верхние балки.\nВставьте четыре чёрных штифта с одной стороны серой балки на 9 отверстий: в отверстия 1, 2, 6 и 8, считая спереди.", "Baue auf dem Tisch zwei obere Balken.\nStecke auf einer Seite eines grauen Balkens mit 9 Löchern vier schwarze Stifte in die Löcher 1, 2, 6 und 8 von vorn."]
+        - plate: compact-bot-step-18
           tray: 42003-72:2
           hint: moduleView
           text: ["Lay them side by side with the pins pointing outwards.\nPress a dark grey cross block onto the two front pins of each beam.\nIts upright cross hole sticks out in front.", "Legg dem ved siden av hverandre med pinnene utover.\nTrykk en mørkegrå kryssblokk på de to fremste pinnene på hver bjelke.\nDet loddrette krysshullet stikker ut foran.", "Положите их рядом штифтами наружу.\nНа два передних штифта каждой балки наденьте тёмно-серый крестовый блок.\nЕго вертикальное крестовое отверстие выступает вперёд.", "Lege beide nebeneinander, die Stifte zeigen nach außen.\nDrücke auf die zwei vorderen Stifte jedes Balkens einen dunkelgrauen Kreuzblock.\nSein senkrechtes Kreuzloch steht vorn heraus."]
-        - plate: compact-bot-step-18
+        - plate: compact-bot-step-19
           tray: 95658-15:2
           hint: moduleView
           text: ["Press a large motor onto the other two pins of each beam.\nThey go into the outer two holes of the bracket on top of the motor.\nThe red hubs point forwards and the grey beams are on the inner sides.", "Trykk en stor motor på de to andre pinnene på hver bjelke.\nDe går inn i de to ytterste hullene i braketten oppå motoren.\nDe røde navene peker forover, og de grå bjelkene er på innsiden.", "На два других штифта каждой балки наденьте большой мотор.\nШтифты входят в два крайних отверстия кронштейна сверху на моторе.\nКрасные ступицы смотрят вперёд, серые балки находятся с внутренней стороны.", "Drücke auf die zwei anderen Stifte jedes Balkens einen großen Motor.\nSie kommen in die zwei äußeren Löcher der Halterung oben am Motor.\nDie roten Naben zeigen nach vorn, die grauen Balken liegen auf den Innenseiten."]
-        - plate: compact-bot-step-19
-          hint: fromBehind
-          text: ["Slide the left motor onto the long axle and the two black pins of the left beam.\nTurn the red hub a little until its cross hole fits the axle.\nPress the motor right up to the beam.", "Skyv den venstre motoren inn på den lange akslingen og de to svarte pinnene på den venstre bjelken.\nVri litt på det røde navet til krysshullet passer på akslingen.\nTrykk motoren helt inn til bjelken.", "Наденьте левый мотор на длинную ось и на два чёрных штифта левой балки.\nНемного поверните красную ступицу, чтобы её крестовое отверстие совпало с осью.\nПрижмите мотор вплотную к балке.", "Schiebe den linken Motor auf die lange Achse und die zwei schwarzen Stifte des linken Balkens.\nDrehe die rote Nabe etwas, bis ihr Kreuzloch auf die Achse passt.\nDrücke den Motor ganz an den Balken."]
         - plate: compact-bot-step-20
+          hint: fromBehind secondBehind
+          text: ["Slide the left motor onto the long axle and the two black pins of the left beam.\nTurn the red hub a little until its cross hole fits the axle.\nPress the motor right up to the beam.", "Skyv den venstre motoren inn på den lange akslingen og de to svarte pinnene på den venstre bjelken.\nVri litt på det røde navet til krysshullet passer på akslingen.\nTrykk motoren helt inn til bjelken.", "Наденьте левый мотор на длинную ось и на два чёрных штифта левой балки.\nНемного поверните красную ступицу, чтобы её крестовое отверстие совпало с осью.\nПрижмите мотор вплотную к балке.", "Schiebe den linken Motor auf die lange Achse und die zwei schwarzen Stifte des linken Balkens.\nDrehe die rote Nabe etwas, bis ihr Kreuzloch auf die Achse passt.\nDrücke den Motor ganz an den Balken."]
+        - plate: compact-bot-step-21
           tray: 6590-71:1
           hint: fromBehind
           text: ["Pull the axle outwards until its stop meets the beam.\nHold it there and slide a grey bush on, up to the hub.", "Trekk akslingen utover til stoppkanten møter bjelken.\nHold den der og skyv på en grå bøssing til den møter navet.", "Вытяните ось наружу, пока её упор не коснётся балки.\nУдерживая ось, наденьте серую втулку до ступицы.", "Ziehe die Achse nach außen, bis ihr Anschlag am Balken anliegt.\nHalte sie dort fest und schiebe eine graue Buchse auf, bis zur Nabe."]
-        - plate: compact-bot-step-21
-          hint: fromBehind
-          text: ["Slide the right motor on in the same way, onto the axle and the two pins of the right beam.\nPress the motor right up to the beam.", "Skyv den høyre motoren på samme måte inn på akslingen og de to pinnene på den høyre bjelken.\nTrykk motoren helt inn til bjelken.", "Так же наденьте правый мотор на ось и на два штифта правой балки.\nПрижмите мотор вплотную к балке.", "Schiebe den rechten Motor genauso auf die Achse und die zwei Stifte des rechten Balkens.\nDrücke den Motor ganz an den Balken."]
         - plate: compact-bot-step-22
+          hint: fromBehind secondBehind
+          text: ["Slide the right motor on in the same way, onto the axle and the two pins of the right beam.\nPress the motor right up to the beam.", "Skyv den høyre motoren på samme måte inn på akslingen og de to pinnene på den høyre bjelken.\nTrykk motoren helt inn til bjelken.", "Так же наденьте правый мотор на ось и на два штифта правой балки.\nПрижмите мотор вплотную к балке.", "Schiebe den rechten Motor genauso auf die Achse und die zwei Stifte des rechten Balkens.\nDrücke den Motor ganz an den Balken."]
+        - plate: compact-bot-step-23
           tray: 6590-71:1
           hint: fromBehind
           text: ["Here too, pull the axle outwards until its stop meets the beam.\nHold it there and slide a grey bush on, up to the hub.", "Trekk også her akslingen utover til stoppkanten møter bjelken.\nHold den der og skyv på en grå bøssing til den møter navet.", "Здесь тоже вытяните ось наружу, пока её упор не коснётся балки.\nУдерживая ось, наденьте серую втулку до ступицы.", "Ziehe auch hier die Achse nach außen, bis ihr Anschlag am Balken anliegt.\nHalte sie dort fest und schiebe eine graue Buchse auf, bis zur Nabe."]
     - title: ["Crossbeams", "Tverrbjelker", "Поперечные балки", "Querbalken"]
       steps:
-        - plate: compact-bot-step-23
+        - plate: compact-bot-step-24
           tray: 2780-0:4
           hint: fromBehind
           text: ["Push two black pins into the back of each drive motor, below the cable socket.\nUse the outer two holes of the lower row.", "Skyv to svarte pinner inn bak på hver drivmotor, under kabelkontakten.\nBruk de to ytterste hullene i den nederste raden.", "В заднюю стенку каждого приводного мотора под разъёмом вставьте два чёрных штифта.\nИспользуйте два крайних отверстия нижнего ряда.", "Stecke hinten in jeden Antriebsmotor zwei schwarze Stifte, unter der Kabelbuchse.\nNimm die zwei äußeren Löcher der unteren Reihe."]
-        - plate: compact-bot-step-24
+        - plate: compact-bot-step-25
           tray: 32525-71:1
           hint: fromBehind
           text: ["Press a grey 11-hole beam onto the four pins, with holes 1, 3, 9 and 11.\nIt lies on the long beams and ties the two motors together.", "Trykk en grå bjelke med 11 hull på de fire pinnene, med hull 1, 3, 9 og 11.\nDen ligger på de lange bjelkene og holder de to motorene sammen.", "Наденьте на четыре штифта серую балку на 11 отверстий отверстиями 1, 3, 9 и 11.\nОна лежит на длинных балках и связывает два мотора.", "Drücke einen grauen Balken mit 11 Löchern mit den Löchern 1, 3, 9 und 11 auf die vier Stifte.\nEr liegt auf den langen Balken und verbindet die beiden Motoren."]
-        - plate: compact-bot-step-25
+        - plate: compact-bot-step-26
           tray: 43093-1:4
           hint: fromBehind
           text: ["Push a blue axle pin into each of the four upright holes, cross end down.", "Skyv en blå akselpinne ned i hvert av de fire loddrette hullene, med kryssenden ned.", "В каждое из четырёх вертикальных отверстий вставьте короткий синий штифт крестовым концом вниз.", "Stecke in jedes der vier senkrechten Löcher einen blauen Achsstift, das Kreuzende nach unten."]
-        - plate: compact-bot-step-26
+        - plate: compact-bot-step-27
           tray: 32278-15:1
           hint: fromBehind
           text: ["Press a white 15-hole beam onto the four pins from above, with holes 4, 7, 9 and 12.\nIt sticks out equally far on both sides.", "Trykk en hvit bjelke med 15 hull ned på de fire pinnene, med hull 4, 7, 9 og 12.\nDen stikker like langt ut på begge sider.", "Сверху наденьте на четыре штифта белую балку на 15 отверстий отверстиями 4, 7, 9 и 12.\nС обеих сторон она выступает одинаково.", "Drücke von oben einen weißen Balken mit 15 Löchern mit den Löchern 4, 7, 9 und 12 auf die vier Stifte.\nEr steht auf beiden Seiten gleich weit über."]
     - title: ["Rear frame", "Ramme bak", "Задняя рама", "Hinterer Rahmen"]
       steps:
-        - plate: compact-bot-step-27
+        - plate: compact-bot-step-28
           tray: 55615-71:1 6558-1:1
           hint: moduleView
-          text: ["Start with the left side beam.\nPush the short end of a long blue pin into the left corner connector, into the hole between two of its pins.", "Begynn med den venstre sidebjelken.\nSkyv den korte enden av en lang blå pinne inn i det venstre hjørnestykket, i hullet mellom to av pinnene på det.", "Начните с левой боковой балки.\nВставьте короткий конец длинного синего штифта в левый угловой соединитель, в отверстие между двумя его штифтами.", "Beginne mit dem linken Seitenbalken.\nStecke das kurze Ende eines langen blauen Stifts in das linke Eckstück, in das Loch zwischen zwei seiner Stifte."]
-        - plate: compact-bot-step-28
+          text: ["Build the side beams on the table, starting on the left.\nPush the short end of a long blue pin into the left corner connector, into the hole between two of its pins.", "Bygg sidebjelkene på bordet, med venstre først.\nSkyv den korte enden av en lang blå pinne inn i det venstre hjørnestykket, i hullet mellom to av pinnene på det.", "Соберите боковые балки на столе, начиная с левой.\nВставьте короткий конец длинного синего штифта в левый угловой соединитель, в отверстие между двумя его штифтами.", "Baue die Seitenträger auf dem Tisch, zuerst den linken.\nStecke das kurze Ende eines langen blauen Stifts in das linke Eckstück, in das Loch zwischen zwei seiner Stifte."]
+        - plate: compact-bot-step-29
           tray: 32525-71:1
           hint: moduleView
           text: ["Press these three pins into holes 1, 2 and 3 of a grey 11-hole beam, counted from the rear.", "Trykk disse tre pinnene inn i hull 1, 2 og 3 på en grå bjelke med 11 hull, telt bakfra.", "Вставьте эти три штифта в отверстия 1, 2 и 3 серой балки на 11 отверстий, считая сзади.", "Drücke diese drei Stifte in die Löcher 1, 2 und 3 eines grauen Balkens mit 11 Löchern, von hinten gezählt."]
-        - plate: compact-bot-step-29
+        - plate: compact-bot-step-30
           tray: 55615-71:1 32525-71:1
           hint: moduleView
-          text: ["Make the right side as a mirror image, but without the blue pin.", "Lag høyre side speilvendt, men uten den blå pinnen.", "Правую сторону соберите зеркально, но без синего штифта.", "Baue die rechte Seite spiegelbildlich, aber ohne blauen Stift."]
-        - plate: compact-bot-step-30
+          text: ["Fit the second corner to holes 1 and 3 of the right beam, with no blue pin.", "Fest det andre hjørnet i hull 1 og 3 på høyre bjelke, uten blå pinne.", "Закрепите второй уголок в отверстиях 1 и 3 правой балки без синего штифта.", "Drücke die zweite Ecke ohne blauen Stift in die Löcher 1 und 3 des rechten Balkens."]
+        - plate: compact-bot-step-31
           tray: 2780-0:4
           hint: moduleView
           text: ["Push two black pins into the inner side of each beam, in holes 9 and 11 from the rear.", "Skyv to svarte pinner inn på innsiden av hver bjelke, i hull 9 og 11 bakfra.", "С внутренней стороны каждой балки вставьте два чёрных штифта в отверстия 9 и 11, считая сзади.", "Stecke auf der Innenseite jedes Balkens zwei schwarze Stifte in die Löcher 9 und 11 von hinten."]
-        - plate: compact-bot-step-31
+        - plate: compact-bot-step-32
           tray: 2780-0:2
           hint: moduleView
           text: ["Push one black pin into the outer side of each beam, in hole 4 from the rear.", "Skyv én svart pinne inn på utsiden av hver bjelke, i hull 4 bakfra.", "С наружной стороны каждой балки вставьте один чёрный штифт в отверстие 4, считая сзади.", "Stecke auf der Außenseite jedes Balkens einen schwarzen Stift in Loch 4 von hinten."]
-        - plate: compact-bot-step-32
+        - plate: compact-bot-step-33
           hint: fromBehind secondBelow
           text: ["Press the side beams onto the outsides of the two drive motors.\nThe two front pins of each beam go into the outer two holes of the bracket under the motor.\nThe corner connectors face each other at the back.", "Trykk sidebjelkene på utsiden av de to drivmotorene.\nDe to fremste pinnene på hver bjelke går inn i de to ytterste hullene i braketten under motoren.\nHjørnestykkene vender mot hverandre bak.", "Прижмите боковые балки снаружи к двум приводным моторам.\nДва передних штифта каждой балки входят в два крайних отверстия кронштейна под мотором.\nУгловые соединители сзади обращены друг к другу.", "Drücke die Seitenbalken außen an die zwei Antriebsmotoren.\nDie zwei vorderen Stifte jedes Balkens kommen in die zwei äußeren Löcher der Halterung unter dem Motor.\nDie Eckstücke zeigen hinten zueinander."]
-        - plate: compact-bot-step-33
+        - plate: compact-bot-step-34
           tray: 41239-71:1
           hint: fromBehind
           text: ["Press a grey 13-hole beam from behind onto the four pins of the corner connectors, with holes 2, 4, 10 and 12.\nThis is the rear bumper.", "Trykk en grå bjelke med 13 hull bakfra på de fire pinnene på hjørnestykkene, med hull 2, 4, 10 og 12.\nDette er støtfangeren bak.", "Сзади наденьте на четыре штифта угловых соединителей серую балку на 13 отверстий отверстиями 2, 4, 10 и 12.\nЭто задний бампер.", "Drücke von hinten einen grauen Balken mit 13 Löchern mit den Löchern 2, 4, 10 und 12 auf die vier Stifte der Eckstücke.\nDas ist der hintere Stoßfänger."]
     - title: ["Brick and legs", "EV3-klossen og beina", "Блок EV3 и опоры", "EV3-Stein und Beine"]
       steps:
-        - plate: compact-bot-step-34
+        - plate: compact-bot-step-35
           tray: 32526-15:1 2780-0:1 43093-1:1
           hint: moduleView
-          text: ["This white L beam is for the left side, with the long arm up and the short arm pointing backwards.\nPush a black pin into the top hole and the round end of a blue axle pin into the hole below it.\nBoth pins point to the right. Put this part aside.", "Denne hvite L-bjelken skal på venstre side, med den lange armen opp og den korte bakover.\nSkyv en svart pinne inn i det øverste hullet og den runde enden av en blå akselpinne inn i hullet under.\nBegge pinnene peker mot høyre. Legg delen til side.", "Эта белая Г-образная балка для левой стороны: длинное плечо смотрит вверх, короткое назад.\nВ верхнее отверстие вставьте чёрный штифт, а в отверстие под ним короткий синий штифт круглым концом.\nОба штифта смотрят вправо. Отложите эту деталь.", "Dieser weiße L-Balken ist für die linke Seite, der lange Arm zeigt nach oben und der kurze nach hinten.\nStecke einen schwarzen Stift in das oberste Loch und das runde Ende eines blauen Achsstifts in das Loch darunter.\nBeide Stifte zeigen nach rechts. Lege das Teil beiseite."]
-        - plate: compact-bot-step-35
+          text: ["This white L beam is for the left side, with the long arm up and the short arm pointing backwards.\nPush a black pin into the top hole and the round end of a blue axle pin into the hole below it.\nBoth point right.", "Denne hvite L-bjelken skal på venstre side, med den lange armen opp og den korte bakover.\nSkyv en svart pinne inn i det øverste hullet og den runde enden av en blå akselpinne inn i hullet under.\nBegge peker mot høyre.", "Эта белая Г-образная балка для левой стороны: длинное плечо смотрит вверх, короткое назад.\nВ верхнее отверстие вставьте чёрный штифт, а в отверстие под ним короткий синий штифт круглым концом.\nОба направлены вправо.", "Dieser weiße L-Balken ist für die linke Seite, der lange Arm zeigt nach oben und der kurze nach hinten.\nStecke einen schwarzen Stift in das oberste Loch und das runde Ende eines blauen Achsstifts in das Loch darunter.\nBeide zeigen nach rechts."]
+        - plate: compact-bot-step-36
           tray: 32526-15:1 2780-0:1 43093-1:1 6558-1:1
           hint: moduleView
           text: ["Make the right side as a mirror image, with the pins pointing to the left.\nHere you also push the short end of a long blue pin into the last hole of the short arm.\nPut this part aside too.", "Lag høyre side speilvendt, med pinnene mot venstre.\nHer skyver du også den korte enden av en lang blå pinne inn i det ytterste hullet på den korte armen.\nLegg denne delen til side også.", "Соберите правую деталь зеркально, штифты смотрят влево.\nЗдесь вставьте ещё короткий конец длинного синего штифта в крайнее отверстие короткого плеча.\nЭту деталь тоже отложите.", "Baue die rechte Seite spiegelbildlich, die Stifte zeigen nach links.\nHier steckst du außerdem das kurze Ende eines langen blauen Stifts in das äußerste Loch des kurzen Arms.\nLege auch dieses Teil beiseite."]
-        - plate: compact-bot-step-36
+        - plate: compact-bot-step-37
           tray: 95646-15:1 2780-0:2
           hint: moduleView
-          text: ["Put the batteries into the EV3 brick first. Once the brick is on the robot, you cannot open the lid underneath.\nLay the EV3 brick with the screen up and ports A to D at the front. The drawing shows it from behind.\nOn the left side, push black pins into holes 2 and 3 of the front group, counted from the front. Use the top row.", "Sett batteriene i EV3-klossen først. Når klossen sitter på roboten, kan du ikke åpne lokket på undersiden.\nLegg EV3-klossen med skjermen opp og port A til D foran. Tegningen viser den bakfra.\nPå venstre side skyver du svarte pinner inn i hull 2 og 3 i den fremre gruppen, regnet forfra. Bruk den øverste raden.", "Сначала вставьте батареи в блок EV3. Когда блок стоит на роботе, крышку снизу уже не открыть.\nПоложите блок EV3 экраном вверх, портами A–D вперёд. На рисунке он показан сзади.\nСлева вставьте чёрные штифты в отверстия 2 и 3 передней группы, считая спереди. Используйте верхний ряд.", "Lege zuerst die Batterien in den EV3-Stein ein. Wenn der Stein auf dem Roboter sitzt, lässt sich der Deckel unten nicht mehr öffnen.\nLege den EV3-Stein mit dem Display nach oben und den Ports A bis D nach vorn. Die Zeichnung zeigt ihn von hinten.\nStecke links schwarze Stifte in die Löcher 2 und 3 der vorderen Gruppe, von vorn gezählt. Nimm die oberste Reihe."]
-        - plate: compact-bot-step-37
+          text: ["Fit the battery in the EV3 brick before mounting it.\nSet the brick screen up, ports A–D forward, as seen from behind.\nOn the left, pin the upper front holes 2 and 3, counting from the front.", "Sett batteriet i EV3-klossen på bordet, ved siden av understellet.\nSe bakfra med skjermen opp og portene A–D fremover.\nSett svarte pinner til venstre i hull 2 og 3 i øverste rad foran, telt forfra.", "На столе рядом с шасси установите батареи в блок EV3.\nВид сзади, экран сверху, порты A–D спереди.\nСлева вставьте чёрные штифты в отверстия 2 и 3 верхнего переднего ряда, считая спереди.", "Setze die Batterien am Tisch neben dem Fahrgestell in den EV3-Stein ein.\nBlick von hinten, Bildschirm oben, Ports A–D vorn.\nStecke links schwarze Stifte in die Löcher 2 und 3 der oberen vorderen Reihe, von vorn gezählt."]
+        - plate: compact-bot-step-38
+          tray: 32523-4:1 6558-1:2
+          hint: moduleView
+          text: ["With a gyro, go to step 39 instead.\nOtherwise fit the red beam with two long blue pins, long ends first through its rear holes.\nUse the top rear row, then go to step 42.", "Med gyro går du rett til trinn 39.\nFest ellers den røde bjelken med to lange blå pinner, lange ender først gjennom de bakerste hullene.\nBruk øverste rad bak og gå til trinn 42.", "С гироскопом переходите сразу к шагу 39.\nИначе закрепите красную балку двумя длинными синими штифтами, вставив их длинными концами в задние отверстия.\nИспользуйте верхний задний ряд и переходите к шагу 42.", "Mit Gyrosensor geht es direkt zu Schritt 39.\nSonst befestige den roten Balken mit zwei langen blauen Stiften, die langen Enden zuerst durch die hinteren Löcher.\nNimm die obere hintere Reihe und geh zu Schritt 42."]
+        - plate: compact-bot-step-39
           tray: 2780-0:1 6558-1:1
           hint: moduleView
-          text: ["No gyro sensor? Skip steps 37 to 39 and fix a 3-hole beam here with two long blue pins, as in step 42.\nIn the top row of the rear group, push a black pin into hole 1 and the short end of a long blue pin into hole 3, counted from the front.", "Har du ingen gyrosensor? Hopp over trinn 37 til 39, og fest en bjelke med 3 hull her med to lange blå pinner, som i trinn 42.\nI den øverste raden i den bakre gruppen skyver du en svart pinne inn i hull 1 og den korte enden av en lang blå pinne inn i hull 3, regnet forfra.", "Нет гироскопического датчика? Пропустите шаги 37–39 и закрепите здесь балку на 3 отверстия двумя длинными синими штифтами, как в шаге 42.\nВ верхнем ряду задней группы вставьте чёрный штифт в отверстие 1, а короткий конец длинного синего штифта в отверстие 3, считая спереди.", "Kein Gyrosensor? Überspringe Schritt 37 bis 39 und befestige hier einen Balken mit 3 Löchern mit zwei langen blauen Stiften, wie in Schritt 42.\nStecke in der obersten Reihe der hinteren Gruppe einen schwarzen Stift in Loch 1 und das kurze Ende eines langen blauen Stifts in Loch 3, von vorn gezählt."]
-        - plate: compact-bot-step-38
+          text: ["For the gyro, count the top rear holes from the front.\nPut a black pin in hole 1.\nInsert the short end of a long blue pin in hole 3.", "For gyroen teller du hullene øverst bak fra fronten.\nSett en svart pinne i hull 1.\nSett den korte enden av en lang blå pinne i hull 3.", "Для гироскопа считайте отверстия верхнего заднего ряда спереди.\nВставьте чёрный штифт в отверстие 1.\nВставьте короткий конец длинного синего штифта в отверстие 3.", "Für den Gyrosensor zählst du die Löcher oben hinten von vorn.\nStecke einen schwarzen Stift in Loch 1.\nStecke das kurze Ende eines langen blauen Stifts in Loch 3."]
+        - plate: compact-bot-step-40
           tray: 99380-15:1
           hint: moduleView
           text: ["Slide the gyro sensor onto the two rear pins.\nThe arrows face up and the cable socket points backwards.", "Skyv gyrosensoren inn på de to bakerste pinnene.\nPilene vender opp og kabelkontakten peker bakover.", "Наденьте гироскопический датчик на два задних штифта.\nСтрелки смотрят вверх, разъём назад.", "Schiebe den Gyrosensor auf die zwei hinteren Stifte.\nDie Pfeile zeigen nach oben, die Kabelbuchse nach hinten."]
-        - plate: compact-bot-step-39
+        - plate: compact-bot-step-41
           tray: 43093-1:1
           hint: moduleView
           text: ["Push the cross end of a blue axle pin into the middle hole of the sensor.", "Skyv kryssenden av en blå akselpinne inn i det midterste hullet på sensoren.", "В среднее отверстие датчика вставьте короткий синий штифт крестовым концом.", "Stecke das Kreuzende eines blauen Achsstifts in das mittlere Loch des Sensors."]
-        - plate: compact-bot-step-40
+        - plate: compact-bot-step-42
           tray: 32009-15:2
           hint: moduleView
-          text: ["Fit the two left legs, white beams with two bends.\nThe front leg goes onto the two black pins and the rear leg onto the two blue pins, each with the two round holes at its short end.\nThe short ends point towards each other.", "Sett på de to venstre beina, hvite bjelker med to knekker.\nDet fremre beinet går på de to svarte pinnene og det bakre på de to blå, begge med de to runde hullene i den korte enden.\nDe korte endene peker mot hverandre.", "Наденьте две левые опоры, белые балки с двумя изгибами.\nПередняя надевается на два чёрных штифта, задняя на два синих, каждая двумя круглыми отверстиями на коротком конце.\nКороткие концы направлены друг к другу.", "Drücke die zwei linken Beine an, weiße Balken mit zwei Knicken.\nDas vordere Bein kommt auf die zwei schwarzen Stifte, das hintere auf die zwei blauen, jeweils mit den zwei runden Löchern am kurzen Ende.\nDie kurzen Enden zeigen zueinander."]
-        - plate: compact-bot-step-41
+          text: ["Without a gyro, keep the red spacer where the next drawings show the gyro.\nFit both white left legs, short ends facing each other.\nPress the round holes onto the pins, black at the front and blue at the rear.", "Uten gyro beholder du det røde avstandsstykket der tegningene viser gyroen.\nFest de to hvite venstre beina med kortendene mot hverandre.\nTrykk de runde hullene på pinnene, svarte foran og blå bak.", "Без гироскопа оставьте красную проставку там, где на следующих рисунках показан гироскоп.\nУстановите две левые белые опоры короткими концами навстречу друг другу.\nНаденьте их круглыми отверстиями на штифты, чёрные спереди и синие сзади.", "Ohne Gyrosensor bleibt der rote Abstandhalter dort, wo die Bilder den Sensor zeigen.\nSetze beide weißen linken Beine mit den kurzen Enden zueinander an.\nDrücke die runden Löcher auf die Stifte, vorn auf die schwarzen und hinten auf die blauen."]
+        - plate: compact-bot-step-43
           tray: 2780-0:2
           hint: moduleView
           text: ["Turn the brick to see its right side.\nIn the front group, push black pins into holes 2 and 3 from the front again.", "Snu klossen så du ser høyre side.\nI den fremre gruppen skyver du igjen svarte pinner inn i hull 2 og 3 forfra.", "Поверните блок правой стороной к себе.\nВ передней группе снова вставьте чёрные штифты в отверстия 2 и 3, считая спереди.", "Drehe den Stein, sodass du seine rechte Seite siehst.\nStecke in der vorderen Gruppe wieder schwarze Stifte in Loch 2 und 3 von vorn."]
-        - plate: compact-bot-step-42
+        - plate: compact-bot-step-44
           tray: 32523-4:1 6558-1:2
           hint: moduleView
           text: ["Hold the red 3-hole beam against the rear group.\nPush two long blue pins, long end first, through its two rear holes into the brick.", "Hold den røde bjelken med 3 hull mot den bakre gruppen.\nSkyv to lange blå pinner, med den lange enden først, gjennom de to bakerste hullene og inn i klossen.", "Приложите к задней группе красную балку на 3 отверстия.\nЧерез два её задних отверстия вставьте в блок два длинных синих штифта длинным концом вперёд.", "Halte den roten Balken mit 3 Löchern an die hintere Gruppe.\nSchiebe zwei lange blaue Stifte mit dem langen Ende voran durch seine zwei hinteren Löcher in den Stein."]
-        - plate: compact-bot-step-43
+        - plate: compact-bot-step-45
           tray: 32009-15:2
           hint: moduleView
           text: ["Fit the two right legs in the same way.\nThe front leg goes onto the black pins, the rear leg onto the blue pins.", "Sett på de to høyre beina på samme måte.\nForbeinet går på de svarte pinnene, bakbeinet på de blå.", "Так же наденьте две правые опоры.\nПередняя опора надевается на чёрные штифты, задняя на синие.", "Drücke die zwei rechten Beine genauso auf.\nDas Vorderbein kommt auf die schwarzen Stifte, das Hinterbein auf die blauen."]
-        - plate: compact-bot-step-44
+        - plate: compact-bot-step-46
           tray: 11145-0:1
           hint: fromBehind
-          text: ["Plug a 25 cm cable into the middle motor now and lay its free end out to the back.\nOnce the brick is on, this socket is hard to reach.\nThe drawing shows only the plug.", "Sett nå en kabel på 25 cm i midtmotoren og legg den frie enden ut bakover.\nNår klossen er på plass, er denne kontakten vanskelig å nå.\nTegningen viser bare pluggen.", "Сейчас подключите кабель 25 см к центральному мотору и выведите свободный конец назад.\nКогда блок будет на месте, до этого разъёма будет трудно достать.\nНа рисунке показана только вилка.", "Stecke jetzt ein 25-cm-Kabel in den Motor in der Mitte und lege das freie Ende nach hinten hinaus.\nWenn der Stein sitzt, ist diese Kabelbuchse schwer zu erreichen.\nDie Zeichnung zeigt nur den Stecker."]
-        - plate: compact-bot-step-45
+          text: ["Plug a 25 cm cable into the middle motor.\nLeave the free end behind the motor for now.", "Sett en kabel på 25 cm i midtmotoren.\nLa den frie enden ligge bak motoren foreløpig.", "Подключите кабель 25 см к центральному мотору.\nПока оставьте свободный конец позади мотора.", "Stecke ein 25-cm-Kabel in den Motor in der Mitte.\nLass das freie Ende zunächst hinter dem Motor liegen."]
+        - plate: compact-bot-step-47
+          tray: 11145-0:2
           hint: fromBehind
-          text: ["Lower the brick from above, with ports A to D at the front.\nThe front legs go down on the outside of the motor brackets.\nHold the brick until all legs are fixed in the next four steps.", "Senk klossen ovenfra, med port A til D foran.\nDe fremre beina går ned på utsiden av brakettene på motorene.\nHold klossen til alle beina er festet i de fire neste trinnene.", "Опустите блок сверху, порты A–D спереди.\nПередние опоры проходят снаружи от кронштейнов моторов.\nПридерживайте блок, пока в четырёх следующих шагах не закрепите все опоры.", "Senke den Stein von oben ab, die Ports A bis D sind vorn.\nDie vorderen Beine kommen außen neben die Motorhalterungen.\nHalte den Stein, bis in den nächsten vier Schritten alle Beine fest sind."]
-        - plate: compact-bot-step-46
+          text: ["Give each drive motor its own 25 cm cable.\nKeep track of left B and right C.", "Koble en kabel på 25 cm til hver drivmotor.\nHold rede på venstre B og høyre C.", "Подключите к каждому ведущему мотору кабель 25 см.\nЗапомните, какой кабель слева (B) и какой справа (C).", "Verbinde jeden Fahrmotor mit einem eigenen 25-cm-Kabel.\nMerke dir B links und C rechts."]
+        - plate: compact-bot-step-48
+          hint: fromBehind
+          text: ["Run A and B forward over the left motor and C over the right.\nKeep the cables flat, away from the raised centre and the wheels.\nLeave all three plugs loose at the front.", "Legg A og B fremover over venstre motor og C over høyre.\nLegg kablene flatt, unna den høye midtdelen og hjulene.\nLa de tre pluggene være løse foran.", "Проложите A и B вперёд поверх левого мотора, а C поверх правого.\nУложите кабели плашмя, в стороне от центрального выступа и колёс.\nОставьте все три штекера свободными спереди.", "Führe A und B über den linken Motor nach vorn und C über den rechten.\nLege die Kabel flach, fern vom hohen Mittelteil und den Rädern.\nLass alle drei Stecker vorn lose."]
+        - plate: compact-bot-step-49
+          hint: fromFront
+          text: ["Lower the brick with ports A–D forward and the cables between the legs.\nFit the front legs outside the motor brackets without pinching the leads.\nHold the brick for steps 50–53 (cable runs hidden in steps 50–59).", "Senk klossen med portene A–D forover og kablene mellom beina.\nSett forbeina utenpå motorbrakettene uten å klemme kablene.\nHold klossen fast i trinn 50–53 (kablene er skjult i trinn 50–59).", "Опустите блок портами A–D вперёд, оставив кабели между опорами.\nПоставьте передние опоры снаружи креплений моторов, не прижав провода.\nПридерживайте блок на шагах 50–53 (провода не показаны на шагах 50–59).", "Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.\nSetze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.\nHalte den Stein bei Schritt 50–53 fest (Kabel in Schritt 50–59 ausgeblendet)."]
+        - plate: compact-bot-step-50
           tray: 6587-28:1
           hint: fromBehind
-          text: ["Push a brown 3-long axle with a stud into the left front leg from outside.\nIt goes through the bottom hole of the leg, the motor bracket and the grey beam.\nNo brown axles? A plain grey 3-long axle does the same job here and in step 48.", "Skyv en brun aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.\nDen går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.\nHar du ikke de brune akslingene? En vanlig grå aksling med lengde 3 gjør samme nytte her og i trinn 48.", "Вставьте снаружи в левую переднюю опору коричневую ось длиной 3 с шипом.\nОна проходит через нижнее отверстие опоры, кронштейн мотора и серую балку.\nНет коричневых осей? Здесь и в шаге 48 подойдёт обычная серая ось длиной 3.", "Schiebe von außen eine braune 3er-Achse mit Noppe in das linke Vorderbein.\nSie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.\nKeine braunen Achsen? Eine einfache graue 3er-Achse tut es hier und in Schritt 48 auch."]
-        - plate: compact-bot-step-47
+          text: ["Push a dark tan 3-long axle with a stud into the left front leg from outside.\nIt goes through the bottom hole of the leg, the motor bracket and the grey beam.\nLeave the stud outside for removal in step 61.", "Skyv en mørkebeige aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.\nDen går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.\nLa knotten være på utsiden så du kan trekke ut akslingen i trinn 61.", "Вставьте снаружи в левую переднюю опору тёмно-бежевую ось длиной 3 с шипом.\nОна проходит через нижнее отверстие опоры, кронштейн мотора и серую балку.\nОставьте шип снаружи, чтобы извлечь ось на шаге 61.", "Schiebe von außen eine dunkelbeige 3er-Achse mit Noppe in das linke Vorderbein.\nSie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.\nLass die Noppe außen, damit du die Achse in Schritt 61 herausziehen kannst."]
+        - plate: compact-bot-step-51
           hint: fromBehind
           text: ["Press the left L beam on from outside.\nIts two pins go into the rear leg, and the two pins of the side beam go into its short arm.", "Trykk den venstre L-bjelken på utenfra.\nDe to pinnene på den går inn i det bakre beinet, og de to pinnene på sidebjelken går inn i den korte armen.", "Снаружи прижмите левую Г-образную балку.\nДва её штифта входят в заднюю опору, а два штифта боковой балки входят в её короткое плечо.", "Drücke von außen den linken L-Balken an.\nSeine zwei Stifte kommen in das hintere Bein, die zwei Stifte des Seitenbalkens in seinen kurzen Arm."]
-        - plate: compact-bot-step-48
+        - plate: compact-bot-step-52
           tray: 6587-28:1
           hint: fromBehind
-          text: ["Fix the right front leg with the other brown axle in the same way.", "Fest det høyre forbeinet på samme måte med den andre brune akslingen.", "Так же закрепите правую переднюю опору второй коричневой осью.", "Befestige das rechte Vorderbein genauso mit der anderen braunen Achse."]
-        - plate: compact-bot-step-49
+          text: ["Fix the right front leg with the other dark tan axle in the same way.", "Fest det høyre forbeinet på samme måte med den andre mørkebeige akslingen.", "Так же закрепите правую переднюю опору второй тёмно-бежевой осью.", "Befestige das rechte Vorderbein genauso mit der anderen dunkelbeigen Achse."]
+        - plate: compact-bot-step-53
           hint: fromBehind
           text: ["Press the right L beam on from outside.\nHere the long blue pin of the L beam goes through the side beam into the corner connector.\nThe brick now stands firmly on four legs.", "Trykk den høyre L-bjelken på utenfra.\nHer går den lange blå pinnen på L-bjelken gjennom sidebjelken og inn i hjørnestykket.\nNå står klossen støtt på fire bein.", "Снаружи прижмите правую Г-образную балку.\nЗдесь длинный синий штифт Г-образной балки проходит через боковую балку в угловой соединитель.\nТеперь блок прочно стоит на четырёх опорах.", "Drücke von außen den rechten L-Balken an.\nHier geht der lange blaue Stift des L-Balkens durch den Seitenbalken in das Eckstück.\nDer Stein steht jetzt fest auf vier Beinen."]
     - title: ["Wheels and cables", "Hjul og kabler", "Колёса и кабели", "Räder und Kabel"]
       steps:
-        - plate: compact-bot-step-50
+        - plate: compact-bot-step-54
           tray: 56908-71:2 41897-0:2
           hint: moduleView
-          text: ["Make two wheels: press a tyre onto each grey rim.", "Lag to hjul: Trykk et dekk på hver grå felg.", "Соберите два колеса: наденьте на каждый серый диск шину.", "Baue zwei Räder: Drücke auf jede graue Felge einen Reifen."]
-        - plate: compact-bot-step-51
-          hint: fromFront mirrored
-          text: ["Seen from the front: push the wheel onto the left axle until it touches the bush.\nA short piece of axle sticks out of the wheel.", "Sett forfra: Skyv hjulet inn på den venstre akslingen til det møter bøssingen.\nEt lite stykke av akslingen stikker ut av hjulet.", "Вид спереди: насадите колесо на левую ось до втулки.\nНебольшой кусочек оси выступает из колеса.", "Von vorn gesehen: Schiebe das Rad auf die linke Achse, bis es die Buchse berührt.\nEin kurzes Stück Achse steht aus dem Rad heraus."]
-        - plate: compact-bot-step-52
-          hint: fromFront mirrored
-          text: ["Fit the right wheel in the same way.\nWith the power off, turn both wheels by hand. They must not rub against the legs or beams.\nIf a wheel creeps outwards, push a yellow half bush onto the end of the axle.", "Sett på det høyre hjulet på samme måte.\nDrei begge hjulene for hånd med strømmen av. De må ikke gnisse mot beina eller bjelkene.\nHvis et hjul glir utover, skyver du en gul halvbøssing inn på enden av akslingen.", "Так же наденьте правое колесо.\nПри выключенном питании проверните оба колеса рукой. Они не должны тереться о стойки или балки.\nЕсли колесо сползает наружу, наденьте на конец оси жёлтую полувтулку.", "Stecke das rechte Rad genauso auf.\nDrehe beide Räder bei ausgeschaltetem Strom von Hand. Sie dürfen nicht an den Beinen oder Balken reiben.\nWenn ein Rad nach außen wandert, schiebe eine gelbe Halbbuchse auf das Achsende."]
-        - plate: compact-bot-step-53
-          tray: 11145-0:2
-          hint: fromBehind
-          text: ["Plug a 25 cm cable into the left and the right motor.", "Sett en kabel på 25 cm i den venstre motoren og en i den høyre.", "Подключите по одному кабелю 25 см к левому и правому моторам.", "Stecke je ein 25-cm-Kabel in den linken und den rechten Motor."]
-        - plate: compact-bot-step-54
-          hint: fromBehind
-          text: ["Lead the three cables forward over the drive motors.\nPass them under the brick and between the legs. The drawing leaves out the brick.\nNo cable may touch a wheel.", "Legg de tre kablene forover oppå drivmotorene.\nFør dem under klossen og mellom beina. Tegningen viser ikke klossen.\nIngen kabel må berøre et hjul.", "Проведите три кабеля вперёд над приводными моторами.\nПроведите их под блоком, между стойками. Блок на рисунке не показан.\nКабели не должны касаться колёс.", "Führe die drei Kabel nach vorn über die Antriebsmotoren.\nFühre sie unter dem Stein und zwischen den Beinen hindurch. Die Zeichnung zeigt den Stein nicht.\nKein Kabel darf ein Rad berühren."]
+          text: ["Press a tyre onto each grey rim.\nThe cross socket faces out on both wheels.", "Trykk et dekk på hver grå felg.\nKrysshullet skal vende ut på begge hjul.", "Наденьте шину на каждый серый диск.\nКрестообразное отверстие обоих колёс направлено наружу.", "Ziehe je einen Reifen auf die grauen Felgen.\nDie Kreuzöffnung zeigt an beiden Rädern nach außen."]
         - plate: compact-bot-step-55
           hint: fromFront mirrored
-          text: ["Connect the middle motor to port A.\nConnect the left motor to port B.\nConnect the right motor to port C.", "Koble midtmotoren til port A.\nKoble den venstre motoren til port B.\nKoble den høyre motoren til port C.", "Подключите центральный мотор к порту A.\nПодключите левый мотор к порту B.\nПодключите правый мотор к порту C.", "Verbinde den Motor in der Mitte mit Port A.\nVerbinde den linken Motor mit Port B.\nVerbinde den rechten Motor mit Port C."]
+          text: ["Seen from the front: push the wheel onto the left axle until it touches the bush.\nA short piece of axle sticks out of the wheel.", "Sett forfra: Skyv hjulet inn på den venstre akslingen til det møter bøssingen.\nEt lite stykke av akslingen stikker ut av hjulet.", "Вид спереди: насадите колесо на левую ось до втулки.\nНебольшой кусочек оси выступает из колеса.", "Von vorn gesehen: Schiebe das Rad auf die linke Achse, bis es die Buchse berührt.\nEin kurzes Stück Achse steht aus dem Rad heraus."]
         - plate: compact-bot-step-56
+          hint: fromFront mirrored
+          text: ["Fit the right wheel in the same way.\nWith the power off, turn both wheels by hand. They must not rub against the legs or beams.", "Sett på det høyre hjulet på samme måte.\nDrei begge hjulene for hånd med strømmen av. De må ikke gnisse mot beina eller bjelkene.", "Так же наденьте правое колесо.\nПри выключенном питании проверните оба колеса рукой. Они не должны тереться о стойки или балки.", "Stecke das rechte Rad genauso auf.\nDrehe beide Räder bei ausgeschaltetem Strom von Hand. Sie dürfen nicht an den Beinen oder Balken reiben."]
+        - plate: compact-bot-step-57
+          tray: 32123b-14:2
+          hint: fromFront secondFront
+          text: ["Slide one yellow half bush onto each axle up to the rim.\nSpin both wheels by hand and check for rubbing.", "Skyv en gul halvbøssing inn til felgen på hver aksling.\nDrei begge hjulene for hånd og sjekk at de ikke gnisser.", "Наденьте на каждую ось жёлтую полувтулку до обода диска.\nПрокрутите оба колеса рукой и убедитесь, что они ничего не задевают.", "Schiebe auf jede Achse eine gelbe Halbbuchse bis zur Felge.\nDrehe beide Räder von Hand und prüfe, ob etwas schleift."]
+        - plate: compact-bot-step-58
+          hint: fromFront mirrored
+          text: ["Connect the middle motor to port A.\nConnect the left motor to port B.\nConnect the right motor to port C.", "Koble midtmotoren til port A.\nKoble den venstre motoren til port B.\nKoble den høyre motoren til port C.", "Подключите центральный мотор к порту A.\nПодключите левый мотор к порту B.\nПодключите правый мотор к порту C.", "Verbinde den Motor in der Mitte mit Port A.\nVerbinde den linken Motor mit Port B.\nVerbinde den rechten Motor mit Port C."]
+        - plate: compact-bot-step-59
           tray: 11145-0:1
           hint: fromBehind
-          text: ["Connect the gyro sensor to port 2 with a 25 cm cable.", "Koble gyrosensoren til port 2 med en kabel på 25 cm.", "Подключите гироскопический датчик к порту 2 кабелем 25 см.", "Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2."]
-        - plate: compact-bot-step-57
+          text: ["Without a gyro, continue at step 60.\nConnect the gyro to port 2 with a 25 cm cable.\nLoop the slack behind the brick, clear of the ball.", "Uten gyro går du til trinn 60.\nKoble gyroen til port 2 med en kabel på 25 cm.\nLegg slakken i en løkke bak klossen, unna kulen.", "Без гироскопа перейдите к шагу 60.\nПодключите гироскоп к порту 2 кабелем 25 см.\nСоберите запас кабеля петлёй за блоком, подальше от шарика.", "Ohne Gyrosensor geht es bei Schritt 60 weiter.\nVerbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.\nLege den Kabelrest in eine Schlaufe hinter dem Stein, weg von der Kugel."]
+        - plate: compact-bot-step-60
           page: 1
           hint: fromFront
-          text: ["Leave the power off and turn the middle hub by hand.\nThe black beam and the axle must turn freely without hitting a cable.", "La strømmen være av, og drei det midterste navet for hånd.\nDen svarte bjelken og akslingen skal gå fritt rundt uten å treffe en kabel.", "Не включая питание, поверните среднюю ступицу рукой.\nЧёрная балка и ось должны вращаться свободно и не задевать кабели.", "Lass den Strom aus und drehe die mittlere Nabe von Hand.\nDer schwarze Balken und die Achse müssen sich frei drehen und dürfen kein Kabel treffen."]
+          text: ["With the red spacer instead of the gyro shown, use only A, B and C.\nWith power off, turn both wheels and the black beam by hand, clear of the cables above the motors.\nRoll forward and check that the ball turns freely.", "Med rødt avstandsstykke i stedet for gyroen på bildet bruker du bare A, B og C.\nMed strømmen av dreier du hjulene og den svarte bjelken for hånd, klar av kablene over motorene.\nTrill fremover og sjekk at kulen ruller fritt.", "С красной проставкой вместо показанного гироскопа подключены только A, B и C.\nПри выключенном блоке прокрутите колёса и чёрную балку рукой, не задевая провода над моторами.\nПрокатите робота вперёд и проверьте, свободно ли вращается шарик.", "Mit rotem Abstandhalter statt des abgebildeten Gyrosensors nutzt du nur A, B und C.\nDrehe bei ausgeschaltetem Stein Räder und schwarzen Balken von Hand, ohne die Kabel über den Motoren zu berühren.\nRolle den Roboter vor und prüfe, ob die Kugel frei läuft."]
     - title: ["Changing the batteries", "Bytte batterier", "Замена батареек", "Batterien wechseln"]
       steps:
-        - plate: compact-bot-step-58
+        - plate: compact-bot-step-61
           hint: fromFront secondFront takeOff
-          text: ["To change batteries later, unplug the cables at ports A, B and C.\nPull out the two brown axles and take off both L beams.", "Når du skal bytte batterier senere, trekker du kablene ut av port A, B og C.\nTrekk ut de to brune akslingene, og ta av begge L-bjelkene.", "Чтобы позже заменить батарейки, отсоедините кабели от портов A, B и C.\nВытащите две коричневые оси и снимите обе Г-образные балки.", "Zum Batteriewechsel ziehst du später die Kabel an den Ports A, B und C ab.\nZiehe die zwei braunen Achsen heraus und nimm beide L-Balken ab."]
-        - plate: compact-bot-step-59
+          text: ["With the EV3 off, unplug only A, B and C.\nPull out the two front axles by their studs.\nSupport the brick while removing the two L beams.", "Med EV3 slått av, koble bare fra A, B og C.\nTrekk ut begge forakslene etter knottene.\nStøtt klossen mens du tar av begge L-bjelkene.", "На выключенном блоке EV3 отсоедините только кабели A, B и C.\nВытяните обе оси передних опор за шипы.\nСнимите обе Г-образные балки, придерживая блок.", "Ziehe am ausgeschalteten EV3 nur die Kabel A, B und C ab.\nZiehe beide Achsen der Vorderbeine an den Noppen heraus.\nHalte den Stein beim Abziehen beider L-Balken fest."]
+        - plate: compact-bot-step-62
           hint: fromFront takeOff
-          text: ["Lift the brick straight up with its four legs.\nA battery pack can stay in. Its charging socket is free at the back.\nPut the brick back as in steps 45 to 49, then plug in the cables as in step 55.", "Løft klossen rett opp med de fire beina på.\nEt oppladbart batteri kan bli sittende. Ladekontakten er fri på baksiden.\nSett klossen på igjen som i trinn 45 til 49, og koble til kablene som i trinn 55.", "Поднимите блок вместе с четырьмя опорами прямо вверх.\nАккумулятор снимать не нужно: его разъём для зарядки доступен сзади.\nВерните блок на место, как в шагах 45–49, и подключите кабели, как в шаге 55.", "Hebe den Stein mit seinen vier Beinen gerade nach oben.\nEin Akku kann im Stein bleiben. Seine Ladebuchse ist hinten frei zugänglich.\nSetze den Stein wieder auf wie in Schritt 45 bis 49 und stecke die Kabel ein wie in Schritt 55."]
+          text: ["Lift the brick straight up with its four legs and the gyro or red spacer.\nChange the batteries.", "Løft klossen rett opp med de fire beina og gyroen eller det røde avstandsstykket.\nBytt batteriene.", "Поднимите блок вертикально вместе с четырьмя опорами и гироскопом или красной проставкой.\nЗамените батарейки.", "Hebe den Stein mit allen vier Beinen und dem Gyro oder dem roten Abstandhalter gerade hoch.\nWechsle die Batterien."]
+        - plate: compact-bot-step-63
+          hint: fromFront
+          text: ["Refit the brick as in steps 48–53.\nReconnect A, B and C as in step 58.\nIf fitted, check the gyro cable against step 59.", "Sett klossen på igjen som i trinn 48–53.\nKoble til A, B og C igjen som i trinn 58.\nHar du gyro, sjekk kabelen mot trinn 59.", "Установите блок по шагам 48–53.\nПодключите кабели A, B и C, как в шаге 58.\nЕсли есть гироскоп, проверьте его кабель по шагу 59.", "Setze den Stein wie in den Schritten 48–53 wieder ein.\nSchließe A, B und C wie in Schritt 58 wieder an.\nPrüfe bei eingebautem Gyro das Kabel anhand von Schritt 59."]

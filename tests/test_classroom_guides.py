@@ -33,7 +33,7 @@ class Guides(unittest.TestCase):
         self.assertEqual(len(external), 143)
         self.assertTrue(public.isdisjoint(r["id"] for r in external))
         self.assertEqual(public | {r["id"] for r in external}, {r["id"] for r in rows})
-        self.assertEqual(len({r["id"] for r in rows}), 195)
+        self.assertEqual(len({r["id"] for r in rows}), 196)
 
     def test_partial_public_picture_sequence_cannot_replace_local_work(self):
         self.assertEqual(sum(map(len, sequences().values())), 54)

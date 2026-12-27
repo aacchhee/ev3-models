@@ -51,6 +51,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
 | [SH3LL Game](robots/sh3ll-game) | Red · incomplete steps | — |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | — |
+| [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
 | [SPIK3R](robots/spik3r) | Red · incomplete steps | — |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |

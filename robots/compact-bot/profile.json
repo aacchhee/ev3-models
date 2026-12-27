@@ -8,7 +8,7 @@
     {
       "id": "compact-bot",
       "name": "Compact Bot",
-      "kit": 45544,
+      "kit": "45544 + 1 large motor",
       "lesson": "compact-bot",
       "ports": {
         "A": "large",
@@ -20,7 +20,10 @@
       "drive": [
         "B",
         "C"
-      ]
+      ],
+      "roles": {
+        "A": "wireMiddle"
+      }
     }
   ]
 }

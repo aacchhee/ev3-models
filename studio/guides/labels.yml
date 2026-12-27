@@ -196,5 +196,10 @@ modelDirectory: ["Model files", "Modellfiler", "Файлы модели", "Model
 
 colourLeft: ["Left colour sensor", "Venstre fargesensor", "Левый датчик цвета", "Linker Farbsensor"]
 colourRight: ["Right colour sensor", "Høyre fargesensor", "Правый датчик цвета", "Rechter Farbsensor"]
+wireFlagCable: ["Medium motor cable for flag", "Kabel til flaggets mellomstore motor", "Кабель среднего мотора флага", "Kabel zum mittleren Flaggenmotor"]
 wireLeft: ["Left motor", "Venstre motor", "Левый мотор", "Linker Motor"]
 wireRight: ["Right motor", "Høyre motor", "Правый мотор", "Rechter Motor"]
+wireColourLeft: ["Left colour sensor", "Venstre fargesensor", "Левый датчик цвета", "Farbsensor links"]
+wireColourRight: ["Right colour sensor", "Høyre fargesensor", "Правый датчик цвета", "Farbsensor rechts"]
+wireMiddle: ["Middle motor", "Midtre motor", "Центральный мотор", "Motor in der Mitte"]
+wireLift: ["Lift motor", "Løftemotor", "Мотор подъёма", "Hubmotor"]

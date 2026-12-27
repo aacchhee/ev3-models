@@ -11,8 +11,8 @@ from buildsteps import HERE, WHOLE, WITHIN, piece, rows
 CREDIT = "Drawn by Brick Studio. Parts from LDraw.org, CC BY 2.0 and CC BY 4.0."
 INNER = {"54715c01": "54725c01", "53793c00": "55968", "99550c01": "99617c01", "99535c01": "99543", "99385c01": "99386"}
 
-# These are drawn from their front, where the button, the lens or the eyes are. From behind they all look alike.
-FRONT = {"99385c01", "95648", "95650", "95652", "95654", "99380", "53793c00", "53793", "53792", "55969", "64892"}
+# These are drawn from their front, where the button, the lens, the eyes or the charging socket are. From behind they all look alike.
+FRONT = {"99385c01", "95648", "95650", "95652", "95654", "95656", "99380", "53793c00", "53793", "53792", "55969", "64892"}
 
 
 def main():

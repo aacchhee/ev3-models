@@ -175,7 +175,7 @@ preview, feedback checks and release mask.
 
 ## Future read-only wiring check
 
-The inspector accepts the ten standard names, all 31 EV3Lessons
+The inspector accepts the ten standard names, all 32 EV3Lessons
 lesson names, the [12 Home bonus builds](ROBOTSQUARE.md) and
 [FLLCasts exercise identifiers](FLLCASTS.md) such as `fll-554`.
 For example, `discovery` requires only B and C, while

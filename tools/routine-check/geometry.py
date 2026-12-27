@@ -155,6 +155,19 @@ def volume_faults(R):
     return out
 
 
+def motor_bearings(R):
+    """95658 may be split into housing and rotor, with a free rotation about local X."""
+    for i, (_, _, part, _, case) in enumerate(R):
+        if part != '99550c01':
+            continue
+        matches = [j for j, (_, _, hub, _, rotor) in enumerate(R)
+                   if hub == '99617c01'
+                   and np.linalg.norm(case[:3, 3] - rotor[:3, 3]) < .01
+                   and np.linalg.norm(case[:3, 0] - rotor[:3, 0]) < .001]
+        if len(matches) == 1:
+            yield i, matches[0]
+
+
 def graph_faults(R):
     """Floating parts, and beams, frames or panels that hang on a single pin or axle line."""
     from joints import joints
@@ -169,7 +182,7 @@ def graph_faults(R):
     stuck_on = welds(R)
 
     E = collections.defaultdict(set)
-    for a, b in [(m, h) for m, h, *_ in J] + stuck_on:
+    for a, b in [(m, h) for m, h, *_ in J] + stuck_on + list(motor_bearings(R)):
         E[a].add(b); E[b].add(a)
     seen, groups = set(), []
     for i in range(N):

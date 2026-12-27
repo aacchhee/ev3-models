@@ -131,24 +131,18 @@ def domabot(robot):
 
 @brick_lesson(robot=build.TripleTorque)
 def triple_torque(robot):
-    left = robot.reflection(1)
-    right = robot.reflection(3)
-    mm = robot.distance_mm(4)
-    robot.log(left, right, mm)
-    if max(left, right) >= 60:
-        robot.show("Edge")
-    elif mm == 2550:
-        robot.show("No echo")
-    elif mm <= 200:
-        if robot.button(2):
-            robot.try_flipper()
-    else:
-        robot.quarter_wheel()
+    robot.mission()
 
 
 @brick_lesson(robot=build.SimpleSuGo)
 def simple_sugo(robot):
     """Use the configured downward colour sensors, independently of their sockets."""
+    robot.mission()
+
+
+@brick_lesson(robot=build.SimpleSuGoStandard)
+def simple_sugo_standard(robot):
+    """Standard with both downward sensors. The flag stays parked."""
     robot.mission()
 
 

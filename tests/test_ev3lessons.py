@@ -22,14 +22,14 @@ class Designs(TestCase):
             2: "roost3r",
             6: ("enterprise discovery droidbot-2 droidbot-jr homi3 endeavour cyberbot nxt-rov3r "
                 "nxtbot nxt-driving-base nxt-camp-bot domabot sambot four-wheel-sumo "
-                "wytch3 seesaw"),
+                "wytch3 seesaw simple-sugo-standard"),
             7: "cor3 driving-bas3 compact-bot triple-torque flipper-sumo east3r-bunny",
             9: "simple-sugo porter",
         }
         masks = {name: mask for mask, names in expected.items() for name in names.split()}
         self.assertEqual(set(masks), set(COMMUNITY_MODELS))
-        self.assertEqual(len(masks), 27)
-        self.assertEqual(len(COMMUNITY_PROFILES), 31)
+        self.assertEqual(len(masks), 28)
+        self.assertEqual(len(COMMUNITY_PROFILES), 32)
         self.assertEqual(COLLECTIONS["ev3lessons"], COMMUNITY_PROFILES)
         for name, mask in masks.items():
             self.assertEqual(DEMOS[name].lesson().motor_mask, mask, name)
@@ -132,7 +132,7 @@ class Designs(TestCase):
                 self.assertIn(("stop", 0, 15, 0), events)
 
     def test_ring_edge_precedes_tool_and_motion(self):
-        self.assertEqual(moves(replay("triple-torque").events), [(6, -15, 270)])
+        self.assertEqual(moves(replay("triple-torque").events), [(6, 15, 30)] * 9)
         for a, b, mm, button, masks in ((60, 30, 100, 2, []), (30, 60, 100, 2, []),
                                         (30, 30, 2550, 2, []), (30, 30, 100, 0, []),
                                         (30, 30, 100, 2, [1, 1])):

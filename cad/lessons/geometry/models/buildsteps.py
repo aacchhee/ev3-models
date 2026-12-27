@@ -1,5 +1,10 @@
 """Turn a finished author model and a written building order into drawings, texts and a staged LDraw file.
 
+For stable plans (format "lessons") use model.ldr and a single plan.json.
+Use --output to choose a scratch directory. Without --output, --check checks
+the saved BUILD.md and public.yml. --only also accepts stable step IDs or cover.
+Legacy plans keep their original behaviour.
+
 Usage: python3 -B buildsteps.py MODEL [--draw FOLDER_WITH_LDRAW_ZIP] [--only 3,7-9] [--views] [--look]
 --look checks that every hole and every new part of a step can be seen (geometry/sight.py) and keeps a better view, or a second one,
 in sights.json. Run it after a change of the plan, before drawing. A step that it cannot solve is printed: split it or give it another eye.
@@ -160,7 +165,10 @@ def check(plan, total):
 def pictures(plan, parts, name):
     """What each drawing shows: earlier parts first, new and joining ones last."""
     jobs, built, loose, plugs, short = [], [], set(), [], {}
+    saved = {}
     for n, step in enumerate(plan, 1):
+        if "restore" in step:
+            built = saved[step["restore"]].copy()
         new = step.get("join", []) + step["refs"]
         if step.get("only") is not None:
             before = step["only"]
@@ -174,6 +182,10 @@ def pictures(plan, parts, name):
         if draw := step.get("draw"):
             before, new = [r for r in before if r in draw], [r for r in new if r in draw]
         built += step["refs"]
+        if "id" in step and "off" in step:
+            built = [r for r in built if r not in moved]
+        if "id" in step:
+            saved[step["id"]] = [r for r in built if r not in loose]
         owner = lambda w: int(str(w).partition(":")[0])
         out = [w for w in step.get("unplug", []) if owner(w) in before]
         assert set(step.get("unplug", [])) <= set(plugs), (n, "unplug")
@@ -264,6 +276,8 @@ def label(step):
 
 def seen(sights, step, known):
     """The main view of a step and the second one or None, after geometry/sight.py."""
+    if "id" in step:
+        return step["eye"], step.get("second")
     found = sights.get(label(step))
     return (found["eye"], found["second"]) if found and found["wish"] == list(wished(step, known)) else (wished(step, known), None)
 
@@ -272,6 +286,8 @@ def ready(archive, plan, known):
     """Every worker opens the parts library for itself."""
     from connections import Library  # noqa: PLC0415
     global TASK
+    if "id" in plan[0]:
+        from lesson import LessonLibrary as Library
     TASK = Library(archive), plan, known
 
 
@@ -436,7 +452,9 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     cli.add_argument("model")
     cli.add_argument("--draw", type=Path)
+    cli.add_argument("--output", type=Path)
     cli.add_argument("--only")
+    cli.add_argument("--visibility", action="store_true", help="check planned cameras and connecting pins")
     cli.add_argument("--look", action="store_true", help="find a view for every step in which its holes can be seen, then stop")
     cli.add_argument("--check", action="store_true", help="only report steps whose parts cannot be drawn on a possible way")
     cli.add_argument("--keep", action="store_true", help="with --views: rate only the steps that views.json does not have")
@@ -444,52 +462,110 @@ def main():
     a = cli.parse_args()
     folder = HERE / a.model
     book = json.loads((folder / "plan.json").read_text(encoding="utf8"))
-    source = folder / book.get("source", "author.ldr")
-    lines = rows(source)
-    plan, notes = book["steps"], [f"0 // Changed by Brick Studio: {x}" for x in book.get("notes", [])]
-    for ref, (why, line) in book.get("fix", {}).items():
-        assert (line.split()[14] == lines[int(ref)-1].split()[14] or "instead of" in why) and line != lines[int(ref)-1], ref
-        lines[int(ref)-1] = line
-        notes.append(f"0 // Changed by Brick Studio, part {ref} of the author's file: {why}")
-    for why, line in book.get("add", []):
-        lines.append(line)
-        notes.append(f"0 // Added by Brick Studio, part {len(lines)}: {why}")
-    parts = [piece(line) for line in lines]
-    check(plan, len(parts))
-    ours = source.name == "model.ldr"
-    model, build_file = ("order.ldr", "STEPS.md") if ours else ("model.ldr", "BUILD.md")
-    head = [line for line in source.read_text(encoding="utf-8-sig").splitlines() if line.startswith("0") and not (ours and re.match(r"0 (STEP|//)", line))]
-    head.append("0 // Building order by Brick Studio, not by the original designer. Not built with real parts.")
-    finished = book.get("finished", len(plan))
-
-    def stage(name, steps, notes, gone=()):
-        staged = head + notes
-        for n, step in enumerate(steps, 1):
-            if refs := [r for r in step["refs"] if r not in gone]:
-                if n > 1: staged.append("0 STEP")
-                staged += [f"0 // Step {n}. {' '.join(step['text'][0])}", *(lines[r-1] for r in refs)]
-        (folder / name).write_text("\n".join(staged)+"\n", encoding="utf8", newline="\n")
-
-    if any(step["refs"] for step in plan[finished:]):
-        changed = len(notes)-len(book.get("add", []))
-        stage(model, plan[:finished], notes[:changed])
-        stage("option.ldr", plan, [f"0 // The robot with the option of steps {finished+1} to {len(plan)}, without the parts that come off for it."]
-              + notes, {r for step in plan[finished:] for r in step.get("away", [])})
+    stable = book.get("format") == "lessons"
+    if stable:
+        sys.path.insert(0, str(HERE.parents[2]))
+        from step_plan import load
+        # The combined reader includes mutually exclusive actions. Validate
+        # every path, draw shared steps on the first path and export an order
+        # and a countable reader per option, retaining the displayed numbers.
+        options, indexed, steps = {}, {}, {}
+        for option in book.get("choices", [None]):
+            branch, pieces, _ = load(folder, option)
+            indexed.update(pieces)
+            options[option] = {s["id"] for s in branch["steps"]}
+            for step in branch["steps"]:
+                steps.setdefault(step["id"], step)
+        book["steps"] = [steps[s["id"]] for s in book["steps"]]
+        # The legacy picture functions access a placement as parts[ref-1].
+        # Use a sparse keyed lookup, even if the file happens to be in ID order.
+        lines = {ref-1: line for ref, line in indexed.items()}
+        parts = {i: piece(line) for i, line in lines.items()}
+        plan = book["steps"]
+        names = {s["id"]: n for n, s in enumerate(plan, 1)}
+        finished = names[book["finished"]] if "finished" in book else len(plan)
+        ours, build_file, known = False, "BUILD.md", {}
+        if a.views:
+            cli.error("Choose cameras in plan.json, use --look to test them")
+        if a.output:
+            folder = a.output
+            folder.mkdir(parents=True, exist_ok=True)
+        if a.draw and not (a.output or a.check):
+            cli.error("Use --output for rendering a stable plan")
     else:
-        stage(model, plan, notes)
-    known = json.loads((folder/"views.json").read_text(encoding="utf8")) if (folder/"views.json").is_file() else {}
+        if a.output:
+            cli.error("--output requires a stable lessons plan")
+        source = folder / book.get("source", "author.ldr")
+        lines = rows(source)
+        plan, notes = book["steps"], [f"0 // Changed by Brick Studio: {x}" for x in book.get("notes", [])]
+        for ref, (why, line) in book.get("fix", {}).items():
+            assert (line.split()[14] == lines[int(ref)-1].split()[14] or "instead of" in why) and line != lines[int(ref)-1], ref
+            lines[int(ref)-1] = line
+            notes.append(f"0 // Changed by Brick Studio, part {ref} of the author's file: {why}")
+        for why, line in book.get("add", []):
+            lines.append(line)
+            notes.append(f"0 // Added by Brick Studio, part {len(lines)}: {why}")
+        parts = [piece(line) for line in lines]
+        check(plan, len(parts))
+        ours = source.name == "model.ldr"
+        model, build_file = ("order.ldr", "STEPS.md") if ours else ("model.ldr", "BUILD.md")
+        head = [line for line in source.read_text(encoding="utf-8-sig").splitlines() if line.startswith("0") and not (ours and re.match(r"0 (STEP|//)", line))]
+        head.append("0 // Building order by Brick Studio, not by the original designer. Not built with real parts.")
+        finished = book.get("finished", len(plan))
+
+        def stage(name, steps, notes, gone=()):
+            staged = head + notes
+            for n, step in enumerate(steps, 1):
+                if refs := [r for r in step["refs"] if r not in gone]:
+                    if n > 1: staged.append("0 STEP")
+                    staged += [f"0 // Step {n}. {' '.join(step['text'][0])}", *(lines[r-1] for r in refs)]
+            (folder / name).write_text("\n".join(staged)+"\n", encoding="utf8", newline="\n")
+
+        if any(step["refs"] for step in plan[finished:]):
+            changed = len(notes)-len(book.get("add", []))
+            stage(model, plan[:finished], notes[:changed])
+            stage("option.ldr", plan, [f"0 // The robot with the option of steps {finished+1} to {len(plan)}, without the parts that come off for it."]
+                  + notes, {r for step in plan[finished:] for r in step.get("away", [])})
+        else:
+            stage(model, plan, notes)
+        known = json.loads((folder/"views.json").read_text(encoding="utf8")) if (folder/"views.json").is_file() else {}
     def texts():
-        views = json.loads((folder/"sights.json").read_text(encoding="utf8")) if (folder/"sights.json").is_file() else {}
+        views = {} if stable else json.loads((folder/"sights.json").read_text(encoding="utf8")) if (folder/"sights.json").is_file() else {}
         build, public = [f"# {a.model}: building order by Brick Studio", ""], ["  chapters:"]
         q = lambda t: json.dumps(t, ensure_ascii=False)
+        if stable:
+            from book import heading, box, load as read_json, GUIDES
+            lengths = read_json(GUIDES / "lengths.json")
+            build = heading(a.model, book["reader"])
+            public[:0] = [f"  {k}: {q(v)}" for k, v in book["reader"].items()]
+        orders, readers = ({o: [] for o in options}, {o: [] for o in options}) if stable else ({}, {})
+        prefix = "../../../../../studio/guides/lessons/cad-tracked" if stable else "steps"
         for n, step in enumerate(plan, 1):
             got = tray([parts[r-1] for r in step["refs"] if r not in step.get("again", [])], step.get("cables", {}))
+            if stable:
+                for option, included in options.items():
+                    if step["id"] not in included:
+                        continue
+                    order = orders[option]
+                    if order:
+                        order.append("0 STEP")
+                    order.append(f"0 // {n} {step['id']}")
+                    for ref in step["refs"]:
+                        order.extend([f"0 !BRICKSTUDIO ID {ref}", lines[ref-1]])
+                    readers[option].append({
+                        "id": step["id"], "text": step["text"],
+                        "parts": {k: int(v) for k, v in (t.split(":") for t in got.split())},
+                        "pictures": [f"steps/{a.model}-step-{n:02}.png"]})
             if "chapter" in step:
                 build += [f"## {' · '.join(step['chapter'])}", ""]
                 public += [f"    - title: [{', '.join(map(q, step['chapter']))}]", "      steps:"]
-            build += [f"### {n} / {len(plan)}", "", *(f"**{lang}**\n\n" + "".join(f"{i}. {x}\n" for i, x in enumerate(t, 1)) for lang, t in zip(LANGS, step["text"], strict=True)),
-                      got.replace(":", " × "), "", *([f"Page {step['page']} of the author's guide.", ""] if "page" in step else []),
-                      *([f"![{n}](steps/{a.model}-step-{n:02}.png)", ""] if step.get("own", True) else [])]
+            build += [f"### {n} / {len(plan)}", ""]
+            if stable:
+                build.extend(box(got, lengths))
+                build += [f"![{n}]({prefix}/{a.model}-step-{n:02}.png)", ""]
+            build += [*(f"**{lang}**\n\n" + "".join(f"{i}. {x}\n" for i, x in enumerate(t, 1)) for lang, t in zip(LANGS, step["text"], strict=True)),
+                      *([] if stable else [got.replace(":", " × "), ""]), *([f"Page {step['page']} of the author's guide.", ""] if "page" in step else []),
+                      *([f"![{n}]({prefix}/{a.model}-step-{n:02}.png)", ""] if not stable and step.get("own", True) else [])]
             shows = step["refs"] or step.get("join") or step.get("plugs") or step.get("back")
             eye, second = seen(views, step, known)
             front = book.get("front") if n <= book.get("faces", len(plan)) else None
@@ -505,8 +581,19 @@ def main():
             else:
                 public += [f"        - page: {page}"]
             public += [f"          text: [{', '.join(q(chr(10).join(t)) for t in step['text'])}]"]
-        (folder / build_file).write_text("\n".join(build), encoding="utf8", newline="\n")
-        (folder / "public.yml").write_text("\n".join(public)+"\n", encoding="utf8", newline="\n")
+        outputs = {build_file: "\n".join(build), "public.yml": "\n".join(public)+"\n"}
+        for target, value in outputs.items():
+            if stable and a.check:
+                if (folder / target).read_text(encoding="utf8") != value:
+                    raise SystemExit(f"Stale {folder / target}")
+            else:
+                (folder / target).write_text(value, encoding="utf8", newline="\n")
+        if stable and a.output and not a.check:
+            for option in options:
+                suffix = "-" + option if option else ""
+                (folder / f"order{suffix}.ldr").write_text("\n".join(orders[option])+"\n", encoding="utf8")
+                data = json.dumps({"steps": readers[option]}, ensure_ascii=False)
+                (folder / f"reader{suffix}.json").write_text(data, encoding="utf8")
         return views
 
     sights = texts()
@@ -514,10 +601,24 @@ def main():
     if not a.draw: return
     wanted = None
     if a.only:
-        wanted = {i for r in a.only.split(",") for i in range(int(r.split("-")[0]), int(r.split("-")[-1])+1)}
+        wanted = set()
+        for token in a.only.split(","):
+            if stable and token in names:
+                wanted.add(names[token])
+            elif stable and token == "cover":
+                wanted.add(0)
+            elif re.fullmatch(r"\d+(-\d+)?", token):
+                start, end = int(token.split("-")[0]), int(token.split("-")[-1])
+                if not 1 <= start <= end <= len(plan):
+                    cli.error(f"Bad range {token}")
+                wanted.update(range(start, end+1))
+            else:
+                cli.error(f"Unknown step {token}")
     jobs = [j for j in pictures(plan, parts, a.model) if not wanted or j[0] in wanted]
     from connections import Library  # noqa: PLC0415 - only for drawing
     import prepare  # noqa: PLC0415
+    if stable:
+        from lesson import LessonLibrary as Library, add_routes, routed
     library = Library(a.draw / "ldraw-library.zip")
     prepare.BUILD = a.draw.resolve()
     if a.views or a.look:
@@ -527,20 +628,32 @@ def main():
         texts()
         return
     jobs = [pulled(library, j, plan[j[0]-1]) for j in jobs]
+    if a.visibility:
+        from lesson import visibility
+        return visibility(library, jobs, plan)
     if a.check: return
-    prepare.geometry({p[0] for j in jobs for p in j[3]}, prefix=a.model+"-")
+    cover = book.get("cover") if stable and (not wanted or 0 in wanted) else None
+    full = [parts[r-1] for r in cover["refs"]] if cover else []
+    prepare.geometry({p[0] for j in jobs for p in j[3]} | {p[0] for p in full}, prefix=a.model+"-")
+    source = prepare.BUILD / f"{a.model}-cad.json"
+    if stable:
+        add_routes(source, book.get("routes", {}), book.get("routeEnds"))
+    if cover:
+        full = routed(full, cover.get("routes", []))
+        render([[str(folder / f"{a.model}.png"), cover["eye"], full, 0, False, [], False, [], None, 720]], source)
     if a.views:
         return pick(plan, [j[:7] for j in jobs], folder, prepare.BUILD / f"{a.model}-cad.json", known if a.keep else {})
     (folder / "steps").mkdir(exist_ok=True)
-    draw([j for j in jobs], plan, parts, sights, known, library, folder/"steps", prepare.BUILD / f"{a.model}-cad.json")
+    if jobs:
+        draw(jobs, plan, parts, sights, known, library, folder/"steps", source, book.get("routes", {}))
 
 
 def render(tasks, source):
     """tasks: [file, eye, rows, before, new parts there?, arrows, upside down?, rings, focus, size] for renderer.cjs."""
     script = ("process.env.EV3_CAD_SOURCE=process.argv[1];const{render}=require(process.argv[2]);"
-              "for(const [file,eye,rows,before,fresh,arrows,down,rings,focus,size] of JSON.parse(require('fs').readFileSync(0,'utf8')))"
-              "{const s=render(rows,eye,size,file,2,[0,down?1:-1,0],before,{outline:fresh?'all':false,seams:true,arrows,rings,focus});"
-              "console.log(JSON.stringify({parts:[...s],heads:s.heads,grid:s.grid,size:s.size,scale:s.scale}))}")
+              "for(const [file,eye,rows,before,fresh,arrows,down,rings,focus,size,tags] of JSON.parse(require('fs').readFileSync(0,'utf8')))"
+              "{const s=render(rows,eye,size,file,2,[0,down?1:-1,0],before,{outline:fresh?'all':false,seams:true,arrows,rings,focus,tags});"
+              "console.log(JSON.stringify({parts:[...s],heads:s.heads,grid:s.grid,size:s.size,scale:s.scale,labels:s.labels}))}")
     out = subprocess.run(["node", "-e", script, str(source), str(HERE.parents[1] / "renderer.cjs")], input=json.dumps(tasks), text=True, check=True, capture_output=True)
     return [json.loads(line) for line in out.stdout.splitlines()]
 
@@ -567,7 +680,7 @@ def box(library, rows):
 SMALL = 45  # A ring that is less than this many pixels wide in a picture of 1200 gets a close-up.
 
 
-def draw(jobs, plan, parts, sights, known, library, folder, source):
+def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None):
     from sight import look as check_view  # noqa: PLC0415
     tasks, extra = [], {}
     for n, file, _, rows, before, new, arrows, more in jobs:
@@ -578,7 +691,7 @@ def draw(jobs, plan, parts, sights, known, library, folder, source):
             view = check_view(library, more[0], more[1], more[2], arrows, [eye, second], search=False)
             rings = view["rings"]
             points = [r[0] for r in rings]+[p for arrow in arrows for p in arrow]
-            if new and rings and before and not step.get("turned"):
+            if new and rings and before and not step.get("turned") and step.get("closeup", True):
                 points = [*points, *box(library, rows[before:]).tolist()]
                 whole, near = 1188/max(span(box(library, rows), eye)), 1188/max(160, *(span(points, eye)+60))
                 if 18*whole < SMALL and near > 1.3*whole:
@@ -588,6 +701,8 @@ def draw(jobs, plan, parts, sights, known, library, folder, source):
                                       if not view["need"] or min(np.linalg.norm(np.array(arrow[1])-q) for q in np.array(view["need"])) < 60]
                 middle = np.mean(about, 0)
                 about += (middle+130*np.concatenate([np.eye(3), -np.eye(3)])).tolist()  # Enough of the robot to know the place.
+                if step.get("secondWhole"):
+                    about = None
                 extra.setdefault(n, []).append(("second", [str(folder/file.replace(".png", "-second.png")), second, rows, before, bool(new), arrows, down, view["rings2"], about, 560]))
             if focus:
                 extra.setdefault(n, []).append(("whole", [str(folder/file.replace(".png", "-whole.png")), eye, rows, before, bool(new), [], down, [], None, 300]))
@@ -597,21 +712,37 @@ def draw(jobs, plan, parts, sights, known, library, folder, source):
             along = (toward+1.2*axle*(1 if axle @ toward > 0 else -1)).tolist()  # Look nearly along the axle, from the side that the drawing shows.
             for way, shown in (("right", wheel), ("wrong", turned(wheel))):
                 extra.setdefault(n, []).append((way, [str(folder/file.replace(".png", f"-{way}.png")), along, shown, 0, True, [], False, [], None, 400]))
-        tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200])
+        if step.get("routes"):
+            from lesson import routed
+            # During removal, fade cables that remain on the stationary assembly.
+            fixed = step.get("fixedRoutes", [])
+            rows = routed(rows[:before], fixed) + rows[before:]
+            before += len(fixed)
+            rows = routed(rows, [route for route in step["routes"] if route not in fixed])
+            if not new and step.get("away"):
+                before = len(rows) - len(step["routes"])
+        tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags")])
     out = render(tasks, source)
     if extra: render([task for step in extra.values() for _, task in step], source)
     for (n, file, _, _, _, new, arrows, _), task, found in zip(jobs, tasks, out, strict=True):
         small = {kind: Path(job[0]) for kind, job in extra.get(n, [])}
+        if found.get("labels"):
+            from lesson import annotate
+            pixels, chunks = read(folder/file)
+            write(folder/file, annotate(pixels, found["labels"]), chunks)
         said = ""
         if "whole" in small:
             picture = read(small["whole"])[0]
             said = ", close-up"+("" if corner(folder/file, picture, found["grid"]) else " without room for the whole robot")
         panels = [framed(read(small["second"])[0])] if "second" in small else []
         if "right" in small: panels += compare(small["right"], small["wrong"])
+        if detail := plan[n-1].get("detail"):
+            from cutaway import cutaway
+            panels.append(framed(cutaway(library, parts, detail)))
         if panels: beside(folder/file, panels)
         for path in small.values(): path.unlink(missing_ok=True)
         own = {*plan[n-1]["refs"], *(f"plug {w}" for w in plan[n-1].get("plugs", []))} if len(plan[n-1]["refs"]) < 20 else ()
-        hidden = [f"{r} {parts[r-1][0] if isinstance(r, int) else ''} ({s} px)" for r, s in zip(new, found["parts"][-len(new):]) if s < 150 and r in own]
+        hidden = [f"{r} {parts[r-1][0] if isinstance(r, int) else ''} ({s} px)" for r, s in zip(new, found["parts"][:len(new)]) if s < 150 and r in own]
         print(f"step {n}: {len(new)} new, {len(arrows)} arrows, {len(task[7])} rings"+said+(", second view" if "second" in small else "")+(", barely visible: " + ", ".join(hidden) if hidden else "")
               + "".join(f", arrow {i} hides its head" for i, (share, _) in enumerate(found["heads"], 1) if share < .5 and not task[7] and "second" not in small)
               + "".join(f", arrow {i} is seen end-on" for i, (_, long) in enumerate(found["heads"], 1) if long < 45))

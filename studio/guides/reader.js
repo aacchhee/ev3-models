@@ -475,7 +475,7 @@ function showCredits(course) {
   else video.href=selected.youtube;
   const changes=link.hidden ? '' : credit.slice(byline.length);
   const rover=['discovery','endeavour','droidbot-2'].includes(section);
-  const addCredit=(redrawn||hasPlates) && !(rover && credit.includes('LDraw.org'));
+  const addCredit=(redrawn||hasPlates) && !(rover ? credit.includes('LDraw.org') : credit.includes('LDraw'));
   el('changes').textContent=changes+(addCredit ? ' · '+t(rover ? 'roverRedraw' : 'redraw') : '');
   el('drawingTerms').hidden=!info?.own || !!info.license;
   el('licence').hidden=!course || !!info && !info.license && !info.own;
@@ -587,7 +587,7 @@ function showCourse() {
         el('drawings').append(thumb);
       }
       if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
-      const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector('span:not([hidden])').textContent);
+      const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector(':scope>span[lang]:not([hidden])').textContent);
       view.className='plate';
       // The hint says from which side the robot is seen and what the full colours mean. Empty: a cable is led on a loose part.
       const hint=step.dataset.hint ?? 'added';
@@ -903,7 +903,7 @@ function showParts() {
 }
 function introduction(id) {
   const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
-  el('summary').textContent=summary[locale];
+  el('summary').textContent=(guide!==id && variants[guide]?.about || summary)[locale];
   // Limits and motor directions of our own models belong beside the tasks, where the program is written.
   el('use').hidden=!use.length;
   el('useTitle').textContent=t('projectSetup');
@@ -1002,9 +1002,10 @@ function show() {
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
+    const role=p.roles?.[port] ?? p.ports[port];
     const pair=(version==='discovery-dual' || version==='droidbot-2') && p.ports[port]==='color';
     const name=pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
-      t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
+      t(side<0 ? role : side===0 ? 'wireLeft' : 'wireRight');
     const number=p.optionalParts[port];
     const device=number==='53787'?partCards[number].name[locale]:name;
     box.append(pin,number ? partLine('span',device+' '+number+' · '+t('optional')) : node('span',name));

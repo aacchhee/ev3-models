@@ -4,6 +4,10 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/triple-torque/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/triple-torque/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+[Build notes](../../cad/lessons/geometry/models/triple-torque/BUILD.md)
+
 Source · [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf)
 
 [Python profiles](profile.json) · `triple-torque`

@@ -1,11 +1,11 @@
 # What students can program offline
 
 Coverage is measured against classroom tasks and the devices declared in
-the project. The inventory has 208 selectable profiles, including variants
-and shared designs, and 142 example programs. `robot_for(name).api()`
+the project. The inventory has 207 selectable profiles, including variants
+and shared designs, and 141 example programs. `robot_for(name).api()`
 lists the supported calls. `python -m examples NAME --api` shows signatures.
-The [profile matrix](tests/test_profiles.py) builds and simulates 5,112
-profile/method combinations across 199 distinct method names. The matrix
+The [profile matrix](tests/test_profiles.py) builds and simulates 5,108
+profile/method combinations across 195 distinct method names. The matrix
 supplies synthetic wheel dimensions for geometry methods. Set measured
 dimensions on real builds before using those calls. The matrix also
 replays every mission after swapping input and motor ports. It checks
@@ -19,8 +19,8 @@ This evidence cannot prove every combination or physical behavior.
 | Build a student robot class | Subclass `robot_for(...)` or an existing build, use `@brick_method` for brick decisions and `@command` for trusted recording | [Examples](examples/profile.py) |
 | Fuse sensors and log the result | Named integer variables, grouped samples, arithmetic, small lookup tables, LCD, LEDs and logs | [Input and display tests](https://github.com/aacchhee/ev3-libs/blob/main/tests/test_devices.py) |
 | Compare PC and standalone | Both launch paths compile the same image. Build and inspect it locally | [Compiler and runner tests](https://github.com/aacchhee/ev3-libs/blob/main/tests/test_robot.py) |
-| Follow a line, stop at a color or distance, align or turn | 33 line followers, 11 dual layouts, 39 obstacle approaches and 21 gyro-turn layouts | [Navigation](NAVIGATION.md) |
-| Operate a tool, position an axis, compare motors | 171 powered profiles, 161 with at least two motors, 30 with a touch input and motor. Physical suitability for homing requires separate verification | [Axes](https://github.com/aacchhee/ev3-libs/blob/main/AXES.md) |
+| Follow a line, stop at a color or distance, align or turn | 34 line followers, 11 dual layouts, 40 obstacle approaches and 20 gyro-turn layouts | [Navigation](NAVIGATION.md) |
+| Operate a tool, position an axis, compare motors | 170 powered profiles, 160 with at least two motors, 29 with a touch input and motor. Physical suitability for homing requires separate verification | [Axes](https://github.com/aacchhee/ev3-libs/blob/main/AXES.md) |
 | Use the brick for interaction or data collection | Display graphics, remote input, beacon seeking, passive knobs and timestamped logs | [Builders](BUILDERS.md) |
 | Export a class experiment | `download_data`, CSV and SVG. Preserve the latest log before another logging run | [Readings](https://github.com/aacchhee/ev3-libs/blob/main/readings.py) |
 | Handle faults | Guarded results, preflight checks, encoder monitoring, bounded commands, failed-log marker and live cancellation | [Motion tests](tests/test_axes.py) and [feedback tests](tests/test_guidance.py) |

@@ -18,7 +18,7 @@ class Wiring(TestCase):
             self.assertEqual(cls.profile.wiring, layout.devices())
             self.assertEqual(cls.profile.optional, flag)
             for brightness in (20, 80):
-                lesson = snippet(cls, ["if r.at_edge():", "    r.retreat()",
+                lesson = snippet(cls, ["r.zero_flag()", "if r.at_edge():", "    r.retreat()",
                                        "elif r.distance_mm() < 200:", "    r.move_flag()"])
                 events, status, _ = simulate(lesson, inputs={edge: (29,[brightness]), distance: (30,[120])},
                                              motor_types=types(cls.profile))
