@@ -51,7 +51,7 @@ def sync(key, folder, check):
         raise ValueError('Unexpected public.yml format')
     end = re.search(r'(?m)^[^\s]', text[start:]).start() + start
     publish(path, text[:start] + block + '\n\n' + text[end:], check)
-    return yaml.safe_load(path.read_text(encoding='utf8'))[key]
+    return yaml.load(path.read_text(encoding='utf8'), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))[key]
 
 
 def box(key, tray, lengths, url):
