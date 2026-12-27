@@ -6,7 +6,6 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
-GUIDES = ROOT / "studio/guides/lessons"
 sys.path[:0] = [str(HERE.parent), str(ROOT / "cad")]
 import step_plan
 import buildsteps as sheets
@@ -44,7 +43,8 @@ def documents(book, plan, parts, lines):
     reader = book["reader"]
     front = reader["front"]
     steps, staged = [], []
-    build = ["# endeavour: building order by Brick Studio", ""]
+    build = ["# Endeavour building order by Brick Studio", "",
+             "[Source and credits](CREDITS.md) · [Drawing recipe](REBUILD.md)", ""]
     public = ["  chapters:"]
     def quoted(items):
         return "[" + ", ".join(json.dumps(x, ensure_ascii=False) for x in items) + "]"
@@ -95,7 +95,8 @@ def main():
     cli = ArgumentParser(description=__doc__)
     cli.add_argument("--output", type=Path, default=ROOT / "build/endeavour")
     cli.add_argument("--only", help="one or more comma-separated step IDs or numbers")
-    cli.add_argument("--images", action="store_true")
+    cli.add_argument("--images", action="store_true", help="draw all steps and both covers")
+    cli.add_argument("--covers", action="store_true", help="draw both covers")
     cli.add_argument("--check", action="store_true")
     args = cli.parse_args()
     output = args.output.resolve()
@@ -110,19 +111,37 @@ def main():
             raise ValueError(f"{file} differs from the plan")
         (output/file).write_text(value, encoding="utf8")
     print(f"{len(frames)} frames, {len(parts)} placements")
-    if not (args.images or args.only):
+    if not (args.images or args.only or args.covers):
         return
+    import details
     wanted = set(args.only.split(",")) if args.only else set()
-    jobs = [j for j in sheets.pictures(plan, parts, "endeavour")
-            if not wanted or str(j[0]) in wanted or plan[j[0]-1]["id"] in wanted]
-    if len(jobs) != (len(wanted) or len(plan)):
+    raw = [j for j in sheets.pictures(plan, parts, "endeavour")
+           if not wanted or str(j[0]) in wanted or plan[j[0]-1]["id"] in wanted]
+    if len(raw) != (len(wanted) or len(plan)):
         cli.error("unknown or duplicate step selection")
-    library = Library(prepare.source("ldraw-library.zip"))
-    jobs = [sheets.pulled(library, job, plan[job[0]-1]) for job in jobs]
+    draw_covers = args.covers or (args.images and not args.only)
     prepare.BUILD = output
-    prepare.geometry({p[0] for j in jobs for p in j[3]}, prefix="endeavour-")
-    (output/"steps").mkdir(exist_ok=True)
-    sheets.draw(jobs, plan, parts, sights, {}, library, output/"steps", output/"endeavour-cad.json")
+    library = Library(prepare.source("ldraw-library.zip"))
+    designs = {p[0] for j in raw for p in j[3]}
+    if draw_covers:
+        designs.update(p[0] for p in parts.values())
+        designs.add("933c01")
+    prepare.geometry(designs, prefix="endeavour-")
+    source = output/"endeavour-cad.json"
+    details.cable_source(source, book["routes"])
+    if args.images or args.only:
+        folder = output/"steps"
+        folder.mkdir(exist_ok=True)
+        jobs = [sheets.pulled(library, job, plan[job[0]-1]) for job in raw]
+        # Routing renders the completed robot, including all seven leads.
+        exploded = [j for j in jobs if plan[j[0]-1]["id"] != book["reader"]["finished"]]
+        if exploded:
+            sheets.draw(exploded, plan, parts, sights, {}, library, folder, source)
+        details.labels(jobs, plan, library, parts, folder)
+        details.routing(raw, plan, folder, source)
+        details.sections(jobs, plan, library, parts, folder)
+    if draw_covers:
+        details.covers(book, parts, source, output)
 
 
 if __name__ == "__main__":

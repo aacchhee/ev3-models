@@ -1,0 +1,110 @@
+"""Check sight lines and available cable space for Endeavour's named steps."""
+import numpy as np
+from scipy.spatial import cKDTree
+
+import generate
+import pull
+import sight
+from details import triangles
+
+
+def shaft_slice(faces, start, end):
+    """Clip the long sides of an axle even if none of their centres lies in the joint."""
+    direction = sight.unit(end-start)
+    for origin, normal in [(start, direction), (end, -direction)]:
+        clipped = []
+        for triangle in faces:
+            signed = (triangle-origin) @ normal
+            polygon = []
+            for i, b in enumerate(signed):
+                a = signed[i-1]
+                if (a < 0) != (b < 0):
+                    polygon.append(triangle[i-1]+a/(a-b)*(triangle[i]-triangle[i-1]))
+                if b >= 0:
+                    polygon.append(triangle[i])
+            for k in range(2, len(polygon)):
+                clipped.append([polygon[0], polygon[k-1], polygon[k]])
+        faces = np.array(clipped)
+    return faces
+
+
+def hidden(library, drawing, arrows, step):
+    """Require a clear view of each receiving hole, new piece and exposed pin tip."""
+    home, shift, moving = drawing
+    solids = [triangles(library, part)+v for part, v in zip(home, shift, strict=True)]
+    rings = sight.marks(library, home, shift)
+    spots = [(c, n, key, 9, sight.FACE) for c, n, key, _ in rings]
+    plugs = [np.array(home[i][2])+shift[i] for i in moving if home[i][0] == "933c01"]
+    for k, (start, tip) in enumerate(np.array(arrows, float).reshape(-1, 2, 3)):
+        if any(np.linalg.norm(start-p) < 30 for p in plugs):
+            axis = sight.unit(start-tip)
+            spots.append((tip+axis*6, axis, ("plug", k), 2, .05))
+    view = sight.Sight(solids, moving, spots, [arm for *_, arm in rings])
+    # A pin already on the robot may be almost invisible as a whole. Require
+    # visibility of the section between the two mouths of the future joint.
+    count = 0
+    for i, hole, _, _, ends in pull.joints(library, home):
+        if i in moving or np.linalg.norm(shift[i]-shift[hole]) < .1:
+            continue
+        a, b = np.array(ends)+shift[i]
+        target = shaft_slice(solids[i], a, b)
+        if not len(target):
+            raise ValueError(f"Missing shaft surface in {step['id']}")
+        short = sight.Sight([target], [0], [])
+        view.solo.append((("tip", i, hole), *short.solo[0][1:]))
+        count += 1
+
+    def missing(eye):
+        obscured, parts = view.hidden(eye)
+        return obscured | parts
+
+    unseen = missing(step["eye"])
+    if second := step.get("second"):
+        unseen &= missing(second)
+    print(f"{step['id']}: {len(rings)//2} holes, {count} fixed shafts, hidden {unseen or '-'}")
+    return unseen
+
+
+def routes(library, parts, leads):
+    """Check centre lines against the larger battery back, the chassis and each other."""
+    brick = ["95646c01", *parts[0][1:]]
+    scene = sight.scene(np.vstack([triangles(library, p) for p in [brick, *(p for i, p in parts.items() if i != 0)]]))
+    clouds = {}
+    for name, lead in leads.items():
+        points = np.array(lead["points"], dtype=float)
+        for endpoint, socket in ((points[0], lead["device"]), (points[-1], "1:"+lead["port"])):
+            _, _, at, turn = generate.sheets.plug(parts, socket)
+            exit_point = at + 17*np.reshape(turn, (3, 3))[:, 2]
+            if np.linalg.norm(exit_point-endpoint) > 1:
+                raise ValueError(f"{name}: wrong exit at {socket}")
+        lengths = np.linalg.norm(np.diff(points, axis=0), axis=1)
+        samples = np.vstack([np.linspace(a, b, int(d)+2) for a, b, d in zip(points, points[1:], lengths)])
+        clearance = scene.compute_distance(samples.astype(np.float32)).numpy().min()
+        length = lengths.sum()*.4
+        print(f"{name}: {length:.1f} mm of {lead['cm']*10}, nearest surface {clearance*.4:.2f} mm")
+        if length > lead["cm"]*10 or clearance < 5:
+            raise ValueError(f"{name}: cable length or route")
+        for other, cloud in clouds.items():
+            if cloud.query(samples)[0].min() < 5:
+                raise ValueError(f"{name} passes too close to {other}")
+        clouds[name] = cKDTree(samples)
+
+
+def main():
+    book, lines, _ = generate.step_plan.load(generate.HERE)
+    parts = {key-1: generate.sheets.piece(line) for key, line in lines.items()}
+    plan, _ = generate.guide(book)
+    library = generate.Library(generate.prepare.source("ldraw-library.zip"))
+    routes(library, parts, book["routes"])
+    failures = []
+    for job in generate.sheets.pictures(plan, parts, "endeavour"):
+        step = plan[job[0]-1]
+        *_, arrows, drawing = generate.sheets.pulled(library, job, step)
+        if drawing and hidden(library, drawing, arrows, step):
+            failures.append(step["id"])
+    if failures:
+        raise SystemExit("Check " + ", ".join(failures))
+
+
+if __name__ == "__main__":
+    main()

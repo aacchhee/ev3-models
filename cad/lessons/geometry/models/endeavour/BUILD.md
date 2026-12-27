@@ -1,38 +1,40 @@
-# endeavour: building order by Brick Studio
+# Endeavour building order by Brick Studio
+
+[Source and credits](CREDITS.md) · [Drawing recipe](REBUILD.md)
 
 ## Frame and colour sensor · Ramme og fargesensor · Рама и датчик цвета · Rahmen und Farbsensor
 
-### 1 / 57
+### 1 / 62
 
 **EN**
 
-1. Lay the grey 5 by 7 frame flat.
-2. Push a black pin into each front corner from below.
-3. These pins mark the front. Left and right are the robot's own sides: in a drawing from the front they are swapped.
+1. Lay the grey 5 × 7 frame flat.
+2. Insert black pins from below in the two front corners.
+3. Use the robot’s own left and right throughout.
 
 **NB**
 
-1. Legg den grå rammen på 5 x 7 hull flatt.
-2. Skyv en svart pinne inn i hvert hjørne foran, nedenfra.
-3. Pinnene viser hva som er foran. Venstre og høyre er robotens egne sider: På en tegning forfra er de byttet om.
+1. Legg den grå rammen på 5 × 7 hull flatt.
+2. Sett svarte pinner nedenfra i de to fremre hjørnene.
+3. Bruk alltid robotens egen venstre og høyre side.
 
 **RU**
 
-1. Положите серую раму 5 на 7 плашмя.
-2. Вставьте снизу по чёрному штифту в каждый передний угол.
-3. Штифты отмечают перёд. Лево и право указаны для самого робота: на рисунке спереди они меняются местами.
+1. Положите серую раму 5 × 7 плашмя.
+2. Вставьте снизу чёрные штифты в два передних угла.
+3. Левая и правая стороны указаны по ходу робота.
 
 **DE**
 
-1. Lege den grauen Rahmen mit 5 x 7 Löchern flach hin.
-2. Stecke von unten einen schwarzen Stift in jede vordere Ecke.
-3. Die Stifte zeigen, wo vorne ist. Links und rechts sind die Seiten des Roboters: In einer Zeichnung von vorne sind sie vertauscht.
+1. Lege den grauen 5 × 7-Rahmen flach hin.
+2. Stecke schwarze Stifte von unten in die beiden vorderen Ecken.
+3. Links und rechts gelten immer in Fahrtrichtung.
 
 64179-71 × 1 2780-0 × 2
 
 ![1](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-01.png)
 
-### 2 / 57
+### 2 / 62
 
 **EN**
 
@@ -58,7 +60,7 @@
 
 ![2](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-02.png)
 
-### 3 / 57
+### 3 / 62
 
 **EN**
 
@@ -84,7 +86,7 @@
 
 ![3](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-03.png)
 
-### 4 / 57
+### 4 / 62
 
 **EN**
 
@@ -114,7 +116,7 @@
 
 ![4](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-04.png)
 
-### 5 / 57
+### 5 / 62
 
 **EN**
 
@@ -140,7 +142,7 @@
 
 ![5](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-05.png)
 
-### 6 / 57
+### 6 / 62
 
 **EN**
 
@@ -162,7 +164,7 @@
 
 ![6](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-06.png)
 
-### 7 / 57
+### 7 / 62
 
 **EN**
 
@@ -188,37 +190,37 @@
 
 ![7](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-07.png)
 
-### 8 / 57
+### 8 / 62
 
 **EN**
 
-1. Slide the second L beam in from the front, close beside the first one.
-2. Then press it sideways onto the three free pins.
-3. If your fingers do not fit, press with a spare beam.
+1. Slide the second L beam straight in from the front, beside the first.
+2. Press it sideways onto the three pins.
+3. Use a spare beam to push if needed.
 
 **NB**
 
-1. Skyv den andre L-bjelken inn forfra, tett inntil den første.
-2. Trykk den så sidelengs på de tre ledige pinnene.
-3. Får du ikke plass til fingrene, kan du trykke med en løs bjelke.
+1. Skyv den andre L-bjelken rett inn forfra ved siden av den første.
+2. Trykk den sidelengs på de tre pinnene.
+3. Bruk en løs bjelke til å skyve med om nødvendig.
 
 **RU**
 
-1. Вдвиньте вторую Г-образную балку спереди, вплотную к первой.
-2. Затем прижмите её вбок, на три свободных штифта.
-3. Если пальцы не проходят, нажмите свободной балкой.
+1. Задвиньте вторую Г-образную балку спереди рядом с первой.
+2. Сдвиньте её вбок на три штифта.
+3. При необходимости надавите запасной балкой.
 
 **DE**
 
-1. Schiebe den zweiten L-Balken von vorne dicht neben den ersten.
-2. Drücke ihn dann seitlich auf die drei freien Stifte.
-3. Wenn deine Finger nicht hineinpassen, drücke mit einem losen Balken.
+1. Schiebe den zweiten L-Balken von vorn direkt neben den ersten.
+2. Drücke ihn seitlich auf die drei Stifte.
+3. Nimm bei Bedarf einen losen Balken zu Hilfe.
 
 32526-71 × 1
 
 ![8](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-08.png)
 
-### 9 / 57
+### 9 / 62
 
 **EN**
 
@@ -248,53 +250,53 @@
 
 ![9](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-09.png)
 
-### 10 / 57
+### 10 / 62
 
 **EN**
 
-1. From the left, push a long blue pin through the lowest hole and into the sensor.
-2. The long end goes in first, until the collar stops it.
+1. From the left, insert a long blue pin into the lowest hole, long end first.
+2. Stop at the collar with one stud still outside.
 
 **NB**
 
-1. Skyv en lang blå pinne inn fra venstre, gjennom det nederste hullet og inn i sensoren.
-2. Den lange enden går inn først, til kragen stopper den.
+1. Sett en lang blå pinne fra venstre inn i det nederste hullet med den lange enden først.
+2. Stopp ved kragen slik at én tapp stikker ut.
 
 **RU**
 
-1. Слева вставьте длинный синий штифт через нижнее отверстие в датчик.
-2. Длинный конец входит первым, до упора буртика.
+1. Слева вставьте длинный синий штифт в нижнее отверстие длинным концом вперёд.
+2. Остановитесь у буртика, оставив снаружи одно деление.
 
 **DE**
 
-1. Stecke von links einen langen blauen Stift durch das unterste Loch in den Sensor.
-2. Das lange Ende geht zuerst hinein, bis der Kragen anstößt.
+1. Stecke von links einen langen blauen Stift mit dem langen Ende zuerst ins unterste Loch.
+2. Schiebe ihn bis zum Bund hinein, sodass eine Noppe herausragt.
 
 6558-1 × 1
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-10.png)
 
-### 11 / 57
+### 11 / 62
 
 **EN**
 
-1. Push the grey axle that is 3 holes long through the hole above.
-2. It goes through both L beams and the sensor.
+1. Push the grey 3-stud axle through the hole above the pin.
+2. Centre it so both ends sit flush with the L beams.
 
 **NB**
 
-1. Skyv den grå akslingen med lengde 3 gjennom hullet over.
-2. Den går gjennom begge L-bjelkene og sensoren.
+1. Skyv den grå 3-akslingen gjennom hullet over pinnen.
+2. Sentrer den slik at begge endene flukter med L-bjelkene.
 
 **RU**
 
-1. Проденьте серую ось длиной 3 через отверстие выше.
-2. Она проходит через обе балки и датчик.
+1. Проденьте серую ось длиной 3 в отверстие над штифтом.
+2. Выровняйте концы оси заподлицо с Г-образными балками.
 
 **DE**
 
-1. Schiebe die graue 3er-Achse durch das Loch darüber.
-2. Sie geht durch beide L-Balken und den Sensor.
+1. Schiebe die graue 3er-Achse durch das Loch über dem Stift.
+2. Richte beide Enden bündig mit den L-Balken aus.
 
 4519-71 × 1
 
@@ -302,37 +304,37 @@
 
 ## Drive motors · Drivmotorer · Ведущие моторы · Antriebsmotoren
 
-### 12 / 57
+### 12 / 62
 
 **EN**
 
-1. Hold a large motor against the right side of the frame, with the red hub at the front.
-2. Push two long blue pins through the block on top of the motor, long end first.
-3. They go into the second and third side holes of the frame, counted from the front.
+1. Hold the right motor against the frame, red hub forward.
+2. Insert two blue pins through its top block, long ends first.
+3. Use side holes 2 and 3 from the front.
 
 **NB**
 
-1. Hold en stor motor inntil høyre side av rammen, med det røde navet foran.
-2. Skyv to lange blå pinner gjennom blokken oppå motoren, med den lange enden først.
-3. De går inn i det andre og tredje sidehullet i rammen, regnet forfra.
+1. Hold høyre motor mot rammen med det røde navet foran.
+2. Skyv to blå pinner gjennom toppfestet med den lange enden først.
+3. Bruk sidehull 2 og 3 forfra.
 
 **RU**
 
-1. Приложите большой мотор к правой стороне рамы красной ступицей вперёд.
-2. Вставьте два длинных синих штифта длинным концом через блок сверху на моторе.
-3. Они входят во второе и третье боковые отверстия рамы, считая спереди.
+1. Прижмите правый мотор к раме красной ступицей вперёд.
+2. Вставьте два синих штифта в верхнее крепление длинными концами вперёд.
+3. Используйте боковые отверстия 2 и 3 спереди.
 
 **DE**
 
-1. Halte einen großen Motor an die rechte Seite des Rahmens, die rote Nabe vorne.
-2. Stecke zwei lange blaue Stifte mit dem langen Ende voran durch den Block oben am Motor.
-3. Sie gehen in das zweite und dritte seitliche Loch des Rahmens, von vorne gezählt.
+1. Halte den rechten Motor mit der roten Nabe nach vorn an den Rahmen.
+2. Stecke zwei blaue Stifte mit dem langen Ende zuerst durch den oberen Block.
+3. Nimm die Seitenlöcher 2 und 3 von vorn.
 
 95658-15 × 1 6558-1 × 2
 
 ![12](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-12.png)
 
-### 13 / 57
+### 13 / 62
 
 **EN**
 
@@ -358,7 +360,7 @@
 
 ![13](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-13.png)
 
-### 14 / 57
+### 14 / 62
 
 **EN**
 
@@ -384,37 +386,37 @@
 
 ![14](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-14.png)
 
-### 15 / 57
+### 15 / 62
 
 **EN**
 
-1. Look at the model from below.
-2. Lay the large grey frame across the back.
-3. Each inner crossbar goes between the two ears under a motor. Hold the frame there until the next step.
+1. Look from underneath.
+2. Place the big frame across the back, its inner bars between the motor tabs.
+3. Hold it for the next step.
 
 **NB**
 
-1. Se på modellen nedenfra.
-2. Legg den store grå rammen på tvers bak.
-3. Hvert tverrstykke inne i rammen går inn mellom de to ørene under en motor. Hold rammen der til neste trinn.
+1. Se nedenfra.
+2. Legg den store rammen på tvers bak med tverrstengene mellom motorfestene.
+3. Hold den til neste trinn.
 
 **RU**
 
-1. Посмотрите на модель снизу.
-2. Положите большую серую раму поперёк сзади.
-3. Каждая внутренняя перекладина входит между двумя проушинами под мотором. Придерживайте раму до следующего шага.
+1. Посмотрите снизу.
+2. Поставьте большую раму поперёк сзади, перекладинами между проушинами моторов.
+3. Придерживайте её до следующего шага.
 
 **DE**
 
-1. Sieh dir das Modell von unten an.
-2. Lege den großen grauen Rahmen hinten quer an.
-3. Jede innere Querstrebe passt zwischen die zwei Laschen unter einem Motor. Halte den Rahmen bis zum nächsten Schritt fest.
+1. Schau von unten.
+2. Lege den großen Rahmen hinten quer mit den inneren Streben zwischen die Motorlaschen.
+3. Halte ihn bis zum nächsten Schritt fest.
 
 64178-71 × 1
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-15.png)
 
-### 16 / 57
+### 16 / 62
 
 **EN**
 
@@ -442,7 +444,7 @@
 
 ## Touch and ultrasonic sensors · Trykksensor og ultralydsensor · Датчик касания и ультразвуковой датчик · Berührungs- und Ultraschallsensor
 
-### 17 / 57
+### 17 / 62
 
 **EN**
 
@@ -468,37 +470,59 @@
 
 ![17](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-17.png)
 
-### 18 / 57
+### 18 / 62
 
 **EN**
 
-1. Seen from the other side.
-2. Push a short red axle into the red button of the touch sensor.
-3. Press the sensor onto the two pins, with the button to the front.
+1. Turn the beam around.
+2. Press the touch sensor onto the pins, button forward.
 
 **NB**
 
-1. Sett fra den andre siden.
-2. Skyv en kort rød aksling inn i den røde knappen på trykksensoren.
-3. Trykk sensoren på de to pinnene, med knappen framover.
+1. Snu bjelken.
+2. Trykk trykksensoren på pinnene med knappen fremover.
 
 **RU**
 
-1. Вид с другой стороны.
-2. Вставьте короткую красную ось в красную кнопку датчика касания.
-3. Наденьте датчик на два штифта кнопкой вперёд.
+1. Разверните балку.
+2. Наденьте датчик касания на штифты кнопкой вперёд.
 
 **DE**
 
-1. Von der anderen Seite gesehen.
-2. Stecke eine kurze rote Achse in die rote Taste des Berührungssensors.
-3. Drücke den Sensor auf die beiden Stifte, mit der Taste nach vorne.
+1. Drehe den Balken um.
+2. Drücke den Berührungssensor auf die Stifte, mit dem Knopf nach vorn.
 
-95648-15 × 1 32062-4 × 1
+95648-15 × 1
 
 ![18](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-18.png)
 
-### 19 / 57
+### 19 / 62
+
+**EN**
+
+1. Slide the red 2-stud axle halfway into the button.
+2. Press and release it to check that it springs back.
+
+**NB**
+
+1. Skyv den røde 2-akslingen halvveis inn i knappen.
+2. Trykk og slipp for å sjekke at knappen spretter ut igjen.
+
+**RU**
+
+1. Вставьте красную ось длиной 2 в кнопку до половины.
+2. Нажмите и отпустите кнопку, проверьте её возврат.
+
+**DE**
+
+1. Schiebe die rote 2er-Achse zur Hälfte in den Knopf.
+2. Drücke ihn und prüfe, ob er zurückfedert.
+
+32062-4 × 1
+
+![19](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-19.png)
+
+### 20 / 62
 
 **EN**
 
@@ -526,9 +550,9 @@
 
 
 
-![19](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-19.png)
+![20](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-20.png)
 
-### 20 / 57
+### 21 / 62
 
 **EN**
 
@@ -552,39 +576,35 @@
 
 32525-71 × 1 2780-0 × 2
 
-![20](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-20.png)
+![21](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-21.png)
 
-### 21 / 57
+### 22 / 62
 
 **EN**
 
-1. Seen from the other side.
-2. Press the ultrasonic sensor onto the two pins.
-3. Its round eyes look to the front.
+1. Look from below on the other side of the beam.
+2. Press the ultrasonic sensor onto the pins, eyes forward.
 
 **NB**
 
-1. Sett fra den andre siden.
-2. Trykk ultralydsensoren på de to pinnene.
-3. De runde øynene ser framover.
+1. Se nedenfra på den andre siden av bjelken.
+2. Trykk ultralydsensoren på pinnene med øynene fremover.
 
 **RU**
 
-1. Вид с другой стороны.
-2. Наденьте ультразвуковой датчик на два штифта.
-3. Круглые глаза смотрят вперёд.
+1. Посмотрите снизу с другой стороны балки.
+2. Наденьте ультразвуковой датчик на штифты глазами вперёд.
 
 **DE**
 
-1. Von der anderen Seite gesehen.
-2. Drücke den Ultraschallsensor auf die beiden Stifte.
-3. Seine runden Augen schauen nach vorne.
+1. Schau von unten auf die andere Seite des Balkens.
+2. Drücke den Ultraschallsensor mit den Augen nach vorn auf die Stifte.
 
 95652-15 × 1
 
-![21](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-21.png)
+![22](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-22.png)
 
-### 22 / 57
+### 23 / 62
 
 **EN**
 
@@ -608,9 +628,9 @@
 
 11145-0 × 1
 
-![22](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-22.png)
+![23](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-23.png)
 
-### 23 / 57
+### 24 / 62
 
 **EN**
 
@@ -634,11 +654,11 @@
 
 
 
-![23](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-23.png)
+![24](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-24.png)
 
 ## Ball caster and wheels · Kulehjul og drivhjul · Шаровая опора и колёса · Kugelrolle und Räder
 
-### 24 / 57
+### 25 / 62
 
 **EN**
 
@@ -662,9 +682,9 @@
 
 32316-71 × 1 2780-0 × 2 6558-1 × 2
 
-![24](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-24.png)
+![25](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-25.png)
 
-### 25 / 57
+### 26 / 62
 
 **EN**
 
@@ -688,35 +708,57 @@
 
 
 
-![25](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-25.png)
+![26](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-26.png)
 
-### 26 / 57
+### 27 / 62
 
 **EN**
 
-1. Push the dark grey ball socket onto the blue pins, with the opening down.
-2. Lock it with the black 3-hole beam.
+1. Press the dark grey socket onto the two blue pins.
+2. The opening faces down.
 
 **NB**
 
-1. Skyv den mørkegrå kuleholderen på de blå pinnene, med åpningen ned.
-2. Lås den med den svarte bjelken med 3 hull.
+1. Trykk den mørkegrå holderen på de to blå pinnene.
+2. Åpningen vender ned.
 
 **RU**
 
-1. Наденьте тёмно-серое гнездо для шарика на синие штифты, отверстием вниз.
-2. Закрепите его чёрной балкой на 3 отверстия.
+1. Наденьте тёмно-серое гнездо на два синих штифта.
+2. Отверстие направьте вниз.
 
 **DE**
 
-1. Schiebe die dunkelgraue Kugelfassung auf die blauen Stifte, mit der Öffnung nach unten.
-2. Sichere sie mit dem schwarzen Balken mit 3 Löchern.
+1. Drücke die dunkelgraue Aufnahme auf die beiden blauen Stifte.
+2. Die Öffnung zeigt nach unten.
 
-92911-72 × 1 32523-0 × 1
+92911-72 × 1
 
-![26](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-26.png)
+![27](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-27.png)
 
-### 27 / 57
+### 28 / 62
+
+**EN**
+
+1. Push the black 3-hole beam onto the two pin ends.
+
+**NB**
+
+1. Trykk den svarte 3-hullsbjelken på de to pinneendene.
+
+**RU**
+
+1. Наденьте чёрную балку на 3 отверстия на концы обоих штифтов.
+
+**DE**
+
+1. Drücke den schwarzen 3er-Balken auf die beiden Stiftenden.
+
+32523-0 × 1
+
+![28](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-28.png)
+
+### 29 / 62
 
 **EN**
 
@@ -736,9 +778,9 @@
 
 99948-494 × 1
 
-![27](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-27.png)
+![29](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-29.png)
 
-### 28 / 57
+### 30 / 62
 
 **EN**
 
@@ -762,9 +804,9 @@
 
 55013-72 × 2 6590-71 × 2
 
-![28](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-28.png)
+![30](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-30.png)
 
-### 29 / 57
+### 31 / 62
 
 **EN**
 
@@ -788,9 +830,9 @@
 
 56908-71 × 2
 
-![29](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-29.png)
+![31](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-31.png)
 
-### 30 / 57
+### 32 / 62
 
 **EN**
 
@@ -810,9 +852,9 @@
 
 6590-71 × 2
 
-![30](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-30.png)
+![32](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-32.png)
 
-### 31 / 57
+### 33 / 62
 
 **EN**
 
@@ -836,9 +878,9 @@
 
 41897-0 × 2
 
-![31](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-31.png)
+![33](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-33.png)
 
-### 32 / 57
+### 34 / 62
 
 **EN**
 
@@ -866,41 +908,41 @@
 
 
 
-![32](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-32.png)
+![34](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-34.png)
 
-### 33 / 57
+### 35 / 62
 
 **EN**
 
-1. Fit the other wheel on the right side in the same way.
-2. Turn both wheels by hand. They run only 1 mm beside the long beams.
-3. If a tyre rubs, push the pins in the long beams fully in. If it still rubs, put a yellow half bush on that axle, between the bush and the motor.
+1. Fit the other wheel on the right, bush against hub.
+2. Spin both wheels by hand to check the 1 mm gap beside each beam.
+3. If a tyre rubs, reseat it and press the beam pins fully in.
 
 **NB**
 
-1. Sett det andre hjulet på høyre side på samme måte.
-2. Drei begge hjulene for hånd. De går bare 1 mm fra de lange bjelkene.
-3. Gnisser et dekk, skyver du pinnene i de lange bjelkene helt inn. Hvis det fortsatt gnisser, setter du en gul halvbøssing på akslingen, mellom bøssingen og motoren.
+1. Monter det andre hjulet til høyre med hylsen mot navet.
+2. Drei begge hjulene for hånd og sjekk klaringen på 1 mm ved bjelkene.
+3. Hvis et dekk subber, rett det opp og trykk pinnene helt inn.
 
 **RU**
 
-1. Так же установите второе колесо справа.
-2. Проверните оба колеса рукой. Они проходят всего в 1 мм от длинных балок.
-3. Если шина трётся, вставьте штифты в длинных балках до конца. Если она всё ещё трётся, наденьте на её ось жёлтую полувтулку между втулкой и мотором.
+1. Установите второе колесо справа втулкой к ступице.
+2. Прокрутите колёса рукой и проверьте зазор 1 мм у балок.
+3. Если шина задевает балку, поправьте шину и вдавите штифты до упора.
 
 **DE**
 
-1. Setze das andere Rad genauso auf der rechten Seite ein.
-2. Drehe beide Räder von Hand. Sie laufen nur 1 mm neben den langen Balken.
-3. Wenn ein Reifen schleift, drücke die Stifte in den langen Balken ganz hinein. Wenn er immer noch schleift, setze auf seine Achse eine gelbe Halbbuchse zwischen Buchse und Motor.
+1. Montiere das andere Rad rechts mit der Buchse an der Nabe.
+2. Drehe beide Räder von Hand und prüfe den Abstand von 1 mm zu den Balken.
+3. Bei Reibung richte den Reifen aus und drücke die Stifte ganz hinein.
 
 
 
-![33](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-33.png)
+![35](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-35.png)
 
 ## Brick and cables · EV3-kloss og kabler · Блок EV3 и кабели · EV3-Stein und Kabel
 
-### 34 / 57
+### 36 / 62
 
 **EN**
 
@@ -928,9 +970,9 @@
 
 2780-0 × 2 44809-4 × 2
 
-![34](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-34.png)
+![36](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-36.png)
 
-### 35 / 57
+### 37 / 62
 
 **EN**
 
@@ -950,155 +992,159 @@
 
 2780-0 × 2
 
-![35](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-35.png)
+![37](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-37.png)
 
-### 36 / 57
+### 38 / 62
 
 **EN**
 
-1. Plug a 25 cm cable into the touch sensor and one into the ultrasonic sensor.
-2. Lead these two and the cable of the colour sensor to the back, down between the motors.
+1. Plug a 25 cm lead into each front sensor.
+2. Run both leads and the colour lead back between the motors.
+3. Keep them clear of the two upright pins.
 
 **NB**
 
-1. Sett en kabel på 25 cm i trykksensoren og en i ultralydsensoren.
-2. Før disse to og kabelen til fargesensoren bakover, ned mellom motorene.
+1. Koble en kabel på 25 cm til hver av de fremre sensorene.
+2. Før begge og fargesensorkabelen bakover mellom motorene.
+3. Hold dem unna de to loddrette pinnene.
 
 **RU**
 
-1. Подключите по кабелю 25 см к датчику касания и к ультразвуковому датчику.
-2. Проведите их и кабель датчика цвета назад, между моторами.
+1. Подключите к каждому переднему датчику кабель 25 см.
+2. Проведите их и кабель датчика цвета назад между моторами.
+3. Оставьте оба вертикальных штифта свободными.
 
 **DE**
 
-1. Stecke je ein 25-cm-Kabel in den Berührungssensor und in den Ultraschallsensor.
-2. Führe diese beiden und das Kabel des Farbsensors zwischen den Motoren nach hinten.
+1. Stecke je ein 25 cm langes Kabel in die beiden vorderen Sensoren.
+2. Führe beide mit dem Farbsensorkabel zwischen den Motoren nach hinten.
+3. Halte die beiden senkrechten Stifte frei.
 
 11145-0 × 2
 
-![36](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-36.png)
+![38](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-38.png)
 
-### 37 / 57
+### 39 / 62
 
 **EN**
 
-1. Plug a 35 cm cable into each large motor.
-2. Lead both to the front, down the middle between the motors.
-3. No cable may lie on top of a motor, because the brick sits very close to it.
+1. Plug a 35 cm cable into each drive motor.
+2. Guide them forward between the motors, then up between the front sensors.
+3. Lay all five cables flat in the centre gap under the brick.
 
 **NB**
 
-1. Sett en kabel på 35 cm i hver stor motor.
-2. Før begge framover, midt mellom motorene.
-3. Ingen kabel skal ligge oppå en motor, for klossen kommer helt ned mot den.
+1. Koble en kabel på 35 cm til hver drivmotor.
+2. Før dem frem mellom motorene og opp mellom sensorene foran.
+3. Legg alle fem kablene flatt i åpningen under klossen.
 
 **RU**
 
-1. Подключите по кабелю 35 см к каждому большому мотору.
-2. Ведите оба вперёд, посередине между моторами.
-3. Ни один кабель не должен лежать на моторе: блок сядет почти вплотную.
+1. Подключите кабель 35 см к каждому ведущему мотору.
+2. Проведите кабели вперёд между моторами и вверх между передними датчиками.
+3. Уложите все пять кабелей плашмя в центральный зазор под блоком.
 
 **DE**
 
-1. Stecke je ein 35-cm-Kabel in die großen Motoren.
-2. Führe beide nach vorne, in der Mitte zwischen den Motoren.
-3. Kein Kabel darf auf einem Motor liegen, denn der Stein sitzt sehr dicht darüber.
+1. Verbinde jeden Antriebsmotor mit einem 35 cm langen Kabel.
+2. Führe beide zwischen den Motoren nach vorn und zwischen den vorderen Sensoren hoch.
+3. Lege alle fünf Kabel flach in den mittleren Spalt unter dem Stein.
 
 11146-0 × 2
 
-![37](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-37.png)
+![39](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-39.png)
 
-### 38 / 57
+### 40 / 62
 
 **EN**
 
-1. Put charged batteries into the EV3 brick first. The finished robot covers the lid.
-2. Lower the brick onto the two upright pins, with ports A to D at the front.
-3. The pins go into the outer rear holes underneath.
+1. Fit charged batteries before mounting the brick.
+2. Lower its outer rear holes onto the two upright pins, ports A to D forward.
+3. Check that no cable is trapped.
 
 **NB**
 
-1. Sett først ladde batterier i EV3-klossen. Den ferdige roboten dekker lokket.
-2. Senk klossen ned på de to loddrette pinnene, med portene A til D foran.
-3. Pinnene går inn i de ytterste hullene bak på undersiden.
+1. Sett inn oppladede batterier før du fester klossen.
+2. Senk de ytterste bakre hullene på de to pinnene med portene A til D fremover.
+3. Sjekk at ingen kabel er i klem.
 
 **RU**
 
-1. Сначала вставьте в блок EV3 заряженные батарейки. У готового робота до крышки не добраться.
-2. Опустите блок на два вертикальных штифта портами A–D вперёд.
-3. Штифты входят в крайние задние отверстия снизу.
+1. Вставьте заряженные батарейки перед установкой блока.
+2. Опустите блок крайними задними отверстиями на оба штифта, портами A–D вперёд.
+3. Убедитесь, что кабели не зажаты.
 
 **DE**
 
-1. Setze zuerst geladene Batterien in den EV3-Stein ein. Beim fertigen Roboter ist das Fach verdeckt.
-2. Senke den Stein auf die zwei senkrechten Stifte, mit den Anschlüssen A bis D nach vorne.
-3. Die Stifte gehen in die äußeren hinteren Löcher der Unterseite.
+1. Setze vor der Montage geladene Batterien ein.
+2. Senke die äußeren hinteren Löcher auf die beiden Stifte, Anschlüsse A bis D nach vorn.
+3. Prüfe, dass kein Kabel eingeklemmt ist.
 
 95646-15 × 1
 
-![38](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-38.png)
-
-### 39 / 57
-
-**EN**
-
-1. Connect the touch sensor to port 1.
-2. Connect the colour sensor to port 3.
-3. Connect the ultrasonic sensor to port 4.
-
-**NB**
-
-1. Koble trykksensoren til port 1.
-2. Koble fargesensoren til port 3.
-3. Koble ultralydsensoren til port 4.
-
-**RU**
-
-1. Подключите датчик касания к порту 1.
-2. Подключите датчик цвета к порту 3.
-3. Подключите ультразвуковой датчик к порту 4.
-
-**DE**
-
-1. Schließe den Berührungssensor an Anschluss 1 an.
-2. Schließe den Farbsensor an Anschluss 3 an.
-3. Schließe den Ultraschallsensor an Anschluss 4 an.
-
-
-
-![39](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-39.png)
-
-### 40 / 57
-
-**EN**
-
-1. Connect the left motor to port B.
-2. Connect the right motor to port C.
-3. Tuck the spare cable back under the brick. No cable may hang in front of a sensor.
-
-**NB**
-
-1. Koble den venstre motoren til port B.
-2. Koble den høyre motoren til port C.
-3. Stikk resten av kablene inn under klossen. Ingen kabel skal henge foran en sensor.
-
-**RU**
-
-1. Подключите левый мотор к порту B.
-2. Подключите правый мотор к порту C.
-3. Уберите лишний кабель под блок. Кабели не должны висеть перед датчиками.
-
-**DE**
-
-1. Schließe den linken Motor an Anschluss B an.
-2. Schließe den rechten Motor an Anschluss C an.
-3. Schiebe den Rest der Kabel unter den Stein. Kein Kabel darf vor einem Sensor hängen.
-
-
-
 ![40](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-40.png)
 
-### 41 / 57
+### 41 / 62
+
+**EN**
+
+1. Connect the right touch sensor to 1.
+2. Connect the downward colour sensor to 3.
+3. Connect the left ultrasonic sensor to 4.
+
+**NB**
+
+1. Koble høyre trykksensor til 1.
+2. Koble fargesensoren som peker ned, til 3.
+3. Koble venstre ultralydsensor til 4.
+
+**RU**
+
+1. Подключите датчик касания справа к порту 1.
+2. Подключите направленный вниз датчик цвета к порту 3.
+3. Подключите ультразвуковой датчик слева к порту 4.
+
+**DE**
+
+1. Verbinde den rechten Berührungssensor mit 1.
+2. Verbinde den nach unten gerichteten Farbsensor mit 3.
+3. Verbinde den linken Ultraschallsensor mit 4.
+
+
+
+![41](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-41.png)
+
+### 42 / 62
+
+**EN**
+
+1. Connect the left motor to B.
+2. Connect the right motor to C.
+3. Loop spare cable behind the brick, clear of the wheels and sensors.
+
+**NB**
+
+1. Koble venstre motor til B.
+2. Koble høyre motor til C.
+3. Legg ekstra kabel i en løkke bak klossen, unna hjul og sensorer.
+
+**RU**
+
+1. Подключите левый мотор к B.
+2. Подключите правый мотор к C.
+3. Уложите лишний кабель петлёй за блоком вдали от колёс и датчиков.
+
+**DE**
+
+1. Schließe den linken Motor an B an.
+2. Schließe den rechten Motor an C an.
+3. Lege überschüssiges Kabel hinten am Stein in Schlaufen, weg von Rädern und Sensoren.
+
+
+
+![42](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-42.png)
+
+### 43 / 62
 
 **EN**
 
@@ -1122,9 +1168,9 @@
 
 2780-0 × 2 43093-1 × 1
 
-![41](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-41.png)
+![43](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-43.png)
 
-### 42 / 57
+### 44 / 62
 
 **EN**
 
@@ -1148,9 +1194,9 @@
 
 32009-15 × 1
 
-![42](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-42.png)
+![44](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-44.png)
 
-### 43 / 57
+### 45 / 62
 
 **EN**
 
@@ -1170,9 +1216,9 @@
 
 2780-0 × 2
 
-![43](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-43.png)
+![45](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-45.png)
 
-### 44 / 57
+### 46 / 62
 
 **EN**
 
@@ -1192,37 +1238,59 @@
 
 2780-0 × 2 43093-1 × 1
 
-![44](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-44.png)
+![46](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
 
-### 45 / 57
+### 47 / 62
 
 **EN**
 
 1. Press the second white bent beam onto the three pins.
-2. Push two black pins into its fifth and sixth holes, counted from the bottom.
+2. The cross hole fits the blue pin.
 
 **NB**
 
-1. Trykk den andre hvite vinklede bjelken på de tre pinnene.
-2. Skyv to svarte pinner inn i det femte og sjette hullet, regnet nedenfra.
+1. Trykk den andre hvite vinkelbjelken på de tre pinnene.
+2. Krysshullet passer på den blå pinnen.
 
 **RU**
 
-1. Наденьте вторую белую изогнутую балку на три штифта.
-2. Вставьте два чёрных штифта в пятое и шестое отверстия, считая снизу.
+1. Установите вторую белую изогнутую балку на три штифта.
+2. Крестообразное отверстие наденьте на синий штифт.
 
 **DE**
 
 1. Drücke den zweiten weißen Winkelbalken auf die drei Stifte.
-2. Stecke zwei schwarze Stifte in sein fünftes und sechstes Loch, von unten gezählt.
+2. Das Kreuzloch passt auf den blauen Stift.
 
-32009-15 × 1 2780-0 × 2
+32009-15 × 1
 
-![45](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-45.png)
+![47](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-47.png)
+
+### 48 / 62
+
+**EN**
+
+1. Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom.
+
+**NB**
+
+1. Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
+
+**RU**
+
+1. Вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу.
+
+**DE**
+
+1. Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
+
+2780-0 × 2
+
+![48](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-48.png)
 
 ## Medium motor and gyro sensor · Mellomstor motor og gyrosensor · Средний мотор и гироскоп · Mittlerer Motor und Gyrosensor
 
-### 46 / 57
+### 49 / 62
 
 **EN**
 
@@ -1246,9 +1314,9 @@
 
 32526-15 × 1 2780-0 × 2
 
-![46](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
+![49](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-49.png)
 
-### 47 / 57
+### 50 / 62
 
 **EN**
 
@@ -1276,9 +1344,9 @@
 
 99455-15 × 1
 
-![47](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-47.png)
+![50](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-50.png)
 
-### 48 / 57
+### 51 / 62
 
 **EN**
 
@@ -1302,9 +1370,9 @@
 
 
 
-![48](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-48.png)
+![51](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-51.png)
 
-### 49 / 57
+### 52 / 62
 
 **EN**
 
@@ -1324,31 +1392,35 @@
 
 11145-0 × 1
 
-![49](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-49.png)
+![52](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-52.png)
 
-### 50 / 57
+### 53 / 62
 
 **EN**
 
-1. Connect this cable to port A at the front.
+1. Run the cable up the left side, above the wheel.
+2. Connect it to port A at the front.
 
 **NB**
 
-1. Koble denne kabelen til port A foran.
+1. Før kabelen opp på venstre side over hjulet.
+2. Koble den til port A foran.
 
 **RU**
 
-1. Подключите этот кабель к порту A спереди.
+1. Проведите кабель вверх слева над колесом.
+2. Подключите его к порту A спереди.
 
 **DE**
 
-1. Schließe dieses Kabel vorn an Anschluss A an.
+1. Führe das Kabel links über dem Rad nach oben.
+2. Stecke es vorn in Anschluss A.
 
 
 
-![50](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-50.png)
+![53](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-53.png)
 
-### 51 / 57
+### 54 / 62
 
 **EN**
 
@@ -1372,9 +1444,9 @@
 
 32009-15 × 1 2780-0 × 2
 
-![51](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-51.png)
+![54](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-54.png)
 
-### 52 / 57
+### 55 / 62
 
 **EN**
 
@@ -1402,9 +1474,9 @@
 
 99380-15 × 1
 
-![52](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-52.png)
+![55](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-55.png)
 
-### 53 / 57
+### 56 / 62
 
 **EN**
 
@@ -1428,9 +1500,9 @@
 
 
 
-![53](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-53.png)
+![56](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-56.png)
 
-### 54 / 57
+### 57 / 62
 
 **EN**
 
@@ -1458,92 +1530,144 @@
 
 11147-0 × 1
 
-![54](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-54.png)
+![57](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-57.png)
 
-### 55 / 57
+### 58 / 62
 
 **EN**
 
-1. Check that the grey axle at the colour sensor has not slid out.
-2. Roll the robot by hand. Both wheels must turn freely and no cable may touch them.
-3. The red axle only feels things that are at least 7 cm high and right in front of it.
+1. Check that the grey axle stays centred at the colour sensor.
+2. Roll the robot by hand and keep cables clear of both tyres.
+3. The red tip detects contact only directly ahead at about 7 cm height.
 
 **NB**
 
-1. Sjekk at den grå akslingen ved fargesensoren ikke har glidd ut.
-2. Trill roboten for hånd. Begge hjulene skal gå fritt, og ingen kabel skal komme borti dem.
-3. Den røde akslingen merker bare ting som er minst 7 cm høye og står rett foran den.
+1. Sjekk at den grå akslingen er sentrert ved fargesensoren.
+2. Trill roboten for hånd og hold kablene unna begge dekkene.
+3. Den røde spissen registrerer bare kontakt rett foran seg i omtrent 7 cm høyde.
 
 **RU**
 
-1. Проверьте, что серая ось у датчика цвета не выскользнула.
-2. Прокатите робота рукой. Оба колеса должны вращаться свободно и не задевать кабели.
-3. Красная ось чувствует только предметы высотой от 7 см прямо перед ней.
+1. Проверьте положение серой оси в креплении датчика цвета.
+2. Прокатите робота рукой и проверьте, что кабели не задевают шины.
+3. Красный наконечник реагирует на касание прямо перед собой на высоте около 7 см.
 
 **DE**
 
-1. Prüfe, dass die graue Achse am Farbsensor nicht herausgerutscht ist.
-2. Rolle den Roboter von Hand. Beide Räder müssen frei laufen und kein Kabel darf sie berühren.
-3. Die rote Achse spürt nur Dinge, die mindestens 7 cm hoch sind und genau davor stehen.
+1. Prüfe, ob die graue Achse am Farbsensor mittig sitzt.
+2. Rolle den Roboter von Hand und halte die Kabel von den Reifen fern.
+3. Die rote Spitze erkennt nur Berührungen direkt vor ihr in etwa 7 cm Höhe.
 
 
 
-![55](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-55.png)
+![58](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-58.png)
 
 ## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
 
-### 56 / 57
+### 59 / 62
 
 **EN**
 
-1. To change the batteries later, unplug all cables from the brick.
-2. Pull the left and the right bent beam off sideways, with the motor and the gyro sensor still on them.
+1. For a battery change, switch the EV3 off.
+2. Press the clips and unplug all four sensor leads from the brick.
 
 **NB**
 
-1. Når du skal bytte batterier senere, trekker du alle kablene ut av klossen.
-2. Trekk den venstre og den høyre vinklede bjelken av til siden, med motoren og gyrosensoren på.
+1. Slå av EV3 før batteribytte.
+2. Trykk inn klipsene og trekk alle fire sensorkablene ut av klossen.
 
 **RU**
 
-1. Чтобы позже заменить батарейки, отключите от блока все кабели.
-2. Снимите левую и правую изогнутые балки в стороны вместе с мотором и гироскопом.
+1. Перед заменой батареек выключите EV3.
+2. Нажмите на защёлки и выньте четыре кабеля датчиков из блока.
 
 **DE**
 
-1. Zum Batteriewechsel ziehst du später alle Kabel aus dem Stein.
-2. Ziehe den linken und den rechten Winkelbalken seitlich ab, mit dem Motor und dem Gyrosensor daran.
+1. Schalte den EV3 zum Batteriewechsel aus.
+2. Drücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein.
 
 
 
-![56](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-56.png)
+![59](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-59.png)
 
-### 57 / 57
+### 60 / 62
 
 **EN**
 
-1. Lift the brick off.
-2. The rechargeable battery can stay in, its charging socket is free at the back.
-3. To put it back, follow steps 38 to 40. Then press on both bent beams and plug in ports A and 2.
+1. Unplug the three motors at the brick.
+2. Leave the cables on the motors and sensors.
 
 **NB**
 
-1. Løft klossen av.
-2. Det oppladbare batteriet kan stå i, ladekontakten er fri bak.
-3. Når klossen skal på igjen, følger du trinn 38 til 40. Trykk så på begge de vinklede bjelkene, og koble til port A og 2.
+1. Trekk de tre motorkablene ut av klossen.
+2. La kablene sitte i motorene og sensorene.
 
 **RU**
 
-1. Снимите блок.
-2. Аккумулятор можно не вынимать: его разъём для зарядки сзади свободен.
-3. Чтобы вернуть блок, повторите шаги 38–40. Затем наденьте обе изогнутые балки и подключите порты A и 2.
+1. Отсоедините три кабеля моторов от блока.
+2. Оставьте кабели подключёнными к моторам и датчикам.
 
 **DE**
 
-1. Hebe den Stein ab.
-2. Der Akku kann drin bleiben, seine Ladebuchse ist hinten frei.
-3. Zum Einbau folgst du Schritt 38 bis 40. Drücke dann beide Winkelbalken an und schließe A und 2 an.
+1. Ziehe die drei Motorkabel aus dem Stein.
+2. Lass die Kabel an den Motoren und Sensoren.
 
 
 
-![57](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-57.png)
+![60](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-60.png)
+
+### 61 / 62
+
+**EN**
+
+1. Pull both white side braces outwards.
+2. Keep the medium motor and gyro on their braces.
+
+**NB**
+
+1. Trekk begge de hvite sidestøttene utover.
+2. La mellomstor motor og gyrosensor sitte på støttene.
+
+**RU**
+
+1. Потяните обе белые боковые стойки в стороны.
+2. Оставьте средний мотор и гироскоп на стойках.
+
+**DE**
+
+1. Ziehe beide weißen Seitenstützen nach außen.
+2. Lass den mittleren Motor und den Gyrosensor an den Stützen.
+
+
+
+![61](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-61.png)
+
+### 62 / 62
+
+**EN**
+
+1. Lift the brick off and change the batteries.
+2. Repeat steps 40–42 to refit the brick and reconnect the drive and sensors.
+3. Press both braces back on, then reconnect A and 2.
+
+**NB**
+
+1. Løft av klossen og bytt batterier.
+2. Gjenta trinn 40–42 for å montere klossen og koble til drivmotorer og sensorer.
+3. Trykk begge støttene på plass og koble til A og 2 igjen.
+
+**RU**
+
+1. Снимите блок и замените батарейки.
+2. Повторите шаги 40–42 для установки блока и подключения ведущих моторов и датчиков.
+3. Установите обе стойки и снова подключите A и 2.
+
+**DE**
+
+1. Hebe den Stein ab und wechsle die Batterien.
+2. Wiederhole die Schritte 40–42 zum Einsetzen und Anschließen der Antriebsmotoren und Sensoren.
+3. Drücke die Stützen wieder an und verbinde A und 2 erneut.
+
+
+
+![62](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-62.png)
