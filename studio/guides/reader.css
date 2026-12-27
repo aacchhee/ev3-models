@@ -139,9 +139,12 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
   header>#guideNav #list{flex:none;min-width:2.75rem;padding-inline:0}
   header>#guideNav #list span{display:none}
 }
-.narrow-guide main{padding-inline:calc(.65rem / var(--zoom))}
-/* The drawings can grow without pushing the fixed-size controls out of the viewport. */
-.narrow-guide :is(header,#guideNav,#results,.guideTitle,#feedback,#report){zoom:calc(1 / var(--zoom))}
+/* WebKit scales rem lengths with the root. On narrow screens enlarge the content
+   directly so navigation and the step buttons remain usable at every zoom. */
+:root:not(.narrow-guide){zoom:var(--zoom)}
+.narrow-guide main{padding-inline:.65rem}
+.narrow-guide :is(#guideContent,#needs,#frameHint,#projects,#variants,#summary,#guideWiring,
+  #attribution,#cards,#pageDetail,#sheet,#largeDrawing),.narrow-guide #drawings>*{zoom:var(--zoom)}
 .narrow-guide body:has(#guideTabs>#lang) header{display:none}
 .narrow-guide #guideNav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3rem;padding:.25rem;margin-bottom:.3rem}
 .narrow-guide #guideNav:has(#guideTabs>#lang){column-gap:.2rem;padding-inline:.2rem}
