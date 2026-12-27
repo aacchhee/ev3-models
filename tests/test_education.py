@@ -104,6 +104,21 @@ class Education(unittest.TestCase):
                 self.assertIn(("stop", 0, 8, 0), events)
                 self.assertNotIn(("show", "Complete", 0), events)
 
+    def test_sorter_direction_check(self):
+        """The two short trials in steps 241 and 242 of the Color Sorter guide."""
+        cls = robot_for("color-sorter")
+        for lines, ports, expected in (
+            (['r.motor("D", degrees=36, speed=10)'], {"D": (7,)}, [(8, 10, 36)]),
+            (['r.motor("A", degrees=10, speed=10)', "r.wait(2)", 'r.motor("A", degrees=10, speed=-10)'],
+             {"A": (8,)}, [(1, 10, 10), (1, -10, 10)]),
+        ):
+            with self.subTest(ports=ports):
+                run = snippet(cls, lines)
+                self.assertEqual(run.compile_with_ports()[1].devices, ports)
+                events, status, _ = simulate(run, motor_types=types(cls.profile))
+                self.assertEqual(status[-1], Result.DONE)
+                self.assertEqual(moves(events), expected)
+
     def test_encoder_instructions_use_the_connected_motor(self):
         for cls, cmd, ports in (
             (robot_for("driving-base", roles={"lift": "D"}), "r.lift()", "D"),

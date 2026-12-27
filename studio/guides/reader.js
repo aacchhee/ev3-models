@@ -935,8 +935,7 @@ function showParts() {
   }
 }
 function introduction(id) {
-  const {summary}=introductions[id], {projects,use:notes=[]}=introductions[guide] || introductions[id];
-  const use=guide==='color-sorter' ? [...notes,...needs[guide].code] : notes;
+  const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
   el('summary').textContent=(guide!==id && variants[guide]?.about || summary)[locale];
   // Limits and motor directions of our own models belong beside the tasks, where the program is written.
   el('use').hidden=!use.length;
