@@ -13,7 +13,9 @@
       "ports": {
         "A": "medium",
         "B": "large",
-        "C": "large"
+        "C": "large",
+        "1": "touch",
+        "4": "color"
       },
       "optional": "",
       "drive": [

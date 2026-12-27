@@ -4,6 +4,8 @@ from dataclasses import dataclass, replace
 
 from guidance import ClassroomBase, Inputs, _integer, _predicate, _value, check_wiring
 from logic import Assign, Block, Compare, Expr, Logic, Marker, Test
+from examples.checked_motors import CheckedMotors
+from methods import wheel_method
 from model_base import BASE, Mechanism, Model, rock, travel
 from motion import STEP_TIMEOUT_MS, Drive
 from robot import Robot, _PORTS, _Zero, command, brick_method
@@ -55,10 +57,81 @@ class DroidBot2(_StripeReadings, Inputs, _ModularBase):
     sensors = {"color": (1, 3), "gyro": (2,), "ultrasonic": (4,)}
 
 
-class Cor3(Robot):
+@dataclass(frozen=True, kw_only=True)
+class Cor3Wiring:
+    """Left and right are seen from behind the brick facing the tool."""
+
+    left_motor: str = "B"
+    right_motor: str = "C"
+    tool_motor: str = "A"
+    bumper: int = 1
+    floor_sensor: int = 4
+
+    def __post_init__(self):
+        check_wiring({"touch": (self.bumper,), "color": (self.floor_sensor,)},
+                     (self.left_motor, self.right_motor, self.tool_motor))
+
+    def devices(self):
+        return {self.tool_motor: "medium", self.left_motor: "large", self.right_motor: "large",
+                str(self.bumper): "touch", str(self.floor_sensor): "color"}
+
+    def ports(self):
+        """Pass this map to robot_for("cor3", ports=...)."""
+        return dict(zip(COR3_WIRING.devices(), self.devices()))
+
+
+COR3_WIRING = Cor3Wiring()
+
+
+class Cor3(CheckedMotors, Robot):
+    """Direct wheel drive. All three passive tools share the geared 1:1 output."""
+
+    _motor_families = tuple((port, family) for port, family in COR3_WIRING.devices().items()
+                            if port in "ABCD")
+
+    def __init__(self):
+        self.layout = COR3_WIRING
+        super().__init__(self.layout.left_motor + self.layout.right_motor)
+
+    @command
+    def attachment(self, degrees=15):
+        """Lower an empty tool from the guide's 34° setup and return by the same travel."""
+        if type(degrees) is not int or not 1 <= degrees <= 15:
+            raise ValueError("choose a downward excursion from 1 to 15 degrees")
+        shaft = self.layout.tool_motor
+        # The EV3 stops each relative stroke before starting the next. The
+        # library aborts the sequence on a stalled or disconnected motor.
+        self.motor(shaft, degrees=degrees, speed=10)
+        self.motor(shaft, degrees=degrees, speed=-10)
+
     @command
     def dip(self):
-        rock(self, "A", 25)
+        self.attachment()
+
+    @command
+    def check_motors(self):
+        """Read all encoders before requesting any movement."""
+        self.reset_motor_angle(self.layout.tool_motor)
+        self.reset_motor_angle(self.layout.left_motor)
+        self.reset_motor_angle(self.layout.right_motor)
+
+    @wheel_method
+    def test_cycle(self, *, bumper=COR3_WIRING.bumper, floor=COR3_WIRING.floor_sensor):
+        if self.button(2):
+            self.check_motors()
+            if not self.pressed(bumper):
+                light = self.reflection(floor)
+                self.log(light)
+                self.drive(degrees=30, speed=15)
+                if not self.pressed(bumper):
+                    self.dip()
+                    self.drive(degrees=30, speed=-15)
+                else:
+                    self.show("Bumper pressed")
+            else:
+                self.show("Bumper pressed")
+        else:
+            self.show("Restart holding Enter")
 
 
 class DroidBotJr(_ModularBase):
@@ -469,8 +542,42 @@ class FlipperSumo(Robot):
         rock(self, "A", 25)
 
 
+@dataclass(frozen=True, kw_only=True)
+class QuadcopterWiring:
+    """Virtual channels for the desk exercise. Keep the display model unplugged."""
+
+    front: str = "A"
+    rear: str = "B"
+    left: str = "C"
+    right: str = "D"
+    gyro: int | None = 2
+
+    def __post_init__(self):
+        inputs = () if self.gyro is None else (self.gyro,)
+        check_wiring({"gyro": inputs}, self.channels())
+
+    def channels(self):
+        return self.front, self.rear, self.left, self.right
+
+    def ports(self):
+        """Pass as ports=... to robot_for. The log always uses front, rear, left, right."""
+        return {**dict(zip(QUADCOPTER.channels(), self.channels())), QUADCOPTER.gyro: self.gyro}
+
+    def devices(self):
+        devices = dict.fromkeys(self.channels(), "large")
+        if self.gyro is not None:
+            devices[str(self.gyro)] = "gyro"
+        return devices
+
+
+QUADCOPTER = QuadcopterWiring()
+
+
 class Quadcopter(Mechanism):
-    """A motor mixer experiment with no physical rotor commands."""
+    """Unpowered model. Only simulated channel requests are logged."""
+
+    def stop_all(self):
+        raise ValueError("the quadcopter lesson leaves every output idle")
 
     def motor(self, *args, **kwargs):
         raise ValueError("the quadcopter lesson only logs requests")
@@ -579,7 +686,7 @@ def _builds():
     yield from MODULAR.values()
     tool = {"A": "medium", **BASE}
     yield _rover("DroidBot 2.0", DroidBot2, "droidbot-2", "A24", dual_color=True)
-    yield Model(45544, "COR3", Cor3, "cor3", tool)
+    yield Model(45544, "COR3", Cor3, "cor3", COR3_WIRING.devices())
     yield Model(31313, "DroidBot Jr", DroidBotJr, "droidbot-jr",
                 {**tool, "1": "touch", "3": "color", "4": "infrared"}, "A13")
     yield Model(31313, "HOMI3", Homi3, "homi3", {**tool, "1": "color"}, "A")
@@ -613,7 +720,8 @@ def _builds():
     yield Model(31313, "Flipper SumoBot", FlipperSumo, "flipper-sumo",
                 {**tool, "3": "color", "4": "infrared"})
 
-    yield Model(45544, "Quadcopter", Quadcopter, "quadcopter", {p: "large" for p in "ABCD"})
+    yield Model("2 × 45544", "Quadcopter", Quadcopter, "quadcopter",
+                QUADCOPTER.devices(), str(QUADCOPTER.gyro))
     yield Model(31313, "Wytch3", Wytch3, "wytch3", {**tool, "4": "infrared"}, "A")
     yield Model("45544 + 45560", "Seesaw", Seesaw, "seesaw", BASE)
     yield Model(31313, "Porter Robot", Porter, "porter", {"A": "medium", "D": "large", "4": "infrared"})

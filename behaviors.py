@@ -51,10 +51,10 @@ class Arm:
         return self.pressed() and self.reflection() >= 32
 
     @brick_method
-    def lift_object(self, degrees=20):
+    def lift_object(self, degrees=6):
+        """From the manually indexed pose, make a small empty close-and-lift gesture."""
         if self.at_home():
-            self.grasp()
-            self.elbow(degrees)
+            self.empty_stroke(degrees)
 
 
 class Tracks:
@@ -142,6 +142,8 @@ class Aim:
 
 
 class Mixer:
+    """Log virtual requests in front, rear, left, right order. All outputs stay idle."""
+
     @brick_method
     def mix(self, thrust=20, pitch=0, roll=0):
         front = thrust - pitch
@@ -526,7 +528,7 @@ _GROUPS = {
     Snake: "snake", Scorpion: "scorpion", Explorer: "explore explorer-remote", Stickers: "cube white",
     Fork: "enterprise enterprise-range enterprise-dual discovery discovery-range discovery-dual "
           "droidbot-2 droidbot-jr homi3 endeavour driving-bas3",
-    Carrier: "cor3 fll-track-tool",
+    Carrier: "fll-track-tool",
     Bumper: "cyberbot domabot", Escape: "nxt-rov3r nxtbot",
     Route: "nxt-driving-base nxt-camp-bot fll-drive fll-tracks fll-reverse",
     Aim: "sambot",

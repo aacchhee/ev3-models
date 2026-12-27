@@ -135,7 +135,7 @@ def make(key, scratch, render):
             '<nav><button id="prev">‹</button><select id="page" aria-label="Step">' +
             ''.join(f'<option>{i}</option>' for i in range(len(steps)+1)) +
             '</select><button id="next">›</button></nav>']
-    if key in ('quadcopter', 'wytch3', 'east3r-bunny'):
+    if key in ('wytch3', 'east3r-bunny'):
         html.append(f'<strong>{labels(7)}</strong>')
     html += [f'<article><p>{translated(introduction(key))}</p>',
              f'<img class="plate" src="{stem}.png" alt="{name}">',

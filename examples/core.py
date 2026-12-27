@@ -48,42 +48,27 @@ def puppy(robot):
 
 @brick_lesson(robot=RobotArmH25)
 def robot_arm(robot):
-    """One empty pick-and-return cycle from the left or right of center."""
-    home = robot.pressed(1)
-    light = robot.reflection(3)
-    left = robot.button(5)
-    right = robot.button(4)
-    robot.log(home, light, left, right)
+    """One unloaded switch and linkage check from a manually indexed start."""
+    home = robot.pressed()
+    light = robot.reflection()
+    robot.log(home, light)
     if not home or light < 32:
         robot.show("Check arm home")
-    elif left == right:
-        robot.show("Choose left or right")
+    elif not robot.button(2):
+        robot.show("Restart holding Enter")
     else:
-        if left:
-            robot.swivel(160)
+        robot.index_arm()
+        robot.swivel(10)
+        if robot.pressed():
+            robot.show("Base switch stayed on")
         else:
-            robot.swivel(40)
-        robot.elbow(-40)
-        robot.grasp()
-        robot.elbow(40)
-        if robot.reflection(3) >= 32:
-            if left:
-                robot.swivel(-60)
-            else:
-                robot.swivel(60)
-            robot.elbow(-40)
-            robot.open_grip()
-            robot.elbow(40)
-            if robot.reflection(3) >= 32:
-                robot.swivel(-100)
-                if robot.pressed(1):
-                    robot.show("Returned")
-                else:
-                    robot.show("Check base")
+            robot.home_base()
+            robot.empty_stroke(6)
+            if robot.reflection() >= 32:
+                robot.show("Returned")
             else:
                 robot.show("Check elbow")
-        else:
-            robot.show("Check elbow")
+    robot.stop_all()
     robot.wait(1)
 
 

@@ -1,9 +1,101 @@
-# COR3
+# COR3 · sources and rebuilding
 
-Author: Brick Studio, after Michael Buss Andersen
+Original design by Michael Buss Andersen. [Original building guide](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) © 2020 EV3Lessons.com. Redrawn by Brick Studio, with parts from LDraw.org under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Individual LDraw authors and terms](../../../../../ldraw/AUTHORS.md). The original and these adaptations retain [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-https://creativecommons.org/licenses/by-nc-sa/4.0/
+Build from the [numbered drawings](BUILD.md). The [50 original pages](../../../../../studio/guides/lessons/ev3lessons/cor3/) remain as a separate reference. Their photos and diagrams describe the designer's version. PDF thumbnails show the original for comparison. Use the numbered drawings for the changed drive, mounts and wiring. The tool instructions are independent of the PDF trays.
 
-https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf
+| Original pages | Changes in the numbered adaptation |
+| --- | --- |
+| 1–2 | Same core set. The base includes the two inputs, two large motors and one medium motor. |
+| 3–15 | Assemble the sides separately. Move the colour sensor forward by two studs for plug clearance and extend the button with an axle and bush. Connect the buried sockets before closing the sides. |
+| 15–18 | Use two 12-tooth double bevels followed by two 16-tooth spur gears in place of the four knob wheels. The two ratios are both 1 to 1. Retain the forward shaft with a bush. |
+| 19–31 | Use direct 8L wheel axles with bushes in place of the large spacer gears. Shift the flat frames two holes back for tyre clearance. Keep the lower rear frame and caster. Install drive leads before the upright rear frame and both wheels before their bearings and white guards. |
+| 32–36 | Fixed 9L side stays and 5L ties replace folding clamps. Remove both ties before lifting off the EV3. Route leads away from the tool and its teeth. |
+| 37–41 | Collector, steps 104–120. Two red elbows and stacked bars replace the original rectangle. |
+| 42–47 | The original dispenser is shown only in the original PDF. The two 11L forks at steps 121–136 are a new alternative. |
+| 48–49 | Hook, steps 137–144. Fit a 3L finger pointing inwards. Both top half bushes go inside the arm on all three tools. |
+| 50 | Original author credit retained. |
 
-Redrawn by Brick Studio. Parts from LDraw.org under CC BY 2.0 and 4.0. See the ldraw directory for individual authors and licences.
+The new wiring steps 22–23, 58 and 97–102 have no equivalent cable diagram in the original. Steps 75–81 combine both sides from pages 27–30. Steps 82–84 show the touch side on page 30 and 85–87 show the colour side on page 28. Steps 89–92 show the USB side (original pages 35–36), then 93–96 show the speaker side (pages 33–34).
+
+## Wiring and motion
+
+From behind the robot, the button is on the left. B and C drive the left and right wheels directly. Input 1 is the button, 4 is the downward colour sensor. The medium motor on A drives the tool. Use 25 cm leads on A and 4, 35 cm on B and C and 50 cm on 1. Lead colours in the drawings are trace colours. Tuck excess high behind the brick, with slack at the plugs.
+
+Colours in the cable drawings label the individual runs and the badges name the EV3 port of each lead. Loose loops indicate where to hold spare length. Final runs use rigid 933c01 plugs seated in the socket frames. The latch faces down on the button, forward on the colour sensor and up on the three motors and on every EV3 port. The close-ups at 22, 23, 58 and 97–101 show each plug before and after seating. To unplug, press the latch and pull the plug.
+
+The leads are drawn flat, 6.4 × 2.4 mm (16 × 6 LDU). This is the cable exit of the LDraw plug, not a measurement of a real lead. On a straight lead the two latches sit on [opposite faces along the same edge](https://philohome.com/nxtcables/nxtcable.htm). Each run in [flat_cable.py](../../../../flat_cable.py) shares the twist this needs evenly along its length. The nearest flat runs pass the model by 1.5 LDU on A, 1.7 on 4, 2.5 on B and C and 7.1 on 1. Including both plugs they measure 22.7 cm on A, 33.0 on B, 33.6 on C, 49.2 on 1 and 24.3 on 4, so the leads on 1 and 4 have less than 1 cm to spare. Real leads bend and sag differently. The cable checks sample the flexible runs, their insertion paths and the room to press each latch. Verify latch engagement, bend radius and slack by hand, especially at the colour sensor, the battery and the two large motors. The rear edge of each tyre clears its flat frame by 40 LDU (16 mm) through a full turn in the model. Check for rubbing with both wheels off the ground and power off.
+
+At steps 24 and 36, rest the rear drive lugs on the table with the hubs beyond the edge so the pink lead hangs free. Have a helper support the front unit from below. It can swing on the first blue pin. The overhead views isolate the motor bodies and their connections just before engagement. Hold the short gear shaft in place until step 37.
+
+For hand counting, remove the complete tool with power off. Turn the drive backwards from the bare red sleeve only, leaving the teeth untouched. The ratio is 1 to 1 in both directions. Stop at resistance. The mounted arms cannot complete a full revolution.
+
+Set the long arm about 34° ahead of vertical by turning a sleeve with power off. Lower the arm by 15° to about 19° from vertical and return to 34°. Stop immediately if anything rubs or catches.
+
+Clockwise motion seen looking into the medium motor hub drives the lower transverse shaft through the bevels. The spur pair reverses the transverse rotation, lowering the tool. The program uses a short positive 15° stroke followed by equal negative travel. It has no automatic homing or load sensor. Verify how to stop the program on the chosen EV3 runtime before attempting a powered check. Stop for wrong motion or binding. Enter is sampled only at launch. The program does not poll Back. Outputs release when the program ends. Before another run, power off and restore the start angle. Verify direction, free travel and cable slack with real bricks before relying on the motion.
+
+[The example](../../../../../examples/ev3lessons.py) checks the motor sizes, samples Enter once, then checks for three connected motor encoders before any movement. Check the hardware sizes against the [profile](../../../../../robots/cor3/profile.json) before running. An encoder reading alone cannot distinguish the intended sizes. It checks the bumper before rolling and again before dipping. Contact at the second check cancels the dip and the reverse drive. There is no continuous collision sensing. Only run on an open, level floor. Keep fingers away from the gears. To change the sockets use the same assignments in the profile and program.
+
+```python
+from ev3lessons import Cor3Wiring
+from models import robot_for
+
+wires = Cor3Wiring(left_motor="C", right_motor="D", tool_motor="B",
+                   bumper=3, floor_sensor=2)
+Robot = robot_for("cor3", ports=wires.ports())
+```
+
+## Parts
+
+[Inventory by design and colour](stock.csv) counts solid placements. The 95646c01 EV3 assembly contains the 95656 rechargeable pack. Both pieces are in 45544. The assembly is one LDraw placement, so a loose-piece count including the separate pack adds one to each total. The AA cover stays off. Each motor, sensor, wheel rim, tyre, ball and cup counts separately. The five routed leads are counted separately from the LDraw placements. Substituting a different colour of the same mould is fine. The part boxes show one step's new parts. A step joining previously built units reuses them.
+
+| Version | Solid placements | Leads | Total |
+| --- | ---: | ---: | ---: |
+| Bare base | 185 | 5 | 190 |
+| With collector | 211 | 5 | 216 |
+| With forks | 205 | 5 | 210 |
+| With hook | 190 | 5 | 195 |
+
+The leads are common to all four builds.
+
+| Lead length | 45544 stock | Used | Sockets | First shown |
+| --- | ---: | ---: | --- | --- |
+| 25 cm | 4 | 2 | A and 4 | 23 and 22 |
+| 35 cm | 2 | 2 | B and C | 58 |
+| 50 cm | 1 | 1 | 1 | 22 |
+
+One 45544 covers any one row of the assembly table. Holding the sleeve, pull each arm straight out sideways. First slide both collector bars off the blue pins. Reuse the parts. To keep all three tools assembled at once, add six half bushes (32123) and two 2×4 bent beams (32140) in any colour.
+
+## Recipe
+
+The verified LDraw library is release 2026-11. The [preserved archive](../../../../../ldraw/used-parts.zip) has SHA-256 `c2c3f2aa7c0560c88dee0352a78010e8d2954fbc54d166ca879fdf64a1e32ffb`. The saved PNGs are [here](../../../../../studio/guides/lessons/cad-tracked/) with filenames beginning `cor3-`.
+
+The drawings used Python 3.12.13, NumPy 2.3.5, SciPy 1.17.0, Open3D CPU 0.20.0, Pillow 13.0.0, DejaVu Sans and Node 22.24.0. Software checks used ev3-libs 1.1.1. Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures). The LDraw files contain the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. The original 63 step IDs remain and replacements have new IDs. Part IDs 23 and 30–33 were retired with the earlier sensor spacers. Additional sources each start from the bare base. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps.
+
+```sh
+model=cad/classroom/geometry/models/cor3
+python tools/prepare_drawings.py
+python ldraw/check.py "$model"
+python tools/hole-marks/check_shapes.py
+python cad/step_plan.py "$model" --step transverse-output --output build/cor3-output.ldr
+python "$model/generate.py" --only transverse-output,69-71 --output build/cor3-preview
+python "$model/generate.py" --images
+python "$model/generate.py" --check --bundles build/cor3
+python "$model/check_fit.py"
+for version in base collector fork hook; do
+    python tools/routine-check/routine.py "build/cor3/$version/model.ldr" --library ldraw/used-parts.zip
+done
+python -m studio.guides.catalogue
+python tools/inventory.py
+python tools/inventory.py --check
+python -m unittest tests.test_cor3 tests.test_ev3lessons
+python -O -m unittest tests.test_cor3 tests.test_ev3lessons
+```
+
+The guide generator writes the build notes, stock, base reader, translated chapters and set notes. Use `--images` to rebuild the cover and every step. A preview with `--output` leaves saved illustrations alone. Each bundle contains the base, the selected tool (if any), the corresponding pictures and a reader with just those steps. For the shared checker, references in the assembly guides retain the original full-guide number on each illustration.
+
+The sloped recess above the left motor lets the medium lead pass below the rechargeable pack. Do not trap it on the high end of the motor. The pack sits 3 LDU above the highest motor surface, with 0.5 LDU nominal clearance at the rear elbows.
+
+The powered tool is carried on a single transverse axis. The red sleeves and their cross axles transmit torque to both arms. Build each arm on the table, including both spacers, before inserting its axle into a sleeve. The hook finger is free at its inner end.
+
+The two motor tabs, nested triangles and caster have stacked bores. The visibility report includes buried surfaces even after the outside entry hole is visible. Use the green entry mark and seated section together. Motion and clearance checks use nominal geometry. No physical build is recorded.

@@ -5,6 +5,7 @@ const assert=require('node:assert/strict');
 const brothers='Sanjay Seshan & Arvind Seshan';
 const sahar='Ahmad Sahar, Tomafuwi Productions';
 const designs={
+  cor3:['Michael Buss Andersen','COR3.pdf'],
   enterprise:[brothers,'Enterprise.pdf'],
   discovery:[brothers,'discovery.pdf'],
   endeavour:[brothers,'Endeavour.lxf'],
@@ -15,6 +16,7 @@ const designs={
   sambot:['Anderson Harayashiki Moreira','SamBot.pdf'],
   seesaw:['Young-jun Yi, Funers','Seesaw.pdf'],
   'quadcopter-controller':[brothers,'Controller.pdf'],
+  quadcopter:[brothers,'Quadcopter.pdf'],
   'im-possible-too':['Stu Nicholls','impossible-too.pdf'],
   cyberbot:[brothers,'cyberbot.lxf'],
   nxtbot:['Tim, Team Cassapeia','NXTBot.lxf'],

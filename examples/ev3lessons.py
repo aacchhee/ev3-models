@@ -11,10 +11,7 @@ nxt_driving_base = brick_lesson(out_and_back, robot=build.NxtDrivingBase)
 
 @brick_lesson(robot=build.Cor3)
 def cor3(robot):
-    if robot.button(2):
-        robot.drive(degrees=90, speed=15)
-        robot.dip()
-        robot.drive(degrees=90, speed=-15)
+    robot.test_cycle()
 
 
 @brick_lesson(robot=build.DroidBotJr)
@@ -187,7 +184,7 @@ def flipper_sumo(robot):
 
 @brick_lesson(robot=build.Quadcopter)
 def quadcopter(robot):
-    """A tabletop exercise in mixing inputs. Leave the rotors stationary."""
+    """Simulated mixer. Keep both bricks off and every cable unplugged."""
     for _ in range(5):
         pitch = 0
         roll = 0
@@ -204,7 +201,10 @@ def quadcopter(robot):
         left = 20 - roll
         right = 20 + roll
         robot.log(pitch, roll, front, rear, left, right)
-        robot.show("Front rear", front, rear)
+        if roll != 0:
+            robot.show("Left right", left, right)
+        else:
+            robot.show("Front rear", front, rear)
         robot.wait(0.2)
 
 

@@ -40,7 +40,7 @@ on A can be a gripper, a leg or a steering mechanism.
 | `color-sorter` · `ColorSorter` | A medium feeder, D large conveyor | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
 | `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 3 rear touch button, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
 | `puppy` · `Puppy` | D left leg, A right leg, C head | 1 touch, 4 color | Stretch on a new pat and nod on a new colored treat. |
-| `robot-arm` · `RobotArmH25` | A gripper, B elbow, C base | 1 base switch, 3 reflected light | Choose left or right, perform one empty pick and return via the center. |
+| `robot-arm` · `RobotArmH25` | A medium gripper, B large lift, C large swivel | 1 base switch, 3 elbow reference | Check that the base switch releases and re-engages, then move the unloaded lift and gripper once. |
 
 Pass named connections at setup. Required roles default to the ports above.
 List only the fitted Robot Educator accessories or use `None` to omit them.
@@ -132,13 +132,24 @@ The [five lessons](examples/core.py) use these starting assumptions.
   converts five head degrees through the 72-to-1 gearing. No hard-stop
   homing, speech, or full behavior simulation is attempted.
 - **[Robot Arm H25](https://pybricks.com/ev3-micropython/examples/robot_arm.html).**
-  Start empty with the gripper open, the base switch pressed and the elbow
-  raised over its white reference. The example samples Left and Right
-  once. Exactly one selection and at least 32% reflection are required.
-  Recheck reflection before each return swivel. The example uses relative
-  moves with 3-to-1 base and 5-to-1 elbow transmission. The threshold,
-  directions and linkage limits still need bench validation. Motor
-  release can allow the arm to drop. Do not rely on it to hold a load.
+  With motor power off, set the empty gripper to the open pose with both
+  crank pin pairs horizontal, set the links level with the yellow rings facing the colour sensor,
+  and turn the base until its pointer presses the switch. Leave slack in
+  the cables and clear the base sweep, the space beneath the lift and the finger pinch areas.
+  Check the motor types against the profile before running the lesson.
+  A high reading alone cannot establish that the links are level. The
+  encoder checks alone cannot distinguish motor sizes. The lesson samples Enter
+  once and requires the switch and at least 32% reflected light. If the reading
+  at level is lower, stop and check the sensor and the reflector on the white beam. Never lift past
+  level to seek a brighter reading or bypass the interlock.
+  It checks all three motors before moving 10° away from the switch. If the switch
+  releases, the base seeks back at 10% speed for at most 0.6 seconds and checks
+  again after braking. Without confirmed contact the cycle ends before the other
+  axes move. The lift then lowers 6°, the empty grip closes partway and opens,
+  and the lift returns to level for another light reading. Completion brakes
+  the motors before release. The lift may settle once released. Keep the gripper
+  empty and hands clear throughout. The directions, clearance, switch travel,
+  reference reading and release behavior still need a supervised bench check.
 
 ## Home · 31313-1
 

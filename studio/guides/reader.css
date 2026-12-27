@@ -284,6 +284,8 @@ h2{font-size:1.2rem;margin:0}
 .sheetPreview{cursor:zoom-in}
 .sheetPreview:only-child{grid-column:1/-1}
 #frameHint{margin:.5rem auto 0;max-width:53rem;color:#37516a}
+#frameHint a{display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin:.6rem auto 0}
+#frameHint a:is(:hover,:focus-visible,:active){color:white;background:#4034a0;text-decoration-thickness:2px}
 #pageDetail{float:right;width:min(32%,20rem);margin:.4rem 0 .45rem .6rem}
 #pageDetail button{width:100%}
 #pageDetail img{max-height:35dvh}

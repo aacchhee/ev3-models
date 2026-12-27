@@ -1,0 +1,1147 @@
+{
+  "source": "https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf",
+  "designer": "Sanjay Seshan & Arvind Seshan",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "kit": "45544x2",
+  "steps": [
+    {
+      "text": [
+        "Use two 45544 sets.\nFit both covers over empty battery compartments.\nStart with an 11-hole beam.",
+        "Bruk to sett 45544.\nSett på begge dekslene over tomme batterirom.\nStart med en bjelke med 11 hull.",
+        "Возьмите два набора 45544.\nЗакройте оба пустых батарейных отсека.\nНачните с балки на 11 отверстий.",
+        "Nimm zwei Sets 45544.\nSchließe beide leeren Batteriefächer.\nBeginne mit einem Balken mit 11 Löchern."
+      ],
+      "parts": {
+        "32525-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rail-layers.png"
+      ]
+    },
+    {
+      "text": [
+        "Long ends first, one hole in from each end.",
+        "Lang ende først, i nest ytterste hull på hver side.",
+        "Вставьте длинные концы во вторые отверстия с краёв.",
+        "Stecke die langen Enden in das zweite Loch von jedem Ende."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-long-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Insert the short ends into the end holes from the same side.",
+        "Sett de korte endene i endehullene fra samme side.",
+        "С той же стороны вставьте короткие концы в крайние отверстия.",
+        "Stecke die kurzen Enden von derselben Seite in die äußeren Löcher."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-short-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn over.\nFit the 9-hole beam.",
+        "Snu.\nSett på bjelken med 9 hull.",
+        "Переверните.\nПоставьте балку на 9 отверстий.",
+        "Umdrehen.\nSetze den Balken mit 9 Löchern auf."
+      ],
+      "parts": {
+        "40490-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-outer.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre the 13-hole beam on the other side.",
+        "Sentrer bjelken med 13 hull på motsatt side.",
+        "С другой стороны поставьте по центру балку на 13 отверстий.",
+        "Setze den Balken mit 13 Löchern mittig auf die andere Seite."
+      ],
+      "parts": {
+        "41239-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-middle.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre the white beam on the two tips.",
+        "Sentrer den hvite bjelken på de to endene.",
+        "Закрепите белую балку по центру на двух концах штифтов.",
+        "Setze den weißen Balken mittig auf die beiden Spitzen."
+      ],
+      "parts": {
+        "32278-15": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-white.png"
+      ]
+    },
+    {
+      "text": [
+        "Black pins at both ends and in the middle.",
+        "Svarte pinner i endene og midten.",
+        "Чёрные штифты по краям и в центре.",
+        "Schwarze Stifte an den Enden und in der Mitte."
+      ],
+      "parts": {
+        "2780-0": 3
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-anchors.png"
+      ]
+    },
+    {
+      "text": [
+        "Insert the short ends in the fourth holes from the ends.",
+        "Sett de korte endene i fjerde hull fra hver ende.",
+        "Вставьте короткие концы в четвёртые отверстия с краёв.",
+        "Stecke die kurzen Enden in das vierte Loch von jedem Ende."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-studs.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the 9-hole beam over both blue pins and the middle black pin.",
+        "Tre bjelken med 9 hull over de to blå pinnene og den svarte i midten.",
+        "Наденьте балку на 9 отверстий на оба синих штифта и средний чёрный.",
+        "Schiebe den Balken mit 9 Löchern auf beide blauen Stifte und den mittleren schwarzen."
+      ],
+      "parts": {
+        "40490-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rail-inner.png"
+      ]
+    },
+    {
+      "text": [
+        "Leave one hole empty beside each blue pin.",
+        "La ett hull stå åpent ved hver blå pinne.",
+        "Оставьте рядом с каждым синим штифтом одно пустое отверстие.",
+        "Lass neben jedem blauen Stift ein Loch frei."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-inner-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "At each end, line up the middle hole of the corner with the black pin.\nOne peg at each end stays outside the white beam.",
+        "Rett midthullet i hvert hjørne mot den svarte pinnen.\nÉn tapp i hver ende blir utenfor den hvite bjelken.",
+        "Совместите среднее отверстие каждого уголка с чёрным штифтом.\nПо одному выступу с каждого края остаётся за пределами белой балки.",
+        "Richte das mittlere Loch jeder Ecke auf den schwarzen Stift aus.\nEin Zapfen an jedem Ende bleibt außerhalb des weißen Balkens."
+      ],
+      "parts": {
+        "55615-71": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-corners.png"
+      ]
+    },
+    {
+      "text": [
+        "Switch the EV3 off.\nKeep the screen facing up.\nClip the four pins into the row by the screen.",
+        "Slå av EV3.\nHold skjermen opp.\nFest de fire pinnene i raden ved skjermen.",
+        "Выключите EV3.\nЭкран сверху.\nВставьте четыре штифта в ряд у экрана.",
+        "Schalte den EV3 aus.\nDisplay nach oben.\nStecke die vier Stifte in die Reihe am Display."
+      ],
+      "parts": {
+        "95646-15": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-brick.png"
+      ]
+    },
+    {
+      "text": [
+        "Take a 13-hole beam.",
+        "Ta en bjelke med 13 hull.",
+        "Возьмите балку на 13 отверстий.",
+        "Nimm einen Balken mit 13 Löchern."
+      ],
+      "parts": {
+        "41239-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-front-beam.png"
+      ]
+    },
+    {
+      "text": [
+        "Use the second and fourth holes.\nPoint the free pins outwards.",
+        "Bruk andre og fjerde hull.\nLa de ledige pinnene peke utover.",
+        "Используйте второе и четвёртое отверстия.\nСвободные штифты направьте наружу.",
+        "Nimm das zweite und vierte Loch.\nDie freien Stifte zeigen nach außen."
+      ],
+      "parts": {
+        "55615-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-front-corner.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit at ports 1–4.\nKeep one hole free at each end.",
+        "Fest ved portene 1–4.\nLa ett hull stå åpent i hver ende.",
+        "Установите со стороны портов 1–4.\nОставьте по отверстию с краёв.",
+        "Montiere den Balken an den Anschlüssen 1–4.\nLass an beiden Enden ein Loch frei."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-end-rails.png"
+      ]
+    },
+    {
+      "text": [
+        "Take a 13-hole beam.",
+        "Ta en bjelke med 13 hull.",
+        "Возьмите балку на 13 отверстий.",
+        "Nimm einen Balken mit 13 Löchern."
+      ],
+      "parts": {
+        "41239-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-back-beam.png"
+      ]
+    },
+    {
+      "text": [
+        "Use the second and fourth holes.\nPoint the free pins outwards.",
+        "Bruk andre og fjerde hull.\nLa de ledige pinnene peke utover.",
+        "Используйте второе и четвёртое отверстия.\nСвободные штифты направьте наружу.",
+        "Nimm das zweite und vierte Loch.\nDie freien Stifte zeigen nach außen."
+      ],
+      "parts": {
+        "55615-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-back-corner.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit at ports A–D.\nThe free pins face the open side.",
+        "Fest ved portene A–D.\nPinnene peker mot den åpne siden.",
+        "Установите со стороны портов A–D.\nНаправьте штифты к открытой стороне.",
+        "Montiere den Balken an den Anschlüssen A–D.\nDie freien Stifte zeigen zur offenen Seite."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rear-rail.png"
+      ]
+    },
+    {
+      "text": [
+        "Build a second rail on the table.",
+        "Bygg en ny skinne på bordet.",
+        "На столе соберите вторую боковину.",
+        "Baue die zweite Leiste auf dem Tisch."
+      ],
+      "parts": {
+        "32525-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-rail-layers.png"
+      ]
+    },
+    {
+      "text": [
+        "Long ends first, one hole in from each end.",
+        "Lang ende først, i nest ytterste hull på hver side.",
+        "Вставьте длинные концы во вторые отверстия с краёв.",
+        "Stecke die langen Enden in das zweite Loch von jedem Ende."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-long-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Insert the short ends into the end holes from the same side.",
+        "Sett de korte endene i endehullene fra samme side.",
+        "С той же стороны вставьте короткие концы в крайние отверстия.",
+        "Stecke die kurzen Enden von derselben Seite in die äußeren Löcher."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-short-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn over.\nFit the 9-hole beam.",
+        "Snu.\nSett på bjelken med 9 hull.",
+        "Переверните.\nПоставьте балку на 9 отверстий.",
+        "Umdrehen.\nSetze den Balken mit 9 Löchern auf."
+      ],
+      "parts": {
+        "40490-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-outer.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre the 13-hole beam on the other side.",
+        "Sentrer bjelken med 13 hull på motsatt side.",
+        "С другой стороны поставьте по центру балку на 13 отверстий.",
+        "Setze den Balken mit 13 Löchern mittig auf die andere Seite."
+      ],
+      "parts": {
+        "41239-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-middle.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre the white beam on the two tips.",
+        "Sentrer den hvite bjelken på de to endene.",
+        "Закрепите белую балку по центру на двух концах штифтов.",
+        "Setze den weißen Balken mittig auf die beiden Spitzen."
+      ],
+      "parts": {
+        "32278-15": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-white.png"
+      ]
+    },
+    {
+      "text": [
+        "Black pins at both ends and in the middle.",
+        "Svarte pinner i endene og midten.",
+        "Чёрные штифты по краям и в центре.",
+        "Schwarze Stifte an den Enden und in der Mitte."
+      ],
+      "parts": {
+        "2780-0": 3
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-anchors.png"
+      ]
+    },
+    {
+      "text": [
+        "Insert the short ends in the fourth holes from the ends.",
+        "Sett de korte endene i fjerde hull fra hver ende.",
+        "Вставьте короткие концы в четвёртые отверстия с краёв.",
+        "Stecke die kurzen Enden in das vierte Loch von jedem Ende."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-studs.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the 9-hole beam over both blue pins and the middle black pin.",
+        "Tre bjelken med 9 hull over de to blå pinnene og den svarte i midten.",
+        "Наденьте балку на 9 отверстий на оба синих штифта и средний чёрный.",
+        "Schiebe den Balken mit 9 Löchern auf beide blauen Stifte und den mittleren schwarzen."
+      ],
+      "parts": {
+        "40490-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-rail-inner.png"
+      ]
+    },
+    {
+      "text": [
+        "Leave one hole empty beside each blue pin.",
+        "La ett hull stå åpent ved hver blå pinne.",
+        "Оставьте рядом с каждым синим штифтом одно пустое отверстие.",
+        "Lass neben jedem blauen Stift ein Loch frei."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-second-inner-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Have an adult line up each end pin with the middle hole of its corner.\nStart the four inner pins in the row by the screen.\nPress evenly only when all eight tips have started.",
+        "La en voksen rette hver endepinne mot midthullet i sitt hjørne.\nSett de fire indre pinnene så vidt inn i raden ved skjermen.\nTrykk jevnt først når alle åtte tappene er på plass i hullene.",
+        "Попросите взрослого совместить крайние штифты со средними отверстиями уголков.\nНаживите четыре внутренних штифта в ряду у экрана.\nТолько когда все восемь концов вошли в отверстия, нажмите равномерно.",
+        "Ein Erwachsener richtet die Endstifte auf die mittleren Löcher der Eckteile aus.\nSetze die vier inneren Stifte an der Reihe am Display an.\nDrücke erst gleichmäßig, wenn alle acht Spitzen angesetzt sind."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-opposite-rail.png"
+      ]
+    },
+    {
+      "text": [
+        "Have an adult steady the motor on a firm pad.\nFinish one arm before starting the next.\nEach tray counts parts for all four.",
+        "La en voksen støtte motoren på et fast underlag.\nGjør én arm ferdig før du begynner på den neste.\nHver deleliste gjelder alle fire.",
+        "Пусть взрослый придерживает мотор на твёрдой подкладке.\nЗакончите один луч перед началом следующего.\nВ списке указаны детали на все четыре луча.",
+        "Ein Erwachsener hält den Motor auf einer festen Unterlage.\nBaue einen Arm fertig, bevor du den nächsten beginnst.\nJede Teileliste gilt für alle vier Arme."
+      ],
+      "parts": {
+        "95658-15": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-motor-frame.png"
+      ]
+    },
+    {
+      "text": [
+        "Take four black pins per motor.\nUse the two outside holes in both rows at the cable end.",
+        "Bruk fire svarte pinner per motor.\nBruk de to ytterste hullene i begge radene ved kontakten.",
+        "Возьмите по четыре чёрных штифта на мотор.\nУ разъёма займите крайние отверстия обоих рядов.",
+        "Nimm vier schwarze Stifte pro Motor.\nNutze in beiden Reihen am Kabelanschluss die äußeren Löcher."
+      ],
+      "parts": {
+        "2780-0": 16
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-motor-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the short edge of the frame onto the upper pins.",
+        "Trykk kortsiden av rammen på de øvre pinnene.",
+        "Прижмите короткий край рамки к верхним штифтам.",
+        "Drücke die kurze Seite des Rahmens auf die oberen Stifte."
+      ],
+      "parts": {
+        "64179-71": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-small-frame.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the red axle in the cross.\nLeave 1L of the red axle exposed.\nInsert the black pin beside it.",
+        "Sett den røde akselen i krysset.\nLa 1L av den røde akselen stikke ut.\nSett den svarte pinnen ved siden av.",
+        "Вставьте красную ось в крестовину.\nОставьте снаружи 1L красной оси.\nВставьте рядом чёрный штифт.",
+        "Stecke die rote Achse ins Kreuz.\nLass die rote Achse 1L herausragen.\nStecke den schwarzen Stift daneben."
+      ],
+      "parts": {
+        "32062-4": 4,
+        "2780-0": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-bracket-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Point the short end upwards.",
+        "La den korte enden peke opp.",
+        "Направьте короткий конец вверх.",
+        "Das kurze Ende zeigt nach oben."
+      ],
+      "parts": {
+        "32140-4": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-bracket.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit two black pins at the bend.",
+        "Sett to svarte pinner i vinkelen.",
+        "Вставьте два чёрных штифта в уголок у сгиба.",
+        "Stecke zwei schwarze Stifte in den Knick."
+      ],
+      "parts": {
+        "2780-0": 8
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-upright-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Look straight into the red hub, bracket side.\nBefore fitting any gears, line up its + with the two black pins.\nIf the bare hub resists, stop here.",
+        "Se rett inn i det røde navet fra siden med vinkelen.\nRett inn + i navet etter de to svarte pinnene før du monterer tannhjul.\nStopp her hvis navet gir motstand.",
+        "Посмотрите прямо на красную ступицу со стороны угольника.\nДо установки шестерён выровняйте + ступицы по двум чёрным штифтам.\nЕсли свободная ступица не поддаётся, остановитесь.",
+        "Blicke von der Winkelseite gerade auf die rote Nabe.\nRichte vor dem Einbau der Zahnräder das + an den beiden schwarzen Stiften aus.\nBei Widerstand an der freien Nabe hier aufhören."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-hub-index.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the 6L axle through the hub.\nLeave 1L on the bracket side and 2L opposite.\nCheck the + against the pin centres again.",
+        "Skyv 6L-akselen gjennom navet.\nLa 1L stå ut ved vinkelen og 2L på motsatt side.\nSjekk + mot midten av pinnene igjen.",
+        "Вставьте ось 6L в ступицу.\nОставьте 1L у уголка и 2L с другой стороны.\nЕщё раз сверьте + с центрами штифтов.",
+        "Schiebe die 6L-Achse durch die Nabe.\nLass am Winkel 1L überstehen, gegenüber 2L.\nPrüfe das + erneut an den Stiftmitten."
+      ],
+      "parts": {
+        "3706-0": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-motor-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Use the second hole from the bottom for the axle.",
+        "Bruk andre hull nedenfra til akselen.",
+        "Наденьте второе отверстие снизу на ось.",
+        "Die Achse kommt ins zweite Loch von unten."
+      ],
+      "parts": {
+        "40490-71": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-upright.png"
+      ]
+    },
+    {
+      "text": [
+        "Look from the other side.\nKeep the beam upright.\nLeave both blue crosses pointing out.",
+        "Se fra den andre siden.\nHold bjelken loddrett.\nLa begge de blå kryssene peke ut.",
+        "Посмотрите с другой стороны.\nДержите балку вертикально.\nОба синих крестообразных конца направьте наружу.",
+        "Schau von der anderen Seite.\nHalte den Balken senkrecht.\nBeide blauen Kreuzenden zeigen nach außen."
+      ],
+      "parts": {
+        "43093-1": 8
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-top-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Stack the guides with both round holes facing up.",
+        "Legg føringene oppå hverandre med begge runde hull opp.",
+        "Поставьте направляющие друг на друга круглыми отверстиями вверх.",
+        "Setze die Führungen mit beiden runden Löchern nach oben übereinander."
+      ],
+      "parts": {
+        "32034-0": 8
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-guides.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the blue cross ends in.\nLeave round tips outside.",
+        "Trykk inn de blå kryssendene.\nLa runde ender stå ut.",
+        "Вставьте синие кресты.\nСнаружи оставьте круглые концы.",
+        "Drücke die blauen Kreuzenden hinein.\nRunde Enden bleiben außen."
+      ],
+      "parts": {
+        "43093-1": 8
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-guide-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Have your helper pinch the two opposite knobs shown.\nHold one knob wheel flat under the guides.\nPoint one knob towards the open side.",
+        "La hjelperen holde de to motstående knastene som vist.\nHold ett knotthjul flatt under føringene.\nLa én knast peke mot den åpne siden.",
+        "Пусть помощник возьмётся за два показанных противоположных выступа.\nПоддерживайте кулачковое колесо плашмя под направляющими.\nНаправьте один выступ к открытой стороне.",
+        "Dein Helfer hält die beiden gezeigten gegenüberliegenden Nocken.\nHalte ein Knopfrad flach unter die Führungen.\nEin Nocken zeigt zur offenen Seite."
+      ],
+      "parts": {
+        "32072-0": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rotor-wheel.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the 5L axle down flush with the underside of the wheel.\nLeave 2L above the guides.\nHave your helper keep the wheel level until both blades are seated.",
+        "Før 5L-akselen ned i flukt med undersiden av hjulet.\nLa 2L stå over føringene.\nLa hjelperen holde hjulet vannrett til begge bladene sitter.",
+        "Опустите ось 5L заподлицо с низом колеса.\nОставьте 2L над направляющими.\nПомощник держит колесо горизонтально до установки обеих лопастей.",
+        "Schiebe die 5L-Achse unten bündig ins Rad.\nOben bleiben 2L frei.\nDein Helfer hält das Rad waagerecht, bis beide Blätter sitzen."
+      ],
+      "parts": {
+        "32073-71": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rotor-shaft.png"
+      ]
+    },
+    {
+      "text": [
+        "Use the end hole on the long leg of the 6 × 4 beam.\nLeave 1L of axle above it.",
+        "Bruk endehullet på den lange siden av 6 × 4-bjelken.\nLa 1L av akselen stikke opp.",
+        "Используйте крайнее отверстие на длинном плече балки 6 × 4.\nОставьте над балкой 1L оси.",
+        "Nimm das Endloch am langen Schenkel des 6 × 4-Balkens.\nLass die Achse oben 1L herausragen."
+      ],
+      "parts": {
+        "6629-0": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rotor.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the second long leg on the same axle, facing the opposite way.\nSeat it flush.\nKeep both blades still.",
+        "Sett den andre lange siden på samme aksel i motsatt retning.\nSett den i flukt med akselen.\nHold begge bladene i ro.",
+        "На ту же ось наденьте длинное плечо второй лопасти в противоположную сторону.\nУстановите заподлицо.\nНе вращайте лопасти.",
+        "Setze den zweiten langen Schenkel entgegengesetzt auf dieselbe Achse.\nSetze ihn bündig auf.\nHalte beide Blätter still."
+      ],
+      "parts": {
+        "6629-0": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-upper-blade.png"
+      ]
+    },
+    {
+      "text": [
+        "Ask an adult for the smooth plastic strips shown.\nZero the caliper with the jaws closed.\nUse the thin strip only if both ends and the middle read 1.50 mm.",
+        "Be en voksen om de glatte plaststrimlene på bildet.\nNullstill skyvelæret med lukkede kjefter.\nBruk bare den tynne strimmelen hvis begge ender og midten måler 1,50 mm.",
+        "Попросите взрослого подготовить показанные гладкие пластиковые полоски.\nОбнулите штангенциркуль с сомкнутыми губками.\nБерите тонкую полоску только при толщине 1,50 мм на обоих концах и посередине.",
+        "Bitte einen Erwachsenen um die gezeigten glatten Kunststoffstreifen.\nStelle den geschlossenen Messschieber auf null.\nNutze den dünnen Streifen nur bei 1,50 mm an beiden Enden und in der Mitte."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-gauge.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay a loose 9-hole upright on the table.",
+        "Legg en løs stolpe med 9 hull på bordet.",
+        "Положите отдельную стойку на 9 отверстий на стол.",
+        "Lege eine lose Strebe mit 9 Löchern auf den Tisch."
+      ],
+      "parts": {
+        "40490-71": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-closing-upright.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre a 3L axle in the fourth hole from the top.\nSet the axle cross like an X.",
+        "Sentrer en 3L-aksel i fjerde hull ovenfra.\nStill akselkrysset som en X.",
+        "Вставьте ось 3L в четвёртое отверстие сверху, оставив одинаковые концы.\nПоверните крестовину оси буквой X.",
+        "Setze die 3L-Achse mittig ins vierte Loch von oben.\nRichte das Achskreuz wie ein X aus."
+      ],
+      "parts": {
+        "4519-71": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-short-shaft.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the inner end of the axle steady.\nSlide one 8-tooth gear flush onto the outside end.\nKeep the inner cross at X.",
+        "Hold den indre akselenden i ro.\nSkyv ett tannhjul med 8 tenner i flukt med den ytre enden.\nHold det indre krysset som en X.",
+        "Придержите внутренний конец оси.\nНаденьте шестерню с 8 зубьями вровень с наружным концом оси.\nОставьте внутренний крест в положении X.",
+        "Halte das innere Achsende fest.\nSchiebe ein Zahnrad mit 8 Zähnen bündig auf das äußere Ende.\nDas innere Kreuz bleibt als X ausgerichtet."
+      ],
+      "parts": {
+        "10928-72": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-upper-gear.png"
+      ]
+    },
+    {
+      "text": [
+        "Rest the 1.50 mm strip (yellow) on the X axle against the inner wall.\nLeave the long end pointing away from the motor body.\nHold it against the upright with a fingertip.",
+        "Legg strimmelen på 1,50 mm (gul) oppå X-akselen inntil innsiden av stolpen.\nLa den lange enden peke bort fra motorhuset.\nHold den mot stolpen med en fingertupp.",
+        "Положите полоску 1,50 мм (жёлтую) сверху на ось X у внутренней стенки стойки.\nДлинный конец направьте от корпуса мотора.\nПридержите полоску пальцем у стойки.",
+        "Lege den 1,50-mm-Streifen (gelb) auf die X-Achse an die Innenseite der Strebe.\nDas lange Ende zeigt vom Motorgehäuse weg.\nHalte ihn mit der Fingerkuppe an der Strebe."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-place-spacer.png"
+      ]
+    },
+    {
+      "text": [
+        "The adult grips the near lower knob with flat tweezers (orange).\nThe four knobs form an X.\nThe adult lifts the wheel diagonally from the open side under the flat wheel.",
+        "Den voksne holder nærmeste nedre knast med flat pinsett (oransje).\nDe fire knastene danner en X.\nDen voksne løfter hjulet skrått inn under det flate hjulet fra den åpne siden.",
+        "Взрослый берёт ближний нижний выступ плоским пинцетом (оранжевый).\nЧетыре выступа образуют букву X.\nВзрослый заводит колесо наискосок с открытой стороны под плоское колесо.",
+        "Der Erwachsene hält den vorderen unteren Nocken mit der Flachpinzette (orange).\nDie vier Nocken bilden ein X.\nDer Erwachsene hebt das Rad von der offenen Seite schräg unter das flache Rad."
+      ],
+      "parts": {
+        "32072-0": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-output.png"
+      ]
+    },
+    {
+      "text": [
+        "The adult keeps the lower knob in the tweezers.\nSlide the broad strip (blue) in from the motor’s outer end.\nBrace the back of the wheel hub with its flat face.",
+        "Den voksne holder fortsatt den nedre knasten med pinsetten.\nSkyv den brede strimmelen (blå) inn fra motorens ytterende.\nStøtt baksiden av hjulnavet med flatsiden.",
+        "Взрослый удерживает нижний выступ пинцетом.\nВставьте широкую полоску (синюю) с наружного торца мотора.\nПрижмите плоскую сторону к ступице колеса сзади.",
+        "Der Erwachsene hält den unteren Nocken weiter mit der Pinzette.\nSchiebe den breiten Streifen (blau) vom äußeren Motorende ein.\nStütze die Nabe des Rads von hinten mit der flachen Seite."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-wheel-brace.png"
+      ]
+    },
+    {
+      "text": [
+        "Start the upright on the 6L axle and both blue pins.\nStart the 3L axle in the wheel’s X.\nPress the 3L end with your thumb until both faces just touch the strip.",
+        "Før stolpen inn på 6L-akselen og begge blå pinner.\nFør 3L-akselen inn i hjulets X.\nTrykk på 3L-enden med tommelen til begge flatene så vidt berører strimmelen.",
+        "Наживите стойку на ось 6L и оба синих штифта.\nВведите ось 3L в крест X колеса.\nНажмите большим пальцем на торец оси 3L до касания полоски с обеих сторон.",
+        "Setze die Strebe auf die 6L-Achse und beide blauen Stifte.\nSetze die 3L-Achse ins X des Rads.\nDrücke mit dem Daumen auf das 3L-Ende, bis beide Flächen den Streifen gerade berühren."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Once the axle is seated, the adult slides the tweezers out.\nFit the tan pin in the middle hole, cross out.\nSet the free tan cross halfway between + and X.",
+        "Når akselen er på plass, trekker den voksne ut pinsetten.\nSett den lysebrune pinnen i midthullet med krysset ut.\nStill det frie lysebrune krysset midt mellom + og X.",
+        "Когда ось сядет на место, взрослый вынимает пинцет.\nВставьте бежевый штифт в среднее отверстие крестом наружу.\nПоставьте свободный бежевый крест посередине между + и X.",
+        "Sobald die Achse sitzt, zieht der Erwachsene die Pinzette heraus.\nSetze den hellbraunen Stift mit dem Kreuz nach außen ins mittlere Loch.\nRichte das freie hellbraune Kreuz mittig zwischen + und X aus."
+      ],
+      "parts": {
+        "3749-19": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-idler.png"
+      ]
+    },
+    {
+      "text": [
+        "Line up the teeth of the loose 8-tooth gear with the gaps above.\nSlide it onto the tan tip, level with the upper gear.\nStop if the tips meet.",
+        "Rett tennene på det løse 8-tannshjulet mot mellomrommene over.\nSkyv det på den lysebrune tuppen i flukt med det øvre hjulet.\nStopp hvis tannspissene møtes.",
+        "Совместите зубья свободной шестерни на 8 зубьев со впадинами верхней.\nНаденьте её на бежевый конец вровень с верхней шестернёй.\nОстановитесь, если зубья упираются вершинами.",
+        "Richte die Zähne des losen 8er-Rads auf die Lücken oben aus.\nSchiebe es bündig zum oberen Rad auf das hellbraune Ende.\nBei Kontakt der Zahnspitzen aufhören."
+      ],
+      "parts": {
+        "10928-72": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-spur-gears.png"
+      ]
+    },
+    {
+      "text": [
+        "Ease off the broad brace.\nDraw it straight out towards the end of the arm.\nPull the thin strip out the same way.",
+        "Slipp trykket på den brede støtten.\nTrekk den rett ut mot enden av armen.\nTrekk ut den tynne strimmelen samme vei.",
+        "Ослабьте нажим широкой подпорки.\nВытяните её прямо к концу луча.\nТак же извлеките тонкую полоску.",
+        "Entlaste die breite Stütze.\nZiehe sie gerade zum Armende heraus.\nZiehe den dünnen Streifen genauso heraus."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-remove-brace.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the 1.50 mm strip back above the axle to check the gap.\nStop if it binds, rattles or shifts the wheel.\nRemove the strip completely.",
+        "Skyv strimmelen på 1,50 mm inn over akselen igjen for å sjekke avstanden.\nStopp hvis den kiler seg, slarker eller flytter hjulet.\nFjern strimmelen helt.",
+        "Для проверки снова введите полоску 1,50 мм над осью.\nОстановитесь, если полоску зажимает, она болтается или сдвигает колесо.\nВыньте полоску полностью.",
+        "Schiebe den 1,50-mm-Streifen zur Kontrolle wieder über der Achse ein.\nHör auf, wenn er klemmt, wackelt oder das Rad verschiebt.\nZiehe den Streifen ganz heraus."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-check-gap.png"
+      ]
+    },
+    {
+      "text": [
+        "Before meshing, look straight at the bare 6L end.\nAlign only this disconnected axle’s + with the upright holes.\nLeave the small gears still.",
+        "Se rett på den frie 6L-enden før inngrep.\nRett bare + på denne frakoblede akselen etter hullene i stolpen.\nLa de små hjulene stå i ro.",
+        "До зацепления посмотрите прямо на свободный торец оси 6L.\nВыровняйте только + этой несцепленной оси по отверстиям стойки.\nМалые шестерни неподвижны.",
+        "Blicke vor dem Eingriff gerade auf das freie 6L-Ende.\nRichte nur das + dieser entkoppelten Achse an den Löchern der Strebe aus.\nDie kleinen Räder bleiben still."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-axle-check.png"
+      ]
+    },
+    {
+      "text": [
+        "Match the + of the 40-tooth gear to the 6L axle.\nSlide it straight on, level with the small gears.\nStop immediately if teeth meet tip to tip.",
+        "Rett + på 40-tannshjulet etter 6L-akselen.\nSkyv det rett inn i flukt med de små hjulene.\nStopp straks hvis tannspissene møtes.",
+        "Совместите + шестерни на 40 зубьев с осью 6L.\nНадвиньте её прямо вровень с малыми шестернями.\nЕсли зубья упрутся вершинами, сразу остановитесь.",
+        "Richte das + des 40er-Rads an der 6L-Achse aus.\nSchiebe es gerade und bündig zu den kleinen Rädern auf.\nWenn Zahnspitzen aufeinandertreffen, sofort aufhören."
+      ],
+      "parts": {
+        "3649-71": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-large-gear.png"
+      ]
+    },
+    {
+      "text": [
+        "If tips clash, pull the unmeshed 40-tooth gear completely off.\nRealign only the disconnected 6L axle to +.\nIf it will not slide on freely with blades still, leave it off.",
+        "Ved tannkollisjon trekk det løse 40-tannshjulet helt av.\nRett bare den frakoblede 6L-akselen til +.\nLa hjulet være av hvis det ikke glir lett på med bladene i ro.",
+        "Если зубья упираются, полностью снимите не вошедшую в зацепление шестерню на 40 зубьев.\nВыровняйте только свободную ось 6L в положение +.\nЕсли шестерня не надевается легко при неподвижных лопастях, оставьте её снятой.",
+        "Bei Zahnkontakt das noch lose 40er-Rad ganz abziehen.\nRichte nur die entkoppelte 6L-Achse auf + aus.\nLass das Rad weg, falls es bei stillen Blättern nicht leicht aufgleitet."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-retry.png"
+      ]
+    },
+    {
+      "text": [
+        "Support the motor case on a firm pad about 24 mm high.\nCheck that the large gear clears both pad and table.\nRepeat from step 30 for the other three arms.",
+        "Støtt motorhuset på et fast underlag omtrent 24 mm høyt.\nSjekk at det store tannhjulet går klar av både støtten og bordet.\nGjenta fra trinn 30 for de tre andre armene.",
+        "Подоприте корпус мотора твёрдой подкладкой высотой около 24 мм.\nУбедитесь, что большая шестерня не касается ни подкладки, ни стола.\nПовторите с шага 30 для остальных трёх лучей.",
+        "Stütze das Motorgehäuse auf einer festen, etwa 24 mm hohen Unterlage.\nPrüfe, ob das große Zahnrad weder Unterlage noch Tisch berührt.\nWiederhole ab Schritt 30 für die drei übrigen Arme."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-support.png"
+      ]
+    },
+    {
+      "text": [
+        "Take one loose arm.\nFit a four-pin connector across the free short edge.",
+        "Ta én løs arm.\nFest en kobling med fire pinner på den frie kortsiden.",
+        "Возьмите один свободный луч.\nНа короткой стороне рамки поставьте соединитель с четырьмя штифтами.",
+        "Nimm einen losen Arm.\nSetze einen Vierfachverbinder auf die freie kurze Seite."
+      ],
+      "parts": {
+        "48989-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-centre-locks.png"
+      ]
+    },
+    {
+      "text": [
+        "Cover the free tips with the red beam.",
+        "Dekk de ledige endene med den røde bjelken.",
+        "Наденьте красную балку на свободные концы.",
+        "Setze den roten Balken auf die freien Spitzen."
+      ],
+      "parts": {
+        "32523-4": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-red-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Keep the screen up despite the view from below.\nFit a red-ended arm at ports 1–4.\nPress the lower pins into the holes beside the centre.",
+        "Hold skjermen opp selv om bildet viser undersiden.\nSett en arm med rød ende ved portene 1–4.\nTrykk de nedre pinnene inn i hullene ved midten.",
+        "Хотя вид снизу, держите экран сверху.\nПриставьте луч с красным концом к портам 1–4.\nВставьте нижние штифты по бокам от центра.",
+        "Lass das Display trotz der Unteransicht oben.\nSetze einen Arm mit rotem Ende an die Anschlüsse 1–4.\nDrücke die unteren Stifte in die Löcher neben der Mitte."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-front-arm.png"
+      ]
+    },
+    {
+      "text": [
+        "With the screen up and 1–4 nearest, find the left side.\nFit a plain arm there.\nUnderside view with the front arm hidden.",
+        "Finn venstre side med skjermen opp og 1–4 mot deg.\nFest en arm uten rød bjelke der.\nUndersiden med fremre arm skjult.",
+        "Найдите левый край, держа блок экраном вверх и портами 1–4 к себе.\nПоставьте там луч без красной балки.\nВид снизу, передний луч скрыт.",
+        "Suche bei oben liegendem Display und 1–4 zu dir die linke Seite.\nBefestige dort einen Arm ohne roten Balken.\nUnteransicht ohne den vorderen Arm."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-left-arm.png"
+      ]
+    },
+    {
+      "text": [
+        "Take one loose arm.\nFit a four-pin connector across the free short edge.",
+        "Ta én løs arm.\nFest en kobling med fire pinner på den frie kortsiden.",
+        "Возьмите один свободный луч.\nНа короткой стороне рамки поставьте соединитель с четырьмя штифтами.",
+        "Nimm einen losen Arm.\nSetze einen Vierfachverbinder auf die freie kurze Seite."
+      ],
+      "parts": {
+        "48989-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rear-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Cover the free tips with the red beam.",
+        "Dekk de ledige endene med den røde bjelken.",
+        "Наденьте красную балку на свободные концы.",
+        "Setze den roten Balken auf die freien Spitzen."
+      ],
+      "parts": {
+        "32523-4": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rear-red.png"
+      ]
+    },
+    {
+      "text": [
+        "Underside view with earlier arms hidden.\nFit the other red-ended arm at ports A–D.",
+        "Undersiden med de monterte armene skjult.\nFest den andre armen med rød ende ved portene A–D.",
+        "Вид снизу, предыдущие лучи скрыты.\nУ портов A–D поставьте второй луч с красным концом.",
+        "Unteransicht ohne die bisherigen Arme.\nSetze den zweiten Arm mit rotem Ende an die Anschlüsse A–D."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-rear-arm.png"
+      ]
+    },
+    {
+      "text": [
+        "Underside view with earlier arms hidden.\nFit the last arm on the open side.\nSupport the four motors as you work.",
+        "Undersiden med de monterte armene skjult.\nFest den siste armen på den ledige siden.\nStøtt de fire motorene under arbeidet.",
+        "Вид снизу, предыдущие лучи скрыты.\nУстановите последний луч на свободной стороне.\nПридерживайте все четыре мотора.",
+        "Unteransicht ohne die bisherigen Arme.\nSetze den letzten Arm an der freien Seite an.\nStütze alle vier Motoren ab."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-right-arm.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre only, viewed from above.\nKeep all four arms in place.\nPut four black pins in the side frames.",
+        "Bare midten sett ovenfra.\nLa alle fire armene sitte på.\nSett fire svarte pinner i siderammene.",
+        "Показан только центр сверху.\nОставьте все четыре луча на месте.\nВставьте четыре чёрных штифта в боковые рамки.",
+        "Nur die Mitte von oben.\nLass alle vier Arme montiert.\nStecke vier schwarze Stifte in die Seitenrahmen."
+      ],
+      "parts": {
+        "2780-0": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-bridge-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre detail from above.\nLower the long frame over all four pins.",
+        "Midten sett ovenfra.\nSenk den lange rammen over alle fire pinnene.",
+        "Центр крупным планом сверху.\nОпустите длинную рамку на все четыре штифта.",
+        "Mitte von oben im Detail.\nSenke den langen Rahmen auf alle vier Stifte."
+      ],
+      "parts": {
+        "64178-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-bridge.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre detail from above.\nPush through the frame into both grey connectors.\nKeep the stops on top.",
+        "Midten sett ovenfra.\nTrykk gjennom rammen og inn i begge grå koblinger.\nLa stoppene være øverst.",
+        "Центр крупным планом сверху.\nВставьте через рамку в оба серых соединителя.\nОставьте упоры сверху.",
+        "Mitte von oben im Detail.\nDrücke die Stifte durch den Rahmen in beide grauen Verbinder.\nDie Anschläge bleiben oben."
+      ],
+      "parts": {
+        "32054-4": 4
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-red-stops.png"
+      ]
+    },
+    {
+      "text": [
+        "Build the gyro bracket on the table.\nFace the raised side plate towards you.",
+        "Bygg gyrofestet på bordet.\nVend den opphøyde sideplaten mot deg.",
+        "Соберите крепление гироскопа на столе.\nПоверните выступающую боковую пластину к себе.",
+        "Baue den Gyrohalter auf dem Tisch.\nDrehe die erhöhte Seitenplatte zu dir."
+      ],
+      "parts": {
+        "99380-15": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-gyro-body.png"
+      ]
+    },
+    {
+      "text": [
+        "Push both long ends through the sensor up to the collars.",
+        "Før begge lange ender gjennom sensoren til kragene.",
+        "Проденьте длинные концы через датчик до буртиков.",
+        "Schiebe beide langen Enden bis zum Bund durch den Sensor."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-gyro-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre a 5-hole beam on the two blue pins.",
+        "Sentrer en bjelke med 5 hull på de blå pinnene.",
+        "Наденьте по центру балку на 5 отверстий на синие штифты.",
+        "Setze einen Balken mit 5 Löchern mittig auf die blauen Stifte."
+      ],
+      "parts": {
+        "32316-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-first-cheek.png"
+      ]
+    },
+    {
+      "text": [
+        "Use the middle hole and the end nearest the socket.",
+        "Bruk midthullet og enden nærmest kontakten.",
+        "Займите среднее отверстие и ближайшее к разъёму крайнее.",
+        "Nimm die Mitte und das Ende an der Buchse."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-first-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the connector onto the black pins.\nKeep its pegs vertical.",
+        "Trykk koblingen på de svarte pinnene.\nHold tappene loddrett.",
+        "Наденьте соединитель на чёрные штифты.\nЕго выступы направьте вверх и вниз.",
+        "Drücke den Verbinder auf die schwarzen Stifte.\nSeine Zapfen stehen senkrecht."
+      ],
+      "parts": {
+        "48989-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-first-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Cover the top pegs with a red beam.",
+        "Sett en rød bjelke på de øvre tappene.",
+        "Наденьте красную балку на верхние выступы.",
+        "Stecke einen roten Balken auf die oberen Zapfen."
+      ],
+      "parts": {
+        "32523-4": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-first-cap.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre a 5-hole beam on the two blue pins.",
+        "Sentrer en bjelke med 5 hull på de blå pinnene.",
+        "Наденьте по центру балку на 5 отверстий на синие штифты.",
+        "Setze einen Balken mit 5 Löchern mittig auf die blauen Stifte."
+      ],
+      "parts": {
+        "32316-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-last-cheek.png"
+      ]
+    },
+    {
+      "text": [
+        "Use the middle hole and the end nearest the socket.",
+        "Bruk midthullet og enden nærmest kontakten.",
+        "Займите среднее отверстие и ближайшее к разъёму крайнее.",
+        "Nimm die Mitte und das Ende an der Buchse."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-last-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the connector onto the black pins.\nKeep its pegs vertical.",
+        "Trykk koblingen på de svarte pinnene.\nHold tappene loddrett.",
+        "Наденьте соединитель на чёрные штифты.\nЕго выступы направьте вверх и вниз.",
+        "Drücke den Verbinder auf die schwarzen Stifte.\nSeine Zapfen stehen senkrecht."
+      ],
+      "parts": {
+        "48989-71": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-last-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Cover the top pegs with a red beam.",
+        "Sett en rød bjelke på de øvre tappene.",
+        "Наденьте красную балку на верхние выступы.",
+        "Stecke einen roten Balken auf die oberen Zapfen."
+      ],
+      "parts": {
+        "32523-4": 1
+      },
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-last-cap.png"
+      ]
+    },
+    {
+      "text": [
+        "Rear detail with rails, other motors and rotors hidden.\nPoint the gyro socket towards the centre of the EV3.\nAt ports A–D, clip the four lower pegs into the rear frame.",
+        "Utsnitt bak uten skinner, øvrige motorer og rotorer.\nVend kontakten på gyrosensoren mot midten av EV3.\nFest de fire nedre tappene i bakrammen ved A–D.",
+        "Вид сзади без балок, остальных моторов и винтов.\nНаправьте разъём гироскопа к центру блока EV3.\nУ портов A–D вставьте четыре нижних выступа в заднюю рамку.",
+        "Heckausschnitt ohne Schienen, andere Motoren und Rotoren.\nRichte die Buchse des Gyrosensors zur Mitte des EV3 aus.\nDrücke die vier unteren Zapfen in den hinteren Rahmen bei A–D."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-gyro.png"
+      ]
+    },
+    {
+      "text": [
+        "Rest the EV3 on its empty battery cover.\nCheck all four gears for floor clearance by eye.\nLeave the pads under any sagging arms.",
+        "La EV3 hvile på dekselet til det tomme batterirommet.\nSjekk med øynene at alle fire tannhjul går klar av bordet.\nLa støttene stå under armer som siger.",
+        "Поставьте EV3 на крышку пустого батарейного отсека.\nУбедитесь на глаз, что все четыре шестерни приподняты над столом.\nОставьте подпорки под провисающими лучами.",
+        "Stelle den EV3 auf den Deckel des leeren Batteriefachs.\nPrüfe mit den Augen den Bodenabstand aller vier Zahnräder.\nLass die Stützen unter durchhängenden Armen."
+      ],
+      "parts": {},
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/quadcopter-stationary.png"
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 author:
   colour: green
   text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
-  models: [cor3, homi3, simple-sugo, quadcopter, porter]
+  models: [homi3, simple-sugo, porter]
 redrawn:
   colour: green
   text: ["Our drawings follow the author's guide and 3D model.", "Tegningene våre følger forfatterens veiledning og 3D-modell.", "Наши рисунки повторяют инструкцию и 3D-модель автора.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors."]
@@ -30,7 +30,7 @@ checked:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, flipper-sumo, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, enterprise, enterprise-range, enterprise-dual, droidbot-jr, im-possible-too]
+  models: [track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, flipper-sumo, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, enterprise, enterprise-range, enterprise-dual, droidbot-jr, im-possible-too, robot-arm, cor3, quadcopter]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -46,7 +46,7 @@ photos:
 picture:
   colour: red
   text: ["Our 3D picture is not fully checked. Build from LEGO's own guide.", "3D-bildet vårt er ikke ferdig kontrollert. Bygg etter LEGOs egen veiledning.", "Наш 3D-рисунок проверен не полностью. Собирайте по инструкции LEGO.", "Unser 3D-Bild ist noch nicht ganz geprüft. Baue nach der Anleitung von LEGO."]
-  models: [robot-arm]
+  models: []
 lego:
   colour: red
   text: ["We redrew LEGO's guide and are still checking our drawings. If a step does not fit, follow LEGO's own guide.", "Vi har tegnet LEGOs veiledning på nytt og kontrollerer fortsatt tegningene. Hvis et trinn ikke passer, følger du LEGOs egen veiledning.", "Мы перерисовали инструкцию LEGO и ещё проверяем рисунки. Если шаг не сходится, собирайте по инструкции LEGO.", "Wir haben die Anleitung von LEGO neu gezeichnet und prüfen die Bilder noch. Wenn ein Schritt nicht passt, folge der Anleitung von LEGO."]

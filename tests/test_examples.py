@@ -28,11 +28,19 @@ class Examples(unittest.TestCase):
                 if run.data:
                     self.assertTrue(run.data.complete)
                     self.assertTrue(0 < len(run.data.rows) <= 100)
-                motor_mask = demo.lesson().motor_mask
-                if motor_mask:
-                    # Endeavour explicitly brakes all four outputs before displaying a result.
-                    release = 15 if name == "endeavour" else motor_mask
-                    self.assertIn(("stop", 0, release, 0), run.events)
+                if demo.lesson().motor_mask:
+                    mask = demo.lesson().motor_mask
+                    if name == "robot-arm":
+                        # H25 drives A, B and C. Its explicit stop_all brakes all
+                        # four outputs before the firmware releases all four.
+                        self.assertEqual(mask, 0b0111)
+                        mask = 0b1111
+                        brake = run.events.index(("stop", 0, mask, 1))
+                        self.assertIn(("stop", 0, mask, 0), run.events[brake + 1:])
+                    elif name == "endeavour":
+                        self.assertIn(("stop", 0, 15, 0), run.events)
+                    else:
+                        self.assertIn(("stop", 0, mask, 0), run.events)
                     self.assertIn("Maximum driving time", run.steps[-1])
         connection.assert_not_called()
 

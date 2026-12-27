@@ -11,15 +11,16 @@
     {
       "id": "quadcopter",
       "name": "Quadcopter",
-      "kit": 45544,
+      "kit": "2 × 45544",
       "lesson": "quadcopter",
       "ports": {
         "A": "large",
         "B": "large",
         "C": "large",
-        "D": "large"
+        "D": "large",
+        "2": "gyro"
       },
-      "optional": ""
+      "optional": "2"
     }
   ]
 }

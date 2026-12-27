@@ -24,7 +24,13 @@ compact-bot:
     - ["1 gyro sensor (99380) from 45544 or the red spacer (32523) shown in step 38.", "1 gyrosensor (99380) fra 45544 eller det røde avstandsstykket (32523) i trinn 38.", "1 гироскоп (99380) из 45544 или красная проставка (32523) из шага 38.", "1 Gyrosensor (99380) aus 45544 oder das rote Distanzstück (32523) aus Schritt 38."]
   details:
     - ["Core 45544 and Home 31313 both include the large motor.", "Både 45544 og 31313 har den store motoren.", "Большой мотор есть в наборах 45544 и 31313.", "Den großen Motor gibt es in 45544 und 31313."]
-cor3: ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+cor3:
+  base:
+    - ["Core Set 45544 with rechargeable pack. Switch off. Build one tool at a time.", "Grunnsett 45544 med oppladbart batteri. Slå av. Bygg ett verktøy om gangen.", "Базовый набор 45544 с аккумулятором. Выключите питание. Собирайте по одной насадке.", "Basis-Set 45544 mit Akku. Strom aus. Baue jeweils ein Werkzeug."]
+  details:
+    - ["To keep all three tools assembled, add both items below.", "For å ha alle tre verktøyene ferdigbygd trenger du begge tilleggene nedenfor.", "Чтобы оставить все три насадки в сборе, добавьте обе позиции ниже.", "Damit alle drei Werkzeuge zusammengebaut bleiben, brauchst du zusätzlich beide folgenden Posten."]
+    - ["6 half bushes (32123)", "6 halvbøssinger (32123)", "6 полувтулок (32123)", "6 halbe Buchsen (32123)"]
+    - ["2 bent beams, 2 × 4 (32140)", "2 vinkelbjelker, 2 × 4 (32140)", "2 угловые балки 2 × 4 (32140)", "2 Winkelbalken, 2 × 4 (32140)"]
 cyberbot:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
@@ -189,16 +195,25 @@ porter:
     - ["Core Set 45544 has all 3 axles. Counts are based on the photos.", "Grunnsett 45544 har alle 3 akslingene. Antallet er telt på bildene.", "Все 3 оси есть в базовом наборе 45544. Количество определено по фото.", "Basis-Set 45544 enthält alle 3 Achsen. Die Anzahl ergibt sich aus den Fotos."]
 quadcopter:
   sets:
-    - ["2 Core Sets 45544", "2 grunnsett 45544", "2 базовых набора 45544", "2 Basis-Sets 45544"]
-  parts:
-    - ["4 large motors for the quadcopter and a second EV3 brick for the controller.", "4 store motorer til kvadrokopteret og en ekstra EV3-kloss til fjernkontrollen.", "4 больших мотора для квадрокоптера и второй блок EV3 для пульта.", "4 große Motoren für den Quadrocopter und ein zweiter EV3-Stein für die Fernsteuerung."]
+    - ["2 Core Sets 45544. Keep both EV3s off and unplugged.", "2 grunnsett 45544. Begge EV3-klossene skal være av og uten kabler.", "2 базовых набора 45544. Оба блока EV3 выключены, кабели отсоединены.", "2 Basis-Sets 45544. Beide EV3-Steine aus und ohne Kabel lassen."]
+  devices:
+    - ["4 large motors (95658) and 1 gyro (99380) on the airframe.", "4 store motorer (95658) og 1 gyrosensor (99380) på rammen.", "На раме 4 больших мотора (95658) и 1 гироскоп (99380).", "4 große Motoren (95658) und 1 Gyrosensor (99380) am Rahmen."]
+  materials:
+    - ["Adult helper, caliper and blunt flat tweezers (6 mm wide, tips at most 1 mm thick).", "Voksen hjelper, skyvelære og butt, flat pinsett (6 mm bred, maks 1 mm tykke spisser).", "Взрослый помощник, штангенциркуль и тупой плоский пинцет (ширина 6 мм, концы не толще 1 мм).", "Erwachsener Helfer, Messschieber und stumpfe Flachpinzette (6 mm breit, Spitzen höchstens 1 mm dick)."]
+    - ["Two smooth, stiff plastic strips, 1.50 × 2 × 50 mm and 3 × 6 × 50 mm.", "To glatte, stive plaststrimler, 1,50 × 2 × 50 mm og 3 × 6 × 50 mm.", "Две гладкие жёсткие пластиковые полоски, 1,50 × 2 × 50 мм и 3 × 6 × 50 мм.", "Zwei glatte, feste Kunststoffstreifen, 1,50 × 2 × 50 mm und 3 × 6 × 50 mm."]
+    - ["Four firm pads, 28 × 50 mm and about 24 mm high, for the motor cases.", "Fire faste støtter på 28 × 50 mm, ca. 24 mm høye, til motorhusene.", "Четыре твёрдые подкладки 28 × 50 мм высотой около 24 мм под корпуса моторов.", "Vier feste Unterlagen für die Motorgehäuse, 28 × 50 mm und etwa 24 mm hoch."]
+  options:
+    - ["Separate controller from the same sets. Use the second EV3 (95646).", "Egen fjernkontroll fra de samme settene. Bruk den andre EV3-klossen (95646).", "Отдельный пульт из тех же наборов. Возьмите второй блок EV3 (95646).", "Separate Steuerung aus denselben Sets. Nimm den zweiten EV3-Stein (95646)."]
+    - ["1 medium motor (99455) and 2 touch sensors (95648).", "1 mellomstor motor (99455) og 2 trykksensorer (95648).", "1 средний мотор (99455) и 2 датчика касания (95648).", "1 mittlerer Motor (99455) und 2 Berührungssensoren (95648)."]
+  details:
+    - ["No batteries or cables. Use the new drawings. The original pages are for comparison.", "Ingen batterier eller kabler. Følg de nye tegningene. Originalsidene er til sammenligning.", "Без батареек и кабелей. Собирайте по новым схемам. Оригинал дан для сравнения.", "Keine Batterien oder Kabel. Folge den neuen Zeichnungen. Die Originalseiten dienen zum Vergleich."]
 rac3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 robodoz3r:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   power:
     - ["6 AA batteries. The rechargeable EV3 pack is too thick.", "6 AA-batterier. Den oppladbare EV3-batteripakken er for tykk.", "6 батареек AA. Аккумулятор EV3 слишком толстый.", "6 AA-Batterien. Der EV3-Akku ist zu dick."]
-robot-arm: ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+robot-arm: ["Core Set 45544 with rechargeable pack. Power off. Keep fingers clear of gears, jaws and pivots. For step 118, have an adult prepare a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer.", "Grunnsett 45544 med oppladbart batteri. Strøm av. Hold fingrene unna tannhjul, klo og ledd. Be en voksen gjøre klar en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm til trinn 118.", "Базовый набор 45544 с аккумулятором. Питание выключено. Береги пальцы у шестерён, захвата и шарниров. Для шага 118 попроси взрослого подготовить устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм.", "Basis-Set 45544 mit Akku. Strom aus. Finger weg von Zahnrädern, Greifer und Gelenken. Für Schritt 118 bereitet ein Erwachsener eine stabile, etwa 157 mm hohe Stütze mit schmaler Polsterfläche (etwa 12 × 12 mm) und eine weiche, 16 mm dicke Einlage vor."]
 roost3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 sambot:
   base:

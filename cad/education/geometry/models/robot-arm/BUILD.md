@@ -1,255 +1,3115 @@
 # Robot Arm H25
 
-Start with loose parts from 45544. Follow the 29 stages in order. New parts are in colour, previous parts are pale. The parts list uses LDraw IDs. Scroll to each linked LEGO drawing to check the hole numbers, hidden joints and wiring.
+[LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../../../../ldraw/AUTHORS.md)
+
+**EN** · Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, jaw tips and arm pivots. For step 118, have an adult prepare a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer.
+
+**NB** · Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klospisser og ledd. Be en voksen gjøre klar en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm til trinn 118.
+
+**RU** · Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Возьми один набор 45544. Оставь EV3 выключенным. Держи пальцы подальше от шестерён, концов захвата и шарниров. Для шага 118 попроси взрослого подготовить устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм.
+
+**DE** · Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greiferspitzen und Gelenken fern. Für Schritt 118 bereitet ein Erwachsener eine stabile, etwa 157 mm hohe Stütze mit schmaler Polsterfläche (etwa 12 × 12 mm) und eine weiche, 16 mm dicke Einlage vor.
+
+![Robot Arm H25](../../../../../studio/guides/lessons/cad-tracked/robot-arm-reference.png)
+
+[1](#step-1) · [17](#step-17) · [51](#step-51) · [79](#step-79) · [99](#step-99) · [119](#step-119) · [162](#step-162)
+
+| EV3 | Motor / Sensor | cm | Step · Trinn · Шаг · Schritt |
+|---|---|---:|---:|
+| **C** | Base · Sokkel · Основание · Drehsockel | 25 | [43](#step-43) → [EV3 · 44](#step-44) |
+| **1** | Touch · Trykk · Касание · Berührung | 25 | [43](#step-43) → [EV3 · 44](#step-44) |
+| **A** | Gripper · Klo · Захват · Greifer | 50 | [161](#step-161) |
+| **B** | Lift · Løft · Подъём · Hubarm | 35 | [175](#step-175) |
+| **3** | Colour · Farge · Цвет · Farbe | 35 | [178](#step-178) |
+
+## 45544 · 282 + 5 = 287
+
+[LEGO 45544](<https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd9e811d9ff83b385/5f8801d5887a311d8fa19812/45544_element_survey.pdf>) · [LDraw](model.ldr) · [Plan](plan.json)
+
+| LDraw | Part · Del · Деталь · Teil | × | 45544 |
+|---|---|---:|---:|
+| `10928` | Gear 8 Tooth Reinforced | 2 | 4 |
+| `2780` | Pin with Friction and Slots | 44 | 60 |
+| `32009` | Beam 3 x 3.8 x 7 Liftarm Bent 45 Double | 4 | 4 |
+| `32013` | Angle Connector #1 | 2 | 4 |
+| `32014` | Angle Connector #6 (90 degree) | 1 | 2 |
+| `32034` | Angle Connector #2 (180 degree) | 4 | 4 |
+| `32054` | Pin Long with Stop Bush | 14 | 22 |
+| `32062` | Axle 2 Notched | 6 | 10 |
+| `32073` | Axle 5 | 6 | 6 |
+| `32123a` | Bush 1/2 Smooth with Axle Hole Reduced | 6 | 10 |
+| `32140` | Beam 2 x 4 Liftarm Bent 90 | 6 | 6 |
+| `32184` | Cross Block 1 x 3 (Axle/Pin/Axle) | 3 | 8 |
+| `32270` | Gear 12 Tooth Double Bevel | 2 | 2 |
+| `32271` | Beam 3 x 7 Liftarm Bent 53.13 | 4 | 4 |
+| `32278` | Beam 15 | 2 | 6 |
+| `32316` | Beam 5 | 3 | 4 |
+| `32348` | Beam 4 x 4 Liftarm Bent 53.13 | 4 | 6 |
+| `32449` | Beam 4 x 0.5 Liftarm | 2 | 2 |
+| `32498` | Gear 36 Tooth Double Bevel | 1 | 2 |
+| `32523` | Beam 3 | 6 | 18 |
+| `32524` | Beam 7 | 4 | 4 |
+| `32525` | Beam 11 | 4 | 4 |
+| `32526` | Beam 3 x 5 Bent 90 | 4 | 6 |
+| `32556` | Pin 3L, smooth | 4 | 6 |
+| `3648b` | Gear 24 Tooth with Single Axle Hole | 2 | 4 |
+| `3649` | Gear 40 Tooth | 2 | 2 |
+| `3673` | Pin | 8 | 10 |
+| `3706` | Axle 6 | 2 | 4 |
+| `3713` | Bush with Two Flanges | 7 | 10 |
+| `3737` | Axle 10 | 2 | 2 |
+| `40490` | Beam 9 | 6 | 6 |
+| `41239` | Beam 13 | 6 | 6 |
+| `41669` | Tooth 1 x 3 with Axlehole with Rounded Bottom Cavity | 1 | 4 |
+| `42003` | Cross Block 1 x 3 (Axle/Pin/Pin) | 6 | 8 |
+| `43093` | Axle Pin with Friction | 14 | 20 |
+| `44294` | Axle 7 | 1 | 5 |
+| `4519` | Axle 3 | 12 | 14 |
+| `48989` | Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins | 4 | 6 |
+| `55013` | Axle 8 with Stop | 1 | 2 |
+| `55615` | Pin Connector Perpendicular 3 x 3 Bent 90 with 4 Pins, Slots Along Beam | 4 | 4 |
+| `57519` | Sprocket Wheel 40.4 | 4 | 4 |
+| `59443` | Axle Joiner Inline Smooth | 2 | 6 |
+| `60483` | Beam 2 Liftarm | 3 | 4 |
+| `60484` | Beam 3 x 3 T-shaped | 2 | 4 |
+| `62462` | Pin Joiner Round with Slot | 2 | 4 |
+| `63869` | Cross Block 3 x 2 (Axle/Triple Pin) | 1 | 6 |
+| `64179` | Beam 7 x 5 with Open Center 5 x 3 | 2 | 3 |
+| `64392` | Panel Fairing Smooth #17 (Wide Long) | 1 | 1 |
+| `64682` | Panel Fairing Smooth #18 (Wide Long) | 1 | 1 |
+| `6536` | Cross Block 1 x 2 (Axle/Pin) | 2 | 8 |
+| `6558` | Pin Long with Friction and Slot | 26 | 30 |
+| `6587` | Axle 3 with Stud | 2 | 2 |
+| `6589` | Gear 12 Tooth Bevel | 1 | 2 |
+| `6629` | Beam 4 x 6 Liftarm Bent 53.13 | 4 | 4 |
+| `87082` | Pin Long with Pin Hole Type 1 | 2 | 4 |
+| `95648` | EV3 Touch Sensor | 1 | 2 |
+| `95650` | EV3 Colour Sensor | 1 | 1 |
+| `95656` | EV3 Rechargeable Battery | 1 | 1 |
+| `95658` | EV3 Large Motor | 2 | 2 |
+| `99009` | Turntable 28 Tooth Bottom | 1 | 2 |
+| `99010` | Turntable 28 Tooth Top | 1 | 2 |
+| `99141c01` | EV3 brick | 1 | 1 |
+| `99455` | EV3 Medium Motor | 1 | 1 |
+| `99773` | Beam 5 x 3 x 0.5 Liftarm Triangle Type 2 | 2 | 4 |
+| 25 cm | Cable · Kabel · Кабель · Kabel | 2 | 4 |
+| 35 cm | Cable · Kabel · Кабель · Kabel | 2 | 2 |
+| 50 cm | Cable · Kabel · Кабель · Kabel | 1 | 1 |
 
-**Static reconstruction.** Read the [source record and limitations](CREDITS.md) before building. This pose has no physical fit test. Cables and decals are omitted.
+<a id="step-1"></a>
 
-![Assembled Robot Arm H25](overview.png)
+## 1 / 190 · [LEGO 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3)
 
-[Front](front.png) · [Back](back.png) · [Side](side.png) · [LDraw](model.ldr)
+2 × `6587` · 2 × `57519`
 
-## Loads and feet
+![H25 · 1](../../../../../studio/guides/lessons/cad-tracked/robot-arm-01.png)
 
-### 1
+**EN** · 1. Build two loads on the table.<br>2. Push the studded axles through from above.
 
-Make two loose loads. Slide two black sprockets onto each tan shaft with a space between them. Set both aside. Both loads should stand flat. Keep the stud on top.
+**NB** · 1. Bygg to laster på bordet.<br>2. Skyv akslene med knott inn ovenfra.
 
-[LEGO pp. 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3) · 2 × dark tan `6587` · 4 × black `57519`
+**RU** · 1. Собери на столе два груза.<br>2. Вставь оси с выступами сверху.
 
-![Make two loose loads. Slide two black sprockets onto each tan shaft with a space between them. Set both aside. Both loads should stand flat. Keep the stud on top.](steps/robot-arm-01.png)
+**DE** · 1. Baue zwei Lasten auf dem Tisch.<br>2. Schiebe die Achsen mit Noppen von oben durch.
 
-### 2
+<a id="step-2"></a>
 
-Install the rechargeable battery. Turn the brick over and press two black pins into the outer underside holes. Keep the ports clear.
+## 2 / 190 · [LEGO 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3)
 
-[LEGO pp. 4-5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=4) · 1 × white `95646c01` · 2 × black `2780`
+2 × `57519`
 
-![Install the rechargeable battery. Turn the brick over and press two black pins into the outer underside holes. Keep the ports clear.](steps/robot-arm-02.png)
+![H25 · 2](../../../../../studio/guides/lessons/cad-tracked/robot-arm-02.png)
 
-### 3
+**EN** · 1. Slide the lower sprockets on until each recessed hub is flush with the axle tip.<br>2. Stand both loads aside, studs up.
 
-Build two mirrored white skids. Fit two red feet, a black pin, a grey corner connector and an L to each 15-hole rail. Press both skids onto the brick. Check that the red collars face the table.
+**NB** · 1. Skyv de nedre kjedehjulene på til de innfelte navene er i flukt med akselendene.<br>2. Sett lastene til side med knottene opp.
 
-[LEGO pp. 6-9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6) · 2 × white `32278` · 4 × red `32054` · 2 × black `2780` · 2 × grey `55615` · 2 × white `32526`
+**RU** · 1. Надень нижние звёздочки так, чтобы концы осей были вровень с утопленными ступицами.<br>2. Отставь грузы выступами вверх.
 
-![Build two mirrored white skids. Fit two red feet, a black pin, a grey corner connector and an L to each 15-hole rail. Press both skids onto the brick. Check that the red collars face the table.](steps/robot-arm-03.png)
+**DE** · 1. Schiebe die unteren Kettenräder auf, bis die Achsenden bündig mit den vertieften Naben sind.<br>2. Stell die Lasten mit den Noppen nach oben beiseite.
 
-### 4
+<a id="step-3"></a>
 
-Turn upright. Insert long blue pins in the two side sockets, then slide on the grey sleeves. Both sleeves should project equally.
+## 3 / 190 · [LEGO 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=4)
 
-[LEGO pp. 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=10) · 2 × blue `6558` · 2 × grey `62462`
+1 × `99141c01` · 1 × `95656`
 
-![Turn upright. Insert long blue pins in the two side sockets, then slide on the grey sleeves. Both sleeves should project equally.](steps/robot-arm-04.png)
+![H25 · 3](../../../../../studio/guides/lessons/cad-tracked/robot-arm-03.png)
 
-## Rotation and limit switch
+**EN** · 1. Keep the EV3 off throughout the build.<br>2. Click the rechargeable pack into the open battery bay.
 
-### 5
+**NB** · 1. La EV3 være avslått under hele byggingen.<br>2. Klikk batteripakken på plass i det åpne batterirommet.
 
-Start motor C separately with the grey double connector. Push the 6L axle and bush through the hub. Add the black 12-tooth gear. The small gear must face up in the base.
+**RU** · 1. До конца сборки не включай EV3.<br>2. Защёлкни аккумулятор в открытом отсеке.
 
-[LEGO pp. 11-12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=11) · 1 × white `99550c01` · 1 × red `99617c01` · 1 × grey `48989` · 1 × black `3706` · 1 × grey `3713` · 1 × black `32270`
+**DE** · 1. Lass den EV3 beim Bauen ausgeschaltet.<br>2. Raste den Akku im offenen Batteriefach ein.
 
-![Start motor C separately with the grey double connector. Push the 6L axle and bush through the hub. Add the black 12-tooth gear. The small gear must face up in the base.](steps/robot-arm-05.png)
+<a id="step-4"></a>
 
-### 6
+## 4 / 190 · [LEGO 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=5)
 
-Link the five-hole rail to the green three-hole beam with long pins. Pass the second 6L shaft through the touch sensor with its button towards the turntable. Check the inferred switch position. Leave room to depress the button.
+2 × `2780`
 
-[LEGO pp. 13-15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=13) · 1 × grey `32316` · 2 × blue `6558` · 1 × green `32523` · 1 × black `3706` · 1 × white `95648`
+![H25 · 4](../../../../../studio/guides/lessons/cad-tracked/robot-arm-04.png)
 
-![Link the five-hole rail to the green three-hole beam with long pins. Pass the second 6L shaft through the touch sensor with its button towards the turntable. Check the inferred switch position. Leave room to depress the button.](steps/robot-arm-06.png)
+**EN** · 1. Insert the black pins underneath, near ports A and 1.
 
-### 7
+**NB** · 1. Sett inn de svarte pinnene under klossen ved A og 1.
 
-Build the white bent support with the 8L stop axle. Fit a bush on each side of the white pointer. Seat the 36-tooth gear opposite the pinion. Check that the two axles are three holes apart and the teeth engage freely.
+**RU** · 1. Вставь чёрные штифты снизу у портов A и 1.
 
-[LEGO pp. 16-18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16) · 1 × white `32009` · 1 × dark grey `55013` · 2 × grey `3713` · 1 × white `41669` · 1 × black `32498`
+**DE** · 1. Stecke die schwarzen Stifte unten bei A und 1 ein.
 
-![Build the white bent support with the 8L stop axle. Fit a bush on each side of the white pointer. Seat the 36-tooth gear opposite the pinion. Check that the two axles are three holes apart and the teeth engage freely.](steps/robot-arm-07.png)
+<a id="step-5"></a>
 
-### 8
+## 5 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
-Join two black elbows with a 3L axle. Trap them between the grey frames with long pins. Fit a red pin in each frame and bridge the ends with a nine-hole beam. Check both frame openings are level.
+1 × `32278` · 2 × `32054`
 
-[LEGO pp. 19-23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=19) · 1 × black `32013` · 1 × black `32014` · 1 × grey `4519` · 4 × blue `6558` · 2 × grey `64179` · 2 × red `32054` · 1 × grey `40490`
+![H25 · 5](../../../../../studio/guides/lessons/cad-tracked/robot-arm-05.png)
 
-![Join two black elbows with a 3L axle. Trap them between the grey frames with long pins. Fit a red pin in each frame and bridge the ends with a nine-hole beam. Check both frame openings are level.](steps/robot-arm-08.png)
+**EN** · 1. Build a skid on the table.<br>2. Count from the end, with red feet at 1 and 13.
 
-### 9
+**NB** · 1. Bygg en meie på bordet.<br>2. Tell fra enden og sett røde føtter i 1 og 13.
 
-Lower the frames onto the switch shaft. Fit the red corners. Join the console sleeves and route two 25 cm leads to C and input 1. The hidden pins are estimates. Check that the rails sit flush on both sleeves.
+**RU** · 1. Собери на столе полоз.<br>2. Считая от края, поставь красные опоры в позиции 1 и 13.
 
-[LEGO pp. 24-27](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=24) · 2 × red `32140` · 2 × blue `43093` · 4 × black `2780`
+**DE** · 1. Baue eine Kufe auf dem Tisch.<br>2. Setze die roten Füße vom Ende aus auf Platz 1 und 13.
 
-![Lower the frames onto the switch shaft. Fit the red corners. Join the console sleeves and route two 25 cm leads to C and input 1. The hidden pins are estimates. Check that the rails sit flush on both sleeves.](steps/robot-arm-09.png)
+<a id="step-6"></a>
 
-### 10
+## 6 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
-Build the opposite white bow. Add four red feet, four axle pins and the short crossbar. Attach the grey corners and two nine-hole rails to close the base. All eight red feet should touch the table.
+1 × `2780`
 
-[LEGO pp. 28-32](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=28) · 2 × white `32009` · 4 × red `32054` · 4 × blue `43093` · 2 × grey `55615` · 2 × grey `40490` · 1 × grey `32524`
+![H25 · 6](../../../../../studio/guides/lessons/cad-tracked/robot-arm-06.png)
 
-![Build the opposite white bow. Add four red feet, four axle pins and the short crossbar. Attach the grey corners and two nine-hole rails to close the base. All eight red feet should touch the table.](steps/robot-arm-10.png)
+**EN** · 1. Turn the skid over and fill the free end.
 
-## Turntable
+**NB** · 1. Snu meien og sett pinnen i den ledige enden.
 
-### 11
+**RU** · 1. Переверни полоз и вставь штифт в свободный конец.
 
-Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Keep the centre pin’s transverse hole vertical for the axle shown on PDF page 43. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.
+**DE** · 1. Drehe die Kufe um und bestücke das freie Ende.
 
-[LEGO pp. 33-37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33) · 2 × grey `32525` · 2 × grey `48989` · 2 × blue `6558` · 4 × black `2780` · 1 × grey `87082` · 1 × grey `99009` · 1 × black `99010`
+<a id="step-7"></a>
 
-![Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Keep the centre pin’s transverse hole vertical for the axle shown on PDF page 43. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.](steps/robot-arm-11.png)
+## 7 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
-### 12
+1 × `55615`
 
-Pin on the black bent outriggers in pairs. Bridge each pair of tips with a straight connector and two red axles. Add the outer seven-hole beam. The end joints are inferred. Check both red axle ends sit flush.
+![H25 · 7](../../../../../studio/guides/lessons/cad-tracked/robot-arm-07.png)
 
-[LEGO pp. 38-42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=38) · 4 × black `6629` · 2 × black `32034` · 4 × red `32062` · 4 × black `2780` · 2 × blue `6558` · 1 × grey `32524`
+**EN** · 1. Point the side pegs towards the end without the black pin.
 
-![Pin on the black bent outriggers in pairs. Bridge each pair of tips with a straight connector and two red axles. Add the outer seven-hole beam. The end joints are inferred. Check both red axle ends sit flush.](steps/robot-arm-12.png)
+**NB** · 1. La sidetappene peke mot enden uten den svarte pinnen.
 
-### 13
+**RU** · 1. Направь боковые штифты к концу без чёрного штифта.
 
-Drop the deck over the vertical shaft. Connect the two grey L supports to the base and use the black socket above the turntable. Check that the ring turns clear of the frame.
+**DE** · 1. Die seitlichen Zapfen zeigen zum Ende ohne schwarzen Stift.
 
-[LEGO pp. 43-46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=43) · 2 × grey `32526` · 1 × black `32013` · 1 × blue `6558`
+<a id="step-8"></a>
 
-![Drop the deck over the vertical shaft. Connect the two grey L supports to the base and use the black socket above the turntable. Check that the ring turns clear of the frame.](steps/robot-arm-13.png)
+## 8 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
-### 14
+1 × `32526`
 
-Build the top yoke with paired seven-hole beams, T supports and a black stop. Rotate the pointer clear of the switch as on page 51. Leave the two upper holes in each T clear.
+![H25 · 8](../../../../../studio/guides/lessons/cad-tracked/robot-arm-08.png)
 
-[LEGO pp. 47-51](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47) · 2 × grey `32524` · 2 × black `60484` · 2 × black `2780` · 4 × blue `6558` · 1 × grey `87082` · 1 × black `63869`
+**EN** · 1. Slide the L onto both side pegs.<br>2. Keep its short arm at the top, facing in.
 
-![Build the top yoke with paired seven-hole beams, T supports and a black stop. Rotate the pointer clear of the switch as on page 51. Leave the two upper holes in each T clear.](steps/robot-arm-14.png)
+**NB** · 1. Skyv L-bjelken inn på begge sidetappene.<br>2. Den korte armen skal vende innover øverst.
 
-## Lift motor
+**RU** · 1. Надень Г-образную балку на оба боковых штифта.<br>2. Короткое плечо сверху направь внутрь.
 
-### 15
+**DE** · 1. Schiebe den L-Träger auf beide seitlichen Zapfen.<br>2. Der kurze Arm zeigt oben nach innen.
 
-Slide the black 10L axle through motor B. Put a 7L axle and a 3L axle through the rear mounting ears. Extend the short one with red sleeves and grey axles. Centre the long axle. Its ends should protrude equally.
+<a id="step-9"></a>
 
-[LEGO pp. 52-54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=52) · 1 × white `99550c01` · 1 × red `99617c01` · 1 × black `3737` · 1 × grey `44294` · 3 × grey `4519` · 1 × black `32184` · 2 × red `59443`
+## 9 / 190 · [LEGO 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=8)
 
-![Slide the black 10L axle through motor B. Put a 7L axle and a 3L axle through the rear mounting ears. Extend the short one with red sleeves and grey axles. Centre the long axle. Its ends should protrude equally.](steps/robot-arm-15.png)
+![H25 · 9](../../../../../studio/guides/lessons/cad-tracked/robot-arm-09.png)
 
-### 16
+**EN** · 1. Seat the skid under the lettered ports, feet down.
 
-Brace the housing with two nine-hole rails. Pin on the two bent side beams and prepare the red stops for the yoke. Add a dark grey cross block at each end of the coupled axle. Leave both holes at each bend clear until the yoke is in place.
+**NB** · 1. Fest meien under bokstavportene med føttene ned.
 
-[LEGO pp. 55-57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=55) · 2 × grey `40490` · 2 × blue `6558` · 2 × grey `32271` · 2 × blue `43093` · 2 × dark grey `42003`
+**RU** · 1. Закрепи полоз под буквенными портами опорами вниз.
 
-![Brace the housing with two nine-hole rails. Pin on the two bent side beams and prepare the red stops for the yoke. Add a dark grey cross block at each end of the coupled axle. Leave both holes at each bend clear until the yoke is in place.](steps/robot-arm-16.png)
+**DE** · 1. Befestige die Kufe unter den Buchstabenanschlüssen mit den Füßen nach unten.
 
-### 17
+<a id="step-10"></a>
 
-Build the first tall cheek with three black pins and a blue axle pin. Attach the red elbow, slide on the 8-tooth gear and fit the straight black joiner at the top. Point the short leg of the elbow up. The two adjacent pins sit above the hub. Check that the elbow clears the hub on both sides.
+## 10 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
-[LEGO pp. 58-61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58) · 1 × grey `32271` · 1 × grey `4519` · 1 × red `32140` · 1 × blue `43093` · 3 × black `2780` · 1 × dark grey `10928` · 1 × black `32034` · 2 × red `32062`
+1 × `32278` · 2 × `32054`
 
-![Build the first tall cheek with three black pins and a blue axle pin. Attach the red elbow, slide on the 8-tooth gear and fit the straight black joiner at the top. Point the short leg of the elbow up. The two adjacent pins sit above the hub. Check that the elbow clears the hub on both sides.](steps/robot-arm-17.png)
+![H25 · 10](../../../../../studio/guides/lessons/cad-tracked/robot-arm-10.png)
 
-### 18
+**EN** · 1. Build the other skid on the table.<br>2. Match the spacing of the red feet.
 
-Set the inclined lift on the yoke. Align both slots before pushing the four red pins into the two black T supports. Check the 7L axle is clear of all four red pins.
+**NB** · 1. Bygg den andre meien på bordet.<br>2. Bruk samme avstand mellom de røde føttene.
 
-[LEGO pp. 62-63](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=62) · 4 × red `32054`
+**RU** · 1. Собери второй полоз на столе.<br>2. Сохрани расстояние между красными опорами.
 
-![Set the inclined lift on the yoke. Align both slots before pushing the four red pins into the two black T supports. Check the 7L axle is clear of all four red pins.](steps/robot-arm-18.png)
+**DE** · 1. Baue die andere Kufe auf dem Tisch.<br>2. Halte denselben Abstand zwischen den roten Füßen ein.
 
-## Parallel links
+<a id="step-11"></a>
 
-### 19
+## 11 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
-Overlap two 13-hole beams by four holes. Fit two black pins and the white brace. Reserve the end hole for the tan pivot. Leave the blue pins accessible.
+1 × `2780`
 
-[LEGO pp. 64-66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=64) · 1 × white `32009` · 2 × grey `41239` · 2 × black `2780` · 2 × blue `6558`
+![H25 · 11](../../../../../studio/guides/lessons/cad-tracked/robot-arm-11.png)
 
-![Overlap two 13-hole beams by four holes. Fit two black pins and the white brace. Reserve the end hole for the tan pivot. Leave the blue pins accessible.](steps/robot-arm-19.png)
+**EN** · 1. Turn the skid over and fill the free end.
 
-### 20
+**NB** · 1. Snu meien og sett pinnen i den ledige enden.
 
-Slide both thin black liftarms onto the 10L and 5L axles. Seat their flat faces together as on PDF page 67. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.
+**RU** · 1. Переверни полоз и вставь штифт в свободный конец.
 
-[LEGO pp. 67-69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67) · 1 × black `3737` · 1 × grey `32073` · 2 × black `32449` · 2 × red `32140` · 2 × blue `6558` · 2 × black `2780` · 1 × grey `3649`
+**DE** · 1. Drehe die Kufe um und bestücke das freie Ende.
 
-![Slide both thin black liftarms onto the 10L and 5L axles. Seat their flat faces together as on PDF page 67. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.](steps/robot-arm-20.png)
+<a id="step-12"></a>
 
-### 21
+## 12 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
-Make the upper link from 13- and 11-hole rails. Leave the tip open. Add the short black liftarm and joiner. The two pivot holes at the tip should be three pitches apart.
+1 × `55615`
 
-[LEGO pp. 70-72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70) · 1 × grey `41239` · 1 × grey `32525` · 2 × black `2780` · 1 × black `60483` · 1 × grey `4519` · 1 × blue `6558` · 1 × black `32034`
+![H25 · 12](../../../../../studio/guides/lessons/cad-tracked/robot-arm-12.png)
 
-![Make the upper link from 13- and 11-hole rails. Leave the tip open. Add the short black liftarm and joiner. The two pivot holes at the tip should be three pitches apart.](steps/robot-arm-21.png)
+**EN** · 1. Point the side pegs towards the end without the black pin.
 
-## Gripper
+**NB** · 1. La sidetappene peke mot enden uten den svarte pinnen.
 
-### 22
+**RU** · 1. Направь боковые штифты к концу без чёрного штифта.
 
-Start the gripper separately. Place a black cross block and two grey sleeves on a 5L shaft. Add the nine-hole upright, triangle and two yellow half bushes. Install the first 24-tooth wheel and tan bevel gear. Leave holes 1 and 4 from the top free for the pivots.
+**DE** · 1. Die seitlichen Zapfen zeigen zum Ende ohne schwarzen Stift.
 
-[LEGO pp. 73-78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=73) · 2 × grey `32073` · 2 × black `32184` · 2 × grey `6536` · 1 × grey `40490` · 2 × black `2780` · 1 × grey `99773` · 2 × grey `4519` · 2 × yellow `32123a` · 1 × dark grey `3648b` · 1 × tan `6589`
+<a id="step-13"></a>
 
-![Start the gripper separately. Place a black cross block and two grey sleeves on a 5L shaft. Add the nine-hole upright, triangle and two yellow half bushes. Install the first 24-tooth wheel and tan bevel gear. Leave holes 1 and 4 from the top free for the pivots.](steps/robot-arm-22.png)
+## 13 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
-### 23
+1 × `32526`
 
-Fit the green beam to motor A with black pins. Insert a 3L axle and bevel pinion. Build a five-hole cheek with two blocks and four blue pins on each side. Use the bottom axle hole of each dark block for the short pin. The socket should face up.
+![H25 · 13](../../../../../studio/guides/lessons/cad-tracked/robot-arm-13.png)
 
-[LEGO pp. 79-81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79) · 1 × white `99455` · 1 × green `32523` · 2 × black `2780` · 1 × grey `4519` · 1 × black `32270` · 2 × grey `32316` · 4 × dark grey `42003` · 4 × blue `6558` · 4 × blue `43093`
+**EN** · 1. Slide the L onto both side pegs.<br>2. Keep its short arm at the top, facing in.
 
-![Fit the green beam to motor A with black pins. Insert a 3L axle and bevel pinion. Build a five-hole cheek with two blocks and four blue pins on each side. Use the bottom axle hole of each dark block for the short pin. The socket should face up.](steps/robot-arm-23.png)
+**NB** · 1. Skyv L-bjelken inn på begge sidetappene.<br>2. Den korte armen skal vende innover øverst.
 
-### 24
+**RU** · 1. Надень Г-образную балку на оба боковых штифта.<br>2. Короткое плечо сверху направь внутрь.
 
-Seat the motor on the upright. Slide the second cross axle through the brackets. Add the second triangle, remaining yellow bushes, two 5L shafts with bushes and the second 24-tooth wheel. Seat the flat back of the tan bevel against the first triangle. Confirm free mesh before adding fingers.
+**DE** · 1. Schiebe den L-Träger auf beide seitlichen Zapfen.<br>2. Der kurze Arm zeigt oben nach innen.
 
-[LEGO pp. 82-87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=82) · 3 × grey `32073` · 1 × grey `99773` · 2 × yellow `32123a` · 4 × grey `3713` · 1 × dark grey `3648b`
+<a id="step-14"></a>
 
-![Seat the motor on the upright. Slide the second cross axle through the brackets. Add the second triangle, remaining yellow bushes, two 5L shafts with bushes and the second 24-tooth wheel. Seat the flat back of the tan bevel against the first triangle. Confirm free mesh before adding fingers.](steps/robot-arm-24.png)
+## 14 / 190 · [LEGO 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=9)
 
-### 25
+![H25 · 14](../../../../../studio/guides/lessons/cad-tracked/robot-arm-14.png)
 
-Build the four white fingers as opposing pairs on the outer shafts. Put the four red beams between the wheel and finger pins. For the open pose, align the two crank pins on each wheel horizontally. Use the hole beside each finger pivot and check equal tip gaps.
+**EN** · 1. Fit this skid under the numbered ports.
 
-[LEGO pp. 88-93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=88) · 4 × white `32348` · 8 × grey `3673` · 4 × red `32523`
+**NB** · 1. Fest denne meien under tallportene.
 
-![Build the four white fingers as opposing pairs on the outer shafts. Put the four red beams between the wheel and finger pins. For the open pose, align the two crank pins on each wheel horizontally. Use the hole beside each finger pivot and check equal tip gaps.](steps/robot-arm-25.png)
+**RU** · 1. Закрепи этот полоз под цифровыми портами.
 
-### 26
+**DE** · 1. Setze diese Kufe unter die Zahlenanschlüsse.
 
-Fit the gripper to the two tan pivots. Bring the 50 cm lead over the arm to A. Leave slack at the shoulder. Insert the pins from the first pair of rails towards the upright.
+<a id="step-15"></a>
 
-[LEGO pp. 94-95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=94) · 2 × tan `32556`
+## 15 / 190 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=10)
 
-![Fit the gripper to the two tan pivots. Bring the 50 cm lead over the arm to A. Leave slack at the shoulder. Insert the pins from the first pair of rails towards the upright.](steps/robot-arm-26.png)
+2 × `6558` · 2 × `62462`
 
-## Closing the arm
+![H25 · 15](../../../../../studio/guides/lessons/cad-tracked/robot-arm-15.png)
 
-### 27
+**EN** · 1. Push the short ends of the long blue pins into the sleeves.
 
-Fit the other lower rail. Build the second upper link with its grey double connector. Face the red lens towards the gripper. Keep the socket clear by the gear.
+**NB** · 1. Skyv de korte endene på de lange blå pinnene inn i hylsene.
 
-[LEGO pp. 96-100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96) · 3 × grey `41239` · 4 × black `2780` · 1 × grey `32525` · 1 × grey `48989` · 1 × white `95650`
+**RU** · 1. Вставь короткие концы длинных синих штифтов в гильзы.
 
-![Fit the other lower rail. Build the second upper link with its grey double connector. Face the red lens towards the gripper. Keep the socket clear by the gear.](steps/robot-arm-27.png)
+**DE** · 1. Schiebe die kurzen Enden der langen blauen Stifte in die Hülsen.
 
-### 28
+<a id="step-16"></a>
 
-Close the upper linkage on both pivots. Mirror the bent cheek, red elbow and 8-tooth pinion. Press the second 40-tooth gear onto the long axle. Check the two large wheels have the same tooth alignment.
+## 16 / 190 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=10)
 
-[LEGO pp. 101-104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101) · 1 × grey `32271` · 1 × grey `4519` · 1 × red `32140` · 1 × blue `43093` · 3 × black `2780` · 1 × dark grey `10928` · 1 × grey `3649`
+![H25 · 16](../../../../../studio/guides/lessons/cad-tracked/robot-arm-16.png)
 
-![Close the upper linkage on both pivots. Mirror the bent cheek, red elbow and 8-tooth pinion. Press the second 40-tooth gear onto the long axle. Check the two large wheels have the same tooth alignment.](steps/robot-arm-28.png)
+**EN** · 1. Push through the white elbows into the EV3.<br>2. Leave the sleeve ends open.
 
-### 29
+**NB** · 1. Skyv gjennom de hvite vinklene og inn i EV3.<br>2. La hylseendene være åpne.
 
-Run a 35 cm lead to B. Pin the two black fairings to the sides. Run the other 35 cm lead from the colour sensor to input 3. Leave the turntable free. Place both loads beside the arm. Use the two holes nearest the broad end of each three-hole row. Check both panels and all leads clear the arm as it moves.
+**RU** · 1. Вставь через белые уголки в EV3.<br>2. Оставь торцы гильз свободными.
 
-[LEGO pp. 105-109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=105) · 1 × black `64682` · 4 × black `2780` · 1 × black `64392`
+**DE** · 1. Drücke die Stifte durch die weißen Winkel in den EV3.<br>2. Lass die Hülsenenden frei.
 
-![Run a 35 cm lead to B. Pin the two black fairings to the sides. Run the other 35 cm lead from the colour sensor to input 3. Leave the turntable free. Place both loads beside the arm. Use the two holes nearest the broad end of each three-hole row. Check both panels and all leads clear the arm as it moves.](steps/robot-arm-29.png)
+<a id="step-17"></a>
+
+## 17 / 190 · [LEGO 11](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=11)
+
+1 × `95658` · 1 × `48989`
+
+![H25 · 17](../../../../../studio/guides/lessons/cad-tracked/robot-arm-17.png)
+
+**EN** · 1. Build the swivel on the table with a large motor for C.<br>2. Point the second pair of pegs down.
+
+**NB** · 1. Bygg drevet på bordet med en stor motor til C.<br>2. La det andre tapparet peke ned.
+
+**RU** · 1. На столе собери привод поворота с большим мотором C.<br>2. Направь вторую пару штифтов вниз.
+
+**DE** · 1. Baue den Drehantrieb mit einem großen Motor für C auf dem Tisch.<br>2. Das zweite Zapfenpaar zeigt nach unten.
+
+<a id="step-18"></a>
+
+## 18 / 190 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
+
+1 × `3706` · 1 × `3713`
+
+![H25 · 18](../../../../../studio/guides/lessons/cad-tracked/robot-arm-18.png)
+
+**EN** · 1. Slide the bush flush with one end.
+
+**NB** · 1. Skyv bøssingen kant i kant med den ene enden.
+
+**RU** · 1. Надень втулку заподлицо с торцом.
+
+**DE** · 1. Schiebe die Buchse bündig auf ein Ende.
+
+<a id="step-19"></a>
+
+## 19 / 190 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
+
+![H25 · 19](../../../../../studio/guides/lessons/cad-tracked/robot-arm-19.png)
+
+**EN** · 1. Feed the free end up through the red hub.
+
+**NB** · 1. Før den frie enden opp gjennom det røde navet.
+
+**RU** · 1. Пропусти свободный конец снизу через красную ступицу.
+
+**DE** · 1. Führe das freie Ende von unten durch die rote Nabe.
+
+<a id="step-20"></a>
+
+## 20 / 190 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
+
+1 × `32270`
+
+![H25 · 20](../../../../../studio/guides/lessons/cad-tracked/robot-arm-20.png)
+
+**EN** · 1. Seat the 12-tooth gear above the hub without squeezing it.
+
+**NB** · 1. Sett hjulet med 12 tenner over navet uten å klemme.
+
+**RU** · 1. Поставь шестерню на 12 зубьев над ступицей без нажима.
+
+**DE** · 1. Setze das Rad mit 12 Zähnen ohne Druck über die Nabe.
+
+<a id="step-21"></a>
+
+## 21 / 190 · [LEGO 13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=13)
+
+1 × `6558`
+
+![H25 · 21](../../../../../studio/guides/lessons/cad-tracked/robot-arm-21.png)
+
+**EN** · 1. Push the long end up through the motor lug nearest the hub.
+
+**NB** · 1. Før den lange enden opp gjennom festet nærmest navet.
+
+**RU** · 1. Вставь длинный конец снизу в ушко у ступицы.
+
+**DE** · 1. Schiebe das lange Ende von unten durch die Lasche an der Nabe.
+
+<a id="step-22"></a>
+
+## 22 / 190 · [LEGO 13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=13)
+
+1 × `32316`
+
+![H25 · 22](../../../../../studio/guides/lessons/cad-tracked/robot-arm-22.png)
+
+**EN** · 1. Centre the grey beam on the upper end.
+
+**NB** · 1. Fest den grå bjelken midt på over pinnen.
+
+**RU** · 1. Надень серую балку средним отверстием на верхний конец.
+
+**DE** · 1. Setze den grauen Balken mittig auf das obere Ende.
+
+<a id="step-23"></a>
+
+## 23 / 190 · [LEGO 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=14)
+
+1 × `32523`
+
+![H25 · 23](../../../../../studio/guides/lessons/cad-tracked/robot-arm-23.png)
+
+**EN** · 1. Fit the green beam underneath towards the cable socket.
+
+**NB** · 1. Fest den grønne bjelken under, mot kabelkontakten.
+
+**RU** · 1. Поставь зелёную балку снизу в сторону разъёма.
+
+**DE** · 1. Setze den grünen Balken unten in Richtung Kabelbuchse.
+
+<a id="step-24"></a>
+
+## 24 / 190 · [LEGO 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=14)
+
+1 × `6558`
+
+![H25 · 24](../../../../../studio/guides/lessons/cad-tracked/robot-arm-24.png)
+
+**EN** · 1. Leave the long end below the green beam.
+
+**NB** · 1. La den lange enden stikke ned under den grønne bjelken.
+
+**RU** · 1. Оставь длинный конец под зелёной балкой.
+
+**DE** · 1. Das lange Ende ragt unter dem grünen Balken hervor.
+
+<a id="step-25"></a>
+
+## 25 / 190 · [LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=15)
+
+1 × `3706` · 1 × `95648`
+
+![H25 · 25](../../../../../studio/guides/lessons/cad-tracked/robot-arm-25.png)
+
+**EN** · 1. Fit the axle to the touch sensor on the table.<br>2. Leave one beam thickness below the mounting tab.
+
+**NB** · 1. Sett akselen i trykksensoren på bordet.<br>2. La akselen stikke én bjelketykkelse ut under festet.
+
+**RU** · 1. На столе вставь ось в датчик касания.<br>2. Выпусти ось под креплением на толщину одной балки.
+
+**DE** · 1. Stecke die Achse auf dem Tisch in den Berührungssensor.<br>2. Lass die Achse unten um eine Balkenstärke vorstehen.
+
+<a id="step-26"></a>
+
+## 26 / 190 · [LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=15)
+
+![H25 · 26](../../../../../studio/guides/lessons/cad-tracked/robot-arm-26.png)
+
+**EN** · 1. Align both holes with the button towards the gears.<br>2. Start the shaft first.<br>3. Slide the sensor up the blue pin as the shaft passes through both beams and the motor.
+
+**NB** · 1. Rett inn begge hullene med knappen mot tannhjulene.<br>2. Før inn akselen først.<br>3. Skyv sensoren opp på den blå pinnen mens akselen går gjennom begge bjelkene og motoren.
+
+**RU** · 1. Совмести оба отверстия, направив кнопку к шестерням.<br>2. Сначала заведи ось.<br>3. Надвигай датчик на синий штифт, проводя ось через обе балки и мотор.
+
+**DE** · 1. Richte beide Löcher mit dem Knopf zu den Zahnrädern aus.<br>2. Führe zuerst die Achse ein.<br>3. Schiebe den Sensor auf den blauen Stift und dabei die Achse durch beide Balken und den Motor.
+
+<a id="step-27"></a>
+
+## 27 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+
+1 × `32009` · 1 × `55013`
+
+![H25 · 27](../../../../../studio/guides/lessons/cad-tracked/robot-arm-27.png)
+
+**EN** · 1. Build the stop on the table.<br>2. Push the axle up through the second hole, the round one beside the end cross.<br>3. Seat the flat head underneath.
+
+**NB** · 1. Bygg stopperen på bordet.<br>2. Før akselen opp gjennom det andre hullet, det runde ved endekrysset.<br>3. Legg det flate hodet under.
+
+**RU** · 1. Собери упор на столе.<br>2. Вставь ось снизу во второе отверстие, круглое рядом с крайним крестовым.<br>3. Оставь плоскую головку снизу.
+
+**DE** · 1. Baue den Anschlag auf dem Tisch.<br>2. Schiebe die Achse von unten durch das zweite Loch, das runde neben dem endständigen Kreuzloch.<br>3. Der flache Kopf sitzt unten.
+
+<a id="step-28"></a>
+
+## 28 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+
+1 × `41669`
+
+![H25 · 28](../../../../../studio/guides/lessons/cad-tracked/robot-arm-28.png)
+
+**EN** · 1. Point the white tooth opposite the short arm of the bend.
+
+**NB** · 1. La den hvite tannen peke motsatt vei av den korte armen.
+
+**RU** · 1. Направь белый зуб в сторону, противоположную короткому плечу.
+
+**DE** · 1. Der weiße Zahn zeigt gegen die Richtung des kurzen Schenkels.
+
+<a id="step-29"></a>
+
+## 29 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+
+1 × `3713`
+
+![H25 · 29](../../../../../studio/guides/lessons/cad-tracked/robot-arm-29.png)
+
+**EN** · 1. Slide the first bush down to the white tooth.
+
+**NB** · 1. Skyv den første bøssingen ned til den hvite tannen.
+
+**RU** · 1. Сдвинь первую втулку до белого зуба.
+
+**DE** · 1. Schiebe die erste Buchse bis zum weißen Zahn.
+
+<a id="step-30"></a>
+
+## 30 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+
+1 × `3713`
+
+![H25 · 30](../../../../../studio/guides/lessons/cad-tracked/robot-arm-30.png)
+
+**EN** · 1. Stack the second bush on top of the first.
+
+**NB** · 1. Sett den andre bøssingen oppå den første.
+
+**RU** · 1. Надень вторую втулку поверх первой.
+
+**DE** · 1. Schiebe die zweite Buchse auf die erste.
+
+<a id="step-31"></a>
+
+## 31 / 190 · [LEGO 17](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=17)
+
+![H25 · 31](../../../../../studio/guides/lessons/cad-tracked/robot-arm-31.png)
+
+**EN** · 1. Fit the long shaft through the grey beam.<br>2. Seat the switch shaft and blue pin in the white beam.<br>3. Fit just one motor peg under the bend as shown.
+
+**NB** · 1. Før den lange akselen gjennom den grå bjelken.<br>2. Fest bryterakselen og den blå pinnen i den hvite bjelken.<br>3. Fest bare den ene motortappen under bøyen som vist.
+
+**RU** · 1. Продень длинную ось через серую балку.<br>2. Вставь ось датчика и синий штифт в белую балку.<br>3. Под изгиб вставь только один выступ соединителя мотора, как на рисунке.
+
+**DE** · 1. Führe die lange Achse durch den grauen Balken.<br>2. Setze Tasterachse und blauen Stift in den weißen Balken.<br>3. Stecke wie gezeigt nur einen Motorzapfen unter den Knick.
+
+<a id="step-32"></a>
+
+## 32 / 190 · [LEGO 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=18)
+
+1 × `32498`
+
+![H25 · 32](../../../../../studio/guides/lessons/cad-tracked/robot-arm-32.png)
+
+**EN** · 1. Mesh the 36-tooth gear with the small gear.<br>2. Check free movement away from the button.
+
+**NB** · 1. La hjulet med 36 tenner gripe inn i det lille hjulet.<br>2. Sjekk fri bevegelse bort fra knappen.
+
+**RU** · 1. Введи шестерню на 36 зубьев в зацепление с малой.<br>2. Проверь свободный ход от кнопки.
+
+**DE** · 1. Lass das Rad mit 36 Zähnen ins kleine Rad greifen.<br>2. Prüfe den freien Lauf vom Knopf weg.
+
+<a id="step-33"></a>
+
+## 33 / 190 · [LEGO 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=19)
+
+1 × `32013` · 1 × `4519`
+
+![H25 · 33](../../../../../studio/guides/lessons/cad-tracked/robot-arm-33.png)
+
+**EN** · 1. Build the frame joint on the table.<br>2. Insert one end of the axle into the straight connector.
+
+**NB** · 1. Bygg rammeleddet på bordet.<br>2. Sett den ene akselenden i den rette koblingen.
+
+**RU** · 1. Собери узел рамы на столе.<br>2. Вставь конец оси в прямой соединитель.
+
+**DE** · 1. Baue den Rahmenverbinder auf dem Tisch.<br>2. Stecke ein Achsende in den geraden Verbinder.
+
+<a id="step-34"></a>
+
+## 34 / 190 · [LEGO 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=20)
+
+1 × `32014`
+
+![H25 · 34](../../../../../studio/guides/lessons/cad-tracked/robot-arm-34.png)
+
+**EN** · 1. Push the elbow on with its free socket pointing down.
+
+**NB** · 1. Sett på vinkelen med den ledige åpningen ned.
+
+**RU** · 1. Надень уголок свободным гнездом вниз.
+
+**DE** · 1. Schiebe den Winkel mit der freien Öffnung nach unten auf.
+
+<a id="step-35"></a>
+
+## 35 / 190 · [LEGO 21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=21)
+
+2 × `32556`
+
+![H25 · 35](../../../../../studio/guides/lessons/cad-tracked/robot-arm-35.png)
+
+**EN** · 1. Centre the smooth tan pins in the round holes.
+
+**NB** · 1. Sentrer de glatte beige pinnene i de runde hullene.
+
+**RU** · 1. Выровняй гладкие бежевые штифты по центру круглых отверстий.
+
+**DE** · 1. Zentriere die glatten beigen Stifte in den runden Löchern.
+
+<a id="step-36"></a>
+
+## 36 / 190 · [LEGO 22](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=22)
+
+2 × `64179`
+
+![H25 · 36](../../../../../studio/guides/lessons/cad-tracked/robot-arm-36.png)
+
+**EN** · 1. Sandwich the joint between the frames.<br>2. Leave the elbow socket clear below.
+
+**NB** · 1. Fest leddet mellom rammene.<br>2. Hold åpningen under vinkelen fri.
+
+**RU** · 1. Зажми соединители между рамами.<br>2. Оставь нижнее гнездо уголка свободным.
+
+**DE** · 1. Setze das Gelenk zwischen die Rahmen.<br>2. Lass die Winkelöffnung unten frei.
+
+<a id="step-37"></a>
+
+## 37 / 190 · [LEGO 23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=23)
+
+2 × `6558` · 1 × `40490`
+
+![H25 · 37](../../../../../studio/guides/lessons/cad-tracked/robot-arm-37.png)
+
+**EN** · 1. Build the crossbar on the table with the long ends through the beam.
+
+**NB** · 1. Bygg tverrbjelken på bordet med de lange endene gjennom bjelken.
+
+**RU** · 1. Собери поперечину на столе, продев длинные концы через балку.
+
+**DE** · 1. Baue die Querstrebe auf dem Tisch und stecke die langen Enden durch den Balken.
+
+<a id="step-38"></a>
+
+## 38 / 190 · [LEGO 23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=23)
+
+![H25 · 38](../../../../../studio/guides/lessons/cad-tracked/robot-arm-38.png)
+
+**EN** · 1. Press the bar onto the straight connector end of the frames.
+
+**NB** · 1. Fest tverrbjelken ved den rette koblingen på rammene.
+
+**RU** · 1. Закрепи поперечину со стороны прямого соединителя рам.
+
+**DE** · 1. Drücke die Querstrebe am Rahmenende mit dem geraden Verbinder an.
+
+<a id="step-39"></a>
+
+## 39 / 190 · [LEGO 24](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=24)
+
+![H25 · 39](../../../../../studio/guides/lessons/cad-tracked/robot-arm-39.png)
+
+**EN** · 1. Lower the elbow onto the exposed switch shaft.
+
+**NB** · 1. Senk vinkelen ned på den frie bryterakselen.
+
+**RU** · 1. Надень уголок сверху на ось датчика.
+
+**DE** · 1. Senke den Winkel auf die freie Tasterachse.
+
+<a id="step-40"></a>
+
+## 40 / 190 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
+
+1 × `32140` · 1 × `43093` · 2 × `2780`
+
+![H25 · 40](../../../../../studio/guides/lessons/cad-tracked/robot-arm-40.png)
+
+**EN** · 1. Build a red bracket on the table with the blue pin’s cross-shaped end in the cross.
+
+**NB** · 1. Bygg en rød brakett på bordet med den blå akselenden i krysset.
+
+**RU** · 1. На столе вставь синий крестообразный конец в крестовое гнездо красного уголка.
+
+**DE** · 1. Baue auf dem Tisch einen roten Halter mit dem blauen Achsende im Kreuzloch.
+
+<a id="step-41"></a>
+
+## 41 / 190 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
+
+1 × `32140` · 1 × `43093` · 2 × `2780`
+
+![H25 · 41](../../../../../studio/guides/lessons/cad-tracked/robot-arm-41.png)
+
+**EN** · 1. Mirror the bracket with all pins facing the same way.
+
+**NB** · 1. Speilvend den andre braketten med alle pinnene samme vei.
+
+**RU** · 1. Собери второй уголок зеркально, направив все штифты в ту же сторону.
+
+**DE** · 1. Spiegle den Halter mit allen Stiften in derselben Richtung.
+
+<a id="step-42"></a>
+
+## 42 / 190 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
+
+![H25 · 42](../../../../../studio/guides/lessons/cad-tracked/robot-arm-42.png)
+
+**EN** · 1. Push the black pins into the bar and the blue ends into the motor.
+
+**NB** · 1. Skyv de svarte pinnene inn i bjelken og de blå endene inn i motoren.
+
+**RU** · 1. Вставь чёрные штифты в балку, а синие концы в мотор.
+
+**DE** · 1. Drücke die schwarzen Stifte in den Balken und die blauen Enden in den Motor.
+
+<a id="step-43"></a>
+
+## 43 / 190 · [LEGO 26](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=26)
+
+25 cm → **C** · 25 cm → **1**
+
+![H25 · 43](../../../../../studio/guides/lessons/cad-tracked/robot-arm-43.png)
+
+**EN** · 1. Bring a 25 cm lead in sideways and plug it straight into the switch.<br>2. Feed its free end up through the frame beside the switch.<br>3. Plug the other 25 cm lead into the swivel motor.
+
+**NB** · 1. Før en 25 cm-kabel inn fra siden og sett pluggen rett inn i bryteren.<br>2. Tre den frie enden opp gjennom rammen ved bryteren.<br>3. Koble den andre 25 cm-kabelen til svingmotoren.
+
+**RU** · 1. Подведи кабель 25 см сбоку и вставь штекер прямо в датчик касания.<br>2. Протяни свободный конец вверх через раму у датчика.<br>3. Подключи второй кабель 25 см к мотору поворота.
+
+**DE** · 1. Führe ein 25-cm-Kabel seitlich heran und stecke es gerade in den Taster.<br>2. Fädle das freie Ende durch den Rahmen am Taster nach oben.<br>3. Stecke das zweite 25-cm-Kabel in den Schwenkmotor.
+
+<a id="step-44"></a>
+
+## 44 / 190 · [LEGO 26](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=26) · [LEGO 27](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=27)
+
+![H25 · 44](../../../../../studio/guides/lessons/cad-tracked/robot-arm-44.png)
+
+**EN** · 1. Seat the crossbar pins in the grey sleeves without trapping either lead.<br>2. Connect the swivel motor to C and the switch to 1.<br>3. Keep C low outside the base and loop 1 above the frame, clear of the red locks.
+
+**NB** · 1. Sett tappene på tverrbjelken i de grå hylsene uten å klemme kablene.<br>2. Koble svingmotoren til C og bryteren til 1.<br>3. Legg C lavt utenfor sokkelen og 1 i en bue over rammen, unna de røde låsene.
+
+**RU** · 1. Вставь штифты поперечины в серые втулки, не зажав провода.<br>2. Подключи мотор поворота к C, датчик касания к 1.<br>3. Проложи C низко снаружи основания, а 1 дугой над рамой вдали от красных фиксаторов.
+
+**DE** · 1. Setze die Querstifte in die grauen Hülsen, ohne die Kabel einzuklemmen.<br>2. Verbinde den Schwenkmotor mit C und den Taster mit 1.<br>3. Lege C außen tief am Sockel und 1 im Bogen über den Rahmen, frei von den roten Riegeln.
+
+<a id="step-45"></a>
+
+## 45 / 190 · [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=28)
+
+2 × `32009` · 4 × `32054`
+
+![H25 · 45](../../../../../studio/guides/lessons/cad-tracked/robot-arm-45.png)
+
+**EN** · 1. Build the front support on the table.<br>2. Fit the red feet from below in a mirrored pair.
+
+**NB** · 1. Bygg frontstøtten på bordet.<br>2. Fest de røde føttene nedenfra i speilvendte par.
+
+**RU** · 1. Собери переднюю опору на столе.<br>2. Установи красные ножки снизу зеркально.
+
+**DE** · 1. Baue die vordere Stütze auf dem Tisch.<br>2. Setze die roten Füße von unten spiegelbildlich ein.
+
+<a id="step-46"></a>
+
+## 46 / 190 · [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=28)
+
+4 × `43093`
+
+![H25 · 46](../../../../../studio/guides/lessons/cad-tracked/robot-arm-46.png)
+
+**EN** · 1. Insert the axle ends into the four tips, round ends up.
+
+**NB** · 1. Sett akselendene i de fire spissene med de runde endene opp.
+
+**RU** · 1. Вставь крестообразные концы в четыре крайних гнезда, круглыми концами вверх.
+
+**DE** · 1. Stecke die Achsenden in die vier Spitzen, die runden Enden zeigen nach oben.
+
+<a id="step-47"></a>
+
+## 47 / 190 · [LEGO 29](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=29)
+
+1 × `32524`
+
+![H25 · 47](../../../../../studio/guides/lessons/cad-tracked/robot-arm-47.png)
+
+**EN** · 1. Bridge the short arms with the 7-hole beam.
+
+**NB** · 1. Forbind de korte armene med bjelken med 7 hull.
+
+**RU** · 1. Соедини короткие плечи балкой на 7 отверстий.
+
+**DE** · 1. Verbinde die kurzen Schenkel mit dem Balken mit 7 Löchern.
+
+<a id="step-48"></a>
+
+## 48 / 190 · [LEGO 30](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=30)
+
+2 × `55615`
+
+![H25 · 48](../../../../../studio/guides/lessons/cad-tracked/robot-arm-48.png)
+
+**EN** · 1. Point both pairs of side pegs towards the 7-hole crossbar.
+
+**NB** · 1. La begge parene med sidetapper peke mot tverrbjelken med 7 hull.
+
+**RU** · 1. Направь обе пары боковых штифтов к поперечине на 7 отверстий.
+
+**DE** · 1. Beide seitlichen Zapfenpaare zeigen zur Querstrebe mit 7 Löchern.
+
+<a id="step-49"></a>
+
+## 49 / 190 · [LEGO 31](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=31)
+
+2 × `40490`
+
+![H25 · 49](../../../../../studio/guides/lessons/cad-tracked/robot-arm-49.png)
+
+**EN** · 1. Extend both rails towards the brick.
+
+**NB** · 1. Forleng begge skinnene mot klossen.
+
+**RU** · 1. Удлини обе направляющие в сторону блока.
+
+**DE** · 1. Verlängere beide Schienen zum Stein hin.
+
+<a id="step-50"></a>
+
+## 50 / 190 · [LEGO 32](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=32)
+
+![H25 · 50](../../../../../studio/guides/lessons/cad-tracked/robot-arm-50.png)
+
+**EN** · 1. Lower both rails onto the skid pins, keeping the leads clear.<br>2. Stand the base on all eight red feet.
+
+**NB** · 1. Senk begge skinnene ned på pinnene på meiene uten å klemme kablene.<br>2. Sett sokkelen på alle åtte røde føtter.
+
+**RU** · 1. Надень направляющие на штифты полозьев, не зажав провода.<br>2. Поставь основание на все восемь красных опор.
+
+**DE** · 1. Setze beide Schienen auf die Kufenstifte, ohne die Kabel einzuklemmen.<br>2. Stell den Sockel auf alle acht roten Füße.
+
+<a id="step-51"></a>
+
+## 51 / 190 · [LEGO 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33)
+
+1 × `32525` · 4 × `2780`
+
+![H25 · 51](../../../../../studio/guides/lessons/cad-tracked/robot-arm-51.png)
+
+**EN** · 1. Build the platform on the table.<br>2. Space the black pins symmetrically with three empty holes in the middle.
+
+**NB** · 1. Bygg plattformen på bordet.<br>2. Sett inn de svarte pinnene symmetrisk med tre tomme hull i midten.
+
+**RU** · 1. Собери платформу на столе.<br>2. Расставь чёрные штифты симметрично, оставив три свободных отверстия посередине.
+
+**DE** · 1. Baue die Plattform auf dem Tisch.<br>2. Setze die schwarzen Stifte symmetrisch ein und lasse in der Mitte drei Löcher frei.
+
+<a id="step-52"></a>
+
+## 52 / 190 · [LEGO 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33)
+
+1 × `87082`
+
+![H25 · 52](../../../../../studio/guides/lessons/cad-tracked/robot-arm-52.png)
+
+**EN** · 1. Turn the beam over.<br>2. Keep the central pin’s through-hole vertical.
+
+**NB** · 1. Snu bjelken.<br>2. La hullet i midtpinnen stå loddrett.
+
+**RU** · 1. Переверни балку.<br>2. Направь сквозное отверстие центрального штифта вертикально.
+
+**DE** · 1. Drehe den Balken um.<br>2. Lass die Querbohrung des mittleren Stifts senkrecht stehen.
+
+<a id="step-53"></a>
+
+## 53 / 190 · [LEGO 34](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=34)
+
+2 × `48989`
+
+![H25 · 53](../../../../../studio/guides/lessons/cad-tracked/robot-arm-53.png)
+
+**EN** · 1. Press a connector onto each end, with the transverse holes vertical.
+
+**NB** · 1. Fest en kobling i hver ende med tverrhullene loddrett.
+
+**RU** · 1. Поставь по соединителю с каждого края, поперечными отверстиями вверх.
+
+**DE** · 1. Stecke an jedes Ende einen Verbinder mit senkrechten Querbohrungen.
+
+<a id="step-54"></a>
+
+## 54 / 190 · [LEGO 35](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=35)
+
+2 × `6558`
+
+![H25 · 54](../../../../../studio/guides/lessons/cad-tracked/robot-arm-54.png)
+
+**EN** · 1. Insert the short blue ends on either side of the centre.<br>2. Leave two beam thicknesses out towards the turntable.
+
+**NB** · 1. Sett de korte blå endene inn på hver side av midten.<br>2. La to bjelketykkelser stikke ut mot dreieskiven.
+
+**RU** · 1. По обе стороны от центра вставь синие штифты короткими концами.<br>2. Со стороны поворотного круга оставь по две толщины балки.
+
+**DE** · 1. Stecke die kurzen blauen Enden beiderseits der Mitte ein.<br>2. Lass zur Drehscheibe hin je zwei Balkenstärken frei.
+
+<a id="step-55"></a>
+
+## 55 / 190 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=36)
+
+1 × `99009` · 1 × `99010`
+
+![H25 · 55](../../../../../studio/guides/lessons/cad-tracked/robot-arm-55.png)
+
+**EN** · 1. Snap the black turntable onto its grey base.<br>2. Check that the top rotates freely.
+
+**NB** · 1. Klikk den svarte dreieskiven på den grå bunnen.<br>2. Sjekk at toppen går fritt rundt.
+
+**RU** · 1. Защёлкни чёрный поворотный круг на сером основании.<br>2. Проверь свободное вращение.
+
+**DE** · 1. Raste den schwarzen Drehteller auf dem grauen Unterteil ein.<br>2. Prüfe den freien Lauf.
+
+<a id="step-56"></a>
+
+## 56 / 190 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=36)
+
+![H25 · 56](../../../../../studio/guides/lessons/cad-tracked/robot-arm-56.png)
+
+**EN** · 1. Slide the grey base over both blue pins, teeth up.
+
+**NB** · 1. Skyv den grå bunnen inn på de blå pinnene med tennene opp.
+
+**RU** · 1. Надень серую часть на синие штифты зубьями вверх.
+
+**DE** · 1. Schiebe das graue Unterteil über beide blauen Stifte, Zähne nach oben.
+
+<a id="step-57"></a>
+
+## 57 / 190 · [LEGO 37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=37)
+
+1 × `32525`
+
+![H25 · 57](../../../../../studio/guides/lessons/cad-tracked/robot-arm-57.png)
+
+**EN** · 1. Close the platform with the second long beam.
+
+**NB** · 1. Lukk plattformen med den andre lange bjelken.
+
+**RU** · 1. Замкни платформу второй длинной балкой.
+
+**DE** · 1. Schließe die Plattform mit dem zweiten langen Balken.
+
+<a id="step-58"></a>
+
+## 58 / 190 · [LEGO 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=38)
+
+2 × `6629`
+
+![H25 · 58](../../../../../studio/guides/lessons/cad-tracked/robot-arm-58.png)
+
+**EN** · 1. Fit the black arms with their bent ends down and outwards.
+
+**NB** · 1. Fest de svarte armene med de bøyde endene ned og utover.
+
+**RU** · 1. Поставь чёрные рычаги изогнутыми концами вниз и наружу.
+
+**DE** · 1. Setze die schwarzen Arme mit den geknickten Enden nach unten und außen auf.
+
+<a id="step-59"></a>
+
+## 59 / 190 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=39)
+
+2 × `32034` · 4 × `32062`
+
+![H25 · 59](../../../../../studio/guides/lessons/cad-tracked/robot-arm-59.png)
+
+**EN** · 1. Build two bridges on the table.<br>2. Insert a red axle from each end of each black connector.
+
+**NB** · 1. Bygg to broer på bordet.<br>2. Sett inn en rød aksel fra hver ende av hver svarte kobling.
+
+**RU** · 1. Собери две перемычки на столе.<br>2. Вставь по красной оси с обоих торцов каждого чёрного соединителя.
+
+**DE** · 1. Baue zwei Brücken auf dem Tisch.<br>2. Stecke in jedes Ende der schwarzen Verbinder eine rote Achse.
+
+<a id="step-60"></a>
+
+## 60 / 190 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=39)
+
+![H25 · 60](../../../../../studio/guides/lessons/cad-tracked/robot-arm-60.png)
+
+**EN** · 1. Seat one bridge in each bent end.
+
+**NB** · 1. Sett en bro i hver bøyde ende.
+
+**RU** · 1. Вставь по перемычке в каждый изгиб.
+
+**DE** · 1. Stecke je eine Brücke in das abgewinkelte Ende.
+
+<a id="step-61"></a>
+
+## 61 / 190 · [LEGO 40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=40)
+
+2 × `6558` · 2 × `2780`
+
+![H25 · 61](../../../../../studio/guides/lessons/cad-tracked/robot-arm-61.png)
+
+**EN** · 1. Count from each end of the grey beam.<br>2. Insert the short blue ends in hole 2 and the black pins in hole 4.
+
+**NB** · 1. Tell fra hver ende av den grå bjelken.<br>2. Sett de korte blå endene i hull 2 og de svarte pinnene i hull 4.
+
+**RU** · 1. Считай с каждого края серой балки.<br>2. Вставь короткие синие концы в отверстия 2, а чёрные штифты в отверстия 4.
+
+**DE** · 1. Zähle von jedem Ende des grauen Balkens.<br>2. Stecke die kurzen blauen Enden in Loch 2 und die schwarzen Stifte in Loch 4.
+
+<a id="step-62"></a>
+
+## 62 / 190 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=41)
+
+2 × `6629` · 2 × `2780`
+
+![H25 · 62](../../../../../studio/guides/lessons/cad-tracked/robot-arm-62.png)
+
+**EN** · 1. Build two mirrored arms on the table.<br>2. Fit a black pin by each bend.
+
+**NB** · 1. Bygg to speilvendte armer på bordet.<br>2. Sett en svart pinne ved hver bøy.
+
+**RU** · 1. Собери два зеркальных рычага на столе.<br>2. Вставь чёрный штифт у каждого изгиба.
+
+**DE** · 1. Baue zwei spiegelbildliche Arme auf dem Tisch.<br>2. Setze an jeden Knick einen schwarzen Stift.
+
+<a id="step-63"></a>
+
+## 63 / 190 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=41)
+
+![H25 · 63](../../../../../studio/guides/lessons/cad-tracked/robot-arm-63.png)
+
+**EN** · 1. Slide both arms onto the blue and black pins and the red axles together.
+
+**NB** · 1. Skyv armene på de blå og svarte pinnene og de røde akslene samtidig.
+
+**RU** · 1. Надень рычаги одновременно на синие и чёрные штифты и красные оси.
+
+**DE** · 1. Schiebe beide Arme gleichzeitig auf die blauen und schwarzen Stifte und die roten Achsen.
+
+<a id="step-64"></a>
+
+## 64 / 190 · [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=42)
+
+2 × `2780` · 1 × `32524`
+
+![H25 · 64](../../../../../studio/guides/lessons/cad-tracked/robot-arm-64.png)
+
+**EN** · 1. Build the end bar on the table with a pin at each tip.
+
+**NB** · 1. Bygg endebjelken på bordet med en pinne i hver ende.
+
+**RU** · 1. Собери на столе поперечину со штифтами по краям.
+
+**DE** · 1. Baue die Endstrebe auf dem Tisch mit je einem Stift an den Enden.
+
+<a id="step-65"></a>
+
+## 65 / 190 · [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=42)
+
+![H25 · 65](../../../../../studio/guides/lessons/cad-tracked/robot-arm-65.png)
+
+**EN** · 1. Bridge the two black arms, leaving both blue ends clear.
+
+**NB** · 1. Forbind de svarte armene med de blå endene fri.
+
+**RU** · 1. Соедини чёрные рычаги, оставив синие концы свободными.
+
+**DE** · 1. Verbinde die schwarzen Arme und lasse die blauen Enden frei.
+
+<a id="step-66"></a>
+
+## 66 / 190 · [LEGO 43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=43)
+
+![H25 · 66](../../../../../studio/guides/lessons/cad-tracked/robot-arm-66.png)
+
+**EN** · 1. Keep the blue ends away from the EV3.<br>2. Lower the platform over both shafts, the longer one through the centre.
+
+**NB** · 1. Vend de blå endene bort fra EV3.<br>2. Senk plattformen over begge akslene med den lengste i midten.
+
+**RU** · 1. Направь синие концы от EV3.<br>2. Опусти платформу на обе оси, пропустив длинную через центр.
+
+**DE** · 1. Die blauen Enden zeigen vom EV3 weg.<br>2. Senke die Plattform über beide Achsen, die längere durch die Mitte.
+
+<a id="step-67"></a>
+
+## 67 / 190 · [LEGO 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=44)
+
+2 × `32054`
+
+![H25 · 67](../../../../../studio/guides/lessons/cad-tracked/robot-arm-67.png)
+
+**EN** · 1. Push the red pins from inside the frames into the black arms.<br>2. Leave the wide heads inside.<br>3. Keep lead 1 off the red pins.
+
+**NB** · 1. Skyv de røde pinnene fra innsiden av rammene inn i de svarte armene.<br>2. La de brede hodene være innenfor.<br>3. Hold kabel 1 unna de røde pinnene.
+
+**RU** · 1. Вставь красные штифты изнутри рам в чёрные рычаги.<br>2. Широкие головки остаются внутри.<br>3. Отведи кабель 1 от красных штифтов.
+
+**DE** · 1. Drücke die roten Stifte von innen durch die Rahmen in die schwarzen Arme.<br>2. Die breiten Köpfe bleiben innen.<br>3. Halte Kabel 1 von den roten Stiften fern.
+
+<a id="step-68"></a>
+
+## 68 / 190 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=45)
+
+2 × `32526`
+
+![H25 · 68](../../../../../studio/guides/lessons/cad-tracked/robot-arm-68.png)
+
+**EN** · 1. Lock each side with a grey L, short arm up and in.
+
+**NB** · 1. Lås hver side med en grå L, kort arm øverst og innover.
+
+**RU** · 1. Закрепи по серому уголку с каждой стороны, коротким плечом сверху внутрь.
+
+**DE** · 1. Sichere jede Seite mit einem grauen Winkel, kurzer Schenkel oben nach innen.
+
+<a id="step-69"></a>
+
+## 69 / 190 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=46)
+
+1 × `32013` · 1 × `6558`
+
+![H25 · 69](../../../../../studio/guides/lessons/cad-tracked/robot-arm-69.png)
+
+**EN** · 1. Centre the blue pin in the black connector’s round hole.
+
+**NB** · 1. Sentrer den blå pinnen i det runde hullet i den svarte koblingen.
+
+**RU** · 1. Отцентруй синий штифт в круглом отверстии чёрного соединителя.
+
+**DE** · 1. Zentriere den blauen Stift im runden Loch des schwarzen Verbinders.
+
+<a id="step-70"></a>
+
+## 70 / 190 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=46)
+
+![H25 · 70](../../../../../studio/guides/lessons/cad-tracked/robot-arm-70.png)
+
+**EN** · 1. Set the white pointer just against the switch as in step 78.<br>2. Align the blue pin and turntable holes towards the EV3.<br>3. Press the connector onto the centre shaft.
+
+**NB** · 1. Sett den hvite viseren så vidt mot bryteren som i trinn 78.<br>2. Rett den blå pinnen og hullene i dreieskiven mot EV3.<br>3. Trykk koblingen på akselen i midten.
+
+**RU** · 1. Подведи белый указатель вплотную к кнопке, как на шаге 78.<br>2. Направь синий штифт и отверстия поворотного круга к блоку EV3.<br>3. Надень соединитель на центральную ось.
+
+**DE** · 1. Lege den weißen Zeiger wie in Schritt 78 leicht an den Taster.<br>2. Richte den blauen Stift und die Löcher im Drehkranz zum EV3 aus.<br>3. Drücke den Verbinder auf die Mittelachse.
+
+<a id="step-71"></a>
+
+## 71 / 190 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
+
+1 × `32524` · 4 × `6558`
+
+![H25 · 71](../../../../../studio/guides/lessons/cad-tracked/robot-arm-71.png)
+
+**EN** · 1. Count from the left end in the picture.<br>2. Insert the short ends in holes 1 and 3.<br>3. Push the long ends through holes 4 and 6 from the same side.
+
+**NB** · 1. Tell fra venstre ende på bildet.<br>2. Sett de korte endene i hull 1 og 3.<br>3. Skyv de lange endene gjennom hull 4 og 6 fra samme side.
+
+**RU** · 1. Считай слева, как на рисунке.<br>2. Вставь короткие концы в отверстия 1 и 3.<br>3. С той же стороны продень длинные концы в отверстия 4 и 6.
+
+**DE** · 1. Zähle im Bild vom linken Ende aus.<br>2. Stecke die kurzen Enden in Loch 1 und 3.<br>3. Schiebe die langen Enden von derselben Seite durch Loch 4 und 6.
+
+<a id="step-72"></a>
+
+## 72 / 190 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
+
+1 × `87082`
+
+![H25 · 72](../../../../../studio/guides/lessons/cad-tracked/robot-arm-72.png)
+
+**EN** · 1. Fit the hollow pin at the free end with its opening along the beam.
+
+**NB** · 1. Sett den hule pinnen i den frie enden med åpningen langs bjelken.
+
+**RU** · 1. Вставь полый штифт с края, направив отверстие вдоль балки.
+
+**DE** · 1. Stecke den hohlen Stift am freien Ende mit der Öffnung längs zum Balken ein.
+
+<a id="step-73"></a>
+
+## 73 / 190 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
+
+1 × `63869`
+
+![H25 · 73](../../../../../studio/guides/lessons/cad-tracked/robot-arm-73.png)
+
+**EN** · 1. Slide the grey 3×2 block onto pins 1 and 3 with the single hole down.
+
+**NB** · 1. Skyv den grå 3×2-klossen på pinnene i hull 1 og 3 med enkelthullet ned.
+
+**RU** · 1. Надень серый блок 3×2 на штифты в отверстиях 1 и 3 одиночным отверстием вниз.
+
+**DE** · 1. Schiebe den grauen 3×2-Block auf die Stifte in Loch 1 und 3, das einzelne Loch zeigt nach unten.
+
+<a id="step-74"></a>
+
+## 74 / 190 · [LEGO 48](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=48)
+
+![H25 · 74](../../../../../studio/guides/lessons/cad-tracked/robot-arm-74.png)
+
+**EN** · 1. Point the grey block towards the A–D end of the EV3.<br>2. Align hole 5 with the pin from step 69.<br>3. Press the pins in holes 4 and 6 into the turntable.
+
+**NB** · 1. Vend den grå klossen mot enden med A–D på EV3.<br>2. Rett inn hull 5 etter pinnen fra trinn 69.<br>3. Trykk pinnene i hull 4 og 6 inn i dreieskiven.
+
+**RU** · 1. Направь серый блок в сторону портов A–D на EV3.<br>2. Совмести отверстие 5 со штифтом из шага 69.<br>3. Вставь штифты из отверстий 4 и 6 в поворотный круг.
+
+**DE** · 1. Richte den grauen Block zum Ende mit den EV3-Anschlüssen A–D aus.<br>2. Richte Loch 5 auf den Stift aus Schritt 69 aus.<br>3. Drücke die Stifte aus Loch 4 und 6 in den Drehteller.
+
+<a id="step-75"></a>
+
+## 75 / 190 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=49)
+
+2 × `2780` · 1 × `32524`
+
+![H25 · 75](../../../../../studio/guides/lessons/cad-tracked/robot-arm-75.png)
+
+**EN** · 1. Count from the end that will meet the hollow pin from step 72.<br>2. Insert the black pins in holes 2 and 4.
+
+**NB** · 1. Tell fra enden som skal inn på den hule pinnen fra trinn 72.<br>2. Sett de svarte pinnene i hull 2 og 4.
+
+**RU** · 1. Считай от конца, который наденешь на полый штифт из шага 72.<br>2. Вставь чёрные штифты в отверстия 2 и 4.
+
+**DE** · 1. Zähle vom Ende aus, das auf den hohlen Stift aus Schritt 72 kommt.<br>2. Stecke die schwarzen Stifte in Loch 2 und 4.
+
+<a id="step-76"></a>
+
+## 76 / 190 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=49)
+
+![H25 · 76](../../../../../studio/guides/lessons/cad-tracked/robot-arm-76.png)
+
+**EN** · 1. Close the support with the black pins sticking out.
+
+**NB** · 1. Lukk støtten med de svarte pinnene ut.
+
+**RU** · 1. Замкни опору, оставив чёрные штифты снаружи.
+
+**DE** · 1. Schließe die Stütze mit den schwarzen Stiften nach außen.
+
+<a id="step-77"></a>
+
+## 77 / 190 · [LEGO 50](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=50)
+
+2 × `60484`
+
+![H25 · 77](../../../../../studio/guides/lessons/cad-tracked/robot-arm-77.png)
+
+**EN** · 1. Press both T-pieces on with the stems upright.
+
+**NB** · 1. Fest begge T-stykkene med stammene opp.
+
+**RU** · 1. Надень обе Т-образные детали ножками вверх.
+
+**DE** · 1. Stecke beide T-Stücke mit den Schäften nach oben auf.
+
+<a id="step-78"></a>
+
+## 78 / 190 · [LEGO 51](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=51)
+
+![H25 · 78](../../../../../studio/guides/lessons/cad-tracked/robot-arm-78.png)
+
+**EN** · 1. Turn the support gently until the white pointer just presses the switch.<br>2. If the top view differs, refit from step 70 without forcing the gears.<br>3. Stop if the base rocks or the axle head drags.
+
+**NB** · 1. Vri støtten forsiktig til den hvite viseren så vidt trykker inn bryteren.<br>2. Stemmer ikke bildet ovenfra, monter på nytt fra trinn 70 uten å tvinge tannhjulene.<br>3. Stopp hvis sokkelen vipper eller akselhodet subber.
+
+**RU** · 1. Плавно поверни опору до лёгкого нажатия белой стрелки на кнопку датчика.<br>2. Если вид сверху отличается, повтори сборку с шага 70 без усилия.<br>3. Остановись, если основание качается или головка оси трётся о стол.
+
+**DE** · 1. Drehe den Träger sanft, bis der weiße Zeiger den Taster gerade eindrückt.<br>2. Bei anderer Draufsicht ab Schritt 70 ohne Gewalt neu montieren.<br>3. Stopp, wenn der Sockel wackelt oder der Achskopf schleift.
+
+<a id="step-79"></a>
+
+## 79 / 190 · [LEGO 52](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=52)
+
+1 × `95658` · 1 × `3737`
+
+![H25 · 79](../../../../../studio/guides/lessons/cad-tracked/robot-arm-79.png)
+
+**EN** · 1. Build the lift on the table with the other large motor for B.<br>2. Centre the long shaft through the red hub.
+
+**NB** · 1. Bygg løftet på bordet med den andre store motoren til B.<br>2. Sentrer den lange akselen i det røde navet.
+
+**RU** · 1. Собери подъёмник на столе со вторым большим мотором B.<br>2. Отцентруй длинную ось в красной ступице.
+
+**DE** · 1. Baue den Hubantrieb auf dem Tisch mit dem zweiten großen Motor für B.<br>2. Zentriere die lange Achse in der roten Nabe.
+
+<a id="step-80"></a>
+
+## 80 / 190 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
+
+1 × `4519` · 1 × `32184`
+
+![H25 · 80](../../../../../studio/guides/lessons/cad-tracked/robot-arm-80.png)
+
+**EN** · 1. Centre the short axle in one end of the black block.
+
+**NB** · 1. Sentrer den korte akselen i den ene enden av den svarte klossen.
+
+**RU** · 1. Отцентруй короткую ось в одном конце чёрного блока.
+
+**DE** · 1. Zentriere die kurze Achse an einem Ende des schwarzen Blocks.
+
+<a id="step-81"></a>
+
+## 81 / 190 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
+
+![H25 · 81](../../../../../studio/guides/lessons/cad-tracked/robot-arm-81.png)
+
+**EN** · 1. Slide the free end between the lugs along the sloping motor body.<br>2. Hold the block in line with both holes for the next step.
+
+**NB** · 1. Skyv den frie enden inn mellom festene langs det skrå motorhuset.<br>2. Hold klossen på linje med begge hullene til neste trinn.
+
+**RU** · 1. Заведи свободный конец между ушками вдоль наклонного корпуса мотора.<br>2. Удерживай блок на одной линии с обоими отверстиями до следующего шага.
+
+**DE** · 1. Schiebe das freie Ende am schrägen Motorgehäuse entlang zwischen die Laschen.<br>2. Halte den Block für den nächsten Schritt in einer Linie mit beiden Löchern.
+
+<a id="step-82"></a>
+
+## 82 / 190 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
+
+1 × `44294`
+
+![H25 · 82](../../../../../studio/guides/lessons/cad-tracked/robot-arm-82.png)
+
+**EN** · 1. Pass the 7L axle through both lugs and the black block.<br>2. Keep equal lengths outside.
+
+**NB** · 1. Før 7L-akselen gjennom begge festene og den svarte klossen.<br>2. La like mye stikke ut på hver side.
+
+**RU** · 1. Продень ось 7L через ушки и чёрный блок.<br>2. Выровняй выступающие концы.
+
+**DE** · 1. Führe die 7L-Achse durch beide Laschen und den schwarzen Block.<br>2. Lass beide Enden gleich weit vorstehen.
+
+<a id="step-83"></a>
+
+## 83 / 190 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=54)
+
+2 × `59443` · 2 × `4519`
+
+![H25 · 83](../../../../../studio/guides/lessons/cad-tracked/robot-arm-83.png)
+
+**EN** · 1. Push each 3L axle into a red sleeve, leaving two beam thicknesses outside.
+
+**NB** · 1. Skyv hver 3L-aksel inn i en rød hylse og la to bjelketykkelser stikke ut.
+
+**RU** · 1. Вставь оси 3L в красные гильзы так, чтобы снаружи осталось по две толщины балки.
+
+**DE** · 1. Schiebe die 3L-Achsen in die roten Hülsen, sodass jeweils zwei Balkenstärken herausragen.
+
+<a id="step-84"></a>
+
+## 84 / 190 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=54)
+
+![H25 · 84](../../../../../studio/guides/lessons/cad-tracked/robot-arm-84.png)
+
+**EN** · 1. Extend the lower axle on both sides with the red sleeves.
+
+**NB** · 1. Forleng den nedre akselen på begge sider med de røde hylsene.
+
+**RU** · 1. Удлини нижнюю ось с обеих сторон красными гильзами.
+
+**DE** · 1. Verlängere die untere Achse beidseitig mit den roten Hülsen.
+
+<a id="step-85"></a>
+
+## 85 / 190 · [LEGO 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=55)
+
+2 × `40490` · 2 × `6558`
+
+![H25 · 85](../../../../../studio/guides/lessons/cad-tracked/robot-arm-85.png)
+
+**EN** · 1. Build two mirrored braces on the table.<br>2. Leave one beam thickness on each side.
+
+**NB** · 1. Bygg to speilvendte stag på bordet.<br>2. La én bjelketykkelse stikke ut på hver side.
+
+**RU** · 1. Собери два зеркальных подкоса на столе.<br>2. Выпусти штифты с каждой стороны на толщину балки.
+
+**DE** · 1. Baue zwei spiegelbildliche Streben auf dem Tisch.<br>2. Die Stifte stehen beidseits um eine Balkenstärke vor.
+
+<a id="step-86"></a>
+
+## 86 / 190 · [LEGO 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=55)
+
+![H25 · 86](../../../../../studio/guides/lessons/cad-tracked/robot-arm-86.png)
+
+**EN** · 1. Guide each brace over both shafts and press the pin into the motor.
+
+**NB** · 1. Tre hvert stag på begge akslene og trykk pinnen inn i motoren.
+
+**RU** · 1. Надень подкосы на обе оси и вставь штифты в мотор.
+
+**DE** · 1. Schiebe jede Strebe über beide Achsen und drücke den Stift in den Motor.
+
+<a id="step-87"></a>
+
+## 87 / 190 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=56)
+
+2 × `32271` · 2 × `43093`
+
+![H25 · 87](../../../../../studio/guides/lessons/cad-tracked/robot-arm-87.png)
+
+**EN** · 1. Insert the blue pins’ cross-shaped ends with the round ends facing inwards.
+
+**NB** · 1. Sett inn de blå akselendene med de runde endene innover.
+
+**RU** · 1. Вставь синие крестообразные концы так, чтобы круглые смотрели внутрь.
+
+**DE** · 1. Stecke die blauen Achsenden ein, die runden Enden zeigen nach innen.
+
+<a id="step-88"></a>
+
+## 88 / 190 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=56)
+
+![H25 · 88](../../../../../studio/guides/lessons/cad-tracked/robot-arm-88.png)
+
+**EN** · 1. Fit the angled beams over both grey axle ends on each side.<br>2. Press the round blue ends into the braces, long arms down.
+
+**NB** · 1. Fest vinkelbjelkene på begge grå akselender på hver side.<br>2. Trykk de runde blå endene inn i stagene med de lange armene ned.
+
+**RU** · 1. Надень угловые балки на обе серые оси с каждой стороны.<br>2. Вставь круглые синие концы в распорки, направив длинные плечи вниз.
+
+**DE** · 1. Setze die Winkelbalken beidseits auf beide grauen Achsenden.<br>2. Drücke die runden blauen Enden in die Streben, lange Schenkel nach unten.
+
+<a id="step-89"></a>
+
+## 89 / 190 · [LEGO 57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=57)
+
+2 × `42003`
+
+![H25 · 89](../../../../../studio/guides/lessons/cad-tracked/robot-arm-89.png)
+
+**EN** · 1. Slide the dark grey connectors over the outer axle tips, round holes up.
+
+**NB** · 1. Skyv de mørkegrå koblingene på de ytre akselspissene med de runde hullene øverst.
+
+**RU** · 1. Надень тёмно-серые соединители на концы осей круглыми отверстиями вверх.
+
+**DE** · 1. Schiebe die dunkelgrauen Verbinder auf die äußeren Achsenden, runde Löcher oben.
+
+<a id="step-90"></a>
+
+## 90 / 190 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
+
+1 × `32271` · 1 × `4519` · 1 × `43093`
+
+![H25 · 90](../../../../../studio/guides/lessons/cad-tracked/robot-arm-90.png)
+
+**EN** · 1. Build a side support on the table.<br>2. Keep the short axle flush on the outside and the round blue end inside.
+
+**NB** · 1. Bygg en sidestøtte på bordet.<br>2. La den korte akselen ligge i flukt med utsiden og den runde blå enden vende inn.
+
+**RU** · 1. Собери боковую опору на столе.<br>2. Снаружи ось должна быть заподлицо, круглый синий конец направь внутрь.
+
+**DE** · 1. Baue eine Seitenstütze auf dem Tisch.<br>2. Setze die kurze Achse außen bündig ein, das runde blaue Ende zeigt nach innen.
+
+<a id="step-91"></a>
+
+## 91 / 190 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
+
+3 × `2780`
+
+![H25 · 91](../../../../../studio/guides/lessons/cad-tracked/robot-arm-91.png)
+
+**EN** · 1. Insert the black pins from the same side as the blue pin.
+
+**NB** · 1. Sett inn de svarte pinnene fra samme side som den blå.
+
+**RU** · 1. Вставь чёрные штифты с той же стороны, что и синий.
+
+**DE** · 1. Stecke die schwarzen Stifte von derselben Seite wie den blauen ein.
+
+<a id="step-92"></a>
+
+## 92 / 190 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
+
+1 × `32140`
+
+![H25 · 92](../../../../../studio/guides/lessons/cad-tracked/robot-arm-92.png)
+
+**EN** · 1. Fit the red elbow onto the upper pair with its long arm extending back.
+
+**NB** · 1. Fest den røde vinkelen på det øvre paret med den lange armen bakover.
+
+**RU** · 1. Надень красный уголок на верхнюю пару длинным плечом назад.
+
+**DE** · 1. Setze den roten Winkel auf das obere Paar, langer Schenkel nach hinten.
+
+<a id="step-93"></a>
+
+## 93 / 190 · [LEGO 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=59)
+
+![H25 · 93](../../../../../studio/guides/lessons/cad-tracked/robot-arm-93.png)
+
+**EN** · 1. Slide the side support onto the long shaft.<br>2. Seat the lower pins in the brace.
+
+**NB** · 1. Skyv sidestøtten på den lange akselen.<br>2. Sett de nedre pinnene i staget.
+
+**RU** · 1. Надень боковую опору на длинную ось.<br>2. Вставь нижние штифты в подкос.
+
+**DE** · 1. Schiebe die Seitenstütze auf die lange Achse.<br>2. Drücke die unteren Stifte in die Strebe.
+
+<a id="step-94"></a>
+
+## 94 / 190 · [LEGO 60](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=60)
+
+1 × `10928`
+
+![H25 · 94](../../../../../studio/guides/lessons/cad-tracked/robot-arm-94.png)
+
+**EN** · 1. Fit the small 8-tooth gear outside the support.
+
+**NB** · 1. Sett det lille hjulet med 8 tenner utenpå støtten.
+
+**RU** · 1. Надень шестерню на 8 зубьев снаружи опоры.
+
+**DE** · 1. Setze das kleine Rad mit 8 Zähnen außen an die Stütze.
+
+<a id="step-95"></a>
+
+## 95 / 190 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=61)
+
+1 × `32034` · 2 × `32062`
+
+![H25 · 95](../../../../../studio/guides/lessons/cad-tracked/robot-arm-95.png)
+
+**EN** · 1. Insert a red axle at each end of the black connector.
+
+**NB** · 1. Sett en rød aksel i hver ende av den svarte koblingen.
+
+**RU** · 1. Вставь в чёрный соединитель по красной оси с обоих концов.
+
+**DE** · 1. Stecke in jedes Ende des schwarzen Verbinders eine rote Achse.
+
+<a id="step-96"></a>
+
+## 96 / 190 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=61)
+
+![H25 · 96](../../../../../studio/guides/lessons/cad-tracked/robot-arm-96.png)
+
+**EN** · 1. Press one end into the red elbow.<br>2. Leave the other end free.
+
+**NB** · 1. Trykk den ene enden inn i den røde vinkelen.<br>2. La den andre enden være fri.
+
+**RU** · 1. Вставь один конец в красный уголок.<br>2. Оставь второй конец свободным.
+
+**DE** · 1. Drücke ein Ende in den roten Winkel.<br>2. Lass das andere Ende frei.
+
+<a id="step-97"></a>
+
+## 97 / 190 · [LEGO 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=62)
+
+![H25 · 97](../../../../../studio/guides/lessons/cad-tracked/robot-arm-97.png)
+
+**EN** · 1. Face the little 8-tooth gear towards the EV3.<br>2. Lower the motor onto both T-supports.<br>3. Hold the motor housing until all four pins are in.
+
+**NB** · 1. Vend det lille tannhjulet med 8 tenner mot EV3.<br>2. Senk motoren ned på begge T-støttene.<br>3. Hold motorhuset til alle fire pinnene er på plass.
+
+**RU** · 1. Направь малую шестерню с 8 зубьями к EV3.<br>2. Опусти мотор на обе Т-образные опоры.<br>3. Придерживай корпус мотора, пока не вставишь все четыре штифта.
+
+**DE** · 1. Richte das kleine Zahnrad mit 8 Zähnen zum EV3 aus.<br>2. Senke den Motor auf beide T-Stützen.<br>3. Halte das Motorgehäuse, bis alle vier Stifte sitzen.
+
+<a id="step-98"></a>
+
+## 98 / 190 · [LEGO 63](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=63)
+
+4 × `32054`
+
+![H25 · 98](../../../../../studio/guides/lessons/cad-tracked/robot-arm-98.png)
+
+**EN** · 1. Keep holding the motor as you push the red pins inwards in pairs.<br>2. Leave the wide heads outside.
+
+**NB** · 1. Hold fortsatt motoren mens du trykker inn de røde pinnene parvis.<br>2. La de brede hodene være utenfor.
+
+**RU** · 1. Придерживая мотор, попарно вставь красные штифты снаружи.<br>2. Широкие головки оставь снаружи.
+
+**DE** · 1. Halte den Motor weiter fest und drücke die roten Stifte paarweise nach innen.<br>2. Die breiten Köpfe bleiben außen.
+
+<a id="step-99"></a>
+
+## 99 / 190 · [LEGO 64](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=64)
+
+1 × `41239` · 2 × `2780`
+
+![H25 · 99](../../../../../studio/guides/lessons/cad-tracked/robot-arm-99.png)
+
+**EN** · 1. Build the lower link on the table.<br>2. Leave two empty holes between its black pins.
+
+**NB** · 1. Bygg det nedre staget på bordet.<br>2. La to hull stå tomme mellom de svarte pinnene.
+
+**RU** · 1. Собери нижнюю тягу на столе.<br>2. Оставь два свободных отверстия между чёрными штифтами.
+
+**DE** · 1. Baue den unteren Lenker auf dem Tisch.<br>2. Lass zwei Löcher zwischen den schwarzen Stiften frei.
+
+<a id="step-100"></a>
+
+## 100 / 190 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=65)
+
+1 × `41239`
+
+![H25 · 100](../../../../../studio/guides/lessons/cad-tracked/robot-arm-100.png)
+
+**EN** · 1. Overlap the beams by four holes.
+
+**NB** · 1. Legg bjelkene med fire hull overlapp.
+
+**RU** · 1. Соедини балки с нахлёстом в четыре отверстия.
+
+**DE** · 1. Lass die Balken um vier Löcher überlappen.
+
+<a id="step-101"></a>
+
+## 101 / 190 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=65)
+
+1 × `32556`
+
+![H25 · 101](../../../../../studio/guides/lessons/cad-tracked/robot-arm-101.png)
+
+**EN** · 1. Push the short tan end into the free tip.<br>2. Leave two beam thicknesses inside.
+
+**NB** · 1. Sett den korte beige enden i den frie spissen.<br>2. La to bjelketykkelser stikke inn.
+
+**RU** · 1. Вставь короткий бежевый конец в крайнее отверстие.<br>2. Внутри оставь длину на две балки.
+
+**DE** · 1. Stecke das kurze beige Ende in die freie Spitze.<br>2. Lass den Stift innen zwei Balkenstärken überstehen.
+
+<a id="step-102"></a>
+
+## 102 / 190 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=66)
+
+1 × `32009` · 2 × `6558`
+
+![H25 · 102](../../../../../studio/guides/lessons/cad-tracked/robot-arm-102.png)
+
+**EN** · 1. Centre the long blue pins on the straight arm of the white bend.
+
+**NB** · 1. Sentrer de lange blå pinnene på den rette armen av den hvite vinkelen.
+
+**RU** · 1. Отцентруй длинные синие штифты на прямом плече белой детали.
+
+**DE** · 1. Zentriere die langen blauen Stifte am geraden Schenkel des weißen Winkels.
+
+<a id="step-103"></a>
+
+## 103 / 190 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=66)
+
+![H25 · 103](../../../../../studio/guides/lessons/cad-tracked/robot-arm-103.png)
+
+**EN** · 1. Attach the white brace near the overlap with the short arm up.<br>2. The white tip will carry the yellow light target.
+
+**NB** · 1. Fest det hvite staget ved overlappingen med den korte armen opp.<br>2. Den hvite spissen skal bære den gule reflektoren.
+
+**RU** · 1. Закрепи белую распорку у нахлёста коротким плечом вверх.<br>2. На белом кончике будет жёлтая мишень для датчика.
+
+**DE** · 1. Befestige die weiße Strebe an der Überlappung, kurzer Schenkel nach oben.<br>2. Die weiße Spitze trägt später das gelbe Ziel für den Sensor.
+
+<a id="step-104"></a>
+
+## 104 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+
+1 × `3737` · 1 × `32073` · 1 × `32449`
+
+![H25 · 104](../../../../../studio/guides/lessons/cad-tracked/robot-arm-104.png)
+
+**EN** · 1. Build the crank on the table.<br>2. Fit both axles in the end crosses of a thin black beam.
+
+**NB** · 1. Bygg veiven på bordet.<br>2. Sett akslene i kryssene i endene av en tynn svart bjelke.
+
+**RU** · 1. Собери кривошип на столе.<br>2. Вставь оси в крайние крестовые отверстия тонкой чёрной балки.
+
+**DE** · 1. Baue die Kurbel auf dem Tisch.<br>2. Stecke beide Achsen in die äußeren Kreuzlöcher eines dünnen schwarzen Balkens.
+
+<a id="step-105"></a>
+
+## 105 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+
+1 × `32449`
+
+![H25 · 105](../../../../../studio/guides/lessons/cad-tracked/robot-arm-105.png)
+
+**EN** · 1. Stack the second thin beam against the first.<br>2. Centre the pair on both axles.
+
+**NB** · 1. Legg den andre tynne bjelken inntil den første.<br>2. Sentrer paret på begge akslene.
+
+**RU** · 1. Прижми вторую тонкую балку к первой.<br>2. Выровняй обе по центру осей.
+
+**DE** · 1. Lege den zweiten dünnen Balken am ersten an.<br>2. Zentriere das Paar auf beiden Achsen.
+
+<a id="step-106"></a>
+
+## 106 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+
+2 × `32140` · 2 × `6558` · 2 × `2780`
+
+![H25 · 106](../../../../../studio/guides/lessons/cad-tracked/robot-arm-106.png)
+
+**EN** · 1. Lay the red elbows side by side with both short arms down.<br>2. Push the long blue ends through from inside, staggered as shown.<br>3. Insert the black pins from outside.
+
+**NB** · 1. Legg de røde vinklene ved siden av hverandre, begge korte armer ned.<br>2. Skyv de lange blå endene gjennom innenfra, forskjøvet som vist.<br>3. Sett inn de svarte pinnene utenfra.
+
+**RU** · 1. Положи красные уголки рядом короткими плечами вниз.<br>2. Изнутри продень длинные синие концы в разные отверстия, как на рисунке.<br>3. Вставь чёрные штифты снаружи.
+
+**DE** · 1. Lege die roten Winkel nebeneinander, beide kurzen Schenkel nach unten.<br>2. Schiebe die langen blauen Enden wie gezeigt versetzt von innen durch.<br>3. Stecke die schwarzen Stifte von außen ein.
+
+<a id="step-107"></a>
+
+## 107 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+
+![H25 · 107](../../../../../studio/guides/lessons/cad-tracked/robot-arm-107.png)
+
+**EN** · 1. Sandwich the thin pair between the elbows, short red arms down.
+
+**NB** · 1. Fest de tynne bjelkene mellom vinklene med de korte røde armene ned.
+
+**RU** · 1. Зажми тонкие балки между уголками короткими красными плечами вниз.
+
+**DE** · 1. Setze die dünnen Balken zwischen die Winkel, kurze rote Schenkel nach unten.
+
+<a id="step-108"></a>
+
+## 108 / 190 · [LEGO 68](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=68)
+
+![H25 · 108](../../../../../studio/guides/lessons/cad-tracked/robot-arm-108.png)
+
+**EN** · 1. Fit the crank to the free end opposite the tan pin.<br>2. Use the end hole for the longer axle.
+
+**NB** · 1. Fest sveiven i den enden av staget som er lengst fra den beige pinnen.<br>2. Bruk endehullet til den lengste akselen.
+
+**RU** · 1. Поставь кривошип на конец напротив бежевого штифта.<br>2. Продень длинную ось в крайнее отверстие.
+
+**DE** · 1. Setze die Kurbel ans Ende gegenüber dem beigen Stift.<br>2. Führe die längere Achse durchs Endloch.
+
+<a id="step-109"></a>
+
+## 109 / 190 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=69)
+
+![H25 · 109](../../../../../studio/guides/lessons/cad-tracked/robot-arm-109.png)
+
+**EN** · 1. Support the lower link horizontally.<br>2. Pass the long axle through the upright above the small gear.
+
+**NB** · 1. Hold det nedre staget vannrett.<br>2. Før den lange akselen gjennom støtten over det lille tannhjulet.
+
+**RU** · 1. Удерживай нижнюю тягу горизонтально.<br>2. Вставь длинную ось в стойку над малой шестернёй.
+
+**DE** · 1. Halte den unteren Lenker waagerecht.<br>2. Schiebe die lange Achse über dem kleinen Zahnrad durch die Stütze.
+
+<a id="step-110"></a>
+
+## 110 / 190 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=69)
+
+1 × `3649`
+
+![H25 · 110](../../../../../studio/guides/lessons/cad-tracked/robot-arm-110.png)
+
+**EN** · 1. Mesh the 40-tooth wheel with the small gear.<br>2. Turn the motor shaft gently to align the teeth.
+
+**NB** · 1. La hjulet med 40 tenner gripe inn i det lille hjulet.<br>2. Drei motorakselen forsiktig til tennene passer.
+
+**RU** · 1. Введи колесо на 40 зубьев в зацепление с малой шестернёй.<br>2. Осторожно поверни ось мотора до совпадения зубьев.
+
+**DE** · 1. Lass das Rad mit 40 Zähnen ins kleine Rad greifen.<br>2. Drehe die Motorachse vorsichtig, bis die Zähne passen.
+
+<a id="step-111"></a>
+
+## 111 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+
+1 × `41239` · 2 × `2780`
+
+![H25 · 111](../../../../../studio/guides/lessons/cad-tracked/robot-arm-111.png)
+
+**EN** · 1. Build the upper link on the table.<br>2. Use the two adjacent holes at the end.
+
+**NB** · 1. Bygg det øvre staget på bordet.<br>2. Bruk de to nabohullene i enden.
+
+**RU** · 1. Собери верхнюю тягу на столе.<br>2. Используй два соседних отверстия с края.
+
+**DE** · 1. Baue den oberen Lenker auf dem Tisch.<br>2. Nimm die beiden benachbarten Löcher am Ende.
+
+<a id="step-112"></a>
+
+## 112 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+
+1 × `32525`
+
+![H25 · 112](../../../../../studio/guides/lessons/cad-tracked/robot-arm-112.png)
+
+**EN** · 1. Overlap the shorter beam by two holes.
+
+**NB** · 1. La den korte bjelken overlappe med to hull.
+
+**RU** · 1. Соедини короткую балку с нахлёстом в два отверстия.
+
+**DE** · 1. Lass den kürzeren Balken um zwei Löcher überlappen.
+
+<a id="step-113"></a>
+
+## 113 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+
+1 × `32556`
+
+![H25 · 113](../../../../../studio/guides/lessons/cad-tracked/robot-arm-113.png)
+
+**EN** · 1. Push the short tan end into the free tip.<br>2. Leave two beam thicknesses inside.
+
+**NB** · 1. Sett den korte beige enden i den frie spissen.<br>2. La to bjelketykkelser stikke inn.
+
+**RU** · 1. Вставь короткий бежевый конец в крайнее отверстие.<br>2. Внутри оставь длину на две балки.
+
+**DE** · 1. Stecke das kurze beige Ende in die freie Spitze.<br>2. Lass den Stift innen zwei Balkenstärken überstehen.
+
+<a id="step-114"></a>
+
+## 114 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+
+1 × `60483` · 1 × `4519` · 1 × `6558`
+
+![H25 · 114](../../../../../studio/guides/lessons/cad-tracked/robot-arm-114.png)
+
+**EN** · 1. Centre the axle and pin in the black block, axle in the cross.
+
+**NB** · 1. Sentrer akselen og pinnen i den svarte klossen med akselen i krysset.
+
+**RU** · 1. Отцентруй ось и штифт в чёрном блоке, вставив ось в крестовое гнездо.
+
+**DE** · 1. Zentriere Achse und Stift im schwarzen Block, die Achse im Kreuzloch.
+
+<a id="step-115"></a>
+
+## 115 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+
+![H25 · 115](../../../../../studio/guides/lessons/cad-tracked/robot-arm-115.png)
+
+**EN** · 1. Fit the block next to the overlap, blue pin closest to it.
+
+**NB** · 1. Sett klossen ved overlappingen med den blå pinnen nærmest.
+
+**RU** · 1. Поставь блок рядом с нахлёстом, синим штифтом к нему.
+
+**DE** · 1. Befestige den Block neben der Überlappung, blauer Stift zur Überlappung.
+
+<a id="step-116"></a>
+
+## 116 / 190 · [LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=71)
+
+![H25 · 116](../../../../../studio/guides/lessons/cad-tracked/robot-arm-116.png)
+
+**EN** · 1. Tilt the free end up about 20° to clear the white bend.<br>2. Slide the link onto the top axle.<br>3. Lower it parallel to the lower link.
+
+**NB** · 1. Løft den frie enden omtrent 20° over den hvite knekken.<br>2. Skyv staget inn på den øverste akselen.<br>3. Senk det parallelt med det nedre staget.
+
+**RU** · 1. Приподними свободный конец примерно на 20°, чтобы обойти белый изгиб.<br>2. Надень тягу на верхнюю ось.<br>3. Опусти её параллельно нижней тяге.
+
+**DE** · 1. Hebe das freie Ende etwa 20° über den weißen Knick.<br>2. Schiebe den Lenker auf die obere Achse.<br>3. Senke ihn parallel zum unteren Lenker ab.
+
+<a id="step-117"></a>
+
+## 117 / 190 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=72)
+
+1 × `32034` · 1 × `4519`
+
+![H25 · 117](../../../../../studio/guides/lessons/cad-tracked/robot-arm-117.png)
+
+**EN** · 1. Insert the 3L axle one beam thickness into the black connector, leaving 2L outside.
+
+**NB** · 1. Skyv 3L-akselen én bjelketykkelse inn i den svarte koblingen, med 2L utenfor.
+
+**RU** · 1. Вставь ось 3L в чёрный соединитель на толщину одной балки, оставив снаружи 2L.
+
+**DE** · 1. Stecke die 3L-Achse eine Balkenstärke in den schwarzen Verbinder, sodass 2L herausragen.
+
+<a id="step-118"></a>
+
+## 118 / 190 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=72)
+
+![H25 · 118](../../../../../studio/guides/lessons/cad-tracked/robot-arm-118.png)
+
+**EN** · 1. Fit the connector on the upper axle without pinching the pivot.<br>2. Ask an adult to prop the level lower beam as shown.<br>3. Slip the soft spacer above the stand, between holes 3 and 4 from the free end.
+
+**NB** · 1. Fest koblingen på øvre aksel uten å klemme leddet.<br>2. Be en voksen støtte den vannrette nedre bjelken som vist.<br>3. Legg mellomlegget over støtten mellom hull 3 og 4 fra den frie enden.
+
+**RU** · 1. Надень соединитель на верхнюю ось, не зажимая шарнир.<br>2. Попроси взрослого подпереть нижнюю балку горизонтально, как на рисунке.<br>3. Вставь мягкую прокладку над опорой между отверстиями 3 и 4 от свободного конца.
+
+**DE** · 1. Setze den Verbinder auf die obere Achse, ohne das Gelenk zu klemmen.<br>2. Bitte einen Erwachsenen, den unteren Balken wie gezeigt waagerecht abzustützen.<br>3. Schiebe die weiche Einlage über die Stütze zwischen Loch 3 und 4 ab dem freien Ende.
+
+<a id="step-119"></a>
+
+## 119 / 190 · [LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=73)
+
+1 × `32184` · 1 × `32073`
+
+![H25 · 119](../../../../../studio/guides/lessons/cad-tracked/robot-arm-119.png)
+
+**EN** · 1. Build the wrist on the table.<br>2. Start a 5L axle flush with the outside of the black block.
+
+**NB** · 1. Bygg håndleddet på bordet.<br>2. Sett en 5L-aksel i flukt med utsiden av den svarte klossen.
+
+**RU** · 1. Собери запястье на столе.<br>2. Вставь ось 5L заподлицо с наружной гранью чёрного блока.
+
+**DE** · 1. Baue das Handgelenk auf dem Tisch.<br>2. Setze eine 5L-Achse außen bündig in den schwarzen Block ein.
+
+<a id="step-120"></a>
+
+## 120 / 190 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
+
+1 × `6536`
+
+![H25 · 120](../../../../../studio/guides/lessons/cad-tracked/robot-arm-120.png)
+
+**EN** · 1. Slide on the grey connector with its round hole below the axle.
+
+**NB** · 1. Skyv på den grå koblingen med det runde hullet under akselen.
+
+**RU** · 1. Надень серый соединитель круглым отверстием под осью.
+
+**DE** · 1. Schiebe den grauen Verbinder mit dem runden Loch unter der Achse auf.
+
+<a id="step-121"></a>
+
+## 121 / 190 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
+
+1 × `40490`
+
+![H25 · 121](../../../../../studio/guides/lessons/cad-tracked/robot-arm-121.png)
+
+**EN** · 1. Stand the 9-hole beam upright on the axle.
+
+**NB** · 1. Sett bjelken med 9 hull loddrett på akselen.
+
+**RU** · 1. Поставь балку на 9 отверстий вертикально на ось.
+
+**DE** · 1. Stelle den Balken mit 9 Löchern senkrecht auf die Achse.
+
+<a id="step-122"></a>
+
+## 122 / 190 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
+
+1 × `6536`
+
+![H25 · 122](../../../../../studio/guides/lessons/cad-tracked/robot-arm-122.png)
+
+**EN** · 1. Slide on the grey connector with its round hole below the axle.
+
+**NB** · 1. Skyv på den grå koblingen med det runde hullet under akselen.
+
+**RU** · 1. Надень серый соединитель круглым отверстием под осью.
+
+**DE** · 1. Schiebe den grauen Verbinder mit dem runden Loch unter der Achse auf.
+
+<a id="step-123"></a>
+
+## 123 / 190 · [LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=75)
+
+1 × `32184`
+
+![H25 · 123](../../../../../studio/guides/lessons/cad-tracked/robot-arm-123.png)
+
+**EN** · 1. Fit the second black block with both top holes aligned.
+
+**NB** · 1. Fest den andre svarte klossen med de øverste hullene på linje.
+
+**RU** · 1. Надень второй чёрный блок, совместив верхние отверстия.
+
+**DE** · 1. Setze den zweiten schwarzen Block so auf, dass die oberen Löcher fluchten.
+
+<a id="step-124"></a>
+
+## 124 / 190 · [LEGO 76](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=76)
+
+2 × `2780`
+
+![H25 · 124](../../../../../studio/guides/lessons/cad-tracked/robot-arm-124.png)
+
+**EN** · 1. Push the black pins into the lower grey holes.
+
+**NB** · 1. Skyv de svarte pinnene inn i de nedre grå hullene.
+
+**RU** · 1. Вставь чёрные штифты в нижние серые отверстия.
+
+**DE** · 1. Stecke die schwarzen Stifte in die unteren grauen Löcher.
+
+<a id="step-125"></a>
+
+## 125 / 190 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
+
+1 × `99773` · 2 × `4519`
+
+![H25 · 125](../../../../../studio/guides/lessons/cad-tracked/robot-arm-125.png)
+
+**EN** · 1. Build the triangle on the table with the point down.<br>2. Set both axles flush at the back.
+
+**NB** · 1. Bygg trekanten på bordet med spissen ned.<br>2. Sett begge akslene i flukt med baksiden.
+
+**RU** · 1. Собери на столе треугольник остриём вниз.<br>2. Поставь обе оси заподлицо с задней стороной.
+
+**DE** · 1. Baue das Dreieck auf dem Tisch mit der Spitze nach unten.<br>2. Setze beide Achsen hinten bündig ein.
+
+<a id="step-126"></a>
+
+## 126 / 190 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
+
+2 × `32123a`
+
+![H25 · 126](../../../../../studio/guides/lessons/cad-tracked/robot-arm-126.png)
+
+**EN** · 1. Push the yellow half bushes up against the triangle.
+
+**NB** · 1. Skyv de gule halvbøssingene inntil trekanten.
+
+**RU** · 1. Сдвинь жёлтые полувтулки до треугольника.
+
+**DE** · 1. Schiebe die gelben Halbbuchsen bis zum Dreieck.
+
+<a id="step-127"></a>
+
+## 127 / 190 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
+
+![H25 · 127](../../../../../studio/guides/lessons/cad-tracked/robot-arm-127.png)
+
+**EN** · 1. Press the triangle onto both pins with the axles pointing out.
+
+**NB** · 1. Trykk trekanten på begge pinnene med akslene utover.
+
+**RU** · 1. Надень треугольник на оба штифта осями наружу.
+
+**DE** · 1. Drücke das Dreieck auf beide Stifte mit den Achsen nach außen.
+
+<a id="step-128"></a>
+
+## 128 / 190 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
+
+1 × `32073` · 1 × `3648b`
+
+![H25 · 128](../../../../../studio/guides/lessons/cad-tracked/robot-arm-128.png)
+
+**EN** · 1. Seat the 24-tooth wheel flush with one end of the axle.
+
+**NB** · 1. Sett hjulet med 24 tenner i flukt med den ene akselenden.
+
+**RU** · 1. Надень колесо на 24 зуба заподлицо с концом оси.
+
+**DE** · 1. Setze das Rad mit 24 Zähnen bündig auf ein Achsende.
+
+<a id="step-129"></a>
+
+## 129 / 190 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
+
+![H25 · 129](../../../../../studio/guides/lessons/cad-tracked/robot-arm-129.png)
+
+**EN** · 1. Feed the axle through the bottom hole from the side opposite the yellow bushes.<br>2. Leave room for the next wheel as shown.
+
+**NB** · 1. Før akselen gjennom nederste hull fra motsatt side av de gule bøssingene.<br>2. La det være plass til neste hjul som vist.
+
+**RU** · 1. Продень ось в нижнее отверстие со стороны без жёлтых втулок.<br>2. Оставь место для следующей шестерни, как на рисунке.
+
+**DE** · 1. Führe die Achse von der Seite ohne gelbe Buchsen durch das unterste Loch.<br>2. Lass wie gezeigt Platz für das nächste Zahnrad.
+
+<a id="step-130"></a>
+
+## 130 / 190 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
+
+1 × `6589`
+
+![H25 · 130](../../../../../studio/guides/lessons/cad-tracked/robot-arm-130.png)
+
+**EN** · 1. Slide the tan bevel gear up to the triangle with the teeth facing out.
+
+**NB** · 1. Skyv det beige koniske tannhjulet mot trekanten med tennene ut.
+
+**RU** · 1. Надень бежевую коническую шестерню зубьями наружу до треугольника.
+
+**DE** · 1. Schiebe das beige Kegelrad bis zum Dreieck, Zähne nach außen.
+
+<a id="step-131"></a>
+
+## 131 / 190 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
+
+1 × `32523` · 2 × `2780`
+
+![H25 · 131](../../../../../studio/guides/lessons/cad-tracked/robot-arm-131.png)
+
+**EN** · 1. Build the motor mount on the table, leaving the green centre hole open.
+
+**NB** · 1. Bygg motorfestet på bordet med det grønne midthullet åpent.
+
+**RU** · 1. Собери крепление мотора на столе, оставив среднее отверстие зелёной балки свободным.
+
+**DE** · 1. Baue die Motorhalterung auf dem Tisch und lass das grüne Mittelloch frei.
+
+<a id="step-132"></a>
+
+## 132 / 190 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
+
+1 × `99455`
+
+![H25 · 132](../../../../../studio/guides/lessons/cad-tracked/robot-arm-132.png)
+
+**EN** · 1. Stand the medium motor for A with its cable socket up.
+
+**NB** · 1. Sett den mellomstore motoren til A med kabelkontakten opp.
+
+**RU** · 1. Поставь средний мотор A разъёмом вверх.
+
+**DE** · 1. Stelle den mittleren Motor für A mit der Kabelbuchse nach oben auf.
+
+<a id="step-133"></a>
+
+## 133 / 190 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
+
+![H25 · 133](../../../../../studio/guides/lessons/cad-tracked/robot-arm-133.png)
+
+**EN** · 1. Press the green beam across the motor output.
+
+**NB** · 1. Trykk den grønne bjelken på tvers over motorutgangen.
+
+**RU** · 1. Закрепи зелёную балку поперёк выхода мотора.
+
+**DE** · 1. Drücke den grünen Balken quer über den Motorabtrieb.
+
+<a id="step-134"></a>
+
+## 134 / 190 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=80)
+
+1 × `4519`
+
+![H25 · 134](../../../../../studio/guides/lessons/cad-tracked/robot-arm-134.png)
+
+**EN** · 1. Push the axle through the round hole into the motor until one beam thickness remains outside.
+
+**NB** · 1. Før akselen gjennom det runde hullet og inn i motoren til én bjelketykkelse står igjen.
+
+**RU** · 1. Вставь ось через круглое отверстие в мотор, оставив снаружи длину на одну балку.
+
+**DE** · 1. Schiebe die Achse durchs runde Loch in den Motor, bis eine Balkenstärke herausragt.
+
+<a id="step-135"></a>
+
+## 135 / 190 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=80)
+
+1 × `32270`
+
+![H25 · 135](../../../../../studio/guides/lessons/cad-tracked/robot-arm-135.png)
+
+**EN** · 1. Fit the black 12-tooth gear and check it turns clear of the beam.
+
+**NB** · 1. Sett på det svarte hjulet med 12 tenner og sjekk at det går fritt fra bjelken.
+
+**RU** · 1. Надень чёрную шестерню на 12 зубьев и проверь, что она не трёт балку.
+
+**DE** · 1. Setze das schwarze Rad mit 12 Zähnen auf und prüfe den freien Lauf am Balken.
+
+<a id="step-136"></a>
+
+## 136 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+1 × `32316` · 2 × `6558`
+
+![H25 · 136](../../../../../studio/guides/lessons/cad-tracked/robot-arm-136.png)
+
+**EN** · 1. Build a side bracket on the table.<br>2. Push both long blue pins halfway through the upper holes.
+
+**NB** · 1. Bygg en sidebrakett på bordet.<br>2. Sentrer de lange blå pinnene i de øvre hullene.
+
+**RU** · 1. Собери боковой кронштейн на столе.<br>2. Отцентруй длинные синие штифты в верхних отверстиях.
+
+**DE** · 1. Baue einen Seitenhalter auf dem Tisch.<br>2. Zentriere beide langen blauen Stifte in den oberen Löchern.
+
+<a id="step-137"></a>
+
+## 137 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+2 × `42003`
+
+![H25 · 137](../../../../../studio/guides/lessons/cad-tracked/robot-arm-137.png)
+
+**EN** · 1. Fit a dark grey block on each face, cross holes down.
+
+**NB** · 1. Sett en mørkegrå kloss på hver side med krysshullene ned.
+
+**RU** · 1. Поставь с обеих сторон по тёмно-серому блоку крестовыми отверстиями вниз.
+
+**DE** · 1. Stecke auf jede Seite einen dunkelgrauen Block, Kreuzlöcher nach unten.
+
+<a id="step-138"></a>
+
+## 138 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+2 × `43093`
+
+![H25 · 138](../../../../../studio/guides/lessons/cad-tracked/robot-arm-138.png)
+
+**EN** · 1. Insert the short blue pins’ cross-shaped ends, round ends towards the motor.
+
+**NB** · 1. Sett inn de korte blå akselendene med de runde endene mot motoren.
+
+**RU** · 1. Вставь короткие синие крестообразные концы, круглые направь к мотору.
+
+**DE** · 1. Stecke die kurzen blauen Achsenden ein, die runden Enden zeigen zum Motor.
+
+<a id="step-139"></a>
+
+## 139 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+![H25 · 139](../../../../../studio/guides/lessons/cad-tracked/robot-arm-139.png)
+
+**EN** · 1. Press both round ends into the motor side.
+
+**NB** · 1. Trykk begge runde ender inn i motorsiden.
+
+**RU** · 1. Вставь оба круглых конца в боковую стенку мотора.
+
+**DE** · 1. Drücke beide runden Enden seitlich in den Motor.
+
+<a id="step-140"></a>
+
+## 140 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+1 × `32316` · 2 × `6558`
+
+![H25 · 140](../../../../../studio/guides/lessons/cad-tracked/robot-arm-140.png)
+
+**EN** · 1. Repeat step 136 for the other side.
+
+**NB** · 1. Gjenta trinn 136 for den andre siden.
+
+**RU** · 1. Повтори шаг 136 для другой стороны.
+
+**DE** · 1. Wiederhole Schritt 136 für die andere Seite.
+
+<a id="step-141"></a>
+
+## 141 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+2 × `42003`
+
+![H25 · 141](../../../../../studio/guides/lessons/cad-tracked/robot-arm-141.png)
+
+**EN** · 1. Fit a dark grey block on each face, cross holes down.
+
+**NB** · 1. Sett en mørkegrå kloss på hver side med krysshullene ned.
+
+**RU** · 1. Поставь с обеих сторон по тёмно-серому блоку крестовыми отверстиями вниз.
+
+**DE** · 1. Stecke auf jede Seite einen dunkelgrauen Block, Kreuzlöcher nach unten.
+
+<a id="step-142"></a>
+
+## 142 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+2 × `43093`
+
+![H25 · 142](../../../../../studio/guides/lessons/cad-tracked/robot-arm-142.png)
+
+**EN** · 1. Insert the short blue pins’ cross-shaped ends, round ends towards the motor.
+
+**NB** · 1. Sett inn de korte blå akselendene med de runde endene mot motoren.
+
+**RU** · 1. Вставь короткие синие крестообразные концы, круглые направь к мотору.
+
+**DE** · 1. Stecke die kurzen blauen Achsenden ein, die runden Enden zeigen zum Motor.
+
+<a id="step-143"></a>
+
+## 143 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+
+![H25 · 143](../../../../../studio/guides/lessons/cad-tracked/robot-arm-143.png)
+
+**EN** · 1. Fit the second bracket with both beams level.
+
+**NB** · 1. Fest den andre braketten med begge bjelkene i samme høyde.
+
+**RU** · 1. Установи второй кронштейн так, чтобы балки были на одной высоте.
+
+**DE** · 1. Befestige den zweiten Halter mit beiden Balken auf gleicher Höhe.
+
+<a id="step-144"></a>
+
+## 144 / 190 · [LEGO 82](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=82)
+
+![H25 · 144](../../../../../studio/guides/lessons/cad-tracked/robot-arm-144.png)
+
+**EN** · 1. Slide the brackets over the two top axles.<br>2. Mesh the black gear with the tan bevel gear.
+
+**NB** · 1. Skyv brakettene på de to øverste akslene.<br>2. La det svarte hjulet gripe inn i det beige koniske hjulet.
+
+**RU** · 1. Надень кронштейны на две верхние оси.<br>2. Введи чёрную шестерню в зацепление с бежевой конической.
+
+**DE** · 1. Schiebe die Halter über die beiden oberen Achsen.<br>2. Lass das schwarze Zahnrad ins beige Kegelrad greifen.
+
+<a id="step-145"></a>
+
+## 145 / 190 · [LEGO 83](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=83)
+
+1 × `32073`
+
+![H25 · 145](../../../../../studio/guides/lessons/cad-tracked/robot-arm-145.png)
+
+**EN** · 1. Pass the 5L axle through both blocks, motor tabs and the upright.<br>2. Set both ends flush.
+
+**NB** · 1. Før 5L-akselen gjennom begge klossene, motorfestene og den loddrette bjelken.<br>2. Sett begge ender i flukt.
+
+**RU** · 1. Продень ось 5L через оба блока, ушки мотора и стойку.<br>2. Выровняй торцы заподлицо.
+
+**DE** · 1. Führe die 5L-Achse durch beide Blöcke, Motorlaschen und den senkrechten Balken.<br>2. Setze beide Enden bündig.
+
+<a id="step-146"></a>
+
+## 146 / 190 · [LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=84)
+
+2 × `32123a`
+
+![H25 · 146](../../../../../studio/guides/lessons/cad-tracked/robot-arm-146.png)
+
+**EN** · 1. Slide a yellow half bush against each side bracket.
+
+**NB** · 1. Skyv en gul halvbøssing mot hver sidebrakett.
+
+**RU** · 1. Прижми по жёлтой полувтулке к каждому кронштейну.
+
+**DE** · 1. Schiebe je eine gelbe Halbbuchse an die Seitenhalter.
+
+<a id="step-147"></a>
+
+## 147 / 190 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=85)
+
+1 × `99773`
+
+![H25 · 147](../../../../../studio/guides/lessons/cad-tracked/robot-arm-147.png)
+
+**EN** · 1. Fit the outer triangle over all three axles, point down.
+
+**NB** · 1. Tre den ytre trekanten på alle tre akslene med spissen ned.
+
+**RU** · 1. Надень внешний треугольник на все три оси остриём вниз.
+
+**DE** · 1. Setze das äußere Dreieck mit der Spitze nach unten auf alle drei Achsen.
+
+<a id="step-148"></a>
+
+## 148 / 190 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
+
+2 × `32073` · 2 × `3713`
+
+![H25 · 148](../../../../../studio/guides/lessons/cad-tracked/robot-arm-148.png)
+
+**EN** · 1. Build two hinges on the table.<br>2. Leave one beam thickness outside each bush.
+
+**NB** · 1. Bygg to hengsler på bordet.<br>2. La én bjelketykkelse stå utenfor hver bøssing.
+
+**RU** · 1. Собери два шарнира на столе.<br>2. Выпусти ось из каждой втулки на толщину балки.
+
+**DE** · 1. Baue zwei Gelenke auf dem Tisch.<br>2. Lass an jeder Buchse außen eine Balkenstärke frei.
+
+<a id="step-149"></a>
+
+## 149 / 190 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
+
+![H25 · 149](../../../../../studio/guides/lessons/cad-tracked/robot-arm-149.png)
+
+**EN** · 1. Push the longer ends through the lowest holes of the side beams.
+
+**NB** · 1. Før de lengste endene gjennom de nederste hullene i sidebjelkene.
+
+**RU** · 1. Вставь длинные концы в самые нижние отверстия боковых балок.
+
+**DE** · 1. Schiebe die längeren Enden durch die untersten Löcher der Seitenbalken.
+
+<a id="step-150"></a>
+
+## 150 / 190 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
+
+2 × `3713`
+
+![H25 · 150](../../../../../studio/guides/lessons/cad-tracked/robot-arm-150.png)
+
+**EN** · 1. Fit the bushes from behind, leaving both hinges free to turn.
+
+**NB** · 1. Sett på bøssingene bakfra slik at begge hengslene kan dreie fritt.
+
+**RU** · 1. Надень втулки сзади, сохранив свободное вращение шарниров.
+
+**DE** · 1. Schiebe die Buchsen von hinten auf und lass beide Gelenke frei beweglich.
+
+<a id="step-151"></a>
+
+## 151 / 190 · [LEGO 87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=87)
+
+1 × `3648b`
+
+![H25 · 151](../../../../../studio/guides/lessons/cad-tracked/robot-arm-151.png)
+
+**EN** · 1. Set the outer 24-tooth wheel flush with the axle end.<br>2. Match its hole pattern to the inner wheel.
+
+**NB** · 1. Sett det ytre hjulet med 24 tenner i flukt med akselenden.<br>2. Rett inn hullene etter det indre hjulet.
+
+**RU** · 1. Надень внешнее колесо на 24 зуба заподлицо с концом оси.<br>2. Совмести отверстия с отверстиями внутреннего колеса.
+
+**DE** · 1. Setze das äußere Rad mit 24 Zähnen bündig auf das Achsende.<br>2. Richte die Löcher wie beim inneren Rad aus.
+
+<a id="step-152"></a>
+
+## 152 / 190 · [LEGO 88](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=88)
+
+2 × `3673`
+
+![H25 · 152](../../../../../studio/guides/lessons/cad-tracked/robot-arm-152.png)
+
+**EN** · 1. Keep motor A and the wrist attached in all close-ups.<br>2. Turn the outer wheel until two opposite holes are level.<br>3. Insert the smooth grey pins in this pair.
+
+**NB** · 1. La motor A og håndleddet sitte på i alle nærbilder.<br>2. Drei det ytre hjulet til to motstående hull står vannrett.<br>3. Sett de glatte grå pinnene i disse to hullene.
+
+**RU** · 1. Во всех крупных планах мотор A и запястье остаются на месте.<br>2. Поверни внешнюю шестерню так, чтобы два противоположных отверстия были на одной высоте.<br>3. Вставь в них гладкие серые штифты.
+
+**DE** · 1. Lass Motor A und das Handgelenk bei allen Nahansichten montiert.<br>2. Drehe das äußere Rad, bis zwei gegenüberliegende Löcher auf gleicher Höhe sind.<br>3. Stecke die glatten grauen Stifte in diese beiden Löcher.
+
+<a id="step-153"></a>
+
+## 153 / 190 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=89)
+
+2 × `32348`
+
+![H25 · 153](../../../../../studio/guides/lessons/cad-tracked/robot-arm-153.png)
+
+**EN** · 1. Fit both fingers with tips down and the bends facing outwards.
+
+**NB** · 1. Fest begge fingrene med spissene ned og bøyene utover.
+
+**RU** · 1. Поставь оба пальца концами вниз, изгибами наружу.
+
+**DE** · 1. Stecke beide Finger mit den Spitzen nach unten und den Knicken nach außen auf.
+
+<a id="step-154"></a>
+
+## 154 / 190 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=89)
+
+2 × `3673`
+
+![H25 · 154](../../../../../studio/guides/lessons/cad-tracked/robot-arm-154.png)
+
+**EN** · 1. Insert a smooth grey pin next to each hinge, towards the bend.
+
+**NB** · 1. Sett en glatt grå pinne ved hvert hengsel mot bøyen.
+
+**RU** · 1. Вставь гладкий серый штифт рядом с каждым шарниром в сторону изгиба.
+
+**DE** · 1. Stecke neben jedem Gelenk einen glatten grauen Stift in Richtung Knick ein.
+
+<a id="step-155"></a>
+
+## 155 / 190 · [LEGO 90](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=90)
+
+2 × `32523`
+
+![H25 · 155](../../../../../studio/guides/lessons/cad-tracked/robot-arm-155.png)
+
+**EN** · 1. Bridge each pin pair with a red link.<br>2. Keep the middle holes empty.
+
+**NB** · 1. Forbind hvert pinnepar med et rødt stag.<br>2. La midthullene stå tomme.
+
+**RU** · 1. Соедини каждую пару штифтов красной тягой.<br>2. Оставь средние отверстия пустыми.
+
+**DE** · 1. Verbinde jedes Stiftpaar mit einem roten Lenker.<br>2. Lass die mittleren Löcher frei.
+
+<a id="step-156"></a>
+
+## 156 / 190 · [LEGO 91](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=91)
+
+2 × `3673`
+
+![H25 · 156](../../../../../studio/guides/lessons/cad-tracked/robot-arm-156.png)
+
+**EN** · 1. Turn the whole gripper around, leaving the first fingers and links on the far side.<br>2. Fit pins in the same horizontal pair of holes on the inner wheel.
+
+**NB** · 1. Snu hele kloen med de første fingrene og leddene på baksiden.<br>2. Sett pinner i samme vannrette hullpar på det indre hjulet.
+
+**RU** · 1. Разверни весь захват, оставив первые пальцы и тяги с обратной стороны.<br>2. Вставь штифты в такую же горизонтальную пару отверстий внутреннего колеса.
+
+**DE** · 1. Drehe den Greifer mit montierten Fingern und Laschen auf die andere Seite.<br>2. Bestücke dasselbe waagerechte Lochpaar am inneren Rad.
+
+<a id="step-157"></a>
+
+## 157 / 190 · [LEGO 92](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=92)
+
+2 × `32348`
+
+![H25 · 157](../../../../../studio/guides/lessons/cad-tracked/robot-arm-157.png)
+
+**EN** · 1. Align the inner fingers with the outer fingers on the same shafts.
+
+**NB** · 1. Rett inn de indre fingrene etter de ytre på samme aksler.
+
+**RU** · 1. Совмести внутренние пальцы с внешними на тех же осях.
+
+**DE** · 1. Richte die inneren Finger an den äußeren auf denselben Achsen aus.
+
+<a id="step-158"></a>
+
+## 158 / 190 · [LEGO 92](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=92)
+
+2 × `3673`
+
+![H25 · 158](../../../../../studio/guides/lessons/cad-tracked/robot-arm-158.png)
+
+**EN** · 1. Insert a smooth grey pin next to each hinge, towards the bend.
+
+**NB** · 1. Sett en glatt grå pinne ved hvert hengsel mot bøyen.
+
+**RU** · 1. Вставь гладкий серый штифт рядом с каждым шарниром в сторону изгиба.
+
+**DE** · 1. Stecke neben jedem Gelenk einen glatten grauen Stift in Richtung Knick ein.
+
+<a id="step-159"></a>
+
+## 159 / 190 · [LEGO 93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=93)
+
+2 × `32523`
+
+![H25 · 159](../../../../../studio/guides/lessons/cad-tracked/robot-arm-159.png)
+
+**EN** · 1. Fit both red links.<br>2. Check that both crank pin pairs stay horizontal with the jaws open.
+
+**NB** · 1. Fest begge røde stag.<br>2. Sjekk at begge pinneparene på hjulene står vannrett med åpen klo.
+
+**RU** · 1. Установи обе красные тяги.<br>2. При открытом захвате обе пары штифтов на колёсах должны быть горизонтальны.
+
+**DE** · 1. Setze beide roten Lenker auf.<br>2. Prüfe bei offenem Greifer die waagerechte Lage beider Kurbelstiftpaare.
+
+<a id="step-160"></a>
+
+## 160 / 190 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=94)
+
+![H25 · 160](../../../../../studio/guides/lessons/cad-tracked/robot-arm-160.png)
+
+**EN** · 1. Have a helper hold motor A upright by its case through step 169.<br>2. Count holes 1 and 4 from the top of the 9-hole beam.<br>3. Slide both holes onto the tan pins together.
+
+**NB** · 1. La en hjelper holde A loddrett i motorhuset til og med trinn 169.<br>2. Finn hull 1 og 4 fra toppen av bjelken med 9 hull.<br>3. Skyv begge hullene inn på de lysebrune pinnene samtidig.
+
+**RU** · 1. Пусть помощник держит A вертикально за корпус до конца шага 169.<br>2. Найди отверстия 1 и 4 сверху на балке с 9 отверстиями.<br>3. Одновременно надень оба отверстия на бежевые штифты.
+
+**DE** · 1. Ein Helfer hält A bis einschließlich Schritt 169 am Gehäuse aufrecht.<br>2. Suche Loch 1 und 4 von oben am Balken mit 9 Löchern.<br>3. Schiebe beide Löcher gleichzeitig auf die beigen Stifte.
+
+<a id="step-161"></a>
+
+## 161 / 190 · [LEGO 95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=95)
+
+50 cm → **A**
+
+![H25 · 161](../../../../../studio/guides/lessons/cad-tracked/robot-arm-161.png)
+
+**EN** · 1. Connect the gripper motor to A with the 50 cm lead.<br>2. Arch the slack high outside the wrist, above the other leads.<br>3. Fitted leads are grey. Keep the loop off links and gears.
+
+**NB** · 1. Koble klomotoren til A med 50 cm-kabelen.<br>2. Legg slakken i en høy bue utenfor håndleddet, over de andre kablene.<br>3. Tilkoblede kabler er grå. Hold buen unna armer og tannhjul.
+
+**RU** · 1. Подключи мотор захвата к A кабелем 50 см.<br>2. Уложи запас кабеля высокой дугой снаружи запястья над остальными проводами.<br>3. Серым показаны подключённые кабели. Держи петлю вдали от тяг и шестерён.
+
+**DE** · 1. Verbinde den Greifermotor über das 50-cm-Kabel mit A.<br>2. Lege den freien Bogen hoch außen am Handgelenk über die anderen Kabel.<br>3. Angeschlossene Kabel sind grau. Halte die Schlaufe von Hebeln und Zahnrädern fern.
+
+<a id="step-162"></a>
+
+## 162 / 190 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
+
+1 × `41239` · 2 × `2780`
+
+![H25 · 162](../../../../../studio/guides/lessons/cad-tracked/robot-arm-162.png)
+
+**EN** · 1. Build the opposite lower link on the table.<br>2. Mirror the pin pattern from step 99.
+
+**NB** · 1. Bygg det andre nedre staget på bordet.<br>2. Speilvend pinnemønsteret fra trinn 99.
+
+**RU** · 1. Собери вторую нижнюю тягу на столе.<br>2. Повтори зеркально расположение штифтов из шага 99.
+
+**DE** · 1. Baue den gegenüberliegenden unteren Lenker auf dem Tisch.<br>2. Spiegle die Stiftanordnung aus Schritt 99.
+
+<a id="step-163"></a>
+
+## 163 / 190 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
+
+1 × `41239`
+
+![H25 · 163](../../../../../studio/guides/lessons/cad-tracked/robot-arm-163.png)
+
+**EN** · 1. Overlap the beams by four holes.
+
+**NB** · 1. Legg bjelkene med fire hull overlapp.
+
+**RU** · 1. Соедини балки с нахлёстом в четыре отверстия.
+
+**DE** · 1. Lass die Balken um vier Löcher überlappen.
+
+<a id="step-164"></a>
+
+## 164 / 190 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
+
+![H25 · 164](../../../../../studio/guides/lessons/cad-tracked/robot-arm-164.png)
+
+**EN** · 1. Support motor A while aligning the wrist pin and both blue brace pins.<br>2. Line up the four ends at the crank.<br>3. Press evenly along the link.
+
+**NB** · 1. Støtt motor A mens du retter inn håndleddspinnen og begge blå pinner i staget.<br>2. Rett inn de fire endene ved sveiven.<br>3. Trykk jevnt langs hele staget.
+
+**RU** · 1. Придерживая мотор A, совмести отверстия со штифтом запястья и двумя синими штифтами распорки.<br>2. Совмести четыре конца у кривошипа с отверстиями.<br>3. Нажимай равномерно по всей тяге.
+
+**DE** · 1. Stütze Motor A und richte den Lenker am Handgelenkstift und beiden blauen Stiften aus.<br>2. Richte die vier Enden an der Kurbel aus.<br>3. Drücke den Lenker gleichmäßig an.
+
+<a id="step-165"></a>
+
+## 165 / 190 · [LEGO 97](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=97)
+
+1 × `32525` · 2 × `2780`
+
+![H25 · 165](../../../../../studio/guides/lessons/cad-tracked/robot-arm-165.png)
+
+**EN** · 1. Keep holding A while the beams rest on the stand.<br>2. Build the sensor link on the table.<br>3. Insert the two black pins in adjacent end holes of the shorter beam.
+
+**NB** · 1. Hold fortsatt A mens bjelkene hviler på støtten.<br>2. Bygg sensorstaget på bordet.<br>3. Sett de svarte pinnene i to nabohull ved enden av den korte bjelken.
+
+**RU** · 1. Пусть помощник держит A, пока балки лежат на опоре.<br>2. Собери тягу датчика на столе.<br>3. Вставь чёрные штифты в два соседних отверстия на конце короткой балки.
+
+**DE** · 1. Der Helfer hält A weiter fest, während die Balken auf der Stütze ruhen.<br>2. Baue den Sensorlenker auf dem Tisch.<br>3. Setze die schwarzen Stifte in die beiden benachbarten Endlöcher des kürzeren Balkens.
+
+<a id="step-166"></a>
+
+## 166 / 190 · [LEGO 98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=98)
+
+1 × `41239`
+
+![H25 · 166](../../../../../studio/guides/lessons/cad-tracked/robot-arm-166.png)
+
+**EN** · 1. Overlap by two holes with the longer beam on the outside.
+
+**NB** · 1. Bruk to hull til overlapping med den lengste bjelken ytterst.
+
+**RU** · 1. Соедини с нахлёстом в два отверстия, длинной балкой наружу.
+
+**DE** · 1. Lass zwei Löcher überlappen, der längere Balken liegt außen.
+
+<a id="step-167"></a>
+
+## 167 / 190 · [LEGO 99](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=99)
+
+1 × `48989`
+
+![H25 · 167](../../../../../studio/guides/lessons/cad-tracked/robot-arm-167.png)
+
+**EN** · 1. Fit the grey connector inside the longer beam with the free pegs inwards.
+
+**NB** · 1. Fest den grå koblingen på innsiden av den lange bjelken med de frie tappene innover.
+
+**RU** · 1. Закрепи серый соединитель на внутренней стороне длинной балки свободными штифтами внутрь.
+
+**DE** · 1. Setze den grauen Verbinder innen an den längeren Balken mit den freien Zapfen nach innen.
+
+<a id="step-168"></a>
+
+## 168 / 190 · [LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=100)
+
+1 × `95650`
+
+![H25 · 168](../../../../../studio/guides/lessons/cad-tracked/robot-arm-168.png)
+
+**EN** · 1. Fit the colour sensor with its lenses towards the wrist and its socket towards the gears.
+
+**NB** · 1. Sett på fargesensoren med linsene mot håndleddet og kontakten mot tannhjulene.
+
+**RU** · 1. Установи датчик цвета линзами к запястью и разъёмом к шестерням.
+
+**DE** · 1. Setze den Farbsensor mit den Linsen zum Handgelenk und der Buchse zum Getriebe ein.
+
+<a id="step-169"></a>
+
+## 169 / 190 · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+
+![H25 · 169](../../../../../studio/guides/lessons/cad-tracked/robot-arm-169.png)
+
+**EN** · 1. Fit the upper link over both pivots and the black block’s pins.<br>2. The lenses face just above the white tip from step 103.<br>3. Let go of A only if the wrist stays upright on the supported links.
+
+**NB** · 1. Fest det øvre staget på begge leddene og pinnene i den svarte klossen.<br>2. Linsene peker rett over den hvite spissen fra trinn 103.<br>3. Slipp A bare hvis håndleddet står loddrett med bjelkene på støtten.
+
+**RU** · 1. Надень верхнюю тягу на оба шарнира и выступы чёрного блока.<br>2. Линзы смотрят чуть выше белого кончика из шага 103.<br>3. Отпускай A, только если запястье остаётся вертикальным при опоре под балками.
+
+**DE** · 1. Setze den oberen Lenker auf beide Gelenke und die Stifte des schwarzen Blocks.<br>2. Die Linsen zeigen knapp über die weiße Spitze aus Schritt 103.<br>3. Lass A nur los, wenn das Handgelenk bei abgestützten Balken aufrecht bleibt.
+
+<a id="step-170"></a>
+
+## 170 / 190 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
+
+1 × `32271` · 1 × `43093` · 3 × `2780`
+
+![H25 · 170](../../../../../studio/guides/lessons/cad-tracked/robot-arm-170.png)
+
+**EN** · 1. Build the other side support on the table.<br>2. Mirror the pin positions, blue pin’s cross-shaped end in the lowest cross.
+
+**NB** · 1. Bygg den andre sidestøtten på bordet.<br>2. Speilvend pinnene med den blå akselenden i nederste kryss.
+
+**RU** · 1. Собери вторую боковую опору на столе.<br>2. Размести штифты зеркально, синий крестообразный конец вставь в нижнее гнездо.
+
+**DE** · 1. Baue die andere Seitenstütze auf dem Tisch.<br>2. Spiegle die Stifte mit dem blauen Achsende im untersten Kreuzloch.
+
+<a id="step-171"></a>
+
+## 171 / 190 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
+
+1 × `32140`
+
+![H25 · 171](../../../../../studio/guides/lessons/cad-tracked/robot-arm-171.png)
+
+**EN** · 1. Fit the red elbow onto the upper pair with its long arm extending back.
+
+**NB** · 1. Fest den røde vinkelen på det øvre paret med den lange armen bakover.
+
+**RU** · 1. Надень красный уголок на верхнюю пару длинным плечом назад.
+
+**DE** · 1. Setze den roten Winkel auf das obere Paar, langer Schenkel nach hinten.
+
+<a id="step-172"></a>
+
+## 172 / 190 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
+
+![H25 · 172](../../../../../studio/guides/lessons/cad-tracked/robot-arm-172.png)
+
+**EN** · 1. Slide the support onto all three shafts.<br>2. Seat the red elbow on the rear bridge and the lower pins in the brace.
+
+**NB** · 1. Skyv støtten på alle tre akslene.<br>2. Fest den røde vinkelen på den bakre broen og de nedre pinnene i staget.
+
+**RU** · 1. Надень опору на все три оси.<br>2. Соедини красный уголок с задней перемычкой и вставь нижние штифты в подкос.
+
+**DE** · 1. Schiebe die Stütze auf alle drei Achsen.<br>2. Verbinde den roten Winkel mit der hinteren Brücke und die unteren Stifte mit der Strebe.
+
+<a id="step-173"></a>
+
+## 173 / 190 · [LEGO 103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=103)
+
+1 × `10928`
+
+![H25 · 173](../../../../../studio/guides/lessons/cad-tracked/robot-arm-173.png)
+
+**EN** · 1. Fit the remaining 8-tooth gear on the motor shaft.
+
+**NB** · 1. Sett det siste hjulet med 8 tenner på motorakselen.
+
+**RU** · 1. Надень оставшуюся шестерню на 8 зубьев на ось мотора.
+
+**DE** · 1. Setze das zweite Rad mit 8 Zähnen auf die Motorachse.
+
+<a id="step-174"></a>
+
+## 174 / 190 · [LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=104)
+
+1 × `3649`
+
+![H25 · 174](../../../../../studio/guides/lessons/cad-tracked/robot-arm-174.png)
+
+**EN** · 1. Fit the 40-tooth wheel to match the opposite side.<br>2. Check both meshes without forcing the arm.
+
+**NB** · 1. Sett på hjulet med 40 tenner som på motsatt side.<br>2. Sjekk begge tannhjulspar uten å tvinge armen.
+
+**RU** · 1. Поставь колесо на 40 зубьев, как с другой стороны.<br>2. Без усилия проверь зацепление обеих пар.
+
+**DE** · 1. Setze das Rad mit 40 Zähnen wie auf der Gegenseite auf.<br>2. Prüfe beide Zahnradpaare ohne Gewalt.
+
+<a id="step-175"></a>
+
+## 175 / 190 · [LEGO 105](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=105)
+
+35 cm → **B**
+
+![H25 · 175](../../../../../studio/guides/lessons/cad-tracked/robot-arm-175.png)
+
+**EN** · 1. Connect the lift motor to B with a 35 cm lead.<br>2. Loop B out under the arm, above C and below A.<br>3. Leave the turntable and gears clear.
+
+**NB** · 1. Koble løftemotoren til B med en 35 cm-kabel.<br>2. Legg B i en bue ut under armen, over C og under A.<br>3. Hold dreieskiven og tannhjulene fri.
+
+**RU** · 1. Подключи мотор подъёма к B кабелем 35 см.<br>2. Выведи петлю B из-под стрелы наружу, выше C и ниже A.<br>3. Оставь зазор до поворотного круга и шестерён.
+
+**DE** · 1. Verbinde den Hubmotor über ein 35-cm-Kabel mit B.<br>2. Führe B unter dem Arm nach außen, im Bogen über C und unter A.<br>3. Halte Drehteller und Zahnräder frei.
+
+<a id="step-176"></a>
+
+## 176 / 190 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=106)
+
+1 × `64682` · 4 × `2780` · 1 × `64392`
+
+![H25 · 176](../../../../../studio/guides/lessons/cad-tracked/robot-arm-176.png)
+
+**EN** · 1. Lay panels #17 and #18 side by side.<br>2. Use the two holes nearest each wide end, pins inwards.
+
+**NB** · 1. Legg panelene nr. 17 og 18 ved siden av hverandre.<br>2. Bruk de to hullene nærmest den brede enden med pinnene innover.
+
+**RU** · 1. Положи панели № 17 и № 18 рядом.<br>2. Вставь штифты в два отверстия ближе к широкому краю каждой панели, направив их внутрь.
+
+**DE** · 1. Lege die Verkleidungen Nr. 17 und 18 nebeneinander.<br>2. Nutze die beiden Löcher am breiten Ende, Stifte nach innen.
+
+<a id="step-177"></a>
+
+## 177 / 190 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=106)
+
+![H25 · 177](../../../../../studio/guides/lessons/cad-tracked/robot-arm-177.png)
+
+**EN** · 1. Fit the panels to the dark grey connectors, tapered ends towards the gears.<br>2. Keep cables clear of the panels.
+
+**NB** · 1. Fest panelene på de mørkegrå koblingene med spissene mot tannhjulene.<br>2. Hold kablene unna panelene.
+
+**RU** · 1. Установи панели на тёмно-серые соединители узкими концами к шестерням.<br>2. Отведи провода от панелей.
+
+**DE** · 1. Stecke die Verkleidungen auf die dunkelgrauen Verbinder, Spitzen zum Getriebe.<br>2. Halte die Kabel von den Verkleidungen fern.
+
+<a id="step-178"></a>
+
+## 178 / 190 · [LEGO 107](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=107)
+
+35 cm → **3**
+
+![H25 · 178](../../../../../studio/guides/lessons/cad-tracked/robot-arm-178.png)
+
+**EN** · 1. Connect the colour sensor to 3 with the other 35 cm lead.<br>2. Loop the slack out over lead 1, clear of the joints.<br>3. Stop if any cable pulls, rubs or rests on a gear.
+
+**NB** · 1. Koble fargesensoren til 3 med den andre 35 cm-kabelen.<br>2. Legg kabelen i en løs bue over kabel 1, unna leddene.<br>3. Stopp hvis en kabel strammer, subber eller ligger på et tannhjul.
+
+**RU** · 1. Подключи датчик цвета к 3 вторым кабелем 35 см.<br>2. Выведи петлю наружу над кабелем 1, вдали от шарниров.<br>3. Остановись, если провод натянут, трётся или лежит на шестерне.
+
+**DE** · 1. Verbinde den Farbsensor über das zweite 35-cm-Kabel mit 3.<br>2. Führe den Bogen außen über Kabel 1, weg von den Gelenken.<br>3. Stopp, wenn ein Kabel spannt, reibt oder auf einem Zahnrad liegt.
+
+<a id="step-179"></a>
+
+## 179 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+
+**EN** · From here on, the LEGO pages are for comparison only. Brick Studio added the six-piece reflector and the empty-gripper exercise.
+
+**NB** · Herfra er LEGO-sidene bare til sammenligning. Brick Studio har lagt til reflektoren i seks deler og øvelsen med tom klo.
+
+**RU** · Дальше страницы LEGO приведены только для сравнения. Brick Studio добавила отражатель из шести деталей и упражнение с пустым захватом.
+
+**DE** · Ab hier dienen die LEGO-Seiten nur zum Vergleich. Brick Studio hat den sechsteiligen Reflektor und die Übung mit leerem Greifer ergänzt.
+
+1 × `60483` · 2 × `4519`
+
+![H25 · 179](../../../../../studio/guides/lessons/cad-tracked/robot-arm-179.png)
+
+**EN** · 1. Make a raised light target on the table, cross hole down.<br>2. Fit both 3L axles flush on the far side.<br>3. Hold the upper axle in its round hole.
+
+**NB** · 1. Lag et forhøyet lysmål på bordet med krysshullet nederst.<br>2. Sett begge 3L-akslene i flukt med baksiden.<br>3. Hold den øvre akselen i det runde hullet.
+
+**RU** · 1. Собери на столе высокую мишень для датчика, крестовое отверстие внизу.<br>2. Вставь обе оси 3L заподлицо с обратной стороны.<br>3. Придерживай верхнюю ось в круглом отверстии.
+
+**DE** · 1. Baue auf dem Tisch ein erhöhtes Ziel für den Sensor, Kreuzloch unten.<br>2. Stecke beide 3L-Achsen hinten bündig ein.<br>3. Halte die obere Achse im runden Loch fest.
+
+<a id="step-180"></a>
+
+## 180 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+
+2 × `32123a`
+
+![H25 · 180](../../../../../studio/guides/lessons/cad-tracked/robot-arm-180.png)
+
+**EN** · 1. Slide both yellow half bushes onto the upper axle against the black beam.<br>2. Leave one beam thickness free at the tip.
+
+**NB** · 1. Skyv begge gule halvbøssingene inn på den øverste akselen mot den svarte bjelken.<br>2. La én bjelketykkelse være fri ytterst.
+
+**RU** · 1. Надень обе жёлтые полувтулки на верхнюю ось до чёрной балки.<br>2. Оставь конец свободным на толщину одной балки.
+
+**DE** · 1. Schiebe beide gelben Halbbuchsen auf der oberen Achse bis an den schwarzen Balken.<br>2. Lass am Ende eine Balkenstärke frei.
+
+<a id="step-181"></a>
+
+## 181 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+
+![H25 · 181](../../../../../studio/guides/lessons/cad-tracked/robot-arm-181.png)
+
+**EN** · 1. Slide the bare axle through the cross at the white tip from step 103.<br>2. Keep the yellow rings above the tip, opposite the lenses.
+
+**NB** · 1. Skyv den bare akselen gjennom krysset i den hvite spissen fra trinn 103.<br>2. Hold de gule ringene over spissen, rett foran linsene.
+
+**RU** · 1. Продень свободную ось в крест на белом кончике из шага 103.<br>2. Жёлтые кольца должны быть над кончиком, напротив линз.
+
+**DE** · 1. Schiebe die freie Achse durch das Kreuz der weißen Spitze aus Schritt 103.<br>2. Die gelben Ringe sitzen über der Spitze vor den Linsen.
+
+<a id="step-182"></a>
+
+## 182 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+
+1 × `60483`
+
+![H25 · 182](../../../../../studio/guides/lessons/cad-tracked/robot-arm-182.png)
+
+**EN** · 1. Fit the second black beam from the other side, cross hole down.<br>2. Set both axle ends flush to trap the yellow rings in the middle.
+
+**NB** · 1. Sett på den andre svarte bjelken fra motsatt side med krysshullet ned.<br>2. Sett begge akselendene i flukt slik at de gule ringene holdes i midten.
+
+**RU** · 1. С другой стороны установи вторую чёрную балку крестовым отверстием вниз.<br>2. Выровняй торцы осей заподлицо, чтобы жёлтые кольца остались посередине.
+
+**DE** · 1. Stecke den zweiten schwarzen Balken von der Gegenseite auf, Kreuzloch unten.<br>2. Richte beide Achsenden bündig aus, damit die gelben Ringe in der Mitte bleiben.
+
+<a id="step-183"></a>
+
+## 183 / 190 · Brick Studio · [LEGO 108](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=108)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Trace every lead before power. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
+
+**NB** · Følg kablene før du slår på. Mellomstor A griper, stor B løfter, stor C svinger. En skanning skiller ikke B fra C. La D stå tom.
+
+**RU** · До включения проследи кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставь D свободным.
+
+**DE** · Verfolge vor dem Einschalten die Kabel. Mittel A greift, groß B hebt, groß C schwenkt. Der Scan unterscheidet B und C nicht. Lass D frei.
+
+![H25 · 183](../../../../../studio/guides/lessons/cad-tracked/robot-arm-183.png)
+
+**EN** · 1. With power off and no load, an adult supports motor A by its casing.<br>2. A helper slides the soft spacer away from the EV3 brick.<br>3. The helper slides the stand out the same way, towards the link from step 164.
+
+**NB** · 1. Med strømmen av og kloa tom støtter en voksen motor A ved å holde i motorhuset.<br>2. En hjelper skyver det myke mellomlegget vekk fra EV3-klossen.<br>3. Hjelperen skyver støtten ut samme vei, mot staget fra trinn 164.
+
+**RU** · 1. При выключенном питании и пустом захвате взрослый поддерживает мотор A за корпус.<br>2. Помощник выдвигает мягкую прокладку в сторону от блока EV3.<br>3. Затем помощник выдвигает опору в ту же сторону, к тяге из шага 164.
+
+**DE** · 1. Ohne Strom und Last stützt ein Erwachsener Motor A am Gehäuse.<br>2. Ein Helfer schiebt die weiche Einlage vom EV3-Stein weg.<br>3. Dann schiebt er die Stütze in dieselbe Richtung heraus, zum Balken aus Schritt 164.
+
+<a id="step-184"></a>
+
+## 184 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Trace every lead before power. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
+
+**NB** · Følg kablene før du slår på. Mellomstor A griper, stor B løfter, stor C svinger. En skanning skiller ikke B fra C. La D stå tom.
+
+**RU** · До включения проследи кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставь D свободным.
+
+**DE** · Verfolge vor dem Einschalten die Kabel. Mittel A greift, groß B hebt, groß C schwenkt. Der Scan unterscheidet B und C nicht. Lass D frei.
+
+![H25 · 184](../../../../../studio/guides/lessons/cad-tracked/robot-arm-184.png)
+
+**EN** · 1. With power off, hold the links level.<br>2. Match both horizontal pin pairs with the jaws open.<br>3. Turn the base gently until the pointer just presses the switch.
+
+**NB** · 1. Hold bjelkene vannrette med strømmen av.<br>2. Still begge tappeparene vannrett med åpen klo.<br>3. Vri sokkelen forsiktig til viseren så vidt trykker inn bryteren.
+
+**RU** · 1. При выключенном питании держите рычаги горизонтально.<br>2. Установите обе пары штифтов горизонтально при открытом захвате.<br>3. Плавно поверните основание до лёгкого нажатия стрелки на кнопку.
+
+**DE** · 1. Halte die Balken ohne Strom waagerecht.<br>2. Richte beide Stiftpaare bei offenem Greifer waagerecht aus.<br>3. Drehe den Sockel sanft, bis der Zeiger den Taster gerade eindrückt.
+
+<a id="step-185"></a>
+
+## 185 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Trace every lead before power. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
+
+**NB** · Følg kablene før du slår på. Mellomstor A griper, stor B løfter, stor C svinger. En skanning skiller ikke B fra C. La D stå tom.
+
+**RU** · До включения проследи кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставь D свободным.
+
+**DE** · Verfolge vor dem Einschalten die Kabel. Mittel A greift, groß B hebt, groß C schwenkt. Der Scan unterscheidet B und C nicht. Lass D frei.
+
+![H25 · 185](../../../../../studio/guides/lessons/cad-tracked/robot-arm-185.png)
+
+**EN** · 1. Adult only, EV3 off. Clear the space below the arm.<br>2. Ease your hand away from A to the side.<br>3. If the arm shifts, keep power off and restore the stand and spacer.
+
+**NB** · 1. Kun voksne, EV3 av. Rydd plassen under armen.<br>2. Trekk hånden rolig til siden fra A.<br>3. Ved bevegelse, la strømmen være av og sett støtten og mellomlegget tilbake.
+
+**RU** · 1. Только для взрослых, EV3 выключен. Освободите место под стрелой.<br>2. Медленно уберите руку с A в сторону.<br>3. При смещении оставьте питание выключенным и верните опору и прокладку.
+
+**DE** · 1. Nur für Erwachsene, EV3 aus. Halte den Bereich unter dem Arm frei.<br>2. Ziehe die Hand langsam seitlich von A weg.<br>3. Bewegt sich der Arm, lass den EV3 aus und setze Stütze und Einlage wieder ein.
+
+<a id="step-186"></a>
+
+## 186 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Stock EV3. Back stops the program. Enter is read once. Releasing it does not stop motion. The arm can drop.
+
+**NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
+
+**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+
+**DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
+
+![H25 · 186](../../../../../studio/guides/lessons/cad-tracked/robot-arm-186.png)
+
+**EN** · 1. Only if level unaided, switch on and open Brick Apps → Port View.<br>2. Check that touch 1 is pressed and reflected light on 3 is at least 32%.<br>3. If either fails, switch off without lifting the arm.
+
+**NB** · 1. Slå på og åpne Brick Apps → Port View bare hvis armen holder seg vannrett selv.<br>2. Sjekk at bryter 1 er inne og 3 viser minst 32 % reflektert lys.<br>3. Ved avvik, slå av uten å løfte armen.
+
+**RU** · 1. Только если стрела держится горизонтально без опоры, включите EV3 и откройте Brick Apps → Port View.<br>2. Проверьте нажатие на 1 и отражённый свет на 3 не ниже 32 %.<br>3. При отклонении выключите EV3, не поднимая стрелу.
+
+**DE** · 1. Nur wenn der Arm selbst waagerecht bleibt, einschalten und Brick Apps → Port View öffnen.<br>2. Taster 1 muss gedrückt sein und 3 mindestens 32 % Reflexion zeigen.<br>3. Bei Abweichung ausschalten, ohne den Arm anzuheben.
+
+<a id="step-187"></a>
+
+## 187 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Stock EV3. Back stops the program. Enter is read once. Releasing it does not stop motion. The arm can drop.
+
+**NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
+
+**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+
+**DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
+
+![H25 · 187](../../../../../studio/guides/lessons/cad-tracked/robot-arm-187.png)
+
+**EN** · 1. Confirm Back returns to the menu without motion.<br>2. Follow the adult setup link to transfer without starting.<br>3. Disconnect USB after Verified, otherwise skip the test.
+
+**NB** · 1. Sjekk at Back åpner menyen uten bevegelse.<br>2. Følg oppsettslenken for voksne for å overføre uten start.<br>3. Koble fra USB etter Verified, ellers dropp testen.
+
+**RU** · 1. Проверьте, что Back возвращает в меню без движения.<br>2. По ссылке для взрослых передайте программу без запуска.<br>3. После Verified отсоедините USB, иначе откажитесь от проверки.
+
+**DE** · 1. Prüfe, ob Back ohne Bewegung zum Menü zurückführt.<br>2. Übertrage das Programm ohne Start über die Anleitung für Erwachsene.<br>3. Ziehe USB nach Verified ab, sonst lass den Test aus.
+
+<a id="step-188"></a>
+
+## 188 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Stock EV3. Back stops the program. Enter is read once. Releasing it does not stop motion. The arm can drop.
+
+**NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
+
+**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+
+**DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
+
+![H25 · 188](../../../../../studio/guides/lessons/cad-tracked/robot-arm-188.png)
+
+**EN** · 1. Learn the first moves. C swings the arm 10° away from the EV3 and back.<br>2. B lowers it 6°. A closes and reopens the empty jaws. B lifts it back to level.<br>3. Clear the jaws, swing area and space below the arm.
+
+**NB** · 1. Lær de første bevegelsene. C svinger armen 10° bort fra EV3-klossen og tilbake.<br>2. B senker den 6°. A lukker og åpner den tomme kloen. B løfter den tilbake til vannrett.<br>3. Rydd kloen, svingområdet og plassen under armen.
+
+**RU** · 1. Запомните первые движения. C поворачивает стрелу на 10° от блока EV3 и обратно.<br>2. B опускает её на 6°. A закрывает и открывает пустой захват. B поднимает её обратно в горизонталь.<br>3. Освободите захват, зону поворота и место под стрелой.
+
+**DE** · 1. Merke dir die ersten Bewegungen. C schwenkt den Arm 10° vom EV3 weg und zurück.<br>2. B senkt ihn um 6°. A schließt und öffnet den leeren Greifer. B hebt ihn zurück in die Waagerechte.<br>3. Räume Greifer, Schwenkbereich und Platz unter dem Arm frei.
+
+<a id="step-189"></a>
+
+## 189 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Stock EV3. Back stops the program. Enter is read once. Releasing it does not stop motion. The arm can drop.
+
+**NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
+
+**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+
+**DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
+
+![H25 · 189](../../../../../studio/guides/lessons/cad-tracked/robot-arm-189.png)
+
+**EN** · 1. Watch each first move. Press Back at once on wrong motion, rubbing or a stall.<br>2. Start only if the arm stays level unaided, the path is clear and Back is within reach.<br>3. An adult holds Enter to start File Navigation → PyRBF → RobotArm.
+
+**NB** · 1. Følg med på hver første bevegelse. Trykk straks Back ved feil vei, gnissing eller stans.<br>2. Start bare hvis armen holder seg vannrett selv, banen er fri og du trygt når Back.<br>3. En voksen holder Enter inne for å starte File Navigation → PyRBF → RobotArm.
+
+**RU** · 1. Следите за каждым первым движением. Сразу нажмите Back, если оно идёт в другую сторону или механизм трётся либо заедает.<br>2. Запуск допустим, только если стрела сама держится горизонтально, путь свободен и до Back легко дотянуться.<br>3. Взрослый удерживает Enter для запуска File Navigation → PyRBF → RobotArm.
+
+**DE** · 1. Achte auf jede erste Bewegung. Drücke sofort Back bei falscher Richtung, Reiben oder Stocken.<br>2. Nur starten, wenn der Arm selbst waagerecht bleibt, der Weg frei und Back sicher erreichbar ist.<br>3. Ein Erwachsener hält Enter zum Start von File Navigation → PyRBF → RobotArm gedrückt.
+
+<a id="step-190"></a>
+
+## 190 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Stock EV3. Back stops the program. Enter is read once. Releasing it does not stop motion. The arm can drop.
+
+**NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
+
+**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+
+**DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
+
+![H25 · 190](../../../../../studio/guides/lessons/cad-tracked/robot-arm-190.png)
+
+**EN** · 1. Stand clear as the motors release and the arm may drop.<br>2. Wait for everything to settle.<br>3. Switch off before touching or resetting the arm.
+
+**NB** · 1. Hold avstand når motorene slipper og armen kan falle.<br>2. Vent til alt står stille.<br>3. Slå av før du berører eller stiller tilbake armen.
+
+**RU** · 1. Держитесь в стороне, при отпускании моторов стрела может упасть.<br>2. Дождитесь полной остановки.<br>3. Выключите питание, прежде чем касаться стрелы или возвращать её в исходное положение.
+
+**DE** · 1. Halte Abstand, denn beim Freigeben der Motoren kann der Arm absinken.<br>2. Warte, bis alles stillsteht.<br>3. Schalte aus, bevor du den Arm berührst oder zurückstellst.

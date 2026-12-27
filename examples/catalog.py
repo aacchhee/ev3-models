@@ -8,6 +8,7 @@ from examples import ev3lessons as el
 from examples import builders, fllcasts
 from examples import robotsquare as sq
 from examples.encoder_samples import sorter_travel
+from models import ARM_BASE_SWITCH, ARM_ELBOW_REFERENCE
 from robot import Robot
 
 
@@ -78,7 +79,8 @@ DEMOS = {
     "discovery-dual": Demo(community.discovery_dual, DISCOVERY, "Core base with two color sensors",
                            stripe()),
     "droidbot-2": Demo(el.droidbot_2, EV3L, "Compare the two stripe edges", stripe()),
-    "cor3": Demo(el.cor3, EV3L, "Move, dip the tool and reverse", buttons=(2,)),
+    "cor3": Demo(el.cor3, EV3L, "Check the bumper, roll, dip and return",
+                 {1: (16, (0, 0)), 4: (29, (44,))}, (2,)),
     "droidbot-jr": Demo(el.droidbot_jr, EV3L, "Reverse and stop for a nearby object", ir((70, 50, 25))),
     "homi3": Demo(el.homi3, EV3L, "Follow an edge using port 1", {1: (29, (45, 30, 10, 50, 80))}),
     "endeavour": Demo(el.endeavour, EV3L, "Stop on range or bumper",
@@ -121,8 +123,9 @@ DEMOS = {
                       4: (30, (500, 400, 310, 300, 300, 280, 250, 249, 200, 120, 400, 2550))}),
     "puppy": Demo(core.puppy, "45544", "React to a pat and a colored treat",
                   {1: (16, TOUCH), 4: (29, (0, 0, 0, 0, 5, 5, 0, 0, 0, 0))}),
-    "robot-arm": Demo(core.robot_arm, "45544", "Pick from the right and return by the center",
-                      {1: (16, (100, 100)), 3: (29, (50, 50, 50))}, (0, 4)),
+    "robot-arm": Demo(core.robot_arm, "45544", "Check the base switch and move the empty arm once",
+                      {ARM_BASE_SWITCH: (16, (100, 0, 0, 100, 100)),
+                       ARM_ELBOW_REFERENCE: (29, (50, 50))}, (2,)),
     "hammer": Demo(r.hammer, "31313", "TRACK3R hammer on the beacon edge", ir()),
     "color": Demo(c.color, ED + "color.py", "Identify colors on the LCD", {3: (29, (1, 5, 3, 6))}),
     "square": Demo(c.square, ED + "square.py", "Timed sides and measured turns"),

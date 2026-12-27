@@ -2,6 +2,7 @@
 
 Use python -B check_lego.py driving-base color-sorter gyro-boy for the split 45544 plans.
 The no-argument legacy check expects the original combined directory.
+Use --robot-arm to check just the H25 plan, reader and mechanical assembly.
 No robot, source manual, external model, network or website checkout is needed.
 The fastener test is a coarse screen of selected straight parts in a single pose.
 It cannot check insertion order, support or moving mechanisms. The model checks
@@ -102,11 +103,24 @@ def check_manual(folder, count, images):
     book = (folder / "BUILD.md").read_text(encoding="utf8")
     for md in folder.glob("*.md"):
         for url in re.findall(r"\]\(([^) #]+)", md.read_text(encoding="utf8")):
-            if not url.startswith(("http:", "https:")) and not (folder / url).is_file():
+            if not url.lstrip("<").startswith(("http:", "https:")) and not (folder / url).is_file():
                 raise ValueError((md, "broken reference", url))
     for view in ("front", "back", "side", "overview"):
         if not (folder / (view + ".png")).is_file():
             raise ValueError((folder, view))
+    if key == "robot-arm":
+        # The H25 plan, rather than the historical coarse CAD stages, defines
+        # the installation order. Verify the actual reader and booklet.
+        for script in ("assemble.py", "booklet.py"):
+            subprocess.run([sys.executable, "-B", script, "--check"], cwd=folder, check=True)
+        plates = folder.parents[4] / "studio/guides/lessons/cad-tracked"
+        plan = json.loads((folder / "plan.json").read_text(encoding="utf8"))
+        for n in range(1, count + 1):
+            name = f"{key}-{n:02}"
+            images[name] = plates / (name + ".png")
+            if b"Source\0" not in images[name].read_bytes():
+                raise ValueError(images[name])
+        return [step["text"] for step in plan["steps"]]
     data = (folder / "assemblies.yml").read_text(encoding="utf8")
     if f"\n{key}:\n" not in data:
         raise ValueError((key, "chapter name"))
@@ -165,10 +179,15 @@ def check_fit(folder):
 
 
 def main():
-    folders = [HERE / key for key in ROBOTS] + [HERE / BASE / key for key in OPTIONS]
+    prepare.BUILD.mkdir(exist_ok=True)
+    if sys.argv[1:] == ["--robot-arm"]:
+        robots, options = ("robot-arm",), ()
+    else:
+        robots, options = ROBOTS, OPTIONS
+    folders = [HERE / key for key in robots] + [HERE / BASE / key for key in options]
     images = {}
     counts = Counter()
-    for key in ROBOTS:
+    for key in robots:
         (HERE / key / "CREDITS.md").read_text(encoding="utf8")
         for image in (HERE / key).rglob("*.png"):
             counts["png"] += 1
@@ -188,6 +207,8 @@ def main():
         groups = stages(folder / "model.ldr")
         rows = [row for _, additions in groups for row in additions]
         count = len(groups) + int(key in OPTIONS)
+        if key == "robot-arm":
+            count = len(json.loads((folder / "plan.json").read_text(encoding="utf8"))["steps"])
         captions[key] = check_manual(folder, count, images)
         parts.update(row[0] for row in rows)
         if key == BASE:
@@ -213,9 +234,9 @@ def main():
         counts.update(check_sleeves(rows))
         print(f"{key:15s} {len(rows):3d} refs  {count:2d} actions  "
               f"{ns:3d} samples  {seats} bush contacts  {len(hits)} pairs to inspect")
-    if captions["color-front"][:2] != captions["color-down"][:2]:
+    if options and captions["color-front"][:2] != captions["color-down"][:2]:
         raise ValueError("Different captions on the shared sensor carrier")
-    if len(images) != counts["actions"] - 2:
+    if len(images) != counts["actions"] - (2 if options else 0):
         raise ValueError("Unexpected number of shared or unused step images")
     with TemporaryDirectory(dir=prepare.BUILD) as tmp:
         prepare.geometry(parts, prefix=Path(tmp).name + "/")
@@ -223,13 +244,13 @@ def main():
     print(dict(counts), len(images), "step images,", len(resolved), "library files")
     if failures:
         raise ValueError(("Inspect these reference numbers and part IDs", failures))
-    for key in ROBOTS:
+    for key in robots:
         check_fit(HERE / key)
-    print(f"Passed all {len(ROBOTS)} model checks and {len(OPTIONS)} Educator configurations")
+    print(f"Passed {len(robots)} model checks and {len(options)} Educator configurations")
 
 
 if __name__ == "__main__":
-    if sys.argv[1:]:
+    if sys.argv[1:] and sys.argv[1:] != ["--robot-arm"]:
         sys.path.insert(0, str(HERE.parents[3] / "tools"))
         import check_education
         check_education.main(sys.argv[1:])

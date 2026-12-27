@@ -3,12 +3,19 @@ const fs = require('node:fs');
 const yaml = require('yaml');
 const escapeText = text=>text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 
-function translations(values) {
+function translations(values, actionLines=false) {
   assert.ok(Array.isArray(values) && values.length===4);
   return ['en','nb','ru','de'].map((lang,i)=>{
     const text=values[i];
     assert.ok(typeof text==='string' && text.trim());
-    return '<span lang="'+lang+'">'+escapeText(text.trim()).replaceAll('\n','<br>')+'</span>';
+    const safe=escapeText(text.trim());
+    if (actionLines) {
+      // Keep one selectable language span per caption. Preserve the authored
+      // actions and their text spacing for the plate's accessible name.
+      const rows=safe.split('\n').map(line=>'<bdi class="line" role="listitem">'+line+'</bdi>');
+      return '<span lang="'+lang+'"><bdi class="lines numbered" role="list">'+rows.join(' ')+'</bdi></span>';
+    }
+    return '<span lang="'+lang+'">'+safe.replaceAll('\n','<br>')+'</span>';
   }).join('');
 }
 
@@ -68,6 +75,8 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         continue;
       }
       if (license) assert.equal(license,'https://creativecommons.org/licenses/by-nc-sa/4.0/');
+      // Save each of these redrawn guides separately, including its source sheets.
+      const pictures=['robot-arm','cor3','quadcopter','quadcopter/controller'].includes(id) ? new Set() : null;
       let bytes=0;
       for (let page=1;page<=pages;page++) {
         const path='ev3lessons/'+id+'/'+page+'.webp';
@@ -75,10 +84,30 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         bytes+=fs.statSync(input).size;
         fs.mkdirSync(art+'/ev3lessons/'+id,{recursive:true});
         fs.copyFileSync(input,art+'/'+path);
+        pictures?.add(path);
       }
       supplements[id]={pages,bytes,credit,license};
-      if (lesson.cover) supplements[id].cover=plateName(lesson.cover);
+      if (lesson.cover) {
+        supplements[id].cover=plateName(lesson.cover);
+        pictures?.add('assemblies/'+lesson.cover+'.png');
+      }
       html.push('<div id="guide-'+id+'" class="course" hidden>');
+      if (lesson.actionLines===true) {
+        supplements[id].redrawn=true;
+        // Leave room for the numbered actions under these plates on phones.
+        const page='#workshop:has([id="guide-'+id+'"]:not([hidden]))';
+        // The drawing includes its step number and parts box in the top left.
+        html.push('<style>'+
+          page+' #drawings .lead{grid-template-rows:auto 1fr;row-gap:.2rem}'+
+          page+' #drawings .lead>b{position:static}'+
+          page+' .stepBar{position:relative}'+
+          '@media(max-width:42rem){'+
+          page+' #drawings .lead .plate{height:clamp(12rem,calc(var(--screen) - 35rem),29rem)}'+
+          page+' #guideContent .lines{line-height:1.3}'+
+          page+' #guideContent .line{margin-top:.25rem}'+
+          page+' #guideContent h2{margin-top:.2rem}'+
+          '}</style>');
+      }
       let count=0;
       // Expand once at build time. Both manuals get local step numbers and navigation.
       const expanded=chapters.flatMap(chapter=>{
@@ -100,12 +129,21 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
           for (const part of tray?.split(' ')||[]) {
             assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
             assert.ok((plate || (ref > 0 && ref <= pages)) && fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0,id);
+            pictures?.add('own/parts/'+part.split(':')[0]+'.webp');
           }
           const figure=(plate?' data-plate="'+plateName(plate)+'"':'')+(tray?' data-tray="'+tray+'"':'')+(hint==null?'':' data-hint="'+hint+'"');
+          if (plate) pictures?.add('assemblies/'+plate+'.png');
           const inventory=parts?'<small class="stepParts">'+escapeText(parts)+'</small>':'';
-          html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'"'+figure+'>'+translations(text)+inventory+'</span></p>');
+          const authored=lesson.actionLines===true;
+          const lined=authored?' data-lined="yes"':'';
+          html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'"'+figure+lined+'>'+translations(text,authored)+inventory+'</span></p>');
         }
         html.push('</div>');
+      }
+      if (pictures) {
+        supplements[id].pictures=[...pictures];
+        supplements[id].bytes=[...pictures].reduce((sum,file)=>sum+fs.statSync(
+          (file.startsWith('own/parts/') ? 'guides/' : art+'/')+file).size,0);
       }
       html.push('</div>');
     }

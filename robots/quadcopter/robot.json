@@ -4,5 +4,12 @@
     "quadcopter"
   ],
   "guide": "illustrated",
-  "model": "cad/classroom/geometry/models/quadcopter/model.ldr"
+  "model": "cad/classroom/geometry/models/quadcopter/model.ldr",
+  "plan": "cad/classroom/geometry/models/quadcopter/plan.json",
+  "modules": {
+    "controller": {
+      "model": "cad/classroom/geometry/models/quadcopter/controller/model.ldr",
+      "plan": "cad/classroom/geometry/models/quadcopter/controller/plan.json"
+    }
+  }
 }

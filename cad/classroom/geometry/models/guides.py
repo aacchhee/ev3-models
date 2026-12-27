@@ -20,10 +20,7 @@ MODELS = {
     "simple-sugo": ("Simple SuGo Bot", "EV3SuGo.pdf", "Phil Malone, GEARS", [-.81,-.68,1]),
     "sambot": ("SamBot", "SamBot.pdf", "Anderson Harayashiki Moreira", [-.8,-.52,1]),
     "im-possible-too": ("I'm Possible Too", "impossible-too.pdf", "Stu Nicholls", [-.92,-.57,1]),
-    "cor3": ("COR3", "COR3.pdf", "Michael Buss Andersen", [.85,-.57,1]),
     "homi3": ("HOMI3", "HOMI.pdf", "Markus Böge, Team SAPfinity", [.95,-.55,1]),
-    "quadcopter": ("Quadcopter", "Quadcopter.pdf", "Sanjay Seshan & Arvind Seshan", [-1,-1.25,-.55]),
-    "quadcopter/controller": ("Quadcopter Controller", "Controller.pdf", "Sanjay Seshan & Arvind Seshan", [1,-.55,-.6]),
     "porter": ("Porter Robot", "Porter.pdf", "Young-jun Yi, Funers", [1,-.54,.78]),
     "seesaw": ("Seesaw", "Seesaw.pdf", "Young-jun Yi, Funers", [1,-.46,.55]),
 }
@@ -73,7 +70,7 @@ def document(key):
     steps = json.loads((folder / "steps.json").read_text(encoding="utf-8-sig"))
     lines = [f"# {name}", "", f"{by} · [PDF]({BASE}{pdf}) · [LDraw](model.ldr) · [Source notes](CREDITS.md)", "",
              *captions(introduction(key)), f"![{name}]({stem}.png)", ""]
-    if key in ("quadcopter", "east3r-bunny"):
+    if key == "east3r-bunny":
         lines += ["**Keep unpowered · Ikke slå på strømmen · Не включайте питание · Strom ausgeschaltet lassen**", ""]
     jobs, rows = [], []
     for n, ((_, additions), step) in enumerate(zip(groups, steps, strict=True), 1):

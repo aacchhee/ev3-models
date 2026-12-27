@@ -75,7 +75,7 @@ class Origin(TestCase):
     def test_home_establishes_zero_on_remapped_output(self):
         cls = robot_for("robot-arm", ports={"C": "D"})
         lesson = snippet(cls, ['r.home_motor("C", speed=10)', 'r.motor_to("C", 45)'])
-        events, status, _ = simulate(lesson, inputs={1: (16, [100, 100])},
+        events, status, _ = simulate(lesson, inputs={1: (16, [100, 100])}, motor_types={0: 8},
                                      counts=lambda i, ms: 1500 if ms <= 100 else 1545)
         self.assertEqual(moves(events), [(8, 15, 45)])
         self.assertEqual(status[-1], Result.DONE)

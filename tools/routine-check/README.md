@@ -36,6 +36,15 @@ parts. Part shapes are cached in the system temp folder (`EV3_CHECK_CACHE` moves
 Documented joint exceptions are read from `joint-exceptions.json` two folders above the model folder
 (the CAD tree layout). They name parts by number, so adding a part line above them shifts them.
 
+### Separate objects and the rechargeable battery
+
+For the H25 exercise, the two loads stand beside the arm. In the plan,
+`"loose": [[1, 2, 3], [4, 5, 6]]` names their stable LDraw IDs. Each list
+must form exactly one separate connected assembly. If a load falls apart or
+joins the robot, the check fails. Keep plan.json beside the LDraw export
+when checking another placement order. The EV3 battery clips are recognised
+only at the local offset and rotation in LDraw 95646c01.
+
 ## What it cannot see
 
 - **Pictures:** whether they show the step, the right side, the new parts or the arrows.

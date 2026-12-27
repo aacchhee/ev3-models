@@ -9,6 +9,7 @@ from types import MappingProxyType
 
 from builders import BUILDERS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
+from examples.checked_motors import CheckedMotors
 from fllcasts import FLL_MODELS
 from logic import Assign, Block, Compare, Expr, Log, Marker
 from model_base import BASE, KINDS, Mechanism, Model, travel
@@ -23,6 +24,10 @@ from vehicle import TwoWheelVehicle
 EDUCATOR = MappingProxyType(dict(left="B", right="C", lift="A", touch=1, gyro=2, color=3, ultrasonic=4))
 SORTER = MappingProxyType(dict(feeder="A", conveyor="D", index=1, color=3))
 GYRO_BOY = MappingProxyType(dict(left="D", right="A", arms="C", color=1, gyro=2, support=3, ultrasonic=4))
+ARM_GRIP, ARM_LIFT, ARM_BASE = "A", "B", "C"
+ARM_BASE_SWITCH, ARM_ELBOW_REFERENCE = 1, 3
+ARM_WIRING = {ARM_GRIP: "medium", ARM_LIFT: "large", ARM_BASE: "large",
+              str(ARM_BASE_SWITCH): "touch", str(ARM_ELBOW_REFERENCE): "color"}
 
 
 class _EducationMotors:
@@ -229,24 +234,66 @@ class Puppy(Robot):
         self.motor("C", degrees=360, speed=-20)
 
 
-class RobotArmH25(Mechanism):
+class RobotArmH25(CheckedMotors, Mechanism):
+    _motor_families = tuple((port, family) for port, family in ARM_WIRING.items() if port in "ABCD")
+
+    def _sensor_port(self, method, port, default=None):
+        if method == "pressed":
+            default = ARM_BASE_SWITCH
+        elif method in ("reflection", "color", "rgb"):
+            default = ARM_ELBOW_REFERENCE
+        return super()._sensor_port(method, port, default)
+
+    @command
+    def index_arm(self):
+        """Read all three encoders at the manually set open, level and home pose."""
+        self.reset_motor_angle(ARM_GRIP)
+        self.reset_motor_angle(ARM_LIFT)
+        self.reset_motor_angle(ARM_BASE)
+
     @command
     def swivel(self, degrees):
-        """Positive is away from the base switch. The gear ratio is 3 to 1."""
-        self.motor("C", degrees=3 * travel(degrees, 160), speed=-15 if degrees > 0 else 15)
+        """Positive moves away from home. Limit each jog to 30 joint degrees.
+
+        Start at the switch. Track the angle between calls, staying within
+        0 to 30 degrees from home. The per-call check cannot track travel.
+        """
+        self.motor(ARM_BASE, degrees=3 * travel(degrees, 30), speed=-10 if degrees > 0 else 10)
+
+    @command
+    def home_base(self):
+        """From just clear of the switch, seek toward it and confirm contact."""
+        self.home_motor(ARM_BASE, touch=ARM_BASE_SWITCH, speed=10, timeout=0.6)
 
     @command
     def elbow(self, degrees):
-        """Positive lifts the arm. The gear ratio is 5 to 1."""
-        self.motor("B", degrees=5 * travel(degrees, 40), speed=-15 if degrees > 0 else 15)
+        """Positive lifts. Limit each jog to 10 joint degrees.
+
+        Set level first. Track the angle between calls, staying between level
+        and 10 degrees below it. The per-call check cannot track travel.
+        """
+        self.motor(ARM_LIFT, degrees=5 * travel(degrees, 10), speed=-10 if degrees > 0 else 10)
+
+    @command
+    def empty_stroke(self, degrees=6):
+        """Start level. Lower first, then return without lifting above the reference."""
+        if type(degrees) is not int or not 1 <= degrees <= 10:
+            raise ValueError("lower the arm by 1 to 10 whole degrees")
+        self.index_arm()
+        self.elbow(-degrees)
+        self.grasp()
+        self.open_grip()
+        self.elbow(degrees)
 
     @command
     def grasp(self):
-        self.motor("A", degrees=90, speed=15)
+        """From the aligned open pose, close the empty fingers by 35 motor degrees."""
+        self.motor(ARM_GRIP, degrees=35, speed=10)
 
     @command
     def open_grip(self):
-        self.motor("A", degrees=90, speed=-15)
+        """Undo one grasp stroke."""
+        self.motor(ARM_GRIP, degrees=35, speed=-10)
 
 
 class GyroBoy(Mechanism):
@@ -364,8 +411,7 @@ STANDARD_MODELS = {
     "gyro-boy": Model(45544, "Gyro Boy", GyroBoy, "gyro-boy",
                       {**LEGS, "1": "color", "2": "gyro", "3": "touch", "4": "ultrasonic"}),
     "puppy": Model(45544, "Puppy", Puppy, "puppy", {**LEGS, "1": "touch", "4": "color"}),
-    "robot-arm": Model(45544, "Robot Arm H25", RobotArmH25, "robot-arm",
-                       {"A": "medium", **BASE, "1": "touch", "3": "color"}),
+    "robot-arm": Model(45544, "Robot Arm H25", RobotArmH25, "robot-arm", ARM_WIRING),
     "track3r": Model(31313, "TRACK3R", Track3r, "tracker", TRACKS, "A"),
     "gripp3r": Model(31313, "GRIPP3R", Gripp3r, "gripper", {**TRACKS, "1": "touch"}),
     "ev3rstorm": Model(31313, "EV3RSTORM", Ev3rstorm, "storm",

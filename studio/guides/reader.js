@@ -376,13 +376,14 @@ el('downloadGuides').onclick=async()=>{
 const downloads=new Map();
 function downloadControl() {
   const button=el('savePictures'),info=supplements[section];
-  button.hidden=!(info?.pages || info?.own) || !!(models[section] || pageViews[section]) || !tabbed || !navigator.serviceWorker?.controller;
+  button.hidden=!(info?.pictures?.length || info?.pages || info?.own) || !!(models[section] || pageViews[section]) || !tabbed || !navigator.serviceWorker?.controller;
   if (button.hidden) return;
   const state=downloads.get(section);
   const amount=(info.bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
   button.disabled=!!state && !state.failed;
+  const total=(info.pictures?.length ?? (info.own ? info.own.length : info.pages))+(sequences[section]?.flat().length||0);
   button.textContent=state?.done ? t('ready')+' ✓' :
-    state?.failed ? t('retryPictures') : state ? state.count+' / '+((info.own ? info.own.length : info.pages)+(sequences[section]?.flat().length||0)) :
+    state?.failed ? t('retryPictures') : state ? state.count+' / '+total :
       t('savePictures')+' · '+amount+' MB';
 }
 el('savePictures').onclick=async()=>{
@@ -391,7 +392,8 @@ el('savePictures').onclick=async()=>{
   downloads.set(id,state);
   downloadControl();
   try {
-    const files=Array.from({length:info.pages},(_,i)=>sourceFor(id,i));
+    const files=info.pictures ? info.pictures.map(file=>'illustrations/'+file) :
+      Array.from({length:info.pages},(_,i)=>sourceFor(id,i));
     if (info.own) {
       const path='illustrations/own/';
       files.push(path+id+'/cover.webp',...new Set(info.own.flatMap(([parts,detail],i)=>[path+id+'/'+(i+1)+'.webp',
@@ -407,6 +409,7 @@ el('savePictures').onclick=async()=>{
       state.count++;
       if(section===id) downloadControl();
     }
+    if (controller!==navigator.serviceWorker.controller) return;
     state.done=true;
   } catch { state.failed=true; }
   if(section===id) downloadControl();
@@ -498,11 +501,17 @@ function showCredits(course) {
   video.hidden=!selected.youtube || guide!==selected.id;
   if (video.hidden) video.removeAttribute('href');
   else video.href=selected.youtube;
+  if (['robot-arm','cor3'].includes(guide)) video.textContent='YouTube · '+t('originalVersion');
   const changes=link.hidden ? '' : credit.slice(byline.length);
   const rover=['discovery','endeavour','droidbot-2'].includes(section);
-  const addCredit=(redrawn||hasPlates) && !(rover ? credit.includes('LDraw.org') : credit.includes('LDraw'));
-  el('changes').textContent=changes+(addCredit ? ' · '+t(rover ? 'roverRedraw' : 'redraw') : '');
-  el('drawingTerms').hidden=!info?.own || !!info.license;
+  const mechanism=['robot-arm','cor3','quadcopter'].includes(guide);
+  const addCredit=(redrawn||hasPlates) && (mechanism || !(rover ? credit.includes('LDraw.org') : credit.includes('LDraw')));
+  const redrawLabel=mechanism && info?.redrawn ? 'modelRedraw' : rover ? 'roverRedraw' : 'redraw';
+  el('changes').textContent=changes+(addCredit ? ' · '+t(redrawLabel) : '');
+  const armDrawing=guide==='robot-arm';
+  el('drawingTerms').hidden=!armDrawing && (!info?.own || !!info.license);
+  el('drawingTerms').href=armDrawing ? 'https://creativecommons.org/licenses/by-sa/4.0/'
+                                     : 'https://github.com/aacchhee/ev3-models/blob/main/DRAWINGS.md';
   el('licence').hidden=!course || !!info && !info.license && !info.own;
   el('licence').href=shareAlike ? info.license : info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
   el('licence').textContent=shareAlike ? 'CC BY-SA 4.0' : info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
@@ -626,6 +635,14 @@ function showCourse() {
       const hint=step.dataset.hint ?? 'added';
       el('frameHint').hidden=!hint;
       if (hint) el('frameHint').textContent=hint.split(' ').map(t).join(' ');
+      if (hint.split(' ').includes('benchGuide')) {
+        const link=node('a',t('benchGuide'));
+        link.href=el('modelDirectory').href.replace('/tree/','/blob/')+'/START.md';
+        link.target='_blank';
+        link.rel='noopener';
+        el('frameHint').textContent=hint.split(' ').filter(key=>key!=='benchGuide').map(t).join(' ');
+        el('frameHint').append(link);
+      }
       el('drawings').append(drawing(view,'build',index+1));
     } else if (pieces[section]) {
       el('seePage').textContent=t('fullPage')+' '+page;
@@ -739,7 +756,7 @@ function card(item,fitting) {
   button.onclick=()=>{
     selected=item;
     version=fitting.id;
-    options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,moduleName(item,k)])]);
+    options('module',[[item.id,t(item.id==='quadcopter'?'quadAirframe':'base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,moduleName(item,k)])]);
     view(true);
     selectTab(el('buildTab'));
     el('portrait').replaceChildren(...(ready ? [cataloguePicture(shown)] : []));
@@ -946,7 +963,11 @@ function introduction(id) {
     const li=node('li','');
     const brief=node('dl','');
     for (const [field,label] of [['setup','projectSetup'],['task','projectTask'],['check','projectCheck']]) {
-      brief.append(node('dt',t(label)),node('dd',activities[key][field][locale]));
+      // Show only the safe planning instructions for the unloaded arm.
+      const paper=id==='robot-arm' && (key==='grasp' || key==='transfer');
+      const body=paper ? t(field==='setup'?'armPaper':'armPaper-'+key+'-'+field)
+                       : activities[key][field][locale];
+      brief.append(node('dt',t(label)),node('dd',body));
     }
     li.append(node('h3',activities[key].name[locale]),brief);
     if (sources[key]) {
@@ -1027,6 +1048,7 @@ function show() {
   introduction(selected.id);
   el('sure').open=false;
   sure();
+  el('wiring').textContent=t('wiring')+(guide==='quadcopter'?' · '+t('quadVirtual'):'');
   el('guideWiring').hidden=!Object.keys(p.ports).length;
   el('guideWiring').open=false;
   el('ports').replaceChildren();
@@ -1039,7 +1061,8 @@ function show() {
     const role=p.roles?.[port];
     const kind=p.ports[port];
     const roleName=role && labels['role-'+role]?.[locale];
-    const name=pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
+    const modelRole='port-'+version+'-'+port;
+    const name=labels[modelRole] ? t(side<0 ? kind : side===0 ? 'wireLeft' : 'wireRight')+' · '+t(modelRole) : pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
       roleName ? (role===kind && role!=='touch' ? roleName : roleName+' · '+t(kind)) :
       t(side<0 ? role || kind : side===0 ? 'wireLeft' : 'wireRight');
     const number=p.optionalParts[port];
@@ -1135,7 +1158,7 @@ function translate() {
     const portsOpen=el('guideWiring').open;
     const reading=!el('reader').hidden && courses.has(section);
     const page=current;
-    options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,moduleName(selected,k)])],el('module').value);
+    options('module',[[selected.id,t(selected.id==='quadcopter'?'quadAirframe':'base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,moduleName(selected,k)])],el('module').value);
     show();
     if (reading) {
       el('workshop').hidden=true;

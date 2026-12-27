@@ -397,37 +397,565 @@ droidbot-2:
           text: ["Both lenses face the floor, about 96 mm apart at their centres.\nCheck each side separately over a dark strip before driving.", "Begge linser peker mot gulvet med omtrent 96 mm mellom sentrene.\nSjekk hver side for seg over en mørk stripe før kjøring.", "Обе линзы смотрят вниз, между центрами около 96 мм.\nДо поездки проверьте каждую сторону отдельно над тёмной полосой.", "Beide Linsen zeigen zum Boden, die Mittelpunkte liegen etwa 96 mm auseinander.\nPrüfe vor dem Fahren jede Seite einzeln über einem dunklen Streifen."]
 
 cor3:
-  credit: ["Design by Michael Buss Andersen · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Michael Buss Andersen · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Michael Buss Andersen · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Michael Buss Andersen · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
+  credit: ["Original design by Michael Buss Andersen · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Originaldesign av Michael Buss Andersen · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Автор оригинала — Майкл Бусс Андерсен · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 50
-  every: "3-36 38-41 43-47 49"
+  actionLines: true
+  cover: cor3-adapted
   chapters:
-    - title: ["Three motors", "Tre motorer", "Три мотора", "Drei Motoren"]
+    - title: ["Colour side", "Fargesiden", "Сторона датчика цвета", "Farbseite"]
+      steps:
+        - page: 3
+          plate: cor3-inner-rail
+          text: ["Start on the colour side and count from the rear, at the left of the 7L beam.\nPush short blue ends into 1, 3 and 4.\nPut black in 5, pointing out too.", "Start på fargesiden og tell bakfra, fra venstre ende av 7L-bjelken.\nSett korte blå ender i 1, 3 og 4.\nSvart i 5 peker også ut.", "Начните со стороны датчика цвета и считайте от левого, заднего конца балки 7L.\nВставьте короткие синие концы в 1, 3 и 4.\nЧёрный в 5 тоже направьте наружу.", "Beginne auf der Farbseite und zähle vom hinteren Ende des 7L-Balkens links.\nStecke kurze blaue Enden in 1, 3 und 4.\nSchwarz in 5 zeigt ebenfalls nach außen."]
+          hint: "corOriginal corByline added"
+        - page: 3
+          plate: cor3-colour-drive
+          text: ["Slide the rear and front holes of the motor tab onto pins 1 and 3.\nThe red hub faces forward.", "Skyv bakre og fremre hull i motorfestet på pinne 1 og 3.\nDet røde navet peker frem.", "Наденьте крайние отверстия крепления мотора на штифты 1 и 3.\nКрасная ступица впереди.", "Schiebe die äußeren Löcher der Motorlasche auf Stift 1 und 3.\nDie rote Nabe liegt vorn."]
+          hint: "corOriginal added"
+        - page: 3
+          plate: cor3-outer-angles
+          text: ["Inner white L on 4 and 5, short leg up.\nOuter L on the three blue tips, short leg up.", "Indre hvit L på 4 og 5, kort arm opp.\nYtre L på de tre blå endene, kort arm opp.", "Внутренний белый уголок на 4 и 5, коротким концом вверх.\nВнешний на три синих конца, короткой стороной вверх.", "Innerer weißer Winkel auf 4 und 5, kurzer Schenkel nach oben.\nÄußerer Winkel auf die drei blauen Enden, kurzer Schenkel nach oben."]
+          hint: "corOriginal added"
+        - page: 5
+          plate: cor3-first-t-and-pins
+          text: ["Build a separate T with the stem pointing back.\nPut black pins in its horizontal row, pointing out.", "Bygg en løs T med stammen bakover.\nSett svarte pinner utover i den vannrette raden.", "Соберите Т-деталь отдельно, ножкой назад.\nВставьте чёрные штифты наружу в горизонтальный ряд.", "Baue ein separates T mit dem Fuß nach hinten.\nStecke schwarze Stifte nach außen in die waagerechte Reihe."]
+          hint: "corOriginal added"
+        - page: 4
+          plate: cor3-first-tower
+          text: ["Hang the red L on the rear two pins, cross hole down.\nFit the tall grey L to the front pin, its foot pointing back.", "Heng den røde L-en på de to bakre pinnene med korshullet nederst.\nFest den høye grå L-en på fremste pinne med foten bakover.", "На два задних штифта наденьте красный уголок крестовым отверстием внизу.\nНа передний поставьте серый уголок короткой стороной назад.", "Hänge den roten Winkel mit dem Kreuzloch unten an die beiden hinteren Stifte.\nSetze den hohen grauen Winkel auf den vorderen Stift, den Fuß nach hinten."]
+          hint: "corOriginal added"
+        - page: 4
+          plate: cor3-colour-tower-pins
+          text: ["Push the long blue end through the back hole of the grey foot from inside.\nPress the blue cross into the red foot from outside.", "Før den lange blå enden innenfra gjennom bakre hull i den grå foten.\nTrykk det blå korset inn i den røde foten utenfra.", "Изнутри вставьте длинный синий конец в заднее отверстие серой опоры.\nСнаружи вставьте синий крест в красную опору.", "Stecke das lange blaue Ende von innen durch das hintere Loch im grauen Fuß.\nDrücke das blaue Kreuz von außen in den roten Fuß."]
+          hint: "corOriginal added"
+        - page: 5
+          plate: cor3-tower-mounting
+          text: ["Press both round ends into the white upright from inside.\nKeep the long pin below and its short end free.", "Trykk begge runde ender inn i den hvite stolpen innenfra.\nHold den lange pinnen nederst med den korte enden fri.", "Изнутри вставьте оба круглых конца в белую стойку.\nДлинный штифт внизу, короткий конец свободен.", "Drücke beide runden Enden von innen in die weiße Stütze.\nDer lange Stift sitzt unten, das kurze Ende bleibt frei."]
+          hint: "corOriginal added"
+    - title: ["Tool motor and sensors", "Verktøymotor og sensorer", "Мотор насадки и датчики", "Werkzeugmotor und Sensoren"]
       steps:
         - page: 5
-          text: ["Build the upright beside the first red hub. Pin the medium motor against it.", "Bygg støtten ved det første røde navet. Fest den mellomstore motoren til støtten.", "Соберите стойку рядом с первой красной ступицей. Прикрепите к ней средний мотор.", "Baue die Stütze neben der ersten roten Nabe. Befestige daran den mittleren Motor."]
+          plate: cor3-medium-motor
+          text: ["Set the side aside.\nInsert the 4L axle fully into the red centre socket.\nLeave 3 studs outside.", "Legg siden til side.\nSkyv 4L-akselen helt inn i det røde midthullet.\nLa 3 knotter stikke ut.", "Отложите боковину.\nВставьте ось 4L до упора в красное центральное гнездо.\nОставьте снаружи 3 модуля.", "Lege die Seite beiseite.\nSchiebe die 4L-Achse ganz in die rote Mittelbuchse.\nLass 3 Noppen herausragen."]
+          hint: "corOriginal added"
+        - page: 5
+          plate: cor3-drive-bevel
+          text: ["Slide the 12T double bevel up to the hub.\nLeave 2 studs free.", "Skyv det doble koniske 12T-hjulet inn til navet.\nLa 2 knotter være frie.", "Наденьте двойную коническую шестерню 12T до ступицы.\nОставьте 2 модуля свободными.", "Schiebe das 12T-Doppelkegelrad bis zur Nabe.\nLass 2 Noppen frei."]
+          hint: "corOriginal added"
+        - page: 6
+          plate: cor3-triangular-bracket
+          text: ["Stack the two thin triangles, points down.\nCentre the 3L axle through both front crosses.\nLeave 1 stud on each side.", "Legg de tynne trekantene sammen med spissene ned.\nSentrer 3L-akselen gjennom begge fremre kors.\nLa 1 knott stikke ut på hver side.", "Сложите два тонких треугольника вершинами вниз.\nВставьте ось 3L в передние кресты.\nОставьте по 1 модулю с обеих сторон.", "Lege die dünnen Dreiecke mit den Spitzen nach unten zusammen.\nZentriere die 3L-Achse in beiden vorderen Kreuzen.\nLass je 1 Noppe frei."]
+          hint: "corOriginal added"
+        - page: 6
+          plate: cor3-touch-pins
+          text: ["Hang a black 2L from the axle by its cross.\nPut the short blue end in the centre just below the long row.", "Heng en svart 2L på akselen etter korset.\nSett den korte blå enden i midten rett under den lange raden.", "Подвесьте чёрную 2L крестом на ось.\nВставьте короткий синий конец в центр под длинным рядом.", "Hänge einen schwarzen 2L am Kreuz auf die Achse.\nStecke das kurze blaue Ende mittig unter die lange Reihe."]
+          hint: "corOriginal added"
+        - page: 6
+          plate: cor3-button-rail
+          text: ["Slide the round hole of the second black 2L onto the blue pin.\nPoint its cross hole forward.", "Skyv det runde hullet på den andre svarte 2L-bjelken over den blå pinnen.\nLa korshullet peke frem.", "Наденьте вторую чёрную балку 2L круглым отверстием на синий штифт.\nНаправьте крестовое отверстие вперёд.", "Schiebe das runde Loch des zweiten schwarzen 2L-Balkens auf den blauen Stift.\nRichte das Kreuzloch nach vorn."]
+          hint: "corOriginal added"
+        - page: 7
+          plate: cor3-button-pegs
+          text: ["Fit the red 2L axle in the horizontal beam’s cross.\nFit the black pin in the lower hole of the hanging beam.", "Sett den røde 2L-akselen i korset på den vannrette bjelken.\nSett den svarte pinnen i det nederste hullet på bjelken som henger ned.", "Вставьте красную ось 2L в крест горизонтальной балки.\nВставьте чёрный штифт в нижнее отверстие свисающей балки.", "Stecke die rote 2L-Achse ins Kreuz des waagerechten Balkens.\nStecke den schwarzen Stift ins untere Loch des hängenden Balkens."]
+          hint: "corOriginal added"
+        - page: 7
+          plate: cor3-touch-sensor
+          text: ["Slide the touch sensor onto all three ends together.\nThe red button faces forward.\nThe red axle enters the centre cross hole.", "Skyv berøringssensoren inn på alle tre endene samtidig.\nDen røde knappen peker frem.\nDen røde akselen går inn i korshullet i midten.", "Наденьте датчик касания сразу на все три конца.\nКрасная кнопка смотрит вперёд.\nКрасная ось входит в центральное крестовое отверстие.", "Schiebe den Berührungssensor gleichzeitig auf alle drei Enden.\nDer rote Taster zeigt nach vorn.\nDie rote Achse greift ins mittlere Kreuzloch."]
+          hint: "corOriginal added"
+        - page: 7
+          plate: cor3-bumper
+          text: ["Fit the 2L axle in the button and slide a bush onto it.\nPress gently and release. It must spring back.", "Sett 2L-akselen i knappen og tre på en bøssing.\nTrykk forsiktig og slipp. Knappen skal fjære tilbake.", "Вставьте ось 2L в кнопку и наденьте втулку.\nМягко нажмите и отпустите. Кнопка должна вернуться.", "Stecke die 2L-Achse in den Taster und schiebe eine Buchse darauf.\nDrücke vorsichtig und lasse los. Die Taste muss zurückspringen."]
+          hint: "corOriginal added"
+        - page: 8
+          plate: cor3-colour-spacers
+          text: ["Turn the bracket over.\nInsert short blue ends in top holes 3 and 4 from the rear, and in the bottom hole.", "Snu festet.\nSett korte blå ender i øvre hull 3 og 4 bakfra og i det nederste hullet.", "Переверните крепление.\nВставьте короткие синие концы в верхние отверстия 3 и 4 сзади и в нижнее отверстие.", "Drehe den Halter um.\nStecke kurze blaue Enden oben in Loch 3 und 4 von hinten und unten ins letzte Loch."]
+          hint: "corOriginal added"
+        - page: 8
+          plate: cor3-sensor-links
+          text: ["Slide one red 3L over both top pins and the axle.\nSlide one blue 3L onto the bottom pin, pointing forward.\nBlack pin in the middle of blue.", "Tre en rød 3L over begge øvre pinner og akselen.\nTre en blå 3L på nederste pinne med enden frem.\nSvart pinne midt i blått.", "Наденьте красную 3L на верхние штифты и ось.\nНаденьте синюю 3L на нижний штифт концом вперёд.\nЧёрный штифт в середину синей балки.", "Schiebe einen roten 3L über beide oberen Stifte und die Achse.\nStecke einen blauen 3L nach vorn auf den unteren Stift.\nSchwarzer Stift in die Mitte von Blau."]
+          hint: "corOriginal added"
+        - page: 8
+          plate: cor3-sensor-fork
+          text: ["Add another 3L on each pair of pins.\nPut black pins in both free front holes.", "Sett en 3L til på hvert pinnepar.\nSett svarte pinner i begge frie hull foran.", "Поставьте ещё по 3L на каждую пару штифтов.\nВставьте чёрные штифты в свободные отверстия спереди.", "Setze einen weiteren 3L auf jedes Stiftpaar.\nStecke schwarze Stifte in die freien Löcher vorn."]
+          hint: "corOriginal added"
         - page: 9
-          text: ["Fit the two front sensors. One button points forward and one lens faces down.", "Monter de to sensorene foran. Knappen peker fremover og linsen ned.", "Установите два передних датчика. Кнопка направлена вперёд, а линза вниз.", "Montiere die beiden vorderen Sensoren. Die Taste zeigt nach vorne und die Linse nach unten."]
+          plate: cor3-colour-sensor
+          text: ["Press the colour sensor onto the pins with the windows down.\nLeave the top socket clear.", "Press fargesensoren på pinnene med vinduene ned.\nHold kontakten på toppen fri.", "Наденьте датчик цвета на штифты окошками вниз.\nОставьте верхний разъём свободным.", "Drücke den Farbsensor mit den Fenstern nach unten auf die Stifte.\nHalte die obere Buchse frei."]
+          hint: "corOriginal added"
+        - page: 9
+          plate: cor3-dock-sensors
+          text: ["Lift the rear of the triangles into the narrow slot under the medium motor.\nLine up the rear cross holes.", "Løft bakenden av trekantene inn i sporet under den mellomstore motoren.\nStill de bakre korshullene på linje.", "Поднимите заднюю часть треугольников в паз под средним мотором.\nСовместите задние крестовые отверстия.", "Hebe die Dreiecke hinten in den Schlitz unter dem mittleren Motor.\nRichte die hinteren Kreuzlöcher aus."]
+          hint: "corOriginal added"
+        - page: 9
+          plate: cor3-lock-both-triangles
+          text: ["Push a 3L axle through all four layers.\nBoth ends sit flush.", "Skyv en 3L-aksel gjennom alle fire lagene.\nBegge ender skal ligge i flukt.", "Проведите ось 3L через все четыре слоя.\nОба конца заподлицо.", "Stecke eine 3L-Achse durch alle vier Lagen.\nBeide Enden schließen bündig ab."]
+          hint: "corOriginal added"
+        - plate: cor3-sensor-leads
+          text: ["Power off. Colours trace the black leads, numbers name their EV3 ports.\nPlug 50 cm into the button, latch down, and let the lead hang.\nPlug 25 cm into the colour sensor, latch to the front, and loop it above.", "Strøm av. Fargene skiller de svarte kablene, tallene er portene på EV3.\nKoble 50 cm til knappen med låsetappen ned, og la kabelen henge.\nKoble 25 cm til fargesensoren med låsetappen frem, og legg kabelen i en løkke over den.", "Питание выключено. Цвета различают чёрные провода, цифры обозначают порты EV3.\nПодключите к кнопке провод 50 см защёлкой вниз и дайте ему свисать.\nПодключите к датчику цвета провод 25 см защёлкой вперёд и уложите петлёй сверху.", "Strom aus. Farben unterscheiden die schwarzen Kabel, Zahlen nennen den EV3-Anschluss.\nStecke 50 cm mit der Rastnase nach unten am Taster ein und lass das Kabel hängen.\nStecke 25 cm mit der Rastnase nach vorn am Farbsensor ein und lege oben eine Schlaufe."]
+          hint: "corCable"
+        - plate: cor3-tool-lead
+          text: ["Plug the other 25 cm lead into the medium motor, latch up.\nMark this lead A and loop it up on the button side.\nLeave all three ends loose, even when hidden later.", "Koble den andre kabelen på 25 cm til den mellomstore motoren med låsetappen opp.\nMerk kabelen A og legg løkken opp på knappsiden.\nLa alle tre endene være løse også når de ikke vises senere.", "Вставьте второй провод 25 см в средний мотор защёлкой вверх.\nПометьте кабель буквой A и поднимите петлю со стороны кнопки.\nОставьте все три конца свободными, даже когда их не видно на рисунках.", "Stecke das zweite 25-cm-Kabel mit der Rastnase nach oben in den mittleren Motor.\nMarkiere das Kabel mit A und lege die Schlaufe auf der Tasterseite nach oben.\nLass alle drei Enden frei, auch wenn sie später ausgeblendet sind."]
+          hint: "corCable"
+        - page: 5
+          plate: cor3-first-side-and-rear-shaft
+          text: ["Rest the rear drive lugs on the table while a helper supports the front from below.\nKeep lead 4 above the tower, 1 below the hubs and A outside.\nSlide the medium motor’s lower side hole onto the free blue pin.", "La de bakre motorfestene hvile på bordet mens en hjelper støtter fronten nedenfra.\nHold kabel 4 over tårnet, 1 under navene og A utenfor.\nSkyv det nedre sidehullet på den mellomstore motoren inn på den frie blå pinnen.", "Поставьте задние ушки мотора на стол, пока помощник поддерживает передний блок снизу.\nДержите провод 4 над стойкой, 1 под ступицами, A снаружи.\nНаденьте средний мотор нижним боковым отверстием на свободный синий штифт.", "Lege die hinteren Motorlaschen auf den Tisch, während jemand das Vorderteil von unten stützt.\nHalte Kabel 4 über dem Turm, 1 unter den Naben und A außen.\nSchiebe das untere Seitenloch des mittleren Motors auf den freien blauen Stift."]
+          hint: "corOriginal corCable"
+        - page: 12
+          plate: cor3-rear-shaft
+          text: ["Keep supporting the front so it cannot swing on the single pin.\nInsert the 5L axle one stud into the middle hole of the inner rear lug.\nLeave 4 studs free.", "Støtt fronten videre så den ikke svinger rundt den ene pinnen.\nSkyv 5L-akselen én knott inn i midthullet i det indre festet bak.\nLa 4 knotter være frie.", "Продолжайте поддерживать передний блок, чтобы он не качался на одном штифте.\nВведите ось 5L на один модуль в среднее отверстие внутреннего ушка сзади.\nОставьте 4 модуля свободными.", "Stütze das Vorderteil weiter ab, damit es sich nicht um den einzelnen Stift dreht.\nStecke die 5L-Achse eine Noppe tief ins mittlere Loch der inneren hinteren Lasche.\nLass 4 Noppen frei."]
+          hint: "corOriginal added"
+        - page: 12
+          plate: cor3-rear-spacers
+          text: ["Slide three full bushes onto this axle.\nLeave one stud for the second drive.", "Tre tre hele bøssinger på akselen.\nLa én knott stå fri til den andre motoren.", "Наденьте три полные втулки.\nОставьте один модуль для второго мотора.", "Schiebe drei ganze Buchsen auf die Achse.\nLass eine Noppe für den zweiten Motor frei."]
+          hint: "corOriginal added"
+    - title: ["Button side", "Knappsiden", "Сторона кнопки", "Tasterseite"]
+      steps:
+        - page: 14
+          plate: cor3-second-rail
+          text: ["Build the mirror side on the table, counting from the rear at the right.\nShort blue ends in holes 1, 3 and 4.\nBlack in 5, all long ends pointing out.", "Bygg den andre siden speilvendt på bordet og tell bakfra, fra høyre.\nKorte blå ender i hull 1, 3 og 4.\nSvart i 5, alle lange ender utover.", "Соберите вторую сторону на столе зеркально, считая от правого, заднего конца.\nКороткие синие концы в отверстия 1, 3 и 4.\nЧёрный в 5, все длинные концы наружу.", "Baue die Gegenseite spiegelverkehrt auf dem Tisch und zähle vom hinteren Ende rechts.\nKurze blaue Enden in Loch 1, 3 und 4.\nSchwarz in 5, alle langen Enden nach außen."]
+          hint: "corOriginal added"
+        - page: 13
+          plate: cor3-touch-drive
+          text: ["Slide the rear and front holes of the motor tab onto pins 1 and 3.\nThe red hub faces forward.", "Skyv bakre og fremre hull i motorfestet på pinne 1 og 3.\nDet røde navet peker frem.", "Наденьте крайние отверстия крепления мотора на штифты 1 и 3.\nКрасная ступица впереди.", "Schiebe die äußeren Löcher der Motorlasche auf Stift 1 und 3.\nDie rote Nabe liegt vorn."]
+          hint: "corOriginal added"
+        - page: 14
+          plate: cor3-opposite-drive
+          text: ["Inner white L on 4 and 5, short leg up.\nOuter L on the three blue tips, short leg up.", "Indre hvit L på 4 og 5, kort arm opp.\nYtre L på de tre blå endene, kort arm opp.", "Внутренний белый уголок на 4 и 5, коротким концом вверх.\nВнешний на три синих конца, короткой стороной вверх.", "Innerer weißer Winkel auf 4 und 5, kurzer Schenkel nach oben.\nÄußerer Winkel auf die drei blauen Enden, kurzer Schenkel nach oben."]
+          hint: "corOriginal added"
         - page: 11
-          text: ["Brace the sensor mounts before adding the second large motor.", "Avstiv sensorfestene før du monterer den andre store motoren.", "Укрепите крепления датчиков перед установкой второго большого мотора.", "Versteife die Sensorhalter, bevor du den zweiten großen Motor einsetzt."]
-    - title: ["Gears and wheels", "Tannhjul og hjul", "Шестерни и колёса", "Zahnräder und Räder"]
+          plate: cor3-second-t-and-pins
+          text: ["Build a separate T with the stem pointing back.\nPut black pins in its horizontal row, pointing out.", "Bygg en løs T med stammen bakover.\nSett svarte pinner utover i den vannrette raden.", "Соберите Т-деталь отдельно, ножкой назад.\nВставьте чёрные штифты наружу в горизонтальный ряд.", "Baue ein separates T mit dem Fuß nach hinten.\nStecke schwarze Stifte nach außen in die waagerechte Reihe."]
+          hint: "corOriginal added"
+        - page: 10
+          plate: cor3-second-tower
+          text: ["Hang the red L on the rear two pins, cross hole down.\nFit the tall grey L to the front pin, its foot pointing back.", "Heng den røde L-en på de to bakre pinnene med korshullet nederst.\nFest den høye grå L-en på fremste pinne med foten bakover.", "На два задних штифта наденьте красный уголок крестовым отверстием внизу.\nНа передний поставьте серый уголок короткой стороной назад.", "Hänge den roten Winkel mit dem Kreuzloch unten an die beiden hinteren Stifte.\nSetze den hohen grauen Winkel auf den vorderen Stift, den Fuß nach hinten."]
+          hint: "corOriginal added"
+        - page: 10
+          plate: cor3-touch-tower-pins
+          text: ["Push the long blue end through the back hole of the grey foot from inside.\nPress the blue cross into the red foot from outside.", "Før den lange blå enden innenfra gjennom bakre hull i den grå foten.\nTrykk det blå korset inn i den røde foten utenfra.", "Изнутри вставьте длинный синий конец в заднее отверстие серой опоры.\nСнаружи вставьте синий крест в красную опору.", "Stecke das lange blaue Ende von innen durch das hintere Loch im grauen Fuß.\nDrücke das blaue Kreuz von außen in den roten Fuß."]
+          hint: "corOriginal added"
+        - page: 10
+          plate: cor3-mount-second-tower
+          text: ["Press both round ends into the white upright from inside.\nKeep the long pin below and its short end free.", "Trykk begge runde ender inn i den hvite stolpen innenfra.\nHold den lange pinnen nederst med den korte enden fri.", "Изнутри вставьте оба круглых конца в белую стойку.\nДлинный штифт внизу, короткий конец свободен.", "Drücke beide runden Enden von innen in die weiße Stütze.\nDer lange Stift sitzt unten, das kurze Ende bleibt frei."]
+          hint: "corOriginal added"
+        - page: 17
+          plate: cor3-pinion
+          text: ["On the table, slide the second 12T bevel all the way to the stop of the dark 4L axle.", "På bordet skyver du det andre 12T-hjulet helt til stoppen på den mørke 4L-akselen.", "На столе наденьте вторую шестерню 12T до упора на тёмную ось 4L.", "Schiebe auf dem Tisch das zweite 12T-Kegelrad ganz bis zum Anschlag der dunklen 4L-Achse."]
+          hint: "corOriginal added"
+        - page: 17
+          plate: cor3-stopped-shaft
+          text: ["Feed the free end out through the grey upright, second hole from the bottom.\nThe bevel stays inside.\nHold this axle in place until step 37.", "Før den frie enden ut gjennom den grå stolpen, andre hull nedenfra.\nTannhjulet blir på innsiden.\nHold denne akselen på plass til trinn 37.", "Выведите ось наружу через второе снизу отверстие серой стойки.\nШестерня остаётся внутри.\nУдерживайте эту ось на месте до шага 37.", "Führe das freie Ende durch das zweite Loch von unten der grauen Stütze nach außen.\nDas Kegelrad bleibt innen.\nHalte diese Achse bis Schritt 37 in Position."]
+          hint: "corOriginal added"
+        - page: 13
+          plate: cor3-close-both-sides
+          text: ["Rest the drives side by side, lead 1 hanging below the hubs.\nHave your helper keep the front level and leads 4 and A up.\nAlign the rear axle and front blue pin, then close gently while turning the bevels into mesh.", "Legg motorene ved siden av hverandre med kabel 1 under navene.\nLa hjelperen holde fronten vannrett og kabel 4 og A oppe.\nRett inn bakakselen og den fremre blå pinnen, og skyv forsiktig sammen mens du vrir tannhjulene til de griper.", "Положите оба мотора рядом, оставив провод 1 свисать под ступицами.\nПусть помощник держит передний блок ровно, а провода 4 и A наверху.\nСовместите заднюю ось и передний синий штифт, затем плавно сдвигайте боковины, поворачивая шестерни до зацепления.", "Lege beide Antriebsmotoren nebeneinander, sodass Kabel 1 unter den Naben hängt.\nDein Helfer hält das Vorderteil waagerecht und die Kabel 4 und A hoch.\nRichte Hinterachse und vorderen blauen Stift aus, schiebe vorsichtig zusammen und drehe die Kegelräder, bis sie greifen."]
+          hint: "corOriginal corDetail corCable"
+    - title: ["Gears and guards", "Tannhjul og vern", "Шестерни и защита", "Zahnräder und Schutz"]
       steps:
-        - page: 19
-          text: ["Fasten one large gear to each red drive hub with two pins. The wheel axles will pass through the centres.", "Fest ett stort tannhjul til hvert røde drivnav med to pinner. Hjulakslene skal gå gjennom midten.", "Закрепите на каждой красной ступице большую шестерню двумя штифтами. Оси колёс будут проходить через центры шестерён.", "Befestige je ein großes Zahnrad mit zwei Stiften an jeder roten Antriebsnabe. Die Radachsen laufen später durch die Mitte."]
+        - page: 17
+          plate: cor3-lower-gear
+          text: ["Slide a grey 16T gear onto the dark axle.\nFit one bush at the tip of the forward axle.\nLeave a small running gap so the bevels turn freely.", "Tre et grått 16T-hjul på den mørke akselen.\nSett en bøssing ytterst på akselen foran.\nLa det være litt klaring så hjulene roterer fritt.", "Наденьте серую шестерню 16T на тёмную ось.\nНа кончик передней оси наденьте втулку.\nОставьте небольшой зазор для свободного вращения.", "Schiebe ein graues 16T-Rad auf die dunkle Achse.\nSetze eine Buchse auf die Spitze der vorderen Achse.\nLass etwas Spiel, damit die Kegelräder frei laufen."]
+          hint: "corOriginal corDetail added"
+        - page: 15
+          plate: cor3-yellow-pair
+          text: ["Keep the drives on the table, the front supported and the leads clear.\nPinch both half bushes together with their crosses aligned.\nHold them between the bottom holes of the two black T pieces.", "La motorene hvile på bordet med støtte under fronten og kablene unna.\nKlem halvbøssingene sammen med korsene på linje.\nHold dem mellom de nederste hullene i de svarte T-delene.", "Оставьте моторы на столе с опорой под передним блоком, не зажимая провода.\nЗажмите пальцами обе полувтулки, совместив кресты.\nДержите их между нижними отверстиями чёрных Т-деталей.", "Lass die Motoren auf dem Tisch, das Vorderteil abgestützt und die Kabel frei.\nHalte die Halbbuchsen mit ausgerichteten Kreuzen zusammen.\nHalte sie zwischen die unteren Löcher der schwarzen T-Stücke."]
+          hint: "corOriginal corDetail added"
+        - page: 15
+          plate: cor3-transverse-output
+          text: ["Feed the 9L axle from the colour side through the grey upright and black T.\nSlide it through both half bushes before letting go.\nPush through the other side, leaving 2 studs free at each end.", "Før 9L-akselen fra fargesiden gjennom den grå stolpen og den svarte T-delen.\nSkyv den gjennom begge halvbøssingene før du slipper.\nSkyv gjennom den andre siden med 2 knotter fri i hver ende.", "Со стороны датчика цвета проденьте ось 9L через серую стойку и чёрную Т-деталь.\nОтпустите полувтулки, когда ось пройдёт через обе.\nПродвиньте ось через вторую сторону, оставив по 2 модуля снаружи.", "Schiebe die 9L-Achse von der Farbseite durch die graue Stütze und das schwarze T.\nLass beide Halbbuchsen erst los, wenn die Achse hindurchgeht.\nSchiebe sie durch die Gegenseite und lass beidseits 2 Noppen frei."]
+          hint: "corOriginal corDetail added"
+        - page: 16
+          plate: cor3-outer-gear-pair
+          text: ["Add the other 16T gear above the first and mesh their teeth.\nAdd a full bush on the colour side.\nLeave 1 stud free at each end.", "Sett det andre 16T-hjulet over det første så tennene griper inn.\nSett en hel bøssing på fargesiden.\nLa 1 knott være fri i hver ende.", "Наденьте вторую шестерню 16T над первой, зацепив зубья.\nСо стороны цвета поставьте полную втулку.\nОставьте по 1 модулю с краёв.", "Setze das zweite 16T-Rad über das erste und verzahne beide.\nSetze eine ganze Buchse auf die Farbseite.\nLass an beiden Enden 1 Noppe frei."]
+          hint: "corOriginal corDetail added"
+        - page: 16
+          plate: cor3-output-sleeves
+          text: ["Push both red sleeves up to their internal dividers.\nLeave their outer sockets open.\nGently turn a sleeve and check both gear pairs run freely.", "Skyv begge røde hylser til skilleveggen inni.\nLa de ytre hullene være åpne.\nDrei en hylse forsiktig og sjekk at begge tannhjulspar går fritt.", "Наденьте красные муфты до внутренних перегородок.\nНаружные гнёзда оставьте свободными.\nОсторожно поверните муфту и проверьте свободный ход обеих пар шестерён.", "Schiebe beide roten Hülsen bis zur inneren Trennwand.\nLass die äußeren Buchsen offen.\nDrehe eine Hülse vorsichtig und prüfe beide Zahnradpaare auf freien Lauf."]
+          hint: "corOriginal corDetail added"
+        - page: 17
+          plate: cor3-front-axle-pins
+          text: ["On both white arms insert an axle pin just behind the tower pin, round end in and cross out.", "Sett en akselpinne rett bak tårnpinnen på begge hvite armer, rund ende inn og kors ut.", "На обоих белых рычагах сразу за штифтами стоек вставьте штифты с осью круглым концом внутрь, крестом наружу.", "Setze an beiden weißen Armen direkt hinter dem Turmstift einen Achsstift ein, rundes Ende nach innen, Kreuz nach außen."]
+          hint: "corOriginal corDetail added"
+        - page: 17
+          plate: cor3-two-short-arms
+          text: ["Put each red L on a blue cross with its long leg forward.\nThe button-side tip bends DOWN. The colour-side tip bends UP.", "Sett hver røde L på et blått kors med den lange armen frem.\nSpissen ved knappen bøyer NED. Spissen ved fargesensoren bøyer OPP.", "На каждый синий крест наденьте красный уголок длинной стороной вперёд.\nКонец у кнопки направлен ВНИЗ. У датчика цвета — ВВЕРХ.", "Stecke die roten Winkel mit langem Arm nach vorn auf die blauen Kreuze.\nDie Spitze am Taster zeigt nach UNTEN. Die am Farbsensor zeigt nach OBEN."]
+          hint: "corOriginal corDetail added"
+        - page: 18
+          plate: cor3-front-block-pins
+          text: ["Put two black pins in the front two holes of each long horizontal leg.\nLeave the bent tips free.", "Sett to svarte pinner i de to fremste hullene i hver lange vannrette arm.\nLa de bøyde endene være frie.", "Вставьте по два чёрных штифта в два передних отверстия каждой длинной стороны.\nЗагнутые концы оставьте свободными.", "Setze zwei schwarze Stifte in die vorderen beiden Löcher jedes langen waagerechten Arms.\nLass die gebogenen Enden frei."]
+          hint: "corOriginal corDetail added"
+        - page: 18
+          plate: cor3-front-support-blocks
+          text: ["Press a dark block onto each pair of pins.\nThe vertical cross hole goes at the front.", "Press en mørk kloss på hvert pinnepar.\nDet loddrette korshullet skal være foran.", "Наденьте тёмный блок на каждую пару штифтов.\nВертикальное крестовое отверстие впереди.", "Drücke einen dunklen Block auf jedes Stiftpaar.\nDas senkrechte Kreuzloch liegt vorn."]
+          hint: "corOriginal corDetail added"
+    - title: ["Rear supports", "Støtter bak", "Задние опоры", "Hintere Stützen"]
+      steps:
         - page: 20
-          text: ["Extend the rear frame and fit the ball caster underneath.", "Forleng rammen bakover og fest kulehjulet under.", "Удлините раму сзади и установите снизу шаровую опору.", "Verlängere den Rahmen nach hinten und befestige die Kugelrolle darunter."]
-        - page: 27
-          text: ["Run the white beams around the gears. Insert each wheel axle from outside.", "Legg de hvite bjelkene rundt tannhjulene. Sett inn hjulakslene utenfra.", "Поставьте белые балки вокруг шестерён. Вставьте оси колёс снаружи.", "Führe die weißen Balken um die Zahnräder. Stecke die Radachsen von außen ein."]
-        - page: 32
-          text: ["Mount the EV3 above the motors and lock it with the curved braces.", "Fest EV3-klossen over motorene og lås den med de bøyde støttene.", "Установите EV3 над моторами и закрепите изогнутыми распорками.", "Setze den EV3 über die Motoren und sichere ihn mit den gebogenen Streben."]
-    - title: ["Interchangeable tools", "Utskiftbare verktøy", "Сменные насадки", "Wechselwerkzeuge"]
+          plate: cor3-rear-lugs
+          text: ["Turn the base upside down.\nPlace a black № 1 block between the rear lugs, cross facing back.\nUse step 47 to secure each side in turn.", "Snu understellet opp ned.\nLegg en svart blokk nr. 1 mellom de bakre ørene med krysset bakover.\nFest én side om gangen som i trinn 47.", "Переверните основание.\nПоместите чёрный блок № 1 между задними проушинами крестом назад.\nЗакрепите стороны по очереди по шагу 47.", "Drehe das Fahrgestell um.\nSetze einen schwarzen Block Nr. 1 zwischen die hinteren Laschen, Kreuz nach hinten.\nSichere jede Seite einzeln wie in Schritt 47."]
+          hint: "corOriginal added"
+        - page: 20
+          plate: cor3-rear-anchors
+          text: ["Push the long blue ends through the outer lugs into the blocks.\nPut black pins in the outer lugs two holes forward.", "Før lange blå ender gjennom de ytre festene og inn i klossene.\nSett svarte pinner i de ytre festene to hull lenger frem.", "Вставьте длинные синие концы сквозь внешние ушки в блоки.\nУстановите чёрные штифты на два отверстия впереди снаружи.", "Stecke die langen blauen Enden durch die äußeren Laschen in die Blöcke.\nSetze schwarze Stifte außen zwei Löcher weiter vorn ein."]
+          hint: "corOriginal corDetail added"
+        - page: 20
+          plate: cor3-side-frames
+          text: ["Lay both frames flat with the long sides front to back.\nCounting from the rear, slide side holes 2 and 3 onto the pins.\nLeave the rear side hole empty.", "Legg rammene flatt med langsidene i kjøreretningen.\nTell bakfra og skyv sidehull 2 og 3 inn på pinnene.\nLa det bakerste sidehullet stå tomt.", "Положите обе рамки плашмя длинными сторонами вдоль корпуса.\nСчитая сзади, наденьте боковые отверстия 2 и 3 на штифты.\nЗаднее боковое отверстие оставьте пустым.", "Lege beide Rahmen flach mit den langen Seiten in Fahrtrichtung.\nZähle von hinten und schiebe die seitlichen Löcher 2 und 3 auf die Stifte.\nLass das hintere Seitenloch frei."]
+          hint: "corOriginal added"
+        - page: 22
+          plate: cor3-caster-yoke
+          text: ["Build a caster on the table.\nSlide the long end of a blue pin into the round hole.\nLeave 1 stud free at each end.", "Bygg et kulehjul på bordet.\nSkyv den lange enden av en blå pinne inn i rundhullet.\nLa 1 knott stikke ut på hver side.", "Соберите шаровую опору отдельно.\nВставьте длинный конец синего штифта в круглое отверстие.\nОставьте по 1 модулю с обеих сторон.", "Baue eine Kugelrolle auf dem Tisch.\nSchiebe das lange Ende eines blauen Stifts ins Rundloch.\nLass je 1 Noppe frei."]
+          hint: "corOriginal added"
+        - page: 22
+          plate: cor3-caster-red
+          text: ["Fit the red blocks over the ends.\nThe vertical holes sit below the pin, one on each outer edge.", "Sett de røde klossene på endene.\nDe loddrette hullene skal være under pinnen, ett på hver ytterkant.", "Наденьте красные блоки на концы.\nВертикальные отверстия должны быть под штифтом, по одному с каждого внешнего края.", "Setze die roten Blöcke auf die Enden.\nDie senkrechten Löcher sitzen unter dem Stift, je eines am äußeren Rand."]
+          hint: "corOriginal added"
+        - page: 22
+          plate: cor3-caster-pins
+          text: ["Insert one black pin in each lower hole, ends facing forward.", "Sett en svart pinne i hvert nedre hull med endene frem.", "Вставьте по чёрному штифту в нижние отверстия концами вперёд.", "Stecke je einen schwarzen Stift mit dem Ende nach vorn in die unteren Löcher."]
+          hint: "corOriginal added"
+        - page: 22
+          plate: cor3-caster-cup
+          text: ["Slide the cup onto the black pins from the front.\nThe opening faces down.", "Tre koppen inn på de svarte pinnene forfra.\nÅpningen vender ned.", "Надвиньте держатель на чёрные штифты спереди.\nОткрытая сторона внизу.", "Schiebe die Schale von vorn auf die schwarzen Stifte.\nDie Öffnung zeigt nach unten."]
+          hint: "corOriginal added"
+        - page: 23
+          plate: cor3-caster-lock
+          text: ["Push a red 2L axle down through the grey block into the cup.\nStop flush with the top.", "Skyv en rød 2L-aksel ned gjennom den grå klossen og inn i koppen.\nStopp i flukt med toppen.", "Вставьте красную ось 2L сверху через серый блок в держатель.\nОстановитесь заподлицо с верхом.", "Drücke eine rote 2L-Achse durch den grauen Block in die Schale.\nSie schließt oben bündig ab."]
+          hint: "corOriginal added"
+        - page: 21
+          plate: cor3-upper-blocks
+          text: ["Fit the round ends of two axle pins into the outer red holes.\nLower the black blocks over the crosses, paired holes towards the motors.", "Sett de runde endene av to akselpinner i de ytterste røde hullene.\nSenk de svarte klossene over korsene med hullparene mot motorene.", "Вставьте круглые концы двух штифтов с осью в крайние красные отверстия.\nОпустите на кресты чёрные блоки парами отверстий к моторам.", "Stecke die runden Enden zweier Achsstifte in die äußeren roten Löcher.\nSetze die schwarzen Blöcke auf die Kreuze, die Lochpaare zu den Motoren."]
+          hint: "corOriginal added"
+        - page: 21
+          plate: cor3-rear-pegs
+          text: ["Face the front of the bracket.\nPut a black pin in each top hole and a blue axle pin below it.\nBoth cross ends point forward.", "Se på festet forfra.\nSett en svart pinne i hvert øvre hull og en blå akselpinne under.\nBegge korsendene peker fremover.", "Посмотрите на крепление спереди.\nВ верхние отверстия вставьте чёрные штифты, под ними — синие штифты с осью.\nОба креста смотрят вперёд.", "Schau von vorn auf den Halter.\nSetze oben je einen schwarzen Stift ein, darunter einen blauen Achsstift.\nBeide Kreuzenden zeigen nach vorn."]
+          hint: "corOriginal added"
+        - page: 23
+          plate: cor3-install-caster
+          text: ["Keep the base upside down and slide the caster in from behind.\nBlue crosses enter the black blocks and black pins enter the motor tabs.", "Hold understellet opp ned og skyv inn kulehjulet bakfra.\nBlå kors går i de svarte klossene og svarte pinner i motorfestene.", "Держите основание вверх дном и задвиньте шаровую опору сзади.\nСиние кресты входят в чёрные блоки, чёрные штифты в ушки моторов.", "Lass das Fahrgestell auf dem Kopf und schiebe die Kugelhalterung von hinten ein.\nBlaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen."]
+          hint: "corOriginal added"
+        - page: 22
+          plate: cor3-ball
+          text: ["Press the steel ball into the cup from below.\nCheck it rolls freely.", "Trykk stålkulen inn i koppen nedenfra.\nSjekk at den ruller fritt.", "Вставьте стальной шар в держатель снизу.\nУбедитесь, что он свободно вращается.", "Drücke die Stahlkugel von unten in die Schale.\nPrüfe, ob sie frei rollt."]
+          hint: "corOriginal corDetail added"
+    - title: ["Rear bridge", "Bakre bro", "Задняя перемычка", "Hintere Brücke"]
       steps:
-        - page: 38
-          text: ["For the collector, close the square frame and add two upright arms with yellow bushes.", "Til oppsamleren lukker du den firkantede rammen og setter på to armer med gule bøssinger.", "Для захвата замкните квадратную раму и установите две стойки с жёлтыми втулками.", "Schließe für den Sammler den quadratischen Rahmen und ergänze zwei Stützen mit gelben Buchsen."]
-        - page: 43
-          text: ["For the fork, pin the two white sides to the black mount and add red tips.", "Til gaffelen fester du de to hvite sidene til det svarte festet og setter på røde spisser.", "Для вилки закрепите две белые боковины на чёрном держателе и добавьте красные наконечники.", "Befestige für die Gabel beide weißen Seiten am schwarzen Halter und setze die roten Spitzen auf."]
-        - page: 49
-          text: ["Alternatively, fit the short black arm with the yellow bush.", "Som alternativ kan du montere den korte svarte armen med gul bøssing.", "Другой вариант — короткий чёрный рычаг с жёлтой втулкой.", "Alternativ kannst du den kurzen schwarzen Arm mit der gelben Buchse montieren."]
+        - plate: cor3-drive-leads
+          text: ["Power off. Set the base upright with the rear facing you.\nClick 35 cm leads into both large motors, latch up. B is on the button side, C on the colour side.\nCurve the leads outwards beyond the rigid plugs.", "Strøm av. Sett understellet riktig vei med bakenden mot deg.\nKlikk kabler på 35 cm inn i begge store motorer med låsetappen opp. B er på knappsiden, C på fargesiden.\nBøy kablene utover etter de stive pluggene.", "Питание выключено. Поставьте основание задней стороной к себе, шариком вниз.\nВставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка. B со стороны кнопки, C со стороны датчика цвета.\nОтведите провода в стороны, не сгибая штекеры.", "Strom aus. Stelle das Fahrgestell aufrecht mit dem Heck zu dir.\nLass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten. B ist auf der Tasterseite, C auf der Farbseite.\nFühre die Kabel erst hinter den festen Steckern nach außen."]
+          hint: "corCable"
+        - page: 25
+          plate: cor3-rear-bridge
+          text: ["Make a separate rear bridge.\nPut a № 6 elbow at each end of a 5L axle.", "Bygg bakbroen separat.\nSett en vinkel nr 6 i hver ende av en 5L-aksel.", "Соберите заднюю перемычку отдельно.\nНа концы оси 5L наденьте уголки № 6.", "Baue die hintere Brücke separat.\nStecke auf jedes Ende einer 5L-Achse einen Winkel № 6."]
+          hint: "corOriginal added"
+        - page: 26
+          plate: cor3-tan-supports
+          text: ["Cross ends of the tan pins go down into the elbows, round ends up.", "Sett de beige korsendene ned i vinklene med de runde endene opp.", "Вставьте бежевые штифты крестом вниз, круглым концом вверх.", "Setze die beigen Stifte mit dem Kreuz nach unten ein, die runden Enden zeigen nach oben."]
+          hint: "corOriginal added"
+        - page: 25
+          plate: cor3-bridge-pins
+          text: ["With the tan pins up, push the long blue ends through from the front.\nThe short ends point towards the motors.", "Hold de beige pinnene opp og skyv de lange blå endene gjennom forfra.\nDe korte endene peker mot motorene.", "Держите бежевые штифты вверх и вставьте длинные синие концы спереди.\nКороткие концы смотрят к моторам.", "Halte die beigen Stifte nach oben und schiebe die langen blauen Enden von vorn durch.\nDie kurzen Enden zeigen zu den Motoren."]
+          hint: "corOriginal added"
+        - page: 25
+          plate: cor3-rear-sleeves
+          text: ["Turn to the back and slide a grey sleeve onto each long end.\nPut a black pin in the free end of each sleeve.", "Snu til baksiden og skyv en grå hylse på hver lange ende.\nSett en svart pinne i den frie enden av hver hylse.", "Поверните задней стороной к себе и наденьте серые муфты на длинные концы.\nВ открытые концы трубок вставьте чёрные штифты.", "Drehe die Rückseite zu dir und schiebe eine graue Hülse auf jedes lange Ende.\nSetze einen schwarzen Stift ins freie Ende jeder Hülse."]
+          hint: "corOriginal added"
+        - page: 26
+          plate: cor3-bridge-frame
+          text: ["Attach the upright frame at its two top corners.\nThe two short blue ends face away from the frame.", "Fest den stående rammen i begge øvre hjørner.\nDe to korte blå endene peker vekk fra rammen.", "Закрепите вертикальную раму за два верхних угла.\nДва коротких синих конца направлены от рамки.", "Befestige den senkrechten Rahmen an den oberen Ecken.\nDie beiden kurzen blauen Enden zeigen vom Rahmen weg."]
+          hint: "corOriginal added"
+        - page: 26
+          plate: cor3-install-back-frame
+          text: ["Check by hand that both drive plugs and the button plug sit straight with slack.\nKeep the tan pins up and both drive leads outside.\nPress the short blue ends into the top rear motor holes.", "Kjenn at begge drivpluggene og knappepluggen sitter rett uten strekk.\nHold de beige pinnene opp og begge motorkablene utenfor.\nTrykk de korte blå endene inn i de øverste hullene bak på motorene.", "Проверьте рукой, что оба штекера приводов и штекер кнопки стоят прямо, без натяжения.\nБежевые штифты вверх, оба провода приводов наружу.\nВставьте короткие синие концы в верхние задние отверстия моторов.", "Prüfe von Hand, ob beide Antriebsstecker und der Tasterstecker gerade und ohne Zug sitzen.\nHalte die beigen Stifte oben und beide Antriebskabel außen.\nDrücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."]
+          hint: "corOriginal corDetail corCable"
+        - page: 24
+          plate: cor3-bar-pins
+          text: ["Under the frame put a black pin in the centre.\nPut the short ends of the long blue pins in the two outer holes.", "Sett en svart pinne midt under rammen.\nSett kortendene på de lange blå pinnene i de to ytterste hullene.", "Снизу вставьте чёрный штифт в центр рамы.\nВставьте длинные синие штифты короткими концами в два крайних отверстия.", "Stecke unten mittig einen schwarzen Stift in den Rahmen.\nStecke die langen blauen Stifte mit den kurzen Enden in die beiden äußeren Löcher."]
+          hint: "corOriginal corDetail added"
+        - page: 24
+          plate: cor3-rear-bar
+          text: ["Centre the 13L beam under the three pins.\nBoth blue tips must project below it.", "Sentrer 13L-bjelken under de tre pinnene.\nBegge blå spisser skal stikke ut på undersiden.", "Установите балку 13L по центру на три штифта.\nСиние концы должны выступать снизу.", "Zentriere den 13L-Balken unter den drei Stiften.\nBeide blauen Spitzen müssen unten herausragen."]
+          hint: "corOriginal corDetail added"
+        - page: 23
+          plate: cor3-guard-pins
+          text: ["Count from the back on each outer rail of the flat frames.\nPush the round blue ends up into hole 3, crosses down.\nPut black pins one hole in from the ends of the 13L beam.", "Tell bakfra på ytterkanten av hver flat ramme.\nSkyv de runde blå endene opp i hull 3 med korsene ned.\nSett svarte pinner i det andre hullet fra hver ende på 13L-bjelken.", "Считайте от заднего края каждой рамки по внешней стороне.\nСнизу вверх вставьте круглые синие концы в отверстия 3, крестами вниз.\nПоставьте чёрные штифты во вторые отверстия от концов балки на 13 отверстий.", "Zähle am Außenrand beider flacher Rahmen von hinten.\nSchiebe die runden blauen Enden von unten in Loch 3, Kreuze nach unten.\nStecke schwarze Stifte ins zweite Loch von jedem Ende des 13L-Balkens."]
+          hint: "corOriginal corDetail added"
+        - page: 23
+          plate: cor3-lower-corners
+          text: ["Press each white bend up onto all three ends.\nThe long leg follows the rear bar.", "Trykk hver hvite vinkel opp på alle tre ender.\nDen lange armen følger bakbjelken.", "Наденьте снизу каждый белый уголок сразу на три конца.\nДлинное плечо вдоль задней балки.", "Drücke jeden weißen Winkel von unten auf alle drei Enden.\nDer lange Schenkel folgt dem hinteren Balken."]
+          hint: "corOriginal corDetail added"
+    - title: ["Wheels", "Hjul", "Колёса", "Räder"]
+      steps:
+        - page: 31
+          plate: cor3-button-side-axle
+          text: ["On the button side slide an 8L axle through the motor hub until flush inside.\nFit a full bush against the hub.", "På knappsiden skyver du en 8L-aksel gjennom motornavet til den flukter på innsiden.\nSett en hel bøssing mot navet.", "Со стороны кнопки вставьте ось 8L в ступицу мотора заподлицо с внутренней стороной.\nНаденьте полную втулку вплотную к ступице.", "Schiebe auf der Tasterseite eine 8L-Achse innen bündig durch die Motornabe.\nSetze eine ganze Buchse an die Nabe."]
+          hint: "corOriginal corDetail added"
+        - page: 31
+          plate: cor3-first-tyre
+          text: ["Seat the tyre evenly around the rim.\nThe face marked ✓ goes towards the motor.", "Legg dekket jevnt rundt felgen.\nSiden med ✓ skal vende mot motoren.", "Ровно наденьте шину на обод.\nСторона со знаком ✓ обращена к мотору.", "Ziehe den Reifen gleichmäßig auf die Felge.\nDie mit ✓ markierte Seite zeigt zum Motor."]
+          hint: "corOriginal added"
+        - page: 31
+          plate: cor3-first-outer-bush
+          text: ["Push the wheel against the inner bush, then add the outer bush.\nLeave 1 stud of axle free for the bearing.", "Skyv hjulet inn til den indre bøssingen og sett på den ytre.\nLa 1 knott av akselen stå fri til lageret.", "Прижмите колесо к внутренней втулке и наденьте внешнюю.\nОставьте 1 модуль оси для опоры.", "Schiebe das Rad bis zur inneren Buchse und füge die äußere an.\nLass 1 Noppe der Achse für das Lager frei."]
+          hint: "corOriginal corDetail added"
+        - page: 31
+          plate: cor3-colour-side-axle
+          text: ["On the colour side insert the second 8L axle flush inside the hub.\nAdd the inner bush.", "På fargesiden setter du den andre 8L-akselen i flukt med innsiden av navet.\nSett på den indre bøssingen.", "Со стороны датчика цвета вставьте вторую ось 8L заподлицо с внутренним краем ступицы.\nДобавьте внутреннюю втулку.", "Setze auf der Farbseite die zweite 8L-Achse innen bündig in die Nabe.\nSchiebe die innere Buchse auf."]
+          hint: "corOriginal corDetail added"
+        - page: 31
+          plate: cor3-second-tyre
+          text: ["Fit the second tyre.\nThe face marked ✓ goes towards the motor.", "Monter det andre dekket.\nSiden med ✓ skal vende mot motoren.", "Наденьте вторую шину.\nСторона со знаком ✓ обращена к мотору.", "Ziehe den zweiten Reifen auf.\nDie mit ✓ markierte Seite zeigt zum Motor."]
+          hint: "corOriginal added"
+        - page: 31
+          plate: cor3-second-outer-bush
+          text: ["Push the wheel against the inner bush, then add the outer bush.\nLeave 1 stud of axle free for the bearing.", "Skyv hjulet inn til den indre bøssingen og sett på den ytre.\nLa 1 knott av akselen stå fri til lageret.", "Прижмите колесо к внутренней втулке и наденьте внешнюю.\nОставьте 1 модуль оси для опоры.", "Schiebe das Rad bis zur inneren Buchse und füge die äußere an.\nLass 1 Noppe der Achse für das Lager frei."]
+          hint: "corOriginal corDetail added"
+    - title: ["Wheel guards", "Hjulvern", "Защита колёс", "Radschutz"]
+      steps:
+        - page: 27
+          plate: cor3-rail-pins
+          text: ["Count from the back along each frame’s outer edge.\nPush black pins up into holes 5 and 7, including the front corner.", "Tell bakfra langs ytterkanten av hver ramme.\nTrykk svarte pinner opp i hull 5 og 7, det siste i fremre hjørne.", "Считайте от заднего края рамки по внешней стороне.\nВставьте чёрные штифты снизу в отверстия 5 и 7, последнее в переднем углу.", "Zähle am Außenrand jedes Rahmens von hinten.\nDrücke schwarze Stifte von unten in Loch 5 und 7, das letzte an der vorderen Ecke."]
+          hint: "corOriginal corDetail added"
+        - page: 27
+          plate: cor3-side-rails
+          text: ["Fit the grey 7L rails beneath the pins.\nLeave one hole behind the rear pin and three ahead of the front pin.", "Fest de grå 7L-skinnene under pinnene.\nLa ett hull stå fritt bak bakerste pinne og tre foran fremste pinne.", "Установите снизу серые рейки 7L.\nЗа задним штифтом оставьте одно отверстие, перед передним три.", "Setze die grauen 7L-Schienen unten auf.\nLass hinter dem hinteren Stift ein Loch und vor dem vorderen drei Löcher frei."]
+          hint: "corOriginal corDetail added"
+        - page: 27
+          plate: cor3-rail-tip-pins
+          text: ["Put a black pin down through the front hole of each rail.\nLeave the top halves free.", "Sett en svart pinne ned i det fremste hullet på hver skinne.\nLa øvre halvdel stå fri.", "Вставьте чёрные штифты сверху в передние отверстия реек.\nОставьте верхние половины свободными.", "Stecke je einen schwarzen Stift von oben ins vordere Loch jeder Schiene.\nDie obere Hälfte bleibt frei."]
+          hint: "corOriginal corDetail added"
+        - page: 27
+          plate: cor3-rail-tips
+          text: ["On the front of each rail attach a black 2L beam by its round hole.\nIts cross hole projects forward.", "Fest en svart 2L-bjelke med rundhullet oppå fremre ende av hver skinne.\nKorshullet stikker frem.", "Сверху на передние концы реек закрепите чёрные балки 2L круглыми отверстиями.\nКрестовые отверстия выступают вперёд.", "Befestige oben am vorderen Ende jeder Schiene einen schwarzen 2L-Balken am Rundloch.\nDas Kreuzloch ragt nach vorn."]
+          hint: "corOriginal added"
+        - page: 28
+          plate: cor3-upper-post-axles
+          text: ["Insert a short red axle upwards into each front grey block.\nLeave one stud below.", "Sett en kort rød aksel opp i hver grå kloss foran.\nLa én knott stikke ut under.", "Снизу вставьте короткие красные оси в передние серые блоки.\nОставьте снизу по одному модулю.", "Schiebe eine kurze rote Achse von unten in jeden vorderen grauen Block.\nLass unten eine Noppe frei."]
+          hint: "corOriginal corDetail added"
+        - page: 28
+          plate: cor3-front-pillars
+          text: ["Slide a № 2 connector over each red end.\nThe round holes face out towards the wheels.", "Skyv en kobling nr 2 over hver rød ende.\nDe runde hullene vender ut mot hjulene.", "На красные концы наденьте соединители № 2.\nКруглые отверстия смотрят наружу, к колёсам.", "Schiebe einen Verbinder № 2 auf jedes rote Ende.\nDie runden Löcher zeigen nach außen zu den Rädern."]
+          hint: "corOriginal corDetail added"
+        - page: 28
+          plate: cor3-lower-post-axles
+          text: ["Push four red 2L axles up from below, one per post and rail tip.\nLeave one stud pointing down on each.", "Skyv fire røde 2L-aksler opp nedenfra, én i hver stolpe og skinnespiss.\nLa én knott stikke ned på hver.", "Вставьте четыре красные оси 2L снизу вверх в стойки и концы реек.\nОставьте по одному модулю снизу.", "Schiebe vier rote 2L-Achsen von unten in die Pfosten und Schienenenden.\nLass jeweils eine Noppe nach unten herausragen."]
+          hint: "corOriginal corDetail added"
+        - page: 30
+          plate: cor3-button-side-bearing
+          text: ["Slide the round middle bearing onto the button-side axle.", "Tre det runde midtlageret på akselen på knappsiden.", "Наденьте опору центральным круглым отверстием на ось со стороны кнопки.", "Schiebe das runde Mittellager auf die Achse der Tasterseite."]
+          hint: "corOriginal corDetail added"
+        - page: 30
+          plate: cor3-button-bearing-pins
+          text: ["Push two blue cross ends up into its outer holes, round tips down.", "Skyv to blå korsender opp i de ytre hullene, med runde spisser ned.", "Вставьте два синих штифта в крайние отверстия крестами вверх, круглыми концами вниз.", "Drücke zwei blaue Kreuzenden nach oben in die äußeren Löcher, runde Spitzen nach unten."]
+          hint: "corOriginal corDetail added"
+        - page: 30
+          plate: cor3-button-side-guard
+          text: ["Press the white guard up onto both red axles and both blue pins together.\nIts short end turns towards the centre at the front.", "Trykk den hvite skjermen opp på begge røde aksler og begge blå pinner samtidig.\nDen korte enden vender inn mot midten foran.", "Снизу надвиньте белое ограждение одновременно на две красные оси и два синих штифта.\nКороткий конец спереди направлен к центру.", "Drücke den weißen Bügel gleichzeitig von unten auf beide roten Achsen und blauen Stifte.\nDas kurze Ende biegt vorn zur Mitte ab."]
+          hint: "corOriginal corDetail added"
+        - page: 28
+          plate: cor3-colour-side-bearing
+          text: ["On the colour side slide the other bearing onto the axle.", "Tre det andre lageret på akselen på fargesiden.", "Со стороны датчика цвета наденьте вторую опору на ось.", "Setze auf der Farbseite das zweite Lager auf die Achse."]
+          hint: "corOriginal corDetail added"
+        - page: 28
+          plate: cor3-colour-bearing-pins
+          text: ["Push two blue cross ends up into its outer holes, round tips down.", "Skyv to blå korsender opp i de ytre hullene, med runde spisser ned.", "Вставьте два синих штифта в крайние отверстия крестами вверх, круглыми концами вниз.", "Drücke zwei blaue Kreuzenden nach oben in die äußeren Löcher, runde Spitzen nach unten."]
+          hint: "corOriginal corDetail added"
+        - page: 28
+          plate: cor3-colour-side-guard
+          text: ["Press the second guard up onto all four ends.\nRoll the base gently through one full wheel turn on the floor.\nStop if either tyre rubs a grey frame or white guard.", "Trykk den andre skjermen opp på alle fire endene.\nRull understellet forsiktig én hel hjulomdreining på gulvet.\nStopp hvis et dekk subber mot en grå ramme eller hvit skjerm.", "Прижмите второй белый уголок снизу ко всем четырём концам.\nПлавно прокатите основание по полу на полный оборот колёс.\nОстановитесь, если шина задевает серую рамку или белый уголок.", "Drücke den zweiten Schutz von unten auf alle vier Enden.\nRolle das Fahrgestell vorsichtig eine volle Radumdrehung über den Boden.\nStoppe, falls ein Reifen am grauen Rahmen oder weißen Schutz schleift."]
+          hint: "corOriginal corDetail added"
+    - title: ["EV3 brick", "EV3-enhet", "Блок EV3", "EV3-Stein"]
+      steps:
+        - page: 32
+          plate: cor3-controller
+          text: ["Fit the charged EV3 pack with power off.\nLay medium motor lead A in the dip on the button side, loop outside.\nLower the brick onto both tan pins with letters forward.", "Sett inn det ladede EV3-batteriet med strømmen av.\nLegg kabel A fra den mellomstore motoren i søkket på knappsiden, med løkken utenfor.\nSenk klossen ned på de beige pinnene med bokstavene foran.", "Установите заряженный аккумулятор EV3 без включения питания.\nУложите кабель A среднего мотора в выемку со стороны кнопки, петлёй наружу.\nОпустите блок на оба бежевых штифта буквами вперёд.", "Setze bei ausgeschaltetem EV3 den geladenen Akku ein.\nLege Kabel A vom mittleren Motor in die Mulde auf der Tasterseite, die Schlaufe nach außen.\nSenke den Stein mit Buchstaben nach vorn auf die beigen Stifte."]
+          hint: "corOriginal corCable"
+        - page: 35
+          plate: cor3-first-upright
+          text: ["Press black pins into the top two holes of the white upright on the button side.\nAttach the 9L beam by its bottom two holes.\nSupport the brick until both ties hold it, keeping A free.", "Sett svarte pinner i de to øverste hullene i den hvite stolpen på knappsiden.\nFest 9L-bjelken med de to nederste hullene.\nStøtt klossen til begge festene holder den, og hold A fri.", "Вставьте чёрные штифты в два верхних отверстия белой стойки со стороны кнопки.\nНаденьте на них балку 9L двумя нижними отверстиями.\nПридерживайте блок до установки обеих стяжек и не зажимайте A.", "Stecke schwarze Stifte in die beiden obersten Löcher der weißen Stütze auf der Tasterseite.\nBefestige den 9L-Balken mit den untersten beiden Löchern.\nStütze den Stein bis zum Einbau beider Halter und halte A frei."]
+          hint: "corOriginal corDetail corCable"
+        - page: 36
+          plate: cor3-first-brick-clamp
+          text: ["Use the front column of three holes in the brick.\nPut black pins above and below the short end of a blue pin.", "Bruk den fremste loddrette raden med tre hull på klossen.\nSett den korte blå enden i midten og svarte pinner over og under.", "Найдите передний вертикальный ряд из трёх отверстий на блоке.\nВставьте короткий синий конец в среднее отверстие, чёрные штифты сверху и снизу.", "Nimm die vordere senkrechte Lochreihe am Stein.\nSetze das kurze blaue Ende in die Mitte und schwarze Stifte darüber und darunter."]
+          hint: "corOriginal corDetail corCable"
+        - page: 36
+          plate: cor3-button-clamp-beam
+          text: ["Push the black 3L over all three pins.\nPut a black pin in the upright’s third hole from the top.", "Trykk den svarte 3L-bjelken på alle tre pinnene.\nSett en svart pinne i tredje hull ovenfra i stolpen.", "Наденьте чёрную балку 3L на три штифта.\nВставьте чёрный штифт в третье сверху отверстие стойки.", "Schiebe den schwarzen 3L-Balken auf alle drei Stifte.\nSetze einen schwarzen Stift ins dritte Loch der Stütze von oben."]
+          hint: "corOriginal corDetail corCable"
+        - page: 36
+          plate: cor3-first-tie
+          text: ["Press on a horizontal 5L beam, centre on black, adjacent hole on blue.", "Fest en vannrett 5L-bjelke med midten på svart og nabohullet på blått.", "Установите горизонтальную балку 5L центром на чёрный штифт, соседним отверстием на синий.", "Drücke einen waagerechten 5L-Balken mit der Mitte auf Schwarz und dem Nachbarloch auf Blau."]
+          hint: "corOriginal corDetail corCable"
+        - page: 33
+          plate: cor3-second-upright
+          text: ["Mount the second 9L upright above the wheel on the colour side.\nUse the two bottom holes again.\nKeep A loose on the far side.", "Fest den andre 9L-stolpen over hjulet på fargesiden.\nBruk de to nederste hullene igjen.\nLa A henge løst på motsatt side.", "Поставьте вторую стойку 9L над колесом со стороны датчика цвета.\nСнова используйте два нижних отверстия.\nНа противоположной стороне оставьте провод A свободным.", "Montiere die zweite 9L-Stütze über dem Rad auf der Farbseite.\nNutze wieder die beiden untersten Löcher.\nLass A auf der Gegenseite locker."]
+          hint: "corOriginal corDetail corCable"
+        - page: 34
+          plate: cor3-second-brick-clamp
+          text: ["Use the front column of three holes in the brick.\nPut black pins above and below the short end of a blue pin.", "Bruk den fremste loddrette raden med tre hull på klossen.\nSett den korte blå enden i midten og svarte pinner over og under.", "Найдите передний вертикальный ряд из трёх отверстий на блоке.\nВставьте короткий синий конец в среднее отверстие, чёрные штифты сверху и снизу.", "Nimm die vordere senkrechte Lochreihe am Stein.\nSetze das kurze blaue Ende in die Mitte und schwarze Stifte darüber und darunter."]
+          hint: "corOriginal corDetail corCable"
+        - page: 34
+          plate: cor3-colour-clamp-beam
+          text: ["Push the black 3L over all three pins.\nPut a black pin in the upright’s third hole from the top.", "Trykk den svarte 3L-bjelken på alle tre pinnene.\nSett en svart pinne i tredje hull ovenfra i stolpen.", "Наденьте чёрную балку 3L на три штифта.\nВставьте чёрный штифт в третье сверху отверстие стойки.", "Schiebe den schwarzen 3L-Balken auf alle drei Stifte.\nSetze einen schwarzen Stift ins dritte Loch der Stütze von oben."]
+          hint: "corOriginal corDetail corCable"
+        - page: 34
+          plate: cor3-second-tie
+          text: ["Press on a horizontal 5L beam, centre on black, adjacent hole on blue.", "Fest en vannrett 5L-bjelke med midten på svart og nabohullet på blått.", "Установите горизонтальную балку 5L центром на чёрный штифт, соседним отверстием на синий.", "Drücke einen waagerechten 5L-Balken mit der Mitte auf Schwarz und dem Nachbarloch auf Blau."]
+          hint: "corOriginal corDetail corCable"
+    - title: ["Wiring", "Kabler", "Подключение", "Verkabelung"]
+      steps:
+        - plate: cor3-wire-tool
+          text: ["Keep power off, using the colours to trace each lead.\nRun the medium motor lead outside the button-side stay.\nPlug into A, latch up towards the screen. Leave D empty.", "La strømmen være av og følg fargene for hver kabel.\nFør ledningen fra den mellomstore motoren utenfor staget på knappsiden.\nSett den i A med låsetappen opp mot skjermen. La D stå tom.", "Не включая питание, следите за проводами по цветам.\nПроложите провод среднего мотора снаружи стойки со стороны кнопки.\nПодключите к A защёлкой вверх, к экрану. Порт D оставьте свободным.", "Lass den Strom aus und verfolge die Kabel anhand der Farben.\nFühre das Kabel des mittleren Motors außen um die Stütze auf der Tasterseite.\nStecke es mit der Rastnase nach oben zum Bildschirm in A. Lass D frei."]
+          hint: "corCable corPorts"
+        - plate: cor3-wire-left
+          text: ["Connect the large motor on the button side to B.\nRoute B above the wheel, outside the stay and over lead A.\nLatch up in every EV3 port. To unplug, press the latch and pull the plug, not the lead.", "Koble den store motoren på knappsiden til B.\nFør B over hjulet, utenfor staget og over ledning A.\nLåsetappen opp i alle EV3-porter. For å løsne trykker du inn tappen og drar i pluggen, ikke i kabelen.", "Подключите большой мотор со стороны кнопки к B.\nПроложите провод B над колесом снаружи стойки и поверх провода A.\nВо всех портах EV3 защёлка сверху. Чтобы отключить, нажмите защёлку и тяните за штекер, а не за провод.", "Schließe den großen Motor auf der Tasterseite an B an.\nFühre B über das Rad, außen an der Stütze vorbei und über Kabel A.\nRastnase in jedem EV3-Anschluss nach oben. Zum Lösen die Rastnase drücken und am Stecker ziehen, nicht am Kabel."]
+          hint: "corCable corPorts"
+        - plate: cor3-wire-right
+          text: ["Connect the large motor on the colour side to C.\nLoop excess behind the brick, clear of the ball and wheels.", "Koble den store motoren på fargesiden til C.\nLegg overskuddet bak klossen, klar av kule og hjul.", "Подключите большой мотор со стороны датчика цвета к C.\nУложите запас за блоком вдали от шара и колёс.", "Schließe den großen Motor auf der Farbseite an C an.\nLege die Schlaufe hinter den Stein, fern von Kugel und Rädern."]
+          hint: "corCable corPorts"
+        - plate: cor3-wire-touch
+          text: ["Run the button lead under the middle, around the ball on the button side.\nLoop the slack high behind the upright frame and connect to 1.\nKeep the lead clear of the ball and floor.", "Før knappledningen under midten og rundt kula på knappsiden.\nLag en løkke høyt bak den stående rammen og koble til 1.\nHold kabelen unna kula og gulvet.", "Проложите провод кнопки под серединой и обведите шар со стороны кнопки.\nУложите запас петлёй вверху за вертикальной рамкой и подключите к 1.\nПровод не должен касаться шарика и пола.", "Führe das Tasterkabel unten durch die Mitte und auf der Tasterseite um die Kugel.\nLege die Schlaufe hoch hinter den stehenden Rahmen und schließe sie an 1 an.\nHalte das Kabel von Kugel und Boden fern."]
+          hint: "corCable corPorts"
+        - plate: cor3-wire-colour
+          text: ["Plug the colour sensor into 4 around the outside of the colour-side stay.\nKeep its loop behind the moving tool and clear of the teeth.\nStop if either plug pulls tight.", "Koble fargesensoren til 4 utenfor staget på fargesiden.\nHold løkken bak det bevegelige verktøyet og unna tannhjulene.\nStopp hvis det strammer ved en plugg.", "Подключите датчик цвета к 4 в обход стойки с его стороны.\nПетля за подвижной насадкой, вдали от зубьев.\nОстановитесь, если провод натянут у любого из штекеров.", "Führe das Kabel des Farbsensors außen um die Stütze auf seiner Seite und stecke es in 4.\nDie Schlaufe liegt hinter dem Werkzeug und fern der Zahnräder.\nHöre auf, wenn Zug an einem Stecker entsteht."]
+          hint: "corCable corPorts"
+        - plate: cor3-check-wiring
+          text: ["Power off. Roll the robot on the floor one full wheel turn under its own weight.\nStop if tyres rub grey frames, guards, upper stays or cables.\nTurn a red sleeve gently, keeping loops clear of gears.", "Strøm av. Rull roboten på gulvet én hel hjulomdreining med hele vekten på hjulene.\nStopp hvis dekkene subber mot grå rammer, skjermer, stolper eller kabler.\nVri en rød hylse forsiktig med kablene unna tannhjulene.", "Питание выключено. Прокатите робота по полу под его весом на полный оборот колёс.\nОстановитесь, если шины задевают серые рамки, ограждения, верхние стойки или провода.\nОсторожно поверните красную муфту, убрав петли от шестерён.", "Strom aus. Rolle den Roboter unter seinem Eigengewicht eine volle Radumdrehung über den Boden.\nStoppe, wenn Reifen an grauen Rahmen, Schutzbügeln, oberen Stützen oder Kabeln schleifen.\nDrehe eine rote Hülse vorsichtig und halte die Schlaufen von den Zahnrädern fern."]
+          hint: "corCable corPorts"
+    - title: ["Choose one tool", "Velg ett verktøy", "Выбери одну насадку", "Ein Werkzeug auswählen"]
+      steps:
+        - plate: cor3-start-here
+          text: ["First build → collector 104, forks 121 or hook 137. Skip removal.\nPower off for changes. On the collector, remove both bars first.\nHold the red sleeve and pull each arm sideways away from the gears.", "Første bygg → samler 104, gafler 121 eller krok 137. Hopp over demontering.\nBytt med strømmen av. På samleren tar du av begge tverrbjelkene først.\nHold den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene.", "Первая сборка → сборщик 104, вилки 121 или крюк 137. Пропустите снятие.\nМеняйте насадку при выключенном питании. У сборщика сначала снимите обе планки.\nДержите красную втулку и вытягивайте каждую руку вбок от шестерён.", "Erster Bau → Sammler 104, Gabeln 121 oder Haken 137. Abbau überspringen.\nZum Wechsel Strom aus. Beim Sammler zuerst beide Querbalken abnehmen.\nHalte die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg."]
+          hint: "corStock corPorts"
+    - title: ["Option 1 · Collector", "Valg 1 · Samler", "Вариант 1 · Сборщик", "Option 1 · Sammler"]
+      steps:
+        - plate: cor3-collector-button-arm
+          text: ["Start with bare red sleeves and power off.\nBuild the button-side arm on the table, bend forward.\nSeat the 3L axle in the top cross, flush outside with 2 studs inside.", "Start med tomme røde hylser og strømmen av.\nBygg armen til knappsiden på bordet med bøyen frem.\nSett 3L-akselen i øvre kors, i flukt ute og 2 knotter inne.", "Начните с пустыми красными муфтами при выключенном питании.\nСобирайте плечо со стороны кнопки на столе, загибом вперёд.\nВставьте ось 3L в верхний крест, снаружи заподлицо, внутри 2 модуля.", "Beginne mit freien roten Hülsen und ausgeschaltetem EV3.\nBaue den Arm für die Tasterseite auf dem Tisch, Knick nach vorn.\nSetze die 3L-Achse ins obere Kreuz, außen bündig und innen 2 Noppen frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-button-pins
+          text: ["Slide two half bushes onto the inner end of the axle.\nPoint the black pins outwards in holes 6 and 7 from the top.", "Tre to halvbøssinger på indre akselende.\nSett svarte pinner utover i hull 6 og 7 ovenfra.", "Наденьте две полувтулки на внутренний конец оси.\nПоставьте чёрные штифты наружу в отверстия 6 и 7 сверху.", "Schiebe zwei Halbbuchsen auf das innere Achsende.\nStecke schwarze Stifte nach außen in Loch 6 und 7 von oben."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-button-elbow
+          text: ["Fit the short leg of the red L over both pins.\nThe cross points forward from the upper pin.", "Tre det korte beinet på den røde L-en over pinnene.\nKorset peker frem fra øverste pinne.", "Наденьте короткое плечо красного уголка на оба штифта.\nКрест впереди на уровне верхнего штифта.", "Schiebe den kurzen roten Schenkel auf beide Stifte.\nDas Kreuz liegt vor dem oberen Stift."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-button-block
+          text: ["Align the cross of a dark block inside the red cross, round holes ahead.\nPass a 3L axle through both from outside.\nLeave 1 stud on the outside.", "Still korset i en mørk kloss på innsiden av det røde korset, rundhullene frem.\nFør en 3L-aksel utenfra gjennom begge.\nLa 1 knott være fri ute.", "Совместите крест тёмного блока изнутри с красным крестом, круглые отверстия вперёд.\nВставьте ось 3L снаружи через обе детали.\nОставьте 1 модуль снаружи.", "Richte das Kreuz des dunklen Blocks innen am roten Kreuz aus, Rundlöcher vorn.\nFühre eine 3L-Achse von außen durch beide.\nLass außen 1 Noppe frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-button-nose
+          text: ["Add two yellow half bushes outside.\nFrom below insert a short blue end in the foremost hole.\nLeave 2 studs down.", "Sett på to gule halvbøssinger ute.\nSett en kort blå ende nedenfra i fremste hull.\nLa 2 knotter stå ned.", "Наденьте две жёлтые полувтулки снаружи.\nВставьте снизу короткий синий конец в переднее отверстие.\nОставьте 2 модуля внизу.", "Stecke außen zwei gelbe Halbbuchsen auf.\nSetze ein kurzes blaues Ende von unten ins vorderste Loch.\nLass unten 2 Noppen frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-button-mount
+          text: ["Support the red sleeve clear of the gears.\nFit the axle fully into the sleeve, bend forward.\nMatch the sleeve angle shown.", "Støtt den røde hylsen unna tannhjulene.\nSkyv akselen helt inn med knekken fremover.\nBruk vinkelen som vist.", "Придерживайте красную муфту вдали от шестерён.\nВставьте ось до упора, направив сгиб вперёд.\nПоверните муфту как на схеме.", "Stütze die rote Hülse abseits der Zahnräder.\nSchiebe die Achse ganz ein, Knick nach vorn.\nStelle den gezeigten Winkel ein."]
+          hint: "corRevisedTool corDetail added"
+        - plate: cor3-collector-colour-arm
+          text: ["Build the mirror arm for the colour side on the table.\nPoint the bend forward and put a 3L axle in the top cross.\nFlush outside, 2 studs inside.", "Bygg den speilvendte armen til fargesiden på bordet.\nRett bøyen frem og sett en 3L-aksel i øvre kors.\nI flukt ute, 2 knotter inne.", "Собирайте зеркальное плечо со стороны датчика цвета на столе.\nНаправьте загиб вперёд и вставьте ось 3L в верхний крест.\nСнаружи заподлицо, внутри 2 модуля.", "Baue den gespiegelten Arm für die Farbseite auf dem Tisch.\nRichte den Knick nach vorn und stecke eine 3L-Achse ins obere Kreuz.\nAußen bündig, innen 2 Noppen frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-colour-pins
+          text: ["Slide two half bushes onto the inner end of the axle.\nPoint the black pins outwards in holes 6 and 7 from the top.", "Tre to halvbøssinger på indre akselende.\nSett svarte pinner utover i hull 6 og 7 ovenfra.", "Наденьте две полувтулки на внутренний конец оси.\nПоставьте чёрные штифты наружу в отверстия 6 и 7 сверху.", "Schiebe zwei Halbbuchsen auf das innere Achsende.\nStecke schwarze Stifte nach außen in Loch 6 und 7 von oben."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-colour-elbow
+          text: ["Fit the short leg of the red L over both pins.\nThe cross points forward from the upper pin.", "Tre det korte beinet på den røde L-en over pinnene.\nKorset peker frem fra øverste pinne.", "Наденьте короткое плечо красного уголка на оба штифта.\nКрест впереди на уровне верхнего штифта.", "Schiebe den kurzen roten Schenkel auf beide Stifte.\nDas Kreuz liegt vor dem oberen Stift."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-colour-block
+          text: ["Align the cross of a dark block inside the red cross, round holes ahead.\nPass a 3L axle through both from outside.\nLeave 1 stud on the outside.", "Still korset i en mørk kloss på innsiden av det røde korset, rundhullene frem.\nFør en 3L-aksel utenfra gjennom begge.\nLa 1 knott være fri ute.", "Совместите крест тёмного блока изнутри с красным крестом, круглые отверстия вперёд.\nВставьте ось 3L снаружи через обе детали.\nОставьте 1 модуль снаружи.", "Richte das Kreuz des dunklen Blocks innen am roten Kreuz aus, Rundlöcher vorn.\nFühre eine 3L-Achse von außen durch beide.\nLass außen 1 Noppe frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-colour-nose
+          text: ["Add two yellow half bushes outside.\nFrom below insert a short blue end in the foremost hole.\nLeave 2 studs down.", "Sett på to gule halvbøssinger ute.\nSett en kort blå ende nedenfra i fremste hull.\nLa 2 knotter stå ned.", "Наденьте две жёлтые полувтулки снаружи.\nВставьте снизу короткий синий конец в переднее отверстие.\nОставьте 2 модуля внизу.", "Stecke außen zwei gelbe Halbbuchsen auf.\nSetze ein kurzes blaues Ende von unten ins vorderste Loch.\nLass unten 2 Noppen frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-collector-colour-mount
+          text: ["Support the red sleeve clear of the gears.\nFit the axle fully into the sleeve, bend forward.\nMatch the sleeve angle shown.", "Støtt den røde hylsen unna tannhjulene.\nSkyv akselen helt inn med knekken fremover.\nBruk vinkelen som vist.", "Придерживайте красную муфту вдали от шестерён.\nВставьте ось до упора, направив сгиб вперёд.\nПоверните муфту как на схеме.", "Stütze die rote Hülse abseits der Zahnräder.\nSchiebe die Achse ganz ein, Knick nach vorn.\nStelle den gezeigten Winkel ein."]
+          hint: "corRevisedTool corDetail added"
+        - plate: cor3-collector-bars
+          text: ["Join the arms with two 15L beams from below.\nPush the end holes onto the paired blue tips, one beam at a time.", "Bind armene sammen med to 15L-bjelker nedenfra.\nTrykk endehullene på de blå endene, én bjelke om gangen.", "Соедините плечи двумя балками 15L снизу.\nНадевайте крайние отверстия на оба синих конца по одной балке.", "Verbinde die Arme von unten mit zwei 15L-Balken.\nSchiebe die Endlöcher nacheinander auf die beiden blauen Spitzen, einen Balken nach dem anderen."]
+          hint: "corRevisedTool corDetail added"
+        - plate: cor3-collector-angle
+          text: ["With power off set the long arm 34° forward of vertical.\nTurn the sleeve to lower the arm by 15° (to 19°), then return it to 34°.\nStop if the tool rubs or catches.", "Med strømmen av, still armen 34° frem fra loddrett.\nDrei hylsen så armen går 15° ned til 19° og tilbake til 34°.\nStopp hvis verktøyet tar borti.", "Без питания наклоните плечо на 34° вперёд от вертикали.\nПоворотом муфты опустите плечо на 15° до отметки 19° и верните его к 34°.\nПри трении или заедании остановитесь.", "Stelle den Arm stromlos 34° vor die Senkrechte.\nDrehe die Hülse, bis der Arm um 15° auf 19° sinkt, und dann zurück auf 34°.\nStoppe bei Reibung oder Klemmen."]
+          hint: "corRevisedTool"
+        - plate: cor3-collector-preflight
+          text: ["Empty tool, clear level floor. Keep power off.\nTrace A to the medium tool motor, B to the left large motor and C to the right one.\nHave an adult follow the setup link and test Back in Port View.", "Tomt verktøy og fritt, flatt gulv. La strømmen være av.\nFølg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.\nLa en voksen følge oppsettslenken og prøve Back i Port View.", "Пустая насадка, ровный свободный пол. Пока не включайте питание.\nПроследите кабели от A к среднему мотору насадки, от B и C к левому и правому большим моторам.\nВзрослый выполняет подготовку по ссылке и проверяет Back в Port View.", "Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.\nVerfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.\nEin Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View."]
+          hint: "corTrace benchGuide"
+        - plate: cor3-collector-launch
+          text: ["Adult only. Hands clear of wheels, gears and tool.\nBack stops motion. Releasing Enter does not.\nHold Enter to start File Navigation → PyRBF → COR3.", "Kun voksne. Hold hendene unna hjul, tannhjul og verktøy.\nBack stopper bevegelsen. Det hjelper ikke å slippe Enter.\nHold Enter inne ved start fra File Navigation → PyRBF → COR3.", "Только для взрослого. Держите руки вдали от колёс, шестерён и насадки.\nКнопка Back останавливает движение. Отпускание Enter не остановит его.\nПри запуске из File Navigation → PyRBF → COR3 удерживайте Enter.", "Nur für Erwachsene. Hände weg von Rädern, Zahnrädern und Werkzeug.\nBack stoppt die Bewegung. Loslassen von Enter stoppt sie nicht.\nHalte Enter beim Start unter File Navigation → PyRBF → COR3 gedrückt."]
+          hint: "corStop benchGuide"
+        - plate: cor3-collector-test
+          text: ["Clear bumper → wheels forward 30°.\nStill clear → tool down 15° and back, wheels reverse 30°.\nEnd here. Let motors release, then support the tool and switch off.", "Fri støtfanger → hjulene 30° frem.\nFortsatt fri → 15° ned og opp, hjulene 30° bakover.\nSlutt her. Vent til motorene slipper, støtt verktøyet og slå av.", "Бампер свободен → колёса на 30° вперёд.\nСнова свободен → 15° вниз и обратно, колёса на 30° назад.\nКонец. После отпускания моторов поддержите насадку и выключите питание.", "Stoßfänger frei → Räder 30° vor.\nWeiter frei → 15° ab und zurück, Räder 30° zurück.\nHier enden. Nach Motorfreigabe Werkzeug stützen und ausschalten."]
+          hint: "corStop benchGuide"
+    - title: ["Option 2 · Forks", "Valg 2 · Gafler", "Вариант 2 · Вилки", "Option 2 · Gabeln"]
+      steps:
+        - plate: cor3-fork-button-arm
+          text: ["Start with bare red sleeves and power off.\nBuild the button-side arm on the table, bend forward.\nSeat the 3L axle in the top cross, flush outside with 2 studs inside.", "Start med tomme røde hylser og strømmen av.\nBygg armen til knappsiden på bordet med bøyen frem.\nSett 3L-akselen i øvre kors, i flukt ute og 2 knotter inne.", "Начните с пустыми красными муфтами при выключенном питании.\nСобирайте плечо со стороны кнопки на столе, загибом вперёд.\nВставьте ось 3L в верхний крест, снаружи заподлицо, внутри 2 модуля.", "Beginne mit freien roten Hülsen und ausgeschaltetem EV3.\nBaue den Arm für die Tasterseite auf dem Tisch, Knick nach vorn.\nSetze die 3L-Achse ins obere Kreuz, außen bündig und innen 2 Noppen frei."]
+          hint: "corForks added"
+        - plate: cor3-fork-button-pins
+          text: ["Slide two half bushes onto the inner end of the axle.\nPoint the black pins outwards in holes 6 and 7 from the top.", "Tre to halvbøssinger på indre akselende.\nSett svarte pinner utover i hull 6 og 7 ovenfra.", "Наденьте две полувтулки на внутренний конец оси.\nПоставьте чёрные штифты наружу в отверстия 6 и 7 сверху.", "Schiebe zwei Halbbuchsen auf das innere Achsende.\nStecke schwarze Stifte nach außen in Loch 6 und 7 von oben."]
+          hint: "corForks added"
+        - plate: cor3-fork-button-elbow
+          text: ["Fit the short leg of the red L over both pins.\nThe cross points forward from the upper pin.", "Tre det korte beinet på den røde L-en over pinnene.\nKorset peker frem fra øverste pinne.", "Наденьте короткое плечо красного уголка на оба штифта.\nКрест впереди на уровне верхнего штифта.", "Schiebe den kurzen roten Schenkel auf beide Stifte.\nDas Kreuz liegt vor dem oberen Stift."]
+          hint: "corForks added"
+        - plate: cor3-fork-button-tine-pins
+          text: ["Blue cross end in the front cross.\nBlack pin in the round hole just behind it.", "Blå korsende i fremre kors.\nSvart pinne i rundhullet rett bak.", "Синий крест в переднее крестообразное отверстие.\nЧёрный штифт в круглое сразу за ним.", "Blaues Kreuz ins vordere Kreuz.\nSchwarzer Stift ins Rundloch direkt dahinter."]
+          hint: "corForks added"
+        - plate: cor3-fork-button-tine
+          text: ["Press the last two holes of an 11L beam onto both pins.\nThe nine free holes point forward.", "Trykk de to bakerste hullene i en 11L-bjelke på pinnene.\nNi frie hull peker frem.", "Наденьте два задних отверстия балки 11L на оба штифта.\nДевять свободных отверстий впереди.", "Drücke die hinteren beiden Löcher eines 11L-Balkens auf beide Stifte.\nDie neun freien Löcher zeigen nach vorn."]
+          hint: "corForks added"
+        - plate: cor3-fork-button-mount
+          text: ["Support the red sleeve clear of the gears.\nFit the axle fully into the sleeve, bend forward.\nMatch the sleeve angle shown.", "Støtt den røde hylsen unna tannhjulene.\nSkyv akselen helt inn med knekken fremover.\nBruk vinkelen som vist.", "Придерживайте красную муфту вдали от шестерён.\nВставьте ось до упора, направив сгиб вперёд.\nПоверните муфту как на схеме.", "Stütze die rote Hülse abseits der Zahnräder.\nSchiebe die Achse ganz ein, Knick nach vorn.\nStelle den gezeigten Winkel ein."]
+          hint: "corForks corDetail added"
+        - plate: cor3-fork-colour-arm
+          text: ["Build the mirror arm for the colour side on the table.\nPoint the bend forward and put a 3L axle in the top cross.\nFlush outside, 2 studs inside.", "Bygg den speilvendte armen til fargesiden på bordet.\nRett bøyen frem og sett en 3L-aksel i øvre kors.\nI flukt ute, 2 knotter inne.", "Собирайте зеркальное плечо со стороны датчика цвета на столе.\nНаправьте загиб вперёд и вставьте ось 3L в верхний крест.\nСнаружи заподлицо, внутри 2 модуля.", "Baue den gespiegelten Arm für die Farbseite auf dem Tisch.\nRichte den Knick nach vorn und stecke eine 3L-Achse ins obere Kreuz.\nAußen bündig, innen 2 Noppen frei."]
+          hint: "corForks added"
+        - plate: cor3-fork-colour-pins
+          text: ["Slide two half bushes onto the inner end of the axle.\nPoint the black pins outwards in holes 6 and 7 from the top.", "Tre to halvbøssinger på indre akselende.\nSett svarte pinner utover i hull 6 og 7 ovenfra.", "Наденьте две полувтулки на внутренний конец оси.\nПоставьте чёрные штифты наружу в отверстия 6 и 7 сверху.", "Schiebe zwei Halbbuchsen auf das innere Achsende.\nStecke schwarze Stifte nach außen in Loch 6 und 7 von oben."]
+          hint: "corForks added"
+        - plate: cor3-fork-colour-elbow
+          text: ["Fit the short leg of the red L over both pins.\nThe cross points forward from the upper pin.", "Tre det korte beinet på den røde L-en over pinnene.\nKorset peker frem fra øverste pinne.", "Наденьте короткое плечо красного уголка на оба штифта.\nКрест впереди на уровне верхнего штифта.", "Schiebe den kurzen roten Schenkel auf beide Stifte.\nDas Kreuz liegt vor dem oberen Stift."]
+          hint: "corForks added"
+        - plate: cor3-fork-colour-tine-pins
+          text: ["Blue cross end in the front cross.\nBlack pin in the round hole just behind it.", "Blå korsende i fremre kors.\nSvart pinne i rundhullet rett bak.", "Синий крест в переднее крестообразное отверстие.\nЧёрный штифт в круглое сразу за ним.", "Blaues Kreuz ins vordere Kreuz.\nSchwarzer Stift ins Rundloch direkt dahinter."]
+          hint: "corForks added"
+        - plate: cor3-fork-colour-tine
+          text: ["Press the last two holes of an 11L beam onto both pins.\nThe nine free holes point forward.", "Trykk de to bakerste hullene i en 11L-bjelke på pinnene.\nNi frie hull peker frem.", "Наденьте два задних отверстия балки 11L на оба штифта.\nДевять свободных отверстий впереди.", "Drücke die hinteren beiden Löcher eines 11L-Balkens auf beide Stifte.\nDie neun freien Löcher zeigen nach vorn."]
+          hint: "corForks added"
+        - plate: cor3-fork-colour-mount
+          text: ["Support the red sleeve clear of the gears.\nFit the axle fully into the sleeve, bend forward.\nMatch the sleeve angle shown.", "Støtt den røde hylsen unna tannhjulene.\nSkyv akselen helt inn med knekken fremover.\nBruk vinkelen som vist.", "Придерживайте красную муфту вдали от шестерён.\nВставьте ось до упора, направив сгиб вперёд.\nПоверните муфту как на схеме.", "Stütze die rote Hülse abseits der Zahnräder.\nSchiebe die Achse ganz ein, Knick nach vorn.\nStelle den gezeigten Winkel ein."]
+          hint: "corForks corDetail added"
+        - plate: cor3-fork-angle
+          text: ["With power off set the long arm 34° forward of vertical.\nTurn the sleeve to lower the arm by 15° (to 19°), then return it to 34°.\nStop if the tool rubs or catches.", "Med strømmen av, still armen 34° frem fra loddrett.\nDrei hylsen så armen går 15° ned til 19° og tilbake til 34°.\nStopp hvis verktøyet tar borti.", "Без питания наклоните плечо на 34° вперёд от вертикали.\nПоворотом муфты опустите плечо на 15° до отметки 19° и верните его к 34°.\nПри трении или заедании остановитесь.", "Stelle den Arm stromlos 34° vor die Senkrechte.\nDrehe die Hülse, bis der Arm um 15° auf 19° sinkt, und dann zurück auf 34°.\nStoppe bei Reibung oder Klemmen."]
+          hint: "corForks"
+        - plate: cor3-fork-preflight
+          text: ["Empty tool, clear level floor. Keep power off.\nTrace A to the medium tool motor, B to the left large motor and C to the right one.\nHave an adult follow the setup link and test Back in Port View.", "Tomt verktøy og fritt, flatt gulv. La strømmen være av.\nFølg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.\nLa en voksen følge oppsettslenken og prøve Back i Port View.", "Пустая насадка, ровный свободный пол. Пока не включайте питание.\nПроследите кабели от A к среднему мотору насадки, от B и C к левому и правому большим моторам.\nВзрослый выполняет подготовку по ссылке и проверяет Back в Port View.", "Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.\nVerfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.\nEin Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View."]
+          hint: "corTrace benchGuide"
+        - plate: cor3-fork-launch
+          text: ["Adult only. Hands clear of wheels, gears and tool.\nBack stops motion. Releasing Enter does not.\nHold Enter to start File Navigation → PyRBF → COR3.", "Kun voksne. Hold hendene unna hjul, tannhjul og verktøy.\nBack stopper bevegelsen. Det hjelper ikke å slippe Enter.\nHold Enter inne ved start fra File Navigation → PyRBF → COR3.", "Только для взрослого. Держите руки вдали от колёс, шестерён и насадки.\nКнопка Back останавливает движение. Отпускание Enter не остановит его.\nПри запуске из File Navigation → PyRBF → COR3 удерживайте Enter.", "Nur für Erwachsene. Hände weg von Rädern, Zahnrädern und Werkzeug.\nBack stoppt die Bewegung. Loslassen von Enter stoppt sie nicht.\nHalte Enter beim Start unter File Navigation → PyRBF → COR3 gedrückt."]
+          hint: "corStop benchGuide"
+        - plate: cor3-fork-test
+          text: ["Clear bumper → wheels forward 30°.\nStill clear → tool down 15° and back, wheels reverse 30°.\nEnd here. Let motors release, then support the tool and switch off.", "Fri støtfanger → hjulene 30° frem.\nFortsatt fri → 15° ned og opp, hjulene 30° bakover.\nSlutt her. Vent til motorene slipper, støtt verktøyet og slå av.", "Бампер свободен → колёса на 30° вперёд.\nСнова свободен → 15° вниз и обратно, колёса на 30° назад.\nКонец. После отпускания моторов поддержите насадку и выключите питание.", "Stoßfänger frei → Räder 30° vor.\nWeiter frei → 15° ab und zurück, Räder 30° zurück.\nHier enden. Nach Motorfreigabe Werkzeug stützen und ausschalten."]
+          hint: "corStop benchGuide"
+    - title: ["Option 3 · Hook", "Valg 3 · Krok", "Вариант 3 · Крюк", "Option 3 · Haken"]
+      steps:
+        - plate: cor3-hook-button-arm
+          text: ["Start with bare red sleeves and power off.\nBuild the button-side arm on the table, bend forward.\nSeat the 3L axle in the top cross, flush outside with 2 studs inside.", "Start med tomme røde hylser og strømmen av.\nBygg armen til knappsiden på bordet med bøyen frem.\nSett 3L-akselen i øvre kors, i flukt ute og 2 knotter inne.", "Начните с пустыми красными муфтами при выключенном питании.\nСобирайте плечо со стороны кнопки на столе, загибом вперёд.\nВставьте ось 3L в верхний крест, снаружи заподлицо, внутри 2 модуля.", "Beginne mit freien roten Hülsen und ausgeschaltetem EV3.\nBaue den Arm für die Tasterseite auf dem Tisch, Knick nach vorn.\nSetze die 3L-Achse ins obere Kreuz, außen bündig und innen 2 Noppen frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-hook-button-collars
+          text: ["Slide two half bushes onto the inside end.\nLeave 1 stud free on the inside.", "Tre to halvbøssinger på innsiden.\nLa 1 knott stå fri på innsiden.", "Наденьте две полувтулки изнутри.\nОставьте 1 модуль свободным изнутри.", "Setze zwei Halbbuchsen auf das innere Ende.\nLass innen 1 Noppe frei."]
+          hint: "corRevisedTool added"
+        - plate: cor3-hook-button-finger
+          text: ["Feed the 3L axle through the cross at the short tip.\nFlush outside, 2 studs pointing in.", "Før en 3L-aksel gjennom korset ytterst på kortarmen.\nI flukt på utsiden, 2 knotter inn.", "Вставьте ось 3L в крест на конце короткого плеча.\nСнаружи заподлицо, внутрь на 2 модуля.", "Schiebe eine 3L-Achse durch das Kreuz am kurzen Ende.\nAußen bündig, 2 Noppen nach innen."]
+          hint: "corRevisedTool added"
+        - plate: cor3-hook-button-mount
+          text: ["Support the red sleeve clear of the gears.\nFit the axle fully into the sleeve, bend forward.\nMatch the sleeve angle shown.", "Støtt den røde hylsen unna tannhjulene.\nSkyv akselen helt inn med knekken fremover.\nBruk vinkelen som vist.", "Придерживайте красную муфту вдали от шестерён.\nВставьте ось до упора, направив сгиб вперёд.\nПоверните муфту как на схеме.", "Stütze die rote Hülse abseits der Zahnräder.\nSchiebe die Achse ganz ein, Knick nach vorn.\nStelle den gezeigten Winkel ein."]
+          hint: "corRevisedTool corDetail added"
+        - plate: cor3-hook-angle
+          text: ["With power off set the long arm 34° forward of vertical.\nTurn the sleeve to lower the arm by 15° (to 19°), then return it to 34°.\nStop if the tool rubs or catches.", "Med strømmen av, still armen 34° frem fra loddrett.\nDrei hylsen så armen går 15° ned til 19° og tilbake til 34°.\nStopp hvis verktøyet tar borti.", "Без питания наклоните плечо на 34° вперёд от вертикали.\nПоворотом муфты опустите плечо на 15° до отметки 19° и верните его к 34°.\nПри трении или заедании остановитесь.", "Stelle den Arm stromlos 34° vor die Senkrechte.\nDrehe die Hülse, bis der Arm um 15° auf 19° sinkt, und dann zurück auf 34°.\nStoppe bei Reibung oder Klemmen."]
+          hint: "corRevisedTool"
+        - plate: cor3-hook-preflight
+          text: ["Empty tool, clear level floor. Keep power off.\nTrace A to the medium tool motor, B to the left large motor and C to the right one.\nHave an adult follow the setup link and test Back in Port View.", "Tomt verktøy og fritt, flatt gulv. La strømmen være av.\nFølg A til den mellomstore verktøymotoren, B til den store motoren til venstre og C til den til høyre.\nLa en voksen følge oppsettslenken og prøve Back i Port View.", "Пустая насадка, ровный свободный пол. Пока не включайте питание.\nПроследите кабели от A к среднему мотору насадки, от B и C к левому и правому большим моторам.\nВзрослый выполняет подготовку по ссылке и проверяет Back в Port View.", "Leeres Werkzeug, freie ebene Fläche. Strom zunächst aus.\nVerfolge A zum mittleren Werkzeugmotor, B zum großen Motor links und C zum großen Motor rechts.\nEin Erwachsener folgt dem Link zur Einrichtung und prüft Back in Port View."]
+          hint: "corTrace benchGuide"
+        - plate: cor3-hook-launch
+          text: ["Adult only. Hands clear of wheels, gears and tool.\nBack stops motion. Releasing Enter does not.\nHold Enter to start File Navigation → PyRBF → COR3.", "Kun voksne. Hold hendene unna hjul, tannhjul og verktøy.\nBack stopper bevegelsen. Det hjelper ikke å slippe Enter.\nHold Enter inne ved start fra File Navigation → PyRBF → COR3.", "Только для взрослого. Держите руки вдали от колёс, шестерён и насадки.\nКнопка Back останавливает движение. Отпускание Enter не остановит его.\nПри запуске из File Navigation → PyRBF → COR3 удерживайте Enter.", "Nur für Erwachsene. Hände weg von Rädern, Zahnrädern und Werkzeug.\nBack stoppt die Bewegung. Loslassen von Enter stoppt sie nicht.\nHalte Enter beim Start unter File Navigation → PyRBF → COR3 gedrückt."]
+          hint: "corStop benchGuide"
+        - plate: cor3-hook-test
+          text: ["Clear bumper → wheels forward 30°.\nStill clear → tool down 15° and back, wheels reverse 30°.\nEnd here. Let motors release, then support the tool and switch off.", "Fri støtfanger → hjulene 30° frem.\nFortsatt fri → 15° ned og opp, hjulene 30° bakover.\nSlutt her. Vent til motorene slipper, støtt verktøyet og slå av.", "Бампер свободен → колёса на 30° вперёд.\nСнова свободен → 15° вниз и обратно, колёса на 30° назад.\nКонец. После отпускания моторов поддержите насадку и выключите питание.", "Stoßfänger frei → Räder 30° vor.\nWeiter frei → 15° ab und zurück, Räder 30° zurück.\nHier enden. Nach Motorfreigabe Werkzeug stützen und ausschalten."]
+          hint: "corStop benchGuide"
 
 droidbot-jr:
   credit: ["Design by Sanjay Seshan & Arvind Seshan · Instructions by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · Anleitung von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
@@ -3318,63 +3846,655 @@ flipper-sumo:
           text: ["Fit the infrared sensor on top at 42. The red SumoEyes mounts at 43–44 are optional. The model uses A/D for drive, B for lift, 2 for infrared and 4 for colour. For this lesson, wire drive to B/C, lift to A, colour to 3 and infrared to 4.", "Monter IR-sensoren øverst i trinn 42. De røde SumoEyes-festene i 43–44 er valgfrie. Modellen bruker A/D til drift, B til løft, 2 til IR og 4 til farge. I denne leksjonen kobler du drift til B/C, løft til A, farge til 3 og IR til 4.", "В подшаге 42 установите ИК-датчик сверху. Красные крепления SumoEyes из 43–44 необязательны. На модели привод подключён к A/D, подъёмник к B, ИК-датчик к 2, цвет к 4. Для урока подключите привод к B/C, подъёмник к A, цвет к 3 и ИК-датчик к 4.", "Montiere in Teilschritt 42 den Infrarotsensor oben. Die roten SumoEyes-Halter in 43–44 sind optional. Das Modell nutzt A/D für den Antrieb, B für den Heber, 2 für Infrarot und 4 für Farbe. Verbinde für diese Lektion den Antrieb mit B/C, den Heber mit A, Farbe mit 3 und Infrarot mit 4."]
 
 quadcopter:
-  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 43
-  every: "2-42"
+  actionLines: true
+  cover: quadcopter-stationary
   chapters:
-    - title: ["Centre frame", "Midtramme", "Центральная рама", "Mittelrahmen"]
+    - title: ["EV3 frame", "EV3-ramme", "Рама EV3", "EV3-Rahmen"]
       steps:
         - page: 2
-          text: ["Build the first side rail in layers. Leave the blue and black pins protruding for the brick.", "Bygg den første sideskinnen lagvis. La de blå og svarte pinnene stikke ut til klossen.", "Соберите первую боковину послойно. Оставьте синие и чёрные штифты выступать для крепления блока.", "Baue die erste Seitenleiste in Schichten auf. Die blauen und schwarzen Stifte für den Stein stehen vor."]
+          plate: quadcopter-rail-layers
+          tray: 32525-71:1
+          hint: quadStatic quadChannels quadChanges
+          text: ["Use two 45544 sets.\nFit both covers over empty battery compartments.\nStart with an 11-hole beam.", "Bruk to sett 45544.\nSett på begge dekslene over tomme batterirom.\nStart med en bjelke med 11 hull.", "Возьмите два набора 45544.\nЗакройте оба пустых батарейных отсека.\nНачните с балки на 11 отверстий.", "Nimm zwei Sets 45544.\nSchließe beide leeren Batteriefächer.\nBeginne mit einem Balken mit 11 Löchern."]
+        - page: 2
+          plate: quadcopter-long-pins
+          tray: 6558-1:2
+          hint: quadStatic quadChanges added
+          text: ["Long ends first, one hole in from each end.", "Lang ende først, i nest ytterste hull på hver side.", "Вставьте длинные концы во вторые отверстия с краёв.", "Stecke die langen Enden in das zweite Loch von jedem Ende."]
+        - page: 4
+          plate: quadcopter-short-pins
+          tray: 6558-1:2
+          hint: quadStatic quadChanges added
+          text: ["Insert the short ends into the end holes from the same side.", "Sett de korte endene i endehullene fra samme side.", "С той же стороны вставьте короткие концы в крайние отверстия.", "Stecke die kurzen Enden von derselben Seite in die äußeren Löcher."]
+        - page: 3
+          plate: quadcopter-outer
+          tray: 40490-71:1
+          hint: quadStatic quadChanges added
+          text: ["Turn over.\nFit the 9-hole beam.", "Snu.\nSett på bjelken med 9 hull.", "Переверните.\nПоставьте балку на 9 отверстий.", "Umdrehen.\nSetze den Balken mit 9 Löchern auf."]
+        - page: 3
+          plate: quadcopter-middle
+          tray: 41239-71:1
+          hint: quadStatic quadChanges added
+          text: ["Centre the 13-hole beam on the other side.", "Sentrer bjelken med 13 hull på motsatt side.", "С другой стороны поставьте по центру балку на 13 отверстий.", "Setze den Balken mit 13 Löchern mittig auf die andere Seite."]
+        - page: 5
+          plate: quadcopter-white
+          tray: 32278-15:1
+          hint: quadStatic quadChanges added
+          text: ["Centre the white beam on the two tips.", "Sentrer den hvite bjelken på de to endene.", "Закрепите белую балку по центру на двух концах штифтов.", "Setze den weißen Balken mittig auf die beiden Spitzen."]
+        - page: 5
+          plate: quadcopter-anchors
+          tray: 2780-0:3
+          hint: quadStatic quadChanges added
+          text: ["Black pins at both ends and in the middle.", "Svarte pinner i endene og midten.", "Чёрные штифты по краям и в центре.", "Schwarze Stifte an den Enden und in der Mitte."]
+        - page: 6
+          plate: quadcopter-studs
+          tray: 6558-1:2
+          hint: quadStatic quadChanges added
+          text: ["Insert the short ends in the fourth holes from the ends.", "Sett de korte endene i fjerde hull fra hver ende.", "Вставьте короткие концы в четвёртые отверстия с краёв.", "Stecke die kurzen Enden in das vierte Loch von jedem Ende."]
+        - page: 6
+          plate: quadcopter-rail-inner
+          tray: 40490-71:1
+          hint: quadStatic quadChanges added
+          text: ["Fit the 9-hole beam over both blue pins and the middle black pin.", "Tre bjelken med 9 hull over de to blå pinnene og den svarte i midten.", "Наденьте балку на 9 отверстий на оба синих штифта и средний чёрный.", "Schiebe den Balken mit 9 Löchern auf beide blauen Stifte und den mittleren schwarzen."]
+        - page: 6
+          plate: quadcopter-inner-pins
+          tray: 2780-0:2
+          hint: quadStatic quadChanges added
+          text: ["Leave one hole empty beside each blue pin.", "La ett hull stå åpent ved hver blå pinne.", "Оставьте рядом с каждым синим штифтом одно пустое отверстие.", "Lass neben jedem blauen Stift ein Loch frei."]
         - page: 7
-          text: ["Add the corner connectors and fit the EV3 between the two end beams.", "Sett på hjørnekoblingene og fest EV3-klossen mellom de to endebjelkene.", "Добавьте угловые соединители и закрепите EV3 между торцевыми балками.", "Montiere die Eckverbinder und setze den EV3 zwischen die beiden Endbalken."]
+          plate: quadcopter-corners
+          tray: 55615-71:2
+          hint: quadStatic quadChanges added
+          text: ["At each end, line up the middle hole of the corner with the black pin.\nOne peg at each end stays outside the white beam.", "Rett midthullet i hvert hjørne mot den svarte pinnen.\nÉn tapp i hver ende blir utenfor den hvite bjelken.", "Совместите среднее отверстие каждого уголка с чёрным штифтом.\nПо одному выступу с каждого края остаётся за пределами белой балки.", "Richte das mittlere Loch jeder Ecke auf den schwarzen Stift aus.\nEin Zapfen an jedem Ende bleibt außerhalb des weißen Balkens."]
+        - page: 8
+          plate: quadcopter-brick
+          tray: 95646-15:1
+          hint: quadStatic quadChanges added
+          text: ["Switch the EV3 off.\nKeep the screen facing up.\nClip the four pins into the row by the screen.", "Slå av EV3.\nHold skjermen opp.\nFest de fire pinnene i raden ved skjermen.", "Выключите EV3.\nЭкран сверху.\nВставьте четыре штифта в ряд у экрана.", "Schalte den EV3 aus.\nDisplay nach oben.\nStecke die vier Stifte in die Reihe am Display."]
+        - page: 9
+          plate: quadcopter-front-beam
+          tray: 41239-71:1
+          hint: quadStatic quadChanges
+          text: ["Take a 13-hole beam.", "Ta en bjelke med 13 hull.", "Возьмите балку на 13 отверстий.", "Nimm einen Balken mit 13 Löchern."]
+        - page: 9
+          plate: quadcopter-front-corner
+          tray: 55615-71:1
+          hint: quadStatic quadChanges added
+          text: ["Use the second and fourth holes.\nPoint the free pins outwards.", "Bruk andre og fjerde hull.\nLa de ledige pinnene peke utover.", "Используйте второе и четвёртое отверстия.\nСвободные штифты направьте наружу.", "Nimm das zweite und vierte Loch.\nDie freien Stifte zeigen nach außen."]
+        - page: 9
+          plate: quadcopter-end-rails
+          hint: quadStatic quadChanges added
+          text: ["Fit at ports 1–4.\nKeep one hole free at each end.", "Fest ved portene 1–4.\nLa ett hull stå åpent i hver ende.", "Установите со стороны портов 1–4.\nОставьте по отверстию с краёв.", "Montiere den Balken an den Anschlüssen 1–4.\nLass an beiden Enden ein Loch frei."]
+        - page: 9
+          plate: quadcopter-back-beam
+          tray: 41239-71:1
+          hint: quadStatic quadChanges
+          text: ["Take a 13-hole beam.", "Ta en bjelke med 13 hull.", "Возьмите балку на 13 отверстий.", "Nimm einen Balken mit 13 Löchern."]
+        - page: 9
+          plate: quadcopter-back-corner
+          tray: 55615-71:1
+          hint: quadStatic quadChanges added
+          text: ["Use the second and fourth holes.\nPoint the free pins outwards.", "Bruk andre og fjerde hull.\nLa de ledige pinnene peke utover.", "Используйте второе и четвёртое отверстия.\nСвободные штифты направьте наружу.", "Nimm das zweite und vierte Loch.\nDie freien Stifte zeigen nach außen."]
+        - page: 9
+          plate: quadcopter-rear-rail
+          hint: quadStatic quadChanges added
+          text: ["Fit at ports A–D.\nThe free pins face the open side.", "Fest ved portene A–D.\nPinnene peker mot den åpne siden.", "Установите со стороны портов A–D.\nНаправьте штифты к открытой стороне.", "Montiere den Balken an den Anschlüssen A–D.\nDie freien Stifte zeigen zur offenen Seite."]
         - page: 10
-          text: ["Mirror the first rail on the opposite side. Check that the display is clear.", "Speilvend den første skinnen på motsatt side. Hold skjermen fri.", "Соберите вторую боковину зеркально. Убедитесь, что экран открыт.", "Baue die zweite Leiste spiegelbildlich an. Das Display bleibt frei."]
-    - title: ["Four rotor arms", "Fire rotorarmer", "Четыре луча", "Vier Rotorarme"]
+          plate: quadcopter-second-rail-layers
+          tray: 32525-71:1
+          hint: quadStatic quadChanges
+          text: ["Build a second rail on the table.", "Bygg en ny skinne på bordet.", "На столе соберите вторую боковину.", "Baue die zweite Leiste auf dem Tisch."]
+        - page: 10
+          plate: quadcopter-second-long-pins
+          tray: 6558-1:2
+          hint: quadStatic quadChanges added
+          text: ["Long ends first, one hole in from each end.", "Lang ende først, i nest ytterste hull på hver side.", "Вставьте длинные концы во вторые отверстия с краёв.", "Stecke die langen Enden in das zweite Loch von jedem Ende."]
+        - page: 12
+          plate: quadcopter-second-short-pins
+          tray: 6558-1:2
+          hint: quadStatic quadChanges added
+          text: ["Insert the short ends into the end holes from the same side.", "Sett de korte endene i endehullene fra samme side.", "С той же стороны вставьте короткие концы в крайние отверстия.", "Stecke die kurzen Enden von derselben Seite in die äußeren Löcher."]
+        - page: 11
+          plate: quadcopter-second-outer
+          tray: 40490-71:1
+          hint: quadStatic quadChanges added
+          text: ["Turn over.\nFit the 9-hole beam.", "Snu.\nSett på bjelken med 9 hull.", "Переверните.\nПоставьте балку на 9 отверстий.", "Umdrehen.\nSetze den Balken mit 9 Löchern auf."]
+        - page: 11
+          plate: quadcopter-second-middle
+          tray: 41239-71:1
+          hint: quadStatic quadChanges added
+          text: ["Centre the 13-hole beam on the other side.", "Sentrer bjelken med 13 hull på motsatt side.", "С другой стороны поставьте по центру балку на 13 отверстий.", "Setze den Balken mit 13 Löchern mittig auf die andere Seite."]
+        - page: 13
+          plate: quadcopter-second-white
+          tray: 32278-15:1
+          hint: quadStatic quadChanges added
+          text: ["Centre the white beam on the two tips.", "Sentrer den hvite bjelken på de to endene.", "Закрепите белую балку по центру на двух концах штифтов.", "Setze den weißen Balken mittig auf die beiden Spitzen."]
+        - page: 13
+          plate: quadcopter-second-anchors
+          tray: 2780-0:3
+          hint: quadStatic quadChanges added
+          text: ["Black pins at both ends and in the middle.", "Svarte pinner i endene og midten.", "Чёрные штифты по краям и в центре.", "Schwarze Stifte an den Enden und in der Mitte."]
+        - page: 14
+          plate: quadcopter-second-studs
+          tray: 6558-1:2
+          hint: quadStatic quadChanges added
+          text: ["Insert the short ends in the fourth holes from the ends.", "Sett de korte endene i fjerde hull fra hver ende.", "Вставьте короткие концы в четвёртые отверстия с краёв.", "Stecke die kurzen Enden in das vierte Loch von jedem Ende."]
+        - page: 14
+          plate: quadcopter-second-rail-inner
+          tray: 40490-71:1
+          hint: quadStatic quadChanges added
+          text: ["Fit the 9-hole beam over both blue pins and the middle black pin.", "Tre bjelken med 9 hull over de to blå pinnene og den svarte i midten.", "Наденьте балку на 9 отверстий на оба синих штифта и средний чёрный.", "Schiebe den Balken mit 9 Löchern auf beide blauen Stifte und den mittleren schwarzen."]
+        - page: 14
+          plate: quadcopter-second-inner-pins
+          tray: 2780-0:2
+          hint: quadStatic quadChanges added
+          text: ["Leave one hole empty beside each blue pin.", "La ett hull stå åpent ved hver blå pinne.", "Оставьте рядом с каждым синим штифтом одно пустое отверстие.", "Lass neben jedem blauen Stift ein Loch frei."]
+        - page: 15
+          plate: quadcopter-opposite-rail
+          hint: quadStatic quadChanges added
+          text: ["Have an adult line up each end pin with the middle hole of its corner.\nStart the four inner pins in the row by the screen.\nPress evenly only when all eight tips have started.", "La en voksen rette hver endepinne mot midthullet i sitt hjørne.\nSett de fire indre pinnene så vidt inn i raden ved skjermen.\nTrykk jevnt først når alle åtte tappene er på plass i hullene.", "Попросите взрослого совместить крайние штифты со средними отверстиями уголков.\nНаживите четыре внутренних штифта в ряду у экрана.\nТолько когда все восемь концов вошли в отверстия, нажмите равномерно.", "Ein Erwachsener richtet die Endstifte auf die mittleren Löcher der Eckteile aus.\nSetze die vier inneren Stifte an der Reihe am Display an.\nDrücke erst gleichmäßig, wenn alle acht Spitzen angesetzt sind."]
+    - title: ["Four identical arms", "Fire like armer", "Четыре одинаковых луча", "Vier gleiche Arme"]
       steps:
+        - page: 16
+          plate: quadcopter-motor-frame
+          tray: 95658-15:4
+          hint: quadStatic quadFour
+          text: ["Have an adult steady the motor on a firm pad.\nFinish one arm before starting the next.\nEach tray counts parts for all four.", "La en voksen støtte motoren på et fast underlag.\nGjør én arm ferdig før du begynner på den neste.\nHver deleliste gjelder alle fire.", "Пусть взрослый придерживает мотор на твёрдой подкладке.\nЗакончите один луч перед началом следующего.\nВ списке указаны детали на все четыре луча.", "Ein Erwachsener hält den Motor auf einer festen Unterlage.\nBaue einen Arm fertig, bevor du den nächsten beginnst.\nJede Teileliste gilt für alle vier Arme."]
+        - page: 16
+          plate: quadcopter-motor-pins
+          tray: 2780-0:16
+          hint: quadStatic quadFour added
+          text: ["Take four black pins per motor.\nUse the two outside holes in both rows at the cable end.", "Bruk fire svarte pinner per motor.\nBruk de to ytterste hullene i begge radene ved kontakten.", "Возьмите по четыре чёрных штифта на мотор.\nУ разъёма займите крайние отверстия обоих рядов.", "Nimm vier schwarze Stifte pro Motor.\nNutze in beiden Reihen am Kabelanschluss die äußeren Löcher."]
         - page: 17
-          text: ["Pin a rectangular frame to the socket end of a large motor. You need four large motors in total.", "Fest en rektangulær ramme ved kabelkontakten på en stor motor. Du trenger fire store motorer i alt.", "Закрепите прямоугольную раму у разъёма большого мотора. Всего нужны четыре больших мотора.", "Befestige einen Rechteckrahmen am Anschlussende eines großen Motors. Insgesamt brauchst du vier große Motoren."]
+          plate: quadcopter-small-frame
+          tray: 64179-71:4
+          hint: quadStatic quadFour added
+          text: ["Press the short edge of the frame onto the upper pins.", "Trykk kortsiden av rammen på de øvre pinnene.", "Прижмите короткий край рамки к верхним штифтам.", "Drücke die kurze Seite des Rahmens auf die oberen Stifte."]
+        - page: 18
+          plate: quadcopter-bracket-pins
+          tray: 32062-4:4 2780-0:4
+          hint: quadStatic quadFour added
+          text: ["Fit the red axle in the cross.\nLeave 1L of the red axle exposed.\nInsert the black pin beside it.", "Sett den røde akselen i krysset.\nLa 1L av den røde akselen stikke ut.\nSett den svarte pinnen ved siden av.", "Вставьте красную ось в крестовину.\nОставьте снаружи 1L красной оси.\nВставьте рядом чёрный штифт.", "Stecke die rote Achse ins Kreuz.\nLass die rote Achse 1L herausragen.\nStecke den schwarzen Stift daneben."]
+        - page: 19
+          plate: quadcopter-bracket
+          tray: 32140-4:4
+          hint: quadStatic quadFour added
+          text: ["Point the short end upwards.", "La den korte enden peke opp.", "Направьте короткий конец вверх.", "Das kurze Ende zeigt nach oben."]
+        - page: 20
+          plate: quadcopter-upright-pins
+          tray: 2780-0:8
+          hint: quadStatic quadFour added
+          text: ["Fit two black pins at the bend.", "Sett to svarte pinner i vinkelen.", "Вставьте два чёрных штифта в уголок у сгиба.", "Stecke zwei schwarze Stifte in den Knick."]
+        - page: 20
+          plate: quadcopter-hub-index
+          hint: quadStatic quadRepeat
+          text: ["Look straight into the red hub, bracket side.\nBefore fitting any gears, line up its + with the two black pins.\nIf the bare hub resists, stop here.", "Se rett inn i det røde navet fra siden med vinkelen.\nRett inn + i navet etter de to svarte pinnene før du monterer tannhjul.\nStopp her hvis navet gir motstand.", "Посмотрите прямо на красную ступицу со стороны угольника.\nДо установки шестерён выровняйте + ступицы по двум чёрным штифтам.\nЕсли свободная ступица не поддаётся, остановитесь.", "Blicke von der Winkelseite gerade auf die rote Nabe.\nRichte vor dem Einbau der Zahnräder das + an den beiden schwarzen Stiften aus.\nBei Widerstand an der freien Nabe hier aufhören."]
+        - page: 20
+          plate: quadcopter-motor-axle
+          tray: 3706-0:4
+          hint: quadStatic quadFour added
+          text: ["Push the 6L axle through the hub.\nLeave 1L on the bracket side and 2L opposite.\nCheck the + against the pin centres again.", "Skyv 6L-akselen gjennom navet.\nLa 1L stå ut ved vinkelen og 2L på motsatt side.\nSjekk + mot midten av pinnene igjen.", "Вставьте ось 6L в ступицу.\nОставьте 1L у уголка и 2L с другой стороны.\nЕщё раз сверьте + с центрами штифтов.", "Schiebe die 6L-Achse durch die Nabe.\nLass am Winkel 1L überstehen, gegenüber 2L.\nPrüfe das + erneut an den Stiftmitten."]
         - page: 21
-          text: ["Build the upright beside the red hub and insert the vertical rotor axle.", "Bygg støtten ved det røde navet og sett inn den loddrette rotorakselen.", "Соберите стойку у красной ступицы и вставьте вертикальную ось ротора.", "Baue die Stütze neben der roten Nabe und setze die senkrechte Rotorachse ein."]
+          plate: quadcopter-upright
+          tray: 40490-71:4
+          hint: quadStatic quadFour added
+          text: ["Use the second hole from the bottom for the axle.", "Bruk andre hull nedenfra til akselen.", "Наденьте второе отверстие снизу на ось.", "Die Achse kommt ins zweite Loch von unten."]
+        - page: 21
+          plate: quadcopter-top-pins
+          tray: 43093-1:8
+          hint: quadStatic quadFour added
+          text: ["Look from the other side.\nKeep the beam upright.\nLeave both blue crosses pointing out.", "Se fra den andre siden.\nHold bjelken loddrett.\nLa begge de blå kryssene peke ut.", "Посмотрите с другой стороны.\nДержите балку вертикально.\nОба синих крестообразных конца направьте наружу.", "Schau von der anderen Seite.\nHalte den Balken senkrecht.\nBeide blauen Kreuzenden zeigen nach außen."]
+        - page: 22
+          plate: quadcopter-guides
+          tray: 32034-0:8
+          hint: quadStatic quadFour added
+          text: ["Stack the guides with both round holes facing up.", "Legg føringene oppå hverandre med begge runde hull opp.", "Поставьте направляющие друг на друга круглыми отверстиями вверх.", "Setze die Führungen mit beiden runden Löchern nach oben übereinander."]
+        - page: 23
+          plate: quadcopter-guide-pins
+          tray: 43093-1:8
+          hint: quadStatic quadFour added
+          text: ["Push the blue cross ends in.\nLeave round tips outside.", "Trykk inn de blå kryssendene.\nLa runde ender stå ut.", "Вставьте синие кресты.\nСнаружи оставьте круглые концы.", "Drücke die blauen Kreuzenden hinein.\nRunde Enden bleiben außen."]
+        - page: 24
+          plate: quadcopter-rotor-wheel
+          tray: 32072-0:4
+          hint: quadStatic quadHold quadFour added
+          text: ["Have your helper pinch the two opposite knobs shown.\nHold one knob wheel flat under the guides.\nPoint one knob towards the open side.", "La hjelperen holde de to motstående knastene som vist.\nHold ett knotthjul flatt under føringene.\nLa én knast peke mot den åpne siden.", "Пусть помощник возьмётся за два показанных противоположных выступа.\nПоддерживайте кулачковое колесо плашмя под направляющими.\nНаправьте один выступ к открытой стороне.", "Dein Helfer hält die beiden gezeigten gegenüberliegenden Nocken.\nHalte ein Knopfrad flach unter die Führungen.\nEin Nocken zeigt zur offenen Seite."]
+        - page: 24
+          plate: quadcopter-rotor-shaft
+          tray: 32073-71:4
+          hint: quadStatic quadHold quadFour added
+          text: ["Slide the 5L axle down flush with the underside of the wheel.\nLeave 2L above the guides.\nHave your helper keep the wheel level until both blades are seated.", "Før 5L-akselen ned i flukt med undersiden av hjulet.\nLa 2L stå over føringene.\nLa hjelperen holde hjulet vannrett til begge bladene sitter.", "Опустите ось 5L заподлицо с низом колеса.\nОставьте 2L над направляющими.\nПомощник держит колесо горизонтально до установки обеих лопастей.", "Schiebe die 5L-Achse unten bündig ins Rad.\nOben bleiben 2L frei.\nDein Helfer hält das Rad waagerecht, bis beide Blätter sitzen."]
+        - page: 25
+          plate: quadcopter-rotor
+          tray: 6629-0:4
+          hint: quadStatic quadHold quadFour added
+          text: ["Use the end hole on the long leg of the 6 × 4 beam.\nLeave 1L of axle above it.", "Bruk endehullet på den lange siden av 6 × 4-bjelken.\nLa 1L av akselen stikke opp.", "Используйте крайнее отверстие на длинном плече балки 6 × 4.\nОставьте над балкой 1L оси.", "Nimm das Endloch am langen Schenkel des 6 × 4-Balkens.\nLass die Achse oben 1L herausragen."]
+        - page: 25
+          plate: quadcopter-upper-blade
+          tray: 6629-0:4
+          hint: quadStatic quadHold quadFour added
+          text: ["Fit the second long leg on the same axle, facing the opposite way.\nSeat it flush.\nKeep both blades still.", "Sett den andre lange siden på samme aksel i motsatt retning.\nSett den i flukt med akselen.\nHold begge bladene i ro.", "На ту же ось наденьте длинное плечо второй лопасти в противоположную сторону.\nУстановите заподлицо.\nНе вращайте лопасти.", "Setze den zweiten langen Schenkel entgegengesetzt auf dieselbe Achse.\nSetze ihn bündig auf.\nHalte beide Blätter still."]
+        - page: 27
+          plate: quadcopter-gauge
+          hint: quadStatic quadHold quadRepeat
+          text: ["Ask an adult for the smooth plastic strips shown.\nZero the caliper with the jaws closed.\nUse the thin strip only if both ends and the middle read 1.50 mm.", "Be en voksen om de glatte plaststrimlene på bildet.\nNullstill skyvelæret med lukkede kjefter.\nBruk bare den tynne strimmelen hvis begge ender og midten måler 1,50 mm.", "Попросите взрослого подготовить показанные гладкие пластиковые полоски.\nОбнулите штангенциркуль с сомкнутыми губками.\nБерите тонкую полоску только при толщине 1,50 мм на обоих концах и посередине.", "Bitte einen Erwachsenen um die gezeigten glatten Kunststoffstreifen.\nStelle den geschlossenen Messschieber auf null.\nNutze den dünnen Streifen nur bei 1,50 mm an beiden Enden und in der Mitte."]
+        - page: 27
+          plate: quadcopter-closing-upright
+          tray: 40490-71:4
+          hint: quadStatic quadHold quadFour
+          text: ["Lay a loose 9-hole upright on the table.", "Legg en løs stolpe med 9 hull på bordet.", "Положите отдельную стойку на 9 отверстий на стол.", "Lege eine lose Strebe mit 9 Löchern auf den Tisch."]
+        - page: 26
+          plate: quadcopter-short-shaft
+          tray: 4519-71:4
+          hint: quadStatic quadHold quadFour added
+          text: ["Centre a 3L axle in the fourth hole from the top.\nSet the axle cross like an X.", "Sentrer en 3L-aksel i fjerde hull ovenfra.\nStill akselkrysset som en X.", "Вставьте ось 3L в четвёртое отверстие сверху, оставив одинаковые концы.\nПоверните крестовину оси буквой X.", "Setze die 3L-Achse mittig ins vierte Loch von oben.\nRichte das Achskreuz wie ein X aus."]
         - page: 29
-          text: ["Point the bent black blades in opposite directions. Fit the two pinions and the large gear as shown.", "Rett de svarte vinkelbladene hver sin vei. Monter de to små tannhjulene og det store som vist.", "Направьте чёрные изогнутые лопасти в разные стороны. Установите две малые шестерни и большую по рисунку.", "Richte die schwarzen Winkelblätter entgegengesetzt aus. Montiere die beiden Ritzel und das große Zahnrad wie gezeigt."]
+          plate: quadcopter-upper-gear
+          tray: 10928-72:4
+          hint: quadStatic quadHold quadFour added
+          text: ["Hold the inner end of the axle steady.\nSlide one 8-tooth gear flush onto the outside end.\nKeep the inner cross at X.", "Hold den indre akselenden i ro.\nSkyv ett tannhjul med 8 tenner i flukt med den ytre enden.\nHold det indre krysset som en X.", "Придержите внутренний конец оси.\nНаденьте шестерню с 8 зубьями вровень с наружным концом оси.\nОставьте внутренний крест в положении X.", "Halte das innere Achsende fest.\nSchiebe ein Zahnrad mit 8 Zähnen bündig auf das äußere Ende.\nDas innere Kreuz bleibt als X ausgerichtet."]
+        - page: 27
+          plate: quadcopter-place-spacer
+          hint: quadStatic quadHold quadRepeat
+          text: ["Rest the 1.50 mm strip (yellow) on the X axle against the inner wall.\nLeave the long end pointing away from the motor body.\nHold it against the upright with a fingertip.", "Legg strimmelen på 1,50 mm (gul) oppå X-akselen inntil innsiden av stolpen.\nLa den lange enden peke bort fra motorhuset.\nHold den mot stolpen med en fingertupp.", "Положите полоску 1,50 мм (жёлтую) сверху на ось X у внутренней стенки стойки.\nДлинный конец направьте от корпуса мотора.\nПридержите полоску пальцем у стойки.", "Lege den 1,50-mm-Streifen (gelb) auf die X-Achse an die Innenseite der Strebe.\nDas lange Ende zeigt vom Motorgehäuse weg.\nHalte ihn mit der Fingerkuppe an der Strebe."]
+        - page: 26
+          plate: quadcopter-output
+          tray: 32072-0:4
+          hint: quadStatic quadHold quadFour added
+          text: ["The adult grips the near lower knob with flat tweezers (orange).\nThe four knobs form an X.\nThe adult lifts the wheel diagonally from the open side under the flat wheel.", "Den voksne holder nærmeste nedre knast med flat pinsett (oransje).\nDe fire knastene danner en X.\nDen voksne løfter hjulet skrått inn under det flate hjulet fra den åpne siden.", "Взрослый берёт ближний нижний выступ плоским пинцетом (оранжевый).\nЧетыре выступа образуют букву X.\nВзрослый заводит колесо наискосок с открытой стороны под плоское колесо.", "Der Erwachsene hält den vorderen unteren Nocken mit der Flachpinzette (orange).\nDie vier Nocken bilden ein X.\nDer Erwachsene hebt das Rad von der offenen Seite schräg unter das flache Rad."]
+        - page: 27
+          plate: quadcopter-wheel-brace
+          hint: quadStatic quadHold quadRepeat
+          text: ["The adult keeps the lower knob in the tweezers.\nSlide the broad strip (blue) in from the motor’s outer end.\nBrace the back of the wheel hub with its flat face.", "Den voksne holder fortsatt den nedre knasten med pinsetten.\nSkyv den brede strimmelen (blå) inn fra motorens ytterende.\nStøtt baksiden av hjulnavet med flatsiden.", "Взрослый удерживает нижний выступ пинцетом.\nВставьте широкую полоску (синюю) с наружного торца мотора.\nПрижмите плоскую сторону к ступице колеса сзади.", "Der Erwachsene hält den unteren Nocken weiter mit der Pinzette.\nSchiebe den breiten Streifen (blau) vom äußeren Motorende ein.\nStütze die Nabe des Rads von hinten mit der flachen Seite."]
+        - page: 27
+          plate: quadcopter-close
+          hint: quadStatic quadGap quadRepeat added
+          text: ["Start the upright on the 6L axle and both blue pins.\nStart the 3L axle in the wheel’s X.\nPress the 3L end with your thumb until both faces just touch the strip.", "Før stolpen inn på 6L-akselen og begge blå pinner.\nFør 3L-akselen inn i hjulets X.\nTrykk på 3L-enden med tommelen til begge flatene så vidt berører strimmelen.", "Наживите стойку на ось 6L и оба синих штифта.\nВведите ось 3L в крест X колеса.\nНажмите большим пальцем на торец оси 3L до касания полоски с обеих сторон.", "Setze die Strebe auf die 6L-Achse und beide blauen Stifte.\nSetze die 3L-Achse ins X des Rads.\nDrücke mit dem Daumen auf das 3L-Ende, bis beide Flächen den Streifen gerade berühren."]
+        - page: 28
+          plate: quadcopter-idler
+          tray: 3749-19:4
+          hint: quadStatic quadGap quadFour added
+          text: ["Once the axle is seated, the adult slides the tweezers out.\nFit the tan pin in the middle hole, cross out.\nSet the free tan cross halfway between + and X.", "Når akselen er på plass, trekker den voksne ut pinsetten.\nSett den lysebrune pinnen i midthullet med krysset ut.\nStill det frie lysebrune krysset midt mellom + og X.", "Когда ось сядет на место, взрослый вынимает пинцет.\nВставьте бежевый штифт в среднее отверстие крестом наружу.\nПоставьте свободный бежевый крест посередине между + и X.", "Sobald die Achse sitzt, zieht der Erwachsene die Pinzette heraus.\nSetze den hellbraunen Stift mit dem Kreuz nach außen ins mittlere Loch.\nRichte das freie hellbraune Kreuz mittig zwischen + und X aus."]
+        - page: 29
+          plate: quadcopter-spur-gears
+          tray: 10928-72:4
+          hint: quadStatic quadGap quadFour added
+          text: ["Line up the teeth of the loose 8-tooth gear with the gaps above.\nSlide it onto the tan tip, level with the upper gear.\nStop if the tips meet.", "Rett tennene på det løse 8-tannshjulet mot mellomrommene over.\nSkyv det på den lysebrune tuppen i flukt med det øvre hjulet.\nStopp hvis tannspissene møtes.", "Совместите зубья свободной шестерни на 8 зубьев со впадинами верхней.\nНаденьте её на бежевый конец вровень с верхней шестернёй.\nОстановитесь, если зубья упираются вершинами.", "Richte die Zähne des losen 8er-Rads auf die Lücken oben aus.\nSchiebe es bündig zum oberen Rad auf das hellbraune Ende.\nBei Kontakt der Zahnspitzen aufhören."]
+        - page: 29
+          plate: quadcopter-remove-brace
+          hint: quadStatic quadRepeat
+          text: ["Ease off the broad brace.\nDraw it straight out towards the end of the arm.\nPull the thin strip out the same way.", "Slipp trykket på den brede støtten.\nTrekk den rett ut mot enden av armen.\nTrekk ut den tynne strimmelen samme vei.", "Ослабьте нажим широкой подпорки.\nВытяните её прямо к концу луча.\nТак же извлеките тонкую полоску.", "Entlaste die breite Stütze.\nZiehe sie gerade zum Armende heraus.\nZiehe den dünnen Streifen genauso heraus."]
+        - page: 29
+          plate: quadcopter-check-gap
+          hint: quadStatic quadRepeat
+          text: ["Slide the 1.50 mm strip back above the axle to check the gap.\nStop if it binds, rattles or shifts the wheel.\nRemove the strip completely.", "Skyv strimmelen på 1,50 mm inn over akselen igjen for å sjekke avstanden.\nStopp hvis den kiler seg, slarker eller flytter hjulet.\nFjern strimmelen helt.", "Для проверки снова введите полоску 1,50 мм над осью.\nОстановитесь, если полоску зажимает, она болтается или сдвигает колесо.\nВыньте полоску полностью.", "Schiebe den 1,50-mm-Streifen zur Kontrolle wieder über der Achse ein.\nHör auf, wenn er klemmt, wackelt oder das Rad verschiebt.\nZiehe den Streifen ganz heraus."]
+        - page: 29
+          plate: quadcopter-axle-check
+          hint: quadStatic quadRepeat
+          text: ["Before meshing, look straight at the bare 6L end.\nAlign only this disconnected axle’s + with the upright holes.\nLeave the small gears still.", "Se rett på den frie 6L-enden før inngrep.\nRett bare + på denne frakoblede akselen etter hullene i stolpen.\nLa de små hjulene stå i ro.", "До зацепления посмотрите прямо на свободный торец оси 6L.\nВыровняйте только + этой несцепленной оси по отверстиям стойки.\nМалые шестерни неподвижны.", "Blicke vor dem Eingriff gerade auf das freie 6L-Ende.\nRichte nur das + dieser entkoppelten Achse an den Löchern der Strebe aus.\nDie kleinen Räder bleiben still."]
+        - page: 29
+          plate: quadcopter-large-gear
+          tray: 3649-71:4
+          hint: quadStatic quadFour added
+          text: ["Match the + of the 40-tooth gear to the 6L axle.\nSlide it straight on, level with the small gears.\nStop immediately if teeth meet tip to tip.", "Rett + på 40-tannshjulet etter 6L-akselen.\nSkyv det rett inn i flukt med de små hjulene.\nStopp straks hvis tannspissene møtes.", "Совместите + шестерни на 40 зубьев с осью 6L.\nНадвиньте её прямо вровень с малыми шестернями.\nЕсли зубья упрутся вершинами, сразу остановитесь.", "Richte das + des 40er-Rads an der 6L-Achse aus.\nSchiebe es gerade und bündig zu den kleinen Rädern auf.\nWenn Zahnspitzen aufeinandertreffen, sofort aufhören."]
+        - page: 29
+          plate: quadcopter-retry
+          hint: quadStatic quadRepeat
+          text: ["If tips clash, pull the unmeshed 40-tooth gear completely off.\nRealign only the disconnected 6L axle to +.\nIf it will not slide on freely with blades still, leave it off.", "Ved tannkollisjon trekk det løse 40-tannshjulet helt av.\nRett bare den frakoblede 6L-akselen til +.\nLa hjulet være av hvis det ikke glir lett på med bladene i ro.", "Если зубья упираются, полностью снимите не вошедшую в зацепление шестерню на 40 зубьев.\nВыровняйте только свободную ось 6L в положение +.\nЕсли шестерня не надевается легко при неподвижных лопастях, оставьте её снятой.", "Bei Zahnkontakt das noch lose 40er-Rad ganz abziehen.\nRichte nur die entkoppelte 6L-Achse auf + aus.\nLass das Rad weg, falls es bei stillen Blättern nicht leicht aufgleitet."]
         - page: 30
-          text: ["Turn the centre frame over. Mount the first arm, then repeat the assembly on the other three sides.", "Snu midtrammen. Fest den første armen og gjenta byggingen på de tre andre sidene.", "Переверните центральную раму. Закрепите первый луч и повторите сборку на трёх остальных сторонах.", "Drehe den Mittelrahmen um. Montiere den ersten Arm und wiederhole den Aufbau an den drei übrigen Seiten."]
+          plate: quadcopter-support
+          hint: quadStatic quadBrace quadRepeat
+          text: ["Support the motor case on a firm pad about 24 mm high.\nCheck that the large gear clears both pad and table.\nRepeat from step 30 for the other three arms.", "Støtt motorhuset på et fast underlag omtrent 24 mm høyt.\nSjekk at det store tannhjulet går klar av både støtten og bordet.\nGjenta fra trinn 30 for de tre andre armene.", "Подоприте корпус мотора твёрдой подкладкой высотой около 24 мм.\nУбедитесь, что большая шестерня не касается ни подкладки, ни стола.\nПовторите с шага 30 для остальных трёх лучей.", "Stütze das Motorgehäuse auf einer festen, etwa 24 mm hohen Unterlage.\nPrüfe, ob das große Zahnrad weder Unterlage noch Tisch berührt.\nWiederhole ab Schritt 30 für die drei übrigen Arme."]
+    - title: ["Fit the arms", "Monter armene", "Установка лучей", "Arme befestigen"]
+      steps:
+        - page: 35
+          plate: quadcopter-centre-locks
+          tray: 48989-71:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Take one loose arm.\nFit a four-pin connector across the free short edge.", "Ta én løs arm.\nFest en kobling med fire pinner på den frie kortsiden.", "Возьмите один свободный луч.\nНа короткой стороне рамки поставьте соединитель с четырьмя штифтами.", "Nimm einen losen Arm.\nSetze einen Vierfachverbinder auf die freie kurze Seite."]
+        - page: 35
+          plate: quadcopter-red-lock
+          tray: 32523-4:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Cover the free tips with the red beam.", "Dekk de ledige endene med den røde bjelken.", "Наденьте красную балку на свободные концы.", "Setze den roten Balken auf die freien Spitzen."]
+        - page: 30
+          plate: quadcopter-front-arm
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Keep the screen up despite the view from below.\nFit a red-ended arm at ports 1–4.\nPress the lower pins into the holes beside the centre.", "Hold skjermen opp selv om bildet viser undersiden.\nSett en arm med rød ende ved portene 1–4.\nTrykk de nedre pinnene inn i hullene ved midten.", "Хотя вид снизу, держите экран сверху.\nПриставьте луч с красным концом к портам 1–4.\nВставьте нижние штифты по бокам от центра.", "Lass das Display trotz der Unteransicht oben.\nSetze einen Arm mit rotem Ende an die Anschlüsse 1–4.\nDrücke die unteren Stifte in die Löcher neben der Mitte."]
+        - page: 32
+          plate: quadcopter-left-arm
+          hint: quadStatic quadBrace quadChanges added
+          text: ["With the screen up and 1–4 nearest, find the left side.\nFit a plain arm there.\nUnderside view with the front arm hidden.", "Finn venstre side med skjermen opp og 1–4 mot deg.\nFest en arm uten rød bjelke der.\nUndersiden med fremre arm skjult.", "Найдите левый край, держа блок экраном вверх и портами 1–4 к себе.\nПоставьте там луч без красной балки.\nВид снизу, передний луч скрыт.", "Suche bei oben liegendem Display und 1–4 zu dir die linke Seite.\nBefestige dort einen Arm ohne roten Balken.\nUnteransicht ohne den vorderen Arm."]
+        - page: 35
+          plate: quadcopter-rear-lock
+          tray: 48989-71:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Take one loose arm.\nFit a four-pin connector across the free short edge.", "Ta én løs arm.\nFest en kobling med fire pinner på den frie kortsiden.", "Возьмите один свободный луч.\nНа короткой стороне рамки поставьте соединитель с четырьмя штифтами.", "Nimm einen losen Arm.\nSetze einen Vierfachverbinder auf die freie kurze Seite."]
+        - page: 35
+          plate: quadcopter-rear-red
+          tray: 32523-4:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Cover the free tips with the red beam.", "Dekk de ledige endene med den røde bjelken.", "Наденьте красную балку на свободные концы.", "Setze den roten Balken auf die freien Spitzen."]
+        - page: 33
+          plate: quadcopter-rear-arm
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Underside view with earlier arms hidden.\nFit the other red-ended arm at ports A–D.", "Undersiden med de monterte armene skjult.\nFest den andre armen med rød ende ved portene A–D.", "Вид снизу, предыдущие лучи скрыты.\nУ портов A–D поставьте второй луч с красным концом.", "Unteransicht ohne die bisherigen Arme.\nSetze den zweiten Arm mit rotem Ende an die Anschlüsse A–D."]
+        - page: 31
+          plate: quadcopter-right-arm
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Underside view with earlier arms hidden.\nFit the last arm on the open side.\nSupport the four motors as you work.", "Undersiden med de monterte armene skjult.\nFest den siste armen på den ledige siden.\nStøtt de fire motorene under arbeidet.", "Вид снизу, предыдущие лучи скрыты.\nУстановите последний луч на свободной стороне.\nПридерживайте все четыре мотора.", "Unteransicht ohne die bisherigen Arme.\nSetze den letzten Arm an der freien Seite an.\nStütze alle vier Motoren ab."]
+        - page: 34
+          plate: quadcopter-bridge-pins
+          tray: 2780-0:4
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Centre only, viewed from above.\nKeep all four arms in place.\nPut four black pins in the side frames.", "Bare midten sett ovenfra.\nLa alle fire armene sitte på.\nSett fire svarte pinner i siderammene.", "Показан только центр сверху.\nОставьте все четыре луча на месте.\nВставьте четыре чёрных штифта в боковые рамки.", "Nur die Mitte von oben.\nLass alle vier Arme montiert.\nStecke vier schwarze Stifte in die Seitenrahmen."]
         - page: 36
-          text: ["Cross-brace the centre with the frame and red pins.", "Stiv av midten med rammen og de røde pinnene.", "Укрепите центр поперечной рамой с красными штифтами.", "Versteife die Mitte mit dem Rahmen und den roten Stiften."]
+          plate: quadcopter-bridge
+          tray: 64178-71:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Centre detail from above.\nLower the long frame over all four pins.", "Midten sett ovenfra.\nSenk den lange rammen over alle fire pinnene.", "Центр крупным планом сверху.\nОпустите длинную рамку на все четыре штифта.", "Mitte von oben im Detail.\nSenke den langen Rahmen auf alle vier Stifte."]
+        - page: 36
+          plate: quadcopter-red-stops
+          tray: 32054-4:4
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Centre detail from above.\nPush through the frame into both grey connectors.\nKeep the stops on top.", "Midten sett ovenfra.\nTrykk gjennom rammen og inn i begge grå koblinger.\nLa stoppene være øverst.", "Центр крупным планом сверху.\nВставьте через рамку в оба серых соединителя.\nОставьте упоры сверху.", "Mitte von oben im Detail.\nDrücke die Stifte durch den Rahmen in beide grauen Verbinder.\nDie Anschläge bleiben oben."]
+    - title: ["Gyro and final check", "Gyro og sluttkontroll", "Гироскоп и проверка", "Gyrosensor und Kontrolle"]
+      steps:
+        - page: 37
+          plate: quadcopter-gyro-body
+          tray: 99380-15:1
+          hint: quadStatic quadBrace quadChanges
+          text: ["Build the gyro bracket on the table.\nFace the raised side plate towards you.", "Bygg gyrofestet på bordet.\nVend den opphøyde sideplaten mot deg.", "Соберите крепление гироскопа на столе.\nПоверните выступающую боковую пластину к себе.", "Baue den Gyrohalter auf dem Tisch.\nDrehe die erhöhte Seitenplatte zu dir."]
+        - page: 37
+          plate: quadcopter-gyro-pins
+          tray: 6558-1:2
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Push both long ends through the sensor up to the collars.", "Før begge lange ender gjennom sensoren til kragene.", "Проденьте длинные концы через датчик до буртиков.", "Schiebe beide langen Enden bis zum Bund durch den Sensor."]
+        - page: 38
+          plate: quadcopter-first-cheek
+          tray: 32316-71:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Centre a 5-hole beam on the two blue pins.", "Sentrer en bjelke med 5 hull på de blå pinnene.", "Наденьте по центру балку на 5 отверстий на синие штифты.", "Setze einen Balken mit 5 Löchern mittig auf die blauen Stifte."]
+        - page: 38
+          plate: quadcopter-first-pins
+          tray: 2780-0:2
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Use the middle hole and the end nearest the socket.", "Bruk midthullet og enden nærmest kontakten.", "Займите среднее отверстие и ближайшее к разъёму крайнее.", "Nimm die Mitte und das Ende an der Buchse."]
+        - page: 39
+          plate: quadcopter-first-lock
+          tray: 48989-71:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Press the connector onto the black pins.\nKeep its pegs vertical.", "Trykk koblingen på de svarte pinnene.\nHold tappene loddrett.", "Наденьте соединитель на чёрные штифты.\nЕго выступы направьте вверх и вниз.", "Drücke den Verbinder auf die schwarzen Stifte.\nSeine Zapfen stehen senkrecht."]
+        - page: 39
+          plate: quadcopter-first-cap
+          tray: 32523-4:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Cover the top pegs with a red beam.", "Sett en rød bjelke på de øvre tappene.", "Наденьте красную балку на верхние выступы.", "Stecke einen roten Balken auf die oberen Zapfen."]
+        - page: 40
+          plate: quadcopter-last-cheek
+          tray: 32316-71:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Centre a 5-hole beam on the two blue pins.", "Sentrer en bjelke med 5 hull på de blå pinnene.", "Наденьте по центру балку на 5 отверстий на синие штифты.", "Setze einen Balken mit 5 Löchern mittig auf die blauen Stifte."]
+        - page: 40
+          plate: quadcopter-last-pins
+          tray: 2780-0:2
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Use the middle hole and the end nearest the socket.", "Bruk midthullet og enden nærmest kontakten.", "Займите среднее отверстие и ближайшее к разъёму крайнее.", "Nimm die Mitte und das Ende an der Buchse."]
+        - page: 41
+          plate: quadcopter-last-lock
+          tray: 48989-71:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Press the connector onto the black pins.\nKeep its pegs vertical.", "Trykk koblingen på de svarte pinnene.\nHold tappene loddrett.", "Наденьте соединитель на чёрные штифты.\nЕго выступы направьте вверх и вниз.", "Drücke den Verbinder auf die schwarzen Stifte.\nSeine Zapfen stehen senkrecht."]
+        - page: 41
+          plate: quadcopter-last-cap
+          tray: 32523-4:1
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Cover the top pegs with a red beam.", "Sett en rød bjelke på de øvre tappene.", "Наденьте красную балку на верхние выступы.", "Stecke einen roten Balken auf die oberen Zapfen."]
         - page: 42
-          text: ["Attach the gyro bracket at the centre. Keep this tabletop model unpowered. The controller has its own guide.", "Fest gyrobraketten i midten. La bordmodellen stå uten strøm. Kontrolleren har en egen veiledning.", "Установите крепление гироскопа по центру. Оставьте настольную модель без питания. Для пульта есть отдельная инструкция.", "Befestige den Gyrohalter in der Mitte. Lass das Tischmodell stromlos. Für die Fernsteuerung gibt es eine eigene Anleitung."]
+          plate: quadcopter-gyro
+          hint: quadStatic quadBrace quadChanges added
+          text: ["Rear detail with rails, other motors and rotors hidden.\nPoint the gyro socket towards the centre of the EV3.\nAt ports A–D, clip the four lower pegs into the rear frame.", "Utsnitt bak uten skinner, øvrige motorer og rotorer.\nVend kontakten på gyrosensoren mot midten av EV3.\nFest de fire nedre tappene i bakrammen ved A–D.", "Вид сзади без балок, остальных моторов и винтов.\nНаправьте разъём гироскопа к центру блока EV3.\nУ портов A–D вставьте четыре нижних выступа в заднюю рамку.", "Heckausschnitt ohne Schienen, andere Motoren und Rotoren.\nRichte die Buchse des Gyrosensors zur Mitte des EV3 aus.\nDrücke die vier unteren Zapfen in den hinteren Rahmen bei A–D."]
+        - page: 42
+          plate: quadcopter-stationary
+          hint: quadStatic quadChannels quadBrace quadChanges
+          text: ["Rest the EV3 on its empty battery cover.\nCheck all four gears for floor clearance by eye.\nLeave the pads under any sagging arms.", "La EV3 hvile på dekselet til det tomme batterirommet.\nSjekk med øynene at alle fire tannhjul går klar av bordet.\nLa støttene stå under armer som siger.", "Поставьте EV3 на крышку пустого батарейного отсека.\nУбедитесь на глаз, что все четыре шестерни приподняты над столом.\nОставьте подпорки под провисающими лучами.", "Stelle den EV3 auf den Deckel des leeren Batteriefachs.\nPrüfe mit den Augen den Bodenabstand aller vier Zahnräder.\nLass die Stützen unter durchhängenden Armen."]
 
 quadcopter/controller:
-  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 22
-  every: "2-21"
+  actionLines: true
+  cover: quadcopter-controller-rest
   chapters:
-    - title: ["Controller stand", "Stativ til kontrolleren", "Подставка пульта", "Ständer der Fernsteuerung"]
+    - title: ["Handheld frame", "Håndholdt ramme", "Рамка пульта", "Handrahmen"]
       steps:
+        - page: 2
+          plate: quadcopter-controller-stand
+          tray: 95646-15:1
+          hint: quadControls quadChanges
+          text: ["Close the second EV3’s empty battery compartment.\nHave a helper support the EV3 from below throughout the build.\nFace ports 1–4 towards you.", "Lukk det tomme batterirommet på den andre EV3-klossen.\nLa en hjelper støtte EV3 nedenfra under hele byggingen.\nVend portene 1–4 mot deg.", "Закройте пустой батарейный отсек второго EV3.\nПусть помощник держит EV3 снизу до конца сборки.\nНаправьте порты 1–4 к себе.", "Schließe das leere Batteriefach des zweiten EV3.\nEin Helfer stützt den EV3 beim gesamten Bau von unten.\nRichte die Anschlüsse 1–4 zu dir."]
         - page: 3
-          text: ["Use a separate EV3. Pin the two supports to the side of the brick with their free ends down.", "Bruk en egen EV3-kloss. Fest de to støttene på siden av klossen med de frie endene ned.", "Возьмите отдельный блок EV3. Закрепите на его боковой стороне две опоры свободными концами вниз.", "Verwende einen eigenen EV3. Befestige die beiden Stützen mit den freien Enden nach unten an der Seite."]
+          plate: quadcopter-controller-side-pins
+          tray: 43093-1:1 2780-0:3
+          hint: quadControls quadChanges added
+          text: ["Use the two lower holes in each right corner.\nLeave the blue cross pointing out at the numbered end.", "Bruk de to nederste hullene i hvert høyre hjørne.\nLa det blå krysset peke ut ved tallene.", "Справа в обоих углах займите два нижних отверстия.\nСиний крест направьте наружу со стороны цифр.", "Nimm an beiden rechten Ecken die unteren zwei Löcher.\nDas blaue Kreuz zeigt an der Zahlenseite nach außen."]
+        - page: 3
+          plate: quadcopter-controller-legs
+          tray: 32271-71:1 32525-71:1
+          hint: quadControls quadChanges added
+          text: ["Fit the bent beam by the numbers with its tip pointing back.\nHang the straight beam by the letters.\nLeave the bottom of the straight beam free.", "Fest vinkelbjelken ved tallene med spissen bakover.\nHeng den rette bjelken ved bokstavene.\nLa den rette bjelken være løs nederst.", "Поставьте угловую балку у цифр, загнув конец назад.\nПрямую балку закрепите у букв.\nОставьте нижний конец прямой балки свободным.", "Befestige den Winkelbalken an den Zahlen mit der Spitze nach hinten.\nHänge den geraden Balken an der Buchstabenseite ein.\nLass das untere Ende des geraden Balkens frei."]
+        - page: 4
+          plate: quadcopter-controller-diagonal-pins
+          tray: 2780-0:1 43093-1:1
+          hint: quadControls quadChanges added
+          text: ["Black pin at the bend.\nBlue cross into the tip.", "Svart pinne i bøyen.\nBlått kryss i spissen.", "Чёрный штифт в сгиб.\nСиний крест в конец.", "Schwarzer Stift am Knick.\nBlaues Kreuz in die Spitze."]
+        - page: 4
+          plate: quadcopter-controller-diagonal
+          tray: 32525-71:1
+          hint: quadControls quadChanges added
+          text: ["Count from the numbered end.\nUse holes 3 and 5.", "Tell fra enden ved tallene.\nBruk hull 3 og 5.", "Считайте от края у цифр.\nЗаймите отверстия 3 и 5.", "Zähle vom Ende bei den Zahlen.\nNimm Loch 3 und 5."]
+        - page: 5
+          plate: quadcopter-controller-crossbar
+          tray: 41239-71:1
+          hint: quadControls quadChanges
+          text: ["Use the 13-hole crossbar as a handgrip.\nKeep the weight off the grip.", "Bruk tverrbjelken med 13 hull som håndtak.\nIkke la modellen hvile på håndtaket.", "Поперечина на 13 отверстий послужит ручкой.\nНе ставьте пульт на ручку.", "Der Querbalken mit 13 Löchern dient als Griff.\nStütze das Modell nie auf dem Griff ab."]
+        - page: 5
+          plate: quadcopter-controller-corners
+          tray: 55615-71:2
+          hint: quadControls quadChanges added
+          text: ["Use the second and fourth holes from each end.\nPoint the other pegs outwards.", "Rett midthullet i hvert hjørne mot den svarte pinnen.\nLa de andre tappene peke utover.", "Используйте вторые и четвёртые отверстия от краёв.\nОстальные выступы направьте наружу.", "Nimm das zweite und vierte Loch von jedem Ende.\nDie übrigen Zapfen zeigen nach außen."]
+        - page: 5
+          plate: quadcopter-controller-crossbar-fit
+          hint: quadControls quadChanges added
+          text: ["Count from the lower end of the sloping beam.\nClip the grip into holes 1 and 3.", "Tell fra nedre ende av den skrå bjelken.\nFest håndtaket i hull 1 og 3.", "Считайте от нижнего конца наклонной балки.\nВставьте штифты ручки в отверстия 1 и 3.", "Zähle vom unteren Ende des schrägen Balkens.\nSetze die beiden Zapfen des Griffs in Loch 1 und 3."]
         - page: 6
-          plate: quadcopter-controller-stand-p6
-          text: ["Join the sloping beams with the 13-hole crossbar and two grey corner connectors. On each slope, use the last hole and the third hole from the lower end.", "Koble skråbjelkene sammen med tverrbjelken med 13 hull og to grå hjørnekoblinger. På hver skråbjelke bruker du det nederste og det tredje hullet nedenfra.", "Соедините наклонные балки поперечиной на 13 отверстий и двумя серыми уголками. На каждой наклонной балке используйте последнее и третье отверстия от нижнего края.", "Verbinde die schrägen Balken mit dem 13-Loch-Querbalken und zwei grauen Eckverbindern. Verwende an jedem schrägen Balken das letzte und das drittletzte Loch vom unteren Ende."]
+          plate: quadcopter-controller-far-pins
+          tray: 43093-1:1 2780-0:1
+          hint: quadControls quadChanges added
+          text: ["Repeat on the left by the numbers.\nKeep the top hole free.", "Gjenta til venstre ved tallene.\nHold øverste hull åpent.", "Повторите слева у цифр.\nВерхнее отверстие оставьте пустым.", "Wiederhole es links bei den Zahlen.\nLass das oberste Loch frei."]
+        - page: 6
+          plate: quadcopter-controller-far-leg
+          tray: 32271-71:1
+          hint: quadControls quadChanges added
+          text: ["Point the bent tip towards the crossbar.", "La den bøyde spissen peke mot tverrbjelken.", "Загнутый конец направьте к поперечине.", "Richte die Spitze zum Querbalken."]
+        - page: 6
+          plate: quadcopter-controller-far-brace
+          tray: 2780-0:1 43093-1:1
+          hint: quadControls quadChanges added
+          text: ["Fit the black pin at the bend.\nPush the blue cross into the tip.", "Sett den svarte pinnen i vinkelen.\nTrykk det blå krysset inn i spissen.", "Чёрный штифт в сгиб.\nСиний крест вставьте в конец.", "Stecke den schwarzen Stift an den Knick.\nDrücke das blaue Kreuz in die Spitze."]
+        - page: 6
+          plate: quadcopter-controller-other-slope
+          tray: 32525-71:1
+          hint: quadControls quadChanges added
+          text: ["Start holes 3 and 5 from the top on the two pins.\nAlign holes 1 and 3 from below with the grip.\nPress all four tips home together.", "Før hull 3 og 5 ovenfra litt inn på pinnene.\nRett hull 1 og 3 nedenfra mot grepet.\nTrykk alle fire tappene inn samtidig.", "Наденьте балку на два штифта отверстиями 3 и 5 сверху, не до конца.\nСовместите отверстия 1 и 3 снизу с рукояткой.\nВдавите все четыре конца вместе.", "Setze die Löcher 3 und 5 von oben leicht auf die Stifte.\nRichte die Löcher 1 und 3 von unten am Griff aus.\nDrücke alle vier Spitzen zusammen hinein."]
+    - title: ["Medium motor and crank", "Mellomstor motor og sveiv", "Средний мотор и рукоятка", "Mittlerer Motor und Kurbel"]
+      steps:
         - page: 7
-          text: ["Fit the long beam to the medium motor and mount it vertically alongside the EV3.", "Fest den lange bjelken til den mellomstore motoren og monter den loddrett ved siden av EV3-klossen.", "Прикрепите длинную балку к среднему мотору и установите его вертикально сбоку блока EV3.", "Setze den langen Balken an den mittleren Motor und montiere ihn senkrecht neben dem EV3."]
+          plate: quadcopter-controller-crank-motor
+          tray: 99455-15:1
+          hint: quadControls quadFork
+          text: ["Hold the loose medium motor with its red hub facing up.\nLine up its + with the straight sides of the case.\nIf it resists, omit the crank in steps 18–21.", "Hold den løse mellomstore motoren med det røde navet opp.\nRett + etter de rette sidene på huset.\nHopp over sveiven i trinn 18–21 ved motstand.", "Держите отдельный средний мотор красной ступицей вверх.\nВыровняйте + по прямым граням корпуса.\nПри сопротивлении пропустите сборку кривошипа на шагах 18–21.", "Halte den losen mittleren Motor mit der roten Nabe nach oben.\nRichte das + an den geraden Gehäuseseiten aus.\nLass bei Widerstand die Kurbel in den Schritten 18–21 weg."]
+        - page: 8
+          plate: quadcopter-controller-fork
+          tray: 32525-71:1
+          hint: quadControls quadFork added
+          text: ["Hold an 11-hole beam between the fork arms.\nAlign the top three holes.", "Hold en bjelke med 11 hull i gaffelen.\nRett inn de tre øverste hullene.", "Вставьте балку на 11 отверстий между щеками вилки.\nСовместите три верхних отверстия.", "Halte einen Balken mit 11 Löchern in die Gabel.\nRichte die obersten drei Löcher aus."]
+        - page: 8
+          plate: quadcopter-controller-fork-axle
+          tray: 4519-71:1
+          hint: quadControls quadFork added
+          text: ["Insert a 3L axle through the middle cross.\nSeat both ends flush.", "Sett en 3L-aksel i det midterste krysset.\nBegge ender skal ligge i flukt.", "Вставьте ось 3L в средний крест.\nОба конца заподлицо.", "Schiebe eine 3L-Achse durch das mittlere Kreuz.\nBeide Enden schließen bündig ab."]
+        - page: 8
+          plate: quadcopter-controller-fork-pins
+          tray: 2780-0:1 6558-1:1
+          hint: quadControls quadFork added
+          text: ["Fit the black pin beside the hub.\nPush the long blue end through the top fork hole into the beam.", "Sett den svarte pinnen ved navet.\nSkyv den lange blå enden gjennom øverste gaffelhull inn i bjelken.", "Вставьте чёрный штифт у ступицы.\nДлинный конец синего штифта вставьте через верхнее отверстие вилки в балку.", "Setze den schwarzen Stift neben die Nabe.\nSchiebe das lange blaue Ende durch das obere Gabelloch in den Balken."]
+        - page: 9
+          plate: quadcopter-controller-mount
+          hint: quadControls quadFork added
+          text: ["Keep supporting the EV3 underneath.\nSeat both pins on the left by the letters.\nLet the beam hang straight with its lower end free.", "Støtt fortsatt EV3 nedenfra.\nSett begge pinnene til venstre ved bokstavene.\nLa bjelken henge rett ned med nedre ende fri.", "Продолжайте поддерживать EV3 снизу.\nВставьте оба штифта слева у буквенных портов.\nПусть балка висит вертикально, нижний конец свободен.", "Stütze den EV3 weiter von unten.\nSetze beide Stifte links bei den Buchstaben ein.\nLass den Balken mit freiem unterem Ende senkrecht hängen."]
+        - page: 10
+          plate: quadcopter-controller-crank
+          tray: 32062-4:1
+          hint: quadControls quadFork added
+          text: ["If the + is skewed, skip to step 22.\nUse a red 2L axle in the shallow hub.\nLeave 1L above it.", "Gå til trinn 22 hvis + står skjevt.\nBruk en rød 2L-aksel i det grunne navet.\nLa 1L stå opp.", "Если + перекошен, перейдите к шагу 22.\nВ неглубокую ступицу вставьте красную ось 2L.\nОставьте снаружи 1L.", "Steht das + schief, gehe zu Schritt 22.\nSetze eine rote 2L-Achse in die flache Nabe.\nOben bleibt 1L frei."]
         - page: 11
-          plate: quadcopter-controller-crank-p11
-          text: ["Seat the first grey 3L axle in the red motor hub and fit the lower crank block. Use the second axle to join the outer holes of the two staggered blocks.", "Sett den første grå 3L-akselen i det røde motornavet, og monter den nedre sveivklossen. Bruk den andre akselen til å koble de ytterste hullene i de to forskjøvede klossene.", "Вставьте первую серую ось 3L в красную ступицу мотора и поставьте нижний блок рукоятки. Второй осью соедините крайние отверстия двух смещённых блоков.", "Setze die erste graue 3L-Achse in die rote Motornabe und montiere den unteren Kurbelblock. Verbinde mit der zweiten Achse die äußeren Löcher der beiden versetzten Blöcke."]
-    - title: ["Controls", "Betjening", "Органы управления", "Bedienelemente"]
+          plate: quadcopter-controller-first-block
+          tray: 32184-0:1
+          hint: quadControls quadFork added
+          text: ["Fit the lower crank block towards the letters.\nDark grey blocks of the same shape also fit.\nIf it will not seat straight, skip the crank and go to step 22.", "Fest nedre sveivkloss mot bokstavene.\nMørkegrå klosser med samme form passer også.\nHvis den ikke sitter rett, hopp over sveiven og gå til trinn 22.", "Установите нижний блок кривошипа в сторону букв.\nТёмно-серые блоки такой же формы тоже подойдут.\nЕсли блок не садится прямо, пропустите кривошип и перейдите к шагу 22.", "Richte den unteren Kurbelblock zu den Buchstaben.\nDunkelgraue Blöcke derselben Form passen auch.\nSitzt er schief, lass die Kurbel weg und gehe zu Schritt 22."]
+        - page: 11
+          plate: quadcopter-controller-crank-pin
+          tray: 4519-71:1
+          hint: quadControls quadFork added
+          text: ["Insert a 3L axle flush with the underside of the free end.", "Sett en 3L-aksel i den ledige enden i flukt med undersiden.", "Вставьте ось 3L в свободный конец заподлицо с нижней гранью.", "Schiebe eine 3L-Achse am freien Ende unten bündig ein."]
+        - page: 11
+          plate: quadcopter-controller-second-block
+          tray: 32184-0:1
+          hint: quadControls quadFork added
+          text: ["Point the upper block the same way as the lower one.\nSeat it flush with the tip.\nCheck for a 1L gap between blocks.", "La den øvre klossen peke samme vei som den nedre.\nSett den i flukt med tuppen.\nSjekk at avstanden mellom klossene er 1L.", "Направьте верхний блок туда же, куда и нижний.\nНаденьте вровень с концом оси.\nПроверьте зазор 1L между блоками.", "Der obere Block zeigt in dieselbe Richtung wie der untere.\nSetze ihn bündig mit der Spitze auf.\nPrüfe den Abstand von 1L zwischen den Blöcken."]
+    - title: ["Touch sensors", "Trykksensorer", "Датчики касания", "Berührungssensoren"]
       steps:
         - page: 12
-          text: ["Fit the rectangular frame on the opposite side. Mark the two ends with red and green pieces.", "Fest den rektangulære rammen på motsatt side. Marker endene med røde og grønne deler.", "Установите прямоугольную раму с другой стороны. Обозначьте концы красной и зелёной деталями.", "Setze den Rechteckrahmen auf die Gegenseite. Markiere seine Enden mit roten und grünen Teilen."]
+          plate: quadcopter-controller-control-frame
+          tray: 64178-71:1
+          hint: quadControls quadFrame
+          text: ["Keep the EV3 supported while you work.\nLay the large frame flat on the table.", "Hold EV3 støttet mens du arbeider.\nLegg den store rammen flatt på bordet.", "Пусть помощник по-прежнему поддерживает EV3.\nПоложите большую рамку на стол плашмя.", "Lass den EV3 weiter halten.\nLege den großen Rahmen flach auf den Tisch."]
+        - page: 13
+          plate: quadcopter-controller-red-inner
+          tray: 32523-4:1
+          hint: quadControls quadChanges
+          text: ["Take a red beam for the numbered end.", "Ta en rød bjelke til enden ved tallene.", "Для стороны с цифрами возьмите красную балку.", "Nimm einen roten Balken für die Zahlenseite."]
         - page: 14
-          text: ["Mount the two touch sensors with their buttons facing each other. Insert the short axles.", "Fest de to trykksensorene med knappene mot hverandre. Sett inn de korte akslene.", "Закрепите два датчика касания кнопками друг к другу. Вставьте короткие оси.", "Montiere die beiden Berührungssensoren mit den Tasten zueinander. Setze die kurzen Achsen ein."]
+          plate: quadcopter-controller-red-pin
+          tray: 6558-1:1
+          hint: quadControls quadChanges added
+          text: ["Short end into the outermost hole.", "Kort ende i ytterste hull.", "Короткий конец в крайнее отверстие.", "Kurzes Ende ins äußerste Loch."]
+        - page: 14
+          plate: quadcopter-controller-buttons
+          tray: 95648-15:1
+          hint: quadControls quadChanges added
+          text: ["Slide the touch sensor onto the pin with its button towards the free end.", "Tre trykksensoren på pinnen med knappen mot den ledige enden.", "Наденьте датчик касания на штифт кнопкой к свободному концу.", "Schiebe den Berührungssensor mit dem Knopf zum freien Ende auf den Stift."]
+        - page: 15
+          plate: quadcopter-controller-red-outer
+          tray: 32523-4:1
+          hint: quadControls quadChanges added
+          text: ["Fit a matching beam on the other side.", "Fest en lik bjelke på motsatt side.", "С другой стороны наденьте такую же балку.", "Setze einen gleichen Balken auf die andere Seite."]
+        - page: 16
+          plate: quadcopter-controller-red-fit
+          hint: quadControls quadChanges added
+          text: ["Lift the unit into the frame from below, button inwards.\nHold the centre holes in line.", "Løft enheten inn i rammen nedenfra med knappen innover.\nHold midthullene på linje.", "Поднимите узел снизу в рамку кнопкой внутрь.\nСовместите центральные отверстия.", "Hebe die Einheit von unten mit dem Knopf nach innen in den Rahmen.\nHalte die mittleren Löcher in einer Linie."]
+        - page: 16
+          plate: quadcopter-controller-red-axle
+          tray: 32073-71:1
+          hint: quadControls quadChanges added
+          text: ["Pass a 5L axle through both walls and the sensor.\nSeat it flush.", "Skyv en 5L-aksel gjennom begge vegger og sensoren.\nEndene skal ligge i flukt.", "Проденьте ось 5L через обе стенки и датчик.\nКонцы заподлицо.", "Schiebe eine 5L-Achse durch beide Wände und den Sensor.\nDie Enden schließen bündig ab."]
+        - page: 16
+          plate: quadcopter-controller-red-pins
+          tray: 6558-1:1 32054-4:1
+          hint: quadControls quadFrame added
+          text: ["Insert the long blue end through the frame and inner beam.\nPush the red stop pin in from the opposite side.\nThe short blue tip faces the EV3.", "Sett den lange blå enden gjennom rammen og den indre bjelken.\nTrykk den røde stopptappen inn fra motsatt side.\nDen korte blå enden vender mot EV3.", "Проденьте длинный конец синего штифта через рамку и внутреннюю балку.\nС другой стороны вставьте красный штифт с упором.\nКороткий синий конец обращён к EV3.", "Schiebe das lange blaue Ende durch Rahmen und inneren Balken.\nDrücke den roten Anschlagstift von der Gegenseite hinein.\nDas kurze blaue Ende zeigt zum EV3."]
+        - page: 13
+          plate: quadcopter-controller-green-inner
+          tray: 32523-2:1
+          hint: quadControls quadChanges
+          text: ["Take a green beam for the lettered end.", "Ta en grønn bjelke til enden ved bokstavene.", "Для стороны с буквами возьмите зелёную балку.", "Nimm einen grünen Balken für die Buchstabenseite."]
+        - page: 17
+          plate: quadcopter-controller-green-pin
+          tray: 6558-1:1
+          hint: quadControls quadChanges added
+          text: ["Short end into the outermost hole.", "Kort ende i ytterste hull.", "Короткий конец в крайнее отверстие.", "Kurzes Ende ins äußerste Loch."]
+        - page: 17
+          plate: quadcopter-controller-second-button
+          tray: 95648-15:1
+          hint: quadControls quadChanges added
+          text: ["Slide the touch sensor onto the pin with its button towards the free end.", "Tre trykksensoren på pinnen med knappen mot den ledige enden.", "Наденьте датчик касания на штифт кнопкой к свободному концу.", "Schiebe den Berührungssensor mit dem Knopf zum freien Ende auf den Stift."]
+        - page: 18
+          plate: quadcopter-controller-green-outer
+          tray: 32523-2:1
+          hint: quadControls quadChanges added
+          text: ["Fit a matching beam on the other side.", "Fest en lik bjelke på motsatt side.", "С другой стороны наденьте такую же балку.", "Setze einen gleichen Balken auf die andere Seite."]
+        - page: 19
+          plate: quadcopter-controller-green-fit
+          hint: quadControls quadChanges added
+          text: ["Lift the unit into the frame from below, button inwards.\nHold the centre holes in line.", "Løft enheten inn i rammen nedenfra med knappen innover.\nHold midthullene på linje.", "Поднимите узел снизу в рамку кнопкой внутрь.\nСовместите центральные отверстия.", "Hebe die Einheit von unten mit dem Knopf nach innen in den Rahmen.\nHalte die mittleren Löcher in einer Linie."]
+        - page: 19
+          plate: quadcopter-controller-green-axle
+          tray: 32073-71:1
+          hint: quadControls quadChanges added
+          text: ["Pass a 5L axle through both walls and the sensor.\nSeat it flush.", "Skyv en 5L-aksel gjennom begge vegger og sensoren.\nEndene skal ligge i flukt.", "Проденьте ось 5L через обе стенки и датчик.\nКонцы заподлицо.", "Schiebe eine 5L-Achse durch beide Wände und den Sensor.\nDie Enden schließen bündig ab."]
+        - page: 19
+          plate: quadcopter-controller-green-pins
+          tray: 6558-1:1 32054-4:1
+          hint: quadControls quadFrame added
+          text: ["Insert the long blue end through the frame and inner beam.\nPush the red stop pin in from the opposite side.\nThe short blue tip faces the EV3.", "Sett den lange blå enden gjennom rammen og den indre bjelken.\nTrykk den røde stopptappen inn fra motsatt side.\nDen korte blå enden vender mot EV3.", "Проденьте длинный конец синего штифта через рамку и внутреннюю балку.\nС другой стороны вставьте красный штифт с упором.\nКороткий синий конец обращён к EV3.", "Schiebe das lange blaue Ende durch Rahmen und inneren Balken.\nDrücke den roten Anschlagstift von der Gegenseite hinein.\nDas kurze blaue Ende zeigt zum EV3."]
+    - title: ["Lever and discs", "Spak og skiver", "Рычаг и диски", "Hebel und Scheiben"]
+      steps:
         - page: 20
-          plate: quadcopter-controller-lever-p20
-          text: ["Pass the 5L axle through both bushes and the side eye of the grey double pin. Fit a round sleeve on each end of the lever.", "Før 5L-akselen gjennom begge foringene og sideøyet i den grå dobbeltpinnen. Sett en rund hylse på hver ende av spaken.", "Проденьте ось 5L через обе втулки и боковое ушко серого двойного штифта. Наденьте круглую муфту на каждый конец рычага.", "Schiebe die 5L-Achse durch beide Buchsen und die seitliche Öse des grauen Doppelstifts. Stecke eine runde Hülse auf jedes Hebelende."]
+          plate: quadcopter-controller-lever
+          tray: 87082-71:1
+          hint: quadControls quadChanges
+          text: ["Take the double pin with a side eye.", "Ta dobbeltpinnen med et hull på siden.", "Возьмите двойной штифт с поперечным отверстием.", "Nimm den Doppelstift mit seitlicher Öse."]
+        - page: 20
+          plate: quadcopter-controller-sleeves
+          tray: 62462-71:2
+          hint: quadControls quadChanges added
+          text: ["Press a round sleeve onto each end.", "Trykk en rund hylse på hver ende.", "Наденьте круглую муфту на каждый конец.", "Drücke je eine runde Hülse auf beide Enden."]
+        - page: 20
+          plate: quadcopter-controller-pivot
+          tray: 3713-71:2
+          hint: quadControls quadChanges
+          text: ["Set out the two bushes and the lever in this order.\nKeep the lever upright with the eye facing sideways.\nFit one piece at a time in steps 40–41.", "Legg de to foringene og spaken i denne rekkefølgen.\nHold spaken loddrett med hullet mot siden.\nMonter én del om gangen i trinn 40–41.", "Разложите обе втулки и рычаг в таком порядке.\nДержите рычаг вертикально, отверстием вбок.\nСтавьте по одной детали на шагах 40–41.", "Lege die beiden Buchsen und den Hebel in dieser Reihenfolge bereit.\nHalte den Hebel senkrecht mit der Öffnung zur Seite.\nBaue in den Schritten 40–41 jeweils ein Teil ein."]
+        - page: 20
+          plate: quadcopter-controller-pivot-start
+          tray: 32073-71:1
+          hint: quadControls quadChanges added
+          text: ["Start the 5L axle through the near wall at the centre.\nFeed it through the first bush.\nStop at the inner face of that bush.", "Før 5L-akselen inn i midthullet på nærmeste side.\nFør den gjennom den første foringen.\nStopp ved innsiden av foringen.", "Вставьте ось 5L в среднее отверстие ближней стенки.\nПроденьте её в первую втулку.\nОстановитесь у внутреннего края втулки.", "Stecke die 5L-Achse ins mittlere Loch der nahen Seitenwand.\nSchiebe sie durch die erste Buchse.\nHalte an der Innenseite dieser Buchse an."]
+        - page: 20
+          plate: quadcopter-controller-pivot-axle
+          hint: quadControls quadPath added
+          text: ["Feed the axle through the lever eye.\nThread the second bush onto it.\nPush through the far wall until both ends are flush.", "Før akselen gjennom øyet på spaken.\nTre den andre foringen på akselen.\nSkyv gjennom den andre veggen til begge ender er i flukt.", "Проденьте ось в ушко рычага.\nНаденьте вторую втулку.\nПроденьте ось через дальнюю стенку вровень с обоими краями.", "Schiebe die Achse durch die Hebelöse.\nFädle die zweite Buchse auf.\nSchiebe sie durch die andere Wand, bis beide Enden bündig sind."]
         - page: 21
-          text: ["Centre the lever between the sensors and fit the two grey discs. Check that the lever clears the frame.", "Sentrer spaken mellom sensorene og sett på de to grå skivene. Sjekk at spaken går klar av rammen.", "Установите рычаг между датчиками и добавьте два серых диска. Проверьте, что рычаг не задевает раму.", "Zentriere den Hebel zwischen den Sensoren und montiere die beiden grauen Scheiben. Prüfe den Abstand zum Rahmen."]
+          plate: quadcopter-controller-disc-pin
+          tray: 43093-1:1
+          hint: quadControls quadChanges added
+          text: ["Push the round end into the top sleeve.", "Trykk den runde enden inn i øvre hylse.", "Вставьте круглый конец в верхнюю муфту.", "Drücke das runde Ende in die obere Hülse."]
+        - page: 21
+          plate: quadcopter-controller-discs
+          tray: 4185a-72:2
+          hint: quadControls quadChanges added
+          text: ["Stack both discs on the cross end.", "Tre begge skivene på kryssenden.", "Наденьте оба диска на крестовину.", "Stecke beide Scheiben auf das Kreuzende."]
+        - page: 12
+          plate: quadcopter-controller-controls
+          hint: quadControls quadFrame added
+          text: ["Have a helper hold the EV3 from below, screen up.\nRed by the numbers, green by the letters.\nSeat both blue pins in the top row on the right.", "Be noen holde EV3 nedenfra med skjermen opp.\nRødt ved tallene og grønt ved bokstavene.\nSett begge blå pinner i øverste rad til høyre.", "Попросите помощника держать EV3 снизу экраном вверх.\nКрасный край к цифрам, зелёный к буквам.\nВставьте оба синих штифта в верхний ряд справа.", "Lass jemanden den EV3 von unten halten, Display nach oben.\nRot zu den Zahlen, Grün zu den Buchstaben.\nStecke beide blauen Stifte rechts in die oberste Reihe."]
+        - page: 21
+          plate: quadcopter-controller-rest
+          hint: quadControls quadChanges
+          text: ["Support the EV3 and grip in both hands.\nKeep the lever centred.\nLeave the crank still, clear of the EV3.", "Hold EV3 og håndtaket med begge hender.\nHold spaken i midten.\nLa sveiven stå stille uten å berøre EV3.", "Держите пульт двумя руками за EV3 и ручку.\nОставьте рычаг по центру.\nОставьте кривошип неподвижным, с зазором до EV3.", "Halte den EV3 und den Griff mit beiden Händen.\nLass den Hebel mittig.\nLass die Kurbel stillstehen, mit Abstand zum EV3."]
 
 wytch3:
   credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]

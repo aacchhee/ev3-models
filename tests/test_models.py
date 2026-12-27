@@ -2,6 +2,7 @@
 
 from contextlib import redirect_stdout
 from io import StringIO
+from itertools import repeat
 import unittest
 from unittest.mock import patch
 
@@ -10,7 +11,7 @@ from examples.__main__ import main, replay
 from examples.catalog import DEMOS
 from examples.encoder_samples import encoder_counts, sorter_travel
 from inspect_brick import snapshot
-from models import ColorSorter, GyroBoy, KINDS, PROFILES, Puppy, RobotArmH25, STANDARD_MODELS
+from models import ColorSorter, GyroBoy, KINDS, PROFILES, Puppy, RobotArmH25, STANDARD_MODELS, robot_for
 from outcomes import Result
 from robot import brick_lesson
 from ev3libs.testing import simulate
@@ -19,6 +20,11 @@ from ev3libs.testing import INPUTS, INPUT_READS, MOTOR_READS, MOTORS, brick
 
 def moves(events):
     return [(e[2], e[3], e[5]) for e in events if e[0] in ("sync", "step", "time", "step_sync")]
+
+
+def simulate_arm(robot, *, motor_types=None, **hardware):
+    types = {0: 8, **(motor_types or {})}
+    return simulate(robot, motor_types=types, **hardware)
 
 
 class ModelProfiles(unittest.TestCase):
@@ -77,7 +83,8 @@ class ModelProfiles(unittest.TestCase):
                 robot.drive(1)
         with self.assertRaises(ValueError):
             GyroBoy().motor("D", seconds=1)
-        for method, value in ((RobotArmH25().elbow, 41), (RobotArmH25().swivel, -161),
+        for method, value in ((RobotArmH25().elbow, 11), (RobotArmH25().elbow, -11),
+                              (RobotArmH25().swivel, 31), (RobotArmH25().swivel, -31),
                               (ColorSorter().sort_bin, 0), (ColorSorter().sort_bin, 5)):
             with self.assertRaises(ValueError):
                 method(value)
@@ -114,24 +121,145 @@ class Lessons(unittest.TestCase):
         self.assertIn(("stop", 0, 9, 0), events)
         self.assertFalse(data.complete)
 
-    def test_arm_checks_home_and_returns_from_either_side(self):
-        for home, light, buttons in [(0, 60, (5, 0)), (100, 31, (5, 0)),
-                                     (100, 60, (0, 0)), (100, 60, (5, 4))]:
-            events, _, _ = simulate(core.robot_arm(), inputs={1: (16, [home]), 3: (29, [light])},
-                                    buttons=buttons)
+    def test_arm_only_lowers_from_the_level_reference(self):
+        cls = robot_for("robot-arm")
+
+        @brick_lesson(robot=cls)
+        def check_arm(r):
+            r.lift_object(6)
+
+        for light in (31, 32):
+            events, _, _ = simulate_arm(check_arm(), inputs={1: (16, [100]), 3: (29, [light])})
+            self.assertEqual(moves(events), [] if light < 32 else [
+                (2, 10, 30), (1, 10, 35), (1, -10, 35), (2, -10, 30)])
+        @brick_lesson(robot=cls)
+        def stroke(r):
+            r.empty_stroke()
+
+        for port in (0, 1, 2):
+            events, result, _ = simulate_arm(stroke(), motor_types={port: 126})
+            self.assertEqual(result[-1], Result.NO_MOTOR)
+            self.assertFalse(moves(events))
+        for angle in (-1, 0, 11, True, 3.5):
+            with self.assertRaises(ValueError):
+                cls().empty_stroke(angle)
+
+    def test_arm_requires_manual_pose_and_enter(self):
+        for home, light, button in [(0, 60, 2), (100, 31, 2), (100, 60, 0), (100, 60, 4)]:
+            events, _, _ = simulate_arm(core.robot_arm(),
+                                        inputs={1: (16, [home]), 3: (29, [light])},
+                                        buttons=[button])
             self.assertEqual(moves(events), [])
-        for keys, expected in (((5, 0), [-480, 180, 300]), ((0, 4), [-120, -180, 300])):
-            events, _, _ = simulate(core.robot_arm(), inputs={1: (16, [100, 100]),
-                                     3: (29, [32, 32, 32])}, buttons=keys)
-            path = [(mask, n if speed > 0 else -n) for mask, speed, n in moves(events)]
-            self.assertEqual([n for mask, n in path if mask == 4], expected)
-            for port in (1, 2, 4):
-                self.assertEqual(sum(n for mask, n in path if port == mask), 0)
-            self.assertIn(("show", "Returned", 0), events)
-        events, _, _ = simulate(core.robot_arm(), inputs={1: (16, [100]), 3: (29, [50, 15])},
-                                buttons=[5, 0])
-        self.assertEqual(len(moves(events)), 4)
+            self.assertIn(("stop", 0, 15, 1), events)
+
+    def test_arm_checks_switch_and_moves_each_axis_in_the_verified_direction(self):
+        run = replay("robot-arm")
+        self.assertEqual(moves(run.events), [(4, -10, 30), (4, 10, 600),
+                                            (2, 10, 30), (1, 10, 35),
+                                            (1, -10, 35), (2, -10, 30)])
+        self.assertIn(("show", "Returned", 0), run.events)
+        self.assertIn(("stop", 0, 4, 1), run.events)
+        self.assertIn(("stop", 0, 15, 0), run.events)
+
+    def test_arm_stuck_switch_timeout_and_lost_contact_prevent_lift_or_grip(self):
+        for touch, result, expected in (
+            ([100, 100], Result.DONE, [(4, -10, 30)]),
+            ((100, *([0] * 48)), Result.TARGET, [(4, -10, 30), (4, 10, 600)]),
+            ([100, 0, 0, 100, 0], Result.TARGET, [(4, -10, 30), (4, 10, 600)]),
+        ):
+            with self.subTest(result=result, touch=touch):
+                events, status, _ = simulate_arm(core.robot_arm(), buttons=[2], inputs={
+                    1: (16, touch), 3: (29, [50])})
+                self.assertEqual(moves(events), expected)
+                self.assertEqual(status[-1], result)
+                self.assertNotIn(("show", "Returned", 0), events)
+                self.assertIn(("stop", 0, 15, 0), events)
+                if len(expected) == 1:
+                    self.assertIn(("show", "Base switch stayed on", 0), events)
+
+    def test_arm_missing_devices_abort_before_motion(self):
+        for index, wrong in enumerate((7, 8, 8)):
+            for found in (wrong, 126):
+                events, status, _ = simulate_arm(core.robot_arm(), buttons=[2],
+                                                 motor_types={index: found}, inputs={})
+                self.assertEqual(status[2:], [index + 1, Result.NO_MOTOR])
+                self.assertFalse(moves(events))
+                self.assertIn(("stop", 0, 15, 0), events)
+        for port, expected in ((1, Result.NO_TOUCH), (3, Result.NO_COLOR)):
+            inputs = {1: (16, [100]), 3: (29, [50]), port: (126, [])}
+            events, status, _ = simulate_arm(core.robot_arm(), buttons=[2], inputs=inputs)
+            self.assertEqual(status[2:], [port, expected])
+            self.assertFalse(moves(events))
+
+    def test_arm_stalled_swivel_stops_without_seeking_or_moving_the_lift(self):
+        events, status, _ = simulate_arm(core.robot_arm(), buttons=[2], counts=lambda port, ms: 0,
+                                         inputs={1: (16, [100]), 3: (29, [50])})
+        self.assertEqual(status[2:], [3, Result.NO_ROTATION])
+        self.assertEqual(moves(events), [(4, -10, 30)])
+        self.assertIn(("stop", 0, 15, 0), events)
+
+    def test_arm_cannot_detect_a_reversed_encoder(self):
+        """Document a limit. An adult must watch the first move of each motor."""
+        for reversed_port in range(3):
+            with self.subTest(port="ABC"[reversed_port]):
+                events, status, _ = simulate_arm(
+                    core.robot_arm(), buttons=[2],
+                    inputs={1: (16, [100, 0, 0, 100, 100]), 3: (29, repeat(50))},
+                    counts=lambda port, ms: (-ms if port == reversed_port else ms) // 10)
+                self.assertEqual(status[-1], Result.DONE)
+                self.assertIn(("show", "Returned", 0), events)
+
+    def test_arm_base_that_stays_on_the_switch_never_reaches_the_lift_or_grip(self):
+        """A base turning the wrong way, or B and C swapped, leaves the switch pressed."""
+        remapped = robot_for("robot-arm", ports={"A": "D", "B": "A", "C": "B", 1: 4, 3: 2})
+
+        @brick_lesson(robot=remapped)
+        def check(r):
+            r.mission()
+
+        for robot, types, ports, base in (
+            (core.robot_arm(), {0: 8, 1: 7, 2: 7}, (1, 3), 4),
+            (check(), {0: 7, 1: 7, 3: 8}, (4, 2), 2),
+        ):
+            for sign in (1, -1):
+                with self.subTest(base=base, sign=sign):
+                    events, _, _ = simulate(
+                        robot, buttons=[2], motor_types=types,
+                        inputs={ports[0]: (16, repeat(100)), ports[1]: (29, repeat(50))},
+                        counts=lambda port, ms: sign * ms // 10)
+                    self.assertEqual(moves(events), [(base, -10, 30)])
+                    self.assertIn(("show", "Base switch stayed on", 0), events)
+                    self.assertNotIn(("show", "Returned", 0), events)
+                    self.assertIn(("stop", 0, 15, 0), events)
+
+    def test_arm_checks_elbow_reference_after_its_return(self):
+        events, _, _ = simulate_arm(core.robot_arm(), buttons=[2], inputs={
+            1: (16, [100, 0, 0, 100, 100]), 3: (29, [50, 15])})
         self.assertIn(("show", "Check elbow", 0), events)
+        self.assertNotIn(("show", "Returned", 0), events)
+
+    def test_arm_remap_keeps_roles_and_requires_all_five_connections(self):
+        cls = robot_for("robot-arm", ports={"A": "D", "B": "A", "C": "B", 1: 4, 3: 2})
+        self.assertFalse(cls.profile.mismatches({"D": 8, "A": 7, "B": 7, "4": 16, "2": 29}))
+        self.assertEqual(cls.profile.mismatches({"D": 7, "A": 7, "B": 8, "4": 16, "2": 29}),
+                         ["D expects medium", "B expects large"])
+
+        @brick_lesson(robot=cls)
+        def check(r):
+            r.mission()
+
+        events, status, _ = simulate(check(), buttons=[2], motor_types={0: 7, 1: 7, 3: 8},
+                                     inputs={4: (16, [100, 0, 0, 100, 100]), 2: (29, repeat(50))})
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(2, -10, 30), (2, 10, 600),
+                                         (1, 10, 30), (8, 10, 35), (8, -10, 35), (1, -10, 30)])
+        events, status, _ = simulate(check(), buttons=[2], inputs={},
+                                     motor_types={0: 7, 1: 8, 3: 7})
+        self.assertEqual(status[2:], [4, Result.NO_MOTOR])
+        self.assertFalse(moves(events))
+        for ports in ({"A": "B"}, {1: 3}, {"C": 2}, {3: "D"}, {1: None}, {"A": None}):
+            with self.subTest(ports=ports), self.assertRaises(ValueError):
+                robot_for("robot-arm", ports=ports)
 
     def test_puppy_one_response_per_gesture(self):
         self.assertEqual(moves(replay("puppy").events),

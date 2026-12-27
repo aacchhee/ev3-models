@@ -44,6 +44,19 @@ class SocketTests(unittest.TestCase):
                 self.assertEqual(socket_marks.cross_samples(centre, normal, key.arm).shape, (24, 3))
             self.assertEqual(len(socket_marks.renderer_mark(centre, normal, key.arm)), 3 if key.arm else 2)
 
+    def test_h25_crank_gear(self):
+        # Only the central hole of the 24-tooth gear is keyed. Rotate
+        # the gear to check that the green cross rotates with the part.
+        d = np.sqrt(.5)
+        rotation = np.array([[d, -d, 0], [d, d, 0], [0, 0, 1]])
+        row = ("3648b", 72, [0, 0, 0], rotation)
+        ends = np.array([[0., 0, -10], [0., 0, 10]])
+        np.testing.assert_allclose(socket_marks.cross_arm(self.lib, row, ends), [d, d, 0])
+        for x in (-10, 10):
+            for y in (-10, 10):
+                crank = ends + rotation @ [x, y, 0]
+                self.assertIsNone(socket_marks.cross_arm(self.lib, row, crank))
+
     def test_lesson_marks(self):
         marks = sight.marks(self.lib, self.rows, self.shifts)
         self.assertEqual(len(marks), 8)

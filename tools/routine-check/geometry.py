@@ -88,18 +88,58 @@ def welds(R):
     return out
 
 
+def loose_assemblies(path):
+    """Map explicitly separate objects in a build plan to their exact placement rows."""
+    path = Path(path)
+    file = path.with_name('plan.json')
+    if not file.is_file():
+        return set()
+    plan = json.loads(file.read_text(encoding='utf8'))
+    if not isinstance(plan, dict) or not plan.get('loose') or path.name != plan.get('source'):
+        return set()
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'cad'))
+    try:
+        from step_plan import part_rows
+    finally:
+        sys.path.pop(0)
+    keys = [k for k, _ in part_rows(path.read_text(encoding='utf8').splitlines())]
+    positions = {k: i for i, k in enumerate(keys)}
+    if len(positions) != len(keys):
+        raise ValueError('Duplicate placement in ' + str(path))
+    objects, seen = set(), set()
+    for ids in plan['loose']:
+        if (len(ids) < 2 or len(set(ids)) != len(ids) or seen.intersection(ids)
+                or not set(ids) <= positions.keys()):
+            raise ValueError('Invalid loose assembly in ' + str(file))
+        seen.update(ids)
+        objects.add(tuple(sorted(positions[k] for k in ids)))
+    return objects
+
+
 # ---------- 1 joints ----------
 
 def connection_faults(R, path):
     """The strict checker of the CAD tree: loose pins, pins in solid plastic or cross holes, overlapping holes."""
     from connections import issues
     path = Path(path).resolve()
-    file = path.parent.parent.parent / 'joint-exceptions.json'
+    files = [path.parent.parent.parent / 'joint-exceptions.json']
+    name = f'{path.parent.name}/{path.name}'
+    model_dir = path.parent.parent if path.parent.name == 'controller' else path.parent
+    if path.name == 'model.ldr' and model_dir.parent.name == 'models':
+        name = path.relative_to(model_dir.parent).as_posix()
+        files.append(model_dir / 'joint-exceptions.json')
     allowed = set()
-    if file.is_file():
+    for file in files:
+        if not file.is_file():
+            continue
         for e in json.loads(file.read_text(encoding='utf-8')):
-            if e['model'] == f'{path.parent.name}/{path.name}':
-                allowed.add((e['finding'], tuple(e['placements'])))
+            if e['model'] != name:
+                continue
+            key = e['finding'], tuple(e['placements'])
+            reason = e.get('reason')
+            if key in allowed or not isinstance(reason, str) or not reason.strip():
+                raise ValueError(f'Duplicate or unexplained exception: {(name, *key)}')
+            allowed.add(key)
     what = {'no-hole': 'pin or axle sits in no hole', 'cross-hole': 'round pin end in a cross hole',
             'solid-plastic': 'pin or axle goes through solid plastic', 'crooked': 'pin and hole not in line',
             'overlap': 'holes of two parts overlap'}
@@ -186,7 +226,7 @@ def motor_bearings(R):
             yield i, matches[0]
 
 
-def graph_faults(R):
+def graph_faults(R, path=None):
     """Floating parts, and beams, frames or panels that hang on a single pin or axle line."""
     from joints import joints
     N = len(R)
@@ -212,8 +252,18 @@ def graph_faults(R):
             for y in E[todo.pop()] - seen:
                 seen.add(y); todo.append(y); group.append(y)
         groups.append(sorted(group))
+    # A load alongside a robot is a separate connected component. A split load
+    # or an accidental link to the robot must still fail.
+    separate = loose_assemblies(path) if path is not None else set()
+    missing = separate.difference(map(tuple, groups))
+    groups = [group for group in groups if tuple(group) not in separate]
     groups.sort(key=len, reverse=True)
     out = []
+    for obj in sorted(missing):
+        out.append(('FAULT', R[obj[0]][1], 'Expected a separate assembly of ' +
+                    ', '.join(ident(R, i) for i in obj)))
+    if not groups:
+        out.append(('FAULT', None, 'No main assembly remains'))
     for group in groups[1:]:
         if all(R[i][2] in HANDHELD for i in group):
             continue
@@ -299,7 +349,7 @@ def check_joints(path, volume=True):
     R = rows(path)
     found, known = connection_faults(R, path)
     found += wall_faults(R)
-    found += graph_faults(R)
+    found += graph_faults(R, path)
     if volume:
         found += volume_faults(R)
     found.sort(key=lambda f: f[0] != 'FAULT')
