@@ -29,10 +29,31 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 9. **Optional view from above.** When the builder could mistake the socket or its orientation, a small top-down view can show which one to use. Look straight into the opening and align a green cross with the arms of the actual axle socket. If the socket faces sideways, look along the axle instead. Keep the circle on the round opening in the main view. Omit the extra view when the main picture and cutaway already make the connection clear.
 
 ## 3. Sets and parts
-1. Say which sets cover the build: core 45544, Home 31313, expansion 45560. Two core sets can often replace core + expansion.
-2. Practical, not strict: colours and a pin or two don't matter.
-3. Name only the one or two special parts, say which set has them, and offer a replacement for people with one set.
-4. Where it can be computed, offer a rebuild with standard parts as a variant. The original stays.
+
+### Base set and extra parts
+
+1. Start with the smallest practical set for the selected version. Use **Base set** for one set and **Base sets** for several. For alternatives, ask the builder to choose one combination. When only specific devices are needed, start with **Motors and sensors**. Name the Core Set 45544, Home Set 31313 or Expansion Set 45560 by number. One short line is enough when the set covers the build.
+2. **Count a second EV3 brick as another set**, even if it only runs a controller. The quadcopter uses four large motors and a separate controller brick, so it takes two Core Sets.
+3. **A few extra parts count as one set plus those parts.** A second colour sensor means “Core Set 45544 + 1 colour sensor”. Both Core 45544 and Home 31313 contain one. State where a part can be found and leave the choice of borrowing or reusing it to the builder. Avoid shopping instructions.
+4. Count the shortfall against the set inventory. Under each heading, give the count and part name directly, for example “1 large motor”. Say once that the listed parts are in addition to the base set. Label totals separately. Give useful part numbers, sizes and tested substitutes. Ignore colour differences and trivial pin substitutions when they do not affect the build. Flag calculated fits and substitutions that still need a physical check.
+5. Keep the first step compact. Use the same order for every guide, with only the headings that apply. Start with the set, then **Motors and sensors**, **Frame**, **Wheels** and any special assembly, such as **Scoop and weights**. Keep one item or related pair per line. Separate required parts, optional accessories, alternative set combinations and equipment used only by a program. List shared extras once. Keep requirements visible and put secondary sourcing or fit details behind **Part details**.
+6. Check the card, set filter, version selector and first step together in English, Norwegian Bokmål, Russian and German. A version with a required extra sensor belongs under its base set plus extras. A version without it can stay in the single-set filter. Use the [reader source notes](studio/guides/lessons/README.md#preparation-notes).
+7. Offer a separate standard-parts variant when it can be verified. Keep the original guide available and describe the difference briefly.
+
+### Part cards
+
+- In preparation notes, make each part number open a small picture card in the guide. Set numbers stay plain text. Include the part number of an extra motor or sensor, such as a second colour sensor (95650). Use only the clickable number in the text. Keep the picture on the card, large enough to distinguish similar sensors by their faces. Keep quantities and the part name readable without opening anything.
+- Give each identifiable optional part a card. Put the number beside the optional item where it is already listed. In the suggested port guide, include a clickable number for every optional motor or sensor on every version. Match the part shown in that build, including NXT hardware. Do not assign an EV3 device just because a port can accept it. Opening a card never selects the accessory or changes the program. Leave generic supplies such as paper as ordinary text.
+- Show the part number, an accurate drawing, a short translated name and the square length label for measured axles and beams. Include the feature a builder can use to tell similar pieces apart, such as a stud or a round hole. Two numbers for the same part should open the same card.
+- Under **Found in**, list **every standard EV3 set containing the part**, in this order when applicable. Use **Core 45544**, **Home 31313**, **Expansion 45560**. Include sets other than the one chosen for the build. An extra colour sensor belongs to both Core and Home. Check alternative design numbers and equivalent moulds against the set inventories. A colour change alone usually does not affect fit. If there is no confirmed match, omit this line.
+- Opening or closing a card must preserve the guide, step, zoom and scroll position. Support touch, keyboard and offline reading. No separate catalogue is required. Check each translation and the smallest phone layout. See [the reader data instructions](studio/guides/lessons/README.md#part-cards).
+
+### Reader and wiring
+
+- Keep navigation, zoom, projects and variants together. Allow the model and version name to wrap beside the status symbol. Show preparation notes on the first step only. Check phone and tablet in both orientations, desktop, and guide zoom from 100% to 300%.
+- Below the steps, show the suggested port roles and optional devices for this version. The diagram is static. Keep model files and the compact feedback row below the guide. Omit internal IDs, lesson labels, file format notes and duplicate headings.
+- Link the design credit to the original public source. Preserve the author, copyright, adaptation credit, changes and licence. Credit Brick Studio for a Core Set adaptation. Link a verified video externally, without embedding or preloading it. Distinguish a video of the original from instructions for a variant.
+- Only the coding workspace reads or maps real devices. Opening a guide never tracks changes to a physical build or edits code. Keep optional devices unassigned until selected. **Run on robot** checks the devices used by the code against a fresh EV3 scan, even for a cached program. A mismatch must stop the run before transfer and offer reconnection or a code change. A scan cannot distinguish left from right among identical devices.
 
 ## 4. Names and colour marks
 1. Robots and their projects have names, not numbers, in all four languages (English, Norwegian, Russian, German).

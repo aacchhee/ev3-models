@@ -2,6 +2,31 @@
 
 For new or revised drawings, see [the step plan standard](../../../STEP-PLANS.md) and [guide rules](../../../BUILDING-GUIDE-RULES.md).
 
+## Preparation notes
+
+Follow [Sets and parts](../../../BUILDING-GUIDE-RULES.md#3-sets-and-parts). Keep [needs.yml](needs.yml) and [sets.yml](sets.yml) together. Use a short translated row for a simple kit. Group longer notes by purpose, with one row per item in English, Norwegian Bokmål, Russian and German. The heading translations live in [labels.yml](../labels.yml). Start with `base` for one set or `sets` for several. If no set is specified, start with `devices`. Follow the SamBot order of `devices`, `frame`, `wheels` and special assemblies, skipping unused groups. Say once that the parts are additional. In the list write “1 large motor”. Use `choose` for alternative combinations and `details` for secondary information only. A version can override the shared guide note using its profile ID.
+
+A missing motor, sensor, rim or axle is an extra part. Identify the part and its possible sources without telling people how to acquire it. Use `core-plus` or `home-plus` for a few extras. When the only extra is a colour sensor, use `core-colour` or `home-colour`. The filter groups these with extras and the card names the sensor. Count a second EV3 brick as another set, including a brick used in a controller. Test the version filters and language changes, then check the note disappears after the first step.
+
+## Part cards
+
+Follow [the part card rules](../../../BUILDING-GUIDE-RULES.md#part-cards). Put the number in each translation of the note. Add the picture stem and four short names to [parts.yml](parts.yml), using an existing picture in [own/parts](../own/parts) when possible. Keep equivalent numbers on the same card, for example 55981 and 20896. Record such entries in `partAliases` in [stage.cjs](../stage.cjs). Use clickable numbers only, including for sensors and motors. Pictures belong on the card. Check that the face of the sensor is visible there.
+
+Cover every identifiable optional part. For optional port entries, [stage.cjs](../stage.cjs) finds the correct part number from the profile device and kit. The build fails if the reference is missing. Use the NXT motor for NXT builds even if the API calls it a large motor. Keep the suggested wiring unchanged. Check the cards from Build, Projects and Versions where available.
+
+The build checks that the references resolve, bundles the small pictures and looks up each part in the [standard set inventories](../../../tools/routine-check/sets.json) staged by Brick Studio. **Found in** lists every matching set, regardless of the current model. A set can contain a part without containing enough of it for the build. Check the bill of materials separately. Never infer absence from an incomplete inventory.
+
+For a missing picture, use the [part renderer](../../../cad/lessons/geometry/models/partpics.py) with the project's LDraw library. Keep the credit metadata. To reproduce the yellow rear rim, run these commands from the model repository with the drawing environment active. The renderer needs a reference model for its temporary image credit. The final part carries its own credit.
+
+```sh
+mkdir -p build/parts
+python3 -B cad/lessons/geometry/models/partpics.py build build/parts sambot:55981-14 55981-14
+```
+
+Inspect the rendered part and copy the approved picture to `studio/guides/own/parts/` before refreshing lengths with `python3 studio/guides/lengths.py ldraw/used-parts.zip`. In the reader, tap the number. Verify the picture, name, length and sets, close the card, then check that focus and the current step are preserved.
+
+## Original sources
+
 The original [Enterprise](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf)
 and [Discovery](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) manuals
 and drawings are by Sanjay and Arvind Seshan, © 2020 [EV3Lessons](https://ev3lessons.com/en/RobotDesigns.html).
