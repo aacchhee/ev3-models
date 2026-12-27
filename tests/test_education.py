@@ -37,6 +37,9 @@ class Education(unittest.TestCase):
                 for commands in ([sample, "r.lift()"], ["r.lift()", sample]):
                     with self.assertRaisesRegex(ValueError, "front sensors"):
                         snippet(cls, commands)
+            for encoder in ('a = r.motor_angle("A")', 'r.reset_motor_angle("A")'):
+                with self.assertRaisesRegex(ValueError, "front sensors"):
+                    snippet(cls, ["value = r.distance_mm()", encoder])
             snippet(cls, ["value = r.gyro_rate()", "r.lift()"]).compile()
         run = classroom.ultrasonic()
         self.assertEqual(run.motor_mask, 6)
@@ -159,6 +162,16 @@ class Education(unittest.TestCase):
         for cls in (GyroBoy, robot_for("gyro-boy")):
             with self.assertRaises(ValueError):
                 snippet(cls, ["r.stop_all()"])
+
+    def test_tipping_threshold(self):
+        cls = robot_for("gyro-boy", roles={"gyro": 3, "support": 2})
+        for threshold in (-1, 32768, 2.5):
+            with self.assertRaises(ValueError):
+                snippet(cls, [f"value = r.tipping({threshold})"])
+        for rate in (-16, -15, 0, 15, 16):
+            run = snippet(cls, ["value = r.tipping(15)", "r.log(value)"])
+            _, _, data = simulate(run, inputs={3: (32, [rate])})
+            self.assertEqual(data.rows[0][-1], abs(rate) > 15)
 
     def test_passive_stand_contact(self):
         cls = robot_for("gyro-boy", roles=dict(left="B", right="C", arms="A",

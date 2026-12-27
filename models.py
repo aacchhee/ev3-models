@@ -61,6 +61,11 @@ class DrivingBase(_EducationMotors, TwoWheelVehicle):
             self._accessory("sensors")
         return super()._sensor_port(method, port, default)
 
+    def _encoder_port(self, port):
+        if port == self.roles["lift"]:
+            self._accessory("lift")
+        return super()._encoder_port(port)
+
     def _wait_for(self, *args, **kwargs):
         self._accessory("sensors")
         return super()._wait_for(*args, **kwargs)

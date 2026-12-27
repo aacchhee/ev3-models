@@ -4,6 +4,8 @@ A @command records literal actions. A @brick_method reads the brick at run time.
 Each family uses the logical wiring in its original lesson.
 """
 
+from guidance import _integer, _op, _predicate
+from logic import Compare, Expr
 from methods import wheel_method
 from model_base import rock, travel
 from robot import brick_method, command
@@ -44,9 +46,11 @@ class Sort:
 
 
 class Balance:
-    @brick_method
+    @_predicate
     def tipping(self, rate=15):
-        return abs(self.gyro_rate()) > rate
+        """Compare the magnitude in degrees per second to a nonnegative threshold."""
+        threshold = _integer(rate, 0, 32767, "rate")
+        return Compare(_op("abs", self._read("gyro_rate")), ">", Expr("int", threshold))
 
 
 class Pet:
