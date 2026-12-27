@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/nxt-camp-bot/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/nxt-camp-bot/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/nxt-camp-bot/BUILD.md)
 
 Source · [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf)

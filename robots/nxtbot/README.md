@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/nxtbot/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/nxtbot/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/nxtbot/BUILD.md)
 
 Source · [Tim, Team Cassapeia](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf)

@@ -1,6 +1,6 @@
 # Model inventory
 
-See the [guide rules](BUILDING-GUIDE-RULES.md) and [source credits](studio/guides/INVENTORY.md). A drawing alone cannot confirm a physical build.
+See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.md) and [source credits](studio/guides/INVENTORY.md). A drawing alone cannot confirm a physical build.
 
 | Robot | Instructions | CAD |
 |---|---|---|

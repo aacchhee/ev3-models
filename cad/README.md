@@ -1,5 +1,7 @@
 # Working on a robot
 
+Start with [the step plan standard](../STEP-PLANS.md). LDraw holds part placements. The JSON plan controls assembly order and views. The [plan checker](step_plan.py) can export one partial assembly for inspection. Earlier generators below remain available during migration.
+
 Find the robot in the [inventory](../MODEL-INVENTORY.md). The colour belongs to the published guide. A CAD draft can differ from that guide. Use only the design and source material credited with the selected model. The [building guide rules](../BUILDING-GUIDE-RULES.md) apply to every change.
 
 1. Branch from development for active work, for example `git switch -c cad/rac3r development`.

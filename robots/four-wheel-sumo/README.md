@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/four-wheel-sumo/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/four-wheel-sumo/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/four-wheel-sumo/BUILD.md)
 
 Source · [Sam Last](https://ev3lessons.com/RobotDesigns/instructions/4WheelDriveSumoBot.lxf)

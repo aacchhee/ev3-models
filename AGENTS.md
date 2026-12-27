@@ -33,6 +33,8 @@ Show and open the highest-rated matching version on the family card. Keep the or
 
 ## Drawing revisions
 
+Use the [LDraw and JSON step plan standard](STEP-PLANS.md) for new guides and when converting older ones. Store final placements and stable part IDs in LDraw. Keep the ordered actions, references, views, captions and stable step IDs in one editable plan. Build partial assemblies on demand. Prefer maintainable source files over persistent caches. Rebuild and compare all views before mixing a format conversion with a drawing revision. Record uncertain placements by ID for independent verification.
+
 Keep the assembly, step order, part counts, translated text and camera choices as editable inputs. Keep shared drawing rules in the renderer. For every new or repaired guide, document the source paths, exact regeneration command, tool versions, output location and verification command with the model. Support selected steps and a full rebuild. See [regenerating pictures](cad/README.md#regenerating-pictures).
 
 A drawing-only revision is a separate task. Regenerate in scratch space from a recorded baseline. Confirm that geometry, parts, order, wiring and content are unchanged. Check all affected guides when a shared style changes. Compare every changed image with its previous version, run the applicable scripts and get a fresh independent visual review before marking the revision checked. Keep the previous mechanical review and physical evidence attached to their original revision. A changed connection, sequence, cable route or instruction needs a new build review.

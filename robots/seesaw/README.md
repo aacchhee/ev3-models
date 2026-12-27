@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/lessons/geometry/models/seesaw/model.ldr)
 
+[Step plan](../../cad/lessons/geometry/models/seesaw/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Build notes](../../cad/lessons/geometry/models/seesaw/BUILD.md)
 
 Source · [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf)
