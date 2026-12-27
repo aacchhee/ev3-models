@@ -98,6 +98,12 @@ and `right_reflection()` to keep the stripe readings in physical left-to-right
 order when the cables are swapped. The `ports` map remains available in
 `robot_for` and can be used on its own.
 
+Call `robot_for` again to change a rover's wiring. Use `Rover.profile` to
+inspect its physical wiring and `Rover.connections` to look up the physical
+socket for a logical port. For example, if `tool_motor="C"`, a lesson's
+`motor_to("A", 80)` still uses logical A for the tool. Its target and position
+check in the preview use A. The encoder zero and drive lines show physical C.
+
 ## NXT designs converted for the EV3
 
 **All seven conversions require an EV3 brick.** They target the chassis
