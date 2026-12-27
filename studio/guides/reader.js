@@ -612,7 +612,11 @@ function showCourse() {
       thumb.classList.add('drawing');
       thumb.prepend(node('b',t('original')+' · '+page));
       el('drawings').append(thumb);
-    } else el('drawings').append(...companionPage(page,openPage));
+    } else {
+      // A counted tray can accompany an unaltered page of the original manual.
+      el('drawings').append(...companionPage(page,openPage));
+      if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
+    }
     el('toSteps').onclick=()=>{
       closeOverview();
       el('reader').hidden=true;

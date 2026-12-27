@@ -5,7 +5,7 @@ const {place,check} = require('./render.cjs');
 const attachCaster = require('./droidbot-caster.cjs');
 const {render,add,diff,rot,mul} = require('../renderer.cjs');
 const build = path.resolve(__dirname, '../../../../build');
-const out = path.resolve(__dirname, '../../lessons/cad-drive');
+const out = require('../planned.cjs')('droidbot-2') ? build : path.resolve(__dirname, '../../lessons/cad-drive');
 const models = require(path.join(build, 'droid-models.json'));
 const pieces = models['droidbot-2'].map(place);
 check('droidbot-2',pieces);
