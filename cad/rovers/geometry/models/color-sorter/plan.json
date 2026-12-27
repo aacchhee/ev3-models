@@ -398,7 +398,10 @@
     "scan": 115,
     "load": 115,
     "release": 115,
-    "return-sleeve": 49
+    "return-sleeve": 49,
+    "return-run-join": 111,
+    "top-run-join": 111,
+    "top-seat": 111
   },
   "chapters": {
     "1": [
@@ -455,7 +458,7 @@
       "Замкните ленту",
       "Band schließen"
     ],
-    "228": [
+    "231": [
       "Wire and index by hand",
       "Koble og still inn for hånd",
       "Подключение и ручная установка",
@@ -526,36 +529,38 @@
       "colour": 901,
       "points": [
         [57, 23, -109],
-        [59, 63, -107],
-        [72, 73, -110],
-        [98, 78, -106],
-        [160, 18, -125]
-      ]
+        [80, 86, -121],
+        [181, 85, -95],
+        [352, 87, -160],
+        [470, 80, -195],
+        [578, 0, -168],
+        [539, -104, -60],
+        [429, -104, -60]
+      ],
+      "show": 147
     },
     "three": {
       "colour": 904,
       "points": [
         [-19, 23, -109],
-        [-19, 43, -86],
-        [-19, 65, -65],
-        [-37, 76, -60],
-        [-113, 75, -65],
-        [-166, 35, -110]
-      ]
+        [-51, 72, -42],
+        [-124, 84, -55],
+        [-189, 53, -120],
+        [-226, 60, -190],
+        [-186, 27, -295],
+        [-120, -51, -284]
+      ],
+      "thread": 175
     },
     "colour": {
       "colour": 904,
       "points": [
         [-19, 23, -109],
-        [-19, 43, -86],
-        [-19, 65, -65],
-        [-37, 76, -60],
-        [-113, 75, -65],
-        [-168, 62, -117],
-        [-180, 55, -224],
-        [-151, 28, -302],
-        [-120, 5, -322],
-        [-120, -15, -285],
+        [-51, 72, -42],
+        [-124, 84, -55],
+        [-189, 53, -120],
+        [-226, 60, -190],
+        [-186, 27, -295],
         [-120, -51, -284]
       ]
     },
@@ -563,15 +568,12 @@
       "colour": 901,
       "points": [
         [57, 23, -109],
-        [59, 63, -107],
-        [72, 73, -110],
-        [98, 78, -106],
-        [191, 84, -97],
-        [335, 81, -152],
-        [461, 67, -188],
-        [515, -15, -145],
-        [524, -84, -92],
-        [483, -104, -60],
+        [80, 86, -121],
+        [181, 85, -95],
+        [352, 87, -160],
+        [470, 80, -195],
+        [578, 0, -168],
+        [539, -104, -60],
         [429, -104, -60]
       ]
     },
@@ -579,16 +581,13 @@
       "colour": 902,
       "points": [
         [-27, -144, -331],
-        [-27, -173, -370],
-        [20, -191, -398],
-        [158, -146, -390],
-        [266, -35, -318],
-        [345, 48, -286],
-        [432, 82, -252],
-        [511, 85, -139],
-        [520, 81, 12],
-        [489, 70, 140],
-        [433, 55, 162],
+        [82, -181, -423],
+        [273, -32, -318],
+        [360, 57, -254],
+        [422, 80, -246],
+        [527, 77, -141],
+        [530, 73, 97],
+        [488, 64, 218],
         [420, 55, 119]
       ]
     },
@@ -1130,22 +1129,22 @@
         [
           "Switch off the EV3.",
           "Remove the cover and any AA batteries.",
-          "Click the rechargeable pack under the EV3."
+          "Hook in the two tabs and swing the pack down until it clicks."
         ],
         [
           "Slå av EV3.",
           "Ta av dekselet og ta ut eventuelle AA-batterier.",
-          "Klikk den oppladbare batteripakken under EV3."
+          "Hekt fast begge tappene og vipp batteriet ned til det klikker."
         ],
         [
           "Выключите EV3.",
           "Снимите крышку и выньте батарейки AA, если они есть.",
-          "Защёлкните аккумулятор под EV3."
+          "Вставьте оба выступа и опустите аккумулятор до щелчка."
         ],
         [
           "Schalte den EV3 aus.",
           "Nimm die Abdeckung ab und entferne alle eingesetzten AA-Batterien.",
-          "Raste den Akku unter dem EV3 ein."
+          "Hänge beide Laschen ein und klappe den Akku bis zum Klicken herunter."
         ]
       ]
     },
@@ -1225,19 +1224,19 @@
       "text": [
         [
           "Plug the 35 cm lead into 1.",
-          "Leave it plugged in and curve the wire down after the plug."
+          "Curve the wire down after the plug and leave a loose loop outside the frame."
         ],
         [
           "Koble kabelen på 35 cm til 1.",
-          "La den stå i og bøy ledningen ned etter pluggen."
+          "Bøy ledningen ned etter pluggen og la en løs løkke ligge utenfor rammen."
         ],
         [
           "Подключите кабель 35 см к порту 1.",
-          "Оставьте кабель подключённым и направьте провод вниз за штекером."
+          "За штекером изогните провод вниз и оставьте свободную петлю снаружи рамы."
         ],
         [
           "Stecke das 35-cm-Kabel in 1.",
-          "Lass es eingesteckt und führe das Kabel hinter dem Stecker nach unten."
+          "Führe das Kabel hinter dem Stecker nach unten und lege eine lockere Schlaufe außerhalb des Rahmens."
         ]
       ]
     },
@@ -1262,19 +1261,19 @@
       "text": [
         [
           "Plug the 25 cm lead into 3.",
-          "Leave both leads connected."
+          "Keep both leads connected and feed the free end of 3 through the white frame."
         ],
         [
           "Koble kabelen på 25 cm til 3.",
-          "La begge kablene stå i."
+          "La begge kablene stå i og tre den løse enden av 3 gjennom den hvite rammen."
         ],
         [
           "Подключите кабель 25 см к порту 3.",
-          "Оставьте оба кабеля подключёнными."
+          "Оставьте оба кабеля подключёнными и проденьте свободный конец кабеля 3 через белую раму."
         ],
         [
           "Stecke das 25-cm-Kabel in 3.",
-          "Lass beide Kabel eingesteckt."
+          "Lass beide Kabel angeschlossen und fädle das freie Ende von 3 durch den weißen Rahmen."
         ]
       ]
     },
@@ -1288,34 +1287,34 @@
       "pull": [
         [
           [45, 46, 47],
-          [0, -155, 0]
+          [0, -75, -100]
         ]
       ],
       "arrows": [
         [
-          [0, -162, -145],
+          [0, -91, -210],
           [0, -16, -110]
         ]
       ],
       "text": [
         [
-          "With the buttons low, lower the EV3 to the frame.",
-          "Keep both leads connected and stop if the plug at 1 or its latch touches the frame.",
+          "Slide the EV3 down along cable 3 with the buttons low.",
+          "If plug 1, its latch or wire touches the frame, lift out and reroute before trying again.",
           "Hold the EV3 until both uprights are fitted."
         ],
         [
-          "Senk EV3 mot rammen med knappene nederst.",
-          "La begge kablene stå i og stopp hvis plugg 1 eller låsen treffer rammen.",
-          "Hold EV3 til begge stolpene er på."
+          "Senk EV3 langs kabel 3 med knappene nederst.",
+          "Løft ut og legg om kabelen hvis plugg 1, låsen eller ledningen berører rammen.",
+          "Hold EV3 til begge stolpene sitter."
         ],
         [
-          "Опустите EV3 на раму кнопками вниз по наклону.",
-          "Оставьте оба кабеля подключёнными и остановитесь, если штекер 1 или его защёлка задевает раму.",
+          "Опустите EV3 вдоль кабеля 3 кнопками вниз по наклону.",
+          "Если штекер 1, защёлка или провод касаются рамы, поднимите EV3 и переложите кабель.",
           "Держите EV3 до установки обеих стоек."
         ],
         [
-          "Senke den EV3 mit den Tasten am unteren Ende auf den Rahmen.",
-          "Lass beide Kabel eingesteckt und halte an, falls Stecker 1 oder seine Rastnase den Rahmen berührt.",
+          "Schiebe den EV3 am Kabel 3 entlang nach unten, mit den Tasten unten.",
+          "Berühren Stecker 1, Rastnase oder Kabel den Rahmen, hebe den EV3 heraus und verlege das Kabel neu.",
           "Halte den EV3 fest, bis beide Stützen sitzen."
         ]
       ],
@@ -1337,16 +1336,20 @@
       ],
       "text": [
         [
-          "Fit the end holes of the upright over both supports."
+          "Fit the end holes of the upright over both supports.",
+          "Keep holding the brick until the other upright is in place."
         ],
         [
-          "Tre endehullene på stolpen over begge festene."
+          "Tre endehullene på stolpen over begge festene.",
+          "Hold klossen til den andre stolpen er på plass."
         ],
         [
-          "Наденьте крайние отверстия стойки на обе опоры."
+          "Наденьте крайние отверстия стойки на обе опоры.",
+          "Придерживайте блок, пока не установите вторую стойку."
         ],
         [
-          "Setze die Endlöcher der Stütze auf beide Zapfen."
+          "Setze die Endlöcher der Stütze auf beide Zapfen.",
+          "Halte den Baustein fest, bis die zweite Stütze sitzt."
         ]
       ]
     },
@@ -1652,22 +1655,22 @@
       ],
       "text": [
         [
-          "Run the 25 cm cable from 3 below the lens.",
+          "Curve the 25 cm lead from 3 around the frame below the lens.",
           "Plug the free end into the colour sensor.",
           "Leave the top clear."
         ],
         [
-          "Før kabelen på 25 cm fra 3 under linsen.",
+          "Legg kabelen på 25 cm fra 3 rundt rammen under linsen.",
           "Koble den frie enden til fargesensoren.",
           "Hold toppen fri."
         ],
         [
-          "Проведите кабель 25 см от порта 3 под линзой.",
+          "Проведите кабель 25 см от порта 3 вокруг рамы под линзой.",
           "Подключите свободный конец к датчику цвета.",
           "Оставьте верх открытым."
         ],
         [
-          "Führe das 25-cm-Kabel von 3 unter die Linse.",
+          "Lege das 25-cm-Kabel von 3 in einem Bogen um den Rahmen unter der Linse.",
           "Stecke das freie Ende in den Farbsensor.",
           "Halte die Oberseite frei."
         ]
@@ -1878,19 +1881,19 @@
       ],
       "text": [
         [
-          "Slide on the large gear, sprocket and small gear in that order.",
+          "Slide on the dark 24-tooth gear, sprocket and light 16-tooth gear in order.",
           "Push the three together against the rail."
         ],
         [
-          "Tre på det store tannhjulet, beltehjulet og det lille tannhjulet i den rekkefølgen.",
+          "Skyv på det mørke tannhjulet med 24 tenner, beltehjulet og det lyse tannhjulet med 16 tenner.",
           "Skyv alle tre sammen inntil skinnen."
         ],
         [
-          "Наденьте большую шестерню, звёздочку и малую шестерню по порядку.",
+          "Наденьте тёмную шестерню с 24 зубьями, звёздочку и светлую шестерню с 16 зубьями.",
           "Сдвиньте все три детали вплотную к балке."
         ],
         [
-          "Schiebe großes Zahnrad, Kettenrad und kleines Zahnrad in dieser Reihenfolge auf.",
+          "Schiebe das dunkle Zahnrad mit 24 Zähnen, das Kettenrad und das helle Zahnrad mit 16 Zähnen nacheinander auf.",
           "Schiebe alle drei Teile zusammen bis an die Schiene."
         ]
       ]
@@ -1920,19 +1923,19 @@
       ],
       "text": [
         [
-          "Centre the sprocket on the axle between the gears.",
+          "Centre the sprocket between the 24-tooth gear and the 16-tooth gear.",
           "Leave both ends equal."
         ],
         [
-          "Sentrer beltehjulet mellom tannhjulene.",
+          "Sentrer beltehjulet mellom tannhjulene med 24 og 16 tenner.",
           "La like mye aksel stikke ut på hver side."
         ],
         [
-          "Поместите звёздочку между шестернями посередине оси.",
+          "Расположите звёздочку по центру между шестернями с 24 и 16 зубьями.",
           "Концы оси равны."
         ],
         [
-          "Setze das Kettenrad mittig zwischen die Zahnräder.",
+          "Setze das Kettenrad mittig zwischen die Zahnräder mit 24 und 16 Zähnen.",
           "Beide Achsenden sind gleich lang."
         ]
       ],
@@ -2486,20 +2489,24 @@
       ],
       "text": [
         [
-          "Fit the sleeve to the outer roller.",
-          "Turn one wheel 45° so its knobs sit in the gaps."
+          "Fit the sleeve to the outer roller with the shafts at right angles.",
+          "Turn a wheel until its knobs fit the gaps in the other wheel.",
+          "If tips meet, back off and turn one wheel 45° before fitting."
         ],
         [
-          "Sett hylsen på ytre rull.",
-          "Drei ett hjul 45° slik at knottene går i mellomrommene."
+          "Fest hylsen til den ytre rullen med akslene i rett vinkel.",
+          "Drei ett hjul til knastene passer i mellomrommene på det andre.",
+          "Hvis spissene møtes, trekk ut og drei ett hjul 45° før du setter det på igjen."
         ],
         [
-          "Установите муфту на крайний ролик.",
-          "Поверните колесо на 45°, чтобы выступы вошли в промежутки."
+          "Наденьте муфту на крайний ролик так, чтобы оси были перпендикулярны.",
+          "Поверните колесо так, чтобы его выступы вошли в промежутки другого колеса.",
+          "Если выступы упираются друг в друга, раздвиньте колёса и поверните одно на 45° перед установкой."
         ],
         [
-          "Stecke die Hülse auf die äußere Rolle.",
-          "Drehe ein Rad um 45°, bis die Nocken in die Lücken greifen."
+          "Stecke die Hülse bei rechtwinklig zueinander stehenden Achsen auf die äußere Rolle.",
+          "Drehe ein Rad, bis seine Nocken in die Lücken des anderen passen.",
+          "Stoßen die Spitzen zusammen, ziehe das Rad zurück und drehe es vor dem Aufstecken um 45°."
         ]
       ]
     },
@@ -2547,19 +2554,23 @@
       "text": [
         [
           "Fit the black T over the pins and shaft.",
-          "Add a bush without squeezing the wheel."
+          "Add a bush without squeezing the wheel.",
+          "Turn the unloaded roller by hand and check both wheels run freely."
         ],
         [
           "Tre den svarte T-en på pinnene og akselen.",
-          "Sett på foringen uten å klemme hjulet."
+          "Sett på foringen uten å klemme hjulet.",
+          "Drei den ubelastede rullen for hånd og sjekk at begge hjulene går fritt."
         ],
         [
           "Наденьте чёрную Т-образную балку на штифты и ось.",
-          "Наденьте втулку, не зажимая колесо."
+          "Наденьте втулку, не зажимая колесо.",
+          "Проверните ролик без нагрузки вручную и убедитесь, что оба колеса вращаются свободно."
         ],
         [
           "Stecke das schwarze T auf Stifte und Achse.",
-          "Setze die Buchse auf, ohne das Rad einzuklemmen."
+          "Setze die Buchse auf, ohne das Rad einzuklemmen.",
+          "Drehe die unbelastete Rolle von Hand und prüfe, ob beide Räder frei laufen."
         ]
       ]
     },
@@ -2738,16 +2749,20 @@
       ],
       "text": [
         [
-          "Slide the large motor onto the shaft with its socket at the front."
+          "Slide the large motor onto the shaft with its socket at the front.",
+          "Have a helper hold the motor level with its flat base down until step 73."
         ],
         [
-          "Tre den store motoren på akselen med kontakten foran."
+          "Tre den store motoren på akselen med kontakten foran.",
+          "La en hjelper holde motoren vannrett med den flate siden ned til trinn 73."
         ],
         [
-          "Наденьте большой мотор на ось разъёмом вперёд."
+          "Наденьте большой мотор на ось разъёмом вперёд.",
+          "Попросите помощника удерживать мотор горизонтально плоским основанием вниз до шага 73."
         ],
         [
-          "Schiebe den großen Motor mit der Buchse nach vorne auf die Achse."
+          "Schiebe den großen Motor mit der Buchse nach vorne auf die Achse.",
+          "Lass den Motor bis Schritt 73 waagerecht mit der flachen Seite nach unten halten."
         ]
       ]
     },
@@ -2769,19 +2784,23 @@
       "text": [
         [
           "Push the black gears together with the outer gear flush with the axle end.",
-          "Turn the roller by hand to check for rubbing."
+          "Turn the roller by hand to check for rubbing.",
+          "Keep the weight off the shaft."
         ],
         [
           "Skyv de svarte hjulene sammen så det ytterste flukter med akselenden.",
-          "Drei rullen for hånd og se om den tar borti."
+          "Drei rullen for hånd og se om den tar borti.",
+          "Ikke la akselen bære vekten."
         ],
         [
           "Сдвиньте чёрные шестерни вместе до совмещения внешней грани с торцом оси.",
-          "Прокрутите ролик рукой и проверьте, свободно ли он вращается."
+          "Прокрутите ролик рукой и проверьте, свободно ли он вращается.",
+          "Не нагружайте ось весом мотора."
         ],
         [
           "Schiebe die schwarzen Räder zusammen, bis das äußere bündig mit dem Achsende ist.",
-          "Drehe die Rolle von Hand und prüfe, ob sie schleift."
+          "Drehe die Rolle von Hand und prüfe, ob sie schleift.",
+          "Halte das Gewicht von der Achse fern."
         ]
       ],
       "draw": [99, 112, 113, 114, 115, 116, 117, 118, 119]
@@ -2803,16 +2822,20 @@
       ],
       "text": [
         [
-          "Thread the long axle through the end hole beside the touch sensor socket."
+          "Thread the long axle through the end hole beside the touch sensor socket.",
+          "Stop when the short end is flush with the sensor casing."
         ],
         [
-          "Tre akselen gjennom endehullet ved kontakten på trykksensoren."
+          "Tre akselen gjennom endehullet ved kontakten på trykksensoren.",
+          "Stopp når kortenden ligger i flukt med sensorhuset."
         ],
         [
-          "Наденьте датчик касания на ось через крайнее отверстие у разъёма."
+          "Наденьте датчик касания на ось через крайнее отверстие у разъёма.",
+          "Короткий конец должен быть вровень с корпусом датчика."
         ],
         [
-          "Schiebe den Berührungssensor über das Endloch an der Buchse auf die Achse."
+          "Schiebe den Berührungssensor über das Endloch an der Buchse auf die Achse.",
+          "Schiebe das kurze Ende bündig zum Sensorgehäuse."
         ]
       ]
     },
@@ -2866,19 +2889,19 @@
       "text": [
         [
           "Fit the white post to the leg and axle.",
-          "Cap the axle with the tooth."
+          "Cap the axle with the white tooth pointing towards the rollers."
         ],
         [
           "Fest den hvite stolpen på beinet og akselen.",
-          "Sett tannen på akselen."
+          "Sett den hvite tannen på akselen med spissen mot rullene."
         ],
         [
           "Наденьте белую стойку на ножку и ось.",
-          "Закройте конец оси зубом."
+          "Наденьте белый зубец на ось остриём к роликам."
         ],
         [
           "Setze die weiße Stütze auf Bein und Achse.",
-          "Stecke den Zahn auf die Achse."
+          "Setze den weißen Zahn mit der Spitze zu den Rollen auf die Achse."
         ]
       ]
     },
@@ -2931,16 +2954,20 @@
       ],
       "text": [
         [
-          "Press the brace onto the motor and white post."
+          "Press the brace onto the motor and white post.",
+          "Check both ends are secure before letting go."
         ],
         [
-          "Trykk støtten på motoren og den hvite stolpen."
+          "Trykk støtten på motoren og den hvite stolpen.",
+          "Sjekk at begge endene sitter fast før du slipper."
         ],
         [
-          "Прикрепите уголок к мотору и белой стойке."
+          "Прикрепите уголок к мотору и белой стойке.",
+          "Перед тем как отпустить мотор, проверьте оба крепления."
         ],
         [
-          "Drücke den Winkel auf Motor und weiße Stütze."
+          "Drücke den Winkel auf Motor und weiße Stütze.",
+          "Prüfe beide Befestigungen, bevor du loslässt."
         ]
       ]
     },
@@ -3237,19 +3264,19 @@
       ],
       "text": [
         [
-          "Slide on the large gear, sprocket and small gear in that order.",
+          "Slide on the dark 24-tooth gear, sprocket and light 16-tooth gear in order.",
           "Push the three together against the rail."
         ],
         [
-          "Tre på det store tannhjulet, beltehjulet og det lille tannhjulet i den rekkefølgen.",
+          "Skyv på det mørke tannhjulet med 24 tenner, beltehjulet og det lyse tannhjulet med 16 tenner.",
           "Skyv alle tre sammen inntil skinnen."
         ],
         [
-          "Наденьте большую шестерню, звёздочку и малую шестерню по порядку.",
+          "Наденьте тёмную шестерню с 24 зубьями, звёздочку и светлую шестерню с 16 зубьями.",
           "Сдвиньте все три детали вплотную к балке."
         ],
         [
-          "Schiebe großes Zahnrad, Kettenrad und kleines Zahnrad in dieser Reihenfolge auf.",
+          "Schiebe das dunkle Zahnrad mit 24 Zähnen, das Kettenrad und das helle Zahnrad mit 16 Zähnen nacheinander auf.",
           "Schiebe alle drei Teile zusammen bis an die Schiene."
         ]
       ]
@@ -3279,19 +3306,19 @@
       ],
       "text": [
         [
-          "Centre the sprocket on the axle between the gears.",
+          "Centre the sprocket between the 24-tooth gear and the 16-tooth gear.",
           "Leave both ends equal."
         ],
         [
-          "Sentrer beltehjulet mellom tannhjulene.",
+          "Sentrer beltehjulet mellom tannhjulene med 24 og 16 tenner.",
           "La like mye aksel stikke ut på hver side."
         ],
         [
-          "Поместите звёздочку между шестернями посередине оси.",
+          "Расположите звёздочку по центру между шестернями с 24 и 16 зубьями.",
           "Концы оси равны."
         ],
         [
-          "Setze das Kettenrad mittig zwischen die Zahnräder.",
+          "Setze das Kettenrad mittig zwischen die Zahnräder mit 24 und 16 Zähnen.",
           "Beide Achsenden sind gleich lang."
         ]
       ],
@@ -3684,22 +3711,22 @@
         [
           "Slide the axle through both tips.",
           "Leave one stud sticking out.",
-          "Push the white tooth onto that end."
+          "Push the white tooth onto that end, pointing towards the rollers."
         ],
         [
           "Tre akselen gjennom begge spisser.",
           "La én modul stikke ut.",
-          "Trykk den hvite tannen på denne enden."
+          "Trykk den hvite tannen på den enden med spissen mot rullene."
         ],
         [
           "Пропустите ось через обе стойки.",
           "Оставьте снаружи один модуль оси.",
-          "Наденьте белый зуб на этот конец."
+          "Наденьте белый зубец на этот конец остриём к роликам."
         ],
         [
           "Schiebe die Achse durch beide Spitzen.",
           "Lass eine Noppe überstehen.",
-          "Drücke den weißen Zahn auf dieses Ende."
+          "Stecke den weißen Zahn auf dieses Ende, mit der Spitze zu den Rollen."
         ]
       ]
     },
@@ -3719,16 +3746,20 @@
       ],
       "text": [
         [
-          "Fit the white beam over both pins and the axle between them."
+          "Fit the white beam over both pins and the axle between them.",
+          "Keep this beam attached to both ends."
         ],
         [
-          "Tre den hvite bjelken over begge pinnene og akselen mellom dem."
+          "Tre den hvite bjelken over begge pinnene og akselen mellom dem.",
+          "La denne bjelken sitte fast i begge ender."
         ],
         [
-          "Наденьте белую балку на оба штифта и ось между ними."
+          "Наденьте белую балку на оба штифта и ось между ними.",
+          "Оставьте эту балку закреплённой с обоих концов."
         ],
         [
-          "Schiebe den weißen Balken über beide Stifte und die Achse dazwischen."
+          "Schiebe den weißen Balken über beide Stifte und die Achse dazwischen.",
+          "Lass diesen Balken an beiden Enden befestigt."
         ]
       ]
     },
@@ -3876,24 +3907,24 @@
       ],
       "text": [
         [
-          "Fit the grey side inward.",
-          "Engage both red pins and all four black pins.",
-          "Feed both axle tips through the holes between the black pins."
+          "Rest both ends level with the grey side of the new beam facing inwards.",
+          "Start both red and all four black pins without pressing them home.",
+          "Guide both axle tips between the black pins and press evenly."
         ],
         [
-          "Vend den grå siden inn.",
-          "Fest begge røde og alle fire svarte pinner.",
-          "Tre begge akselendene gjennom hullene mellom de svarte pinnene."
+          "Sett begge ender på et plant underlag med gråsiden av den nye bjelken innover.",
+          "Før inn begge røde og alle fire svarte pinner et lite stykke.",
+          "Før begge akselspissene mellom de svarte pinnene og trykk jevnt."
         ],
         [
-          "Серая сторона внутри.",
-          "Вставьте оба красных и все четыре чёрных штифта.",
-          "Пропустите концы обеих осей через отверстия между чёрными штифтами."
+          "Поставьте оба конца на ровную поверхность, серой стороной новой балки внутрь.",
+          "Слегка вставьте оба красных и все четыре чёрных штифта.",
+          "Направьте концы осей в отверстия между чёрными штифтами и прижмите равномерно."
         ],
         [
-          "Die graue Seite zeigt nach innen.",
-          "Stecke beide roten und alle vier schwarzen Stifte ein.",
-          "Führe beide Achsenden durch die Löcher zwischen den schwarzen Stiften."
+          "Stelle beide Enden eben auf und richte die graue Seite des neuen Balkens nach innen.",
+          "Setze beide roten und alle vier schwarzen Stifte locker an.",
+          "Führe beide Achsspitzen zwischen die schwarzen Stifte und drücke gleichmäßig."
         ]
       ]
     },
@@ -3914,19 +3945,19 @@
       "text": [
         [
           "Press the console frame onto both blue pins behind the belt.",
-          "Keep both wires outside."
+          "Keep both leads outside the pins and clear of the rails."
         ],
         [
           "Trykk konsollrammen på begge blå pinner bak beltet.",
-          "Hold kablene utenfor."
+          "Hold begge kablene utenfor pinnene og unna skinnene."
         ],
         [
           "Наденьте рамку пульта на синие штифты за лентой.",
-          "Оба провода снаружи."
+          "Оставьте оба провода снаружи штифтов, в стороне от направляющих."
         ],
         [
           "Drücke den Konsolenrahmen hinter dem Band auf beide blauen Stifte.",
-          "Führe die Kabel außen."
+          "Halte beide Kabel außen an den Stiften vorbei und von den Schienen fern."
         ]
       ]
     },
@@ -4135,19 +4166,19 @@
       "text": [
         [
           "Connect the 35 cm lead from 1 to the touch sensor.",
-          "Loop it outside the gears."
+          "Loop it loosely outside the gears, clear of the white frame and motor."
         ],
         [
           "Koble kabelen på 35 cm fra 1 til trykksensoren.",
-          "Legg den utenfor tannhjulene."
+          "Legg en løs løkke utenfor tannhjulene, klar av den hvite rammen og motoren."
         ],
         [
           "Подключите кабель 35 см от порта 1 к датчику касания.",
-          "Проведите его снаружи шестерён."
+          "Проложите свободную петлю снаружи шестерён, не задевая белую раму и мотор."
         ],
         [
           "Verbinde das 35-cm-Kabel von 1 mit dem Berührungssensor.",
-          "Führe es außen um die Zahnräder."
+          "Lege eine lockere Schlaufe außerhalb der Zahnräder, mit Abstand zum weißen Rahmen und zum Motor."
         ]
       ]
     },
@@ -4163,20 +4194,24 @@
       ],
       "text": [
         [
-          "Turn the frame over.",
-          "Route the lead behind the feet, clear of both axle holes."
+          "Ask a helper to hold both ends of the frame upside down above the table.",
+          "Keep the screen and switch off the table and support both leads.",
+          "Guide the leads behind the feet and clear of both axle holes."
         ],
         [
-          "Snu rammen.",
-          "Før kabelen bak føttene, klar av begge akselhullene."
+          "Be en hjelper holde begge ender av rammen opp ned over bordet.",
+          "Hold skjermen og bryteren over bordet og støtt begge kablene.",
+          "Før kablene bak føttene og utenom begge akselhullene."
         ],
         [
-          "Переверните раму.",
-          "Проложите кабель за ножками, оставив оба отверстия для осей свободными."
+          "Попросите помощника держать раму за оба конца над столом ножками вверх.",
+          "Не опирайтесь на экран и датчик, придерживайте оба провода.",
+          "Проведите кабели за опорами, оставив свободными оба отверстия для осей."
         ],
         [
-          "Drehe den Rahmen um.",
-          "Führe das Kabel hinter den Füßen entlang und halte beide Achslöcher frei."
+          "Lass die umgedrehte Konstruktion an beiden Rahmenenden über dem Tisch halten.",
+          "Halte Display und Taster vom Tisch fern und stütze beide Kabel.",
+          "Führe die Kabel hinter die Füße und halte beide Achslöcher frei."
         ]
       ]
     },
@@ -4278,22 +4313,22 @@
         [
           "Stand the frame up.",
           "Connect the large motor to D with 50 cm.",
-          "Keep the lead clear of the gears."
+          "Make a broad loop clear of the gears and sensor wires."
         ],
         [
           "Reis rammen.",
           "Koble den store motoren til D med 50 cm.",
-          "Hold kabelen unna tannhjulene."
+          "Lag en vid løkke unna tannhjulene og sensorkablene."
         ],
         [
           "Поставьте раму.",
           "Подключите большой мотор кабелем 50 см к D.",
-          "Следите, чтобы кабель не касался шестерён."
+          "Сделайте широкую петлю в стороне от шестерён и проводов датчиков."
         ],
         [
           "Stelle den Rahmen auf.",
           "Verbinde den großen Motor mit D über 50 cm.",
-          "Halte das Kabel von den Zahnrädern fern."
+          "Lege einen weiten Bogen mit Abstand zu Zahnrädern und Sensorkabeln."
         ]
       ]
     },
@@ -5065,22 +5100,22 @@
       ],
       "text": [
         [
-          "Lift both arms from below, keeping the shafts under the motor.",
+          "Lift the arms parallel from below with the shafts under the motor.",
           "Line up hole 8 from the bottom of each arm with the second hole from the long tip.",
           "Hold the arms here."
         ],
         [
-          "Løft begge armene nedenfra med akslene under motoren.",
+          "Løft armene parallelt nedenfra med akslene under motoren.",
           "Rett inn hull 8 nedenfra på hver arm mot det andre hullet fra den lange spissen.",
           "Hold armene her."
         ],
         [
-          "Поднимите оба рычага снизу, оставив оси под мотором.",
+          "Поднимите рычаги снизу параллельно друг другу, оставив оси под мотором.",
           "Совместите отверстие 8 снизу каждого рычага со вторым отверстием от длинного конца опоры.",
           "Удерживайте рычаги в этом положении."
         ],
         [
-          "Hebe beide Arme von unten an und lasse die Achsen unter dem Motor.",
+          "Hebe die Arme parallel von unten an, die Achsen unter dem Motor.",
           "Richte Loch 8 von unten an jedem Arm am zweiten Loch vom langen Ende der Stütze aus.",
           "Halte die Arme fest."
         ]
@@ -5188,7 +5223,7 @@
     {
       "id": "starter-links",
       "refs": [233, 234],
-      "eye": [0.6, -1, 0.48],
+      "eye": [0.4, 0.9, 1],
       "only": [],
       "pull": [
         [
@@ -5197,38 +5232,38 @@
         ],
         [
           [234],
-          [-60, 0, 0]
+          [-76, 0, 0]
         ]
       ],
       "arrows": [
         [
-          [213, -48, 0],
-          [248, -48, 0]
+          [173, -48, 0],
+          [237, -48, 0]
         ]
       ],
       "text": [
         [
-          "Click the narrow hinge between the two clips.",
-          "Keep the raised holes on top."
+          "Look underneath and press the bar sideways into both curved clips.",
+          "Check that both ends click in and the hinge bends."
         ],
         [
-          "Klikk det smale hengslet mellom klipsene.",
-          "Hold de hevede hullene opp."
+          "Se på undersiden og trykk stangen sidelengs inn i begge buede klips.",
+          "Sjekk at begge endene klikker på plass og at leddet kan bøyes."
         ],
         [
-          "Защёлкните узкий шарнир между зажимами.",
-          "Отверстия с выступами сверху."
+          "Посмотрите снизу и вдавите стержень сбоку в оба изогнутых зажима.",
+          "Проверьте, что оба конца защёлкнулись, а шарнир сгибается."
         ],
         [
-          "Raste das schmale Gelenk zwischen den Clips ein.",
-          "Die erhöhten Löcher zeigen nach oben."
+          "Schau auf die Unterseite und drücke den Steg seitlich in beide gebogenen Clips.",
+          "Prüfe, ob beide Enden einrasten und sich das Gelenk bewegt."
         ]
       ]
     },
     {
       "id": "seven-links",
       "refs": [235, 236, 237, 238, 239],
-      "eye": [0.6, -1, 0.48],
+      "eye": [0.12, 0.76, 1],
       "only": [233, 234],
       "pull": [
         [
@@ -5245,26 +5280,26 @@
       "text": [
         [
           "Add five more for a strip of seven.",
-          "Flex each joint."
+          "Keep the bars towards the left and flex each joint."
         ],
         [
           "Fest fem til for en remse på sju.",
-          "Bøy hvert ledd."
+          "Hold stengene mot venstre og bøy hvert ledd."
         ],
         [
           "Добавьте ещё пять звеньев, всего семь.",
-          "Согните каждый шарнир."
+          "Направьте стержни влево и согните каждый шарнир."
         ],
         [
           "Füge fünf weitere an, insgesamt sieben.",
-          "Bewege jedes Gelenk."
+          "Halte die Stege nach links und bewege jedes Gelenk."
         ]
       ]
     },
     {
       "id": "belt-mounts",
       "refs": [],
-      "eye": [0.6, 1, 0.63],
+      "eye": [-0.4, 0.88, 1],
       "only": [192, 193, 194, 195, 196, 197, 198, 201, 200, 199, 202, 203, 204, 205, 207, 206, 208, 209, 215, 210, 212, 211, 213, 214, 216, 217, 230, 219, 226, 231, 232, 221, 220, 228, 227, 223, 224, 218, 225, 222, 229],
       "join": [233, 234, 235, 236, 237, 238, 239],
       "whole": true,
@@ -5294,19 +5329,23 @@
       ],
       "text": [
         [
-          "Press both corner pairs into links 2 and 6.",
+          "Face the strip’s raised holes up with the free bar to your left, towards the switch end.",
+          "Count from the right and press the corner pairs into links 2 and 6.",
           "Leave one link free at each end."
         ],
         [
-          "Trykk hjørneparene i ledd 2 og 6.",
+          "Vend de opphøyde hullene opp og den frie stangen mot venstre, mot bryterenden.",
+          "Tell fra høyre og trykk hjørneparene i ledd 2 og 6.",
           "La ett ledd være fritt i hver ende."
         ],
         [
-          "Вставьте уголки в звенья 2 и 6.",
+          "Направьте выступающие отверстия вверх, а свободный стержень влево, к датчику касания.",
+          "Считая справа, вставьте пары уголков в звенья 2 и 6.",
           "Оставьте по свободному звену с каждого края."
         ],
         [
-          "Drücke die Ecken in Glied 2 und 6.",
+          "Richte die erhöhten Löcher nach oben und den freien Steg nach links zur Tasterseite.",
+          "Zähle von rechts und drücke die Eckpaare in die Glieder 2 und 6.",
           "Lasse an jedem Ende ein Glied frei."
         ]
       ]
@@ -6287,19 +6326,19 @@
       ],
       "text": [
         [
-          "Keep the tan pin uphill.",
+          "Keep the tan pin above the axle.",
           "Slide the axle through the second hole from the lower end."
         ],
         [
-          "Hold den beige pinnen øverst.",
+          "Den beige pinnen skal ligge ovenfor akselen.",
           "Tre akselen gjennom andre hull nedenfra."
         ],
         [
-          "Бежевый штифт сверху.",
+          "Бежевый штифт должен быть выше оси.",
           "Вставьте ось во второе отверстие снизу."
         ],
         [
-          "Der beige Stift zeigt nach oben.",
+          "Der beige Stift liegt oberhalb der Achse.",
           "Schiebe die Achse durchs zweite Loch von unten."
         ]
       ]
@@ -6515,19 +6554,23 @@
       "text": [
         [
           "Fit the red block onto the pin in hole 5.",
-          "Fit the grey block onto the pin in hole 10."
+          "Fit the grey block onto the pin in hole 10.",
+          "Keep the free ends of both blocks downhill."
         ],
         [
           "Sett den røde klossen på pinnen i hull 5.",
-          "Sett den grå klossen på pinnen i hull 10."
+          "Sett den grå klossen på pinnen i hull 10.",
+          "La de frie endene på begge klossene vende nedover."
         ],
         [
           "Наденьте красный блок на штифт в отверстии 5.",
-          "Наденьте серый блок на штифт в отверстии 10."
+          "Наденьте серый блок на штифт в отверстии 10.",
+          "Направьте свободные концы обоих блоков вниз по склону."
         ],
         [
           "Stecke den roten Verbinder auf den Stift in Loch 5.",
-          "Stecke den grauen Verbinder auf den Stift in Loch 10."
+          "Stecke den grauen Verbinder auf den Stift in Loch 10.",
+          "Richte die freien Enden beider Verbinder bergab."
         ]
       ]
     },
@@ -6670,19 +6713,23 @@
       "text": [
         [
           "Fit the red block onto the pin in hole 5.",
-          "Fit the grey block onto the pin in hole 10."
+          "Fit the grey block onto the pin in hole 10.",
+          "Keep the free ends of both blocks downhill."
         ],
         [
           "Sett den røde klossen på pinnen i hull 5.",
-          "Sett den grå klossen på pinnen i hull 10."
+          "Sett den grå klossen på pinnen i hull 10.",
+          "La de frie endene på begge klossene vende nedover."
         ],
         [
           "Наденьте красный блок на штифт в отверстии 5.",
-          "Наденьте серый блок на штифт в отверстии 10."
+          "Наденьте серый блок на штифт в отверстии 10.",
+          "Направьте свободные концы обоих блоков вниз по склону."
         ],
         [
           "Stecke den roten Verbinder auf den Stift in Loch 5.",
-          "Stecke den grauen Verbinder auf den Stift in Loch 10."
+          "Stecke den grauen Verbinder auf den Stift in Loch 10.",
+          "Richte die freien Enden beider Verbinder bergab."
         ]
       ]
     },
@@ -6795,19 +6842,23 @@
       "text": [
         [
           "Fit three equal axles through the red elbow.",
-          "Leave one hole free in the middle."
+          "Leave one hole free in the middle.",
+          "Keep all three axle ends flush with the outer face."
         ],
         [
           "Tre tre like aksler gjennom den røde vinkelen.",
-          "La ett hull stå ledig i midten."
+          "La ett hull stå ledig i midten.",
+          "La alle tre akselendene ligge i flukt med yttersiden."
         ],
         [
           "Вставьте три одинаковые оси в красный уголок.",
-          "Оставьте одно отверстие в середине свободным."
+          "Оставьте одно отверстие в середине свободным.",
+          "Выровняйте все три конца осей по внешней стороне."
         ],
         [
           "Stecke drei gleiche Achsen durch den roten Winkel.",
-          "Lasse ein Loch in der Mitte frei."
+          "Lasse ein Loch in der Mitte frei.",
+          "Lass alle drei Achsenden bündig mit der Außenseite abschließen."
         ]
       ]
     },
@@ -7411,19 +7462,19 @@
       "text": [
         [
           "Point the guard outwards and press the elbow onto the 7L axle.",
-          "Turn the guard up until it stands alongside the rail, clear of the pins."
+          "Swing the guard up on its grey pivot until it stands beside the rail, clear of the pins."
         ],
         [
           "Vend skjermen utover og trykk vinkelstykket på 7L-akselen.",
-          "Sving skjermen opp til den står langs skinnen, klar av pinnene."
+          "Sving skjermen opp på det grå leddet til den står langs skinnen uten å treffe pinnene."
         ],
         [
           "Направьте щиток наружу и наденьте уголок на ось 7L.",
-          "Поднимите щиток вдоль направляющей так, чтобы он не касался штифтов."
+          "Поднимите щиток на сером шарнире вдоль направляющей, не задевая штифты."
         ],
         [
           "Richte den Schutz nach außen und schiebe den Winkel auf die 7L-Achse.",
-          "Schwenke den Schutz hoch, bis er ohne Kontakt zu den Stiften neben der Schiene steht."
+          "Schwenke den Schutz am grauen Gelenk nach oben neben die Schiene, ohne die Stifte zu berühren."
         ]
       ]
     },
@@ -7508,19 +7559,19 @@
       "text": [
         [
           "Point the guard outwards and press the elbow onto the 7L axle.",
-          "Turn the guard up until it stands alongside the rail, clear of the pins."
+          "Swing the guard up on its grey pivot until it stands beside the rail, clear of the pins."
         ],
         [
           "Vend skjermen utover og trykk vinkelstykket på 7L-akselen.",
-          "Sving skjermen opp til den står langs skinnen, klar av pinnene."
+          "Sving skjermen opp på det grå leddet til den står langs skinnen uten å treffe pinnene."
         ],
         [
           "Направьте щиток наружу и наденьте уголок на ось 7L.",
-          "Поднимите щиток вдоль направляющей так, чтобы он не касался штифтов."
+          "Поднимите щиток на сером шарнире вдоль направляющей, не задевая штифты."
         ],
         [
           "Richte den Schutz nach außen und schiebe den Winkel auf die 7L-Achse.",
-          "Schwenke den Schutz hoch, bis er ohne Kontakt zu den Stiften neben der Schiene steht."
+          "Schwenke den Schutz am grauen Gelenk nach oben neben die Schiene, ohne die Stifte zu berühren."
         ]
       ]
     },
@@ -7538,19 +7589,19 @@
       ],
       "text": [
         [
-          "Bring panel 18 in from the side, just uphill of the free blue tip.",
+          "Bring panel 18 in from the side so its hole sits 14 mm uphill of the free blue tip.",
           "Slide it 14 mm downhill onto that pin and leave the channel clear."
         ],
         [
-          "Før panel 18 inn fra siden like ovenfor den ledige blå spissen.",
+          "Før skjerm 18 inn fra siden med hullet 14 mm oppover fra den frie blå spissen.",
           "Skyv den 14 mm nedover på pinnen og hold rennen åpen."
         ],
         [
-          "Поднесите панель 18 сбоку чуть выше свободного синего конца.",
+          "Подведите панель 18 сбоку, расположив отверстие на 14 мм выше по склону от свободного синего конца.",
           "Сдвиньте её на 14 мм вниз по склону на штифт, оставив канал открытым."
         ],
         [
-          "Führe Platte 18 seitlich knapp oberhalb der freien blauen Spitze heran.",
+          "Führe Verkleidung 18 von der Seite heran, das Loch 14 mm bergauf von der freien blauen Spitze.",
           "Schiebe sie 14 mm abwärts auf diesen Stift und halte die Rinne frei."
         ]
       ]
@@ -7569,19 +7620,19 @@
       ],
       "text": [
         [
-          "Bring panel 17 in from the side, just uphill of the free blue tip.",
+          "Bring panel 17 in from the side so its hole sits 14 mm uphill of the free blue tip.",
           "Slide it 14 mm downhill onto that pin and leave the channel clear."
         ],
         [
-          "Før panel 17 inn fra siden like ovenfor den ledige blå spissen.",
+          "Før skjerm 17 inn fra siden med hullet 14 mm oppover fra den frie blå spissen.",
           "Skyv den 14 mm nedover på pinnen og hold rennen åpen."
         ],
         [
-          "Поднесите панель 17 сбоку чуть выше свободного синего конца.",
+          "Подведите панель 17 сбоку, расположив отверстие на 14 мм выше по склону от свободного синего конца.",
           "Сдвиньте её на 14 мм вниз по склону на штифт, оставив канал открытым."
         ],
         [
-          "Führe Platte 17 seitlich knapp oberhalb der freien blauen Spitze heran.",
+          "Führe Verkleidung 17 von der Seite heran, das Loch 14 mm bergauf von der freien blauen Spitze.",
           "Schiebe sie 14 mm abwärts auf diesen Stift und halte die Rinne frei."
         ]
       ]
@@ -7617,48 +7668,126 @@
     {
       "id": "return-run",
       "refs": [363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382],
-      "eye": [-0.21, 0.97, 1],
+      "eye": [-0.05, 0.96, 1],
       "only": [],
       "pull": [
         [
-          [363, 364, 365, 366, 367, 368, 369, 370, 371, 372],
+          [363],
           [0, 0, 0]
         ],
         [
-          [373, 374, 375, 376, 377, 378, 379, 380, 381, 382],
-          [105, 0, 0]
-        ]
-      ],
-      "arrows": [
+          [364],
+          [45, 0, 0]
+        ],
         [
-          [97, 48, 0],
-          [-8, 48, 0]
+          [365],
+          [90, 0, 0]
+        ],
+        [
+          [366],
+          [135, 0, 0]
+        ],
+        [
+          [367],
+          [180, 0, 0]
         ]
       ],
       "text": [
         [
-          "Snap 5 links together with all raised holes facing down.",
-          "Make 4 strips like this and join them into a row of 20."
+          "Snap 5 links together with the raised holes down and the clips to the left.",
+          "Make 4 identical strips using 20 links in total."
         ],
         [
-          "Klikk 5 ledd sammen med alle opphøyde hull ned.",
-          "Lag 4 slike remser og koble dem sammen til en rad på 20."
+          "Klikk sammen 5 ledd med de opphøyde hullene ned og klipsene mot venstre.",
+          "Lag 4 like remser med til sammen 20 ledd."
         ],
         [
-          "Соедините 5 звеньев выступающими отверстиями вниз.",
-          "Сделайте 4 такие полосы и соедините их в ряд из 20 звеньев."
+          "Соедините 5 звеньев выступающими отверстиями вниз и зажимами влево.",
+          "Сделайте 4 одинаковые полосы, всего 20 звеньев."
         ],
         [
-          "Klipse 5 Glieder mit allen erhabenen Löchern nach unten zusammen.",
-          "Baue 4 solche Streifen und verbinde sie zu einer Reihe aus 20 Gliedern."
+          "Klipse 5 Glieder zusammen, die erhöhten Löcher unten und die Clips nach links.",
+          "Baue 4 gleiche Streifen aus insgesamt 20 Gliedern."
+        ]
+      ],
+      "draw": [363, 364, 365, 366, 367],
+      "arrows": [
+        [
+          [-235.59, 47.94, 0],
+          [-266.59, 47.94, 0]
+        ],
+        [
+          [-160.59, 47.94, 0],
+          [-191.59, 47.94, 0]
+        ],
+        [
+          [-85.59, 47.94, 0],
+          [-116.59, 47.94, 0]
+        ],
+        [
+          [-10.59, 47.94, 0],
+          [-41.59, 47.94, 0]
+        ]
+      ]
+    },
+    {
+      "id": "return-run-join",
+      "refs": [],
+      "only": [363, 364, 365, 366, 367],
+      "join": [368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382],
+      "pull": [
+        [
+          [368, 369, 370, 371, 372],
+          [76, 0, 0]
+        ],
+        [
+          [373, 374, 375, 376, 377],
+          [152, 0, 0]
+        ],
+        [
+          [378, 379, 380, 381, 382],
+          [228, 0, 0]
+        ]
+      ],
+      "eye": [-0.05, 0.96, 1],
+      "text": [
+        [
+          "Join the 4 strips end to end without twisting them.",
+          "Count 20 links."
+        ],
+        [
+          "Koble de 4 remsene ende mot ende uten å vri dem.",
+          "Tell 20 ledd."
+        ],
+        [
+          "Соедините 4 полосы концами, не перекручивая их.",
+          "Насчитайте 20 звеньев."
+        ],
+        [
+          "Verbinde die 4 Streifen an den Enden, ohne sie zu verdrehen.",
+          "Zähle 20 Glieder."
+        ]
+      ],
+      "arrows": [
+        [
+          [-84.59, 47.94, 0],
+          [-146.59, 47.94, 0]
+        ],
+        [
+          [141.41, 47.94, 0],
+          [79.41, 47.94, 0]
+        ],
+        [
+          [367.41, 47.94, 0],
+          [305.41, 47.94, 0]
         ]
       ]
     },
     {
       "id": "right-wrap",
       "refs": [383, 384, 385, 386, 387],
-      "eye": [0.47, 0.46, 1],
-      "draw": [379, 380, 381, 382, 383, 384, 385, 386, 387],
+      "eye": [-0.05, 0.96, 1],
+      "draw": [378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
       "pull": [
         [
           [383, 384, 385, 386, 387],
@@ -7667,26 +7796,26 @@
       ],
       "arrows": [
         [
-          [245, 48, 0],
-          [144, 48, 0]
+          [241, 48, 0],
+          [153, 48, 0]
         ]
       ],
       "text": [
         [
           "Snap on another 5 links to make 25.",
-          "Keep the strip straight and flex every joint."
+          "Flex each joint and keep the clips at the leading end towards the switch."
         ],
         [
           "Klikk på 5 ledd til så du får 25.",
-          "Hold remsen rett og bøy hvert ledd."
+          "Bøy hvert ledd og hold klipsene foran mot bryteren."
         ],
         [
           "Добавьте ещё 5 звеньев, чтобы получилось 25.",
-          "Выровняйте ленту и проверьте подвижность каждого соединения."
+          "Согните каждый шарнир и направьте передний конец с зажимами к датчику."
         ],
         [
           "Klipse weitere 5 Glieder an, bis es 25 sind.",
-          "Halte den Streifen gerade und prüfe jedes Gelenk."
+          "Bewege jedes Gelenk und richte das vordere Ende mit den Clips zum Taster."
         ]
       ],
       "only": [363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382]
@@ -7694,7 +7823,7 @@
     {
       "id": "thread",
       "refs": [],
-      "eye": [0, -0.03, 1],
+      "eye": [0.08, -0.18, 1],
       "join": [363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
       "whole": true,
       "draw": [75, 79, 121, 144, 148, 190, 191, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
@@ -7706,41 +7835,41 @@
       ],
       "arrows": [
         [
-          [-375, 64, 0],
-          [-243, 64, 0]
+          [-428, 64, 0],
+          [-342, 64, 0]
         ],
         [
-          [150, 64, 0],
-          [274, 64, 0]
+          [142, 64, 0],
+          [265, 64, 0]
         ]
       ],
       "text": [
         [
-          "Feed from the end without a switch, under all four wheels and above both cross axles.",
-          "Lift the strip onto the teeth.",
-          "Turn the switch wheel by hand to bring 5 links around it and leave 20 underneath."
+          "From the end without a switch, feed the clips first under all four wheels and above both cross axles.",
+          "Lift onto the teeth and roll 5 links around the switch wheel by hand.",
+          "Leave 20 links below and the clips facing the feeder bar."
         ],
         [
-          "Før remsen fra enden uten bryter, under alle fire hjul og over begge tverrakslene.",
-          "Løft remsen opp på tennene.",
-          "Drei hjulet ved bryteren for hånd til 5 ledd ligger rundt det og 20 under."
+          "Før klipsene først inn fra enden uten bryter, under alle fire hjul og over begge tverrakslene.",
+          "Løft remsen til tennene og rull 5 ledd rundt bryterhjulet for hånd.",
+          "La 20 ledd ligge under og klipsene vende mot stangen på materen."
         ],
         [
-          "Заведите ленту со стороны без датчика под все четыре колеса и над обеими поперечными осями.",
-          "Прижмите ленту снизу к зубьям.",
-          "Поверните колесо у датчика рукой так, чтобы 5 звеньев огибали его, а 20 остались снизу."
+          "Со стороны без датчика введите ленту зажимами вперёд под все четыре колеса и над обеими поперечными осями.",
+          "Прижмите ленту к зубьям и вручную обведите 5 звеньев вокруг колеса у датчика.",
+          "Оставьте 20 звеньев снизу, зажимами к стержню податчика."
         ],
         [
-          "Schiebe den Streifen vom Ende ohne Taster unter alle vier Räder und über beide Querachsen.",
-          "Hebe den Streifen auf die Zähne.",
-          "Drehe das Rad am Taster von Hand, bis 5 Glieder darum liegen und 20 unten bleiben."
+          "Schiebe die Clips vom Ende ohne Taster unter allen vier Rädern und über beiden Querachsen voran.",
+          "Hebe den Streifen auf die Zähne und drehe 5 Glieder von Hand um das Tasterrad.",
+          "Lass 20 Glieder unten und die Clips zum Steg der Zuführung zeigen."
         ]
       ]
     },
     {
       "id": "lay-feeder",
       "refs": [],
-      "eye": [0.05, -0.22, 1],
+      "eye": [-0.15, -0.23, 1],
       "join": [192, 193, 194, 195, 196, 197, 198, 201, 200, 199, 202, 203, 204, 205, 207, 206, 208, 209, 215, 210, 212, 211, 213, 214, 216, 217, 230, 219, 226, 231, 232, 221, 220, 228, 227, 223, 224, 218, 225, 222, 229, 233, 234, 235, 236, 237, 238, 239, 241, 242, 240, 246, 247, 245, 243, 244, 248, 249, 250, 251, 252, 253, 254, 255, 257, 256, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 272, 273, 274, 275, 268, 270, 269, 271, 276, 277, 278, 281, 282, 283, 287, 290, 280, 288, 285, 284, 279, 291, 289, 286, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 310, 311, 312, 314, 316, 313, 317, 315, 309, 318, 321, 328, 319, 320, 322, 329, 323, 324, 325, 326, 327, 330, 331, 332, 333, 334, 338, 335, 336, 337, 343, 340, 341, 342, 339, 344],
       "whole": true,
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
@@ -7752,41 +7881,37 @@
       ],
       "arrows": [
         [
-          [120, -155, 0],
-          [120, -48, 0]
-        ],
-        [
-          [260, -155, 0],
-          [260, -48, 0]
+          [112, -153, 0],
+          [112, -49, 0]
         ]
       ],
       "text": [
         [
-          "Support the strip while lowering the feeder with its outlet towards you.",
-          "Rest the second link from the right above the inner left wheel.",
-          "Hold the feeder upright."
+          "Have a helper hold the feeder upright with the outlet facing you.",
+          "Support the belt as your helper lowers link 2 from the right onto the inner wheel nearest the switch.",
+          "Keep supporting both until the loop is closed."
         ],
         [
-          "Støtt remsen mens du senker materen med utløpet mot deg.",
-          "Legg det andre leddet fra høyre over det indre venstre hjulet.",
-          "Hold materen oppreist."
+          "Be en hjelper holde materen oppreist med utløpet mot deg.",
+          "Støtt beltet mens hjelperen senker ledd 2 fra høyre ned på det indre hjulet nærmest bryteren.",
+          "Støtt begge til beltet er lukket."
         ],
         [
-          "Придерживая ленту, опустите податчик выходом к себе.",
-          "Положите второе звено справа над внутренним левым колесом.",
-          "Удерживайте податчик вертикально."
+          "Попросите помощника держать податчик вертикально, выходом к вам.",
+          "Придерживайте ленту, пока помощник опускает звено 2 справа на внутреннее колесо со стороны датчика.",
+          "Придерживайте обе части до замыкания ленты."
         ],
         [
-          "Stütze den Streifen und senke die Zuführung mit dem Auslass zu dir ab.",
-          "Lege das zweite Glied von rechts über das innere linke Rad.",
-          "Halte die Zuführung aufrecht."
+          "Lass die Zuführung aufrecht mit dem Auslass zu dir halten.",
+          "Stütze das Band, während dein Helfer Glied 2 von rechts auf das innere Rad näher am Taster senkt.",
+          "Stützt beide Teile, bis das Band geschlossen ist."
         ]
       ]
     },
     {
       "id": "belt",
       "refs": [345],
-      "eye": [0.62, -0.92, 0.6],
+      "eye": [0.15, -0.42, 1],
       "draw": [75, 121, 233, 234, 345, 386, 387],
       "pull": [
         [
@@ -7806,19 +7931,19 @@
       ],
       "text": [
         [
-          "Snap a link across the gap at the switch wheel with its raised holes up.",
+          "With raised holes up, snap the new link between the circled clips and bar at the switch wheel.",
           "Count 33 links including the first seven."
         ],
         [
-          "Klikk ett ledd over åpningen ved bryterhjulet med de opphøyde hullene opp.",
+          "Med de opphøyde hullene opp klikker du det nye leddet mellom de markerte klipsene og stangen ved bryterhjulet.",
           "Tell 33 ledd med de første sju."
         ],
         [
-          "Установите звено в зазор у колеса возле датчика выступающими отверстиями вверх.",
+          "Защёлкните новое звено выступами вверх между отмеченными зажимами и стержнем у колеса возле датчика.",
           "Насчитайте 33 звена вместе с первыми семью."
         ],
         [
-          "Klipse ein Glied mit den erhabenen Löchern nach oben in die Lücke am Tasterrad.",
+          "Klipse das neue Glied mit den erhöhten Löchern oben zwischen die markierten Clips und den Steg am Tasterrad.",
           "Zähle 33 Glieder einschließlich der ersten sieben."
         ]
       ]
@@ -7826,6 +7951,108 @@
     {
       "id": "top-run",
       "refs": [346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357],
+      "eye": [-0.05, -0.96, 1],
+      "draw": [346, 347, 348, 349],
+      "pull": [
+        [
+          [346],
+          [0, 0, 0]
+        ],
+        [
+          [347],
+          [-45, 0, 0]
+        ],
+        [
+          [348],
+          [-90, 0, 0]
+        ],
+        [
+          [349],
+          [-135, 0, 0]
+        ]
+      ],
+      "text": [
+        [
+          "Snap 4 links together with the raised holes up and the clips to the right.",
+          "Make 3 identical strips using 12 links in total."
+        ],
+        [
+          "Klikk sammen 4 ledd med de opphøyde hullene opp og klipsene mot høyre.",
+          "Lag 3 like remser med til sammen 12 ledd."
+        ],
+        [
+          "Соедините 4 звена выступающими отверстиями вверх и зажимами вправо.",
+          "Сделайте 3 одинаковые полосы, всего 12 звеньев."
+        ],
+        [
+          "Klipse 4 Glieder zusammen, die erhöhten Löcher oben und die Clips nach rechts.",
+          "Baue 3 gleiche Streifen aus insgesamt 12 Gliedern."
+        ]
+      ],
+      "only": [],
+      "arrows": [
+        [
+          [-4.41, -47.94, 0],
+          [26.59, -47.94, 0]
+        ],
+        [
+          [-79.41, -47.94, 0],
+          [-48.41, -47.94, 0]
+        ],
+        [
+          [-154.41, -47.94, 0],
+          [-123.41, -47.94, 0]
+        ]
+      ]
+    },
+    {
+      "id": "top-run-join",
+      "refs": [],
+      "only": [346, 347, 348, 349],
+      "join": [350, 351, 352, 353, 354, 355, 356, 357],
+      "pull": [
+        [
+          [350, 351, 352, 353],
+          [-76, 0, 0]
+        ],
+        [
+          [354, 355, 356, 357],
+          [-152, 0, 0]
+        ]
+      ],
+      "eye": [-0.05, -0.96, 1],
+      "text": [
+        [
+          "Join the 3 strips end to end with the holes up.",
+          "Count 12 links."
+        ],
+        [
+          "Koble de 3 remsene ende mot ende med hullene opp.",
+          "Tell 12 ledd."
+        ],
+        [
+          "Соедините 3 полосы концами, отверстиями вверх.",
+          "Насчитайте 12 звеньев."
+        ],
+        [
+          "Verbinde die 3 Streifen an den Enden mit den Löchern nach oben.",
+          "Zähle 12 Glieder."
+        ]
+      ],
+      "arrows": [
+        [
+          [-125.41, -47.94, 0],
+          [-63.41, -47.94, 0]
+        ],
+        [
+          [-321.41, -47.94, 0],
+          [-259.41, -47.94, 0]
+        ]
+      ]
+    },
+    {
+      "id": "top-seat",
+      "refs": [],
       "eye": [-0.22, -0.64, 1],
       "draw": [144, 148, 238, 239, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357],
       "pull": [
@@ -7846,26 +8073,23 @@
       ],
       "text": [
         [
-          "Join 3 strips of 4 links to make 12.",
-          "Snap one end onto the feeder and lower the rest onto the teeth.",
-          "Count 45 links."
+          "Snap the exposed bar of the 12-link strip into the clips on the feeder.",
+          "Lower the strip onto the teeth and count 45 links."
         ],
         [
-          "Koble sammen 3 remser på 4 ledd til 12.",
-          "Klikk den ene enden på materen og senk resten ned på tennene.",
-          "Tell 45 ledd."
+          "Klikk den frie stangen på remsen med 12 ledd inn i klipsene på materen.",
+          "Senk remsen ned på tennene og tell 45 ledd."
         ],
         [
-          "Соедините 3 полосы по 4 звена в ленту из 12.",
-          "Защёлкните один конец на податчике и опустите остальную ленту на зубья.",
-          "Насчитайте 45 звеньев."
+          "Защёлкните свободный стержень полосы из 12 звеньев в зажимах податчика.",
+          "Опустите ленту на зубья и насчитайте 45 звеньев."
         ],
         [
-          "Verbinde 3 Streifen mit je 4 Gliedern zu 12.",
-          "Klipse ein Ende an die Zuführung und senke den Rest auf die Zähne.",
-          "Zähle 45 Glieder."
+          "Klipse den freien Steg des Streifens aus 12 Gliedern in die Clips der Zuführung.",
+          "Senke den Streifen auf die Zähne und zähle 45 Glieder."
         ]
-      ]
+      ],
+      "join": [346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357]
     },
     {
       "id": "left-wrap",
@@ -7998,19 +8222,23 @@
       "text": [
         [
           "Connect A to the medium motor with the 35 cm lead.",
-          "Keep the ends straight and form a high, wide loop behind the chute."
+          "Keep the ends straight and form a high, wide loop behind the chute.",
+          "Allow room for the loop to open and close without tugging either plug."
         ],
         [
           "Koble A til den mellomstore motoren med kabelen på 35 cm.",
-          "Hold endene rette og lag en høy, bred løkke bak rennen."
+          "Hold endene rette og lag en høy, bred løkke bak rennen.",
+          "Gi løkken plass til å åpne og lukke seg uten å dra i pluggene."
         ],
         [
           "Соедините A со средним мотором кабелем 35 см.",
-          "Оставьте концы прямыми и сделайте высокую широкую петлю позади лотка."
+          "Оставьте концы прямыми и сделайте высокую широкую петлю позади лотка.",
+          "Оставьте петле место для движения без натяжения на штекерах."
         ],
         [
           "Verbinde A über das 35 cm lange Kabel mit dem mittleren Motor.",
-          "Lass die Enden gerade und lege eine hohe, weite Schlaufe hinter die Rutsche."
+          "Lass die Enden gerade und lege eine hohe, weite Schlaufe hinter die Rutsche.",
+          "Lass der Schlaufe Platz zum Öffnen und Schließen, ohne an den Steckern zu ziehen."
         ]
       ]
     },
@@ -8054,24 +8282,24 @@
       "draw": [75, 120, 121, 208, 216, 217, 233, 234, 235, 243, 244, 345, 385, 386, 387],
       "text": [
         [
-          "Switch off. Roll by hand towards the switch until the first click.",
-          "Stop even without a click when the mounting hinge is 3 mm from the wheel centre.",
-          "If it stays silent, stop and check the red stop before retrying."
+          "Power off, roll towards the switch by hand and stop at the first click.",
+          "Stop even without a click at a 3 mm horizontal gap from the wheel axis.",
+          "Measure to the switch-side hinge of mounting link 6, never the peg."
         ],
         [
-          "Slå av. Rull for hånd mot bryteren til første klikk.",
-          "Stopp selv uten klikk når festeleddet er 3 mm fra hjulsenteret.",
-          "Uten klikk må du stoppe og sjekke den røde stopperen før nytt forsøk."
+          "Med strømmen av ruller du for hånd mot bryteren og stopper ved første klikk.",
+          "Stopp selv uten klikk ved 3 mm vannrett avstand fra hjulaksen.",
+          "Mål til hengslet nærmest bryteren på festeledd 6, aldri til tappen."
         ],
         [
-          "Выключите питание. Вручную двигайте лоток к датчику касания до первого щелчка.",
-          "Даже без щелчка остановитесь за 3 мм до центра колеса по оси крепёжного звена.",
-          "Если щелчка нет, остановитесь и проверьте красный упор."
+          "При выключенном питании катите ленту вручную к датчику до первого щелчка.",
+          "Остановитесь даже без щелчка на расстоянии 3 мм по горизонтали от оси колеса.",
+          "Измеряйте до шарнира крепёжного звена 6 со стороны датчика, не до штифта."
         ],
         [
-          "Schalte aus. Rolle von Hand bis zum ersten Klick auf den Taster zu.",
-          "Halte auch ohne Klicken an, wenn das Befestigungsgelenk 3 mm vor der Radmitte steht.",
-          "Ohne Klicken anhalten und den roten Anschlag vor dem nächsten Versuch prüfen."
+          "Schalte aus, rolle von Hand zum Taster und stoppe beim ersten Klick.",
+          "Stoppe auch ohne Klick bei 3 mm waagerechtem Abstand zur Radachse.",
+          "Miss bis zum tasterseitigen Gelenk von Befestigungsglied 6, niemals zum Stift."
         ]
       ]
     },
@@ -8110,24 +8338,24 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
       "text": [
         [
-          "Check empty travel to each cup by hand, about 18°, 162°, 306° and 450° at D.",
-          "With the cam down, roll back by hand to the first click or the 3 mm limit in step 230.",
-          "Never seek the switch under power."
+          "Check each empty trip by hand, about 18°, 162°, 306° and 450° at D.",
+          "Roll back by hand to the first click or the 3 mm limit at the switch-side hinge of link 6.",
+          "Keep the cam down and power off."
         ],
         [
-          "Prøv uten last for hånd til hver kopp, omtrent 18°, 162°, 306° og 450° på D.",
-          "Med kammen nede, rull tilbake for hånd til første klikk eller 3 mm-grensen i trinn 230.",
-          "Søk aldri etter bryteren med motoren."
+          "Sjekk hver tur tom for hånd, omtrent 18°, 162°, 306° og 450° på D.",
+          "Rull tilbake for hånd til første klikk eller grensen på 3 mm ved hengslet nærmest bryteren på ledd 6.",
+          "Hold kammen nede og strømmen av."
         ],
         [
-          "Проверьте ход без груза до каждой чашки вручную, примерно 18°, 162°, 306° и 450° для D.",
-          "С опущенным кулачком вручную вернитесь до первого щелчка или предела 3 мм из шага 230.",
-          "Не ищите датчик с помощью мотора."
+          "Проверьте ход без груза вручную, примерно 18°, 162°, 306° и 450° на D.",
+          "Верните вручную до первого щелчка или предела 3 мм у шарнира звена 6 со стороны датчика.",
+          "Кулачок внизу, питание выключено."
         ],
         [
-          "Prüfe den Leerweg zu jeder Schale von Hand, etwa 18°, 162°, 306° und 450° an D.",
-          "Mit gesenktem Nocken von Hand bis zum ersten Klick oder zur 3-mm-Grenze aus Schritt 230 zurückrollen.",
-          "Suche den Taster nie mit Motorantrieb."
+          "Prüfe jede Leerfahrt von Hand, etwa 18°, 162°, 306° und 450° an D.",
+          "Rolle von Hand bis zum ersten Klick oder zur Grenze von 3 mm am tasterseitigen Gelenk von Glied 6 zurück.",
+          "Lass den Nocken unten und den Strom aus."
         ]
       ]
     },

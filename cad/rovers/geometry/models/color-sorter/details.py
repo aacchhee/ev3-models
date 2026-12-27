@@ -153,15 +153,14 @@ def bins(parts, num, angles):
     # Draw the entire left-to-right working span. Ghost the fixed structure.
     base = pose(parts,range(33,192),highlight=[121,117])
     from manual import approach_phase
-    # Ghost all 50 links as context. Put the outlet and its bumpers at first touch.
+    # Show only the moving carriage and supports in this distance diagram.
+    # A stationary belt would show the mounts at the wrong position.
     x0 = parts[121][2][0,3]-80
     dx = x0-parts[244][2][0,3]-10
     flat = [(p,c,m[:3,3],m[:3,:3].ravel()) for i,(p,c,m) in sorted(parts.items())]
     phase,dy = approach_phase(flat,dx)
     tray = [i for i in range(192,345) if i not in range(233,240)]
     base += pose(parts,tray,[dx,dy,0],highlight=list(range(276,345)))
-    base += pose(parts,range(233,240))
-    base += pose(parts,range(345,388))
     pts, _ = draw.raster(base,eye,1460,750,(-730/scale,cy-375/scale,scale),2)
     im.paste(Image.fromarray(pts.astype(np.uint8)),(20,120))
     x0 = 750-(parts[192][2][0,3]+dx)*scale
@@ -196,7 +195,7 @@ def sample(file, parts, num, spec, old):
         T[:3,:3] = motor[:3,:3]
         centre = placed(np.array([[0.,145,170]]),motor)[0]
         dest = placed(np.array([[0.,60,170]]),motor)[0]
-    T[:3,3] = centre-T[:3,:3] @ np.array([-120,100,200])
+    T[:3,3] = centre-T[:3,:3] @ np.array([-120,101,200])
     new = [(p,c,T @ m,np.zeros(3)) for p,c,m in [parts[i] for i in range(25,29)]]
     return draw.step(file,num,old,new,spec['eye'],boxparts=[],arrows=[(centre,dest)])
 
@@ -259,10 +258,33 @@ def battery(file,num,parts,spec):
             name, matrix = reference(fields)
             items.append((name[:-4],c if fields[1]=='16' else int(fields[1]),t @ matrix))
     body,pack = items
-    offset = t[:3,1]*240
-    target = pack[2][:3,3]
-    draw.step(file,num,[],[(*body,np.zeros(3)),(*pack,offset)],spec['eye'],
-              arrows=[(target+offset,target)],boxparts=[body[:2],pack[:2]])
+    # First engage the fixed pair of tabs on the -X edge. Swing
+    # the opposite, sprung edge home. Positive local Y is out of the bay.
+    case = np.eye(4)
+    seat = np.linalg.inv(t)@pack[2]
+    theta = np.radians(34)
+    swing = np.eye(4)
+    swing[:2,:2] = [[np.cos(theta),-np.sin(theta)],[np.sin(theta),np.cos(theta)]]
+    pivot = np.array([-82.,-15.,0.])
+    swing[:3,3] = pivot-swing[:3,:3]@pivot
+    offset = np.array([0.,98.,0.])
+    arrows=[]
+    for z in (-56,56):
+        end = pivot+seat[:3,3]+[0,0,z]
+        arrows.append((end+offset,end))
+    draw.step(file,num,[(*body[:2],case)],[(*pack[:2],seat@swing,offset)],
+              [.12,.85,1],up=(0,1,0),arrows=arrows,boxparts=[body[:2],pack[:2]])
+    inset = Image.new('RGB',(1100,395),'white')
+    for i,q in enumerate([swing,np.eye(4)]):
+        items=[(*body[:2],case,False),(*pack[:2],seat@q,True)]
+        inset.paste(draw.straight(items,[0,.08,1],518,390,up=(0,1,0)),(i*582,2))
+    ink=ImageDraw.Draw(inset)
+    ink.text((550,198),'→',fill=draw.GREEN,font=draw.F(62),anchor='mm')
+    ink.arc((259,-140,490,250),344,419,fill=draw.GREEN,width=9)
+    ink.polygon([(416,233),(428,193),(454,212)],fill=draw.GREEN)
+    with Image.open(file) as image:
+        out=place(image.convert('RGB'),inset)
+    out.save(file)
 
 
 def mount_sockets(base, ids, spec, parts):

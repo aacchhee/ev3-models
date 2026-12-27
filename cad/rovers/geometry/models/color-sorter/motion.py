@@ -63,6 +63,14 @@ def insertion(parts, frames):
         if number<=8:
             delta.update({i+4:v for i,v in delta.items()})
             all_ids = sorted({i+j for i in frame.step['draw'] for j in [0,4]})
+        # A copy indicator represents identical short, loose tread strips.
+        strips = key in ('return-run','top-run')
+        if strips:
+            first = all_ids[0]
+            width = len(frame.step['draw'])
+            if len(all_ids)%width or not all_ids==list(range(first,first+len(all_ids))):
+                raise ValueError(('Unequal tread strips',key))
+            delta = {i:delta[first+(i-first)%width] for i in all_ids}
         fixed = [i for i in all_ids if i not in delta]
         if key=='chute-seat':
             from fitting import tilt
@@ -104,6 +112,8 @@ def insertion(parts, frames):
                 if not v.any():
                     continue
                 for j in all_ids:
+                    if strips and (i-first)//width!=(j-first)//width:
+                        continue
                     if number<=8 and (i-1)//4!=(j-1)//4:
                         continue
                     if i==j or (j in delta and j<i and delta[j].any()):
@@ -217,6 +227,52 @@ def cables(parts,plan):
         if near-set(ports):
             raise ValueError(('Cable',key,near-set(ports),line[np.argmin(d-radii)]))
 
+    from wiring import AXIS, DOWN, SIDE, plug
+
+    def clearance(world, line, radii, shifts):
+        # Rotating the fully supported frame and the two leads together
+        # preserves every gap. Test the installation before the rigid turn.
+        margin = np.inf
+        for v in shifts:
+            d = world.compute_distance((line+v).astype('float32'),nthreads=1).numpy()
+            margin = min(margin,min(d-radii))
+        if margin < 0:
+            raise ValueError(('Check plug and exposed wire',margin))
+        return .4*margin
+
+    def entry():
+        world = scene(range(33,45))
+        delta = np.array(next(s for s in plan['steps'] if s['id']=='tilt')['pull'][0][1])
+        if not np.allclose(delta, -125*AXIS):
+            raise ValueError('Follow the input 3 lead into the frame')
+        steps = np.linspace(delta,[0,0,0],126)
+        envelope = []
+        for a,(w,h,l) in plug(plan['routes']['one']):
+            # Sample the exposed shell and offset latch at most 1 LDU apart.
+            for z in range(int(l)+1):
+                for x in range(int(w)+1):
+                    for y in range(int(h)+1):
+                        if x in (0,w) or y in (0,h) or z in (0,l):
+                            envelope.append(a + z*AXIS + (x-w/2)*SIDE + (y-h/2)*DOWN)
+        shell = clearance(world,np.array(envelope),0,steps)
+        line = centreline(route(plan['routes']['one']))
+        arc = np.r_[0,np.cumsum(np.linalg.norm(np.diff(line,axis=0),axis=1))]
+        if np.max(np.linalg.norm(np.cross(line[arc<=13]-line[0],AXIS),axis=1))>.1:
+            raise ValueError('Bent input plug')
+        bend = clearance(world,line[arc>=13],3.6,steps)
+        thru = centreline(route(plan['routes']['three']))
+        free = clearance(world,thru,8,steps)
+        # Turn the loose lead around the frame edge towards the colour
+        # sensor. The unseen tail is supported by hand outside the frame.
+        path = centreline(route(plan['routes']['colour']))
+        arc = np.r_[0,np.cumsum(np.linalg.norm(np.diff(path,axis=0),axis=1))]
+        path, arc = path[arc<=157], arc[arc<=157]
+        first = path[0]+arc[:,None]*AXIS
+        turn = np.vstack([first+q*(path-first) for q in np.linspace(0,1,33)])
+        clearance(world,turn,np.tile(np.where(arc<24,8.,3.6),33),[[0,0,0]])
+        print(f'Input 1 shell and latch {shell:.2f} mm, bend {bend:.2f} mm, input 3 {free:.2f} mm clear')
+
+    entry()
     static = []
     travel = [*range(-360,46,9),30,39.4065]
     for key,nominal in [('touch',350),('colour',250),('drive',500),('feeder',350)]:
@@ -240,33 +296,24 @@ def cables(parts,plan):
                 gap,i=cKDTree(samples).query(line)
                 if np.min(gap-radii-gauge[i])<0:
                     raise ValueError(('Leads meet',other,key,dx))
-            if key=='touch':
-                # Lower the equipped EV3 into the console. Test the exposed
-                # barrel, 90° bend and loose end against the already fixed frame.
-                ids=list(range(33,45))
-                path=line[arc<=96]
-                descent=np.arange(0,156,2)
-                closest(scene(ids),ids,np.vstack([path-[0,y,0] for y in descent]),
-                        np.tile(radii[:len(path)],len(descent)))
-                axis=np.array([0.,.6,.8])
-                if np.max(np.linalg.norm(np.cross(line[arc<=13]-line[0],axis),axis=1))>.1:
-                    raise ValueError('Bent input plug')
+            v=np.diff(line,axis=0)
+            u,w=v[1:],v[:-1]
+            norm=lambda a:np.linalg.norm(a,axis=1)
+            r=norm(u)*norm(w)*norm(u+w)/np.maximum(2*norm(np.cross(u,w)),1e-12)
+            minimum=min(minimum,min(r))
+            # The input 1 corner is constrained by the white frame.
+            # Check the rest separately from this short outlet bend.
+            if minimum < (10 if key=='touch' else 30) or (
+                    key=='touch' and min(r[arc[1:-1]>40])<20):
+                raise ValueError(('Tight bend',key,dx,minimum))
             if key=='feeder':
                 if abs(350-length)>.15:
                     raise ValueError(('Length changed',dx,length))
-                # Curvature from successive chord pairs, including plug exits.
-                v=np.diff(line,axis=0)
-                u,w=v[1:],v[:-1]
-                norm=lambda a:np.linalg.norm(a,axis=1)
-                r=norm(u)*norm(w)*norm(u+w)/np.maximum(2*norm(np.cross(u,w)),1e-12)
-                minimum=min(minimum,min(r))
-                if minimum<30:
-                    raise ValueError(('Tight bend',dx,minimum))
             elif nominal-length<12:
                 raise ValueError(('Cable reserve',key,length))
             else:
                 static.append((key,line,radii))
-        print(f'{key} cable {length:.1f} mm of {nominal} mm')
+        print(f'{key} cable {length:.1f} mm of {nominal} mm, minimum radius {minimum*.4:.1f} mm')
     print(f'Moving loop at {len(travel)} positions, minimum radius {minimum*.4:.1f} mm')
 
 

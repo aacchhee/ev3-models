@@ -59,13 +59,29 @@ def detail(parts, ids, eye, centre, width, scale, keep):
 
 def wires(parts, plan, key):
     if key=='tilt':
-        eye=[1,.16,.12]
-        items=pose(parts,[44,45])
-        cable=draw.tube('entry',wiring.route(plan['routes']['one']))
-        items.append((cable,901,np.eye(4),True))
-        cx,cy,_=draw.camera(eye)@[57,32,-99]
-        pix,_=draw.raster(items,eye,560,330,(cx-56,cy-33,5),2)
-        return Image.fromarray(pix.astype('uint8'))
+        # Side section through input 1, looking at the latch from the side.
+        # Use the same shell, latch and strain relief as the clearance test.
+        eye = [1.,0.,0.]
+        centre = np.array([57.,36.,-97.])
+        cx,cy,_=draw.camera(eye)@centre
+        box=(cx-54,cy-30,9)
+        screen=draw.camera(eye)[:2]
+        def xy(world):
+            return tuple((screen@world-np.array(box[:2]))*box[2])
+        items=pose(parts,[44,45],highlight=[44])
+        pic,_=draw.raster(items,eye,970,540,box,2)
+        out=Image.fromarray(pic.astype('uint8'))
+        d=ImageDraw.Draw(out)
+        spec=plan['routes']['one']
+        path=wiring.centreline(wiring.route(spec))
+        d.line([xy(v) for v in path],fill='#'+draw.PAL[901],width=64,joint='curve')
+        from wiring import DOWN,AXIS
+        for i,(centre,(_,h,l)) in enumerate(wiring.plug(spec)):
+            points=[xy(centre+z*AXIS+y*DOWN) for y,z in
+                    ((-h/2,0),(-h/2,l),(h/2,l),(h/2,0),(-h/2,0))]
+            d.polygon(points,fill=['#aac8da','#e5a341','#476985'][i])
+            d.line(points,fill=draw.DARK,width=4)
+        return out
     items=pose(parts,list(range(33,183))+list(range(184,189)))
     for name in ['colour','touch']:
         pts=plan['routes'][name]
@@ -145,7 +161,7 @@ def console_wires(parts, plan, frame):
         route = plan['routes'][name]
         tube = draw.tube('console-'+name,wiring.route(route))
         items.append((tube,route['colour'],np.eye(4),True))
-    return draw.straight(items,[.2,1,-.32],1100,495)
+    return draw.straight(items,[.14,.94,.48],1210,558)
 
 
 def guard(parts,spec):
@@ -180,13 +196,24 @@ def additions(image,parts,frames,num,plan):
         return image
     spec=frames[num-1].step
     key=spec['id']
+    import treads
     pics=[]
+    if key=='starter-links':
+        pics.append(treads.snap(parts))
+    if key in ('belt-mounts','lay-feeder'):
+        pics.append(treads.mounted(parts,key=='lay-feeder'))
+    if key=='right-wrap':
+        pics.append(treads.approach(parts))
+    if key in ('belt','thread'):
+        pics.append(treads.bridge(parts,key=='belt'))
     choices={47:(45,True),52:(50,True),58:(56,True),116:(112,False),125:(124,True),
              131:(129,False),175:(173,False),279:(284,True),317:(316,True),
              333:(332,False),336:(335,True),341:(340,True)}
     for pin in spec['refs']:
         if pin in choices:
             pics.append(pin_end(parts,pin,*choices[pin]))
+    if key in ('drive-rollers-inner','drive-rollers-outer','return-rollers-inner','return-rollers-outer'):
+        teeth(image,parts,num,spec)
     if key=='console-seat':
         pics.append(console_wires(parts,plan,frames[num-1]))
     if key=='chute':
@@ -202,6 +229,8 @@ def additions(image,parts,frames,num,plan):
         pics.append(draw.straight(pose(parts,frame.assembled,highlight=spec['join']),[.22,-.73,1],1030,465))
     if key in ('panel-18','panel-17'):
         pics.append(panel_approach(parts,spec))
+    if key in ('return-run-join','top-run-join'):
+        pics.append(treads.joined(parts,key=='return-run-join'))
     if key in ('return-run','top-run'):
         pics.append(counted_strip(parts,key))
     if key=='stroke':
@@ -233,9 +262,7 @@ def additions(image,parts,frames,num,plan):
             strip.paste(loop(parts,plan,dx),(x,0))
         pics.append(strip)
     if key=='thread':
-        ids=[75,79,144,148,190,191,*range(363,388)]
-        pix=draw.straight(pose(parts,ids,highlight=range(363,388)),[0,0,1],1250,370)
-        pics.append(pix)
+        pics.append(treads.turn(parts))
     for pic in pics:
         image=place(image.convert('RGB'),pic)
     return image
@@ -340,3 +367,18 @@ def pin_end(parts,pin,body,short):
         draw.tick(view,not reverse,(3,3))
         out.paste(view,(k*396+3,4))
     return out
+
+
+def teeth(image,parts,num,spec):
+    """Place the tooth count by the corresponding gear in the parts tray."""
+    ink=ImageDraw.Draw(image)
+    x=36+int(ink.textlength(str(num),font=draw.F(84)))+60
+    for i in spec['refs']:
+        p,c,_=parts[i]
+        icon=draw.thumb(p,c)
+        if p in ('3648b','94925'):
+            count=24 if p=='3648b' else 16
+            ink.rounded_rectangle((x+icon.width-45,13,x+icon.width+12,57),9,
+                                  fill='white',outline=draw.DARK,width=3)
+            ink.text((x+icon.width-17,34),str(count),anchor='mm',fill=draw.DARK,font=draw.F(33))
+        x+=icon.width+30

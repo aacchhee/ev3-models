@@ -31,6 +31,25 @@ The quick check compares the plan with the saved captions, pages, trays and part
 
 The full check replays moves in their loose assemblies. It treats the eight samples as separate builds, checks the slide as a captive ten-piece group and distinguishes the unconnected cover picture from the numbered views. The rocker rises from below. The chute pivots through 30° on the lower peg. The black panels approach from the sides before sliding 14 mm along their pins.
 
-For the belt, feed the 25-link strip from the end away from the motor. Keep it above the two foot ties and raise it into mesh. The sweep checks a tread along the entire straight path, the approach to the teeth, one pitch of the straight run and five pitches around the switch wheel at 3° intervals. Neighbouring clip lips need to flex at the final snap. The rigid mesh check distinguishes contacts within 12 LDraw units of those fitted hinge axes from obstructions by other parts.
+## Belt and switch
 
-The input 1 drawing assumes a straight exposed plug length of 5.2 mm and a 4.8 mm bend radius. Check the actual latch, plug and bend beside the white frame before pressing down on the EV3. Stop if the wire is pinched. The feeder cable keeps a 350 mm centreline and straight plug ends as the upper loop opens and closes. Check the real cable stiffness, slack and balance at both ends of the stroke. No programme runs during the manual trials. Before a powered lesson verify direction, switch click, braking distance, free gate return and discharge with a supervisor.
+The 50 treads include the seven already mounted on the feeder. The guides count that short strip from the free end opposite the switch. Mounting links 2 and 6 are placements 238 and 234. The section in step 223 shows link 2 above the inner wheel on the switch side. The exposed bar faces the switch. The clips on the 25-link return run lead as the builder feeds the strip from the opposite end. A helper holds the feeder upright while the loop is open.
+
+Step 219 uses four five-link strips and step 225 uses three four-link strips. Each tray counts all copies once. The check treats each short strip as a loose build until the next step joins them. It follows one tread along the entire straight path, the approach to the teeth, one pitch of the straight run and five pitches around the switch wheel at 3° intervals. Neighbouring clip lips need to flex at the final snap. The rigid mesh check distinguishes contacts within 12 LDraw units of those fitted hinge axes from other obstructions.
+
+The trial in steps 233–235 stops at the first click. Stop even if the switch is silent once the horizontal distance from the wheel axis to the switch-side hinge of mounting link 6 reaches 3 mm. Its grey mounting peg is 6.8 mm farther from the switch than that hinge. The distance diagrams omit the belt so that the fixed links at the assembly position cannot be mistaken for the moving anchors. Mark the click position and use a ruler for hand trials. The angles refer to intended D motor travel.
+
+## Cable clearance
+
+The drawing uses 0.4 mm per LDraw unit. The input 1 socket opens beside the white 5 × 7 frame. The side detail in step 22 shows the housing in pale blue, an offset latch in orange and the strain relief in dark blue. These are clearance estimates for an exposed rectangular plug 9.6 mm wide, 8 mm high and 5.2 mm long. The latch projects 2 mm above it. The actual dimensions and bend limits need checking on the classroom lead.
+
+Keep both leads supported and feed the free end of cable 3 through the opening first. The EV3 then slides along the same axis. The check samples the exposed shell, latch, strain relief and wire bend throughout that motion in 0.4 mm increments. In this model the closest gaps are 0.88 mm at the rectangular plug assembly and 0.54 mm at the bend. The test also checks the straight lead through the opening and its turn towards the colour sensor. Turning the frame over with the plugs and leads supported together preserves these relative clearances. Stop and lift the EV3 out if a wire or latch touches the frame. Never squeeze a plug or kink a cable to make it fit.
+
+| Connection | Drawn length | Nominal length | Smallest sampled bend radius |
+| --- | ---: | ---: | ---: |
+| 1 | 326.3 mm | 350 mm | 4.4 mm at the socket |
+| 3 | 220.2 mm | 250 mm | 12.2 mm |
+| D | 486.3 mm | 500 mm | 14.1 mm |
+| A | 350.0 mm | 350 mm | 14.2 mm |
+
+The fixed leads have extra length for the real connections. A has no spare length in this estimate. Its upper loop opens and closes through 48 sampled poses. Check real cable length, stiffness, slack and balance at both ends of travel. No programme runs during the manual trials. Before a powered lesson verify direction, switch click, braking distance, free gate return and discharge with a supervisor.

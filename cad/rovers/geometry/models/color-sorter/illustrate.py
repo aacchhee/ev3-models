@@ -57,13 +57,6 @@ def render(directory, plan, rows, frames, chosen, cover):
 
     base_parts = parts.copy()
 
-    def display_samples():
-        for i in range(1,33):
-            name,c,m=parts[i]
-            m=m.copy()
-            m[1,3]+=1
-            parts[i]=(name,c,m)
-
     def visible_arrows(automatic, eye):
         """Keep the heads of far-side arrows in the gap before the beam."""
         def pull(library, rows, moves):
@@ -83,7 +76,7 @@ def render(directory, plan, rows, frames, chosen, cover):
     def picture(file, number, old, groups, spec):
         cables = [plan['routes'][name] for name in spec.get('routes', [])]
         opts = dict(boxparts=[parts[i][:2] for i in spec.get('refs', [])] if number else [],
-                    tags=spec.get('tags', []), cables=[(wiring.route(r)+([0,-155,0] if spec.get('id')=='tilt' else np.zeros(3)),r['colour']) for r in cables])
+                    tags=spec.get('tags', []), cables=[(wiring.route(r)+(spec['pull'][0][1] if spec.get('id')=='tilt' else np.zeros(3)),r['colour']) for r in cables])
         key = spec.get('id')
         if key == 'battery':
             details.battery(file, number, parts, spec)
@@ -123,15 +116,12 @@ def render(directory, plan, rows, frames, chosen, cover):
 
     with TemporaryDirectory(dir=directory) as tmp:
         if cover:
-            display_samples()
             picture(Path(tmp) / 'cover.png', None, [], [], plan['cover'])
             parts.update(base_parts)
         for n in chosen:
             f = frames[n-1]
             key = f.step['id']
             saved = parts.copy()
-            if key=='loom':
-                display_samples()
             if key in ('right-wrap','thread'):
                 for i in range(363,388):
                     parts[i]=(*parts[i][:2],fitting.around(i,0))
@@ -192,7 +182,9 @@ def manual(plan, data):
         if str(n) in plan['chapters']:
             result.extend(['## '+plan['chapters'][str(n)][0], ''])
         page = row['page']
-        result.extend([f"### {n} · [LEGO p. {page}]({plan['original']}#page={page})", ''])
+        pages = [page,page+1] if spec['id'] in ('drive-rollers-outer','return-rollers-outer') else [page]
+        references = ' · '.join(f"[LEGO p. {i}]({plan['original']}#page={i})" for i in pages)
+        result.extend([f"### {n} · {references}", ''])
         for k,line in enumerate(row['text'][0].splitlines(),1):
             result.append(f'{k}. {line}')
         if row['parts']:
