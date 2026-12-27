@@ -82,14 +82,14 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 7 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=6)
 
 1. Fit the L over all three pins.
-2. Centre its long leg on the red hub.
+2. Align the second hole from the bottom with the red hub.
 
 ![Robot Educator step 7](../../../../../robots/driving-base/guide/7.webp)
 
 ### 8 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=6)
 
 1. Insert both black pins.
-2. Leave the middle hole open for the axle.
+2. Leave the hole between the pins free for the axle.
 
 ![Robot Educator step 8](../../../../../robots/driving-base/guide/8.webp)
 
@@ -194,14 +194,14 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 24 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=18)
 
 1. Fit the L over all three pins.
-2. Centre its long leg on the red hub.
+2. Align the second hole from the bottom with the red hub.
 
 ![Robot Educator step 24](../../../../../robots/driving-base/guide/24.webp)
 
 ### 25 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=18)
 
 1. Insert both black pins.
-2. Leave the middle hole open for the axle.
+2. Leave the hole between the pins free for the axle.
 
 ![Robot Educator step 25](../../../../../robots/driving-base/guide/25.webp)
 
@@ -233,7 +233,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 30 · [PDF page 22](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=22)
 
-1. Slide the grey axle into the empty red sleeve.
+1. Slide the grey axle into the open end of the red sleeve.
 2. Line up both blue pins.
 3. Press the motors together.
 

@@ -59,7 +59,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 104 · [PDF page 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=8)
 
-1. Stand upright.
+1. Stand the model upright.
 2. Plug the other end into input 4.
 3. Keep the cable above the floor.
 

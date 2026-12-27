@@ -286,10 +286,10 @@
       "id": "driving-base-02",
       "refs": [10],
       "text": [
-        ["Fit the L over all three pins.", "Centre its long leg on the red hub."],
-        ["Sett L-bjelken på alle tre pinnene.", "Sentrer langsiden over det røde navet."],
-        ["Наденьте уголок на три штифта.", "Совместите длинную сторону с красной ступицей."],
-        ["Stecke den Winkel auf alle drei Stifte.", "Richte den langen Schenkel am roten Radanschluss aus."]
+        ["Fit the L over all three pins.", "Align the second hole from the bottom with the red hub."],
+        ["Sett L-bjelken på alle tre pinnene.", "Rett inn det andre hullet nedenfra mot det røde navet."],
+        ["Наденьте уголок на три штифта.", "Совместите второе отверстие снизу с центром красной ступицы."],
+        ["Stecke den Winkel auf alle drei Stifte.", "Richte das zweite Loch von unten an der roten Nabe aus."]
       ],
       "eye": [1, -0.42, 0.8],
       "pull": [
@@ -303,10 +303,10 @@
       "id": "right-bearing-pins",
       "refs": [11, 12],
       "text": [
-        ["Insert both black pins.", "Leave the middle hole open for the axle."],
-        ["Sett inn begge de svarte pinnene.", "La det midterste hullet stå åpent til akselen."],
-        ["Вставьте оба чёрных штифта.", "Оставьте среднее отверстие для оси."],
-        ["Stecke beide schwarzen Stifte ein.", "Lass das mittlere Loch für die Achse frei."]
+        ["Insert both black pins.", "Leave the hole between the pins free for the axle."],
+        ["Sett inn begge de svarte pinnene.", "La hullet mellom pinnene være fritt til akselen."],
+        ["Вставьте оба чёрных штифта.", "Оставьте отверстие между штифтами свободным для оси."],
+        ["Stecke beide schwarzen Stifte ein.", "Lass das Loch zwischen den Stiften für die Achse frei."]
       ],
       "eye": [1, -0.46, 0.9],
       "pull": [
@@ -663,10 +663,10 @@
       "id": "driving-base-07",
       "refs": [35],
       "text": [
-        ["Fit the L over all three pins.", "Centre its long leg on the red hub."],
-        ["Sett L-bjelken på alle tre pinnene.", "Sentrer langsiden over det røde navet."],
-        ["Наденьте уголок на три штифта.", "Совместите длинную сторону с красной ступицей."],
-        ["Stecke den Winkel auf alle drei Stifte.", "Richte den langen Schenkel am roten Radanschluss aus."]
+        ["Fit the L over all three pins.", "Align the second hole from the bottom with the red hub."],
+        ["Sett L-bjelken på alle tre pinnene.", "Rett inn det andre hullet nedenfra mot det røde navet."],
+        ["Наденьте уголок на три штифта.", "Совместите второе отверстие снизу с центром красной ступицы."],
+        ["Stecke den Winkel auf alle drei Stifte.", "Richte das zweite Loch von unten an der roten Nabe aus."]
       ],
       "eye": [-1, -0.42, 0.8],
       "only": [26, 27, 28, 29, 30, 31, 32, 33, 34],
@@ -681,10 +681,10 @@
       "id": "left-bearing-pins",
       "refs": [36, 37],
       "text": [
-        ["Insert both black pins.", "Leave the middle hole open for the axle."],
-        ["Sett inn begge de svarte pinnene.", "La det midterste hullet stå åpent til akselen."],
-        ["Вставьте оба чёрных штифта.", "Оставьте среднее отверстие для оси."],
-        ["Stecke beide schwarzen Stifte ein.", "Lass das mittlere Loch für die Achse frei."]
+        ["Insert both black pins.", "Leave the hole between the pins free for the axle."],
+        ["Sett inn begge de svarte pinnene.", "La hullet mellom pinnene være fritt til akselen."],
+        ["Вставьте оба чёрных штифта.", "Оставьте отверстие между штифтами свободным для оси."],
+        ["Stecke beide schwarzen Stifte ein.", "Lass das Loch zwischen den Stiften für die Achse frei."]
       ],
       "eye": [-1, -0.46, 0.9],
       "only": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35],
@@ -794,10 +794,10 @@
       "id": "join-drives",
       "refs": [],
       "text": [
-        ["Slide the grey axle into the empty red sleeve.", "Line up both blue pins.", "Press the motors together."],
-        ["Tre den grå akselen inn i den tomme røde hylsen.", "Rett inn begge de blå pinnene.", "Press motorene sammen."],
-        ["Вставьте серую ось в свободную красную муфту.", "Совместите оба синих штифта с отверстиями.", "Сдвиньте моторы вместе."],
-        ["Schiebe die graue Achse in die freie rote Hülse.", "Richte beide blauen Stifte aus.", "Drücke die Motoren zusammen."]
+        ["Slide the grey axle into the open end of the red sleeve.", "Line up both blue pins.", "Press the motors together."],
+        ["Tre den grå akselen inn i den åpne enden av den røde hylsen.", "Rett inn begge de blå pinnene.", "Press motorene sammen."],
+        ["Вставьте серую ось в открытый конец красной муфты.", "Совместите оба синих штифта с отверстиями.", "Сдвиньте моторы вместе."],
+        ["Schiebe die graue Achse in das offene Ende der roten Hülse.", "Richte beide blauen Stifte aus.", "Drücke die Motoren zusammen."]
       ],
       "eye": [-0.64, -1, -0.7],
       "join": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42],
@@ -1571,8 +1571,8 @@
       "refs": [],
       "text": [
         ["Connect the left motor to B with a 35 cm lead.", "Loop it above the tyre and outside the brace."],
-        ["Koble venstre motor til B med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor støtten."],
-        ["Подключите левый мотор к B кабелем 35 см.", "Проложите петлю над шиной снаружи стойки."],
+        ["Koble venstre motor til B med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
+        ["Подключите левый мотор к B кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
         ["Verbinde den linken Motor mit B über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
       ],
       "eye": [-1, -0.72, 0.85],
@@ -1592,8 +1592,8 @@
       "refs": [],
       "text": [
         ["Connect the right motor to C with a 35 cm lead.", "Loop it above the tyre and outside the brace."],
-        ["Koble høyre motor til C med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor støtten."],
-        ["Подключите правый мотор к C кабелем 35 см.", "Проложите петлю над шиной снаружи стойки."],
+        ["Koble høyre motor til C med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
+        ["Подключите правый мотор к C кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
         ["Verbinde den rechten Motor mit C über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
       ],
       "eye": [1, -0.72, 0.85],
