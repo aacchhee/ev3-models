@@ -30,8 +30,9 @@ class Examples(unittest.TestCase):
                     self.assertTrue(0 < len(run.data.rows) <= 100)
                 motor_mask = demo.lesson().motor_mask
                 if motor_mask:
-                    self.assertTrue(any(event[0] == "stop" and event[1] == 0 and event[3] == 0
-                                        and (event[2] & motor_mask) == motor_mask for event in run.events))
+                    # Endeavour explicitly brakes all four outputs before displaying a result.
+                    release = 15 if name == "endeavour" else motor_mask
+                    self.assertIn(("stop", 0, release, 0), run.events)
                     self.assertIn("Maximum driving time", run.steps[-1])
         connection.assert_not_called()
 
