@@ -250,7 +250,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 142 · [PDF page 21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=21)
 
-1. With power off, ease the fork up and down.
-2. Stop if anything catches.
+1. Switch off the EV3.
+2. Gently raise and lower the fork.
+3. Stop if anything catches.
 
 ![Motorised lift step 142](../../../../../../robots/driving-base/guide/142.webp)

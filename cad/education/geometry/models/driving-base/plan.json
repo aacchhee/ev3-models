@@ -268,10 +268,10 @@
       "id": "right-rail-pins",
       "refs": [7, 8, 9],
       "text": [
-        ["Push the two long blue pins in long end first."],
-        ["Skyv de to lange blå pinnene inn med den lange enden først."],
-        ["Вставьте два синих штифта длинным концом вперёд."],
-        ["Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein."]
+        ["Push the two long blue pins in long end first.", "Fit the black pin in the other marked hole."],
+        ["Skyv de to lange blå pinnene inn med den lange enden først.", "Sett den svarte pinnen i det andre merkede hullet."],
+        ["Вставьте два длинных синих штифта длинным концом вперёд.", "Вставьте чёрный штифт в другое отмеченное отверстие."],
+        ["Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein.", "Stecke den schwarzen Stift in das andere markierte Loch."]
       ],
       "eye": [1, -0.62, 0.7],
       "pull": [
@@ -302,10 +302,10 @@
       "id": "right-bearing-pins",
       "refs": [11, 12],
       "text": [
-        ["Leave the middle hole open for the axle."],
-        ["La det midterste hullet stå åpent til akselen."],
-        ["Оставьте среднее отверстие для оси."],
-        ["Lass das mittlere Loch für die Achse frei."]
+        ["Insert both black pins.", "Leave the middle hole open for the axle."],
+        ["Sett inn begge de svarte pinnene.", "La det midterste hullet stå åpent til akselen."],
+        ["Вставьте оба чёрных штифта.", "Оставьте среднее отверстие для оси."],
+        ["Stecke beide schwarzen Stifte ein.", "Lass das mittlere Loch für die Achse frei."]
       ],
       "eye": [1, -0.46, 0.9],
       "pull": [
@@ -576,10 +576,10 @@
       "id": "left-rail-pins",
       "refs": [32, 33, 34],
       "text": [
-        ["Push the two long blue pins in long end first."],
-        ["Skyv de to lange blå pinnene inn med den lange enden først."],
-        ["Вставьте два синих штифта длинным концом вперёд."],
-        ["Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein."]
+        ["Push the two long blue pins in long end first.", "Fit the black pin in the other marked hole."],
+        ["Skyv de to lange blå pinnene inn med den lange enden først.", "Sett den svarte pinnen i det andre merkede hullet."],
+        ["Вставьте два длинных синих штифта длинным концом вперёд.", "Вставьте чёрный штифт в другое отмеченное отверстие."],
+        ["Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein.", "Stecke den schwarzen Stift in das andere markierte Loch."]
       ],
       "eye": [-1, -0.62, 0.7],
       "only": [26, 27, 28, 31],
@@ -680,10 +680,10 @@
       "id": "left-bearing-pins",
       "refs": [36, 37],
       "text": [
-        ["Leave the middle hole open for the axle."],
-        ["La det midterste hullet stå åpent til akselen."],
-        ["Оставьте среднее отверстие для оси."],
-        ["Lass das mittlere Loch für die Achse frei."]
+        ["Insert both black pins.", "Leave the middle hole open for the axle."],
+        ["Sett inn begge de svarte pinnene.", "La det midterste hullet stå åpent til akselen."],
+        ["Вставьте оба чёрных штифта.", "Оставьте среднее отверстие для оси."],
+        ["Stecke beide schwarzen Stifte ein.", "Lass das mittlere Loch für die Achse frei."]
       ],
       "eye": [-1, -0.46, 0.9],
       "only": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35],
@@ -909,10 +909,10 @@
       "id": "driving-base-10",
       "refs": [48, 49, 50],
       "text": [
-        ["Build the caster separately.", "Leave two studs of both shafts showing."],
-        ["Bygg kulehjulet for seg.", "La begge stikke ut to moduler."],
-        ["Соберите опору отдельно.", "Оставьте снаружи по два деления."],
-        ["Baue die Kugelrolle separat.", "Lass beide Enden zwei Einheiten überstehen."]
+        ["Build the caster separately.", "Insert the grey axle and the long blue pin.", "Leave two studs of each sticking out."],
+        ["Bygg kulehjulet for seg.", "Sett inn den grå akselen og den lange blå pinnen.", "La begge stikke ut to moduler hver."],
+        ["Соберите опору отдельно.", "Вставьте серую ось и длинный синий штифт.", "Ось и штифт должны выступать на два деления каждый."],
+        ["Baue die Kugelrolle separat.", "Stecke die graue Achse und den langen blauen Stift ein.", "Lass beide jeweils zwei Einheiten überstehen."]
       ],
       "eye": [0.95, 0.45, -1],
       "only": [],
@@ -959,7 +959,7 @@
       "id": "caster-socket",
       "refs": [52],
       "text": [
-        ["Slide the cup onto both shafts.", "Its opening faces the floor."],
+        ["Slide the cup onto both ends.", "Its opening faces the floor."],
         ["Tre skålen på begge endene.", "Åpningen skal vende mot gulvet."],
         ["Наденьте чашку на оба конца.", "Направьте отверстие к полу."],
         ["Schiebe die Schale auf beide Enden.", "Die Öffnung zeigt zum Boden."]
@@ -1066,7 +1066,7 @@
         ["Press the blue ends down.", "Point the black pin away from the cup."],
         ["Trykk de blå endene ned.", "La den svarte pinnen peke bort fra skålen."],
         ["Прижмите синие концы.", "Чёрный штифт направьте от чашки."],
-        ["Drücke die blauen Enden hinein.", "Der schwarze Stift zeigt von der Schale weg."]
+        ["Drücke die blauen Enden nach unten.", "Der schwarze Stift zeigt von der Schale weg."]
       ],
       "eye": [-0.65, -1, 0.75],
       "only": [48, 49, 50, 51, 52, 53, 54],
@@ -1126,7 +1126,7 @@
         ["Press the blue ends down.", "Point the black pin away from the cup."],
         ["Trykk de blå endene ned.", "La den svarte pinnen peke bort fra skålen."],
         ["Прижмите синие концы.", "Чёрный штифт направьте от чашки."],
-        ["Drücke die blauen Enden hinein.", "Der schwarze Stift zeigt von der Schale weg."]
+        ["Drücke die blauen Enden nach unten.", "Der schwarze Stift zeigt von der Schale weg."]
       ],
       "eye": [0.65, -1, 0.75],
       "only": [48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58],
@@ -1305,10 +1305,10 @@
       "id": "driving-base-14",
       "refs": [74, 75, 76],
       "text": [
-        ["Start a separate white brace.", "Fit the blue cross end at the short tip."],
-        ["Begynn på en løs hvit støtte.", "Sett den blå kryssenden i den korte spissen."],
-        ["Подготовьте белую стойку отдельно.", "Вставьте синий крестовой конец в короткое плечо."],
-        ["Baue die weiße Strebe separat.", "Setze das blaue Kreuzende in die kurze Spitze."]
+        ["Start a separate white brace.", "Fit the blue cross end at the short tip.", "Insert the black pin in the other marked hole."],
+        ["Begynn på en løs hvit støtte.", "Sett den blå kryssenden i den korte spissen.", "Sett den svarte pinnen i det andre merkede hullet."],
+        ["Подготовьте белую стойку отдельно.", "Вставьте синий крестовой конец в короткое плечо.", "Вставьте чёрный штифт в другое отмеченное отверстие."],
+        ["Baue die weiße Strebe separat.", "Setze das blaue Kreuzende in die kurze Spitze.", "Stecke den schwarzen Stift in das andere markierte Loch."]
       ],
       "eye": [-1, -0.42, -0.65],
       "only": [],
@@ -1428,10 +1428,10 @@
       "id": "driving-base-15",
       "refs": [80, 81, 82],
       "text": [
-        ["Start a separate white brace.", "Fit the blue cross end at the short tip."],
-        ["Begynn på en løs hvit støtte.", "Sett den blå kryssenden i den korte spissen."],
-        ["Подготовьте белую стойку отдельно.", "Вставьте синий крестовой конец в короткое плечо."],
-        ["Baue die weiße Strebe separat.", "Setze das blaue Kreuzende in die kurze Spitze."]
+        ["Start a separate white brace.", "Fit the blue cross end at the short tip.", "Insert the black pin in the other marked hole."],
+        ["Begynn på en løs hvit støtte.", "Sett den blå kryssenden i den korte spissen.", "Sett den svarte pinnen i det andre merkede hullet."],
+        ["Подготовьте белую стойку отдельно.", "Вставьте синий крестовой конец в короткое плечо.", "Вставьте чёрный штифт в другое отмеченное отверстие."],
+        ["Baue die weiße Strebe separat.", "Setze das blaue Kreuzende in die kurze Spitze.", "Stecke den schwarzen Stift in das andere markierte Loch."]
       ],
       "eye": [1, -0.42, -0.65],
       "only": [],

@@ -38,7 +38,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 70 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=6)
 
-1. Run a 25 cm lead above the tyre to input 3.
+1. Plug the 25 cm lead into the colour sensor.
+2. Run it above the tyre.
+3. Plug the other end into input 3.
 
 ![Colour sensor down step 70](../../../../../../robots/driving-base/guide/70.webp)
 

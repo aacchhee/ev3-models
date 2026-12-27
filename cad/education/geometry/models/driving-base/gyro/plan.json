@@ -50,7 +50,7 @@
       "text": [
         ["Lay out one white bend for the rear mast."],
         ["Legg frem en hvit vinkelbjelke til masten bak."],
-        ["Подготовьте белую балку для задней стойки."],
+        ["Подготовьте белую угловую балку для задней стойки."],
         ["Lege einen weißen Winkelbalken für den hinteren Mast bereit."]
       ],
       "eye": [-0.8, -0.58, -1],
@@ -158,7 +158,7 @@
       "text": [
         ["Close the upper arm with the last white bend."],
         ["Lukk overarmen med den siste hvite vinkelbjelken."],
-        ["Закройте верхнюю часть последней белой балкой."],
+        ["Установите последнюю белую угловую балку, чтобы закрыть верхнее плечо."],
         ["Schließe den oberen Arm mit dem letzten weißen Winkelbalken."]
       ],
       "eye": [1, -0.57, 0.85],
@@ -283,10 +283,10 @@
       "id": "gyro-wire",
       "refs": [],
       "text": [
-        ["Plug the 50 cm lead into input 2.", "Loop spare cable high behind the mast, clear of the ball."],
-        ["Sett kabelen på 50 cm i inngang 2.", "Legg ekstra kabel høyt bak masten, unna kulen."],
-        ["Подключите кабель 50 см ко входу 2.", "Оставьте петлю высоко за стойкой, подальше от шарика."],
-        ["Stecke das 50 cm lange Kabel in Eingang 2.", "Lege die Schlaufe oben hinter den Mast, weg von der Kugel."]
+        ["Plug the 50 cm lead into the gyro sensor.", "Plug the other end into input 2.", "Loop spare cable high behind the mast, clear of the ball."],
+        ["Koble kabelen på 50 cm til gyrosensoren.", "Sett den andre enden i inngang 2.", "Legg ekstra kabel høyt bak masten, unna kulen."],
+        ["Подключите кабель длиной 50 см к гироскопу.", "Подключите другой конец ко входу 2.", "Оставьте петлю высоко за стойкой, подальше от шарика."],
+        ["Stecke das 50 cm lange Kabel in den Gyrosensor.", "Stecke das andere Ende in Eingang 2.", "Lege die Schlaufe oben hinter den Mast, weg von der Kugel."]
       ],
       "eye": [-0.67, -0.55, -1],
       "optional": 4,

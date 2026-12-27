@@ -38,7 +38,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 76 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=6)
 
-1. Run a 25 cm lead above the tyre to input 3.
+1. Plug the 25 cm lead into the colour sensor.
+2. Run it above the tyre.
+3. Plug the other end into input 3.
 
 ![Colour sensor forward step 76](../../../../../../robots/driving-base/guide/76.webp)
 

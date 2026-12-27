@@ -931,10 +931,10 @@
       "id": "medium-ready",
       "refs": [],
       "text": [
-        ["With power off, ease the fork up and down.", "Stop if anything catches."],
-        ["Slå av strømmen og løft og senk gaffelen forsiktig.", "Stopp hvis noe hekter seg."],
-        ["При выключенном питании осторожно поднимите и опустите вилку.", "Остановитесь при заедании."],
-        ["Hebe und senke die Gabel bei ausgeschaltetem Motor vorsichtig.", "Halte an, wenn etwas klemmt."]
+        ["Switch off the EV3.", "Gently raise and lower the fork.", "Stop if anything catches."],
+        ["Slå av EV3.", "Løft og senk gaffelen forsiktig.", "Stopp hvis noe hekter seg."],
+        ["Выключите EV3.", "Осторожно поднимите и опустите вилку.", "Остановитесь при заедании."],
+        ["Schalte den EV3 aus.", "Hebe und senke die Gabel vorsichtig.", "Halte an, wenn etwas klemmt."]
       ],
       "eye": [1, -0.57, 0.85],
       "optional": 6,

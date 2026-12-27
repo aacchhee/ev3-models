@@ -137,10 +137,10 @@
       "id": "touch-wire",
       "refs": [],
       "text": [
-        ["Run a 25 cm lead above the tyre to input 1."],
-        ["Før en 25 cm kabel over dekket til inngang 1."],
-        ["Проложите кабель 25 см над шиной ко входу 1."],
-        ["Führe ein 25 cm langes Kabel über den Reifen zu Eingang 1."]
+        ["Plug the 25 cm lead into the touch sensor.", "Run it above the tyre.", "Plug the other end into input 1."],
+        ["Koble kabelen på 25 cm til trykksensoren.", "Før den over dekket.", "Sett den andre enden i inngang 1."],
+        ["Подключите кабель длиной 25 см к датчику касания.", "Проложите его над шиной.", "Подключите другой конец ко входу 1."],
+        ["Stecke das 25 cm lange Kabel in den Berührungssensor.", "Führe es über den Reifen.", "Stecke das andere Ende in Eingang 1."]
       ],
       "eye": [-1, -0.68, -1],
       "optional": 3,

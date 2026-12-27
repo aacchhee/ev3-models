@@ -51,15 +51,16 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 103 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=7)
 
-1. Turn over.
-2. Route a 25 cm lead under the motors, clear of the ball.
+1. Plug the 25 cm lead into the ultrasonic sensor.
+2. Turn the model over.
+3. Run the cable under the motors, clear of the ball.
 
 ![Ultrasonic sensor step 103](../../../../../../robots/driving-base/guide/103.webp)
 
 ### 104 · [PDF page 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=8)
 
 1. Stand upright.
-2. Plug into input 4.
+2. Plug the other end into input 4.
 3. Keep the cable above the floor.
 
 ![Ultrasonic sensor step 104](../../../../../../robots/driving-base/guide/104.webp)

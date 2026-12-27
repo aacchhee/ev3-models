@@ -39,7 +39,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 82 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=6)
 
-1. Run a 25 cm lead above the tyre to input 1.
+1. Plug the 25 cm lead into the touch sensor.
+2. Run it above the tyre.
+3. Plug the other end into input 1.
 
 ![Touch sensor step 82](../../../../../../robots/driving-base/guide/82.webp)
 

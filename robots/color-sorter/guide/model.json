@@ -151,10 +151,10 @@
   },
   {
    "text": [
-    "Press the round end into the side hole.\nRaise the free arm.",
-    "Trykk den runde enden inn i sidehullet.\nLøft den frie armen.",
-    "Прижмите круглый конец к боковому отверстию.\nПоднимите свободное плечо.",
-    "Drücke das runde Ende in das Seitenloch.\nHebe den freien Arm an."
+    "Press the red and blue pins into the marked side holes.\nRaise the free arm.",
+    "Trykk den røde og den blå pinnen inn i de merkede sidehullene.\nLøft den frie armen.",
+    "Вставьте красный и синий штифты в отмеченные боковые отверстия.\nПоднимите свободное плечо.",
+    "Drücke den roten und den blauen Stift in die markierten Seitenlöcher.\nHebe den freien Arm an."
    ],
    "parts": "",
    "page": 5
@@ -181,10 +181,10 @@
   },
   {
    "text": [
-    "Press the round end into the side hole.\nRaise the free arm.",
-    "Trykk den runde enden inn i sidehullet.\nLøft den frie armen.",
-    "Прижмите круглый конец к боковому отверстию.\nПоднимите свободное плечо.",
-    "Drücke das runde Ende in das Seitenloch.\nHebe den freien Arm an."
+    "Press the red and blue pins into the marked side holes.\nRaise the free arm.",
+    "Trykk den røde og den blå pinnen inn i de merkede sidehullene.\nLøft den frie armen.",
+    "Вставьте красный и синий штифты в отмеченные боковые отверстия.\nПоднимите свободное плечо.",
+    "Drücke den roten und den blauen Stift in die markierten Seitenlöcher.\nHebe den freien Arm an."
    ],
    "parts": "",
    "page": 6
@@ -201,10 +201,10 @@
   },
   {
    "text": [
-    "Set the AA cover aside.\nClick the rechargeable pack under the EV3.",
-    "Legg AA-dekselet til side.\nKlikk den oppladbare batteripakken under EV3.",
-    "Отложите крышку для батареек AA.\nЗащёлкните аккумулятор под EV3.",
-    "Lege die AA-Abdeckung beiseite.\nRaste den Akku unter dem EV3 ein."
+    "Switch off the EV3.\nRemove the cover and any AA batteries.\nClick the rechargeable pack under the EV3.",
+    "Slå av EV3.\nTa av dekselet og ta ut eventuelle AA-batterier.\nKlikk den oppladbare batteripakken under EV3.",
+    "Выключите EV3.\nСнимите крышку и выньте батарейки AA, если они есть.\nЗащёлкните аккумулятор под EV3.",
+    "Schalte den EV3 aus.\nNimm die Abdeckung ab und entferne alle eingesetzten AA-Batterien.\nRaste den Akku unter dem EV3 ein."
    ],
    "parts": "95646c01-15:1",
    "page": 8
@@ -361,10 +361,10 @@
   },
   {
    "text": [
-    "Run the 25 cm cable from 3 below the lens.\nLeave the top clear.",
-    "Før kabelen på 25 cm fra 3 under linsen.\nHold toppen fri.",
-    "Проведите кабель 25 см от порта 3 под линзой.\nОставьте верх открытым.",
-    "Führe das 25-cm-Kabel von 3 unter die Linse.\nHalte die Oberseite frei."
+    "Run the 25 cm cable from 3 below the lens.\nPlug the free end into the colour sensor.\nLeave the top clear.",
+    "Før kabelen på 25 cm fra 3 under linsen.\nKoble den frie enden til fargesensoren.\nHold toppen fri.",
+    "Проведите кабель 25 см от порта 3 под линзой.\nПодключите свободный конец к датчику цвета.\nОставьте верх открытым.",
+    "Führe das 25-cm-Kabel von 3 unter die Linse.\nStecke das freie Ende in den Farbsensor.\nHalte die Oberseite frei."
    ],
    "parts": "",
    "page": 16
@@ -451,10 +451,10 @@
   },
   {
    "text": [
-    "Insert the large gear end into the second hole from the inner end.",
-    "Før enden med det store tannhjulet inn i det andre hullet fra innsiden.",
-    "Вставьте конец у большой шестерни во второе отверстие с внутреннего края.",
-    "Stecke das Ende am großen Zahnrad von innen ins zweite Loch."
+    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.",
+    "Tell fra den innerste enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.",
+    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.",
+    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch."
    ],
    "parts": "",
    "page": 23
@@ -643,7 +643,7 @@
    "text": [
     "Fit the black T over the pins and shaft.\nAdd a bush without squeezing the wheel.",
     "Tre den svarte T-en på pinnene og akselen.\nSett på foringen uten å klemme hjulet.",
-    "Наденьте чёрную Т-образную балку на штифты и ось.\nВтулка не должна зажимать колесо.",
+    "Наденьте чёрную Т-образную балку на штифты и ось.\nНаденьте втулку, не зажимая колесо.",
     "Stecke das schwarze T auf Stifte und Achse.\nSetze die Buchse auf, ohne das Rad einzuklemmen."
    ],
    "parts": "60484-0:1 3713-71:1",
@@ -671,10 +671,10 @@
   },
   {
    "text": [
-    "Fit the short blue cross end into the tip.\nLeave its round end on the same side as the long blue stub.",
-    "Sett den korte blå kryssenden i spissen.\nLa rundenden peke samme vei som tappen på den lange blå pinnen.",
-    "Вставьте короткий синий крест в край.\nКруглый конец направьте туда же, куда выступает длинный синий штифт.",
-    "Setze das kurze blaue Kreuzende in die Spitze.\nDas runde Ende zeigt zur gleichen Seite wie der lange blaue Stift."
+    "Centre the long blue pin in the marked hole near the bend.\nPush the black pin into the other marked round hole.\nFrom the opposite side, insert the short blue pin cross end first.",
+    "Sentrer den lange blå pinnen i det merkede hullet ved svingen.\nTrykk den svarte pinnen inn i det andre merkede runde hullet.\nSett inn den korte blå pinnen fra motsatt side med kryssenden først.",
+    "Вставьте длинный синий штифт в отмеченное отверстие у сгиба и выровняйте концы.\nВставьте чёрный штифт в другое отмеченное круглое отверстие.\nС противоположной стороны вставьте короткий синий штифт крестовым концом вперёд.",
+    "Setze den langen blauen Stift mittig ins markierte Loch am Knick.\nStecke den schwarzen Stift ins andere markierte runde Loch.\nStecke den kurzen blauen Stift von der Gegenseite mit dem Kreuzende voran ein."
    ],
    "parts": "6629-0:1 43093-1:1 2780-0:1 6558-1:1",
    "page": 35
@@ -881,10 +881,10 @@
   },
   {
    "text": [
-    "Insert the large gear end into the second hole from the inner end.",
-    "Før enden med det store tannhjulet inn i det andre hullet fra innsiden.",
-    "Вставьте конец у большой шестерни во второе отверстие с внутреннего края.",
-    "Stecke das Ende am großen Zahnrad von innen ins zweite Loch."
+    "Count from the inner end of the rail.\nInsert the end with the large gear into the second hole.",
+    "Tell fra den innerste enden av skinnen.\nFør enden med det store tannhjulet inn i det andre hullet.",
+    "Считайте от внутреннего конца направляющей.\nВставьте конец оси с большой шестернёй во второе отверстие.",
+    "Zähle vom inneren Ende der Schiene.\nStecke das Ende mit dem großen Zahnrad ins zweite Loch."
    ],
    "parts": "",
    "page": 47
@@ -944,7 +944,7 @@
     "Slide both axles through the rail.\nKeep the black blocks outside.\nFit the red sleeve onto the stop axle.",
     "Tre begge akslene gjennom skinnen.\nHold de svarte klossene på utsiden.\nSett den røde hylsen på stoppakselen.",
     "Наденьте направляющую на обе оси.\nЧёрные блоки остаются снаружи.\nНаденьте красную муфту на ось с упором.",
-    "Schiebe beide Achsen durch die Schiene.\nDie schwarzen Verbinder bleiben außen.\nSetze die rote Hülse auf die Achse."
+    "Schiebe beide Achsen durch die Schiene.\nDie schwarzen Verbinder bleiben außen.\nSetze die rote Hülse auf die Achse mit Anschlag."
    ],
    "parts": "59443-4:1",
    "page": 49
@@ -991,10 +991,10 @@
   },
   {
    "text": [
-    "Slide the axle through both tips.\nLeave one stud for the white tooth.",
-    "Tre akselen gjennom begge spisser.\nLa én lengde stå igjen til den hvite tannen.",
-    "Пропустите ось через обе стойки.\nОставьте один модуль для белого зуба.",
-    "Schiebe die Achse durch beide Spitzen.\nLasse eine Noppe für den weißen Zahn frei."
+    "Slide the axle through both tips.\nLeave one stud sticking out.\nPush the white tooth onto that end.",
+    "Tre akselen gjennom begge spisser.\nLa én modul stikke ut.\nTrykk den hvite tannen på denne enden.",
+    "Пропустите ось через обе стойки.\nОставьте снаружи один модуль оси.\nНаденьте белый зуб на этот конец.",
+    "Schiebe die Achse durch beide Spitzen.\nLass eine Noppe überstehen.\nDrücke den weißen Zahn auf dieses Ende."
    ],
    "parts": "3737-0:1 41669-15:1",
    "page": 52
@@ -1161,10 +1161,10 @@
   },
   {
    "text": [
-    "Count holes 3 and 6 from the back of each foot.\nGo through the long frame too.\nClose with the second strip.",
-    "Tell hull 3 og 6 bakfra på hver fot.\nGå også gjennom den lange rammen.\nLukk med den andre listen.",
-    "Отсчитайте отверстия 3 и 6 от заднего края ножек.\nПроведите ось и через длинную рамку.\nЗакрепите второй планкой.",
-    "Zähle von hinten Loch 3 und 6 an jedem Fuß.\nFühre die Achse auch durch den langen Rahmen.\nSetze den zweiten Streifen auf."
+    "Count holes 3 and 6 from the back of each foot.\nPass both axles through the long frame too.\nClose with the second strip.",
+    "Tell hull 3 og 6 bakfra på hver fot.\nFør begge akslene gjennom den lange rammen også.\nLukk med den andre listen.",
+    "Отсчитайте отверстия 3 и 6 от заднего края ножек.\nПроведите обе оси и через длинную рамку.\nЗакрепите второй планкой.",
+    "Zähle von hinten Loch 3 und 6 an jedem Fuß.\nFühre beide Achsen auch durch den langen Rahmen.\nSetze den zweiten Streifen auf."
    ],
    "parts": "32449-0:1",
    "page": 60
@@ -1861,10 +1861,10 @@
   },
   {
    "text": [
-    "Fit the red block on pin 5 and the grey block on pin 10.",
-    "Sett den røde klossen på pinne 5 og den grå på pinne 10.",
-    "Закрепите красный блок у отверстия 5, серый у отверстия 10.",
-    "Setze den roten Verbinder an Loch 5 und den grauen an Loch 10."
+    "Fit the red block onto the pin in hole 5.\nFit the grey block onto the pin in hole 10.",
+    "Sett den røde klossen på pinnen i hull 5.\nSett den grå klossen på pinnen i hull 10.",
+    "Наденьте красный блок на штифт в отверстии 5.\nНаденьте серый блок на штифт в отверстии 10.",
+    "Stecke den roten Verbinder auf den Stift in Loch 5.\nStecke den grauen Verbinder auf den Stift in Loch 10."
    ],
    "parts": "44809-4:1 6536-71:1",
    "page": 97
@@ -1911,10 +1911,10 @@
   },
   {
    "text": [
-    "Fit the red block on pin 5 and the grey block on pin 10.",
-    "Sett den røde klossen på pinne 5 og den grå på pinne 10.",
-    "Закрепите красный блок у отверстия 5, серый у отверстия 10.",
-    "Setze den roten Verbinder an Loch 5 und den grauen an Loch 10."
+    "Fit the red block onto the pin in hole 5.\nFit the grey block onto the pin in hole 10.",
+    "Sett den røde klossen på pinnen i hull 5.\nSett den grå klossen på pinnen i hull 10.",
+    "Наденьте красный блок на штифт в отверстии 5.\nНаденьте серый блок на штифт в отверстии 10.",
+    "Stecke den roten Verbinder auf den Stift in Loch 5.\nStecke den grauen Verbinder auf den Stift in Loch 10."
    ],
    "parts": "44809-4:1 6536-71:1",
    "page": 99
@@ -2331,10 +2331,10 @@
   },
   {
    "text": [
-    "Mark the outlet at the click and measure away from the switch.\nCentre the cups at 6, 54, 102 and 150 mm.\nUse blue, green, yellow and red in that order.",
-    "Merk utløpet ved klikket og mål bort fra bryteren.\nSett koppene med sentrum ved 6, 54, 102 og 150 mm.\nBruk blå, grønn, gul og rød i denne rekkefølgen.",
-    "Отметьте выход в момент щелчка и отмеряйте от кнопки.\nПоставьте чашки с центрами на 6, 54, 102 и 150 мм.\nПорядок цветов — синий, зелёный, жёлтый и красный.",
-    "Markiere den Auslass beim Klicken und miss vom Taster weg.\nStelle die Schalen mittig bei 6, 54, 102 und 150 mm auf.\nDie Reihenfolge ist Blau, Grün, Gelb und Rot."
+    "Mark the outlet position at the click.\nMeasure from this mark away from the switch.\nCentre the cups at 6 mm (blue), 54 mm (green), 102 mm (yellow) and 150 mm (red).",
+    "Merk av hvor utløpet er ved klikket.\nMål fra dette merket i retning bort fra bryteren.\nSett koppene med midten ved 6 mm (blå), 54 mm (grønn), 102 mm (gul) og 150 mm (rød).",
+    "Отметьте положение выхода при щелчке.\nОтмеряйте от этой отметки в сторону от кнопки.\nПоставьте чашки центрами на отметки 6 мм (синий), 54 мм (зелёный), 102 мм (жёлтый) и 150 мм (красный).",
+    "Markiere beim Klicken die Position des Auslasses.\nMiss von dieser Markierung aus vom Taster weg.\nStelle die Schalen mittig bei 6 mm (Blau), 54 mm (Grün), 102 mm (Gelb) und 150 mm (Rot) auf."
    ],
    "parts": "",
    "page": 114
@@ -2351,20 +2351,20 @@
   },
   {
    "text": [
-    "Hold the solid yellow face just above the lens with fingers clear.\nCheck for the matching colour before loading.\nSet aside any sample the sensor cannot identify.",
-    "Hold den glatte gule siden rett over linsen uten fingre i veien.\nSjekk at fargen stemmer før du legger prøven i rennen.\nLegg ukjente prøver til side.",
-    "Держите гладкую жёлтую сторону над линзой, не закрывая её пальцами.\nПеред загрузкой проверьте совпадение цвета.\nОтложите нераспознанные образцы.",
-    "Halte die geschlossene gelbe Seite knapp über die Linse und die Finger fern.\nPrüfe vor dem Einlegen, ob die Farbe stimmt.\nLege unbekannte Proben beiseite."
+    "Switch on the EV3 with both motors off.\nHold the solid yellow face just above the lens with fingers clear.\nKeep only samples whose colour matches the reading on input 3.",
+    "Slå på EV3 med begge motorene av.\nHold den glatte gule siden rett over linsen uten fingre i veien.\nBruk bare prøver med samme farge som vises for inngang 3.",
+    "Включите EV3 при выключенных моторах.\nДержите гладкую жёлтую сторону над линзой, не закрывая её пальцами.\nИспользуйте образец, только если его цвет совпадает с показанием на входе 3.",
+    "Schalte den EV3 ein und lasse beide Motoren aus.\nHalte die geschlossene gelbe Seite knapp über die Linse und die Finger fern.\nNimm nur Proben, deren Farbe mit der Anzeige für Eingang 3 übereinstimmt."
    ],
    "parts": "",
    "page": 115
   },
   {
    "text": [
-    "Lay just that sample flat across the top between the red rails.\nLet it slide to the gate.",
-    "Legg bare denne prøven flatt på tvers øverst mellom de røde skinnene.\nLa den gli ned til sperren.",
-    "Положите только этот образец плашмя поперёк вверху между красными направляющими.\nДайте ему соскользнуть к затвору.",
-    "Lege nur diese Probe oben flach quer zwischen die roten Schienen.\nLasse sie zum Schieber rutschen."
+    "Switch off the EV3 before loading.\nLay just that sample flat across the top between the red rails.\nLet it slide to the gate.",
+    "Slå av EV3 før du legger i prøven.\nLegg bare denne prøven flatt på tvers øverst mellom de røde skinnene.\nLa den gli ned til sperren.",
+    "Перед загрузкой выключите EV3.\nПоложите только этот образец плашмя поперёк вверху между красными направляющими.\nДайте ему соскользнуть к задвижке.",
+    "Schalte den EV3 vor dem Einlegen aus.\nLege nur diese Probe oben flach quer zwischen die roten Schienen.\nLasse sie zum Schieber rutschen."
    ],
    "parts": "",
    "page": 115
@@ -2373,7 +2373,7 @@
    "text": [
     "Power off and turn the black arm of A up 180° past the yellow bushes.\nReverse 180° and check the gate drops freely.\nStop on resistance.",
     "Slå av og vri den svarte armen på A 180° opp forbi de gule bøssingene.\nDrei 180° tilbake og sjekk at sperren faller fritt.\nStopp ved motstand.",
-    "Без питания поверните чёрный рычаг A через сторону жёлтых втулок вверх на 180°.\nПоверните назад на 180° и проверьте свободный ход затвора.\nПри сопротивлении остановитесь.",
+    "Без питания поверните чёрный рычаг A через сторону жёлтых втулок вверх на 180°.\nПоверните назад на 180° и проверьте, что задвижка свободно опускается.\nПри сопротивлении остановитесь.",
     "Drehe den schwarzen Arm an A stromlos über die Seite mit den gelben Buchsen um 180° nach oben.\nDrehe 180° zurück und prüfe den freien Fall des Schiebers.\nHalte bei Widerstand an."
    ],
    "parts": "",

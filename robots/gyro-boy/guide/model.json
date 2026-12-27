@@ -486,10 +486,10 @@
   },
   {
    "text": [
-    "Slide the discs onto the axle, pins out.",
-    "Skyv skivene på akslingen med pinnene ut.",
-    "Наденьте диски на ось, штифтами наружу.",
-    "Schiebe die Scheiben mit den Stiften nach außen auf die Achse."
+    "Slide the discs onto the axle with the pins towards the motor.",
+    "Skyv skivene på akslingen med pinnene mot motoren.",
+    "Наденьте диски на ось штифтами к мотору.",
+    "Schiebe die Scheiben mit den Stiften zum Motor auf die Achse."
    ],
    "parts": "",
    "page": 26
@@ -648,10 +648,10 @@
   },
   {
    "text": [
-    "Slide the discs onto the axle, pins out.",
-    "Skyv skivene på akslingen med pinnene ut.",
-    "Наденьте диски на ось, штифтами наружу.",
-    "Schiebe die Scheiben mit den Stiften nach außen auf die Achse."
+    "Slide the discs onto the axle with the pins towards the motor.",
+    "Skyv skivene på akslingen med pinnene mot motoren.",
+    "Наденьте диски на ось штифтами к мотору.",
+    "Schiebe die Scheiben mit den Stiften zum Motor auf die Achse."
    ],
    "parts": "",
    "page": 36
@@ -722,8 +722,8 @@
    "text": [
     "Fit red pins in the outer holes and a black pin in the middle.\nKeep the red collars facing you.",
     "Sett røde pinner i ytterhullene og en svart i midten.\nLa de røde kragene vende mot deg.",
-    "Вставьте красные штифты по краям, чёрный в середину.\nКрасные втулки обращены к вам.",
-    "Stecke rote Stifte außen und einen schwarzen in die Mitte.\nDie roten Buchsen zeigen zu dir."
+    "Вставьте красные штифты по краям, чёрный в середину.\nБуртики красных штифтов обращены к вам.",
+    "Stecke rote Stifte außen und einen schwarzen in die Mitte.\nDie Kragen der roten Stifte zeigen zu dir."
    ],
    "parts": "2780-0:1 32054-4:2",
    "page": 42
@@ -784,8 +784,8 @@
    "text": [
     "Fit red pins in the outer holes and a black pin in the middle.\nKeep the red collars facing you.",
     "Sett røde pinner i ytterhullene og en svart i midten.\nLa de røde kragene vende mot deg.",
-    "Вставьте красные штифты по краям, чёрный в середину.\nКрасные втулки обращены к вам.",
-    "Stecke rote Stifte außen und einen schwarzen in die Mitte.\nDie roten Buchsen zeigen zu dir."
+    "Вставьте красные штифты по краям, чёрный в середину.\nБуртики красных штифтов обращены к вам.",
+    "Stecke rote Stifte außen und einen schwarzen in die Mitte.\nDie Kragen der roten Stifte zeigen zu dir."
    ],
    "parts": "2780-0:1 32054-4:2",
    "page": 44
@@ -823,10 +823,10 @@
   },
   {
    "text": [
-    "Push the cross ends into the four red collars.",
-    "Skyv kryssendene inn i de fire røde kragene.",
-    "Вставьте крестообразные концы в четыре красные втулки.",
-    "Stecke die Kreuzenden in die vier roten Buchsen."
+    "Push the cross ends into the collars of the four red pins.",
+    "Skyv kryssendene inn i kragene på de fire røde pinnene.",
+    "Вставьте крестообразные концы в отверстия четырёх красных штифтов со стороны буртиков.",
+    "Stecke die Kreuzenden in die Kragen der vier roten Stifte."
    ],
    "parts": "43093-1:4",
    "page": 46
@@ -1055,8 +1055,8 @@
   },
   {
    "text": [
-    "Push the red sleeve onto the black axle.\nInsert the free end through both beams.",
-    "Skyv den røde hylsen halvveis inn på den svarte akslingen.\nTre den frie enden gjennom begge bjelkene.",
+    "Push the black axle into the red sleeve up to the centre stop.\nInsert the free end through both beams.",
+    "Skyv den svarte akslingen inn i den røde hylsen til den stopper.\nTre den frie enden gjennom begge bjelkene.",
     "Наденьте красную муфту до упора на чёрную ось.\nВставьте свободный конец в обе балки.",
     "Schiebe die rote Hülse bis zum Anschlag auf die schwarze Achse.\nFühre das freie Ende durch beide Balken."
    ],
@@ -1096,8 +1096,8 @@
   },
   {
    "text": [
-    "Push the red sleeve onto the black axle.\nInsert the free end through both beams.",
-    "Skyv den røde hylsen halvveis inn på den svarte akslingen.\nTre den frie enden gjennom begge bjelkene.",
+    "Push the black axle into the red sleeve up to the centre stop.\nInsert the free end through both beams.",
+    "Skyv den svarte akslingen inn i den røde hylsen til den stopper.\nTre den frie enden gjennom begge bjelkene.",
     "Наденьте красную муфту до упора на чёрную ось.\nВставьте свободный конец в обе балки.",
     "Schiebe die rote Hülse bis zum Anschlag auf die schwarze Achse.\nFühre das freie Ende durch beide Balken."
    ],
@@ -1218,10 +1218,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm cable into this large motor for port A.",
-    "Koble en 25 cm kabel til denne store motoren for port A.",
-    "Подключите к этому большому мотору кабель 25 см для порта A.",
-    "Stecke ein 25 cm langes Kabel für Anschluss A in diesen großen Motor."
+    "Plug a 25 cm cable into the right large motor for port A.",
+    "Koble en 25 cm kabel til den høyre store motoren for port A.",
+    "Подключите к правому большому мотору кабель 25 см для порта A.",
+    "Stecke ein 25 cm langes Kabel für Anschluss A in den rechten großen Motor."
    ],
    "parts": "",
    "page": 70
@@ -1258,20 +1258,20 @@
   },
   {
    "text": [
-    "Push a red collar onto each end of the short axle.",
-    "Trykk en rød krage på hver ende av den korte akslingen.",
-    "Наденьте красные втулки на концы короткой оси.",
-    "Drücke eine rote Buchse auf jedes Ende der kurzen Achse."
+    "Fit a red pin on each end of the short axle, collar first.",
+    "Tre en rød pinne på hver ende av den korte akslingen med kragen først.",
+    "Наденьте на концы короткой оси красные штифты буртиками внутрь.",
+    "Stecke je einen roten Stift mit dem Kragen voran auf jedes Ende der kurzen Achse."
    ],
    "parts": "4519-71:1 32054-4:2",
    "page": 72
   },
   {
    "text": [
-    "Push a red collar onto each end of the short axle.",
-    "Trykk en rød krage på hver ende av den korte akslingen.",
-    "Наденьте красные втулки на концы короткой оси.",
-    "Drücke eine rote Buchse auf jedes Ende der kurzen Achse."
+    "Fit a red pin on each end of the short axle, collar first.",
+    "Tre en rød pinne på hver ende av den korte akslingen med kragen først.",
+    "Наденьте на концы короткой оси красные штифты буртиками внутрь.",
+    "Stecke je einen roten Stift mit dem Kragen voran auf jedes Ende der kurzen Achse."
    ],
    "parts": "4519-71:1 32054-4:2",
    "page": 72
@@ -1329,10 +1329,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm cable into this large motor for port D.",
-    "Koble en 25 cm kabel til denne store motoren for port D.",
-    "Подключите к этому большому мотору кабель 25 см для порта D.",
-    "Stecke ein 25 cm langes Kabel für Anschluss D in diesen großen Motor."
+    "Plug a 25 cm cable into the left large motor for port D.",
+    "Koble en 25 cm kabel til den venstre store motoren for port D.",
+    "Подключите к левому большому мотору кабель 25 см для порта D.",
+    "Stecke ein 25 cm langes Kabel für Anschluss D in den linken großen Motor."
    ],
    "parts": "",
    "page": 74
@@ -1682,8 +1682,8 @@
   },
   {
    "text": [
-    "Use two pins on the grey block.\nKeep the opposite pair free for the white beam.",
-    "Bruk to pinner på den grå klossen.\nLa det motsatte paret være ledig til den hvite bjelken.",
+    "Press the tread link onto two pins of the grey block.\nKeep the opposite pair free for the white beam.",
+    "Trykk belteleddet på to pinner på den grå klossen.\nLa det motsatte paret være ledig til den hvite bjelken.",
     "Наденьте звено на два штифта серого блока.\nС противоположной стороны оставьте два штифта для белой балки.",
     "Stecke das Kettenglied auf zwei Stifte am grauen Block.\nLass das gegenüberliegende Paar für den weißen Balken frei."
    ],
@@ -1946,8 +1946,8 @@
   },
   {
    "text": [
-    "Use two pins on the grey block.\nKeep the opposite pair free for the white beam.",
-    "Bruk to pinner på den grå klossen.\nLa det motsatte paret være ledig til den hvite bjelken.",
+    "Press the tread link onto two pins of the grey block.\nKeep the opposite pair free for the white beam.",
+    "Trykk belteleddet på to pinner på den grå klossen.\nLa det motsatte paret være ledig til den hvite bjelken.",
     "Наденьте звено на два штифта серого блока.\nС противоположной стороны оставьте два штифта для белой балки.",
     "Stecke das Kettenglied auf zwei Stifte am grauen Block.\nLass das gegenüberliegende Paar für den weißen Balken frei."
    ],
@@ -2028,7 +2028,7 @@
   {
    "text": [
     "Connect the medium motor to C with the 50 cm lead.\nKeep the loop above the rear guard and clear of the touch button.\nTuck excess cable behind the EV3, away from both wheels.",
-    "Koble den mellomstore motoren til C med kabelen på 50 cm.\nHold løkken over vernet og unna trykknappen.\nLegg overflødig kabel bak EV3 og unna begge hjulene.",
+    "Koble den mellomstore motoren til C med kabelen på 50 cm.\nHold løkken over det bakre vernet og unna trykknappen.\nLegg overflødig kabel bak EV3 og unna begge hjulene.",
     "Подключите средний мотор к C кабелем 50 см.\nОставьте петлю над задней защитой подальше от кнопки.\nУложите лишний кабель за EV3 подальше от обоих колёс.",
     "Verbinde den mittleren Motor über das 50 cm lange Kabel mit C.\nHalte die Schlaufe über dem hinteren Bügel und vom Taster fern.\nLege das übrige Kabel hinter den EV3, fern von beiden Rädern."
    ],

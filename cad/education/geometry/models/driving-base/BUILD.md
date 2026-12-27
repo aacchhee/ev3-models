@@ -73,6 +73,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 6 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=5)
 
 1. Push the two long blue pins in long end first.
+2. Fit the black pin in the other marked hole.
 
 ![Robot Educator step 6](../../../../../robots/driving-base/guide/6.webp)
 
@@ -85,7 +86,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 8 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=6)
 
-1. Leave the middle hole open for the axle.
+1. Insert both black pins.
+2. Leave the middle hole open for the axle.
 
 ![Robot Educator step 8](../../../../../robots/driving-base/guide/8.webp)
 
@@ -170,6 +172,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 21 · [PDF page 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=16)
 
 1. Push the two long blue pins in long end first.
+2. Fit the black pin in the other marked hole.
 
 ![Robot Educator step 21](../../../../../robots/driving-base/guide/21.webp)
 
@@ -195,7 +198,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 25 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=18)
 
-1. Leave the middle hole open for the axle.
+1. Insert both black pins.
+2. Leave the middle hole open for the axle.
 
 ![Robot Educator step 25](../../../../../robots/driving-base/guide/25.webp)
 
@@ -256,7 +260,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 34 · [PDF page 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=25)
 
 1. Build the caster separately.
-2. Leave two studs of both shafts showing.
+2. Insert the grey axle and the long blue pin.
+3. Leave two studs of each sticking out.
 
 ![Robot Educator step 34](../../../../../robots/driving-base/guide/34.webp)
 
@@ -268,7 +273,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 36 · [PDF page 27](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=27)
 
-1. Slide the cup onto both shafts.
+1. Slide the cup onto both ends.
 2. Its opening faces the floor.
 
 ![Robot Educator step 36](../../../../../robots/driving-base/guide/36.webp)
@@ -382,6 +387,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Start a separate white brace.
 2. Fit the blue cross end at the short tip.
+3. Insert the black pin in the other marked hole.
 
 ![Robot Educator step 53](../../../../../robots/driving-base/guide/53.webp)
 
@@ -417,6 +423,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Start a separate white brace.
 2. Fit the blue cross end at the short tip.
+3. Insert the black pin in the other marked hole.
 
 ![Robot Educator step 58](../../../../../robots/driving-base/guide/58.webp)
 

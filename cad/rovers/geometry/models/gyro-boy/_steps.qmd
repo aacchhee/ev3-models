@@ -2126,7 +2126,7 @@
 
 ## 47 · Drive wheels
 
-1. Slide the discs onto the axle, pins out.
+1. Slide the discs onto the axle with the pins towards the motor.
 
 :::
 
@@ -2134,7 +2134,7 @@
 
 ## 47 · Drivhjul
 
-1. Skyv skivene på akslingen med pinnene ut.
+1. Skyv skivene på akslingen med pinnene mot motoren.
 
 :::
 
@@ -2142,7 +2142,7 @@
 
 ## 47 · Ведущие колёса
 
-1. Наденьте диски на ось, штифтами наружу.
+1. Наденьте диски на ось штифтами к мотору.
 
 :::
 
@@ -2150,7 +2150,7 @@
 
 ## 47 · Antriebsräder
 
-1. Schiebe die Scheiben mit den Stiften nach außen auf die Achse.
+1. Schiebe die Scheiben mit den Stiften zum Motor auf die Achse.
 
 :::
 
@@ -2874,7 +2874,7 @@
 
 ## 63 · Drive wheels
 
-1. Slide the discs onto the axle, pins out.
+1. Slide the discs onto the axle with the pins towards the motor.
 
 :::
 
@@ -2882,7 +2882,7 @@
 
 ## 63 · Drivhjul
 
-1. Skyv skivene på akslingen med pinnene ut.
+1. Skyv skivene på akslingen med pinnene mot motoren.
 
 :::
 
@@ -2890,7 +2890,7 @@
 
 ## 63 · Ведущие колёса
 
-1. Наденьте диски на ось, штифтами наружу.
+1. Наденьте диски на ось штифтами к мотору.
 
 :::
 
@@ -2898,7 +2898,7 @@
 
 ## 63 · Antriebsräder
 
-1. Schiebe die Scheiben mit den Stiften nach außen auf die Achse.
+1. Schiebe die Scheiben mit den Stiften zum Motor auf die Achse.
 
 :::
 
@@ -3229,7 +3229,7 @@
 ## 70 · Гироскоп и задний мотор
 
 1. Вставьте красные штифты по краям, чёрный в середину.
-2. Красные втулки обращены к вам.
+2. Буртики красных штифтов обращены к вам.
 
 :::
 
@@ -3238,7 +3238,7 @@
 ## 70 · Gyrosensor und hinterer Motor
 
 1. Stecke rote Stifte außen und einen schwarzen in die Mitte.
-2. Die roten Buchsen zeigen zu dir.
+2. Die Kragen der roten Stifte zeigen zu dir.
 
 :::
 
@@ -3517,7 +3517,7 @@
 ## 76 · Гироскоп и задний мотор
 
 1. Вставьте красные штифты по краям, чёрный в середину.
-2. Красные втулки обращены к вам.
+2. Буртики красных штифтов обращены к вам.
 
 :::
 
@@ -3526,7 +3526,7 @@
 ## 76 · Gyrosensor und hinterer Motor
 
 1. Stecke rote Stifte außen und einen schwarzen in die Mitte.
-2. Die roten Buchsen zeigen zu dir.
+2. Die Kragen der roten Stifte zeigen zu dir.
 
 :::
 
@@ -3692,7 +3692,7 @@
 
 ## 80 · Gyro and rear motor
 
-1. Push the cross ends into the four red collars.
+1. Push the cross ends into the collars of the four red pins.
 
 :::
 
@@ -3700,7 +3700,7 @@
 
 ## 80 · Gyro og bakre motor
 
-1. Skyv kryssendene inn i de fire røde kragene.
+1. Skyv kryssendene inn i kragene på de fire røde pinnene.
 
 :::
 
@@ -3708,7 +3708,7 @@
 
 ## 80 · Гироскоп и задний мотор
 
-1. Вставьте крестообразные концы в четыре красные втулки.
+1. Вставьте крестообразные концы в отверстия четырёх красных штифтов со стороны буртиков.
 
 :::
 
@@ -3716,7 +3716,7 @@
 
 ## 80 · Gyrosensor und hinterer Motor
 
-1. Stecke die Kreuzenden in die vier roten Buchsen.
+1. Stecke die Kreuzenden in die Kragen der vier roten Stifte.
 
 :::
 
@@ -4756,7 +4756,7 @@
 
 ## 103 · Gyro and rear motor
 
-1. Push the red sleeve onto the black axle.
+1. Push the black axle into the red sleeve up to the centre stop.
 2. Insert the free end through both beams.
 
 :::
@@ -4765,7 +4765,7 @@
 
 ## 103 · Gyro og bakre motor
 
-1. Skyv den røde hylsen halvveis inn på den svarte akslingen.
+1. Skyv den svarte akslingen inn i den røde hylsen til den stopper.
 2. Tre den frie enden gjennom begge bjelkene.
 
 :::
@@ -4946,7 +4946,7 @@
 
 ## 107 · Gyro and rear motor
 
-1. Push the red sleeve onto the black axle.
+1. Push the black axle into the red sleeve up to the centre stop.
 2. Insert the free end through both beams.
 
 :::
@@ -4955,7 +4955,7 @@
 
 ## 107 · Gyro og bakre motor
 
-1. Skyv den røde hylsen halvveis inn på den svarte akslingen.
+1. Skyv den svarte akslingen inn i den røde hylsen til den stopper.
 2. Tre den frie enden gjennom begge bjelkene.
 
 :::
@@ -5522,7 +5522,7 @@
 
 ## 119 · Tilted EV3 brick
 
-1. Plug a 25 cm cable into this large motor for port A.
+1. Plug a 25 cm cable into the right large motor for port A.
 
 :::
 
@@ -5530,7 +5530,7 @@
 
 ## 119 · Skrå EV3-kloss
 
-1. Koble en 25 cm kabel til denne store motoren for port A.
+1. Koble en 25 cm kabel til den høyre store motoren for port A.
 
 :::
 
@@ -5538,7 +5538,7 @@
 
 ## 119 · Наклонный блок EV3
 
-1. Подключите к этому большому мотору кабель 25 см для порта A.
+1. Подключите к правому большому мотору кабель 25 см для порта A.
 
 :::
 
@@ -5546,7 +5546,7 @@
 
 ## 119 · Geneigter EV3-Stein
 
-1. Stecke ein 25 cm langes Kabel für Anschluss A in diesen großen Motor.
+1. Stecke ein 25 cm langes Kabel für Anschluss A in den rechten großen Motor.
 
 :::
 
@@ -5702,7 +5702,7 @@
 
 ## 123 · Tilted EV3 brick
 
-1. Push a red collar onto each end of the short axle.
+1. Fit a red pin on each end of the short axle, collar first.
 
 :::
 
@@ -5710,7 +5710,7 @@
 
 ## 123 · Skrå EV3-kloss
 
-1. Trykk en rød krage på hver ende av den korte akslingen.
+1. Tre en rød pinne på hver ende av den korte akslingen med kragen først.
 
 :::
 
@@ -5718,7 +5718,7 @@
 
 ## 123 · Наклонный блок EV3
 
-1. Наденьте красные втулки на концы короткой оси.
+1. Наденьте на концы короткой оси красные штифты буртиками внутрь.
 
 :::
 
@@ -5726,7 +5726,7 @@
 
 ## 123 · Geneigter EV3-Stein
 
-1. Drücke eine rote Buchse auf jedes Ende der kurzen Achse.
+1. Stecke je einen roten Stift mit dem Kragen voran auf jedes Ende der kurzen Achse.
 
 :::
 
@@ -5746,7 +5746,7 @@
 
 ## 124 · Tilted EV3 brick
 
-1. Push a red collar onto each end of the short axle.
+1. Fit a red pin on each end of the short axle, collar first.
 
 :::
 
@@ -5754,7 +5754,7 @@
 
 ## 124 · Skrå EV3-kloss
 
-1. Trykk en rød krage på hver ende av den korte akslingen.
+1. Tre en rød pinne på hver ende av den korte akslingen med kragen først.
 
 :::
 
@@ -5762,7 +5762,7 @@
 
 ## 124 · Наклонный блок EV3
 
-1. Наденьте красные втулки на концы короткой оси.
+1. Наденьте на концы короткой оси красные штифты буртиками внутрь.
 
 :::
 
@@ -5770,7 +5770,7 @@
 
 ## 124 · Geneigter EV3-Stein
 
-1. Drücke eine rote Buchse auf jedes Ende der kurzen Achse.
+1. Stecke je einen roten Stift mit dem Kragen voran auf jedes Ende der kurzen Achse.
 
 :::
 
@@ -6032,7 +6032,7 @@
 
 ## 130 · Tilted EV3 brick
 
-1. Plug a 25 cm cable into this large motor for port D.
+1. Plug a 25 cm cable into the left large motor for port D.
 
 :::
 
@@ -6040,7 +6040,7 @@
 
 ## 130 · Skrå EV3-kloss
 
-1. Koble en 25 cm kabel til denne store motoren for port D.
+1. Koble en 25 cm kabel til den venstre store motoren for port D.
 
 :::
 
@@ -6048,7 +6048,7 @@
 
 ## 130 · Наклонный блок EV3
 
-1. Подключите к этому большому мотору кабель 25 см для порта D.
+1. Подключите к левому большому мотору кабель 25 см для порта D.
 
 :::
 
@@ -6056,7 +6056,7 @@
 
 ## 130 · Geneigter EV3-Stein
 
-1. Stecke ein 25 cm langes Kabel für Anschluss D in diesen großen Motor.
+1. Stecke ein 25 cm langes Kabel für Anschluss D in den linken großen Motor.
 
 :::
 
@@ -7674,7 +7674,7 @@
 
 ## 165 · Colour sensor arm
 
-1. Use two pins on the grey block.
+1. Press the tread link onto two pins of the grey block.
 2. Keep the opposite pair free for the white beam.
 
 :::
@@ -7683,7 +7683,7 @@
 
 ## 165 · Arm med fargesensor
 
-1. Bruk to pinner på den grå klossen.
+1. Trykk belteleddet på to pinner på den grå klossen.
 2. La det motsatte paret være ledig til den hvite bjelken.
 
 :::
@@ -8910,7 +8910,7 @@
 
 ## 191 · Ultrasonic arm and stand
 
-1. Use two pins on the grey block.
+1. Press the tread link onto two pins of the grey block.
 2. Keep the opposite pair free for the white beam.
 
 :::
@@ -8919,7 +8919,7 @@
 
 ## 191 · Ultralydarm og stativ
 
-1. Bruk to pinner på den grå klossen.
+1. Trykk belteleddet på to pinner på den grå klossen.
 2. La det motsatte paret være ledig til den hvite bjelken.
 
 :::
@@ -9303,7 +9303,7 @@
 ## 199 · Ultralydarm og stativ
 
 1. Koble den mellomstore motoren til C med kabelen på 50 cm.
-2. Hold løkken over vernet og unna trykknappen.
+2. Hold løkken over det bakre vernet og unna trykknappen.
 3. Legg overflødig kabel bak EV3 og unna begge hjulene.
 
 :::

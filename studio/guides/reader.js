@@ -12,6 +12,8 @@ try { savedLanguage=localStorage.getItem('lesson-language'); } catch {}
 let locale = Object.keys(languages).indexOf(args.get('lang') || savedLanguage || (parent===window?navigator.language.split('-')[0]:'en'));
 if (locale < 0) locale = 0;
 const t = key => labels[key]?.[locale] || key;
+const moduleName = (item,key) => item.id==='driving-base' && key==='medium' ?
+  t('role-lift')+' · '+t(key) : t(key);
 const profileName = profile => labels[profile.id] ? t(profile.id) : profile.name;
 const embedded = parent !== window && args.has('app');
 const tabbed = parent !== window && !embedded;
@@ -701,7 +703,7 @@ function card(item,fitting) {
   button.onclick=()=>{
     selected=item;
     version=fitting.id;
-    options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
+    options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,moduleName(item,k)])]);
     view(true);
     selectTab(el('buildTab'));
     el('portrait').replaceChildren(...(ready ? [cataloguePicture(shown)] : []));
@@ -937,8 +939,10 @@ function show() {
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
     const role=p.roles?.[port];
-    const name=role ? t('role-'+role)+' · '+t(p.ports[port]) :
-      t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
+    const device=p.ports[port];
+    const roleName=role && t('role-'+role);
+    const name=roleName ? (role===device && role!=='touch' ? roleName : roleName+' · '+t(device)) :
+      t(side<0 ? device : side===0 ? 'wireLeft' : 'wireRight');
     box.append(pin,node('span',name+(p.optional.includes(port)?' · '+t('optional'):'')));
     el('ports').append(box);
   }
@@ -1026,7 +1030,7 @@ function translate() {
   if (selected) {
     const reading=!el('reader').hidden && courses.has(section);
     const page=current;
-    options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],el('module').value);
+    options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,moduleName(selected,k)])],el('module').value);
     show();
     if (reading) {
       el('workshop').hidden=true;

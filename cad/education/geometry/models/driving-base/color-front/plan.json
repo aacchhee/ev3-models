@@ -137,10 +137,10 @@
       "id": "color-front-wire",
       "refs": [],
       "text": [
-        ["Run a 25 cm lead above the tyre to input 3."],
-        ["Før en 25 cm kabel over dekket til inngang 3."],
-        ["Проложите кабель 25 см над шиной ко входу 3."],
-        ["Führe ein 25 cm langes Kabel über den Reifen zu Eingang 3."]
+        ["Plug the 25 cm lead into the colour sensor.", "Run it above the tyre.", "Plug the other end into input 3."],
+        ["Koble kabelen på 25 cm til fargesensoren.", "Før den over dekket.", "Sett den andre enden i inngang 3."],
+        ["Подключите кабель длиной 25 см к датчику цвета.", "Проложите его над шиной.", "Подключите другой конец ко входу 3."],
+        ["Stecke das 25 cm lange Kabel in den Farbsensor.", "Führe es über den Reifen.", "Stecke das andere Ende in Eingang 3."]
       ],
       "eye": [1, -0.68, -1],
       "optional": 2,

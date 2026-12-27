@@ -159,10 +159,10 @@
     },
     {
       "text": [
-        "Push the two long blue pins in long end first.",
-        "Skyv de to lange blå pinnene inn med den lange enden først.",
-        "Вставьте два синих штифта длинным концом вперёд.",
-        "Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein."
+        "Push the two long blue pins in long end first.\nFit the black pin in the other marked hole.",
+        "Skyv de to lange blå pinnene inn med den lange enden først.\nSett den svarte pinnen i det andre merkede hullet.",
+        "Вставьте два длинных синих штифта длинным концом вперёд.\nВставьте чёрный штифт в другое отмеченное отверстие.",
+        "Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein.\nStecke den schwarzen Stift in das andere markierte Loch."
       ],
       "parts": "2780-0:1 6558-1:2",
       "page": 5
@@ -179,10 +179,10 @@
     },
     {
       "text": [
-        "Leave the middle hole open for the axle.",
-        "La det midterste hullet stå åpent til akselen.",
-        "Оставьте среднее отверстие для оси.",
-        "Lass das mittlere Loch für die Achse frei."
+        "Insert both black pins.\nLeave the middle hole open for the axle.",
+        "Sett inn begge de svarte pinnene.\nLa det midterste hullet stå åpent til akselen.",
+        "Вставьте оба чёрных штифта.\nОставьте среднее отверстие для оси.",
+        "Stecke beide schwarzen Stifte ein.\nLass das mittlere Loch für die Achse frei."
       ],
       "parts": "2780-0:2",
       "page": 6
@@ -309,10 +309,10 @@
     },
     {
       "text": [
-        "Push the two long blue pins in long end first.",
-        "Skyv de to lange blå pinnene inn med den lange enden først.",
-        "Вставьте два синих штифта длинным концом вперёд.",
-        "Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein."
+        "Push the two long blue pins in long end first.\nFit the black pin in the other marked hole.",
+        "Skyv de to lange blå pinnene inn med den lange enden først.\nSett den svarte pinnen i det andre merkede hullet.",
+        "Вставьте два длинных синих штифта длинным концом вперёд.\nВставьте чёрный штифт в другое отмеченное отверстие.",
+        "Stecke die beiden langen blauen Stifte mit dem langen Ende voran ein.\nStecke den schwarzen Stift in das andere markierte Loch."
       ],
       "parts": "2780-0:1 6558-1:2",
       "page": 16
@@ -349,10 +349,10 @@
     },
     {
       "text": [
-        "Leave the middle hole open for the axle.",
-        "La det midterste hullet stå åpent til akselen.",
-        "Оставьте среднее отверстие для оси.",
-        "Lass das mittlere Loch für die Achse frei."
+        "Insert both black pins.\nLeave the middle hole open for the axle.",
+        "Sett inn begge de svarte pinnene.\nLa det midterste hullet stå åpent til akselen.",
+        "Вставьте оба чёрных штифта.\nОставьте среднее отверстие для оси.",
+        "Stecke beide schwarzen Stifte ein.\nLass das mittlere Loch für die Achse frei."
       ],
       "parts": "2780-0:2",
       "page": 18
@@ -439,10 +439,10 @@
     },
     {
       "text": [
-        "Build the caster separately.\nLeave two studs of both shafts showing.",
-        "Bygg kulehjulet for seg.\nLa begge stikke ut to moduler.",
-        "Соберите опору отдельно.\nОставьте снаружи по два деления.",
-        "Baue die Kugelrolle separat.\nLass beide Enden zwei Einheiten überstehen."
+        "Build the caster separately.\nInsert the grey axle and the long blue pin.\nLeave two studs of each sticking out.",
+        "Bygg kulehjulet for seg.\nSett inn den grå akselen og den lange blå pinnen.\nLa begge stikke ut to moduler hver.",
+        "Соберите опору отдельно.\nВставьте серую ось и длинный синий штифт.\nОсь и штифт должны выступать на два деления каждый.",
+        "Baue die Kugelrolle separat.\nStecke die graue Achse und den langen blauen Stift ein.\nLass beide jeweils zwei Einheiten überstehen."
       ],
       "parts": "32140-4:1 4519-71:1 6558-1:1",
       "page": 25
@@ -459,7 +459,7 @@
     },
     {
       "text": [
-        "Slide the cup onto both shafts.\nIts opening faces the floor.",
+        "Slide the cup onto both ends.\nIts opening faces the floor.",
         "Tre skålen på begge endene.\nÅpningen skal vende mot gulvet.",
         "Наденьте чашку на оба конца.\nНаправьте отверстие к полу.",
         "Schiebe die Schale auf beide Enden.\nDie Öffnung zeigt zum Boden."
@@ -512,7 +512,7 @@
         "Press the blue ends down.\nPoint the black pin away from the cup.",
         "Trykk de blå endene ned.\nLa den svarte pinnen peke bort fra skålen.",
         "Прижмите синие концы.\nЧёрный штифт направьте от чашки.",
-        "Drücke die blauen Enden hinein.\nDer schwarze Stift zeigt von der Schale weg."
+        "Drücke die blauen Enden nach unten.\nDer schwarze Stift zeigt von der Schale weg."
       ],
       "parts": "",
       "page": 30
@@ -542,7 +542,7 @@
         "Press the blue ends down.\nPoint the black pin away from the cup.",
         "Trykk de blå endene ned.\nLa den svarte pinnen peke bort fra skålen.",
         "Прижмите синие концы.\nЧёрный штифт направьте от чашки.",
-        "Drücke die blauen Enden hinein.\nDer schwarze Stift zeigt von der Schale weg."
+        "Drücke die blauen Enden nach unten.\nDer schwarze Stift zeigt von der Schale weg."
       ],
       "parts": "",
       "page": 30
@@ -629,10 +629,10 @@
     },
     {
       "text": [
-        "Start a separate white brace.\nFit the blue cross end at the short tip.",
-        "Begynn på en løs hvit støtte.\nSett den blå kryssenden i den korte spissen.",
-        "Подготовьте белую стойку отдельно.\nВставьте синий крестовой конец в короткое плечо.",
-        "Baue die weiße Strebe separat.\nSetze das blaue Kreuzende in die kurze Spitze."
+        "Start a separate white brace.\nFit the blue cross end at the short tip.\nInsert the black pin in the other marked hole.",
+        "Begynn på en løs hvit støtte.\nSett den blå kryssenden i den korte spissen.\nSett den svarte pinnen i det andre merkede hullet.",
+        "Подготовьте белую стойку отдельно.\nВставьте синий крестовой конец в короткое плечо.\nВставьте чёрный штифт в другое отмеченное отверстие.",
+        "Baue die weiße Strebe separat.\nSetze das blaue Kreuzende in die kurze Spitze.\nStecke den schwarzen Stift in das andere markierte Loch."
       ],
       "parts": "32009-15:1 43093-1:1 2780-0:1",
       "page": 38
@@ -679,10 +679,10 @@
     },
     {
       "text": [
-        "Start a separate white brace.\nFit the blue cross end at the short tip.",
-        "Begynn på en løs hvit støtte.\nSett den blå kryssenden i den korte spissen.",
-        "Подготовьте белую стойку отдельно.\nВставьте синий крестовой конец в короткое плечо.",
-        "Baue die weiße Strebe separat.\nSetze das blaue Kreuzende in die kurze Spitze."
+        "Start a separate white brace.\nFit the blue cross end at the short tip.\nInsert the black pin in the other marked hole.",
+        "Begynn på en løs hvit støtte.\nSett den blå kryssenden i den korte spissen.\nSett den svarte pinnen i det andre merkede hullet.",
+        "Подготовьте белую стойку отдельно.\nВставьте синий крестовой конец в короткое плечо.\nВставьте чёрный штифт в другое отмеченное отверстие.",
+        "Baue die weiße Strebe separat.\nSetze das blaue Kreuzende in die kurze Spitze.\nStecke den schwarzen Stift in das andere markierte Loch."
       ],
       "parts": "32009-15:1 43093-1:1 2780-0:1",
       "page": 41
@@ -803,10 +803,10 @@
     },
     {
       "text": [
-        "Run a 25 cm lead above the tyre to input 3.",
-        "Før en 25 cm kabel over dekket til inngang 3.",
-        "Проложите кабель 25 см над шиной ко входу 3.",
-        "Führe ein 25 cm langes Kabel über den Reifen zu Eingang 3."
+        "Plug the 25 cm lead into the colour sensor.\nRun it above the tyre.\nPlug the other end into input 3.",
+        "Koble kabelen på 25 cm til fargesensoren.\nFør den over dekket.\nSett den andre enden i inngang 3.",
+        "Подключите кабель длиной 25 см к датчику цвета.\nПроложите его над шиной.\nПодключите другой конец ко входу 3.",
+        "Stecke das 25 cm lange Kabel in den Farbsensor.\nFühre es über den Reifen.\nStecke das andere Ende in Eingang 3."
       ],
       "parts": "",
       "optional": 1,
@@ -869,10 +869,10 @@
     },
     {
       "text": [
-        "Run a 25 cm lead above the tyre to input 3.",
-        "Før en 25 cm kabel over dekket til inngang 3.",
-        "Проложите кабель 25 см над шиной ко входу 3.",
-        "Führe ein 25 cm langes Kabel über den Reifen zu Eingang 3."
+        "Plug the 25 cm lead into the colour sensor.\nRun it above the tyre.\nPlug the other end into input 3.",
+        "Koble kabelen på 25 cm til fargesensoren.\nFør den over dekket.\nSett den andre enden i inngang 3.",
+        "Подключите кабель длиной 25 см к датчику цвета.\nПроложите его над шиной.\nПодключите другой конец ко входу 3.",
+        "Stecke das 25 cm lange Kabel in den Farbsensor.\nFühre es über den Reifen.\nStecke das andere Ende in Eingang 3."
       ],
       "parts": "",
       "optional": 2,
@@ -935,10 +935,10 @@
     },
     {
       "text": [
-        "Run a 25 cm lead above the tyre to input 1.",
-        "Før en 25 cm kabel over dekket til inngang 1.",
-        "Проложите кабель 25 см над шиной ко входу 1.",
-        "Führe ein 25 cm langes Kabel über den Reifen zu Eingang 1."
+        "Plug the 25 cm lead into the touch sensor.\nRun it above the tyre.\nPlug the other end into input 1.",
+        "Koble kabelen på 25 cm til trykksensoren.\nFør den over dekket.\nSett den andre enden i inngang 1.",
+        "Подключите кабель длиной 25 см к датчику касания.\nПроложите его над шиной.\nПодключите другой конец ко входу 1.",
+        "Stecke das 25 cm lange Kabel in den Berührungssensor.\nFühre es über den Reifen.\nStecke das andere Ende in Eingang 1."
       ],
       "parts": "",
       "optional": 3,
@@ -959,7 +959,7 @@
       "text": [
         "Lay out one white bend for the rear mast.",
         "Legg frem en hvit vinkelbjelke til masten bak.",
-        "Подготовьте белую балку для задней стойки.",
+        "Подготовьте белую угловую балку для задней стойки.",
         "Lege einen weißen Winkelbalken für den hinteren Mast bereit."
       ],
       "parts": "32348-15:1",
@@ -1014,7 +1014,7 @@
       "text": [
         "Close the upper arm with the last white bend.",
         "Lukk overarmen med den siste hvite vinkelbjelken.",
-        "Закройте верхнюю часть последней белой балкой.",
+        "Установите последнюю белую угловую балку, чтобы закрыть верхнее плечо.",
         "Schließe den oberen Arm mit dem letzten weißen Winkelbalken."
       ],
       "parts": "32348-15:1",
@@ -1078,10 +1078,10 @@
     },
     {
       "text": [
-        "Plug the 50 cm lead into input 2.\nLoop spare cable high behind the mast, clear of the ball.",
-        "Sett kabelen på 50 cm i inngang 2.\nLegg ekstra kabel høyt bak masten, unna kulen.",
-        "Подключите кабель 50 см ко входу 2.\nОставьте петлю высоко за стойкой, подальше от шарика.",
-        "Stecke das 50 cm lange Kabel in Eingang 2.\nLege die Schlaufe oben hinter den Mast, weg von der Kugel."
+        "Plug the 50 cm lead into the gyro sensor.\nPlug the other end into input 2.\nLoop spare cable high behind the mast, clear of the ball.",
+        "Koble kabelen på 50 cm til gyrosensoren.\nSett den andre enden i inngang 2.\nLegg ekstra kabel høyt bak masten, unna kulen.",
+        "Подключите кабель длиной 50 см к гироскопу.\nПодключите другой конец ко входу 2.\nОставьте петлю высоко за стойкой, подальше от шарика.",
+        "Stecke das 50 cm lange Kabel in den Gyrosensor.\nStecke das andere Ende in Eingang 2.\nLege die Schlaufe oben hinter den Mast, weg von der Kugel."
       ],
       "parts": "",
       "optional": 4,
@@ -1166,10 +1166,10 @@
     },
     {
       "text": [
-        "Turn over.\nRoute a 25 cm lead under the motors, clear of the ball.",
-        "Snu modellen.\nFør en 25 cm kabel under motorene, unna kulen.",
-        "Переверните модель.\nПроведите кабель 25 см под моторами в обход шарика.",
-        "Drehe das Modell um.\nFühre ein 25 cm langes Kabel unter den Motoren an der Kugel vorbei."
+        "Plug the 25 cm lead into the ultrasonic sensor.\nTurn the model over.\nRun the cable under the motors, clear of the ball.",
+        "Koble kabelen på 25 cm til ultralydsensoren.\nSnu modellen.\nFør kabelen under motorene, unna kulen.",
+        "Подключите кабель длиной 25 см к ультразвуковому датчику.\nПереверните модель.\nПроведите кабель под моторами в обход шарика.",
+        "Stecke das 25 cm lange Kabel in den Ultraschallsensor.\nDrehe das Modell um.\nFühre das Kabel unter den Motoren entlang, mit Abstand zur Kugel."
       ],
       "parts": "",
       "optional": 5,
@@ -1177,10 +1177,10 @@
     },
     {
       "text": [
-        "Stand upright.\nPlug into input 4.\nKeep the cable above the floor.",
-        "Sett modellen opp.\nKoble til inngang 4.\nHold kabelen over gulvet.",
-        "Поставьте модель прямо.\nПодключите кабель ко входу 4.\nОн не должен касаться пола.",
-        "Stelle das Modell aufrecht.\nStecke den Stecker in Eingang 4.\nHalte das Kabel über dem Boden."
+        "Stand upright.\nPlug the other end into input 4.\nKeep the cable above the floor.",
+        "Sett modellen opp.\nSett den andre enden i inngang 4.\nHold kabelen over gulvet.",
+        "Поставьте модель прямо.\nПодключите другой конец ко входу 4.\nОн не должен касаться пола.",
+        "Stelle das Modell aufrecht.\nStecke das andere Ende in Eingang 4.\nHalte das Kabel über dem Boden."
       ],
       "parts": "",
       "optional": 5,
@@ -1595,10 +1595,10 @@
     },
     {
       "text": [
-        "With power off, ease the fork up and down.\nStop if anything catches.",
-        "Slå av strømmen og løft og senk gaffelen forsiktig.\nStopp hvis noe hekter seg.",
-        "При выключенном питании осторожно поднимите и опустите вилку.\nОстановитесь при заедании.",
-        "Hebe und senke die Gabel bei ausgeschaltetem Motor vorsichtig.\nHalte an, wenn etwas klemmt."
+        "Switch off the EV3.\nGently raise and lower the fork.\nStop if anything catches.",
+        "Slå av EV3.\nLøft og senk gaffelen forsiktig.\nStopp hvis noe hekter seg.",
+        "Выключите EV3.\nОсторожно поднимите и опустите вилку.\nОстановитесь при заедании.",
+        "Schalte den EV3 aus.\nHebe und senke die Gabel vorsichtig.\nHalte an, wenn etwas klemmt."
       ],
       "parts": "",
       "optional": 6,

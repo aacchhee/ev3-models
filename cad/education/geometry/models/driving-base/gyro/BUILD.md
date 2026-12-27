@@ -84,8 +84,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 95 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=9)
 
-1. Plug the 50 cm lead into input 2.
-2. Loop spare cable high behind the mast, clear of the ball.
+1. Plug the 50 cm lead into the gyro sensor.
+2. Plug the other end into input 2.
+3. Loop spare cable high behind the mast, clear of the ball.
 
 ![Gyro sensor step 95](../../../../../../robots/driving-base/guide/95.webp)
 
