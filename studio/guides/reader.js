@@ -270,6 +270,11 @@ function sourceLink(page) {
 function companionPage(page,open) {
   const available=page>0 && page<=pagesFor(section)?.length;
   const button=el('seePage');
+  // Unnumbered external sources already open from the credit below.
+  if (!page && !available) {
+    button.hidden=true;
+    return [];
+  }
   button.textContent=available ? t('fullPage')+' '+page : t(selected.kind==='pages' ? 'pdf':'link')+(page?' · '+t('page')+' '+page:'');
   button.onclick=available ? open : ()=>el('link').click();
   if (!available) return [];
