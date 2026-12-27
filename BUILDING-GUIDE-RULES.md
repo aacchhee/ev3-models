@@ -23,7 +23,8 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 7. Where a part can go in wrongly (such as pins in a wheel rim), show the right and the wrong way side by side.
 8. **Hidden insertion depth.** If the main picture cannot show how far a part goes in, keep that picture and add one small framed side cutaway. Cut along the insertion axis. Show the part in its final position, including where the tip stops and how much remains outside. Check the depth against the assembled model. Keep the detail free of extra arrows.
 
-   For example, an axle passes through a round beam hole into a motor. Mark the beam hole with a green circle in the main picture. Show the axle seated in the hub in the cutaway. This is enough for a hidden socket with only one possible destination. Add an end view only if the choice of socket or its orientation remains unclear.
+   For example, an axle passes through a round beam hole into a motor. Mark the beam hole with a green circle in the main picture. Show the axle seated in the hub in the cutaway. This is enough for a hidden socket with only one possible destination.
+9. **Optional view from above.** When the builder could mistake the socket or its orientation, a small top-down view can show which one to use. Look straight into the opening and align a green cross with the arms of the actual axle socket. If the socket faces sideways, look along the axle instead. Keep the circle on the round opening in the main view. Omit the extra view when the main picture and cutaway already make the connection clear.
 
 ## 3. Sets and parts
 1. Say which sets cover the build: core 45544, Home 31313, expansion 45560. Two core sets can often replace core + expansion.
