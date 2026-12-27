@@ -1,0 +1,146 @@
+{
+  "source": "model.ldr",
+  "reader": {
+    "name": "touch",
+    "kit": "45544"
+  },
+  "cover": {
+    "refs": [
+      301,
+      302,
+      303,
+      304
+    ],
+    "eye": [
+      0.86,
+      -0.53,
+      1
+    ]
+  },
+  "views": {
+    "front.png": [
+      0,
+      0,
+      1
+    ],
+    "side.png": [
+      1,
+      0,
+      0
+    ],
+    "back.png": [
+      0,
+      0,
+      -1
+    ],
+    "overview.png": [
+      0.86,
+      -0.53,
+      1
+    ]
+  },
+  "steps": [
+    {
+      "id": "touch-01",
+      "refs": [
+        301,
+        302
+      ],
+      "text": [
+        [
+          "Push the grey 3L axle into the black two-hole beam."
+        ],
+        [
+          "Skyv den grå 3L-akselen inn i den svarte tohullsbjelken."
+        ],
+        [
+          "Вставьте серую ось 3L в чёрную балку с двумя отверстиями."
+        ],
+        [
+          "Schiebe die graue 3L-Achse in den schwarzen Zweierbalken."
+        ]
+      ],
+      "eye": [
+        -0.78,
+        -0.55,
+        1
+      ],
+      "pull": [
+        [
+          [
+            301,
+            302
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "touch-02",
+      "refs": [
+        303,
+        304
+      ],
+      "text": [
+        [
+          "Seat the red button at the front. Close the axle with the thin black lever on the outside."
+        ],
+        [
+          "Vend den røde knappen fremover. Lås akselen med den tynne svarte armen på utsiden."
+        ],
+        [
+          "Направьте красную кнопку вперёд. Закройте ось тонким чёрным рычагом снаружи."
+        ],
+        [
+          "Richte den roten Taster nach vorn. Sichere die Achse außen mit dem dünnen schwarzen Hebel."
+        ]
+      ],
+      "eye": [
+        -0.78,
+        -0.55,
+        1
+      ],
+      "pull": [
+        [
+          [
+            303,
+            304
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "touch-03",
+      "refs": [],
+      "text": [
+        [
+          "Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre."
+        ],
+        [
+          "Skyv inn på gaffelen ved A med knappen frem. Før 25 cm kabel over dekket til inngang 1."
+        ],
+        [
+          "Наденьте на вилку со стороны A кнопкой вперёд. Проведите кабель 25 см над шиной ко входу 1."
+        ],
+        [
+          "Schiebe den Halter mit dem Taster nach vorn auf die Gabel bei A. Führe 25 cm Kabel über den Reifen zu Eingang 1."
+        ]
+      ],
+      "eye": [
+        -0.82,
+        -0.57,
+        1
+      ],
+      "pull": []
+    }
+  ]
+}
