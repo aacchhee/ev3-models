@@ -6,25 +6,25 @@
 
 **EN**
 
-1. You need three large motors, one more than in set 45544.
+1. Use 3 large motors in total.
 2. This one goes in the middle, with its red hub at the front.
 3. Push a 4-long axle with a stop through the hub from the right. Left and right are the robot's own, seen from behind.
 
 **NB**
 
-1. Du trenger tre store motorer, én mer enn i sett 45544.
+1. Bruk 3 store motorer i alt.
 2. Denne skal stå i midten, med det røde navet foran.
 3. Skyv en aksling med lengde 4 og stoppkant gjennom navet fra høyre. Høyre og venstre er robotens egne, sett bakfra.
 
 **RU**
 
-1. Нужны три больших мотора, на один больше, чем в наборе 45544.
+1. Всего нужно 3 больших мотора.
 2. Этот стоит посередине, красной ступицей вперёд.
 3. Проденьте через ступицу справа ось длиной 4 с упором. Лево и право указаны для самого робота, если смотреть сзади.
 
 **DE**
 
-1. Du brauchst drei große Motoren, einen mehr als im Set 45544.
+1. Insgesamt brauchst du 3 große Motoren.
 2. Dieser kommt in die Mitte, die rote Nabe zeigt nach vorn.
 3. Schiebe von rechts eine 4er-Achse mit Anschlag durch die Nabe. Links und rechts gelten vom Roboter aus, von hinten gesehen.
 

@@ -9,6 +9,10 @@ Start with a small, dependable classroom set. Prioritise the Education Core Set 
 3. The worker updates its own source files. The coordinator combines shared changes, runs `python -m studio.guides.catalogue` when profiles change, then `python tools/inventory.py` and `python tools/inventory.py --check`. Commit the generated inventory, source index and affected robot READMEs with the change. Never edit generated rows by hand.
 4. Refresh and check the index on each target branch after combining concurrent work. Preserve other robots' changes. Record progress, blockers, review evidence and the next action in the assigned private work record during the task. Keep that material out of public files and commits.
 
+## Preparation notes and sets
+
+Follow [section 3 of the guide rules](BUILDING-GUIDE-RULES.md#3-sets-and-parts) for every version. Match the card, filter and first step. A second brick always counts as another set, even for a controller. A few missing parts mean one set plus the exact extras. Name the sets that contain them and use neutral wording. Keep required quantities visible and group alternatives, optional parts and program requirements separately. Check the [reader data](studio/guides/lessons/README.md#preparation-notes) in all four languages. Make preparation part numbers open an offline picture card. Show the picture and number of extra motors and sensors. Under **Found in** list all matching standard sets (Core 45544, Home 31313, Expansion 45560). Check alternate design numbers and preserve the builder’s place.
+
 ## Public references and guide footer
 
 - Keep the guide static. Show the build’s suggested ports and roles. Read connected devices and configure actual assignments only in the coding workspace.

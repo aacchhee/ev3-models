@@ -10,7 +10,7 @@
 0 // The ball-caster variant includes a socket without the ball and eight plug ends.
 0 // Building order by Brick Studio, not by the original designer. Not built with real parts.
 0 // Added by Brick Studio, part 109: the steel ball that the socket needs
-0 // Step 1. You need three large motors, one more than in set 45544. This one goes in the middle, with its red hub at the front. Push a 4-long axle with a stop through the hub from the right. Left and right are the robot's own, seen from behind.
+0 // Step 1. Use 3 large motors in total. This one goes in the middle, with its red hub at the front. Push a 4-long axle with a stop through the hub from the right. Left and right are the robot's own, seen from behind.
 1 15 189.9999901961435 -10 -39.999941176920224 0.00000032679489653813835 0 0.9999999999999466 0 1 0 -0.9999999999999466 0 0.00000032679489653813835 99550c01.dat
 1 4 190.0000185669409 -9.99999265152754 -39.999981433060896 -0.0000006188980301580216 0.00000024494908197201947 1.0000006188979702 -0.00000024494908197201947 0.99999999999994 -0.00000024494908197201947 -1.0000006188979702 -0.00000024494908197201947 0.0000006188980301580216 99617c01.dat
 1 72 189.99998692820415 -10 -31.99999999999786 -0.00000032679489653813835 0 0.9999999999999466 0 1 0 -0.9999999999999466 0 -0.00000032679489653813835 87083.dat

@@ -496,13 +496,11 @@ function showCourse() {
   showCredits(course);
   el('detail').classList.remove('stepping');
   if (!course) return;
-  // Only the open guide needs a translation. Updating the entire catalogue
-  // on each language switch can stall the tablet browser.
-  if (course.dataset.translated!==root.lang) {
-    for (const span of course.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
-    course.dataset.translated=root.lang;
+  // Translate a step only when it is shown. Chapter names also appear in the navigation.
+  for (const item of courses.values()) {
+    const hide=item!==course;
+    if (item.hidden!==hide) item.hidden=hide;
   }
-  for (const item of courses.values()) item.hidden = item!==course;
   const info=supplements[section];
   el('chapters').hidden=!!info?.own;
   const chapters = [...course.querySelectorAll('.chapter')];
@@ -514,6 +512,7 @@ function showCourse() {
     return (numbers?.length?numbers:[null]).map(frame=>({step,index,frame}));
   });
   const buttons = chapters.map((chapter,i)=>{
+    for (const span of chapter.querySelectorAll('h2 span[lang]')) span.hidden=span.lang!==root.lang;
     const title=chapter.dataset.tab?t(chapter.dataset.tab):chapter.querySelector('h2 span:not([hidden])').textContent;
     const button=node('button','');
     const number=node('span',(i+1)+' · ');
@@ -533,11 +532,12 @@ function showCourse() {
   function choose(position,focus=false,move=false) {
     if (!route[position]) return;
     const {step,index,frame}=route[position];
+    for (const span of step.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
     numberLines(step);
     progress.set(section,position);
     // The introduction has done its job once building starts.
     el('detail').classList.toggle('stepping',position>0);
-    el('needs').hidden=position>0 || !el('needs').lastChild.textContent;
+    el('needs').hidden=position>0 || !el('partsList').childElementCount;
     select.parentElement.style.setProperty('--done',(position+1)/route.length);
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
@@ -546,7 +546,10 @@ function showCourse() {
       else buttons[i].removeAttribute('aria-current');
     });
     revealChapter();
-    for (const s of steps) s.parentElement.hidden=s!==step;
+    for (const s of steps) {
+      const hide=s!==step;
+      if (s.parentElement.hidden!==hide) s.parentElement.hidden=hide;
+    }
     select.selectedIndex=position;
     el('stepPrev').disabled=position===0;
     el('stepNext').disabled=position===route.length-1;
@@ -677,6 +680,9 @@ let kind='';
 // As many as fit one row of a wide window. The style sheet hides what a narrower one has no room for.
 const PREVIEW=6;
 const filters=['kit','level','colour'].map(el);
+// Keep the precise part on each card and group it with the matching set's extras.
+const setFilter=kit=>kit.replace(/-colour$/, '-plus');
+const kitLabel=id=>sets[id]?.map(kit=>t('short-'+kit)).join(' / ');
 // One card: the robot, how hard it is and which set it takes. The mark says how sure we are of the guide.
 function card(item,fitting) {
   const shown=fitting.guide || item.id, ready=hasPictures(shown);
@@ -687,7 +693,7 @@ function card(item,fitting) {
   title.append(node('b',profileName(item.profiles[0])),versionMark(fitting.id));
   if (ready) button.append(cataloguePicture(shown));
   button.append(title);
-  const set=sets[fitting.id]?.map(set=>t('short-'+set)).join(' / ');
+  const set=kitLabel(fitting.id);
   button.append(node('small',status[fitting.id]==='incomplete' ? t('partial') :
     [levels[shown] && t('level-'+levels[shown].level),set].filter(Boolean).join(' · ')));
   button.onclick=()=>{
@@ -703,13 +709,15 @@ function card(item,fitting) {
   };
   return button;
 }
+let cataloguePending=false;
 function drawCards() {
+  cataloguePending=false;
   const term=el('find').value.toLowerCase().trim().split(/\s+/), searching=!!term[0];
   const [set,level,colour]=filters.map(select=>select.value);
   const found=Object.fromEntries(Object.keys(kinds).map(id=>[id,{cards:[]}]));
   for (const item of items) {
     // A version counts when it passes every filter on its own.
-    const fitting=item.profiles.filter(p=>(!set || sets[p.id]?.includes(set)) &&
+    const fitting=item.profiles.filter(p=>(!set || sets[p.id]?.some(kit=>setFilter(kit)===set)) &&
       (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.id)===colour))
       .sort((a,b)=>rank(b.id)-rank(a.id))[0];
     if (!fitting) continue;
@@ -808,7 +816,7 @@ function showVersions() {
     button.setAttribute('aria-pressed',String(p.id===version));
     if (profiles.some(p=>p.guide)) button.append(cataloguePicture(p.guide || selected.id));
     button.append(node('b',name[locale]),versionMark(p.id,true),node('span',about?.[locale] || ''),
-      node('small',[p.id===version && '✓ '+t('variantNow'),p.kit!=='EV3' && p.kit].filter(Boolean).join(' · ')));
+      node('small',[p.id===version && '✓ '+t('variantNow'),kitLabel(p.id) || (p.kit!=='EV3' && p.kit)].filter(Boolean).join(' · ')));
     button.onclick=()=>{
       version=p.id;
       show();
@@ -818,24 +826,77 @@ function showVersions() {
     return button;
   }));
 }
+function showPart(number) {
+  const {picture,name,kits}=partCards[number];
+  const aliases=Object.keys(partAliases).filter(key=>partAliases[key]===number);
+  el('partNumber').textContent=[number,...aliases].join(' / ');
+  el('partName').textContent=name[locale];
+  el('partPicture').src='data:image/webp;base64,'+picture;
+  el('partLength').hidden=!lengths[number];
+  el('partLength').textContent=lengths[number] || '';
+  el('partLength').title=t('length');
+  el('partSets').hidden=!kits.length;
+  el('partSets').replaceChildren(node('strong',t('partIn')),...kits.map(kit=>node('span',t('kit-'+kit))));
+  el('closePart').setAttribute('aria-label',t('close'));
+  el('partCard').showModal();
+}
+el('closePart').onclick=()=>el('partCard').close();
+el('partCard').onclick=event=>{
+  if (event.target===el('partCard')) el('partCard').close();
+};
+function partLine(tag,text) {
+  const line=node(tag,'');
+  for (const token of text.split(/(\(?\b\d{4,5}\b\)?)/)) {
+    const word=token.replace(/[()]/g,'');
+    const number=partAliases[word] || word;
+    if (!Object.hasOwn(partCards,number)) {
+      line.append(token);
+      continue;
+    }
+    const button=node('button',word);
+    button.type='button';
+    button.dataset.part=word;
+    button.setAttribute('aria-haspopup','dialog');
+    button.setAttribute('aria-label',word+' · '+partCards[number].name[locale]);
+    button.onclick=()=>showPart(number);
+    if (['95650','95652','95658'].includes(number))
+      button.prepend(art('data:image/webp;base64,'+partCards[number].picture));
+    const group=node('span','');
+    group.className='partRef';
+    group.append(token.startsWith('(')?'(':'',button,token.endsWith(')')?')':'');
+    line.append(group);
+  }
+  return line;
+}
+// Keep quantities and alternatives together, even when translations wrap differently.
+function showParts() {
+  if (el('partCard').open) el('partCard').close();
+  const list=el('partsList');
+  list.replaceChildren();
+  const groups=Object.entries(needs[version] || needs[guide] || {});
+  el('needsTitle').textContent=groups.length ? t('need-'+groups[0][0]) : '';
+  for (const [group,rows] of groups) {
+    const fold=group==='details';
+    const box=fold ? node('details','') : list;
+    if (fold) list.append(box);
+    if (list.childElementCount) box.append(node(fold?'summary':'h3',t('need-'+group)));
+    if (rows.length===1) {
+      box.append(partLine('p',rows[0][locale]));
+    } else {
+      const items=node(group==='choose'?'ol':'ul','');
+      for (const row of rows) items.append(partLine('li',row[locale]));
+      box.append(items);
+    }
+  }
+}
 function introduction(id) {
   const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
   el('summary').textContent=summary[locale];
   // Limits and motor directions of our own models belong beside the tasks, where the program is written.
   el('use').hidden=!use.length;
-  el('useTitle').textContent=t('useTitle');
+  el('useTitle').textContent=t('projectSetup');
   el('use').replaceChildren(el('useTitle'),...use.map(text=>node('p',text[locale])));
-  // Which set to have ready belongs beside the first step. choose() hides it once building starts.
-  el('needs').firstChild.textContent=t('useTitle');
-  // One fact per line, like the actions of a step.
-  const facts=(needs[guide]?.[locale] || '').split('\n');
-  if (facts.length===1 && facts[0].length>200) facts.splice(0,1,...sentences(facts[0]));
-  el('needs').lastChild.className=facts.length>1 ? 'lines' : '';
-  el('needs').lastChild.replaceChildren(...(facts.length>1 ? facts.map(fact=>{
-    const row=node('span',fact);
-    row.className='line';
-    return row;
-  }) : facts));
+  showParts();
   el('ideas').replaceChildren(...projects.map(key=>{
     const li=node('li','');
     const brief=node('dl','');
@@ -1009,11 +1070,13 @@ function translate() {
   el('lang').setAttribute('aria-label',t('language'));
   updateResourceButton();
   options('level',[['',t('level')],...['easy','medium','hard'].map(level=>[level,t('level-'+level)])],el('level').value);
-  options('kit',[['',t('kit')],...['core','home','two','more'].map(set=>[set,t('set-'+set)])],el('kit').value);
+  options('kit',[['',t('kit')],...['core','core-plus','home','home-plus','two','more'].map(set=>[set,t('set-'+set)])],el('kit').value);
   el('colour').setAttribute('aria-label',t('colours'));
   options('colour',[['',t('checked')],...['green','yellow','red'].map(c=>[c,t(c)])],el('colour').value);
-  drawCards();
-  if (selected) {
+  // Do not recreate hidden cards and re-request their pictures while reading.
+  if (!selected) drawCards();
+  else {
+    cataloguePending=true;
     const reading=!el('reader').hidden && courses.has(section);
     const page=current;
     options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],el('module').value);
@@ -1115,6 +1178,7 @@ el('list').onclick=()=>{
   const portrait=el('portrait').querySelector('img');
   if (portrait) URL.revokeObjectURL(portrait.src);
   el('portrait').replaceChildren();
+  if (cataloguePending) drawCards();
   view(false);
   el('cards').querySelector('[data-id="'+key+'"]')?.focus();
 };
@@ -1203,7 +1267,7 @@ storedPack().then(async file=>{
   }
 }).catch(()=>{});
 document.addEventListener('keydown',event=>{
-  if (el('largeDrawing').open || el('report').open) return;
+  if (el('largeDrawing').open || el('report').open || el('partCard').open) return;
   if (event.key==='Escape') {
     if (!el('zoomMenu').hidden && el('guideZoom').open) {
       el('guideZoom').open=false;
