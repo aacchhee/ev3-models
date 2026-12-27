@@ -2,6 +2,19 @@
 # For longer lists, group the rows by purpose. Only secondary details are folded.
 # Shared guides can override the family note for a particular version.
 bobb3e: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+color-sorter:
+  base:
+    - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
+  materials:
+    - ["4 shallow cups and a ruler, separate from the set", "4 lave kopper og en linjal utenom settet", "4 низкие чашки и линейка, в набор не входят", "4 flache Schalen und ein Lineal zusätzlich zum Set"]
+  fit:
+    - ["Switch off for assembly and hand checks. Leave hidden parts and cables in place.", "Slå av under bygging og manuell kontroll. La skjulte deler og kabler sitte på.", "Отключите питание при сборке и ручной проверке. Не снимайте скрытые детали и кабели.", "Schalte zum Bauen und Prüfen von Hand den EV3 aus. Lass verdeckte Teile und Kabel montiert."]
+  code:
+    - ["The last checks are Brick Studio trials. Run no program during them. Before any powered lesson verify the motor directions empty, keep hands clear and never seek the switch under power.", "De siste kontrollene er forsøk fra Brick Studio. Ikke kjør programmer da. Før en motorøvelse må du teste retningen uten last og holde hendene unna. Søk aldri etter bryteren med motoren.", "Последние проверки предложены Brick Studio. Не запускайте программы. Перед работой с приводом проверьте направления моторов без груза и уберите руки. Не ищите датчик с помощью мотора.", "Die letzten Prüfungen sind Versuche von Brick Studio. Starte dabei kein Programm. Prüfe vor Motorversuchen die Drehrichtungen ohne Last und halte die Hände fern. Suche den Taster nie mit Motorantrieb."]
+  details:
+    - ["Blue part numbers show lengths in studs and cable lengths are in cm. Coloured lines trace black leads.", "Blå tall viser delelengder i knotter og kabellengder står i cm. Fargede linjer viser svarte kabler.", "Синие цифры показывают длину в модулях, длина кабелей дана в см. Цветные линии показывают чёрные провода.", "Blaue Zahlen zeigen Teilelängen in Noppen, Kabellängen stehen in cm. Farbige Linien zeigen schwarze Kabel."]
+    - ["Count 392 items including the pack and four leads. Keep a ruler handy. Close-ups omit parts and leads for clarity. Leave them attached.", "Tell 392 deler med batteriet og fire kabler. Finn en linjal. Detaljbilder utelater noen deler og kabler. La dem sitte på.", "Всего 392 детали, включая аккумулятор и четыре кабеля. Приготовьте линейку. На крупных планах видны не все детали и кабели. Оставьте их на месте.", "Zähle 392 Teile mit Akku und vier Kabeln. Lege ein Lineal bereit. Die Detailbilder blenden einige Teile und Kabel aus. Lass sie montiert."]
+    - ["Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in cups 1–3. Red goes in cup 4.", "Bruk de to prøvene av hver farge om igjen i lengre prosjekter. Bruk blå, grønn og gul i kopp 1–3 for tre farger. Rød går i kopp 4.", "Для длинных серий используйте по два образца каждого цвета повторно. Для трёх цветов выберите синий, зелёный и жёлтый и чашки 1–3. Красный идёт в чашку 4.", "Verwende die beiden Proben jeder Farbe für längere Projekte mehrmals. Für drei Farben nimm Blau, Grün und Gelb in Schalen 1–3. Rot gehört in Schale 4."]
 compact-bot:
   base:
     - ["Core Set 45544 + the motor below", "Grunnsett 45544 + motoren nedenfor", "Базовый набор 45544 + мотор ниже", "Basis-Set 45544 + folgender Motor"]
@@ -37,6 +50,18 @@ domabot:
   code:
     - ["Use the EV3 brick in place of the NXT brick.", "Bruk EV3-klossen i stedet for NXT-klossen.", "Используйте блок EV3 вместо блока NXT.", "Verwende den EV3-Stein anstelle des NXT-Steins."]
 driving-bas3: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+driving-base:
+  base:
+    - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
+    - ["Build the base first. Left and right are seen from the steel ball looking towards the forks.", "Bygg understellet først. Se fra stålkulen mot gaflene for å finne venstre og høyre.", "Сначала соберите шасси. Определяйте левую и правую стороны, глядя от стального шарика к вилкам.", "Baue zuerst das Fahrgestell. Links und rechts gelten von der Stahlkugel aus in Richtung der Gabeln."]
+  options:
+    - ["Choose any sensors. Use one colour sensor (95650), facing down or forward.", "Velg sensorer fritt. Bruk én fargesensor (95650), vendt ned eller frem.", "Выберите любые датчики. Один датчик цвета (95650) направьте вниз или вперёд.", "Wähle die Sensoren frei. Richte einen Farbsensor (95650) nach unten oder vorn."]
+    - ["Touch (95648) and ultrasonic (95652) fit alongside it.", "Trykksensoren (95648) og ultralydsensoren (95652) passer ved siden av.", "Рядом помещаются датчики касания (95648) и расстояния (95652).", "Daneben passen der Berührungssensor (95648) und der Ultraschallsensor (95652)."]
+    - ["For the lift with the medium motor (99455), remove all front sensors. The gyro (99380) can stay.", "Fjern alle sensorene foran for å montere løfteren med mellomstor motor (99455). Gyroen (99380) kan stå.", "Для подъёмника со средним мотором (99455) снимите все передние датчики. Гироскоп (99380) можно оставить.", "Nimm für den Heber mit mittlerem Motor (99455) alle vorderen Sensoren ab. Der Gyrosensor (99380) darf bleiben."]
+    - ["Build the cuboid separately if needed.", "Bygg klossen separat ved behov.", "Если нужен брусок, соберите его отдельно.", "Baue den Quader bei Bedarf separat."]
+  fit:
+    - ["Switch off before changing cables. The coloured lines trace black EV3 leads.", "Slå av før du bytter kabler. Fargede linjer viser de svarte EV3-kablene.", "Выключайте EV3 перед сменой кабелей. Цветные линии показывают путь чёрных кабелей.", "Schalte den EV3 vor dem Umstecken aus. Die farbigen Linien zeigen die schwarzen EV3-Kabel."]
+    - ["Leave earlier leads connected even when hidden in a drawing.", "La tidligere kabler stå i selv om de er skjult på bildet.", "Оставьте уже подключённые кабели на месте, даже если на рисунке их не видно.", "Lass angeschlossene Kabel auch dann eingesteckt, wenn sie im Bild fehlen."]
 droidbot-2:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
@@ -78,6 +103,15 @@ four-wheel-sumo:
     - ["4 rims (56145) with 56 mm tyres (55976). Smaller tyres would let the light sensor touch the floor.", "4 felger (56145) med 56 mm dekk (55976). Med mindre dekk ville lyssensoren ta i gulvet.", "4 диска (56145) с шинами диаметром 56 мм (55976). С шинами меньшего диаметра датчик света заденет пол.", "4 Felgen (56145) mit 56-mm-Reifen (55976). Bei kleineren Reifen würde der Lichtsensor den Boden berühren."]
   code:
     - ["Use the EV3 brick, colour sensor and ultrasonic sensor. They should fit in the NXT positions by calculation.", "Bruk EV3-kloss, fargesensor og ultralydsensor fra EV3. Etter beregningene passer de der NXT-delene sitter.", "Используйте блок, датчик цвета и ультразвуковой датчик EV3. По расчётам они встанут на места деталей NXT.", "Verwende EV3-Stein, EV3-Farbsensor und EV3-Ultraschallsensor. Rechnerisch passen sie an die Stellen der NXT-Teile."]
+gyro-boy:
+  base:
+    - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
+  frame:
+    - ["Build the stand first. Keep it for startup.", "Bygg stativet først. Bruk det ved oppstart.", "Сначала соберите подставку. Она понадобится при запуске.", "Baue zuerst den Ständer. Du brauchst ihn beim Start."]
+  fit:
+    - ["Keep the motors off. Coloured lines show black cables.", "La motorene være slått av. Fargede linjer viser svarte kabler.", "Не включайте моторы. Цветные линии обозначают чёрные кабели.", "Lass die Motoren aus. Farbige Linien zeigen die schwarzen Kabel."]
+  details:
+    - ["48 stand pieces, 235 robot pieces and 7 cables. Set aside four 25 cm, two 35 cm and one 50 cm cable.", "48 deler til stativet, 235 til roboten og 7 kabler. Legg frem fire på 25 cm, to på 35 cm og én på 50 cm.", "48 деталей подставки, 235 деталей робота и 7 кабелей. Отложите четыре кабеля по 25 см, два по 35 см и один на 50 см.", "48 Teile für den Ständer, 235 für den Roboter und 7 Kabel. Lege vier mit 25 cm, zwei mit 35 cm und eins mit 50 cm bereit."]
 homi3: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 im-possible-too:
   sets:

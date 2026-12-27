@@ -140,11 +140,6 @@ module.exports = function stage(dist) {
   }
   const needs=yaml.parse(get('lessons/needs.yml')), variants=yaml.parse(get('lessons/variants.yml'));
   const sets=Object.fromEntries(Object.entries(yaml.parse(get('lessons/sets.yml'))).map(([id,list])=>[id,list.split(' ')]));
-  for (const [id,{designer,use}] of Object.entries(own)) {
-    if (!designer || !use) continue;
-    assert.ok(use.every(translated),id);
-    needs[id]=[0,1,2,3].map(i=>use.map(line=>line[i]).join('\n'));
-  }
   for (const [id,list] of Object.entries(sets))
     assert.ok(items.some(item=>item.profiles.some(p=>p.id===id)) && list.every(set=>Object.hasOwn(labels,'short-'+set)),id);
   const versions=items.filter(item=>item.profiles.length>1).flatMap(item=>item.profiles.map(p=>p.id));
