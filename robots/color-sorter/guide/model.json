@@ -209,10 +209,10 @@
   },
   {
    "text": [
-    "Lower the wide frame onto both pins.",
-    "Senk den brede rammen på begge pinnene.",
-    "Опустите широкую рамку на оба штифта.",
-    "Setze den breiten Rahmen auf beide Stifte."
+    "Lower the wide light grey frame onto both pins.",
+    "Senk den brede lysegrå rammen på begge pinnene.",
+    "Опустите широкую светло-серую рамку на оба штифта.",
+    "Setze den breiten hellgrauen Rahmen auf beide Stifte."
    ],
    "parts": "64179-71:1",
    "page": 7
@@ -259,20 +259,20 @@
   },
   {
    "text": [
-    "Plug the 25 cm lead into 3.\nKeep both leads connected and feed the free end of 3 through the white frame.",
-    "Koble kabelen på 25 cm til 3.\nLa begge kablene stå i og tre den løse enden av 3 gjennom den hvite rammen.",
-    "Подключите кабель 25 см к порту 3.\nОставьте оба кабеля подключёнными и проденьте свободный конец кабеля 3 через белую раму.",
-    "Stecke das 25-cm-Kabel in 3.\nLass beide Kabel angeschlossen und fädle das freie Ende von 3 durch den weißen Rahmen."
+    "Plug the 25 cm lead into 3.\nLeave both leads connected, with 1 outside the grey frame.",
+    "Koble kabelen på 25 cm til 3.\nLa begge kablene stå i, med 1 utenfor den grå rammen.",
+    "Подключите кабель 25 см к порту 3.\nОставьте оба кабеля подключёнными, а кабель 1 снаружи серой рамки.",
+    "Stecke das 25-cm-Kabel in 3.\nLass beide Kabel angeschlossen und Kabel 1 außen am grauen Rahmen."
    ],
    "parts": "",
    "page": 11
   },
   {
    "text": [
-    "Slide the EV3 down along cable 3 with the buttons low.\nIf plug 1, its latch or wire touches the frame, lift out and reroute before trying again.\nHold the EV3 until both uprights are fitted.",
-    "Senk EV3 langs kabel 3 med knappene nederst.\nLøft ut og legg om kabelen hvis plugg 1, låsen eller ledningen berører rammen.\nHold EV3 til begge stolpene sitter.",
-    "Опустите EV3 вдоль кабеля 3 кнопками вниз по наклону.\nЕсли штекер 1, защёлка или провод касаются рамы, поднимите EV3 и переложите кабель.\nДержите EV3 до установки обеих стоек.",
-    "Schiebe den EV3 am Kabel 3 entlang nach unten, mit den Tasten unten.\nBerühren Stecker 1, Rastnase oder Kabel den Rahmen, hebe den EV3 heraus und verlege das Kabel neu.\nHalte den EV3 fest, bis beide Stützen sitzen."
+    "Thread lead 3 through the grey frame and lower the EV3 buttons first.\nIf plug 1, its latch or wire touches the frame, lift out and reroute.\nHold the EV3 until both uprights are fitted.",
+    "Tre kabel 3 gjennom den grå rammen og senk EV3 med knappene nederst.\nLøft ut og legg om kabelen hvis plugg 1, låsen eller ledningen berører rammen.\nHold EV3 til begge stolpene sitter.",
+    "Проденьте кабель 3 через серую рамку и опустите EV3 кнопками вниз по наклону.\nЕсли штекер 1, защёлка или провод касаются рамки, поднимите EV3 и переложите кабель.\nДержите EV3 до установки обеих стоек.",
+    "Fädle Kabel 3 durch den grauen Rahmen und senke den EV3 mit den Tasten voraus ab.\nBerühren Stecker 1, Rastnase oder Kabel den Rahmen, hebe ihn an und verlege das Kabel neu.\nHalte den EV3 bis zur zweiten Stütze fest."
    ],
    "parts": "",
    "page": 12
@@ -1159,10 +1159,10 @@
   },
   {
    "text": [
-    "Connect the 35 cm lead from 1 to the touch sensor.\nLoop it loosely outside the gears, clear of the white frame and motor.",
-    "Koble kabelen på 35 cm fra 1 til trykksensoren.\nLegg en løs løkke utenfor tannhjulene, klar av den hvite rammen og motoren.",
-    "Подключите кабель 35 см от порта 1 к датчику касания.\nПроложите свободную петлю снаружи шестерён, не задевая белую раму и мотор.",
-    "Verbinde das 35-cm-Kabel von 1 mit dem Berührungssensor.\nLege eine lockere Schlaufe außerhalb der Zahnräder, mit Abstand zum weißen Rahmen und zum Motor."
+    "Connect the 35 cm lead from 1 to the touch sensor.\nLoop it loosely outside the gears, clear of the frame and motor.",
+    "Koble kabelen på 35 cm fra 1 til trykksensoren.\nLegg en løs løkke utenfor tannhjulene, klar av rammen og motoren.",
+    "Подключите кабель 35 см от порта 1 к датчику касания.\nПроложите свободную петлю снаружи шестерён, не задевая раму и мотор.",
+    "Verbinde das 35-cm-Kabel von 1 mit dem Berührungssensor.\nLege eine lockere Schlaufe außerhalb der Zahnräder, mit Abstand zu Rahmen und Motor."
    ],
    "parts": "",
    "page": 58
@@ -2379,30 +2379,30 @@
   },
   {
    "text": [
-    "Power off, roll towards the switch by hand and stop at the first click.\nStop even without a click at a 3 mm horizontal gap from the wheel axis.\nMeasure to the switch-side hinge of mounting link 6, never the peg.",
-    "Med strømmen av ruller du for hånd mot bryteren og stopper ved første klikk.\nStopp selv uten klikk ved 3 mm vannrett avstand fra hjulaksen.\nMål til hengslet nærmest bryteren på festeledd 6, aldri til tappen.",
-    "При выключенном питании катите ленту вручную к датчику до первого щелчка.\nОстановитесь даже без щелчка на расстоянии 3 мм по горизонтали от оси колеса.\nИзмеряйте до шарнира крепёжного звена 6 со стороны датчика, не до штифта.",
-    "Schalte aus, rolle von Hand zum Taster und stoppe beim ersten Klick.\nStoppe auch ohne Klick bei 3 mm waagerechtem Abstand zur Radachse.\nMiss bis zum tasterseitigen Gelenk von Befestigungsglied 6, niemals zum Stift."
+    "Power off, roll by hand towards the switch until it clicks.\nStop at a 3 mm horizontal gap from wheel axis to link 6’s switch-side hinge even without a click.\nWithout a click, check switch, bumper and link positions before retrying.",
+    "Slå av og rull for hånd mot bryteren til den klikker.\nStopp uansett ved 3 mm vannrett avstand fra hjulaksen til hengselet på ledd 6 nærmest bryteren.\nUten klikk må du sjekke bryteren, støtfangeren og leddene før nytt forsøk.",
+    "Отключите питание и катите вручную к кнопке до щелчка.\nОбязательно остановитесь при зазоре 3 мм по горизонтали от оси колеса до ближнего к кнопке шарнира звена 6.\nБез щелчка проверьте кнопку, упор и звенья и повторите проверку.",
+    "Schalte aus und rolle von Hand bis zum Klicken des Tasters.\nStoppe spätestens bei 3 mm waagerechtem Abstand zwischen Radachse und tasterseitigem Gelenk von Glied 6.\nOhne Klicken erst Taster, Anschlag und Glieder prüfen und erneut versuchen."
    ],
    "parts": "",
    "page": 114
   },
   {
    "text": [
-    "Mark the outlet at the click and measure away from the switch.\nTry 40 mm cups on 48 mm centres, 68 mm ahead of the belt centreline.\nUse blue 6 mm, green 54 mm, yellow 102 mm and red 150 mm.",
-    "Merk utløpet ved klikket og mål bort fra bryteren.\nPrøv kopper på 40 mm med 48 mm mellom sentrene og 68 mm foran beltets midtlinje.\nBruk blå 6 mm, grønn 54 mm, gul 102 mm og rød 150 mm.",
-    "При щелчке отметьте положение выхода и измеряйте от отметки в сторону от датчика.\nШирина чашек 40 мм, шаг 48 мм, центры на 68 мм впереди осевой линии ленты.\nСиняя на 6 мм, зелёная на 54 мм, жёлтая на 102 мм, красная на 150 мм.",
-    "Markiere den Auslass beim Klick und miss vom Taster weg.\nProbiere 40 mm breite Schalen mit 48 mm Mittenabstand und 68 mm vor der Bandmitte.\nBlau 6 mm, Grün 54 mm, Gelb 102 mm und Rot 150 mm."
+    "Only after a click, mark the outlet centre.\nSpace 40 mm cups on 48 mm centres, 68 mm before the belt centreline.\nMeasure away from the switch, blue 6 mm, green 54, yellow 102, red 150.",
+    "Fortsett bare ved klikk og merk utløpets midtpunkt.\nPlasser 40 mm kopper med 48 mm senteravstand 68 mm foran beltets midtlinje.\nMål bort fra bryteren, blå 6 mm, grønn 54, gul 102 og rød 150.",
+    "Продолжайте только после щелчка и отметьте центр выхода в этом положении.\nПоставьте чашки диаметром 40 мм на 68 мм перед осевой линией ленты, между центрами 48 мм.\nОтмерьте от отметки в сторону от кнопки 6, 54, 102 и 150 мм.",
+    "Erst nach dem Klicken die Mitte des Auslasses markieren.\nStelle 40-mm-Schalen 68 mm vor die Bandmittellinie, mit 48 mm Abstand zwischen den Mittelpunkten.\nMiss vom Taster weg, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
    ],
    "parts": "",
    "page": 114
   },
   {
    "text": [
-    "Check each empty trip by hand, about 18°, 162°, 306° and 450° at D.\nRoll back by hand to the first click or the 3 mm limit at the switch-side hinge of link 6.\nKeep the cam down and power off.",
-    "Sjekk hver tur tom for hånd, omtrent 18°, 162°, 306° og 450° på D.\nRull tilbake for hånd til første klikk eller grensen på 3 mm ved hengslet nærmest bryteren på ledd 6.\nHold kammen nede og strømmen av.",
-    "Проверьте ход без груза вручную, примерно 18°, 162°, 306° и 450° на D.\nВерните вручную до первого щелчка или предела 3 мм у шарнира звена 6 со стороны датчика.\nКулачок внизу, питание выключено.",
-    "Prüfe jede Leerfahrt von Hand, etwa 18°, 162°, 306° und 450° an D.\nRolle von Hand bis zum ersten Klick oder zur Grenze von 3 mm am tasterseitigen Gelenk von Glied 6 zurück.\nLass den Nocken unten und den Strom aus."
+    "Leave power off and the cam down.\nRoll the empty outlet by hand to each cup centre in turn.\nReturn after each trip to the first click and stop the test at 3 mm without a click as in step 233.",
+    "La strømmen være av og kammen nede.\nRull det tomme utløpet for hånd til midten av hver kopp etter tur.\nRull tilbake til første klikk etter hver tur og avbryt ved 3 mm uten klikk som i trinn 233.",
+    "Оставьте питание выключенным, а кулачок опущенным.\nВручную подведите выход пустого лотка по очереди к центру каждой чашки.\nКаждый раз возвращайте до первого щелчка, а при зазоре 3 мм без щелчка прервите проверку, как в шаге 233.",
+    "Lass den EV3 aus und den Nocken unten.\nRolle den leeren Auslass von Hand nacheinander über jede Schalenmitte.\nKehre jedes Mal bis zum ersten Klicken zurück und brich ohne Klicken bei 3 mm ab wie in Schritt 233."
    ],
    "parts": "",
    "page": 114

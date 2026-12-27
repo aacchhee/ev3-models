@@ -1101,16 +1101,16 @@
       ],
       "text": [
         [
-          "Lower the wide frame onto both pins."
+          "Lower the wide light grey frame onto both pins."
         ],
         [
-          "Senk den brede rammen på begge pinnene."
+          "Senk den brede lysegrå rammen på begge pinnene."
         ],
         [
-          "Опустите широкую рамку на оба штифта."
+          "Опустите широкую светло-серую рамку на оба штифта."
         ],
         [
-          "Setze den breiten Rahmen auf beide Stifte."
+          "Setze den breiten hellgrauen Rahmen auf beide Stifte."
         ]
       ]
     },
@@ -1261,19 +1261,19 @@
       "text": [
         [
           "Plug the 25 cm lead into 3.",
-          "Keep both leads connected and feed the free end of 3 through the white frame."
+          "Leave both leads connected, with 1 outside the grey frame."
         ],
         [
           "Koble kabelen på 25 cm til 3.",
-          "La begge kablene stå i og tre den løse enden av 3 gjennom den hvite rammen."
+          "La begge kablene stå i, med 1 utenfor den grå rammen."
         ],
         [
           "Подключите кабель 25 см к порту 3.",
-          "Оставьте оба кабеля подключёнными и проденьте свободный конец кабеля 3 через белую раму."
+          "Оставьте оба кабеля подключёнными, а кабель 1 снаружи серой рамки."
         ],
         [
           "Stecke das 25-cm-Kabel in 3.",
-          "Lass beide Kabel angeschlossen und fädle das freie Ende von 3 durch den weißen Rahmen."
+          "Lass beide Kabel angeschlossen und Kabel 1 außen am grauen Rahmen."
         ]
       ]
     },
@@ -1298,24 +1298,24 @@
       ],
       "text": [
         [
-          "Slide the EV3 down along cable 3 with the buttons low.",
-          "If plug 1, its latch or wire touches the frame, lift out and reroute before trying again.",
+          "Thread lead 3 through the grey frame and lower the EV3 buttons first.",
+          "If plug 1, its latch or wire touches the frame, lift out and reroute.",
           "Hold the EV3 until both uprights are fitted."
         ],
         [
-          "Senk EV3 langs kabel 3 med knappene nederst.",
+          "Tre kabel 3 gjennom den grå rammen og senk EV3 med knappene nederst.",
           "Løft ut og legg om kabelen hvis plugg 1, låsen eller ledningen berører rammen.",
           "Hold EV3 til begge stolpene sitter."
         ],
         [
-          "Опустите EV3 вдоль кабеля 3 кнопками вниз по наклону.",
-          "Если штекер 1, защёлка или провод касаются рамы, поднимите EV3 и переложите кабель.",
+          "Проденьте кабель 3 через серую рамку и опустите EV3 кнопками вниз по наклону.",
+          "Если штекер 1, защёлка или провод касаются рамки, поднимите EV3 и переложите кабель.",
           "Держите EV3 до установки обеих стоек."
         ],
         [
-          "Schiebe den EV3 am Kabel 3 entlang nach unten, mit den Tasten unten.",
-          "Berühren Stecker 1, Rastnase oder Kabel den Rahmen, hebe den EV3 heraus und verlege das Kabel neu.",
-          "Halte den EV3 fest, bis beide Stützen sitzen."
+          "Fädle Kabel 3 durch den grauen Rahmen und senke den EV3 mit den Tasten voraus ab.",
+          "Berühren Stecker 1, Rastnase oder Kabel den Rahmen, hebe ihn an und verlege das Kabel neu.",
+          "Halte den EV3 bis zur zweiten Stütze fest."
         ]
       ],
       "routes": [
@@ -4166,19 +4166,19 @@
       "text": [
         [
           "Connect the 35 cm lead from 1 to the touch sensor.",
-          "Loop it loosely outside the gears, clear of the white frame and motor."
+          "Loop it loosely outside the gears, clear of the frame and motor."
         ],
         [
           "Koble kabelen på 35 cm fra 1 til trykksensoren.",
-          "Legg en løs løkke utenfor tannhjulene, klar av den hvite rammen og motoren."
+          "Legg en løs løkke utenfor tannhjulene, klar av rammen og motoren."
         ],
         [
           "Подключите кабель 35 см от порта 1 к датчику касания.",
-          "Проложите свободную петлю снаружи шестерён, не задевая белую раму и мотор."
+          "Проложите свободную петлю снаружи шестерён, не задевая раму и мотор."
         ],
         [
           "Verbinde das 35-cm-Kabel von 1 mit dem Berührungssensor.",
-          "Lege eine lockere Schlaufe außerhalb der Zahnräder, mit Abstand zum weißen Rahmen und zum Motor."
+          "Lege eine lockere Schlaufe außerhalb der Zahnräder, mit Abstand zu Rahmen und Motor."
         ]
       ]
     },
@@ -8282,24 +8282,24 @@
       "draw": [75, 120, 121, 208, 216, 217, 233, 234, 235, 243, 244, 345, 385, 386, 387],
       "text": [
         [
-          "Power off, roll towards the switch by hand and stop at the first click.",
-          "Stop even without a click at a 3 mm horizontal gap from the wheel axis.",
-          "Measure to the switch-side hinge of mounting link 6, never the peg."
+          "Power off, roll by hand towards the switch until it clicks.",
+          "Stop at a 3 mm horizontal gap from wheel axis to link 6’s switch-side hinge even without a click.",
+          "Without a click, check switch, bumper and link positions before retrying."
         ],
         [
-          "Med strømmen av ruller du for hånd mot bryteren og stopper ved første klikk.",
-          "Stopp selv uten klikk ved 3 mm vannrett avstand fra hjulaksen.",
-          "Mål til hengslet nærmest bryteren på festeledd 6, aldri til tappen."
+          "Slå av og rull for hånd mot bryteren til den klikker.",
+          "Stopp uansett ved 3 mm vannrett avstand fra hjulaksen til hengselet på ledd 6 nærmest bryteren.",
+          "Uten klikk må du sjekke bryteren, støtfangeren og leddene før nytt forsøk."
         ],
         [
-          "При выключенном питании катите ленту вручную к датчику до первого щелчка.",
-          "Остановитесь даже без щелчка на расстоянии 3 мм по горизонтали от оси колеса.",
-          "Измеряйте до шарнира крепёжного звена 6 со стороны датчика, не до штифта."
+          "Отключите питание и катите вручную к кнопке до щелчка.",
+          "Обязательно остановитесь при зазоре 3 мм по горизонтали от оси колеса до ближнего к кнопке шарнира звена 6.",
+          "Без щелчка проверьте кнопку, упор и звенья и повторите проверку."
         ],
         [
-          "Schalte aus, rolle von Hand zum Taster und stoppe beim ersten Klick.",
-          "Stoppe auch ohne Klick bei 3 mm waagerechtem Abstand zur Radachse.",
-          "Miss bis zum tasterseitigen Gelenk von Befestigungsglied 6, niemals zum Stift."
+          "Schalte aus und rolle von Hand bis zum Klicken des Tasters.",
+          "Stoppe spätestens bei 3 mm waagerechtem Abstand zwischen Radachse und tasterseitigem Gelenk von Glied 6.",
+          "Ohne Klicken erst Taster, Anschlag und Glieder prüfen und erneut versuchen."
         ]
       ]
     },
@@ -8310,24 +8310,24 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
       "text": [
         [
-          "Mark the outlet at the click and measure away from the switch.",
-          "Try 40 mm cups on 48 mm centres, 68 mm ahead of the belt centreline.",
-          "Use blue 6 mm, green 54 mm, yellow 102 mm and red 150 mm."
+          "Only after a click, mark the outlet centre.",
+          "Space 40 mm cups on 48 mm centres, 68 mm before the belt centreline.",
+          "Measure away from the switch, blue 6 mm, green 54, yellow 102, red 150."
         ],
         [
-          "Merk utløpet ved klikket og mål bort fra bryteren.",
-          "Prøv kopper på 40 mm med 48 mm mellom sentrene og 68 mm foran beltets midtlinje.",
-          "Bruk blå 6 mm, grønn 54 mm, gul 102 mm og rød 150 mm."
+          "Fortsett bare ved klikk og merk utløpets midtpunkt.",
+          "Plasser 40 mm kopper med 48 mm senteravstand 68 mm foran beltets midtlinje.",
+          "Mål bort fra bryteren, blå 6 mm, grønn 54, gul 102 og rød 150."
         ],
         [
-          "При щелчке отметьте положение выхода и измеряйте от отметки в сторону от датчика.",
-          "Ширина чашек 40 мм, шаг 48 мм, центры на 68 мм впереди осевой линии ленты.",
-          "Синяя на 6 мм, зелёная на 54 мм, жёлтая на 102 мм, красная на 150 мм."
+          "Продолжайте только после щелчка и отметьте центр выхода в этом положении.",
+          "Поставьте чашки диаметром 40 мм на 68 мм перед осевой линией ленты, между центрами 48 мм.",
+          "Отмерьте от отметки в сторону от кнопки 6, 54, 102 и 150 мм."
         ],
         [
-          "Markiere den Auslass beim Klick und miss vom Taster weg.",
-          "Probiere 40 mm breite Schalen mit 48 mm Mittenabstand und 68 mm vor der Bandmitte.",
-          "Blau 6 mm, Grün 54 mm, Gelb 102 mm und Rot 150 mm."
+          "Erst nach dem Klicken die Mitte des Auslasses markieren.",
+          "Stelle 40-mm-Schalen 68 mm vor die Bandmittellinie, mit 48 mm Abstand zwischen den Mittelpunkten.",
+          "Miss vom Taster weg, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
         ]
       ]
     },
@@ -8338,24 +8338,24 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
       "text": [
         [
-          "Check each empty trip by hand, about 18°, 162°, 306° and 450° at D.",
-          "Roll back by hand to the first click or the 3 mm limit at the switch-side hinge of link 6.",
-          "Keep the cam down and power off."
+          "Leave power off and the cam down.",
+          "Roll the empty outlet by hand to each cup centre in turn.",
+          "Return after each trip to the first click and stop the test at 3 mm without a click as in step 233."
         ],
         [
-          "Sjekk hver tur tom for hånd, omtrent 18°, 162°, 306° og 450° på D.",
-          "Rull tilbake for hånd til første klikk eller grensen på 3 mm ved hengslet nærmest bryteren på ledd 6.",
-          "Hold kammen nede og strømmen av."
+          "La strømmen være av og kammen nede.",
+          "Rull det tomme utløpet for hånd til midten av hver kopp etter tur.",
+          "Rull tilbake til første klikk etter hver tur og avbryt ved 3 mm uten klikk som i trinn 233."
         ],
         [
-          "Проверьте ход без груза вручную, примерно 18°, 162°, 306° и 450° на D.",
-          "Верните вручную до первого щелчка или предела 3 мм у шарнира звена 6 со стороны датчика.",
-          "Кулачок внизу, питание выключено."
+          "Оставьте питание выключенным, а кулачок опущенным.",
+          "Вручную подведите выход пустого лотка по очереди к центру каждой чашки.",
+          "Каждый раз возвращайте до первого щелчка, а при зазоре 3 мм без щелчка прервите проверку, как в шаге 233."
         ],
         [
-          "Prüfe jede Leerfahrt von Hand, etwa 18°, 162°, 306° und 450° an D.",
-          "Rolle von Hand bis zum ersten Klick oder zur Grenze von 3 mm am tasterseitigen Gelenk von Glied 6 zurück.",
-          "Lass den Nocken unten und den Strom aus."
+          "Lass den EV3 aus und den Nocken unten.",
+          "Rolle den leeren Auslass von Hand nacheinander über jede Schalenmitte.",
+          "Kehre jedes Mal bis zum ersten Klicken zurück und brich ohne Klicken bei 3 mm ab wie in Schritt 233."
         ]
       ]
     },

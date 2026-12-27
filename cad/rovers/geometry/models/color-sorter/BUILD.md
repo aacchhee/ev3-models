@@ -156,7 +156,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 
 ### 16 · [LEGO p. 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=7)
 
-1. Lower the wide frame onto both pins.
+1. Lower the wide light grey frame onto both pins.
 
 1 × `64179-71`
 
@@ -199,14 +199,14 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 21 · [LEGO p. 11](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=11)
 
 1. Plug the 25 cm lead into 3.
-2. Keep both leads connected and feed the free end of 3 through the white frame.
+2. Leave both leads connected, with 1 outside the grey frame.
 
 ![Step 21](../../../../../robots/color-sorter/guide/21.webp)
 
 ### 22 · [LEGO p. 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=12)
 
-1. Slide the EV3 down along cable 3 with the buttons low.
-2. If plug 1, its latch or wire touches the frame, lift out and reroute before trying again.
+1. Thread lead 3 through the grey frame and lower the EV3 buttons first.
+2. If plug 1, its latch or wire touches the frame, lift out and reroute.
 3. Hold the EV3 until both uprights are fitted.
 
 ![Step 22](../../../../../robots/color-sorter/guide/22.webp)
@@ -920,7 +920,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 111 · [LEGO p. 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=58)
 
 1. Connect the 35 cm lead from 1 to the touch sensor.
-2. Loop it loosely outside the gears, clear of the white frame and motor.
+2. Loop it loosely outside the gears, clear of the frame and motor.
 
 ![Step 111](../../../../../robots/color-sorter/guide/111.webp)
 
@@ -1907,25 +1907,25 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 
 ### 233 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Power off, roll towards the switch by hand and stop at the first click.
-2. Stop even without a click at a 3 mm horizontal gap from the wheel axis.
-3. Measure to the switch-side hinge of mounting link 6, never the peg.
+1. Power off, roll by hand towards the switch until it clicks.
+2. Stop at a 3 mm horizontal gap from wheel axis to link 6’s switch-side hinge even without a click.
+3. Without a click, check switch, bumper and link positions before retrying.
 
 ![Step 233](../../../../../robots/color-sorter/guide/233.webp)
 
 ### 234 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Mark the outlet at the click and measure away from the switch.
-2. Try 40 mm cups on 48 mm centres, 68 mm ahead of the belt centreline.
-3. Use blue 6 mm, green 54 mm, yellow 102 mm and red 150 mm.
+1. Only after a click, mark the outlet centre.
+2. Space 40 mm cups on 48 mm centres, 68 mm before the belt centreline.
+3. Measure away from the switch, blue 6 mm, green 54, yellow 102, red 150.
 
 ![Step 234](../../../../../robots/color-sorter/guide/234.webp)
 
 ### 235 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
-1. Check each empty trip by hand, about 18°, 162°, 306° and 450° at D.
-2. Roll back by hand to the first click or the 3 mm limit at the switch-side hinge of link 6.
-3. Keep the cam down and power off.
+1. Leave power off and the cam down.
+2. Roll the empty outlet by hand to each cup centre in turn.
+3. Return after each trip to the first click and stop the test at 3 mm without a click as in step 233.
 
 ![Step 235](../../../../../robots/color-sorter/guide/235.webp)
 
