@@ -44,7 +44,7 @@ class RoundTiming(TestCase):
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             warned.extend(name for step in lesson.steps() if "Add a wait" in step)
         # Compare every published model lesson, including motor loops, with the reference compiler.
-        self.assertEqual(digest.hexdigest(), "779e4193c5126fc144e9b8997c1d4c90017c5fdc50da183aac57d6b99ac5eeac")
+        self.assertEqual(digest.hexdigest(), "569f4c7235f58ffbdd7c80ed036705664831c4ee8cf6314dc872c2ce865a7b12")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
         self.assertEqual(warned, ["dinosaur", "droid", "tracker", "web"])

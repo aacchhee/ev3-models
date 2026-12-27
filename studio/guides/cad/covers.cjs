@@ -81,6 +81,7 @@ if (group === undefined) {
   assert(Object.hasOwn(covers,group));
   if (group === 'pilot') process.env.EV3_CAD_SOURCE = path.join(build,'cad.json');
   for (const [id,eye,count] of covers[group]) {
+    if (require('./planned.cjs')(id)) continue;
     const parts = assembly(group,id);
     assert.equal(parts.length,count,id);
     const file = path.join(out,id+'.png');

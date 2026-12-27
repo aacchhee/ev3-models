@@ -6,5 +6,6 @@
     "discovery-dual"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/discovery/model.ldr"
+  "model": "cad/lessons/geometry/models/discovery/assembly.ldr",
+  "plan": "cad/lessons/geometry/models/discovery/plan.json"
 }

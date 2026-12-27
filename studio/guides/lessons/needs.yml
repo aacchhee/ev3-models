@@ -38,13 +38,13 @@ discovery:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   options:
-    - ["Use the touch sensor with one colour sensor. For the dual version, add 1 colour sensor (95650).", "Bruk trykksensoren sammen med én fargesensor. Til den doble varianten trenger du 1 ekstra fargesensor (95650).", "Если датчик цвета один, используйте его вместе с датчиком касания. Для версии с двумя датчиками добавьте 1 датчик цвета (95650).", "Verwende bei einem Farbsensor auch den Berührungssensor. Ergänze für die Variante mit zwei Sensoren 1 Farbsensor (95650)."]
+    - ["If you fit one colour sensor (95650), mount it on the right. Input 1 is for touch (95648) or the left colour sensor.", "Hvis du bruker én fargesensor (95650), monterer du den til høyre. Bruk inngang 1 til trykksensoren (95648) eller venstre fargesensor.", "Если датчик цвета (95650) один, установите его справа. К входу 1 подключите датчик касания (95648) или левый датчик цвета.", "Einen einzelnen Farbsensor (95650) montierst du rechts. An Eingang 1 kommt der Berührungssensor (95648) oder der linke Farbsensor."]
 discovery-dual:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
     - ["1 colour sensor (95650)", "1 fargesensor (95650)", "1 датчик цвета (95650)", "1 Farbsensor (95650)"]
-  source:
+  details:
     - ["Core 45544 and Home 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
 domabot:
   devices:
@@ -69,17 +69,23 @@ droidbot-2:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
     - ["1 colour sensor (95650)", "1 fargesensor (95650)", "1 датчик цвета (95650)", "1 Farbsensor (95650)"]
-  source:
-    - ["Core 45544 and Home 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
+  fit:
+    - ["Both colour sensors must face down. Leave the touch sensor unplugged.", "Begge fargesensorene skal vende ned. La trykksensoren være frakoblet.", "Оба датчика цвета направьте вниз. Датчик касания не подключайте.", "Richte beide Farbsensoren nach unten. Lass den Berührungssensor ausgesteckt."]
   alternatives:
-    - ["With just one sensor, choose a project that uses one.", "Har du bare én sensor, velg et prosjekt som bruker én.", "Если датчик один, выберите проект для одного датчика.", "Mit nur einem Sensor wähle ein Projekt für einen Sensor."]
+    - ["With only one colour sensor, build Discovery with the right sensor instead.", "Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.", "Если датчик цвета один, соберите Discovery с датчиком справа.", "Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen."]
+  details:
+    - ["Core 45544 and Home 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
 droidbot-jr:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   alternatives:
     - ["The guide shows 6 beams with 13 holes (41239). The set has 4. See step 46 for substitutes.", "Veiledningen viser 6 bjelker med 13 hull (41239). Settet har 4. Se alternativer i trinn 46.", "В инструкции 6 балок на 13 отверстий (41239), а в наборе 4. Замены показаны на шаге 46.", "Die Anleitung zeigt 6 Balken mit 13 Löchern (41239). Im Set sind 4. Schritt 46 zeigt den Ersatz."]
 east3r-bunny: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
-endeavour: ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+endeavour:
+  base:
+    - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
+  code:
+    - ["For the approach exercise, connect the touch sensor (95648) to 1 and the ultrasonic sensor (95652) to 4.", "For å kjøre mot en hindring kobler du trykksensoren (95648) til 1 og ultralydsensoren (95652) til 4.", "Для подъезда к препятствию подключите датчик касания (95648) к входу 1, а ультразвуковой датчик (95652) к входу 4.", "Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor (95648) mit Eingang 1 und den Ultraschallsensor (95652) mit Eingang 4."]
 enterprise:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]

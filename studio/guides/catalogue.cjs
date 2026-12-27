@@ -99,7 +99,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
           const ref=sourcePage || (pages===1 && !plate?1:0);
           for (const part of tray?.split(' ')||[]) {
             assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
-            assert.ok(plate && fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0,id);
+            assert.ok((plate || (ref > 0 && ref <= pages)) && fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0,id);
           }
           const figure=(plate?' data-plate="'+plateName(plate)+'"':'')+(tray?' data-tray="'+tray+'"':'')+(hint==null?'':' data-hint="'+hint+'"');
           const inventory=parts?'<small class="stepParts">'+escapeText(parts)+'</small>':'';

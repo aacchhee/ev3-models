@@ -49,6 +49,7 @@ secondLeft: ["Green frame: the same step seen from the robot's left side.", "Gr�
 secondRight: ["Green frame: the same step seen from the robot's right side.", "Grønn ramme: samme trinn sett fra robotens høyre side.", "В зелёной рамке: тот же шаг, вид с правой стороны робота.", "Grüner Rahmen: derselbe Schritt von der rechten Seite des Roboters."]
 moduleView: ["Build this part separately.", "Bygg denne delen for seg.", "Соберите этот узел отдельно.", "Baue diese Baugruppe separat."]
 fitModule: ["Attach the completed part.", "Fest den ferdige delen.", "Установите собранный узел.", "Bringe die fertige Baugruppe an."]
+roverRedraw: ["Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)", "Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0)", "Перерисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0)", "Von Brick Studio mit Teilen von LDraw.org neu gezeichnet (CC BY 2.0 und 4.0)"]
 redraw: ["Redrawn views by Brick Studio with LDraw.org parts", "Nye tegninger fra Brick Studio med deler fra LDraw.org", "Новые иллюстрации Brick Studio с деталями LDraw.org", "Neue Zeichnungen von Brick Studio mit Teilen von LDraw.org"]
 credits:
   - "Original drawings by Sanjay and Arvind Seshan · © 2020 EV3Lessons.com · Pages adapted, translated and arranged by step"
@@ -193,6 +194,8 @@ checked: [Checked, Kontroll, Проверка, Geprüft]
 
 modelDirectory: ["Model files", "Modellfiler", "Файлы модели", "Modelldateien"]
 
+colourLeft: ["Left colour sensor", "Venstre fargesensor", "Левый датчик цвета", "Linker Farbsensor"]
+colourRight: ["Right colour sensor", "Høyre fargesensor", "Правый датчик цвета", "Rechter Farbsensor"]
 wireLeft: ["Left motor", "Venstre motor", "Левый мотор", "Linker Motor"]
 wireRight: ["Right motor", "Høyre motor", "Правый мотор", "Rechter Motor"]
 role-left: ["Left drive", "Venstre drivmotor", "Левый привод", "Linker Antrieb"]

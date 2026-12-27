@@ -1,5 +1,6 @@
 """Independent inventories and branch checks for the EV3Lessons collection."""
 
+from itertools import chain, repeat
 from unittest import TestCase
 
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Quadcopter
@@ -86,12 +87,49 @@ class Designs(TestCase):
 
     def test_stopping_and_line_direction(self):
         self.assertEqual([r[-1] for r in replay("homi3").data.rows], [0, 30, 55, -10, -55])
-        for contact, mm in ((100, 300), (0, 2550), (0, 200)):
-            events, _, _ = simulate(e.endeavour(), inputs={1: (16, [contact]), 4: (30, [mm])})
-            self.assertFalse(moves(events))
         self.assertFalse(moves(simulate(e.droidbot_jr(), inputs={4: (33, [25])})[0]))
         self.assertEqual([m[1] for m in moves(replay("droidbot-jr").events)], [-15, -15])  # the sensor looks backwards
         self.assertFalse(moves(simulate(e.roost3r(), inputs={4: (33, [26])})[0]))
+
+    def test_endeavour_approaches_and_brakes_for_each_stop(self):
+        for contact, mm in ((100, 300), (0, 2550), (0, 200)):
+            for initial_clear in (False, True):
+                with self.subTest(contact=contact, mm=mm, initial_clear=initial_clear):
+                    contacts = [0, contact] if initial_clear else [contact]
+                    distances = [201, mm] if initial_clear else [mm]
+                    events, status, data = simulate(e.endeavour(), inputs={
+                        1: (16, contacts), 4: (30, distances),
+                    }, motor_types={0: 126, 3: 126})
+                    self.assertEqual(status[-1], Result.DONE)
+                    self.assertEqual([r[1:] for r in data.rows],
+                                     list(zip([p // 100 for p in contacts], distances)))
+                    motion = ([("sync", 0, 6, 15, 0, 150, 1)] if initial_clear else [])
+                    self.assertEqual([a for a in events if a[0] in ("sync", "stop", "show")],
+                                     motion + [("stop", 0, 15, 1), ("show", "Stop", 0, contact // 100, mm),
+                                               ("stop", 0, 15, 0)])
+
+    def test_endeavour_remapped_timeout_and_sensor_errors(self):
+        lesson = e.endeavour(left_motor="D", right_motor="B", tool_motor=None,
+                             touch=2, gyro=None, ultrasonic=1)
+        events, status, data = simulate(lesson, inputs={2: (16, [0] * 5), 1: (30, [201] * 5)},
+                                        motor_types={0: 126, 2: 126, 3: 7})
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual([r[1:] for r in data.rows], [(0, 201)] * 5)
+        self.assertEqual([a for a in events if a[0] in ("sync", "stop", "show")],
+                         [("sync", 0, 10, 15, 0, 150, 1)] * 5 +
+                         [("stop", 0, 15, 1), ("show", "Approach timeout", 0), ("stop", 0, 15, 0)])
+
+        for inputs, port, reason in (
+            ({2: (126, []), 1: (30, [500])}, 2, Result.NO_TOUCH),
+            ({2: (16, [0]), 1: (33, [])}, 1, Result.WRONG_SENSOR),
+            ({2: (16, [0, 0]), 1: (30, chain([500], repeat(-1)))}, 1, Result.INVALID_SAMPLE),
+        ):
+            with self.subTest(reason=reason):
+                events, status, data = simulate(lesson, inputs=inputs, motor_types={3: 7})
+                self.assertEqual(status[2:], [port, reason])
+                self.assertFalse(data.complete)
+                self.assertEqual(moves(events), [(10, 15, 150)] if reason == Result.INVALID_SAMPLE else [])
+                self.assertIn(("stop", 0, 15, 0), events)
 
     def test_ring_edge_precedes_tool_and_motion(self):
         self.assertEqual(moves(replay("triple-torque").events), [(6, -15, 270)])
