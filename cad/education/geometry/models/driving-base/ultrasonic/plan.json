@@ -218,6 +218,10 @@
   "illustrations": {
     "ultrasonic-04": {
       "manual": true
+    },
+    "ultrasonic-03": {
+      "roll": 43,
+      "fullInset": true
     }
   },
   "leadTrays": {

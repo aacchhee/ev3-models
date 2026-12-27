@@ -255,7 +255,19 @@
       "sample": true
     },
     "cuboid-ready": {
-      "sample": true
+      "width": 1300
+    },
+    "cuboid-02": {
+      "roll": -23,
+      "width": 1340
+    },
+    "cuboid-centres": {
+      "roll": -23,
+      "width": 1240
+    },
+    "cuboid-03": {
+      "roll": -23,
+      "width": 1250
     }
   }
 }

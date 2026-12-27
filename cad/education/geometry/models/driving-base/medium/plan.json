@@ -980,6 +980,35 @@
         "size": [500, 198],
         "colourSleeves": true,
         "include": [621]
+      },
+      "roll": 38,
+      "fullInset": true
+    },
+    "medium-right-key": {
+      "fullInset": true
+    },
+    "medium-right-lock": {
+      "roll": -15
+    },
+    "medium-left-key": {
+      "fullInset": true
+    },
+    "medium-left-lock": {
+      "roll": 15
+    },
+    "medium-06": {
+      "width": 1240
+    },
+    "medium-ends": {
+      "opposite": [
+        [0.79, -0.155, 0.59],
+        [-0.79, -0.155, 0.59]
+      ],
+      "mountedDepth": {
+        "axle": 639,
+        "parts": [634, 637],
+        "shaftPair": [635, 639, 638],
+        "size": [955, 185]
       }
     }
   },

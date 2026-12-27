@@ -90,7 +90,8 @@ def section(draw, detail, parts):
     axis = matrix[:3, 0]
     eye = (0, 0, 1) if abs(axis[2]) < .5 else (1, 0, 0)
     up = (0, -1, 0)
-    support = [(*parts[key], detail.get("colourSleeves", False)) for key in detail["parts"]]
+    support = [(*parts[key], detail.get("colourSleeves", False) or key in detail.get("highlight", []))
+               for key in detail["parts"]]
     shaft = [(*parts[i], True) for i in detail.get("shaftPair", [detail["axle"]])]
     w, h = detail["size"]
     lo, hi = draw.frame(shaft + [(*parts[i], True) for i in detail.get("include", [])], eye)
@@ -175,11 +176,55 @@ def connections_view(draw, dest, n, old, pulls, frame, spec, opts):
         if not draw.inset(page, detail, draw.step.busy):
             raise ValueError(f"Step {n}, no room for the mating face")
         return page
+    if "opposite" in spec:
+        # The 6L shaft fills the two inner openings. Look into the outer
+        # sockets in turn, keeping both new axles in each projection.
+        from PIL import Image, ImageDraw
+        opening = [(p, v, h) for p, v, h in rings if p[0]*v[0] > 0]
+        if len(opening) != 2 or any(h.arm is None for _, _, h in opening):
+            raise ValueError("Check both crossbar ends")
+        page = Image.new("RGB", (1500, 1200), "white")
+        for j, eye in enumerate(spec["opposite"]):
+            targets = [m for m in opening if np.dot(m[1], eye) > 0]
+            view = Sight(meshes, range(len(old), len(ids)), targets)
+            if len(targets) != 1 or any(view.look(eye)):
+                raise ValueError(f"Step {n}, check the crossbar opening in view {j+1}")
+            plate = draw.step(dest, None if j else n, old, new, eye, arrows=arrows,
+                              W=1444 if j else 1500, H=460 if j else 690, rings=targets,
+                              boxparts=[] if j else opts["boxparts"])
+            page.paste(plate, (28, 710) if j else (0, 0))
+        pen = ImageDraw.Draw(page)
+        pen.rounded_rectangle((24, 706, 1476, 1174), 14, outline=(120, 200, 165), width=4)
+        pen.text((50, 716), "↻", font=draw.F(56), fill=draw.DARK)
+        return page
     sight = Sight(meshes, [] if whole else range(len(old), len(ids)), rings, tips=ends)
-    eye, _, hidden = plan(sight, step["eye"], turn=True)
+    eye, _, hidden = plan(sight, spec.get("close", step["eye"]), turn=True)
     if hidden or any(sight.look(eye)):
         raise ValueError(f"Step {n}, check the connection angle: {sight.look(eye)}")
-    return draw.step(dest, n, old, new, eye, arrows=arrows+step.get("arrows", []), rings=rings, **opts)
+    arrows += step.get("arrows", [])
+    if "close" in spec:
+        # Centre on the mating faces, leaving space around the pin tips.
+        moved = [(p, c, assembly.shift(*off) @ mat, True) for p, c, mat, off in new]
+        points = [p for p, _, _ in rings] + [p for line in arrows for p in line]
+        q = np.array(points) @ draw.camera(eye).T
+        lo, hi = q[:, :2].min(0) - 37, q[:, :2].max(0) + 37
+        if spec.get("wide"):
+            a, b = draw.frame(moved, eye, pad=17)
+            lo, hi = np.minimum(lo, a), np.maximum(hi, b)
+        page = draw.step(dest, n, old, new, eye, arrows=arrows, rings=rings,
+                         focus=(lo, hi), **opts)
+        if spec.get("manual"):
+            # The drive halves extend past both sides of this close-up.
+            # Keep the edge filter's wrapped pixels outside the plate.
+            page.paste("white", (0, 0, 14, page.height))
+            page.paste("white", (page.width-14, 0, page.width, page.height))
+        busy = draw.step.busy
+        busy[:236, -550:] = True  # Reserve the side section.
+        orientation = draw.straight([(*p, False) for p in old]+moved, eye, 404, 305)
+        if not draw.inset(page, orientation, busy):
+            raise ValueError(f"Step {n}, no space for the overall orientation")
+        return page
+    return draw.step(dest, n, old, new, eye, arrows=arrows, rings=rings, **opts)
 
 
 def compare_rims(draw, rim):
@@ -245,12 +290,25 @@ def render(groups, rows, output, selection, cover):
                             cables=cables(plan, (["B","C"] if step["id"].endswith("-ready") and key != HERE.name and key != "cuboid" else []) + step.get("routes", [])), tags=step.get("tags", []))
                 spec = plan.get("illustrations", {}).get(step["id"], {})
                 draw.SMALL = 100 if step["id"] in ("gyro-02", "gyro-left-seat", "gyro-right-seat") else 56
-                if spec.get("manual") or spec.get("mouths") or spec.get("wide"):
+                if "roll" in spec:
+                    # Rotate the projection in its own plane. The eye, sockets
+                    # and verified line of sight stay together.
+                    right, down, _ = draw.camera(step["eye"])
+                    a = np.radians(spec["roll"])
+                    opts["up"] = np.sin(a)*right - np.cos(a)*down
+                if "width" in spec:
+                    opts["W"] = spec["width"]
+                if spec.get("manual") or spec.get("mouths") or spec.get("wide") or spec.get("opposite"):
                     page = connections_view(draw, dest, n, old, pulls, f, spec, opts)
+                elif step["id"].endswith("-ready"):
+                    # A finished model is a reference. Show its real colours.
+                    finished = [(*item, np.zeros(3)) for item in old]
+                    page = draw.step(dest, n, [], finished, step["eye"], **opts)
                 elif pulls:
                     page = draw.auto(dest, n, old, pulls, step["eye"], hand=step.get("arrows", []),
                                      whole=step.get("whole", False), view=not step.get("alone", False),
-                                     halves=step.get("halves", False), **opts)
+                                     halves=step.get("halves", False),
+                                     full_inset=spec.get("fullInset", False), **opts)
                 else:
                     page = draw.step(dest, n, old, [], step["eye"], **opts)
                 if detail := step.get("detail") or spec.get("mountedDepth"):

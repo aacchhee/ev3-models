@@ -501,7 +501,7 @@ def inset(im, pic, busy, size=None):
     return False
 
 
-def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=False, **kw):
+def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=False, full_inset=False, **kw):
     """groups: list of (list of (part,colour,matrix), offset). Arrows and direction check come from pull.py.
     view: check that all holes and new parts can be seen, change the camera or add a second view if not. view=False: only report. whole: the groups are units built before, their inner parts may be hidden."""
     rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()] for p, c, m in old]
@@ -590,7 +590,12 @@ def auto(file, num, old, groups, eye, hand=(), halves=False, view=True, whole=Fa
         q = (np.array(pts) @ cam.T)[:, :2]
         lo, hi = q.min(0) - 45, q.max(0) + 45
         f = str(file) + ".2.png"
-        b = call(f, None, two, W=552, H=560, focus=(lo, hi), boxparts=[], tags=())
+        # Use the complete assembly when cropped details would cut through a
+        # moving shaft or leave one of several receiving holes outside the box.
+        focus = None if full_inset else (lo, hi)
+        if full_inset:
+            kw.pop("up", None)
+        b = call(f, None, two, W=552, H=560, focus=focus, boxparts=[], tags=())
         y = max(190, (H0 - 560) // 2)
         im.paste(b, (W0 - 576, y))
         D = ImageDraw.Draw(im)

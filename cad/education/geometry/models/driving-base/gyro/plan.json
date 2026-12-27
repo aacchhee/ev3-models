@@ -320,7 +320,15 @@
   },
   "illustrations": {
     "gyro-lock": {
-      "shaftPair": [407, 408]
+      "shaftPair": [407, 408],
+      "fullInset": true
+    },
+    "gyro-01": {
+      "roll": -27
+    },
+    "gyro-close": {
+      "roll": -41,
+      "width": 1250
     }
   }
 }
