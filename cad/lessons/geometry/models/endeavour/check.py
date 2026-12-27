@@ -90,6 +90,24 @@ def routes(library, parts, leads):
         clouds[name] = cKDTree(samples)
 
 
+def gyro_plug(library, parts, drawing):
+    """Sample the drawn plug along its approach past the bent support."""
+    plug = generate.sheets.plug(parts, "76")
+    home, shifts, moving = drawing
+    delta, = [shifts[i] for i in moving if home[i][0] == plug[0]
+              and np.allclose(home[i][2], plug[2])]
+    brace = sight.scene(triangles(library, parts[78-1]))
+    faces = triangles(library, plug)
+    surface = np.vstack([faces.reshape(-1, 3), faces.mean(axis=1),
+                         ((faces+np.roll(faces, 1, axis=1))/2).reshape(-1, 3)])
+    offsets = np.linspace(np.zeros(3), delta, int(np.ceil(np.linalg.norm(delta)))+1)
+    cloud = (surface[None, :, :] + offsets[:, None, :]).astype(np.float32)
+    gap = brace.compute_distance(cloud).numpy().min()
+    print(f"Gyro plug to support during insertion: {gap*.4:.2f} mm")
+    if gap < 1:
+        raise ValueError("Gyro plug crosses support 78")
+
+
 def main():
     book, lines, _ = generate.step_plan.load(generate.HERE)
     parts = {key-1: generate.sheets.piece(line) for key, line in lines.items()}
@@ -100,6 +118,8 @@ def main():
     for job in generate.sheets.pictures(plan, parts, "endeavour"):
         step = plan[job[0]-1]
         *_, arrows, drawing = generate.sheets.pulled(library, job, step)
+        if step["id"] == "gyro-lead":
+            gyro_plug(library, parts, drawing)
         if drawing and hidden(library, drawing, arrows, step):
             failures.append(step["id"])
     if failures:

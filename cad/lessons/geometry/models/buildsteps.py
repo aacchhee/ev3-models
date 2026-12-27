@@ -34,6 +34,7 @@ MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correc
     "slide": [[[refs], [x, y, z]]] optional: the same for parts that no pin or axle guides, such as a tyre, a ball or a sensor between two beams.
                                   A third entry, a list of points in the model, says where the arrows end,
     "plugs": ["70", "1:A"]        optional: cable plugs that go in now, by the part they go into, for a brick with the port,
+    "plugPull": {"70": 60}        optional: loose plug displacement in LDraw units along the cable axis,
     "unplug": ["1:A"]             optional: plugs that come out again, drawn with the arrow away from the socket,
     "turned": [..]                optional: a rim and its tyre, or another part on an axle, that also fit the wrong way round. Beside the drawing they are shown once
                                   the right way with a tick and once turned round with a cross,
@@ -132,7 +133,7 @@ def check(plan, total):
     done, loose = [], set()
     for n, step in enumerate(plan, 1):
         refs, join, only = step["refs"], step.get("join", []), step.get("only")
-        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone"}
+        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone"}
         assert not extra, (n, extra)
         assert not set(refs) & set(done) and len(set(refs)) == len(refs), (n, "part used twice", sorted(set(refs) & set(done)))
         assert set(join) <= loose, (n, "joins parts that are not in a separate group", sorted(set(join)-loose))
@@ -223,11 +224,11 @@ def pulled(library, job, step):
             row = place[f"plug {where}"]
             away.append([row])
             loose.append(([row], (np.reshape(rows[row][3], (3, 3)) @ [0, 0, 70]).tolist()))
-    def seat(i):  # The arrow of a plug ends at the mouth of the socket, so that it doesn't run past the port.
+    def seat(i, distance=80):  # The arrow of a plug ends at the mouth of the socket, so that it doesn't run past the port.
         turn = np.reshape(rows[i][3], (3, 3))
-        return [i], (turn @ [0, 0, 80]).tolist(), [(np.array(rows[i][2], float) + turn @ [0, -2, -2]).tolist()]
+        return [i], (turn @ [0, 0, distance]).tolist(), [(np.array(rows[i][2], float) + turn @ [0, -2, -2]).tolist()]
     for where in step.get("plugs", []):
-        loose.append(seat(place[f"plug {where}"]))
+        loose.append(seat(place[f"plug {where}"], step.get("plugPull", {}).get(where, 80)))
     held = {i for ids, *_ in given+loose for i in ids}
     for i in place.values():  # So does a plug that is one of the parts.
         if rows[i][0] == "933c01" and i not in held and i not in cables:
