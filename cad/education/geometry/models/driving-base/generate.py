@@ -232,6 +232,7 @@ def render(groups, rows, output, selection, cover):
                 opts = dict(boxparts=[parts[i][:2] for i in step["refs"]],
                             cables=cables(plan, (["B","C"] if step["id"].endswith("-ready") and key != HERE.name and key != "cuboid" else []) + step.get("routes", [])), tags=step.get("tags", []))
                 spec = plan.get("illustrations", {}).get(step["id"], {})
+                draw.SMALL = 100 if step["id"] in ("gyro-02", "gyro-left-seat", "gyro-right-seat") else 56
                 if spec.get("manual") or spec.get("mouths") or spec.get("wide"):
                     page = connections_view(draw, dest, n, old, pulls, f, spec, opts)
                 elif pulls:
@@ -251,6 +252,19 @@ def render(groups, rows, output, selection, cover):
                     page.paste(inset, (x,y))
                     ImageDraw.Draw(page).rounded_rectangle((x-4,y-4,x+inset.width+4,y+inset.height+4),
                                                            12, outline=(120,200,165), width=4)
+                if step["id"] == "driving-base-13":
+                    # Pivot the open pack about the two fixed tabs.
+                    name, colour, seat = parts[86]
+                    pivot = np.array([-77., -19., 0.])
+                    tilt = np.eye(4)
+                    angle = np.radians(42)
+                    c, s = np.cos(angle), np.sin(angle)
+                    tilt[:2, :2] = [[c, -s], [s, c]]
+                    tilt[:3, 3] = pivot - tilt[:3, :3] @ pivot
+                    opened = [(*parts[73], False), (name, colour, seat @ tilt, True)]
+                    panel = draw.straight(opened, (.27, .34, -1), 464, 434)
+                    if not draw.inset(page, panel, draw.step.busy):
+                        raise ValueError("Check the pack inset")
                 if spec.get("sample"):
                     finished = [(*parts[i], True) for i in frames[-1].assembled]
                     sample = draw.straight(finished, (.55, -1, .73), 470, 315)
