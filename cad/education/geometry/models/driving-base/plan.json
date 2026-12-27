@@ -1623,7 +1623,13 @@
   "options": ["color-down", "color-front", "touch", "gyro", "ultrasonic", "medium", "cuboid"],
   "illustrations": {
     "join-drives": {
-      "manual": true
+      "manual": true,
+      "mountedDepth": {
+        "axle": 25,
+        "parts": [5, 30],
+        "size": [440, 174],
+        "colourSleeves": true
+      }
     },
     "caster-left": {
       "mouths": [
@@ -1686,5 +1692,8 @@
       "reverse": [0.55, -0.52, 1]
     }
   },
-  "leadTrays": {"left-cable": [35, 1], "right-cable": [35, 1]}
+  "leadTrays": {
+    "left-cable": [35, 1],
+    "right-cable": [35, 1]
+  }
 }

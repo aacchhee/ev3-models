@@ -90,8 +90,8 @@ def section(draw, detail, parts):
     axis = matrix[:3, 0]
     eye = (0, 0, 1) if abs(axis[2]) < .5 else (1, 0, 0)
     up = (0, -1, 0)
-    support = [(*parts[key], False) for key in detail["parts"]]
-    shaft = [(name, colour, matrix, True)]
+    support = [(*parts[key], detail.get("colourSleeves", False)) for key in detail["parts"]]
+    shaft = [(*parts[i], True) for i in detail.get("shaftPair", [detail["axle"]])]
     w, h = detail["size"]
     lo, hi = draw.frame(shaft, eye)
     centre = (lo + hi) / 2
@@ -245,12 +245,24 @@ def render(groups, rows, output, selection, cover):
                         inset = compare_rims(draw, parts[detail["rim"]])
                         inset.thumbnail(detail["size"], Image.Resampling.LANCZOS)
                     else:
-                        inset = section(draw, detail, parts)
+                        inset = section(draw, {**detail, **spec}, parts)
                     x = page.width - inset.width - 20 - detail.get("rightMargin", 0)
                     y = 20
                     page.paste(inset, (x,y))
                     ImageDraw.Draw(page).rounded_rectangle((x-4,y-4,x+inset.width+4,y+inset.height+4),
                                                            12, outline=(120,200,165), width=4)
+                if spec.get("sample"):
+                    finished = [(*parts[i], True) for i in frames[-1].assembled]
+                    sample = draw.straight(finished, (.55, -1, .73), 470, 315)
+                    if not draw.inset(page, sample, draw.step.busy):
+                        raise ValueError(f"Step {n}, no room for the assembled target")
+                if step["id"].endswith("-ready") and key != "cuboid":
+                    ink = ImageDraw.Draw(page)
+                    for j, (_, colour) in enumerate(opts["cables"]):
+                        label = ["B", "C", plan["routes"][step["routes"][0]]["port"]][j]
+                        x = (275 if n > 99 else 215) + j * 92
+                        ink.rounded_rectangle((x-37, 22, x+37, 96), 15, fill="#" + draw.PAL[colour])
+                        ink.text((x, 59), label, font=draw.F(50), fill="white", anchor="mm")
                 save(add_leads(page, n, plan, step), f"{n}.webp")
                 print(n, step["id"], *draw.REPORT.get(n, ()), flush=True)
 

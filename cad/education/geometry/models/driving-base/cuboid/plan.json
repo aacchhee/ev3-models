@@ -245,7 +245,17 @@
   ],
   "illustrations": {
     "cuboid-04": {
-      "manual": true
+      "manual": true,
+      "sample": true
+    },
+    "cuboid-second": {
+      "sample": true
+    },
+    "cuboid-lid-colours": {
+      "sample": true
+    },
+    "cuboid-ready": {
+      "sample": true
     }
   }
 }
