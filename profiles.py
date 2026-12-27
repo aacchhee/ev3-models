@@ -92,6 +92,11 @@ class _Bound:
                 continue
             if name == "home_motor" and "touch" not in cls.sensor_roles:
                 continue
+            if cls.profile.lesson == "driving-base" and name in ("lift", "lift_on_contact"):
+                if cls.roles["lift"] not in cls.connections:
+                    continue
+                if name == "lift_on_contact" and "touch" not in cls.sensor_roles:
+                    continue
             if name == "check_linkage" and "A" not in cls.connections:
                 continue
             names.add(name)
@@ -178,9 +183,25 @@ def _wiring(model, ports):
     return MappingProxyType(mapping), MappingProxyType(sensors)
 
 
-def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_width=None, gear_ratio=None):
+def configure(model, *, ports=None, roles=None, wiring=None, wheel_diameter=None, track_width=None, gear_ratio=None):
     """Return a subclass for one catalog entry. No discovery or device access."""
     from examples.catalog import DEMOS
+
+    if roles is not None:
+        layout = getattr(model.robot, "roles", {})
+        if ports is not None or wiring is not None or not layout:
+            raise ValueError("use one supported wiring layout at a time")
+        if not isinstance(roles, dict) or roles.keys() - layout.keys():
+            raise ValueError(f"choose hardware roles from {tuple(layout)}")
+        ports = {layout[role]: socket for role, socket in roles.items()}
+        if model.lesson == "driving-base":
+            # Named setups describe the fitted hardware. Keep the historic
+            # logical port map for programs that select individual add-ons.
+            for role, socket in layout.items():
+                if str(socket) in model.optional and role not in roles:
+                    ports[socket] = None
+            if roles.get("lift") and any(roles.get(key) for key in ("touch", "color", "ultrasonic")):
+                raise ValueError("remove front sensors before fitting the lift")
 
     if wiring is not None:
         from ev3lessons import sumo_class

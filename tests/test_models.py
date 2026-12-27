@@ -91,7 +91,7 @@ class ModelProfiles(unittest.TestCase):
 
 class Lessons(unittest.TestCase):
     def test_eight_color_ids_and_home_switch(self):
-        for shade, position in enumerate((0, 0, 10, 132, 360, 530, 0, 0)):
+        for shade, position in enumerate((0, 0, 18, 162, 306, 450, 0, 0)):
             events, _, data = simulate(core.color_sorter(), inputs={1: (16, [100, 100]),
                                        3: (29, [shade])}, buttons=[2], motor_types={0: 8, 3: 7})
             self.assertEqual(data.rows[0][2], shade)
@@ -106,7 +106,7 @@ class Lessons(unittest.TestCase):
         events, status, data = simulate(core.color_sorter(), inputs={1: (16, [100]), 3: (29, [4])},
                                          buttons=[2], counts=lambda i, t: 0)
         self.assertEqual(status[2:], [4, Result.NO_ROTATION])
-        self.assertEqual(moves(events), [(8, 20, 360)])
+        self.assertEqual(moves(events), [(8, 20, 306)])
         self.assertIn(("stop", 0, 9, 0), events)
         self.assertFalse(data.complete)
 

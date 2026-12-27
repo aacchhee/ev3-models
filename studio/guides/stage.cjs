@@ -140,6 +140,11 @@ module.exports = function stage(dist) {
   }
   const needs=yaml.parse(get('lessons/needs.yml')), variants=yaml.parse(get('lessons/variants.yml'));
   const sets=Object.fromEntries(Object.entries(yaml.parse(get('lessons/sets.yml'))).map(([id,list])=>[id,list.split(' ')]));
+  for (const [id,{designer,use}] of Object.entries(own)) {
+    if (!designer || !use) continue;
+    assert.ok(use.every(translated),id);
+    needs[id]=[0,1,2,3].map(i=>use.map(line=>line[i]).join('\n'));
+  }
   for (const [id,list] of Object.entries(sets))
     assert.ok(items.some(item=>item.profiles.some(p=>p.id===id)) && list.every(set=>['core','home','two','more'].includes(set)),id);
   const versions=items.filter(item=>item.profiles.length>1).flatMap(item=>item.profiles.map(p=>p.id));
@@ -188,7 +193,9 @@ module.exports = function stage(dist) {
     const steps=guide.match(/class="step"/g).length;
     // A page with several drawings is several steps' work.
     const drawings=Object.values(crops[id]||{}).reduce((n,page)=>n+page.boxes.length-1,0);
-    levels[id]=require('./levels.cjs')({id,own:own[id],pieces:pieces[id],steps,pages:steps+drawings});
+    const model=own[id];
+    const base=model?.modules ? {steps:model.steps.filter(step=>!step.optional)} : model;
+    levels[id]=require('./levels.cjs')({id,own:base,pieces:pieces[id],steps,pages:steps+drawings});
   }
   // Beams and axles that show their length in the parts box (lengths.py).
   const lengths=Object.fromEntries(Object.entries(require('./lengths.json')).filter(([,size])=>size));

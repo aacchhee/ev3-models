@@ -29,6 +29,15 @@
         "4": "ultrasonic"
       },
       "optional": "A1234",
+      "roles": {
+        "B": "left",
+        "C": "right",
+        "A": "lift",
+        "1": "touch",
+        "2": "gyro",
+        "3": "color",
+        "4": "ultrasonic"
+      },
       "drive": [
         "B",
         "C"

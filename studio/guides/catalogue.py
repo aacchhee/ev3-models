@@ -87,6 +87,10 @@ def catalogue():
             entry["youtube"] = link
         for profile in entry["profiles"]:
             cls = robot_for(profile["id"])
+            if profile["id"] in ("driving-base", "color-sorter", "gyro-boy"):
+                profile["roles"] = {str(port): name for name, port in cls.roles.items()}
+                if set(profile["roles"]) != set(profile["ports"]):
+                    raise ValueError(f"Check named roles for {profile['id']}")
             if cls.chassis == "differential":
                 profile["drive"] = ["ABCD"[mask.bit_length()-1] for mask in cls()._ports]
         entries.append(entry)

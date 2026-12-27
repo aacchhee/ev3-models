@@ -55,7 +55,9 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
   for (const file of ['kits','partners','ev3lessons']) {
     const lessons=yaml.parse(get('lessons/'+file+'.yml'));
     for (const [id,lesson] of Object.entries(lessons)) {
-      if (excluded.has(id.split('/')[0])) continue;
+      const [family,module]=id.split('/');
+      // Retain the original source links, but never stage two courses with the same ID.
+      if (excluded.has(family) || (own[family] && (!module || own[family].modules?.includes(module)))) continue;
       assert.ok(Object.hasOwn(urls,id) && !supplements[id] && /^[\w-]+(\/[\w-]+)?$/.test(id),id);
       const {pages=0,credit,license,chapters,sourceOnly}=lesson;
       assert.ok(Number.isInteger(pages) && pages>=0 && pages<=2000 && chapters.length,id);
@@ -113,26 +115,55 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
   // Optional steps come last: 1, 2 … choose their heading in `extra`.
   // Our own drawings: one picture, a parts tray and any close-ups for every step.
   const closeUps=(n,count=0)=>Array.from({length:Number(count)},(_,i)=>n+'-d'+(i ? i+1 : '')+'.webp');
-  for (const [id,{credit,license,designer,boxed,extra,steps}] of Object.entries(own)) {
-    const input='guides/own/'+id, output=art+'/own/'+id;
-    let bytes=0;
+  for (const [id,{credit,license,designer,boxed,extra,steps,modules}] of Object.entries(own)) {
+    const input='guides/own/'+id;
     const files=['cover.webp',...steps.flatMap(({detail},i)=>[(i+1)+'.webp',...closeUps(i+1,detail)])];
     assert.deepEqual(fs.readdirSync(input).sort(),['model.json',...files].sort(),id);
-    fs.mkdirSync(output,{recursive:true});
-    for (const file of files) {
-      bytes+=fs.statSync(input+'/'+file).size;
-      fs.copyFileSync(input+'/'+file,output+'/'+file);
+
+    // An attachment has its own source PDF and starts at step 1 in the selector.
+    // Keep one set of numbered drawings and stable references in the repository.
+    const groups=new Map([[id,[]]]);
+    for (const key of modules||[]) {
+      const course=id+'/'+key;
+      assert.ok(Object.hasOwn(urls,course) && !groups.has(course),course);
+      groups.set(course,[]);
     }
-    supplements[id]={pages:0,bytes,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,own:steps.map(({parts,detail})=>{
-      for (const part of parts ? parts.split(' ') : []) {
-        assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
-        assert.ok(fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0);
+    steps.forEach((step,i)=>{
+      const key=modules && step.optional ? id+'/'+modules[step.optional-1] : id;
+      assert.ok(groups.has(key),key);
+      groups.get(key).push({...step,number:i+1});
+    });
+    for (const [key,rows] of groups) {
+      assert.ok(rows.length,key);
+      const output=art+'/own/'+key;
+      fs.mkdirSync(output,{recursive:true});
+      let bytes=0;
+      function copy(from,to) {
+        bytes+=fs.statSync(input+'/'+from).size;
+        fs.copyFileSync(input+'/'+from,output+'/'+to);
       }
-      // Some drawings have the parts box in the picture.
-      return [boxed ? '' : parts,Number(detail||0)];
-    })};
-    html.push('<div id="guide-'+id+'" class="course" hidden><div class="chapter"><h2>'+translations(['Build','Bygg','Сборка','Bauen'])+'</h2>',
-      ...steps.map(({text,optional},i)=>(optional && steps[i-1].optional!==optional ? '</div><div class="chapter"><h2>'+translations(extra[optional-1])+'</h2>' : '')+'<p><span class="step" data-step="'+(i+1)+'" data-page="0">'+translations(text)+'</span></p>'),'</div></div>');
+      copy('cover.webp','cover.webp');
+      const trays=rows.map(({parts,detail,number},i)=>{
+        copy(number+'.webp',(i+1)+'.webp');
+        const names=closeUps(i+1,detail);
+        closeUps(number,detail).forEach((file,j)=>copy(file,names[j]));
+        for (const part of parts ? parts.split(' ') : []) {
+          assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,key);
+          assert.ok(fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0);
+        }
+        return [boxed ? '' : parts,Number(detail||0)];
+      });
+      supplements[key]={pages:0,bytes,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,own:trays};
+      const title=key===id ? ['Build','Bygg','Сборка','Bauen'] : extra[rows[0].optional-1];
+      html.push('<div id="guide-'+key+'" class="course" hidden><div class="chapter"><h2>'+translations(title)+'</h2>');
+      rows.forEach(({text,optional,page=0,number},i)=>{
+        assert.ok(Number.isInteger(page) && page>=0,key);
+        if (!modules && optional && rows[i-1]?.optional!==optional)
+          html.push('</div><div class="chapter"><h2>'+translations(extra[optional-1])+'</h2>');
+        html.push('<p><span class="step" data-step="'+number+'" data-page="'+page+'">'+translations(text)+'</span></p>');
+      });
+      html.push('</div></div>');
+    }
   }
   fs.cpSync('guides/own/parts',art+'/own/parts',{recursive:true});
   fs.mkdirSync(dir,{recursive:true});

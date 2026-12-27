@@ -1,6 +1,7 @@
 """Check the nine LEGO builds and seven separate Educator configurations offline.
 
-From this directory run python -B check_lego.py with the pinned archive in build/.
+Use python -B check_lego.py driving-base color-sorter gyro-boy for the split 45544 plans.
+The no-argument legacy check expects the original combined directory.
 No robot, source manual, external model, network or website checkout is needed.
 The fastener test is a coarse screen of selected straight parts in a single pose.
 It cannot check insertion order, support or moving mechanisms. The model checks
@@ -228,4 +229,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:]:
+        sys.path.insert(0, str(HERE.parents[3] / "tools"))
+        import check_education
+        check_education.main(sys.argv[1:])
+    else:
+        main()

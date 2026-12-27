@@ -53,6 +53,12 @@ def tilted(t):
     return bool((np.minimum(a, np.abs(a - 1)) > .02).any())
 
 
+def battery_seat(body, pack):
+    """The two children of LDraw 95646c01.dat share their axes."""
+    return (np.allclose(body[:3, :3], pack[:3, :3], atol=1e-6, rtol=0)
+            and np.allclose(body[:3, 3] + 90 * body[:3, 1], pack[:3, 3], atol=.001, rtol=0))
+
+
 def welds(R):
     """Pairs of parts that hold together without a pin: tyre on rim, ball in socket, track, towball link."""
     out = []
@@ -64,6 +70,9 @@ def welds(R):
         rims = []
         if re.match(r'(Technic )?Ty?i?re\b|Technic .*Tyre', T):
             rims = [k for k in range(len(R)) if 'Wheel' in titles[k] and 'Tyre' not in titles[k]]
+        elif part == '95656':
+            out += [(i, k) for k, (_, _, name, _, body) in enumerate(R)
+                    if name == '99141c01' and battery_seat(body, t)]
         elif part == '99948':
             rims = [k for k in range(len(R)) if R[k][2].startswith('92911')]
         if rims:
@@ -134,6 +143,12 @@ def volume_faults(R):
         for b in others[near]:
             if track[a] and track[b]:  # neighbouring links overlap in the library itself
                 continue
+            # The pack clips intersect the housing in LDraw's own shortcut.
+            # Exclude this internal seam only at the exact factory transform.
+            other = R[b][2]
+            if ((part, other) == ('99141c01', '95656') and battery_seat(R[a][4], R[b][4])
+                    or (part, other) == ('95656', '99141c01') and battery_seat(R[b][4], R[a][4])):
+                continue
             h = g.shared((part, R[a][4]), (R[b][2], R[b][4]))
             if h and h[0] >= VOLUME:
                 yield int(b), int(h[0])
@@ -142,9 +157,12 @@ def volume_faults(R):
     for a in range(len(R)):
         hits += [(v, a, b, '') for b, v in pairs(a, np.arange(a + 1, len(R)), B[a], R[a][2])]
     for a, (_, _, part, _, t) in enumerate(R):  # the EV3 also has to fit with the other battery
-        if part in BRICKS:
-            other = BRICKS[1 - BRICKS.index(part)]
+        if part in BRICKS or part == '99141c01':
+            other = BRICKS[1] if part == BRICKS[0] else BRICKS[0]
             there = {a} | {x for _, i, j, _ in hits if a in (i, j) for x in (i, j)}
+            if part == '99141c01':
+                there.update(i for i, (_, _, p, _, pack) in enumerate(R)
+                             if p == '95656' and battery_seat(t, pack))
             rest = np.array([b for b in range(len(R)) if b not in there], int)
             name = 'rechargeable battery' if other == BRICKS[1] else 'AA cover'
             hits += [(v, a, b, f', only with the {name}') for b, v in pairs(a, rest, g.bounds(other, t), other)]

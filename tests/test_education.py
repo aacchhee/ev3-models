@@ -1,0 +1,104 @@
+"""Exercise 45544 roles, direction, interlocks and missing accessories offline."""
+
+import unittest
+from itertools import product
+
+from ev3libs.testing import simulate
+from examples import core
+from models import KINDS, robot_for
+from outcomes import Result
+from tests.test_models import moves
+from tests.test_profiles import snippet, types
+
+
+class Education(unittest.TestCase):
+    def test_educator_configurations(self):
+        for touch, gyro, color, distance in product((None, 1), (None, 2), (None, 3), (None, 4)):
+            layout = dict(touch=touch, gyro=gyro, color=color, ultrasonic=distance, lift=None)
+            base = robot_for("driving-base", roles=layout)
+            self.assertNotIn("lift", base.api())
+            self.assertNotIn("lift_on_contact", base.api())
+            self.assertEqual(set(base.sensor_roles), {k for k, v in layout.items() if v})
+            self.assertEqual(base.profile.mismatches({"B": 7, "C": 7}), [])
+            self.assertEqual(base().geometry.wheel_diameter, .056)
+            self.assertEqual(base().geometry.track_width, .120)
+            with self.assertRaises(ValueError):
+                base().lift()
+            run = snippet(base, ["r.drive_straight(0.1)", "r.drive_turn(90)"])
+            events, status, _ = simulate(run, motor_types=types(base.profile))
+            self.assertEqual(status[-1], Result.DONE)
+            self.assertEqual(moves(events), [(6, 25, 205), (6, 25, 193)])
+
+    def test_named_attachments(self):
+        self.assertEqual(robot_for("driving-base", roles={}).profile.wiring, {"B":"large", "C":"large"})
+        for device, socket in (("touch", 1), ("color", 3), ("ultrasonic", 4)):
+            with self.assertRaisesRegex(ValueError, "front sensors"):
+                robot_for("driving-base", roles={"lift":"A", device:socket})
+
+    def test_lift_and_reversed_port_order(self):
+        for gyro in (None, 3):
+            layout = dict(left="D", right="A", lift="C", gyro=gyro, touch=None,
+                          ultrasonic=None, color=None)
+            base = robot_for("driving-base", roles=layout)
+            self.assertIn("lift", base.api())
+            self.assertNotIn("lift_on_contact", base.api())
+            for degrees in (0, True, -46, 46, 12.5):
+                with self.assertRaises(ValueError):
+                    base().lift(degrees)
+            run = snippet(base, ["r.drive_turn(90)", "r.lift(45)", "r.lift(-45)"])
+            events, status, _ = simulate(run, motor_types=types(base.profile))
+            self.assertEqual(status[-1], Result.DONE)
+            self.assertEqual(moves(events), [(9, 25, 193), (4, 15, 45), (4, -15, 45)])
+            self.assertEqual([e[4] for e in events if e[0] == "step_sync"], [200])
+
+    def test_sorter_device_types_and_return(self):
+        cls = robot_for("color-sorter", roles=dict(feeder="B", conveyor="C", index=4, color=2))
+        self.assertEqual(cls.profile.wiring, {"B": "medium", "C": "large", "4": "touch", "2": "color"})
+        self.assertEqual(len(cls.profile.mismatches({"B": 7, "C": 8, "2": 29, "4": 16})), 2)
+        for number in (-1, 0, 5, True, 1.0, "2", None):
+            with self.assertRaises(ValueError):
+                cls().sort_bin(number)
+        for shade, position in enumerate((18, 162, 306, 450), 2):
+            events, status, _ = simulate(snippet(cls, ["r.mission()"]), buttons=[2],
+                                         inputs={4: (16, [100, 0]), 2: (29, [shade])},
+                                         motor_types=types(cls.profile))
+            self.assertEqual(status[-1], Result.DONE)
+            self.assertEqual(moves(events), [(4, 20, position), (2, 20, 180),
+                                             (2, -20, 180), (4, -20, position)])
+            self.assertIn(("show", "Belt off home", 0), events)
+
+    def test_sorter_invalid_read_exhausts_retries_without_motion(self):
+        for shade in (-1, 8, 255):
+            events, status, _ = simulate(core.color_sorter(), buttons=[2],
+                                         inputs={1: (16, [100]), 3: (29, [shade] * 100)})
+            self.assertEqual(status[-1], Result.INVALID_SAMPLE)
+            self.assertEqual(moves(events), [])
+
+    def test_passive_stand_contact(self):
+        cls = robot_for("gyro-boy", roles=dict(left="B", right="C", arms="A",
+                                               gyro=4, color=2, support=1, ultrasonic=3))
+        self.assertEqual(cls.profile.wiring, {"A": "medium", "B": "large", "C": "large",
+                                              "1": "touch", "2": "color", "3": "ultrasonic", "4": "gyro"})
+        run = snippet(cls, ["on_stand = r.pressed()", "r.log(on_stand)"])
+        events, _, data = simulate(run, inputs={1: (16, [100])})
+        self.assertTrue(data.rows[0][-1])
+        self.assertEqual((run.motor_mask, core.gyro_boy().motor_mask, moves(events)), (0, 0, []))
+
+    def test_role_errors_and_disconnected_devices(self):
+        for name in ("gyro-boy", "color-sorter", "driving-base"):
+            cls = robot_for(name)
+            devices = {port: KINDS[kind][0] for port, kind in cls.profile.wiring.items()}
+            for role, port in cls.roles.items():
+                with self.subTest(name=name, role=role):
+                    if str(port) not in cls.profile.optional:
+                        with self.assertRaises(ValueError):
+                            robot_for(name, roles={role: None})
+                        self.assertTrue(cls.profile.mismatches({**devices, str(port): 126}))
+                    with self.assertRaises(ValueError):
+                        robot_for(name, roles={role: "C" if type(port) is int else 2})
+            with self.assertRaises(ValueError):
+                robot_for(name, roles={"unknown": 3})
+            with self.assertRaises(ValueError):
+                robot_for(name, roles={}, ports={})
+            with self.assertRaises(ValueError):
+                robot_for(name, roles={"color": 2, "gyro": 2} if name != "color-sorter" else {"color": 1})

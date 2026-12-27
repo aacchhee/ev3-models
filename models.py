@@ -4,6 +4,8 @@ Command methods record bounded motor actions. Put all decisions that use
 live inputs inside the student's @brick_lesson function.
 """
 
+from types import MappingProxyType
+
 from builders import BUILDERS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from fllcasts import FLL_MODELS
@@ -13,28 +15,44 @@ from robotsquare import BONUS_MODELS
 from vehicle import TwoWheelVehicle
 
 
-class DrivingBase(TwoWheelVehicle):
-    """Robot Educator with optional motor A and sensors 1 through 4."""
+# Logical connections printed in the three LEGO Education manuals. Remap the
+# named roles once at setup. The compiler then translates all actions and reads.
+EDUCATOR = MappingProxyType(dict(left="B", right="C", lift="A", touch=1, gyro=2, color=3, ultrasonic=4))
+SORTER = MappingProxyType(dict(feeder="A", conveyor="D", index=1, color=3))
+GYRO_BOY = MappingProxyType(dict(left="D", right="A", arms="C", color=1, gyro=2, support=3, ultrasonic=4))
 
-    def __init__(self, *, wheel_diameter=0.0555, track_width=0.104):
-        super().__init__("BC", wheel_diameter=wheel_diameter, track_width=track_width)
+
+class DrivingBase(TwoWheelVehicle):
+    """Robot Educator with a choice of lift or sensor modules."""
+    roles = EDUCATOR
+
+    def __init__(self, *, wheel_diameter=0.056, track_width=0.120):
+        super().__init__(self.roles["left"] + self.roles["right"],
+                         wheel_diameter=wheel_diameter, track_width=track_width)
 
     @command
-    def lift(self, degrees=90):
-        self.motor("A", degrees=travel(degrees, 90), speed=15 if degrees > 0 else -15)
+    def lift(self, degrees=45):
+        """Raise from the guide pose or lower by the same amount from the raised pose."""
+        self.motor(self.roles["lift"], degrees=travel(degrees, 45), speed=15 if degrees > 0 else -15)
 
 
 class ColorSorter(Mechanism):
+    roles = SORTER
+    # Approximate shaft angles from first switch contact. Check the empty
+    # carriage and feeder manually before using a sample.
+    bin_angles = (18, 162, 306, 450)
+
     @command
     def sort_bin(self, number):
         """From a manually indexed belt and feeder, deposit one piece and return."""
         if type(number) is not int or number not in (1, 2, 3, 4):
             raise ValueError("choose bin 1 to 4")
-        position = (10, 132, 360, 530)[number - 1]
-        self.motor("D", degrees=position, speed=20)
-        self.motor("A", degrees=180, speed=20)
-        self.motor("A", degrees=180, speed=-20)
-        self.motor("D", degrees=position, speed=-20)
+        position = self.bin_angles[number - 1]
+        feeder, belt = self.roles["feeder"], self.roles["conveyor"]
+        self.motor(belt, degrees=position, speed=20)
+        self.motor(feeder, degrees=180, speed=20)
+        self.motor(feeder, degrees=180, speed=-20)
+        self.motor(belt, degrees=position, speed=-20)
 
 
 class Puppy(Robot):
@@ -77,6 +95,15 @@ class RobotArmH25(Mechanism):
 
 class GyroBoy(Mechanism):
     """Sensor and decision exercises only. The balance model runs on the PC."""
+    roles = GYRO_BOY
+
+    def _sensor_port(self, method, port, default):
+        # The unconfigured lesson also uses the colour sensor on the left arm.
+        if port is None and method in ("color", "rgb", "reflection"):
+            return self.roles["color"]
+        if port is None and method == "pressed":
+            return self.roles["support"]
+        return super()._sensor_port(method, port, default)
 
     def motor(self, *args, **kwargs):
         raise ValueError("Gyro Boy is a sensing and simulation exercise")
@@ -164,9 +191,9 @@ STANDARD_MODELS = {
                           {"A": "medium", **BASE, "1": "touch", "2": "gyro",
                            "3": "color", "4": "ultrasonic"}, "A1234"),
     "color-sorter": Model(45544, "Color Sorter", ColorSorter, "color-sorter",
-                          {"A": "motor", "D": "motor", "1": "touch", "3": "color"}),
+                          {"A": "medium", "D": "large", "1": "touch", "3": "color"}),
     "gyro-boy": Model(45544, "Gyro Boy", GyroBoy, "gyro-boy",
-                      {**LEGS, "1": "color", "2": "gyro", "4": "ultrasonic"}),
+                      {**LEGS, "1": "color", "2": "gyro", "3": "touch", "4": "ultrasonic"}),
     "puppy": Model(45544, "Puppy", Puppy, "puppy", {**LEGS, "1": "touch", "4": "color"}),
     "robot-arm": Model(45544, "Robot Arm H25", RobotArmH25, "robot-arm",
                        {"A": "medium", **BASE, "1": "touch", "3": "color"}),

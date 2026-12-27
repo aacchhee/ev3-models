@@ -189,8 +189,8 @@ function assembly(step) {
 }
 // Our own drawings have a parts tray, sometimes close-ups, and the build.
 const closeUps=(path,count)=>Array.from({length:count},(_,i)=>path+'-d'+(i ? i+1 : '')+'.webp');
-function ownAssembly(n) {
-  const [parts,detail]=supplements[section].own[n-1], path='illustrations/own/'+section+'/'+n;
+function ownAssembly(local,n) {
+  const [parts,detail]=supplements[section].own[local-1], path='illustrations/own/'+section+'/'+local;
   const views=parts ? [drawing(partTray(parts,'own/parts','.webp'),'parts',n)] : [];
   if (detail===1) views.push(drawing(plateView(closeUps(path,1)[0],t('detail')+' '+n),'detail',n));
   else if (detail) {
@@ -455,15 +455,18 @@ function showCredits(course) {
   const link=el('link');
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course?.querySelector('[data-plate]');
+  const shareAlike=info?.own && info.license==='https://creativecommons.org/licenses/by-sa/4.0/';
   let credit;
   if (!course) credit=selected.author || selected.group;
+  else if (shareAlike) credit=info.credit[locale];
   else if (info?.designer) credit=info.designer+' · LEGO · '+t('redrawnGuide');
   else if (info?.own && !info.license) credit=t('ownCredit');
   else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
 
   // Copyright ends the original byline. Changes to the guide stay outside the link.
   let byline=credit;
-  if (info?.designer) byline=info.designer+' · LEGO';
+  if (shareAlike) byline=credit.split('. ')[0];
+  else if (info?.designer) byline=info.designer+' · LEGO';
   else if (credit.includes('©')) byline=credit.match(/^.*?©[^·]+/u)[0].trimEnd();
   else if (selected.kind==='video') byline=credit.split('. ')[0];
   el('creditText').textContent=link.hidden ? credit : '';
@@ -478,8 +481,8 @@ function showCredits(course) {
   el('changes').textContent=changes+(redrawn||hasPlates ? ' · '+t('redraw') : '');
   el('drawingTerms').hidden=!info?.own || !!info.license;
   el('licence').hidden=!course || !!info && !info.license && !info.own;
-  el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
-  el('licence').textContent=info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
+  el('licence').href=shareAlike ? info.license : info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
+  el('licence').textContent=shareAlike ? 'CC BY-SA 4.0' : info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
   el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(section);
   el('cadSources').hidden=!models[section];
   if (models[section]) {
@@ -527,7 +530,11 @@ function showCourse() {
   el('chapters').setAttribute('aria-label',el('title').textContent);
   const select=el('stepNumber');
   select.parentElement.hidden=route.length<2;
-  options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+(i+1)+' / '+route.length]));
+  // Module drawings carry their number in the complete build. Keep local progress too.
+  const numbers=route.map((r,i)=>info?.own ? Number(r.step.dataset.step) : i+1);
+  options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+numbers[i]+
+    (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+route.length]));
+  numbers.forEach((n,i)=>select.options[i].dataset.number=n);
   select.onchange=()=>choose(select.selectedIndex);
   el('stepPrev').onclick=()=>choose(select.selectedIndex-1,false,true);
   el('stepNext').onclick=()=>choose(select.selectedIndex+1,false,true);
@@ -571,7 +578,7 @@ function showCourse() {
       el('seePage').hidden=true;
       el('frameHint').hidden=false;
       el('frameHint').textContent=t('added');
-      el('drawings').append(...ownAssembly(index+1));
+      el('drawings').append(...ownAssembly(index+1,Number(step.dataset.step)));
     } else if(plate) {
       if (page>0 && page<=pagesFor(section)?.length) {
         // Our drawing explains the author's page. It never takes its place.
@@ -882,7 +889,7 @@ function openReport(kind) {
   const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
   el('reportStep').hidden=kind!=='problem' || !steps.options.length;
   el('reportStep').querySelector('span').textContent=t('step');
-  step.replaceChildren(...Array.from(steps.options,(_,i)=>new Option(i+1,i+1,false,i===steps.selectedIndex)));
+  step.replaceChildren(...Array.from(steps.options,(_,i)=>new Option(steps.options[i].dataset.number,steps.options[i].dataset.number,false,i===steps.selectedIndex)));
   el('reportTicks').replaceChildren(...ticks[kind].map(key=>{
     const label=node('label',''), box=node('input','');
     box.type='checkbox';
@@ -929,7 +936,9 @@ function show() {
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
-    const name=t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
+    const role=p.roles?.[port];
+    const name=role ? t('role-'+role)+' · '+t(p.ports[port]) :
+      t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
     box.append(pin,node('span',name+(p.optional.includes(port)?' · '+t('optional'):'')));
     el('ports').append(box);
   }

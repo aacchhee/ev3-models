@@ -37,23 +37,49 @@ on A can be a gripper, a leg or a steering mechanism.
 | Name and class | Motor roles | Inputs | What the lesson demonstrates |
 |---|---|---|---|
 | `driving-base` · `DrivingBase` | B left, C right, optional A lift | Optional 1 touch, 2 gyro, 3 color, 4 ultrasonic | Straight segments and a 90° turn using wheel geometry. |
-| `color-sorter` · `ColorSorter` | A feeder, D belt | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
-| `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
+| `color-sorter` · `ColorSorter` | A medium feeder, D large conveyor | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
+| `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 3 stand switch, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
 | `puppy` · `Puppy` | D left leg, A right leg, C head | 1 touch, 4 color | Stretch on a new pat and nod on a new colored treat. |
 | `robot-arm` · `RobotArmH25` | A gripper, B elbow, C base | 1 base switch, 3 reflected light | Choose left or right, perform one empty pick and return via the center. |
 
+Pass named connections at setup. Required roles default to the ports above.
+List only the fitted Robot Educator accessories or use `None` to omit them.
+The lift replaces all front sensors. The rear gyro can stay. Inspect the connected types with
+`class_name.profile.mismatches(devices)` before running a lesson. A scan
+cannot tell which wheel is on the left or which way a sensor faces.
+
+```python
+from models import robot_for
+
+Bare = robot_for("driving-base", roles=dict(left="B", right="C", lift=None,
+                 touch=None, gyro=None, color=None, ultrasonic=None))
+Sorter = robot_for("color-sorter", roles=dict(feeder="A", conveyor="D", index=1, color=3))
+Passive = robot_for("gyro-boy", roles=dict(left="D", right="A", arms="C",
+                    color=1, gyro=2, support=3, ultrasonic=4))
+```
+
 The [five lessons](examples/core.py) use these starting assumptions.
 
-- **Driving Base.** Start from [55.5 mm wheels and a 104 mm track](https://pybricks.com/ev3-micropython/examples/robot_educator_basic.html).
+- **Driving Base.** The nominal tyres are 56 mm across. Their centres are 300 LDraw units (120 mm) apart.
   Override `wheel_diameter` and `track_width` in metres for your build.
-  Use `touch` for the bumper, `gyro-square` for the gyro, `color` with
-  the forward-facing color sensor, `tune` with the downward-facing sensor
-  and `ultrasonic` for the medium-motor and cuboid exercise.
+  Choose either the downward or the forward colour sensor. For the cuboid
+  remove the front accessories and fit the lift. The two knob wheels give
+  a 1:1 ratio. Start at the assembly angle, raise once with `lift(45)` and
+  return with `lift(-45)`. Check the sign by hand first. Each call is
+  relative and cannot detect an end stop. Never repeat a rise at the top.
 - **[Color Sorter](https://pybricks.com/ev3-micropython/examples/color_sorter.html).**
   Start with the carriage on its switch and the feeder indexed by hand.
   The example checks for Enter once after reading the color. The replay
   simulates a held Enter. Missing references or an unknown color skip
-  movement. The bin offsets are illustrative motor degrees.
+  movement. This is manual indexing. A pressed switch cannot establish
+  the feeder position. The lesson checks it again after the return trip.
+  With power off, check the crank clears the chute through a half turn
+  towards the yellow bushes and back. Stop at the first switch click.
+  The nominal conveyor offsets from that click are 18°, 162°, 306° and
+  450° (6 mm initial offset, then 48 mm per bin at 120 mm per turn).
+  These estimates require calibration. Verify that positive D moves away
+  from the switch and positive A lifts the gate. Check each bin empty
+  before testing one sample. Stop and re-index by hand after any fault.
 - **[Gyro Boy](https://pybricks.com/ev3-micropython/examples/gyro_boy.html).**
   Use the support stand. The sensor lesson logs angular rate, color,
   distance and a command every half second. Red or no echo requests

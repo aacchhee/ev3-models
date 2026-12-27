@@ -220,7 +220,7 @@ class Mechanics(TestCase):
             self.assertEqual(moves(events), expected)
 
     def test_real_decisions_from_synthetic_samples(self):
-        for color, travel in ((0, 0), (2, 10), (3, 132), (4, 360), (5, 530), (6, 0)):
+        for color, travel in ((0, 0), (2, 18), (3, 162), (4, 306), (5, 450), (6, 0)):
             events, _, _ = simulate(examples.sort(), buttons=[2], inputs={1: (16, [100]), 3: (29, [color])})
             self.assertEqual([m[2] for m in moves(events) if m[0] == 8], [travel]*2 if travel else [])
         for left, right, turns in ((200, 400, [-100]), (400, 250, [100]), (170, 210, []),

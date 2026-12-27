@@ -15,8 +15,8 @@ def driving_base(robot):
 @brick_lesson(robot=ColorSorter)
 def color_sorter(robot):
     """One piece per run. The feeder must already be at its loading position."""
-    home = robot.pressed(1)
-    shade = robot.color(3)
+    home = robot.pressed()
+    shade = robot.color()
     slot = (0, 0, 1, 2, 3, 4, 0, 0)[shade]
     robot.log(home, shade, slot)
     if not home:
@@ -34,7 +34,7 @@ def color_sorter(robot):
             robot.sort_bin(3)
         else:
             robot.sort_bin(4)
-        if robot.pressed(1):
+        if robot.pressed():
             robot.show("Sorted", slot)
         else:
             robot.show("Belt off home")
@@ -115,9 +115,9 @@ def gyro_boy(robot):
     tick = 0
     while tick < 12:
         tick += 1
-        rate = robot.gyro_rate(2)
-        color = robot.color(1)
-        mm = robot.distance_mm(4)
+        rate = robot.gyro_rate()
+        color = robot.color()
+        mm = robot.distance_mm()
         if color == 5 or mm == 2550:
             key = 0
             robot.led("red")
