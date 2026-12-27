@@ -1,38 +1,96 @@
-# compact-bot: building order by Brick Studio
+# Compact Bot
+
+[Brian Wheeler](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../../../../ldraw/AUTHORS.md)
+
+Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Redrawn by Brick Studio with ball, wheel retainers and a spacer option · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0
+
+Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio med kule, hjullåser og avstandsstykke som valg · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0
+
+Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Перерисовано Brick Studio с добавлением шарика, фиксаторов колёс и варианта с проставкой · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0
+
+Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio mit Kugel, Radsicherung und Abstandhalter als Alternative · LDraw.org (CC BY 2.0 & 4.0) · CC BY-NC-SA 4.0
+
+**Base set** · Core Set 45544 + the motor below
+
+**Motors and sensors** · 1 large motor (95658). All 3 hold the frame together.
+
+**Axles** · Use the 2 dark tan 3L axles with studs (6587) from 45544 for battery access.
+
+**Options** · 1 gyro sensor (99380) from 45544 or the red spacer (32523) shown in step 38.
+
+**Part details** · Core 45544 and Home 31313 both include the large motor.
+
+**Startsett** · Grunnsett 45544 + motoren nedenfor
+
+**Motorer og sensorer** · 1 stor motor (95658). Alle 3 holder rammen sammen.
+
+**Akslinger** · Bruk de 2 mørkebeige 3L-akslingene med knott (6587) fra 45544 for å komme til batteriene.
+
+**Valg** · 1 gyrosensor (99380) fra 45544 eller det røde avstandsstykket (32523) i trinn 38.
+
+**Mer om delene** · Både 45544 og 31313 har den store motoren.
+
+**Основной набор** · Базовый набор 45544 + мотор ниже
+
+**Моторы и датчики** · 1 большой мотор (95658). Все 3 мотора скрепляют раму.
+
+**Оси** · Для доступа к батарейкам используйте 2 тёмно-бежевые оси 3L с шипом (6587) из 45544.
+
+**Варианты** · 1 гироскоп (99380) из 45544 или красная проставка (32523) из шага 38.
+
+**Подробнее о деталях** · Большой мотор есть в наборах 45544 и 31313.
+
+**Ausgangsset** · Basis-Set 45544 + folgender Motor
+
+**Motoren und Sensoren** · 1 großer Motor (95658). Alle 3 halten den Rahmen zusammen.
+
+**Achsen** · Verwende für den Batteriewechsel die 2 dunkelbeigen 3L-Achsen mit Noppe (6587) aus 45544.
+
+**Optionen** · 1 Gyrosensor (99380) aus 45544 oder das rote Distanzstück (32523) aus Schritt 38.
+
+**Details zu den Teilen** · Den großen Motor gibt es in 45544 und 31313.
 
 ## Middle motor and ball · Midtmotor og kule · Центральный мотор и шар · Motor in der Mitte und Kugel
 
-### 1 / 59
+### 1 / 63
+
+| <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> | <img src="../../../../../studio/guides/own/parts/87083-72.webp" alt="87083-72" width="72"> |
+|:---:|:---:|
+| **1×** | **1×**<br>![4](../badges/4.svg) |
+
+![1](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-01.png)
 
 **EN**
 
 1. Use 3 large motors in total.
-2. This one goes in the middle, with its red hub at the front.
-3. Push a 4-long axle with a stop through the hub from the right. Left and right are the robot's own, seen from behind.
+2. The red hub marks the front and faces you.
+3. Insert the 4L stop axle from the robot’s right.
 
 **NB**
 
 1. Bruk 3 store motorer i alt.
-2. Denne skal stå i midten, med det røde navet foran.
-3. Skyv en aksling med lengde 4 og stoppkant gjennom navet fra høyre. Høyre og venstre er robotens egne, sett bakfra.
+2. Det røde navet viser hvor fronten er og vender mot deg.
+3. Skyv inn 4L-akslingen med stoppkant fra robotens høyre side.
 
 **RU**
 
 1. Всего нужно 3 больших мотора.
-2. Этот стоит посередине, красной ступицей вперёд.
-3. Проденьте через ступицу справа ось длиной 4 с упором. Лево и право указаны для самого робота, если смотреть сзади.
+2. Красная ступица спереди, она обращена к вам.
+3. Вставьте ось 4L с упором с правой стороны робота.
 
 **DE**
 
 1. Insgesamt brauchst du 3 große Motoren.
-2. Dieser kommt in die Mitte, die rote Nabe zeigt nach vorn.
-3. Schiebe von rechts eine 4er-Achse mit Anschlag durch die Nabe. Links und rechts gelten vom Roboter aus, von hinten gesehen.
+2. Die rote Nabe ist vorn und zeigt zu dir.
+3. Schiebe die 4L-Achse mit Anschlag von der rechten Roboterseite ein.
 
-95658-15 × 1 87083-72 × 1
+### 2 / 63
 
-![1](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-01.png)
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|
+| **2×** |
 
-### 2 / 59
+![2](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-02.png)
 
 **EN**
 
@@ -50,41 +108,41 @@
 
 1. Stecke zwei schwarze Stifte in die Löcher vor und hinter der Achse.
 
-2780-0 × 2
+### 3 / 63
 
-![2](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-02.png)
+| <img src="../../../../../studio/guides/own/parts/32523-0.webp" alt="32523-0" width="72"> |
+|:---:|
+| **1×** |
 
-### 3 / 59
+![3](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-03.png)
 
 **EN**
 
 1. Press the black 3-hole beam onto the two pins.
 2. It covers the stop, so the axle cannot slide out.
-3. A short end of the axle sticks out on the left. A tool of your own can go there later.
 
 **NB**
 
 1. Trykk den svarte bjelken med 3 hull på de to pinnene.
 2. Den dekker stoppkanten, så akslingen ikke kan gli ut.
-3. En kort ende av akslingen stikker ut på venstre side. Der kan du sette ditt eget redskap senere.
 
 **RU**
 
 1. Наденьте чёрную балку на 3 отверстия на два штифта.
 2. Она закрывает упор, и ось не сможет выскользнуть.
-3. Слева торчит короткий конец оси. Позже туда можно надеть свой инструмент.
 
 **DE**
 
 1. Drücke den schwarzen Balken mit 3 Löchern auf die zwei Stifte.
 2. Er verdeckt den Anschlag, so kann die Achse nicht herausrutschen.
-3. Links steht ein kurzes Ende der Achse heraus. Dort passt später dein eigenes Werkzeug hin.
 
-32523-0 × 1
+### 4 / 63
 
-![3](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-03.png)
+| <img src="../../../../../studio/guides/own/parts/42003-72.webp" alt="42003-72" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
+|:---:|:---:|
+| **1×** | **1×** |
 
-### 4 / 59
+![4](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-04.png)
 
 **EN**
 
@@ -102,37 +160,41 @@
 
 1. Stecke das kurze Ende eines langen blauen Stifts in das mittlere Loch eines dunkelgrauen Kreuzblocks.
 
-42003-72 × 1 6558-1 × 1
+### 5 / 63
 
-![4](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-04.png)
-
-### 5 / 59
-
-**EN**
-
-1. From the right, push the pin through the front hole of the bracket on top of the motor.
-2. Press the second block on from the left.
-
-**NB**
-
-1. Skyv pinnen fra høyre gjennom det fremre hullet i braketten oppå motoren.
-2. Trykk den andre blokken på fra venstre.
-
-**RU**
-
-1. Проденьте штифт справа через переднее отверстие кронштейна сверху на моторе.
-2. Слева наденьте второй блок.
-
-**DE**
-
-1. Schiebe den Stift von rechts durch das vordere Loch der Halterung oben am Motor.
-2. Drücke von links den zweiten Block auf.
-
-42003-72 × 1
+| <img src="../../../../../studio/guides/own/parts/42003-72.webp" alt="42003-72" width="72"> |
+|:---:|
+| **1×** |
 
 ![5](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-05.png)
 
-### 6 / 59
+**EN**
+
+1. From the robot’s right, push the pin through the front hole of the top bracket.
+2. Fit the second block from the robot’s left.
+
+**NB**
+
+1. Skyv pinnen fra robotens høyre side gjennom det fremre hullet i den øvre braketten.
+2. Trykk den andre blokken på fra robotens venstre side.
+
+**RU**
+
+1. С правой стороны робота вставьте штифт в переднее отверстие верхнего кронштейна.
+2. Наденьте второй блок с левой стороны робота.
+
+**DE**
+
+1. Schiebe den Stift von der rechten Roboterseite durch das vordere Loch der oberen Halterung.
+2. Drücke den zweiten Block von der linken Roboterseite auf.
+
+### 6 / 63
+
+| <img src="../../../../../studio/guides/own/parts/4519-71.webp" alt="4519-71" width="72"> |
+|:---:|
+| **1×**<br>![3](../badges/3.svg) |
+
+![6](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-06.png)
 
 **EN**
 
@@ -150,37 +212,41 @@
 
 1. Schiebe eine 3er-Achse durch die hinteren Löcher beider Blöcke und das mittlere Loch der Halterung.
 
-4519-71 × 1
+### 7 / 63
 
-![6](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-06.png)
+| <img src="../../../../../studio/guides/own/parts/41239-71.webp" alt="41239-71" width="72"> | <img src="../../../../../studio/guides/own/parts/55013-72.webp" alt="55013-72" width="72"> |
+|:---:|:---:|
+| **2×**<br>![13](../badges/13.svg) | **2×**<br>![8](../badges/8.svg) |
 
-### 7 / 59
+![7](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-07.png)
 
 **EN**
 
-1. Make two of these long beams.
+1. Build two long rails on the table.
 2. Push an 8-long axle with a stop through the end hole of a grey 13-hole beam until the stop meets the beam.
 
 **NB**
 
-1. Lag to slike lange bjelker.
+1. Bygg to lange bjelker på bordet.
 2. Skyv en aksling med lengde 8 og stoppkant gjennom endehullet i en grå bjelke med 13 hull til stoppkanten møter bjelken.
 
 **RU**
 
-1. Соберите две такие длинные балки.
+1. Соберите на столе две длинные направляющие.
 2. Проденьте ось длиной 8 с упором через крайнее отверстие серой балки на 13 отверстий, пока упор не коснётся балки.
 
 **DE**
 
-1. Baue zwei solche langen Balken.
+1. Baue auf dem Tisch zwei lange Träger.
 2. Schiebe eine 8er-Achse mit Anschlag durch das Endloch eines grauen Balkens mit 13 Löchern, bis der Anschlag am Balken anliegt.
 
-41239-71 × 2 55013-72 × 2
+### 8 / 63
 
-![7](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-07.png)
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|
+| **4×** |
 
-### 8 / 59
+![8](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-08.png)
 
 **EN**
 
@@ -202,11 +268,13 @@
 1. Stecke in jeden Balken zwei schwarze Stifte, in die Löcher 8 und 10, auf der Seite, auf der die Achse herausragt.
 2. Das Loch mit der Achse ist Nummer 1.
 
-2780-0 × 4
+### 9 / 63
 
-![8](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-08.png)
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|
+| **8×** |
 
-### 9 / 59
+![9](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-09.png)
 
 **EN**
 
@@ -232,89 +300,121 @@
 2. Zähle wieder von der Achse aus.
 3. Stecke in jeden Balken vier schwarze Stifte, in die Löcher 3, 5, 11 und 13.
 
-2780-0 × 8
-
-![9](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-09.png)
-
-### 10 / 59
-
-**EN**
-
-1. Take one of the two long beams. Its axle is at the front and points to the right.
-2. Press it onto the right side of the middle motor.
-3. The pins in holes 3 and 5 go into the outer two holes of the bracket under the motor.
-
-**NB**
-
-1. Ta en av de to lange bjelkene. Akslingen skal være foran og peke mot høyre.
-2. Trykk den på høyre side av midtmotoren.
-3. Pinnene i hull 3 og 5 går inn i de to ytterste hullene i braketten under motoren.
-
-**RU**
-
-1. Возьмите одну из двух длинных балок. Её ось должна быть спереди и смотреть вправо.
-2. Прижмите её справа к центральному мотору.
-3. Штифты в отверстиях 3 и 5 входят в два крайних отверстия кронштейна под мотором.
-
-**DE**
-
-1. Nimm einen der zwei langen Balken. Seine Achse ist vorn und zeigt nach rechts.
-2. Drücke ihn rechts an den Motor in der Mitte.
-3. Die Stifte in den Löchern 3 und 5 kommen in die zwei äußeren Löcher der Halterung unter dem Motor.
-
-
+### 10 / 63
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-10.png)
 
-### 11 / 59
-
 **EN**
 
-1. Push the short ends of two long blue pins into a grey 7-hole beam, in holes 1 and 3 from the rear end.
+1. Point one rail’s axle to the right at the front.
+2. Press the rail against the middle motor’s right side.
+3. Pins 3 and 5 enter the outer holes of the lower bracket.
 
 **NB**
 
-1. Skyv de korte endene av to lange blå pinner inn i en grå bjelke med 7 hull, i hull 1 og 3 fra den bakre enden.
+1. La akslingen på én bjelke peke mot høyre foran.
+2. Trykk bjelken mot høyre side av midtmotoren.
+3. Pinnene 3 og 5 går i de ytterste hullene på den nedre braketten.
 
 **RU**
 
-1. Вставьте короткие концы двух длинных синих штифтов в серую балку на 7 отверстий: в отверстия 1 и 3 от заднего конца.
+1. Спереди направьте ось одной балки вправо.
+2. Прижмите балку к центральному мотору справа.
+3. Штифты 3 и 5 входят в крайние отверстия нижнего крепления.
 
 **DE**
 
-1. Stecke die kurzen Enden von zwei langen blauen Stiften in einen grauen Balken mit 7 Löchern, in die Löcher 1 und 3 vom hinteren Ende aus.
+1. Die Achse eines Trägers zeigt vorn nach rechts.
+2. Drücke den Träger rechts an den Motor in der Mitte.
+3. Stifte 3 und 5 kommen in die äußeren Löcher der unteren Halterung.
 
-32524-71 × 1 6558-1 × 2
+### 11 / 63
+
+| <img src="../../../../../studio/guides/own/parts/32524-71.webp" alt="32524-71" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
+|:---:|:---:|
+| **1×**<br>![7](../badges/7.svg) | **2×** |
 
 ![11](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-11.png)
 
-### 12 / 59
+**EN**
+
+1. Build the ball holder separately on the table.
+2. Count from the rear of a grey 7-hole beam.
+3. Push the short ends of two long blue pins into holes 1 and 3.
+
+**NB**
+
+1. Bygg kuleholderen for seg på bordet.
+2. Tell bakfra på en grå bjelke med 7 hull.
+3. Sett de korte endene av to lange blå pinner i hull 1 og 3.
+
+**RU**
+
+1. Отдельно соберите на столе держатель шара.
+2. Считайте сзади на серой балке с 7 отверстиями.
+3. Вставьте короткие концы двух длинных синих штифтов в отверстия 1 и 3.
+
+**DE**
+
+1. Baue den Kugelhalter separat auf dem Tisch.
+2. Zähle am grauen Balken mit 7 Löchern von hinten.
+3. Stecke die kurzen Enden zweier langer blauer Stifte in die Löcher 1 und 3.
+
+### 12 / 63
+
+| <img src="../../../../../studio/guides/own/parts/92911-72.webp" alt="92911-72" width="72"> |
+|:---:|
+| **1×** |
+
+![12](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-12.png)
 
 **EN**
 
 1. Slide the dark grey ball socket onto the pins, with the open cup down.
-2. Press a second 7-hole beam onto the blue pins from the other side.
 
 **NB**
 
 1. Skyv den mørkegrå kuleskålen inn på pinnene, med åpningen ned.
-2. Trykk en bjelke til med 7 hull på de blå pinnene fra den andre siden.
 
 **RU**
 
 1. Наденьте на штифты тёмно-серое гнездо для шара открытой чашей вниз.
-2. С другой стороны наденьте на синие штифты вторую балку на 7 отверстий.
 
 **DE**
 
 1. Schiebe die dunkelgraue Kugelaufnahme auf die Stifte, die offene Schale zeigt nach unten.
-2. Drücke von der anderen Seite einen zweiten Balken mit 7 Löchern auf die blauen Stifte.
 
-92911-72 × 1 32524-71 × 1
+### 13 / 63
 
-![12](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-12.png)
+| <img src="../../../../../studio/guides/own/parts/32524-71.webp" alt="32524-71" width="72"> |
+|:---:|
+| **1×**<br>![7](../badges/7.svg) |
 
-### 13 / 59
+![13](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-13.png)
+
+**EN**
+
+1. Press a second 7-hole beam onto the blue pins from the other side.
+
+**NB**
+
+1. Trykk en bjelke til med 7 hull på de blå pinnene fra den andre siden.
+
+**RU**
+
+1. С другой стороны наденьте на синие штифты вторую балку на 7 отверстий.
+
+**DE**
+
+1. Drücke von der anderen Seite einen zweiten Balken mit 7 Löchern auf die blauen Stifte.
+
+### 14 / 63
+
+| <img src="../../../../../studio/guides/own/parts/99948-494.webp" alt="99948-494" width="72"> |
+|:---:|
+| **1×** |
+
+![14](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-14.png)
 
 **EN**
 
@@ -336,11 +436,9 @@
 1. Drücke die Stahlkugel aus dem Set von unten in die Schale, bis sie einrastet.
 2. Sie muss frei rollen.
 
-99948-494 × 1
+### 15 / 63
 
-![13](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-13.png)
-
-### 14 / 59
+![15](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-15.png)
 
 **EN**
 
@@ -366,11 +464,9 @@
 2. Sie kommen in das erste und dritte Loch von vorn.
 3. Die Kugel sitzt ganz hinten.
 
+### 16 / 63
 
-
-![14](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-14.png)
-
-### 15 / 59
+![16](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-16.png)
 
 **EN**
 
@@ -396,39 +492,43 @@
 2. Vier Stifte gehen gleichzeitig hinein: zwei in die Motorhalterung und zwei in den Kugelhalter.
 3. Drücke, bis keine Spalte mehr zu sehen ist.
 
-
-
-![15](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-15.png)
-
 ## The two drive motors · De to drivmotorene · Два приводных мотора · Die zwei Antriebsmotoren
 
-### 16 / 59
+### 17 / 63
+
+| <img src="../../../../../studio/guides/own/parts/40490-71.webp" alt="40490-71" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|:---:|
+| **2×**<br>![9](../badges/9.svg) | **8×** |
+
+![17](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-17.png)
 
 **EN**
 
-1. Make two of these top beams.
+1. Build two top beams on the table.
 2. Push four black pins into one side of a grey 9-hole beam, in holes 1, 2, 6 and 8 from the front.
 
 **NB**
 
-1. Lag to slike bjelker til oversiden.
+1. Bygg to toppbjelker på bordet.
 2. Skyv fire svarte pinner inn på den ene siden av en grå bjelke med 9 hull, i hull 1, 2, 6 og 8 forfra.
 
 **RU**
 
-1. Соберите две такие верхние балки.
+1. Соберите на столе две верхние балки.
 2. Вставьте четыре чёрных штифта с одной стороны серой балки на 9 отверстий: в отверстия 1, 2, 6 и 8, считая спереди.
 
 **DE**
 
-1. Baue zwei solche obere Balken.
+1. Baue auf dem Tisch zwei obere Balken.
 2. Stecke auf einer Seite eines grauen Balkens mit 9 Löchern vier schwarze Stifte in die Löcher 1, 2, 6 und 8 von vorn.
 
-40490-71 × 2 2780-0 × 8
+### 18 / 63
 
-![16](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-16.png)
+| <img src="../../../../../studio/guides/own/parts/42003-72.webp" alt="42003-72" width="72"> |
+|:---:|
+| **2×** |
 
-### 17 / 59
+![18](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-18.png)
 
 **EN**
 
@@ -454,11 +554,13 @@
 2. Drücke auf die zwei vorderen Stifte jedes Balkens einen dunkelgrauen Kreuzblock.
 3. Sein senkrechtes Kreuzloch steht vorn heraus.
 
-42003-72 × 2
+### 19 / 63
 
-![17](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-17.png)
+| <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> |
+|:---:|
+| **2×** |
 
-### 18 / 59
+![19](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-19.png)
 
 **EN**
 
@@ -484,11 +586,9 @@
 2. Sie kommen in die zwei äußeren Löcher der Halterung oben am Motor.
 3. Die roten Naben zeigen nach vorn, die grauen Balken liegen auf den Innenseiten.
 
-95658-15 × 2
+### 20 / 63
 
-![18](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-18.png)
-
-### 19 / 59
+![20](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-20.png)
 
 **EN**
 
@@ -514,11 +614,13 @@
 2. Drehe die rote Nabe etwas, bis ihr Kreuzloch auf die Achse passt.
 3. Drücke den Motor ganz an den Balken.
 
+### 21 / 63
 
+| <img src="../../../../../studio/guides/own/parts/6590-71.webp" alt="6590-71" width="72"> |
+|:---:|
+| **1×** |
 
-![19](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-19.png)
-
-### 20 / 59
+![21](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-21.png)
 
 **EN**
 
@@ -540,11 +642,9 @@
 1. Ziehe die Achse nach außen, bis ihr Anschlag am Balken anliegt.
 2. Halte sie dort fest und schiebe eine graue Buchse auf, bis zur Nabe.
 
-6590-71 × 1
+### 22 / 63
 
-![20](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-20.png)
-
-### 21 / 59
+![22](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-22.png)
 
 **EN**
 
@@ -566,11 +666,13 @@
 1. Schiebe den rechten Motor genauso auf die Achse und die zwei Stifte des rechten Balkens.
 2. Drücke den Motor ganz an den Balken.
 
+### 23 / 63
 
+| <img src="../../../../../studio/guides/own/parts/6590-71.webp" alt="6590-71" width="72"> |
+|:---:|
+| **1×** |
 
-![21](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-21.png)
-
-### 22 / 59
+![23](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-23.png)
 
 **EN**
 
@@ -592,13 +694,15 @@
 1. Ziehe auch hier die Achse nach außen, bis ihr Anschlag am Balken anliegt.
 2. Halte sie dort fest und schiebe eine graue Buchse auf, bis zur Nabe.
 
-6590-71 × 1
-
-![22](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-22.png)
-
 ## Crossbeams · Tverrbjelker · Поперечные балки · Querbalken
 
-### 23 / 59
+### 24 / 63
+
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|
+| **4×** |
+
+![24](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-24.png)
 
 **EN**
 
@@ -620,11 +724,13 @@
 1. Stecke hinten in jeden Antriebsmotor zwei schwarze Stifte, unter der Kabelbuchse.
 2. Nimm die zwei äußeren Löcher der unteren Reihe.
 
-2780-0 × 4
+### 25 / 63
 
-![23](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-23.png)
+| <img src="../../../../../studio/guides/own/parts/32525-71.webp" alt="32525-71" width="72"> |
+|:---:|
+| **1×**<br>![11](../badges/11.svg) |
 
-### 24 / 59
+![25](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-25.png)
 
 **EN**
 
@@ -646,11 +752,13 @@
 1. Drücke einen grauen Balken mit 11 Löchern mit den Löchern 1, 3, 9 und 11 auf die vier Stifte.
 2. Er liegt auf den langen Balken und verbindet die beiden Motoren.
 
-32525-71 × 1
+### 26 / 63
 
-![24](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-24.png)
+| <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
+|:---:|
+| **4×** |
 
-### 25 / 59
+![26](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-26.png)
 
 **EN**
 
@@ -668,11 +776,13 @@
 
 1. Stecke in jedes der vier senkrechten Löcher einen blauen Achsstift, das Kreuzende nach unten.
 
-43093-1 × 4
+### 27 / 63
 
-![25](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-25.png)
+| <img src="../../../../../studio/guides/own/parts/32278-15.webp" alt="32278-15" width="72"> |
+|:---:|
+| **1×**<br>![15](../badges/15.svg) |
 
-### 26 / 59
+![27](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-27.png)
 
 **EN**
 
@@ -694,39 +804,43 @@
 1. Drücke von oben einen weißen Balken mit 15 Löchern mit den Löchern 4, 7, 9 und 12 auf die vier Stifte.
 2. Er steht auf beiden Seiten gleich weit über.
 
-32278-15 × 1
-
-![26](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-26.png)
-
 ## Rear frame · Ramme bak · Задняя рама · Hinterer Rahmen
 
-### 27 / 59
+### 28 / 63
+
+| <img src="../../../../../studio/guides/own/parts/55615-71.webp" alt="55615-71" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
+|:---:|:---:|
+| **1×** | **1×** |
+
+![28](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-28.png)
 
 **EN**
 
-1. Start with the left side beam.
+1. Build the side beams on the table, starting on the left.
 2. Push the short end of a long blue pin into the left corner connector, into the hole between two of its pins.
 
 **NB**
 
-1. Begynn med den venstre sidebjelken.
+1. Bygg sidebjelkene på bordet, med venstre først.
 2. Skyv den korte enden av en lang blå pinne inn i det venstre hjørnestykket, i hullet mellom to av pinnene på det.
 
 **RU**
 
-1. Начните с левой боковой балки.
+1. Соберите боковые балки на столе, начиная с левой.
 2. Вставьте короткий конец длинного синего штифта в левый угловой соединитель, в отверстие между двумя его штифтами.
 
 **DE**
 
-1. Beginne mit dem linken Seitenbalken.
+1. Baue die Seitenträger auf dem Tisch, zuerst den linken.
 2. Stecke das kurze Ende eines langen blauen Stifts in das linke Eckstück, in das Loch zwischen zwei seiner Stifte.
 
-55615-71 × 1 6558-1 × 1
+### 29 / 63
 
-![27](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-27.png)
+| <img src="../../../../../studio/guides/own/parts/32525-71.webp" alt="32525-71" width="72"> |
+|:---:|
+| **1×**<br>![11](../badges/11.svg) |
 
-### 28 / 59
+![29](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-29.png)
 
 **EN**
 
@@ -744,33 +858,37 @@
 
 1. Drücke diese drei Stifte in die Löcher 1, 2 und 3 eines grauen Balkens mit 11 Löchern, von hinten gezählt.
 
-32525-71 × 1
+### 30 / 63
 
-![28](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-28.png)
+| <img src="../../../../../studio/guides/own/parts/55615-71.webp" alt="55615-71" width="72"> | <img src="../../../../../studio/guides/own/parts/32525-71.webp" alt="32525-71" width="72"> |
+|:---:|:---:|
+| **1×** | **1×**<br>![11](../badges/11.svg) |
 
-### 29 / 59
+![30](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-30.png)
 
 **EN**
 
-1. Make the right side as a mirror image, but without the blue pin.
+1. Fit the second corner to holes 1 and 3 of the right beam, with no blue pin.
 
 **NB**
 
-1. Lag høyre side speilvendt, men uten den blå pinnen.
+1. Fest det andre hjørnet i hull 1 og 3 på høyre bjelke, uten blå pinne.
 
 **RU**
 
-1. Правую сторону соберите зеркально, но без синего штифта.
+1. Закрепите второй уголок в отверстиях 1 и 3 правой балки без синего штифта.
 
 **DE**
 
-1. Baue die rechte Seite spiegelbildlich, aber ohne blauen Stift.
+1. Drücke die zweite Ecke ohne blauen Stift in die Löcher 1 und 3 des rechten Balkens.
 
-55615-71 × 1 32525-71 × 1
+### 31 / 63
 
-![29](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-29.png)
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|
+| **4×** |
 
-### 30 / 59
+![31](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-31.png)
 
 **EN**
 
@@ -788,11 +906,13 @@
 
 1. Stecke auf der Innenseite jedes Balkens zwei schwarze Stifte in die Löcher 9 und 11 von hinten.
 
-2780-0 × 4
+### 32 / 63
 
-![30](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-30.png)
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|
+| **2×** |
 
-### 31 / 59
+![32](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-32.png)
 
 **EN**
 
@@ -810,11 +930,9 @@
 
 1. Stecke auf der Außenseite jedes Balkens einen schwarzen Stift in Loch 4 von hinten.
 
-2780-0 × 2
+### 33 / 63
 
-![31](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-31.png)
-
-### 32 / 59
+![33](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-33.png)
 
 **EN**
 
@@ -840,11 +958,13 @@
 2. Die zwei vorderen Stifte jedes Balkens kommen in die zwei äußeren Löcher der Halterung unter dem Motor.
 3. Die Eckstücke zeigen hinten zueinander.
 
+### 34 / 63
 
+| <img src="../../../../../studio/guides/own/parts/41239-71.webp" alt="41239-71" width="72"> |
+|:---:|
+| **1×**<br>![13](../badges/13.svg) |
 
-![32](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-32.png)
-
-### 33 / 59
+![34](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-34.png)
 
 **EN**
 
@@ -866,43 +986,47 @@
 1. Drücke von hinten einen grauen Balken mit 13 Löchern mit den Löchern 2, 4, 10 und 12 auf die vier Stifte der Eckstücke.
 2. Das ist der hintere Stoßfänger.
 
-41239-71 × 1
-
-![33](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-33.png)
-
 ## Brick and legs · EV3-klossen og beina · Блок EV3 и опоры · EV3-Stein und Beine
 
-### 34 / 59
+### 35 / 63
+
+| <img src="../../../../../studio/guides/own/parts/32526-15.webp" alt="32526-15" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
+|:---:|:---:|:---:|
+| **1×** | **1×** | **1×** |
+
+![35](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-35.png)
 
 **EN**
 
 1. This white L beam is for the left side, with the long arm up and the short arm pointing backwards.
 2. Push a black pin into the top hole and the round end of a blue axle pin into the hole below it.
-3. Both pins point to the right. Put this part aside.
+3. Both point right.
 
 **NB**
 
 1. Denne hvite L-bjelken skal på venstre side, med den lange armen opp og den korte bakover.
 2. Skyv en svart pinne inn i det øverste hullet og den runde enden av en blå akselpinne inn i hullet under.
-3. Begge pinnene peker mot høyre. Legg delen til side.
+3. Begge peker mot høyre.
 
 **RU**
 
 1. Эта белая Г-образная балка для левой стороны: длинное плечо смотрит вверх, короткое назад.
 2. В верхнее отверстие вставьте чёрный штифт, а в отверстие под ним короткий синий штифт круглым концом.
-3. Оба штифта смотрят вправо. Отложите эту деталь.
+3. Оба направлены вправо.
 
 **DE**
 
 1. Dieser weiße L-Balken ist für die linke Seite, der lange Arm zeigt nach oben und der kurze nach hinten.
 2. Stecke einen schwarzen Stift in das oberste Loch und das runde Ende eines blauen Achsstifts in das Loch darunter.
-3. Beide Stifte zeigen nach rechts. Lege das Teil beiseite.
+3. Beide zeigen nach rechts.
 
-32526-15 × 1 2780-0 × 1 43093-1 × 1
+### 36 / 63
 
-![34](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-34.png)
+| <img src="../../../../../studio/guides/own/parts/32526-15.webp" alt="32526-15" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
+|:---:|:---:|:---:|:---:|
+| **1×** | **1×** | **1×** | **1×** |
 
-### 35 / 59
+![36](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-36.png)
 
 **EN**
 
@@ -928,67 +1052,109 @@
 2. Hier steckst du außerdem das kurze Ende eines langen blauen Stifts in das äußerste Loch des kurzen Arms.
 3. Lege auch dieses Teil beiseite.
 
-32526-15 × 1 2780-0 × 1 43093-1 × 1 6558-1 × 1
+### 37 / 63
 
-![35](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-35.png)
-
-### 36 / 59
-
-**EN**
-
-1. Put the batteries into the EV3 brick first. Once the brick is on the robot, you cannot open the lid underneath.
-2. Lay the EV3 brick with the screen up and ports A to D at the front. The drawing shows it from behind.
-3. On the left side, push black pins into holes 2 and 3 of the front group, counted from the front. Use the top row.
-
-**NB**
-
-1. Sett batteriene i EV3-klossen først. Når klossen sitter på roboten, kan du ikke åpne lokket på undersiden.
-2. Legg EV3-klossen med skjermen opp og port A til D foran. Tegningen viser den bakfra.
-3. På venstre side skyver du svarte pinner inn i hull 2 og 3 i den fremre gruppen, regnet forfra. Bruk den øverste raden.
-
-**RU**
-
-1. Сначала вставьте батареи в блок EV3. Когда блок стоит на роботе, крышку снизу уже не открыть.
-2. Положите блок EV3 экраном вверх, портами A–D вперёд. На рисунке он показан сзади.
-3. Слева вставьте чёрные штифты в отверстия 2 и 3 передней группы, считая спереди. Используйте верхний ряд.
-
-**DE**
-
-1. Lege zuerst die Batterien in den EV3-Stein ein. Wenn der Stein auf dem Roboter sitzt, lässt sich der Deckel unten nicht mehr öffnen.
-2. Lege den EV3-Stein mit dem Display nach oben und den Ports A bis D nach vorn. Die Zeichnung zeigt ihn von hinten.
-3. Stecke links schwarze Stifte in die Löcher 2 und 3 der vorderen Gruppe, von vorn gezählt. Nimm die oberste Reihe.
-
-95646-15 × 1 2780-0 × 2
-
-![36](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-36.png)
-
-### 37 / 59
-
-**EN**
-
-1. No gyro sensor? Skip steps 37 to 39 and fix a 3-hole beam here with two long blue pins, as in step 42.
-2. In the top row of the rear group, push a black pin into hole 1 and the short end of a long blue pin into hole 3, counted from the front.
-
-**NB**
-
-1. Har du ingen gyrosensor? Hopp over trinn 37 til 39, og fest en bjelke med 3 hull her med to lange blå pinner, som i trinn 42.
-2. I den øverste raden i den bakre gruppen skyver du en svart pinne inn i hull 1 og den korte enden av en lang blå pinne inn i hull 3, regnet forfra.
-
-**RU**
-
-1. Нет гироскопического датчика? Пропустите шаги 37–39 и закрепите здесь балку на 3 отверстия двумя длинными синими штифтами, как в шаге 42.
-2. В верхнем ряду задней группы вставьте чёрный штифт в отверстие 1, а короткий конец длинного синего штифта в отверстие 3, считая спереди.
-
-**DE**
-
-1. Kein Gyrosensor? Überspringe Schritt 37 bis 39 und befestige hier einen Balken mit 3 Löchern mit zwei langen blauen Stiften, wie in Schritt 42.
-2. Stecke in der obersten Reihe der hinteren Gruppe einen schwarzen Stift in Loch 1 und das kurze Ende eines langen blauen Stifts in Loch 3, von vorn gezählt.
-
-2780-0 × 1 6558-1 × 1
+| <img src="../../../../../studio/guides/own/parts/95646-15.webp" alt="95646-15" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|:---:|
+| **1×** | **2×** |
 
 ![37](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-37.png)
 
-### 38 / 59
+**EN**
+
+1. Fit the battery in the EV3 brick before mounting it.
+2. Set the brick screen up, ports A–D forward, as seen from behind.
+3. On the left, pin the upper front holes 2 and 3, counting from the front.
+
+**NB**
+
+1. Sett batteriet i EV3-klossen på bordet, ved siden av understellet.
+2. Se bakfra med skjermen opp og portene A–D fremover.
+3. Sett svarte pinner til venstre i hull 2 og 3 i øverste rad foran, telt forfra.
+
+**RU**
+
+1. На столе рядом с шасси установите батареи в блок EV3.
+2. Вид сзади, экран сверху, порты A–D спереди.
+3. Слева вставьте чёрные штифты в отверстия 2 и 3 верхнего переднего ряда, считая спереди.
+
+**DE**
+
+1. Setze die Batterien am Tisch neben dem Fahrgestell in den EV3-Stein ein.
+2. Blick von hinten, Bildschirm oben, Ports A–D vorn.
+3. Stecke links schwarze Stifte in die Löcher 2 und 3 der oberen vorderen Reihe, von vorn gezählt.
+
+### 38 / 63
+
+| <img src="../../../../../studio/guides/own/parts/32523-4.webp" alt="32523-4" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
+|:---:|:---:|
+| **1×** | **2×** |
+
+![38](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-38.png)
+
+**EN**
+
+1. With a gyro, go to step 39 instead.
+2. Otherwise fit the red beam with two long blue pins, long ends first through its rear holes.
+3. Use the top rear row, then go to step 42.
+
+**NB**
+
+1. Med gyro går du rett til trinn 39.
+2. Fest ellers den røde bjelken med to lange blå pinner, lange ender først gjennom de bakerste hullene.
+3. Bruk øverste rad bak og gå til trinn 42.
+
+**RU**
+
+1. С гироскопом переходите сразу к шагу 39.
+2. Иначе закрепите красную балку двумя длинными синими штифтами, вставив их длинными концами в задние отверстия.
+3. Используйте верхний задний ряд и переходите к шагу 42.
+
+**DE**
+
+1. Mit Gyrosensor geht es direkt zu Schritt 39.
+2. Sonst befestige den roten Balken mit zwei langen blauen Stiften, die langen Enden zuerst durch die hinteren Löcher.
+3. Nimm die obere hintere Reihe und geh zu Schritt 42.
+
+### 39 / 63
+
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
+|:---:|:---:|
+| **1×** | **1×** |
+
+![39](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-39.png)
+
+**EN**
+
+1. For the gyro, count the top rear holes from the front.
+2. Put a black pin in hole 1.
+3. Insert the short end of a long blue pin in hole 3.
+
+**NB**
+
+1. For gyroen teller du hullene øverst bak fra fronten.
+2. Sett en svart pinne i hull 1.
+3. Sett den korte enden av en lang blå pinne i hull 3.
+
+**RU**
+
+1. Для гироскопа считайте отверстия верхнего заднего ряда спереди.
+2. Вставьте чёрный штифт в отверстие 1.
+3. Вставьте короткий конец длинного синего штифта в отверстие 3.
+
+**DE**
+
+1. Für den Gyrosensor zählst du die Löcher oben hinten von vorn.
+2. Stecke einen schwarzen Stift in Loch 1.
+3. Stecke das kurze Ende eines langen blauen Stifts in Loch 3.
+
+### 40 / 63
+
+| <img src="../../../../../studio/guides/own/parts/99380-15.webp" alt="99380-15" width="72"> |
+|:---:|
+| **1×** |
+
+![40](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-40.png)
 
 **EN**
 
@@ -1010,11 +1176,13 @@
 1. Schiebe den Gyrosensor auf die zwei hinteren Stifte.
 2. Die Pfeile zeigen nach oben, die Kabelbuchse nach hinten.
 
-99380-15 × 1
+### 41 / 63
 
-![38](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-38.png)
+| <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
+|:---:|
+| **1×** |
 
-### 39 / 59
+![41](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-41.png)
 
 **EN**
 
@@ -1032,41 +1200,45 @@
 
 1. Stecke das Kreuzende eines blauen Achsstifts in das mittlere Loch des Sensors.
 
-43093-1 × 1
+### 42 / 63
 
-![39](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-39.png)
+| <img src="../../../../../studio/guides/own/parts/32009-15.webp" alt="32009-15" width="72"> |
+|:---:|
+| **2×** |
 
-### 40 / 59
+![42](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-42.png)
 
 **EN**
 
-1. Fit the two left legs, white beams with two bends.
-2. The front leg goes onto the two black pins and the rear leg onto the two blue pins, each with the two round holes at its short end.
-3. The short ends point towards each other.
+1. Without a gyro, keep the red spacer where the next drawings show the gyro.
+2. Fit both white left legs, short ends facing each other.
+3. Press the round holes onto the pins, black at the front and blue at the rear.
 
 **NB**
 
-1. Sett på de to venstre beina, hvite bjelker med to knekker.
-2. Det fremre beinet går på de to svarte pinnene og det bakre på de to blå, begge med de to runde hullene i den korte enden.
-3. De korte endene peker mot hverandre.
+1. Uten gyro beholder du det røde avstandsstykket der tegningene viser gyroen.
+2. Fest de to hvite venstre beina med kortendene mot hverandre.
+3. Trykk de runde hullene på pinnene, svarte foran og blå bak.
 
 **RU**
 
-1. Наденьте две левые опоры, белые балки с двумя изгибами.
-2. Передняя надевается на два чёрных штифта, задняя на два синих, каждая двумя круглыми отверстиями на коротком конце.
-3. Короткие концы направлены друг к другу.
+1. Без гироскопа оставьте красную проставку там, где на следующих рисунках показан гироскоп.
+2. Установите две левые белые опоры короткими концами навстречу друг другу.
+3. Наденьте их круглыми отверстиями на штифты, чёрные спереди и синие сзади.
 
 **DE**
 
-1. Drücke die zwei linken Beine an, weiße Balken mit zwei Knicken.
-2. Das vordere Bein kommt auf die zwei schwarzen Stifte, das hintere auf die zwei blauen, jeweils mit den zwei runden Löchern am kurzen Ende.
-3. Die kurzen Enden zeigen zueinander.
+1. Ohne Gyrosensor bleibt der rote Abstandhalter dort, wo die Bilder den Sensor zeigen.
+2. Setze beide weißen linken Beine mit den kurzen Enden zueinander an.
+3. Drücke die runden Löcher auf die Stifte, vorn auf die schwarzen und hinten auf die blauen.
 
-32009-15 × 2
+### 43 / 63
 
-![40](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-40.png)
+| <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
+|:---:|
+| **2×** |
 
-### 41 / 59
+![43](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-43.png)
 
 **EN**
 
@@ -1088,11 +1260,13 @@
 1. Drehe den Stein, sodass du seine rechte Seite siehst.
 2. Stecke in der vorderen Gruppe wieder schwarze Stifte in Loch 2 und 3 von vorn.
 
-2780-0 × 2
+### 44 / 63
 
-![41](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-41.png)
+| <img src="../../../../../studio/guides/own/parts/32523-4.webp" alt="32523-4" width="72"> | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
+|:---:|:---:|
+| **1×** | **2×** |
 
-### 42 / 59
+![44](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-44.png)
 
 **EN**
 
@@ -1114,11 +1288,13 @@
 1. Halte den roten Balken mit 3 Löchern an die hintere Gruppe.
 2. Schiebe zwei lange blaue Stifte mit dem langen Ende voran durch seine zwei hinteren Löcher in den Stein.
 
-32523-4 × 1 6558-1 × 2
+### 45 / 63
 
-![42](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-42.png)
+| <img src="../../../../../studio/guides/own/parts/32009-15.webp" alt="32009-15" width="72"> |
+|:---:|
+| **2×** |
 
-### 43 / 59
+![45](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-45.png)
 
 **EN**
 
@@ -1140,101 +1316,153 @@
 1. Drücke die zwei rechten Beine genauso auf.
 2. Das Vorderbein kommt auf die schwarzen Stifte, das Hinterbein auf die blauen.
 
-32009-15 × 2
+### 46 / 63
 
-![43](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-43.png)
-
-### 44 / 59
-
-**EN**
-
-1. Plug a 25 cm cable into the middle motor now and lay its free end out to the back.
-2. Once the brick is on, this socket is hard to reach.
-3. The drawing shows only the plug.
-
-**NB**
-
-1. Sett nå en kabel på 25 cm i midtmotoren og legg den frie enden ut bakover.
-2. Når klossen er på plass, er denne kontakten vanskelig å nå.
-3. Tegningen viser bare pluggen.
-
-**RU**
-
-1. Сейчас подключите кабель 25 см к центральному мотору и выведите свободный конец назад.
-2. Когда блок будет на месте, до этого разъёма будет трудно достать.
-3. На рисунке показана только вилка.
-
-**DE**
-
-1. Stecke jetzt ein 25-cm-Kabel in den Motor in der Mitte und lege das freie Ende nach hinten hinaus.
-2. Wenn der Stein sitzt, ist diese Kabelbuchse schwer zu erreichen.
-3. Die Zeichnung zeigt nur den Stecker.
-
-11145-0 × 1
-
-![44](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-44.png)
-
-### 45 / 59
-
-**EN**
-
-1. Lower the brick from above, with ports A to D at the front.
-2. The front legs go down on the outside of the motor brackets.
-3. Hold the brick until all legs are fixed in the next four steps.
-
-**NB**
-
-1. Senk klossen ovenfra, med port A til D foran.
-2. De fremre beina går ned på utsiden av brakettene på motorene.
-3. Hold klossen til alle beina er festet i de fire neste trinnene.
-
-**RU**
-
-1. Опустите блок сверху, порты A–D спереди.
-2. Передние опоры проходят снаружи от кронштейнов моторов.
-3. Придерживайте блок, пока в четырёх следующих шагах не закрепите все опоры.
-
-**DE**
-
-1. Senke den Stein von oben ab, die Ports A bis D sind vorn.
-2. Die vorderen Beine kommen außen neben die Motorhalterungen.
-3. Halte den Stein, bis in den nächsten vier Schritten alle Beine fest sind.
-
-
-
-![45](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-45.png)
-
-### 46 / 59
-
-**EN**
-
-1. Push a brown 3-long axle with a stud into the left front leg from outside.
-2. It goes through the bottom hole of the leg, the motor bracket and the grey beam.
-3. No brown axles? A plain grey 3-long axle does the same job here and in step 48.
-
-**NB**
-
-1. Skyv en brun aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.
-2. Den går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.
-3. Har du ikke de brune akslingene? En vanlig grå aksling med lengde 3 gjør samme nytte her og i trinn 48.
-
-**RU**
-
-1. Вставьте снаружи в левую переднюю опору коричневую ось длиной 3 с шипом.
-2. Она проходит через нижнее отверстие опоры, кронштейн мотора и серую балку.
-3. Нет коричневых осей? Здесь и в шаге 48 подойдёт обычная серая ось длиной 3.
-
-**DE**
-
-1. Schiebe von außen eine braune 3er-Achse mit Noppe in das linke Vorderbein.
-2. Sie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.
-3. Keine braunen Achsen? Eine einfache graue 3er-Achse tut es hier und in Schritt 48 auch.
-
-6587-28 × 1
+| <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
+|:---:|
+| **1×**<br>25 cm |
 
 ![46](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-46.png)
 
-### 47 / 59
+**EN**
+
+1. Plug a 25 cm cable into the middle motor.
+2. Leave the free end behind the motor for now.
+
+**NB**
+
+1. Sett en kabel på 25 cm i midtmotoren.
+2. La den frie enden ligge bak motoren foreløpig.
+
+**RU**
+
+1. Подключите кабель 25 см к центральному мотору.
+2. Пока оставьте свободный конец позади мотора.
+
+**DE**
+
+1. Stecke ein 25-cm-Kabel in den Motor in der Mitte.
+2. Lass das freie Ende zunächst hinter dem Motor liegen.
+
+### 47 / 63
+
+| <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
+|:---:|
+| **2×**<br>25 cm |
+
+![47](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-47.png)
+
+**EN**
+
+1. Give each drive motor its own 25 cm cable.
+2. Keep track of left B and right C.
+
+**NB**
+
+1. Koble en kabel på 25 cm til hver drivmotor.
+2. Hold rede på venstre B og høyre C.
+
+**RU**
+
+1. Подключите к каждому ведущему мотору кабель 25 см.
+2. Запомните, какой кабель слева (B) и какой справа (C).
+
+**DE**
+
+1. Verbinde jeden Fahrmotor mit einem eigenen 25-cm-Kabel.
+2. Merke dir B links und C rechts.
+
+### 48 / 63
+
+![48](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-48.png)
+
+**EN**
+
+1. Run A and B forward over the left motor and C over the right.
+2. Keep the cables flat, away from the raised centre and the wheels.
+3. Leave all three plugs loose at the front.
+
+**NB**
+
+1. Legg A og B fremover over venstre motor og C over høyre.
+2. Legg kablene flatt, unna den høye midtdelen og hjulene.
+3. La de tre pluggene være løse foran.
+
+**RU**
+
+1. Проложите A и B вперёд поверх левого мотора, а C поверх правого.
+2. Уложите кабели плашмя, в стороне от центрального выступа и колёс.
+3. Оставьте все три штекера свободными спереди.
+
+**DE**
+
+1. Führe A und B über den linken Motor nach vorn und C über den rechten.
+2. Lege die Kabel flach, fern vom hohen Mittelteil und den Rädern.
+3. Lass alle drei Stecker vorn lose.
+
+### 49 / 63
+
+![49](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-49.png)
+
+**EN**
+
+1. Lower the brick with ports A–D forward and the cables between the legs.
+2. Fit the front legs outside the motor brackets without pinching the leads.
+3. Hold the brick for steps 50–53 (cable runs hidden in steps 50–59).
+
+**NB**
+
+1. Senk klossen med portene A–D forover og kablene mellom beina.
+2. Sett forbeina utenpå motorbrakettene uten å klemme kablene.
+3. Hold klossen fast i trinn 50–53 (kablene er skjult i trinn 50–59).
+
+**RU**
+
+1. Опустите блок портами A–D вперёд, оставив кабели между опорами.
+2. Поставьте передние опоры снаружи креплений моторов, не прижав провода.
+3. Придерживайте блок на шагах 50–53 (провода не показаны на шагах 50–59).
+
+**DE**
+
+1. Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.
+2. Setze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.
+3. Halte den Stein bei Schritt 50–53 fest (Kabel in Schritt 50–59 ausgeblendet).
+
+### 50 / 63
+
+| <img src="../../../../../studio/guides/own/parts/6587-28.webp" alt="6587-28" width="72"> |
+|:---:|
+| **1×**<br>![3](../badges/3.svg) |
+
+![50](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-50.png)
+
+**EN**
+
+1. Push a dark tan 3-long axle with a stud into the left front leg from outside.
+2. It goes through the bottom hole of the leg, the motor bracket and the grey beam.
+3. Leave the stud outside for removal in step 61.
+
+**NB**
+
+1. Skyv en mørkebeige aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.
+2. Den går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.
+3. La knotten være på utsiden så du kan trekke ut akslingen i trinn 61.
+
+**RU**
+
+1. Вставьте снаружи в левую переднюю опору тёмно-бежевую ось длиной 3 с шипом.
+2. Она проходит через нижнее отверстие опоры, кронштейн мотора и серую балку.
+3. Оставьте шип снаружи, чтобы извлечь ось на шаге 61.
+
+**DE**
+
+1. Schiebe von außen eine dunkelbeige 3er-Achse mit Noppe in das linke Vorderbein.
+2. Sie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.
+3. Lass die Noppe außen, damit du die Achse in Schritt 61 herausziehen kannst.
+
+### 51 / 63
+
+![51](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-51.png)
 
 **EN**
 
@@ -1256,33 +1484,33 @@
 1. Drücke von außen den linken L-Balken an.
 2. Seine zwei Stifte kommen in das hintere Bein, die zwei Stifte des Seitenbalkens in seinen kurzen Arm.
 
+### 52 / 63
 
+| <img src="../../../../../studio/guides/own/parts/6587-28.webp" alt="6587-28" width="72"> |
+|:---:|
+| **1×**<br>![3](../badges/3.svg) |
 
-![47](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-47.png)
-
-### 48 / 59
+![52](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-52.png)
 
 **EN**
 
-1. Fix the right front leg with the other brown axle in the same way.
+1. Fix the right front leg with the other dark tan axle in the same way.
 
 **NB**
 
-1. Fest det høyre forbeinet på samme måte med den andre brune akslingen.
+1. Fest det høyre forbeinet på samme måte med den andre mørkebeige akslingen.
 
 **RU**
 
-1. Так же закрепите правую переднюю опору второй коричневой осью.
+1. Так же закрепите правую переднюю опору второй тёмно-бежевой осью.
 
 **DE**
 
-1. Befestige das rechte Vorderbein genauso mit der anderen braunen Achse.
+1. Befestige das rechte Vorderbein genauso mit der anderen dunkelbeigen Achse.
 
-6587-28 × 1
+### 53 / 63
 
-![48](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-48.png)
-
-### 49 / 59
+![53](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-53.png)
 
 **EN**
 
@@ -1308,35 +1536,39 @@
 2. Hier geht der lange blaue Stift des L-Balkens durch den Seitenbalken in das Eckstück.
 3. Der Stein steht jetzt fest auf vier Beinen.
 
-
-
-![49](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-49.png)
-
 ## Wheels and cables · Hjul og kabler · Колёса и кабели · Räder und Kabel
 
-### 50 / 59
+### 54 / 63
+
+| <img src="../../../../../studio/guides/own/parts/56908-71.webp" alt="56908-71" width="72"> | <img src="../../../../../studio/guides/own/parts/41897-0.webp" alt="41897-0" width="72"> |
+|:---:|:---:|
+| **2×** | **2×** |
+
+![54](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-54.png)
 
 **EN**
 
-1. Make two wheels: press a tyre onto each grey rim.
+1. Press a tyre onto each grey rim.
+2. The cross socket faces out on both wheels.
 
 **NB**
 
-1. Lag to hjul: Trykk et dekk på hver grå felg.
+1. Trykk et dekk på hver grå felg.
+2. Krysshullet skal vende ut på begge hjul.
 
 **RU**
 
-1. Соберите два колеса: наденьте на каждый серый диск шину.
+1. Наденьте шину на каждый серый диск.
+2. Крестообразное отверстие обоих колёс направлено наружу.
 
 **DE**
 
-1. Baue zwei Räder: Drücke auf jede graue Felge einen Reifen.
+1. Ziehe je einen Reifen auf die grauen Felgen.
+2. Die Kreuzöffnung zeigt an beiden Rädern nach außen.
 
-56908-71 × 2 41897-0 × 2
+### 55 / 63
 
-![50](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-50.png)
-
-### 51 / 59
+![55](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-55.png)
 
 **EN**
 
@@ -1358,93 +1590,61 @@
 1. Von vorn gesehen: Schiebe das Rad auf die linke Achse, bis es die Buchse berührt.
 2. Ein kurzes Stück Achse steht aus dem Rad heraus.
 
+### 56 / 63
 
-
-![51](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-51.png)
-
-### 52 / 59
+![56](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-56.png)
 
 **EN**
 
 1. Fit the right wheel in the same way.
 2. With the power off, turn both wheels by hand. They must not rub against the legs or beams.
-3. If a wheel creeps outwards, push a yellow half bush onto the end of the axle.
 
 **NB**
 
 1. Sett på det høyre hjulet på samme måte.
 2. Drei begge hjulene for hånd med strømmen av. De må ikke gnisse mot beina eller bjelkene.
-3. Hvis et hjul glir utover, skyver du en gul halvbøssing inn på enden av akslingen.
 
 **RU**
 
 1. Так же наденьте правое колесо.
 2. При выключенном питании проверните оба колеса рукой. Они не должны тереться о стойки или балки.
-3. Если колесо сползает наружу, наденьте на конец оси жёлтую полувтулку.
 
 **DE**
 
 1. Stecke das rechte Rad genauso auf.
 2. Drehe beide Räder bei ausgeschaltetem Strom von Hand. Sie dürfen nicht an den Beinen oder Balken reiben.
-3. Wenn ein Rad nach außen wandert, schiebe eine gelbe Halbbuchse auf das Achsende.
 
+### 57 / 63
 
+| <img src="../../../../../studio/guides/own/parts/32123b-14.webp" alt="32123b-14" width="72"> |
+|:---:|
+| **2×** |
 
-![52](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-52.png)
-
-### 53 / 59
-
-**EN**
-
-1. Plug a 25 cm cable into the left and the right motor.
-
-**NB**
-
-1. Sett en kabel på 25 cm i den venstre motoren og en i den høyre.
-
-**RU**
-
-1. Подключите по одному кабелю 25 см к левому и правому моторам.
-
-**DE**
-
-1. Stecke je ein 25-cm-Kabel in den linken und den rechten Motor.
-
-11145-0 × 2
-
-![53](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-53.png)
-
-### 54 / 59
+![57](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-57.png)
 
 **EN**
 
-1. Lead the three cables forward over the drive motors.
-2. Pass them under the brick and between the legs. The drawing leaves out the brick.
-3. No cable may touch a wheel.
+1. Slide one yellow half bush onto each axle up to the rim.
+2. Spin both wheels by hand and check for rubbing.
 
 **NB**
 
-1. Legg de tre kablene forover oppå drivmotorene.
-2. Før dem under klossen og mellom beina. Tegningen viser ikke klossen.
-3. Ingen kabel må berøre et hjul.
+1. Skyv en gul halvbøssing inn til felgen på hver aksling.
+2. Drei begge hjulene for hånd og sjekk at de ikke gnisser.
 
 **RU**
 
-1. Проведите три кабеля вперёд над приводными моторами.
-2. Проведите их под блоком, между стойками. Блок на рисунке не показан.
-3. Кабели не должны касаться колёс.
+1. Наденьте на каждую ось жёлтую полувтулку до обода диска.
+2. Прокрутите оба колеса рукой и убедитесь, что они ничего не задевают.
 
 **DE**
 
-1. Führe die drei Kabel nach vorn über die Antriebsmotoren.
-2. Führe sie unter dem Stein und zwischen den Beinen hindurch. Die Zeichnung zeigt den Stein nicht.
-3. Kein Kabel darf ein Rad berühren.
+1. Schiebe auf jede Achse eine gelbe Halbbuchse bis zur Felge.
+2. Drehe beide Räder von Hand und prüfe, ob etwas schleift.
 
+### 58 / 63
 
-
-![54](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-54.png)
-
-### 55 / 59
+![58](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-58.png)
 
 **EN**
 
@@ -1470,112 +1670,144 @@
 2. Verbinde den linken Motor mit Port B.
 3. Verbinde den rechten Motor mit Port C.
 
+### 59 / 63
 
+| <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
+|:---:|
+| **1×**<br>25 cm |
 
-![55](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-55.png)
-
-### 56 / 59
-
-**EN**
-
-1. Connect the gyro sensor to port 2 with a 25 cm cable.
-
-**NB**
-
-1. Koble gyrosensoren til port 2 med en kabel på 25 cm.
-
-**RU**
-
-1. Подключите гироскопический датчик к порту 2 кабелем 25 см.
-
-**DE**
-
-1. Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.
-
-11145-0 × 1
-
-![56](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-56.png)
-
-### 57 / 59
+![59](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-59.png)
 
 **EN**
 
-1. Leave the power off and turn the middle hub by hand.
-2. The black beam and the axle must turn freely without hitting a cable.
+1. Without a gyro, continue at step 60.
+2. Connect the gyro to port 2 with a 25 cm cable.
+3. Loop the slack behind the brick, clear of the ball.
 
 **NB**
 
-1. La strømmen være av, og drei det midterste navet for hånd.
-2. Den svarte bjelken og akslingen skal gå fritt rundt uten å treffe en kabel.
+1. Uten gyro går du til trinn 60.
+2. Koble gyroen til port 2 med en kabel på 25 cm.
+3. Legg slakken i en løkke bak klossen, unna kulen.
 
 **RU**
 
-1. Не включая питание, поверните среднюю ступицу рукой.
-2. Чёрная балка и ось должны вращаться свободно и не задевать кабели.
+1. Без гироскопа перейдите к шагу 60.
+2. Подключите гироскоп к порту 2 кабелем 25 см.
+3. Соберите запас кабеля петлёй за блоком, подальше от шарика.
 
 **DE**
 
-1. Lass den Strom aus und drehe die mittlere Nabe von Hand.
-2. Der schwarze Balken und die Achse müssen sich frei drehen und dürfen kein Kabel treffen.
+1. Ohne Gyrosensor geht es bei Schritt 60 weiter.
+2. Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.
+3. Lege den Kabelrest in eine Schlaufe hinter dem Stein, weg von der Kugel.
 
+### 60 / 63
 
+![60](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-60.png)
 
-![57](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-57.png)
+**EN**
+
+1. With the red spacer instead of the gyro shown, use only A, B and C.
+2. With power off, turn both wheels and the black beam by hand, clear of the cables above the motors.
+3. Roll forward and check that the ball turns freely.
+
+**NB**
+
+1. Med rødt avstandsstykke i stedet for gyroen på bildet bruker du bare A, B og C.
+2. Med strømmen av dreier du hjulene og den svarte bjelken for hånd, klar av kablene over motorene.
+3. Trill fremover og sjekk at kulen ruller fritt.
+
+**RU**
+
+1. С красной проставкой вместо показанного гироскопа подключены только A, B и C.
+2. При выключенном блоке прокрутите колёса и чёрную балку рукой, не задевая провода над моторами.
+3. Прокатите робота вперёд и проверьте, свободно ли вращается шарик.
+
+**DE**
+
+1. Mit rotem Abstandhalter statt des abgebildeten Gyrosensors nutzt du nur A, B und C.
+2. Drehe bei ausgeschaltetem Stein Räder und schwarzen Balken von Hand, ohne die Kabel über den Motoren zu berühren.
+3. Rolle den Roboter vor und prüfe, ob die Kugel frei läuft.
 
 ## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
 
-### 58 / 59
+### 61 / 63
+
+![61](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-61.png)
 
 **EN**
 
-1. To change batteries later, unplug the cables at ports A, B and C.
-2. Pull out the two brown axles and take off both L beams.
+1. With the EV3 off, unplug only A, B and C.
+2. Pull out the two front axles by their studs.
+3. Support the brick while removing the two L beams.
 
 **NB**
 
-1. Når du skal bytte batterier senere, trekker du kablene ut av port A, B og C.
-2. Trekk ut de to brune akslingene, og ta av begge L-bjelkene.
+1. Med EV3 slått av, koble bare fra A, B og C.
+2. Trekk ut begge forakslene etter knottene.
+3. Støtt klossen mens du tar av begge L-bjelkene.
 
 **RU**
 
-1. Чтобы позже заменить батарейки, отсоедините кабели от портов A, B и C.
-2. Вытащите две коричневые оси и снимите обе Г-образные балки.
+1. На выключенном блоке EV3 отсоедините только кабели A, B и C.
+2. Вытяните обе оси передних опор за шипы.
+3. Снимите обе Г-образные балки, придерживая блок.
 
 **DE**
 
-1. Zum Batteriewechsel ziehst du später die Kabel an den Ports A, B und C ab.
-2. Ziehe die zwei braunen Achsen heraus und nimm beide L-Balken ab.
+1. Ziehe am ausgeschalteten EV3 nur die Kabel A, B und C ab.
+2. Ziehe beide Achsen der Vorderbeine an den Noppen heraus.
+3. Halte den Stein beim Abziehen beider L-Balken fest.
 
+### 62 / 63
 
-
-![58](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-58.png)
-
-### 59 / 59
+![62](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-62.png)
 
 **EN**
 
-1. Lift the brick straight up with its four legs.
-2. A battery pack can stay in. Its charging socket is free at the back.
-3. Put the brick back as in steps 45 to 49, then plug in the cables as in step 55.
+1. Lift the brick straight up with its four legs and the gyro or red spacer.
+2. Change the batteries.
 
 **NB**
 
-1. Løft klossen rett opp med de fire beina på.
-2. Et oppladbart batteri kan bli sittende. Ladekontakten er fri på baksiden.
-3. Sett klossen på igjen som i trinn 45 til 49, og koble til kablene som i trinn 55.
+1. Løft klossen rett opp med de fire beina og gyroen eller det røde avstandsstykket.
+2. Bytt batteriene.
 
 **RU**
 
-1. Поднимите блок вместе с четырьмя опорами прямо вверх.
-2. Аккумулятор снимать не нужно: его разъём для зарядки доступен сзади.
-3. Верните блок на место, как в шагах 45–49, и подключите кабели, как в шаге 55.
+1. Поднимите блок вертикально вместе с четырьмя опорами и гироскопом или красной проставкой.
+2. Замените батарейки.
 
 **DE**
 
-1. Hebe den Stein mit seinen vier Beinen gerade nach oben.
-2. Ein Akku kann im Stein bleiben. Seine Ladebuchse ist hinten frei zugänglich.
-3. Setze den Stein wieder auf wie in Schritt 45 bis 49 und stecke die Kabel ein wie in Schritt 55.
+1. Hebe den Stein mit allen vier Beinen und dem Gyro oder dem roten Abstandhalter gerade hoch.
+2. Wechsle die Batterien.
 
+### 63 / 63
 
+![63](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-63.png)
 
-![59](../../../../../studio/guides/lessons/cad-tracked/compact-bot-step-59.png)
+**EN**
+
+1. Refit the brick as in steps 48–53.
+2. Reconnect A, B and C as in step 58.
+3. If fitted, check the gyro cable against step 59.
+
+**NB**
+
+1. Sett klossen på igjen som i trinn 48–53.
+2. Koble til A, B og C igjen som i trinn 58.
+3. Har du gyro, sjekk kabelen mot trinn 59.
+
+**RU**
+
+1. Установите блок по шагам 48–53.
+2. Подключите кабели A, B и C, как в шаге 58.
+3. Если есть гироскоп, проверьте его кабель по шагу 59.
+
+**DE**
+
+1. Setze den Stein wie in den Schritten 48–53 wieder ein.
+2. Schließe A, B und C wie in Schritt 58 wieder an.
+3. Prüfe bei eingebautem Gyro das Kabel anhand von Schritt 59.

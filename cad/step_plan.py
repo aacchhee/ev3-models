@@ -44,8 +44,19 @@ STEP_KEYS = {
 }
 
 
+# LXF-derived guides also have chapters, plugs, removable groups, and automatic
+# pulls derived from the actual joints. Keep the original strict format intact.
+LESSON_KEYS = {
+    "id", "refs", "text", "eye", "pull", "only", "join", "away", "draw",
+    "detail", "routes", "tags", "arrows", "chapter", "sourceStep", "second",
+    "secondWhole", "fixedRoutes", "restore", "closeup", "flip", "slide", "turned", "off", "side", "cables", "page",
+}
+
+
 def resolve(plan, parts):
     """Build towards the finished assembly. A separate module stays loose until joined."""
+    lessons = plan.get("format") == "lessons"
+    keys = LESSON_KEYS if lessons else STEP_KEYS
     placed, loose, used, names, frames = [], set(), set(), set(), []
     for number, step in enumerate(plan["steps"], 1):
         name = step.get("id")
@@ -56,7 +67,7 @@ def resolve(plan, parts):
             if not ok:
                 raise ValueError(f"Step {name!r}: {message}")
 
-        require(not set(step) - STEP_KEYS, f"unknown fields {sorted(set(step) - STEP_KEYS)}")
+        require(not set(step) - keys, f"unknown fields {sorted(set(step) - keys)}")
         require({"refs", "text", "eye"} <= step.keys(), "expected refs, text and eye")
         require(not ("only" in step and "away" in step), "use only or away, not both")
         for field in ("refs", "only", "join", "away", "draw", "fixed"):
@@ -76,6 +87,31 @@ def resolve(plan, parts):
         eye = step["eye"]
         require(len(eye) == 3 and all(map(isfinite, eye)) and (eye[0] or eye[2]), "invalid camera")
         require(set(step.get("routes", [])) <= plan.get("routes", {}).keys(), "unknown cable route")
+        if lessons:
+            if number == 1 or "chapter" in step:
+                require(len(step.get("chapter", [])) == 4, "expected a chapter in four languages")
+            if "second" in step:
+                second = step["second"]
+                require(len(second) == 3 and all(map(isfinite, second)) and (second[0] or second[2]),
+                        "invalid second camera")
+            for tag, point in step.get("tags", {}).items():
+                require(tag and len(point) == 3 and all(map(isfinite, point)), "invalid plug tag")
+            fixed = step.get("fixedRoutes", [])
+            require(not fixed or (step.get("off") and set(fixed) <= set(step.get("routes", []))),
+                    "stationary cables must be shown in the removal step")
+            for route in step.get("routes", []):
+                points = plan["routes"][route]
+                require(len(points) > 1 and all(len(p) == 3 and all(map(isfinite, p)) for p in points),
+                        "invalid cable route")
+            require(all(type(n) is int and n > 0 for n in step.get("cables", {}).values()),
+                    "invalid cable count")
+        if "restore" in step:
+            # Refit only previously removed pieces, without counting a second kit.
+            prior = next((f for f in frames if f.step["id"] == step["restore"]), None)
+            require(prior is not None and not (refs or join or loose or step.get("off"))
+                    and "only" not in step and set(placed) < set(prior.assembled),
+                    "expected an earlier assembly containing the current build")
+            placed = prior.assembled.copy()
         if "only" in step:
             before = list(step["only"])
             require(set(before) <= loose and not set(before) & set(join), "invalid subassembly")
@@ -86,7 +122,14 @@ def resolve(plan, parts):
             before = [i for i in placed if i not in away]
             loose.difference_update(join)
             placed.extend(refs + join)
-        assembled = before + refs + join
+        removed = [i for ids, *_ in step.get("off", []) for i in ids]
+        require(set(removed) <= set(before) and len(set(removed)) == len(removed),
+                "cannot remove an absent or repeated part")
+        assembled = [i for i in before if i not in removed] + refs + join
+        if lessons and "only" not in step:
+            # A cropped view does not remove hidden pieces from a snapshot.
+            placed = [i for i in placed if i not in removed]
+            assembled = placed.copy()
         used.update(refs)
         if step.get("sourceOrder"):
             before.sort()
@@ -103,10 +146,25 @@ def resolve(plan, parts):
         require(all(len(v) == 3 and all(map(isfinite, v)) for _, v in pulls), "invalid offset")
         pulled = [i for ids, _ in pulls for i in ids]
         require(len(before) == len(set(before)), "duplicate earlier part")
-        require(set(pulled) == moving and len(pulled) == len(moving), "incomplete or repeated pull")
+        if lessons:
+            for key in ("slide", "off"):
+                for ids, vector, *extra in step.get(key, []):
+                    require(len(vector) == 3 and all(map(isfinite, vector)), "invalid slide")
+                    require(len(extra) <= 1 and all(len(v) == 3 and all(map(isfinite, v))
+                                                  for targets in extra for v in targets), "invalid targets")
+                    if key == "slide":
+                        pulled.extend(ids)
+            require(set(pulled) <= moving and len(pulled) == len(set(pulled)), "invalid pull")
+            require(set(step.get("turned", [])) <= (moving | set(before)), "unknown comparison part")
+        else:
+            require(set(pulled) == moving and len(pulled) == len(moving), "incomplete or repeated pull")
         detail = step.get("detail", {})
         visible = set(before) | moving
-        if detail:
+        if detail and lessons:
+            require(detail["kind"] == "cutaway" and {detail["axis"], *detail["show"]} <= visible,
+                    "section must use visible parts")
+            require(len(detail["eye"]) == 3 and all(map(isfinite, detail["eye"])), "invalid section eye")
+        elif detail:
             require(detail["kind"] in {"cutaway", "orientation", "rim"}, "unknown detail")
             if detail["kind"] == "cutaway":
                 require({"motor", "beam", "axle", "pins", "hub", "size", "offset", "scale", "eye"}
@@ -120,7 +178,51 @@ def resolve(plan, parts):
     return frames
 
 
-def load(folder):
+def choose(plan, parts, option):
+    """Project an exclusive option. Shared steps retain their stable IDs."""
+    from copy import deepcopy
+    plan = deepcopy(plan)
+    choices = plan["choices"]
+    if option not in choices:
+        raise ValueError(f"Unknown choice {option!r}, choose from {list(choices)}")
+    members = [name for names in choices.values() for name in names]
+    if len(members) != len(set(members)) or set(members) - {s["id"] for s in plan["steps"]}:
+        raise ValueError("Unknown or repeated choice step")
+    skipped = set(members) - set(choices[option])
+    omitted = {r for s in plan["steps"] if s["id"] in skipped for r in s["refs"]}
+    plan["steps"] = [s for s in plan["steps"] if s["id"] not in skipped]
+    for step in plan["steps"]:
+        for field in ("only", "join", "away", "draw"):
+            if field in step:
+                step[field] = [r for r in step[field] if r not in omitted]
+        for field in ("slide", "pull", "off"):
+            for move in step.get(field, []):
+                move[0] = [r for r in move[0] if r not in omitted]
+    # A cable can appear in several poses after its optional plugs are fitted.
+    # Keep both the service views and the cover consistent with this build.
+    hidden = set()
+    for route, refs in list(plan.get("routeParts", {}).items()):
+        if route not in plan["routes"] or not refs or not set(refs) <= parts.keys():
+            raise ValueError("Unknown cable route or endpoint")
+        if omitted.intersection(refs):
+            hidden.add(route)
+            del plan["routes"][route]
+            del plan["routeParts"][route]
+            plan.get("routeEnds", {}).pop(route, None)
+    for view in [*plan["steps"], plan.get("cover", {})]:
+        for key in ("routes", "fixedRoutes"):
+            if key in view:
+                view[key] = [route for route in view[key] if route not in hidden]
+    if "cover" in plan:
+        cover = plan["cover"]
+        extra = cover.pop("additionalRefs", {}).get(option, [])
+        cover["refs"] = [r for r in cover["refs"] if r not in omitted] + extra
+        if not set(extra) <= parts.keys() - omitted or len(cover["refs"]) != len(set(cover["refs"])):
+            raise ValueError("Invalid cover for selected option")
+    return plan, {k: v for k, v in parts.items() if k not in omitted}
+
+
+def load(folder, option=None):
     folder = Path(folder)
     plan = json.loads((folder / "plan.json").read_text(encoding="utf8"))
     if "steps" not in plan or any("id" not in step for step in plan["steps"]):
@@ -136,6 +238,11 @@ def load(folder):
     cover = plan.get("cover", {}).get("refs", [])
     if not set(cover) <= parts.keys() or len(cover) != len(set(cover)):
         raise ValueError("Invalid part IDs on cover")
+    choices = plan.get("choices")
+    if choices or option:
+        if not choices:
+            raise ValueError("No alternative builds in this plan")
+        plan, parts = choose(plan, parts, option or next(iter(choices)))
     frames = resolve(plan, set(parts))
     return plan, parts, frames
 
@@ -170,12 +277,13 @@ def main():
 
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path, help="folder with plan.json and its LDraw sources")
+    parser.add_argument("--option", help="select one alternative build")
     parser.add_argument("--step", help="export the assembly after this stable step ID")
     parser.add_argument("--output", type=Path, help="new .ldr file for --step")
     args = parser.parse_args()
     if bool(args.step) != bool(args.output):
         parser.error("Use --step and --output together")
-    plan, parts, frames = load(args.folder)
+    plan, parts, frames = load(args.folder, args.option)
     if not args.step:
         for number, frame in enumerate(frames, 1):
             print(number, frame.step["id"], frame.step["refs"])

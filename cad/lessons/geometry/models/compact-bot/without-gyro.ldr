@@ -1,0 +1,13 @@
+0 Compact Bot - spacer instead of the gyro
+0 Name: without-gyro.ldr
+0 Author: Brick Studio, after Brian Wheeler, Hoosier Girlz
+0 // Original design (c) 2020 EV3Lessons.com
+0 // https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf
+0 // CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 // Parts from LDraw.org (CC BY 2.0 and 4.0)
+0 !BRICKSTUDIO ID 110
+1 4 -130 -230 60 0 0 -1 -1 0 0 0 1 0 32523.dat
+0 !BRICKSTUDIO ID 111
+1 1 -130 -230 60 0 0 1 0 1 0 -1 0 0 6558.dat
+0 !BRICKSTUDIO ID 112
+1 1 -150 -230 60 0 0 1 0 1 0 -1 0 0 6558.dat

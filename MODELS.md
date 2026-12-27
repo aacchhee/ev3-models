@@ -38,7 +38,7 @@ on A can be a gripper, a leg or a steering mechanism.
 |---|---|---|---|
 | `driving-base` · `DrivingBase` | B left, C right, optional A lift | Optional 1 touch, 2 gyro, 3 color, 4 ultrasonic | Straight segments and a 90° turn using wheel geometry. |
 | `color-sorter` · `ColorSorter` | A medium feeder, D large conveyor | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
-| `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 3 stand switch, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
+| `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 3 rear touch button, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
 | `puppy` · `Puppy` | D left leg, A right leg, C head | 1 touch, 4 color | Stretch on a new pat and nod on a new colored treat. |
 | `robot-arm` · `RobotArmH25` | A gripper, B elbow, C base | 1 base switch, 3 reflected light | Choose left or right, perform one empty pick and return via the center. |
 
@@ -234,7 +234,7 @@ preview, feedback checks and release mask.
 
 ## Future read-only wiring check
 
-The inspector accepts the ten standard names, all 31 EV3Lessons
+The inspector accepts the ten standard names, all 32 EV3Lessons
 lesson names, the [12 Home bonus builds](ROBOTSQUARE.md) and
 [FLLCasts exercise identifiers](FLLCASTS.md) such as `fll-554`.
 For example, `discovery` requires only B and C, while

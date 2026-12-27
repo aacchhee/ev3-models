@@ -82,6 +82,11 @@ Sumo = robot_for("simple-sugo", wiring=wiring)
 
 Omit the flag or range sensor if absent. Use `second_edge` for a second
 colour sensor. The original two-sensor build remains the default.
+With a flag connected, set the flag upright by hand before each run and call
+`zero_flag()` as the first lesson command. Use `move_flag(degrees)` for relative
+travel within −80° to +30° of upright. The encoder guard checks cumulative
+travel during the lesson. See [the flag example](EV3LESSONS.md#simple-sugo-with-standard-parts).
+
 For other models, open **Map ports** in the Brick Studio editor’s EV3 robot menu. Select the model and copy the Python snippet into your EV3 Models program. The static build guide shows the suggested wiring.
 For example, on Enterprise with only wheels and a colour sensor attached,
 
@@ -102,16 +107,17 @@ Map both sides of a swap. Defaults, explicit arguments, waits, motion guards
 and attachment commands all use that map. `.profile` describes the resulting
 physical wiring for the device checker. Optional roles still require the
 device when a program uses them. A raw `stop_all()` explicitly brakes all
-four outputs wherever available. A lesson that calls it releases all four
-on completion or a reported fault. Other lessons release the outputs they
-command. For example, the standard Discovery drive uses B and C. Endeavour
+four outputs wherever available. On completion or a reported fault, the lesson
+releases the outputs in its compiled motor mask, including motors in branches
+it skipped. Calling `stop_all()` includes all four outputs in that mask.
+For example, the standard Discovery drive uses B and C. Endeavour
 calls `stop_all()` before reporting its result.
 
 - `drive` uses the original shaft coordinates. `move` uses body-forward
   speed on a differential chassis, with time, motor degrees or rotations.
   `drive_straight` and `drive_turn` use the effective wheel diameter.
   A signed `gear_ratio` is motor revolutions per forward wheel revolution.
-  The default is 1 except Triple Torque at −3. Frankenstein and Strange
+  The default is 1 except Triple Torque at +3. Frankenstein and Strange
   Bot additionally reverse the left shaft for body-relative commands.
   On tracks use an effective rolling diameter and measure turn slip.
 - Ready-made wheel moves and `mission()` use the sign of the configured

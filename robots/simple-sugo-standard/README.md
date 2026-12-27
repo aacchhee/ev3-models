@@ -1,10 +1,18 @@
 # Simple SuGO with standard parts
 
-Work in progress
+Illustrated
+
+[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)
 
 [LDraw model](../../cad/variants/simple-sugo-standard/model.ldr)
 
 [Step plan](../../cad/variants/simple-sugo-standard/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+Source · [Phil Malone, GEARS](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf)
+
+[Python profiles](profile.json) · `simple-sugo-standard`
+
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bsimple-sugo-standard%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/simple-sugo-standard)
 
 [Step descriptions and parts](guide/model.json)
 
@@ -48,3 +56,4 @@ Work in progress
 [Step 36](guide/36.webp)
 [Step 37](guide/37.webp)
 [Step 38](guide/38.webp)
+[Step 39](guide/39.webp)

@@ -93,6 +93,24 @@ def catalogue():
                     raise ValueError(f"Check named roles for {profile['id']}")
             if cls.chassis == "differential":
                 profile["drive"] = ["ABCD"[mask.bit_length()-1] for mask in cls()._ports]
+            if profile["id"] == "simple-sugo-standard":
+                # Show suggested sockets even when the base leaves them disconnected.
+                layout = PROFILES[profile["id"]].robot.wiring
+                profile["roles"] = {
+                    str(layout.edge_sensor): "wireColourLeft",
+                    str(layout.second_edge): "wireColourRight",
+                    layout.flag_motor: "wireFlagCable",
+                }
+            if profile["id"] == "compact-bot":
+                profile["roles"] = {
+                    cls.wiring.tool_motor: "wireMiddle",
+                }
+            if profile["id"] == "triple-torque":
+                profile["roles"] = {
+                    cls.wiring.lift_motor: "wireLift",
+                    str(cls.wiring.left_edge): "wireColourLeft",
+                    str(cls.wiring.right_edge): "wireColourRight",
+                }
         entries.append(entry)
     return entries
 

@@ -514,6 +514,13 @@ html:not(.side) #drawings .lead{order:-1}
 @media(max-width:580px){
   .coreBuild #drawings .lead .plate{height:clamp(10rem,calc(var(--screen) - 39.6rem),26rem)}
 }
+/* The assembly label must stay above the picture, including at phone zoom. */
+#drawings .lead:has(>.plate[src^="illustrations/own/simple-sugo-standard/"]){grid-template-rows:auto 1fr}
+#drawings .lead:has(>.plate[src^="illustrations/own/simple-sugo-standard/"])>b{position:static;overflow-wrap:anywhere}
+#drawings .lead:has(>.plate[src^="illustrations/assemblies/compact-bot-step-"]){grid-template-rows:auto 1fr}
+#drawings .lead:has(>.plate[src^="illustrations/assemblies/compact-bot-step-"])>b{position:static;overflow-wrap:anywhere}
+#drawings .lead:has(>.plate[src^="illustrations/assemblies/triple-torque-step-"]){grid-template-rows:auto 1fr}
+#drawings .lead:has(>.plate[src^="illustrations/assemblies/triple-torque-step-"])>b{position:static;overflow-wrap:anywhere}
 .side #drawings>.lead{align-self:start}
 /* Rover plates use the top corners for step numbers and insertion details. */
 #workshop:has(:is(#guide-discovery,#guide-endeavour,#guide-droidbot-2):not([hidden])) #drawings>.lead{

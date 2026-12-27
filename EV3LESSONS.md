@@ -2,7 +2,8 @@
 
 All 27 designs on the [EV3Lessons Robot Designs page](https://ev3lessons.com/en/RobotDesigns.html)
 have a Python class, a device profile and an offline lesson. The four extra
-Enterprise and Discovery sensor options bring the total to 31 examples.
+Enterprise and Discovery sensor options and the Simple SuGO Standard adaptation
+bring the total to 32 examples.
 Use the links below for the designers' building guides. Please credit
 the designers and EV3Lessons in class. The Python exercises are original
 and do not require the designers' programs.
@@ -40,7 +41,7 @@ Extra parts and substitutions matter, even for builds with a named kit.
 | [Endeavour](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) · Seshan brothers | `endeavour` | 45544. Touch on 1, 200 mm or closer, or no echo on 4 ends the approach. |
 | [Driving Bas3](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) · Ahmad Sahar | `driving-bas3` | 31313. Enter checks the empty fork on A then reverses. |
 | [Discovery](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) · Seshan brothers | `discovery` | 45544. Add `-range` for ultrasonic or `-dual` for two color sensors. |
-| [Compact Bot](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) · Brian Wheeler | `compact-bot` | 45544 plus a third large motor on A. Enter checks reverse and an attachment. The two EV3 wheel variants share the profile. |
+| [Compact Bot](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) · Brian Wheeler | `compact-bot` | [Build instructions](cad/lessons/geometry/models/compact-bot/BUILD.md). The 45544 set includes both studded 3L axles. Borrow a third large motor from another 45544 or 31313. B left, C right, A centre attachment, optional gyro 2. Enter checks reverse and the attachment. For a different layout pass `ports=CompactWiring(left_motor="D", gyro=None).ports()` to `robot_for` using `CompactWiring` from `ev3lessons`. |
 
 See the [Enterprise and Discovery guide](MODELS.md#enterprise-and-discovery)
 for measuring wheels, using the optional motor and interpreting steering.
@@ -129,13 +130,22 @@ changing motors.
 
 ## Sumo exercises
 
-These are single decisions on synthetic samples. Floor checks are not
+When updating a Triple Torque program, remove any compensation for the old
+−3 ratio. The corrected ratio is +3. A single `reflection()` now defaults to
+the left input 3. Use `reflection(1)` for the right side with the guide wiring.
+Set the ports once with `TorqueWiring` before calling `at_edge()` or `mission()`.
+Pass a literal threshold from 0 to 100, as in `r.at_edge(55)`. For a threshold
+stored in a variable, use
+`r.left_border_light() >= level or r.right_border_light() >= level`.
+
+These short exercises use synthetic samples. Floor checks are not
 continuous protection. No lesson simulates contact, another robot, an
 elevated ring or a full competition round. Leave mechanisms empty.
 
 | Design and instructions | Lesson | What to inspect |
 |---|---|---|
-| [Triple Torque Battlebot](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) · David Luders | `triple-torque` | 45544 plus a third large motor and a second color sensor. Edge on 1 or 3 inhibits motion. Ultrasonic on 4 selects approach or an Enter-gated tool test. One 12-to-36 mesh means −270 motor degrees for +90 wheel degrees. |
+| [Triple Torque Battlebot](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) · David Luders | `triple-torque` | [Build instructions](cad/lessons/geometry/models/triple-torque/BUILD.md). Use 45544 plus one large motor and one colour sensor from another 45544 or 31313. A lifts, B left, C right. Either edge (3 left, 1 right) inhibits motion. Ultrasonic 4 selects a single approach or an Enter-gated lift test. Inverted motors and one 12-to-36 mesh give +90 wheel degrees for +270 motor degrees. Use `ports=TorqueWiring(left_motor="D", left_edge=2).ports()` with `robot_for` and `TorqueWiring` from `ev3lessons`. The mission checks both edges and range before each of up to nine 30° motor steps. A reflection of 60 or more or no echo stops the approach. Start with both unloaded fork tips about 7 mm above the floor. The lift test moves 10° up and back. Keep clear of drops. |
+| [Simple SuGO with standard parts](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · Phil Malone, GEARS | `simple-sugo-standard` | [Build instructions](robots/simple-sugo-standard/BUILD.md). 45544. B left, C right, 3 left colour, 4 ultrasonic. Optional 1 right colour from another set and D flag. Positive travel moves the flag forward. |
 | [Simple SuGo Bot](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) · Phil Malone | `simple-sugo` | Large motors on **A and D**, color on **1 and 4**. Retreat from a bright edge. This exercise leaves the third-party SumoEyes interface unused. |
 | [SamBot](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) · Anderson Harayashiki Moreira | `sambot` | Two EV3 ultrasonic sensors on 2 and 4. Turn toward the nearer reading outside a 50 mm deadband. Missing echoes or less than 150 mm inhibit turning. Physical interference needs testing. |
 | [Flipper SumoBot](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) · David Luders | `flipper-sumo` | 31313. Color on 3 overrides IR on 4. A bright edge reverses even on a flipper request. |
@@ -173,7 +183,53 @@ print(*inspect_fork().steps(), sep="\n")
 
 [Classes and port profiles](ev3lessons.py) are separate from the
 [base lessons](examples/community.py) and [other exercises](examples/ev3lessons.py).
-The inspector can compare device types. A matching type cannot confirm
-orientation, gear ratios, travel limits or a centered linkage. All angles
-and thresholds are provisional. Bench validation is outstanding for every
-build.
+Before enabling motion, check the devices against your setup. With the guide's default
+wiring, use `python inspect_model.py --usb --model compact-bot` or substitute the profile ID.
+For reassigned sockets, compare the detected port types with `Build.profile.mismatches(connected)`
+on the class returned by `robot_for`. Fix every mismatch. Omit absent accessories explicitly
+in your setup. A mission can start moving before it first uses an attachment, and a
+matching motor type cannot confirm the direction or travel limits. Check wheel direction
+with the robot raised and keep moving parts clear. Test edge detection on a flat floor
+away from drops.
+
+### Simple SuGO with standard parts
+
+For the base, use `robot_for("simple-sugo-standard")`. It uses B and C, colour sensor 3
+and ultrasonic sensor 4. Select only connected accessories. For example, pass
+`ports={1: 1}` for the second colour sensor alone or `ports={"D": "D"}` for the flag alone.
+An empty mapping also selects the base. The full example below selects both accessories.
+Check that each selected device is present before starting. A missing optional
+device is allowed by the catalogue, but a lesson that uses it needs it connected.
+The medium motor stays on the chassis even when its cable is left out.
+
+```python
+from ev3lessons import SumoWiring
+from models import robot_for
+
+layout = SumoWiring(left_motor="B", right_motor="C", edge_sensor=3, ultrasonic=4,
+                    second_edge=1, flag_motor="D")  # Set either to None when disconnected.
+Standard = robot_for("simple-sugo-standard", wiring=layout)
+```
+
+The base reads the left sensor. With both sensors, either bright reading triggers a retreat in
+`mission()`. The original Simple SuGo Bot has its own wiring and guide.
+
+Existing custom Simple SuGO programs with a flag must also start with `zero_flag()` before using `move_flag()`. With the flag connected, turn it straight up by hand before each run. The first command,
+`zero_flag()`, reads the motor encoder at that hand-set position. Put it before any loops
+or other commands.
+
+```python
+from robot import brick_lesson
+
+@brick_lesson(robot=Standard)
+def test_flag(robot):
+    robot.zero_flag()
+    robot.move_flag(-80)  # Lower behind the robot.
+    robot.move_flag(80)   # Return to upright.
+    robot.move_flag(30)   # Tilt towards the front.
+    robot.move_flag(-30)  # Return to upright.
+```
+
+Each move is relative to the current encoder position. The lesson checks the current
+and requested positions against −80° to +30° from upright and stops if either is outside
+that range. Use `move_flag()` for every powered flag move.

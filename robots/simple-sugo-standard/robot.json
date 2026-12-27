@@ -1,5 +1,7 @@
 {
   "name": "Simple SuGO with standard parts",
-  "guide": "work-in-progress",
+  "api": ["simple-sugo-standard"],
+  "boxedGuide": true,
+  "guide": "illustrated",
   "model": "cad/variants/simple-sugo-standard/model.ldr"
 }

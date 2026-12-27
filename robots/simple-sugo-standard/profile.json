@@ -1,0 +1,33 @@
+{
+  "id": "simple-sugo-standard",
+  "group": "EV3Lessons",
+  "author": "Phil Malone, GEARS",
+  "url": "https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf",
+  "kind": "pages",
+  "profiles": [
+    {
+      "id": "simple-sugo-standard",
+      "name": "Simple SuGO with standard parts",
+      "kit": 45544,
+      "lesson": "simple-sugo-standard",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "3": "color",
+        "1": "color",
+        "4": "ultrasonic",
+        "D": "medium"
+      },
+      "optional": "D1",
+      "drive": [
+        "B",
+        "C"
+      ],
+      "roles": {
+        "3": "wireColourLeft",
+        "1": "wireColourRight",
+        "D": "wireFlagCable"
+      }
+    }
+  ]
+}

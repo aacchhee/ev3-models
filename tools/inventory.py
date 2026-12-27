@@ -14,6 +14,30 @@ def load(path):
     return json.loads(path.read_text(encoding="utf8"))
 
 
+def illustrated_steps(name, source, guide):
+    """Keep the four sets of captions with the numbered, boxed drawings on GitHub."""
+    lines = ["# " + name, "", f"[{source['author']}]({source['url']}) · "
+             f"[CC BY-NC-SA 4.0]({guide['license']}) · [LDraw](../../ldraw/AUTHORS.md)", ""]
+    for credit in guide["credit"]:
+        lines.extend([credit, ""])
+    for translated in guide["use"][:1]:
+        for note in translated:
+            lines.extend([note, ""])
+    previous = None
+    for number, step in enumerate(guide["steps"], 1):
+        option = step.get("optional")
+        if option and option != previous:
+            lines.extend(["## " + " · ".join(guide["extra"][option - 1]), ""])
+        previous = option
+        lines.extend([f"### {number} / {len(guide['steps'])}", "",
+                      f"![{number}](guide/{number}.webp)", ""])
+        for lang, caption in zip(("EN", "NB", "RU", "DE"), step["text"], strict=True):
+            lines.extend([f"**{lang}**", ""])
+            lines.extend(f"{i}. {text}" for i, text in enumerate(caption.splitlines(), 1))
+            lines.append("")
+    return lines
+
+
 def documents():
     catalogue = {r["id"]: r for r in load(GUIDES / "catalogue.json")}
     records = {p.parent.name: load(p) for p in sorted((ROOT / "robots").glob("*/robot.json"))}
@@ -68,6 +92,11 @@ def documents():
         guide = folder / "guide/model.json"
         if guide.exists():
             data = load(guide)
+            if r.get("boxedGuide"):
+                if not data.get("boxed"):
+                    raise ValueError(f"Expected a parts box on every picture for {key}")
+                yield folder / "BUILD.md", illustrated_steps(name, catalogue[key], data)
+                page[4:4] = ["[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)", ""]
             page += ["[Step descriptions and parts](guide/model.json)", ""]
             if (folder / "guide/cover.webp").exists():
                 page += ["![Model](guide/cover.webp)", ""]

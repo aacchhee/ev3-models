@@ -56,12 +56,15 @@ VALUES = set("""
     color count_marks direction distance_mm drifted fret gyro_rate has_piece heading line_error
     left_reflection matches nearest_mm obstacle_ahead on_line path_clear pressed proximity read_card
     ready read_code right_reflection letter_number seek dial_x dial_y
+    left_border_light right_border_light front_distance_mm
     reflection remote score_side tipping unlocked vibrating
 """.split())
 
 
 def method_source(cls, name):
     lines = ["r.reset_heading()"] if name in ("drifted", "heading", "turn_to") else []
+    if name == "move_flag":
+        lines.append("r.zero_flag()")
     args = ARGS.get(name, "")
     ports = [p for p in cls.connections if p in "ABCD"]
     if name == "motor_to":
@@ -111,11 +114,13 @@ def fixture(cls, name):
 @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
-        self.assertEqual(len(PROFILES), 206)
+        self.assertEqual(len(PROFILES), 207)
         for alias, model in PROFILES.items():
             with self.subTest(alias=alias):
                 demo = DEMOS[model.lesson]
-                cls = robot_for(alias)
+                # The Standard reference lesson explicitly uses both edge sensors.
+                setup = {"ports": {1: 1, "D": "D"}} if alias == "simple-sugo-standard" else {}
+                cls = robot_for(alias, **setup)
                 lesson = brick_lesson(examples.mission, robot=cls)()
                 self.assertEqual(lesson.compile(), demo.lesson().compile())
                 original = simulate(lesson, inputs=demo.inputs, buttons=demo.buttons, motor_types=types(model),
@@ -193,7 +198,7 @@ class Mechanics(TestCase):
             robot_for("fll-434", wheel_diameter=0.05)
 
     def test_gearing_and_opposed_motor(self):
-        for alias, sign, turn, degrees in (("fll-3", 1, 0, 205), ("triple-torque", -1, 0, 614),
+        for alias, sign, turn, degrees in (("fll-3", 1, 0, 205), ("triple-torque", 1, 0, 614),
                                            ("fll-77", 1, -200, 205)):
             cls = robot_for(alias, wheel_diameter=0.056, track_width=0.12)
             lesson = snippet(cls, ["r.drive_straight(0.1)", "r.drive_turn(90)", "r.drive_turn(-90)"])

@@ -129,12 +129,6 @@ class Edge:
         return self.reflection() >= level
 
 
-class BothEdges:
-    @brick_method
-    def at_edge(self, level=60):
-        return self.reflection(1) >= level or self.reflection(3) >= level
-
-
 class Aim:
     @brick_method
     def face_nearer(self, margin=50):
@@ -532,10 +526,10 @@ _GROUPS = {
     Snake: "snake", Scorpion: "scorpion", Explorer: "explore explorer-remote", Stickers: "cube white",
     Fork: "enterprise enterprise-range enterprise-dual discovery discovery-range discovery-dual "
           "droidbot-2 droidbot-jr homi3 endeavour driving-bas3",
-    Carrier: "cor3 compact-bot fll-track-tool",
+    Carrier: "cor3 fll-track-tool",
     Bumper: "cyberbot domabot", Escape: "nxt-rov3r nxtbot",
     Route: "nxt-driving-base nxt-camp-bot fll-drive fll-tracks fll-reverse",
-    BothEdges: "triple-torque", Aim: "sambot",
+    Aim: "sambot",
     Edge: "four-wheel-sumo flipper-sumo fll-ring", Mixer: "quadcopter", Spin: "wytch3",
     BalanceBeam: "seesaw", Barrow: "porter", Crank: "im-possible-too roost3r", Rabbit: "east3r-bunny",
     Racer: "rac3r", Dozer: "robodoz3r", Loader: "bobb3e", Dino: "dinosaur", Droid: "droid",

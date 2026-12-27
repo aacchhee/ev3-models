@@ -8,21 +8,26 @@
     {
       "id": "triple-torque",
       "name": "Triple Torque Battlebot",
-      "kit": 45544,
+      "kit": "45544 + 1 large motor + 1 colour sensor",
       "lesson": "triple-torque",
       "ports": {
         "A": "large",
         "B": "large",
         "C": "large",
-        "1": "color",
         "3": "color",
+        "1": "color",
         "4": "ultrasonic"
       },
       "optional": "",
       "drive": [
         "B",
         "C"
-      ]
+      ],
+      "roles": {
+        "A": "wireLift",
+        "3": "wireColourLeft",
+        "1": "wireColourRight"
+      }
     }
   ]
 }
