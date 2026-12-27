@@ -4,6 +4,8 @@ Work in progress
 
 [LDraw model](../../cad/variants/simple-sugo-standard/model.ldr)
 
+[Step plan](../../cad/variants/simple-sugo-standard/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 [Step descriptions and parts](guide/model.json)
 
 ![Model](guide/cover.webp)
