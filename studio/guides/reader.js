@@ -726,7 +726,7 @@ function drawCards() {
     // Discovery shares one guide. Match a version name or kit number
     // (e.g. 95650) on the same profile as the set and colour filters.
     if (searching && item.id==='discovery') {
-      const matches=profiles.map(p=>[p.name,p.id,p.kit,variants[p.id].name[0],variants[p.id].name[locale]].join(' ').toLowerCase().split(/\s+/));
+      const matches=profiles.map(p=>[p.name,profileName(p),p.id,p.kit,...variants[p.id].name].join(' ').toLowerCase().split(/\s+/));
       const specific=term.filter(w=>matches.some(words=>words.includes(w)));
       profiles=profiles.filter((p,i)=>specific.every(w=>matches[i].includes(w)));
     }
