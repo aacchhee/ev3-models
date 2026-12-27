@@ -811,7 +811,10 @@
       ],
       "parts": "",
       "optional": 1,
-      "page": 5
+      "page": 5,
+      "extraPages": [
+        4
+      ]
     },
     {
       "text": [
@@ -877,7 +880,10 @@
       ],
       "parts": "",
       "optional": 2,
-      "page": 5
+      "page": 5,
+      "extraPages": [
+        4
+      ]
     },
     {
       "text": [
@@ -943,7 +949,10 @@
       ],
       "parts": "",
       "optional": 3,
-      "page": 5
+      "page": 5,
+      "extraPages": [
+        4
+      ]
     },
     {
       "text": [

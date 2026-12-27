@@ -42,6 +42,8 @@ def builds():
         builds.append((key, plan, parts, stages))
     for item, source in zip(guide["steps"], (plan["sourcePages"][s["id"]] for _, plan, _, _ in builds for s in plan["steps"]), strict=True):
         item["page"] = source[0] if isinstance(source, list) else source
+        if isinstance(source, list) and len(source) > 1:
+            item["extraPages"] = source[1:]
     return builds, guide, rows
 
 

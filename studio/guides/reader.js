@@ -258,9 +258,11 @@ function showFrame(index,n,step,overview,last){
 function sourceId() {
   return guides.has(section) ? section : selected.id;
 }
-function sourceLink(page) {
+function sourceLink(page,extraPages) {
   const source=guides.get(sourceId());
   const link=el('link');
+  const pages=el('sourcePages');
+  pages.replaceChildren();
   link.hidden=!source;
   if (!source) {
     link.removeAttribute('href');
@@ -269,6 +271,20 @@ function sourceLink(page) {
   const url=new URL(source);
   if (!args.has('native') && page && /\.pdf$/i.test(url.pathname)) url.hash='page='+page;
   link.href=url.href;
+  // A single assembly can span several sheets of the original manual.
+  if (extraPages) for (const n of [page,...extraPages.split(' ')]) {
+    const label=t('page')+' '+n;
+    pages.append(' · ');
+    if (args.has('native')) pages.append(label);
+    else {
+      url.hash='page='+n;
+      const ref=node('a',label);
+      ref.href=url.href;
+      ref.target='_blank';
+      ref.rel='noopener noreferrer';
+      pages.append(ref);
+    }
+  }
 }
 function companionPage(page,open) {
   const available=page>0 && page<=pagesFor(section)?.length;
@@ -573,7 +589,7 @@ function showCourse() {
     el('stepPrev').disabled=position===0;
     el('stepNext').disabled=position===route.length-1;
     const page=Number(step.dataset.page);
-    sourceLink(page);
+    sourceLink(page,step.dataset.extraPages);
     clearPreview();
     el('frameHint').hidden=true;
     el('summaryView').hidden=true;

@@ -157,11 +157,14 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       supplements[key]={pages:0,bytes,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,own:trays};
       const title=key===id ? ['Build','Bygg','Сборка','Bauen'] : extra[rows[0].optional-1];
       html.push('<div id="guide-'+key+'" class="course" hidden><div class="chapter"><h2>'+translations(title)+'</h2>');
-      rows.forEach(({text,optional,page=0,number},i)=>{
+      rows.forEach(({text,optional,page=0,extraPages=[],number},i)=>{
         assert.ok(Number.isInteger(page) && page>=0,key);
+        assert.ok(Array.isArray(extraPages) && extraPages.every(n=>Number.isInteger(n) && n>0 && page>0),key);
+        assert.equal(new Set([page,...extraPages]).size,extraPages.length+1,key);
+        const references=extraPages.length ? ' data-extra-pages="'+extraPages.join(' ')+'"' : '';
         if (!modules && optional && rows[i-1]?.optional!==optional)
           html.push('</div><div class="chapter"><h2>'+translations(extra[optional-1])+'</h2>');
-        html.push('<p><span class="step" data-step="'+number+'" data-page="'+page+'">'+translations(text)+'</span></p>');
+        html.push('<p><span class="step" data-step="'+number+'" data-page="'+page+'"'+references+'>'+translations(text)+'</span></p>');
       });
       html.push('</div></div>');
     }
