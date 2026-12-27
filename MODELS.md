@@ -44,6 +44,9 @@ on A can be a gripper, a leg or a steering mechanism.
 
 Pass named connections at setup. Required roles default to the ports above.
 List only the fitted Robot Educator accessories or use `None` to omit them.
+The downward colour sensor projects about 4.5 mm beyond the touch button.
+Use a narrow target in front of the left button or remove that sensor
+before testing a wall stop. Check switch travel by hand with power off.
 The lift replaces all front sensors. The rear gyro can stay. Inspect the connected types with
 `class_name.profile.mismatches(devices)` before running a lesson. A scan
 cannot tell which wheel is on the left or which way a sensor faces.
@@ -90,8 +93,12 @@ The [five lessons](examples/core.py) use these starting assumptions.
   return and the final belt position. A discrepancy stops the sequence.
   A switch cannot interrupt an individual increment. After any fault, switch
   off and check both starting positions again. Check the cup by eye.
-  With power off, check the crank clears the chute through a half turn
-  towards the yellow bushes and back. Stop at the first switch click.
+  At step 122, while the crank is exposed and disconnected, turn it
+  halfway towards the yellow bushes and back down. After assembly, keep
+  hands out of the mechanism. With power off, verify the cam points down
+  and roll the empty carriage by hand as in steps 235 and 238. Stop at
+  the first switch click or the 3 mm limit in step 233. Without a click,
+  leave the power off and check the linkage.
   The nominal conveyor offsets from that click are 18°, 162°, 306° and
   450° (6 mm initial offset, then 48 mm per bin at 120 mm per turn).
   These estimates require calibration. Verify that positive D moves away

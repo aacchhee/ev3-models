@@ -43,6 +43,12 @@
       "Kombiniere die Sensoren beliebig. Wähle nur eine Position für den Farbsensor."
     ],
     [
+      "The downward colour sensor reaches a flat wall before the touch button. Use a narrow target at the left button or remove that sensor.",
+      "Fargesensoren som peker ned, treffer en flat vegg før trykknappen. Bruk et smalt mål ved knappen til venstre eller ta av fargesensoren.",
+      "Направленный вниз датчик цвета упрётся в ровную стену раньше кнопки. Используйте узкий упор у левой кнопки или снимите датчик цвета.",
+      "Der nach unten gerichtete Farbsensor berührt eine flache Wand vor dem Taster. Nutze einen schmalen Anschlag am linken Taster oder nimm den Farbsensor ab."
+    ],
+    [
       "For the lift, remove all front sensors. The gyro can stay. The cuboid stands separately.",
       "Ta av alle sensorene foran før du monterer løfteren. Gyroen kan stå. Klossen står for seg selv.",
       "Перед установкой подъёмника снимите все передние датчики. Гироскоп можно оставить. Брусок стоит отдельно.",
@@ -952,10 +958,10 @@
     },
     {
       "text": [
-        "Check that the button springs back when released.\nCheck that you can reach both plug tabs.\nThe cable must clear the turning tyre.",
-        "Sjekk at knappen spretter tilbake når du slipper den.\nSjekk at du når begge låseflikene.\nKabelen må ikke subbe mot dekket.",
-        "Проверьте, возвращается ли кнопка на место после нажатия.\nПроверьте доступ к защёлкам обоих штекеров.\nКабель не должен задевать шину.",
-        "Prüfe, ob der Taster beim Loslassen zurückspringt.\nPrüfe, ob du beide Rastnasen erreichst.\nDas Kabel darf nicht am Reifen schleifen."
+        "Press the red button by hand. Does it spring back?\nCheck both plug tabs and the tyre gap.\nFor a flat wall test, remove the downward colour sensor.",
+        "Trykk på den røde knappen for hånd. Fjærer den tilbake?\nSjekk begge låseflikene og avstanden til dekket.\nTa av fargesensoren som peker ned før en test mot en flat vegg.",
+        "Нажмите красную кнопку рукой. Она возвращается на место?\nПроверьте обе защёлки и зазор у шины.\nПеред проверкой у ровной стены снимите направленный вниз датчик цвета.",
+        "Drücke den roten Taster von Hand. Federt er zurück?\nPrüfe beide Rastnasen und den Abstand zum Reifen.\nNimm vor dem Test an einer flachen Wand den nach unten gerichteten Farbsensor ab."
       ],
       "parts": "",
       "optional": 3,
@@ -1238,10 +1244,10 @@
     },
     {
       "text": [
-        "Push the short axle halfway into the motor.",
-        "Skyv den korte akselen halvveis inn i motoren.",
-        "Вставьте короткую ось в мотор наполовину.",
-        "Stecke die kurze Achse halb in den Motor."
+        "Turn the short axle until it fits the cross.\nPush it halfway into the motor.",
+        "Drei den korte akselen til den passer i krysset.\nSkyv den halvveis inn i motoren.",
+        "Поверните короткую ось до совпадения с крестовым отверстием.\nВставьте её в мотор наполовину.",
+        "Drehe die kurze Achse, bis sie ins Kreuz passt.\nSchiebe sie halb in den Motor."
       ],
       "parts": "32062-4:1",
       "optional": 6,
@@ -1568,10 +1574,10 @@
     },
     {
       "text": [
-        "Draw the slack out above the left wheel.\nSlide the motor in until the side holes line up.\nKeep the four pin holes clear.",
-        "Trekk ut slakken over venstre hjul.\nSkyv motoren inn til sidehullene er på linje.\nHold de fire pinnehullene frie.",
-        "Вытяните свободный кабель над левым колесом.\nВставьте мотор до совпадения боковых отверстий.\nОставьте свободными все четыре отверстия для штифтов.",
-        "Ziehe die Kabelschlaufe über dem linken Rad heraus.\nSchiebe den Motor ein, bis die seitlichen Löcher fluchten.\nHalte alle vier Stiftlöcher frei."
+        "Pull the slack out above the left wheel as you slide the motor in.\nAlign the side holes.\nLeave the plug loose and all four pin holes clear.",
+        "Trekk ut slakken over venstre hjul mens du skyver motoren inn.\nRett inn sidehullene.\nLa pluggen være løs og alle fire pinnehullene frie.",
+        "Вытягивайте кабель над левым колесом, пока вставляете мотор.\nСовместите боковые отверстия.\nОставьте штекер и все четыре отверстия для штифтов свободными.",
+        "Ziehe beim Einschieben des Motors das lose Kabel über dem linken Rad heraus.\nRichte die seitlichen Löcher aus.\nLass den Stecker lose und alle vier Stiftlöcher frei."
       ],
       "parts": "",
       "optional": 6,
@@ -1601,10 +1607,10 @@
     },
     {
       "text": [
-        "Switch off the EV3.\nConnect the cable to A.\nKeep it clear of the wheel and gears.",
-        "Slå av EV3.\nKoble kabelen til A.\nHold den unna hjulet og drevene.",
-        "Выключите EV3.\nПодключите кабель к порту A.\nОтведите его от колеса и шестерён.",
-        "Schalte den EV3 aus.\nStecke das Kabel in A.\nHalte es von Rad und Getriebe fern."
+        "With the EV3 off, bring the plug up behind the white brace.\nConnect it to A.\nKeep the lead clear of the wheel and gears.",
+        "Slå av EV3 og før pluggen opp bak det hvite staget.\nKoble den til A.\nHold kabelen unna hjulet og drevene.",
+        "Выключите EV3 и поднимите штекер за белой распоркой.\nВставьте его в порт A.\nОтведите кабель от колеса и шестерён.",
+        "Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.\nStecke ihn in A.\nHalte das Kabel von Rad und Zahnrädern fern."
       ],
       "parts": "",
       "optional": 6,

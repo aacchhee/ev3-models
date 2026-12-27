@@ -32,7 +32,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 109 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=3)
 
-1. Push the short axle halfway into the motor.
+1. Turn the short axle until it fits the cross.
+2. Push it halfway into the motor.
 
 ![Motorised lift step 109](../../../../../../robots/driving-base/guide/109.webp)
 
@@ -236,9 +237,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 139 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=18)
 
-1. Draw the slack out above the left wheel.
-2. Slide the motor in until the side holes line up.
-3. Keep the four pin holes clear.
+1. Pull the slack out above the left wheel as you slide the motor in.
+2. Align the side holes.
+3. Leave the plug loose and all four pin holes clear.
 
 ![Motorised lift step 139](../../../../../../robots/driving-base/guide/139.webp)
 
@@ -256,9 +257,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 142 · [PDF page 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=20)
 
-1. Switch off the EV3.
-2. Connect the cable to A.
-3. Keep it clear of the wheel and gears.
+1. With the EV3 off, bring the plug up behind the white brace.
+2. Connect it to A.
+3. Keep the lead clear of the wheel and gears.
 
 ![Motorised lift step 142](../../../../../../robots/driving-base/guide/142.webp)
 

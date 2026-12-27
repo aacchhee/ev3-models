@@ -66,10 +66,13 @@
         [0, -84.918191, 272.658946],
         [0, -83.472668, 222.679846],
         [0, -92.085128, 105.381826],
-        [0, -87.690738, -46.554639],
-        [0, -86.939066, -72.543771],
-        [-24, -86.707783, -80.540427],
-        [-112, -86.707783, -80.540427],
+        [0, -90.480598, 49.905024],
+        [0.0, -88.876067, -5.571777],
+        [-10.048095, -87.791925, -43.056102],
+        [-37.5, -86.998278, -70.496533],
+        [-75.0, -86.707783, -80.540427],
+        [-110.666667, -86.707783, -80.540427],
+        [-146.333333, -86.707783, -80.540427],
         [-182, -86.707783, -80.540427]
       ],
       "colour": 905,
@@ -153,10 +156,10 @@
       "id": "medium-output",
       "refs": [608],
       "text": [
-        ["Push the short axle halfway into the motor."],
-        ["Skyv den korte akselen halvveis inn i motoren."],
-        ["Вставьте короткую ось в мотор наполовину."],
-        ["Stecke die kurze Achse halb in den Motor."]
+        ["Turn the short axle until it fits the cross.", "Push it halfway into the motor."],
+        ["Drei den korte akselen til den passer i krysset.", "Skyv den halvveis inn i motoren."],
+        ["Поверните короткую ось до совпадения с крестовым отверстием.", "Вставьте её в мотор наполовину."],
+        ["Drehe die kurze Achse, bis sie ins Kreuz passt.", "Schiebe sie halb in den Motor."]
       ],
       "eye": [1, -0.57, 0.85],
       "optional": 6,
@@ -861,10 +864,10 @@
       "id": "medium-mount",
       "refs": [],
       "text": [
-        ["Draw the slack out above the left wheel.", "Slide the motor in until the side holes line up.", "Keep the four pin holes clear."],
-        ["Trekk ut slakken over venstre hjul.", "Skyv motoren inn til sidehullene er på linje.", "Hold de fire pinnehullene frie."],
-        ["Вытяните свободный кабель над левым колесом.", "Вставьте мотор до совпадения боковых отверстий.", "Оставьте свободными все четыре отверстия для штифтов."],
-        ["Ziehe die Kabelschlaufe über dem linken Rad heraus.", "Schiebe den Motor ein, bis die seitlichen Löcher fluchten.", "Halte alle vier Stiftlöcher frei."]
+        ["Pull the slack out above the left wheel as you slide the motor in.", "Align the side holes.", "Leave the plug loose and all four pin holes clear."],
+        ["Trekk ut slakken over venstre hjul mens du skyver motoren inn.", "Rett inn sidehullene.", "La pluggen være løs og alle fire pinnehullene frie."],
+        ["Вытягивайте кабель над левым колесом, пока вставляете мотор.", "Совместите боковые отверстия.", "Оставьте штекер и все четыре отверстия для штифтов свободными."],
+        ["Ziehe beim Einschieben des Motors das lose Kabel über dem linken Rad heraus.", "Richte die seitlichen Löcher aus.", "Lass den Stecker lose und alle vier Stiftlöcher frei."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -924,10 +927,10 @@
       "id": "medium-08",
       "refs": [],
       "text": [
-        ["Switch off the EV3.", "Connect the cable to A.", "Keep it clear of the wheel and gears."],
-        ["Slå av EV3.", "Koble kabelen til A.", "Hold den unna hjulet og drevene."],
-        ["Выключите EV3.", "Подключите кабель к порту A.", "Отведите его от колеса и шестерён."],
-        ["Schalte den EV3 aus.", "Stecke das Kabel in A.", "Halte es von Rad und Getriebe fern."]
+        ["With the EV3 off, bring the plug up behind the white brace.", "Connect it to A.", "Keep the lead clear of the wheel and gears."],
+        ["Slå av EV3 og før pluggen opp bak det hvite staget.", "Koble den til A.", "Hold kabelen unna hjulet og drevene."],
+        ["Выключите EV3 и поднимите штекер за белой распоркой.", "Вставьте его в порт A.", "Отведите кабель от колеса и шестерён."],
+        ["Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.", "Stecke ihn in A.", "Halte das Kabel von Rad und Zahnrädern fern."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,

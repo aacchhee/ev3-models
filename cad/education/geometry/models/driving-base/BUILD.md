@@ -10,6 +10,8 @@ Build the base first. Left and right are seen from the steel ball looking toward
 
 Choose any sensors together. Use only one colour sensor position.
 
+The downward colour sensor reaches a flat wall before the touch button. Use a narrow target at the left button or remove that sensor.
+
 For the lift, remove all front sensors. The gyro can stay. The cuboid stands separately.
 
 Switch off before changing cables. The coloured lines trace black EV3 leads.

@@ -159,10 +159,10 @@
       "id": "touch-ready",
       "refs": [],
       "text": [
-        ["Check that the button springs back when released.", "Check that you can reach both plug tabs.", "The cable must clear the turning tyre."],
-        ["Sjekk at knappen spretter tilbake når du slipper den.", "Sjekk at du når begge låseflikene.", "Kabelen må ikke subbe mot dekket."],
-        ["Проверьте, возвращается ли кнопка на место после нажатия.", "Проверьте доступ к защёлкам обоих штекеров.", "Кабель не должен задевать шину."],
-        ["Prüfe, ob der Taster beim Loslassen zurückspringt.", "Prüfe, ob du beide Rastnasen erreichst.", "Das Kabel darf nicht am Reifen schleifen."]
+        ["Press the red button by hand. Does it spring back?", "Check both plug tabs and the tyre gap.", "For a flat wall test, remove the downward colour sensor."],
+        ["Trykk på den røde knappen for hånd. Fjærer den tilbake?", "Sjekk begge låseflikene og avstanden til dekket.", "Ta av fargesensoren som peker ned før en test mot en flat vegg."],
+        ["Нажмите красную кнопку рукой. Она возвращается на место?", "Проверьте обе защёлки и зазор у шины.", "Перед проверкой у ровной стены снимите направленный вниз датчик цвета."],
+        ["Drücke den roten Taster von Hand. Federt er zurück?", "Prüfe beide Rastnasen und den Abstand zum Reifen.", "Nimm vor dem Test an einer flachen Wand den nach unten gerichteten Farbsensor ab."]
       ],
       "eye": [-1, -0.46, 1],
       "optional": 3,

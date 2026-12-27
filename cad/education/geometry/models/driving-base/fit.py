@@ -196,11 +196,12 @@ def leads():
     for key in base["options"]:
         routes.update(json.loads((HERE / key / "plan.json").read_text())["routes"])
     for name, route in routes.items():
-        if name in ("start", "feed"):
+        if name == "start":
             continue  # The far end is still loose in this view.
         length = route["mm"]
         path = [level(p) for p in trace(route["points"])]
-        check((name, "socket"), near(path[-1], sockets[route["port"]]))
+        if name != "feed":
+            check((name, "socket"), near(path[-1], sockets[route["port"]]))
         run = .4*sum(dist(a, b) for a, b in zip(path, path[1:]))
         check((name, run), run < length)
         for x, y, z in path:
@@ -249,8 +250,21 @@ def thread_plug(lib, drive, routes):
     shell = np.array([world(p) for p in np.concatenate(views)], np.float32)
     gap = min(scene.compute_distance(shell, nthreads=1).numpy())
     check(("lift plug clearance", gap), gap > 4)
+    # With the lift still in front of the frame, the loose lead must
+    # curve around the brace without folding its 3.6 LDU radius tube.
+    path = np.array(list(trace(routes["feed"]["points"])))
+    distance = scene.compute_distance(path.astype(np.float32), nthreads=1).numpy()
+    check("threaded lead body", min(distance) > 3.6)
+    delta = np.diff(path, axis=0)
+    a, b = delta[:-1], delta[1:]
+    def norm(rows):
+        return np.linalg.norm(rows, axis=1)
+    radius = .5*norm(a)*norm(b)*norm(a+b) / np.maximum(norm(np.cross(a, b)), 1e-12)
+    check("threaded lead bend", min(radius) > 3.6)
+    print(f"Loose lead minimum sampled radius {min(radius)*.4:.1f} mm")
     for port in ("B", "C", "gyro"):
         lead = list(trace(routes[port]["points"]))
+        check(("threaded lead", port), cdist(path, lead).min() > 7.2)
         distance = min(cdist(chunk, lead).min() for chunk in np.array_split(shell, 60))
         check(("plug and existing cable", port, distance), distance > 3.6)
     print(f"Nominal lift plug, sampled gap to chassis {gap * .4:.1f} mm")
@@ -297,6 +311,18 @@ def meshes():
             alignment = max(abs(values[i][3][:, 1:].T @ arm))
             check((folder, ids[i], ids[j], "cross alignment"), alignment > .9999)
 
+    # Compare the leading surfaces in the pitched model with a wall
+    # normal to the direction of travel. The switch still needs travel.
+    def front(key):
+        name, mat = parts[key]
+        return placed(lib.triangles(name + ".dat"), mat).reshape(-1, 3)[:, 2].max()
+    button = front(303)
+    projection = .4*(front(203) - button)
+    check("down sensor before switch", 4 < projection < 5)
+    check("forward sensor behind switch", front(103) < button)
+    check("button clear of chassis and sonar",
+          max(front(key) for key in parts if key // 100 in (0, 5)) < button - 10)
+    print(f"Down sensor projects {projection:.2f} mm beyond touch button")
     thread_plug(lib, {key: parts[key] for key in drive}, routes)
 
     # Measure against every compatible body. The down and forward mountings
