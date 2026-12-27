@@ -316,7 +316,7 @@ def _community(kit, robot):
                   "3": "color", "4": robot.range_sensor}, "A1234")
 
 
-def _rover(name, robot, lesson, optional, *, dual_color=False):
+def _rover(name, robot, lesson, optional, *, dual_color=False, color_role="right_color"):
     port_one_role, port_one_type = ("left_color", "color") if dual_color else ("touch", "touch")
     layout = {
         "tool_motor": ("A", "medium"),
@@ -324,7 +324,7 @@ def _rover(name, robot, lesson, optional, *, dual_color=False):
         "right_motor": ("C", "large"),
         port_one_role: ("1", port_one_type),
         "gyro": ("2", "gyro"),
-        "right_color": ("3", "color"),
+        color_role: ("3", "color"),
         "ultrasonic": ("4", "ultrasonic"),
     }
     return Model(45544, name, robot, lesson, dict(layout.values()), optional,
@@ -363,7 +363,7 @@ def _builds():
     yield Model(31313, "DroidBot Jr", DroidBotJr, "droidbot-jr",
                 {**tool, "1": "touch", "3": "color", "4": "infrared"}, "A13")
     yield Model(31313, "HOMI3", Homi3, "homi3", {**tool, "1": "color"}, "A")
-    yield _rover("Endeavour", Endeavour, "endeavour", "A23")
+    yield _rover("Endeavour", Endeavour, "endeavour", "A23", color_role="center_color")
     yield Model(31313, "Driving Bas3", DrivingBas3, "driving-bas3", tool)
     yield Model(45544, "Compact Bot", CompactBot, "compact-bot", {**large_tool, "2": "gyro"}, "2")
 

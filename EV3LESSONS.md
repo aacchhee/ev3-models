@@ -58,11 +58,12 @@ wiring for sensors on 1, 3 and 4 depends on the lesson.
 | `discovery` | Touch, optional | Right color, optional | Forward ultrasonic, optional |
 | `discovery-range` | Touch, optional | Right color, optional | Forward ultrasonic, required |
 | `discovery-dual` and `droidbot-2` | Left color, required | Right color, required | Forward ultrasonic, optional |
-| `endeavour` | Front right touch, required | Right color, optional | Front left ultrasonic, required |
+| `endeavour` | Front right touch, required | Center color, optional | Front left ultrasonic, required |
 
 The two dual-color builds need a second EV3 color sensor. Unplug the touch
 sensor before connecting the left color sensor. Both color sensors face the
-floor. The Endeavour lesson checks the bumper and range between five
+floor. On Endeavour, use `center_color` for the downward sensor
+on the chassis centerline. The lesson checks the bumper and range before each of five
 150 ms forward moves. It brakes and stops on touch, a range of 200 mm or
 less, no echo (2550 mm), or when all five moves have been used.
 
