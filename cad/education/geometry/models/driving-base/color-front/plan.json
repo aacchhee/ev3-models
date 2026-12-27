@@ -1,120 +1,115 @@
 {
   "source": "model.ldr",
   "reader": {
-    "name": "color-front",
-    "kit": "45544"
+    "title": ["Colour sensor forward", "Fargesensor fremover", "Датчик цвета вперёд", "Farbsensor nach vorn"]
   },
   "cover": {
-    "refs": [
-      101,
-      102,
-      103,
-      104
-    ],
-    "eye": [
-      0.86,
-      -0.53,
-      1
-    ]
+    "refs": [101, 102, 103, 104],
+    "eye": [0.86, -0.53, 1]
   },
-  "views": {
-    "front.png": [
-      0,
-      0,
-      1
-    ],
-    "side.png": [
-      1,
-      0,
-      0
-    ],
-    "back.png": [
-      0,
-      0,
-      -1
-    ],
-    "overview.png": [
-      0.86,
-      -0.53,
-      1
-    ]
+  "pdfSha256": "fa96610a537d30e07f84dcf530066d7da03fd8edc6c95d3c153889ba2e9f8f52",
+  "sourcePages": {
+    "color-front-lever": 3,
+    "color-front-wire": 6,
+    "color-front-ready": 7,
+    "color-front-01": 2,
+    "color-front-02": 3,
+    "color-front-03": [4, 5]
+  },
+  "routes": {
+    "color-front": {
+      "points": [
+        [140.0, -45.844165, 97.715467],
+        [140.0, -45.063582, 70.726753],
+        [164.0, -118.615617, 19.578947],
+        [163.0, -145.109246, -171.266769],
+        [92.0, -165.844613, -249.899106],
+        [19.0, -195.716431, -254.764749],
+        [19.0, -196.583746, -224.777289]
+      ],
+      "colour": 1,
+      "port": "3",
+      "mm": 250
+    }
   },
   "steps": [
     {
       "id": "color-front-01",
-      "refs": [
-        101,
-        102
-      ],
+      "refs": [101, 102],
       "text": [
-        [
-          "Push the grey 3L axle into the black two-hole beam."
-        ],
-        [
-          "Skyv den grå 3L-akselen inn i den svarte tohullsbjelken."
-        ],
-        [
-          "Вставьте серую ось 3L в чёрную балку с двумя отверстиями."
-        ],
-        [
-          "Schiebe die graue 3L-Achse in den schwarzen Zweierbalken."
-        ]
+        ["Choose just one colour sensor position. Reuse the same carrier.", "Slide the axle into the cross hole. Leave two studs free."],
+        ["Velg én stilling for fargesensoren. Bruk samme holder.", "Tre akselen inn i krysshullet. La to moduler være frie."],
+        ["Выберите одно положение датчика цвета. Держатель один и тот же.", "Вставьте ось в крестовое отверстие. Оставьте два деления снаружи."],
+        ["Wähle eine Stellung für den Farbsensor. Verwende dieselbe Halterung.", "Schiebe die Achse ins Kreuzloch. Lass zwei Einheiten frei."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [1, -0.56, 0.84],
+      "optional": 2,
+      "only": [],
       "pull": [
         [
-          [
-            101,
-            102
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [102],
+          [0, 0, 0]
+        ],
+        [
+          [101],
+          [98, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 102,
+        "beam": 102,
+        "axle": 101,
+        "pins": [],
+        "hub": "",
+        "size": [500, 310],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [102]
+      }
+    },
+    {
+      "id": "color-front-02",
+      "refs": [103],
+      "text": [
+        ["Point the lens forwards and the socket back."],
+        ["Vend linsen fremover og kontakten bakover."],
+        ["Направьте линзу вперёд, а разъём назад."],
+        ["Die Linse zeigt nach vorn, die Buchse nach hinten."]
+      ],
+      "eye": [1, 0.88, 0.84],
+      "optional": 2,
+      "only": [101, 102],
+      "pull": [
+        [
+          [103],
+          [139, 0, 0]
         ]
       ]
     },
     {
-      "id": "color-front-02",
-      "refs": [
-        103,
-        104
-      ],
+      "id": "color-front-lever",
+      "refs": [104],
       "text": [
-        [
-          "Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot."
-        ],
-        [
-          "Skyv fargesensoren inn på akselen. Fest den tynne armen på motsatt side med pinnen i sensorfoten."
-        ],
-        [
-          "Наденьте датчик цвета на ось. С другой стороны поставьте тонкий рычаг штифтом в основание датчика."
-        ],
-        [
-          "Schiebe den Farbsensor auf die Achse. Stecke den dünnen Hebel auf die Gegenseite und seinen Stift in den Sensorfuß."
-        ]
+        ["Slide the lever onto the axle.", "Push its small pin into the sensor foot."],
+        ["Tre armen på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
+        ["Наденьте рычажок на ось.", "Вставьте его штифт в основание датчика."],
+        ["Schiebe den Hebel auf die Achse.", "Drücke den kleinen Stift in den Sensorfuß."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [1, 0.75, 0.84],
+      "optional": 2,
+      "only": [101, 102, 103],
       "pull": [
         [
-          [
-            103,
-            104
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [104],
+          [117, 0, 0]
+        ]
+      ],
+      "arrows": [
+        [
+          [244.0, 0.875994, 108.070498],
+          [152.0, 0.875994, 108.070498]
         ]
       ]
     },
@@ -122,25 +117,74 @@
       "id": "color-front-03",
       "refs": [],
       "text": [
+        ["Slide onto the right axle, thick beam first."],
+        ["Tre holderen på høyre aksel med den tykke bjelken først."],
+        ["Наденьте на правую ось толстой балкой вперёд."],
+        ["Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
+      ],
+      "eye": [1, -0.32, 1],
+      "optional": 2,
+      "join": [101, 102, 103, 104],
+      "whole": true,
+      "pull": [
         [
-          "Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel."
-        ],
-        [
-          "Bruk gaffelen på D-siden med linsen fremover. Før 25 cm kabel over hjulet til inngang 3."
-        ],
-        [
-          "Установите на вилку со стороны D линзой вперёд. Проведите кабель 25 см над колесом ко входу 3."
-        ],
-        [
-          "Nutze die Gabel auf Seite D mit der Linse nach vorn. Führe 25 cm Kabel über das Rad zu Eingang 3."
+          [101, 102, 103, 104],
+          [177, 0, 0]
         ]
+      ]
+    },
+    {
+      "id": "color-front-wire",
+      "refs": [],
+      "text": [
+        ["Run a 25 cm lead above the tyre to input 3."],
+        ["Før en 25 cm kabel over dekket til inngang 3."],
+        ["Проложите кабель 25 см над шиной ко входу 3."],
+        ["Führe ein 25 cm langes Kabel über den Reifen zu Eingang 3."]
       ],
-      "eye": [
-        -0.82,
-        -0.57,
-        1
+      "eye": [1, -0.68, -1],
+      "optional": 2,
+      "routes": ["color-front"],
+      "tags": [
+        [
+          "3",
+          [19.0, -196.583746, -224.777289],
+          0,
+          -66,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "color-front-ready",
+      "refs": [],
+      "text": [
+        ["Leave the view ahead of the lens clear."],
+        ["Hold området foran linsen åpent."],
+        ["Не закрывайте обзор перед линзой."],
+        ["Halte den Bereich vor der Linse frei."]
       ],
-      "pull": []
+      "eye": [1, -0.46, 1],
+      "optional": 2,
+      "routes": ["color-front"]
     }
-  ]
+  ],
+  "illustrations": {
+    "color-front-lever": {
+      "mouths": [
+        [
+          103,
+          [140.0, 0.875994, 108.070498],
+          [1, 0, 0]
+        ]
+      ]
+    },
+    "color-front-03": {
+      "mountedDepth": {
+        "axle": 17,
+        "parts": [102, 103, 104],
+        "size": [470, 230]
+      }
+    }
+  }
 }

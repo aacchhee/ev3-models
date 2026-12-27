@@ -1,412 +1,907 @@
 {
   "source": "model.ldr",
   "reader": {
-    "name": "medium",
-    "kit": "45544"
+    "title": ["Motorised lift", "Motorisert løfter", "Моторный подъёмник", "Motorheber"]
   },
   "cover": {
-    "refs": [
-      601,
-      602,
-      603,
-      604,
-      605,
-      606,
-      607,
-      608,
-      609,
-      610,
-      611,
-      612,
-      613,
-      614,
-      615,
-      616,
-      617,
-      618,
-      619,
-      620,
-      621,
-      622,
-      623,
-      624,
-      625,
-      626,
-      627,
-      628,
-      629,
-      630,
-      631,
-      632,
-      633,
-      634,
-      635,
-      636,
-      637,
-      638,
-      639,
-      640,
-      641,
-      642,
-      643
-    ],
-    "eye": [
-      0.86,
-      -0.53,
-      1
-    ]
+    "refs": [601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643],
+    "eye": [0.86, -0.53, 1]
   },
-  "views": {
-    "front.png": [
-      0,
-      0,
-      1
-    ],
-    "side.png": [
-      1,
-      0,
-      0
-    ],
-    "back.png": [
-      0,
-      0,
-      -1
-    ],
-    "overview.png": [
-      0.86,
-      -0.53,
-      1
-    ]
+  "pdfSha256": "62b5e68fbde046eccd044b2e10580d1fe34fb1419c38001944c9c2953d3ba4a6",
+  "sourcePages": {
+    "medium-left-pins": 2,
+    "medium-right-pins": 2,
+    "medium-output": 3,
+    "medium-drive": 3,
+    "medium-top-pins": 4,
+    "medium-cross-axle": 4,
+    "medium-right-key": 6,
+    "medium-right-lock": 6,
+    "medium-right-bracket": 6,
+    "medium-right-tee": 7,
+    "medium-right-angle": 8,
+    "medium-pivot": 9,
+    "medium-right-bush": 9,
+    "medium-long-shaft": 10,
+    "medium-mesh": 10,
+    "medium-left-key": 11,
+    "medium-left-lock": 11,
+    "medium-left-bracket": 11,
+    "medium-left-tee": 12,
+    "medium-left-angle": 13,
+    "medium-left-bush": 13,
+    "medium-bar": 15,
+    "medium-ends": 15,
+    "medium-bar-attach": 15,
+    "medium-second-arm": 16,
+    "medium-plug": 17,
+    "medium-mount": 18,
+    "medium-right-latch": 19,
+    "medium-ready": 21,
+    "medium-01": 2,
+    "medium-02": 5,
+    "medium-03": 6,
+    "medium-04": 9,
+    "medium-05": 11,
+    "medium-06": 14,
+    "medium-07": 19,
+    "medium-08": 20
+  },
+  "routes": {
+    "start": {
+      "points": [
+        [0.0, -75.493379, -53.204791],
+        [0.0, -73.614196, -118.17762],
+        [-82.0, -58.699252, -218.788477],
+        [-206.0, -95.679446, -150.829186],
+        [-233.0, -152.336872, 78.628731]
+      ],
+      "colour": 1,
+      "port": "A",
+      "mm": 250
+    },
+    "feed": {
+      "points": [
+        [0.0, -84.918202, 272.658941],
+        [0.0, -82.894467, 202.688201],
+        [0.0, -78.528981, 51.751319],
+        [0.0, -75.291005, -60.201864],
+        [-82.0, -95.328181, -93.795191],
+        [-146.0, -104.98936, -71.064999],
+        [-176.0, -108.18614, 4.874322]
+      ],
+      "colour": 1,
+      "port": "A",
+      "mm": 250
+    },
+    "A": {
+      "points": [
+        [0.0, -75.493379, -53.204791],
+        [0.0, -74.105675, -101.184726],
+        [-119.0, -103.428193, -125.042428],
+        [-130.0, -133.117869, 2.152395],
+        [-121.0, -160.593722, 87.393685],
+        [-57.0, -206.153122, 106.084352],
+        [-57.0, -204.620865, 53.106507]
+      ],
+      "colour": 1,
+      "port": "A",
+      "mm": 250
+    }
   },
   "steps": [
     {
       "id": "medium-01",
-      "refs": [
-        601,
-        602,
-        603,
-        604,
-        605,
-        606,
-        607,
-        608,
-        609,
-        610
-      ],
+      "refs": [601],
       "text": [
-        [
-          "Insert four side pins. Fit a red 2L axle and a knob wheel to the motor output. Add the two upper pins and the 7L cross axle."
-        ],
-        [
-          "Sett inn fire sidepinner. Sett en rød 2L-aksel og et knasthjul på motoren. Monter to øvre pinner og 7L-tverrakselen."
-        ],
-        [
-          "Вставьте четыре боковых штифта. Закрепите кулачковое колесо на красной оси 2L на выходе мотора. Добавьте два верхних штифта и поперечную ось 7L."
-        ],
-        [
-          "Setze vier Seitenstifte ein. Befestige ein Knopfrad mit der roten 2L-Achse am Motor. Ergänze die zwei oberen Stifte und die 7L-Querachse."
-        ]
+        ["Remove the front sensors and leave any rear gyro in place.", "Start the lift separately.", "Point the motor socket back."],
+        ["Ta av alle sensorene foran og la en eventuell gyro stå bak.", "Bygg løfteren for seg.", "Vend motorkontakten bakover."],
+        ["Снимите передние датчики, оставив гироскоп сзади.", "Соберите подъёмник отдельно.", "Направьте разъём мотора назад."],
+        ["Entferne die vorderen Sensoren und lass einen vorhandenen Gyrosensor hinten montiert.", "Baue den Heber separat.", "Die Motorbuchse zeigt nach hinten."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "only": [],
       "pull": [
         [
-          [
-            601,
-            602,
-            603,
-            604,
-            605,
-            606,
-            607,
-            608,
-            609,
-            610
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [601],
+          [0, 0, 0]
         ]
       ]
     },
     {
-      "id": "medium-02",
-      "refs": [
-        611,
-        612
-      ],
+      "id": "medium-left-pins",
+      "refs": [602, 603],
       "text": [
-        [
-          "Put both grey cross blocks on the 7L axle with the pin holes over the motor pins."
-        ],
-        [
-          "Sett begge grå koblingene på 7L-akselen med hullene over motorpinnene."
-        ],
-        [
-          "Наденьте серые соединители на ось 7L отверстиями на штифты мотора."
-        ],
-        [
-          "Schiebe beide grauen Verbinder auf die 7L-Achse und über die Motorstifte."
-        ]
+        ["Put one pin above the shaft and one below."],
+        ["Sett én pinne over akselen og én under."],
+        ["Вставьте по штифту выше и ниже вала."],
+        ["Stecke einen Stift oberhalb und einen unterhalb der Welle ein."]
       ],
-      "eye": [
-        -0.8,
-        -0.55,
-        -1
-      ],
+      "eye": [-1, -0.48, 0.87],
+      "optional": 6,
+      "only": [601],
       "pull": [
         [
-          [
-            611,
-            612
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [602, 603],
+          [-80, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-right-pins",
+      "refs": [605, 606],
+      "text": [
+        ["Put one pin above the shaft and one below."],
+        ["Sett én pinne over akselen og én under."],
+        ["Вставьте по штифту выше и ниже вала."],
+        ["Stecke einen Stift oberhalb und einen unterhalb der Welle ein."]
+      ],
+      "eye": [1, -0.48, 0.87],
+      "optional": 6,
+      "only": [601, 602, 603],
+      "pull": [
+        [
+          [605, 606],
+          [80, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-output",
+      "refs": [608],
+      "text": [
+        ["Push the short axle halfway into the motor."],
+        ["Skyv den korte akselen halvveis inn i motoren."],
+        ["Вставьте короткую ось в мотор наполовину."],
+        ["Stecke die kurze Achse halb in den Motor."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606],
+      "pull": [
+        [
+          [608],
+          [0.0, -2.486303, 85.964052]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 601,
+        "beam": 601,
+        "axle": 608,
+        "pins": [],
+        "hub": "",
+        "size": [500, 310],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [601]
+      }
+    },
+    {
+      "id": "medium-drive",
+      "refs": [609],
+      "text": [
+        ["Press on the knob wheel.", "Turn the four knobs to form an X."],
+        ["Trykk på knasthjulet.", "Drei de fire knastene til en X."],
+        ["Наденьте шестерню.", "Поверните четыре зубца буквой X."],
+        ["Drücke das Knopfrad auf.", "Drehe die vier Knöpfe in eine X-Stellung."]
+      ],
+      "eye": [0.47, -0.45, 1],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608],
+      "pull": [
+        [
+          [609],
+          [0.0, -2.399571, 82.965306]
+        ]
+      ]
+    },
+    {
+      "id": "medium-top-pins",
+      "refs": [604, 607],
+      "text": [
+        ["Put a pin on each side of the top ridge."],
+        ["Sett en pinne på hver side av toppryggen."],
+        ["Вставьте по штифту с двух сторон верхнего выступа."],
+        ["Setze auf beiden Seiten des oberen Stegs einen Stift ein."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609],
+      "pull": [
+        [
+          [604],
+          [-85, 0, 0]
+        ],
+        [
+          [607],
+          [85, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-cross-axle",
+      "refs": [610],
+      "text": [
+        ["Centre the axle in the next hole back."],
+        ["Sentrer akselen i det neste hullet bakover."],
+        ["Выровняйте ось по центру в следующем отверстии сзади."],
+        ["Zentriere die Achse im nächsten Loch weiter hinten."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607],
+      "pull": [
+        [
+          [610],
+          [148, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 601,
+        "beam": 601,
+        "axle": 610,
+        "pins": [],
+        "hub": "",
+        "size": [500, 310],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [601]
+      }
+    },
+    {
+      "id": "medium-02",
+      "refs": [611, 612],
+      "text": [
+        ["Slide both grey blocks over the axle and pins.", "Keep the cross holes vertical."],
+        ["Tre begge grå koblinger på akselen og pinnene.", "Hold krysshullene loddrett."],
+        ["Наденьте серые детали на ось и штифты.", "Крестовые отверстия должны быть вертикальными."],
+        ["Schiebe die grauen Verbinder über Achse und Stifte.", "Die Kreuzlöcher stehen senkrecht."]
+      ],
+      "eye": [-0.5, -1, 0.84],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610],
+      "pull": [
+        [
+          [611],
+          [-99, 0, 0]
+        ],
+        [
+          [612],
+          [99, 0, 0]
         ]
       ]
     },
     {
       "id": "medium-03",
-      "refs": [
-        613,
-        614,
-        615,
-        616,
-        617,
-        618,
-        619
-      ],
+      "refs": [613, 615],
       "text": [
-        [
-          "Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side. Point the split block’s two holes back towards the bridge and the other two towards the fork."
-        ],
-        [
-          "Samle delt og hel kobling på en loddrett 3L-aksel. Legg til to pinner. Fest en T-bjelke og en hvit L på denne siden. Vend de to hullene i den delte koblingen bakover mot broen og de to andre mot gaffelen."
-        ],
-        [
-          "Соедините раздельный и цельный блоки вертикальной осью 3L. Вставьте два штифта. Закрепите Т-балку и белый уголок. Два отверстия раздельного блока направьте назад к перемычке, а два других к вилке."
-        ],
-        [
-          "Verbinde geteilten und festen Block mit einer senkrechten 3L-Achse. Füge zwei Stifte hinzu. Befestige T-Balken und weißen Winkel auf dieser Seite. Die beiden Löcher des geteilten Blocks zeigen nach hinten zur Brücke, die anderen zwei zur Gabel."
-        ]
+        ["Nest these two loose parts.", "Point the split block back."],
+        ["Legg de to løse delene i hverandre.", "Vend den delte koblingen bakover."],
+        ["Совместите две детали.", "Развилка должна смотреть назад."],
+        ["Stecke die beiden losen Teile ineinander.", "Der geteilte Verbinder zeigt nach hinten."]
       ],
-      "eye": [
-        0.86,
-        -0.53,
-        1
-      ],
+      "eye": [1, -0.55, 0.75],
+      "optional": 6,
+      "only": [],
       "pull": [
         [
-          [
-            613,
-            614,
-            615,
-            616,
-            617,
-            618,
-            619
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [613],
+          [0, 0, 0]
+        ],
+        [
+          [615],
+          [0.0, -2.370661, 81.965724]
+        ]
+      ],
+      "arrows": [
+        [
+          [40.0, -93.865297, 132.341625],
+          [40.0, -92.043936, 69.367959]
+        ]
+      ]
+    },
+    {
+      "id": "medium-right-key",
+      "refs": [614],
+      "text": [
+        ["Push through both blocks.", "Leave one stud at the top."],
+        ["Skyv gjennom begge koblingene.", "La én modul stikke opp."],
+        ["Вставьте ось в обе детали.", "Оставьте одно деление сверху."],
+        ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Einheit frei."]
+      ],
+      "eye": [1, -0.55, 0.75],
+      "optional": 6,
+      "only": [613, 615],
+      "pull": [
+        [
+          [614],
+          [0.0, -108.954438, -3.151244]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 613,
+        "beam": 615,
+        "axle": 614,
+        "pins": [],
+        "hub": "",
+        "size": [470, 258],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [613, 615]
+      }
+    },
+    {
+      "id": "medium-right-lock",
+      "refs": [616, 617],
+      "text": [
+        ["Put the two pins in the front block.", "Both point outwards."],
+        ["Sett de to pinnene i den fremre koblingen.", "Begge skal peke utover."],
+        ["Вставьте оба штифта в переднюю деталь.", "Концы должны смотреть наружу."],
+        ["Setze beide Stifte in den vorderen Verbinder.", "Beide zeigen nach außen."]
+      ],
+      "eye": [1, -0.55, 0.75],
+      "optional": 6,
+      "only": [613, 614, 615],
+      "pull": [
+        [
+          [616, 617],
+          [78, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-right-bracket",
+      "refs": [],
+      "text": [
+        ["Push the axle up into the grey block."],
+        ["Skyv akselen opp i den grå koblingen."],
+        ["Вставьте ось снизу в серую деталь."],
+        ["Schiebe die Achse von unten in den grauen Verbinder."]
+      ],
+      "eye": [1, 0.48, 0.75],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612],
+      "join": [613, 614, 615, 616, 617],
+      "whole": true,
+      "pull": [
+        [
+          [613, 614, 615, 616, 617],
+          [0.0, 115.951512, 3.353618]
+        ]
+      ]
+    },
+    {
+      "id": "medium-right-tee",
+      "refs": [618],
+      "text": [
+        ["Press the T onto the two motor pins.", "Point its stem forwards."],
+        ["Trykk T-stykket på de to motorpinnene.", "Vend stilken fremover."],
+        ["Наденьте Т-образную деталь на штифты мотора.", "Направьте ножку вперёд."],
+        ["Drücke das T-Stück auf die Motorstifte.", "Der Schenkel zeigt nach vorn."]
+      ],
+      "eye": [1, -0.55, 0.75],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617],
+      "pull": [
+        [
+          [618],
+          [139, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-right-angle",
+      "refs": [619],
+      "text": [
+        ["Fit the white angle over the top axle and both bracket pins."],
+        ["Tre den hvite vinkelen på toppakselen og begge pinnene på festet."],
+        ["Наденьте белый уголок на верхнюю ось и оба штифта опоры."],
+        ["Schiebe den weißen Winkel auf die obere Achse und beide Stifte der Halterung."]
+      ],
+      "eye": [1, -0.55, 0.75],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618],
+      "pull": [
+        [
+          [619],
+          [145, 0, 0]
         ]
       ]
     },
     {
       "id": "medium-04",
-      "refs": [
-        620,
-        621,
-        622,
-        623,
-        624
-      ],
+      "refs": [620, 621],
       "text": [
-        [
-          "Fit a red sleeve and 5L axle through the white L. Add the yellow half bush. Insert a 6L axle from the other side through the second knob wheel into the sleeve."
-        ],
-        [
-          "Sett rød hylse og 5L-aksel gjennom vinkelen. Fest gul halvbøssing. Skyv en 6L-aksel fra motsatt side gjennom det andre knasthjulet inn i hylsen."
-        ],
-        [
-          "Вставьте красную муфту и ось 5L в уголок. Добавьте жёлтую полувтулку. С другой стороны проденьте ось 6L через второе кулачковое колесо в муфту."
-        ],
-        [
-          "Setze rote Hülse und 5L-Achse in den Winkel. Füge die gelbe Halbbuchse hinzu. Schiebe die 6L-Achse von der Gegenseite durch das zweite Knopfrad in die Hülse."
-        ]
+        ["Push the grey axle halfway into a loose red sleeve."],
+        ["Skyv den grå akselen halvveis inn i en løs rød hylse."],
+        ["Вставьте серую ось до середины отдельной красной муфты."],
+        ["Schiebe die graue Achse bis zur Mitte in eine lose rote Hülse."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "only": [],
       "pull": [
         [
-          [
-            620,
-            621,
-            622,
-            623,
-            624
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [621],
+          [0, 0, 0]
+        ],
+        [
+          [620],
+          [94, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 621,
+        "beam": 621,
+        "axle": 620,
+        "pins": [],
+        "hub": "",
+        "size": [500, 198],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [621]
+      }
+    },
+    {
+      "id": "medium-pivot",
+      "refs": [],
+      "text": [
+        ["Slide outwards through both beams.", "Leave the sleeve inside."],
+        ["Tre akselen utover gjennom begge bjelkene.", "La hylsen stå på innsiden."],
+        ["Вставьте ось изнутри через обе балки.", "Оставьте муфту внутри."],
+        ["Schiebe die Achse von innen durch beide Balken.", "Die Hülse bleibt innen."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619],
+      "join": [620, 621],
+      "whole": true,
+      "pull": [
+        [
+          [620, 621],
+          [-135, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-right-bush",
+      "refs": [622],
+      "text": [
+        ["Slide the half bush onto the grey axle.", "Leave room to turn."],
+        ["Tre halvforingen på den grå akselen.", "La den dreie fritt."],
+        ["Наденьте полувтулку на серую ось.", "Оставьте небольшой люфт."],
+        ["Schiebe den halben Stopper auf die graue Achse.", "Lass etwas Spiel."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621],
+      "pull": [
+        [
+          [622],
+          [82, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-long-shaft",
+      "refs": [623, 624],
+      "text": [
+        ["Slide the second knob wheel onto the black axle.", "Leave one stud free at the tip."],
+        ["Tre det andre knasthjulet på den svarte akselen.", "La én modul stå fri ytterst."],
+        ["Наденьте вторую шестерню на чёрную ось.", "Оставьте одно деление на конце."],
+        ["Schiebe das zweite Knopfrad auf die schwarze Achse.", "Lass am Ende eine Einheit frei."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 6,
+      "only": [],
+      "pull": [
+        [
+          [624],
+          [0, 0, 0]
+        ],
+        [
+          [623],
+          [-92, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 624,
+        "beam": 624,
+        "axle": 623,
+        "pins": [],
+        "hub": "",
+        "size": [500, 310],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [624]
+      }
+    },
+    {
+      "id": "medium-mesh",
+      "refs": [],
+      "text": [
+        ["Set one knob between two motor knobs.", "Slide the axle into the sleeve."],
+        ["Legg én knast mellom to på motoren.", "Skyv akselen inn i hylsen."],
+        ["Поместите зубец между двумя зубцами ведущей шестерни.", "Вставьте ось в муфту."],
+        ["Setze einen Knopf zwischen zwei Knöpfe am Motor.", "Schiebe die Achse in die Hülse."]
+      ],
+      "eye": [-0.7, -0.7, 1],
+      "optional": 6,
+      "only": [601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622],
+      "join": [623, 624],
+      "whole": true,
+      "pull": [
+        [
+          [623, 624],
+          [-145, 0, 0]
         ]
       ]
     },
     {
       "id": "medium-05",
-      "refs": [
-        625,
-        626,
-        627,
-        628,
-        629,
-        630,
-        631,
-        632
-      ],
+      "refs": [625, 627],
       "text": [
-        [
-          "Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles. Aim one knob between two on the other wheel before seating the shaft."
-        ],
-        [
-          "Speilvend det loddrette festet, T-bjelken og den hvite vinkelen. Sett på den andre halvbøssingen. Kontroller at knasthjulene møtes i rett vinkel. La én knott peke mellom to på det andre hjulet før akselen skyves inn."
-        ],
-        [
-          "Зеркально соберите крепление, Т-балку и белый уголок. Добавьте вторую полувтулку. Проверьте, что колёса стоят под прямым углом. Перед установкой оси направьте выступ одного колеса между двумя выступами другого."
-        ],
-        [
-          "Spiegle Halter, T-Balken und weißen Winkel. Füge die zweite Halbbuchse hinzu. Prüfe die rechtwinklige Stellung der Knopfräder. Richte vor dem Einschieben der Achse einen Nocken auf die Lücke zwischen zwei Nocken des anderen Rads aus."
-        ]
+        ["Nest these two loose parts.", "Point the split block back."],
+        ["Legg de to løse delene i hverandre.", "Vend den delte koblingen bakover."],
+        ["Совместите две детали.", "Развилка должна смотреть назад."],
+        ["Stecke die beiden losen Teile ineinander.", "Der geteilte Verbinder zeigt nach hinten."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [-1, -0.55, 0.75],
+      "optional": 6,
+      "only": [],
       "pull": [
         [
-          [
-            625,
-            626,
-            627,
-            628,
-            629,
-            630,
-            631,
-            632
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [625],
+          [0, 0, 0]
+        ],
+        [
+          [627],
+          [0.0, -2.370661, 81.965724]
+        ]
+      ],
+      "arrows": [
+        [
+          [-40.0, -93.865297, 132.341625],
+          [-40.0, -92.043936, 69.367959]
+        ]
+      ]
+    },
+    {
+      "id": "medium-left-key",
+      "refs": [626],
+      "text": [
+        ["Push through both blocks.", "Leave one stud at the top."],
+        ["Skyv gjennom begge koblingene.", "La én modul stikke opp."],
+        ["Вставьте ось в обе детали.", "Оставьте одно деление сверху."],
+        ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Einheit frei."]
+      ],
+      "eye": [-1, -0.55, 0.75],
+      "optional": 6,
+      "only": [625, 627],
+      "pull": [
+        [
+          [626],
+          [0.0, -108.954438, -3.151244]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 625,
+        "beam": 627,
+        "axle": 626,
+        "pins": [],
+        "hub": "",
+        "size": [470, 258],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [625, 627]
+      }
+    },
+    {
+      "id": "medium-left-lock",
+      "refs": [628, 629],
+      "text": [
+        ["Put the two pins in the front block.", "Both point outwards."],
+        ["Sett de to pinnene i den fremre koblingen.", "Begge skal peke utover."],
+        ["Вставьте оба штифта в переднюю деталь.", "Концы должны смотреть наружу."],
+        ["Setze beide Stifte in den vorderen Verbinder.", "Beide zeigen nach außen."]
+      ],
+      "eye": [-1, -0.55, 0.75],
+      "optional": 6,
+      "only": [625, 626, 627],
+      "pull": [
+        [
+          [628, 629],
+          [-78, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-left-bracket",
+      "refs": [],
+      "text": [
+        ["Push the axle up into the grey block."],
+        ["Skyv akselen opp i den grå koblingen."],
+        ["Вставьте ось снизу в серую деталь."],
+        ["Schiebe die Achse von unten in den grauen Verbinder."]
+      ],
+      "eye": [-1, 0.48, 0.75],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624],
+      "join": [625, 626, 627, 628, 629],
+      "whole": true,
+      "pull": [
+        [
+          [625, 626, 627, 628, 629],
+          [0.0, 115.951512, 3.353618]
+        ]
+      ]
+    },
+    {
+      "id": "medium-left-tee",
+      "refs": [630],
+      "text": [
+        ["Press the T onto the two motor pins.", "Point its stem forwards."],
+        ["Trykk T-stykket på de to motorpinnene.", "Vend stilken fremover."],
+        ["Наденьте Т-образную деталь на штифты мотора.", "Направьте ножку вперёд."],
+        ["Drücke das T-Stück auf die Motorstifte.", "Der Schenkel zeigt nach vorn."]
+      ],
+      "eye": [-1, -0.55, 0.75],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629],
+      "pull": [
+        [
+          [630],
+          [-139, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-left-angle",
+      "refs": [631],
+      "text": [
+        ["Fit the white angle over the top axle and both bracket pins."],
+        ["Tre den hvite vinkelen på toppakselen og begge pinnene på festet."],
+        ["Наденьте белый уголок на верхнюю ось и оба штифта опоры."],
+        ["Schiebe den weißen Winkel auf die obere Achse und beide Stifte der Halterung."]
+      ],
+      "eye": [-1, -0.55, 0.75],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629, 630],
+      "pull": [
+        [
+          [631],
+          [-145, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-left-bush",
+      "refs": [632],
+      "text": [
+        ["Add the other half bush.", "Turn the gears gently to check the mesh."],
+        ["Sett på den andre halvforingen.", "Drei hjulene forsiktig og sjekk inngrepet."],
+        ["Наденьте вторую полувтулку.", "Осторожно поверните шестерни и проверьте зацепление."],
+        ["Stecke den zweiten halben Stopper auf.", "Drehe die Räder vorsichtig und prüfe den Eingriff."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629, 630, 631],
+      "pull": [
+        [
+          [632],
+          [-88, 0, 0]
         ]
       ]
     },
     {
       "id": "medium-06",
-      "refs": [
-        633,
-        634,
-        635,
-        636,
-        637,
-        638,
-        639
-      ],
+      "refs": [633],
       "text": [
-        [
-          "Slide one bent white arm onto the shaft. Join the two red sleeves and short axles to a black 6L crossbar. Close with the second arm."
-        ],
-        [
-          "Skyv en hvit vinkelarm på akselen. Sett to røde hylser og korte aksler på en svart 6L-aksel. Lukk med den andre armen."
-        ],
-        [
-          "Наденьте белый рычаг на вал. Соедините две красные муфты и короткие оси с чёрной осью 6L. Замкните вторым рычагом."
-        ],
-        [
-          "Schiebe einen weißen Winkelarm auf die Welle. Stecke zwei rote Hülsen und kurze Achsen auf eine schwarze 6L-Achse. Schließe mit dem zweiten Arm."
-        ]
+        ["Slide on the short end.", "Turn the long arm level with the motor."],
+        ["Tre på den korte enden.", "Drei den lange armen parallelt med motoren."],
+        ["Наденьте короткий конец.", "Поверните длинное плечо параллельно мотору."],
+        ["Schiebe das kurze Ende auf.", "Richte den langen Arm parallel zum Motor aus."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629, 630, 631, 632],
       "pull": [
         [
-          [
-            633,
-            634,
-            635,
-            636,
-            637,
-            638,
-            639
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [633],
+          [-112, 0, 0]
         ]
       ]
     },
     {
-      "id": "medium-07",
-      "refs": [
-        640,
-        641,
-        642,
-        643
-      ],
+      "id": "medium-bar",
+      "refs": [639, 634, 637],
       "text": [
-        [
-          "Plug in the motor before sliding it through the bridge. Insert four red pins, two from each side, to lock the brackets."
-        ],
-        [
-          "Koble til motoren før du skyver den gjennom broen. Lås festene med fire røde pinner, to på hver side."
-        ],
-        [
-          "Подключите мотор перед установкой в раму. Закрепите кронштейны четырьмя красными штифтами, по два с каждой стороны."
-        ],
-        [
-          "Schließe das Motorkabel vor dem Einschieben in die Brücke an. Sichere die Halter mit je zwei roten Stiften pro Seite."
-        ]
+        ["Start a separate crossbar.", "Push each end halfway into a sleeve."],
+        ["Bygg en løs tverrstang.", "Skyv hver ende halvveis inn i en hylse."],
+        ["Соберите перекладину отдельно.", "Вставьте концы оси до середины муфт."],
+        ["Baue die Querstange separat.", "Stecke jedes Ende bis zur Mitte in eine Hülse."]
       ],
-      "eye": [
-        -0.8,
-        -0.55,
-        -1
-      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 6,
+      "only": [],
       "pull": [
         [
-          [
-            640,
-            641,
-            642,
-            643
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [639],
+          [0, 0, 0]
+        ],
+        [
+          [634],
+          [-84, 0, 0]
+        ],
+        [
+          [637],
+          [84, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 634,
+        "beam": 637,
+        "axle": 639,
+        "pins": [],
+        "hub": "",
+        "size": [500, 198],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [634, 637]
+      }
+    },
+    {
+      "id": "medium-ends",
+      "refs": [635, 638],
+      "text": [
+        ["Insert both short axles up to their middle grooves."],
+        ["Sett inn begge korte akslene til sporene i midten."],
+        ["Вставьте обе короткие оси до средних канавок."],
+        ["Stecke beide kurzen Achsen bis zur mittleren Nut ein."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 6,
+      "only": [634, 637, 639],
+      "pull": [
+        [
+          [635],
+          [-86, 0, 0]
+        ],
+        [
+          [638],
+          [86, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-bar-attach",
+      "refs": [],
+      "text": [
+        ["Fit the crossbar to the far end of the arm from inside."],
+        ["Fest tverrstangen fra innsiden ytterst på armen."],
+        ["Вставьте перекладину изнутри в конец рычага."],
+        ["Stecke die Querstange von innen ins freie Armende."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633],
+      "join": [634, 635, 637, 638, 639],
+      "whole": true,
+      "pull": [
+        [
+          [634, 635, 637, 638, 639],
+          [108, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-second-arm",
+      "refs": [636],
+      "text": [
+        ["Close both ends with the second white arm."],
+        ["Lukk begge ender med den andre hvite armen."],
+        ["Соедините обе оси вторым белым рычагом."],
+        ["Verbinde beide Enden mit dem zweiten weißen Arm."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629, 630, 631, 632, 633, 639, 634, 637, 635, 638],
+      "pull": [
+        [
+          [636],
+          [128, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-plug",
+      "refs": [],
+      "text": [
+        ["Plug a 25 cm lead into the motor now.", "Keep the other end loose."],
+        ["Sett en 25 cm kabel i motoren nå.", "La den andre enden være løs."],
+        ["Сейчас подключите кабель 25 см к мотору.", "Оставьте другой конец свободным."],
+        ["Stecke jetzt ein 25 cm langes Kabel in den Motor.", "Lass das andere Ende frei."]
+      ],
+      "eye": [-0.8, -0.58, -1],
+      "optional": 6,
+      "only": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629, 630, 631, 632, 633, 639, 634, 637, 635, 638, 636],
+      "routes": ["start"]
+    },
+    {
+      "id": "medium-mount",
+      "refs": [],
+      "text": [
+        ["Thread the lead through the front frame and out above the left wheel.", "Slide the motor in until the side holes line up."],
+        ["Tre kabelen gjennom frontrammen og ut over venstre hjul.", "Skyv motoren inn til sidehullene er på linje."],
+        ["Проденьте кабель сквозь переднюю раму и выведите над левым колесом.", "Вставьте мотор до совпадения боковых отверстий."],
+        ["Fädle das Kabel durch den vorderen Rahmen und über dem linken Rad heraus.", "Schiebe den Motor ein, bis die seitlichen Löcher fluchten."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 6,
+      "join": [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629, 630, 631, 632, 633, 639, 634, 637, 635, 638, 636],
+      "whole": true,
+      "pull": [
+        [
+          [601, 602, 603, 605, 606, 608, 609, 604, 607, 610, 611, 612, 613, 615, 614, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 627, 626, 628, 629, 630, 631, 632, 633, 639, 634, 637, 635, 638, 636],
+          [0.0, -9.424823, 325.863732]
+        ]
+      ],
+      "arrows": [
+        [
+          [-46.0, -101.8699, 236.1536],
+          [-46.0, -96.839472, 62.226333]
+        ]
+      ],
+      "routes": ["feed"]
+    },
+    {
+      "id": "medium-07",
+      "refs": [640, 641],
+      "text": [
+        ["Push two red pins through the frame into the black block."],
+        ["Trykk to røde pinner gjennom rammen og inn i den svarte koblingen."],
+        ["Вставьте два красных штифта через раму в чёрную деталь."],
+        ["Stecke zwei rote Stifte durch den Rahmen in den schwarzen Verbinder."]
+      ],
+      "eye": [-1, -0.45, 0.81],
+      "optional": 6,
+      "pull": [
+        [
+          [640, 641],
+          [-107, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "medium-right-latch",
+      "refs": [642, 643],
+      "text": [
+        ["Push two red pins through the frame into the black block."],
+        ["Trykk to røde pinner gjennom rammen og inn i den svarte koblingen."],
+        ["Вставьте два красных штифта через раму в чёрную деталь."],
+        ["Stecke zwei rote Stifte durch den Rahmen in den schwarzen Verbinder."]
+      ],
+      "eye": [1, -0.45, 0.81],
+      "optional": 6,
+      "pull": [
+        [
+          [642, 643],
+          [107, 0, 0]
         ]
       ]
     },
@@ -414,25 +909,53 @@
       "id": "medium-08",
       "refs": [],
       "text": [
+        ["Connect to A.", "Keep the cable away from the wheel and gears."],
+        ["Koble til A.", "Hold kabelen unna hjulet og drevene."],
+        ["Подключите к A.", "Отведите кабель от колеса и шестерён."],
+        ["Schließe das Kabel an A an.", "Halte es von Rad und Getriebe fern."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 6,
+      "routes": ["A"],
+      "tags": [
         [
-          "Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep. Seat all four red stops flush. Check the fork can swing freely."
-        ],
-        [
-          "Koble 25 cm kabel til A. Hold den over drevene og unna gaffelen. Trykk inn alle fire røde stoppere til de ligger an. Kontroller at gaffelen kan bevege seg fritt."
-        ],
-        [
-          "Подключите кабель 25 см к A. Проложите его над передачей вне хода вилки. Вставьте все четыре красных упора до конца. Проверьте свободный ход вилки."
-        ],
-        [
-          "Verbinde das 25-cm-Kabel mit A. Halte es über den Rädern des Getriebes und außerhalb des Gabelwegs. Drücke alle vier roten Anschläge bündig ein. Prüfe, ob die Gabel frei schwenkt."
+          "A",
+          [-57.0, -204.620865, 53.106507],
+          -50,
+          -62,
+          1
         ]
+      ]
+    },
+    {
+      "id": "medium-ready",
+      "refs": [],
+      "text": [
+        ["With power off, ease the fork up and down.", "Stop if anything catches."],
+        ["Slå av strømmen og løft og senk gaffelen forsiktig.", "Stopp hvis noe hekter seg."],
+        ["При выключенном питании осторожно поднимите и опустите вилку.", "Остановитесь при заедании."],
+        ["Hebe und senke die Gabel bei ausgeschaltetem Motor vorsichtig.", "Halte an, wenn etwas klemmt."]
       ],
-      "eye": [
-        -0.82,
-        -0.57,
-        1
-      ],
-      "pull": []
+      "eye": [1, -0.57, 0.85],
+      "optional": 6,
+      "routes": ["A"]
     }
-  ]
+  ],
+  "illustrations": {
+    "medium-07": {
+      "mountedDepth": {
+        "axle": 640,
+        "rightMargin": 430,
+        "parts": [18, 625],
+        "size": [470, 210]
+      }
+    },
+    "medium-right-latch": {
+      "mountedDepth": {
+        "axle": 642,
+        "parts": [18, 613],
+        "size": [470, 210]
+      }
+    }
+  }
 }

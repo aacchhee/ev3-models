@@ -1,37 +1,49 @@
-# Colour sensor facing forward
+# Colour sensor forward
 
-Start with loose parts from 45544. Follow the 3 stages in order. New parts are in colour, previous parts are pale. The parts list uses LDraw IDs. Scroll to each linked LEGO drawing to check the hole numbers, hidden joints and wiring.
+4 pieces · 6 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
 
-**Static reconstruction.** Read the [source record and limitations](../CREDITS.md) before building. This pose has no physical fit test. Cables and decals are omitted.
+[Return to the driving base](../BUILD.md)
 
-![Assembled Colour sensor facing forward](overview.png)
+Start with the wired base. The drawings show this module on its own until the mounting step. Other accessories are omitted for clarity.
 
-[Front](front.png) · [Back](back.png) · [Side](side.png) · [LDraw](model.ldr)
+Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md).
 
-## Sensor carrier
+## Assembly
 
-### 1
+### 72 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=2)
 
-Push the grey 3L axle into the black two-hole beam.
+1. Choose just one colour sensor position. Reuse the same carrier.
+2. Slide the axle into the cross hole. Leave two studs free.
 
-[LEGO pp. 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=2) · 1 × grey `4519` · 1 × black `60483`
+![Colour sensor forward step 72](../../../../../../robots/driving-base/guide/72.webp)
 
-![Push the grey 3L axle into the black two-hole beam.](steps/color-front-01.png)
+### 73 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=3)
 
-### 2
+1. Point the lens forwards and the socket back.
 
-Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot.
+![Colour sensor forward step 73](../../../../../../robots/driving-base/guide/73.webp)
 
-[LEGO pp. 3-4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=3) · 1 × white `95650` · 1 × black `33299a`
+### 74 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=3)
 
-![Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot.](steps/color-front-02.png)
+1. Slide the lever onto the axle.
+2. Push its small pin into the sensor foot.
 
-*Steps 1–2 are common to the two colour sensor orientations.*
+![Colour sensor forward step 74](../../../../../../robots/driving-base/guide/74.webp)
 
-### 3
+### 75 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=4) · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5)
 
-Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel.
+1. Slide onto the right axle, thick beam first.
 
-[LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5)
+![Colour sensor forward step 75](../../../../../../robots/driving-base/guide/75.webp)
 
-![Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel.](steps/color-front-03.png)
+### 76 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=6)
+
+1. Run a 25 cm lead above the tyre to input 3.
+
+![Colour sensor forward step 76](../../../../../../robots/driving-base/guide/76.webp)
+
+### 77 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=7)
+
+1. Leave the view ahead of the lens clear.
+
+![Colour sensor forward step 77](../../../../../../robots/driving-base/guide/77.webp)

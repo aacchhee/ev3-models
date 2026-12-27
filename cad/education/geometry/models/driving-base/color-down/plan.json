@@ -1,120 +1,115 @@
 {
   "source": "model.ldr",
   "reader": {
-    "name": "color-down",
-    "kit": "45544"
+    "title": ["Colour sensor down", "Fargesensor ned", "Датчик цвета вниз", "Farbsensor nach unten"]
   },
   "cover": {
-    "refs": [
-      201,
-      202,
-      203,
-      204
-    ],
-    "eye": [
-      0.86,
-      -0.53,
-      1
-    ]
+    "refs": [201, 202, 203, 204],
+    "eye": [0.86, -0.53, 1]
   },
-  "views": {
-    "front.png": [
-      0,
-      0,
-      1
-    ],
-    "side.png": [
-      1,
-      0,
-      0
-    ],
-    "back.png": [
-      0,
-      0,
-      -1
-    ],
-    "overview.png": [
-      0.86,
-      -0.53,
-      1
-    ]
+  "pdfSha256": "15f00147a91a2c3dc81634e339becb2ea81dceb6000bdd58697013ac278c2d0f",
+  "sourcePages": {
+    "color-down-lever": 3,
+    "color-down-wire": 6,
+    "color-down-ready": 7,
+    "color-down-01": 2,
+    "color-down-02": 3,
+    "color-down-03": [4, 5]
+  },
+  "routes": {
+    "color-down": {
+      "points": [
+        [140.0, -50.618737, 193.617517],
+        [140.0, -83.604943, 192.663471],
+        [119.0, -120.771619, 59.533316],
+        [112.0, -137.021519, -105.005252],
+        [102.0, -156.745019, -218.62296],
+        [19.0, -195.716431, -254.764749],
+        [19.0, -196.583746, -224.777289]
+      ],
+      "colour": 1,
+      "port": "3",
+      "mm": 250
+    }
   },
   "steps": [
     {
       "id": "color-down-01",
-      "refs": [
-        201,
-        202
-      ],
+      "refs": [201, 202],
       "text": [
-        [
-          "Push the grey 3L axle into the black two-hole beam."
-        ],
-        [
-          "Skyv den grå 3L-akselen inn i den svarte tohullsbjelken."
-        ],
-        [
-          "Вставьте серую ось 3L в чёрную балку с двумя отверстиями."
-        ],
-        [
-          "Schiebe die graue 3L-Achse in den schwarzen Zweierbalken."
-        ]
+        ["Choose just one colour sensor position. Reuse the same carrier.", "Slide the axle into the cross hole. Leave two studs free."],
+        ["Velg én stilling for fargesensoren. Bruk samme holder.", "Tre akselen inn i krysshullet. La to moduler være frie."],
+        ["Выберите одно положение датчика цвета. Держатель один и тот же.", "Вставьте ось в крестовое отверстие. Оставьте два деления снаружи."],
+        ["Wähle eine Stellung für den Farbsensor. Verwende dieselbe Halterung.", "Schiebe die Achse ins Kreuzloch. Lass zwei Einheiten frei."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [1, -0.56, 0.84],
+      "optional": 1,
+      "only": [],
       "pull": [
         [
-          [
-            201,
-            202
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [202],
+          [0, 0, 0]
+        ],
+        [
+          [201],
+          [98, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 202,
+        "beam": 202,
+        "axle": 201,
+        "pins": [],
+        "hub": "",
+        "size": [500, 198],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [202]
+      }
+    },
+    {
+      "id": "color-down-02",
+      "refs": [203],
+      "text": [
+        ["Point the lens down and the socket up."],
+        ["Vend linsen ned og kontakten opp."],
+        ["Направьте линзу вниз, а разъём вверх."],
+        ["Die Linse zeigt nach unten, die Buchse nach oben."]
+      ],
+      "eye": [1, 0.43, -1],
+      "optional": 1,
+      "only": [201, 202],
+      "pull": [
+        [
+          [203],
+          [139, 0, 0]
         ]
       ]
     },
     {
-      "id": "color-down-02",
-      "refs": [
-        203,
-        204
-      ],
+      "id": "color-down-lever",
+      "refs": [204],
       "text": [
-        [
-          "Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot."
-        ],
-        [
-          "Skyv fargesensoren inn på akselen. Fest den tynne armen på motsatt side med pinnen i sensorfoten."
-        ],
-        [
-          "Наденьте датчик цвета на ось. С другой стороны поставьте тонкий рычаг штифтом в основание датчика."
-        ],
-        [
-          "Schiebe den Farbsensor auf die Achse. Stecke den dünnen Hebel auf die Gegenseite und seinen Stift in den Sensorfuß."
-        ]
+        ["Slide the lever onto the axle.", "Push its small pin into the sensor foot."],
+        ["Tre armen på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
+        ["Наденьте рычажок на ось.", "Вставьте его штифт в основание датчика."],
+        ["Schiebe den Hebel auf die Achse.", "Drücke den kleinen Stift in den Sensorfuß."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [1, 0.24, -1],
+      "optional": 1,
+      "only": [201, 202, 203],
       "pull": [
         [
-          [
-            203,
-            204
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [204],
+          [117, 0, 0]
+        ]
+      ],
+      "arrows": [
+        [
+          [244.0, -40.263706, 146.897358],
+          [152.0, -40.263706, 146.897358]
         ]
       ]
     },
@@ -122,25 +117,74 @@
       "id": "color-down-03",
       "refs": [],
       "text": [
+        ["Slide onto the right axle, thick beam first."],
+        ["Tre holderen på høyre aksel med den tykke bjelken først."],
+        ["Наденьте на правую ось толстой балкой вперёд."],
+        ["Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
+      ],
+      "eye": [1, -0.32, 1],
+      "optional": 1,
+      "join": [201, 202, 203, 204],
+      "whole": true,
+      "pull": [
         [
-          "Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. Allow about 8 mm under the lens on a flat surface."
-        ],
-        [
-          "Drei holderen en kvart omdreining på gaffelen ved D så linsen vender ned. Før 25 cm kabel til inngang 3 utenom dekket. La det være omtrent 8 mm mellom linsen og et flatt underlag."
-        ],
-        [
-          "Поверните держатель на четверть оборота на вилке со стороны D линзой вниз. Проложите кабель 25 см мимо шины ко входу 3. На ровном полу зазор под линзой должен быть около 8 мм."
-        ],
-        [
-          "Drehe den Halter an der Gabel auf Seite D um eine Vierteldrehung mit der Linse nach unten. Führe 25 cm Kabel am Reifen vorbei zu Eingang 3. Auf ebenem Boden bleiben etwa 8 mm Platz unter der Linse."
+          [201, 202, 203, 204],
+          [177, 0, 0]
         ]
+      ]
+    },
+    {
+      "id": "color-down-wire",
+      "refs": [],
+      "text": [
+        ["Run a 25 cm lead above the tyre to input 3."],
+        ["Før en 25 cm kabel over dekket til inngang 3."],
+        ["Проложите кабель 25 см над шиной ко входу 3."],
+        ["Führe ein 25 cm langes Kabel über den Reifen zu Eingang 3."]
       ],
-      "eye": [
-        -1,
-        0.3,
-        0.63
+      "eye": [1, -0.68, -1],
+      "optional": 1,
+      "routes": ["color-down"],
+      "tags": [
+        [
+          "3",
+          [19.0, -196.583746, -224.777289],
+          0,
+          -66,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "color-down-ready",
+      "refs": [],
+      "text": [
+        ["Check that the lens sits about 9 mm above the floor."],
+        ["Sjekk at linsen er omtrent 9 mm over gulvet."],
+        ["Проверьте зазор под линзой, около 9 мм."],
+        ["Prüfe den Abstand der Linse zum Boden, etwa 9 mm."]
       ],
-      "pull": []
+      "eye": [1, 0.18, 1],
+      "optional": 1,
+      "routes": ["color-down"]
     }
-  ]
+  ],
+  "illustrations": {
+    "color-down-lever": {
+      "mouths": [
+        [
+          203,
+          [140.0, -40.263706, 146.897358],
+          [1, 0, 0]
+        ]
+      ]
+    },
+    "color-down-03": {
+      "mountedDepth": {
+        "axle": 17,
+        "parts": [202, 203, 204],
+        "size": [470, 230]
+      }
+    }
+  }
 }

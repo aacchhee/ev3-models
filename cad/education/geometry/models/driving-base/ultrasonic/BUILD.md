@@ -1,43 +1,72 @@
-# Ultrasonic rangefinder
+# Ultrasonic sensor
 
-Start with loose parts from 45544. Follow the 4 stages in order. New parts are in colour, previous parts are pale. The parts list uses LDraw IDs. Scroll to each linked LEGO drawing to check the hole numbers, hidden joints and wiring.
+10 pieces · 9 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
 
-**Static reconstruction.** Read the [source record and limitations](../CREDITS.md) before building. This pose has no physical fit test. Cables and decals are omitted.
+[Return to the driving base](../BUILD.md)
 
-![Assembled Ultrasonic rangefinder](overview.png)
+Start with the wired base. The drawings show this module on its own until the mounting step. Other accessories are omitted for clarity.
 
-[Front](front.png) · [Back](back.png) · [Side](side.png) · [LDraw](model.ldr)
+Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md).
 
-## Front crossbar
+## Assembly
 
-### 1
+### 97 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=2)
 
-On a seven-hole beam put black pins at the ends and long blue pins either side of the centre. Leave the middle open.
+1. Start a separate bar.
+2. Put a black pin at each end.
 
-[LEGO pp. 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=2) · 1 × grey `32524` · 2 × black `2780` · 2 × blue `6558`
+![Ultrasonic sensor step 97](../../../../../../robots/driving-base/guide/97.webp)
 
-![On a seven-hole beam put black pins at the ends and long blue pins either side of the centre. Leave the middle open.](steps/ultrasonic-01.png)
+### 98 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=2)
 
-### 2
+1. Keep the centre open.
+2. Leave the long blue ends beside the black pins.
 
-Press on two black T-beams with stems down. Put a black pin through each low hole towards the front.
+![Ultrasonic sensor step 98](../../../../../../robots/driving-base/guide/98.webp)
 
-[LEGO pp. 3-4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=3) · 2 × black `60484` · 2 × black `2780`
+### 99 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=3)
 
-![Press on two black T-beams with stems down. Put a black pin through each low hole towards the front.](steps/ultrasonic-02.png)
+1. Press on both T pieces with their stems down.
 
-### 3
+![Ultrasonic sensor step 99](../../../../../../robots/driving-base/guide/99.webp)
 
-Press the sensor onto both pins with its two transducers facing forward.
+### 100 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=4)
 
-[LEGO pp. 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=5) · 1 × white `95652`
+1. Point two black pins forwards from the bottom holes.
 
-![Press the sensor onto both pins with its two transducers facing forward.](steps/ultrasonic-03.png)
+![Ultrasonic sensor step 100](../../../../../../robots/driving-base/guide/100.webp)
 
-### 4
+### 101 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=5)
 
-Press the two blue pins into the lower front rail. Route 25 cm underneath between the motors and up to input 4, clear of the ball.
+1. Slide the sensor onto the two black pins, eyes forward.
 
-[LEGO pp. 6-9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=6)
+![Ultrasonic sensor step 101](../../../../../../robots/driving-base/guide/101.webp)
 
-![Press the two blue pins into the lower front rail. Route 25 cm underneath between the motors and up to input 4, clear of the ball.](steps/ultrasonic-04.png)
+### 102 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=6)
+
+1. Push both blue pins into the bottom of the front frame.
+2. Leave the centre open.
+
+![Ultrasonic sensor step 102](../../../../../../robots/driving-base/guide/102.webp)
+
+### 103 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=7)
+
+1. Turn over.
+2. Route a 25 cm lead under the motors, clear of the ball.
+
+![Ultrasonic sensor step 103](../../../../../../robots/driving-base/guide/103.webp)
+
+### 104 · [PDF page 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=8)
+
+1. Stand upright.
+2. Plug into input 4.
+3. Keep the cable above the floor.
+
+![Ultrasonic sensor step 104](../../../../../../robots/driving-base/guide/104.webp)
+
+### 105 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=9)
+
+1. Keep both eyes clear.
+2. Remove this bracket before fitting the lift.
+
+![Ultrasonic sensor step 105](../../../../../../robots/driving-base/guide/105.webp)

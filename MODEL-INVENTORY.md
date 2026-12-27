@@ -79,7 +79,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Relay Rover](robots/relay-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-626/model.ldr) |
 | [ROBODOZ3R](robots/robodoz3r) | Illustrated | [LDraw](cad/bonus/geometry/models/robodoz3r/model.ldr) |
 | [Robot Arm H25](robots/robot-arm) | Illustrated | [LDraw](cad/education/geometry/models/robot-arm/model.ldr) |
-| [Robot Educator](robots/driving-base) | Red · incomplete steps | [LDraw](cad/education/geometry/models/driving-base/model.ldr) |
+| [Robot Educator](robots/driving-base) | Illustrated | [LDraw](cad/education/geometry/models/driving-base/model.ldr) |
 | [Rocking Gorilla](robots/rocking-gorilla) | Work in progress | [LDraw](cad/animals/geometry/models/fll-647/model.ldr) |
 | [Rocking Ice Bird](robots/rocking-ice-bird) | Work in progress | [LDraw](cad/animals/geometry/models/fll-373/model.ldr) |
 | [Roost3r](robots/roost3r) | Illustrated | [LDraw](cad/classroom/geometry/models/roost3r/model.ldr) |

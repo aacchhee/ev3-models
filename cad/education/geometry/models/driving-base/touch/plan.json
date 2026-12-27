@@ -1,120 +1,115 @@
 {
   "source": "model.ldr",
   "reader": {
-    "name": "touch",
-    "kit": "45544"
+    "title": ["Touch sensor", "Trykksensor", "Датчик касания", "Berührungssensor"]
   },
   "cover": {
-    "refs": [
-      301,
-      302,
-      303,
-      304
-    ],
-    "eye": [
-      0.86,
-      -0.53,
-      1
-    ]
+    "refs": [301, 302, 303, 304],
+    "eye": [0.86, -0.53, 1]
   },
-  "views": {
-    "front.png": [
-      0,
-      0,
-      1
-    ],
-    "side.png": [
-      1,
-      0,
-      0
-    ],
-    "back.png": [
-      0,
-      0,
-      -1
-    ],
-    "overview.png": [
-      0.86,
-      -0.53,
-      1
-    ]
+  "pdfSha256": "5ef6833f5279837b2bca55382237a80f92aced70ab9afa72c1d066b1d4e3d21c",
+  "sourcePages": {
+    "touch-lever": 3,
+    "touch-wire": 6,
+    "touch-ready": 7,
+    "touch-01": 2,
+    "touch-02": 3,
+    "touch-03": [4, 5]
+  },
+  "routes": {
+    "touch": {
+      "points": [
+        [-140.0, -45.844165, 97.715467],
+        [-140.0, -45.063582, 70.726753],
+        [-164.0, -118.615617, 19.578947],
+        [-163.0, -145.109246, -171.266769],
+        [-92.0, -165.844613, -249.899106],
+        [-57.0, -195.716431, -254.764749],
+        [-57.0, -196.583746, -224.777289]
+      ],
+      "colour": 1,
+      "port": "1",
+      "mm": 250
+    }
   },
   "steps": [
     {
       "id": "touch-01",
-      "refs": [
-        301,
-        302
-      ],
+      "refs": [301, 302],
       "text": [
-        [
-          "Push the grey 3L axle into the black two-hole beam."
-        ],
-        [
-          "Skyv den grå 3L-akselen inn i den svarte tohullsbjelken."
-        ],
-        [
-          "Вставьте серую ось 3L в чёрную балку с двумя отверстиями."
-        ],
-        [
-          "Schiebe die graue 3L-Achse in den schwarzen Zweierbalken."
-        ]
+        ["Use the left arm for touch.", "Slide the axle into the cross hole.", "Leave two studs free."],
+        ["Bruk venstre arm til trykksensoren.", "Tre akselen inn i krysshullet.", "La to moduler være frie."],
+        ["Для датчика касания нужен левый рычаг.", "Вставьте ось в крестовое отверстие.", "Оставьте два деления снаружи."],
+        ["Der Berührungssensor kommt auf den linken Arm.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Einheiten frei."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [-1, -0.56, 0.84],
+      "optional": 3,
+      "only": [],
       "pull": [
         [
-          [
-            301,
-            302
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [302],
+          [0, 0, 0]
+        ],
+        [
+          [301],
+          [-98, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 302,
+        "beam": 302,
+        "axle": 301,
+        "pins": [],
+        "hub": "",
+        "size": [500, 310],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [302]
+      }
+    },
+    {
+      "id": "touch-02",
+      "refs": [303],
+      "text": [
+        ["Point the red button forwards."],
+        ["Vend den røde knappen fremover."],
+        ["Направьте красную кнопку вперёд."],
+        ["Der rote Taster zeigt nach vorn."]
+      ],
+      "eye": [-1, 0.88, 0.84],
+      "optional": 3,
+      "only": [301, 302],
+      "pull": [
+        [
+          [303],
+          [-139, 0, 0]
         ]
       ]
     },
     {
-      "id": "touch-02",
-      "refs": [
-        303,
-        304
-      ],
+      "id": "touch-lever",
+      "refs": [304],
       "text": [
-        [
-          "Seat the red button at the front. Close the axle with the thin black lever on the outside."
-        ],
-        [
-          "Vend den røde knappen fremover. Lås akselen med den tynne svarte armen på utsiden."
-        ],
-        [
-          "Направьте красную кнопку вперёд. Закройте ось тонким чёрным рычагом снаружи."
-        ],
-        [
-          "Richte den roten Taster nach vorn. Sichere die Achse außen mit dem dünnen schwarzen Hebel."
-        ]
+        ["Slide the lever onto the axle.", "Push its small pin into the sensor foot."],
+        ["Tre armen på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
+        ["Наденьте рычажок на ось.", "Вставьте его штифт в основание датчика."],
+        ["Schiebe den Hebel auf die Achse.", "Drücke den kleinen Stift in den Sensorfuß."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [-1, 0.75, 0.84],
+      "optional": 3,
+      "only": [301, 302, 303],
       "pull": [
         [
-          [
-            303,
-            304
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [304],
+          [-117, 0, 0]
+        ]
+      ],
+      "arrows": [
+        [
+          [-244.0, 0.875994, 108.070498],
+          [-152.0, 0.875994, 108.070498]
         ]
       ]
     },
@@ -122,25 +117,74 @@
       "id": "touch-03",
       "refs": [],
       "text": [
+        ["Slide onto the left axle, thick beam first."],
+        ["Tre holderen på venstre aksel med den tykke bjelken først."],
+        ["Наденьте на левую ось толстой балкой вперёд."],
+        ["Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse."]
+      ],
+      "eye": [-1, -0.32, 1],
+      "optional": 3,
+      "join": [301, 302, 303, 304],
+      "whole": true,
+      "pull": [
         [
-          "Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre."
-        ],
-        [
-          "Skyv inn på gaffelen ved A med knappen frem. Før 25 cm kabel over dekket til inngang 1."
-        ],
-        [
-          "Наденьте на вилку со стороны A кнопкой вперёд. Проведите кабель 25 см над шиной ко входу 1."
-        ],
-        [
-          "Schiebe den Halter mit dem Taster nach vorn auf die Gabel bei A. Führe 25 cm Kabel über den Reifen zu Eingang 1."
+          [301, 302, 303, 304],
+          [-177, 0, 0]
         ]
+      ]
+    },
+    {
+      "id": "touch-wire",
+      "refs": [],
+      "text": [
+        ["Run a 25 cm lead above the tyre to input 1."],
+        ["Før en 25 cm kabel over dekket til inngang 1."],
+        ["Проложите кабель 25 см над шиной ко входу 1."],
+        ["Führe ein 25 cm langes Kabel über den Reifen zu Eingang 1."]
       ],
-      "eye": [
-        -0.82,
-        -0.57,
-        1
+      "eye": [-1, -0.68, -1],
+      "optional": 3,
+      "routes": ["touch"],
+      "tags": [
+        [
+          "1",
+          [-57.0, -196.583746, -224.777289],
+          0,
+          -66,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "touch-ready",
+      "refs": [],
+      "text": [
+        ["Press and release the button.", "It must spring back."],
+        ["Trykk inn knappen og slipp.", "Den skal sprette tilbake."],
+        ["Нажмите и отпустите кнопку.", "Она должна вернуться на место."],
+        ["Drücke den Taster und lass los.", "Er muss zurückspringen."]
       ],
-      "pull": []
+      "eye": [-1, -0.46, 1],
+      "optional": 3,
+      "routes": ["touch"]
     }
-  ]
+  ],
+  "illustrations": {
+    "touch-lever": {
+      "mouths": [
+        [
+          303,
+          [-140.0, 0.875994, 108.070498],
+          [-1, 0, 0]
+        ]
+      ]
+    },
+    "touch-03": {
+      "mountedDepth": {
+        "axle": 42,
+        "parts": [302, 303, 304],
+        "size": [470, 230]
+      }
+    }
+  }
 }

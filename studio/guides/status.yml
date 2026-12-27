@@ -50,7 +50,7 @@ picture:
 lego:
   colour: red
   text: ["We redrew LEGO's guide and are still checking our drawings. If a step does not fit, follow LEGO's own guide.", "Vi har tegnet LEGOs veiledning på nytt og kontrollerer fortsatt tegningene. Hvis et trinn ikke passer, følger du LEGOs egen veiledning.", "Мы перерисовали инструкцию LEGO и ещё проверяем рисунки. Если шаг не сходится, собирайте по инструкции LEGO.", "Wir haben die Anleitung von LEGO neu gezeichnet und prüfen die Bilder noch. Wenn ein Schritt nicht passt, folge der Anleitung von LEGO."]
-  models: []
+  models: [driving-base]
 checking:
   colour: red
   text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]
@@ -74,4 +74,4 @@ small:
 incomplete:
   colour: red
   text: ["The Python API is available. Our building steps are incomplete. Use the original instructions.", "Python-API-et er tilgjengelig. Byggetrinnene våre er ufullstendige. Bruk originalveiledningen.", "Python API доступен. Наши шаги сборки пока неполные. Используйте инструкцию автора.", "Die Python-API ist verfügbar. Unsere Bauanleitung ist noch unvollständig. Bitte verwende die Originalanleitung."]
-  models: [balanc3r, balanc3r-remote, color-sorter, dinor3x, domabot, driving-base, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, gyro-boy, kraz3, mr-b3am, puppy, r3ptar, sh3ll-game, spik3r, wack3m]
+  models: [balanc3r, balanc3r-remote, color-sorter, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, gyro-boy, kraz3, mr-b3am, puppy, r3ptar, sh3ll-game, spik3r, wack3m]

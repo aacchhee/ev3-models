@@ -1,11 +1,21 @@
-"""Recheck the parked Educator and each alternative after running assemble.py.
+"""Recheck the parked Educator and each alternative directly from the tagged LDraw sources.
 
 Uses nominal dimensions from the pinned LDraw parts in LDU (0.4 mm). Recover
 the assembly frame first, except when checking the common floor. This checks
 selected contacts, linkage geometry and lead length budgets, not material flex.
 """
 from math import cos, degrees, dist, hypot, radians, sin
-from assemble import HERE, PITCH, stages
+from math import asin, atan2
+from pathlib import Path
+import sys
+import json
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parent))
+from render import stages
+
+# Match the 70 LDU tyre to the rear ball of radius 22.5 at (0, 40, -260).
+PITCH = asin((70 - 22.5) / hypot(40, 260)) - atan2(40, 260)
 
 
 def check(label, ok):
@@ -54,6 +64,9 @@ def point(frame, x, y, z):
 
 def chassis():
     base = Parts()
+    brick = base.at("99141c01", (0, -220, -80))
+    battery = base.at(95656, point(brick, 0, 90, 0))
+    check("battery hooks", all(near(a, b) for a, b in zip(brick[1], battery[1])))
     ball, _ = base.at(99948, (0, 40, -260))
     cup = base.at(92911, ball)
     # Socket cross holes at local X = ±20, Z = 40.
@@ -72,6 +85,9 @@ def chassis():
         check("axle end in tooth", 15 < overlap <= 16)
         base.at(43093, (90*s, -28, 64), axis=(0, (-s, 0, 0)))
         base.at(43093, (90*s, -44, 52), axis=(0, (s, 0, 0)))
+    centres = [p for pid, _, p, _ in base.rows if pid == "41897"]
+    check("120 mm wheel track", abs(.4*dist(*centres) - 120) < .001)
+    print("56 mm tyres, 120 mm track. Left motor B, right motor C.")
     print(f"Pitch {degrees(PITCH):.4f} deg, common floor {floor:.3f} LDU, "
           f"cap bore engagement {overlap:.2f} LDU")
     return base, floor
@@ -130,53 +146,59 @@ def fork_sweep(floor):
     drive = lift.at(32072, (0, -80, 140), axis=(2, (0, 0, 1)))
     driven = lift.at(32072, (-20, -80, 160), axis=(2, (1, 0, 0)))
     check("axes intersect", near(point(drive, 0, 0, 20), point(driven, 0, 0, 20)))
-    # One input knob faces the gap in the 45 degree output pair.
-    check("input phase", near(point(drive, -22, 0, 0), (-22, -80, 140)))
-    gap = dist(point(driven, 22, 0, 0), point(drive, -22, 0, 0))
-    check("output phase", 16 < gap < 17)
+    # An output knob pointing towards the motor meets the gap between two
+    # input knobs turned together with the red drive shaft.
+    check("output phase", near(point(driven, 0, -22, 0), (-20, -80, 138)))
+    for y in (-22, 22):
+        gap = dist(point(driven, 0, -22, 0), point(drive, -22, 0, 0) if y < 0 else point(drive, 0, 22, 0))
+        check("input phase", 16 < gap < 17)
+    red = lift.at(32062, (0, -80, 130))
+    check("input key", near(red[1][1], drive[1][1]))
+    black = lift.at(3706, (-50, -80, 160))
+    check("output key", near(black[1][1], tuple(-x for x in driven[1][0])))
     heights = []
-    for deg in range(46):
+    for deg in range(91):
         angle = radians(deg)
         y = pivot[1] + 80*cos(angle) - 160*sin(angle)
         z = pivot[2] + 80*sin(angle) + 160*cos(angle)
         heights.append(floor - world((0, y, z))[1] - 9)
     check("crossbar above floor", min(heights) > 0 and heights == sorted(heights))
-    print(f"Fork crossbar lower envelope at 0 and 45 deg: "
-          f"{heights[0]*.4:.1f} and {heights[-1]*.4:.1f} mm")
+    print(f"Fork crossbar lower envelope at 0, 45 and 90 deg: "
+          f"{heights[0]*.4:.1f}, {heights[45]*.4:.1f} and {heights[-1]*.4:.1f} mm")
+
+
+def trace(points):
+    """Sample the same Catmull–Rom centre line used by draw.tube."""
+    import numpy as np
+    q = np.array(points)
+    ext = np.vstack([2*q[0] - q[1], q, 2*q[-1] - q[-2]])
+    for i in range(len(q)-1):
+        a, b, c, d = ext[i:i+4]
+        for t in np.arange(24)/24:
+            yield .5*(2*b + (c-a)*t + (2*a-5*b+4*c-d)*t*t + (-a+3*b-3*c+d)*t**3)
+    yield q[-1]
 
 
 def leads():
-    # Approximate socket-mouth centres in the unpitched frame from parts
-    # 54732b and 11035. Waypoints describe a possible route, not a cable solid.
-    # Compare lengths in mm. The shortest run between corners omits bend radii.
-    paths = {
-        "B": (350, [(-60, -60, -239), (-60, -60, -295), (-145, -142, -266),
-                    (-145, -145, 99), (-29, -203, 121), (-29, -203, 59)]),
-        "C": (350, [(60, -60, -239), (60, -60, -295), (145, -142, -266),
-                    (145, -145, 99), (-1, -203, 121), (-1, -203, 59)]),
-        "touch": (250, [(-140, -43, 99), (-140, -43, 67), (-140, -118, 28),
-                        (-140, -146, -198), (-57, -203, -269), (-57, -203, -219)]),
-        "color-front": (250, [(140, -43, 99), (140, -43, 67), (140, -118, 28),
-                              (140, -146, -198), (19, -203, -269), (19, -203, -219)]),
-        "color-down": (250, [(140, -45, 195), (140, -80, 195), (108, -177, -223),
-                             (19, -203, -254), (19, -203, -219)]),
-        "gyro": (500, [(0, -263, -317), (0, -263, -385), (-65, -330, -385),
-                       (-65, -330, -272), (-19, -203, -266), (-19, -203, -219)]),
-        "ultrasonic": (250, [(0, -7, 31), (0, -7, -22), (0, 29, -93), (58, 29, -181),
-                             (65, 25, -265), (65, -185, -269), (57, -203, -219)]),
-        "A": (250, [(0, -77, -51), (0, -77, -119), (-135, -108, -120),
-                    (-135, -160, 115), (-57, -203, 115), (-57, -203, 59)]),
-    }
-    for name, (length, path) in paths.items():
+    # Approximate centres of the EV3 sockets from parts 54732b and 11035.
+    sockets = dict(zip("ABCD", [(x, -203, 59) for x in (-57, -29, -1, 27)]))
+    sockets.update(zip("1234", [(x, -203, -219) for x in (-57, -19, 19, 57)]))
+    base = json.loads((HERE / "plan.json").read_text())
+    routes = dict(base["routes"])
+    for key in base["options"]:
+        routes.update(json.loads((HERE / key / "plan.json").read_text())["routes"])
+    for name, route in routes.items():
+        if name in ("start", "feed"):
+            continue  # The far end is still loose in this view.
+        length = route["mm"]
+        path = [level(p) for p in trace(route["points"])]
+        check((name, "socket"), near(path[-1], sockets[route["port"]]))
         run = .4*sum(dist(a, b) for a, b in zip(path, path[1:]))
         check((name, run), run < length)
-        # Avoid the full swept cylinder of both tyres, not only their centres.
-        for a, b in zip(path, path[1:]):
-            for i in range(101):
-                x, y, z = [u+(v-u)*i/100 for u, v in zip(a, b)]
-                check((name, "tyre"), abs(abs(x)-150) > 40 or hypot(y, z) > 75)
-                check((name, "ball"), dist((x, y, z), (0, 40, -260)) > 27.5)
-                check((name, "ground"), world((x, y, z))[1] < 65)
+        for x, y, z in path:
+            check((name, "tyre"), abs(abs(x)-150) > 40 or hypot(y, z) > 75)
+            check((name, "ball"), dist((x, y, z), (0, 40, -260)) > 27.5)
+            check((name, "ground"), world((x, y, z))[1] < 65)
         print(f"{name} route {run:.1f} mm of {length} mm")
 
 
@@ -195,9 +217,103 @@ def target():
     check("four matching stacks", stacks == {1, 2, 4, 14})
 
 
+def meshes():
+    """Test cross alignment and lead clearances on the pinned LDraw meshes."""
+    import numpy as np
+    import open3d as o3d
+    from scipy.spatial.distance import cdist
+    root = HERE.parents[4]
+    sys.path[:0] = [str(root / "cad"), str(root / "cad/variants"),
+                    str(root / "tools"), str(root / "tools/routine-check")]
+    import step_plan
+    import audit_geometry as geometry
+    from connections import placed, reference
+    from pull import joints
+    from socket_marks import cross_arm
+
+    geometry.setup(root / "ldraw/used-parts.zip")
+    lib = geometry.lib
+    parts, routes = {}, {}
+    base, rows, _ = step_plan.load(HERE)
+    drive = {}
+    for folder in [""] + base["options"]:
+        plan, rows, frames = step_plan.load(HERE / folder)
+        routes.update(plan.get("routes", {}))
+        config = {} if folder == "cuboid" else drive.copy()
+        for key, row in rows.items():
+            name, mat = reference(row.split())
+            parts[key] = (name[:-4], mat)
+            config[key] = (name[:-4], int(row.split()[1]), mat[:3, 3], mat[:3, :3])
+        if not folder:
+            drive = config
+        ids, values = list(config), list(config.values())
+        for i, j, _, _, hole in joints(lib, values):
+            arm = cross_arm(lib, values[j], hole)
+            if arm is None:
+                continue
+            # The three rotating motor hubs can turn independently of their
+            # shells. Their actual phases are set by the installed shafts.
+            if (ids[i], ids[j]) in {(13, 1), (38, 26), (608, 601)}:
+                continue
+            alignment = max(abs(values[i][3][:, 1:].T @ arm))
+            check((folder, ids[i], ids[j], "cross alignment"), alignment > .9999)
+
+    # Measure against every compatible body. The down and forward mountings
+    # are two positions of the same four pieces.
+    for option, ranges in (("front", (0, 1, 3, 4, 5)), ("down", (0, 2, 3, 4, 5)),
+                           ("lift", (0, 4, 6))):
+        scene = o3d.t.geometry.RaycastingScene(nthreads=1)
+        for key, (name, mat) in parts.items():
+            if key // 100 in ranges:
+                tris = placed(lib.triangles(name + ".dat"), mat)
+                scene.add_triangles(tris.reshape(-1, 3).astype(np.float32),
+                                    np.arange(len(tris)*3, dtype=np.uint32).reshape(-1, 3))
+        cable = ["B", "C", "gyro"]
+        cable += ["A"] if option == "lift" else ["touch", "ultrasonic", "color-" + option]
+        lines = {}
+        for name in cable:
+            path = np.array(list(trace(routes[name]["points"])))
+            lengths = np.r_[0, np.cumsum(np.linalg.norm(np.diff(path, axis=0), axis=1))]
+            distance = scene.compute_distance(path.astype(np.float32), nthreads=1).numpy()
+            # The plug meshes flare into their sockets, where contact is expected.
+            free = (lengths >= 24) & (lengths <= lengths[-1] - 24)
+            check((option, name, "cable body"), min(distance[free]) > 3.6)
+            for other, previous in lines.items():
+                check((option, name, other, "lead clearance"), cdist(path, previous).min() > 7.2)
+            lines[name] = path
+        print(f"{option}: {len(lines)} cable paths clear")
+
+    # Rotate the two fork arms and their driving gears in the chassis frame.
+    # The meshing surfaces can touch. The repository volume screen flags
+    # overlaps from 700 LDU³ and the two gears have a much tighter bound here.
+    level_matrix = geometry.rotation(-degrees(PITCH), "x", (0, 0, 0))
+    def pose(key, rotation=np.eye(4)):
+        name, mat = parts[key]
+        return name, rotation @ level_matrix @ mat
+    maximum = 0
+    for deg in range(0, 91, 5):
+        output = geometry.rotation(deg, "x", (0, -80, 160))
+        motor = geometry.rotation(-deg, "z", (0, -80, 140))
+        contact = geometry.shared(pose(624, output), pose(609, motor))
+        if contact:
+            maximum = max(maximum, contact[0])
+        for arm in (633, 636):
+            for support in (15, 17, 40, 42, 619, 631, 73, 86, 74, 80, 18, 1, 26):
+                check((deg, arm, support), not geometry.shared(pose(arm, output), pose(support)))
+    check(("knob wheel engagement", maximum), maximum < 100)
+    # A symmetric stroke about the illustrated datum would jam the arms
+    # against the bare sensor forks before the crossbar reached the floor.
+    too_low = geometry.rotation(-25, "x", (0, -80, 160))
+    for arm, support in ((633, 40), (636, 15)):
+        check("lower limit", geometry.shared(pose(arm, too_low), pose(support)))
+    print(f"Fork travel 0–90 degrees, maximum sampled gear contact {maximum} LDU³")
+
+
 if __name__ == "__main__":
     base, floor = chassis()
     attachments(base, floor)
     fork_sweep(floor)
     target()
     leads()
+    if "--meshes" in sys.argv:
+        meshes()

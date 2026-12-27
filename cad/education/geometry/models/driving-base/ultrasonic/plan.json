@@ -1,173 +1,138 @@
 {
   "source": "model.ldr",
   "reader": {
-    "name": "ultrasonic",
-    "kit": "45544"
+    "title": ["Ultrasonic sensor", "Ultralydsensor", "Ультразвуковой датчик", "Ultraschallsensor"]
   },
   "cover": {
-    "refs": [
-      501,
-      502,
-      503,
-      504,
-      505,
-      506,
-      507,
-      508,
-      509,
-      510
-    ],
-    "eye": [
-      0.86,
-      -0.53,
-      1
-    ]
+    "refs": [501, 502, 503, 504, 505, 506, 507, 508, 509, 510],
+    "eye": [0.86, -0.53, 1]
   },
-  "views": {
-    "front.png": [
-      0,
-      0,
-      1
-    ],
-    "side.png": [
-      1,
-      0,
-      0
-    ],
-    "back.png": [
-      0,
-      0,
-      -1
-    ],
-    "overview.png": [
-      0.86,
-      -0.53,
-      1
-    ]
+  "pdfSha256": "72c4463f77517095a352f002d1894e3a6be42ed7a4b547c078daf47fd3c4b214",
+  "sourcePages": {
+    "ultrasonic-blue": 2,
+    "ultrasonic-pins": 4,
+    "ultrasonic-under": 7,
+    "ultrasonic-wire": 8,
+    "ultrasonic-ready": 9,
+    "ultrasonic-01": 2,
+    "ultrasonic-02": 3,
+    "ultrasonic-03": 5,
+    "ultrasonic-04": 6
+  },
+  "routes": {
+    "ultrasonic": {
+      "points": [
+        [0.0, -7.893299, 30.784668],
+        [0.0, -6.534506, -16.195685],
+        [0.0, 25.245405, -77.302454],
+        [52.0, 28.615648, -159.239268],
+        [70.0, 26.93016, -239.32147],
+        [82.0, -109.347633, -266.272594],
+        [57.0, -194.906937, -282.753045],
+        [57.0, -196.583746, -224.777289]
+      ],
+      "colour": 1,
+      "port": "4",
+      "mm": 250
+    }
   },
   "steps": [
     {
       "id": "ultrasonic-01",
-      "refs": [
-        501,
-        502,
-        503,
-        504,
-        505
-      ],
+      "refs": [501, 502, 504],
       "text": [
-        [
-          "On a seven-hole beam put black pins at the ends and long blue pins either side of the centre. Leave the middle open."
-        ],
-        [
-          "Sett svarte pinner i endene av en sjuhullsbjelke og lange blå pinner på hver side av midten. La midten stå åpen."
-        ],
-        [
-          "На концах балки с семью отверстиями поставьте чёрные штифты. По бокам от центра вставьте длинные синие. Оставьте центр свободным."
-        ],
-        [
-          "Stecke schwarze Stifte in die Enden des Siebenerbalkens und lange blaue neben die Mitte. Lasse die Mitte frei."
-        ]
+        ["Start a separate bar.", "Put a black pin at each end."],
+        ["Start med en løs bjelke.", "Sett en svart pinne i hver ende."],
+        ["Возьмите отдельную балку.", "Вставьте по чёрному штифту на концах."],
+        ["Nimm einen losen Balken.", "Stecke an jedes Ende einen schwarzen Stift."]
       ],
-      "eye": [
-        -0.8,
-        -0.55,
-        -1
-      ],
+      "eye": [-0.8, -0.58, -1],
+      "optional": 5,
+      "only": [],
       "pull": [
         [
-          [
-            501,
-            502,
-            503,
-            504,
-            505
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [501],
+          [0, 0, 0]
+        ],
+        [
+          [502, 504],
+          [0.0, 2.139377, -73.969068]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-blue",
+      "refs": [503, 505],
+      "text": [
+        ["Keep the centre open.", "Leave the long blue ends beside the black pins."],
+        ["La midten stå åpen.", "La de lange blå endene stå ved de svarte pinnene."],
+        ["Оставьте середину свободной.", "Длинные синие концы должны быть рядом с чёрными штифтами."],
+        ["Lass die Mitte frei.", "Die langen blauen Enden stehen neben den schwarzen Stiften."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 5,
+      "only": [501, 502, 504],
+      "pull": [
+        [
+          [503, 505],
+          [0.0, -2.804318, 96.959454]
         ]
       ]
     },
     {
       "id": "ultrasonic-02",
-      "refs": [
-        506,
-        507,
-        508,
-        509
-      ],
+      "refs": [506, 508],
       "text": [
-        [
-          "Press on two black T-beams with stems down. Put a black pin through each low hole towards the front."
-        ],
-        [
-          "Trykk på to svarte T-bjelker med stammen ned. Sett en svart pinne fremover i hvert nedre hull."
-        ],
-        [
-          "Насадите две чёрные Т-балки ножками вниз. Вставьте в нижние отверстия чёрные штифты вперёд."
-        ],
-        [
-          "Drücke zwei schwarze T-Balken mit dem Steg nach unten auf. Stecke unten je einen schwarzen Stift nach vorn."
-        ]
+        ["Press on both T pieces with their stems down."],
+        ["Trykk på begge T-stykkene med stilkene ned."],
+        ["Наденьте обе Т-образные детали ножками вниз."],
+        ["Drücke beide T-Stücke mit den Schenkeln nach unten auf."]
       ],
-      "eye": [
-        0.86,
-        -0.53,
-        1
-      ],
+      "eye": [-0.8, -0.58, -1],
+      "optional": 5,
+      "only": [501, 502, 503, 504, 505],
       "pull": [
         [
-          [
-            506,
-            507,
-            508,
-            509
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [506, 508],
+          [0.0, 3.180155, -109.95402]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-pins",
+      "refs": [507, 509],
+      "text": [
+        ["Point two black pins forwards from the bottom holes."],
+        ["Sett to svarte pinner fremover i de nederste hullene."],
+        ["Вставьте два чёрных штифта в нижние отверстия концами вперёд."],
+        ["Stecke zwei schwarze Stifte nach vorn in die unteren Löcher."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 5,
+      "only": [501, 502, 503, 504, 505, 506, 508],
+      "pull": [
+        [
+          [507, 509],
+          [0.0, -2.081556, 71.969904]
         ]
       ]
     },
     {
       "id": "ultrasonic-03",
-      "refs": [
-        510
-      ],
+      "refs": [510],
       "text": [
-        [
-          "Press the sensor onto both pins with its two transducers facing forward."
-        ],
-        [
-          "Trykk sensoren inn på begge pinnene med de to lydhodene fremover."
-        ],
-        [
-          "Установите датчик на оба штифта обоими раструбами вперёд."
-        ],
-        [
-          "Drücke den Sensor mit beiden Schallwandlern nach vorn auf die Stifte."
-        ]
+        ["Slide the sensor onto the two black pins, eyes forward."],
+        ["Tre sensoren på de to svarte pinnene med øynene fremover."],
+        ["Наденьте датчик на оба чёрных штифта глазами вперёд."],
+        ["Schiebe den Sensor mit den Augen nach vorn auf beide schwarzen Stifte."]
       ],
-      "eye": [
-        -0.78,
-        -0.55,
-        1
-      ],
+      "eye": [-1, -0.6, -0.8],
+      "optional": 5,
+      "only": [501, 502, 503, 504, 505, 506, 507, 508, 509],
       "pull": [
         [
-          [
-            510
-          ],
-          [
-            0,
-            0,
-            0
-          ]
+          [510],
+          [0.0, -3.411439, 117.950676]
         ]
       ]
     },
@@ -175,25 +140,69 @@
       "id": "ultrasonic-04",
       "refs": [],
       "text": [
+        ["Push both blue pins into the bottom of the front frame.", "Leave the centre open."],
+        ["Trykk begge blå pinnene inn nederst på frontrammen.", "La midten stå åpen."],
+        ["Вставьте синие штифты в нижний ряд передней рамы.", "Середину оставьте пустой."],
+        ["Stecke beide blauen Stifte unten in den vorderen Rahmen.", "Lass die Mitte frei."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 5,
+      "join": [501, 502, 503, 504, 505, 506, 507, 508, 509, 510],
+      "whole": true,
+      "pull": [
         [
-          "Press the two blue pins into the lower front rail. Route 25 cm underneath between the motors and up to input 4, clear of the ball."
-        ],
-        [
-          "Trykk de blå pinnene inn i nedre frontbjelke. Før 25 cm kabel under mellom motorene og opp til inngang 4 utenom kulen."
-        ],
-        [
-          "Вставьте синие штифты в нижнюю переднюю балку. Проведите кабель 25 см снизу между моторами ко входу 4 в обход шара."
-        ],
-        [
-          "Drücke die blauen Stifte in den unteren Frontbalken. Führe 25 cm Kabel unten zwischen den Motoren an der Kugel vorbei zu Eingang 4."
+          [501, 502, 503, 504, 505, 506, 507, 508, 509, 510],
+          [0.0, -5.20389, 179.92476]
         ]
+      ]
+    },
+    {
+      "id": "ultrasonic-under",
+      "refs": [],
+      "text": [
+        ["Turn over.", "Route a 25 cm lead under the motors, clear of the ball."],
+        ["Snu modellen.", "Før en 25 cm kabel under motorene, unna kulen."],
+        ["Переверните модель.", "Проведите кабель 25 см под моторами в обход шарика."],
+        ["Drehe das Modell um.", "Führe ein 25 cm langes Kabel unter den Motoren an der Kugel vorbei."]
       ],
-      "eye": [
-        -0.82,
-        -0.57,
-        1
+      "eye": [0.64, 1, 0.75],
+      "optional": 5,
+      "routes": ["ultrasonic"]
+    },
+    {
+      "id": "ultrasonic-wire",
+      "refs": [],
+      "text": [
+        ["Stand upright.", "Plug into input 4.", "Keep the cable above the floor."],
+        ["Sett modellen opp.", "Koble til inngang 4.", "Hold kabelen over gulvet."],
+        ["Поставьте модель прямо.", "Подключите кабель ко входу 4.", "Он не должен касаться пола."],
+        ["Stelle das Modell aufrecht.", "Stecke den Stecker in Eingang 4.", "Halte das Kabel über dem Boden."]
       ],
-      "pull": []
+      "eye": [0.75, -0.49, -1],
+      "optional": 5,
+      "routes": ["ultrasonic"],
+      "tags": [
+        [
+          "4",
+          [57.0, -196.583746, -224.777289],
+          0,
+          -66,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-ready",
+      "refs": [],
+      "text": [
+        ["Keep both eyes clear.", "Remove this bracket before fitting the lift."],
+        ["Hold begge øynene fri.", "Ta av festet før du monterer løfteren."],
+        ["Не закрывайте оба глаза.", "Перед установкой подъёмника снимите это крепление."],
+        ["Halte beide Augen frei.", "Entferne diese Halterung vor dem Einbau des Hebers."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 5,
+      "routes": ["ultrasonic"]
     }
   ]
 }

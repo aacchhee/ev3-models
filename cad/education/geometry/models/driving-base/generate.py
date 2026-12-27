@@ -1,0 +1,385 @@
+"""Resolve each Educator option against the same bare base. See BUILD.md."""
+import argparse
+from collections import Counter
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import json
+import sys
+
+HERE = Path(__file__).resolve().parent
+CAD = HERE.parents[3]
+ROOT = CAD.parent
+SAVED = ROOT / "robots" / HERE.name / "guide"
+VARIANTS = CAD / "variants"
+sys.path[:0] = [str(CAD), str(VARIANTS), str(VARIANTS / "simple-sugo-standard"),
+                str(ROOT / "tools" / "hole-marks"), str(ROOT / "tools" / "routine-check")]
+import step_plan
+from count_guide import norm, short
+from variants.generate import select_steps
+
+
+def builds():
+    base, rows, frames = step_plan.load(HERE)
+    guide = step_plan.reader(base, rows)
+    builds = [(HERE.name, base, rows, frames)]
+    for n, key in enumerate(base["options"], 1):
+        plan, parts, stages = step_plan.load(HERE / key)
+        if set(parts) & set(rows):
+            raise ValueError(f"Duplicate reference in {key}")
+        if any(s.get("optional") != n for s in plan["steps"]):
+            raise ValueError(f"Check option numbers in {key}")
+        if plan["reader"]["title"] != guide["extra"][n-1]:
+            raise ValueError(f"Check chapter heading for {key}")
+        guide["steps"].extend(step_plan.reader(plan, parts)["steps"])
+        if key != "cuboid":
+            # A loose accessory has its own plan, starting at the table. The
+            # assembled chassis enters its frames only at the mounting action.
+            combined = {"steps": base["steps"] + plan["steps"],
+                        "routes": {**base["routes"], **plan["routes"]}}
+            stages = step_plan.resolve(combined, set(builds[0][2]) | set(parts))[len(frames):]
+        rows = {**rows, **parts}
+        builds.append((key, plan, parts, stages))
+    for item, source in zip(guide["steps"], (plan["sourcePages"][s["id"]] for _, plan, _, _ in builds for s in plan["steps"]), strict=True):
+        item["page"] = source[0] if isinstance(source, list) else source
+    return builds, guide, rows
+
+
+def check_inventory(groups, guide):
+    import itertools
+    counts = {}
+    page_counts = {"driving-base": 46, "color-down": 7, "color-front": 7, "touch": 7,
+                   "gyro": 10, "ultrasonic": 9, "medium": 21, "cuboid": 7}
+    index = 0
+    for key, plan, parts, frames in groups:
+        counts[key] = Counter(norm(row.split()[14]) for row in parts.values())
+        if set(plan["sourcePages"]) != {s["id"] for s in plan["steps"]}:
+            raise ValueError(f"Missing manual reference in {key}")
+        pages = {number for p in plan["sourcePages"].values()
+                 for number in (p if isinstance(p, list) else [p])}
+        if pages != set(range(2, page_counts[key]+1)):
+            raise ValueError(f"Missing or extra page in {key}")
+        for f in frames:
+            tray = Counter()
+            for slot in guide["steps"][index]["parts"].split():
+                element, n = slot.split(":")
+                tray[element] += int(n)
+            expected = Counter(f"{Path(parts[i].split()[14]).stem}-{parts[i].split()[1]}"
+                               for i in f.step["refs"])
+            if tray != expected:
+                raise ValueError(f"Check tray {index + 1}")
+            index += 1
+        print(f"{key}: {len(frames)} steps, {len(parts)} pieces")
+    sensors = itertools.product([None, "touch"], [None, "color-down", "color-front"],
+                                [None, "ultrasonic"])
+    variants = [tuple(k for k in v if k) for v in sensors] + [("medium",)]
+    for variant, gyro, target in itertools.product(variants, ((), ("gyro",)), ((), ("cuboid",))):
+        choices = (HERE.name,) + variant + gyro + target
+        total = sum((counts[k] for k in choices), Counter())
+        missing = short(total, [("45544", 1)])
+        if missing:
+            raise ValueError(f"{choices} exceeds 45544 by {missing}")
+    print(f"45544 covers all {4*len(variants)} selections including the separate target.")
+
+
+def section(draw, detail, parts):
+    """Project the installed shaft over a side view of its actual supports."""
+    import numpy as np
+    from PIL import Image, ImageFilter
+    name, colour, matrix = parts[detail["axle"]]
+    axis = matrix[:3, 0]
+    eye = (0, 0, 1) if abs(axis[2]) < .5 else (1, 0, 0)
+    up = (0, -1, 0)
+    support = [(*parts[key], False) for key in detail["parts"]]
+    shaft = [(name, colour, matrix, True)]
+    w, h = detail["size"]
+    lo, hi = draw.frame(shaft, eye)
+    centre = (lo + hi) / 2
+    scale = min((w - 106)/(hi[0] - lo[0]), (h - 80)/(hi[1] - lo[1]), 4.3)
+    box = (*list(centre - np.array([w,h])/(2*scale)), scale)
+    def raster(items):
+        data, mask = draw.raster(items, eye, w, h, box, 2, up)
+        return Image.fromarray(data.astype("uint8")), Image.fromarray(mask.astype("uint8") * 255)
+    image, _ = raster(support)
+    layer, mask = raster(shaft)
+    image.paste(layer, mask=mask.resize((w,h), Image.Resampling.LANCZOS))
+    inner = np.asarray(mask.filter(ImageFilter.MinFilter(11)))
+    edge = Image.fromarray(np.asarray(mask) - inner).resize((w,h), Image.Resampling.LANCZOS)
+    image.paste((57,69,78), (0,0,w,h), edge)
+    return image
+
+
+def connections_view(draw, dest, n, old, pulls, frame, spec, opts):
+    """Moulded pins and assemblies with several collinear but unrelated holes."""
+    import numpy as np
+    import socket_marks
+    import pull
+    import assembly
+    from sight import Sight, plan, tips
+    step = frame.step
+    ids = list(frame.before)
+    new, moves = [], []
+    for (group, offset), (refs, _) in zip(pulls, frame.pull, strict=True):
+        if any(offset):
+            moves.append((list(range(len(ids), len(ids)+len(group))), offset))
+        ids.extend(refs)
+        new.extend((*item, np.asarray(offset, float)) for item in group)
+    items = old + [(p, c, m) for p, c, m, _ in new]
+    rows = [[p, c, m[:3, 3], m[:3, :3]] for p, c, m in items]
+    shifts = np.zeros((len(items), 3))
+    for indices, offset in moves:
+        shifts[indices] = offset
+    _, arrows = pull.pull(assembly.lib, rows, moves)
+    if spec.get("manual"):
+        # Aim at the mating faces only. Pulling two complete units apart can
+        # align other pins by chance, for instance the blue pins under the lid.
+        arrows = []
+    rings = draw.marks(rows, shifts)
+    for receiver, point, normal in spec.get("mouths", []):
+        i = ids.index(receiver)
+        centre = np.array(point)
+        target = next((ends for ends in assembly.lib.holes(rows[i][0]+".dat")
+                       if np.linalg.norm(assembly.placed(np.array(ends), items[i][2]).mean(0)-centre) < 1), None)
+        if target is None:
+            raise ValueError(f"Step {n}, no receiving hole at {point}")
+        socket = socket_marks.Socket(i, rows[i][0], tuple(point), None)
+        rings.append((centre + 10*np.array(normal), normal, socket))
+    meshes = [assembly.placed(draw.coloured(p+".dat")[0], m) + d
+              for (p, c, m), d in zip(items, shifts)]
+    whole = step.get("whole")
+    ends = tips(pull.joints(assembly.lib, rows), shifts, range(len(ids) if whole else len(old)))
+    sight = Sight(meshes, [] if whole else range(len(old), len(ids)), rings, tips=ends)
+    eye, _, hidden = plan(sight, step["eye"], turn=True)
+    if hidden or any(sight.look(eye)):
+        raise ValueError(f"Step {n}, check the connection angle: {sight.look(eye)}")
+    return draw.step(dest, n, old, new, eye, arrows=arrows+step.get("arrows", []), rings=rings, **opts)
+
+
+def compare_rims(draw, rim):
+    """Show the outer and inner faces at the same angle."""
+    from PIL import Image
+    import assembly
+    name, colour, mat = rim
+    s = 1 if mat[0,3] > 0 else -1
+    other = mat @ assembly.rotation(180, "y", (0, 0, 0))
+    panel = Image.new("RGB", (574, 242), "white")
+    for i, transform in enumerate((mat, other)):
+        face = draw.straight([(name, colour, transform, True)], (s, -.26, .55), 245, 242)
+        panel.paste(face, (40+i*287, 0))
+        draw.tick(panel, not i, (8+i*287, 8))
+    return panel
+
+
+def render(groups, rows, output, selection, cover):
+    from PIL import Image, ImageDraw
+    from connections import reference
+    import numpy as np
+    import draw
+    parts = {}
+    for i, line in rows.items():
+        fields = line.split()
+        name, mat = reference(fields)
+        parts[i] = (name[:-4], int(fields[1]), mat)
+    def cables(plan, routes):
+        routes_by_name = {**groups[0][1]["routes"], **plan.get("routes", {})}
+        return [(routes_by_name[n]["points"], routes_by_name[n]["colour"]) for n in routes]
+    def save(image, filename):
+        image.save(output / filename, quality=91, method=4)
+    with TemporaryDirectory(dir=output) as tmp:
+        dest = Path(tmp) / "step.png"
+        if cover:
+            plan = groups[0][1]
+            spec = plan["cover"]
+            items = [(*parts[i], np.zeros(3)) for i in spec["refs"]]
+            save(draw.step(dest, None, [], items, spec["eye"], boxparts=[],
+                           cables=cables(plan, spec.get("routes", []))), "cover.webp")
+        n = 0
+        for key, plan, _, frames in groups:
+            for f in frames:
+                n += 1
+                if n not in selection:
+                    continue
+                step = f.step
+                old = [parts[i] for i in f.before]
+                pulls = [([parts[i] for i in ids], offset) for ids, offset in f.pull]
+                opts = dict(boxparts=[parts[i][:2] for i in step["refs"]],
+                            cables=cables(plan, (["B","C"] if step["id"].endswith("-ready") and key != HERE.name and key != "cuboid" else []) + step.get("routes", [])), tags=step.get("tags", []))
+                spec = plan.get("illustrations", {}).get(step["id"], {})
+                if spec.get("manual") or spec.get("mouths") or spec.get("wide"):
+                    page = connections_view(draw, dest, n, old, pulls, f, spec, opts)
+                elif pulls:
+                    page = draw.auto(dest, n, old, pulls, step["eye"], hand=step.get("arrows", []),
+                                     whole=step.get("whole", False), view=not step.get("alone", False),
+                                     halves=step.get("halves", False), **opts)
+                else:
+                    page = draw.step(dest, n, old, [], step["eye"], **opts)
+                if detail := step.get("detail") or spec.get("mountedDepth"):
+                    if "rim" in detail:
+                        inset = compare_rims(draw, parts[detail["rim"]])
+                        inset.thumbnail(detail["size"], Image.Resampling.LANCZOS)
+                    else:
+                        inset = section(draw, detail, parts)
+                    x = page.width - inset.width - 20 - detail.get("rightMargin", 0)
+                    y = 20
+                    page.paste(inset, (x,y))
+                    ImageDraw.Draw(page).rounded_rectangle((x-4,y-4,x+inset.width+4,y+inset.height+4),
+                                                           12, outline=(120,200,165), width=4)
+                save(page, f"{n}.webp")
+                print(n, step["id"], *draw.REPORT.get(n, ()), flush=True)
+
+
+def bill(groups):
+    """Recount raw placements by design, colour and chapter."""
+    from zipfile import ZipFile
+    from lengths import length
+    from count_guide import D
+    columns = []
+    for key, _, rows, _ in groups:
+        column = Counter((Path(row.split()[14]).stem, int(row.split()[1]))
+                         for row in rows.values())
+        if key == "color-front":
+            if column != columns[-1]:
+                raise ValueError("The colour sensor mountings must use the same four pieces")
+            continue
+        columns.append(column)
+    labels = ["Base", "Colour sensor", "Touch", "Gyro", "Ultrasonic", "Lift", "Cuboid"]
+    text = ["# Parts for Robot Educator", "",
+            "Use the Base column and add each chosen module once. The colour sensor column covers either "
+            "position of the same sensor. Use the lift with a bare base or with the rear "
+            "gyro. The cuboid can accompany any build.", "",
+            "The final column gives the quantity in one 45544 set by shape across all colours. "
+            "Design numbers and colours follow [LDraw](../../../../../ldraw/AUTHORS.md). "
+            "Length matches the blue number in the parts box.", "",
+            "| Part | Colour | Description | Length | " + " | ".join(labels) + " | Set |",
+            "| --- | ---: | --- | ---: |" + " ---: |"*(len(labels)+1)]
+    with ZipFile(ROOT / "ldraw/used-parts.zip") as lib:
+        for part, colour in sorted(set().union(*columns)):
+            line = lib.read(f"ldraw/parts/{part}.dat").decode().splitlines()[0]
+            title = " ".join(line[2:].strip().split())
+            qty = " | ".join(str(c[part, colour] or "·") for c in columns)
+            stock = D["sets"]["45544"][norm(part)]
+            text.append(f"| {part} | {colour} | {title} | {length(line) or '·'} | {qty} | {stock} |")
+    totals = " | ".join(str(sum(c.values())) for c in columns)
+    text += [f"| **Total** | | | | {totals} | |", "",
+             "Use two 35 cm cables for the base. Add a 50 cm cable for the gyro "
+             "and one 25 cm cable for each other mounted device. The four-sensor "
+             "build uses all six leads. Cables are separate from the piece totals.", "",
+             "[Building guide](BUILD.md) · [Source and drawing credits](CREDITS.md)", ""]
+    return "\n".join(text)
+
+
+def pages(groups, guide):
+    """Share the reader artwork with the English CAD pages."""
+    import os
+    profile = json.loads((SAVED.parent / "profile.json").read_text())
+    if set(profile["modules"]) != set(guide["modules"]):
+        raise ValueError("A module does not match the LEGO source list")
+    yield HERE / "PARTS.md", bill(groups)
+    number = 0
+    for key, plan, rows, frames in groups:
+        base = key == HERE.name
+        book = HERE if base else HERE / key
+        title = guide["name"] if base else plan["reader"]["title"][0]
+        root = os.path.relpath(ROOT, book).replace(os.sep, "/")
+        images = f"{root}/robots/{HERE.name}/guide"
+        url = profile["url"] if base else profile["modules"][key]
+        if url not in (book / "model.ldr").read_text():
+            raise ValueError(f"Check the LEGO manual URL for {key}")
+        source = f"[LEGO Education]({url})"
+        text = [f"# {title}", "", f"{len(rows)} pieces · {len(frames)} steps · "
+                f"[LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)", ""]
+        if base:
+            text.extend([f"![Robot Educator]({images}/cover.webp)", ""])
+            text.extend([item[0] + "\n" for item in guide["use"]])
+            text.extend(["The piece counts include the rechargeable battery and exclude cables. "
+                         "Use two 35 cm leads for the drive. Keep the loose loops above the tyres.", "",
+                         "## Modules", "",
+                         "| Build | Extra pieces | Connection |",
+                         "| --- | ---: | --- |"])
+            for option, part_plan, part_rows, _ in groups[1:]:
+                lead = next((route for name, route in part_plan.get("routes", {}).items()
+                             if name != "start"), None)
+                wire = f"{lead['port']} · {lead['mm']//10} cm" if lead else "Separate target"
+                text.append(f"| [{part_plan['reader']['title'][0]}]({option}/BUILD.md) "
+                            f"| {len(part_rows)} | {wire} |")
+            text += ["", "The base with four sensors takes 116 pieces. The lift configuration "
+                     "takes 129 pieces, or 141 with the gyro. Add 34 for the cuboid.",
+                     "", "Use 56 mm as the wheel diameter and 120 mm as the distance between tyre centres. "
+                     "Left drive uses B and right drive uses C.", "",
+                     "[Parts by module](PARTS.md) · [Rebuild and check the drawings](README.md)", ""]
+        else:
+            text.extend(["[Return to the driving base](../BUILD.md)", ""])
+            if key != "cuboid":
+                text.extend(["Start with the wired base. The drawings show this module on its own "
+                             "until the mounting step. Other accessories are omitted for clarity.", ""])
+        text.extend([f"Original design by {source}. Redrawn by Brick Studio with parts from "
+                     f"[LDraw.org]({root}/ldraw/AUTHORS.md).", "", "## Assembly", ""])
+        for frame in frames:
+            number += 1
+            step = frame.step
+            pages = plan["sourcePages"][step["id"]]
+            if isinstance(pages, int):
+                pages = [pages]
+            links = " · ".join(f"[PDF page {page}]({url}#page={page})" for page in pages)
+            text.extend([f"### {number} · {links}", ""])
+            text.extend(f"{i}. {line}" for i, line in enumerate(step["text"][0], 1))
+            text.extend(["", f"![{title} step {number}]({images}/{number}.webp)", ""])
+        credits = [f"# {title}", "", "Author: Brick Studio", "",
+                   f"Original design and manual by {source} for Education Core Set 45544. "
+                   "The original publication and design retain their own terms.", "",
+                   "Redrawn by Brick Studio from independent LDraw placements. "
+                   "The instructions divide several assemblies into smaller steps, "
+                   "with new views, piece boxes, cable routes and captions. "
+                   f"See the [source pages](BUILD.md) and [editable plan](plan.json).", "",
+                   f"Original drawings by Brick Studio are licensed under [CC BY-SA 4.0]({guide['license']}). "
+                   f"Parts from LDraw.org under CC BY 2.0 and 4.0. See [individual authors "
+                   f"and licences]({root}/ldraw/AUTHORS.md) and [drawing terms]({root}/DRAWINGS.md).", "",
+                   f"LEGO PDF SHA-256 · `{plan['pdfSha256']}`", ""]
+        yield book / "BUILD.md", "\n".join(text)
+        yield book / "CREDITS.md", "\n".join(credits)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--output", type=Path, default=ROOT / "build" / HERE.name)
+    ap.add_argument("--check", action="store_true")
+    ap.add_argument("--images", action="store_true")
+    ap.add_argument("--only")
+    ap.add_argument("--books", action="store_true", help="Update PARTS.md and the build pages and credits beside each plan")
+    ap.add_argument("--snapshot", help="Export the assembled view of a step ID to the output folder")
+    args = ap.parse_args()
+    groups, guide, rows = builds()
+    check_inventory(groups, guide)
+    for book, content in pages(groups, guide):
+        if args.books:
+            book.write_text(content)
+        if args.check and book.read_text() != content:
+            raise ValueError(f"Outdated build page {book}")
+    if args.snapshot:
+        frame = next((f for _, _, _, frames in groups for f in frames
+                      if f.step["id"] == args.snapshot), None)
+        if not frame:
+            raise ValueError(f"Unknown step {args.snapshot}")
+        args.output.mkdir(parents=True, exist_ok=True)
+        path = args.output / f"{args.snapshot}.ldr"
+        labels = ["0 Author: Brick Studio", "0 // Original design by LEGO Education, see CREDITS.md"]
+        path.write_text("\n".join(step_plan.assembly_lines(frame, rows, labels))+"\n")
+        return
+    if args.check:
+        expected = {"cover.webp"} | {f"{k+1}.webp" for k in range(len(guide["steps"]))}
+        actual = {p.name for p in SAVED.glob("*.webp") if p.stat().st_size}
+        if actual != expected:
+            raise ValueError(f"Check numbered pictures: {sorted(expected ^ actual)}")
+        if json.loads((SAVED / "model.json").read_text()) != guide:
+            raise ValueError("The saved reader does not match the plans")
+    if not args.check or args.images or args.only:
+        args.output.mkdir(parents=True, exist_ok=True)
+    if not args.check and not args.only:
+        (args.output / "model.json").write_text(json.dumps(guide, ensure_ascii=False, indent=2)+"\n")
+    if args.images or args.only:
+        ids = [s["id"] for _, plan, _, _ in groups for s in plan["steps"]]
+        selection = select_steps(args.only, len(ids), {v:k+1 for k,v in enumerate(ids)}) if args.only else range(1,len(ids)+1)
+        render(groups, rows, args.output, selection, not args.only)
+
+
+if __name__ == "__main__":
+    main()
