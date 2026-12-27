@@ -67,6 +67,13 @@ on the chassis centerline. The lesson checks the bumper and range before each of
 150 ms forward moves. It brakes and stops on touch, a range of 200 mm or
 less, no echo (2550 mm), or when all five moves have been used.
 
+Before driving, compare the connected device types with the chosen profile
+using `Rover.profile.mismatches(connected)`, where `connected` maps physical
+socket names to EV3 device type numbers. Check for two large drive motors
+and a medium tool motor if fitted. The runtime can detect a missing motor
+or a mixed drive pair, but accepts two matching medium motors for the drive.
+It also accepts a large motor on a tool output. Check left and right by hand.
+
 Pass named socket assignments at setup. For example, this Endeavour uses D
 and B for the drive, touch on 2 and range on 1. Use `None` for an optional role
 you want to omit from the configuration.
