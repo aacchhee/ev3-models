@@ -194,5 +194,7 @@ checked: [Checked, Kontroll, Проверка, Geprüft]
 
 modelDirectory: ["Model files", "Modellfiler", "Файлы модели", "Modelldateien"]
 
+colourLeft: ["Left colour sensor", "Venstre fargesensor", "Левый датчик цвета", "Linker Farbsensor"]
+colourRight: ["Right colour sensor", "Høyre fargesensor", "Правый датчик цвета", "Rechter Farbsensor"]
 wireLeft: ["Left motor", "Venstre motor", "Левый мотор", "Linker Motor"]
 wireRight: ["Right motor", "Høyre motor", "Правый мотор", "Rechter Motor"]

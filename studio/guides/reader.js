@@ -1000,7 +1000,9 @@ function show() {
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
-    const name=t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
+    const pair=(version==='discovery-dual' || version==='droidbot-2') && p.ports[port]==='color';
+    const name=pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
+      t(side<0 ? p.ports[port] : side===0 ? 'wireLeft' : 'wireRight');
     const number=p.optionalParts[port];
     const device=number==='53787'?partCards[number].name[locale]:name;
     box.append(pin,number ? partLine('span',device+' '+number+' · '+t('optional')) : node('span',name));
