@@ -446,7 +446,7 @@ endeavour:
         - plate: endeavour-step-01
           tray: 64179-71:1 2780-0:2
           hint: fromFront mirrored added rings
-          text: ["Lay the grey 5 by 7 frame flat.\nPush a black pin into each front corner from below.\nThese pins mark the front. Left and right are the robot's own sides: in a drawing from the front they are swapped.", "Legg den grå rammen på 5 x 7 hull flatt.\nSkyv en svart pinne inn i hvert hjørne foran, nedenfra.\nPinnene viser hva som er foran. Venstre og høyre er robotens egne sider: På en tegning forfra er de byttet om.", "Положите серую раму 5 на 7 плашмя.\nВставьте снизу по чёрному штифту в каждый передний угол.\nШтифты отмечают перёд. Лево и право указаны для самого робота: на рисунке спереди они меняются местами.", "Lege den grauen Rahmen mit 5 x 7 Löchern flach hin.\nStecke von unten einen schwarzen Stift in jede vordere Ecke.\nDie Stifte zeigen, wo vorne ist. Links und rechts sind die Seiten des Roboters: In einer Zeichnung von vorne sind sie vertauscht."]
+          text: ["Lay the grey 5 × 7 frame flat.\nInsert black pins from below in the two front corners.\nUse the robot’s own left and right throughout.", "Legg den grå rammen på 5 × 7 hull flatt.\nSett svarte pinner nedenfra i de to fremre hjørnene.\nBruk alltid robotens egen venstre og høyre side.", "Положите серую раму 5 × 7 плашмя.\nВставьте снизу чёрные штифты в два передних угла.\nЛевая и правая стороны указаны по ходу робота.", "Lege den grauen 5 × 7-Rahmen flach hin.\nStecke schwarze Stifte von unten in die beiden vorderen Ecken.\nLinks und rechts gelten immer in Fahrtrichtung."]
         - plate: endeavour-step-02
           tray: 43093-1:2
           hint: fromFront
@@ -472,7 +472,7 @@ endeavour:
         - plate: endeavour-step-08
           tray: 32526-71:1
           hint: fromFront
-          text: ["Slide the second L beam in from the front, close beside the first one.\nThen press it sideways onto the three free pins.\nIf your fingers do not fit, press with a spare beam.", "Skyv den andre L-bjelken inn forfra, tett inntil den første.\nTrykk den så sidelengs på de tre ledige pinnene.\nFår du ikke plass til fingrene, kan du trykke med en løs bjelke.", "Вдвиньте вторую Г-образную балку спереди, вплотную к первой.\nЗатем прижмите её вбок, на три свободных штифта.\nЕсли пальцы не проходят, нажмите свободной балкой.", "Schiebe den zweiten L-Balken von vorne dicht neben den ersten.\nDrücke ihn dann seitlich auf die drei freien Stifte.\nWenn deine Finger nicht hineinpassen, drücke mit einem losen Balken."]
+          text: ["Slide the second L beam straight in from the front, beside the first.\nPress it sideways onto the three pins.\nUse a spare beam to push if needed.", "Skyv den andre L-bjelken rett inn forfra ved siden av den første.\nTrykk den sidelengs på de tre pinnene.\nBruk en løs bjelke til å skyve med om nødvendig.", "Задвиньте вторую Г-образную балку спереди рядом с первой.\nСдвиньте её вбок на три штифта.\nПри необходимости надавите запасной балкой.", "Schiebe den zweiten L-Balken von vorn direkt neben den ersten.\nDrücke ihn seitlich auf die drei Stifte.\nNimm bei Bedarf einen losen Balken zu Hilfe."]
         - plate: endeavour-step-09
           tray: 95650-15:1
           hint: fromFront
@@ -480,17 +480,17 @@ endeavour:
         - plate: endeavour-step-10
           tray: 6558-1:1
           hint: fromFront mirrored
-          text: ["From the left, push a long blue pin through the lowest hole and into the sensor.\nThe long end goes in first, until the collar stops it.", "Skyv en lang blå pinne inn fra venstre, gjennom det nederste hullet og inn i sensoren.\nDen lange enden går inn først, til kragen stopper den.", "Слева вставьте длинный синий штифт через нижнее отверстие в датчик.\nДлинный конец входит первым, до упора буртика.", "Stecke von links einen langen blauen Stift durch das unterste Loch in den Sensor.\nDas lange Ende geht zuerst hinein, bis der Kragen anstößt."]
+          text: ["From the left, insert a long blue pin into the lowest hole, long end first.\nStop at the collar with one stud still outside.", "Sett en lang blå pinne fra venstre inn i det nederste hullet med den lange enden først.\nStopp ved kragen slik at én tapp stikker ut.", "Слева вставьте длинный синий штифт в нижнее отверстие длинным концом вперёд.\nОстановитесь у буртика, оставив снаружи одно деление.", "Stecke von links einen langen blauen Stift mit dem langen Ende zuerst ins unterste Loch.\nSchiebe ihn bis zum Bund hinein, sodass eine Noppe herausragt."]
         - plate: endeavour-step-11
           tray: 4519-71:1
           hint: fromFront
-          text: ["Push the grey axle that is 3 holes long through the hole above.\nIt goes through both L beams and the sensor.", "Skyv den grå akslingen med lengde 3 gjennom hullet over.\nDen går gjennom begge L-bjelkene og sensoren.", "Проденьте серую ось длиной 3 через отверстие выше.\nОна проходит через обе балки и датчик.", "Schiebe die graue 3er-Achse durch das Loch darüber.\nSie geht durch beide L-Balken und den Sensor."]
+          text: ["Push the grey 3-stud axle through the hole above the pin.\nCentre it so both ends sit flush with the L beams.", "Skyv den grå 3-akslingen gjennom hullet over pinnen.\nSentrer den slik at begge endene flukter med L-bjelkene.", "Проденьте серую ось длиной 3 в отверстие над штифтом.\nВыровняйте концы оси заподлицо с Г-образными балками.", "Schiebe die graue 3er-Achse durch das Loch über dem Stift.\nRichte beide Enden bündig mit den L-Balken aus."]
     - title: ["Drive motors", "Drivmotorer", "Ведущие моторы", "Antriebsmotoren"]
       steps:
         - plate: endeavour-step-12
           tray: 95658-15:1 6558-1:2
           hint: fromFront mirrored
-          text: ["Hold a large motor against the right side of the frame, with the red hub at the front.\nPush two long blue pins through the block on top of the motor, long end first.\nThey go into the second and third side holes of the frame, counted from the front.", "Hold en stor motor inntil høyre side av rammen, med det røde navet foran.\nSkyv to lange blå pinner gjennom blokken oppå motoren, med den lange enden først.\nDe går inn i det andre og tredje sidehullet i rammen, regnet forfra.", "Приложите большой мотор к правой стороне рамы красной ступицей вперёд.\nВставьте два длинных синих штифта длинным концом через блок сверху на моторе.\nОни входят во второе и третье боковые отверстия рамы, считая спереди.", "Halte einen großen Motor an die rechte Seite des Rahmens, die rote Nabe vorne.\nStecke zwei lange blaue Stifte mit dem langen Ende voran durch den Block oben am Motor.\nSie gehen in das zweite und dritte seitliche Loch des Rahmens, von vorne gezählt."]
+          text: ["Hold the right motor against the frame, red hub forward.\nInsert two blue pins through its top block, long ends first.\nUse side holes 2 and 3 from the front.", "Hold høyre motor mot rammen med det røde navet foran.\nSkyv to blå pinner gjennom toppfestet med den lange enden først.\nBruk sidehull 2 og 3 forfra.", "Прижмите правый мотор к раме красной ступицей вперёд.\nВставьте два синих штифта в верхнее крепление длинными концами вперёд.\nИспользуйте боковые отверстия 2 и 3 спереди.", "Halte den rechten Motor mit der roten Nabe nach vorn an den Rahmen.\nStecke zwei blaue Stifte mit dem langen Ende zuerst durch den oberen Block.\nNimm die Seitenlöcher 2 und 3 von vorn."]
         - plate: endeavour-step-13
           tray: 6558-1:2
           hint: fromFront mirrored
@@ -502,7 +502,7 @@ endeavour:
         - plate: endeavour-step-15
           tray: 64178-71:1
           hint: fromBehind
-          text: ["Look at the model from below.\nLay the large grey frame across the back.\nEach inner crossbar goes between the two ears under a motor. Hold the frame there until the next step.", "Se på modellen nedenfra.\nLegg den store grå rammen på tvers bak.\nHvert tverrstykke inne i rammen går inn mellom de to ørene under en motor. Hold rammen der til neste trinn.", "Посмотрите на модель снизу.\nПоложите большую серую раму поперёк сзади.\nКаждая внутренняя перекладина входит между двумя проушинами под мотором. Придерживайте раму до следующего шага.", "Sieh dir das Modell von unten an.\nLege den großen grauen Rahmen hinten quer an.\nJede innere Querstrebe passt zwischen die zwei Laschen unter einem Motor. Halte den Rahmen bis zum nächsten Schritt fest."]
+          text: ["Look from underneath.\nPlace the big frame across the back, its inner bars between the motor tabs.\nHold it for the next step.", "Se nedenfra.\nLegg den store rammen på tvers bak med tverrstengene mellom motorfestene.\nHold den til neste trinn.", "Посмотрите снизу.\nПоставьте большую раму поперёк сзади, перекладинами между проушинами моторов.\nПридерживайте её до следующего шага.", "Schau von unten.\nLege den großen Rahmen hinten quer mit den inneren Streben zwischen die Motorlaschen.\nHalte ihn bis zum nächsten Schritt fest."]
         - plate: endeavour-step-16
           tray: 32054-4:4
           hint: fromLeft secondBehind
@@ -514,161 +514,179 @@ endeavour:
           hint: moduleView
           text: ["Push two black pins into a grey 11-hole beam.\nUse the third and fifth holes from one end. This end will be the front.", "Skyv to svarte pinner inn i en grå bjelke med 11 hull.\nBruk det tredje og femte hullet fra den ene enden. Denne enden blir foran.", "Вставьте два чёрных штифта в серую балку на 11 отверстий.\nИспользуйте третье и пятое отверстия от одного конца. Этот конец будет передним.", "Stecke zwei schwarze Stifte in einen grauen Balken mit 11 Löchern.\nNimm das dritte und fünfte Loch von einem Ende aus. Dieses Ende kommt nach vorne."]
         - plate: endeavour-step-18
-          tray: 95648-15:1 32062-4:1
-          hint: moduleView
-          text: ["Seen from the other side.\nPush a short red axle into the red button of the touch sensor.\nPress the sensor onto the two pins, with the button to the front.", "Sett fra den andre siden.\nSkyv en kort rød aksling inn i den røde knappen på trykksensoren.\nTrykk sensoren på de to pinnene, med knappen framover.", "Вид с другой стороны.\nВставьте короткую красную ось в красную кнопку датчика касания.\nНаденьте датчик на два штифта кнопкой вперёд.", "Von der anderen Seite gesehen.\nStecke eine kurze rote Achse in die rote Taste des Berührungssensors.\nDrücke den Sensor auf die beiden Stifte, mit der Taste nach vorne."]
+          tray: 95648-15:1
+          hint: moduleView secondFront
+          text: ["Turn the beam around.\nPress the touch sensor onto the pins, button forward.", "Snu bjelken.\nTrykk trykksensoren på pinnene med knappen fremover.", "Разверните балку.\nНаденьте датчик касания на штифты кнопкой вперёд.", "Drehe den Balken um.\nDrücke den Berührungssensor auf die Stifte, mit dem Knopf nach vorn."]
         - plate: endeavour-step-19
+          tray: 32062-4:1
+          hint: moduleView
+          text: ["Slide the red 2-stud axle halfway into the button.\nPress and release it to check that it springs back.", "Skyv den røde 2-akslingen halvveis inn i knappen.\nTrykk og slipp for å sjekke at knappen spretter ut igjen.", "Вставьте красную ось длиной 2 в кнопку до половины.\nНажмите и отпустите кнопку, проверьте её возврат.", "Schiebe die rote 2er-Achse zur Hälfte in den Knopf.\nDrücke ihn und prüfe, ob er zurückfedert."]
+        - plate: endeavour-step-20
           hint: fromFront mirrored
           text: ["Turn the robot the right way up.\nPress this unit onto its right side, with the sensor on the inside.\nThe blue pins go into the first and third holes of the beam, counted from the back.", "Snu roboten riktig vei.\nTrykk denne delen fast på høyre side, med sensoren på innsiden.\nDe blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra.", "Переверните робота в обычное положение.\nПрикрепите этот узел справа, датчиком внутрь.\nСиние штифты входят в первое и третье отверстия балки, считая сзади.", "Stelle den Roboter richtig herum hin.\nDrücke diese Gruppe an seine rechte Seite, mit dem Sensor nach innen.\nDie blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt."]
-        - plate: endeavour-step-20
+        - plate: endeavour-step-21
           tray: 32525-71:1 2780-0:2
           hint: moduleView
           text: ["Push two black pins into the second 11-hole beam.\nAgain use the third and fifth holes from the front end.", "Skyv to svarte pinner inn i den andre bjelken med 11 hull.\nBruk det tredje og femte hullet fra enden foran her også.", "Вставьте два чёрных штифта во вторую балку на 11 отверстий.\nСнова используйте третье и пятое отверстия от переднего конца.", "Stecke zwei schwarze Stifte in den zweiten Balken mit 11 Löchern.\nNimm wieder das dritte und fünfte Loch vom vorderen Ende aus."]
-        - plate: endeavour-step-21
+        - plate: endeavour-step-22
           tray: 95652-15:1
           hint: moduleView
-          text: ["Seen from the other side.\nPress the ultrasonic sensor onto the two pins.\nIts round eyes look to the front.", "Sett fra den andre siden.\nTrykk ultralydsensoren på de to pinnene.\nDe runde øynene ser framover.", "Вид с другой стороны.\nНаденьте ультразвуковой датчик на два штифта.\nКруглые глаза смотрят вперёд.", "Von der anderen Seite gesehen.\nDrücke den Ultraschallsensor auf die beiden Stifte.\nSeine runden Augen schauen nach vorne."]
-        - plate: endeavour-step-22
+          text: ["Look from below on the other side of the beam.\nPress the ultrasonic sensor onto the pins, eyes forward.", "Se nedenfra på den andre siden av bjelken.\nTrykk ultralydsensoren på pinnene med øynene fremover.", "Посмотрите снизу с другой стороны балки.\nНаденьте ультразвуковой датчик на штифты глазами вперёд.", "Schau von unten auf die andere Seite des Balkens.\nDrücke den Ultraschallsensor mit den Augen nach vorn auf die Stifte."]
+        - plate: endeavour-step-23
           tray: 11145-0:1
           hint: fromFront
           text: ["Plug a 25 cm cable into the colour sensor, from above.\nDo it now, later there is no room for your fingers.", "Sett en kabel på 25 cm i fargesensoren, ovenfra.\nGjør det nå, for senere er det ikke plass til fingrene.", "Вставьте сверху в датчик цвета кабель 25 см.\nСделайте это сейчас, потом пальцы туда не пройдут.", "Stecke von oben ein 25-cm-Kabel in den Farbsensor.\nMach es jetzt, später ist kein Platz mehr für deine Finger."]
-        - plate: endeavour-step-23
+        - plate: endeavour-step-24
           hint: fromFront mirrored
           text: ["Press the unit with the ultrasonic sensor onto the left side, with the sensor on the inside.\nThe blue pins go into the first and third holes of the beam, counted from the back.", "Trykk delen med ultralydsensoren fast på venstre side, med sensoren på innsiden.\nDe blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra.", "Прикрепите узел с ультразвуковым датчиком слева, датчиком внутрь.\nСиние штифты входят в первое и третье отверстия балки, считая сзади.", "Drücke die Gruppe mit dem Ultraschallsensor an die linke Seite, mit dem Sensor nach innen.\nDie blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt."]
     - title: ["Ball caster and wheels", "Kulehjul og drivhjul", "Шаровая опора и колёса", "Kugelrolle und Räder"]
       steps:
-        - plate: endeavour-step-24
+        - plate: endeavour-step-25
           tray: 32316-71:1 2780-0:2 6558-1:2
           hint: moduleView
           text: ["Push a black pin into each end hole of a grey 5-hole beam.\nFrom the other side, push two long blue pins into the second and fourth holes, short end first.", "Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull.\nSkyv to lange blå pinner inn i det andre og fjerde hullet fra motsatt side, med den korte enden først.", "Вставьте по чёрному штифту в крайние отверстия серой балки на 5 отверстий.\nС другой стороны вставьте два длинных синих штифта коротким концом во второе и четвёртое отверстия.", "Stecke in jedes Endloch eines grauen Balkens mit 5 Löchern einen schwarzen Stift.\nStecke von der anderen Seite zwei lange blaue Stifte mit dem kurzen Ende voran in das zweite und vierte Loch."]
-        - plate: endeavour-step-25
-          hint: fromBehind
-          text: ["At the back of the robot, press the two black pins into the lower frame.\nThey go into the holes on either side of the middle hole.", "Trykk de to svarte pinnene inn i den nedre rammen, bak på roboten.\nDe går inn i hullene på hver side av hullet i midten.", "Сзади робота вставьте два чёрных штифта в нижнюю раму.\nОни входят в отверстия по обе стороны от среднего.", "Drücke hinten am Roboter die zwei schwarzen Stifte in den unteren Rahmen.\nSie gehen in die Löcher links und rechts vom mittleren Loch."]
         - plate: endeavour-step-26
-          tray: 92911-72:1 32523-0:1
-          hint: fromBehind
-          text: ["Push the dark grey ball socket onto the blue pins, with the opening down.\nLock it with the black 3-hole beam.", "Skyv den mørkegrå kuleholderen på de blå pinnene, med åpningen ned.\nLås den med den svarte bjelken med 3 hull.", "Наденьте тёмно-серое гнездо для шарика на синие штифты, отверстием вниз.\nЗакрепите его чёрной балкой на 3 отверстия.", "Schiebe die dunkelgraue Kugelfassung auf die blauen Stifte, mit der Öffnung nach unten.\nSichere sie mit dem schwarzen Balken mit 3 Löchern."]
+          hint: fromBehind secondBehind
+          text: ["At the back of the robot, press the two black pins into the lower frame.\nThey go into the holes on either side of the middle hole.", "Trykk de to svarte pinnene inn i den nedre rammen, bak på roboten.\nDe går inn i hullene på hver side av hullet i midten.", "Сзади робота вставьте два чёрных штифта в нижнюю раму.\nОни входят в отверстия по обе стороны от среднего.", "Drücke hinten am Roboter die zwei schwarzen Stifte in den unteren Rahmen.\nSie gehen in die Löcher links und rechts vom mittleren Loch."]
         - plate: endeavour-step-27
+          tray: 92911-72:1
+          hint: fromBehind
+          text: ["Press the dark grey socket onto the two blue pins.\nThe opening faces down.", "Trykk den mørkegrå holderen på de to blå pinnene.\nÅpningen vender ned.", "Наденьте тёмно-серое гнездо на два синих штифта.\nОтверстие направьте вниз.", "Drücke die dunkelgraue Aufnahme auf die beiden blauen Stifte.\nDie Öffnung zeigt nach unten."]
+        - plate: endeavour-step-28
+          tray: 32523-0:1
+          hint: fromBehind
+          text: ["Push the black 3-hole beam onto the two pin ends.", "Trykk den svarte 3-hullsbjelken på de to pinneendene.", "Наденьте чёрную балку на 3 отверстия на концы обоих штифтов.", "Drücke den schwarzen 3er-Balken auf die beiden Stiftenden."]
+        - plate: endeavour-step-29
           tray: 99948-494:1
           hint: fromBehind
           text: ["Press the steel ball into the socket from below until it clicks.", "Trykk stålkulen inn i holderen nedenfra til den klikker på plass.", "Вдавите стальной шарик снизу в гнездо до щелчка.", "Drücke die Stahlkugel von unten in die Fassung, bis sie einrastet."]
-        - plate: endeavour-step-28
+        - plate: endeavour-step-30
           tray: 55013-72:2 6590-71:2
           hint: moduleView
           text: ["Make two axles like this.\nSlide a grey bush onto an axle that is 8 holes long, all the way to the stop.", "Lag to slike akslinger.\nSkyv en grå bøssing inn på en aksling med lengde 8, helt til stopperen.", "Соберите две такие оси.\nНаденьте серую втулку на ось длиной 8 до упора.", "Baue zwei solche Achsen.\nSchiebe eine graue Buchse auf eine 8er-Achse, bis zum Anschlag."]
-        - plate: endeavour-step-29
+        - plate: endeavour-step-31
           tray: 56908-71:2
           hint: moduleView
           text: ["Slide a grey rim onto each axle, up to the bush.\nThe side with the spokes goes first.", "Skyv en grå felg inn på hver aksling, helt til bøssingen.\nSiden med eikene går først.", "Наденьте на каждую ось серый диск, вплотную к втулке.\nСпицы смотрят на втулку.", "Schiebe auf jede Achse eine graue Felge, bis zur Buchse.\nDie Seite mit den Speichen geht zuerst."]
-        - plate: endeavour-step-30
+        - plate: endeavour-step-32
           tray: 6590-71:2
           hint: moduleView
           text: ["Slide a second bush onto each axle, close to the rim.", "Skyv en bøssing til inn på hver aksling, tett inntil felgen.", "Наденьте на каждую ось вторую втулку, вплотную к диску.", "Schiebe auf jede Achse eine zweite Buchse, dicht an die Felge."]
-        - plate: endeavour-step-31
+        - plate: endeavour-step-33
           tray: 41897-0:2
           hint: moduleView
           text: ["Pull a tyre over each rim.\nPress all the way round until it sits evenly.", "Trekk et dekk over hver felg.\nTrykk hele veien rundt til det sitter jevnt.", "Наденьте на каждый диск шину.\nПрижмите её по кругу, чтобы она села ровно.", "Ziehe über jede Felge einen Reifen.\nDrücke ringsum, bis er gleichmäßig sitzt."]
-        - plate: endeavour-step-32
-          hint: fromFront mirrored
+        - plate: endeavour-step-34
+          hint: fromFront mirrored secondFront
           text: ["Push the axle of one wheel into the left red hub.\nHold the motor from the other side while you push.\nStop when the bush touches the hub.", "Skyv akslingen på det ene hjulet inn i det venstre røde navet.\nHold imot på den andre siden av motoren mens du skyver.\nStopp når bøssingen berører navet.", "Вставьте ось одного колеса в левую красную ступицу.\nПридерживайте мотор с другой стороны.\nОстановитесь, когда втулка коснётся ступицы.", "Schiebe die Achse eines Rades in die linke rote Nabe.\nHalte dabei am Motor dagegen.\nHöre auf, wenn die Buchse die Nabe berührt."]
-        - plate: endeavour-step-33
-          hint: fromFront mirrored
-          text: ["Fit the other wheel on the right side in the same way.\nTurn both wheels by hand. They run only 1 mm beside the long beams.\nIf a tyre rubs, push the pins in the long beams fully in. If it still rubs, put a yellow half bush on that axle, between the bush and the motor.", "Sett det andre hjulet på høyre side på samme måte.\nDrei begge hjulene for hånd. De går bare 1 mm fra de lange bjelkene.\nGnisser et dekk, skyver du pinnene i de lange bjelkene helt inn. Hvis det fortsatt gnisser, setter du en gul halvbøssing på akslingen, mellom bøssingen og motoren.", "Так же установите второе колесо справа.\nПроверните оба колеса рукой. Они проходят всего в 1 мм от длинных балок.\nЕсли шина трётся, вставьте штифты в длинных балках до конца. Если она всё ещё трётся, наденьте на её ось жёлтую полувтулку между втулкой и мотором.", "Setze das andere Rad genauso auf der rechten Seite ein.\nDrehe beide Räder von Hand. Sie laufen nur 1 mm neben den langen Balken.\nWenn ein Reifen schleift, drücke die Stifte in den langen Balken ganz hinein. Wenn er immer noch schleift, setze auf seine Achse eine gelbe Halbbuchse zwischen Buchse und Motor."]
+        - plate: endeavour-step-35
+          hint: fromFront mirrored secondFront
+          text: ["Fit the other wheel on the right, bush against hub.\nSpin both wheels by hand to check the 1 mm gap beside each beam.\nIf a tyre rubs, reseat it and press the beam pins fully in.", "Monter det andre hjulet til høyre med hylsen mot navet.\nDrei begge hjulene for hånd og sjekk klaringen på 1 mm ved bjelkene.\nHvis et dekk subber, rett det opp og trykk pinnene helt inn.", "Установите второе колесо справа втулкой к ступице.\nПрокрутите колёса рукой и проверьте зазор 1 мм у балок.\nЕсли шина задевает балку, поправьте шину и вдавите штифты до упора.", "Montiere das andere Rad rechts mit der Buchse an der Nabe.\nDrehe beide Räder von Hand und prüfe den Abstand von 1 mm zu den Balken.\nBei Reibung richte den Reifen aus und drücke die Stifte ganz hinein."]
     - title: ["Brick and cables", "EV3-kloss og kabler", "Блок EV3 и кабели", "EV3-Stein und Kabel"]
       steps:
-        - plate: endeavour-step-34
+        - plate: endeavour-step-36
           tray: 2780-0:2 44809-4:2
           hint: fromBehind
           text: ["At the back of each large motor, find the three holes in a row near the top.\nPush a black pin into the middle one.\nPress a red corner connector onto it, with its upper arm pointing forward.", "Finn de tre hullene på rad øverst bak på hver stor motor.\nSkyv en svart pinne inn i det midterste.\nTrykk en rød vinkelkobling på den, med den øvre armen framover.", "Найдите сзади вверху на каждом большом моторе три отверстия в ряд.\nВ среднее вставьте чёрный штифт.\nНаденьте на него красный угловой соединитель верхним плечом вперёд.", "Suche hinten oben an jedem großen Motor die drei Löcher in einer Reihe.\nStecke einen schwarzen Stift in das mittlere.\nDrücke einen roten Winkelverbinder darauf, den oberen Arm nach vorne."]
-        - plate: endeavour-step-35
+        - plate: endeavour-step-37
           tray: 2780-0:2
           hint: fromBehind
           text: ["Push a black pin into the top of each red connector.", "Skyv en svart pinne ned i toppen av hver rød kobling.", "Вставьте сверху в каждый красный соединитель чёрный штифт.", "Stecke oben in jeden roten Verbinder einen schwarzen Stift."]
-        - plate: endeavour-step-36
+        - plate: endeavour-step-38
           tray: 11145-0:2
           hint: fromBehind
-          text: ["Plug a 25 cm cable into the touch sensor and one into the ultrasonic sensor.\nLead these two and the cable of the colour sensor to the back, down between the motors.", "Sett en kabel på 25 cm i trykksensoren og en i ultralydsensoren.\nFør disse to og kabelen til fargesensoren bakover, ned mellom motorene.", "Подключите по кабелю 25 см к датчику касания и к ультразвуковому датчику.\nПроведите их и кабель датчика цвета назад, между моторами.", "Stecke je ein 25-cm-Kabel in den Berührungssensor und in den Ultraschallsensor.\nFühre diese beiden und das Kabel des Farbsensors zwischen den Motoren nach hinten."]
-        - plate: endeavour-step-37
+          text: ["Plug a 25 cm lead into each front sensor.\nRun both leads and the colour lead back between the motors.\nKeep them clear of the two upright pins.", "Koble en kabel på 25 cm til hver av de fremre sensorene.\nFør begge og fargesensorkabelen bakover mellom motorene.\nHold dem unna de to loddrette pinnene.", "Подключите к каждому переднему датчику кабель 25 см.\nПроведите их и кабель датчика цвета назад между моторами.\nОставьте оба вертикальных штифта свободными.", "Stecke je ein 25 cm langes Kabel in die beiden vorderen Sensoren.\nFühre beide mit dem Farbsensorkabel zwischen den Motoren nach hinten.\nHalte die beiden senkrechten Stifte frei."]
+        - plate: endeavour-step-39
           tray: 11146-0:2
           hint: fromBehind
-          text: ["Plug a 35 cm cable into each large motor.\nLead both to the front, down the middle between the motors.\nNo cable may lie on top of a motor, because the brick sits very close to it.", "Sett en kabel på 35 cm i hver stor motor.\nFør begge framover, midt mellom motorene.\nIngen kabel skal ligge oppå en motor, for klossen kommer helt ned mot den.", "Подключите по кабелю 35 см к каждому большому мотору.\nВедите оба вперёд, посередине между моторами.\nНи один кабель не должен лежать на моторе: блок сядет почти вплотную.", "Stecke je ein 35-cm-Kabel in die großen Motoren.\nFühre beide nach vorne, in der Mitte zwischen den Motoren.\nKein Kabel darf auf einem Motor liegen, denn der Stein sitzt sehr dicht darüber."]
-        - plate: endeavour-step-38
+          text: ["Plug a 35 cm cable into each drive motor.\nGuide them forward between the motors, then up between the front sensors.\nLay all five cables flat in the centre gap under the brick.", "Koble en kabel på 35 cm til hver drivmotor.\nFør dem frem mellom motorene og opp mellom sensorene foran.\nLegg alle fem kablene flatt i åpningen under klossen.", "Подключите кабель 35 см к каждому ведущему мотору.\nПроведите кабели вперёд между моторами и вверх между передними датчиками.\nУложите все пять кабелей плашмя в центральный зазор под блоком.", "Verbinde jeden Antriebsmotor mit einem 35 cm langen Kabel.\nFühre beide zwischen den Motoren nach vorn und zwischen den vorderen Sensoren hoch.\nLege alle fünf Kabel flach in den mittleren Spalt unter dem Stein."]
+        - plate: endeavour-step-40
           tray: 95646-15:1
           hint: fromBehind secondBelow
-          text: ["Put charged batteries into the EV3 brick first. The finished robot covers the lid.\nLower the brick onto the two upright pins, with ports A to D at the front.\nThe pins go into the outer rear holes underneath.", "Sett først ladde batterier i EV3-klossen. Den ferdige roboten dekker lokket.\nSenk klossen ned på de to loddrette pinnene, med portene A til D foran.\nPinnene går inn i de ytterste hullene bak på undersiden.", "Сначала вставьте в блок EV3 заряженные батарейки. У готового робота до крышки не добраться.\nОпустите блок на два вертикальных штифта портами A–D вперёд.\nШтифты входят в крайние задние отверстия снизу.", "Setze zuerst geladene Batterien in den EV3-Stein ein. Beim fertigen Roboter ist das Fach verdeckt.\nSenke den Stein auf die zwei senkrechten Stifte, mit den Anschlüssen A bis D nach vorne.\nDie Stifte gehen in die äußeren hinteren Löcher der Unterseite."]
-        - plate: endeavour-step-39
-          hint: fromBehind
-          text: ["Connect the touch sensor to port 1.\nConnect the colour sensor to port 3.\nConnect the ultrasonic sensor to port 4.", "Koble trykksensoren til port 1.\nKoble fargesensoren til port 3.\nKoble ultralydsensoren til port 4.", "Подключите датчик касания к порту 1.\nПодключите датчик цвета к порту 3.\nПодключите ультразвуковой датчик к порту 4.", "Schließe den Berührungssensor an Anschluss 1 an.\nSchließe den Farbsensor an Anschluss 3 an.\nSchließe den Ultraschallsensor an Anschluss 4 an."]
-        - plate: endeavour-step-40
-          hint: fromFront mirrored
-          text: ["Connect the left motor to port B.\nConnect the right motor to port C.\nTuck the spare cable back under the brick. No cable may hang in front of a sensor.", "Koble den venstre motoren til port B.\nKoble den høyre motoren til port C.\nStikk resten av kablene inn under klossen. Ingen kabel skal henge foran en sensor.", "Подключите левый мотор к порту B.\nПодключите правый мотор к порту C.\nУберите лишний кабель под блок. Кабели не должны висеть перед датчиками.", "Schließe den linken Motor an Anschluss B an.\nSchließe den rechten Motor an Anschluss C an.\nSchiebe den Rest der Kabel unter den Stein. Kein Kabel darf vor einem Sensor hängen."]
+          text: ["Fit charged batteries before mounting the brick.\nLower its outer rear holes onto the two upright pins, ports A to D forward.\nCheck that no cable is trapped.", "Sett inn oppladede batterier før du fester klossen.\nSenk de ytterste bakre hullene på de to pinnene med portene A til D fremover.\nSjekk at ingen kabel er i klem.", "Вставьте заряженные батарейки перед установкой блока.\nОпустите блок крайними задними отверстиями на оба штифта, портами A–D вперёд.\nУбедитесь, что кабели не зажаты.", "Setze vor der Montage geladene Batterien ein.\nSenke die äußeren hinteren Löcher auf die beiden Stifte, Anschlüsse A bis D nach vorn.\nPrüfe, dass kein Kabel eingeklemmt ist."]
         - plate: endeavour-step-41
+          hint: fromBehind
+          text: ["Connect the right touch sensor to 1.\nConnect the downward colour sensor to 3.\nConnect the left ultrasonic sensor to 4.", "Koble høyre trykksensor til 1.\nKoble fargesensoren som peker ned, til 3.\nKoble venstre ultralydsensor til 4.", "Подключите датчик касания справа к порту 1.\nПодключите направленный вниз датчик цвета к порту 3.\nПодключите ультразвуковой датчик слева к порту 4.", "Verbinde den rechten Berührungssensor mit 1.\nVerbinde den nach unten gerichteten Farbsensor mit 3.\nVerbinde den linken Ultraschallsensor mit 4."]
+        - plate: endeavour-step-42
+          hint: fromFront mirrored
+          text: ["Connect the left motor to B.\nConnect the right motor to C.\nLoop spare cable behind the brick, clear of the wheels and sensors.", "Koble venstre motor til B.\nKoble høyre motor til C.\nLegg ekstra kabel i en løkke bak klossen, unna hjul og sensorer.", "Подключите левый мотор к B.\nПодключите правый мотор к C.\nУложите лишний кабель петлёй за блоком вдали от колёс и датчиков.", "Schließe den linken Motor an B an.\nSchließe den rechten Motor an C an.\nLege überschüssiges Kabel hinten am Stein in Schlaufen, weg von Rädern und Sensoren."]
+        - plate: endeavour-step-43
           tray: 2780-0:2 43093-1:1
           hint: fromFront mirrored
           text: ["On the left, push two black pins into the two front holes in the top row of the brick.\nPush the round end of a blue axle pin into the long beam, in the second hole from the back.", "Skyv to svarte pinner inn i de to forreste hullene i den øverste raden på venstre side av klossen.\nSkyv den runde enden av en blå akselpinne inn i den lange bjelken, i det andre hullet bakfra.", "Слева вставьте два чёрных штифта в два передних отверстия верхнего ряда блока.\nВставьте синий штифт с осью круглым концом в длинную балку, во второе отверстие сзади.", "Stecke links zwei schwarze Stifte in die zwei vordersten Löcher der oberen Reihe am Stein.\nStecke das runde Ende eines blauen Achsstifts in das zweite Loch von hinten im langen Balken."]
-        - plate: endeavour-step-42
+        - plate: endeavour-step-44
           tray: 32009-15:1
           hint: fromFront
           text: ["Press a white bent beam onto these three pins.\nThe cross hole at the end of its long arm goes onto the blue pin.", "Trykk en hvit vinklet bjelke på de tre pinnene.\nKrysshullet i enden av den lange armen går på den blå pinnen.", "Наденьте белую изогнутую балку на эти три штифта.\nКрестовое отверстие на конце длинного плеча садится на синий штифт.", "Drücke einen weißen Winkelbalken auf diese drei Stifte.\nDas Kreuzloch am Ende des langen Arms kommt auf den blauen Stift."]
-        - plate: endeavour-step-43
+        - plate: endeavour-step-45
           tray: 2780-0:2
           hint: fromFront
           text: ["Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom.", "Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.", "Вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу.", "Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt."]
-        - plate: endeavour-step-44
+        - plate: endeavour-step-46
           tray: 2780-0:2 43093-1:1
           hint: fromFront mirrored
           text: ["Put the same three pins into the right side.", "Sett de samme tre pinnene inn på høyre side.", "Вставьте такие же три штифта с правой стороны.", "Stecke die gleichen drei Stifte in die rechte Seite."]
-        - plate: endeavour-step-45
-          tray: 32009-15:1 2780-0:2
+        - plate: endeavour-step-47
+          tray: 32009-15:1
           hint: fromFront
-          text: ["Press the second white bent beam onto the three pins.\nPush two black pins into its fifth and sixth holes, counted from the bottom.", "Trykk den andre hvite vinklede bjelken på de tre pinnene.\nSkyv to svarte pinner inn i det femte og sjette hullet, regnet nedenfra.", "Наденьте вторую белую изогнутую балку на три штифта.\nВставьте два чёрных штифта в пятое и шестое отверстия, считая снизу.", "Drücke den zweiten weißen Winkelbalken auf die drei Stifte.\nStecke zwei schwarze Stifte in sein fünftes und sechstes Loch, von unten gezählt."]
+          text: ["Press the second white bent beam onto the three pins.\nThe cross hole fits the blue pin.", "Trykk den andre hvite vinkelbjelken på de tre pinnene.\nKrysshullet passer på den blå pinnen.", "Установите вторую белую изогнутую балку на три штифта.\nКрестообразное отверстие наденьте на синий штифт.", "Drücke den zweiten weißen Winkelbalken auf die drei Stifte.\nDas Kreuzloch passt auf den blauen Stift."]
+        - plate: endeavour-step-48
+          tray: 2780-0:2
+          hint: fromFront
+          text: ["Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom.", "Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.", "Вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу.", "Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt."]
     - title: ["Medium motor and gyro sensor", "Mellomstor motor og gyrosensor", "Средний мотор и гироскоп", "Mittlerer Motor und Gyrosensor"]
       steps:
-        - plate: endeavour-step-46
+        - plate: endeavour-step-49
           tray: 32526-15:1 2780-0:2
           hint: moduleView
           text: ["Push two black pins into the white L beam.\nUse the first and third holes from the end of the long arm.", "Skyv to svarte pinner inn i den hvite L-bjelken.\nBruk det første og tredje hullet fra enden av den lange armen.", "Вставьте два чёрных штифта в белую Г-образную балку.\nИспользуйте первое и третье отверстия от конца длинного плеча.", "Stecke zwei schwarze Stifte in den weißen L-Balken.\nNimm das erste und dritte Loch vom Ende des langen Arms aus."]
-        - plate: endeavour-step-47
+        - plate: endeavour-step-50
           tray: 99455-15:1
           hint: moduleView
           text: ["Seen from the other side.\nPress the medium motor onto the two pins.\nThe red hub points the same way as the long arm.", "Sett fra den andre siden.\nTrykk den mellomstore motoren på de to pinnene.\nDet røde navet peker samme vei som den lange armen.", "Вид с другой стороны.\nНаденьте средний мотор на два штифта.\nКрасная ступица смотрит туда же, куда и длинное плечо.", "Von der anderen Seite gesehen.\nDrücke den mittleren Motor auf die beiden Stifte.\nDie rote Nabe zeigt in dieselbe Richtung wie der lange Arm."]
-        - plate: endeavour-step-48
-          hint: fromFront mirrored
+        - plate: endeavour-step-51
+          hint: fromFront mirrored secondFront
           text: ["Press this unit onto the left bent beam, with the red hub at the front.\nThe pins go into the two upper holes of the short arm.", "Trykk denne delen fast på den venstre vinklede bjelken, med det røde navet foran.\nPinnene går inn i de to øverste hullene i den korte armen.", "Прикрепите этот узел к левой изогнутой балке, красной ступицей вперёд.\nШтифты входят в два верхних отверстия короткого плеча.", "Drücke diese Gruppe an den linken Winkelbalken, mit der roten Nabe nach vorne.\nDie Stifte gehen in die zwei oberen Löcher des kurzen Arms."]
-        - plate: endeavour-step-49
+        - plate: endeavour-step-52
           tray: 11145-0:1
           hint: fromBehind
           text: ["Plug a 25 cm cable into the back of the medium motor.", "Sett en kabel på 25 cm bak i den mellomstore motoren.", "Вставьте кабель 25 см сзади в средний мотор.", "Stecke ein 25-cm-Kabel hinten in den mittleren Motor."]
-        - plate: endeavour-step-50
-          hint: fromFront
-          text: ["Connect this cable to port A at the front.", "Koble denne kabelen til port A foran.", "Подключите этот кабель к порту A спереди.", "Schließe dieses Kabel vorn an Anschluss A an."]
-        - plate: endeavour-step-51
+        - plate: endeavour-step-53
+          hint: fromFront mirrored
+          text: ["Run the cable up the left side, above the wheel.\nConnect it to port A at the front.", "Før kabelen opp på venstre side over hjulet.\nKoble den til port A foran.", "Проведите кабель вверх слева над колесом.\nПодключите его к порту A спереди.", "Führe das Kabel links über dem Rad nach oben.\nStecke es vorn in Anschluss A."]
+        - plate: endeavour-step-54
           tray: 32009-15:1 2780-0:2
           hint: moduleView
           text: ["Push two black pins into the third white bent beam.\nUse the second and fourth holes from the end of the long arm.", "Skyv to svarte pinner inn i den tredje hvite vinklede bjelken.\nBruk det andre og fjerde hullet fra enden av den lange armen.", "Вставьте два чёрных штифта в третью белую изогнутую балку.\nИспользуйте второе и четвёртое отверстия от конца длинного плеча.", "Stecke zwei schwarze Stifte in den dritten weißen Winkelbalken.\nNimm das zweite und vierte Loch vom Ende des langen Arms aus."]
-        - plate: endeavour-step-52
+        - plate: endeavour-step-55
           tray: 99380-15:1
-          hint: moduleView
+          hint: moduleView secondFront
           text: ["Seen from the other side.\nPress the gyro sensor onto the two pins.\nThe arrows are on top, the cable socket points to the bend of the beam.", "Sett fra den andre siden.\nTrykk gyrosensoren på de to pinnene.\nPilene er på oversiden, og kabelkontakten peker mot knekken på bjelken.", "Вид с другой стороны.\nНаденьте гироскоп на два штифта.\nСтрелки сверху, гнездо кабеля смотрит в сторону изгиба балки.", "Von der anderen Seite gesehen.\nDrücke den Gyrosensor auf die beiden Stifte.\nDie Pfeile sind oben, die Kabelbuchse zeigt zum Knick des Balkens."]
-        - plate: endeavour-step-53
+        - plate: endeavour-step-56
           hint: fromFront mirrored
           text: ["Press this unit onto the right bent beam.\nThe pins go into the second and third holes of the short arm, counted from the top.", "Trykk denne delen fast på den høyre vinklede bjelken.\nPinnene går inn i det andre og tredje hullet i den korte armen, regnet ovenfra.", "Прикрепите этот узел к правой изогнутой балке.\nШтифты входят во второе и третье отверстия короткого плеча, считая сверху.", "Drücke diese Gruppe an den rechten Winkelbalken.\nDie Stifte gehen in das zweite und dritte Loch des kurzen Arms, von oben gezählt."]
-        - plate: endeavour-step-54
+        - plate: endeavour-step-57
           tray: 11147-0:1
           hint: fromBehind
           text: ["Plug the 50 cm cable into the gyro sensor.\nConnect it to port 2.\nFold up the rest and tuck it behind the brick, away from the wheels.", "Sett kabelen på 50 cm i gyrosensoren.\nKoble den til port 2.\nBrett sammen resten og legg den bak klossen, unna hjulene.", "Вставьте кабель 50 см в гироскоп.\nПодключите его к порту 2.\nСложите остаток и уберите за блок, подальше от колёс.", "Stecke das 50-cm-Kabel in den Gyrosensor.\nSchließe es an Anschluss 2 an.\nFalte den Rest zusammen und verstaue ihn hinter dem Stein, weg von den Rädern."]
-        - plate: endeavour-step-55
+        - plate: endeavour-step-58
           page: 1
           hint: fromFront
-          text: ["Check that the grey axle at the colour sensor has not slid out.\nRoll the robot by hand. Both wheels must turn freely and no cable may touch them.\nThe red axle only feels things that are at least 7 cm high and right in front of it.", "Sjekk at den grå akslingen ved fargesensoren ikke har glidd ut.\nTrill roboten for hånd. Begge hjulene skal gå fritt, og ingen kabel skal komme borti dem.\nDen røde akslingen merker bare ting som er minst 7 cm høye og står rett foran den.", "Проверьте, что серая ось у датчика цвета не выскользнула.\nПрокатите робота рукой. Оба колеса должны вращаться свободно и не задевать кабели.\nКрасная ось чувствует только предметы высотой от 7 см прямо перед ней.", "Prüfe, dass die graue Achse am Farbsensor nicht herausgerutscht ist.\nRolle den Roboter von Hand. Beide Räder müssen frei laufen und kein Kabel darf sie berühren.\nDie rote Achse spürt nur Dinge, die mindestens 7 cm hoch sind und genau davor stehen."]
+          text: ["Check that the grey axle stays centred at the colour sensor.\nRoll the robot by hand and keep cables clear of both tyres.\nThe red tip detects contact only directly ahead at about 7 cm height.", "Sjekk at den grå akslingen er sentrert ved fargesensoren.\nTrill roboten for hånd og hold kablene unna begge dekkene.\nDen røde spissen registrerer bare kontakt rett foran seg i omtrent 7 cm høyde.", "Проверьте положение серой оси в креплении датчика цвета.\nПрокатите робота рукой и проверьте, что кабели не задевают шины.\nКрасный наконечник реагирует на касание прямо перед собой на высоте около 7 см.", "Prüfe, ob die graue Achse am Farbsensor mittig sitzt.\nRolle den Roboter von Hand und halte die Kabel von den Reifen fern.\nDie rote Spitze erkennt nur Berührungen direkt vor ihr in etwa 7 cm Höhe."]
     - title: ["Changing the batteries", "Bytte batterier", "Замена батареек", "Batterien wechseln"]
       steps:
-        - plate: endeavour-step-56
-          hint: fromFront mirrored takeOff
-          text: ["To change the batteries later, unplug all cables from the brick.\nPull the left and the right bent beam off sideways, with the motor and the gyro sensor still on them.", "Når du skal bytte batterier senere, trekker du alle kablene ut av klossen.\nTrekk den venstre og den høyre vinklede bjelken av til siden, med motoren og gyrosensoren på.", "Чтобы позже заменить батарейки, отключите от блока все кабели.\nСнимите левую и правую изогнутые балки в стороны вместе с мотором и гироскопом.", "Zum Batteriewechsel ziehst du später alle Kabel aus dem Stein.\nZiehe den linken und den rechten Winkelbalken seitlich ab, mit dem Motor und dem Gyrosensor daran."]
-        - plate: endeavour-step-57
+        - plate: endeavour-step-59
+          hint: fromBehind takeOff
+          text: ["For a battery change, switch the EV3 off.\nPress the clips and unplug all four sensor leads from the brick.", "Slå av EV3 før batteribytte.\nTrykk inn klipsene og trekk alle fire sensorkablene ut av klossen.", "Перед заменой батареек выключите EV3.\nНажмите на защёлки и выньте четыре кабеля датчиков из блока.", "Schalte den EV3 zum Batteriewechsel aus.\nDrücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein."]
+        - plate: endeavour-step-60
+          hint: fromFront takeOff
+          text: ["Unplug the three motors at the brick.\nLeave the cables on the motors and sensors.", "Trekk de tre motorkablene ut av klossen.\nLa kablene sitte i motorene og sensorene.", "Отсоедините три кабеля моторов от блока.\nОставьте кабели подключёнными к моторам и датчикам.", "Ziehe die drei Motorkabel aus dem Stein.\nLass die Kabel an den Motoren und Sensoren."]
+        - plate: endeavour-step-61
+          hint: fromFront secondFront takeOff
+          text: ["Pull both white side braces outwards.\nKeep the medium motor and gyro on their braces.", "Trekk begge de hvite sidestøttene utover.\nLa mellomstor motor og gyrosensor sitte på støttene.", "Потяните обе белые боковые стойки в стороны.\nОставьте средний мотор и гироскоп на стойках.", "Ziehe beide weißen Seitenstützen nach außen.\nLass den mittleren Motor und den Gyrosensor an den Stützen."]
+        - plate: endeavour-step-62
           hint: fromFront secondBelow takeOff
-          text: ["Lift the brick off.\nThe rechargeable battery can stay in, its charging socket is free at the back.\nTo put it back, follow steps 38 to 40. Then press on both bent beams and plug in ports A and 2.", "Løft klossen av.\nDet oppladbare batteriet kan stå i, ladekontakten er fri bak.\nNår klossen skal på igjen, følger du trinn 38 til 40. Trykk så på begge de vinklede bjelkene, og koble til port A og 2.", "Снимите блок.\nАккумулятор можно не вынимать: его разъём для зарядки сзади свободен.\nЧтобы вернуть блок, повторите шаги 38–40. Затем наденьте обе изогнутые балки и подключите порты A и 2.", "Hebe den Stein ab.\nDer Akku kann drin bleiben, seine Ladebuchse ist hinten frei.\nZum Einbau folgst du Schritt 38 bis 40. Drücke dann beide Winkelbalken an und schließe A und 2 an."]
+          text: ["Lift the brick off and change the batteries.\nRepeat steps 40–42 to refit the brick and reconnect the drive and sensors.\nPress both braces back on, then reconnect A and 2.", "Løft av klossen og bytt batterier.\nGjenta trinn 40–42 for å montere klossen og koble til drivmotorer og sensorer.\nTrykk begge støttene på plass og koble til A og 2 igjen.", "Снимите блок и замените батарейки.\nПовторите шаги 40–42 для установки блока и подключения ведущих моторов и датчиков.\nУстановите обе стойки и снова подключите A и 2.", "Hebe den Stein ab und wechsle die Batterien.\nWiederhole die Schritte 40–42 zum Einsetzen und Anschließen der Antriebsmotoren und Sensoren.\nDrücke die Stützen wieder an und verbinde A und 2 erneut."]
 
 driving-bas3:
   credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
