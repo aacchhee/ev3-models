@@ -25,13 +25,13 @@ enterprise-dual:
   about: ["Compares both sides of a line. The second colour sensor takes port 1 from the touch sensor.", "Sammenligner begge sider av en linje. Den andre fargesensoren tar port 1 fra trykksensoren.", "Сравнивает обе стороны линии. Второй датчик цвета занимает порт 1 вместо датчика касания.", "Vergleicht beide Seiten einer Linie. Der zweite Farbsensor nimmt dem Berührungssensor Port 1 weg."]
 discovery:
   name: ["Basic", "Enkel", "Простая", "Einfach"]
-  about: ["Two driving motors. Add the sensors you have.", "To drivmotorer. Sett på de sensorene du har.", "Два ходовых мотора. Добавьте датчики, которые у вас есть.", "Zwei Fahrmotoren. Baue die Sensoren an, die du hast."]
+  about: ["Connect the left drive to B and the right drive to C. Leave all other ports free.", "Koble venstre drivmotor til B og høyre til C. La de andre portene stå ledige.", "Подключите левый мотор к B, правый к C. Оставьте остальные порты свободными.", "Schließe den linken Fahrmotor an B und den rechten an C an. Lass alle anderen Anschlüsse frei."]
 discovery-range:
   name: ["Measures distance", "Måler avstand", "Измеряет расстояние", "Misst Abstand"]
-  about: ["For projects with the ultrasonic sensor in port 4.", "For prosjekter med ultralydsensor i port 4.", "Для проектов с ультразвуковым датчиком в порту 4.", "Für Projekte mit dem Ultraschallsensor an Port 4."]
+  about: ["Add the ultrasonic sensor in the centre and connect it to 4.", "Monter ultralydsensoren i midten og koble den til 4.", "Установите ультразвуковой датчик по центру и подключите к входу 4.", "Montiere den Ultraschallsensor in der Mitte und schließe ihn an Eingang 4 an."]
 discovery-dual:
   name: ["Two colour sensors", "To fargesensorer", "Два датчика цвета", "Zwei Farbsensoren"]
-  about: ["Compares both sides of a line. The second colour sensor takes port 1 from the touch sensor.", "Sammenligner begge sider av en linje. Den andre fargesensoren tar port 1 fra trykksensoren.", "Сравнивает обе стороны линии. Второй датчик цвета занимает порт 1 вместо датчика касания.", "Vergleicht beide Seiten einer Linie. Der zweite Farbsensor nimmt dem Berührungssensor Port 1 weg."]
+  about: ["Face both lenses down. Connect left to 1 and right to 3. Unplug the touch sensor.", "La begge linsene vende ned. Koble venstre sensor til 1 og høyre til 3. Koble fra trykksensoren.", "Направьте обе линзы вниз. Подключите левый датчик к входу 1, правый к входу 3. Отключите датчик касания.", "Richte beide Linsen nach unten. Verbinde links mit 1 und rechts mit 3. Ziehe den Stecker des Berührungssensors ab."]
 explor3r:
   name: ["On its own", "På egen hånd", "Сам по себе", "Selbstständig"]
   about: ["A program drives the robot.", "Et program kjører roboten.", "Роботом управляет программа.", "Ein Programm fährt den Roboter."]

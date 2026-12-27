@@ -128,6 +128,7 @@ header>#guideNav .guideChoice{min-width:0;flex-wrap:nowrap}
 header>#guideNav select{min-width:2rem}
 header>#guideNav [role=tablist],header:has(>#guideNav) #back{flex:none;white-space:nowrap}
 header:has(>#guideNav) #lang{flex:none;width:clamp(6.7rem,14vw,8rem);padding-inline:.45rem}
+@media(min-width:901px){:root:lang(nb) header:has(>#guideNav) #lang{width:9rem}}
 header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 @media(max-width:900px){
   header:has(#variantsTab:not([hidden])){column-gap:.3rem}

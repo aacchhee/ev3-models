@@ -3,6 +3,7 @@ const cfg=require('./plates.json'),fs=require('node:fs'), inventory=require('./s
 const [,,folder,size,filter='.*']=process.argv;
 fs.mkdirSync(folder,{recursive:true});
 for(const name of ['discovery','enterprise']){
+if(require('./planned.cjs')(name)) continue;
 const all=model(name), used=[];
 // Rows named in fresh are new here: they come last, get the violet outline and everything else turns pale.
 function draw(rows,eye,size,file,ss,up,fresh) {

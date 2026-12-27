@@ -46,6 +46,64 @@ See the [Enterprise and Discovery guide](MODELS.md#enterprise-and-discovery)
 for measuring wheels, using the optional motor and interpreting steering.
 The extra color sensor can come from your other set.
 
+## Set up the classroom rovers
+
+Looking forward from the brick, connect the large left and right drive
+motors to B and C. Positive drive speed moves both wheels forward. Connect
+the optional medium tool motor to A and the optional gyro to 2. The stock
+wiring for sensors on 1, 3 and 4 depends on the lesson.
+
+| Profile | Input 1 | Input 3 | Input 4 |
+|---|---|---|---|
+| `discovery` | Touch, optional | Right color, optional | Forward ultrasonic, optional |
+| `discovery-range` | Touch, optional | Right color, optional | Forward ultrasonic, required |
+| `discovery-dual` and `droidbot-2` | Left color, required | Right color, required | Forward ultrasonic, optional |
+| `endeavour` | Front right touch, required | Center color, optional | Front left ultrasonic, required |
+
+The two dual-color builds need a second EV3 color sensor. Unplug the touch
+sensor before connecting the left color sensor. Both color sensors face the
+floor. On Endeavour, use `center_color` for the downward sensor
+on the chassis centerline. The lesson checks the bumper and range before each of five
+150 ms forward moves. It brakes and stops on touch, a range of 200 mm or
+less, no echo (2550 mm), or when all five moves have been used.
+
+Before driving, compare the connected device types with the chosen profile
+using `Rover.profile.mismatches(connected)`, where `connected` maps physical
+socket names to EV3 device type numbers. Check for two large drive motors
+and a medium tool motor if fitted. The runtime can detect a missing motor
+or a mixed drive pair, but accepts two matching medium motors for the drive.
+It also accepts a large motor on a tool output. Check left and right by hand.
+
+Pass named socket assignments at setup. For example, this Endeavour uses D
+and B for the drive, touch on 2 and range on 1. Use `None` for an optional role
+you want to omit from the configuration.
+
+```python
+from models import robot_for
+from robot import brick_lesson
+
+Rover = robot_for("endeavour", left_motor="D", right_motor="B", tool_motor=None,
+                  touch=2, gyro=None, ultrasonic=1)
+
+@brick_lesson(robot=Rover)
+def approach(robot):
+    robot.mission()
+
+print(*approach().steps(), sep="\n")
+```
+
+The built-in Python demos accept the same named assignments. For the dual-color
+profiles use `left_color` and `right_color`. Their lessons use `left_reflection()`
+and `right_reflection()` to keep the stripe readings in physical left-to-right
+order when the cables are swapped. The `ports` map remains available in
+`robot_for` and can be used on its own.
+
+Call `robot_for` again to change a rover's wiring. Use `Rover.profile` to
+inspect its physical wiring and `Rover.connections` to look up the physical
+socket for a logical port. For example, if `tool_motor="C"`, a lesson's
+`motor_to("A", 80)` still uses logical A for the tool. Its target and position
+check in the preview use A. The encoder zero and drive lines show physical C.
+
 ## NXT designs converted for the EV3
 
 **All seven conversions require an EV3 brick.** They target the chassis

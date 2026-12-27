@@ -1,11 +1,11 @@
 """One bounded exercise per additional EV3Lessons design. Simulated inputs only."""
 
 import ev3lessons as build
-from examples.community import follow_stripe, out_and_back
+from examples.community import follow_stripe, out_and_back, rover_lesson
 from robot import brick_lesson
 
 
-droidbot_2 = brick_lesson(follow_stripe, robot=build.DroidBot2)
+droidbot_2 = rover_lesson("droidbot-2", follow_stripe)
 nxt_driving_base = brick_lesson(out_and_back, robot=build.NxtDrivingBase)
 
 
@@ -38,16 +38,25 @@ def homi3(robot):
         robot.drive(0.15, speed=15, turn=turn)
 
 
-@brick_lesson(robot=build.Endeavour)
 def endeavour(robot):
+    """Check both front sensors between short, braked moves."""
+    contact = 0
+    mm = 2550
     for _ in range(5):
-        contact = robot.pressed(1)
-        mm = robot.distance_mm(4)
+        contact = robot.pressed()
+        mm = robot.distance_mm()
         robot.log(contact, mm)
         if contact or mm <= 200 or mm == 2550:
-            robot.show("Stop", contact, mm)
             break
         robot.drive(0.15, speed=15)
+    robot.stop_all()
+    if contact or mm <= 200 or mm == 2550:
+        robot.show("Stop", contact, mm)
+    else:
+        robot.show("Approach timeout")
+
+
+endeavour = rover_lesson("endeavour", endeavour)
 
 
 @brick_lesson(robot=build.DrivingBas3)

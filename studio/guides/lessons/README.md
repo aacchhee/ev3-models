@@ -16,7 +16,7 @@ on an 850 × 1100 reference grid. Each heading and step contains four Quarto
 spans marked with the language codes `en`, `nb`, `ru` and `de`. Translations share
 the same step number, page and image coordinates. The complete pages remain available alongside the steps.
 Enterprise skips the printed number 18, so the rear view serves as a check with no new pieces.
-Discovery shows the motor module of the printed step 14 as steps 14 to 21, one joint at a time, so the printed steps 15 to 20 are our steps 22 to 27.
+Discovery divides the printed steps into smaller actions. See `printedStep` in the [step plan](../../../cad/lessons/geometry/models/discovery/plan.json) for the correspondence. The drive base follows printed steps 1–13. Range adds the ultrasonic unit from 17. Dual adds the colour mounts from 18 and 19. The tool, touch switch and gyro have separate chapters or steps.
 
 Original PDF SHA-256 digests
 

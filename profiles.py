@@ -22,7 +22,13 @@ _REQUIRES = {
     "drive_until_proximity": "infrared", "reset_heading": "gyro", "heading": "gyro",
     "turn_to": "gyro",
 }
-_DUAL = {"follow_line_dual", "align_to_line", "at_intersection", "drive_until_intersection"}
+_DUAL = {"follow_line_dual", "align_to_line", "at_intersection", "drive_until_intersection",
+         "left_reflection", "right_reflection"}
+
+
+def _bound_wiring_error(model):
+    return ValueError(f"{model.name} wiring is already configured. "
+                      f"Use robot_for({model.lesson!r}, ...) to choose a new layout.")
 
 
 class _Bound:
@@ -94,6 +100,8 @@ class _Bound:
                 continue
             if name == "check_linkage" and "A" not in cls.connections:
                 continue
+            if name in ("tool", "use_tool_on_enter") and cls.profile.roles and "A" not in cls.connections:
+                continue
             names.add(name)
         return tuple(sorted(names))
 
@@ -107,6 +115,13 @@ class _Bound:
         if name in KINDS:
             params[0] = params[0].replace(default=cls.sensor_roles[KINDS[name]][0])
         return signature.replace(parameters=params)
+
+
+class _BoundRover(_Bound):
+    @classmethod
+    def configure(cls, **settings):
+        """Keep an inherited class configurator from remapping a compiled layout twice."""
+        raise _bound_wiring_error(cls.profile)
 
 
 class _BodyMotion:
@@ -146,7 +161,9 @@ def _wiring(model, ports):
     seen = set()
     for old, new in ({} if ports is None else ports).items():
         source = str(old) if type(old) is int else old
-        if new is None and source in model.optional and source not in seen:
+        if new is None and source in mapping and source not in seen:
+            if source not in model.optional:
+                raise ValueError(f"port {source} is required for {model.name}")
             del mapping[source]
             seen.add(source)
             continue
@@ -178,10 +195,20 @@ def _wiring(model, ports):
     return MappingProxyType(mapping), MappingProxyType(sensors)
 
 
-def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_width=None, gear_ratio=None):
+def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_width=None,
+              gear_ratio=None, **roles):
     """Return a subclass for one catalog entry. No discovery or device access."""
     from examples.catalog import DEMOS
 
+    if model._bound_wiring:
+        raise _bound_wiring_error(model)
+    if roles:
+        if ports is not None or wiring is not None:
+            raise ValueError("choose either named roles or a port map")
+        unknown = roles.keys() - model.roles.keys()
+        if unknown:
+            raise ValueError(f"unknown role for {model.name}: {', '.join(sorted(unknown))}")
+        ports = {model.roles[role]: socket for role, socket in roles.items()}
     if wiring is not None:
         from ev3lessons import sumo_class
         if model.lesson != "simple-sugo" or ports is not None:
@@ -212,7 +239,7 @@ def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_widt
     if not ratio:
         raise ValueError("gear_ratio must be nonzero")
     dimensions = Geometry(wheel_diameter, track_width)
-    base = [_Bound]
+    base = [_BoundRover if model.roles else _Bound]
     behavior = behavior_for(model.lesson)
     if behavior is not None:
         base.append(behavior)
@@ -234,7 +261,9 @@ def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_widt
         mission = wheel_method(demo.__wrapped__)
         mission.__brick_iterations__ = demo.max_iterations
     physical = replace(model, wiring={mapping[p]: kind for p, kind in model.wiring.items() if p in mapping},
-                       optional="".join(mapping[p] for p in model.optional if p in mapping))
+                       optional="".join(mapping[p] for p in model.optional if p in mapping),
+                       roles={role: mapping[p] for role, p in model.roles.items() if p in mapping},
+                       _bound_wiring=bool(model.roles))
     return type(original.__name__, tuple(base), {
         "__module__": original.__module__, "__doc__": model.name,
         "profile": physical, "connections": mapping, "sensor_roles": sensors,

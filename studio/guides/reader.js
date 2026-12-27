@@ -474,7 +474,9 @@ function showCredits(course) {
   if (video.hidden) video.removeAttribute('href');
   else video.href=selected.youtube;
   const changes=link.hidden ? '' : credit.slice(byline.length);
-  el('changes').textContent=changes+(redrawn||hasPlates ? ' · '+t('redraw') : '');
+  const rover=['discovery','endeavour','droidbot-2'].includes(section);
+  const addCredit=(redrawn||hasPlates) && !(rover && credit.includes('LDraw.org'));
+  el('changes').textContent=changes+(addCredit ? ' · '+t(rover ? 'roverRedraw' : 'redraw') : '');
   el('drawingTerms').hidden=!info?.own || !!info.license;
   el('licence').hidden=!course || !!info && !info.license && !info.own;
   el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
