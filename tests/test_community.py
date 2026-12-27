@@ -98,6 +98,49 @@ class CommunityProfiles(unittest.TestCase):
             self.assertEqual(status[-1], reason)
             self.assertFalse(moves(events))
 
+    def test_remapped_rover_class_and_profile_reject_second_setup(self):
+        for alias in ("discovery", "discovery-range", "discovery-dual", "droidbot-2", "endeavour"):
+            for tool in ("C", None):
+                with self.subTest(alias=alias, tool=tool):
+                    rover = robot_for(alias, left_motor="D", right_motor="A", tool_motor=tool)
+                    self.assertEqual(rover.profile.roles["right_motor"], "A")
+                    self.assertEqual(rover.profile.roles.get("tool_motor"), tool)
+                    if tool is None:
+                        self.assertNotIn("tool", rover.api())
+                        with self.assertRaisesRegex(ValueError, "motor A is not configured"):
+                            snippet(rover, ["r.tool(30)"])
+                    else:
+                        events, status, _ = simulate(snippet(rover, ["r.tool(30)"]), motor_types={2: 8})
+                        self.assertEqual(status[-1], Result.DONE)
+                        self.assertEqual(moves(events), [(4, 15, 30)])
+                    message = rf"Use robot_for\('{alias}', \.\.\.\)"
+                    with self.assertRaisesRegex(ValueError, message):
+                        rover.profile.configure()
+                    with self.assertRaisesRegex(ValueError, message):
+                        rover.configure(left_motor="D", right_motor="A", tool_motor=tool)
+
+    def test_discovery_wheel_swap_is_applied_once(self):
+        for alias in ("discovery", "discovery-range", "discovery-dual"):
+            with self.subTest(alias=alias):
+                rover = robot_for(alias, ports={"B": "C", "C": "B"})
+                events, status, _ = simulate(snippet(rover, ["r.drive(0.2, turn=30)"]))
+                self.assertEqual(status[-1], Result.DONE)
+                self.assertIn(("sync", 0, 6, 25, 30, 200, 1), events)
+                with self.assertRaisesRegex(ValueError, "wiring is already configured"):
+                    rover.configure(left_motor="C", right_motor="B")
+
+    def test_remapped_tool_encoder_and_drive_use_the_same_socket(self):
+        rover = robot_for("discovery", tool_motor="C", right_motor="A")
+        lesson = snippet(rover, ['r.reset_motor_angle("A")', 'r.motor_to("A", 80)'])
+
+        def count(index, ms):
+            self.assertEqual(index, 2)
+            return 80 if ms else 0
+
+        events, status, _ = simulate(lesson, counts=count, motor_types={2: 8})
+        self.assertEqual(status[-1], Result.DONE)
+        self.assertEqual(moves(events), [(4, 15, 80)])
+
     @patch("ev3libs.transport.ev.EV3", side_effect=AssertionError("unexpected connection"))
     def test_community_cli_and_local_files(self, connection):
         with patch("sys.argv", ["examples", "community"]), redirect_stdout(StringIO()) as out:
