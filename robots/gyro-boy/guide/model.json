@@ -885,10 +885,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm cable into the gyro until the latch clicks.\nThe cables are black. Their picture colours only help you follow each lead.\nHave your helper hold lead 2 straight up above the gyro, clear of the rear brackets.",
-    "Sett en 25 cm kabel i gyroen til låsen klikker på plass.\nKablene er svarte. Fargene på bildene hjelper deg bare å følge hver kabel.\nBe hjelperen holde kabel 2 rett opp over gyrosensoren, unna de bakre festene.",
-    "Подключите кабель 25 см к гироскопу до щелчка фиксатора.\nВсе кабели чёрные. Цвета на рисунках лишь помогают проследить каждый кабель.\nПусть помощник держит кабель 2 вертикально над гиродатчиком, в стороне от задних креплений.",
-    "Stecke ein 25 cm langes Kabel in den Gyro, bis die Rastnase klickt.\nDie Kabel sind schwarz. Die Farben im Bild helfen dir nur, jedem Kabel zu folgen.\nDein Helfer hält Kabel 2 senkrecht über dem Gyrosensor, weg von den hinteren Haltern."
+    "Plug a 25 cm cable into the gyro until the latch clicks.\nThe picture colours only help you follow the black cables.\nHave your helper hold lead 2 straight up above the gyro, clear of the rear brackets.",
+    "Sett en 25 cm kabel i gyroen til låsen klikker på plass.\nFargene på bildene hjelper deg bare å følge de svarte kablene.\nBe hjelperen holde kabel 2 rett opp over gyrosensoren, unna de bakre festene.",
+    "Подключите кабель 25 см к гироскопу до щелчка фиксатора.\nЦвета на рисунках лишь помогают проследить чёрные кабели.\nПусть помощник держит кабель 2 вертикально над гиродатчиком, в стороне от задних креплений.",
+    "Stecke ein 25 cm langes Kabel in den Gyro, bis die Rastnase klickt.\nDie Farben im Bild helfen dir nur, den schwarzen Kabeln zu folgen.\nDein Helfer hält Kabel 2 senkrecht über dem Gyrosensor, weg von den hinteren Haltern."
    ],
    "parts": "",
    "detail": 1,
@@ -2174,10 +2174,10 @@
   },
   {
    "text": [
-    "Hold the robot still with both tyres on the table and the motors off.\nLet the case settle on the black block, keeping the red button free.\nKeep holding the robot still at startup. LEGO’s balancing program is a separate exercise.",
-    "Hold roboten i ro med begge dekkene på bordet og motorene av.\nLa huset hvile på den svarte klossen med den røde knappen fri.\nHold roboten i ro under oppstart. Balanseprogrammet fra LEGO er en egen øvelse.",
-    "Держите робота неподвижно, оба колеса на столе, моторы выключены.\nОпустите корпус на чёрный блок, не нажимая красную кнопку.\nДержите робота неподвижно при запуске. Балансировка по программе LEGO — отдельное упражнение.",
-    "Halte den Roboter mit beiden Reifen auf dem Tisch und ausgeschalteten Motoren still.\nLass das Gehäuse auf dem schwarzen Block ruhen und halte den roten Knopf frei.\nHalte den Roboter beim Start weiter still. Das LEGO-Balancierprogramm ist eine eigene Übung."
+    "Hold the robot still with both tyres on the table and the motors off, also at startup.\nLet the case settle on the black block, keeping the red button free.\nLEGO’s balancing program is a separate exercise.",
+    "Hold roboten i ro med begge dekkene på bordet og motorene av, også under oppstart.\nLa huset hvile på den svarte klossen med den røde knappen fri.\nBalanseprogrammet fra LEGO er en egen øvelse.",
+    "Держите робота неподвижно и при запуске, оба колеса на столе, моторы выключены.\nОпустите корпус на чёрный блок, не нажимая красную кнопку.\nБалансировка по программе LEGO — отдельное упражнение.",
+    "Halte den Roboter auch beim Start still, mit beiden Reifen auf dem Tisch und ausgeschalteten Motoren.\nLass das Gehäuse auf dem schwarzen Block ruhen und halte den roten Knopf frei.\nDas LEGO-Balancierprogramm ist eine eigene Übung."
    ],
    "parts": "",
    "detail": 1,

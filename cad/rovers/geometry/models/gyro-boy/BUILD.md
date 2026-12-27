@@ -826,7 +826,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ![83 · +](../../../../../robots/gyro-boy/guide/83-d.webp)
 
 1. Plug a 25 cm cable into the gyro until the latch clicks.
-2. The cables are black. Their picture colours only help you follow each lead.
+2. The picture colours only help you follow the black cables.
 3. Have your helper hold lead 2 straight up above the gyro, clear of the rear brackets.
 
 [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=49)
@@ -2024,8 +2024,8 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![202 · +](../../../../../robots/gyro-boy/guide/202-d.webp)
 
-1. Hold the robot still with both tyres on the table and the motors off.
+1. Hold the robot still with both tyres on the table and the motors off, also at startup.
 2. Let the case settle on the black block, keeping the red button free.
-3. Keep holding the robot still at startup. LEGO’s balancing program is a separate exercise.
+3. LEGO’s balancing program is a separate exercise.
 
 [LEGO 118](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=118) · [LEGO 119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=119)

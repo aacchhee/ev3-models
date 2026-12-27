@@ -11691,22 +11691,22 @@
    "text": [
     [
      "Plug a 25 cm cable into the gyro until the latch clicks.",
-     "The cables are black. Their picture colours only help you follow each lead.",
+     "The picture colours only help you follow the black cables.",
      "Have your helper hold lead 2 straight up above the gyro, clear of the rear brackets."
     ],
     [
      "Sett en 25 cm kabel i gyroen til låsen klikker på plass.",
-     "Kablene er svarte. Fargene på bildene hjelper deg bare å følge hver kabel.",
+     "Fargene på bildene hjelper deg bare å følge de svarte kablene.",
      "Be hjelperen holde kabel 2 rett opp over gyrosensoren, unna de bakre festene."
     ],
     [
      "Подключите кабель 25 см к гироскопу до щелчка фиксатора.",
-     "Все кабели чёрные. Цвета на рисунках лишь помогают проследить каждый кабель.",
+     "Цвета на рисунках лишь помогают проследить чёрные кабели.",
      "Пусть помощник держит кабель 2 вертикально над гиродатчиком, в стороне от задних креплений."
     ],
     [
      "Stecke ein 25 cm langes Kabel in den Gyro, bis die Rastnase klickt.",
-     "Die Kabel sind schwarz. Die Farben im Bild helfen dir nur, jedem Kabel zu folgen.",
+     "Die Farben im Bild helfen dir nur, den schwarzen Kabeln zu folgen.",
      "Dein Helfer hält Kabel 2 senkrecht über dem Gyrosensor, weg von den hinteren Haltern."
     ]
    ],
@@ -19876,24 +19876,24 @@
    ],
    "text": [
     [
-     "Hold the robot still with both tyres on the table and the motors off.",
+     "Hold the robot still with both tyres on the table and the motors off, also at startup.",
      "Let the case settle on the black block, keeping the red button free.",
-     "Keep holding the robot still at startup. LEGO’s balancing program is a separate exercise."
+     "LEGO’s balancing program is a separate exercise."
     ],
     [
-     "Hold roboten i ro med begge dekkene på bordet og motorene av.",
+     "Hold roboten i ro med begge dekkene på bordet og motorene av, også under oppstart.",
      "La huset hvile på den svarte klossen med den røde knappen fri.",
-     "Hold roboten i ro under oppstart. Balanseprogrammet fra LEGO er en egen øvelse."
+     "Balanseprogrammet fra LEGO er en egen øvelse."
     ],
     [
-     "Держите робота неподвижно, оба колеса на столе, моторы выключены.",
+     "Держите робота неподвижно и при запуске, оба колеса на столе, моторы выключены.",
      "Опустите корпус на чёрный блок, не нажимая красную кнопку.",
-     "Держите робота неподвижно при запуске. Балансировка по программе LEGO — отдельное упражнение."
+     "Балансировка по программе LEGO — отдельное упражнение."
     ],
     [
-     "Halte den Roboter mit beiden Reifen auf dem Tisch und ausgeschalteten Motoren still.",
+     "Halte den Roboter auch beim Start still, mit beiden Reifen auf dem Tisch und ausgeschalteten Motoren.",
      "Lass das Gehäuse auf dem schwarzen Block ruhen und halte den roten Knopf frei.",
-     "Halte den Roboter beim Start weiter still. Das LEGO-Balancierprogramm ist eine eigene Übung."
+     "Das LEGO-Balancierprogramm ist eine eigene Übung."
     ]
    ],
    "pull": [],
