@@ -1138,11 +1138,11 @@
       "text": [
         [
           "Use the matching hole opposite.",
-          "Leave two lengths outside."
+          "Leave two studs sticking out."
         ],
         [
           "Bruk samme hull på motsatt side.",
-          "La to lengder stikke ut."
+          "La to moduler stikke ut."
         ],
         [
           "Вставьте в такое же отверстие напротив.",
@@ -1475,16 +1475,20 @@
       ],
       "text": [
         [
-          "Seat the two upper pins in the EV3 and both lower ends in the frame."
+          "Seat the two upper pins in the EV3 and both lower ends in the frame.",
+          "Both braces set the screen about 37° above the table."
         ],
         [
-          "Trykk de to øvre pinnene inn i EV3 og begge nedre ender inn i rammen."
+          "Trykk de to øvre pinnene inn i EV3 og begge nedre ender inn i rammen.",
+          "Begge støttene holder skjermen omtrent 37° over bordet."
         ],
         [
-          "Введите верхние штифты в EV3, оба нижних конца в рамку."
+          "Введите верхние штифты в EV3, оба нижних конца в рамку.",
+          "Оба раскоса задают наклон экрана примерно 37° к столу."
         ],
         [
-          "Drücke die beiden oberen Stifte in den EV3 und beide unteren Enden in den Rahmen."
+          "Drücke die beiden oberen Stifte in den EV3 und beide unteren Enden in den Rahmen.",
+          "Beide Streben stellen den Bildschirm etwa 37° zur Tischplatte ein."
         ]
       ]
     },
@@ -6470,7 +6474,7 @@
     {
       "id": "right-guide-blocks",
       "refs": [304, 305],
-      "eye": [-1, 0.28, -1],
+      "eye": [1, 0.78, -0.54],
       "only": [300, 301, 302, 303],
       "pull": [
         [
@@ -7176,15 +7180,15 @@
     {
       "id": "guard-seat-335",
       "refs": [],
-      "eye": [1, -0.45, 0.72],
+      "eye": [0.65, -0.88, 0.9],
       "only": [192, 193, 194, 195, 196, 197, 198, 201, 200, 199, 202, 203, 204, 205, 207, 206, 208, 209, 215, 210, 212, 211, 213, 214, 216, 217, 230, 219, 226, 231, 232, 221, 220, 228, 227, 223, 224, 218, 225, 222, 229, 233, 234, 235, 236, 237, 238, 239, 241, 242, 240, 246, 247, 245, 243, 244, 248, 249, 250, 251, 252, 253, 254, 255, 257, 256, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 272, 273, 274, 275, 268, 270, 269, 271, 276, 277, 278, 281, 282, 283, 287, 290, 280, 288, 285, 284, 279, 291, 289, 286, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 310, 311, 312, 314, 316, 313, 317, 315, 309, 318, 321, 328, 319, 320, 322, 329, 323, 324, 325, 326, 327, 330, 331, 332, 333, 334],
       "join": [338, 335, 336, 337],
       "whole": true,
-      "draw": [276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 335, 336, 337, 338],
+      "draw": [276, 283, 285, 288, 290, 292, 296, 298, 300, 304, 306, 318, 321, 335, 336, 337, 338],
       "pull": [
         [
           [338, 335, 336, 337],
-          [113, 0, 0]
+          [168, 0, 0]
         ]
       ],
       "text": [
@@ -7269,15 +7273,15 @@
     {
       "id": "guard-seat-340",
       "refs": [],
-      "eye": [-1, -0.45, 0.72],
+      "eye": [-0.65, -0.88, 0.9],
       "only": [192, 193, 194, 195, 196, 197, 198, 201, 200, 199, 202, 203, 204, 205, 207, 206, 208, 209, 215, 210, 212, 211, 213, 214, 216, 217, 230, 219, 226, 231, 232, 221, 220, 228, 227, 223, 224, 218, 225, 222, 229, 233, 234, 235, 236, 237, 238, 239, 241, 242, 240, 246, 247, 245, 243, 244, 248, 249, 250, 251, 252, 253, 254, 255, 257, 256, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 272, 273, 274, 275, 268, 270, 269, 271, 276, 277, 278, 281, 282, 283, 287, 290, 280, 288, 285, 284, 279, 291, 289, 286, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 310, 311, 312, 314, 316, 313, 317, 315, 309, 318, 321, 328, 319, 320, 322, 329, 323, 324, 325, 326, 327, 330, 331, 332, 333, 334, 338, 335, 336, 337],
       "join": [343, 340, 341, 342],
       "whole": true,
-      "draw": [276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 340, 341, 342, 343],
+      "draw": [276, 283, 285, 288, 290, 292, 296, 298, 300, 304, 306, 318, 321, 340, 341, 342, 343],
       "pull": [
         [
           [343, 340, 341, 342],
-          [-113, 0, 0]
+          [-168, 0, 0]
         ]
       ],
       "text": [
@@ -7800,22 +7804,22 @@
         [
           "Power off and roll by hand to the first switch click.",
           "Stop even without a click when the mounting hinge is 3 mm from the wheel centre.",
-          "Never force the switch."
+          "If it stays silent, stop and check the red stop before retrying."
         ],
         [
           "Slå av og rull for hånd til første klikk.",
           "Stopp selv uten klikk når festeleddet er 3 mm fra hjulsenteret.",
-          "Ikke bruk makt på bryteren."
+          "Uten klikk må du stoppe og sjekke den røde stopperen før nytt forsøk."
         ],
         [
           "Выключите питание и подвиньте лоток рукой до первого щелчка.",
           "Даже без щелчка остановитесь за 3 мм до центра колеса по оси крепёжного звена.",
-          "Не давите на кнопку."
+          "Если щелчка нет, остановитесь и проверьте красный упор."
         ],
         [
           "Schalte aus und rolle von Hand bis zum ersten Klicken.",
           "Halte auch ohne Klicken an, wenn das Befestigungsgelenk 3 mm vor der Radmitte steht.",
-          "Wende am Taster keine Kraft an."
+          "Ohne Klicken anhalten und den roten Anschlag vor dem nächsten Versuch prüfen."
         ]
       ]
     },

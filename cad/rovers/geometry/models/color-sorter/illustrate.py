@@ -99,7 +99,7 @@ def manual(plan, data):
     folder = '../../../../../robots/color-sorter/guide'
     result = [
         '# Color Sorter · LEGO Education 45544', '',
-        '[Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json)', '',
+        '[Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json) · [Parts by colour and length](PARTS.md)', '',
         data['credit'][0], '',
         f'![Completed Color Sorter]({folder}/cover.webp)', '',
         *(t[0] for t in data['use']), '',

@@ -1,6 +1,6 @@
 # Color Sorter · LEGO Education 45544
 
-[Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json)
+[Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json) · [Parts by colour and length](PARTS.md)
 
 Original design by LEGO Education. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0).
 
@@ -179,7 +179,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 19 · [LEGO p. 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=10)
 
 1. Use the matching hole opposite.
-2. Leave two lengths outside.
+2. Leave two studs sticking out.
 
 1 × `6558-1`
 
@@ -262,6 +262,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 ### 30 · [LEGO p. 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=14)
 
 1. Seat the two upper pins in the EV3 and both lower ends in the frame.
+2. Both braces set the screen about 37° above the table.
 
 ![Step 30](../../../../../robots/color-sorter/guide/30.webp)
 
@@ -1812,7 +1813,7 @@ Keep the feed gate empty until the final check. The cup positions, motor directi
 
 1. Power off and roll by hand to the first switch click.
 2. Stop even without a click when the mounting hinge is 3 mm from the wheel centre.
-3. Never force the switch.
+3. If it stays silent, stop and check the red stop before retrying.
 
 ![Step 229](../../../../../robots/color-sorter/guide/229.webp)
 

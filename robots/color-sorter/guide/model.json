@@ -221,8 +221,8 @@
   },
   {
    "text": [
-    "Use the matching hole opposite.\nLeave two lengths outside.",
-    "Bruk samme hull på motsatt side.\nLa to lengder stikke ut.",
+    "Use the matching hole opposite.\nLeave two studs sticking out.",
+    "Bruk samme hull på motsatt side.\nLa to moduler stikke ut.",
     "Вставьте в такое же отверстие напротив.\nСнаружи оставьте два модуля.",
     "Benutze das gleiche Loch gegenüber.\nLass zwei Noppen überstehen."
    ],
@@ -331,10 +331,10 @@
   },
   {
    "text": [
-    "Seat the two upper pins in the EV3 and both lower ends in the frame.",
-    "Trykk de to øvre pinnene inn i EV3 og begge nedre ender inn i rammen.",
-    "Введите верхние штифты в EV3, оба нижних конца в рамку.",
-    "Drücke die beiden oberen Stifte in den EV3 und beide unteren Enden in den Rahmen."
+    "Seat the two upper pins in the EV3 and both lower ends in the frame.\nBoth braces set the screen about 37° above the table.",
+    "Trykk de to øvre pinnene inn i EV3 og begge nedre ender inn i rammen.\nBegge støttene holder skjermen omtrent 37° over bordet.",
+    "Введите верхние штифты в EV3, оба нижних конца в рамку.\nОба раскоса задают наклон экрана примерно 37° к столу.",
+    "Drücke die beiden oberen Stifte in den EV3 und beide unteren Enden in den Rahmen.\nBeide Streben stellen den Bildschirm etwa 37° zur Tischplatte ein."
    ],
    "parts": "",
    "page": 14
@@ -2321,10 +2321,10 @@
   },
   {
    "text": [
-    "Power off and roll by hand to the first switch click.\nStop even without a click when the mounting hinge is 3 mm from the wheel centre.\nNever force the switch.",
-    "Slå av og rull for hånd til første klikk.\nStopp selv uten klikk når festeleddet er 3 mm fra hjulsenteret.\nIkke bruk makt på bryteren.",
-    "Выключите питание и подвиньте лоток рукой до первого щелчка.\nДаже без щелчка остановитесь за 3 мм до центра колеса по оси крепёжного звена.\nНе давите на кнопку.",
-    "Schalte aus und rolle von Hand bis zum ersten Klicken.\nHalte auch ohne Klicken an, wenn das Befestigungsgelenk 3 mm vor der Radmitte steht.\nWende am Taster keine Kraft an."
+    "Power off and roll by hand to the first switch click.\nStop even without a click when the mounting hinge is 3 mm from the wheel centre.\nIf it stays silent, stop and check the red stop before retrying.",
+    "Slå av og rull for hånd til første klikk.\nStopp selv uten klikk når festeleddet er 3 mm fra hjulsenteret.\nUten klikk må du stoppe og sjekke den røde stopperen før nytt forsøk.",
+    "Выключите питание и подвиньте лоток рукой до первого щелчка.\nДаже без щелчка остановитесь за 3 мм до центра колеса по оси крепёжного звена.\nЕсли щелчка нет, остановитесь и проверьте красный упор.",
+    "Schalte aus und rolle von Hand bis zum ersten Klicken.\nHalte auch ohne Klicken an, wenn das Befestigungsgelenk 3 mm vor der Radmitte steht.\nOhne Klicken anhalten und den roten Anschlag vor dem nächsten Versuch prüfen."
    ],
    "parts": "",
    "page": 114

@@ -1,6 +1,5 @@
 """Check the editable model, guide, individual joints and all set counts."""
 import json
-from pathlib import Path
 import subprocess
 import sys
 
@@ -74,11 +73,39 @@ def joint_seats():
     print('Verified ten axle tips in 32054 stops and two swivel pin seats in 87082')
 
 
+def inventory(rows):
+    """Reconcile colour and design, including separate battery and leads."""
+    from collections import Counter
+    sys.path.insert(0,str(ROOT/'tools'/'hole-marks'))
+    from lengths import length
+    colours = {0:'Black',1:'Blue',2:'Green',4:'Red',14:'Yellow',15:'White',19:'Tan',
+               28:'Dark tan',71:'Light grey',72:'Dark grey'}
+    used = Counter((shape,colours[c]) for n,step,shape,c,v in rows)
+    if used.pop(('95646c01','White'),0) != 1:
+        raise ValueError('Expected the EV3 with the rechargeable pack')
+    used.update([('95646','White'),('95656','Light grey')])
+    used.update((f'cable{n}','Black') for n in (25,35,35,50))
+    if sum(used.values())!=392:
+        raise ValueError('Check the physical count')
+    for line in (HERE/'PARTS.md').read_text(encoding='utf8').splitlines():
+        if not line.startswith('| ') or not line[2].isdigit():
+            continue
+        element,shape,c,description,size,count,stock = line[2:-2].split(' | ')
+        if int(count)!=used.pop((shape,c),None) or int(count)>int(stock):
+            raise ValueError(('Check the stock for element',element))
+        if size!=(length(description) or '–'):
+            raise ValueError(('Length',element,size))
+    if used:
+        raise ValueError(('Missing parts',used))
+    print('392 items by design and colour including the pack and four leads')
+
+
 def drawings(model):
     import guidefiles
     import routine as shared
     from PIL import Image
     rows = shared.read_model(model)
+    inventory(rows)
     data = json.loads((model.parent/'reader.json').read_text(encoding='utf8'))
     titles = guidefiles.Titles(ROOT/'ldraw'/'used-parts.zip')
     plan, parts, frames = load(HERE)
@@ -162,8 +189,14 @@ def review(report, index):
             pivots.remove(ids)
         else:
             raise ValueError(('New joint or volume finding',item))
+    if expected_loose or pivots:
+        raise ValueError(('Unexpected change to loose groups or swivels',expected_loose,pivots))
     print('Verified all loose components and four pivoting guide panels')
-    for name in ('counts','hole names','texts','pictures','step size'):
+    for item in findings['pictures']['findings']:
+        # The reader title image has its own check. It is not an assembly step.
+        if item['level']!='LOOK' or item['text']!='1 picture no step uses: cover.webp':
+            raise ValueError(item)
+    for name in ('counts','hole names','texts','step size'):
         if findings[name]['findings']:
             raise ValueError((name,findings[name]['findings'][:6]))
     parts,plan,frames = motion.poses()
