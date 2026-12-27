@@ -49,6 +49,8 @@ def documents():
                          "[Editing instructions](../../STEP-PLANS.md)", ""]
             if (path.parent / "BUILD.md").is_file():
                 page += [f"[Build notes](../../{path.parent.relative_to(ROOT)}/BUILD.md)", ""]
+        if (folder / "PARTS.md").is_file():
+            page += ["[Parts and cables](PARTS.md)", ""]
         if key in catalogue:
             source = catalogue[key]
             if source != load(folder / "profile.json") or r["api"] != [x["id"] for x in source["profiles"]]:
