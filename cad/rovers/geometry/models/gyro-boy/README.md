@@ -10,7 +10,7 @@ blue pins all the way in from outside. LEGO starts the pins on page 41 and
 finishes them on pages 43 and 45. Here the carrier goes in first so the
 holes can be aligned before the long tips enter.
 
-At steps 148–152 and 174–178, fit the black ring from inside the opening,
+At steps 149–153 and 175–179, fit the black ring from inside the opening,
 then snap on the fork. LEGO pages 84–85 and 100–101 show the red stop started
 early. Here it stays loose until the frame is on the shoulder, so its tip
 can enter the grey beam directly.
@@ -40,7 +40,9 @@ change the mass distribution and need a separate balance check.
 
 1. Hold the robot on a level surface with both tyres touching it. Place the
    stand behind the wheels with the red pair nearest the wheels. Keep a hand on
-   the robot, with the touch sensor supported over the white top of the stand.
+   the robot and let the rear sensor housing settle on the black block between
+   the white beams. The red button remains free. At exact vertical the model
+   leaves 0.4 mm below the case at the block and 0.8 mm at the white beams.
 2. Check both wheels turn without rubbing. Check the two knob-wheel pairs mesh.
    The arms must clear the tyres and the leads must stay slack as the shoulders
    move. Keep the touch button, screen and keys accessible.
@@ -65,12 +67,12 @@ m=cad/rovers/geometry/models/gyro-boy
 python tools/prepare_drawings.py
 python cad/step_plan.py "$m"
 python "$m/build.py" --images --routine-inputs
-python "$m/build.py" --only 48,gyro-carrier,164-165 --output build/preview
+python "$m/build.py" --only 48,gyro-carrier,165-166 --output build/preview
 python "$m/build.py" --only cover --output build/preview
 ```
 
 Edit placements in model.ldr. Its numbered placement IDs remain stable while
-plan.json controls the 201 reader steps. The LDraw STEP separators group
+plan.json controls the 202 reader steps. The LDraw STEP separators group
 mechanical checks independently of the assembly order. The plan also holds
 captions, pages, camera directions, pulls, sections and cable control points.
 The renderer uses the common drawing and socket tools. The optional Quarto
@@ -107,12 +109,21 @@ insertion. It checks all three layers on each of the 23 pins, including
 the loose stand pads and the later shoulder frames. The wheel and arm
 check compares swept radii about parallel axes.
 
+At steps 137–147, use the stand and keep supporting the robot by hand.
+Ask someone to steady it while you lift the EV3 if you need both hands.
+At step 140, keep A and D against the motors and drape them over the rear
+bars. Rest 2 and 3 over the front guide and spread 1 and 4 on the table.
+Watch the edge of the battery as you slide the EV3 into place at step 141.
+Stop if a cable catches.
+
 The cable check samples loose and connected routes at 60 intervals per
 spline segment. It measures bend radius and surface clearance for a
 1.44 mm radius wire, excluding the plugs from the free span. It also
-samples relative travel during the motor, brace, post and EV3 joins.
-At step 140, keep the two drive leads against the motors and watch the
-edge of the battery as it passes the cables.
+samples relative travel during the motor, brace, post, EV3 and rail joins.
+It checks the loose brick separately, with the battery flat on the table.
+The staging check measures each lead against its support and models the
+plug ends as 3.2 mm radius cylinders for table height. Actual cable stiffness,
+plug housings and changes to slack as the brick is lifted need a physical check.
 
 For a short arm sweep the check moves the first three cable points with
 each sensor, allows the next point to move halfway and holds the rest

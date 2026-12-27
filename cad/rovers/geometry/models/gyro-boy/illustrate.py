@@ -89,21 +89,86 @@ def section(spec, parts, dest, plan):
                               boxparts=[], cables=[(wire['points'], wire['colour'])],
                               focus=(middle-span, middle+span), W=850, H=550)
         size = image.size
+    elif spec['type'] in ('support', 'drape'):
+        draw.coloured.cache_clear()
+        if spec['type'] == 'support':
+            # The rear housing rests above the central black block. The
+            # red button protrudes beyond the upright and remains free.
+            base = [(*parts[k], np.zeros(3)) for k in spec['parts'] if k <= 48]
+            unit = [parts[k] for k in spec['parts'] if k > 48]
+            image = draw.step(dest, None, unit, base, spec['eye'], boxparts=[],
+                              W=725, H=715)
+        else:
+            stage = next(s for s in plan['steps'] if s['id'] == 'sort-leads')
+            leads = [plan['routes'][k] for k in stage['routes']]
+            image = draw.step(dest, None, [parts[k] for k in spec['parts']], [],
+                              spec['eye'], boxparts=[], W=890, H=740,
+                              cables=[(r['points'], r['colour']) for r in leads])
+        size = image.size
     elif spec['type'] == 'fit':
         items = [(*parts[k], k in spec['new']) for k in spec['parts']]
         # Look between the fork's prongs, then through the aligned cross socket.
         for i, view in enumerate(('face', 'eye')):
             inset = draw.straight(items, spec[view], 415, 364, up=spec['up'])
             image.paste(inset, (12 + 420*i, 12))
+    elif spec['type'] == 'rim':
+        # Keep the sprocket at the same end in both panels. Enlarge each
+        # opening along the axle axis on its own side of the tyre.
+        size = (1140, 440)
+        image = Image.new('RGB', size, 'white')
+        gear, rim, tyre = (parts[k] for k in spec['parts'])
+        side = spec['side']
+        for i in range(2):
+            turn = g.rotation(180*i, 'y', rim[2][:3, 3])
+            wheel = (*rim[:2], turn @ rim[2], True)
+            hub = gear[2].copy()
+            hub[0, 3] += side * 40
+            pieces = [(*gear[:2], hub, True), wheel, (*tyre, True)]
+            panel = draw.straight(pieces, [0, -.1, 1], 550, 233)
+            image.paste(panel, (10+570*i, 4))
+            # The cross at the far end is visible through the round
+            # counterbore. Mark only the entrance nearest the viewer.
+            centre = 285 + 570*i + 42*side
+            for direction in (-1, 1):
+                face = draw.straight([wheel], [direction, 0, 0], 180, 180, zoom=6)
+                scale = 3
+                overlay = Image.new('RGBA', (180*scale, 180*scale))
+                pen = ImageDraw.Draw(overlay)
+                if direction == side*(-1 if i else 1):
+                    pen.ellipse((36*scale,)*2 + (144*scale,)*2, fill='white')
+                    pen.ellipse((40*scale,)*2 + (140*scale,)*2, outline=draw.GREEN, width=11*scale)
+                else:
+                    outline = draw.socket_marks.cross_outline(np.zeros(3), np.array([0, 0, 1]), [1, 0, 0])
+                    vertices = [tuple((xy[:2]*6 + 90)*scale) for xy in outline]
+                    draw.socket_marks.draw_cross(pen, vertices, draw.GREEN, 5*scale)
+                overlay = overlay.resize(face.size, Image.Resampling.LANCZOS)
+                face.paste(overlay, (0, 0), overlay)
+                mask = Image.new('L', face.size)
+                ImageDraw.Draw(mask).ellipse((0, 0, 179, 179), fill=255)
+                x = centre - direction*108
+                image.paste(face, (x-90, 243), mask)
+                leader = ImageDraw.Draw(image)
+                line = [(x, 242), (centre-direction*44, 191)]
+                leader.line(line, fill='white', width=9)
+                leader.line(line, fill=(99, 117, 135), width=4)
+            draw.tick(image, not i, (24+570*i, 20))
+        ImageDraw.Draw(image).line([(570, 24), (570, 416)], fill=(201, 216, 229), width=3)
     elif spec['type'] == 'opposite':
         disc, first, second = [parts[key] for key in spec['parts']]
         pivot = disc[2][:3, 3]
-        for i in range(2):
-            turned = g.rotation(60*i, 'x', pivot) @ second[2]
-            inset = draw.straight([(*disc, False), (*first, True), (*second[:2], turned, True)],
-                                  [-spec['side'], 0, 0], 415, 365)
-            draw.tick(inset, not i, (5, 5))
-            image.paste(inset, (12 + 420*i, 12))
+        size = (1260, 388)
+        image = Image.new('RGB', size, 'white')
+        # All three pairs are diametral. Only the horizontal pair aligns
+        # with the keyed motor hub when the long slot is upright.
+        for i, angle in enumerate((0, 60, -60)):
+            turn = g.rotation(angle, 'x', pivot)
+            pins = [(*p[:2], turn @ p[2], True) for p in (first, second)]
+            inset = draw.straight([(*disc, False), *pins], [-spec['side'], 0, 0], 408, 364)
+            pen = ImageDraw.Draw(inset)
+            for y in (28, 54, 80, 268, 294, 320):
+                pen.line((204, y, 204, y+16), width=5, fill=draw.DARK)
+            draw.tick(inset, not i, (10, 5))
+            image.paste(inset, (6 + 420*i, 12))
     else:
         # Look perpendicular to the shaft with all the seated ends in frame.
         # Draw the shaft through a window in the cut pieces using the same projection.
@@ -115,7 +180,10 @@ def section(spec, parts, dest, plan):
             raise ValueError(f'End-on view of {spec["shaft"]}')
         up = np.cross(axis, eye) * (-1 if spec.get('flip') else 1)
         lo, hi = draw.frame(shaft, eye, 0, up)
-        width, height = 836, 364
+        if spec.get('narrow'):
+            size = (716, 716)
+            image = Image.new('RGB', size, 'white')
+        width, height = size[0] - 24, size[1] - 24
         scale = min(width/(hi[0]-lo[0]+30), height/(hi[1]-lo[1]+30))
         origin = (lo+hi)/2 - np.array([width, height])/(2*scale)
         args = eye, width, height, (*origin, scale), 2, up
@@ -125,6 +193,22 @@ def section(spec, parts, dest, plan):
         # The antialiased edge includes a fine white separator.
         image.paste(Image.fromarray(np.where(mask[..., None] > 0, front, back).astype(np.uint8)),
                     (12, 12))
+        if side := spec.get('hub'):
+            # A face view separates the three socket mouths that overlap
+            # with arrowheads on the exploded wheel view.
+            motor = parts[spec['parts'][0]]
+            axis = [side, 0, 0]
+            rings = []
+            for z in (-20, 0, 20):
+                centre = (80*side, 0, z)
+                key = draw.socket_marks.Socket(0, motor[0], centre, None if z else (0, 1, 0))
+                rings.append(((90*side, 0, z), axis, key))
+            hub = draw.step(dest, None, [motor], [], axis, boxparts=[], rings=rings,
+                            focus=([-33, -33], [33, 33]), W=364, H=364)
+            holder = Image.new('RGB', (1240, 388), 'white')
+            holder.paste(image, (0, 0))
+            holder.paste(hub, (864, 12))
+            image, size = holder, holder.size
         if spec.get('compare'):
             # Compare the two ends in the same projection as the seated pins.
             holder = Image.new('RGB', (1220, 388), 'white')
@@ -189,7 +273,23 @@ def render(folder, numbers):
         if step['id'] in plan['localJoints']:
             moving = range(len(prior), len(prior) + len(step['join']))
         draw._p.joints = partial(fitted, joints, moving=moving)
-        if groups:
+        if step['id'] == 'sort-leads':
+            # The loose EV3 from the preceding step still lies on the table.
+            # Keep it separate from the chassis until the next drawing.
+            chassis = draw.step(dest, n, prior, [], step['eye'], W=680, H=890,
+                                cables=options['cables'], tags=options['tags'], boxparts=[])
+            loose = frames[n-2]
+            draw.coloured.cache_clear()
+            leads = [plan['routes'][key] for key in loose.step['routes']]
+            brick = draw.step(dest, None, [parts[k] for k in loose.before], [],
+                              loose.step['eye'], W=730, H=690, boxparts=[],
+                              cables=[(r['points'], r['colour']) for r in leads],
+                              tags=loose.step['tags'])
+            picture = Image.new('RGB', (1430, 890), 'white')
+            picture.paste(chassis)
+            picture.paste(brick, (690, 154))
+            ImageDraw.Draw(picture).line((684, 148, 684, 841), fill=(201, 216, 229), width=3)
+        elif groups:
             scale = draw.SMALL
             try:
                 if step['id'] in plan['wideViews']:

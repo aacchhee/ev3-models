@@ -76,11 +76,13 @@ def verify(path):
         close("drive axle", axle.x, side*X)
         close("axle centre", axle.p, motor.at(x=2.1*side))
         close("rim centre", rim.p, motor.at(x=3.5*side))
+        close("round rim face towards sprocket", rim.z, side*X)
         match("hub sockets", [p.at(x=.5) for p in pins],
               [motor.at(x=side,y=i) for i in (-1,1)])
         match("disc centres", [disc.p for disc in discs],
               [motor.at(x=side*d) for d in (1.75,2.25)])
         for disc in discs:
+            parallel("upright centre slot", disc.x, Y)
             match("opposite disc holes", [disc.at(y=i) for i in (-1,1)],
                   [p.p + (disc.p.x-p.p.x)*X for p in pins])
     gyro = m.one(99380)

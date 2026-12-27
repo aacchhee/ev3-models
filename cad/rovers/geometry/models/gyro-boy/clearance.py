@@ -89,22 +89,55 @@ def path(points):
     return q, free, arc[-1]/25, 1/curvature.max()
 
 
+def check_support(key, line, model):
+    """Use the loose brick's own back plane before it moves onto the chassis."""
+    rests = {'A-rest': 183, 'D-rest': 184, '2-rest': 147, '3-rest': 147}
+    loose = key in ('colour-free', 'range-free')
+    if loose:
+        # Screen upwards, battery on the table. Local Y points into the desk.
+        normal = np.array([0, .8, -.6])
+        floor = (model[283] @ normal).max()
+        height = floor - line @ normal
+    else:
+        floor = model[61][:, :, 1].max()
+        height = floor - line[:, 1]
+    arc = np.r_[0, np.linalg.norm(np.diff(line, axis=0), axis=1).cumsum()]
+    radius = np.where((arc < 24) | (arc > arc[-1]-24), 8, RADIUS)
+    if (height < radius).any():
+        raise ValueError(f'{key} crosses the tabletop')
+    if key in rests:
+        gap = clearance(scene([model[rests[key]]]), line)
+    elif loose or key in ('1-rest', '4-rest'):
+        gap = height[-1] - radius[-1]
+    else:
+        return
+    print(f'{key}: support gap {gap*.4:.3f} mm')
+    if not 0 <= gap <= .25:
+        raise ValueError(f'Check support for {key}')
+
+
 def check_cables(routes, model, frames):
     view = scene(model.values())
+    brick = scene([model[205], model[283]])
     paths = {}
     plugs = {'gyro': '2', 'touch': '3', 'A-free': 'A', 'D-free': 'D',
              'colour-free': '1', 'range-free': '4'}
+    staged = [p+'-rest' for p in 'AD2314']
+    plugs.update({k: k[0] for k in staged})
     for key, route in routes.items():
         stock = LENGTHS[plugs.get(key, key)]
         paths[key], free, length, bend = path(route['points'])
-        gap = clearance(view, free)
+        check_support(key, paths[key], model)
+        loose = key in ('colour-free', 'range-free')
+        gap = clearance(brick if loose else view, free)
         print(f'{key}: {length:.2f}/{stock} cm, least sampled bend radius {bend*.4:.2f} mm, '
               f'surface gap {gap*.4:.2f} mm')
         if length > stock or gap <= 0 or bend <= RADIUS:
             raise ValueError(f'Check cable {key}')
     # Loose leads are held clear of each other before the final connections.
-    for stage in [list(plugs), ['A', 'D', 'gyro', 'touch', 'colour-free', 'range-free'],
-                  ['A', 'D', '2', '3', 'colour-free', 'range-free'], list(LENGTHS)]:
+    for stage in [['gyro', 'touch', 'A-free', 'D-free'], ['colour-free', 'range-free'],
+                  staged, ['A', 'D', *staged[2:]], ['A', 'D', '2', '3', *staged[4:]],
+                  ['A', 'D', '2', '3', '1', '4-rest'], list(LENGTHS)]:
         gap, pair = min((cKDTree(paths[i]).query(paths[j])[0].min(), i+' / '+j)
                         for i, j in combinations(stage, 2))
         print(f'Closest centrelines {pair}: {gap*.4:.2f} mm')
@@ -120,9 +153,12 @@ def check_joins(frames, model, paths):
     sensors = ['gyro', 'touch']
     one_drive = sensors + ['A-free']
     drives = one_drive + ['D-free']
+    rails = ['A', 'D', '2', '3', '1-rest', '4-rest']
     joins = {'mount-motor': (sensors, ['touch']),
              'right-slope': (one_drive, []), 'left-upright': (one_drive, []),
-             'left-slope': (drives, []), 'seat-ev3': (drives, ['colour-free', 'range-free'])}
+             'left-slope': (drives, []),
+             'seat-ev3': (['A-rest', 'D-rest', '2-rest', '3-rest'], ['1-rest', '4-rest']),
+             'right-rail': (rails, []), 'right-lower': (rails, []), 'right-cover': (rails, [])}
     by_name = {frame.step['id']: frame for frame in frames}
     for name, (fixed, moving) in joins.items():
         fixed = [k for k in fixed if k not in moving]
@@ -193,10 +229,11 @@ def check_stance(model):
         tooth = points([k])[:, 2]
         if tooth.min() > -227 or tooth.max() > -168:
             raise ValueError(f'Tooth {k} must point to the green pad')
-    post = points([42, 43, 46, 47, 48])
-    sensor = points([136])
-    gap = post[:, 1].min()-sensor[:, 1].max()
-    print(f'Post and switch vertical envelope difference: {gap*.4:+.2f} mm')
+    bottom = points([136])[:, 1].max()
+    gaps = [points([key])[:, 1].min()-bottom for key in (46, 42, 43)]
+    print('Housing to block and white beams (mm):', *(round(g*.4, 2) for g in gaps))
+    if not np.allclose(gaps, [1, 2, 2], rtol=0, atol=.01):
+        raise ValueError('Check the support under the rear touch sensor')
 
 
 def main():
