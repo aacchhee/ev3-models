@@ -4,6 +4,8 @@ Illustrated
 
 [LDraw model](../../cad/classroom/geometry/models/droidbot-2/model.ldr)
 
+[Step plan](../../cad/classroom/geometry/models/droidbot-2/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
 Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf)
 
 [Python profiles](profile.json) · `droidbot-2`
