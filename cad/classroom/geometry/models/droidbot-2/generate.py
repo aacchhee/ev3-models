@@ -77,6 +77,24 @@ def stage(path, output):
                                      encoding='utf8')
 
 
+def fit_column(image):
+    """Keep the step number over the drawing when a portrait view uses a wide canvas."""
+    from PIL import ImageChops
+
+    ink = ImageChops.invert(image)
+    left, top, right, bottom = ink.getbbox()
+    if (right-left) * (bottom-top) >= .75 * image.width * image.height:
+        return image
+    header = ink.crop((0, 0, image.width, 128)).getbbox()
+    body = ink.crop((0, 128, image.width, image.height)).getbbox()
+    if not header or not body or body[0] < header[2] or body[1] < 1:
+        return image
+    margin = 25
+    column = image.crop((body[0]-margin, 0, body[2]+margin, image.height))
+    column.paste(image.crop(header), (margin, header[1]))
+    return column
+
+
 def credit(path):
     """Include the same credit records that the shared catalogue verifies."""
     from PIL import Image, PngImagePlugin
@@ -92,6 +110,8 @@ def credit(path):
     info.add_text('LDraw', 'Parts from LDraw.org (CC BY 2.0 and 4.0).')
     with Image.open(path) as source:
         picture = source.convert('RGB')
+    if path.parent.name == 'cad-tracked':
+        picture = fit_column(picture)
     picture.save(path, pnginfo=info)
 
 
