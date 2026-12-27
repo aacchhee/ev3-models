@@ -34,14 +34,21 @@ figcaption {display: none}
 footer {font-size: .88rem; margin-top: 1rem; border-top: 1px solid #c9d0d4; padding-top: .5rem}
 @media (orientation: portrait) {
   .views {display: block}
-  .views img.inset {max-height: 24vh}
+  .views > :nth-child(2) img {max-height: 24vh}
   .views img {max-height: 36vh}
 }
 @media print {
   nav {position: static}
   nav > :not(strong) {display: none}
   .stage[hidden] {display: block !important}
-  .stage {break-after: page}
+  .stage + .stage {break-before: page}
+  .stage {break-inside: avoid; padding-bottom: 22mm}
+  .views {display: block}
+  .views figure, .views p {margin: 0}
+  .views img {display: block; max-height: 144mm}
+  .views > :not(:only-child) img {max-height: 91mm}
+  .views > :nth-child(2) img {margin-top: 3mm; max-height: 54mm}
+  footer {position: fixed; bottom: 0; left: 0; right: 0; font-size: 9pt}
 }
 </style>
 <nav>
@@ -64,7 +71,6 @@ footer {font-size: .88rem; margin-top: 1rem; border-top: 1px solid #c9d0d4; padd
 ## Before you start
 
 Use one 45544 set with its rechargeable pack. Reserve four 25 cm, two 35 cm and one 50 cm cable. Start with the stand. Keep the EV3 off. From step 66 a helper holds the robot upright. Coloured lines show where the black cables go.
-Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Some steps are in a different order and the cables follow different paths.
 
 :::
 
@@ -73,7 +79,6 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ## Før du begynner
 
 Bruk ett sett 45544 med batteripakken. Legg av fire kabler på 25 cm, to på 35 cm og én på 50 cm. Begynn med stativet. Hold EV3 avslått. Fra trinn 66 holder en hjelper roboten oppreist. Fargede linjer viser hvor de svarte kablene skal gå.
-Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Noen trinn har fått ny rekkefølge, og kablene er lagt på en annen måte.
 
 :::
 
@@ -82,7 +87,6 @@ Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org 
 ## Перед началом
 
 Возьмите набор 45544 с аккумулятором. Отложите четыре кабеля по 25 см, два по 35 см и один на 50 см. Начните с подставки. Оставьте EV3 выключенным. Начиная с шага 66 помощник держит робота вертикально. Цветные линии показывают путь чёрных кабелей.
-Оригинальная модель LEGO. Иллюстрации заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Изменены порядок некоторых шагов и прокладка кабелей.
 
 :::
 
@@ -91,7 +95,6 @@ Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org 
 ## Vor dem Bau
 
 Verwende ein Set 45544 mit Akku. Lege vier Kabel mit 25 cm, zwei mit 35 cm und eins mit 50 cm bereit. Beginne mit dem Ständer. Lass den EV3 ausgeschaltet. Ab Schritt 66 hält dein Helfer den Roboter aufrecht. Farbige Linien zeigen den Verlauf der schwarzen Kabel.
-Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Die Reihenfolge einiger Schritte und die Kabelführung wurden geändert.
 
 :::
 
@@ -108,6 +111,11 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 ```{=html}
 </main>
 <footer>
+<span lang="en">Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Some steps are in a different order and the cables follow different paths.</span>
+<span lang="nb">Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Noen trinn har fått ny rekkefølge, og kablene er lagt på en annen måte.</span>
+<span lang="ru">Оригинальная модель LEGO. Иллюстрации заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Изменены порядок некоторых шагов и прокладка кабелей.</span>
+<span lang="de">Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Die Reihenfolge einiger Schritte und die Kabelführung wurden geändert.</span>
+<br>
 LEGO Education · Gyro Boy · 45544 ·
 <a href="https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us">LEGO PDF</a> ·
 <a href="https://creativecommons.org/licenses/by-sa/4.0/">© Brick Studio · CC BY-SA 4.0</a> ·
@@ -131,6 +139,9 @@ function show(index) {
   chooser.replaceChildren(...pages.map((page, i) =>
     new Option(i ? terms[1] + ' ' + i + ' / ' + (pages.length-1) : terms[0], i)));
   chooser.value = index;
+  document.querySelectorAll('footer [lang]').forEach(credit => {
+    credit.hidden = credit.lang !== language.value;
+  });
   language.setAttribute('aria-label', terms[4]);
   chooser.setAttribute('aria-label', terms[1]);
   back.setAttribute('aria-label', terms[2]);

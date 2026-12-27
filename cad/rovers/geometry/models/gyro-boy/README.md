@@ -90,7 +90,15 @@ plan.json controls the 202 reader steps. The LDraw STEP separators group
 mechanical checks independently of the assembly order. The plan also holds
 captions, pages, camera directions, pulls, sections and cable control points.
 The renderer uses the common drawing and socket tools. The optional Quarto
-manual includes the generated four-language _steps.qmd.
+manual includes the generated four-language _steps.qmd. After importing
+the checked drawings and step text, run the following from the repository
+root with Quarto 1.9.35. Render in the source folder to embed the local
+illustrations. Select a language before printing the overview and steps.
+
+```sh
+(cd cad/rovers/geometry/models/gyro-boy && quarto render manual.qmd)
+mv cad/rovers/geometry/models/gyro-boy/manual.html build/gyro-boy/
+```
 
 Compare the scratch output in build/gyro-boy before replacing the three text
 files here and model.json, cover.webp, N.webp and N-d.webp in robots/gyro-boy/guide.

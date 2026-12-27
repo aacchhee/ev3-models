@@ -5330,7 +5330,7 @@
 ## 110 · Gyro og bakre motor
 
 1. Sentrer gummileddet på den korte akslingen.
-2. La det andre hullet vende ned.
+2. La det andre hullet være under akslingen.
 
 :::
 
