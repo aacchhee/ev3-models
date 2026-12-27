@@ -4,7 +4,7 @@
 
 [Return to the driving base](../BUILD.md)
 
-Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md).
+Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md). Brick Studio split and reordered some steps and changed the cable routes in this guide.
 
 ## Assembly
 

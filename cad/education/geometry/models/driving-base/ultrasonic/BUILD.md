@@ -6,7 +6,7 @@
 
 Start with the wired base. The drawings show this module on its own until the mounting step. Other accessories are omitted for clarity.
 
-Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md).
+Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md). Brick Studio split and reordered some steps and changed the cable routes in this guide.
 
 ## Assembly
 

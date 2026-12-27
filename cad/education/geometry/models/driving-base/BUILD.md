@@ -38,7 +38,7 @@ Use 56 mm as the wheel diameter and 120 mm as the distance between tyre centres.
 
 [Parts by module](PARTS.md) · [Rebuild and check the drawings](README.md)
 
-Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../ldraw/AUTHORS.md).
+Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../ldraw/AUTHORS.md). Brick Studio split and reordered some steps and changed the cable routes in this guide.
 
 ## Assembly
 

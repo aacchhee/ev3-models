@@ -117,10 +117,10 @@
       "id": "color-down-03",
       "refs": [],
       "text": [
-        ["Line up both holes in the mount.", "Slide onto the right axle, thick beam first."],
-        ["Rett inn begge hullene i festet.", "Tre holderen på høyre aksel med den tykke bjelken først."],
-        ["Совместите оба отверстия крепления.", "Наденьте на правую ось толстой балкой вперёд."],
-        ["Richte beide Löcher der Halterung aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the right axle, thick beam first."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på høyre aksel med den tykke bjelken først."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на правую ось толстой балкой вперёд."],
+        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
       ],
       "eye": [1, -0.32, 1],
       "optional": 1,

@@ -6,9 +6,9 @@ color-sorter:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
   materials:
-    - ["4 shallow cups and a ruler, separate from the set", "4 lave kopper og en linjal utenom settet", "4 низкие чашки и линейка, в набор не входят", "4 flache Schalen und ein Lineal zusätzlich zum Set"]
+    - ["4 shallow cups (40 mm diameter) and a ruler, separate from the set", "4 lave kopper (40 mm i diameter) og en linjal utenom settet", "4 низкие чашки (диаметр 40 мм) и линейка, в набор не входят", "4 flache Schalen (40 mm Durchmesser) und ein Lineal zusätzlich zum Set"]
   fit:
-    - ["Have a helper ready for steps 67, 112, 199–203 and 223–229.", "Be noen hjelpe deg i trinn 67, 112, 199–203 og 223–229.", "Попросите кого-нибудь помочь на шагах 67, 112, 199–203 и 223–229.", "Bitte jemanden, dir bei den Schritten 67, 112, 199–203 und 223–229 zu helfen."]
+    - ["Have a helper ready for steps 67, 103, 112–114, 199–203 and 223–229.", "Be noen hjelpe deg i trinn 67, 103, 112–114, 199–203 og 223–229.", "Попросите кого-нибудь помочь на шагах 67, 103, 112–114, 199–203 и 223–229.", "Bitte jemanden, dir bei den Schritten 67, 103, 112–114, 199–203 und 223–229 zu helfen."]
     - ["Switch off for assembly and hand checks. Leave hidden parts and cables in place.", "Slå av under bygging og manuell kontroll. La skjulte deler og kabler sitte på.", "Отключите питание при сборке и ручной проверке. Не снимайте скрытые детали и кабели.", "Schalte zum Bauen und Prüfen von Hand den EV3 aus. Lass verdeckte Teile und Kabel montiert."]
   code:
     - ["For longer trials, reuse the two samples of each colour. Count readings. Use blue, green and yellow for cups 1–3 and red for cup 4.", "Bruk de to prøvene av hver farge flere ganger i lange forsøk. Tell avlesninger. Bruk blå, grønn og gul i kopp 1–3 og rød i kopp 4.", "В длинных сериях используйте по два образца каждого цвета повторно. Считайте показания. Для чашек 1–3 возьмите синий, зелёный и жёлтый, для чашки 4 — красный.", "Nutze die beiden Proben jeder Farbe bei längeren Versuchen mehrmals. Zähle die Messungen. Verwende Blau, Grün und Gelb für Schalen 1–3 und Rot für Schale 4."]

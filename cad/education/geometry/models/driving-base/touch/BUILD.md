@@ -6,7 +6,7 @@
 
 Start with the wired base. The drawings show this module on its own until the mounting step. Other accessories are omitted for clarity.
 
-Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md).
+Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us). Redrawn by Brick Studio with parts from [LDraw.org](../../../../../../ldraw/AUTHORS.md). Brick Studio split and reordered some steps and changed the cable routes in this guide.
 
 ## Assembly
 
@@ -33,7 +33,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 81 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=4)
 
-1. Line up both holes in the mount.
+1. Align the holes in the thick beam, sensor foot and lever.
 2. Slide onto the left axle, thick beam first.
 
 ![Touch sensor step 81](../../../../../../robots/driving-base/guide/81.webp)

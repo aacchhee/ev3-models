@@ -487,7 +487,8 @@ def pages(groups, guide):
                 text.extend(["Start with the wired base. The drawings show this module on its own "
                              "until the mounting step. Other accessories are omitted for clarity.", ""])
         text.extend([f"Original design by {source}. Redrawn by Brick Studio with parts from "
-                     f"[LDraw.org]({root}/ldraw/AUTHORS.md).", "", "## Assembly", ""])
+                     f"[LDraw.org]({root}/ldraw/AUTHORS.md). Brick Studio split and reordered some "
+                     "steps and changed the cable routes in this guide.", "", "## Assembly", ""])
         for frame in frames:
             number += 1
             step = frame.step

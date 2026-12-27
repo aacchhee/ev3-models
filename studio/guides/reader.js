@@ -139,7 +139,9 @@ function drawing(area,label,step,caption=t('step')+' '+step) {
   button.onclick=()=>{
     el('drawingTitle').textContent=name;
     el('detailScroll').replaceChildren(area.cloneNode(true));
-    setDetailZoom(false);
+    // In these plates the lengths are printed directly under the parts.
+    // Enlarge the tray on the first tap when the dialog is phone-sized.
+    setDetailZoom(label==='build' && !!button.closest('.coreBuild') && innerWidth<=480);
     el('largeDrawing').showModal();
   };
   return button;
@@ -475,6 +477,8 @@ function showCredits(course) {
   link.title=t(selected.kind==='model' ? 'model' : 'originalVersion');
   // Only a regular link. No player, thumbnails or requests to the video host.
   const video=el('videoLink');
+  const demonstrator={'driving-base':'Brick UP','color-sorter':'Brick UP','gyro-boy':'Laurens Valk'}[selected.id];
+  video.textContent=demonstrator ? t('originalVersion')+' · '+demonstrator+' (YouTube)' : 'YouTube';
   video.hidden=!selected.youtube || guide!==selected.id;
   if (video.hidden) video.removeAttribute('href');
   else video.href=selected.youtube;

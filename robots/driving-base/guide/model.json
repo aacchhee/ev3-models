@@ -68,10 +68,10 @@
     ]
   ],
   "credit": [
-    "Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0).",
-    "Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0).",
-    "Оригинальная конструкция LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0).",
-    "Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0)."
+    "Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio split and reordered some steps and changed the cable routes.",
+    "Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio delte opp og flyttet noen trinn og endret kabelføringen.",
+    "Оригинальная конструкция LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). В Brick Studio разделили некоторые шаги, изменили их порядок и прокладку кабелей.",
+    "Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat einige Schritte aufgeteilt und umgestellt und die Kabelführung geändert."
   ],
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "extra": [
@@ -804,10 +804,10 @@
     },
     {
       "text": [
-        "Line up both holes in the mount.\nSlide onto the right axle, thick beam first.",
-        "Rett inn begge hullene i festet.\nTre holderen på høyre aksel med den tykke bjelken først.",
-        "Совместите оба отверстия крепления.\nНаденьте на правую ось толстой балкой вперёд.",
-        "Richte beide Löcher der Halterung aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the right axle, thick beam first.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og armen.\nTre holderen på høyre aksel med den tykke bjelken først.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычаге.\nНаденьте на правую ось толстой балкой вперёд.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."
       ],
       "parts": "",
       "optional": 1,
@@ -870,10 +870,10 @@
     },
     {
       "text": [
-        "Line up both holes in the mount.\nSlide onto the right axle, thick beam first.",
-        "Rett inn begge hullene i festet.\nTre holderen på høyre aksel med den tykke bjelken først.",
-        "Совместите оба отверстия крепления.\nНаденьте на правую ось толстой балкой вперёд.",
-        "Richte beide Löcher der Halterung aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the right axle, thick beam first.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og armen.\nTre holderen på høyre aksel med den tykke bjelken først.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычаге.\nНаденьте на правую ось толстой балкой вперёд.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."
       ],
       "parts": "",
       "optional": 2,
@@ -936,10 +936,10 @@
     },
     {
       "text": [
-        "Line up both holes in the mount.\nSlide onto the left axle, thick beam first.",
-        "Rett inn begge hullene i festet.\nTre holderen på venstre aksel med den tykke bjelken først.",
-        "Совместите оба отверстия крепления.\nНаденьте на левую ось толстой балкой вперёд.",
-        "Richte beide Löcher der Halterung aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse."
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the left axle, thick beam first.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og armen.\nTre holderen på venstre aksel med den tykke bjelken først.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычаге.\nНаденьте на левую ось толстой балкой вперёд.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse."
       ],
       "parts": "",
       "optional": 3,
