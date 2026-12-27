@@ -1,8 +1,14 @@
 """Can the builder see every hole that takes a new part? Finds a view where they can.
 
 rings: (mouth centre, outward normal, hole id). A hole counts as seen when one of its mouths faces the viewer
-and three quarters of a ring round it are free. A new part counts as seen when half of what it would show alone is free."""
+and three quarters of its circle or cross are visible. A new part counts as seen when half of what it would show alone is free."""
 import numpy as np, open3d as o3d
+from pathlib import Path
+import sys
+
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+import socket_marks
+
 FREE,FACE,PART=.75,.3,.5
 def unit(v): v=np.array(v,float); return v/np.linalg.norm(v)
 class Sight:
@@ -11,7 +17,10 @@ class Sight:
         T=np.concatenate(tris).astype(np.float32); self.sc=o3d.t.geometry.RaycastingScene()
         self.sc.add_triangles(o3d.core.Tensor(T.reshape(-1,3)),o3d.core.Tensor(np.arange(len(T)*3,dtype=np.uint32).reshape(-1,3)))
         self.rings=rings; R=[]
-        for c,n,_ in rings:
+        for c,n,hole in rings:
+            if hole.arm is not None:
+                R.append(socket_marks.cross_samples(c,unit(n),hole.arm))
+                continue
             n=unit(n); e1=unit(np.cross(n,[1,0,0] if abs(n[0])<.9 else [0,1,0])); e2=np.cross(n,e1); a=np.linspace(0,2*np.pi,24,endpoint=False)
             R.append(np.array(c)+n*.8+9*(np.cos(a)[:,None]*e1+np.sin(a)[:,None]*e2))
         self.R=np.array(R).reshape(-1,24,3); self.N=np.array([unit(n) for _,n,_ in rings]).reshape(-1,3); rg=np.random.default_rng(seed); self.P=[]; self.own=[]
@@ -63,25 +72,11 @@ def plan(s,eye,turn=False):
     _,c,d=best; return c[3],(d[3] if c[4]-d[4] or c[5]-d[5] else None),c[4]&d[4]
 
 # --- from rows and moves, as in pull.py ---
-def _place(L,a,u):
-    """number of the hole line (a,u) in L, added when new. Holes on one line are one place for a pin."""
-    for k,(c,v) in enumerate(L):
-        if abs(u@v)>.999 and np.linalg.norm(np.cross(a-c,v))<1: return k
-    L.append((a,u)); return len(L)-1
 def marks(library,rows,shift):
-    """(mouth centre, outward normal, hole id) for every hole that takes a part in this step, in the pulled-apart drawing.
-    None on a part where every hole is used: nothing can go wrong there."""
     from pull import joints
-    J=[]; used={}
-    for i,h,_,_,so in joints(library,rows):
-        if np.linalg.norm(shift[i]-shift[h])<.1: continue
-        a,b=(np.array(x)+shift[h] for x in so); u=(b-a)/np.linalg.norm(b-a); _place(used.setdefault(h,[]),a,u); J.append((h,a,b,u))
-    out=[]
-    for h,a,b,u in J:
-        L=[]
-        for x,y in library.holes(rows[h][0]+'.dat'): x,y=np.array(x,float),np.array(y,float); _place(L,x,(y-x)/np.linalg.norm(y-x))
-        if len(used[h])<len(L): at=(h,rows[h][0],tuple(((a+b)/2).round().tolist())); out+=[(a,-u,at),(b,u,at)]
-    return out
+    return socket_marks.marks(library, rows, shift, joints(library, rows))
+
+
 def check(library,rows,moves,old,eye,whole=False):
     """rows: [part id, colour, position, matrix], the first `old` are in place. moves: [(row numbers, vector)], as for pull.pull.
     whole: the new parts are units built before, so their inner parts may be hidden, but not the pins that connect them.
@@ -95,5 +90,5 @@ def check(library,rows,moves,old,eye,whole=False):
     S=Sight(T,[] if whole else range(old,len(rows)),rg,tips=tips(joints(library,rows),sh,range(len(rows)) if whole else range(old))); h,p=S.look(eye); a,b,left=plan(S,eye)
     def shown(v):  # Only mouths that can be seen, so that no slivers of a ring show from behind a part.
         if v is None or not rg: return []
-        e=unit(v); f=S.free(S.R,e).mean(1)*((S.N@e)>.05); return [(np.array(c).tolist(),np.array(n).tolist()) for (c,n,_),x in zip(rg,f) if x>=.35]
+        e=unit(v); f=S.free(S.R,e).mean(1)*((S.N@e)>.05); return [socket_marks.renderer_mark(c,n,hole.arm) for (c,n,hole),x in zip(rg,f) if x>=.35]
     return dict(rings=shown(a),rings2=shown(b),hidden=(sorted(h),sorted(p)),eye=[float(x) for x in a],second=b and [float(x) for x in b],left=sorted(left))

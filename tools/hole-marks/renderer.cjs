@@ -89,7 +89,12 @@ function arrow([from,to],radius){
 //   after the arrows:   for(const r of rings)instances.push({faces:ring(r),m:camera,t:[0,0,0]});
 //   and set over:false, so that arrows start behind the new part they belong to and rings hide with their hole.
 // unit, cross and arrowInk are the renderer's own. Faces use the colour 'arrow'.
-function ring([centre,normal],inner=7.4,outer=10){
+function ring([centre,normal,outline],inner=7.4,outer=10){
+  // A cross comes from the receiver's axle-hole primitive, including its rotation.
+  if (outline) {
+    const middle=centre.map((c,k)=>c+.8*normal[k]);
+    return outline.map((point,i)=>['arrow',middle,point,outline[(i+1)%outline.length]]);
+  }
   const n=unit(normal),u=unit(cross(n,Math.abs(n[1])<.9?[0,1,0]:[1,0,0])),v=cross(n,u),sides=36,faces=[];
   const at=(r,i)=>centre.map((c,k)=>c+n[k]*.8+r*(u[k]*Math.cos(2*Math.PI*i/sides)+v[k]*Math.sin(2*Math.PI*i/sides)));
   for(let i=0;i<sides;i++){

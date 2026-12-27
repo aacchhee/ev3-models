@@ -148,6 +148,10 @@ def step(file,num,placed_,new,eye,arrows=(),W=1500,H=1200,labels=None,up=(0,-1,0
         q=[tuple(P(np.array(c0)+n*.8+9*(np.cos(t)*e1+np.sin(t)*e2))*k) for t in np.linspace(0,2*np.pi,49)]; zc=(cam@(np.array(c0)+n*.8)); N=cam@n
         zf=lambda X,Y,zc=zc,N=N: zc[2]-(N[0]*((X-10)/s+x0-zc[0])+N[1]*((Y-top)/s+y0-zc[1]))/N[2]+1.5
         mark=(lambda D:(D.polygon(q,fill=GREEN+(255,)),D.line(q,fill=(255,255,255,255),width=int(max(3,1.2*s)*k),joint='curve'))) if MODE=='dots' else (lambda D:(D.line(q,fill=(255,255,255,255),width=int(max(8,3.6*s)*k),joint='curve'),D.line(q,fill=GREEN+(255,),width=int(max(5,2.2*s)*k),joint='curve')))
+        if hole.arm is not None:
+            points = [tuple(P(point)*k) for point in socket_marks.cross_outline(c0,n,hole.arm)]
+            def mark(pen):
+                socket_marks.draw_cross(pen,points,GREEN,int(max(3,1.1*s)*k))
         seen[hole]=max(seen[hole],layer(mark,zf,lambda Y,X:np.ones(Y.shape,bool),.35))
     step.scale=s; step.busy=NW.copy()
     for c0,ax,_ in rings: q=P(c0); step.busy[max(0,int(q[1]-14*s)):int(q[1]+14*s),max(0,int(q[0]-14*s)):int(q[0]+14*s)]=True
@@ -172,24 +176,13 @@ import importlib.util
 _s=importlib.util.spec_from_file_location('pull','tools/drawing/geometry/pull.py'); _p=importlib.util.module_from_spec(_s); _s.loader.exec_module(_p)
 from sight import Sight,plan
 from sight import tips
-def lines_(part): 
-    """hole lines of a part: holes on one line are one place for a pin"""
-    L=[]
-    for a,b in g.lib.holes(part+'.dat'):
-        a,b=np.array(a,float),np.array(b,float); u=(b-a)/np.linalg.norm(b-a)
-        if not any(abs(u@v)>.999 and np.linalg.norm(np.cross(a-c,v))<1 for c,v in L): L.append((a,u))
-    return L
-def marks(rows,sh):
-    """rings on every hole that takes a part in this step, at both mouths. None where every hole of the part is used: nothing can go wrong there."""
-    J=[]; used={}
-    for i,h,ax,_,so in _p.joints(g.lib,rows):
-        if np.linalg.norm(sh[i]-sh[h])<.1: continue
-        a,b=(np.array(x)+sh[h] for x in so); u=(b-a)/np.linalg.norm(b-a); J.append((h,a,b,u)); L=used.setdefault(h,[])
-        if not any(abs(u@v)>.999 and np.linalg.norm(np.cross(a-c,v))<1 for c,v in L): L.append((a,u))
-    out=[]
-    for h,a,b,u in J:
-        if len(used[h])<len(lines_(rows[h][0])): at=(h,rows[h][0],tuple(((a+b)/2).round().tolist())); out+=[(a,-u,at),(b,u,at)]
-    return out
+import socket_marks
+
+
+def marks(rows, sh):
+    return socket_marks.marks(g.lib, rows, sh, _p.joints(g.lib, rows))
+
+
 REPORT={}
 def inset(im,pic,busy,size=None):
     """paste pic in a free corner"""

@@ -85,7 +85,12 @@ function arrow([from,to],radius){
   return faces;
 }
 // A ring marks the mouth of a hole that takes a new part. It lies flat on the part and hides with the hole.
-function ring([centre,normal],width){
+function ring([centre,normal,outline],width){
+  // A cross comes from the receiver's axle-hole primitive, including its rotation.
+  if (outline) {
+    const middle=centre.map((c,k)=>c+.8*normal[k]);
+    return outline.map((point,i)=>['arrow',middle,point,outline[(i+1)%outline.length]]);
+  }
   const inner=Math.min(7.4,10.4-width),outer=inner+width;
   const n=unit(normal),u=unit(cross(n,Math.abs(n[1])<.9?[0,1,0]:[1,0,0])),v=cross(n,u),sides=36,faces=[];
   const at=(r,i)=>centre.map((c,k)=>c+n[k]*.8+r*(u[k]*Math.cos(2*Math.PI*i/sides)+v[k]*Math.sin(2*Math.PI*i/sides)));
@@ -96,7 +101,7 @@ function ring([centre,normal],width){
   return faces;
 }
 function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
-  // The field guides pass the outline flag on its own. Arrows are pairs of points in model units, rings are [mouth, outward normal].
+  // The field guides pass the outline flag on its own. Arrows are pairs of points in model units, rings are [mouth, outward normal, optional cross outline].
   // With rings an arrow starts behind the new part that it belongs to and ends inside the ring.
   // focus: points that the picture must show. The rest of the model is cut off at its edges.
   const {seams=false,outline=options===true,arrows=[],rings=[],focus=null,over=!rings.length,credits=require('./credits.cjs').texts}=options;
