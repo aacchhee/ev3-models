@@ -11,6 +11,7 @@ Tegnet på nytt av Brick Studio med deler fra [LDraw.org](../../ldraw/AUTHORS.md
 Bruk ett sett 45544 og en ekstra fargesensor (95650) fra et annet 45544 eller 31313.
 Begge fargesensorene skal vende ned. La trykksensoren være frakoblet.
 Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
+Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre fargesensor.
 
 - [1 · Motorfeste](#trinn-1)
 - [19 · EV3 og kabler](#trinn-19)
@@ -206,10 +207,11 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 <img src="trays/centre-leads.png" alt="1× 25 cm, 1× 35 cm" width="212">
 
-1. Koble en kabel på 25 cm til den mellomstore motoren og en på 35 cm til gyroen.
-2. Hopp over den tredje kabelen på bildet. La kontakten på trykksensoren stå tom.
+1. Koble en kabel på 25 cm til den mellomstore motoren.
+2. Koble en kabel på 35 cm til gyrosensoren.
+3. La kontakten på trykksensoren stå tom.
 
-![Trinn 19](../../studio/guides/lessons/ev3lessons/droidbot-2/24.webp)
+![Trinn 19](../../studio/guides/lessons/cad-tracked/droidbot-2-centre-leads-p24.png)
 
 ### Trinn 20
 
@@ -239,7 +241,7 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 2. Merk venstre kabel B og høyre kabel C.
 3. Hold begge pluggene over bakrammen.
 
-![Trinn 22](../../studio/guides/lessons/ev3lessons/droidbot-2/29.webp)
+![Trinn 22](../../studio/guides/lessons/cad-tracked/droidbot-2-drive-leads-p29.png)
 
 ### Trinn 23
 
@@ -429,7 +431,7 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 1. Hold T-en med stammen pekende framover.
 2. Sett enden og midten av stammen på de to svarte pinnene i skinnen.
-3. Trykk midten av tverrstangen på den blå pinnen i den hvite støtten.
+3. Trykk tverrstangen på den blå pinnen i midten og den svarte i enden nærmest EV3.
 
 ![Trinn 44](../../studio/guides/lessons/cad-tracked/droidbot-2-t-lock-p60.png)
 
@@ -452,6 +454,8 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 1. Bygg to speilvendte vinkler.
 2. Sett en blå akselende i hvert krysshull og en svart pinne i hvert rundt hull.
+
+![Trinn 46](../../studio/guides/lessons/cad-tracked/droidbot-2-sensor-stops-p64.png)
 
 ![Trinn 46](../../studio/guides/lessons/ev3lessons/droidbot-2/64.webp)
 
@@ -511,14 +515,19 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 ### Trinn 53
 
-1. Før pluggen bakover mellom navene og gjennom åpningen i rammen.
+1. Før pluggen mellom navene og gjennom den store rammen.
+2. La roboten ligge opp ned.
+3. Senk den røde vinkelen bak motoren, én knott foran hullene.
 
-![Trinn 53](../../studio/guides/lessons/ev3lessons/droidbot-2/75.webp)
+![Trinn 53](../../studio/guides/lessons/cad-tracked/droidbot-2-line-up-sonar-p76.png)
+
+![Trinn 53](../../studio/guides/lessons/ev3lessons/droidbot-2/76.webp)
 
 ### Trinn 54
 
-1. Skyv sensoren bakover på de fremre pinnene.
-2. Trykk pinnene på vinkelen inn i den lille rammen.
+1. Drivmotoren nærmest deg er skjult her.
+2. Skyv én knott bakover.
+3. Trykk de fremre pinnene inn i sensoren og de bakre inn i rammen samtidig.
 
 ![Trinn 54](../../studio/guides/lessons/cad-tracked/droidbot-2-mount-sonar-p77.png)
 
@@ -539,8 +548,10 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 <img src="trays/outriggers.png" alt="2× 41678, 2× 4519 (3), 4× 2780" width="318">
 
-1. Bygg to gafler med svart pinne i hver fot.
+1. Sett de to svarte pinnene på innsiden av hver gaffel.
 2. La én knott av akselen stikke frem.
+
+![Trinn 56](../../studio/guides/lessons/cad-tracked/droidbot-2-outriggers-p81.png)
 
 ![Trinn 56](../../studio/guides/lessons/ev3lessons/droidbot-2/81.webp)
 
@@ -567,7 +578,7 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 ### Trinn 59
 
-1. Før sensorkabelen opp bak motorene og over venstre hjul.
+1. Før kabelen opp bak motorene og over plassen til venstre hjul.
 2. Se bort fra den ekstra kabelen i port 1 på bildet.
 
 ![Trinn 59](../../studio/guides/lessons/ev3lessons/droidbot-2/84.webp)
@@ -578,8 +589,6 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 2. Hold 1 og 3 ledige for farge.
 
 ![Trinn 60](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-sonar-p85.png)
-
-![Trinn 60](../../studio/guides/lessons/ev3lessons/droidbot-2/85.webp)
 
 ## Hjul og bakramme
 
@@ -650,6 +659,8 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 1. Sett korsendene på to blå pinner inn i hver sin mørkegrå kloss.
 2. Gjenta med de to svarte vinklene.
 3. Speilvend delene i hvert par og la de runde endene stikke ut.
+
+![Trinn 67](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-blocks-p92.png)
 
 ![Trinn 67](../../studio/guides/lessons/ev3lessons/droidbot-2/92.webp)
 
@@ -764,7 +775,7 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 ### Trinn 81
 
-1. Pek begge hjullagrene framover.
+1. La roboten ligge opp ned med begge hjullagrene pekende framover.
 2. Rett de svarte pinnene mot de hvite hjørnene bak og lagerpinnene mot hull 1 og 3 forfra.
 3. Trykk hver sidebjelke rett ned på begge festene.
 

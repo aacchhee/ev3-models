@@ -22,6 +22,8 @@ The complete source manual remains available. Where its assembly order or
 cabling differs, use the drawings and captions for this version.
 
 Fit the right brace from the open side after lowering the EV3 (23–28).
+With the drive inverted, lower the wired sensor behind the motor one stud
+forward of the holes, then slide back to seat all four pins (53–54).
 Mount the tail without the lower beams, then press each beam onto both
 supports (76–81). The short arms of the grey angles point back (85).
 Keep the sensor rails separate from the white front beam. Seat the front

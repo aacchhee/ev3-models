@@ -137,7 +137,7 @@
     "sonar-axle": 70,
     "sonar-blocks": 71,
     "sonar-lead": 73,
-    "line-up-sonar": 75,
+    "line-up-sonar": 76,
     "mount-sonar": 77,
     "brace-axle": 79,
     "outriggers": 81,
@@ -1917,26 +1917,30 @@
       "refs": [],
       "text": [
         [
-          "Connect a 25 cm cable to the medium motor and a 35 cm cable to the gyro.",
-          "Skip the third cable in the photo. Leave the touch socket empty."
+          "Plug a 25 cm cable into the medium motor.",
+          "Plug a 35 cm cable into the gyro sensor.",
+          "Leave the touch sensor unplugged."
         ],
         [
-          "Koble en kabel på 25 cm til den mellomstore motoren og en på 35 cm til gyroen.",
-          "Hopp over den tredje kabelen på bildet. La kontakten på trykksensoren stå tom."
+          "Koble en kabel på 25 cm til den mellomstore motoren.",
+          "Koble en kabel på 35 cm til gyrosensoren.",
+          "La kontakten på trykksensoren stå tom."
         ],
         [
-          "Подключите кабель 25 см к среднему мотору и 35 см к гироскопу.",
-          "Третий кабель на фото пропустите. Оставьте датчик касания неподключённым."
+          "Подключите кабель 25 см к среднему мотору.",
+          "Подключите кабель 35 см к гироскопу.",
+          "Оставьте датчик касания неподключённым."
         ],
         [
-          "Schließe ein 25-cm-Kabel am mittleren Motor und ein 35-cm-Kabel am Gyrosensor an.",
-          "Lass das dritte Kabel auf dem Foto weg. Der Tastsensor bleibt frei."
+          "Schließe ein 25 cm langes Kabel am mittleren Motor an.",
+          "Schließe ein 35 cm langes Kabel am Gyrosensor an.",
+          "Lass die Buchse am Tastsensor frei."
         ]
       ],
       "eye": [
-        1,
-        -0.6,
-        0.8
+        -1,
+        -1.2,
+        -0.12
       ],
       "routes": [
         "tool",
@@ -1972,9 +1976,9 @@
         ]
       ],
       "eye": [
-        -0.75,
         -1,
-        0.53
+        -1,
+        0
       ],
       "pull": [
         [
@@ -2003,6 +2007,10 @@
         148,
         74,
         149
+      ],
+      "routes": [
+        "tool",
+        "gyro"
       ]
     },
     {
@@ -2033,9 +2041,9 @@
         ]
       ],
       "eye": [
-        -0.7,
         -1,
-        0.36
+        -1,
+        0
       ],
       "pull": [
         [
@@ -2062,6 +2070,10 @@
         152,
         153,
         154
+      ],
+      "routes": [
+        "tool",
+        "gyro"
       ]
     },
     {
@@ -2090,13 +2102,39 @@
         ]
       ],
       "eye": [
-        1,
-        -0.6,
-        0.8
+        -1,
+        -0.63,
+        0
       ],
       "routes": [
+        "tool",
+        "gyro",
         "leftDrive",
         "rightDrive"
+      ],
+      "tags": [
+        [
+          "B",
+          [
+            -250,
+            -125,
+            -40
+          ],
+          64,
+          10,
+          901
+        ],
+        [
+          "C",
+          [
+            -250,
+            -125,
+            -160
+          ],
+          -64,
+          10,
+          906
+        ]
       ]
     },
     {
@@ -3356,22 +3394,22 @@
         [
           "Hold the T with its stem pointing forward.",
           "Fit the tip and middle of the stem onto the two black pins in the rail.",
-          "Press the centre of the crossbar onto the blue pin in the white brace."
+          "Press the crossbar onto blue at the centre and black at the end nearest the EV3."
         ],
         [
           "Hold T-en med stammen pekende framover.",
           "Sett enden og midten av stammen på de to svarte pinnene i skinnen.",
-          "Trykk midten av tverrstangen på den blå pinnen i den hvite støtten."
+          "Trykk tverrstangen på den blå pinnen i midten og den svarte i enden nærmest EV3."
         ],
         [
           "Направьте ножку Т-детали вперёд.",
           "Наденьте конец и середину ножки на два чёрных штифта на рейке.",
-          "Наденьте середину перекладины на синий штифт в белой опоре."
+          "Наденьте перекладину серединой на синий штифт, а концом со стороны EV3 на чёрный."
         ],
         [
           "Halte das T mit dem Stiel nach vorn.",
           "Setze die Spitze und die Mitte des Stiels auf die beiden schwarzen Stifte der Schiene.",
-          "Drücke die Mitte des Querbalkens auf den blauen Stift der weißen Stütze."
+          "Setze die Mitte des Querbalkens auf den blauen Stift und das Ende zum EV3 auf den schwarzen."
         ]
       ],
       "eye": [
@@ -3394,6 +3432,7 @@
       "draw": [
         43,
         46,
+        169,
         48,
         49,
         50,
@@ -3471,26 +3510,40 @@
       ],
       "eye": [
         1,
-        -0.6,
-        0.8
+        -1,
+        0.55
       ],
       "only": [],
       "pull": [
         [
           [
-            172,
-            173,
-            174,
-            175,
-            176,
-            177
+            172
           ],
           [
             0,
+            -48,
+            0
+          ]
+        ],
+        [
+          [
+            174
+          ],
+          [
+            62,
             0,
             0
           ]
         ]
+      ],
+      "fixed": [
+        173,
+        176
+      ],
+      "draw": [
+        173,
+        172,
+        174
       ]
     },
     {
@@ -3816,22 +3869,30 @@
       "refs": [],
       "text": [
         [
-          "Lead the plug back between the hubs and through the frame opening."
+          "Pass the plug between the hubs and through the large frame.",
+          "Keep the robot upside down.",
+          "Lower the red bracket behind the motor, one stud forward of the holes."
         ],
         [
-          "Før pluggen bakover mellom navene og gjennom åpningen i rammen."
+          "Før pluggen mellom navene og gjennom den store rammen.",
+          "La roboten ligge opp ned.",
+          "Senk den røde vinkelen bak motoren, én knott foran hullene."
         ],
         [
-          "Проведите штекер назад между ступицами через проём рамы."
+          "Пропустите штекер между ступицами и через большую раму.",
+          "Оставьте робота дном вверх.",
+          "Опустите красный уголок за мотором на одно деление впереди отверстий."
         ],
         [
-          "Führe den Stecker zwischen den Naben nach hinten durch die Rahmenöffnung."
+          "Führe den Stecker zwischen den Naben durch den großen Rahmen.",
+          "Lass den Roboter umgedreht liegen.",
+          "Senke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab."
         ]
       ],
       "eye": [
-        1,
-        -0.6,
-        0.8
+        0.37,
+        0.45,
+        1
       ],
       "only": [
         21,
@@ -3853,26 +3914,30 @@
       "refs": [],
       "text": [
         [
-          "Slide the sensor back onto the front pins.",
-          "Seat the bracket pins in the small frame."
+          "The nearer drive motor is hidden here.",
+          "Slide back one stud.",
+          "Seat the front pins in the sensor and the rear pins in the frame together."
         ],
         [
-          "Skyv sensoren bakover på de fremre pinnene.",
-          "Trykk pinnene på vinkelen inn i den lille rammen."
+          "Drivmotoren nærmest deg er skjult her.",
+          "Skyv én knott bakover.",
+          "Trykk de fremre pinnene inn i sensoren og de bakre inn i rammen samtidig."
         ],
         [
-          "Сдвиньте датчик назад на передние штифты.",
-          "Введите штифты уголка в малую раму."
+          "Ближний приводной мотор здесь скрыт.",
+          "Сдвиньте узел на одно деление назад.",
+          "Передние штифты войдут в датчик, а задние одновременно с ними в раму."
         ],
         [
-          "Schiebe den Sensor nach hinten auf die vorderen Stifte.",
-          "Setze die Winkelstifte in den kleinen Rahmen."
+          "Der nähere Antriebsmotor ist im Bild ausgeblendet.",
+          "Schiebe die Einheit eine Noppe zurück.",
+          "Dabei greifen die vorderen Stifte in den Sensor und die hinteren gleichzeitig in den Rahmen."
         ]
       ],
       "eye": [
-        1,
-        0.8,
-        0.31
+        -0.12,
+        0.33,
+        1
       ],
       "join": [
         21,
@@ -3905,15 +3970,15 @@
             171
           ],
           [
-            148,
+            20,
             0,
             0
           ]
         ]
       ],
       "draw": [
-        7,
         80,
+        34,
         32,
         172,
         173,
@@ -4001,46 +4066,60 @@
       ],
       "text": [
         [
-          "Build two forks with a black pin in each foot.",
+          "Insert the two black pins on the inside of each fork.",
           "Leave one stud of axle pointing forward."
         ],
         [
-          "Bygg to gafler med svart pinne i hver fot.",
+          "Sett de to svarte pinnene på innsiden av hver gaffel.",
           "La én knott av akselen stikke frem."
         ],
         [
-          "Соберите две вилки с чёрным штифтом в каждой опоре.",
+          "Вставьте по два чёрных штифта с внутренней стороны каждой вилки.",
           "Оставьте спереди по одному делению оси."
         ],
         [
-          "Baue zwei Gabeln mit einem schwarzen Stift in jedem Fuß.",
+          "Stecke die beiden schwarzen Stifte von innen in jede Gabel.",
           "Lass eine Noppe der Achse nach vorn herausragen."
         ]
       ],
       "eye": [
         1,
-        -0.6,
-        0.8
+        -0.45,
+        0.94
       ],
       "only": [],
       "pull": [
         [
           [
-            18,
-            184,
-            17,
-            183,
-            179,
             181,
-            19,
             187
           ],
           [
             0,
             0,
+            69
+          ]
+        ],
+        [
+          [
+            183
+          ],
+          [
+            94,
+            0,
             0
           ]
         ]
+      ],
+      "fixed": [
+        18,
+        184
+      ],
+      "draw": [
+        184,
+        183,
+        181,
+        187
       ]
     },
     {
@@ -4194,19 +4273,19 @@
       "refs": [],
       "text": [
         [
-          "Route the sensor cable up behind the motors and above the left wheel.",
+          "Take the cable up behind the motors, above where the left wheel will go.",
           "Ignore the extra cable in port 1 in the photo."
         ],
         [
-          "Før sensorkabelen opp bak motorene og over venstre hjul.",
+          "Før kabelen opp bak motorene og over plassen til venstre hjul.",
           "Se bort fra den ekstra kabelen i port 1 på bildet."
         ],
         [
-          "Проведите кабель датчика вверх за моторами и над левым колесом.",
+          "Проведите кабель вверх за моторами над местом для левого колеса.",
           "Пропустите лишний кабель в порту 1 на фото."
         ],
         [
-          "Führe das Sensorkabel hinter den Motoren nach oben und über das linke Rad.",
+          "Führe das Kabel hinter den Motoren nach oben über den Platz für das linke Rad.",
           "Lass das zusätzliche Kabel an Anschluss 1 auf dem Foto weg."
         ]
       ],
@@ -4655,8 +4734,8 @@
       ],
       "eye": [
         1,
-        -0.6,
-        0.8
+        -0.35,
+        1
       ],
       "only": [
         92,
@@ -4666,21 +4745,27 @@
       "pull": [
         [
           [
-            90,
-            100,
             89,
-            99,
-            106,
-            109,
-            105,
-            108
+            105
           ],
           [
-            0,
+            60,
             0,
             0
           ]
         ]
+      ],
+      "fixed": [
+        90,
+        100,
+        106,
+        109
+      ],
+      "draw": [
+        90,
+        89,
+        106,
+        105
       ]
     },
     {
@@ -5707,22 +5792,22 @@
       "refs": [],
       "text": [
         [
-          "Point both wheel bearings forward.",
+          "Keep the robot upside down with both wheel bearings pointing forward.",
           "Line up the black pins with the white rear corners and the bearing pins with holes 1 and 3 from the front.",
           "Press each side beam straight down onto both supports."
         ],
         [
-          "Pek begge hjullagrene framover.",
+          "La roboten ligge opp ned med begge hjullagrene pekende framover.",
           "Rett de svarte pinnene mot de hvite hjørnene bak og lagerpinnene mot hull 1 og 3 forfra.",
           "Trykk hver sidebjelke rett ned på begge festene."
         ],
         [
-          "Направьте обе опоры колёс вперёд.",
+          "Оставьте робота дном вверх и поверните обе опоры колёс вперёд.",
           "Совместите чёрные штифты с белыми уголками сзади, а штифты опор с отверстиями 1 и 3 спереди.",
           "Прижмите каждую боковую балку сразу к обоим креплениям."
         ],
         [
-          "Richte beide Radlager nach vorn aus.",
+          "Lass den Roboter umgedreht liegen und richte beide Radlager nach vorn aus.",
           "Die schwarzen Stifte treffen die weißen Winkel hinten, die Lagerstifte Loch 1 und 3 von vorn.",
           "Drücke jeden Seitenbalken gerade auf beide Halterungen."
         ]
@@ -6896,7 +6981,11 @@
             16,
             182,
             192,
-            195
+            195,
+            13,
+            197,
+            122,
+            123
           ],
           [
             90,
@@ -6917,7 +7006,11 @@
         16,
         182,
         192,
-        195
+        195,
+        13,
+        197,
+        122,
+        123
       ],
       "whole": true
     },
@@ -6947,8 +7040,8 @@
         ]
       ],
       "eye": [
-        0.28,
-        -0.47,
+        0.31,
+        -0.93,
         1
       ],
       "only": [
@@ -7526,11 +7619,25 @@
     },
     "close-latch": {
       "kind": "fit",
+      "adaptedOrder": true,
+      "spans": [
+        [
+          "tool",
+          1,
+          5,
+          0
+        ],
+        [
+          "gyro",
+          4,
+          7,
+          0
+        ]
+      ],
       "latch": [
         74,
         149
-      ],
-      "adaptedOrder": true
+      ]
     },
     "fit-second-brace": {
       "kind": "fit"
@@ -7542,8 +7649,7 @@
       "kind": "fit"
     },
     "mount-sonar": {
-      "kind": "fit",
-      "enlarge": true
+      "kind": "seat"
     },
     "brace-axle": {
       "kind": "fit",
@@ -7578,7 +7684,47 @@
     },
     "centre-caster": {
       "kind": "fit",
-      "adaptedOrder": true
+      "adaptedOrder": true,
+      "overview": [
+        92,
+        91,
+        98,
+        90,
+        100,
+        89,
+        99,
+        106,
+        109,
+        105,
+        108,
+        88,
+        101,
+        87,
+        102,
+        104,
+        107,
+        103,
+        94,
+        111,
+        207,
+        213,
+        209,
+        215,
+        208,
+        214,
+        93,
+        96,
+        110,
+        138,
+        216,
+        217,
+        218
+      ],
+      "contextEye": [
+        -0.5,
+        0.8,
+        1
+      ]
     },
     "colour-pair": {
       "kind": "orientation"
@@ -7631,7 +7777,8 @@
       "adaptedOrder": true
     },
     "wire-sonar": {
-      "kind": "wiring"
+      "kind": "wiring",
+      "adaptedOrder": true
     },
     "wire-left": {
       "kind": "wiring",
@@ -7702,7 +7849,174 @@
     },
     "mount-tail": {
       "kind": "fit",
-      "adaptedOrder": true
+      "adaptedOrder": true,
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "contextEye": [
+        -0.7,
+        0.9,
+        1
+      ],
+      "overview": [
+        86,
+        7,
+        80,
+        85,
+        139,
+        140,
+        141,
+        32,
+        34,
+        33,
+        36,
+        39,
+        145,
+        37,
+        142,
+        38,
+        144,
+        41,
+        82,
+        146,
+        170,
+        83,
+        40,
+        45,
+        69,
+        42,
+        84,
+        44,
+        71,
+        77,
+        76,
+        78,
+        79,
+        147,
+        152,
+        154,
+        151,
+        153,
+        75,
+        148,
+        74,
+        149,
+        150,
+        70,
+        68,
+        72,
+        155,
+        73,
+        157,
+        43,
+        156,
+        46,
+        169,
+        57,
+        56,
+        58,
+        164,
+        165,
+        52,
+        59,
+        53,
+        60,
+        54,
+        61,
+        64,
+        63,
+        65,
+        55,
+        62,
+        51,
+        66,
+        166,
+        167,
+        168,
+        49,
+        48,
+        50,
+        47,
+        67,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        22,
+        26,
+        178,
+        189,
+        21,
+        30,
+        23,
+        28,
+        27,
+        29,
+        31,
+        171,
+        20,
+        18,
+        184,
+        17,
+        183,
+        179,
+        181,
+        19,
+        187,
+        24,
+        25,
+        180,
+        188,
+        1,
+        2,
+        136,
+        137,
+        3,
+        8,
+        114,
+        133,
+        5,
+        134,
+        4,
+        135,
+        92,
+        91,
+        98,
+        90,
+        100,
+        89,
+        99,
+        106,
+        109,
+        105,
+        108,
+        88,
+        101,
+        87,
+        102,
+        104,
+        107,
+        103,
+        94,
+        111,
+        207,
+        213,
+        209,
+        215,
+        208,
+        214,
+        93,
+        96,
+        110,
+        138,
+        216,
+        217,
+        218
+      ]
     },
     "mount-sills": {
       "kind": "fit",
@@ -7729,6 +8043,179 @@
           10,
           -60
         ]
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "contextEye": [
+        -0.7,
+        0.9,
+        1
+      ],
+      "overview": [
+        86,
+        7,
+        80,
+        85,
+        139,
+        140,
+        141,
+        32,
+        34,
+        33,
+        36,
+        39,
+        145,
+        37,
+        142,
+        38,
+        144,
+        41,
+        82,
+        146,
+        170,
+        83,
+        40,
+        45,
+        69,
+        42,
+        84,
+        44,
+        71,
+        77,
+        76,
+        78,
+        79,
+        147,
+        152,
+        154,
+        151,
+        153,
+        75,
+        148,
+        74,
+        149,
+        150,
+        70,
+        68,
+        72,
+        155,
+        73,
+        157,
+        43,
+        156,
+        46,
+        169,
+        57,
+        56,
+        58,
+        164,
+        165,
+        52,
+        59,
+        53,
+        60,
+        54,
+        61,
+        64,
+        63,
+        65,
+        55,
+        62,
+        51,
+        66,
+        166,
+        167,
+        168,
+        49,
+        48,
+        50,
+        47,
+        67,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        22,
+        26,
+        178,
+        189,
+        21,
+        30,
+        23,
+        28,
+        27,
+        29,
+        31,
+        171,
+        20,
+        18,
+        184,
+        17,
+        183,
+        179,
+        181,
+        19,
+        187,
+        24,
+        25,
+        180,
+        188,
+        1,
+        2,
+        136,
+        137,
+        3,
+        8,
+        114,
+        133,
+        5,
+        134,
+        4,
+        135,
+        92,
+        91,
+        98,
+        90,
+        100,
+        89,
+        99,
+        106,
+        109,
+        105,
+        108,
+        88,
+        101,
+        87,
+        102,
+        104,
+        107,
+        103,
+        94,
+        111,
+        207,
+        213,
+        209,
+        215,
+        208,
+        214,
+        93,
+        96,
+        110,
+        138,
+        10,
+        115,
+        95,
+        97,
+        112,
+        132,
+        216,
+        217,
+        218
       ]
     },
     "nose-feet": {
@@ -7785,7 +8272,7 @@
       "side": [
         0,
         0,
-        135
+        214
       ],
       "unit": [
         12,
@@ -7816,9 +8303,6 @@
         17,
         24,
         21,
-        86,
-        94,
-        92,
         3,
         5,
         4
@@ -7958,7 +8442,21 @@
     },
     "cable-latch": {
       "kind": "fit",
-      "adaptedOrder": true
+      "adaptedOrder": true,
+      "spans": [
+        [
+          "tool",
+          1,
+          5,
+          0
+        ],
+        [
+          "gyro",
+          4,
+          7,
+          0
+        ]
+      ]
     },
     "red-elbows": {
       "kind": "fit",
@@ -7976,7 +8474,36 @@
     },
     "tail-studs": {
       "kind": "fit",
-      "adaptedOrder": true
+      "adaptedOrder": true,
+      "overview": [
+        92,
+        91,
+        98,
+        90,
+        100,
+        89,
+        99,
+        106,
+        109,
+        105,
+        108,
+        88,
+        101,
+        87,
+        102,
+        104,
+        107,
+        103,
+        93,
+        96,
+        110,
+        138
+      ],
+      "contextEye": [
+        -0.9,
+        0.8,
+        0.35
+      ]
     },
     "ball": {
       "kind": "fit",
@@ -8008,6 +8535,125 @@
     },
     "tail-ts": {
       "kind": "fit"
+    },
+    "line-up-sonar": {
+      "kind": "raise",
+      "support": [
+        32,
+        34,
+        7,
+        80,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "offset": [
+        20,
+        125,
+        0
+      ],
+      "unit": [
+        21,
+        22,
+        30,
+        178,
+        26,
+        189,
+        23,
+        28,
+        27,
+        29,
+        31,
+        171
+      ]
+    },
+    "sensor-stops": {
+      "kind": "fit",
+      "repeat": 2
+    },
+    "outriggers": {
+      "kind": "fit",
+      "repeat": 2,
+      "depth": [
+        184,
+        183
+      ],
+      "axis": 0
+    },
+    "tail-blocks": {
+      "kind": "fit",
+      "repeat": 2
+    },
+    "centre-leads": {
+      "kind": "leads",
+      "adaptedOrder": true,
+      "spans": [
+        [
+          "tool",
+          0,
+          5,
+          35
+        ],
+        [
+          "gyro",
+          0,
+          7,
+          32
+        ]
+      ],
+      "offsets": {
+        "tool": [
+          105,
+          35
+        ],
+        "gyro": [
+          -100,
+          20
+        ]
+      }
+    },
+    "drive-leads": {
+      "kind": "leads",
+      "adaptedOrder": true,
+      "spans": [
+        [
+          "tool",
+          0,
+          5,
+          0
+        ],
+        [
+          "gyro",
+          0,
+          7,
+          0
+        ],
+        [
+          "leftDrive",
+          0,
+          3,
+          49
+        ],
+        [
+          "rightDrive",
+          0,
+          3,
+          49
+        ]
+      ],
+      "offsets": {
+        "leftDrive": [
+          -94,
+          10
+        ],
+        "rightDrive": [
+          94,
+          10
+        ]
+      }
     }
   }
 }

@@ -69,9 +69,11 @@
           text: ["Line up the outer pins with the top outer holes on the motor backs.\nPress the rear bar straight in.", "Rett de ytterste pinnene mot de øvre, ytre hullene bak på motorene.\nTrykk den bakre bjelken rett inn.", "Совместите крайние штифты с верхними наружными отверстиями на задней стороне моторов.\nВдавите заднюю балку прямо вперёд.", "Richte die äußeren Stifte auf die oberen äußeren Löcher hinten an den Motoren aus.\nDrücke den hinteren Balken gerade hinein."]
     - title: ["EV3 and cables", "EV3 og kabler", "Блок EV3 и кабели", "EV3 und Kabel"]
       steps:
-        - page: 24
+        -
+          plate: droidbot-2-centre-leads-p24
+          hint: ""
           tray: 11145-0:1 11146-0:1
-          text: ["Connect a 25 cm cable to the medium motor and a 35 cm cable to the gyro.\nSkip the third cable in the photo. Leave the touch socket empty.", "Koble en kabel på 25 cm til den mellomstore motoren og en på 35 cm til gyroen.\nHopp over den tredje kabelen på bildet. La kontakten på trykksensoren stå tom.", "Подключите кабель 25 см к среднему мотору и 35 см к гироскопу.\nТретий кабель на фото пропустите. Оставьте датчик касания неподключённым.", "Schließe ein 25-cm-Kabel am mittleren Motor und ein 35-cm-Kabel am Gyrosensor an.\nLass das dritte Kabel auf dem Foto weg. Der Tastsensor bleibt frei."]
+          text: ["Plug a 25 cm cable into the medium motor.\nPlug a 35 cm cable into the gyro sensor.\nLeave the touch sensor unplugged.", "Koble en kabel på 25 cm til den mellomstore motoren.\nKoble en kabel på 35 cm til gyrosensoren.\nLa kontakten på trykksensoren stå tom.", "Подключите кабель 25 см к среднему мотору.\nПодключите кабель 35 см к гироскопу.\nОставьте датчик касания неподключённым.", "Schließe ein 25 cm langes Kabel am mittleren Motor an.\nSchließe ein 35 cm langes Kabel am Gyrosensor an.\nLass die Buchse am Tastsensor frei."]
         -
           plate: droidbot-2-cable-latch-p26
           tray: 6558-1:2
@@ -80,7 +82,9 @@
           plate: droidbot-2-close-latch-p27
           tray: 32316-71:1
           text: ["Press the 5-hole beam onto the pins using holes 1 and 5.\nLeave one stud of each pin above the beam.\nCheck that both leads slide freely underneath.", "Trykk bjelken med 5 hull på pinnene gjennom hull 1 og 5.\nLa én knott av hver pinne stikke opp.\nSjekk at begge kablene glir fritt under bjelken.", "Наденьте балку на 5 отверстий на штифты через отверстия 1 и 5.\nКаждый штифт должен выступать на один модуль.\nПроверьте, что оба кабеля свободно двигаются под балкой.", "Drücke den 5er-Balken mit Loch 1 und 5 auf die Stifte.\nLass je eine Noppe überstehen.\nPrüfe, ob beide Kabel darunter frei beweglich sind."]
-        - page: 29
+        -
+          plate: droidbot-2-drive-leads-p29
+          hint: ""
           tray: 11145-0:2
           text: ["Plug a 25 cm lead into each drive motor.\nMark the left lead B and the right lead C.\nKeep both plugs above the rear frame.", "Koble en kabel på 25 cm til hver drivmotor.\nMerk venstre kabel B og høyre kabel C.\nHold begge pluggene over bakrammen.", "К каждому приводному мотору подключите кабель 25 см.\nПометьте левый кабель B, правый C.\nОба штекера должны проходить над задней рамой.", "Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.\nKennzeichne das linke Kabel mit B und das rechte mit C.\nHalte beide Stecker über dem Heckrahmen."]
         -
@@ -155,13 +159,14 @@
         - page: 60
           plate: droidbot-2-t-lock-p60
           tray: 60484-0:1
-          text: ["Hold the T with its stem pointing forward.\nFit the tip and middle of the stem onto the two black pins in the rail.\nPress the centre of the crossbar onto the blue pin in the white brace.", "Hold T-en med stammen pekende framover.\nSett enden og midten av stammen på de to svarte pinnene i skinnen.\nTrykk midten av tverrstangen på den blå pinnen i den hvite støtten.", "Направьте ножку Т-детали вперёд.\nНаденьте конец и середину ножки на два чёрных штифта на рейке.\nНаденьте середину перекладины на синий штифт в белой опоре.", "Halte das T mit dem Stiel nach vorn.\nSetze die Spitze und die Mitte des Stiels auf die beiden schwarzen Stifte der Schiene.\nDrücke die Mitte des Querbalkens auf den blauen Stift der weißen Stütze."]
+          text: ["Hold the T with its stem pointing forward.\nFit the tip and middle of the stem onto the two black pins in the rail.\nPress the crossbar onto blue at the centre and black at the end nearest the EV3.", "Hold T-en med stammen pekende framover.\nSett enden og midten av stammen på de to svarte pinnene i skinnen.\nTrykk tverrstangen på den blå pinnen i midten og den svarte i enden nærmest EV3.", "Направьте ножку Т-детали вперёд.\nНаденьте конец и середину ножки на два чёрных штифта на рейке.\nНаденьте перекладину серединой на синий штифт, а концом со стороны EV3 на чёрный.", "Halte das T mit dem Stiel nach vorn.\nSetze die Spitze und die Mitte des Stiels auf die beiden schwarzen Stifte der Schiene.\nSetze die Mitte des Querbalkens auf den blauen Stift und das Ende zum EV3 auf den schwarzen."]
         - page: 62
           tray: 32525-71:1
           text: ["Fit the longer rail on the right, rear hole over the blue pin.\nLeave one hole beyond the black pin at the front.", "Fest den lengre bjelken til høyre med bakerste hull på den blå pinnen.\nLa ett hull stå ledig foran den svarte pinnen.", "Справа наденьте длинную балку задним отверстием на синий штифт.\nОставьте одно свободное отверстие перед чёрным штифтом.", "Stecke rechts den längeren Balken mit dem hintersten Loch auf den blauen Stift.\nLass vorn ein Loch vor dem schwarzen Stift frei."]
     - title: ["Ultrasonic sensor", "Ultralydsensor", "Ультразвуковой датчик", "Ultraschallsensor"]
       steps:
         - page: 64
+          plate: droidbot-2-sensor-stops-p64
           tray: 43093-1:2 32013-0:2 2780-0:2
           text: ["Build two mirrored elbows.\nFit the cross end of a blue pin in each cross hole and a black pin in each round hole.", "Bygg to speilvendte vinkler.\nSett en blå akselende i hvert krysshull og en svart pinne i hvert rundt hull.", "Соберите два зеркальных уголка.\nВ каждое крестовое отверстие вставьте синий конец оси, в каждое круглое — чёрный штифт.", "Baue zwei spiegelbildliche Winkel.\nSetze je ein blaues Achsende ins Kreuzloch und einen schwarzen Stift ins runde Loch."]
         - page: 65
@@ -183,18 +188,22 @@
         - page: 73
           tray: 11147-0:1
           text: ["Plug the 50 cm cable into the ultrasonic sensor before mounting it.", "Sett kabelen på 50 cm i ultralydsensoren før du fester den.", "До установки подключите к ультразвуковому датчику кабель 50 см.", "Schließe das 50 cm lange Kabel vor dem Einbau am Ultraschallsensor an."]
-        - page: 75
-          text: ["Lead the plug back between the hubs and through the frame opening.", "Før pluggen bakover mellom navene og gjennom åpningen i rammen.", "Проведите штекер назад между ступицами через проём рамы.", "Führe den Stecker zwischen den Naben nach hinten durch die Rahmenöffnung."]
+        - page: 76
+          plate: droidbot-2-line-up-sonar-p76
+          hint: ""
+          text: ["Pass the plug between the hubs and through the large frame.\nKeep the robot upside down.\nLower the red bracket behind the motor, one stud forward of the holes.", "Før pluggen mellom navene og gjennom den store rammen.\nLa roboten ligge opp ned.\nSenk den røde vinkelen bak motoren, én knott foran hullene.", "Пропустите штекер между ступицами и через большую раму.\nОставьте робота дном вверх.\nОпустите красный уголок за мотором на одно деление впереди отверстий.", "Führe den Stecker zwischen den Naben durch den großen Rahmen.\nLass den Roboter umgedreht liegen.\nSenke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab."]
         - page: 77
           plate: droidbot-2-mount-sonar-p77
-          text: ["Slide the sensor back onto the front pins.\nSeat the bracket pins in the small frame.", "Skyv sensoren bakover på de fremre pinnene.\nTrykk pinnene på vinkelen inn i den lille rammen.", "Сдвиньте датчик назад на передние штифты.\nВведите штифты уголка в малую раму.", "Schiebe den Sensor nach hinten auf die vorderen Stifte.\nSetze die Winkelstifte in den kleinen Rahmen."]
+          hint: ""
+          text: ["The nearer drive motor is hidden here.\nSlide back one stud.\nSeat the front pins in the sensor and the rear pins in the frame together.", "Drivmotoren nærmest deg er skjult her.\nSkyv én knott bakover.\nTrykk de fremre pinnene inn i sensoren og de bakre inn i rammen samtidig.", "Ближний приводной мотор здесь скрыт.\nСдвиньте узел на одно деление назад.\nПередние штифты войдут в датчик, а задние одновременно с ними в раму.", "Der nähere Antriebsmotor ist im Bild ausgeblendet.\nSchiebe die Einheit eine Noppe zurück.\nDabei greifen die vorderen Stifte in den Sensor und die hinteren gleichzeitig in den Rahmen."]
         - page: 79
           plate: droidbot-2-brace-axle-p79
           tray: 32073-71:1
           text: ["Centre the axle through hole 2 on each side and the sensor.\nLeave one stud on each side.", "Sentrer akselen gjennom hull 2 på hver side og sensoren.\nLa én knott stikke ut på hver side.", "Отцентрируйте ось в отверстиях 2 с обеих сторон и в датчике.\nОставьте по одному делению с каждой стороны.", "Zentriere die Achse in Loch 2 auf jeder Seite und im Sensor.\nLass beidseits eine Noppe herausragen."]
         - page: 81
+          plate: droidbot-2-outriggers-p81
           tray: 41678-0:2 4519-71:2 2780-0:4
-          text: ["Build two forks with a black pin in each foot.\nLeave one stud of axle pointing forward.", "Bygg to gafler med svart pinne i hver fot.\nLa én knott av akselen stikke frem.", "Соберите две вилки с чёрным штифтом в каждой опоре.\nОставьте спереди по одному делению оси.", "Baue zwei Gabeln mit einem schwarzen Stift in jedem Fuß.\nLass eine Noppe der Achse nach vorn herausragen."]
+          text: ["Insert the two black pins on the inside of each fork.\nLeave one stud of axle pointing forward.", "Sett de to svarte pinnene på innsiden av hver gaffel.\nLa én knott av akselen stikke frem.", "Вставьте по два чёрных штифта с внутренней стороны каждой вилки.\nОставьте спереди по одному делению оси.", "Stecke die beiden schwarzen Stifte von innen in jede Gabel.\nLass eine Noppe der Achse nach vorn herausragen."]
         - page: 82
           plate: droidbot-2-brace-pair-p82
           tray: 32316-71:2 2780-0:2
@@ -203,8 +212,8 @@
           plate: droidbot-2-fit-outriggers-p83
           text: ["Count from the front of each brace.\nFit hole 5 over the exposed axle and the pin at hole 4 into the first rail hole.\nThe short axles point forward.", "Tell forfra på hver støtte.\nSett hull 5 over akslingen og pinnen ved hull 4 i det første hullet i skinnen.\nDe korte akslingene peker framover.", "Считайте от переднего конца каждой опоры.\nНаденьте отверстие 5 на ось и вставьте штифт у отверстия 4 в первое отверстие рейки.\nКороткие оси направлены вперёд.", "Zähle an jeder Stütze von vorn.\nSetze Loch 5 auf die Achse und den Stift an Loch 4 ins erste Loch der Schiene.\nDie kurzen Achsen zeigen nach vorn."]
         - page: 84
-          text: ["Route the sensor cable up behind the motors and above the left wheel.\nIgnore the extra cable in port 1 in the photo.", "Før sensorkabelen opp bak motorene og over venstre hjul.\nSe bort fra den ekstra kabelen i port 1 på bildet.", "Проведите кабель датчика вверх за моторами и над левым колесом.\nПропустите лишний кабель в порту 1 на фото.", "Führe das Sensorkabel hinter den Motoren nach oben und über das linke Rad.\nLass das zusätzliche Kabel an Anschluss 1 auf dem Foto weg."]
-        - page: 85
+          text: ["Take the cable up behind the motors, above where the left wheel will go.\nIgnore the extra cable in port 1 in the photo.", "Før kabelen opp bak motorene og over plassen til venstre hjul.\nSe bort fra den ekstra kabelen i port 1 på bildet.", "Проведите кабель вверх за моторами над местом для левого колеса.\nПропустите лишний кабель в порту 1 на фото.", "Führe das Kabel hinter den Motoren nach oben über den Platz für das linke Rad.\nLass das zusätzliche Kabel an Anschluss 1 auf dem Foto weg."]
+        -
           plate: droidbot-2-wire-sonar-p85
           hint: ""
           text: ["Plug the ultrasonic lead into 4.\nLeave 1 and 3 free for colour.", "Sett ultralydkabelen i 4.\nHold 1 og 3 ledige for farge.", "Подключите ультразвуковой датчик к 4.\nОставьте 1 и 3 для датчиков цвета.", "Schließe den Ultraschallsensor an 4 an.\nHalte 1 und 3 für die Farbsensoren frei."]
@@ -233,6 +242,7 @@
           tray: 32278-15:1 6558-1:2
           text: ["On the table insert the long pins in hole 5 from each end.\nLeave one stud on each face.", "På bordet setter du lange pinner i hull 5 fra hver ende.\nLa én knott stikke ut på hver side.", "На столе вставьте длинные штифты в отверстия 5 от обоих концов.\nС каждой стороны оставьте по одному делению.", "Stecke auf dem Tisch die langen Stifte in Loch 5 von beiden Enden.\nLass pro Seite eine Noppe herausragen."]
         - page: 92
+          plate: droidbot-2-tail-blocks-p92
           tray: 42003-72:2 43093-1:4 32013-0:2
           text: ["Fit the cross ends of two blue pins in the dark grey blocks, one per block.\nRepeat with the two black elbows.\nMirror the pairs and leave the round ends exposed.", "Sett korsendene på to blå pinner inn i hver sin mørkegrå kloss.\nGjenta med de to svarte vinklene.\nSpeilvend delene i hvert par og la de runde endene stikke ut.", "Вставьте по одному синему штифту в тёмно-серые блоки крестообразным концом внутрь.\nПовторите с двумя чёрными уголками.\nСоберите каждую пару зеркально и оставьте круглые концы снаружи.", "Stecke je einen blauen Stift mit dem Kreuzende in die dunkelgrauen Blöcke.\nWiederhole dies mit den beiden schwarzen Winkeln.\nBaue jedes Paar spiegelbildlich und lass die runden Enden herausstehen."]
         - page: 93
@@ -279,7 +289,7 @@
           text: ["Turn the robot upside down.\nPress the 4 blue pins into the back of the motor frame.\nLeave the long side beams off for now.", "Snu roboten opp ned.\nTrykk de 4 blå pinnene inn på baksiden av motorrammen.\nVent med de lange sidebjelkene.", "Переверните робота колёсами вверх.\nВставьте 4 синих штифта в заднюю часть рамы моторов.\nДлинные боковые балки пока не ставьте.", "Drehe den Roboter auf den Kopf.\nDrücke die 4 blauen Stifte hinten in den Motorrahmen.\nLass die langen Seitenbalken noch weg."]
         -
           plate: droidbot-2-mount-sills-p105
-          text: ["Point both wheel bearings forward.\nLine up the black pins with the white rear corners and the bearing pins with holes 1 and 3 from the front.\nPress each side beam straight down onto both supports.", "Pek begge hjullagrene framover.\nRett de svarte pinnene mot de hvite hjørnene bak og lagerpinnene mot hull 1 og 3 forfra.\nTrykk hver sidebjelke rett ned på begge festene.", "Направьте обе опоры колёс вперёд.\nСовместите чёрные штифты с белыми уголками сзади, а штифты опор с отверстиями 1 и 3 спереди.\nПрижмите каждую боковую балку сразу к обоим креплениям.", "Richte beide Radlager nach vorn aus.\nDie schwarzen Stifte treffen die weißen Winkel hinten, die Lagerstifte Loch 1 und 3 von vorn.\nDrücke jeden Seitenbalken gerade auf beide Halterungen."]
+          text: ["Keep the robot upside down with both wheel bearings pointing forward.\nLine up the black pins with the white rear corners and the bearing pins with holes 1 and 3 from the front.\nPress each side beam straight down onto both supports.", "La roboten ligge opp ned med begge hjullagrene pekende framover.\nRett de svarte pinnene mot de hvite hjørnene bak og lagerpinnene mot hull 1 og 3 forfra.\nTrykk hver sidebjelke rett ned på begge festene.", "Оставьте робота дном вверх и поверните обе опоры колёс вперёд.\nСовместите чёрные штифты с белыми уголками сзади, а штифты опор с отверстиями 1 и 3 спереди.\nПрижмите каждую боковую балку сразу к обоим креплениям.", "Lass den Roboter umgedreht liegen und richte beide Radlager nach vorn aus.\nDie schwarzen Stifte treffen die weißen Winkel hinten, die Lagerstifte Loch 1 und 3 von vorn.\nDrücke jeden Seitenbalken gerade auf beide Halterungen."]
     - title: ["Front frame", "Frontramme", "Передняя рама", "Frontrahmen"]
       steps:
         -

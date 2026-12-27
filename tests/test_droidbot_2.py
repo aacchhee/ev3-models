@@ -64,6 +64,18 @@ class DroidBotAssembly(TestCase):
         for pin in (87, 102, 104, 107):
             self.assertEqual(point(pin, (30, 0, 0))[0], -140)
 
+    def test_brace_and_sonar_contacts(self):
+        steps = {s['id']: s for s in PLAN['steps']}
+        lock = steps['t-lock']
+        self.assertTrue({48, 50, 46, 169}.issubset(lock['draw']))
+        self.assertIn(169, steps['brace-pins']['refs'])
+        approach = PLAN['drawings']['line-up-sonar']
+        slide = steps['mount-sonar']
+        self.assertEqual(approach['offset'], [20, 125, 0])
+        self.assertEqual(approach['unit'], slide['join'])
+        self.assertEqual(slide['pull'], [[slide['join'], [20, 0, 0]]])
+        self.assertIn(34, approach['support'])
+
     def test_colour_sensor_insertion_order(self):
         steps = {s['id']: n for n, s in enumerate(PLAN['steps'])}
         def stage(key):

@@ -155,7 +155,8 @@ def render(output, selected):
                 rings.append((np.array(c), normal, ring))
                 arrows.append((np.array(shaft), np.array(c)))
         image = draw.step(path, n, old, [(*p, np.array(delta)) for p in moving],
-                          eye, arrows=arrows, rings=rings, boxparts=[])
+                          eye, arrows=arrows, rings=rings, boxparts=[],
+                          up=info.get("up", (0,-1,0)))
         if draw.step.hidden:
             raise ValueError(f'Hidden contact targets at step {n}')
         print(n, 'visible contact targets', len(rings), flush=True)
@@ -240,12 +241,12 @@ def render(output, selected):
             items.append((stub, route['colour'], np.eye(4), True))
 
         width, height, scale = 1120, 490, 5.5
-        view = [1, 0, 0]
-        origin = (centre[2] - 60, centre[1] - 35, scale)
+        view = [-1, 0, 0]
+        origin = (-parts[pins[1]][2][2, 3] - 60, centre[1] - 35, scale)
         rgb, _ = draw.raster(items, view, width, height, origin, 2, (0, -1, 0))
         panel = Image.fromarray(rgb.astype(np.uint8))
         pen = ImageDraw.Draw(panel)
-        x = int((parts[pins[1]][2][2, 3] + 24 - origin[0]) * scale)
+        x = int((-centre[2] + 24 - origin[0]) * scale)
         # The pin centre is 10 LDU below the beam's top face.
         top, bottom = int(5*scale), int(25*scale)
         pen.line([(x-52, top), (x, top), (x, bottom), (x-52, bottom)],
@@ -273,7 +274,13 @@ def render(output, selected):
         path = output / 'cad-tracked' / (plate(name) + '.png')
         path.parent.mkdir(parents=True, exist_ok=True)
         eye = step['eye']
-        if info['kind'] == 'fit':
+        if 'spans' in info:
+            import leads
+            image = leads.render(path, n, frame, parts, ROUTES, info)
+            if 'latch' in info:
+                image = latch_section(image, info)
+            image.save(path)
+        elif info['kind'] == 'fit':
             if 'pose' in info:
                 key, angle, pivot = info['pose']
                 part, colour, original = parts[key]
@@ -308,6 +315,7 @@ def render(output, selected):
                 if fresh:
                     groups = [(pieces(fresh), [0, 0, 0]), *groups]
                 image = draw.auto(path, n, pieces(old), groups, eye, boxparts=[],
+                                  up=info.get('up', (0,-1,0)),
                                   whole=step.get('whole', False), hand=step.get('arrows', []))
                 print(n, name, *draw.REPORT[n], flush=True)
                 if draw.REPORT[n][-1]:
@@ -349,7 +357,8 @@ def render(output, selected):
                     detail.paste('white', (0, 0, 174, 111))
                 else:
                     items = [(*part, True) for part in pieces(info['overview'])]
-                    detail = draw.straight(items, [.43, -.65, 1], 700, 450)
+                    detail = draw.straight(items, info.get('contextEye', [.43, -.65, 1]),
+                                           700, 450, up=info.get('up', (0,-1,0)))
                 if not draw.inset(image, detail, np.array(image).min(axis=-1) < 250):
                     canvas = Image.new('RGB', (image.width, image.height + detail.height+34), 'white')
                     canvas.paste(image)
@@ -358,10 +367,51 @@ def render(output, selected):
                     ImageDraw.Draw(canvas).rectangle((x-4,y-4,x+detail.width+4,y+detail.height+4),
                                                      outline=(0,166,109), width=4)
                     image = canvas
-            if 'latch' in info:
-                image = latch_section(image, info)
             if info.get('repeat') == 2:
                 ImageDraw.Draw(image).text((190, 41), '2×', font=draw.F(56), fill=draw.DARK)
+            image.save(path)
+        elif info['kind'] == 'seat':
+            # At a one-stud gap the four pin tips touch their targets.
+            # Show the exact approach, then each receiving face unobstructed.
+            (unit, offset), = frame.pull
+            new = [(*part, np.array(offset)) for part in pieces(unit)]
+            arrows = [([118, -2, -35], [46, -2, -35])]
+            image = draw.step(path, n, pieces(frame.before), new, eye, arrows=arrows,
+                              W=1500, H=1050, up=(0, 1, 0), boxparts=[])
+            rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()]
+                    for p, c, m in pieces(frame.before + unit)]
+            shifts = np.zeros((len(rows), 3))
+            shifts[len(frame.before):] = offset
+            mouths = draw.marks(rows, shifts)
+            canvas = Image.new('RGB', (1500, 1560), 'white')
+            canvas.paste(image)
+            for k, angle, x in [(32, [1, .52, .07], 20), (21, [-1, .12, .1], 770)]:
+                index = (frame.before + unit).index(k)
+                marks = [(c - shifts[index], axis, h) for c, axis, h in mouths
+                         if h.row == index and np.dot(axis, angle) > 0]
+                print(n, k, marks, flush=True)
+                if len(marks) != 2:
+                    raise ValueError('Check both entry sockets')
+                part, = pieces([k])
+                view = draw.step(path, None, [], [(*part, np.zeros(3))], angle,
+                                 W=710, H=460, rings=marks, up=(0, 1, 0), boxparts=[])
+                if draw.step.hidden:
+                    raise ValueError('Obscured ultrasonic mounting socket')
+                canvas.paste(view, (x, 1070))
+                ImageDraw.Draw(canvas).rounded_rectangle((x-5, 1065, x+715, 1535), 12,
+                                                         outline=(120,200,165), width=4)
+            canvas.save(path)
+        elif info['kind'] == 'raise':
+            # Approach the pin tips from underneath. Keep one stud forward
+            # until the sensor and the rear pair are both level with the frame.
+            offset = np.asarray(info['offset'])
+            new = [(*part, offset) for part in pieces(info['unit'])]
+            arrows = []
+            for k in (27, 21):
+                point = parts[k][2][:3, 3] + offset
+                arrows.append((point, point - (0, offset[1], 0)))
+            image = draw.step(path, n, pieces(info['support']), new, eye,
+                              up=(0, 1, 0), arrows=arrows, boxparts=[])
             image.save(path)
         elif info['kind'] == 'approach':
             # This is a sideways positioning move. No pin enters a hole until
