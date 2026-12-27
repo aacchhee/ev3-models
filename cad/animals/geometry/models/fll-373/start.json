@@ -1,0 +1,31 @@
+{
+ "name": "Rocking Ice Bird",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32526",
+   "count": 4
+  }
+ ],
+ "overview": [
+  "The feet stay on the floor and the body rocks on the two motor hubs. A positive speed on B and C leans the bird forward, a negative speed leans it back. It does not walk.",
+  "Føttene står på gulvet, og kroppen gynger på de to motornavene. Positiv fart på B og C lener fuglen fremover, negativ fart lener den bakover. Den går ikke.",
+  "Ступни стоят на полу, а тело качается на ступицах двух моторов. Положительная скорость на B и C наклоняет птицу вперёд, отрицательная назад. Она не ходит.",
+  "Die Füße bleiben auf dem Boden, und der Körper schaukelt auf den zwei Motornaben. Eine positive Geschwindigkeit auf B und C neigt den Vogel nach vorn, eine negative nach hinten. Er läuft nicht."
+ ],
+ "before_you_start": [
+  "Cables: 2 × 25 cm (large motors, left on port B, right on port C), 1 × 35 cm (ultrasonic sensor, port 4).\nStand the body upright before you start a program. Turn B and C together by the same angle, at most 30° forward or back from upright. Drive slowly, at speed 20 or less. When the motors are off, the body may sink forward or back. In that range the balance is calculated, not tested.\nCharge the rechargeable battery through the socket below ports 1–4 on the underside. Lay the robot on its back for that. To change AA cells or take the battery out, first pull the left motor with its wing and leg off its three pins. It covers one of the two tabs of the battery cover.",
+  "Kabler: 2 × 25 cm (store motorer, venstre på port B, høyre på port C), 1 × 35 cm (ultralydsensor, port 4).\nStill kroppen loddrett før du starter et program. Drei B og C samtidig like langt, høyst 30° fremover eller bakover fra loddrett. Kjør sakte, med fart 20 eller mindre. Når motorene er av, kan kroppen synke fremover eller bakover. I dette området er balansen regnet ut, ikke prøvd.\nLad det oppladbare batteriet gjennom kontakten ved portene 1–4 på undersiden. Legg roboten på ryggen når du gjør det. For å bytte AA-batterier eller ta ut batteriet trekker du først den venstre motoren med vinge og bein av de tre pinnene. Den dekker den ene av de to tappene på batterilokket.",
+  "Кабели: 2 × 25 см (большие моторы, левый в порту B, правый в порту C), 1 × 35 см (ультразвуковой датчик, порт 4).\nПеред запуском программы поставьте тело вертикально. Поворачивайте B и C вместе на одинаковый угол, не больше 30° вперёд или назад от вертикали. Двигайте медленно, со скоростью не больше 20. Когда моторы выключены, тело может опуститься вперёд или назад. Равновесие в этих пределах рассчитано, но не проверено.\nАккумулятор заряжайте через разъём у портов 1–4 снизу. Для этого положите робота на спину. Чтобы сменить батарейки AA или вынуть аккумулятор, сначала снимите левый мотор с крылом и ногой с трёх штифтов. Он закрывает одну из двух защёлок крышки батарейного отсека.",
+  "Kabel: 2 × 25 cm (große Motoren, links an Anschluss B, rechts an Anschluss C), 1 × 35 cm (Ultraschallsensor, Anschluss 4).\nStelle den Körper aufrecht, bevor du ein Programm startest. Drehe B und C zusammen um denselben Winkel, höchstens 30° nach vorn oder hinten. Fahre langsam, höchstens mit Geschwindigkeit 20. Bei ausgeschalteten Motoren kann der Körper nach vorn oder hinten sinken. In diesem Bereich ist das Gleichgewicht gerechnet, nicht getestet.\nLade den Akku über die Buchse bei den Anschlüssen 1–4 an der Unterseite. Lege den Roboter dafür auf den Rücken. Zum Wechseln der AA-Batterien oder zum Herausnehmen des Akkus ziehst du zuerst den linken Motor mit Flügel und Bein von seinen drei Stiften. Er verdeckt eine der zwei Laschen des Batteriedeckels."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

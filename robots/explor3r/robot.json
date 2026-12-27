@@ -4,5 +4,6 @@
     "explor3r",
     "explor3r-remote"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/projects/geometry/models/explor3r/model.ldr"
 }

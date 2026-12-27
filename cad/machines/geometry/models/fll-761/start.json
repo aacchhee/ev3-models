@@ -1,0 +1,25 @@
+{
+ "name": "Volume Meter",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "This robot finds out how big a room is. Its ultrasonic sensor looks forward to measure length and width and tilts up to measure the height. Volume = length × width × height.",
+  "Denne roboten finner ut hvor stort et rom er. Ultralydsensoren ser fremover for å måle lengde og bredde og vipper opp for å måle høyden. Volum = lengde × bredde × høyde.",
+  "Этот робот узнаёт, какого размера комната. Ультразвуковой датчик смотрит вперёд, чтобы измерить длину и ширину, и наклоняется вверх, чтобы измерить высоту. Объём = длина × ширина × высота.",
+  "Dieser Roboter findet heraus, wie groß ein Raum ist. Der Ultraschallsensor schaut nach vorn und misst Länge und Breite, dann kippt er nach oben und misst die Höhe. Volumen = Länge × Breite × Höhe."
+ ],
+ "before_you_start": [
+  "You need only set 45544. Cables: 1 × 25 cm, medium motor to port A. 2 × 35 cm, left large motor to port B and right large motor to port C. 1 × 50 cm, ultrasonic sensor to port 4.\nPoint the eyes forward by hand before you start the program. A positive speed on B and C drives forward. Turn motor A by 90° with speed 10, and the eyes look up. Turn it back by 90° with speed −10. If they look down instead, swap the signs.\nLength: measure the distance, turn the robot 180° on the spot and measure again. Add both numbers and 4 cm. Do the same for the width. Height: measure upwards and add 16 cm. Check with a ruler first how exact your sensor is.\nThe sensor sees up to 2.5 m. That is enough for rooms up to 5 m long and 5 m wide, measured from the middle, and 2.6 m high.\nThe rechargeable battery and the cover for six AA cells both fit. You can charge the battery in the robot. To change a battery, turn the robot over and pull off the two white beams under the EV3 together with the red ones.",
+  "Du trenger bare settet 45544. Kabler: 1 × 25 cm, mellomstor motor til port A. 2 × 35 cm, venstre store motor til port B og høyre store motor til port C. 1 × 50 cm, ultralydsensor til port 4.\nPek øynene fremover for hånd før du starter programmet. Positiv fart på B og C kjører fremover. Drei motor A 90° med fart 10, så ser øynene opp. Drei den 90° tilbake med fart −10. Ser de ned i stedet, bytter du fortegn.\nLengde: Mål avstanden, snu roboten 180° på stedet og mål igjen. Legg sammen begge tallene og 4 cm. Gjør det samme for bredden. Høyde: Mål oppover og legg til 16 cm. Sjekk først med linjal hvor nøyaktig sensoren din er.\nSensoren ser opptil 2,5 m. Det er nok for rom som er opptil 5 m lange og 5 m brede, målt fra midten, og 2,6 m høye.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Du kan lade batteriet i roboten. Når du skal bytte batteri, snur du roboten og drar av de to hvite bjelkene under EV3-klossen sammen med de røde.",
+  "Нужен только набор 45544. Кабели: 1 × 25 см, средний мотор в порт A. 2 × 35 см, левый большой мотор в порт B и правый большой мотор в порт C. 1 × 50 см, ультразвуковой датчик в порт 4.\nПеред запуском программы направьте глаза рукой вперёд. Положительная скорость моторов B и C — движение вперёд. Поверните мотор A на 90° со скоростью 10, и глаза смотрят вверх. Поверните его обратно на 90° со скоростью −10. Если они смотрят вниз, поменяйте знаки.\nДлина: измерьте расстояние, поверните робота на месте на 180° и измерьте снова. Сложите оба числа и прибавьте 4 см. Так же измерьте ширину. Высота: измерьте вверх и прибавьте 16 см. Сначала проверьте линейкой, насколько точен ваш датчик.\nДатчик видит на расстояние до 2,5 м. Этого хватает для комнат до 5 м в длину и 5 м в ширину, если измерять из середины, и до 2,6 м в высоту.\nПодходят и аккумулятор, и крышка для шести батареек AA. Аккумулятор можно заряжать прямо в роботе. Чтобы сменить батарею, переверните робота и снимите две белые балки под блоком EV3 вместе с красными.",
+  "Du brauchst nur das Set 45544. Kabel: 1 × 25 cm, mittlerer Motor an Anschluss A. 2 × 35 cm, linker großer Motor an Anschluss B und rechter großer Motor an Anschluss C. 1 × 50 cm, Ultraschallsensor an Anschluss 4.\nRichte die Augen von Hand nach vorn, bevor du das Programm startest. Eine positive Geschwindigkeit an B und C fährt vorwärts. Drehe Motor A um 90° mit Geschwindigkeit 10, dann schauen die Augen nach oben. Drehe ihn mit Geschwindigkeit −10 um 90° zurück. Schauen sie stattdessen nach unten, tausche die Vorzeichen.\nLänge: Miss den Abstand, drehe den Roboter auf der Stelle um 180° und miss noch einmal. Addiere beide Zahlen und 4 cm. Miss die Breite genauso. Höhe: Miss nach oben und addiere 16 cm. Prüfe zuerst mit einem Lineal, wie genau dein Sensor misst.\nDer Sensor sieht bis zu 2,5 m weit. Das reicht für Räume bis 5 m Länge und 5 m Breite, von der Mitte aus gemessen, und bis 2,6 m Höhe.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Du kannst den Akku im Roboter laden. Um die Batterien zu wechseln, drehe den Roboter um und ziehe die zwei weißen Balken unter dem EV3 zusammen mit den roten ab."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

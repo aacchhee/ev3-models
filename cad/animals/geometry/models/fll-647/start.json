@@ -1,0 +1,43 @@
+{
+ "name": "Rocking Gorilla",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32316",
+   "count": 8
+  },
+  {
+   "part": "32523",
+   "count": 2
+  },
+  {
+   "part": "32524",
+   "count": 4
+  },
+  {
+   "part": "64179",
+   "count": 1
+  }
+ ],
+ "overview": [
+  "The large motors on ports B (left) and C (right) swing the two arms. The robot rocks on the spot. It does not walk. The ultrasonic sensor is on port 4.",
+  "De store motorene på port B (venstre) og C (høyre) svinger de to armene. Roboten gynger på stedet. Den går ikke. Ultralydsensoren sitter på port 4.",
+  "Большие моторы в портах B (левый) и C (правый) качают две руки. Робот качается на месте. Он не ходит. Ультразвуковой датчик подключён к порту 4.",
+  "Die großen Motoren an den Anschlüssen B (links) und C (rechts) schwingen die zwei Arme. Der Roboter schaukelt auf der Stelle. Er läuft nicht. Der Ultraschallsensor ist an Anschluss 4."
+ ],
+ "before_you_start": [
+  "Cables: 1 × 25 cm (ultrasonic sensor, port 4), 2 × 35 cm (large motors, left on port B, right on port C).\nBefore each start turn both red hubs by hand until their grey pins are at the bottom, as in step 34. Always use the same speed on B and C, forward or backward. Never run one motor alone. The motors may turn all the way round. One turn makes one rocking movement. This is calculated, not tested.\nUse a flat, smooth floor. The hands and the rear tips move apart and together again in each turn, so one pair has to slide.\nThe rechargeable battery and the cover for six AA cells both fit. No parts from other sets are needed.\nTo change the battery, turn the robot over. The battery comes out of the open underside.",
+  "Kabler: 1 × 25 cm (ultralydsensor, port 4), 2 × 35 cm (store motorer, venstre på port B, høyre på port C).\nDrei begge de røde navene for hånd før hver start, til de grå pinnene står nederst, som i trinn 34. Bruk alltid samme fart på B og C, fremover eller bakover. Kjør aldri bare én motor. Motorene kan dreie helt rundt. Én runde gir én gyngebevegelse. Dette er regnet ut, ikke prøvd.\nBruk et flatt og glatt gulv. Hendene og de bakre spissene går fra hverandre og sammen igjen i hver runde, så ett av parene må gli.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Du trenger ingen deler fra andre sett.\nFor å bytte batteri snur du roboten. Batteriet kommer ut på den åpne undersiden.",
+  "Кабели: 1 × 25 см (ультразвуковой датчик, порт 4), 2 × 35 см (большие моторы, левый в порту B, правый в порту C).\nПеред каждым запуском поверните рукой обе красные ступицы так, чтобы их серые штифты были внизу, как на шаге 34. Всегда задавайте для B и C одинаковую скорость, вперёд или назад. Никогда не включайте только один мотор. Моторы могут делать полные обороты. Один оборот даёт одно качание. Это расчёт, а не испытание.\nНужен ровный гладкий пол. При каждом обороте руки и задние концы расходятся и снова сходятся, поэтому одна пара должна скользить.\nПодходят и аккумулятор, и крышка для шести батареек AA. Детали из других наборов не нужны.\nЧтобы заменить батарею, переверните робота. Она вынимается с открытой нижней стороны.",
+  "Kabel: 1 × 25 cm (Ultraschallsensor, Anschluss 4), 2 × 35 cm (große Motoren, links an Anschluss B, rechts an Anschluss C).\nDrehe vor jedem Start beide roten Naben von Hand, bis ihre grauen Stifte unten stehen, wie in Schritt 34. Nimm für B und C immer dieselbe Geschwindigkeit, vorwärts oder rückwärts. Lass nie nur einen Motor laufen. Die Motoren dürfen ganz herum drehen. Eine Umdrehung ergibt eine Schaukelbewegung. Das ist gerechnet, nicht getestet.\nNimm einen ebenen, glatten Boden. Die Hände und die hinteren Spitzen gehen bei jeder Umdrehung auseinander und wieder zusammen, deshalb muss ein Paar rutschen.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Teile aus anderen Sets brauchst du nicht.\nZum Batteriewechsel drehst du den Roboter um. Die Batterien oder der Akku kommen an der offenen Unterseite heraus."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

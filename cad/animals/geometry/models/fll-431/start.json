@@ -1,0 +1,43 @@
+{
+ "name": "Snow Scout",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32123",
+   "count": 2
+  },
+  {
+   "part": "41897",
+   "count": 2
+  },
+  {
+   "part": "56908",
+   "count": 2
+  },
+  {
+   "part": "60485",
+   "count": 2
+  }
+ ],
+ "overview": [
+  "The two front wheels are driven, the two rear wheels roll along. Use a positive speed on B and C to drive forward. One turn of both motors moves the robot about 17.6 cm. This is calculated, not measured.",
+  "De to forhjulene er drevet, de to bakhjulene ruller med. Bruk positiv fart på B og C for å kjøre fremover. Én runde på begge motorene flytter roboten omtrent 17,6 cm. Dette er regnet ut, ikke målt.",
+  "Два передних колеса ведущие, два задних свободно катятся. Чтобы ехать вперёд, задайте для B и C положительную скорость. Один оборот обоих моторов перемещает робота примерно на 17,6 см. Это расчёт, а не измерение.",
+  "Die zwei Vorderräder werden angetrieben, die zwei Hinterräder rollen mit. Nimm für B und C eine positive Geschwindigkeit, um vorwärtszufahren. Eine Umdrehung beider Motoren bewegt den Roboter etwa 17,6 cm. Das ist gerechnet, nicht gemessen."
+ ],
+ "before_you_start": [
+  "Cables: 2 × 25 cm (large motors, left on port B, right on port C), 1 × 25 cm (ultrasonic sensor, port 4).\nDrive at speed 50 or slower. A hard stop from a higher speed can tip the robot onto its nose. This is calculated, not tested.\nTo turn, run one motor slower than the other or both against each other. The rear wheels slide sideways then, so a smooth floor is best for tight turns.\nThe rechargeable battery and the cover for six AA cells both fit. No parts from other sets are needed.\nCharge the rechargeable battery through the socket below ports 1–4. To change AA cells, pull the two yellow half bushes off the left ends of the 10L axles. Then pull the whole left side with its motor off the EV3.",
+  "Kabler: 2 × 25 cm (store motorer, venstre på port B, høyre på port C), 1 × 25 cm (ultralydsensor, port 4).\nKjør med fart 50 eller mindre. En brå stopp fra høyere fart kan få roboten til å tippe over på nesen. Dette er regnet ut, ikke prøvd.\nFor å svinge kjører du den ene motoren saktere enn den andre, eller begge mot hverandre. Da glir bakhjulene sidelengs, så et glatt gulv er best for krappe svinger.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Du trenger ingen deler fra andre sett.\nLad det oppladbare batteriet gjennom kontakten under portene 1–4. For å bytte AA-batterier trekker du de to gule halvbøssingene av de venstre endene på 10L-akslene. Trekk så hele venstre side med motoren av EV3-klossen.",
+  "Кабели: 2 × 25 см (большие моторы, левый в порту B, правый в порту C), 1 × 25 см (ультразвуковой датчик, порт 4).\nЗадавайте скорость не больше 50. При резкой остановке с большей скорости робот может опрокинуться на нос. Это расчёт, а не испытание.\nЧтобы повернуть, вращайте один мотор медленнее другого или оба навстречу друг другу. Задние колёса при этом скользят вбок, поэтому крутые повороты лучше делать на гладком полу.\nПодходят и аккумулятор, и крышка для шести батареек AA. Детали из других наборов не нужны.\nАккумулятор заряжайте через разъём под портами 1–4. Чтобы сменить батарейки AA, снимите две жёлтые полувтулки с левых концов осей 10L. Затем снимите с блока EV3 всю левую сторону вместе с мотором.",
+  "Kabel: 2 × 25 cm (große Motoren, links an Anschluss B, rechts an Anschluss C), 1 × 25 cm (Ultraschallsensor, Anschluss 4).\nFahre höchstens mit Geschwindigkeit 50. Bei einem harten Stopp aus höherer Geschwindigkeit kann der Roboter auf die Nase kippen. Das ist gerechnet, nicht getestet.\nZum Lenken lässt du einen Motor langsamer laufen als den anderen oder beide gegeneinander. Die Hinterräder rutschen dabei seitlich, deshalb gehen enge Kurven am besten auf glattem Boden.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Teile aus anderen Sets brauchst du nicht.\nLade den Akku über die Buchse unter den Anschlüssen 1–4. Zum Wechseln der AA-Batterien ziehst du die zwei gelben Halbbuchsen von den linken Enden der 10L-Achsen. Ziehe dann die ganze linke Seite mit dem Motor vom EV3 ab."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

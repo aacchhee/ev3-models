@@ -2,6 +2,10 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/east3r-bunny/model.ldr)
+
+[Build notes](../../cad/classroom/geometry/models/east3r-bunny/BUILD.md)
+
 Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf)
 
 [Python profiles](profile.json) · `east3r-bunny`

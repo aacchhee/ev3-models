@@ -3,5 +3,6 @@
   "api": [
     "cor3"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/cor3/model.ldr"
 }

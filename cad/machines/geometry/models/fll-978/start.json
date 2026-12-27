@@ -1,0 +1,35 @@
+{
+ "name": "Frame Clock",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "11478",
+   "count": 4
+  },
+  {
+   "part": "64178",
+   "count": 1
+  }
+ ],
+ "overview": [
+  "Two motors stand one behind the other. Each one turns its own clock hand inside an open dial. You can look right through the clock. Between 6 and 8 o’clock the front motor hides the hands.",
+  "To motorer står bak hverandre. Hver av dem dreier sin egen viser inne i en åpen skive. Du kan se tvers gjennom klokka. Mellom klokka 6 og 8 skjuler den fremre motoren viserne.",
+  "Два мотора стоят один за другим. Каждый вращает свою стрелку внутри открытого циферблата. Сквозь часы можно смотреть. Между 6 и 8 часами передний мотор закрывает стрелки.",
+  "Zwei Motoren stehen hintereinander. Jeder dreht seinen eigenen Zeiger in einem offenen Zifferblatt. Du kannst durch die Uhr hindurchsehen. Zwischen 6 und 8 Uhr verdeckt der vordere Motor die Zeiger."
+ ],
+ "before_you_start": [
+  "Cables: 1 × 35 cm, front motor with the short hand to port B. 1 × 25 cm, rear motor with the long hand to port C.\nThe second grey 5 × 11 frame and the four thin black 5L links come from set 45560. The rest is in 45544.\nBefore you start the program, set the hands by hand to 3 o’clock. A positive speed turns both hands clockwise, seen from the front. One turn of the motor is one turn of the hand. In a real clock the long hand is 12 times as fast: 360° on motor C for every 30° on motor B.\nThe rechargeable battery and the cover for six AA cells both fit. To change a battery, unplug the cables. Hold the motors and pull the EV3 off to the right. Then lay the clock down, because it can tip over without the EV3. If the cover catches, pull off a white beam.",
+  "Kabler: 1 × 35 cm, fremre motor med den korte viseren til port B. 1 × 25 cm, bakre motor med den lange viseren til port C.\nDen andre grå 5 × 11-rammen og de fire tynne svarte 5L-leddene er fra settet 45560. Resten er i 45544.\nStill viserne på klokka 3 for hånd før du starter programmet. Positiv fart dreier begge viserne med klokka, sett forfra. Én omdreining på motoren er én omdreining på viseren. I en ekte klokke går den lange viseren 12 ganger så fort: 360° på motor C for hver 30° på motor B.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Ta ut kablene når du skal bytte batteri. Hold i motorene og dra EV3-klossen av mot høyre. Legg så klokka ned, for den kan velte uten EV3-klossen. Hvis lokket henger fast, tar du av en hvit bjelke.",
+  "Кабели: 1 × 35 см, передний мотор с короткой стрелкой в порт B. 1 × 25 см, задний мотор с длинной стрелкой в порт C.\nВторая серая рамка 5 × 11 и четыре тонкие чёрные планки 5L — из набора 45560. Остальное есть в 45544.\nПеред запуском программы поставьте стрелки рукой на 3 часа. Положительная скорость вращает обе стрелки по часовой стрелке, если смотреть спереди. Один оборот мотора — один оборот стрелки. В настоящих часах длинная стрелка в 12 раз быстрее: 360° мотора C на каждые 30° мотора B.\nПодходят и аккумулятор, и крышка для шести батареек AA. Чтобы сменить батарею, отключите кабели. Держите моторы и снимите блок EV3 вправо. Затем положите часы, потому что без блока EV3 они могут опрокинуться. Если крышка цепляется, снимите одну белую балку.",
+  "Kabel: 1 × 35 cm, vorderer Motor mit dem kurzen Zeiger an Anschluss B. 1 × 25 cm, hinterer Motor mit dem langen Zeiger an Anschluss C.\nDer zweite graue 5 × 11-Rahmen und die vier dünnen schwarzen 5L-Verbinder kommen aus dem Set 45560. Der Rest ist in 45544.\nStelle die Zeiger von Hand auf 3 Uhr, bevor du das Programm startest. Eine positive Geschwindigkeit dreht beide Zeiger im Uhrzeigersinn, von vorn gesehen. Eine Umdrehung des Motors ist eine Umdrehung des Zeigers. In einer echten Uhr ist der lange Zeiger 12-mal so schnell: 360° an Motor C für je 30° an Motor B.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Ziehe zum Batteriewechsel die Kabel ab. Halte die Motoren fest und ziehe den EV3 nach rechts ab. Lege die Uhr dann hin, denn ohne den EV3 kann sie umkippen. Wenn der Deckel klemmt, ziehe einen weißen Balken ab."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

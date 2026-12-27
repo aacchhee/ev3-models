@@ -3,5 +3,6 @@
   "api": [
     "driving-base"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/education/geometry/models/driving-base/model.ldr"
 }

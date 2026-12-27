@@ -1,0 +1,54 @@
+{
+ "name": "Compact Maze Rover",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [
+  {
+   "part": "56904",
+   "colour": 71,
+   "count": 2,
+   "name": [
+    "rim",
+    "felg",
+    "обод",
+    "Felge"
+   ]
+  },
+  {
+   "part": "56898",
+   "colour": 0,
+   "count": 2,
+   "name": [
+    "narrow tyre",
+    "smalt dekk",
+    "узкая шина",
+    "schmaler Reifen"
+   ]
+  }
+ ],
+ "from_expansion_set": [
+  {
+   "part": "32526",
+   "count": 2
+  }
+ ],
+ "overview": [
+  "A narrow rover, about 11 cm wide, for maze lanes. The ultrasonic sensor looks forward and the gyro measures turns. Two small front wheels stop it from tipping when it brakes. The ultrasonic sensor sits about 13 cm above the floor, so it does not see low walls. You also need two rims 56904 and two narrow tyres 56898. They are in neither set.",
+  "En smal robot, omtrent 11 cm bred, for labyrinter. Ultralydsensoren ser fremover, og gyroen måler svinger. To små hjul foran hindrer at den tipper når den bremser. Ultralydsensoren sitter omtrent 13 cm over gulvet, så den ser ikke lave vegger. Du trenger også to felger 56904 og to smale dekk 56898. De finnes ikke i noen av settene.",
+  "Узкий робот шириной около 11 см для лабиринтов. Ультразвуковой датчик смотрит вперёд, а гироскоп измеряет повороты. Два маленьких передних колеса не дают ему опрокинуться при торможении. Ультразвуковой датчик находится примерно в 13 см над полом, поэтому низкие стены он не видит. Ещё нужны два обода 56904 и две узкие шины 56898. Их нет ни в одном из двух наборов.",
+  "Ein schmaler Roboter, etwa 11 cm breit, für Labyrinthe. Der Ultraschallsensor schaut nach vorn, der Gyrosensor misst Drehungen. Zwei kleine Vorderräder verhindern, dass er beim Bremsen kippt. Der Ultraschallsensor sitzt etwa 13 cm über dem Boden, niedrige Wände sieht er deshalb nicht. Du brauchst außerdem zwei Felgen 56904 und zwei schmale Reifen 56898. Sie sind in keinem der beiden Sets."
+ ],
+ "before_you_start": [
+  "You need two rims 56904 and two narrow tyres 56898 as well. They are in neither set. Two rims 56145 with two tyres 44309 from the Expansion set 45560 also fit and make the robot about 12 cm wide.\nCables: 2 × 25 cm (motors), 1 × 35 cm (gyro sensor), 1 × 50 cm (ultrasonic sensor).\nFit the battery before you build. The motors cover it later. To change AA batteries, take the motors off.\nTo charge a battery pack, lay the robot on its side. The socket is underneath.\nMotors, seen from behind: left on port B, right on port C.\nGyro sensor: port 2.\nUltrasonic sensor: port 4.\nA positive speed drives forward, away from the display.\nStart and brake gently. In a hard stop the robot dips onto the two small front wheels. That is normal.\nThe plugs below hang about 23 mm above the floor. Drive only on a level floor.",
+  "Du trenger også to felger 56904 og to smale dekk 56898. De finnes ikke i noen av settene. To felger 56145 med to dekk 44309 fra Expansion-settet 45560 passer også og gjør roboten omtrent 12 cm bred.\nKabler: 2 × 25 cm (motorer), 1 × 35 cm (gyrosensor), 1 × 50 cm (ultralydsensor).\nSett i batteriet før du bygger. Motorene dekker det senere. Ta av motorene for å bytte AA-batterier.\nLegg roboten på siden for å lade en batteripakke. Kontakten er på undersiden.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nGyrosensor: port 2.\nUltralydsensor: port 4.\nPositiv fart kjører forover, bort fra skjermen.\nStart og brems forsiktig. Ved brå stopp dupper roboten ned på de to små hjulene foran. Det er normalt.\nPluggene på undersiden er omtrent 23 mm over gulvet. Kjør bare på et jevnt gulv.",
+  "Ещё нужны два обода 56904 и две узкие шины 56898. Их нет ни в одном из двух наборов. Два обода 56145 с двумя шинами 44309 из набора Expansion 45560 тоже подходят, робот тогда шириной около 12 см.\nКабели: 2 × 25 см (моторы), 1 × 35 см (гироскоп), 1 × 50 см (ультразвуковой датчик).\nВставьте аккумулятор или батарейки до начала сборки. Позже отсек закроют моторы. Чтобы заменить батарейки AA, снимите моторы.\nЧтобы зарядить аккумулятор, положите робота на бок. Гнездо находится снизу.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nГироскоп: порт 2.\nУльтразвуковой датчик: порт 4.\nПри положительной скорости робот едет вперёд, в сторону от экрана.\nТрогайтесь и тормозите плавно. При резкой остановке робот опускается на два маленьких передних колеса. Это нормально.\nШтекеры снизу находятся примерно в 23 мм от пола. Ездите только по ровному полу.",
+  "Du brauchst auch zwei Felgen 56904 und zwei schmale Reifen 56898. Sie sind in keinem der beiden Sets. Zwei Felgen 56145 mit zwei Reifen 44309 aus dem Expansion-Set 45560 passen auch und machen den Roboter etwa 12 cm breit.\nKabel: 2 × 25 cm (Motoren), 1 × 35 cm (Gyrosensor), 1 × 50 cm (Ultraschallsensor).\nSetze den Akku oder die Batterien vor dem Bauen ein. Später verdecken die Motoren das Batteriefach. Zum Wechseln von AA-Batterien nimmst du die Motoren ab.\nLege den Roboter zum Laden eines Akkus auf die Seite. Die Buchse ist unten.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nGyrosensor: Anschluss 2.\nUltraschallsensor: Anschluss 4.\nBei positiver Geschwindigkeit fährt der Roboter vorwärts, vom Display weg.\nFahre sanft an und bremse sanft. Bei einem harten Halt senkt sich der Roboter auf die zwei kleinen Vorderräder. Das ist normal.\nDie Stecker unten sind etwa 23 mm über dem Boden. Fahre nur auf ebenem Boden."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

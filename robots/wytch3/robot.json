@@ -3,5 +3,6 @@
   "api": [
     "wytch3"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/wytch3/model.ldr"
 }

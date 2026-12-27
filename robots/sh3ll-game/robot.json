@@ -3,5 +3,6 @@
   "api": [
     "sh3ll-game"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/projects/geometry/models/sh3ll-game/model.ldr"
 }

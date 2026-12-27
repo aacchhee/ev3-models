@@ -1,0 +1,126 @@
+0 Curve Gauge
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 // Model inspired by Fllcasts. See credits.json.
+0 // For the left side, hold two grey blocks against the left of a grey 13L beam, cross holes at holes 10 and 12. Their round ends point to the rear, the round holes up. Push a grey 3L axle through each block and the beam.
+1 71 -40 0 -260 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 -60 0 -320 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 -60 0 -360 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 -50 0 -320 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -50 0 -360 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Build the right side as a mirror image. Here the blocks sit on the right of the beam. Their round ends point to the rear again.
+1 71 40 0 -260 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 60 0 -320 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 60 0 -360 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 50 0 -320 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 50 0 -360 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Press a yellow half bush onto both ends of all four axles, tight against the beam and the block.
+1 14 -25 0 -320 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -75 0 -320 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -25 0 -360 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -75 0 -360 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 25 0 -320 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 75 0 -320 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 25 0 -360 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 75 0 -360 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Build two runners. Push black pins from above into holes 1 and 13 of a white 15L beam. Press a red 3L beam onto pin 13 with its front hole.
+1 15 -60 20 -480 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 -60 10 -340 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 10 -580 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 -60 0 -600 1 0 0 0 1 0 0 0 1 32523.dat
+1 15 60 20 -480 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 60 10 -340 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 10 -580 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 60 0 -600 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 // Press a runner from below into the front block of each side. Push long blue pins from above, long end first, through the rear block into hole 3 and through the red beam into hole 15. The short ends stick up.
+1 1 -60 0 -380 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 0 -380 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -60 0 -620 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 0 -620 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Lay the large motor down, red hub to the front. Find the three holes on the left of its rear fork. Push a grey 3L axle one hole length into the middle one, and a long blue pin, short end first, into the rear one.
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 71 -40 0 -160 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 -40 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // On the right, push a blue axle pin into the middle hole, cross end first. Push a black pin into the rear hole.
+1 1 30 0 -160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 30 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press the left side from the left onto the fork. Hole 2 of the grey beam goes onto the grey axle, hole 3 onto the blue pin. The white beam points to the rear.
+0 STEP
+0 // Press the right side from the right onto the fork in the same way. Hole 2 goes onto the blue pin, hole 3 onto the black pin.
+0 STEP
+0 // Press a white L beam from the left onto the axle and the blue pin: corner on the axle, long arm up. Push a black pin into the second hole from the top. Push a red 2L axle into the third.
+1 15 -60 -80 -160 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -70 -60 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -70 -40 -160 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // Press the touch sensor onto the black pin and the red axle, red button up. Plug the 35 cm cable into it from below.
+1 15 -80 -40 -160 1 0 0 0 0 1 0 -1 0 95648.dat
+0 STEP
+0 // Find the row of three holes on top of the motor, behind the red hub. From the left, push a long blue pin, long end first, through the front hole and another through the rear hole. Press a grey 3L beam onto the right ends.
+1 1 0 -60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 20 -60 -60 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Build the pointer arm on the table. Push two dark grey 4L axles with stop through holes 1 and 3 of a grey 11L beam. Slide two grey bushes onto each axle and press a black cross block onto both ends.
+1 71 -20 -60 20 0 1 0 -1 0 0 0 0 1 32525.dat
+1 72 -48 -60 80 1 0 0 0 1 0 0 0 1 87083.dat
+1 72 -48 -60 120 1 0 0 0 1 0 0 0 1 87083.dat
+1 71 -40 -60 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -60 -60 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -60 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -60 -60 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -80 -60 100 1 0 0 0 0 -1 0 1 0 32184.dat
+0 STEP
+0 // For the pointer, push a grey bush onto a 7L axle until it is flush with one end. Push the axle from above through the round middle hole of the black block. Slide a second grey bush on from below, tight against the block.
+1 71 -80 -20 100 0 -1 0 1 0 0 0 0 1 44294.dat
+1 71 -80 -80 100 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 -80 -40 100 1 0 0 0 0 -1 0 1 0 3713.dat
+0 STEP
+0 // Press the pointer arm from the left onto the two blue pins on the motor. Holes 9 and 11 of the grey beam go onto the pins. The pointer hangs down in front.
+0 STEP
+0 // Push a 7L axle from the left through the red hub until it is flush on the right side. Slide a grey bush on, up to the hub. Slide a yellow half bush on behind it.
+1 71 -40 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -40 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 14 -55 0 0 0 0 -1 0 1 0 1 0 0 32123b.dat
+0 STEP
+0 // Pull the tyre onto the rim. Slide the wheel onto the axle, deep side out, then a yellow half bush until it is flush with the axle end. Turn the wheel by hand: the red hub must turn with it.
+1 0 -80 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 -80 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 14 -105 0 0 0 0 -1 0 1 0 1 0 0 32123b.dat
+0 STEP
+0 // Fit the battery. Turn ports A–D of the EV3 to the front, towards the wheel. Press the EV3 from above onto the four blue pins until it sits flat.
+1 15 0 -100 -500 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Plug the 25 cm cable into the rear of the motor and into port A. Lay the spare length on top of the motor.
+0 STEP
+0 // Run the sensor cable to the rear along the left side of the EV3 and into port 1. Lay the spare length between motor and EV3 on top of the two grey beams. No cable may hang below the beams.
+0 STEP
+0 // Each long side of the EV3 has two groups of holes. Push a black pin into the top front hole of each group. Press a 5×7 frame upright onto each side with its two lower corner holes, long edge down.
+1 0 -90 -100 -540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -100 -420 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -100 -540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -100 -420 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -100 -140 -480 0 -1 0 1 0 0 0 0 1 64179.dat
+1 71 100 -140 -480 0 -1 0 1 0 0 0 0 1 64179.dat
+0 STEP
+0 // The top edge of each frame has three holes that point up. Push black pins into the front and the middle one. Press two grey 11L beams across onto the pins as a grip.
+1 0 -100 -190 -480 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 -190 -440 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -190 -480 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -190 -440 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 0 -200 -480 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -200 -440 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // Lift the tool 2 cm above the table by the grip and hold it there. If a grey beam slides up, press the pins in again. If it still slides, carry the tool by the EV3.
+0 STEP
+0 // On the EV3, open Port View and choose port A. It shows the degrees that the wheel has turned: note the number before and after rolling. 1 degree is about 0.49 mm, 1 m is about 2046 degrees.
+0 STEP
+0 // Hold the tool by the grip with the middle of the tyre on the line: the pointer shows where the line goes. Roll along a 1 m ruler three times. If the readings differ, press the wheel down harder.

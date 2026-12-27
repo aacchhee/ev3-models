@@ -1,0 +1,239 @@
+0 Bevel-wing Bird
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 Our own design. Model inspired by Fllcasts.
+0 // You need sets 45544 and 45560 and two 25 cm cables and one 35 cm cable. Put the battery into the EV3 now and turn ports 1–4 to the front. Left and right are the robot's own sides, seen from behind.
+1 15 0 -200 20 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Each side of the EV3 has two upright rows of three holes. Push a black pin into the top and the bottom hole of every row.
+1 0 90 -200 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey 11L beam onto the two rear pins on each side. The pins go into holes 1 and 3, counted from the top. The rest of the beam hangs down.
+1 71 100 -100 100 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 -100 -100 100 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Press a grey 11L beam onto the two front pins on the left side. Use holes 1 and 3 again. The right front beam comes later.
+1 71 100 -100 -60 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Build the head on the table. Push a 3L axle into the medium motor. Push a grey bush and a black 12-tooth bevel gear onto it.
+1 15 0 -40 -110 1 0 0 0 -1 0 0 0 -1 99455.dat
+1 71 0 -40 -100 0 -1 0 0 0 -1 1 0 0 4519.dat
+1 71 0 -40 -100 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 0 -40 -80 1 0 0 0 1 0 0 0 1 32270.dat
+0 STEP
+0 // On top the motor has three holes: round, cross, round. Push an 8L axle through the cross hole and one through the round hole farther from the gear, equally far out on both sides.
+1 0 0 -80 -180 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 0 -80 -160 1 0 0 0 1 0 0 0 1 3707.dat
+0 STEP
+0 // Push a grey bush onto each end of the axle in the cross hole, right up to the motor. The other axle stays free.
+1 71 40 -80 -160 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -80 -160 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Press a grey 7L beam onto the axle ends on each side with holes 4 and 5, counted from the end near the gear. Push a yellow half bush onto each of the four axle ends.
+1 71 60 -80 -160 0 1 0 -1 0 0 0 0 1 32524.dat
+1 71 -60 -80 -160 0 1 0 -1 0 0 0 0 1 32524.dat
+1 14 75 -80 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 75 -80 -160 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 -75 -80 -180 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 -75 -80 -160 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Push black pins from outside into holes 1 and 2 of each 7L beam, at the end near the gear.
+1 0 70 -80 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -80 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -80 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -80 -120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey L beam onto the two right pins with holes 3 and 4 of its long arm. The corner is hole 1. The short arm hangs down behind the gear.
+1 71 -80 -80 -140 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Now the wing shaft, also on the table. Push a red axle joiner halfway onto one end of a grey 9L axle. From the other end push on the second bevel gear and two grey bushes.
+1 71 50 -40 -60 1 0 0 0 0.965925826 0.258819045 0 -0.258819045 0.965925826 60485.dat
+1 4 -40 -40 -60 0 0 1 -0.258819045 0.965925826 0 -0.965925826 -0.258819045 0 59443.dat
+1 0 20 -40 -60 0 0 1 -0.258819045 0.965925826 0 -0.965925826 -0.258819045 0 32270.dat
+1 71 40 -40 -60 0 0 1 -0.258819045 0.965925826 0 -0.965925826 -0.258819045 0 3713.dat
+1 71 60 -40 -60 0 0 1 -0.258819045 0.965925826 0 -0.965925826 -0.258819045 0 3713.dat
+0 STEP
+0 // Push a yellow half bush onto a grey 5L axle, 1L from the end. Push that end into the joiner, up to the middle. The half bush touches the joiner.
+1 71 -90 -40 -60 1 0 0 0 0.965925826 0.258819045 0 -0.258819045 0.965925826 32073.dat
+1 14 -65 -40 -60 0 0 1 -0.258819045 0.965925826 0 -0.965925826 -0.258819045 0 32123a.dat
+0 STEP
+0 // Push the end with the yellow half bush from the left through the last hole of the L beam's short arm. Turn the shaft until the teeth of both bevel gears mesh.
+0 STEP
+0 // Press the second grey L beam onto the shaft and the two left pins, again with holes 3 and 4. On both sides push black pins from outside into the corner hole and the hole below it.
+1 71 80 -80 -140 0 -1 0 1 0 0 0 0 1 32526.dat
+1 0 90 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold the head below the ports, the cable socket to the front. Push its two left pins from the inner side into holes 7 and 8 of the left front beam, counted from the top. The wing shaft goes through hole 9.
+0 STEP
+0 // Press a grey 11L beam onto the right front pins. The pins of the EV3 go into holes 1 and 3, the pins of the head into holes 7 and 8. The wing shaft goes through hole 9.
+1 71 -100 -100 -60 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Push a black pin from outside into the lowest hole of each grey 11L beam. Half of every pin sticks out.
+1 0 110 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Lay both motors side by side on the table. Each motor has three holes on its outer side near the cable socket. Push a blue axle pin into the middle one, a cross hole, and a black pin into the hole nearest the socket.
+1 15 60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 15 -60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 1 90 0 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 90 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -90 0 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -90 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a red 3L beam onto both pins of each motor. Push a long blue pin from outside through its free hole into the motor. 1L sticks out.
+1 4 100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 100 0 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 4 -100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 -100 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Push an 8L axle through the red hub of the right motor until 3L sticks out on the outer side. Push a red axle joiner halfway onto its inner end.
+1 0 -70 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+1 4 8 0 0 0 0 1 0 1 0 -1 0 0 59443.dat
+0 STEP
+0 // Push a 7L axle from outside through the hub of the left motor and into the joiner. 3L sticks out on the left as well.
+1 71 80 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+0 STEP
+0 // Build two side beams on the table, mirrored. Push 3L axles from outside through holes 4 and 12 of each white 15L beam. 1L sticks out on the outside for a gear.
+1 15 120 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 71 120 0 -80 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 120 0 80 1 0 0 0 1 0 0 0 1 4519.dat
+1 15 -120 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 71 -120 0 -80 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -120 0 80 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Push 3L axles from outside through holes 6 and 10 as well. Again 1L sticks out on the outside.
+1 71 120 0 -40 1 0 0 0 0.923879533 -0.382683432 0 0.382683432 0.923879533 4519.dat
+1 71 120 0 40 1 0 0 0 0.923879533 -0.382683432 0 0.382683432 0.923879533 4519.dat
+1 71 -120 0 -40 1 0 0 0 0.923879533 -0.382683432 0 0.382683432 0.923879533 4519.dat
+1 71 -120 0 40 1 0 0 0 0.923879533 -0.382683432 0 0.382683432 0.923879533 4519.dat
+0 STEP
+0 // Push a grey bush onto each of the eight inner axle ends, up to the white beam.
+1 71 100 0 -80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 100 0 -40 0 0 1 0.382683432 0.923879533 0 -0.923879533 0.382683432 0 3713.dat
+1 71 100 0 40 0 0 1 0.382683432 0.923879533 0 -0.923879533 0.382683432 0 3713.dat
+1 71 100 0 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -100 0 -80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -100 0 -40 0 0 1 0.382683432 0.923879533 0 -0.923879533 0.382683432 0 3713.dat
+1 71 -100 0 40 0 0 1 0.382683432 0.923879533 0 -0.923879533 0.382683432 0 3713.dat
+1 71 -100 0 80 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Turn the robot upside down. Lay the double motor between the grey beams. The red hubs are at the front, the cable sockets at the rear.
+0 STEP
+0 // Press the side beams on from outside. The motor axle goes through hole 8 and the long blue pin into hole 15, counted from the front. The black pins go into holes 5 and 13. Lift the motors slightly until the axle meets hole 8.
+0 STEP
+0 // Turn the robot the right way up. Plug a 25 cm cable into each motor. The left motor goes to port B, the right one to port C.
+0 STEP
+0 // Push a 24-tooth gear onto the front axle, the motor axle and the rear axle of each side. Turn all six so that the four round holes form an upright square.
+1 72 140 0 -80 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 140 0 0 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 140 0 80 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 -140 0 -80 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 -140 0 0 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 -140 0 80 0 0 1 1 0 0 0 1 0 3648b.dat
+0 STEP
+0 // Push an 8-tooth gear onto the two axles between them. Turn it until the teeth mesh. The big gears stay as they are. If one has turned, pull the small gear off and set both again.
+1 72 140 0 -40 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 140 0 40 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 -140 0 -40 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 -140 0 40 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+0 STEP
+0 // Left side: push a grey smooth pin into the lower rear hole of each of the three 24-tooth gears. Press a white 15L beam onto the pins with holes 4, 8 and 12.
+1 71 150 10 -70 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 150 10 10 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 150 10 90 1 0 0 0 1 0 0 0 1 3673.dat
+1 15 160 10 10 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Right side: push the grey smooth pins into the upper front holes of the gears. Press the second white 15L beam on with holes 4, 8 and 12. The left outer beam is now low, the right one high, both parallel to the inner beams.
+1 71 -150 -10 -90 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -150 -10 -10 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -150 -10 70 1 0 0 0 1 0 0 0 1 3673.dat
+1 15 -160 -10 -10 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Left side: push black pins from outside into holes 1, 3, 9 and 11 of the outer 15L beam, counted from the front. Hold two grey 5 × 7 frames, long side up. Press the two middle holes of that side onto each pair.
+1 0 170 10 -130 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 10 -90 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 10 30 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 10 70 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 180 50 -110 0 1 0 1 0 0 0 0 -1 64179.dat
+1 71 180 50 50 0 1 0 1 0 0 0 0 -1 64179.dat
+0 STEP
+0 // Right side: here the black pins go into holes 5, 7, 13 and 15, counted from the front. Press the other two 5 × 7 frames on in the same way.
+1 0 -170 -10 130 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -10 90 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -10 -30 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -10 -70 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -180 30 110 0 1 0 1 0 0 0 0 -1 64179.dat
+1 71 -180 30 -50 0 1 0 1 0 0 0 0 -1 64179.dat
+0 STEP
+0 // Build two toes for the left foot on the table, mirrored. Push black pins into the three end holes of the long arm of two grey L beams. The pins of the two toes point towards each other.
+1 71 180 30 -190 -1 0 0 0 0 1 0 1 0 32526.dat
+1 0 180 30 -180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 180 50 -180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 180 70 -180 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 180 30 130 -1 0 0 0 0 1 0 1 0 32526.dat
+1 0 180 30 120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 180 50 120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 180 70 120 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Push black pins into all three holes of each short arm, from the same side as before. Press a white 15L beam onto them with its first three holes, its end at the corner.
+1 0 180 110 -180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 160 110 -180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 110 -180 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 40 110 -170 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 180 110 120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 160 110 120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 110 120 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 40 110 110 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Press one toe from the front onto the front end of the left frames, the other from the rear onto their rear end. The long arms stand upright. The white beams lie under the frames and point inwards.
+0 STEP
+0 // Build two toes for the right foot in the same way, again mirrored. Start with black pins in the three end holes of both long arms.
+1 71 -180 10 190 1 0 0 0 0 1 0 -1 0 32526.dat
+1 0 -180 10 180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -180 30 180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -180 50 180 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 -180 10 -130 1 0 0 0 0 1 0 -1 0 32526.dat
+1 0 -180 10 -120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -180 30 -120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -180 50 -120 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Push black pins into all three holes of each short arm, from the same side as before. Press a white 15L beam onto them with its first three holes, its end at the corner.
+1 0 -180 90 180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -160 90 180 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 90 180 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 -40 90 170 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 -180 90 -120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -160 90 -120 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 90 -120 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 -40 90 -110 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Press the toes onto the front and the rear end of the right frames. Then lift the robot and turn both middle gears slowly by hand through one full turn. The feet move in turn, and nothing may rub.
+0 STEP
+0 // Push the cross hole at the long end of a white bent beam onto each end of the wing shaft. Both beams lean back a little, tips to the rear. Push a yellow half bush onto each axle end.
+1 15 120 -194.548132206 -18.588952784 0 -1 0 0.258819045 0 -0.965925826 0.965925826 0 0.258819045 32009.dat
+1 15 -120 -194.548132206 -18.588952784 0 -1 0 0.258819045 0 -0.965925826 0.965925826 0 0.258819045 32009.dat
+1 14 135 -40 -60 0 0 1 -0.258819045 0.965925826 0 -0.965925826 -0.258819045 0 32123a.dat
+1 14 -135 -40 -60 0 0 1 -0.258819045 0.965925826 0 -0.965925826 -0.258819045 0 32123a.dat
+0 STEP
+0 // Count the axle hole of each bent beam as hole 1. Push black pins from outside into holes 4 and 5. Press a black panel onto each pair, the two panels are mirror images.
+1 0 130 -117.274066103 -39.294476392 1 0 0 0 0.965925826 0.258819045 0 -0.258819045 0.965925826 2780.dat
+1 0 130 -97.955549577 -44.470857294 1 0 0 0 0.965925826 0.258819045 0 -0.258819045 0.965925826 2780.dat
+1 0 -130 -117.274066103 -39.294476392 1 0 0 0 0.965925826 0.258819045 0 -0.258819045 0.965925826 2780.dat
+1 0 -130 -97.955549577 -44.470857294 1 0 0 0 0.965925826 0.258819045 0 -0.258819045 0.965925826 2780.dat
+1 0 141 -59.318516526 -54.823619098 0 -1 0 0.258819045 0 -0.965925826 0.965925826 0 0.258819045 87086.dat
+1 0 -141 -59.318516526 -54.823619098 0 1 0 -0.258819045 0 -0.965925826 -0.965925826 0 0.258819045 87080.dat
+0 STEP
+0 // Plug the 35 cm cable into the medium motor. Lead it up past ports 1–4 and over the right edge of the EV3 to port A. Keep it away from the wings.

@@ -1,0 +1,59 @@
+{
+ "name": "Trunk Lifter",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32523",
+   "count": 1
+  },
+  {
+   "part": "32525",
+   "count": 3
+  },
+  {
+   "part": "32526",
+   "count": 2
+  },
+  {
+   "part": "3713",
+   "count": 10
+  },
+  {
+   "part": "56908",
+   "count": 2
+  },
+  {
+   "part": "64178",
+   "count": 1
+  },
+  {
+   "part": "64179",
+   "count": 1
+  },
+  {
+   "part": "6536",
+   "count": 4
+  }
+ ],
+ "overview": [
+  "The large motor on port B lifts and lowers the trunk. The ultrasonic sensor is on port 4. The four feet do not move, so the robot does not walk.",
+  "Den store motoren på port B løfter og senker snabelen. Ultralydsensoren sitter på port 4. De fire føttene beveger seg ikke, så roboten går ikke.",
+  "Большой мотор в порту B поднимает и опускает хобот. Ультразвуковой датчик подключён к порту 4. Четыре ноги неподвижны, робот не ходит.",
+  "Der große Motor an Anschluss B hebt und senkt den Rüssel. Der Ultraschallsensor ist an Anschluss 4. Die vier Füße bewegen sich nicht, der Roboter läuft also nicht."
+ ],
+ "before_you_start": [
+  "Cables: 1 × 25 cm (large motor, port B), 1 × 25 cm (ultrasonic sensor, port 4).\nSet the trunk level by hand before you start a program. Turn the motor at most 20° up or down from there. Further up the trunk hits the sensor, further down it hits the table. A positive speed lowers the trunk, a negative speed lifts it. This is calculated, not tested.\nThe rechargeable battery and the cover for six AA cells both fit. No parts from other sets are needed.\nTo change the battery, pull the EV3 straight up off its four pins.",
+  "Kabler: 1 × 25 cm (stor motor, port B), 1 × 25 cm (ultralydsensor, port 4).\nSett snabelen vannrett for hånd før du starter et program. Drei motoren høyst 20° opp eller ned derfra. Lenger opp treffer snabelen sensoren, lenger ned treffer den bordet. Positiv fart senker snabelen, negativ fart løfter den. Dette er regnet ut, ikke prøvd.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Du trenger ingen deler fra andre sett.\nFor å bytte batteri trekker du EV3-klossen rett opp av de fire pinnene.",
+  "Кабели: 1 × 25 см (большой мотор, порт B), 1 × 25 см (ультразвуковой датчик, порт 4).\nПеред запуском программы поставьте хобот рукой горизонтально. От этого положения поворачивайте мотор не больше чем на 20° вверх или вниз. Выше хобот заденет датчик, ниже ударится о стол. Положительная скорость опускает хобот, отрицательная поднимает. Это расчёт, а не испытание.\nПодходят и аккумулятор, и крышка для шести батареек AA. Детали из других наборов не нужны.\nЧтобы заменить батарею, снимите блок EV3 прямо вверх с четырёх штифтов.",
+  "Kabel: 1 × 25 cm (großer Motor, Anschluss B), 1 × 25 cm (Ultraschallsensor, Anschluss 4).\nStelle den Rüssel vor dem Programmstart von Hand waagerecht. Drehe den Motor von dort höchstens 20° nach oben oder unten. Weiter oben stößt der Rüssel an den Sensor, weiter unten an den Tisch. Eine positive Geschwindigkeit senkt den Rüssel, eine negative hebt ihn. Das ist gerechnet, nicht getestet.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Teile aus anderen Sets brauchst du nicht.\nZum Batteriewechsel ziehst du den EV3 gerade nach oben von seinen vier Stiften."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

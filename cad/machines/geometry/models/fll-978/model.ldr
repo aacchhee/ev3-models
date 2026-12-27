@@ -1,0 +1,104 @@
+0 Frame Clock
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts.
+0 // Take two grey 5L beams. Push a black pin from above into both end holes of each beam.
+1 71 -60 320 -80 0 0 1 0 1 0 -1 0 0 32316.dat
+1 71 -60 320 80 0 0 1 0 1 0 -1 0 0 32316.dat
+1 0 -100 310 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 310 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 310 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 310 80 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Stand two grey 5 × 11 frames on the pins with the long side down. Use the second hole from each end of the lower edge.
+1 71 -100 260 0 0 -1 0 1 0 0 0 0 1 64178.dat
+1 71 -20 260 0 0 -1 0 1 0 0 0 0 1 64178.dat
+0 STEP
+0 // Put the battery into the EV3 and turn it upside down. Push a black pin into the outermost hole at each of the four corners.
+1 15 80 220 0 1 0 0 0 1 0 0 0 1 95646c01.dat
+1 0 20 310 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 140 310 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 310 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 140 310 120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam across the two pins near ports 1–4 and another one near ports A–D. Use holes 1 and 7. The long ends point to the side with the USB socket.
+1 15 0 320 -120 0 0 1 0 1 0 -1 0 0 32278.dat
+1 15 0 320 120 0 0 1 0 1 0 -1 0 0 32278.dat
+0 STEP
+0 // From now on, left and right are seen from the front. Look at the right frame from the right. Push black pins into the first and the last of its four top holes.
+1 0 -10 220 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -10 220 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Turn the EV3 back, ports 1–4 to the front. Press its left side onto the two pins. Use the middle hole of each upper row of three.
+0 STEP
+0 // Push black pins into the upper edge of both frames. Use the second hole from each end. The motors will stand on them.
+1 0 -100 210 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 210 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 210 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 210 80 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Plug the 35 cm cable into a large motor. This is the front motor.
+1 15 0 0 -80 0 1 0 0 0 -1 -1 0 0 95658.dat
+0 STEP
+0 // Hold the front motor upright, the red hub on top and the two forks on the right. Press it onto the two front pins with the middle hole of each lower row. Lead the cable out to the rear between the frames.
+0 STEP
+0 // Look at the front motor from the rear. Turn the hub until two round holes are side by side. Push the short ends of two long blue pins into them.
+1 1 -20 0 -40 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 20 0 -40 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Slide a red 3L beam onto the pins with its end holes. Slide on a grey 5L beam with holes 1 and 3. This is the short hand, and it points to the EV3.
+1 4 0 0 -40 0 0 1 1 0 0 0 1 0 32523.dat
+1 71 20 0 -20 0 0 1 1 0 0 0 1 0 32316.dat
+0 STEP
+0 // Build the dial on the table. Lay four white double bent beams as a square with cut corners. Start at the top left. The long arms point right, then down, then left, then up. Leave a gap of three holes on each side.
+1 15 -160 -160 0 0 0 -1 1 0 0 0 -1 0 32009.dat
+1 15 160 -160 0 -1 0 0 0 0 -1 0 -1 0 32009.dat
+1 15 160 160 0 0 0 1 -1 0 0 0 -1 0 32009.dat
+1 15 -160 160 0 1 0 0 0 0 1 0 -1 0 32009.dat
+0 STEP
+0 // Lay a thin black 5L link over the top gap and another one over the bottom gap. Push a red 2L axle through each pair of cross holes, level with the back. Leave the pair in the middle of the bottom side free.
+1 0 40 -160 -15 0 0 1 1 0 0 0 1 0 11478.dat
+1 0 -40 160 -15 0 0 1 1 0 0 0 1 0 11478.dat
+1 4 0 -160 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 80 -160 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 -80 160 -10 0 1 0 0 0 1 1 0 0 32062.dat
+0 STEP
+0 // Lay a thin black 5L link over the left gap and another one over the right gap. Push a red 2L axle through each of the four pairs of cross holes. The red axles in the middle mark 12, 3 and 9 o’clock.
+1 0 160 40 -15 1 0 0 0 0 1 0 -1 0 11478.dat
+1 0 -160 -40 -15 1 0 0 0 0 1 0 -1 0 11478.dat
+1 4 160 0 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 160 80 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 -160 -80 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 -160 0 -10 0 1 0 0 0 1 1 0 0 32062.dat
+0 STEP
+0 // Push a black 12L axle from the front through the middle cross holes of the two right forks of the front motor. Slide a grey bush and a yellow half bush onto its rear end.
+1 0 0 160 0 0 1 0 0 0 1 1 0 0 3708.dat
+1 71 0 160 -40 1 0 0 0 1 0 0 0 1 3713.dat
+1 14 0 160 -25 1 0 0 0 1 0 0 0 1 32123a.dat
+0 STEP
+0 // Hold the dial behind the front motor, the black links to the front. Slide its free cross hole onto the axle. Slide on two grey bushes. Push all tight together.
+1 71 0 160 20 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 0 160 40 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Plug the 25 cm cable into the second large motor. This is the rear motor.
+1 15 0 0 80 0 1 0 0 0 -1 -1 0 0 95658.dat
+0 STEP
+0 // Hold the rear motor upright, the red hub on top and the two forks on the right. Turn the hub until two round holes stand one above the other. Push the short ends of two long blue pins into them from the front.
+1 1 0 -20 40 0 1 0 0 0 -1 -1 0 0 6558.dat
+1 1 0 20 40 0 1 0 0 0 -1 -1 0 0 6558.dat
+0 STEP
+0 // Slide a red 3L beam onto the pins with its end holes. Slide on a grey 7L beam with holes 1 and 3 from the bottom. This is the long hand, and it points up.
+1 4 0 0 40 1 0 0 0 0 1 0 -1 0 32523.dat
+1 71 0 -40 20 1 0 0 0 0 1 0 -1 0 32524.dat
+0 STEP
+0 // Push a yellow half bush onto the front end of the 12L axle. Pull the axle forward until its rear end is level with the last grey bush.
+1 14 0 160 -115 1 0 0 0 1 0 0 0 1 32123a.dat
+0 STEP
+0 // Set the rear motor from above onto the two rear pins. The two forks are on the right, and the long hand is behind the short one. Lead its cable out to the rear between the frames.
+0 STEP
+0 // Push the axle back through both forks of the rear motor. Push a yellow half bush onto its rear end.
+1 14 0 160 115 1 0 0 0 1 0 0 0 1 32123a.dat
+0 STEP
+0 // Look from the rear. Plug the long cable of the front motor into port B. Plug the short cable of the rear motor into port C. Keep both cables away from the hands.
+0 STEP
+0 // Turn each hand once around by hand. Nothing may touch. Set the hands to 3 o’clock, the long one up and the short one to the right.

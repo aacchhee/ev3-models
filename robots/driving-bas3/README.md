@@ -2,6 +2,10 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/driving-bas3/model.ldr)
+
+[Build notes](../../cad/classroom/geometry/models/driving-bas3/BUILD.md)
+
 Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf)
 
 [Python profiles](profile.json) · `driving-bas3`

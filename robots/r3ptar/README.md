@@ -2,6 +2,10 @@
 
 Red · incomplete steps
 
+[LDraw model](../../cad/rovers/geometry/models/r3ptar/model.ldr)
+
+[Build notes](../../cad/rovers/geometry/models/r3ptar/BUILD.md)
+
 Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf)
 
 [Python profiles](profile.json) · `r3ptar`

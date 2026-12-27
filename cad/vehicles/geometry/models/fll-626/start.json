@@ -1,0 +1,31 @@
+{
+ "name": "Relay Rover",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32009",
+   "count": 2
+  }
+ ],
+ "overview": [
+  "A rover with three sensors. The colour sensor follows a line, the ultrasonic sensor looks ahead and a bumper at the back presses the touch sensor.",
+  "En robot med tre sensorer. Fargesensoren følger en linje, ultralydsensoren ser fremover, og en støtfanger bak trykker på trykksensoren.",
+  "Робот с тремя датчиками. Датчик цвета следует по линии, ультразвуковой датчик смотрит вперёд, а бампер сзади нажимает на датчик касания.",
+  "Ein Roboter mit drei Sensoren. Der Farbsensor folgt einer Linie, der Ultraschallsensor schaut nach vorn, und eine Stoßstange hinten drückt den Tastsensor."
+ ],
+ "before_you_start": [
+  "Only two white double bends 32009 come from the Expansion set 45560. A second Core set 45544 has them too.\nCables: 3 × 25 cm (motors, touch sensor), 1 × 35 cm (colour sensor), 1 × 50 cm (ultrasonic sensor).\nFit the battery before you build. The robot covers the charging socket. To charge a battery pack, take it out from below.\nMotors, seen from behind: left on port B, right on port C.\nTouch sensor: port 1.\nColour sensor: port 3.\nUltrasonic sensor: port 4.\nA positive speed drives forward, with the colour sensor in front.\nThe bumper is at the back. It only notices things behind the robot.\nThe ultrasonic sensor looks out about 16 cm above the floor. If another robot is too low for it, fix a card about 20 cm tall to its back.",
+  "Bare to hvite dobbeltvinkler 32009 kommer fra Expansion-settet 45560. De finnes også i et Core-sett 45544 til.\nKabler: 3 × 25 cm (motorer, trykksensor), 1 × 35 cm (fargesensor), 1 × 50 cm (ultralydsensor).\nSett i batteriet før du bygger. Roboten dekker ladekontakten. Ta batteripakken ut nedenfra for å lade den.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nTrykksensor: port 1.\nFargesensor: port 3.\nUltralydsensor: port 4.\nPositiv fart kjører forover, med fargesensoren først.\nStøtfangeren sitter bak. Den merker bare det som er bak roboten.\nUltralydsensoren ser fremover omtrent 16 cm over gulvet. Er en annen robot for lav, fester du et kort på omtrent 20 cm høyde bakpå den.",
+  "Из набора Expansion 45560 нужны только две белые балки с двойным изгибом 32009. Они есть и во втором наборе Core 45544.\nКабели: 3 × 25 см (моторы, датчик касания), 1 × 35 см (датчик цвета), 1 × 50 см (ультразвуковой датчик).\nВставьте аккумулятор или батарейки до начала сборки. Робот закрывает гнездо зарядки. Чтобы зарядить аккумулятор, выньте его снизу.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nДатчик касания: порт 1.\nДатчик цвета: порт 3.\nУльтразвуковой датчик: порт 4.\nПри положительной скорости робот едет датчиком цвета вперёд.\nБампер находится сзади. Он замечает только то, что позади робота.\nУльтразвуковой датчик смотрит вперёд на высоте около 16 см над полом. Если другой робот слишком низкий, закрепите на нём сзади карточку высотой около 20 см.",
+  "Nur zwei weiße Doppelwinkel 32009 kommen aus dem Expansion-Set 45560. Ein zweites Core-Set 45544 enthält sie auch.\nKabel: 3 × 25 cm (Motoren, Tastsensor), 1 × 35 cm (Farbsensor), 1 × 50 cm (Ultraschallsensor).\nSetze den Akku oder die Batterien vor dem Bauen ein. Der Roboter verdeckt die Ladebuchse. Nimm einen Akku zum Laden nach unten heraus.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nTastsensor: Anschluss 1.\nFarbsensor: Anschluss 3.\nUltraschallsensor: Anschluss 4.\nBei positiver Geschwindigkeit fährt der Roboter vorwärts, der Farbsensor voran.\nDer Stoßfänger sitzt hinten. Er bemerkt nur, was hinter dem Roboter ist.\nDer Ultraschallsensor schaut etwa 16 cm über dem Boden nach vorn. Ist ein anderer Roboter zu niedrig, befestige hinten an ihm eine etwa 20 cm hohe Karte."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

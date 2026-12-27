@@ -1,0 +1,25 @@
+{
+ "name": "Long Frame",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "overview": [
+  "A long, low car that drives straight ahead and back. One large motor turns both rear wheels through two gears. The gears make the wheels run faster than the motor. Two small pulleys carry the nose.",
+  "En lang og lav bil som kjører rett frem og tilbake. Én stor motor driver begge bakhjulene gjennom to tannhjul. Tannhjulene får hjulene til å gå fortere enn motoren. To små trinsehjul bærer fronten.",
+  "Длинная низкая машина, которая ездит прямо вперёд и назад. Один большой мотор вращает оба задних колеса через две шестерни. Шестерни заставляют колёса вращаться быстрее мотора. Два маленьких шкива держат переднюю часть.",
+  "Ein langes, flaches Auto, das geradeaus vor und zurück fährt. Ein großer Motor treibt über zwei Zahnräder beide Hinterräder an. Durch die Zahnräder drehen die Räder schneller als der Motor. Zwei kleine Riemenscheiben tragen die Nase."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560, no extra parts.\nCable: 1 × 25 cm (large motor).\nLarge motor: port B.\nFit the battery in the EV3 first. Later you must take off three beams to reach it. The rechargeable pack and the plain cover both fit.\nFront, left and right are as seen by a driver. The large wheels are at the rear.\nThe car has one motor, on port B, and no steering. It only drives straight. Positive speed drives it forward.\nThe rear wheels make five turns for three motor turns. Start slowly and leave plenty of free floor in front. After the first drive pull each rear wheel again: it must still sit firmly.",
+  "Du trenger settene 45544 og 45560, ingen ekstra deler.\nKabel: 1 × 25 cm (stor motor).\nStor motor: port B.\nSett batteriet i EV3-klossen først. Senere må du ta av tre bjelker for å nå det. Både det oppladbare batteriet og det vanlige dekselet passer.\nForan, venstre og høyre er slik en fører ser det. De store hjulene er bak.\nBilen har én motor, på port B, og ingen styring. Den kjører bare rett frem og tilbake. Positiv fart kjører den fremover.\nBakhjulene går fem runder på tre motorrunder. Start sakte og ha god plass på gulvet foran bilen. Dra i hvert bakhjul igjen etter den første turen: det skal fortsatt sitte fast.",
+  "Нужны наборы 45544 и 45560, других деталей не требуется.\nКабель: 1 × 25 см (большой мотор).\nБольшой мотор: порт B.\nСначала вставьте батарею в блок EV3. Позже для доступа к ней придётся снять три балки. Подходят и аккумулятор, и обычная крышка.\nПеред, лево и право указаны, как их видит водитель. Большие колёса сзади.\nУ машины один мотор на порту B и нет руля. Она ездит только прямо. Положительная скорость ведёт её вперёд.\nЗадние колёса делают пять оборотов за три оборота мотора. Начинайте медленно и оставьте впереди много свободного места. После первой поездки снова потяните за каждое заднее колесо: оно по-прежнему должно сидеть крепко.",
+  "Du brauchst die Sets 45544 und 45560, keine weiteren Teile.\nKabel: 1 × 25 cm (großer Motor).\nGroßer Motor: Anschluss B.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Später musst du dafür drei Balken abnehmen. Akku und normale Abdeckung passen beide.\nVorn, links und rechts gelten aus Sicht des Fahrers. Die großen Räder sind hinten.\nDas Auto hat einen Motor an Anschluss B und keine Lenkung. Es fährt nur geradeaus. Positive Geschwindigkeit fährt es vorwärts.\nDie Hinterräder drehen sich fünfmal bei drei Motorumdrehungen. Beginne langsam und lass vorn viel Platz auf dem Boden. Ziehe nach der ersten Fahrt noch einmal an jedem Hinterrad: Es muss weiter fest sitzen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "model": "east3r-bunny/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      120,
+      122
+    ],
+    "reason": "EAST3R BUNNY pp. 52-61, adapted first motor, rail hole 1. The 32054 has an open cross socket in its bush. Axle 32073 enters this keyed socket coaxially by 19.5 LDU. The test treats the bush as a solid pin."
+  },
+  {
+    "model": "east3r-bunny/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      129,
+      122
+    ],
+    "reason": "EAST3R BUNNY pp. 52-61, adapted second motor, rail hole 1. The 32054 has an open cross socket in its bush. Axle 32073 enters this keyed socket coaxially by 19.5 LDU. The test treats the bush as a solid pin."
+  },
+  {
+    "model": "east3r-bunny/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      121,
+      123
+    ],
+    "reason": "EAST3R BUNNY pp. 52-61, adapted first motor, rail hole 3. The 32054 has an open cross socket in its bush. Axle 32073 enters this keyed socket coaxially by 19.5 LDU. The test treats the bush as a solid pin."
+  },
+  {
+    "model": "east3r-bunny/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      130,
+      123
+    ],
+    "reason": "EAST3R BUNNY pp. 52-61, adapted second motor, rail hole 3. The 32054 has an open cross socket in its bush. Axle 32073 enters this keyed socket coaxially by 19.5 LDU. The test treats the bush as a solid pin."
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "name": "Frame Clock, core + one extra frame",
+  "guide": "work-in-progress",
+  "model": "cad/variants/frame-clock-home/model.ldr"
+}

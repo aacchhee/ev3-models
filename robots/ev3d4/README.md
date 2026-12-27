@@ -2,6 +2,10 @@
 
 Red · incomplete steps
 
+[LDraw model](../../cad/ev3d4/geometry/models/ev3d4/model.ldr)
+
+[Build notes](../../cad/ev3d4/geometry/models/ev3d4/BUILD.md)
+
 Source · [Vassilis Chryssanthakopoulos](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf)
 
 [Python profiles](profile.json) · `ev3d4`

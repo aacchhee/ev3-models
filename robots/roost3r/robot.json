@@ -3,5 +3,6 @@
   "api": [
     "roost3r"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/roost3r/model.ldr"
 }

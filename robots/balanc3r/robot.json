@@ -4,5 +4,6 @@
     "balanc3r",
     "balanc3r-remote"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/projects/geometry/models/balanc3r/model.ldr"
 }

@@ -3,5 +3,6 @@
   "api": [
     "egg-decorator"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/mechanisms/geometry/models/egg-decorator/model.ldr"
 }

@@ -1,0 +1,25 @@
+{
+ "name": "Paddle Skiff",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "overview": [
+  "A robot that walks on two paddle wheels. Each large motor turns one wheel of two crossed beams with a foot at every end. Two long beams glide on the floor and carry the EV3 at the front. The gyro sensor sits between the motors at the rear.",
+  "En robot som går på to skovlhjul. Hver store motor dreier et hjul av to kryssede bjelker med en fot i hver ende. To lange bjelker glir på gulvet og bærer EV3-klossen foran. Gyrosensoren sitter mellom motorene bak.",
+  "Робот, который шагает на двух лопастных колёсах. Каждый большой мотор вращает колесо из двух скрещённых балок со ступнёй на каждом конце. Две длинные балки скользят по полу и несут спереди блок EV3. Гироскоп находится сзади между моторами.",
+  "Ein Roboter, der auf zwei Schaufelrädern läuft. Jeder große Motor dreht ein Rad aus zwei gekreuzten Balken mit einem Fuß an jedem Ende. Zwei lange Balken gleiten auf dem Boden und tragen vorn den EV3-Stein. Der Gyrosensor sitzt hinten zwischen den Motoren."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560, no extra parts.\nCables: 2 × 25 cm (large motors) and 1 × 35 cm (gyro sensor).\nLeft motor: port B. Right motor: port C. Gyro sensor: port 2.\nFit the battery in the EV3 first. The rechargeable pack and the plain cover both fit.\nThe EV3 is at the front, the gyro sensor at the rear. Left and right are as seen from the rear. Count all holes from the rear.\nPositive speed on B and C walks backwards. Use negative speed to walk forwards.\nThe motors and the black shoes slide on the floor and can scratch it. Use a smooth surface that may get scratches.\nThe left motor blocks the USB port. Send programs by Bluetooth, or lift the EV3 off to plug in the USB cable.",
+  "Du trenger settene 45544 og 45560, ingen ekstra deler.\nKabler: 2 × 25 cm (store motorer) og 1 × 35 cm (gyrosensor).\nVenstre motor: port B. Høyre motor: port C. Gyrosensor: port 2.\nSett batteriet i EV3-klossen først. Både det oppladbare batteriet og det vanlige dekselet passer.\nEV3-klossen er foran, gyrosensoren bak. Venstre og høyre er sett bakfra. Tell alle hull bakfra.\nPositiv fart på B og C går bakover. Bruk negativ fart for å gå fremover.\nMotorene og de svarte skoene glir på gulvet og kan ripe det opp. Bruk et glatt underlag som tåler riper.\nVenstre motor sperrer USB-porten. Send programmer med Bluetooth, eller løft EV3-klossen av for å sette i USB-kabelen.",
+  "Нужны наборы 45544 и 45560, других деталей не требуется.\nКабели: 2 × 25 см (большие моторы) и 1 × 35 см (гироскоп).\nЛевый мотор: порт B. Правый мотор: порт C. Гироскоп: порт 2.\nСначала вставьте батарею в блок EV3. Подходят и аккумулятор, и обычная крышка.\nБлок EV3 спереди, гироскоп сзади. Лево и право указаны при взгляде сзади. Все отверстия считайте сзади.\nПоложительная скорость на B и C ведёт назад. Для движения вперёд задайте отрицательную скорость.\nМоторы и чёрные башмаки скользят по полу и могут его поцарапать. Возьмите гладкую поверхность, которую не жалко.\nЛевый мотор закрывает порт USB. Передавайте программы по Bluetooth или снимите блок EV3, чтобы подключить кабель USB.",
+  "Du brauchst die Sets 45544 und 45560, keine weiteren Teile.\nKabel: 2 × 25 cm (große Motoren) und 1 × 35 cm (Gyrosensor).\nLinker Motor: Anschluss B. Rechter Motor: Anschluss C. Gyrosensor: Anschluss 2.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Akku und normale Abdeckung passen beide.\nDer EV3-Stein ist vorn, der Gyrosensor hinten. Links und rechts gelten von hinten gesehen. Zähle alle Löcher von hinten.\nPositive Geschwindigkeit an B und C läuft rückwärts. Nimm negative Geschwindigkeit, um vorwärts zu laufen.\nDie Motoren und die schwarzen Schuhe rutschen über den Boden und können ihn zerkratzen. Nimm eine glatte Unterlage, die Kratzer haben darf.\nDer linke Motor versperrt den USB-Anschluss. Sende Programme über Bluetooth oder nimm den EV3-Stein ab, um das USB-Kabel anzuschließen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

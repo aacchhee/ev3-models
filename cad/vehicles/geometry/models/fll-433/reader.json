@@ -1,0 +1,512 @@
+{
+ "kit": "45544,45560",
+ "steps": [
+  {
+   "text": [
+    "You need the sets 45544 and 45560. Left and right are as you see them from behind. Lay two large motors side by side, hubs at the rear, cable sockets facing you at the front.",
+    "Du trenger settene 45544 og 45560. Venstre og høyre er sett bakfra. Legg to store motorer ved siden av hverandre, navene bak og kontaktene mot deg foran.",
+    "Нужны наборы 45544 и 45560. Лево и право указаны, если смотреть сзади. Положите два больших мотора рядом, ступицами назад, разъёмами вперёд, к себе.",
+    "Du brauchst die Sets 45544 und 45560. Links und rechts gelten von hinten gesehen. Lege zwei große Motoren nebeneinander, Naben hinten, Buchsen vorn zu dir."
+   ],
+   "parts": {
+    "95658-15": 2
+   },
+   "pictures": [
+    "steps/01.png",
+    "steps/01-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two black pins into the outer holes of each upper and lower front tab.",
+    "Trykk to svarte pinner i de ytre hullene på hvert øvre og nedre frontfeste.",
+    "В крайние отверстия каждого верхнего и нижнего переднего ушка вставьте по чёрному штифту.",
+    "Stecke in die äußeren Löcher jeder oberen und unteren Frontlasche je einen schwarzen Stift."
+   ],
+   "parts": {
+    "2780-0": 8
+   },
+   "pictures": [
+    "steps/02.png",
+    "steps/02-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a grey 11L beam across the upper row and another across the lower row. Use holes 2 and 4 from both ends. Both motor sockets stay open between the beams.",
+    "Trykk en grå 11L-bjelke på tvers over den øvre raden og en til over den nedre. Bruk hull 2 og 4 fra begge ender. Begge motorkontaktene er åpne mellom bjelkene.",
+    "Наденьте серую балку 11L поперёк верхнего ряда и ещё одну поперёк нижнего. Используйте отверстия 2 и 4 с каждого конца. Оба разъёма моторов остаются открытыми между балками.",
+    "Drücke einen grauen 11L-Balken quer auf die obere Reihe und einen auf die untere. Nimm Loch 2 und 4 von beiden Enden. Beide Motorbuchsen bleiben zwischen den Balken frei."
+   ],
+   "parts": {
+    "32525-71": 2
+   },
+   "pictures": [
+    "steps/03.png",
+    "steps/03-2.png"
+   ]
+  },
+  {
+   "text": [
+    "On the small raised tab near each hub, push in two pins facing out. A black pin goes into the first hole from the socket end. A blue axle pin goes into the second hole, cross end in the motor.",
+    "På den lille opphøyde fliken ved hvert nav trykker du inn to pinner som peker utover. En svart pinne går i det første hullet fra kontaktenden. En blå akselpinne går i det andre hullet, med kryssenden i motoren.",
+    "В малое выступающее ушко у каждой ступицы вставьте наружу два штифта. Чёрный штифт входит в первое отверстие со стороны разъёма. Синий осевой штифт входит во второе отверстие, крестовым концом в мотор.",
+    "Stecke in die kleine erhöhte Lasche an jeder Nabe zwei Stifte, die nach außen zeigen. Ein schwarzer Stift kommt in das erste Loch von der Buchsenseite. Ein blauer Achsstift kommt in das zweite Loch, Kreuzende im Motor."
+   ],
+   "parts": {
+    "2780-0": 2,
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/04.png",
+    "steps/04-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a red 2×4 angle over the two pins on each tab, with its long arm rising from the first pin.",
+    "Trykk en rød 2×4-vinkel på de to pinnene på hver flik, med langarmen opp fra den første pinnen.",
+    "На два штифта каждого ушка наденьте красный уголок 2×4, длинным плечом вверх от первого штифта.",
+    "Drücke auf die zwei Stifte jeder Lasche einen roten 2×4-Winkel, langer Schenkel vom ersten Stift nach oben."
+   ],
+   "parts": {
+    "32140-4": 2
+   },
+   "pictures": [
+    "steps/05.png",
+    "steps/05-2.png"
+   ]
+  },
+  {
+   "text": [
+    "On each side, use the outer motor row below the socket. Push the cross end of a blue axle pin into the middle hole. Push a black pin into the rear hole.",
+    "Bruk den ytre motorraden under kontakten på hver side. Trykk kryssenden av en blå akselpinne i midthullet. Trykk en svart pinne i det bakre hullet.",
+    "С каждой стороны используйте наружный ряд мотора под разъёмом. В среднее отверстие вставьте синий осевой штифт крестовым концом. В заднее отверстие вставьте чёрный штифт.",
+    "Nimm auf jeder Seite die äußere Motorreihe unter der Buchse. Stecke das Kreuzende eines blauen Achsstifts in das mittlere Loch. Stecke einen schwarzen Stift in das hintere Loch."
+   ],
+   "parts": {
+    "43093-1": 2,
+    "2780-0": 2
+   },
+   "pictures": [
+    "steps/06.png",
+    "steps/06-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a white 15L beam onto each pair of pins with holes 6 and 7 from the front. The next-to-last hole of the beam lines up with the red hub.",
+    "Trykk en hvit 15L-bjelke på hvert pinnepar med hull 6 og 7 forfra. Det nest siste hullet i bjelken er på linje med det røde navet.",
+    "На каждую пару штифтов наденьте белую балку 15L отверстиями 6 и 7 спереди. Предпоследнее отверстие балки совпадает с красной ступицей.",
+    "Drücke auf jedes Stiftpaar einen weißen 15L-Balken mit Loch 6 und 7 von vorn. Das vorletzte Loch des Balkens liegt auf einer Linie mit der roten Nabe."
+   ],
+   "parts": {
+    "32278-15": 2
+   },
+   "pictures": [
+    "steps/07.png",
+    "steps/07-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a blue axle pin into the free top hole of each red angle, cross end in the angle, round end out.",
+    "Trykk en blå akselpinne i det ledige topphullet i hver røde vinkel, med kryssenden i vinkelen og rundenden ut.",
+    "В свободное верхнее отверстие каждого красного уголка вставьте синий осевой штифт крестовым концом, круглый конец наружу.",
+    "Drücke in das freie obere Loch jedes roten Winkels einen blauen Achsstift, Kreuzende im Winkel, rundes Ende nach außen."
+   ],
+   "parts": {
+    "43093-1": 2
+   },
+   "pictures": [
+    "steps/08.png",
+    "steps/08-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Fit the battery in the EV3 now. You can still change it later. Stand the EV3 on its long edge with the screen facing back. Ports 1–4 are on the left and ports A–D on the right.",
+    "Sett batteriet i EV3 nå. Du kan fortsatt bytte det senere. Sett EV3 på langsiden med skjermen bakover. Port 1–4 er til venstre og port A–D til høyre.",
+    "Вставьте в EV3 аккумулятор или батарейки сейчас. Потом их тоже можно заменить. Поставьте EV3 на длинное ребро экраном назад. Порты 1–4 слева, порты A–D справа.",
+    "Setze jetzt den Akku oder die Batterien in den EV3 ein. Du kannst sie auch später wechseln. Stelle den EV3 auf die lange Kante, das Display zeigt nach hinten. Die Anschlüsse 1–4 sind links, A–D rechts."
+   ],
+   "parts": {
+    "95646-15": 1
+   },
+   "pictures": [
+    "steps/09.png"
+   ]
+  },
+  {
+   "text": [
+    "The side of the EV3 that faces down has two rows of three holes, running from the screen side to the battery side. Press the two upper pins of a grey four-pin block into the outer holes of each row. Leave the lower pins free.",
+    "Siden av EV3 som vender ned, har to rader med tre hull som går fra skjermsiden til batterisiden. Trykk de to øvre pinnene på en grå firepinnekobling i ytterhullene i hver rad. La de nedre pinnene være frie.",
+    "На нижней стороне EV3 два ряда по три отверстия идут от стороны экрана к стороне батареи. В крайние отверстия каждого ряда вставьте два верхних штифта серого соединителя с четырьмя штифтами. Нижние штифты оставьте свободными.",
+    "Die Seite des EV3, die nach unten zeigt, hat zwei Dreierreihen, die von der Displayseite zur Akkuseite laufen. Drücke die zwei oberen Stifte eines grauen Vierstiftverbinders in die Außenlöcher jeder Reihe. Lass die unteren Stifte frei."
+   ],
+   "parts": {
+    "48989-71": 2
+   },
+   "pictures": [
+    "steps/10.png",
+    "steps/10-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Push two black pins from outside into the side holes of each grey block. Their free ends point outwards.",
+    "Trykk to svarte pinner utenfra i sidehullene på hver grå kobling. De frie endene peker utover.",
+    "Снаружи вставьте два чёрных штифта в боковые отверстия каждого серого соединителя. Их свободные концы смотрят наружу.",
+    "Stecke von außen zwei schwarze Stifte in die seitlichen Löcher jedes grauen Verbinders. Ihre freien Enden zeigen nach außen."
+   ],
+   "parts": {
+    "2780-0": 4
+   },
+   "pictures": [
+    "steps/11.png",
+    "steps/11-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Set the EV3 above the motor pair. On each side press a white 15L beam onto the pins with holes 8, 10 and 12 from the front. The EV3 can still tip, so hold it until step 14.",
+    "Plasser EV3 over motorparet. Trykk en hvit 15L-bjelke på pinnene på hver side med hull 8, 10 og 12 forfra. EV3 kan fortsatt vippe, så hold den til trinn 14.",
+    "Поставьте EV3 над двумя моторами. С каждого бока наденьте на штифты белую балку 15L отверстиями 8, 10 и 12 спереди. EV3 ещё может наклониться, поэтому придерживайте его до шага 14.",
+    "Setze den EV3 über das Motorpaar. Drücke auf jeder Seite einen weißen 15L-Balken mit Loch 8, 10 und 12 von vorn auf die Stifte. Der EV3 kann noch kippen, halte ihn deshalb bis Schritt 14 fest."
+   ],
+   "parts": {
+    "32278-15": 2
+   },
+   "pictures": [
+    "steps/12.png",
+    "steps/12-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Keep holding the EV3 and count all holes from the front. Push black pins from outside into holes 3 and 7 of each upper white beam. Push the short ends of blue 3L pins into holes 5 and 9 of each lower white beam.",
+    "Hold fortsatt i EV3, og tell alle hullene forfra. Trykk svarte pinner utenfra i hull 3 og 7 i hver øvre hvite bjelke. Trykk kortendene av blå 3L-pinner i hull 5 og 9 i hver nedre hvite bjelke.",
+    "По-прежнему придерживайте EV3 и считайте все отверстия спереди. Снаружи вставьте чёрные штифты в отверстия 3 и 7 каждой верхней белой балки. Вставьте короткие концы синих штифтов 3L в отверстия 5 и 9 каждой нижней белой балки.",
+    "Halte den EV3 weiter fest und zähle alle Löcher von vorn. Stecke von außen schwarze Stifte in Loch 3 und 7 jedes oberen weißen Balkens. Stecke die kurzen Enden blauer 3L-Stifte in Loch 5 und 9 jedes unteren weißen Balkens."
+   ],
+   "parts": {
+    "2780-0": 4,
+    "6558-1": 4
+   },
+   "pictures": [
+    "steps/13.png",
+    "steps/13-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Press a grey 5×7 frame onto the four pins on each side, long edges vertical. Press a grey 13L beam onto the exposed blue ends, using holes 4 and 8 from the front. The rear axle will pass through hole 13.",
+    "Trykk en grå 5×7-ramme på de fire pinnene på hver side, med langsidene loddrett. Trykk en grå 13L-bjelke på de blå endene i hull 4 og 8 forfra. Bakakselen skal gå gjennom hull 13.",
+    "С каждой стороны наденьте на четыре штифта серую рамку 5×7 длинными сторонами вертикально. На выступающие синие концы наденьте серую балку 13L отверстиями 4 и 8 спереди. Задняя ось пройдёт через отверстие 13.",
+    "Drücke auf jeder Seite einen grauen 5×7-Rahmen auf die vier Stifte, lange Seiten senkrecht. Drücke einen grauen 13L-Balken mit Loch 4 und 8 von vorn auf die freien blauen Enden. Die Hinterachse geht später durch Loch 13."
+   ],
+   "parts": {
+    "64179-71": 2,
+    "41239-71": 2
+   },
+   "pictures": [
+    "steps/14.png",
+    "steps/14-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Press four black pins into the free holes 3, 5, 7 and 9 of the upper 11L beam. Press the curved black panel onto them. Its two groups of three holes stay above the beam. The motor sockets stay free below it.",
+    "Trykk fire svarte pinner i de ledige hullene 3, 5, 7 og 9 på den øvre 11L-bjelken. Trykk det buede svarte panelet på dem. De to gruppene med tre hull er over bjelken. Motorkontaktene er frie under panelet.",
+    "Вставьте четыре чёрных штифта в свободные отверстия 3, 5, 7 и 9 верхней балки 11L. Наденьте на них изогнутую чёрную панель. Две её группы по три отверстия находятся над балкой. Разъёмы моторов под панелью остаются свободными.",
+    "Drücke vier schwarze Stifte in die freien Löcher 3, 5, 7 und 9 des oberen 11L-Balkens. Drücke die gebogene schwarze Verkleidung darauf. Ihre zwei Dreilochgruppen liegen über dem Balken. Die Motorbuchsen darunter bleiben frei."
+   ],
+   "parts": {
+    "2780-0": 4,
+    "11954-0": 1
+   },
+   "pictures": [
+    "steps/15.png",
+    "steps/15-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Push a black pin into each end hole of the two groups of three. Press a red 3L beam onto each pair. Leave the middle holes empty.",
+    "Trykk en svart pinne i hvert endehull i de to gruppene med tre hull. Trykk en rød 3L-bjelke på hvert par. La midthullene være tomme.",
+    "Вставьте чёрный штифт в каждое крайнее отверстие обеих групп из трёх. На каждую пару наденьте красную балку 3L. Средние отверстия оставьте пустыми.",
+    "Stecke einen schwarzen Stift in jedes Endloch der zwei Dreiergruppen. Drücke einen roten 3L-Balken auf jedes Paar. Lass die mittleren Löcher leer."
+   ],
+   "parts": {
+    "2780-0": 4,
+    "32523-4": 2
+   },
+   "pictures": [
+    "steps/16.png",
+    "steps/16-2.png"
+   ]
+  },
+  {
+   "text": [
+    "The top of the EV3 has two rows of three holes that run from front to back. Push black pins into the end holes of both rows. Press a grey 7L beam onto each pair of pins with holes 4 and 6 from the front.",
+    "Oppå EV3 er det to rader med tre hull som går forfra og bakover. Trykk svarte pinner i endehullene i begge radene. Trykk en grå 7L-bjelke på hvert pinnepar med hull 4 og 6 forfra.",
+    "Сверху на EV3 два ряда по три отверстия идут спереди назад. Вставьте чёрные штифты в крайние отверстия обоих рядов. На каждую пару штифтов наденьте серую балку 7L отверстиями 4 и 6 спереди.",
+    "Oben hat der EV3 zwei Reihen mit drei Löchern, die von vorn nach hinten laufen. Stecke schwarze Stifte in die Endlöcher beider Reihen. Drücke auf jedes Stiftpaar einen grauen 7L-Balken mit Loch 4 und 6 von vorn."
+   ],
+   "parts": {
+    "2780-0": 4,
+    "32524-71": 2
+   },
+   "pictures": [
+    "steps/17.png",
+    "steps/17-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Lay two grey 11L beams across the first two holes of the 7L beams. Push red stop pins down through their second holes from both ends. This is a cable holder, not a handle. Always lift the robot with both hands under the motors.",
+    "Legg to grå 11L-bjelker på tvers over de to første hullene i 7L-bjelkene. Trykk røde stoppepinner ned gjennom det andre hullet fra hver ende. Dette er en kabelholder, ikke et håndtak. Løft alltid roboten med begge hender under motorene.",
+    "Положите две серые балки 11L поперёк на первые два отверстия балок 7L. Сверху вставьте красные штифты с упором во вторые отверстия с каждого конца. Это держатель кабелей, а не ручка. Всегда поднимайте робота двумя руками под моторами.",
+    "Lege zwei graue 11L-Balken quer über die ersten zwei Löcher der 7L-Balken. Stecke rote Anschlagstifte von oben durch das zweite Loch von jedem Ende. Das ist ein Kabelhalter, kein Griff. Hebe den Roboter immer mit beiden Händen unter den Motoren an."
+   ],
+   "parts": {
+    "32525-71": 2,
+    "32054-4": 4
+   },
+   "pictures": [
+    "steps/18.png",
+    "steps/18-2.png"
+   ]
+  },
+  {
+   "text": [
+    "The left motor, seen from behind, goes to port B. Use a 35 cm cable and lay it over the two grey 11L beams. The picture shows the robot from the front, so this motor is on the right.",
+    "Venstre motor, sett bakfra, går til port B. Bruk en kabel på 35 cm og legg den over de to grå 11L-bjelkene. Bildet viser roboten forfra, så denne motoren er til høyre.",
+    "Левый мотор, если смотреть сзади, идёт к порту B. Возьмите кабель 35 см и проложите его поверх двух серых балок 11L. На рисунке робот показан спереди, поэтому этот мотор справа.",
+    "Der linke Motor, von hinten gesehen, kommt an Anschluss B. Nimm ein 35-cm-Kabel und lege es über die zwei grauen 11L-Balken. Das Bild zeigt den Roboter von vorn, deshalb ist dieser Motor rechts."
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/19.png"
+   ]
+  },
+  {
+   "text": [
+    "The right motor goes to port C with the second 35 cm cable. Wind the spare length of both cables around the two grey beams, between the red pins. The cables must stay well above the tracks.",
+    "Høyre motor går til port C med den andre kabelen på 35 cm. Surr den ekstra lengden på begge kablene rundt de to grå bjelkene, mellom de røde pinnene. Kablene må holde seg godt over beltene.",
+    "Правый мотор идёт к порту C вторым кабелем 35 см. Намотайте лишнюю длину обоих кабелей на две серые балки между красными штифтами. Кабели должны проходить намного выше гусениц.",
+    "Der rechte Motor kommt mit dem zweiten 35-cm-Kabel an Anschluss C. Wickle den Rest beider Kabel zwischen den roten Stiften um die zwei grauen Balken. Die Kabel müssen deutlich über den Ketten bleiben."
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/20.png"
+   ]
+  },
+  {
+   "text": [
+    "On each side, hold a grey bush between the white and the grey lower beam, at the first hole of the grey beam. Push a grey 9L axle through all three. Push a second bush onto the inner end until it is flush.",
+    "Hold på hver side en grå bøssing mellom den hvite og den grå nedre bjelken, ved det første hullet i den grå bjelken. Skyv en grå 9L-aksel gjennom alle tre. Trykk en bøssing til på den indre enden til den er i flukt.",
+    "С каждой стороны держите серую втулку между нижними белой и серой балками, у первого отверстия серой балки. Проведите серую ось 9L через все три детали. На внутренний конец наденьте вторую втулку заподлицо.",
+    "Halte auf jeder Seite eine graue Buchse zwischen den weißen und den grauen unteren Balken, am ersten Loch des grauen Balkens. Schiebe eine graue 9L-Achse durch alle drei. Drücke eine zweite Buchse bündig auf das innere Ende."
+   ],
+   "parts": {
+    "60485-71": 2,
+    "3713-71": 4
+   },
+   "pictures": [
+    "steps/21.png",
+    "steps/21-2.png"
+   ]
+  },
+  {
+   "text": [
+    "On each side, hold a grey bush between the lower beams at hole 13 of the grey beam. Push a black 10L axle through all three, then two studs deep into the motor hub. Turn the hub by hand to line up the cross holes.",
+    "Hold på hver side en grå bøssing mellom de nedre bjelkene ved hull 13 i den grå bjelken. Skyv en svart 10L-aksel gjennom alle tre og så to knotter inn i motornavet. Drei navet for hånd til krysshullene er på linje.",
+    "С каждой стороны держите серую втулку между нижними балками у отверстия 13 серой балки. Проведите чёрную ось 10L через все три детали и ещё на два модуля в ступицу мотора. Поверните ступицу рукой, чтобы совместить крестовые отверстия.",
+    "Halte auf jeder Seite eine graue Buchse zwischen den unteren Balken an Loch 13 des grauen Balkens. Schiebe eine schwarze 10L-Achse durch alle drei und dann zwei Noppen tief in die Motornabe. Drehe die Nabe von Hand, bis die Kreuzlöcher fluchten."
+   ],
+   "parts": {
+    "3737-0": 2,
+    "3713-71": 2
+   },
+   "pictures": [
+    "steps/22.png",
+    "steps/22-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Push one grey bush, one black sprocket and one more grey bush onto each of the four axles that stick out. Line up the front and rear sprocket on each side before you go on.",
+    "Trykk en grå bøssing, et svart beltehjul og en grå bøssing til på hver av de fire akslene som stikker ut. Rett inn det fremre og det bakre beltehjulet på hver side før du går videre.",
+    "На каждую из четырёх выступающих осей наденьте серую втулку, чёрную звёздочку и ещё одну серую втулку. Выровняйте переднюю и заднюю звёздочки с каждой стороны, прежде чем продолжать.",
+    "Drücke auf jede der vier vorstehenden Achsen eine graue Buchse, ein schwarzes Kettenrad und noch eine graue Buchse. Richte das vordere und das hintere Kettenrad auf jeder Seite aus, bevor du weiterbaust."
+   ],
+   "parts": {
+    "3713-71": 8,
+    "57519-0": 4
+   },
+   "pictures": [
+    "steps/23.png",
+    "steps/23-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Push one more grey 13L beam onto each pair of axles through holes 1 and 13. Add a grey bush at every end. Turn the four sprockets by hand. They must not rub on the beams.",
+    "Trykk en grå 13L-bjelke til på hvert akselpar gjennom hull 1 og 13. Sett en grå bøssing på hver ende. Drei de fire beltehjulene for hånd. De skal ikke gnisse mot bjelkene.",
+    "На каждую пару осей наденьте ещё одну серую балку 13L отверстиями 1 и 13. На каждый конец наденьте серую втулку. Прокрутите четыре звёздочки рукой. Они не должны тереться о балки.",
+    "Drücke noch einen grauen 13L-Balken mit Loch 1 und 13 auf jedes Achspaar. Setze an jedes Ende eine graue Buchse. Drehe die vier Kettenräder von Hand. Sie dürfen nicht an den Balken reiben."
+   ],
+   "parts": {
+    "41239-71": 2,
+    "3713-71": 4
+   },
+   "pictures": [
+    "steps/24.png",
+    "steps/24-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Left track. Clip 13 black links into an open strip.",
+    "Venstre belte. Klikk 13 svarte ledd sammen til en åpen remse.",
+    "Левая гусеница. Соедините 13 чёрных звеньев в открытую ленту.",
+    "Linke Kette. Klipse 13 schwarze Glieder zu einem offenen Band zusammen."
+   ],
+   "parts": {
+    "57518-0": 13
+   },
+   "pictures": [
+    "steps/25.png",
+    "steps/25-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Press red pads onto links 1, 3, 5, 7, 9, 11 and 13.",
+    "Trykk røde gripeputer på ledd 1, 3, 5, 7, 9, 11 og 13.",
+    "На звенья 1, 3, 5, 7, 9, 11 и 13 наденьте красные накладки.",
+    "Drücke rote Haftpolster auf die Glieder 1, 3, 5, 7, 9, 11 und 13."
+   ],
+   "parts": {
+    "14149-4": 7
+   },
+   "pictures": [
+    "steps/26.png",
+    "steps/26-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Lay link 1 under the front sprocket, pads down. Eight links run along the floor and five wrap up around the rear sprocket.",
+    "Legg ledd 1 under det fremre beltehjulet, med putene ned. Åtte ledd går langs gulvet, og fem går opp rundt det bakre beltehjulet.",
+    "Положите звено 1 под переднюю звёздочку, накладками вниз. Восемь звеньев идут вдоль пола, пять поднимаются вокруг задней звёздочки.",
+    "Lege Glied 1 unter das vordere Kettenrad, Polster nach unten. Acht Glieder laufen am Boden entlang, fünf gehen hinten um das Kettenrad nach oben."
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/27.png",
+    "steps/27-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Clip 13 more links to the end at the rear sprocket. Lead the strip forward over the top and down around the front sprocket. Close the last clip under it.",
+    "Klikk 13 ledd til på enden ved det bakre beltehjulet. Før remsen fremover på oversiden og ned rundt det fremre beltehjulet. Lukk den siste klipsen under det.",
+    "К концу у задней звёздочки присоедините ещё 13 звеньев. Проведите ленту сверху вперёд и вниз вокруг передней звёздочки. Под ней замкните последнюю защёлку.",
+    "Klipse 13 weitere Glieder an das Ende am hinteren Kettenrad. Führe das Band oben nach vorn und um das vordere Kettenrad nach unten. Schließe den letzten Clip darunter."
+   ],
+   "parts": {
+    "57518-0": 13
+   },
+   "pictures": [
+    "steps/28.png",
+    "steps/28-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Press red pads onto links 15, 17, 19, 21, 23 and 25.",
+    "Trykk røde gripeputer på ledd 15, 17, 19, 21, 23 og 25.",
+    "На звенья 15, 17, 19, 21, 23 и 25 наденьте красные накладки.",
+    "Drücke rote Haftpolster auf die Glieder 15, 17, 19, 21, 23 und 25."
+   ],
+   "parts": {
+    "14149-4": 6
+   },
+   "pictures": [
+    "steps/29.png",
+    "steps/29-2.png"
+   ]
+  },
+  {
+   "text": [
+    "The track has no spare slack. If the clip does not close, do not force it. Check first that every clip is shut and every tooth sits between two links. If it is still too tight, add one more link to each track.",
+    "Beltet har ikke noe slakk. Hvis klipsen ikke går igjen, skal du ikke tvinge den. Sjekk først at alle klips er lukket, og at hver tann sitter mellom to ledd. Er det fortsatt for stramt, setter du inn ett ledd til i hvert belte.",
+    "У гусеницы нет запаса длины. Если защёлка не закрывается, не применяйте силу. Сначала проверьте, что все защёлки закрыты, а каждый зубец стоит между двумя звеньями. Если всё ещё туго, добавьте по одному звену в каждую гусеницу.",
+    "Die Kette hat keinen Spielraum. Geht der Clip nicht zu, wende keine Gewalt an. Prüfe zuerst, ob alle Clips geschlossen sind und jeder Zahn zwischen zwei Gliedern sitzt. Ist sie noch zu straff, setze in jede Kette ein Glied mehr ein."
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/30.png"
+   ]
+  },
+  {
+   "text": [
+    "Right track. Build the same 13-link strip with seven red pads.",
+    "Høyre belte. Lag den samme remsen med 13 ledd og sju røde puter.",
+    "Правая гусеница. Соберите такую же ленту из 13 звеньев с семью красными накладками.",
+    "Rechte Kette. Baue das gleiche Band aus 13 Gliedern mit sieben roten Polstern."
+   ],
+   "parts": {
+    "57518-0": 13,
+    "14149-4": 7
+   },
+   "pictures": [
+    "steps/31.png",
+    "steps/31-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Lay link 1 of the right track under the front sprocket, pads down. Wrap the other end up around the rear sprocket.",
+    "Legg ledd 1 i høyre belte under det fremre beltehjulet, med putene ned. Før den andre enden opp rundt det bakre beltehjulet.",
+    "Положите звено 1 правой гусеницы под переднюю звёздочку, накладками вниз. Другой конец поднимите вокруг задней звёздочки.",
+    "Lege Glied 1 der rechten Kette unter das vordere Kettenrad, Polster nach unten. Führe das andere Ende hinten um das Kettenrad nach oben."
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/32.png",
+    "steps/32-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Close the right track with 13 more links and six pads, as on the left.",
+    "Lukk høyre belte med 13 ledd og seks puter til, som på venstre side.",
+    "Замкните правую гусеницу ещё 13 звеньями с шестью накладками, как слева.",
+    "Schließe die rechte Kette mit 13 weiteren Gliedern und sechs Polstern wie links."
+   ],
+   "parts": {
+    "57518-0": 13,
+    "14149-4": 6
+   },
+   "pictures": [
+    "steps/33.png",
+    "steps/33-2.png"
+   ]
+  },
+  {
+   "text": [
+    "Hold the robot up by its motors and turn each sprocket slowly by hand. Both tracks must run freely, and no cable may touch them. The gap between the upper track and the grey frames is less than 1 mm.",
+    "Hold roboten oppe etter motorene, og drei hvert beltehjul sakte for hånd. Begge beltene skal gå fritt, og ingen kabel må være borti dem. Avstanden mellom det øvre beltet og de grå rammene er under 1 mm.",
+    "Держите робота за моторы и медленно прокрутите каждую звёздочку рукой. Обе гусеницы должны двигаться свободно, кабели не должны их касаться. Зазор между верхней частью гусеницы и серыми рамками меньше 1 мм.",
+    "Halte den Roboter an den Motoren hoch und drehe jedes Kettenrad langsam von Hand. Beide Ketten müssen frei laufen, und kein Kabel darf sie berühren. Der Spalt zwischen der oberen Kette und den grauen Rahmen ist kleiner als 1 mm."
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/34.png"
+   ]
+  }
+ ]
+}

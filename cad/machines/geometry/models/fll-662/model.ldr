@@ -1,0 +1,95 @@
+0 Open Rocker
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts.
+0 // Lay the large motor down with the red hub high and at the front. The thick end lies on the table at the rear. The front is the side where you will press the rocker.
+1 15 0 0 0 1 0 0 0 -1 0 0 0 -1 95658.dat
+0 STEP
+0 // The EV3 will sit on the side you see here. Behind the hub are three upper holes. Push the short end of a long blue pin into the front and the rear one. Slide a black 3L beam onto both pins, tight against the motor.
+1 1 -40 0 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 0 180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -40 0 160 0 1 0 1 0 0 0 0 -1 32523.dat
+0 STEP
+0 // Take a white 15L beam and count the holes from the front. Push the short ends of three long blue pins into holes 7, 13 and 15.
+1 1 0 60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 15 -20 60 -60 0 1 0 1 0 0 0 0 -1 32278.dat
+0 STEP
+0 // Below the motor hub is a narrow rib with three holes. Slide the pins in holes 13 and 15 through the front and the rear hole of this rib. The long free end of the beam points forward.
+0 STEP
+0 // First plug a 25 cm cable into the touch sensor. Hold the sensor with the red button forward and the three-hole rib down. Slide the rear hole of the rib onto the front blue pin.
+1 15 0 60 -100 1 0 0 0 1 0 0 0 1 95648.dat
+0 STEP
+0 // Push a grey 3L axle through the cross hole in the middle of the rib. Push it on into hole 6 of the white beam.
+1 71 0 60 -100 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Press a second white 15L beam onto the outer side. Holes 7, 13 and 15 go onto the blue pins, hole 6 goes onto the axle. The motor and the sensor now sit between the two beams.
+1 15 20 60 -60 0 1 0 1 0 0 0 0 -1 32278.dat
+0 STEP
+0 // Work on both white beams and count from the front. Push the short end of a long blue pin from outside into holes 1 and 5 of each beam.
+1 1 40 60 -200 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 60 -120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -40 60 -200 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 60 -120 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Slide a grey L beam onto each pair of blue pins. The corner goes on hole 1. The short arm points down. These are the front legs.
+1 71 40 60 -120 0 1 0 1 0 0 0 0 -1 32526.dat
+1 71 -40 60 -120 0 1 0 1 0 0 0 0 -1 32526.dat
+0 STEP
+0 // Stand a grey 5 × 7 frame outside each leg. The long sides stand upright. Press the two lowest corner holes onto the blue pins.
+1 71 60 0 -160 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 -60 0 -160 0 1 0 0 0 1 1 0 0 64179.dat
+0 STEP
+0 // Build the rocker on the table. Push the short ends of two long blue pins into holes 3 and 4 of a grey 13L beam, counted from the front.
+1 71 -20 -60 -160 0 1 0 1 0 0 0 0 -1 41239.dat
+1 1 0 -60 -220 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -60 -240 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide a white L beam onto the pins, its short arm forward and its long arm down. Press a second grey 13L beam onto the pins.
+1 15 0 20 -200 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 71 20 -60 -160 0 1 0 1 0 0 0 0 -1 41239.dat
+0 STEP
+0 // Hold the rocker between the two frames. The white arm hangs in front of the red button.
+0 STEP
+0 // Push a grey 7L axle through the top front corner of one frame. Thread on a grey bush, the rocker and a second bush. Use hole 5 of the rocker, counted from the front. Push the axle into the other frame.
+1 71 0 -60 -200 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -40 -60 -200 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 40 -60 -200 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Turn the red hub until two of its round holes stand one above the other. Push black pins into these two holes on both sides.
+1 0 30 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 20 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 20 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey 9L beam onto each pair of black pins with holes 1 and 3 from the bottom. Both beams stand straight up. These are the arms.
+1 71 40 -60 0 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 -40 -60 0 0 1 0 0 0 1 1 0 0 40490.dat
+0 STEP
+0 // Push a grey 5L axle through the top hole of one arm. Thread on three grey bushes. Push the axle flush into the other arm. The bushes are the roller that presses on the rocker.
+1 71 0 -140 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 -20 -140 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 0 -140 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 20 -140 0 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Put the battery into the EV3. Turn the EV3 over, so that the screen is at the bottom. Push a black pin into the outermost hole at both corners near ports 1–4.
+1 15 -140 0 100 1 0 0 0 1 0 0 0 1 95646c01.dat
+1 0 -200 90 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -80 90 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam across the two pins with holes 1 and 7. Its long end sticks out on the side with the speaker, the small slots in the EV3.
+1 15 -60 100 -20 0 0 1 0 1 0 -1 0 0 32278.dat
+0 STEP
+0 // Push a black pin into the outermost hole at both corners near ports A–D. Press a grey 7L beam across them with its end holes. The two beams are the feet of the EV3.
+1 0 -200 90 220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -80 90 220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 -140 100 220 0 0 1 0 1 0 -1 0 0 32524.dat
+0 STEP
+0 // Turn the EV3 back, screen up, and stand it beside the motor. Ports 1–4 are at the front. Press it onto the two free blue pins with the two outer holes of the row of three near ports A–D.
+0 STEP
+0 // Lead the cable of the touch sensor out below the arm. Plug it into port 1.
+0 STEP
+0 // Look from the rear. Connect the motor to port A with the second 25 cm cable. Keep both cables away from the arms.
+0 STEP
+0 // Test by hand. Press the front of the rocker, and the white arm pushes the red button. Let go, and the button comes out again.

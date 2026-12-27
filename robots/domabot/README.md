@@ -2,6 +2,10 @@
 
 Red · incomplete steps
 
+[LDraw model](../../cad/projects/geometry/models/domabot/model.ldr)
+
+[Build notes](../../cad/projects/geometry/models/domabot/BUILD.md)
+
 Source · [Damien Kee](https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/)
 
 [Python profiles](profile.json) · `domabot`

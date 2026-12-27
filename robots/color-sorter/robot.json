@@ -3,5 +3,6 @@
   "api": [
     "color-sorter"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/rovers/geometry/models/color-sorter/model.ldr"
 }

@@ -1,0 +1,31 @@
+{
+ "name": "Three-light Door",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "64179",
+   "count": 6
+  }
+ ],
+ "overview": [
+  "A door with three windows. You move it by hand. When it closes, it presses a touch sensor. The program can tell if the door is open or closed. There is no motor.",
+  "En dør med tre vinduer. Du beveger den for hånd. Når den lukkes, trykker den på en trykksensor. Programmet kan se om døren er åpen eller lukket. Det er ingen motor.",
+  "Дверь с тремя окнами. Вы двигаете её рукой. Закрываясь, она нажимает на датчик касания. Программа может узнать, открыта дверь или закрыта. Мотора нет.",
+  "Eine Tür mit drei Fenstern. Du bewegst sie von Hand. Beim Schließen drückt sie auf einen Berührungssensor. Das Programm erkennt, ob die Tür offen oder zu ist. Es gibt keinen Motor."
+ ],
+ "before_you_start": [
+  "Cable: 1 × 35 cm, touch sensor to port 1.\nSeen from the front, the hinge is on the left and the EV3 on the right. The drawings show the door 35° open. The closed door leaves a gap of about 3 cm on the right, where the sensor sits.\nThe rechargeable battery and the cover for six AA cells both fit. To change the battery, lay the door on its back. The EV3 is open from below.",
+  "Kabel: 1 × 35 cm, trykksensor til port 1.\nSett forfra er hengselen til venstre og EV3-klossen til høyre. Tegningene viser døren 35° åpen. Den lukkede døren lar en åpning på omtrent 3 cm stå til høyre, der sensoren sitter.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Legg døren på ryggen når du skal bytte batteri. EV3-klossen er åpen nedenfra.",
+  "Кабель: 1 × 35 см, датчик касания в порт 1.\nЕсли смотреть спереди, петля слева, а блок EV3 справа. На рисунках дверь открыта на 35°. Справа от закрытой двери остаётся зазор около 3 см, там находится датчик.\nПодходят и аккумулятор, и крышка для шести батареек AA. Чтобы сменить батарею, положите дверь на заднюю сторону. Снизу блок EV3 открыт.",
+  "Kabel: 1 × 35 cm, Berührungssensor an Anschluss 1.\nVon vorn gesehen ist das Scharnier links und der EV3 rechts. Die Zeichnungen zeigen die Tür 35° offen. Neben der geschlossenen Tür bleibt rechts ein Spalt von etwa 3 cm, dort sitzt der Sensor.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Lege die Tür zum Batteriewechsel auf die Rückseite. Der EV3 ist von unten offen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

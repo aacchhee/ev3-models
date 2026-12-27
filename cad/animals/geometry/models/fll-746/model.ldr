@@ -1,0 +1,152 @@
+0 Tidepool Crab
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 Our own design. Model inspired by Fllcasts.
+0 // You need sets 45544 and 45560 and one 25 cm cable. Put the battery into the EV3 now. The front of the crab is the side of the EV3 with the speaker.
+1 15 0 0 0 0 0 1 0 1 0 -1 0 0 95646.dat
+0 STEP
+0 // Turn the EV3 upside down. Stand a grey 13L beam on the speaker side, near ports A–D. Push red pins through its holes 2 and 3, counted from below. They go into the lowest corner hole of the EV3 and the hole above it.
+1 71 80 100 -100 -1 0 0 0 0 1 0 1 0 41239.dat
+1 4 80 0 -100 0 1 0 0 0 1 1 0 0 32054.dat
+1 4 80 20 -100 0 1 0 0 0 1 1 0 0 32054.dat
+0 STEP
+0 // Stand a grey 9L beam next to it, near ports 1–4. Push red pins through its holes 1 and 2, counted from below.
+1 71 -80 80 -100 -1 0 0 0 0 1 0 1 0 40490.dat
+1 4 -80 0 -100 0 1 0 0 0 1 1 0 0 32054.dat
+1 4 -80 20 -100 0 1 0 0 0 1 1 0 0 32054.dat
+0 STEP
+0 // Build the middle gear. Push a black 4L axle through the middle hole of a grey 9L beam, 1L out at the rear, 2L at the front. Push a grey bush onto the rear end, another and a 24-tooth gear onto the front end.
+1 71 0 140 -80 0 0 1 1 0 0 0 1 0 40490.dat
+1 0 0 140 -90 0 0.991444861 -0.130526192 0 0.130526192 0.991444861 1 0 0 3705.dat
+1 71 0 140 -60 0.991444861 -0.130526192 0 0.130526192 0.991444861 0 0 0 1 3713.dat
+1 71 0 140 -100 0.991444861 -0.130526192 0 0.130526192 0.991444861 0 0 0 1 3713.dat
+1 72 0 140 -120 0.991444861 -0.130526192 0 0.130526192 0.991444861 0 0 0 1 3648b.dat
+0 STEP
+0 // Push one grey 40-tooth gear onto one end of each of two grey 7L axles, level with the axle.
+1 71 80 140 -60 0 -1 0 0 0 -1 1 0 0 44294.dat
+1 71 -80 140 -60 0 -1 0 0 0 -1 1 0 0 44294.dat
+1 71 80 140 -120 1 0 0 0 1 0 0 0 1 3649.dat
+1 71 -80 140 -120 1 0 0 0 1 0 0 0 1 3649.dat
+0 STEP
+0 // Hold the middle gear between the front beams, beam inside. From the front push both axles through the front beams and the inner beam's end holes. Counted from below: hole 9 of the 13L, hole 8 of the 9L beam. Stop before the teeth meet.
+0 STEP
+0 // Turn each big gear until one of its four cross holes is straight below the axle. Push them in, so that all teeth mesh. If a hole has moved aside, pull that gear forward, turn it by one tooth and push it in again.
+0 STEP
+0 // Push the cross end of a tan axle pin into the cross hole below each big gear's axle. Press a white 15L beam onto both pins with holes 4 and 12. If it does not fit, set one gear again as in step 7.
+1 19 80 120 -130 0 1 0 0 0 1 1 0 0 3749.dat
+1 19 -80 120 -130 0 1 0 0 0 1 1 0 0 3749.dat
+1 15 0 120 -140 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Push a grey bush from behind onto each gear axle, up to the 9L beam. Then push a red axle joiner halfway onto each axle end.
+1 71 80 140 -60 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 -80 140 -60 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 80 140 10 1 0 0 0 1 0 0 0 1 59443.dat
+1 4 -80 140 10 1 0 0 0 1 0 0 0 1 59443.dat
+0 STEP
+0 // Stand two grey 9L beams on the rear side, like the front ones. Push red pins through holes 1 and 2 of each beam, counted from below.
+1 71 80 80 100 -1 0 0 0 0 1 0 1 0 40490.dat
+1 71 -80 80 100 -1 0 0 0 0 1 0 1 0 40490.dat
+1 4 80 0 100 0 1 0 0 0 -1 -1 0 0 32054.dat
+1 4 80 20 100 0 1 0 0 0 -1 -1 0 0 32054.dat
+1 4 -80 0 100 0 1 0 0 0 -1 -1 0 0 32054.dat
+1 4 -80 20 100 0 1 0 0 0 -1 -1 0 0 32054.dat
+0 STEP
+0 // Build two cranks on the table. Push the cross hole of a black 2L beam onto one end of a black 6L axle, level with the axle.
+1 0 80 140 70 0 -1 0 0 0 -1 1 0 0 3706.dat
+1 0 -80 140 70 0 -1 0 0 0 -1 1 0 0 3706.dat
+1 0 80 140 120 1 0 0 0 0 -1 0 1 0 60483.dat
+1 0 -80 140 120 1 0 0 0 0 -1 0 1 0 60483.dat
+0 STEP
+0 // Hold a grey bush inside at hole 8 of each rear beam, counted from below. Push each crank from behind through beam and bush into the red joiner. The round holes of both cranks are straight below the axles, like the tan pins in front.
+1 71 80 140 80 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 -80 140 80 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Now two white 15L beams. Push black pins from outside into holes 4 and 12 of each one.
+1 15 0 160 -80 0 0 1 1 0 0 0 1 0 32278.dat
+1 15 0 160 80 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 80 160 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 160 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 160 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 160 90 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Lower one white beam between the grey beams and press it from inside onto the two front beams. Press the other one onto the two rear beams. The pins go into the hole above the axle.
+0 STEP
+0 // From inside push black pins into the last two holes at both ends of the inner front beam. For the middle legs press on grey double bent beams, with the two round holes at the bend of the long part. Short parts outside, pointing up.
+1 0 120 160 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 160 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -120 160 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 160 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 180 160 -60 0 0 1 1 0 0 0 1 0 32009.dat
+1 71 -180 160 -60 0 0 -1 1 0 0 0 -1 0 32009.dat
+0 STEP
+0 // Do the same at the rear white beam.
+1 0 120 160 70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 160 70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -120 160 70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 160 70 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 180 160 60 0 0 1 1 0 0 0 1 0 32009.dat
+1 71 -180 160 60 0 0 -1 1 0 0 0 -1 0 32009.dat
+0 STEP
+0 // Push a grey 9L axle through the cross holes at the tips of each pair of legs. Push a grey bush onto both axle ends, up to the leg. Each pair is now one wide foot.
+1 71 180 240 0 0 -1 0 0 0 -1 1 0 0 60485.dat
+1 71 -180 240 0 0 -1 0 0 0 -1 1 0 0 60485.dat
+1 71 180 240 -80 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 180 240 80 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 -180 240 -80 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 -180 240 80 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Push black pins from inside into holes 1 and 3 of the 13L beam, counted from the top. Hold the medium motor with its shaft forward, ridged side to the middle. Press its front onto both pins. Plug the 25 cm cable into it.
+1 0 80 180 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 220 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 80 200 -90 0 -1 0 1 0 0 0 0 1 99455.dat
+0 STEP
+0 // Push a black 4L axle from the front through the hole between the two pins, into the motor as far as it goes. Push an 8-tooth gear onto it, its teeth mesh with the big gear. Push a grey bush onto the end.
+1 0 80 200 -110 0 0.923879533 -0.382683432 0 0.382683432 0.923879533 1 0 0 3705.dat
+1 72 80 200 -120 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 0 0 1 10928.dat
+1 71 80 200 -140 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 0 0 1 3713.dat
+0 STEP
+0 // Push a smooth grey pin into the round hole of each crank. Both pins must be straight below their axles when the tan pins at the front are too. If not, pull the crank out, turn it and push it back.
+1 71 80 120 130 0 1 0 0 0 1 1 0 0 3673.dat
+1 71 -80 120 130 0 1 0 0 0 1 1 0 0 3673.dat
+0 STEP
+0 // Press a white 15L beam onto the two grey pins with holes 4 and 12, like the one at the front. Turn the 8-tooth gear by hand. Both beams must run in a circle without sticking.
+1 15 0 120 140 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Now the four walking legs. Push black pins from outside into the last two holes at both ends of each moving beam.
+1 0 120 120 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 120 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -120 120 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 120 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 120 120 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 120 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -120 120 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 120 150 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press a grey bent beam onto each pair, with the hole at the bend and the next one in the short part. The long parts point outwards and up, as drawn.
+1 71 212 216 -160 -0.8 0 -0.6 0.6 0 -0.8 0 -1 0 32271.dat
+1 71 -212 216 -160 0.8 0 0.6 0.6 0 -0.8 0 1 0 32271.dat
+1 71 212 216 160 -0.8 0 -0.6 0.6 0 -0.8 0 -1 0 32271.dat
+1 71 -212 216 160 0.8 0 0.6 0.6 0 -0.8 0 1 0 32271.dat
+0 STEP
+0 // Build two claws on the table, mirrored. From the front push long blue pins, long end first, into the two top long-arm holes of a grey 3 x 5 L beam.
+1 71 60 -80 -100 -1 0 0 0 0 1 0 1 0 32526.dat
+1 71 -60 -80 -100 1 0 0 0 0 1 0 -1 0 32526.dat
+1 1 60 -60 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 60 -80 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -60 -60 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -60 -80 -100 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // From the front press on a white 3 x 5 L beam with its long arm's last two holes, short arm on top. From behind press another on with the corner and the next hole, short arm below. All white short arms point outwards.
+1 15 60 -60 -120 1 0 0 0 0 -1 0 1 0 32526.dat
+1 15 -60 -60 -120 -1 0 0 0 0 -1 0 -1 0 32526.dat
+1 15 60 -140 -80 1 0 0 0 0 1 0 -1 0 32526.dat
+1 15 -60 -140 -80 -1 0 0 0 0 1 0 1 0 32526.dat
+0 STEP
+0 // Turn the crab onto its legs. On the front of the EV3 push black pins into both free top-row holes beside each red pin. Press a claw onto each pair with the corner and middle hole of its short arm. The corners are outside.
+1 0 40 0 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 60 0 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 0 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -60 0 -90 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Lead the motor cable to the rear and up to port A, between the middle leg and the moving white beam. Turn the 8-tooth gear once more by hand and check that the cable stays clear of the legs.

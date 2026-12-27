@@ -3,5 +3,6 @@
   "api": [
     "simple-sugo"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/simple-sugo/model.ldr"
 }

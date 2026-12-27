@@ -1,0 +1,51 @@
+{
+ "name": "Bevel-wing Bird",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32278",
+   "count": 2
+  },
+  {
+   "part": "32526",
+   "count": 4
+  },
+  {
+   "part": "3648",
+   "count": 2
+  },
+  {
+   "part": "3707",
+   "count": 1
+  },
+  {
+   "part": "3713",
+   "count": 3
+  },
+  {
+   "part": "64179",
+   "count": 1
+  }
+ ],
+ "overview": [
+  "Both large motors turn one common axle. The two feet move in turn: one stands and pushes the robot forward, the other lifts and swings ahead. The long toes reach under the body, so the bird can stand on one foot. This is calculated, not tested.",
+  "Begge de store motorene driver én felles aksel. De to føttene beveger seg etter tur: Den ene står og skyver roboten fremover, den andre løftes og svinger frem. De lange tærne når inn under kroppen, så fuglen kan stå på én fot. Dette er regnet ut, ikke prøvd.",
+  "Оба больших мотора вращают одну общую ось. Ступни двигаются по очереди: одна стоит и толкает робота вперёд, другая поднимается и переносится. Длинные пальцы заходят под тело, поэтому птица может стоять на одной ступне. Это расчёт, а не испытание.",
+  "Beide großen Motoren drehen eine gemeinsame Achse. Die zwei Füße bewegen sich abwechselnd: Einer steht und schiebt den Roboter vorwärts, der andere hebt sich und schwingt nach vorn. Die langen Zehen reichen unter den Körper, deshalb kann der Vogel auf einem Fuß stehen. Das ist gerechnet, nicht getestet."
+ ],
+ "before_you_start": [
+  "Cables: 2 × 25 cm (large motors, left on port B, right on port C), 1 × 35 cm (medium motor, port A).\nUse the same positive speed on B and C to walk forward. Never run one motor alone or the two against each other, because the axle joins them. One turn moves the robot about 2.3 cm. This is calculated, not measured. The robot walks straight and does not steer.\nThe medium motor on port A swings both wings. Set the wings as in the drawing before you start. Turn the motor at most 30° forward and 30° back from there.\nThe bird stands on one foot for half of every turn. Before the first run press all pins, gears and frames tight on both sides. Then turn the middle gears by hand until one foot is low, and set the bird on that foot. The other foot should hang about 1 cm above the floor. If it drags, press the joints of the lower foot tight again.\nThe rechargeable battery and the cover for six AA cells both fit. No parts from other sets are needed.\nCharge the rechargeable battery through the socket below ports 1–4. To change AA cells, take off the left wing and the two yellow half bushes on the left ends of the 8L axles. Then pull the whole left side off the EV3. When you put it back, set the pins as in steps 30 and 31: left in the lower rear holes, right in the upper front holes.",
+  "Kabler: 2 × 25 cm (store motorer, venstre på port B, høyre på port C), 1 × 35 cm (mellomstor motor, port A).\nBruk samme positive fart på B og C for å gå fremover. Kjør aldri bare én motor eller de to mot hverandre, for akselen kobler dem sammen. Én runde flytter roboten omtrent 2,3 cm. Dette er regnet ut, ikke målt. Roboten går rett frem og kan ikke svinge.\nDen mellomstore motoren på port A svinger begge vingene. Still vingene som på tegningen før du starter. Drei motoren høyst 30° fremover og 30° bakover derfra.\nFuglen står på én fot halvparten av hver runde. Før første kjøring trykker du alle pinner, tannhjul og rammer godt på plass på begge sider. Drei så de midterste tannhjulene for hånd til den ene foten er nede, og sett fuglen på den foten. Den andre foten skal henge omtrent 1 cm over gulvet. Hvis den sleper, trykker du leddene i foten som står, sammen igjen.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Du trenger ingen deler fra andre sett.\nLad det oppladbare batteriet gjennom kontakten under portene 1–4. For å bytte AA-batterier tar du av venstre vinge og de to gule halvbøssingene på de venstre endene av 8L-akslene. Trekk så hele venstre side av EV3-klossen. Når du setter den på igjen, stiller du pinnene som i trinn 30 og 31: til venstre i de nedre, bakre hullene, til høyre i de øvre, fremre hullene.",
+  "Кабели: 2 × 25 см (большие моторы, левый в порту B, правый в порту C), 1 × 35 см (средний мотор, порт A).\nЧтобы идти вперёд, задайте для B и C одинаковую положительную скорость. Никогда не включайте только один мотор и не вращайте их навстречу друг другу: они соединены осью. Один оборот перемещает робота примерно на 2,3 см. Это расчёт, а не измерение. Робот идёт прямо и не поворачивает.\nСредний мотор в порту A качает оба крыла. Перед запуском поставьте крылья, как на рисунке. От этого положения поворачивайте мотор не больше чем на 30° вперёд и 30° назад.\nПоловину каждого оборота птица стоит на одной ступне. Перед первым запуском плотно прижмите все штифты, шестерни и рамы с обеих сторон. Затем поверните рукой средние шестерни, пока одна ступня не опустится, и поставьте птицу на неё. Другая ступня должна висеть примерно в 1 см над полом. Если она задевает пол, снова плотно прижмите соединения опорной ступни.\nПодходят и аккумулятор, и крышка для шести батареек AA. Детали из других наборов не нужны.\nАккумулятор заряжайте через разъём под портами 1–4. Чтобы сменить батарейки AA, снимите левое крыло и две жёлтые полувтулки с левых концов осей 8L. Затем снимите с блока EV3 всю левую сторону. Когда ставите её обратно, поставьте штифты, как на шагах 30 и 31: слева в нижних задних отверстиях, справа в верхних передних.",
+  "Kabel: 2 × 25 cm (große Motoren, links an Anschluss B, rechts an Anschluss C), 1 × 35 cm (mittlerer Motor, Anschluss A).\nNimm für B und C dieselbe positive Geschwindigkeit, um vorwärtszugehen. Lass nie nur einen Motor laufen und nie beide gegeneinander, denn die Achse verbindet sie. Eine Umdrehung bewegt den Roboter etwa 2,3 cm. Das ist gerechnet, nicht gemessen. Der Roboter geht geradeaus und lenkt nicht.\nDer mittlere Motor an Anschluss A schwenkt beide Flügel. Stelle die Flügel vor dem Start wie in der Zeichnung. Drehe den Motor von dort höchstens 30° nach vorn und 30° nach hinten.\nDer Vogel steht bei jeder Umdrehung zur Hälfte auf einem Fuß. Drücke vor dem ersten Start auf beiden Seiten alle Stifte, Zahnräder und Rahmen fest. Drehe dann die mittleren Zahnräder von Hand, bis ein Fuß unten ist, und stelle den Vogel auf diesen Fuß. Der andere Fuß soll etwa 1 cm über dem Boden hängen. Schleift er, drücke die Verbindungen des stehenden Fußes wieder fest.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Teile aus anderen Sets brauchst du nicht.\nLade den Akku über die Buchse unter den Anschlüssen 1–4. Zum Wechseln der AA-Batterien nimmst du den linken Flügel und die zwei gelben Halbbuchsen an den linken Enden der 8L-Achsen ab. Ziehe dann die ganze linke Seite vom EV3 ab. Stelle beim Aufsetzen die Stifte wie in Schritt 30 und 31: links in den unteren hinteren Löchern, rechts in den oberen vorderen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

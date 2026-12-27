@@ -3,5 +3,6 @@
   "api": [
     "nxt-rov3r"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/nxt-rov3r/model.ldr"
 }

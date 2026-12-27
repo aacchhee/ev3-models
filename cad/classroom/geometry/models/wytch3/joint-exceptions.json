@@ -1,0 +1,20 @@
+[
+  {
+    "model": "wytch3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      204,
+      206
+    ],
+    "reason": "WYTCH3 pp. 5-8, stage 25. 87082 is open across its transverse eye at Y=-228 Z=0 over X=-266..-246. The shaft 87083 passes through this bore. The checker treats the two side pins as continuous through the eye."
+  },
+  {
+    "model": "wytch3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      205,
+      206
+    ],
+    "reason": "WYTCH3 pp. 5-8, stage 25. 87082 is open across its transverse eye at Y=-228 Z=0 over X=-246..-226. The shaft 87083 passes through this bore. The checker treats the two side pins as continuous through the eye. The stop at X=-228..-226 seats in the recess."
+  }
+]

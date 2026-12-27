@@ -1,0 +1,25 @@
+{
+ "name": "Passive Scoop",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "Two fixed arms under the front push things along the floor. The arms sit about 37 mm above the floor. Use upright wheels or stacks that are 40 mm high or more and up to 70 mm wide. Set a wheel so that it can roll ahead of the robot. A tyre lying flat slips underneath. The ultrasonic sensor sees walls and tall things ahead. It does not see the thing between the arms.",
+  "To faste armer under fronten skyver ting langs gulvet. Armene sitter omtrent 37 mm over gulvet. Bruk stående hjul eller stabler som er minst 40 mm høye og opptil 70 mm brede. Sett et hjul slik at det kan rulle foran roboten. Et dekk som ligger flatt, glir under. Ultralydsensoren ser vegger og høye ting foran roboten. Den ser ikke tingen mellom armene.",
+  "Две неподвижные лапы под передней частью толкают предметы по полу. Лапы находятся примерно в 37 мм над полом. Берите стоящие колёса или стопки высотой не менее 40 мм и шириной до 70 мм. Ставьте колесо так, чтобы оно могло катиться перед роботом. Лежащая плашмя шина проскользнёт под лапами. Ультразвуковой датчик видит стены и высокие предметы впереди. Предмет между лапами он не видит.",
+  "Zwei feste Arme unter der Front schieben Dinge über den Boden. Die Arme sitzen etwa 37 mm über dem Boden. Nimm aufrecht stehende Räder oder Stapel, die mindestens 40 mm hoch und bis 70 mm breit sind. Stelle ein Rad so hin, dass es vor dem Roboter herrollen kann. Ein flach liegender Reifen rutscht darunter. Der Ultraschallsensor sieht Wände und hohe Dinge vor dem Roboter. Das Ding zwischen den Armen sieht er nicht."
+ ],
+ "before_you_start": [
+  "Cables: 2 × 25 cm (motors), 1 × 35 cm (ultrasonic sensor).\nFit the battery before you build. You can charge a battery pack in the finished robot.\nMotors, seen from behind: left on port B, right on port C.\nUltrasonic sensor: port 4.\nA positive speed drives forward, with the arms in front.\nPush things only forwards and turn gently. They slip out when the robot reverses.",
+  "Kabler: 2 × 25 cm (motorer), 1 × 35 cm (ultralydsensor).\nSett i batteriet før du bygger. En batteripakke kan lades i den ferdige roboten.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nUltralydsensor: port 4.\nPositiv fart kjører forover, med armene først.\nSkyv ting bare forover, og sving forsiktig. De glir ut når roboten rygger.",
+  "Кабели: 2 × 25 см (моторы), 1 × 35 см (ультразвуковой датчик).\nВставьте аккумулятор или батарейки до начала сборки. Аккумулятор можно заряжать в готовом роботе.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nУльтразвуковой датчик: порт 4.\nПри положительной скорости робот едет лапами вперёд.\nТолкайте предметы только вперёд и поворачивайте плавно. При движении назад они выскальзывают.",
+  "Kabel: 2 × 25 cm (Motoren), 1 × 35 cm (Ultraschallsensor).\nSetze den Akku oder die Batterien vor dem Bauen ein. Ein Akku lässt sich im fertigen Roboter laden.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nUltraschallsensor: Anschluss 4.\nBei positiver Geschwindigkeit fährt der Roboter vorwärts, die Arme voran.\nSchiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie heraus."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

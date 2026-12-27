@@ -3,5 +3,6 @@
   "api": [
     "puppy"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/rovers/geometry/models/puppy/model.ldr"
 }

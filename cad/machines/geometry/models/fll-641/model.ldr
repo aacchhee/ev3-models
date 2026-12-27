@@ -1,0 +1,142 @@
+0 Three-light Door
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts.
+0 // You need sets 45544 and 45560 and one 35 cm cable. Lay two grey 5 × 7 frames flat on the table, short sides together. This is the bottom of the door frame. The long side nearest you is the front.
+1 71 40 -30 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+1 71 180 -30 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+0 STEP
+0 // Turn the back towards you. Push a black pin into each frame, in the hole nearest the joint. Press a grey 13L beam onto both pins with holes 6 and 9, counted from the left. Its left end is level with the frames.
+1 0 80 -30 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -30 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 100 -30 -100 0 0 1 1 0 0 0 1 0 41239.dat
+0 STEP
+0 // Count from the left. Push four long blue pins, long end first, through holes 2, 4, 11 and 13 of the beam into the frames. Press a white L beam onto each pair. The short arms point to the middle, the long arms point up.
+1 1 0 -30 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 -30 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 180 -30 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 220 -30 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 15 0 -110 -120 1 0 0 0 0 1 0 -1 0 32526.dat
+1 15 220 -110 -120 -1 0 0 0 0 1 0 1 0 32526.dat
+0 STEP
+0 // Turn the front towards you. Count up from the corner hole on both L beams. Push a black pin into the second and the fourth hole above it. Press a white 15L beam onto each pair. It stands on the grey beam.
+1 0 0 -70 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -110 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -70 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -110 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 0 -190 -100 -1 0 0 0 0 1 0 1 0 32278.dat
+1 15 220 -190 -100 -1 0 0 0 0 1 0 1 0 32278.dat
+0 STEP
+0 // Tip the frame onto its back. Push two black pins from below into the corner holes at the left end. Press a grey 13L beam onto them with holes 5 and 9, counted from the back. It is the first foot.
+1 0 240 -20 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 240 -20 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 240 -10 -40 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Build this part on the table. Push black pins into holes 3 and 5 of a grey 13L beam, counted from the left. Press the long arm of a red L beam onto them. Its cross hole is over hole 6, the short arm up.
+1 71 100 -170 -120 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 20 -170 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 60 -170 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 80 -170 -140 0 0 -1 -1 0 0 0 1 0 32140.dat
+0 STEP
+0 // Stand the frame up, its back towards you. Push a black pin into hole 7 of each white post, counted from below. Press the finished grey beam onto both pins with holes 2 and 13, counted from the left. The red beam faces you.
+1 0 0 -170 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -170 -110 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Turn the front towards you. Push a grey 5L axle from behind through the red cross hole. Slide two grey blocks onto it from the front, round holes up. Push a grey bush on after them.
+1 71 80 -170 -100 0 1 0 0 0 1 1 0 0 32073.dat
+1 71 80 -170 -100 0 0 1 0 -1 0 1 0 0 6536.dat
+1 71 80 -170 -80 0 0 1 0 -1 0 1 0 0 6536.dat
+1 71 80 -170 -60 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Push a blue axle pin, round end first, into the rear block from the left. Push a black pin into the front block. Press the touch sensor onto both. The red button points to the front.
+1 1 90 -190 -100 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 90 -190 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 100 -190 -100 -1 0 0 0 1 0 0 0 -1 95648.dat
+0 STEP
+0 // Go to the right end of the door frame. Push black pins into its first and third side hole, counted from the front. Press a grey 5 × 7 frame upright onto them with the two inner holes of its long side.
+1 0 -30 -30 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -30 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -40 -70 -40 0 -1 0 1 0 0 0 0 1 64179.dat
+0 STEP
+0 // Tip the door frame back a little. Under the upright frame are three holes in a row. Push black pins into the two outer ones. Press a grey 13L beam onto them as a foot, with holes 5 and 9, counted from the back.
+1 0 -40 -20 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -40 -20 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -40 -10 -40 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Build the second stand on the table. Hold a grey 5 × 7 frame with a long side down. Push black pins from below into the two outer holes of this side. Press a grey 13L beam onto them with holes 5 and 9.
+1 71 -240 -70 -40 0 -1 0 1 0 0 0 0 1 64179.dat
+1 0 -240 -20 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -240 -20 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -240 -10 -40 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Push black pins from the right into the two top corner holes of the upright frame.
+1 0 -50 -110 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -110 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Put the battery into the EV3. Turn the screen up and ports 1–4 to the front. Press the EV3 onto both pins from the right, with the middle hole of each three-hole row. Hold it until the next step.
+1 15 -140 -110 -40 -1 0 0 0 1 0 0 0 -1 95646c01.dat
+0 STEP
+0 // On the right side of the EV3, push a black pin into the middle hole of each three-hole row. Press the second stand onto both pins with its top corner holes.
+1 0 -230 -110 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -230 -110 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Plug the 35 cm cable into the back of the touch sensor. Lead it behind the white post next to the EV3 and over the edge of the EV3. Plug it into port 1. Keep it away from the door opening.
+0 STEP
+0 // Build the door on the table. Push black pins into holes 1, 5, 6, 10, 11 and 15 of a white 15L beam.
+1 15 227.854569613 -190 4.911512159 -0.819152044 0.573576436 0 0 0 1 0.573576436 0.819152044 0 32278.dat
+1 0 222.118805249 -50 -3.280008284 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 222.118805249 -130 -3.280008284 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 222.118805249 -150 -3.280008284 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 222.118805249 -230 -3.280008284 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 222.118805249 -250 -3.280008284 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 222.118805249 -330 -3.280008284 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+0 STEP
+0 // Take a second white 15L beam and count from the top. Push black pins into holes 1, 5, 10, 11 and 15. Hole 6 stays empty. Lay this beam to the left of the first one.
+1 15 129.556324298 -190 73.740684521 -0.819152044 0.573576436 0 0 0 1 0.573576436 0.819152044 0 32278.dat
+1 0 123.820559935 -50 65.549164078 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 123.820559935 -130 65.549164078 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 123.820559935 -150 65.549164078 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 123.820559935 -250 65.549164078 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+1 0 123.820559935 -330 65.549164078 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 2780.dat
+0 STEP
+0 // Press three grey 5 × 7 frames onto the pins with their corner holes. Their long sides touch each other. The three windows stay open.
+1 71 167.233918228 -90 22.943057454 0 0.573576436 0.819152044 1 0 0 0 0.819152044 -0.573576436 64179.dat
+1 71 167.233918228 -190 22.943057454 0 0.573576436 0.819152044 1 0 0 0 0.819152044 -0.573576436 64179.dat
+1 71 167.233918228 -290 22.943057454 0 0.573576436 0.819152044 1 0 0 0 0.819152044 -0.573576436 64179.dat
+0 STEP
+0 // Turn the white beams towards you. Push a grey 5L axle through the empty hole and the frame. Slide a yellow half bush onto its rear end, level with the axle end. Push two grey bushes onto its front end. They are the handle.
+1 71 135.292088662 -230 81.932204964 0.573576436 0.819152044 0 0 0 1 0.819152044 -0.573576436 0 32073.dat
+1 14 109.481149026 -230 45.070362971 0.819152044 0 0.573576436 0 1 0 -0.573576436 0 0.819152044 32123a.dat
+1 71 141.027853025 -230 90.123725407 0.819152044 0 0.573576436 0 1 0 -0.573576436 0 0.819152044 3713.dat
+1 71 152.499381752 -230 106.506766292 0.819152044 0 0.573576436 0 1 0 -0.573576436 0 0.819152044 3713.dat
+0 STEP
+0 // Push a smooth grey pin from above into the top of the door. Use the first hole from the left.
+1 71 200 -340 0 0 1 0 1 0 0 0 0 -1 3673.dat
+0 STEP
+0 // Look from the front. On top of the left grey frame, find the second hole from the left in the front row. Push a smooth grey pin into it. Lower the door onto it with its first hole from the left. It must turn freely.
+1 71 200 -40 0 0 1 0 1 0 0 0 0 -1 3673.dat
+0 STEP
+0 // Build the top on the table. Lay two grey 5 × 7 frames with the short sides together. Push black pins into both holes next to the joint. Press a grey 13L beam onto them with holes 6 and 9, counted from the left.
+1 71 40 -350 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+1 71 180 -350 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+1 0 80 -350 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -350 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 100 -350 -100 0 0 1 1 0 0 0 1 0 41239.dat
+0 STEP
+0 // Push four long blue pins, long end first, through holes 2, 4, 11 and 13 of the beam into the frames. Count from the left.
+1 1 0 -350 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 -350 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 180 -350 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 220 -350 -100 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Turn the back of the door towards you. Lower the top onto the upper smooth pin and the two white posts. Push black pins into holes 12 and 14 of both posts, counted from below.
+1 0 0 -270 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -310 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -270 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -310 -110 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press the last two white L beams onto the black and blue pins. The short arms are at the top and point to the middle.
+1 15 0 -270 -120 1 0 0 0 0 -1 0 1 0 32526.dat
+1 15 220 -270 -120 -1 0 0 0 0 -1 0 -1 0 32526.dat
+0 STEP
+0 // Close the door by hand until the button clicks. The sensor is also the stop, so do not slam the door. The closed door leaves a gap of about 3 cm on the right. That is correct.

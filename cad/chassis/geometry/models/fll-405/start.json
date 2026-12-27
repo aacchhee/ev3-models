@@ -1,0 +1,25 @@
+{
+ "name": "Open Differential",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "overview": [
+  "A tall car that shows how a differential works. A medium motor drives the rear wheels through open gears, so the two wheels can turn at different speeds. A large motor turns the whole front axle.",
+  "En høy bil som viser hvordan et differensial virker. En mellomstor motor driver bakhjulene gjennom åpne tannhjul, så de to hjulene kan gå ulikt fort. En stor motor dreier hele forakselen.",
+  "Высокая машина, которая показывает, как работает дифференциал. Средний мотор вращает задние колёса через открытые шестерни, поэтому колёса могут вращаться с разной скоростью. Большой мотор поворачивает всю переднюю ось.",
+  "Ein hohes Auto, das zeigt, wie ein Differenzial arbeitet. Ein mittlerer Motor treibt die Hinterräder über offene Zahnräder an, deshalb können sie verschieden schnell drehen. Ein großer Motor dreht die ganze Vorderachse."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560, no extra parts.\nCables: 2 × 35 cm (drive motor and steering motor).\nLarge steering motor: port A. Medium drive motor: port B.\nFit the battery in the EV3 first. The rechargeable pack and the plain cover both fit.\nFront, left and right are as seen by a driver. The front is where the large motor steers the wheels.\nBy calculation, positive speed drives forward on port B and steers to the right on port A. Run both motors slowly the first time. If one turns the wrong way, use the opposite sign for its speed.\nThe steering has no stops. Start with straight front wheels and steer at most 12° to each side.\nThe EV3 sits high. By calculation the car tips over sideways at about 24°. Drive slowly in curves, on a flat floor. Lift the car by the white beams, not by the wheels.",
+  "Du trenger settene 45544 og 45560, ingen ekstra deler.\nKabler: 2 × 35 cm (drivmotor og styremotor).\nStor styremotor: port A. Mellomstor drivmotor: port B.\nSett batteriet i EV3-klossen først. Både det oppladbare batteriet og det vanlige dekselet passer.\nForan, venstre og høyre er slik en fører ser det. Foran er der den store motoren styrer hjulene.\nBeregnet gir positiv fart kjøring fremover på port B og styring mot høyre på port A. Kjør begge motorene sakte første gang. Hvis en går feil vei, bruker du motsatt fortegn på farten.\nStyringen har ingen stoppere. Start med rette forhjul og styr høyst 12° til hver side.\nEV3-klossen sitter høyt. Beregnet velter bilen sidelengs ved omtrent 24°. Kjør sakte i svinger, på flatt gulv. Løft bilen i de hvite bjelkene, ikke i hjulene.",
+  "Нужны наборы 45544 и 45560, других деталей не требуется.\nКабели: 2 × 35 см (приводной и рулевой моторы).\nБольшой рулевой мотор: порт A. Средний приводной мотор: порт B.\nСначала вставьте батарею в блок EV3. Подходят и аккумулятор, и обычная крышка.\nПеред, лево и право указаны, как их видит водитель. Перед там, где большой мотор поворачивает колёса.\nПо расчёту положительная скорость на порту B ведёт машину вперёд, а на порту A поворачивает её вправо. В первый раз запускайте оба мотора медленно. Если мотор вращается не в ту сторону, поменяйте знак скорости.\nУ руля нет упоров. Начинайте с прямых передних колёс и поворачивайте не больше чем на 12° в каждую сторону.\nБлок EV3 стоит высоко. По расчёту машина опрокидывается набок примерно при 24°. В поворотах двигайтесь медленно, только по ровному полу. Поднимайте машину за белые балки, а не за колёса.",
+  "Du brauchst die Sets 45544 und 45560, keine weiteren Teile.\nKabel: 2 × 35 cm (Antriebsmotor und Lenkmotor).\nGroßer Lenkmotor: Anschluss A. Mittlerer Antriebsmotor: Anschluss B.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Akku und normale Abdeckung passen beide.\nVorn, links und rechts gelten aus Sicht des Fahrers. Vorn ist dort, wo der große Motor die Räder lenkt.\nRechnerisch fährt positive Geschwindigkeit an Anschluss B vorwärts und lenkt an Anschluss A nach rechts. Lass beide Motoren beim ersten Mal langsam laufen. Dreht einer falsch herum, nimm für seine Geschwindigkeit das andere Vorzeichen.\nDie Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern und lenke höchstens 12° zu jeder Seite.\nDer EV3-Stein sitzt hoch. Rechnerisch kippt das Auto bei etwa 24° zur Seite. Fahre in Kurven langsam und auf ebenem Boden. Hebe das Auto an den weißen Balken an, nicht an den Rädern."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

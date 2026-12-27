@@ -1,0 +1,35 @@
+{
+ "name": "Open-frame Drive",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "2780",
+   "count": 2
+  },
+  {
+   "part": "32009",
+   "count": 2
+  }
+ ],
+ "overview": [
+  "A light drive base with an open frame on top for your own attachments. Two large motors drive the wheels. The medium motor on port A can move an attachment on the side with the hand wheel. Up to about 4 cm of axle fits between this motor and the wheel. A frame all round protects the wheels. Only two white bent beams 32009 and two black pins come from the Expansion set 45560.",
+  "Et lett understell med åpen ramme på toppen for eget tilleggsutstyr. To store motorer driver hjulene. Den mellomstore motoren på port A kan bevege utstyr på siden med håndhjulet. Det er plass til omtrent 4 cm aksel mellom denne motoren og hjulet. En ramme hele veien rundt beskytter hjulene. Bare to hvite bøyde bjelker 32009 og to svarte pinner kommer fra Expansion-settet 45560.",
+  "Лёгкое шасси с открытой рамой сверху для ваших насадок. Два больших мотора вращают колёса. Средний мотор на порту A может двигать насадку на той стороне, где ручное колесо. Между этим мотором и колесом помещается ось длиной примерно до 4 см. Рама вокруг защищает колёса. Из набора Expansion 45560 нужны только две белые изогнутые балки 32009 и два чёрных штифта.",
+  "Ein leichtes Fahrgestell mit offenem Rahmen oben für eigene Anbauten. Zwei große Motoren treiben die Räder an. Der mittlere Motor an Anschluss A kann einen Anbau auf der Seite mit dem Handrad bewegen. Zwischen diesen Motor und das Rad passt eine Achse von bis zu etwa 4 cm. Ein Rahmen rundherum schützt die Räder. Nur zwei weiße gebogene Balken 32009 und zwei schwarze Stifte kommen aus dem Expansion-Set 45560."
+ ],
+ "before_you_start": [
+  "With only one Core set 45544, use two 3×5 angles 32526 as the two rear corners instead of white bent beams 32009. The long leg goes along the side. Leave out the pin in hole 7 of both rear grey 9L beams.\nCables: 1 × 25 cm (medium motor), 2 × 35 cm (large motors).\nFit the battery before you build. You can charge a battery pack in the finished robot.\nLarge motors, seen from behind: left on port B, right on port C.\nMedium motor: port A.\nA positive speed on B and C drives forward, with ports A to D in front.\nLoad programs over Bluetooth. The PC port cannot be reached.\nUse a smooth floor. In curves the rear wheels slide sideways.\nTurn your own attachment by hand first. Then you know how far the medium motor may turn it.",
+  "Har du bare ett Core-sett 45544, bruker du to 3×5-vinkler 32526 som de to bakre hjørnene i stedet for hvite bøyde bjelker 32009. Langarmen går langs siden. Utelat pinnen i hull 7 på begge de bakre grå 9L-bjelkene.\nKabler: 1 × 25 cm (mellomstor motor), 2 × 35 cm (store motorer).\nSett i batteriet før du bygger. En batteripakke kan lades i den ferdige roboten.\nStore motorer, sett bakfra: venstre på port B, høyre på port C.\nMellomstor motor: port A.\nPositiv fart på B og C kjører forover, med port A til D først.\nLast inn programmer over Bluetooth. PC-porten kan ikke nås.\nBruk et glatt gulv. I svinger glir bakhjulene sidelengs.\nDrei tilleggsutstyret ditt for hånd først. Da vet du hvor langt den mellomstore motoren kan dreie det.",
+  "Если у вас только один набор Core 45544, возьмите для двух задних углов уголки 3×5 32526 вместо белых изогнутых балок 32009. Длинное плечо идёт вдоль борта. Не вставляйте штифт в отверстие 7 обеих задних серых балок 9L.\nКабели: 1 × 25 см (средний мотор), 2 × 35 см (большие моторы).\nВставьте аккумулятор или батарейки до начала сборки. Аккумулятор можно заряжать в готовом роботе.\nБольшие моторы, если смотреть сзади: левый в порту B, правый в порту C.\nСредний мотор: порт A.\nПри положительной скорости на B и C робот едет портами A–D вперёд.\nЗагружайте программы через Bluetooth. До порта PC не добраться.\nВыбирайте гладкий пол. На поворотах задние колёса скользят вбок.\nСначала поверните свою насадку рукой. Так вы узнаете, насколько её можно поворачивать средним мотором.",
+  "Mit nur einem Core-Set 45544 nimmst du für die zwei hinteren Ecken 3×5-Winkel 32526 statt weißer gebogener Balken 32009. Der lange Schenkel liegt an der Seite. Lass den Stift in Loch 7 der beiden hinteren grauen 9L-Balken weg.\nKabel: 1 × 25 cm (mittlerer Motor), 2 × 35 cm (große Motoren).\nSetze den Akku oder die Batterien vor dem Bauen ein. Ein Akku lässt sich im fertigen Roboter laden.\nGroße Motoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nMittlerer Motor: Anschluss A.\nBei positiver Geschwindigkeit an B und C fährt der Roboter vorwärts, die Anschlüsse A bis D voran.\nLade Programme über Bluetooth. Der PC-Anschluss ist nicht erreichbar.\nNimm einen glatten Boden. In Kurven rutschen die Hinterräder seitwärts.\nDrehe deinen Anbau zuerst von Hand. Dann weißt du, wie weit der mittlere Motor ihn drehen darf."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

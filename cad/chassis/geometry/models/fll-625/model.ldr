@@ -1,0 +1,229 @@
+0 Three Arm
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 // Model inspired by Fllcasts. See credits.json.
+0 // Lay three red 3L beams side by side. Push a long blue pin, long end first, through one end hole from the left and through the other end hole from the right. Push a black pin into the free end hole on each side.
+1 4 0 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 4 -20 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 4 20 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 -20 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 20 0 180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -30 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 0 140 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Set a large motor on each side, red hubs at the rear. Press the first and last hole of each inner foot onto the pins of the red bridge.
+1 15 -60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 15 60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+0 STEP
+0 // Build a long rail for each side on the table. Push two black pins from the inside into the last two holes of a white 15L beam. Press a second white 15L beam onto them with its first two holes.
+1 15 -100 0 80 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 100 0 80 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -90 0 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -80 0 340 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 80 0 340 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Push black pins from the inside into holes 1 and 3 of each front white beam, counted from the front. Press a grey 9L beam onto each pair with its rear holes 1 and 3.
+1 0 -70 0 440 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 480 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 440 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 480 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -60 0 520 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 60 0 520 0 1 0 -1 0 0 0 0 1 40490.dat
+0 STEP
+0 // Push black pins from the outside into holes 3 and 5 of each grey 9L beam, counted from the front. Press a grey 7L beam onto each pair with its rear holes 2 and 4. It sits right in front of the white beam.
+1 0 -70 0 520 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 560 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 520 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 560 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -80 0 560 0 1 0 -1 0 0 0 0 1 32524.dat
+1 71 80 0 560 0 1 0 -1 0 0 0 0 1 32524.dat
+0 STEP
+0 // Push black pins from the outside into the first and last hole of each outer foot of the motors. Press one long rail onto each side with holes 11 and 13 of its rear white beam. The grey ends are at the front.
+1 0 -90 0 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Push a 7L axle from the outside through hole 4 of each rail into the motor, until four hole lengths stay outside. Slide a grey bush up to each rail. Turn both red hubs by hand: if one rubs, pull the rail out a little.
+1 71 -120 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 120 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -120 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 120 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // On the outer side of each motor there is a raised row of three holes. Push a black pin into its first and last hole.
+1 0 -70 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Take the infrared sensor to the table, its dark window to the rear. Push two long blue pins halfway through the first and last hole of its foot. Press a grey 5L beam onto each side with holes 2 and 4.
+1 15 0 -60 -80 1 0 0 0 1 0 0 0 1 95654.dat
+1 1 0 -60 -100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -60 -60 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -20 -60 -80 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 20 -60 -80 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // Push long blue pins, short end first, into the end holes of each grey beam. Press two more grey 5L beams onto each pair of pins, one after the other.
+1 1 -40 -60 -120 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 -60 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 40 -60 -120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -40 -60 -80 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 40 -60 -80 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 -60 -60 -80 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 60 -60 -80 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // Push black pins from the outside into holes 2 and 4 of each outer beam. On the left, press a grey 11L beam onto them with its own holes 2 and 4. Its long end points forward.
+1 0 -70 -60 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -80 -60 -20 0 1 0 -1 0 0 0 0 1 32525.dat
+0 STEP
+0 // Hold the sensor behind the motors, its window to the rear. Press the long grey beam from the left onto the two motor pins with holes 9 and 11.
+0 STEP
+0 // On the right, press another grey 11L beam onto all four pins. Holes 2 and 4 go onto the sensor, holes 9 and 11 onto the motor.
+1 71 80 -60 -20 0 1 0 -1 0 0 0 0 1 32525.dat
+0 STEP
+0 // Plug the 50 cm cable into the sensor along the green line. Its socket faces the front. Run the cable forward between the two motors, above the axles.
+0 STEP
+0 // Build the steering unit on the table. Hold the medium motor upright, red output down, the tab with three holes to the front. Push two black pins into each side, next to the red output.
+1 15 0 -50 660 1 0 0 0 0 -1 0 1 0 99455.dat
+1 0 -30 -60 640 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -60 680 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -60 640 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -60 680 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a black 5L beam onto each side with holes 3 and 5. The free end points to the rear. Push black pins from the outside into holes 1 and 4.
+1 0 -40 -60 640 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 40 -60 640 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 -50 -60 600 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -60 660 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -60 600 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -60 660 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam onto these pins on each side with holes 10 and 13. Push black pins from the outside into holes 3 and 5.
+1 15 -60 -60 560 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 60 -60 560 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -70 -60 460 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -60 500 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 460 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 500 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey 9L beam onto these pins on each side with holes 5 and 7. Push a black pin from the outside into both end holes.
+1 71 -80 -60 460 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 80 -60 460 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 -90 -60 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -60 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 540 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Push a black pin from the outside into hole 4 of each white beam, counted from the front. Press a black block onto it with its middle hole. Push two blue axle pins, cross end first, from below into each block.
+1 0 -70 -60 640 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 640 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -80 -60 640 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 80 -60 640 0 0 1 1 0 0 0 1 0 32184.dat
+1 1 -80 -50 620 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -80 -50 660 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 80 -50 620 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 80 -50 660 0 1 0 -1 0 0 0 0 1 43093.dat
+0 STEP
+0 // Press a grey 9L beam from below onto the two rear blue pins with its end holes. Press a grey 11L beam onto the two front blue pins with holes 2 and 10.
+1 71 0 -40 620 0 0 1 0 1 0 -1 0 0 40490.dat
+1 71 0 -40 660 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // Take the EV3 with the battery fitted. Each long side has two upright rows of three holes. Push black pins into the top and bottom hole of every row.
+1 15 0 -160 460 -1 0 0 0 1 0 0 0 -1 95646.dat
+1 0 -90 -160 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 540 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Turn the EV3: screen up, ports A–D to the rear. Hold the steering unit with its motor to the front. Lower the EV3 onto its rails, right behind the motor.
+0 STEP
+0 // Press two grey 9L beams upright onto the left side, the left uprights. Holes 1 and 3, counted from the top, go onto the EV3. Hole 6 goes onto the pin of the steering unit.
+1 71 -100 -80 380 0 -1 0 0 0 1 -1 0 0 40490.dat
+1 71 -100 -80 540 0 -1 0 0 0 1 -1 0 0 40490.dat
+0 STEP
+0 // Count the holes from the front here. Push a black pin from the outside into hole 6 of each front white beam and into hole 5 of each grey 7L beam.
+1 0 -90 0 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 540 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold EV3 and steering unit together and move them in from the left, the motor to the front. Press the lowest hole of each upright onto its pin. The sensor cable runs under the EV3 to the front.
+0 STEP
+0 // Press two grey 9L beams upright onto the right side with holes 1, 3, 6 and 9, counted from the top. Lift the car at both ends. If the middle sags, press all pins of the rails in again.
+1 71 100 -80 380 0 -1 0 0 0 1 -1 0 0 40490.dat
+1 71 100 -80 540 0 -1 0 0 0 1 -1 0 0 40490.dat
+0 STEP
+0 // Build the front axle on the table, seen here from below. Push blue axle pins, round end first, from below into holes 1 and 3 of two grey 5L beams. Press a black block onto each pair of cross ends.
+1 71 -100 -20 680 1 0 0 0 1 0 0 0 1 32316.dat
+1 71 100 -20 680 1 0 0 0 1 0 0 0 1 32316.dat
+1 1 -100 -10 640 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -100 -10 680 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 100 -10 640 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 100 -10 680 0 -1 0 1 0 0 0 0 1 43093.dat
+1 0 -100 0 660 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 100 0 660 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // Push a black pin from below into hole 3 of a third grey 5L beam. Press a black 2L lever onto it with its round hole, the cross hole under hole 2. Push a 5L axle, grey bush at its lower end, up through both.
+1 71 0 -20 680 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 0 -10 680 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 0 660 1 0 0 0 1 0 0 0 1 60483.dat
+1 71 0 -20 660 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 0 20 660 1 0 0 0 0 -1 0 1 0 3713.dat
+0 STEP
+0 // Push a smooth grey pin from below into the front hole of all three beams. Press a grey 11L beam onto these pins with holes 1, 6 and 11. The three arms must swing easily together.
+1 71 -100 -10 720 0 -1 0 1 0 0 0 0 1 3673.dat
+1 71 0 -10 720 0 -1 0 1 0 0 0 0 1 3673.dat
+1 71 100 -10 720 0 -1 0 1 0 0 0 0 1 3673.dat
+1 71 0 0 720 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // Hold a grey bush inside each black block and push a 6L axle through both from the outside. Its end is flush with the bush. Slide on another grey bush outside and check that both axles turn freely.
+1 71 -80 0 660 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 80 0 660 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -130 0 660 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 130 0 660 1 0 0 0 1 0 0 0 1 3706.dat
+1 71 -120 0 660 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 120 0 660 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Put the tyres on the rims. Slide on both front wheels, deep side out, up to the grey bush. Lock each one with a yellow half bush.
+1 71 -150 0 660 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -150 0 660 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 150 0 660 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 150 0 660 0 0 1 0 1 0 -1 0 0 41897.dat
+1 14 -175 0 660 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 175 0 660 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Stand a smooth grey pin in hole 2 of both outer arms. Lift the car and push the front axle up from below, the arms straight ahead. The pins go into the ends of the grey 11L beam, the axle into the red output.
+1 71 -100 -30 660 0 -1 0 1 0 0 0 0 1 3673.dat
+1 71 100 -30 660 0 -1 0 1 0 0 0 0 1 3673.dat
+0 STEP
+0 // Slide on both rear wheels, deep side out, up to the grey bushes, and lock each with a yellow half bush. Turn all wheels by hand: no tyre may touch the frame. Pull both rear wheels gently outwards: the axles must hold in the motors.
+1 71 -150 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -150 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 150 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 150 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+1 14 -175 0 0 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 175 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Plug a 25 cm cable into the left large motor and into port B, the second port from the right. Tuck the spare cable in above the motors, away from the wheels.
+0 STEP
+0 // Plug another 25 cm cable into the right large motor and into port C, the third port from the right. Tuck its spare length in above the motors too.
+0 STEP
+0 // Lead the sensor cable up between the steering motor and the EV3. Plug it into port 1, the outer port on the right.
+0 STEP
+0 // Plug the third 25 cm cable into the steering motor. Lead it along the right edge of the EV3, beside screen and buttons, to port A. Port A is the outer port on the right.
+0 STEP
+0 // Turn the front wheels 12° to each side by hand. No tyre and no cable may touch anything. Set the wheels straight again.
+0 STEP
+0 // For a new battery, put a box under the frame and unplug all cables from the EV3. Take off all four uprights. Lift the EV3 straight up: the steering unit is loose now.

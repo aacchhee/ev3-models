@@ -1,0 +1,37 @@
+{
+ "name": "Three Arm",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [
+  {
+   "part": "95654",
+   "colour": 15,
+   "count": 1,
+   "name": [
+    "EV3 infrared sensor (45509)",
+    "EV3 infrarød sensor (45509)",
+    "инфракрасный датчик EV3 (45509)",
+    "EV3-Infrarotsensor (45509)"
+   ]
+  }
+ ],
+ "overview": [
+  "A long race car, about 27 cm between the axles. Each rear wheel has its own large motor. A medium motor steers both front wheels through three parallel arms. An infrared sensor at the rear receives the remote control.",
+  "En lang racerbil med omtrent 27 cm mellom akslene. Hvert bakhjul har sin egen store motor. En mellomstor motor styrer begge forhjulene med tre parallelle armer. En infrarød sensor bak tar imot signaler fra fjernkontrollen.",
+  "Длинная гоночная машина, между осями около 27 см. У каждого заднего колеса свой большой мотор. Средний мотор поворачивает оба передних колеса через три параллельных рычага. Инфракрасный датчик сзади принимает сигналы пульта.",
+  "Ein langer Rennwagen mit etwa 27 cm zwischen den Achsen. Jedes Hinterrad hat einen eigenen großen Motor. Ein mittlerer Motor lenkt beide Vorderräder über drei parallele Arme. Ein Infrarotsensor hinten empfängt die Fernsteuerung."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560. The EV3 Infrared Sensor 45509 and the Infrared Beacon 45508 are extra. Both are in the Home set 31313. The car drives without them too: then leave out steps 8 to 14 and the sensor cable in step 36.\nCables: 3 × 25 cm (motors), 1 × 50 cm (infrared sensor).\nLeft rear motor: port B. Right rear motor: port C. Steering motor: port A. Infrared sensor: port 1.\nFit the battery in the EV3 first. Later you must take all four uprights off to reach it. The rechargeable pack and the plain cover both fit.\nFront, left and right are as seen by a driver. The steering motor is at the front, the red hubs are at the rear. Count holes from the rear, unless the step says otherwise.\nPositive speed on B and C drives the car backwards. Use negative speed to drive forward.\nThe steering has no stops. Start with straight front wheels and steer at most 12° to each side.",
+  "Du trenger settene 45544 og 45560. EV3 infrarød sensor 45509 og infrarød fjernkontroll 45508 kommer i tillegg. Begge er med i Home-settet 31313. Bilen kjører også uten dem: hopp da over trinn 8 til 14 og sensorkabelen i trinn 36.\nKabler: 3 × 25 cm (motorer), 1 × 50 cm (infrarød sensor).\nVenstre bakmotor: port B. Høyre bakmotor: port C. Styremotor: port A. Infrarød sensor: port 1.\nSett batteriet i EV3-klossen først. Senere må du ta av alle fire stolpene for å nå det. Både det oppladbare batteriet og det vanlige dekselet passer.\nForan, venstre og høyre er slik en fører ser det. Styremotoren er foran, de røde navene er bak. Tell hull bakfra, hvis ikke trinnet sier noe annet.\nPositiv fart på B og C kjører bilen bakover. Bruk negativ fart for å kjøre fremover.\nStyringen har ingen stoppere. Start med rette forhjul og styr høyst 12° til hver side.",
+  "Нужны наборы 45544 и 45560. Дополнительно нужны инфракрасный датчик EV3 45509 и инфракрасный маяк 45508. Оба есть в домашнем наборе 31313. Машина ездит и без них: тогда пропустите шаги 8–14 и кабель датчика в шаге 36.\nКабели: 3 × 25 см (моторы), 1 × 50 см (инфракрасный датчик).\nЛевый задний мотор: порт B. Правый задний мотор: порт C. Рулевой мотор: порт A. Инфракрасный датчик: порт 1.\nСначала вставьте батарею в блок EV3. Позже для доступа к ней придётся снять все четыре стойки. Подходят и аккумулятор, и обычная крышка.\nПеред, лево и право указаны, как их видит водитель. Рулевой мотор спереди, красные ступицы сзади. Отверстия считайте сзади, если в шаге не сказано иначе.\nПоложительная скорость на B и C ведёт машину назад. Для движения вперёд задайте отрицательную скорость.\nУ руля нет упоров. Начинайте с прямых передних колёс и поворачивайте не больше чем на 12° в каждую сторону.",
+  "Du brauchst die Sets 45544 und 45560. Dazu kommen der EV3-Infrarotsensor 45509 und die Infrarot-Fernsteuerung 45508. Beide sind im Home-Set 31313. Das Auto fährt auch ohne sie: Lass dann die Schritte 8 bis 14 und das Sensorkabel in Schritt 36 weg.\nKabel: 3 × 25 cm (Motoren), 1 × 50 cm (Infrarotsensor).\nLinker Hinterradmotor: Anschluss B. Rechter Hinterradmotor: Anschluss C. Lenkmotor: Anschluss A. Infrarotsensor: Anschluss 1.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Später musst du dafür alle vier Pfosten abnehmen. Akku und normale Abdeckung passen beide.\nVorn, links und rechts gelten aus Sicht des Fahrers. Der Lenkmotor ist vorn, die roten Naben sind hinten. Zähle Löcher von hinten, wenn der Schritt nichts anderes sagt.\nPositive Geschwindigkeit an B und C fährt das Auto rückwärts. Nimm negative Geschwindigkeit, um vorwärts zu fahren.\nDie Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern und lenke höchstens 12° zu jeder Seite."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

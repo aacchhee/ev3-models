@@ -1,0 +1,25 @@
+{
+ "name": "Twin Deck",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "overview": [
+  "A car with three motors. Each rear wheel has its own large motor. A medium motor turns the whole front axle. The EV3 rides high above the two large motors.",
+  "En bil med tre motorer. Hvert bakhjul har sin egen store motor. En mellomstor motor dreier hele forakselen. EV3-klossen sitter høyt over de to store motorene.",
+  "Машина с тремя моторами. У каждого заднего колеса свой большой мотор. Средний мотор поворачивает всю переднюю ось. Блок EV3 стоит высоко над двумя большими моторами.",
+  "Ein Auto mit drei Motoren. Jedes Hinterrad hat einen eigenen großen Motor. Ein mittlerer Motor dreht die ganze Vorderachse. Der EV3-Stein sitzt hoch über den beiden großen Motoren."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560, no extra parts.\nCables: 3 × 25 cm (one for each motor).\nSteering motor: port A. Left motor: port B. Right motor: port C.\nFit the battery in the EV3 first. The rechargeable pack and the plain cover both fit.\nFront, left and right are as seen by a driver. The front is where the medium motor sits.\nPositive speed on B and C drives the car backwards. Use negative speed to drive forward.\nThe steering has no stops. Start with straight front wheels and steer at most 12° to each side.",
+  "Du trenger settene 45544 og 45560, ingen ekstra deler.\nKabler: 3 × 25 cm (én til hver motor).\nStyremotor: port A. Venstre motor: port B. Høyre motor: port C.\nSett batteriet i EV3-klossen først. Både det oppladbare batteriet og det vanlige dekselet passer.\nForan, venstre og høyre er slik en fører ser det. Foran er der den mellomstore motoren sitter.\nPositiv fart på B og C kjører bilen bakover. Bruk negativ fart for å kjøre fremover.\nStyringen har ingen stoppere. Start med rette forhjul og styr høyst 12° til hver side.",
+  "Нужны наборы 45544 и 45560, других деталей не требуется.\nКабели: 3 × 25 см (по одному на каждый мотор).\nРулевой мотор: порт A. Левый мотор: порт B. Правый мотор: порт C.\nСначала вставьте батарею в блок EV3. Подходят и аккумулятор, и обычная крышка.\nПеред, лево и право указаны, как их видит водитель. Перед там, где средний мотор.\nПоложительная скорость на B и C ведёт машину назад. Для движения вперёд задайте отрицательную скорость.\nУ руля нет упоров. Начинайте с прямых передних колёс и поворачивайте не больше чем на 12° в каждую сторону.",
+  "Du brauchst die Sets 45544 und 45560, keine weiteren Teile.\nKabel: 3 × 25 cm (eines für jeden Motor).\nLenkmotor: Anschluss A. Linker Motor: Anschluss B. Rechter Motor: Anschluss C.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Akku und normale Abdeckung passen beide.\nVorn, links und rechts gelten aus Sicht des Fahrers. Vorn ist dort, wo der mittlere Motor sitzt.\nPositive Geschwindigkeit an B und C fährt das Auto rückwärts. Nimm negative Geschwindigkeit, um vorwärts zu fahren.\nDie Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern und lenke höchstens 12° zu jeder Seite."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

@@ -3,5 +3,6 @@
   "api": [
     "driving-bas3"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/driving-bas3/model.ldr"
 }

@@ -1,0 +1,43 @@
+{
+ "name": "Sample Lab",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "2780",
+   "count": 6
+  },
+  {
+   "part": "32278",
+   "count": 6
+  },
+  {
+   "part": "32524",
+   "count": 1
+  },
+  {
+   "part": "64179",
+   "count": 2
+  }
+ ],
+ "overview": [
+  "A small bench for measuring soft things such as a sponge, a foam ball or a balloon. The motor arm presses on the sample from above. The button below tells when the sample is pressed. When the arm stands upright, the ultrasonic sensor looks straight down onto the sample. The clip on the right pinches the neck of a balloon.",
+  "En liten benk for å måle myke ting som en svamp, en skumball eller en ballong. Motorarmen trykker på prøven ovenfra. Knappen under sier fra når prøven blir trykket. Når armen står loddrett, ser ultralydsensoren rett ned på prøven. Klemmen til høyre klemmer sammen halsen på en ballong.",
+  "Маленький стенд для измерения мягких вещей: губки, поролонового мячика или воздушного шарика. Рычаг мотора давит на образец сверху. Кнопка внизу сообщает, что образец прижат. Когда рычаг стоит вертикально, ультразвуковой датчик смотрит прямо вниз на образец. Зажим справа сжимает горлышко шарика.",
+  "Ein kleiner Messtisch für weiche Dinge wie einen Schwamm, einen Schaumstoffball oder einen Luftballon. Der Motorarm drückt von oben auf die Probe. Der Knopf darunter meldet, wenn die Probe gedrückt wird. Wenn der Arm senkrecht steht, schaut der Ultraschallsensor gerade nach unten auf die Probe. Die Klemme rechts drückt den Hals eines Luftballons zu."
+ ],
+ "before_you_start": [
+  "Cables: 2 × 25 cm, large motor to port A and touch sensor to port 1. 1 × 50 cm, ultrasonic sensor to port 4.\nA positive speed on motor A lowers the arm, a negative speed raises it. First without a sample: hold the arm level by hand and start the program. Lower the arm with speed 5 until the button is pressed, and set the angle to 0. Raise it by 120°. It now stands upright. Never raise it by more than 140°.\nMeasuring with the arm: lay a sample up to 6 cm high on the button. Lower the arm until the button is pressed. Each degree less than the first time means about 1.7 mm of height.\nMeasuring with the ultrasonic sensor: the arm must stand upright, otherwise the sensor sees the arm. Without a sample it reads about 16 cm, above a balloon 6 cm high about 10 cm. Let air out with the clip and watch how the distance grows.\nThe rechargeable battery and the cover for six AA cells both fit. To change the battery, lift the EV3 off its four pins.",
+  "Kabler: 2 × 25 cm, stor motor til port A og trykksensor til port 1. 1 × 50 cm, ultralydsensor til port 4.\nPositiv fart på motor A senker armen, negativ fart løfter den. Først uten prøve: Hold armen vannrett for hånd og start programmet. Senk armen med fart 5 til knappen er trykket, og sett vinkelen til 0. Løft den 120°. Nå står den loddrett. Løft den aldri mer enn 140°.\nMåle med armen: Legg en prøve på opptil 6 cm på knappen. Senk armen til knappen er trykket. Hver grad mindre enn første gang betyr omtrent 1,7 mm høyde.\nMåle med ultralydsensoren: Armen må stå loddrett, ellers ser sensoren armen. Uten prøve viser den omtrent 16 cm, over en ballong på 6 cm omtrent 10 cm. Slipp ut luft med klemmen og se hvordan avstanden øker.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Løft EV3-klossen av de fire pinnene når du skal bytte batteri.",
+  "Кабели: 2 × 25 см, большой мотор в порт A и датчик касания в порт 1. 1 × 50 см, ультразвуковой датчик в порт 4.\nПоложительная скорость мотора A опускает рычаг, отрицательная поднимает. Сначала без образца: держите рычаг рукой горизонтально и запустите программу. Опускайте рычаг со скоростью 5, пока не нажмётся кнопка, и обнулите угол. Поднимите его на 120°. Теперь он стоит вертикально. Никогда не поднимайте его больше чем на 140°.\nИзмерение рычагом: положите на кнопку образец высотой до 6 см. Опускайте рычаг, пока не нажмётся кнопка. Каждый градус меньше, чем в первый раз, — это примерно 1,7 мм высоты.\nИзмерение ультразвуковым датчиком: рычаг должен стоять вертикально, иначе датчик видит рычаг. Без образца он показывает около 16 см, над шариком высотой 6 см — около 10 см. Выпускайте воздух зажимом и смотрите, как растёт расстояние.\nПодходят и аккумулятор, и крышка для шести батареек AA. Чтобы сменить батарею, снимите блок EV3 с четырёх штифтов.",
+  "Kabel: 2 × 25 cm, großer Motor an Anschluss A und Berührungssensor an Anschluss 1. 1 × 50 cm, Ultraschallsensor an Anschluss 4.\nEine positive Geschwindigkeit an Motor A senkt den Arm, eine negative hebt ihn. Zuerst ohne Probe: Halte den Arm von Hand waagerecht und starte das Programm. Senke den Arm mit Geschwindigkeit 5, bis der Knopf gedrückt ist, und setze den Winkel auf 0. Hebe ihn um 120°. Jetzt steht er senkrecht. Hebe ihn nie um mehr als 140°.\nMessen mit dem Arm: Lege eine bis zu 6 cm hohe Probe auf den Knopf. Senke den Arm, bis der Knopf gedrückt ist. Jedes Grad weniger als beim ersten Mal bedeutet etwa 1,7 mm Höhe.\nMessen mit dem Ultraschallsensor: Der Arm muss senkrecht stehen, sonst sieht der Sensor den Arm. Ohne Probe zeigt er etwa 16 cm, über einem 6 cm hohen Luftballon etwa 10 cm. Lass mit der Klemme Luft heraus und beobachte, wie der Abstand wächst.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Hebe den EV3 zum Batteriewechsel von den vier Stiften ab."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

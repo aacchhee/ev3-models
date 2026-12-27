@@ -1,0 +1,137 @@
+[
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      11,
+      12
+    ],
+    "reason": "The axle end of the blue pin sits in the hollow stop end of the red pin. WACK3M PDF page 6, printed step 5, inset substep 2, shows this joint. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      28,
+      136
+    ],
+    "reason": "The other end of the same 3L axle enters the hollow stop end of the first bay's red pin when the bay joins the centre on PDF page 61. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      69,
+      261
+    ],
+    "reason": "The long blue pin passes through the round eye of 87082, as the arrow on PDF page 64 shows. The flagged line is the part's own stem axis, which crosses this hollow eye."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      72,
+      93
+    ],
+    "reason": "The 8L mallet axle passes through the round eye of the first 87082, as the arrow on PDF page 30 shows. The flagged line is the part's own stem axis, which crosses this hollow eye."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      73,
+      93
+    ],
+    "reason": "The 8L mallet axle passes through the round eye of the second 87082, as the arrow on PDF page 30 shows. The flagged line is the part's own stem axis, which crosses this hollow eye."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      74,
+      93
+    ],
+    "reason": "The 8L mallet axle passes through the round eye of the third 87082, as the arrow on PDF page 30 shows. The flagged line is the part's own stem axis, which crosses this hollow eye."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      135,
+      136
+    ],
+    "reason": "The 3L axle sits in the hollow stop end of the red pin. PDF page 41, printed step 9, inset substep 2, shows this joint. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      170,
+      23
+    ],
+    "reason": "The 7L axle of the first bay enters the hollow stop end of the red pin in the double rail of PDF page 47 when the bay joins the centre on page 61. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      201,
+      202
+    ],
+    "reason": "The 3L axle sits in the hollow stop end of the red pin. PDF page 53, printed step 21, inset substep 2, shows this joint. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      204,
+      284
+    ],
+    "reason": "The 7L axle of the second bay enters the hollow stop end of the red pin in the double rail of PDF page 54 when the bay joins the centre on page 86. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      211,
+      214
+    ],
+    "reason": "The ball of 6628 snaps into the socket of the link 32293, as PDF page 56 shows. The flagged line is the pin's axis inside the socket."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      213,
+      214
+    ],
+    "reason": "The second ball of 6628 snaps into the other socket of the link 32293, as PDF page 56 shows. The flagged line is the pin's axis inside the socket."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      272,
+      273
+    ],
+    "reason": "The second bay repeats the joint of PDF page 6 on page 70. The axle end of the blue pin sits in the hollow stop end of the red pin. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      289,
+      202
+    ],
+    "reason": "The other end of the same 3L axle enters the hollow stop end of the second bay's red pin when the bay joins the centre on PDF page 86. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "wack3m/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      330,
+      333
+    ],
+    "reason": "The long blue pin passes through the round eye of 87082, as the arrow on PDF page 89 shows. The flagged line is the part's own stem axis, which crosses this hollow eye."
+  }
+]

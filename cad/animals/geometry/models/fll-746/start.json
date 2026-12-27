@@ -1,0 +1,35 @@
+{
+ "name": "Tidepool Crab",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32009",
+   "count": 4
+  },
+  {
+   "part": "3713",
+   "count": 1
+  }
+ ],
+ "overview": [
+  "The medium motor on port A moves the four outer legs. They lift the crab, carry it one step and set it down on its middle legs. The claws do not move.",
+  "Den mellomstore motoren på port A beveger de fire ytre beina. De løfter krabben, bærer den ett steg og setter den ned på de midterste beina. Klørne beveger seg ikke.",
+  "Средний мотор в порту A двигает четыре наружные ноги. Они поднимают краба, переносят его на шаг и ставят на средние ноги. Клешни неподвижны.",
+  "Der mittlere Motor an Anschluss A bewegt die vier äußeren Beine. Sie heben die Krabbe an, tragen sie einen Schritt weiter und setzen sie auf den mittleren Beinen ab. Die Scheren bewegen sich nicht."
+ ],
+ "before_you_start": [
+  "Cables: 1 × 25 cm (medium motor, port A).\nA positive speed walks towards ports 1 to 4, a negative speed the other way. The motor may turn as far as you like. Five turns make one step of about 15 mm. This is calculated, not measured. Start slowly and check that the cable stays clear of the legs.\nUse a flat, smooth floor. The legs lift the crab only about 6 mm.\nThe rechargeable battery and the cover for six AA cells both fit. No parts from other sets are needed.\nTo change the battery, pull out the eight red pins and lift the EV3 off with the claws.",
+  "Kabler: 1 × 25 cm (mellomstor motor, port A).\nMed positiv fart går krabben mot portene 1 til 4, med negativ fart den andre veien. Motoren kan dreie så langt du vil. Fem omdreininger gir ett steg på omtrent 15 mm. Dette er regnet ut, ikke målt. Start sakte og sjekk at kabelen ikke kommer borti beina.\nBruk et flatt og glatt gulv. Beina løfter krabben bare omtrent 6 mm.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Du trenger ingen deler fra andre sett.\nFor å bytte batteri trekker du ut de åtte røde pinnene og løfter EV3-klossen av sammen med klørne.",
+  "Кабели: 1 × 25 см (средний мотор, порт A).\nПри положительной скорости краб идёт к портам 1–4, при отрицательной в другую сторону. Мотор может вращаться сколько угодно. Пять оборотов дают один шаг около 15 мм. Это расчёт, а не измерение. Начните медленно и проверьте, что кабель не задевает ноги.\nНужен ровный гладкий пол. Ноги поднимают краба только примерно на 6 мм.\nПодходят и аккумулятор, и крышка для шести батареек AA. Детали из других наборов не нужны.\nЧтобы заменить батарею, вытяните восемь красных штифтов и снимите блок EV3 вместе с клешнями.",
+  "Kabel: 1 × 25 cm (mittlerer Motor, Anschluss A).\nBei positiver Geschwindigkeit läuft die Krabbe zu den Anschlüssen 1 bis 4, bei negativer in die andere Richtung. Der Motor darf beliebig weit drehen. Fünf Umdrehungen ergeben einen Schritt von etwa 15 mm. Das ist gerechnet, nicht gemessen. Starte langsam und prüfe, dass das Kabel die Beine nicht berührt.\nNimm einen ebenen, glatten Boden. Die Beine heben die Krabbe nur etwa 6 mm an.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Teile aus anderen Sets brauchst du nicht.\nZum Batteriewechsel ziehst du die acht roten Stifte heraus und hebst den EV3 mit den Scheren ab."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

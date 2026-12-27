@@ -1,0 +1,47 @@
+{
+ "name": "Twin-belt Collector",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32270",
+   "count": 2
+  },
+  {
+   "part": "32526",
+   "count": 2
+  },
+  {
+   "part": "3713",
+   "count": 14
+  },
+  {
+   "part": "3737",
+   "count": 1
+  },
+  {
+   "part": "64178",
+   "count": 3
+  }
+ ],
+ "overview": [
+  "Two upright belts pull a light box in from the floor and hold it. The gap between the belts is 46 mm. Use a cardboard box 47 to 48 mm wide, up to 50 mm high and up to 60 mm long.",
+  "To stående belter trekker en lett eske inn fra gulvet og holder den. Åpningen mellom beltene er 46 mm. Bruk en pappeske som er 47 til 48 mm bred, opptil 50 mm høy og opptil 60 mm lang.",
+  "Две вертикальные гусеницы втягивают лёгкую коробку с пола и держат её. Промежуток между гусеницами 46 мм. Возьмите картонную коробку шириной 47–48 мм, высотой до 50 мм и длиной до 60 мм.",
+  "Zwei aufrechte Ketten ziehen eine leichte Schachtel vom Boden herein und halten sie fest. Der Abstand zwischen den Ketten ist 46 mm. Nimm eine Pappschachtel mit 47 bis 48 mm Breite, bis 50 mm Höhe und bis 60 mm Länge."
+ ],
+ "before_you_start": [
+  "You need sets 45544 and 45560. Cables: 2 × 35 cm, left large motor to port B and right large motor to port C, seen from behind. 1 × 25 cm, medium motor to port D.\nA positive speed on motors B and C drives forward, belts first. A positive speed on motor D pulls the box in, a negative speed pushes it out. Half a turn moves the box 6 cm. Try it at low speed first. If the box is pushed out instead of in, swap the signs.\nStop the belts when the box reaches the two grey stop beams. Keep fingers, hair and cables away from the belts. The USB socket is at the front beside port D.\nThe rechargeable battery and the cover for six AA cells both fit. To change the battery, pull the whole rear bar straight back off the motors.",
+  "Du trenger settene 45544 og 45560. Kabler: 2 × 35 cm, venstre store motor til port B og høyre store motor til port C, sett bakfra. 1 × 25 cm, mellomstor motor til port D.\nPositiv fart på motor B og C kjører framover med beltene først. Positiv fart på motor D trekker esken inn, negativ fart skyver den ut. En halv omdreining flytter esken 6 cm. Prøv med lav fart først. Hvis esken skyves ut i stedet for inn, bytter du fortegn.\nStopp beltene når esken når de to grå stoppbjelkene. Hold fingre, hår og kabler unna beltene. USB-kontakten er foran ved siden av port D.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Når du skal bytte batteri, trekker du hele den bakre bjelken rett bakover av motorene.",
+  "Нужны наборы 45544 и 45560. Кабели: 2 × 35 см, левый большой мотор в порт B и правый большой мотор в порт C, если смотреть сзади. 1 × 25 см, средний мотор в порт D.\nПоложительная скорость моторов B и C — движение вперёд, гусеницами вперёд. Положительная скорость мотора D втягивает коробку, отрицательная выталкивает. Пол-оборота передвигают коробку на 6 см. Сначала попробуйте на малой скорости. Если коробка выталкивается, поменяйте знаки.\nОстановите гусеницы, когда коробка дойдёт до двух серых балок-упоров. Держите пальцы, волосы и кабели подальше от гусениц. Гнездо USB находится спереди рядом с портом D.\nПодходят и аккумулятор, и крышка для шести батареек AA. Чтобы сменить батарею, снимите всю заднюю балку с моторов прямо назад.",
+  "Du brauchst die Sets 45544 und 45560. Kabel: 2 × 35 cm, linker großer Motor an Anschluss B und rechter großer Motor an Anschluss C, von hinten gesehen. 1 × 25 cm, mittlerer Motor an Anschluss D.\nEine positive Geschwindigkeit an Motor B und C fährt vorwärts, Ketten voran. Eine positive Geschwindigkeit an Motor D zieht die Schachtel herein, eine negative schiebt sie hinaus. Eine halbe Umdrehung bewegt die Schachtel 6 cm. Probiere es zuerst mit wenig Tempo. Wenn die Schachtel hinausgeschoben wird, tausche die Vorzeichen.\nHalte die Ketten an, wenn die Schachtel die zwei grauen Anschlagbalken erreicht. Halte Finger, Haare und Kabel von den Ketten fern. Die USB-Buchse ist vorn neben Anschluss D.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Zum Batteriewechsel ziehst du den ganzen hinteren Balken gerade nach hinten von den Motoren."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

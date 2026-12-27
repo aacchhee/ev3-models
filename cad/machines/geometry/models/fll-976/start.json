@@ -1,0 +1,25 @@
+{
+ "name": "Short Reach",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "A large motor lifts a cup made of beams. Four arms move side by side, so the cup stays upright.",
+  "En stor motor løfter en kopp av bjelker. Fire armer beveger seg side om side, så koppen holder seg loddrett.",
+  "Большой мотор поднимает чашку из балок. Четыре рычага движутся параллельно, поэтому чашка остаётся вертикальной.",
+  "Ein großer Motor hebt einen Becher aus Balken. Vier Arme bewegen sich parallel, deshalb bleibt der Becher aufrecht."
+ ],
+ "before_you_start": [
+  "You need only set 45544. Cable: 1 × 25 cm, large motor to port A.\nThe load goes into the cup from the side, through the window between the beams. It may be up to 2 cm high and 2 cm wide and weigh at most 50 g. A small eraser is a good load. Never lift glass or hot drinks.\nStart with the cup on the table. A positive speed on motor A lifts the cup, a negative speed lowers it. The cup can rise by about 50° until the upper and lower arms touch. Limit the program to 45°.\nThe rechargeable battery and the cover for six AA cells both fit. To change a battery, unplug the cable and pull the EV3 off the two black pins beside the motor. Turn it over and pull off the grey foot. Now the cover opens.",
+  "Du trenger bare settet 45544. Kabel: 1 × 25 cm, stor motor til port A.\nLasten går inn i koppen fra siden, gjennom vinduet mellom bjelkene. Den kan være opptil 2 cm høy og 2 cm bred og veie høyst 50 g. Et lite viskelær er en god last. Løft aldri glass eller varm drikke.\nStart med koppen på bordet. Positiv fart på motor A løfter koppen, negativ fart senker den. Koppen kan løftes cirka 50° før de øvre og nedre armene berører hverandre. Begrens programmet til 45°.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Når du skal bytte batteri, tar du ut kabelen og drar EV3-klossen av de to svarte pinnene ved siden av motoren. Snu den opp ned og ta av den grå foten. Nå går lokket opp.",
+  "Нужен только набор 45544. Кабель: 1 × 25 см, большой мотор в порт A.\nГруз вставляют в чашку сбоку, через окно между балками. Он может быть до 2 см в высоту и 2 см в ширину и весить не больше 50 г. Хорошо подходит маленький ластик. Никогда не поднимайте стекло и горячие напитки.\nНачинайте, когда чашка стоит на столе. Положительная скорость мотора A поднимает чашку, отрицательная опускает. Её можно поднять примерно на 50°, потом верхние и нижние рычаги коснутся друг друга. Ограничьте подъём в программе до 45°.\nПодходят и аккумулятор, и крышка для шести батареек AA. Чтобы сменить батарею, отключите кабель и снимите блок EV3 с двух чёрных штифтов рядом с мотором. Переверните его и снимите серую опору. Теперь крышка открывается.",
+  "Du brauchst nur das Set 45544. Kabel: 1 × 25 cm, großer Motor an Anschluss A.\nDie Last kommt von der Seite in den Becher, durch das Fenster zwischen den Balken. Sie darf bis 2 cm hoch und 2 cm breit sein und höchstens 50 g wiegen. Ein kleiner Radiergummi ist eine gute Last. Hebe nie Glas oder heiße Getränke.\nStarte mit dem Becher auf dem Tisch. Eine positive Geschwindigkeit an Motor A hebt den Becher, eine negative senkt ihn. Er kann um etwa 50° steigen, dann berühren sich die oberen und unteren Arme. Begrenze das Programm auf 45°.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Zum Batteriewechsel ziehe das Kabel ab und den EV3 von den zwei schwarzen Stiften neben dem Motor. Drehe ihn um und ziehe den grauen Fuß ab. Jetzt geht der Deckel auf."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

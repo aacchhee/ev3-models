@@ -1,0 +1,47 @@
+{
+ "name": "Perimeter Chassis",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [
+  {
+   "part": "99948",
+   "colour": 494,
+   "count": 1,
+   "name": [
+    "steel ball",
+    "stålkule",
+    "стальной шар",
+    "Stahlkugel"
+   ]
+  }
+ ],
+ "from_expansion_set": [
+  {
+   "part": "6536",
+   "count": 2
+  },
+  {
+   "part": "92911",
+   "count": 1
+  }
+ ],
+ "overview": [
+  "A driving base with a frame around the wheels. The colour sensor looks down at the front. The free holes on top of the side beams take attachments. You also need a second steel ball 99948. The sets hold only one.",
+  "En kjørebase med en ramme rundt hjulene. Fargesensoren ser ned foran. De ledige hullene oppå sidebjelkene er til tilleggsutstyr. Du trenger også en stålkule 99948 til. Settene har bare én.",
+  "Ходовая база с рамой вокруг колёс. Датчик цвета спереди смотрит вниз. Свободные отверстия сверху боковых балок служат для навесных устройств. Ещё нужен второй стальной шар 99948. В наборах он только один.",
+  "Eine Fahrbasis mit einem Rahmen um die Räder. Der Farbsensor schaut vorn nach unten. Die freien Löcher oben in den Seitenbalken sind für Anbauten. Du brauchst außerdem eine zweite Stahlkugel 99948. In den Sets ist nur eine."
+ ],
+ "before_you_start": [
+  "You need two steel balls 99948. The sets hold only one. A second Core set 45544 has the other one.\nCables: 2 × 35 cm (motors), 1 × 50 cm (colour sensor).\nFit the battery before you put the EV3 on. The motors cover it later.\nYou can charge a battery pack in the finished robot.\nMotors, seen from behind: left on port B, right on port C.\nColour sensor: port 3.\nA positive speed drives forward, with the colour sensor in front.\nSpread the two white guides at the front. They can swing and must touch neither the sensor nor a tyre.\nStart slowly and slow down before you stop. By our calculation the robot can tip forwards in a hard stop.",
+  "Du trenger to stålkuler 99948. Settene har bare én. Den andre finnes i et Core-sett 45544 til.\nKabler: 2 × 35 cm (motorer), 1 × 50 cm (fargesensor).\nSett i batteriet før du setter på EV3. Motorene dekker det senere.\nEn batteripakke kan lades i den ferdige roboten.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nFargesensor: port 3.\nPositiv fart kjører forover, med fargesensoren først.\nSpre de to hvite føringene foran. De kan svinge og skal ikke være borti sensoren eller et dekk.\nStart sakte, og senk farten før du stopper. Etter vår beregning kan roboten tippe forover ved brå stopp.",
+  "Нужны два стальных шара 99948. В наборах он только один. Второй есть в ещё одном наборе Core 45544.\nКабели: 2 × 35 см (моторы), 1 × 50 см (датчик цвета).\nВставьте аккумулятор или батарейки до установки EV3. Позже отсек закроют моторы.\nАккумулятор можно заряжать в готовом роботе.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nДатчик цвета: порт 3.\nПри положительной скорости робот едет датчиком цвета вперёд.\nРазведите две белые направляющие спереди. Они могут поворачиваться и не должны касаться датчика и шин.\nТрогайтесь плавно и сбавляйте скорость перед остановкой. По нашему расчёту при резкой остановке робот может опрокинуться вперёд.",
+  "Du brauchst zwei Stahlkugeln 99948. In den Sets ist nur eine. Die andere steckt in einem zweiten Core-Set 45544.\nKabel: 2 × 35 cm (Motoren), 1 × 50 cm (Farbsensor).\nSetze den Akku oder die Batterien ein, bevor du den EV3 aufsetzt. Später verdecken die Motoren das Fach.\nEin Akku lässt sich im fertigen Roboter laden.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nFarbsensor: Anschluss 3.\nBei positiver Geschwindigkeit fährt der Roboter vorwärts, der Farbsensor voran.\nSpreize die zwei weißen Führungen vorn. Sie können schwenken und dürfen weder den Sensor noch einen Reifen berühren.\nFahre langsam an und bremse vor dem Halt ab. Nach unserer Berechnung kann der Roboter bei einem harten Halt nach vorn kippen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Twin-track Sled",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "11954",
+   "count": 1
+  },
+  {
+   "part": "14149",
+   "count": 26
+  },
+  {
+   "part": "3713",
+   "count": 8
+  }
+ ],
+ "overview": [
+  "A sled on two tracks. Each track has 26 links and 13 grip pads, and its own motor drives it directly.",
+  "En slede på to belter. Hvert belte har 26 ledd og 13 gripeputer og drives direkte av sin egen motor.",
+  "Сани на двух гусеницах. В каждой гусенице 26 звеньев и 13 накладок для сцепления, её напрямую вращает свой мотор.",
+  "Ein Schlitten auf zwei Ketten. Jede Kette hat 26 Glieder und 13 Haftpolster und wird direkt von einem eigenen Motor angetrieben."
+ ],
+ "before_you_start": [
+  "The 26 red grip pads 14149, the curved black panel 11954 and 8 of the grey bushes come from the Expansion set 45560.\nCables: 2 × 35 cm (motors).\nYou can change the battery or charge a battery pack in the finished sled.\nMotors, seen from behind: left on port B, right on port C.\nA positive speed drives towards the rear. Use a negative speed on B and C to drive with the black panel in front.\nLet the sled stop before it changes direction. Otherwise it can tip.\nLift it with both hands under the motors.\nBegin with a low speed. Pull lightly on the EV3 before each run. It must sit firmly.",
+  "De 26 røde gripeputene 14149, det buede svarte panelet 11954 og 8 av de grå bøssingene kommer fra Expansion-settet 45560.\nKabler: 2 × 35 cm (motorer).\nDu kan bytte batteri eller lade en batteripakke i den ferdige sleden.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nPositiv fart kjører bakover. Bruk negativ fart på B og C for å kjøre med det svarte panelet først.\nLa sleden stoppe før den skifter retning. Ellers kan den tippe.\nLøft den med begge hender under motorene.\nBegynn med lav fart. Dra lett i EV3 før hver kjøring. Den skal sitte godt.",
+  "Из набора Expansion 45560 нужны 26 красных накладок 14149, изогнутая чёрная панель 11954 и 8 серых втулок.\nКабели: 2 × 35 см (моторы).\nВ готовых санях можно заменить батарейки или зарядить аккумулятор.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nПри положительной скорости сани едут назад. Чтобы ехать чёрной панелью вперёд, задайте для B и C отрицательную скорость.\nПеред сменой направления сани должны остановиться. Иначе они могут опрокинуться.\nПоднимайте их двумя руками под моторы.\nНачинайте с малой скорости. Перед каждым запуском слегка потяните за EV3. Он должен сидеть прочно.",
+  "Die 26 roten Haftpolster 14149, die gebogene schwarze Verkleidung 11954 und 8 der grauen Buchsen kommen aus dem Expansion-Set 45560.\nKabel: 2 × 35 cm (Motoren).\nIm fertigen Schlitten kannst du die Batterien wechseln oder einen Akku laden.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nBei positiver Geschwindigkeit fährt der Schlitten nach hinten. Nimm für B und C eine negative Geschwindigkeit, um mit der schwarzen Verkleidung voran zu fahren.\nLass den Schlitten anhalten, bevor er die Richtung wechselt. Sonst kann er kippen.\nHebe ihn mit beiden Händen unter den Motoren an.\nBeginne mit niedriger Geschwindigkeit. Ziehe vor jeder Fahrt leicht am EV3. Er muss fest sitzen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

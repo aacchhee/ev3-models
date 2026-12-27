@@ -3,5 +3,6 @@
   "api": [
     "wack3m"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/bonus/geometry/models/wack3m/model.ldr"
 }

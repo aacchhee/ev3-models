@@ -2,6 +2,10 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/wytch3/model.ldr)
+
+[Build notes](../../cad/classroom/geometry/models/wytch3/BUILD.md)
+
 Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf)
 
 [Python profiles](profile.json) · `wytch3`

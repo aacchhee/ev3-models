@@ -1,0 +1,39 @@
+# Twin Trail
+
+Work in progress
+
+[LDraw model](../../cad/chassis/geometry/models/fll-642/model.ldr)
+
+[Build notes](../../cad/chassis/geometry/models/fll-642/BUILD.md)
+
+[Step descriptions and parts](guide/model.json)
+
+![Model](guide/cover.webp)
+
+[Step 1](guide/1.webp)
+[Step 2](guide/2.webp)
+[Step 3](guide/3.webp)
+[Step 4](guide/4.webp)
+[Step 5](guide/5.webp)
+[Step 6](guide/6.webp)
+[Step 7](guide/7.webp)
+[Step 8](guide/8.webp)
+[Step 9](guide/9.webp)
+[Step 10](guide/10.webp)
+[Step 11](guide/11.webp)
+[Step 12](guide/12.webp)
+[Step 13](guide/13.webp)
+[Step 14](guide/14.webp)
+[Step 15](guide/15.webp)
+[Step 16](guide/16.webp)
+[Step 17](guide/17.webp)
+[Step 18](guide/18.webp)
+[Step 19](guide/19.webp)
+[Step 20](guide/20.webp)
+[Step 21](guide/21.webp)
+[Step 22](guide/22.webp)
+[Step 23](guide/23.webp)
+[Step 24](guide/24.webp)
+[Step 25](guide/25.webp)
+[Step 26](guide/26.webp)
+[Step 27](guide/27.webp)

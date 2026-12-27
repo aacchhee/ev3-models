@@ -1,0 +1,131 @@
+0 Long Frame
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 // Model inspired by Fllcasts. See credits.json.
+0 // Lay the large motor on the table. The red hub is at the rear and the cable socket points to the front. Push a 7L axle through the red hub until both ends stick out two hole lengths.
+1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 71 0 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+0 STEP
+0 // Slide the 20-tooth gear onto the right end of the axle and a grey bush onto the left end. Push both up to the motor. One hole length stays free at each end.
+1 0 40 0 0 0 0 1 0 1 0 -1 0 0 32269.dat
+1 71 -40 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // The foot of the motor has three holes on each side. Push long blue pins, short end first, into the first and last hole. Press a black 3L beam onto each pair of pins, up to the motor.
+1 1 -40 0 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 0 180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 40 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 0 180 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -40 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 40 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Press a white 15L beam onto the left side. Counted from the rear, the motor axle runs through hole 4 and the blue pins go into holes 11 and 13.
+1 15 -60 0 80 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Prepare the rear axle on the table. Slide the 12-tooth gear onto the right side of a 12L axle and a grey bush onto the left side. Three and a half hole lengths stay free outside each of them.
+1 0 0 0 -40 1 0 0 0 0.965925826 -0.258819045 0 0.258819045 0.965925826 3708.dat
+1 0 40 0 -40 0 0 1 0.258819045 0.965925826 0 -0.965925826 0.258819045 0 32270.dat
+1 71 -40 0 -40 0 0 -1 -0.258819045 0.965925826 0 0.965925826 0.258819045 0 3713.dat
+0 STEP
+0 // Slide the axle from the right, bush end first, through hole 2 of the white beam. The bush touches the beam. Turn the axle until the teeth of the two gears mesh.
+0 STEP
+0 // Press the other white 15L beam onto the right side. Counted from the rear, holes 2 and 4 take the axles, holes 11 and 13 the blue pins. Turn the rear axle by hand: it turns stiffly with the motor, but must not catch.
+1 15 60 0 80 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Build two joints on the table, both alike. Push two black pins into the last two holes of a grey 5L beam. Press a second grey 5L beam onto these pins with its first two holes.
+1 71 -80 0 220 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 80 0 220 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 -70 0 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -60 0 280 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 60 0 280 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // Push two black pins into the last two holes of each second beam, on the same side as the first beam. Half of each pin sticks out.
+1 0 -70 0 300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Push black pins from the outside into the two front holes of each white beam. Press one joint onto each side from the outside. The pins go into holes 2 and 3 of its outer beam, counted from the rear.
+1 0 -70 0 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Lay a 5 × 7 frame on the table. Push two black pins from the outside into each short side, next to the middle hole. Press a white 15L beam onto the two left pins with holes 8 and 10, counted from the rear.
+1 71 0 0 440 0 0 1 0 1 0 -1 0 0 64179.dat
+1 0 -70 0 420 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 460 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 420 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 460 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -80 0 420 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Hold the frame flat in front of the motor, the longer end of the beam towards the motor. Press the white beam from the left onto the two free pins. They go into holes 2 and 3, counted from the rear.
+0 STEP
+0 // Press the other white 15L beam onto the four pins on the right. Holes 2 and 3 go onto the grey beam, holes 8 and 10 onto the frame.
+1 15 80 0 420 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Push a black pin from the outside into hole 6 of each front white beam, counted from the rear. Push long blue pins from the outside, short end first, into holes 14 and 15.
+1 0 -90 0 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 0 540 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 0 560 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 0 540 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 0 560 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Take the EV3 with the battery fitted. Each long side has two upright rows of three holes. Push black pins into the top and bottom hole of every row.
+1 15 0 -120 460 -1 0 0 0 1 0 0 0 -1 95646.dat
+1 0 -90 -120 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -80 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -80 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 540 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 540 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Turn the EV3: screen up, ports A–D to the rear. Press two grey 7L beams upright onto the pins on the left side. Use holes 1 and 3, counted from the top.
+1 71 -100 -60 380 0 -1 0 0 0 1 -1 0 0 32524.dat
+1 71 -100 -60 540 0 -1 0 0 0 1 -1 0 0 32524.dat
+0 STEP
+0 // Plug a 25 cm cable into the motor along the green line. There is little room later. Lay its free end up over the motor.
+0 STEP
+0 // Move the EV3 in from the left, ports A–D to the motor. Press the rear grey beam with its lowest hole onto the black pin, the front one onto the rear one of the two blue pins. Hold the EV3 until step 19 is done.
+0 STEP
+0 // Press the other two grey 7L beams onto the right side. Holes 1 and 3 from the top go onto the EV3. Hole 7 goes onto the black pin at the rear, and onto the rear one of the two blue pins at the front.
+1 71 100 -60 380 0 -1 0 0 0 1 -1 0 0 32524.dat
+1 71 100 -60 540 0 -1 0 0 0 1 -1 0 0 32524.dat
+0 STEP
+0 // Press a white L beam onto each foremost blue pin with the end hole of its long arm. The long arm points forward. The short arm is in front and points down.
+1 15 -100 0 560 0 -1 0 1 0 0 0 0 1 32526.dat
+1 15 100 0 560 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Push a black pin from the outside into the middle hole of each long arm. Press a grey 5L beam onto the two blue pins with holes 2 and 3, and onto the black pin with hole 5. The white arm must not swing.
+1 0 -110 0 600 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 600 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -120 0 560 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 120 0 560 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // Push a tan axle pin, round end first, into the lowest hole of each white L. Slide on a narrow grey pulley and lock it with a yellow half bush. Both rollers must turn freely: if one rubs, pull it out a little.
+1 19 -110 40 640 -1 0 0 0 1 0 0 0 -1 3749.dat
+1 19 110 40 640 1 0 0 0 1 0 0 0 1 3749.dat
+1 72 -115 40 640 0 0 -1 0 1 0 1 0 0 4185b.dat
+1 72 115 40 640 0 0 1 0 1 0 -1 0 0 4185b.dat
+1 14 -125 40 640 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 125 40 640 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Slide a grey bush onto each end of the rear axle, up to the white beam. Slide on both large wheels, deep side out, up to the bush. Pull each wheel gently: it must sit firmly.
+1 71 -80 0 -40 0 0 -1 -0.258819045 0.965925826 0 0.965925826 0.258819045 0 3713.dat
+1 71 80 0 -40 0 0 1 0.258819045 0.965925826 0 -0.965925826 0.258819045 0 3713.dat
+1 71 -110 0 -40 0 0 -1 -0.258819045 0.965925826 0 0.965925826 0.258819045 0 56908.dat
+1 0 -110 0 -40 0 0 -1 -0.258819045 0.965925826 0 0.965925826 0.258819045 0 41897.dat
+1 71 110 0 -40 0 0 1 0.258819045 0.965925826 0 -0.965925826 0.258819045 0 56908.dat
+1 0 110 0 -40 0 0 1 0.258819045 0.965925826 0 -0.965925826 0.258819045 0 41897.dat
+0 STEP
+0 // Plug the free end of the cable into port B. From behind it is the second port from the right. Lay the spare cable as one flat loop on top of the motor, without sharp bends and well away from the gears.
+0 STEP
+0 // Set the car on its wheels and press gently on the edge of the EV3, first down, then sideways. If the white beams sag, push all pins fully in. Turn a rear wheel by hand: the motor must turn with it.
+0 STEP
+0 // To change the battery, put a box under the frame and unplug the cable from port B. On the left, take off the front grey 5L beam first, then both grey 7L beams. Pull the EV3 out to the left.

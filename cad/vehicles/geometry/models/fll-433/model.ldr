@@ -1,0 +1,247 @@
+0 Twin-track Sled
+0 Name: model.ldr
+0 Author: Brick Studio
+0 Our own design. Model inspired by Fllcasts.
+0 // You need the sets 45544 and 45560. Left and right are as you see them from behind. Lay two large motors side by side, hubs at the rear, cable sockets facing you at the front.
+1 15 -60 100 360 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 60 100 360 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Push two black pins into the outer holes of each upper and lower front tab.
+1 0 -40 0 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 80 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 0 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 80 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 0 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 80 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 0 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 80 150 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press a grey 11L beam across the upper row and another across the lower row. Use holes 2 and 4 from both ends. Both motor sockets stay open between the beams.
+1 71 0 0 140 0 0 1 1 0 0 0 1 0 32525.dat
+1 71 0 80 140 0 0 1 1 0 0 0 1 0 32525.dat
+0 STEP
+0 // On the small raised tab near each hub, push in two pins facing out. A black pin goes into the first hole from the socket end. A blue axle pin goes into the second hole, cross end in the motor.
+1 0 -70 40 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -70 40 300 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 70 40 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 70 40 300 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Push a red 2×4 angle over the two pins on each tab, with its long arm rising from the first pin.
+1 4 -80 -20 280 0 1 0 0 0 1 1 0 0 32140.dat
+1 4 80 -20 280 0 1 0 0 0 1 1 0 0 32140.dat
+0 STEP
+0 // On each side, use the outer motor row below the socket. Push the cross end of a blue axle pin into the middle hole. Push a black pin into the rear hole.
+1 1 -90 100 200 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -90 100 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 90 100 200 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 90 100 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam onto each pair of pins with holes 6 and 7 from the front. The next-to-last hole of the beam lines up with the red hub.
+1 15 -100 100 240 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 100 100 240 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Press a blue axle pin into the free top hole of each red angle, cross end in the angle, round end out.
+1 1 -90 -20 280 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 90 -20 280 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Fit the battery in the EV3 now. You can still change it later. Stand the EV3 on its long edge with the screen facing back. Ports 1–4 are on the left and ports A–D on the right.
+1 15 0 -120 360 0 0 -1 1 0 0 0 -1 0 95646.dat
+0 STEP
+0 // The side of the EV3 that faces down has two rows of three holes, running from the screen side to the battery side. Press the two upper pins of a grey four-pin block into the outer holes of each row. Leave the lower pins free.
+1 71 -80 -20 340 1 0 0 0 0 -1 0 1 0 48989.dat
+1 71 80 -20 340 1 0 0 0 0 -1 0 1 0 48989.dat
+0 STEP
+0 // Push two black pins from outside into the side holes of each grey block. Their free ends point outwards.
+1 0 -90 -20 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -20 360 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -20 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -20 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Set the EV3 above the motor pair. On each side press a white 15L beam onto the pins with holes 8, 10 and 12 from the front. The EV3 can still tip, so hold it until step 14.
+1 15 -100 -20 280 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 100 -20 280 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Keep holding the EV3 and count all holes from the front. Push black pins from outside into holes 3 and 7 of each upper white beam. Push the short ends of blue 3L pins into holes 5 and 9 of each lower white beam.
+1 0 -110 -20 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -120 100 180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -110 -20 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -120 100 260 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 110 -20 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 120 100 180 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 110 -20 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 120 100 260 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Press a grey 5×7 frame onto the four pins on each side, long edges vertical. Press a grey 13L beam onto the exposed blue ends, using holes 4 and 8 from the front. The rear axle will pass through hole 13.
+1 71 -120 40 220 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 -140 100 240 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 120 40 220 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 140 100 240 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // Press four black pins into the free holes 3, 5, 7 and 9 of the upper 11L beam. Press the curved black panel onto them. Its two groups of three holes stay above the beam. The motor sockets stay free below it.
+1 0 -60 0 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 0 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 20 0 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 60 0 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 0 120 0 0 -1 0 1 0 1 0 0 11954.dat
+0 STEP
+0 // Push a black pin into each end hole of the two groups of three. Press a red 3L beam onto each pair. Leave the middle holes empty.
+1 0 -40 -40 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 -40 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 -60 -40 80 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 40 -40 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 -40 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 60 -40 80 0 0 1 1 0 0 0 1 0 32523.dat
+0 STEP
+0 // The top of the EV3 has two rows of three holes that run from front to back. Push black pins into the end holes of both rows. Press a grey 7L beam onto each pair of pins with holes 4 and 6 from the front.
+1 0 -80 -210 320 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -80 -210 360 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -80 -220 320 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 80 -210 320 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 80 -210 360 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 80 -220 320 1 0 0 0 1 0 0 0 1 32524.dat
+0 STEP
+0 // Lay two grey 11L beams across the first two holes of the 7L beams. Push red stop pins down through their second holes from both ends. This is a cable holder, not a handle. Always lift the robot with both hands under the motors.
+1 71 0 -240 260 0 0 1 0 1 0 -1 0 0 32525.dat
+1 4 -80 -240 260 0 1 0 1 0 0 0 0 -1 32054.dat
+1 4 80 -240 260 0 1 0 1 0 0 0 0 -1 32054.dat
+1 71 0 -240 280 0 0 1 0 1 0 -1 0 0 32525.dat
+1 4 -80 -240 280 0 1 0 1 0 0 0 0 -1 32054.dat
+1 4 80 -240 280 0 1 0 1 0 0 0 0 -1 32054.dat
+0 STEP
+0 // The left motor, seen from behind, goes to port B. Use a 35 cm cable and lay it over the two grey 11L beams. The picture shows the robot from the front, so this motor is on the right.
+0 STEP
+0 // The right motor goes to port C with the second 35 cm cable. Wind the spare length of both cables around the two grey beams, between the red pins. The cables must stay well above the tracks.
+0 STEP
+0 // On each side, hold a grey bush between the white and the grey lower beam, at the first hole of the grey beam. Push a grey 9L axle through all three. Push a second bush onto the inner end until it is flush.
+1 71 -160 100 120 1 0 0 0 1 0 0 0 1 60485.dat
+1 71 -80 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -120 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 160 100 120 1 0 0 0 1 0 0 0 1 60485.dat
+1 71 80 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 120 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // On each side, hold a grey bush between the lower beams at hole 13 of the grey beam. Push a black 10L axle through all three, then two studs deep into the motor hub. Turn the hub by hand to line up the cross holes.
+1 0 -150 100 360 1 0 0 0 1 0 0 0 1 3737.dat
+1 71 -120 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 150 100 360 1 0 0 0 1 0 0 0 1 3737.dat
+1 71 120 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Push one grey bush, one black sprocket and one more grey bush onto each of the four axles that stick out. Line up the front and rear sprocket on each side before you go on.
+1 71 -160 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -180 100 120 0 0 1 0 1 0 -1 0 0 57519.dat
+1 71 -200 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -160 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -180 100 360 0 0 1 0 1 0 -1 0 0 57519.dat
+1 71 -200 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 160 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 180 100 120 0 0 1 0 1 0 -1 0 0 57519.dat
+1 71 200 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 160 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 180 100 360 0 0 1 0 1 0 -1 0 0 57519.dat
+1 71 200 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Push one more grey 13L beam onto each pair of axles through holes 1 and 13. Add a grey bush at every end. Turn the four sprockets by hand. They must not rub on the beams.
+1 71 -220 100 240 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 -240 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -240 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 220 100 240 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 240 100 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 240 100 360 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Left track. Clip 13 black links into an open strip.
+1 0 180 148.54102 120 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 150 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 180 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 210 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 240 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 270 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 300 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 330 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 180 148.54102 360 1 0 0 0 -0.951057 0.309017 0 -0.309017 -0.951057 57518.dat
+1 0 180 139.27051 388.531695 1 0 0 0 -0.587785 0.809017 0 -0.809017 -0.587785 57518.dat
+1 0 180 115 406.165253 1 0 0 0 0 1 0 -1 0 57518.dat
+1 0 180 85 406.165253 1 0 0 0 0.587785 0.809017 0 -0.809017 0.587785 57518.dat
+1 0 180 60.72949 388.531695 1 0 0 0 0.951057 0.309017 0 -0.309017 0.951057 57518.dat
+0 STEP
+0 // Press red pads onto links 1, 3, 5, 7, 9, 11 and 13.
+1 4 180 162.54102 137 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 4 180 162.54102 197 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 4 180 162.54102 257 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 4 180 162.54102 317 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 4 180 156.602522 380.494199 1 0 0 0 -0.951057 0.309017 0 -0.309017 -0.951057 14149.dat
+1 4 180 98 420.165253 1 0 0 0 0 1 0 -1 0 14149.dat
+1 4 180 42.16141 376.689973 1 0 0 0 0.951057 0.309017 0 -0.309017 0.951057 14149.dat
+0 STEP
+0 // Lay link 1 under the front sprocket, pads down. Eight links run along the floor and five wrap up around the rear sprocket.
+0 STEP
+0 // Clip 13 more links to the end at the rear sprocket. Lead the strip forward over the top and down around the front sprocket. Close the last clip under it.
+1 0 180 51.45898 360 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 330 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 300 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 270 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 240 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 210 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 180 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 150 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 180 51.45898 120 1 0 0 0 0.951057 -0.309017 0 0.309017 0.951057 57518.dat
+1 0 180 60.72949 91.468305 1 0 0 0 0.587785 -0.809017 0 0.809017 0.587785 57518.dat
+1 0 180 85 73.834747 1 0 0 0 0 -1 0 1 0 57518.dat
+1 0 180 115 73.834747 1 0 0 0 -0.587785 -0.809017 0 0.809017 -0.587785 57518.dat
+1 0 180 139.27051 91.468305 1 0 0 0 -0.951057 -0.309017 0 0.309017 -0.951057 57518.dat
+0 STEP
+0 // Press red pads onto links 15, 17, 19, 21, 23 and 25.
+1 4 180 37.45898 313 1 0 0 0 1 0 0 0 1 14149.dat
+1 4 180 37.45898 253 1 0 0 0 1 0 0 0 1 14149.dat
+1 4 180 37.45898 193 1 0 0 0 1 0 0 0 1 14149.dat
+1 4 180 37.45898 133 1 0 0 0 1 0 0 0 1 14149.dat
+1 4 180 66.253786 70.149717 1 0 0 0 0.587785 -0.809017 0 0.809017 0.587785 14149.dat
+1 4 180 136.982282 72.500858 1 0 0 0 -0.587785 -0.809017 0 0.809017 -0.587785 14149.dat
+0 STEP
+0 // The track has no spare slack. If the clip does not close, do not force it. Check first that every clip is shut and every tooth sits between two links. If it is still too tight, add one more link to each track.
+0 STEP
+0 // Right track. Build the same 13-link strip with seven red pads.
+1 0 -180 148.54102 120 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 4 -180 162.54102 137 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 0 -180 148.54102 150 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 -180 148.54102 180 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 4 -180 162.54102 197 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 0 -180 148.54102 210 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 -180 148.54102 240 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 4 -180 162.54102 257 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 0 -180 148.54102 270 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 -180 148.54102 300 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 4 -180 162.54102 317 1 0 0 0 -1 0 0 0 -1 14149.dat
+1 0 -180 148.54102 330 1 0 0 0 -1 0 0 0 -1 57518.dat
+1 0 -180 148.54102 360 1 0 0 0 -0.951057 0.309017 0 -0.309017 -0.951057 57518.dat
+1 4 -180 156.602522 380.494199 1 0 0 0 -0.951057 0.309017 0 -0.309017 -0.951057 14149.dat
+1 0 -180 139.27051 388.531695 1 0 0 0 -0.587785 0.809017 0 -0.809017 -0.587785 57518.dat
+1 0 -180 115 406.165253 1 0 0 0 0 1 0 -1 0 57518.dat
+1 4 -180 98 420.165253 1 0 0 0 0 1 0 -1 0 14149.dat
+1 0 -180 85 406.165253 1 0 0 0 0.587785 0.809017 0 -0.809017 0.587785 57518.dat
+1 0 -180 60.72949 388.531695 1 0 0 0 0.951057 0.309017 0 -0.309017 0.951057 57518.dat
+1 4 -180 42.16141 376.689973 1 0 0 0 0.951057 0.309017 0 -0.309017 0.951057 14149.dat
+0 STEP
+0 // Lay link 1 of the right track under the front sprocket, pads down. Wrap the other end up around the rear sprocket.
+0 STEP
+0 // Close the right track with 13 more links and six pads, as on the left.
+1 0 -180 51.45898 360 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 -180 51.45898 330 1 0 0 0 1 0 0 0 1 57518.dat
+1 4 -180 37.45898 313 1 0 0 0 1 0 0 0 1 14149.dat
+1 0 -180 51.45898 300 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 -180 51.45898 270 1 0 0 0 1 0 0 0 1 57518.dat
+1 4 -180 37.45898 253 1 0 0 0 1 0 0 0 1 14149.dat
+1 0 -180 51.45898 240 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 -180 51.45898 210 1 0 0 0 1 0 0 0 1 57518.dat
+1 4 -180 37.45898 193 1 0 0 0 1 0 0 0 1 14149.dat
+1 0 -180 51.45898 180 1 0 0 0 1 0 0 0 1 57518.dat
+1 0 -180 51.45898 150 1 0 0 0 1 0 0 0 1 57518.dat
+1 4 -180 37.45898 133 1 0 0 0 1 0 0 0 1 14149.dat
+1 0 -180 51.45898 120 1 0 0 0 0.951057 -0.309017 0 0.309017 0.951057 57518.dat
+1 0 -180 60.72949 91.468305 1 0 0 0 0.587785 -0.809017 0 0.809017 0.587785 57518.dat
+1 4 -180 66.253786 70.149717 1 0 0 0 0.587785 -0.809017 0 0.809017 0.587785 14149.dat
+1 0 -180 85 73.834747 1 0 0 0 0 -1 0 1 0 57518.dat
+1 0 -180 115 73.834747 1 0 0 0 -0.587785 -0.809017 0 0.809017 -0.587785 57518.dat
+1 4 -180 136.982282 72.500858 1 0 0 0 -0.587785 -0.809017 0 0.809017 -0.587785 14149.dat
+1 0 -180 139.27051 91.468305 1 0 0 0 -0.951057 -0.309017 0 0.309017 -0.951057 57518.dat
+0 STEP
+0 // Hold the robot up by its motors and turn each sprocket slowly by hand. Both tracks must run freely, and no cable may touch them. The gap between the upper track and the grey frames is less than 1 mm.

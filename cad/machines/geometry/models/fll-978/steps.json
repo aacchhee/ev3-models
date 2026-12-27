@@ -1,0 +1,391 @@
+[
+  {
+    "text": [
+      "Take two grey 5L beams. Push a black pin from above into both end holes of each beam.",
+      "Ta to grå 5L-bjelker. Skyv en svart pinne ovenfra inn i begge endehullene i hver bjelke.",
+      "Возьмите две серые балки 5L. Сверху вставьте по чёрному штифту в оба крайних отверстия каждой балки.",
+      "Nimm zwei graue 5L-Balken. Stecke von oben je einen schwarzen Stift in beide Endlöcher jedes Balkens."
+    ],
+    "eye": [
+      1,
+      -0.5,
+      -0.6
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 1,
+    "last": 6
+  },
+  {
+    "text": [
+      "Stand two grey 5 × 11 frames on the pins with the long side down. Use the second hole from each end of the lower edge.",
+      "Sett to grå 5 × 11-rammer på pinnene med langsiden ned. Bruk det andre hullet fra hver ende i den nederste kanten.",
+      "Поставьте на штифты длинной стороной вниз две серые рамки 5 × 11. Используйте второе отверстие от каждого конца нижнего края.",
+      "Stelle zwei graue 5 × 11-Rahmen mit der langen Seite nach unten auf die Stifte. Nimm an der unteren Kante das zweite Loch von jedem Ende."
+    ],
+    "eye": [
+      1,
+      -0.5,
+      -0.6
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 7,
+    "last": 8
+  },
+  {
+    "text": [
+      "Put the battery into the EV3 and turn it upside down. Push a black pin into the outermost hole at each of the four corners.",
+      "Sett batteriet i EV3-klossen og snu den opp ned. Skyv en svart pinne inn i det ytterste hullet i hvert av de fire hjørnene.",
+      "Вставьте батарею в блок EV3 и переверните его. В крайнее отверстие у каждого из четырёх углов вставьте чёрный штифт.",
+      "Setze die Batterien oder den Akku in den EV3 und drehe ihn um. Stecke in das äußerste Loch an jeder der vier Ecken einen schwarzen Stift."
+    ],
+    "eye": [
+      0.5,
+      1,
+      -0.7
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 9,
+    "last": 13
+  },
+  {
+    "text": [
+      "Press a white 15L beam across the two pins near ports 1–4 and another one near ports A–D. Use holes 1 and 7. The long ends point to the side with the USB socket.",
+      "Trykk en hvit 15L-bjelke på tvers over de to pinnene ved port 1–4 og en til ved port A–D. Bruk hull 1 og 7. De lange endene peker mot siden med USB-kontakten.",
+      "Наденьте поперёк на два штифта возле портов 1–4 белую балку 15L и ещё одну возле портов A–D. Используйте отверстия 1 и 7. Длинные концы смотрят в сторону разъёма USB.",
+      "Drücke einen weißen 15L-Balken quer auf die zwei Stifte bei den Anschlüssen 1–4 und einen zweiten bei den Anschlüssen A–D. Nimm Loch 1 und 7. Die langen Enden zeigen zur Seite mit der USB-Buchse."
+    ],
+    "eye": [
+      -0.5,
+      1,
+      -0.7
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 14,
+    "last": 15
+  },
+  {
+    "text": [
+      "From now on, left and right are seen from the front. Look at the right frame from the right. Push black pins into the first and the last of its four top holes.",
+      "Fra nå av er venstre og høyre sett forfra. Se på den høyre rammen fra høyre. Skyv svarte pinner inn i det første og det siste av de fire øverste hullene.",
+      "Дальше лево и право — если смотреть спереди. Посмотрите на правую рамку справа. Вставьте чёрные штифты в первое и последнее из её четырёх верхних отверстий.",
+      "Ab jetzt gelten links und rechts von vorn gesehen. Schau von rechts auf den rechten Rahmen. Stecke schwarze Stifte in das erste und das letzte seiner vier obersten Löcher."
+    ],
+    "eye": [
+      0.42,
+      -0.38,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 16,
+    "last": 17
+  },
+  {
+    "text": [
+      "Turn the EV3 back, ports 1–4 to the front. Press its left side onto the two pins. Use the middle hole of each upper row of three.",
+      "Snu EV3-klossen tilbake med port 1–4 fremover. Trykk venstre side på de to pinnene. Bruk det midterste hullet i hver øvre rad på tre.",
+      "Переверните блок EV3 обратно, портами 1–4 вперёд. Наденьте его левым боком на два штифта. Используйте среднее отверстие каждого верхнего ряда из трёх.",
+      "Drehe den EV3 zurück, die Anschlüsse 1–4 nach vorn. Drücke seine linke Seite auf die zwei Stifte. Nimm das mittlere Loch jeder oberen Dreierreihe."
+    ],
+    "eye": [
+      0.42,
+      -0.38,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 18,
+    "last": 17
+  },
+  {
+    "text": [
+      "Push black pins into the upper edge of both frames. Use the second hole from each end. The motors will stand on them.",
+      "Skyv svarte pinner inn i den øverste kanten på begge rammene. Bruk det andre hullet fra hver ende. På dem skal motorene stå.",
+      "Вставьте чёрные штифты в верхний край обеих рамок. Используйте второе отверстие от каждого конца. На них будут стоять моторы.",
+      "Stecke schwarze Stifte in die obere Kante beider Rahmen. Nimm das zweite Loch von jedem Ende. Darauf stehen später die Motoren."
+    ],
+    "eye": [
+      -0.5,
+      -0.6,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 18,
+    "last": 21
+  },
+  {
+    "text": [
+      "Plug the 35 cm cable into a large motor. This is the front motor.",
+      "Sett kabelen på 35 cm i en stor motor. Dette er den fremre motoren.",
+      "Вставьте кабель 35 см в большой мотор. Это передний мотор.",
+      "Stecke das 35-cm-Kabel in einen großen Motor. Das ist der vordere Motor."
+    ],
+    "eye": [
+      0.7,
+      0.55,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 22,
+    "last": 22
+  },
+  {
+    "text": [
+      "Hold the front motor upright, the red hub on top and the two forks on the right. Press it onto the two front pins with the middle hole of each lower row. Lead the cable out to the rear between the frames.",
+      "Hold den fremre motoren loddrett med det røde navet øverst og de to gaflene til høyre. Trykk den på de to fremste pinnene med det midterste hullet i hver nedre rad. Før kabelen ut bak mellom rammene.",
+      "Держите передний мотор вертикально: красная ступица сверху, две вилки справа. Наденьте его на два передних штифта средним отверстием каждого нижнего ряда. Выведите кабель назад между рамками.",
+      "Halte den vorderen Motor senkrecht, die rote Nabe oben, die zwei Gabeln rechts. Drücke ihn mit dem mittleren Loch jeder unteren Reihe auf die zwei vorderen Stifte. Führe das Kabel zwischen den Rahmen nach hinten hinaus."
+    ],
+    "eye": [
+      -0.5,
+      -0.6,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 23,
+    "last": 22
+  },
+  {
+    "text": [
+      "Look at the front motor from the rear. Turn the hub until two round holes are side by side. Push the short ends of two long blue pins into them.",
+      "Se på den fremre motoren bakfra. Drei navet til to runde hull er ved siden av hverandre. Skyv kortendene av to lange blå pinner inn i dem.",
+      "Посмотрите на передний мотор сзади. Поверните ступицу так, чтобы два круглых отверстия были рядом по горизонтали. Вставьте в них короткие концы двух длинных синих штифтов.",
+      "Schau von hinten auf den vorderen Motor. Drehe die Nabe, bis zwei runde Löcher nebeneinander sind. Stecke die kurzen Enden von zwei langen blauen Stiften hinein."
+    ],
+    "eye": [
+      0.6,
+      -0.4,
+      1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 23,
+    "last": 24
+  },
+  {
+    "text": [
+      "Slide a red 3L beam onto the pins with its end holes. Slide on a grey 5L beam with holes 1 and 3. This is the short hand, and it points to the EV3.",
+      "Skyv en rød 3L-bjelke på pinnene med endehullene. Skyv på en grå 5L-bjelke med hull 1 og 3. Dette er den korte viseren, og den peker mot EV3-klossen.",
+      "Наденьте на штифты крайними отверстиями красную балку 3L. Затем наденьте серую балку 5L отверстиями 1 и 3. Это короткая стрелка, она смотрит на блок EV3.",
+      "Schiebe einen roten 3L-Balken mit den Endlöchern auf die Stifte. Schiebe einen grauen 5L-Balken mit Loch 1 und 3 darauf. Das ist der kurze Zeiger, er zeigt zum EV3."
+    ],
+    "eye": [
+      0.6,
+      -0.4,
+      1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 25,
+    "last": 26
+  },
+  {
+    "text": [
+      "Build the dial on the table. Lay four white double bent beams as a square with cut corners. Start at the top left. The long arms point right, then down, then left, then up. Leave a gap of three holes on each side.",
+      "Bygg skiven på bordet. Legg fire hvite dobbeltbøyde bjelker som en firkant med avskårne hjørner. Begynn øverst til venstre. De lange armene peker mot høyre, så ned, så mot venstre og så opp. La det være en åpning på tre hull på hver side.",
+      "Соберите циферблат на столе. Разложите четыре белые дважды изогнутые балки квадратом со срезанными углами. Начните слева вверху. Длинные плечи смотрят вправо, затем вниз, затем влево, затем вверх. На каждой стороне оставьте промежуток в три отверстия.",
+      "Baue das Zifferblatt auf dem Tisch. Lege vier weiße doppelt gebogene Balken als Quadrat mit abgeschrägten Ecken. Beginne oben links. Die langen Arme zeigen nach rechts, dann nach unten, dann nach links, dann nach oben. Lass auf jeder Seite eine Lücke von drei Löchern."
+    ],
+    "eye": [
+      0.12,
+      -0.12,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 27,
+    "last": 30
+  },
+  {
+    "text": [
+      "Lay a thin black 5L link over the top gap and another one over the bottom gap. Push a red 2L axle through each pair of cross holes, level with the back. Leave the pair in the middle of the bottom side free.",
+      "Legg et tynt svart 5L-ledd over åpningen øverst og ett til over åpningen nederst. Skyv en rød 2L-aksel gjennom hvert par med krysshull, jevnt med baksiden. La paret nederst i midten stå åpent.",
+      "Накройте тонкой чёрной планкой 5L промежуток вверху и ещё одной промежуток внизу. Вставьте через каждую пару крестовых отверстий красную ось 2L вровень с задней стороной. Пару в середине нижней стороны оставьте свободной.",
+      "Lege einen dünnen schwarzen 5L-Verbinder über die obere Lücke und einen zweiten über die untere Lücke. Stecke durch jedes Paar Kreuzlöcher eine rote 2L-Achse, bündig mit der Rückseite. Lass das Paar in der Mitte der unteren Seite frei."
+    ],
+    "eye": [
+      0.95,
+      -0.5,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 31,
+    "last": 35
+  },
+  {
+    "text": [
+      "Lay a thin black 5L link over the left gap and another one over the right gap. Push a red 2L axle through each of the four pairs of cross holes. The red axles in the middle mark 12, 3 and 9 o’clock.",
+      "Legg et tynt svart 5L-ledd over åpningen til venstre og ett til over åpningen til høyre. Skyv en rød 2L-aksel gjennom hvert av de fire parene med krysshull. De røde akslene i midten merker klokka 12, 3 og 9.",
+      "Накройте тонкой чёрной планкой 5L промежуток слева и ещё одной промежуток справа. Вставьте по красной оси 2L через каждую из четырёх пар крестовых отверстий. Красные оси в середине отмечают 12, 3 и 9 часов.",
+      "Lege einen dünnen schwarzen 5L-Verbinder über die linke Lücke und einen zweiten über die rechte Lücke. Stecke durch jedes der vier Paare Kreuzlöcher eine rote 2L-Achse. Die roten Achsen in der Mitte zeigen 12, 3 und 9 Uhr an."
+    ],
+    "eye": [
+      0.95,
+      -0.5,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 36,
+    "last": 41
+  },
+  {
+    "text": [
+      "Push a black 12L axle from the front through the middle cross holes of the two right forks of the front motor. Slide a grey bush and a yellow half bush onto its rear end.",
+      "Skyv en svart 12L-aksel forfra gjennom de midterste krysshullene i de to høyre gaflene på den fremre motoren. Skyv en grå bøssing og en gul halvbøssing på den bakre enden.",
+      "Вставьте спереди чёрную ось 12L через средние крестовые отверстия двух правых вилок переднего мотора. На её задний конец наденьте серую втулку и жёлтую полувтулку.",
+      "Schiebe eine schwarze 12L-Achse von vorn durch die mittleren Kreuzlöcher der zwei rechten Gabeln des vorderen Motors. Schiebe eine graue Buchse und eine gelbe Halbbuchse auf ihr hinteres Ende."
+    ],
+    "eye": [
+      1,
+      -0.4,
+      0.3
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 42,
+    "last": 44
+  },
+  {
+    "text": [
+      "Hold the dial behind the front motor, the black links to the front. Slide its free cross hole onto the axle. Slide on two grey bushes. Push all tight together.",
+      "Hold skiven bak den fremre motoren med de svarte leddene fremover. Skyv det ledige krysshullet på akselen. Skyv på to grå bøssinger. Skyv alt tett sammen.",
+      "Держите циферблат за передним мотором чёрными планками вперёд. Наденьте его свободным крестовым отверстием на ось. Затем наденьте две серые втулки. Сдвиньте всё вплотную.",
+      "Halte das Zifferblatt hinter den vorderen Motor, die schwarzen Verbinder nach vorn. Schiebe es mit dem freien Kreuzloch auf die Achse. Schiebe zwei graue Buchsen auf. Schiebe alles dicht zusammen."
+    ],
+    "eye": [
+      1,
+      -0.4,
+      0.3
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 45,
+    "last": 46
+  },
+  {
+    "text": [
+      "Plug the 25 cm cable into the second large motor. This is the rear motor.",
+      "Sett kabelen på 25 cm i den andre store motoren. Dette er den bakre motoren.",
+      "Вставьте кабель 25 см во второй большой мотор. Это задний мотор.",
+      "Stecke das 25-cm-Kabel in den zweiten großen Motor. Das ist der hintere Motor."
+    ],
+    "eye": [
+      0.7,
+      0.55,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 47,
+    "last": 47
+  },
+  {
+    "text": [
+      "Hold the rear motor upright, the red hub on top and the two forks on the right. Turn the hub until two round holes stand one above the other. Push the short ends of two long blue pins into them from the front.",
+      "Hold den bakre motoren loddrett med det røde navet øverst og de to gaflene til høyre. Drei navet til to runde hull står rett over hverandre. Skyv kortendene av to lange blå pinner inn i dem forfra.",
+      "Держите задний мотор вертикально: красная ступица сверху, две вилки справа. Поверните ступицу так, чтобы два круглых отверстия стояли одно над другим. Спереди вставьте в них короткие концы двух длинных синих штифтов.",
+      "Halte den hinteren Motor senkrecht, die rote Nabe oben, die zwei Gabeln rechts. Drehe die Nabe, bis zwei runde Löcher übereinander stehen. Stecke von vorn die kurzen Enden von zwei langen blauen Stiften hinein."
+    ],
+    "eye": [
+      0.75,
+      -0.35,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 48,
+    "last": 49
+  },
+  {
+    "text": [
+      "Slide a red 3L beam onto the pins with its end holes. Slide on a grey 7L beam with holes 1 and 3 from the bottom. This is the long hand, and it points up.",
+      "Skyv en rød 3L-bjelke på pinnene med endehullene. Skyv på en grå 7L-bjelke med hull 1 og 3 nedenfra. Dette er den lange viseren, og den peker opp.",
+      "Наденьте на штифты крайними отверстиями красную балку 3L. Затем наденьте серую балку 7L отверстиями 1 и 3, считая снизу. Это длинная стрелка, она смотрит вверх.",
+      "Schiebe einen roten 3L-Balken mit den Endlöchern auf die Stifte. Schiebe einen grauen 7L-Balken mit Loch 1 und 3 von unten darauf. Das ist der lange Zeiger, er zeigt nach oben."
+    ],
+    "eye": [
+      0.75,
+      -0.35,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 50,
+    "last": 51
+  },
+  {
+    "text": [
+      "Push a yellow half bush onto the front end of the 12L axle. Pull the axle forward until its rear end is level with the last grey bush.",
+      "Skyv en gul halvbøssing på den fremre enden av 12L-akselen. Trekk akselen fremover til den bakre enden er jevn med den siste grå bøssingen.",
+      "Наденьте жёлтую полувтулку на передний конец оси 12L. Вытяните ось вперёд, чтобы её задний конец был вровень с последней серой втулкой.",
+      "Schiebe eine gelbe Halbbuchse auf das vordere Ende der 12L-Achse. Ziehe die Achse nach vorn, bis ihr hinteres Ende bündig mit der letzten grauen Buchse ist."
+    ],
+    "eye": [
+      1,
+      -0.4,
+      -0.45
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 52,
+    "last": 52
+  },
+  {
+    "text": [
+      "Set the rear motor from above onto the two rear pins. The two forks are on the right, and the long hand is behind the short one. Lead its cable out to the rear between the frames.",
+      "Sett den bakre motoren ovenfra på de to bakre pinnene. De to gaflene er til høyre, og den lange viseren er bak den korte. Før kabelen ut bak mellom rammene.",
+      "Поставьте задний мотор сверху на два задних штифта. Две вилки справа, а длинная стрелка позади короткой. Выведите его кабель назад между рамками.",
+      "Setze den hinteren Motor von oben auf die zwei hinteren Stifte. Die zwei Gabeln sind rechts, und der lange Zeiger ist hinter dem kurzen. Führe sein Kabel zwischen den Rahmen nach hinten hinaus."
+    ],
+    "eye": [
+      -0.6,
+      -0.45,
+      1
+    ],
+    "again": [
+      1,
+      -0.35,
+      -0.55
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 53,
+    "last": 52
+  },
+  {
+    "text": [
+      "Push the axle back through both forks of the rear motor. Push a yellow half bush onto its rear end.",
+      "Skyv akselen tilbake gjennom begge gaflene på den bakre motoren. Skyv en gul halvbøssing på den bakre enden.",
+      "Протолкните ось назад через обе вилки заднего мотора. На её задний конец наденьте жёлтую полувтулку.",
+      "Schiebe die Achse durch beide Gabeln des hinteren Motors zurück. Schiebe auf ihr hinteres Ende eine gelbe Halbbuchse."
+    ],
+    "eye": [
+      1,
+      -0.55,
+      0.7
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 53,
+    "last": 53
+  },
+  {
+    "text": [
+      "Look from the rear. Plug the long cable of the front motor into port B. Plug the short cable of the rear motor into port C. Keep both cables away from the hands.",
+      "Se bakfra. Sett den lange kabelen fra den fremre motoren i port B. Sett den korte kabelen fra den bakre motoren i port C. Hold begge kablene unna viserne.",
+      "Смотрите сзади. Вставьте длинный кабель переднего мотора в порт B. Вставьте короткий кабель заднего мотора в порт C. Кабели не должны касаться стрелок.",
+      "Schau von hinten. Stecke das lange Kabel des vorderen Motors in Anschluss B. Stecke das kurze Kabel des hinteren Motors in Anschluss C. Halte beide Kabel von den Zeigern fern."
+    ],
+    "eye": [
+      0.2,
+      -0.35,
+      1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 54,
+    "last": 53
+  },
+  {
+    "text": [
+      "Turn each hand once around by hand. Nothing may touch. Set the hands to 3 o’clock, the long one up and the short one to the right.",
+      "Drei hver viser én gang rundt for hånd. Ingenting må ta borti. Still viserne på klokka 3, den lange opp og den korte mot høyre.",
+      "Поверните рукой каждую стрелку на полный круг. Ничего не должно задевать. Поставьте стрелки на 3 часа: длинную вверх, короткую вправо.",
+      "Drehe jeden Zeiger von Hand einmal herum. Nichts darf anstoßen. Stelle die Zeiger auf 3 Uhr, den langen nach oben und den kurzen nach rechts."
+    ],
+    "eye": [
+      0.42,
+      -0.38,
+      -1
+    ],
+    "source": "[Parts](parts.md)",
+    "first": 54,
+    "last": 53
+  }
+]

@@ -3,5 +3,6 @@
   "api": [
     "el3ctric-guitar"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr"
 }

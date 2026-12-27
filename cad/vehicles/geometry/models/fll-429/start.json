@@ -1,0 +1,25 @@
+{
+ "name": "Three-finger Collector",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "Drive slowly over a light object. The three fingers swing in and drop behind it. When the robot backs up, they stop and pull the object along. Use objects 20 to 38 mm wide and 20 to 55 mm high. From front to back they may be up to about 50 mm long. A small stack of bricks works well. Thinner things slip out between or under the fingers.",
+  "Kjør sakte over en lett gjenstand. De tre fingrene svinger inn og faller ned bak den. Når roboten rygger, stopper de og drar gjenstanden med seg. Bruk ting som er 20 til 38 mm brede og 20 til 55 mm høye. I kjøreretningen kan de være opptil omtrent 50 mm lange. En liten stabel klosser passer godt. Tynnere ting glir ut mellom eller under fingrene.",
+  "Медленно наезжайте на лёгкий предмет. Три пальца отклоняются внутрь и опускаются за ним. При движении назад они упираются и тянут предмет за собой. Берите предметы шириной 20–38 мм и высотой 20–55 мм. По ходу движения они могут быть длиной примерно до 50 мм. Хорошо подходит небольшая стопка кубиков. Более тонкие предметы выскальзывают между пальцами или под ними.",
+  "Fahre langsam über einen leichten Gegenstand. Die drei Finger schwingen nach innen und fallen hinter ihm herunter. Beim Rückwärtsfahren stoßen sie an und ziehen den Gegenstand mit. Nimm Dinge, die 20 bis 38 mm breit und 20 bis 55 mm hoch sind. In Fahrtrichtung dürfen sie bis zu etwa 50 mm lang sein. Ein kleiner Stapel Steine passt gut. Dünnere Dinge rutschen zwischen oder unter den Fingern hindurch."
+ ],
+ "before_you_start": [
+  "Cables: 2 × 25 cm (motors).\nFit the battery before you build. It is hard to reach later.\nTo charge a battery pack, lift the middle finger. The socket is behind it.\nMotors, seen from behind: left on port B, right on port C.\nA positive speed drives forward, with the fingers in front. A negative speed pulls the object along.\nDrive slowly. All three fingers must hang down freely before you start.\nTry a light, low object first. A tall, narrow one may tip over.",
+  "Kabler: 2 × 25 cm (motorer).\nSett i batteriet før du bygger. Det er vanskelig å nå senere.\nLøft den midterste fingeren for å lade en batteripakke. Kontakten er bak den.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nPositiv fart kjører forover, med fingrene først. Negativ fart drar gjenstanden med.\nKjør sakte. Alle tre fingrene skal henge fritt ned før du starter.\nPrøv først med en lett og lav gjenstand. En høy og smal kan velte.",
+  "Кабели: 2 × 25 см (моторы).\nВставьте аккумулятор или батарейки до начала сборки. Позже к батарейному отсеку трудно добраться.\nЧтобы зарядить аккумулятор, поднимите средний палец. Гнездо находится за ним.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nПри положительной скорости робот едет пальцами вперёд. При отрицательной он тянет предмет за собой.\nДвигайтесь медленно. Перед стартом все три пальца должны свободно висеть.\nСначала попробуйте лёгкий низкий предмет. Высокий и узкий может опрокинуться.",
+  "Kabel: 2 × 25 cm (Motoren).\nSetze den Akku oder die Batterien vor dem Bauen ein. Später ist das Batteriefach schwer zu erreichen.\nHebe zum Laden eines Akkus den mittleren Finger an. Die Buchse ist dahinter.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nBei positiver Geschwindigkeit fährt der Roboter vorwärts, die Finger voran. Bei negativer zieht er den Gegenstand mit.\nFahre langsam. Vor dem Start müssen alle drei Finger frei herunterhängen.\nProbiere zuerst einen leichten, niedrigen Gegenstand. Ein hoher, schmaler kann umkippen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

@@ -2,6 +2,10 @@
 
 Red · incomplete steps
 
+[LDraw model](../../cad/projects/geometry/models/explor3r/model.ldr)
+
+[Build notes](../../cad/projects/geometry/models/explor3r/BUILD.md)
+
 Source · [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/)
 
 [Python profiles](profile.json) · `explor3r`, `explor3r-remote`

@@ -1,0 +1,258 @@
+0 Open-frame Drive, own design
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts
+0 // You need one Core set 45544 and one Expansion set 45560. Fit the battery first. Place the EV3 with the screen up. The end with ports A to D is the front of this robot.
+1 15 0 70 -100 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Work at the end with ports 1 to 4. On each side, press black pins into the middle and lowest hole of the upright row.
+1 0 -90 90 -180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 110 -180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 90 -180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 110 -180 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold a white bent beam with its long leg at the bottom, pointing to the front. Press the two round holes of its short leg onto the pins. The cross holes at both tips stay empty for now.
+1 15 -100 150 -180 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 15 100 150 -180 0 -1 0 -1 0 0 0 0 -1 32009.dat
+0 STEP
+0 // Work at the front. On each side, press a grey four-pin block into the first and third hole of the level row at the top. The other two pins point out.
+1 71 -100 70 -40 0 0 1 1 0 0 0 1 0 48989.dat
+1 71 100 70 -40 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // Push the cross end of a blue axle pin into the front tip of each white beam. The round end points out.
+1 1 -110 150 -20 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 110 150 -20 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Press a grey 3×5 angle onto the three pin ends on each side. The short leg lies on the grey block. The long leg hangs down at the front. Press a black pin from outside into the long leg, one hole below the corner.
+1 71 -120 150 -20 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 -130 90 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 120 150 -20 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 130 90 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Now use the long leg of each white beam. Count its round holes from the bend at the rear. Put the short ends of two long blue pins into holes 1 and 3 from outside.
+1 1 -120 150 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -120 150 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 120 150 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 120 150 -100 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Push a grey 3L beam over the two long blue pins on each side. The pins stick out by one hole length.
+1 71 -120 150 -120 0 1 0 -1 0 0 0 0 1 32523.dat
+1 71 120 150 -120 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Press hole 2 of a red 2×4 angle, counted from the front, onto each front black pin. The short leg is at the back and points up.
+1 4 -140 90 0 0 -1 0 -1 0 0 0 0 -1 32140.dat
+1 4 140 90 0 0 -1 0 -1 0 0 0 0 -1 32140.dat
+0 STEP
+0 // Press two pins from outside into each red angle. The blue axle pin goes into hole 1 at the front, cross end in the angle. The black pin goes into hole 3.
+1 1 -150 90 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -150 90 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 150 90 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 150 90 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Slide the large motors in from the sides. The red hub is at the front. The upper tab goes onto the blue and the black pin of the red angle. The inner lower tab goes onto the two long blue pins.
+1 15 -160 150 40 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 160 150 40 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Press black pins from above into the two round holes on top of each grey four-pin block. Press the end hole of a grey 3L beam onto each pin. The four beams point outwards over the motors.
+1 0 -100 60 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -100 60 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 100 60 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 100 60 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -120 50 -20 0 0 1 0 1 0 -1 0 0 32523.dat
+1 71 -120 50 -60 0 0 1 0 1 0 -1 0 0 32523.dat
+1 71 120 50 -20 0 0 1 0 1 0 -1 0 0 32523.dat
+1 71 120 50 -60 0 0 1 0 1 0 -1 0 0 32523.dat
+0 STEP
+0 // Press a black pin from above into the middle hole of each grey 3L beam. Press a grey 13L beam onto the two pins on each side, using holes 3 and 5 from the front.
+1 0 -120 40 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -120 40 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 40 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 40 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -120 30 -100 1 0 0 0 1 0 0 0 1 41239.dat
+1 71 120 30 -100 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Press black pins from above into the last hole and the third hole from the rear of each grey 13L beam. Lay two more grey 13L beams across and press their end holes onto the pins.
+1 0 -120 20 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 20 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -120 20 -180 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 20 -180 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 0 10 -220 0 0 1 0 1 0 -1 0 0 41239.dat
+1 71 0 10 -180 0 0 1 0 1 0 -1 0 0 41239.dat
+0 STEP
+0 // Press black pins from above into holes 5 and 7 from the rear of each grey side beam. Press a white 15L beam onto each pair with its last hole and its third hole from the rear. The white beams stick out at the front.
+1 0 -120 20 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -120 20 -100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 20 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 20 -100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 15 -120 10 0 1 0 0 0 1 0 0 0 1 32278.dat
+1 15 120 10 0 1 0 0 0 1 0 0 0 1 32278.dat
+0 STEP
+0 // Plug in the cables now, ports A to D are hard to reach later. Put a 35 cm cable into port B and one into port C. Put the 25 cm cable into port A. Bend all three straight up.
+0 STEP
+0 // Build the front bridge on the table. Press black pins from below into holes 5 and 9 of a grey 11L beam, counted from the left.
+1 71 0 10 140 0 0 1 0 1 0 -1 0 0 32525.dat
+1 0 -60 20 140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 20 20 140 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Stand a grey 5×7 frame on its long side. Press the beam with its pins onto the top of the frame. As in the picture, three beam holes stick out on the left and one on the right.
+1 71 -20 70 140 0 0 1 1 0 0 0 1 0 64179.dat
+0 STEP
+0 // Take a second grey 11L beam. Put the short ends of long blue pins from below into the end holes of both 11L beams. Hold the second beam two holes behind the first.
+1 71 0 10 100 0 0 1 0 1 0 -1 0 0 32525.dat
+1 1 -100 30 100 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 -100 30 140 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 100 30 100 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 100 30 140 0 1 0 1 0 0 0 0 -1 6558.dat
+0 STEP
+0 // Press a grey 13L beam onto the rear pins with holes 2 and 12. Press a black 2L beam onto each front pin with its round hole. Close each side from below with a grey 3L beam on its end holes.
+1 71 0 30 100 0 0 1 0 1 0 -1 0 0 41239.dat
+1 0 -100 30 120 1 0 0 0 1 0 0 0 1 60483.dat
+1 0 100 30 120 1 0 0 0 1 0 0 0 1 60483.dat
+1 71 -100 50 120 1 0 0 0 1 0 0 0 1 32523.dat
+1 71 100 50 120 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 // Build the medium motor unit separately. Hold the motor with its socket on the left. Use the lower row of three holes facing you. Press the short end of a long blue pin into the right hole and a black pin into the left hole.
+1 15 -90 110 100 0 0 1 0 1 0 -1 0 0 99455.dat
+1 1 -60 150 140 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 -20 150 130 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press a grey 5L beam onto both pins with holes 1 and 3, counted from the right. One blue tip points to you.
+1 71 -20 150 140 0 0 1 1 0 0 0 1 0 32316.dat
+0 STEP
+0 // Press black pins from behind into the top and the bottom hole of two red 3L beams.
+1 4 -40 130 160 -1 0 0 0 0 1 0 1 0 32523.dat
+1 0 -40 110 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 150 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 0 130 160 -1 0 0 0 0 1 0 1 0 32523.dat
+1 0 0 110 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 150 150 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Hold the motor unit under the frame. Press both red beams on from the front. The top pins go into front holes 2 and 3 at the bottom of the frame. The bottom pins go into holes 2 and 4 of the grey 5L beam.
+0 STEP
+0 // Press the round hole of a grey 2L cross block onto the blue tip. Pin a second cross block to the other end of the 5L beam with a black pin. The cross holes stand upright and lie on the outer sides.
+1 71 -80 150 160 0 1 0 1 0 0 0 0 -1 6536.dat
+1 71 40 150 160 0 -1 0 1 0 0 0 0 1 6536.dat
+1 0 20 150 150 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press the cross end of a blue axle pin from below into each cross hole. The round ends point down.
+1 1 -80 160 160 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 40 160 160 0 1 0 -1 0 0 0 0 1 43093.dat
+0 STEP
+0 // Press a black pin from above into each end hole of the lower 13L beam of the bridge.
+1 0 -120 20 100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 20 100 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Face ports A to D, medium motor socket on your left. Press the bridge pins from below into the third front hole of each white beam. Do not pinch a cable. Only these pins hold the bridge until step 43, so support it.
+0 STEP
+0 // Push a grey 7L axle into each red hub until it is flush on the inner side. Add a grey bush up to the hub.
+1 71 -200 150 40 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -200 150 40 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 200 150 40 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 200 150 40 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Push a wheel onto each axle with its deep side out.
+1 71 -230 150 40 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -230 150 40 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 230 150 40 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 230 150 40 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Press a yellow half bush against each wheel. Both wheels must turn freely.
+1 14 -255 150 40 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 255 150 40 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Look from behind, from ports 1 to 4. Lead the cable from B to the left large motor and the cable from C to the right one, over the EV3. Plug the cable from A into the medium motor.
+0 STEP
+0 // Hold the bridge and turn the robot over, ports A to D nearest you. Press a white 15L beam onto the two blue pins of the bridge. Use holes 4 and 10 from the left. Three holes stay free, away from the medium motor socket.
+1 15 0 170 160 0 0 1 0 1 0 -1 0 0 32278.dat
+0 STEP
+0 // Under ports 1 to 4 there are two groups of three holes. Press black pins into the two holes of each group that are farthest from the middle of the robot.
+1 0 -60 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -40 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Press a second white 15L beam onto these four pins. It sticks out equally at both ends. It sits close behind the battery and must not press on it.
+1 15 0 170 -220 0 0 1 0 1 0 -1 0 0 32278.dat
+0 STEP
+0 // Turn the robot upright. Hold the front white 15L beam from below while you press, or the bridge comes off. Press black pins from above into the end hole and the third hole at each end.
+1 0 -100 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -140 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 100 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 140 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Press a grey 9L beam onto each pair of pins with holes 1 and 3. Keep holding the white beam from below. The grey beams stick out to the sides.
+1 71 -180 150 160 0 0 1 0 1 0 -1 0 0 40490.dat
+1 71 180 150 160 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // Go to the end with ports 1 to 4. Hold the rear white 15L beam from below. Press black pins from above into the end hole and the third hole at each end.
+1 0 -100 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -140 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 100 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 140 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Press a grey 9L beam onto each of these two pairs of pins with holes 1 and 3. All four grey beams now stick out to the sides.
+1 71 -180 150 -220 0 0 1 0 1 0 -1 0 0 40490.dat
+1 71 180 150 -220 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // Lift the robot a little and work from below, but do not turn it over. Hold each grey 9L beam from above. Press black pins from below into holes 7 and 8, counted from inside.
+1 0 -220 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -240 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 220 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 240 160 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -220 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -240 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 220 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 240 160 -220 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Take four white bent beams. Press the two round holes of the short leg onto each pair of pins from below. The long legs run along the sides and point to each other.
+1 15 -280 170 160 1 0 0 0 1 0 0 0 1 32009.dat
+1 15 280 170 160 -1 0 0 0 -1 0 0 0 1 32009.dat
+1 15 -280 170 -220 1 0 0 0 -1 0 0 0 -1 32009.dat
+1 15 280 170 -220 -1 0 0 0 1 0 0 0 -1 32009.dat
+0 STEP
+0 // Press black pins from below into two white 15L beams, in both end holes and in the third hole from each end.
+1 15 -280 150 -40 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 -280 160 -180 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -280 160 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -280 160 60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -280 160 100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 15 280 150 -40 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 280 160 -180 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 280 160 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 280 160 60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 280 160 100 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Press one white 15L beam from above onto the two long legs on each side. Hold the legs from below while you press. Now the bridge is locked.
+0 STEP
+0 // There are only about 2 mm between each tyre and the frame. Turn both wheels by hand. If a tyre rubs, push the wheel and its half bush further in.
+0 STEP
+0 // Build the rear wheel unit on the table. Slide a yellow half bush onto each end of a black 12L axle. Push the axle ends into the middle holes of two dark grey 3L cross blocks. They reach halfway through.
+1 0 0 190 -240 1 0 0 0 1 0 0 0 1 3708.dat
+1 14 -105 190 -240 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 105 190 -240 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 72 -120 190 -240 0 0 -1 1 0 0 0 -1 0 42003.dat
+1 72 120 190 -240 0 0 -1 1 0 0 0 -1 0 42003.dat
+0 STEP
+0 // Both cross holes are upright and on the same side. Press the cross end of a blue axle pin into each cross hole from above. Slide the half bushes against the blocks.
+1 1 -120 180 -220 0 1 0 1 0 0 0 0 -1 43093.dat
+1 1 120 180 -220 0 1 0 1 0 0 0 0 -1 43093.dat
+0 STEP
+0 // Press the round end of a tan axle pin from outside into the last hole of each block. Add a thin grey pulley wheel and a yellow half bush.
+1 19 -130 190 -260 -1 0 0 0 1 0 0 0 -1 3749.dat
+1 72 -135 190 -260 0 0 -1 0 1 0 1 0 0 4185b.dat
+1 14 -145 190 -260 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 19 130 190 -260 1 0 0 0 1 0 0 0 1 3749.dat
+1 72 135 190 -260 0 0 1 0 1 0 -1 0 0 4185b.dat
+1 14 145 190 -260 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Press the rear wheel unit from below into holes 2 and 14 of the rear white 15L beam. The wheels are at the very back.
+0 STEP
+0 // Last comes the hand wheel. Stand in front of ports A to D. Use the fourth hole from the front of the upper white beam on your right. Hold a grey bush under it and push a black 4L axle through both.
+1 71 -120 30 80 1 0 0 0 0 -1 0 1 0 3713.dat
+1 0 -120 0 80 0 1 0 1 0 0 0 0 -1 3705.dat
+0 STEP
+0 // Put the 36-tooth gear and the black knob wheel on top of the axle. The axle is flush at both ends. This hand wheel turns freely and drives nothing.
+1 0 -120 -10 80 1 0 0 0 0 -1 0 1 0 32498.dat
+1 0 -120 -30 80 1 0 0 0 0 -1 0 1 0 32072.dat
+0 STEP
+0 // All four wheels must touch the floor. Turn the rear wheels by hand. They must not touch the white beam in front of them. In curves they slide sideways but must stay straight. Use a smooth floor.

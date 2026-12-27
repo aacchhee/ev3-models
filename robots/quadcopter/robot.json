@@ -3,5 +3,6 @@
   "api": [
     "quadcopter"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/quadcopter/model.ldr"
 }

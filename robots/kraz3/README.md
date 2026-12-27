@@ -2,6 +2,10 @@
 
 Red · incomplete steps
 
+[LDraw model](../../cad/kraz3/geometry/models/kraz3/model.ldr)
+
+[Build notes](../../cad/kraz3/geometry/models/kraz3/BUILD.md)
+
 Source · [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf)
 
 [Python profiles](profile.json) · `kraz3`

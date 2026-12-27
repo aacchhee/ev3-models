@@ -1,0 +1,259 @@
+0 Twin-belt Collector
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts.
+0 // Put the battery into the EV3. Lay it flat, screen up. Turn ports A–D towards you. This side is the front.
+1 15 0 -140 -100 1 0 0 0 1 0 0 0 1 95646c01.dat
+0 STEP
+0 // The upper row on each side of the EV3 has three holes in front and three at the back. Push black pins into the first and third front hole and into the first back hole, counted from the front.
+1 0 90 -140 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -140 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -140 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -140 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -140 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -140 -140 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam onto the three pins on each side. It sticks out in front of the EV3. Count its holes from the front. The pins go into holes 9, 11 and 15.
+1 15 100 -140 0 0 1 0 1 0 0 0 0 -1 32278.dat
+1 15 -100 -140 0 0 1 0 1 0 0 0 0 -1 32278.dat
+0 STEP
+0 // Push black pins from outside into holes 10, 12 and 14 of both white beams. Count from the front.
+1 0 110 -140 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -140 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -140 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -140 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -140 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -140 -120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press the top hole of a grey 5L beam onto the front one of these pins on each side. The beam hangs down.
+1 71 120 -100 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 -120 -100 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+0 STEP
+0 // Press a grey L beam onto the other two pins on each side. Its corner goes onto the front one, the long arm points down.
+1 71 120 -60 -80 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 71 -120 -60 -80 0 1 0 0 0 -1 -1 0 0 32526.dat
+0 STEP
+0 // Push a black pin from outside into the lowest hole of all four grey beams.
+1 0 130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -60 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 -60 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a large motor onto the two lowest pins on each side. The pins go into the two round holes on top of the motor. The red hub points to the front.
+1 15 140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 -140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Build the rear bar on the table. Push a black pin from the front into both end holes of a white 15L beam.
+1 15 0 0 -240 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 -140 0 -230 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 0 -230 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press a grey L beam onto each pin with the middle hole of its short arm. The corners are at the top. The long arms point to each other.
+1 71 60 -20 -220 0 0 1 1 0 0 0 1 0 32526.dat
+1 71 -60 -20 -220 0 0 -1 1 0 0 0 -1 0 32526.dat
+0 STEP
+0 // Look at the back of both motors. Push black pins into the inner and the middle hole of the lower row. Press the rear bar onto these four pins, white beam at the back.
+1 0 -120 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 120 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Push black pins from behind into the holes left and right of the middle hole of the white beam. Press the ball holder onto them, opening down. Press the steel ball in from below.
+1 0 -20 0 -250 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 20 0 -250 0 1 0 0 0 1 1 0 0 2780.dat
+1 72 0 40 -260 1 0 0 0 0 -1 0 1 0 92911.dat
+1 80 0 40 -260 1 0 0 0 1 0 0 0 1 99948.dat
+0 STEP
+0 // Take two rims and two tyres. Pull a tyre onto each rim.
+1 71 211 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 71 -211 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 211 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+1 0 -211 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+0 STEP
+0 // Build two wheels on the table. Slide a grey bush, a wheel and another grey bush onto each grey 9L axle. The round tube in the middle of the rim points to the outer end. About 3 mm of axle shows there.
+1 71 170 0 0 1 0 0 0 1 0 0 0 1 60485.dat
+1 71 -170 0 0 1 0 0 0 1 0 0 0 1 60485.dat
+1 71 181 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -181 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 241.2 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -241.2 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Push each axle from outside through the red hub of a motor. Press a grey bush onto the inner end, tight against the hub. The wheels must turn freely and not touch the motors.
+1 71 98 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -98 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Push black pins from inside into holes 2 and 3 of the white beams. Count from the front.
+1 0 90 -140 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -140 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -140 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -140 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Look from behind. Connect the left motor to port B and the right motor to port C with the two 35 cm cables. Lead the cables up between the white beams and back over the motors.
+0 STEP
+0 // Press a grey L beam from inside onto the two pins on each side. Its corner is in front. The short arm points back, the long arm down.
+1 71 80 -60 120 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 71 -80 -60 120 0 1 0 0 0 -1 -1 0 0 32526.dat
+0 STEP
+0 // Look from the front. Push the short ends of two long blue pins from inside into the two lowest holes of the left L beam.
+1 1 60 -80 120 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 60 -60 120 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Slide a grey 3L beam onto the two blue pins, with its two lower holes.
+1 71 60 -80 120 0 -1 0 0 0 1 -1 0 0 32523.dat
+0 STEP
+0 // Slide a grey 7L beam onto the blue pins, with its two top holes. It will stop the box.
+1 71 40 -20 120 0 -1 0 0 0 1 -1 0 0 32524.dat
+0 STEP
+0 // Look from the front. Push the short ends of two long blue pins from inside into the two lowest holes of the right L beam.
+1 1 -60 -80 120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -60 -60 120 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide a grey 3L beam onto the two blue pins, with its two lower holes.
+1 71 -60 -80 120 0 -1 0 0 0 1 -1 0 0 32523.dat
+0 STEP
+0 // Slide a grey 7L beam onto the blue pins, with its two top holes. It will stop the box.
+1 71 -40 -20 120 0 -1 0 0 0 1 -1 0 0 32524.dat
+0 STEP
+0 // Build the two halves of the cross shaft on the table. Push a small black gear flush onto the end of a black 6L axle and onto the end of a grey 5L axle.
+1 0 -50 -100 120 1 0 0 0 0.965925826 -0.258819045 0 0.258819045 0.965925826 3706.dat
+1 71 60 -100 120 1 0 0 0 0.965925826 -0.258819045 0 0.258819045 0.965925826 32073.dat
+1 0 100 -100 120 0 0 -1 -0.258819045 0.965925826 0 0.965925826 0.258819045 0 32270.dat
+1 0 -100 -100 120 0 0 -1 -0.258819045 0.965925826 0 0.965925826 0.258819045 0 32270.dat
+0 STEP
+0 // Look from the front. Push the black axle from the right and the grey one from the left through the middle holes of the L beams. Hold the red sleeve in between and push both axles halfway in. The shaft must turn easily.
+1 4 10 -100 120 0 0 -1 -0.258819045 0.965925826 0 0.965925826 0.258819045 0 59443.dat
+0 STEP
+0 // Push black pins from outside into holes 1 and 4 of the white beams. Press a grey 5 × 11 frame flat onto them on each side. Of the side holes on its inner edge, use the last one and the fifth from the front.
+1 0 110 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -140 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -140 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 160 -140 180 1 0 0 0 1 0 0 0 1 64178.dat
+1 71 -160 -140 180 1 0 0 0 1 0 0 0 1 64178.dat
+0 STEP
+0 // Count the side holes of both frames from the front. Push black pins from inside into holes 1 and 2 of the inner edge. Push black pins from outside into holes 2 and 6 of the outer edge.
+1 0 210 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 210 -140 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -210 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -210 -140 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -140 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -140 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Lay two more grey 5 × 11 frames flat on the table. Push black pins into side holes 2 and 6 of the outer edge and into side hole 1 of the inner edge. Count from the front. The two frames are mirrored.
+1 71 -160 -60 180 1 0 0 0 1 0 0 0 1 64178.dat
+1 71 160 -60 180 1 0 0 0 1 0 0 0 1 64178.dat
+1 0 210 -60 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 210 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -210 -60 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -210 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -60 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -60 280 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold a frame with three pins under the upper frame on each side. Press a grey L beam from inside onto the pins of both frames, corner at the top in front, short arm back. Hold the lower frames until the next step.
+1 71 100 -60 280 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 71 -100 -60 280 0 1 0 0 0 -1 -1 0 0 32526.dat
+0 STEP
+0 // On the outside, press a grey 5L beam onto the two rear pins on each side. Press a grey 11L beam onto the two front pins with holes 1 and 5 from the top. Its lower end is a foot, just above the floor.
+1 71 220 -100 100 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 220 -40 260 0 -1 0 0 0 1 -1 0 0 32525.dat
+1 71 -220 -100 100 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 -220 -40 260 0 -1 0 0 0 1 -1 0 0 32525.dat
+0 STEP
+0 // Push a black pin from above into the inner edge of each lower frame, second hole from the front. Slide a white 15L beam in from the side between the upper and lower frames. Press it down onto the pins with holes 2 and 14.
+1 0 -120 -70 200 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 -70 200 0 1 0 1 0 0 0 0 -1 2780.dat
+1 15 0 -80 200 0 0 -1 0 1 0 1 0 0 32278.dat
+0 STEP
+0 // Seen from the front, push a black 12L axle down through the rear inner hole of the left upper frame. Thread on a small black gear and two grey bushes. Push it on into the lower frame. Turn the cross shaft until the gears mesh.
+1 0 120 -70 120 0 1 0 1 0 0 0 0 -1 3708.dat
+1 0 120 -120 120 1 0 0 0 0 1 0 -1 0 32270.dat
+1 71 120 -100 120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 -80 120 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Push a black 10L axle down through the same hole on the right. Thread on a small black gear and two grey bushes. Push the axle on into the lower frame. Turn the cross shaft until the gears mesh here too.
+1 0 -120 -50 120 0 1 0 1 0 0 0 0 -1 3737.dat
+1 0 -120 -120 120 1 0 0 0 0 1 0 -1 0 32270.dat
+1 71 -120 -100 120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -120 -80 120 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Under the lower frame slide two grey bushes, a black sprocket and another grey bush onto each axle. The last bush is flush with the end of the axle. The gears sit right under the upper frames and mesh with the cross shaft.
+1 71 -120 -39 120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 -39 120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -120 -19 120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 -19 120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 -120 10 120 0 -1 0 0 0 1 -1 0 0 57519.dat
+1 0 120 10 120 0 -1 0 0 0 1 -1 0 0 57519.dat
+1 71 -120 39 120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 39 120 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Push a black 10L axle from above through the front hole of the inner edge of each upper frame. Slide a grey bush onto it just above the lower frame. Push the axle on through the lower frame.
+1 0 -120 -50 240 0 1 0 1 0 0 0 0 -1 3737.dat
+1 0 120 -50 240 0 1 0 1 0 0 0 0 -1 3737.dat
+1 71 -120 -80 240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 -80 240 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Slide two grey bushes, a black sprocket and another grey bush onto each front axle from below. All four sprockets are at the same height.
+1 71 -120 -39 240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 -39 240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -120 -19 240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 -19 240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 -120 10 240 0 -1 0 0 0 1 -1 0 0 57519.dat
+1 0 120 10 240 0 -1 0 0 0 1 -1 0 0 57519.dat
+1 71 -120 39 240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 120 39 240 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // On the left, push black pins from above into holes 2 and 3 of the upper frame's inner edge. Count from the front. Lower a grey 7L beam onto them with holes 2 and 4. The long axle comes up through hole 6.
+1 0 120 -150 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 -150 200 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 120 -160 160 1 0 0 0 1 0 0 0 1 32524.dat
+0 STEP
+0 // Push black pins from above into holes 5 and 7 of the grey 7L beam. Press the medium motor down onto these pins and onto the axle, red hub down. If the axle doesn't go in, turn the cross shaft a little.
+1 0 120 -170 100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 -170 140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 15 120 -170 120 -1 0 0 0 0 -1 0 -1 0 99455.dat
+0 STEP
+0 // Connect the medium motor to port D with the 25 cm cable. Lead the cable down in front of the EV3, clear of the gears.
+0 STEP
+0 // Snap 18 black belt links together. Lay the strip around the two sprockets on the right, ribs outside. Close it.
+1 0 -71.458980338 10 240 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 -71.458980338 10 210 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 -71.458980338 10 180 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 -71.458980338 10 150 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 -71.458980338 10 120 0 -0.951056516 0.309016994 1 0 0 0 0.309016994 0.951056516 57518.dat
+1 0 -80.729490169 10 91.468304511 0 -0.587785252 0.809016994 1 0 0 0 0.809016994 0.587785252 57518.dat
+1 0 -105 10 73.834746942 0 -0 1 1 0 0 0 1 0 57518.dat
+1 0 -135 10 73.834746942 0 0.587785252 0.809016994 1 0 0 0 0.809016994 -0.587785252 57518.dat
+1 0 -159.270509831 10 91.468304511 0 0.951056516 0.309016994 1 0 0 0 0.309016994 -0.951056516 57518.dat
+1 0 -168.541019662 10 120 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 -168.541019662 10 150 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 -168.541019662 10 180 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 -168.541019662 10 210 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 -168.541019662 10 240 0 0.951056516 -0.309016994 1 0 0 0 -0.309016994 -0.951056516 57518.dat
+1 0 -159.270509831 10 268.531695489 0 0.587785252 -0.809016994 1 0 0 0 -0.809016994 -0.587785252 57518.dat
+1 0 -135 10 286.165253058 0 -0 -1 1 0 0 0 -1 0 57518.dat
+1 0 -105 10 286.165253058 0 -0.587785252 -0.809016994 1 0 0 0 -0.809016994 0.587785252 57518.dat
+1 0 -80.729490169 10 268.531695489 0 -0.951056516 -0.309016994 1 0 0 0 -0.309016994 0.951056516 57518.dat
+0 STEP
+0 // Snap together a second strip of 18 links. Lay it around the two sprockets on the left, ribs outside, and close it.
+1 0 168.541019662 10 240 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 168.541019662 10 210 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 168.541019662 10 180 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 168.541019662 10 150 0 -1 0 1 0 0 0 0 1 57518.dat
+1 0 168.541019662 10 120 0 -0.951056516 0.309016994 1 0 0 0 0.309016994 0.951056516 57518.dat
+1 0 159.270509831 10 91.468304511 0 -0.587785252 0.809016994 1 0 0 0 0.809016994 0.587785252 57518.dat
+1 0 135 10 73.834746942 0 -0 1 1 0 0 0 1 0 57518.dat
+1 0 105 10 73.834746942 0 0.587785252 0.809016994 1 0 0 0 0.809016994 -0.587785252 57518.dat
+1 0 80.729490169 10 91.468304511 0 0.951056516 0.309016994 1 0 0 0 0.309016994 -0.951056516 57518.dat
+1 0 71.458980338 10 120 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 71.458980338 10 150 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 71.458980338 10 180 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 71.458980338 10 210 0 1 0 1 0 0 0 0 -1 57518.dat
+1 0 71.458980338 10 240 0 0.951056516 -0.309016994 1 0 0 0 -0.309016994 -0.951056516 57518.dat
+1 0 80.729490169 10 268.531695489 0 0.587785252 -0.809016994 1 0 0 0 -0.809016994 -0.587785252 57518.dat
+1 0 105 10 286.165253058 0 -0 -1 1 0 0 0 -1 0 57518.dat
+1 0 135 10 286.165253058 0 -0.587785252 -0.809016994 1 0 0 0 -0.809016994 0.587785252 57518.dat
+1 0 159.270509831 10 268.531695489 0 -0.951056516 -0.309016994 1 0 0 0 -0.309016994 0.951056516 57518.dat
+0 STEP
+0 // Turn a belt by hand. Both inner sides must run in the same direction. No cable may touch the wheels, gears or belts.

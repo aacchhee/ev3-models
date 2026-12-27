@@ -3,5 +3,6 @@
   "api": [
     "robot-arm"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/education/geometry/models/robot-arm/model.ldr"
 }

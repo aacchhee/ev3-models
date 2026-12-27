@@ -1,0 +1,25 @@
+{
+ "name": "Open Bed",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "overview": [
+  "A truck with an open bed at the rear. One large motor drives the right rear wheel. A medium motor turns the whole front axle. The EV3 stands between four white posts at the front.",
+  "En lastebil med åpent lasteplan bak. Én stor motor driver høyre bakhjul. En mellomstor motor dreier hele forakselen. EV3-klossen står mellom fire hvite stolper foran.",
+  "Грузовик с открытым кузовом сзади. Один большой мотор вращает правое заднее колесо. Средний мотор поворачивает всю переднюю ось. Блок EV3 стоит спереди между четырьмя белыми стойками.",
+  "Ein Lkw mit offener Ladefläche hinten. Ein großer Motor treibt das rechte Hinterrad an. Ein mittlerer Motor dreht die ganze Vorderachse. Der EV3-Stein steht vorn zwischen vier weißen Pfosten."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560, no extra parts.\nCables: 2 × 25 cm (drive motor and steering motor).\nSteering motor: port A. Drive motor: port B.\nFit the battery in the EV3 first. Later you must take two white posts off to reach it. The rechargeable pack and the plain cover both fit.\nFront, left and right are as seen by a driver. The front is where the EV3 stands, the bed is at the rear. Count all holes from the rear.\nPositive speed on B drives the truck backwards. Use negative speed to drive forward.\nThe motor turns only the right rear wheel, so the truck may pull to one side. Correct that with the steering.\nThe steering has no stops. Start with straight front wheels and steer at most 15° to each side. Let motor A hold (brake) while driving, or the front axle can swing aside.",
+  "Du trenger settene 45544 og 45560, ingen ekstra deler.\nKabler: 2 × 25 cm (drivmotor og styremotor).\nStyremotor: port A. Drivmotor: port B.\nSett batteriet i EV3-klossen først. Senere må du ta av to hvite stolper for å nå det. Både det oppladbare batteriet og det vanlige dekselet passer.\nForan, venstre og høyre er slik en fører ser det. Foran er der EV3-klossen står, lasteplanet er bak. Tell alle hull bakfra.\nPositiv fart på B kjører lastebilen bakover. Bruk negativ fart for å kjøre fremover.\nMotoren driver bare høyre bakhjul, så lastebilen kan trekke til én side. Rett det opp med styringen.\nStyringen har ingen stoppere. Start med rette forhjul og styr høyst 15° til hver side. La motor A holde (bremse) mens du kjører, ellers kan forakselen svinge til siden.",
+  "Нужны наборы 45544 и 45560, других деталей не требуется.\nКабели: 2 × 25 см (приводной и рулевой моторы).\nРулевой мотор: порт A. Приводной мотор: порт B.\nСначала вставьте батарею в блок EV3. Позже для доступа к ней придётся снять две белые стойки. Подходят и аккумулятор, и обычная крышка.\nПеред, лево и право указаны, как их видит водитель. Перед там, где стоит блок EV3, кузов сзади. Все отверстия считайте сзади.\nПоложительная скорость на B ведёт грузовик назад. Для движения вперёд задайте отрицательную скорость.\nМотор вращает только правое заднее колесо, поэтому грузовик может уводить в сторону. Исправляйте это рулём.\nУ руля нет упоров. Начинайте с прямых передних колёс и поворачивайте не больше чем на 15° в каждую сторону. Во время езды мотор A должен удерживать положение (тормозить), иначе передняя ось может уйти в сторону.",
+  "Du brauchst die Sets 45544 und 45560, keine weiteren Teile.\nKabel: 2 × 25 cm (Antriebsmotor und Lenkmotor).\nLenkmotor: Anschluss A. Antriebsmotor: Anschluss B.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Später musst du dafür zwei weiße Pfosten abnehmen. Akku und normale Abdeckung passen beide.\nVorn, links und rechts gelten aus Sicht des Fahrers. Vorn ist dort, wo der EV3-Stein steht, die Ladefläche ist hinten. Zähle alle Löcher von hinten.\nPositive Geschwindigkeit an B fährt den Lkw rückwärts. Nimm negative Geschwindigkeit, um vorwärts zu fahren.\nDer Motor dreht nur das rechte Hinterrad, darum kann der Lkw zur Seite ziehen. Gleiche das mit der Lenkung aus.\nDie Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern und lenke höchstens 15° zu jeder Seite. Lass Motor A beim Fahren halten (bremsen), sonst kann die Vorderachse zur Seite schwenken."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

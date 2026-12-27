@@ -3,5 +3,6 @@
   "api": [
     "east3r-bunny"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/east3r-bunny/model.ldr"
 }

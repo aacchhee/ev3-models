@@ -1,0 +1,221 @@
+0 Open Bed
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 // Model inspired by Fllcasts. See credits.json.
+0 // Lay the large motor on the table with the red hub at the rear. Push long blue pins, short end first, into the first and last hole on each side of its foot. Press a black 3L beam onto each pair.
+1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 1 -40 0 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 0 180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 40 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 0 180 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -40 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 40 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Press a white 15L beam onto the blue pins on each side. Use holes 11 and 13, counted from the rear.
+1 15 -60 0 80 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 60 0 80 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Push black pins from the outside into holes 2 and 8 of each white beam. Press a grey 13L beam onto each pair with holes 5 and 11. Its middle hole is in line with the red hub.
+1 0 -70 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -80 0 0 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 80 0 0 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // On the right, hold a yellow half bush between the motor and the white beam. Push a 10L axle from the outside through both beams and the half bush, to the middle of the red hub. Five and a half hole lengths stick out.
+1 14 45 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 100 0 0 1 0 0 0 1 0 0 0 1 3737.dat
+0 STEP
+0 // On the left, do the same with an 8L axle. This axle also sticks out five and a half hole lengths, but it must not reach the red hub. Push both half bushes up to the white beams.
+1 14 -45 0 0 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 0 -120 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+0 STEP
+0 // Slide a yellow half bush and two grey bushes onto each axle, up to the grey beam. Three hole lengths stay free. Turn the left axle by hand: it must spin without turning the motor.
+1 14 -95 0 0 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 95 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 71 -110 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -130 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 110 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 130 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // For the bed, lay two 5 × 7 frames in line, long sides across. Push two black pins from the outside into each left short side, beside the middle hole. Press a grey 13L beam onto them with holes 3, 5, 9 and 11.
+1 71 0 -120 -60 0 0 1 0 1 0 -1 0 0 64179.dat
+1 71 0 -120 60 0 0 1 0 1 0 -1 0 0 64179.dat
+1 0 -70 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -120 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -120 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -80 -120 0 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // Do the same on the right side with four black pins and another grey 13L beam.
+1 0 70 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -120 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -120 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 80 -120 0 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // Push black pins into holes 4, 8 and 12 of the left beam. Hang a grey 7L beam on the first pin and a 5 × 7 frame on the other two. Push three black pins from the inside into the lowest holes.
+1 0 -90 -120 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -100 -60 -60 0 -1 0 0 0 1 -1 0 0 32524.dat
+1 71 -100 -60 60 0 1 0 0 0 1 1 0 0 64179.dat
+1 0 -90 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold the bed above the motor. Press the three lower pins from the left into the grey 13L beam, in holes 4, 8 and 12. The bushes on the axle must not rub on the frame.
+0 STEP
+0 // Put black pins into the end holes of a grey 7L beam and the corner holes of a 5 × 7 frame. Press both onto the right side, again at holes 4, 8 and 12. Push the bed forward and back: it must stay firm.
+1 71 100 -60 -60 0 -1 0 0 0 1 -1 0 0 32524.dat
+1 0 90 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 100 -60 60 0 1 0 0 0 1 1 0 0 64179.dat
+1 0 90 0 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // On the table, hold the medium motor upright: red output down, the two tabs with three holes to the front. Push two black pins from the outside into each side near the red output.
+1 15 0 -30 480 1 0 0 0 0 -1 0 1 0 99455.dat
+1 0 -30 -40 460 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -40 500 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -40 460 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -40 500 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam onto each side with holes 11 and 13. The long ends point to the rear. Push black pins from the outside into holes 1 and 5.
+1 15 -40 -40 400 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 40 -40 400 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -50 -40 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -40 340 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -40 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -40 340 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey 5L beam upright onto each of these four pins with its middle hole.
+1 71 -60 -40 260 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 -60 -40 340 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 60 -40 260 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 60 -40 340 0 -1 0 0 0 1 -1 0 0 32316.dat
+0 STEP
+0 // Push a black pin from the outside into the top and the bottom hole of each upright beam.
+1 0 -70 0 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -80 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 0 340 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -80 340 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -80 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 0 340 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -80 340 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // On the left, press a grey 11L beam onto the two upper pins with holes 4 and 8. Press a grey 13L beam onto the two lower pins with holes 5 and 9.
+1 71 -80 -80 300 0 1 0 -1 0 0 0 0 1 32525.dat
+1 71 -80 0 300 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // On each white beam of the truck, push a long blue pin, short end first, into hole 14. Push a black pin into hole 15. Both go in from the outside.
+1 1 -80 0 200 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -70 0 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 80 0 200 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 70 0 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold the steering motor in front of the truck, red output down. Move it in from the left. Press the lower grey beam onto the blue and the black pin with holes 2 and 3.
+0 STEP
+0 // On the right, press a grey 13L beam onto the four lower pins with holes 2, 3, 5 and 9. Press a grey 11L beam onto the two upper pins with holes 4 and 8.
+1 71 80 0 300 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 80 -80 300 0 1 0 -1 0 0 0 0 1 32525.dat
+0 STEP
+0 // Build the front axle on the table: lay two grey 11L beams side by side, one hole apart. Push a blue axle pin, round end first, from below into each end hole. The picture shows it from below.
+1 71 0 -20 480 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -20 520 0 0 1 0 1 0 -1 0 0 32525.dat
+1 1 -100 -10 480 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -100 -10 520 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 100 -10 480 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 100 -10 520 0 -1 0 1 0 0 0 0 1 43093.dat
+0 STEP
+0 // Press a black block onto the two cross ends on each side. It joins both beams. The round hole points outwards.
+1 0 -100 0 500 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 100 0 500 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // Push black pins from below into holes 3 and 5 of the rear beam and hole 4 of the front beam, counted from the left. Press a black T beam onto all three pins. It keeps the front wheels in line with the motor.
+1 0 -20 -10 480 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -10 480 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -10 520 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 0 520 -1 0 0 0 1 0 0 0 -1 60484.dat
+0 STEP
+0 // Push a black pin from below into hole 7 of the rear beam. Press the round hole of a black 2L lever onto it. The cross hole of the lever sits under the middle hole of the beam.
+1 0 20 -10 480 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 0 480 0 0 1 0 1 0 -1 0 0 60483.dat
+0 STEP
+0 // Put a grey bush flush on one end of a 4L axle. Push the other end from below through the lever and the beam. One hole length sticks out at the top.
+1 0 0 -10 480 0 -1 0 1 0 0 0 0 1 3705.dat
+1 71 0 20 480 1 0 0 0 0 -1 0 1 0 3713.dat
+0 STEP
+0 // Hold a grey bush inside each black block. Push a 6L axle from the outside through the block, flush with the bush.
+1 71 -80 0 500 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 80 0 500 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -130 0 500 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 130 0 500 1 0 0 0 1 0 0 0 1 3706.dat
+0 STEP
+0 // Slide a grey bush and a yellow half bush onto each axle, close to the block. Both axles must turn freely.
+1 71 -120 0 500 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 120 0 500 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -135 0 500 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 135 0 500 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Put the tyres on the rims. Slide on both front wheels, deep side out, up to the half bush. Lock each one with a yellow half bush.
+1 71 -160 0 500 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -160 0 500 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 160 0 500 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 160 0 500 0 0 1 0 1 0 -1 0 0 41897.dat
+1 14 -185 0 500 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 185 0 500 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Lift the truck and push the upright axle from below into the red motor output, the lever at the rear. Turn the front axle 15° to each side by hand. If it feels stiff, move the grey bush down a little.
+0 STEP
+0 // Push black pins from the outside into holes 1 and 9 of each upper grey beam. Push one into hole 10 of each lower grey beam. They will carry the posts.
+1 0 -90 -80 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -80 360 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 360 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 360 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Take the EV3 with the battery fitted. Each long side has two upright rows of three holes. Push black pins into the top and bottom hole of every row.
+1 15 0 -240 280 -1 0 0 0 1 0 0 0 -1 95646.dat
+1 0 -90 -240 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -240 360 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 360 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -240 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -240 360 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 360 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Turn the EV3: screen up, ports A–D to the rear. Press two white 15L beams upright onto the left pins with holes 3 and 5, counted from the top. They are the left posts.
+1 15 -100 -140 200 0 -1 0 0 0 1 -1 0 0 32278.dat
+1 15 -100 -140 360 0 -1 0 0 0 1 -1 0 0 32278.dat
+0 STEP
+0 // Plug a 25 cm cable into the large motor along the green line. There is little room later. Lead its free end up and back over the motor to the bed.
+0 STEP
+0 // Move the EV3 in from the left, ports A–D to the bed. Press each post onto its pins with holes 11 and 15, counted from the top. The rear post takes the long blue pin at the bottom.
+0 STEP
+0 // Press the two right posts on with the same holes: 3 and 5 onto the EV3, 11 and 15 onto the grey beams.
+1 15 100 -140 200 0 -1 0 0 0 1 -1 0 0 32278.dat
+1 15 100 -140 360 0 -1 0 0 0 1 -1 0 0 32278.dat
+0 STEP
+0 // Slide on both rear wheels, deep side out, up to the grey bushes. Lock each one with a grey bush in the deep side.
+1 71 -160 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -160 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 160 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 160 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 -190 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 190 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Bring the drive cable up from the bed and plug it into port B.
+0 STEP
+0 // Run the second 25 cm cable from the steering motor along the right edge of the EV3, beside the screen, into port A. No cable may hang down to the front axle.
+0 STEP
+0 // Lift the truck once by the lower grey beams: the front axle must stay on. Set the front wheels straight by hand.
+0 STEP
+0 // To change the battery, unplug both cables and hold the EV3. Take off both left posts. Pull the EV3 out to the left.

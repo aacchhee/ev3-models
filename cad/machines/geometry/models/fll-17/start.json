@@ -1,0 +1,39 @@
+{
+ "name": "Ball Ramp Carrier",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "2780",
+   "count": 13
+  },
+  {
+   "part": "32278",
+   "count": 8
+  },
+  {
+   "part": "64178",
+   "count": 5
+  }
+ ],
+ "overview": [
+  "The ramp carries eight table tennis balls of 40 mm, four in each lane. A lane is 48 mm wide. Two balls cannot lie side by side, so they cannot wedge. Fill the lanes from above with the gate closed.",
+  "Rampen tar åtte bordtennisballer på 40 mm, fire i hver bane. En bane er 48 mm bred. To baller kan ikke ligge ved siden av hverandre, så de kan ikke kile seg fast. Fyll banene ovenfra med porten lukket.",
+  "Рампа вмещает восемь мячей для настольного тенниса диаметром 40 мм, по четыре на каждой дорожке. Ширина дорожки 48 мм. Два мяча не помещаются рядом и поэтому не заклинивают. Заполняйте дорожки сверху при закрытом шлагбауме.",
+  "Die Rampe trägt acht Tischtennisbälle mit 40 mm, vier in jeder Bahn. Eine Bahn ist 48 mm breit. Zwei Bälle passen nicht nebeneinander und können sich deshalb nicht verkeilen. Fülle die Bahnen von oben bei geschlossener Schranke."
+ ],
+ "before_you_start": [
+  "You need sets 45544 and 45560. Cables: 2 × 35 cm, left large motor to port B and right large motor to port C, seen from behind. 1 × 25 cm, medium motor to port D.\nA positive speed on motors B and C drives forward, gate first. A negative speed on motor D opens the gate, a positive speed closes it. Start with the gate closed and turn it 90°. Try it at low speed first. If the gate presses down instead of opening, swap the signs.\nReach the EV3 buttons from behind, under the ramp. The USB socket is at the front beside port D.\nThe rechargeable battery and the cover for six AA cells both fit. To change the battery, pull the whole rear bar straight back off the motors.",
+  "Du trenger settene 45544 og 45560. Kabler: 2 × 35 cm, venstre store motor til port B og høyre store motor til port C, sett bakfra. 1 × 25 cm, mellomstor motor til port D.\nPositiv fart på motor B og C kjører framover med porten først. Negativ fart på motor D åpner porten, positiv fart lukker den. Start med lukket port og drei den 90°. Prøv med lav fart først. Hvis porten presser ned i stedet for å åpne seg, bytter du fortegn.\nDu når knappene på EV3-klossen bakfra, under rampen. USB-kontakten er foran ved siden av port D.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Når du skal bytte batteri, trekker du hele den bakre bjelken rett bakover av motorene.",
+  "Нужны наборы 45544 и 45560. Кабели: 2 × 35 см, левый большой мотор в порт B и правый большой мотор в порт C, если смотреть сзади. 1 × 25 см, средний мотор в порт D.\nПоложительная скорость моторов B и C — движение вперёд, шлагбаумом вперёд. Отрицательная скорость мотора D открывает шлагбаум, положительная закрывает. Начинайте с закрытого шлагбаума и поворачивайте его на 90°. Сначала попробуйте на малой скорости. Если шлагбаум давит вниз, а не открывается, поменяйте знаки.\nДо кнопок блока EV3 можно дотянуться сзади, под рампой. Гнездо USB находится спереди рядом с портом D.\nПодходят и аккумулятор, и крышка для шести батареек AA. Чтобы сменить батарею, снимите всю заднюю балку с моторов прямо назад.",
+  "Du brauchst die Sets 45544 und 45560. Kabel: 2 × 35 cm, linker großer Motor an Anschluss B und rechter großer Motor an Anschluss C, von hinten gesehen. 1 × 25 cm, mittlerer Motor an Anschluss D.\nEine positive Geschwindigkeit an Motor B und C fährt vorwärts, Schranke voran. Eine negative Geschwindigkeit an Motor D öffnet die Schranke, eine positive schließt sie. Starte mit geschlossener Schranke und drehe sie um 90°. Probiere es zuerst mit wenig Tempo. Wenn die Schranke nach unten drückt, statt sich zu öffnen, tausche die Vorzeichen.\nDie Tasten des EV3 erreichst du von hinten unter der Rampe. Die USB-Buchse ist vorn neben Anschluss D.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Zum Batteriewechsel ziehst du den ganzen hinteren Balken gerade nach hinten von den Motoren."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

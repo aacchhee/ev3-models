@@ -1,0 +1,178 @@
+step,page,parts_box,holes,note
+1,2-3,same,same,
+2,4,same,same,
+3,5,same,same,
+4,6,same,same,
+5,7,same,same,
+6,8,same,same,
+7,9,same,same,
+8,10,same,same,"p. 10, part 1 of 2"
+9,10,same,same,"p. 10, part 2 of 2"
+10,11,same,same,
+11,12,same,same,
+12,13,same,same,
+13,14,same,same,"p. 14, part 1 of 4"
+14,14,same,same,"p. 14, part 2 of 4"
+15,14,same,same,"p. 14, part 3 of 4"
+16,14,same,same,"p. 14, part 4 of 4"
+17,15,same,same,"p. 15, part 1 of 3"
+18,15,same,same,"p. 15, part 2 of 3"
+19,15,same,same,"p. 15, part 3 of 3"
+20,16,same,same,"p. 16, part 1 of 2"
+21,16,same,same,"p. 16, part 2 of 2"
+22,17,same,same,
+23,18,same,same,"p. 18, part 1 of 3"
+24,18,same,same,"p. 18, part 2 of 3"
+25,18,same,same,"p. 18, part 3 of 3"
+26,19,same,same,
+27,20,same,same,
+28,21,same,same,"p. 21, part 1 of 2"
+29,21-22,same,same,"p. 21, part 2 of 2"
+30,23-24,same,same,
+31,25,same,same,
+32,26,same,same,
+33,27,same,same,
+34,28,same,same,
+35,29,same,same,
+36,30,same,same,"p. 30, part 1 of 3"
+37,30,same,same,"p. 30, part 2 of 3"
+38,30-31,same,same,"p. 30, part 3 of 3"
+39,32-33,same,same,
+40,34,same,same,
+41,35,same,same,
+42,36,same,same,
+43,37,same,same,
+44,38,same,same,
+45,39,same,same,
+46,40,same,same,
+47,41,same,same,"p. 41, part 1 of 2"
+48,41,same,same,"p. 41, part 2 of 2"
+49,42,same,same,"p. 42, part 1 of 2"
+50,42,same,same,"p. 42, part 2 of 2"
+51,43,same,same,
+52,44,same,same,"p. 44, part 1 of 4"
+53,44,same,same,"p. 44, part 2 of 4"
+54,44,same,same,"p. 44, part 3 of 4"
+55,44,same,same,"p. 44, part 4 of 4"
+56,45,same,same,"p. 45, part 1 of 5"
+57,45,same,same,"p. 45, part 2 of 5"
+58,45,same,same,"p. 45, part 3 of 5"
+59,45,same,same,"p. 45, part 4 of 5"
+60,45,same,same,"p. 45, part 5 of 5"
+61,46,same,same,
+62,47,same,same,"p. 47, part 1 of 3"
+63,47,same,same,"p. 47, part 2 of 3"
+64,47,same,same,"p. 47, part 3 of 3"
+65,48,same,same,"p. 48, part 1 of 2"
+66,48,same,same,"p. 48, part 2 of 2"
+67,49,same,same,
+68,50,same,same,"p. 50, part 1 of 3"
+69,50,"the ball pin 6628 of this page comes on p. 58",same,"p. 50, part 2 of 3. In its hole it would stop the lever before the bridge of p. 58 is in"
+70,50,same,same,"p. 50, part 3 of 3"
+71,51,same,same,
+72,52,same,same,
+73,53,same,same,"p. 53, part 1 of 2"
+74,53,same,same,"p. 53, part 2 of 2"
+75,54,same,same,"p. 54, part 1 of 3"
+76,54,same,same,"p. 54, part 2 of 3"
+77,54,same,same,"p. 54, part 3 of 3"
+78,55,same,same,
+79,56,same,same,
+80,57,same,same,"LEGO only turns the model. The bridge needs the target out to its stop"
+81,58,same,same,"p. 58, part 1 of 5"
+82,58,same,same,"p. 58, part 2 of 5"
+83,58,same,same,"p. 58, part 3 of 5"
+84,58,same,same,"p. 58, part 4 of 5. LEGO shows no way in. The lever swings forward about 14 degrees"
+85,58-59,"one ball pin 6628 more, from p. 50",same,"p. 58, part 5 of 5. LEGO 26 and 27"
+86,60,same,same,"p. 60, part 1 of 8"
+87,60,same,same,"p. 60, part 2 of 8"
+88,60,same,same,"p. 60, part 3 of 8"
+89,60,same,same,"p. 60, part 4 of 8. The four long blue pins were turned end for end after LEGO inset 3"
+90,60,same,same,"p. 60, part 5 of 8"
+91,60,same,same,"p. 60, part 6 of 8"
+92,60,same,same,"p. 60, part 7 of 8"
+93,60,same,same,"p. 60, part 8 of 8"
+94,61,same,same,
+95,62-63,same,same,
+96,64-65,same,same,
+97,66-67,same,same,
+98,68,same,same,
+99,69,same,same,
+100,70,same,same,
+101,71,same,same,
+102,72,same,same,
+103,73,same,same,
+104,74,same,same,"p. 74, part 1 of 2"
+105,74,same,same,"p. 74, part 2 of 2"
+106,75,same,same,
+107,76,same,same,
+108,77,same,same,
+109,78,same,same,"p. 78, part 1 of 4"
+110,78,same,same,"p. 78, part 2 of 4"
+111,78,same,same,"p. 78, part 3 of 4"
+112,78,same,same,"p. 78, part 4 of 4"
+113,79,same,same,"p. 79, part 1 of 3"
+114,79,same,same,"p. 79, part 2 of 3"
+115,79,same,same,"p. 79, part 3 of 3"
+116,80,same,same,"p. 80, part 1 of 2"
+117,80,same,same,"p. 80, part 2 of 2"
+118,81,same,same,
+119,82,same,same,"p. 82, part 1 of 3"
+120,82,same,same,"p. 82, part 2 of 3"
+121,82,same,same,"p. 82, part 3 of 3"
+122,83,same,same,
+123,84,same,same,
+124,85,same,same,"p. 85, part 1 of 2"
+125,85-86,same,same,"p. 85, part 2 of 2"
+126,86,same,same,
+127,87-88,same,same,
+128,89-90,same,same,
+129,91,same,same,"p. 91, part 1 of 4"
+130,91,same,same,"p. 91, part 2 of 4"
+131,91,same,same,"p. 91, part 3 of 4"
+132,91,same,same,"p. 91, part 4 of 4"
+133,92,same,same,"p. 92, part 1 of 2"
+134,92,same,same,"p. 92, part 2 of 2"
+135,93,same,same,"p. 93, part 1 of 2"
+136,93,same,same,"p. 93, part 2 of 2"
+137,94,same,same,"p. 94, part 1 of 4"
+138,94,same,same,"p. 94, part 2 of 4"
+139,94,same,same,"p. 94, part 3 of 4"
+140,94,same,same,"p. 94, part 4 of 4"
+141,95,same,same,"p. 95, part 1 of 2"
+142,95,same,same,"p. 95, part 2 of 2"
+143,96,same,same,
+144,97,"battery lid drawn as part of the EV3",same,"p. 97, part 1 of 2. Both batteries fit"
+145,97-98,same,same,"p. 97, part 2 of 2"
+146,99,same,same,
+147,100,same,same,
+148,101,same,same,
+149,102,same,same,
+150,103-104,same,same,
+151,105,same,same,
+152,106,same,same,
+153,107,same,same,
+154,108,same,same,
+155,109,same,same,
+156,110,same,same,
+157,111,same,same,"p. 111, part 1 of 3"
+158,111,same,same,"p. 111, part 2 of 3"
+159,111,same,same,"p. 111, part 3 of 3"
+160,112,same,same,
+161,113,same,same,"p. 113, part 1 of 2"
+162,113,same,same,"p. 113, part 2 of 2"
+163,114-115,same,same,
+164,116,same,same,
+165,117,same,same,
+166,118,same,same,"p. 118, part 1 of 4"
+167,118,same,same,"p. 118, part 2 of 4"
+168,118,same,same,"p. 118, part 3 of 4"
+169,118,same,same,"p. 118, part 4 of 4"
+170,119,same,same,
+171,120,same,same,"p. 120, part 1 of 2"
+172,120,same,same,"p. 120, part 2 of 2"
+173,121,same,same,
+174,122,same,same,"p. 122, part 1 of 2"
+175,122,same,same,"p. 122, part 2 of 2"
+176,123,same,same,"p. 123, part 1 of 2"
+177,123,same,same,"p. 123, part 2 of 2"

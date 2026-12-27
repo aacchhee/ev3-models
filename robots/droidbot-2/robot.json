@@ -3,5 +3,6 @@
   "api": [
     "droidbot-2"
   ],
-  "guide": "illustrated"
+  "guide": "illustrated",
+  "model": "cad/classroom/geometry/models/droidbot-2/model.ldr"
 }

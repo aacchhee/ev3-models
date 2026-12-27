@@ -2,6 +2,10 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/porter/model.ldr)
+
+[Build notes](../../cad/classroom/geometry/models/porter/BUILD.md)
+
 Source · [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf)
 
 [Python profiles](profile.json) · `porter`

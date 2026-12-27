@@ -1,0 +1,165 @@
+0 Paddle Skiff
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 // Model inspired by Fllcasts. See credits.json.
+0 // Hold a large motor upside down, red hub to the front. Push long blue pins halfway through both end holes of the narrow rib below. Press a grey 9L beam onto each side with holes 1 and 3, the long ends to the front.
+1 15 -60 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
+1 1 -60 60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -60 60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -80 60 0 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 -40 60 0 0 1 0 -1 0 0 0 0 1 40490.dat
+0 STEP
+0 // Prepare the second large motor in the same way.
+1 15 60 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
+1 1 60 60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 60 60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 40 60 0 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 80 60 0 0 1 0 -1 0 0 0 0 1 40490.dat
+0 STEP
+0 // Build a runner on the table. Push black pins from above into holes 1 and 13 of a white 15L beam. Push black pins from below into holes 12 and 14.
+1 15 -60 80 200 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 -60 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 70 300 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 90 280 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 90 320 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Press the round hole of a grey block onto the rear pin, its cross hole to the rear. Press a red 3L beam onto pin 13 with its rear hole. Press a black 3L beam onto the two lower pins as a shoe.
+1 71 -60 60 40 1 0 0 0 0 -1 0 1 0 6536.dat
+1 4 -60 60 320 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 -60 100 300 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 // Hold a second grey block over hole 3, turned the same way. Push a long blue pin from above through its round hole into hole 3, long end first. Push another through the red beam into hole 15.
+1 71 -60 60 80 1 0 0 0 0 -1 0 1 0 6536.dat
+1 1 -60 60 100 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -60 60 340 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Build a second runner in the same way. Start again with a white 15L beam and four black pins.
+1 15 60 80 200 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 60 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 70 300 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 90 280 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 90 320 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Add two grey blocks, a red 3L beam and the black shoe, as in steps 4 and 5. Push in the two long blue pins from above, long end first, into holes 3 and 15.
+1 71 60 60 40 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 60 60 80 1 0 0 0 0 -1 0 1 0 6536.dat
+1 4 60 60 320 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 60 100 300 1 0 0 0 1 0 0 0 1 32523.dat
+1 1 60 60 100 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 60 340 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Set each motor on a runner from above. The grey blocks go up between the two grey beams, in front of the motor. Both motors now look the same.
+0 STEP
+0 // Left motor: push a 4L axle through hole 7 of both beams and the block. Push another through hole 9. Press a yellow half bush onto each axle end.
+1 0 -60 60 40 1 0 0 0 1 0 0 0 1 3705.dat
+1 14 -25 60 40 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -95 60 40 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 -60 60 80 1 0 0 0 1 0 0 0 1 3705.dat
+1 14 -25 60 80 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -95 60 80 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Lock the blocks of the right motor in the same way.
+1 0 60 60 40 1 0 0 0 1 0 0 0 1 3705.dat
+1 14 25 60 40 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 95 60 40 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 60 60 80 1 0 0 0 1 0 0 0 1 3705.dat
+1 14 25 60 80 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 95 60 80 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Take the right motor. Push two 12L axles from the right through the front and the rear hole of its fork at the back. On the right, one and a half hole lengths stick out.
+1 0 0 0 -140 1 0 0 0 1 0 0 0 1 3708.dat
+1 0 0 0 -180 1 0 0 0 1 0 0 0 1 3708.dat
+0 STEP
+0 // From the left, slide a grey 3L beam onto both axles with its end holes. Slide on the gyro sensor, arrows up and socket to the front. Slide on a second grey 3L beam.
+1 71 20 0 -160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 15 0 0 -160 1 0 0 0 1 0 0 0 1 99380.dat
+1 71 -20 0 -160 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Slide the left motor onto both axles from the left. Push everything together until no gap is left. Both axles stick out equally far on the left and right.
+0 STEP
+0 // Push a grey bush onto all four axle ends, tight against the motors. Lift the model by the sensor: the motors must not move apart.
+1 71 -100 0 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -100 0 -180 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 100 0 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 100 0 -180 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Fit the battery in the EV3. Plug a 25 cm cable into port B and another into port C. Later there is no room for your fingers there.
+1 15 0 -40 220 -1 0 0 0 1 0 0 0 -1 95646.dat
+0 STEP
+0 // Turn ports A–D towards the motors and press the EV3 onto the four blue pins until it sits flat. For a new battery, unplug the cables at the motors and at the sensor. Pull the EV3 straight up.
+0 STEP
+0 // Run the cable from port B to the rear over the left motor and plug it into the motor. Keep it above the motor, away from the red hub.
+0 STEP
+0 // Run the cable from port C over the right motor in the same way.
+0 STEP
+0 // On the right side of the EV3, find the upright row of three holes at the front. Push long blue pins, short end first, into its top and bottom hole.
+1 1 100 -40 300 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 0 300 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Run the 35 cm cable from the gyro sensor between the two pins and into port 2. Pull the spare cable through to the front of the EV3. Press a grey 3L beam onto the pins as a clip.
+1 71 120 -20 300 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Build a paddle wheel on the table. Push red 2L axles into two opposite cross holes next to the middle of a 40-tooth gear and grey 3L axles into the other two. On one side of the gear all four end flush.
+1 71 -120 0 0 0 0 1 0 1 0 -1 0 0 3649.dat
+1 4 -130 -20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 -130 20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 -140 0 -20 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -140 0 20 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Slide a grey 13L beam onto the red axles with the two holes next to its middle. Slide a second one onto the grey axles, crosswise over the first. The middle holes of both beams and the gear line up.
+1 71 -140 0 0 0 1 0 0 0 1 1 0 0 41239.dat
+1 71 -160 0 0 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // Push black pins from the outside into all four arms: into the last hole and the third hole from the end.
+1 0 -150 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 -120 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 120 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 0 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press red 3L beams onto the beam next to the gear. Press blue 3L beams onto the outer beam. These are the feet.
+1 4 -160 -100 0 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 -160 100 0 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 -180 0 -100 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 -180 0 100 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Push a grey bush onto an 8L axle until it is flush with one end. Push the axle from the outside through both beams and the gear. Slide a second grey bush on, tight against the gear: three hole lengths of the axle stick out.
+1 0 -110 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 -180 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -100 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Build a second wheel in the same way. Start with the gear, the four short axles and the two crossed beams.
+1 71 120 0 0 0 0 1 0 1 0 -1 0 0 3649.dat
+1 4 130 -20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 140 0 -20 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 140 0 20 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 140 0 0 0 1 0 0 0 1 1 0 0 41239.dat
+1 71 160 0 0 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // Push the eight black pins from the outside into the four arms.
+1 0 150 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -120 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 120 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 0 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press on the two red and two blue feet. Push the 8L axle with its bush through the middle. Slide the second bush on, tight against the gear.
+1 4 160 -100 0 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 160 100 0 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 180 0 -100 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 180 0 100 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 110 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 180 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 100 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Lift the model. Push the long axle of each wheel into a red motor hub from the outside, up to the grey bush. Turn the wheels so that all red feet stand straight up and down.
+0 STEP
+0 // Turn both wheels slowly by hand: no foot may touch a beam or a cable. Set all red feet upright before each start. After a few minutes of walking, check the four short axles in each gear and push them in again.

@@ -1,0 +1,174 @@
+0 Upright Rover, own design
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts
+0 // You need one Core set 45544 and one Expansion set 45560. Fit the battery first, the motors cover it later. Stand the EV3 up with the screen towards you and ports A to D at the top. The screen side is the front.
+1 15 0 0 0 1 0 0 0 0 -1 0 1 0 95646.dat
+0 STEP
+0 // Each side has two rows of three holes that run from front to back, one near the top and one near the bottom. Press black pins into the first and the last hole of all four rows.
+1 0 -90 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -80 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 80 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 80 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Slide a white double-bent beam onto each upper pair of pins. Its front end turns down. Three holes stick out behind the rear pin.
+1 15 -100 -80 -60 0 1 0 1 0 0 0 0 -1 32009.dat
+1 15 100 -80 -60 0 1 0 1 0 0 0 0 -1 32009.dat
+0 STEP
+0 // Press a grey 11L beam onto each lower pair of pins. Eight holes stick out to the front.
+1 71 -100 80 -60 0 1 0 -1 0 0 0 0 1 32525.dat
+1 71 100 80 -60 0 1 0 -1 0 0 0 0 1 32525.dat
+0 STEP
+0 // Press the cross end of a blue axle pin into the bottom hole of each white beam. The round end points out. Press a black pin into the middle hole of each grey 11L beam, also pointing out.
+1 1 -110 0 -60 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 110 0 -60 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -110 80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // On each side press an upright grey 9L beam onto both pins with holes 1 and 5 from the top. Its bottom hole stays empty.
+1 71 -120 80 -60 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 120 80 -60 0 1 0 0 0 1 1 0 0 40490.dat
+0 STEP
+0 // Press the cross end of a blue axle pin into the last hole of each white beam. Press a black pin into the third hole from the end. The pins point out.
+1 0 -110 -80 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -110 -80 100 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 110 -80 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 110 -80 100 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Stand the two large motors side by side, sockets at the top. The red hubs are at the bottom, on the side of the EV3. Each motor has two rows of three holes on top. Press black pins into the end holes of both rows.
+1 15 -80 120 140 1 0 0 0 0 1 0 -1 0 95658.dat
+1 0 -60 -90 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -60 -90 240 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -100 -90 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -100 -90 240 0 1 0 1 0 0 0 0 -1 2780.dat
+1 15 80 120 140 1 0 0 0 0 1 0 -1 0 95658.dat
+1 0 60 -90 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 -90 240 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 100 -90 160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 100 -90 240 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Press two grey 11L beams across both motors. Each beam sits on four pins with holes 1 and 3 from each end. The gap between the beams stays free for the cables.
+1 71 0 -100 160 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -100 240 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // Look at the outer side of each motor, at the upper row of three holes. Press a black pin into the top hole and the cross end of a blue axle pin into the middle hole. The pins point out.
+1 0 -110 -60 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -110 -40 140 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 110 -60 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 110 -40 140 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Stand the motor pair behind the EV3. On each side press a grey 3×5 angle beam onto the four pins. The long arm points forward, the short arm down. Both red hubs must be at the same height.
+1 71 -120 -80 60 0 -1 0 1 0 0 0 0 1 32526.dat
+1 71 120 -80 60 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 // The red hubs must turn freely, at least 3 mm away from the battery. Push a grey 7L axle into each hub from outside until it is flush inside. Slide a grey bush and then a yellow half bush up to each hub.
+1 71 -120 120 140 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -120 120 140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -135 120 140 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 71 120 120 140 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 120 120 140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 135 120 140 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Pull a 56 mm tyre onto each grey six-spoke rim. Slide the wheels on with the deep side out. Prop up the front of the EV3 until the nose is on.
+1 71 -160 120 140 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -160 120 140 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 160 120 140 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 160 120 140 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Lock each wheel with a yellow half bush, flush with the axle end. Turn both wheels by hand. They must turn freely.
+1 14 -185 120 140 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 185 120 140 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Build the nose on the table. Hold a curved black panel so that the edge with five holes points down. Press black pins into holes 2 and 4 of this edge.
+1 0 0 80 -200 0 0 -1 0 1 0 1 0 0 11954.dat
+1 0 -40 90 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 90 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Turn the second panel the other way up and press it on from below. The hollow sides of both panels face forward, the smooth curved sides face back.
+1 0 0 100 -200 0 0 1 0 -1 0 1 0 0 11954.dat
+0 STEP
+0 // Work on the back of the nose. At each end of the upper and the lower edge, press the short ends of two long blue pins into holes 1 and 3.
+1 1 -40 40 -200 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -80 40 -200 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 40 -200 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 80 40 -200 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -40 140 -200 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -80 140 -200 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 140 -200 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 80 140 -200 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Slide a black 3L beam onto each upper pair and a blue 3L beam onto each lower pair. The middle hole of each beam stays empty.
+1 0 -60 40 -200 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 60 40 -200 0 0 1 1 0 0 0 1 0 32523.dat
+1 1 -60 140 -200 0 0 1 1 0 0 0 1 0 32523.dat
+1 1 60 140 -200 0 0 1 1 0 0 0 1 0 32523.dat
+0 STEP
+0 // Press a grey 9L beam onto the upper row of four pins and a second one onto the lower row. The 3L beams keep both away from the curved panels.
+1 71 0 40 -180 0 0 1 1 0 0 0 1 0 40490.dat
+1 71 0 140 -180 0 0 1 1 0 0 0 1 0 40490.dat
+0 STEP
+0 // Press two black pins into holes 4 and 6 of the lower 9L beam from behind. Press the ball holder onto them with its two outer holes. Its opening points down.
+1 0 -20 140 -170 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 20 140 -170 0 1 0 0 0 1 1 0 0 2780.dat
+1 72 0 180 -160 1 0 0 0 0 -1 0 1 0 92911.dat
+0 STEP
+0 // Press the steel ball in from below until it clicks. It must roll freely.
+1 494 0 180 -160 1 0 0 0 1 0 0 0 1 99948.dat
+0 STEP
+0 // Work from behind, as in the picture. Count the holes of the upper grey 9L beam from the left. Press the short ends of two long blue pins into holes 2 and 4.
+1 1 20 40 -160 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 60 40 -160 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Slide two grey 2L cross blocks onto each blue pin with the round hole. The cross holes are on top and point sideways.
+1 71 20 20 -160 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 20 20 -140 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 60 20 -160 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 60 20 -140 1 0 0 0 1 0 0 0 1 6536.dat
+0 STEP
+0 // Put the ultrasonic sensor between the two pairs of cross blocks. Its eyes look forward over the black panels. The cable socket at the back stays free.
+1 15 40 20 -160 1 0 0 0 1 0 0 0 1 95652.dat
+0 STEP
+0 // Push two grey 3L axles sideways through the blocks and through the middle and the rear hole of the sensor.
+1 71 40 20 -160 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 40 20 -140 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Each end of the nose has four holes, one above the other. Press two black pins from outside into the two middle holes.
+1 0 -110 80 -200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 100 -200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 80 -200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 100 -200 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a black pin from outside into the front hole of each grey 11L beam. These two pins will hold the nose.
+1 0 -110 80 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 80 -160 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold the nose in front of the two grey 11L beams. On each side press a grey 3×5 angle beam onto the three pins. The short arm points back, the long arm down.
+1 71 -120 160 -200 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 71 120 160 -200 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 STEP
+0 // The nose now hangs on the two 11L beams. Check that it sits straight. Press a black pin into the bottom hole of each 3×5 angle beam and of each upright 9L beam. These four pins point in.
+1 0 -110 160 -200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 160 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 160 -200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 160 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey 9L beam onto each pair of pins from inside. Use holes 1 and 8, counted from the front. Hole 9 stays free.
+1 71 -100 160 -120 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 100 160 -120 0 1 0 -1 0 0 0 0 1 40490.dat
+0 STEP
+0 // Lay the rover on its motors, with ports 1 to 4 towards you. Plug a cable into port 4 and lead it flat to the nose.
+0 STEP
+0 // Push a black 12L axle through hole 9 of both lower 9L beams. The cable runs between the axle and the EV3.
+1 0 0 160 -40 1 0 0 0 1 0 0 0 1 3708.dat
+0 STEP
+0 // Lock each axle end with a yellow half bush. Lead the cable up between screen and nose to the sensor.
+1 14 -115 160 -40 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 115 160 -40 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Stand the rover up. Seen from behind, the left motor goes to port B and the right one to port C.
+0 STEP
+0 // Stand the rover on the floor. Both wheels and the steel ball must touch it. The sensor cable must not touch the floor.

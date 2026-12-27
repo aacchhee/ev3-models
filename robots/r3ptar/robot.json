@@ -3,5 +3,6 @@
   "api": [
     "r3ptar"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/rovers/geometry/models/r3ptar/model.ldr"
 }

@@ -2,6 +2,10 @@
 
 Red · incomplete steps
 
+[LDraw model](../../cad/projects/geometry/models/balanc3r/model.ldr)
+
+[Build notes](../../cad/projects/geometry/models/balanc3r/BUILD.md)
+
 Source · [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/)
 
 [Python profiles](profile.json) · `balanc3r`, `balanc3r-remote`

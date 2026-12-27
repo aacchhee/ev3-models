@@ -1,0 +1,37 @@
+{
+ "name": "Open Axle",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [
+  {
+   "part": "99455",
+   "colour": 15,
+   "count": 1,
+   "name": [
+    "EV3 medium motor (45503)",
+    "Mellomstor EV3-motor (45503)",
+    "средний мотор EV3 (45503)",
+    "mittlerer EV3-Motor (45503)"
+   ]
+  }
+ ],
+ "overview": [
+  "A car with two medium motors. One motor drives both rear wheels through an open differential, so the two wheels can turn at different speeds in a curve. The other motor turns the whole front axle to steer.",
+  "En bil med to mellomstore motorer. Den ene motoren driver begge bakhjulene gjennom et åpent differensial, så de to hjulene kan gå ulikt fort i en sving. Den andre motoren dreier hele forakselen for å styre.",
+  "Машина с двумя средними моторами. Один мотор вращает оба задних колеса через открытый дифференциал, поэтому в повороте колёса могут вращаться с разной скоростью. Другой мотор поворачивает всю переднюю ось.",
+  "Ein Auto mit zwei mittleren Motoren. Ein Motor treibt über ein offenes Differenzial beide Hinterräder an, deshalb können sie in einer Kurve verschieden schnell drehen. Der andere Motor dreht zum Lenken die ganze Vorderachse."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560 and one extra EV3 medium motor. The two sets contain only one.\nCables: 2 × 25 cm (drive motor and steering motor).\nSteering motor: port A. Drive motor: port B.\nFit the battery in the EV3 first. The rechargeable pack and the plain cover both fit. To change it, unplug both cables and pull the EV3 straight up. When you press it back on, hold both crossbars level.\nFront, left and right are as seen by a driver. The front is where the steering motor stands upright.\nBy calculation, positive speed drives forward on port B and steers to the left on port A. Run both motors slowly the first time. If one turns the wrong way, use the opposite sign for its speed.\nThe steering has no stops. Start with straight front wheels and steer at most 10° to each side.\nThe EV3 sits high. By calculation the car tips over sideways at about 44°. Drive slowly in curves, on a flat floor.",
+  "Du trenger settene 45544 og 45560 og én ekstra mellomstor EV3-motor. De to settene inneholder bare én.\nKabler: 2 × 25 cm (drivmotor og styremotor).\nStyremotor: port A. Drivmotor: port B.\nSett batteriet i EV3-klossen først. Både det oppladbare batteriet og det vanlige dekselet passer. Når du skal bytte, trekker du begge kablene ut og drar EV3-klossen rett opp. Når du trykker den på igjen, holder du begge tverrbjelkene vannrett.\nForan, venstre og høyre er slik en fører ser det. Foran er der styremotoren står loddrett.\nBeregnet gir positiv fart kjøring fremover på port B og styring mot venstre på port A. Kjør begge motorene sakte første gang. Hvis en går feil vei, bruker du motsatt fortegn på farten.\nStyringen har ingen stoppere. Start med rette forhjul og styr høyst 10° til hver side.\nEV3-klossen sitter høyt. Beregnet velter bilen sidelengs ved omtrent 44°. Kjør sakte i svinger, på flatt gulv.",
+  "Нужны наборы 45544 и 45560 и ещё один средний мотор EV3. В двух наборах есть только один.\nКабели: 2 × 25 см (приводной и рулевой моторы).\nРулевой мотор: порт A. Приводной мотор: порт B.\nСначала вставьте батарею в блок EV3. Подходят и аккумулятор, и обычная крышка. Чтобы сменить батарею, отсоедините оба кабеля и снимите блок EV3 прямо вверх. Когда ставите его обратно, держите обе поперечные балки горизонтально.\nПеред, лево и право указаны, как их видит водитель. Перед там, где вертикально стоит рулевой мотор.\nПо расчёту положительная скорость на порту B ведёт машину вперёд, а на порту A поворачивает её влево. В первый раз запускайте оба мотора медленно. Если мотор вращается не в ту сторону, поменяйте знак скорости.\nУ руля нет упоров. Начинайте с прямых передних колёс и поворачивайте не больше чем на 10° в каждую сторону.\nБлок EV3 стоит высоко. По расчёту машина опрокидывается набок примерно при 44°. В поворотах двигайтесь медленно, только по ровному полу.",
+  "Du brauchst die Sets 45544 und 45560 und einen zusätzlichen mittleren EV3-Motor. Die beiden Sets enthalten nur einen.\nKabel: 2 × 25 cm (Antriebsmotor und Lenkmotor).\nLenkmotor: Anschluss A. Antriebsmotor: Anschluss B.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Akku und normale Abdeckung passen beide. Zum Wechseln ziehst du beide Kabel heraus und den EV3-Stein gerade nach oben ab. Beim Aufdrücken hältst du beide Querbalken waagerecht.\nVorn, links und rechts gelten aus Sicht des Fahrers. Vorn ist dort, wo der Lenkmotor aufrecht steht.\nRechnerisch fährt positive Geschwindigkeit an Anschluss B vorwärts und lenkt an Anschluss A nach links. Lass beide Motoren beim ersten Mal langsam laufen. Dreht einer falsch herum, nimm für seine Geschwindigkeit das andere Vorzeichen.\nDie Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern und lenke höchstens 10° zu jeder Seite.\nDer EV3-Stein sitzt hoch. Rechnerisch kippt das Auto bei etwa 44° zur Seite. Fahre in Kurven langsam und auf ebenem Boden."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

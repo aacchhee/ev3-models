@@ -2,6 +2,10 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/roost3r/model.ldr)
+
+[Build notes](../../cad/classroom/geometry/models/roost3r/BUILD.md)
+
 Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf)
 
 [Python profiles](profile.json) · `roost3r`

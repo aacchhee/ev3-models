@@ -1,0 +1,120 @@
+0 Locking Frame Carrier
+0 Name: model.ldr
+0 Author: Brick Studio
+0 Our own design. Model inspired by Fllcasts.
+0 // You need the sets 45544 and 45560. Fit the battery first. Lay the EV3 down with the display up and ports A–D towards you. This is the front. Left and right are as you see them from behind, so port D is on the right.
+1 15 0 -120 -120 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Push the short ends of two blue 3L pins into the top and bottom holes of the front vertical row on each side.
+1 1 -100 -120 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 -80 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 -120 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -80 -40 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // On the right side (port D), press holes 5 and 7 of a grey 7L beam onto the blue pins. On the left side, press on holes 3 and 5 of a grey 5L beam. Count from the top.
+1 71 -100 -120 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 100 -140 -40 0 -1 0 0 0 1 -1 0 0 32524.dat
+0 STEP
+0 // On each side, push a black pin into the EV3 two holes behind the top blue pin. Hang a white double bend on it by its third hole from the top. Its lower end points back.
+1 0 -90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 0 90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+0 STEP
+0 // Push the short end of a blue 3L pin from outside into hole 6 of each white double bend, counted from the top. The long end sticks out.
+1 1 -120 -60 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 120 -60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // On each side, push one grey 3×5 angle onto the three blue tips. Its short arm points back. Push a black pin into its bend for the motor.
+1 71 -120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a large motor onto each pair of black and blue pins, through the end holes of its upper tab. Both red hubs are at the front and face outwards. The cable sockets are at the back.
+1 15 -140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Turn the robot upside down. Push the short end of a blue 3L pin from inside into the rear hole of each inner motor tab.
+1 1 -100 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Hang a white 3×5 angle on each blue pin by the end hole of its short arm. The long arm points back.
+1 15 -100 40 -260 0 1 0 -1 0 0 0 0 1 32526.dat
+1 15 100 40 -260 0 1 0 -1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Go back to the white double bends from step 4. Push the cross end of a blue axle pin from inside into the cross hole at each rear tip.
+1 1 -90 0 -160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 90 0 -160 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Take a grey 3×5 angle for each side. Push the short end of a blue 3L pin into the end hole of its long arm.
+1 1 -100 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 -80 0 -140 0 1 0 1 0 0 0 0 -1 32526.dat
+1 1 100 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 80 0 -140 0 1 0 1 0 0 0 0 -1 32526.dat
+0 STEP
+0 // Press each grey angle on from inside, short arm at the back and pointing away from the EV3. Its next two holes go onto the two waiting pins. The long blue end goes out through the white double bend into the motor tab.
+0 STEP
+0 // Push the short end of a blue 3L pin into hole 2 from the front of each loose grey 7L beam. Push the long end inwards through both the white and the grey 3×5 angle.
+1 71 -120 40 -260 0 1 0 1 0 0 0 0 -1 32524.dat
+1 1 -100 40 -220 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 120 40 -260 0 1 0 1 0 0 0 0 -1 32524.dat
+1 1 100 40 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Push a red stop pin from outside through hole 1 of each grey 7L beam into the white angle. Its red collar stays outside.
+1 4 -120 40 -200 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 120 40 -200 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Push the round end of a tan axle pin from outside into the rear hole of each grey 7L beam. Press a thin pulley onto each cross end and leave a tiny gap to the beam. Both pulleys must turn easily.
+1 19 -130 40 -320 -1 0 0 0 1 0 0 0 -1 3749.dat
+1 72 -135 40 -320 0 0 -1 0 1 0 1 0 0 4185b.dat
+1 19 130 40 -320 1 0 0 0 1 0 0 0 1 3749.dat
+1 72 135 40 -320 0 0 1 0 1 0 -1 0 0 4185b.dat
+0 STEP
+0 // Turn the robot the right way up. Push a grey 5L axle into each red hub from outside until it is flush on the inner side. Slide a grey bush onto each axle up to the hub.
+1 71 -160 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 160 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 -180 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 180 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Plug in the motors with 35 cm cables. The left motor goes to port B, the right motor to port C. Lead the cables forward over the motors, beside the EV3. They must stay away from the wheels.
+0 STEP
+0 // Press a 56 mm tyre onto each six-spoke rim. Push the wheels on, deep side out, until they stop at the bush. Turn both wheels by hand. The tyres must not touch the motors or the cables.
+1 71 -210 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -210 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 210 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 210 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Build the support on the table. Hold a white 3×5 angle with its short arm on top, pointing back. Lay a black three-hole block against each face of this short arm.
+1 15 80 -160 -40 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 60 -240 -60 1 0 0 0 0 -1 0 1 0 32184.dat
+1 0 100 -240 -60 1 0 0 0 0 -1 0 1 0 32184.dat
+0 STEP
+0 // Push a grey 3L axle through the angle and both blocks at each end. The middle holes of the blocks point up.
+1 71 80 -240 -40 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 80 -240 -80 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Build the frame on the table. Hold a grey 5×7 frame upright. Push the short ends of four blue 3L pins into both long edges. Use the lowest hole and the third round hole from the bottom.
+1 71 100 -320 -60 0 1 0 0 0 1 1 0 0 64179.dat
+1 1 80 -260 -20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 80 -260 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 80 -340 -20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 80 -340 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Press a second grey frame onto the long blue ends with its long edges level. Its lower edge is flush with the first frame. It sticks out two studs at the back as a handle.
+1 71 80 -300 -80 0 -1 0 1 0 0 0 0 1 64179.dat
+0 STEP
+0 // Press a third upright frame onto the four blue tips.
+1 71 60 -320 -60 0 1 0 0 0 1 1 0 0 64179.dat
+0 STEP
+0 // Push a black pin into the top hole of each black block.
+1 0 60 -250 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 100 -250 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Press the frame down onto both pins at once, handle to the back. The pins go into the middle hole under each upright frame.
+0 STEP
+0 // At port D, hold the white arm against the inner side of the upright grey 7L beam. Push in two red stop pins from the display side. White holes 3 and 5 from the bend meet grey holes 1 and 3 from the top.
+1 4 80 -200 -40 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 80 -160 -40 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // Pull lightly on the empty frame. It must not twist or come loose. Then test it with a light load only.

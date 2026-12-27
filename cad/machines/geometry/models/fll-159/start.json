@@ -1,0 +1,39 @@
+{
+ "name": "Twin Ball Collector",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "3713",
+   "count": 4
+  },
+  {
+   "part": "60485",
+   "count": 1
+  },
+  {
+   "part": "64178",
+   "count": 1
+  }
+ ],
+ "overview": [
+  "The robot collects two table tennis balls of 40 mm, one in each lane. Drive slowly at the balls while the paddles turn. A paddle rolls the ball back to the white stop beam.",
+  "Roboten samler to bordtennisballer på 40 mm, en i hver bane. Kjør sakte mot ballene mens skovlene går rundt. En skovl ruller ballen bak til den hvite stoppbjelken.",
+  "Робот собирает два мяча для настольного тенниса диаметром 40 мм, по одному на каждой дорожке. Медленно подъезжайте к мячам, пока лопасти вращаются. Лопасть закатывает мяч назад к белой балке-упору.",
+  "Der Roboter sammelt zwei Tischtennisbälle mit 40 mm, einen in jeder Bahn. Fahre langsam auf die Bälle zu, während sich die Schaufeln drehen. Eine Schaufel rollt den Ball nach hinten zum weißen Anschlagbalken."
+ ],
+ "before_you_start": [
+  "You need sets 45544 and 45560. Cables: 2 × 35 cm, left large motor to port B and right large motor to port C, seen from behind. 1 × 25 cm, medium motor to port D.\nA positive speed on motors B and C drives forward, paddles first. A negative speed on motor D rolls the balls in, a positive speed pushes them out. Try it at low speed first. If the balls roll out instead of in, swap the signs.\nStop the shaft with the red or the grey paddles pointing down. Then the balls cannot roll out. The USB socket is at the front beside port D.\nThe rechargeable battery and the cover for six AA cells both fit. To change the battery, pull the whole rear bar straight back off the motors.",
+  "Du trenger settene 45544 og 45560. Kabler: 2 × 35 cm, venstre store motor til port B og høyre store motor til port C, sett bakfra. 1 × 25 cm, mellomstor motor til port D.\nPositiv fart på motor B og C kjører framover med skovlene først. Negativ fart på motor D ruller ballene inn, positiv fart skyver dem ut. Prøv med lav fart først. Hvis ballene ruller ut i stedet for inn, bytter du fortegn.\nStopp akselen med de røde eller de grå skovlene pekende ned. Da kan ikke ballene rulle ut. USB-kontakten er foran ved siden av port D.\nBåde det oppladbare batteriet og lokket for seks AA-batterier passer. Når du skal bytte batteri, trekker du hele den bakre bjelken rett bakover av motorene.",
+  "Нужны наборы 45544 и 45560. Кабели: 2 × 35 см, левый большой мотор в порт B и правый большой мотор в порт C, если смотреть сзади. 1 × 25 см, средний мотор в порт D.\nПоложительная скорость моторов B и C — движение вперёд, лопастями вперёд. Отрицательная скорость мотора D закатывает мячи внутрь, положительная выталкивает их. Сначала попробуйте на малой скорости. Если мячи выкатываются, поменяйте знаки.\nОстанавливайте вал так, чтобы красные или серые лопасти смотрели вниз. Тогда мячи не выкатятся. Гнездо USB находится спереди рядом с портом D.\nПодходят и аккумулятор, и крышка для шести батареек AA. Чтобы сменить батарею, снимите всю заднюю балку с моторов прямо назад.",
+  "Du brauchst die Sets 45544 und 45560. Kabel: 2 × 35 cm, linker großer Motor an Anschluss B und rechter großer Motor an Anschluss C, von hinten gesehen. 1 × 25 cm, mittlerer Motor an Anschluss D.\nEine positive Geschwindigkeit an Motor B und C fährt vorwärts, Schaufeln voran. Eine negative Geschwindigkeit an Motor D rollt die Bälle herein, eine positive schiebt sie hinaus. Probiere es zuerst mit wenig Tempo. Wenn die Bälle hinausrollen statt herein, tausche die Vorzeichen.\nHalte die Welle so an, dass die roten oder die grauen Schaufeln nach unten zeigen. Dann können die Bälle nicht herausrollen. Die USB-Buchse ist vorn neben Anschluss D.\nDer Akku und der Deckel für sechs AA-Batterien passen beide. Zum Batteriewechsel ziehst du den ganzen hinteren Balken gerade nach hinten von den Motoren."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

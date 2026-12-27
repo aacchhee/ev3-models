@@ -1,0 +1,56 @@
+[
+  {
+    "model": "kraz3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      322,
+      321
+    ],
+    "reason": "The cross end of the red blade sits in the hollow stop end of the red pin, as the parts of the left cheek on KRAZ3 PDF page 85 show. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "kraz3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      331,
+      330
+    ],
+    "reason": "The cross end of the red blade sits in the hollow stop end of the red pin, as the parts of the right cheek on KRAZ3 PDF page 86 show. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "kraz3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      447,
+      449
+    ],
+    "reason": "The grey ball in the cam of the left leg snaps into a socket of the link 32293, as KRAZ3 PDF page 123 shows. The flagged line is the axis of the ball's stem inside the socket."
+  },
+  {
+    "model": "kraz3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      448,
+      449
+    ],
+    "reason": "The grey ball in the long arm of the left leg snaps into a socket of the link 32293, as KRAZ3 PDF page 123 shows. The flagged line is the axis of the ball's stem inside the socket."
+  },
+  {
+    "model": "kraz3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      454,
+      456
+    ],
+    "reason": "The grey ball in the cam of the right leg snaps into a socket of the link 32293, as KRAZ3 PDF page 123 shows. The flagged line is the axis of the ball's stem inside the socket."
+  },
+  {
+    "model": "kraz3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      455,
+      456
+    ],
+    "reason": "The grey ball in the long arm of the right leg snaps into a socket of the link 32293, as KRAZ3 PDF page 123 shows. The flagged line is the axis of the ball's stem inside the socket."
+  }
+]

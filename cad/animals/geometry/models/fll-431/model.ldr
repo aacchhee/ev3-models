@@ -1,0 +1,118 @@
+0 Snow Scout
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 Our own design. Model inspired by Fllcasts.
+0 // You need sets 45544 and 45560 and three 25 cm cables. Put the battery into the EV3 now and turn ports 1–4 to the front. Left and right are the robot's own sides, seen from behind.
+1 15 0 -200 20 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Each side of the EV3 has two upright rows of three holes. Push a black pin into the top and the bottom hole of every row.
+1 0 90 -200 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey 11L beam onto the two rear pins on each side. The pins go into holes 1 and 3, counted from the top. The rest of the beam hangs down.
+1 71 100 -100 100 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 -100 -100 100 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Press a grey 11L beam onto the two front pins on the left side. Use holes 1 and 3 again. The right front beam comes later.
+1 71 100 -100 -60 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Build the head on the table. Lay the ultrasonic sensor upside down, the eyes to the front. Push a 10L axle through its cross hole and one through the round hole behind it, equally far out on both sides.
+1 15 0 -80 -140 -1 0 0 0 -1 0 0 0 1 95652.dat
+1 0 0 -80 -140 1 0 0 0 1 0 0 0 1 3737.dat
+1 0 0 -80 -120 1 0 0 0 1 0 0 0 1 3737.dat
+0 STEP
+0 // Slide three grey bushes onto each end of the front axle, right up to the sensor.
+1 71 20 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 40 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 60 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -20 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -60 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Press a grey L beam onto the axle ends on each side, with the last two holes of its long arm. The short arms are at the rear and point down. Push a yellow half bush onto each of the four axle ends.
+1 71 80 -80 -140 0 -1 0 1 0 0 0 0 1 32526.dat
+1 71 -80 -80 -140 0 -1 0 1 0 0 0 0 1 32526.dat
+1 14 95 -80 -140 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 95 -80 -120 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 -95 -80 -140 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 -95 -80 -120 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Push black pins from outside into the corner hole of each L beam and into the hole below it. Half of every pin sticks out.
+1 0 90 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold the head below the ports, the eyes to the front. Push its two left pins from the inner side into holes 7 and 8 of the left front beam, counted from the top.
+0 STEP
+0 // Press a grey 11L beam onto the right front pins. The pins of the EV3 go into holes 1 and 3, the pins of the head into holes 7 and 8.
+1 71 -100 -100 -60 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Plug a 25 cm cable into the sensor and into port 4.
+0 STEP
+0 // Push a black pin from outside into the lowest hole of each grey 11L beam. Half of every pin sticks out.
+1 0 110 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Build two motor units on the table, mirrored. Push a blue axle pin into the cross hole on the outer side, near the cable socket. Press the middle hole of a red 3L beam onto it.
+1 15 60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 1 90 0 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 4 100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 15 -60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 1 -90 0 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 4 -100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Push a long blue pin from outside through the front hole of each red beam into the motor. The front is the end with the red hub. 1L sticks out.
+1 1 100 0 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Left motor: put a yellow half bush on one end of two grey 9L axles. Push one from the inner side through the red hub, the other through the round hole next to the socket and the red beam. Both half bushes touch the motor.
+1 71 110 0 0 1 0 0 0 1 0 0 0 1 60485.dat
+1 14 25 0 0 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 71 110 0 180 1 0 0 0 1 0 0 0 1 60485.dat
+1 14 25 0 180 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Right motor: do the same with the other two 9L axles and half bushes. The long axle ends stick out on the outer side, next to the red beam.
+1 71 -110 0 0 1 0 0 0 1 0 0 0 1 60485.dat
+1 14 -25 0 0 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 71 -110 0 180 1 0 0 0 1 0 0 0 1 60485.dat
+1 14 -25 0 180 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Turn the robot upside down. Lay both motor units between the grey beams. The red hubs are at the front, and the long axle ends point outwards.
+0 STEP
+0 // Press a white 15L beam onto each side. Count its holes from the front: the axles go through holes 6 and 15. The black pins go into holes 3 and 11, the long blue pin into 13. Lift the motors slightly until the axles fit.
+1 15 120 0 40 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 -120 0 40 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Push a grey bush onto each of the four axles, up to the white beam. The bushes keep the tyres off the beams.
+1 71 140 0 0 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 140 0 180 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 -140 0 0 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 -140 0 180 0 0 1 1 0 0 0 1 0 3713.dat
+0 STEP
+0 // Turn the robot the right way up. Plug a 25 cm cable into each motor. The left motor goes to port B, the right one to port C.
+0 STEP
+0 // Press a tyre onto each of the four rims on the table. It must sit in the groove all the way round.
+1 71 170 0 0 0 0 1 1 0 0 0 1 0 56908.dat
+1 71 170 0 180 0 0 1 1 0 0 0 1 0 56908.dat
+1 71 -170 0 0 0 0 -1 1 0 0 0 -1 0 56908.dat
+1 71 -170 0 180 0 0 -1 1 0 0 0 -1 0 56908.dat
+1 0 170 0 0 0 0 1 1 0 0 0 1 0 41897.dat
+1 0 170 0 180 0 0 1 1 0 0 0 1 0 41897.dat
+1 0 -170 0 0 0 0 1 1 0 0 0 1 0 41897.dat
+1 0 -170 0 180 0 0 1 1 0 0 0 1 0 41897.dat
+0 STEP
+0 // Push the wheels onto the axles, cross hole towards the robot, up to the grey bushes. Push a yellow half bush onto each axle end. No tyre may touch a white beam, and the two rear wheels must turn freely.
+1 14 195 0 0 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 195 0 180 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 -195 0 0 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 -195 0 180 0 0 1 1 0 0 0 1 0 32123a.dat

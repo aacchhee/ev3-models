@@ -2,6 +2,10 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/homi3/model.ldr)
+
+[Build notes](../../cad/classroom/geometry/models/homi3/BUILD.md)
+
 Source · [Markus Böge](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf)
 
 [Python profiles](profile.json) · `homi3`

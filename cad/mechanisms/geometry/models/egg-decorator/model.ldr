@@ -1,0 +1,193 @@
+0 Egg Decorator | static reconstruction
+0 Name: model.ldr
+0 Author: Brick Studio, after Filipp Sudanov
+0 // https://www.youtube.com/watch?v=1yc62Ku6-4I
+0 // See CREDITS.md for proposed joints and limitations.
+0 // Face the speaker toward you, with ports A–D on your right. On the right side pin the black T with its bar down. Add the double peg. Put two grey pin connectors behind the hanging grey 3×5 L. Leave its black pin projecting. Hidden seats inferred.
+1 15 40 -40 380 0 0 1 0 1 0 -1 0 0 95646c01.dat
+1 0 120 -40 290 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 120 -20 290 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 120 -40 280 1 0 0 0 0 1 0 -1 0 60484.dat
+1 71 120 0 260 0 -1 0 1 0 0 0 0 1 48989.dat
+1 71 -40 -40 280 0 1 0 0 0 1 1 0 0 87082.dat
+1 71 -40 -20 280 0 1 0 0 0 1 1 0 0 87082.dat
+1 71 -40 20 260 1 0 0 0 0 -1 0 1 0 32526.dat
+1 0 -20 -60 250 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Put one white bend on each side of the upper motor tab. Trap the white L between the short ends. Leave the end crosses free. Fit the two adjacent blue pins and the two black pins in holes 1 and 3 of the foot. Leave room between the bends for the grey bush in step 3. Offer the motor to the EV3 pegs.
+1 15 -40 0 220 0 0 -1 0 1 0 1 0 0 99550c01.dat
+1 4 -40 0 220 0 -0.258819 -0.965926 0 0.965926 -0.258819 1 0 0 99617c01.dat
+1 1 0 -60 220 0 1 0 0 0 1 1 0 0 6558.dat
+1 15 -140 -60 240 0 0 -1 1 0 0 0 -1 0 32009.dat
+1 15 -220 0 220 0 0 1 -1 0 0 0 -1 0 32526.dat
+1 1 -140 -20 220 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -140 0 220 0 1 0 0 0 1 1 0 0 6558.dat
+1 15 -140 -60 200 0 0 -1 1 0 0 0 -1 0 32009.dat
+1 0 -220 0 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -180 0 210 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Keep the 36T wheel three holes above the motor axis. Place the two black cross blocks on opposite spoke holes. Between them fit the grey eye on the upper 5L key. Point the two lower blue pegs outward. The hidden shaft and spacer are inferred.
+1 0 -40 -60 180 1 0 0 0 1 0 0 0 1 32498.dat
+1 0 -60 -60 170 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -60 -60 160 1 0 0 0 1 0 0 0 1 32184.dat
+1 0 -20 -60 170 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 -60 160 1 0 0 0 1 0 0 0 1 32184.dat
+1 71 -40 -80 160 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -60 -80 160 1 0 0 0 1 0 0 0 1 32073.dat
+1 1 -70 -40 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -10 -40 160 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 71 -40 -60 200 0 1 0 0 0 1 1 0 0 44294.dat
+1 71 -40 -60 220 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Hold the grey 5L vertically in front of the wheel. Pass the lower shaft through the link, bush and 12T into the rotor. Face a tooth gap toward the 36T. Load and backlash are untested.
+1 71 -40 -20 140 1 0 0 0 0 1 0 -1 0 32316.dat
+1 71 -40 0 160 0.965926 -0.258819 0 0.258819 0.965926 0 0 0 1 3713.dat
+1 0 -40 0 180 0.965926 -0.258819 0 0.258819 0.965926 0 0 0 1 32270.dat
+1 0 -40 0 190 0 0.965926 -0.258819 0 0.258819 0.965926 1 0 0 3706.dat
+0 STEP
+0 // Fit both grey uprights onto the outward blue pegs. Pin the medium motor between the tops, with its output facing you. Fit the grey front crossbar over its two black pins. The upper attachment is inferred.
+1 71 -40 -140 150 -1 0 0 0 -1 0 0 0 1 99455.dat
+1 71 -80 -100 160 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 -70 -160 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -120 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 0 -100 160 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 -10 -160 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -10 -120 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -60 -140 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 -140 150 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 -40 -140 140 0 0 1 1 0 0 0 1 0 32316.dat
+0 STEP
+0 // Use a grey 7L axle across the lift. Hold the two inferred bearing rails level. Fit the tan bevel pair and the black pinion between them as shown. Trial fit only. The visible motor support differs from this bearing layout.
+1 71 -100 -140 120 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 -90 -140 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 20 -140 120 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 10 -140 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -40 -140 140 0 1 0 0 0 1 1 0 0 4519.dat
+1 19 -40 -140 117 -1 0 0 0 1 0 0 0 -1 6589.dat
+1 71 -40 -140 100 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 44294.dat
+1 19 -57 -140 100 0 0 1 0.258819 0.965926 0 -0.965926 0.258819 0 6589.dat
+1 0 0 -140 100 0 0 1 0.258819 0.965926 0 -0.965926 0.258819 0 32270.dat
+1 71 -80 -140 100 0 0 1 0.258819 0.965926 0 -0.965926 0.258819 0 3713.dat
+0 STEP
+0 // On the second large motor fit the two red 2×4 angles side by side on the same lug face. Keep the long limbs parallel. Seat blue axle ends in the red tips, pegs toward the frame. The centre fastening is inferred.
+1 15 -200 -20 0 1 0 0 0 -1 0 0 0 -1 95658.dat
+1 0 -190 40 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -190 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -200 40 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 -180 100 20 0 -1 0 0 0 -1 1 0 0 32140.dat
+1 1 -170 100 20 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 4 -180 100 60 0 -1 0 0 0 -1 1 0 0 32140.dat
+1 1 -170 100 60 -1 0 0 0 -1 0 0 0 1 43093.dat
+0 STEP
+0 // Press the short edge of the 5×7 frame onto the two blue pegs. Pin the white 15L rails on top through holes 1 and 7 from the motor. Join the two black pins of the white foot to the motor’s end row.
+1 71 -100 100 40 0 0 -1 0 1 0 1 0 0 64179.dat
+1 0 -160 90 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 90 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -20 80 0 0 0 -1 0 1 0 1 0 0 32278.dat
+1 0 -160 90 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 90 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -20 80 80 0 0 -1 0 1 0 1 0 0 32278.dat
+0 STEP
+0 // Stand the two 5×7 frames upright, three hole pitches apart. Put one grey four-pin elbow on each long side of the frame nearest the motor. Two pegs per elbow point down to the rails. Keep this unit separate.
+1 71 140 0 40 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 120 60 0 0 0 -1 0 1 0 1 0 0 55615.dat
+1 71 120 60 80 0 0 -1 0 1 0 1 0 0 55615.dat
+1 71 200 0 40 0 1 0 0 0 1 1 0 0 64179.dat
+0 STEP
+0 // Fit the short end of the bent white tie inside the far frame before closing the top. Bridge the frames with two red 2×4 angles. The blue ends lie diagonally opposite. Keep the two motor pins exposed. Their seats are inferred.
+1 4 140 -80 20 0 0 1 0 -1 0 1 0 0 32140.dat
+1 1 140 -70 20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 200 -70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 200 -70 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 200 -80 60 0 0 -1 0 -1 0 -1 0 0 32140.dat
+1 1 200 -70 60 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 140 -70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 140 -70 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 180 -100 80 0 1 0 1 0 0 0 0 -1 32009.dat
+1 1 190 -20 80 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 0 190 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -100 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 170 -100 240 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Fit blue axle pins through the end crosses of both dark blocks. Trap the worm between two yellow half bushes in the outer round holes. Align the knob and 24T as drawn. The teeth touch the supports during the simulated turn. Do not drive.
+1 72 180 -40 -20 0 -1 0 0 0 1 -1 0 0 42003.dat
+1 1 200 -40 -10 0 0 1 0 1 0 -1 0 0 43093.dat
+1 72 180 40 -20 0 -1 0 0 0 1 -1 0 0 42003.dat
+1 1 200 40 -10 0 0 1 0 1 0 -1 0 0 43093.dat
+1 0 160 -30 -20 0 -0.707107 0.707107 1 0 0 0 0.707107 0.707107 3707.dat
+1 71 160 0 -20 0.707107 -0.707107 0 0 0 1 -0.707107 -0.707107 0 4716.dat
+1 14 160 -25 -20 0.707107 -0.707107 0 0 0 1 -0.707107 -0.707107 0 32123b.dat
+1 14 160 25 -20 0.707107 -0.707107 0 0 0 1 -0.707107 -0.707107 0 32123b.dat
+1 71 160 -60 -20 0.707107 -0.707107 0 0 0 1 -0.707107 -0.707107 0 3713.dat
+1 0 160 -80 -20 0.707107 -0.707107 0 0 0 1 -0.707107 -0.707107 0 32072.dat
+1 72 200 0 -20 1 0 0 0 1 0 0 0 1 3648b.dat
+1 0 200 0 10 0 1 0 0 0 1 1 0 0 3705.dat
+0 STEP
+0 // Fit the keyed link behind the white lever. Pin the red contact bar to its free end. Keep the tower loose while engaging the white tie at the first motor. Seat the two grey elbows in rail holes 13 and 15. Check assembly order before pressing.
+1 15 240 -80 20 -1 0 0 0 0 1 0 1 0 32526.dat
+1 0 200 0 40 0 0 1 1 0 0 0 1 0 60483.dat
+1 0 220 0 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 240 -40 0 1 0 0 0 0 1 0 -1 0 32523.dat
+1 0 240 -60 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 240 -20 10 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Start the driven jaw separately. Press the round ends of eight blue axle pins into the 40-tooth wheel, in four adjacent pairs. All crosses face the egg. Pass a black 6L axle into the centre with its end flush on the pin side.
+1 71 -160 -20 0 0 0 1 0 1 0 -1 0 0 3649.dat
+1 0 -210 -20 0 1 0 0 0 1 0 0 0 1 3706.dat
+1 1 -150 -30 -30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -150 -30 30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -150 -10 -30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -150 -10 30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -150 -50 -10 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -150 10 -10 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -150 -50 10 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -150 10 10 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Slide a yellow half bush onto each blue cross. Bridge each pair with one black flexible connector. The four soft faces form a shallow cup. Check that every corner holds equally.
+1 14 -145 -30 -30 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -145 -30 30 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -145 -10 -30 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -145 -10 30 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -145 -50 -10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -145 10 -10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -145 -50 10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -145 10 10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 -130 -30 -30 0 0 1 1 0 0 0 1 0 45590.dat
+1 0 -130 -50 -10 0 0 1 0 -1 0 1 0 0 45590.dat
+1 0 -130 -30 30 0 0 1 1 0 0 0 1 0 45590.dat
+1 0 -130 10 -10 0 0 1 0 -1 0 1 0 0 45590.dat
+0 STEP
+0 // On the second 40T wheel, space four tan pins a quarter turn apart. Connect the centre blue pin to a fifth tan pin with the grey sleeve. Fit the red axle joiner. Keep the axle opening clear.
+1 71 21 -20 0 0 0 1 0 1 0 -1 0 0 3649.dat
+1 19 11 -30 -30 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 19 11 10 -10 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 19 11 -10 30 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 19 11 -50 10 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 1 31 -20 0 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 71 51 -20 0 1 0 0 0 1 0 0 0 1 62462.dat
+1 19 71 -20 0 1 0 0 0 1 0 0 0 1 3749.dat
+1 4 91 -20 0 0 0 1 0 1 0 -1 0 0 59443.dat
+0 STEP
+0 // Fit the driven cup on the large motor. Thread the remaining 7L spindle through the two tower bearings and into the red joiner. This inferred hole pair aligns the cup axes. The red lever only pushes. Its loaded contact is unverified.
+1 71 161 -20 0 1 0 0 0 1 0 0 0 1 44294.dat
+0 STEP
+0 // Make the marker fork separately. Stand the two grey 9L bars parallel. Separate them with yellow 3L bars at holes 2 and 7 from the top. Set the yellow bars upright. Use long pins through their middle and upper holes. Pin a white angle alongside the lower bar with the foot pointing forward.
+1 71 -60 -140 60 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 -20 -140 60 0 1 0 0 0 1 1 0 0 40490.dat
+1 14 -40 -200 60 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 -40 -220 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -40 -200 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 14 -40 -100 60 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 -40 -120 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -40 -100 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 15 -80 -120 60 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -70 -80 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -60 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Before inserting the fork axle, pin the round end of the short black link to the left grey arm one hole above the pivot. Align its cross with the pivot. This key is inferred.
+1 0 -80 -140 60 0 1 0 0 0 -1 -1 0 0 60483.dat
+1 0 -70 -160 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Set the 20T opposite the 12T on the two-stud centres. Slide the 8L through the fork, link and bearings. The supports and reduction are inferred. Sudanov adds a marker and elastic by hand. These and the egg are omitted. Keep this study unpowered.
+1 0 0 -140 60 0 0 1 0 1 0 -1 0 0 18575.dat
+1 0 -40 -140 60 1 0 0 0 1 0 0 0 1 3707.dat

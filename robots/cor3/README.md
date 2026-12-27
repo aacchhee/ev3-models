@@ -2,6 +2,10 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/cor3/model.ldr)
+
+[Build notes](../../cad/classroom/geometry/models/cor3/BUILD.md)
+
 Source · [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf)
 
 [Python profiles](profile.json) · `cor3`

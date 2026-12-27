@@ -1,0 +1,273 @@
+0 Tracked torso - 31313 tracked variant
+0 Name: model.ldr
+0 Author: Philippe Hurbain [Philo] and Brick Studio
+0 !LICENSE CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+0 // TRACK3R chassis adapted from https://library.ldraw.org/omr/sets/1018
+0 // AA brick, mount locks and new linkage. See CREDITS.md.
+0 // Stage 1. Join the two small frames with one four-pin block. Put black pins in holes two and four along both side rails, counting from the middle.
+1 71 0 0 80 1 0 0 0 1 0 0 0 1 64179.dat
+1 71 0 0 0 0 -1 0 1 0 0 0 0 1 48989.dat
+1 71 0 0 -80 1 0 0 0 1 0 0 0 1 64179.dat
+1 0 -50 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Stage 2. Press a long frame onto each row of four pins. Fit two four-pin blocks inside each long frame.
+1 71 100 0 0 1 0 0 0 1 0 0 0 1 64178.dat
+1 71 -100 0 0 1 0 0 0 1 0 0 0 1 64178.dat
+1 71 100 0 40 0 -1 0 1 0 0 0 0 1 48989.dat
+1 71 100 0 -40 0 -1 0 1 0 0 0 0 1 48989.dat
+1 71 -100 0 40 0 -1 0 1 0 0 0 0 1 48989.dat
+1 71 -100 0 -40 0 -1 0 1 0 0 0 0 1 48989.dat
+0 STEP
+0 // Stage 3. Lay the first large motor alongside the frames, with its red hub at the front. Fasten it with two red stop pins. Point the four black pins up for the EV3.
+1 15 -160 0 140 0 0 -1 0 1 0 1 0 0 95658.dat
+1 4 20 0 120 0 0 -1 0 1 0 1 0 0 32054.dat
+1 4 -20 0 120 0 0 -1 0 1 0 1 0 0 32054.dat
+1 0 -120 -10 40 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -120 -10 -40 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 120 -10 40 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 120 -10 -40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 STEP
+0 // Stage 4. Mirror the motor and the two stop pins. Fit the AA battery cover before pressing the EV3 onto all four black pins.
+1 4 20 0 -120 0 0 -1 0 -1 0 -1 0 0 32054.dat
+1 4 -20 0 -120 0 0 -1 0 -1 0 -1 0 0 32054.dat
+1 15 -160 0 -140 0 0 -1 0 1 0 1 0 0 95658.dat
+1 15 0 -100 0 0 0 1 0 1 0 -1 0 0 95646.dat
+0 STEP
+0 // Stage 5. Start the first track on the bench. Count 13 holes in the outer rail. Pin a 3L beam at each end with its middle hole over the last hole of the rail.
+1 0 -40 0 -260 0 0 -1 -1 0 0 0 1 0 41239.dat
+1 0 60 0 -250 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -140 0 -250 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 20 0 -240 0 0 -1 0 1 0 1 0 0 6558.dat
+1 0 80 0 -240 0 0 -1 1 0 0 0 -1 0 32523.dat
+1 0 -160 0 -240 0 0 -1 1 0 0 0 -1 0 32523.dat
+0 STEP
+0 // Stage 6. Feed the two 8L stop axles from the outside. Slide a rim and yellow half bush onto the drive axle. Add two 2L spacers to the other axle.
+1 72 -160 0 -190 0 0 -1 0 -1 0 -1 0 0 55013.dat
+1 0 -160 0 -220 0 1 0 1 0 0 0 0 -1 56145.dat
+1 14 -160 0 -195 0 1 0 1 0 0 0 0 -1 32123b.dat
+1 0 0 0 -240 0 0 1 1 0 0 0 1 0 74695.dat
+1 0 0 0 -220 0 0 1 1 0 0 0 1 0 74695.dat
+1 72 0 0 -190 0 0 -1 0 -1 0 -1 0 0 55013.dat
+0 STEP
+0 // Stage 7. Stack the third spacer and lock it with the black pin. Slide the two gears onto a 5L axle with a red bush between them.
+1 0 0 0 -200 0 0 1 1 0 0 0 1 0 74695.dat
+1 0 20 0 -190 0 0 1 0 1 0 -1 0 0 2780.dat
+1 71 -60 0 -220 0 0 1 0 1 0 -1 0 0 32073.dat
+1 0 -60 0 -240 0 -1 0 -1 0 0 0 0 -1 32498.dat
+1 4 -60 0 -220 0 -1 0 -1 0 0 0 0 -1 3713.dat
+1 0 -60 0 -200 0 -1 0 -1 0 0 0 0 -1 32498.dat
+0 STEP
+0 // Stage 8. Place the second rim on the other 5L axle with the yellow half bush on its inner side. Keep both rims parallel.
+1 71 80 0 -220 0 0 1 0 1 0 -1 0 0 32073.dat
+1 14 80 0 -195 0 1 0 1 0 0 0 0 -1 32123b.dat
+1 0 80 0 -220 0 1 0 1 0 0 0 0 -1 56145.dat
+0 STEP
+0 // Stage 9. Close the inner rail and insert the last black pin. Loop one continuous belt around both rims. Slide the long axles into the motor and frame together.
+1 0 -40 0 -180 0 0 -1 -1 0 0 0 1 0 41239.dat
+1 0 -20 0 -170 0 0 -1 0 1 0 1 0 0 2780.dat
+1 256 80 0 -220 -1 0 0 0 1 0 0 0 -1 53992k02.dat
+1 256 80 0 -220 -0.866 -0.5 0 -0.5 0.866 0 0 0 -1 53992k02.dat
+1 256 80 0 -220 -0.5 -0.866 0 -0.866 0.5 0 0 0 -1 53992k02.dat
+1 256 80 0 -220 0 -1 0 -1 0 0 0 0 -1 53992k02.dat
+1 256 80 0 -220 0.5 -0.866 0 -0.866 -0.5 0 0 0 -1 53992k02.dat
+1 256 80 0 -220 0.866 -0.5 0 -0.5 -0.866 0 0 0 -1 53992k02.dat
+1 256 -160 0 -220 1 0 0 0 -1 0 0 0 -1 53992k02.dat
+1 256 -160 0 -220 0.866 0.5 0 0.5 -0.866 0 0 0 -1 53992k02.dat
+1 256 -160 0 -220 0.5 0.866 0 0.866 -0.5 0 0 0 -1 53992k02.dat
+1 256 -160 0 -220 0 1 0 1 0 0 0 0 -1 53992k02.dat
+1 256 -160 0 -220 -0.5 0.866 0 0.866 0.5 0 0 0 -1 53992k02.dat
+1 256 -160 0 -220 -0.866 0.5 0 0.5 0.866 0 0 0 -1 53992k02.dat
+1 256 -145.727 -1.36267 -220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -125.653 -3.61434 -220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -105.579 -5.86601 -220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -85.5049 -8.11768 -220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -70 -9 -220 -1 0 0 0 1 0 0 0 -1 53992k01.dat
+1 256 -50 -9 -220 -1 0 0 0 1 0 0 0 -1 53992k01.dat
+1 256 -13.4933 -6.92252 -220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 6.64982 -5.40795 -220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 26.793 -3.89338 -220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 46.9361 -2.37881 -220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 67.0792 -0.864242 -220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 -33.437 -8.4221 -220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 -145.727 1.36267 -220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -125.653 3.61434 -220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -105.579 5.86601 -220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -85.5049 8.11768 -220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -70 9 -220 -1 0 0 0 -1 0 0 0 1 53992k01.dat
+1 256 -50 9 -220 -1 0 0 0 -1 0 0 0 1 53992k01.dat
+1 256 -13.4933 6.92252 -220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 6.64982 5.40795 -220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 26.793 3.89338 -220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 46.9361 2.37881 -220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 67.0792 0.864242 -220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 -33.437 8.4221 -220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+0 STEP
+0 // Stage 10. Start the opposite track on a fresh 13L rail. Mirror the 3L beams and the blue pin so the long ends point toward the chassis.
+1 0 -40 0 260 0 0 -1 1 0 0 0 -1 0 41239.dat
+1 0 60 0 250 0 0 -1 0 -1 0 -1 0 0 2780.dat
+1 0 -140 0 250 0 0 -1 0 -1 0 -1 0 0 2780.dat
+1 1 20 0 240 0 0 -1 0 -1 0 -1 0 0 6558.dat
+1 0 80 0 240 0 0 -1 -1 0 0 0 1 0 32523.dat
+1 0 -160 0 240 0 0 -1 -1 0 0 0 1 0 32523.dat
+0 STEP
+0 // Stage 11. Insert both 8L axles from the outer face. Repeat the rim, half bush and the first two spacers.
+1 72 -160 0 190 0 0 -1 0 1 0 1 0 0 55013.dat
+1 0 -160 0 220 0 1 0 -1 0 0 0 0 1 56145.dat
+1 14 -160 0 195 0 1 0 -1 0 0 0 0 1 32123b.dat
+1 0 0 0 240 0 0 1 -1 0 0 0 -1 0 74695.dat
+1 0 0 0 220 0 0 1 -1 0 0 0 -1 0 74695.dat
+1 72 0 0 190 0 0 -1 0 1 0 1 0 0 55013.dat
+0 STEP
+0 // Stage 12. Fit the third spacer and its pin. Put the red bush between the gears on the 5L axle.
+1 0 0 0 200 0 0 1 -1 0 0 0 -1 0 74695.dat
+1 0 20 0 190 0 0 1 0 -1 0 1 0 0 2780.dat
+1 71 -60 0 220 0 0 1 0 -1 0 1 0 0 32073.dat
+1 0 -60 0 240 0 -1 0 1 0 0 0 0 1 32498.dat
+1 4 -60 0 220 0 -1 0 1 0 0 0 0 1 3713.dat
+1 0 -60 0 200 0 -1 0 1 0 0 0 0 1 32498.dat
+0 STEP
+0 // Stage 13. Add the remaining rim, axle and half bush. Check the yellow pieces face inward on both tracks.
+1 71 80 0 220 0 0 1 0 -1 0 1 0 0 32073.dat
+1 14 80 0 195 0 1 0 -1 0 0 0 0 1 32123b.dat
+1 0 80 0 220 0 1 0 -1 0 0 0 0 1 56145.dat
+0 STEP
+0 // Stage 14. Fit the inner rail and its pin, wrap the second belt and seat both axles. Roll each belt slowly by hand to check for binding.
+1 0 -40 0 180 0 0 -1 1 0 0 0 -1 0 41239.dat
+1 0 -20 0 170 0 0 -1 0 -1 0 -1 0 0 2780.dat
+1 256 80 0 220 -1 0 0 0 -1 0 0 0 1 53992k02.dat
+1 256 80 0 220 -0.866 -0.5 0 0.5 -0.866 0 0 0 1 53992k02.dat
+1 256 80 0 220 -0.5 -0.866 0 0.866 -0.5 0 0 0 1 53992k02.dat
+1 256 80 0 220 0 -1 0 1 0 0 0 0 1 53992k02.dat
+1 256 80 0 220 0.5 -0.866 0 0.866 0.5 0 0 0 1 53992k02.dat
+1 256 80 0 220 0.866 -0.5 0 0.5 0.866 0 0 0 1 53992k02.dat
+1 256 -160 0 220 1 0 0 0 1 0 0 0 1 53992k02.dat
+1 256 -160 0 220 0.866 0.5 0 -0.5 0.866 0 0 0 1 53992k02.dat
+1 256 -160 0 220 0.5 0.866 0 -0.866 0.5 0 0 0 1 53992k02.dat
+1 256 -160 0 220 0 1 0 -1 0 0 0 0 1 53992k02.dat
+1 256 -160 0 220 -0.5 0.866 0 -0.866 -0.5 0 0 0 1 53992k02.dat
+1 256 -160 0 220 -0.866 0.5 0 -0.5 -0.866 0 0 0 1 53992k02.dat
+1 256 -145.727 1.36267 220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -125.653 3.61434 220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -105.579 5.86601 220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -85.5049 8.11768 220 -1.00371 0.111469 0 -0.112584 -0.993768 0 0 0 1 53992k01.dat
+1 256 -70 9 220 -1 0 0 0 -1 0 0 0 1 53992k01.dat
+1 256 -50 9 220 -1 0 0 0 -1 0 0 0 1 53992k01.dat
+1 256 -13.4933 6.92252 220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 6.64982 5.40795 220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 26.793 3.89338 220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 46.9361 2.37881 220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 67.0792 0.864242 220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 -33.437 8.4221 220 -1.00716 -0.074979 0 0.075729 -0.997185 0 0 0 1 53992k01.dat
+1 256 -145.727 -1.36267 220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -125.653 -3.61434 220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -105.579 -5.86601 220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -85.5049 -8.11768 220 -1.00371 0.111469 0 0.112584 0.993768 0 0 0 -1 53992k01.dat
+1 256 -70 -9 220 -1 0 0 0 1 0 0 0 -1 53992k01.dat
+1 256 -50 -9 220 -1 0 0 0 1 0 0 0 -1 53992k01.dat
+1 256 -13.4933 -6.92252 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 6.64982 -5.40795 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 26.793 -3.89338 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 46.9361 -2.37881 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 67.0792 -0.864242 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+1 256 -33.437 -8.4221 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
+0 STEP
+0 // Stage 15. Start a red stop pin from outside each upper motor lug. Leave each pin partly withdrawn until the front motor is in place.
+1 4 -120 -60 -140 0 0.988 0.156 0 -0.156 0.988 1 0 0 32054.dat
+1 4 -120 -60 140 0 -0.988 -0.156 0 -0.156 0.988 -1 0 0 32054.dat
+0 STEP
+0 // Stage 16. Start the medium motor separately. Slide the 5L axle through the middle side hole. Fit the rear red sleeves with the black pins facing up and blue ends facing out.
+1 15 -266 -148 0 0 0 1 0 1 0 -1 0 0 99455.dat
+1 71 -216 -108 0 0 0 1 0 1 0 -1 0 0 32073.dat
+1 1 -196 -108 30 0 0 -1 0 1 0 1 0 0 43093.dat
+1 1 -196 -108 -30 0 0 -1 0 -1 0 -1 0 0 43093.dat
+1 4 -196 -108 60 0 -1 0 -1 0 0 0 0 -1 32034.dat
+1 4 -196 -108 -60 0 -1 0 -1 0 0 0 0 -1 32034.dat
+1 0 -196 -118 -60 0 -1 0 -1 0 0 0 0 -1 2780.dat
+1 0 -196 -118 60 0 -1 0 -1 0 0 0 0 -1 2780.dat
+1 1 -196 -108 90 0 1 0 0 0 -1 -1 0 0 43093.dat
+1 1 -196 -108 -90 0 1 0 0 0 1 1 0 0 43093.dat
+0 STEP
+0 // Stage 17. Seat the second pair of sleeves over the exposed axle ends. Keep the black pins parallel to the first pair.
+1 4 -216 -108 60 0 -1 0 -1 0 0 0 0 -1 32034.dat
+1 4 -216 -108 -60 0 -1 0 -1 0 0 0 0 -1 32034.dat
+1 0 -216 -118 -60 0 -1 0 -1 0 0 0 0 -1 2780.dat
+1 0 -216 -118 60 0 -1 0 -1 0 0 0 0 -1 2780.dat
+1 1 -216 -108 90 0 1 0 0 0 -1 -1 0 0 43093.dat
+1 1 -216 -108 -90 0 1 0 0 0 1 1 0 0 43093.dat
+0 STEP
+0 // Stage 18. Centre the 7L axle through the next side hole toward the drive socket. Put a red bush and a red axle joiner on each side.
+1 71 -236 -108 0 0 0 -1 0 1 0 1 0 0 44294.dat
+1 4 -236 -108 -40 -1 0 0 0 1 0 0 0 -1 3713.dat
+1 4 -236 -108 40 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -236 -108 -70 1 0 0 0 1 0 0 0 1 59443.dat
+1 4 -236 -108 70 1 0 0 0 1 0 0 0 1 59443.dat
+0 STEP
+0 // Stage 19. Fit a 3L axle in each joiner. Slide a bent support over each axle and both blue pin ends. Secure the white teeth and fit the black pins.
+1 71 -236 -108 -100 0 0 -1 0 1 0 1 0 0 4519.dat
+1 71 -236 -108 100 0 0 -1 0 1 0 1 0 0 4519.dat
+1 0 -236 -108 -100 0 0 1 1 0 0 0 1 0 32348.dat
+1 0 -236 -108 100 0 0 1 1 0 0 0 1 0 32348.dat
+1 0 -152 -76 -110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -152 -76 110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 15 -236 -108 -120 0 0 -1 -1 0 0 0 1 0 41669.dat
+1 15 -236 -108 120 0 0 -1 1 0 0 0 -1 0 41669.dat
+0 STEP
+0 // Stage 20. Connect the outer bent braces with blue axle pins. With the red stops partly withdrawn, lower the motor between the tracks with its output forward. Align the brace holes and press the two red stops in from outside.
+1 0 -80 -60 -120 0 0 -1 -1 0 0 0 1 0 32348.dat
+1 1 -176 -108 -110 0 0.8 -0.6 0 -0.6 -0.8 -1 0 0 43093.dat
+1 0 -80 -60 120 0 0 -1 -1 0 0 0 1 0 32348.dat
+1 1 -176 -108 110 0 0.8 0.6 0 -0.6 0.8 1 0 0 43093.dat
+0 STEP
+0 // Stage 21. Slide a red bush up to the stud on each dark tan axle. Push the free end in through the motor lug and brace. Leave the studs outside. Connect the medium motor to A. Connect the drive motors to B and C. Use one 25 cm lead for each of the three motors. Keep the leads above the tracks.
+1 28 -80 -60 -142 0 0 1 0 1 0 -1 0 0 6587.dat
+1 4 -80 -60 -160 0 1 0 -1 0 0 0 0 1 3713.dat
+1 4 -80 -60 160 0 -1 0 -1 0 0 0 0 -1 3713.dat
+1 28 -80 -60 142 0 0 -1 0 1 0 1 0 0 6587.dat
+0 STEP
+0 // Stage 22. Press a black 2L beam over each pair of exposed pins on the red motor mounts.
+1 0 -216 -128 -60 0 0 1 0 1 0 -1 0 0 74695.dat
+1 0 -216 -128 60 0 0 1 0 1 0 -1 0 0 74695.dat
+0 STEP
+0 // Stage 23. Put two black pins beside the motor socket. Fit a 9L bar across them. Keep its middle hole clear for the shaft.
+1 0 -266 -148 -20 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -266 -148 20 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -276 -148 0 0 1 0 -1 0 0 0 0 1 40490.dat
+0 STEP
+0 // Stage 24. Pin the short foot of each black T-beam to the front of the 9L beam. Put two pins at each end of the 9L, leaving its middle hole clear.
+1 0 -296 -188 -60 0 1 0 0 0 1 1 0 0 60484.dat
+1 0 -296 -188 60 0 1 0 0 0 1 1 0 0 60484.dat
+1 0 -286 -148 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -286 -148 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -286 -148 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -286 -148 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Stage 25. Place the black 7L crossbar across the high tips of the uprights. Feed the long ends of the blue pins from the front through the crossbar and then the uprights. The short ends project forward for the arms.
+1 0 -316 -188 0 0 1 0 -1 0 0 0 0 1 32524.dat
+1 1 -316 -188 -60 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -316 -188 60 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Stage 26. Press the end hole of each 5L arm onto its blue pin. Set the arms symmetrically, angled down and away from the centre.
+1 0 -336 -164 -92 0 1 0 0.8 0 0.6 0.6 0 -0.8 32316.dat
+1 0 -336 -164 92 0 1 0 -0.8 0 0.6 0.6 0 0.8 32316.dat
+0 STEP
+0 // Stage 27. Pin the red angle connectors at holes 3 and 5 of the crossbar through their lower round holes. Set the IR sensor between the connectors with the lenses forward. Feed a grey 5L axle sideways through both upper cross holes and the sensor’s middle cross hole. Fit a red bush at each end.
+1 0 -326 -188 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -326 -188 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -336 -208 -20 0 0 1 0 1 0 -1 0 0 6536.dat
+1 4 -336 -208 20 0 0 1 0 1 0 -1 0 0 6536.dat
+1 15 -336 -208 0 0 0 1 0 1 0 -1 0 0 95654.dat
+1 71 -336 -208 0 0 0 1 0 1 0 -1 0 0 32073.dat
+1 4 -336 -208 -40 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -336 -208 40 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Stage 28. Feed the longer keyed end of the tan stop axle through the central guide into motor A. Seat the upper cross hole of the red crank on the short exposed end. Insert the ball pin sideways in the middle round hole.
+1 19 -286 -148 0 -1 0 0 0 1 0 0 0 -1 99008.dat
+1 4 -316 -128 0 1 0 0 0 1 0 0 0 1 32184.dat
+1 0 -316 -128 10 0 0 1 0 1 0 -1 0 0 6628.dat

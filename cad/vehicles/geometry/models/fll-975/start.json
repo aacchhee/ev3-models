@@ -1,0 +1,31 @@
+{
+ "name": "Locking Frame Carrier",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "32526",
+   "count": 1
+  }
+ ],
+ "overview": [
+  "A small rover that carries a frame on its right side. The frame has a square opening of about 24 mm and a handle at the back. Use it for light loads only.",
+  "En liten robot som bærer en ramme på høyre side. Rammen har en firkantet åpning på omtrent 24 mm og et håndtak bak. Bruk den bare til lett last.",
+  "Небольшой робот с рамкой на правой стороне. В рамке есть квадратное отверстие около 24 мм, сзади находится ручка. Используйте её только для лёгких грузов.",
+  "Ein kleiner Roboter, der rechts einen Rahmen trägt. Der Rahmen hat eine quadratische Öffnung von etwa 24 mm und hinten einen Griff. Nutze ihn nur für leichte Lasten."
+ ],
+ "before_you_start": [
+  "Only one 3×5 angle 32526 comes from the Expansion set 45560. A second Core set 45544 has it too.\nCables: 2 × 35 cm (motors).\nFit the battery before you build. You can charge a battery pack in the finished robot.\nTo change the battery later, pull off the right motor with its wheel. Then pull off the grey 3×5 angle under the EV3 on that side. Take out the battery cover or the battery pack with the port A to D end first.\nMotors, seen from behind: left on port B, right on port C.\nA positive speed drives forward, with ports A to D in front.\nUse a smooth floor and turn slowly. The rear pulleys slide sideways in turns.\nPut only a light load in the frame.",
+  "Bare én 3×5-vinkel 32526 kommer fra Expansion-settet 45560. Den finnes også i et Core-sett 45544 til.\nKabler: 2 × 35 cm (motorer).\nSett i batteriet før du bygger. En batteripakke kan lades i den ferdige roboten.\nFor å bytte batteri senere trekker du av høyre motor med hjulet. Trekk så av den grå 3×5-vinkelen under EV3 på den siden. Ta ut batteridekselet eller batteripakken med enden ved port A til D først.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nPositiv fart kjører forover, med port A til D først.\nBruk et glatt gulv, og sving sakte. De små hjulene bak glir sidelengs i svinger.\nLegg bare lett last i rammen.",
+  "Из набора Expansion 45560 нужен только один уголок 3×5 32526. Он есть и во втором наборе Core 45544.\nКабели: 2 × 35 см (моторы).\nВставьте аккумулятор или батарейки до начала сборки. Аккумулятор можно заряжать в готовом роботе.\nЧтобы позже заменить батарейки, снимите правый мотор с колесом. Затем снимите с этой стороны серый уголок 3×5 под EV3. Вынимайте крышку или аккумулятор, начиная со стороны портов A–D.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nПри положительной скорости робот едет портами A–D вперёд.\nВыбирайте гладкий пол и поворачивайте медленно. На поворотах задние шкивы скользят вбок.\nКладите в рамку только лёгкий груз.",
+  "Nur ein 3×5-Winkel 32526 kommt aus dem Expansion-Set 45560. Ein zweites Core-Set 45544 enthält ihn auch.\nKabel: 2 × 35 cm (Motoren).\nSetze den Akku oder die Batterien vor dem Bauen ein. Ein Akku lässt sich im fertigen Roboter laden.\nZum späteren Wechseln ziehst du den rechten Motor mit seinem Rad ab. Ziehe dann auf dieser Seite den grauen 3×5-Winkel unter dem EV3 ab. Nimm den Batteriedeckel oder den Akku mit der Seite der Anschlüsse A bis D zuerst heraus.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nBei positiver Geschwindigkeit fährt der Roboter vorwärts, die Anschlüsse A bis D voran.\nNimm einen glatten Boden und lenke langsam. Die kleinen Hinterräder rutschen in Kurven seitwärts.\nLege nur eine leichte Last in den Rahmen."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

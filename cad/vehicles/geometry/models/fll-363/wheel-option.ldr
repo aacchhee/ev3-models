@@ -1,0 +1,149 @@
+0 Passive Scoop, own design
+0 Name: wheel-option.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts
+0 // You need one Core set 45544. Fit the battery first. Place the EV3 with the screen up. The end with ports 1 to 4 is the front.
+1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95646.dat
+0 STEP
+0 // On each side, press black pins into the lowest hole of the front row and of the rear row. Press a white 15L beam onto the two pins with holes 4 and 12. It sticks out equally at both ends.
+1 0 -90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -100 40 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 100 40 0 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Press a black pin from outside into hole 7 of each white beam, counted from the front. Hang a white 3×5 angle on each pin. Use hole 2 of its long leg, counted from the top. The short leg points forward at the bottom.
+1 0 -110 40 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 40 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -120 20 20 0 1 0 0 0 1 1 0 0 32526.dat
+1 15 120 20 20 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // Press black pins from outside into the first and last hole of the short leg of each white angle.
+1 0 -130 100 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 100 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 100 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 100 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Turn the robot over. Under ports 1 to 4 there are two groups of three holes. Press a grey four-pin block onto each group, with two pins in the first and the third hole. The other two pins point away from the EV3.
+1 71 -40 100 120 0 1 0 0 0 1 1 0 0 48989.dat
+1 71 40 100 120 0 1 0 0 0 1 1 0 0 48989.dat
+0 STEP
+0 // Build two mirrored arms on the table. Push a black fork over the end of the long leg of each black 4×6 beam. Push a red 2L axle through the fork and the cross hole.
+1 0 -160 120 200 0.8 0 0.6 0 -1 0 0.6 0 -0.8 6629.dat
+1 0 -160 120 200 0 0.8 0.6 1 0 0 0 0.6 -0.8 41678.dat
+1 4 -160 120 200 0 0.8 -0.6 -1 0 0 0 0.6 0.8 32062.dat
+1 0 160 120 200 -0.8 0 -0.6 0 1 0 0.6 0 -0.8 6629.dat
+1 0 160 120 200 0 -0.8 -0.6 -1 0 0 0 0.6 -0.8 41678.dat
+1 4 160 120 200 0 -0.8 0.6 1 0 0 0 0.6 0.8 32062.dat
+0 STEP
+0 // Press two black pins into the two holes of each fork. They point to the other arm.
+1 0 -164 110 222 0.8 0 0.6 0 -1 0 0.6 0 -0.8 2780.dat
+1 0 -164 130 222 0.8 0 0.6 0 -1 0 0.6 0 -0.8 2780.dat
+1 0 164 110 222 -0.8 0 -0.6 0 1 0 0.6 0 -0.8 2780.dat
+1 0 164 130 222 -0.8 0 -0.6 0 1 0 0.6 0 -0.8 2780.dat
+0 STEP
+0 // Now use the short leg of each arm. Press the cross end of a blue axle pin into the cross hole at the tip. Press a black pin into hole 3, counted from the tip.
+1 1 -40 130 120 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 -80 130 120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 1 40 130 120 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 80 130 120 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Join the two arms with a grey 9L beam. Press beam holes 1, 3, 7 and 9 onto the four pins.
+1 71 0 140 120 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // Now press hole 2 of each short leg onto the outer pin of a grey block under the EV3. The 9L beam is on the outside. The inner block pins stay empty. The arms cannot turn now.
+0 STEP
+0 // Turn the robot back, screen up. Slide the two large motors in from the sides. The end holes of the upper motor tab go onto the two black pins of the white angle. Hold the motor backs until the rear beam is on.
+1 15 -140 160 100 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 160 100 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Look under ports A to D. Press a grey four-pin elbow onto each group of three holes, with two pins in the first and third hole. The other leg points away from the EV3 and its two free pins point outwards.
+1 71 -60 100 -120 0 0 1 0 -1 0 1 0 0 55615.dat
+1 71 60 100 -120 0 0 -1 0 -1 0 -1 0 0 55615.dat
+0 STEP
+0 // On each elbow, press a black pin from behind into the last hole of the leg that points away from the EV3.
+1 0 -60 140 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 60 140 -130 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Look at each motor back. Below the socket is a row of three holes. Press the short ends of two long blue pins into the inner and the middle hole.
+1 1 -120 140 -120 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -140 140 -120 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 120 140 -120 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 140 140 -120 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Slide a red 3L beam onto each pair of pins with its middle hole and one end hole. The empty hole points to the middle of the robot.
+1 4 -120 140 -120 0 0 1 1 0 0 0 1 0 32523.dat
+1 4 120 140 -120 0 0 1 1 0 0 0 1 0 32523.dat
+0 STEP
+0 // Hold a white 15L beam against the six pin ends. Black pins go into holes 5 and 11, blue pins into the two outer holes at each end. First get all six tips in. Then press evenly, bit by bit.
+1 15 0 140 -140 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Now build the rear support. Work on the white 15L beam from behind and count from each end. Press a blue axle pin into hole 4 with the cross end towards you. Press a black pin into hole 6.
+1 1 -80 140 -150 0 1 0 0 0 -1 -1 0 0 43093.dat
+1 0 -40 140 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 80 140 -150 0 1 0 0 0 -1 -1 0 0 43093.dat
+1 0 40 140 -150 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press a red 2×4 angle onto each pair of pins. The cross end goes into the cross hole at the end of the long leg. The short legs point down beside the middle.
+1 4 -80 140 -160 0 0 1 1 0 0 0 1 0 32140.dat
+1 4 80 140 -160 0 0 -1 1 0 0 0 -1 0 32140.dat
+0 STEP
+0 // Press two black pins from behind into the lowest holes of the red angles. Press the ball holder onto them with the opening down.
+1 0 -20 160 -170 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 20 160 -170 0 1 0 0 0 1 1 0 0 2780.dat
+1 72 0 200 -180 1 0 0 0 0 -1 0 1 0 92911.dat
+0 STEP
+0 // Press the steel ball in from below until it clicks. It must roll freely.
+1 494 0 200 -180 1 0 0 0 1 0 0 0 1 99948.dat
+0 STEP
+0 // Build the sensor head on the table with the sensor eyes facing you. Put the short ends of two long blue pins into the end holes of the short leg of the right grey 3×5 angle.
+1 71 -20 -100 40 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 1 0 -180 40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -180 80 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide the sensor tab onto the long ends. Press the left angle on. Both long legs hang down at the back.
+1 15 0 -180 60 -1 0 0 0 1 0 0 0 -1 95652.dat
+1 71 20 -100 40 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 STEP
+0 // Press a grey four-pin block into each hanging leg from outside. Its pins go into the lowest hole and the third hole from the bottom. Press a grey 7L beam onto the outer pins of each block, using holes 2 and 4 from the top.
+1 71 -40 -120 40 0 0 1 0 1 0 -1 0 0 48989.dat
+1 71 -60 -100 40 0 -1 0 0 0 1 -1 0 0 32524.dat
+1 71 40 -120 40 0 0 1 0 1 0 -1 0 0 48989.dat
+1 71 60 -100 40 0 -1 0 0 0 1 -1 0 0 32524.dat
+0 STEP
+0 // Press another grey four-pin block into each 7L beam from outside. Its pins go into the lowest hole and the third hole from the bottom.
+1 71 -80 -60 40 0 0 1 0 1 0 -1 0 0 48989.dat
+1 71 80 -60 40 0 0 1 0 1 0 -1 0 0 48989.dat
+0 STEP
+0 // Press a white 3×5 angle onto each new grey block. Use holes 1 and 3 of the long leg, counted from the top. The short legs are at the bottom and point forward.
+1 15 -100 -80 40 0 1 0 0 0 1 1 0 0 32526.dat
+1 15 100 -80 40 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // Lower the arch over the EV3 with the sensor eyes to the front.
+0 STEP
+0 // On each side, push two red stop pins through the first and last hole of the white foot. They go into the upper front side holes of the EV3. Push the sensor gently. If the arch wobbles, press all pins in fully.
+1 4 -100 0 40 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -100 0 80 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 100 0 40 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 100 0 80 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Push a grey 7L axle into each red hub from outside until it is flush on the inner side. Slide a grey bush onto each axle up to the hub.
+1 71 -180 160 100 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -180 160 100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 180 160 100 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 180 160 100 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Pull a 56 mm tyre onto each grey six-spoke rim. Slide the wheels on with the deep side out.
+1 71 -210 160 100 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -210 160 100 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 210 160 100 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 210 160 100 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Lock each wheel with a grey bush, flush with the axle end.
+1 71 -240 160 100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 240 160 100 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Look from behind. Connect the left motor to port B and the right motor to port C with the 25 cm cables.
+0 STEP
+0 // Connect the sensor to port 4 with the 35 cm cable. Lead it down beside the arch. Turn both wheels by hand. No cable may touch them.

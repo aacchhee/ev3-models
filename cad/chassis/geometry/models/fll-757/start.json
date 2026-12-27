@@ -1,0 +1,25 @@
+{
+ "name": "Curve Gauge",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "overview": [
+  "A tool that you roll along a line by hand to measure it. The large motor does not drive, it counts how far the wheel has turned. A pointer in front of the wheel helps you to follow the line.",
+  "Et verktøy som du ruller langs en linje for hånd for å måle den. Den store motoren driver ikke, den teller hvor langt hjulet har dreid. En peker foran hjulet hjelper deg å følge linjen.",
+  "Прибор, который прокатывают рукой вдоль линии, чтобы её измерить. Большой мотор не вращает колесо, а считает, на сколько оно повернулось. Указатель перед колесом помогает вести прибор по линии.",
+  "Ein Gerät, das du von Hand an einer Linie entlangrollst, um sie zu messen. Der große Motor treibt nicht an, er zählt, wie weit sich das Rad gedreht hat. Ein Zeiger vor dem Rad hilft dir, der Linie zu folgen."
+ ],
+ "before_you_start": [
+  "You need the sets 45544 and 45560, no extra parts.\nCables: 1 × 25 cm (motor) and 1 × 35 cm (touch sensor).\nLarge motor: port A. Touch sensor: port 1.\nFit the battery in the EV3 first. The rechargeable pack and the plain cover both fit.\nThe wheel is at the front, the EV3 at the rear. Left and right are as seen from the rear, so the wheel sits on the left. Count all holes from the front.\nThe motor does not drive, it only counts. Rolling forwards counts up, rolling back counts down. One turn of the wheel is about 176 mm.\nThe touch sensor is for your own program, for example to start and stop a reading.\nTo change the battery later, unplug both cables and lift the EV3 off its four pins. The frames and the grip can stay on.",
+  "Du trenger settene 45544 og 45560, ingen ekstra deler.\nKabler: 1 × 25 cm (motor) og 1 × 35 cm (trykksensor).\nStor motor: port A. Trykksensor: port 1.\nSett batteriet i EV3-klossen først. Både det oppladbare batteriet og det vanlige dekselet passer.\nHjulet er foran, EV3-klossen bak. Venstre og høyre er sett bakfra, så hjulet sitter til venstre. Tell alle hull forfra.\nMotoren driver ikke, den bare teller. Rulling fremover teller opp, rulling bakover teller ned. Én omdreining av hjulet er omtrent 176 mm.\nTrykksensoren er til ditt eget program, for eksempel for å starte og stoppe en måling.\nNår du skal bytte batteri senere, trekker du ut begge kablene og løfter EV3-klossen av de fire pinnene. Rammene og håndtaket kan sitte på.",
+  "Нужны наборы 45544 и 45560, других деталей не требуется.\nКабели: 1 × 25 см (мотор) и 1 × 35 см (датчик касания).\nБольшой мотор: порт A. Датчик касания: порт 1.\nСначала вставьте батарею в блок EV3. Подходят и аккумулятор, и обычная крышка.\nКолесо спереди, блок EV3 сзади. Лево и право указаны при взгляде сзади, поэтому колесо находится слева. Все отверстия считайте спереди.\nМотор не вращает колесо, он только считает. При движении вперёд счёт растёт, при движении назад убывает. Один оборот колеса равен примерно 176 мм.\nДатчик касания нужен для вашей собственной программы, например чтобы начать и закончить измерение.\nЧтобы позже сменить батарею, отсоедините оба кабеля и снимите блок EV3 с четырёх штифтов. Рамки и ручку можно не снимать.",
+  "Du brauchst die Sets 45544 und 45560, keine weiteren Teile.\nKabel: 1 × 25 cm (Motor) und 1 × 35 cm (Berührungssensor).\nGroßer Motor: Anschluss A. Berührungssensor: Anschluss 1.\nSetze zuerst den Akku oder die Batterien in den EV3-Stein. Akku und normale Abdeckung passen beide.\nDas Rad ist vorn, der EV3-Stein hinten. Links und rechts gelten von hinten gesehen, das Rad sitzt also links. Zähle alle Löcher von vorn.\nDer Motor treibt nicht an, er zählt nur. Vorwärts rollen zählt hoch, rückwärts rollen zählt herunter. Eine Umdrehung des Rades ist etwa 176 mm.\nDer Berührungssensor ist für dein eigenes Programm, zum Beispiel um eine Messung zu starten und zu beenden.\nZum Batteriewechsel ziehst du beide Kabel ab und hebst den EV3-Stein von seinen vier Stiften. Rahmen und Griff können dranbleiben."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

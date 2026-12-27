@@ -2,6 +2,8 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/droidbot-2/model.ldr)
+
 Source · [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf)
 
 [Python profiles](profile.json) · `droidbot-2`

@@ -3,5 +3,6 @@
   "api": [
     "domabot"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/projects/geometry/models/domabot/model.ldr"
 }

@@ -3,5 +3,6 @@
   "api": [
     "kraz3"
   ],
-  "guide": "incomplete"
+  "guide": "incomplete",
+  "model": "cad/kraz3/geometry/models/kraz3/model.ldr"
 }

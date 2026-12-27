@@ -1,0 +1,128 @@
+0 Three-finger Collector, own design
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Model inspired by Fllcasts
+0 // You need one Core set 45544. Fit the battery first, the motors make it hard to reach later. Place the EV3 with the screen up. The end with ports 1 to 4 is the front.
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // On each side, find the upright row of three holes near ports 1 to 4. Press the short ends of two long blue pins into the top and the bottom hole. The long ends stick out.
+1 1 -100 0 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 40 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 0 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 40 -80 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide a grey 5×7 frame onto the two pins on each side. It stands upright and sticks out to the front. Use the top corner hole of its rear side and the next hole below facing the same way. The lower front corners stay free.
+1 71 -100 60 -120 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 100 60 -120 0 1 0 0 0 1 1 0 0 64179.dat
+0 STEP
+0 // Build two motor units on the table, red hubs at the front. Use the outer side of each upper motor tab. Press the cross end of a blue axle pin into the middle hole and a black pin into the hole nearest the socket.
+1 15 -100 200 -100 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 1 -110 140 -40 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -110 140 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 100 200 -100 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 1 110 140 -40 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 110 140 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // From outside, press the short leg of a white bent beam onto both pins of each motor. The blue pin goes into the first hole after the bend. The last hole stays empty. The long leg stands up near the red hub.
+1 15 -120 140 -80 0 1 0 0 0 1 1 0 0 32009.dat
+1 15 120 140 -80 0 1 0 0 0 1 1 0 0 32009.dat
+0 STEP
+0 // Press the motor units onto the robot from the left and the right, white beams outside. Holes 2 and 4 of each long leg, counted from the top, go onto the two blue ends. Hold the robot on the other side while you press.
+0 STEP
+0 // A battery pack leaves less than 1 mm beside each motor. The motors must not press on it. On each motor back, use the upper row of holes. Press the short ends of two long blue pins into the inner and the middle hole.
+1 1 -80 100 120 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -100 100 120 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 80 100 120 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 100 100 120 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Press a grey 11L beam onto the four blue pins, then a second one behind it. Both beams use their two outer holes at each end. The motor sockets below stay free.
+1 71 0 100 120 0 0 1 1 0 0 0 1 0 32525.dat
+1 71 0 100 140 0 0 1 1 0 0 0 1 0 32525.dat
+0 STEP
+0 // Push a grey 7L axle into each red hub from outside until it is flush on the inner side. Slide a grey bush onto each axle up to the hub.
+1 71 -140 200 -100 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -140 200 -100 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 140 200 -100 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 140 200 -100 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Pull a 56 mm tyre onto each grey six-spoke rim. Slide the wheels on with the deep side out.
+1 71 -170 200 -100 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -170 200 -100 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 170 200 -100 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 170 200 -100 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Lock each wheel with a grey bush, flush with the axle end. Turn both wheels by hand. They must not touch the white beams. Hold the back of the robot until the rear support is on.
+1 71 -200 200 -100 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 200 200 -100 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Build the stop for the fingers. Push a black 8L axle through the cross holes of two grey 2L cross blocks. It sticks out by half a hole at each end. Press a black pin into the round hole of each block.
+1 71 -60 100 -140 1 0 0 0 0 -1 0 1 0 6536.dat
+1 0 -60 90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 60 100 -140 1 0 0 0 0 -1 0 1 0 6536.dat
+1 0 60 90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 0 100 -140 1 0 0 0 1 0 0 0 1 3707.dat
+0 STEP
+0 // Turn the robot over. Press the two pins into the outermost holes of the six under ports 1 to 4. The axle lies in front of the blocks.
+0 STEP
+0 // Build three fingers on the table. Push a red 2L axle halfway into the end of a straight black connector marked 2. Put a grey bush on the red axle.
+1 0 -30 120 -160 1 0 0 0 0 1 0 -1 0 32034.dat
+1 4 -30 90 -160 0 1 0 1 0 0 0 0 -1 32062.dat
+1 71 -30 80 -160 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 0 120 -160 1 0 0 0 0 1 0 -1 0 32034.dat
+1 4 0 90 -160 0 1 0 1 0 0 0 0 -1 32062.dat
+1 71 0 80 -160 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 30 120 -160 1 0 0 0 0 1 0 -1 0 32034.dat
+1 4 30 90 -160 0 1 0 1 0 0 0 0 -1 32062.dat
+1 71 30 80 -160 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Push a black 6L axle into the other end of the connector as far as it goes. The round hole across the middle stays free.
+1 0 -30 190 -160 0 1 0 1 0 0 0 0 -1 3706.dat
+1 0 0 190 -160 0 1 0 1 0 0 0 0 -1 3706.dat
+1 0 30 190 -160 0 1 0 1 0 0 0 0 -1 3706.dat
+0 STEP
+0 // Turn the robot upright again. Push a black 12L axle through the lower front corner of one frame. Slide a grey bush onto the axle, on the inner side of the frame.
+1 0 0 120 -160 1 0 0 0 1 0 0 0 1 3708.dat
+1 71 50 120 -160 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Hold the fingers with their bushes at the top. Thread on: finger, yellow half bush, finger, yellow half bush, finger, grey bush. Push the axle through the lower front corner of the other frame.
+1 71 -50 120 -160 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -15 120 -160 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 15 120 -160 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Press a yellow half bush onto each axle end, close to the frame. Centre the fingers between the frames. Each finger must swing by itself.
+1 14 -115 120 -160 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 115 120 -160 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Push each finger back. It must swing in under the EV3, but no further than level. Pull each finger forward. Its top stops at the black 8L axle. If a finger does not fall back, move the bushes a little apart.
+0 STEP
+0 // Start the rear support. Without it the robot falls back. On each motor back, use the lower row of holes. Press the short ends of two long blue pins into the inner and the middle hole.
+1 1 -80 180 120 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -100 180 120 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 80 180 120 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 100 180 120 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Press two grey 11L beams onto the lower pins, one behind the other.
+1 71 0 180 120 0 0 1 1 0 0 0 1 0 32525.dat
+1 71 0 180 140 0 0 1 1 0 0 0 1 0 32525.dat
+0 STEP
+0 // Find the middle hole of the upper and the lower pair of beams. From behind, push a long blue pin with its long end first through the hole on each side of the middle. The short ends stick out at the back.
+1 1 -20 100 140 0 1 0 0 0 -1 -1 0 0 6558.dat
+1 1 -20 180 140 0 1 0 0 0 -1 -1 0 0 6558.dat
+1 1 20 100 140 0 1 0 0 0 -1 -1 0 0 6558.dat
+1 1 20 180 140 0 1 0 0 0 -1 -1 0 0 6558.dat
+0 STEP
+0 // Press two upright grey 7L beams onto the blue ends, using holes 2 and 6 from the top. Press a black pin from behind into the lowest hole of each beam.
+1 71 -20 140 160 1 0 0 0 0 1 0 -1 0 32524.dat
+1 0 -20 200 170 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 20 140 160 1 0 0 0 0 1 0 -1 0 32524.dat
+1 0 20 200 170 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press the ball holder onto the two black pins with its opening down.
+1 72 0 240 180 1 0 0 0 0 -1 0 1 0 92911.dat
+0 STEP
+0 // Press the steel ball in from below until it clicks. It must roll freely.
+1 494 0 240 180 1 0 0 0 1 0 0 0 1 99948.dat
+0 STEP
+0 // Look from behind. Connect the left motor to port B and the right motor to port C with the 25 cm cables.
+0 STEP
+0 // Both wheels and the steel ball must touch the floor. The fingers hang about 9 mm above the floor.

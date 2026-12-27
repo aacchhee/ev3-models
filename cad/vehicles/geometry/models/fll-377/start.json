@@ -1,0 +1,31 @@
+{
+ "name": "Upright Rover",
+ "sets": [
+  "45544",
+  "45560"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [
+  {
+   "part": "11954",
+   "count": 2
+  }
+ ],
+ "overview": [
+  "A tall rover with the EV3 standing up. The ultrasonic sensor looks ahead over the black nose. Only its two curved black panels 11954 come from the Expansion set 45560.",
+  "En høy rover der EV3-klossen står på høykant. Ultralydsensoren ser fremover over den svarte nesen. Bare de to buede svarte panelene 11954 kommer fra Expansion-settet 45560.",
+  "Высокий ровер, в котором блок EV3 стоит вертикально. Ультразвуковой датчик смотрит вперёд над чёрным носом. Из набора Expansion 45560 нужны только две изогнутые чёрные панели 11954.",
+  "Ein hoher Rover, bei dem der EV3-Stein aufrecht steht. Der Ultraschallsensor sieht über die schwarze Nase nach vorn. Nur die zwei gebogenen schwarzen Verkleidungen 11954 kommen aus dem Expansion-Set 45560."
+ ],
+ "before_you_start": [
+  "One Core set 45544 holds all parts except two curved black panels 11954. They carry the nose, and no Core part can replace them. With one Core set, get just these two panels.\nCables: 3 × 25 cm (motors, ultrasonic sensor).\nFit the battery before you build. The motors cover it later. To change AA batteries, take the motors off.\nTo charge a battery pack, lay the rover on its motors.\nMotors, seen from behind: left on port B, right on port C.\nUltrasonic sensor: port 4.\nA positive speed drives with the motors in front. Use a negative speed on B and C to drive with the nose in front.\nStart and stop slowly. The rover is tall, and a hard start can lift the nose.",
+  "Ett Core-sett 45544 har alle delene unntatt to buede svarte paneler 11954. De bærer nesen, og ingen del i Core-settet kan erstatte dem. Har du bare Core-settet, skaffer du bare disse to panelene.\nKabler: 3 × 25 cm (motorer, ultralydsensor).\nSett i batteriet før du bygger. Motorene dekker det senere. Ta av motorene for å bytte AA-batterier.\nLegg roveren på motorene for å lade en batteripakke.\nMotorer, sett bakfra: venstre på port B, høyre på port C.\nUltralydsensor: port 4.\nPositiv fart kjører med motorene først. Bruk negativ fart på B og C for å kjøre med nesen først.\nStart og stopp sakte. Roveren er høy, og en brå start kan løfte nesen.",
+  "В одном наборе Core 45544 есть все детали, кроме двух изогнутых чёрных панелей 11954. На них держится нос, и заменить их деталями из набора Core нельзя. Если у вас только набор Core, найдите лишь эти две панели.\nКабели: 3 × 25 см (моторы, ультразвуковой датчик).\nВставьте аккумулятор или батарейки до начала сборки. Позже отсек закроют моторы. Чтобы заменить батарейки AA, снимите моторы.\nЧтобы зарядить аккумулятор, положите ровер на моторы.\nМоторы, если смотреть сзади: левый в порту B, правый в порту C.\nУльтразвуковой датчик: порт 4.\nПри положительной скорости ровер едет моторами вперёд. Чтобы ехать носом вперёд, задайте для B и C отрицательную скорость.\nТрогайтесь и останавливайтесь плавно. Ровер высокий, и резкий старт может приподнять нос.",
+  "Ein Core-Set 45544 enthält alle Teile außer zwei gebogenen schwarzen Verkleidungen 11954. Sie tragen die Nase, und kein Teil aus dem Core-Set kann sie ersetzen. Hast du nur das Core-Set, besorge nur diese zwei Verkleidungen.\nKabel: 3 × 25 cm (Motoren, Ultraschallsensor).\nSetze den Akku oder die Batterien vor dem Bauen ein. Später verdecken die Motoren das Batteriefach. Zum Wechseln von AA-Batterien nimmst du die Motoren ab.\nLege den Rover zum Laden eines Akkus auf die Motoren.\nMotoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C.\nUltraschallsensor: Anschluss 4.\nBei positiver Geschwindigkeit fährt der Rover mit den Motoren voran. Nimm für B und C eine negative Geschwindigkeit, um mit der Nase voran zu fahren.\nFahre langsam an und halte sanft. Der Rover ist hoch, und ein harter Start kann die Nase anheben."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

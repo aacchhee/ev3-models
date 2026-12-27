@@ -1,0 +1,104 @@
+0 Rocking Ice Bird
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Design: Brick Studio
+0 Our own design. Model inspired by Fllcasts.
+0 // You need sets 45544 and 45560 and two 25 cm cables and one 35 cm cable. Put the battery in now and stand the EV3 upright: ports A–D on top, screen to the front. Left and right are the robot's own sides, seen from behind.
+1 15 0 0 0 1 0 0 0 0 -1 0 1 0 95646.dat
+0 STEP
+0 // Each side of the EV3 has a level row of three holes near the top and near the bottom. Push a long blue pin, short end first, into the middle of each top row. Push a black pin into the middle of each bottom row.
+1 1 100 -80 20 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 90 80 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 -80 20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -90 80 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam onto the two left pins with holes 7 and 15, counted from the top. The right beam comes later.
+1 15 100 -60 20 0 1 0 0 0 1 1 0 0 32278.dat
+0 STEP
+0 // Build the head on the table. Hold the ultrasonic sensor the right way up, the eyes to the front. Push a 10L axle through its cross hole and one through the round hole behind it, equally far out on both sides.
+1 15 0 -200 -60 1 0 0 0 1 0 0 0 1 95652.dat
+1 0 0 -200 -60 1 0 0 0 1 0 0 0 1 3737.dat
+1 0 0 -200 -40 1 0 0 0 1 0 0 0 1 3737.dat
+0 STEP
+0 // Slide three grey bushes onto each end of the front axle, right up to the sensor.
+1 71 20 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 40 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 60 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -20 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -60 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Press a grey L beam onto the axle ends on each side, with the last two holes of its long arm. The short arms are at the rear and point down. Push a yellow half bush onto each of the four axle ends.
+1 71 80 -200 -60 0 -1 0 1 0 0 0 0 1 32526.dat
+1 71 -80 -200 -60 0 -1 0 1 0 0 0 0 1 32526.dat
+1 14 95 -200 -60 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 95 -200 -40 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 -95 -200 -60 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 -95 -200 -40 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Push black pins from outside into the corner hole of each L beam and into the hole below it. Half of every pin sticks out.
+1 0 90 -200 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -180 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -180 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold the head above the EV3, the eyes to the front. Push its two left pins from the inner side into holes 1 and 2 of the left white beam, counted from the top.
+0 STEP
+0 // Press a white 15L beam onto the four right pins. The pins of the EV3 go into holes 7 and 15, the pins of the head into holes 1 and 2.
+1 15 -100 -60 20 0 1 0 0 0 1 1 0 0 32278.dat
+0 STEP
+0 // Plug the 35 cm cable into the sensor. Lead it down the back of the EV3 and into port 4 from below.
+0 STEP
+0 // Push a blue axle pin from outside into hole 8 of each white beam, round end first. Push a black pin into hole 9. Both sit right below the long blue pin.
+1 1 110 -60 20 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 110 -40 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -110 -60 20 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -110 -40 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold a large motor on each side: cable socket on top, red hub at the bottom, white shell to the rear. Near the socket it has three holes in a row. Press them onto the three pins of the white beam.
+1 15 140 100 20 1 0 0 0 0 1 0 -1 0 95658.dat
+1 15 -140 100 20 1 0 0 0 0 1 0 -1 0 95658.dat
+0 STEP
+0 // Plug a 25 cm cable into each motor. The left motor goes to port B, the right one to port C.
+0 STEP
+0 // Now the wings. The motor has the same three holes on its outer side. Push black pins into the top one and the bottom one.
+1 0 170 -80 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -40 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -80 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -40 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold a white bent beam upright on each side, its long part on top and its tip pointing back. Press holes 3 and 5 onto the pins, counted from the top.
+1 15 180 40 20 0 1 0 0 0 1 1 0 0 32009.dat
+1 15 -180 40 20 0 1 0 0 0 1 1 0 0 32009.dat
+0 STEP
+0 // Lay the robot on its back. Turn each red hub until its four round holes stand as in the drawing: head end, foot end, up and down. Push black pins into the upper and the lower hole.
+1 0 170 100 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 100 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 100 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 100 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a grey L beam onto each pair of pins. The corner goes onto the upper pin, the last hole of the short arm onto the lower pin. The long arm points away from the head.
+1 71 180 180 0 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 71 -180 180 0 0 -1 0 0 0 -1 1 0 0 32526.dat
+0 STEP
+0 // Build two feet on the table, mirrored. Hold two grey L beams with the long arm up. Push black pins from the inner side into the three holes of each short arm.
+1 71 200 140 0 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 190 220 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 220 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 220 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -200 140 0 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 -190 220 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -190 220 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -190 220 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a white 15L beam onto each short arm with holes 7, 8 and 9, counted from the front. This is the sole, and the corner sits at hole 7. From inside push black pins into the three top holes of each long arm.
+1 15 180 220 20 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 190 140 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 160 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 180 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -180 220 20 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -190 140 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -190 160 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -190 180 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press each foot from outside onto the three lowest holes of its leg. Stand the robot up, and check that both soles lie flat on the floor.
