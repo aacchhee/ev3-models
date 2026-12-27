@@ -48,7 +48,7 @@ MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correc
     "own": false                  optional: the author's page alone is clear enough, so there is no drawing of ours,
     "text": [EN, NB, RU, DE]}]}   each a list of at most three short lines, one action a line
 In a drawing the parts that are in place are pale. New ones have their full colour, are pulled back from their seat and have green arrows.
-A green ring marks each hole that takes a part. Small holes get a close-up, with the whole robot small in a corner.
+Green circles mark round holes and green crosses mark cross-shaped sockets. Small holes get a close-up, with the whole robot small in a corner.
 "alone": true in a step keeps its view as it is, without a second one.
 Writes model.ldr (staged), steps/MODEL-step-NN.png, BUILD.md and public.yml (chapters for ev3lessons.yml).
 """

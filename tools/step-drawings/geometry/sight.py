@@ -1,11 +1,17 @@
 """Can the builder see every hole that takes a new part? If not, find a view in which they can, or a second one.
 
-look() casts rays from a ring round each hole mouth to the viewer. A hole counts as seen when three quarters of the ring round the mouth
+look() casts rays from the circle or cross at each hole mouth. A hole counts as seen when three quarters of the mark
 where the pin goes in are free. In a beam or another thin part the far mouth will do as well. Of several holes behind one another the first one
 must be seen. A new part counts as seen when half of what it shows alone is free, and a cable end when its socket is seen.
 Needs open3d. The idea and the first version come from the guide of Simple SuGO.
 """
 import numpy as np
+
+from pathlib import Path
+import sys
+
+sys.path.append(str(Path(__file__).resolve().parents[3] / "tools"))
+import socket_marks
 
 from pull import joints
 
@@ -33,13 +39,16 @@ def scene(triangles):
 
 
 class Sight:
-    def __init__(self, solids, solo, spots):
+    def __init__(self, solids, solo, spots, arms=None):
         """solids: (n, 3, 3) triangles per part as drawn. solo: the new parts that must show. spots: (centre, outward normal, name, radius, least slope to the
         viewer). A name of None is only drawn, not checked."""
         self.scene, self.spots = scene(np.concatenate(solids)), spots
         rims = []
-        for centre, normal, _, radius, _ in spots:
+        for i, (centre, normal, _, radius, _) in enumerate(spots):
             n = unit(normal)
+            if arms and i < len(arms) and arms[i] is not None:
+                rims.append(socket_marks.cross_samples(centre, n, arms[i]))
+                continue
             u = unit(np.cross(n, [1, 0, 0] if abs(n[0]) < .9 else [0, 1, 0]))
             v, a = np.cross(n, u), np.linspace(0, 2*np.pi, 24, endpoint=False)[:, None]
             rims.append(np.array(centre)+n*.8+radius*(np.cos(a)*u+np.sin(a)*v))
@@ -105,41 +114,29 @@ def plan(sight, wish):
     return one[3].tolist() if one[2] else list(wish), two[3].tolist() if helps else None, left
 
 
-def line(lines, a, u):
-    """The number of the hole line (a, u) in lines, added when new. Holes on one line are one place for a pin."""
-    for k, (c, v) in enumerate(lines):
-        if abs(u @ v) > .999 and np.linalg.norm(np.cross(a-c, v)) < 1:
-            return k
-    lines.append((a, u))
-    return len(lines)-1
-
-
 def marks(library, rows, shift):
-    """(mouth, outward normal, name or None) of every hole that takes a part in this step, in the pulled-apart drawing.
-
-    Mouths without a name need not be seen. None on a part where every hole is used, nothing can go wrong there."""
-    found, used = [], {}
+    """Mark every receiving hole. Test visibility at the first opening along a pin."""
+    found = []
     for male, hole, _, _, ends in joints(library, rows):
-        way = shift[hole]-shift[male]  # The pin goes this way into the hole.
+        way = shift[hole]-shift[male]
         if np.linalg.norm(way) < .1:
             continue
         a, b = sorted((np.array(end)+shift[hole] for end in ends), key=lambda end: end @ way)
-        line(used.setdefault(hole, []), a, unit(b-a))
-        found.append((male, hole, a, b, tuple(way.round(1))))
+        arm = socket_marks.cross_arm(library, rows[hole], ends)
+        found.append((male, hole, a, b, tuple(way.round(1)), arm))
     out, seen, places = [], set(), []
-    for male, hole, a, b, way in sorted(found, key=lambda f: f[2] @ np.array(f[4])):
-        every, u, middle = [], unit(b-a), (a+b)/2
-        for x, y in library.holes(rows[hole][0]+".dat"):
-            line(every, np.array(x, float), unit(np.array(y, float)-np.array(x, float)))
-        first = (male, way) not in seen  # The holes behind it follow by themselves.
+    for male, hole, a, b, way, arm in sorted(found, key=lambda f: f[2] @ np.array(f[4])):
+        u, middle = unit(b-a), (a+b)/2
+        first = (male, way) not in seen
         seen.add((male, way))
-        if len(used[hole]) == len(every) or any(h == hole and np.linalg.norm(m-middle) < 1 for h, m, *_ in places):
+        if any(h == hole and np.linalg.norm(m-middle) < 1 for h, m, *_ in places):
             continue
-        # Two parts that meet in one hole from both sides share its name: one of its ends is enough.
-        same = [name for h, m, v, name in places if h == hole and abs(u @ v) > .999 and np.linalg.norm(m-middle) < 45 and np.linalg.norm(np.cross(m-middle, u)) < 1]
+        same = [name for h, m, v, name in places if h == hole and abs(u @ v) > .999
+                and np.linalg.norm(m-middle) < 45 and np.linalg.norm(np.cross(m-middle, u)) < 1]
         name = same[0] if same else (hole, tuple(middle.round().astype(int).tolist()))
         places.append((hole, middle, u, name))
-        out += [(a, -u, name if first else None), (b, u, name if first and np.linalg.norm(b-a) < THIN else None)]
+        out += [(a, -u, name if first else None, arm),
+                (b, u, name if first and np.linalg.norm(b-a) < THIN else None, arm)]
     return out
 
 
@@ -147,18 +144,20 @@ def look(library, rows, shift, solo, arrows, eyes, search=True):
     """rows: [part, colour, place, matrix] where they belong, shift: how far each one is pulled out. solo: rows of new parts that must show.
     A cable end among them must show the tip of its arrow too. eyes: the wished view and, when not searching, a second one or None.
 
-    Returns the two views, the rings that each shows as [centre, normal], and what stays hidden."""
+    Returns the two views, the rings that each shows as [centre, normal, optional cross outline], and what stays hidden."""
     solids = [library.triangles(part+".dat") @ np.reshape(m, (3, 3)).T+np.array(at)+s for (part, _, at, m), s in zip(rows, shift)]
     rings = marks(library, rows, shift)
-    spots = [(*r, 9, FACE) for r in rings]
+    spots = [(c, n, key, 9, FACE) for c, n, key, _ in rings]
     plugs = [np.array(rows[i][2], float)+shift[i] for i in solo if rows[i][0] == "933c01"]
     for k, (start, tip) in enumerate(np.array(arrows, float).reshape(-1, 2, 3)):
         if any(np.linalg.norm(start-p) < 30 for p in plugs):
             spots.append((tip+unit(start-tip)*6, unit(start-tip), ("arrow", k), 2, .05))
-    sight = Sight(solids, solo, spots)
+    sight = Sight(solids, solo, spots, [arm for *_, arm in rings])
     first, second, left = plan(sight, eyes[0]) if search else (*eyes, set())
     def shown(eye):
-        return [] if eye is None else [[c.tolist(), n.tolist()] for (c, n, _, r, _), share in zip(spots, sight.mouths(eye)) if r == 9 and share >= .35]
+        return [] if eye is None else [
+            socket_marks.renderer_mark(c, n, arm)
+            for (c, n, _, arm), share in zip(rings, sight.mouths(eye)) if share >= .35]
     need = []
     if second is not None:  # What the second view is for: the middle of its small picture.
         holes, parts = sight.hidden(first)

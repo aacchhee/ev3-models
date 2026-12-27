@@ -17,10 +17,13 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 1. Large, without empty margins. Wytch3's pages are the reference for size, LEGO's own manuals for style.
 2. Parts already placed: pale.
 3. New parts: full colour, pulled out from where they go.
-4. Green arrows show where each new part goes in. The drawing alone must show exactly which hole each pin or part goes into. Every hole used in the step gets a green ring, and a script checks that each one can be seen. When a finished unit is mounted, the pins or axles that make the connection must be visible too. Where one is hidden, the view is turned or zoomed, a second view is added, or the step is split.
-5. Outline only on new white and light grey parts: thin and dark grey. Never violet.
+4. Green arrows show insertion. Mark each visible receiving hole with its actual shape, even when every hole on the part is used. Use a green circle for a round hole and an aligned green cross for an axle socket. Show the connecting pins or axles when mounting a finished unit. Check visibility by script. Turn, enlarge or split the view if the builder could choose the wrong hole.
+5. In the main view, use a thin dark grey outline only on new white and light grey parts. In a framed detail, a thin dark grey contour may separate an existing part from the section. Never use violet.
 6. Give each drawn step a parts box with counts. Below each count, show the length of straight beams from 5 holes and axles from 3 studs. Use just the blue number in a white square with a black border as in the set 45544 parts overview. Generate lengths from LDraw with [the parts box helper](tools/hole-marks/lengths.py) for embedded boxes or [the reader generator](studio/guides/lengths.py) for web trays.
 7. Where a part can go in wrongly (such as pins in a wheel rim), show the right and the wrong way side by side.
+8. **Hidden insertion depth.** If the main picture cannot show how far a part goes in, keep that picture and add one small framed side cutaway. Cut along the insertion axis. Show the part in its final position, including where the tip stops and how much remains outside. Check the depth against the assembled model. Keep the detail free of extra arrows.
+
+   For example, an axle passes through a round beam hole into a motor. Mark the beam hole with a green circle in the main picture. Show the axle seated in the hub in the cutaway. This is enough for a hidden socket with only one possible destination. Add an end view only if the choice of socket or its orientation remains unclear.
 
 ## 3. Sets and parts
 1. Say which sets cover the build: core 45544, Home 31313, expansion 45560. Two core sets can often replace core + expansion.
