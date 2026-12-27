@@ -418,8 +418,8 @@ With only one colour sensor, build Discovery with the right sensor instead.
 
 <img src="trays/far-rail.png" alt="1× 32525 (11)" width="106">
 
-1. Fit the longer rail on the right.
-2. Leave one hole beyond the blue pin.
+1. Fit the longer rail on the right, rear hole over the blue pin.
+2. Leave one hole beyond the black pin at the front.
 
 ![Step 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -525,7 +525,7 @@ With only one colour sensor, build Discovery with the right sensor instead.
 <img src="trays/brace-pair.png" alt="2× 32316 (5), 2× 2780" width="212">
 
 1. Fit the forks across holes 1 and 2 of the beams.
-2. Put a pin in hole 4 on the same side.
+2. Put a pin in hole 4 on the opposite face.
 
 ![Step 57](../../studio/guides/lessons/ev3lessons/droidbot-2/82.webp)
 
@@ -882,13 +882,13 @@ With only one colour sensor, build Discovery with the right sensor instead.
 ### Step 98
 
 1. Gently separate the rails.
-2. Press the lower bearing pins into the last 2 holes of each white beam.
+2. Fit the lower bearing pins in holes 1 and 3 from the front of each white beam.
 
 ![Step 98](../../studio/guides/lessons/ev3lessons/droidbot-2/129.webp)
 
 ### Step 99
 
-1. Press the last 2 holes of each grey rail over the upper pins.
+1. Fit holes 1 and 3 from the back of each grey rail over the upper pins.
 2. Turn each wheel by hand and check clearance.
 
 ![Step 99](../../studio/guides/lessons/ev3lessons/droidbot-2/132.webp)

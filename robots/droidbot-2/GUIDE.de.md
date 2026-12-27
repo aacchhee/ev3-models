@@ -418,8 +418,8 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 
 <img src="trays/far-rail.png" alt="1× 32525 (11)" width="106">
 
-1. Setze die längere Strebe rechts auf.
-2. Lass hinter dem blauen Stift ein Loch frei.
+1. Stecke rechts den längeren Balken mit dem hintersten Loch auf den blauen Stift.
+2. Lass vorn ein Loch vor dem schwarzen Stift frei.
 
 ![Schritt 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -525,7 +525,7 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 <img src="trays/brace-pair.png" alt="2× 32316 (5), 2× 2780" width="212">
 
 1. Setze die Gabeln auf die Löcher 1 und 2 der Balken.
-2. Setze einen Stift auf derselben Seite in Loch 4.
+2. Setze einen Stift von der Gegenseite in Loch 4.
 
 ![Schritt 57](../../studio/guides/lessons/ev3lessons/droidbot-2/82.webp)
 
@@ -881,15 +881,15 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 
 ### Schritt 98
 
-1. Ziehe die Streben vorsichtig auseinander.
-2. Drücke die unteren Lagerstifte in die letzten 2 Löcher jedes weißen Balkens.
+1. Ziehe die Balken vorsichtig auseinander.
+2. Drücke die unteren Lagerzapfen in die Löcher 1 und 3 von vorn an jedem weißen Balken.
 
 ![Schritt 98](../../studio/guides/lessons/ev3lessons/droidbot-2/129.webp)
 
 ### Schritt 99
 
-1. Drücke die letzten 2 Löcher jeder grauen Strebe auf die oberen Stifte.
-2. Drehe beide Räder von Hand und prüfe den Abstand.
+1. Drücke die Löcher 1 und 3 von hinten an jedem grauen Balken auf die oberen Zapfen.
+2. Drehe jedes Rad von Hand und prüfe, ob es frei läuft.
 
 ![Schritt 99](../../studio/guides/lessons/ev3lessons/droidbot-2/132.webp)
 

@@ -418,8 +418,8 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 
 <img src="trays/far-rail.png" alt="1× 32525 (11)" width="106">
 
-1. Fest den lengre bjelken til høyre.
-2. La ett hull stå åpent bak den blå pinnen.
+1. Fest den lengre bjelken til høyre med bakerste hull på den blå pinnen.
+2. La ett hull stå ledig foran den svarte pinnen.
 
 ![Trinn 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -525,7 +525,7 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 <img src="trays/brace-pair.png" alt="2× 32316 (5), 2× 2780" width="212">
 
 1. Fest gaflene over hull 1 og 2 i bjelkene.
-2. Sett en pinne i hull 4 på samme side.
+2. Sett en pinne i hull 4 på motsatt side.
 
 ![Trinn 57](../../studio/guides/lessons/ev3lessons/droidbot-2/82.webp)
 
@@ -882,14 +882,14 @@ Har du bare én fargesensor, kan du bygge Discovery med sensoren til høyre.
 ### Trinn 98
 
 1. Skill bjelkene forsiktig.
-2. Trykk de nedre lagerpinnene inn i de siste 2 hullene i hver hvite bjelke.
+2. Fest de nedre lagertappene i hull 1 og 3 forfra på hver hvite bjelke.
 
 ![Trinn 98](../../studio/guides/lessons/ev3lessons/droidbot-2/129.webp)
 
 ### Trinn 99
 
-1. Trykk de siste 2 hullene i hver grå bjelke over de øvre pinnene.
-2. Drei hvert hjul for hånd og sjekk klaringen.
+1. Trykk hull 1 og 3 bakfra på hver grå bjelke ned på de øvre tappene.
+2. Drei hvert hjul for hånd og sjekk at det går fritt.
 
 ![Trinn 99](../../studio/guides/lessons/ev3lessons/droidbot-2/132.webp)
 

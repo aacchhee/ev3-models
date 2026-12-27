@@ -145,7 +145,7 @@ droidbot-2:
           text: ["Clip the T onto the rail and white brace.\nThe stem points towards the EV3.", "Trykk T-stykket på bjelken og den hvite støtten.\nStammen peker mot EV3-klossen.", "Наденьте Т-образную балку на рейку и белую опору.\nНожка смотрит на блок EV3.", "Drücke das T auf Strebe und weiße Stütze.\nDer Steg zeigt zum EV3."]
         - page: 62
           tray: 32525-71:1
-          text: ["Fit the longer rail on the right.\nLeave one hole beyond the blue pin.", "Fest den lengre bjelken til høyre.\nLa ett hull stå åpent bak den blå pinnen.", "Закрепите длинную балку справа.\nЗа синим штифтом оставьте одно отверстие.", "Setze die längere Strebe rechts auf.\nLass hinter dem blauen Stift ein Loch frei."]
+          text: ["Fit the longer rail on the right, rear hole over the blue pin.\nLeave one hole beyond the black pin at the front.", "Fest den lengre bjelken til høyre med bakerste hull på den blå pinnen.\nLa ett hull stå ledig foran den svarte pinnen.", "Справа наденьте длинную балку задним отверстием на синий штифт.\nОставьте одно свободное отверстие перед чёрным штифтом.", "Stecke rechts den längeren Balken mit dem hintersten Loch auf den blauen Stift.\nLass vorn ein Loch vor dem schwarzen Stift frei."]
     - title: ["Ultrasonic sensor", "Ultralydsensor", "Ультразвуковой датчик", "Ultraschallsensor"]
       steps:
         - page: 64
@@ -182,7 +182,7 @@ droidbot-2:
           text: ["Build two forks with a black pin in each foot.\nLeave one stud of axle pointing forward.", "Bygg to gafler med svart pinne i hver fot.\nLa én knott av akselen stikke frem.", "Соберите две вилки с чёрным штифтом в каждой опоре.\nОставьте спереди по одному делению оси.", "Baue zwei Gabeln mit einem schwarzen Stift in jedem Fuß.\nLass eine Noppe der Achse nach vorn herausragen."]
         - page: 82
           tray: 32316-71:2 2780-0:2
-          text: ["Fit the forks across holes 1 and 2 of the beams.\nPut a pin in hole 4 on the same side.", "Fest gaflene over hull 1 og 2 i bjelkene.\nSett en pinne i hull 4 på samme side.", "Поставьте вилки на отверстия 1 и 2 балок.\nВставьте штифт в отверстие 4 с той же стороны.", "Setze die Gabeln auf die Löcher 1 und 2 der Balken.\nSetze einen Stift auf derselben Seite in Loch 4."]
+          text: ["Fit the forks across holes 1 and 2 of the beams.\nPut a pin in hole 4 on the opposite face.", "Fest gaflene over hull 1 og 2 i bjelkene.\nSett en pinne i hull 4 på motsatt side.", "Поставьте вилки на отверстия 1 и 2 балок.\nВставьте штифт в отверстие 4 с противоположной стороны.", "Setze die Gabeln auf die Löcher 1 und 2 der Balken.\nSetze einen Stift von der Gegenseite in Loch 4."]
         - page: 83
           text: ["Press each brace onto the exposed axle and into the rail.\nThe short axles point forward.", "Trykk hver støtte på akselen og inn i bjelken.\nDe korte akslene peker fremover.", "Наденьте каждую опору на ось и прижмите к балке.\nКороткие оси смотрят вперёд.", "Drücke jede Stütze auf die Achse und in die Strebe.\nDie kurzen Achsen zeigen nach vorn."]
         - page: 84
@@ -308,9 +308,9 @@ droidbot-2:
           plate: droidbot-2-mount-front-p128
           text: ["Stand the robot upright.\nSlide the front frame onto the two short axles below the ultrasonic sensor.", "Sett roboten riktig vei.\nSkyv frontrammen på de to korte akslene under ultralydsensoren.", "Поставьте робота на колёса.\nНадвиньте переднюю раму на две короткие оси под ультразвуковым датчиком.", "Stelle den Roboter auf die Räder.\nSchiebe den Frontrahmen auf die beiden kurzen Achsen unter dem Ultraschallsensor."]
         - page: 129
-          text: ["Gently separate the rails.\nPress the lower bearing pins into the last 2 holes of each white beam.", "Skill bjelkene forsiktig.\nTrykk de nedre lagerpinnene inn i de siste 2 hullene i hver hvite bjelke.", "Осторожно разведите балки.\nВставьте нижние штифты опор в последние 2 отверстия каждой белой балки.", "Ziehe die Streben vorsichtig auseinander.\nDrücke die unteren Lagerstifte in die letzten 2 Löcher jedes weißen Balkens."]
+          text: ["Gently separate the rails.\nFit the lower bearing pins in holes 1 and 3 from the front of each white beam.", "Skill bjelkene forsiktig.\nFest de nedre lagertappene i hull 1 og 3 forfra på hver hvite bjelke.", "Аккуратно разведите балки.\nВставьте нижние штифты опор в отверстия 1 и 3 спереди на каждой белой балке.", "Ziehe die Balken vorsichtig auseinander.\nDrücke die unteren Lagerzapfen in die Löcher 1 und 3 von vorn an jedem weißen Balken."]
         - page: 132
-          text: ["Press the last 2 holes of each grey rail over the upper pins.\nTurn each wheel by hand and check clearance.", "Trykk de siste 2 hullene i hver grå bjelke over de øvre pinnene.\nDrei hvert hjul for hånd og sjekk klaringen.", "Наденьте каждую серую балку двумя последними отверстиями на верхние штифты.\nПрокрутите колёса рукой и проверьте зазоры.", "Drücke die letzten 2 Löcher jeder grauen Strebe auf die oberen Stifte.\nDrehe beide Räder von Hand und prüfe den Abstand."]
+          text: ["Fit holes 1 and 3 from the back of each grey rail over the upper pins.\nTurn each wheel by hand and check clearance.", "Trykk hull 1 og 3 bakfra på hver grå bjelke ned på de øvre tappene.\nDrei hvert hjul for hånd og sjekk at det går fritt.", "Наденьте отверстия 1 и 3 сзади на каждой серой балке на верхние штифты.\nПрокрутите колёса рукой и проверьте, что они не задевают балки.", "Drücke die Löcher 1 und 3 von hinten an jedem grauen Balken auf die oberen Zapfen.\nDrehe jedes Rad von Hand und prüfe, ob es frei läuft."]
     - title: ["Marker and wiring", "Merke og kabler", "Метка и кабели", "Markierung und Kabel"]
       steps:
         - page: 134
