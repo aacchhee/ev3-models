@@ -46,16 +46,17 @@ class CommunityProfiles(unittest.TestCase):
 
     def test_rover_demos_and_profile_share_named_wiring(self):
         settings = dict(left_motor="D", right_motor="A", tool_motor="C",
-                        gyro=None, right_color=2, ultrasonic=1)
+                        gyro=None, ultrasonic=1)
         for alias in ("discovery", "discovery-range", "discovery-dual", "droidbot-2", "endeavour"):
             with self.subTest(alias=alias):
                 dual = alias in ("discovery-dual", "droidbot-2")
                 first = "left_color" if dual else "touch"
-                wiring = dict(settings, **{first: 4})
+                color = "center_color" if alias == "endeavour" else "right_color"
+                wiring = dict(settings, **{first: 4, color: 2})
                 robot = robot_for(alias, **wiring)
                 self.assertEqual(robot.profile.roles, {
                     "left_motor": "D", "right_motor": "A", "tool_motor": "C",
-                    first: "4", "right_color": "2", "ultrasonic": "1",
+                    first: "4", color: "2", "ultrasonic": "1",
                 })
                 self.assertEqual(robot.profile.wiring, {
                     "A": "large", "D": "large", "C": "medium", "4": "color" if dual else "touch",
@@ -73,6 +74,7 @@ class CommunityProfiles(unittest.TestCase):
             ("discovery", {"right_motor": None}), ("discovery", {"left_motor": None}),
             ("discovery", {"left_motor": "D", "ports": {"B": "D"}}),
             ("discovery-range", {"ultrasonic": None}), ("endeavour", {"ultrasonic": None}),
+            ("endeavour", {"right_color": 3}),
             ("endeavour", {"touch": None}), ("discovery-dual", {"left_color": None}),
             ("droidbot-2", {"right_color": None}), ("droidbot-2", {"touch": 1}),
         ):
