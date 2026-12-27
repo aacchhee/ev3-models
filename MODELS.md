@@ -65,13 +65,16 @@ The [five lessons](examples/core.py) use these starting assumptions.
   Choose either the downward or the forward colour sensor. For the cuboid
   remove the front accessories and fit the lift. The two knob wheels give
   a 1:1 ratio. Start at the assembly angle, raise once with `lift(45)` and
-  return with `lift(-45)`. Check the sign by hand first. Each call is
+  return with `lift(-45)`. On a configured base, `lift_cycle()` performs
+  both movements. Check the sign by hand first. Each call is
   relative and cannot detect an end stop. Never repeat a rise at the top.
 - **[Color Sorter](https://pybricks.com/ev3-micropython/examples/color_sorter.html).**
   Start with the carriage on its switch and the feeder indexed by hand.
-  The example checks for Enter once after reading the color. The replay
-  simulates a held Enter. Missing references or an unknown color skip
-  movement. This is manual indexing. A pressed switch cannot establish
+  Check both motor types with the profile before starting. Hold one sample
+  over the sensor with Enter released. When the bin number appears, put
+  the sample in the chute. Clear both hands, then hold Enter. The example
+  checks Enter after eight seconds and checks the home switch again.
+  To cancel, leave Enter released. An unknown colour also skips movement. This is manual indexing. A pressed switch cannot establish
   the feeder position. The lesson checks it again after the return trip.
   With power off, check the crank clears the chute through a half turn
   towards the yellow bushes and back. Stop at the first switch click.

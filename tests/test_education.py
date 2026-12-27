@@ -5,7 +5,7 @@ from itertools import product
 
 from ev3libs.testing import simulate
 from examples import core
-from models import KINDS, robot_for
+from models import ColorSorter, GyroBoy, KINDS, robot_for
 from outcomes import Result
 from tests.test_models import moves
 from tests.test_profiles import snippet, types
@@ -59,8 +59,8 @@ class Education(unittest.TestCase):
             with self.assertRaises(ValueError):
                 cls().sort_bin(number)
         for shade, position in enumerate((18, 162, 306, 450), 2):
-            events, status, _ = simulate(snippet(cls, ["r.mission()"]), buttons=[2],
-                                         inputs={4: (16, [100, 0]), 2: (29, [shade])},
+            events, status, _ = simulate(snippet(cls, ["r.mission()"]), buttons=[0, 2],
+                                         inputs={4: (16, [100, 100, 0]), 2: (29, [shade])},
                                          motor_types=types(cls.profile))
             self.assertEqual(status[-1], Result.DONE)
             self.assertEqual(moves(events), [(4, 20, position), (2, 20, 180),
@@ -73,6 +73,38 @@ class Education(unittest.TestCase):
                                          inputs={1: (16, [100]), 3: (29, [shade] * 100)})
             self.assertEqual(status[-1], Result.INVALID_SAMPLE)
             self.assertEqual(moves(events), [])
+
+    def test_sorter_requires_load_and_clearance(self):
+        for buttons, switch in (([2], [100]), ([0, 0], [100]), ([0, 2], [100, 0])):
+            events, _, _ = simulate(core.color_sorter(), inputs={1:(16, switch), 3:(29,[4])},
+                                     buttons=buttons, motor_types={0:8,3:7})
+            self.assertEqual(moves(events), [])
+            if not buttons[0]:
+                self.assertIn(("wait", 8000), events)
+
+    def test_raw_and_configured_gyro_waits(self):
+        for cls, contact, colour in ((GyroBoy, 3, 1),
+                                     (robot_for("gyro-boy", roles={"support":1, "color":3}), 1, 3)):
+            for line, port in (("r.wait_for_touch()", contact),
+                               ("r.wait_for_reflection(below=30)", colour)):
+                self.assertEqual(set(snippet(cls, [line]).compile_with_ports()[1].devices),
+                                 {str(port)})
+
+    def test_hardware_interlocks(self):
+        self.assertNotIn("home_motor", robot_for("color-sorter").api())
+        for cls in (ColorSorter, robot_for("color-sorter")):
+            with self.assertRaises(ValueError):
+                snippet(cls, ['r.home_motor("D", speed=-20)'])
+        self.assertNotIn("lift_on_contact", robot_for("driving-base").api())
+        self.assertNotIn("lift_cycle", robot_for("driving-base", roles={}).api())
+        cls = robot_for("driving-base", roles={"lift": "D"})
+        events, _, _ = simulate(snippet(cls, ["r.lift_cycle()"]), motor_types=types(cls.profile))
+        self.assertEqual(moves(events), [(8, 15, 45), (8, -15, 45)])
+
+    def test_passive_lesson_cannot_brake_unassigned_motors(self):
+        for cls in (GyroBoy, robot_for("gyro-boy")):
+            with self.assertRaises(ValueError):
+                snippet(cls, ["r.stop_all()"])
 
     def test_passive_stand_contact(self):
         cls = robot_for("gyro-boy", roles=dict(left="B", right="C", arms="A",

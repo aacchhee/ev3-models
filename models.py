@@ -38,6 +38,10 @@ class DrivingBase(TwoWheelVehicle):
 
 class ColorSorter(Mechanism):
     roles = SORTER
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("index the conveyor by hand at the first switch click")
+
     # Approximate shaft angles from first switch contact. Check the empty
     # carriage and feeder manually before using a sample.
     bin_angles = (18, 162, 306, 450)
@@ -105,8 +109,21 @@ class GyroBoy(Mechanism):
             return self.roles["support"]
         return super()._sensor_port(method, port, default)
 
+    @command
+    def wait_for_touch(self, port=None, *, timeout=5):
+        super().wait_for_touch(self.roles["support"] if port is None else port, timeout=timeout)
+
+    @command
+    def wait_for_reflection(self, port=None, *, below, timeout=5):
+        super().wait_for_reflection(self.roles["color"] if port is None else port,
+                                    below=below, timeout=timeout)
+
     def motor(self, *args, **kwargs):
         raise ValueError("Gyro Boy is a sensing and simulation exercise")
+
+    @command
+    def stop_all(self):
+        raise ValueError("Gyro Boy leaves all outputs idle")
 
     @command
     def obstacle(self):

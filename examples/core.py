@@ -23,21 +23,28 @@ def color_sorter(robot):
         robot.show("Check belt home")
     elif slot == 0:
         robot.show("Unknown piece")
-    elif not robot.button(2):
-        robot.show("Enter to sort")
+    elif robot.button(2):
+        robot.show("Release Enter")
     else:
-        if slot == 1:
-            robot.sort_bin(1)
-        elif slot == 2:
-            robot.sort_bin(2)
-        elif slot == 3:
-            robot.sort_bin(3)
+        robot.show("Load. Clear. Hold", slot)
+        robot.wait(8)
+        if not robot.button(2):
+            robot.show("Sort cancelled")
+        elif not robot.pressed():
+            robot.show("Check belt home")
         else:
-            robot.sort_bin(4)
-        if robot.pressed():
-            robot.show("Sorted", slot)
-        else:
-            robot.show("Belt off home")
+            if slot == 1:
+                robot.sort_bin(1)
+            elif slot == 2:
+                robot.sort_bin(2)
+            elif slot == 3:
+                robot.sort_bin(3)
+            else:
+                robot.sort_bin(4)
+            if robot.pressed():
+                robot.show("Sorted", slot)
+            else:
+                robot.show("Belt off home")
     robot.wait(1)
 
 

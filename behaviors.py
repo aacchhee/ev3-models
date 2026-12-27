@@ -15,9 +15,11 @@ def _axis(robot, port, degrees, limit):
 
 class Load:
     @brick_method
-    def lift_on_contact(self, degrees=45):
-        if self.pressed():
-            self.lift(degrees)
+    def lift_cycle(self):
+        """From the horizontal guide pose, raise once and return to the same angle."""
+        self.lift(45)
+        self.wait(0.3)
+        self.lift(-45)
 
 
 class Sort:
@@ -29,14 +31,18 @@ class Sort:
     def sort_if_home(self):
         if self.pressed():
             slot = self.bin_number()
-            if slot == 1:
-                self.sort_bin(1)
-            elif slot == 2:
-                self.sort_bin(2)
-            elif slot == 3:
-                self.sort_bin(3)
-            elif slot == 4:
-                self.sort_bin(4)
+            if slot and not self.button(2):
+                self.show("Load. Clear. Hold", slot)
+                self.wait(8)
+                if self.button(2) and self.pressed():
+                    if slot == 1:
+                        self.sort_bin(1)
+                    elif slot == 2:
+                        self.sort_bin(2)
+                    elif slot == 3:
+                        self.sort_bin(3)
+                    elif slot == 4:
+                        self.sort_bin(4)
 
 
 class Balance:

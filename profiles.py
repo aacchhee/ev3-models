@@ -92,10 +92,8 @@ class _Bound:
                 continue
             if name == "home_motor" and "touch" not in cls.sensor_roles:
                 continue
-            if cls.profile.lesson == "driving-base" and name in ("lift", "lift_on_contact"):
+            if cls.profile.lesson == "driving-base" and name in ("lift", "lift_cycle"):
                 if cls.roles["lift"] not in cls.connections:
-                    continue
-                if name == "lift_on_contact" and "touch" not in cls.sensor_roles:
                     continue
             if name == "check_linkage" and "A" not in cls.connections:
                 continue
