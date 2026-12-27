@@ -1150,19 +1150,23 @@
       "text": [
         [
           "Fit the gyro on the left where the photo says Gyro.",
-          "Fit the touch sensor on the right, button forward."
+          "Fit the touch sensor on the right, button forward.",
+          "Leave the two blue centre pins in the photo for step 7."
         ],
         [
           "Fest gyrosensoren til venstre der bildet viser Gyro.",
-          "Fest trykksensoren til høyre med knappen fremover."
+          "Fest trykksensoren til høyre med knappen fremover.",
+          "Vent med de to blå pinnene i midten på bildet til trinn 7."
         ],
         [
           "Слева на месте с надписью Gyro закрепите гироскоп.",
-          "Справа поставьте датчик касания кнопкой вперёд."
+          "Справа поставьте датчик касания кнопкой вперёд.",
+          "Два синих штифта в центре датчиков на фото поставьте на шаге 7."
         ],
         [
           "Setze den Gyrosensor links an die Stelle mit der Aufschrift Gyro.",
-          "Setze rechts den Tastsensor mit der Taste nach vorn ein."
+          "Setze rechts den Tastsensor mit der Taste nach vorn ein.",
+          "Setze die beiden mittleren blauen Stifte auf dem Foto erst in Schritt 7 ein."
         ]
       ],
       "eye": [
@@ -2701,20 +2705,24 @@
       ],
       "text": [
         [
-          "From the opposite face pin holes 2 and 3 from the long tip.",
-          "Blue goes in 2 with its short end sticking out."
+          "Turn the brace over. Count from the long tip.",
+          "Put black in hole 3.",
+          "Centre blue in hole 2 with one stud on each side."
         ],
         [
-          "Sett pinner i hull 2 og 3 fra den lange enden på motsatt side.",
-          "Den blå skal i 2 med den korte enden ut."
+          "Snu staget. Tell fra den lange enden.",
+          "Sett den svarte pinnen i hull 3.",
+          "Sett den blå i hull 2 med én knott ut på hver side."
         ],
         [
-          "С другой стороны вставьте штифты в отверстия 2 и 3 от длинного конца.",
-          "Синий идёт в 2 коротким концом наружу."
+          "Переверните распорку. Считайте от длинного конца.",
+          "Вставьте чёрный штифт в отверстие 3.",
+          "Вставьте синий в отверстие 2 так, чтобы он выступал на одно деление с каждой стороны."
         ],
         [
-          "Stecke von der Gegenseite Stifte in die Löcher 2 und 3 vom langen Ende.",
-          "Blau kommt in 2, das kurze Ende ragt heraus."
+          "Drehe die Strebe um. Zähle vom langen Ende.",
+          "Stecke den schwarzen Stift in Loch 3.",
+          "Der blaue Stift in Loch 2 ragt auf jeder Seite eine Noppe heraus."
         ]
       ],
       "eye": [
@@ -2829,25 +2837,27 @@
       ],
       "eye": [
         1,
-        -0.6,
-        0.8
+        -0.86,
+        0.25
       ],
       "only": [],
       "pull": [
         [
           [
-            57,
             56,
             58,
             164,
             165
           ],
           [
-            0,
+            63,
             0,
             0
           ]
         ]
+      ],
+      "fixed": [
+        57
       ]
     },
     {
@@ -2875,9 +2885,9 @@
         ]
       ],
       "eye": [
-        1,
-        -0.6,
-        0.8
+        0.77,
+        -1,
+        0.21
       ],
       "only": [
         57,
@@ -2893,7 +2903,7 @@
             59
           ],
           [
-            0,
+            72,
             0,
             0
           ]
@@ -3447,19 +3457,23 @@
       "text": [
         [
           "Fit the longer rail on the right, rear hole over the blue pin.",
-          "Leave one hole beyond the black pin at the front."
+          "Leave one hole beyond the black pin at the front.",
+          "Leave the touch sensor unplugged despite the cable in the photo."
         ],
         [
           "Fest den lengre bjelken til høyre med bakerste hull på den blå pinnen.",
-          "La ett hull stå ledig foran den svarte pinnen."
+          "La ett hull stå ledig foran den svarte pinnen.",
+          "La trykksensoren stå uten kabel selv om bildet viser en kabel."
         ],
         [
           "Справа наденьте длинную балку задним отверстием на синий штифт.",
-          "Оставьте одно свободное отверстие перед чёрным штифтом."
+          "Оставьте одно свободное отверстие перед чёрным штифтом.",
+          "Несмотря на кабель на фото, датчик касания не подключайте."
         ],
         [
           "Stecke rechts den längeren Balken mit dem hintersten Loch auf den blauen Stift.",
-          "Lass vorn ein Loch vor dem schwarzen Stift frei."
+          "Lass vorn ein Loch vor dem schwarzen Stift frei.",
+          "Lass den Tastsensor trotz des Kabels auf dem Foto ohne Anschluss."
         ]
       ],
       "eye": [
@@ -3869,23 +3883,23 @@
       "refs": [],
       "text": [
         [
-          "Pass the plug between the hubs and through the large frame.",
           "Keep the robot upside down.",
+          "Pass the plug between the hubs, then between the motors under the large frame.",
           "Lower the red bracket behind the motor, one stud forward of the holes."
         ],
         [
-          "Før pluggen mellom navene og gjennom den store rammen.",
           "La roboten ligge opp ned.",
+          "Før pluggen mellom navene og videre mellom motorene under den store rammen.",
           "Senk den røde vinkelen bak motoren, én knott foran hullene."
         ],
         [
-          "Пропустите штекер между ступицами и через большую раму.",
           "Оставьте робота дном вверх.",
+          "Проведите штекер между ступицами, затем между моторами под большой рамой.",
           "Опустите красный уголок за мотором на одно деление впереди отверстий."
         ],
         [
-          "Führe den Stecker zwischen den Naben durch den großen Rahmen.",
           "Lass den Roboter umgedreht liegen.",
+          "Führe den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.",
           "Senke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab."
         ]
       ],
@@ -4282,7 +4296,7 @@
         ],
         [
           "Проведите кабель вверх за моторами над местом для левого колеса.",
-          "Пропустите лишний кабель в порту 1 на фото."
+          "Не обращайте внимания на лишний кабель в порту 1 на фото."
         ],
         [
           "Führe das Kabel hinter den Motoren nach oben über den Platz für das linke Rad.",
@@ -5932,9 +5946,9 @@
         ]
       ],
       "eye": [
-        1,
-        -0.6,
-        0.8
+        0.93,
+        -1,
+        0.44
       ],
       "only": [
         14,
@@ -5946,19 +5960,24 @@
       "pull": [
         [
           [
-            16,
-            182,
             15,
-            185,
-            186,
             190
           ],
           [
             0,
-            0,
+            -58,
             0
           ]
         ]
+      ],
+      "fixed": [
+        16,
+        182
+      ],
+      "draw": [
+        16,
+        15,
+        190
       ]
     },
     {
@@ -7764,10 +7783,12 @@
       "adaptedOrder": true
     },
     "secure-marker": {
-      "kind": "fit"
+      "kind": "fit",
+      "adaptedOrder": true
     },
     "mount-marker": {
-      "kind": "fit"
+      "kind": "fit",
+      "adaptedOrder": true
     },
     "wire-motors": {
       "kind": "wiring"
@@ -7830,7 +7851,8 @@
       }
     },
     "marker": {
-      "kind": "fit"
+      "kind": "fit",
+      "adaptedOrder": true
     },
     "slide-sensors": {
       "kind": "fit",
@@ -8387,7 +8409,8 @@
         36
       ],
       "axis": 2,
-      "motorPins": true
+      "motorPins": true,
+      "adaptedOrder": true
     },
     "sensor-studs": {
       "kind": "fit",
@@ -8548,7 +8571,8 @@
         174,
         175,
         176,
-        177
+        177,
+        86
       ],
       "offset": [
         20,
@@ -8568,11 +8592,80 @@
         29,
         31,
         171
+      ],
+      "feed": [
+        [
+          101,
+          31,
+          -100
+        ],
+        [
+          71,
+          31,
+          -100
+        ],
+        [
+          54,
+          29,
+          -92
+        ],
+        [
+          36,
+          31,
+          -75
+        ],
+        [
+          2,
+          33,
+          -80
+        ],
+        [
+          -25,
+          17,
+          -97
+        ],
+        [
+          -43,
+          -37,
+          -100
+        ],
+        [
+          -50,
+          -89,
+          -100
+        ],
+        [
+          -90,
+          -117,
+          -100
+        ],
+        [
+          -160,
+          -130,
+          -96
+        ],
+        [
+          -213,
+          -131,
+          -96
+        ],
+        [
+          -264,
+          -128,
+          -96
+        ]
+      ],
+      "side": [
+        86,
+        80,
+        32,
+        34
       ]
     },
     "sensor-stops": {
       "kind": "fit",
-      "repeat": 2
+      "repeat": 2,
+      "adaptedOrder": true
     },
     "outriggers": {
       "kind": "fit",
@@ -8654,6 +8747,19 @@
           10
         ]
       }
+    },
+    "nose-blocks": {
+      "kind": "fit",
+      "repeat": 2,
+      "adaptedOrder": true
+    },
+    "crossbar": {
+      "kind": "fit",
+      "adaptedOrder": true
+    },
+    "end-blocks": {
+      "kind": "fit",
+      "adaptedOrder": true
     }
   }
 }

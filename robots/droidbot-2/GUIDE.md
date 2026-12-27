@@ -72,14 +72,13 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ![Step 5](../../studio/guides/lessons/cad-tracked/droidbot-2-motor-pins-p6.png)
 
-![Step 5](../../studio/guides/lessons/ev3lessons/droidbot-2/6.webp)
-
 ### Step 6
 
 <img src="trays/gyro-touch.png" alt="1× 99380, 1× 95648" width="212">
 
 1. Fit the gyro on the left where the photo says Gyro.
 2. Fit the touch sensor on the right, button forward.
+3. Leave the two blue centre pins in the photo for step 7.
 
 ![Step 6](../../studio/guides/lessons/cad-tracked/droidbot-2-gyro-touch-p6.png)
 
@@ -326,8 +325,9 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 <img src="trays/brace-pins.png" alt="1× 6558, 1× 2780" width="212">
 
-1. From the opposite face pin holes 2 and 3 from the long tip.
-2. Blue goes in 2 with its short end sticking out.
+1. Turn the brace over. Count from the long tip.
+2. Put black in hole 3.
+3. Centre blue in hole 2 with one stud on each side.
 
 ![Step 32](../../studio/guides/lessons/ev3lessons/droidbot-2/43.webp)
 
@@ -348,7 +348,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 1. On the table pin holes 2, 3, 7 and 8 on the same side.
 
-![Step 34](../../studio/guides/lessons/ev3lessons/droidbot-2/46.webp)
+![Step 34](../../studio/guides/lessons/cad-tracked/droidbot-2-crossbar-p46.png)
 
 ### Step 35
 
@@ -357,7 +357,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 1. Press the dark blocks onto the pairs.
 2. Align their cross holes with the beam ends.
 
-![Step 35](../../studio/guides/lessons/ev3lessons/droidbot-2/47.webp)
+![Step 35](../../studio/guides/lessons/cad-tracked/droidbot-2-end-blocks-p47.png)
 
 ### Step 36
 
@@ -443,6 +443,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 1. Fit the longer rail on the right, rear hole over the blue pin.
 2. Leave one hole beyond the black pin at the front.
+3. Leave the touch sensor unplugged despite the cable in the photo.
 
 ![Step 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -456,8 +457,6 @@ This adaptation changes the build order and reserves input 1 for the left colour
 2. Fit the cross end of a blue pin in each cross hole and a black pin in each round hole.
 
 ![Step 46](../../studio/guides/lessons/cad-tracked/droidbot-2-sensor-stops-p64.png)
-
-![Step 46](../../studio/guides/lessons/ev3lessons/droidbot-2/64.webp)
 
 ### Step 47
 
@@ -515,8 +514,8 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ### Step 53
 
-1. Pass the plug between the hubs and through the large frame.
-2. Keep the robot upside down.
+1. Keep the robot upside down.
+2. Pass the plug between the hubs, then between the motors under the large frame.
 3. Lower the red bracket behind the motor, one stud forward of the holes.
 
 ![Step 53](../../studio/guides/lessons/cad-tracked/droidbot-2-line-up-sonar-p76.png)
@@ -798,7 +797,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 1. Fit pairs of black pins in the round holes of the dark blocks.
 
-![Step 83](../../studio/guides/lessons/ev3lessons/droidbot-2/112.webp)
+![Step 83](../../studio/guides/lessons/cad-tracked/droidbot-2-nose-blocks-p112.png)
 
 ### Step 84
 
@@ -964,8 +963,6 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ![Step 100](../../studio/guides/lessons/cad-tracked/droidbot-2-marker-p134.png)
 
-![Step 100](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Step 101
 
 <img src="trays/secure-marker.png" alt="1× 32523, 1× 32054" width="212">
@@ -975,16 +972,12 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ![Step 101](../../studio/guides/lessons/cad-tracked/droidbot-2-secure-marker-p134.png)
 
-![Step 101](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Step 102
 
 1. Fit the end holes over both black axles.
 2. Keep the green marker clear of the cables.
 
 ![Step 102](../../studio/guides/lessons/cad-tracked/droidbot-2-mount-marker-p135.png)
-
-![Step 102](../../studio/guides/lessons/ev3lessons/droidbot-2/135.webp)
 
 ### Step 103
 

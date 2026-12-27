@@ -74,7 +74,17 @@ class DroidBotAssembly(TestCase):
         self.assertEqual(approach['offset'], [20, 125, 0])
         self.assertEqual(approach['unit'], slide['join'])
         self.assertEqual(slide['pull'], [[slide['join'], [20, 0, 0]]])
-        self.assertIn(34, approach['support'])
+        self.assertTrue({34, 7, 80, 86}.issubset(approach['support']))
+        # Show the free lead leaving the loose bracket and passing on the
+        # same side of the frame as the final run, even when inverted.
+        start = PLAN['routes']['sonar']['points'][0]
+        self.assertEqual(approach['feed'][0], [a+b for a, b in zip(start, approach['offset'])])
+        self.assertIn(86, approach['side'])
+        self.assertLess(approach['feed'][-1][0], -160)
+        for lead in (approach['feed'], PLAN['routes']['sonar']['points']):
+            crossing = [y for x, y, z in lead if -160 <= x <= -60]
+            self.assertTrue(crossing)
+            self.assertLess(max(crossing), -84)
 
     def test_roller_collars(self):
         steps = {s['id']: s for s in PLAN['steps']}

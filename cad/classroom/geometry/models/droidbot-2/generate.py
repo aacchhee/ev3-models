@@ -411,8 +411,19 @@ def render(output, selected):
                 point = parts[k][2][:3, 3] + offset
                 arrows.append((point, point - (0, offset[1], 0)))
             image = draw.step(path, n, pieces(info['support']), new, eye,
-                              up=(0, 1, 0), arrows=arrows, boxparts=[])
-            image.save(path)
+                              up=(0, 1, 0), arrows=arrows, boxparts=[],
+                              cables=[(info['feed'], ROUTES['sonar']['colour'])])
+            # Hide the near drive motor in the side view to expose the
+            # channel below the large frame while the robot is inverted.
+            detail = draw.step(path, None, pieces(info['side']), new, (0, .16, 1),
+                               up=(0, 1, 0), boxparts=[], W=1500, H=865,
+                               cables=[(info['feed'], ROUTES['sonar']['colour'])])
+            canvas = Image.new('RGB', (image.width, image.height + detail.height + 26), 'white')
+            canvas.paste(image)
+            canvas.paste(detail, (0, image.height + 26))
+            ImageDraw.Draw(canvas).line((30, image.height + 13, 1470, image.height + 13),
+                                        (194, 210, 212), width=3)
+            canvas.save(path)
         elif info['kind'] == 'approach':
             # This is a sideways positioning move. No pin enters a hole until
             # the following vertical movement. Keep the full rail together.

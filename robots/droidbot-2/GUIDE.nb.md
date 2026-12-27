@@ -72,14 +72,13 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ![Trinn 5](../../studio/guides/lessons/cad-tracked/droidbot-2-motor-pins-p6.png)
 
-![Trinn 5](../../studio/guides/lessons/ev3lessons/droidbot-2/6.webp)
-
 ### Trinn 6
 
 <img src="trays/gyro-touch.png" alt="1× 99380, 1× 95648" width="212">
 
 1. Fest gyrosensoren til venstre der bildet viser Gyro.
 2. Fest trykksensoren til høyre med knappen fremover.
+3. Vent med de to blå pinnene i midten på bildet til trinn 7.
 
 ![Trinn 6](../../studio/guides/lessons/cad-tracked/droidbot-2-gyro-touch-p6.png)
 
@@ -326,8 +325,9 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 <img src="trays/brace-pins.png" alt="1× 6558, 1× 2780" width="212">
 
-1. Sett pinner i hull 2 og 3 fra den lange enden på motsatt side.
-2. Den blå skal i 2 med den korte enden ut.
+1. Snu staget. Tell fra den lange enden.
+2. Sett den svarte pinnen i hull 3.
+3. Sett den blå i hull 2 med én knott ut på hver side.
 
 ![Trinn 32](../../studio/guides/lessons/ev3lessons/droidbot-2/43.webp)
 
@@ -348,7 +348,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. På bordet setter du pinner i hull 2, 3, 7 og 8 på samme side.
 
-![Trinn 34](../../studio/guides/lessons/ev3lessons/droidbot-2/46.webp)
+![Trinn 34](../../studio/guides/lessons/cad-tracked/droidbot-2-crossbar-p46.png)
 
 ### Trinn 35
 
@@ -357,7 +357,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 1. Trykk de mørke klossene på pinneparene.
 2. Rett inn krysshullene med endene på bjelken.
 
-![Trinn 35](../../studio/guides/lessons/ev3lessons/droidbot-2/47.webp)
+![Trinn 35](../../studio/guides/lessons/cad-tracked/droidbot-2-end-blocks-p47.png)
 
 ### Trinn 36
 
@@ -443,6 +443,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. Fest den lengre bjelken til høyre med bakerste hull på den blå pinnen.
 2. La ett hull stå ledig foran den svarte pinnen.
+3. La trykksensoren stå uten kabel selv om bildet viser en kabel.
 
 ![Trinn 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -456,8 +457,6 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 2. Sett en blå akselende i hvert krysshull og en svart pinne i hvert rundt hull.
 
 ![Trinn 46](../../studio/guides/lessons/cad-tracked/droidbot-2-sensor-stops-p64.png)
-
-![Trinn 46](../../studio/guides/lessons/ev3lessons/droidbot-2/64.webp)
 
 ### Trinn 47
 
@@ -515,8 +514,8 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 53
 
-1. Før pluggen mellom navene og gjennom den store rammen.
-2. La roboten ligge opp ned.
+1. La roboten ligge opp ned.
+2. Før pluggen mellom navene og videre mellom motorene under den store rammen.
 3. Senk den røde vinkelen bak motoren, én knott foran hullene.
 
 ![Trinn 53](../../studio/guides/lessons/cad-tracked/droidbot-2-line-up-sonar-p76.png)
@@ -798,7 +797,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. Sett par av svarte pinner i de runde hullene i de mørke klossene.
 
-![Trinn 83](../../studio/guides/lessons/ev3lessons/droidbot-2/112.webp)
+![Trinn 83](../../studio/guides/lessons/cad-tracked/droidbot-2-nose-blocks-p112.png)
 
 ### Trinn 84
 
@@ -964,8 +963,6 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ![Trinn 100](../../studio/guides/lessons/cad-tracked/droidbot-2-marker-p134.png)
 
-![Trinn 100](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Trinn 101
 
 <img src="trays/secure-marker.png" alt="1× 32523, 1× 32054" width="212">
@@ -975,16 +972,12 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ![Trinn 101](../../studio/guides/lessons/cad-tracked/droidbot-2-secure-marker-p134.png)
 
-![Trinn 101](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Trinn 102
 
 1. Sett endehullene over de svarte akslene.
 2. Hold kablene unna det grønne merket.
 
 ![Trinn 102](../../studio/guides/lessons/cad-tracked/droidbot-2-mount-marker-p135.png)
-
-![Trinn 102](../../studio/guides/lessons/ev3lessons/droidbot-2/135.webp)
 
 ### Trinn 103
 

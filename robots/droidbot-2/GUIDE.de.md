@@ -72,14 +72,13 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 ![Schritt 5](../../studio/guides/lessons/cad-tracked/droidbot-2-motor-pins-p6.png)
 
-![Schritt 5](../../studio/guides/lessons/ev3lessons/droidbot-2/6.webp)
-
 ### Schritt 6
 
 <img src="trays/gyro-touch.png" alt="1× 99380, 1× 95648" width="212">
 
 1. Setze den Gyrosensor links an die Stelle mit der Aufschrift Gyro.
 2. Setze rechts den Tastsensor mit der Taste nach vorn ein.
+3. Setze die beiden mittleren blauen Stifte auf dem Foto erst in Schritt 7 ein.
 
 ![Schritt 6](../../studio/guides/lessons/cad-tracked/droidbot-2-gyro-touch-p6.png)
 
@@ -326,8 +325,9 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 <img src="trays/brace-pins.png" alt="1× 6558, 1× 2780" width="212">
 
-1. Stecke von der Gegenseite Stifte in die Löcher 2 und 3 vom langen Ende.
-2. Blau kommt in 2, das kurze Ende ragt heraus.
+1. Drehe die Strebe um. Zähle vom langen Ende.
+2. Stecke den schwarzen Stift in Loch 3.
+3. Der blaue Stift in Loch 2 ragt auf jeder Seite eine Noppe heraus.
 
 ![Schritt 32](../../studio/guides/lessons/ev3lessons/droidbot-2/43.webp)
 
@@ -348,7 +348,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Stecke auf dem Tisch von derselben Seite Stifte in die Löcher 2, 3, 7 und 8.
 
-![Schritt 34](../../studio/guides/lessons/ev3lessons/droidbot-2/46.webp)
+![Schritt 34](../../studio/guides/lessons/cad-tracked/droidbot-2-crossbar-p46.png)
 
 ### Schritt 35
 
@@ -357,7 +357,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 1. Drücke die dunklen Blöcke auf die Stiftpaare.
 2. Richte die Kreuzlöcher an den Balkenenden aus.
 
-![Schritt 35](../../studio/guides/lessons/ev3lessons/droidbot-2/47.webp)
+![Schritt 35](../../studio/guides/lessons/cad-tracked/droidbot-2-end-blocks-p47.png)
 
 ### Schritt 36
 
@@ -443,6 +443,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Stecke rechts den längeren Balken mit dem hintersten Loch auf den blauen Stift.
 2. Lass vorn ein Loch vor dem schwarzen Stift frei.
+3. Lass den Tastsensor trotz des Kabels auf dem Foto ohne Anschluss.
 
 ![Schritt 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -456,8 +457,6 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 2. Setze je ein blaues Achsende ins Kreuzloch und einen schwarzen Stift ins runde Loch.
 
 ![Schritt 46](../../studio/guides/lessons/cad-tracked/droidbot-2-sensor-stops-p64.png)
-
-![Schritt 46](../../studio/guides/lessons/ev3lessons/droidbot-2/64.webp)
 
 ### Schritt 47
 
@@ -515,8 +514,8 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 ### Schritt 53
 
-1. Führe den Stecker zwischen den Naben durch den großen Rahmen.
-2. Lass den Roboter umgedreht liegen.
+1. Lass den Roboter umgedreht liegen.
+2. Führe den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.
 3. Senke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab.
 
 ![Schritt 53](../../studio/guides/lessons/cad-tracked/droidbot-2-line-up-sonar-p76.png)
@@ -798,7 +797,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Stecke je zwei schwarze Stifte in die runden Löcher der dunklen Blöcke.
 
-![Schritt 83](../../studio/guides/lessons/ev3lessons/droidbot-2/112.webp)
+![Schritt 83](../../studio/guides/lessons/cad-tracked/droidbot-2-nose-blocks-p112.png)
 
 ### Schritt 84
 
@@ -964,8 +963,6 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 ![Schritt 100](../../studio/guides/lessons/cad-tracked/droidbot-2-marker-p134.png)
 
-![Schritt 100](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Schritt 101
 
 <img src="trays/secure-marker.png" alt="1× 32523, 1× 32054" width="212">
@@ -975,16 +972,12 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 ![Schritt 101](../../studio/guides/lessons/cad-tracked/droidbot-2-secure-marker-p134.png)
 
-![Schritt 101](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Schritt 102
 
 1. Setze die Endlöcher auf die schwarzen Achsen.
 2. Halte die Kabel von der grünen Markierung fern.
 
 ![Schritt 102](../../studio/guides/lessons/cad-tracked/droidbot-2-mount-marker-p135.png)
-
-![Schritt 102](../../studio/guides/lessons/ev3lessons/droidbot-2/135.webp)
 
 ### Schritt 103
 

@@ -72,14 +72,13 @@
 
 ![Шаг 5](../../studio/guides/lessons/cad-tracked/droidbot-2-motor-pins-p6.png)
 
-![Шаг 5](../../studio/guides/lessons/ev3lessons/droidbot-2/6.webp)
-
 ### Шаг 6
 
 <img src="trays/gyro-touch.png" alt="1× 99380, 1× 95648" width="212">
 
 1. Слева на месте с надписью Gyro закрепите гироскоп.
 2. Справа поставьте датчик касания кнопкой вперёд.
+3. Два синих штифта в центре датчиков на фото поставьте на шаге 7.
 
 ![Шаг 6](../../studio/guides/lessons/cad-tracked/droidbot-2-gyro-touch-p6.png)
 
@@ -326,8 +325,9 @@
 
 <img src="trays/brace-pins.png" alt="1× 6558, 1× 2780" width="212">
 
-1. С другой стороны вставьте штифты в отверстия 2 и 3 от длинного конца.
-2. Синий идёт в 2 коротким концом наружу.
+1. Переверните распорку. Считайте от длинного конца.
+2. Вставьте чёрный штифт в отверстие 3.
+3. Вставьте синий в отверстие 2 так, чтобы он выступал на одно деление с каждой стороны.
 
 ![Шаг 32](../../studio/guides/lessons/ev3lessons/droidbot-2/43.webp)
 
@@ -348,7 +348,7 @@
 
 1. На столе с одной стороны вставьте штифты в отверстия 2, 3, 7 и 8.
 
-![Шаг 34](../../studio/guides/lessons/ev3lessons/droidbot-2/46.webp)
+![Шаг 34](../../studio/guides/lessons/cad-tracked/droidbot-2-crossbar-p46.png)
 
 ### Шаг 35
 
@@ -357,7 +357,7 @@
 1. Наденьте тёмные блоки на пары штифтов.
 2. Совместите крестовые отверстия с концами балки.
 
-![Шаг 35](../../studio/guides/lessons/ev3lessons/droidbot-2/47.webp)
+![Шаг 35](../../studio/guides/lessons/cad-tracked/droidbot-2-end-blocks-p47.png)
 
 ### Шаг 36
 
@@ -443,6 +443,7 @@
 
 1. Справа наденьте длинную балку задним отверстием на синий штифт.
 2. Оставьте одно свободное отверстие перед чёрным штифтом.
+3. Несмотря на кабель на фото, датчик касания не подключайте.
 
 ![Шаг 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -456,8 +457,6 @@
 2. В каждое крестовое отверстие вставьте синий конец оси, в каждое круглое — чёрный штифт.
 
 ![Шаг 46](../../studio/guides/lessons/cad-tracked/droidbot-2-sensor-stops-p64.png)
-
-![Шаг 46](../../studio/guides/lessons/ev3lessons/droidbot-2/64.webp)
 
 ### Шаг 47
 
@@ -515,8 +514,8 @@
 
 ### Шаг 53
 
-1. Пропустите штекер между ступицами и через большую раму.
-2. Оставьте робота дном вверх.
+1. Оставьте робота дном вверх.
+2. Проведите штекер между ступицами, затем между моторами под большой рамой.
 3. Опустите красный уголок за мотором на одно деление впереди отверстий.
 
 ![Шаг 53](../../studio/guides/lessons/cad-tracked/droidbot-2-line-up-sonar-p76.png)
@@ -579,7 +578,7 @@
 ### Шаг 59
 
 1. Проведите кабель вверх за моторами над местом для левого колеса.
-2. Пропустите лишний кабель в порту 1 на фото.
+2. Не обращайте внимания на лишний кабель в порту 1 на фото.
 
 ![Шаг 59](../../studio/guides/lessons/ev3lessons/droidbot-2/84.webp)
 
@@ -798,7 +797,7 @@
 
 1. Вставьте по паре чёрных штифтов в круглые отверстия тёмных блоков.
 
-![Шаг 83](../../studio/guides/lessons/ev3lessons/droidbot-2/112.webp)
+![Шаг 83](../../studio/guides/lessons/cad-tracked/droidbot-2-nose-blocks-p112.png)
 
 ### Шаг 84
 
@@ -964,8 +963,6 @@
 
 ![Шаг 100](../../studio/guides/lessons/cad-tracked/droidbot-2-marker-p134.png)
 
-![Шаг 100](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Шаг 101
 
 <img src="trays/secure-marker.png" alt="1× 32523, 1× 32054" width="212">
@@ -975,16 +972,12 @@
 
 ![Шаг 101](../../studio/guides/lessons/cad-tracked/droidbot-2-secure-marker-p134.png)
 
-![Шаг 101](../../studio/guides/lessons/ev3lessons/droidbot-2/134.webp)
-
 ### Шаг 102
 
 1. Наденьте крайние отверстия на чёрные оси.
 2. Отведите кабели от зелёной метки.
 
 ![Шаг 102](../../studio/guides/lessons/cad-tracked/droidbot-2-mount-marker-p135.png)
-
-![Шаг 102](../../studio/guides/lessons/ev3lessons/droidbot-2/135.webp)
 
 ### Шаг 103
 
