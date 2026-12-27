@@ -105,7 +105,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 <img src="trays/arm-outer.png" alt="2× 2780" width="106">
 
 1. Turn the beam over.
-2. Add two pins in the adjacent empty holes.
+2. Count from the free end of the long arm.
+3. Put black pins in holes 3 and 4. Leave the bend free.
 
 ![Step 8](../../studio/guides/lessons/cad/discovery-8.png)
 
@@ -121,9 +122,9 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 <img src="trays/front-frame.png" alt="1× 64179, 2× 2780, 2× 6558" width="318">
 
-1. On the table, stand the 5 × 7 frame on its long edge.
-2. Fill the outer corners with the short ends of long blue pins.
-3. Put black pins next to them, leaving three holes free in the middle.
+1. Stand the 5 × 7 frame on its long edge on the table.
+2. Push the short ends of the long blue pins into the two bottom corners.
+3. Put the black pins in the two front-facing holes between them.
 
 ![Step 10](../../studio/guides/lessons/cad/discovery-10.png)
 
@@ -140,7 +141,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 <img src="trays/frame-top.png" alt="2× 2780" width="106">
 
-1. Fit two black pins on top, one hole in from each end.
+1. Put black pins in the two outer holes on top.
+2. Leave the middle hole empty.
 
 ![Step 12](../../studio/guides/lessons/cad/discovery-12.png)
 
@@ -172,7 +174,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 <img src="trays/second-outer.png" alt="2× 2780" width="106">
 
-1. Put two black pins into the remaining holes of the long arm.
+1. Count the axle hole as 1 on the long arm.
+2. Push black pins into holes 3 and 4. Leave the bend free.
 
 ![Step 16](../../studio/guides/lessons/cad/discovery-16.png)
 
@@ -409,7 +412,7 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 <img src="trays/crossbeam.png" alt="1× 32278 (15)" width="106">
 
 1. Centre the 15L beam on the two blue pins.
-2. Use the fourth hole from each end.
+2. Use holes 5 and 11, counting from the left.
 
 ![Step 43](../../studio/guides/lessons/cad/discovery-43.png)
 
@@ -531,7 +534,7 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 ### Step 55
 
 1. Connect the left motor to B and the right to C.
-2. For the 92-piece base, go to step 103.
+2. Base (92 pieces) goes to step 103. Counts exclude cables.
 3. For range (99 pieces) or dual (106) without extras, go to step 83.
 
 ![Step 55](../../studio/guides/lessons/cad/discovery-55.png)

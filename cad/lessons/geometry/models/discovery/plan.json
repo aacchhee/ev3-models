@@ -268,7 +268,7 @@
       "refs": [83, 132],
       "eye": [1.0, -0.68, -0.65],
       "pull": [[[83, 132], [66, 0, 0]]],
-      "text": [["Turn the beam over.", "Add two pins in the adjacent empty holes."], ["Snu bjelken.", "Sett to pinner i de ledige hullene ved siden av hverandre."], ["Переверните балку.", "Вставьте два штифта в соседние свободные отверстия."], ["Wende den Balken.", "Stecke zwei Stifte in die benachbarten freien Löcher."]],
+      "text": [["Turn the beam over.", "Count from the free end of the long arm.", "Put black pins in holes 3 and 4. Leave the bend free."], ["Snu bjelken.", "Tell fra den frie enden av den lange armen.", "Sett svarte pinner i hull 3 og 4. La hjørnet stå tomt."], ["Переверните балку.", "Считайте от свободного конца длинного плеча.", "Вставьте чёрные штифты в отверстия 3 и 4. Оставьте угол свободным."], ["Drehe den Balken um.", "Zähle vom freien Ende des langen Arms aus.", "Stecke schwarze Stifte in Loch 3 und 4. Lass die Ecke frei."]],
       "only": [16, 24, 27, 131]
     },
     {
@@ -285,7 +285,7 @@
       "refs": [28, 29, 57, 58, 67],
       "eye": [0.72, -0.52, -1.0],
       "pull": [[[28], [0, 0, 0]], [[29, 57], [0, 0, -68]], [[58, 67], [0, 0, -86]]],
-      "text": [["On the table, stand the 5 × 7 frame on its long edge.", "Fill the outer corners with the short ends of long blue pins.", "Put black pins next to them, leaving three holes free in the middle."], ["Sett rammen på 5 × 7 på langsiden på bordet.", "Sett den korte enden av lange blå pinner i de ytterste hjørnene.", "Sett svarte pinner ved siden av og la tre hull i midten stå tomme."], ["Поставьте раму 5 × 7 на стол длинной стороной вниз.", "Вставьте длинные синие штифты коротким концом в крайние углы.", "Рядом вставьте чёрные штифты, оставив три отверстия в центре."], ["Stelle den Rahmen 5 × 7 auf dem Tisch auf die lange Seite.", "Stecke die kurzen Enden der langen blauen Stifte in die äußeren Ecken.", "Setze schwarze Stifte daneben und lasse drei Löcher in der Mitte frei."]],
+      "text": [["Stand the 5 × 7 frame on its long edge on the table.", "Push the short ends of the long blue pins into the two bottom corners.", "Put the black pins in the two front-facing holes between them."], ["Sett 5 × 7-rammen på langsiden på bordet.", "Sett de lange blå pinnene i de to nederste hjørnene med kortenden først.", "Sett de svarte pinnene i de to hullene som vender mot deg mellom de blå pinnene."], ["Поставьте раму 5 × 7 на стол длинной стороной вниз.", "Вставьте длинные синие штифты коротким концом в оба нижних угла.", "Вставьте чёрные штифты в два отверстия между синими со стороны, обращённой к вам."], ["Stelle den 5 × 7-Rahmen mit der langen Seite auf den Tisch.", "Stecke die langen blauen Stifte mit dem kurzen Ende in die beiden unteren Ecken.", "Stecke die schwarzen Stifte von vorn in die zwei Löcher dazwischen."]],
       "only": []
     },
     {
@@ -301,7 +301,7 @@
       "refs": [74, 130],
       "eye": [0.44, -1.0, -0.45],
       "pull": [[[74, 130], [0, -65, 0]]],
-      "text": [["Fit two black pins on top, one hole in from each end."], ["Sett to svarte pinner oppå, ett hull inn fra hver ende."], ["Вставьте сверху два чёрных штифта во вторые отверстия от краёв."], ["Setze oben zwei schwarze Stifte jeweils ins zweite Loch von außen."]],
+      "text": [["Put black pins in the two outer holes on top.", "Leave the middle hole empty."], ["Sett svarte pinner i de to ytterste hullene på toppen.", "La det midterste hullet stå tomt."], ["Вставьте чёрные штифты в два крайних отверстия сверху.", "Оставьте среднее отверстие свободным."], ["Stecke schwarze Stifte in die beiden äußeren Löcher auf der Oberseite.", "Lass das mittlere Loch frei."]],
       "only": [28, 29, 57, 58, 67, 30, 56]
     },
     {
@@ -332,7 +332,7 @@
       "refs": [26, 88],
       "eye": [-1.0, -0.68, -0.65],
       "pull": [[[26, 88], [-65, 0, 0]]],
-      "text": [["Put two black pins into the remaining holes of the long arm."], ["Sett to svarte pinner i de siste hullene på den lange armen."], ["Вставьте два чёрных штифта в свободные отверстия длинного плеча."], ["Stecke zwei schwarze Stifte in die freien Löcher des langen Arms."]]
+      "text": [["Count the axle hole as 1 on the long arm.", "Push black pins into holes 3 and 4. Leave the bend free."], ["Tell hullet med akslingen som 1 på den lange armen.", "Sett svarte pinner i hull 3 og 4. La hjørnet stå tomt."], ["На длинном плече считайте отверстие с осью за 1.", "Вставьте чёрные штифты в отверстия 3 и 4. Оставьте угол свободным."], ["Zähle das Loch mit der Achse am langen Arm als 1.", "Stecke schwarze Stifte in Loch 3 und 4. Lass die Ecke frei."]]
     },
     {
       "id": "caster",
@@ -547,7 +547,7 @@
       "refs": [59],
       "eye": [0.72, -0.52, -1.0],
       "pull": [[[59], [0, 0, -100]]],
-      "text": [["Centre the 15L beam on the two blue pins.", "Use the fourth hole from each end."], ["Sentrer 15L-bjelken på de to blå pinnene.", "Bruk fjerde hull fra hver ende."], ["Установите балку 15L по центру на два синих штифта.", "Используйте четвёртое отверстие с каждого края."], ["Setze den 15L-Balken mittig auf die zwei blauen Stifte.", "Nimm jeweils das vierte Loch von außen."]]
+      "text": [["Centre the 15L beam on the two blue pins.", "Use holes 5 and 11, counting from the left."], ["Sentrer 15L-bjelken på de to blå pinnene.", "Bruk hull 5 og 11 fra venstre."], ["Установите балку 15L по центру на два синих штифта.", "Отсчитайте слева отверстия 5 и 11."], ["Setze den 15L-Balken mittig auf die zwei blauen Stifte.", "Nimm die Löcher 5 und 11 von links."]]
     },
     {
       "id": "bearing-left",
@@ -647,7 +647,7 @@
       "refs": [],
       "eye": [-0.72, -0.52, -1],
       "pull": [],
-      "text": [["Connect the left motor to B and the right to C.", "For the 92-piece base, go to step 103.", "For range (99 pieces) or dual (106) without extras, go to step 83."], ["Koble venstre motor til B og høyre til C.", "For basen med 92 deler, gå til trinn 103.", "For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83."], ["Подключите левый мотор к B, правый к C.", "Для базы из 92 деталей перейдите к шагу 103.", "Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 83."], ["Verbinde den linken Motor mit B und den rechten mit C.", "Für die Basis mit 92 Teilen gehe zu Schritt 103.", "Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83."]],
+      "text": [["Connect the left motor to B and the right to C.", "Base (92 pieces) goes to step 103. Counts exclude cables.", "For range (99 pieces) or dual (106) without extras, go to step 83."], ["Koble venstre motor til B og høyre til C.", "Grunnmodellen (92 deler) går til trinn 103. Kabler telles utenom.", "For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83."], ["Подключите левый мотор к B, правый к C.", "Базовая модель (92 детали) — к шагу 103. Кабели считаются отдельно.", "Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 83."], ["Verbinde den linken Motor mit B und den rechten mit C.", "Grundmodell (92 Teile) weiter mit Schritt 103. Kabel zählen extra.", "Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83."]],
       "routes": ["B", "C"],
       "tags": ["B", "C"]
     },

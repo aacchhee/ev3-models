@@ -105,7 +105,8 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 <img src="trays/arm-outer.png" alt="2× 2780" width="106">
 
 1. Snu bjelken.
-2. Sett to pinner i de ledige hullene ved siden av hverandre.
+2. Tell fra den frie enden av den lange armen.
+3. Sett svarte pinner i hull 3 og 4. La hjørnet stå tomt.
 
 ![Trinn 8](../../studio/guides/lessons/cad/discovery-8.png)
 
@@ -121,9 +122,9 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 <img src="trays/front-frame.png" alt="1× 64179, 2× 2780, 2× 6558" width="318">
 
-1. Sett rammen på 5 × 7 på langsiden på bordet.
-2. Sett den korte enden av lange blå pinner i de ytterste hjørnene.
-3. Sett svarte pinner ved siden av og la tre hull i midten stå tomme.
+1. Sett 5 × 7-rammen på langsiden på bordet.
+2. Sett de lange blå pinnene i de to nederste hjørnene med kortenden først.
+3. Sett de svarte pinnene i de to hullene som vender mot deg mellom de blå pinnene.
 
 ![Trinn 10](../../studio/guides/lessons/cad/discovery-10.png)
 
@@ -140,7 +141,8 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 <img src="trays/frame-top.png" alt="2× 2780" width="106">
 
-1. Sett to svarte pinner oppå, ett hull inn fra hver ende.
+1. Sett svarte pinner i de to ytterste hullene på toppen.
+2. La det midterste hullet stå tomt.
 
 ![Trinn 12](../../studio/guides/lessons/cad/discovery-12.png)
 
@@ -172,7 +174,8 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 <img src="trays/second-outer.png" alt="2× 2780" width="106">
 
-1. Sett to svarte pinner i de siste hullene på den lange armen.
+1. Tell hullet med akslingen som 1 på den lange armen.
+2. Sett svarte pinner i hull 3 og 4. La hjørnet stå tomt.
 
 ![Trinn 16](../../studio/guides/lessons/cad/discovery-16.png)
 
@@ -409,7 +412,7 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 <img src="trays/crossbeam.png" alt="1× 32278 (15)" width="106">
 
 1. Sentrer 15L-bjelken på de to blå pinnene.
-2. Bruk fjerde hull fra hver ende.
+2. Bruk hull 5 og 11 fra venstre.
 
 ![Trinn 43](../../studio/guides/lessons/cad/discovery-43.png)
 
@@ -531,7 +534,7 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 ### Trinn 55
 
 1. Koble venstre motor til B og høyre til C.
-2. For basen med 92 deler, gå til trinn 103.
+2. Grunnmodellen (92 deler) går til trinn 103. Kabler telles utenom.
 3. For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83.
 
 ![Trinn 55](../../studio/guides/lessons/cad/discovery-55.png)

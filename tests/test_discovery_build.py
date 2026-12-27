@@ -38,6 +38,31 @@ class DiscoveryBuild(TestCase):
         self.assertEqual(counts.total() - counts[15], 146)
         self.assertEqual(counts.total(), 152)
 
+    def test_front_frame_and_crossbeam_holes(self):
+        steps = {s['id']: s for s in self.plan['steps']}
+        def x(part):
+            return float(self.parts[part].split()[2])
+
+        # The long edge of 64179 has four front-facing sockets at 2-stud pitch.
+        frame = steps['front-frame']['refs']
+        pins = sorted((i for i in frame if i != 28), key=x)
+        self.assertEqual([self.parts[i].split()[-1] for i in pins],
+                         ['6558.dat', '2780.dat', '2780.dat', '6558.dat'])
+        for pin, offset in zip(pins, (-3, -1, 1, 3)):
+            self.assertAlmostEqual(x(pin) - x(28), 20 * offset)
+
+        # The three holes facing up are staggered by one stud.
+        top = sorted(steps['frame-top']['refs'], key=x)
+        self.assertEqual([round(x(k) - x(28)) for k in top], [-40, 40])
+
+        # The centre socket of the 15L beam is hole 8. Both outer pins carry it.
+        beam, = steps['crossbeam']['refs']
+        holes = [8 + round((x(pin) - x(beam)) / 20) for pin in (pins[0], pins[-1])]
+        self.assertEqual(holes, [5, 11])
+        for actions in steps['crossbeam']['text']:
+            for hole in holes:
+                self.assertRegex(actions[-1], rf'\b{hole}\b')
+
     def test_sensor_and_drive_sides(self):
         # From behind, decreasing Z is forward, positive Y is down and
         # increasing X points toward the USB socket on the robot's left.

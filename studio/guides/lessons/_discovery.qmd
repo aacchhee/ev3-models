@@ -52,30 +52,30 @@
 [На столе вставьте три штифта с внутренней стороны белой Г-образной балки.<br>Край длинного плеча оставьте свободным.]{lang="ru"}
 [Stecke auf dem Tisch drei Stifte in die Innenseite des weißen L-Balkens.<br>Lass das Ende des langen Arms frei.]{lang="de"}]{.step data-step="7" data-page="3"}
 
-[[Turn the beam over.<br>Add two pins in the adjacent empty holes.]{lang="en"}
-[Snu bjelken.<br>Sett to pinner i de ledige hullene ved siden av hverandre.]{lang="nb"}
-[Переверните балку.<br>Вставьте два штифта в соседние свободные отверстия.]{lang="ru"}
-[Wende den Balken.<br>Stecke zwei Stifte in die benachbarten freien Löcher.]{lang="de"}]{.step data-step="8" data-page="3"}
+[[Turn the beam over.<br>Count from the free end of the long arm.<br>Put black pins in holes 3 and 4. Leave the bend free.]{lang="en"}
+[Snu bjelken.<br>Tell fra den frie enden av den lange armen.<br>Sett svarte pinner i hull 3 og 4. La hjørnet stå tomt.]{lang="nb"}
+[Переверните балку.<br>Считайте от свободного конца длинного плеча.<br>Вставьте чёрные штифты в отверстия 3 и 4. Оставьте угол свободным.]{lang="ru"}
+[Drehe den Balken um.<br>Zähle vom freien Ende des langen Arms aus.<br>Stecke schwarze Stifte in Loch 3 und 4. Lass die Ecke frei.]{lang="de"}]{.step data-step="8" data-page="3"}
 
 [[Slide the end hole over the axle.<br>Press the adjacent pin into the motor.<br>The short arm points up.]{lang="en"}
 [Skyv endehullet inn på akslingen.<br>Trykk nabopinnen inn i motoren.<br>Den korte armen peker opp.]{lang="nb"}
 [Наденьте крайнее отверстие на ось.<br>Вдавите соседний штифт в мотор.<br>Короткое плечо смотрит вверх.]{lang="ru"}
 [Schiebe das Endloch auf die Achse.<br>Drücke den Stift daneben in den Motor.<br>Der kurze Arm zeigt nach oben.]{lang="de"}]{.step data-step="9" data-page="3"}
 
-[[On the table, stand the 5 × 7 frame on its long edge.<br>Fill the outer corners with the short ends of long blue pins.<br>Put black pins next to them, leaving three holes free in the middle.]{lang="en"}
-[Sett rammen på 5 × 7 på langsiden på bordet.<br>Sett den korte enden av lange blå pinner i de ytterste hjørnene.<br>Sett svarte pinner ved siden av og la tre hull i midten stå tomme.]{lang="nb"}
-[Поставьте раму 5 × 7 на стол длинной стороной вниз.<br>Вставьте длинные синие штифты коротким концом в крайние углы.<br>Рядом вставьте чёрные штифты, оставив три отверстия в центре.]{lang="ru"}
-[Stelle den Rahmen 5 × 7 auf dem Tisch auf die lange Seite.<br>Stecke die kurzen Enden der langen blauen Stifte in die äußeren Ecken.<br>Setze schwarze Stifte daneben und lasse drei Löcher in der Mitte frei.]{lang="de"}]{.step data-step="10" data-page="3"}
+[[Stand the 5 × 7 frame on its long edge on the table.<br>Push the short ends of the long blue pins into the two bottom corners.<br>Put the black pins in the two front-facing holes between them.]{lang="en"}
+[Sett 5 × 7-rammen på langsiden på bordet.<br>Sett de lange blå pinnene i de to nederste hjørnene med kortenden først.<br>Sett de svarte pinnene i de to hullene som vender mot deg mellom de blå pinnene.]{lang="nb"}
+[Поставьте раму 5 × 7 на стол длинной стороной вниз.<br>Вставьте длинные синие штифты коротким концом в оба нижних угла.<br>Вставьте чёрные штифты в два отверстия между синими со стороны, обращённой к вам.]{lang="ru"}
+[Stelle den 5 × 7-Rahmen mit der langen Seite auf den Tisch.<br>Stecke die langen blauen Stifte mit dem kurzen Ende in die beiden unteren Ecken.<br>Stecke die schwarzen Stifte von vorn in die zwei Löcher dazwischen.]{lang="de"}]{.step data-step="10" data-page="3"}
 
 [[Slide a T-beam onto each pair.<br>The stems point up and the blue ends stick out.]{lang="en"}
 [Skyv en T-bjelke inn på hvert par.<br>Stammene peker opp og de blå endene stikker ut.]{lang="nb"}
 [Наденьте Т-образную балку на каждую пару.<br>Ножки смотрят вверх, синие концы выступают.]{lang="ru"}
 [Schiebe auf jedes Paar einen T-Balken.<br>Die Stege zeigen nach oben und die blauen Enden stehen heraus.]{lang="de"}]{.step data-step="11" data-page="3"}
 
-[[Fit two black pins on top, one hole in from each end.]{lang="en"}
-[Sett to svarte pinner oppå, ett hull inn fra hver ende.]{lang="nb"}
-[Вставьте сверху два чёрных штифта во вторые отверстия от краёв.]{lang="ru"}
-[Setze oben zwei schwarze Stifte jeweils ins zweite Loch von außen.]{lang="de"}]{.step data-step="12" data-page="3"}
+[[Put black pins in the two outer holes on top.<br>Leave the middle hole empty.]{lang="en"}
+[Sett svarte pinner i de to ytterste hullene på toppen.<br>La det midterste hullet stå tomt.]{lang="nb"}
+[Вставьте чёрные штифты в два крайних отверстия сверху.<br>Оставьте среднее отверстие свободным.]{lang="ru"}
+[Stecke schwarze Stifte in die beiden äußeren Löcher auf der Oberseite.<br>Lass das mittlere Loch frei.]{lang="de"}]{.step data-step="12" data-page="3"}
 
 [[Push the frame sideways onto the two pins on the short white arm.<br>The blue tips face forward, away from the motors.]{lang="en"}
 [Skyv rammen sidelengs på de to pinnene på den korte hvite armen.<br>De blå tuppene peker fremover, vekk fra motorene.]{lang="nb"}
@@ -92,10 +92,10 @@
 [Наденьте вторую Г-образную балку на ось и три штифта.]{lang="ru"}
 [Drücke den zweiten L-Balken auf die Achse und die drei Stifte.]{lang="de"}]{.step data-step="15" data-page="3"}
 
-[[Put two black pins into the remaining holes of the long arm.]{lang="en"}
-[Sett to svarte pinner i de siste hullene på den lange armen.]{lang="nb"}
-[Вставьте два чёрных штифта в свободные отверстия длинного плеча.]{lang="ru"}
-[Stecke zwei schwarze Stifte in die freien Löcher des langen Arms.]{lang="de"}]{.step data-step="16" data-page="3"}
+[[Count the axle hole as 1 on the long arm.<br>Push black pins into holes 3 and 4. Leave the bend free.]{lang="en"}
+[Tell hullet med akslingen som 1 på den lange armen.<br>Sett svarte pinner i hull 3 og 4. La hjørnet stå tomt.]{lang="nb"}
+[На длинном плече считайте отверстие с осью за 1.<br>Вставьте чёрные штифты в отверстия 3 и 4. Оставьте угол свободным.]{lang="ru"}
+[Zähle das Loch mit der Achse am langen Arm als 1.<br>Stecke schwarze Stifte in Loch 3 und 4. Lass die Ecke frei.]{lang="de"}]{.step data-step="16" data-page="3"}
 
 [[Push the steel ball into its socket until it clicks.<br>Check that it rolls freely.]{lang="en"}
 [Trykk stålkulen inn i holderen til den klikker på plass.<br>Sjekk at den ruller fritt.]{lang="nb"}
@@ -233,10 +233,10 @@
 [Наденьте балку 11L на оба штифта.<br>Нижнее отверстие попадает на задний штифт белой балки.]{lang="ru"}
 [Drücke den 11L-Balken auf beide Stifte.<br>Das unterste Loch passt auf den hinteren Stift am weißen Arm.]{lang="de"}]{.step data-step="42" data-page="4"}
 
-[[Centre the 15L beam on the two blue pins.<br>Use the fourth hole from each end.]{lang="en"}
-[Sentrer 15L-bjelken på de to blå pinnene.<br>Bruk fjerde hull fra hver ende.]{lang="nb"}
-[Установите балку 15L по центру на два синих штифта.<br>Используйте четвёртое отверстие с каждого края.]{lang="ru"}
-[Setze den 15L-Balken mittig auf die zwei blauen Stifte.<br>Nimm jeweils das vierte Loch von außen.]{lang="de"}]{.step data-step="43" data-page="4"}
+[[Centre the 15L beam on the two blue pins.<br>Use holes 5 and 11, counting from the left.]{lang="en"}
+[Sentrer 15L-bjelken på de to blå pinnene.<br>Bruk hull 5 og 11 fra venstre.]{lang="nb"}
+[Установите балку 15L по центру на два синих штифта.<br>Отсчитайте слева отверстия 5 и 11.]{lang="ru"}
+[Setze den 15L-Balken mittig auf die zwei blauen Stifte.<br>Nimm die Löcher 5 und 11 von links.]{lang="de"}]{.step data-step="43" data-page="4"}
 
 [[Start with the left wheel as seen from the rear.<br>Hang the 5L beam from the last white-arm pin.<br>Line up the hole just above the bottom one with the red hub.]{lang="en"}
 [Start med venstre hjul sett bakfra.<br>Heng 5L-bjelken på den siste pinnen i den hvite armen.<br>Rett hullet rett over det nederste inn mot det røde navet.]{lang="nb"}
@@ -293,10 +293,10 @@
 [Если смотреть сзади, вставьте кабели 35 см в левый и правый моторы.<br>Проложите их по бокам выше шин.]{lang="ru"}
 [Stecke von hinten gesehen 35 cm lange Kabel in den linken und rechten Motor.<br>Führe beide seitlich über den Reifen nach oben.]{lang="de"}]{.step data-step="54" data-page="5"}
 
-[[Connect the left motor to B and the right to C.<br>For the 92-piece base, go to step 103.<br>For range (99 pieces) or dual (106) without extras, go to step 83.]{lang="en"}
-[Koble venstre motor til B og høyre til C.<br>For basen med 92 deler, gå til trinn 103.<br>For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83.]{lang="nb"}
-[Подключите левый мотор к B, правый к C.<br>Для базы из 92 деталей перейдите к шагу 103.<br>Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 83.]{lang="ru"}
-[Verbinde den linken Motor mit B und den rechten mit C.<br>Für die Basis mit 92 Teilen gehe zu Schritt 103.<br>Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83.]{lang="de"}]{.step data-step="55" data-page="5"}
+[[Connect the left motor to B and the right to C.<br>Base (92 pieces) goes to step 103. Counts exclude cables.<br>For range (99 pieces) or dual (106) without extras, go to step 83.]{lang="en"}
+[Koble venstre motor til B og høyre til C.<br>Grunnmodellen (92 deler) går til trinn 103. Kabler telles utenom.<br>For avstand (99 deler) eller to fargesensorer (106) uten tillegg, gå til trinn 83.]{lang="nb"}
+[Подключите левый мотор к B, правый к C.<br>Базовая модель (92 детали) — к шагу 103. Кабели считаются отдельно.<br>Для дальномера (99 деталей) или двух датчиков цвета (106) без дополнений перейдите к шагу 83.]{lang="ru"}
+[Verbinde den linken Motor mit B und den rechten mit C.<br>Grundmodell (92 Teile) weiter mit Schritt 103. Kabel zählen extra.<br>Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83.]{lang="de"}]{.step data-step="55" data-page="5"}
 
 ::::
 

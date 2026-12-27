@@ -104,8 +104,9 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 <img src="trays/arm-outer.png" alt="2× 2780" width="106">
 
-1. Wende den Balken.
-2. Stecke zwei Stifte in die benachbarten freien Löcher.
+1. Drehe den Balken um.
+2. Zähle vom freien Ende des langen Arms aus.
+3. Stecke schwarze Stifte in Loch 3 und 4. Lass die Ecke frei.
 
 ![Schritt 8](../../studio/guides/lessons/cad/discovery-8.png)
 
@@ -121,9 +122,9 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 <img src="trays/front-frame.png" alt="1× 64179, 2× 2780, 2× 6558" width="318">
 
-1. Stelle den Rahmen 5 × 7 auf dem Tisch auf die lange Seite.
-2. Stecke die kurzen Enden der langen blauen Stifte in die äußeren Ecken.
-3. Setze schwarze Stifte daneben und lasse drei Löcher in der Mitte frei.
+1. Stelle den 5 × 7-Rahmen mit der langen Seite auf den Tisch.
+2. Stecke die langen blauen Stifte mit dem kurzen Ende in die beiden unteren Ecken.
+3. Stecke die schwarzen Stifte von vorn in die zwei Löcher dazwischen.
 
 ![Schritt 10](../../studio/guides/lessons/cad/discovery-10.png)
 
@@ -140,7 +141,8 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 <img src="trays/frame-top.png" alt="2× 2780" width="106">
 
-1. Setze oben zwei schwarze Stifte jeweils ins zweite Loch von außen.
+1. Stecke schwarze Stifte in die beiden äußeren Löcher auf der Oberseite.
+2. Lass das mittlere Loch frei.
 
 ![Schritt 12](../../studio/guides/lessons/cad/discovery-12.png)
 
@@ -172,7 +174,8 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 <img src="trays/second-outer.png" alt="2× 2780" width="106">
 
-1. Stecke zwei schwarze Stifte in die freien Löcher des langen Arms.
+1. Zähle das Loch mit der Achse am langen Arm als 1.
+2. Stecke schwarze Stifte in Loch 3 und 4. Lass die Ecke frei.
 
 ![Schritt 16](../../studio/guides/lessons/cad/discovery-16.png)
 
@@ -409,7 +412,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 <img src="trays/crossbeam.png" alt="1× 32278 (15)" width="106">
 
 1. Setze den 15L-Balken mittig auf die zwei blauen Stifte.
-2. Nimm jeweils das vierte Loch von außen.
+2. Nimm die Löcher 5 und 11 von links.
 
 ![Schritt 43](../../studio/guides/lessons/cad/discovery-43.png)
 
@@ -531,7 +534,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 ### Schritt 55
 
 1. Verbinde den linken Motor mit B und den rechten mit C.
-2. Für die Basis mit 92 Teilen gehe zu Schritt 103.
+2. Grundmodell (92 Teile) weiter mit Schritt 103. Kabel zählen extra.
 3. Für Abstand (99 Teile) oder zwei Farbsensoren (106) ohne Extras gehe zu Schritt 83.
 
 ![Schritt 55](../../studio/guides/lessons/cad/discovery-55.png)
