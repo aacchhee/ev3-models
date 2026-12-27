@@ -54,8 +54,8 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 
 <img src="trays/sensor-frame.png" alt="1× 64179, 1× 99455" width="212">
 
-1. Lege den kleinen Rahmen auf dem Tisch um die Halterungen des mittleren Motors.
-2. Die rote Nabe zeigt nach vorn.
+1. Nimm den mittleren Motor und richte die rote Nabe nach vorn.
+2. Setze den kleinen Rahmen um die Halterungen an der Unterseite.
 
 ![Schritt 4](../../studio/guides/lessons/cad-tracked/droidbot-2-sensor-frame-p5.png)
 
@@ -66,7 +66,8 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 <img src="trays/motor-pins.png" alt="4× 6558" width="106">
 
 1. Nimm das mittlere und das vordere Loch auf beiden Längsseiten des Rahmens.
-2. Drücke die langen Enden in den Motor. Die kurzen Enden stehen heraus.
+2. Drücke die langen Enden in den Motor.
+3. Lass die kurzen Enden herausstehen.
 
 ![Schritt 5](../../studio/guides/lessons/cad-tracked/droidbot-2-motor-pins-p6.png)
 
@@ -181,14 +182,14 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 1. Verbinde die schwarzen Winkel mit den roten Ecken.
 2. Baue sie spiegelbildlich.
 
-![Schritt 16](../../studio/guides/lessons/ev3lessons/droidbot-2/20.webp)
+![Schritt 16](../../studio/guides/lessons/cad-tracked/droidbot-2-red-elbows-p20.png)
 
 ### Schritt 17
 
 1. Drücke die roten Ecken auf die inneren Stifte.
 2. Lass die oberen Löcher frei.
 
-![Schritt 17](../../studio/guides/lessons/ev3lessons/droidbot-2/21.webp)
+![Schritt 17](../../studio/guides/lessons/cad-tracked/droidbot-2-rear-bar-p21.png)
 
 ### Schritt 18
 
@@ -426,8 +427,11 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 
 <img src="trays/t-lock.png" alt="1× 60484" width="106">
 
-1. Drücke das T auf Strebe und weiße Stütze.
-2. Der Steg zeigt zum EV3.
+1. Halte das T mit dem Stiel nach vorn.
+2. Setze die Spitze und die Mitte des Stiels auf die beiden schwarzen Stifte der Schiene.
+3. Drücke die Mitte des Querbalkens auf den blauen Stift der weißen Stütze.
+
+![Schritt 44](../../studio/guides/lessons/cad-tracked/droidbot-2-t-lock-p60.png)
 
 ![Schritt 44](../../studio/guides/lessons/ev3lessons/droidbot-2/60.webp)
 
@@ -465,11 +469,10 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 <img src="trays/sonar-rail.png" alt="1× 32524 (7), 3× 6558" width="212">
 
 1. Nimm einen grauen 7er-Balken.
-2. Zähle von vorn und drücke die kurzen Enden bis zum Bund in Loch 3, 6 und 7.
+2. Zähle Loch 3, 6 und 7 von vorn ab.
+3. Drücke die kurzen Enden bis zum Bund hinein.
 
 ![Schritt 48](../../studio/guides/lessons/cad-tracked/droidbot-2-sonar-rail-p67.png)
-
-![Schritt 48](../../studio/guides/lessons/ev3lessons/droidbot-2/67.webp)
 
 ### Schritt 49
 
@@ -564,7 +567,8 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 
 ### Schritt 59
 
-1. Führe das Sensorkabel hinter den Motoren hoch und links über dem Rad nach vorn.
+1. Führe das Sensorkabel hinter den Motoren nach oben und über das linke Rad.
+2. Lass das zusätzliche Kabel an Anschluss 1 auf dem Foto weg.
 
 ![Schritt 59](../../studio/guides/lessons/ev3lessons/droidbot-2/84.webp)
 
@@ -617,6 +621,8 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 1. Setze die inneren Buchsen auf.
 2. Lass für jeden Motor 3 Noppen Achslänge frei.
 
+![Schritt 64](../../studio/guides/lessons/cad-tracked/droidbot-2-inner-bushes-p89.png)
+
 ![Schritt 64](../../studio/guides/lessons/ev3lessons/droidbot-2/89.webp)
 
 ### Schritt 65
@@ -641,9 +647,9 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 
 <img src="trays/tail-blocks.png" alt="2× 42003, 4× 43093, 2× 32013" width="318">
 
-1. Stecke die blauen Achsenden spiegelbildlich in die Kreuzlöcher der beiden dunkelgrauen Blöcke.
-2. Wiederhole dies mit beiden schwarzen Winkeln.
-3. Alle runden Enden stehen heraus.
+1. Stecke je einen blauen Stift mit dem Kreuzende in die dunkelgrauen Blöcke.
+2. Wiederhole dies mit den beiden schwarzen Winkeln.
+3. Baue jedes Paar spiegelbildlich und lass die runden Enden herausstehen.
 
 ![Schritt 67](../../studio/guides/lessons/ev3lessons/droidbot-2/92.webp)
 
@@ -652,21 +658,26 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 1. Stecke dunkle Blöcke und Winkel auf gegenüberliegende Seiten.
 2. Richte alle 4 runden Enden nach vorn aus.
 
+![Schritt 68](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-clips-p93.png)
+
 ![Schritt 68](../../studio/guides/lessons/ev3lessons/droidbot-2/93.webp)
 
 ### Schritt 69
 
 <img src="trays/tail-ts.png" alt="2× 60484, 4× 6558" width="212">
 
-1. Stecke lange Stifte in benachbarte Löcher jedes T.
-2. Die langen Enden zeigen in dieselbe Richtung.
+1. Lege die beiden T-Stücke spiegelbildlich mit den Stielen nach oben.
+2. Setze je einen langen blauen Stift in die Mitte des Querbalkens und einen in das Loch zum anderen T hin.
+3. Die langen Enden zeigen nach vorn.
+
+![Schritt 69](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-ts-p95.png)
 
 ![Schritt 69](../../studio/guides/lessons/ev3lessons/droidbot-2/95.webp)
 
 ### Schritt 70
 
-1. Drücke das freie Loch jedes T auf den Stift am dunklen Block.
-2. Die Stege zeigen nach außen.
+1. Drücke jede Stielspitze auf das runde blaue Stiftende am dunkelgrauen Block.
+2. Die Querbalken liegen auf Höhe der schwarzen Winkel.
 
 ![Schritt 70](../../studio/guides/lessons/ev3lessons/droidbot-2/96.webp)
 
@@ -693,15 +704,16 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 2. Setze die Rollen oben auf die Winkel.
 3. Stecke auf jede Rolle eine gelbe Halbbuchse.
 
-![Schritt 73](../../studio/guides/lessons/ev3lessons/droidbot-2/101.webp)
+![Schritt 73](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-rollers-p101.png)
 
 ### Schritt 74
 
 <img src="trays/tail-studs.png" alt="4× 2780" width="106">
 
-1. Setze schwarze Stifte in die Löcher 1 und 3 von jedem Ende des weißen Balkens.
+1. Suche den weißen 15er-Balken am Heckrahmen.
+2. Stecke schwarze Stifte auf der Seite der schwarzen Winkel in Loch 1 und 3 von jedem Ende.
 
-![Schritt 74](../../studio/guides/lessons/ev3lessons/droidbot-2/101.webp)
+![Schritt 74](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-studs-p101.png)
 
 ### Schritt 75
 
@@ -725,7 +737,7 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 1. Drücke die Stahlkugel in die Pfanne.
 2. Prüfe, ob sie frei rollt.
 
-![Schritt 77](../../studio/guides/lessons/ev3lessons/droidbot-2/106.webp)
+![Schritt 77](../../studio/guides/lessons/cad-tracked/droidbot-2-ball-p106.png)
 
 ### Schritt 78
 
@@ -734,8 +746,6 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 1. Stecke einen schwarzen Reibstift in das mittlere runde Loch gegenüber der Kugel.
 
 ![Schritt 78](../../studio/guides/lessons/cad-tracked/droidbot-2-caster-pin-p107.png)
-
-![Schritt 78](../../studio/guides/lessons/ev3lessons/droidbot-2/107.webp)
 
 ### Schritt 79
 
@@ -769,7 +779,7 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 1. Lege den weißen Balken auf den Tisch.
 2. Stecke schwarze Stifte in die ersten 2 Löcher an jedem Ende.
 
-![Schritt 82](../../studio/guides/lessons/ev3lessons/droidbot-2/112.webp)
+![Schritt 82](../../studio/guides/lessons/cad-tracked/droidbot-2-nose-pins-p112.png)
 
 ### Schritt 83
 
@@ -781,12 +791,11 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 
 ### Schritt 84
 
-1. Setze die Blöcke von unten in die Löcher 5 und 6 von beiden Enden.
-2. Die Kreuzlöcher weisen an den Löchern 5 und 11 nach hinten.
+1. Zähle von jedem Ende des weißen Balkens.
+2. Drücke die Stiftpaare von unten in Loch 6 und 7.
+3. Die Kreuzöffnungen unter Loch 5 und 11 zeigen nach hinten.
 
 ![Schritt 84](../../studio/guides/lessons/cad-tracked/droidbot-2-attach-blocks-p113.png)
-
-![Schritt 84](../../studio/guides/lessons/ev3lessons/droidbot-2/113.webp)
 
 ### Schritt 85
 
@@ -830,8 +839,8 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 ### Schritt 89
 
 1. Drücke die beiden schwarzen Stifte unter jeder Schiene in den weißen Winkel.
-2. Das blaue Kreuzende sitzt über dem beigen Stift.
-3. Lass beide Baugruppen lose.
+2. Das blaue Kreuzende zeigt über dem beigen Stift nach oben.
+3. Lass beide Baugruppen getrennt.
 
 ![Schritt 89](../../studio/guides/lessons/cad-tracked/droidbot-2-fit-front-rails-p119.png)
 
@@ -907,8 +916,6 @@ Mit nur einem Farbsensor kannst du Discovery mit dem Sensor rechts bauen.
 3. Beide Sensorbuchsen zeigen nach oben.
 
 ![Schritt 96](../../studio/guides/lessons/cad-tracked/droidbot-2-rear-axles-p126.png)
-
-![Schritt 96](../../studio/guides/lessons/ev3lessons/droidbot-2/126.webp)
 
 ### Schritt 97
 

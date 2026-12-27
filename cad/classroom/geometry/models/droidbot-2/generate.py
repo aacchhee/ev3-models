@@ -139,9 +139,9 @@ def render(output, selected):
         return [parts[i] for i in keys]
 
 
-    def bearing_fit(path, n, frame, groups, eye, info):
-        # 48989 includes two moulded studs on each face. They are not
-        # separate pin instances, so include their two sockets explicitly.
+    def contact_fit(path, n, frame, groups, eye, info):
+        # The bearings have moulded pins. At the roller, two coaxial pins
+        # already occupy the centre holes. Mark only the actual contacts.
         from socket_marks import Socket
         (moving, delta), = groups
         old = pieces(frame.before)
@@ -157,8 +157,8 @@ def render(output, selected):
         image = draw.step(path, n, old, [(*p, np.array(delta)) for p in moving],
                           eye, arrows=arrows, rings=rings, boxparts=[])
         if draw.step.hidden:
-            raise ValueError(f'Hidden bearing targets at step {n}')
-        print(n, 'visible bearing targets', len(rings), flush=True)
+            raise ValueError(f'Hidden contact targets at step {n}')
+        print(n, 'visible contact targets', len(rings), flush=True)
         return image
 
     def through_shaft(path, n, old_keys, groups, eye, info):
@@ -279,18 +279,35 @@ def render(output, selected):
                 part, colour, original = parts[key]
                 parts[key] = part, colour, g.rotation(angle, 'x', pivot) @ original
             groups = [(pieces(keys), shift) for keys, shift in frame.pull]
-            if info.get('through'):
+            if info.get('motorPins'):
+                # Show the two entries with the hidden mounting rib in section.
+                moving, delta = groups[0]
+                ends = [m[:3, 3] + delta - (0, 0, 30) for _, _, m in moving]
+                holes = [np.array([x, -130, -50]) for x in (50, 90)]
+                from socket_marks import Socket
+                rings = [(c, [0, 0, 1], Socket(0, '64179', tuple(c), None)) for c in holes]
+                image = draw.step(path, n, pieces(frame.before),
+                                  [(*part, np.array(delta)) for part in moving], eye,
+                                  rings=rings, arrows=list(zip(ends, holes)), boxparts=[])
+                if draw.step.hidden:
+                    raise ValueError('Hidden motor pin')
+            elif info.get('through'):
                 # The aligned motor tab conceals the second bore in the frame.
                 # Mark the entrance and expose the inner stop in section.
                 fixed, shaft = groups
                 keys = frame.before + frame.pull[0][0]
                 image = through_shaft(path, n, keys, [shaft], eye, info)
             elif 'contacts' in info:
-                image = bearing_fit(path, n, frame, groups, eye, info)
+                image = contact_fit(path, n, frame, groups, eye, info)
             elif 'depth' in info and len(info['depth']) == 4 and len(groups) == 1:
                 image = through_shaft(path, n, frame.before, groups, eye, info)
             else:
-                image = draw.auto(path, n, pieces(frame.before), groups, eye, boxparts=[],
+                # Newly selected supports belong to the tray even if stationary.
+                fresh = [key for key in frame.before if key in step.get('fixed', ())]
+                old = [key for key in frame.before if key not in fresh]
+                if fresh:
+                    groups = [(pieces(fresh), [0, 0, 0]), *groups]
+                image = draw.auto(path, n, pieces(old), groups, eye, boxparts=[],
                                   whole=step.get('whole', False), hand=step.get('arrows', []))
                 print(n, name, *draw.REPORT[n], flush=True)
                 if draw.REPORT[n][-1]:
@@ -320,6 +337,27 @@ def render(output, selected):
                 image.paste(detail, (x, y))
                 ImageDraw.Draw(image).rectangle((x-4,y-4,x+detail.width+4,y+detail.height+4),
                                                 outline=(0,166,109), width=4)
+            if 'pins' in info or 'overview' in info:
+                if 'pins' in info:
+                    beam, *pins = info['pins']
+                    detail = draw.auto(path, n, [], [(pieces([beam]), [0, 0, 0]),
+                                       (pieces(pins), [0, 62, 0])], [.5, 1, .55],
+                                       boxparts=[], W=690, H=500)
+                    if draw.REPORT[n][-1]:
+                        raise ValueError('Hidden corner pin')
+                    # Omit the second step number inside the detail.
+                    detail.paste('white', (0, 0, 174, 111))
+                else:
+                    items = [(*part, True) for part in pieces(info['overview'])]
+                    detail = draw.straight(items, [.43, -.65, 1], 700, 450)
+                if not draw.inset(image, detail, np.array(image).min(axis=-1) < 250):
+                    canvas = Image.new('RGB', (image.width, image.height + detail.height+34), 'white')
+                    canvas.paste(image)
+                    x, y = (canvas.width-detail.width)//2, image.height+10
+                    canvas.paste(detail, (x, y))
+                    ImageDraw.Draw(canvas).rectangle((x-4,y-4,x+detail.width+4,y+detail.height+4),
+                                                     outline=(0,166,109), width=4)
+                    image = canvas
             if 'latch' in info:
                 image = latch_section(image, info)
             if info.get('repeat') == 2:
@@ -346,7 +384,19 @@ def render(output, selected):
                     items.append((part, colour, matrix, True))
                 panel = draw.straight(items, eye, 730, 780)
                 image.paste(draw.tick(panel, i == 0), (750*i+10, 15))
-            image.save(path)
+            # Show the bush and the loose wheel in order along the shaft.
+            stack = info['stack']
+            groups = [(pieces(keys), delta) for keys, delta in stack['slide']]
+            result = draw.auto(path, n, pieces(stack['base']), groups,
+                               stack['eye'], whole=True, boxparts=[], W=1500, H=860)
+            if draw.REPORT[n][-1]:
+                raise ValueError('Hidden wheel contact')
+            print(n, 'wheel stack', *draw.REPORT[n], flush=True)
+            canvas = Image.new('RGB', (1500, result.height+image.height+20), 'white')
+            canvas.paste(result)
+            ImageDraw.Draw(canvas).text((190, 41), '2×', font=draw.F(56), fill=draw.DARK)
+            canvas.paste(image, (0, result.height+20))
+            canvas.save(path)
         elif info['kind'] == 'orientation':
             image = Image.new('RGB', (1500, 850), 'white')
             for i in [0, 1]:
