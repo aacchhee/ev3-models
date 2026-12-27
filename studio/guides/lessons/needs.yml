@@ -57,7 +57,7 @@ enterprise:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   options:
-    - ["The gyro sensor is optional. Core Set 45544 includes one.", "Gyrosensoren er valgfri. Den finnes i grunnsett 45544.", "Гироскоп необязателен. Он есть в базовом наборе 45544.", "Der Gyrosensor ist optional. Er ist im Basis-Set 45544 enthalten."]
+    - ["The gyro sensor (99380) is optional. Core Set 45544 includes one.", "Gyrosensoren (99380) er valgfri. Den finnes i grunnsett 45544.", "Гироскоп (99380) необязателен. Он есть в базовом наборе 45544.", "Der Gyrosensor (99380) ist optional. Er ist im Basis-Set 45544 enthalten."]
     - ["For the dual version, add 1 colour sensor (95650).", "Til den doble varianten trenger du 1 ekstra fargesensor (95650).", "Для версии с двумя датчиками добавьте 1 датчик цвета (95650).", "Ergänze für die Variante mit zwei Sensoren 1 Farbsensor (95650)."]
 enterprise-dual:
   base:
@@ -67,7 +67,7 @@ enterprise-dual:
   source:
     - ["Core 45544 and Home 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
   options:
-    - ["Optional gyro sensor from Core Set 45544.", "Valgfri gyrosensor fra grunnsett 45544.", "По желанию добавьте гироскоп из базового набора 45544.", "Optionaler Gyrosensor aus dem Basis-Set 45544."]
+    - ["Optional gyro sensor (99380) from Core Set 45544.", "Valgfri gyrosensor (99380) fra grunnsett 45544.", "По желанию добавьте гироскоп (99380) из базового набора 45544.", "Optionaler Gyrosensor (99380) aus dem Basis-Set 45544."]
 flipper-sumo: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 four-wheel-sumo:
   devices:

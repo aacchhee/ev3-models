@@ -10,7 +10,7 @@ A missing motor, sensor, rim or axle is an extra part. Identify the part and its
 
 ## Part cards
 
-Follow [the part card rules](../../../BUILDING-GUIDE-RULES.md#part-cards). Put the number in each translation of the note. Add the picture stem and four short names to [parts.yml](parts.yml), using an existing picture in [own/parts](../own/parts) when possible. Keep equivalent numbers on the same card, for example 55981 and 20896. Record such entries in `partAliases` in [stage.cjs](../stage.cjs). Mark additional motor and sensor numbers for inline pictures in `partLine` in [reader.js](../reader.js).
+Follow [the part card rules](../../../BUILDING-GUIDE-RULES.md#part-cards). Put the number in each translation of the note. Add the picture stem and four short names to [parts.yml](parts.yml), using an existing picture in [own/parts](../own/parts) when possible. Keep equivalent numbers on the same card, for example 55981 and 20896. Record such entries in `partAliases` in [stage.cjs](../stage.cjs). Use clickable numbers only, including for sensors and motors. Pictures belong on the card. Check that the face of the sensor is visible there.
 
 The build checks that the references resolve, bundles the small pictures and looks up each part in the [standard set inventories](../../../tools/routine-check/sets.json) staged by Brick Studio. **Found in** lists every matching set, regardless of the current model. A set can contain a part without containing enough of it for the build. Check the bill of materials separately. Never infer absence from an incomplete inventory.
 

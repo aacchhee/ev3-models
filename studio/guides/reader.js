@@ -859,8 +859,6 @@ function partLine(tag,text) {
     button.setAttribute('aria-haspopup','dialog');
     button.setAttribute('aria-label',word+' · '+partCards[number].name[locale]);
     button.onclick=()=>showPart(number);
-    if (['95650','95652','95658'].includes(number))
-      button.prepend(art('data:image/webp;base64,'+partCards[number].picture));
     const group=node('span','');
     group.className='partRef';
     group.append(token.startsWith('(')?'(':'',button,token.endsWith(')')?')':'');
