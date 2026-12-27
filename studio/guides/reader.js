@@ -714,8 +714,15 @@ function drawCards() {
   const [set,level,colour]=filters.map(select=>select.value);
   const found=Object.fromEntries(Object.keys(kinds).map(id=>[id,{cards:[]}]));
   for (const item of items) {
-    // A version counts when it passes every filter on its own.
-    const fitting=item.profiles.filter(p=>(!set || sets[p.id]?.includes(set)) &&
+    let profiles=item.profiles;
+    // Discovery shares one guide. Match a version name or kit number
+    // (e.g. 95650) on the same profile as the set and colour filters.
+    if (searching && item.id==='discovery') {
+      const matches=profiles.map(p=>[p.name,p.id,p.kit,variants[p.id].name[0],variants[p.id].name[locale]].join(' ').toLowerCase().split(/\s+/));
+      const specific=term.filter(w=>matches.some(words=>words.includes(w)));
+      profiles=profiles.filter((p,i)=>specific.every(w=>matches[i].includes(w)));
+    }
+    const fitting=profiles.filter(p=>(!set || sets[p.id]?.includes(set)) &&
       (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.id)===colour))
       .sort((a,b)=>rank(b.id)-rank(a.id))[0];
     if (!fitting) continue;
