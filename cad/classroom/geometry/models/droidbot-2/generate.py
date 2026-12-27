@@ -1,0 +1,361 @@
+"""Rebuild DroidBot 2.0 guide data and supplemental plates from final placements."""
+import argparse
+from collections import Counter
+import json
+from pathlib import Path
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[4]
+LESSONS = ROOT / 'studio/guides/lessons'
+CAD = ROOT / 'cad'
+sys.path[:0] = [str(CAD), str(CAD / 'variants'), str(CAD / 'variants/simple-sugo-standard')]
+import step_plan
+
+PLAN, ROWS, FRAMES = step_plan.load(HERE)
+IDS = {f.step['id']: n for n, f in enumerate(FRAMES, 1)}
+PLATES = PLAN['drawings']
+ROUTES = PLAN['routes']
+MODEL = 'droidbot-2'
+
+
+def plate(name):
+    return f'{MODEL}-{name}-p{PLAN["pages"][name]}'
+
+
+def lessons():
+    """A plate complements the corresponding original page, always available in full."""
+    reader = step_plan.reader(PLAN, ROWS)
+    chapters = {c['start']: c['title'] for c in reader['chapters']}
+    encode = lambda x: json.dumps(x, ensure_ascii=False)
+    lines = [f'  credit: {encode(reader["credit"])}',
+             f'  license: {reader["license"]}', f'  pages: {reader["pages"]}', '  chapters:']
+    for frame, row in zip(FRAMES, reader['steps'], strict=True):
+        key = frame.step['id']
+        if key in chapters:
+            lines.extend([f'    - title: {encode(chapters[key])}', '      steps:'])
+        lines.append(f'        - page: {PLAN["pages"][key]}')
+        if key in PLATES:
+            lines.append('          plate: ' + plate(key))
+            if PLATES[key]['kind'] != 'fit':
+                lines.append('          hint: ""')
+        tray = row['parts'].split()
+        cables = Counter(ROUTES[route]['part'] for route in PLAN['cables'].get(key, []))
+        tray.extend(f'{part}:{count}' for part, count in cables.items())
+        if tray:
+            lines.append('          tray: ' + ' '.join(tray))
+        lines.append('          text: ' + encode(row['text']))
+    return '\n'.join(lines) + '\n'
+
+
+def stage(path, output):
+    """The routine checker reads type-1 placements in order, grouped with STEP."""
+    path.mkdir(parents=True, exist_ok=True)
+    originals(path, set(PLAN['pages'].values()))
+    drawings = path / 'cad-tracked'
+    drawings.mkdir(exist_ok=True)
+    reader = step_plan.reader(PLAN, ROWS)
+    assembled = ['0 DroidBot 2.0 - ordered parts']
+    for n, (frame, row) in enumerate(zip(FRAMES, reader['steps'], strict=True), 1):
+        step = frame.step
+        if n > 1:
+            assembled.append('0 STEP')
+        for ref in step['refs']:
+            assembled.extend([f'0 !BRICKSTUDIO ID {ref}', ROWS[ref]])
+        key = step['id']
+        page = PLAN['pages'][key]
+        photos = Path('ev3lessons') / MODEL
+        row['pictures'] = [str(photos / f'{page}.webp')]
+        if key in PLATES:
+            file = Path('cad-tracked') / (plate(key) + '.png')
+            (path / file).write_bytes((output / file).read_bytes())
+            row['pictures'].append(str(file))
+        row['parts'] = {k: int(n) for k, n in (t.split(':') for t in row['parts'].split())}
+    (path / 'model.ldr').write_text('\n'.join(assembled) + '\n', encoding='utf8')
+    (path / 'reader.json').write_text(json.dumps(reader, ensure_ascii=False, indent=2) + '\n',
+                                     encoding='utf8')
+
+
+def credit(path):
+    """Include the same credit records that the shared catalogue verifies."""
+    from PIL import Image, PngImagePlugin
+    script = """
+      const credit = require('./studio/guides/cad/credits.cjs');
+      console.log(JSON.stringify(credit.texts(process.argv[1]).map(x => x.toString('latin1'))));
+    """
+    data = json.loads(subprocess.check_output(['node', '-e', script, path], cwd=ROOT))
+    info = PngImagePlugin.PngInfo()
+    for record in data:
+        key, value = record.split('\x00')
+        info.add_text(key, value)
+    info.add_text('LDraw', 'Parts from LDraw.org (CC BY 2.0 and 4.0).')
+    with Image.open(path) as source:
+        picture = source.convert('RGB')
+    picture.save(path, pnginfo=info)
+
+
+def render(output, selected):
+    import numpy as np
+    import assembly as g
+    import draw
+    from PIL import Image, ImageDraw, ImageFilter
+
+    def placement(line):
+        fields = line.split()
+        part, matrix = g.reference(fields)
+        return Path(part).stem, int(fields[1]), matrix
+
+    parts = {key: placement(line) for key, line in ROWS.items()}
+
+    def pieces(keys):
+        return [parts[i] for i in keys]
+
+
+    def through_shaft(path, n, old_keys, groups, eye, info):
+        # An axle through three already touching parts has one exposed entrance.
+        # Check every engaged socket against the section and mark the entrance.
+        old = pieces(old_keys)
+        (moving, delta), = groups
+        (shaft,) = moving
+        rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()]
+                for p, c, m in old + moving]
+        target = len(old)
+        offsets = np.zeros((len(rows), 3))
+        offsets[target] = delta
+        mouths = draw.marks(rows, offsets)
+        contacts = {old_keys[socket.row] for _, _, socket in mouths}
+        if contacts != set(info['depth'][:-1]):
+            raise ValueError(f'Step {n} section and axle contacts differ: {contacts}')
+        mouth = max(mouths, key=lambda m: np.dot(m[0], delta))
+        tip = g.placed(draw.coloured(shaft[0]+'.dat')[0], shaft[2])
+        start = shaft[2][:3, 3].copy() + delta
+        axis = info['axis']
+        if delta[axis] > 0:
+            start[axis] = tip[..., axis].min() + delta[axis]
+        else:
+            start[axis] = tip[..., axis].max() + delta[axis]
+        image = draw.step(path, n, old, [(*shaft, np.array(delta))], eye,
+                          arrows=[(start, mouth[0])], rings=[mouth], boxparts=[])
+        if draw.step.hidden:
+            raise ValueError(f'Step {n} axle entrance obscured')
+        print(n, 'entrance', mouth[2].part, 'section', sorted(contacts), flush=True)
+        return image
+
+    def inset_depth(info):
+        # Orthographic section along the shaft. Overlay the actual shaft last so
+        # its end, and any exposed shank, remain visible through the support.
+        *supports, shaft = info['depth']
+        centre = parts[shaft][2][:3, 3]
+        axis = info['axis']
+        eye = [1, 0, 0] if axis != 0 else [0, 0, 1]
+        up = (0, -1, 0)
+        size = (580, 230) if axis != 1 else (230, 390)
+        scale = (size[int(axis == 1)] - 80) / (160 if shaft == 3 else 100 if shaft == 20 else 60)
+        location = draw.camera(eye, up) @ centre
+        box = (location[0] - size[0] / (2 * scale), location[1] - size[1] / (2 * scale), scale)
+        image = Image.new('RGB', size, 'white')
+        for key in supports + [shaft]:
+            part, colour, matrix = parts[key]
+            if part == '95650':
+                # Cut away the colour sensor housing behind the mounting tab.
+                vertices, colours = draw.coloured(part + '.dat')
+                world = g.placed(vertices, matrix)
+                same_tab = np.abs(world[:, :, 2] - centre[2]).min(axis=1) < 10.01
+                part = 'colour-tab-' + str(key)
+                draw.TUBE[part + '.dat'] = vertices[same_tab], colours[same_tab]
+            surface, mask = draw.raster([(part, colour, matrix, key == shaft)], eye, *size, box, 2, up)
+            silhouette = Image.fromarray(mask.astype(np.uint8) * 255)
+            image.paste(Image.fromarray(surface.astype(np.uint8)), mask=silhouette.resize(size, Image.LANCZOS))
+            edge = mask & ~np.asarray(silhouette.filter(ImageFilter.MinFilter(9)), dtype=bool)
+            stroke = Image.fromarray(edge.astype(np.uint8)*255).resize(size, Image.LANCZOS)
+            image.paste((62, 75, 83), (0, 0, *size), stroke)
+        return image
+
+    for name in selected:
+        if name == 'cover':
+            path = output / 'cad-covers' / (MODEL + '.png')
+            path.parent.mkdir(parents=True, exist_ok=True)
+            cover = PLAN['cover']
+            draw.step(path, None, [], [(*part, np.zeros(3)) for part in pieces(cover['refs'])],
+                      cover['eye'], boxparts=[], W=1050, H=900)
+            credit(path)
+            print(name, flush=True)
+            continue
+        n = IDS[name]
+        frame = FRAMES[n - 1]
+        step, info = frame.step, PLATES[name]
+        path = output / 'cad-tracked' / (plate(name) + '.png')
+        path.parent.mkdir(parents=True, exist_ok=True)
+        eye = step['eye']
+        if info['kind'] == 'fit':
+            if 'pose' in info:
+                key, angle, pivot = info['pose']
+                part, colour, original = parts[key]
+                parts[key] = part, colour, g.rotation(angle, 'x', pivot) @ original
+            groups = [(pieces(keys), shift) for keys, shift in frame.pull]
+            if 'depth' in info and len(info['depth']) == 4 and len(groups) == 1:
+                image = through_shaft(path, n, frame.before, groups, eye, info)
+            else:
+                image = draw.auto(path, n, pieces(frame.before), groups, eye, boxparts=[],
+                                  whole=step.get('whole', False), hand=step.get('arrows', []))
+                print(n, name, *draw.REPORT[n], flush=True)
+                if draw.REPORT[n][-1]:
+                    raise ValueError(f'Hidden targets at step {n}')
+            if 'pose' in info:
+                parts[key] = part, colour, original
+            if 'depth' in info:
+                detail = inset_depth(info)
+                # Reserve a strip for the section when all corners contain drawing.
+                if not draw.inset(image, detail, np.array(image).min(axis=-1) < 250):
+                    canvas = Image.new('RGB', (image.width, image.height+detail.height+50), 'white')
+                    canvas.paste(image)
+                    x, y = (canvas.width-detail.width)//2, image.height+15
+                    canvas.paste(detail, (x,y))
+                    ImageDraw.Draw(canvas).rounded_rectangle((x-5,y-5,x+detail.width+5,y+detail.height+5),
+                                                           12, outline=(120,200,165), width=4)
+                    image = canvas
+            if info.get('repeat') == 2:
+                ImageDraw.Draw(image).text((190, 41), '2×', font=draw.F(56), fill=draw.DARK)
+            image.save(path)
+        elif info['kind'] == 'rim':
+            image = Image.new('RGB', (1500, 805), 'white')
+            for i in [0, 1]:
+                items = []
+                for part, colour, matrix in pieces(step['draw'][:2]):
+                    matrix = g.rotation(i * 180, 'x', matrix[:3, 3]) @ matrix
+                    items.append((part, colour, matrix, True))
+                panel = draw.straight(items, eye, 730, 780)
+                image.paste(draw.tick(panel, i == 0), (750*i+10, 15))
+            image.save(path)
+        elif info['kind'] == 'orientation':
+            image = Image.new('RGB', (1500, 850), 'white')
+            for i in [0, 1]:
+                items = []
+                for part, colour, matrix in pieces(step['draw']):
+                    transform = g.rotation(180 * i, 'z', matrix[:3, 3]) @ matrix
+                    transform[2, 3] = -100 + (101 if matrix[2, 3] > 0 else -101)
+                    items.append((part, colour, transform, True))
+                panel = draw.straight(items, eye, 730, 800)
+                image.paste(draw.tick(panel, i == 0), (750*i+10,25))
+            ImageDraw.Draw(image).line((750, 30, 750, 820), (194, 210, 212), width=3)
+            image.save(path)
+        else:
+            ids = step.get('draw', frame.assembled)
+            cables = [(ROUTES[key]['points'], ROUTES[key]['colour']) for key in step.get('routes', [])]
+            old, new = pieces(ids), []
+            if info["kind"] == "assembled":
+                old, new = [], [(*part, np.zeros(3)) for part in old]
+            draw.step(path, n, old, new, eye, boxparts=[], cables=cables,
+                      tags=step.get('tags', []))
+        credit(path)
+
+
+def originals(output, selected):
+    """Keep the credited originals byte-for-byte for reader and single-step builds."""
+    photos = Path('ev3lessons') / MODEL
+    for page in sorted(selected):
+        path = photos / f'{page}.webp'
+        (output / photos).mkdir(parents=True, exist_ok=True)
+        (output / path).write_bytes((LESSONS / path).read_bytes())
+
+
+def check_originals(pdf, output):
+    """Render all pages at one scale and compare after equal downsampling."""
+    from hashlib import sha256
+    from statistics import mean
+    from PIL import Image, ImageChops, ImageStat
+
+    digest = 'dae177f0072f1a7d257d7e692ecf7d6641a25cecd49828df9a65724437648042'
+    if sha256(pdf.read_bytes()).hexdigest() != digest:
+        raise ValueError('Different manual revision. Check the credited source.')
+    out = output / 'pdf'
+    out.mkdir(parents=True, exist_ok=True)
+    subprocess.run(['pdftoppm', '-png', '-scale-to', '700', pdf, out / 'p'], check=True)
+    errors = []
+    for page in range(1, PLAN['reader']['pages'] + 1):
+        def normalized(path):
+            with Image.open(path) as im:
+                return im.convert('RGB').resize((350, 262), Image.Resampling.LANCZOS)
+        original = normalized(out / f'p-{page:03}.png')
+        webp = normalized(LESSONS / 'ev3lessons' / MODEL / f'{page}.webp')
+        errors.append(mean(ImageStat.Stat(ImageChops.difference(original, webp)).mean))
+        if errors[-1] > 4:
+            raise ValueError(f'Inspect source page {page}: {errors[-1]:.2f} difference')
+    print(f'{len(errors)} photos, mean difference {mean(errors):.3f}, maximum {max(errors):.3f} / 255')
+
+
+def check(output, rendered, public):
+    from PIL import Image, ImageChops
+
+    if public != (HERE / 'public.yml').read_text(encoding='utf8'):
+        raise ValueError('Rebuild public.yml')
+    if MODEL + ':\n' + public not in (LESSONS / 'ev3lessons.yml').read_text(encoding='utf8'):
+        raise ValueError('Rebuild the reader with tools/rover_guide.py')
+    for name in [*PLATES, 'cover']:
+        if name == 'cover':
+            relative = Path('cad-covers') / (MODEL + '.png')
+        else:
+            relative = Path('cad-tracked') / (plate(name) + '.png')
+        with Image.open(LESSONS / relative) as reference:
+            if reference.info.get('License') != PLAN['reader']['license']:
+                raise ValueError(f'Check licence on {relative}')
+            if name in rendered:
+                with Image.open(output / relative) as candidate:
+                    if (candidate.size != reference.size or candidate.info != reference.info
+                            or ImageChops.difference(reference, candidate).getbbox()):
+                        raise ValueError(f'Review regenerated artwork {relative}')
+    for page in range(1, PLAN['reader']['pages'] + 1):
+        with Image.open(LESSONS / 'ev3lessons' / MODEL / f'{page}.webp') as photo:
+            photo.verify()
+    print(len(FRAMES), 'steps,', len(ROWS), 'pieces,', len(ROUTES), 'cables,',
+          len(PLATES), 'supplementary illustrations')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=ROOT / 'build' / MODEL)
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--only', help='comma-separated step IDs, numbers, or cover')
+    group.add_argument('--images', action='store_true')
+    parser.add_argument('--stage', type=Path, help='prepare a routine-check directory')
+    parser.add_argument('--manual', type=Path, help='compare every original photo with this source PDF')
+    parser.add_argument('--clearance', action='store_true', help='check floor and cable clearances')
+    parser.add_argument('--check', action='store_true', help='compare with published data and pictures')
+    args = parser.parse_args()
+    output = args.output.resolve()
+    output.mkdir(parents=True, exist_ok=True)
+    if output in (LESSONS, HERE):
+        parser.error('Generate into a separate output directory')
+    names, photos = [], set()
+    if args.only:
+        for field in args.only.split(','):
+            if field.isdecimal() and 1 <= int(field) <= len(FRAMES):
+                field = FRAMES[int(field) - 1].step['id']
+            if field not in IDS and field != 'cover':
+                parser.error('Unknown step ' + field)
+            if field != 'cover':
+                photos.add(PLAN['pages'][field])
+            if field in PLATES or field == 'cover':
+                names.append(field)
+    if args.images:
+        names = [*PLATES, 'cover']
+        photos = set(range(1, PLAN['reader']['pages'] + 1))
+    originals(output, photos)
+    if args.manual:
+        check_originals(args.manual, output)
+    if args.clearance:
+        from clearance import clearances
+        clearances(ROWS, ROUTES)
+    if names:
+        render(output, names)
+    public = lessons()
+    (output / 'public.yml').write_text(public, encoding='utf8')
+    if args.stage:
+        stage(args.stage, output if args.images else LESSONS)
+    if args.check:
+        check(output, names, public)
+
+
+if __name__ == '__main__':
+    main()
