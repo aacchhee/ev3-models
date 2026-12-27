@@ -193,43 +193,87 @@ def sample(file, parts, num, spec, old):
         dest = [-120,-175,-286]
     else:
         T[:3,:3] = motor[:3,:3]
-        centre = placed(np.array([[0.,145,170]]),motor)[0]
-        dest = placed(np.array([[0.,60,170]]),motor)[0]
+        centre = placed(np.array([[0.,215,170]]),motor)[0]
+        dest = placed(np.array([[0.,90,170]]),motor)[0]
     T[:3,3] = centre-T[:3,:3] @ np.array([-120,101,200])
     new = [(p,c,T @ m,np.zeros(3)) for p,c,m in [parts[i] for i in range(25,29)]]
     return draw.step(file,num,old,new,spec['eye'],boxparts=[],arrows=[(centre,dest)])
 
 
-def cam_turn(parts, num):
-    """Rotation about the medium motor's local z axis. View from the outlet."""
-    im = Image.new('RGB',(1500,1200),'white')
-    d = ImageDraw.Draw(im)
-    d.text((36,22),str(num),font=draw.F(84),fill=draw.DARK)
-    world = np.linalg.inv(parts[192][2])
-    for n, degree in enumerate([0,90,180]):
-        angle = np.radians(degree)
-        c,s = np.cos(angle),np.sin(angle)
-        rotation = np.array([[c,-s,0,0],[s,c,0,0],[0,0,1,0],[0,0,0,1]])
-        items = []
-        for i in [195,197,198,199,200,202,203,204,316]:
-            p,k,m = parts[i]
-            m = world @ m
-            if i in (199,200):
-                m = rotation @ m
-            if i >= 308 and degree == 180:
-                m[1,3] += 19
-            items.append((p,k,m,i in (200,203,204,317)))
-        x = 15+n*495
-        eye, up = [.12,.05,-1],[0,1,0]
-        p = draw.straight(items,eye,475,825,up=up)
-        im.paste(p,(x,150))
-        d.rounded_rectangle((x,145,x+470,983),19,outline=(120,200,165),width=4)
-        d.text((x+235,1036),str(degree)+'°',anchor='mm',fill=draw.DARK,font=draw.F(55))
-    for x,y,z in [(560,100,940),(940,1136,560)]:
-        d.line([(x,y),(z,y)],fill=draw.GREEN,width=10)
-        k = np.sign(z-x)
-        d.polygon([(z,y),(z-k*40,y-18),(z-k*40,y+18)],fill=draw.GREEN)
+def cam_turn(parts,ids):
+    """Before coupling, the face of the arm is clear. Look along its shaft."""
+    im=Image.new('RGB',(1390,526),'white')
+    d=ImageDraw.Draw(im)
+    world=np.linalg.inv(parts[192][2])
+    for n,degree in enumerate([0,90,180]):
+        angle=np.radians(degree)
+        c,s=np.cos(angle),np.sin(angle)
+        rotation=np.array([[c,-s,0,0],[s,c,0,0],[0,0,1,0],[0,0,0,1]])
+        items=[]
+        for i in ids:
+            p,k,m=parts[i]
+            m=world@m
+            if i in (199,200,201):
+                m=rotation@m
+            items.append((p,k,m,i in (200,203,204)))
+        x=6+n*470
+        eye,up=[.19,.40,-1],[0,1,0]
+        im.paste(draw.straight(items,eye,430,350,up=up),(x,64))
+        d.rounded_rectangle((x,62,x+430,417),18,outline=(120,200,165),width=4)
+        d.text((x+215,459),str(degree)+'°',anchor='mm',fill=draw.DARK,font=draw.F(42))
+    for x,y,z in [(215,29,1160),(1160,506,215)]:
+        d.line([(x,y),(z,y)],fill=draw.GREEN,width=8)
+        k=np.sign(z-x)
+        d.polygon([(z,y),(z-k*36,y-16),(z-k*36,y+16)],fill=draw.GREEN)
     return im
+
+
+def ready(parts,num):
+    """Empty carriage returning to the switch, with the same two limits as at indexing."""
+    out=Image.new('RGB',(1500,1370),'white')
+    d=ImageDraw.Draw(out)
+    d.text((36,22),str(num),font=draw.F(84),fill=draw.DARK)
+    fixed=pose(parts,range(33,192),highlight=[121])
+    feeder=[i for i in range(192,345) if i not in range(233,240)]
+    items=fixed+pose(parts,feeder,[-130,0,0],highlight=list(range(276,345)))
+    # This is a travel diagram. Omit the belt instead of showing a false phase.
+    eye=[0,-.25,1]
+    scale=1.49
+    cx,cy,_=draw.camera(eye)@[0,-148,0]
+    picture,_=draw.raster(items,eye,1480,800,(cx-740/scale,cy-400/scale,scale),2)
+    out.paste(Image.fromarray(picture),(10,119))
+    d.line([(534,269),(283,269)],fill=draw.GREEN,width=14)
+    d.polygon([(245,269),(299,244),(299,294)],fill=draw.GREEN)
+    inset=zero_check(parts,num)
+    for i,y in enumerate((120,690)):
+        tile=inset.crop((35,y,1465,y+480)).resize((719,241),Image.Resampling.LANCZOS)
+        out.paste(tile,(23+735*i,954))
+    d.text((375,1262),'233',anchor='mm',font=draw.F(50),fill=draw.GREEN)
+    d.text((1110,1262),'3 mm',anchor='mm',font=draw.F(50),fill='#c64812')
+    return out
+
+
+def held_sample(parts):
+    """Show the yellow piece across the entrance, then lift it out again."""
+    from treads import arrow
+    local=np.linalg.inv(parts[192][2])
+    ids=range(276,345)
+    items=[(p,c,local@m,False) for p,c,m,_ in pose(parts,ids)]
+    hand=np.eye(4)
+    hand[:3,3]=[120,90-101,170-200]
+    for i in range(25,29):
+        part,col,m=parts[i]
+        items.append((part,col,hand@m,True))
+    # The sample still clears the top of the guide. The arrow points out.
+    eye=[-.19,.53,-1]
+    up=[0.,1.,0.]
+    centre=np.array([0.,100.,163.])
+    x,y,_=draw.camera(eye,up)@centre
+    pix,_=draw.raster(items,eye,800,540,(x-125,y-84,3.2),2,up)
+    view=Image.fromarray(pix)
+    d=ImageDraw.Draw(view)
+    arrow(d,405,177,0,-138)
+    return view
 
 
 def compare_pin(parts):

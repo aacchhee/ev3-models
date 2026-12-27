@@ -478,10 +478,10 @@
     "optional": "",
     "designer": "LEGO Education",
     "credit": [
-      "Original design by LEGO Education. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0).",
-      "Originalmodell fra LEGO Education. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0).",
-      "Исходная модель LEGO Education. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0).",
-      "Originalentwurf von LEGO Education. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0)."
+      "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio adapted the order and wiring and added the calibration checks.",
+      "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio tilpasset rekkefølgen og kabelføringen og la til kalibreringskontrollene.",
+      "Исходная модель LEGO Education, © 2013 The LEGO Group. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Brick Studio изменила порядок сборки и прокладку кабелей и добавила проверки калибровки.",
+      "Originalentwurf von LEGO Education, © 2013 The LEGO Group. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat die Reihenfolge und die Kabelführung angepasst und die Kalibrierungsprüfungen ergänzt."
     ],
     "license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "boxed": true,
@@ -1261,19 +1261,23 @@
       "text": [
         [
           "Plug the 25 cm lead into 3.",
-          "Leave both leads connected, with 1 outside the grey frame."
+          "Feed the free end of 3 through the light grey frame from step 16.",
+          "Keep both leads plugged in with 1 outside the frame."
         ],
         [
           "Koble kabelen på 25 cm til 3.",
-          "La begge kablene stå i, med 1 utenfor den grå rammen."
+          "Tre den frie enden av 3 gjennom den lysegrå rammen fra trinn 16.",
+          "La begge kablene stå i, med 1 utenfor rammen."
         ],
         [
           "Подключите кабель 25 см к порту 3.",
-          "Оставьте оба кабеля подключёнными, а кабель 1 снаружи серой рамки."
+          "Проденьте свободный конец кабеля 3 через светло-серую раму из шага 16.",
+          "Оставьте оба кабеля подключёнными, кабель 1 снаружи рамы."
         ],
         [
           "Stecke das 25-cm-Kabel in 3.",
-          "Lass beide Kabel angeschlossen und Kabel 1 außen am grauen Rahmen."
+          "Fädle das freie Ende von 3 durch den hellgrauen Rahmen aus Schritt 16.",
+          "Lass beide Kabel eingesteckt und halte 1 außerhalb des Rahmens."
         ]
       ]
     },
@@ -1298,22 +1302,22 @@
       ],
       "text": [
         [
-          "Thread lead 3 through the grey frame and lower the EV3 buttons first.",
+          "Lower the EV3 along lead 3 with the buttons first.",
           "If plug 1, its latch or wire touches the frame, lift out and reroute.",
           "Hold the EV3 until both uprights are fitted."
         ],
         [
-          "Tre kabel 3 gjennom den grå rammen og senk EV3 med knappene nederst.",
+          "Senk EV3 langs kabel 3 med knappene først.",
           "Løft ut og legg om kabelen hvis plugg 1, låsen eller ledningen berører rammen.",
           "Hold EV3 til begge stolpene sitter."
         ],
         [
-          "Проденьте кабель 3 через серую рамку и опустите EV3 кнопками вниз по наклону.",
+          "Опускайте EV3 вдоль кабеля 3, начиная со стороны кнопок.",
           "Если штекер 1, защёлка или провод касаются рамки, поднимите EV3 и переложите кабель.",
           "Держите EV3 до установки обеих стоек."
         ],
         [
-          "Fädle Kabel 3 durch den grauen Rahmen und senke den EV3 mit den Tasten voraus ab.",
+          "Senke den EV3 mit den Tasten voran am Kabel 3 entlang ab.",
           "Berühren Stecker 1, Rastnase oder Kabel den Rahmen, hebe ihn an und verlege das Kabel neu.",
           "Halte den EV3 bis zur zweiten Stütze fest."
         ]
@@ -1657,22 +1661,22 @@
         [
           "Curve the 25 cm lead from 3 around the frame below the lens.",
           "Plug the free end into the colour sensor.",
-          "Leave the top clear."
+          "Keep the lens clear and lead 1 outside the brace."
         ],
         [
           "Legg kabelen på 25 cm fra 3 rundt rammen under linsen.",
           "Koble den frie enden til fargesensoren.",
-          "Hold toppen fri."
+          "Hold linsen fri og kabel 1 utenfor støtten."
         ],
         [
           "Проведите кабель 25 см от порта 3 вокруг рамы под линзой.",
           "Подключите свободный конец к датчику цвета.",
-          "Оставьте верх открытым."
+          "Оставьте линзу открытой, кабель 1 снаружи опоры."
         ],
         [
           "Lege das 25-cm-Kabel von 3 in einem Bogen um den Rahmen unter der Linse.",
           "Stecke das freie Ende in den Farbsensor.",
-          "Halte die Oberseite frei."
+          "Lass die Linse frei und führe Kabel 1 außen an der Stütze vorbei."
         ]
       ]
     },
@@ -4166,19 +4170,19 @@
       "text": [
         [
           "Connect the 35 cm lead from 1 to the touch sensor.",
-          "Loop it loosely outside the gears, clear of the frame and motor."
+          "Loop it loosely outside the gears, clear of the rear light grey frame from step 16 and the motor."
         ],
         [
           "Koble kabelen på 35 cm fra 1 til trykksensoren.",
-          "Legg en løs løkke utenfor tannhjulene, klar av rammen og motoren."
+          "Legg en løs løkke utenfor tannhjulene, klar av den bakre lysegrå rammen fra trinn 16 og motoren."
         ],
         [
           "Подключите кабель 35 см от порта 1 к датчику касания.",
-          "Проложите свободную петлю снаружи шестерён, не задевая раму и мотор."
+          "Проложите свободную петлю снаружи шестерён, не задевая заднюю светло-серую раму из шага 16 и мотор."
         ],
         [
           "Verbinde das 35-cm-Kabel von 1 mit dem Berührungssensor.",
-          "Lege eine lockere Schlaufe außerhalb der Zahnräder, mit Abstand zu Rahmen und Motor."
+          "Lege eine lockere Schlaufe außen um die Zahnräder, mit Abstand zum hinteren hellgrauen Rahmen aus Schritt 16 und zum Motor."
         ]
       ]
     },
@@ -4269,22 +4273,22 @@
       ],
       "text": [
         [
-          "Count holes 3 and 6 from the back of each foot.",
+          "Use holes 3 and 6 on each foot, counting from the EV3 end.",
           "Pass both axles through the long frame too.",
           "Close with the second strip."
         ],
         [
-          "Tell hull 3 og 6 bakfra på hver fot.",
+          "Bruk hull 3 og 6 på hver fot, telt fra EV3-enden.",
           "Før begge akslene gjennom den lange rammen også.",
           "Lukk med den andre listen."
         ],
         [
-          "Отсчитайте отверстия 3 и 6 от заднего края ножек.",
+          "Используйте отверстия 3 и 6 в каждой опоре, считая со стороны EV3.",
           "Проведите обе оси и через длинную рамку.",
           "Закрепите второй планкой."
         ],
         [
-          "Zähle von hinten Loch 3 und 6 an jedem Fuß.",
+          "Nimm Loch 3 und 6 an jedem Fuß, vom EV3 aus gezählt.",
           "Führe beide Achsen auch durch den langen Rahmen.",
           "Setze den zweiten Streifen auf."
         ]
@@ -4455,16 +4459,16 @@
       ],
       "text": [
         [
-          "Seat the black axle flush in the cross hole."
+          "Seat the axle in the cross hole flush with the outer face of the black arm."
         ],
         [
-          "Sett den svarte akselen kant i kant i krysshullet."
+          "Sett akselen i krysshullet i flukt med utsiden av den svarte armen."
         ],
         [
-          "Вставьте чёрную ось заподлицо в крестообразное отверстие."
+          "Вставьте ось в крестовое отверстие вровень с наружной стороной чёрного рычага."
         ],
         [
-          "Stecke die schwarze Achse bündig ins Kreuzloch."
+          "Stecke die Achse bündig mit der Außenseite des schwarzen Arms ins Kreuzloch."
         ]
       ]
     },
@@ -4553,16 +4557,24 @@
       ],
       "text": [
         [
-          "Insert the red axle into the block beside the grey bush."
+          "Insert the red axle into the block beside the grey bush.",
+          "Before connecting the motor, turn the black arm 180° towards the yellow bushes and back down.",
+          "If it sticks, stop and check the grey bush for play."
         ],
         [
-          "Sett den røde akselen i klossen ved den grå foringen."
+          "Sett den røde akselen i klossen ved den grå foringen.",
+          "Før du kobler til motoren, drei den svarte armen 180° mot de gule bøssingene og tilbake ned.",
+          "Hvis armen går tregt, stopp og sjekk at den grå bøssingen har litt klaring."
         ],
         [
-          "Вставьте красную ось в блок у серой втулки."
+          "Вставьте красную ось в блок у серой втулки.",
+          "До соединения с мотором поверните чёрный рычаг на 180° в сторону жёлтых втулок и верните вниз.",
+          "Если рычаг заедает, остановитесь и проверьте зазор у серой втулки."
         ],
         [
-          "Stecke die rote Achse neben der grauen Buchse in den Verbinder."
+          "Stecke die rote Achse neben der grauen Buchse in den Verbinder.",
+          "Drehe den schwarzen Arm vor dem Anbau des Motors um 180° zu den gelben Buchsen und wieder nach unten.",
+          "Klemmt der Arm, halte an und prüfe das Spiel der grauen Buchse."
         ]
       ]
     },
@@ -4581,20 +4593,24 @@
       ],
       "text": [
         [
-          "Fit the black shaft into the red sleeve.",
-          "Turn the free end below the motor."
+          "Align the black arm with its free end down.",
+          "Fit the black shaft into the red sleeve without twisting the arm.",
+          "If the crosses do not line up, pull the parts apart and realign them."
         ],
         [
-          "Sett den svarte akselen i den røde hylsen.",
-          "Drei den frie enden under motoren."
+          "Rett inn den svarte armen med den frie enden ned.",
+          "Sett den svarte akselen i den røde hylsen uten å vri armen.",
+          "Trekk delene fra hverandre og rett dem inn på nytt hvis kryssene ikke passer."
         ],
         [
-          "Вставьте чёрную ось в красную муфту.",
-          "Поверните свободный конец под мотор."
+          "Направьте свободный конец чёрного рычага вниз.",
+          "Вставьте чёрную ось в красную муфту, не поворачивая рычаг.",
+          "Если крестовины не совпадают, разъедините детали и выровняйте их."
         ],
         [
-          "Stecke die schwarze Achse in die rote Hülse.",
-          "Drehe das freie Ende unter den Motor."
+          "Richte das freie Ende des schwarzen Arms nach unten.",
+          "Schiebe die schwarze Achse in die rote Hülse, ohne den Arm zu verdrehen.",
+          "Passen die Kreuze nicht zusammen, ziehe die Teile auseinander und richte sie neu aus."
         ]
       ]
     },
@@ -5169,15 +5185,19 @@
       ],
       "text": [
         [
+          "Turn the loose cross shaft just enough to line up the cross hole.",
           "Slide the thin black link onto the shaft and snap the peg into the corner."
         ],
         [
+          "Drei den løse tverrakselen akkurat nok til at krysshullet passer.",
           "Tre det tynne svarte leddet på akselen og trykk tappen i hjørnet."
         ],
         [
+          "Слегка поверните свободную поперечную ось, чтобы совместить её с крестовым отверстием.",
           "Наденьте тонкое чёрное звено на ось и защёлкните выступ в уголке."
         ],
         [
+          "Drehe die lose Querachse nur so weit, bis das Kreuzloch passt.",
           "Schiebe die dünne schwarze Lasche auf die Achse und drücke den Zapfen in die Ecke."
         ]
       ],
@@ -7028,24 +7048,24 @@
       ],
       "text": [
         [
-          "Lower the slide between the light grey rails with the blue tip pointing downhill.",
-          "It rests loose above the black cam.",
-          "Keep this side up and hold the slide until both triangles are in place."
+          "Stop if the black arm does not point down as in step 123.",
+          "Rest the loose slide above the arm between the rails, blue tip downhill.",
+          "Have a helper hold it until step 203."
         ],
         [
-          "Senk skyveren mellom de lysegrå skinnene med den blå spissen nedover.",
-          "Den ligger løst over den svarte kammen.",
-          "Hold denne siden opp og støtt skyveren til begge trekantene er på."
+          "Stopp hvis den svarte armen ikke peker ned som i trinn 123.",
+          "Legg skyveren løst over armen mellom skinnene med den blå spissen nedover.",
+          "La en hjelper holde skyveren til trinn 203."
         ],
         [
-          "Опустите задвижку между светло-серыми направляющими синим концом вниз по склону.",
-          "Она свободно лежит над чёрным кулачком.",
-          "Не переворачивайте лоток и придерживайте задвижку до установки обоих треугольников."
+          "Остановитесь, если чёрный рычаг не направлен вниз, как в шаге 123.",
+          "Уложите ползун свободно над рычагом между направляющими синим концом вниз по склону.",
+          "Попросите помощника придерживать ползун до шага 203."
         ],
         [
-          "Setze den Schieber mit der blauen Spitze hangabwärts zwischen die hellgrauen Schienen.",
-          "Er liegt lose über dem schwarzen Nocken.",
-          "Lass diese Seite oben und halte den Schieber fest, bis beide Dreiecke sitzen."
+          "Halte an, falls der schwarze Arm nicht wie in Schritt 123 nach unten zeigt.",
+          "Lege den Schieber lose über den Arm zwischen die Schienen, die blaue Spitze bergab.",
+          "Lass den Schieber bis Schritt 203 festhalten."
         ]
       ]
     },
@@ -7066,16 +7086,20 @@
       ],
       "text": [
         [
-          "Push both blue cross ends into the corners of one thin triangle."
+          "Push both blue cross ends into the corners of one thin triangle.",
+          "This single triangle goes at the outlet."
         ],
         [
-          "Trykk begge blå kryssender inn i hjørnene på én tynn trekant."
+          "Trykk begge blå kryssender inn i hjørnene på én tynn trekant.",
+          "Denne ene trekanten skal sitte ved utløpet."
         ],
         [
-          "Вставьте синие крестовые концы в углы одного тонкого треугольника."
+          "Вставьте синие крестовые концы в углы одного тонкого треугольника.",
+          "Этот одиночный треугольник ставится у выхода."
         ],
         [
-          "Drücke beide blauen Kreuzenden in die Ecken eines dünnen Dreiecks."
+          "Drücke beide blauen Kreuzenden in die Ecken eines dünnen Dreiecks.",
+          "Dieses einzelne Dreieck gehört an den Auslass."
         ]
       ]
     },
@@ -7095,20 +7119,20 @@
       ],
       "text": [
         [
-          "Fit the triangle to the red ends.",
-          "Let the slide move freely."
+          "Press the single triangle onto the red ends with the tip downhill.",
+          "Keep holding the slide loosely while you build the stacked pair."
         ],
         [
-          "Sett trekanten på de røde endene.",
-          "La skyveren gå fritt."
+          "Trykk den ene trekanten på de røde endene med spissen nedover.",
+          "Hold fortsatt skyveren løst mens dere bygger det doble trekantstykket."
         ],
         [
-          "Закрепите треугольник на красных концах.",
-          "Проверьте свободный ход задвижки."
+          "Прижмите одиночный треугольник к красным концам вершиной вниз по склону.",
+          "Придерживайте ползун, пока собираете пару треугольников."
         ],
         [
-          "Setze das Dreieck auf die roten Enden.",
-          "Der Schieber muss frei bleiben."
+          "Drücke das einzelne Dreieck mit der Spitze bergab auf die roten Enden.",
+          "Haltet den Schieber weiter locker fest, während ihr das Dreieckspaar aufeinandersteckt."
         ]
       ]
     },
@@ -7133,16 +7157,20 @@
       ],
       "text": [
         [
-          "Stack two triangles and fit the blue cross ends through both."
+          "Stack two triangles and fit the blue cross ends through both.",
+          "Point both tips uphill, away from the outlet."
         ],
         [
-          "Legg to trekanter oppå hverandre og før de blå kryssendene gjennom begge."
+          "Legg to trekanter oppå hverandre og før de blå kryssendene gjennom begge.",
+          "Vend begge spissene oppover, bort fra utløpet."
         ],
         [
-          "Совместите два треугольника и вставьте синие крестовые концы через оба."
+          "Совместите два треугольника и вставьте синие крестовые концы через оба.",
+          "Направьте обе вершины вверх по склону, от выхода."
         ],
         [
-          "Lege zwei Dreiecke aufeinander und stecke die blauen Kreuzenden durch beide."
+          "Lege zwei Dreiecke aufeinander und stecke die blauen Kreuzenden durch beide.",
+          "Richte beide Spitzen bergauf, vom Auslass weg."
         ]
       ]
     },
@@ -7153,7 +7181,7 @@
       "only": [192, 193, 194, 195, 196, 197, 198, 201, 200, 199, 202, 203, 204, 205, 207, 206, 208, 209, 215, 210, 212, 211, 213, 214, 216, 217, 230, 219, 226, 231, 232, 221, 220, 228, 227, 223, 224, 218, 225, 222, 229, 233, 234, 235, 236, 237, 238, 239, 241, 242, 240, 246, 247, 245, 243, 244, 248, 249, 250, 251, 252, 253, 254, 255, 257, 256, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 272, 273, 274, 275, 268, 270, 269, 271, 276, 277, 278, 281, 282, 283, 287, 290, 280, 288, 285, 284, 279, 291, 289, 286, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 310, 311, 312, 314, 316, 313, 317, 315, 309, 318, 321, 328],
       "join": [319, 320, 322, 329],
       "whole": true,
-      "draw": [292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 319, 320, 322, 329],
+      "draw": [292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 319, 320, 322, 329, 318, 321, 328],
       "pull": [
         [
           [319, 320, 322, 329],
@@ -7162,20 +7190,24 @@
       ],
       "text": [
         [
-          "Fit the pair across the rails with the tip uphill.",
-          "Check the slide stays above the cam and drops under its own weight."
+          "Count from the outlet end of each light grey rail.",
+          "Fit the two stacked triangles into hole 4 on each rail, tips uphill.",
+          "Let go of the slide and check it drops freely above the cam."
         ],
         [
-          "Fest paret på tvers av skinnene med spissen oppover.",
-          "Se at skyveren holder seg over kammen og faller av seg selv."
+          "Tell fra utløpsenden av hver lysegrå skinne.",
+          "Sett de to trekantene oppå hverandre i hull 4 på hver skinne, med spissene oppover.",
+          "Slipp skyveren og sjekk at den faller fritt ned over kammen."
         ],
         [
-          "Закрепите пару поперёк направляющих вершиной вверх по склону.",
-          "Убедитесь, что задвижка остаётся над кулачком и опускается под собственным весом."
+          "Считайте от выходного конца каждой светло-серой направляющей.",
+          "Вставьте пару сложенных треугольников в отверстие 4 каждой направляющей вершинами вверх по склону.",
+          "Отпустите ползун и убедитесь, что он свободно опускается над кулачком."
         ],
         [
-          "Drücke das Paar mit der Spitze bergauf quer auf die Schienen.",
-          "Prüfe, ob der Schieber über dem Nocken bleibt und von selbst absinkt."
+          "Zähle an jeder hellgrauen Schiene vom Auslass aus.",
+          "Drücke die beiden gestapelten Dreiecke mit den Spitzen bergauf in Loch 4 jeder Schiene.",
+          "Lasst den Schieber los und prüft, ob er frei über dem Nocken absinkt."
         ]
       ]
     },
@@ -7835,11 +7867,7 @@
       ],
       "arrows": [
         [
-          [-428, 64, 0],
-          [-342, 64, 0]
-        ],
-        [
-          [142, 64, 0],
+          [152, 64, 0],
           [265, 64, 0]
         ]
       ],
@@ -7847,22 +7875,22 @@
         [
           "From the end without a switch, feed the clips first under all four wheels and above both cross axles.",
           "Lift onto the teeth and roll 5 links around the switch wheel by hand.",
-          "Leave 20 links below and the clips facing the feeder bar."
+          "Leave 20 links below and the clips free at the top."
         ],
         [
           "Før klipsene først inn fra enden uten bryter, under alle fire hjul og over begge tverrakslene.",
           "Løft remsen til tennene og rull 5 ledd rundt bryterhjulet for hånd.",
-          "La 20 ledd ligge under og klipsene vende mot stangen på materen."
+          "La 20 ledd ligge under og klipsene være frie øverst."
         ],
         [
           "Со стороны без датчика введите ленту зажимами вперёд под все четыре колеса и над обеими поперечными осями.",
           "Прижмите ленту к зубьям и вручную обведите 5 звеньев вокруг колеса у датчика.",
-          "Оставьте 20 звеньев снизу, зажимами к стержню податчика."
+          "Оставьте 20 звеньев снизу, а зажимы свободными наверху."
         ],
         [
           "Schiebe die Clips vom Ende ohne Taster unter allen vier Rädern und über beiden Querachsen voran.",
           "Hebe den Streifen auf die Zähne und drehe 5 Glieder von Hand um das Tasterrad.",
-          "Lass 20 Glieder unten und die Clips zum Steg der Zuführung zeigen."
+          "Lass 20 Glieder unten und die Clips oben frei."
         ]
       ]
     },
@@ -7889,22 +7917,22 @@
         [
           "Have a helper hold the feeder upright with the outlet facing you.",
           "Support the belt as your helper lowers link 2 from the right onto the inner wheel nearest the switch.",
-          "Keep supporting both until the loop is closed."
+          "Keep the feeder upright and support both free ends until step 229."
         ],
         [
           "Be en hjelper holde materen oppreist med utløpet mot deg.",
           "Støtt beltet mens hjelperen senker ledd 2 fra høyre ned på det indre hjulet nærmest bryteren.",
-          "Støtt begge til beltet er lukket."
+          "Hold materen oppreist og støtt begge frie ender til trinn 229."
         ],
         [
           "Попросите помощника держать податчик вертикально, выходом к вам.",
           "Придерживайте ленту, пока помощник опускает звено 2 справа на внутреннее колесо со стороны датчика.",
-          "Придерживайте обе части до замыкания ленты."
+          "Удерживайте податчик вертикально и поддерживайте оба свободных конца до шага 229."
         ],
         [
           "Lass die Zuführung aufrecht mit dem Auslass zu dir halten.",
           "Stütze das Band, während dein Helfer Glied 2 von rechts auf das innere Rad näher am Taster senkt.",
-          "Stützt beide Teile, bis das Band geschlossen ist."
+          "Haltet die Zuführung aufrecht und stützt beide freien Enden bis Schritt 229."
         ]
       ]
     },
@@ -7931,19 +7959,23 @@
       ],
       "text": [
         [
-          "With raised holes up, snap the new link between the circled clips and bar at the switch wheel.",
+          "Support the clips at the switch and the free bar on the feeder.",
+          "Snap the new link between them with its raised holes up.",
           "Count 33 links including the first seven."
         ],
         [
-          "Med de opphøyde hullene opp klikker du det nye leddet mellom de markerte klipsene og stangen ved bryterhjulet.",
+          "Støtt klipsene ved bryteren og den frie stangen på materen.",
+          "Klikk det nye leddet mellom dem med de opphøyde hullene opp.",
           "Tell 33 ledd med de første sju."
         ],
         [
-          "Защёлкните новое звено выступами вверх между отмеченными зажимами и стержнем у колеса возле датчика.",
+          "Придерживайте зажимы у датчика и свободный стержень податчика.",
+          "Защёлкните новое звено между ними выступающими отверстиями вверх.",
           "Насчитайте 33 звена вместе с первыми семью."
         ],
         [
-          "Klipse das neue Glied mit den erhöhten Löchern oben zwischen die markierten Clips und den Steg am Tasterrad.",
+          "Stützt die Clips am Taster und den freien Steg der Zuführung.",
+          "Klipse das neue Glied mit den erhöhten Löchern oben dazwischen.",
           "Zähle 33 Glieder einschließlich der ersten sieben."
         ]
       ]
@@ -8140,34 +8172,34 @@
       ],
       "arrows": [
         [
-          [-292, -120, 0],
+          [-292, -103, 0],
           [-292, -46, 0]
         ],
         [
-          [-322, -120, 0],
+          [-322, -103, 0],
           [-322, -46, 0]
         ]
       ],
       "text": [
         [
-          "Hold both ends a little above the teeth for slack.",
-          "Snap in the last link and lower the loop.",
-          "Count 50 links."
+          "Keep the feeder upright while your helper lines up the ends at the teeth.",
+          "Snap in the last link without stretching the belt.",
+          "Let go only when all 50 links are seated."
         ],
         [
-          "Hold begge ender litt over tennene for å få slakk.",
-          "Klikk inn det siste leddet og senk løkken.",
-          "Tell 50 ledd."
+          "Hold materen oppreist mens hjelperen retter inn endene ved tennene.",
+          "Klikk på det siste leddet uten å strekke beltet.",
+          "Slipp først når alle 50 ledd sitter på plass."
         ],
         [
-          "Для ослабления ленты слегка приподнимите оба конца над зубьями.",
-          "Защёлкните последнее звено и опустите петлю.",
-          "Насчитайте 50 звеньев."
+          "Держите податчик вертикально, пока помощник выравнивает концы ленты у зубьев.",
+          "Защёлкните последнее звено, не растягивая ленту.",
+          "Отпустите податчик, только когда все 50 звеньев встанут на место."
         ],
         [
-          "Hebe beide Enden für etwas Spiel knapp über die Zähne.",
-          "Klipse das letzte Glied ein und senke die Schlaufe.",
-          "Zähle 50 Glieder."
+          "Halte die Zuführung aufrecht, während dein Helfer die Enden an den Zähnen ausrichtet.",
+          "Klipse das letzte Glied ein, ohne das Band zu dehnen.",
+          "Lasst erst los, wenn alle 50 Glieder sitzen."
         ]
       ]
     },
@@ -8255,22 +8287,22 @@
       "text": [
         [
           "Check all four cables.",
-          "Move the empty chute just a little by hand.",
+          "With power off, roll the empty chute one link towards the end without a switch and back.",
           "Stop if a plug pulls, the belt rubs or the chute rocks."
         ],
         [
           "Kontroller alle fire kabler.",
-          "Flytt den tomme rennen bare litt for hånd.",
+          "Med strømmen av, rull den tomme rennen ett ledd mot enden uten bryter og tilbake.",
           "Stopp hvis en kabel strammer, beltet gnisser eller rennen vipper."
         ],
         [
           "Проверьте четыре кабеля.",
-          "Слегка сдвиньте пустой лоток рукой.",
+          "При выключенном питании вручную сдвиньте пустой лоток на одно звено к концу без датчика и обратно.",
           "Остановитесь, если кабель натянулся, лента трётся или лоток качается."
         ],
         [
           "Prüfe alle vier Kabel.",
-          "Bewege die leere Rutsche nur ein kleines Stück von Hand.",
+          "Rolle die leere Rutsche bei ausgeschaltetem Strom um ein Glied zum Ende ohne Taster und zurück.",
           "Halte bei Zug am Stecker, Reiben des Bands oder Kippeln der Rutsche an."
         ]
       ]
@@ -8284,22 +8316,22 @@
         [
           "Power off, roll by hand towards the switch until it clicks.",
           "Stop at a 3 mm horizontal gap from wheel axis to link 6’s switch-side hinge even without a click.",
-          "Without a click, check switch, bumper and link positions before retrying."
+          "Without a click, check the switch, bumper, link positions and clearance before retrying."
         ],
         [
           "Slå av og rull for hånd mot bryteren til den klikker.",
           "Stopp uansett ved 3 mm vannrett avstand fra hjulaksen til hengselet på ledd 6 nærmest bryteren.",
-          "Uten klikk må du sjekke bryteren, støtfangeren og leddene før nytt forsøk."
+          "Uten klikk må du sjekke bryteren, støtfangeren, leddenes plassering og klaringen før nytt forsøk."
         ],
         [
           "Отключите питание и катите вручную к кнопке до щелчка.",
           "Обязательно остановитесь при зазоре 3 мм по горизонтали от оси колеса до ближнего к кнопке шарнира звена 6.",
-          "Без щелчка проверьте кнопку, упор и звенья и повторите проверку."
+          "Без щелчка проверьте кнопку, упор, положение звеньев и зазор перед новой попыткой."
         ],
         [
           "Schalte aus und rolle von Hand bis zum Klicken des Tasters.",
           "Stoppe spätestens bei 3 mm waagerechtem Abstand zwischen Radachse und tasterseitigem Gelenk von Glied 6.",
-          "Ohne Klicken erst Taster, Anschlag und Glieder prüfen und erneut versuchen."
+          "Bleibt das Klicken aus, prüfe vor dem nächsten Versuch Taster, Anschlag, Gliederstellung und Spiel."
         ]
       ]
     },
@@ -8322,7 +8354,7 @@
         [
           "Продолжайте только после щелчка и отметьте центр выхода в этом положении.",
           "Поставьте чашки диаметром 40 мм на 68 мм перед осевой линией ленты, между центрами 48 мм.",
-          "Отмерьте от отметки в сторону от кнопки 6, 54, 102 и 150 мм."
+          "Отмерьте от отметки в сторону от кнопки для синей чашки 6 мм, зелёной 54, жёлтой 102, красной 150."
         ],
         [
           "Erst nach dem Klicken die Mitte des Auslasses markieren.",
@@ -8394,52 +8426,52 @@
       "draw": [25, 26, 27, 28, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344],
       "text": [
         [
-          "Turn off the EV3 and move the empty feeder by hand above the yellow cup.",
-          "Lay the sample flat between the light grey rails.",
-          "Let it reach the gate and withdraw your hands."
+          "Switch off and check the chute is empty.",
+          "Hold the yellow sample flat across the upper entrance with the solid face up.",
+          "Keep hold of it and lift it away before it slides."
         ],
         [
-          "Slå av EV3 og flytt den tomme materen for hånd over den gule koppen.",
-          "Legg prøven flatt mellom de lysegrå skinnene.",
-          "La den nå porten og trekk hendene unna."
+          "Slå av og sjekk at rennen er tom.",
+          "Hold den gule prøven flatt på tvers ved øvre åpning med den glatte siden opp.",
+          "Hold fast i prøven og løft den ut før den glir."
         ],
         [
-          "Выключите EV3 и вручную переместите пустой податчик над жёлтой чашкой.",
-          "Положите образец плашмя между светло-серыми направляющими.",
-          "Дождитесь, пока образец дойдёт до заслонки, и уберите руки."
+          "Выключите питание и убедитесь, что лоток пуст.",
+          "Держите жёлтый образец поперёк верхнего входа плоской сплошной стороной вверх.",
+          "Не отпускайте образец и уберите его, прежде чем он соскользнёт."
         ],
         [
-          "Schalte den EV3 aus und schiebe die leere Zuführung von Hand über die gelbe Schale.",
-          "Lege die Probe flach zwischen die hellgrauen Schienen.",
-          "Lass die Probe bis zum Schieber gleiten und ziehe die Hände zurück."
+          "Schalte aus und prüfe, ob die Rutsche leer ist.",
+          "Halte die gelbe Probe flach quer an den oberen Eingang, mit der geschlossenen Seite nach oben.",
+          "Halte die Probe fest und nimm sie weg, bevor sie rutscht."
         ]
       ]
     },
     {
       "id": "release",
       "refs": [],
-      "eye": [0.11, 0.36, 1],
-      "draw": [192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317],
+      "eye": [0, -0.25, 1],
+      "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
       "text": [
         [
-          "Power off, reach from below and turn the black arm up 180° past the yellow bushes.",
-          "Reverse 180° and check that the sample fell and the gate dropped.",
-          "Stop if blocked or hard to reach."
+          "Keep power off and leave the chute empty.",
+          "Before any lesson, repeat step 235 by hand and finish at the first click.",
+          "If there is no click before the 3 mm limit, stop and recheck step 233."
         ],
         [
-          "Med strømmen av, grip nedenfra og vri den svarte armen 180° opp forbi de gule bøssingene.",
-          "Vri 180° tilbake og se at prøven falt ut og porten sank.",
-          "Stopp ved motstand eller dårlig tilgang."
+          "La strømmen være av og rennen være tom.",
+          "Før en øvelse må du gjenta trinn 235 for hånd og avslutte ved første klikk.",
+          "Stopp og sjekk trinn 233 på nytt hvis du ikke hører et klikk før grensen på 3 mm."
         ],
         [
-          "При выключенном питании подойдите снизу и поверните чёрный рычаг на 180° вверх мимо жёлтых втулок.",
-          "Поверните обратно на 180° и проверьте, что образец выпал, а заслонка опустилась.",
-          "При сопротивлении или затруднённом доступе остановитесь."
+          "Оставьте питание выключенным, а лоток пустым.",
+          "Перед занятием повторите шаг 235 вручную и остановитесь при первом щелчке.",
+          "Если до предела 3 мм нет щелчка, остановитесь и вернитесь к шагу 233."
         ],
         [
-          "Greife bei abgeschaltetem Strom von unten an den schwarzen Arm und drehe ihn 180° an den gelben Buchsen vorbei.",
-          "Drehe 180° zurück und prüfe den Auswurf und das Absinken des Schiebers.",
-          "Stoppe bei Widerstand oder schlechtem Zugang."
+          "Lass den Strom aus und die Rutsche leer.",
+          "Wiederhole vor jeder Übung Schritt 235 von Hand und stoppe beim ersten Klick.",
+          "Bleibt der Klick vor der Grenze von 3 mm aus, stoppe und prüfe Schritt 233 erneut."
         ]
       ]
     }

@@ -3,7 +3,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 import draw
-from details import cut, pose, place
+from details import cut, pose, place, cam_turn, held_sample
 import wiring
 
 # These pictures show a small area of the partly built feeder.
@@ -99,12 +99,14 @@ def loop(parts,plan,dx):
     return draw.straight(items,[0,-.43,-1],690,448)
 
 
-def side(parts):
+def side(parts,ids):
     """Slice down the centre of the rails, past one side of the sliding gate."""
     eye = np.array([1.,0.,0.])
     centre = parts[192][2][:3,3]+[0,40,80]
     items=[]
     for i in (192,195,196,197,198,199,200,201,202,203,204,*range(308,322),328):
+        if i not in ids:
+            continue
         p,c,m=parts[i]
         tri,colour=draw.coloured(p+'.dat')
         clipped=cut(tri@m[:3,:3].T+m[:3,3],colour,centre+[4,0,0],eye)
@@ -191,6 +193,59 @@ def gear_pair(parts):
     return out
 
 
+def through_frame(parts,plan):
+    """Lead 3 follows the tilted EV3 socket axis through the frame from step 16."""
+    from treads import panel,arrow
+    frame=pose(parts,[44],highlight=[44])
+    spec=plan['routes']['three']
+    lead=wiring.route(spec)-125*wiring.AXIS
+    cable=draw.tube('input-three',lead)
+    items=frame+[(cable,spec['colour'],np.eye(4),True)]
+    view,point=panel(items,[.8,-.5,1],[0,33,-100],3.25,780,536)
+    x,y=point(lead[-1])
+    delta=np.array(point(lead[-1]+38*wiring.AXIS))-[x,y]
+    d=ImageDraw.Draw(view)
+    arrow(d,x+.2*delta[0],y+.2*delta[1],*delta)
+    d.text((683,405),'16',anchor='mm',font=draw.F(54),fill=draw.DARK)
+    return view
+
+
+def retainers(parts,ids,show_holes):
+    """Keep the loose slide and only the installed triangles in the frame."""
+    from treads import panel,ring
+    base=np.linalg.inv(parts[192][2])
+    keep=set(ids)&set(range(292,330))
+    items=[]
+    for i in sorted(keep):
+        p,c,m=parts[i]
+        items.append((p,c,base@m,i>=308 or i in (298,306)))
+    if not show_holes:
+        return draw.straight(items,[-.55,.87,-.72],734,451,up=[0,0,1])
+    # Count along each grey rail from its end at the single triangle.
+    # The extra socket in the red elbow is one pitch beyond the rail.
+    eye=[-.0001,1,0]
+    up=[0.,0.,1.]
+    scale=3.65
+    origin=[0,62,-74]
+    x,y,_=draw.camera(eye,up)@origin
+    box=(x-418/scale,y-387/scale,scale)
+    pix,_=draw.raster(items,eye,836,774,box,2,up)
+    view=Image.fromarray(pix)
+    ink=ImageDraw.Draw(view)
+    for side in (-1,1):
+        for j in range(4):
+            xyz=[side*40,70,-110+20*j]
+            x,y,_=draw.camera(eye,up)@xyz
+            x,y=(x-box[0])*scale,(y-box[1])*scale
+            sign=1 if x>418 else -1
+            if j==3:
+                ring(ink,(x,y),34,draw.GREEN)
+            ink.line((x+sign*40,y,x+sign*95,y),fill=draw.DARK,width=4)
+            ink.text((x+sign*129,y),str(j+1),anchor='mm',font=draw.F(50),
+                     fill=draw.GREEN if j==3 else draw.DARK)
+    return view
+
+
 def additions(image,parts,frames,num,plan):
     if not num:
         return image
@@ -204,8 +259,16 @@ def additions(image,parts,frames,num,plan):
         pics.append(treads.mounted(parts,key=='lay-feeder'))
     if key=='right-wrap':
         pics.append(treads.approach(parts))
-    if key in ('belt','thread'):
-        pics.append(treads.bridge(parts,key=='belt'))
+    if key=='belt':
+        pics.append(treads.bridge(parts,True))
+    if key=='thread':
+        pics.append(treads.underpass(parts))
+    if key=='socket-three':
+        pics.append(through_frame(parts,plan))
+    if key=='stop-seat':
+        pics.append(cam_turn(parts,frames[num-1].assembled))
+    if key=='load':
+        pics.append(held_sample(parts))
     choices={47:(45,True),52:(50,True),58:(56,True),116:(112,False),125:(124,True),
              131:(129,False),175:(173,False),279:(284,True),317:(316,True),
              333:(332,False),336:(335,True),341:(340,True)}
@@ -235,7 +298,12 @@ def additions(image,parts,frames,num,plan):
         pics.append(counted_strip(parts,key))
     if key=='stroke':
         pics.append(targets())
-    if key in CONTEXT:
+    if key in ('triangles','top-triangles'):
+        pics.append(retainers(parts,frames[num-2].assembled,False))
+    elif key=='top-triangles-seat':
+        before = frames[num-3].assembled
+        pics.append(retainers(parts,before,True))
+    if key in CONTEXT and key!='top-triangles-seat':
         pics.append(context(parts,frames,num))
     if key in ('hinges','seat-hinges'):
         pics.append(alignment(parts))
@@ -254,8 +322,7 @@ def additions(image,parts,frames,num,plan):
         if key=='slider':
             pics.append(detail(parts,list(range(192,205))+list(range(283,318)),[.36,-.95,1],
                                [170,-140,76],660,2.3,range(308,318)))
-        else:
-            pics.append(side(parts))
+        pics.append(side(parts,frames[num-1].assembled))
     if key in ('feeder-wire','loom','stroke'):
         strip=Image.new('RGB',(1400,448),'white')
         for x,dx in [(0,45),(710,-336)]:

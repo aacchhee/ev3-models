@@ -85,7 +85,7 @@ def render(directory, plan, rows, frames, chosen, cover):
         elif key in ('stroke','return'):
             details.bins(parts, number, key=='return').save(file)
         elif key == 'release':
-            details.cam_turn(parts, number).save(file)
+            details.ready(parts, number).save(file)
         elif key in ('scan','load'):
             left = [parts[i] for i in spec['draw'] if i not in range(25,29)]
             details.sample(file, parts, number, spec, left)
@@ -136,6 +136,10 @@ def render(directory, plan, rows, frames, chosen, cover):
             old = [parts[i] for i in f.before]
             groups = [([parts[i] for i in ids], offset) for ids, offset in f.pull]
             ids = list(f.before)+[i for group,_ in f.pull for i in group]
+            # Keep the captive red slide visible behind the grey triangles.
+            # All other previous pieces keep the normal faded shading.
+            if key in ('triangles-seat','top-triangles-seat'):
+                draw.raster.tint = {parts[i][2].tobytes() for i in [298,306,*range(308,318)]}
             default = draw.marks
             pull, joints = draw._p.pull, draw._p.joints
             if key in fitting.ARROWS:
@@ -157,6 +161,7 @@ def render(directory, plan, rows, frames, chosen, cover):
             try:
                 picture(Path(tmp) / f'{n}.png', n, old, groups, spec)
             finally:
+                draw.raster.tint = set()
                 draw.marks = default
                 draw._p.pull, draw._p.joints = pull, joints
                 parts.update(saved)
@@ -178,7 +183,7 @@ def manual(plan, data):
         '| D | Large motor for the belt | 50 cm |',
         '| 1 | Touch sensor at the switch end | 35 cm |',
         '| 3 | Colour sensor beside the screen | 25 cm |', '',
-        'Keep the feed gate empty until the final check. The cup positions, motor directions, '
+        'Keep the feed gate empty during the hand checks. The cup positions, motor directions, '
         'cam travel and switch click need a trial on the physical model. Index the belt by hand.', '',
     ]
     for n,(spec,row) in enumerate(zip(plan['steps'],data['steps'],strict=True),1):

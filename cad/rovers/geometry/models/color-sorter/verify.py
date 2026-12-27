@@ -283,6 +283,8 @@ def review(report, index):
     parts,plan,frames = motion.poses()
     motion.insertion(parts,frames)
     motion.drive(parts)
+    motion.exposed(parts,frames)
+    motion.presentation(parts)
     motion.feed(parts)
     motion.guards(parts,frames)
     motion.cables(parts,plan)

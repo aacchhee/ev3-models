@@ -38,6 +38,19 @@ def install():
         raster.new = np.empty((H, W), bool)
         arrays = [triangles, ids, previous, rgb, light, image, mask, raster.z, raster.new]
         render(W, H, ss, len(ids), *box, *[a.ctypes.data for a in arrays])
+        if raster.tint:
+            # Retain the same depth test and keep all old parts below arrows.
+            # Only the colour of the slide and red receivers is brought back.
+            accent = previous.copy()
+            for i, (_,_,m,_) in enumerate(items):
+                if m.tobytes() in raster.tint:
+                    accent[i] = 0
+            if not np.array_equal(accent,previous):
+                tinted = np.empty_like(image)
+                layers=[triangles,ids,accent,rgb,light,tinted,mask,raster.z,raster.new.copy()]
+                render(W,H,ss,len(ids),*box,*[a.ctypes.data for a in layers])
+                image = ((image.astype(np.uint16)*3 + tinted.astype(np.uint16)*2)//5).astype(np.uint8)
         return image, mask
 
+    raster.tint = set()
     draw.raster = raster

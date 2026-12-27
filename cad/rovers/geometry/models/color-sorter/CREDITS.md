@@ -1,6 +1,6 @@
 # Color Sorter
 
-Original design by LEGO Education. [LEGO Education EV3 Core Set 45544, Color Sorter, 115 pages](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us). The original manual and its illustrations belong to the LEGO Group.
+Original design by LEGO Education, © 2013 The LEGO Group. [LEGO Education EV3 Core Set 45544, Color Sorter, 115 pages](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us). The original manual and its illustrations belong to the LEGO Group.
 
 Redrawn by Brick Studio, with parts from [LDraw.org](https://www.ldraw.org/) under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [individual authors and licences](../../../../../ldraw/AUTHORS.md).
 
@@ -39,9 +39,15 @@ Step 219 uses four five-link strips and step 225 uses three four-link strips. Ea
 
 The trial in steps 233–235 stops at the first click. Stop even if the switch is silent once the horizontal distance from the wheel axis to the switch-side hinge of mounting link 6 reaches 3 mm. If the switch stays silent at that limit, end the trial. Keep power off and recheck the bumper, switch, tread positions and clearance before trying again. Continue only after a click. The grey mounting peg of link 6 is 6.8 mm farther from the switch than that hinge. The distance diagrams omit the belt so that the fixed links at the assembly position cannot be mistaken for the moving anchors. Mark the click position and use a ruler for hand trials. The angles refer to intended D motor travel.
 
+## Unpowered gate check
+
+Try the unloaded half-turn at step 122 with the black arm exposed and the shaft separate from the motor. Follow the round end towards the yellow bushes and reverse back down. The check samples the approach from the open face every 0.4 mm from 20 mm away and the turn every degree. A 6 mm radius sphere touching the rim clears neighbouring parts by at least 5.3 mm in those poses. Stop if the shaft binds. Check the grey bush and leave enough play before fitting the motor.
+
+With the slide and side walls in place, clearance near the raised arm is only about 4 mm. Keep fingers out of the chute. Do not try to turn the connected cam by hand. The drawing at step 237 shows the orientation of a sample held over the entrance. Lift it out again. The check samples a centred approach to the rails, which leave just 0.8 mm on each side. These estimates cannot establish grip, friction, gate lift under load or a safe landing. Return the empty carriage to the first click by hand before starting a lesson.
+
 ## Cable clearance
 
-The drawing uses 0.4 mm per LDraw unit. The input 1 socket opens beside the white 5 × 7 frame. The side detail in step 22 shows the housing in pale blue, an offset latch in orange and the strain relief in dark blue. These are clearance estimates for an exposed rectangular plug 9.6 mm wide, 8 mm high and 5.2 mm long. The latch projects 2 mm above it. The actual dimensions and bend limits need checking on the classroom lead.
+The drawing uses 0.4 mm per LDraw unit. The input 1 socket opens beside the light grey 5 × 7 frame from step 16. The side detail in step 22 shows the housing in pale blue, an offset latch in orange and the strain relief in dark blue. These are clearance estimates for an exposed rectangular plug 9.6 mm wide, 8 mm high and 5.2 mm long. The latch projects 2 mm above it. The actual dimensions and bend limits need checking on the classroom lead.
 
 Keep both leads supported and feed the free end of cable 3 through the opening first. The EV3 then slides along the same axis. The check samples the exposed shell, latch, strain relief and wire bend throughout that motion in 0.4 mm increments. In this model the closest gaps are 0.88 mm at the rectangular plug assembly and 0.54 mm at the bend. The test also checks the straight lead through the opening and its turn towards the colour sensor. Turning the frame over with the plugs and leads supported together preserves these relative clearances. Stop and lift the EV3 out if a wire or latch touches the frame. Never squeeze a plug or kink a cable to make it fit.
 

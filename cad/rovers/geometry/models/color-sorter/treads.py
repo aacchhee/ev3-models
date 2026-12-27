@@ -152,3 +152,23 @@ def joined(parts, lower):
         d.line([(x-w,314),(x-w,330),(x+w,330),(x+w,314)],fill=draw.GREEN,width=5)
         d.text((x,355),str(chunk),font=draw.F(42),fill=draw.DARK,anchor='mm')
     return view
+
+
+def underpass(parts):
+    """Sight along both tie axles while the strip is still below the teeth."""
+    from fitting import around
+    ties = [190,191]
+    items = pose(parts,ties,highlight=ties)
+    for i in range(376,380):
+        m=around(i,0)
+        m[1,3]+=16
+        items.append((*parts[i][:2],m,True))
+    # The two black axle ends are distinct from this direction.
+    view,point=panel(items,[1,0,0],[0,93,-6],4.9,860,386)
+    d=ImageDraw.Draw(view)
+    for i in ties:
+        x,y=point(parts[i][2][:3,3])
+        ring(d,(x,y),48,ORANGE)
+    x,y=point([0,78,-10])
+    arrow(d,x,y+107,0,-100)
+    return view

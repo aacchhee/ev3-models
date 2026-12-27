@@ -174,6 +174,58 @@ def drive(parts):
     print('Hopper stroke sampled against the frame every 2.4 mm and at the hand limit')
 
 
+def exposed(parts,frames):
+    """Check front access to the loose cam at step 122, before motor coupling."""
+    from open3d.t.geometry import RaycastingScene
+    turn = next(f for f in frames if f.step['id']=='stop-seat')
+    if set(turn.assembled)!=set(range(195,205)):
+        raise ValueError('Check the loose cam before motor coupling')
+    base = np.linalg.inv(parts[192][1])
+    scene = RaycastingScene(nthreads=1)
+    for i in turn.assembled:
+        name,m = parts[i]
+        mesh = placed(g._triangles(name+'.dat').reshape(-1,3),base@m).astype('float32')
+        if i==200:
+            # At -Z the flat rim of the round end is fully exposed.
+            arm = RaycastingScene(nthreads=1)
+            arm.add_triangles(mesh,np.arange(len(mesh),dtype='uint32').reshape(-1,3))
+            continue
+        scene.add_triangles(mesh,np.arange(len(mesh),dtype='uint32').reshape(-1,3))
+
+    # A 6 mm radius probe approaches from the open side and follows
+    # the face of the rim through a half-turn on the loose axle.
+    radius, reach = 15., 28.5
+    a = np.radians(np.arange(181))
+    path = np.column_stack([reach*np.sin(a),-reach*np.cos(a),np.full(len(a),-100-radius)])
+    gap = float(arm.compute_distance(path[:1].astype('float32'),nthreads=1).numpy()[0])
+    if abs(gap-radius)>.05:
+        raise ValueError(('Missed cam face',gap))
+    approach = np.vstack([path-[0,0,dz] for dz in range(0,51)])
+    margin = scene.compute_distance(approach.astype('float32'),nthreads=1).numpy().min()-radius
+    if margin<=0:
+        raise ValueError(('Obstruction at exposed cam',margin))
+    print(f'Loose cam: 6 mm radius probe clear through 180°, minimum gap to neighbours {margin*.4:.2f} mm')
+
+
+def presentation(parts):
+    """Yellow sample centred on the entrance. Do not let it slide in the hand check."""
+    base = np.linalg.inv(parts[192][1])
+    walls = [(i,(name,base@m)) for i,(name,m) in parts.items() if 276<=i<=344]
+    bounds = [(i,np.array(g.bounds(*part)),part) for i,part in walls]
+    for i in range(25,29):
+        name,m = parts[i]
+        for y in range(215,57,-1):
+            sample=(name,g.shift(120,y-101,170-200)@m)
+            lo,hi=g.bounds(*sample)
+            for j,(a,b),wall in bounds:
+                if min(np.minimum(hi,b)-np.maximum(lo,a))<1:
+                    continue
+                hit=g.shared(sample,wall)
+                if hit and hit[0]>25:
+                    raise ValueError(('Sample at entrance',i,j,y,hit))
+    print('Centred sample clears the upper entrance from 215 to 58 LDU')
+
+
 def feed(parts):
     """Cam turns +180 degrees towards the yellow half bushes then reverses."""
     base = np.linalg.inv(parts[192][1])

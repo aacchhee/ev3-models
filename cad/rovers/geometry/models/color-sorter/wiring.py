@@ -47,7 +47,7 @@ def fixed(spec):
     """Round the static lead paths, leaving a straight tail at each socket."""
     a,*controls,b = np.array(spec['points'], float)
     if spec['colour'] == 901:
-        # The white frame limits the first turn. Keep the barrel straight.
+        # The light grey frame limits the first turn. Keep the barrel straight.
         theta = np.linspace(0,np.pi/2,13)[:,None]
         arc = a + 13*AXIS + 12*np.sin(theta)*AXIS + 12*(1-np.cos(theta))*DOWN
         q = arc[-1]
