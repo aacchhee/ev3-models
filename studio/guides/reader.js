@@ -441,6 +441,12 @@ function showCourse() {
   el('toSteps').hidden = el('attribution').hidden = !course;
   el('detail').classList.remove('stepping');
   if (!course) return;
+  // Only the open guide needs a translation. Updating the entire catalogue
+  // on each language switch can stall the tablet browser.
+  if (course.dataset.translated!==root.lang) {
+    for (const span of course.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
+    course.dataset.translated=root.lang;
+  }
   for (const item of courses.values()) item.hidden = item!==course;
   const info=supplements[section];
   const redrawn=models[section]||pageViews[section];
@@ -870,7 +876,7 @@ function show() {
   el('wireStart').onclick=()=>wireSetup(p);
   if (el('wiringDialog').open) wireSetup(p);
   el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(guide);
-  el('modelDirectory').textContent = t('modelDirectory') + ' ↗';
+  el('modelDirectory').querySelector('span').textContent=t('modelDirectory');
   section = p.guide || el('module').value;
   el('module').hidden = !selected.modules || !!p.guide;
   showVersions();
@@ -938,7 +944,6 @@ function turn(n) {
 function translate() {
   const id=Object.keys(languages)[locale];
   document.documentElement.lang = el('lang').value = id;
-  for (const span of document.querySelectorAll('#guideContent span[lang]')) span.hidden=span.lang!==id;
   el('moreRobots').textContent=t('moreRobots');
   el('moreRobots').href='proprietary.html?lang='+id;
   document.title = 'Brick Studio · '+t('heading');

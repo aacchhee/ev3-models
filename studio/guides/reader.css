@@ -524,6 +524,7 @@ h2+.grid{margin-top:0}
 .grid button:has(.mark[data-colour=red]):not(:has(.portrait)) small{color:#9f2826;font-weight:600}
 #wireStart{background:#383487;color:white;border-color:#383487;font-weight:600}
 #wireStart:hover{background:#28246c}
+#modelDirectory{display:inline-flex;align-items:center;gap:.35rem}
 .guideResources{display:flex;gap:.4rem;flex-wrap:wrap;margin:.75rem 0 0}
 #wiringDialog{color:#192846;border:0;border-radius:1rem;width:min(96vw,34rem);max-height:94dvh;padding:1rem}
 #wiringDialog::backdrop{background:#101b3db3}
