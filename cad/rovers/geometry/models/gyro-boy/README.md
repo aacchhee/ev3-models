@@ -5,6 +5,16 @@ Use the [illustrated guide](BUILD.md) or the [reader data](../../../../../robots
 links to the corresponding PDF page. This sequence builds small units separately,
 fits the two sensor carriers before their long pins, and routes cables in stages.
 
+At steps 73 and 79, hold the carrier against the motor tabs and push both long
+blue pins all the way in from outside. LEGO starts the pins on page 41 and
+finishes them on pages 43 and 45. Here the carrier goes in first so the
+holes can be aligned before the long tips enter.
+
+At steps 148–152 and 174–178, fit the black ring from inside the opening,
+then snap on the fork. LEGO pages 84–85 and 100–101 show the red stop started
+early. Here it stays loose until the frame is on the shoulder, so its tip
+can enter the grey beam directly.
+
 ## Parts and ports
 
 Build the stand from 48 pieces and the body from 235, including the EV3 and
@@ -34,7 +44,11 @@ change the mass distribution and need a separate balance check.
 2. Check both wheels turn without rubbing. Check the two knob-wheel pairs mesh.
    The arms must clear the tyres and the leads must stay slack as the shoulders
    move. Keep the touch button, screen and keys accessible.
-3. Keep the robot still during gyro calibration. The sound and button prompts
+3. Check the loop from C passes under the rear guard without touching the
+   red button. Move both arms gently through a short arc and make sure the
+   black panels stay in place. Check that the rechargeable pack clears both
+   motor leads and that each plug sits straight in its socket.
+4. Keep the robot still during gyro calibration. The sound and button prompts
    on LEGO page 119 belong to its original program. These drawings do not
    validate an autonomous balancing program.
 
@@ -71,6 +85,7 @@ saved reader, parts trays and connected components, run
 python "$m/build.py" --check --routine-inputs
 python -O "$m/build.py" --check
 python "$m/clearance.py"
+python tools/check_education.py gyro-boy
 python ldraw/check.py "$m"
 python tools/hole-marks/check_shapes.py
 python tools/routine-check/count_guide.py robots/gyro-boy/guide/model.json --sets 45544
@@ -87,8 +102,20 @@ joint-exceptions.json require the coaxial axle tips verified by checks.py.
 The flexible link 45590 has a 20 LDU physical width. One of its socket
 primitives extends beyond that width into the neighbouring connector.
 
-The wheel and arm check compares swept radii about parallel axes. The cable
-check samples the displayed curves in the parked pose, excluding the plugs
-from the surface-distance calculation. The computed space between parts
-does not establish clutch, backlash, flexible cable motion or balance.
-Verify these with the actual kit before a powered test.
+The collar check projects each 6558 stop onto its socket axis during
+insertion. It checks all three layers on each of the 23 pins, including
+the loose stand pads and the later shoulder frames. The wheel and arm
+check compares swept radii about parallel axes.
+
+The cable check samples loose and connected routes at 60 intervals per
+spline segment. It measures bend radius and surface clearance for a
+1.44 mm radius wire, excluding the plugs from the free span. It also
+samples relative travel during the motor, brace, post and EV3 joins.
+At step 140, keep the two drive leads against the motors and watch the
+edge of the battery as it passes the cables.
+
+For a short arm sweep the check moves the first three cable points with
+each sensor, allows the next point to move halfway and holds the rest
+fixed. It samples opposite shoulder angles from −20° to +20° every 5°.
+Check plug access, cable flex, grip, gear backlash, stand contact and
+balance on the actual kit before attempting powered motion.

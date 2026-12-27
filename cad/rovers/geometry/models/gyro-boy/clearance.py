@@ -1,4 +1,5 @@
 """Check the parked pose, rotating wheel and arm envelopes, and proposed cable paths."""
+from collections import Counter
 from itertools import combinations
 from pathlib import Path
 import sys
@@ -7,14 +8,17 @@ import numpy as np
 import open3d as o3d
 from scipy.interpolate import CubicHermiteSpline
 from scipy.spatial import cKDTree
+from scipy.spatial.transform import Rotation
 
 HERE = Path(__file__).resolve().parent
 CAD = HERE.parents[3]
 sys.path[:0] = [str(CAD), str(CAD / 'variants')]
 from assembly import lib, reference, placed
 from step_plan import load
+from pull import joints
 
 # Distances in LDraw units. One stud is 20 LDU, 1 cm is 25 LDU.
+RADIUS = 3.6
 LENGTHS = {'A': 25, 'D': 25, 'C': 50, '1': 35, '2': 25, '3': 25, '4': 35}
 
 
@@ -23,34 +27,147 @@ def mesh(row):
     return placed(lib.triangles(name), pose)
 
 
+def check_collars(parts, frames):
+    """A 6558 stop lies at local x = -10. It cannot pass through a round socket."""
+    rows = {}
+    for key, line in parts.items():
+        fields = line.split()
+        rows[key] = (fields[14][:-4], int(fields[1]), list(map(float, fields[2:5])),
+                     list(map(float, fields[5:14])))
+    contacts = set()
+    for frame in frames:
+        ids = frame.before + [key for group, _ in frame.pull for key in group]
+        delta = {k: np.array(v) for group, v in frame.pull for k in group}
+        for i, j, _, _, socket in joints(lib, [rows[k] for k in ids]):
+            pin, hole = ids[i], ids[j]
+            name, _, xyz, rotation = rows[pin]
+            if name != '6558':
+                continue
+            axis = np.array(rotation[::3])
+            collar = xyz - 10 * axis
+            a, b = sorted((p-collar) @ axis for p in socket)
+            offset = delta.get(pin, 0) - delta.get(hole, 0)
+            if not np.any(offset):
+                continue
+            travel = offset @ axis
+            if (abs(travel) < .9998*np.linalg.norm(offset)
+                    or (travel > 0 and b > 1) or (travel < 0 and a < -1)):
+                raise ValueError(f"{frame.step['id']}: collar of {pin} blocked by {hole}")
+            contacts.add((pin, hole))
+    counts = Counter(k for k, _ in contacts)
+    if len(counts) != 23 or set(counts.values()) != {3}:
+        raise ValueError(f'Expected three seated layers per 6558: {counts}')
+    print(f'{len(counts)} long pins, {len(contacts)} sockets, all stop collars clear')
+
+
+def scene(meshes):
+    triangles = np.concatenate(list(meshes)).astype(np.float32)
+    view = o3d.t.geometry.RaycastingScene()
+    view.add_triangles(o3d.core.Tensor(triangles.reshape(-1, 3)), o3d.core.Tensor(
+        np.arange(len(triangles)*3, dtype=np.uint32).reshape(-1, 3)))
+    return view
+
+
+def clearance(view, points):
+    distance = view.compute_distance(o3d.core.Tensor(points.astype(np.float32))).numpy()
+    return float(distance.min()) - RADIUS
+
+
 def path(points):
-    # Equivalent to the 24-sample Catmull-Rom segments in draw.tube.
+    """Sample the same Catmull-Rom knots as draw.tube, at higher resolution."""
     p = np.asarray(points, float)
     curve = CubicHermiteSpline(np.arange(len(p)), p, np.gradient(p, axis=0))
-    return curve(np.linspace(0, len(p)-1, (len(p)-1)*24+1))
+    t = np.linspace(0, len(p)-1, (len(p)-1)*60+1)
+    q, v, a = curve(t), curve(t, 1), curve(t, 2)
+    speed = np.linalg.norm(v, axis=1)
+    curvature = np.linalg.norm(np.cross(v, a), axis=1)/speed**3
+    if not np.all(np.isfinite(curvature)):
+        raise ValueError('Degenerate cable centreline')
+    arc = np.r_[0, np.linalg.norm(np.diff(q, axis=0), axis=1).cumsum()]
+    # Only the end plugs are excluded from the free span.
+    free = q[(arc >= 24) & (arc <= arc[-1]-24)]
+    return q, free, arc[-1]/25, 1/curvature.max()
 
 
-def check_cables(routes, model):
-    triangles = np.concatenate(list(model.values())).astype(np.float32)
-    scene = o3d.t.geometry.RaycastingScene()
-    scene.add_triangles(o3d.core.Tensor(triangles.reshape(-1, 3)), o3d.core.Tensor(
-        np.arange(len(triangles)*3, dtype=np.uint32).reshape(-1, 3)))
+def check_cables(routes, model, frames):
+    view = scene(model.values())
     paths = {}
-    for port, stock in LENGTHS.items():
-        q = paths[port] = path(routes[port]['points'])
-        arc = np.r_[0, np.linalg.norm(np.diff(q, axis=0), axis=1).cumsum()]
-        # Exclude only the plug lengths at either end.
-        free = q[(arc >= 24) & (arc <= arc[-1]-24)]
-        distance = scene.compute_distance(o3d.core.Tensor(free.astype(np.float32))).numpy().min()
-        length = arc[-1]/25
-        print(f'{port}: {length:.2f}/{stock} cm, least sampled cable surface gap {(distance-3.6)*.4:.2f} mm')
-        if length > stock or distance <= 3.6:
-            raise ValueError(f'Check cable {port}')
-    gap, pair = min((cKDTree(paths[i]).query(paths[j])[0].min(), i+j)
-                    for i, j in combinations(paths, 2))
-    print(f'Closest cable centrelines {pair}: {gap*.4:.2f} mm')
-    if gap <= 7.2:
-        raise ValueError(f'Check crossing {pair}')
+    plugs = {'gyro': '2', 'touch': '3', 'A-free': 'A', 'D-free': 'D',
+             'colour-free': '1', 'range-free': '4'}
+    for key, route in routes.items():
+        stock = LENGTHS[plugs.get(key, key)]
+        paths[key], free, length, bend = path(route['points'])
+        gap = clearance(view, free)
+        print(f'{key}: {length:.2f}/{stock} cm, least sampled bend radius {bend*.4:.2f} mm, '
+              f'surface gap {gap*.4:.2f} mm')
+        if length > stock or gap <= 0 or bend <= RADIUS:
+            raise ValueError(f'Check cable {key}')
+    # Loose leads are held clear of each other before the final connections.
+    for stage in [list(plugs), ['A', 'D', 'gyro', 'touch', 'colour-free', 'range-free'],
+                  ['A', 'D', '2', '3', 'colour-free', 'range-free'], list(LENGTHS)]:
+        gap, pair = min((cKDTree(paths[i]).query(paths[j])[0].min(), i+' / '+j)
+                        for i, j in combinations(stage, 2))
+        print(f'Closest centrelines {pair}: {gap*.4:.2f} mm')
+        if gap <= 2*RADIUS:
+            raise ValueError(f'Check crossing {pair}')
+    check_joins(frames, model, paths)
+    check_arms(routes, model, paths['C'])
+
+
+def check_joins(frames, model, paths):
+    # Rigidly carry preconnected leads with their unit. In the relative frame
+    # the incoming leads move forward, and the existing leads move backwards.
+    sensors = ['gyro', 'touch']
+    one_drive = sensors + ['A-free']
+    drives = one_drive + ['D-free']
+    joins = {'mount-motor': (sensors, ['touch']),
+             'right-slope': (one_drive, []), 'left-upright': (one_drive, []),
+             'left-slope': (drives, []), 'seat-ev3': (drives, ['colour-free', 'range-free'])}
+    by_name = {frame.step['id']: frame for frame in frames}
+    for name, (fixed, moving) in joins.items():
+        fixed = [k for k in fixed if k not in moving]
+        frame = by_name[name]
+        (group, offset), = frame.pull
+        steps = int(np.ceil(np.linalg.norm(offset)/2))
+        shifts = np.linspace([0, 0, 0], offset, steps+1)
+        gaps = []
+        for keys, against, sign in ((fixed, group, -1), (moving, frame.before, 1)):
+            if not keys:
+                continue
+            target = scene(model[k] for k in against)
+            for k in keys:
+                sweep = (paths[k] + sign*shifts[:, None, :]).reshape(-1, 3)
+                gaps.append(clearance(target, sweep))
+                if sign == 1:
+                    tree = cKDTree(sweep)
+                    gaps += [tree.query(paths[j])[0].min()-2*RADIUS for j in fixed]
+        print(f'{name}: minimum sampled moving cable gap {min(gaps)*.4:.2f} mm')
+        if min(gaps) <= 0:
+            raise ValueError(f'Check lead routing during {name}')
+
+
+def check_arms(routes, model, rear):
+    """Screen modest opposite shoulder motion, with one flexible control point per lead."""
+    pivot = np.array([0, -240, -40])
+    for key, side, start in [('1', 1, 216), ('4', -1, 252)]:
+        moving = range(start, start+31)
+        arm = scene(model[k] for k in moving)
+        frame = scene(m for k, m in model.items() if k not in moving)
+        gaps, lengths, rear_gaps = [], [], []
+        for degrees in range(-20, 21, 5):
+            turn = Rotation.from_euler('x', degrees*side, degrees=True)
+            knots = np.array(routes[key]['points'], float)
+            knots[:3] = turn.apply(knots[:3]-pivot)+pivot
+            knots[3] = (knots[3]+turn.apply(knots[3]-pivot)+pivot)/2
+            _, free, length, bend = path(knots)
+            lengths.append(length)
+            gaps.extend([clearance(arm, turn.inv().apply(free-pivot)+pivot),
+                         clearance(frame, free), bend-RADIUS])
+            rear_gaps.append(clearance(arm, turn.inv().apply(rear-pivot)+pivot))
+        print(f'Arm {key}: maximum lead length {max(lengths):.2f} cm, '
+              f'minimum gap to C {min(rear_gaps)*.4:.2f} mm')
+        if max(lengths) > LENGTHS[key] or min(gaps+rear_gaps) <= 0:
+            raise ValueError(f'Check arm lead {key}')
 
 
 def check_stance(model):
@@ -72,6 +189,10 @@ def check_stance(model):
               f'floor offset {(rim[:, 1].max()-floor)*.4:+.2f} mm')
         if margin <= 0 or abs(rim[:, 1].max()-floor) > 3:
             raise ValueError(f'Check {side} wheel')
+    for k in (47, 48):
+        tooth = points([k])[:, 2]
+        if tooth.min() > -227 or tooth.max() > -168:
+            raise ValueError(f'Tooth {k} must point to the green pad')
     post = points([42, 43, 46, 47, 48])
     sensor = points([136])
     gap = post[:, 1].min()-sensor[:, 1].max()
@@ -79,14 +200,15 @@ def check_stance(model):
 
 
 def main():
-    plan, rows, _ = load(HERE)
+    plan, rows, frames = load(HERE)
+    check_collars(rows, frames)
     model = {key: mesh(line) for key, line in rows.items()}
     right_edge = model[161][:, :, 0].max()
     left_edge = model[166][:, :, 0].min()
     if not np.allclose([right_edge, left_edge], [10, 10], atol=.001, rtol=0):
         raise ValueError('Check the flexible bumper against the right elbow')
     check_stance(model)
-    check_cables(plan['routes'], model)
+    check_cables(plan['routes'], model, frames)
 
 
 if __name__ == '__main__':

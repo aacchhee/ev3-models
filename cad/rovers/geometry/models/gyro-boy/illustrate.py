@@ -1,4 +1,5 @@
 """Render Gyro Boy from the stable plan using the shared step and socket tools."""
+from functools import partial
 from pathlib import Path
 import sys
 
@@ -40,8 +41,11 @@ def moulded(library, rows):
                 yield i, j, axis, (root, root + 20 * axis), (a, b)
 
 
-def fitted(drawer, library, rows):
+def fitted(drawer, library, rows, moving=None):
     for i, j, axis, pin, socket in drawer(library, rows):
+        # The far upright can share an axis without joining the moving part.
+        if moving is not None and (i in moving) == (j in moving):
+            continue
         # A 4519 axle's cross-section primitive is solid. It enters the
         # 32054 bush, never the reverse.
         if rows[j][0] == '4519':
@@ -51,7 +55,10 @@ def fitted(drawer, library, rows):
             a, b = socket
             socket = a, (a + b) / 2
         yield i, j, axis, pin, socket
-    yield from moulded(library, rows)
+    for joint in moulded(library, rows):
+        i, j = joint[:2]
+        if moving is None or (i in moving) != (j in moving):
+            yield joint
 
 
 def placement(line):
@@ -60,11 +67,35 @@ def placement(line):
     return Path(name).stem, int(fields[1]), transform
 
 
-def section(spec, parts, dest):
+def section(spec, parts, dest, plan):
     """Section through the final seated axle, or a pair of contrasting rim views."""
     size = (860, 388)
     image = Image.new('RGB', size, 'white')
-    if spec['type'] == 'opposite':
+    if spec['type'] in ('loop', 'parked'):
+        # Unnumbered panels share draw.tube's generated filenames.
+        draw.coloured.cache_clear()
+        keys = spec['parts']
+        if spec['type'] == 'parked':
+            items = [(*parts[k], np.zeros(3)) for k in keys]
+            leads = [(plan['routes'][p]['points'], 906) for p in plan['steps'][-1]['routes']]
+            image = draw.step(dest, None, [], items, spec['eye'], boxparts=[],
+                              cables=leads, W=850, H=850)
+        else:
+            # Crop around the return loop where it passes below the rear rail.
+            wire = plan['routes']['C']
+            middle = (draw.camera(spec['eye']) @ [0, -232, -218])[:2]
+            span = np.array([170, 108])
+            image = draw.step(dest, None, [parts[k] for k in keys], [], spec['eye'],
+                              boxparts=[], cables=[(wire['points'], wire['colour'])],
+                              focus=(middle-span, middle+span), W=850, H=550)
+        size = image.size
+    elif spec['type'] == 'fit':
+        items = [(*parts[k], k in spec['new']) for k in spec['parts']]
+        # Look between the fork's prongs, then through the aligned cross socket.
+        for i, view in enumerate(('face', 'eye')):
+            inset = draw.straight(items, spec[view], 415, 364, up=spec['up'])
+            image.paste(inset, (12 + 420*i, 12))
+    elif spec['type'] == 'opposite':
         disc, first, second = [parts[key] for key in spec['parts']]
         pivot = disc[2][:3, 3]
         for i in range(2):
@@ -82,7 +113,7 @@ def section(spec, parts, dest):
         axis = shaft[0][2][:3, 0]
         if abs(eye @ axis) > .001:
             raise ValueError(f'End-on view of {spec["shaft"]}')
-        up = np.cross(axis, eye)
+        up = np.cross(axis, eye) * (-1 if spec.get('flip') else 1)
         lo, hi = draw.frame(shaft, eye, 0, up)
         width, height = 836, 364
         scale = min(width/(hi[0]-lo[0]+30), height/(hi[1]-lo[1]+30))
@@ -94,6 +125,19 @@ def section(spec, parts, dest):
         # The antialiased edge includes a fine white separator.
         image.paste(Image.fromarray(np.where(mask[..., None] > 0, front, back).astype(np.uint8)),
                     (12, 12))
+        if spec.get('compare'):
+            # Compare the two ends in the same projection as the seated pins.
+            holder = Image.new('RGB', (1220, 388), 'white')
+            holder.paste(image, (0, 0))
+            name, colour, matrix, _ = shaft[0]
+            for i in range(2):
+                turn = matrix.copy()
+                if i:
+                    turn[:3, :2] *= -1
+                pin = draw.straight([(name, colour, turn, True)], eye, 241, 166, up=up)
+                holder.paste(pin, (889, 14+180*i))
+                draw.tick(holder, not i, (1136, 62+180*i))
+            image, size = holder, holder.size
     ImageDraw.Draw(image).rounded_rectangle((2, 2, size[0]-3, size[1]-3), 14,
                                            outline=(120, 200, 165), width=4)
     image.save(dest, quality=91, method=4)
@@ -113,6 +157,7 @@ def render(folder, numbers):
     plan, rows, frames = load(HERE)
     parts = {key: placement(line) for key, line in rows.items()}
     folder.mkdir(parents=True, exist_ok=True)
+    joints = draw._p.joints
     sections_only = numbers == 'sections'
     for n in range(1, len(frames)+1) if sections_only else numbers:
         if n == 0:
@@ -121,7 +166,7 @@ def render(folder, numbers):
         frame = frames[n - 1]
         step = frame.step
         if spec := plan['sections'].get(step['id']):
-            section(spec, parts, folder / f'{n}-d.webp')
+            section(spec, parts, folder / f'{n}-d.webp', plan)
         if sections_only:
             continue
         dest = folder / f'{n}.webp'
@@ -131,10 +176,29 @@ def render(folder, numbers):
         routes = [plan['routes'][key] for key in step.get('routes', [])]
         if routes:
             options['cables'] = [(r['points'], r['colour']) for r in routes]
-            options['tags'] = step.get('tags', [])
+        if muted := plan['mutedRoutes'].get(step['id']):
+            # Transport an attached lead with its subassembly during a join.
+            draw.PAL[907] = '97acbd'
+            offsets = {k: np.asarray(o) for keys, o in frame.pull for k in keys}
+            for route, anchor in muted.items():
+                offset = offsets[anchor] if anchor else np.zeros(3)
+                line = (np.array(plan['routes'][route]['points']) + offset).tolist()
+                options.setdefault('cables', []).append((line, 907))
+        options['tags'] = step.get('tags', [])
+        moving = None
+        if step['id'] in plan['localJoints']:
+            moving = range(len(prior), len(prior) + len(step['join']))
+        draw._p.joints = partial(fitted, joints, moving=moving)
         if groups:
-            picture = draw.auto(dest, n, prior, groups, step['eye'],
-                                hand=step.get('arrows', []), whole=step.get('whole', False), **options)
+            scale = draw.SMALL
+            try:
+                if step['id'] in plan['wideViews']:
+                    draw.SMALL = 0
+                picture = draw.auto(dest, n, prior, groups, step['eye'],
+                                    view=step['id'] not in plan['fixedViews'],
+                                    hand=step.get('arrows', []), whole=step.get('whole', False), **options)
+            finally:
+                draw.SMALL = scale
         else:
             if step['id'] == 'park-stand':
                 stand = [(*part, np.array([0, 0, -175])) for part in prior[:48]]
@@ -146,13 +210,12 @@ def render(folder, numbers):
         add_leads(picture, n, plan, step).save(dest, quality=91, method=4)
         trim(dest)
         print(n, step['id'], *draw.REPORT.get(n, ()), flush=True)
+    draw._p.joints = joints
 
 
 if __name__ == '__main__':
     plan, _, frames = load(HERE)
     names = {f.step['id']: i for i, f in enumerate(frames, 1)}
-    from functools import partial
-    draw._p.joints = partial(fitted, draw._p.joints)
     target = sys.argv[2]
     selection = [0] if target == 'cover' else select_steps(target, len(frames), names) if target != 'sections' else target
     render(Path(sys.argv[1]), selection)

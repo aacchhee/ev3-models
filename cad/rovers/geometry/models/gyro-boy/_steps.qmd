@@ -232,7 +232,8 @@
 
 ## 6 · The separate stand
 
-1. Push the long ends through both outer holes.
+1. Push the short tips of the blue pins into the end holes.
+2. Leave two studs of each pin sticking out.
 
 :::
 
@@ -240,7 +241,8 @@
 
 ## 6 · Det løse stativet
 
-1. Skyv de lange endene gjennom de to ytterste hullene.
+1. Trykk de korte endene av de blå pinnene inn i ytterhullene.
+2. La hver pinne stikke ut to enheter.
 
 :::
 
@@ -248,7 +250,8 @@
 
 ## 6 · Отдельная подставка
 
-1. Вставьте длинные концы в два крайних отверстия.
+1. Вставьте синие штифты короткими концами в крайние отверстия.
+2. Каждый штифт выступает на два модуля.
 
 :::
 
@@ -256,7 +259,8 @@
 
 ## 6 · Der separate Ständer
 
-1. Schiebe die langen Enden durch die beiden äußeren Löcher.
+1. Stecke die kurzen Enden der blauen Stifte in die äußeren Löcher.
+2. Lass jeden Stift zwei Einheiten herausragen.
 
 :::
 
@@ -368,7 +372,8 @@
 
 ## 9 · The separate stand
 
-1. Push the long ends through both outer holes.
+1. Push the short tips of the blue pins into the end holes.
+2. Leave two studs of each pin sticking out.
 
 :::
 
@@ -376,7 +381,8 @@
 
 ## 9 · Det løse stativet
 
-1. Skyv de lange endene gjennom de to ytterste hullene.
+1. Trykk de korte endene av de blå pinnene inn i ytterhullene.
+2. La hver pinne stikke ut to enheter.
 
 :::
 
@@ -384,7 +390,8 @@
 
 ## 9 · Отдельная подставка
 
-1. Вставьте длинные концы в два крайних отверстия.
+1. Вставьте синие штифты короткими концами в крайние отверстия.
+2. Каждый штифт выступает на два модуля.
 
 :::
 
@@ -392,7 +399,8 @@
 
 ## 9 · Der separate Ständer
 
-1. Schiebe die langen Enden durch die beiden äußeren Löcher.
+1. Stecke die kurzen Enden der blauen Stifte in die äußeren Löcher.
+2. Lass jeden Stift zwei Einheiten herausragen.
 
 :::
 
@@ -504,7 +512,8 @@
 
 ## 12 · The separate stand
 
-1. Push the long ends through both outer holes.
+1. Push the short tips of the blue pins into the end holes.
+2. Leave two studs of each pin sticking out.
 
 :::
 
@@ -512,7 +521,8 @@
 
 ## 12 · Det løse stativet
 
-1. Skyv de lange endene gjennom de to ytterste hullene.
+1. Trykk de korte endene av de blå pinnene inn i ytterhullene.
+2. La hver pinne stikke ut to enheter.
 
 :::
 
@@ -520,7 +530,8 @@
 
 ## 12 · Отдельная подставка
 
-1. Вставьте длинные концы в два крайних отверстия.
+1. Вставьте синие штифты короткими концами в крайние отверстия.
+2. Каждый штифт выступает на два модуля.
 
 :::
 
@@ -528,7 +539,8 @@
 
 ## 12 · Der separate Ständer
 
-1. Schiebe die langen Enden durch die beiden äußeren Löcher.
+1. Stecke die kurzen Enden der blauen Stifte in die äußeren Löcher.
+2. Lass jeden Stift zwei Einheiten herausragen.
 
 :::
 
@@ -640,7 +652,8 @@
 
 ## 15 · The separate stand
 
-1. Push the long ends through both outer holes.
+1. Push the short tips of the blue pins into the end holes.
+2. Leave two studs of each pin sticking out.
 
 :::
 
@@ -648,7 +661,8 @@
 
 ## 15 · Det løse stativet
 
-1. Skyv de lange endene gjennom de to ytterste hullene.
+1. Trykk de korte endene av de blå pinnene inn i ytterhullene.
+2. La hver pinne stikke ut to enheter.
 
 :::
 
@@ -656,7 +670,8 @@
 
 ## 15 · Отдельная подставка
 
-1. Вставьте длинные концы в два крайних отверстия.
+1. Вставьте синие штифты короткими концами в крайние отверстия.
+2. Каждый штифт выступает на два модуля.
 
 :::
 
@@ -664,7 +679,8 @@
 
 ## 15 · Der separate Ständer
 
-1. Schiebe die langen Enden durch die beiden äußeren Löcher.
+1. Stecke die kurzen Enden der blauen Stifte in die äußeren Löcher.
+2. Lass jeden Stift zwei Einheiten herausragen.
 
 :::
 
@@ -872,7 +888,9 @@
 
 ## 20 · The separate stand
 
-1. Centre the two axles and the long pin in the middle beam.
+1. Centre the grey axles in the cross holes.
+2. Insert the long end of the blue pin until the collar touches.
+3. Leave one stud free on each side.
 
 :::
 
@@ -880,7 +898,9 @@
 
 ## 20 · Det løse stativet
 
-1. Sentrer de to akslingene og den lange pinnen i midtbjelken.
+1. Sentrer de grå akslingene i krysshullene.
+2. Skyv inn den lange enden av den blå pinnen til kragen stopper.
+3. La én enhet stikke ut på hver side.
 
 :::
 
@@ -888,7 +908,9 @@
 
 ## 20 · Отдельная подставка
 
-1. Расположите две оси и длинный штифт по центру средней балки.
+1. Выровняйте серые оси по центру крестообразных отверстий.
+2. Вставьте синий штифт длинным концом до буртика.
+3. Оставьте по одному модулю с каждой стороны.
 
 :::
 
@@ -896,7 +918,9 @@
 
 ## 20 · Der separate Ständer
 
-1. Setze die beiden Achsen und den langen Stift mittig in den mittleren Balken.
+1. Setze die grauen Achsen mittig in die Kreuzlöcher.
+2. Schiebe das lange Ende des blauen Stifts bis zum Kragen hinein.
+3. Lass auf jeder Seite eine Einheit frei.
 
 :::
 
@@ -916,8 +940,9 @@
 
 ## 21 · The separate stand
 
-1. Fit the middle beam onto the upper axle.
-2. The tip turns upwards.
+1. Hold the middle beam with its blue pin above the bend.
+2. Line up the upper axle of the first beam with the middle beam.
+3. Push both beams together so the lower axle of the middle beam also enters its hole.
 
 :::
 
@@ -925,8 +950,9 @@
 
 ## 21 · Det løse stativet
 
-1. Tre midtbjelken på den øvre akslingen.
-2. Spissen vender opp.
+1. Hold midtbjelken med den blå pinnen over bøyen.
+2. Rett den øverste akslingen på den første bjelken mot midtbjelken.
+3. Trykk bjelkene sammen slik at den nederste akslingen på midtbjelken også går inn i hullet.
 
 :::
 
@@ -934,8 +960,9 @@
 
 ## 21 · Отдельная подставка
 
-1. Наденьте среднюю балку на верхнюю ось.
-2. Конец смотрит вверх.
+1. Держите среднюю балку синим штифтом выше изгиба.
+2. Совместите верхнюю ось первой балки с отверстием средней балки.
+3. Соедините балки так, чтобы нижняя ось средней балки тоже вошла в отверстие.
 
 :::
 
@@ -943,8 +970,9 @@
 
 ## 21 · Der separate Ständer
 
-1. Stecke den mittleren Balken auf die obere Achse.
-2. Die Spitze zeigt nach oben.
+1. Halte den mittleren Balken mit dem blauen Stift über dem Knick.
+2. Richte die obere Achse des ersten Balkens am mittleren Balken aus.
+3. Drücke die Balken zusammen, sodass auch die untere Achse des mittleren Balkens ins Loch gleitet.
 
 :::
 
@@ -1381,7 +1409,6 @@
 ## 31 · The separate stand
 
 1. Centre the block on both axles.
-2. Put the longer axle nearer the bend.
 
 :::
 
@@ -1390,7 +1417,6 @@
 ## 31 · Det løse stativet
 
 1. Sentrer klossen på begge akslingene.
-2. Sett den lange akslingen nærmest bøyen.
 
 :::
 
@@ -1399,7 +1425,6 @@
 ## 31 · Отдельная подставка
 
 1. Поместите блок по центру обеих осей.
-2. Длинная ось ближе к изгибу.
 
 :::
 
@@ -1408,7 +1433,6 @@
 ## 31 · Der separate Ständer
 
 1. Setze den Block mittig auf beide Achsen.
-2. Die längere Achse liegt näher am Knick.
 
 :::
 
@@ -1428,8 +1452,8 @@
 
 ## 32 · The separate stand
 
-1. Slide the axles through the white L.
-2. Leave the end of the longer one sticking out.
+1. At the white L, put the short axle in the end hole and the longer axle nearer the bend.
+2. Press both axles in together and leave the longer end sticking out.
 
 :::
 
@@ -1437,8 +1461,8 @@
 
 ## 32 · Det løse stativet
 
-1. Skyv akslingene gjennom den hvite L-bjelken.
-2. La den lengste stikke ut.
+1. Sett den korte akslingen i endehullet på den hvite L-bjelken og den lengste nærmere bøyen.
+2. Trykk begge akslingene inn samtidig og la den lengste stikke ut.
 
 :::
 
@@ -1446,8 +1470,8 @@
 
 ## 32 · Отдельная подставка
 
-1. Вставьте оси в белую Г-образную балку.
-2. Длинная ось выступает за край.
+1. Вставьте короткую ось в крайнее отверстие белой Г-образной балки, а длинную ближе к изгибу.
+2. Вставьте обе оси одновременно, оставив длинную ось выступать.
 
 :::
 
@@ -1455,8 +1479,8 @@
 
 ## 32 · Der separate Ständer
 
-1. Schiebe die Achsen durch den weißen L-Balken.
-2. Lass die längere herausragen.
+1. Stecke die kurze Achse ins Endloch des weißen L-Balkens und die längere näher an den Knick.
+2. Drücke beide Achsen gleichzeitig hinein und lass die längere herausragen.
 
 :::
 
@@ -1945,6 +1969,7 @@
 ## 43 · Drive wheels
 
 1. Press the grey rim into the tyre.
+2. The centre opening is round on one side and cross-shaped on the other.
 
 :::
 
@@ -1953,6 +1978,7 @@
 ## 43 · Drivhjul
 
 1. Trykk den grå felgen inn i dekket.
+2. Åpningen i midten er rund på den ene siden og kryssformet på den andre.
 
 :::
 
@@ -1961,6 +1987,7 @@
 ## 43 · Ведущие колёса
 
 1. Вставьте серый обод в шину.
+2. Центральное отверстие с одной стороны круглое, а с другой крестообразное.
 
 :::
 
@@ -1969,6 +1996,7 @@
 ## 43 · Antriebsräder
 
 1. Drücke die graue Felge in den Reifen.
+2. Die mittlere Öffnung ist auf einer Seite rund und auf der anderen kreuzförmig.
 
 :::
 
@@ -1988,7 +2016,8 @@
 
 ## 44 · Drive wheels
 
-1. Slide the wheel down the axle to the sprocket.
+1. Slide the wheel along the axle with the round opening towards the black sprocket.
+2. Press it against the sprocket.
 
 :::
 
@@ -1996,7 +2025,8 @@
 
 ## 44 · Drivhjul
 
-1. Skyv hjulet langs akslingen til tannhjulet.
+1. Skyv hjulet langs akslingen med den runde åpningen mot det svarte tannhjulet.
+2. Trykk det inntil tannhjulet.
 
 :::
 
@@ -2004,7 +2034,8 @@
 
 ## 44 · Ведущие колёса
 
-1. Сдвиньте колесо по оси до звёздочки.
+1. Наденьте колесо на ось круглым отверстием к чёрной звёздочке.
+2. Прижмите колесо к звёздочке.
 
 :::
 
@@ -2012,7 +2043,8 @@
 
 ## 44 · Antriebsräder
 
-1. Schiebe das Rad auf der Achse bis zum Kettenrad.
+1. Schiebe das Rad mit der runden Öffnung zum schwarzen Kettenrad auf die Achse.
+2. Drücke das Rad an das Kettenrad.
 
 :::
 
@@ -2693,6 +2725,7 @@
 ## 59 · Drive wheels
 
 1. Press the grey rim into the tyre.
+2. The centre opening is round on one side and cross-shaped on the other.
 
 :::
 
@@ -2701,6 +2734,7 @@
 ## 59 · Drivhjul
 
 1. Trykk den grå felgen inn i dekket.
+2. Åpningen i midten er rund på den ene siden og kryssformet på den andre.
 
 :::
 
@@ -2709,6 +2743,7 @@
 ## 59 · Ведущие колёса
 
 1. Вставьте серый обод в шину.
+2. Центральное отверстие с одной стороны круглое, а с другой крестообразное.
 
 :::
 
@@ -2717,6 +2752,7 @@
 ## 59 · Antriebsräder
 
 1. Drücke die graue Felge in den Reifen.
+2. Die mittlere Öffnung ist auf einer Seite rund und auf der anderen kreuzförmig.
 
 :::
 
@@ -2736,7 +2772,8 @@
 
 ## 60 · Drive wheels
 
-1. Slide the wheel down the axle to the sprocket.
+1. Slide the wheel along the axle with the round opening towards the black sprocket.
+2. Press it against the sprocket.
 
 :::
 
@@ -2744,7 +2781,8 @@
 
 ## 60 · Drivhjul
 
-1. Skyv hjulet langs akslingen til tannhjulet.
+1. Skyv hjulet langs akslingen med den runde åpningen mot det svarte tannhjulet.
+2. Trykk det inntil tannhjulet.
 
 :::
 
@@ -2752,7 +2790,8 @@
 
 ## 60 · Ведущие колёса
 
-1. Сдвиньте колесо по оси до звёздочки.
+1. Наденьте колесо на ось круглым отверстием к чёрной звёздочке.
+2. Прижмите колесо к звёздочке.
 
 :::
 
@@ -2760,7 +2799,8 @@
 
 ## 60 · Antriebsräder
 
-1. Schiebe das Rad auf der Achse bis zum Kettenrad.
+1. Schiebe das Rad mit der runden Öffnung zum schwarzen Kettenrad auf die Achse.
+2. Drücke das Rad an das Kettenrad.
 
 :::
 
@@ -3017,7 +3057,7 @@
 ## 66 · Drive wheels
 
 1. Press the second motor into the free ends of both beams.
-2. Check that both tyres touch the table.
+2. Hold the chassis upright with both tyres on the table.
 
 :::
 
@@ -3026,7 +3066,7 @@
 ## 66 · Drivhjul
 
 1. Trykk den andre motoren inn i de frie endene av begge bjelkene.
-2. Sjekk at begge dekkene berører bordet.
+2. Hold understellet oppreist med begge dekkene på bordet.
 
 :::
 
@@ -3035,7 +3075,7 @@
 ## 66 · Ведущие колёса
 
 1. Прижмите второй мотор к свободным концам обеих балок.
-2. Проверьте, что обе шины касаются стола.
+2. Придерживайте шасси вертикально, поставив обе шины на стол.
 
 :::
 
@@ -3044,7 +3084,7 @@
 ## 66 · Antriebsräder
 
 1. Drücke den zweiten Motor in die freien Enden beider Balken.
-2. Beide Reifen müssen den Tisch berühren.
+2. Halte das Fahrgestell aufrecht mit beiden Reifen auf dem Tisch.
 
 :::
 
@@ -3162,6 +3202,7 @@
 
 1. Add the grey block, then the second dark one.
 2. Leave the tip flush with the lower block.
+3. The grey spacer keeps the dark blocks one stud apart.
 
 :::
 
@@ -3171,6 +3212,7 @@
 
 1. Sett på den grå klossen, så den andre mørke.
 2. La spissen flukte med den nederste klossen.
+3. Den grå klossen holder én enhet mellom de mørke klossene.
 
 :::
 
@@ -3180,6 +3222,7 @@
 
 1. Добавьте серый блок, затем второй тёмный.
 2. Конец оси вровень с нижним блоком.
+3. Серый блок оставляет зазор в один модуль между тёмными блоками.
 
 :::
 
@@ -3189,6 +3232,7 @@
 
 1. Stecke den grauen und dann den zweiten dunklen Block auf.
 2. Die Spitze schließt unten bündig ab.
+3. Der graue Abstandhalter lässt eine Einheit Platz zwischen den dunklen Blöcken.
 
 :::
 
@@ -3350,8 +3394,9 @@
 
 ## 73 · Gyro and rear motor
 
-1. Push two long blue pins in from outside.
-2. Leave one stud of each pin sticking out.
+1. Hold the blocks in place.
+2. Insert both blue pins from outside, long ends first.
+3. Stop at the collars with one stud outside each motor tab.
 
 :::
 
@@ -3359,8 +3404,9 @@
 
 ## 73 · Gyro og bakre motor
 
-1. Skyv to lange blå pinner inn utenfra.
-2. La én enhet av hver pinne stikke ut.
+1. Hold klossene på plass.
+2. Sett inn begge de blå pinnene utenfra med den lange enden først.
+3. Stopp ved kragene med én enhet utenfor hvert motorfeste.
 
 :::
 
@@ -3368,8 +3414,9 @@
 
 ## 73 · Гироскоп и задний мотор
 
-1. Вставьте два длинных синих штифта снаружи.
-2. Оставьте по одному модулю снаружи.
+1. Придерживайте блоки.
+2. Вставьте снаружи оба синих штифта длинными концами вперёд.
+3. Остановитесь у буртиков, оставив по одному модулю за каждым выступом мотора.
 
 :::
 
@@ -3377,12 +3424,13 @@
 
 ## 73 · Gyrosensor und hinterer Motor
 
-1. Schiebe zwei lange blaue Stifte von außen ein.
-2. Lass jeden Stift eine Einheit herausragen.
+1. Halte die Blöcke fest.
+2. Stecke beide blauen Stifte mit dem langen Ende voran von außen ein.
+3. Halte am Kragen an und lass an jeder Motorlasche eine Einheit überstehen.
 
 :::
 
-[LEGO 41, 43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=41)
+[LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=41) · [LEGO 43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=43)
 
 ::: {.views}
 
@@ -3450,6 +3498,7 @@
 
 1. Add the grey block, then the second dark one.
 2. Leave the tip flush with the lower block.
+3. The grey spacer keeps the dark blocks one stud apart.
 
 :::
 
@@ -3459,6 +3508,7 @@
 
 1. Sett på den grå klossen, så den andre mørke.
 2. La spissen flukte med den nederste klossen.
+3. Den grå klossen holder én enhet mellom de mørke klossene.
 
 :::
 
@@ -3468,6 +3518,7 @@
 
 1. Добавьте серый блок, затем второй тёмный.
 2. Конец оси вровень с нижним блоком.
+3. Серый блок оставляет зазор в один модуль между тёмными блоками.
 
 :::
 
@@ -3477,6 +3528,7 @@
 
 1. Stecke den grauen und dann den zweiten dunklen Block auf.
 2. Die Spitze schließt unten bündig ab.
+3. Der graue Abstandhalter lässt eine Einheit Platz zwischen den dunklen Blöcken.
 
 :::
 
@@ -3642,8 +3694,9 @@
 
 ## 79 · Gyro and rear motor
 
-1. Push two long blue pins in from outside.
-2. Leave one stud of each pin sticking out.
+1. Hold the blocks in place.
+2. Insert both blue pins from outside, long ends first.
+3. Stop at the collars with one stud outside each motor tab.
 
 :::
 
@@ -3651,8 +3704,9 @@
 
 ## 79 · Gyro og bakre motor
 
-1. Skyv to lange blå pinner inn utenfra.
-2. La én enhet av hver pinne stikke ut.
+1. Hold klossene på plass.
+2. Sett inn begge de blå pinnene utenfra med den lange enden først.
+3. Stopp ved kragene med én enhet utenfor hvert motorfeste.
 
 :::
 
@@ -3660,8 +3714,9 @@
 
 ## 79 · Гироскоп и задний мотор
 
-1. Вставьте два длинных синих штифта снаружи.
-2. Оставьте по одному модулю снаружи.
+1. Придерживайте блоки.
+2. Вставьте снаружи оба синих штифта длинными концами вперёд.
+3. Остановитесь у буртиков, оставив по одному модулю за каждым выступом мотора.
 
 :::
 
@@ -3669,12 +3724,13 @@
 
 ## 79 · Gyrosensor und hinterer Motor
 
-1. Schiebe zwei lange blaue Stifte von außen ein.
-2. Lass jeden Stift eine Einheit herausragen.
+1. Halte die Blöcke fest.
+2. Stecke beide blauen Stifte mit dem langen Ende voran von außen ein.
+3. Halte am Kragen an und lass an jeder Motorlasche eine Einheit überstehen.
 
 :::
 
-[LEGO 41, 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=41)
+[LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=41) · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=45)
 
 ::: {.views}
 
@@ -3829,7 +3885,7 @@
 ## 83 · Gyro and rear motor
 
 1. Plug a 25 cm cable into the gyro.
-2. Run it upwards between the motors for port 2.
+2. Lead it up between the motors and hold the free end in front for port 2.
 
 :::
 
@@ -3838,7 +3894,7 @@
 ## 83 · Gyro og bakre motor
 
 1. Koble en 25 cm kabel til gyroen.
-2. Før den opp mellom motorene til port 2.
+2. Før kabelen opp mellom motorene og hold den frie enden foran til port 2.
 
 :::
 
@@ -3847,7 +3903,7 @@
 ## 83 · Гироскоп и задний мотор
 
 1. Подключите кабель 25 см к гироскопу.
-2. Поднимите его между моторами к порту 2.
+2. Проведите кабель вверх между моторами и держите свободный конец спереди для порта 2.
 
 :::
 
@@ -3856,7 +3912,7 @@
 ## 83 · Gyrosensor und hinterer Motor
 
 1. Stecke ein 25 cm langes Kabel in den Gyro.
-2. Führe es zwischen den Motoren nach oben für Anschluss 2.
+2. Führe das Kabel zwischen den Motoren hoch und halte das freie Ende vorne für Anschluss 2 bereit.
 
 :::
 
@@ -4116,6 +4172,7 @@
 
 1. Slip the touch sensor tab between the motor tabs.
 2. Point the red button backwards.
+3. Line up the round hole in the tab with both motor holes.
 
 :::
 
@@ -4125,6 +4182,7 @@
 
 1. Skyv festet på trykksensoren mellom motorfestene.
 2. Den røde knappen peker bakover.
+3. Rett det runde hullet i festet inn mot begge motorhullene.
 
 :::
 
@@ -4134,6 +4192,7 @@
 
 1. Вставьте крепление датчика касания между выступами мотора.
 2. Красная кнопка смотрит назад.
+3. Совместите круглое отверстие выступа с обоими отверстиями мотора.
 
 :::
 
@@ -4143,6 +4202,7 @@
 
 1. Schiebe die Lasche des Berührungssensors zwischen die Motorlaschen.
 2. Der rote Knopf zeigt nach hinten.
+3. Richte das runde Loch der Lasche an beiden Motorlöchern aus.
 
 :::
 
@@ -4261,6 +4321,7 @@
 ## 92 · Gyro and rear motor
 
 1. Plug a 25 cm cable into the touch sensor for port 3.
+2. Bring the loose end up past the knob wheel and hold it in front.
 
 :::
 
@@ -4269,6 +4330,7 @@
 ## 92 · Gyro og bakre motor
 
 1. Koble en 25 cm kabel til trykksensoren for port 3.
+2. Før den frie enden opp forbi knotthjulet og hold den foran.
 
 :::
 
@@ -4277,6 +4339,7 @@
 ## 92 · Гироскоп и задний мотор
 
 1. Подключите кабель 25 см к датчику касания для порта 3.
+2. Поднимите свободный конец мимо кулачкового колеса и держите спереди.
 
 :::
 
@@ -4285,6 +4348,7 @@
 ## 92 · Gyrosensor und hinterer Motor
 
 1. Stecke ein 25 cm langes Kabel für Anschluss 3 in den Berührungssensor.
+2. Führe das freie Ende am Knopfrad vorbei nach oben und halte es vorne.
 
 :::
 
@@ -4304,8 +4368,8 @@
 
 ## 93 · Gyro and rear motor
 
-1. Seat the four corner pins in the grey L beams.
-2. Keep both leads clear of the knob wheel.
+1. Hold both leads above the drive motors, clear of the knob wheel.
+2. Seat the four corner pins in the grey L beams.
 
 :::
 
@@ -4313,8 +4377,8 @@
 
 ## 93 · Gyro og bakre motor
 
-1. Trykk de fire hjørnepinnene inn i de grå L-bjelkene.
-2. Hold begge kablene unna knotthjulet.
+1. Hold begge kablene over drivmotorene, unna knotthjulet.
+2. Trykk de fire hjørnepinnene inn i de grå L-bjelkene.
 
 :::
 
@@ -4322,8 +4386,8 @@
 
 ## 93 · Гироскоп и задний мотор
 
-1. Вставьте четыре штифта уголков в серые балки.
-2. Отведите оба кабеля от шестерни.
+1. Держите оба кабеля над ходовыми моторами, в стороне от кулачкового колеса.
+2. Вставьте четыре угловых штифта в серые Г-образные балки.
 
 :::
 
@@ -4331,8 +4395,8 @@
 
 ## 93 · Gyrosensor und hinterer Motor
 
-1. Stecke die vier Eckstifte in die grauen Winkel.
-2. Halte beide Kabel vom Knopfrad fern.
+1. Halte beide Kabel über den Antriebsmotoren vom Knopfrad fern.
+2. Drücke die vier Eckstifte in die grauen L-Balken.
 
 :::
 
@@ -4856,6 +4920,7 @@
 
 1. Fit the unit onto the black pin and long axle.
 2. Turn the side wheel so its knobs enter the gaps of the middle wheel.
+3. Check that the side wheel turns with the middle wheel.
 
 :::
 
@@ -4865,6 +4930,7 @@
 
 1. Sett enheten på den svarte pinnen og den lange akslingen.
 2. Drei sidehjulet så knottene går inn mellom knottene på midthjulet.
+3. Sjekk at sidehjulet dreier med midthjulet.
 
 :::
 
@@ -4874,6 +4940,7 @@
 
 1. Установите узел на чёрный штифт и длинную ось.
 2. Поверните боковую шестерню выступами между выступами средней.
+3. Проверьте, что боковая шестерня вращается вместе со средней.
 
 :::
 
@@ -4883,6 +4950,7 @@
 
 1. Stecke die Einheit auf den schwarzen Stift und die lange Achse.
 2. Drehe das Seitenrad, bis seine Knöpfe in die Lücken des mittleren Rads greifen.
+3. Prüfe, ob sich das Seitenrad mit dem mittleren Rad dreht.
 
 :::
 
@@ -5046,6 +5114,7 @@
 
 1. Fit the unit onto the black pin and long axle.
 2. Turn the side wheel so its knobs enter the gaps of the middle wheel.
+3. Check that the side wheel turns with the middle wheel.
 
 :::
 
@@ -5055,6 +5124,7 @@
 
 1. Sett enheten på den svarte pinnen og den lange akslingen.
 2. Drei sidehjulet så knottene går inn mellom knottene på midthjulet.
+3. Sjekk at sidehjulet dreier med midthjulet.
 
 :::
 
@@ -5064,6 +5134,7 @@
 
 1. Установите узел на чёрный штифт и длинную ось.
 2. Поверните боковую шестерню выступами между выступами средней.
+3. Проверьте, что боковая шестерня вращается вместе со средней.
 
 :::
 
@@ -5073,6 +5144,7 @@
 
 1. Stecke die Einheit auf den schwarzen Stift und die lange Achse.
 2. Drehe das Seitenrad, bis seine Knöpfe in die Lücken des mittleren Rads greifen.
+3. Prüfe, ob sich das Seitenrad mit dem mittleren Rad dreht.
 
 :::
 
@@ -5280,8 +5352,9 @@
 
 ## 114 · Gyro and rear motor
 
-1. Pass the rails under the motor.
-2. Press the red pins down into the grey corners.
+1. Hold the robot upright with the rear facing you.
+2. Lower one rail on each side of the motor.
+3. Press the red pins down into the grey corners.
 
 :::
 
@@ -5289,8 +5362,9 @@
 
 ## 114 · Gyro og bakre motor
 
-1. Før stengene under motoren.
-2. Trykk de røde pinnene ned i de grå hjørnene.
+1. Hold roboten oppreist med baksiden mot deg.
+2. Senk én stang på hver side av motoren.
+3. Trykk de røde pinnene ned i de grå hjørnene.
 
 :::
 
@@ -5298,8 +5372,9 @@
 
 ## 114 · Гироскоп и задний мотор
 
-1. Заведите оси под мотор.
-2. Вставьте красные штифты сверху в серые уголки.
+1. Держите робота вертикально задней стороной к себе.
+2. Опустите по одной оси с каждой стороны мотора.
+3. Вставьте красные штифты сверху в серые уголки.
 
 :::
 
@@ -5307,8 +5382,9 @@
 
 ## 114 · Gyrosensor und hinterer Motor
 
-1. Führe die Stangen unter dem Motor durch.
-2. Drücke die roten Stifte nach unten in die grauen Ecken.
+1. Halte den Roboter aufrecht mit der Rückseite zu dir.
+2. Senke je eine Stange auf jeder Seite des Motors ab.
+3. Drücke die roten Stifte nach unten in die grauen Ecken.
 
 :::
 
@@ -5424,8 +5500,8 @@
 
 ## 117 · Tilted EV3 brick
 
-1. Fit the grey pin with a hole at the bend.
-2. Leave the outer pin exposed.
+1. Put the grey pin with a hole in the first round hole beside the cross at the short end.
+2. Leave the outer end free.
 
 :::
 
@@ -5433,8 +5509,8 @@
 
 ## 117 · Skrå EV3-kloss
 
-1. Fest den grå pinnen med hull i bøyen.
-2. La den ytre pinnen stikke ut.
+1. Sett den grå pinnen med hull i det første runde hullet ved krysset på kortsiden.
+2. La den ytre enden være fri.
 
 :::
 
@@ -5442,8 +5518,8 @@
 
 ## 117 · Наклонный блок EV3
 
-1. Вставьте серый штифт с отверстием на изгибе.
-2. Наружный конец выступает.
+1. Вставьте серый штифт с ушком в первое круглое отверстие у креста на коротком конце.
+2. Оставьте наружный конец свободным.
 
 :::
 
@@ -5451,8 +5527,8 @@
 
 ## 117 · Geneigter EV3-Stein
 
-1. Setze den grauen Stift mit Öse am Knick ein.
-2. Der äußere Stift bleibt frei.
+1. Stecke den grauen Stift mit Loch in das erste runde Loch neben dem Kreuz am kurzen Ende.
+2. Lass das äußere Ende frei.
 
 :::
 
@@ -5523,6 +5599,7 @@
 ## 119 · Tilted EV3 brick
 
 1. Plug a 25 cm cable into the right large motor for port A.
+2. Take the cable up inside the post, then hold its end behind the post.
 
 :::
 
@@ -5531,6 +5608,7 @@
 ## 119 · Skrå EV3-kloss
 
 1. Koble en 25 cm kabel til den høyre store motoren for port A.
+2. Før kabelen opp på innsiden av støtten og hold enden bak støtten.
 
 :::
 
@@ -5539,6 +5617,7 @@
 ## 119 · Наклонный блок EV3
 
 1. Подключите к правому большому мотору кабель 25 см для порта A.
+2. Проведите кабель вверх с внутренней стороны стойки и держите конец за ней.
 
 :::
 
@@ -5547,6 +5626,7 @@
 ## 119 · Geneigter EV3-Stein
 
 1. Stecke ein 25 cm langes Kabel für Anschluss A in den rechten großen Motor.
+2. Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze.
 
 :::
 
@@ -5934,8 +6014,8 @@
 
 ## 128 · Tilted EV3 brick
 
-1. Fit the grey pin with a hole at the bend.
-2. Leave the outer pin exposed.
+1. Put the grey pin with a hole in the first round hole beside the cross at the short end.
+2. Leave the outer end free.
 
 :::
 
@@ -5943,8 +6023,8 @@
 
 ## 128 · Skrå EV3-kloss
 
-1. Fest den grå pinnen med hull i bøyen.
-2. La den ytre pinnen stikke ut.
+1. Sett den grå pinnen med hull i det første runde hullet ved krysset på kortsiden.
+2. La den ytre enden være fri.
 
 :::
 
@@ -5952,8 +6032,8 @@
 
 ## 128 · Наклонный блок EV3
 
-1. Вставьте серый штифт с отверстием на изгибе.
-2. Наружный конец выступает.
+1. Вставьте серый штифт с ушком в первое круглое отверстие у креста на коротком конце.
+2. Оставьте наружный конец свободным.
 
 :::
 
@@ -5961,8 +6041,8 @@
 
 ## 128 · Geneigter EV3-Stein
 
-1. Setze den grauen Stift mit Öse am Knick ein.
-2. Der äußere Stift bleibt frei.
+1. Stecke den grauen Stift mit Loch in das erste runde Loch neben dem Kreuz am kurzen Ende.
+2. Lass das äußere Ende frei.
 
 :::
 
@@ -5982,8 +6062,9 @@
 
 ## 129 · Tilted EV3 brick
 
-1. Press the post onto the motor bracket.
-2. Check that the pins seat fully.
+1. Guide both free red ends into the outer holes of the black T.
+2. Align the blue and tan pins with the motor bracket.
+3. Press the post straight in.
 
 :::
 
@@ -5991,8 +6072,9 @@
 
 ## 129 · Skrå EV3-kloss
 
-1. Trykk støtten på motorfestet.
-2. Sjekk at pinnene går helt inn.
+1. Før begge de frie røde endene inn i ytterhullene på den svarte T-bjelken.
+2. Rett den blå og den beige pinnen inn mot motorfestet.
+3. Trykk støtten rett inn.
 
 :::
 
@@ -6000,8 +6082,9 @@
 
 ## 129 · Наклонный блок EV3
 
-1. Прижмите стойку к креплению мотора.
-2. Вставьте штифты до упора.
+1. Направьте оба свободных красных конца в крайние отверстия чёрной Т-балки.
+2. Совместите синий и бежевый штифты с отверстиями крепления мотора.
+3. Вставьте стойку до упора без перекоса.
 
 :::
 
@@ -6009,8 +6092,9 @@
 
 ## 129 · Geneigter EV3-Stein
 
-1. Drücke die Stütze auf den Motorhalter.
-2. Prüfe den festen Sitz der Stifte.
+1. Führe beide freien roten Enden in die äußeren Löcher des schwarzen T.
+2. Richte den blauen und den beigen Stift am Motorhalter aus.
+3. Drücke die Stütze gerade hinein.
 
 :::
 
@@ -6033,6 +6117,7 @@
 ## 130 · Tilted EV3 brick
 
 1. Plug a 25 cm cable into the left large motor for port D.
+2. Take the cable up inside the post, then hold its end behind the post.
 
 :::
 
@@ -6041,6 +6126,7 @@
 ## 130 · Skrå EV3-kloss
 
 1. Koble en 25 cm kabel til den venstre store motoren for port D.
+2. Før kabelen opp på innsiden av støtten og hold enden bak støtten.
 
 :::
 
@@ -6049,6 +6135,7 @@
 ## 130 · Наклонный блок EV3
 
 1. Подключите к левому большому мотору кабель 25 см для порта D.
+2. Проведите кабель вверх с внутренней стороны стойки и держите конец за ней.
 
 :::
 
@@ -6057,6 +6144,7 @@
 ## 130 · Geneigter EV3-Stein
 
 1. Stecke ein 25 cm langes Kabel für Anschluss D in den linken großen Motor.
+2. Führe das Kabel innen an der Stütze hoch und halte das Ende hinter der Stütze.
 
 :::
 
@@ -6304,7 +6392,7 @@
 
 ## 136 · Tilted EV3 brick
 
-1. Fit a black pin in the corner of the white L.
+1. Put the black pin in the last hole on the longer arm of the white L.
 
 :::
 
@@ -6312,7 +6400,7 @@
 
 ## 136 · Skrå EV3-kloss
 
-1. Sett en svart pinne i hjørnet på den hvite L-bjelken.
+1. Sett den svarte pinnen i det siste hullet på den lengste armen av den hvite L-bjelken.
 
 :::
 
@@ -6320,7 +6408,7 @@
 
 ## 136 · Наклонный блок EV3
 
-1. Вставьте чёрный штифт в угол белой Г-образной балки.
+1. Вставьте чёрный штифт в крайнее отверстие длинной стороны белой Г-образной балки.
 
 :::
 
@@ -6328,7 +6416,7 @@
 
 ## 136 · Geneigter EV3-Stein
 
-1. Stecke einen schwarzen Stift in die Ecke des weißen Winkels.
+1. Stecke den schwarzen Stift ins letzte Loch am längeren Schenkel des weißen L-Balkens.
 
 :::
 
@@ -6445,7 +6533,7 @@
 ## 139 · Tilted EV3 brick
 
 1. Plug a 35 cm cable into each of ports 1 and 4.
-2. Leave both free ends behind the EV3.
+2. Hold the loose ends above the front of the EV3.
 
 :::
 
@@ -6454,7 +6542,7 @@
 ## 139 · Skrå EV3-kloss
 
 1. Sett en 35 cm kabel i hver av portene 1 og 4.
-2. La begge frie ender ligge bak EV3.
+2. Hold de frie endene over forsiden av EV3.
 
 :::
 
@@ -6463,7 +6551,7 @@
 ## 139 · Наклонный блок EV3
 
 1. Подключите по кабелю 35 см к портам 1 и 4.
-2. Оставьте свободные концы позади EV3.
+2. Держите свободные концы над передней стороной блока EV3.
 
 :::
 
@@ -6472,7 +6560,7 @@
 ## 139 · Geneigter EV3-Stein
 
 1. Stecke je ein 35 cm langes Kabel in Anschluss 1 und 4.
-2. Lege beide freien Enden hinter den EV3.
+2. Halte die freien Enden über die Vorderseite des EV3.
 
 :::
 
@@ -6492,8 +6580,9 @@
 
 ## 140 · Tilted EV3 brick
 
-1. Place the EV3 on both side pins with the buttons towards the wheels.
-2. Keep the leads out of the joints.
+1. Hold leads 1 and 4 high and keep A and D behind the posts.
+2. Keep 2 and 3 together above the front guide.
+3. Slide the EV3 onto both pins with the buttons towards the wheels.
 
 :::
 
@@ -6501,8 +6590,9 @@
 
 ## 140 · Skrå EV3-kloss
 
-1. Sett EV3 på begge sidepinnene med knappene mot hjulene.
-2. Hold kablene unna festene.
+1. Hold kablene 1 og 4 oppe og A og D bak støttene.
+2. Hold 2 og 3 sammen over den fremre føringen.
+3. Skyv EV3 inn på begge pinnene med knappene mot hjulene.
 
 :::
 
@@ -6510,8 +6600,9 @@
 
 ## 140 · Наклонный блок EV3
 
-1. Установите EV3 на два боковых штифта кнопками к колёсам.
-2. Не зажимайте кабели.
+1. Держите кабели 1 и 4 вверху, а A и D за стойками.
+2. Держите 2 и 3 вместе над передней направляющей.
+3. Наденьте EV3 на оба штифта кнопками к колёсам.
 
 :::
 
@@ -6519,8 +6610,9 @@
 
 ## 140 · Geneigter EV3-Stein
 
-1. Setze den EV3 mit den Tasten zu den Rädern auf beide Seitenstifte.
-2. Klemme keine Kabel ein.
+1. Halte die Kabel 1 und 4 oben und A und D hinter den Stützen.
+2. Halte 2 und 3 zusammen über der vorderen Führung.
+3. Schiebe den EV3 mit den Tasten zu den Rädern auf beide Stifte.
 
 :::
 
@@ -6541,7 +6633,7 @@
 ## 141 · Tilted EV3 brick
 
 1. Connect the right motor to A and the left motor to D.
-2. Keep the leads clear of the gears.
+2. Run both leads up the back, keeping A closer to the EV3 where they cross.
 
 :::
 
@@ -6550,7 +6642,7 @@
 ## 141 · Skrå EV3-kloss
 
 1. Koble høyre motor til A og venstre motor til D.
-2. Hold kablene unna tannhjulene.
+2. Før begge kablene opp bak med A nærmest EV3 der de krysser hverandre.
 
 :::
 
@@ -6559,7 +6651,7 @@
 ## 141 · Наклонный блок EV3
 
 1. Подключите правый мотор к A, левый к D.
-2. Отведите кабели от шестерён.
+2. Проведите оба кабеля сзади вверх, оставив A ближе к блоку EV3 в месте пересечения.
 
 :::
 
@@ -6568,7 +6660,7 @@
 ## 141 · Geneigter EV3-Stein
 
 1. Verbinde den rechten Motor mit A und den linken mit D.
-2. Halte die Kabel von den Zahnrädern fern.
+2. Führe beide Kabel hinten hoch und halte A an der Kreuzung näher am EV3.
 
 :::
 
@@ -6589,7 +6681,7 @@
 ## 142 · Tilted EV3 brick
 
 1. Connect the gyro to 2 and the touch sensor to 3.
-2. Loop the leads behind the front guide.
+2. Keep both loops above the front guide, between leads 1 and 4.
 
 :::
 
@@ -6598,7 +6690,7 @@
 ## 142 · Skrå EV3-kloss
 
 1. Koble gyroen til 2 og trykksensoren til 3.
-2. Før kablene i en løkke bak den fremre føringen.
+2. Hold begge løkkene over den fremre føringen mellom kablene 1 og 4.
 
 :::
 
@@ -6607,7 +6699,7 @@
 ## 142 · Наклонный блок EV3
 
 1. Подключите гироскоп к 2, датчик касания к 3.
-2. Уложите кабели петлёй за передней направляющей.
+2. Расположите обе петли над передней направляющей между кабелями 1 и 4.
 
 :::
 
@@ -6616,7 +6708,7 @@
 ## 142 · Geneigter EV3-Stein
 
 1. Verbinde den Gyro mit 2 und den Berührungssensor mit 3.
-2. Führe die Kabel hinter der vorderen Führung entlang.
+2. Halte beide Schlaufen über der vorderen Führung zwischen den Kabeln 1 und 4.
 
 :::
 
@@ -6822,6 +6914,7 @@
 
 1. Start a shoulder on the table.
 2. Insert two black pins from inside the frame.
+3. Leave the rear hole free for the red pin until the frame is on the robot.
 
 :::
 
@@ -6831,6 +6924,7 @@
 
 1. Start på en skulder på bordet.
 2. Sett inn to svarte pinner fra innsiden av rammen.
+3. La det bakre hullet til den røde pinnen stå åpent til rammen sitter på roboten.
 
 :::
 
@@ -6840,6 +6934,7 @@
 
 1. Соберите плечо на столе.
 2. Вставьте два чёрных штифта изнутри рамы.
+3. Оставьте заднее отверстие для красного штифта свободным до установки рамы на робота.
 
 :::
 
@@ -6849,6 +6944,7 @@
 
 1. Beginne eine Schulter auf dem Tisch.
 2. Stecke zwei schwarze Stifte von innen in den Rahmen.
+3. Lass das hintere Loch für den roten Stift frei, bis der Rahmen am Roboter sitzt.
 
 :::
 
@@ -6868,7 +6964,8 @@
 
 ## 148 · Colour sensor arm
 
-1. Slide the black turntable ring onto both pins, teeth outside the frame.
+1. From inside the frame, slide the black ring up onto both pin tips.
+2. Keep the teeth outside the frame for the grey fork.
 
 :::
 
@@ -6876,7 +6973,8 @@
 
 ## 148 · Arm med fargesensor
 
-1. Tre den svarte dreiekransen på begge pinnene med tennene utenfor rammen.
+1. Skyv den svarte ringen opp på begge pinnene fra innsiden av rammen.
+2. La tennene være utenfor rammen på siden for den grå gaffelen.
 
 :::
 
@@ -6884,7 +6982,8 @@
 
 ## 148 · Рука с датчиком цвета
 
-1. Наденьте чёрное поворотное кольцо на оба штифта зубцами наружу.
+1. Изнутри рамки надвиньте чёрное кольцо вверх на концы обоих штифтов.
+2. Зубья должны быть снаружи рамки со стороны серой вилки.
 
 :::
 
@@ -6892,15 +6991,18 @@
 
 ## 148 · Arm mit Farbsensor
 
-1. Setze den schwarzen Drehkranz auf beide Stifte, mit den Zähnen außen am Rahmen.
+1. Schiebe den schwarzen Ring von innen im Rahmen nach oben auf beide Stiftenden.
+2. Die Zähne bleiben außen auf der Seite der grauen Gabel.
 
 :::
 
-[LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84)
+[LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84) · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=85)
 
 ::: {.views}
 
 ![148](../../../../../robots/gyro-boy/guide/148.webp)
+
+![148 · +](../../../../../robots/gyro-boy/guide/148-d.webp)
 
 :::
 
@@ -6944,7 +7046,7 @@
 
 :::
 
-[LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84)
+[LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84) · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=85)
 
 ::: {.views}
 
@@ -6960,8 +7062,9 @@
 
 ## 150 · Colour sensor arm
 
-1. Centre the two blue pins in the fork.
-2. Turn the fork diagonally as shown.
+1. Turn the fork diagonally as shown.
+2. Push both blue pins in long end first, up to the collar.
+3. Leave one stud free on each side.
 
 :::
 
@@ -6969,8 +7072,9 @@
 
 ## 150 · Arm med fargesensor
 
-1. Sentrer de to blå pinnene i gaffelen.
-2. Drei gaffelen på skrå som vist.
+1. Drei gaffelen på skrå som vist.
+2. Skyv begge de blå pinnene inn med den lange enden først, helt til kragen.
+3. La én enhet stikke ut på hver side.
 
 :::
 
@@ -6978,8 +7082,9 @@
 
 ## 150 · Рука с датчиком цвета
 
-1. Вставьте два синих штифта по центру вилки.
-2. Поверните вилку по диагонали, как на рисунке.
+1. Поверните вилку по диагонали, как показано.
+2. Вставьте синие штифты длинными концами вперёд до буртиков.
+3. Оставьте по одному модулю с каждой стороны.
 
 :::
 
@@ -6987,12 +7092,13 @@
 
 ## 150 · Arm mit Farbsensor
 
-1. Setze die beiden blauen Stifte mittig in die Gabel.
-2. Drehe sie wie abgebildet schräg.
+1. Drehe die Gabel wie abgebildet schräg.
+2. Stecke beide blauen Stifte mit dem langen Ende voran bis zum Kragen ein.
+3. Lass auf jeder Seite eine Einheit frei.
 
 :::
 
-[LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84)
+[LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84) · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=85)
 
 ::: {.views}
 
@@ -7080,7 +7186,7 @@
 
 :::
 
-[LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=85)
+[LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84) · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=85)
 
 ::: {.views}
 
@@ -7099,7 +7205,8 @@
 ## 153 · Colour sensor arm
 
 1. Push the red axle into the black connector.
-2. Centre the long blue pin in its round hole.
+2. Insert the blue pin into the round hole, long end first.
+3. Stop at the collar with one stud free on each side.
 
 :::
 
@@ -7108,7 +7215,8 @@
 ## 153 · Arm med fargesensor
 
 1. Skyv den røde akslingen inn i den svarte koblingen.
-2. Sentrer den lange blå pinnen i det runde hullet.
+2. Sett den blå pinnen i det runde hullet med den lange enden først.
+3. Stopp ved kragen med én enhet fri på hver side.
 
 :::
 
@@ -7117,7 +7225,8 @@
 ## 153 · Рука с датчиком цвета
 
 1. Вставьте красную ось в чёрный соединитель.
-2. Вставьте длинный синий штифт по центру круглого отверстия.
+2. Вставьте синий штифт в круглое отверстие длинным концом вперёд.
+3. Вставьте до буртика, оставив по одному модулю с каждой стороны.
 
 :::
 
@@ -7126,7 +7235,8 @@
 ## 153 · Arm mit Farbsensor
 
 1. Stecke die rote Achse in den schwarzen Verbinder.
-2. Setze den langen blauen Stift mittig ins runde Loch.
+2. Stecke den blauen Stift mit dem langen Ende voran ins runde Loch.
+3. Halte am Kragen an und lass auf jeder Seite eine Einheit frei.
 
 :::
 
@@ -7818,7 +7928,8 @@
 
 ## 168 · Colour sensor arm
 
-1. Slide the sensor fork over the free cross hole of the short beam.
+1. Lower the sensor fork from above, one prong on each side of the short beam.
+2. Align both holes with the free cross hole.
 
 :::
 
@@ -7826,7 +7937,8 @@
 
 ## 168 · Arm med fargesensor
 
-1. Skyv gaffelen på sensoren over det ledige krysshullet i den korte bjelken.
+1. Senk sensorgaffelen ovenfra med én arm på hver side av den korte bjelken.
+2. Rett begge hullene inn mot det ledige krysshullet.
 
 :::
 
@@ -7834,7 +7946,8 @@
 
 ## 168 · Рука с датчиком цвета
 
-1. Надвиньте вилку датчика на свободное крестовое отверстие короткой балки.
+1. Опустите вилку датчика сверху так, чтобы короткая балка оказалась между зубцами.
+2. Совместите оба отверстия со свободным крестообразным отверстием.
 
 :::
 
@@ -7842,7 +7955,8 @@
 
 ## 168 · Arm mit Farbsensor
 
-1. Schiebe die Sensorgabel über das freie Kreuzloch des kurzen Balkens.
+1. Senke die Sensorgabel von oben mit je einer Zinke auf jeder Seite des kurzen Balkens.
+2. Richte beide Löcher am freien Kreuzloch aus.
 
 :::
 
@@ -7851,6 +7965,8 @@
 ::: {.views}
 
 ![168](../../../../../robots/gyro-boy/guide/168.webp)
+
+![168 · +](../../../../../robots/gyro-boy/guide/168-d.webp)
 
 :::
 
@@ -7862,8 +7978,8 @@
 
 ## 169 · Colour sensor arm
 
-1. Slide the second short axle through the fork into the dark block.
-2. Check both axles are parallel.
+1. From the other side, slide the second axle through the dark block, fork and short beam.
+2. Leave the ends flush and the axles parallel.
 
 :::
 
@@ -7871,8 +7987,8 @@
 
 ## 169 · Arm med fargesensor
 
-1. Tre den andre korte akslingen gjennom gaffelen inn i den mørke klossen.
-2. Sjekk at begge akslingene er parallelle.
+1. Skyv den andre akslingen fra motsatt side gjennom den mørke klossen, gaffelen og den korte bjelken.
+2. La endene flukte og akslingene være parallelle.
 
 :::
 
@@ -7880,8 +7996,8 @@
 
 ## 169 · Рука с датчиком цвета
 
-1. Вставьте вторую короткую ось через вилку в тёмный блок.
-2. Проверьте параллельность осей.
+1. С другой стороны вставьте вторую ось через тёмный блок, вилку и короткую балку.
+2. Выровняйте концы заподлицо и проверьте параллельность осей.
 
 :::
 
@@ -7889,8 +8005,8 @@
 
 ## 169 · Arm mit Farbsensor
 
-1. Schiebe die zweite kurze Achse durch die Gabel in den dunklen Block.
-2. Beide Achsen verlaufen parallel.
+1. Schiebe die zweite Achse von der anderen Seite durch den dunklen Block, die Gabel und den kurzen Balken.
+2. Beide Enden schließen bündig ab und die Achsen liegen parallel.
 
 :::
 
@@ -8058,6 +8174,7 @@
 
 1. Start a shoulder on the table.
 2. Insert two black pins from inside the frame.
+3. Leave the rear hole free for the red pin until the frame is on the robot.
 
 :::
 
@@ -8067,6 +8184,7 @@
 
 1. Start på en skulder på bordet.
 2. Sett inn to svarte pinner fra innsiden av rammen.
+3. La det bakre hullet til den røde pinnen stå åpent til rammen sitter på roboten.
 
 :::
 
@@ -8076,6 +8194,7 @@
 
 1. Соберите плечо на столе.
 2. Вставьте два чёрных штифта изнутри рамы.
+3. Оставьте заднее отверстие для красного штифта свободным до установки рамы на робота.
 
 :::
 
@@ -8085,6 +8204,7 @@
 
 1. Beginne eine Schulter auf dem Tisch.
 2. Stecke zwei schwarze Stifte von innen in den Rahmen.
+3. Lass das hintere Loch für den roten Stift frei, bis der Rahmen am Roboter sitzt.
 
 :::
 
@@ -8104,7 +8224,8 @@
 
 ## 174 · Ultrasonic arm and stand
 
-1. Slide the black turntable ring onto both pins, teeth outside the frame.
+1. From inside the frame, slide the black ring up onto both pin tips.
+2. Keep the teeth outside the frame for the grey fork.
 
 :::
 
@@ -8112,7 +8233,8 @@
 
 ## 174 · Ultralydarm og stativ
 
-1. Tre den svarte dreiekransen på begge pinnene med tennene utenfor rammen.
+1. Skyv den svarte ringen opp på begge pinnene fra innsiden av rammen.
+2. La tennene være utenfor rammen på siden for den grå gaffelen.
 
 :::
 
@@ -8120,7 +8242,8 @@
 
 ## 174 · Ультразвуковой датчик и подставка
 
-1. Наденьте чёрное поворотное кольцо на оба штифта зубцами наружу.
+1. Изнутри рамки надвиньте чёрное кольцо вверх на концы обоих штифтов.
+2. Зубья должны быть снаружи рамки со стороны серой вилки.
 
 :::
 
@@ -8128,15 +8251,18 @@
 
 ## 174 · Ultraschallarm und Ständer
 
-1. Setze den schwarzen Drehkranz auf beide Stifte, mit den Zähnen außen am Rahmen.
+1. Schiebe den schwarzen Ring von innen im Rahmen nach oben auf beide Stiftenden.
+2. Die Zähne bleiben außen auf der Seite der grauen Gabel.
 
 :::
 
-[LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100)
+[LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100) · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=101)
 
 ::: {.views}
 
 ![174](../../../../../robots/gyro-boy/guide/174.webp)
+
+![174 · +](../../../../../robots/gyro-boy/guide/174-d.webp)
 
 :::
 
@@ -8180,7 +8306,7 @@
 
 :::
 
-[LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100)
+[LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100) · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=101)
 
 ::: {.views}
 
@@ -8196,8 +8322,9 @@
 
 ## 176 · Ultrasonic arm and stand
 
-1. Centre the two blue pins in the fork.
-2. Turn the fork diagonally as shown.
+1. Turn the fork diagonally as shown.
+2. Push both blue pins in long end first, up to the collar.
+3. Leave one stud free on each side.
 
 :::
 
@@ -8205,8 +8332,9 @@
 
 ## 176 · Ultralydarm og stativ
 
-1. Sentrer de to blå pinnene i gaffelen.
-2. Drei gaffelen på skrå som vist.
+1. Drei gaffelen på skrå som vist.
+2. Skyv begge de blå pinnene inn med den lange enden først, helt til kragen.
+3. La én enhet stikke ut på hver side.
 
 :::
 
@@ -8214,8 +8342,9 @@
 
 ## 176 · Ультразвуковой датчик и подставка
 
-1. Вставьте два синих штифта по центру вилки.
-2. Поверните вилку по диагонали, как на рисунке.
+1. Поверните вилку по диагонали, как показано.
+2. Вставьте синие штифты длинными концами вперёд до буртиков.
+3. Оставьте по одному модулю с каждой стороны.
 
 :::
 
@@ -8223,12 +8352,13 @@
 
 ## 176 · Ultraschallarm und Ständer
 
-1. Setze die beiden blauen Stifte mittig in die Gabel.
-2. Drehe sie wie abgebildet schräg.
+1. Drehe die Gabel wie abgebildet schräg.
+2. Stecke beide blauen Stifte mit dem langen Ende voran bis zum Kragen ein.
+3. Lass auf jeder Seite eine Einheit frei.
 
 :::
 
-[LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100)
+[LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100) · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=101)
 
 ::: {.views}
 
@@ -8316,7 +8446,7 @@
 
 :::
 
-[LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=101)
+[LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100) · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=101)
 
 ::: {.views}
 
@@ -8335,7 +8465,8 @@
 ## 179 · Ultrasonic arm and stand
 
 1. Push the red axle into the black connector.
-2. Centre the long blue pin in its round hole.
+2. Insert the blue pin into the round hole, long end first.
+3. Stop at the collar with one stud free on each side.
 
 :::
 
@@ -8344,7 +8475,8 @@
 ## 179 · Ultralydarm og stativ
 
 1. Skyv den røde akslingen inn i den svarte koblingen.
-2. Sentrer den lange blå pinnen i det runde hullet.
+2. Sett den blå pinnen i det runde hullet med den lange enden først.
+3. Stopp ved kragen med én enhet fri på hver side.
 
 :::
 
@@ -8353,7 +8485,8 @@
 ## 179 · Ультразвуковой датчик и подставка
 
 1. Вставьте красную ось в чёрный соединитель.
-2. Вставьте длинный синий штифт по центру круглого отверстия.
+2. Вставьте синий штифт в круглое отверстие длинным концом вперёд.
+3. Вставьте до буртика, оставив по одному модулю с каждой стороны.
 
 :::
 
@@ -8362,7 +8495,8 @@
 ## 179 · Ultraschallarm und Ständer
 
 1. Stecke die rote Achse in den schwarzen Verbinder.
-2. Setze den langen blauen Stift mittig ins runde Loch.
+2. Stecke den blauen Stift mit dem langen Ende voran ins runde Loch.
+3. Halte am Kragen an und lass auf jeder Seite eine Einheit frei.
 
 :::
 
@@ -9054,7 +9188,8 @@
 
 ## 194 · Ultrasonic arm and stand
 
-1. Slide the sensor fork over the free cross hole of the short beam.
+1. Lower the sensor fork from above, one prong on each side of the short beam.
+2. Align both holes with the free cross hole.
 
 :::
 
@@ -9062,7 +9197,8 @@
 
 ## 194 · Ultralydarm og stativ
 
-1. Skyv gaffelen på sensoren over det ledige krysshullet i den korte bjelken.
+1. Senk sensorgaffelen ovenfra med én arm på hver side av den korte bjelken.
+2. Rett begge hullene inn mot det ledige krysshullet.
 
 :::
 
@@ -9070,7 +9206,8 @@
 
 ## 194 · Ультразвуковой датчик и подставка
 
-1. Надвиньте вилку датчика на свободное крестовое отверстие короткой балки.
+1. Опустите вилку датчика сверху так, чтобы короткая балка оказалась между зубцами.
+2. Совместите оба отверстия со свободным крестообразным отверстием.
 
 :::
 
@@ -9078,7 +9215,8 @@
 
 ## 194 · Ultraschallarm und Ständer
 
-1. Schiebe die Sensorgabel über das freie Kreuzloch des kurzen Balkens.
+1. Senke die Sensorgabel von oben mit je einer Zinke auf jeder Seite des kurzen Balkens.
+2. Richte beide Löcher am freien Kreuzloch aus.
 
 :::
 
@@ -9087,6 +9225,8 @@
 ::: {.views}
 
 ![194](../../../../../robots/gyro-boy/guide/194.webp)
+
+![194 · +](../../../../../robots/gyro-boy/guide/194-d.webp)
 
 :::
 
@@ -9098,8 +9238,8 @@
 
 ## 195 · Ultrasonic arm and stand
 
-1. Slide the second short axle through the fork into the dark block.
-2. Check both axles are parallel.
+1. From the other side, slide the second axle through the dark block, fork and short beam.
+2. Leave the ends flush and the axles parallel.
 
 :::
 
@@ -9107,8 +9247,8 @@
 
 ## 195 · Ultralydarm og stativ
 
-1. Tre den andre korte akslingen gjennom gaffelen inn i den mørke klossen.
-2. Sjekk at begge akslingene er parallelle.
+1. Skyv den andre akslingen fra motsatt side gjennom den mørke klossen, gaffelen og den korte bjelken.
+2. La endene flukte og akslingene være parallelle.
 
 :::
 
@@ -9116,8 +9256,8 @@
 
 ## 195 · Ультразвуковой датчик и подставка
 
-1. Вставьте вторую короткую ось через вилку в тёмный блок.
-2. Проверьте параллельность осей.
+1. С другой стороны вставьте вторую ось через тёмный блок, вилку и короткую балку.
+2. Выровняйте концы заподлицо и проверьте параллельность осей.
 
 :::
 
@@ -9125,8 +9265,8 @@
 
 ## 195 · Ultraschallarm und Ständer
 
-1. Schiebe die zweite kurze Achse durch die Gabel in den dunklen Block.
-2. Beide Achsen verlaufen parallel.
+1. Schiebe die zweite Achse von der anderen Seite durch den dunklen Block, die Gabel und den kurzen Balken.
+2. Beide Enden schließen bündig ab und die Achsen liegen parallel.
 
 :::
 
@@ -9292,9 +9432,9 @@
 
 ## 199 · Ultrasonic arm and stand
 
-1. Connect the medium motor to C with the 50 cm lead.
-2. Keep the loop above the rear guard and clear of the touch button.
-3. Tuck excess cable behind the EV3, away from both wheels.
+1. Plug the 50 cm lead into the medium motor.
+2. Loop it behind the EV3 and under the rear guard, clear of the red button.
+3. Bring the end up to C, clear of both wheels.
 
 :::
 
@@ -9302,9 +9442,9 @@
 
 ## 199 · Ultralydarm og stativ
 
-1. Koble den mellomstore motoren til C med kabelen på 50 cm.
-2. Hold løkken over det bakre vernet og unna trykknappen.
-3. Legg overflødig kabel bak EV3 og unna begge hjulene.
+1. Koble kabelen på 50 cm til den mellomstore motoren.
+2. Legg en løkke bak EV3 og under den bakre bøylen, unna den røde knappen.
+3. Før enden opp til C, unna begge hjulene.
 
 :::
 
@@ -9312,9 +9452,9 @@
 
 ## 199 · Ультразвуковой датчик и подставка
 
-1. Подключите средний мотор к C кабелем 50 см.
-2. Оставьте петлю над задней защитой подальше от кнопки.
-3. Уложите лишний кабель за EV3 подальше от обоих колёс.
+1. Подключите кабель 50 см к среднему мотору.
+2. Заведите петлю за EV3 и под заднюю скобу, в стороне от красной кнопки.
+3. Поднимите конец к порту C подальше от колёс.
 
 :::
 
@@ -9322,9 +9462,9 @@
 
 ## 199 · Ultraschallarm und Ständer
 
-1. Verbinde den mittleren Motor über das 50 cm lange Kabel mit C.
-2. Halte die Schlaufe über dem hinteren Bügel und vom Taster fern.
-3. Lege das übrige Kabel hinter den EV3, fern von beiden Rädern.
+1. Stecke das 50 cm lange Kabel in den mittleren Motor.
+2. Lege die Schlaufe hinter den EV3 und unter den hinteren Bügel, weg vom roten Knopf.
+3. Führe das Ende zu C hoch, weg von beiden Rädern.
 
 :::
 
@@ -9333,6 +9473,8 @@
 ::: {.views}
 
 ![199](../../../../../robots/gyro-boy/guide/199.webp)
+
+![199 · +](../../../../../robots/gyro-boy/guide/199-d.webp)
 
 :::
 
@@ -9392,8 +9534,8 @@
 
 ## 201 · Ultrasonic arm and stand
 
-1. Rest the touch sensor on the stand with both tyres on the table.
-2. Support the robot by hand and hold it still at startup.
+1. Rest the touch sensor housing on the stand with both tyres on the table.
+2. Hold the robot upright and still by hand at startup.
 3. Keep the motors off.
 
 :::
@@ -9402,9 +9544,9 @@
 
 ## 201 · Ultralydarm og stativ
 
-1. La trykksensoren hvile på stativet med begge dekk på bordet.
-2. Støtt roboten med hånden og hold den i ro ved oppstart.
-3. La motorene være av.
+1. La huset til trykksensoren hvile på stativet med begge dekkene på bordet.
+2. Hold roboten oppreist og helt i ro når den starter.
+3. La motorene være slått av.
 
 :::
 
@@ -9412,9 +9554,9 @@
 
 ## 201 · Ультразвуковой датчик и подставка
 
-1. Поставьте датчик касания на подставку, обе шины на стол.
-2. Придерживайте робота рукой и не двигайте при запуске.
-3. Не включайте моторы.
+1. Поставьте корпус датчика касания на подставку так, чтобы обе шины касались стола.
+2. При запуске удерживайте робота рукой вертикально и неподвижно.
+3. Оставьте моторы выключенными.
 
 :::
 
@@ -9422,8 +9564,8 @@
 
 ## 201 · Ultraschallarm und Ständer
 
-1. Lege den Tastsensor auf den Ständer, beide Reifen auf dem Tisch.
-2. Stütze den Roboter mit der Hand und halte ihn beim Start still.
+1. Lege das Gehäuse des Berührungssensors auf den Ständer, beide Reifen auf dem Tisch.
+2. Halte den Roboter beim Start mit der Hand aufrecht und still.
 3. Lass die Motoren ausgeschaltet.
 
 :::
@@ -9433,6 +9575,8 @@
 ::: {.views}
 
 ![201](../../../../../robots/gyro-boy/guide/201.webp)
+
+![201 · +](../../../../../robots/gyro-boy/guide/201-d.webp)
 
 :::
 

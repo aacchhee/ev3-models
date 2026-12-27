@@ -95,7 +95,8 @@ def publication(plan, doc):
         image = f'![{i}]({LINK}{i}.webp)'
         if row.get('detail'):
             image += f'\n\n![{i} · +]({LINK}{i}-d.webp)'
-        source = f'[LEGO {pages[key]}]({manual}#page={row["page"]})'
+        source = ' · '.join(f'[LEGO {page}]({manual}#page={page.split("–")[0]})'
+                            for page in pages[key].split(', '))
         qmd.extend([f'::::: {{#step-{i} .stage}}', ''])
         for language, heading, actions in zip(LANGUAGES, chapter, step['text'], strict=True):
             numbered = [f'{j}. {action}' for j, action in enumerate(actions, 1)]

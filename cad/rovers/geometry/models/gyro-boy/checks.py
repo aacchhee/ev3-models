@@ -95,9 +95,9 @@ def verify(path):
           [p.at(z=i) for p in m.parts(32526, 16) for i in (1,3)])
     match("motor corner pins", [p.at(0,1,z) for p in m.parts(55615, 17) for z in (0,2)],
           [p.at(i,0,4) for p in m.parts(32526, 16) for i in (0,2)])
-    match("inner ends of long drive pins", [p.at(x=-1) for p in m.parts(6558, 13)],
+    match("inner ends of long drive pins", [p.at(x=1) for p in m.parts(6558, 13)],
           [p.at(y=1) for p in m.parts(42003, 14, 15)])
-    match("outer ends of long drive pins", [p.at(x=1) for p in m.parts(6558, 13)],
+    match("outer ends of long drive pins", [p.at(x=-1) for p in m.parts(6558, 13)],
           [p.at(2,0,z*p.y.x) for p in m.parts(64179, 30, 37) for z in (1,3)])
     match("shoulder stops", [p.at(x=1) for p in m.parts(32054, 30, 37)],
           [tie.at(z=i) for i in (-5,5)])
