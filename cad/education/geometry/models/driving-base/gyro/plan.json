@@ -314,5 +314,6 @@
       "optional": 4,
       "routes": ["gyro"]
     }
-  ]
+  ],
+  "leadTrays": {"gyro-wire": [50, 1]}
 }

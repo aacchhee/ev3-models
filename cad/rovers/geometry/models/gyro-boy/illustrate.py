@@ -10,6 +10,7 @@ CAD = HERE.parents[3]
 sys.path[:0] = [str(CAD), str(CAD / 'variants'), str(CAD / 'variants/simple-sugo-standard')]
 import assembly as g
 import draw
+from lead_tray import add_leads
 from step_plan import load
 from generate import select_steps
 from finish import trim
@@ -142,7 +143,7 @@ def render(folder, numbers):
                 stand = []
             picture = draw.step(dest, n, prior, stand, step['eye'],
                                 arrows=step.get('arrows', ()), **options)
-        picture.save(dest, quality=91, method=4)
+        add_leads(picture, n, plan, step).save(dest, quality=91, method=4)
         trim(dest)
         print(n, step['id'], *draw.REPORT.get(n, ()), flush=True)
 

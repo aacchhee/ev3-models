@@ -13,6 +13,7 @@ SAVED = ROOT / "robots" / HERE.name / "guide"
 VARIANTS = CAD / "variants"
 sys.path[:0] = [str(CAD), str(VARIANTS), str(VARIANTS / "simple-sugo-standard"),
                 str(ROOT / "tools" / "hole-marks"), str(ROOT / "tools" / "routine-check")]
+from lead_tray import add_leads
 import step_plan
 from count_guide import norm, short
 from variants.generate import select_steps
@@ -147,6 +148,33 @@ def connections_view(draw, dest, n, old, pulls, frame, spec, opts):
               for (p, c, m), d in zip(items, shifts)]
     whole = step.get("whole")
     ends = tips(pull.joints(assembly.lib, rows), shifts, range(len(ids) if whole else len(old)))
+    if "reverse" in spec:
+        # Grey moulded pegs mate with the rear frame below the black motor pins.
+        # Check all six tips looking back at the loose unit, and all six
+        # mouths on the chassis in the main view.
+        from PIL import ImageDraw
+        for peg, (receiver, point, normal) in zip(spec["spigots"], spec["mouths"], strict=True):
+            i = ids.index(peg)
+            centre = shifts[i] + np.array(point)
+            ends.append((i, centre - 9*np.array(normal), centre + 9*np.array(normal)))
+        loose = [(i-len(old), a, b) for i, a, b in ends]
+        back = Sight(meshes[len(old):], [], [], tips=loose)
+        reverse, _, _ = plan(back, spec["reverse"], turn=True)
+        if len(back.P) != len(loose) or any(back.look(reverse)):
+            raise ValueError(f"Step {n}, show all mating pins")
+        front = Sight(meshes, [], rings)
+        eye, _, _ = plan(front, step["eye"], turn=True)
+        if any(front.look(eye)):
+            raise ValueError(f"Step {n}, show all receiving holes")
+        page = draw.step(dest, n, old, new, eye, arrows=arrows+step["arrows"], rings=rings,
+                         focus="new", **opts)
+        moved = [(p, c, assembly.shift(*off) @ mat, True) for p, c, mat, off in new]
+        detail = draw.straight(moved, reverse, 460, 330)
+        ink = ImageDraw.Draw(detail)
+        ink.text((8, 4), "↻", font=draw.F(48), fill=draw.DARK)
+        if not draw.inset(page, detail, draw.step.busy):
+            raise ValueError(f"Step {n}, no room for the mating face")
+        return page
     sight = Sight(meshes, [] if whole else range(len(old), len(ids)), rings, tips=ends)
     eye, _, hidden = plan(sight, step["eye"], turn=True)
     if hidden or any(sight.look(eye)):
@@ -223,7 +251,7 @@ def render(groups, rows, output, selection, cover):
                     page.paste(inset, (x,y))
                     ImageDraw.Draw(page).rounded_rectangle((x-4,y-4,x+inset.width+4,y+inset.height+4),
                                                            12, outline=(120,200,165), width=4)
-                save(page, f"{n}.webp")
+                save(add_leads(page, n, plan, step), f"{n}.webp")
                 print(n, step["id"], *draw.REPORT.get(n, ()), flush=True)
 
 

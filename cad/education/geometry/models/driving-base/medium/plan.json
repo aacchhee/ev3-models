@@ -957,5 +957,6 @@
         "size": [470, 210]
       }
     }
-  }
+  },
+  "leadTrays": {"medium-plug": [25, 1]}
 }

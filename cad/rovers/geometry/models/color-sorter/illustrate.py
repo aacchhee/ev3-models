@@ -12,6 +12,7 @@ CAD = ROOT / 'cad'
 VARIANTS = CAD / 'variants'
 SAVED = ROOT / 'robots' / HERE.name / 'guide'
 sys.path[:0] = [str(CAD), str(VARIANTS), str(VARIANTS / 'simple-sugo-standard')]
+from lead_tray import add_leads
 from step_plan import load, reader
 from generate import select_steps
 
@@ -75,7 +76,7 @@ def render(directory, plan, rows, frames, chosen, cover):
                 image = details.place(image.convert('RGB'),pic)
             elif key == 'motor-mount':
                 image = details.place(image.convert('RGB'),details.compare_pin(parts))
-            image.save(directory / (file.stem + '.webp'), quality=90, method=4)
+            add_leads(image, number, plan, spec).save(directory / (file.stem + '.webp'), quality=90, method=4)
         trim(directory / (file.stem + '.webp'))
 
     with TemporaryDirectory(dir=directory) as tmp:

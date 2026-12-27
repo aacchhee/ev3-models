@@ -7995,5 +7995,6 @@
         ]
       ]
     }
-  ]
+  ],
+  "leadTrays": {"socket-one": [35, 1], "socket-three": [25, 1], "drive-wire": [50, 1], "feeder-wire": [35, 1]}
 }

@@ -14992,5 +14992,6 @@
   "colour-hand-axle": 1450,
   "range-wrist-axle": 1450,
   "range-hand-axle": 1450
- }
+ },
+ "leadTrays": {"gyro-lead": [25, 1], "touch-lead": [25, 1], "right-drive": [25, 1], "left-drive": [25, 1], "sensor-leads": [35, 2], "arm-lead": [50, 1]}
 }
