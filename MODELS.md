@@ -64,10 +64,12 @@ The [five lessons](examples/core.py) use these starting assumptions.
   Override `wheel_diameter` and `track_width` in metres for your build.
   Choose either the downward or the forward colour sensor. For the cuboid
   remove the front accessories and fit the lift. The two knob wheels give
-  a 1:1 ratio. Start at the assembly angle, raise once with `lift(45)` and
-  return with `lift(-45)`. On a configured base, `lift_cycle()` performs
-  both movements. Check the sign by hand first. Each call is
-  relative and cannot detect an end stop. Never repeat a rise at the top.
+  a 1:1 ratio. Check the sign by hand first. Start with the long arms level
+  as shown in the final lift drawing. Use `lift_cycle()` for one 45° rise
+  and return. Individual `lift` calls are relative. There is no home sensor.
+  Use a negative angle only to undo a known rise. Never lower below the
+  level mark or repeat a rise from the top. Recheck the starting angle
+  by hand with power off after any interruption.
 - **[Color Sorter](https://pybricks.com/ev3-micropython/examples/color_sorter.html).**
   Start with the carriage on its switch and the feeder indexed by hand.
   Check both motor types with the profile before starting. Hold one sample

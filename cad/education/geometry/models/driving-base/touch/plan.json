@@ -14,7 +14,7 @@
     "touch-ready": 7,
     "touch-01": 2,
     "touch-02": 3,
-    "touch-03": [4, 5]
+    "touch-03": [5, 4]
   },
   "routes": {
     "touch": {
@@ -117,10 +117,10 @@
       "id": "touch-03",
       "refs": [],
       "text": [
-        ["Slide onto the left axle, thick beam first."],
-        ["Tre holderen på venstre aksel med den tykke bjelken først."],
-        ["Наденьте на левую ось толстой балкой вперёд."],
-        ["Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse."]
+        ["Line up both holes in the mount.", "Slide onto the left axle, thick beam first."],
+        ["Rett inn begge hullene i festet.", "Tre holderen på venstre aksel med den tykke bjelken først."],
+        ["Совместите оба отверстия крепления.", "Наденьте на левую ось толстой балкой вперёд."],
+        ["Richte beide Löcher der Halterung aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse."]
       ],
       "eye": [-1, -0.32, 1],
       "optional": 3,

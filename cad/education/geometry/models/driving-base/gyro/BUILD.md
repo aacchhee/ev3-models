@@ -38,8 +38,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 88 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=6)
 
-1. Centre the bottom axle.
-2. Make the other axle flush on the far side.
+1. Push the upper axle through both bends, flush on the far side.
+2. Centre the lower axle with one stud on each side.
 
 ![Gyro sensor step 88](../../../../../../robots/driving-base/guide/88.webp)
 

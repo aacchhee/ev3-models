@@ -30,10 +30,12 @@ Compare regenerated images and data before replacing the reader files. Run `pyth
 
 ## Reading the visibility report
 
-The shared renderer checks socket visibility before adding the cutaway. It reports buried holes on steps 32–33 (pins through the underside frame), 69, 75 and 81 (the sensor carrier), 115 and 126 (the axle between the two halves of the bracket), and 139–140 (the two latches on each side). Check the marked outer openings in the main view and the seated tip in the side cutaway. The two parallel pins on the same side take the same depth. Recheck the entrance and seated length after moving either the support or the shaft.
+The shared renderer checks socket visibility before adding the cutaway. It reports buried holes on steps 32–33 (pins through the underside frame), 69, 75 and 81 (the sensor carrier), 115 and 126 (the axle between the two halves of the bracket), and 140–141 (the two latches on each side). Check the marked outer openings in the main view and the seated tip in the side cutaway. The two parallel pins on the same side take the same depth. Recheck the entrance and seated length after moving either the support or the shaft.
 
 ## Fit checks
 
 The model uses a 0.4 mm LDraw unit and a 20-unit stud pitch. Its 56 mm tyres and steel ball share one floor. The crossbar is the datum for lift travel. Measure from the illustrated position with the long white arms parallel to the motor. The identical knob wheels give a nominal one-to-one ratio. Clockwise shaft rotation seen from the output raises the fork. The model samples the unloaded mechanism from the illustrated position to 90 degrees up. Do not run it down past the illustrated position. The arms intersect the sensor mounts by 25 degrees below it. The simulation samples the gears and nearby supports. It cannot measure motor backlash, cable stiffness or how much load the fork can carry.
 
 Before powering the model, verify that the ball rolls, the tyres spin without rubbing, the battery clicks in and the leads stay clear of all wheels. Check the gyro loop behind the mast and the downward sensor clearance. Move the unloaded fork gently to check the mesh and stop at any resistance.
+
+The lift lead goes in before the motor. At step 138 the top view hides the EV3 and pack to show the turn behind the left brace. Step 139 shows the seated bend. The clearance check samples a nominal 11.2 × 9.6 × 19.2 mm box as it slides through the frame and turns over the left motor. Measure the real plug with its latch and check the bend and slack on the build. Stop if the plug catches.

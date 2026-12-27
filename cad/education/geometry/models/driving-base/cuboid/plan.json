@@ -196,10 +196,10 @@
       "id": "cuboid-04",
       "refs": [],
       "text": [
-        ["Turn the lid over and press onto all four centre pins."],
-        ["Snu lokket og trykk det på alle fire midtpinnene."],
-        ["Переверните крышку и прижмите её ко всем четырём средним штифтам."],
-        ["Drehe den Deckel um und drücke ihn auf alle vier mittleren Stifte."]
+        ["Hold the lid with the beams facing down.", "Match all four colours.", "Press onto the four centre pins."],
+        ["Hold lokket med bjelkene ned.", "La alle fire fargene stemme overens.", "Trykk lokket på de fire midtpinnene."],
+        ["Держите крышку балками вниз.", "Совместите все четыре цвета.", "Надавите на крышку над четырьмя средними штифтами."],
+        ["Halte den Deckel mit den Balken nach unten.", "Ordne alle vier Farben passend zu.", "Drücke den Deckel auf die vier mittleren Stifte."]
       ],
       "eye": [0.53, 1, -0.79],
       "optional": 7,

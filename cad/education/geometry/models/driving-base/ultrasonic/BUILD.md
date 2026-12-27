@@ -19,8 +19,8 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 98 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us#page=2)
 
-1. Keep the centre open.
-2. Leave the long blue ends beside the black pins.
+1. Leave the centre open.
+2. Press the short blue ends in from the black pin side.
 
 ![Ultrasonic sensor step 98](../../../../../../robots/driving-base/guide/98.webp)
 

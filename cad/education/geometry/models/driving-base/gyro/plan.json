@@ -124,10 +124,10 @@
       "id": "gyro-lock",
       "refs": [407, 408],
       "text": [
-        ["Centre the bottom axle.", "Make the other axle flush on the far side."],
-        ["Sentrer den nederste akselen.", "La den andre ligge jevnt på baksiden."],
-        ["Выровняйте нижнюю ось по центру.", "Вторую вставьте заподлицо с дальней стороны."],
-        ["Zentriere die untere Achse.", "Die andere schließt auf der Rückseite bündig ab."]
+        ["Push the upper axle through both bends, flush on the far side.", "Centre the lower axle with one stud on each side."],
+        ["Skyv den øvre akselen gjennom begge vinklene til den flukter på baksiden.", "Sentrer den nedre akselen med én knott på hver side."],
+        ["Вставьте верхнюю ось через оба уголка заподлицо с дальней стороной.", "Нижняя ось должна выступать на один модуль с каждой стороны."],
+        ["Schiebe die obere Achse durch beide Winkel, bis sie hinten bündig ist.", "Lass die untere Achse auf beiden Seiten eine Noppe überstehen."]
       ],
       "eye": [1, -0.57, 0.85],
       "optional": 4,

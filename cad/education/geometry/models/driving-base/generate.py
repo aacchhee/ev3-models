@@ -210,6 +210,18 @@ def render(groups, rows, output, selection, cover):
     def cables(plan, routes):
         routes_by_name = {**groups[0][1]["routes"], **plan.get("routes", {})}
         return [(routes_by_name[n]["points"], routes_by_name[n]["colour"]) for n in routes]
+    def place(page, inset):
+        # Some finished views consist entirely of previously fitted parts.
+        # Preserve those too when looking for a blank corner.
+        busy = np.asarray(page.convert("L")) < 248
+        if draw.inset(page, inset, busy):
+            return page
+        wide = Image.new("RGB", (page.width + inset.width + 48, page.height), "white")
+        wide.paste(page)
+        if not draw.inset(wide, inset, np.asarray(wide.convert("L")) < 248):
+            raise ValueError("No space for the detail")
+        return wide
+
     def save(image, filename):
         image.save(output / filename, quality=91, method=4)
     with TemporaryDirectory(dir=output) as tmp:
@@ -252,6 +264,23 @@ def render(groups, rows, output, selection, cover):
                     page.paste(inset, (x,y))
                     ImageDraw.Draw(page).rounded_rectangle((x-4,y-4,x+inset.width+4,y+inset.height+4),
                                                            12, outline=(120,200,165), width=4)
+                if step["id"] in ("medium-thread", "medium-mount"):
+                    # Look down through the brick and battery, with the forks
+                    # towards the bottom of the page. Show the final bend before
+                    # the red pins lock the motor in the front frame.
+                    threaded = step["id"] == "medium-thread"
+                    lead = plan["routes"]["feed" if threaded else "A"]
+                    route = lead["points"] if threaded else lead["points"][:4]
+                    visible = [(*parts[i], False) for i in f.assembled if i not in (73, 86)]
+                    tube = draw.tube(f"bend{n}", route, plug=24 if threaded else 0)
+                    visible.append((tube, lead["colour"], np.eye(4), True))
+                    eye = (0, -1, -.029)
+                    up = (0, .029, -1)
+                    w, h = 565, 435
+                    box = (-200, -156, 1.4) if threaded else (-182, -156, 1.9)
+                    data, _ = draw.raster(visible, eye, w, h, box, 2, up)
+                    inset = Image.fromarray(data.astype("uint8"))
+                    page = place(page, inset)
                 if step["id"] == "driving-base-13":
                     # Pivot the open pack about the two fixed tabs.
                     name, colour, seat = parts[86]
@@ -265,11 +294,22 @@ def render(groups, rows, output, selection, cover):
                     panel = draw.straight(opened, (.27, .34, -1), 464, 434)
                     if not draw.inset(page, panel, draw.step.busy):
                         raise ValueError("Check the pack inset")
+                if step["id"] == "medium-ready":
+                    # Use the lift axle as the origin for the home and upper angles.
+                    items = [(*parts[i], i in (633, 636)) for i in f.assembled if i >= 601]
+                    data, _ = draw.raster(items, (-1, 0, 0), 540, 360, (-399, -256, 1.27), 2, (0, -1, -.028923))
+                    inset = Image.fromarray(data.astype("uint8"))
+                    ink = ImageDraw.Draw(inset)
+                    for angle, label in ((0, "0°"), (45, "45°")):
+                        x = 303 - round(193*np.cos(np.radians(angle)))
+                        y = 224 - round(193*np.sin(np.radians(angle)))
+                        ink.line((303, 224, x, y), fill="#00875f", width=6)
+                        ink.text((x-9, y-2), label, fill=draw.DARK, font=draw.F(34), anchor="rm")
+                    page = place(page, inset)
                 if spec.get("sample"):
                     finished = [(*parts[i], True) for i in frames[-1].assembled]
                     sample = draw.straight(finished, (.55, -1, .73), 470, 315)
-                    if not draw.inset(page, sample, draw.step.busy):
-                        raise ValueError(f"Step {n}, no room for the assembled target")
+                    page = place(page, sample)
                 if step["id"].endswith("-ready") and key != "cuboid":
                     ink = ImageDraw.Draw(page)
                     for j, (_, colour) in enumerate(opts["cables"]):

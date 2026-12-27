@@ -12,8 +12,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 72 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=2)
 
-1. Choose just one colour sensor position. Reuse the same carrier.
-2. Slide the axle into the cross hole. Leave two studs free.
+1. Choose one position for this colour sensor mount.
+2. Slide the axle into the cross hole.
+3. Leave two studs free.
 
 ![Colour sensor forward step 72](../../../../../../robots/driving-base/guide/72.webp)
 
@@ -30,9 +31,10 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ![Colour sensor forward step 74](../../../../../../robots/driving-base/guide/74.webp)
 
-### 75 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=4) · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5)
+### 75 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=4)
 
-1. Slide onto the right axle, thick beam first.
+1. Line up both holes in the mount.
+2. Slide onto the right axle, thick beam first.
 
 ![Colour sensor forward step 75](../../../../../../robots/driving-base/guide/75.webp)
 

@@ -8,73 +8,75 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ## Assembly
 
-### 143 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=2)
+### 144 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=2)
 
 1. Build this target separately.
 2. Leave it off the robot.
-
-![Separate cuboid step 143](../../../../../../robots/driving-base/guide/143.webp)
-
-### 144 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=2)
-
-1. Use every other hole along the long edge.
-2. Leave the long ends up.
 
 ![Separate cuboid step 144](../../../../../../robots/driving-base/guide/144.webp)
 
 ### 145 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=2)
 
-1. Repeat along the opposite edge.
+1. Use every other hole along the long edge.
+2. Leave the long ends up.
 
 ![Separate cuboid step 145](../../../../../../robots/driving-base/guide/145.webp)
 
-### 146 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=3)
+### 146 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=2)
 
-1. Press the first four beams down to the frame.
-2. Check the colour order.
+1. Repeat along the opposite edge.
 
 ![Separate cuboid step 146](../../../../../../robots/driving-base/guide/146.webp)
 
 ### 147 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=3)
 
-1. Stack a matching colour on each beam.
+1. Press the first four beams down to the frame.
+2. Check the colour order.
 
 ![Separate cuboid step 147](../../../../../../robots/driving-base/guide/147.webp)
 
-### 148 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=4)
+### 148 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=3)
 
-1. Put a black pin in each middle hole.
+1. Stack a matching colour on each beam.
 
 ![Separate cuboid step 148](../../../../../../robots/driving-base/guide/148.webp)
 
-### 149 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=6)
+### 149 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=4)
 
-1. Start a separate lid.
-2. Insert black pins in alternate holes.
+1. Put a black pin in each middle hole.
 
 ![Separate cuboid step 149](../../../../../../robots/driving-base/guide/149.webp)
 
 ### 150 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=6)
 
-1. Repeat on the opposite edge.
+1. Start a separate lid.
+2. Insert black pins in alternate holes.
 
 ![Separate cuboid step 150](../../../../../../robots/driving-base/guide/150.webp)
 
-### 151 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=5)
+### 151 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=6)
 
-1. Fit the four remaining beams.
-2. Match the lid colours to the base.
+1. Repeat on the opposite edge.
 
 ![Separate cuboid step 151](../../../../../../robots/driving-base/guide/151.webp)
 
-### 152 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=7)
+### 152 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=5)
 
-1. Turn the lid over and press onto all four centre pins.
+1. Fit the four remaining beams.
+2. Match the lid colours to the base.
 
 ![Separate cuboid step 152](../../../../../../robots/driving-base/guide/152.webp)
 
 ### 153 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=7)
 
-1. Check for four stacks of three matching beams.
+1. Hold the lid with the beams facing down.
+2. Match all four colours.
+3. Press onto the four centre pins.
 
 ![Separate cuboid step 153](../../../../../../robots/driving-base/guide/153.webp)
+
+### 154 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=7)
+
+1. Check for four stacks of three matching beams.
+
+![Separate cuboid step 154](../../../../../../robots/driving-base/guide/154.webp)

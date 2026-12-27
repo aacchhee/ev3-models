@@ -31,9 +31,10 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ![Touch sensor step 80](../../../../../../robots/driving-base/guide/80.webp)
 
-### 81 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=4) · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5)
+### 81 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=4)
 
-1. Slide onto the left axle, thick beam first.
+1. Line up both holes in the mount.
+2. Slide onto the left axle, thick beam first.
 
 ![Touch sensor step 81](../../../../../../robots/driving-base/guide/81.webp)
 

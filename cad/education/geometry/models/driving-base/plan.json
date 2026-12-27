@@ -22,7 +22,8 @@
       ["Build the base first. Left and right are seen from the steel ball looking towards the forks.", "Bygg understellet først. Se fra stålkulen mot gaflene for å finne venstre og høyre.", "Сначала соберите шасси. Определяйте левую и правую стороны, глядя от стального шарика к вилкам.", "Baue zuerst das Fahrgestell. Links und rechts gelten von der Stahlkugel aus in Richtung der Gabeln."],
       ["Choose any sensors together. Use only one colour sensor position.", "Kombiner sensorene fritt. Velg bare én stilling for fargesensoren.", "Датчики можно сочетать. Выберите одно положение датчика цвета.", "Kombiniere die Sensoren beliebig. Wähle nur eine Position für den Farbsensor."],
       ["For the lift, remove all front sensors. The gyro can stay. The cuboid stands separately.", "Ta av alle sensorene foran før du monterer løfteren. Gyroen kan stå. Klossen står for seg selv.", "Перед установкой подъёмника снимите все передние датчики. Гироскоп можно оставить. Брусок стоит отдельно.", "Nimm für den Heber alle vorderen Sensoren ab. Der Gyrosensor darf bleiben. Der Quader steht separat."],
-      ["Switch off before changing cables. The coloured lines trace black EV3 leads.", "Slå av før du bytter kabler. Fargede linjer viser de svarte EV3-kablene.", "Выключайте EV3 перед сменой кабелей. Цветные линии показывают путь чёрных кабелей.", "Schalte den EV3 vor dem Umstecken aus. Die farbigen Linien zeigen die schwarzen EV3-Kabel."]
+      ["Switch off before changing cables. The coloured lines trace black EV3 leads.", "Slå av før du bytter kabler. Fargede linjer viser de svarte EV3-kablene.", "Выключайте EV3 перед сменой кабелей. Цветные линии показывают путь чёрных кабелей.", "Schalte den EV3 vor dem Umstecken aus. Die farbigen Linien zeigen die schwarzen EV3-Kabel."],
+      ["Leave earlier leads connected even when hidden in a drawing.", "La tidligere kabler stå i selv om de er skjult på bildet.", "Оставьте уже подключённые кабели на месте, даже если на рисунке их не видно.", "Lass angeschlossene Kabel auch dann eingesteckt, wenn sie im Bild fehlen."]
     ],
     "credit": ["Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0).", "Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0).", "Оригинальная конструкция LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0).", "Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0)."],
     "license": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -793,10 +794,10 @@
       "id": "join-drives",
       "refs": [],
       "text": [
-        ["Align the red sleeves and both blue pins.", "Press the motors together."],
-        ["Rett inn de røde hylsene og begge blå pinnene.", "Press motorene sammen."],
-        ["Совместите красные муфты и оба синих штифта.", "Сдвиньте моторы вместе."],
-        ["Richte die roten Hülsen und beide blauen Stifte aus.", "Drücke die Motoren zusammen."]
+        ["Slide the grey axle into the empty red sleeve.", "Line up both blue pins.", "Press the motors together."],
+        ["Tre den grå akselen inn i den tomme røde hylsen.", "Rett inn begge de blå pinnene.", "Press motorene sammen."],
+        ["Вставьте серую ось в свободную красную муфту.", "Совместите оба синих штифта с отверстиями.", "Сдвиньте моторы вместе."],
+        ["Schiebe die graue Achse in die freie rote Hülse.", "Richte beide blauen Stifte aus.", "Drücke die Motoren zusammen."]
       ],
       "eye": [-0.64, -1, -0.7],
       "join": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42],
@@ -1167,10 +1168,10 @@
       "id": "attach-caster",
       "refs": [],
       "text": [
-        ["Push the two black pins into the motor tails behind the frame."],
-        ["Trykk de to svarte pinnene inn i motorene bak rammen."],
-        ["Вставьте два чёрных штифта в моторы позади рамы."],
-        ["Drücke beide schwarzen Stifte hinter dem Rahmen in die Motorenden."]
+        ["Line up the four grey pegs with the long frame.", "Align the two black pins with the motors.", "Press all six in together."],
+        ["Rett inn de fire grå tappene mot den lange rammen.", "Rett inn de to svarte pinnene mot motorene.", "Trykk inn alle seks samtidig."],
+        ["Совместите четыре серых выступа с отверстиями длинной рамы.", "Направьте два чёрных штифта в отверстия моторов.", "Вдавите все шесть одновременно."],
+        ["Richte die vier grauen Zapfen am langen Rahmen aus.", "Richte die beiden schwarzen Stifte an den Motoren aus.", "Drücke alle sechs gleichzeitig hinein."]
       ],
       "eye": [-0.25, 0.64, -1],
       "join": [48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63],
@@ -1204,10 +1205,10 @@
       "id": "driving-base-12",
       "refs": [65, 66, 69, 70],
       "text": [
-        ["Turn upright.", "Put two pins below each motor socket."],
-        ["Snu modellen riktig vei.", "Sett to pinner under hver motorkontakt."],
-        ["Поставьте модель прямо.", "Вставьте по два штифта под каждым разъёмом мотора."],
-        ["Stelle das Modell aufrecht.", "Setze je zwei Stifte unter jede Motorbuchse."]
+        ["Turn the base upright.", "Above each motor socket, use the two holes nearest the centre."],
+        ["Snu understellet riktig vei.", "Bruk de to hullene nærmest midten over hver motorkontakt."],
+        ["Поставьте шасси шариком вниз.", "Над каждым разъёмом мотора вставьте штифты в два ближайших к центру отверстия."],
+        ["Stelle das Fahrgestell aufrecht hin.", "Stecke die Stifte über jeder Motorbuchse in die zwei Löcher zur Mitte hin."]
       ],
       "eye": [-0.8, -0.58, -1],
       "pull": [
@@ -1323,10 +1324,10 @@
       "id": "driving-base-14",
       "refs": [74, 75, 76],
       "text": [
-        ["Start a separate white brace.", "Fit the blue cross end at the short tip.", "Insert the black pin in the other marked hole."],
-        ["Begynn på en løs hvit støtte.", "Sett den blå kryssenden i den korte spissen.", "Sett den svarte pinnen i det andre merkede hullet."],
-        ["Подготовьте белую стойку отдельно.", "Вставьте синий крестовой конец в короткое плечо.", "Вставьте чёрный штифт в другое отмеченное отверстие."],
-        ["Baue die weiße Strebe separat.", "Setze das blaue Kreuzende in die kurze Spitze.", "Stecke den schwarzen Stift in das andere markierte Loch."]
+        ["Start a separate white brace.", "Fit the blue cross end at the tip of the long leg.", "Put the black pin in the third hole from that tip."],
+        ["Begynn på et løst hvitt stag.", "Sett den blå kryssenden ytterst på den lange armen.", "Sett den svarte pinnen i tredje hull fra samme ende."],
+        ["Соберите белую распорку отдельно.", "Вставьте синий крестообразный конец в крайнее отверстие длинного плеча.", "Вставьте чёрный штифт в третье отверстие от того же конца."],
+        ["Baue eine weiße Strebe separat.", "Stecke das blaue Kreuzende in die Spitze des langen Schenkels.", "Stecke den schwarzen Stift von dort aus ins dritte Loch."]
       ],
       "eye": [-1, -0.42, -0.65],
       "only": [],
@@ -1345,10 +1346,10 @@
       "id": "right-brace-attach",
       "refs": [],
       "text": [
-        ["Align the top with the EV3 and the bottom with the rail.", "Press evenly."],
-        ["Rett inn toppen mot EV3 og bunnen mot bjelken.", "Trykk jevnt."],
-        ["Совместите верх стойки с EV3, а низ с балкой.", "Прижмите равномерно."],
-        ["Richte die Strebe oben am EV3 und unten am Balken aus.", "Drücke gleichmäßig."]
+        ["Fit the bottom over the black axle and long blue pin.", "Align both top pins with the EV3.", "Press evenly at both ends."],
+        ["Tre nedre del på den svarte akselen og den lange blå pinnen.", "Rett inn begge de øvre pinnene mot EV3.", "Trykk jevnt i begge ender."],
+        ["Наденьте низ распорки на чёрную ось и длинный синий штифт.", "Совместите два верхних штифта с отверстиями EV3.", "Равномерно прижмите оба конца."],
+        ["Setze das untere Ende auf die schwarze Achse und den langen blauen Stift.", "Richte die beiden oberen Stifte am EV3 aus.", "Drücke beide Enden gleichmäßig an."]
       ],
       "eye": [1, -0.53, 0.86],
       "join": [74, 75, 76],
@@ -1397,10 +1398,10 @@
       "id": "right-wheel",
       "refs": [],
       "text": [
-        ["Keep the raised centre of the rim facing out.", "Slide the wheel onto the axle."],
-        ["Vend det utstående navet utover.", "Tre hjulet på akselen."],
-        ["Выступающая ступица должна смотреть наружу.", "Наденьте колесо на ось."],
-        ["Die vorstehende Nabe zeigt nach außen.", "Schiebe das Rad auf die Achse."]
+        ["Keep the raised centre of the rim facing out.", "Slide the wheel onto the axle.", "Spin it gently to check it clears the brace."],
+        ["Vend det utstående navet utover.", "Tre hjulet på akselen.", "Drei hjulet forsiktig og sjekk at det går klar av staget."],
+        ["Выступающая ступица должна смотреть наружу.", "Наденьте колесо на ось.", "Поверните колесо рукой. Оно не должно задевать распорку."],
+        ["Die vorstehende Nabe zeigt nach außen.", "Schiebe das Rad auf die Achse.", "Drehe das Rad vorsichtig. Es muss an der Strebe vorbeilaufen."]
       ],
       "eye": [0.59, -0.51, 1],
       "join": [77, 78],
@@ -1446,10 +1447,10 @@
       "id": "driving-base-15",
       "refs": [80, 81, 82],
       "text": [
-        ["Start a separate white brace.", "Fit the blue cross end at the short tip.", "Insert the black pin in the other marked hole."],
-        ["Begynn på en løs hvit støtte.", "Sett den blå kryssenden i den korte spissen.", "Sett den svarte pinnen i det andre merkede hullet."],
-        ["Подготовьте белую стойку отдельно.", "Вставьте синий крестовой конец в короткое плечо.", "Вставьте чёрный штифт в другое отмеченное отверстие."],
-        ["Baue die weiße Strebe separat.", "Setze das blaue Kreuzende in die kurze Spitze.", "Stecke den schwarzen Stift in das andere markierte Loch."]
+        ["Start a separate white brace.", "Fit the blue cross end at the tip of the long leg.", "Put the black pin in the third hole from that tip."],
+        ["Begynn på et løst hvitt stag.", "Sett den blå kryssenden ytterst på den lange armen.", "Sett den svarte pinnen i tredje hull fra samme ende."],
+        ["Соберите белую распорку отдельно.", "Вставьте синий крестообразный конец в крайнее отверстие длинного плеча.", "Вставьте чёрный штифт в третье отверстие от того же конца."],
+        ["Baue eine weiße Strebe separat.", "Stecke das blaue Kreuzende in die Spitze des langen Schenkels.", "Stecke den schwarzen Stift von dort aus ins dritte Loch."]
       ],
       "eye": [1, -0.42, -0.65],
       "only": [],
@@ -1468,10 +1469,10 @@
       "id": "left-brace-attach",
       "refs": [],
       "text": [
-        ["Align the top with the EV3 and the bottom with the rail.", "Press evenly."],
-        ["Rett inn toppen mot EV3 og bunnen mot bjelken.", "Trykk jevnt."],
-        ["Совместите верх стойки с EV3, а низ с балкой.", "Прижмите равномерно."],
-        ["Richte die Strebe oben am EV3 und unten am Balken aus.", "Drücke gleichmäßig."]
+        ["Fit the bottom over the black axle and long blue pin.", "Align both top pins with the EV3.", "Press evenly at both ends."],
+        ["Tre nedre del på den svarte akselen og den lange blå pinnen.", "Rett inn begge de øvre pinnene mot EV3.", "Trykk jevnt i begge ender."],
+        ["Наденьте низ распорки на чёрную ось и длинный синий штифт.", "Совместите два верхних штифта с отверстиями EV3.", "Равномерно прижмите оба конца."],
+        ["Setze das untere Ende auf die schwarze Achse und den langen blauen Stift.", "Richte die beiden oberen Stifte am EV3 aus.", "Drücke beide Enden gleichmäßig an."]
       ],
       "eye": [-1, -0.53, 0.86],
       "join": [80, 81, 82],
@@ -1520,10 +1521,10 @@
       "id": "left-wheel",
       "refs": [],
       "text": [
-        ["Keep the raised centre of the rim facing out.", "Slide the wheel onto the axle."],
-        ["Vend det utstående navet utover.", "Tre hjulet på akselen."],
-        ["Выступающая ступица должна смотреть наружу.", "Наденьте колесо на ось."],
-        ["Die vorstehende Nabe zeigt nach außen.", "Schiebe das Rad auf die Achse."]
+        ["Keep the raised centre of the rim facing out.", "Slide the wheel onto the axle.", "Spin it gently to check it clears the brace."],
+        ["Vend det utstående navet utover.", "Tre hjulet på akselen.", "Drei hjulet forsiktig og sjekk at det går klar av staget."],
+        ["Выступающая ступица должна смотреть наружу.", "Наденьте колесо на ось.", "Поверните колесо рукой. Оно не должно задевать распорку."],
+        ["Die vorstehende Nabe zeigt nach außen.", "Schiebe das Rad auf die Achse.", "Drehe das Rad vorsichtig. Es muss an der Strebe vorbeilaufen."]
       ],
       "eye": [-0.59, -0.51, 1],
       "join": [83, 84],
@@ -1611,10 +1612,10 @@
       "id": "base-ready",
       "refs": [],
       "text": [
-        ["Both tyres and the ball must touch the floor.", "Stop here for the bare base.", "Choose any extras below."],
-        ["Begge dekkene og kulen skal berøre gulvet.", "Stopp her for bare understellet.", "Velg selv hvilke moduler du vil bygge."],
-        ["Обе шины и шарик должны касаться пола.", "Шасси готово.", "Следующие модули можно не устанавливать."],
-        ["Beide Reifen und die Kugel müssen den Boden berühren.", "Das Fahrgestell ist fertig.", "Wähle unten deine Erweiterungen aus."]
+        ["Both tyres and the ball must touch the floor.", "Stop here for the bare base.", "Choose extras from the module menu."],
+        ["Begge dekkene og kulen skal berøre gulvet.", "Stopp her for bare understellet.", "Velg tilvalg i modulmenyen."],
+        ["Обе шины и шарик должны касаться пола.", "Шасси готово.", "Выберите дополнения в меню модулей."],
+        ["Beide Reifen und die Kugel müssen den Boden berühren.", "Das Fahrgestell ist fertig.", "Wähle Erweiterungen im Modulmenü."]
       ],
       "eye": [-1, -0.57, 0.85],
       "routes": ["B", "C"]

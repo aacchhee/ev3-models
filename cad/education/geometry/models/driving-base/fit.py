@@ -11,8 +11,8 @@ import sys
 import json
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
-from render import stages
+sys.path.insert(0, str(HERE.parents[3]))
+from step_plan import part_rows
 
 # Match the 70 LDU tyre to the rear ball of radius 22.5 at (0, 40, -260).
 PITCH = asin((70 - 22.5) / hypot(40, 260)) - atan2(40, 260)
@@ -40,12 +40,14 @@ def world(v):
 class Parts:
     def __init__(self, name=""):
         self.rows = []
-        for _, group in stages(HERE / name / "model.ldr"):
-            for pid, colour, p, matrix in group:
-                axes = [matrix[i::3] for i in range(3)]
-                if name != "cuboid":
-                    p, axes = level(p), [level(a) for a in axes]
-                self.rows.append((pid, colour, p, axes))
+        source = (HERE / name / "model.ldr").read_text().splitlines()
+        for _, row in part_rows(source):
+            fields = row.split()
+            p = list(map(float, fields[2:5]))
+            axes = [list(map(float, fields[i:14:3])) for i in (5, 6, 7)]
+            if name != "cuboid":
+                p, axes = level(p), [level(a) for a in axes]
+            self.rows.append((Path(fields[-1]).stem, int(fields[1]), p, axes))
 
     def at(self, pid, pos, *, axis=None, colour=None):
         found = [(p, a) for k, c, p, a in self.rows if k == str(pid) and near(p, pos)
@@ -117,6 +119,12 @@ def attachments(base, floor):
     gyro.at(99380, (0, -216, -288), axis=(1, (0, 1, 0)))
     rear = base.at(32316, (0, -100, -220))
     front = Parts("ultrasonic")
+    plan = json.loads((HERE / "ultrasonic/plan.json").read_text())
+    blue = next(step for step in plan["steps"] if step["id"] == "ultrasonic-blue")
+    (pins, offset), = blue["pull"]
+    x, y, z = level(offset)
+    check("ultrasonic pin collars stay behind the bar",
+          sorted(pins) == [503, 505] and abs(x) + abs(y) < .001 and z < -20)
     eyes = front.at(95652, (0, 40, 60), axis=(2, (0, 0, -1)))
     bridge = base.at(64179, (0, -80, 40))
     for s in (-1, 1):
@@ -217,6 +225,37 @@ def target():
     check("four matching stacks", stacks == {1, 2, 4, 14})
 
 
+def thread_plug(lib, drive, routes):
+    """Sample the shell of a nominal 11.2 × 9.6 × 19.2 mm plug before fitting the lift."""
+    from itertools import product
+    import numpy as np
+    from scipy.spatial.distance import cdist
+    import open3d as o3d
+    from connections import placed
+
+    scene = o3d.t.geometry.RaycastingScene(nthreads=1)
+    for name, mat in drive.values():
+        triangles = placed(lib.triangles(name + ".dat"), mat)
+        scene.add_triangles(triangles.reshape(-1, 3).astype(np.float32),
+                            np.arange(len(triangles)*3, dtype=np.uint32).reshape(-1, 3))
+    box = np.array([pt for pt in product(range(-14, 15, 4), range(-12, 13, 4), range(-24, 25, 4))
+                    if any(abs(x) == size for x, size in zip(pt, (14, 12, 24)))])
+    def sample(x, z, deg):
+        c, s = cos(radians(deg)), sin(radians(deg))
+        return box @ np.array([[c, 0, -s], [0, 1, 0], [s, 0, c]]) + [x, -89, z]
+    views = ([sample(0, z, 0) for z in range(110, -78, -3)] +
+             [sample(0, -78, d) for d in range(0, 91, 5)] +
+             [sample(x, -78, 90) for x in range(0, -181, -3)])
+    shell = np.array([world(p) for p in np.concatenate(views)], np.float32)
+    gap = min(scene.compute_distance(shell, nthreads=1).numpy())
+    check(("lift plug clearance", gap), gap > 4)
+    for port in ("B", "C", "gyro"):
+        lead = list(trace(routes[port]["points"]))
+        distance = min(cdist(chunk, lead).min() for chunk in np.array_split(shell, 60))
+        check(("plug and existing cable", port, distance), distance > 3.6)
+    print(f"Nominal lift plug, sampled gap to chassis {gap * .4:.1f} mm")
+
+
 def meshes():
     """Test cross alignment and lead clearances on the pinned LDraw meshes."""
     import numpy as np
@@ -257,6 +296,8 @@ def meshes():
                 continue
             alignment = max(abs(values[i][3][:, 1:].T @ arm))
             check((folder, ids[i], ids[j], "cross alignment"), alignment > .9999)
+
+    thread_plug(lib, {key: parts[key] for key in drive}, routes)
 
     # Measure against every compatible body. The down and forward mountings
     # are two positions of the same four pieces.

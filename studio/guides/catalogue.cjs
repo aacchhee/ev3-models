@@ -142,7 +142,8 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         bytes+=fs.statSync(input+'/'+from).size;
         fs.copyFileSync(input+'/'+from,output+'/'+to);
       }
-      copy('cover.webp','cover.webp');
+      // The last frame of each Educator option shows that completed assembly.
+      copy(key===id ? 'cover.webp' : rows.at(-1).number+'.webp','cover.webp');
       const trays=rows.map(({parts,detail,number},i)=>{
         copy(number+'.webp',(i+1)+'.webp');
         const names=closeUps(i+1,detail);

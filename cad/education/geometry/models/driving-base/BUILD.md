@@ -14,6 +14,8 @@ For the lift, remove all front sensors. The gyro can stay. The cuboid stands sep
 
 Switch off before changing cables. The coloured lines trace black EV3 leads.
 
+Leave earlier leads connected even when hidden in a drawing.
+
 The piece counts include the rechargeable battery and exclude cables. Use two 35 cm leads for the drive. Keep the loose loops above the tyres.
 
 ## Modules
@@ -231,8 +233,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 30 · [PDF page 22](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=22)
 
-1. Align the red sleeves and both blue pins.
-2. Press the motors together.
+1. Slide the grey axle into the empty red sleeve.
+2. Line up both blue pins.
+3. Press the motors together.
 
 ![Robot Educator step 30](../../../../../robots/driving-base/guide/30.webp)
 
@@ -337,14 +340,16 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 46 · [PDF page 32](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=32)
 
-1. Push the two black pins into the motor tails behind the frame.
+1. Line up the four grey pegs with the long frame.
+2. Align the two black pins with the motors.
+3. Press all six in together.
 
 ![Robot Educator step 46](../../../../../robots/driving-base/guide/46.webp)
 
 ### 47 · [PDF page 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=33)
 
-1. Turn upright.
-2. Put two pins below each motor socket.
+1. Turn the base upright.
+2. Above each motor socket, use the two holes nearest the centre.
 
 ![Robot Educator step 47](../../../../../robots/driving-base/guide/47.webp)
 
@@ -386,15 +391,16 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 53 · [PDF page 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=38)
 
 1. Start a separate white brace.
-2. Fit the blue cross end at the short tip.
-3. Insert the black pin in the other marked hole.
+2. Fit the blue cross end at the tip of the long leg.
+3. Put the black pin in the third hole from that tip.
 
 ![Robot Educator step 53](../../../../../robots/driving-base/guide/53.webp)
 
 ### 54 · [PDF page 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=38)
 
-1. Align the top with the EV3 and the bottom with the rail.
-2. Press evenly.
+1. Fit the bottom over the black axle and long blue pin.
+2. Align both top pins with the EV3.
+3. Press evenly at both ends.
 
 ![Robot Educator step 54](../../../../../robots/driving-base/guide/54.webp)
 
@@ -409,6 +415,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Keep the raised centre of the rim facing out.
 2. Slide the wheel onto the axle.
+3. Spin it gently to check it clears the brace.
 
 ![Robot Educator step 56](../../../../../robots/driving-base/guide/56.webp)
 
@@ -422,15 +429,16 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 58 · [PDF page 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=41)
 
 1. Start a separate white brace.
-2. Fit the blue cross end at the short tip.
-3. Insert the black pin in the other marked hole.
+2. Fit the blue cross end at the tip of the long leg.
+3. Put the black pin in the third hole from that tip.
 
 ![Robot Educator step 58](../../../../../robots/driving-base/guide/58.webp)
 
 ### 59 · [PDF page 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=41)
 
-1. Align the top with the EV3 and the bottom with the rail.
-2. Press evenly.
+1. Fit the bottom over the black axle and long blue pin.
+2. Align both top pins with the EV3.
+3. Press evenly at both ends.
 
 ![Robot Educator step 59](../../../../../robots/driving-base/guide/59.webp)
 
@@ -445,6 +453,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Keep the raised centre of the rim facing out.
 2. Slide the wheel onto the axle.
+3. Spin it gently to check it clears the brace.
 
 ![Robot Educator step 61](../../../../../robots/driving-base/guide/61.webp)
 
@@ -473,6 +482,6 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Both tyres and the ball must touch the floor.
 2. Stop here for the bare base.
-3. Choose any extras below.
+3. Choose extras from the module menu.
 
 ![Robot Educator step 65](../../../../../robots/driving-base/guide/65.webp)

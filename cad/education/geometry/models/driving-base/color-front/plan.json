@@ -14,7 +14,7 @@
     "color-front-ready": 7,
     "color-front-01": 2,
     "color-front-02": 3,
-    "color-front-03": [4, 5]
+    "color-front-03": [5, 4]
   },
   "routes": {
     "color-front": {
@@ -37,10 +37,10 @@
       "id": "color-front-01",
       "refs": [101, 102],
       "text": [
-        ["Choose just one colour sensor position. Reuse the same carrier.", "Slide the axle into the cross hole. Leave two studs free."],
-        ["Velg én stilling for fargesensoren. Bruk samme holder.", "Tre akselen inn i krysshullet. La to moduler være frie."],
-        ["Выберите одно положение датчика цвета. Держатель один и тот же.", "Вставьте ось в крестовое отверстие. Оставьте два деления снаружи."],
-        ["Wähle eine Stellung für den Farbsensor. Verwende dieselbe Halterung.", "Schiebe die Achse ins Kreuzloch. Lass zwei Einheiten frei."]
+        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two studs free."],
+        ["Velg én stilling for dette fargesensorfestet.", "Tre akselen inn i krysshullet.", "La to knotter stikke ut."],
+        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестообразное отверстие.", "Оставьте снаружи длину в два модуля."],
+        ["Wähle eine Position für diese Farbsensorhalterung.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Noppen überstehen."]
       ],
       "eye": [1, -0.56, 0.84],
       "optional": 2,
@@ -117,10 +117,10 @@
       "id": "color-front-03",
       "refs": [],
       "text": [
-        ["Slide onto the right axle, thick beam first."],
-        ["Tre holderen på høyre aksel med den tykke bjelken først."],
-        ["Наденьте на правую ось толстой балкой вперёд."],
-        ["Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
+        ["Line up both holes in the mount.", "Slide onto the right axle, thick beam first."],
+        ["Rett inn begge hullene i festet.", "Tre holderen på høyre aksel med den tykke bjelken først."],
+        ["Совместите оба отверстия крепления.", "Наденьте на правую ось толстой балкой вперёд."],
+        ["Richte beide Löcher der Halterung aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
       ],
       "eye": [1, -0.32, 1],
       "optional": 2,

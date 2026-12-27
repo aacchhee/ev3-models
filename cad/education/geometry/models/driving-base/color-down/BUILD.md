@@ -12,8 +12,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 66 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=2)
 
-1. Choose just one colour sensor position. Reuse the same carrier.
-2. Slide the axle into the cross hole. Leave two studs free.
+1. Choose one position for this colour sensor mount.
+2. Slide the axle into the cross hole.
+3. Leave two studs free.
 
 ![Colour sensor down step 66](../../../../../../robots/driving-base/guide/66.webp)
 
@@ -30,9 +31,10 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ![Colour sensor down step 68](../../../../../../robots/driving-base/guide/68.webp)
 
-### 69 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=4) · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=5)
+### 69 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=4)
 
-1. Slide onto the right axle, thick beam first.
+1. Line up both holes in the mount.
+2. Slide onto the right axle, thick beam first.
 
 ![Colour sensor down step 69](../../../../../../robots/driving-base/guide/69.webp)
 

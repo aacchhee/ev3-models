@@ -64,10 +64,10 @@
       "id": "ultrasonic-blue",
       "refs": [503, 505],
       "text": [
-        ["Keep the centre open.", "Leave the long blue ends beside the black pins."],
-        ["La midten stå åpen.", "La de lange blå endene stå ved de svarte pinnene."],
-        ["Оставьте середину свободной.", "Длинные синие концы должны быть рядом с чёрными штифтами."],
-        ["Lass die Mitte frei.", "Die langen blauen Enden stehen neben den schwarzen Stiften."]
+        ["Leave the centre open.", "Press the short blue ends in from the black pin side."],
+        ["La midten stå åpen.", "Trykk inn de korte blå endene fra siden med de svarte pinnene."],
+        ["Оставьте середину свободной.", "Вставьте короткие синие концы со стороны чёрных штифтов."],
+        ["Lass die Mitte frei.", "Drücke die kurzen blauen Enden von der Seite mit den schwarzen Stiften hinein."]
       ],
       "eye": [-0.54, -0.48, -1],
       "optional": 5,

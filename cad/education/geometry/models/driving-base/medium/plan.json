@@ -45,7 +45,8 @@
     "medium-05": 11,
     "medium-06": 14,
     "medium-07": 19,
-    "medium-08": 20
+    "medium-08": 20,
+    "medium-thread": 18
   },
   "routes": {
     "start": {
@@ -62,15 +63,16 @@
     },
     "feed": {
       "points": [
-        [0.0, -84.918202, 272.658941],
-        [0.0, -82.894467, 202.688201],
-        [0.0, -78.528981, 51.751319],
-        [0.0, -75.291005, -60.201864],
-        [-82.0, -95.328181, -93.795191],
-        [-146.0, -104.98936, -71.064999],
-        [-176.0, -108.18614, 4.874322]
+        [0, -84.918191, 272.658946],
+        [0, -83.472668, 222.679846],
+        [0, -92.085128, 105.381826],
+        [0, -87.690738, -46.554639],
+        [0, -86.939066, -72.543771],
+        [-24, -86.707783, -80.540427],
+        [-112, -86.707783, -80.540427],
+        [-182, -86.707783, -80.540427]
       ],
-      "colour": 1,
+      "colour": 905,
       "port": "A",
       "mm": 250
     },
@@ -455,10 +457,10 @@
       "id": "medium-pivot",
       "refs": [],
       "text": [
-        ["Slide outwards through both beams.", "Leave the sleeve inside."],
-        ["Tre akselen utover gjennom begge bjelkene.", "La hylsen stå på innsiden."],
-        ["Вставьте ось изнутри через обе балки.", "Оставьте муфту внутри."],
-        ["Schiebe die Achse von innen durch beide Balken.", "Die Hülse bleibt innen."]
+        ["Slide outwards through both beams.", "Leave the sleeve inside.", "Leave one stud of grey axle outside."],
+        ["Tre akselen utover gjennom begge bjelkene.", "La hylsen stå på innsiden.", "La én knott av den grå akselen stikke ut."],
+        ["Вставьте ось изнутри через обе балки.", "Оставьте муфту внутри.", "Снаружи оставьте один модуль серой оси."],
+        ["Schiebe die Achse von innen durch beide Balken.", "Die Hülse bleibt innen.", "Lass die graue Achse außen eine Noppe überstehen."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -531,10 +533,10 @@
       "id": "medium-mesh",
       "refs": [],
       "text": [
-        ["Set one knob between two motor knobs.", "Slide the axle into the sleeve."],
-        ["Legg én knast mellom to på motoren.", "Skyv akselen inn i hylsen."],
-        ["Поместите зубец между двумя зубцами ведущей шестерни.", "Вставьте ось в муфту."],
-        ["Setze einen Knopf zwischen zwei Knöpfe am Motor.", "Schiebe die Achse in die Hülse."]
+        ["Set one knob between two motor knobs.", "Slide the black axle one stud into the red sleeve."],
+        ["Legg én knast mellom to på motoren.", "Skyv den svarte akselen én knott inn i den røde hylsen."],
+        ["Поместите зубец между двумя зубцами ведущей шестерни.", "Вставьте чёрную ось в красную муфту на один модуль."],
+        ["Setze einen Knopf zwischen zwei Knöpfe am Motor.", "Schiebe die schwarze Achse eine Noppe tief in die rote Hülse."]
       ],
       "eye": [-0.7, -0.7, 1],
       "optional": 6,
@@ -653,10 +655,10 @@
       "id": "medium-left-tee",
       "refs": [630],
       "text": [
-        ["Press the T onto the two motor pins.", "Point its stem forwards."],
-        ["Trykk T-stykket på de to motorpinnene.", "Vend stilken fremover."],
-        ["Наденьте Т-образную деталь на штифты мотора.", "Направьте ножку вперёд."],
-        ["Drücke das T-Stück auf die Motorstifte.", "Der Schenkel zeigt nach vorn."]
+        ["Slide the front hole over the black axle first.", "Press the T onto the two motor pins.", "Point its stem forwards."],
+        ["Tre det fremste hullet på den svarte akselen først.", "Trykk T-stykket på de to motorpinnene.", "Vend stilken fremover."],
+        ["Сначала наденьте деталь передним отверстием на чёрную ось.", "Наденьте Т-образную деталь на штифты мотора.", "Направьте ножку вперёд."],
+        ["Schiebe zuerst das vordere Loch über die schwarze Achse.", "Drücke das T-Stück auf die Motorstifte.", "Der Schenkel zeigt nach vorn."]
       ],
       "eye": [-1, -0.4, 0.45],
       "optional": 6,
@@ -672,10 +674,10 @@
       "id": "medium-left-angle",
       "refs": [631],
       "text": [
-        ["Fit the white angle over the top axle and both bracket pins."],
-        ["Tre den hvite vinkelen på toppakselen og begge pinnene på festet."],
-        ["Наденьте белый уголок на верхнюю ось и оба штифта опоры."],
-        ["Schiebe den weißen Winkel auf die obere Achse und beide Stifte der Halterung."]
+        ["Slide the front hole over the black axle first.", "Fit the white angle over the top axle and both bracket pins."],
+        ["Tre det fremste hullet på den svarte akselen først.", "Tre den hvite vinkelen på toppakselen og begge pinnene på festet."],
+        ["Сначала наденьте деталь передним отверстием на чёрную ось.", "Наденьте белый уголок на верхнюю ось и оба штифта опоры."],
+        ["Schiebe zuerst das vordere Loch über die schwarze Achse.", "Schiebe den weißen Winkel auf die obere Achse und beide Stifte der Halterung."]
       ],
       "eye": [-1, -0.55, 0.75],
       "optional": 6,
@@ -710,10 +712,10 @@
       "id": "medium-06",
       "refs": [633],
       "text": [
-        ["Slide on the short end.", "Turn the long arm level with the motor."],
-        ["Tre på den korte enden.", "Drei den lange armen parallelt med motoren."],
-        ["Наденьте короткий конец.", "Поверните длинное плечо параллельно мотору."],
-        ["Schiebe das kurze Ende auf.", "Richte den langen Arm parallel zum Motor aus."]
+        ["Slide the short end onto the axle.", "Turn the gear gently until the long arm is level with the motor."],
+        ["Tre den korte enden på akselen.", "Drei drevet forsiktig til den lange armen ligger parallelt med motoren."],
+        ["Наденьте короткое плечо на ось.", "Осторожно поверните шестерню, чтобы длинное плечо стало параллельно мотору."],
+        ["Schiebe das kurze Ende auf die Achse.", "Drehe das Zahnrad vorsichtig, bis der lange Arm parallel zum Motor steht."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -843,13 +845,26 @@
       "routes": ["start"]
     },
     {
+      "id": "medium-thread",
+      "optional": 6,
+      "refs": [],
+      "eye": [-1, -0.37, 0.96],
+      "routes": ["feed"],
+      "text": [
+        ["Rest the lift in front of the base. It is hidden here.", "Feed the loose plug through the front frame under the EV3.", "Turn left behind the white brace and guide the plug out above the wheel."],
+        ["Legg løfteren foran understellet. Den er skjult her.", "Tre den løse pluggen gjennom frontrammen under EV3.", "Sving til venstre bak det hvite staget og før pluggen ut over hjulet."],
+        ["Положите подъёмник перед шасси. Здесь он скрыт.", "Проденьте свободный штекер через переднюю раму под EV3.", "За белой распоркой поверните штекер влево и выведите над колесом."],
+        ["Lege den Heber vor das Fahrgestell. Er ist hier ausgeblendet.", "Führe den freien Stecker durch den vorderen Rahmen unter den EV3.", "Biege hinter der weißen Strebe nach links ab und führe den Stecker über dem Rad heraus."]
+      ]
+    },
+    {
       "id": "medium-mount",
       "refs": [],
       "text": [
-        ["Thread the lead through the front frame and out above the left wheel.", "Slide the motor in until the side holes line up."],
-        ["Tre kabelen gjennom frontrammen og ut over venstre hjul.", "Skyv motoren inn til sidehullene er på linje."],
-        ["Проденьте кабель сквозь переднюю раму и выведите над левым колесом.", "Вставьте мотор до совпадения боковых отверстий."],
-        ["Fädle das Kabel durch den vorderen Rahmen und über dem linken Rad heraus.", "Schiebe den Motor ein, bis die seitlichen Löcher fluchten."]
+        ["Draw the slack out above the left wheel.", "Slide the motor in until the side holes line up.", "Keep the four pin holes clear."],
+        ["Trekk ut slakken over venstre hjul.", "Skyv motoren inn til sidehullene er på linje.", "Hold de fire pinnehullene frie."],
+        ["Вытяните свободный кабель над левым колесом.", "Вставьте мотор до совпадения боковых отверстий.", "Оставьте свободными все четыре отверстия для штифтов."],
+        ["Ziehe die Kabelschlaufe über dem linken Rad heraus.", "Schiebe den Motor ein, bis die seitlichen Löcher fluchten.", "Halte alle vier Stiftlöcher frei."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -863,8 +878,8 @@
       ],
       "arrows": [
         [
-          [-46.0, -101.8699, 236.1536],
-          [-46.0, -96.839472, 62.226333]
+          [46.0, -101.8699, 236.1536],
+          [46.0, -96.839472, 62.226333]
         ]
       ],
       "routes": ["feed"]
@@ -931,10 +946,10 @@
       "id": "medium-ready",
       "refs": [],
       "text": [
-        ["Switch off the EV3.", "Gently raise and lower the fork.", "Stop if anything catches."],
-        ["Slå av EV3.", "Løft og senk gaffelen forsiktig.", "Stopp hvis noe hekter seg."],
-        ["Выключите EV3.", "Осторожно поднимите и опустите вилку.", "Остановитесь при заедании."],
-        ["Schalte den EV3 aus.", "Hebe und senke die Gabel vorsichtig.", "Halte an, wenn etwas klemmt."]
+        ["With the EV3 off, start with the arms level as shown.", "Raise gently by at most 45°.", "Lower only back to this mark. Stop if anything catches."],
+        ["Slå av EV3 og start med armene vannrett som vist.", "Løft forsiktig opptil 45°.", "Senk bare tilbake til startmerket. Stopp hvis noe hekter seg."],
+        ["Выключите EV3 и установите рычаги горизонтально, как на рисунке.", "Осторожно поднимите их не более чем на 45°.", "Опустите только до начальной отметки. При заедании остановитесь."],
+        ["Schalte den EV3 aus und richte die Arme wie gezeigt waagerecht aus.", "Hebe die Arme vorsichtig um höchstens 45° an.", "Senke sie nur bis zur Startmarke. Halte an, wenn etwas klemmt."]
       ],
       "eye": [1, -0.57, 0.85],
       "optional": 6,
