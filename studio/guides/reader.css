@@ -422,6 +422,14 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 }
 /* Keep the Core Set actions together with the drawing, above the longer kit notes. */
 #workshop.coreBuild>#needs{order:3}
+/* Keep the controls below all actions and stop warnings. */
+#workshop.coreBuild>.stepBar{position:relative}
+/* The drawing dialog has a separate enlargement control. Keep it in reach. */
+.narrow-guide #workshop.coreBuild+#largeDrawing{zoom:1}
+:root:not(.narrow-guide) #workshop.coreBuild+#largeDrawing{zoom:calc(1 / var(--zoom))}
+#workshop.coreBuild+#largeDrawing[open]{display:flex;flex-direction:column}
+#workshop.coreBuild+#largeDrawing .bar{flex:none}
+#workshop.coreBuild+#largeDrawing #detailScroll{min-height:0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media(max-height:29.99rem){.stepBar{position:relative}}
 

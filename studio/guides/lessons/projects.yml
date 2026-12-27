@@ -194,12 +194,12 @@ activities:
     check: ["Try three approaches. The robot turns back each time and never drives right out of the ring.","Prøv tre vinkler. Roboten snur hver gang og kjører aldri helt ut av ringen.","Сделай три попытки. Робот каждый раз поворачивает назад и ни разу не выезжает из круга целиком.","Teste drei Anfahrten. Der Roboter dreht jedes Mal um und fährt nie ganz aus dem Ring."]
   sort:
     name: ["Colour sorter","Fargesortering","Сортировка по цветам","Farben sortieren"]
-    setup: ["Prepare ten pieces in three colours and mark three bins.","Gjør klar ti deler i tre farger og merk tre beholdere.","Приготовь десять деталей трёх цветов и три подписанных отсека.","Lege zehn Teile in drei Farben und drei markierte Fächer bereit."]
+    setup: ["Mark three bins. Reuse samples of three colours for ten readings.","Merk tre beholdere. Bruk prøver i tre farger om igjen til ti avlesninger.","Подпиши три отсека. Для десяти считываний используй образцы трёх цветов повторно.","Markiere drei Fächer. Verwende Proben in drei Farben mehrmals für zehn Messungen."]
     task: ["Read each piece before routing it to the bin for its colour.","Les hver del før du sender den til riktig beholder.","Считывай цвет каждой детали перед сортировкой.","Lies jedes Teil vor dem Sortieren."]
     check: ["Count correct placements. Aim for ten out of ten.","Tell riktige plasseringer. Sikt på ti av ti.","Цель — десять из десяти в нужных отсеках.","Ziele auf zehn richtige Zuordnungen."]
   tally:
     name: ["Red against blue","Rød mot blå","Красные против синих","Rot gegen Blau"]
-    setup: ["Mix three red and four blue pieces. Zero both counts.","Bland tre røde og fire blå deler. Nullstill tellerne.","Смешай три красные и четыре синие детали. Обнули счётчики.","Mische drei rote und vier blaue Teile. Setze die Zähler auf null."]
+    setup: ["Zero both counts. Show a red sample three times and a blue one four times in any order.","Nullstill begge tellerne. Vis en rød prøve tre ganger og en blå fire ganger i valgfri rekkefølge.","Обнули оба счётчика. Покажи красный образец три раза и синий четыре раза в любом порядке.","Setze beide Zähler auf null. Zeige in beliebiger Reihenfolge dreimal eine rote und viermal eine blaue Probe."]
     task: ["Show them one at a time and count each colour separately.","Vis én del om gangen. Tell fargene hver for seg.","Показывай по одной. Считай цвета отдельно.","Zeige jeweils ein Teil und zähle die Farben getrennt."]
     check: ["The screen shows red 3, blue 4 and blue as the winner.","Skjermen viser rødt 3, blått 4 og blå som vinner.","На экране 3 красных, 4 синих и победа синего.","Die Anzeige nennt Rot 3, Blau 4 und Blau als Sieger."]
   unknown:
