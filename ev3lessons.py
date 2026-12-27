@@ -327,7 +327,8 @@ def _rover(name, robot, lesson, optional, *, dual_color=False, color_role="right
         color_role: ("3", "color"),
         "ultrasonic": ("4", "ultrasonic"),
     }
-    return Model(45544, name, robot, lesson, dict(layout.values()), optional,
+    kit = "45544 + 95650" if dual_color else 45544
+    return Model(kit, name, robot, lesson, dict(layout.values()), optional,
                  roles={role: socket for role, (socket, _) in layout.items()})
 
 

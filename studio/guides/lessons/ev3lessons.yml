@@ -2,7 +2,7 @@
 # See ev3lessons/CREDITS.md for source links, authors and terms.
 
 droidbot-2:
-  credit: ["Design by Sanjay Seshan & Arvind Seshan · Instructions by XCode Monks · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av XCode Monks · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — XCode Monks · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · Anleitung von XCode Monks · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · Instructions by XCode Monks · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av XCode Monks · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — XCode Monks · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · Anleitung von XCode Monks · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 138
   every: "2-138"
@@ -43,7 +43,7 @@ droidbot-2:
           text: ["Add the green centre marker. For this setup connect left colour to 1 and right to 3.", "Sett på det grønne midtmerket. Her kobles venstre fargesensor til 1 og høyre til 3.", "Добавьте зелёную метку по центру. Здесь левый датчик цвета подключается к 1, правый к 3.", "Setze die grüne Mittenmarkierung ein. Verbinde hier den linken Farbsensor mit 1 und den rechten mit 3."]
 
 cor3:
-  credit: ["Design by Michael Buss Andersen · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Michael Buss Andersen · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Michael Buss Andersen · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Michael Buss Andersen · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Michael Buss Andersen · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Michael Buss Andersen · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Michael Buss Andersen · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Michael Buss Andersen · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 50
   every: "3-36 38-41 43-47 49"
@@ -76,7 +76,7 @@ cor3:
           text: ["Alternatively, fit the short black arm with the yellow bush.", "Som alternativ kan du montere den korte svarte armen med gul bøssing.", "Другой вариант — короткий чёрный рычаг с жёлтой втулкой.", "Alternativ kannst du den kurzen schwarzen Arm mit der gelben Buchse montieren."]
 
 droidbot-jr:
-  credit: ["Design by Sanjay Seshan & Arvind Seshan · Instructions by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · Anleitung von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · Instructions by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · Anleitung von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 63
   cover: droidbot-jr-reference
@@ -408,7 +408,7 @@ droidbot-jr:
           text: ["The robot is finished.\nThe infrared sensor looks backwards. So our program drives backwards, towards what the sensor sees.", "Roboten er ferdig.\nDen infrarøde sensoren ser bakover. Derfor kjører programmet vårt baklengs, mot det sensoren ser.", "Робот готов.\nИнфракрасный датчик смотрит назад. Поэтому наша программа ведёт робота задним ходом, к тому, что видит датчик.", "Der Roboter ist fertig.\nDer Infrarotsensor schaut nach hinten. Darum fährt unser Programm rückwärts, auf das zu, was der Sensor sieht."]
 
 homi3:
-  credit: ["Design by Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 64
   every: "2-64"
@@ -671,7 +671,7 @@ endeavour:
           text: ["Lift the brick off.\nThe rechargeable battery can stay in, its charging socket is free at the back.\nTo put it back, follow steps 38 to 40. Then press on both bent beams and plug in ports A and 2.", "Løft klossen av.\nDet oppladbare batteriet kan stå i, ladekontakten er fri bak.\nNår klossen skal på igjen, følger du trinn 38 til 40. Trykk så på begge de vinklede bjelkene, og koble til port A og 2.", "Снимите блок.\nАккумулятор можно не вынимать: его разъём для зарядки сзади свободен.\nЧтобы вернуть блок, повторите шаги 38–40. Затем наденьте обе изогнутые балки и подключите порты A и 2.", "Hebe den Stein ab.\nDer Akku kann drin bleiben, seine Ladebuchse ist hinten frei.\nZum Einbau folgst du Schritt 38 bis 40. Drücke dann beide Winkelbalken an und schließe A und 2 an."]
 
 driving-bas3:
-  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 132
   every: "2-132"
@@ -1244,7 +1244,7 @@ cyberbot:
           text: ["The colour sensor now covers part of the ultrasonic sensor and sticks out further than the orange button.\nPress the button by hand to test the program.", "Fargesensoren dekker nå en del av ultralydsensoren og stikker lenger frem enn den oransje knappen.\nTrykk på knappen med hånden når du tester programmet.", "Теперь датчик цвета частично закрывает ультразвуковой датчик и выступает дальше оранжевой кнопки.\nПри проверке программы нажимайте кнопку рукой.", "Der Farbsensor verdeckt jetzt einen Teil des Ultraschallsensors und ragt weiter vor als der orange Knopf.\nDrücke den Knopf zum Testen des Programms mit der Hand."]
 
 nxt-rov3r:
-  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 109
   every: "2-109"
@@ -1565,7 +1565,7 @@ nxtbot:
           text: ["Unplug the five cables at the brick.\nHold both front sensors down and lift the brick straight up.\nChange the batteries, then put everything back in the opposite order. Steps 46 and 47 show the ports.", "Trekk de fem kablene ut av klossen.\nHold begge sensorene foran nede, og løft klossen rett opp.\nBytt batteriene, og sett alt tilbake i motsatt rekkefølge. Trinn 46 og 47 viser portene.", "Отключите от блока все пять кабелей.\nПридержите оба передних датчика и поднимите блок прямо вверх.\nЗамените батарейки и соберите всё в обратном порядке. Порты показаны на шагах 46 и 47.", "Ziehe die fünf Kabel aus dem Stein.\nHalte beide vorderen Sensoren unten fest und hebe den Stein gerade nach oben.\nWechsle die Batterien und baue alles in umgekehrter Reihenfolge wieder an. Schritt 46 und 47 zeigen die Anschlüsse."]
 
 nxt-driving-base:
-  credit: ["Design by Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 25
   chapters:
@@ -2181,7 +2181,7 @@ triple-torque:
           text: ["Fit the ultrasonic sensor at step 29 and the EV3 at 35. The model uses A/D for drive, B for lift, 1/4 for colour and 2 for distance. For this lesson, wire drive to B/C, lift to A, colour to 1/3 and distance to 4.", "Monter ultralydsensoren i trinn 29 og EV3 i trinn 35. Modellen bruker A/D til drift, B til løft, 1/4 til farge og 2 til avstand. I denne leksjonen kobler du drift til B/C, løft til A, farge til 1/3 og avstand til 4.", "Установите ультразвуковой датчик на шаге 29, а EV3 на шаге 35. На модели привод подключён к A/D, подъёмник к B, датчики цвета к 1/4, расстояния к 2. Для урока подключите привод к B/C, подъёмник к A, цвет к 1/3 и расстояние к 4.", "Montiere den Ultraschallsensor in Schritt 29 und den EV3 in Schritt 35. Das Modell nutzt A/D für den Antrieb, B für den Heber, 1/4 für Farbe und 2 für Abstand. Verbinde für diese Lektion den Antrieb mit B/C, den Heber mit A, Farbe mit 1/3 und Abstand mit 4."]
 
 simple-sugo:
-  credit: ["Design by Phil Malone, GEARS · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Phil Malone, GEARS · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Phil Malone, GEARS · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Phil Malone, GEARS · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Phil Malone, GEARS · © 2020 EV3Lessons.com · New captions and Core Set-only adaptation by Brick Studio · CC BY-NC-SA 4.0", "Design av Phil Malone, GEARS · © 2020 EV3Lessons.com · Nye bildetekster og variant med bare grunnsettet fra Brick Studio · CC BY-NC-SA 4.0", "Модель — Phil Malone, GEARS · © 2020 EV3Lessons.com · Новые подписи и версия только из базового набора — Brick Studio · CC BY-NC-SA 4.0", "Entwurf von Phil Malone, GEARS · © 2020 EV3Lessons.com · Neue Bildtexte und Variante nur mit dem Basis-Set von Brick Studio · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 12
   every: "2-11"
@@ -2208,7 +2208,7 @@ simple-sugo:
           text: ["Guide the cables down the outside of the motor housings. Use A and D for this build.", "Før kablene ned langs utsiden av motorhusene. Bruk A og D til denne modellen.", "Проведите кабели вниз по наружным сторонам корпусов моторов. Для этой модели используйте A и D.", "Führe die Kabel außen an den Motorgehäusen nach unten. Verwende hier A und D."]
 
 sambot:
-  credit: ["Design by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 51
   chapters:
@@ -2565,7 +2565,7 @@ flipper-sumo:
           text: ["Fit the infrared sensor on top at 42. The red SumoEyes mounts at 43–44 are optional. The model uses A/D for drive, B for lift, 2 for infrared and 4 for colour. For this lesson, wire drive to B/C, lift to A, colour to 3 and infrared to 4.", "Monter IR-sensoren øverst i trinn 42. De røde SumoEyes-festene i 43–44 er valgfrie. Modellen bruker A/D til drift, B til løft, 2 til IR og 4 til farge. I denne leksjonen kobler du drift til B/C, løft til A, farge til 3 og IR til 4.", "В подшаге 42 установите ИК-датчик сверху. Красные крепления SumoEyes из 43–44 необязательны. На модели привод подключён к A/D, подъёмник к B, ИК-датчик к 2, цвет к 4. Для урока подключите привод к B/C, подъёмник к A, цвет к 3 и ИК-датчик к 4.", "Montiere in Teilschritt 42 den Infrarotsensor oben. Die roten SumoEyes-Halter in 43–44 sind optional. Das Modell nutzt A/D für den Antrieb, B für den Heber, 2 für Infrarot und 4 für Farbe. Verbinde für diese Lektion den Antrieb mit B/C, den Heber mit A, Farbe mit 3 und Infrarot mit 4."]
 
 quadcopter:
-  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 43
   every: "2-42"
@@ -2594,7 +2594,7 @@ quadcopter:
           text: ["Attach the gyro bracket at the centre. Keep this tabletop model unpowered. The controller has its own guide.", "Fest gyrobraketten i midten. La bordmodellen stå uten strøm. Kontrolleren har en egen veiledning.", "Установите крепление гироскопа по центру. Оставьте настольную модель без питания. Для пульта есть отдельная инструкция.", "Befestige den Gyrohalter in der Mitte. Lass das Tischmodell stromlos. Für die Fernsteuerung gibt es eine eigene Anleitung."]
 
 quadcopter/controller:
-  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 22
   every: "2-21"
@@ -2624,7 +2624,7 @@ quadcopter/controller:
           text: ["Centre the lever between the sensors and fit the two grey discs. Check that the lever clears the frame.", "Sentrer spaken mellom sensorene og sett på de to grå skivene. Sjekk at spaken går klar av rammen.", "Установите рычаг между датчиками и добавьте два серых диска. Проверьте, что рычаг не задевает раму.", "Zentriere den Hebel zwischen den Sensoren und montiere die beiden grauen Scheiben. Prüfe den Abstand zum Rahmen."]
 
 wytch3:
-  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 97
   every: "2-97"
@@ -2664,7 +2664,7 @@ wytch3:
           text: ["Close the black brim around the hat. Keep the infrared sensor on the base unobstructed.", "Lukk den svarte bremmen rundt hatten. Hold IR-sensoren på understellet fri.", "Замкните чёрные поля вокруг шляпы. Не закрывайте ИК-датчик на шасси.", "Schließe die schwarze Hutkrempe. Halte die Sicht des Infrarotsensors am Fahrgestell frei."]
 
 seesaw:
-  credit: ["Design by Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Young-jun Yi, JUNA Studio, Funers · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 16
   chapters:
@@ -2890,7 +2890,7 @@ seesaw:
           text: ["The page shows the author's program. It moves motors B and C with 10 % power for 0.5 to 0.7 seconds, one way and back.\nNever program a full turn. The knee would push against the arm.\nDoes a motor hum at the end of a stroke? Change 0.7 seconds to 0.5.", "Siden viser forfatterens program. Det kjører motor B og C med 10 % effekt i 0,5 til 0,7 sekunder, fram og tilbake.\nProgrammer aldri en hel runde. Kneet ville presse mot armen.\nBrummer en motor på slutten av en bevegelse? Endre 0,7 sekunder til 0,5.", "На странице показана программа автора. Моторы B и C работают на 10 % мощности по 0,5–0,7 секунды, туда и обратно.\nНе программируйте полный оборот: колено упрётся в руку.\nМотор гудит в конце движения? Замените 0,7 секунды на 0,5.", "Die Seite zeigt das Programm des Autors. Es bewegt die Motoren B und C mit 10 % Leistung 0,5 bis 0,7 Sekunden hin und zurück.\nProgrammiere nie eine ganze Umdrehung. Das Knie würde gegen den Arm drücken.\nBrummt ein Motor am Ende der Bewegung? Ändere 0,7 Sekunden in 0,5."]
 
 porter:
-  credit: ["Design by Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Young-jun Yi, Funers · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Young-jun Yi, Funers · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Young-jun Yi, Funers · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Young-jun Yi, Funers · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Young-jun Yi, Funers · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 18
   every: "7 3-6 8-17"
@@ -2921,7 +2921,7 @@ porter:
           text: ["Connect steering to A, the leg crank to D and the infrared sensor to 4.", "Koble styringen til A, bensveiven til D og IR-sensoren til 4.", "Подключите рулевой мотор к A, привод ног к D, а ИК-датчик к 4.", "Schließe die Lenkung an A, die Beinkurbel an D und den Infrarotsensor an 4 an."]
 
 im-possible-too:
-  credit: ["Design by Stu Nicholls · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Stu Nicholls · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Stu Nicholls · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Stu Nicholls · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Stu Nicholls · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Stu Nicholls · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 60
   chapters:
@@ -3361,7 +3361,7 @@ im-possible-too:
           text: ["Plug the motor cable into port A. The author's picture shows port C, but our program uses A.\nIf you use the sensor, its cable goes into port 4 at the back.\nIf the walker heads off to one side, nothing is wrong: the first step turns further than the next ones.", "Sett motorkabelen i port A. Bildet fra forfatteren viser port C, men programmet vårt bruker A.\nBruker du sensoren, skal kabelen i port 4 bak.\nGår roboten litt på skrå, er det ingen feil: Det første skrittet svinger mer enn de neste.", "Подключите кабель мотора к порту A. На рисунке автора показан порт C, но наша программа использует A.\nЕсли вы используете датчик, подключите его кабель к порту 4 сзади.\nЕсли робот идёт немного наискосок, это не ошибка: при первом шаге он поворачивается сильнее, чем потом.", "Stecke das Motorkabel in Anschluss A. Das Bild des Autors zeigt Anschluss C, aber unser Programm nutzt A.\nNutzt du den Sensor, kommt sein Kabel hinten in Anschluss 4.\nLäuft der Roboter etwas schräg, ist das kein Fehler: Beim ersten Schritt dreht er sich weiter als danach."]
 
 roost3r:
-  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 187
   every: "2-187"
@@ -3410,7 +3410,7 @@ roost3r:
           text: ["Mirror the white wing panels around the red feathers. Fit a wing on each side of the brick.", "Speilvend de hvite vingepanelene rundt de røde fjærene. Monter en vinge på hver side av klossen.", "Соберите белые панели крыльев зеркально вокруг красных перьев. Поставьте по крылу с каждой стороны блока.", "Baue die weißen Flügelteile spiegelbildlich um die roten Federn. Befestige auf jeder Seite des Steins einen Flügel."]
 
 east3r-bunny:
-  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 132
   every: "2-132"

@@ -15,6 +15,10 @@ module.exports = function stage(dist) {
   for (const item of items) assert.ok(!excluded.has(item.id) && item.profiles.length, item.id);
   require('./proprietary/page.cjs')(dist, links, pending);
   for (const item of items) {
+    if (item.youtube) {
+      assert.match(item.youtube,/^https:\/\/www\.youtube\.com\/watch\?v=[a-zA-Z0-9_-]{11}$/);
+      assert.notEqual(item.kind,'video');
+    }
     urls[item.id]=item.url;
     for (const [part,url] of Object.entries(item.modules||{})) urls[item.id+'/'+part]=url;
   }
@@ -194,7 +198,7 @@ module.exports = function stage(dist) {
   const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
     .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths}='+data+';')
-    .replace('/*JS*/',()=>get('wiring.js')+'\n'+get('reader.js'));
+    .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);
   fs.writeFileSync(dist+'/sources.json',JSON.stringify(urls));

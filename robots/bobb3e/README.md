@@ -6,7 +6,7 @@ Illustrated
 
 [Build notes](../../cad/bonus/geometry/models/bobb3e/BUILD.md)
 
-Source · [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf)
+Source · [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf) · [YouTube](https://www.youtube.com/watch?v=DZeCm7LZRc4)
 
 [Python profiles](profile.json) · `bobb3e`
 
