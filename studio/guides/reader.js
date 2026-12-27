@@ -549,8 +549,8 @@ function showCourse() {
       el('drawings').append(thumb);
     } else {
       // A counted tray can accompany an unaltered page of the original manual.
-      if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
       el('drawings').append(...companionPage(page,openPage));
+      if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
     }
     el('toSteps').onclick=()=>{
       closeOverview();
