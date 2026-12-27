@@ -244,17 +244,15 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 #sheet.big img{width:max(180%,1100px);height:auto;max-height:none}
 #reader .bar{position:sticky;top:0;background:#f3f6fa;padding:.4rem 0}
 /* A guide shows the suggested ports. The editor displays actual connections. */
-#guideWiring{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.35rem 1rem;
-  padding:.45rem 0;margin-top:.6rem;border-bottom:1px solid #d9dfee}
-#guideWiring h2{font-size:.94rem}
-#ports{display:flex;flex-wrap:wrap;gap:.45rem 1rem;font-size:.9rem}
+#guideWiring{margin-top:.35rem;border-bottom:1px solid #d9dfee}
+#wiring{cursor:pointer;color:#3f359c;font-size:.94rem;font-weight:600;min-height:2.75rem;padding:.65rem 0}
+#ports{display:flex;flex-wrap:wrap;gap:.45rem 1rem;font-size:.9rem;padding-bottom:.65rem}
 #ports div{display:flex;gap:.4rem;align-items:center;max-width:100%}
 #ports div>span{min-width:0}
 /* Match badge and column widths to the scaled text, also when WebKit zooms only the content. */
 #ports b{display:grid;place-items:center;flex:none;width:2em;height:2em;color:white;background:#334569;border-radius:.5rem}
 #ports .sensor{background:#117364}
 @container guide (max-width:46rem){
-  #guideWiring{grid-template-columns:minmax(0,1fr);gap:.4rem;padding-bottom:.65rem}
   #ports{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9.1em),1fr));gap:.45rem}
 }
 h2{font-size:1.2rem;margin:0}
