@@ -326,6 +326,19 @@ def section(spec, parts, dest, plan):
     image.save(dest, quality=91, method=4)
 
 
+def wrist_ends(part):
+    """Look through the fork axle line to distinguish the two ends of 60483."""
+    name, colour, matrix = part
+    eye, up = matrix[:3, 1], -matrix[:3, 2]
+    pair = Image.new('RGB', (440, 244), 'white')
+    for i in range(2):
+        turn = matrix @ g.rotation(180 * i, 'y', (0, 0, 10))
+        face = draw.straight([(name, colour, turn, True)], eye, 144, 238, up=up)
+        pair.paste(face, (12 + 220*i, 3))
+        draw.tick(pair, not i, (145 + 220*i, 158))
+    return pair
+
+
 def cover(folder, plan, rows):
     spec = plan['cover']
     items = [(*placement(rows[k]), np.zeros(3)) for k in spec['refs']]
@@ -441,6 +454,10 @@ def render(folder, numbers):
                 stand = []
             picture = draw.step(dest, n, prior, stand, step['eye'],
                                 arrows=step.get('arrows', ()), **options)
+        if step['id'] in ('colour-wrist-insert', 'range-wrist-insert'):
+            pair = wrist_ends(parts[step['refs'][0]])
+            if not draw.inset(picture, pair, np.any(np.asarray(picture) < 252, axis=2)):
+                raise ValueError(f'No room to compare the wrist holes at {n}')
         add_leads(picture, n, plan, step).save(dest, quality=91, method=4)
         trim(dest)
         print(n, step['id'], *draw.REPORT.get(n, ()), flush=True)
