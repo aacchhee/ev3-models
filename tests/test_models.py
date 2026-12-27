@@ -12,8 +12,8 @@ from inspect_brick import snapshot
 from models import ColorSorter, GyroBoy, KINDS, PROFILES, Puppy, RobotArmH25, STANDARD_MODELS
 from outcomes import Result
 from robot import brick_lesson
-from ev3_lib.testing import simulate
-from ev3_lib.testing import INPUTS, INPUT_READS, MOTOR_READS, MOTORS, brick
+from ev3libs.testing import simulate
+from ev3libs.testing import INPUTS, INPUT_READS, MOTOR_READS, MOTORS, brick
 
 
 def moves(events):
@@ -44,7 +44,7 @@ class ModelProfiles(unittest.TestCase):
                     self.assertTrue(model.mismatches({**types, p: 127}))
                     self.assertEqual(bool(model.mismatches({**types, p: 126})), p not in model.optional)
 
-    @patch("ev3_lib.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
+    @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
     def test_set_cli_and_aliases_are_offline(self, connection):
         for name in ("sets", *PROFILES):
             with patch("sys.argv", ["examples", name]), redirect_stdout(StringIO()) as output:

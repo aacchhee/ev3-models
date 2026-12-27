@@ -13,7 +13,7 @@ from examples.catalog import DEMOS
 from models import KINDS, PROFILES, robot_for
 from outcomes import Result
 from robot import brick_lesson
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 
 
@@ -100,7 +100,7 @@ def fixture(cls, name):
     return dict(inputs=inputs, buttons=repeat(2), motor_types=types(cls.profile))
 
 
-@patch("ev3_lib.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
+@patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
         self.assertEqual(len(PROFILES), 206)

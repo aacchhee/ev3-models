@@ -2,7 +2,7 @@
 
 from unittest import TestCase
 
-from ev3_lib.testing import ev
+from ev3libs.testing import ev
 
 from examples import builders
 from examples.__main__ import replay
@@ -10,7 +10,7 @@ from models import robot_for
 from outcomes import Result
 from rbf import Program
 from robot import Robot
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 from tests.test_profiles import snippet
 

@@ -5,7 +5,7 @@ from unittest import TestCase
 from models import robot_for
 from outcomes import Result
 from robot import Robot, brick_lesson
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 from tests.test_profiles import snippet
 

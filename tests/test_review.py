@@ -6,7 +6,7 @@ from unittest import TestCase
 from ev3lessons import Discovery
 from outcomes import Result
 from robot import Robot, brick_method
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 from tests.test_profiles import snippet
 

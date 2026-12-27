@@ -34,7 +34,7 @@ def used_parts():
 
 def full_library():
     cache = Path(os.environ.get("XDG_CACHE_HOME", Path.home() / ".cache"))
-    directory = (cache / "ev3_models" / RELEASE).resolve()
+    directory = (cache / "ev3-models" / RELEASE).resolve()
     if directory.is_relative_to(HERE.parent):
         raise ValueError("Set XDG_CACHE_HOME to a directory outside the repository.")
     path = directory / "ldraw-library.zip"
@@ -42,7 +42,7 @@ def full_library():
         return verify(path, FULL_HASH)
 
     directory.mkdir(parents=True, exist_ok=True)
-    request = Request(URL, headers={"User-Agent": "Brick-Studio/1.0 (ev3_models)"})
+    request = Request(URL, headers={"User-Agent": "Brick-Studio/1.0 (ev3-models)"})
     with NamedTemporaryFile(dir=directory, delete=False) as output:
         temporary = Path(output.name)
     try:

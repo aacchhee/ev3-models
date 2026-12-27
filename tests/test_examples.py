@@ -11,11 +11,11 @@ from examples import classroom, control, cube
 from examples.__main__ import main, replay
 from examples.catalog import DEMOS, STICKERS
 from outcomes import Result
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 
 
 class Examples(unittest.TestCase):
-    @patch("ev3_lib.transport.ev.FileSystem", side_effect=AssertionError("unexpected EV3 connection"))
+    @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected EV3 connection"))
     def test_offline_inventory_and_completion(self, connection):
         files = [d.source for d in DEMOS.values()]
         self.assertEqual(len(set(s for s in files if s.startswith(("robots/", "platform/")))), 27)

@@ -8,7 +8,7 @@ from examples.__main__ import COLLECTIONS, replay
 from examples.catalog import DEMOS
 from models import robot_for
 from outcomes import Result
-from ev3_lib.testing import simulate
+from ev3libs.testing import simulate
 from tests.test_models import moves
 from tests.test_profiles import snippet
 

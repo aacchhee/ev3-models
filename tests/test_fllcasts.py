@@ -12,8 +12,8 @@ from examples.catalog import DEMOS
 from fllcasts import FAMILIES, FLL_MODELS, Observe
 from inspect_brick import snapshot
 from outcomes import Result
-from ev3_lib.testing import simulate
-from ev3_lib.testing import INPUTS, MOTORS, brick
+from ev3libs.testing import simulate
+from ev3libs.testing import INPUTS, MOTORS, brick
 from tests.test_models import moves
 
 
@@ -50,7 +50,7 @@ class MaterialInventory(TestCase):
         for part in (240, 245, 271, 330, 532, 638, 870, 876, 969):
             self.assertNotIn(f"fll-{part}", FLL_MODELS)
 
-    @patch("ev3_lib.transport.ev.EV3", side_effect=AssertionError("unexpected connection"))
+    @patch("ev3libs.transport.ev.EV3", side_effect=AssertionError("unexpected connection"))
     def test_collection_search(self, connect):
         for query, expected in (("SuV", "fll-554"), ("1059", "Dominator X-Y"),
                                 ("gyro", "WatchTower"), ("absent", "No matching")):
