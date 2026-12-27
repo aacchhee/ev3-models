@@ -688,23 +688,23 @@
 
 **EN**
 
-1. At the back of the robot, press the two black pins into the lower frame.
-2. They go into the holes on either side of the middle hole.
+1. Centre the 5-hole beam on the back of the lower frame.
+2. Press both black end pins straight into the frame.
 
 **NB**
 
-1. Trykk de to svarte pinnene inn i den nedre rammen, bak på roboten.
-2. De går inn i hullene på hver side av hullet i midten.
+1. Sentrer bjelken med 5 hull bak på den nedre rammen.
+2. Trykk de to svarte pinnene i endene rett inn i rammen.
 
 **RU**
 
-1. Сзади робота вставьте два чёрных штифта в нижнюю раму.
-2. Они входят в отверстия по обе стороны от среднего.
+1. Совместите середину балки на 5 отверстий с серединой задней стороны нижней рамы.
+2. Вставьте оба крайних чёрных штифта прямо в раму.
 
 **DE**
 
-1. Drücke hinten am Roboter die zwei schwarzen Stifte in den unteren Rahmen.
-2. Sie gehen in die Löcher links und rechts vom mittleren Loch.
+1. Richte den Balken mit 5 Löchern mittig hinten am unteren Rahmen aus.
+2. Drücke beide schwarzen Stifte an den Enden gerade in den Rahmen.
 
 
 
@@ -1222,19 +1222,19 @@
 
 **EN**
 
-1. Put the same three pins into the right side.
+1. Repeat step 43 on the right with two more black pins and a blue axle pin.
 
 **NB**
 
-1. Sett de samme tre pinnene inn på høyre side.
+1. Gjenta trinn 43 på høyre side med to nye svarte pinner og en blå akselpinne.
 
 **RU**
 
-1. Вставьте такие же три штифта с правой стороны.
+1. Повторите шаг 43 справа с двумя новыми чёрными штифтами и синим штифтом с осью.
 
 **DE**
 
-1. Stecke die gleichen drei Stifte in die rechte Seite.
+1. Wiederhole Schritt 43 rechts mit zwei weiteren schwarzen Stiften und einem blauen Achsstift.
 
 2780-0 × 2 43093-1 × 1
 
@@ -1548,7 +1548,7 @@
 
 **RU**
 
-1. Проверьте, что серая ось по-прежнему стоит по центру крепления датчика цвета.
+1. Проверьте, что концы серой оси у датчика цвета по-прежнему заподлицо с Г-образными балками.
 2. Прокатите робота рукой и проверьте, что кабели не задевают шины.
 3. Красный наконечник реагирует на касание только прямо перед собой на высоте около 7 см.
 
@@ -1665,7 +1665,7 @@
 **DE**
 
 1. Hebe den Stein ab und wechsle die Batterien.
-2. Wiederhole die Schritte 40–42 zum Einsetzen und Anschließen der Antriebsmotoren und Sensoren.
+2. Wiederhole die Schritte 40–42, um den EV3-Stein wieder aufzusetzen und die Antriebsmotoren und Sensoren anzuschließen.
 3. Drücke die Stützen wieder an und verbinde A und 2 erneut.
 
 

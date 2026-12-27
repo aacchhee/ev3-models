@@ -252,8 +252,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 ### Trinn 26
 
-1. Trykk de to svarte pinnene inn i den nedre rammen, bak på roboten.
-2. De går inn i hullene på hver side av hullet i midten.
+1. Sentrer bjelken med 5 hull bak på den nedre rammen.
+2. Trykk de to svarte pinnene i endene rett inn i rammen.
 
 ![Trinn 26](../../studio/guides/lessons/cad-tracked/endeavour-step-26.png)
 
@@ -429,7 +429,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/right-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Sett de samme tre pinnene inn på høyre side.
+1. Gjenta trinn 43 på høyre side med to nye svarte pinner og en blå akselpinne.
 
 ![Trinn 46](../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
 

@@ -252,8 +252,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 ### Step 26
 
-1. At the back of the robot, press the two black pins into the lower frame.
-2. They go into the holes on either side of the middle hole.
+1. Centre the 5-hole beam on the back of the lower frame.
+2. Press both black end pins straight into the frame.
 
 ![Step 26](../../studio/guides/lessons/cad-tracked/endeavour-step-26.png)
 
@@ -429,7 +429,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/right-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Put the same three pins into the right side.
+1. Repeat step 43 on the right with two more black pins and a blue axle pin.
 
 ![Step 46](../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
 

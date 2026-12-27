@@ -252,8 +252,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 ### Schritt 26
 
-1. Drücke hinten am Roboter die zwei schwarzen Stifte in den unteren Rahmen.
-2. Sie gehen in die Löcher links und rechts vom mittleren Loch.
+1. Richte den Balken mit 5 Löchern mittig hinten am unteren Rahmen aus.
+2. Drücke beide schwarzen Stifte an den Enden gerade in den Rahmen.
 
 ![Schritt 26](../../studio/guides/lessons/cad-tracked/endeavour-step-26.png)
 
@@ -429,7 +429,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/right-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Stecke die gleichen drei Stifte in die rechte Seite.
+1. Wiederhole Schritt 43 rechts mit zwei weiteren schwarzen Stiften und einem blauen Achsstift.
 
 ![Schritt 46](../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
 
@@ -563,7 +563,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 ### Schritt 62
 
 1. Hebe den Stein ab und wechsle die Batterien.
-2. Wiederhole die Schritte 40–42 zum Einsetzen und Anschließen der Antriebsmotoren und Sensoren.
+2. Wiederhole die Schritte 40–42, um den EV3-Stein wieder aufzusetzen und die Antriebsmotoren und Sensoren anzuschließen.
 3. Drücke die Stützen wieder an und verbinde A und 2 erneut.
 
 ![Schritt 62](../../studio/guides/lessons/cad-tracked/endeavour-step-62.png)
