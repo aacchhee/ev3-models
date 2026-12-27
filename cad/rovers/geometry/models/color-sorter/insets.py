@@ -49,6 +49,24 @@ def orientation(parts,spec):
     return out
 
 
+def post_ends(parts, spec):
+    """Compare aligned round holes with one end turned around on the shaft."""
+    from assembly import rotation
+    a,b=spec['refs']
+    block,shaft=(259,260) if spec['id']=='front-post-ends' else (272,273)
+    out=Image.new('RGB',(680,300),'white')
+    for k in (0,1):
+        items=pose(parts,[block,shaft,a],highlight=[a])
+        name,colour,mat=parts[b]
+        if k:
+            mat=rotation(180,'y',mat[:3,3])@mat
+        items.append((name,colour,mat,True))
+        view=draw.straight(items,[spec['eye'][0],-.28,.46],334,290)
+        draw.tick(view,k==0,(4,3))
+        out.paste(view,(k*340+3,5))
+    return out
+
+
 def detail(parts, ids, eye, centre, width, scale, keep):
     cam=draw.camera(eye)
     cx,cy,_=cam@centre
@@ -253,6 +271,8 @@ def additions(image,parts,frames,num,plan):
     key=spec['id']
     import treads
     pics=[]
+    if key in ('front-post-ends','back-post-ends'):
+        pics.append(post_ends(parts,spec))
     if key=='starter-links':
         pics.append(treads.snap(parts))
     if key in ('belt-mounts','lay-feeder'):

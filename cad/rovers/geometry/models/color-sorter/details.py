@@ -42,6 +42,9 @@ def section(parts, spec, key):
     x = np.array(axis) @ unit
     centre = axis[0] + ((x.min()+x.max())/2-x[0])*unit
     eye = np.array([0.,0.,1.]) if abs(unit[0]) > .99 else np.array([1.,0.,0.])
+    if key in ('front-post-inner','back-post-inner'):
+        # See the three round bores behind the short centred axle.
+        eye = np.array([0.,0.,1.])
     if abs(unit @ eye) > .0001 or max(np.linalg.norm(np.cross(axis-centre,unit),axis=1)) > .002:
         raise ValueError(f'Off-axis section at {key}')
     up = np.cross(eye,unit)
