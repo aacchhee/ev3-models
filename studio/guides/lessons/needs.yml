@@ -23,7 +23,7 @@ discovery:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   options:
-    - ["With one sensor, fit it on the right. Use input 1 for touch or the left colour sensor.", "Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren eller venstre fargesensor.", "Если датчик цвета один, установите его справа. К входу 1 подключите датчик касания или левый датчик цвета.", "Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührungssensor oder der linke Farbsensor."]
+    - ["If you fit one colour sensor (95650), mount it on the right. Input 1 is for touch (95648) or the left colour sensor.", "Hvis du bruker én fargesensor (95650), monterer du den til høyre. Bruk inngang 1 til trykksensoren (95648) eller venstre fargesensor.", "Если датчик цвета (95650) один, установите его справа. К входу 1 подключите датчик касания (95648) или левый датчик цвета.", "Einen einzelnen Farbsensor (95650) montierst du rechts. An Eingang 1 kommt der Berührungssensor (95648) oder der linke Farbsensor."]
 discovery-dual:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
@@ -58,7 +58,7 @@ endeavour:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   code:
-    - ["For the approach exercise, connect the touch sensor to 1 and the ultrasonic sensor to 4.", "For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren til 4.", "Для подъезда к препятствию подключите датчик касания к входу 1, а ультразвуковой датчик к входу 4.", "Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingang 1 und den Ultraschallsensor mit Eingang 4."]
+    - ["For the approach exercise, connect the touch sensor (95648) to 1 and the ultrasonic sensor (95652) to 4.", "For å kjøre mot en hindring kobler du trykksensoren (95648) til 1 og ultralydsensoren (95652) til 4.", "Для подъезда к препятствию подключите датчик касания (95648) к входу 1, а ультразвуковой датчик (95652) к входу 4.", "Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor (95648) mit Eingang 1 und den Ultraschallsensor (95652) mit Eingang 4."]
 enterprise:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
