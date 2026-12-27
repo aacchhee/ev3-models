@@ -160,7 +160,7 @@
           tray: 4519-71:1 6536-71:2 2780-0:2
           text: ["Centre the short axle in the upright.\nPin the small blocks with black pins pointing back.", "Sentrer den korte akselen i den stående armen.\nSett svarte pinner i de små klossene slik at de peker bakover.", "Отцентрируйте короткую ось в стойке.\nВставьте в маленькие блоки чёрные штифты концами назад.", "Zentriere die kurze Achse im stehenden Arm.\nStecke die schwarzen Stifte nach hinten in die kleinen Blöcke."]
         - page: 71
-          text: ["Slide the blocks onto the axle with black pins above it.", "Skyv klossene på akselen med svarte pinner over den.", "Наденьте блоки на ось штифтами вверх.", "Schiebe die Blöcke auf die Achse, die schwarzen Stifte liegen darüber."]
+          text: ["Slide the blocks onto the axle with black pins above it.", "Skyv klossene på akselen med svarte pinner over den.", "Наденьте блоки на ось так, чтобы чёрные штифты были над осью и смотрели назад.", "Schiebe die Blöcke auf die Achse, die schwarzen Stifte liegen darüber."]
         - page: 73
           tray: 11147-0:1
           text: ["Plug the 50 cm cable into the ultrasonic sensor before mounting it.", "Sett kabelen på 50 cm i ultralydsensoren før du fester den.", "До установки подключите к ультразвуковому датчику кабель 50 см.", "Schließe das 50 cm lange Kabel vor dem Einbau am Ultraschallsensor an."]
@@ -312,7 +312,7 @@
         - page: 134
           plate: droidbot-2-marker-p134
           tray: 40490-71:1 43093-1:2 2780-0:1
-          text: ["Fit blue pins in holes 2 and 8, axle ends down.\nPut a black pin in hole 6 from the robot’s right, pointing up.", "Sett blå pinner i hull 2 og 8 med akselendene ned.\nSett en svart pinne i hull 6 fra robotens høyre side, med enden opp.", "Вставьте синие штифты в отверстия 2 и 8 крестовиной вниз.\nСверху в отверстие 6 справа по ходу робота вставьте чёрный штифт.", "Stecke blaue Stifte mit den Achsenden nach unten in die Löcher 2 und 8.\nSetze einen schwarzen Stift nach oben in Loch 6 von der rechten Roboterseite aus."]
+          text: ["Fit blue pins in holes 2 and 8, axle ends down.\nPut a black pin in hole 6 from the robot’s right, pointing up.", "Sett blå pinner i hull 2 og 8 med akselendene ned.\nSett en svart pinne i hull 6 fra robotens høyre side, med enden opp.", "Вставьте синие штифты в отверстия 2 и 8 крестовиной вниз.\nВставьте чёрный штифт в шестое отверстие от правого края робота так, чтобы конец выступал вверх.", "Stecke blaue Stifte mit den Achsenden nach unten in die Löcher 2 und 8.\nSetze einen schwarzen Stift nach oben in Loch 6 von der rechten Roboterseite aus."]
         - page: 134
           plate: droidbot-2-secure-marker-p134
           tray: 32523-2:1 32054-4:1
