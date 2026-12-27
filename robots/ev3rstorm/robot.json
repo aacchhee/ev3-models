@@ -1,5 +1,6 @@
 {
   "name": "EV3RSTORM",
+  "youtube": "https://www.youtube.com/watch?v=1daurLuLv8Y",
   "api": [
     "ev3rstorm"
   ],

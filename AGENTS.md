@@ -9,6 +9,12 @@ Start with a small, dependable classroom set. Prioritise the Education Core Set 
 3. The worker updates its own source files. The coordinator combines shared changes, runs `python -m studio.guides.catalogue` when profiles change, then `python tools/inventory.py` and `python tools/inventory.py --check`. Commit the generated inventory, source index and affected robot READMEs with the change. Never edit generated rows by hand.
 4. Refresh and check the index on each target branch after combining concurrent work. Preserve other robots' changes. Record progress, blockers, review evidence and the next action in the assigned private work record during the task. Keep that material out of public files and commits.
 
+## Public references and guide footer
+
+- Keep the guide static. Show the build’s suggested ports and roles. Read connected devices and configure actual assignments only in the coding workspace.
+- Link the design credit to the original source. Keep copyright, changes and applicable licences visible once. Omit internal names and file-format notes.
+- An optional `youtube` entry in `robots/<id>/robot.json` is one verified public `https://www.youtube.com/watch?v=…` link to that design. Prefer the designer’s own video. Skip uncertain matches, distinct variants and duplicate video sources. Never embed the player or preload external media. Regenerate the catalogue and inventory as above.
+
 ## Model lifecycle
 
 - Keep only main and development long lived. Give each open design one permanent robots/<id> directory. Start new work with `git switch -c cad/<id> development`. Integrate the reviewed change into development and retire the temporary branch. Promote only reviewed files and required dependencies to main. Do not merge unrelated drafts.

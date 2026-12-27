@@ -2,7 +2,7 @@
 
 Illustrated
 
-Source · [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf)
+Source · [Michael Buss Andersen](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · [YouTube](https://www.youtube.com/watch?v=WeGljInfG8w)
 
 [Python profiles](profile.json) · `cor3`
 

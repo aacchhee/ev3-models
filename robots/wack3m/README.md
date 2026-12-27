@@ -2,7 +2,7 @@
 
 Red · incomplete steps
 
-Source · [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf)
+Source · [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf) · [YouTube](https://www.youtube.com/watch?v=Imvu4S8AM2w)
 
 [Python profiles](profile.json) · `wack3m`
 

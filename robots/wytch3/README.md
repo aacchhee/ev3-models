@@ -2,7 +2,7 @@
 
 Illustrated
 
-Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf)
+Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · [YouTube](https://www.youtube.com/watch?v=feP-9Xp7YA4)
 
 [Python profiles](profile.json) · `wytch3`
 

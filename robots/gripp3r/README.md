@@ -2,7 +2,7 @@
 
 Red · incomplete steps
 
-Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf)
+Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf) · [YouTube](https://www.youtube.com/watch?v=Sw4kAmHrsZ0)
 
 [Python profiles](profile.json) · `gripp3r`
 

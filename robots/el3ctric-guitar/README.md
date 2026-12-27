@@ -2,7 +2,7 @@
 
 Red · incomplete steps
 
-Source · [Daniele Benedettelli](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf)
+Source · [Daniele Benedettelli](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · [YouTube](https://www.youtube.com/watch?v=lEtl3NJTLMQ)
 
 [Python profiles](profile.json) · `el3ctric-guitar`
 

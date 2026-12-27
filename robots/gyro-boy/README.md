@@ -2,7 +2,7 @@
 
 Red · incomplete steps
 
-Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us)
+Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18)
 
 [Python profiles](profile.json) · `gyro-boy`
 
