@@ -45,8 +45,9 @@ on the actual surface before line following.
 
 ## Regenerate
 
-Run from the repository root using the [drawing environment](../../../../variants/README.md),
-Node.js, DejaVu Sans, PyYAML and SciPy. The drawings use the shared
+Run from the repository root on Linux with Python 3.12, NumPy 2.3.5,
+Pillow 13.0.0, open3d-cpu 0.19.0, Node.js, DejaVu Sans, PyYAML and SciPy.
+The drawings use the shared
 `simple-sugo-standard` renderer. The plan contains the camera, visible parts,
 pulls, sections, temporary hinge angles, cable paths and translated actions.
 The photo files are preserved byte for byte. Edit `model.ldr` and `plan.json`
