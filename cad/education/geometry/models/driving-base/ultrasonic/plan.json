@@ -20,21 +20,36 @@
     "ultrasonic-04": 6
   },
   "routes": {
-    "ultrasonic": {
-      "points": [
-        [0.0, -7.893299, 30.784668],
-        [0.0, -6.534506, -16.195685],
-        [0.0, 25.245405, -77.302454],
-        [52.0, 28.615648, -159.239268],
-        [70.0, 26.93016, -239.32147],
-        [82.0, -109.347633, -266.272594],
-        [57.0, -194.906937, -282.753045],
-        [57.0, -196.583746, -224.777289]
-      ],
-      "looseEnd": [[110, 28, -310], [125, 0, -412], [125, -44, -490]],
-      "colour": 905,
+    "ultrasonic-loose": {
+      "device": 510,
       "port": "4",
-      "mm": 250
+      "mm": 250,
+      "colour": 905,
+      "loose": "port",
+      "points": [
+        [1.8, -3.1, -4.3],
+        [14.9, 12.6, -68.8],
+        [44.9, 28.2, -157.5],
+        [75.0, 25.7, -241.3],
+        [97.1, 18.3, -311.7],
+        [119.8, -3.1, -411.1],
+        [130.0, -23.7, -473.6]
+      ]
+    },
+    "ultrasonic": {
+      "device": 510,
+      "port": "4",
+      "mm": 250,
+      "colour": 905,
+      "points": [
+        [1.9, -3.5, -2.0],
+        [16.8, 16.7, -67.5],
+        [48.4, 40.4, -147.3],
+        [83.6, 22.2, -233.1],
+        [87.1, -53.0, -264.5],
+        [72.1, -121.0, -268.2],
+        [60.9, -169.8, -259.3]
+      ]
     }
   },
   "steps": [
@@ -171,14 +186,14 @@
       "id": "ultrasonic-under",
       "refs": [],
       "text": [
-        ["Plug the 25 cm lead into the ultrasonic sensor.", "Turn the model over and leave the other plug loose.", "Run the cable under the motors, clear of the ball."],
-        ["Koble kabelen på 25 cm til ultralydsensoren.", "Snu modellen og la den andre pluggen være løs.", "Før kabelen under motorene, unna kulen."],
-        ["Подключите кабель длиной 25 см к ультразвуковому датчику.", "Переверните модель, оставив второй штекер свободным.", "Проведите кабель под моторами в обход шарика."],
-        ["Stecke das 25 cm lange Kabel in den Ultraschallsensor.", "Drehe das Modell um und lass den zweiten Stecker frei.", "Führe das Kabel unter den Motoren entlang, mit Abstand zur Kugel."]
+        ["Turn the model over.", "Push the 25 cm lead into the ultrasonic sensor until it clicks.", "Run the loose end under the motors, clear of the ball."],
+        ["Snu modellen.", "Trykk kabelen på 25 cm inn i ultralydsensoren til den klikker.", "Før den løse enden under motorene, unna kulen."],
+        ["Переверните модель.", "Вставьте кабель длиной 25 см в ультразвуковой датчик до щелчка.", "Проведите свободный конец под моторами в обход шарика."],
+        ["Drehe das Modell um.", "Stecke das 25 cm lange Kabel in den Ultraschallsensor, bis es klickt.", "Führe das lose Ende unter den Motoren entlang, mit Abstand zur Kugel."]
       ],
       "eye": [0.64, 1, 0.75],
       "optional": 5,
-      "routes": ["ultrasonic"]
+      "routes": ["ultrasonic-loose"]
     },
     {
       "id": "ultrasonic-wire",
@@ -217,6 +232,8 @@
     }
   ],
   "illustrations": {
+    "ultrasonic-under": {"plugs": ["device"], "plugEyes": {"device": [0.95, -0.28, 0.81]}},
+    "ultrasonic-wire": {"plugs": ["port"]},
     "ultrasonic-04": {
       "manual": true
     },

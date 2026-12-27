@@ -10,6 +10,7 @@
   "pdfSha256": "5ef6833f5279837b2bca55382237a80f92aced70ab9afa72c1d066b1d4e3d21c",
   "sourcePages": {
     "touch-lever": 3,
+    "touch-plug": 6,
     "touch-wire": 6,
     "touch-ready": 7,
     "touch-01": 2,
@@ -17,19 +18,39 @@
     "touch-03": [5, 4]
   },
   "routes": {
-    "touch": {
-      "points": [
-        [-140.0, -45.844165, 97.715467],
-        [-140.0, -45.063582, 70.726753],
-        [-164.0, -118.615617, 19.578947],
-        [-163.0, -145.109246, -171.266769],
-        [-92.0, -165.844613, -249.899106],
-        [-57.0, -195.716431, -254.764749],
-        [-57.0, -196.583746, -224.777289]
-      ],
-      "colour": 905,
+    "touch-loose": {
+      "device": 303,
       "port": "1",
-      "mm": 250
+      "mm": 250,
+      "colour": 905,
+      "loose": "port",
+      "points": [
+        [-145.6, -59.1, 62.9],
+        [-162.1, -90.3, 44.3],
+        [-181.8, -127.6, 32.6],
+        [-205.9, -164.9, 16.8],
+        [-232.2, -196.4, -13.4],
+        [-256.1, -216.4, -59.5],
+        [-274.1, -224.4, -126.6],
+        [-287.6, -221.7, -195.6],
+        [-296.2, -213.2, -268.9]
+      ]
+    },
+    "touch": {
+      "device": 303,
+      "port": "1",
+      "mm": 250,
+      "colour": 905,
+      "points": [
+        [-139.9, -51.3, 72.9],
+        [-141.3, -86.4, 33.2],
+        [-143.4, -105.7, 1.9],
+        [-151.0, -114.9, -91.2],
+        [-143.1, -99.0, -195.3],
+        [-108.9, -116.8, -270.2],
+        [-69.9, -169.4, -280.6],
+        [-58.8, -192.3, -253.8]
+      ]
     }
   },
   "steps": [
@@ -114,18 +135,33 @@
       ]
     },
     {
+      "id": "touch-plug",
+      "refs": [],
+      "text": [
+        ["Push the 25 cm lead into the touch sensor until it clicks.", "Lead the cable up.", "Keep the other end loose."],
+        ["Trykk kabelen på 25 cm inn i trykksensoren til den klikker.", "Før kabelen oppover.", "La den andre enden være løs."],
+        ["Вставьте кабель длиной 25 см в датчик касания до щелчка.", "Направьте кабель вверх.", "Второй конец оставьте свободным."],
+        ["Stecke das 25 cm lange Kabel in den Berührungssensor, bis es klickt.", "Führe das Kabel nach oben.", "Lass das andere Ende lose."]
+      ],
+      "eye": [0.75, -0.62, -1],
+      "optional": 3,
+      "only": [301, 302, 303, 304],
+      "routes": ["touch-loose"]
+    },
+    {
       "id": "touch-03",
       "refs": [],
       "text": [
-        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the left axle, thick beam first."],
-        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på venstre aksel med den tykke bjelken først."],
-        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на левую ось толстой балкой вперёд."],
-        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse."]
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the left axle, thick beam first.", "Keep the lead above the tyre."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på venstre aksel med den tykke bjelken først.", "Hold kabelen over dekket."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на левую ось толстой балкой вперёд.", "Держите кабель над шиной."],
+        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse.", "Halte das Kabel über dem Reifen."]
       ],
       "eye": [-1, -0.32, 1],
       "optional": 3,
       "join": [301, 302, 303, 304],
       "whole": true,
+      "routes": ["touch-loose"],
       "pull": [
         [
           [301, 302, 303, 304],
@@ -137,10 +173,10 @@
       "id": "touch-wire",
       "refs": [],
       "text": [
-        ["Plug the 25 cm lead into the touch sensor.", "Run it above the tyre.", "Plug the other end into input 1."],
-        ["Koble kabelen på 25 cm til trykksensoren.", "Før den over dekket.", "Sett den andre enden i inngang 1."],
-        ["Подключите кабель длиной 25 см к датчику касания.", "Проложите его над шиной.", "Подключите другой конец ко входу 1."],
-        ["Stecke das 25 cm lange Kabel in den Berührungssensor.", "Führe es über den Reifen.", "Stecke das andere Ende in Eingang 1."]
+        ["Run the loose end back above the tyre.", "Plug the loose end into input 1."],
+        ["Før den løse enden bakover over dekket.", "Sett den løse enden i inngang 1."],
+        ["Проведите свободный конец назад над шиной.", "Подключите свободный конец ко входу 1."],
+        ["Führe das lose Ende über dem Reifen nach hinten.", "Stecke das lose Ende in Eingang 1."]
       ],
       "eye": [-1, -0.68, -1],
       "optional": 3,
@@ -159,10 +195,10 @@
       "id": "touch-ready",
       "refs": [],
       "text": [
-        ["Press the red button by hand. Does it spring back?", "Check both plug tabs and the tyre gap.", "For a flat wall test, remove the downward colour sensor."],
-        ["Trykk på den røde knappen for hånd. Fjærer den tilbake?", "Sjekk begge låseflikene og avstanden til dekket.", "Ta av fargesensoren som peker ned før en test mot en flat vegg."],
-        ["Нажмите красную кнопку рукой. Она возвращается на место?", "Проверьте обе защёлки и зазор у шины.", "Перед проверкой у ровной стены снимите направленный вниз датчик цвета."],
-        ["Drücke den roten Taster von Hand. Federt er zurück?", "Prüfe beide Rastnasen und den Abstand zum Reifen.", "Nimm vor dem Test an einer flachen Wand den nach unten gerichteten Farbsensor ab."]
+        ["Press the red button by hand. Does it spring back?", "To unplug the sensor later, slide its mount off first.", "For a flat wall test, remove the downward colour sensor."],
+        ["Trykk på den røde knappen for hånd. Fjærer den tilbake?", "Skal du koble fra sensoren senere, trekker du av holderen først.", "Ta av fargesensoren som peker ned før en test mot en flat vegg."],
+        ["Нажмите красную кнопку рукой. Она возвращается на место?", "Чтобы потом отсоединить датчик, сначала снимите его крепление с оси.", "Перед проверкой у ровной стены снимите направленный вниз датчик цвета."],
+        ["Drücke den roten Taster von Hand. Federt er zurück?", "Zieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst.", "Nimm vor dem Test an einer flachen Wand den nach unten gerichteten Farbsensor ab."]
       ],
       "eye": [-1, -0.46, 1],
       "optional": 3,
@@ -170,6 +206,8 @@
     }
   ],
   "illustrations": {
+    "touch-plug": {"plugs": ["device"]},
+    "touch-wire": {"plugs": ["port"]},
     "touch-lever": {
       "mouths": [
         [303, [-140.0, 0.875994, 108.070498], [-1, 0, 0]]
@@ -188,6 +226,6 @@
     }
   },
   "leadTrays": {
-    "touch-wire": [25, 1]
+    "touch-plug": [25, 1]
   }
 }

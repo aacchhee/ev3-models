@@ -1,6 +1,6 @@
 # Gyro sensor
 
-12 pieces · 13 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
+12 pieces · 14 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
 
 [Return to the driving base](../BUILD.md)
 
@@ -10,55 +10,42 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ## Assembly
 
-### 84 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=2)
+### 86 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=2)
 
 1. Lay out one white bend for the rear mast.
 
-![Gyro sensor step 84](../../../../../../robots/driving-base/guide/84.webp)
+![Gyro sensor step 86](../../../../../../robots/driving-base/guide/86.webp)
 
-### 85 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=3)
+### 87 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=3)
 
 1. Insert one axle at each end.
 2. Leave two studs of each free.
 
-![Gyro sensor step 85](../../../../../../robots/driving-base/guide/85.webp)
+![Gyro sensor step 87](../../../../../../robots/driving-base/guide/87.webp)
 
-### 86 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=4)
+### 88 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=4)
 
 1. Slide the gyro onto the upper axle, socket to the rear.
 
-![Gyro sensor step 86](../../../../../../robots/driving-base/guide/86.webp)
+![Gyro sensor step 88](../../../../../../robots/driving-base/guide/88.webp)
 
-### 87 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=4)
+### 89 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=4)
 
 1. Fit the bend over the lower axle.
 2. Point the free tip down.
 
-![Gyro sensor step 87](../../../../../../robots/driving-base/guide/87.webp)
+![Gyro sensor step 89](../../../../../../robots/driving-base/guide/89.webp)
 
-### 88 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=6)
+### 90 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=6)
 
 1. Push the upper axle through both bends, flush on the far side.
 2. Centre the lower axle with one stud on each side.
 
-![Gyro sensor step 88](../../../../../../robots/driving-base/guide/88.webp)
-
-### 89 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=5)
-
-1. Close the upper arm with the last white bend.
-
-![Gyro sensor step 89](../../../../../../robots/driving-base/guide/89.webp)
-
-### 90 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=7)
-
-1. Insert a red pin in the upper round hole.
-
 ![Gyro sensor step 90](../../../../../../robots/driving-base/guide/90.webp)
 
-### 91 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=7)
+### 91 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=5)
 
-1. Slide this block onto the bottom axle.
-2. Point the red pin forward.
+1. Close the upper arm with the last white bend.
 
 ![Gyro sensor step 91](../../../../../../robots/driving-base/guide/91.webp)
 
@@ -75,25 +62,46 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ![Gyro sensor step 93](../../../../../../robots/driving-base/guide/93.webp)
 
-### 94 · [PDF page 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=8)
+### 94 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=7)
 
-1. Push the red pins into the rear beam.
-2. Leave its centre empty.
+1. Insert a red pin in the upper round hole.
 
 ![Gyro sensor step 94](../../../../../../robots/driving-base/guide/94.webp)
 
-### 95 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=9)
+### 95 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=7)
 
-1. Plug the 50 cm lead into the gyro sensor.
-2. Plug the other end into input 2.
-3. Loop spare cable high behind the mast, clear of the ball.
+1. Slide this block onto the bottom axle.
+2. Point the red pin forward.
 
 ![Gyro sensor step 95](../../../../../../robots/driving-base/guide/95.webp)
 
-### 96 · [PDF page 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=10)
+### 96 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=9)
 
-1. Check that you can reach both plug tabs.
-2. Keep the loop clear of the ball.
-3. Keep the sensor level and still when you switch on.
+1. Push the 50 cm lead into input 2 until it clicks.
+2. Lead the cable out to the left.
+3. Keep the other end loose.
 
 ![Gyro sensor step 96](../../../../../../robots/driving-base/guide/96.webp)
+
+### 97 · [PDF page 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=8)
+
+1. Hold the lead to the left.
+2. Push the red pins into the rear beam.
+3. Leave its centre empty.
+
+![Gyro sensor step 97](../../../../../../robots/driving-base/guide/97.webp)
+
+### 98 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=9)
+
+1. Plug the loose end into the gyro sensor.
+2. Loop spare cable high behind the mast, clear of the ball.
+
+![Gyro sensor step 98](../../../../../../robots/driving-base/guide/98.webp)
+
+### 99 · [PDF page 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=10)
+
+1. Keep the loop clear of the ball.
+2. To reach inputs 2 and 3 later, pull the mast off first.
+3. Keep the sensor level and still when you switch on.
+
+![Gyro sensor step 99](../../../../../../robots/driving-base/guide/99.webp)

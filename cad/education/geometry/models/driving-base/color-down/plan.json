@@ -18,18 +18,20 @@
   },
   "routes": {
     "color-down": {
-      "points": [
-        [140.0, -50.618737, 193.617517],
-        [140.0, -83.604943, 192.663471],
-        [119.0, -120.771619, 59.533316],
-        [112.0, -137.021519, -105.005252],
-        [102.0, -156.745019, -218.62296],
-        [19.0, -195.716431, -254.764749],
-        [19.0, -196.583746, -224.777289]
-      ],
-      "colour": 905,
+      "device": 203,
       "port": "3",
-      "mm": 250
+      "mm": 250,
+      "colour": 905,
+      "points": [
+        [139.1, -83.5, 158.1],
+        [136.5, -91.1, 114.9],
+        [129.7, -99.5, 48.2],
+        [112.5, -114.4, -77.9],
+        [100.4, -122.2, -147.7],
+        [76.0, -133.4, -223.1],
+        [42.2, -153.5, -244.3],
+        [23.8, -182.5, -248.2]
+      ]
     }
   },
   "steps": [
@@ -137,10 +139,10 @@
       "id": "color-down-wire",
       "refs": [],
       "text": [
-        ["Plug the 25 cm lead into the colour sensor.", "Run it above the tyre.", "Plug the other end into input 3."],
-        ["Koble kabelen på 25 cm til fargesensoren.", "Før den over dekket.", "Sett den andre enden i inngang 3."],
-        ["Подключите кабель длиной 25 см к датчику цвета.", "Проложите его над шиной.", "Подключите другой конец ко входу 3."],
-        ["Stecke das 25 cm lange Kabel in den Farbsensor.", "Führe es über den Reifen.", "Stecke das andere Ende in Eingang 3."]
+        ["Plug the 25 cm lead into the colour sensor and run it back above the tyre.", "Gyro already fitted? Pull its mast off, and refit it after this step.", "Plug the loose end into input 3."],
+        ["Koble kabelen på 25 cm til fargesensoren, og før den bakover over dekket.", "Er gyroen montert? Trekk av masten, og sett den på igjen etter dette trinnet.", "Sett den løse enden i inngang 3."],
+        ["Подключите кабель длиной 25 см к датчику цвета и проведите его назад над шиной.", "Гироскоп уже стоит? Снимите его стойку и верните её после этого шага.", "Подключите свободный конец ко входу 3."],
+        ["Stecke das 25 cm lange Kabel in den Farbsensor und führe es über dem Reifen nach hinten.", "Ist der Gyrosensor schon montiert? Zieh seinen Mast ab und stecke ihn nach diesem Schritt wieder an.", "Stecke das lose Ende in Eingang 3."]
       ],
       "eye": [1, -0.68, -1],
       "optional": 1,
@@ -159,10 +161,10 @@
       "id": "color-down-ready",
       "refs": [],
       "text": [
-        ["Check that the lens sits about 9 mm above the floor.", "Check that you can reach both plug tabs.", "The cable must clear the turning tyre."],
-        ["Sjekk at linsen er omtrent 9 mm over gulvet.", "Sjekk at du når begge låseflikene.", "Kabelen må ikke subbe mot dekket."],
-        ["Проверьте зазор под линзой, около 9 мм.", "Проверьте доступ к защёлкам обоих штекеров.", "Кабель не должен задевать шину."],
-        ["Prüfe den Abstand der Linse zum Boden, etwa 9 mm.", "Prüfe, ob du beide Rastnasen erreichst.", "Das Kabel darf nicht am Reifen schleifen."]
+        ["Check that the lens sits about 9 mm above the floor.", "Tug both plugs lightly. They must stay in.", "The cable must clear the turning tyre."],
+        ["Sjekk at linsen er omtrent 9 mm over gulvet.", "Dra lett i begge pluggene. De skal sitte fast.", "Kabelen må ikke subbe mot dekket."],
+        ["Проверьте зазор под линзой, около 9 мм.", "Слегка потяните за оба штекера. Они должны держаться.", "Кабель не должен задевать шину."],
+        ["Prüfe den Abstand der Linse zum Boden, etwa 9 mm.", "Zieh leicht an beiden Steckern. Sie müssen halten.", "Das Kabel darf nicht am Reifen schleifen."]
       ],
       "eye": [1, 0.18, 1],
       "optional": 1,
@@ -170,6 +172,7 @@
     }
   ],
   "illustrations": {
+    "color-down-wire": {"plugs": ["device", "port"]},
     "color-down-02": {"boxEye": [0.55, -0.45, -1]},
     "color-down-lever": {
       "mouths": [

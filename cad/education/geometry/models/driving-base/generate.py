@@ -246,19 +246,118 @@ def compare_rims(draw, rim):
     return panel
 
 
+def connector(draw, name, end, route, parts, eye=(1.15, 1.05, 1.)):
+    """The keyed plug before and after it clicks in, seen from the side of its latch.
+
+    The eye is measured from the plug, with its cable towards +Z and the catch on +Y.
+    """
+    from PIL import Image, ImageDraw
+    import numpy as np
+    import leads
+    from assembly import shift
+    from flat_cable import surface
+    ends = {i: (part + ".dat", matrix) for i, (part, _, matrix) in parts.items()}
+    _, rings, poses = leads.geometry(route, ends)
+    pose = poses[end == "port"]
+    if end == "port":
+        rings = rings[::-1]
+    body = draw.TUBE[draw.tube(name + end, route) + ".dat"]
+    plug = len(draw.coloured(leads.PLUG)[0])
+    shell = slice(len(body[0]) - plug, None) if end == "port" else slice(-2*plug, -plug)
+    host = leads.BRICK if end == "port" else route["device"]
+    side = np.sign(eye[0])
+    eye = pose[:3, :3] @ eye
+    camera = draw.camera(eye)
+    w, h, scale = 300, 262, 3.1
+    panel = Image.new("RGB", (2*w, h), "white")
+    for k, pull in enumerate((46, 0)):
+        middle = camera @ (pose[:3, 3] + pose[:3, 2]*(8 + pull/2))
+        x, y = middle[:2] - np.array([w, h])/(2*scale)
+        # Follow the lead until it has left the picture, so that no cut end shows.
+        seen = ((rings + pose[:3, 2]*pull) @ camera.T)[..., :2] - [x, y]
+        inside = ((seen > -4) & (seen < np.array([w, h])/scale + 4)).all(-1).any(-1)
+        shown = rings[:len(rings) if inside.all() else np.argmin(inside) + 2]
+        neck = surface(shown[::-1] if end == "port" else shown)
+        label = f"plug{name}{end}{pull}-{len(draw.TUBE)}"
+        draw.TUBE[label + ".dat"] = (np.concatenate([neck, body[0][shell]]),
+                                     np.concatenate([np.full(len(neck), 16), body[1][shell]]))
+        items = [(*parts[host], False), (label, route["colour"], shift(*pose[:3, 2]*pull), True)]
+        data, _ = draw.raster(items, eye, w, h, (x, y, scale), 2)
+        tile = Image.fromarray(data.astype("uint8"))
+        if pull:
+            # Run the arrow beside the plug, clear of the latch and the ribbon.
+            pen = ImageDraw.Draw(tile)
+            line = [pose[:3, 3] + pose[:3, :3] @ [-19*side, 0, z] for z in (pull + 8, 4)]
+            a, b = [((camera @ p)[:2] - [x, y])*scale for p in line]
+            u = (b - a)/np.linalg.norm(b - a)
+            n = np.array([-u[1], u[0]])
+            pen.line((*a, *(b - 16*u)), fill=draw.GREEN, width=7)
+            pen.polygon([tuple(b), tuple(b - 22*u + 11*n), tuple(b - 22*u - 11*n)], fill=draw.GREEN)
+        panel.paste(tile, (k*w, 0))
+    ImageDraw.Draw(panel).line((w, 14, w, h-14), fill=(193, 215, 209), width=3)
+    if end == "port":
+        pen = ImageDraw.Draw(panel)
+        pen.rounded_rectangle((8, 8, 60, 60), 11, fill="#" + draw.PAL[route["colour"]])
+        pen.text((34, 34), route["port"], font=draw.F(36), fill="white", anchor="mm")
+    return panel
+
+
+def connectors(page, panels):
+    """The connected ends of a lead in a row below the drawing."""
+    from PIL import Image, ImageDraw
+    import draw
+    row = Image.new("RGB", (sum(p.width for p in panels) + 24, panels[0].height + 12), "white")
+    x = 6
+    for panel in panels:
+        row.paste(panel, (x, 6))
+        x += panel.width + 12
+    pen = ImageDraw.Draw(row)
+    if panels[1:]:
+        pen.line((row.width//2, 6, row.width//2, row.height-6), fill=draw.DARK, width=4)
+    pen.rounded_rectangle((0, 0, row.width-1, row.height-1), 14, outline=(120, 200, 165), width=4)
+    tall = Image.new("RGB", (page.width, page.height + row.height + 24), "white")
+    tall.paste(page)
+    tall.paste(row, ((page.width-row.width)//2, page.height))
+    return tall
+
+
 def render(groups, rows, output, selection, cover):
     from PIL import Image, ImageDraw
     from connections import reference
     import numpy as np
     import draw
+    import leads
     parts = {}
     for i, line in rows.items():
         fields = line.split()
         name, mat = reference(fields)
         parts[i] = (name[:-4], int(fields[1]), mat)
-    def cables(plan, routes):
+    ends = {i: (name + ".dat", mat) for i, (name, _, mat) in parts.items()}
+
+    def flat_lead(name, route):
+        """Take the place of the round tube in the shared renderer."""
+        # The renderer remembers a mesh by name, and repeats names for its insets.
+        name = f"{name}-{len(draw.TUBE)}"
+        wire, shells = leads.mesh(route, ends)
+        # Clear housings, with the short cable stub in the colour of this lead.
+        inks = draw.coloured(leads.PLUG)[1]
+        housing = np.select([inks == 16, inks == 0], [47, 16], inks)
+        offset = np.array(route.get("offset", (0, 0, 0)))
+        draw.TUBE[name + ".dat"] = (np.concatenate([wire, *shells]) + offset,
+                                     np.concatenate([np.full(len(wire), 16), housing, housing]))
+        return name
+    draw.tube = flat_lead
+
+    def cables(plan, routes, pulls=()):
         routes_by_name = {**groups[0][1]["routes"], **plan.get("routes", {})}
-        return [(routes_by_name[n]["points"], routes_by_name[n]["colour"]) for n in routes]
+        for name in routes:
+            route = routes_by_name[name]
+            if route.get("loose") == "port" and "moved" not in route:
+                # A lead that hangs from a loose device travels with it.
+                for ids, offset in pulls:
+                    if route["device"] in ids:
+                        route = {**route, "offset": offset}
+            yield route, route["colour"]
     def place(page, inset):
         # Some finished views consist entirely of previously fitted parts.
         # Preserve those too when looking for a blank corner.
@@ -280,7 +379,7 @@ def render(groups, rows, output, selection, cover):
             spec = plan["cover"]
             items = [(*parts[i], np.zeros(3)) for i in spec["refs"]]
             save(draw.step(dest, None, [], items, spec["eye"], boxparts=[],
-                           cables=cables(plan, spec.get("routes", []))), "cover.webp")
+                           cables=list(cables(plan, spec.get("routes", [])))), "cover.webp")
         n = 0
         for key, plan, _, frames in groups:
             for f in frames:
@@ -291,15 +390,9 @@ def render(groups, rows, output, selection, cover):
                 old = [parts[i] for i in f.before]
                 pulls = [([parts[i] for i in ids], offset) for ids, offset in f.pull]
                 opts = dict(boxparts=[parts[i][:2] for i in step["refs"]],
-                            cables=cables(plan, (["B","C"] if step["id"].endswith("-ready") and key != HERE.name and key != "cuboid" else []) + step.get("routes", [])), tags=step.get("tags", []))
+                            cables=list(cables(plan, (["B","C"] if step["id"].endswith("-ready") and key != HERE.name and key != "cuboid" else []) + step.get("routes", []), f.pull)), tags=step.get("tags", []))
                 spec = plan.get("illustrations", {}).get(step["id"], {})
                 draw.SMALL = 100 if step["id"] in ("gyro-02", "gyro-left-seat", "gyro-right-seat") else 56
-                if step["id"] == "ultrasonic-under":
-                    # Leave the brick end loose beside the rear of the base.
-                    # The next step shows it seated in input 4.
-                    lead = plan["routes"]["ultrasonic"]
-                    loose = lead["points"][:5] + lead["looseEnd"]
-                    opts["cables"] = [(loose, lead["colour"])]
                 if "boxEye" in spec:
                     opts["box_eye"] = spec["boxEye"]
                 if "roll" in spec:
@@ -334,28 +427,20 @@ def render(groups, rows, output, selection, cover):
                     page.paste(inset, (x,y))
                     ImageDraw.Draw(page).rounded_rectangle((x-4,y-4,x+inset.width+4,y+inset.height+4),
                                                            12, outline=(120,200,165), width=4)
-                if step["id"] == "ultrasonic-under":
-                    # Rear socket view with the chassis omitted.
-                    sensor = [(*parts[i], False) for i in range(501, 511)]
-                    eye = (.7, .4, -1)
-                    lo, hi = draw.frame(sensor, eye, 0, (0, -1, 0))
-                    centre = (lo + hi) / 2
-                    scale = min(440 / (hi[0]-lo[0]), 340 / (hi[1]-lo[1]))
-                    box = (centre[0]-240/scale, centre[1]-190/scale, scale)
-                    wire = draw.tube("sensorend", loose)
-                    sensor.append((wire, lead["colour"], np.eye(4), True))
-                    data, _ = draw.raster(sensor, eye, 480, 380, box, 2)
-                    page = place(page, Image.fromarray(data.astype("uint8")))
+                if spec.get("plugs"):
+                    route, _ = opts["cables"][-1]
+                    eyes = spec.get("plugEyes", {})
+                    panels = [connector(draw, f"lead{n}", end, route, parts, *[eyes[end]] if end in eyes else [])
+                              for end in spec["plugs"]]
+                    page = connectors(page, panels)
                 if step["id"] in ("medium-thread", "medium-mount"):
                     # Look down through the brick and battery, with the forks
                     # towards the bottom of the page. Show the final bend before
                     # the red pins lock the motor in the front frame.
                     threaded = step["id"] == "medium-thread"
-                    lead = plan["routes"]["feed" if threaded else "A"]
-                    route = lead["points"] if threaded else lead["points"][:4]
+                    lead = plan["routes"]["feed" if threaded else "held"]
                     visible = [(*parts[i], False) for i in f.assembled if i not in (73, 86)]
-                    tube = draw.tube(f"bend{n}", route, plug=24 if threaded else 0)
-                    visible.append((tube, lead["colour"], np.eye(4), True))
+                    visible.append((draw.tube(f"bend{n}", lead), lead["colour"], np.eye(4), True))
                     eye = (0, -1, -.029)
                     up = (0, .029, -1)
                     w, h = 565, 435

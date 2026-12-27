@@ -1,6 +1,6 @@
 # Colour sensor forward
 
-4 pieces · 6 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
+4 pieces · 7 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
 
 [Return to the driving base](../BUILD.md)
 
@@ -31,25 +31,34 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ![Colour sensor forward step 74](../../../../../../robots/driving-base/guide/74.webp)
 
-### 75 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=4)
+### 75 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=6)
 
-1. Align the holes in the thick beam, sensor foot and lever.
-2. Slide onto the right axle, thick beam first.
+1. Push the 25 cm lead into the colour sensor until it clicks.
+2. Lead the cable up.
+3. Keep the other end loose.
 
 ![Colour sensor forward step 75](../../../../../../robots/driving-base/guide/75.webp)
 
-### 76 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=6)
+### 76 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=4)
 
-1. Plug the 25 cm lead into the colour sensor.
-2. Run it above the tyre.
-3. Plug the other end into input 3.
+1. Align the holes in the thick beam, sensor foot and lever.
+2. Slide onto the right axle, thick beam first.
+3. Keep the lead above the tyre.
 
 ![Colour sensor forward step 76](../../../../../../robots/driving-base/guide/76.webp)
 
-### 77 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=7)
+### 77 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=6)
 
-1. Leave the view ahead of the lens clear.
-2. Check that you can reach both plug tabs.
-3. The cable must clear the turning tyre.
+1. Run the loose end back above the tyre.
+2. Gyro already fitted? Pull its mast off, and refit it after this step.
+3. Plug the loose end into input 3.
 
 ![Colour sensor forward step 77](../../../../../../robots/driving-base/guide/77.webp)
+
+### 78 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=7)
+
+1. Leave the view ahead of the lens clear.
+2. The cable must clear the turning tyre.
+3. To unplug the sensor later, slide its mount off first.
+
+![Colour sensor forward step 78](../../../../../../robots/driving-base/guide/78.webp)

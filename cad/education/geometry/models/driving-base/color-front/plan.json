@@ -10,6 +10,7 @@
   "pdfSha256": "fa96610a537d30e07f84dcf530066d7da03fd8edc6c95d3c153889ba2e9f8f52",
   "sourcePages": {
     "color-front-lever": 3,
+    "color-front-plug": 6,
     "color-front-wire": 6,
     "color-front-ready": 7,
     "color-front-01": 2,
@@ -17,19 +18,39 @@
     "color-front-03": [5, 4]
   },
   "routes": {
-    "color-front": {
-      "points": [
-        [140.0, -45.844165, 97.715467],
-        [140.0, -45.063582, 70.726753],
-        [164.0, -118.615617, 19.578947],
-        [163.0, -145.109246, -171.266769],
-        [92.0, -165.844613, -249.899106],
-        [19.0, -195.716431, -254.764749],
-        [19.0, -196.583746, -224.777289]
-      ],
-      "colour": 905,
+    "color-front-loose": {
+      "device": 103,
       "port": "3",
-      "mm": 250
+      "mm": 250,
+      "colour": 905,
+      "loose": "port",
+      "points": [
+        [143.6, -59.1, 62.9],
+        [154.1, -90.3, 44.3],
+        [171.8, -127.6, 32.6],
+        [195.9, -164.9, 16.8],
+        [224.2, -196.4, -13.4],
+        [251.1, -216.4, -59.5],
+        [274.1, -224.4, -126.6],
+        [287.6, -221.7, -195.6],
+        [296.2, -213.2, -268.9]
+      ]
+    },
+    "color-front": {
+      "device": 103,
+      "port": "3",
+      "mm": 250,
+      "colour": 905,
+      "points": [
+        [139.9, -53.7, 70.2],
+        [139.9, -76.5, 38.8],
+        [141.5, -90.8, 1.4],
+        [147.7, -96.0, -93.7],
+        [141.3, -96.9, -202.4],
+        [113.3, -118.3, -267.3],
+        [72.7, -151.3, -289.6],
+        [29.4, -185.3, -264.6]
+      ]
     }
   },
   "steps": [
@@ -114,18 +135,33 @@
       ]
     },
     {
+      "id": "color-front-plug",
+      "refs": [],
+      "text": [
+        ["Push the 25 cm lead into the colour sensor until it clicks.", "Lead the cable up.", "Keep the other end loose."],
+        ["Trykk kabelen på 25 cm inn i fargesensoren til den klikker.", "Før kabelen oppover.", "La den andre enden være løs."],
+        ["Вставьте кабель длиной 25 см в датчик цвета до щелчка.", "Направьте кабель вверх.", "Второй конец оставьте свободным."],
+        ["Stecke das 25 cm lange Kabel in den Farbsensor, bis es klickt.", "Führe das Kabel nach oben.", "Lass das andere Ende lose."]
+      ],
+      "eye": [-0.75, -0.62, -1],
+      "optional": 2,
+      "only": [101, 102, 103, 104],
+      "routes": ["color-front-loose"]
+    },
+    {
       "id": "color-front-03",
       "refs": [],
       "text": [
-        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the right axle, thick beam first."],
-        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på høyre aksel med den tykke bjelken først."],
-        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на правую ось толстой балкой вперёд."],
-        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the right axle, thick beam first.", "Keep the lead above the tyre."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på høyre aksel med den tykke bjelken først.", "Hold kabelen over dekket."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на правую ось толстой балкой вперёд.", "Держите кабель над шиной."],
+        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse.", "Halte das Kabel über dem Reifen."]
       ],
       "eye": [1, -0.32, 1],
       "optional": 2,
       "join": [101, 102, 103, 104],
       "whole": true,
+      "routes": ["color-front-loose"],
       "pull": [
         [
           [101, 102, 103, 104],
@@ -137,10 +173,10 @@
       "id": "color-front-wire",
       "refs": [],
       "text": [
-        ["Plug the 25 cm lead into the colour sensor.", "Run it above the tyre.", "Plug the other end into input 3."],
-        ["Koble kabelen på 25 cm til fargesensoren.", "Før den over dekket.", "Sett den andre enden i inngang 3."],
-        ["Подключите кабель длиной 25 см к датчику цвета.", "Проложите его над шиной.", "Подключите другой конец ко входу 3."],
-        ["Stecke das 25 cm lange Kabel in den Farbsensor.", "Führe es über den Reifen.", "Stecke das andere Ende in Eingang 3."]
+        ["Run the loose end back above the tyre.", "Gyro already fitted? Pull its mast off, and refit it after this step.", "Plug the loose end into input 3."],
+        ["Før den løse enden bakover over dekket.", "Er gyroen montert? Trekk av masten, og sett den på igjen etter dette trinnet.", "Sett den løse enden i inngang 3."],
+        ["Проведите свободный конец назад над шиной.", "Гироскоп уже стоит? Снимите его стойку и верните её после этого шага.", "Подключите свободный конец ко входу 3."],
+        ["Führe das lose Ende über dem Reifen nach hinten.", "Ist der Gyrosensor schon montiert? Zieh seinen Mast ab und stecke ihn nach diesem Schritt wieder an.", "Stecke das lose Ende in Eingang 3."]
       ],
       "eye": [1, -0.68, -1],
       "optional": 2,
@@ -159,10 +195,10 @@
       "id": "color-front-ready",
       "refs": [],
       "text": [
-        ["Leave the view ahead of the lens clear.", "Check that you can reach both plug tabs.", "The cable must clear the turning tyre."],
-        ["Hold området foran linsen åpent.", "Sjekk at du når begge låseflikene.", "Kabelen må ikke subbe mot dekket."],
-        ["Не закрывайте обзор перед линзой.", "Проверьте доступ к защёлкам обоих штекеров.", "Кабель не должен задевать шину."],
-        ["Halte den Bereich vor der Linse frei.", "Prüfe, ob du beide Rastnasen erreichst.", "Das Kabel darf nicht am Reifen schleifen."]
+        ["Leave the view ahead of the lens clear.", "The cable must clear the turning tyre.", "To unplug the sensor later, slide its mount off first."],
+        ["Hold området foran linsen åpent.", "Kabelen må ikke subbe mot dekket.", "Skal du koble fra sensoren senere, trekker du av holderen først."],
+        ["Не закрывайте обзор перед линзой.", "Кабель не должен задевать шину.", "Чтобы потом отсоединить датчик, сначала снимите его крепление с оси."],
+        ["Halte den Bereich vor der Linse frei.", "Das Kabel darf nicht am Reifen schleifen.", "Zieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst."]
       ],
       "eye": [1, -0.46, 1],
       "optional": 2,
@@ -170,6 +206,8 @@
     }
   ],
   "illustrations": {
+    "color-front-plug": {"plugs": ["device"], "plugEyes": {"device": [-1.15, 1.05, 1]}},
+    "color-front-wire": {"plugs": ["port"]},
     "color-front-lever": {
       "mouths": [
         [103, [140.0, 0.875994, 108.070498], [1, 0, 0]]
@@ -188,6 +226,6 @@
     }
   },
   "leadTrays": {
-    "color-front-wire": [25, 1]
+    "color-front-plug": [25, 1]
   }
 }

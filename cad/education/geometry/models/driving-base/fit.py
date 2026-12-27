@@ -2,7 +2,8 @@
 
 Uses nominal dimensions from the pinned LDraw parts in LDU (0.4 mm). Recover
 the assembly frame first, except when checking the common floor. This checks
-selected contacts, linkage geometry and lead length budgets, not material flex.
+selected contacts, linkage geometry and the drawn leads, not material flex. With
+--meshes it also passes plugs, leads and modules through every supported build.
 """
 from math import cos, degrees, dist, hypot, radians, sin
 from math import asin, atan2
@@ -175,40 +176,61 @@ def fork_sweep(floor):
           f"{heights[0]*.4:.1f}, {heights[45]*.4:.1f} and {heights[-1]*.4:.1f} mm")
 
 
-def trace(points):
-    """Sample the same Catmull–Rom centre line used by draw.tube."""
+def studio():
+    """Read every part and lead once. Part IDs and lead names are unique across the modules."""
+    root = HERE.parents[4]
+    for path in ("tools/routine-check", "tools", "cad/variants", "cad"):
+        if str(root / path) not in sys.path:
+            sys.path.insert(0, str(root / path))
+    import step_plan
+    from connections import reference
+
+    parts, routes, plans, frames = {}, {}, {}, {}
+    names = [""]
+    for folder in names:
+        plan, rows, steps = step_plan.load(HERE / folder)
+        if not folder:
+            names += plan["options"]
+        plans[folder], frames[folder] = plan, steps
+        routes.update(plan.get("routes", {}))
+        parts.update((key, reference(row.split())) for key, row in rows.items())
+    return parts, routes, plans, frames
+
+
+def leads(parts, routes):
+    """Seat both plugs, then check length, bending, folds and the rolling surfaces."""
     import numpy as np
-    q = np.array(points)
-    ext = np.vstack([2*q[0] - q[1], q, 2*q[-1] - q[-2]])
-    for i in range(len(q)-1):
-        a, b, c, d = ext[i:i+4]
-        for t in np.arange(24)/24:
-            yield .5*(2*b + (c-a)*t + (2*a-5*b+4*c-d)*t*t + (-a+3*b-3*c+d)*t**3)
-    yield q[-1]
+    import leads as flat
+    from flat_cable import unit
 
-
-def leads():
-    # Approximate centres of the EV3 sockets from parts 54732b and 11035.
-    sockets = dict(zip("ABCD", [(x, -203, 59) for x in (-57, -29, -1, 27)]))
-    sockets.update(zip("1234", [(x, -203, -219) for x in (-57, -19, 19, 57)]))
-    base = json.loads((HERE / "plan.json").read_text())
-    routes = dict(base["routes"])
-    for key in base["options"]:
-        routes.update(json.loads((HERE / key / "plan.json").read_text())["routes"])
+    shapes = {}
     for name, route in routes.items():
-        if name == "start":
-            continue  # The far end is still loose in this view.
-        length = route["mm"]
-        path = [level(p) for p in trace(route["points"])]
-        if name != "feed":
-            check((name, "socket"), near(path[-1], sockets[route["port"]]))
-        run = .4*sum(dist(a, b) for a, b in zip(path, path[1:]))
-        check((name, run), run < length)
-        for x, y, z in path:
-            check((name, "tyre"), abs(abs(x)-150) > 40 or hypot(y, z) > 75)
-            check((name, "ball"), dist((x, y, z), (0, 40, -260)) > 27.5)
-            check((name, "ground"), world((x, y, z))[1] < 65)
-        print(f"{name} route {run:.1f} mm of {length} mm")
+        centres, rings, plugs = shapes[name] = flat.geometry(route, parts)
+        run = flat.length(centres)
+        check((name, "length", run), route["mm"] - run > 5)
+        steps = np.diff(centres, axis=0)
+        size = np.linalg.norm(steps, axis=1)
+        tangent = steps/size[:, None]
+        curve = np.diff(tangent, axis=0)/((size[1:] + size[:-1])/2)[:, None]
+        width = unit(rings[1:-1, 4] - rings[1:-1, 13])
+        bend = 1/np.linalg.norm(curve, axis=1).max()
+        edge = 1/abs((curve*width).sum(1)).max()
+        check((name, "bend", bend), bend > 12)
+        # A flat lead turns easily across its thin side only.
+        check((name, "edgewise bend", edge), edge > 45)
+        # Compare each cut with the one before it, carried along without turning.
+        across = unit(rings[:, 4] - rings[:, 13])
+        last = across[:-1] - (across[:-1]*tangent).sum(1)[:, None]*tangent
+        turn = abs(np.arctan2((np.cross(last, across[1:])*tangent).sum(1), (last*across[1:]).sum(1)))
+        check((name, "twist"), (turn/size).max() < 1/100)
+        check((name, "fold"), ((np.diff(rings, axis=0)*tangent[:, None]).sum(-1) > .5).all())
+        x, y, z = np.array(level(rings.reshape(-1, 3).T))
+        check((name, "tyre"), ((abs(abs(x)-150) > 35) | (np.hypot(y, z) > 72)).all())
+        check((name, "ball"), (np.sqrt(x*x + (y-40)**2 + (z+260)**2) > 26).all())
+        # The robot lies on its back while the ultrasonic lead goes underneath.
+        check((name, "ground"), rings[..., 1].max() < 62)
+        print(f"{name} lead {run:.0f} mm of {route['mm']} mm, tightest bend {.4*bend:.1f} mm")
+    return shapes
 
 
 def target():
@@ -226,72 +248,213 @@ def target():
     check("four matching stacks", stacks == {1, 2, 4, 14})
 
 
-def thread_plug(lib, drive, routes):
-    """Sample the shell of a nominal 11.2 × 9.6 × 19.2 mm plug before fitting the lift."""
+def selections():
+    """The 52 supported builds: any sensors with one colour position, or the lift with or without the gyro."""
     from itertools import product
-    import numpy as np
-    from scipy.spatial.distance import cdist
-    import open3d as o3d
-    from connections import placed
+    sensors = [[colour, *(name for name, used in zip(("touch", "gyro", "ultrasonic"), chosen) if used)]
+               for colour in ("", "color-down", "color-front")
+               for chosen in product((0, 1), repeat=3)]
+    builds = [[name for name in names if name] for names in sensors] + [["medium"], ["medium", "gyro"]]
+    # The cuboid stands apart from the robot, so it doubles the choice without a new contact.
+    return builds, 2*len(builds)
 
-    scene = o3d.t.geometry.RaycastingScene(nthreads=1)
-    for name, mat in drive.values():
-        triangles = placed(lib.triangles(name + ".dat"), mat)
-        scene.add_triangles(triangles.reshape(-1, 3).astype(np.float32),
-                            np.arange(len(triangles)*3, dtype=np.uint32).reshape(-1, 3))
-    box = np.array([pt for pt in product(range(-14, 15, 4), range(-12, 13, 4), range(-24, 25, 4))
-                    if any(abs(x) == size for x, size in zip(pt, (14, 12, 24)))])
-    def sample(x, z, deg):
-        c, s = cos(radians(deg)), sin(radians(deg))
-        return box @ np.array([[c, 0, -s], [0, 1, 0], [s, 0, c]]) + [x, -89, z]
-    views = ([sample(0, z, 0) for z in range(110, -78, -3)] +
-             [sample(0, -78, d) for d in range(0, 91, 5)] +
-             [sample(x, -78, 90) for x in range(0, -181, -3)])
-    shell = np.array([world(p) for p in np.concatenate(views)], np.float32)
-    gap = min(scene.compute_distance(shell, nthreads=1).numpy())
-    check(("lift plug clearance", gap), gap > 4)
-    # With the lift still in front of the frame, the loose lead must
-    # curve around the brace without folding its 3.6 LDU radius tube.
-    path = np.array(list(trace(routes["feed"]["points"])))
-    distance = scene.compute_distance(path.astype(np.float32), nthreads=1).numpy()
-    check("threaded lead body", min(distance) > 3.6)
-    delta = np.diff(path, axis=0)
-    a, b = delta[:-1], delta[1:]
-    def norm(rows):
-        return np.linalg.norm(rows, axis=1)
-    radius = .5*norm(a)*norm(b)*norm(a+b) / np.maximum(norm(np.cross(a, b)), 1e-12)
-    check("threaded lead bend", min(radius) > 3.6)
-    print(f"Loose lead minimum sampled radius {min(radius)*.4:.1f} mm")
-    for port in ("B", "C", "gyro"):
-        lead = list(trace(routes[port]["points"]))
-        check(("threaded lead", port), cdist(path, lead).min() > 7.2)
-        distance = min(cdist(chunk, lead).min() for chunk in np.array_split(shell, 60))
-        check(("plug and existing cable", port, distance), distance > 3.6)
-    print(f"Nominal lift plug, sampled gap to chassis {gap * .4:.1f} mm")
+
+def scene(*meshes):
+    """Return a function that gives the smallest distance from some points to these meshes.
+
+    Points more than 12 mm outside the surrounding box are not measured. When that leaves
+    none, the distance to the box is a safe lower bound.
+    """
+    import numpy as np
+    import open3d as o3d
+    found = o3d.t.geometry.RaycastingScene()
+    points = np.concatenate([mesh.reshape(-1, 3) for mesh in meshes]).astype(np.float32)
+    found.add_triangles(points, np.arange(len(points), dtype=np.uint32).reshape(-1, 3))
+    low, high = points.min(0), points.max(0)
+
+    def gap(at):
+        at = np.asarray(at, np.float32).reshape(-1, 3)
+        away = np.linalg.norm(np.maximum(0, np.maximum(low - at, at - high)), axis=1)
+        near = at[away < 30]
+        if not len(near):
+            return float(away.min())
+        return float(found.compute_distance(near).numpy().min())
+    return gap
+
+
+def spread(triangles, step=2.):
+    """Points on every face, no further apart than the step."""
+    import numpy as np
+    found = []
+    for a, b, c in triangles:
+        n = max(1, int(np.ceil(max(np.linalg.norm(b-a), np.linalg.norm(c-a), np.linalg.norm(c-b))/step)))
+        u, v = np.meshgrid(*[np.linspace(0, 1, n+1)]*2)
+        inside = u + v < 1.0001
+        found.append(a + u[inside][:, None]*(b-a) + v[inside][:, None]*(c-a))
+    return np.unique(np.concatenate(found).round(2), axis=0)
+
+
+def cable_paths(parts, routes, plans, frames, shapes):
+    """Test seated leads, plug approaches and sliding modules in every supported build."""
+    import numpy as np
+    import leads as flat
+    from connections import placed
+    from flat_cable import surface
+    lib = flat.lib
+
+    def body(ids):
+        return [placed(lib.triangles(parts[i][0]), parts[i][1]) for i in ids]
+    own = {name: [i for step in plan["steps"] for i in step["refs"]] for name, plan in plans.items()}
+    used = {folder: {r for frame in frames[folder] for r in frame.step.get("routes", [])
+                     if not routes[r].get("loose")} for folder in plans}
+    loose = {folder: {r for r in plan.get("routes", {}) if routes[r].get("loose")} for folder, plan in plans.items()}
+    solid = {folder: scene(*body(ids)) for folder, ids in own.items()}
+    ribbon, tied, skin = {}, {}, {}
+    for name, (centres, rings, plugs) in shapes.items():
+        broad = [rings[:, [a]]*(1-f) + rings[:, [b]]*f for a, b in ((8, 9), (17, 0)) for f in (.25, .5, .75)]
+        ribbon[name] = np.concatenate([rings, *broad], axis=1)
+        tied[name] = scene(surface(rings), *flat.shells(plugs))
+        ends = np.concatenate([m.reshape(-1, 3) for m in flat.shells(plugs)])
+        skin[name] = np.concatenate([ribbon[name][::4].reshape(-1, 3), np.unique(ends, axis=0)])
+
+    # 1. Every seated lead against every part and lead that can share the robot.
+    builds, total = selections()
+    check("supported builds", total == 52)
+    gaps = {}
+    for build in builds:
+        fitted = ["", *build]
+        present = sorted(r for folder in fitted for r in used[folder])
+        for i, name in enumerate(present):
+            for folder in fitted:
+                if (name, folder) not in gaps:
+                    # Contact is expected where the ribbon enters its two plugs.
+                    gaps[name, folder] = solid[folder](ribbon[name][12:-12])
+                    check((name, folder or "chassis", gaps[name, folder]), gaps[name, folder] > 4)
+            for other in present[:i]:
+                if (name, other) not in gaps:
+                    gaps[name, other] = tied[other](skin[name])
+                    check((name, other, gaps[name, other]), gaps[name, other] > 2.5)
+    print(f"{total} builds, {len(gaps)} seated pairs, closest lead {.4*min(gaps.values()):.1f} mm")
+
+    def partners(folder):
+        """Modules that some supported build combines with this one, with the chassis first."""
+        return ["", *(name for name in plans if name and name != folder
+                      and any({name, folder} - {""} <= set(build) for build in builds))]
+
+    # Leads with a spare end, at the steps that show them with their module in place.
+    for folder in plans:
+        for frame in frames[folder]:
+            step = frame.step
+            for name in step.get("routes", []):
+                if not routes[name].get("loose") or routes[name].get("moved"):
+                    continue
+                spaces = [scene(*body(frame.assembled))] if frame.assembled else []
+                if "only" not in step:
+                    spaces += [solid[""], *(tied[r] for other in partners(folder) for r in used[other])]
+                gap = min(space(ribbon[name][12:-12]) for space in spaces)
+                check((step["id"], name, gap), gap > 4)
+
+    # 2. Straight entry of the real plug at each step that connects one, with 8 mm of straight
+    # cable behind it, and a line to the catch. Every compatible module and lead is in place,
+    # except that the captions take off the gyro mast before inputs 2 and 3 are used.
+    stub = [(x, y, z) for x in range(-8, 9, 4) for y in (-3, 0, 3) for z in range(14, 35, 4)]
+    plug = np.concatenate([spread(lib.triangles(flat.PLUG)), stub])
+    catch = np.array([(x, y, 15) for x in (-3, 0, 3) for y in range(20, 61, 2)], float)
+    tight = []
+    for folder, plan in plans.items():
+        for frame in frames[folder]:
+            step = frame.step
+            for end in plan.get("illustrations", {}).get(step["id"], {}).get("plugs", []):
+                name, = step["routes"]
+                route = routes[name]
+                key, port = (route["device"], None) if end == "device" else (flat.BRICK, route["port"])
+                seat = flat.seated(*parts[key], port)
+                others = [] if "only" in step else partners(folder)
+                if port in ("2", "3"):
+                    others = [other for other in others if other != "gyro"]
+                near = [i for i in frame.assembled if i not in own[""]] if folder else []
+                home = [i for i in own[""] if "only" not in step]
+                spaces = [scene(*body(i for i in near + home if i != key))]
+                spaces += [solid[other] for other in others if other]
+                spaces += [tied[r] for other in others for r in used[other] if r != name]
+                entry = np.concatenate([placed(plug, seat) + d*seat[:3, 2] for d in range(0, 35, 3)])
+                gap = min(space(entry) for space in spaces)
+                room = min(space(placed(catch, seat)) for space in spaces)
+                check((step["id"], end, "plug entry", gap), gap > 2.5)
+                check((step["id"], end, "catch", room), room > 4)
+                tight.append((gap, step["id"], end))
+    print(f"{len(tight)} straight plug entries, closest {.4*min(tight)[0]:.1f} mm at {' '.join(min(tight)[1:])}")
+
+    # 3. Slide each module on, past every lead that may already be connected. The two side
+    # sensors carry their own lead with them.
+    passed = []
+    for folder in plans:
+        joining = next((f.step for f in frames[folder] if f.step.get("join") and "only" not in f.step), None)
+        if not folder or folder == "cuboid":
+            continue
+        (ids, offset), = joining["pull"]
+        module = scene(*body(ids))
+        count = int(np.ceil(np.linalg.norm(offset)/6))
+        shifts = [np.multiply(offset, k/count) for k in range(count+1)]
+        waiting = ["gyro-loose"] if folder == "gyro" else []
+        for name in waiting + [r for other in partners(folder) for r in used[other]]:
+            passed.append((module(np.concatenate([skin[name] - v for v in shifts])), folder, name))
+        for name in joining.get("routes", []):
+            if name in waiting or folder == "medium":
+                continue
+            travel = np.concatenate([skin[name] + v for v in shifts])
+            for other in partners(folder):
+                for space in (solid[other], *(tied[r] for r in used[other])):
+                    passed.append((space(travel), name, other or "chassis"))
+    check(("sliding module", min(passed)), min(passed)[0] > 4)
+    print(f"{len(passed)} sliding modules and leads, closest {.4*min(passed)[0]:.1f} mm "
+          f"for {' and '.join(min(passed)[1:])}")
+
+    # 4. Pass the real spare plug of the lift lead under the EV3 and turn it behind the left brace,
+    # with its catch up. Then compare the drawn lead before and after the lift is pushed on.
+    way = [((0, -85, z), 0) for z in range(110, -79, -6)]
+    way += [((0, -85, -78), angle) for angle in range(6, 91, 6)]
+    way += [((x, -85, -78), 90) for x in range(-6, -187, -6)]
+    shell = spread(lib.triangles(flat.PLUG), 3)
+    poses = []
+    for at, angle in way:
+        # Local -Z leads and +Y is the catch.
+        travel, up = np.array([-sin(radians(angle)), 0, -cos(radians(angle))]), np.array([0, -1, 0])
+        poses.append(shell @ np.array([np.cross(up, -travel), up, -travel]) + at)
+    poses = np.array(world(np.concatenate(poses).T)).T
+    spaces = [space for other in ("", "gyro") for space in (solid[other], *(tied[r] for r in used[other]))]
+    threaded = [min(space(points) for space in spaces) for points in (poses, skin["feed"], skin["held"])]
+    check(("lift lead under the EV3", threaded), min(threaded) > 4)
+    print(f"Spare lift plug clears the chassis by {.4*threaded[0]:.1f} mm")
+
+    # 5. Swing the fork from its lowest to its highest position.
+    fork = scene(*body(range(633, 640)))
+    reach = 1e9
+    for name in ("A", "B", "C", "gyro"):
+        x, y, z = level(skin[name].T)
+        for angle in range(0, 91, 5):
+            c, s = cos(radians(angle)), sin(radians(angle))
+            turned = world((x, (y+80)*c + (z-160)*s - 80, (z-160)*c - (y+80)*s + 160))
+            reach = min(reach, fork(np.array(turned).T))
+    check(("fork and leads", reach), reach > 20)
+    print(f"Fork stays {.4*reach:.0f} mm from the leads")
 
 
 def meshes():
-    """Test cross alignment and lead clearances on the pinned LDraw meshes."""
+    """Test cross alignment, the sensor faces and the fork travel on the pinned LDraw meshes."""
     import numpy as np
-    import open3d as o3d
-    from scipy.spatial.distance import cdist
-    root = HERE.parents[4]
-    sys.path[:0] = [str(root / "cad"), str(root / "cad/variants"),
-                    str(root / "tools"), str(root / "tools/routine-check")]
     import step_plan
     import audit_geometry as geometry
     from connections import placed, reference
     from pull import joints
     from socket_marks import cross_arm
 
-    geometry.setup(root / "ldraw/used-parts.zip")
+    geometry.setup(HERE.parents[4] / "ldraw/used-parts.zip")
     lib = geometry.lib
-    parts, routes = {}, {}
-    base, rows, _ = step_plan.load(HERE)
-    drive = {}
+    parts, drive = {}, {}
+    base, _, _ = step_plan.load(HERE)
     for folder in [""] + base["options"]:
-        plan, rows, frames = step_plan.load(HERE / folder)
-        routes.update(plan.get("routes", {}))
+        _, rows, _ = step_plan.load(HERE / folder)
         config = {} if folder == "cuboid" else drive.copy()
         for key, row in rows.items():
             name, mat = reference(row.split())
@@ -323,44 +486,6 @@ def meshes():
     check("button clear of chassis and sonar",
           max(front(key) for key in parts if key // 100 in (0, 5)) < button - 10)
     print(f"Down sensor projects {projection:.2f} mm beyond touch button")
-    thread_plug(lib, {key: parts[key] for key in drive}, routes)
-
-    # Measure against every compatible body. The down and forward mountings
-    # are two positions of the same four pieces.
-    for option, ranges in (("front", (0, 1, 3, 4, 5)), ("down", (0, 2, 3, 4, 5)),
-                           ("lift", (0, 4, 6))):
-        scene = o3d.t.geometry.RaycastingScene(nthreads=1)
-        for key, (name, mat) in parts.items():
-            if key // 100 in ranges:
-                tris = placed(lib.triangles(name + ".dat"), mat)
-                scene.add_triangles(tris.reshape(-1, 3).astype(np.float32),
-                                    np.arange(len(tris)*3, dtype=np.uint32).reshape(-1, 3))
-        cable = ["B", "C", "gyro"]
-        cable += ["A"] if option == "lift" else ["touch", "ultrasonic", "color-" + option]
-        lines = {}
-        for name in cable:
-            path = np.array(list(trace(routes[name]["points"])))
-            lengths = np.r_[0, np.cumsum(np.linalg.norm(np.diff(path, axis=0), axis=1))]
-            distance = scene.compute_distance(path.astype(np.float32), nthreads=1).numpy()
-            # The plug meshes flare into their sockets, where contact is expected.
-            free = (lengths >= 24) & (lengths <= lengths[-1] - 24)
-            check((option, name, "cable body"), min(distance[free]) > 3.6)
-            for other, previous in lines.items():
-                check((option, name, other, "lead clearance"), cdist(path, previous).min() > 7.2)
-            if name == "ultrasonic":
-                # Before the spare plug is inserted into the brick, the
-                # last three waypoints lead out behind the rolling base.
-                lead = routes[name]
-                loose = np.array(list(trace(lead["points"][:5] + lead["looseEnd"])))
-                along = np.r_[0, np.cumsum(np.linalg.norm(np.diff(loose, axis=0), axis=1))]
-                gap = scene.compute_distance(loose.astype(np.float32), nthreads=1).numpy()
-                check((option, "loose length"), along[-1] * .4 <= lead["mm"])
-                check((option, "loose body"), min(gap[along >= 24]) > 3.6)
-                check((option, "loose plug"), min(gap[along > along[-1]-24]) > 8)
-                for other, previous in lines.items():
-                    check((option, "loose", other), cdist(loose, previous).min() > 7.2)
-            lines[name] = path
-        print(f"{option}: {len(lines)} cable paths clear")
 
     # Rotate the two fork arms and their driving gears in the chassis frame.
     # The meshing surfaces can touch. The repository volume screen flags
@@ -393,6 +518,8 @@ if __name__ == "__main__":
     attachments(base, floor)
     fork_sweep(floor)
     target()
-    leads()
+    parts, routes, plans, frames = studio()
+    shapes = leads(parts, routes)
     if "--meshes" in sys.argv:
+        cable_paths(parts, routes, plans, frames, shapes)
         meshes()

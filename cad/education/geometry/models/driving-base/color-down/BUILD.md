@@ -40,16 +40,16 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 70 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=6)
 
-1. Plug the 25 cm lead into the colour sensor.
-2. Run it above the tyre.
-3. Plug the other end into input 3.
+1. Plug the 25 cm lead into the colour sensor and run it back above the tyre.
+2. Gyro already fitted? Pull its mast off, and refit it after this step.
+3. Plug the loose end into input 3.
 
 ![Colour sensor down step 70](../../../../../../robots/driving-base/guide/70.webp)
 
 ### 71 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=7)
 
 1. Check that the lens sits about 9 mm above the floor.
-2. Check that you can reach both plug tabs.
+2. Tug both plugs lightly. They must stay in.
 3. The cable must clear the turning tyre.
 
 ![Colour sensor down step 71](../../../../../../robots/driving-base/guide/71.webp)

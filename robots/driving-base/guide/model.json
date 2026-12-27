@@ -818,10 +818,10 @@
     },
     {
       "text": [
-        "Plug the 25 cm lead into the colour sensor.\nRun it above the tyre.\nPlug the other end into input 3.",
-        "Koble kabelen på 25 cm til fargesensoren.\nFør den over dekket.\nSett den andre enden i inngang 3.",
-        "Подключите кабель длиной 25 см к датчику цвета.\nПроложите его над шиной.\nПодключите другой конец ко входу 3.",
-        "Stecke das 25 cm lange Kabel in den Farbsensor.\nFühre es über den Reifen.\nStecke das andere Ende in Eingang 3."
+        "Plug the 25 cm lead into the colour sensor and run it back above the tyre.\nGyro already fitted? Pull its mast off, and refit it after this step.\nPlug the loose end into input 3.",
+        "Koble kabelen på 25 cm til fargesensoren, og før den bakover over dekket.\nEr gyroen montert? Trekk av masten, og sett den på igjen etter dette trinnet.\nSett den løse enden i inngang 3.",
+        "Подключите кабель длиной 25 см к датчику цвета и проведите его назад над шиной.\nГироскоп уже стоит? Снимите его стойку и верните её после этого шага.\nПодключите свободный конец ко входу 3.",
+        "Stecke das 25 cm lange Kabel in den Farbsensor und führe es über dem Reifen nach hinten.\nIst der Gyrosensor schon montiert? Zieh seinen Mast ab und stecke ihn nach diesem Schritt wieder an.\nStecke das lose Ende in Eingang 3."
       ],
       "parts": "",
       "optional": 1,
@@ -829,10 +829,10 @@
     },
     {
       "text": [
-        "Check that the lens sits about 9 mm above the floor.\nCheck that you can reach both plug tabs.\nThe cable must clear the turning tyre.",
-        "Sjekk at linsen er omtrent 9 mm over gulvet.\nSjekk at du når begge låseflikene.\nKabelen må ikke subbe mot dekket.",
-        "Проверьте зазор под линзой, около 9 мм.\nПроверьте доступ к защёлкам обоих штекеров.\nКабель не должен задевать шину.",
-        "Prüfe den Abstand der Linse zum Boden, etwa 9 mm.\nPrüfe, ob du beide Rastnasen erreichst.\nDas Kabel darf nicht am Reifen schleifen."
+        "Check that the lens sits about 9 mm above the floor.\nTug both plugs lightly. They must stay in.\nThe cable must clear the turning tyre.",
+        "Sjekk at linsen er omtrent 9 mm over gulvet.\nDra lett i begge pluggene. De skal sitte fast.\nKabelen må ikke subbe mot dekket.",
+        "Проверьте зазор под линзой, около 9 мм.\nСлегка потяните за оба штекера. Они должны держаться.\nКабель не должен задевать шину.",
+        "Prüfe den Abstand der Linse zum Boden, etwa 9 mm.\nZieh leicht an beiden Steckern. Sie müssen halten.\nDas Kabel darf nicht am Reifen schleifen."
       ],
       "parts": "",
       "optional": 1,
@@ -873,10 +873,21 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the right axle, thick beam first.",
-        "Rett inn hullene i den tykke bjelken, sensorfoten og armen.\nTre holderen på høyre aksel med den tykke bjelken først.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычаге.\nНаденьте на правую ось толстой балкой вперёд.",
-        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."
+        "Push the 25 cm lead into the colour sensor until it clicks.\nLead the cable up.\nKeep the other end loose.",
+        "Trykk kabelen på 25 cm inn i fargesensoren til den klikker.\nFør kabelen oppover.\nLa den andre enden være løs.",
+        "Вставьте кабель длиной 25 см в датчик цвета до щелчка.\nНаправьте кабель вверх.\nВторой конец оставьте свободным.",
+        "Stecke das 25 cm lange Kabel in den Farbsensor, bis es klickt.\nFühre das Kabel nach oben.\nLass das andere Ende lose."
+      ],
+      "parts": "",
+      "optional": 2,
+      "page": 6
+    },
+    {
+      "text": [
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the right axle, thick beam first.\nKeep the lead above the tyre.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og armen.\nTre holderen på høyre aksel med den tykke bjelken først.\nHold kabelen over dekket.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычаге.\nНаденьте на правую ось толстой балкой вперёд.\nДержите кабель над шиной.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse.\nHalte das Kabel über dem Reifen."
       ],
       "parts": "",
       "optional": 2,
@@ -887,10 +898,10 @@
     },
     {
       "text": [
-        "Plug the 25 cm lead into the colour sensor.\nRun it above the tyre.\nPlug the other end into input 3.",
-        "Koble kabelen på 25 cm til fargesensoren.\nFør den over dekket.\nSett den andre enden i inngang 3.",
-        "Подключите кабель длиной 25 см к датчику цвета.\nПроложите его над шиной.\nПодключите другой конец ко входу 3.",
-        "Stecke das 25 cm lange Kabel in den Farbsensor.\nFühre es über den Reifen.\nStecke das andere Ende in Eingang 3."
+        "Run the loose end back above the tyre.\nGyro already fitted? Pull its mast off, and refit it after this step.\nPlug the loose end into input 3.",
+        "Før den løse enden bakover over dekket.\nEr gyroen montert? Trekk av masten, og sett den på igjen etter dette trinnet.\nSett den løse enden i inngang 3.",
+        "Проведите свободный конец назад над шиной.\nГироскоп уже стоит? Снимите его стойку и верните её после этого шага.\nПодключите свободный конец ко входу 3.",
+        "Führe das lose Ende über dem Reifen nach hinten.\nIst der Gyrosensor schon montiert? Zieh seinen Mast ab und stecke ihn nach diesem Schritt wieder an.\nStecke das lose Ende in Eingang 3."
       ],
       "parts": "",
       "optional": 2,
@@ -898,10 +909,10 @@
     },
     {
       "text": [
-        "Leave the view ahead of the lens clear.\nCheck that you can reach both plug tabs.\nThe cable must clear the turning tyre.",
-        "Hold området foran linsen åpent.\nSjekk at du når begge låseflikene.\nKabelen må ikke subbe mot dekket.",
-        "Не закрывайте обзор перед линзой.\nПроверьте доступ к защёлкам обоих штекеров.\nКабель не должен задевать шину.",
-        "Halte den Bereich vor der Linse frei.\nPrüfe, ob du beide Rastnasen erreichst.\nDas Kabel darf nicht am Reifen schleifen."
+        "Leave the view ahead of the lens clear.\nThe cable must clear the turning tyre.\nTo unplug the sensor later, slide its mount off first.",
+        "Hold området foran linsen åpent.\nKabelen må ikke subbe mot dekket.\nSkal du koble fra sensoren senere, trekker du av holderen først.",
+        "Не закрывайте обзор перед линзой.\nКабель не должен задевать шину.\nЧтобы потом отсоединить датчик, сначала снимите его крепление с оси.",
+        "Halte den Bereich vor der Linse frei.\nDas Kabel darf nicht am Reifen schleifen.\nZieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst."
       ],
       "parts": "",
       "optional": 2,
@@ -942,10 +953,21 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the left axle, thick beam first.",
-        "Rett inn hullene i den tykke bjelken, sensorfoten og armen.\nTre holderen på venstre aksel med den tykke bjelken først.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычаге.\nНаденьте на левую ось толстой балкой вперёд.",
-        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse."
+        "Push the 25 cm lead into the touch sensor until it clicks.\nLead the cable up.\nKeep the other end loose.",
+        "Trykk kabelen på 25 cm inn i trykksensoren til den klikker.\nFør kabelen oppover.\nLa den andre enden være løs.",
+        "Вставьте кабель длиной 25 см в датчик касания до щелчка.\nНаправьте кабель вверх.\nВторой конец оставьте свободным.",
+        "Stecke das 25 cm lange Kabel in den Berührungssensor, bis es klickt.\nFühre das Kabel nach oben.\nLass das andere Ende lose."
+      ],
+      "parts": "",
+      "optional": 3,
+      "page": 6
+    },
+    {
+      "text": [
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the left axle, thick beam first.\nKeep the lead above the tyre.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og armen.\nTre holderen på venstre aksel med den tykke bjelken først.\nHold kabelen over dekket.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычаге.\nНаденьте на левую ось толстой балкой вперёд.\nДержите кабель над шиной.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse.\nHalte das Kabel über dem Reifen."
       ],
       "parts": "",
       "optional": 3,
@@ -956,10 +978,10 @@
     },
     {
       "text": [
-        "Plug the 25 cm lead into the touch sensor.\nRun it above the tyre.\nPlug the other end into input 1.",
-        "Koble kabelen på 25 cm til trykksensoren.\nFør den over dekket.\nSett den andre enden i inngang 1.",
-        "Подключите кабель длиной 25 см к датчику касания.\nПроложите его над шиной.\nПодключите другой конец ко входу 1.",
-        "Stecke das 25 cm lange Kabel in den Berührungssensor.\nFühre es über den Reifen.\nStecke das andere Ende in Eingang 1."
+        "Run the loose end back above the tyre.\nPlug the loose end into input 1.",
+        "Før den løse enden bakover over dekket.\nSett den løse enden i inngang 1.",
+        "Проведите свободный конец назад над шиной.\nПодключите свободный конец ко входу 1.",
+        "Führe das lose Ende über dem Reifen nach hinten.\nStecke das lose Ende in Eingang 1."
       ],
       "parts": "",
       "optional": 3,
@@ -967,10 +989,10 @@
     },
     {
       "text": [
-        "Press the red button by hand. Does it spring back?\nCheck both plug tabs and the tyre gap.\nFor a flat wall test, remove the downward colour sensor.",
-        "Trykk på den røde knappen for hånd. Fjærer den tilbake?\nSjekk begge låseflikene og avstanden til dekket.\nTa av fargesensoren som peker ned før en test mot en flat vegg.",
-        "Нажмите красную кнопку рукой. Она возвращается на место?\nПроверьте обе защёлки и зазор у шины.\nПеред проверкой у ровной стены снимите направленный вниз датчик цвета.",
-        "Drücke den roten Taster von Hand. Federt er zurück?\nPrüfe beide Rastnasen und den Abstand zum Reifen.\nNimm vor dem Test an einer flachen Wand den nach unten gerichteten Farbsensor ab."
+        "Press the red button by hand. Does it spring back?\nTo unplug the sensor later, slide its mount off first.\nFor a flat wall test, remove the downward colour sensor.",
+        "Trykk på den røde knappen for hånd. Fjærer den tilbake?\nSkal du koble fra sensoren senere, trekker du av holderen først.\nTa av fargesensoren som peker ned før en test mot en flat vegg.",
+        "Нажмите красную кнопку рукой. Она возвращается на место?\nЧтобы потом отсоединить датчик, сначала снимите его крепление с оси.\nПеред проверкой у ровной стены снимите направленный вниз датчик цвета.",
+        "Drücke den roten Taster von Hand. Federt er zurück?\nZieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst.\nNimm vor dem Test an einer flachen Wand den nach unten gerichteten Farbsensor ab."
       ],
       "parts": "",
       "optional": 3,
@@ -1088,21 +1110,10 @@
     },
     {
       "text": [
-        "Push the red pins into the rear beam.\nLeave its centre empty.",
-        "Trykk de røde pinnene inn i den bakre bjelken.\nLa midten stå åpen.",
-        "Вставьте красные штифты в заднюю балку.\nОставьте середину свободной.",
-        "Drücke die roten Stifte in den hinteren Balken.\nLass die Mitte frei."
-      ],
-      "parts": "",
-      "optional": 4,
-      "page": 8
-    },
-    {
-      "text": [
-        "Plug the 50 cm lead into the gyro sensor.\nPlug the other end into input 2.\nLoop spare cable high behind the mast, clear of the ball.",
-        "Koble kabelen på 50 cm til gyrosensoren.\nSett den andre enden i inngang 2.\nLegg slakken i en løkke høyt bak masten, unna kulen.",
-        "Подключите кабель длиной 50 см к гироскопу.\nПодключите другой конец ко входу 2.\nОставьте петлю высоко за стойкой, подальше от шарика.",
-        "Stecke das 50 cm lange Kabel in den Gyrosensor.\nStecke das andere Ende in Eingang 2.\nLege die Schlaufe oben hinter den Mast, weg von der Kugel."
+        "Push the 50 cm lead into input 2 until it clicks.\nLead the cable out to the left.\nKeep the other end loose.",
+        "Trykk kabelen på 50 cm inn i inngang 2 til den klikker.\nFør kabelen ut til venstre.\nLa den andre enden være løs.",
+        "Вставьте кабель длиной 50 см во вход 2 до щелчка.\nВыведите кабель влево.\nВторой конец оставьте свободным.",
+        "Stecke das 50 cm lange Kabel in Eingang 2, bis es klickt.\nFühre das Kabel nach links heraus.\nLass das andere Ende lose."
       ],
       "parts": "",
       "optional": 4,
@@ -1110,10 +1121,32 @@
     },
     {
       "text": [
-        "Check that you can reach both plug tabs.\nKeep the loop clear of the ball.\nKeep the sensor level and still when you switch on.",
-        "Sjekk at du når begge låseflikene.\nHold løkken unna kulen.\nHold sensoren vannrett og i ro ved oppstart.",
-        "Проверьте доступ к защёлкам обоих штекеров.\nПетля не должна задевать шарик.\nПри включении держите датчик горизонтально и неподвижно.",
-        "Prüfe, ob du beide Rastnasen erreichst.\nHalte die Schlaufe von der Kugel fern.\nHalte den Sensor beim Einschalten waagerecht und ruhig."
+        "Hold the lead to the left.\nPush the red pins into the rear beam.\nLeave its centre empty.",
+        "Hold kabelen til venstre.\nTrykk de røde pinnene inn i den bakre bjelken.\nLa midten stå åpen.",
+        "Держите кабель слева.\nВставьте красные штифты в заднюю балку.\nОставьте середину свободной.",
+        "Halte das Kabel links.\nDrücke die roten Stifte in den hinteren Balken.\nLass die Mitte frei."
+      ],
+      "parts": "",
+      "optional": 4,
+      "page": 8
+    },
+    {
+      "text": [
+        "Plug the loose end into the gyro sensor.\nLoop spare cable high behind the mast, clear of the ball.",
+        "Sett den løse enden i gyrosensoren.\nLegg slakken i en løkke høyt bak masten, unna kulen.",
+        "Подключите свободный конец к гироскопу.\nОставьте петлю высоко за стойкой, подальше от шарика.",
+        "Stecke das lose Ende in den Gyrosensor.\nLege die Schlaufe oben hinter den Mast, weg von der Kugel."
+      ],
+      "parts": "",
+      "optional": 4,
+      "page": 9
+    },
+    {
+      "text": [
+        "Keep the loop clear of the ball.\nTo reach inputs 2 and 3 later, pull the mast off first.\nKeep the sensor level and still when you switch on.",
+        "Hold løkken unna kulen.\nSkal du nå inngang 2 og 3 senere, trekker du av masten først.\nHold sensoren vannrett og i ro ved oppstart.",
+        "Петля не должна задевать шарик.\nЧтобы потом добраться до входов 2 и 3, сначала снимите стойку.\nПри включении держите датчик горизонтально и неподвижно.",
+        "Halte die Schlaufe von der Kugel fern.\nZieh zuerst den Mast ab, wenn du später an Eingang 2 oder 3 musst.\nHalte den Sensor beim Einschalten waagerecht und ruhig."
       ],
       "parts": "",
       "optional": 4,
@@ -1187,10 +1220,10 @@
     },
     {
       "text": [
-        "Plug the 25 cm lead into the ultrasonic sensor.\nTurn the model over and leave the other plug loose.\nRun the cable under the motors, clear of the ball.",
-        "Koble kabelen på 25 cm til ultralydsensoren.\nSnu modellen og la den andre pluggen være løs.\nFør kabelen under motorene, unna kulen.",
-        "Подключите кабель длиной 25 см к ультразвуковому датчику.\nПереверните модель, оставив второй штекер свободным.\nПроведите кабель под моторами в обход шарика.",
-        "Stecke das 25 cm lange Kabel in den Ultraschallsensor.\nDrehe das Modell um und lass den zweiten Stecker frei.\nFühre das Kabel unter den Motoren entlang, mit Abstand zur Kugel."
+        "Turn the model over.\nPush the 25 cm lead into the ultrasonic sensor until it clicks.\nRun the loose end under the motors, clear of the ball.",
+        "Snu modellen.\nTrykk kabelen på 25 cm inn i ultralydsensoren til den klikker.\nFør den løse enden under motorene, unna kulen.",
+        "Переверните модель.\nВставьте кабель длиной 25 см в ультразвуковой датчик до щелчка.\nПроведите свободный конец под моторами в обход шарика.",
+        "Drehe das Modell um.\nStecke das 25 cm lange Kabel in den Ultraschallsensor, bis es klickt.\nFühre das lose Ende unter den Motoren entlang, mit Abstand zur Kugel."
       ],
       "parts": "",
       "optional": 5,

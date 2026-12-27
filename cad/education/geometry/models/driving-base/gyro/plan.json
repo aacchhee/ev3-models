@@ -16,6 +16,7 @@
     "gyro-left-seat": 7,
     "gyro-right-block": 7,
     "gyro-right-seat": 7,
+    "gyro-plug": 9,
     "gyro-wire": 9,
     "gyro-ready": 10,
     "gyro-01": 2,
@@ -24,23 +25,58 @@
     "gyro-04": 8
   },
   "routes": {
-    "gyro": {
-      "points": [
-        [0.0, -253.725437, -324.470955],
-        [0.0, -251.499329, -401.438769],
-        [-121.0, -289.8058, -460.570945],
-        [-170.0, -304.993224, -315.949571],
-        [-48.0, -340.379002, -233.938311],
-        [75.0, -323.753998, -324.495527],
-        [27.0, -314.663083, -431.277337],
-        [-86.0, -292.378834, -371.608147],
-        [-73.0, -249.970679, -281.344377],
-        [-19.0, -195.571879, -259.762659],
-        [-19.0, -196.583746, -224.777289]
-      ],
-      "colour": 905,
+    "gyro-loose": {
+      "device": 404,
       "port": "2",
-      "mm": 500
+      "mm": 500,
+      "colour": 905,
+      "loose": "device",
+      "roll": [[12, -6.7], [13, -8.0]],
+      "points": [
+        [-347.5, -112.7, -413.9],
+        [-239.8, -125.7, -403.7],
+        [-180.9, -143.2, -400.1],
+        [-145.0, -209.4, -400.8],
+        [-172.6, -255.7, -404.9],
+        [-230.2, -280.9, -405.9],
+        [-316.3, -282.8, -402.4],
+        [-375.8, -177.7, -374.2],
+        [-303.2, -108.3, -359.8],
+        [-210.6, -110.0, -358.8],
+        [-154.5, -126.1, -352.3],
+        [-125.1, -141.0, -342.8],
+        [-97.0, -171.1, -330.9],
+        [-53.0, -198.5, -291.4],
+        [-26.3, -197.5, -258.9]
+      ]
+    },
+    "gyro": {
+      "device": 404,
+      "port": "2",
+      "mm": 500,
+      "colour": 905,
+      "roll": [[17, 47.7], [18, 50.5]],
+      "points": [
+        [-1.7, -239.1, -378.0],
+        [-6.4, -240.7, -403.6],
+        [-23.3, -264.8, -438.5],
+        [-50.1, -344.8, -461.5],
+        [-35.3, -395.5, -405.7],
+        [-20.4, -346.9, -342.3],
+        [-43.3, -263.1, -345.6],
+        [-55.7, -252.6, -363.4],
+        [-80.4, -269.6, -426.8],
+        [-79.5, -318.4, -456.5],
+        [-48.1, -375.0, -416.3],
+        [-47.3, -361.3, -384.5],
+        [-57.9, -310.4, -379.3],
+        [-66.0, -253.2, -410.2],
+        [-70.4, -198.2, -409.9],
+        [-67.6, -177.2, -375.0],
+        [-60.6, -177.1, -343.2],
+        [-54.7, -169.8, -307.8],
+        [-27.1, -182.3, -256.7]
+      ]
     }
   },
   "steps": [
@@ -260,18 +296,41 @@
       ]
     },
     {
+      "id": "gyro-plug",
+      "refs": [],
+      "text": [
+        ["Push the 50 cm lead into input 2 until it clicks.", "Lead the cable out to the left.", "Keep the other end loose."],
+        ["Trykk kabelen på 50 cm inn i inngang 2 til den klikker.", "Før kabelen ut til venstre.", "La den andre enden være løs."],
+        ["Вставьте кабель длиной 50 см во вход 2 до щелчка.", "Выведите кабель влево.", "Второй конец оставьте свободным."],
+        ["Stecke das 50 cm lange Kabel in Eingang 2, bis es klickt.", "Führe das Kabel nach links heraus.", "Lass das andere Ende lose."]
+      ],
+      "eye": [-0.67, -0.55, -1],
+      "optional": 4,
+      "routes": ["gyro-loose"],
+      "tags": [
+        [
+          "2",
+          [-19.0, -196.583746, -224.777289],
+          -110,
+          -43,
+          905
+        ]
+      ]
+    },
+    {
       "id": "gyro-04",
       "refs": [],
       "text": [
-        ["Push the red pins into the rear beam.", "Leave its centre empty."],
-        ["Trykk de røde pinnene inn i den bakre bjelken.", "La midten stå åpen."],
-        ["Вставьте красные штифты в заднюю балку.", "Оставьте середину свободной."],
-        ["Drücke die roten Stifte in den hinteren Balken.", "Lass die Mitte frei."]
+        ["Hold the lead to the left.", "Push the red pins into the rear beam.", "Leave its centre empty."],
+        ["Hold kabelen til venstre.", "Trykk de røde pinnene inn i den bakre bjelken.", "La midten stå åpen."],
+        ["Держите кабель слева.", "Вставьте красные штифты в заднюю балку.", "Оставьте середину свободной."],
+        ["Halte das Kabel links.", "Drücke die roten Stifte in den hinteren Balken.", "Lass die Mitte frei."]
       ],
       "eye": [-0.8, -0.58, -1],
       "optional": 4,
       "join": [401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412],
       "whole": true,
+      "routes": ["gyro-loose"],
       "pull": [
         [
           [401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412],
@@ -283,10 +342,10 @@
       "id": "gyro-wire",
       "refs": [],
       "text": [
-        ["Plug the 50 cm lead into the gyro sensor.", "Plug the other end into input 2.", "Loop spare cable high behind the mast, clear of the ball."],
-        ["Koble kabelen på 50 cm til gyrosensoren.", "Sett den andre enden i inngang 2.", "Legg slakken i en løkke høyt bak masten, unna kulen."],
-        ["Подключите кабель длиной 50 см к гироскопу.", "Подключите другой конец ко входу 2.", "Оставьте петлю высоко за стойкой, подальше от шарика."],
-        ["Stecke das 50 cm lange Kabel in den Gyrosensor.", "Stecke das andere Ende in Eingang 2.", "Lege die Schlaufe oben hinter den Mast, weg von der Kugel."]
+        ["Plug the loose end into the gyro sensor.", "Loop spare cable high behind the mast, clear of the ball."],
+        ["Sett den løse enden i gyrosensoren.", "Legg slakken i en løkke høyt bak masten, unna kulen."],
+        ["Подключите свободный конец к гироскопу.", "Оставьте петлю высоко за стойкой, подальше от шарика."],
+        ["Stecke das lose Ende in den Gyrosensor.", "Lege die Schlaufe oben hinter den Mast, weg von der Kugel."]
       ],
       "eye": [-0.67, -0.55, -1],
       "optional": 4,
@@ -305,10 +364,10 @@
       "id": "gyro-ready",
       "refs": [],
       "text": [
-        ["Check that you can reach both plug tabs.", "Keep the loop clear of the ball.", "Keep the sensor level and still when you switch on."],
-        ["Sjekk at du når begge låseflikene.", "Hold løkken unna kulen.", "Hold sensoren vannrett og i ro ved oppstart."],
-        ["Проверьте доступ к защёлкам обоих штекеров.", "Петля не должна задевать шарик.", "При включении держите датчик горизонтально и неподвижно."],
-        ["Prüfe, ob du beide Rastnasen erreichst.", "Halte die Schlaufe von der Kugel fern.", "Halte den Sensor beim Einschalten waagerecht und ruhig."]
+        ["Keep the loop clear of the ball.", "To reach inputs 2 and 3 later, pull the mast off first.", "Keep the sensor level and still when you switch on."],
+        ["Hold løkken unna kulen.", "Skal du nå inngang 2 og 3 senere, trekker du av masten først.", "Hold sensoren vannrett og i ro ved oppstart."],
+        ["Петля не должна задевать шарик.", "Чтобы потом добраться до входов 2 и 3, сначала снимите стойку.", "При включении держите датчик горизонтально и неподвижно."],
+        ["Halte die Schlaufe von der Kugel fern.", "Zieh zuerst den Mast ab, wenn du später an Eingang 2 oder 3 musst.", "Halte den Sensor beim Einschalten waagerecht und ruhig."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 4,
@@ -316,9 +375,11 @@
     }
   ],
   "leadTrays": {
-    "gyro-wire": [50, 1]
+    "gyro-plug": [50, 1]
   },
   "illustrations": {
+    "gyro-plug": {"plugs": ["port"]},
+    "gyro-wire": {"plugs": ["device"]},
     "gyro-lock": {
       "shaftPair": [407, 408],
       "fullInset": true
