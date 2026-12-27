@@ -920,7 +920,7 @@
 
 **NB**
 
-1. Monter det andre hjulet til høyre med hylsen mot navet.
+1. Monter det andre hjulet til høyre med bøssingen mot navet.
 2. Drei begge hjulene for hånd og sjekk klaringen på 1 mm ved bjelkene.
 3. Hvis et dekk subber, rett det opp og trykk pinnene helt inn.
 
