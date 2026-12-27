@@ -84,6 +84,22 @@ class DroidBotAssembly(TestCase):
             self.assertEqual(point(pin), (x, y+10, z))
             self.assertEqual(point(hinge), (x-20, y, z + (20 if z < 0 else -20)))
 
+    def test_front_beam_and_roller_contacts(self):
+        def from_end(pin):
+            return 8 - abs(point(pin)[2] - point(14)[2]) / 20
+
+        for pair in ((15, 190), (185, 186)):
+            self.assertCountEqual([from_end(k) for k in pair], [6, 7])
+        captions = next(s['text'] for s in PLAN['steps'] if s['id'] == 'attach-blocks')
+        for actions in captions:
+            self.assertRegex(actions[1], r'6 (and|og|и|und) 7')
+        # The centre hole is occupied by the pulley axle. Only the two
+        # black pins at either side have a free socket to enter.
+        contacts, = PLAN['drawings']['fit-front-rails']['contacts']
+        self.assertEqual(contacts[0], 12)
+        self.assertCountEqual(contacts[1], [point(k)[0] for k in (11, 198)])
+        self.assertNotIn(point(210)[0], contacts[1])
+
     def test_rail_holes(self):
         for bearing, upper, lower in ((8, 9, 10), (114, 113, 115)):
             # The bearing's moulded pins are two studs apart.

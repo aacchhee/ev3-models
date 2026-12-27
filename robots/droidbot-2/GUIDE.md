@@ -54,8 +54,8 @@ With only one colour sensor, build Discovery with the right sensor instead.
 
 <img src="trays/sensor-frame.png" alt="1× 64179, 1× 99455" width="212">
 
-1. On the table fit the small frame around the medium motor’s mounting ribs.
-2. Aim the red hub forward.
+1. Take the medium motor and point the red hub forward.
+2. Fit the small frame around the mounting ribs underneath.
 
 ![Step 4](../../studio/guides/lessons/cad-tracked/droidbot-2-sensor-frame-p5.png)
 
@@ -66,7 +66,8 @@ With only one colour sensor, build Discovery with the right sensor instead.
 <img src="trays/motor-pins.png" alt="4× 6558" width="106">
 
 1. Use the middle and front holes on both long sides of the frame.
-2. Push the long ends into the motor and leave the short ends out.
+2. Push the long ends into the motor.
+3. Leave the short ends sticking out.
 
 ![Step 5](../../studio/guides/lessons/cad-tracked/droidbot-2-motor-pins-p6.png)
 
@@ -181,14 +182,14 @@ With only one colour sensor, build Discovery with the right sensor instead.
 1. Join the black elbows to the red corners.
 2. Mirror the pair.
 
-![Step 16](../../studio/guides/lessons/ev3lessons/droidbot-2/20.webp)
+![Step 16](../../studio/guides/lessons/cad-tracked/droidbot-2-red-elbows-p20.png)
 
 ### Step 17
 
 1. Press the red corners onto the inner pins.
 2. Keep the top holes open.
 
-![Step 17](../../studio/guides/lessons/ev3lessons/droidbot-2/21.webp)
+![Step 17](../../studio/guides/lessons/cad-tracked/droidbot-2-rear-bar-p21.png)
 
 ### Step 18
 
@@ -426,8 +427,11 @@ With only one colour sensor, build Discovery with the right sensor instead.
 
 <img src="trays/t-lock.png" alt="1× 60484" width="106">
 
-1. Clip the T onto the rail and white brace.
-2. The stem points towards the EV3.
+1. Hold the T with its stem pointing forward.
+2. Fit the tip and middle of the stem onto the two black pins in the rail.
+3. Press the centre of the crossbar onto the blue pin in the white brace.
+
+![Step 44](../../studio/guides/lessons/cad-tracked/droidbot-2-t-lock-p60.png)
 
 ![Step 44](../../studio/guides/lessons/ev3lessons/droidbot-2/60.webp)
 
@@ -465,11 +469,10 @@ With only one colour sensor, build Discovery with the right sensor instead.
 <img src="trays/sonar-rail.png" alt="1× 32524 (7), 3× 6558" width="212">
 
 1. Take one grey 7-hole beam.
-2. From the front, push the short ends into holes 3, 6 and 7 until the collars touch the beam.
+2. Count holes 3, 6 and 7 from the front.
+3. Push the short ends in until the collars touch the beam.
 
 ![Step 48](../../studio/guides/lessons/cad-tracked/droidbot-2-sonar-rail-p67.png)
-
-![Step 48](../../studio/guides/lessons/ev3lessons/droidbot-2/67.webp)
 
 ### Step 49
 
@@ -564,7 +567,8 @@ With only one colour sensor, build Discovery with the right sensor instead.
 
 ### Step 59
 
-1. Take the sensor lead up behind the motors and along the left side above the wheel.
+1. Route the sensor cable up behind the motors and above the left wheel.
+2. Ignore the extra cable in port 1 in the photo.
 
 ![Step 59](../../studio/guides/lessons/ev3lessons/droidbot-2/84.webp)
 
@@ -617,6 +621,8 @@ With only one colour sensor, build Discovery with the right sensor instead.
 1. Fit the inner bushes.
 2. Leave 3 studs of axle for each motor.
 
+![Step 64](../../studio/guides/lessons/cad-tracked/droidbot-2-inner-bushes-p89.png)
+
 ![Step 64](../../studio/guides/lessons/ev3lessons/droidbot-2/89.webp)
 
 ### Step 65
@@ -641,9 +647,9 @@ With only one colour sensor, build Discovery with the right sensor instead.
 
 <img src="trays/tail-blocks.png" alt="2× 42003, 4× 43093, 2× 32013" width="318">
 
-1. Make a mirror pair of dark grey blocks with blue axle ends in the cross holes.
-2. Do the same with the two black elbows.
-3. Leave all round ends exposed.
+1. Fit the cross ends of two blue pins in the dark grey blocks, one per block.
+2. Repeat with the two black elbows.
+3. Mirror the pairs and leave the round ends exposed.
 
 ![Step 67](../../studio/guides/lessons/ev3lessons/droidbot-2/92.webp)
 
@@ -652,21 +658,26 @@ With only one colour sensor, build Discovery with the right sensor instead.
 1. Fit dark blocks and elbows on opposite faces.
 2. Line up the 4 round ends pointing forward.
 
+![Step 68](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-clips-p93.png)
+
 ![Step 68](../../studio/guides/lessons/ev3lessons/droidbot-2/93.webp)
 
 ### Step 69
 
 <img src="trays/tail-ts.png" alt="2× 60484, 4× 6558" width="212">
 
-1. Fit long pins in adjacent holes of each T.
-2. Leave the long ends together.
+1. Make two mirrored Ts with the stems pointing up.
+2. Put a long blue pin in the middle of each crossbar and one in the hole towards the other T.
+3. Point the long ends forward.
+
+![Step 69](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-ts-p95.png)
 
 ![Step 69](../../studio/guides/lessons/ev3lessons/droidbot-2/95.webp)
 
 ### Step 70
 
-1. Press the free hole on each T onto the dark block’s pin.
-2. The stems point outwards.
+1. Push each stem tip onto the round blue pin in the dark grey block.
+2. The crossbars sit level with the black elbows.
 
 ![Step 70](../../studio/guides/lessons/ev3lessons/droidbot-2/96.webp)
 
@@ -693,15 +704,16 @@ With only one colour sensor, build Discovery with the right sensor instead.
 2. Fit the pulleys above the corners.
 3. Add a yellow half bush on top of each pulley.
 
-![Step 73](../../studio/guides/lessons/ev3lessons/droidbot-2/101.webp)
+![Step 73](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-rollers-p101.png)
 
 ### Step 74
 
 <img src="trays/tail-studs.png" alt="4× 2780" width="106">
 
-1. Fit black pins in holes 1 and 3 from each end of the white beam.
+1. Find the white 15-hole beam on the rear frame.
+2. Insert black pins in holes 1 and 3 from each end on the same side as the black elbows.
 
-![Step 74](../../studio/guides/lessons/ev3lessons/droidbot-2/101.webp)
+![Step 74](../../studio/guides/lessons/cad-tracked/droidbot-2-tail-studs-p101.png)
 
 ### Step 75
 
@@ -725,7 +737,7 @@ With only one colour sensor, build Discovery with the right sensor instead.
 1. Snap the steel ball into its socket.
 2. Check it rolls freely.
 
-![Step 77](../../studio/guides/lessons/ev3lessons/droidbot-2/106.webp)
+![Step 77](../../studio/guides/lessons/cad-tracked/droidbot-2-ball-p106.png)
 
 ### Step 78
 
@@ -734,8 +746,6 @@ With only one colour sensor, build Discovery with the right sensor instead.
 1. Insert a black friction pin into the middle round hole opposite the ball.
 
 ![Step 78](../../studio/guides/lessons/cad-tracked/droidbot-2-caster-pin-p107.png)
-
-![Step 78](../../studio/guides/lessons/ev3lessons/droidbot-2/107.webp)
 
 ### Step 79
 
@@ -769,7 +779,7 @@ With only one colour sensor, build Discovery with the right sensor instead.
 1. Lay the white beam on the table.
 2. Insert black pins in the first 2 holes at each end.
 
-![Step 82](../../studio/guides/lessons/ev3lessons/droidbot-2/112.webp)
+![Step 82](../../studio/guides/lessons/cad-tracked/droidbot-2-nose-pins-p112.png)
 
 ### Step 83
 
@@ -781,12 +791,11 @@ With only one colour sensor, build Discovery with the right sensor instead.
 
 ### Step 84
 
-1. Fit these from below in holes 5 and 6 from each end.
-2. The cross sockets face back at holes 5 and 11.
+1. Count from each end of the white beam.
+2. Press the pin pairs into holes 6 and 7 from below.
+3. The cross sockets face back below holes 5 and 11.
 
 ![Step 84](../../studio/guides/lessons/cad-tracked/droidbot-2-attach-blocks-p113.png)
-
-![Step 84](../../studio/guides/lessons/ev3lessons/droidbot-2/113.webp)
 
 ### Step 85
 
@@ -830,8 +839,8 @@ With only one colour sensor, build Discovery with the right sensor instead.
 ### Step 89
 
 1. Press the two black pins under each rail into the white corner.
-2. The blue cross end sits above the tan pin.
-3. Keep these two units loose.
+2. The blue cross end points up above the tan pin.
+3. Keep these two units separate.
 
 ![Step 89](../../studio/guides/lessons/cad-tracked/droidbot-2-fit-front-rails-p119.png)
 
@@ -907,8 +916,6 @@ With only one colour sensor, build Discovery with the right sensor instead.
 3. Check that both sensor sockets face up.
 
 ![Step 96](../../studio/guides/lessons/cad-tracked/droidbot-2-rear-axles-p126.png)
-
-![Step 96](../../studio/guides/lessons/ev3lessons/droidbot-2/126.webp)
 
 ### Step 97
 
