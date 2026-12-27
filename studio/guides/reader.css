@@ -422,9 +422,6 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 }
 /* Keep the Core Set actions together with the drawing, above the longer kit notes. */
 #workshop.coreBuild>#needs{order:3}
-@media(max-width:580px){
-  .coreBuild #drawings .lead .plate{height:clamp(10rem,calc(var(--screen) - 38rem),26rem)}
-}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media(max-height:29.99rem){.stepBar{position:relative}}
 
@@ -501,6 +498,13 @@ html:not(.side) #drawings .lead{order:-1}
 .side #detail:not(.stepping):has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 24.4rem),80rem)}
 #drawings .lead{position:relative;grid-template-rows:1fr}
 #drawings .lead>b{position:absolute;inset:.35rem .5rem auto;z-index:1}
+/* The number and tray are printed into the top edge of these drawings. */
+.coreBuild #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
+.coreBuild #drawings .lead>b{position:static;margin-inline:.15rem}
+.coreBuild #drawings .lead .plate{height:max(10rem,calc(var(--lead) - 1.6rem))}
+@media(max-width:580px){
+  .coreBuild #drawings .lead .plate{height:clamp(10rem,calc(var(--screen) - 39.6rem),26rem)}
+}
 .side #drawings>.lead{align-self:start}
 
 /* The catalogue: kinds first, then one row of filters, then robots. */
