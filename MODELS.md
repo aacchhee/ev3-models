@@ -71,6 +71,9 @@ The [five lessons](examples/core.py) use these starting assumptions.
   by 1 to 45 whole degrees, pauses and returns by the same amount. There is
   no home sensor. With power off, check the level starting position before
   each run and after any interruption. Stop if the mechanism catches.
+  The encoder must show the full rise both before and after the pause.
+  Any difference ends the run before the reverse command. Check that the
+  shaft returns to its initial reading and that the forks are level.
 - **[Color Sorter](https://pybricks.com/ev3-micropython/examples/color_sorter.html).**
   Start with the carriage on its switch and the feeder indexed by hand.
   Check both motor types with the profile before starting. Hold one sample
@@ -82,6 +85,9 @@ The [five lessons](examples/core.py) use these starting assumptions.
   travel, requires release before feeding and checks again between reverse
   steps. The return covers at most the outbound angle, in 18° increments
   followed by three 6° increments. An incorrect switch state ends the run.
+  The program also checks signed encoder travel at the end of each
+  stroke. It requires an exact whole-degree match, including the feeder
+  return and the final belt position. A discrepancy stops the sequence.
   A switch cannot interrupt an individual increment. After any fault, switch
   off and check both starting positions again. Check the cup by eye.
   With power off, check the crank clears the chute through a half turn
@@ -91,6 +97,12 @@ The [five lessons](examples/core.py) use these starting assumptions.
   These estimates require calibration. Verify that positive D moves away
   from the switch and positive A lifts the gate. Check each bin empty
   before testing one sample. Stop and re-index by hand after any fault.
+
+  For both mechanisms, check the encoder readings under supervision
+  with an empty mechanism first. The exact checks can stop a run even
+  for a one-degree difference. No physical tolerance is established.
+  The encoder measures shaft rotation. Inspect the linkage and belt
+  for slipping and check the actual end positions separately.
 - **[Gyro Boy](https://pybricks.com/ev3-micropython/examples/gyro_boy.html).**
   Use the support stand. The sensor lesson logs angular rate, color,
   distance and a command every half second. Red or no echo requests

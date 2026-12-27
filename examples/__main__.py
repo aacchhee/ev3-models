@@ -7,6 +7,7 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
+from examples.encoder_samples import encoder_counts
 from models import (BONUS_MODELS, BUILDERS, COMMUNITY_PROFILES, EXAMPLE_PROFILES, FLL_MODELS, KINDS,
                     PROFILES, STANDARD_MODELS)
 from outcomes import Result
@@ -55,7 +56,7 @@ def replay(name, *, keys=None, jog=None):
         "ABCD".index(p): KINDS[role][0] for p, role in model.wiring.items() if p in "ABCD"
     }
     events = trace(image, inputs=inputs, buttons=demo.buttons, mask=lesson.motor_mask, motor_types=types,
-                   reply=status, files=files, busy_ticks=None)
+                   reply=status, files=files, busy_ticks=None, counts=encoder_counts(demo.encoder_travel))
     if status[3] != Result.DONE:
         raise ValueError(f"{name} step {status[1]} failed with code {status[3]}")
     data = decode(files[LOG_PATH]) if files else None

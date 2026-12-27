@@ -15,31 +15,7 @@ def driving_base(robot):
 @brick_lesson(robot=ColorSorter)
 def color_sorter(robot):
     """One piece per run. The feeder must already be at its loading position."""
-    home = robot.pressed()
-    shade = robot.color()
-    slot = (0, 0, 1, 2, 3, 4, 0, 0)[shade]
-    robot.log(home, shade, slot)
-    if not home:
-        robot.show("Check belt home")
-    elif slot == 0:
-        robot.show("Unknown piece")
-    elif robot.button(2):
-        robot.show("Release Enter")
-    else:
-        robot.show("Load. Clear. Hold", slot)
-        robot.wait(8)
-        if not robot.button(2):
-            robot.show("Sort cancelled")
-        else:
-            if slot == 1:
-                robot.sort_bin(1)
-            elif slot == 2:
-                robot.sort_bin(2)
-            elif slot == 3:
-                robot.sort_bin(3)
-            else:
-                robot.sort_bin(4)
-            robot.show("Home. Check cup", slot)
+    robot.sort_if_home()
     robot.wait(1)
 
 

@@ -4,12 +4,13 @@ Command methods record bounded motor actions. Put all decisions that use
 live inputs inside the student's @brick_lesson function.
 """
 
+from contextlib import contextmanager
 from types import MappingProxyType
 
 from builders import BUILDERS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from fllcasts import FLL_MODELS
-from logic import Assign, Block, Compare, Expr
+from logic import Assign, Block, Compare, Expr, Log, Marker
 from model_base import BASE, KINDS, Mechanism, Model, travel
 from motion import Drive
 from robot import Robot, command
@@ -25,6 +26,17 @@ GYRO_BOY = MappingProxyType(dict(left="D", right="A", arms="C", color=1, gyro=2,
 
 
 class _EducationMotors:
+    def _remember_angle(self, port, name):
+        self._record(Assign(name, self._motor_angle(port), f"Remember motor {port} angle"))
+        return Expr("var", name)
+
+    def _check_angle(self, port, start, offset):
+        travelled = Expr("-", args=(self._motor_angle(port), start))
+        error = Expr("abs", args=(Expr("-", args=(travelled, offset)),))
+        valid = Expr("-", args=(Expr("int", 1), Expr("min", args=(Expr("int", 1), error))))
+        self._record(Assign("goal.result", valid, f"Check motor {port} travel"))
+        self._require_target()
+
     def compile_with_ports(self):
         """Tighten the compiler's generic EV3 output checks to the fitted sizes."""
         image, ports = super().compile_with_ports()
@@ -84,9 +96,13 @@ class DrivingBase(_EducationMotors, TwoWheelVehicle):
         if type(degrees) is not int or not 1 <= degrees <= 45:
             raise ValueError("lift from level by 1 to 45 whole degrees")
         port = self.roles["lift"]
+        start = self._remember_angle(port, "lift.start")
         self.motor(port, degrees=degrees, speed=15)
+        self._check_angle(port, start, Expr("int", degrees))
         self.wait(0.3)
+        self._check_angle(port, start, Expr("int", degrees))
         self.motor(port, degrees=degrees, speed=-15)
+        self._check_angle(port, start, Expr("int", 0))
 
 
 class ColorSorter(_EducationMotors, Mechanism):
@@ -116,28 +132,73 @@ class ColorSorter(_EducationMotors, Mechanism):
         if type(number) is not int or number not in (1, 2, 3, 4):
             raise ValueError("choose bin 1 to 4")
         position = self.bin_angles[number - 1]
-        feeder, belt = self.roles["feeder"], self.roles["conveyor"]
-        self._check_index(True)
-        self.motor(belt, degrees=position, speed=20)
-        self._check_index(False)
-        self.motor(feeder, degrees=180, speed=20)
-        self.motor(feeder, degrees=180, speed=-20)
+        self._sort(Expr("int", position), position // 18 + 2)
 
-        # One half pitch per step away from the stop, then three slow
-        # 2 mm steps through the final 6 mm. Sample while stopped before
-        # every step. The travel budget never increases to seek a click.
+    @contextmanager
+    def _unless(self, value, op, warning):
+        """Show a warning on failure, nesting the following actions in the else arm."""
+        step = len(self._actions) + 1
+        condition = Compare(value, op, Expr("int", 0))
+        self._record(Block("if", f"if {value} {op} 0", condition, has_else=True))
+        self.show(warning)
+        self._record(Marker("else", step))
+        yield
+        self._record(Marker("end", step))
+
+    @command
+    def sort_if_home(self):
+        """Scan once, wait for loading and confirmation, then recheck before travel."""
+        index, color = self.roles["index"], self.roles["color"]
+        home, shade, slot = (Expr("var", "sort." + key) for key in ("home", "shade", "slot"))
+        switch = Expr("pressed", self._sensor_port("pressed", index, index) - 1)
+        sample = Expr("color", self._sensor_port("color", color, color) - 1)
+        selection = Expr("lookup", (0, 0, 1, 2, 3, 4, 0, 0), (shade,))
+        self._record(Assign(home.value, switch, "Check belt home"))
+        self._record(Assign(shade.value, sample, "Scan one sample"))
+        self._record(Assign(slot.value, selection, "Choose a bin"))
+        self._record(Log((home.value, shade.value, slot.value)))
+        enter = Expr("button", 2)
+        with (self._unless(home, "==", "Check belt home"),
+              self._unless(slot, "==", "Unknown piece"),
+              self._unless(enter, "!=", "Release Enter")):
+            self.show("Load. Clear. Hold", slot)
+            self.wait(8)
+            with self._unless(enter, "==", "Sort cancelled"):
+                # One shared motion plan keeps all four guarded paths within
+                # the brick lesson action limit. Never rescan the empty sensor.
+                angles = Expr("lookup", (0, *self.bin_angles), (slot,))
+                self._sort(angles, max(self.bin_angles) // 18 + 2)
+                self.show("Home. Check cup", slot)
+
+    def _sort(self, position, limit):
+        self._check_index(True)
+        feeder, belt = self.roles["feeder"], self.roles["conveyor"]
+        start = self._remember_angle(belt, "belt.start")
+        self.motor(belt, degrees=position, speed=20)
+        self._check_angle(belt, start, position)
+        self._check_index(False)
+        feeder_start = self._remember_angle(feeder, "feeder.start")
+        self.motor(feeder, degrees=180, speed=20)
+        self._check_angle(feeder, feeder_start, Expr("int", 180))
+        self.motor(feeder, degrees=180, speed=-20)
+        self._check_angle(feeder, feeder_start, Expr("int", 0))
+
+        # Check against the original angle, so errors cannot accumulate
+        # across the 18° steps and final three 6° steps.
+        self._check_angle(belt, start, position)
         remaining = Expr("var", "belt.remaining")
-        self._record(Assign(remaining.value, Expr("int", position), "Return angle left"))
-        start = len(self._actions) + 1
+        self._record(Assign(remaining.value, position, "Return angle left"))
+        loop = len(self._actions) + 1
         self._record(Block("while", "Return in checked steps",
-                           Compare(remaining, ">", Expr("int", 0)), limit=position//18 + 2))
+                           Compare(remaining, ">", Expr("int", 0)), limit=limit))
         self._check_index(False)
         gap = Expr("-", args=(remaining, Expr("int", 18)))
         stride = Expr("min", args=(Expr("int", 18), Expr("max", args=(Expr("int", 6), gap))))
         self.motor(belt, degrees=stride, speed=-10)
         decrement = Expr("-", args=(remaining, stride))
         self._record(Assign(remaining.value, decrement, "Subtract checked return angle"))
-        self._finish_loop(start)
+        self._check_angle(belt, start, remaining)
+        self._finish_loop(loop)
         self._check_index(True)
 
 

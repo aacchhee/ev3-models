@@ -27,23 +27,6 @@ class Sort:
     def bin_number(self):
         return (0, 0, 1, 2, 3, 4, 0, 0)[self.color()]
 
-    @brick_method
-    def sort_if_home(self):
-        if self.pressed():
-            slot = self.bin_number()
-            if slot and not self.button(2):
-                self.show("Load. Clear. Hold", slot)
-                self.wait(8)
-                if self.button(2) and self.pressed():
-                    if slot == 1:
-                        self.sort_bin(1)
-                    elif slot == 2:
-                        self.sort_bin(2)
-                    elif slot == 3:
-                        self.sort_bin(3)
-                    elif slot == 4:
-                        self.sort_bin(4)
-
 
 class Balance:
     @_predicate
