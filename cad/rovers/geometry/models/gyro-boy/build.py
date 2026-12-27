@@ -3,7 +3,6 @@ from argparse import ArgumentParser
 from collections import Counter
 import json
 from pathlib import Path
-import re
 import subprocess
 import sys
 
@@ -20,12 +19,28 @@ LINK = '../../../../../robots/gyro-boy/guide/'
 LANGUAGES = ('en', 'nb', 'ru', 'de')
 
 
+def source_pages(reference):
+    """Expand the manual references in guide order, with the main view first."""
+    pages = []
+    for entry in reference.split(', '):
+        start, _, end = entry.partition('–')
+        first, last = int(start), int(end or start)
+        if not 1 <= first <= last <= 119:
+            raise ValueError(f'Invalid LEGO page reference {entry}')
+        pages.extend(range(first, last + 1))
+    if len(set(pages)) != len(pages):
+        raise ValueError(f'Repeated LEGO page in {reference}')
+    return pages
+
+
 def data(plan, parts):
     doc = reader(plan, parts)
     for step, row in zip(plan['steps'], doc['steps'], strict=True):
         if step['id'] in plan['sections']:
             row['detail'] = 1
-        row['page'] = int(re.match(r'[0-9]+', plan['pages'][step['id']])[0])
+        row['page'], *extra = source_pages(plan['pages'][step['id']])
+        if extra:
+            row['extraPages'] = extra
     return doc
 
 
@@ -76,7 +91,6 @@ def pick_list(plan, doc):
 
 
 def publication(plan, doc):
-    pages = plan['pages']
     manual = doc['url']
     title = '# Gyro Boy · LEGO Education 45544'
     md = [title, '', 'Use one 45544 set and its rechargeable pack. Keep the motors off.',
@@ -96,8 +110,8 @@ def publication(plan, doc):
         image = f'![{i}]({LINK}{i}.webp)'
         if row.get('detail'):
             image += f'\n\n![{i} · +]({LINK}{i}-d.webp)'
-        source = ' · '.join(f'[LEGO {page}]({manual}#page={page.split("–")[0]})'
-                            for page in pages[key].split(', '))
+        source = ' · '.join(f'[LEGO {page}]({manual}#page={page})'
+                            for page in [row['page'], *row.get('extraPages', [])])
         qmd.extend([f'::::: {{#step-{i} .stage}}', ''])
         for language, heading, actions in zip(LANGUAGES, chapter, step['text'], strict=True):
             numbered = [f'{j}. {action}' for j, action in enumerate(actions, 1)]

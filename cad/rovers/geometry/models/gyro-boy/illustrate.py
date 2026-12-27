@@ -124,6 +124,40 @@ def section(spec, parts, dest, plan):
                               spec['eye'], boxparts=[], W=890, H=740,
                               cables=[(r['points'], r['colour']) for r in leads])
         size = image.size
+    elif spec['type'] == 'choice':
+        # Viewed along the axle, the two round holes flank a cross socket.
+        # Show the selected bore before the motor tabs cover it.
+        sensor = parts[spec['parts'][0]]
+        centre = sensor[2][:3, 3]
+        delta = parts[spec['alignWith']][2][:3, 3] - centre
+        face = [(*sensor, True)]
+        lo, hi = draw.frame(face, spec['eye'])
+        scale = min(380 / (hi[0] - lo[0]), 310 / (hi[1] - lo[1]))
+        for i, sign in enumerate((1, -1)):
+            inset = draw.straight(face, spec['eye'], 410, 340, zoom=scale)
+            bore = (draw.camera(spec['eye']) @ (centre + sign * delta))[:2]
+            x, y = (bore - (lo+hi)/2) * scale + [205, 170]
+            r = 10 * scale
+            ink = draw.GREEN if not i else (211, 34, 34)
+            ImageDraw.Draw(inset).ellipse((x-r, y-r, x+r, y+r), outline=ink, width=7)
+            draw.tick(inset, not i, (14, 248))
+            image.paste(inset, (10 + 430*i, 24))
+        ImageDraw.Draw(image).line((430, 18, 430, 370), fill=(201, 216, 229), width=3)
+    elif spec['type'] == 'mount':
+        # See the two EV3 sockets from the side that faces the bracket.
+        fixed = [parts[k] for k in spec['parts']]
+        moving = [(*parts[k], np.array(spec['offset'])) for k in spec['new']]
+        pins = [parts[k][2][:3, 3] for k in spec['pins']]
+        axis = np.array([1, 0, 0])
+        # The pin collar and near side of the brick share a plane when seated.
+        mouths = [pin + spec['offset'] for pin in pins]
+        brick = moving[0][0]
+        rings = [(p, axis, draw.socket_marks.Socket(len(fixed), brick, tuple(p), None))
+                 for p in mouths]
+        arrows = [(p + 14*axis, tip - 26*axis) for p, tip in zip(mouths, pins)]
+        image = draw.step(dest, None, fixed, moving, spec['eye'], boxparts=[],
+                          W=1000, H=665, rings=rings, arrows=arrows)
+        size = image.size
     elif spec['type'] == 'fit':
         items = [(*parts[k], k in spec['new']) for k in spec['parts']]
         # Look between the fork's prongs, then through the aligned cross socket.
@@ -223,14 +257,14 @@ def section(spec, parts, dest, plan):
                 key = draw.socket_marks.Socket(0, motor[0], centre, None if z else (0, 1, 0))
                 rings.append(((90*side, 0, z), axis, key))
             hub = draw.step(dest, None, [motor], [], axis, boxparts=[], rings=rings,
-                            focus=([-33, -33], [33, 33]), W=364, H=364)
-            holder = Image.new('RGB', (1240, 388), 'white')
-            holder.paste(image, (0, 0))
+                            focus=([-33, -33], [33, 33]), W=508, H=508)
+            holder = Image.new('RGB', (1384, 532), 'white')
+            holder.paste(image, (0, 72))
             holder.paste(hub, (864, 12))
             image, size = holder, holder.size
         if spec.get('compare'):
             # Compare the two ends in the same projection as the seated pins.
-            holder = Image.new('RGB', (1220, 388), 'white')
+            holder = Image.new('RGB', (size[0]+360, size[1]), 'white')
             holder.paste(image, (0, 0))
             name, colour, matrix, _ = shaft[0]
             for i in range(2):
@@ -238,8 +272,9 @@ def section(spec, parts, dest, plan):
                 if i:
                     turn[:3, :2] *= -1
                 pin = draw.straight([(name, colour, turn, True)], eye, 241, 166, up=up)
-                holder.paste(pin, (889, 14+180*i))
-                draw.tick(holder, not i, (1136, 62+180*i))
+                y = size[1]//2 - 180 + 180*i
+                holder.paste(pin, (size[0]+29, y))
+                draw.tick(holder, not i, (size[0]+276, y+48))
             image, size = holder, holder.size
     ImageDraw.Draw(image).rounded_rectangle((2, 2, size[0]-3, size[1]-3), 14,
                                            outline=(120, 200, 165), width=4)
@@ -298,7 +333,17 @@ def render(folder, numbers):
         if step['id'] in plan['localJoints']:
             moving = range(len(prior), len(prior) + len(step['join']))
         draw._p.joints = partial(fitted, joints, moving=moving)
-        if step['id'] == 'sort-leads':
+        if step['id'] == 'touch':
+            # Mark the bore that the axle will cross after the tabs align.
+            # Its seated centre comes from the axle in the following step.
+            centre = parts[spec['alignWith']][2][:3, 3]
+            (sensor,), offset = groups[0]
+            hole = draw.socket_marks.Socket(len(prior), sensor[0], tuple(centre), None)
+            axis = np.array([1, 0, 0])
+            mouth = centre + offset + 10 * axis
+            picture = draw.step(dest, n, prior, [(*sensor, np.array(offset))], step['eye'],
+                                arrows=step['arrows'], rings=[(mouth, axis, hole)], **options)
+        elif step['id'] == 'sort-leads':
             # The loose EV3 from the preceding step still lies on the table.
             # Keep it separate from the chassis until the next drawing.
             chassis = draw.step(dest, n, prior, [], step['eye'], W=680, H=890,
@@ -325,9 +370,20 @@ def render(folder, numbers):
             try:
                 if step['id'] in plan['wideViews']:
                     draw.SMALL = 0
-                picture = draw.auto(dest, n, prior, groups, step['eye'],
+                clear = step['id'] in plan['clearOverviews']
+                picture = draw.auto(dest, n, prior, groups, step['eye'], overview=not clear,
                                     view=step['id'] not in plan['fixedViews'],
                                     hand=step.get('arrows', []), whole=step.get('whole', False), **options)
+                if clear:
+                    # Keep the entire pin in view, including the pale ends
+                    # beyond the arrows that the normal inset can overlap.
+                    items = [(*part, False) for part in prior]
+                    items.extend((p, c, g.shift(*v) @ m, True)
+                                 for group, v in groups for p, c, m in group)
+                    small = draw.straight(items, step['eye'], 400, 330)
+                    busy = np.any(np.asarray(picture) < 252, axis=2)
+                    if not draw.inset(picture, small, busy):
+                        raise ValueError(f'No room for overview at {n}')
             finally:
                 draw.SMALL = scale
         else:

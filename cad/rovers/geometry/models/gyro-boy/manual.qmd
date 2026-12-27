@@ -64,7 +64,7 @@ footer {font-size: .88rem; margin-top: 1rem; border-top: 1px solid #c9d0d4; padd
 ## Before you start
 
 Use one 45544 set with its rechargeable pack. Reserve four 25 cm, two 35 cm and one 50 cm cable. Start with the stand. Keep the EV3 off. From step 66 a helper holds the robot upright. Coloured lines show where the black cables go.
-Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0).
+Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Some steps are in a different order and the cables follow different paths.
 
 :::
 
@@ -73,7 +73,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ## Før du begynner
 
 Bruk ett sett 45544 med batteripakken. Legg av fire kabler på 25 cm, to på 35 cm og én på 50 cm. Begynn med stativet. Hold EV3 avslått. Fra trinn 66 holder en hjelper roboten oppreist. Fargede linjer viser hvor de svarte kablene skal gå.
-Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0).
+Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Noen trinn har fått ny rekkefølge, og kablene er lagt på en annen måte.
 
 :::
 
@@ -82,7 +82,7 @@ Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org 
 ## Перед началом
 
 Возьмите набор 45544 с аккумулятором. Отложите четыре кабеля по 25 см, два по 35 см и один на 50 см. Начните с подставки. Оставьте EV3 выключенным. Начиная с шага 66 помощник держит робота вертикально. Цветные линии показывают путь чёрных кабелей.
-Оригинальная модель LEGO. Иллюстрации заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0).
+Оригинальная модель LEGO. Иллюстрации заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Изменены порядок некоторых шагов и прокладка кабелей.
 
 :::
 
@@ -91,7 +91,7 @@ Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org 
 ## Vor dem Bau
 
 Verwende ein Set 45544 mit Akku. Lege vier Kabel mit 25 cm, zwei mit 35 cm und eins mit 50 cm bereit. Beginne mit dem Ständer. Lass den EV3 ausgeschaltet. Ab Schritt 66 hält dein Helfer den Roboter aufrecht. Farbige Linien zeigen den Verlauf der schwarzen Kabel.
-Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0).
+Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Die Reihenfolge einiger Schritte und die Kabelführung wurden geändert.
 
 :::
 
