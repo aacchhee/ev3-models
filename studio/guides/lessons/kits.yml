@@ -157,26 +157,624 @@ gyro-boy:
           text: ["Set Gyro Boy onto its stand. Keep it supported throughout the build check.", "Sett Gyro Boy på stativet. La den stå støttet under hele kontrollen.", "Поставьте Gyro Boy на подставку. Проверяйте сборку только с опорой.", "Stelle Gyro Boy auf den Ständer. Lass ihn während der ganzen Kontrolle abgestützt."]
 
 puppy:
-  credit: ["LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544", "LEGO Education · 45544"]
+  credit: ["Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0).", "Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0).", "Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0).", "Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0)."]
+  cover: puppy-cover
+  actionLines: true
   chapters:
-    - title: ["Neck and body", "Hals og kropp", "Шея и туловище", "Hals und Körper"]
+    - title: ["Bone", "Kjøttbein", "Косточка", "Knochen"]
       steps:
         - page: 3
-          text: ["Join the coloured ends to the white beam to make the treat. Put it aside.", "Fest de fargede endene til den hvite bjelken for å lage godbiten. Legg den til side.", "Сделайте угощение из белой балки с цветными концами. Отложите его.", "Stecke die bunten Enden an den weißen Balken für das Leckerli. Lege es beiseite."]
-        - page: 6
-          text: ["Build the gear train on its small bracket. Fit it to the medium motor and add the long neck supports.", "Bygg tannhjulene på den lille holderen. Fest den på den mellomstore motoren og sett på de lange halsstøttene.", "Соберите передачу на маленькой опоре. Закрепите на среднем моторе и добавьте длинные опоры шеи.", "Baue das Getriebe auf dem kleinen Halter. Stecke ihn an den mittleren Motor und ergänze die langen Halsstützen."]
-        - page: 39
-          text: ["Fit the two large motors on opposite sides of the frame. Keep the neck cable outside the joints.", "Fest de store motorene på hver sin side av rammen. Hold halskabelen unna leddene.", "Установите большие моторы по сторонам рамы. Уведите кабель шеи от шарниров.", "Befestige die großen Motoren beidseits des Rahmens. Halte das Halskabel von den Gelenken fern."]
-    - title: ["Paws and face", "Poter og ansikt", "Лапы и мордочка", "Pfoten und Gesicht"]
+          plate: puppy-bone-pins-a
+          hint: "added rings"
+          text: ["Push long blue pins into holes 2, 4, 13 and 15 of a white 15L beam until they are level on the back.", "Skyv lange blå pinner inn i hull 2, 4, 13 og 15 på en hvit 15L-bjelke til de er i flukt med baksiden.", "Вставьте длинные синие штифты в отверстия 2, 4, 13 и 15 белой балки 15L заподлицо с обратной стороной.", "Stecke lange blaue Stifte in die Löcher 2, 4, 13 und 15 eines weißen 15L-Balkens, bis sie hinten bündig sind."]
+        - page: 3
+          plate: puppy-bone-pins-b
+          hint: "added"
+          text: ["Turn the beam around.\nPush four more long blue pins into the free holes beside them, 1, 3, 12 and 14, counted from the same end.", "Snu bjelken.\nSkyv fire lange blå pinner til inn i de ledige hullene ved siden av, 1, 3, 12 og 14, talt fra samme ende.", "Переверните балку.\nВставьте ещё четыре длинных синих штифта в соседние свободные отверстия 1, 3, 12 и 14, считая с того же конца.", "Drehe den Balken um.\nStecke vier weitere lange blaue Stifte in die freien Löcher daneben, 1, 3, 12 und 14, vom selben Ende gezählt."]
+        - page: 3
+          plate: puppy-bone-ends-a
+          hint: "added"
+          text: ["Press two blue 3L beams onto the pins at one end and two yellow ones onto the pins at the other end.", "Trykk to blå 3L-bjelker inn på pinnene i den ene enden og to gule inn på pinnene i den andre enden.", "Наденьте на штифты с одного конца две синие балки 3L, а с другого — две жёлтые.", "Drücke auf die Stifte an einem Ende zwei blaue 3L-Balken und auf die am anderen Ende zwei gelbe."]
+        - page: 3
+          plate: puppy-bone-ends-b
+          hint: "added"
+          text: ["On the other side, press two green 3L beams beside the blue ones and two red ones beside the yellow ones.\nThe bone is ready. Put it aside.", "Trykk to grønne 3L-bjelker inn på den andre siden ved de blå og to røde ved de gule.\nBeinet er ferdig. Legg det til side.", "С другой стороны наденьте рядом с синими две зелёные балки 3L, а рядом с жёлтыми — две красные.\nКосточка готова. Отложите её.", "Drücke auf der anderen Seite zwei grüne 3L-Balken neben die blauen und zwei rote neben die gelben.\nDer Knochen ist fertig. Lege ihn beiseite."]
+    - title: ["Head drive", "Hodedrift", "Привод головы", "Kopfantrieb"]
       steps:
+        - page: 4
+          plate: puppy-neck-start
+          hint: "added"
+          text: ["Lay two thin triangle beams against each other.\nPush a 3L axle through a lower corner of both until it is level on the back.", "Legg to tynne trekantbjelker inntil hverandre.\nSkyv en 3L-aksel gjennom et nedre hjørne på begge til den er i flukt med baksiden.", "Сложите вместе две тонкие треугольные балки.\nВставьте ось 3L в нижний угол обеих заподлицо с обратной стороной.", "Lege zwei dünne Dreiecksbalken aneinander.\nSchiebe eine 3L-Achse durch eine untere Ecke beider Balken, bis sie hinten bündig ist."]
+        - page: 6
+          plate: puppy-neck-block
+          hint: "added"
+          text: ["Slide a 3 × 2 cross block onto the axle. Its row of three round holes is at the bottom.", "Skyv en 3 × 2 kryssblokk inn på akselen. Raden med tre runde hull er nederst.", "Наденьте на ось крестовой блок 3 × 2. Ряд из трёх круглых отверстий внизу.", "Schiebe einen 3 × 2 Kreuzblock auf die Achse. Die Reihe mit drei runden Löchern ist unten."]
+        - page: 7
+          plate: puppy-worm
+          hint: "added"
+          text: ["Slide a yellow half bush, a grey worm gear and another half bush onto a black 6L axle.\nLeave the axle free by one hole width at one end and by two at the other.", "Skyv en gul halvbøssing, et grått snekkehjul og en ny halvbøssing inn på en svart 6L-aksel.\nLa akselen stikke ut én hullbredde i den ene enden og to i den andre.", "Наденьте на чёрную ось 6L жёлтую полувтулку, серый червяк и ещё одну полувтулку.\nС одного конца оставьте свободным один модуль оси, с другого — два.", "Schiebe eine gelbe Halbbuchse, eine graue Schnecke und noch eine Halbbuchse auf eine schwarze 6L-Achse.\nLass an einem Ende eine Lochbreite der Achse frei, am anderen zwei."]
+        - page: 7
+          plate: puppy-worm-join
+          hint: "added"
+          text: ["Push the short end of the axle into the middle round hole of the cross block.", "Skyv den korte enden av akselen inn i det midterste runde hullet i kryssblokken.", "Вставьте короткий конец оси в среднее круглое отверстие крестового блока.", "Schiebe das kurze Ende der Achse in das mittlere runde Loch des Kreuzblocks."]
+        - page: 8
+          plate: puppy-neck-block-back
+          hint: "added"
+          text: ["Slide another 3 × 2 cross block onto the long end of the axle by its middle hole.", "Skyv en ny 3 × 2 kryssblokk inn på den lange enden av akselen, med det midterste hullet.", "Наденьте на длинный конец оси второй крестовой блок 3 × 2 средним отверстием.", "Schiebe einen zweiten 3 × 2 Kreuzblock mit dem mittleren Loch auf das lange Ende der Achse."]
+        - page: 8
+          plate: puppy-neck-axle-back
+          hint: "added secondView"
+          text: ["Push a 3L axle through the top of this block and both triangle beams until it is level on the back.", "Skyv en 3L-aksel gjennom toppen av denne blokken og begge trekantbjelkene til den er i flukt med baksiden.", "Вставьте ось 3L через верх этого блока и обе треугольные балки заподлицо с обратной стороной.", "Schiebe eine 3L-Achse durch das obere Loch dieses Blocks und beide Dreiecksbalken, bis sie hinten bündig ist."]
+        - page: 9
+          plate: puppy-gear-shaft
+          hint: "added"
+          text: ["Slide a black 12-tooth gear onto a 7L axle.\nLeave one hole width of the axle free behind it.", "Skyv et svart tannhjul med 12 tenner inn på en 7L-aksel.\nLa én hullbredde av akselen stikke ut bak det.", "Наденьте на ось 7L чёрную шестерню на 12 зубьев.\nОставьте за ней свободным один модуль оси.", "Schiebe ein schwarzes Zahnrad mit 12 Zähnen auf eine 7L-Achse.\nLass dahinter eine Lochbreite der Achse frei."]
+        - page: 9
+          plate: puppy-gear-shaft-join
+          hint: "added secondView"
+          text: ["Push the axle through the top hole of the triangle beams.\nSlide a grey 24-tooth gear onto it from the other side. It meshes with the worm gear.", "Skyv akselen gjennom det øverste hullet i trekantbjelkene.\nSkyv et grått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.", "Вставьте ось в верхнее отверстие треугольных балок.\nНаденьте на неё с другой стороны серую шестерню на 24 зуба. Она входит в зацепление с червяком.", "Schiebe die Achse durch das obere Loch der Dreiecksbalken.\nSchiebe von der anderen Seite ein graues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke."]
+        - page: 10
+          plate: puppy-neck-cheeks
+          hint: "added"
+          text: ["Slide two more thin triangle beams onto all three axles.\nSlide another black 12-tooth gear onto the long axle.", "Skyv to tynne trekantbjelker til inn på alle tre akslene.\nSkyv et svart tannhjul med 12 tenner til inn på den lange akselen.", "Наденьте на все три оси ещё две тонкие треугольные балки.\nНаденьте на длинную ось вторую чёрную шестерню на 12 зубьев.", "Schiebe zwei weitere dünne Dreiecksbalken auf alle drei Achsen.\nSchiebe ein zweites schwarzes Zahnrad mit 12 Zähnen auf die lange Achse."]
+        - page: 12
+          plate: puppy-neck-link
+          hint: "added"
+          text: ["Push a long blue pin into the middle hole of a dark grey 3L cross block.\nPress a yellow 3L beam and another cross block onto it. All cross holes are at the same end.", "Skyv en lang blå pinne inn i det midterste hullet i en mørkegrå 3L-kryssblokk.\nTrykk en gul 3L-bjelke og en ny kryssblokk inn på den. Alle krysshullene er i samme ende.", "Вставьте длинный синий штифт в среднее отверстие тёмно-серого крестового блока 3L.\nНаденьте на него жёлтую балку 3L и второй такой блок. Крестовые отверстия — с одного конца.", "Stecke einen langen blauen Stift in das mittlere Loch eines dunkelgrauen 3L-Kreuzblocks.\nDrücke einen gelben 3L-Balken und einen zweiten Kreuzblock darauf. Die Kreuzlöcher sind am selben Ende."]
+        - page: 12
+          plate: puppy-neck-link-pins
+          hint: "added"
+          text: ["Push a blue pin with its cross end into the bottom hole of each cross block.", "Skyv en blå pinne med kryssenden inn i det nederste hullet i hver kryssblokk.", "Вставьте в нижнее отверстие каждого крестового блока синий штифт крестовым концом.", "Stecke in das untere Loch jedes Kreuzblocks einen blauen Stift mit dem Kreuzende voran."]
+        - page: 12
+          plate: puppy-neck-link-join
+          hint: "added secondView"
+          text: ["Push both blue pins into the front of the neck, into the two outer holes of the cross block.", "Skyv begge de blå pinnene inn foran i halsen, i de to ytterste hullene i kryssblokken.", "Вставьте оба синих штифта спереди в шею, в два крайних отверстия крестового блока.", "Stecke beide blauen Stifte vorn in den Hals, in die zwei äußeren Löcher des Kreuzblocks."]
+        - page: 13
+          plate: puppy-neck-gear
+          hint: "added"
+          text: ["Slide a large black 36-tooth gear onto a black 10L axle.\nLeave a little more than two hole widths of the axle free behind it.", "Skyv et stort svart tannhjul med 36 tenner inn på en svart 10L-aksel.\nLa litt mer enn to hullbredder av akselen stikke ut bak det.", "Наденьте на чёрную ось 10L большую чёрную шестерню на 36 зубьев.\nОставьте за ней свободными чуть больше двух модулей оси.", "Schiebe ein großes schwarzes Zahnrad mit 36 Zähnen auf eine schwarze 10L-Achse.\nLass dahinter etwas mehr als zwei Lochbreiten der Achse frei."]
+        - page: 13
+          plate: puppy-neck-gear-join
+          hint: "added secondView"
+          text: ["Push the axle through the three top holes of the neck.\nSlide the second 36-tooth gear onto the other side. Both gears mesh with the small black gears.", "Skyv akselen gjennom de tre øverste hullene i halsen.\nSkyv det andre tannhjulet med 36 tenner inn på den andre siden. Begge griper inn i de små svarte tannhjulene.", "Вставьте ось в три верхних отверстия шеи.\nНаденьте с другой стороны вторую шестерню на 36 зубьев. Обе входят в зацепление с малыми чёрными.", "Schiebe die Achse durch die drei oberen Löcher des Halses.\nSchiebe von der anderen Seite das zweite Zahnrad mit 36 Zähnen auf. Beide greifen in die kleinen schwarzen."]
+        - page: 14
+          plate: puppy-neck-align
+          hint: ""
+          text: ["Turn the free end of the black worm axle until both large gears stand exactly as shown.\nThe cross in the middle of each gear is upright.", "Vri den frie enden av den svarte snekkeakselen til begge de store tannhjulene står akkurat som vist.\nKrysset midt i hvert tannhjul står rett opp.", "Вращайте свободный конец чёрной оси червяка, пока обе большие шестерни не встанут точно как на рисунке.\nКрест в середине каждой шестерни стоит прямо.", "Drehe das freie Ende der schwarzen Schneckenachse, bis beide großen Zahnräder genau wie gezeigt stehen.\nDas Kreuz in der Mitte jedes Zahnrads steht aufrecht."]
+        - page: 15
+          plate: puppy-motor-pins
+          hint: "added"
+          text: ["Push a black pin into each outer hole of the cross block at the back.", "Skyv en svart pinne inn i hvert av de ytterste hullene i kryssblokken bak.", "Вставьте по чёрному штифту в крайние отверстия заднего крестового блока.", "Stecke in jedes äußere Loch des hinteren Kreuzblocks einen schwarzen Stift."]
+        - page: 16
+          plate: puppy-motor-m
+          hint: "added"
+          text: ["Push the medium motor onto both pins and the worm axle.\nTurn nothing: the axle must slide into the cross hole of the motor.", "Skyv den mellomstore motoren inn på begge pinnene og snekkeakselen.\nIkke vri på noe: akselen skal gli inn i krysshullet i motoren.", "Наденьте средний мотор на оба штифта и ось червяка.\nНичего не вращайте: ось должна войти в крестовое отверстие мотора.", "Schiebe den mittleren Motor auf beide Stifte und die Schneckenachse.\nDrehe dabei nichts: Die Achse muss in das Kreuzloch des Motors gleiten."]
+        - page: 18
+          plate: puppy-touch
+          hint: "added"
+          text: ["Put the touch sensor on top of the motor. The red button points away from the gears.", "Sett trykksensoren oppå motoren. Den røde knappen peker bort fra tannhjulene.", "Поставьте датчик касания на мотор. Красная кнопка смотрит в сторону от шестерён.", "Setze den Berührungssensor auf den Motor. Der rote Knopf zeigt von den Zahnrädern weg."]
+        - page: 18
+          plate: puppy-touch-axle
+          hint: "added secondView"
+          text: ["Push a 5L axle through the motor and the sensor.\nSlide a bush onto each end.", "Skyv en 5L-aksel gjennom motoren og sensoren.\nSkyv en bøssing inn på hver ende.", "Вставьте ось 5L через мотор и датчик.\nНаденьте на каждый конец втулку.", "Schiebe eine 5L-Achse durch den Motor und den Sensor.\nSchiebe auf jedes Ende eine Buchse."]
+    - title: ["Back and tail", "Rygg og hale", "Спина и хвост", "Rücken und Schwanz"]
+      steps:
+        - page: 19
+          plate: puppy-rail-b
+          hint: "added"
+          text: ["Push a black pin into hole 1 of a grey 11L beam.\nPush black pins into holes 7 and 9 from the other side.", "Skyv en svart pinne inn i hull 1 på en grå 11L-bjelke.\nSkyv svarte pinner inn i hull 7 og 9 fra den andre siden.", "Вставьте чёрный штифт в отверстие 1 серой балки 11L.\nС другой стороны вставьте чёрные штифты в отверстия 7 и 9.", "Stecke einen schwarzen Stift in Loch 1 eines grauen 11L-Balkens.\nStecke von der anderen Seite schwarze Stifte in die Löcher 7 und 9."]
+        - page: 20
+          plate: puppy-rail-b-bent
+          hint: "added"
+          text: ["Press a white double bent beam onto the single pin, with the third hole of its straight end.\nThe bent end points down.", "Trykk en hvit dobbeltbøyd bjelke inn på den ene pinnen, med det tredje hullet fra den rette enden.\nDen bøyde enden peker ned.", "Наденьте на одиночный штифт белую дважды изогнутую балку третьим отверстием от прямого конца.\nИзогнутый конец смотрит вниз.", "Drücke einen weißen doppelt gebogenen Balken mit dem dritten Loch vom geraden Ende auf den einzelnen Stift.\nDas gebogene Ende zeigt nach unten."]
+        - page: 21
+          plate: puppy-rail-b-axle
+          hint: "added secondView"
+          text: ["Push a 9L axle through the end cross hole of the white beam and the grey beam.\nSlide a white tooth onto the short end. It points to the bent end.", "Skyv en 9L-aksel gjennom krysshullet i enden av den hvite bjelken og videre gjennom den grå.\nSkyv en hvit tann inn på den korte enden. Den peker mot den bøyde enden.", "Вставьте ось 9L через крайнее крестовое отверстие белой балки и через серую балку.\nНаденьте на короткий конец белый зубец. Он смотрит в сторону изгиба.", "Schiebe eine 9L-Achse durch das Kreuzloch am Ende des weißen Balkens und durch den grauen Balken.\nSchiebe einen weißen Zahn auf das kurze Ende. Er zeigt zum gebogenen Ende."]
+        - page: 21
+          plate: puppy-rail-b-short
+          hint: "added"
+          text: ["Push a long blue pin into the white beam, next to the black pin, until one hole width sticks out at the back.\nPress the second hole of a 5L beam onto the other end. The beam runs from the black pin to the bend.", "Skyv en lang blå pinne inn i den hvite bjelken, ved siden av den svarte pinnen, til den stikker ut én hullbredde på baksiden.\nTrykk det andre hullet i en 5L-bjelke inn på den andre enden. Bjelken går fra den svarte pinnen til bøyen.", "Вставьте длинный синий штифт в белую балку рядом с чёрным штифтом, чтобы сзади он выступал на один модуль.\nНаденьте на другой конец балку 5L вторым отверстием. Она идёт от чёрного штифта к изгибу.", "Stecke einen langen blauen Stift neben dem schwarzen in den weißen Balken, bis er hinten eine Lochbreite vorsteht.\nDrücke das zweite Loch eines 5L-Balkens auf das andere Ende. Er reicht vom schwarzen Stift zum Knick."]
+        - page: 23
+          plate: puppy-rubber-axles
+          hint: "added"
+          text: ["Push a 5L axle and a 7L axle through a black rubber connector. Both stick out equally on both sides.", "Skyv en 5L-aksel og en 7L-aksel gjennom en svart gummikobling. Begge stikker like langt ut på begge sider.", "Вставьте оси 5L и 7L в чёрную резиновую муфту. Обе выступают одинаково с обеих сторон.", "Schiebe eine 5L- und eine 7L-Achse durch einen schwarzen Gummiverbinder. Beide stehen auf beiden Seiten gleich weit vor."]
+        - page: 23
+          plate: puppy-rubber-join
+          hint: "added secondView"
+          text: ["Push both axles through the last two holes of the 5L beam and through the white beam. The 5L axle is at the end.\nSlide a white tooth onto the 7L axle. It points to the bent end.", "Skyv begge akslene gjennom de to siste hullene i 5L-bjelken og gjennom den hvite bjelken. 5L-akselen er ytterst.\nSkyv en hvit tann inn på 7L-akselen. Den peker mot den bøyde enden.", "Вставьте обе оси в два последних отверстия балки 5L и в белую балку. Ось 5L — с краю.\nНаденьте на ось 7L белый зубец. Он смотрит в сторону изгиба.", "Schiebe beide Achsen durch die letzten zwei Löcher des 5L-Balkens und durch den weißen Balken. Die 5L-Achse ist außen.\nSchiebe einen weißen Zahn auf die 7L-Achse. Er zeigt zum gebogenen Ende."]
+        - page: 24
+          plate: puppy-rail-b-join
+          hint: "added secondView"
+          text: ["Push the 9L axle through the motor and the touch sensor.\nPush the end hole and the fourth hole of the grey beam onto the two gear axles.", "Skyv 9L-akselen gjennom motoren og trykksensoren.\nSkyv endehullet og det fjerde hullet i den grå bjelken inn på de to tannhjulsakslene.", "Вставьте ось 9L через мотор и датчик касания.\nНаденьте серую балку крайним и четвёртым отверстиями на две оси с шестернями.", "Schiebe die 9L-Achse durch den Motor und den Berührungssensor.\nSchiebe das Endloch und das vierte Loch des grauen Balkens auf die zwei Zahnradachsen."]
+        - page: 25
+          plate: puppy-rocker
+          hint: "added"
+          text: ["Push a 5L axle and a 7L axle through the cross holes of a black 3L cross block. Both stick out equally on both sides.", "Skyv en 5L-aksel og en 7L-aksel gjennom krysshullene i en svart 3L-kryssblokk. Begge stikker like langt ut på begge sider.", "Вставьте оси 5L и 7L в крестовые отверстия чёрного крестового блока 3L. Обе выступают одинаково с обеих сторон.", "Schiebe eine 5L- und eine 7L-Achse durch die Kreuzlöcher eines schwarzen 3L-Kreuzblocks. Beide stehen auf beiden Seiten gleich weit vor."]
+        - page: 25
+          plate: puppy-rocker-join
+          hint: "added secondView"
+          text: ["Push the 7L axle between the blue pin and the rubber connector, through the 5L beam and the white beam. The 5L axle is on top, in front of the red button.\nSlide a bush onto the end.", "Skyv 7L-akselen inn mellom den blå pinnen og gummikoblingen, gjennom 5L-bjelken og den hvite bjelken. 5L-akselen er øverst, foran den røde knappen.\nSkyv en bøssing inn på enden.", "Вставьте ось 7L между синим штифтом и резиновой муфтой через балку 5L и белую балку. Ось 5L — сверху, перед красной кнопкой.\nНаденьте на конец втулку.", "Schiebe die 7L-Achse zwischen dem blauen Stift und dem Gummiverbinder durch den 5L-Balken und den weißen Balken. Die 5L-Achse ist oben, vor dem roten Knopf.\nSchiebe eine Buchse auf das Ende."]
+        - page: 26
+          plate: puppy-lead-c
+          hint: ""
+          text: ["Push one plug of the 35 cm cable into the medium motor until it clicks. All cables are black, colours only show the routes.\nLead it under the motor and out between the large gears. Leave the other end free.", "Skyv den ene pluggen på 35 cm-kabelen inn i den mellomstore motoren til den klikker. Alle kablene er svarte, fargene viser bare hvor de går.\nFør den under motoren og ut mellom de store tannhjulene. La den andre enden være fri.", "Вставьте один разъём кабеля 35 см в средний мотор до щелчка. Все кабели чёрные, цвета только показывают их путь.\nПроведите кабель под мотором и выведите между большими шестернями. Другой конец оставьте свободным.", "Stecke ein Ende des 35-cm-Kabels in den mittleren Motor, bis es klickt. Alle Kabel sind schwarz, die Farben zeigen nur die Wege.\nFühre es unter dem Motor und zwischen den großen Zahnrädern heraus. Lass das andere Ende frei."]
+        - page: 27
+          plate: puppy-tail-start
+          hint: "added"
+          text: ["Push a 3L axle into the end cross hole of a white 4 × 4 bent beam.\nPush a long blue pin into the third hole of the same arm. Both are level on the back.", "Skyv en 3L-aksel inn i krysshullet i enden av en hvit 4 × 4 bøyd bjelke.\nSkyv en lang blå pinne inn i det tredje hullet i samme arm. Begge er i flukt med baksiden.", "Вставьте ось 3L в крайнее крестовое отверстие белой изогнутой балки 4 × 4.\nВставьте длинный синий штифт в третье отверстие того же плеча. Оба — заподлицо с обратной стороной.", "Schiebe eine 3L-Achse in das Kreuzloch am Ende eines weißen 4 × 4 Winkelbalkens.\nStecke einen langen blauen Stift in das dritte Loch desselben Arms. Beide sind hinten bündig."]
+        - page: 28
+          plate: puppy-tail-socket
+          hint: "added"
+          text: ["Slide the grey ball socket onto the axle and the pin.", "Skyv den grå kuleholderen inn på akselen og pinnen.", "Наденьте серый держатель шара на ось и штифт.", "Schiebe den grauen Kugelhalter auf die Achse und den Stift."]
+        - page: 29
+          plate: puppy-tail-axles
+          hint: "added"
+          text: ["Push a 5L axle and a 7L axle through the cross holes of another black 3L cross block. Both stick out equally on both sides.", "Skyv en 5L-aksel og en 7L-aksel gjennom krysshullene i en ny svart 3L-kryssblokk. Begge stikker like langt ut på begge sider.", "Вставьте оси 5L и 7L в крестовые отверстия второго чёрного крестового блока 3L. Обе выступают одинаково с обеих сторон.", "Schiebe eine 5L- und eine 7L-Achse durch die Kreuzlöcher eines weiteren schwarzen 3L-Kreuzblocks. Beide stehen auf beiden Seiten gleich weit vor."]
+        - page: 29
+          plate: puppy-tail-axles-join
+          hint: "added"
+          text: ["Push the 7L axle into the end cross hole of the free arm. The 5L axle goes into the round hole that lines up with it.", "Skyv 7L-akselen inn i krysshullet i enden av den ledige armen. 5L-akselen går inn i det runde hullet rett overfor.", "Вставьте ось 7L в крайнее крестовое отверстие свободного плеча. Ось 5L входит в круглое отверстие напротив неё.", "Schiebe die 7L-Achse in das Kreuzloch am Ende des freien Arms. Die 5L-Achse kommt in das passende runde Loch gegenüber."]
+        - page: 30
+          plate: puppy-tail-close
+          hint: "added"
+          text: ["Press the second 4 × 4 bent beam onto the axles and the pin.", "Trykk den andre 4 × 4 bøyde bjelken inn på akslene og pinnen.", "Наденьте вторую изогнутую балку 4 × 4 на оси и штифт.", "Drücke den zweiten 4 × 4 Winkelbalken auf die Achsen und den Stift."]
+        - page: 30
+          plate: puppy-tail-ball
+          hint: "added"
+          text: ["Press the steel ball into the socket until it clicks. It must roll freely.", "Trykk stålkulen inn i holderen til den klikker. Den skal rulle fritt.", "Вставьте стальной шар в держатель до щелчка. Он должен свободно вращаться.", "Drücke die Stahlkugel in den Halter, bis sie einrastet. Sie muss sich frei drehen."]
+        - page: 31
+          plate: puppy-tail-join
+          hint: "added"
+          text: ["Push both axles of the tail into the bent end of the white beam.\nThe ball points away from the robot.", "Skyv begge akslene på halen inn i den bøyde enden av den hvite bjelken.\nKulen peker bort fra roboten.", "Вставьте обе оси хвоста в изогнутый конец белой балки.\nШар смотрит в сторону от робота.", "Schiebe beide Achsen des Schwanzes in das gebogene Ende des weißen Balkens.\nDie Kugel zeigt vom Roboter weg."]
+        - page: 32
+          plate: puppy-rail-a-bent
+          hint: "added"
+          text: ["Press a 5L beam onto the three axles beside the touch sensor.\nPress the second white double bent beam onto all the axles.", "Trykk en 5L-bjelke inn på de tre akslene ved trykksensoren.\nTrykk den andre hvite dobbeltbøyde bjelken inn på alle akslene.", "Наденьте балку 5L на три оси рядом с датчиком касания.\nНаденьте вторую белую дважды изогнутую балку на все оси.", "Drücke einen 5L-Balken auf die drei Achsen beim Berührungssensor.\nDrücke den zweiten weißen doppelt gebogenen Balken auf alle Achsen."]
+        - page: 34
+          plate: puppy-rail-a-pins
+          hint: "added"
+          text: ["Push a long blue pin through both beams and a black pin into the hole beside it.\nSlide a bush onto the axle next to the blue pin and a white tooth onto the axle behind it.", "Skyv en lang blå pinne gjennom begge bjelkene og en svart pinne inn i hullet ved siden av.\nSkyv en bøssing inn på akselen ved den blå pinnen og en hvit tann inn på akselen bak.", "Вставьте длинный синий штифт через обе балки и чёрный штифт в соседнее отверстие.\nНаденьте втулку на ось рядом с синим штифтом и белый зубец на следующую ось.", "Stecke einen langen blauen Stift durch beide Balken und einen schwarzen Stift in das Loch daneben.\nSchiebe eine Buchse auf die Achse neben dem blauen Stift und einen weißen Zahn auf die Achse dahinter."]
+        - page: 35
+          plate: puppy-rail-a
+          hint: "added"
+          text: ["Press hole 1 of an 11L beam onto the black pin and the other holes onto the axles.\nSlide a white tooth onto the end of the 9L axle. All four teeth point to the tail.", "Trykk hull 1 på en 11L-bjelke inn på den svarte pinnen og de andre hullene inn på akslene.\nSkyv en hvit tann inn på enden av 9L-akselen. Alle fire tennene peker mot halen.", "Наденьте балку 11L отверстием 1 на чёрный штифт, а другими отверстиями — на оси.\nНаденьте белый зубец на конец оси 9L. Все четыре зубца смотрят на хвост.", "Drücke einen 11L-Balken mit Loch 1 auf den schwarzen Stift und mit den anderen Löchern auf die Achsen.\nSchiebe einen weißen Zahn auf das Ende der 9L-Achse. Alle vier Zähne zeigen zum Schwanz."]
+        - page: 36
+          plate: puppy-rail-a-block
+          hint: "added"
+          text: ["Push black pins into holes 7 and 9 of the beam.\nPress a 3 × 2 cross block onto both. Its cross hole points down.", "Skyv svarte pinner inn i hull 7 og 9 på bjelken.\nTrykk en 3 × 2 kryssblokk inn på begge. Krysshullet peker ned.", "Вставьте чёрные штифты в отверстия 7 и 9 балки.\nНаденьте на оба крестовой блок 3 × 2. Его крестовое отверстие внизу.", "Stecke schwarze Stifte in die Löcher 7 und 9 des Balkens.\nDrücke einen 3 × 2 Kreuzblock auf beide. Sein Kreuzloch ist unten."]
+        - page: 37
+          plate: puppy-rail-b-block
+          hint: "added"
+          text: ["Press another 3 × 2 cross block onto the two black pins on the other side.", "Trykk en 3 × 2 kryssblokk til inn på de to svarte pinnene på den andre siden.", "Наденьте ещё один крестовой блок 3 × 2 на два чёрных штифта с другой стороны.", "Drücke einen weiteren 3 × 2 Kreuzblock auf die zwei schwarzen Stifte auf der anderen Seite."]
+    - title: ["Motors and floor", "Motorer og gulv", "Моторы и днище", "Motoren und Boden"]
+      steps:
+        - page: 38
+          plate: puppy-motor-b
+          hint: "added secondView"
+          text: ["Push a tan pin into the middle of the red hub of a large motor, cross end first.\nFrom the same side, push two long blue pins into the lower edge of the motor, as shown.", "Skyv en beige pinne med kryssenden først inn midt i det røde navet på en stor motor.\nSkyv to lange blå pinner inn i den nedre kanten av motoren fra samme side, som vist.", "Вставьте бежевый штифт крестовым концом в середину красной ступицы большого мотора.\nС той же стороны вставьте два длинных синих штифта в нижний край мотора, как на рисунке.", "Stecke einen beigen Stift mit dem Kreuzende voran in die Mitte der roten Nabe eines großen Motors.\nStecke von derselben Seite zwei lange blaue Stifte wie gezeigt in die untere Kante des Motors."]
+        - page: 39
+          plate: puppy-hang-b
+          hint: "added"
+          text: ["Push a 3L axle into the end cross hole of a dark grey 3L cross block. It sticks out equally on both sides.\nSlide a small grey cross block onto each end. The round holes point down.", "Skyv en 3L-aksel inn i krysshullet i enden av en mørkegrå 3L-kryssblokk. Den stikker like langt ut på begge sider.\nSkyv en liten grå kryssblokk inn på hver ende. De runde hullene peker ned.", "Вставьте ось 3L в крайнее крестовое отверстие тёмно-серого крестового блока 3L. Она выступает одинаково с обеих сторон.\nНаденьте на каждый конец малый серый крестовой блок. Круглые отверстия внизу.", "Schiebe eine 3L-Achse in das Kreuzloch am Ende eines dunkelgrauen 3L-Kreuzblocks. Sie steht auf beiden Seiten gleich weit vor.\nSchiebe auf jedes Ende einen kleinen grauen Kreuzblock. Die runden Löcher sind unten."]
+        - page: 39
+          plate: puppy-hang-b-join
+          hint: "added"
+          text: ["Hold this unit against the motor. Push a red pin with a stop through each small block into the motor.", "Hold denne enheten inntil motoren. Skyv en rød pinne med stopper gjennom hver lille blokk og inn i motoren.", "Приложите этот узел к мотору. Вставьте через каждый малый блок в мотор красный штифт с упором.", "Halte diese Einheit an den Motor. Stecke durch jeden kleinen Block einen roten Stift mit Anschlag in den Motor."]
+        - page: 40
+          plate: puppy-motor-b-join
+          hint: "added"
+          text: ["Press the top hole of the dark grey block onto the long blue pin on the left side of the robot.\nThe red hub is at the tail. Hold the motor until the next step.", "Trykk det øverste hullet i den mørkegrå blokken inn på den lange blå pinnen på venstre side av roboten.\nDet røde navet er ved halen. Hold motoren til neste trinn.", "Наденьте верхнее отверстие тёмно-серого блока на длинный синий штифт с левой стороны робота.\nКрасная ступица — у хвоста. Придерживайте мотор до следующего шага.", "Drücke das obere Loch des dunkelgrauen Blocks auf den langen blauen Stift an der linken Seite des Roboters.\nDie rote Nabe ist beim Schwanz. Halte den Motor bis zum nächsten Schritt."]
+        - page: 41
+          plate: puppy-seat-b
+          hint: "added secondView"
+          text: ["Slide a bush onto a dark tan 3L axle, up to its stud.\nPush the axle from the front through the cross block into the motor.", "Skyv en bøssing inn på en mørk beige 3L-aksel, helt til knotten.\nSkyv akselen forfra gjennom kryssblokken og inn i motoren.", "Наденьте втулку на тёмно-бежевую ось 3L до шипа.\nВставьте ось спереди через крестовой блок в мотор.", "Schiebe eine Buchse auf eine dunkelbeige 3L-Achse, bis zur Noppe.\nSchiebe die Achse von vorn durch den Kreuzblock in den Motor."]
+        - page: 43
+          plate: puppy-floor
+          hint: "added"
+          text: ["Push two long blue pins into a short side of a 5 × 7 frame, beside the middle hole. Stop when they are level on one side.\nPress a second frame onto them.", "Skyv to lange blå pinner inn i en kortside på en 5 × 7-ramme, ved siden av det midterste hullet. Stopp når de er i flukt på den ene siden.\nTrykk en ny ramme inn på dem.", "Вставьте два длинных синих штифта в короткую сторону рамки 5 × 7 рядом со средним отверстием. Остановитесь, когда с одной стороны они будут заподлицо.\nНаденьте на них вторую рамку.", "Stecke zwei lange blaue Stifte neben dem mittleren Loch in eine kurze Seite eines 5 × 7 Rahmens. Höre auf, wenn sie auf einer Seite bündig sind.\nDrücke einen zweiten Rahmen darauf."]
+        - page: 44
+          plate: puppy-floor-red
+          hint: "added"
+          text: ["Press a red 3L beam onto the free ends of the pins, inside one frame.", "Trykk en rød 3L-bjelke inn på de frie endene av pinnene, inne i den ene rammen.", "Наденьте красную балку 3L на свободные концы штифтов внутри одной рамки.", "Drücke einen roten 3L-Balken auf die freien Enden der Stifte, innerhalb eines Rahmens."]
+        - page: 45
+          plate: puppy-stops
+          hint: "added"
+          text: ["Slide three black rubber connectors onto a 3L axle, side by side.\nThe free holes lie in one line.", "Skyv tre svarte gummikoblinger inn på en 3L-aksel, side om side.\nDe ledige hullene ligger på linje.", "Наденьте на ось 3L три чёрные резиновые муфты вплотную.\nСвободные отверстия лежат на одной линии.", "Schiebe drei schwarze Gummiverbinder nebeneinander auf eine 3L-Achse.\nDie freien Löcher liegen in einer Linie."]
+        - page: 45
+          plate: puppy-stops-join
+          hint: "added"
+          text: ["Lower them into the frame with the red beam, at its far end.\nThe free holes line up with the second holes of the long sides.", "Senk dem ned i rammen med den røde bjelken, i den ytterste enden.\nDe ledige hullene står på linje med det andre hullet i langsidene.", "Опустите их в рамку с красной балкой, у её дальнего конца.\nСвободные отверстия совпадают со вторыми отверстиями длинных сторон.", "Senke sie in den Rahmen mit dem roten Balken, an dessen äußerem Ende.\nDie freien Löcher liegen in einer Linie mit dem zweiten Loch der Längsseiten."]
+        - page: 45
+          plate: puppy-stops-lock
+          hint: "added secondView"
+          text: ["Push a 7L axle through the frame and all three rubber connectors. It sticks out equally on both sides.", "Skyv en 7L-aksel gjennom rammen og alle tre gummikoblingene. Den stikker like langt ut på begge sider.", "Вставьте ось 7L через рамку и все три резиновые муфты. Она выступает одинаково с обеих сторон.", "Schiebe eine 7L-Achse durch den Rahmen und alle drei Gummiverbinder. Sie steht auf beiden Seiten gleich weit vor."]
+        - page: 46
+          plate: puppy-floor-join
+          hint: "added secondView"
+          text: ["Press the floor onto the three pins of the left motor. The rubber connectors are at the tail and stick out below.", "Trykk gulvet inn på de tre pinnene på venstre motor. Gummikoblingene er ved halen og stikker ut under.", "Наденьте днище на три штифта левого мотора. Резиновые муфты — у хвоста и выступают вниз.", "Drücke den Boden auf die drei Stifte des linken Motors. Die Gummiverbinder sind beim Schwanz und stehen unten vor."]
+        - page: 47
+          plate: puppy-floor-blocks
+          hint: "added"
+          text: ["Press a black 3L cross block onto the two axle ends on each side.\nThey join the tail and the floor.", "Trykk en svart 3L-kryssblokk inn på de to akselendene på hver side.\nDe holder sammen halen og gulvet.", "С каждой стороны наденьте на два конца осей чёрный крестовой блок 3L.\nБлоки соединяют хвост и днище.", "Drücke auf jeder Seite einen schwarzen 3L-Kreuzblock auf die zwei Achsenden.\nSie verbinden Schwanz und Boden."]
+        - page: 48
+          plate: puppy-motor-a
+          hint: "added secondView"
+          text: ["Prepare the right motor as a mirror image of the left one.\nPush a tan pin into the middle of the red hub, cross end first.\nFrom the same side, push two long blue pins into the lower edge of the motor.", "Gjør klar høyre motor speilvendt av den venstre.\nSkyv en beige pinne med kryssenden først inn midt i det røde navet.\nSkyv to lange blå pinner inn i den nedre kanten av motoren fra samme side.", "Подготовьте правый мотор зеркально левому.\nВставьте бежевый штифт крестовым концом в середину красной ступицы.\nС той же стороны вставьте два длинных синих штифта в нижний край мотора.", "Bereite den rechten Motor spiegelverkehrt zum linken vor.\nStecke einen beigen Stift mit dem Kreuzende voran in die Mitte der roten Nabe.\nStecke von derselben Seite zwei lange blaue Stifte in die untere Kante des Motors."]
+        - page: 49
+          plate: puppy-hang-a
+          hint: "added"
+          text: ["Push a 3L axle into the end cross hole of a dark grey 3L cross block. It sticks out equally on both sides.\nSlide a small grey cross block onto each end. The round holes point down.", "Skyv en 3L-aksel inn i krysshullet i enden av en mørkegrå 3L-kryssblokk. Den stikker like langt ut på begge sider.\nSkyv en liten grå kryssblokk inn på hver ende. De runde hullene peker ned.", "Вставьте ось 3L в крайнее крестовое отверстие тёмно-серого крестового блока 3L. Она выступает одинаково с обеих сторон.\nНаденьте на каждый конец малый серый крестовой блок. Круглые отверстия внизу.", "Schiebe eine 3L-Achse in das Kreuzloch am Ende eines dunkelgrauen 3L-Kreuzblocks. Sie steht auf beiden Seiten gleich weit vor.\nSchiebe auf jedes Ende einen kleinen grauen Kreuzblock. Die runden Löcher sind unten."]
+        - page: 49
+          plate: puppy-hang-a-join
+          hint: "added"
+          text: ["Hold this unit against the motor. Push a red pin with a stop through each small block into the motor.", "Hold denne enheten inntil motoren. Skyv en rød pinne med stopper gjennom hver lille blokk og inn i motoren.", "Приложите этот узел к мотору. Вставьте через каждый малый блок в мотор красный штифт с упором.", "Halte diese Einheit an den Motor. Stecke durch jeden kleinen Block einen roten Stift mit Anschlag in den Motor."]
+        - page: 50
+          plate: puppy-motor-a-join
+          hint: "added secondView"
+          text: ["Press the right motor onto the long blue pin of the robot.\nAt the same time, push its three pins into the floor.", "Trykk høyre motor inn på den lange blå pinnen på roboten.\nSkyv samtidig de tre pinnene på motoren inn i gulvet.", "Наденьте правый мотор на длинный синий штифт робота.\nОдновременно вставьте три его штифта в днище.", "Drücke den rechten Motor auf den langen blauen Stift des Roboters.\nStecke gleichzeitig seine drei Stifte in den Boden."]
+        - page: 51
+          plate: puppy-seat-a
+          hint: "added secondView"
+          text: ["Slide a bush onto another dark tan 3L axle, up to its stud.\nPush it from the front through the right cross block into the motor.", "Skyv en bøssing inn på en ny mørk beige 3L-aksel, helt til knotten.\nSkyv den forfra gjennom høyre kryssblokk og inn i motoren.", "Наденьте втулку на вторую тёмно-бежевую ось 3L до шипа.\nВставьте её спереди через правый крестовой блок в мотор.", "Schiebe eine Buchse auf eine zweite dunkelbeige 3L-Achse, bis zur Noppe.\nSchiebe sie von vorn durch den rechten Kreuzblock in den Motor."]
+    - title: ["Back", "Ryggen", "Спина", "Rücken"]
+      steps:
+        - page: 52
+          plate: puppy-links
+          hint: "added"
+          text: ["Slide a black 2L beam with its cross hole onto each end of the top axle.\nPush a black pin into the other hole of each. The pins stick out on the outside.", "Skyv en svart 2L-bjelke med krysshullet inn på hver ende av den øverste akselen.\nSkyv en svart pinne inn i det andre hullet i hver. Pinnene stikker ut på utsiden.", "Наденьте на каждый конец верхней оси чёрную балку 2L крестовым отверстием.\nВставьте в другое отверстие каждой чёрный штифт. Штифты выступают наружу.", "Schiebe auf jedes Ende der oberen Achse einen schwarzen 2L-Balken mit dem Kreuzloch.\nStecke in das andere Loch jedes Balkens einen schwarzen Stift. Die Stifte stehen außen vor."]
+        - page: 54
+          plate: puppy-paddle-b
+          hint: "added secondView"
+          text: ["Push two tan pins into the back of a small black panel, round end first.\nPush a straight black connector onto each pin.", "Skyv to beige pinner inn bak i et lite svart panel med den runde enden først.\nSkyv en rett svart kobling inn på hver pinne.", "Вставьте сзади в малую чёрную панель два бежевых штифта круглым концом.\nНаденьте на каждый штифт прямой чёрный соединитель.", "Stecke zwei beige Stifte mit dem runden Ende voran hinten in ein kleines schwarzes Paneel.\nSchiebe auf jeden Stift einen geraden schwarzen Verbinder."]
+        - page: 57
+          plate: puppy-paddle-b-end
+          hint: "added"
+          text: ["Push a grey pin into the hole of a black angle connector.\nPress the round hole of a black 2L beam onto the pin.", "Skyv en grå pinne inn i hullet i en svart vinkelkobling.\nTrykk det runde hullet i en svart 2L-bjelke inn på pinnen.", "Вставьте серый штифт в отверстие чёрного углового соединителя.\nНаденьте на него чёрную балку 2L круглым отверстием.", "Stecke einen grauen Stift in das Loch eines schwarzen Winkelverbinders.\nDrücke einen schwarzen 2L-Balken mit dem runden Loch darauf."]
+        - page: 57
+          plate: puppy-paddle-b-end-pin
+          hint: "added"
+          text: ["Push a blue pin with its cross end into the other hole of the 2L beam.\nPress a short black connector onto the pin.", "Skyv en blå pinne med kryssenden inn i det andre hullet i 2L-bjelken.\nTrykk en kort svart kobling inn på pinnen.", "Вставьте синий штифт крестовым концом в другое отверстие балки 2L.\nНаденьте на него короткий чёрный соединитель.", "Stecke einen blauen Stift mit dem Kreuzende in das andere Loch des 2L-Balkens.\nDrücke einen kurzen schwarzen Verbinder auf den Stift."]
+        - page: 56
+          plate: puppy-paddle-b-end-join
+          hint: "added secondView"
+          text: ["Push a red 2L axle into each straight connector.\nPress the end piece onto both axles.", "Skyv en rød 2L-aksel inn i hver rette kobling.\nTrykk endestykket inn på begge akslene.", "Вставьте в каждый прямой соединитель красную ось 2L.\nНаденьте на обе оси концевую часть.", "Schiebe in jeden geraden Verbinder eine rote 2L-Achse.\nDrücke das Endstück auf beide Achsen."]
+        - page: 58
+          plate: puppy-paddle-b-join
+          hint: "added"
+          text: ["Press the panel onto the axle end and the black pin on the left side of the back.\nThe open end points to the head.", "Trykk panelet inn på akselenden og den svarte pinnen på venstre side av ryggen.\nDen åpne enden peker mot hodet.", "Наденьте панель на конец оси и чёрный штифт с левой стороны спины.\nОткрытый конец смотрит на голову.", "Drücke das Paneel auf das Achsende und den schwarzen Stift an der linken Seite des Rückens.\nDas offene Ende zeigt zum Kopf."]
+        - page: 59
+          plate: puppy-paddle-a
+          hint: "added secondView"
+          text: ["Build the right side as a mirror image, with the other panel.\nPush two tan pins into the back of a small black panel, round end first.\nPush a straight black connector onto each pin.", "Bygg høyre side speilvendt, med det andre panelet.\nSkyv to beige pinner inn bak i et lite svart panel med den runde enden først.\nSkyv en rett svart kobling inn på hver pinne.", "Соберите правую сторону зеркально, с другой панелью.\nВставьте сзади в малую чёрную панель два бежевых штифта круглым концом.\nНаденьте на каждый штифт прямой чёрный соединитель.", "Baue die rechte Seite spiegelverkehrt, mit dem anderen Paneel.\nStecke zwei beige Stifte mit dem runden Ende voran hinten in ein kleines schwarzes Paneel.\nSchiebe auf jeden Stift einen geraden schwarzen Verbinder."]
+        - page: 62
+          plate: puppy-paddle-a-end
+          hint: "added"
+          text: ["Push a grey pin into the hole of a black angle connector.\nPress the round hole of a black 2L beam onto the pin.", "Skyv en grå pinne inn i hullet i en svart vinkelkobling.\nTrykk det runde hullet i en svart 2L-bjelke inn på pinnen.", "Вставьте серый штифт в отверстие чёрного углового соединителя.\nНаденьте на него чёрную балку 2L круглым отверстием.", "Stecke einen grauen Stift in das Loch eines schwarzen Winkelverbinders.\nDrücke einen schwarzen 2L-Balken mit dem runden Loch darauf."]
+        - page: 62
+          plate: puppy-paddle-a-end-pin
+          hint: "added"
+          text: ["Push a blue pin with its cross end into the other hole of the 2L beam.\nPress a short black connector onto the pin.", "Skyv en blå pinne med kryssenden inn i det andre hullet i 2L-bjelken.\nTrykk en kort svart kobling inn på pinnen.", "Вставьте синий штифт крестовым концом в другое отверстие балки 2L.\nНаденьте на него короткий чёрный соединитель.", "Stecke einen blauen Stift mit dem Kreuzende in das andere Loch des 2L-Balkens.\nDrücke einen kurzen schwarzen Verbinder auf den Stift."]
+        - page: 61
+          plate: puppy-paddle-a-end-join
+          hint: "added secondView"
+          text: ["Push a red 2L axle into each straight connector.\nPress the end piece onto both axles.", "Skyv en rød 2L-aksel inn i hver rette kobling.\nTrykk endestykket inn på begge akslene.", "Вставьте в каждый прямой соединитель красную ось 2L.\nНаденьте на обе оси концевую часть.", "Schiebe in jeden geraden Verbinder eine rote 2L-Achse.\nDrücke das Endstück auf beide Achsen."]
+        - page: 63
+          plate: puppy-paddle-a-join
+          hint: "added"
+          text: ["Press this panel onto the axle end and the black pin on the right side.\nPress the back lightly: the red button of the touch sensor must go in and out.", "Trykk dette panelet inn på akselenden og den svarte pinnen på høyre side.\nTrykk lett på ryggen: den røde knappen på trykksensoren skal gå inn og ut.", "Наденьте эту панель на конец оси и чёрный штифт с правой стороны.\nСлегка нажмите на спину: красная кнопка датчика должна нажиматься и отпускаться.", "Drücke dieses Paneel auf das Achsende und den schwarzen Stift an der rechten Seite.\nDrücke leicht auf den Rücken: Der rote Knopf des Sensors muss hinein- und herausgehen."]
+    - title: ["Front legs", "Forbein", "Передние ноги", "Vorderbeine"]
+      steps:
+        - page: 64
+          plate: puppy-fore-a
+          hint: "added"
+          text: ["Take a grey 3 × 7 bent beam. Count the holes from the end of the long arm.\nPush black pins into holes 2 and 4 from one side and into holes 5 and 7 from the other.", "Ta en grå 3 × 7 bøyd bjelke. Tell hullene fra enden av den lange armen.\nSkyv svarte pinner inn i hull 2 og 4 fra den ene siden og i hull 5 og 7 fra den andre.", "Возьмите серую изогнутую балку 3 × 7. Отверстия считайте от конца длинного плеча.\nВставьте чёрные штифты в отверстия 2 и 4 с одной стороны, в 5 и 7 — с другой.", "Nimm einen grauen 3 × 7 Winkelbalken. Zähle die Löcher vom Ende des langen Arms.\nStecke schwarze Stifte von einer Seite in die Löcher 2 und 4 und von der anderen in 5 und 7."]
+        - page: 65
+          plate: puppy-fore-a-long
+          hint: "added"
+          text: ["Push black pins into holes 1, 6 and 9 of a 9L beam.\nPress a 7L beam onto the pins in holes 1 and 6. Its first hole stays free at the top.", "Skyv svarte pinner inn i hull 1, 6 og 9 på en 9L-bjelke.\nTrykk en 7L-bjelke inn på pinnene i hull 1 og 6. Det første hullet i den er fritt øverst.", "Вставьте чёрные штифты в отверстия 1, 6 и 9 балки 9L.\nНаденьте балку 7L на штифты в отверстиях 1 и 6. Её первое отверстие вверху остаётся свободным.", "Stecke schwarze Stifte in die Löcher 1, 6 und 9 eines 9L-Balkens.\nDrücke einen 7L-Balken auf die Stifte in den Löchern 1 und 6. Sein erstes Loch bleibt oben frei."]
+        - page: 65
+          plate: puppy-fore-a-long-join
+          hint: "added"
+          text: ["Press the free hole of the 7L beam onto the pin in hole 5 of the bent beam.", "Trykk det ledige hullet i 7L-bjelken inn på pinnen i hull 5 på den bøyde bjelken.", "Наденьте балку 7L свободным отверстием на штифт в отверстии 5 изогнутой балки.", "Drücke das freie Loch des 7L-Balkens auf den Stift in Loch 5 des Winkelbalkens."]
         - page: 66
-          text: ["Build two long legs with round feet. Attach one on each side before starting the shorter legs.", "Bygg to lange bein med runde føtter. Fest ett på hver side før du bygger de korte beina.", "Соберите две длинные ноги с круглыми лапками. Закрепите по одной с каждой стороны, затем начните короткие ноги.", "Baue zwei lange Beine mit runden Füßen. Stecke je eines an jede Seite und beginne dann mit den kurzen Beinen."]
+          plate: puppy-fore-a-elbow
+          hint: "added"
+          text: ["Push a blue pin with its cross end into the long end of another 3 × 7 bent beam, from the inside.\nPress this beam onto the free black pin.\nLock both short ends with a red 2L axle.", "Skyv en blå pinne med kryssenden inn i den lange enden av en ny 3 × 7 bøyd bjelke, fra innsiden.\nTrykk denne bjelken inn på den ledige svarte pinnen.\nLås begge de korte endene med en rød 2L-aksel.", "Вставьте с внутренней стороны синий штифт крестовым концом в длинный конец второй изогнутой балки 3 × 7.\nНаденьте эту балку на свободный чёрный штифт.\nСкрепите оба коротких конца красной осью 2L.", "Stecke von innen einen blauen Stift mit dem Kreuzende in das lange Ende eines weiteren 3 × 7 Winkelbalkens.\nDrücke diesen Balken auf den freien schwarzen Stift.\nSichere beide kurzen Enden mit einer roten 2L-Achse."]
+        - page: 67
+          plate: puppy-fore-a-back
+          hint: "added"
+          text: ["Push a black pin into hole 2 of another 9L beam. Push a black pin into hole 7 from the other side.\nPush a long blue pin through hole 9. It sticks out equally on both sides.", "Skyv en svart pinne inn i hull 2 på en ny 9L-bjelke. Skyv en svart pinne inn i hull 7 fra den andre siden.\nSkyv en lang blå pinne gjennom hull 9. Den stikker like langt ut på begge sider.", "Вставьте чёрный штифт в отверстие 2 второй балки 9L. С другой стороны вставьте чёрный штифт в отверстие 7.\nВставьте длинный синий штифт в отверстие 9. Он выступает одинаково с обеих сторон.", "Stecke einen schwarzen Stift in Loch 2 eines weiteren 9L-Balkens. Stecke von der anderen Seite einen in Loch 7.\nSchiebe einen langen blauen Stift durch Loch 9. Er steht auf beiden Seiten gleich weit vor."]
+        - page: 67
+          plate: puppy-fore-a-back-join
+          hint: "added"
+          text: ["Press this beam onto the leg: its black pin in hole 2 and the blue pin of the leg in hole 6.\nPress a black 3L beam onto the two pins at the foot.", "Trykk denne bjelken inn på beinet, med den svarte pinnen i hull 2 og den blå pinnen på beinet i hull 6.\nTrykk en svart 3L-bjelke inn på de to pinnene ved foten.", "Наденьте эту балку на ногу: её чёрный штифт — в отверстии 2, синий штифт ноги — в отверстии 6.\nНаденьте чёрную балку 3L на два штифта у стопы.", "Drücke diesen Balken an das Bein: sein schwarzer Stift in Loch 2, der blaue Stift des Beins in Loch 6.\nDrücke am Fuß einen schwarzen 3L-Balken auf die zwei Stifte."]
+        - page: 69
+          plate: puppy-fore-a-wheel
+          hint: "added"
+          text: ["Press a black tyre onto a grey wheel.\nPush a blue pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en blå pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину синий штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen blauen Stift mit dem Kreuzende in die Mitte."]
+        - page: 69
+          plate: puppy-fore-a-wheel-join
+          hint: "added secondView"
+          text: ["Push the wheel onto the inside of the leg.\nThe blue pin goes into the hole between the two pins of the leg. These fit into two holes of the wheel.", "Skyv hjulet inn på innsiden av beinet.\nDen blå pinnen går i hullet mellom de to pinnene på beinet. De passer i to hull i hjulet.", "Наденьте колесо с внутренней стороны ноги.\nСиний штифт входит в отверстие между двумя штифтами ноги. А они входят в два отверстия колеса.", "Drücke das Rad innen an das Bein.\nDer blaue Stift kommt in das Loch zwischen den zwei Stiften des Beins. Diese passen in zwei Löcher des Rads."]
+        - page: 70
+          plate: puppy-fore-a-join
+          hint: "added secondView"
+          text: ["Push the two free black pins into the lower edge of the right motor.\nThe wheel is on the inside, the foot points down.", "Skyv de to ledige svarte pinnene inn i den nedre kanten av høyre motor.\nHjulet er på innsiden, foten peker ned.", "Вставьте два свободных чёрных штифта в нижний край правого мотора.\nКолесо — с внутренней стороны, стопа внизу.", "Stecke die zwei freien schwarzen Stifte in die untere Kante des rechten Motors.\nDas Rad ist innen, der Fuß zeigt nach unten."]
+        - page: 71
+          plate: puppy-cross
+          hint: "added"
+          text: ["Press a grey corner connector with four pins onto each end of an 11L beam from below, into holes 1 and 3.", "Trykk en grå hjørnekobling med fire pinner inn på hver ende av en 11L-bjelke nedenfra, i hull 1 og 3.", "Вставьте снизу в отверстия 1 и 3 с каждого конца балки 11L серый угловой соединитель с четырьмя штифтами.", "Stecke von unten in die Löcher 1 und 3 an jedem Ende eines 11L-Balkens einen grauen Eckverbinder mit vier Stiften."]
+        - page: 71
+          plate: puppy-cross-join
+          hint: "added"
+          text: ["Push the two free pins of one corner connector into the right front leg from the inside.\nThey go into holes 1 and 3 of the front beam, counted from the top.", "Skyv de to ledige pinnene på den ene hjørnekoblingen inn i høyre forbein fra innsiden.\nDe går i hull 1 og 3 på den fremste bjelken, talt ovenfra.", "Вставьте два свободных штифта одного углового соединителя изнутри в правую переднюю ногу.\nОни входят в отверстия 1 и 3 передней балки, считая сверху.", "Stecke die zwei freien Stifte eines Eckverbinders von innen in das rechte Vorderbein.\nSie kommen in die Löcher 1 und 3 des vorderen Balkens, von oben gezählt."]
+        - page: 72
+          plate: puppy-fore-b
+          hint: "added"
+          text: ["Build the left front leg as a mirror image.\nTake a grey 3 × 7 bent beam. Count from the end of the long arm.\nPush black pins into holes 2 and 4 from one side and into 5 and 7 from the other.", "Bygg venstre forbein speilvendt.\nTa en grå 3 × 7 bøyd bjelke. Tell hullene fra enden av den lange armen.\nSkyv svarte pinner inn i hull 2 og 4 fra den ene siden og i hull 5 og 7 fra den andre.", "Соберите левую переднюю ногу зеркально.\nВозьмите серую изогнутую балку 3 × 7. Отверстия считайте от конца длинного плеча.\nВставьте чёрные штифты в отверстия 2 и 4 с одной стороны, в 5 и 7 — с другой.", "Baue das linke Vorderbein spiegelverkehrt.\nNimm einen grauen 3 × 7 Winkelbalken. Zähle die Löcher vom Ende des langen Arms.\nStecke schwarze Stifte von einer Seite in die Löcher 2 und 4 und von der anderen in 5 und 7."]
+        - page: 73
+          plate: puppy-fore-b-long
+          hint: "added"
+          text: ["Push black pins into holes 1, 6 and 9 of a 9L beam.\nPress a 7L beam onto the pins in holes 1 and 6. Its first hole stays free at the top.", "Skyv svarte pinner inn i hull 1, 6 og 9 på en 9L-bjelke.\nTrykk en 7L-bjelke inn på pinnene i hull 1 og 6. Det første hullet i den er fritt øverst.", "Вставьте чёрные штифты в отверстия 1, 6 и 9 балки 9L.\nНаденьте балку 7L на штифты в отверстиях 1 и 6. Её первое отверстие вверху остаётся свободным.", "Stecke schwarze Stifte in die Löcher 1, 6 und 9 eines 9L-Balkens.\nDrücke einen 7L-Balken auf die Stifte in den Löchern 1 und 6. Sein erstes Loch bleibt oben frei."]
+        - page: 73
+          plate: puppy-fore-b-long-join
+          hint: "added"
+          text: ["Press the free hole of the 7L beam onto the pin in hole 5 of the bent beam.", "Trykk det ledige hullet i 7L-bjelken inn på pinnen i hull 5 på den bøyde bjelken.", "Наденьте балку 7L свободным отверстием на штифт в отверстии 5 изогнутой балки.", "Drücke das freie Loch des 7L-Balkens auf den Stift in Loch 5 des Winkelbalkens."]
+        - page: 74
+          plate: puppy-fore-b-elbow
+          hint: "added"
+          text: ["Push a blue pin with its cross end into the long end of another 3 × 7 bent beam, from the inside.\nPress this beam onto the free black pin.\nLock both short ends with a red 2L axle.", "Skyv en blå pinne med kryssenden inn i den lange enden av en ny 3 × 7 bøyd bjelke, fra innsiden.\nTrykk denne bjelken inn på den ledige svarte pinnen.\nLås begge de korte endene med en rød 2L-aksel.", "Вставьте с внутренней стороны синий штифт крестовым концом в длинный конец второй изогнутой балки 3 × 7.\nНаденьте эту балку на свободный чёрный штифт.\nСкрепите оба коротких конца красной осью 2L.", "Stecke von innen einen blauen Stift mit dem Kreuzende in das lange Ende eines weiteren 3 × 7 Winkelbalkens.\nDrücke diesen Balken auf den freien schwarzen Stift.\nSichere beide kurzen Enden mit einer roten 2L-Achse."]
+        - page: 75
+          plate: puppy-fore-b-back
+          hint: "added"
+          text: ["Push a black pin into hole 2 of another 9L beam. Push a black pin into hole 7 from the other side.\nPush a long blue pin through hole 9. It sticks out equally on both sides.", "Skyv en svart pinne inn i hull 2 på en ny 9L-bjelke. Skyv en svart pinne inn i hull 7 fra den andre siden.\nSkyv en lang blå pinne gjennom hull 9. Den stikker like langt ut på begge sider.", "Вставьте чёрный штифт в отверстие 2 второй балки 9L. С другой стороны вставьте чёрный штифт в отверстие 7.\nВставьте длинный синий штифт в отверстие 9. Он выступает одинаково с обеих сторон.", "Stecke einen schwarzen Stift in Loch 2 eines weiteren 9L-Balkens. Stecke von der anderen Seite einen in Loch 7.\nSchiebe einen langen blauen Stift durch Loch 9. Er steht auf beiden Seiten gleich weit vor."]
+        - page: 75
+          plate: puppy-fore-b-back-join
+          hint: "added"
+          text: ["Press this beam onto the leg: its black pin in hole 2 and the blue pin of the leg in hole 6.\nPress a black 3L beam onto the two pins at the foot.", "Trykk denne bjelken inn på beinet, med den svarte pinnen i hull 2 og den blå pinnen på beinet i hull 6.\nTrykk en svart 3L-bjelke inn på de to pinnene ved foten.", "Наденьте эту балку на ногу: её чёрный штифт — в отверстии 2, синий штифт ноги — в отверстии 6.\nНаденьте чёрную балку 3L на два штифта у стопы.", "Drücke diesen Balken an das Bein: sein schwarzer Stift in Loch 2, der blaue Stift des Beins in Loch 6.\nDrücke am Fuß einen schwarzen 3L-Balken auf die zwei Stifte."]
+        - page: 77
+          plate: puppy-fore-b-wheel
+          hint: "added"
+          text: ["Press a black tyre onto a grey wheel.\nPush a blue pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en blå pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину синий штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen blauen Stift mit dem Kreuzende in die Mitte."]
+        - page: 77
+          plate: puppy-fore-b-wheel-join
+          hint: "added secondView"
+          text: ["Push the wheel onto the inside of the leg.\nThe blue pin goes into the hole between the two pins of the leg. These fit into two holes of the wheel.", "Skyv hjulet inn på innsiden av beinet.\nDen blå pinnen går i hullet mellom de to pinnene på beinet. De passer i to hull i hjulet.", "Наденьте колесо с внутренней стороны ноги.\nСиний штифт входит в отверстие между двумя штифтами ноги. А они входят в два отверстия колеса.", "Drücke das Rad innen an das Bein.\nDer blaue Stift kommt in das Loch zwischen den zwei Stiften des Beins. Diese passen in zwei Löcher des Rads."]
+        - page: 78
+          plate: puppy-fore-b-join
+          hint: "added secondView"
+          text: ["Push the left front leg onto the pins of the other corner connector.\nAt the same time, push its two black pins into the left motor.", "Skyv venstre forbein inn på pinnene på den andre hjørnekoblingen.\nSkyv samtidig de to svarte pinnene inn i venstre motor.", "Наденьте левую переднюю ногу на штифты второго углового соединителя.\nОдновременно вставьте два её чёрных штифта в левый мотор.", "Drücke das linke Vorderbein auf die Stifte des anderen Eckverbinders.\nStecke gleichzeitig seine zwei schwarzen Stifte in den linken Motor."]
+    - title: ["Hind legs", "Bakbein", "Задние ноги", "Hinterbeine"]
+      steps:
+        - page: 79
+          plate: puppy-hind-b
+          hint: "added"
+          text: ["Push black pins into holes 2, 3 and 5 of a 5L beam, all from the same side.", "Skyv svarte pinner inn i hull 2, 3 og 5 på en 5L-bjelke, alle fra samme side.", "Вставьте чёрные штифты в отверстия 2, 3 и 5 балки 5L, все с одной стороны.", "Stecke schwarze Stifte in die Löcher 2, 3 und 5 eines 5L-Balkens, alle von derselben Seite."]
+        - page: 80
+          plate: puppy-hind-b-foot
+          hint: "added"
+          text: ["Press a black T beam onto the pins in holes 3 and 5.\nPush a blue pin from behind into each end of the T, round end first.", "Trykk en svart T-bjelke inn på pinnene i hull 3 og 5.\nSkyv en blå pinne bakfra inn i hver ende av T-en med den runde enden først.", "Наденьте чёрную Т-образную балку на штифты в отверстиях 3 и 5.\nВставьте сзади в каждый конец буквы Т синий штифт круглым концом.", "Drücke einen schwarzen T-Balken auf die Stifte in den Löchern 3 und 5.\nStecke von hinten in jedes Ende des T einen blauen Stift, rundes Ende voran."]
         - page: 81
-          text: ["Make a pair of black paws on white bent beams. Compare their angles before fitting the second paw.", "Lag to svarte poter på hvite vinkelbjelker. Sammenlign vinklene før du fester den andre poten.", "Сделайте две чёрные лапы на белых угловых балках. Сравните углы перед установкой второй лапы.", "Baue zwei schwarze Pfoten an weißen Winkelbalken. Vergleiche die Winkel vor dem Anbringen der zweiten Pfote."]
+          plate: puppy-hind-b-bent
+          hint: "added"
+          text: ["Press the end cross hole of a white double bent beam onto one blue pin.\nPress a black 4 × 6 bent beam onto the other in the same way.\nBoth bends point the same way.", "Trykk krysshullet i enden av en hvit dobbeltbøyd bjelke inn på den ene blå pinnen.\nTrykk en svart 4 × 6 bøyd bjelke inn på den andre på samme måte.\nBegge bøyene peker samme vei.", "Наденьте белую дважды изогнутую балку крайним крестовым отверстием на один синий штифт.\nТак же наденьте чёрную изогнутую балку 4 × 6 на другой.\nОба изгиба смотрят в одну сторону.", "Drücke einen weißen doppelt gebogenen Balken mit dem Kreuzloch am Ende auf einen blauen Stift.\nDrücke einen schwarzen 4 × 6 Winkelbalken ebenso auf den anderen.\nBeide Knicke zeigen in dieselbe Richtung."]
+        - page: 82
+          plate: puppy-hind-b-knee
+          hint: "added"
+          text: ["Push a black pin into the white and into the black beam, one hole above the end of the 5L beam.\nPress another black T beam onto all three pins, upside down.", "Skyv en svart pinne inn i den hvite og i den svarte bjelken, ett hull over enden av 5L-bjelken.\nTrykk en ny svart T-bjelke opp ned inn på alle tre pinnene.", "Вставьте по чёрному штифту в белую и в чёрную балку, на одно отверстие выше конца балки 5L.\nНаденьте на все три штифта вторую чёрную Т-образную балку вверх ногами.", "Stecke je einen schwarzen Stift in den weißen und in den schwarzen Balken, ein Loch über dem Ende des 5L-Balkens.\nDrücke einen weiteren schwarzen T-Balken kopfüber auf alle drei Stifte."]
+        - page: 85
+          plate: puppy-hind-b-wheel
+          hint: "added"
+          text: ["Press a black tyre onto a grey wheel.\nPush a tan pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en beige pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину бежевый штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen beigen Stift mit dem Kreuzende in die Mitte."]
+        - page: 85
+          plate: puppy-hind-b-wheel-join
+          hint: "added secondView"
+          text: ["Push the wheel pin into hole 4 of the 5L beam, on the inside; the wheel turns freely.\nFrom the inside, push a blue pin into the end hole of the white beam, cross end first.\nPush a black pin into its third hole.", "Skyv hjulpinnen inn i hull 4 på 5L-bjelken, på innsiden; hjulet går lett rundt.\nSkyv en blå pinne med kryssenden først inn i endehullet på den hvite bjelken, fra innsiden.\nSkyv en svart pinne inn i det tredje hullet.", "Вставьте штифт колеса изнутри в отверстие 4 балки 5L; колесо вращается свободно.\nВставьте изнутри синий штифт крестовым концом в крайнее отверстие белой балки.\nВставьте чёрный штифт в её третье отверстие.", "Stecke den Stift des Rads innen in Loch 4 des 5L-Balkens; das Rad dreht sich leicht.\nStecke von innen einen blauen Stift mit dem Kreuzende voran in das Endloch des weißen Balkens.\nStecke einen schwarzen Stift in sein drittes Loch."]
+        - page: 86
+          plate: puppy-hind-b-join
+          hint: "added"
+          text: ["Turn the red hub of the left motor until two of its holes line up with the pins.\nPush both pins in. The wheel is on the inside and the leg points down.", "Vri det røde navet på venstre motor til to av hullene står rett overfor pinnene.\nSkyv begge pinnene inn. Hjulet er på innsiden, og beinet peker ned.", "Поверните красную ступицу левого мотора, чтобы два отверстия совпали со штифтами.\nВставьте оба штифта. Колесо — с внутренней стороны, нога направлена вниз.", "Drehe die rote Nabe des linken Motors, bis zwei ihrer Löcher zu den Stiften passen.\nStecke beide Stifte hinein. Das Rad ist innen, das Bein zeigt nach unten."]
+        - page: 87
+          plate: puppy-hind-b-axle
+          hint: "added"
+          text: ["Push a black 4L axle into a grey 16-tooth gear until it is level on the outside.\nPush the axle through the leg into the middle of the hub.", "Skyv en svart 4L-aksel inn i et grått tannhjul med 16 tenner til den er i flukt med utsiden.\nSkyv akselen gjennom beinet og inn midt i navet.", "Вставьте чёрную ось 4L в серую шестерню на 16 зубьев заподлицо с наружной стороной.\nВставьте ось через ногу в середину ступицы.", "Schiebe eine schwarze 4L-Achse in ein graues Zahnrad mit 16 Zähnen, bis sie außen bündig ist.\nSchiebe die Achse durch das Bein in die Mitte der Nabe."]
+        - page: 88
+          plate: puppy-hind-a
+          hint: "added"
+          text: ["Build the right hind leg as a mirror image.\nPush black pins into holes 2, 3 and 5 of a 5L beam, all from the same side.", "Bygg høyre bakbein speilvendt.\nSkyv svarte pinner inn i hull 2, 3 og 5 på en 5L-bjelke, alle fra samme side.", "Соберите правую заднюю ногу зеркально.\nВставьте чёрные штифты в отверстия 2, 3 и 5 балки 5L, все с одной стороны.", "Baue das rechte Hinterbein spiegelverkehrt.\nStecke schwarze Stifte in die Löcher 2, 3 und 5 eines 5L-Balkens, alle von derselben Seite."]
+        - page: 89
+          plate: puppy-hind-a-foot
+          hint: "added"
+          text: ["Press a black T beam onto the pins in holes 3 and 5.\nPush a blue pin from behind into each end of the T, round end first.", "Trykk en svart T-bjelke inn på pinnene i hull 3 og 5.\nSkyv en blå pinne bakfra inn i hver ende av T-en med den runde enden først.", "Наденьте чёрную Т-образную балку на штифты в отверстиях 3 и 5.\nВставьте сзади в каждый конец буквы Т синий штифт круглым концом.", "Drücke einen schwarzen T-Balken auf die Stifte in den Löchern 3 und 5.\nStecke von hinten in jedes Ende des T einen blauen Stift, rundes Ende voran."]
+        - page: 90
+          plate: puppy-hind-a-bent
+          hint: "added"
+          text: ["Press the end cross hole of a white double bent beam onto one blue pin.\nPress a black 4 × 6 bent beam onto the other in the same way.\nBoth bends point the same way.", "Trykk krysshullet i enden av en hvit dobbeltbøyd bjelke inn på den ene blå pinnen.\nTrykk en svart 4 × 6 bøyd bjelke inn på den andre på samme måte.\nBegge bøyene peker samme vei.", "Наденьте белую дважды изогнутую балку крайним крестовым отверстием на один синий штифт.\nТак же наденьте чёрную изогнутую балку 4 × 6 на другой.\nОба изгиба смотрят в одну сторону.", "Drücke einen weißen doppelt gebogenen Balken mit dem Kreuzloch am Ende auf einen blauen Stift.\nDrücke einen schwarzen 4 × 6 Winkelbalken ebenso auf den anderen.\nBeide Knicke zeigen in dieselbe Richtung."]
+        - page: 91
+          plate: puppy-hind-a-knee
+          hint: "added"
+          text: ["Push a black pin into the white and into the black beam, one hole above the end of the 5L beam.\nPress another black T beam onto all three pins, upside down.", "Skyv en svart pinne inn i den hvite og i den svarte bjelken, ett hull over enden av 5L-bjelken.\nTrykk en ny svart T-bjelke opp ned inn på alle tre pinnene.", "Вставьте по чёрному штифту в белую и в чёрную балку, на одно отверстие выше конца балки 5L.\nНаденьте на все три штифта вторую чёрную Т-образную балку вверх ногами.", "Stecke je einen schwarzen Stift in den weißen und in den schwarzen Balken, ein Loch über dem Ende des 5L-Balkens.\nDrücke einen weiteren schwarzen T-Balken kopfüber auf alle drei Stifte."]
+        - page: 94
+          plate: puppy-hind-a-wheel
+          hint: "added"
+          text: ["Press a black tyre onto a grey wheel.\nPush a tan pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en beige pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину бежевый штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen beigen Stift mit dem Kreuzende in die Mitte."]
+        - page: 94
+          plate: puppy-hind-a-wheel-join
+          hint: "added secondView"
+          text: ["Push the wheel pin into hole 4 of the 5L beam, on the inside; the wheel turns freely.\nFrom the inside, push a blue pin into the end hole of the white beam, cross end first.\nPush a black pin into its third hole.", "Skyv hjulpinnen inn i hull 4 på 5L-bjelken, på innsiden; hjulet går lett rundt.\nSkyv en blå pinne med kryssenden først inn i endehullet på den hvite bjelken, fra innsiden.\nSkyv en svart pinne inn i det tredje hullet.", "Вставьте штифт колеса изнутри в отверстие 4 балки 5L; колесо вращается свободно.\nВставьте изнутри синий штифт крестовым концом в крайнее отверстие белой балки.\nВставьте чёрный штифт в её третье отверстие.", "Stecke den Stift des Rads innen in Loch 4 des 5L-Balkens; das Rad dreht sich leicht.\nStecke von innen einen blauen Stift mit dem Kreuzende voran in das Endloch des weißen Balkens.\nStecke einen schwarzen Stift in sein drittes Loch."]
+        - page: 95
+          plate: puppy-hind-a-join
+          hint: "added"
+          text: ["Turn the red hub of the right motor in the same way and push both pins in.\nBoth hind legs stand at the same angle.", "Vri det røde navet på høyre motor på samme måte, og skyv begge pinnene inn.\nBegge bakbeina står i samme vinkel.", "Так же поверните красную ступицу правого мотора и вставьте оба штифта.\nОбе задние ноги стоят под одним углом.", "Drehe die rote Nabe des rechten Motors genauso und stecke beide Stifte hinein.\nBeide Hinterbeine stehen im selben Winkel."]
+        - page: 96
+          plate: puppy-hind-a-axle
+          hint: "added"
+          text: ["Push a black 4L axle into a grey 16-tooth gear until it is level on the outside.\nPush the axle through the leg into the middle of the hub.", "Skyv en svart 4L-aksel inn i et grått tannhjul med 16 tenner til den er i flukt med utsiden.\nSkyv akselen gjennom beinet og inn midt i navet.", "Вставьте чёрную ось 4L в серую шестерню на 16 зубьев заподлицо с наружной стороной.\nВставьте ось через ногу в середину ступицы.", "Schiebe eine schwarze 4L-Achse in ein graues Zahnrad mit 16 Zähnen, bis sie außen bündig ist.\nSchiebe die Achse durch das Bein in die Mitte der Nabe."]
+        - page: 97
+          plate: puppy-lead-a
+          hint: ""
+          text: ["Push one plug of a 25 cm cable into the right motor until it clicks.", "Skyv den ene pluggen på en 25 cm-kabel inn i høyre motor til den klikker.", "Вставьте один разъём кабеля 25 см в правый мотор до щелчка.", "Stecke ein Ende eines 25-cm-Kabels in den rechten Motor, bis es klickt."]
+        - page: 98
+          plate: puppy-fold
+          hint: ""
+          text: ["Lift both cables up in front of the large gears and lay them back over the robot.\nThe cable of the small motor runs in the middle, that of the right motor outside the large gears.", "Løft begge kablene opp foran de store tannhjulene og legg dem bakover over roboten.\nKabelen fra den lille motoren går i midten, den fra høyre motor på utsiden av de store tannhjulene.", "Поднимите оба кабеля перед большими шестернями и откиньте их назад на робота.\nКабель малого мотора идёт посередине, кабель правого мотора — снаружи от больших шестерён.", "Hebe beide Kabel vor den großen Zahnrädern hoch und lege sie nach hinten über den Roboter.\nDas Kabel des kleinen Motors läuft in der Mitte, das des rechten Motors außen an den großen Zahnrädern vorbei."]
+    - title: ["Head", "Hode", "Голова", "Kopf"]
+      steps:
         - page: 99
-          text: ["Assemble the sensor mounts. Keep the red button on the back clear of the cable loops.", "Bygg sensorfestene. Hold kabelbuene unna den røde knappen på ryggen.", "Соберите крепления датчиков. Отведите петли кабелей от красной кнопки на спине.", "Baue die Sensorhalter. Halte die Kabelschlaufen von der roten Taste auf dem Rücken fern."]
+          plate: puppy-head-a
+          hint: "added"
+          text: ["Build the right side of the head on a white 4 × 4 bent beam.\nPush a 3L axle into the end cross hole and a long blue pin into the hole beside it.\nPush a black pin into the corner hole.", "Bygg høyre side av hodet på en hvit 4 × 4 bøyd bjelke.\nSkyv en 3L-aksel inn i krysshullet i enden og en lang blå pinne inn i hullet ved siden av.\nSkyv en svart pinne inn i hjørnehullet.", "Соберите правую сторону головы на белой изогнутой балке 4 × 4.\nВставьте ось 3L в крайнее крестовое отверстие, а длинный синий штифт — в соседнее.\nВставьте чёрный штифт в угловое отверстие.", "Baue die rechte Seite des Kopfes auf einem weißen 4 × 4 Winkelbalken.\nSchiebe eine 3L-Achse in das Kreuzloch am Ende und einen langen blauen Stift in das Loch daneben.\nStecke einen schwarzen Stift in das Eckloch."]
+        - page: 100
+          plate: puppy-head-a-rail
+          hint: "added"
+          text: ["Press holes 7, 9 and 10 of a 13L beam onto the black pin, the blue pin and the axle.", "Trykk hull 7, 9 og 10 på en 13L-bjelke inn på den svarte pinnen, den blå pinnen og akselen.", "Наденьте балку 13L отверстиями 7, 9 и 10 на чёрный штифт, синий штифт и ось.", "Drücke die Löcher 7, 9 und 10 eines 13L-Balkens auf den schwarzen Stift, den blauen Stift und die Achse."]
+        - page: 101
+          plate: puppy-head-a-pins
+          hint: "added"
+          text: ["Push black pins into holes 2 and 3 of the 13L beam.\nPush long blue pins through holes 11 and 12. They stick out equally on both sides.", "Skyv svarte pinner inn i hull 2 og 3 på 13L-bjelken.\nSkyv lange blå pinner gjennom hull 11 og 12. De stikker like langt ut på begge sider.", "Вставьте чёрные штифты в отверстия 2 и 3 балки 13L.\nВставьте длинные синие штифты в отверстия 11 и 12. Они выступают одинаково с обеих сторон.", "Stecke schwarze Stifte in die Löcher 2 und 3 des 13L-Balkens.\nSchiebe lange blaue Stifte durch die Löcher 11 und 12. Sie stehen auf beiden Seiten gleich weit vor."]
+        - page: 102
+          plate: puppy-head-a-blocks
+          hint: "added"
+          text: ["Press a dark grey 3L cross block onto each pair of pins. The cross holes are towards the ends of the beam.\nPress a red L beam, as shown, onto the axle and the blue pin beside it.", "Trykk en mørkegrå 3L-kryssblokk inn på hvert pinnepar. Krysshullene er ytterst mot endene.\nTrykk den ene armen på en rød L-bjelke inn på akselen og den blå pinnen ved siden av.", "Наденьте на каждую пару штифтов тёмно-серый крестовой блок 3L. Крестовые отверстия обращены к концам балки.\nНаденьте красную Г-образную балку на ось и соседний синий штифт.", "Drücke auf jedes Stiftpaar einen dunkelgrauen 3L-Kreuzblock. Die Kreuzlöcher liegen außen zu den Enden hin.\nDrücke einen roten L-Balken auf die Achse und den blauen Stift daneben."]
+        - page: 103
+          plate: puppy-head-a-stops
+          hint: "added secondView"
+          text: ["Push a red 2L axle into the cross hole of each dark grey block.\nSlide a red pin with a stop onto each axle, stop end first.", "Skyv en rød 2L-aksel inn i krysshullet i hver mørkegrå blokk.\nSkyv en rød pinne med stopper inn på hver aksel, med stopperen først.", "Вставьте в крестовое отверстие каждого тёмно-серого блока красную ось 2L.\nНаденьте на каждую ось красный штифт с упором, упором вперёд.", "Schiebe in das Kreuzloch jedes dunkelgrauen Blocks eine rote 2L-Achse.\nSchiebe auf jede Achse einen roten Stift mit Anschlag, Anschlag voran."]
+        - page: 104
+          plate: puppy-colour-axle
+          hint: "added"
+          text: ["Push a 5L axle into the end cross hole of another red L beam, on its long arm, until it is level.\nSlide a bush onto it.", "Skyv en 5L-aksel inn i krysshullet i enden av den lange armen på en ny rød L-bjelke til den er i flukt.\nSkyv en bøssing inn på den.", "Вставьте ось 5L в крайнее крестовое отверстие длинного плеча второй красной Г-образной балки заподлицо.\nНаденьте на неё втулку.", "Schiebe eine 5L-Achse bündig in das Kreuzloch am Ende des langen Arms eines weiteren roten L-Balkens.\nSchiebe eine Buchse darauf."]
+        - page: 104
+          plate: puppy-colour-sensor
+          hint: "added"
+          text: ["Slide the colour sensor and another bush onto the axle.\nThe sensor faces the same way as in the picture.", "Skyv fargesensoren og en ny bøssing inn på akselen.\nSensoren vender samme vei som på bildet.", "Наденьте на ось датчик цвета и ещё одну втулку.\nДатчик повёрнут так же, как на рисунке.", "Schiebe den Farbsensor und noch eine Buchse auf die Achse.\nDer Sensor zeigt in dieselbe Richtung wie im Bild."]
+        - page: 105
+          plate: puppy-colour-join
+          hint: "added secondView"
+          text: ["Push the axle into the red L beam on the right side of the head.", "Skyv akselen inn i den røde L-bjelken på høyre side av hodet.", "Вставьте ось в красную Г-образную балку на правой стороне головы.", "Schiebe die Achse in den roten L-Balken an der rechten Seite des Kopfes."]
+        - page: 106
+          plate: puppy-head-a-join
+          hint: "added"
+          text: ["Check that the crosses in the large gears are still upright.\nPush the end cross hole of the white beam onto the right end of the black 10L axle. This arm lies level.", "Kontroller at kryssene i de store tannhjulene fortsatt står rett opp.\nSkyv krysshullet i enden av den hvite bjelken inn på høyre ende av den svarte 10L-akselen. Denne armen ligger vannrett.", "Проверьте, что кресты в больших шестернях по-прежнему стоят прямо.\nНаденьте крайнее крестовое отверстие белой балки на правый конец чёрной оси 10L. Это плечо лежит горизонтально.", "Prüfe, dass die Kreuze in den großen Zahnrädern noch aufrecht stehen.\nSchiebe das Kreuzloch am Ende des weißen Balkens auf das rechte Ende der schwarzen 10L-Achse. Dieser Arm liegt waagerecht."]
+        - page: 107
+          plate: puppy-strap-a
+          hint: "added"
+          text: ["Slide a thin black 4L beam onto the end of the axle. It points forward, in line with the grey body beam.", "Skyv en tynn svart 4L-bjelke inn på enden av akselen. Den peker fremover, på linje med den grå kroppsbjelken.", "Наденьте на конец оси тонкую чёрную балку 4L. Она смотрит вперёд, в одну линию с серой балкой корпуса.", "Schiebe einen dünnen schwarzen 4L-Balken auf das Ende der Achse. Er zeigt nach vorn, in einer Linie mit dem grauen Körperbalken."]
+        - page: 108
+          plate: puppy-lead-d
+          hint: ""
+          text: ["Push one plug of a 25 cm cable into the left motor until it clicks.\nLead it up in front of the grey body beam, then lay it back on the left side.", "Skyv den ene pluggen på en 25 cm-kabel inn i venstre motor til den klikker.\nFør den opp foran den grå kroppsbjelken, og legg den bakover på venstre side.", "Вставьте один разъём кабеля 25 см в левый мотор до щелчка.\nПроведите кабель вверх перед серой балкой корпуса и откиньте назад с левой стороны.", "Stecke ein Ende eines 25-cm-Kabels in den linken Motor, bis es klickt.\nFühre es vor dem grauen Körperbalken nach oben und lege es links nach hinten."]
+        - page: 109
+          plate: puppy-head-b
+          hint: "added"
+          text: ["Build the left side as a mirror image on another white 4 × 4 bent beam.\nPush a 3L axle into the end cross hole and a long blue pin into the hole beside it.\nPush a black pin into the corner hole.", "Bygg venstre side speilvendt på en ny hvit 4 × 4 bøyd bjelke.\nSkyv en 3L-aksel inn i krysshullet i enden og en lang blå pinne inn i hullet ved siden av.\nSkyv en svart pinne inn i hjørnehullet.", "Соберите левую сторону зеркально на другой белой изогнутой балке 4 × 4.\nВставьте ось 3L в крайнее крестовое отверстие, а длинный синий штифт — в соседнее.\nВставьте чёрный штифт в угловое отверстие.", "Baue die linke Seite spiegelverkehrt auf einem weiteren weißen 4 × 4 Winkelbalken.\nSchiebe eine 3L-Achse in das Kreuzloch am Ende und einen langen blauen Stift in das Loch daneben.\nStecke einen schwarzen Stift in das Eckloch."]
+        - page: 110
+          plate: puppy-head-b-rail
+          hint: "added"
+          text: ["Press holes 7, 9 and 10 of a 13L beam onto the black pin, the blue pin and the axle.", "Trykk hull 7, 9 og 10 på en 13L-bjelke inn på den svarte pinnen, den blå pinnen og akselen.", "Наденьте балку 13L отверстиями 7, 9 и 10 на чёрный штифт, синий штифт и ось.", "Drücke die Löcher 7, 9 und 10 eines 13L-Balkens auf den schwarzen Stift, den blauen Stift und die Achse."]
+        - page: 111
+          plate: puppy-head-b-pins
+          hint: "added"
+          text: ["Push black pins into holes 2 and 3 of the 13L beam.\nPush long blue pins through holes 11 and 12. They stick out equally on both sides.", "Skyv svarte pinner inn i hull 2 og 3 på 13L-bjelken.\nSkyv lange blå pinner gjennom hull 11 og 12. De stikker like langt ut på begge sider.", "Вставьте чёрные штифты в отверстия 2 и 3 балки 13L.\nВставьте длинные синие штифты в отверстия 11 и 12. Они выступают одинаково с обеих сторон.", "Stecke schwarze Stifte in die Löcher 2 und 3 des 13L-Balkens.\nSchiebe lange blaue Stifte durch die Löcher 11 und 12. Sie stehen auf beiden Seiten gleich weit vor."]
+        - page: 112
+          plate: puppy-head-b-blocks
+          hint: "added"
+          text: ["Press a dark grey 3L cross block onto each pair of pins. The cross holes are towards the ends of the beam.\nThe axle and the pin in the middle stay free.", "Trykk en mørkegrå 3L-kryssblokk inn på hvert pinnepar. Krysshullene er ytterst mot endene.\nAkselen og pinnen i midten er fortsatt frie.", "Наденьте на каждую пару штифтов тёмно-серый крестовой блок 3L. Крестовые отверстия обращены к концам балки.\nОсь и штифт в середине остаются свободными.", "Drücke auf jedes Stiftpaar einen dunkelgrauen 3L-Kreuzblock. Die Kreuzlöcher liegen außen zu den Enden hin.\nDie Achse und der Stift in der Mitte bleiben frei."]
+        - page: 113
+          plate: puppy-head-b-stops
+          hint: "added secondView"
+          text: ["Push a red 2L axle into the cross hole of each dark grey block.\nSlide a red pin with a stop onto each axle, stop end first.", "Skyv en rød 2L-aksel inn i krysshullet i hver mørkegrå blokk.\nSkyv en rød pinne med stopper inn på hver aksel, med stopperen først.", "Вставьте в крестовое отверстие каждого тёмно-серого блока красную ось 2L.\nНаденьте на каждую ось красный штифт с упором, упором вперёд.", "Schiebe in das Kreuzloch jedes dunkelgrauen Blocks eine rote 2L-Achse.\nSchiebe auf jede Achse einen roten Stift mit Anschlag, Anschlag voran."]
+        - page: 114
+          plate: puppy-head-b-join
+          hint: "added"
+          text: ["Push the white beam onto the left end of the black 10L axle. The left cable stays between the body beam and the head.\nPush the 3L axle and the blue pin into the red L beam.", "Skyv den hvite bjelken inn på venstre ende av den svarte 10L-akselen. Den venstre kabelen blir liggende mellom kroppsbjelken og hodet.\nSkyv 3L-akselen og den blå pinnen inn i den røde L-bjelken.", "Наденьте белую балку на левый конец чёрной оси 10L. Левый кабель остаётся между балкой корпуса и головой.\nВставьте ось 3L и синий штифт в красную Г-образную балку.", "Schiebe den weißen Balken auf das linke Ende der schwarzen 10L-Achse. Das linke Kabel bleibt zwischen Körperbalken und Kopf.\nSchiebe die 3L-Achse und den blauen Stift in den roten L-Balken."]
+        - page: 115
+          plate: puppy-strap-b
+          hint: "added"
+          text: ["Slide the second thin black 4L beam onto the left end of the axle, also in line with the grey body beam.", "Skyv den andre tynne svarte 4L-bjelken inn på venstre ende av akselen, også på linje med den grå kroppsbjelken.", "Наденьте вторую тонкую чёрную балку 4L на левый конец оси, тоже в одну линию с серой балкой корпуса.", "Schiebe den zweiten dünnen schwarzen 4L-Balken auf das linke Ende der Achse, ebenfalls in einer Linie mit dem grauen Körperbalken."]
+        - page: 116
+          plate: puppy-head-side-pins
+          hint: "added"
+          text: ["Push long blue pins into holes 4 and 5 of both 13L beams from the outside, counted from the top.\nThey are level on the inside.", "Skyv lange blå pinner inn i hull 4 og 5 på begge 13L-bjelkene fra utsiden, talt ovenfra.\nDe er i flukt på innsiden.", "Вставьте снаружи длинные синие штифты в отверстия 4 и 5 обеих балок 13L, считая сверху.\nС внутренней стороны они заподлицо.", "Stecke von außen lange blaue Stifte in die Löcher 4 und 5 beider 13L-Balken, von oben gezählt.\nInnen sind sie bündig."]
+        - page: 117
+          plate: puppy-lead-4
+          hint: ""
+          text: ["Push one plug of a 25 cm cable into the colour sensor until it clicks.\nLead it up in front of the large gears and lay it back over the robot.", "Skyv den ene pluggen på en 25 cm-kabel inn i fargesensoren til den klikker.\nFør den opp foran de store tannhjulene og legg den bakover over roboten.", "Вставьте один разъём кабеля 25 см в датчик цвета до щелчка.\nПроведите кабель вверх перед большими шестернями и откиньте назад на робота.", "Stecke ein Ende eines 25-cm-Kabels in den Farbsensor, bis es klickt.\nFühre es vor den großen Zahnrädern nach oben und lege es nach hinten über den Roboter."]
+    - title: ["EV3, cables and ears", "EV3, kabler og ører", "EV3, кабели и уши", "EV3, Kabel und Ohren"]
+      steps:
+        - page: 118
+          plate: puppy-battery
+          hint: "added"
+          text: ["Set the rechargeable battery into the back of the EV3.\nPress it down until both clips click.", "Sett det oppladbare batteriet inn på baksiden av EV3-en.\nTrykk det ned til begge klipsene klikker.", "Вставьте аккумулятор в EV3 с задней стороны.\nПрижмите его до щелчка обеих защёлок.", "Setze den Akku in die Rückseite des EV3 ein.\nDrücke ihn an, bis beide Clips klicken."]
+        - page: 119
+          plate: puppy-brick
+          hint: "added secondView"
+          text: ["Hold all cables out of the way behind the head.\nPress the EV3 onto the four red pins. The ports A to D are at the top.", "Hold alle kablene unna, bak hodet.\nTrykk EV3-en inn på de fire røde pinnene. Portene A til D er øverst.", "Отведите все кабели за голову.\nНаденьте EV3 на четыре красных штифта. Порты A–D вверху.", "Halte alle Kabel hinter dem Kopf aus dem Weg.\nDrücke den EV3 auf die vier roten Stifte. Die Anschlüsse A bis D sind oben."]
+        - page: 119
+          plate: puppy-port-c
+          hint: ""
+          text: ["Take the cable from the medium motor, in the middle behind the EV3.\nLoop it over the top and push the plug into port C until it clicks.", "Ta kabelen fra den mellomstore motoren, i midten bak EV3-en.\nLegg den i en bue over toppen og skyv pluggen inn i port C til den klikker.", "Возьмите кабель среднего мотора, он посередине за EV3.\nПроведите его дугой поверху и вставьте разъём в порт C до щелчка.", "Nimm das Kabel des mittleren Motors, in der Mitte hinter dem EV3.\nFühre es in einem Bogen nach oben und stecke es in Anschluss C, bis es klickt."]
         - page: 120
-          text: ["Fit the EV3 with its display facing forward. Connect the leads and finish with the two black ears.", "Fest EV3-klossen med skjermen frem. Koble til kablene og avslutt med de to svarte ørene.", "Установите блок EV3 экраном вперёд. Подключите кабели и закрепите два чёрных уха.", "Setze den EV3 mit dem Display nach vorn ein. Schließe die Kabel an und ergänze die beiden schwarzen Ohren."]
+          plate: puppy-port-4
+          hint: ""
+          text: ["Take the cable from the colour sensor behind the left 13L beam to the outside, above the two blue pins.\nLead it down between this beam and the EV3.\nPush the plug into input 4 until it clicks.", "Ta kabelen fra fargesensoren bak den venstre 13L-bjelken og ut på siden, over de to blå pinnene.\nFør den ned mellom denne bjelken og EV3-en.\nSkyv pluggen inn i inngang 4 til den klikker.", "Проведите кабель датчика цвета за левой балкой 13L наружу, над двумя синими штифтами.\nОпустите его между этой балкой и EV3.\nВставьте разъём во вход 4 до щелчка.", "Führe das Kabel des Farbsensors hinter dem linken 13L-Balken nach außen, über den zwei blauen Stiften.\nFühre es zwischen diesem Balken und dem EV3 nach unten.\nStecke es in Eingang 4, bis es klickt."]
+        - page: 121
+          plate: puppy-temple-b
+          hint: "added"
+          text: ["Slide a black 2 × 2 cross block onto each pair of long blue pins, one at the top and one at the bottom.", "Skyv en svart 2 × 2 kryssblokk inn på hvert par lange blå pinner, én øverst og én nederst.", "Наденьте на каждую пару длинных синих штифтов чёрный крестовой блок 2 × 2, один вверху и один внизу.", "Schiebe auf jedes Paar langer blauer Stifte einen schwarzen 2 × 2 Kreuzblock, einen oben und einen unten."]
+        - page: 122
+          plate: puppy-port-d
+          hint: ""
+          text: ["Take the cable from the left motor.\nLoop it over the top and push the plug into port D until it clicks.", "Ta kabelen fra venstre motor.\nLegg den i en bue over toppen og skyv pluggen inn i port D til den klikker.", "Возьмите кабель левого мотора.\nПроведите его дугой поверху и вставьте разъём в порт D до щелчка.", "Nimm das Kabel des linken Motors.\nFühre es in einem Bogen nach oben und stecke es in Anschluss D, bis es klickt."]
+        - page: 123
+          plate: puppy-temple-b-beam
+          hint: "added"
+          text: ["Push a black pin into the side of the EV3, as shown.\nPress a white 3 × 5 L beam onto this pin and the two upper blue pins.", "Skyv en svart pinne inn i siden på EV3-en, som vist.\nTrykk en hvit 3 × 5 L-bjelke inn på denne pinnen og de to øverste blå pinnene.", "Вставьте чёрный штифт в бок EV3, как на рисунке.\nНаденьте белую Г-образную балку 3 × 5 на этот штифт и два верхних синих.", "Stecke wie gezeigt einen schwarzen Stift in die Seite des EV3.\nDrücke einen weißen 3 × 5 L-Balken auf diesen Stift und die zwei oberen blauen Stifte."]
+        - page: 124
+          plate: puppy-ear-b
+          hint: "added"
+          text: ["Take a large black panel. Push a grey pin with a hole in its middle into the end hole on the inside.\nSlide a grey tube onto the other end of the pin.", "Ta et stort svart panel. Skyv en grå pinne med hull i midten inn i endehullet på innsiden.\nSkyv et grått rør inn på den andre enden av pinnen.", "Возьмите большую чёрную панель. Вставьте с внутренней стороны в крайнее отверстие серый штифт с отверстием посередине.\nНаденьте на другой конец штифта серую трубку.", "Nimm ein großes schwarzes Paneel. Stecke einen grauen Stift mit Loch in der Mitte innen in das Endloch.\nSchiebe auf das andere Ende des Stifts ein graues Rohr."]
+        - page: 125
+          plate: puppy-ear-b-join
+          hint: "added secondView"
+          text: ["Push a grey pin into the side of the EV3, above the white beam, as shown.\nPress the middle hole of the ear onto it. The tip points down.", "Skyv en grå pinne inn i siden på EV3-en, over den hvite bjelken, som vist.\nTrykk hullet midt på øret inn på den. Spissen peker ned.", "Вставьте серый штифт в бок EV3 над белой балкой, как на рисунке.\nНаденьте на него ухо средним отверстием. Острый конец смотрит вниз.", "Stecke wie gezeigt einen grauen Stift über dem weißen Balken in die Seite des EV3.\nDrücke das Ohr mit dem mittleren Loch darauf. Die Spitze zeigt nach unten."]
+        - page: 126
+          plate: puppy-lead-1
+          hint: ""
+          text: ["Push one plug of the last 25 cm cable into the touch sensor on the back until it clicks.", "Skyv den ene pluggen på den siste 25 cm-kabelen inn i trykksensoren på ryggen til den klikker.", "Вставьте один разъём последнего кабеля 25 см в датчик касания на спине до щелчка.", "Stecke ein Ende des letzten 25-cm-Kabels in den Berührungssensor auf dem Rücken, bis es klickt."]
+        - page: 127
+          plate: puppy-port-1
+          hint: ""
+          text: ["Lead the cable down on the right side, below the two blue pins.\nPass it between the 13L beam and the EV3 to the bottom.\nPush the plug into input 1 until it clicks.", "Før kabelen ned på høyre side, under de to blå pinnene.\nLegg den mellom 13L-bjelken og EV3-en og ned til undersiden.\nSkyv pluggen inn i inngang 1 til den klikker.", "Проведите кабель вниз с правой стороны под двумя синими штифтами.\nПропустите его между балкой 13L и EV3 к нижней стороне.\nВставьте разъём во вход 1 до щелчка.", "Führe das Kabel rechts unter den zwei blauen Stiften nach unten.\nFühre es zwischen 13L-Balken und EV3 zur Unterseite.\nStecke es in Eingang 1, bis es klickt."]
+        - page: 128
+          plate: puppy-port-a
+          hint: ""
+          text: ["Take the cable from the right motor.\nLoop it over the top and push the plug into port A until it clicks.", "Ta kabelen fra høyre motor.\nLegg den i en bue over toppen og skyv pluggen inn i port A til den klikker.", "Возьмите кабель правого мотора.\nПроведите его дугой поверху и вставьте разъём в порт A до щелчка.", "Nimm das Kabel des rechten Motors.\nFühre es in einem Bogen nach oben und stecke es in Anschluss A, bis es klickt."]
+        - page: 129
+          plate: puppy-temple-a
+          hint: "added"
+          text: ["Slide a black 2 × 2 cross block onto each pair of long blue pins, one at the top and one at the bottom.", "Skyv en svart 2 × 2 kryssblokk inn på hvert par lange blå pinner, én øverst og én nederst.", "Наденьте на каждую пару длинных синих штифтов чёрный крестовой блок 2 × 2, один вверху и один внизу.", "Schiebe auf jedes Paar langer blauer Stifte einen schwarzen 2 × 2 Kreuzblock, einen oben und einen unten."]
+        - page: 131
+          plate: puppy-temple-a-beam
+          hint: "added"
+          text: ["Push a black pin into the side of the EV3, as shown.\nPress a white 3 × 5 L beam onto this pin and the two upper blue pins.", "Skyv en svart pinne inn i siden på EV3-en, som vist.\nTrykk en hvit 3 × 5 L-bjelke inn på denne pinnen og de to øverste blå pinnene.", "Вставьте чёрный штифт в бок EV3, как на рисунке.\nНаденьте белую Г-образную балку 3 × 5 на этот штифт и два верхних синих.", "Stecke wie gezeigt einen schwarzen Stift in die Seite des EV3.\nDrücke einen weißen 3 × 5 L-Balken auf diesen Stift und die zwei oberen blauen Stifte."]
+        - page: 131
+          plate: puppy-ear-a
+          hint: "added"
+          text: ["Build the right ear as a mirror image, with the other panel.\nTake a large black panel. Push a grey pin with a hole in its middle into the end hole on the inside.\nSlide a grey tube onto the other end of the pin.", "Bygg høyre øre speilvendt, med det andre panelet.\nTa et stort svart panel. Skyv en grå pinne med hull i midten inn i endehullet på innsiden.\nSkyv et grått rør inn på den andre enden av pinnen.", "Соберите правое ухо зеркально, с другой панелью.\nВозьмите большую чёрную панель. Вставьте с внутренней стороны в крайнее отверстие серый штифт с отверстием посередине.\nНаденьте на другой конец штифта серую трубку.", "Baue das rechte Ohr spiegelverkehrt, mit dem anderen Paneel.\nNimm ein großes schwarzes Paneel. Stecke einen grauen Stift mit Loch in der Mitte innen in das Endloch.\nSchiebe auf das andere Ende des Stifts ein graues Rohr."]
+        - page: 132
+          plate: puppy-ear-a-join
+          hint: "added secondView"
+          text: ["Push a grey pin into the side of the EV3, above the white beam, as shown.\nPress the middle hole of the ear onto it. The tip points down.", "Skyv en grå pinne inn i siden på EV3-en, over den hvite bjelken, som vist.\nTrykk hullet midt på øret inn på den. Spissen peker ned.", "Вставьте серый штифт в бок EV3 над белой балкой, как на рисунке.\nНаденьте на него ухо средним отверстием. Острый конец смотрит вниз.", "Stecke wie gezeigt einen grauen Stift über dem weißen Balken in die Seite des EV3.\nDrücke das Ohr mit dem mittleren Loch darauf. Die Spitze zeigt nach unten."]
+        - page: 133
+          plate: puppy-finish
+          hint: "added"
+          text: ["Put the bone in front of Puppy. The colour sensor under the head recognises its colours.", "Legg beinet foran Puppy. Fargesensoren under hodet kjenner igjen fargene.", "Положите косточку перед Puppy. Датчик цвета под головой узнаёт её цвета.", "Lege den Knochen vor Puppy. Der Farbsensor unter dem Kopf erkennt seine Farben."]
+        - page: 134
+          plate: puppy-start
+          hint: ""
+          text: ["Starting position: the thin black beam at the neck lies in line with the grey body beam.\nIf not, open Motor Control on the EV3 and run motor C until it does. Never turn the head by hand.", "Startstilling: Den tynne svarte bjelken ved halsen ligger på linje med den grå kroppsbjelken.\nHvis ikke, åpne Motor Control på EV3-en og kjør motor C til den gjør det. Vri aldri hodet for hånd.", "Исходное положение: тонкая чёрная балка у шеи лежит в одну линию с серой балкой корпуса.\nЕсли нет, откройте на EV3 Motor Control и вращайте мотор C, пока они не совпадут. Не поворачивайте голову руками.", "Startposition: Der dünne schwarze Balken am Hals liegt in einer Linie mit dem grauen Körperbalken.\nWenn nicht, öffne auf dem EV3 Motor Control und fahre Motor C, bis es stimmt. Drehe den Kopf nie von Hand."]
 
 robot-arm:
   credit: ["LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0", "LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0", "LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0", "LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0"]

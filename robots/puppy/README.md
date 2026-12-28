@@ -1,8 +1,10 @@
 # Puppy
 
-Red · incomplete steps
+Illustrated
 
 [LDraw model](../../cad/rovers/geometry/models/puppy/model.ldr)
+
+[Step plan](../../cad/rovers/geometry/models/puppy/plan.json) · [Editing instructions](../../STEP-PLANS.md)
 
 [Build notes](../../cad/rovers/geometry/models/puppy/BUILD.md)
 

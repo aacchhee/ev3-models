@@ -279,3 +279,9 @@ wytch3:
     - ["The infrared beacon with 2 AAA batteries, to steer the witch", "Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa", "ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой", "Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern"]
   alternatives:
     - ["The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye, or for both.", "Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye, eller til begge.", "В модели 12 жёлтых полувтулок (32123), а в наборе 11. Возьмите красную втулку для одного глаза или для обоих.", "Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge oder für beide eine rote Buchse."]
+puppy:
+  base:
+    - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
+  fit:
+    - ["Charge the battery before step 132.", "Lad batteriet før trinn 132.", "Зарядите аккумулятор до шага 132.", "Lade den Akku vor Schritt 132."]
+    - ["Keep the motors off. Coloured lines show black cables.", "La motorene være slått av. Fargede linjer viser svarte kabler.", "Не включайте моторы. Цветные линии обозначают чёрные кабели.", "Lass die Motoren aus. Farbige Linien zeigen die schwarzen Kabel."]

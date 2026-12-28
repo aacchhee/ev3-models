@@ -1,255 +1,289 @@
-"""Check the exported standing pose against LDraw parts. Run after assemble.py."""
-from functools import lru_cache
-from math import cos, dist, radians, sin
+"""Offline Puppy seat, motion and lead checks in LDraw units.
+
+Run from the repository root after tools/prepare_drawings.py. No device access.
+"""
+from collections import Counter, defaultdict
+from functools import cache
 from pathlib import Path
 import sys
-from zipfile import ZipFile
+
+import numpy as np
+import open3d as o3d
 
 HERE = Path(__file__).resolve().parent
-sys.path[:0] = [str(HERE.parent), str(HERE.parents[2])]
-import prepare
-from render import stages
+ROOT = HERE.parents[4]
+sys.path[:0] = [str(HERE), *(str(ROOT / 'cad' / name) for name in
+                             ('variants/simple-sugo-standard', 'variants', ''))]
+sys.path.append(str(ROOT / 'tools/routine-check'))
+
+import count_guide
+import leads
+from assembly import lib, placed
+from connections import reference
+from flat_cable import unit
+from pull import joints
+from step_plan import load
+
+PLAN, LINES, FRAMES = load(HERE)
+PARTS = {i: reference(line.split()) for i, line in LINES.items()}
+STAGE = {frame.step['id']: frame for frame in FRAMES}
+BRICK = leads.BRICK
+BONE = set(STAGE['finish'].step['join'])
 
 
-def point(row, x=0, y=0, z=0):
-    _, _, p, m = row
-    return tuple(p[i]+m[3*i]*x+m[3*i+1]*y+m[3*i+2]*z for i in range(3))
+def require(value, message):
+    if not value:
+        raise ValueError(message)
 
 
-def near(a, b, label):
-    if dist(a, b) > .002:
-        raise ValueError((label, a, b))
+@cache
+def mesh(key):
+    name, transform = PARTS[key]
+    return placed(lib.triangles(name), transform)
 
 
-groups = stages(HERE / "model.ldr")
+@cache
+def vertices(key):
+    return np.unique(mesh(key).reshape(-1, 3), axis=0)
 
 
-def parts(pid, *steps):
-    return [r for n, (_, rows) in enumerate(groups, 1) if not steps or n in steps
-            for r in rows if r[0] == str(pid)]
+def centre(key):
+    return PARTS[key][1][:3, 3]
 
 
-def one(pid, *steps):
-    row, = parts(pid, *steps)
-    return row
+def find(design):
+    return [i for i, (name, _) in PARTS.items() if name.startswith(design)]
 
 
-def centres(pid, *steps):
-    return [point(r) for r in parts(pid, *steps)]
+def scene(triangles):
+    raycast = o3d.t.geometry.RaycastingScene(nthreads=1)
+    for tri in triangles:
+        points = o3d.core.Tensor(tri.reshape(-1, 3).astype('float32'))
+        indices = o3d.core.Tensor(np.arange(len(tri) * 3, dtype='uint32').reshape(-1, 3))
+        raycast.add_triangles(points, indices)
+    return raycast
 
 
-def matches(a, b, label):
-    a, b = sorted(a), sorted(b)
-    for x, y in zip(a, b, strict=True):
-        near(x, y, label)
+def distance(target, points):
+    return target.compute_distance(o3d.core.Tensor(points.astype('float32')), nthreads=1).numpy()
 
 
-def ground():
-    # Transform each vertex in the pinned meshes. This also catches a
-    # mistakenly inverted support that projects below the wheel centres.
-    with ZipFile(prepare.source("ldraw-library.zip")) as arc:
-        files = {n.lower(): n for n in arc.namelist()}
+def seats():
+    """Every pin and axle holds at least two parts, and only the bone is separate."""
+    ids = list(PARTS)
+    rows = [[PARTS[i][0][:-4], int(LINES[i].split()[1]), PARTS[i][1][:3, 3], PARTS[i][1][:3, :3]] for i in ids]
+    links = defaultdict(set)
+    for a, b, *_ in joints(lib, rows):
+        links[ids[a]].add(ids[b])
+        links[ids[b]].add(ids[a])
+    loose = [i for i in ids if lib.male(PARTS[i][0]) and len(links[i]) < 2]
+    require(not loose, f'Loose pins or axles {loose}')
+    # Moulded pins, the ball in its cup, tyres, the 24-tooth gear and the battery.
+    for i in (i for name in ('55615', '99948', '2815', '3648b', '95656') for i in find(name)):
+        low, high = vertices(i).min(axis=0) + 1, vertices(i).max(axis=0) - 1
+        for j in ids:
+            if j != i and np.all(vertices(j).max(axis=0) > low) and np.all(vertices(j).min(axis=0) < high):
+                links[i].add(j)
+                links[j].add(i)
+    groups = []
+    while left := set(ids).difference(*groups):
+        stack, seen = [min(left)], set()
+        while stack:
+            i = stack.pop()
+            if i not in seen:
+                seen.add(i)
+                stack.extend(links[i] - seen)
+        groups.append(seen)
+    require(BONE in groups and len(groups) == 2, f'Unconnected parts in {[len(g) for g in groups]}')
+    counts = Counter(count_guide.norm(PARTS[i][0]) for i in ids)
+    short = count_guide.short(counts, [('45544', 1)])
+    require(not short, f'More than one 45544 holds {short}')
+    print(len(ids) - len(BONE), 'connected parts and the bone. One 45544 holds them all')
 
-        @lru_cache(None)
-        def vertices(name):
-            path = next(files[d+name] for d in ("ldraw/parts/", "ldraw/p/") if d+name in files)
-            out = set()
-            for line in arc.read(path).decode("utf8", "replace").splitlines():
-                a = line.split()
-                if not a:
+
+@cache
+def edges(key):
+    corners = mesh(key)
+    pairs = np.concatenate([corners[:, [0, 1]], corners[:, [1, 2]], corners[:, [2, 0]]])
+    return np.unique(pairs.round(3), axis=0)
+
+
+def turned(points, pivot, degrees):
+    """Turn about the robot's cross axis. A positive angle takes a foot forward."""
+    c, s = np.cos(np.radians(degrees)), np.sin(np.radians(degrees))
+    return (points - pivot) @ np.array([[1, 0, 0], [0, c, s], [0, -s, c]]) + pivot
+
+
+def crossings(lines, target):
+    """Where edges run through another surface. Parts that only lie flush do not count."""
+    start, run = lines[:, 0], lines[:, 1] - lines[:, 0]
+    rays = o3d.core.Tensor(np.concatenate([start, run], axis=1).astype('float32'))
+    hit = target.cast_rays(rays, nthreads=1)['t_hit'].numpy()
+    inside = (hit > .01) & (hit < .99)
+    return start[inside] + hit[inside, None] * run[inside]
+
+
+@cache
+def single(key):
+    return scene([mesh(key)])
+
+
+def meet(moving, fixed, pivot, degrees):
+    """The pairs (moving, fixed) that run into each other after this turn."""
+    found = set()
+    for i in moving:
+        points = turned(vertices(i), pivot, degrees)
+        low, high = points.min(axis=0) + .5, points.max(axis=0) - .5
+        for j in fixed:
+            if np.any(vertices(j).max(axis=0) < low) or np.any(vertices(j).min(axis=0) > high):
+                continue
+            back = turned(edges(j), pivot, -degrees)
+            hits = np.concatenate([crossings(turned(edges(i), pivot, degrees), single(j)),
+                                   turned(crossings(back, single(i)), pivot, degrees)])
+            # Faces that slide on one another share a plane across the turning axis.
+            if len(hits) and np.ptp(hits[:, 0]) > .1:
+                found.add((i, j))
+    return found
+
+
+def added(*names):
+    """Parts of the steps with these names, or whose names start this way when ending in a dash."""
+    return [i for name, frame in STAGE.items() if name in names or name.startswith(tuple(n for n in names if n[-1] == '-'))
+            for i in frame.step['refs']]
+
+
+def turns():
+    """The head, the hind legs and the paddle on the back move freely as far as needed.
+
+    The hind feet go forward by about 45 degrees when Puppy lies down and back when it stretches.
+    """
+    robot = [i for i in PARTS if i not in BONE]
+    motor, = find('95648')
+    neck, hub, rocker = (centre(find(name)[k]) for name, k in (('3737', 0), ('94925', 0), ('32184', 0)))
+    bar = centre(added('rocker')[1])
+    head = added('neck-gear', 'neck-gear-join', 'head-', 'colour-', 'strap-', 'battery', 'temple-', 'ear-')
+    legs = added('hind-')
+    back = added('rocker', 'rocker-join', 'links', 'paddle-')
+    back += [i for i in find('6590') if i not in back and np.allclose(centre(i)[1:], bar[1:])]
+    for name, moving, pivot, angles in (('Head', head, neck, range(-20, 21, 5)),
+                                        ('Hind legs', legs, hub, range(-80, 46, 5)),
+                                        ('Back paddle', back, bar, range(-14, 1, 2))):
+        fixed = [i for i in robot if i not in moving and not (name == 'Back paddle' and i == motor)]
+        rest = meet(moving, fixed, pivot, 0)
+        for angle in angles:
+            # The small and the large gears stay in mesh while the head turns.
+            hits = {(i, j) for i, j in meet(moving, fixed, pivot, angle) - rest
+                    if not (i in find('32498') and j in find('32270'))}
+            require(not hits, (name, angle, sorted(hits)))
+        print(f'{name}: {len(moving)} parts turn freely from {angles[0]} to {angles[-1]} degrees')
+    lever = find('32184')
+    gap = [float(min(distance(single(motor), turned(vertices(i), bar, a)).min() for i in lever)) for a in (0, -8)]
+    require(gap[0] > 1 and gap[1] < .5, ('The paddle must press the touch sensor', gap))
+    print(f'The paddle reaches the red button after {gap[0] / 25 * 10:.1f} mm')
+
+
+def wire_check(name, cable):
+    """Check the drawn flat section, direction, bend and both keyed ends."""
+    first, last = cable[1]
+    centres, rings = leads.profile(cable)
+    width = rings[:, 4] - rings[:, 13]
+    require(np.allclose(np.linalg.norm(width, axis=1), 16), 'Cable width on ' + name)
+    require(np.allclose(np.linalg.norm(rings[:, 8] - rings[:, 0], axis=1), 6), 'Cable thickness on ' + name)
+    for index, pose in ((0, first), (-1, last)):
+        require(np.allclose(centres[index], leads.wire_end(pose)), 'Cable end on ' + name)
+        require(np.allclose(width[index], 16 * pose[:3, 0]), 'Ribbon reversed on ' + name)
+    tangent = unit(np.diff(centres, axis=0))
+    rate = np.linalg.norm(np.diff(tangent, axis=0), axis=1)
+    radius = .5 * np.linalg.norm(centres[2:] - centres[:-2], axis=1) / np.maximum(rate, 1e-9)
+    require(radius.min() > 8, 'Bend within the ribbon on ' + name)
+    require(np.all((np.diff(rings, axis=0) * tangent[:, None]).sum(axis=2) > 0), 'Cable folded on ' + name)
+    return centres, rings, float(radius.min())
+
+
+def release_pads(pose):
+    """Room for a fingertip above the latch lip of a 933c01 plug, or for a fingernail from either side."""
+    boxes = {'above': np.mgrid[2:10:1, 20:45:1, 14:19:1],
+             'left': np.mgrid[-34:10:1, 20:30:1, 14:19:1],
+             'right': np.mgrid[2:46:1, 20:30:1, 14:19:1]}
+    return {side: placed(box.reshape(3, -1).T, pose) for side, box in boxes.items()}
+
+
+def cables():
+    """Check every lead in each of its positions, also while one end is still loose."""
+    items = {i: (name[:-4], int(LINES[i].split()[1]), m) for i, (name, m) in PARTS.items()}
+    ground = max(vertices(i)[:, 1].max() for i in find('2815'))
+    body, plugs, points = {}, {}, {}
+    seen = defaultdict(list)
+    for frame in FRAMES:
+        for name in frame.step.get('routes', []):
+            seen[name].append(frame)
+    require(set(seen) == set(PLAN['routes']), 'A lead is never drawn')
+    pairs = {tuple(sorted((a, b))) for frame in FRAMES for a in frame.step.get('routes', [])
+             for b in frame.step.get('routes', []) if a != b}
+    for name, route in PLAN['routes'].items():
+        loose = route.get('loose', False)
+        cable = leads.lead(route, items)
+        centres, rings, bend = wire_check(name, cable)
+        _, shells = leads.cable_mesh(cable)
+        span = np.linspace(0, 1, 11)[:, None]
+        broad = [rings[:, a, None] * (1 - span) + rings[:, b, None] * span for a, b in ((8, 9), (17, 0))]
+        flat = np.concatenate([rings, *broad], axis=1).reshape(-1, 3)
+        # Parts are only ever added, so the last step with this lead holds them all.
+        present = [i for i in seen[name][-1].assembled if i not in BONE]
+        gap = distance(scene(mesh(i) for i in present), flat).min()
+        require(gap > .5, (name, 'Lead touches the robot', gap))
+        start = STAGE[route['first']]
+        ends = [(0, route['device']), (1, BRICK)][:1 if loose else 2]
+        for end, own in ends:
+            shell, pose = np.unique(shells[end].reshape(-1, 3), axis=0), cable[1][end]
+            require(distance(single(own), shell).min() < .1, 'Plug misses its socket on ' + name)
+            around = scene(mesh(i) for i in present if i != own)
+            require(distance(around, shell).min() > .5, (name, own, 'Plug fouls other parts'))
+        latch = []
+        for end in route['ends']:
+            own, pose = (route['device'], BRICK)[end], cable[1][end]
+            shell = np.unique(shells[end].reshape(-1, 3), axis=0)
+            # The other leads bend aside. Their plugs do not.
+            others = [plugs[k] for k in start.step['routes'] if k != name and k in plugs]
+            nearby = [scene(mesh(i) for i in start.assembled if i != own), *others]
+            room = [side for side, pad in release_pads(pose).items()
+                    if all(distance(target, pad).min() > .5 for target in [single(own), *nearby])]
+            require(room, (name, own, 'No room for the latch'))
+            latch.append(f"{('device', 'EV3')[end]} latch free {'/'.join(room)}")
+            # A seated plug is 28 LDU deep in its socket.
+            approach = shell + np.linspace(32 * pose[:3, 2], np.zeros(3), 33)[:, None, :]
+            for target in nearby:
+                clear = distance(target, approach).min()
+                require(clear > .5, (name, own, 'Blocked plug', clear))
+        length = np.linalg.norm(np.diff(centres, axis=0), axis=1).sum() + 66
+        require(length < 25 * route['cm'], (name, 'Lead too short', length / 25))
+        floor = ground - max(rings[..., 1].max(), *(shell[..., 1].max() for shell in shells))
+        require(floor > 8, (name, 'Lead near the floor', floor))
+        body[name] = scene([leads.surface(rings), *shells])
+        plugs[name] = scene(shells[:len(ends)])
+        points[name] = np.concatenate([flat, *(np.unique(s.reshape(-1, 3), axis=0) for s in shells)])
+        print(f"{name}: {route['cm']} cm lead, {length / 25:.1f} cm used, gap {gap:.1f}, "
+              f'bend radius {bend:.1f}, floor {floor:.0f} LDU', *latch)
+    for a, b in sorted(pairs):
+        gap = distance(body[a], points[b]).min()
+        require(gap > .5, (a, b, 'Leads touch', gap))
+    print(len(pairs), 'pairs of leads lie clear of each other')
+    # Parts fitted later slide past the leads that are plugged in at both ends.
+    # A lead with a loose end is held aside, as the steps say.
+    moves = 0
+    for frame in FRAMES:
+        for group, offset in frame.pull:
+            for name in frame.step.get('routes', []):
+                if not np.any(offset) or PLAN['routes'][name].get('loose') or BONE & set(group):
                     continue
-                if a[0] in ("3", "4"):
-                    out.update(tuple(map(float, a[j:j+3])) for j in range(2, len(a), 3))
-                if a[0] == "1":
-                    child = a[-1].lower().replace(chr(92), "/")
-                    row = (child, None, list(map(float, a[2:5])), list(map(float, a[5:14])))
-                    out.update(point(row, *v) for v in vertices(child))
-            return out
-
-        contact, others = [], []
-        for step, (_, rows) in enumerate(groups, 1):
-            for r in rows:
-                y = max(point(r, *v)[1] for v in vertices(r[0]+".dat"))
-                if r[0] == "2815" or (step == 1 and r[0] != "6558"):
-                    contact.append(y)
-                elif step != 1:
-                    others.append(y)
-        if len(contact) != 13 or max(contact)-min(contact) > .002 or max(others) >= min(contact):
-            raise ValueError(("ground", contact, max(others)))
-        print(f"Four tyre and nine bone surfaces at y={max(contact):.3f} LDU, "
-              f"next robot part {min(contact)-max(others):.3f} LDU clear")
+                path = points[name] - np.linspace(offset, np.zeros(3), 21)[:, None, :]
+                clear = distance(scene(mesh(i) for i in group), path[:, ::3]).min()
+                require(clear > .5, (frame.step['id'], name, 'A part pushes on this lead', clear))
+                moves += 1
+    print(moves, 'later moves clear the leads')
 
 
-pivot = point(one(3737))
-idler = point(one("3648b"))
-brick = one("95646c01")
-sensor = one(95650)
-
-
-def neck():
-    # With a tooth at local +X on both gear designs, half a 12T pitch
-    # puts a gap opposite a 36T tooth. Compare actual output orientations.
-    little, big = parts(32270), parts(32498)
-    if len(little) != 2 or len(big) != 2:
-        raise ValueError("Two matched pairs required")
-    for small, large in zip(little, big):
-        near(point(large, -60), point(small), "gear centres and phase")
-        near(point(large, -60+20*cos(radians(15)), -20*sin(radians(15))),
-             point(small, 20), "12T gap")
-        near(point(small)[1:], idler[1:], "7L axis")
-        near(point(large)[1:], pivot[1:], "10L axis")
-    near(point(one(4716), 0, -40), idler, "worm offset")
-    for depth, y in ((0, 90), (20, 70)):
-        # Pins were added in pairs at either end of each head rail.
-        pins = [r for r in parts(2780, 29, 32) if abs(r[3][0]) < .01]
-        matches([point(r, depth) for r in pins],
-                [point(brick, x, y, z) for x in (-60, -20, 20, 60) for z in (-120, 120)],
-                "EV3 back plate pin")
-    matches([point(r, -10) for r in parts(43093, 29, 32)],
-            centres(32523, 29, 32), "3L support centres")
-    matches([point(r, 10) for r in parts(43093, 29, 32)],
-            [point(r, 0, -20) for r in parts(42003, 29, 32)], "mount axle ends")
-    for pid, offset in ((3673, 0), (2780, 40)):
-        matches(centres(pid, 35, 36, 37, 38),
-                [point(brick, x, offset, 80) for x in (-90, 90)], "ear hole")
-    for r in parts(87082):
-        near(point(r)[1:], point(brick, 0, 0, 80)[1:], "knuckle centre")
-        near(point(r, 0, 20)[1:], point(r)[1:], "knuckle bore axis")
-    for r in parts(32348, 29, 32):
-        near(point(r, 48, 0, 96)[1:], pivot[1:], "neck bend")
-    print("Neck, worm, 12T/36T phase, eight EV3 pins and ear pivots agree")
-
-
-def hinges():
-    sock = one(92911)
-    near(point(sock), point(one(99948)), "ball")
-    near(point(sock, 20, 0, 40), point(one(6558, 8)), "socket pin")
-    near(point(sock, -20, 0, 40), point(one(4519, 8)), "socket shaft")
-    for r in parts(32348, 8):
-        near(point(r, 48, 0, 96)[1:], point(one(4519, 8))[1:], "tail elbow")
-        near(point(r, 16, 0, 72)[1:], point(one(6558, 8))[1:], "tail elbow pin")
-    cross = one(32184, 7)
-    near(point(cross, 0, -20), point(one(32073, 7)), "upper rocker")
-    near(point(cross, 0, 20), point(one(44294, 7)), "lower rocker")
-    near(point(one(95648), 0, 0, 20), point(one(32073, 5)), "sensor hinge")
-    near(point(one(95648)), point(one(60485, 6)), "sensor shaft")
-    for stage, side in ((6, 1), (9, -1)):
-        # The outer teeth on the 9L shaft clear the 11L rails by one pitch.
-        matches(centres(41669, stage),
-                [point(one(44294, 6), side*60), point(one(60485, 6), side*80)],
-                "7L and 9L axle end teeth")
-        near(point(one(32525, stage), 0, 0, -60), point(one(60485, 6), side*60),
-             "9L axle through rail")
-    for key in (87080, 87086):
-        r = one(key)
-        near(point(r, 0, 0, 60)[1:], point(one(32073, 7))[1:], "paddle pivot")
-        for link in parts(60483, 15):
-            near(point(r, 0, 0, 40)[1:], point(link, 0, 0, 20)[1:], "paddle link")
-    print("Tail socket, two sensor holes and both paddle pivots agree")
-
-
-def legs():
-    motors = parts(95658)
-    matches([point(r, 20) for r in parts(32054, 10, 14)],
-            [point(m, 0, -60, z) for m in motors for z in (-40, -80)],
-            "motor upright red pin")
-    matches(centres(6558, 10, 14),
-            [point(m, s*20, 0, z) for m, s in zip(motors, (1,-1), strict=True)
-             for z in (-140,-180)], "floor to motor")
-    matches(centres(3705, 25, 28),
-            [point(m, s*30) for m, s in zip(motors, (-1,1), strict=True)],
-            "rear axle to motor")
-    matches(centres(94925),
-            [point(m, s*60) for m, s in zip(motors, (-1,1), strict=True)],
-            "rear axle to gear")
-    crossbar = one(32525, 20)
-    corners = parts(55615, 20)
-    matches([point(r, 0, 20, z) for r in corners for z in (0,40)],
-            [point(crossbar, 0, 0, z) for z in (-100,-60,60,100)], "crossbar")
-    matches([point(r, 0, y, -20) for r in corners for y in (0,-40)],
-            [point(r, 0, 0, z) for r in parts(40490, 19, 22) for z in (-80,-40)],
-            "crossbar to front leg")
-    for step in (19,22):
-        pulley = one("4185a", step)
-        near(point(pulley, 0, -20)[1:], point(parts(2780, step)[-1])[1:], "upper pin")
-        near(point(pulley, 0, 20)[1:], point(one(6558, step))[1:], "lower pin")
-    print("Both motor brackets, rear axles, crossbar corner pegs and front pulley holes agree")
-
-
-def axle_keys():
-    # Work in the pitched frame of the exported part. At the bent
-    # supports the cross holes follow the short end of each beam.
-    rocker = one(32184, 7)[3][1::3]
-    for shaft in (one(32073, 7), one(44294, 7)):
-        near(shaft[3][1::3], rocker, "tail rocker key")
-    for link in parts(60483, 15):
-        near(tuple(-v for v in link[3][0::3]), rocker, "switch link key")
-    for beam in parts(32348, 8):
-        toe = tuple(-.8*x-.6*z for x,z in zip(beam[3][0::3], beam[3][2::3]))
-        near(one(4519, 8)[3][1::3], toe, "tail elbow key")
-    for stage in (29, 32):
-        near(one(4519, stage)[3][1::3], tuple(-v for v in one(32348,stage)[3][2::3]),
-             "head rail key")
-    near(one(32073, 30)[3][1::3], tuple(-v for v in one(95650)[3][2::3]),
-         "colour sensor key")
-    for shaft in parts(32062, 19, 21):
-        beam = one(32271,18)[3]
-        toe = tuple(.8*x+.6*z for x,z in zip(beam[0::3], beam[2::3]))
-        near(shaft[3][1::3], toe, "knee key")
-    for pin in parts(43093, 19, 21, 22):
-        near(tuple(-v for v in pin[3][1::3]), one("4185a",19)[3][1::3],
-             "front leg and pulley key")
-    print("Tail rocker, knee, front pulley and head shaft flats agree")
-
-
-def leads():
-    # LDraw 54732b and 11035 openings. Rotate the head and its sensor
-    # together. A chord is a necessary lower bound on cable length.
-    motor_a, motor_d = parts(95658)
-    test = {
-        "A": (motor_a, (0, -59, -239), (-57, 18, 139), 250),
-        "D": (motor_d, (0, -59, -239), (27, 18, 139), 250),
-        "C": (one(99455), (0, -2, 181), (-1, 18, 139), 350),
-        "1": (one(95648), (0, -46, 29), (-57, 18, -139), 250),
-        "4": (sensor, (0, -46, 29), (57, 18, -139), 250),
-    }
-
-    def tilt(p, a):
-        x, y, z = (p[k]-pivot[k] for k in range(3))
-        return pivot[0]+x, pivot[1]+y*cos(a)-z*sin(a), pivot[2]+z*cos(a)+y*sin(a)
-
-    for port, (device, start, end, length) in test.items():
-        spans = []
-        for angle in range(-20, 21):
-            a = radians(angle)
-            p, q = point(device, *start), point(brick, *end)
-            spans.append(.4*dist(tilt(p, a) if port == "4" else p, tilt(q, a)))
-        if max(spans) >= length:
-            raise ValueError((port, max(spans), length))
-        print(f"{port} chord {min(spans):.1f} to {max(spans):.1f} mm, lead {length} mm")
-
-
-def head():
-    # The shaft lies outside both oriented bounding boxes. Distances to
-    # the pivot cylinder are invariant for any rotation about its axis.
-    for part, name, bounds in (
-        (brick, "EV3", ((-90, 90), (-19, 108), (-139, 139))),
-        (sensor, "Colour sensor", ((-30, 30), (-69, 9), (-70, 29))),
-    ):
-        local = [sum(part[3][3*j+i]*(pivot[j]-part[2][j]) for j in range(3)) for i in range(3)]
-        if abs(part[3][0]) < .99999:
-            raise ValueError("Head boxes must be parallel to the neck shaft")
-        gap = dist(local[1:], [max(lo, min(x, hi)) for x, (lo, hi) in zip(local[1:], bounds[1:])])-47
-        if gap <= 0:
-            raise ValueError((name, gap))
-        print(f"{name} to 36T tip cylinder at least {gap:.2f} LDU")
-
-
-if __name__ == "__main__":
-    ground()
-    axle_keys()
-    neck()
-    hinges()
-    legs()
-    head()
-    leads()
+if __name__ == '__main__':
+    seats()
+    turns()
+    cables()
