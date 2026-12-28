@@ -53,7 +53,7 @@ Every guide opens on **0 · Overview**, so the builder sees which robot this is 
 
 **The rechargeable battery is the default and six AA batteries are the backup.** Design every robot so that both fit. A robot that can't take the rechargeable battery needs a very strong argument, written down with the model. An original author's design that we show unchanged can be such a case.
 
-1. The rechargeable battery is 18 LDU (about 7 mm) deeper than the AA lid. Keep the space under the lid free, or carry the EV3 on beams outside the deeper part. No cable may run between the battery and a part next to it.
+1. The rechargeable battery is 18 LDU (about 7 mm) deeper than the AA lid. Keep the space under the lid free, or carry the EV3 on beams outside the deeper part. A cable may pass under the battery only where a gap stays free around it with the rechargeable battery in. It must never be pinched between the battery and another part.
 2. The charging plug must reach the battery on the finished robot. The socket is in the middle below ports 1 to 4. Keep the way in front of it free, 30 mm long and 8 mm wide. A loose part that swings aside by hand may hang there.
 3. The AA lid should open and the battery should come out without taking anything off. Keep the EV3 easy to lift out where that isn't possible.
 4. Run `python tools/routine-check/battery.py cad/.../model.ldr` on the finished model. It checks the fit of both batteries, the charging plug and the way out.

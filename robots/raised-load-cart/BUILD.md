@@ -16,9 +16,9 @@
 
 A moving load makes starts and stops an experiment in inertia.
 
-- The tall side supports hold the EV3 above the axle as the load.
-- The steel ball at the back lets the raised cart turn on the spot.
-- Two small rollers at the front catch the cart when it tips forward.
+- The EV3 is the load. Tall supports hold it high above the wheels.
+- When it brakes hard, it can tip forward. Two small rollers at the front catch it.
+- It turns on the spot, because a steel ball holds up the back.
 
 Choose the rechargeable pack first. Charge it on the cart under ports 1–4. Lift off the EV3 unit to change the six AA backup cells.
 
@@ -40,9 +40,9 @@ Start slowly, as hard braking can tip the cart onto its rollers.
 
 En last gjør start og stopp til et forsøk med treghet.
 
-- De høye sidestøttene holder EV3-klossen over akselen som last.
-- Stålkulen bak gjør at den høye vognen kan snu på stedet.
-- To små ruller foran tar imot vognen når den vipper forover.
+- EV3-klossen er selve lasten. Høye støtter holder den høyt over hjulene.
+- Når den bråbremser, kan den tippe framover. To små ruller foran tar den imot.
+- Den snur på stedet fordi en stålkule bærer bakenden.
 
 Bruk helst den oppladbare batteripakken. Lad den på vognen under portene 1–4. Bruker du seks AA-batterier som reserve, må du løfte av EV3-delen for å bytte dem.
 
@@ -64,9 +64,9 @@ Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 
 Груз позволяет исследовать инерцию при старте и остановке.
 
-- Высокие боковые опоры держат сам блок EV3 над осью в качестве груза.
-- Задний стальной шарик позволяет высокой тележке разворачиваться на месте.
-- Два маленьких ролика спереди подхватывают тележку, если она клюёт носом.
+- Груз — это сам блок EV3. Высокие опоры держат его над колёсами.
+- При резком торможении она может наклониться вперёд. Её подхватят два маленьких ролика.
+- Она разворачивается на месте: сзади её держит стальной шарик.
 
 Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть с EV3.
 
@@ -88,9 +88,9 @@ Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 
 Mit einer Ladung werden Anfahren und Bremsen zum Versuch über Trägheit.
 
-- Die hohen Seitenstützen halten den EV3 als Last über der Achse.
-- Mit der Stahlkugel hinten kann der hohe Wagen auf der Stelle drehen.
-- Zwei kleine Rollen vorn fangen den Wagen ab, wenn er nach vorn kippt.
+- Der EV3 selbst ist die Ladung. Hohe Stützen halten ihn weit über den Rädern.
+- Beim starken Bremsen kann er nach vorn kippen. Zwei kleine Rollen fangen ihn auf.
+- Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel.
 
 Nutze am besten den Akku. Lade ihn am Wagen unter den Anschlüssen 1–4. Wenn du ersatzweise sechs AA-Batterien verwendest, hebe zum Wechseln das EV3-Oberteil ab.
 

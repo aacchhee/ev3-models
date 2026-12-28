@@ -16,9 +16,9 @@
 
 A tall two-wheel rover with a steel ball under its ultrasonic sensor.
 
-- The EV3 stands upright and leaves room for a short nose above the steel ball.
-- The ultrasonic sensor in the nose measures the distance straight ahead.
-- In its program it rolls towards a tall object in short moves and measures before each one.
+- The EV3 stands upright, so its screen faces forward.
+- The ultrasonic sensor in the short nose measures the distance straight ahead.
+- It turns on the spot, because a steel ball holds up the nose.
 
 Prefer the rechargeable pack. To charge it in place, switch off the EV3, rest the rover on its motors and plug in below ports 1–4. To change six backup AAs, move both motors and wheels back together.
 
@@ -34,9 +34,9 @@ To charge the pack, switch off the EV3 and rest the rover on its motors. Use the
 
 En høy tohjulsrover med en stålkule under ultralydsensoren.
 
-- EV3-en står oppreist og gir plass til en kort nese over stålkulen.
-- Ultralydsensoren i nesen måler avstanden rett frem.
-- I programmet kjører den mot en høy gjenstand i korte etapper og måler avstanden før hver av dem.
+- EV3-klossen står på høykant, så skjermen vender forover.
+- Ultralydsensoren i den korte nesen måler avstanden rett fram.
+- Den snur på stedet fordi en stålkule bærer nesen.
 
 Bruk helst det oppladbare batteriet. Lad det på roveren ved å slå av EV3-en, legge roveren på motorene og koble til laderen under portene 1–4. Flytt motorer og hjul bakover samlet for å bytte de seks AA-batteriene.
 
@@ -52,9 +52,9 @@ Slå av EV3-en og legg roveren på motorene for å lade batteripakken. Bruk den 
 
 Высокий двухколёсный ровер со стальным шариком под ультразвуковым датчиком.
 
-- Блок EV3 стоит вертикально, а над стальным шариком помещается короткий нос.
-- Ультразвуковой датчик на носу измеряет расстояние прямо перед роботом.
-- По программе он короткими отрезками приближается к высокому предмету и перед каждым измеряет расстояние.
+- Блок EV3 стоит вертикально, поэтому экран смотрит вперёд.
+- Ультразвуковой датчик на коротком носу измеряет расстояние прямо перед роботом.
+- Он разворачивается на месте: нос держит стальной шарик.
 
 Лучше использовать аккумулятор. Чтобы зарядить его на ровере, выключите EV3, положите ровер на моторы и подключите зарядное устройство под портами 1–4. Для замены шести запасных батареек AA отодвиньте оба мотора с колёсами назад.
 
@@ -70,9 +70,9 @@ Slå av EV3-en og legg roveren på motorene for å lade batteripakken. Bruk den 
 
 Ein hoher Rover mit zwei Rädern und einer Stahlkugel unter dem Ultraschallsensor.
 
-- Der EV3 steht aufrecht und lässt Platz für eine kurze Nase über der Stahlkugel.
-- Der Ultraschallsensor in der Nase misst den Abstand geradeaus.
-- In seinem Programm fährt er in kurzen Etappen auf einen hohen Gegenstand zu und misst vor jeder den Abstand.
+- Der EV3 steht hochkant, darum zeigt sein Bildschirm nach vorn.
+- Der Ultraschallsensor in der kurzen Nase misst den Abstand geradeaus.
+- Er dreht auf der Stelle, denn eine Stahlkugel trägt die Nase.
 
 Nimm am besten den Akku. Um ihn am Rover zu laden, schalte den EV3 aus, lege den Rover auf die Motoren und schließe das Ladegerät unter den Anschlüssen 1–4 an. Schiebe zum Wechsel der sechs AA-Batterien beide Motoren samt Rädern zurück.
 

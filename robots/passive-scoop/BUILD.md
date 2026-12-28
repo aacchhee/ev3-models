@@ -16,9 +16,9 @@
 
 The two fixed arms can push an upright wheel. The sensor above them looks for tall obstacles.
 
-- The two low, fixed arms push an upright wheel without a third motor.
-- A beam with nine holes keeps both arms the same distance apart.
-- The ultrasonic sensor stands on an arch and looks over the load for tall obstacles.
+- Two fixed arms push a wheel that stands upright. They need no motor of their own.
+- The ultrasonic sensor sits high on a tower and looks over the arms. It can miss low objects.
+- It turns on the spot, because a steel ball holds up the back.
 
 Use the rechargeable EV3 pack. Charge it in place below ports 1–4. To change the six backup AA cells, remove the rear support, move both motors apart and lift off the scoop. Leave all leads connected.
 
@@ -36,9 +36,9 @@ Push things only forwards and turn gently. They slip out when the robot reverses
 
 De to faste armene kan skyve et stående hjul. Sensoren over dem ser etter høye hindringer.
 
-- De to lave, faste armene skyver et stående hjul uten en tredje motor.
-- En bjelke med ni hull holder de to armene like langt fra hverandre.
-- Ultralydsensoren står på en bue og ser over lasten etter høye hindringer.
+- To faste armer skyver et stående hjul. De trenger ingen egen motor.
+- Ultralydsensoren sitter høyt på et tårn og ser over armene. Den kan overse lave ting.
+- Den snur på stedet fordi en stålkule bærer bakenden.
 
 Bruk den oppladbare EV3-batteripakken. Lad den i klossen under portene 1–4. For å bytte de seks AA-batteriene tar du av bakstøtten, trekker motorene fra hverandre og løfter av skuffen. La alle kablene sitte i.
 
@@ -56,9 +56,9 @@ Skyv ting bare forover, og sving forsiktig. De glir ut når roboten rygger.
 
 Две неподвижные лапы могут толкать стоящее колесо. Датчик над ними замечает высокие препятствия.
 
-- Две низкие неподвижные лапы толкают стоящее колесо без третьего мотора.
-- Балка с девятью отверстиями удерживает лапы на одинаковом расстоянии друг от друга.
-- Ультразвуковой датчик стоит на арке и смотрит поверх груза, нет ли впереди высокого препятствия.
+- Две неподвижные лапы толкают стоящее колесо. Отдельный мотор им не нужен.
+- Ультразвуковой датчик стоит на высокой башне и смотрит поверх лап. Низкие предметы он может не заметить.
+- Он разворачивается на месте: сзади его держит стальной шарик.
 
 Используйте аккумулятор EV3. Заряжайте его на месте через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите заднюю опору, раздвиньте моторы и снимите лапы. Оставьте все кабели подключёнными.
 
@@ -76,9 +76,9 @@ Skyv ting bare forover, og sving forsiktig. De glir ut når roboten rygger.
 
 Die beiden festen Arme können ein aufrecht stehendes Rad schieben. Der Sensor darüber erkennt hohe Hindernisse.
 
-- Die beiden niedrigen, starren Arme schieben ein aufrecht stehendes Rad ohne dritten Motor.
-- Ein Balken mit neun Löchern hält beide Arme im gleichen Abstand.
-- Der Ultraschallsensor steht auf einem Bogen und sucht über die Ladung hinweg nach hohen Hindernissen.
+- Zwei feste Arme schieben ein stehendes Rad. Sie brauchen keinen eigenen Motor.
+- Der Ultraschallsensor sitzt hoch auf einem Turm und schaut über die Arme. Niedrige Dinge kann er übersehen.
+- Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel.
 
 Nimm den EV3-Akku. Lade ihn eingebaut unter den Anschlüssen 1–4. Zum Wechseln der sechs AA-Ersatzbatterien nimm die hintere Stütze ab, ziehe die Motoren auseinander und hebe die Schaufel ab. Lass alle Kabel eingesteckt.
 
