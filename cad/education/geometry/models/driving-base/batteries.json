@@ -50,19 +50,19 @@
     {
       "id": "batteries-cables",
       "text": [
-        ["Only with modules: unplug their cables from inputs 1–4 and output A.", "Cables B and C stay plugged in.", "The other modules stay on the robot."],
-        ["Bare med moduler: Trekk kablene deres ut av inngang 1–4 og utgang A.", "Kabel B og C blir sittende.", "De andre modulene blir sittende på roboten."],
-        ["Только с модулями: отсоедините их кабели от входов 1–4 и выхода A.", "Кабели B и C не отсоединяйте.", "Остальные модули остаются на роботе."],
-        ["Nur mit Modulen: Ziehe ihre Kabel aus den Eingängen 1–4 und dem Ausgang A.", "Kabel B und C bleiben stecken.", "Die anderen Module bleiben am Roboter."]
+        ["Only with modules: unplug their cables from ports 1–4 and A.", "Cables B and C stay plugged in.", "The other modules stay on the robot."],
+        ["Bare med moduler: Trekk kablene deres ut av port 1–4 og A.", "Kabel B og C blir sittende.", "De andre modulene blir sittende på roboten."],
+        ["Только с модулями: отсоедините их кабели от портов 1–4 и A.", "Кабели B и C не отсоединяйте.", "Остальные модули остаются на роботе."],
+        ["Nur mit Modulen: Ziehe ihre Kabel aus den Anschlüssen 1–4 und A.", "Kabel B und C bleiben stecken.", "Die anderen Module bleiben am Roboter."]
       ],
       "eye": [-0.35, -1, -0.45],
-      "unplug": ["1", "2", "3", "4", "A"],
+      "unplug": {"1": 902, "2": 905, "3": 906, "4": 903, "A": 4},
       "tags": [
-        ["1", [-57, -196.58, -224.78], 0, -60, 905],
+        ["1", [-57, -196.58, -224.78], 0, -60, 902],
         ["2", [-19, -196.58, -224.78], 0, -60, 905],
-        ["3", [19, -196.58, -224.78], 0, -60, 905],
-        ["4", [57, -196.58, -224.78], 0, -60, 905],
-        ["A", [-57, -204.62, 53.11], 0, -60, 905]
+        ["3", [19, -196.58, -224.78], 0, -60, 906],
+        ["4", [57, -196.58, -224.78], 0, -60, 903],
+        ["A", [-57, -204.62, 53.11], 0, -60, 4]
       ]
     },
     {
@@ -181,7 +181,7 @@
         ],
         [
           "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt {batteries-ev3} bis Schritt {batteries-gyro}.",
-          "Beginne mit dem EV3. A–D zeigen zu den Gabeln.",
+          "Beginne mit dem EV3. Die Anschlüsse A–D zeigen zu den Gabeln.",
           "Vergleiche die Kabel mit den Schritten {left-cable} und {right-cable} und mit dem letzten Schritt jedes Moduls."
         ]
       ],

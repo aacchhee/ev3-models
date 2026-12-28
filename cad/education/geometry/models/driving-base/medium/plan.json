@@ -981,10 +981,10 @@
       "id": "medium-08",
       "refs": [],
       "text": [
-        ["With the EV3 off, bring the plug up behind the white brace.", "Connect it to A.", "Keep the cable clear of the tyre and knob wheels."],
-        ["Slå av EV3 og før pluggen opp bak det hvite staget.", "Koble den til A.", "Hold kabelen unna dekket og knasthjulene."],
+        ["With the EV3 off, bring the plug up behind the white brace.", "Connect it to port A.", "Keep the cable clear of the tyre and knob wheels."],
+        ["Slå av EV3 og før pluggen opp bak det hvite staget.", "Koble den til port A.", "Hold kabelen unna dekket og knasthjulene."],
         ["Выключите EV3 и поднимите штекер за белой распоркой.", "Вставьте его в порт A.", "Отведите кабель от шины и шестерён."],
-        ["Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.", "Stecke ihn in A.", "Halte das Kabel von Reifen und Knopfrädern fern."]
+        ["Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.", "Stecke ihn in Anschluss A.", "Halte das Kabel von Reifen und Knopfrädern fern."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,

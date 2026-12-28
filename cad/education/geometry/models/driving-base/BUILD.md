@@ -386,7 +386,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 52 · [PDF page 37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=37)
 
-1. Face A–D towards the forks.
+1. Face ports A–D towards the forks.
 2. Lower the EV3 onto all four pins.
 
 ![Robot Educator step 52](../../../../../robots/driving-base/guide/52.webp)
@@ -469,14 +469,14 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 63 · [PDF page 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=44)
 
-1. Connect the left motor to B with a 35 cm cable.
+1. Connect the left motor to port B with a 35 cm cable.
 2. Loop it above the tyre and outside the brace.
 
 ![Robot Educator step 63](../../../../../robots/driving-base/guide/63.webp)
 
 ### 64 · [PDF page 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=45)
 
-1. Connect the right motor to C with a 35 cm cable.
+1. Connect the right motor to port C with a 35 cm cable.
 2. Loop it above the tyre and outside the brace.
 
 ![Robot Educator step 64](../../../../../robots/driving-base/guide/64.webp)
@@ -511,7 +511,7 @@ These steps are our own and come after the last module. They use no new parts.
 
 ### 163
 
-1. Only with modules: unplug their cables from inputs 1–4 and output A.
+1. Only with modules: unplug their cables from ports 1–4 and A.
 2. Cables B and C stay plugged in.
 3. The other modules stay on the robot.
 

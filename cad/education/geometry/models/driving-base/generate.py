@@ -544,7 +544,8 @@ def render(groups, rows, output, selection, cover):
             routes = {name: route for _, plan, _, _ in groups for name, route in plan.get("routes", {}).items()}
             found = [({**route, "fitted": name not in step.get("handled", [])}, route["colour"])
                      for name, route in leads.battery_leads(step, routes).items()]
-            return found + [(leads.unplugged(port, ends[leads.BRICK]), 905) for port in step.get("unplug", [])]
+            return found + [(leads.unplugged(port, ends[leads.BRICK]), colour)
+                            for port, colour in step.get("unplug", {}).items()]
         draw.straight = small
         battery_views(draw, batteries(groups), parts, leads_at, dest, n+1, selection, save)
 
@@ -594,7 +595,7 @@ def battery_views(draw, section, parts, leads_at, dest, first, selection, save):
                       for a, b in np.array(pull.pull(assembly.lib, rows, moves)[1], float)]
             arrows += step.get("arrows", [])
             focus = None
-            for port in step.get("unplug", []):
+            for port in step.get("unplug", {}):
                 # An arrow beside each plug, from its socket outwards.
                 plug = leads.seated(parts[leads.BRICK][0] + ".dat", at[leads.BRICK], port)
                 arrows.append([(plug @ [24, 0, z, 1])[:3] for z in (4, 105)])

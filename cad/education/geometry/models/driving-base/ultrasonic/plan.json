@@ -199,10 +199,10 @@
       "id": "ultrasonic-wire",
       "refs": [],
       "text": [
-        ["Stand the model upright.", "Plug the other end into input 4.", "Keep the cable above the floor."],
-        ["Sett modellen på hjulene igjen.", "Sett den andre enden i inngang 4.", "Hold kabelen over gulvet."],
-        ["Поставьте модель прямо.", "Подключите другой конец ко входу 4.", "Кабель не должен касаться пола."],
-        ["Stelle das Modell aufrecht.", "Stecke das andere Ende in Eingang 4.", "Halte das Kabel über dem Boden."]
+        ["Stand the model upright.", "Plug the other end into port 4.", "Keep the cable above the floor."],
+        ["Sett modellen på hjulene igjen.", "Sett den andre enden i port 4.", "Hold kabelen over gulvet."],
+        ["Поставьте модель прямо.", "Подключите другой конец к порту 4.", "Кабель не должен касаться пола."],
+        ["Stelle das Modell aufrecht.", "Stecke das andere Ende in Anschluss 4.", "Halte das Kabel über dem Boden."]
       ],
       "eye": [0.75, -0.49, -1],
       "optional": 5,

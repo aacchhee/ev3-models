@@ -1327,10 +1327,10 @@
       "id": "attach-ev3",
       "refs": [],
       "text": [
-        ["Face A–D towards the forks.", "Lower the EV3 onto all four pins."],
-        ["Vend A–D mot gaflene.", "Senk EV3 på alle fire pinnene."],
+        ["Face ports A–D towards the forks.", "Lower the EV3 onto all four pins."],
+        ["Vend portene A–D mot gaflene.", "Senk EV3 på alle fire pinnene."],
         ["Поверните порты A–D к вилкам.", "Опустите EV3 на четыре штифта."],
-        ["Richte A–D zu den Gabeln.", "Senke den EV3 auf alle vier Stifte."]
+        ["Richte die Anschlüsse A–D zu den Gabeln.", "Senke den EV3 auf alle vier Stifte."]
       ],
       "eye": [-1, -0.57, 0.85],
       "join": [73, 86],
@@ -1592,10 +1592,10 @@
       "id": "left-cable",
       "refs": [],
       "text": [
-        ["Connect the left motor to B with a 35 cm cable.", "Loop it above the tyre and outside the brace."],
-        ["Koble venstre motor til B med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
-        ["Подключите левый мотор к B кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
-        ["Verbinde den linken Motor mit B über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
+        ["Connect the left motor to port B with a 35 cm cable.", "Loop it above the tyre and outside the brace."],
+        ["Koble venstre motor til port B med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
+        ["Подключите левый мотор к порту B кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
+        ["Verbinde den linken Motor mit Anschluss B über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
       ],
       "eye": [-1, -0.72, 0.85],
       "routes": ["B"],
@@ -1613,10 +1613,10 @@
       "id": "right-cable",
       "refs": [],
       "text": [
-        ["Connect the right motor to C with a 35 cm cable.", "Loop it above the tyre and outside the brace."],
-        ["Koble høyre motor til C med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
-        ["Подключите правый мотор к C кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
-        ["Verbinde den rechten Motor mit C über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
+        ["Connect the right motor to port C with a 35 cm cable.", "Loop it above the tyre and outside the brace."],
+        ["Koble høyre motor til port C med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
+        ["Подключите правый мотор к порту C кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
+        ["Verbinde den rechten Motor mit Anschluss C über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
       ],
       "eye": [1, -0.72, 0.85],
       "routes": ["C"],

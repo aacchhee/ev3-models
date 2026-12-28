@@ -50,7 +50,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 85 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=6)
 
 1. Run the loose end back above the tyre.
-2. Plug the loose end into input 1.
+2. Plug the loose end into port 1.
 
 ![Touch sensor step 85](../../../../../../robots/driving-base/guide/85.webp)
 

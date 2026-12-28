@@ -356,7 +356,7 @@ def cable_paths(parts, routes, plans, frames, shapes):
 
     # 2. Straight entry of the real plug at each step that connects one, with 8 mm of straight
     # cable behind it, and a line to the catch. Every compatible module and lead is in place,
-    # except that the captions take off the gyro mast before inputs 2 and 3 are used.
+    # except that the captions take off the gyro mast before ports 2 and 3 are used.
     stub = [(x, y, z) for x in range(-8, 9, 4) for y in (-3, 0, 3) for z in range(14, 35, 4)]
     plug = np.concatenate([spread(lib.triangles(flat.PLUG)), stub])
     catch = np.array([(x, y, 15) for x in (-3, 0, 3) for y in range(20, 61, 2)], float)
@@ -498,7 +498,7 @@ def battery_change(parts, routes, plans, frames):
             gap = still(shapes[f"{step['id']} {name}"][1][12:-12])
             check((step["id"], name, "lead on the base", gap), gap > 4)
             closest.append((gap, step["id"], name))
-        for port in step.get("unplug", []):
+        for port in step.get("unplug", {}):
             # Each plug slides straight out, past the other modules and the leads next to it.
             pulled = flat.unplugged(port, parts[flat.BRICK])["out"]
             seat = flat.seated(*parts[flat.BRICK], port)

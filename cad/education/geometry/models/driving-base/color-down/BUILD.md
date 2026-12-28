@@ -49,7 +49,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 71 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=6)
 
 1. Gyro already fitted? Pull its mast off first.
-2. Plug the loose end into input 3.
+2. Plug the loose end into port 3.
 
 ![Colour sensor down step 71](../../../../../../robots/driving-base/guide/71.webp)
 

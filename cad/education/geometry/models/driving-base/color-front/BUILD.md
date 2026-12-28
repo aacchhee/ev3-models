@@ -51,7 +51,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Gyro already fitted? Pull its mast off first.
 2. Run the loose end back above the tyre.
-3. Plug the loose end into input 3.
+3. Plug the loose end into port 3.
 
 ![Colour sensor forward step 78](../../../../../../robots/driving-base/guide/78.webp)
 

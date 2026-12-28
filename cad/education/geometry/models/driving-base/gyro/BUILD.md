@@ -77,7 +77,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 97 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=9)
 
-1. Push the 50 cm cable into input 2 until it clicks.
+1. Push the 50 cm cable into port 2 until it clicks.
 2. Run the cable out to the left.
 3. Keep the other end loose.
 
@@ -101,7 +101,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 100 · [PDF page 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=10)
 
 1. Keep the loop clear of the ball.
-2. To charge the battery or reach inputs 2 and 3 later, pull the mast off first.
+2. To charge the battery or reach ports 2 and 3 later, pull the mast off first.
 3. Keep the sensor level and still when you switch on.
 
 ![Gyro sensor step 100](../../../../../../robots/driving-base/guide/100.webp)

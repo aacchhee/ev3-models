@@ -173,10 +173,10 @@
       "id": "touch-wire",
       "refs": [],
       "text": [
-        ["Run the loose end back above the tyre.", "Plug the loose end into input 1."],
-        ["Før den løse enden bakover over dekket.", "Sett den løse enden i inngang 1."],
-        ["Проведите свободный конец назад над шиной.", "Подключите свободный конец ко входу 1."],
-        ["Führe das lose Ende über dem Reifen nach hinten.", "Stecke das lose Ende in Eingang 1."]
+        ["Run the loose end back above the tyre.", "Plug the loose end into port 1."],
+        ["Før den løse enden bakover over dekket.", "Sett den løse enden i port 1."],
+        ["Проведите свободный конец назад над шиной.", "Подключите свободный конец к порту 1."],
+        ["Führe das lose Ende über dem Reifen nach hinten.", "Stecke das lose Ende in Anschluss 1."]
       ],
       "eye": [-1, -0.68, -1],
       "optional": 3,

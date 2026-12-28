@@ -637,10 +637,10 @@
     },
     {
       "text": [
-        "Face A–D towards the forks.\nLower the EV3 onto all four pins.",
-        "Vend A–D mot gaflene.\nSenk EV3 på alle fire pinnene.",
+        "Face ports A–D towards the forks.\nLower the EV3 onto all four pins.",
+        "Vend portene A–D mot gaflene.\nSenk EV3 på alle fire pinnene.",
         "Поверните порты A–D к вилкам.\nОпустите EV3 на четыре штифта.",
-        "Richte A–D zu den Gabeln.\nSenke den EV3 auf alle vier Stifte."
+        "Richte die Anschlüsse A–D zu den Gabeln.\nSenke den EV3 auf alle vier Stifte."
       ],
       "parts": "",
       "page": 37
@@ -747,20 +747,20 @@
     },
     {
       "text": [
-        "Connect the left motor to B with a 35 cm cable.\nLoop it above the tyre and outside the brace.",
-        "Koble venstre motor til B med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.",
-        "Подключите левый мотор к B кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.",
-        "Verbinde den linken Motor mit B über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei."
+        "Connect the left motor to port B with a 35 cm cable.\nLoop it above the tyre and outside the brace.",
+        "Koble venstre motor til port B med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.",
+        "Подключите левый мотор к порту B кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.",
+        "Verbinde den linken Motor mit Anschluss B über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei."
       ],
       "parts": "",
       "page": 44
     },
     {
       "text": [
-        "Connect the right motor to C with a 35 cm cable.\nLoop it above the tyre and outside the brace.",
-        "Koble høyre motor til C med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.",
-        "Подключите правый мотор к C кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.",
-        "Verbinde den rechten Motor mit C über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei."
+        "Connect the right motor to port C with a 35 cm cable.\nLoop it above the tyre and outside the brace.",
+        "Koble høyre motor til port C med en 35 cm kabel.\nLegg kabelen i en bue over dekket utenfor staget.",
+        "Подключите правый мотор к порту C кабелем 35 см.\nПроложите петлю над шиной снаружи распорки.",
+        "Verbinde den rechten Motor mit Anschluss C über ein 35 cm langes Kabel.\nLege die Schlaufe über den Reifen außen an der Strebe vorbei."
       ],
       "parts": "",
       "page": 45
@@ -778,7 +778,7 @@
     {
       "text": [
         "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two studs outside.",
-        "Velg én stilling for dette fargesensorfestet.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
+        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
         "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
         "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
       ],
@@ -835,10 +835,10 @@
     },
     {
       "text": [
-        "Gyro already fitted? Pull its mast off first.\nPlug the loose end into input 3.",
-        "Er gyroen montert? Trekk av masten først.\nSett den løse enden i inngang 3.",
-        "Гироскоп уже стоит? Сначала снимите его стойку.\nПодключите свободный конец ко входу 3.",
-        "Ist der Gyrosensor schon montiert? Zieh zuerst seinen Mast ab.\nStecke das lose Ende in Eingang 3."
+        "Gyro already fitted? Pull its mast off first.\nPlug the loose end into port 3.",
+        "Er gyroen montert? Trekk av masten først.\nSett den løse enden i port 3.",
+        "Гироскоп уже стоит? Сначала снимите его стойку.\nПодключите свободный конец к порту 3.",
+        "Ist der Gyrosensor schon montiert? Zieh zuerst seinen Mast ab.\nStecke das lose Ende in Anschluss 3."
       ],
       "parts": "",
       "optional": 1,
@@ -858,7 +858,7 @@
     {
       "text": [
         "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two studs outside.",
-        "Velg én stilling for dette fargesensorfestet.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
+        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
         "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
         "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
       ],
@@ -915,10 +915,10 @@
     },
     {
       "text": [
-        "Gyro already fitted? Pull its mast off first.\nRun the loose end back above the tyre.\nPlug the loose end into input 3.",
-        "Er gyroen montert? Trekk av masten først.\nFør den løse enden bakover over dekket.\nSett den løse enden i inngang 3.",
-        "Гироскоп уже стоит? Сначала снимите его стойку.\nПроведите свободный конец назад над шиной.\nПодключите свободный конец ко входу 3.",
-        "Ist der Gyrosensor schon montiert? Zieh zuerst seinen Mast ab.\nFühre das lose Ende über dem Reifen nach hinten.\nStecke das lose Ende in Eingang 3."
+        "Gyro already fitted? Pull its mast off first.\nRun the loose end back above the tyre.\nPlug the loose end into port 3.",
+        "Er gyroen montert? Trekk av masten først.\nFør den løse enden bakover over dekket.\nSett den løse enden i port 3.",
+        "Гироскоп уже стоит? Сначала снимите его стойку.\nПроведите свободный конец назад над шиной.\nПодключите свободный конец к порту 3.",
+        "Ist der Gyrosensor schon montiert? Zieh zuerst seinen Mast ab.\nFühre das lose Ende über dem Reifen nach hinten.\nStecke das lose Ende in Anschluss 3."
       ],
       "parts": "",
       "optional": 2,
@@ -995,10 +995,10 @@
     },
     {
       "text": [
-        "Run the loose end back above the tyre.\nPlug the loose end into input 1.",
-        "Før den løse enden bakover over dekket.\nSett den løse enden i inngang 1.",
-        "Проведите свободный конец назад над шиной.\nПодключите свободный конец ко входу 1.",
-        "Führe das lose Ende über dem Reifen nach hinten.\nStecke das lose Ende in Eingang 1."
+        "Run the loose end back above the tyre.\nPlug the loose end into port 1.",
+        "Før den løse enden bakover over dekket.\nSett den løse enden i port 1.",
+        "Проведите свободный конец назад над шиной.\nПодключите свободный конец к порту 1.",
+        "Führe das lose Ende über dem Reifen nach hinten.\nStecke das lose Ende in Anschluss 1."
       ],
       "parts": "",
       "optional": 3,
@@ -1127,10 +1127,10 @@
     },
     {
       "text": [
-        "Push the 50 cm cable into input 2 until it clicks.\nRun the cable out to the left.\nKeep the other end loose.",
-        "Trykk kabelen på 50 cm inn i inngang 2 til den klikker.\nFør kabelen ut til venstre.\nLa den andre enden være løs.",
-        "Вставьте кабель длиной 50 см во вход 2 до щелчка.\nВыведите кабель влево.\nВторой конец оставьте свободным.",
-        "Stecke das 50 cm lange Kabel in Eingang 2, bis es klickt.\nFühre das Kabel nach links heraus.\nLass das andere Ende lose."
+        "Push the 50 cm cable into port 2 until it clicks.\nRun the cable out to the left.\nKeep the other end loose.",
+        "Trykk kabelen på 50 cm inn i port 2 til den klikker.\nFør kabelen ut til venstre.\nLa den andre enden være løs.",
+        "Вставьте кабель длиной 50 см в порт 2 до щелчка.\nВыведите кабель влево.\nВторой конец оставьте свободным.",
+        "Stecke das 50 cm lange Kabel in Anschluss 2, bis es klickt.\nFühre das Kabel nach links heraus.\nLass das andere Ende lose."
       ],
       "parts": "",
       "optional": 4,
@@ -1160,10 +1160,10 @@
     },
     {
       "text": [
-        "Keep the loop clear of the ball.\nTo charge the battery or reach inputs 2 and 3 later, pull the mast off first.\nKeep the sensor level and still when you switch on.",
-        "Hold løkken unna kulen.\nSkal du lade batteriet eller nå inngang 2 og 3 senere, trekker du av masten først.\nHold sensoren vannrett og i ro ved oppstart.",
-        "Петля не должна задевать шарик.\nЧтобы потом зарядить аккумулятор или добраться до входов 2 и 3, сначала снимите стойку.\nПри включении держите датчик горизонтально и неподвижно.",
-        "Halte die Schlaufe von der Kugel fern.\nZieh zuerst den Mast ab, wenn du später den Akku laden willst oder an Eingang 2 oder 3 musst.\nHalte den Sensor beim Einschalten waagerecht und ruhig."
+        "Keep the loop clear of the ball.\nTo charge the battery or reach ports 2 and 3 later, pull the mast off first.\nKeep the sensor level and still when you switch on.",
+        "Hold løkken unna kulen.\nSkal du lade batteriet eller nå port 2 og 3 senere, trekker du av masten først.\nHold sensoren vannrett og i ro ved oppstart.",
+        "Петля не должна задевать шарик.\nЧтобы потом зарядить аккумулятор или добраться до портов 2 и 3, сначала снимите стойку.\nПри включении держите датчик горизонтально и неподвижно.",
+        "Halte die Schlaufe von der Kugel fern.\nZieh zuerst den Mast ab, wenn du später den Akku laden willst oder an Anschluss 2 oder 3 musst.\nHalte den Sensor beim Einschalten waagerecht und ruhig."
       ],
       "parts": "",
       "optional": 4,
@@ -1248,10 +1248,10 @@
     },
     {
       "text": [
-        "Stand the model upright.\nPlug the other end into input 4.\nKeep the cable above the floor.",
-        "Sett modellen på hjulene igjen.\nSett den andre enden i inngang 4.\nHold kabelen over gulvet.",
-        "Поставьте модель прямо.\nПодключите другой конец ко входу 4.\nКабель не должен касаться пола.",
-        "Stelle das Modell aufrecht.\nStecke das andere Ende in Eingang 4.\nHalte das Kabel über dem Boden."
+        "Stand the model upright.\nPlug the other end into port 4.\nKeep the cable above the floor.",
+        "Sett modellen på hjulene igjen.\nSett den andre enden i port 4.\nHold kabelen over gulvet.",
+        "Поставьте модель прямо.\nПодключите другой конец к порту 4.\nКабель не должен касаться пола.",
+        "Stelle das Modell aufrecht.\nStecke das andere Ende in Anschluss 4.\nHalte das Kabel über dem Boden."
       ],
       "parts": "",
       "optional": 5,
@@ -1688,10 +1688,10 @@
     },
     {
       "text": [
-        "With the EV3 off, bring the plug up behind the white brace.\nConnect it to A.\nKeep the cable clear of the tyre and knob wheels.",
-        "Slå av EV3 og før pluggen opp bak det hvite staget.\nKoble den til A.\nHold kabelen unna dekket og knasthjulene.",
+        "With the EV3 off, bring the plug up behind the white brace.\nConnect it to port A.\nKeep the cable clear of the tyre and knob wheels.",
+        "Slå av EV3 og før pluggen opp bak det hvite staget.\nKoble den til port A.\nHold kabelen unna dekket og knasthjulene.",
         "Выключите EV3 и поднимите штекер за белой распоркой.\nВставьте его в порт A.\nОтведите кабель от шины и шестерён.",
-        "Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.\nStecke ihn in A.\nHalte das Kabel von Reifen und Knopfrädern fern."
+        "Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.\nStecke ihn in Anschluss A.\nHalte das Kabel von Reifen und Knopfrädern fern."
       ],
       "parts": "",
       "optional": 6,
@@ -1851,10 +1851,10 @@
     },
     {
       "text": [
-        "Only with modules: unplug their cables from inputs 1–4 and output A.\nCables B and C stay plugged in.\nThe other modules stay on the robot.",
-        "Bare med moduler: Trekk kablene deres ut av inngang 1–4 og utgang A.\nKabel B og C blir sittende.\nDe andre modulene blir sittende på roboten.",
-        "Только с модулями: отсоедините их кабели от входов 1–4 и выхода A.\nКабели B и C не отсоединяйте.\nОстальные модули остаются на роботе.",
-        "Nur mit Modulen: Ziehe ihre Kabel aus den Eingängen 1–4 und dem Ausgang A.\nKabel B und C bleiben stecken.\nDie anderen Module bleiben am Roboter."
+        "Only with modules: unplug their cables from ports 1–4 and A.\nCables B and C stay plugged in.\nThe other modules stay on the robot.",
+        "Bare med moduler: Trekk kablene deres ut av port 1–4 og A.\nKabel B og C blir sittende.\nDe andre modulene blir sittende på roboten.",
+        "Только с модулями: отсоедините их кабели от портов 1–4 и A.\nКабели B и C не отсоединяйте.\nОстальные модули остаются на роботе.",
+        "Nur mit Modulen: Ziehe ihre Kabel aus den Anschlüssen 1–4 und A.\nKabel B und C bleiben stecken.\nDie anderen Module bleiben am Roboter."
       ],
       "parts": "",
       "optional": 8
@@ -1924,7 +1924,7 @@
         "Put everything back in reverse order, from step 168 to step 162.\nStart with the EV3. Ports A–D face the forks.\nCompare the cables with steps 63 and 64 and with the last step of each module.",
         "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 168 til trinn 162.\nBegynn med EV3. Portene A–D vender mot gaflene.\nSammenlign kablene med trinn 63 og 64 og med siste trinn for hver modul.",
         "Соберите всё в обратном порядке, от шага 168 до шага 162.\nНачните с EV3. Порты A–D направлены к вилкам.\nСверьте кабели с шагами 63 и 64 и с последним шагом каждого модуля.",
-        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 168 bis Schritt 162.\nBeginne mit dem EV3. A–D zeigen zu den Gabeln.\nVergleiche die Kabel mit den Schritten 63 und 64 und mit dem letzten Schritt jedes Moduls."
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 168 bis Schritt 162.\nBeginne mit dem EV3. Die Anschlüsse A–D zeigen zu den Gabeln.\nVergleiche die Kabel mit den Schritten 63 und 64 und mit dem letzten Schritt jedes Moduls."
       ],
       "parts": "",
       "optional": 8

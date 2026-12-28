@@ -22,19 +22,19 @@ Each lead is a flat 6.4 × 2.4 mm ribbon between two keyed plugs with an offset 
 
 List `device` or `port` under `plugs` in `illustrations` to add a close view of that plug before and after it clicks in. `plugEyes` turns the view of one end when its lead or a part is in the way. The direction is measured from the plug, with its cable towards +Z and its catch on +Y.
 
-The side sensors and the gyro mast leave too little room for a plug and a finger once they are in place. The forward colour sensor and the touch sensor get their lead on the table at steps 76 and 83, and the gyro lead goes into input 2 at step 97 before the mast. To change the lead in input 2 or 3 later, pull the gyro mast off first.
+The side sensors and the gyro mast leave too little room for a plug and a finger once they are in place. The forward colour sensor and the touch sensor get their lead on the table at steps 76 and 83, and the gyro lead goes into port 2 at step 97 before the mast. To change the lead in port 2 or 3 later, pull the gyro mast off first.
 
 ## Changing the batteries
 
-The last section, steps 161 to 170, is our own. [batteries.json](batteries.json) takes the finished base apart, one unit in each step, until the lid under the EV3 is free. Its steps are in no count of steps or parts. `off` lists the units that come off with the drawn offset, and `back` the one that returns. `ev3` holds the brick away from the base, and `leads` gives a lead that is held aside or moves with its module its own waypoints. `unplug` lists the ports whose plugs are drawn just pulled out. Write a step ID in braces for its number in the guide.
+The last section, steps 161 to 170, is our own. [batteries.json](batteries.json) takes the finished base apart, one unit in each step, until the lid under the EV3 is free. Its steps are in no count of steps or parts. `off` lists the units that come off with the drawn offset, and `back` the one that returns. `ev3` holds the brick away from the base, and `leads` gives a lead that is held aside or moves with its module its own waypoints. `unplug` lists the ports whose plugs are drawn just pulled out, each with its own cable colour. Write a step ID in braces for its number in the guide.
 
-Only a robot with modules needs steps 162 and 163. The gyro mast comes off first, because it stands in front of inputs 2 and 3. Then the module leads come out of the EV3. Step 161 sends the builder of the bare base straight to step 164.
+Only a robot with modules needs steps 162 and 163. The gyro mast comes off first, because it stands in front of ports 2 and 3. Then the module leads come out of the EV3. Step 161 sends the builder of the bare base straight to step 164.
 
 Both wheels cover the lower ends of the white braces, and the braces hold the EV3 on its four pins. The two motor leads are long enough to stay plugged in while the EV3 is turned over. `fit.py --meshes` slides every unit out on the drawn line with all other modules in place, and checks the length, bend and clearance of both leads. It also slides the five module plugs straight out of their ports.
 
 ### Charging with the gyro
 
-The charging plug reaches the rechargeable battery on the finished robot with every module except the gyro. The finished robot should leave 30 mm free in front of the charging socket. With the gyro only 19 to 20 mm are free, depending on where the edge of the socket is measured, because the middle bend of the mast stands behind it.
+The charging plug reaches the rechargeable battery on the finished robot with every module except the gyro. The finished robot should leave 30 mm free in front of the charging socket. With the gyro only about 20 mm are free, because the middle bend of the mast stands behind the socket.
 
 This is an accepted exception. The mast stands where LEGO puts it, on PDF pages 9 and 10 of the [gyro manual](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us), and this guide keeps that place. The mast sits on two red pins and pulls off in one piece with its cable connected, so nothing else has to come apart. Steps 100 and 162 tell the builder to take it off before charging. The length of the real plug has not been measured.
 
