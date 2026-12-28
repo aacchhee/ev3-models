@@ -2021,25 +2021,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Push the free pin into the 7L beam on the handle, in the second hole from its front end.
-2. The bent top of the back points to the front.
+2. The back leans to the front. Its bent top points to the blades.
 3. The back still turns on this pin. The legs lock it in steps 88 and 96.
 
 **NB**
 
 1. Skyv den frie pinnen inn i 7L-bjelken på skaftet, i det andre hullet fra den fremre enden.
-2. Den bøyde toppen av ryggen peker fremover.
+2. Ryggen heller fremover. Den bøyde toppen peker mot bladene.
 3. Ryggen kan fortsatt vippe på pinnen. Beina låser den i trinn 88 og 96.
 
 **RU**
 
 1. Вставьте свободный штифт в балку 7L на черенке, во второе отверстие от её переднего конца.
-2. Изогнутый верх спины смотрит вперёд.
+2. Спина наклонена вперёд. Её изогнутый верх смотрит в сторону лезвий.
 3. Спина пока качается на этом штифте. Ноги закрепят её на шагах 88 и 96.
 
 **DE**
 
 1. Stecke den freien Stift in den 7L-Balken am Stiel, in das zweite Loch von dessen vorderem Ende.
-2. Das gebogene obere Ende des Rückens zeigt nach vorn.
+2. Der Rücken neigt sich nach vorn. Sein gebogenes oberes Ende zeigt zu den Klingen.
 3. Der Rücken kippt noch um diesen Stift. Die Beine halten ihn in Schritt 88 und 96 fest.
 
 ### 80 · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=24)
@@ -3512,26 +3512,26 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Push two 3L axles through the outer cross holes of a red 3L block.
-2. Push a yellow half bush onto each front end. These are the eyes.
+1. Push two 3L axles from behind through the outer cross holes of a red 3L cross block.
+2. Push a yellow half bush onto each front end until it touches the block and is level with the axle. These are the eyes.
 3. Set 31313 has only one left. Use a red bush for the other eye.
 
 **NB**
 
-1. Skyv to 3L-aksler gjennom de ytre krysshullene i en rød 3L-blokk.
-2. Skyv en gul halvbøssing inn på hver ende foran. Dette er øynene.
+1. Skyv to 3L-aksler bakfra gjennom de ytre krysshullene i en rød 3L-kryssblokk.
+2. Skyv en gul halvbøssing inn på hver ende foran til den berører blokken og er i flukt med akselen. Dette er øynene.
 3. I sett 31313 er det bare én igjen. Bruk en rød bøssing til det andre øyet.
 
 **RU**
 
-1. Вставьте две оси 3L в крайние крестовые отверстия красного блока 3L.
-2. Наденьте на передние концы по жёлтой полувтулке. Это глаза.
+1. Вставьте сзади две оси 3L в крайние крестовые отверстия красного крестового блока 3L.
+2. Наденьте на передние концы по жёлтой полувтулке до упора в блок, заподлицо с осью. Это глаза.
 3. В наборе 31313 осталась только одна. Для другого глаза возьмите красную втулку.
 
 **DE**
 
-1. Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.
-2. Stecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen.
+1. Schiebe zwei 3L-Achsen von hinten durch die äußeren Kreuzlöcher eines roten 3L-Kreuzblocks.
+2. Stecke vorn auf jede Achse eine gelbe Halbbuchse, bis sie den Block berührt und bündig mit der Achse ist. Das sind die Augen.
 3. Im Set 31313 ist nur noch eine übrig. Nimm für das andere Auge eine rote Buchse.
 
 ### 139 · [PDF 76](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=76)
@@ -3588,22 +3588,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Press the rear cross hole of a red 3L block onto each grey axle.
+1. Press the rear cross hole of a red 3L cross block onto each grey axle.
 2. Push a blue pin into the front cross hole of each, cross end down.
 
 **NB**
 
-1. Trykk det bakre krysshullet på en rød 3L-blokk ned på hver grå aksel.
+1. Trykk det bakre krysshullet på en rød 3L-kryssblokk ned på hver grå aksel.
 2. Skyv en blå pinne ned i det fremre krysshullet på hver, med kryssenden ned.
 
 **RU**
 
-1. Наденьте на каждую серую ось красный блок 3L задним крестовым отверстием.
+1. Наденьте на каждую серую ось красный крестовой блок 3L задним крестовым отверстием.
 2. Вставьте в переднее крестовое отверстие каждого блока синий штифт крестовым концом вниз.
 
 **DE**
 
-1. Drücke auf jede graue Achse das hintere Kreuzloch eines roten 3L-Blocks.
+1. Drücke auf jede graue Achse das hintere Kreuzloch eines roten 3L-Kreuzblocks.
 2. Stecke in das vordere Kreuzloch jedes Blocks einen blauen Stift mit dem Kreuzende nach unten.
 
 ## Hat crown · Hattepull · Тулья шляпы · Hutkrone
@@ -4030,25 +4030,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
 2. Switch off the EV3.
-3. Unplug cables A, B and C at the front. The picture leaves out the witch.
+3. Unplug cables A, B and C at the front. The picture leaves out the broom and the witch.
 
 **NB**
 
 1. Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.
 2. Slå av EV3-en.
-3. Trekk ut kabel A, B og C foran. Bildet viser ikke heksa.
+3. Trekk ut kabel A, B og C foran. Bildet viser ikke kosten og heksa.
 
 **RU**
 
 1. Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.
 2. Выключите EV3.
-3. Отсоедините спереди кабели A, B и C. Ведьма на рисунке не показана.
+3. Отсоедините спереди кабели A, B и C. Метла и ведьма на рисунке не показаны.
 
 **DE**
 
 1. Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.
 2. Schalte den EV3 aus.
-3. Ziehe vorn die Kabel A, B und C ab. Das Bild zeigt die Hexe nicht.
+3. Ziehe vorn die Kabel A, B und C ab. Das Bild zeigt den Besen und die Hexe nicht.
 
 ### 159
 
@@ -4057,22 +4057,26 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Unplug cable 4 at the back of the EV3 and cable A at the medium motor.
-2. Leave all four cables lying where they are.
+2. Leave all four cables lying where they are. The next pictures leave them out.
+3. The picture leaves out the broom and the witch.
 
 **NB**
 
 1. Trekk ut kabel 4 bak på EV3-en og kabel A fra den mellomstore motoren.
-2. La alle de fire kablene ligge der de er.
+2. La alle de fire kablene ligge der de er. De neste bildene viser dem ikke.
+3. Bildet viser ikke kosten og heksa.
 
 **RU**
 
 1. Отсоедините сзади кабель 4 от EV3 и кабель A от среднего мотора.
-2. Все четыре кабеля оставьте лежать на месте.
+2. Все четыре кабеля оставьте лежать на месте. На следующих рисунках их нет.
+3. Метла и ведьма на рисунке не показаны.
 
 **DE**
 
 1. Ziehe hinten das Kabel 4 vom EV3 und das Kabel A vom mittleren Motor ab.
-2. Lass alle vier Kabel liegen, wo sie sind.
+2. Lass alle vier Kabel liegen, wo sie sind. Die nächsten Bilder zeigen sie nicht.
+3. Das Bild zeigt den Besen und die Hexe nicht.
 
 ### 160
 
@@ -4206,22 +4210,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Put everything back in reverse order, from step 163 to step 158.
 2. Start with the EV3, ports A to D at the front. Then lower the broom and the witch.
-3. Compare the cables with steps 158 and 159.
+3. The picture leaves out the cables. Compare them with steps 158 and 159.
 
 **NB**
 
 1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 163 til trinn 158.
 2. Begynn med EV3-en, med port A til D foran. Senk så ned kosten med heksa.
-3. Sammenlign kablene med trinn 158 og 159.
+3. Bildet viser ikke kablene. Sammenlign dem med trinn 158 og 159.
 
 **RU**
 
 1. Соберите всё в обратном порядке, от шага 163 до шага 158.
 2. Сначала поставьте EV3 портами A–D вперёд. Затем опустите метлу с ведьмой.
-3. Сверьте кабели с шагами 158 и 159.
+3. Кабели на рисунке не показаны. Сверьте их с шагами 158 и 159.
 
 **DE**
 
 1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 163 bis Schritt 158.
 2. Beginne mit dem EV3, Anschlüsse A bis D nach vorn. Senke dann den Besen mit der Hexe ab.
-3. Vergleiche die Kabel mit den Schritten 158 und 159.
+3. Das Bild zeigt die Kabel nicht. Vergleiche sie mit den Schritten 158 und 159.

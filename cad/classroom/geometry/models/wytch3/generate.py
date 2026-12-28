@@ -563,7 +563,8 @@ def main():
     chapters, notes = book.read_text(encoding='utf8'), needs.read_text(encoding='utf8')
     start = chapters.index('\nwytch3:\n') + 1
     end = chapters.index('\n\nseesaw:\n', start)
-    equipment = ('wytch3:\n  base:\n' + ''.join(f'    - {packed(line)}\n' for line in data['needs'])
+    # The overview takes its battery lines from batteries.yml, only BUILD.md names the battery here.
+    equipment = ('wytch3:\n  base:\n' + ''.join(f'    - {packed(line)}\n' for line in data['needs'] if '95656' not in line[0])
                  + '  alternatives:\n' + ''.join(f'    - {packed(line)}\n' for line in data['swap']))
     docs = {
         HERE / 'stock.csv': stock(data),

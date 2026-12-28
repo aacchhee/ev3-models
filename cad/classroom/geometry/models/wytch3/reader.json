@@ -1335,10 +1335,10 @@
     },
     {
       "text": [
-        "Push the free pin into the 7L beam on the handle, in the second hole from its front end.\nThe bent top of the back points to the front.\nThe back still turns on this pin. The legs lock it in steps 88 and 96.",
-        "Skyv den frie pinnen inn i 7L-bjelken på skaftet, i det andre hullet fra den fremre enden.\nDen bøyde toppen av ryggen peker fremover.\nRyggen kan fortsatt vippe på pinnen. Beina låser den i trinn 88 og 96.",
-        "Вставьте свободный штифт в балку 7L на черенке, во второе отверстие от её переднего конца.\nИзогнутый верх спины смотрит вперёд.\nСпина пока качается на этом штифте. Ноги закрепят её на шагах 88 и 96.",
-        "Stecke den freien Stift in den 7L-Balken am Stiel, in das zweite Loch von dessen vorderem Ende.\nDas gebogene obere Ende des Rückens zeigt nach vorn.\nDer Rücken kippt noch um diesen Stift. Die Beine halten ihn in Schritt 88 und 96 fest."
+        "Push the free pin into the 7L beam on the handle, in the second hole from its front end.\nThe back leans to the front. Its bent top points to the blades.\nThe back still turns on this pin. The legs lock it in steps 88 and 96.",
+        "Skyv den frie pinnen inn i 7L-bjelken på skaftet, i det andre hullet fra den fremre enden.\nRyggen heller fremover. Den bøyde toppen peker mot bladene.\nRyggen kan fortsatt vippe på pinnen. Beina låser den i trinn 88 og 96.",
+        "Вставьте свободный штифт в балку 7L на черенке, во второе отверстие от её переднего конца.\nСпина наклонена вперёд. Её изогнутый верх смотрит в сторону лезвий.\nСпина пока качается на этом штифте. Ноги закрепят её на шагах 88 и 96.",
+        "Stecke den freien Stift in den 7L-Balken am Stiel, in das zweite Loch von dessen vorderem Ende.\nDer Rücken neigt sich nach vorn. Sein gebogenes oberes Ende zeigt zu den Klingen.\nDer Rücken kippt noch um diesen Stift. Die Beine halten ihn in Schritt 88 und 96 fest."
       ],
       "parts": {},
       "id": "spine-mount",
@@ -2301,10 +2301,10 @@
     },
     {
       "text": [
-        "Push two 3L axles through the outer cross holes of a red 3L block.\nPush a yellow half bush onto each front end. These are the eyes.\nSet 31313 has only one left. Use a red bush for the other eye.",
-        "Skyv to 3L-aksler gjennom de ytre krysshullene i en rød 3L-blokk.\nSkyv en gul halvbøssing inn på hver ende foran. Dette er øynene.\nI sett 31313 er det bare én igjen. Bruk en rød bøssing til det andre øyet.",
-        "Вставьте две оси 3L в крайние крестовые отверстия красного блока 3L.\nНаденьте на передние концы по жёлтой полувтулке. Это глаза.\nВ наборе 31313 осталась только одна. Для другого глаза возьмите красную втулку.",
-        "Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.\nStecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen.\nIm Set 31313 ist nur noch eine übrig. Nimm für das andere Auge eine rote Buchse."
+        "Push two 3L axles from behind through the outer cross holes of a red 3L cross block.\nPush a yellow half bush onto each front end until it touches the block and is level with the axle. These are the eyes.\nSet 31313 has only one left. Use a red bush for the other eye.",
+        "Skyv to 3L-aksler bakfra gjennom de ytre krysshullene i en rød 3L-kryssblokk.\nSkyv en gul halvbøssing inn på hver ende foran til den berører blokken og er i flukt med akselen. Dette er øynene.\nI sett 31313 er det bare én igjen. Bruk en rød bøssing til det andre øyet.",
+        "Вставьте сзади две оси 3L в крайние крестовые отверстия красного крестового блока 3L.\nНаденьте на передние концы по жёлтой полувтулке до упора в блок, заподлицо с осью. Это глаза.\nВ наборе 31313 осталась только одна. Для другого глаза возьмите красную втулку.",
+        "Schiebe zwei 3L-Achsen von hinten durch die äußeren Kreuzlöcher eines roten 3L-Kreuzblocks.\nStecke vorn auf jede Achse eine gelbe Halbbuchse, bis sie den Block berührt und bündig mit der Achse ist. Das sind die Augen.\nIm Set 31313 ist nur noch eine übrig. Nimm für das andere Auge eine rote Buchse."
       ],
       "parts": {
         "4519-71": 2,
@@ -2350,10 +2350,10 @@
     },
     {
       "text": [
-        "Press the rear cross hole of a red 3L block onto each grey axle.\nPush a blue pin into the front cross hole of each, cross end down.",
-        "Trykk det bakre krysshullet på en rød 3L-blokk ned på hver grå aksel.\nSkyv en blå pinne ned i det fremre krysshullet på hver, med kryssenden ned.",
-        "Наденьте на каждую серую ось красный блок 3L задним крестовым отверстием.\nВставьте в переднее крестовое отверстие каждого блока синий штифт крестовым концом вниз.",
-        "Drücke auf jede graue Achse das hintere Kreuzloch eines roten 3L-Blocks.\nStecke in das vordere Kreuzloch jedes Blocks einen blauen Stift mit dem Kreuzende nach unten."
+        "Press the rear cross hole of a red 3L cross block onto each grey axle.\nPush a blue pin into the front cross hole of each, cross end down.",
+        "Trykk det bakre krysshullet på en rød 3L-kryssblokk ned på hver grå aksel.\nSkyv en blå pinne ned i det fremre krysshullet på hver, med kryssenden ned.",
+        "Наденьте на каждую серую ось красный крестовой блок 3L задним крестовым отверстием.\nВставьте в переднее крестовое отверстие каждого блока синий штифт крестовым концом вниз.",
+        "Drücke auf jede graue Achse das hintere Kreuzloch eines roten 3L-Kreuzblocks.\nStecke in das vordere Kreuzloch jedes Blocks einen blauen Stift mit dem Kreuzende nach unten."
       ],
       "parts": {
         "32184-4": 2,
@@ -2635,10 +2635,10 @@
     },
     {
       "text": [
-        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3.\nUnplug cables A, B and C at the front. The picture leaves out the witch.",
-        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3-en.\nTrekk ut kabel A, B og C foran. Bildet viser ikke heksa.",
-        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3.\nОтсоедините спереди кабели A, B и C. Ведьма на рисунке не показана.",
-        "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus.\nZiehe vorn die Kabel A, B und C ab. Das Bild zeigt die Hexe nicht."
+        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3.\nUnplug cables A, B and C at the front. The picture leaves out the broom and the witch.",
+        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3-en.\nTrekk ut kabel A, B og C foran. Bildet viser ikke kosten og heksa.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3.\nОтсоедините спереди кабели A, B и C. Метла и ведьма на рисунке не показаны.",
+        "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus.\nZiehe vorn die Kabel A, B und C ab. Das Bild zeigt den Besen und die Hexe nicht."
       ],
       "parts": {},
       "optional": 1,
@@ -2650,10 +2650,10 @@
     },
     {
       "text": [
-        "Unplug cable 4 at the back of the EV3 and cable A at the medium motor.\nLeave all four cables lying where they are.",
-        "Trekk ut kabel 4 bak på EV3-en og kabel A fra den mellomstore motoren.\nLa alle de fire kablene ligge der de er.",
-        "Отсоедините сзади кабель 4 от EV3 и кабель A от среднего мотора.\nВсе четыре кабеля оставьте лежать на месте.",
-        "Ziehe hinten das Kabel 4 vom EV3 und das Kabel A vom mittleren Motor ab.\nLass alle vier Kabel liegen, wo sie sind."
+        "Unplug cable 4 at the back of the EV3 and cable A at the medium motor.\nLeave all four cables lying where they are. The next pictures leave them out.\nThe picture leaves out the broom and the witch.",
+        "Trekk ut kabel 4 bak på EV3-en og kabel A fra den mellomstore motoren.\nLa alle de fire kablene ligge der de er. De neste bildene viser dem ikke.\nBildet viser ikke kosten og heksa.",
+        "Отсоедините сзади кабель 4 от EV3 и кабель A от среднего мотора.\nВсе четыре кабеля оставьте лежать на месте. На следующих рисунках их нет.\nМетла и ведьма на рисунке не показаны.",
+        "Ziehe hinten das Kabel 4 vom EV3 und das Kabel A vom mittleren Motor ab.\nLass alle vier Kabel liegen, wo sie sind. Die nächsten Bilder zeigen sie nicht.\nDas Bild zeigt den Besen und die Hexe nicht."
       ],
       "parts": {},
       "optional": 1,
@@ -2740,10 +2740,10 @@
     },
     {
       "text": [
-        "Put everything back in reverse order, from step 163 to step 158.\nStart with the EV3, ports A to D at the front. Then lower the broom and the witch.\nCompare the cables with steps 158 and 159.",
-        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 163 til trinn 158.\nBegynn med EV3-en, med port A til D foran. Senk så ned kosten med heksa.\nSammenlign kablene med trinn 158 og 159.",
-        "Соберите всё в обратном порядке, от шага 163 до шага 158.\nСначала поставьте EV3 портами A–D вперёд. Затем опустите метлу с ведьмой.\nСверьте кабели с шагами 158 и 159.",
-        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 163 bis Schritt 158.\nBeginne mit dem EV3, Anschlüsse A bis D nach vorn. Senke dann den Besen mit der Hexe ab.\nVergleiche die Kabel mit den Schritten 158 und 159."
+        "Put everything back in reverse order, from step 163 to step 158.\nStart with the EV3, ports A to D at the front. Then lower the broom and the witch.\nThe picture leaves out the cables. Compare them with steps 158 and 159.",
+        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 163 til trinn 158.\nBegynn med EV3-en, med port A til D foran. Senk så ned kosten med heksa.\nBildet viser ikke kablene. Sammenlign dem med trinn 158 og 159.",
+        "Соберите всё в обратном порядке, от шага 163 до шага 158.\nСначала поставьте EV3 портами A–D вперёд. Затем опустите метлу с ведьмой.\nКабели на рисунке не показаны. Сверьте их с шагами 158 и 159.",
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 163 bis Schritt 158.\nBeginne mit dem EV3, Anschlüsse A bis D nach vorn. Senke dann den Besen mit der Hexe ab.\nDas Bild zeigt die Kabel nicht. Vergleiche sie mit den Schritten 158 und 159."
       ],
       "parts": {},
       "optional": 1,
