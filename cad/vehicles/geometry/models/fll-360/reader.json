@@ -3,10 +3,10 @@
  "steps": [
   {
    "text": [
-    "Snap in the charged EV3 pack from below, hooks first.\nOr fit six AA cells under the flat cover.\nLay the EV3 screen up with ports 1–4 facing forwards.",
-    "Klikk inn den oppladede EV3-batteripakken nedenfra, krokene først.\nEller sett inn seks AA-batterier under det flate dekselet.\nLegg EV3-klossen med skjermen opp og portene 1–4 fremover.",
-    "Защёлкните заряженный аккумулятор EV3 снизу, зацепами вперёд.\nИли вставьте шесть батареек AA под плоскую крышку.\nПоложите блок EV3 экраном вверх, портами 1–4 вперёд.",
-    "Raste den geladenen EV3-Akku von unten ein, die Haken zuerst.\nOder setze sechs AA-Batterien unter dem flachen Deckel ein.\nLege den EV3-Stein mit dem Display nach oben und den Anschlüssen 1–4 nach vorne hin."
+    "Charge the rechargeable battery and snap it in from below, hooks first.\nOr fit six AA batteries under the AA lid.\nLay the EV3 screen up with ports 1–4 facing forwards.",
+    "Lad det oppladbare batteriet, og klikk det inn nedenfra, krokene først.\nEller sett inn seks AA-batterier under AA-dekselet.\nLegg EV3-klossen med skjermen opp og portene 1–4 fremover.",
+    "Зарядите аккумулятор и защёлкните его снизу, крючками вперёд.\nИли вставьте шесть батареек AA под крышку AA.\nПоложите EV3 экраном вверх, портами 1–4 вперёд.",
+    "Lade den Akku und raste ihn von unten ein, die Haken zuerst.\nOder setze sechs AA-Batterien unter dem AA-Deckel ein.\nLege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 nach vorne hin."
    ],
    "parts": {
     "95646-15": 1
@@ -77,8 +77,8 @@
    "text": [
     "Turn the EV3 over and find both groups of three holes under ports A–D.\nPut a black pin in the outermost hole of each group.\nPush the short end of a long blue pin into each middle hole.",
     "Snu EV3-klossen og finn begge gruppene med tre hull under portene A–D.\nSett en svart pinne i det ytterste hullet i hver gruppe.\nTrykk den korte enden av en lang blå pinne i hvert midtre hull.",
-    "Переверните блок EV3 и найдите под портами A–D две группы по три отверстия.\nВставьте чёрный штифт в крайнее наружное отверстие каждой группы.\nВ средние отверстия вставьте длинные синие штифты коротким концом.",
-    "Drehe den EV3-Stein um und suche die beiden Dreiergruppen unter den Anschlüssen A–D.\nStecke in das äußerste Loch jeder Gruppe einen schwarzen Stift.\nStecke in jedes mittlere Loch einen langen blauen Stift mit dem kurzen Ende voran."
+    "Переверните EV3 и найдите под портами A–D две группы по три отверстия.\nВставьте чёрный штифт в крайнее наружное отверстие каждой группы.\nВ средние отверстия вставьте длинные синие штифты коротким концом.",
+    "Drehe den EV3 um und suche die beiden Dreiergruppen unter den Anschlüssen A–D.\nStecke in das äußerste Loch jeder Gruppe einen schwarzen Stift.\nStecke in jedes mittlere Loch einen langen blauen Stift mit dem kurzen Ende voran."
    ],
    "parts": {
     "2780-0": 2,
@@ -90,8 +90,8 @@
   },
   {
    "text": [
-    "From the battery side, press the grey 7L beam onto all four pins.\nThe two blue pins stick out by one hole length.\nFit the pack or six AAs now if needed. Step 8 blocks access.",
-    "Trykk den grå 7L-bjelken på alle fire pinnene fra batterisiden.\nDe to blå pinnene stikker ut én hullengde.\nSett inn batteripakken eller seks AA-batterier nå om nødvendig. Trinn 8 sperrer tilgangen.",
+    "From the battery side, press the grey 7L beam onto all four pins.\nThe two blue pins stick out by one hole length.\nFit the rechargeable battery or six AA batteries now if needed. Step 8 blocks access.",
+    "Trykk den grå 7L-bjelken på alle fire pinnene fra batterisiden.\nDe to blå pinnene stikker ut én hullengde.\nSett inn det oppladbare batteriet eller seks AA-batterier nå om nødvendig. Trinn 8 sperrer tilgangen.",
     "Со стороны батарейного отсека наденьте серую балку 7L на все четыре штифта.\nДва синих штифта выступают из неё на длину одного отверстия.\nПри необходимости вставьте аккумулятор или шесть батареек AA. На шаге 8 отсек закроют детали.",
     "Drücke den grauen 7L-Balken von der Akkuseite auf alle vier Stifte.\nDie beiden blauen Stifte stehen eine Lochlänge vor.\nSetze bei Bedarf jetzt den Akku oder sechs AA-Batterien ein. Schritt 8 versperrt das Fach."
    ],
@@ -245,7 +245,7 @@
     "From behind, find the inner holes above and below each motor socket.\nPut a black pin in each of these four holes.\nFit a grey 11L beam across each pair, using holes 3 and 9.",
     "Se bakfra og finn de innerste hullene over og under hver motorkontakt.\nSett en svart pinne i hvert av de fire hullene.\nTrykk en grå 11L-bjelke på tvers av hvert par med hull 3 og 9.",
     "Найдите сзади внутренние отверстия над и под разъёмом каждого мотора.\nВставьте по чёрному штифту в каждое из четырёх отверстий.\nНа каждую пару наденьте серую балку 11L отверстиями 3 и 9.",
-    "Suche von hinten die inneren Löcher über und unter jeder Motorbuchse.\nStecke in jedes der vier Löcher einen schwarzen Stift.\nSetze quer über jedes Paar einen grauen 11L-Balken mit den Löchern 3 und 9."
+    "Suche von hinten die inneren Löcher über und unter jedem Motoranschluss.\nStecke in jedes der vier Löcher einen schwarzen Stift.\nSetze quer über jedes Paar einen grauen 11L-Balken mit den Löchern 3 und 9."
    ],
    "parts": {
     "2780-0": 4,
@@ -260,7 +260,7 @@
     "From behind, push the red stop pins in, split end first.\nGo through each end hole of the grey beams into the motor.\nKeep the motor sockets open between the beams.",
     "Skyv inn de røde stoppepinnene bakfra, den delte enden først.\nFør dem gjennom endehullene i de grå bjelkene og inn i motorene.\nMotorkontaktene skal være åpne mellom bjelkene.",
     "Вставляйте красные штифты с упором сзади, разрезным концом вперёд.\nПроведите их через крайние отверстия серых балок в моторы.\nРазъёмы моторов между балками остаются открытыми.",
-    "Drücke die roten Stoppstifte von hinten hinein, das geschlitzte Ende zuerst.\nFühre sie durch die Endlöcher der grauen Balken in die Motoren.\nDie Motorbuchsen bleiben zwischen den Balken frei."
+    "Drücke die roten Stoppstifte von hinten hinein, das geschlitzte Ende zuerst.\nFühre sie durch die Endlöcher der grauen Balken in die Motoren.\nDie Motoranschlüsse bleiben zwischen den Balken frei."
    ],
    "parts": {
     "32054-4": 4

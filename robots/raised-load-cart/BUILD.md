@@ -20,9 +20,9 @@ A moving load makes starts and stops an experiment in inertia.
 - When it brakes hard, it can tip forward. Two small rollers at the front catch it.
 - It turns on the spot, because a steel ball holds up the back.
 
-Choose the rechargeable pack first. Charge it on the cart under ports 1–4. Lift off the EV3 unit to change the six AA backup cells.
+Choose the rechargeable battery first. Charge it on the cart under ports 1–4. Lift off the EV3 unit to change the six backup AA batteries.
 
-Snap the charged EV3 pack into place. For backup power, fit six AA cells under the flat cover instead.
+Charge the rechargeable battery and snap it into place. For backup power, fit six AA batteries under the AA lid instead.
 
 Use 56 mm wheels to keep the front rollers just above the floor.
 
@@ -44,9 +44,9 @@ En last gjør start og stopp til et forsøk med treghet.
 - Når den bråbremser, kan den tippe framover. To små ruller foran tar den imot.
 - Den snur på stedet fordi en stålkule bærer bakenden.
 
-Bruk helst den oppladbare batteripakken. Lad den på vognen under portene 1–4. Bruker du seks AA-batterier som reserve, må du løfte av EV3-delen for å bytte dem.
+Bruk helst det oppladbare batteriet. Lad det på vognen under portene 1–4. Bruker du seks AA-batterier som reserve, må du løfte av EV3-delen for å bytte dem.
 
-Klikk den oppladede EV3-batteripakken på plass. Som reserve kan du bruke seks AA-batterier under det flate dekselet.
+Lad det oppladbare batteriet, og klikk det på plass. Som reserve kan du bruke seks AA-batterier under AA-dekselet.
 
 Bruk hjul på 56 mm slik at frontrullene henger like over gulvet.
 
@@ -64,13 +64,13 @@ Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 
 Груз позволяет исследовать инерцию при старте и остановке.
 
-- Груз — это сам блок EV3. Высокие опоры держат его над колёсами.
+- Грузом служит сам EV3. Высокие опоры держат его над колёсами.
 - При резком торможении она может наклониться вперёд. Её подхватят два маленьких ролика.
 - Она разворачивается на месте: сзади её держит стальной шарик.
 
-Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть вместе с блоком EV3.
+Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть вместе с EV3.
 
-Защёлкните заряженный аккумулятор EV3. Запасной вариант — шесть батареек AA под плоской крышкой.
+Зарядите аккумулятор и защёлкните его. На замену подойдут шесть батареек AA под крышкой AA.
 
 Используйте колёса 56 мм, чтобы передние ролики оставались чуть выше пола.
 
@@ -94,7 +94,7 @@ Mit einer Ladung werden Anfahren und Bremsen zum Versuch über Trägheit.
 
 Nutze am besten den Akku. Lade ihn am Wagen unter den Anschlüssen 1–4. Wenn du ersatzweise sechs AA-Batterien verwendest, hebe zum Wechseln das EV3-Oberteil ab.
 
-Lass den geladenen EV3-Akku einrasten. Als Ersatz kannst du sechs AA-Batterien unter dem flachen Deckel einsetzen.
+Lade den Akku und lass ihn einrasten. Als Ersatz kannst du sechs AA-Batterien unter dem AA-Deckel einsetzen.
 
 Mit 56-mm-Rädern bleiben die Frontrollen knapp über dem Boden.
 
@@ -118,27 +118,27 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 
 **EN**
 
-1. Snap in the charged EV3 pack from below, hooks first.
-2. Or fit six AA cells under the flat cover.
+1. Charge the rechargeable battery and snap it in from below, hooks first.
+2. Or fit six AA batteries under the AA lid.
 3. Lay the EV3 screen up with ports 1–4 facing forwards.
 
 **NB**
 
-1. Klikk inn den oppladede EV3-batteripakken nedenfra, krokene først.
-2. Eller sett inn seks AA-batterier under det flate dekselet.
+1. Lad det oppladbare batteriet, og klikk det inn nedenfra, krokene først.
+2. Eller sett inn seks AA-batterier under AA-dekselet.
 3. Legg EV3-klossen med skjermen opp og portene 1–4 fremover.
 
 **RU**
 
-1. Защёлкните заряженный аккумулятор EV3 снизу, зацепами вперёд.
-2. Или вставьте шесть батареек AA под плоскую крышку.
-3. Положите блок EV3 экраном вверх, портами 1–4 вперёд.
+1. Зарядите аккумулятор и защёлкните его снизу, крючками вперёд.
+2. Или вставьте шесть батареек AA под крышку AA.
+3. Положите EV3 экраном вверх, портами 1–4 вперёд.
 
 **DE**
 
-1. Raste den geladenen EV3-Akku von unten ein, die Haken zuerst.
-2. Oder setze sechs AA-Batterien unter dem flachen Deckel ein.
-3. Lege den EV3-Stein mit dem Display nach oben und den Anschlüssen 1–4 nach vorne hin.
+1. Lade den Akku und raste ihn von unten ein, die Haken zuerst.
+2. Oder setze sechs AA-Batterien unter dem AA-Deckel ein.
+3. Lege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 nach vorne hin.
 
 ### 2 / 30
 
@@ -281,13 +281,13 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 
 **RU**
 
-1. Переверните блок EV3 и найдите под портами A–D две группы по три отверстия.
+1. Переверните EV3 и найдите под портами A–D две группы по три отверстия.
 2. Вставьте чёрный штифт в крайнее наружное отверстие каждой группы.
 3. В средние отверстия вставьте длинные синие штифты коротким концом.
 
 **DE**
 
-1. Drehe den EV3-Stein um und suche die beiden Dreiergruppen unter den Anschlüssen A–D.
+1. Drehe den EV3 um und suche die beiden Dreiergruppen unter den Anschlüssen A–D.
 2. Stecke in das äußerste Loch jeder Gruppe einen schwarzen Stift.
 3. Stecke in jedes mittlere Loch einen langen blauen Stift mit dem kurzen Ende voran.
 
@@ -303,13 +303,13 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 
 1. From the battery side, press the grey 7L beam onto all four pins.
 2. The two blue pins stick out by one hole length.
-3. Fit the pack or six AAs now if needed. Step 8 blocks access.
+3. Fit the rechargeable battery or six AA batteries now if needed. Step 8 blocks access.
 
 **NB**
 
 1. Trykk den grå 7L-bjelken på alle fire pinnene fra batterisiden.
 2. De to blå pinnene stikker ut én hullengde.
-3. Sett inn batteripakken eller seks AA-batterier nå om nødvendig. Trinn 8 sperrer tilgangen.
+3. Sett inn det oppladbare batteriet eller seks AA-batterier nå om nødvendig. Trinn 8 sperrer tilgangen.
 
 **RU**
 
@@ -667,7 +667,7 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 
 **DE**
 
-1. Suche von hinten die inneren Löcher über und unter jeder Motorbuchse.
+1. Suche von hinten die inneren Löcher über und unter jedem Motoranschluss.
 2. Stecke in jedes der vier Löcher einen schwarzen Stift.
 3. Setze quer über jedes Paar einen grauen 11L-Balken mit den Löchern 3 und 9.
 
@@ -701,7 +701,7 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 
 1. Drücke die roten Stoppstifte von hinten hinein, das geschlitzte Ende zuerst.
 2. Führe sie durch die Endlöcher der grauen Balken in die Motoren.
-3. Die Motorbuchsen bleiben zwischen den Balken frei.
+3. Die Motoranschlüsse bleiben zwischen den Balken frei.
 
 ### 20 / 30
 
@@ -1073,13 +1073,13 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Switch off the EV3.
-2. To charge the pack, plug the EV3 charger in below ports 1–4.
+2. To charge the rechargeable battery, plug the EV3 charger in below ports 1–4.
 3. Unplug the charger before driving or changing batteries.
 
 **NB**
 
 1. Slå av EV3-klossen.
-2. For å lade batteripakken, koble til EV3-laderen under portene 1–4.
+2. For å lade det oppladbare batteriet, koble til EV3-laderen under portene 1–4.
 3. Koble fra laderen før du kjører eller bytter batterier.
 
 **RU**
@@ -1107,8 +1107,8 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **NB**
 
 1. Ved batteribytte, løsne bare pluggene på EV3-klossen.
-2. Trykk inn klipsene for å trekke ut B først, så C.
-3. Legg hver plugg bak motoren med klipset opp.
+2. Trykk inn låseklipsene for å trekke ut B først, så C.
+3. Legg hver plugg bak motoren med låseklipsen opp.
 
 **RU**
 
@@ -1128,22 +1128,22 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Pull both white braces outwards with their long blue pins.
+1. Pull both white beams outwards with their long blue pins.
 2. Leave the short black beams on the motors.
 
 **NB**
 
-1. Trekk begge hvite støtter utover med de lange blå pinnene.
+1. Trekk begge de hvite bjelkene utover med de lange blå pinnene.
 2. La de korte svarte bjelkene sitte på motorene.
 
 **RU**
 
-1. Снимите белые опоры вместе с длинными синими штифтами, потянув в стороны.
+1. Снимите белые балки вместе с длинными синими штифтами, потянув в стороны.
 2. Оставьте короткие чёрные балки на моторах.
 
 **DE**
 
-1. Ziehe beide weißen Streben mit den langen blauen Stiften nach außen ab.
+1. Ziehe beide weißen Balken mit den langen blauen Stiften nach außen ab.
 2. Lass die kurzen schwarzen Balken an den Motoren.
 
 ### 2.4
@@ -1153,7 +1153,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Support the EV3.
-2. Pull each black T-beam outwards with its three pins.
+2. Pull each black T beam outwards with its three pins.
 
 **NB**
 
@@ -1162,7 +1162,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **RU**
 
-1. Придерживайте блок EV3.
+1. Придерживайте EV3.
 2. Снимите каждую чёрную Т-образную балку вбок вместе с тремя штифтами.
 
 **DE**
@@ -1188,8 +1188,8 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **RU**
 
-1. Прижмите серую балку 7L к блоку EV3.
-2. Поднимите блок прямо вверх вместе с балками 13L и передними роликами.
+1. Прижмите серую балку 7L к EV3.
+2. Поднимите EV3 прямо вверх вместе с балками 13L и передними роликами.
 3. Оставьте оба синих штифта в балке.
 
 **DE**
@@ -1205,19 +1205,19 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Lay the top upside down a hand’s width in front of the base.
-2. Press both tabs on the pack or AA lid.
+2. Press both tabs on the rechargeable battery or AA lid.
 3. Lift from the tab side to free the opposite hooks.
 
 **NB**
 
 1. Legg overdelen opp ned en håndsbredd foran understellet.
-2. Trykk inn begge flikene på batteripakken eller AA-dekselet.
+2. Trykk inn begge flikene på det oppladbare batteriet eller AA-dekselet.
 3. Løft kanten med flikene til krokene på motsatt side løsner.
 
 **RU**
 
 1. Положите верхнюю часть вверх дном на ширину ладони перед шасси.
-2. Нажмите на обе защёлки аккумулятора или крышки отсека AA.
+2. Нажмите на обе защёлки аккумулятора или крышки AA.
 3. Поднимите край с защёлками, чтобы освободить крючки с другой стороны.
 
 **DE**
@@ -1232,21 +1232,21 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Remove any old cells.
-2. Fit the pack in the empty bay or insert six fresh AA cells (+/−).
-3. Snap the pack or AA lid shut, hooks first.
+1. Remove any old AA batteries.
+2. Fit the rechargeable battery in the empty bay or insert six new AA batteries (+/−).
+3. Snap the rechargeable battery or AA lid shut, hooks first.
 
 **NB**
 
 1. Ta ut eventuelle gamle batterier.
-2. Sett inn batteripakken i det tomme rommet eller seks nye AA-batterier (+/−).
-3. Klikk batteripakken eller AA-dekselet på plass med krokene først.
+2. Sett det oppladbare batteriet i det tomme rommet, eller sett inn seks nye AA-batterier (+/−).
+3. Klikk det oppladbare batteriet eller AA-dekselet på plass med krokene først.
 
 **RU**
 
 1. Выньте старые батарейки, если они есть.
 2. Вставьте аккумулятор в пустой отсек или шесть новых батареек AA (+/−).
-3. Защёлкните аккумулятор или крышку, заведя крючки в пазы.
+3. Защёлкните аккумулятор или крышку AA, заведя крючки в пазы.
 
 **DE**
 
@@ -1290,7 +1290,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Align the upper pins with holes 3 and 4 of the grey 13L beam, counted from the front.
 2. Aim the lower pin at the top hole of the grey angle.
-3. Press each T-beam into place.
+3. Press each T beam into place.
 
 **NB**
 
@@ -1316,27 +1316,27 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Line up hole 3 from the top of each white brace with the blue axle pin.
+1. Line up hole 3 from the top of each white beam with the blue axle pin.
 2. Aim the foot pin through the black beam’s rear hole at the motor.
-3. Press each brace into place.
+3. Press each white beam into place.
 
 **NB**
 
-1. Rett hull 3 ovenfra på hver hvit støtte mot den blå akselpinnen.
+1. Rett hull 3 ovenfra på hver hvit bjelke mot den blå akselpinnen.
 2. Rett pinnen i foten mot motoren gjennom det bakre hullet i den svarte bjelken.
-3. Trykk hver støtte på plass.
+3. Trykk hver hvit bjelke på plass.
 
 **RU**
 
-1. Совместите третье отверстие сверху каждой белой опоры с синим осевым штифтом.
+1. Совместите третье отверстие сверху каждой белой балки с синим осевым штифтом.
 2. Направьте штифт лапки в мотор через заднее отверстие чёрной балки.
-3. Прижмите каждую опору.
+3. Прижмите каждую белую балку.
 
 **DE**
 
-1. Richte Loch 3 von oben an jeder weißen Strebe auf den blauen Achsstift aus.
+1. Richte Loch 3 von oben an jedem weißen Balken auf den blauen Achsstift aus.
 2. Führe den Stift am Fuß durchs hintere Loch des schwarzen Balkens zum Motor.
-3. Drücke beide Streben fest.
+3. Drücke beide weißen Balken fest.
 
 ### 2.11
 
@@ -1344,7 +1344,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. From behind, click the right motor lead into C, then the left into B.
+1. From behind, click the right motor cable into C, then the left into B.
 2. Loop B above C, clear of the wheels.
 3. Check that the wheels and front rollers spin freely.
 

@@ -26,10 +26,10 @@
     ],
     "use": [
       [
-        "Snap the charged EV3 pack into place. For backup power, fit six AA cells under the flat cover instead.",
-        "Klikk den oppladede EV3-batteripakken på plass. Som reserve kan du bruke seks AA-batterier under det flate dekselet.",
-        "Защёлкните заряженный аккумулятор EV3. Запасной вариант — шесть батареек AA под плоской крышкой.",
-        "Lass den geladenen EV3-Akku einrasten. Als Ersatz kannst du sechs AA-Batterien unter dem flachen Deckel einsetzen."
+        "Charge the rechargeable battery and snap it into place. For backup power, fit six AA batteries under the AA lid instead.",
+        "Lad det oppladbare batteriet, og klikk det på plass. Som reserve kan du bruke seks AA-batterier under AA-dekselet.",
+        "Зарядите аккумулятор и защёлкните его. На замену подойдут шесть батареек AA под крышкой AA.",
+        "Lade den Akku und lass ihn einrasten. Als Ersatz kannst du sechs AA-Batterien unter dem AA-Deckel einsetzen."
       ],
       [
         "Use 56 mm wheels to keep the front rollers just above the floor.",
@@ -78,16 +78,16 @@
     "extra_parts": [],
     "from_expansion_set": [],
     "overview": [
-      "The EV3 brick sits high above the wheels. Watch how its inertia affects the cart as it starts and stops.",
+      "The EV3 sits high above the wheels. Watch how its inertia affects the cart as it starts and stops.",
       "EV3-klossen sitter høyt over hjulene. Se hvordan tregheten påvirker vognen når den starter og stopper.",
-      "Блок EV3 закреплён высоко над колёсами. Понаблюдайте, как его инерция влияет на тележку при старте и остановке.",
-      "Der EV3-Stein sitzt hoch über den Rädern. Beobachte, wie sich seine Trägheit beim Anfahren und Bremsen auswirkt."
+      "EV3 закреплён высоко над колёсами. Понаблюдайте, как его инерция влияет на тележку при старте и остановке.",
+      "Der EV3 sitzt hoch über den Rädern. Beobachte, wie sich seine Trägheit beim Anfahren und Bremsen auswirkt."
     ],
     "before_you_start": [
-      "Snap the charged EV3 pack into place. For backup power, fit six AA cells under the flat cover instead.\nUse 56 mm wheels to keep the front rollers just above the floor.\nFrom behind, connect the left motor to B and the right to C with 25 cm cables.\nBlue and orange show the cable routes only. Both cables are black.\nCheck that positive speed moves the cart towards ports 1–4.\nStart slowly, as hard braking can tip the cart onto its rollers.",
-      "Klikk den oppladede EV3-batteripakken på plass. Som reserve kan du bruke seks AA-batterier under det flate dekselet.\nBruk hjul på 56 mm slik at frontrullene henger like over gulvet.\nSett bakfra kobler du venstre motor til B og høyre til C med kabler på 25 cm.\nBlått og oransje viser bare hvor kablene går. Begge kablene er svarte.\nSjekk at vognen kjører med portene 1–4 først ved positiv fart.\nStart sakte, for hard bremsing kan vippe vognen frem på rullene.",
-      "Защёлкните заряженный аккумулятор EV3. Запасной вариант — шесть батареек AA под плоской крышкой.\nИспользуйте колёса 56 мм, чтобы передние ролики оставались чуть выше пола.\nЕсли смотреть сзади, соедините левый мотор с B, правый с C кабелями по 25 см.\nСиний и оранжевый цвета обозначают пути кабелей. Оба кабеля чёрные.\nПроверьте, что при положительной скорости тележка едет портами 1–4 вперёд.\nНачинайте медленно, при резком торможении тележка может наклониться вперёд на ролики.",
-      "Lass den geladenen EV3-Akku einrasten. Als Ersatz kannst du sechs AA-Batterien unter dem flachen Deckel einsetzen.\nMit 56-mm-Rädern bleiben die Frontrollen knapp über dem Boden.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C über 25 cm lange Kabel.\nBlau und Orange markieren nur die Kabelwege. Beide Kabel sind schwarz.\nPrüfe, ob der Wagen bei positiver Geschwindigkeit mit den Anschlüssen 1–4 voraus fährt.\nStarte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Rollen kippen."
+      "Charge the rechargeable battery and snap it into place. For backup power, fit six AA batteries under the AA lid instead.\nUse 56 mm wheels to keep the front rollers just above the floor.\nFrom behind, connect the left motor to B and the right to C with 25 cm cables.\nBlue and orange show the cable routes only. Both cables are black.\nCheck that positive speed moves the cart towards ports 1–4.\nStart slowly, as hard braking can tip the cart onto its rollers.",
+      "Lad det oppladbare batteriet, og klikk det på plass. Som reserve kan du bruke seks AA-batterier under AA-dekselet.\nBruk hjul på 56 mm slik at frontrullene henger like over gulvet.\nSett bakfra kobler du venstre motor til B og høyre til C med kabler på 25 cm.\nBlått og oransje viser bare hvor kablene går. Begge kablene er svarte.\nSjekk at vognen kjører med portene 1–4 først ved positiv fart.\nStart sakte, for hard bremsing kan vippe vognen frem på rullene.",
+      "Зарядите аккумулятор и защёлкните его. На замену подойдут шесть батареек AA под крышкой AA.\nИспользуйте колёса 56 мм, чтобы передние ролики оставались чуть выше пола.\nЕсли смотреть сзади, соедините левый мотор с B, правый с C кабелями по 25 см.\nСиний и оранжевый цвета обозначают пути кабелей. Оба кабеля чёрные.\nПроверьте, что при положительной скорости тележка едет портами 1–4 вперёд.\nНачинайте медленно, при резком торможении тележка может наклониться вперёд на ролики.",
+      "Lade den Akku und lass ihn einrasten. Als Ersatz kannst du sechs AA-Batterien unter dem AA-Deckel einsetzen.\nMit 56-mm-Rädern bleiben die Frontrollen knapp über dem Boden.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C über 25 cm lange Kabel.\nBlau und Orange markieren nur die Kabelwege. Beide Kabel sind schwarz.\nPrüfe, ob der Wagen bei positiver Geschwindigkeit mit den Anschlüssen 1–4 voraus fährt.\nStarte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Rollen kippen."
     ],
     "pictures": [
       "front.png",
@@ -299,24 +299,24 @@
       ],
       "text": [
         [
-          "Snap in the charged EV3 pack from below, hooks first.",
-          "Or fit six AA cells under the flat cover.",
+          "Charge the rechargeable battery and snap it in from below, hooks first.",
+          "Or fit six AA batteries under the AA lid.",
           "Lay the EV3 screen up with ports 1–4 facing forwards."
         ],
         [
-          "Klikk inn den oppladede EV3-batteripakken nedenfra, krokene først.",
-          "Eller sett inn seks AA-batterier under det flate dekselet.",
+          "Lad det oppladbare batteriet, og klikk det inn nedenfra, krokene først.",
+          "Eller sett inn seks AA-batterier under AA-dekselet.",
           "Legg EV3-klossen med skjermen opp og portene 1–4 fremover."
         ],
         [
-          "Защёлкните заряженный аккумулятор EV3 снизу, зацепами вперёд.",
-          "Или вставьте шесть батареек AA под плоскую крышку.",
-          "Положите блок EV3 экраном вверх, портами 1–4 вперёд."
+          "Зарядите аккумулятор и защёлкните его снизу, крючками вперёд.",
+          "Или вставьте шесть батареек AA под крышку AA.",
+          "Положите EV3 экраном вверх, портами 1–4 вперёд."
         ],
         [
-          "Raste den geladenen EV3-Akku von unten ein, die Haken zuerst.",
-          "Oder setze sechs AA-Batterien unter dem flachen Deckel ein.",
-          "Lege den EV3-Stein mit dem Display nach oben und den Anschlüssen 1–4 nach vorne hin."
+          "Lade den Akku und raste ihn von unten ein, die Haken zuerst.",
+          "Oder setze sechs AA-Batterien unter dem AA-Deckel ein.",
+          "Lege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 nach vorne hin."
         ]
       ],
       "eye": [
@@ -617,12 +617,12 @@
           "Trykk den korte enden av en lang blå pinne i hvert midtre hull."
         ],
         [
-          "Переверните блок EV3 и найдите под портами A–D две группы по три отверстия.",
+          "Переверните EV3 и найдите под портами A–D две группы по три отверстия.",
           "Вставьте чёрный штифт в крайнее наружное отверстие каждой группы.",
           "В средние отверстия вставьте длинные синие штифты коротким концом."
         ],
         [
-          "Drehe den EV3-Stein um und suche die beiden Dreiergruppen unter den Anschlüssen A–D.",
+          "Drehe den EV3 um und suche die beiden Dreiergruppen unter den Anschlüssen A–D.",
           "Stecke in das äußerste Loch jeder Gruppe einen schwarzen Stift.",
           "Stecke in jedes mittlere Loch einen langen blauen Stift mit dem kurzen Ende voran."
         ]
@@ -657,12 +657,12 @@
         [
           "From the battery side, press the grey 7L beam onto all four pins.",
           "The two blue pins stick out by one hole length.",
-          "Fit the pack or six AAs now if needed. Step 8 blocks access."
+          "Fit the rechargeable battery or six AA batteries now if needed. Step 8 blocks access."
         ],
         [
           "Trykk den grå 7L-bjelken på alle fire pinnene fra batterisiden.",
           "De to blå pinnene stikker ut én hullengde.",
-          "Sett inn batteripakken eller seks AA-batterier nå om nødvendig. Trinn 8 sperrer tilgangen."
+          "Sett inn det oppladbare batteriet eller seks AA-batterier nå om nødvendig. Trinn 8 sperrer tilgangen."
         ],
         [
           "Со стороны батарейного отсека наденьте серую балку 7L на все четыре штифта.",
@@ -1403,7 +1403,7 @@
           "На каждую пару наденьте серую балку 11L отверстиями 3 и 9."
         ],
         [
-          "Suche von hinten die inneren Löcher über und unter jeder Motorbuchse.",
+          "Suche von hinten die inneren Löcher über und unter jedem Motoranschluss.",
           "Stecke in jedes der vier Löcher einen schwarzen Stift.",
           "Setze quer über jedes Paar einen grauen 11L-Balken mit den Löchern 3 und 9."
         ]
@@ -1467,7 +1467,7 @@
         [
           "Drücke die roten Stoppstifte von hinten hinein, das geschlitzte Ende zuerst.",
           "Führe sie durch die Endlöcher der grauen Balken in die Motoren.",
-          "Die Motorbuchsen bleiben zwischen den Balken frei."
+          "Die Motoranschlüsse bleiben zwischen den Balken frei."
         ]
       ],
       "eye": [
