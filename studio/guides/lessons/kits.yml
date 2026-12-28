@@ -213,7 +213,7 @@ puppy:
         - page: 9
           plate: puppy-gear-shaft-join
           hint: "added secondView"
-          text: ["Push the axle through the middle hole of the upright row in the triangle beams, second from the top.\nSlide a grey 24-tooth gear onto it from the other side. It meshes with the worm gear.", "Skyv akselen gjennom det midterste hullet i den loddrette raden på trekantbjelkene, nummer to ovenfra.\nSkyv et grått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.", "Вставьте ось в среднее отверстие вертикального ряда треугольных балок, второе сверху.\nНаденьте на неё с другой стороны серую шестерню на 24 зуба. Она входит в зацепление с червяком.", "Schiebe die Achse durch das mittlere Loch der senkrechten Reihe in den Dreiecksbalken, das zweite von oben.\nSchiebe von der anderen Seite ein graues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke."]
+          text: ["Push the axle through the middle hole of the upright row in the triangle beams, second from the top.\nSlide a dark grey 24-tooth gear onto it from the other side. It meshes with the worm gear.", "Skyv akselen gjennom det midterste hullet i den loddrette raden på trekantbjelkene, nummer to ovenfra.\nSkyv et mørkegrått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.", "Вставьте ось в среднее отверстие вертикального ряда треугольных балок, второе сверху.\nНаденьте на неё с другой стороны тёмно-серую шестерню на 24 зуба. Она входит в зацепление с червяком.", "Schiebe die Achse durch das mittlere Loch der senkrechten Reihe in den Dreiecksbalken, das zweite von oben.\nSchiebe von der anderen Seite ein dunkelgraues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke."]
         - page: 10
           plate: puppy-neck-cheeks
           hint: "added"
@@ -307,7 +307,7 @@ puppy:
         - page: 28
           plate: puppy-tail-socket
           hint: "added"
-          text: ["Slide the grey ball socket onto the axle and the pin.", "Skyv den grå kuleholderen inn på akselen og pinnen.", "Наденьте серый держатель шара на ось и штифт.", "Schiebe den grauen Kugelhalter auf die Achse und den Stift."]
+          text: ["Slide the dark grey ball socket onto the axle and the pin.", "Skyv den mørkegrå kuleholderen inn på akselen og pinnen.", "Наденьте тёмно-серый держатель шара на ось и штифт.", "Schiebe den dunkelgrauen Kugelhalter auf die Achse und den Stift."]
         - page: 29
           plate: puppy-tail-axles
           hint: "added"
@@ -497,7 +497,7 @@ puppy:
         - page: 69
           plate: puppy-fore-a-wheel
           hint: "added"
-          text: ["Press a black tyre onto a grey wheel.\nPush a blue pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en blå pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину синий штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen blauen Stift mit dem Kreuzende in die Mitte."]
+          text: ["Press a black tyre onto a dark grey wheel.\nPush a blue pin with its cross end into the middle.", "Trykk et svart dekk inn på et mørkegrått hjul.\nSkyv en blå pinne med kryssenden inn i midten.", "Наденьте на тёмно-серое колесо чёрную шину.\nВставьте в середину синий штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.\nStecke einen blauen Stift mit dem Kreuzende in die Mitte."]
         - page: 69
           plate: puppy-fore-a-wheel-join
           hint: "added secondView"
@@ -541,7 +541,7 @@ puppy:
         - page: 77
           plate: puppy-fore-b-wheel
           hint: "added"
-          text: ["Press a black tyre onto a grey wheel.\nPush a blue pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en blå pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину синий штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen blauen Stift mit dem Kreuzende in die Mitte."]
+          text: ["Press a black tyre onto a dark grey wheel.\nPush a blue pin with its cross end into the middle.", "Trykk et svart dekk inn på et mørkegrått hjul.\nSkyv en blå pinne med kryssenden inn i midten.", "Наденьте на тёмно-серое колесо чёрную шину.\nВставьте в середину синий штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.\nStecke einen blauen Stift mit dem Kreuzende in die Mitte."]
         - page: 77
           plate: puppy-fore-b-wheel-join
           hint: "added secondView"
@@ -571,7 +571,7 @@ puppy:
         - page: 85
           plate: puppy-hind-b-wheel
           hint: "added"
-          text: ["Press a black tyre onto a grey wheel.\nPush a tan pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en beige pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину бежевый штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen beigen Stift mit dem Kreuzende in die Mitte."]
+          text: ["Press a black tyre onto a dark grey wheel.\nPush a tan pin with its cross end into the middle.", "Trykk et svart dekk inn på et mørkegrått hjul.\nSkyv en beige pinne med kryssenden inn i midten.", "Наденьте на тёмно-серое колесо чёрную шину.\nВставьте в середину бежевый штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.\nStecke einen beigen Stift mit dem Kreuzende in die Mitte."]
         - page: 85
           plate: puppy-hind-b-wheel-join
           hint: "added secondView"
@@ -603,7 +603,7 @@ puppy:
         - page: 94
           plate: puppy-hind-a-wheel
           hint: "added"
-          text: ["Press a black tyre onto a grey wheel.\nPush a tan pin with its cross end into the middle.", "Trykk et svart dekk inn på et grått hjul.\nSkyv en beige pinne med kryssenden inn i midten.", "Наденьте на серое колесо чёрную шину.\nВставьте в середину бежевый штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein graues Rad.\nStecke einen beigen Stift mit dem Kreuzende in die Mitte."]
+          text: ["Press a black tyre onto a dark grey wheel.\nPush a tan pin with its cross end into the middle.", "Trykk et svart dekk inn på et mørkegrått hjul.\nSkyv en beige pinne med kryssenden inn i midten.", "Наденьте на тёмно-серое колесо чёрную шину.\nВставьте в середину бежевый штифт крестовым концом.", "Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.\nStecke einen beigen Stift mit dem Kreuzende in die Mitte."]
         - page: 94
           plate: puppy-hind-a-wheel-join
           hint: "added secondView"
@@ -641,7 +641,7 @@ puppy:
         - page: 102
           plate: puppy-head-a-blocks
           hint: "added"
-          text: ["Press a dark grey 3L cross block onto each pair of pins. The cross holes are towards the ends of the beam.\nPress a red L beam, as shown, onto the axle and the blue pin beside it.", "Trykk en mørkegrå 3L-kryssblokk inn på hvert pinnepar. Krysshullene er ytterst mot endene.\nTrykk den ene armen på en rød L-bjelke inn på akselen og den blå pinnen ved siden av.", "Наденьте на каждую пару штифтов тёмно-серый крестовой блок 3L. Крестовые отверстия обращены к концам балки.\nНаденьте красную Г-образную балку на ось и соседний синий штифт.", "Drücke auf jedes Stiftpaar einen dunkelgrauen 3L-Kreuzblock. Die Kreuzlöcher liegen außen zu den Enden hin.\nDrücke einen roten L-Balken auf die Achse und den blauen Stift daneben."]
+          text: ["Press a dark grey 3L cross block onto each pair of pins. The cross holes are towards the ends of the beam.\nPress the short arm of a red L beam onto the axle and the blue pin beside it.", "Trykk en mørkegrå 3L-kryssblokk inn på hvert pinnepar. Krysshullene er ytterst mot endene.\nTrykk den korte armen på en rød L-bjelke inn på akselen og den blå pinnen ved siden av.", "Наденьте на каждую пару штифтов тёмно-серый крестовой блок 3L. Крестовые отверстия обращены к концам балки.\nНаденьте короткое плечо красной Г-образной балки на ось и соседний синий штифт.", "Drücke auf jedes Stiftpaar einen dunkelgrauen 3L-Kreuzblock. Die Kreuzlöcher liegen außen zu den Enden hin.\nDrücke den kurzen Arm eines roten L-Balkens auf die Achse und den blauen Stift daneben."]
         - page: 103
           plate: puppy-head-a-stops
           hint: "added secondView"

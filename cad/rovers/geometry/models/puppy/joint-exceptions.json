@@ -2,127 +2,85 @@
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      249,
-      247
-    ],
+    "placements": [248, 247],
     "reason": "Puppy p. 103, right head beam, upper end. The red 2L axle 32062 seats in the open cross socket at the stop end of 32054, at local X = -20 LDU. The pin-core test spans this socket."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      250,
-      248
-    ],
+    "placements": [250, 249],
     "reason": "Puppy p. 103, right head beam, lower end. The red 2L axle 32062 seats in the open cross socket at the stop end of 32054, at local X = -20 LDU. The pin-core test spans this socket."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      270,
-      268
-    ],
+    "placements": [269, 268],
     "reason": "Puppy p. 113, left head beam, upper end. The red 2L axle 32062 seats in the open cross socket at the stop end of 32054, at local X = -20 LDU. The pin-core test spans this socket."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      271,
-      269
-    ],
+    "placements": [271, 270],
     "reason": "Puppy p. 113, left head beam, lower end. The red 2L axle 32062 seats in the open cross socket at the stop end of 32054, at local X = -20 LDU. The pin-core test spans this socket."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      249,
-      278
-    ],
+    "placements": [248, 277],
     "reason": "Puppy p. 119, right upper pin. The stop of 32054 lies flat on the back of the EV3 and its two pin studs enter the round hole. The black pin in the side hole of the EV3 (p. 123) sets the same distance. The LDraw mesh closes this hole after one stud."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      250,
-      278
-    ],
+    "placements": [250, 277],
     "reason": "Puppy p. 119, right lower pin. The stop of 32054 lies flat on the back of the EV3 and its two pin studs enter the round hole. The black pin in the side hole of the EV3 (p. 123) sets the same distance. The LDraw mesh closes this hole after one stud."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      270,
-      278
-    ],
+    "placements": [269, 277],
     "reason": "Puppy p. 119, left upper pin. The stop of 32054 lies flat on the back of the EV3 and its two pin studs enter the round hole. The black pin in the side hole of the EV3 (p. 123) sets the same distance. The LDraw mesh closes this hole after one stud."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      271,
-      278
-    ],
+    "placements": [271, 277],
     "reason": "Puppy p. 119, left lower pin. The stop of 32054 lies flat on the back of the EV3 and its two pin studs enter the round hole. The black pin in the side hole of the EV3 (p. 123) sets the same distance. The LDraw mesh closes this hole after one stud."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      283,
-      286
-    ],
+    "placements": [284, 286],
     "reason": "Puppy p. 124, inset 3, left ear. The 3673 pin crosses the open transverse eye at the centre of 87082. Its enclosing axial line spans the empty eye."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "solid-plastic",
-    "placements": [
-      291,
-      294
-    ],
+    "placements": [292, 294],
     "reason": "Puppy p. 131, inset 3, right ear. The 3673 pin crosses the open transverse eye at the centre of 87082. Its enclosing axial line spans the empty eye."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "overlap",
-    "placements": [
-      58,
-      61
-    ],
+    "placements": [58, 62],
     "reason": "Puppy p. 23. The 45590 mesh ends at X = 10 LDU where the 32316 side begins. Its bore primitive extends another 20 LDU along the shared axles."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "overlap",
-    "placements": [
-      102,
-      105
-    ],
+    "placements": [103, 107],
     "reason": "Puppy p. 45. The outer rubber connector 45590 ends at the inside of the 64179 frame. Its bore primitive extends one stud beyond its faces."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "overlap",
-    "placements": [
-      105,
-      108
-    ],
+    "placements": [107, 108],
     "reason": "Puppy p. 45. The first and the middle 45590 meet face to face on the same axles. The nominal bores continue beyond those faces."
   },
   {
     "model": "puppy/model.ldr",
     "finding": "overlap",
-    "placements": [
-      106,
-      108
-    ],
+    "placements": [108, 109],
     "reason": "Puppy p. 45. The last and the middle 45590 meet face to face on the same axles. The nominal bores continue beyond those faces."
   }
 ]

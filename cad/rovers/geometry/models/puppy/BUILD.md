@@ -309,22 +309,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 **EN**
 
 1. Push the axle through the middle hole of the upright row in the triangle beams, second from the top.
-2. Slide a grey 24-tooth gear onto it from the other side. It meshes with the worm gear.
+2. Slide a dark grey 24-tooth gear onto it from the other side. It meshes with the worm gear.
 
 **NB**
 
 1. Skyv akselen gjennom det midterste hullet i den loddrette raden på trekantbjelkene, nummer to ovenfra.
-2. Skyv et grått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.
+2. Skyv et mørkegrått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.
 
 **RU**
 
 1. Вставьте ось в среднее отверстие вертикального ряда треугольных балок, второе сверху.
-2. Наденьте на неё с другой стороны серую шестерню на 24 зуба. Она входит в зацепление с червяком.
+2. Наденьте на неё с другой стороны тёмно-серую шестерню на 24 зуба. Она входит в зацепление с червяком.
 
 **DE**
 
 1. Schiebe die Achse durch das mittlere Loch der senkrechten Reihe in den Dreiecksbalken, das zweite von oben.
-2. Schiebe von der anderen Seite ein graues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke.
+2. Schiebe von der anderen Seite ein dunkelgraues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke.
 
 ### 13 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=10)
 
@@ -878,19 +878,19 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Slide the grey ball socket onto the axle and the pin.
+1. Slide the dark grey ball socket onto the axle and the pin.
 
 **NB**
 
-1. Skyv den grå kuleholderen inn på akselen og pinnen.
+1. Skyv den mørkegrå kuleholderen inn på akselen og pinnen.
 
 **RU**
 
-1. Наденьте серый держатель шара на ось и штифт.
+1. Наденьте тёмно-серый держатель шара на ось и штифт.
 
 **DE**
 
-1. Schiebe den grauen Kugelhalter auf die Achse und den Stift.
+1. Schiebe den dunkelgrauen Kugelhalter auf die Achse und den Stift.
 
 ### 36 · [LEGO 29](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=29)
 
@@ -2026,22 +2026,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Press a black tyre onto a grey wheel.
+1. Press a black tyre onto a dark grey wheel.
 2. Push a blue pin with its cross end into the middle.
 
 **NB**
 
-1. Trykk et svart dekk inn på et grått hjul.
+1. Trykk et svart dekk inn på et mørkegrått hjul.
 2. Skyv en blå pinne med kryssenden inn i midten.
 
 **RU**
 
-1. Наденьте на серое колесо чёрную шину.
+1. Наденьте на тёмно-серое колесо чёрную шину.
 2. Вставьте в середину синий штифт крестовым концом.
 
 **DE**
 
-1. Drücke einen schwarzen Reifen auf ein graues Rad.
+1. Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.
 2. Stecke einen blauen Stift mit dem Kreuzende in die Mitte.
 
 ### 82 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=69)
@@ -2304,22 +2304,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Press a black tyre onto a grey wheel.
+1. Press a black tyre onto a dark grey wheel.
 2. Push a blue pin with its cross end into the middle.
 
 **NB**
 
-1. Trykk et svart dekk inn på et grått hjul.
+1. Trykk et svart dekk inn på et mørkegrått hjul.
 2. Skyv en blå pinne med kryssenden inn i midten.
 
 **RU**
 
-1. Наденьте на серое колесо чёрную шину.
+1. Наденьте на тёмно-серое колесо чёрную шину.
 2. Вставьте в середину синий штифт крестовым концом.
 
 **DE**
 
-1. Drücke einen schwarzen Reifen auf ein graues Rad.
+1. Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.
 2. Stecke einen blauen Stift mit dem Kreuzende in die Mitte.
 
 ### 93 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=77)
@@ -2484,22 +2484,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Press a black tyre onto a grey wheel.
+1. Press a black tyre onto a dark grey wheel.
 2. Push a tan pin with its cross end into the middle.
 
 **NB**
 
-1. Trykk et svart dekk inn på et grått hjul.
+1. Trykk et svart dekk inn på et mørkegrått hjul.
 2. Skyv en beige pinne med kryssenden inn i midten.
 
 **RU**
 
-1. Наденьте на серое колесо чёрную шину.
+1. Наденьте на тёмно-серое колесо чёрную шину.
 2. Вставьте в середину бежевый штифт крестовым концом.
 
 **DE**
 
-1. Drücke einen schwarzen Reifen auf ein graues Rad.
+1. Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.
 2. Stecke einen beigen Stift mit dem Kreuzende in die Mitte.
 
 ### 100 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=85)
@@ -2698,22 +2698,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Press a black tyre onto a grey wheel.
+1. Press a black tyre onto a dark grey wheel.
 2. Push a tan pin with its cross end into the middle.
 
 **NB**
 
-1. Trykk et svart dekk inn på et grått hjul.
+1. Trykk et svart dekk inn på et mørkegrått hjul.
 2. Skyv en beige pinne med kryssenden inn i midten.
 
 **RU**
 
-1. Наденьте на серое колесо чёрную шину.
+1. Наденьте на тёмно-серое колесо чёрную шину.
 2. Вставьте в середину бежевый штифт крестовым концом.
 
 **DE**
 
-1. Drücke einen schwarzen Reifen auf ein graues Rad.
+1. Drücke einen schwarzen Reifen auf ein dunkelgraues Rad.
 2. Stecke einen beigen Stift mit dem Kreuzende in die Mitte.
 
 ### 108 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=94)
@@ -2931,22 +2931,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 **EN**
 
 1. Press a dark grey 3L cross block onto each pair of pins. The cross holes are towards the ends of the beam.
-2. Press a red L beam, as shown, onto the axle and the blue pin beside it.
+2. Press the short arm of a red L beam onto the axle and the blue pin beside it.
 
 **NB**
 
 1. Trykk en mørkegrå 3L-kryssblokk inn på hvert pinnepar. Krysshullene er ytterst mot endene.
-2. Trykk den ene armen på en rød L-bjelke inn på akselen og den blå pinnen ved siden av.
+2. Trykk den korte armen på en rød L-bjelke inn på akselen og den blå pinnen ved siden av.
 
 **RU**
 
 1. Наденьте на каждую пару штифтов тёмно-серый крестовой блок 3L. Крестовые отверстия обращены к концам балки.
-2. Наденьте красную Г-образную балку на ось и соседний синий штифт.
+2. Наденьте короткое плечо красной Г-образной балки на ось и соседний синий штифт.
 
 **DE**
 
 1. Drücke auf jedes Stiftpaar einen dunkelgrauen 3L-Kreuzblock. Die Kreuzlöcher liegen außen zu den Enden hin.
-2. Drücke einen roten L-Balken auf die Achse und den blauen Stift daneben.
+2. Drücke den kurzen Arm eines roten L-Balkens auf die Achse und den blauen Stift daneben.
 
 ### 117 · [LEGO 103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=103)
 

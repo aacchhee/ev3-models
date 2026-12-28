@@ -85,13 +85,15 @@ def grips(library, rows, moulded=True):
 
 @contextmanager
 def drawing_views():
-    """Use flat leads with keyed plugs, and include the pins moulded onto connectors."""
+    """Use flat leads with keyed plugs, and include the pins moulded onto connectors and the axle hole of the gear."""
     import draw
     import numpy as np
     import pull
     from assembly import placed, shift
     from leads import cable_mesh
     tube, step, marks = draw.tube, draw.step, draw.marks
+    library, sockets, gear = draw.g.lib, draw.socket_marks.axle_sockets, '3648b.dat'
+    known = library.holes
     pull.loose_joints, aim = pull.joints, pull.pull
 
     def fitted(name, cable):
@@ -135,15 +137,20 @@ def drawing_views():
             bounds.append(box(name, *place.ravel().tolist()))
         low, high = (np.array(side) for side in zip(*bounds))
 
-        def owner(point):
-            gap = np.linalg.norm(np.maximum(0, np.maximum(low - point, point - high)), axis=1)
-            touching = np.flatnonzero(gap < gap.min() + .5)
+        def owner(point, rows):
+            rows = np.array(rows)
+            gap = np.linalg.norm(np.maximum(0, np.maximum(low[rows] - point, point - high[rows])), axis=1)
+            touching = rows[gap < gap.min() + .5]
             return min(touching, key=lambda i: np.prod(high[i] - low[i]))
 
         kept = []
         for start, end in arrows:
             start, end = np.array(start, float), np.array(end, float)
-            first, last = owner(start), owner(end)
+            # An arrow starts at a part that moves its way and ends at one that moves differently.
+            aimed = [i for i, offset in enumerate(way) if offset @ (start - end) > .99 * np.linalg.norm(offset)
+                     * np.linalg.norm(start - end) > 0]
+            first = owner(start, aimed)
+            last = owner(end, [i for i, offset in enumerate(way) if np.linalg.norm(offset - way[first]) > .1])
             if np.linalg.norm(end - start) > np.linalg.norm(way[first] - way[last]) + 1:
                 continue
             size = np.prod(high[first] - low[first])
@@ -160,10 +167,16 @@ def drawing_views():
         pull.joints = grips
         return marks(rows, shifts)
 
+    # LDraw draws the cross of the 24-tooth gear as plain faces, so the tables of holes leave it out.
+    middle = [[0, 0, -10], [0, 0, 10]]
+    library.holes = lambda part: [*known(part), middle] if part == gear else known(part)
+    draw.socket_marks.axle_sockets = lambda library, part: (
+        [(np.array(middle[0]), np.array([0, 0, 20]), np.array([1, 0, 0]))] if part == gear else sockets(library, part))
     draw.tube, draw.step, draw.marks, pull.pull = fitted, plate, mouths, near
     try:
         yield
     finally:
+        library.holes, draw.socket_marks.axle_sockets = known, sockets
         draw.tube, draw.step, draw.marks = tube, step, marks
         pull.joints, pull.pull = pull.loose_joints, aim
 
@@ -482,8 +495,14 @@ def bundle(where, plan, data, parts):
         copyfile(ART / picture, model / picture)
         steps.append({**step, 'pictures': [picture]})
     copyfile(ROOT / 'ldraw/used-parts.zip', where / 'library.zip')
-    for name in ('plan.json', 'joint-exceptions.json'):
-        copyfile(HERE / name, model / name)
+    copyfile(HERE / 'plan.json', model / 'plan.json')
+    # The notes count the placements as model.ldr lists them. The stepped model has its own order.
+    saved, order = list(parts), [key for spec in plan['steps'] for key in spec['refs']]
+    notes = json.loads((HERE / 'joint-exceptions.json').read_text(encoding='utf8'))
+    for note in notes:
+        numbers = [order.index(saved[number - 1]) + 1 for number in note['placements']]
+        note['placements'] = sorted(numbers) if note['finding'] == 'overlap' else numbers
+    (model / 'joint-exceptions.json').write_text(json.dumps(notes, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
     (model / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
     (model / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
 
