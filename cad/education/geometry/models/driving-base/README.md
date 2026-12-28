@@ -26,7 +26,7 @@ The side sensors and the gyro mast leave too little room for a plug and a finger
 
 ## Changing the batteries
 
-The last section, steps 161 to 170, is our own. [batteries.json](batteries.json) takes the finished base apart, one unit in each step, until the lid under the EV3 is free. Its steps are in no count of steps or parts. `off` lists the units that come off with the drawn offset, and `back` the one that returns. `ev3` holds the brick away from the base, and `leads` gives a lead that is held aside or moves with its module its own waypoints. `unplug` lists the ports whose plugs are drawn just pulled out, each with its own cable colour. Write a step ID in braces for its number in the guide.
+The last section, steps 161 to 170, is our own. [batteries.json](batteries.json) takes the finished base apart, one unit in each step, until the lid under the EV3 is free. Its steps are in no count of steps or parts. `off` lists the units that come off with the drawn offset, and `back` the one that returns. `ev3` holds the brick away from the base, and `leads` gives a lead that is held aside or moves with its module its own waypoints. `unplug` lists the ports whose plugs are drawn just pulled out, each in the colour that its cable has in the plan of its module. Write a step ID in braces for its number in the guide.
 
 Only a robot with modules needs steps 162 and 163. The gyro mast comes off first, because it stands in front of ports 2 and 3. Then the module leads come out of the EV3. Step 161 sends the builder of the bare base straight to step 164.
 
