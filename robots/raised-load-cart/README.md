@@ -1,8 +1,22 @@
 # Raised-load Cart
 
-Work in progress
+Illustrated
+
+[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)
 
 [LDraw model](../../cad/vehicles/geometry/models/fll-360/model.ldr)
+
+[Step plan](../../cad/vehicles/geometry/models/fll-360/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+[Build notes](../../cad/vehicles/geometry/models/fll-360/BUILD.md)
+
+[Python example, simulation and changing ports](PYTHON.md)
+
+Source · Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/360-inertia-bot-lego-mindstorms-robot-with-a-large-inertia-cargo)
+
+[Python profiles](profile.json) · `raised-load-cart`
+
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Braised-load-cart%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/raised-load-cart)
 
 [Step descriptions and parts](guide/model.json)
 
@@ -38,3 +52,17 @@ Work in progress
 [Step 28](guide/28.webp)
 [Step 29](guide/29.webp)
 [Step 30](guide/30.webp)
+
+## Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
+
+[2.1](guide/31.webp)
+[2.2](guide/32.webp)
+[2.3](guide/33.webp)
+[2.4](guide/34.webp)
+[2.5](guide/35.webp)
+[2.6](guide/36.webp)
+[2.7](guide/37.webp)
+[2.8](guide/38.webp)
+[2.9](guide/39.webp)
+[2.10](guide/40.webp)
+[2.11](guide/41.webp)

@@ -1,5 +1,9 @@
 {
   "name": "Raised-load Cart",
-  "guide": "work-in-progress",
-  "model": "cad/vehicles/geometry/models/fll-360/model.ldr"
+  "api": [
+    "raised-load-cart"
+  ],
+  "guide": "illustrated",
+  "model": "cad/vehicles/geometry/models/fll-360/model.ldr",
+  "inspiration": "fll-360"
 }

@@ -1,0 +1,28 @@
+{
+  "id": "raised-load-cart",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/360-inertia-bot-lego-mindstorms-robot-with-a-large-inertia-cargo",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "raised-load-cart",
+      "name": "Raised-load Cart",
+      "kit": 45544,
+      "lesson": "raised-load-cart",
+      "ports": {
+        "B": "large",
+        "C": "large"
+      },
+      "optional": "",
+      "roles": {
+        "B": "left",
+        "C": "right"
+      },
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

@@ -75,7 +75,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Quadcopter](robots/quadcopter) | Illustrated | [LDraw](cad/classroom/geometry/models/quadcopter/model.ldr) |
 | [R3PTAR](robots/r3ptar) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/r3ptar/model.ldr) |
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
-| [Raised-load Cart](robots/raised-load-cart) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
+| [Raised-load Cart](robots/raised-load-cart) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
 | [Relay Rover](robots/relay-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-626/model.ldr) |
 | [ROBODOZ3R](robots/robodoz3r) | Illustrated | [LDraw](cad/bonus/geometry/models/robodoz3r/model.ldr) |
 | [Robot Arm H25](robots/robot-arm) | Illustrated | [LDraw](cad/education/geometry/models/robot-arm/model.ldr) |

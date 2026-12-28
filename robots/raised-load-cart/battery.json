@@ -1,0 +1,239 @@
+{
+  "power": [
+    "Choose the rechargeable pack first. Charge it on the cart under ports 1–4. Lift off the EV3 unit to change the six AA backup cells.",
+    "Bruk helst den oppladbare batteripakken. Lad den på vognen under portene 1–4. Bruker du seks AA-batterier som reserve, må du løfte av EV3-delen for å bytte dem.",
+    "Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть с EV3.",
+    "Nutze am besten den Akku. Lade ihn am Wagen unter den Anschlüssen 1–4. Wenn du ersatzweise sechs AA-Batterien verwendest, hebe zum Wechseln das EV3-Oberteil ab."
+  ],
+  "park": {
+    "points": [
+      [
+        80,
+        121,
+        -345
+      ],
+      [
+        84,
+        151,
+        -440
+      ],
+      [
+        112,
+        208,
+        -560
+      ],
+      [
+        140,
+        218,
+        -704
+      ]
+    ],
+    "exitXZ": [
+      144,
+      -836
+    ],
+    "eye": [
+      0.22,
+      -0.62,
+      -1
+    ]
+  },
+  "steps": [
+    {
+      "id": "charge-pack",
+      "eye": [
+        0.15,
+        0.31,
+        1
+      ],
+      "text": [
+        "Switch off the EV3.\nTo charge the pack, plug the EV3 charger in below ports 1–4.\nUnplug the charger before driving or changing batteries.",
+        "Slå av EV3-klossen.\nFor å lade batteripakken, koble til EV3-laderen under portene 1–4.\nKoble fra laderen før du kjører eller bytter batterier.",
+        "Выключите EV3.\nДля зарядки аккумулятора подключите зарядное устройство EV3 под портами 1–4.\nОтсоедините его перед поездкой или заменой батареек.",
+        "Schalte den EV3 aus.\nZum Laden des Akkus stecke das EV3-Ladegerät unter den Anschlüssen 1–4 ein.\nZiehe es vor der Fahrt oder dem Batteriewechsel ab."
+      ],
+      "image": "battery/1.webp",
+      "arrows": [
+        [
+          [
+            0,
+            80,
+            220
+          ],
+          [
+            0,
+            80,
+            138
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "unplug-ev3",
+      "source": "motor-cables",
+      "ends": [
+        1
+      ],
+      "text": [
+        "To change batteries, work at the EV3 plugs only.\nPress the catches to unplug B first, then C.\nLay each plug behind its motor, catch up.",
+        "Ved batteribytte, løsne bare pluggene på EV3-klossen.\nTrykk inn klipsene for å trekke ut B først, så C.\nLegg hver plugg bak motoren med klipset opp.",
+        "При замене батареек отсоедините кабели только от EV3.\nНажимая на защёлки, выньте сначала штекер B, затем C.\nПоложите каждый штекер за своим мотором защёлкой вверх.",
+        "Löse zum Batteriewechsel nur die Stecker am EV3.\nZiehe bei gedrückter Rastnase zuerst B ab, dann C.\nLege jeden Stecker mit der Rastnase nach oben hinter seinen Motor."
+      ],
+      "image": "battery/2.webp",
+      "routes": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "id": "remove-braces",
+      "source": "mount-braces",
+      "text": [
+        "Pull both white braces outwards with their long blue pins.\nLeave the short black beams on the motors.",
+        "Trekk begge hvite støtter utover med de lange blå pinnene.\nLa de korte svarte bjelkene sitte på motorene.",
+        "Снимите белые опоры вместе с длинными синими штифтами, потянув в стороны.\nОставьте короткие чёрные балки на моторах.",
+        "Ziehe beide weißen Streben mit den langen blauen Stiften nach außen ab.\nLass die kurzen schwarzen Balken an den Motoren."
+      ],
+      "image": "battery/3.webp"
+    },
+    {
+      "id": "remove-tees",
+      "source": "mount-tees",
+      "text": [
+        "Support the EV3.\nPull each black T-beam outwards with its three pins.",
+        "Støtt EV3-klossen.\nTrekk hver svarte T-bjelke utover med de tre pinnene.",
+        "Придерживайте блок EV3.\nСнимите каждую чёрную Т-образную балку вбок вместе с тремя штифтами.",
+        "Stütze den EV3 ab.\nZiehe jeden schwarzen T-Balken mit seinen drei Stiften nach außen ab."
+      ],
+      "image": "battery/4.webp"
+    },
+    {
+      "id": "lift-ev3",
+      "eye": [
+        0.26,
+        -0.47,
+        -1
+      ],
+      "pull": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90
+          ],
+          [
+            0,
+            -205,
+            0
+          ]
+        ]
+      ],
+      "text": [
+        "Hold the grey 7L beam against the EV3.\nLift the EV3, rails and front rollers straight up together.\nKeep both blue pins in the beam.",
+        "Hold den grå 7L-bjelken mot EV3-klossen.\nLøft klossen, sidebjelkene og frontrullene rett opp som én del.\nLa begge blå pinner sitte i bjelken.",
+        "Прижмите серую балку 7L к блоку EV3.\nПоднимите блок прямо вверх вместе с боковыми балками и передними роликами.\nОставьте оба синих штифта в балке.",
+        "Halte den grauen 7L-Balken am EV3 fest.\nHebe den EV3 mit Seitenbalken und Frontrollen gerade nach oben ab.\nLass beide blauen Stifte im Balken."
+      ],
+      "image": "battery/5.webp"
+    },
+    {
+      "id": "open-bay",
+      "eye": [
+        -1,
+        0.85,
+        -0.12
+      ],
+      "text": [
+        "Lay the top upside down a hand’s width in front of the base.\nPress both tabs on the pack or AA lid.\nLift from the tab side to free the opposite hooks.",
+        "Legg overdelen opp ned en håndsbredd foran understellet.\nTrykk inn begge flikene på batteripakken eller AA-dekselet.\nLøft kanten med flikene til krokene på motsatt side løsner.",
+        "Положите верхнюю часть вверх дном на ширину ладони перед шасси.\nНажмите на обе защёлки аккумулятора или крышки отсека AA.\nПоднимите край с защёлками, чтобы освободить крючки с другой стороны.",
+        "Lege das Oberteil kopfüber eine Handbreit vor das Fahrgestell.\nDrücke beide Laschen am Akku oder am AA-Deckel ein.\nHebe diese Kante an, bis die Haken gegenüber frei sind."
+      ],
+      "image": "battery/6.webp"
+    },
+    {
+      "id": "fit-battery",
+      "text": [
+        "Remove any old cells.\nFit the pack in the empty bay or insert six fresh AA cells (+/−).\nSnap the pack or AA lid shut, hooks first.",
+        "Ta ut eventuelle gamle batterier.\nSett inn batteripakken i det tomme rommet eller seks nye AA-batterier (+/−).\nKlikk batteripakken eller AA-dekselet på plass med krokene først.",
+        "Выньте старые батарейки, если они есть.\nВставьте аккумулятор в пустой отсек или шесть новых батареек AA (+/−).\nЗащёлкните аккумулятор или крышку, заведя крючки в пазы.",
+        "Nimm alte Batterien heraus, falls vorhanden.\nSetze den Akku ins leere Fach oder sechs neue AA-Batterien ein (+/−).\nDrücke den Akku oder den AA-Deckel fest, die Haken zuerst."
+      ],
+      "image": "battery/7.webp"
+    },
+    {
+      "id": "seat-ev3",
+      "reverse": "lift-ev3",
+      "text": [
+        "Reassemble in reverse order, screen up and cables clear.\nLower both blue pins into the rear holes of the grey blocks.\nPress the 7L beam onto both blocks.",
+        "Monter i motsatt rekkefølge med skjermen opp og kablene til side.\nSenk begge blå pinnene ned i de bakerste hullene på de grå blokkene.\nTrykk 7L-bjelken ned på begge blokkene.",
+        "Соберите в обратном порядке, экраном вверх и с кабелями в стороне.\nОпустите синие штифты в задние отверстия серых блоков.\nПрижмите балку 7L к обоим блокам.",
+        "Baue alles in umgekehrter Reihenfolge an, Display oben, Kabel zur Seite.\nSenke die blauen Stifte in die hinteren Löcher der grauen Blöcke.\nDrücke den 7L-Balken auf beide Blöcke."
+      ],
+      "image": "battery/8.webp"
+    },
+    {
+      "id": "refit-tees",
+      "reverse": "remove-tees",
+      "text": [
+        "Align the upper pins with rail holes 3 and 4 from the front.\nAim the lower pin at the top hole of the grey angle.\nPress each T-beam into place.",
+        "Rett de øvre pinnene mot hull 3 og 4 forfra på sidebjelken.\nRett den nedre pinnen mot det øverste hullet på den grå vinkelen.\nTrykk hver T-bjelke på plass.",
+        "Совместите верхние штифты с отверстиями 3 и 4 боковой балки, считая спереди.\nНаправьте нижний штифт в верхнее отверстие серого уголка.\nПрижмите каждую Т-образную балку.",
+        "Richte die oberen Stifte auf Loch 3 und 4 des Seitenbalkens von vorn aus.\nRichte den unteren Stift auf das oberste Loch im grauen Winkel.\nDrücke beide T-Balken fest."
+      ],
+      "image": "battery/9.webp"
+    },
+    {
+      "id": "refit-braces",
+      "reverse": "remove-braces",
+      "text": [
+        "Line up hole 3 from the top of each white brace with the blue axle pin.\nAim the foot pin through the black beam’s rear hole at the motor.\nPress each brace into place.",
+        "Rett hull 3 ovenfra på hver hvite støtte mot den blå akselpinnen.\nRett pinnen i foten mot motoren gjennom det bakre hullet i den svarte bjelken.\nTrykk hver støtte på plass.",
+        "Совместите третье отверстие сверху каждой белой опоры с синим осевым штифтом.\nНаправьте штифт лапки в мотор через заднее отверстие чёрной балки.\nПрижмите каждую опору.",
+        "Richte Loch 3 von oben an jeder weißen Strebe auf den blauen Achsstift aus.\nFühre den Stift am Fuß durchs hintere Loch des schwarzen Balkens zum Motor.\nDrücke beide Streben fest."
+      ],
+      "image": "battery/10.webp"
+    },
+    {
+      "id": "reconnect-ev3",
+      "reverse": "unplug-ev3",
+      "text": [
+        "From behind, click the right motor lead into C, then the left into B.\nLoop B above C, clear of the wheels.\nCheck that the wheels and front rollers spin freely.",
+        "Sett bakfra, klikk høyre motorkabel inn i C, så venstre i B.\nLegg B i en bue over C, unna hjulene.\nSjekk at hjulene og frontrullene snurrer fritt.",
+        "Глядя сзади, подключите сначала правый мотор к C, затем левый к B до щелчка.\nПроведите кабель B над C вдали от колёс.\nПроверьте, что колёса и передние ролики свободно вращаются.",
+        "Stecke von hinten gesehen erst das rechte Motorkabel in C, dann das linke in B.\nFühre B über C, weg von den Rädern.\nPrüfe, ob Räder und Frontrollen frei drehen."
+      ],
+      "image": "battery/11.webp"
+    }
+  ]
+}
