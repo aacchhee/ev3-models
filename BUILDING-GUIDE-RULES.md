@@ -57,7 +57,7 @@ Every guide opens on **0 · Overview**, so the builder sees which robot this is 
 3. The AA lid should open and the battery should come out without taking anything off. Keep the EV3 easy to lift out where that isn't possible.
 4. Run `python tools/routine-check/battery.py cad/.../model.ldr` on the finished model. It checks the fit of both batteries, the charging plug and the way out.
 5. Say in the overview which batteries fit, that the robot can be charged as it is, and what to do when AA batteries are empty.
-6. When parts must come off to change AA batteries, add a last section **Change the batteries**. Take off as little as possible, in as few moves as possible, and keep the units together. Leave cables plugged in where they reach. Draw each move, then say that everything goes back in reverse order.
+6. When parts must come off to change AA batteries, add a last section **Change the batteries**. Take off as little as possible, in as few moves as possible, and keep the units together. Leave cables plugged in where they reach. Draw each move, then say that everything goes back in reverse order. Give the section exactly this heading, because it tells the reader not to count these steps as building steps.
 7. The step that puts in the battery (section 1, rule 10) names the rechargeable battery first and AA batteries second.
 
 ### Base set and extra parts

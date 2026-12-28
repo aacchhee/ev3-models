@@ -231,7 +231,7 @@
           page: 1
           hint: fromFront
           text: ["Check that the grey axle stays centred at the colour sensor.\nRoll the robot by hand and keep cables clear of both tyres.\nThe red tip detects contact only directly ahead at about 7 cm height.", "Sjekk at den grå akslingen er sentrert ved fargesensoren.\nTrill roboten for hånd og hold kablene unna begge dekkene.\nDen røde spissen registrerer bare kontakt rett foran seg i omtrent 7 cm høyde.", "Проверьте, что концы серой оси у датчика цвета по-прежнему заподлицо с Г-образными балками.\nПрокатите робота рукой и проверьте, что кабели не задевают шины.\nКрасный наконечник реагирует на касание только прямо перед собой на высоте около 7 см.", "Prüfe, ob die graue Achse am Farbsensor mittig sitzt.\nRolle den Roboter von Hand und halte die Kabel von den Reifen fern.\nDie rote Spitze erkennt nur Berührungen direkt vor ihr in etwa 7 cm Höhe."]
-    - title: ["Changing the batteries", "Bytte batterier", "Замена батареек", "Batterien wechseln"]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: endeavour-step-59
           hint: fromBehind takeOff

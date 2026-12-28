@@ -118,7 +118,7 @@
           page: 1
           hint: fromFront
           text: ["Turn both wheels by hand with the power off: you feel the motor, but nothing may rub.", "Drei begge hjulene for hånd med strømmen av: Du kjenner motoren, men ingenting skal gnisse.", "При выключенном питании поверните оба колеса рукой: чувствуется сопротивление мотора, но ничто не должно тереться.", "Drehe beide Räder bei ausgeschaltetem Strom von Hand: Du spürst den Motor, aber nichts darf schleifen."]
-    - title: ["Changing the batteries", "Bytte batterier", "Замена батареек", "Batterien wechseln"]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: nxt-camp-bot-step-31
           hint: fromFront takeOff

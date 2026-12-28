@@ -1562,7 +1562,7 @@
 
 ![58](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-58.png)
 
-## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
 ### 59 / 62
 

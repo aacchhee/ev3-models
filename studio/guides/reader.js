@@ -658,6 +658,8 @@ function showCourse() {
     const numbers=sequences[section]?.[index];
     return (numbers?.length?numbers:[null]).map(frame=>({step,index,frame}));
   });
+  // Change the batteries comes after the last building step and has its own count.
+  const service=route.filter(r=>r.step.closest('[data-service]')).length, built=route.length-service;
   const start=node('button','');
   const zero=node('span','0'), startTitle=node('span',' · '+t('about'));
   zero.className='chapterIndex';
@@ -682,7 +684,7 @@ function showCourse() {
   // Module drawings carry their number in the complete build. Keep local progress too.
   const numbers=route.map((r,i)=>info?.own ? Number(r.step.dataset.step) : i+1);
   options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+numbers[i]+
-    (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+route.length]));
+    (i>=built ? ' · '+(i+1-built)+'/'+service : (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+built)]));
   numbers.forEach((n,i)=>select.options[i].dataset.number=n);
   select.onchange=()=>choose(select.selectedIndex);
   el('stepPrev').onclick=()=>select.selectedIndex ? choose(select.selectedIndex-1,false,true) : introduce();
@@ -713,8 +715,8 @@ function showCourse() {
     for (const span of step.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
     numberLines(step);
     progress.set(section,position);
-    el('guideWiring').open=position===route.length-1;
-    select.parentElement.style.setProperty('--done',(position+1)/route.length);
+    el('guideWiring').open=position===built-1;
+    select.parentElement.style.setProperty('--done',Math.min(1,(position+1)/built));
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
       chapter.hidden=chapter!==active;
@@ -747,7 +749,7 @@ function showCourse() {
     if (supplements[section]?.own) {
       el('seePage').hidden=true;
       // The last drawing in each Core Set sequence is a check of the finished assembly.
-      el('frameHint').hidden=info.boxed && position===route.length-1 || step.dataset.hint==='';
+      el('frameHint').hidden=info.boxed && position===built-1 || step.dataset.hint==='';
       el('frameHint').textContent=t('added');
       el('drawings').append(...ownAssembly(index+1,Number(step.dataset.step)));
     } else if(plate) {
@@ -763,8 +765,8 @@ function showCourse() {
       const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector(':scope>span[lang]:not([hidden])').textContent);
       view.className='plate';
       // The hint says from which side the robot is seen and what the full colours mean. Empty: a cable is led on a loose part.
-      // Where the steps list their parts, one without a list adds none.
-      const bare=!step.dataset.tray && course.querySelector('[data-tray]');
+      // Where the steps list their parts, one without a list adds none. Neither does a step that changes the batteries.
+      const bare=position>=built || !step.dataset.tray && course.querySelector('[data-tray]');
       const hint=(step.dataset.hint ?? 'added').split(' ').filter(key=>key!=='added' || !bare).join(' ');
       el('frameHint').hidden=!hint;
       if (hint) el('frameHint').textContent=hint.split(' ').map(t).join(' ');
@@ -824,7 +826,7 @@ function showCourse() {
       el('place').scrollIntoView();
     }
   }
-  about(route.length);
+  about(built);
   if (introducing) introduce();
   else choose(progress.get(section)||0);
 }

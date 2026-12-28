@@ -1730,7 +1730,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 2. Drehe bei ausgeschaltetem Stein Räder und schwarzen Balken von Hand, ohne die Kabel über den Motoren zu berühren.
 3. Rolle den Roboter vor und prüfe, ob die Kugel frei läuft.
 
-## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
 ### 61 / 63
 

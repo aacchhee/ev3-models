@@ -3,8 +3,8 @@
 # Name what only this robot has. Check every row against its model, ports and guide.
 # Difficulty, step count, sets and extra parts come from their own files.
 cor3:
-  - ["Large gears run right behind the wheels. That keeps the robot short and strong.","Store tannhjul går rett bak hjulene. Det gjør roboten kort og sterk.","Большие шестерни стоят прямо за колёсами, поэтому робот короткий и сильный.","Große Zahnräder laufen direkt hinter den Rädern. So bleibt der Roboter kurz und stark."]
-  - ["The medium motor can drive a tool of your own at the front.","Den mellomstore motoren kan drive ditt eget verktøy foran.","Средний мотор может вращать спереди инструмент, который вы придумаете сами.","Der mittlere Motor kann vorn dein eigenes Werkzeug antreiben."]
+  - ["You build three tools for the front and swap them: a collector, forks and a hook.","Du bygger tre verktøy til fronten og bytter mellom dem: en samler, en gaffel og en krok.","Спереди можно менять три насадки: сборщик, вилы и крюк. Вы построите все три.","Du baust drei Werkzeuge für vorn und tauschst sie: einen Sammler, eine Gabel und einen Haken."]
+  - ["The medium motor tips the tool down and up again through gears.","Den mellomstore motoren vipper verktøyet ned og opp igjen med tannhjul.","Средний мотор через шестерни опускает и поднимает насадку.","Der mittlere Motor kippt das Werkzeug über Zahnräder nach unten und wieder hoch."]
   - ["Up front, one sensor feels walls and another reads the floor.","Foran kjenner én sensor vegger, og en annen leser gulvet.","Спереди один датчик чувствует стены, а другой смотрит на пол.","Vorn fühlt ein Sensor Wände, ein anderer liest den Boden."]
   - ["It turns on the spot, because a steel ball holds up the back.","Den snur på stedet fordi en stålkule bærer bakenden.","Он разворачивается на месте: сзади его держит стальной шарик.","Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel."]
 homi3:
@@ -85,11 +85,11 @@ color-sorter:
   - ["A touch sensor at the end tells the belt where it starts.","En trykksensor i enden forteller båndet hvor det starter.","Датчик касания на краю показывает ленте её начальное положение.","Ein Tastsensor am Ende zeigt dem Band seine Startposition."]
 gyro-boy:
   - ["It stands on only two wheels, and a gyro senses which way it tips.","Den står på bare to hjul, og en gyro merker hvilken vei den vipper.","Он стоит всего на двух колёсах, а гироскоп чувствует, куда он наклоняется.","Er steht auf nur zwei Rädern, und ein Gyro spürt, wohin er kippt."]
-  - ["One motor swings both arms.","Én motor svinger begge armene.","Один мотор машет обеими руками.","Ein Motor schwingt beide Arme."]
-  - ["Show it coloured cards to give it commands.","Vis den fargede kort for å gi kommandoer.","Команды ему можно подавать цветными карточками.","Mit farbigen Karten gibst du ihm Befehle."]
+  - ["Both arms hang on one motor and swing together.","Begge armene sitter på én motor og svinger sammen.","Обе руки соединены с одним мотором и качаются вместе.","Beide Arme sitzen an einem Motor und schwingen zusammen."]
+  - ["LEGO's own program balances it and obeys coloured cards. Ours keeps the motors still and shows what the sensors notice.","LEGOs eget program holder balansen og lyder fargede kort. Vårt program lar motorene stå og viser hva sensorene merker.","С программой LEGO он держит равновесие и слушается цветных карточек. Наша программа не включает моторы и показывает, что замечают датчики.","Mit dem Programm von LEGO hält er das Gleichgewicht und folgt farbigen Karten. Unseres lässt die Motoren aus und zeigt, was die Sensoren bemerken."]
   - ["The ultrasonic sensor notices what stands in its way.","Ultralydsensoren merker hva som står i veien.","Ультразвуковой датчик замечает препятствия на пути.","Der Ultraschallsensor bemerkt, was im Weg steht."]
 robot-arm:
-  - ["The hand grips an object, lifts it and puts it down somewhere else.","Hånden griper en ting, løfter den og setter den ned et annet sted.","Захват берёт предмет, поднимает его и ставит в другое место.","Die Hand greift einen Gegenstand, hebt ihn an und setzt ihn woanders ab."]
+  - ["LEGO designed it to pick up small things and set them down somewhere else.","LEGO laget den for å plukke opp små ting og sette dem ned et annet sted.","LEGO задумала её, чтобы поднимать небольшие предметы и ставить их в другое место.","LEGO hat ihn entworfen, um kleine Dinge aufzuheben und woanders abzusetzen."]
   - ["The whole arm turns on a base that stands still.","Hele armen dreier på en fot som står stille.","Вся рука поворачивается на неподвижном основании.","Der ganze Arm dreht sich auf einem festen Fuß."]
   - ["Two sensors help it find the same starting position every time.","To sensorer hjelper den å finne samme startstilling hver gang.","Два датчика помогают ей каждый раз находить одно и то же начальное положение.","Zwei Sensoren helfen ihm, immer dieselbe Startposition zu finden."]
 driving-base:
@@ -106,5 +106,5 @@ wytch3:
   - ["You know her at once by her hat and broom.","Hatten og sopelimen gjør henne lett å kjenne igjen.","Её сразу узнаешь по шляпе и метле.","An Hut und Besen erkennt man sie sofort."]
 droidbot-jr:
   - ["The big handle makes it easy to carry.","Det store håndtaket gjør den lett å bære.","За большую ручку его удобно носить.","Am großen Griff trägst du ihn ganz leicht."]
-  - ["Swap the front motor for a colour sensor to follow lines.","Bytt frontmotoren med en fargesensor for å følge linjer.","Поставьте вместо переднего мотора датчик цвета, и он поедет по линии.","Tausche den Motor vorn gegen einen Farbsensor, und er folgt Linien."]
+  - ["The colour sensor sits underneath and reads the floor, such as a line to follow.","Fargesensoren sitter på undersiden og leser gulvet, for eksempel en linje å følge.","Датчик цвета стоит снизу и смотрит на пол, например на линию, по которой можно ехать.","Der Farbsensor sitzt unten und liest den Boden, zum Beispiel eine Linie, der er folgt."]
   - ["An infrared sensor listens to the remote control.","En infrarød sensor følger fjernkontrollen.","ИК-датчик принимает команды с пульта.","Ein Infrarotsensor hört auf die Fernbedienung."]

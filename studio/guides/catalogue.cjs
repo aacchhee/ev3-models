@@ -21,6 +21,12 @@ function translations(values, actionLines=false) {
 
 // An author's building pages in building order, such as "7 3-6 8-17". A page without a note of ours
 // becomes a step of its own just before the next page that has one.
+// This heading marks a last section that takes the finished robot apart. Its steps are no building steps.
+const chapter=title=>{
+  const service=title[0]==='Change the batteries';
+  assert.ok(service || !/batter/i.test(title[0]),'Call the section Change the batteries, not '+title[0]);
+  return '<div class="chapter"'+(service ? ' data-service="yes"' : '')+'><h2>'+translations(title)+'</h2>';
+};
 function everyPage(order,chapters,pages,text) {
   const rows=order.split(' ').flatMap(range=>{
     const [from,to=from]=range.split('-').map(Number);
@@ -103,7 +109,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       const course=lesson.every ? [...expanded.slice(0,base),...everyPage(lesson.every,expanded.slice(base),pages,asDrawn)] : expanded;
       for (const {title,steps} of course) {
         assert.ok(steps.length,id);
-        html.push('<div class="chapter"><h2>'+translations(title)+'</h2>');
+        html.push(chapter(title));
         for (const {page,text,plate,parts,tray,hint} of steps) {
           const sourcePage=page ?? lesson.pageForPlate?.[plate];
           if (sourcePage!=null) assert.ok(Number.isInteger(sourcePage) && sourcePage>0 && (!pages||sourcePage<=pages),id);
@@ -176,14 +182,14 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       // A boxed drawing has its parts printed in. Small screens still get the tray, which is readable.
       supplements[key]={pages:0,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,boxed,own:trays,pictures:[...pictures]};
       const title=key===id ? ['Build','Bygg','Сборка','Bauen'] : extra[rows[0].optional-1];
-      html.push('<div id="guide-'+key+'" class="course" hidden><div class="chapter"><h2>'+translations(title)+'</h2>');
+      html.push('<div id="guide-'+key+'" class="course" hidden>'+chapter(title));
       rows.forEach(({text,optional,page=0,extraPages=[],number,parts},i)=>{
         assert.ok(Number.isInteger(page) && page>=0,key);
         assert.ok(Array.isArray(extraPages) && extraPages.every(n=>Number.isInteger(n) && n>0 && page>0),key);
         assert.equal(new Set([page,...extraPages]).size,extraPages.length+1,key);
         const references=extraPages.length ? ' data-extra-pages="'+extraPages.join(' ')+'"' : '';
         if (key===id && optional && rows[i-1]?.optional!==optional)
-          html.push('</div><div class="chapter"><h2>'+translations(extra[optional-1])+'</h2>');
+          html.push('</div>'+chapter(extra[optional-1]));
         // A step without new parts gets no hint about them.
         const hint=parts ? '' : ' data-hint=""';
         html.push('<p><span class="step" data-step="'+number+'" data-page="'+page+'"'+references+hint+'>'+translations(text)+'</span></p>');

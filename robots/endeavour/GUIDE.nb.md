@@ -17,7 +17,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 - [25 · Kulehjul og drivhjul](#trinn-25)
 - [36 · EV3-kloss og kabler](#trinn-36)
 - [49 · Mellomstor motor og gyrosensor](#trinn-49)
-- [59 · Bytte batterier](#trinn-59)
+- [59 · Bytt batterier](#trinn-59)
 
 ## Ramme og fargesensor
 
@@ -537,7 +537,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 ![Trinn 58](../../studio/guides/lessons/cad-tracked/endeavour-step-58.png)
 
-## Bytte batterier
+## Bytt batterier
 
 ### Trinn 59
 

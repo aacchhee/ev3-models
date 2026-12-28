@@ -17,7 +17,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 - [25 · Ball caster and wheels](#step-25)
 - [36 · Brick and cables](#step-36)
 - [49 · Medium motor and gyro sensor](#step-49)
-- [59 · Changing the batteries](#step-59)
+- [59 · Change the batteries](#step-59)
 
 ## Frame and colour sensor
 
@@ -537,7 +537,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 ![Step 58](../../studio/guides/lessons/cad-tracked/endeavour-step-58.png)
 
-## Changing the batteries
+## Change the batteries
 
 ### Step 59
 

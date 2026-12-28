@@ -21,5 +21,9 @@ aa:
   text:
     - ["6 AA batteries. The rechargeable battery is too deep here.", "6 AA-batterier. Det oppladbare batteriet er for dypt her.", "6 батареек AA. Аккумулятор здесь слишком глубокий.", "6 AA-Batterien. Der Akku ist hier zu tief."]
   robots: [porter, im-possible-too]
+# What to do first on this robot before the charging plug goes in.
+charging:
+  driving-base: ["With the gyro sensor fitted, take off its mast before you plug in the charger.", "Er gyrosensoren montert, tar du av masten dens før du setter i laderen.", "Если установлен гироскоп, снимите его стойку, прежде чем подключать зарядку.", "Ist der Gyrosensor montiert, nimm seinen Mast ab, bevor du das Ladegerät einsteckst."]
+  gyro-boy: ["To charge, push cables 2 and 3 aside. If the hanging tread link is in the way, unclip it.", "Skyv kabel 2 og 3 til side når du skal lade. Er det hengende belteleddet i veien, klipser du det av.", "Для зарядки отведите в сторону кабели 2 и 3. Если мешает свисающее звено гусеницы, отстегните его.", "Schiebe zum Laden die Kabel 2 und 3 zur Seite. Ist das hängende Kettenglied im Weg, klipse es ab."]
 # Added when the rechargeable battery fits and Home Set 31313 is the only base set.
 home: ["The rechargeable battery (95656) is not in set 31313.", "Det oppladbare batteriet (95656) følger ikke med sett 31313.", "Аккумулятор (95656) в набор 31313 не входит.", "Der Akku (95656) liegt dem Set 31313 nicht bei."]

@@ -211,7 +211,7 @@ module.exports = function stage(dist) {
     }
   }
   // Which batteries fit goes into every parts note of the robot, before the folded details.
-  const {home:notInHome,...batteries}=yaml.parse(get('lessons/batteries.yml'));
+  const {home:notInHome,charging,...batteries}=yaml.parse(get('lessons/batteries.yml'));
   const powered=new Set();
   for (const [kind,{text,robots}] of Object.entries(batteries)) for (const id of robots) {
     const item=items.find(entry=>entry.id===id);
@@ -220,9 +220,11 @@ module.exports = function stage(dist) {
     for (const key of [id,...item.profiles.map(p=>p.id)].filter((key,i,all)=>needs[key] && all.indexOf(key)===i)) {
       const {details,...rest}=needs[key];
       const home=kind!=='aa' && (sets[key] || sets[item.profiles[0].id]).every(set=>set.startsWith('home'));
-      needs[key]={...rest,power:[...text,...home ? [notInHome] : []],...details && {details}};
+      const [first,...others]=text, own=charging[id];
+      needs[key]={...rest,power:[first,...own ? [own] : [],...others,...home ? [notInHome] : []],...details && {details}};
     }
   }
+  assert.ok(Object.entries(charging).every(([id,text])=>powered.has(id) && translated(text)),'Notes on charging');
   const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
   for (const key of Object.keys(activities)) {
     if (!publishedProjects.has(key)) {
