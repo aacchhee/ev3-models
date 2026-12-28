@@ -128,7 +128,7 @@ def main():
         designs.add("933c01")
     prepare.geometry(designs, prefix="endeavour-")
     source = output/"endeavour-cad.json"
-    details.cable_source(source, book["routes"])
+    details.cable_source(source, book["routes"], parts)
     if args.images or args.only:
         folder = output/"steps"
         folder.mkdir(exist_ok=True)
@@ -136,9 +136,11 @@ def main():
         # Routing renders the completed robot, including all seven leads.
         exploded = [j for j in jobs if plan[j[0]-1]["id"] != book["reader"]["finished"]]
         if exploded:
-            sheets.draw(exploded, plan, parts, sights, {}, library, folder, source)
+            # The main picture shows only the plugs. details.routing adds the cables beside it.
+            main_view = [{k: v for k, v in row.items() if k != "routes"} for row in plan]
+            sheets.draw(exploded, main_view, parts, sights, {}, library, folder, source)
         details.labels(jobs, plan, library, parts, folder)
-        details.routing(raw, plan, folder, source)
+        details.routing(raw, plan, folder, source, book["routes"], parts)
         details.sections(jobs, plan, library, parts, folder)
     if draw_covers:
         details.covers(book, parts, source, output)

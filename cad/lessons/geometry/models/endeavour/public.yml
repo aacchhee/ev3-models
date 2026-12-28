@@ -153,7 +153,7 @@
         - plate: endeavour-step-38
           tray: 11145-0:2
           hint: fromBehind
-          text: ["Plug a 25 cm lead into each front sensor.\nRun both leads and the colour lead back between the motors.\nKeep them clear of the two upright pins.", "Koble en kabel på 25 cm til hver av de fremre sensorene.\nFør begge og fargesensorkabelen bakover mellom motorene.\nHold dem unna de to loddrette pinnene.", "Подключите к каждому переднему датчику кабель 25 см.\nПроведите их и кабель датчика цвета назад между моторами.\nОставьте оба вертикальных штифта свободными.", "Stecke je ein 25 cm langes Kabel in die beiden vorderen Sensoren.\nFühre beide mit dem Farbsensorkabel zwischen den Motoren nach hinten.\nHalte die beiden senkrechten Stifte frei."]
+          text: ["Plug a 25 cm cable into each front sensor.\nRun both cables and the colour cable back between the motors.\nKeep them clear of the two upright pins.", "Koble en kabel på 25 cm til hver av de fremre sensorene.\nFør begge og fargesensorkabelen bakover mellom motorene.\nHold dem unna de to loddrette pinnene.", "Подключите к каждому переднему датчику кабель 25 см.\nПроведите их и кабель датчика цвета назад между моторами.\nОставьте оба вертикальных штифта свободными.", "Stecke je ein 25 cm langes Kabel in die beiden vorderen Sensoren.\nFühre beide mit dem Farbsensorkabel zwischen den Motoren nach hinten.\nHalte die beiden senkrechten Stifte frei."]
         - plate: endeavour-step-39
           tray: 11146-0:2
           hint: fromBehind
@@ -235,7 +235,7 @@
       steps:
         - plate: endeavour-step-59
           hint: fromBehind takeOff
-          text: ["For a battery change, switch the EV3 off.\nPress the clips and unplug all four sensor leads from the brick.", "Slå av EV3 før batteribytte.\nTrykk inn klipsene og trekk alle fire sensorkablene ut av klossen.", "Перед заменой батареек выключите EV3.\nНажмите на защёлки и выньте четыре кабеля датчиков из блока.", "Schalte den EV3 zum Batteriewechsel aus.\nDrücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein."]
+          text: ["For a battery change, switch the EV3 off.\nPress the clips and unplug all four sensor cables from the brick.", "Slå av EV3 før batteribytte.\nTrykk inn klipsene og trekk alle fire sensorkablene ut av klossen.", "Перед заменой батареек выключите EV3.\nНажмите на защёлки и выньте четыре кабеля датчиков из блока.", "Schalte den EV3 zum Batteriewechsel aus.\nDrücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein."]
         - plate: endeavour-step-60
           hint: fromFront takeOff
           text: ["Unplug the three motors at the brick.\nLeave the cables on the motors and sensors.", "Trekk de tre motorkablene ut av klossen.\nLa kablene sitte i motorene og sensorene.", "Отсоедините три кабеля моторов от блока.\nОставьте кабели подключёнными к моторам и датчикам.", "Ziehe die drei Motorkabel aus dem Stein.\nLass die Kabel an den Motoren und Sensoren."]

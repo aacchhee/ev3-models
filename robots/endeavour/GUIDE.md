@@ -357,8 +357,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/sensor-leads.png" alt="2× 25 cm" width="106">
 
-1. Plug a 25 cm lead into each front sensor.
-2. Run both leads and the colour lead back between the motors.
+1. Plug a 25 cm cable into each front sensor.
+2. Run both cables and the colour cable back between the motors.
 3. Keep them clear of the two upright pins.
 
 ![Step 38](../../studio/guides/lessons/cad-tracked/endeavour-step-38.png)
@@ -542,7 +542,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 ### Step 59
 
 1. For a battery change, switch the EV3 off.
-2. Press the clips and unplug all four sensor leads from the brick.
+2. Press the clips and unplug all four sensor cables from the brick.
 
 ![Step 59](../../studio/guides/lessons/cad-tracked/endeavour-step-59.png)
 

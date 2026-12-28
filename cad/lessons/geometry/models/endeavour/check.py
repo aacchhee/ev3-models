@@ -1,11 +1,13 @@
 """Check sight lines and available cable space for Endeavour's named steps."""
 import numpy as np
-from scipy.spatial import cKDTree
 
 import generate
 import pull
+import ribbon
 import sight
-from details import triangles
+from connections import placed
+from details import lead, triangles
+from flat_cable import surface
 
 
 def shaft_slice(faces, start, end):
@@ -66,28 +68,28 @@ def hidden(library, drawing, arrows, step):
 
 
 def routes(library, parts, leads):
-    """Check centre lines against the larger battery back, the chassis and each other."""
-    brick = ["95646c01", *parts[0][1:]]
-    scene = sight.scene(np.vstack([triangles(library, p) for p in [brick, *(p for i, p in parts.items() if i != 0)]]))
-    clouds = {}
-    for name, lead in leads.items():
-        points = np.array(lead["points"], dtype=float)
-        for endpoint, socket in ((points[0], lead["device"]), (points[-1], "1:"+lead["port"])):
-            _, _, at, turn = generate.sheets.plug(parts, socket)
-            exit_point = at + 17*np.reshape(turn, (3, 3))[:, 2]
-            if np.linalg.norm(exit_point-endpoint) > 1:
-                raise ValueError(f"{name}: wrong exit at {socket}")
-        lengths = np.linalg.norm(np.diff(points, axis=0), axis=1)
-        samples = np.vstack([np.linspace(a, b, int(d)+2) for a, b, d in zip(points, points[1:], lengths)])
-        clearance = scene.compute_distance(samples.astype(np.float32)).numpy().min()
-        length = lengths.sum()*.4
-        print(f"{name}: {length:.1f} mm of {lead['cm']*10}, nearest surface {clearance*.4:.2f} mm")
-        if length > lead["cm"]*10 or clearance < 5:
-            raise ValueError(f"{name}: cable length or route")
-        for other, cloud in clouds.items():
-            if cloud.query(samples)[0].min() < 5:
-                raise ValueError(f"{name} passes too close to {other}")
-        clouds[name] = cKDTree(samples)
+    """Check the flat cables with their plugs against the parts, the larger battery back and each other."""
+    plug = library.triangles("933c01.dat")
+    chassis = [triangles(library, p) for i, p in parts.items() if i != 0]
+    brick = triangles(library, ["95646c01", *parts[0][1:]])
+    loose = [name for name, lead in leads.items() if "port" not in lead]
+    fitted = [name for name in leads if name not in loose]
+    # Loose cables wait in the chassis before the brick is lowered onto them.
+    for names, solids in ((loose, chassis), (fitted, [*chassis, brick])):
+        around, bodies = ribbon.scene(solids), {}
+        for name in names:
+            centres, rings, plugs = lead(leads[name], parts)
+            length, flat, edge = ribbon.bends(centres, rings)
+            gap = ribbon.gap(around, rings)
+            print(f"{name}: {length:.1f} of {leads[name]['cm']} cm from tip to tip, bends {flat:.1f} mm over the "
+                  f"flat and {edge:.1f} mm on edge, {gap:.1f} mm from the parts")
+            if length > leads[name]["cm"] or flat < 3.5 or edge < 8 or gap <= .5:
+                raise ValueError(f"{name}: cable length or route")
+            body = ribbon.scene([surface(rings), *(placed(plug, pose) for pose in plugs)])
+            for other, (scene, line) in bodies.items():
+                if min(ribbon.gap(scene, rings), ribbon.gap(body, line)) <= .5:
+                    raise ValueError(f"{name} touches {other}")
+            bodies[name] = body, rings
 
 
 def gyro_plug(library, parts, drawing):
