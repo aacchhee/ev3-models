@@ -168,13 +168,13 @@
 
 ![H25 · 5](../../../../../studio/guides/lessons/cad-tracked/robot-arm-05.png)
 
-**EN** · 1. Build a skid on the table.<br>2. Count from the end and fit red feet in holes 1 and 13.
+**EN** · 1. Build a skid on the table.<br>2. Count from the end and fit red feet from below in holes 1 and 13.
 
-**NB** · 1. Bygg en meie på bordet.<br>2. Tell fra enden og sett røde føtter i hull 1 og 13.
+**NB** · 1. Bygg en meie på bordet.<br>2. Tell fra enden og sett røde føtter nedenfra i hull 1 og 13.
 
-**RU** · 1. Соберите на столе полоз.<br>2. Считая от края, вставьте красные ножки в отверстия 1 и 13.
+**RU** · 1. Соберите на столе полоз.<br>2. Считая от края, вставьте красные ножки снизу в отверстия 1 и 13.
 
-**DE** · 1. Baue eine Kufe auf dem Tisch.<br>2. Zähle vom Ende aus und setze rote Füße in Loch 1 und 13.
+**DE** · 1. Baue eine Kufe auf dem Tisch.<br>2. Zähle vom Ende aus und setze rote Füße von unten in Loch 1 und 13.
 
 <a id="step-6"></a>
 
@@ -184,13 +184,13 @@
 
 ![H25 · 6](../../../../../studio/guides/lessons/cad-tracked/robot-arm-06.png)
 
-**EN** · 1. Turn the skid over and fit a pin in the free end.
+**EN** · 1. Stand the skid on its red feet.<br>2. Fit a pin from above in the free end.
 
-**NB** · 1. Snu meien og sett en pinne i den ledige enden.
+**NB** · 1. Still meien på de røde føttene.<br>2. Sett en pinne ovenfra i den ledige enden.
 
-**RU** · 1. Переверните полоз и вставьте штифт в свободный конец.
+**RU** · 1. Поставьте полоз на красные ножки.<br>2. Вставьте штифт сверху в свободный конец.
 
-**DE** · 1. Drehe die Kufe um und stecke einen Stift in das freie Ende.
+**DE** · 1. Stell die Kufe auf die roten Füße.<br>2. Stecke einen Stift von oben in das freie Ende.
 
 <a id="step-7"></a>
 
@@ -246,13 +246,13 @@
 
 ![H25 · 10](../../../../../studio/guides/lessons/cad-tracked/robot-arm-10.png)
 
-**EN** · 1. Build the other skid on the table.<br>2. Match the spacing of the red feet.
+**EN** · 1. Build the other skid on the table.<br>2. Fit the red feet from below with the same spacing.
 
-**NB** · 1. Bygg den andre meien på bordet.<br>2. Bruk samme avstand mellom de røde føttene.
+**NB** · 1. Bygg den andre meien på bordet.<br>2. Sett de røde føttene nedenfra med samme avstand.
 
-**RU** · 1. Соберите второй полоз на столе.<br>2. Сохраните то же расстояние между красными ножками.
+**RU** · 1. Соберите второй полоз на столе.<br>2. Вставьте красные ножки снизу на таком же расстоянии друг от друга.
 
-**DE** · 1. Baue die andere Kufe auf dem Tisch.<br>2. Halte denselben Abstand zwischen den roten Füßen ein.
+**DE** · 1. Baue die andere Kufe auf dem Tisch.<br>2. Setze die roten Füße von unten im selben Abstand ein.
 
 <a id="step-11"></a>
 
@@ -262,13 +262,13 @@
 
 ![H25 · 11](../../../../../studio/guides/lessons/cad-tracked/robot-arm-11.png)
 
-**EN** · 1. Turn the skid over and fit a pin in the free end.
+**EN** · 1. Stand the skid on its red feet.<br>2. Fit a pin from above in the free end.
 
-**NB** · 1. Snu meien og sett en pinne i den ledige enden.
+**NB** · 1. Still meien på de røde føttene.<br>2. Sett en pinne ovenfra i den ledige enden.
 
-**RU** · 1. Переверните полоз и вставьте штифт в свободный конец.
+**RU** · 1. Поставьте полоз на красные ножки.<br>2. Вставьте штифт сверху в свободный конец.
 
-**DE** · 1. Drehe die Kufe um und stecke einen Stift in das freie Ende.
+**DE** · 1. Stell die Kufe auf die roten Füße.<br>2. Stecke einen Stift von oben in das freie Ende.
 
 <a id="step-12"></a>
 
@@ -898,13 +898,13 @@
 
 ![H25 · 52](../../../../../studio/guides/lessons/cad-tracked/robot-arm-52.png)
 
-**EN** · 1. Turn the beam over.<br>2. Keep the hollow pin’s opening vertical.
+**EN** · 1. Turn the beam around so the black pins point away from you.<br>2. Keep the hollow pin’s opening vertical.
 
-**NB** · 1. Snu bjelken.<br>2. La åpningen i den hule pinnen stå loddrett.
+**NB** · 1. Snu bjelken så de svarte pinnene peker bort fra deg.<br>2. La åpningen i den hule pinnen stå loddrett.
 
-**RU** · 1. Переверните балку.<br>2. Направьте отверстие полого штифта вертикально.
+**RU** · 1. Разверните балку чёрными штифтами от себя.<br>2. Направьте отверстие полого штифта вертикально.
 
-**DE** · 1. Drehe den Balken um.<br>2. Lass die Öffnung des hohlen Stifts senkrecht stehen.
+**DE** · 1. Drehe den Balken so, dass die schwarzen Stifte von dir wegzeigen.<br>2. Lass die Öffnung des hohlen Stifts senkrecht stehen.
 
 <a id="step-53"></a>
 

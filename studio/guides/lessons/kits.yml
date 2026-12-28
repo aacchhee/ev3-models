@@ -806,10 +806,10 @@ robot-arm:
           text: ["Insert the black pins underneath, near ports A and 1.", "Sett inn de svarte pinnene på undersiden, ved portene A og 1.", "Вставьте чёрные штифты снизу у портов A и 1.", "Stecke die schwarzen Stifte unten bei den Anschlüssen A und 1 ein."]
         - page: 6
           plate: robot-arm-05
-          text: ["Build a skid on the table.\nCount from the end and fit red feet in holes 1 and 13.", "Bygg en meie på bordet.\nTell fra enden og sett røde føtter i hull 1 og 13.", "Соберите на столе полоз.\nСчитая от края, вставьте красные ножки в отверстия 1 и 13.", "Baue eine Kufe auf dem Tisch.\nZähle vom Ende aus und setze rote Füße in Loch 1 und 13."]
+          text: ["Build a skid on the table.\nCount from the end and fit red feet from below in holes 1 and 13.", "Bygg en meie på bordet.\nTell fra enden og sett røde føtter nedenfra i hull 1 og 13.", "Соберите на столе полоз.\nСчитая от края, вставьте красные ножки снизу в отверстия 1 и 13.", "Baue eine Kufe auf dem Tisch.\nZähle vom Ende aus und setze rote Füße von unten in Loch 1 und 13."]
         - page: 6
           plate: robot-arm-06
-          text: ["Turn the skid over and fit a pin in the free end.", "Snu meien og sett en pinne i den ledige enden.", "Переверните полоз и вставьте штифт в свободный конец.", "Drehe die Kufe um und stecke einen Stift in das freie Ende."]
+          text: ["Stand the skid on its red feet.\nFit a pin from above in the free end.", "Still meien på de røde føttene.\nSett en pinne ovenfra i den ledige enden.", "Поставьте полоз на красные ножки.\nВставьте штифт сверху в свободный конец.", "Stell die Kufe auf die roten Füße.\nStecke einen Stift von oben in das freie Ende."]
         - page: 6
           plate: robot-arm-07
           text: ["Point the side pegs towards the end without the black pin.", "La sidetappene peke mot enden uten den svarte pinnen.", "Направьте боковые штифты к концу без чёрного штифта.", "Die seitlichen Zapfen zeigen zum Ende ohne schwarzen Stift."]
@@ -821,10 +821,10 @@ robot-arm:
           text: ["Seat the skid under the lettered ports, feet down.", "Fest meien under bokstavportene med føttene ned.", "Закрепите полоз под буквенными портами ножками вниз.", "Befestige die Kufe unter den Buchstabenanschlüssen mit den Füßen nach unten."]
         - page: 7
           plate: robot-arm-10
-          text: ["Build the other skid on the table.\nMatch the spacing of the red feet.", "Bygg den andre meien på bordet.\nBruk samme avstand mellom de røde føttene.", "Соберите второй полоз на столе.\nСохраните то же расстояние между красными ножками.", "Baue die andere Kufe auf dem Tisch.\nHalte denselben Abstand zwischen den roten Füßen ein."]
+          text: ["Build the other skid on the table.\nFit the red feet from below with the same spacing.", "Bygg den andre meien på bordet.\nSett de røde føttene nedenfra med samme avstand.", "Соберите второй полоз на столе.\nВставьте красные ножки снизу на таком же расстоянии друг от друга.", "Baue die andere Kufe auf dem Tisch.\nSetze die roten Füße von unten im selben Abstand ein."]
         - page: 7
           plate: robot-arm-11
-          text: ["Turn the skid over and fit a pin in the free end.", "Snu meien og sett en pinne i den ledige enden.", "Переверните полоз и вставьте штифт в свободный конец.", "Drehe die Kufe um und stecke einen Stift in das freie Ende."]
+          text: ["Stand the skid on its red feet.\nFit a pin from above in the free end.", "Still meien på de røde føttene.\nSett en pinne ovenfra i den ledige enden.", "Поставьте полоз на красные ножки.\nВставьте штифт сверху в свободный конец.", "Stell die Kufe auf die roten Füße.\nStecke einen Stift von oben in das freie Ende."]
         - page: 7
           plate: robot-arm-12
           text: ["Point the side pegs towards the end without the black pin.", "La sidetappene peke mot enden uten den svarte pinnen.", "Направьте боковые штифты к концу без чёрного штифта.", "Die seitlichen Zapfen zeigen zum Ende ohne schwarzen Stift."]
@@ -953,7 +953,7 @@ robot-arm:
           text: ["Build the platform on the table.\nSpace the black pins symmetrically with three empty holes in the middle.", "Bygg plattformen på bordet.\nSett inn de svarte pinnene symmetrisk med tre tomme hull i midten.", "Соберите платформу на столе.\nРасставьте чёрные штифты симметрично, оставив три свободных отверстия посередине.", "Baue die Plattform auf dem Tisch.\nSetze die schwarzen Stifte symmetrisch ein und lass in der Mitte drei Löcher frei."]
         - page: 33
           plate: robot-arm-52
-          text: ["Turn the beam over.\nKeep the hollow pin’s opening vertical.", "Snu bjelken.\nLa åpningen i den hule pinnen stå loddrett.", "Переверните балку.\nНаправьте отверстие полого штифта вертикально.", "Drehe den Balken um.\nLass die Öffnung des hohlen Stifts senkrecht stehen."]
+          text: ["Turn the beam around so the black pins point away from you.\nKeep the hollow pin’s opening vertical.", "Snu bjelken så de svarte pinnene peker bort fra deg.\nLa åpningen i den hule pinnen stå loddrett.", "Разверните балку чёрными штифтами от себя.\nНаправьте отверстие полого штифта вертикально.", "Drehe den Balken so, dass die schwarzen Stifte von dir wegzeigen.\nLass die Öffnung des hohlen Stifts senkrecht stehen."]
         - page: 34
           plate: robot-arm-53
           text: ["Press a grey connector onto each end, with the transverse holes vertical.", "Fest en grå kobling i hver ende med tverrhullene loddrett.", "Поставьте по серому соединителю с каждого края, поперечные отверстия вертикально.", "Stecke an jedes Ende einen grauen Verbinder mit senkrechten Querbohrungen."]

@@ -1071,19 +1071,19 @@
    "text": [
     [
      "Build a skid on the table.",
-     "Count from the end and fit red feet in holes 1 and 13."
+     "Count from the end and fit red feet from below in holes 1 and 13."
     ],
     [
      "Bygg en meie på bordet.",
-     "Tell fra enden og sett røde føtter i hull 1 og 13."
+     "Tell fra enden og sett røde føtter nedenfra i hull 1 og 13."
     ],
     [
      "Соберите на столе полоз.",
-     "Считая от края, вставьте красные ножки в отверстия 1 и 13."
+     "Считая от края, вставьте красные ножки снизу в отверстия 1 и 13."
     ],
     [
      "Baue eine Kufe auf dem Tisch.",
-     "Zähle vom Ende aus und setze rote Füße in Loch 1 und 13."
+     "Zähle vom Ende aus und setze rote Füße von unten in Loch 1 und 13."
     ]
    ],
    "only": [],
@@ -1115,16 +1115,20 @@
    ],
    "text": [
     [
-     "Turn the skid over and fit a pin in the free end."
+     "Stand the skid on its red feet.",
+     "Fit a pin from above in the free end."
     ],
     [
-     "Snu meien og sett en pinne i den ledige enden."
+     "Still meien på de røde føttene.",
+     "Sett en pinne ovenfra i den ledige enden."
     ],
     [
-     "Переверните полоз и вставьте штифт в свободный конец."
+     "Поставьте полоз на красные ножки.",
+     "Вставьте штифт сверху в свободный конец."
     ],
     [
-     "Drehe die Kufe um und stecke einen Stift in das freie Ende."
+     "Stell die Kufe auf die roten Füße.",
+     "Stecke einen Stift von oben in das freie Ende."
     ]
    ],
    "only": [
@@ -1301,19 +1305,19 @@
    "text": [
     [
      "Build the other skid on the table.",
-     "Match the spacing of the red feet."
+     "Fit the red feet from below with the same spacing."
     ],
     [
      "Bygg den andre meien på bordet.",
-     "Bruk samme avstand mellom de røde føttene."
+     "Sett de røde føttene nedenfra med samme avstand."
     ],
     [
      "Соберите второй полоз на столе.",
-     "Сохраните то же расстояние между красными ножками."
+     "Вставьте красные ножки снизу на таком же расстоянии друг от друга."
     ],
     [
      "Baue die andere Kufe auf dem Tisch.",
-     "Halte denselben Abstand zwischen den roten Füßen ein."
+     "Setze die roten Füße von unten im selben Abstand ein."
     ]
    ],
    "only": [],
@@ -1345,16 +1349,20 @@
    ],
    "text": [
     [
-     "Turn the skid over and fit a pin in the free end."
+     "Stand the skid on its red feet.",
+     "Fit a pin from above in the free end."
     ],
     [
-     "Snu meien og sett en pinne i den ledige enden."
+     "Still meien på de røde føttene.",
+     "Sett en pinne ovenfra i den ledige enden."
     ],
     [
-     "Переверните полоз и вставьте штифт в свободный конец."
+     "Поставьте полоз на красные ножки.",
+     "Вставьте штифт сверху в свободный конец."
     ],
     [
-     "Drehe die Kufe um und stecke einen Stift in das freie Ende."
+     "Stell die Kufe auf die roten Füße.",
+     "Stecke einen Stift von oben in das freie Ende."
     ]
    ],
    "only": [
@@ -3579,19 +3587,19 @@
    ],
    "text": [
     [
-     "Turn the beam over.",
+     "Turn the beam around so the black pins point away from you.",
      "Keep the hollow pin’s opening vertical."
     ],
     [
-     "Snu bjelken.",
+     "Snu bjelken så de svarte pinnene peker bort fra deg.",
      "La åpningen i den hule pinnen stå loddrett."
     ],
     [
-     "Переверните балку.",
+     "Разверните балку чёрными штифтами от себя.",
      "Направьте отверстие полого штифта вертикально."
     ],
     [
-     "Drehe den Balken um.",
+     "Drehe den Balken so, dass die schwarzen Stifte von dir wegzeigen.",
      "Lass die Öffnung des hohlen Stifts senkrecht stehen."
     ]
    ],
