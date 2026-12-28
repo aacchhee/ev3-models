@@ -551,9 +551,12 @@ window.addEventListener('afterprint',()=>{
   el('printSheet')?.remove();
   scrollTo(0,readAt);
 });
-// The button prints the guide alone, without the site around its frame.
+// The button prints the guide alone, without the site around its frame. It waits for the pictures on the sheet
+// only, because a hidden one may never load. A picture that does not arrive holds it for a few seconds at most.
 for (const id of ['printStep','printPage']) el(id).onclick=async()=>{
-  await Promise.all(Array.from(el('instructions').querySelectorAll('img[src]'),img=>img.decode().catch(()=>{})));
+  printSheet();
+  const pictures=Array.from(el('printSheet')?.querySelectorAll('img') || [],img=>img.decode().catch(()=>{}));
+  await Promise.race([Promise.all(pictures),new Promise(done=>setTimeout(done,4000))]);
   window.print();
 };
 function revealChapter() {

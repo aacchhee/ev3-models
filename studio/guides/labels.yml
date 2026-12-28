@@ -5,7 +5,8 @@ printPage: [Print this page, Skriv ut siden, Напечатать эту стр�
 retryPictures: [Could not save all pictures. Try again, Fikk ikke lagret alle bildene. Prøv igjen, Не все рисунки сохранены. Повторить, Nicht alle Bilder gespeichert. Erneut versuchen]
 downloadGuides: [Download guides for offline use, Last ned veiledninger for bruk uten nett, Скачать инструкции для работы офлайн, Anleitungen zur Offline-Nutzung laden]
 downloadingGuides: [Downloading guides…, Laster ned veiledninger…, Скачивание инструкций…, Anleitungen werden geladen…]
-guidesReady: [Guides ready offline, Veiledninger klare uten nett, Инструкции доступны офлайн, Anleitungen offline verfügbar]
+# The catalogue download leaves our own step drawings to the save button of each robot.
+guidesReady: [Guides ready offline. Some robots also need “Save pictures offline”, Veiledninger klare uten nett. Noen roboter trenger også «Lagre bilder uten nett», Инструкции доступны офлайн. Для некоторых роботов нажмите ещё «Сохранить рисунки офлайн», Anleitungen offline verfügbar. Manche Roboter brauchen noch „Bilder offline speichern“]
 compare: [Compare these views, Sammenlign bildene, Сравните эти ракурсы, Ansichten vergleichen]
 description: [Original description, Original beskrivelse, Описание авторов, Originalbeschreibung]
 original: [Original picture, Originalbilde, Исходное изображение, Originalbild]
@@ -13,6 +14,7 @@ reference: [Finished model, Ferdig modell, Готовая модель, Fertiges
 originalPicture: [Original picture, Originalbilde, Исходное изображение, Originalbild]
 companion: [Build notes, Byggetips, Подсказки по сборке, Bauhinweise]
 unavailable: [Open this page online once to see it offline., Åpne denne siden med nett én gang for å se den uten nett., Откройте страницу с интернетом один раз для просмотра офлайн., Öffne diese Seite einmal online für die Offline-Ansicht.]
+error: [This picture could not be opened., Dette bildet kunne ikke åpnes., Не удалось открыть этот рисунок., Dieses Bild konnte nicht geöffnet werden.]
 withPictures: [Guides with pictures, Veiledninger med bilder, Инструкции с рисунками, Anleitungen mit Bildern]
 elsewhere: [Guides on other sites, Veiledninger på andre nettsteder, Инструкции на других сайтах, Anleitungen auf anderen Websites]
 guided: [Step by step, Trinn for trinn, По шагам, Schritt für Schritt]
