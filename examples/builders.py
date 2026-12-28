@@ -5,15 +5,14 @@ from robot import brick_lesson
 
 
 @brick_lesson(robot=EggDecoratorCore)
-def two_dots(r):
+def three_dots(r):
     if r.button(2):
-        r.pen(4)
-        r.wait(0.12)
-        r.pen(-4)
-        r.rotate_egg(45)
-        r.pen(4)
-        r.wait(0.12)
-        r.pen(-4)
+        r.pen(12)
+        for _ in range(3):
+            r.pen(-12)
+            r.wait(0.2)
+            r.pen(12)
+            r.rotate_egg(45)
 
 
 @brick_lesson(robot=EggDecorator)
@@ -71,8 +70,8 @@ def walk(r):
 
 def cases(demo):
     book = "https://robotsquare.com/books/ev3discovery/"
-    yield "egg-decorator-core", demo(two_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
-                                      "Mark two dots one eighth of a turn apart", buttons=(2,))
+    yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
+                                      "Draw three dots one eighth of a turn apart", buttons=(2,))
     yield "egg-decorator", demo(decorate, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                  "Two alternating pen sweeps", buttons=(2,))
     yield "formula-ev3", demo(race, book, "Steer, advance and recenter", {4: (33, (1, 5, 3, 0))})

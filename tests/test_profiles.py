@@ -264,7 +264,7 @@ class EggCoreTests(TestCase):
 
     def test_relative_moves(self):
         cls = robot_for("egg-decorator-core")
-        for method, limit in (("pen", 4), ("swing_pen", 12), ("rotate_egg", 360)):
+        for method, limit in (("pen", 16), ("swing_pen", 36), ("rotate_egg", 360)):
             for direction in (-1, 1):
                 snippet(cls, [f"r.{method}({direction * limit})"]).compile()
                 with self.assertRaises(ValueError):

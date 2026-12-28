@@ -2,13 +2,13 @@
 
 [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md)
 
-Adapted from · Filipp Sudanov / RoboCamp. Redrawn by Andrey Chesnokov · Brick Studio · CC BY-SA 4.0. LDraw.org · CC BY 2.0, 4.0.
+Adapted from a design by Filipp Sudanov, after RoboCamp. Redrawn by Brick Studio, CC BY-SA 4.0, with parts from LDraw.org (CC BY 2.0 and 4.0).
 
-Tilpasset fra · Filipp Sudanov / RoboCamp. Tegnet på nytt av Andrey Chesnokov · Brick Studio · CC BY-SA 4.0. LDraw.org · CC BY 2.0, 4.0.
+Tilpasset fra en modell av Filipp Sudanov, etter RoboCamp. Tegnet på nytt av Brick Studio, CC BY-SA 4.0, med deler fra LDraw.org (CC BY 2.0 og 4.0).
 
-По модели · Filipp Sudanov / RoboCamp. Новая графика от Andrey Chesnokov · Brick Studio · CC BY-SA 4.0. LDraw.org · CC BY 2.0, 4.0.
+По модели Filipp Sudanov на основе RoboCamp. Перерисовано Brick Studio, CC BY-SA 4.0, с деталями LDraw.org (CC BY 2.0 и 4.0).
 
-Nach einem Entwurf von · Filipp Sudanov / RoboCamp. Neu gezeichnet von Andrey Chesnokov · Brick Studio · CC BY-SA 4.0. LDraw.org · CC BY 2.0, 4.0.
+Nach einem Modell von Filipp Sudanov, angelehnt an RoboCamp. Neu gezeichnet von Brick Studio, CC BY-SA 4.0, mit Teilen von LDraw.org (CC BY 2.0 und 4.0).
 
 Practise on a plastic or hard-boiled egg.
 
@@ -18,171 +18,175 @@ Practise on a plastic or hard-boiled egg.
 
 Übe mit einem Plastik- oder hart gekochten Ei.
 
-### 1 / 89
+### 1 / 86
 
 ![1](guide/1.webp)
 
 **EN**
 
-1. Push the long end in from the hub side.
+1. Push the long blue pin in from the front, long end first.
 
 **NB**
 
-1. Skyv den lange enden inn fra navsiden.
+1. Skyv den lange blå pinnen inn forfra, med den lange enden først.
 
 **RU**
 
-1. Вставьте длинный конец со стороны ступицы.
+1. Вставьте длинный синий штифт спереди, длинным концом вперёд.
 
 **DE**
 
-1. Schiebe das lange Ende von der Nabenseite ein.
+1. Schiebe den langen blauen Stift von vorn ein, das lange Ende zuerst.
 
-### 2 / 89
+### 2 / 86
 
 ![2](guide/2.webp)
 
 **EN**
 
-1. Slide the white bend onto the pin.
+1. Press the white bent beam onto the pin from behind.
 
 **NB**
 
-1. Skyv den hvite vinkelen på pinnen.
+1. Trykk den hvite bøyde bjelken på pinnen bakfra.
 
 **RU**
 
-1. Наденьте белый уголок на штифт.
+1. Наденьте белую изогнутую балку на штифт сзади.
 
 **DE**
 
-1. Schiebe den weißen Winkel auf den Stift.
+1. Drücke den weißen gebogenen Balken von hinten auf den Stift.
 
-### 3 / 89
+### 3 / 86
 
 ![3](guide/3.webp)
 
 **EN**
 
-1. Fit the long ends through the white foot.
+1. Push two long pins through the white angle, long end first.
 
 **NB**
 
-1. Stikk de lange endene gjennom den hvite foten.
+1. Skyv to lange pinner gjennom den hvite vinkelen, med den lange enden først.
 
 **RU**
 
-1. Проденьте длинные концы сквозь белую опору.
+1. Вставьте два длинных штифта в белый уголок длинным концом вперёд.
 
 **DE**
 
-1. Stecke die langen Enden durch den weißen Fuß.
+1. Schiebe zwei lange Stifte durch den weißen Winkel, das lange Ende zuerst.
 
-### 4 / 89
+### 4 / 86
 
 ![4](guide/4.webp)
 
 **EN**
 
-1. Push both black pins in from the front.
+1. Push two black pins in from the front.
 
 **NB**
 
-1. Trykk begge svarte pinner inn forfra.
+1. Skyv to svarte pinner inn forfra.
 
 **RU**
 
-1. Вставьте оба чёрных штифта спереди.
+1. Вставьте два чёрных штифта спереди.
 
 **DE**
 
-1. Drücke beide schwarzen Stifte von vorne ein.
+1. Schiebe zwei schwarze Stifte von vorn ein.
 
-### 5 / 89
+### 5 / 86
 
 ![5](guide/5.webp)
 
 **EN**
 
-1. Press the foot onto the bend.
+1. Press the angle onto the bent beam.
+2. Both can still turn. Step 8 holds them.
 
 **NB**
 
-1. Trykk foten på vinkelen.
+1. Trykk vinkelen på den bøyde bjelken.
+2. Begge kan fortsatt dreie. Trinn 8 holder dem.
 
 **RU**
 
-1. Прижмите опору к уголку.
+1. Прижмите уголок к изогнутой балке.
+2. Пока они могут поворачиваться. Их закрепит шаг 8.
 
 **DE**
 
-1. Drücke den Fuß an den Winkel.
+1. Drücke den Winkel an den gebogenen Balken.
+2. Beide können sich noch drehen. Schritt 8 hält sie.
 
-### 6 / 89
+### 6 / 86
 
 ![6](guide/6.webp)
 
 **EN**
 
-1. Slide the axle through the bend.
-2. Leave one hole behind it.
+1. Slide the axle through the white beam from the front until its end is level with the back.
 
 **NB**
 
-1. Skyv akslingen gjennom vinkelen.
-2. La ett hull stikke ut bak.
+1. Skyv akslingen gjennom den hvite bjelken forfra til enden er jevn med baksiden.
 
 **RU**
 
-1. Вставьте ось в уголок.
-2. Оставьте сзади длину одного отверстия.
+1. Вставьте ось спереди в белую балку вровень с её задней стороной.
 
 **DE**
 
-1. Schiebe die Achse durch den Winkel.
-2. Lass hinten eine Lochbreite frei.
+1. Schiebe die Achse von vorn durch den weißen Balken, bis sie hinten bündig ist.
 
-### 7 / 89
+### 7 / 86
 
 ![7](guide/7.webp)
 
 **EN**
 
-1. Slide the bush up to the bend.
+1. Slide the grey bush up to the white beam.
 
 **NB**
 
-1. Skyv bøssingen inn til vinkelen.
+1. Skyv den grå bøssingen helt inn til den hvite bjelken.
 
 **RU**
 
-1. Придвиньте втулку к уголку.
+1. Придвиньте серую втулку вплотную к белой балке.
 
 **DE**
 
-1. Schiebe die Buchse bis zum Winkel.
+1. Schiebe die graue Buchse bis an den weißen Balken.
 
-### 8 / 89
+### 8 / 86
 
 ![8](guide/8.webp)
 
 **EN**
 
-1. Line up the axle and all three blue pins.
+1. Press the second bent beam onto the axle and all three blue pins.
+2. The motor can still turn. Step 17 holds it.
 
 **NB**
 
-1. Rett inn akslingen og alle tre blå pinner.
+1. Trykk den andre bøyde bjelken på akslingen og alle tre blå pinner.
+2. Motoren kan fortsatt dreie. Trinn 17 holder den.
 
 **RU**
 
-1. Совместите ось и три синих штифта.
+1. Наденьте вторую изогнутую балку на ось и все три синих штифта.
+2. Мотор пока может поворачиваться. Его закрепит шаг 17.
 
 **DE**
 
-1. Richte die Achse und alle drei blauen Stifte aus.
+1. Drücke den zweiten gebogenen Balken auf die Achse und alle drei blauen Stifte.
+2. Der Motor kann sich noch drehen. Schritt 17 hält ihn.
 
-### 9 / 89
+### 9 / 86
 
 ![9](guide/9.webp)
 
@@ -192,1728 +196,1744 @@ Practise on a plastic or hard-boiled egg.
 
 **NB**
 
-1. Skyv det store svarte tannhjulet inn til den hvite bjelken.
+1. Skyv det store svarte tannhjulet helt inn til den hvite bjelken.
 
 **RU**
 
-1. Придвиньте большую чёрную шестерню к белой балке.
+1. Придвиньте большую чёрную шестерню вплотную к белой балке.
 
 **DE**
 
-1. Schiebe das große schwarze Zahnrad bis zum weißen Balken.
+1. Schiebe das große schwarze Zahnrad bis an den weißen Balken.
 
-### 10 / 89
+### 10 / 86
 
 ![10](guide/10.webp)
 
 **EN**
 
-1. Use opposite holes beside the axle.
+1. Push two black pins into the holes on either side of the axle.
 
 **NB**
 
-1. Bruk motsatte hull ved akslingen.
+1. Skyv to svarte pinner inn i hullene på hver side av akslingen.
 
 **RU**
 
-1. Вставьте штифты по обе стороны оси.
+1. Вставьте два чёрных штифта в отверстия по обе стороны от оси.
 
 **DE**
 
-1. Nimm die Löcher direkt neben der Achse.
+1. Schiebe zwei schwarze Stifte in die Löcher links und rechts der Achse.
 
-### 11 / 89
+### 11 / 86
 
 ![11](guide/11.webp)
 
 **EN**
 
-1. Press both black links onto the pins.
+1. Press a black block onto each pin, with the round hole on the pin.
 
 **NB**
 
-1. Trykk begge svarte ledd på pinnene.
+1. Trykk en svart kloss på hver pinne, med det runde hullet på pinnen.
 
 **RU**
 
-1. Наденьте обе чёрные детали на штифты.
+1. Наденьте на каждый штифт чёрный блок круглым отверстием.
 
 **DE**
 
-1. Drücke beide schwarzen Verbinder auf die Stifte.
+1. Drücke auf jeden Stift einen schwarzen Block mit dem runden Loch.
 
-### 12 / 89
+### 12 / 86
 
 ![12](guide/12.webp)
 
 **EN**
 
-1. Hold the grey block between the links until the next step.
+1. Slide the grey block onto the middle axle, between the black blocks.
 
 **NB**
 
-1. Hold den grå klossen mellom leddene til neste trinn.
+1. Skyv den grå klossen på den midterste akslingen, mellom de svarte klossene.
 
 **RU**
 
-1. До следующего шага придерживайте серую деталь между звеньями.
+1. Наденьте серый блок на среднюю ось между чёрными блоками.
 
 **DE**
 
-1. Halte den grauen Block bis zum nächsten Schritt zwischen den Verbindern.
+1. Schiebe den grauen Block auf die mittlere Achse, zwischen die schwarzen Blöcke.
 
-### 13 / 89
+### 13 / 86
 
 ![13](guide/13.webp)
 
 **EN**
 
-1. Push from the long side until the far end is flush.
+1. Push the axle through all three blocks from the side. One hole sticks out on each side.
 
 **NB**
 
-1. Skyv inn fra langsiden til enden ligger jevnt med den andre siden.
+1. Skyv akslingen gjennom alle tre klossene fra siden. Ett hull stikker ut på hver side.
 
 **RU**
 
-1. Вставьте ось с длинной стороны заподлицо с дальним краем.
+1. Проденьте ось сбоку через все три блока. С каждой стороны она выступает на одно отверстие.
 
 **DE**
 
-1. Schiebe von der langen Seite, bis das Ende hinten bündig ist.
+1. Schiebe die Achse von der Seite durch alle drei Blöcke. Auf jeder Seite steht sie ein Loch weit über.
 
-### 14 / 89
+### 14 / 86
 
 ![14](guide/14.webp)
 
 **EN**
 
-1. Insert the cross ends from the outside.
+1. Push the cross ends of two blue pins in from the outside.
 
 **NB**
 
-1. Stikk kryssendene inn fra utsiden.
+1. Skyv kryssendene på to blå pinner inn utenfra.
 
 **RU**
 
-1. Вставьте крестовые концы снаружи.
+1. Вставьте два синих штифта снаружи крестовыми концами.
 
 **DE**
 
-1. Stecke die Kreuzenden von außen ein.
+1. Schiebe zwei blaue Stifte mit dem Kreuzende von außen ein.
 
-### 15 / 89
+### 15 / 86
 
 ![15](guide/15.webp)
 
 **EN**
 
-1. Turn the red hub to match the cross on the axle.
-2. Slide the axle in from the front.
+1. Turn the red hub until its cross lines up with the axle.
+2. Slide the axle in from the front until it is level with the back of the hub.
 
 **NB**
 
-1. Vri det røde navet så krysset passer med akslingen.
-2. Skyv akslingen inn forfra.
+1. Drei det røde navet til krysset passer med akslingen.
+2. Skyv akslingen inn forfra til den er jevn med baksiden av navet.
 
 **RU**
 
-1. Поверните красную ступицу так, чтобы крестовое отверстие совпало с осью.
-2. Вставьте ось спереди.
+1. Поверните красную ступицу так, чтобы её крест совпал с осью.
+2. Вставьте ось спереди вровень с задней стороной ступицы.
 
 **DE**
 
-1. Drehe die rote Nabe, bis das Kreuz zur Achse passt.
-2. Schiebe die Achse von vorn hinein.
+1. Drehe die rote Nabe, bis ihr Kreuz zur Achse passt.
+2. Schiebe die Achse von vorn ein, bis sie hinten mit der Nabe bündig ist.
 
-### 16 / 89
+### 16 / 86
 
 ![16](guide/16.webp)
 
 **EN**
 
-1. Slide the small black gear onto the axle.
-2. Turn the hub half a tooth if the teeth meet tip to tip.
+1. Slide the small black gear in until its teeth meet the big gear.
+2. Slide the grey bush up to it.
 
 **NB**
 
-1. Skyv det lille svarte tannhjulet inn på akslingen.
-2. Vri navet en halv tann hvis tennene møtes spiss mot spiss.
+1. Skyv det lille svarte tannhjulet inn til tennene griper i det store.
+2. Skyv den grå bøssingen helt inntil.
 
 **RU**
 
-1. Наденьте малую чёрную шестерню на ось.
-2. Если зубья упираются друг в друга, поверните ступицу на ползуба.
+1. Наденьте малую чёрную шестерню до зацепления с большой.
+2. Придвиньте к ней серую втулку.
 
 **DE**
 
-1. Schiebe das kleine schwarze Zahnrad auf die Achse.
-2. Stehen die Zähne Spitze an Spitze, drehe die Nabe um einen halben Zahn.
+1. Schiebe das kleine schwarze Zahnrad ein, bis es ins große greift.
+2. Schiebe die graue Buchse bis an das Zahnrad.
 
-### 17 / 89
+### 17 / 86
 
 ![17](guide/17.webp)
 
 **EN**
 
-1. Slide the bush against the small gear.
+1. Slide the grey beam onto both axles.
+2. Lock it with a bush on the upper axle.
 
 **NB**
 
-1. Skyv bøssingen mot det lille tannhjulet.
+1. Skyv den grå bjelken på begge akslingene.
+2. Lås den med en bøssing på den øverste akslingen.
 
 **RU**
 
-1. Придвиньте втулку к малой шестерне.
+1. Наденьте серую балку на обе оси.
+2. Закрепите её втулкой на верхней оси.
 
 **DE**
 
-1. Schiebe die Buchse ans kleine Zahnrad.
+1. Schiebe den grauen Balken auf beide Achsen.
+2. Sichere ihn mit einer Buchse auf der oberen Achse.
 
-### 18 / 89
+### 18 / 86
 
 ![18](guide/18.webp)
 
 **EN**
 
-1. Push the beam onto both axles.
+1. Take the medium motor. Push two black pins in from each side.
 
 **NB**
 
-1. Skyv bjelken på begge akslingene.
+1. Ta den mellomstore motoren. Skyv to svarte pinner inn fra hver side.
 
 **RU**
 
-1. Наденьте балку на обе оси.
+1. Возьмите средний мотор. Вставьте по два чёрных штифта с каждой стороны.
 
 **DE**
 
-1. Schiebe den Balken auf beide Achsen.
+1. Nimm den mittleren Motor. Schiebe von jeder Seite zwei schwarze Stifte ein.
 
-### 19 / 89
+### 19 / 86
 
 ![19](guide/19.webp)
 
 **EN**
 
-1. Start the other large motor.
-2. Push both pins in from the side.
+1. Press a grey beam onto the two pins on the left, with the longer end pointing down.
 
 **NB**
 
-1. Ta den andre store motoren.
-2. Skyv begge pinnene inn fra siden.
+1. Trykk en grå bjelke på de to pinnene til venstre, med den lengste enden ned.
 
 **RU**
 
-1. Возьмите второй большой мотор.
-2. Вставьте оба штифта сбоку.
+1. Наденьте серую балку на два штифта слева длинным концом вниз.
 
 **DE**
 
-1. Nimm den zweiten großen Motor.
-2. Stecke beide Stifte seitlich ein.
+1. Drücke einen grauen Balken auf die beiden linken Stifte, das längere Ende nach unten.
 
-### 20 / 89
+### 20 / 86
 
 ![20](guide/20.webp)
 
 **EN**
 
-1. Centre the grey axle in the cross hole.
+1. Push two black pins into the front of the motor.
+2. Press the yellow beam onto them.
 
 **NB**
 
-1. Midtstill den grå akslingen i krysshullet.
+1. Skyv to svarte pinner inn i fronten på motoren.
+2. Trykk den gule bjelken på dem.
 
 **RU**
 
-1. Выровняйте серую ось по центру крестового отверстия.
+1. Вставьте два чёрных штифта в мотор спереди.
+2. Наденьте на них жёлтую балку.
 
 **DE**
 
-1. Zentriere die graue Achse im Kreuzloch.
+1. Schiebe zwei schwarze Stifte vorn in den Motor.
+2. Drücke den gelben Balken darauf.
 
-### 21 / 89
+### 21 / 86
 
 ![21](guide/21.webp)
 
 **EN**
 
-1. Press both red angles onto the motor.
+1. Push the axle through the yellow beam into the motor.
+2. Press the tan gear onto it, teeth towards you, level with the end of the axle.
 
 **NB**
 
-1. Trykk begge røde vinkler på motoren.
+1. Skyv akslingen gjennom den gule bjelken inn i motoren.
+2. Trykk det beige tannhjulet på med tennene mot deg, jevnt med enden av akslingen.
 
 **RU**
 
-1. Прижмите оба красных уголка к мотору.
+1. Вставьте ось через жёлтую балку в мотор.
+2. Наденьте бежевую шестерню зубьями к себе вровень с концом оси.
 
 **DE**
 
-1. Drücke beide roten Winkel auf den Motor.
+1. Schiebe die Achse durch den gelben Balken in den Motor.
+2. Drücke das beige Zahnrad auf, Zähne zu dir, bündig mit dem Achsende.
 
-### 22 / 89
+### 22 / 86
 
 ![22](guide/22.webp)
 
 **EN**
 
-1. Push the cross ends in from the frame side.
+1. Push the axle into the second hole of a white angle, level with its outer face.
 
 **NB**
 
-1. Stikk kryssendene inn fra rammesiden.
+1. Skyv akslingen inn i det andre hullet på en hvit vinkel, jevnt med yttersiden.
 
 **RU**
 
-1. Вставьте крестовые концы со стороны рамы.
+1. Вставьте ось во второе отверстие белого уголка вровень с наружной стороной.
 
 **DE**
 
-1. Stecke die Kreuzenden von der Rahmenseite ein.
+1. Schiebe die Achse in das zweite Loch eines weißen Winkels, außen bündig.
 
-### 23 / 89
+### 23 / 86
 
 ![23](guide/23.webp)
 
 **EN**
 
-1. Push the short edge onto both blue pins.
+1. Slide on a bush, then a tan gear with its teeth facing outwards.
+2. They can still slide. Step 24 sets the gear.
 
 **NB**
 
-1. Skyv kortsiden på begge blå pinner.
+1. Skyv på en bøssing, så et beige tannhjul med tennene utover.
+2. De kan fortsatt gli. Trinn 24 plasserer tannhjulet.
 
 **RU**
 
-1. Наденьте короткую сторону на оба синих штифта.
+1. Наденьте втулку, затем бежевую шестерню зубьями наружу.
+2. Они пока могут скользить. Место шестерни задаст шаг 24.
 
 **DE**
 
-1. Drücke die kurze Seite auf beide blauen Stifte.
+1. Schiebe eine Buchse auf, dann ein beiges Zahnrad mit den Zähnen nach außen.
+2. Beide können noch gleiten. Schritt 24 legt die Lage des Zahnrads fest.
 
-### 24 / 89
+### 24 / 86
 
 ![24](guide/24.webp)
 
 **EN**
 
-1. Push four pins down into the corners.
+1. Push two black pins into the left beam from outside.
+2. Press the white angle onto them.
+3. The two tan gears must mesh.
 
 **NB**
 
-1. Trykk fire pinner ned i hjørnene.
+1. Skyv to svarte pinner inn i den venstre bjelken utenfra.
+2. Trykk den hvite vinkelen på dem.
+3. De to beige tannhjulene må gripe i hverandre.
 
 **RU**
 
-1. Вставьте четыре штифта сверху по углам.
+1. Вставьте два чёрных штифта в левую балку снаружи.
+2. Наденьте на них белый уголок.
+3. Обе бежевые шестерни должны войти в зацепление.
 
 **DE**
 
-1. Drücke vier Stifte von oben in die Ecken.
+1. Schiebe zwei schwarze Stifte von außen in den linken Balken.
+2. Drücke den weißen Winkel darauf.
+3. Die beiden beigen Zahnräder müssen ineinandergreifen.
 
-### 25 / 89
+### 25 / 86
 
 ![25](guide/25.webp)
 
 **EN**
 
-1. Fit the two long rails parallel to each other.
+1. Push two black pins into the white angle, on either side of the axle.
+2. Press the black T onto them, pointing up.
 
 **NB**
 
-1. Fest de to lange bjelkene parallelt.
+1. Skyv to svarte pinner inn i den hvite vinkelen, på hver side av akslingen.
+2. Trykk den svarte T-en på dem. Den skal peke opp.
 
 **RU**
 
-1. Установите две длинные балки параллельно.
+1. Вставьте два чёрных штифта в белый уголок по обе стороны от оси.
+2. Наденьте на них чёрную Т-образную деталь ножкой вверх.
 
 **DE**
 
-1. Setze beide langen Balken parallel auf.
+1. Schiebe zwei schwarze Stifte in den weißen Winkel, links und rechts der Achse.
+2. Drücke das schwarze T darauf, der Steg zeigt nach oben.
 
-### 26 / 89
+### 26 / 86
 
 ![26](guide/26.webp)
 
 **EN**
 
-1. Join the motors at the two black pins.
+1. Slide the lift onto the blue pin and the axle from the left.
+2. It is still loose. Step 27 holds it.
 
 **NB**
 
-1. Koble motorene sammen med de to svarte pinnene.
+1. Skyv løfteren på den blå pinnen og akslingen fra venstre.
+2. Den er fortsatt løs. Trinn 27 holder den.
 
 **RU**
 
-1. Соедините моторы двумя чёрными штифтами.
+1. Наденьте подъёмник слева на синий штифт и ось.
+2. Он пока не закреплён. Его удержит шаг 27.
 
 **DE**
 
-1. Verbinde die Motoren an den beiden schwarzen Stiften.
+1. Schiebe den Heber von links auf den blauen Stift und die Achse.
+2. Er ist noch lose. Schritt 27 hält ihn.
 
-### 27 / 89
+### 27 / 86
 
 ![27](guide/27.webp)
 
 **EN**
 
-1. Push the two elbows in from the egg side.
+1. Press a grey beam onto the two black pins, the blue pin and the axle.
+2. Push two black pins into it from outside.
 
 **NB**
 
-1. Trykk vinklene inn fra eggsiden.
+1. Trykk en grå bjelke på de to svarte pinnene, den blå pinnen og akslingen.
+2. Skyv to svarte pinner inn i den utenfra.
 
 **RU**
 
-1. Вставьте уголки со стороны яйца.
+1. Наденьте серую балку на два чёрных штифта, синий штифт и ось.
+2. Вставьте в неё снаружи два чёрных штифта.
 
 **DE**
 
-1. Stecke die beiden Winkel von der Eiseite ein.
+1. Drücke einen grauen Balken auf die zwei schwarzen Stifte, den blauen Stift und die Achse.
+2. Schiebe von außen zwei schwarze Stifte hinein.
 
-### 28 / 89
+### 28 / 86
 
 ![28](guide/28.webp)
 
 **EN**
 
-1. Press the four pegs down onto the rails.
+1. Slide the small black gear onto the free end of the axle.
+2. Press the second white angle onto the axle and both pins.
 
 **NB**
 
-1. Trykk de fire tappene ned i bjelkene.
+1. Skyv det lille svarte tannhjulet på den frie enden av akslingen.
+2. Trykk den andre hvite vinkelen på akslingen og begge pinnene.
 
 **RU**
 
-1. Вставьте четыре выступа в балки сверху.
+1. Наденьте малую чёрную шестерню на свободный конец оси.
+2. Наденьте второй белый уголок на ось и оба штифта.
 
 **DE**
 
-1. Drücke die vier Zapfen von oben in die Balken.
+1. Schiebe das kleine schwarze Zahnrad auf das freie Achsende.
+2. Drücke den zweiten weißen Winkel auf die Achse und beide Stifte.
 
-### 29 / 89
+### 29 / 86
 
 ![29](guide/29.webp)
 
 **EN**
 
-1. Push both pins into the end of the arm motor.
+1. Take the other large motor. Push two black pins in from the side.
 
 **NB**
 
-1. Skyv begge pinnene inn i enden av armmotoren.
+1. Ta den andre store motoren. Skyv to svarte pinner inn fra siden.
 
 **RU**
 
-1. Вставьте оба штифта в торец мотора рычага.
+1. Возьмите второй большой мотор. Вставьте два чёрных штифта сбоку.
 
 **DE**
 
-1. Stecke beide Stifte ins Ende des Armmotors.
+1. Nimm den anderen großen Motor. Schiebe zwei schwarze Stifte von der Seite ein.
 
-### 30 / 89
+### 30 / 86
 
 ![30](guide/30.webp)
 
 **EN**
 
-1. Fit the long bent beam from the outside.
+1. Push the axle into the cross hole. One hole sticks out on each side.
 
 **NB**
 
-1. Fest den lange vinkelbjelken fra utsiden.
+1. Skyv akslingen inn i krysshullet. Ett hull stikker ut på hver side.
 
 **RU**
 
-1. Установите длинную изогнутую балку снаружи.
+1. Вставьте ось в крестовое отверстие. С каждой стороны выступает одно отверстие.
 
 **DE**
 
-1. Setze den langen gebogenen Balken von außen auf.
+1. Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht ein Loch über.
 
-### 31 / 89
+### 31 / 86
 
 ![31](guide/31.webp)
 
 **EN**
 
-1. Push the pins into the bend from outside.
+1. Press two red angles onto the pins and the axle.
 
 **NB**
 
-1. Trykk pinnene inn i vinkelen utenfra.
+1. Trykk to røde vinkler på pinnene og akslingen.
 
 **RU**
 
-1. Вставьте штифты в уголок снаружи.
+1. Наденьте два красных уголка на штифты и ось.
 
 **DE**
 
-1. Stecke die Stifte von außen in den Winkel.
+1. Drücke zwei rote Winkel auf die Stifte und die Achse.
 
-### 32 / 89
+### 32 / 86
 
 ![32](guide/32.webp)
 
 **EN**
 
-1. Press on the second frame.
-2. Hold it upright until the top is locked.
+1. Push the cross ends of two blue pins into the lowest holes.
 
 **NB**
 
-1. Trykk på den andre rammen.
-2. Hold den rett til toppen er låst.
+1. Skyv kryssendene på to blå pinner inn i de nederste hullene.
 
 **RU**
 
-1. Наденьте вторую раму.
-2. Придерживайте её до закрепления верха.
+1. Вставьте два синих штифта крестовыми концами в нижние отверстия.
 
 **DE**
 
-1. Drücke den zweiten Rahmen an.
-2. Halte ihn aufrecht, bis die Oberseite fest ist.
+1. Schiebe zwei blaue Stifte mit dem Kreuzende in die untersten Löcher.
 
-### 33 / 89
+### 33 / 86
 
 ![33](guide/33.webp)
 
 **EN**
 
-1. Push the pins down into both frames.
+1. Press the short side of the frame onto both blue pins.
 
 **NB**
 
-1. Trykk pinnene ned i begge rammer.
+1. Trykk kortsiden av rammen på begge blå pinner.
 
 **RU**
 
-1. Вставьте штифты сверху в обе рамы.
+1. Наденьте раму короткой стороной на оба синих штифта.
 
 **DE**
 
-1. Drücke die Stifte von oben in beide Rahmen.
+1. Drücke die kurze Seite des Rahmens auf beide blauen Stifte.
 
-### 34 / 89
+### 34 / 86
 
 ![34](guide/34.webp)
 
 **EN**
 
-1. Face the short sides towards each other.
+1. Push four black pins down into the corners.
 
 **NB**
 
-1. La kortsidene vende mot hverandre.
+1. Skyv fire svarte pinner ned i hjørnene.
 
 **RU**
 
-1. Поверните короткие стороны друг к другу.
+1. Вставьте четыре чёрных штифта сверху по углам.
 
 **DE**
 
-1. Die kurzen Seiten zeigen zueinander.
+1. Schiebe vier schwarze Stifte von oben in die Ecken.
 
-### 35 / 89
+### 35 / 86
 
 ![35](guide/35.webp)
 
 **EN**
 
-1. Use the inner frame for the two blue pins.
+1. Press two long white beams onto the pins.
 
 **NB**
 
-1. Sett begge blå pinner i den innerste rammen.
+1. Trykk to lange hvite bjelker på pinnene.
 
 **RU**
 
-1. Вставьте оба синих штифта во внутреннюю раму.
+1. Наденьте на штифты две длинные белые балки.
 
 **DE**
 
-1. Stecke beide blauen Stifte in den inneren Rahmen.
+1. Drücke zwei lange weiße Balken auf die Stifte.
 
-### 36 / 89
+### 36 / 86
 
 ![36](guide/36.webp)
 
 **EN**
 
-1. Line up the round holes vertically.
+1. Press the motor and base onto the two black pins from the front.
 
 **NB**
 
-1. Still de runde hullene rett over hverandre.
+1. Trykk motoren med bunnen på de to svarte pinnene forfra.
 
 **RU**
 
-1. Совместите круглые отверстия по вертикали.
+1. Наденьте мотор с основанием спереди на два чёрных штифта.
 
 **DE**
 
-1. Richte die runden Löcher senkrecht aus.
+1. Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte.
 
-### 37 / 89
+### 37 / 86
 
 ![37](guide/37.webp)
 
 **EN**
 
-1. Hold the worm between the half bushes.
+1. Push two grey corner blocks into the frame. The pins on the other side point down.
 
 **NB**
 
-1. Hold skruen mellom halv­bøssingene.
+1. Skyv to grå hjørneklosser inn i rammen. Tappene på den andre siden peker ned.
 
 **RU**
 
-1. Держите червяк между полувтулками.
+1. Вставьте два серых угловых блока в раму. Свободные штифты смотрят вниз.
 
 **DE**
 
-1. Halte die Schnecke zwischen den Halbbuchsen.
+1. Stecke zwei graue Eckblöcke in den Rahmen. Die freien Zapfen zeigen nach unten.
 
-### 38 / 89
+### 38 / 86
 
 ![38](guide/38.webp)
 
 **EN**
 
-1. Slide the axle through both bearings and the worm.
+1. Push the round ends of two blue pins into the narrow side of the frame.
 
 **NB**
 
-1. Skyv akslingen gjennom begge lagrene og skruen.
+1. Skyv de runde endene på to blå pinner inn i smalsiden av rammen.
 
 **RU**
 
-1. Вставьте ось через обе опоры и червяк.
+1. Вставьте два синих штифта круглыми концами в узкую сторону рамы.
 
 **DE**
 
-1. Schiebe die Achse durch beide Lager und die Schnecke.
+1. Schiebe zwei blaue Stifte mit dem runden Ende in die schmale Seite des Rahmens.
 
-### 39 / 89
+### 39 / 86
 
 ![39](guide/39.webp)
 
 **EN**
 
-1. Push the bush to the bearing, then fit the knob.
+1. Press a grey block onto each pin, with the cross hole on the pin.
 
 **NB**
 
-1. Skyv bøssingen til lageret og sett på knotten.
+1. Trykk en grå kloss på hver pinne, med krysshullet på pinnen.
 
 **RU**
 
-1. Придвиньте втулку к опоре и наденьте ручку.
+1. Наденьте на каждый штифт серый блок крестовым отверстием.
 
 **DE**
 
-1. Schiebe die Buchse ans Lager und setze den Knopf auf.
+1. Drücke auf jeden Stift einen grauen Block mit dem Kreuzloch.
 
-### 40 / 89
+### 40 / 86
 
 ![40](guide/40.webp)
 
 **EN**
 
-1. Push the pin in from behind the white lever.
+1. Slide the axle in from the top.
+2. On the way, thread a half bush, the worm gear and another half bush.
+3. Stop when the axle is level with the lower block.
 
 **NB**
 
-1. Skyv pinnen inn bakfra i den hvite armen.
+1. Skyv akslingen inn ovenfra.
+2. Tre på en halvbøssing, snekken og en halvbøssing til på veien.
+3. Stopp når akslingen er jevn med den nederste klossen.
 
 **RU**
 
-1. Вставьте штифт в белый рычаг сзади.
+1. Вставьте ось сверху.
+2. По пути наденьте полувтулку, червяк и вторую полувтулку.
+3. Остановитесь, когда ось окажется вровень с нижним блоком.
 
 **DE**
 
-1. Stecke den Stift von hinten in den weißen Hebel.
+1. Schiebe die Achse von oben ein.
+2. Fädle dabei eine Halbbuchse, die Schnecke und noch eine Halbbuchse auf.
+3. Stoppe, wenn die Achse mit dem unteren Block bündig ist.
 
-### 41 / 89
+### 41 / 86
 
 ![41](guide/41.webp)
 
 **EN**
 
-1. Press the round hole onto the pin.
+1. Slide a grey bush down to the block.
+2. Press the black knob on top of it.
 
 **NB**
 
-1. Trykk det runde hullet på pinnen.
+1. Skyv en grå bøssing ned til klossen.
+2. Trykk den svarte knotten på over den.
 
 **RU**
 
-1. Наденьте круглое отверстие на штифт.
+1. Опустите серую втулку до блока.
+2. Наденьте над ней чёрную ручку.
 
 **DE**
 
-1. Drücke das runde Loch auf den Stift.
+1. Schiebe eine graue Buchse bis auf den Block.
+2. Drücke den schwarzen Drehknopf darüber auf.
 
-### 42 / 89
+### 42 / 86
 
 ![42](guide/42.webp)
 
 **EN**
 
-1. Hold the lever inside the frame for the next step.
+1. Push three pins down into the top of the frame. The cross end of the blue pin points up.
 
 **NB**
 
-1. Hold armen inni rammen til neste trinn.
+1. Skyv tre pinner ned i toppen av rammen. Kryssenden på den blå pinnen peker opp.
 
 **RU**
 
-1. До следующего шага держите рычаг внутри рамы.
+1. Вставьте три штифта сверху в раму. Крестовый конец синего штифта смотрит вверх.
 
 **DE**
 
-1. Halte den Hebel bis zum nächsten Schritt im Rahmen.
+1. Schiebe drei Stifte von oben in den Rahmen. Das Kreuzende des blauen Stifts zeigt nach oben.
 
-### 43 / 89
+### 43 / 86
 
 ![43](guide/43.webp)
 
 **EN**
 
-1. Slide the axle through the frame and lever.
-2. Make the axle flush with the black block.
+1. Press the four pins of the tower down into the long beams.
 
 **NB**
 
-1. Skyv akslingen gjennom rammen og armen.
-2. La akslingen flukte med den svarte klossen.
+1. Trykk de fire tappene på tårnet ned i de lange bjelkene.
 
 **RU**
 
-1. Проденьте ось через раму и рычаг.
-2. Выровняйте конец оси по краю чёрной детали.
+1. Вставьте четыре штифта башни сверху в длинные балки.
 
 **DE**
 
-1. Schiebe die Achse durch Rahmen und Hebel.
-2. Die Achse endet bündig mit dem schwarzen Verbinder.
+1. Drücke die vier Zapfen des Turms von oben in die langen Balken.
 
-### 44 / 89
+### 44 / 86
 
 ![44](guide/44.webp)
 
 **EN**
 
-1. Fit the grey gear against the worm.
-2. Turn the knob slowly.
-3. Check that the white lever moves with the gear.
+1. Push two long pins into the end of the arm motor, short end first.
 
 **NB**
 
-1. Sett det grå tannhjulet inntil skruen.
-2. Vri knotten langsomt.
-3. Se at den hvite armen følger tannhjulet.
+1. Skyv to lange pinner inn i enden av armmotoren, med den korte enden først.
 
 **RU**
 
-1. Установите серую шестерню вплотную к червяку.
-2. Медленно поверните ручку.
-3. Проверьте, что белый рычаг движется вместе с шестернёй.
+1. Вставьте два длинных штифта в торец мотора рычага коротким концом вперёд.
 
 **DE**
 
-1. Setze das graue Zahnrad an die Schnecke.
-2. Drehe den Knopf langsam.
-3. Prüfe, ob sich der weiße Hebel mit dem Zahnrad bewegt.
+1. Schiebe zwei lange Stifte ins Ende des Armmotors, das kurze Ende zuerst.
 
-### 45 / 89
+### 45 / 86
 
 ![45](guide/45.webp)
 
 **EN**
 
-1. Space the tan pins evenly round the rim.
+1. Slide the yellow beam onto both pins, then the long grey beam.
+2. Push a black pin into the free end.
 
 **NB**
 
-1. Fordel de beige pinnene jevnt langs kanten.
+1. Skyv den gule bjelken på begge pinnene, så den lange grå bjelken.
+2. Skyv en svart pinne inn i den frie enden.
 
 **RU**
 
-1. Равномерно расставьте бежевые штифты по кругу.
+1. Наденьте на оба штифта жёлтую балку, затем длинную серую.
+2. Вставьте чёрный штифт в свободный конец.
 
 **DE**
 
-1. Verteile die beigen Stifte gleichmäßig am Rand.
+1. Schiebe den gelben Balken auf beide Stifte, dann den langen grauen Balken.
+2. Schiebe einen schwarzen Stift in das freie Ende.
 
-### 46 / 89
+### 46 / 86
 
 ![46](guide/46.webp)
 
 **EN**
 
-1. Push the cross end into the centre from behind.
+1. Push a black pin into the white angle from behind.
 
 **NB**
 
-1. Stikk kryssenden inn i midten bakfra.
+1. Skyv en svart pinne inn i den hvite vinkelen bakfra.
 
 **RU**
 
-1. Вставьте крестовой конец в центр сзади.
+1. Вставьте чёрный штифт в белый уголок сзади.
 
 **DE**
 
-1. Stecke das Kreuzende von hinten in die Mitte.
+1. Schiebe einen schwarzen Stift von hinten in den weißen Winkel.
 
-### 47 / 89
+### 47 / 86
 
 ![47](guide/47.webp)
 
 **EN**
 
-1. Fit the grey sleeve, then the tan pin.
+1. Press the round hole of the black block onto the pin.
 
 **NB**
 
-1. Sett på den grå hylsen, så den beige pinnen.
+1. Trykk det runde hullet på den svarte klossen på pinnen.
 
 **RU**
 
-1. Наденьте серую трубку и вставьте бежевый штифт.
+1. Наденьте чёрный блок на штифт круглым отверстием.
 
 **DE**
 
-1. Stecke die graue Hülse und dann den beigen Stift auf.
+1. Drücke das runde Loch des schwarzen Blocks auf den Stift.
 
-### 48 / 89
+### 48 / 86
 
 ![48](guide/48.webp)
 
 **EN**
 
-1. Press the red sleeve onto the cross end.
+1. Put the second frame around the black block.
+2. Push the axle through the frame, the angle and the block until its end is level with the block.
 
 **NB**
 
-1. Trykk den røde hylsen på kryssenden.
+1. Sett den andre rammen rundt den svarte klossen.
+2. Skyv akslingen gjennom rammen, vinkelen og klossen til enden er jevn med klossen.
 
 **RU**
 
-1. Наденьте красную муфту на крестовой конец.
+1. Расположите вторую раму вокруг чёрного блока.
+2. Проденьте ось через раму, уголок и блок вровень с блоком.
 
 **DE**
 
-1. Drücke die rote Hülse auf das Kreuzende.
+1. Setze den zweiten Rahmen um den schwarzen Block.
+2. Schiebe die Achse durch Rahmen, Winkel und Block, bis ihr Ende mit dem Block bündig ist.
 
-### 49 / 89
+### 49 / 86
 
 ![49](guide/49.webp)
 
 **EN**
 
-1. Hold the cup between the motor and the tower until the next step.
+1. Push two black pins into the white angle from the front.
+2. Press the red beam onto them.
 
 **NB**
 
-1. Hold skålen mellom motoren og tårnet til neste trinn.
+1. Skyv to svarte pinner inn i den hvite vinkelen forfra.
+2. Trykk den røde bjelken på dem.
 
 **RU**
 
-1. До следующего шага держите чашку между мотором и стойкой.
+1. Вставьте два чёрных штифта в белый уголок спереди.
+2. Наденьте на них красную балку.
 
 **DE**
 
-1. Halte die Schale bis zum nächsten Schritt zwischen Motor und Turm.
+1. Schiebe zwei schwarze Stifte von vorn in den weißen Winkel.
+2. Drücke den roten Balken darauf.
 
-### 50 / 89
+### 50 / 86
 
 ![50](guide/50.webp)
 
 **EN**
 
-1. Pass the axle through both frames into the red sleeve.
-2. Push until the axle reaches the stop in the sleeve.
+1. Push three pins down into the top of this frame. The cross end of the blue pin points up.
 
 **NB**
 
-1. Før akslingen gjennom begge rammer inn i den røde hylsen.
-2. Skyv akslingen helt inn til den stopper i hylsen.
+1. Skyv tre pinner ned i toppen av denne rammen. Kryssenden på den blå pinnen peker opp.
 
 **RU**
 
-1. Проведите ось через обе рамы в красную муфту.
-2. Вставьте ось до упора во втулке.
+1. Вставьте три штифта сверху в эту раму. Крестовый конец синего штифта смотрит вверх.
 
 **DE**
 
-1. Führe die Achse durch beide Rahmen in die rote Hülse.
-2. Schiebe die Achse bis zum Anschlag in die Hülse.
+1. Schiebe drei Stifte von oben in diesen Rahmen. Das Kreuzende des blauen Stifts zeigt nach oben.
 
-### 51 / 89
+### 51 / 86
 
 ![51](guide/51.webp)
 
 **EN**
 
-1. Push both pins into the white lever from the front.
+1. Press the frame onto the black pin of the grey beam.
+2. It can still tilt. Step 52 holds it.
 
 **NB**
 
-1. Skyv begge pinnene inn i den hvite armen forfra.
+1. Trykk rammen på den svarte pinnen i den grå bjelken.
+2. Den kan fortsatt vippe. Trinn 52 holder den.
 
 **RU**
 
-1. Вставьте оба штифта в белый рычаг спереди.
+1. Наденьте раму на чёрный штифт серой балки.
+2. Она пока может наклоняться. Её закрепит шаг 52.
 
 **DE**
 
-1. Stecke beide Stifte von vorne in den weißen Hebel.
+1. Drücke den Rahmen auf den schwarzen Stift des grauen Balkens.
+2. Er kann noch kippen. Schritt 52 hält ihn.
 
-### 52 / 89
+### 52 / 86
 
 ![52](guide/52.webp)
 
 **EN**
 
-1. Fit the red beam in front of the lever.
+1. Press two red angles down onto the pins of both frames. The short sides face each other.
 
 **NB**
 
-1. Fest den røde bjelken foran armen.
+1. Trykk to røde vinkler ned på pinnene i begge rammene. Kortsidene vender mot hverandre.
 
 **RU**
 
-1. Установите красную балку перед рычагом.
+1. Наденьте сверху два красных уголка на штифты обеих рам. Короткие стороны обращены друг к другу.
 
 **DE**
 
-1. Drücke den roten Balken vorn auf den Hebel.
+1. Drücke zwei rote Winkel von oben auf die Stifte beider Rahmen. Die kurzen Seiten zeigen zueinander.
 
-### 53 / 89
+### 53 / 86
 
 ![53](guide/53.webp)
 
 **EN**
 
-1. Push through the red hub.
-2. Leave one hole towards the cup.
+1. Slide the grey gear onto the axle up to the frame.
+2. Turn the knob a little until the teeth slip into the worm gear.
+3. The white angle now tilts when you turn the knob.
 
 **NB**
 
-1. Skyv gjennom det røde navet.
-2. La ett hull stikke ut mot skålen.
+1. Skyv det grå tannhjulet på akslingen inn til rammen.
+2. Drei litt på knotten til tennene glir inn i snekken.
+3. Den hvite vinkelen vipper nå når du dreier på knotten.
 
 **RU**
 
-1. Вставьте ось в красную ступицу.
-2. Оставьте со стороны чашки длину одного отверстия.
+1. Наденьте серую шестерню на ось до рамы.
+2. Слегка поверните ручку, чтобы зубья вошли в червяк.
+3. Теперь при вращении ручки белый уголок наклоняется.
 
 **DE**
 
-1. Schiebe die Achse durch die rote Nabe.
-2. Lass zur Schale eine Lochbreite frei.
+1. Schiebe das graue Zahnrad auf die Achse bis an den Rahmen.
+2. Drehe ein wenig am Drehknopf, bis die Zähne in die Schnecke gleiten.
+3. Der weiße Winkel kippt jetzt, wenn du am Drehknopf drehst.
 
-### 54 / 89
+### 54 / 86
 
 ![54](guide/54.webp)
 
 **EN**
 
-1. Push the round ends into the two side pairs.
+1. Push the round ends of four tan pins into the rim, evenly spaced.
 
 **NB**
 
-1. Stikk de runde endene inn i de to parene på sidene.
+1. Skyv de runde endene på fire beige pinner inn i kanten, jevnt fordelt.
 
 **RU**
 
-1. Вставьте круглые концы в две боковые пары отверстий.
+1. Вставьте четыре бежевых штифта круглыми концами по ободу через равные промежутки.
 
 **DE**
 
-1. Stecke die runden Enden in die beiden seitlichen Lochpaare.
+1. Schiebe vier beige Stifte mit dem runden Ende gleichmäßig verteilt in den Rand.
 
-### 55 / 89
+### 55 / 86
 
 ![55](guide/55.webp)
 
 **EN**
 
-1. Add the pairs above and below the centre.
+1. Push the cross end of a blue pin into the centre from behind.
+2. Press the grey tube onto the pin.
 
 **NB**
 
-1. Sett inn parene over og under midten.
+1. Skyv kryssenden på en blå pinne inn i midten bakfra.
+2. Trykk det grå røret på pinnen.
 
 **RU**
 
-1. Добавьте пары сверху и снизу от центра.
+1. Вставьте синий штифт крестовым концом в центр сзади.
+2. Наденьте на штифт серую трубку.
 
 **DE**
 
-1. Ergänze die Paare über und unter der Mitte.
+1. Schiebe einen blauen Stift mit dem Kreuzende von hinten in die Mitte.
+2. Drücke das graue Rohr auf den Stift.
 
-### 56 / 89
+### 56 / 86
 
 ![56](guide/56.webp)
 
 **EN**
 
-1. Push each yellow half bush up to the gear.
+1. Push the round end of a tan pin into the grey tube. It must turn freely.
+2. Press the red sleeve onto its cross end.
 
 **NB**
 
-1. Skyv hver gule halvbøssing inn til tannhjulet.
+1. Skyv den runde enden på en beige pinne inn i det grå røret. Den må gå lett rundt.
+2. Trykk den røde hylsen på kryssenden.
 
 **RU**
 
-1. Придвиньте жёлтые полувтулки к шестерне.
+1. Вставьте бежевый штифт круглым концом в серую трубку. Он должен свободно вращаться.
+2. Наденьте красную муфту на его крестовый конец.
 
 **DE**
 
-1. Schiebe jede gelbe Halbbuchse ans Zahnrad.
+1. Schiebe einen beigen Stift mit dem runden Ende in das graue Rohr. Er muss sich leicht drehen.
+2. Drücke die rote Hülse auf das Kreuzende.
 
-### 57 / 89
+### 57 / 86
 
 ![57](guide/57.webp)
 
 **EN**
 
-1. Press one rubber pad onto each pair.
+1. Push the axle into the red sleeve until it stops halfway.
 
 **NB**
 
-1. Trykk én gummipute på hvert par.
+1. Skyv akslingen inn i den røde hylsen til den stopper halvveis.
 
 **RU**
 
-1. Наденьте по одной резиновой накладке на каждую пару.
+1. Вставьте ось в красную муфту до упора в середине.
 
 **DE**
 
-1. Drücke auf jedes Paar ein Gummistück.
+1. Schiebe die Achse in die rote Hülse, bis sie in der Mitte anstößt.
 
-### 58 / 89
+### 58 / 86
 
 ![58](guide/58.webp)
 
 **EN**
 
-1. Slide the padded cup onto the drive axle.
+1. Slide the axle through both frames from the egg side, up to the red beam.
+2. It must slide and turn freely.
 
 **NB**
 
-1. Skyv skålen med gummiputer på drivakslingen.
+1. Skyv akslingen gjennom begge rammene fra eggsiden, helt inn til den røde bjelken.
+2. Den må gli og gå lett rundt.
 
 **RU**
 
-1. Наденьте чашку с накладками на ведущую ось.
+1. Проденьте ось через обе рамы со стороны яйца до красной балки.
+2. Она должна свободно скользить и вращаться.
 
 **DE**
 
-1. Schiebe die gepolsterte Schale auf die Antriebsachse.
+1. Schiebe die Achse von der Eiseite durch beide Rahmen bis an den roten Balken.
+2. Sie muss leicht gleiten und sich drehen.
 
-### 59 / 89
+### 59 / 86
 
 ![59](guide/59.webp)
 
 **EN**
 
-1. Hold the medium motor above the large gear until the sides lock.
+1. Push the axle through the red hub from outside.
+2. One hole sticks out on the egg side.
 
 **NB**
 
-1. Hold mellommotoren over det store tannhjulet til sidene er festet.
+1. Skyv akslingen gjennom det røde navet utenfra.
+2. Ett hull stikker ut på eggsiden.
 
 **RU**
 
-1. Держите средний мотор над большой шестернёй до крепления боковин.
+1. Вставьте ось в красную ступицу снаружи.
+2. Со стороны яйца она выступает на одно отверстие.
 
 **DE**
 
-1. Halte den mittleren Motor über das große Zahnrad, bis die Seiten fest sind.
+1. Schiebe die Achse von außen durch die rote Nabe.
+2. Auf der Eiseite steht sie ein Loch weit über.
 
-### 60 / 89
+### 60 / 86
 
 ![60](guide/60.webp)
 
 **EN**
 
-1. Push two black pins in from each side.
+1. Push the round ends of eight blue pins in, two on each side of the gear.
 
 **NB**
 
-1. Trykk inn to svarte pinner fra hver side.
+1. Skyv de runde endene på åtte blå pinner inn, to på hver side av tannhjulet.
 
 **RU**
 
-1. Вставьте по два чёрных штифта с каждой стороны.
+1. Вставьте восемь синих штифтов круглыми концами, по два с каждой стороны шестерни.
 
 **DE**
 
-1. Stecke von jeder Seite zwei schwarze Stifte ein.
+1. Schiebe acht blaue Stifte mit dem runden Ende ein, zwei an jeder Seite des Zahnrads.
 
-### 61 / 89
+### 61 / 86
 
 ![61](guide/61.webp)
 
 **EN**
 
-1. Press both beams onto the black and blue pins.
+1. Slide a yellow half bush onto each pin, up to the gear.
 
 **NB**
 
-1. Trykk begge bjelkene på de svarte og blå pinnene.
+1. Skyv en gul halvbøssing på hver pinne, helt inn til tannhjulet.
 
 **RU**
 
-1. Наденьте обе балки на чёрные и синие штифты.
+1. Наденьте на каждый штифт жёлтую полувтулку вплотную к шестерне.
 
 **DE**
 
-1. Drücke beide Balken auf die schwarzen und blauen Stifte.
+1. Schiebe auf jeden Stift eine gelbe Halbbuchse bis ans Zahnrad.
 
-### 62 / 89
+### 62 / 86
 
 ![62](guide/62.webp)
 
 **EN**
 
-1. Push the pins into the motor from the front.
+1. Press a black rubber block onto each pair of pins.
 
 **NB**
 
-1. Skyv pinnene inn i motoren forfra.
+1. Trykk en svart gummikloss på hvert par pinner.
 
 **RU**
 
-1. Вставьте штифты в мотор спереди.
+1. Наденьте на каждую пару штифтов чёрный резиновый блок.
 
 **DE**
 
-1. Stecke die Stifte von vorne in den Motor.
+1. Drücke auf jedes Stiftpaar einen schwarzen Gummiblock.
 
-### 63 / 89
+### 63 / 86
 
 ![63](guide/63.webp)
 
 **EN**
 
-1. Fit the grey beam across the motor.
+1. Slide this cup onto the axle, up to the motor.
 
 **NB**
 
-1. Sett den grå bjelken på tvers av motoren.
+1. Skyv denne skålen på akslingen, helt inn til motoren.
 
 **RU**
 
-1. Установите серую балку поперёк мотора.
+1. Наденьте эту чашку на ось вплотную к мотору.
 
 **DE**
 
-1. Setze den grauen Balken quer auf den Motor.
+1. Schiebe diese Schale auf die Achse bis an den Motor.
 
-### 64 / 89
+### 64 / 86
 
 ![64](guide/64.webp)
 
 **EN**
 
-1. Slide the axle through the beam into the motor.
+1. Push three long blue pins into the long side of a grey angle, short end first.
 
 **NB**
 
-1. Før akslingen gjennom bjelken inn i motoren.
+1. Skyv tre lange blå pinner inn i langsiden av en grå vinkel, med den korte enden først.
 
 **RU**
 
-1. Вставьте ось сквозь балку в мотор.
+1. Вставьте три длинных синих штифта в длинную сторону серого уголка коротким концом вперёд.
 
 **DE**
 
-1. Schiebe die Achse durch den Balken in den Motor.
+1. Schiebe drei lange blaue Stifte in die lange Seite eines grauen Winkels, das kurze Ende zuerst.
 
-### 65 / 89
+### 65 / 86
 
 ![65](guide/65.webp)
 
 **EN**
 
-1. Face the teeth towards you.
+1. Push three more long pins into a 5-hole grey beam, short end first.
 
 **NB**
 
-1. La tennene vende mot deg.
+1. Skyv tre lange pinner til inn i en grå bjelke med 5 hull, med den korte enden først.
 
 **RU**
 
-1. Поверните зубья к себе.
+1. Вставьте ещё три длинных штифта в серую балку на 5 отверстий коротким концом вперёд.
 
 **DE**
 
-1. Die Zähne zeigen zu dir.
+1. Schiebe drei weitere lange Stifte in einen grauen Balken mit 5 Löchern, das kurze Ende zuerst.
 
-### 66 / 89
+### 66 / 86
 
 ![66](guide/66.webp)
 
 **EN**
 
-1. Push the short ends into the side beams from outside.
+1. Press two 7-hole beams onto the pins to join both parts.
+2. The two front pins stay free. The pen will rest against them.
 
 **NB**
 
-1. Stikk de korte endene inn i sidebjelkene utenfra.
+1. Trykk to bjelker med 7 hull på pinnene så begge delene henger sammen.
+2. De to fremste pinnene forblir frie. Pennen skal ligge mot dem.
 
 **RU**
 
-1. Вставьте короткие концы снаружи в боковые балки.
+1. Соедините обе части двумя балками на 7 отверстий.
+2. Два передних штифта остаются свободными. К ним прижмётся фломастер.
 
 **DE**
 
-1. Stecke die kurzen Enden von außen in die Seitenbalken.
+1. Verbinde beide Teile mit zwei Balken mit 7 Löchern.
+2. Die beiden vorderen Stifte bleiben frei. Dort liegt später der Stift an.
 
-### 67 / 89
+### 67 / 86
 
 ![67](guide/67.webp)
 
 **EN**
 
-1. Fit both arms on the upper pins.
+1. Press on the second grey angle and the second 5-hole beam.
 
 **NB**
 
-1. Sett begge armer på de øverste pinnene.
+1. Trykk på den andre grå vinkelen og den andre bjelken med 5 hull.
 
 **RU**
 
-1. Установите оба рычага на верхние штифты.
+1. Наденьте второй серый уголок и вторую балку на 5 отверстий.
 
 **DE**
 
-1. Setze beide Arme auf die oberen Stifte.
+1. Drücke den zweiten grauen Winkel und den zweiten Balken mit 5 Löchern auf.
 
-### 68 / 89
+### 68 / 86
 
 ![68](guide/68.webp)
 
 **EN**
 
-1. Push the black pins in from outside.
+1. Push a black pin into the left angle, just above the lowest hole.
+2. Press the round hole of a black block onto it. The cross hole points down.
 
 **NB**
 
-1. Trykk de svarte pinnene inn utenfra.
+1. Skyv en svart pinne inn i den venstre vinkelen, rett over det nederste hullet.
+2. Trykk det runde hullet på en svart kloss på den. Krysshullet skal være nederst.
 
 **RU**
 
-1. Вставьте чёрные штифты снаружи.
+1. Вставьте чёрный штифт в левый уголок над самым нижним отверстием.
+2. Наденьте на него чёрный блок круглым отверстием. Крестовое отверстие внизу.
 
 **DE**
 
-1. Stecke die schwarzen Stifte von außen ein.
+1. Schiebe einen schwarzen Stift in den linken Winkel, direkt über dem untersten Loch.
+2. Drücke das runde Loch eines schwarzen Blocks darauf. Das Kreuzloch liegt unten.
 
-### 69 / 89
+### 69 / 86
 
 ![69](guide/69.webp)
 
 **EN**
 
-1. Hold the bush and gears between the arms for the next step.
+1. Slide the axle through the lowest holes from the left.
+2. Two holes stick out on the left, three on the right.
 
 **NB**
 
-1. Hold bøssingen og tannhjulene mellom armene til neste trinn.
+1. Skyv akslingen gjennom de nederste hullene fra venstre.
+2. To hull stikker ut til venstre, tre til høyre.
 
 **RU**
 
-1. До следующего шага держите втулку и шестерни между рычагами.
+1. Проденьте ось слева через нижние отверстия.
+2. Слева она выступает на два отверстия, справа на три.
 
 **DE**
 
-1. Halte die Buchse und die Zahnräder bis zum nächsten Schritt zwischen den Armen.
+1. Schiebe die Achse von links durch die untersten Löcher.
+2. Links steht sie zwei Löcher weit über, rechts drei.
 
-### 70 / 89
+### 70 / 86
 
 ![70](guide/70.webp)
 
 **EN**
 
-1. Pass the axle through both arms and the gears.
-2. Make both ends flush with the arms.
+1. Slide a black gear and a bush onto the right end.
+2. Slide a bush onto the left end.
 
 **NB**
 
-1. Skyv akslingen gjennom begge armene og tannhjulene.
-2. La begge endene flukte med armene.
+1. Skyv et svart tannhjul og en bøssing på høyre ende.
+2. Skyv en bøssing på venstre ende.
 
 **RU**
 
-1. Проденьте ось через оба рычага и шестерни.
-2. Выровняйте концы оси по внешним краям рычагов.
+1. Наденьте справа чёрную шестерню и втулку.
+2. Слева наденьте втулку.
 
 **DE**
 
-1. Schiebe die Achse durch beide Arme und die Zahnräder.
-2. Beide Enden schließen bündig mit den Armen ab.
+1. Schiebe rechts ein schwarzes Zahnrad und eine Buchse auf.
+2. Schiebe links eine Buchse auf.
 
-### 71 / 89
+### 71 / 86
 
 ![71](guide/71.webp)
 
 **EN**
 
-1. Press each grey angle onto all three pins.
+1. Slide the axle into the top hole of the black T from the right.
+2. Turn the lower gear a little until the teeth mesh.
 
 **NB**
 
-1. Trykk hver grå vinkel på alle tre pinnene.
+1. Skyv akslingen inn i det øverste hullet på den svarte T-en fra høyre.
+2. Drei litt på det nederste tannhjulet til tennene griper.
 
 **RU**
 
-1. Наденьте каждый серый уголок на три штифта.
+1. Вставьте ось справа в верхнее отверстие чёрной Т-образной детали.
+2. Слегка поверните нижнюю шестерню до зацепления зубьев.
 
 **DE**
 
-1. Drücke jeden grauen Winkel auf alle drei Stifte.
+1. Schiebe die Achse von rechts in das oberste Loch des schwarzen T.
+2. Drehe das untere Zahnrad ein wenig, bis die Zähne greifen.
 
-### 72 / 89
+### 72 / 86
 
 ![72](guide/72.webp)
 
 **EN**
 
-1. Start two yellow bars.
-2. Push the long ends through from the same side.
+1. Push two black pins into the right white angle.
+2. Press the second black T onto the pins and the axle.
 
 **NB**
 
-1. Ta to gule bjelker.
-2. Stikk de lange endene gjennom fra samme side.
+1. Skyv to svarte pinner inn i den høyre hvite vinkelen.
+2. Trykk den andre svarte T-en på pinnene og akslingen.
 
 **RU**
 
-1. Возьмите две жёлтые балки.
-2. Вставьте длинные концы с одной стороны.
+1. Вставьте два чёрных штифта в правый белый уголок.
+2. Наденьте вторую чёрную Т-образную деталь на штифты и ось.
 
 **DE**
 
-1. Nimm zwei gelbe Balken.
-2. Stecke die langen Enden von derselben Seite durch.
+1. Schiebe zwei schwarze Stifte in den rechten weißen Winkel.
+2. Drücke das zweite schwarze T auf die Stifte und die Achse.
 
-### 73 / 89
+### 73 / 86
 
 ![73](guide/73.webp)
 
 **EN**
 
-1. Press the long grey beams onto the pins.
+1. Set the model aside.
+2. Put the rechargeable battery into the EV3, or six AA batteries and the lid.
 
 **NB**
 
-1. Trykk de lange grå bjelkene på pinnene.
+1. Sett modellen til side.
+2. Sett ladebatteriet i EV3-klossen, eller seks AA-batterier og lokket.
 
 **RU**
 
-1. Наденьте длинные серые балки на штифты.
+1. Отложите модель в сторону.
+2. Установите в блок EV3 аккумулятор или шесть батареек AA с крышкой.
 
 **DE**
 
-1. Drücke die langen grauen Balken auf die Stifte.
+1. Stelle das Modell zur Seite.
+2. Setze den Akku in den EV3-Stein, oder sechs AA-Batterien und den Deckel.
 
-### 74 / 89
+### 74 / 86
 
 ![74](guide/74.webp)
 
 **EN**
 
-1. Push three pins in from one side.
+1. Push two grey double pins and one black pin into the side of the EV3.
 
 **NB**
 
-1. Trykk tre pinner inn fra samme side.
+1. Skyv to grå dobbeltpinner og én svart pinne inn i siden på EV3-klossen.
 
 **RU**
 
-1. Вставьте три штифта с одной стороны.
+1. Вставьте сбоку в блок EV3 два серых двойных штифта и один чёрный.
 
 **DE**
 
-1. Stecke drei Stifte von einer Seite ein.
+1. Schiebe zwei graue Doppelstifte und einen schwarzen Stift in die Seite des EV3-Steins.
 
-### 75 / 89
+### 75 / 86
 
 ![75](guide/75.webp)
 
 **EN**
 
-1. Fit the white angle and black block.
-2. Point the short end away from the egg.
+1. Press the red angle onto the two grey pins and the black T onto the black pin.
 
 **NB**
 
-1. Fest den hvite vinkelen og den svarte klossen.
-2. La den korte enden peke bort fra egget.
+1. Trykk den røde vinkelen på de to grå pinnene og den svarte T-en på den svarte pinnen.
 
 **RU**
 
-1. Наденьте белый уголок и чёрную деталь.
-2. Направьте короткий конец от яйца.
+1. Наденьте красный уголок на два серых штифта, а чёрную Т-образную деталь на чёрный.
 
 **DE**
 
-1. Setze den weißen Winkel und den schwarzen Block auf.
-2. Das kurze Ende zeigt vom Ei weg.
+1. Drücke den roten Winkel auf die beiden grauen Stifte und das schwarze T auf den schwarzen Stift.
 
-### 76 / 89
+### 76 / 86
 
 ![76](guide/76.webp)
 
 **EN**
 
-1. Hold the fork between the two arms until the axle is in.
+1. Push two black pins into the red angle.
+2. Press the grey connector into the two outer holes of the T.
 
 **NB**
 
-1. Hold gaffelen mellom armene til akslingen er på plass.
+1. Skyv to svarte pinner inn i den røde vinkelen.
+2. Trykk den grå koblingen inn i de to ytterste hullene på T-en.
 
 **RU**
 
-1. Держите вилку между рычагами до установки оси.
+1. Вставьте два чёрных штифта в красный уголок.
+2. Вставьте серый соединитель в два крайних отверстия Т-образной детали.
 
 **DE**
 
-1. Halte die Gabel zwischen den Armen, bis die Achse sitzt.
+1. Schiebe zwei schwarze Stifte in den roten Winkel.
+2. Drücke den grauen Verbinder in die beiden äußeren Löcher des T.
 
-### 77 / 89
+### 77 / 86
 
 ![77](guide/77.webp)
 
 **EN**
 
-1. Hold the large black gear under the small one for the next step.
+1. Slide the EV3 under the medium motor from behind.
+2. Press all four pins into the white beam and the arm motor.
 
 **NB**
 
-1. Hold det store svarte tannhjulet under det lille til neste trinn.
+1. Skyv EV3-klossen inn under den mellomstore motoren bakfra.
+2. Trykk alle fire pinnene inn i den hvite bjelken og armmotoren.
 
 **RU**
 
-1. До следующего шага держите большую чёрную шестерню под малой.
+1. Подведите блок EV3 сзади под средний мотор.
+2. Вставьте все четыре штифта в белую балку и мотор рычага.
 
 **DE**
 
-1. Halte das große schwarze Zahnrad bis zum nächsten Schritt unter das kleine.
+1. Schiebe den EV3-Stein von hinten unter den mittleren Motor.
+2. Drücke alle vier Stifte in den weißen Balken und den Armmotor.
 
-### 78 / 89
+### 78 / 86
 
 ![78](guide/78.webp)
 
 **EN**
 
-1. Slide the axle through the gear and fork.
-2. Turn the small gear slightly to mesh the teeth.
-3. Centre the axle so both ends stick out equally.
+1. Use the 35 cm cable from the egg motor to port A.
+2. Lay it around the back of the EV3.
+3. The colours only show the way. The real cables are black.
 
 **NB**
 
-1. Skyv akslingen gjennom tannhjulet og gaffelen.
-2. Vri det lille tannhjulet litt så tennene griper inn.
-3. Midtstill akslingen så den stikker like langt ut på begge sider.
+1. Bruk kabelen på 35 cm fra eggmotoren til port A.
+2. Legg den rundt baksiden av EV3-klossen.
+3. Fargene viser bare veien. De ekte kablene er svarte.
 
 **RU**
 
-1. Вставьте ось сквозь шестерню и вилку.
-2. Слегка поверните малую шестерню для зацепления зубьев.
-3. Выровняйте ось так, чтобы с обеих сторон выступали равные концы.
+1. Соедините мотор яйца с портом A кабелем 35 см.
+2. Проложите его за блоком EV3.
+3. Цвета лишь показывают путь. Настоящие кабели чёрные.
 
 **DE**
 
-1. Schiebe die Achse durch Zahnrad und Gabel.
-2. Drehe das kleine Zahnrad etwas, bis die Zähne greifen.
-3. Schiebe die Achse so weit, dass beide Enden gleich weit herausragen.
+1. Verbinde den Eimotor über das 35-cm-Kabel mit Anschluss A.
+2. Führe es hinten um den EV3-Stein.
+3. Die Farben zeigen nur den Weg. Die echten Kabel sind schwarz.
 
-### 79 / 89
+### 79 / 86
 
 ![79](guide/79.webp)
 
 **EN**
 
-1. Set the model aside.
-2. Keep the EV3 separate until step 83.
-3. Fit the rechargeable pack or six AA batteries and the lid.
+1. Use a 25 cm cable from the medium motor to port B.
+2. Leave the loop free. It moves with the arm.
 
 **NB**
 
-1. Legg modellen til side.
-2. Hold EV3-klossen løs til trinn 83.
-3. Sett inn ladebatteriet eller seks AA-batterier og lokket.
+1. Bruk en 25 cm kabel fra den mellomstore motoren til port B.
+2. La sløyfen være fri. Den beveger seg med armen.
 
 **RU**
 
-1. Отложите модель в сторону.
-2. До шага 83 собирайте блок EV3 отдельно.
-3. Установите аккумулятор или шесть батареек AA и крышку.
+1. Соедините средний мотор с портом B кабелем 25 см.
+2. Оставьте петлю свободной. Она движется вместе с рычагом.
 
 **DE**
 
-1. Lege das Modell zur Seite.
-2. Lass den EV3-Stein bis Schritt 83 getrennt.
-3. Setze den Akku oder sechs AA-Batterien mit Deckel ein.
+1. Verbinde den mittleren Motor über ein 25-cm-Kabel mit Anschluss B.
+2. Lass die Schlaufe frei. Sie bewegt sich mit dem Arm.
 
-### 80 / 89
+### 80 / 86
 
 ![80](guide/80.webp)
 
 **EN**
 
-1. Press both pairs into the side of the EV3.
+1. Use a 25 cm cable from the arm motor to port C.
+2. Lay the loop flat on the table beside the robot.
 
 **NB**
 
-1. Trykk begge par inn i siden på EV3.
+1. Bruk en 25 cm kabel fra armmotoren til port C.
+2. La sløyfen ligge ut til siden for roboten.
 
 **RU**
 
-1. Вставьте обе пары сбоку в блок EV3.
+1. Соедините мотор рычага с портом C кабелем 25 см.
+2. Отведите петлю в сторону от робота.
 
 **DE**
 
-1. Drücke beide Paare in die Seite des EV3.
+1. Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.
+2. Lass die Schlaufe seitlich neben dem Roboter liegen.
 
-### 81 / 89
+### 81 / 86
 
 ![81](guide/81.webp)
 
 **EN**
 
-1. Keep the EV3 on the table.
-2. Press the black T and grey angle onto the two pairs of pins.
+1. Turn the knob until the red beam moves away from the axle.
+2. Push the grey cup back towards the tower by hand.
 
 **NB**
 
-1. La EV3-klossen ligge på bordet.
-2. Trykk den svarte T-en og den grå vinkelen på hvert sitt par pinner.
+1. Drei på knotten til den røde bjelken går bort fra akslingen.
+2. Skyv den grå skålen mot tårnet for hånd.
 
 **RU**
 
-1. Оставьте блок EV3 на столе.
-2. Установите чёрную Т-образную деталь и серый уголок на две пары штифтов.
+1. Поворачивайте ручку, пока красная балка не отойдёт от оси.
+2. Рукой отодвиньте серую чашку к башне.
 
 **DE**
 
-1. Lass den EV3-Stein auf dem Tisch liegen.
-2. Drücke das schwarze T und den grauen Winkel jeweils auf ein Stiftpaar.
+1. Drehe am Drehknopf, bis sich der rote Balken von der Achse entfernt.
+2. Schiebe die graue Schale von Hand zum Turm zurück.
 
-### 82 / 89
+### 82 / 86
 
 ![82](guide/82.webp)
 
 **EN**
 
-1. Fit the double connector and black pin while the EV3 is still loose.
+1. Hold a plastic or hard-boiled egg between the cups, 50 to 58 mm long.
+2. Turn the knob back until the egg no longer wobbles, then stop.
+3. Never squeeze the shell.
 
 **NB**
 
-1. Fest den doble koblingen og den svarte pinnen mens EV3-klossen fortsatt ligger løs.
+1. Hold et plastegg eller et hardkokt egg mellom skålene, 50 til 58 mm langt.
+2. Drei knotten tilbake til egget ikke vakler lenger, og stopp der.
+3. Klem aldri på skallet.
 
 **RU**
 
-1. Пока блок EV3 лежит отдельно, поставьте двойной соединитель и чёрный штифт.
+1. Держите между чашками пластиковое или сваренное вкрутую яйцо длиной 50–58 мм.
+2. Вращайте ручку обратно, пока яйцо не перестанет качаться, и остановитесь.
+3. Никогда не сдавливайте скорлупу.
 
 **DE**
 
-1. Stecke den Doppelverbinder und den schwarzen Stift ein, solange der EV3-Stein noch lose ist.
+1. Halte ein Plastik- oder hart gekochtes Ei zwischen die Schalen, 50 bis 58 mm lang.
+2. Drehe den Knopf zurück, bis das Ei nicht mehr wackelt, dann stopp.
+3. Quetsche nie die Schale.
 
-### 83 / 89
+### 83 / 86
 
 ![83](guide/83.webp)
 
 **EN**
 
-1. Bring the complete EV3 assembly to the arm motor.
-2. Press both brackets into place together.
+1. Hold a felt pen, 8 to 15 mm thick, against the ends of the four grey beams, tip down.
+2. Loop one rubber band around the pen and both upright beams, just above the lower beams.
+3. Loop another one just below the upper beams.
 
 **NB**
 
-1. Flytt EV3-klossen med festene til armmotoren.
-2. Trykk begge festene på plass samtidig.
+1. Hold en tusjpenn, 8 til 15 mm tykk, mot endene av de fire grå bjelkene, med spissen ned.
+2. Legg en strikk rundt pennen og begge de stående bjelkene, rett over de nederste bjelkene.
+3. Legg en til rett under de øverste bjelkene.
 
 **RU**
 
-1. Поднесите блок EV3 с креплениями к мотору рычага.
-2. Нажмите на оба крепления одновременно.
+1. Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, стержнем вниз.
+2. Наденьте резинку на фломастер и обе стойки сразу над нижними балками.
+3. Наденьте вторую сразу под верхними балками.
 
 **DE**
 
-1. Führe den EV3-Stein mit den Haltern zum Armmotor.
-2. Drücke beide Halter gleichzeitig fest.
+1. Halte einen Filzstift, 8 bis 15 mm dick, an die Enden der vier grauen Balken, Spitze nach unten.
+2. Lege ein Gummiband um den Stift und beide senkrechten Balken, direkt über den unteren Balken.
+3. Lege ein zweites direkt unter die oberen Balken.
 
-### 84 / 89
+### 84 / 86
 
 ![84](guide/84.webp)
 
 **EN**
 
-1. Use the 35 cm lead from the egg motor to A.
-2. Loop it behind the EV3.
-3. The colours trace the black cables.
+1. Turn the arm by hand until the pen stands upright over the middle of the egg.
+2. Slide the pen down until its tip just touches the shell.
 
 **NB**
 
-1. Bruk kabelen på 35 cm fra eggmotoren til A.
-2. Legg den bak EV3.
-3. Fargene viser veien til de svarte kablene.
+1. Drei armen for hånd til pennen står rett over midten av egget.
+2. Skyv pennen ned til spissen så vidt berører skallet.
 
 **RU**
 
-1. Соедините мотор яйца с A кабелем 35 см.
-2. Проложите его за блоком EV3.
-3. Цвета показывают путь чёрных кабелей.
+1. Рукой поверните рычаг, чтобы фломастер стоял вертикально над серединой яйца.
+2. Опустите фломастер, чтобы кончик едва касался скорлупы.
 
 **DE**
 
-1. Verbinde den Eimotor über das 35-cm-Kabel mit A.
-2. Führe es hinter dem EV3 entlang.
-3. Die Farben zeigen den Verlauf der schwarzen Kabel.
+1. Drehe den Arm von Hand, bis der Stift senkrecht über der Mitte des Eis steht.
+2. Schiebe den Stift nach unten, bis die Spitze die Schale gerade berührt.
 
-### 85 / 89
+### 85 / 86
 
 ![85](guide/85.webp)
 
 **EN**
 
-1. Connect the medium motor to B with 25 cm.
-2. Leave the loop free to move.
+1. Download patterns.py from Model files at the bottom of this page.
+2. Open it in Brick Studio and start it.
+3. The screen asks for the arm and the tip. When both are right, press the centre button. The pen lifts.
 
 **NB**
 
-1. Koble mellommotoren til B med 25 cm.
-2. La løkken bevege seg fritt.
+1. Last ned patterns.py fra Modellfiler nederst på denne siden.
+2. Åpne den i Brick Studio og start den.
+3. Skjermen spør om armen og spissen. Trykk på midtknappen når begge står riktig. Pennen løfter seg.
 
 **RU**
 
-1. Соедините средний мотор с B кабелем 25 см.
-2. Оставьте петлю свободной.
+1. Скачайте patterns.py: ссылка «Файлы модели» внизу этой страницы.
+2. Откройте файл в Brick Studio и запустите.
+3. Экран спросит про рычаг и кончик. Если оба на месте, нажмите центральную кнопку. Фломастер поднимется.
 
 **DE**
 
-1. Verbinde den mittleren Motor über 25 cm mit B.
-2. Lass die Schlaufe beweglich.
+1. Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.
+2. Öffne die Datei in Brick Studio und starte sie.
+3. Der Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Stift hebt sich.
 
-### 86 / 89
+### 86 / 86
 
 ![86](guide/86.webp)
 
 **EN**
 
-1. Connect the arm motor to C with 25 cm.
-2. Keep the loop clear of the gears.
-3. Press the latch from the cable end.
+1. Choose a pattern with the left and right buttons.
+2. Press the centre button to draw it.
+3. Hold Down to stop early. Press Back only when the pen is up.
 
 **NB**
 
-1. Koble armmotoren til C med 25 cm.
-2. Hold løkken unna tannhjulene.
-3. Trykk på låsen fra kabelsiden.
-
-**RU**
-
-1. Соедините мотор рычага с C кабелем 25 см.
-2. Отведите кабель от шестерён.
-3. Нажмите на защёлку со стороны кабеля.
-
-**DE**
-
-1. Verbinde den Armmotor über 25 cm mit C.
-2. Halte die Schlaufe von den Zahnrädern fern.
-3. Drücke die Rastnase von der Kabelseite aus.
-
-### 87 / 89
-
-![87](guide/87.webp)
-
-**EN**
-
-1. Use a plastic or hard-boiled egg.
-2. Turn the knob to hold it gently between the cups.
-3. Never squeeze the shell.
-
-**NB**
-
-1. Bruk et plastegg eller et hardkokt egg.
-2. Vri knotten til egget sitter lett mellom skålene.
-3. Ikke klem skallet.
-
-**RU**
-
-1. Возьмите пластиковое или сваренное вкрутую яйцо.
-2. Поверните ручку до лёгкого касания чашек.
-3. Не сдавливайте скорлупу.
-
-**DE**
-
-1. Nimm ein Plastik- oder hart gekochtes Ei.
-2. Drehe den Knopf, bis beide Schalen das Ei leicht halten.
-3. Quetsche es nicht.
-
-### 88 / 89
-
-![88](guide/88.webp)
-
-**EN**
-
-1. Centre the fork and use two bands to hold a fine pen against the yellow bars.
-2. Set the tip 1 mm clear of the shell.
-3. Check the gap through a full turn by hand.
-
-**NB**
-
-1. Midtstill gaffelen og fest en tynn tusj mot de gule bjelkene med to strikker.
-2. La det være 1 mm til skallet.
-3. Drei egget en hel runde for hånd og sjekk avstanden.
-
-**RU**
-
-1. Выровняйте вилку и прижмите тонкий фломастер к жёлтым балкам двумя резинками.
-2. Оставьте зазор 1 мм до скорлупы.
-3. Проверьте зазор за полный оборот вручную.
-
-**DE**
-
-1. Stelle die Gabel mittig und befestige einen dünnen Filzstift mit zwei Gummibändern an den gelben Balken.
-2. Lass 1 mm Abstand zur Schale.
-3. Prüfe ihn bei einer ganzen Umdrehung von Hand.
-
-### 89 / 89
-
-![89](guide/89.webp)
-
-**EN**
-
-1. Left and right select a pattern.
-2. The centre button starts it. Hold Down to lift and stop.
-3. After a forced stop, lift the pen by hand.
-
-**NB**
-
-1. Velg mønster med venstre og høyre.
-2. Start med midtknappen. Hold ned for å løfte og stoppe.
-3. Løft tusjen for hånd etter tvangsstopp.
+1. Velg et mønster med venstre og høyre knapp.
+2. Trykk på midtknappen for å tegne det.
+3. Hold ned-knappen inne for å stoppe før tiden. Trykk bare på tilbakeknappen når pennen er oppe.
 
 **RU**
 
 1. Выберите узор кнопками влево и вправо.
-2. Для старта нажмите центр. Удерживайте вниз для подъёма и остановки.
-3. После аварийной остановки поднимите фломастер вручную.
+2. Нажмите центральную кнопку, чтобы его нарисовать.
+3. Чтобы остановиться раньше, удерживайте кнопку вниз. Кнопку «Назад» нажимайте, только когда фломастер поднят.
 
 **DE**
 
-1. Wähle das Muster mit links und rechts.
-2. Starte mit der Mitte. Halte die untere Taste zum Anheben und Stoppen.
-3. Hebe den Stift nach einem Abbruch von Hand an.
+1. Wähle mit der linken und rechten Taste ein Muster.
+2. Drücke die mittlere Taste, um es zu zeichnen.
+3. Zum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Stift oben ist.

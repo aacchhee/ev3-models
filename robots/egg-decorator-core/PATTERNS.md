@@ -1,23 +1,43 @@
 # Egg Decorator Core
 
-This adaptation of [Filipp Sudanov’s EV3 design](https://www.youtube.com/watch?v=1yc62Ku6-4I) follows the [RoboCamp mechanism](https://www.robocamp.eu/en/robotic-egg-decorator-mindstorms-ev3/). See [credits and changes](../../cad/variants/egg-decorator-core/CREDITS.md). The model needs a physical build test. Use the simulator for now.
+The program [patterns.py](patterns.py) draws four patterns. The machine follows [Filipp Sudanov’s EV3 design](https://www.youtube.com/watch?v=1yc62Ku6-4I) and the [RoboCamp mechanism](https://www.robocamp.eu/en/robotic-egg-decorator-mindstorms-ev3/). The program is our own. See [credits and changes](../../cad/variants/egg-decorator-core/CREDITS.md).
 
-## Preparation
+It passed simulator tests as Python and as Blocks. Nobody has tried it on a built machine yet, so watch the first drawing closely.
 
-Use one Education Core Set 45544. Fit the rechargeable pack before attaching the EV3. The socket under inputs 1–4 stays clear. For six AA cells, use the matching lid. With power off and the egg removed, support the frame on its side to open the lid.
+| Output | Motor | Cable | Motor degrees | Movement |
+| --- | --- | --- | --- | --- |
+| A | Large, turns the egg | 35 cm | 0 to 364 per line | one turn and a little more |
+| B | Medium, lifts the pen | 25 cm | 12 up, −4 on the egg | tip about 5 mm above the shell |
+| C | Large, swings the arm | 25 cm | −36 to 36 | tip about 8 mm to each side |
 
-| Output | Motor | Cable | Motor targets |
-| --- | --- | --- | --- |
-| A | Large, turns egg | 35 cm | 0 to 360° per ring |
-| B | Medium, lifts pen | 25 cm | 0° raised, 4° toward egg |
-| C | Large, swings arm | 25 cm | −12° to +12° |
+The port letters stand together at the top of the program. Change them there if you use other sockets.
 
-The cable colours in the pictures distinguish three black leads. Leave the loop at B loose. Check the 12-tooth pinion at step 16. Turn the hub half a tooth pitch to mesh it with the 36-tooth gear.
+## Before every start
 
-Practise on a plastic or hard-boiled egg. For the starting pose, centre the fork with the marker upright. Use two elastic bands to hold a fine felt pen against the yellow bars. The illustration assumes a barrel about 6 mm wide and an egg about 54 mm long and 35 mm across. Set the point 1 mm clear of the shell at its closest approach. Turn the egg a full revolution by hand to check. If the egg wobbles, the arm binds or the tip cannot lift free, stop and readjust.
+Practise on a plastic or hard-boiled egg, 50 to 58 mm long. Use a round felt pen, 8 to 15 mm thick, and two rubber bands.
 
-## Patterns
+1. Turn the arm by hand until the pen stands upright over the middle of the egg.
+2. Let the tip just touch the shell. Slide the pen, or lower the lifted pen by hand after an earlier run.
+3. Turn the egg once by hand. If it wobbles, fit it again.
 
-Open [patterns.py](patterns.py) in Brick Studio and switch between Python and Blocks. The short two-dot lesson in the model profile is a separate practice example. The pattern program takes its zero positions from the initial pose.
+The program takes this position as zero. It moves nothing until you press the centre button.
 
-Use Left and Right to select Stripes, Waves, Zigzag or Dots on the display. Press and release Centre to start. Hold Down to lift the tip and exit at the next check. A forced stop can cut power before the tip rises. Lift it by hand before resetting the starting pose.
+## Buttons
+
+| Button | In the menu | While drawing |
+| --- | --- | --- |
+| Left, right | choose Stripes, Waves, Zigzag or Dots | |
+| Centre | draw the pattern | |
+| Down | | hold it to lift the pen, centre the arm and return to the menu |
+| Back | end the program, the pen is already up | avoid it, the motors stop at once and the pen stays on the egg |
+
+If the program or the battery stops in the middle of a drawing, lift the pen by hand and start again with the three steps above.
+
+## The patterns
+
+- **Stripes** · five rings, about 4 mm apart
+- **Waves** · four soft waves around the egg
+- **Zigzag** · six sharp teeth around the egg
+- **Dots** · three rows of twelve dots, the middle row between the others
+
+Small and large eggs change the distances slightly. The short lesson in the model profile draws only three dots and is a separate exercise.

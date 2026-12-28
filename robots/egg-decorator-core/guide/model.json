@@ -784,10 +784,19 @@
     },
     {
       "text": [
-        "Start the program. The pen lifts first.\nChoose a pattern with left and right. The centre button draws it.\nHold Down to lift the pen and stop.",
-        "Start programmet. Pennen løfter seg først.\nVelg mønster med venstre og høyre. Midtknappen tegner det.\nHold ned-knappen inne for å løfte pennen og stoppe.",
-        "Запустите программу. Сначала фломастер поднимется.\nВыберите узор кнопками влево и вправо. Центральная кнопка начнёт рисовать.\nУдерживайте кнопку вниз, чтобы поднять фломастер и остановиться.",
-        "Starte das Programm. Zuerst hebt sich der Stift.\nWähle mit links und rechts ein Muster. Die mittlere Taste zeichnet es.\nHalte die untere Taste gedrückt, um den Stift zu heben und zu stoppen."
+        "Download patterns.py from Model files at the bottom of this page.\nOpen it in Brick Studio and start it.\nThe screen asks for the arm and the tip. When both are right, press the centre button. The pen lifts.",
+        "Last ned patterns.py fra Modellfiler nederst på denne siden.\nÅpne den i Brick Studio og start den.\nSkjermen spør om armen og spissen. Trykk på midtknappen når begge står riktig. Pennen løfter seg.",
+        "Скачайте patterns.py: ссылка «Файлы модели» внизу этой страницы.\nОткройте файл в Brick Studio и запустите.\nЭкран спросит про рычаг и кончик. Если оба на месте, нажмите центральную кнопку. Фломастер поднимется.",
+        "Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.\nÖffne die Datei in Brick Studio und starte sie.\nDer Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Stift hebt sich."
+      ],
+      "parts": ""
+    },
+    {
+      "text": [
+        "Choose a pattern with the left and right buttons.\nPress the centre button to draw it.\nHold Down to stop early. Press Back only when the pen is up.",
+        "Velg et mønster med venstre og høyre knapp.\nTrykk på midtknappen for å tegne det.\nHold ned-knappen inne for å stoppe før tiden. Trykk bare på tilbakeknappen når pennen er oppe.",
+        "Выберите узор кнопками влево и вправо.\nНажмите центральную кнопку, чтобы его нарисовать.\nЧтобы остановиться раньше, удерживайте кнопку вниз. Кнопку «Назад» нажимайте, только когда фломастер поднят.",
+        "Wähle mit der linken und rechten Taste ein Muster.\nDrücke die mittlere Taste, um es zu zeichnen.\nZum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Stift oben ist."
       ],
       "parts": ""
     }

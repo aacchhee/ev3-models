@@ -10,19 +10,21 @@ CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
 class EggDecoratorCore(Mechanism):
-    """Small relative moves from the marked starting pose."""
+    """Start with the arm in the middle and the pen tip just touching the egg."""
 
     @command
     def rotate_egg(self, degrees=45):
         self.motor(CORE_PORTS["egg"], degrees=travel(degrees, 360), speed=7 if degrees > 0 else -7)
 
     @command
-    def pen(self, degrees=4):
-        self.motor(CORE_PORTS["pen"], degrees=travel(degrees, 4), speed=5 if degrees > 0 else -5)
+    def pen(self, degrees=12):
+        """Up with positive degrees. 12 lift the tip about 5 mm."""
+        self.motor(CORE_PORTS["pen"], degrees=travel(degrees, 16), speed=10 if degrees > 0 else -5)
 
     @command
-    def swing_pen(self, degrees=12):
-        self.motor(CORE_PORTS["arm"], degrees=travel(degrees, 12), speed=6 if degrees > 0 else -6)
+    def swing_pen(self, degrees=36):
+        """36 degrees move the tip about 8 mm along the egg."""
+        self.motor(CORE_PORTS["arm"], degrees=travel(degrees, 36), speed=8 if degrees > 0 else -8)
 
 
 class EggDecorator(Mechanism):
