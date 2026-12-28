@@ -537,9 +537,13 @@ class FourWheelSumo(Robot):
 
 
 class FlipperSumo(Robot):
+    flipper_motor = "A"
+
     @command
     def try_flipper(self):
-        rock(self, "A", 25)
+        """Lift from the lowered position and return through the bevel reduction."""
+        self.motor(self.flipper_motor, degrees=25, speed=-15)
+        self.motor(self.flipper_motor, degrees=25, speed=15)
 
 
 @dataclass(frozen=True, kw_only=True)
@@ -727,7 +731,9 @@ def _builds():
     yield Model("NXT+EV3", "4WD Sumo Bot", FourWheelSumo, "four-wheel-sumo",
                 {**NXT, "3": "color", "4": "ultrasonic"})
     yield Model(31313, "Flipper SumoBot", FlipperSumo, "flipper-sumo",
-                {**tool, "3": "color", "4": "infrared"})
+                {**tool, "3": "color", "4": "infrared"},
+                roles=dict(flipper_motor=FlipperSumo.flipper_motor, left_motor="B", right_motor="C",
+                           edge_sensor="3", infrared="4"))
 
     yield Model("2 × 45544", "Quadcopter", Quadcopter, "quadcopter",
                 QUADCOPTER.devices(), str(QUADCOPTER.gyro))

@@ -13,7 +13,8 @@ class CatalogueImages(TestCase):
         # Digest generated from main 13b481e before changing the compiler. Renewed when the lessons of
         # DroidBot Jr, I'm Possible Too and NXTBot changed, and again for
         # ROBODOZ3R, WACK3M and MR. B3AM, then Robot Educator, Color Sorter and the new SuGO builds.
-        # The checked belt return now uses a loop. Renewed for Wytch3, which now drives the way the witch looks.
+        # The checked belt return now uses a loop. Renewed for Wytch3, which now drives the way the witch looks,
+        # and for Flipper Sumo, which lifts with negative power through its bevel gears.
         # Other loop-free images are unchanged.
         digest = sha256()
         count = 0
@@ -26,6 +27,6 @@ class CatalogueImages(TestCase):
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             count += 1
         self.assertEqual(count, 72)
-        self.assertEqual(digest.hexdigest(), "58839ddf5f6945e5f090a64dd92e2937b0341c22514b7ff96314eeaa17ce79c1")
+        self.assertEqual(digest.hexdigest(), "bf94c74a4794fed5cee425edbbc5917b58c79d2bf70ba5292617da9d456d8273")
 
 

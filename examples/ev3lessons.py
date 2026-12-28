@@ -169,10 +169,9 @@ def four_wheel_sumo(robot):
         robot.drive(degrees=45, speed=15)
 
 
-@brick_lesson(robot=build.FlipperSumo)
 def flipper_sumo(robot):
-    light = robot.reflection(3)
-    key = robot.remote(4)
+    light = robot.reflection()
+    key = robot.remote()
     robot.log(light, key)
     if light >= 60:
         robot.drive(degrees=45, speed=-15)
@@ -180,6 +179,9 @@ def flipper_sumo(robot):
         robot.try_flipper()
     elif key == 5:
         robot.drive(degrees=45, speed=15)
+
+
+flipper_sumo = rover_lesson("flipper-sumo", flipper_sumo)
 
 
 @brick_lesson(robot=build.Quadcopter)

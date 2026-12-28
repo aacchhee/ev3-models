@@ -285,7 +285,9 @@ module.exports = function stage(dist) {
     const drawings=Object.values(crops[id]||{}).reduce((n,page)=>n+page.boxes.length-1,0);
     const model=own[id];
     const base=model?.modules ? {steps:model.steps.filter(step=>!step.optional)} : model;
-    levels[id]=require('./levels.cjs')({id,own:base,pieces:pieces[id],steps,pages:steps+drawings});
+    // Older drawn guides keep the estimate by pages.
+    const boxes=/^(flipper-sumo|track3r)/.test(id) && [...guide.matchAll(/data-tray="([^"]+)"/g)].map(m=>m[1]);
+    levels[id]=require('./levels.cjs')({id,own:base,pieces:pieces[id] || boxes,steps,pages:steps+drawings});
   }
   // Beams and axles that show their length in the parts box (lengths.py).
   const lengths=Object.fromEntries(Object.entries(require('./lengths.json')).filter(([,size])=>size));
