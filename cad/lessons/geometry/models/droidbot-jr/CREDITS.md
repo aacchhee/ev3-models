@@ -43,13 +43,13 @@ The checks turn the drive wheels, the rear rims and the four small wheels.
 
 [Inventory by design and colour](stock.csv). The model has 148 solid placements and six cables. All fit one 31313. The four 13L beams of the set (41239) are the four long beams at the bottom.
 
-The EV3 is drawn with the cover for six AA batteries, as in 31313. The rechargeable pack from 45544 is deeper and was not checked with this frame.
+The rechargeable battery (95656) and six AA batteries both fit. 31313 comes without the rechargeable one, so the EV3 is drawn with the cover for AA batteries. The charging plug of the rechargeable battery reaches its socket on the finished robot. For AA batteries the EV3 has to come off, as steps 80–86 show. The way out of each part was checked on the model. No battery has been tried in a real robot.
 
 ## Recipe
 
 The verified LDraw library is release 2026-11. The [preserved archive](../../../../../ldraw/used-parts.zip) holds the part files. The saved PNGs are [here](../../../../../studio/guides/lessons/cad-tracked/) with filenames beginning `droidbot-jr-`.
 
-The LDraw file contains the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps. Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures).
+The LDraw file contains the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps. The last chapter is the list `batteries` in the plan, read by [battery_steps.py](../../../../battery_steps.py). Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures).
 
 ```sh
 model=cad/lessons/geometry/models/droidbot-jr

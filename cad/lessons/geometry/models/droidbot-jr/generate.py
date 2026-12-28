@@ -15,7 +15,8 @@ ROOT = HERE.parents[4]
 CAD = ROOT / 'cad'
 ART = ROOT / 'studio/guides/lessons/cad-tracked'
 sys.path[:0] = [str(CAD / 'variants/simple-sugo-standard'), str(CAD / 'variants'), str(CAD)]
-from step_plan import load, reader
+from battery_steps import load, outwards, unplugged
+from step_plan import reader
 from generate import select_steps
 
 LANGUAGES = ['EN', 'NB', 'RU', 'DE']
@@ -196,18 +197,20 @@ def render(plan, parts, frames, numbers, dest, cover):
             earlier = [seen[i] for i in frame.before]
             groups = [([seen[i] for i in ids], (turn[:3, :3] @ offset).tolist()) for ids, offset in frame.pull]
             hand = [(np.array(arrow) @ turn[:3, :3]).tolist() for arrow in step.get('arrows', [])]
+            hand += unplugged(step, routes)
             names = step.get('routes', [])
             fresh = [n for n in names if plan['routes'][n]['first'] == step['id']]
             # A new part that stays in place while others join it is as bright as they are.
             opts = dict(boxparts=[items[i][:2] for i in step['refs']], tags=step.get('tags', []), W=1280, H=1024,
                         fixed_count=len(step.get('fixed', [])),
-                        cables=[(*routes[name], name in fresh or not groups and step.get('whole', False),
+                        cables=[(*routes[name], name in fresh or name in step.get('unplug', {}) or not groups and step.get('whole', False),
                                  plan['routes'][name].get('loose', False)) for name in names])
             print(number, step['id'], flush=True)
             if groups:
-                image = draw.auto(scratch, number, earlier, groups, step['eye'],
-                                  hand=hand, whole=step.get('whole', False),
-                                  view=not step.get('alone'), **opts)
+                with outwards(step):
+                    image = draw.auto(scratch, number, earlier, groups, step['eye'],
+                                      hand=hand, whole=step.get('whole', False),
+                                      view=not step.get('alone'), **opts)
                 print('Visibility', number, *draw.REPORT[number], flush=True)
                 if ('+ second view' in draw.REPORT[number]) != (step['id'] in plan['secondViews']):
                     print('Update secondViews for', step['id'], flush=True)
@@ -410,7 +413,7 @@ def lesson(plan, data):
     for i, (step, spec) in enumerate(zip(data['steps'], plan['steps'], strict=True), 1):
         if str(i) in plan['chapters']:
             lines.extend(['    - title: ' + packed(plan['chapters'][str(i)]), '      steps:'])
-        hints = ['added'] * bool(spec['pull'])
+        hints = ['added'] * bool(spec['refs'] or spec.get('join'))
         if i == 1:
             hints.append('rings')
         if step['id'] in plan['upsideDown']:
@@ -452,8 +455,8 @@ def manual(plan, data):
         if str(i) in plan['chapters']:
             lines += ['## ' + ' · '.join(plan['chapters'][str(i)]), '']
         page = step['page']
-        source = f'[PDF {page}]({data["source"]}#page={page})' if page else f'[LXF]({plan["digitalSource"]})'
-        lines += [f'### {i} · {source}', '', f'![{i} · {step["id"]}]({step["pictures"][0]})', '']
+        source = f' · [PDF {page}]({data["source"]}#page={page})' if page else f' · [LXF]({plan["digitalSource"]})'
+        lines += [f'### {i}{"" if spec.get("optional") else source}', '', f'![{i} · {step["id"]}]({step["pictures"][0]})', '']
         leads = [route for route in plan['routes'].values() if route['first'] == step['id'] and 0 in route['ends']]
         parts = [f'{n} × `{name}`' for name, n in step['parts'].items()]
         parts += [f'1 × {route["cm"]} cm · {route["port"]}' for route in leads]

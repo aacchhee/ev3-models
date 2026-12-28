@@ -6,7 +6,7 @@
 
 **EN** · DroidBot Jr drives on two large motors. Its infrared sensor looks backwards, the colour sensor looks at the floor and the touch sensor points forwards. Build the lower half first, upside down. Then turn it over and add the EV3. Left and right are the robot's own, seen from behind.
 
-Home Set 31313 · 6 AA batteries · 6 small stickers for the cables.
+Home Set 31313 · Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries · 6 small stickers for the cables.
 
 Earlier parts are pale and new parts have their full colour. A green circle marks a round hole and a green cross a cross-shaped hole. A green frame shows the same step from another side. The cables of the set are black. Their colours in the drawings tell the routes apart.
 
@@ -14,7 +14,7 @@ Design by Sanjay Seshan & Arvind Seshan · Instructions by Anderson Harayashiki 
 
 **NB** · DroidBot Jr kjører med to store motorer. Infrarødsensoren ser bakover, fargesensoren ser mot gulvet og trykksensoren peker forover. Bygg først den nederste halvdelen, opp ned. Snu den så og sett på EV3. Venstre og høyre er robotens egne, sett bakfra.
 
-Home-sett 31313 · 6 AA-batterier · 6 små klistrelapper til kablene.
+Home-sett 31313 · Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier · 6 små klistrelapper til kablene.
 
 Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.
 
@@ -22,7 +22,7 @@ Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av Anderson Harayashi
 
 **RU** · DroidBot Jr ездит на двух больших моторах. Инфракрасный датчик смотрит назад, датчик цвета — на пол, датчик касания — вперёд. Сначала соберите нижнюю половину вверх дном. Затем переверните её и установите EV3. Левая и правая стороны — с точки зрения робота, если смотреть сзади.
 
-Домашний набор 31313 · 6 батареек AA · 6 маленьких наклеек для кабелей.
+Домашний набор 31313 · Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA · 6 маленьких наклеек для кабелей.
 
 Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.
 
@@ -30,7 +30,7 @@ Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av Anderson Harayashi
 
 **DE** · DroidBot Jr fährt mit zwei großen Motoren. Der Infrarotsensor schaut nach hinten, der Farbsensor auf den Boden und der Berührungssensor nach vorn. Baue zuerst die untere Hälfte, kopfüber. Drehe sie dann um und setze den EV3 auf. Links und rechts gelten für den Roboter selbst, von hinten gesehen.
 
-Home-Set 31313 · 6 AA-Batterien · 6 kleine Aufkleber für die Kabel.
+Home-Set 31313 · EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien · 6 kleine Aufkleber für die Kabel.
 
 Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel.
 
@@ -1390,25 +1390,25 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 **EN**
 
-1. Put the batteries into the EV3 now. Later the lid is hard to reach.
+1. Put the rechargeable battery or six AA batteries into the EV3 now.
 2. Turn the EV3 over on the table and find the row of six holes under ports 1 to 4.
 3. Push in four black pins. The outer two holes stay free.
 
 **NB**
 
-1. Sett batteriene i EV3 nå. Senere er lokket vanskelig å komme til.
+1. Sett det oppladbare batteriet eller seks AA-batterier i EV3 nå.
 2. Snu EV3 opp ned på bordet og finn raden med seks hull under port 1 til 4.
 3. Skyv inn fire svarte pinner. De to ytterste hullene er fortsatt ledige.
 
 **RU**
 
-1. Вставьте батарейки в EV3 сейчас. Потом до крышки трудно добраться.
+1. Вставьте в EV3 аккумулятор или шесть батареек AA.
 2. Переверните EV3 на столе и найдите ряд из шести отверстий под портами 1–4.
 3. Вставьте четыре чёрных штифта. Два крайних отверстия остаются свободными.
 
 **DE**
 
-1. Lege die Batterien jetzt in den EV3. Später kommst du schlecht an den Deckel.
+1. Setze jetzt den Akku oder sechs AA-Batterien in den EV3 ein.
 2. Drehe den EV3 auf dem Tisch um und suche die Reihe aus sechs Löchern unter den Anschlüssen 1 bis 4.
 3. Stecke vier schwarze Stifte hinein. Die zwei äußeren Löcher bleiben frei.
 
@@ -2037,3 +2037,173 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 1. Der Roboter ist fertig.
 2. Der Infrarotsensor schaut nach hinten. Darum fährt das Programm rückwärts, auf das zu, was der Sensor sieht.
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 80
+
+![80 · batteries-cables](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-cables.png)
+
+**EN**
+
+1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
+2. Switch off the EV3.
+3. Unplug cables 1, 3 and 4 at the front.
+
+**NB**
+
+1. Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.
+2. Slå av EV3.
+3. Trekk ut kabel 1, 3 og 4 foran.
+
+**RU**
+
+1. Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.
+2. Выключите EV3.
+3. Отсоедините спереди кабели 1, 3 и 4.
+
+**DE**
+
+1. Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.
+2. Schalte den EV3 aus.
+3. Ziehe vorn die Kabel 1, 3 und 4 ab.
+
+### 81
+
+![81 · batteries-cables-back](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-cables-back.png)
+
+**EN**
+
+1. Unplug cables A, B and C at the back.
+2. Leave every cable plugged in at its motor or sensor.
+
+**NB**
+
+1. Trekk ut kabel A, B og C bak.
+2. La hver kabel sitte i motoren eller sensoren sin.
+
+**RU**
+
+1. Отсоедините сзади кабели A, B и C.
+2. От моторов и датчиков кабели не отсоединяйте.
+
+**DE**
+
+1. Ziehe hinten die Kabel A, B und C ab.
+2. An den Motoren und Sensoren bleiben alle Kabel stecken.
+
+### 82
+
+![82 · batteries-beams](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-beams.png)
+
+**EN**
+
+1. Pull the black bent beam outwards off the EV3 and the robot on each side.
+2. Its two pins stay in the beam.
+
+**NB**
+
+1. Trekk den svarte, bøyde bjelken utover og av EV3 og roboten på hver side.
+2. De to pinnene blir i bjelken.
+
+**RU**
+
+1. С каждой стороны снимите чёрную изогнутую балку с EV3 и робота, потянув её наружу.
+2. Два её штифта остаются в балке.
+
+**DE**
+
+1. Ziehe auf jeder Seite den schwarzen geknickten Balken nach außen vom EV3 und vom Roboter ab.
+2. Seine zwei Stifte bleiben im Balken.
+
+### 83
+
+![83 · batteries-pins](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-pins.png)
+
+**EN**
+
+1. Pull the red pin with a stop out of the bottom beam on each side.
+
+**NB**
+
+1. Trekk den røde pinnen med stopper ut av bunnbjelken på hver side.
+
+**RU**
+
+1. С каждой стороны вытяните из нижней балки красный штифт с упором.
+
+**DE**
+
+1. Ziehe auf jeder Seite den roten Stift mit Anschlag aus dem unteren Balken.
+
+### 84
+
+![84 · batteries-brick](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-brick.png)
+
+**EN**
+
+1. Hold the cables aside.
+2. Lift the EV3 straight up with its frame. It comes off the four pins under it.
+
+**NB**
+
+1. Hold kablene til side.
+2. Løft EV3 med rammen rett opp. Den løsner fra de fire pinnene under.
+
+**RU**
+
+1. Отведите кабели в стороны.
+2. Снимите EV3 вместе с рамкой прямо вверх. Он сойдёт с четырёх штифтов под ним.
+
+**DE**
+
+1. Halte die Kabel zur Seite.
+2. Hebe den EV3 mit seinem Rahmen gerade nach oben ab. Er löst sich von den vier Stiften darunter.
+
+### 85
+
+![85 · batteries-lid](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-lid.png)
+
+**EN**
+
+1. Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+
+**NB**
+
+1. Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+
+**RU**
+
+1. Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+
+**DE**
+
+1. Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+
+### 86
+
+![86 · batteries-back](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-back.png)
+
+**EN**
+
+1. Put everything back in reverse order, from step 84 to step 80.
+2. Start with the EV3, ports 1 to 4 at the front.
+3. Compare the cables with steps 70 to 75.
+
+**NB**
+
+1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 84 til trinn 80.
+2. Begynn med EV3, med port 1 til 4 foran.
+3. Sammenlign kablene med trinn 70 til 75.
+
+**RU**
+
+1. Соберите всё в обратном порядке, от шага 84 до шага 80.
+2. Сначала поставьте EV3 портами 1–4 вперёд.
+3. Сверьте кабели с шагами 70–75.
+
+**DE**
+
+1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 84 bis Schritt 80.
+2. Beginne mit dem EV3, Anschlüsse 1 bis 4 nach vorn.
+3. Vergleiche die Kabel mit den Schritten 70 bis 75.

@@ -24,10 +24,10 @@
       "Home-Set 31313"
     ],
     [
-      "6 AA batteries",
-      "6 AA-batterier",
-      "6 батареек AA",
-      "6 AA-Batterien"
+      "Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries",
+      "Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier",
+      "Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA",
+      "EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien"
     ],
     [
       "6 small stickers for the cables",
@@ -41,6 +41,14 @@
     "Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.",
     "Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.",
     "Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel."
+  ],
+  "extra": [
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батареек",
+      "Batterien wechseln"
+    ]
   ],
   "steps": [
     {
@@ -884,10 +892,10 @@
     },
     {
       "text": [
-        "Put the batteries into the EV3 now. Later the lid is hard to reach.\nTurn the EV3 over on the table and find the row of six holes under ports 1 to 4.\nPush in four black pins. The outer two holes stay free.",
-        "Sett batteriene i EV3 nå. Senere er lokket vanskelig å komme til.\nSnu EV3 opp ned på bordet og finn raden med seks hull under port 1 til 4.\nSkyv inn fire svarte pinner. De to ytterste hullene er fortsatt ledige.",
-        "Вставьте батарейки в EV3 сейчас. Потом до крышки трудно добраться.\nПереверните EV3 на столе и найдите ряд из шести отверстий под портами 1–4.\nВставьте четыре чёрных штифта. Два крайних отверстия остаются свободными.",
-        "Lege die Batterien jetzt in den EV3. Später kommst du schlecht an den Deckel.\nDrehe den EV3 auf dem Tisch um und suche die Reihe aus sechs Löchern unter den Anschlüssen 1 bis 4.\nStecke vier schwarze Stifte hinein. Die zwei äußeren Löcher bleiben frei."
+        "Put the rechargeable battery or six AA batteries into the EV3 now.\nTurn the EV3 over on the table and find the row of six holes under ports 1 to 4.\nPush in four black pins. The outer two holes stay free.",
+        "Sett det oppladbare batteriet eller seks AA-batterier i EV3 nå.\nSnu EV3 opp ned på bordet og finn raden med seks hull under port 1 til 4.\nSkyv inn fire svarte pinner. De to ytterste hullene er fortsatt ledige.",
+        "Вставьте в EV3 аккумулятор или шесть батареек AA.\nПереверните EV3 на столе и найдите ряд из шести отверстий под портами 1–4.\nВставьте четыре чёрных штифта. Два крайних отверстия остаются свободными.",
+        "Setze jetzt den Akku oder sechs AA-Batterien in den EV3 ein.\nDrehe den EV3 auf dem Tisch um und suche die Reihe aus sechs Löchern unter den Anschlüssen 1 bis 4.\nStecke vier schwarze Stifte hinein. Die zwei äußeren Löcher bleiben frei."
       ],
       "parts": {
         "2780-0": 4,
@@ -1282,6 +1290,111 @@
       "page": 62,
       "pictures": [
         "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-finished.png"
+      ]
+    },
+    {
+      "text": [
+        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3.\nUnplug cables 1, 3 and 4 at the front.",
+        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3.\nTrekk ut kabel 1, 3 og 4 foran.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3.\nОтсоедините спереди кабели 1, 3 и 4.",
+        "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus.\nZiehe vorn die Kabel 1, 3 und 4 ab."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-cables",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-cables.png"
+      ]
+    },
+    {
+      "text": [
+        "Unplug cables A, B and C at the back.\nLeave every cable plugged in at its motor or sensor.",
+        "Trekk ut kabel A, B og C bak.\nLa hver kabel sitte i motoren eller sensoren sin.",
+        "Отсоедините сзади кабели A, B и C.\nОт моторов и датчиков кабели не отсоединяйте.",
+        "Ziehe hinten die Kabel A, B und C ab.\nAn den Motoren und Sensoren bleiben alle Kabel stecken."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-cables-back",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-cables-back.png"
+      ]
+    },
+    {
+      "text": [
+        "Pull the black bent beam outwards off the EV3 and the robot on each side.\nIts two pins stay in the beam.",
+        "Trekk den svarte, bøyde bjelken utover og av EV3 og roboten på hver side.\nDe to pinnene blir i bjelken.",
+        "С каждой стороны снимите чёрную изогнутую балку с EV3 и робота, потянув её наружу.\nДва её штифта остаются в балке.",
+        "Ziehe auf jeder Seite den schwarzen geknickten Balken nach außen vom EV3 und vom Roboter ab.\nSeine zwei Stifte bleiben im Balken."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-beams",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-beams.png"
+      ]
+    },
+    {
+      "text": [
+        "Pull the red pin with a stop out of the bottom beam on each side.",
+        "Trekk den røde pinnen med stopper ut av bunnbjelken på hver side.",
+        "С каждой стороны вытяните из нижней балки красный штифт с упором.",
+        "Ziehe auf jeder Seite den roten Stift mit Anschlag aus dem unteren Balken."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-pins",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the cables aside.\nLift the EV3 straight up with its frame. It comes off the four pins under it.",
+        "Hold kablene til side.\nLøft EV3 med rammen rett opp. Den løsner fra de fire pinnene under.",
+        "Отведите кабели в стороны.\nСнимите EV3 вместе с рамкой прямо вверх. Он сойдёт с четырёх штифтов под ним.",
+        "Halte die Kabel zur Seite.\nHebe den EV3 mit seinem Rahmen gerade nach oben ab. Er löst sich von den vier Stiften darunter."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-brick",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-brick.png"
+      ]
+    },
+    {
+      "text": [
+        "Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.",
+        "Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.",
+        "Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
+        "Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-lid",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-lid.png"
+      ]
+    },
+    {
+      "text": [
+        "Put everything back in reverse order, from step 84 to step 80.\nStart with the EV3, ports 1 to 4 at the front.\nCompare the cables with steps 70 to 75.",
+        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 84 til trinn 80.\nBegynn med EV3, med port 1 til 4 foran.\nSammenlign kablene med trinn 70 til 75.",
+        "Соберите всё в обратном порядке, от шага 84 до шага 80.\nСначала поставьте EV3 портами 1–4 вперёд.\nСверьте кабели с шагами 70–75.",
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 84 bis Schritt 80.\nBeginne mit dem EV3, Anschlüsse 1 bis 4 nach vorn.\nVergleiche die Kabel mit den Schritten 70 bis 75."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-back",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-back.png"
       ]
     }
   ]
