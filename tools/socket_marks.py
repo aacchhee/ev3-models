@@ -18,6 +18,11 @@ class Socket(NamedTuple):
 def axle_sockets(library, part):
     """Follow subfiles so a beam with mixed holes is classified hole by hole."""
     result = []
+    # LDraw 3648b models the central cross using faces rather than an
+    # axle-hole primitive. Match the local Z span in connections.Library.
+    # 3648 is the same gear under its old number.
+    if Path(part).stem.lower() in ("3648", "3648b"):
+        result.append((np.array([0., 0, -10]), np.array([0., 0, 20]), np.array([1., 0, 0])))
     stack = [(part, np.eye(4))]
     while stack:
         group, parent = stack.pop()

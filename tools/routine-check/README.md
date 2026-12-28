@@ -25,7 +25,7 @@ parts. Part shapes are cached in the system temp folder (`EV3_CHECK_CACHE` moves
 
 | Check | FAULT | LOOK |
 |---|---|---|
-| 1 joints | pin or axle in no hole, round end in a cross hole, pin through plastic, crooked or overlapping holes, floating parts, an axle through the wall of a straight joiner (59443, 6538), shared volume from 700 LDU³ | a beam or panel held on one pin line, the EV3 only clashing with one battery, flexible parts |
+| 1 joints | pin or axle in no hole, round end in a cross hole, pin through plastic, crooked or overlapping holes, floating parts, an axle through the wall of a straight joiner (59443, 6538), a pin collar inside a hole, shared volume from 700 LDU³ | a beam or panel held on one pin line, shared volume from 150 LDU³, the EV3 only clashing with one battery, flexible parts |
 | 2 insertion | a new part has no straight way to its place | only while earlier steps are loose, only if built apart, only with the rechargeable battery, tilted or flexible parts (often false) |
 | 3 hole names | | "holes 3 and 5" in the English text fits no beam joined in that step |
 | 4 counts | a part twice in one place, parts box differs from the model, sets do not hold the parts | only colour or mould differs, at most two pins short, set list incomplete (45560) |
@@ -33,8 +33,27 @@ parts. Part shapes are cached in the system temp folder (`EV3_CHECK_CACHE` moves
 | 6 pictures | step without picture, file missing, empty, unreadable or blank | under 700 or over 6000 px, over 25 % empty margin, same picture twice, unused files |
 | 7 step size | | more than 8 new parts, a repeated pin counted once and track links not at all |
 
-Documented joint exceptions are read from `joint-exceptions.json` two folders above the model folder
-(the CAD tree layout). They name parts by number, so adding a part line above them shifts them.
+Documented joint exceptions are read from `joint-exceptions.json`, either two folders above the model
+folder or beside the model when its folder lies in one called `models`, as in the CAD tree and in the check
+packages that `generate.py --bundle` writes. They name parts by number, so adding a part line above them shifts them.
+
+### Separate objects and the rechargeable battery
+
+For the H25 exercise, the two loads stand beside the arm. In the plan,
+`"loose": [[1, 2, 3], [4, 5, 6]]` names their stable LDraw IDs. Each list
+must form exactly one separate connected assembly. If a load falls apart or
+joins the robot, the check fails. Keep plan.json beside the LDraw export
+when checking another placement order. The EV3 battery clips are recognised
+only at the local offset and rotation in LDraw 95646c01.
+
+## Batteries
+
+    python3 -B battery.py MODEL.ldr [...]
+
+Tests a finished robot with the AA lid and with the rechargeable battery, whichever the model holds.
+It lists the parts that share space with each battery, the parts in the way when the battery comes
+straight out, and the parts in front of the charging socket. Cables that are only sketched in the
+pictures are not in the model, so follow them by eye. Each line with `fits` should say `free`.
 
 ## What it cannot see
 

@@ -112,7 +112,7 @@ p.re(56,1,(p.st[55]['text'][0][0],p.st[55]['text'][1][0],p.st[55]['text'][2][0],
 LEGS=[28,94,95,41,33,36,37,7,34,43,91,24,23,25,48,18]
 LB,RB=[38,40,35],[20,21,19,17]
 p.cut(57,({'eye':p.st[56]['eye']},*range(1,len(p.st[56]['text'][0])+1)),
- ({'chapter':["Changing the batteries","Bytte batterier","Замена батареек","Batterien wechseln"],'off':[[[26,9,29],[90,0,0]],[[6],[0,0,130]],[[47],[0,0,-130]],[LB,[0,0,110]],[RB,[0,0,-150]]],'eye':[1,-1,.55]},
+ ({'chapter':["Change the batteries","Bytt batterier","Замена батареек","Batterien wechseln"],'off':[[[26,9,29],[90,0,0]],[[6],[0,0,130]],[[47],[0,0,-130]],[LB,[0,0,110]],[RB,[0,0,-150]]],'eye':[1,-1,.55]},
   ("To change batteries later, unplug the cables at ports A, B and C.","Når du skal bytte batterier senere, trekker du kablene ut av port A, B og C.","Чтобы позже заменить батарейки, отсоедините кабели от портов A, B и C.","Zum Batteriewechsel ziehst du später die Kabel an den Ports A, B und C ab."),
   ("Pull out the two brown axles and take off both L beams.","Trekk ut de to brune akslingene, og ta av begge L-bjelkene.","Вытащите две коричневые оси и снимите обе Г-образные балки.","Ziehe die zwei braunen Achsen heraus und nimm beide L-Balken ab.")),
  ({'off':[[LEGS+[31,32],[0,-170,0],[]]],'arrows':[[[90,-130,-40],[90,-300,-40]]],'away':[26,9,29,6,47]+LB+RB,'eye':[1,-.6,.82]},

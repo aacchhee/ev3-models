@@ -22,6 +22,7 @@ BADGE = run_path(str(ROOT / 'tools/hole-marks/lengths.py'))['badge']
 NAMES = ['English', 'Norsk bokmål', 'Русский', 'Deutsch']
 FILES = ['GUIDE.md', 'GUIDE.nb.md', 'GUIDE.ru.md', 'GUIDE.de.md']
 TITLE = ['Step', 'Trinn', 'Шаг', 'Schritt']
+OVERVIEW = ['Overview', 'Oversikt', 'Обзор', 'Überblick']
 DESIGN = ['Design by', 'Design av', 'Авторы модели', 'Entwurf von']
 ART = ['Redrawn by Brick Studio with parts from', 'Tegnet på nytt av Brick Studio med deler fra',
        'Иллюстрации подготовлены заново в Brick Studio с деталями из',
@@ -54,7 +55,7 @@ def sync(key, folder, check):
     return yaml.load(path.read_text(encoding='utf8'), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader))[key]
 
 
-def box(key, tray, lengths, url):
+def box(key, tray, lengths, url, *, credit=None):
     """Use the same part pictures, quantities and LDraw sizes as the web reader."""
     entries = tray.split()
     columns = min(len(entries), 4)
@@ -65,7 +66,7 @@ def box(key, tray, lengths, url):
     for i, item in enumerate(entries):
         name, _, qty = item.partition(':')
         n = qty or '1'
-        if key == 'discovery':
+        if key in ('discovery', 'enterprise'):
             file = LESSONS / 'cad' / (name + '.png')
             part = name.split('_')[0].rstrip('gwrd')
         else:
@@ -86,7 +87,7 @@ def box(key, tray, lengths, url):
     output = BytesIO()
     info = PngImagePlugin.PngInfo()
     info.add_text('Source', url)
-    info.add_text('Copyright', 'Sanjay & Arvind Seshan, EV3Lessons.com. Redrawn by Brick Studio. CC BY-NC-SA 4.0')
+    info.add_text('Copyright', credit or 'Sanjay & Arvind Seshan, EV3Lessons.com. Redrawn by Brick Studio. CC BY-NC-SA 4.0')
     info.add_text('LDraw', 'Parts from LDraw.org (CC BY 2.0 and 4.0)')
     image.save(output, format='PNG', pnginfo=info)
     return output.getvalue(), ', '.join(labels), image.width // 2
@@ -100,7 +101,7 @@ def pages(key, original, check):
     book = json.loads(path.read_text())
     steps = book['steps']
     url = profile['url']
-    if key == 'discovery':
+    if key in ('discovery', 'enterprise'):
         chapters = {s: c['title'] for s, c in book['chapters'].items()}
     else:
         course = sync(key, path.parent, check)
@@ -125,9 +126,15 @@ def pages(key, original, check):
                  '', f'{ART[j]} [LDraw.org](../../ldraw/AUTHORS.md) (CC BY 2.0 & 4.0)', '',
                  f'**[{kit} · ' + ['Parts', 'Deler', 'Детали', 'Teile'][j] + '](PARTS.md)**', '', needs[j], '']
         if len(record['api']) > 1:
+            # Steps can point back to the finished versions, so show each one that has a picture.
+            finished = all((LESSONS / 'cad-covers' / (version + '.png')).is_file() for version in record['api'])
+            if finished:
+                lines += ['## 0 · ' + OVERVIEW[j], '']
             for version in record['api']:
                 choice = variants[version]
                 lines.append(f"- **{choice['name'][j]}** · {choice['about'][j]}")
+                if finished:
+                    lines += ['', f"  ![{choice['name'][j]}](../../studio/guides/lessons/cad-covers/{version}.png)", '']
             lines.append('')
         for n, step in enumerate(steps, 1):
             if step['id'] in chapters:
@@ -136,8 +143,8 @@ def pages(key, original, check):
     used = set()
     for n, (step, tray) in enumerate(zip(steps, trays(key), strict=True), 1):
         images = []
-        if key == 'discovery':
-            stem = f'discovery-{n}'
+        if key in ('discovery', 'enterprise'):
+            stem = f'{key}-{n}'
             images.extend(sorted((LESSONS / 'cad').glob(stem + '-d*.png')))
             images.append(LESSONS / 'cad' / (stem + '.png'))
         else:

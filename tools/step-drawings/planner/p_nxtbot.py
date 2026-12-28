@@ -129,7 +129,7 @@ p.set(19,slide=[[[47],[70,0,0],[[-90,56,42]]]],eye=[.95,-.55,.5])
 BASE=WH+BE
 p.cut(68,({'off':[[ARL,[0,0,50],[]],[ARR,[0,0,-50],[]]],'arrows':[[[-70,10,160],[-70,10,260]],[[-70,10,-100],[-70,10,-200]]],'away':BASE,'eye':[1,-.6,.8]},1),
  ({'off':[[ARL,[40,-170,20],[]],[ARR,[40,-170,-20],[]]],'arrows':[[[-105,70,z],[-45,70,z]] for z in (175,-115)]+[[[-40,65,z],[-40,-60,z]] for z in (175,-115)],'away':BASE,'eye':[1,-.6,.81]},2))
-p.set(66,chapter=["Changing the batteries","Bytte batterier","Замена батареек","Batterien wechseln"])
+p.set(66,chapter=["Change the batteries","Bytt batterier","Замена батареек","Batterien wechseln"])
 # Third audit of 27 December. The numbers are those that the third auditors saw.
 p.next()
 p.re(7,1,("Slide the second L-beam with its lowest hole onto the axle.","Skyv den andre L-bjelken inn på akslingen med det nederste hullet.","Наденьте вторую Г-образную балку нижним отверстием на ось.","Schiebe den zweiten L-Balken mit dem untersten Loch auf die Achse."))

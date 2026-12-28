@@ -11,7 +11,9 @@ sys.dont_write_bytecode = True
 import numpy as np
 import audit_geometry as g
 
-VOLUME = 700  # LDU3. Below this, parts that only touch or are drawn a bit too close.
+VOLUME = 700  # LDU3. A fault from here on.
+CLOSE = 150  # LDU3. Up to VOLUME, a thin plate in a beam or parts drawn a bit too close: look at it.
+COLLAR = 100  # LDU3 shared by a pin and a part when its collar lies in the hole.
 TRACK = re.compile(r'Chain Tread|Link Tread|Caterpillar Track|Track Link', re.I)
 # Parts that bend, or that the model shows in one of many shapes, and loose game pieces.
 FLEXIBLE = re.compile(r'Rubber|\bBelt\b|String|\bThread\b|Hose|Cable(?! Clip)|Flex|\bTread\b|Track|Ty[ir]e\b|Elastic|\bNet\b|'
@@ -53,6 +55,12 @@ def tilted(t):
     return bool((np.minimum(a, np.abs(a - 1)) > .02).any())
 
 
+def battery_seat(body, pack):
+    """The two children of LDraw 95646c01.dat share their axes."""
+    return (np.allclose(body[:3, :3], pack[:3, :3], atol=1e-6, rtol=0)
+            and np.allclose(body[:3, 3] + 90 * body[:3, 1], pack[:3, 3], atol=.001, rtol=0))
+
+
 def welds(R):
     """Pairs of parts that hold together without a pin: tyre on rim, ball in socket, track, towball link."""
     out = []
@@ -64,6 +72,9 @@ def welds(R):
         rims = []
         if re.match(r'(Technic )?Ty?i?re\b|Technic .*Tyre', T):
             rims = [k for k in range(len(R)) if 'Wheel' in titles[k] and 'Tyre' not in titles[k]]
+        elif part == '95656':
+            out += [(i, k) for k, (_, _, name, _, body) in enumerate(R)
+                    if name == '99141c01' and battery_seat(body, t)]
         elif part == '99948':
             rims = [k for k in range(len(R)) if R[k][2].startswith('92911')]
         if rims:
@@ -79,18 +90,58 @@ def welds(R):
     return out
 
 
+def loose_assemblies(path):
+    """Map explicitly separate objects in a build plan to their exact placement rows."""
+    path = Path(path)
+    file = path.with_name('plan.json')
+    if not file.is_file():
+        return set()
+    plan = json.loads(file.read_text(encoding='utf8'))
+    if not isinstance(plan, dict) or not plan.get('loose') or path.name != plan.get('source'):
+        return set()
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'cad'))
+    try:
+        from step_plan import part_rows
+    finally:
+        sys.path.pop(0)
+    keys = [k for k, _ in part_rows(path.read_text(encoding='utf8').splitlines())]
+    positions = {k: i for i, k in enumerate(keys)}
+    if len(positions) != len(keys):
+        raise ValueError('Duplicate placement in ' + str(path))
+    objects, seen = set(), set()
+    for ids in plan['loose']:
+        if (len(ids) < 2 or len(set(ids)) != len(ids) or seen.intersection(ids)
+                or not set(ids) <= positions.keys()):
+            raise ValueError('Invalid loose assembly in ' + str(file))
+        seen.update(ids)
+        objects.add(tuple(sorted(positions[k] for k in ids)))
+    return objects
+
+
 # ---------- 1 joints ----------
 
 def connection_faults(R, path):
     """The strict checker of the CAD tree: loose pins, pins in solid plastic or cross holes, overlapping holes."""
     from connections import issues
     path = Path(path).resolve()
-    file = path.parent.parent.parent / 'joint-exceptions.json'
+    files = [path.parent.parent.parent / 'joint-exceptions.json']
+    name = f'{path.parent.name}/{path.name}'
+    model_dir = path.parent.parent if path.parent.name == 'controller' else path.parent
+    if path.name == 'model.ldr' and model_dir.parent.name == 'models':
+        name = path.relative_to(model_dir.parent).as_posix()
+        files.append(model_dir / 'joint-exceptions.json')
     allowed = set()
-    if file.is_file():
+    for file in files:
+        if not file.is_file():
+            continue
         for e in json.loads(file.read_text(encoding='utf-8')):
-            if e['model'] == f'{path.parent.name}/{path.name}':
-                allowed.add((e['finding'], tuple(e['placements'])))
+            if e['model'] != name:
+                continue
+            key = e['finding'], tuple(e['placements'])
+            reason = e.get('reason')
+            if key in allowed or not isinstance(reason, str) or not reason.strip():
+                raise ValueError(f'Duplicate or unexplained exception: {(name, *key)}')
+            allowed.add(key)
     what = {'no-hole': 'pin or axle sits in no hole', 'cross-hole': 'round pin end in a cross hole',
             'solid-plastic': 'pin or axle goes through solid plastic', 'crooked': 'pin and hole not in line',
             'overlap': 'holes of two parts overlap'}
@@ -124,6 +175,27 @@ def wall_faults(R):
     return out
 
 
+def collar_faults(R):
+    """The collar of a pin rests on the face of a hole. Inside one, the pin is drawn at the wrong depth.
+
+    Such a pin shares only about 250 LDU3 with the part, far below VOLUME, so look at the collar itself.
+    """
+    from joints import joints
+    index = {r[0]: i for i, r in enumerate(R)}
+    out = []
+    for j in joints(R):
+        collars = [(m.start() + m.end()) / 2 for m in re.finditer('c+', j['k'])]
+        for h in j['holes']:
+            a, b = index[j['male']], index[h['hole']]
+            if g.lib.male(R[b][2] + '.dat') or not any(h['lo'] + 1.5 < c < h['hi'] - 1.5 for c in collars):
+                continue
+            # The library reads the holes of thin beams and some gears longer than they are.
+            shared = g.shared((R[a][2], R[a][4]), (R[b][2], R[b][4]))
+            if shared and shared[0] >= COLLAR:
+                out.append(('FAULT', max(R[a][1], R[b][1]), f'{ident(R, a)} x {ident(R, b)}: the collar of the pin lies inside the hole'))
+    return out
+
+
 def volume_faults(R):
     B = np.array([g.bounds(p, t) for _, _, p, _, t in R])
     low, high = B[:, 0], B[:, 1]
@@ -134,41 +206,51 @@ def volume_faults(R):
         for b in others[near]:
             if track[a] and track[b]:  # neighbouring links overlap in the library itself
                 continue
+            # The pack clips intersect the housing in LDraw's own shortcut.
+            # Exclude this internal seam only at the exact factory transform.
+            other = R[b][2]
+            if ((part, other) == ('99141c01', '95656') and battery_seat(R[a][4], R[b][4])
+                    or (part, other) == ('95656', '99141c01') and battery_seat(R[b][4], R[a][4])):
+                continue
             h = g.shared((part, R[a][4]), (R[b][2], R[b][4]))
-            if h and h[0] >= VOLUME:
+            if h and h[0] >= CLOSE:
                 yield int(b), int(h[0])
 
     hits = []  # (volume, a, b, note)
     for a in range(len(R)):
         hits += [(v, a, b, '') for b, v in pairs(a, np.arange(a + 1, len(R)), B[a], R[a][2])]
     for a, (_, _, part, _, t) in enumerate(R):  # the EV3 also has to fit with the other battery
-        if part in BRICKS:
-            other = BRICKS[1 - BRICKS.index(part)]
+        if part in BRICKS or part == '99141c01':
+            other = BRICKS[1] if part == BRICKS[0] else BRICKS[0]
             there = {a} | {x for _, i, j, _ in hits if a in (i, j) for x in (i, j)}
+            if part == '99141c01':
+                there.update(i for i, (_, _, p, _, pack) in enumerate(R)
+                             if p == '95656' and battery_seat(t, pack))
             rest = np.array([b for b in range(len(R)) if b not in there], int)
             name = 'rechargeable battery' if other == BRICKS[1] else 'AA cover'
             hits += [(v, a, b, f', only with the {name}') for b, v in pairs(a, rest, g.bounds(other, t), other)]
     out = []
     for v, a, b, note in sorted(hits, reverse=True):
-        level = 'LOOK' if note or flexible(R[a][2]) or flexible(R[b][2]) else 'FAULT'
+        level = 'LOOK' if v < VOLUME or note or flexible(R[a][2]) or flexible(R[b][2]) else 'FAULT'
         out.append((level, max(R[a][1], R[b][1]), f'{ident(R, a)} x {ident(R, b)}: share {v} LDU3{note}'))
     return out
 
 
 def motor_bearings(R):
-    """95658 may be split into housing and rotor, with a free rotation about local X."""
+    """The two halves of 99617c01 reflect across local X, so its axle has no preferred end."""
     for i, (_, _, part, _, case) in enumerate(R):
         if part != '99550c01':
             continue
         matches = [j for j, (_, _, hub, _, rotor) in enumerate(R)
                    if hub == '99617c01'
                    and np.linalg.norm(case[:3, 3] - rotor[:3, 3]) < .01
-                   and np.linalg.norm(case[:3, 0] - rotor[:3, 0]) < .001]
+                   and min(np.linalg.norm(case[:3, 0] - sign * rotor[:3, 0])
+                           for sign in (1, -1)) < .001]
         if len(matches) == 1:
             yield i, matches[0]
 
 
-def graph_faults(R):
+def graph_faults(R, path=None):
     """Floating parts, and beams, frames or panels that hang on a single pin or axle line."""
     from joints import joints
     N = len(R)
@@ -194,8 +276,18 @@ def graph_faults(R):
             for y in E[todo.pop()] - seen:
                 seen.add(y); todo.append(y); group.append(y)
         groups.append(sorted(group))
+    # A load alongside a robot is a separate connected component. A split load
+    # or an accidental link to the robot must still fail.
+    separate = loose_assemblies(path) if path is not None else set()
+    missing = separate.difference(map(tuple, groups))
+    groups = [group for group in groups if tuple(group) not in separate]
     groups.sort(key=len, reverse=True)
     out = []
+    for obj in sorted(missing):
+        out.append(('FAULT', R[obj[0]][1], 'Expected a separate assembly of ' +
+                    ', '.join(ident(R, i) for i in obj)))
+    if not groups:
+        out.append(('FAULT', None, 'No main assembly remains'))
     for group in groups[1:]:
         if all(R[i][2] in HANDHELD for i in group):
             continue
@@ -281,7 +373,8 @@ def check_joints(path, volume=True):
     R = rows(path)
     found, known = connection_faults(R, path)
     found += wall_faults(R)
-    found += graph_faults(R)
+    found += collar_faults(R)
+    found += graph_faults(R, path)
     if volume:
         found += volume_faults(R)
     found.sort(key=lambda f: f[0] != 'FAULT')
