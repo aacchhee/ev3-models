@@ -530,6 +530,12 @@ html:not(.side) #workshop>#references{order:6}
 #reportStep{margin-top:.6rem}
 #reportTicks{margin:.4rem 0}
 #reportTicks input{flex:none;width:1.3rem;height:1.3rem}
+#reportDirect label{min-height:0;font-weight:600}
+#reportNote{display:block;width:100%;margin:.3rem 0;padding:.5rem .65rem;border:1px solid #cbd4e3;border-radius:.65rem;font:inherit;color:inherit;resize:vertical}
+#reportPublic,#reportState{margin:.2rem 0 .6rem;color:#475874;font-size:.94rem}
+#reportState{margin-top:.5rem;color:#192846;font-weight:600}
+#reportState a{display:inline;padding:0;border:0;background:none;color:#5142be;text-decoration:underline}
+#reportSend{background:#146759;border-color:#146759;color:white;font-weight:600}
 #reportHelp{margin:.4rem 0 .9rem;color:#475874;font-size:.94rem}
 #reportOpen{display:inline-block;text-decoration:none;background:#8be6cf;color:#103a33}
 #reportOpen:hover{background:#b3ffed}
