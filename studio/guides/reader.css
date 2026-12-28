@@ -72,7 +72,8 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 .stepBar{position:fixed;z-index:3;inset:auto 0 0;margin:0;
   padding:.5rem max(calc(1.9rem / var(--zoom)),calc((100% - 117rem) / 2)) calc(.5rem + env(safe-area-inset-bottom,0px))}
 #detail{padding-bottom:calc(4.6rem + env(safe-area-inset-bottom,0px))}
-html{scroll-padding-bottom:4.8rem}
+/* A swipe past the end stays in the guide. It would move the browser's address bar, and the window with it. */
+html{scroll-padding-bottom:4.8rem;overscroll-behavior:contain}
 .narrow-guide .stepBar{padding-inline:.65rem}
 #toSteps{margin-top:.8rem}
 #drawings{max-width:53rem;display:grid;margin:1rem auto 0;gap:.75rem;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}

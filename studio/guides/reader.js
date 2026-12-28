@@ -54,14 +54,30 @@ function placeGuideNav() {
     if (focused===menu && !narrow) el('scale').focus({preventScroll:true});
     if (narrow && controls.contains(focused)) menu.focus({preventScroll:true});
   }
-  if (changed) parent.postMessage({guide:'compact',active:fits},'*');
+  if (changed) {
+    // The site now hides or shows its own bar, so the next height is a new one.
+    measureAgain=true;
+    parent.postMessage({guide:'compact',active:fits},'*');
+  }
   if (focused!==document.activeElement && focused.getClientRects().length)
     focused.focus({preventScroll:true});
+}
+// The address bar of a phone or tablet slides in and out and changes the window's height. The drawing keeps the
+// size that fits with the bar in view, so it never jumps. Turning the device or a much taller window measures again.
+let steadyWidth=0, steadyHeight=0, measureAgain=true;
+const touch=matchMedia('(pointer:coarse)');
+function steadyScreen() {
+  const slid=innerHeight-steadyHeight;
+  if (!measureAgain && touch.matches && innerWidth===steadyWidth && slid>=0 && slid<=130) return;
+  if (slid) measureAgain=false;
+  [steadyWidth,steadyHeight]=[innerWidth,innerHeight];
+  root.style.setProperty('--screen',innerHeight+'px');
 }
 // Put words beside the drawing when the zoomed page is wide and low enough. Past 150 % the words
 // would be too cramped there, so they go below and the drawing gets the whole width.
 function placeStep() {
-  const wide=innerWidth>innerHeight && innerWidth>=700;
+  steadyScreen();
+  const wide=innerWidth>steadyHeight && innerWidth>=700;
   root.classList.toggle('wide',wide);
   root.classList.toggle('side',wide && scale<=150 && innerWidth*100/scale>=700);
 }
