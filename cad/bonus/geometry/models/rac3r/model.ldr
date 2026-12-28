@@ -154,7 +154,7 @@
 0 STEP
 0 // 28 | PDF 11-11 | The two blue pins go into the front corner holes of the frame from below. The rear of the frame touches the black 9L beam.
 0 STEP
-0 // 29 | PDF 11-11 | Push the three red pins back into the black 9L beam until their bushes touch the frame. Push the red axles through the grey blocks into the end holes of the bent beams.
+0 // 29 | PDF 11-11 | Push the three red pins back into the black 9L beam until their bushes touch the frame. Push the red axles through the grey blocks into the end holes of the bent beams, until they end level with the blocks.
 1 4 -90 20 -110 1 0 0 0 1 0 0 0 1 32062.dat
 1 4 90 20 -110 1 0 0 0 1 0 0 0 1 32062.dat
 0 STEP
@@ -254,7 +254,7 @@
 1 256 170 40 330 0 0 1 0 1 0 -1 0 0 44309.dat
 1 4 140 40 330 0 0 -1 0 1 0 1 0 0 3713.dat
 0 STEP
-0 // 50 | PDF 18-18 | Each axle goes through hole 4 of the 15L beam, counted from the rear, and through the red motor hub. Turn each wheel once around by hand. Nothing may rub.
+0 // 50 | PDF 18-18 | Each axle goes through hole 4 of the 15L beam, counted from the rear, and through the red motor hub, until the red bush touches the beam. Turn each wheel once around by hand. Nothing may rub.
 0 STEP
 0 // 51 | PDF 19-19 | Build the bumper on the table. The black pins go into holes 2 and 8, the ball pins into holes 4 and 6.
 1 0 0 40 -130 0 0 1 1 0 0 0 1 0 40490.dat
@@ -463,3 +463,15 @@
 0 // 91 | PDF 31-31 | Look at the truck from behind. The sockets of the two large motors face the front. Lead the cable of the left motor past the screen to port B, and the cable of the right motor to port C.
 0 STEP
 0 // 92 | PDF 32-32 | Plug the last cable into the medium motor and lead it up through the rear grey frame to port A. When you steer to both sides, no cable may touch a wheel or the steering. For remote control you also need the IR beacon.
+0 STEP
+0 // 93 | PDF 32-32 | Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished truck. Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture).
+0 STEP
+0 // 94 | PDF 32-32 | Turn the front towards you. Pull the upper end of each link outwards off the grey ball. The links stay on the black balls.
+0 STEP
+0 // 95 | PDF 32-32 | Turn the rear towards you. Hold the EV3 with the roof and lift it straight up out of the grey frame.
+0 STEP
+0 // 96 | PDF 32-32 | Lay the EV3 on its screen. Pull the roof off in one piece. Its four black pins come out of the EV3.
+0 STEP
+0 // 97 | PDF 32-32 | Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+0 STEP
+0 // 98 | PDF 32-32 | Put everything back in reverse order. Press on the roof as in step 85. Press the EV3 into the frame, no cable may be pinched. Snap on the links. Plug in the cables as in steps 90 to 92.

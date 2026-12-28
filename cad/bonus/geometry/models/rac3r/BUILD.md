@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 **276** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 92
+## 1 / 98
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=3) · 6 × `2780:0` · 1 × `99455:15`
 
@@ -30,7 +30,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 1](steps/rac3r-01.png)
 
-## 2 / 92
+![RAC3R (RAC3 TRUCK) · 1a](steps/rac3r-01a.png)
+
+## 2 / 98
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=3) · 4 × `2780:0` · 2 × `40490:0`
 
@@ -44,7 +46,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 2](steps/rac3r-02.png)
 
-## 3 / 92
+## 3 / 98
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=3) · 1 × `2780:0` · 1 × `32013:4` · 1 × `32523:0` · 1 × `43093:1` · 1 × `6558:1`
 
@@ -58,7 +60,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 3](steps/rac3r-03.png)
 
-## 4 / 92
+![RAC3R (RAC3 TRUCK) · 3a](steps/rac3r-03a.png)
+
+## 4 / 98
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=3)
 
@@ -72,7 +76,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 4](steps/rac3r-04.png)
 
-## 5 / 92
+## 5 / 98
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=4) · 1 × `41239:0` · 1 × `87083:72`
 
@@ -86,7 +90,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 5](steps/rac3r-05.png)
 
-## 6 / 92
+![RAC3R (RAC3 TRUCK) · 5a](steps/rac3r-05a.png)
+
+## 6 / 98
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=4) · 2 × `32072:0` · 1 × `59443:4` · 1 × `99008:19`
 
@@ -100,7 +106,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 6](steps/rac3r-06.png)
 
-## 7 / 92
+![RAC3R (RAC3 TRUCK) · 6a](steps/rac3r-06a.png)
+
+## 7 / 98
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=5) · 1 × `6589:19` · 1 × `87408:0`
 
@@ -114,7 +122,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 7](steps/rac3r-07.png)
 
-## 8 / 92
+![RAC3R (RAC3 TRUCK) · 7a](steps/rac3r-07a.png)
+
+## 8 / 98
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=5) · 1 × `32013:4` · 1 × `43093:1` · 1 × `6558:1`
 
@@ -128,7 +138,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 8](steps/rac3r-08.png)
 
-## 9 / 92
+![RAC3R (RAC3 TRUCK) · 8a](steps/rac3r-08a.png)
+
+## 9 / 98
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=5) · 1 × `2780:0` · 1 × `32526:0` · 2 × `6558:1`
 
@@ -142,7 +154,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 9](steps/rac3r-09.png)
 
-## 10 / 92
+## 10 / 98
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=5) · 2 × `42003:4` · 2 × `43093:1`
 
@@ -156,7 +168,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 10](steps/rac3r-10.png)
 
-## 11 / 92
+## 11 / 98
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=5) · 1 × `41239:0`
 
@@ -170,7 +182,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 11](steps/rac3r-11.png)
 
-## 12 / 92
+## 12 / 98
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=5)
 
@@ -184,7 +196,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 12](steps/rac3r-12.png)
 
-## 13 / 92
+![RAC3R (RAC3 TRUCK) · 12a](steps/rac3r-12a.png)
+
+## 13 / 98
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=6) · 1 × `32123b:14` · 1 × `32198a:19` · 1 × `60485:71`
 
@@ -198,7 +212,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 13](steps/rac3r-13.png)
 
-## 14 / 92
+![RAC3R (RAC3 TRUCK) · 13a](steps/rac3r-13a.png)
+
+## 14 / 98
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=6) · 2 × `2780:0` · 2 × `6558:1`
 
@@ -212,7 +228,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 14](steps/rac3r-14.png)
 
-## 15 / 92
+## 15 / 98
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=7) · 1 × `32184:4` · 2 × `63869:71`
 
@@ -226,7 +242,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 15](steps/rac3r-15.png)
 
-## 16 / 92
+## 16 / 98
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=7) · 2 × `32013:4` · 3 × `43093:1`
 
@@ -240,7 +256,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 16](steps/rac3r-16.png)
 
-## 17 / 92
+## 17 / 98
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=8) · 1 × `32034:4` · 1 × `4519:71` · 1 × `59443:4`
 
@@ -254,7 +270,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 17](steps/rac3r-17.png)
 
-## 18 / 92
+![RAC3R (RAC3 TRUCK) · 17a](steps/rac3r-17a.png)
+
+## 18 / 98
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=8) · 1 × `2780:0` · 1 × `3713:4` · 2 × `43093:1` · 1 × `87082:71`
 
@@ -268,7 +286,11 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 18](steps/rac3r-18.png)
 
-## 19 / 92
+![RAC3R (RAC3 TRUCK) · 18a](steps/rac3r-18a.png)
+
+![RAC3R (RAC3 TRUCK) · 18b](steps/rac3r-18b.png)
+
+## 19 / 98
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=9) · 1 × `32556a:19` · 1 × `60484:0` · 2 × `6558:1`
 
@@ -282,7 +304,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 19](steps/rac3r-19.png)
 
-## 20 / 92
+## 20 / 98
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=9) · 1 × `64179:71` · 4 × `6558:1`
 
@@ -296,7 +318,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 20](steps/rac3r-20.png)
 
-## 21 / 92
+![RAC3R (RAC3 TRUCK) · 20a](steps/rac3r-20a.png)
+
+## 21 / 98
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=9) · 1 × `32009:0` · 1 × `60484:0` · 1 × `95658:15`
 
@@ -310,7 +334,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 21](steps/rac3r-21.png)
 
-## 22 / 92
+## 22 / 98
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=9)
 
@@ -324,7 +348,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 22](steps/rac3r-22.png)
 
-## 23 / 92
+![RAC3R (RAC3 TRUCK) · 22a](steps/rac3r-22a.png)
+
+## 23 / 98
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=10) · 1 × `32009:0` · 1 × `95658:15`
 
@@ -338,7 +364,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 23](steps/rac3r-23.png)
 
-## 24 / 92
+![RAC3R (RAC3 TRUCK) · 23a](steps/rac3r-23a.png)
+
+## 24 / 98
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=10) · 4 × `2780:0` · 1 × `40490:0`
 
@@ -352,7 +380,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 24](steps/rac3r-24.png)
 
-## 25 / 92
+![RAC3R (RAC3 TRUCK) · 24a](steps/rac3r-24a.png)
+
+## 25 / 98
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=11) · 2 × `2780:0` · 2 × `43093:1` · 1 × `64179:71`
 
@@ -366,7 +396,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 25](steps/rac3r-25.png)
 
-## 26 / 92
+![RAC3R (RAC3 TRUCK) · 25a](steps/rac3r-25a.png)
+
+## 26 / 98
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=11) · 3 × `32054:4`
 
@@ -380,7 +412,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 26](steps/rac3r-26.png)
 
-## 27 / 92
+![RAC3R (RAC3 TRUCK) · 26a](steps/rac3r-26a.png)
+
+## 27 / 98
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=11) · 2 × `32009:0` · 4 × `32054:4`
 
@@ -394,7 +428,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 27](steps/rac3r-27.png)
 
-## 28 / 92
+## 28 / 98
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=11)
 
@@ -408,21 +442,23 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 28](steps/rac3r-28.png)
 
-## 29 / 92
+## 29 / 98
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=11) · 2 × `32062:4`
 
-**EN** · Push the three red pins back into the black 9L beam until their bushes touch the frame. Push the red axles through the grey blocks into the end holes of the bent beams.
+**EN** · Push the three red pins back into the black 9L beam until their bushes touch the frame. Push the red axles through the grey blocks into the end holes of the bent beams, until they end level with the blocks.
 
-**NB** · Skyv de tre røde pinnene bakover inn i den svarte 9L-bjelken til kragene ligger inntil rammen. Skyv de røde akslene gjennom de grå blokkene og inn i endehullene på de bøyde bjelkene.
+**NB** · Skyv de tre røde pinnene bakover inn i den svarte 9L-bjelken til kragene ligger inntil rammen. Skyv de røde akslene gjennom de grå blokkene og inn i endehullene på de bøyde bjelkene, til de ender i flukt med blokkene.
 
-**RU** · Вдвиньте три красных штифта назад в чёрную балку 9L, пока их втулки не упрутся в раму. Красные оси проденьте через серые блоки в крайние отверстия гнутых балок.
+**RU** · Вдвиньте три красных штифта назад в чёрную балку 9L, пока их втулки не упрутся в раму. Красные оси проденьте через серые блоки в крайние отверстия гнутых балок вровень с блоками.
 
-**DE** · Schiebe die drei roten Stifte nach hinten in den schwarzen 9L-Träger, bis ihre Buchsen am Rahmen anliegen. Schiebe die roten Achsen durch die grauen Blöcke in die Endlöcher der gebogenen Träger.
+**DE** · Schiebe die drei roten Stifte nach hinten in den schwarzen 9L-Träger, bis ihre Buchsen am Rahmen anliegen. Schiebe die roten Achsen durch die grauen Blöcke in die Endlöcher der gebogenen Träger, bis sie bündig mit den Blöcken enden.
 
 ![RAC3R (RAC3 TRUCK) · 29](steps/rac3r-29.png)
 
-## 30 / 92
+![RAC3R (RAC3 TRUCK) · 29a](steps/rac3r-29a.png)
+
+## 30 / 98
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=12) · 1 × `32278:0` · 2 × `48989:71`
 
@@ -436,7 +472,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 30](steps/rac3r-30.png)
 
-## 31 / 92
+## 31 / 98
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=12) · 2 × `6628:0`
 
@@ -450,7 +486,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 31](steps/rac3r-31.png)
 
-## 32 / 92
+## 32 / 98
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=12) · 2 × `32209:72` · 2 × `3713:4`
 
@@ -464,7 +500,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 32](steps/rac3r-32.png)
 
-## 33 / 92
+## 33 / 98
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=12) · 2 × `32123b:14` · 2 × `44309:256` · 2 × `56145:0`
 
@@ -478,7 +514,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 33](steps/rac3r-33.png)
 
-## 34 / 92
+![RAC3R (RAC3 TRUCK) · 33a](steps/rac3r-33a.png)
+
+## 34 / 98
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=13)
 
@@ -492,7 +530,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 34](steps/rac3r-34.png)
 
-## 35 / 92
+![RAC3R (RAC3 TRUCK) · 34a](steps/rac3r-34a.png)
+
+## 35 / 98
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=13) · 1 × `41239:0`
 
@@ -506,7 +546,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 35](steps/rac3r-35.png)
 
-## 36 / 92
+![RAC3R (RAC3 TRUCK) · 35a](steps/rac3r-35a.png)
+
+## 36 / 98
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=14) · 1 × `32054:4` · 1 × `64393:15` · 2 × `6558:1`
 
@@ -520,7 +562,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 36](steps/rac3r-36.png)
 
-## 37 / 92
+## 37 / 98
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=14) · 1 × `2780:0` · 1 × `32524:0`
 
@@ -534,7 +576,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 37](steps/rac3r-37.png)
 
-## 38 / 92
+## 38 / 98
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=14) · 1 × `42003:4` · 1 × `43093:1` · 1 × `6536:4`
 
@@ -548,7 +590,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 38](steps/rac3r-38.png)
 
-## 39 / 92
+## 39 / 98
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=14) · 1 × `2780:0` · 1 × `32278:0` · 1 × `6558:1`
 
@@ -562,7 +604,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 39](steps/rac3r-39.png)
 
-## 40 / 92
+## 40 / 98
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=14) · 1 × `41669:4` · 1 × `4519:71` · 1 × `6536:4`
 
@@ -576,7 +618,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 40](steps/rac3r-40.png)
 
-## 41 / 92
+![RAC3R (RAC3 TRUCK) · 40a](steps/rac3r-40a.png)
+
+## 41 / 98
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=15)
 
@@ -592,7 +636,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 41a](steps/rac3r-41a.png)
 
-## 42 / 92
+![RAC3R (RAC3 TRUCK) · 41b](steps/rac3r-41b.png)
+
+## 42 / 98
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=16) · 1 × `32054:4` · 1 × `64681:15` · 2 × `6558:1`
 
@@ -606,7 +652,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 42](steps/rac3r-42.png)
 
-## 43 / 92
+## 43 / 98
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=16) · 1 × `2780:0` · 1 × `32524:0`
 
@@ -620,7 +666,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 43](steps/rac3r-43.png)
 
-## 44 / 92
+## 44 / 98
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=16) · 1 × `42003:4` · 1 × `43093:1` · 1 × `6536:4`
 
@@ -634,7 +680,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 44](steps/rac3r-44.png)
 
-## 45 / 92
+## 45 / 98
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=16) · 1 × `2780:0` · 1 × `32278:0` · 1 × `6558:1`
 
@@ -648,7 +694,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 45](steps/rac3r-45.png)
 
-## 46 / 92
+## 46 / 98
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=16) · 1 × `41669:4` · 1 × `4519:71` · 1 × `6536:4`
 
@@ -662,7 +708,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 46](steps/rac3r-46.png)
 
-## 47 / 92
+![RAC3R (RAC3 TRUCK) · 46a](steps/rac3r-46a.png)
+
+## 47 / 98
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=17)
 
@@ -678,7 +726,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 47a](steps/rac3r-47a.png)
 
-## 48 / 92
+![RAC3R (RAC3 TRUCK) · 47b](steps/rac3r-47b.png)
+
+## 48 / 98
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=18) · 2 × `32123b:14` · 2 × `55013:72`
 
@@ -692,7 +742,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 48](steps/rac3r-48.png)
 
-## 49 / 92
+## 49 / 98
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=18) · 2 × `3713:4` · 2 × `44309:256` · 2 × `56145:0`
 
@@ -706,21 +756,27 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 49](steps/rac3r-49.png)
 
-## 50 / 92
+![RAC3R (RAC3 TRUCK) · 49a](steps/rac3r-49a.png)
+
+## 50 / 98
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=18)
 
-**EN** · Each axle goes through hole 4 of the 15L beam, counted from the rear, and through the red motor hub. Turn each wheel once around by hand. Nothing may rub.
+**EN** · Each axle goes through hole 4 of the 15L beam, counted from the rear, and through the red motor hub, until the red bush touches the beam. Turn each wheel once around by hand. Nothing may rub.
 
-**NB** · Hver aksel går gjennom hull 4 i 15L-bjelken, regnet bakfra, og gjennom det røde motornavet. Drei hvert hjul en runde for hånd. Ingenting skal ta borti.
+**NB** · Hver aksel går gjennom hull 4 i 15L-bjelken, regnet bakfra, og gjennom det røde motornavet, til den røde bøssingen ligger inntil bjelken. Drei hvert hjul en runde for hånd. Ingenting skal ta borti.
 
-**RU** · Каждая ось проходит через отверстие 4 балки 15L, считая сзади, и через красную ступицу мотора. Поверните каждое колесо рукой на полный оборот. Ничто не должно задевать.
+**RU** · Каждая ось проходит через отверстие 4 балки 15L, считая сзади, и через красную ступицу мотора, пока красная втулка не упрётся в балку. Поверните каждое колесо рукой на полный оборот. Ничто не должно задевать.
 
-**DE** · Jede Achse geht durch Loch 4 des 15L-Trägers, von hinten gezählt, und durch die rote Motornabe. Drehe jedes Rad einmal ganz von Hand. Nichts darf streifen.
+**DE** · Jede Achse geht durch Loch 4 des 15L-Trägers, von hinten gezählt, und durch die rote Motornabe, bis die rote Buchse am Träger anliegt. Drehe jedes Rad einmal ganz von Hand. Nichts darf streifen.
 
 ![RAC3R (RAC3 TRUCK) · 50](steps/rac3r-50.png)
 
-## 51 / 92
+![RAC3R (RAC3 TRUCK) · 50a](steps/rac3r-50a.png)
+
+![RAC3R (RAC3 TRUCK) · 50b](steps/rac3r-50b.png)
+
+## 51 / 98
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=19) · 2 × `2780:0` · 1 × `40490:0` · 2 × `6628:0`
 
@@ -734,7 +790,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 51](steps/rac3r-51.png)
 
-## 52 / 92
+## 52 / 98
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=19) · 1 × `64391:15` · 1 × `64683:15`
 
@@ -748,7 +804,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 52](steps/rac3r-52.png)
 
-## 53 / 92
+![RAC3R (RAC3 TRUCK) · 52a](steps/rac3r-52a.png)
+
+## 53 / 98
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=19) · 2 × `43093:1`
 
@@ -762,7 +820,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 53](steps/rac3r-53.png)
 
-## 54 / 92
+## 54 / 98
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=19) · 2 × `3713:4`
 
@@ -776,7 +834,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 54](steps/rac3r-54.png)
 
-## 55 / 92
+## 55 / 98
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=19)
 
@@ -790,7 +848,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 55](steps/rac3r-55.png)
 
-## 56 / 92
+![RAC3R (RAC3 TRUCK) · 55a](steps/rac3r-55a.png)
+
+## 56 / 98
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=20) · 1 × `95654:15` · 1 × 25 cm
 
@@ -806,7 +866,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 56a](steps/rac3r-56a.png)
 
-## 57 / 92
+![RAC3R (RAC3 TRUCK) · 56b](steps/rac3r-56b.png)
+
+## 57 / 98
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=21) · 2 × `2780:0` · 1 × `32316:0` · 2 × `32526:0`
 
@@ -820,7 +882,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 57](steps/rac3r-57.png)
 
-## 58 / 92
+## 58 / 98
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=21)
 
@@ -834,7 +896,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 58](steps/rac3r-58.png)
 
-## 59 / 92
+![RAC3R (RAC3 TRUCK) · 58a](steps/rac3r-58a.png)
+
+## 59 / 98
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=21) · 3 × `32123b:14` · 1 × `57585:71`
 
@@ -848,7 +912,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 59](steps/rac3r-59.png)
 
-## 60 / 92
+## 60 / 98
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22) · 2 × `32123b:14` · 1 × `40490:0` · 2 × `87083:72`
 
@@ -862,7 +926,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 60](steps/rac3r-60.png)
 
-## 61 / 92
+![RAC3R (RAC3 TRUCK) · 60a](steps/rac3r-60a.png)
+
+## 61 / 98
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22) · 2 × `60483:0` · 2 × `6536:4`
 
@@ -876,7 +942,11 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 61](steps/rac3r-61.png)
 
-## 62 / 92
+![RAC3R (RAC3 TRUCK) · 61a](steps/rac3r-61a.png)
+
+![RAC3R (RAC3 TRUCK) · 61b](steps/rac3r-61b.png)
+
+## 62 / 98
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22) · 2 × `2780:0` · 2 × `32271:0`
 
@@ -890,7 +960,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 62](steps/rac3r-62.png)
 
-## 63 / 92
+## 63 / 98
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22) · 2 × `4185a:71` · 3 × `43093:1` · 1 × `4519:71`
 
@@ -904,7 +974,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 63](steps/rac3r-63.png)
 
-## 64 / 92
+## 64 / 98
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22) · 1 × `2815:0` · 1 × `4185a:71`
 
@@ -918,7 +988,11 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 64](steps/rac3r-64.png)
 
-## 65 / 92
+![RAC3R (RAC3 TRUCK) · 64a](steps/rac3r-64a.png)
+
+![RAC3R (RAC3 TRUCK) · 64b](steps/rac3r-64b.png)
+
+## 65 / 98
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22) · 2 × `2780:0` · 2 × `32062:4` · 2 × `32192:4` · 2 × `43093:1` · 2 × `60483:0`
 
@@ -932,7 +1006,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 65](steps/rac3r-65.png)
 
-## 66 / 92
+## 66 / 98
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22)
 
@@ -946,7 +1020,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 66](steps/rac3r-66.png)
 
-## 67 / 92
+## 67 / 98
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=23) · 3 × `2780:0` · 1 × `41239:0`
 
@@ -960,7 +1034,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 67](steps/rac3r-67.png)
 
-## 68 / 92
+## 68 / 98
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=23) · 4 × `32062:4` · 2 × `92907:71`
 
@@ -974,7 +1048,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 68](steps/rac3r-68.png)
 
-## 69 / 92
+## 69 / 98
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=23) · 1 × `48989:71` · 1 × `64391:15` · 1 × `64683:15`
 
@@ -988,7 +1062,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 69](steps/rac3r-69.png)
 
-## 70 / 92
+## 70 / 98
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=23) · 4 × `2780:0`
 
@@ -1002,7 +1076,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 70](steps/rac3r-70.png)
 
-## 71 / 92
+## 71 / 98
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=23) · 2 × `6628:0`
 
@@ -1016,7 +1090,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 71](steps/rac3r-71.png)
 
-## 72 / 92
+## 72 / 98
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=23)
 
@@ -1030,7 +1104,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 72](steps/rac3r-72.png)
 
-## 73 / 92
+## 73 / 98
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=24)
 
@@ -1044,7 +1118,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 73](steps/rac3r-73.png)
 
-## 74 / 92
+![RAC3R (RAC3 TRUCK) · 73a](steps/rac3r-73a.png)
+
+## 74 / 98
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=24)
 
@@ -1058,7 +1134,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 74](steps/rac3r-74.png)
 
-## 75 / 92
+## 75 / 98
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=25) · 1 × `32138:71` · 1 × `61070:15`
 
@@ -1072,7 +1148,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 75](steps/rac3r-75.png)
 
-## 76 / 92
+## 76 / 98
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=25) · 1 × `32138:71` · 1 × `61071:15`
 
@@ -1086,7 +1162,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 76](steps/rac3r-76.png)
 
-## 77 / 92
+## 77 / 98
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=26) · 4 × `2780:0` · 1 × `32278:0` · 3 × `43093:1`
 
@@ -1100,7 +1176,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 77](steps/rac3r-77.png)
 
-## 78 / 92
+## 78 / 98
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=26) · 3 × `41669:15`
 
@@ -1114,7 +1190,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 78](steps/rac3r-78.png)
 
-## 79 / 92
+## 79 / 98
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=26) · 4 × `2780:0` · 1 × `64393:15` · 1 × `64681:15`
 
@@ -1128,7 +1204,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 79](steps/rac3r-79.png)
 
-## 80 / 92
+![RAC3R (RAC3 TRUCK) · 79a](steps/rac3r-79a.png)
+
+## 80 / 98
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=26) · 2 × `32039:71` · 2 × `32062:4` · 2 × `32184:4` · 2 × `43093:1`
 
@@ -1142,7 +1220,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 80](steps/rac3r-80.png)
 
-## 81 / 92
+## 81 / 98
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=26)
 
@@ -1156,7 +1234,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 81](steps/rac3r-81.png)
 
-## 82 / 92
+![RAC3R (RAC3 TRUCK) · 81a](steps/rac3r-81a.png)
+
+## 82 / 98
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=27) · 2 × `2736:71` · 2 × `32184:4` · 2 × `6587:28`
 
@@ -1170,7 +1250,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 82](steps/rac3r-82.png)
 
-## 83 / 92
+## 83 / 98
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=27) · 2 × `2780:0` · 1 × `48989:71` · 1 × `64391:15` · 1 × `64683:15`
 
@@ -1184,7 +1264,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 83](steps/rac3r-83.png)
 
-## 84 / 92
+## 84 / 98
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=27)
 
@@ -1198,7 +1278,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 84](steps/rac3r-84.png)
 
-## 85 / 92
+## 85 / 98
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=28) · 1 × `95646:15`
 
@@ -1212,7 +1292,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 85](steps/rac3r-85.png)
 
-## 86 / 92
+## 86 / 98
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=28) · 6 × `2780:0` · 2 × `32140:0` · 2 × `43093:1`
 
@@ -1226,7 +1306,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 86](steps/rac3r-86.png)
 
-## 87 / 92
+## 87 / 98
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=28)
 
@@ -1240,7 +1320,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 87](steps/rac3r-87.png)
 
-## 88 / 92
+![RAC3R (RAC3 TRUCK) · 87a](steps/rac3r-87a.png)
+
+## 88 / 98
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=29)
 
@@ -1254,7 +1336,9 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 88](steps/rac3r-88.png)
 
-## 89 / 92
+![RAC3R (RAC3 TRUCK) · 88a](steps/rac3r-88a.png)
+
+## 89 / 98
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=29) · 2 × `32005:0`
 
@@ -1268,7 +1352,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 89](steps/rac3r-89.png)
 
-## 90 / 92
+## 90 / 98
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=30)
 
@@ -1282,7 +1366,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 90](steps/rac3r-90.png)
 
-## 91 / 92
+## 91 / 98
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=31) · 2 × 25 cm
 
@@ -1296,7 +1380,7 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 ![RAC3R (RAC3 TRUCK) · 91](steps/rac3r-91.png)
 
-## 92 / 92
+## 92 / 98
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32) · 1 × 25 cm
 
@@ -1309,6 +1393,94 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 **DE** · Stecke das letzte Kabel in den mittleren Motor und führe es durch den hinteren grauen Rahmen nach oben zu Anschluss A. Wenn du nach beiden Seiten lenkst, darf kein Kabel Räder oder Lenkung berühren. Zum Fernsteuern brauchst du noch die IR-Fernsteuerung.
 
 ![RAC3R (RAC3 TRUCK) · 92](steps/rac3r-92.png)
+
+## 93 / 98
+
+[PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32)
+
+**EN** · Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished truck. Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture).
+
+**NB** · Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige bilen. Slå av EV3. Trekk ut kabel A, B og C til høyre og kabel 4 til venstre (lite bilde).
+
+**RU** · Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовой машине. Выключите EV3. Отсоедините справа кабели A, B и C, а слева кабель 4 (малый рисунок).
+
+**DE** · Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Truck geladen. Schalte den EV3 aus. Ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild).
+
+![RAC3R (RAC3 TRUCK) · 93](steps/rac3r-93.png)
+
+![RAC3R (RAC3 TRUCK) · 93a](steps/rac3r-93a.png)
+
+## 94 / 98
+
+[PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32)
+
+**EN** · Turn the front towards you. Pull the upper end of each link outwards off the grey ball. The links stay on the black balls.
+
+**NB** · Snu fronten mot deg. Trekk den øverste enden av hvert stag utover av den grå kulen. Stagene blir sittende på de svarte kulene.
+
+**RU** · Разверните машину передней частью к себе. Снимите верхний конец каждой тяги с серого шара, потянув наружу. Тяги остаются на чёрных шарах.
+
+**DE** · Drehe die Front zu dir. Ziehe das obere Ende jeder Stange nach außen von der grauen Kugel. Die Stangen bleiben auf den schwarzen Kugeln.
+
+![RAC3R (RAC3 TRUCK) · 94](steps/rac3r-94.png)
+
+## 95 / 98
+
+[PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32)
+
+**EN** · Turn the rear towards you. Hold the EV3 with the roof and lift it straight up out of the grey frame.
+
+**NB** · Snu baksiden mot deg. Hold EV3 sammen med taket, og løft rett opp av den grå rammen.
+
+**RU** · Разверните машину задней частью к себе. Возьмите EV3 вместе с крышей и поднимите прямо вверх из серой рамы.
+
+**DE** · Drehe das Heck zu dir. Halte den EV3 mit dem Dach fest und hebe ihn gerade nach oben aus dem grauen Rahmen.
+
+![RAC3R (RAC3 TRUCK) · 95](steps/rac3r-95.png)
+
+## 96 / 98
+
+[PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32)
+
+**EN** · Lay the EV3 on its screen. Pull the roof off in one piece. Its four black pins come out of the EV3.
+
+**NB** · Legg EV3 på skjermen. Trekk av taket i ett stykke. De fire svarte pinnene kommer ut av EV3.
+
+**RU** · Положите EV3 экраном вниз. Снимите крышу целиком. Её четыре чёрных штифта выйдут из EV3.
+
+**DE** · Lege den EV3 auf das Display. Ziehe das Dach in einem Stück ab. Seine vier schwarzen Stifte kommen aus dem EV3 heraus.
+
+![RAC3R (RAC3 TRUCK) · 96](steps/rac3r-96.png)
+
+## 97 / 98
+
+[PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32)
+
+**EN** · Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+
+**NB** · Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+
+**RU** · Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+
+**DE** · Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+
+![RAC3R (RAC3 TRUCK) · 97](steps/rac3r-97.png)
+
+## 98 / 98
+
+[PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32)
+
+**EN** · Put everything back in reverse order. Press on the roof as in step 85. Press the EV3 into the frame, no cable may be pinched. Snap on the links. Plug in the cables as in steps 90 to 92.
+
+**NB** · Sett alt på plass igjen i omvendt rekkefølge. Trykk på taket som i trinn 85. Trykk EV3 inn i rammen, ingen kabel må komme i klem. Knepp på stagene. Sett i kablene som i trinn 90 til 92.
+
+**RU** · Соберите всё в обратном порядке. Прижмите крышу, как в шаге 85. Вдавите EV3 в раму, не защемите кабели. Защёлкните тяги. Подключите кабели, как в шагах 90–92.
+
+**DE** · Setze alles in umgekehrter Reihenfolge wieder zusammen. Drücke das Dach an wie in Schritt 85. Drücke den EV3 in den Rahmen und klemme kein Kabel ein. Raste die Stangen ein. Stecke die Kabel an wie in den Schritten 90 bis 92.
+
+![RAC3R (RAC3 TRUCK) · 98](steps/rac3r-98.png)
+
+![RAC3R (RAC3 TRUCK) · 98a](steps/rac3r-98a.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 

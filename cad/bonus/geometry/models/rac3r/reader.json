@@ -49,7 +49,8 @@
     "99455-15": 1
    },
    "pictures": [
-    "steps/rac3r-01.png"
+    "steps/rac3r-01.png",
+    "steps/rac3r-01a.png"
    ]
   },
   {
@@ -90,7 +91,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/rac3r-03.png"
+    "steps/rac3r-03.png",
+    "steps/rac3r-03a.png"
    ]
   },
   {
@@ -125,7 +127,8 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/rac3r-05.png"
+    "steps/rac3r-05.png",
+    "steps/rac3r-05a.png"
    ]
   },
   {
@@ -145,7 +148,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/rac3r-06.png"
+    "steps/rac3r-06.png",
+    "steps/rac3r-06a.png"
    ]
   },
   {
@@ -164,7 +168,8 @@
     "87408-0": 1
    },
    "pictures": [
-    "steps/rac3r-07.png"
+    "steps/rac3r-07.png",
+    "steps/rac3r-07a.png"
    ]
   },
   {
@@ -184,7 +189,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/rac3r-08.png"
+    "steps/rac3r-08.png",
+    "steps/rac3r-08a.png"
    ]
   },
   {
@@ -257,7 +263,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-12.png"
+    "steps/rac3r-12.png",
+    "steps/rac3r-12a.png"
    ]
   },
   {
@@ -277,7 +284,8 @@
     "60485-71": 1
    },
    "pictures": [
-    "steps/rac3r-13.png"
+    "steps/rac3r-13.png",
+    "steps/rac3r-13a.png"
    ]
   },
   {
@@ -354,7 +362,8 @@
     "59443-4": 1
    },
    "pictures": [
-    "steps/rac3r-17.png"
+    "steps/rac3r-17.png",
+    "steps/rac3r-17a.png"
    ]
   },
   {
@@ -375,7 +384,9 @@
     "87082-71": 1
    },
    "pictures": [
-    "steps/rac3r-18.png"
+    "steps/rac3r-18.png",
+    "steps/rac3r-18a.png",
+    "steps/rac3r-18b.png"
    ]
   },
   {
@@ -414,7 +425,8 @@
     "6558-1": 4
    },
    "pictures": [
-    "steps/rac3r-20.png"
+    "steps/rac3r-20.png",
+    "steps/rac3r-20a.png"
    ]
   },
   {
@@ -450,7 +462,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-22.png"
+    "steps/rac3r-22.png",
+    "steps/rac3r-22a.png"
    ]
   },
   {
@@ -469,7 +482,8 @@
     "95658-15": 1
    },
    "pictures": [
-    "steps/rac3r-23.png"
+    "steps/rac3r-23.png",
+    "steps/rac3r-23a.png"
    ]
   },
   {
@@ -488,7 +502,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/rac3r-24.png"
+    "steps/rac3r-24.png",
+    "steps/rac3r-24a.png"
    ]
   },
   {
@@ -508,7 +523,8 @@
     "64179-71": 1
    },
    "pictures": [
-    "steps/rac3r-25.png"
+    "steps/rac3r-25.png",
+    "steps/rac3r-25a.png"
    ]
   },
   {
@@ -526,7 +542,8 @@
     "32054-4": 3
    },
    "pictures": [
-    "steps/rac3r-26.png"
+    "steps/rac3r-26.png",
+    "steps/rac3r-26a.png"
    ]
   },
   {
@@ -566,10 +583,10 @@
   },
   {
    "text": [
-    "Push the three red pins back into the black 9L beam until their bushes touch the frame. Push the red axles through the grey blocks into the end holes of the bent beams.",
-    "Skyv de tre røde pinnene bakover inn i den svarte 9L-bjelken til kragene ligger inntil rammen. Skyv de røde akslene gjennom de grå blokkene og inn i endehullene på de bøyde bjelkene.",
-    "Вдвиньте три красных штифта назад в чёрную балку 9L, пока их втулки не упрутся в раму. Красные оси проденьте через серые блоки в крайние отверстия гнутых балок.",
-    "Schiebe die drei roten Stifte nach hinten in den schwarzen 9L-Träger, bis ihre Buchsen am Rahmen anliegen. Schiebe die roten Achsen durch die grauen Blöcke in die Endlöcher der gebogenen Träger."
+    "Push the three red pins back into the black 9L beam until their bushes touch the frame. Push the red axles through the grey blocks into the end holes of the bent beams, until they end level with the blocks.",
+    "Skyv de tre røde pinnene bakover inn i den svarte 9L-bjelken til kragene ligger inntil rammen. Skyv de røde akslene gjennom de grå blokkene og inn i endehullene på de bøyde bjelkene, til de ender i flukt med blokkene.",
+    "Вдвиньте три красных штифта назад в чёрную балку 9L, пока их втулки не упрутся в раму. Красные оси проденьте через серые блоки в крайние отверстия гнутых балок вровень с блоками.",
+    "Schiebe die drei roten Stifte nach hinten in den schwarzen 9L-Träger, bis ihre Buchsen am Rahmen anliegen. Schiebe die roten Achsen durch die grauen Blöcke in die Endlöcher der gebogenen Träger, bis sie bündig mit den Blöcken enden."
    ],
    "pages": [
     11,
@@ -579,7 +596,8 @@
     "32062-4": 2
    },
    "pictures": [
-    "steps/rac3r-29.png"
+    "steps/rac3r-29.png",
+    "steps/rac3r-29a.png"
    ]
   },
   {
@@ -655,7 +673,8 @@
     "56145-0": 2
    },
    "pictures": [
-    "steps/rac3r-33.png"
+    "steps/rac3r-33.png",
+    "steps/rac3r-33a.png"
    ]
   },
   {
@@ -671,7 +690,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-34.png"
+    "steps/rac3r-34.png",
+    "steps/rac3r-34a.png"
    ]
   },
   {
@@ -689,7 +709,8 @@
     "41239-0": 1
    },
    "pictures": [
-    "steps/rac3r-35.png"
+    "steps/rac3r-35.png",
+    "steps/rac3r-35a.png"
    ]
   },
   {
@@ -788,7 +809,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/rac3r-40.png"
+    "steps/rac3r-40.png",
+    "steps/rac3r-40a.png"
    ]
   },
   {
@@ -805,7 +827,8 @@
    "parts": {},
    "pictures": [
     "steps/rac3r-41.png",
-    "steps/rac3r-41a.png"
+    "steps/rac3r-41a.png",
+    "steps/rac3r-41b.png"
    ]
   },
   {
@@ -904,7 +927,8 @@
     "6536-4": 1
    },
    "pictures": [
-    "steps/rac3r-46.png"
+    "steps/rac3r-46.png",
+    "steps/rac3r-46a.png"
    ]
   },
   {
@@ -921,7 +945,8 @@
    "parts": {},
    "pictures": [
     "steps/rac3r-47.png",
-    "steps/rac3r-47a.png"
+    "steps/rac3r-47a.png",
+    "steps/rac3r-47b.png"
    ]
   },
   {
@@ -960,15 +985,16 @@
     "56145-0": 2
    },
    "pictures": [
-    "steps/rac3r-49.png"
+    "steps/rac3r-49.png",
+    "steps/rac3r-49a.png"
    ]
   },
   {
    "text": [
-    "Each axle goes through hole 4 of the 15L beam, counted from the rear, and through the red motor hub. Turn each wheel once around by hand. Nothing may rub.",
-    "Hver aksel går gjennom hull 4 i 15L-bjelken, regnet bakfra, og gjennom det røde motornavet. Drei hvert hjul en runde for hånd. Ingenting skal ta borti.",
-    "Каждая ось проходит через отверстие 4 балки 15L, считая сзади, и через красную ступицу мотора. Поверните каждое колесо рукой на полный оборот. Ничто не должно задевать.",
-    "Jede Achse geht durch Loch 4 des 15L-Trägers, von hinten gezählt, und durch die rote Motornabe. Drehe jedes Rad einmal ganz von Hand. Nichts darf streifen."
+    "Each axle goes through hole 4 of the 15L beam, counted from the rear, and through the red motor hub, until the red bush touches the beam. Turn each wheel once around by hand. Nothing may rub.",
+    "Hver aksel går gjennom hull 4 i 15L-bjelken, regnet bakfra, og gjennom det røde motornavet, til den røde bøssingen ligger inntil bjelken. Drei hvert hjul en runde for hånd. Ingenting skal ta borti.",
+    "Каждая ось проходит через отверстие 4 балки 15L, считая сзади, и через красную ступицу мотора, пока красная втулка не упрётся в балку. Поверните каждое колесо рукой на полный оборот. Ничто не должно задевать.",
+    "Jede Achse geht durch Loch 4 des 15L-Trägers, von hinten gezählt, und durch die rote Motornabe, bis die rote Buchse am Träger anliegt. Drehe jedes Rad einmal ganz von Hand. Nichts darf streifen."
    ],
    "pages": [
     18,
@@ -976,7 +1002,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-50.png"
+    "steps/rac3r-50.png",
+    "steps/rac3r-50a.png",
+    "steps/rac3r-50b.png"
    ]
   },
   {
@@ -1015,7 +1043,8 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/rac3r-52.png"
+    "steps/rac3r-52.png",
+    "steps/rac3r-52a.png"
    ]
   },
   {
@@ -1067,7 +1096,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-55.png"
+    "steps/rac3r-55.png",
+    "steps/rac3r-55a.png"
    ]
   },
   {
@@ -1089,7 +1119,8 @@
    },
    "pictures": [
     "steps/rac3r-56.png",
-    "steps/rac3r-56a.png"
+    "steps/rac3r-56a.png",
+    "steps/rac3r-56b.png"
    ]
   },
   {
@@ -1125,7 +1156,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-58.png"
+    "steps/rac3r-58.png",
+    "steps/rac3r-58a.png"
    ]
   },
   {
@@ -1164,7 +1196,8 @@
     "87083-72": 2
    },
    "pictures": [
-    "steps/rac3r-60.png"
+    "steps/rac3r-60.png",
+    "steps/rac3r-60a.png"
    ]
   },
   {
@@ -1183,7 +1216,9 @@
     "6536-4": 2
    },
    "pictures": [
-    "steps/rac3r-61.png"
+    "steps/rac3r-61.png",
+    "steps/rac3r-61a.png",
+    "steps/rac3r-61b.png"
    ]
   },
   {
@@ -1241,7 +1276,9 @@
     "4185a-71": 1
    },
    "pictures": [
-    "steps/rac3r-64.png"
+    "steps/rac3r-64.png",
+    "steps/rac3r-64a.png",
+    "steps/rac3r-64b.png"
    ]
   },
   {
@@ -1405,7 +1442,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-73.png"
+    "steps/rac3r-73.png",
+    "steps/rac3r-73a.png"
    ]
   },
   {
@@ -1517,7 +1555,8 @@
     "64681-15": 1
    },
    "pictures": [
-    "steps/rac3r-79.png"
+    "steps/rac3r-79.png",
+    "steps/rac3r-79a.png"
    ]
   },
   {
@@ -1554,7 +1593,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-81.png"
+    "steps/rac3r-81.png",
+    "steps/rac3r-81a.png"
    ]
   },
   {
@@ -1665,7 +1705,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-87.png"
+    "steps/rac3r-87.png",
+    "steps/rac3r-87a.png"
    ]
   },
   {
@@ -1681,7 +1722,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/rac3r-88.png"
+    "steps/rac3r-88.png",
+    "steps/rac3r-88a.png"
    ]
   },
   {
@@ -1755,6 +1797,118 @@
    "pictures": [
     "steps/rac3r-92.png"
    ]
+  },
+  {
+   "text": [
+    "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished truck. Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture).",
+    "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige bilen. Slå av EV3. Trekk ut kabel A, B og C til høyre og kabel 4 til venstre (lite bilde).",
+    "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовой машине. Выключите EV3. Отсоедините справа кабели A, B и C, а слева кабель 4 (малый рисунок).",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Truck geladen. Schalte den EV3 aus. Ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild)."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/rac3r-93.png",
+    "steps/rac3r-93a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Turn the front towards you. Pull the upper end of each link outwards off the grey ball. The links stay on the black balls.",
+    "Snu fronten mot deg. Trekk den øverste enden av hvert stag utover av den grå kulen. Stagene blir sittende på de svarte kulene.",
+    "Разверните машину передней частью к себе. Снимите верхний конец каждой тяги с серого шара, потянув наружу. Тяги остаются на чёрных шарах.",
+    "Drehe die Front zu dir. Ziehe das obere Ende jeder Stange nach außen von der grauen Kugel. Die Stangen bleiben auf den schwarzen Kugeln."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/rac3r-94.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Turn the rear towards you. Hold the EV3 with the roof and lift it straight up out of the grey frame.",
+    "Snu baksiden mot deg. Hold EV3 sammen med taket, og løft rett opp av den grå rammen.",
+    "Разверните машину задней частью к себе. Возьмите EV3 вместе с крышей и поднимите прямо вверх из серой рамы.",
+    "Drehe das Heck zu dir. Halte den EV3 mit dem Dach fest und hebe ihn gerade nach oben aus dem grauen Rahmen."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/rac3r-95.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Lay the EV3 on its screen. Pull the roof off in one piece. Its four black pins come out of the EV3.",
+    "Legg EV3 på skjermen. Trekk av taket i ett stykke. De fire svarte pinnene kommer ut av EV3.",
+    "Положите EV3 экраном вниз. Снимите крышу целиком. Её четыре чёрных штифта выйдут из EV3.",
+    "Lege den EV3 auf das Display. Ziehe das Dach in einem Stück ab. Seine vier schwarzen Stifte kommen aus dem EV3 heraus."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/rac3r-96.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.",
+    "Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.",
+    "Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
+    "Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/rac3r-97.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Put everything back in reverse order. Press on the roof as in step 85. Press the EV3 into the frame, no cable may be pinched. Snap on the links. Plug in the cables as in steps 90 to 92.",
+    "Sett alt på plass igjen i omvendt rekkefølge. Trykk på taket som i trinn 85. Trykk EV3 inn i rammen, ingen kabel må komme i klem. Knepp på stagene. Sett i kablene som i trinn 90 til 92.",
+    "Соберите всё в обратном порядке. Прижмите крышу, как в шаге 85. Вдавите EV3 в раму, не защемите кабели. Защёлкните тяги. Подключите кабели, как в шагах 90–92.",
+    "Setze alles in umgekehrter Reihenfolge wieder zusammen. Drücke das Dach an wie in Schritt 85. Drücke den EV3 in den Rahmen und klemme kein Kabel ein. Raste die Stangen ein. Stecke die Kabel an wie in den Schritten 90 bis 92."
+   ],
+   "pages": [
+    32,
+    32
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/rac3r-98.png",
+    "steps/rac3r-98a.png"
+   ],
+   "optional": 1
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }
