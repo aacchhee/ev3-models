@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/360-inertia-bot-lego-mindstorms-robot-with-a-large-inertia-cargo) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/vehicles/geometry/models/fll-360/CREDITS.md)
 
-🔴 **EN** · We still need to verify all the steps in this version.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -34,7 +34,7 @@ Check that positive speed moves the cart towards ports 1–4.
 
 Start slowly, as hard braking can tip the cart onto its rollers.
 
-🔴 **NB** · Vi må fortsatt kontrollere alle trinnene i denne versjonen.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -58,7 +58,7 @@ Sjekk at vognen kjører med portene 1–4 først ved positiv fart.
 
 Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 
-🔴 **RU** · Проверка всех шагов этой версии ещё не завершена.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -82,7 +82,7 @@ Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 
 Начинайте медленно, при резком торможении тележка может наклониться вперёд на ролики.
 
-🔴 **DE** · Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

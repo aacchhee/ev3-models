@@ -10,7 +10,7 @@
 
 [Fllcasts](https://www.fllcasts.com/materials/377-space-explorer-lego-mindstorms-robot-for-exploring-the-space) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../ldraw/AUTHORS.md) · [Credits](../../cad/variants/upright-rover-core/CREDITS.md)
 
-🔴 **EN** · We still need to verify all the steps in this version.
+🟡 **EN** · Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.
 
 **What it can do**
 
@@ -28,7 +28,7 @@ Start slowly because a sudden start can lift the nose.
 
 To charge the pack, switch off the EV3 and rest the rover on its motors. Use the round socket behind the numbered ports. Never connect the charger with AA batteries fitted.
 
-🔴 **NB** · Vi må fortsatt kontrollere alle trinnene i denne versjonen.
+🟡 **NB** · Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.
 
 **Dette kan den**
 
@@ -46,7 +46,7 @@ Start forsiktig, for en brå start kan løfte nesen.
 
 Slå av EV3-en og legg roveren på motorene for å lade batteripakken. Bruk den runde kontakten bak portene med tall. Koble aldri til laderen når AA-batterier er satt inn.
 
-🔴 **RU** · Проверка всех шагов этой версии ещё не завершена.
+🟡 **RU** · Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.
 
 **Что умеет робот**
 
@@ -64,7 +64,7 @@ Slå av EV3-en og legg roveren på motorene for å lade batteripakken. Bruk den 
 
 Для зарядки аккумулятора выключите EV3 и положите ровер на моторы. Круглое гнездо находится за портами с цифрами. Не подключайте зарядное устройство, если установлены батарейки AA.
 
-🔴 **DE** · Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen.
+🟡 **DE** · Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut.
 
 **Das kann er**
 

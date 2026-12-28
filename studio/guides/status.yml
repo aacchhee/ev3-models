@@ -14,7 +14,7 @@ redrawn:
 lego-pages:
   colour: green
   text: ["We redrew LEGO's guide page by page in small steps, and a second check found no errors.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
-  models: [rac3r, bobb3e]
+  models: []
 author-pages:
   colour: green
   text: ["We drew the author's guide again in small steps. A second check found no errors.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию автора маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
@@ -22,15 +22,15 @@ author-pages:
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
-  models: [simple-sugo-standard]
+  models: [simple-sugo-standard, bobb3e]
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter]
+  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter, cor3, wytch3, droidbot-jr, robot-arm, puppy, upright-rover-core, raised-load-cart, passive-scoop, enterprise, enterprise-range, enterprise-dual, flipper-sumo, track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, driving-base]
 changed:
   colour: yellow
   text: ["This is LEGO's robot, but we moved two beams so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men vi har flyttet to bjelker så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но мы сдвинули две балки, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber wir haben zwei Balken versetzt, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: [robodoz3r]
+  models: []
 raised:
   colour: yellow
   text: ["This is LEGO's robot, but the EV3 sits one hole higher so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men EV3 sitter ett hull høyere så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но блок EV3 стоит на одно отверстие выше, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber der EV3 sitzt ein Loch höher, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
@@ -38,7 +38,7 @@ raised:
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]
-  models: [track3r, track3r-ball, track3r-claw, track3r-hammer, track3r-spinner, flipper-sumo, nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, enterprise, enterprise-range, enterprise-dual, droidbot-jr, im-possible-too, robot-arm, cor3, wytch3, puppy, upright-rover-core, raised-load-cart, passive-scoop]
+  models: [nxt-camp-bot, four-wheel-sumo, cyberbot, nxtbot, seesaw, nxt-driving-base, im-possible-too, rac3r, robodoz3r]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -58,7 +58,7 @@ picture:
 lego:
   colour: red
   text: ["We redrew LEGO's guide and are still checking our drawings. If a step does not fit, follow LEGO's own guide.", "Vi har tegnet LEGOs veiledning på nytt og kontrollerer fortsatt tegningene. Hvis et trinn ikke passer, følger du LEGOs egen veiledning.", "Мы перерисовали инструкцию LEGO и ещё проверяем рисунки. Если шаг не сходится, собирайте по инструкции LEGO.", "Wir haben die Anleitung von LEGO neu gezeichnet und prüfen die Bilder noch. Wenn ein Schritt nicht passt, folge der Anleitung von LEGO."]
-  models: [driving-base]
+  models: []
 checking:
   colour: red
   text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]
