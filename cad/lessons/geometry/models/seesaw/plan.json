@@ -2307,6 +2307,187 @@
      "Brummt ein Motor am Ende der Bewegung? Ändere 0,7 Sekunden in 0,5."
     ]
    ]
+  },
+  {
+   "chapter": [
+    "Change the batteries",
+    "Bytt batterier",
+    "Замена батареек",
+    "Batterien wechseln"
+   ],
+   "refs": [],
+   "off": [
+    [
+     [
+      174
+     ],
+     [
+      0,
+      -150,
+      0
+     ],
+     [
+      [
+       -60,
+       30,
+       -120
+      ],
+      [
+       -60,
+       30,
+       120
+      ],
+      [
+       60,
+       30,
+       -120
+      ],
+      [
+       60,
+       30,
+       120
+      ]
+     ]
+    ]
+   ],
+   "eye": [
+    -0.91,
+    0.24,
+    -0.42
+   ],
+   "text": [
+    [
+     "Switch off and charge in place below ports 1–4.",
+     "For replacement, have a helper hold the seesaw level as you lift the EV3 straight up 6 cm off four pins.",
+     "If a cable tightens, stop, press its latch and unplug it."
+    ],
+    [
+     "Slå av og lad på plass under portene 1–4.",
+     "Ved bytte holder en hjelper vippen vannrett mens du løfter EV3-en rett opp 6 cm fra fire pinner.",
+     "Strammes en kabel, så stopp, trykk inn låsetappen og trekk ut pluggen."
+    ],
+    [
+     "Выключите EV3 и заряжайте его на месте через разъём под портами 1–4.",
+     "Для замены помощник держит качели горизонтально, а вы поднимаете EV3 вертикально на 6 см с четырёх штифтов.",
+     "Если кабель натянется, остановитесь, нажмите на защёлку и выньте штекер."
+    ],
+    [
+     "Schalte aus und lade direkt unter den Anschlüssen 1–4.",
+     "Zum Wechsel hält jemand die Wippe waagerecht, während du den EV3 gerade 6 cm von vier Stiften abhebst.",
+     "Bei Kabelzug halte an, drücke die Rastnase und ziehe den Stecker ab."
+    ]
+   ]
+  },
+  {
+   "refs": [],
+   "off": [
+    [
+     [
+      174
+     ],
+     [
+      0,
+      -150,
+      0
+     ],
+     []
+    ]
+   ],
+   "draw": [
+    174
+   ],
+   "eye": [
+    -0.45,
+    1,
+    -0.45
+   ],
+   "flip": true,
+   "text": [
+    [
+     "Hold the brick up and release the catches underneath, as shown on the AA lid.",
+     "Remove the lid or pack and clip in a charged EV3 pack.",
+     "Alternatively fit six matching AA cells following + and − and snap the lid shut."
+    ],
+    [
+     "Hold klossen oppe og løsne låsetappene under, som vist på AA-dekselet.",
+     "Ta av dekselet eller pakken og klikk inn en oppladet EV3-batteripakke.",
+     "Som reserve setter du i seks like AA-batterier etter merkene + og − og lukker dekselet."
+    ],
+    [
+     "Держите блок на весу и отожмите нижние защёлки, показанные на крышке AA.",
+     "Снимите крышку или аккумулятор и защёлкните заряженный аккумулятор EV3.",
+     "Для запасного варианта вставьте шесть одинаковых батареек AA по меткам + и − и защёлкните крышку."
+    ],
+    [
+     "Halte den EV3 hoch und löse unten die Rastnasen wie am abgebildeten AA-Deckel.",
+     "Entferne Deckel oder Akku und raste einen geladenen EV3-Akku ein.",
+     "Setze ersatzweise sechs gleiche AA-Batterien gemäß + und − ein und schließe den Deckel."
+    ]
+   ]
+  },
+  {
+   "refs": [],
+   "back": [
+    [
+     [
+      174
+     ],
+     [
+      0,
+      -150,
+      0
+     ],
+     [
+      [
+       -60,
+       30,
+       -120
+      ],
+      [
+       -60,
+       30,
+       120
+      ],
+      [
+       60,
+       30,
+       -120
+      ],
+      [
+       60,
+       30,
+       120
+      ]
+     ]
+    ]
+   ],
+   "eye": [
+    -0.71,
+    -0.55,
+    -0.71
+   ],
+   "text": [
+    [
+     "Keep cables clear, screen up and ports A–D towards the rider with the shorter cable.",
+     "Press straight down onto all four blue pins until flush.",
+     "Connect the rider by the screen to B and the other to C, then repeat steps 41–42."
+    ],
+    [
+     "Hold kablene unna, skjermen opp og portene A–D mot figuren med kortest kabel.",
+     "Trykk rett ned på alle fire blå pinner til klossen ligger tett inntil.",
+     "Koble figuren ved skjermen til B og den andre til C og gjenta trinn 41–42."
+    ],
+    [
+     "Отведите кабели и держите блок экраном вверх, портами A–D к фигурке с коротким кабелем.",
+     "Насадите блок сверху до упора на все четыре синих штифта.",
+     "Подключите фигурку у экрана к B, вторую к C и повторите шаги 41–42."
+    ],
+    [
+     "Halte Kabel fern, Display nach oben und Anschlüsse A–D zur Figur mit kürzerem Kabel.",
+     "Drücke den Baustein von oben bündig auf alle vier blauen Stifte.",
+     "Verbinde die Figur am Display mit B und die andere mit C und wiederhole Schritte 41–42."
+    ]
+   ]
   }
  ]
 }
