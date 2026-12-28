@@ -810,10 +810,10 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the right axle, thick beam first.",
-        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på høyre aksel med den tykke bjelken først.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на правую ось толстой балкой вперёд.",
-        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the right axle, thick beam first, up to the white bent beam.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på høyre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на правую ось толстой балкой вперёд, до упора в белую изогнутую балку.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse, bis an den weißen Winkelbalken."
       ],
       "parts": "",
       "optional": 1,
@@ -901,10 +901,10 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the right axle, thick beam first.\nKeep the cable above the tyre.",
-        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på høyre aksel med den tykke bjelken først.\nHold kabelen over dekket.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на правую ось толстой балкой вперёд.\nДержите кабель над шиной.",
-        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse.\nHalte das Kabel über dem Reifen."
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the right axle, thick beam first, up to the white bent beam.\nKeep the cable above the tyre.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på høyre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken.\nHold kabelen over dekket.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на правую ось толстой балкой вперёд, до упора в белую изогнутую балку.\nДержите кабель над шиной.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse, bis an den weißen Winkelbalken.\nHalte das Kabel über dem Reifen."
       ],
       "parts": "",
       "optional": 2,
@@ -981,10 +981,10 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the left axle, thick beam first.\nKeep the cable above the tyre.",
-        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på venstre aksel med den tykke bjelken først.\nHold kabelen over dekket.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на левую ось толстой балкой вперёд.\nДержите кабель над шиной.",
-        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse.\nHalte das Kabel über dem Reifen."
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the left axle, thick beam first, up to the white bent beam.\nKeep the cable above the tyre.",
+        "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på venstre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken.\nHold kabelen over dekket.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на левую ось толстой балкой вперёд, до упора в белую изогнутую балку.\nДержите кабель над шиной.",
+        "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse, bis an den weißen Winkelbalken.\nHalte das Kabel über dem Reifen."
       ],
       "parts": "",
       "optional": 3,
@@ -1831,10 +1831,30 @@
     },
     {
       "text": [
-        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3. If the gyro is fitted, pull its mast off first. Do this before charging too.\nOther modules stay on. Unplug all cables except B and C.",
-        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3. Er gyroen montert, trekker du av masten først. Gjør det også før du lader.\nAndre moduler blir sittende. Trekk ut alle kabler unntatt B og C.",
-        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3. Если стоит гироскоп, сначала снимите его стойку. Делайте это и перед зарядкой.\nДругие модули остаются на месте. Отсоедините все кабели, кроме B и C.",
-        "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus. Ist der Gyrosensor montiert, ziehe zuerst seinen Mast ab. Das gilt auch vor dem Laden.\nAndere Module bleiben dran. Ziehe alle Kabel außer B und C ab."
+        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3.\nIf no module is fitted, go straight to step 164.",
+        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3.\nEr ingen modul montert, går du rett til trinn 164.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3.\nЕсли модулей нет, сразу переходите к шагу 164.",
+        "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus.\nIst kein Modul montiert, gehe direkt zu Schritt 164."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Only with the gyro: pull its mast straight out.\nLeave its cable plugged in for now.\nTake the mast off before charging too.",
+        "Bare med gyro: Trekk masten rett ut.\nKabelen blir sittende foreløpig.\nTa av masten også før du lader.",
+        "Только с гироскопом: снимите стойку, потянув её прямо наружу.\nКабель пока не отсоединяйте.\nСнимайте стойку и перед зарядкой.",
+        "Nur mit Gyrosensor: Ziehe den Mast gerade nach außen ab.\nDas Kabel bleibt vorerst stecken.\nNimm den Mast auch vor dem Laden ab."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Only with modules: unplug their cables from inputs 1–4 and output A.\nCables B and C stay plugged in.\nThe other modules stay on the robot.",
+        "Bare med moduler: Trekk kablene deres ut av inngang 1–4 og utgang A.\nKabel B og C blir sittende.\nDe andre modulene blir sittende på roboten.",
+        "Только с модулями: отсоедините их кабели от входов 1–4 и выхода A.\nКабели B и C не отсоединяйте.\nОстальные модули остаются на роботе.",
+        "Nur mit Modulen: Ziehe ihre Kabel aus den Eingängen 1–4 und dem Ausgang A.\nKabel B und C bleiben stecken.\nDie anderen Module bleiben am Roboter."
       ],
       "parts": "",
       "optional": 8
@@ -1901,10 +1921,10 @@
     },
     {
       "text": [
-        "Put everything back in reverse order, from step 166 to step 161.\nStart with the EV3. Ports A–D face the forks.\nCompare the cables with steps 63 and 64 and with the last step of each module.",
-        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 166 til trinn 161.\nBegynn med EV3. Portene A–D vender mot gaflene.\nSammenlign kablene med trinn 63 og 64 og med siste trinn for hver modul.",
-        "Соберите всё в обратном порядке, от шага 166 до шага 161.\nНачните с EV3. Порты A–D направлены к вилкам.\nСверьте кабели с шагами 63 и 64 и с последним шагом каждого модуля.",
-        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 166 bis Schritt 161.\nBeginne mit dem EV3. A–D zeigen zu den Gabeln.\nVergleiche die Kabel mit den Schritten 63 und 64 und mit dem letzten Schritt jedes Moduls."
+        "Put everything back in reverse order, from step 168 to step 162.\nStart with the EV3. Ports A–D face the forks.\nCompare the cables with steps 63 and 64 and with the last step of each module.",
+        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 168 til trinn 162.\nBegynn med EV3. Portene A–D vender mot gaflene.\nSammenlign kablene med trinn 63 og 64 og med siste trinn for hver modul.",
+        "Соберите всё в обратном порядке, от шага 168 до шага 162.\nНачните с EV3. Порты A–D направлены к вилкам.\nСверьте кабели с шагами 63 и 64 и с последним шагом каждого модуля.",
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 168 bis Schritt 162.\nBeginne mit dem EV3. A–D zeigen zu den Gabeln.\nVergleiche die Kabel mit den Schritten 63 und 64 und mit dem letzten Schritt jedes Moduls."
       ],
       "parts": "",
       "optional": 8

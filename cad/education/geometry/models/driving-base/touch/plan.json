@@ -152,10 +152,10 @@
       "id": "touch-03",
       "refs": [],
       "text": [
-        ["Align the holes in the thick beam, sensor foot and lever.", "Slide the mount onto the left axle, thick beam first.", "Keep the cable above the tyre."],
-        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på venstre aksel med den tykke bjelken først.", "Hold kabelen over dekket."],
-        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте крепление на левую ось толстой балкой вперёд.", "Держите кабель над шиной."],
-        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse.", "Halte das Kabel über dem Reifen."]
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide the mount onto the left axle, thick beam first, up to the white bent beam.", "Keep the cable above the tyre."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på venstre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken.", "Hold kabelen over dekket."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте крепление на левую ось толстой балкой вперёд, до упора в белую изогнутую балку.", "Держите кабель над шиной."],
+        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse, bis an den weißen Winkelbalken.", "Halte das Kabel über dem Reifen."]
       ],
       "eye": [-1, -0.32, 1],
       "optional": 3,

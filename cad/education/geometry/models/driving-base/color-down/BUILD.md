@@ -34,7 +34,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 69 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=4)
 
 1. Align the holes in the thick beam, sensor foot and lever.
-2. Slide the mount onto the right axle, thick beam first.
+2. Slide the mount onto the right axle, thick beam first, up to the white bent beam.
 
 ![Colour sensor down step 69](../../../../../../robots/driving-base/guide/69.webp)
 

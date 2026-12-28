@@ -137,10 +137,10 @@
       "id": "color-down-03",
       "refs": [],
       "text": [
-        ["Align the holes in the thick beam, sensor foot and lever.", "Slide the mount onto the right axle, thick beam first."],
-        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på høyre aksel med den tykke bjelken først."],
-        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте крепление на правую ось толстой балкой вперёд."],
-        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide the mount onto the right axle, thick beam first, up to the white bent beam."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på høyre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте крепление на правую ось толстой балкой вперёд, до упора в белую изогнутую балку."],
+        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse, bis an den weißen Winkelbalken."]
       ],
       "eye": [1, -0.32, 1],
       "optional": 1,

@@ -539,17 +539,12 @@ def render(groups, rows, output, selection, cover):
                 save(add_leads(page, n, plan, step), f"{n}.webp")
                 print(n, step["id"], *draw.REPORT.get(n, ()), flush=True)
 
-        def leads_at(step, pose):
-            """The two motor leads stay in their ports. Only one that is held aside gets its colour."""
-            found = []
-            for name in ("B", "C"):
-                route = {**groups[0][1]["routes"][name], "fitted": name not in step.get("handled", [])}
-                if name in step.get("leads", {}):
-                    route["points"] = step["leads"][name]
-                if pose:
-                    route["ev3"] = pose
-                found.append((route, route["colour"]))
-            return found
+        def leads_at(step):
+            """The leads that stay in their ports are pale. One that is held or pulled out gets its colour."""
+            routes = {name: route for _, plan, _, _ in groups for name, route in plan.get("routes", {}).items()}
+            found = [({**route, "fitted": name not in step.get("handled", [])}, route["colour"])
+                     for name, route in leads.battery_leads(step, routes).items()]
+            return found + [(leads.unplugged(port, ends[leads.BRICK]), 905) for port in step.get("unplug", [])]
         draw.straight = small
         battery_views(draw, batteries(groups), parts, leads_at, dest, n+1, selection, save)
 
@@ -581,10 +576,7 @@ def battery_views(draw, section, parts, leads_at, dest, first, selection, save):
         at = {i: motion @ m if i in (leads.BRICK, pack) else m for i, (_, _, m) in parts.items()}
         old = [(*parts[i][:2], at[i]) for i in step["before"] if i not in step.get("show", [])]
         units = step.get("off", []) + step.get("back", [])
-        for ids, offset in units:
-            if leads.BRICK in ids:
-                pose = {"offset": offset}
-        cables = leads_at(step, pose)
+        cables = leads_at(step)
         pulls = [([(*parts[i][:2], at[i]) for i in ids], offset) for ids, offset in units]
         if "back" in step:
             draw.SMALL = 0
@@ -601,8 +593,15 @@ def battery_views(draw, section, parts, leads_at, dest, first, selection, save):
             arrows = [(b, a + step.get("past", 0)*(a-b)/np.linalg.norm(a-b))
                       for a, b in np.array(pull.pull(assembly.lib, rows, moves)[1], float)]
             arrows += step.get("arrows", [])
+            focus = None
+            for port in step.get("unplug", []):
+                # An arrow beside each plug, from its socket outwards.
+                plug = leads.seated(parts[leads.BRICK][0] + ".dat", at[leads.BRICK], port)
+                arrows.append([(plug @ [24, 0, z, 1])[:3] for z in (4, 105)])
+                # Stay near the brick, so that the cables leave the picture.
+                focus = draw.frame([(*parts[leads.BRICK][:2], at[leads.BRICK], True)], step["eye"], pad=75)
             page = draw.step(dest, n, old, new, step["eye"], arrows=arrows, boxparts=[], cables=cables,
-                             tags=step.get("tags", []))
+                             tags=step.get("tags", []), focus=focus)
         if step.get("turned"):
             turn_mark(draw, page, n)
         save(page, f"{n}.webp")

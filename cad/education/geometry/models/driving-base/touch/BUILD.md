@@ -42,7 +42,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 84 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=4)
 
 1. Align the holes in the thick beam, sensor foot and lever.
-2. Slide the mount onto the left axle, thick beam first.
+2. Slide the mount onto the left axle, thick beam first, up to the white bent beam.
 3. Keep the cable above the tyre.
 
 ![Touch sensor step 84](../../../../../../robots/driving-base/guide/84.webp)

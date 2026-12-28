@@ -449,24 +449,20 @@ def battery_change(parts, routes, plans, frames):
     import leads as flat
     import vox
     from connections import placed
+    from flat_cable import surface
     vox.g.setup(HERE.parents[4] / "ldraw/used-parts.zip")
     steps = json.loads((HERE / "batteries.json").read_text(encoding="utf8"))["steps"]
     lib = flat.lib
     shape = {i: (name[:-4], m) for i, (name, m) in parts.items()}
     bounds = {i: np.array(vox.aabb(*shape[i])) for i in shape}
-    held = {}
-    for step in steps:
-        pose = step.get("ev3") or next(({"offset": v} for ids, v in step.get("off", []) + step.get("back", [])
-                                        if flat.BRICK in ids), None)
-        for name in ("B", "C"):
-            route = {**routes[name], "points": step.get("leads", {}).get(name, routes[name]["points"])}
-            held[f"{step['id']} {name}"] = {**route, "ev3": pose} if pose else route
+    held = {f"{step['id']} {name}": route for step in steps
+            for name, route in flat.battery_leads(step, routes).items()}
     shapes = leads(parts, held)
 
     fitted = set(frames[""][-1].assembled)
     others = [i for name, plan in plans.items() if name not in ("", "gyro", "cuboid")
               for step in plan["steps"] for i in step["refs"]]
-    moves, closest = 0, []
+    moves, closest, unplugged = 0, [], []
     for step in steps:
         for unit, offset in step.get("off", []):
             if step.get("show"):
@@ -498,10 +494,26 @@ def battery_change(parts, routes, plans, frames):
             moves += 1
         # The leads still have room beside everything that stays on the base.
         still = scene(*[placed(lib.triangles(parts[i][0]), parts[i][1]) for i in fitted if i != flat.BRICK])
-        for name in ("B", "C"):
+        for name in flat.battery_leads(step, routes):
             gap = still(shapes[f"{step['id']} {name}"][1][12:-12])
             check((step["id"], name, "lead on the base", gap), gap > 4)
             closest.append((gap, step["id"], name))
+        for port in step.get("unplug", []):
+            # Each plug slides straight out, past the other modules and the leads next to it.
+            pulled = flat.unplugged(port, parts[flat.BRICK])["out"]
+            seat = flat.seated(*parts[flat.BRICK], port)
+            plug = np.concatenate([placed(lib.triangles(flat.PLUG), seat).reshape(-1, 3) + d*seat[:3, 2]
+                                   for d in range(0, pulled+1, 3)])
+            rest = scene(*[placed(lib.triangles(parts[i][0]), parts[i][1])
+                           for i in [*fitted, *others] if i != flat.BRICK])
+            near = [scene(surface(rings), *flat.shells(plugs)) for rings, plugs in
+                    [shapes[f"{step['id']} {name}"][1:] for name in ("B", "C")]
+                    + [flat.geometry(route, parts)[1:] for route in routes.values()
+                       if not route.get("loose") and route["port"] not in ("2", "B", "C", port)]]
+            gap = min(space(plug) for space in [rest, *near])
+            check((step["id"], port, "plug on its way out", gap), gap > 2.5)
+            unplugged.append((gap, port))
+    print(f"{len(unplugged)} plugs come out straight, closest {.4*min(unplugged)[0]:.1f} mm at {min(unplugged)[1]}")
     print(f"{moves} units come off in a straight line, closest lead {.4*min(closest)[0]:.1f} mm "
           f"at {' '.join(min(closest)[1:])}")
 

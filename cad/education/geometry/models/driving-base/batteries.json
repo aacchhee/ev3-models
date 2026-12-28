@@ -7,28 +7,63 @@
       "text": [
         [
           "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.",
-          "Switch off the EV3. If the gyro is fitted, pull its mast off first. Do this before charging too.",
-          "Other modules stay on. Unplug all cables except B and C."
+          "Switch off the EV3.",
+          "If no module is fitted, go straight to step {batteries-right-wheel}."
         ],
         [
           "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.",
-          "Slå av EV3. Er gyroen montert, trekker du av masten først. Gjør det også før du lader.",
-          "Andre moduler blir sittende. Trekk ut alle kabler unntatt B og C."
+          "Slå av EV3.",
+          "Er ingen modul montert, går du rett til trinn {batteries-right-wheel}."
         ],
         [
           "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.",
-          "Выключите EV3. Если стоит гироскоп, сначала снимите его стойку. Делайте это и перед зарядкой.",
-          "Другие модули остаются на месте. Отсоедините все кабели, кроме B и C."
+          "Выключите EV3.",
+          "Если модулей нет, сразу переходите к шагу {batteries-right-wheel}."
         ],
         [
           "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.",
-          "Schalte den EV3 aus. Ist der Gyrosensor montiert, ziehe zuerst seinen Mast ab. Das gilt auch vor dem Laden.",
-          "Andere Module bleiben dran. Ziehe alle Kabel außer B und C ab."
+          "Schalte den EV3 aus.",
+          "Ist kein Modul montiert, gehe direkt zu Schritt {batteries-right-wheel}."
         ]
+      ],
+      "eye": [-0.35, -1, -0.45],
+      "show": [73],
+      "arrows": [[[-50, -310, -88], [-50, -228, -88]]]
+    },
+    {
+      "id": "batteries-gyro",
+      "text": [
+        ["Only with the gyro: pull its mast straight out.", "Leave its cable plugged in for now.", "Take the mast off before charging too."],
+        ["Bare med gyro: Trekk masten rett ut.", "Kabelen blir sittende foreløpig.", "Ta av masten også før du lader."],
+        ["Только с гироскопом: снимите стойку, потянув её прямо наружу.", "Кабель пока не отсоединяйте.", "Снимайте стойку и перед зарядкой."],
+        ["Nur mit Gyrosensor: Ziehe den Mast gerade nach außen ab.", "Das Kabel bleibt vorerst stecken.", "Nimm den Mast auch vor dem Laden ab."]
       ],
       "eye": [-0.62, -0.62, -1],
       "off": [[[401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412], [0, 5.724279, -197.917236]]],
-      "past": 95
+      "past": 95,
+      "handled": ["gyro"],
+      "tags": [["2", [-19, -196.58, -224.78], -110, -43, 905]],
+      "leads": {
+        "gyro": [[0, -245, -700], [-90, -200, -780], [-170, -100, -720], [-200, -60, -580], [-185, -80, -450], [-105, -150, -330]]
+      }
+    },
+    {
+      "id": "batteries-cables",
+      "text": [
+        ["Only with modules: unplug their cables from inputs 1–4 and output A.", "Cables B and C stay plugged in.", "The other modules stay on the robot."],
+        ["Bare med moduler: Trekk kablene deres ut av inngang 1–4 og utgang A.", "Kabel B og C blir sittende.", "De andre modulene blir sittende på roboten."],
+        ["Только с модулями: отсоедините их кабели от входов 1–4 и выхода A.", "Кабели B и C не отсоединяйте.", "Остальные модули остаются на роботе."],
+        ["Nur mit Modulen: Ziehe ihre Kabel aus den Eingängen 1–4 und dem Ausgang A.", "Kabel B und C bleiben stecken.", "Die anderen Module bleiben am Roboter."]
+      ],
+      "eye": [-0.35, -1, -0.45],
+      "unplug": ["1", "2", "3", "4", "A"],
+      "tags": [
+        ["1", [-57, -196.58, -224.78], 0, -60, 905],
+        ["2", [-19, -196.58, -224.78], 0, -60, 905],
+        ["3", [19, -196.58, -224.78], 0, -60, 905],
+        ["4", [57, -196.58, -224.78], 0, -60, 905],
+        ["A", [-57, -204.62, 53.11], 0, -60, 905]
+      ]
     },
     {
       "id": "batteries-right-wheel",
@@ -130,22 +165,22 @@
       "id": "batteries-back",
       "text": [
         [
-          "Put everything back in reverse order, from step {batteries-ev3} to step {batteries-start}.",
+          "Put everything back in reverse order, from step {batteries-ev3} to step {batteries-gyro}.",
           "Start with the EV3. Ports A–D face the forks.",
           "Compare the cables with steps {left-cable} and {right-cable} and with the last step of each module."
         ],
         [
-          "Sett alt på plass igjen i omvendt rekkefølge, fra trinn {batteries-ev3} til trinn {batteries-start}.",
+          "Sett alt på plass igjen i omvendt rekkefølge, fra trinn {batteries-ev3} til trinn {batteries-gyro}.",
           "Begynn med EV3. Portene A–D vender mot gaflene.",
           "Sammenlign kablene med trinn {left-cable} og {right-cable} og med siste trinn for hver modul."
         ],
         [
-          "Соберите всё в обратном порядке, от шага {batteries-ev3} до шага {batteries-start}.",
+          "Соберите всё в обратном порядке, от шага {batteries-ev3} до шага {batteries-gyro}.",
           "Начните с EV3. Порты A–D направлены к вилкам.",
           "Сверьте кабели с шагами {left-cable} и {right-cable} и с последним шагом каждого модуля."
         ],
         [
-          "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt {batteries-ev3} bis Schritt {batteries-start}.",
+          "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt {batteries-ev3} bis Schritt {batteries-gyro}.",
           "Beginne mit dem EV3. A–D zeigen zu den Gabeln.",
           "Vergleiche die Kabel mit den Schritten {left-cable} und {right-cable} und mit dem letzten Schritt jedes Moduls."
         ]

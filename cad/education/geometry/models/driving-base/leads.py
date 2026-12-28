@@ -3,7 +3,8 @@
 A route names the device by part ID and the EV3 port by its label. Its points
 are the free waypoints between the two plugs, in the coordinates of model.ldr.
 With `loose`, that end is not connected yet and the outermost point is where
-the cable leaves the spare plug. `moved` is the offset of a device that is not in place yet.
+the cable leaves the spare plug. `moved` is the offset of a device that is not in place yet,
+and `out` how far the other plug is pulled out of its port.
 """
 from functools import cache
 from pathlib import Path
@@ -59,6 +60,34 @@ def held(brick, offset, degrees=0):
     return turn
 
 
+def unplugged(port, brick, reach=420):
+    """A lead just pulled out of its port, with its cable running straight out of the picture."""
+    seat = seated(*brick, port=port)
+    out = 45
+    start = tail(seat @ shift(0, 0, out))
+    # The cable sinks a little on the way.
+    points = [start + seat[:3, 2]*d + np.array([0, .0012*d*d, 0]) for d in (reach, .7*reach, .4*reach, .15*reach)]
+    return {"port": port, "loose": "device", "points": np.array(points), "out": out}
+
+
+def battery_leads(step, routes):
+    """The connected leads at a step of the battery section. Each one follows the unit it is plugged into."""
+    units = step.get("off", []) + step.get("back", [])
+    pose = step.get("ev3") or next(({"offset": by} for ids, by in units if BRICK in ids), None)
+    found = {}
+    for name in dict.fromkeys(["B", "C", *step.get("leads", {})]):
+        route = found[name] = dict(routes[name])
+        if name in step.get("leads", {}):
+            route["points"] = step["leads"][name]
+            route.pop("roll", None)
+        if pose:
+            route["ev3"] = pose
+        for ids, by in units:
+            if route["device"] in ids:
+                route["moved"] = by
+    return found
+
+
 def tail(pose):
     return pose[:3, 3] + EXIT * pose[:3, 2]
 
@@ -106,7 +135,7 @@ def geometry(route, parts):
         first = shift(*route.get("moved", (0, 0, 0))) @ seated(*parts[route["device"]])
         points = np.vstack([tail(first), points])
     if loose != "port":
-        last = seated(*parts[BRICK], port=route["port"])
+        last = seated(*parts[BRICK], port=route["port"]) @ shift(0, 0, route.get("out", 0))
         points = np.vstack([points, tail(last)])
     centres = centreline(points, first, last)
     if first is None:

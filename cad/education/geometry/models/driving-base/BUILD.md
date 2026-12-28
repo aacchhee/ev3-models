@@ -496,60 +496,76 @@ These steps are our own and come after the last module. They use no new parts.
 ### 161
 
 1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
-2. Switch off the EV3. If the gyro is fitted, pull its mast off first. Do this before charging too.
-3. Other modules stay on. Unplug all cables except B and C.
+2. Switch off the EV3.
+3. If no module is fitted, go straight to step 164.
 
 ![Robot Educator step 161](../../../../../robots/driving-base/guide/161.webp)
 
 ### 162
 
-1. Pull the right wheel off its axle. The white tooth comes with it.
-2. The axle stays in the motor.
+1. Only with the gyro: pull its mast straight out.
+2. Leave its cable plugged in for now.
+3. Take the mast off before charging too.
 
 ![Robot Educator step 162](../../../../../robots/driving-base/guide/162.webp)
 
 ### 163
 
-1. Lift cable C a little.
-2. Pull the white brace straight out.
-3. A pin may stay in the EV3. That does not matter.
+1. Only with modules: unplug their cables from inputs 1–4 and output A.
+2. Cables B and C stay plugged in.
+3. The other modules stay on the robot.
 
 ![Robot Educator step 163](../../../../../robots/driving-base/guide/163.webp)
 
 ### 164
 
-1. Pull the left wheel off its axle. The white tooth comes with it.
+1. Pull the right wheel off its axle. The white tooth comes with it.
 2. The axle stays in the motor.
 
 ![Robot Educator step 164](../../../../../robots/driving-base/guide/164.webp)
 
 ### 165
 
-1. Lift cable B a little.
+1. Lift cable C a little.
 2. Pull the white brace straight out.
+3. A pin may stay in the EV3. That does not matter.
 
 ![Robot Educator step 165](../../../../../robots/driving-base/guide/165.webp)
 
 ### 166
 
-1. Hold the base down.
-2. Lift the EV3 straight up off the four pins.
-3. Cables B and C stay plugged in.
+1. Pull the left wheel off its axle. The white tooth comes with it.
+2. The axle stays in the motor.
 
 ![Robot Educator step 166](../../../../../robots/driving-base/guide/166.webp)
 
 ### 167
 
-1. Turn the EV3 over. Now the battery lid is free.
-2. Open it and put in six new AA batteries, or the rechargeable battery.
-3. Close it.
+1. Lift cable B a little.
+2. Pull the white brace straight out.
 
 ![Robot Educator step 167](../../../../../robots/driving-base/guide/167.webp)
 
 ### 168
 
-1. Put everything back in reverse order, from step 166 to step 161.
+1. Hold the base down.
+2. Lift the EV3 straight up off the four pins.
+3. Cables B and C stay plugged in.
+
+![Robot Educator step 168](../../../../../robots/driving-base/guide/168.webp)
+
+### 169
+
+1. Turn the EV3 over. Now the battery lid is free.
+2. Open it and put in six new AA batteries, or the rechargeable battery.
+3. Close it.
+
+![Robot Educator step 169](../../../../../robots/driving-base/guide/169.webp)
+
+### 170
+
+1. Put everything back in reverse order, from step 168 to step 162.
 2. Start with the EV3. Ports A–D face the forks.
 3. Compare the cables with steps 63 and 64 and with the last step of each module.
 
-![Robot Educator step 168](../../../../../robots/driving-base/guide/168.webp)
+![Robot Educator step 170](../../../../../robots/driving-base/guide/170.webp)

@@ -186,3 +186,5 @@ Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a
 [Step 166](guide/166.webp)
 [Step 167](guide/167.webp)
 [Step 168](guide/168.webp)
+[Step 169](guide/169.webp)
+[Step 170](guide/170.webp)
