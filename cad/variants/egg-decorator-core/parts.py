@@ -18,3 +18,19 @@ def placement(line):
 
 plan, rows, frames = step_plan.load(HERE)
 parts = {key: placement(line) for key, line in rows.items()}
+
+
+def tray(ids):
+    """A rotating LDraw hub and its case are supplied as one motor."""
+    if (10 in ids) != (11 in ids):
+        raise ValueError('Insert the complete sweep motor together')
+    return [('95658', 15) if i == 10 else parts[i][:2] for i in ids if i != 11]
+
+
+def reader():
+    from collections import Counter
+    doc = step_plan.reader(plan, rows)
+    for step, record in zip(plan['steps'], doc['steps'], strict=True):
+        counts = Counter(tray(step['refs']))
+        record['parts'] = ' '.join(f'{p}-{c}:{n}' for (p, c), n in counts.items())
+    return doc

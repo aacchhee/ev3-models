@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 import json
 import numpy as np
 from PIL import Image, ImageDraw, ImageChops
-from parts import HERE, ROOT, assembly, step_plan, plan, frames, parts, rows
+from parts import HERE, ROOT, assembly, plan, frames, parts, reader, tray
 import draw
 import keyed_leads as lead
 import pull
@@ -24,9 +24,10 @@ def save(image, name):
     exif[0x8298] = CREDIT
     image.save(OUT / f'{name}.webp', quality=91, method=4, exif=exif)
 
-def section(image, ids):
+def section(image, ids, key):
     """Side cut through the seat with the installed shaft in full colour."""
-    key = ids[-1]
+    if key not in ids:
+        raise ValueError("Missing shaft in depth view")
     _, _, m = parts[key]
     eye = [0, 0, -1] if abs(m[2, 0]) < .5 else [1, 0, 0]
     rotate = np.eye(4)
@@ -35,7 +36,7 @@ def section(image, ids):
     x,y = (draw.camera(eye) @ m[:3, 3])[:2]
     scale = min(4, 600 / (20 + np.ptp(assembly.lib.triangles(parts[key][0]+'.dat')[:,:,0])))
     box = (x-340/scale,y-130/scale,scale)
-    rgb,_ = draw.raster([(*parts[i][:2],rotate @ parts[i][2],False) for i in ids[:-1]],eye,680,260,box,2)
+    rgb,_ = draw.raster([(*parts[i][:2],rotate @ parts[i][2],False) for i in ids if i != key],eye,680,260,box,2)
     panel = Image.fromarray(rgb.astype('uint8'))
     rgb,mask = draw.raster([(*parts[key][:2],rotate @ m,True)],eye,680,260,box,2)
     panel.paste(Image.fromarray(rgb.astype('uint8')),mask=Image.fromarray(mask.astype('uint8')*255).resize(panel.size,Image.Resampling.LANCZOS))
@@ -80,12 +81,13 @@ def plate(index, temp):
     old = [parts[i] for i in frame.before]
     groups = [([parts[i] for i in ids],shift) for ids,shift in frame.pull]
     image = draw.auto(temp/'plate.png', index, old, groups, step['eye'],
-                      whole=bool(step.get('join')), boxparts=[parts[i][:2] for i in step['refs']],
+                      whole=bool(step.get('join')), boxparts=tray(step["refs"]),
                       hand=step.get('arrows') or manual_arrows(old,groups),
                       W=1400,H=1120)
     print(index,step['id'],draw.REPORT.get(index),flush=True)
     if 'detail' in step:
-        image = section(image,step['detail']['parts'])
+        shaft, = step['refs']
+        image = section(image,step['detail']['parts'],shaft)
     return image
 
 def prop(name, rings, colour):
@@ -167,17 +169,17 @@ def generate():
     args = parser.parse_args()
     OUT.mkdir(parents=True,exist_ok=True)
     if args.check:
-        if step_plan.reader(plan, rows) != json.loads((OUT/'model.json').read_text(encoding='utf8')):
+        if reader() != json.loads((OUT/'model.json').read_text(encoding='utf8')):
             raise SystemExit('Regenerate model.json with --data')
         for name in ['cover', *range(1, len(frames)+1)]:
             with Image.open(OUT/f'{name}.webp') as page:
                 page.load()
                 if page.getexif().get(0x8298) != CREDIT:
                     raise SystemExit(f'Check the credit on {name}')
-        print(f'{len(parts)} pieces, {len(frames)} steps plus cover. Reader and image credits match.')
+        print(f'{len(tray(parts))} pieces, {len(frames)} steps plus cover. Reader and image credits match.')
         return
     if args.data:
-        doc = step_plan.reader(plan,rows)
+        doc = reader()
         (OUT/'model.json').write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
         return
     selected = args.only.split(',') if args.only else []

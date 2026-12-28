@@ -308,19 +308,23 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Push the axle into the red hub from the front.
+1. Turn the red hub to match the cross on the axle.
+2. Slide the axle in from the front.
 
 **NB**
 
-1. Skyv akslingen inn i det røde navet forfra.
+1. Vri det røde navet så krysset passer med akslingen.
+2. Skyv akslingen inn forfra.
 
 **RU**
 
-1. Вставьте ось в красную ступицу спереди.
+1. Поверните красную ступицу так, чтобы крестовое отверстие совпало с осью.
+2. Вставьте ось спереди.
 
 **DE**
 
-1. Schiebe die Achse von vorn in die rote Nabe.
+1. Drehe die rote Nabe, bis das Kreuz zur Achse passt.
+2. Schiebe die Achse von vorn hinein.
 
 ### 16 / 89
 
@@ -328,19 +332,23 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Turn the hub slightly to mesh the teeth.
+1. Slide the small black gear onto the axle.
+2. Turn the hub half a tooth if the teeth meet tip to tip.
 
 **NB**
 
-1. Vri navet litt så tennene griper inn.
+1. Skyv det lille svarte tannhjulet inn på akslingen.
+2. Vri navet en halv tann hvis tennene møtes spiss mot spiss.
 
 **RU**
 
-1. Слегка поверните ступицу для зацепления зубьев.
+1. Наденьте малую чёрную шестерню на ось.
+2. Если зубья упираются друг в друга, поверните ступицу на ползуба.
 
 **DE**
 
-1. Drehe die Nabe etwas, bis die Zähne greifen.
+1. Schiebe das kleine schwarze Zahnrad auf die Achse.
+2. Stehen die Zähne Spitze an Spitze, drehe die Nabe um einen halben Zahn.
 
 ### 17 / 89
 
@@ -877,18 +885,22 @@ Practise on a plastic or hard-boiled egg.
 **EN**
 
 1. Slide the axle through the frame and lever.
+2. Make the axle flush with the black block.
 
 **NB**
 
 1. Skyv akslingen gjennom rammen og armen.
+2. La akslingen flukte med den svarte klossen.
 
 **RU**
 
 1. Проденьте ось через раму и рычаг.
+2. Выровняйте конец оси по краю чёрной детали.
 
 **DE**
 
 1. Schiebe die Achse durch Rahmen und Hebel.
+2. Die Achse endet bündig mit dem schwarzen Verbinder.
 
 ### 44 / 89
 
@@ -897,18 +909,26 @@ Practise on a plastic or hard-boiled egg.
 **EN**
 
 1. Fit the grey gear against the worm.
+2. Turn the knob slowly.
+3. Check that the white lever moves with the gear.
 
 **NB**
 
-1. Sett det grå tannhjulet mot skruen.
+1. Sett det grå tannhjulet inntil skruen.
+2. Vri knotten langsomt.
+3. Se at den hvite armen følger tannhjulet.
 
 **RU**
 
-1. Установите серую шестерню рядом с червяком.
+1. Установите серую шестерню вплотную к червяку.
+2. Медленно поверните ручку.
+3. Проверьте, что белый рычаг движется вместе с шестернёй.
 
 **DE**
 
 1. Setze das graue Zahnrad an die Schnecke.
+2. Drehe den Knopf langsam.
+3. Prüfe, ob sich der weiße Hebel mit dem Zahnrad bewegt.
 
 ### 45 / 89
 
@@ -1017,18 +1037,22 @@ Practise on a plastic or hard-boiled egg.
 **EN**
 
 1. Pass the axle through both frames into the red sleeve.
+2. Push until the axle reaches the stop in the sleeve.
 
 **NB**
 
 1. Før akslingen gjennom begge rammer inn i den røde hylsen.
+2. Skyv akslingen helt inn til den stopper i hylsen.
 
 **RU**
 
 1. Проведите ось через обе рамы в красную муфту.
+2. Вставьте ось до упора во втулке.
 
 **DE**
 
 1. Führe die Achse durch beide Rahmen in die rote Hülse.
+2. Schiebe die Achse bis zum Anschlag in die Hülse.
 
 ### 51 / 89
 
@@ -1421,18 +1445,22 @@ Practise on a plastic or hard-boiled egg.
 **EN**
 
 1. Pass the axle through both arms and the gears.
+2. Make both ends flush with the arms.
 
 **NB**
 
 1. Skyv akslingen gjennom begge armene og tannhjulene.
+2. La begge endene flukte med armene.
 
 **RU**
 
 1. Проденьте ось через оба рычага и шестерни.
+2. Выровняйте концы оси по внешним краям рычагов.
 
 **DE**
 
 1. Schiebe die Achse durch beide Arme und die Zahnräder.
+2. Beide Enden schließen bündig mit den Armen ab.
 
 ### 71 / 89
 
@@ -1590,21 +1618,25 @@ Practise on a plastic or hard-boiled egg.
 
 1. Slide the axle through the gear and fork.
 2. Turn the small gear slightly to mesh the teeth.
+3. Centre the axle so both ends stick out equally.
 
 **NB**
 
 1. Skyv akslingen gjennom tannhjulet og gaffelen.
 2. Vri det lille tannhjulet litt så tennene griper inn.
+3. Midtstill akslingen så den stikker like langt ut på begge sider.
 
 **RU**
 
 1. Вставьте ось сквозь шестерню и вилку.
 2. Слегка поверните малую шестерню для зацепления зубьев.
+3. Выровняйте ось так, чтобы с обеих сторон выступали равные концы.
 
 **DE**
 
 1. Schiebe die Achse durch Zahnrad und Gabel.
 2. Drehe das kleine Zahnrad etwas, bis die Zähne greifen.
+3. Schiebe die Achse so weit, dass beide Enden gleich weit herausragen.
 
 ### 79 / 89
 
@@ -1612,19 +1644,27 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Fit the rechargeable pack or six AA batteries and the lid.
+1. Set the model aside.
+2. Keep the EV3 separate until step 83.
+3. Fit the rechargeable pack or six AA batteries and the lid.
 
 **NB**
 
-1. Sett inn det oppladbare batteriet eller seks AA-batterier og lokket.
+1. Legg modellen til side.
+2. Hold EV3-klossen løs til trinn 83.
+3. Sett inn ladebatteriet eller seks AA-batterier og lokket.
 
 **RU**
 
-1. Установите аккумулятор или шесть батареек AA и крышку.
+1. Отложите модель в сторону.
+2. До шага 83 собирайте блок EV3 отдельно.
+3. Установите аккумулятор или шесть батареек AA и крышку.
 
 **DE**
 
-1. Setze den Akku oder sechs AA-Batterien mit Deckel ein.
+1. Lege das Modell zur Seite.
+2. Lass den EV3-Stein bis Schritt 83 getrennt.
+3. Setze den Akku oder sechs AA-Batterien mit Deckel ein.
 
 ### 80 / 89
 
@@ -1652,19 +1692,23 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Fit the black T and the grey angle.
+1. Keep the EV3 on the table.
+2. Press the black T and grey angle onto the two pairs of pins.
 
 **NB**
 
-1. Fest den svarte T-en og den grå vinkelen.
+1. La EV3-klossen ligge på bordet.
+2. Trykk den svarte T-en og den grå vinkelen på hvert sitt par pinner.
 
 **RU**
 
-1. Установите чёрную Т-деталь и серый уголок.
+1. Оставьте блок EV3 на столе.
+2. Установите чёрную Т-образную деталь и серый уголок на две пары штифтов.
 
 **DE**
 
-1. Setze das schwarze T und den grauen Winkel auf.
+1. Lass den EV3-Stein auf dem Tisch liegen.
+2. Drücke das schwarze T und den grauen Winkel jeweils auf ein Stiftpaar.
 
 ### 82 / 89
 
@@ -1672,19 +1716,19 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Fit the double connector and the black pin.
+1. Fit the double connector and black pin while the EV3 is still loose.
 
 **NB**
 
-1. Fest dobbeltkoblingen og den svarte pinnen.
+1. Fest den doble koblingen og den svarte pinnen mens EV3-klossen fortsatt ligger løs.
 
 **RU**
 
-1. Установите двойной соединитель и чёрный штифт.
+1. Пока блок EV3 лежит отдельно, поставьте двойной соединитель и чёрный штифт.
 
 **DE**
 
-1. Setze den Doppelverbinder und den schwarzen Stift ein.
+1. Stecke den Doppelverbinder und den schwarzen Stift ein, solange der EV3-Stein noch lose ist.
 
 ### 83 / 89
 
@@ -1692,19 +1736,23 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Press the EV3 onto the back of the arm motor.
+1. Bring the complete EV3 assembly to the arm motor.
+2. Press both brackets into place together.
 
 **NB**
 
-1. Trykk EV3 på baksiden av armmotoren.
+1. Flytt EV3-klossen med festene til armmotoren.
+2. Trykk begge festene på plass samtidig.
 
 **RU**
 
-1. Прижмите блок EV3 к задней стороне мотора рычага.
+1. Поднесите блок EV3 с креплениями к мотору рычага.
+2. Нажмите на оба крепления одновременно.
 
 **DE**
 
-1. Drücke den EV3 hinten auf den Armmotor.
+1. Führe den EV3-Stein mit den Haltern zum Armmotor.
+2. Drücke beide Halter gleichzeitig fest.
 
 ### 84 / 89
 

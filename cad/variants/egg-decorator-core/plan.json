@@ -33,6 +33,7 @@
       "id": "sweep-pin",
       "refs": [
         10,
+        11,
         12
       ],
       "eye": [
@@ -43,7 +44,8 @@
       "pull": [
         [
           [
-            10
+            10,
+            11
           ],
           [
             0,
@@ -648,22 +650,27 @@
       ],
       "text": [
         [
-          "Push the axle into the red hub from the front."
+          "Turn the red hub to match the cross on the axle.",
+          "Slide the axle in from the front."
         ],
         [
-          "Skyv akslingen inn i det røde navet forfra."
+          "Vri det røde navet så krysset passer med akslingen.",
+          "Skyv akslingen inn forfra."
         ],
         [
-          "Вставьте ось в красную ступицу спереди."
+          "Поверните красную ступицу так, чтобы крестовое отверстие совпало с осью.",
+          "Вставьте ось спереди."
         ],
         [
-          "Schiebe die Achse von vorn in die rote Nabe."
+          "Drehe die rote Nabe, bis das Kreuz zur Achse passt.",
+          "Schiebe die Achse von vorn hinein."
         ]
       ],
       "detail": {
         "kind": "orientation",
         "parts": [
           10,
+          11,
           34
         ]
       }
@@ -692,16 +699,20 @@
       ],
       "text": [
         [
-          "Turn the hub slightly to mesh the teeth."
+          "Slide the small black gear onto the axle.",
+          "Turn the hub half a tooth if the teeth meet tip to tip."
         ],
         [
-          "Vri navet litt så tennene griper inn."
+          "Skyv det lille svarte tannhjulet inn på akslingen.",
+          "Vri navet en halv tann hvis tennene møtes spiss mot spiss."
         ],
         [
-          "Слегка поверните ступицу для зацепления зубьев."
+          "Наденьте малую чёрную шестерню на ось.",
+          "Если зубья упираются друг в друга, поверните ступицу на ползуба."
         ],
         [
-          "Drehe die Nabe etwas, bis die Zähne greifen."
+          "Schiebe das kleine schwarze Zahnrad auf die Achse.",
+          "Stehen die Zähne Spitze an Spitze, drehe die Nabe um einen halben Zahn."
         ]
       ]
     },
@@ -1905,25 +1916,29 @@
       ],
       "text": [
         [
-          "Slide the axle through the frame and lever."
+          "Slide the axle through the frame and lever.",
+          "Make the axle flush with the black block."
         ],
         [
-          "Skyv akslingen gjennom rammen og armen."
+          "Skyv akslingen gjennom rammen og armen.",
+          "La akslingen flukte med den svarte klossen."
         ],
         [
-          "Проденьте ось через раму и рычаг."
+          "Проденьте ось через раму и рычаг.",
+          "Выровняйте конец оси по краю чёрной детали."
         ],
         [
-          "Schiebe die Achse durch Rahmen und Hebel."
+          "Schiebe die Achse durch Rahmen und Hebel.",
+          "Die Achse endet bündig mit dem schwarzen Verbinder."
         ]
       ],
       "detail": {
         "kind": "orientation",
         "parts": [
           73,
-          98,
           99,
-          100
+          100,
+          98
         ]
       }
     },
@@ -1951,16 +1966,24 @@
       ],
       "text": [
         [
-          "Fit the grey gear against the worm."
+          "Fit the grey gear against the worm.",
+          "Turn the knob slowly.",
+          "Check that the white lever moves with the gear."
         ],
         [
-          "Sett det grå tannhjulet mot skruen."
+          "Sett det grå tannhjulet inntil skruen.",
+          "Vri knotten langsomt.",
+          "Se at den hvite armen følger tannhjulet."
         ],
         [
-          "Установите серую шестерню рядом с червяком."
+          "Установите серую шестерню вплотную к червяку.",
+          "Медленно поверните ручку.",
+          "Проверьте, что белый рычаг движется вместе с шестернёй."
         ],
         [
-          "Setze das graue Zahnrad an die Schnecke."
+          "Setze das graue Zahnrad an die Schnecke.",
+          "Drehe den Knopf langsam.",
+          "Prüfe, ob sich der weiße Hebel mit dem Zahnrad bewegt."
         ]
       ]
     },
@@ -2245,25 +2268,29 @@
       ],
       "text": [
         [
-          "Pass the axle through both frames into the red sleeve."
+          "Pass the axle through both frames into the red sleeve.",
+          "Push until the axle reaches the stop in the sleeve."
         ],
         [
-          "Før akslingen gjennom begge rammer inn i den røde hylsen."
+          "Før akslingen gjennom begge rammer inn i den røde hylsen.",
+          "Skyv akslingen helt inn til den stopper i hylsen."
         ],
         [
-          "Проведите ось через обе рамы в красную муфту."
+          "Проведите ось через обе рамы в красную муфту.",
+          "Вставьте ось до упора во втулке."
         ],
         [
-          "Führe die Achse durch beide Rahmen in die rote Hülse."
+          "Führe die Achse durch beide Rahmen in die rote Hülse.",
+          "Schiebe die Achse bis zum Anschlag in die Hülse."
         ]
       ],
       "detail": {
         "kind": "orientation",
         "parts": [
           135,
-          136,
           70,
-          73
+          73,
+          136
         ]
       }
     },
@@ -3207,16 +3234,20 @@
       ],
       "text": [
         [
-          "Pass the axle through both arms and the gears."
+          "Pass the axle through both arms and the gears.",
+          "Make both ends flush with the arms."
         ],
         [
-          "Skyv akslingen gjennom begge armene og tannhjulene."
+          "Skyv akslingen gjennom begge armene og tannhjulene.",
+          "La begge endene flukte med armene."
         ],
         [
-          "Проденьте ось через оба рычага и шестерни."
+          "Проденьте ось через оба рычага и шестерни.",
+          "Выровняйте концы оси по внешним краям рычагов."
         ],
         [
-          "Schiebe die Achse durch beide Arme und die Zahnräder."
+          "Schiebe die Achse durch beide Arme und die Zahnräder.",
+          "Beide Enden schließen bündig mit den Armen ab."
         ]
       ],
       "detail": {
@@ -3224,10 +3255,10 @@
         "parts": [
           45,
           47,
-          51,
           52,
           53,
-          54
+          54,
+          51
         ]
       }
     },
@@ -3628,19 +3659,23 @@
       "text": [
         [
           "Slide the axle through the gear and fork.",
-          "Turn the small gear slightly to mesh the teeth."
+          "Turn the small gear slightly to mesh the teeth.",
+          "Centre the axle so both ends stick out equally."
         ],
         [
           "Skyv akslingen gjennom tannhjulet og gaffelen.",
-          "Vri det lille tannhjulet litt så tennene griper inn."
+          "Vri det lille tannhjulet litt så tennene griper inn.",
+          "Midtstill akslingen så den stikker like langt ut på begge sider."
         ],
         [
           "Вставьте ось сквозь шестерню и вилку.",
-          "Слегка поверните малую шестерню для зацепления зубьев."
+          "Слегка поверните малую шестерню для зацепления зубьев.",
+          "Выровняйте ось так, чтобы с обеих сторон выступали равные концы."
         ],
         [
           "Schiebe die Achse durch Zahnrad und Gabel.",
-          "Drehe das kleine Zahnrad etwas, bis die Zähne greifen."
+          "Drehe das kleine Zahnrad etwas, bis die Zähne greifen.",
+          "Schiebe die Achse so weit, dass beide Enden gleich weit herausragen."
         ]
       ],
       "detail": {
@@ -3649,6 +3684,8 @@
           45,
           47,
           148,
+          137,
+          138,
           150,
           151
         ]
@@ -3678,15 +3715,23 @@
       ],
       "text": [
         [
+          "Set the model aside.",
+          "Keep the EV3 separate until step 83.",
           "Fit the rechargeable pack or six AA batteries and the lid."
         ],
         [
-          "Sett inn det oppladbare batteriet eller seks AA-batterier og lokket."
+          "Legg modellen til side.",
+          "Hold EV3-klossen løs til trinn 83.",
+          "Sett inn ladebatteriet eller seks AA-batterier og lokket."
         ],
         [
+          "Отложите модель в сторону.",
+          "До шага 83 собирайте блок EV3 отдельно.",
           "Установите аккумулятор или шесть батареек AA и крышку."
         ],
         [
+          "Lege das Modell zur Seite.",
+          "Lass den EV3-Stein bis Schritt 83 getrennt.",
           "Setze den Akku oder sechs AA-Batterien mit Deckel ein."
         ]
       ],
@@ -3764,16 +3809,20 @@
       ],
       "text": [
         [
-          "Fit the black T and the grey angle."
+          "Keep the EV3 on the table.",
+          "Press the black T and grey angle onto the two pairs of pins."
         ],
         [
-          "Fest den svarte T-en og den grå vinkelen."
+          "La EV3-klossen ligge på bordet.",
+          "Trykk den svarte T-en og den grå vinkelen på hvert sitt par pinner."
         ],
         [
-          "Установите чёрную Т-деталь и серый уголок."
+          "Оставьте блок EV3 на столе.",
+          "Установите чёрную Т-образную деталь и серый уголок на две пары штифтов."
         ],
         [
-          "Setze das schwarze T und den grauen Winkel auf."
+          "Lass den EV3-Stein auf dem Tisch liegen.",
+          "Drücke das schwarze T und den grauen Winkel jeweils auf ein Stiftpaar."
         ]
       ],
       "only": [
@@ -3810,16 +3859,16 @@
       ],
       "text": [
         [
-          "Fit the double connector and the black pin."
+          "Fit the double connector and black pin while the EV3 is still loose."
         ],
         [
-          "Fest dobbeltkoblingen og den svarte pinnen."
+          "Fest den doble koblingen og den svarte pinnen mens EV3-klossen fortsatt ligger løs."
         ],
         [
-          "Установите двойной соединитель и чёрный штифт."
+          "Пока блок EV3 лежит отдельно, поставьте двойной соединитель и чёрный штифт."
         ],
         [
-          "Setze den Doppelverbinder und den schwarzen Stift ein."
+          "Stecke den Doppelverbinder und den schwarzen Stift ein, solange der EV3-Stein noch lose ist."
         ]
       ],
       "only": [
@@ -3862,16 +3911,20 @@
       ],
       "text": [
         [
-          "Press the EV3 onto the back of the arm motor."
+          "Bring the complete EV3 assembly to the arm motor.",
+          "Press both brackets into place together."
         ],
         [
-          "Trykk EV3 på baksiden av armmotoren."
+          "Flytt EV3-klossen med festene til armmotoren.",
+          "Trykk begge festene på plass samtidig."
         ],
         [
-          "Прижмите блок EV3 к задней стороне мотора рычага."
+          "Поднесите блок EV3 с креплениями к мотору рычага.",
+          "Нажмите на оба крепления одновременно."
         ],
         [
-          "Drücke den EV3 hinten auf den Armmotor."
+          "Führe den EV3-Stein mit den Haltern zum Armmotor.",
+          "Drücke beide Halter gleichzeitig fest."
         ]
       ],
       "join": [
@@ -4138,6 +4191,7 @@
       8,
       9,
       10,
+      11,
       12,
       13,
       14,

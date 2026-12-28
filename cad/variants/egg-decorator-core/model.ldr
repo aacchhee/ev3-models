@@ -3,9 +3,11 @@
 0 Author: Brick Studio
 0 // https://www.youtube.com/watch?v=1yc62Ku6-4I
 0 // See CREDITS.md
-0 // Motor 10 has a movable hub. Index 99617c01 +15 degrees around world Z for shaft 34.
+0 // IDs 10 and 11 form one large motor. The hub is indexed to the shaft.
 0 !BRICKSTUDIO ID 10
-1 15 -40 0 220 0 0 -1 0 1 0 1 0 0 95658.dat
+1 15 -40 0 220 0 0 -1 0 1 0 1 0 0 99550c01.dat
+0 !BRICKSTUDIO ID 11
+1 4 -40 0 220 0 -0.258819045 -0.965925826 0 0.965925826 -0.258819045 1 0 0 99617c01.dat
 0 !BRICKSTUDIO ID 12
 1 1 0 -60 220 0 1 0 0 0 1 1 0 0 6558.dat
 0 STEP
