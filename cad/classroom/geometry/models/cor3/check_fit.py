@@ -135,7 +135,8 @@ def wheels(links):
         # The complete swept cylinder bounds the tyre at every wheel angle.
         radius = np.linalg.norm(data[:, 1:], axis=1).max()
         stay_gap = -mesh(stay)[..., 1].max() - radius
-        require(stay_gap > .9, f'Upper stay {stay} too close to tread: {stay_gap}')
+        require(stay_gap >= 5, f'Upper stay {stay} within 2 mm of the tread: {stay_gap}')
+        require(links[stay] == ({162, 166} if stay == 164 else {171, 175}), 'Brick stay pins')
         print('Minimum upper stay clearance over a full turn', round(stay_gap, 2), 'LDU')
         gap = -mesh(frame)[..., 2].max() - radius
         require(gap > 39, f'Rear frame {frame} too close to tread: {gap}')
@@ -194,7 +195,7 @@ def wire_check(name, cable):
     tangent = unit(np.diff(centres, axis=0))
     rate = np.linalg.norm(np.diff(tangent, axis=0), axis=1)
     radius = .5 * np.linalg.norm(centres[2:] - centres[:-2], axis=1) / np.maximum(rate, 1e-9)
-    require(radius.min() > 8, 'Bend within the ribbon on ' + name)
+    require(radius.min() > 12, f'Bend under 4.8 mm on {name}: {radius.min()}')
     require(np.all((np.diff(rings, axis=0) * tangent[:, None]).sum(axis=2) > 0),
             'Cable folded on ' + name)
     print(name, 'minimum sampled bend radius', round(float(radius.min()), 1), 'LDU')
@@ -215,22 +216,32 @@ def check_loose_leads(items, routes):
     checks = 0
     for frame in FRAMES:
         names = [n for n in frame.step.get('routes', []) if 'lead' in routes[n]]
-        if not names or not frame.pull:
+        if not names:
             continue
+        for name in names:
+            if name not in samples:
+                cable = leads.lead(routes, name, items)
+                _, ends = leads.cable_mesh(cable)
+                centres, rings = wire_check(name, cable)
+                # The rounded ribbon is the union of radius-3 discs
+                # along its 10 LDU core. Sample across that width.
+                across = (rings[:, 4] - rings[:, 13]) / 16
+                spans = centres[:, None] + np.arange(-5, 6, 2)[:, None] * across[:, None]
+                cores = spans.reshape(-1, 3)
+                shells = np.unique(np.concatenate(ends).reshape(-1, 3), axis=0)
+                samples[name] = np.vstack([cores, shells]), len(cores)
+        # The step must show every lead clear of all pieces as they are drawn.
+        away = {i: np.asarray(offset) for group, offset in frame.pull for i in group}
+        still = np.zeros(3)
+        drawn = scene(mesh(i) + away.get(i, still) for i in frame.assembled)
+        for name in names:
+            points, count = samples[name]
+            shift = away.get(routes[routes[name]['lead']]['device'], still)
+            clearance = distance(drawn, points[:count] + shift).min() - np.sqrt(3**2 + 1**2)
+            require(clearance > .5, (frame.step['id'], name, 'Lead drawn through a piece', clearance))
         for group, offset in frame.pull:
             targets = {}
             for name in names:
-                if name not in samples:
-                    cable = leads.lead(routes, name, items)
-                    _, ends = leads.cable_mesh(cable)
-                    centres, rings = wire_check(name, cable)
-                    # The rounded ribbon is the union of radius-3 discs
-                    # along its 10 LDU core. Sample across that width.
-                    across = (rings[:, 4] - rings[:, 13]) / 16
-                    spans = centres[:, None] + np.arange(-5, 6, 2)[:, None] * across[:, None]
-                    cores = spans.reshape(-1, 3)
-                    shells = np.unique(np.concatenate(ends).reshape(-1, 3), axis=0)
-                    samples[name] = np.vstack([cores, shells]), len(cores)
                 moving = routes[routes[name]['lead']]['device'] in group
                 if moving not in targets:
                     fixed = [i for i in frame.assembled if i not in group]
@@ -238,7 +249,10 @@ def check_loose_leads(items, routes):
                 points, count = samples[name]
                 shift = np.asarray(offset) * (1 if moving else -1)
                 # Express the lead in the frame of the opposing parts.
-                positions = points + np.linspace(shift, np.zeros(3), 41)[:, None, :]
+                # A lead threaded through the moving module follows it. Check
+                # that one as drawn, before the module slides in.
+                stops = 1 if routes[name].get('threaded') else 41
+                positions = points + np.linspace(shift, np.zeros(3), 41)[:stops, None, :]
                 clearance = distance(targets[moving], positions)
                 clearance[:, :count] -= np.sqrt(3**2 + 1**2)  # include the half sample interval
                 require(clearance.min() > .5,
@@ -263,7 +277,7 @@ def cables(base):
     check_loose_leads(items, routes)
     for name, connector, socket, length in [
             ('tool', 17, 'A', 25), ('left', 47, 'B', 35), ('right', 6, 'C', 35),
-            ('touch', 29, '1', 50), ('colour', 36, '4', 25)]:
+            ('touch', 29, '1', 25), ('colour', 36, '4', 50)]:
         route = routes[name]
         require((route['device'], route['port']) == (connector, socket), 'Wrong ports on ' + name)
         start = routes[name + '-in']
@@ -320,7 +334,8 @@ def cables(base):
                 require(gap > .5, (name, own, 'Blocked plug approach', gap))
         length_ldu = np.linalg.norm(np.diff(centres, axis=0), axis=1).sum()
         # 933c01 runs from the nose at local z=-19 to the wire at z=14.
-        require(length_ldu + 2 * 33 < length * 25, f'Lead too short on {name}')
+        spare = length * 25 - length_ldu - 2 * 33
+        require(spare > 37.5, f'Under 15 mm to spare on {name}: {spare}')
         triangles = np.concatenate([wire, *shells])
         # The two tyres and rear ball set a small fore-aft tilt. Resolve the
         # ground plane with the axle at y=z=0 and the ball at y=50, z=-200.
@@ -335,6 +350,32 @@ def cables(base):
         print(name, 'nominal lead', length, 'cm, routed including plugs',
               round((length_ldu + 66) / 25, 1), 'cm')
     return surfaces
+
+
+def start_mark(target, ids, arm):
+    """The rear edge of the arm shows the start angle on the front end of block 74.
+
+    Seen from the button side the arm covers the top front corner of the block
+    and leaves the bottom one showing. Measure the two angles where that ends.
+    """
+    pivot, frame = centre(63), PARTS[arm][1]
+    require(np.isclose(np.degrees(np.arctan2(frame[2, 2], frame[1, 2])), 33.75), 'Start angle')
+    leg = (mesh(arm).reshape(-1, 3) - frame[:3, 3]) @ frame[:3, :3]
+    half = np.abs(leg[(leg[:, 2] > 40) & (leg[:, 2] < 80), 0]).max()
+    block = mesh(74).reshape(-1, 3)
+    limits = []
+    for y in (block[:, 1].max(), block[:, 1].min()):
+        down, ahead = y - pivot[1], block[:, 2].max() - pivot[2]
+        limits.append(np.degrees(np.arctan2(ahead, down) + np.arcsin(half / np.hypot(ahead, down))))
+    low, high = limits
+    require(low + 4 < 33.75 < high - 4, f'Start mark {low} to {high}')
+    # The program lowers the arm by 15 degrees from wherever it starts.
+    tips = np.concatenate([np.unique(mesh(i).reshape(-1, 3), axis=0) for i in ids])
+    lowest = placed(tips, rotation(low - 15 - 33.75, 'x', pivot))
+    gap = distance(target, lowest).min()
+    require(gap > 2, f'Tool reaches the base from the edge of the start mark: {gap}')
+    print(f'Start mark holds from {low:.1f} to {high:.1f} degrees, tool',
+          round(float(gap), 1), 'LDU clear 15 degrees below its lower edge')
 
 
 def sweep(target, ids):
@@ -360,6 +401,7 @@ def main():
         option = [i for s in PLAN['steps'] if s.get('optional') == n for i in s['refs']]
         joints_and_stock(base + option, name)
         sweep(target, option)
+        start_mark(target, option, option[0])
 
 
 if __name__ == '__main__':

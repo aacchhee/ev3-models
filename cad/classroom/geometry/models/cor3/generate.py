@@ -112,18 +112,20 @@ def render(plan, parts, frames, numbers, dest, cover):
         for number in numbers:
             frame = frames[number - 1]
             items = parts_upright
-            if frame.step['id'] in plan['upsideDown']:
-                items, frame = upside_down(items, frame)
+            roll = turned(plan, frame.step['id'])
+            if roll is not None:
+                items, frame = rolled(items, frame, roll)
             step = frame.step
             earlier = [items[i] for i in frame.before]
             groups = [([items[i] for i in ids], offset) for ids, offset in frame.pull]
             routes = plan['routes']
             cables, tray = [], []
+            unrolled = {i: offset for group, offset in frames[number - 1].pull for i in group}
             for name in step.get('routes', []):
                 spec = routes[name]
                 main = routes[spec['lead']] if 'lead' in spec else spec
-                offset = next((v for group, v in frame.pull if main['device'] in group), (0, 0, 0))
-                cables.append((lead(routes, name, items, offset), main['colour']))
+                cable = lead(routes, name, parts_upright, unrolled.get(main['device'], (0, 0, 0)))
+                cables.append((cable if roll is None else rolled_lead(cable, roll), main['colour']))
                 if spec.get('first') == step['id']:
                     tray.append(spec)
             opts = dict(boxparts=[items[i][:2] for i in step['refs']], cables=cables,
@@ -152,8 +154,8 @@ def render(plan, parts, frames, numbers, dest, cover):
                            if routes[name].get('first') == step['id'] or step['id'].startswith('wire-')]
             if connections:
                 image = frame_detail(image, connector_detail(routes, connections, items))
-            if step['id'] == 'rear-lugs':
-                image = frame_detail(image, turn_over(items, frame.before))
+            if step['id'] in ('first-side-and-rear-shaft', 'rear-lugs'):
+                image = frame_detail(image, turn_over(items, frame.before, roll))
             if step['id'] == 'start-here':
                 image = frame_detail(image, changeover(items))
             if step['id'].endswith('-launch'):
@@ -161,35 +163,46 @@ def render(plan, parts, frames, numbers, dest, cover):
             credit(image, dest / (plate(step) + '.png'))
 
 
-def upside_down(items, frame):
-    """Roll the base over its long axis, front still ahead, as the builder holds it.
+def turned(plan, name):
+    """The roll over the long axis, front still ahead, in which a step is built.
 
-    The plan keeps its placements, pulls, arrows and cameras in the upright frame.
+    Some steps have the base upside down. While the drives are joined the first
+    one lies on its outer face, so that everything else is set down on top of it.
     """
     from assembly import rotation
-    turn = rotation(180, 'z', [0, 0, 0])
+    degrees = 180 if name in plan['upsideDown'] else 90 if name in plan['lying'] else 0
+    return rotation(degrees, 'z', [0, 0, 0]) if degrees else None
 
-    def rolled(vector):
-        return [-vector[0], -vector[1], vector[2]]
 
-    step = {**frame.step, 'eye': rolled(frame.step['eye'])}
+def rolled(items, frame, roll):
+    """Turn a step. The plan keeps placements, pulls, arrows and cameras upright."""
+    def turn(vector):
+        return [float(x) for x in roll[:3, :3] @ vector]
+
+    step = {**frame.step, 'eye': turn(frame.step['eye'])}
     if 'arrows' in step:
-        step['arrows'] = [[rolled(point) for point in arrow] for arrow in step['arrows']]
-    if 'detail' in step:
-        step['detail'] = {**step['detail'], 'eye': rolled(step['detail']['eye'])}
-    turned = {i: (part, colour, turn @ m) for i, (part, colour, m) in items.items()}
-    return turned, replace(frame, step=step, pull=[(ids, rolled(v)) for ids, v in frame.pull])
+        step['arrows'] = [[turn(point) for point in arrow] for arrow in step['arrows']]
+    if 'tags' in step:
+        step['tags'] = [[name, turn(point), *rest] for name, point, *rest in step['tags']]
+    if 'eye' in step.get('detail', {}):
+        step['detail'] = {**step['detail'], 'eye': turn(step['detail']['eye'])}
+    parts = {i: (part, colour, roll @ m) for i, (part, colour, m) in items.items()}
+    return parts, replace(frame, step=step, pull=[(ids, turn(v)) for ids, v in frame.pull])
 
 
-def turn_over(items, keys):
-    """The base before and after it is rolled onto its top, seen from the rear."""
+def rolled_lead(cable, roll):
+    points, ends = cable
+    return points @ roll[:3, :3].T, tuple(roll @ pose for pose in ends)
+
+
+def turn_over(items, keys, turn):
+    """The base before and after it is rolled over, seen from the rear."""
     import draw
-    from assembly import rotation
+    import numpy as np
     from PIL import Image, ImageDraw
 
-    turn = rotation(180, 'z', [0, 0, 0])
     panel = Image.new('RGB', (1120, 390), 'white')
-    for x, roll in ((0, turn), (640, None)):
+    for x, roll in ((0, np.linalg.inv(turn)), (640, None)):
         scene = [(part, colour, m if roll is None else roll @ m, True)
                  for part, colour, m in (items[k] for k in keys)]
         panel.paste(draw.straight(scene, [.42, -.5, -1], 480, 390), (x, 0))
@@ -430,7 +443,8 @@ def decorate(image, items, step):
     if 'detail' not in step:
         return image
     if step['id'].endswith('-angle'):
-        from tool_view import angle_view
+        from tool_view import angle_view, place_mark, start_mark
+        image = place_mark(image, start_mark(items, step))
         picture = angle_view(items, step)
     else:
         picture = detail_picture(items, step['detail'])
@@ -458,62 +472,6 @@ def frame_detail(image, picture):
     return page
 
 
-def supported_join(items, frame, plan):
-    """Side support and plan view just before the pin and axle enter."""
-    import draw
-    import numpy as np
-    from PIL import Image, ImageDraw
-    from assembly import shift
-    from leads import lead
-
-    step = frame.step
-    view = step['detail']['support']
-    # The drive rests on its flat rear lugs. The pink lead hangs clear of
-    # the tabletop. The helper steadies the front unit until both sides seat.
-    side = [(*items[k], k in (6, 17, 29, 36)) for k in view['side']]
-    route = lead(plan['routes'], 'touch-in', items)
-    wire = draw.tube('detail-touch', route)
-    side.append((wire, plan['routes']['touch-in']['colour'], np.eye(4), True))
-    scale = 1.38
-    pixels, _ = draw.raster(side, [1, 0, 0], 636, 478, (-260, -183, scale), 2)
-    panel = Image.new('RGB', (1160, 478), 'white')
-    panel.paste(Image.fromarray(pixels.astype('uint8')))
-    pen = ImageDraw.Draw(panel)
-    x, y = (260 + view['edge']) * scale, (183 + view['level']) * scale
-    pen.polygon([(8, y), (x, y), (x, y+138), (x-26, y+138),
-                 (x-26, y+26), (8, y+26)], fill=(255, 222, 161))
-    pen.line([(8, y), (x, y), (x, y+138)], fill=draw.DARK, width=4)
-    # Palm under the sensor unit, leaving the bumper and sockets clear.
-    palm = [(0, 36), (34, 20), (98, 20), (108, 26), (108, 34), (100, 40),
-            (65, 40), (90, 45), (148, 15), (157, 18), (161, 26), (157, 34),
-            (91, 76), (25, 76), (0, 68)]
-    hand = [(446 + a, 307 + b) for a, b in palm]
-    pen.polygon(hand, fill=(255, 222, 161))
-    pen.line(hand+[hand[0]], fill=draw.DARK, width=4, joint='curve')
-    pen.rounded_rectangle((437, 337, 466, 382), 4, fill=(55, 99, 119), outline=draw.DARK, width=3)
-    pen.line((646, 20, 646, 458), fill=(193, 215, 209), width=3)
-
-    # A matching overhead projection shows both parallel bodies and
-    # the final straight approach. Show only the faces needed for alignment.
-    scene = []
-    travel = view['gap']
-    for k in view['overhead']:
-        part, colour, m = items[k]
-        if k in step['join']:
-            m = shift(-travel, 0, 0) @ m
-        scene.append((part, colour, m, k in step['join'] or k in (15, 38)))
-    left, top, scale = -254, -152, 1.16
-    pixels, _ = draw.raster(scene, [0, -1, 0], 506, 478, (left, top, scale), 2, up=(0, 0, 1))
-    panel.paste(Image.fromarray(pixels.astype('uint8')), (654, 0))
-    for start, stop, z in view['alignment']:
-        a, b = (654 + (xx - left) * scale for xx in (start - travel, stop))
-        y = (-z - top) * scale
-        pen.line((a, y, b, y), fill='white', width=10)
-        pen.line((a, y, b-10, y), fill=draw.GREEN, width=5)
-        pen.polygon([(b, y), (b-16, y-9), (b-16, y+9)], fill=draw.GREEN)
-    return panel
-
-
 def base_details(image, items, frame, plan):
     """Local construction views and the seated position in the full base."""
     from PIL import Image, ImageDraw
@@ -531,10 +489,6 @@ def base_details(image, items, frame, plan):
         nonlocal image
         image = frame_detail(image, panel)
 
-    if 'support' in detail:
-        show(supported_join(items, frame, plan))
-        if 'leadView' not in detail:
-            return image
     if detail.get('locator'):
         # Include the complete assembly even when the main view omits obstructions.
         scene = [(*items[k], k in step['refs']) for k in frame.assembled]
@@ -561,26 +515,19 @@ def base_details(image, items, frame, plan):
         marks = [(items[k][2][:3, 3], 'ring') for k in detail['framePins']]
         view = draw.straight([(*items[detail['parts'][0]], True)], detail['eye'], 720, 140, marks)
         show(view)
-    elif 'leadView' in detail or 'exit' in detail:
-        spec = detail.get('exit', detail)
-        context = frame.assembled if 'leadView' in detail else spec['parts']
-        scene = [(*items[k], False) for k in context]
+    elif 'meshing' in detail:
+        # The two bevels from above, as they must meet.
+        pair = [(*items[k], k in detail['highlight']) for k in detail['parts']]
+        show(draw.straight(pair, detail['eye'], 425, 390))
+    elif 'exit' in detail:
+        spec = detail['exit']
+        scene = [(*items[k], False) for k in spec['parts']]
         for name in step['routes']:
             cable = lead(plan['routes'], name, items)
             part = draw.tube('detail-' + name, cable)
             scene.append((part, plan['routes'][name]['colour'], np.eye(4), True))
-        if 'meshing' in detail:
-            # Rear view for the loose loops, front bevels from above.
-            gears = detail['meshing']
-            pair = [(*items[k], k in detail['highlight']) for k in gears['parts']]
-            panel = Image.new('RGB', (1110, 454), 'white')
-            panel.paste(draw.straight(scene, spec['eye'], 675, 454))
-            panel.paste(draw.straight(pair, gears['eye'], 425, 390), (685, 32))
-            show(panel)
-        else:
-            show(draw.straight(scene, spec['eye'], 752, 470))
-        if 'exit' in detail:
-            show(detail_picture(items, detail))
+        show(draw.straight(scene, spec['eye'], 752, 470))
+        show(detail_picture(items, detail))
     elif 'partial' in detail:
         # The axle starts in the colour tower and supports both half bushes
         # before its tip enters the other T. Compare with the seated section.
@@ -649,9 +596,9 @@ def lesson(plan, data):
             hints.append('corByline')
         if spec.get('draw') or spec.get('away') and not spec.get('whole'):
             hints.append('corDetail')
-        if spec.get('routes') and i <= 102:
+        if spec.get('routes') and not step.get('optional') and step['id'] != 'start-here':
             hints.append('corCable')
-        if i >= 97 and i <= 103:
+        if step['id'].startswith('wire-') or step['id'] in ('check-wiring', 'start-here'):
             hints.append('corPorts')
         if spec.get('pull') and not spec.get('routes'):
             hints.append('added')
@@ -679,7 +626,7 @@ def stock(plan, data):
             shortages[key] = sum(used) - qty
         writer.writerow([*key.split('-'), *used, qty, mould, element])
     totals = [group.total() for group in counts]
-    if totals != [185, 26, 20, 5] or shortages != {'32123b-14': 6, '32140-4': 2}:
+    if totals != [173, 26, 20, 5] or shortages != {'32123b-14': 6, '32140-4': 2}:
         raise ValueError(f'Update the kit notes for {totals}, {shortages}')
     return out.getvalue()
 
@@ -693,8 +640,8 @@ def manual(plan, data):
         lines += ['**' + code + '** · ' + data['intro'][lang], '', data['view'][lang], '', data['needs'][lang],
                   '', data['kitNote'][lang], '', data['power'][lang], '', data['recheck'][lang], '', data['gearSafety'][lang], '', data['credit'][lang], '']
     lines += ['| Assembly | Pieces | With five leads | With leads, pack counted separately |', '|---|---:|---:|---:|',
-              '| Base | 185 | 190 | 191 |', '| Base + [collector](collector.ldr) | 211 | 216 | 217 |',
-              '| Base + [forks](fork.ldr) | 205 | 210 | 211 |', '| Base + [hook](hook.ldr) | 190 | 195 | 196 |', '']
+              '| Base | 173 | 178 | 179 |', '| Base + [collector](collector.ldr) | 199 | 204 | 205 |',
+              '| Base + [forks](fork.ldr) | 193 | 198 | 199 |', '| Base + [hook](hook.ldr) | 178 | 183 | 184 |', '']
     for i, step in enumerate(data['steps'], 1):
         if str(i) in plan['chapters']:
             lines += ['## ' + ' · '.join(plan['chapters'][str(i)]), '']

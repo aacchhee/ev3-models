@@ -7,32 +7,32 @@ Build from the [numbered drawings](BUILD.md). The [50 original pages](../../../.
 | Original pages | Changes in the numbered adaptation |
 | --- | --- |
 | 1–2 | Same core set. The base includes the two inputs, two large motors and one medium motor. |
-| 3–15 | Assemble the sides separately. Move the colour sensor forward by two studs for plug clearance and extend the button with an axle and bush. Connect the buried sockets before closing the sides. |
+| 3–15 | Assemble the sides separately and join them lying flat. Move the colour sensor forward by two studs for plug clearance and extend the button with an axle and bush. Connect the buried sockets before closing the sides. |
 | 15–18 | Use two 12-tooth double bevels followed by two 16-tooth spur gears in place of the four knob wheels. The two ratios are both 1 to 1. Retain the forward shaft with a bush. |
 | 19–31 | Use direct 8L wheel axles with bushes in place of the large spacer gears. Shift the flat frames two holes back for tyre clearance. Keep the lower rear frame and caster. Install drive leads before the upright rear frame and both wheels before their bearings and white guards. |
-| 32–36 | Fixed 9L side stays and 5L ties replace folding clamps. Remove both ties before lifting off the EV3. Route leads away from the tool and its teeth. |
-| 37–41 | Collector, steps 104–120. Two red elbows and stacked bars replace the original rectangle. |
-| 42–47 | The original dispenser is shown only in the original PDF. The two 11L forks at steps 121–136 are a new alternative. |
-| 48–49 | Hook, steps 137–144. Fit a 3L finger pointing inwards. Both top half bushes go inside the arm on all three tools. |
+| 32–36 | One upright 5L beam on each side joins the rear white upright directly to the EV3 and ends 8.4 mm above the tyre. It replaces the folding clamps and the bent 9L beam, whose tip ends just above the tyre. The outer white L-beams sit one hole further back for this. Pull off both 5L beams before lifting off the EV3. Route leads away from the tool and its teeth. |
+| 37–41 | Collector, steps 99–115. Two red elbows and stacked bars replace the original rectangle. |
+| 42–47 | The original dispenser is shown only in the original PDF. The two 11L forks at steps 116–131 are a new alternative. |
+| 48–49 | Hook, steps 132–139. Fit a 3L finger pointing inwards. Both top half bushes go inside the arm on all three tools. |
 | 50 | Original author credit retained. |
 
-The new wiring steps 22–23, 58 and 97–102 have no equivalent cable diagram in the original. Steps 75–81 combine both sides from pages 27–30. Steps 82–84 show the touch side on page 30 and 85–87 show the colour side on page 28. Steps 89–92 show the USB side (original pages 35–36), then 93–96 show the speaker side (pages 33–34).
+The new wiring steps 22–23, 36, 59 and 92–97 have no equivalent cable diagram in the original. Steps 76–82 combine both sides from pages 27–30. Steps 83–85 show the touch side on page 30 and 86–88 show the colour side on page 28. Step 90 shows the USB side (original pages 35–36) and step 91 the speaker side (pages 33–34).
 
 ## Wiring and motion
 
-From behind the robot, the button is on the left. B and C drive the left and right wheels directly. Input 1 is the button, 4 is the downward colour sensor. The medium motor on A drives the tool. Use 25 cm leads on A and 4, 35 cm on B and C and 50 cm on 1. Lead colours in the drawings are trace colours. Tuck excess high behind the brick, with slack at the plugs.
+From behind the robot, the button is on the left. B and C drive the left and right wheels directly. Input 1 is the button, 4 is the downward colour sensor. The medium motor on A drives the tool. Use 25 cm leads on A and 1, 35 cm on B and C and 50 cm on 4. Lead colours in the drawings are trace colours. Lead 1 runs between the two large motors, behind the medium motor and over the three bushes, and comes up behind the brick. It goes in at step 36, before the sides are joined. The direct run to port 4 takes about 24 cm, too tight for a 25 cm lead, so the 50 cm lead makes one loop behind the brick. Keep some slack at every plug.
 
-Colours in the cable drawings label the individual runs and the badges name the EV3 port of each lead. Loose loops indicate where to hold spare length. Final runs use rigid 933c01 plugs seated in the socket frames. The latch faces down on the button, forward on the colour sensor and up on the three motors and on every EV3 port. The close-ups at 22, 23, 58 and 97–101 show each plug before and after seating. To unplug, press the latch and pull the plug.
+Colours in the cable drawings label the individual runs and the badges name the EV3 port of each lead. Loose loops indicate where to hold spare length. Final runs use rigid 933c01 plugs seated in the socket frames. The latch faces down on the button, forward on the colour sensor and up on the three motors and on every EV3 port. The close-ups at 22, 23, 59 and 92–96 show each plug before and after seating. To unplug, press the latch and pull the plug.
 
-The leads are drawn flat, 6.4 × 2.4 mm (16 × 6 LDU). This is the cable exit of the LDraw plug, not a measurement of a real lead. On a straight lead the two latches sit on [opposite faces along the same edge](https://philohome.com/nxtcables/nxtcable.htm). Each run in [flat_cable.py](../../../../flat_cable.py) shares the twist this needs evenly along its length. The nearest flat runs pass the model by 1.5 LDU on A, 1.7 on 4, 2.5 on B and C and 7.1 on 1. Including both plugs they measure 22.7 cm on A, 33.0 on B, 33.6 on C, 49.2 on 1 and 24.3 on 4, so the leads on 1 and 4 have less than 1 cm to spare. Real leads bend and sag differently. The cable checks sample the flexible runs, their insertion paths and the room to press each latch. Verify latch engagement, bend radius and slack by hand, especially at the colour sensor, the battery and the two large motors. The rear edge of each tyre clears its flat frame by 40 LDU (16 mm) through a full turn in the model. Check for rubbing with both wheels off the ground and power off.
+The leads are drawn flat, 6.4 × 2.4 mm (16 × 6 LDU). This is the cable exit of the LDraw plug, not a measurement of a real lead. On a straight lead the two latches sit on [opposite faces along the same edge](https://philohome.com/nxtcables/nxtcable.htm). Each run in [flat_cable.py](../../../../flat_cable.py) shares the twist this needs evenly along its length. The nearest flat runs pass the model by 1.4 LDU on A, 2.3 on 1, 2.6 on B and C and 4.1 on 4. Including both plugs they measure 19.3 cm on A, 25.7 on B, 27.5 on C, 21.3 on 1 and 47.8 on 4, so every lead has at least 2 cm to spare. The tightest drawn bends have a radius of 13 LDU (5 mm) on B and C and 14 LDU on A. Real leads bend and sag differently. The cable checks sample the flexible runs, their insertion paths and the room to press each latch. Verify latch engagement, bend radius and slack by hand, especially at the colour sensor, the battery and the two large motors. The rear edge of each tyre clears its flat frame by 40 LDU (16 mm) through a full turn in the model. Check for rubbing with both wheels off the ground and power off.
 
-At steps 24 and 36, rest the rear drive lugs on the table with the hubs beyond the edge so the pink lead hangs free. Have a helper support the front unit from below. It can swing on the first blue pin. The overhead views isolate the motor bodies and their connections just before engagement. Hold the short gear shaft in place until step 37.
+At steps 24–26 and 36–37 the colour side lies flat with its white L-beams down. It rests on the large motor and the colour sensor, and the medium motor unit, the rear axle and the second side are lowered onto it from above. Nothing has to be held in the air. The outer 16T gear keeps the short gear shaft in place from step 35 on.
 
 For hand counting, remove the complete tool with power off. Turn the drive backwards from the bare red sleeve only, leaving the teeth untouched. The ratio is 1 to 1 in both directions. Stop at resistance. The mounted arms cannot complete a full revolution.
 
-Set the long arm about 34° ahead of vertical by turning a sleeve with power off. Lower the arm by 15° to about 19° from vertical and return to 34°. Stop immediately if anything rubs or catches.
+Set the long arm about 34° ahead of vertical by turning a sleeve with power off. Seen from the button side, the arm then covers the top front corner of the dark grey block and leaves the bottom corner showing. In the model this holds from 29° to 39°. All three tools stay clear of the base when the 15° stroke starts at the lower end of that range. Lower the arm by 15° to about 19° from vertical and return to the mark. If anything rubs or catches, stop, press both arms fully into their sleeves and try again.
 
-Clockwise motion seen looking into the medium motor hub drives the lower transverse shaft through the bevels. The spur pair reverses the transverse rotation, lowering the tool. The program uses a short positive 15° stroke followed by equal negative travel. It has no automatic homing or load sensor. Verify how to stop the program on the chosen EV3 runtime before attempting a powered check. Stop for wrong motion or binding. Enter is sampled only at launch. The program does not poll Back. Outputs release when the program ends. Before another run, power off and restore the start angle. Verify direction, free travel and cable slack with real bricks before relying on the motion.
+Clockwise motion seen looking into the medium motor hub drives the lower transverse shaft through the bevels. The spur pair reverses the transverse rotation, lowering the tool. The program uses a short positive 15° stroke followed by equal negative travel. It has no automatic homing or load sensor. Verify how to stop the program on the chosen EV3 runtime before attempting a powered check. Stop for wrong motion or binding. Enter is sampled only at launch. The program does not poll Back. Outputs release when the program ends. Before another run, power off and return the arm to the start mark. Verify direction, free travel and cable slack with real bricks before relying on the motion.
 
 [The example](../../../../../examples/ev3lessons.py) checks the motor sizes, samples Enter once, then checks for three connected motor encoders before any movement. Check the hardware sizes against the [profile](../../../../../robots/cor3/profile.json) before running. An encoder reading alone cannot distinguish the intended sizes. It checks the bumper before rolling and again before dipping. Contact at the second check cancels the dip and the reverse drive. There is no continuous collision sensing. Only run on an open, level floor. Keep fingers away from the gears. To change the sockets use the same assignments in the profile and program.
 
@@ -51,18 +51,18 @@ Robot = robot_for("cor3", ports=wires.ports())
 
 | Version | Solid placements | Leads | Total |
 | --- | ---: | ---: | ---: |
-| Bare base | 185 | 5 | 190 |
-| With collector | 211 | 5 | 216 |
-| With forks | 205 | 5 | 210 |
-| With hook | 190 | 5 | 195 |
+| Bare base | 173 | 5 | 178 |
+| With collector | 199 | 5 | 204 |
+| With forks | 193 | 5 | 198 |
+| With hook | 178 | 5 | 183 |
 
 The leads are common to all four builds.
 
 | Lead length | 45544 stock | Used | Sockets | First shown |
 | --- | ---: | ---: | --- | --- |
-| 25 cm | 4 | 2 | A and 4 | 23 and 22 |
-| 35 cm | 2 | 2 | B and C | 58 |
-| 50 cm | 1 | 1 | 1 | 22 |
+| 25 cm | 4 | 2 | A and 1 | 23 and 22 |
+| 35 cm | 2 | 2 | B and C | 59 |
+| 50 cm | 1 | 1 | 4 | 22 |
 
 One 45544 covers any one row of the assembly table. Holding the sleeve, pull each arm straight out sideways. First slide both collector bars off the blue pins. Reuse the parts. To keep all three tools assembled at once, add six half bushes (32123) and two 2×4 bent beams (32140) in any colour.
 
@@ -70,7 +70,7 @@ One 45544 covers any one row of the assembly table. Holding the sleeve, pull eac
 
 The verified LDraw library is release 2026-11. The [preserved archive](../../../../../ldraw/used-parts.zip) has SHA-256 `c2c3f2aa7c0560c88dee0352a78010e8d2954fbc54d166ca879fdf64a1e32ffb`. The saved PNGs are [here](../../../../../studio/guides/lessons/cad-tracked/) with filenames beginning `cor3-`.
 
-The drawings used Python 3.12.13, NumPy 2.3.5, SciPy 1.17.0, Open3D CPU 0.20.0, Pillow 13.0.0, DejaVu Sans and Node 22.24.0. Software checks used ev3-libs 1.1.1. Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures). The LDraw files contain the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. Its `upsideDown` list names the steps drawn with the base rolled onto its top. Their pulls, arrows and cameras stay in upright coordinates. The original 63 step IDs remain and replacements have new IDs. Part IDs 23 and 30–33 were retired with the earlier sensor spacers. Additional sources each start from the bare base. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps.
+The drawings used Python 3.12.13, NumPy 2.3.5, SciPy 1.17.0, Open3D CPU 0.20.0, Pillow 13.0.0, DejaVu Sans and Node 22.24.0. Software checks used ev3-libs 1.1.1. Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures). The LDraw files contain the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. Its `upsideDown` list names the steps drawn with the base rolled onto its top, and `lying` those drawn with the colour side flat on the table. Their pulls, arrows and cameras stay in upright coordinates. A loose lead marked `threaded` already passes between pieces, so the fit check tests it as drawn and not along the pull. Replaced steps have new IDs. Part IDs 23 and 30–33 were retired with the earlier sensor spacers, and 163, 165, 167–170, 172, 174 and 176–179 with the earlier brick clamps. Additional sources each start from the bare base. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps.
 
 ```sh
 model=cad/classroom/geometry/models/cor3
@@ -98,4 +98,4 @@ The sloped recess above the left motor lets the medium lead pass below the recha
 
 The powered tool is carried on a single transverse axis. The red sleeves and their cross axles transmit torque to both arms. Build each arm on the table, including both spacers, before inserting its axle into a sleeve. The hook finger is free at its inner end.
 
-The two motor tabs, nested triangles and caster have stacked bores. The visibility report includes buried surfaces even after the outside entry hole is visible. Use the green entry mark and seated section together. Motion and clearance checks use nominal geometry. No physical build is recorded.
+The two motor lugs, nested triangles and caster have stacked bores. The visibility report includes buried surfaces even after the outside entry hole is visible. Use the green entry mark and seated section together. Motion and clearance checks use nominal geometry. No physical build is recorded.
