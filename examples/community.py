@@ -2,7 +2,7 @@
 
 from functools import wraps
 
-from models import Enterprise, robot_for
+from models import robot_for
 from outcomes import MOTION_LIMIT
 from robot import brick_lesson
 
@@ -28,15 +28,14 @@ def out_and_back(robot):
     robot.drive(rotations=0.5, speed=-20)
 
 
-enterprise = brick_lesson(out_and_back, robot=Enterprise)
+enterprise = rover_lesson("enterprise", out_and_back)
 discovery = rover_lesson("discovery", out_and_back)
 
 
-@brick_lesson(robot=Enterprise)
 def enterprise_range(robot):
     """Infrared proximity is relative. A low value indicates a nearby object."""
     for _ in range(8):
-        proximity = robot.proximity(4)
+        proximity = robot.proximity()
         robot.log(proximity)
         if proximity <= 25:
             robot.show("Object near", proximity)
@@ -58,6 +57,7 @@ def discovery_range(robot):
         robot.drive(0.2, speed=15)
 
 
+enterprise_range = rover_lesson("enterprise-range", enterprise_range)
 discovery_range = rover_lesson("discovery-range", discovery_range)
 
 
@@ -80,5 +80,5 @@ def follow_stripe(robot):
         robot.drive(0.15, speed=speed, turn=steering)
 
 
-enterprise_dual = brick_lesson(follow_stripe, robot=Enterprise.configure(left_color=1, right_color=3))
+enterprise_dual = rover_lesson("enterprise-dual", follow_stripe)
 discovery_dual = rover_lesson("discovery-dual", follow_stripe)

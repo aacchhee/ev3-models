@@ -272,99 +272,389 @@
  },
  "enterprise": {
   "ids": [
-   "1 52 54 55 56 57 58 59 80",
-   "48 50 51 53 89",
-   "81 92 93 94 95 96",
-   "23 26 27 29 76 77 78 79",
-   "37 38 39 40 98 99",
-   "24 25 28 100 101 102 103",
-   "41 42 97",
-   "82 83 91",
-   "7 8 9 61 67 68",
-   "43 44 84 85",
-   "45 46 47 86 87 88",
-   "49 90",
-   "2 3 62 63",
-   "4 5 6",
-   "64 65 66",
-   "19 22 30",
-   "69 73 74 75 116 120",
+   "59 1 52",
+   "57 80",
+   "54 55",
+   "58",
+   "56",
+   "50 51 53",
    "",
-   "10 14 104 105 106 107",
-   "31 32 33 34 35 36",
-   "117 118 119",
-   "110 111 112 113 114 115",
-   "12 13 15 16 17 18 20 21 109",
-   "70 71 72"
+   "48 89",
+   "81 92 96",
+   "93",
+   "94 95",
+   "77 79",
+   "78",
+   "76",
+   "26",
+   "27 29",
+   "",
+   "",
+   "23",
+   "",
+   "40 39 98",
+   "38",
+   "37 99",
+   "",
+   "101 100",
+   "103",
+   "102",
+   "24",
+   "25 28",
+   "",
+   "49 47",
+   "46",
+   "",
+   "90 88",
+   "87",
+   "",
+   "42 41 97",
+   "43",
+   "44",
+   "45",
+   "",
+   "83 82 91",
+   "84",
+   "85",
+   "86",
+   "",
+   "19 22 30",
+   "",
+   "8 7 9",
+   "",
+   "120 116 75",
+   "",
+   "67 61 68",
+   "",
+   "73 74 69",
+   "",
+   "2",
+   "3",
+   "4 6",
+   "",
+   "5",
+   "62",
+   "63",
+   "64 65",
+   "",
+   "66",
+   "",
+   "",
+   "",
+   "",
+   "113 112",
+   "110 114",
+   "",
+   "122 111 115",
+   "",
+   "",
+   "12 18 109",
+   "20",
+   "17 13",
+   "15",
+   "16 21",
+   "",
+   "",
+   "",
+   "106 10 104",
+   "105 14",
+   "107",
+   "",
+   "",
+   "33 31 36",
+   "32 35",
+   "34",
+   "",
+   "",
+   "118 119 117",
+   "",
+   "",
+   "72 71 70",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
   ],
-  "eyes": "y y b a c c c d a c rear rear front c b j a c c b a j m d",
   "details": {
-   "1": ["a", "54 55 56"],
+   "2": [
+    "lock-1",
+    "section"
+   ],
    "3": [
-    "b"
+    "lock-2",
+    "section"
    ],
    "4": [
-    "c",
-    "76 77 78 79",
-    "26 27 29 76 77 78 79",
-    "all"
+    "blue-1",
+    "orientation"
    ],
    "5": [
-    "c"
-   ],
-   "6": [
-    "c",
-    "100 101 102 103",
-    "24 25 28 100 101 102 103"
-   ],
-   "7": [
-    "b"
+    "blue-2",
+    "orientation"
    ],
    "8": [
-    "c"
+    "rear-blue",
+    "orientation"
    ],
-   "9": [
-    "a"
-   ],
-   "11": [
-    "b",
-    "43 44 84 85 45 46 47 86 87 88"
-   ],
-   "12": [
-    "b",
-    "48 50 89 49 90",
-    "48 50 89 49 90 41 42 97 43 44 45 46 47 82 83 91 84 85 86 87 88"
+   "14": [
+    "long-pin-left",
+    "section"
    ],
    "16": [
-    "a",
-    "19 22 30",
-    "19 22 30 7 8 9 61 67 68"
+    "brace-pins-left",
+    "orientation"
    ],
-   "18": [
-    "back",
-    "all"
+   "27": [
+    "long-pin-right",
+    "section"
    ],
-   "19": [
-    "d"
+   "29": [
+    "brace-pins-right",
+    "orientation"
    ],
-   "20": [
-    "c"
+   "31": [
+    "rear-link-right",
+    "section"
    ],
-   "21": [
-    "c"
+   "32": [
+    "link-right",
+    "section"
    ],
-   "22": [
-    "c"
+   "33": [
+    "rear-link-fit",
+    "reverse"
    ],
-   "23": [
-    "c"
+   "34": [
+    "rear-link-left",
+    "section"
    ],
-   "24": [
-    "c"
+   "35": [
+    "link-left",
+    "section"
+   ],
+   "36": [
+    "rear-links",
+    "reverse"
+   ],
+   "38": [
+    "rear-axles",
+    "section"
+   ],
+   "40": [
+    "rollers",
+    "orientation"
+   ],
+   "41": [
+    "rear-right",
+    "reverse",
+    "section"
+   ],
+   "43": [
+    "rear-axle-left",
+    "section"
+   ],
+   "45": [
+    "roller-left",
+    "orientation"
+   ],
+   "46": [
+    "rear-left",
+    "reverse",
+    "section"
+   ],
+   "49": [
+    "rail-right",
+    "orientation"
+   ],
+   "50": [
+    "rails",
+    "mount",
+    "reverse"
+   ],
+   "53": [
+    "rail-left",
+    "orientation"
+   ],
+   "54": [
+    "rail-fit-left",
+    "mount",
+    "reverse"
+   ],
+   "57": [
+    "drive-axles",
+    "section"
+   ],
+   "60": [
+    "wheel-right",
+    "orientation"
+   ],
+   "61": [
+    "cap-right",
+    "section"
+   ],
+   "62": [
+    "drive-axle-left",
+    "section"
+   ],
+   "65": [
+    "wheel-left",
+    "orientation"
+   ],
+   "66": [
+    "cap-left",
+    "section"
+   ],
+   "67": [
+    "drive-left",
+    "connectors"
+   ],
+   "68": [
+    "drive-right",
+    "connectors"
+   ],
+   "71": [
+    "gyro-mount",
+    "section"
+   ],
+   "72": [
+    "gyro-arms",
+    "reverse"
+   ],
+   "73": [
+    "gyro-plug",
+    "connectors"
+   ],
+   "74": [
+    "gyro-pins",
+    "mount",
+    "section"
+   ],
+   "75": [
+    "gyro",
+    "mount",
+    "alignment",
+    "section"
+   ],
+   "76": [
+    "gyro-cable",
+    "connectors"
+   ],
+   "77": [
+    "tool-mount",
+    "orientation"
+   ],
+   "79": [
+    "tool-pins-left",
+    "orientation"
+   ],
+   "81": [
+    "tool-pins",
+    "orientation"
+   ],
+   "82": [
+    "tool-plug",
+    "connectors"
+   ],
+   "83": [
+    "tool",
+    "reverse"
+   ],
+   "84": [
+    "tool-cable",
+    "connectors",
+    "reverse"
+   ],
+   "86": [
+    "touch-pins",
+    "orientation"
+   ],
+   "87": [
+    "touch-sensor",
+    "reverse"
+   ],
+   "89": [
+    "touch-cable",
+    "connectors"
+   ],
+   "91": [
+    "range-pins",
+    "orientation"
+   ],
+   "92": [
+    "range-sensor",
+    "reverse"
+   ],
+   "94": [
+    "range-cable",
+    "connectors"
+   ],
+   "95": [
+    "right-pins",
+    "orientation"
+   ],
+   "97": [
+    "colour-right-cable",
+    "connectors"
+   ],
+   "98": [
+    "left-pins",
+    "orientation"
+   ],
+   "100": [
+    "colour-left-cable",
+    "connectors"
+   ],
+   "101": [
+    "final",
+    "complete"
+   ],
+   "103": [
+    "unplug-brick",
+    "reverse"
+   ],
+   "106": [
+    "detach-post-right",
+    "reverse"
+   ],
+   "107": [
+    "detach-post-left",
+    "reverse"
+   ],
+   "108": [
+    "detach-ev3",
+    "reverse"
+   ],
+   "112": [
+    "refit-ev3",
+    "reverse"
+   ],
+   "113": [
+    "refit-post-left",
+    "reverse"
+   ],
+   "114": [
+    "refit-post-right",
+    "reverse"
+   ],
+   "117": [
+    "replug-brick",
+    "reverse"
    ]
-  },
-  "special": {
-   "4-3": "d"
   }
  },
  "views": {

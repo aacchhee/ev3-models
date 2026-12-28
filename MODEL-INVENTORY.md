@@ -30,7 +30,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Egg Decorator](robots/egg-decorator) | Red · incomplete steps | [LDraw](cad/mechanisms/geometry/models/egg-decorator/model.ldr) |
 | [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Red · incomplete steps | [LDraw](cad/mechanisms/geometry/models/el3ctric-guitar/model.ldr) |
 | [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
-| [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/model.ldr) |
+| [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
 | [EV3 Candy Machine](robots/ev3ram-candy-machine) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
 | [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
 | [EV3 Card Shuffler](robots/ev3ram-card-shuffler) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr) |

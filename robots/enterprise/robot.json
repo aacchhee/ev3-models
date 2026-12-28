@@ -6,5 +6,6 @@
     "enterprise-dual"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/enterprise/model.ldr"
+  "model": "cad/lessons/geometry/models/enterprise/assembly.ldr",
+  "plan": "cad/lessons/geometry/models/enterprise/plan.json"
 }

@@ -654,15 +654,10 @@ class East3rBunny(Robot):
         self.drive(degrees=20, speed=-15)
 
 
-def _community(kit, robot):
-    # A project convention. The two EV3Lessons assembly guides omit cable routing.
-    return Model(kit, robot.__name__, robot, robot.__name__.lower(),
-                 {"A": "medium", **BASE, "1": "touch", "2": "gyro",
-                  "3": "color", "4": robot.range_sensor}, "A1234")
-
-
 def _rover(name, robot, lesson, optional, *, dual_color=False, color_role="right_color"):
     port_one_role, port_one_type = ("left_color", "color") if dual_color else ("touch", "touch")
+    home = robot is Enterprise
+    distance = "infrared" if home else "ultrasonic"
     layout = {
         "tool_motor": ("A", "medium"),
         "left_motor": ("B", "large"),
@@ -670,29 +665,25 @@ def _rover(name, robot, lesson, optional, *, dual_color=False, color_role="right
         port_one_role: ("1", port_one_type),
         "gyro": ("2", "gyro"),
         color_role: ("3", "color"),
-        "ultrasonic": ("4", "ultrasonic"),
+        distance: ("4", distance),
     }
-    kit = "45544 + 95650" if dual_color else 45544
+    kit = 31313 if home else 45544
+    if dual_color:
+        kit = f"{kit} + 95650"
     return Model(kit, name, robot, lesson, dict(layout.values()), optional,
                  roles={role: socket for role, (socket, _) in layout.items()})
 
 
 MODULAR = {
-    "enterprise": _community(31313, Enterprise),
+    "enterprise": _rover("Enterprise", Enterprise, "enterprise", "A1234"),
     "discovery": _rover("Discovery", Discovery, "discovery", "A1234"),
 }
 
 
 def _configurations(model):
     """Keep the two sensor configurations distinct from the bare robot."""
-    if model.lesson == "discovery":
-        yield _rover("Discovery range", Discovery, "discovery-range", "A123")
-        yield _rover("Discovery dual", Discovery, "discovery-dual", "A24", dual_color=True)
-        return
-    yield Model(model.kit, model.name + " range", model.robot, model.lesson + "-range",
-                model.wiring, "A123")
-    yield Model(model.kit, model.name + " dual", model.robot, model.lesson + "-dual",
-                {**model.wiring, "1": "color"}, "A24")
+    yield _rover(model.name + " range", model.robot, model.lesson + "-range", "A123")
+    yield _rover(model.name + " dual", model.robot, model.lesson + "-dual", "A24", dual_color=True)
 
 
 # EV3 large motors do not fit the mounts of these NXT chassis, so the NXT motors stay.
