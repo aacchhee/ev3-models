@@ -111,6 +111,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     marked, unseen = source.get("MARKS"), source.get("UNSEEN", {})
     # A pin that sits in its part already in all pictures of the step gets one more small picture, pulled apart.
     # TURNS = {step: eye} sets the camera of that picture.
+    # COVER = eye sets the camera of the finished robot, where the usual side hides its cables.
     turns = source.get("TURNS", {})
     # SECTIONS = {step: [{"axis": n, "show": [n, ...], "eye": [x, y, z]}]} adds a small side section as the last
     # pictures of a step. It shows how far shaft #n goes in. See cutaway.py of the lesson models for the options.
@@ -336,12 +337,12 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                                   source.get("SWEEP")))
     if faults and not draft:
         raise ValueError("\n  ".join(["pictures", *faults]))
-    x,y,z = eye
+    x,y,z = source.get("COVER",eye)[:3]
     done = [*parts,*([prop,colour,pos,[1,0,0,0,1,0,0,0,1]] for prop,(_,colour,pos,_) in props.items())]
     if leads and joints:
         built = min([first for first,_ in extras], default=len(steps)+1)-1
-        done += [row for _,row,*_ in leads.picture(built, dict(enumerate(parts,1)), True)]
-    for label,view in (("reference",eye),("rear",[-x,y,-z]),("underside",[x,1.6,z])):
+        done += [row for _,row,*_ in leads.picture(built, dict(enumerate(parts,1)), seated=True)]
+    for label,view in (("reference",[x,y,z]),("rear",[-x,y,-z]),("underside",[x,1.6,z])):
         jobs.append([f"{robot}-{label}.png",view,done,0,1200 if site else 1080,1])
     if draft:
         jobs = [[str(draft / Path(name).name),*job] for name,*job in jobs

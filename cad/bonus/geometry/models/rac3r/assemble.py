@@ -9,6 +9,7 @@ from assembly import again, basis, detail, part, section
 STEPS = []
 MARKS = True  # A green ring or cross on every hole that takes a part.
 EYE = [.78, -.52, -1]
+COVER = [-.78, -.52, -1]  # The side with the motor cables.
 FOCUS, DETAILS, PARKED, PULL, ARROWS, ZOOM, CLOSE, CABLES, SECTIONS, POSE = {}, {}, {}, {}, {}, {}, {}, {}, {}, {}  # See bonus.py.
 SITE = dict(title='RAC3 TRUCK', designer='Laurens Valk', cables={'25 cm': 4}, ports={
     'A': ['medium motor, steering', 'mellomstor motor, styring', 'средний мотор, рулевое управление', 'mittlerer Motor, Lenkung'],
@@ -69,7 +70,7 @@ def look(eye, zoom=0):
     """A second picture of this step. Later pulls and arrows belong to it."""
     global label
     detail(DETAILS, STEPS, eye, first(FOCUS.get(len(STEPS), 1))-1)
-    label += 'a'
+    label = f"{len(STEPS):02}{'abc'[len(DETAILS[len(STEPS)])-1]}"
     if zoom:
         ZOOM[label] = zoom
 
@@ -228,10 +229,10 @@ with out(y=-60):
     pin(-60,-50,10,'yx',43093)
 
 stage(5, (
-    "The pin of the red elbow goes through the end hole of the short arm. Push the two long blue pins in from the side of the elbow, up to the collar.|"
-    "Pinnen i den røde vinkelen går gjennom endehullet i den korte armen. Skyv de to lange blå pinnene inn fra samme side som vinkelen, helt til kragen.|"
-    "Штифт красного уголка входит в крайнее отверстие короткого плеча. Два длинных синих штифта вставьте со стороны уголка, до буртика.|"
-    "Der Stift des roten Winkels steckt im Endloch des kurzen Arms. Schiebe die zwei langen blauen Stifte von der Seite des Winkels bis zum Bund ein."), over(.42,.3,-.89), alone=bracket)
+    "The pin of the red elbow goes through the end hole of the short arm. The black pin goes into the corner hole from the other side. Push the two long blue pins in from the side of the elbow, long end first, up to the collar.|"
+    "Pinnen i den røde vinkelen går gjennom endehullet i den korte armen. Den svarte pinnen går i hjørnehullet fra den andre siden. Skyv de to lange blå pinnene inn fra samme side som vinkelen, den lange enden først, helt til kragen.|"
+    "Штифт красного уголка входит в крайнее отверстие короткого плеча. Чёрный штифт входит в угловое отверстие с другой стороны. Два длинных синих штифта вставьте со стороны уголка длинным концом вперёд, до буртика.|"
+    "Der Stift des roten Winkels steckt im Endloch des kurzen Arms. Der schwarze Stift kommt von der anderen Seite in das Eckloch. Schiebe die zwei langen blauen Stifte von der Seite des Winkels bis zum Bund ein, das lange Ende voran."), over(.42,.3,-.89), alone=bracket)
 with out(70):
     p(32526,0,-40,20,-70,'Yx')
 with out(130):
@@ -252,10 +253,10 @@ for x,d in ((-60,-60),(-20,60)):
         pin(x,10,-90,'yx',43093)
 
 stage(5, (
-    "The two blue pins go into holes 4 and 6 of the 13L beam, counted from the end beside the red elbow.|"
-    "De to blå pinnene går i hull 4 og 6 i 13L-bjelken, regnet fra enden ved den røde vinkelen.|"
-    "Два синих штифта входят в отверстия 4 и 6 балки 13L, считая от конца у красного уголка.|"
-    "Die zwei blauen Stifte stecken in Loch 4 und 6 des 13L-Trägers, gezählt vom Ende beim roten Winkel."), over(.78,.7,-1), alone=bracket)
+    "Push the 13L beam onto the round ends of the two blue pins. They go into holes 4 and 6, counted from the end nearer to the rings in the picture.|"
+    "Skyv 13L-bjelken på de runde endene av de to blå pinnene. De går i hull 4 og 6, regnet fra enden nærmest ringene på bildet.|"
+    "Наденьте балку 13L на круглые концы двух синих штифтов. Они входят в отверстия 4 и 6, считая от конца, который на рисунке ближе к кольцам.|"
+    "Drücke den 13L-Träger auf die runden Enden der zwei blauen Stifte. Sie stecken in Loch 4 und 6, gezählt vom Ende, das im Bild näher an den Ringen liegt."), over(.78,.7,-1), alone=bracket)
 with out(y=-70):
     beam(13,0,0,-90,'Zy')
 
@@ -268,10 +269,10 @@ pull(since(bracket),-150)
 
 # ---- page 6
 stage(6, (
-    "Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until almost two studs stick out on top. When you turn the red connector, the axle must turn too.|"
-    "Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken. Skyv akselen opp til nesten to knotter stikker ut på toppen. Når du vrir på den røde hylsen, skal akselen gå rundt.|"
-    "Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой. Проденьте ось снизу, чтобы сверху вышло почти два модуля. При повороте красного соединителя ось тоже должна вращаться.|"
-    "Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter. Schiebe die Achse von unten ein, bis oben fast zwei Noppen herausstehen. Wenn du den roten Verbinder drehst, muss sich die Achse mitdrehen."), over(.78,.6,-1))
+    "Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until it sticks out 2 cm above the gear (small picture). When you turn the red connector, the axle must turn too.|"
+    "Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken. Skyv akselen opp til den stikker 2 cm ut over tannhjulet (lite bilde). Når du vrir på den røde hylsen, skal akselen gå rundt.|"
+    "Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой. Проденьте ось снизу, чтобы она вышла над шестернёй на 2 см (малый рисунок). При повороте красного соединителя ось тоже должна вращаться.|"
+    "Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter. Schiebe die Achse von unten ein, bis sie 2 cm über das Zahnrad hinausragt (kleines Bild). Wenn du den roten Verbinder drehst, muss sich die Achse mitdrehen."), over(.78,.6,-1))
 p('32198a',19,40,17,-90,'xZ')
 p('32123b',14,40,-15,-90,'xz')
 with out(y=-120):
@@ -366,10 +367,10 @@ for s in sides:
             pin(80*s,-20,z,'xy' if s>0 else 'Xy',6558)
 
 stage(9, (
-    "The red motor hub is at the end with the T beams. The two pins go through holes 2 and 4 of the bent beam, counted from the end of its long arm.|"
-    "Det røde motornavet er i enden med T-bjelkene. De to pinnene går gjennom hull 2 og 4 i den bøyde bjelken, regnet fra enden av den lange armen.|"
-    "Красная ступица мотора находится у T-образных балок. Два штифта проходят через отверстия 2 и 4 гнутой балки, считая от конца длинного плеча.|"
-    "Die rote Motornabe liegt am Ende mit den T-Trägern. Die zwei Stifte gehen durch Loch 2 und 4 des gebogenen Trägers, gezählt vom Ende des langen Arms."), [.8,-.7,1], alone=rear)
+    "Press the second T beam onto the three pins on top. The red motor hub is at the end with the T beams. The two blue pins go through the motor and into holes 2 and 4 of the bent beam, counted from the end of its long arm.|"
+    "Trykk den andre T-bjelken på de tre pinnene på toppen. Det røde motornavet er i enden med T-bjelkene. De to blå pinnene går gjennom motoren og inn i hull 2 og 4 i den bøyde bjelken, regnet fra enden av den lange armen.|"
+    "Наденьте вторую Т-образную балку на три штифта сверху. Красная ступица мотора находится у Т-образных балок. Два синих штифта проходят сквозь мотор в отверстия 2 и 4 гнутой балки, считая от конца длинного плеча.|"
+    "Drücke den zweiten T-Träger auf die drei Stifte oben. Die rote Motornabe liegt am Ende mit den T-Trägern. Die zwei blauen Stifte gehen durch den Motor in Loch 2 und 4 des gebogenen Trägers, gezählt vom Ende des langen Arms."), [.8,-.7,1], alone=rear)
 with out(y=-60):
     p(60484,0,0,-40,350,'xY')
 with out(80):
@@ -387,10 +388,10 @@ pull(since(rear),100)
 
 # ---- page 10
 stage(10, (
-    "The second motor goes on two black and two blue pins at the same time. Fit the bent beam as in step 21.|"
-    "Den andre motoren går inn på to svarte og to blå pinner samtidig. Sett på den bøyde bjelken som i trinn 21.|"
-    "Второй мотор наденьте сразу на два чёрных и два синих штифта. Гнутую балку закрепите как в шаге 21.|"
-    "Der zweite Motor kommt gleichzeitig auf zwei schwarze und zwei blaue Stifte. Befestige den gebogenen Träger wie in Schritt 21."), over(.33,.82,-.47))
+    "The second motor goes on two black and two blue pins at the same time. The blue pins come out on the other side. Press the bent beam onto them as in step 21.|"
+    "Den andre motoren går inn på to svarte og to blå pinner samtidig. De blå pinnene kommer ut på den andre siden. Trykk den bøyde bjelken på dem som i trinn 21.|"
+    "Второй мотор наденьте сразу на два чёрных и два синих штифта. Синие штифты выходят с другой стороны. Наденьте на них гнутую балку, как в шаге 21.|"
+    "Der zweite Motor kommt gleichzeitig auf zwei schwarze und zwei blaue Stifte. Die blauen Stifte kommen auf der anderen Seite heraus. Drücke den gebogenen Träger darauf wie in Schritt 21."), over(.33,.82,-.47))
 with out(-80):
     p(95658,15,-80,40,330)
     drives.append(count())
@@ -505,10 +506,10 @@ for s in sides:
 
 # ---- page 13
 stage(13, (
-    "Turn the truck upside down again, with the rear towards you, and turn the axle over too. The blue pin and the grey axle go into hole 6 of the 15L beam, counted from each end.|"
-    "Snu bilen opp ned igjen, med baksiden mot deg, og snu forakselen også. Den blå pinnen og den grå akselen går i hull 6 i 15L-bjelken, regnet fra hver sin ende.|"
-    "Снова переверните машину вверх дном, задней частью к себе, и переверните переднюю ось. Синий штифт и серая ось входят в отверстие 6 балки 15L, считая каждый от своего конца.|"
-    "Drehe den Truck wieder auf den Kopf, das Heck zu dir, und drehe auch die Vorderachse um. Der blaue Stift und die graue Achse gehen in Loch 6 des 15L-Trägers, jeweils vom nächsten Ende gezählt."), over(.8,.7,1))
+    "Turn the truck upside down again, with the rear towards you, and turn the axle over too. The blue pin and the grey axle go into hole 6 of the 15L beam, counted from each end. The lower pins of the wheel holders go into the grey blocks and can turn there.|"
+    "Snu bilen opp ned igjen, med baksiden mot deg, og snu forakselen også. Den blå pinnen og den grå akselen går i hull 6 i 15L-bjelken, regnet fra hver sin ende. De nedre pinnene på hjulholderne går i de grå blokkene og kan dreie der.|"
+    "Снова переверните машину вверх дном, задней частью к себе, и переверните переднюю ось. Синий штифт и серая ось входят в отверстие 6 балки 15L, считая каждый от своего конца. Нижние штифты держателей колёс входят в серые блоки и вращаются в них.|"
+    "Drehe den Truck wieder auf den Kopf, das Heck zu dir, und drehe auch die Vorderachse um. Der blaue Stift und die graue Achse gehen in Loch 6 des 15L-Trägers, jeweils vom nächsten Ende gezählt. Die unteren Stifte der Radhalter stecken in den grauen Blöcken und drehen sich dort."), over(.8,.7,1))
 pull(since(axle),y=100)
 
 stage(13, (
@@ -573,18 +574,18 @@ sill(-1,14,[(
     "De blå pinnene går gjennom hull 3 og 4 i 7L-bjelken, regnet fra den tykke enden av panelet. Den svarte pinnen går i hull 1.|"
     "Синие штифты проходят через отверстия 3 и 4 балки 7L, считая от толстого конца панели. Чёрный штифт входит в отверстие 1.|"
     "Die blauen Stifte gehen durch Loch 3 und 4 des 7L-Trägers, gezählt vom dicken Ende der Verkleidung. Der schwarze Stift steckt in Loch 1."),(
-    "Push the short blue pin into the long red block with its axle end. Its round end points to the inside.|"
-    "Skyv den korte blå pinnen inn i den lange røde blokken med akselenden. Den runde enden peker innover.|"
-    "Вставьте короткий синий штифт в длинный красный блок осевым концом. Круглый конец смотрит внутрь.|"
-    "Stecke den kurzen blauen Stift mit dem Achsende in den langen roten Block. Das runde Ende zeigt nach innen."),(
+    "Push the short blue pin into the long red block with its axle end. Its round end points to the inside. Press the long red block onto the two blue pins and the short red block onto the black pin.|"
+    "Skyv den korte blå pinnen inn i den lange røde blokken med akselenden. Den runde enden peker innover. Trykk den lange røde blokken på de to blå pinnene og den korte røde på den svarte pinnen.|"
+    "Вставьте короткий синий штифт в длинный красный блок осевым концом. Круглый конец смотрит внутрь. Наденьте длинный красный блок на два синих штифта, а короткий на чёрный штифт.|"
+    "Stecke den kurzen blauen Stift mit dem Achsende in den langen roten Block. Das runde Ende zeigt nach innen. Drücke den langen roten Block auf die zwei blauen Stifte und den kurzen auf den schwarzen Stift."),(
     "Hole 1 of the 15L beam goes on the short blue pin. Push the long blue pin into hole 3 with the long end first, and the black pin into hole 5.|"
     "Hull 1 i 15L-bjelken går på den korte blå pinnen. Skyv den lange blå pinnen inn i hull 3 med den lange enden først, og den svarte pinnen inn i hull 5.|"
     "Отверстие 1 балки 15L наденьте на короткий синий штифт. В отверстие 3 вставьте длинный синий штифт длинным концом, в отверстие 5 чёрный штифт.|"
     "Loch 1 des 15L-Trägers kommt auf den kurzen blauen Stift. Stecke den langen blauen Stift mit dem langen Ende zuerst in Loch 3 und den schwarzen Stift in Loch 5."),(
-    "The axle goes through hole 4 and sticks out one stud on the inside. The red tooth points to the thin end of the panel.|"
-    "Akselen går gjennom hull 4 og stikker én knott ut på innsiden. Den røde tannen peker mot den tynne enden av panelet.|"
-    "Ось проходит через отверстие 4 и выступает изнутри на один модуль. Красный зуб направлен к тонкому концу панели.|"
-    "Die Achse geht durch Loch 4 und steht innen eine Noppe heraus. Der rote Zahn zeigt zum dünnen Ende der Verkleidung."),(
+    "Press the short red block onto the blue pin at hole 3, cross hole up. The axle goes through hole 4 and sticks out one stud on the inside. The red tooth points to the thin end of the panel.|"
+    "Trykk den korte røde blokken på den blå pinnen ved hull 3 med krysshullet opp. Akselen går gjennom hull 4 og stikker én knott ut på innsiden. Den røde tannen peker mot den tynne enden av panelet.|"
+    "Наденьте короткий красный блок на синий штифт у отверстия 3 крестовым отверстием вверх. Ось проходит через отверстие 4 и выступает изнутри на один модуль. Красный зуб направлен к тонкому концу панели.|"
+    "Drücke den kurzen roten Block auf den blauen Stift bei Loch 3, das Kreuzloch nach oben. Die Achse geht durch Loch 4 und steht innen eine Noppe heraus. Der rote Zahn zeigt zum dünnen Ende der Verkleidung."),(
     "Press the blue pin, the axle and the black pin into the outer mount of the motor. Then push the red pin forward into the end hole of the 13L beam until its bush touches the panel.|"
     "Trykk den blå pinnen, akselen og den svarte pinnen inn i det ytre festet på motoren. Skyv så den røde pinnen fremover inn i endehullet på 13L-bjelken til kragen ligger inntil panelet.|"
     "Вдавите синий штифт, ось и чёрный штифт в наружную проушину мотора. Затем вдвиньте красный штифт вперёд в крайнее отверстие балки 13L, пока его втулка не упрётся в панель.|"
@@ -598,18 +599,18 @@ sill(1,16,[(
     "Også her går de blå pinnene gjennom hull 3 og 4 og den svarte i hull 1, regnet fra den tykke enden.|"
     "Здесь тоже синие штифты проходят через отверстия 3 и 4, чёрный входит в отверстие 1, считая от толстого конца.|"
     "Auch hier gehen die blauen Stifte durch Loch 3 und 4 und der schwarze in Loch 1, gezählt vom dicken Ende."),(
-    "The round end of the short blue pin points to the inside.|"
-    "Den runde enden av den korte blå pinnen peker innover.|"
-    "Круглый конец короткого синего штифта смотрит внутрь.|"
-    "Das runde Ende des kurzen blauen Stifts zeigt nach innen."),(
+    "The round end of the short blue pin points to the inside. Press both red blocks on as in step 38.|"
+    "Den runde enden av den korte blå pinnen peker innover. Trykk på begge de røde blokkene som i trinn 38.|"
+    "Круглый конец короткого синего штифта смотрит внутрь. Наденьте оба красных блока, как в шаге 38.|"
+    "Das runde Ende des kurzen blauen Stifts zeigt nach innen. Drücke beide roten Blöcke auf wie in Schritt 38."),(
     "The short blue pin goes into hole 1, the long blue pin into hole 3 with the long end first, and the black pin into hole 5.|"
     "Den korte blå pinnen går i hull 1, den lange blå i hull 3 med den lange enden først, og den svarte i hull 5.|"
     "Короткий синий штифт входит в отверстие 1, длинный синий в отверстие 3 длинным концом, чёрный в отверстие 5.|"
     "Der kurze blaue Stift steckt in Loch 1, der lange blaue mit dem langen Ende zuerst in Loch 3, der schwarze in Loch 5."),(
-    "The axle goes through hole 4 and sticks out one stud on the inside. Compare both side parts. They must be mirror images.|"
-    "Akselen går gjennom hull 4 og stikker én knott ut på innsiden. Sammenlign de to sidedelene. De skal være speilbilder.|"
-    "Ось проходит через отверстие 4 и выступает изнутри на один модуль. Сравните обе боковые части. Они должны быть зеркальными.|"
-    "Die Achse geht durch Loch 4 und steht innen eine Noppe heraus. Vergleiche beide Seitenteile. Sie müssen spiegelbildlich sein."),(
+    "Press on the short red block and push the axle in as in step 40. The axle sticks out one stud on the inside. Compare both side parts. They must be mirror images.|"
+    "Trykk på den korte røde blokken og skyv inn akselen som i trinn 40. Akselen stikker én knott ut på innsiden. Sammenlign de to sidedelene. De skal være speilbilder.|"
+    "Наденьте короткий красный блок и вставьте ось, как в шаге 40. Ось выступает изнутри на один модуль. Сравните обе боковые части. Они должны быть зеркальными.|"
+    "Drücke den kurzen roten Block auf und schiebe die Achse ein wie in Schritt 40. Die Achse steht innen eine Noppe heraus. Vergleiche beide Seitenteile. Sie müssen spiegelbildlich sein."),(
     "Turn the truck by a quarter turn. Fit this side as in step 41, and push its red pin forward too.|"
     "Vri bilen en kvart omdreining. Fest denne siden som i trinn 41, og skyv den røde pinnen fremover her også.|"
     "Поверните машину на четверть оборота. Закрепите эту сторону как в шаге 41 и тоже вдвиньте красный штифт вперёд.|"
@@ -724,17 +725,16 @@ pull(since(bumper),z=-100)
 
 # ---- page 20
 stage(20, (
-    "Plug a 25 cm cable into the sensor first. Lead it over the front of the grey frame, down inside, under the black 9L beam and out between the motors.|"
-    "Koble først en 25 cm kabel til sensoren. Før den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene.|"
-    "Сначала подключите к датчику кабель 25 см. Проведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами.|"
-    "Stecke zuerst ein 25-cm-Kabel in den Sensor. Führe es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus."), EYE)
+    "Plug a 25 cm cable into the sensor until it clicks. Lead it over the front of the grey frame, down inside, under the black 9L beam and out between the motors. Press the two rear holes of the sensor onto the grey double pin and the black pin at the front.|"
+    "Sett en 25 cm-kabel i sensoren til den klikker. Før den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene. Trykk de to hullene bak på sensoren på den grå pinnen og den svarte pinnen foran.|"
+    "Подключите к датчику кабель 25 см до щелчка. Проведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами. Наденьте датчик двумя задними отверстиями на серый и чёрный штифты спереди.|"
+    "Stecke ein 25-cm-Kabel in den Sensor, bis es klickt. Führe es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus. Drücke die zwei hinteren Löcher des Sensors auf den grauen und den schwarzen Stift vorn."), EYE)
 CABLES[len(STEPS)] = {'25 cm': 1}
 with out(z=-140):
     p(95654,15,0,-80,-90,'XY')
     sensor = count()
 look([.7,-1.1,.5], zoom=110)
 pull([count()])
-arrow((0,-36,-61),(0,-60,-30),(0,-86,8),(0,-66,38),(0,-40,72),(0,-40,115),(0,-66,160),(0,-100,215))
 
 # ---- page 21
 frame = stage(21, (
@@ -789,10 +789,10 @@ for s in sides:
         p('32123b',14,80*s,-123,-86,'xz')
 
 stage(22, (
-    "The round holes of the red blocks point to the rear. The short black beams point outwards.|"
-    "De runde hullene i de røde blokkene peker bakover. De korte svarte bjelkene peker utover.|"
-    "Круглые отверстия красных блоков смотрят назад. Короткие чёрные балки смотрят наружу.|"
-    "Die runden Löcher der roten Blöcke zeigen nach hinten. Die kurzen schwarzen Träger zeigen nach außen."), [.6,-.3,-1], alone=cab)
+    "Push a red block and a short black beam onto each axle. The end of the red block with the round hole points to the rear. The short black beams point outwards.|"
+    "Skyv en rød blokk og en kort svart bjelke på hver aksel. Enden med det runde hullet på den røde blokken peker bakover. De korte svarte bjelkene peker utover.|"
+    "Наденьте на каждую ось красный блок и короткую чёрную балку. Конец красного блока с круглым отверстием смотрит назад. Короткие чёрные балки смотрят наружу.|"
+    "Schiebe auf jede Achse einen roten Block und einen kurzen schwarzen Träger. Das Ende des roten Blocks mit dem runden Loch zeigt nach hinten. Die kurzen schwarzen Träger zeigen nach außen."), [.67,-.57,-.47], alone=cab)
 for s in sides:
     with out(*dash(65)):
         p(6536,4,80*s,-108,-86,'yz')
@@ -831,7 +831,7 @@ stage(22, (
     "The axle goes up through hole 3 of the 9L beam, counted from the right in the picture. The wheel with the rubber ring sits level with the end of the axle. Both must turn freely.|"
     "Akselen går opp gjennom hull 3 i 9L-bjelken, regnet fra høyre på bildet. Hjulet med gummiring sitter jevnt med enden av akselen. Begge deler skal gå lett rundt.|"
     "Ось проходит снизу через отверстие 3 балки 9L, считая справа на рисунке. Шкив с резиновым кольцом стоит вровень с концом оси. Всё должно свободно вращаться.|"
-    "Die Achse geht von unten durch Loch 3 des 9L-Trägers, im Bild von rechts gezählt. Das Rad mit dem Gummiring sitzt bündig mit dem Achsende. Beides muss sich frei drehen."), [.6,-.3,-1], alone=cab)
+    "Die Achse geht von unten durch Loch 3 des 9L-Trägers, im Bild von rechts gezählt. Das Rad mit dem Gummiring sitzt bündig mit dem Achsende. Beides muss sich frei drehen."), [.67,-.57,-.47], alone=cab)
 pull(since(pulleys),*dash(90))
 with out(*dash(-60)):
     p('4185a',71,40,-163,-86,'xz')
@@ -949,10 +949,10 @@ for s in sides:
 
 # ---- page 25
 for s,text in ((1,(
-    "Turn the front towards you again. The grey double pin goes into the two rear holes of the mudguard. Then push it into the bend of the arch, one pin into the round hole and one into the long slot.|"
-    "Snu fronten mot deg igjen. Den grå dobbeltpinnen går i de to bakerste hullene på skjermen. Skyv den så inn i knekken på buen, én pinne i det runde hullet og én i det lange sporet.|"
-    "Снова разверните машину передней частью к себе. Серый двойной штифт входит в два задних отверстия крыла. Затем вставьте его в изгиб арки: один штифт в круглое отверстие, другой в длинную прорезь.|"
-    "Drehe die Front wieder zu dir. Der graue Doppelstift steckt in den zwei hinteren Löchern des Kotflügels. Stecke ihn dann in den Knick des Bogens, einen Stift in das runde Loch und einen in den langen Schlitz.")),(-1,(
+    "Turn the front towards you again. The grey double pin goes into the two rear holes inside the mudguard (small picture). Then push it into the bend of the arch, one pin into the round hole and one into the long slot.|"
+    "Snu fronten mot deg igjen. Den grå dobbeltpinnen går i de to bakerste hullene på innsiden av skjermen (lite bilde). Skyv den så inn i knekken på buen, én pinne i det runde hullet og én i det lange sporet.|"
+    "Снова разверните машину передней частью к себе. Серый двойной штифт входит в два задних отверстия внутри крыла (малый рисунок). Затем вставьте его в изгиб арки: один штифт в круглое отверстие, другой в длинную прорезь.|"
+    "Drehe die Front wieder zu dir. Der graue Doppelstift steckt in den zwei hinteren Löchern innen im Kotflügel (kleines Bild). Stecke ihn dann in den Knick des Bogens, einen Stift in das runde Loch und einen in den langen Schlitz.")),(-1,(
     "Fit the other mudguard in the same way. Both slope down to the front. When you steer to both sides, the wheels must not touch them.|"
     "Fest den andre skjermen på samme måte. Begge skrår ned fremover. Når du svinger til begge sider, skal hjulene ikke ta borti dem.|"
     "Так же закрепите второе крыло. Оба наклонены вниз к передней части. При повороте в обе стороны колёса не должны их задевать.|"
@@ -965,6 +965,9 @@ for s,text in ((1,(
         p(32138,71,s*100,-60,-80,'xz')
     with out(130*s):
         p(61070 if s>0 else 61071,15,s*120,-60,-90,'Xy')
+    # The two holes are on the inside of the mudguard.
+    DETAILS[len(STEPS)] = [([-.75*s,.1,-.66], range(count()-2, count()-2), count()-2, count())]
+    PULL[f'{len(STEPS):02}a'] = [([count()], (70*s,0,0))]
     HINGE = None
 
 # ---- page 26
@@ -1031,10 +1034,10 @@ pull(since(hinges),y=-80)
 
 # ---- page 27
 stage(27, (
-    "Push each tan axle from outside through the panel, the red block and the grey connector, up to its head. The grey balls point outwards.|"
-    "Skyv hver lysebrune aksel fra utsiden gjennom panelet, den røde blokken og den grå koblingen, helt til hodet. De grå kulene peker utover.|"
-    "Проденьте каждую бежевую ось снаружи через панель, красный блок и серый соединитель до упора. Серые шары смотрят наружу.|"
-    "Schiebe jede beige Achse von außen durch Verkleidung, roten Block und grauen Verbinder bis zum Kopf. Die grauen Kugeln zeigen nach außen."), lying(-.7,.8,-.8), alone=roof)
+    "Set a red block upright between each panel and its grey connector. Push the tan axle from outside through the panel, the lower hole of the block and the connector, up to its head. Push the grey ball from outside into the upper hole.|"
+    "Sett en rød blokk på høykant mellom hvert panel og den grå koblingen. Skyv den lysebrune akselen fra utsiden gjennom panelet, det nederste hullet i blokken og koblingen, helt til hodet. Skyv den grå kulen utenfra inn i det øverste hullet.|"
+    "Поставьте красный блок вертикально между каждой панелью и серым соединителем. Проденьте бежевую ось снаружи через панель, нижнее отверстие блока и соединитель до упора. Серый шар вставьте снаружи в верхнее отверстие.|"
+    "Stelle einen roten Block aufrecht zwischen jede Verkleidung und ihren grauen Verbinder. Schiebe die beige Achse von außen durch die Verkleidung, das untere Loch des Blocks und den Verbinder bis zum Kopf. Stecke die graue Kugel von außen in das obere Loch."), lying(-.7,.8,-.8), alone=roof)
 for s in sides:
     # The tan pivot passes through the white side panel, red carrier and grey bush.
     p(32184,4,s*80,-240,-50,'xz')
@@ -1119,32 +1122,30 @@ stage(30, (
     "Разверните машину задней частью к себе. Подключите кабель датчика к порту 4. Это самый нижний порт слева.|"
     "Drehe das Heck zu dir. Stecke das Sensorkabel in Anschluss 4. Das ist der unterste Anschluss links."), [.9,-.6,1])
 pull([sensor, brick])
-arrow((0,-66,160),(20,-100,205),(110,-112,225),(200,-118,180),(205,-124,110),(141,-124,90))
 
 stage(31, (
-    "Look at the truck from behind. The sockets of the two large motors face the front. Lead the cable of the left motor past the screen to port B, and the cable of the right motor to port C.|"
-    "Se på bilen bakfra. Kontaktene på de to store motorene vender fremover. Før kabelen fra venstre motor forbi skjermen til port B, og kabelen fra høyre motor til port C.|"
-    "Смотрите на машину сзади. Разъёмы двух больших моторов смотрят вперёд. Кабель левого мотора проведите мимо экрана к порту B, кабель правого мотора к порту C.|"
-    "Schau von hinten auf den Truck. Die Buchsen der zwei großen Motoren zeigen nach vorn. Führe das Kabel des linken Motors am Display vorbei zu Anschluss B und das Kabel des rechten Motors zu Anschluss C."), [-.8,-.6,1])
+    "Look at the truck from behind. Plug a 25 cm cable into each large motor from the front (small picture from below). Lead the cable of the left motor under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C.|"
+    "Se på bilen bakfra. Sett en 25 cm-kabel i hver av de store motorene forfra (lite bilde nedenfra). Før kabelen fra venstre motor under EV3-klossen til port B på høyre side. Før kabelen fra høyre motor opp ved siden av til port C.|"
+    "Смотрите на машину сзади. Подключите к каждому большому мотору спереди кабель 25 см (малый рисунок снизу). Кабель левого мотора проведите под блоком EV3 направо к порту B. Кабель правого мотора проведите рядом вверх к порту C.|"
+    "Schau von hinten auf den Truck. Stecke in jeden großen Motor von vorn ein 25-cm-Kabel (kleines Bild von unten). Führe das Kabel des linken Motors unter dem EV3-Stein nach rechts zu Anschluss B. Führe das Kabel des rechten Motors daneben nach oben zu Anschluss C."), [-.8,-.6,1])
 CABLES[len(STEPS)] = {'25 cm': 2}
 pull([*drives, brick])
-arrow((80,-20,89),(100,-30,60),(180,-60,60),(210,-90,130),(150,-150,215),(0,-220,225),(-150,-240,195),(-205,-222,130),(-141,-209,92))
-arrow((-80,-20,89),(-100,-30,60),(-170,-60,60),(-215,-90,110),(-215,-160,110),(-195,-178,95),(-141,-181,92))
+look([0,.79,-.61])
 
 stage(32, (
-    "Plug the last cable into the medium motor and lead it up through the rear grey frame to port A. When you steer to both sides, no cable may touch a wheel or the steering. For remote control you also need the IR beacon.|"
-    "Koble den siste kabelen til den mellomstore motoren, og før den opp gjennom den bakre grå rammen til port A. Når du svinger til begge sider, skal ingen kabel ta borti hjul eller styring. For å fjernstyre bilen trenger du også IR-senderen.|"
-    "Подключите последний кабель к среднему мотору и проведите его вверх через заднюю серую раму к порту A. При повороте в обе стороны кабели не должны задевать колёса и рулевое управление. Для дистанционного управления нужен ещё ИК-маяк.|"
-    "Stecke das letzte Kabel in den mittleren Motor und führe es durch den hinteren grauen Rahmen nach oben zu Anschluss A. Wenn du nach beiden Seiten lenkst, darf kein Kabel Räder oder Lenkung berühren. Zum Fernsteuern brauchst du noch die IR-Fernsteuerung."), [-.8,-.6,1])
+    "Plug a 25 cm cable into the medium motor and lead it up through the rear grey frame to port A. When you steer to both sides, no cable may touch a wheel or the steering. For remote control you also need the IR beacon.|"
+    "Sett en 25 cm-kabel i den mellomstore motoren, og før den opp gjennom den bakre grå rammen til port A. Når du svinger til begge sider, skal ingen kabel ta borti hjul eller styring. For å fjernstyre bilen trenger du også IR-senderen.|"
+    "Подключите кабель 25 см к среднему мотору и проведите его вверх через заднюю серую раму к порту A. При повороте в обе стороны кабели не должны задевать колёса и рулевое управление. Для дистанционного управления нужен ещё ИК-маяк.|"
+    "Stecke ein 25-cm-Kabel in den mittleren Motor und führe es durch den hinteren grauen Rahmen nach oben zu Anschluss A. Wenn du nach beiden Seiten lenkst, darf kein Kabel Räder oder Lenkung berühren. Zum Fernsteuern brauchst du noch die IR-Fernsteuerung."), [-.8,-.6,1])
 CABLES[len(STEPS)] = {'25 cm': 1}
 pull([1, brick])
-arrow((0,-5,183),(0,4,225),(0,-20,262),(-20,-70,265),(-90,-140,240),(-190,-215,190),(-200,-236,120),(-141,-236,90))
+look([.1,-.81,.57], 40)
 
 # Change the batteries: our own steps, with the fewest parts to take off. The EV3 comes up out of the grey frame with
 # the roof on. On the model it is free once the two links are off the grey balls. Then the roof comes off the lid.
-FINISHED, LAST = len(STEPS), len(STEPS)+6
+FINISHED, LAST = len(STEPS), len(STEPS)+7
 EXTRA = [(FINISHED+1, ['Change the batteries', 'Bytt batterier', 'Замена батареек', 'Batterien wechseln'])]
-OFF, GONE = {FINISHED+3, FINISHED+4}, []
+OFF, GONE = {FINISHED+1, FINISHED+2, FINISHED+3, FINISHED+4}, []
 ROOF, BLOCK = range(first(roof), brick), [brick, *range(first(feet), first(feet+2))]
 top, links = [*ROOF, *BLOCK], [count()-1, count()]
 GONE.append((FINISHED+4, FINISHED+5, [n for n in range(1, count()+1) if n not in top]))
@@ -1154,11 +1155,8 @@ stage(32, (
     "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished truck. Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture).|"
     "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige bilen. Slå av EV3. Trekk ut kabel A, B og C til høyre og kabel 4 til venstre (lite bilde).|"
     "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовой машине. Выключите EV3. Отсоедините справа кабели A, B и C, а слева кабель 4 (малый рисунок).|"
-    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Truck geladen. Schalte den EV3 aus. Ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild)."), [-.8,-.6,1])
-for y in (-236,-209,-181):
-    arrow((-141,y,92),(-205,y,92))
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Truck geladen. Schalte den EV3 aus. Ziehe rechts die Kabel A, B und C und links das Kabel 4 ab (kleines Bild)."), [-.41,-.57,.71])
 look([.9,-.6,1])
-arrow((141,-124,92),(205,-124,92))
 
 stage(32, (
     "Turn the front towards you. Pull the upper end of each link outwards off the grey ball. The links stay on the black balls.|"
@@ -1191,11 +1189,22 @@ stage(32, (
 pull(BLOCK)
 
 stage(32, (
-    f"Put everything back in reverse order. Press on the roof as in step {feet-1}. Press the EV3 into the frame, no cable may be pinched. Snap on the links. Plug in the cables as in steps {FINISHED-2} to {FINISHED}.|"
-    f"Sett alt på plass igjen i omvendt rekkefølge. Trykk på taket som i trinn {feet-1}. Trykk EV3 inn i rammen, ingen kabel må komme i klem. Knepp på stagene. Sett i kablene som i trinn {FINISHED-2} til {FINISHED}.|"
-    f"Соберите всё в обратном порядке. Прижмите крышу, как в шаге {feet-1}. Вдавите EV3 в раму, не защемите кабели. Защёлкните тяги. Подключите кабели, как в шагах {FINISHED-2}–{FINISHED}.|"
-    f"Setze alles in umgekehrter Reihenfolge wieder zusammen. Drücke das Dach an wie in Schritt {feet-1}. Drücke den EV3 in den Rahmen und klemme kein Kabel ein. Raste die Stangen ein. Stecke die Kabel an wie in den Schritten {FINISHED-2} bis {FINISHED}."), [.8,-.5,1])
+    f"Press the roof onto the EV3 as in step {feet-1}. Lead the sensor cable to the left and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.|"
+    f"Trykk taket på EV3 som i trinn {feet-1}. Legg sensorkabelen til venstre og de tre motorkablene til høyre. Trykk EV3 inn i den grå rammen, ingen kabel må komme i klem.|"
+    f"Прижмите крышу к EV3, как в шаге {feet-1}. Отведите кабель датчика влево, а три кабеля моторов вправо. Вдавите EV3 в серую раму, не защемите кабели.|"
+    f"Drücke das Dach auf den EV3 wie in Schritt {feet-1}. Lege das Sensorkabel nach links und die drei Motorkabel nach rechts. Drücke den EV3 in den grauen Rahmen und klemme kein Kabel ein."), [.8,-.5,1])
 pull(top,y=-130)
+
+stage(32, (
+    f"Snap each link onto its grey ball again. Plug in the cables as in steps {FINISHED-2} to {FINISHED}, cable 4 on the left and cables A, B and C on the right.|"
+    f"Knepp hvert stag på den grå kulen igjen. Sett i kablene som i trinn {FINISHED-2} til {FINISHED}, kabel 4 til venstre og kabel A, B og C til høyre.|"
+    f"Снова защёлкните каждую тягу на сером шаре. Подключите кабели, как в шагах {FINISHED-2}–{FINISHED}: кабель 4 слева, кабели A, B и C справа.|"
+    f"Raste jede Stange wieder auf ihrer grauen Kugel ein. Stecke die Kabel an wie in den Schritten {FINISHED-2} bis {FINISHED}, Kabel 4 links und die Kabel A, B und C rechts."), [-.41,-.57,.71])
+look([.9,-.6,1])
+look(EYE)
+pull(links)
+for s in sides:
+    arrow((165*s,-240,-70),(112*s,-240,-70))
 assert len(STEPS) == LAST
 
 # Holes that the main picture hides show their rings from another side.
@@ -1203,13 +1212,13 @@ for step, *options in (
         (1, (-.42,-.17,-.89)), (3, (.66,-.37,-.66)), (8, (.66,-.37,-.66)),
         (12, (-.45,-.88,-.12)), (18, (.53,-.37,-.76)), (20, (.61,-.74,.28)), (25, (.35,-.57,-.74)),
         (26, (-.74,-.57,.35)), (29, (-.33,-.88,.33), 0, 40), (52, (.74,-.57,.35)), (55, (.74,-.57,.35), 0, 60),
-        (56, (.2,-.88,.43), 0, 60), (60, (.67,-.57,-.47)), (61, (.67,-.57,-.47)), (64, (.67,-.57,-.47)), (79, (-.76,-.37,.53)), (81, (-.53,-.37,-.76)), (87, (-.56,-.17,-.81))):
+        (56, (.2,-.88,.43), 0, 60), (60, (.67,-.57,-.47)), (65, (.6,.6,-1)), (69, (-.78,-.4,-1)), (80, (.78,-.52,1)), (79, (-.76,-.37,.53)), (81, (-.53,-.37,-.76)), (87, (-.56,-.17,-.81))):
     again(globals(), step, *options)
 del PULL['29a']  # This one is for the red pins. The red axles are in.
 # The same side as the main picture, closer, where a whole truck makes the rings small.
 for step in (22, 23, 34, 35, 41, 47, 50, 58, 73, 88):
     again(globals(), step, STEPS[step-1][4][:3], close=40)
-again(globals(), LAST, (.53,-.37,.76), close=40)
+again(globals(), LAST-1, (.53,-.37,.76), close=40)
 ZOOM |= {'24': 40, '28': 40, '29': 40, '75': 120, '76': 120}
 # How far the shafts go in. turn stands an upright shaft on end, as in the step.
 section(SECTIONS, 6, 21, 1, 19, 22, 23, width=90)
@@ -1221,3 +1230,84 @@ section(SECTIONS, 49, 145, 150, 146, 152, eye=(0,0,-1), width=90)
 section(SECTIONS, 50, 145, 150, 72, 137, 146, 152, eye=(0,0,-1), width=90)
 section(SECTIONS, 61, 177, 174, 178, 181, 182, eye=(1,0,0), turn=1)
 section(SECTIONS, 64, 188, 187, 192, 174, 193, 194, eye=(1,0,0), width=80, turn=-1)
+
+
+def SWEEP(step):
+    """The front wheels steered to both sides, for the check of the cables."""
+    if step < 35:
+        return []
+    moves = []
+    for i in range(first(32), first(34)):
+        x = 120*side(i)
+        for angle in (-30, -15, 15, 30):
+            moves.append((i, lambda at, m, x=x, angle=angle: (
+                [a+b for a, b in zip((x, 0, -70), turned([a-b for a, b in zip(at, (x, 0, -70))], angle, 'y'))],
+                turned(m, angle, 'y'))))
+    return moves
+
+
+# Ways of the flat cables from the device to the EV3 with their first step, see cables.py.
+LEADS = {
+    "4": dict(cm=25, device=164, brick=264, ways=[
+        (56, dict(ends="device", points=[(0, -34, -70), (-17.1, -22.2, -50.4), (-32.7, -39.8, 1.6),
+            (-44.9, -37.4, 42.5), (14.2, -42.7, 70.5), (48.4, -39.9, 71.9), (99.9, -46.9, 60.2), (252.2, -93.9, 52.2),
+            (236.2, -115.3, 81.6), (188.7, -126.9, 96.3)],
+            flat={2: (0.72, -0.31, -0.62), 3: (-0.2, -0.69, -0.7), 4: (-0.08, -0.82, 0.57), 5: (0.09, -0.7, 0.71),
+                  6: (0.22, -0.03, 0.98), 7: (0.34, 0.52, 0.79)},
+            level=[[0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])),
+        (90, dict(ends="device brick", points=[(0, -34, -70), (-17.6, -22.1, -50.6), (-31.7, -40, 2.9),
+            (-44.1, -37.3, 42.2), (15, -43.1, 70), (52.7, -39.1, 74.1), (94.4, -43.9, 66.5), (217.7, -103, 71.3),
+            (198.7, 47.2, 167.1), (130, -123, 92)],
+            flat={2: (0.73, -0.35, -0.58), 3: (-0.12, -0.87, -0.48), 4: (-0.2, -0.72, 0.66), 5: (0.42, -0.54, 0.73),
+                  6: (-0.05, 0.06, 1), 7: (0.22, 0.1, 0.97)})),
+        (93, dict(ends="device", points=[(0, -34, -70), (-2, -34.2, -50.7), (-31.7, -40, 2.9), (-44.1, -37.3, 42.2),
+            (15, -43.1, 70), (47.9, -39.8, 71), (94.4, -43.9, 66.5), (256.8, -113.2, 60), (222.7, -128, 104.8),
+            (188.5, -122.8, 95.2)],
+            flat={2: (0.75, -0.65, -0.12), 3: (-0.26, -0.57, -0.78), 4: (-0.29, -0.73, 0.62), 5: (0.51, -0.3, 0.81),
+                  6: (-0.44, -0.19, 0.88), 7: (0.37, 0.32, 0.87)},
+            level=[[0.0, 1.0, 0.0], [0.0, 0.0, 1.0]])),
+    ]),
+    "B": dict(cm=25, device=72, brick=264, ways=[
+        (91, dict(ends="device brick", points=[(80, -19, 100), (192.5, -33.7, 64.8), (101.3, -46.6, 44),
+            (98.3, -80.3, 120.4), (52.1, -78.5, 134), (10.3, -77.8, 130.5), (-47.8, -83.4, 131.3),
+            (-103.9, -84, 130.9), (-126.9, -86.2, 131.7), (-162.3, -149.4, 132.9), (-171.8, -177.7, 127.2),
+            (-126, -166.3, 65.2), (-130, -209, 92)],
+            flat={2: (0.43, 0.86, -0.27), 3: (0.39, -0.58, 0.72), 4: (-0.52, -0.55, 0.66), 5: (-0.83, -0.11, 0.54),
+                  6: (-0.15, 0, 0.99), 7: (0.55, 0.27, 0.8), 8: (-0.08, 0.06, 0.99), 9: (0.84, -0.06, 0.54),
+                  10: (0.34, -0.4, 0.85)})),
+        (93, dict(ends="device", points=[(80, -19, 100), (205, -44.2, 100.8), (101.3, -46.6, 44),
+            (98.3, -80.3, 120.4), (52.1, -78.5, 134), (10.3, -77.8, 130.5), (-47.8, -83.4, 131.3),
+            (-102.9, -85, 131.4), (-123.6, -94.8, 138.6), (-159.4, -126.7, 136.3), (-163.2, -177, 147.9),
+            (-215.6, -193.7, 125.6), (-233, -201.6, 109.6)],
+            flat={2: (0.71, 0.69, 0.1), 3: (0.72, -0.67, -0.16), 4: (-0.52, -0.55, 0.66), 5: (0.21, -0.17, 0.96),
+                  6: (0.75, -0.52, 0.42), 7: (0.9, -0.34, 0.27), 8: (-0.01, -0.7, 0.71), 9: (0.17, 0.86, 0.47),
+                  10: (0.19, 0.59, 0.79)},
+            level=[[0.0, -1.0, 0.0], [0.0, 0.0, 1.0]])),
+    ]),
+    "C": dict(cm=25, device=74, brick=264, ways=[
+        (91, dict(ends="device brick", points=[(-80, -19, 100), (-148.2, -92.3, 124.5), (-123.4, -70.8, 70.2),
+            (-143.3, -70.1, 111.9), (-164.5, -56.4, 136.8), (-285, -108.4, 183.5), (-233.4, -116.1, 57.5),
+            (-130, -181, 92)],
+            flat={2: (0.98, -0.19, 0.07), 3: (0.71, -0.52, 0.47), 4: (0.12, -0.57, 0.81), 5: (0.68, -0.51, 0.53)})),
+        (93, dict(ends="device", points=[(-80, -19, 100), (-148.2, -92.3, 124.5), (-123.4, -70.8, 70.2),
+            (-150.8, -79.3, 98.6), (-180.5, -65.7, 177.3), (-299.2, -137.3, 199.2), (-226, -174.7, 100),
+            (-190, -181, 92)],
+            flat={2: (0.71, -0.5, 0.49), 3: (0.67, -0.72, 0.18), 4: (0.51, -0.82, 0.28), 5: (0.5, -0.6, 0.63)},
+            level=[[0.0, -1.0, 0.0], [0.0, 0.0, 1.0]])),
+    ]),
+    "A": dict(cm=25, device=1, brick=264, ways=[
+        (92, dict(ends="device brick", points=[(0, -2, 172), (-23.1, -61.5, 165.1), (-16.5, -53.1, 209.3),
+            (-18.1, -85, 206.1), (-91.9, -132.3, 225.4), (-129.2, -147.3, 227.9), (-179.2, -174.2, 229.7),
+            (-217.3, -240.1, 184.2), (-126.9, -222.9, 71.9), (-130, -237, 92)],
+            flat={2: (-0.72, -0.64, -0.27), 3: (-0.51, -0.01, -0.86), 4: (-0.4, 0.45, -0.8), 5: (-0.36, 0.7, -0.61),
+                  6: (-0.09, 0.56, -0.82), 7: (-0.85, 0.38, 0.37)})),
+        (93, dict(ends="device", points=[(0, -2, 172), (-23.1, -61.5, 165.1), (-16.5, -53.1, 209.3),
+            (-18.1, -85, 206.1), (-91.1, -131.9, 225.1), (-118.2, -145.1, 228.1), (-155.3, -166.7, 219.7),
+            (-248.5, -242.6, 207.2), (-235, -237, 92), (-191.2, -240.7, 84.8)],
+            flat={2: (-0.72, -0.64, -0.27), 3: (-0.51, -0.01, -0.86), 4: (0.2, 0.65, -0.73), 5: (-0.43, 0.83, -0.35),
+                  6: (-0.49, 0.79, -0.37), 7: (-0.74, 0.58, 0.33)},
+            level=[[0.0, -1.0, 0.0], [0.0, 0.0, 1.0]])),
+    ]),
+}
+for port, step, since in (("4", 99, 90), ("B", 99, 91), ("C", 99, 91), ("A", 99, 92)):  # The same way again.
+    LEADS[port]["ways"].append((step, dict(LEADS[port]["ways"])[since]))

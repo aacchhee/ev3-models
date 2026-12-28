@@ -104,15 +104,16 @@ class Leads:
         shell = self.library.triangles(PLUG)
         return [surface(rings), *(shell @ pose[:3, :3].T + pose[:3, 3] for pose in plugs)]
 
-    def picture(self, n, rows, off=False, eye=None):
+    def picture(self, n, rows, off=False, eye=None, seated=False):
         """The cables of a picture of step n: (port, row, new or not, arrows, [(letter, point, arrow)], triangles) for each.
 
         off is for a step that takes things apart. It shows the plugs just out of their sockets.
-        A loose plug hidden from the side eye gets no letter.
+        A loose plug hidden from the side eye gets no letter. seated is for the finished robot, without arrows or letters.
         """
         found, others = [], None
         for name, lead in self.table.items():
             way, new = self.way(name, n)
+            new &= not seated
             if not way or lead.get("by", lead["device"]) not in rows:
                 continue
             old = self.way(name, n-1)[0] if new and n > 1 else None

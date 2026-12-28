@@ -49,7 +49,7 @@
 1 1 -40 -20 10 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 -60 -50 10 0 1 0 1 0 0 0 0 -1 43093.dat
 0 STEP
-0 // 9 | PDF 5-5 | The pin of the red elbow goes through the end hole of the short arm. Push the two long blue pins in from the side of the elbow, up to the collar.
+0 // 9 | PDF 5-5 | The pin of the red elbow goes through the end hole of the short arm. The black pin goes into the corner hole from the other side. Push the two long blue pins in from the side of the elbow, long end first, up to the collar.
 1 0 -40 20 -70 0 1 0 -1 0 0 0 0 1 32526.dat
 1 0 -30 20 10 1 0 0 0 1 0 0 0 1 2780.dat
 1 1 -40 20 -50 1 0 0 0 1 0 0 0 1 6558.dat
@@ -61,12 +61,12 @@
 1 4 -20 20 -70 0 0 1 1 0 0 0 1 0 42003.dat
 1 1 -20 10 -90 0 1 0 1 0 0 0 0 -1 43093.dat
 0 STEP
-0 // 11 | PDF 5-5 | The two blue pins go into holes 4 and 6 of the 13L beam, counted from the end beside the red elbow.
+0 // 11 | PDF 5-5 | Push the 13L beam onto the round ends of the two blue pins. They go into holes 4 and 6, counted from the end nearer to the rings in the picture.
 1 0 0 0 -90 0 0 1 0 1 0 -1 0 0 41239.dat
 0 STEP
 0 // 12 | PDF 5-5 | Slide this part in from the side. The front beam goes between the arms of the black fork, and the two pins go into the free corner holes of the motor.
 0 STEP
-0 // 13 | PDF 6-6 | Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until almost two studs stick out on top. When you turn the red connector, the axle must turn too.
+0 // 13 | PDF 6-6 | Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until it sticks out 2 cm above the gear (small picture). When you turn the red connector, the axle must turn too.
 1 19 40 17 -90 1 0 0 0 0 1 0 -1 0 32198a.dat
 1 14 40 -15 -90 1 0 0 0 0 -1 0 1 0 32123b.dat
 1 71 40 -20 -90 0 1 0 1 0 0 0 0 -1 60485.dat
@@ -114,14 +114,14 @@
 1 1 80 -20 250 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 80 -20 290 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // 21 | PDF 9-9 | The red motor hub is at the end with the T beams. The two pins go through holes 2 and 4 of the bent beam, counted from the end of its long arm.
+0 // 21 | PDF 9-9 | Press the second T beam onto the three pins on top. The red motor hub is at the end with the T beams. The two blue pins go through the motor and into holes 2 and 4 of the bent beam, counted from the end of its long arm.
 1 0 0 -40 350 1 0 0 0 -1 0 0 0 -1 60484.dat
 1 15 80 40 330 1 0 0 0 1 0 0 0 1 95658.dat
 1 0 100 -20 390 0 -1 0 1 0 0 0 0 1 32009.dat
 0 STEP
 0 // 22 | PDF 9-9 | Turn this part over. Push the motor onto the two black pins of the 9L beam. The red elbow of step 4 is on the same side.
 0 STEP
-0 // 23 | PDF 10-10 | The second motor goes on two black and two blue pins at the same time. Fit the bent beam as in step 21.
+0 // 23 | PDF 10-10 | The second motor goes on two black and two blue pins at the same time. The blue pins come out on the other side. Press the bent beam onto them as in step 21.
 1 15 -80 40 330 1 0 0 0 1 0 0 0 1 95658.dat
 1 0 -100 -20 390 0 -1 0 1 0 0 0 0 1 32009.dat
 0 STEP
@@ -181,7 +181,7 @@
 1 256 170 40 -90 0 0 1 0 1 0 -1 0 0 44309.dat
 1 14 175 40 -90 0 0 -1 0 1 0 1 0 0 32123b.dat
 0 STEP
-0 // 34 | PDF 13-13 | Turn the truck upside down again, with the rear towards you, and turn the axle over too. The blue pin and the grey axle go into hole 6 of the 15L beam, counted from each end.
+0 // 34 | PDF 13-13 | Turn the truck upside down again, with the rear towards you, and turn the axle over too. The blue pin and the grey axle go into hole 6 of the 15L beam, counted from each end. The lower pins of the wheel holders go into the grey blocks and can turn there.
 0 STEP
 0 // 35 | PDF 13-13 | Set the wheels straight. The blue pin of the red crank goes into hole 5 of the 13L beam, counted from the end nearer to the gears. When you push the beam gently to both sides, the front wheels must steer.
 1 0 0 60 -50 0 0 1 0 1 0 -1 0 0 41239.dat
@@ -196,7 +196,7 @@
 1 0 -140 20 90 1 0 0 0 1 0 0 0 1 32524.dat
 1 0 -140 30 30 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
-0 // 38 | PDF 14-14 | Push the short blue pin into the long red block with its axle end. Its round end points to the inside.
+0 // 38 | PDF 14-14 | Push the short blue pin into the long red block with its axle end. Its round end points to the inside. Press the long red block onto the two blue pins and the short red block onto the black pin.
 1 4 -140 40 90 1 0 0 0 0 1 0 -1 0 42003.dat
 1 4 -140 40 50 1 0 0 0 0 1 0 -1 0 6536.dat
 1 1 -130 40 110 -1 0 0 0 1 0 0 0 -1 43093.dat
@@ -206,7 +206,7 @@
 1 1 -120 40 150 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 0 -110 40 190 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 40 | PDF 14-14 | The axle goes through hole 4 and sticks out one stud on the inside. The red tooth points to the thin end of the panel.
+0 // 40 | PDF 14-14 | Press the short red block onto the blue pin at hole 3, cross hole up. The axle goes through hole 4 and sticks out one stud on the inside. The red tooth points to the thin end of the panel.
 1 4 -140 40 170 0 1 0 1 0 0 0 0 -1 41669.dat
 1 71 -120 40 170 1 0 0 0 1 0 0 0 1 4519.dat
 1 4 -140 40 130 0 0 1 1 0 0 0 1 0 6536.dat
@@ -223,7 +223,7 @@
 1 0 140 20 90 1 0 0 0 1 0 0 0 1 32524.dat
 1 0 140 30 30 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
-0 // 44 | PDF 16-16 | The round end of the short blue pin points to the inside.
+0 // 44 | PDF 16-16 | The round end of the short blue pin points to the inside. Press both red blocks on as in step 38.
 1 4 140 40 90 1 0 0 0 0 1 0 -1 0 42003.dat
 1 4 140 40 50 1 0 0 0 0 1 0 -1 0 6536.dat
 1 1 130 40 110 1 0 0 0 1 0 0 0 1 43093.dat
@@ -233,7 +233,7 @@
 1 1 120 40 150 1 0 0 0 1 0 0 0 1 6558.dat
 1 0 110 40 190 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 46 | PDF 16-16 | The axle goes through hole 4 and sticks out one stud on the inside. Compare both side parts. They must be mirror images.
+0 // 46 | PDF 16-16 | Press on the short red block and push the axle in as in step 40. The axle sticks out one stud on the inside. Compare both side parts. They must be mirror images.
 1 4 140 40 170 0 -1 0 -1 0 0 0 0 -1 41669.dat
 1 71 120 40 170 1 0 0 0 1 0 0 0 1 4519.dat
 1 4 140 40 130 0 0 1 1 0 0 0 1 0 6536.dat
@@ -277,7 +277,7 @@
 0 STEP
 0 // 55 | PDF 19-19 | Turn the truck right way up, with the front towards you. The two blue pins go into the end holes of the 9L beam.
 0 STEP
-0 // 56 | PDF 20-20 | Plug a 25 cm cable into the sensor first. Lead it over the front of the grey frame, down inside, under the black 9L beam and out between the motors.
+0 // 56 | PDF 20-20 | Plug a 25 cm cable into the sensor until it clicks. Lead it over the front of the grey frame, down inside, under the black 9L beam and out between the motors. Press the two rear holes of the sensor onto the grey double pin and the black pin at the front.
 1 15 0 -80 -90 -1 0 0 0 -1 0 0 0 1 95654.dat
 0 STEP
 0 // 57 | PDF 21-21 | Build this part on the table. The pins go into the end holes of the 5L beam and the middle holes of the long arms.
@@ -302,7 +302,7 @@
 1 72 80 -116.134733 -84.270909 0 1 0 -0.913545 0 0.406737 0.406737 0 0.913545 87083.dat
 1 14 80 -129.837915 -78.16986 1 0 0 0 0.406737 -0.913545 0 0.913545 0.406737 32123b.dat
 0 STEP
-0 // 61 | PDF 22-22 | The round holes of the red blocks point to the rear. The short black beams point outwards.
+0 // 61 | PDF 22-22 | Push a red block and a short black beam onto each axle. The end of the red block with the round hole points to the rear. The short black beams point outwards.
 1 4 -80 -116.134733 -84.270909 0 0 1 0.913545 0.406737 0 -0.406737 0.913545 0 6536.dat
 1 0 -80 -97.863824 -92.405642 0 0 -1 0.406737 0.913545 0 0.913545 -0.406737 0 60483.dat
 1 4 80 -116.134733 -84.270909 0 0 1 0.913545 0.406737 0 -0.406737 0.913545 0 6536.dat
@@ -375,7 +375,7 @@
 0 STEP
 0 // 74 | PDF 24-24 | Turn the truck around and look from above. Push the four red pins outwards into the bent beams of the cab until their bushes touch the arch.
 0 STEP
-0 // 75 | PDF 25-25 | Turn the front towards you again. The grey double pin goes into the two rear holes of the mudguard. Then push it into the bend of the arch, one pin into the round hole and one into the long slot.
+0 // 75 | PDF 25-25 | Turn the front towards you again. The grey double pin goes into the two rear holes inside the mudguard (small picture). Then push it into the bend of the arch, one pin into the round hole and one into the long slot.
 1 71 100 -52.928932 -77.071068 1 0 0 0 -0.707107 -0.707107 0 0.707107 -0.707107 32138.dat
 1 15 120 -45.857864 -84.142136 -1 0 0 0 0.707107 0.707107 0 0.707107 -0.707107 61070.dat
 0 STEP
@@ -418,7 +418,7 @@
 0 STEP
 0 // 81 | PDF 26-26 | The blue pins go into the panels. The grey connectors are on the inside.
 0 STEP
-0 // 82 | PDF 27-27 | Push each tan axle from outside through the panel, the red block and the grey connector, up to its head. The grey balls point outwards.
+0 // 82 | PDF 27-27 | Set a red block upright between each panel and its grey connector. Push the tan axle from outside through the panel, the lower hole of the block and the connector, up to its head. Push the grey ball from outside into the upper hole.
 1 4 -80 -240 -50 1 0 0 0 0 -1 0 1 0 32184.dat
 1 71 -90 -240 -70 1 0 0 0 1 0 0 0 1 2736.dat
 1 28 -80 -240 -30 -1 0 0 0 1 0 0 0 -1 6587.dat
@@ -460,9 +460,9 @@
 0 STEP
 0 // 90 | PDF 30-30 | Turn the rear towards you. Plug the sensor cable into port 4. It is the lowest port on the left.
 0 STEP
-0 // 91 | PDF 31-31 | Look at the truck from behind. The sockets of the two large motors face the front. Lead the cable of the left motor past the screen to port B, and the cable of the right motor to port C.
+0 // 91 | PDF 31-31 | Look at the truck from behind. Plug a 25 cm cable into each large motor from the front (small picture from below). Lead the cable of the left motor under the EV3 to port B on the right. Lead the cable of the right motor up beside it to port C.
 0 STEP
-0 // 92 | PDF 32-32 | Plug the last cable into the medium motor and lead it up through the rear grey frame to port A. When you steer to both sides, no cable may touch a wheel or the steering. For remote control you also need the IR beacon.
+0 // 92 | PDF 32-32 | Plug a 25 cm cable into the medium motor and lead it up through the rear grey frame to port A. When you steer to both sides, no cable may touch a wheel or the steering. For remote control you also need the IR beacon.
 0 STEP
 0 // 93 | PDF 32-32 | Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished truck. Switch off the EV3. Unplug cables A, B and C on the right and cable 4 on the left (small picture).
 0 STEP
@@ -474,4 +474,6 @@
 0 STEP
 0 // 97 | PDF 32-32 | Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
 0 STEP
-0 // 98 | PDF 32-32 | Put everything back in reverse order. Press on the roof as in step 85. Press the EV3 into the frame, no cable may be pinched. Snap on the links. Plug in the cables as in steps 90 to 92.
+0 // 98 | PDF 32-32 | Press the roof onto the EV3 as in step 85. Lead the sensor cable to the left and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.
+0 STEP
+0 // 99 | PDF 32-32 | Snap each link onto its grey ball again. Plug in the cables as in steps 90 to 92, cable 4 on the left and cables A, B and C on the right.
