@@ -181,7 +181,7 @@
      "На шаге 3 вы закрепите ось."
     ],
     [
-     "Drehe die rote Nabe des mittleren Motors zu dir.",
+     "Drehe die rote Nabe des Motors in der Mitte zu dir.",
      "Schiebe die 4L-Achse von der rechten Roboterseite ein, bis der Anschlag die Nabe berührt.",
      "Schritt 3 sichert die Achse."
     ]
@@ -367,22 +367,22 @@
     [
      "From the robot’s left, push the 3L axle into the block’s rear hole.",
      "Turn the axle to fit the cross hole in the motor bracket.",
-     "Push it through to the far side of the second block."
+     "Push it through to the far side of the right block."
     ],
     [
      "Skyv 3L-akslingen inn i det bakre hullet i blokken fra robotens venstre side.",
      "Vri akslingen så den passer i krysshullet i motorbraketten.",
-     "Skyv den helt gjennom den andre blokken."
+     "Skyv den helt gjennom den høyre blokken."
     ],
     [
      "С левой стороны робота вставьте ось 3L в заднее отверстие блока.",
      "Поверните ось, чтобы она вошла в крестообразное отверстие кронштейна мотора.",
-     "Продвиньте ось до дальнего края второго блока."
+     "Продвиньте ось до дальнего края правого блока."
     ],
     [
      "Schiebe die 3L-Achse von der linken Roboterseite ins hintere Loch des Blocks.",
      "Drehe sie passend zum Kreuzloch der Motorhalterung.",
-     "Schiebe sie bis zur Außenseite des zweiten Blocks durch."
+     "Schiebe sie bis zur Außenseite des rechten Blocks durch."
     ]
    ],
    "eye": [
@@ -1494,19 +1494,19 @@
    "text": [
     [
      "From the outside, press the grey 11-hole beam onto the three pins using holes 1, 2 and 3 from the rear.",
-     "One hole’s length of the blue pin sticks out for step 51."
+     "One hole’s length of the blue pin sticks out for step 52."
     ],
     [
      "Trykk den grå bjelken med 11 hull på de tre pinnene utenfra i hull 1, 2 og 3 bakfra.",
-     "Den blå pinnen stikker ut én hullengde til trinn 51."
+     "Den blå pinnen stikker ut én hullengde til trinn 52."
     ],
     [
      "Снаружи наденьте серую балку на 11 отверстий на три штифта через отверстия 1, 2 и 3, считая сзади.",
-     "Синий штифт выступает на одно отверстие для шага 51."
+     "Синий штифт выступает на одно отверстие для шага 52."
     ],
     [
      "Drücke den grauen Balken mit 11 Löchern von außen mit Loch 1, 2 und 3 von hinten auf die drei Stifte.",
-     "Der blaue Stift steht für Schritt 51 eine Lochlänge über."
+     "Der blaue Stift steht für Schritt 52 eine Lochlänge über."
     ]
    ],
    "eye": [
@@ -1798,22 +1798,22 @@
     [
      "Mirror the left support for the right side, inserting both pins from the inside again.",
      "From the same side, push a long blue pin into the last hole of the short arm, short end first.",
-     "Set both supports aside for steps 51 and 53."
+     "Set both supports aside for steps 52 and 54."
     ],
     [
      "Speilvend venstre støtte for høyre side og sett pinnene inn fra innsiden.",
      "Skyv inn en lang blå pinne fra samme side i det siste hullet på den korte armen, kort ende først.",
-     "Spar støttene til trinn 51 og 53."
+     "Spar støttene til trinn 52 og 54."
     ],
     [
      "Соберите правую опору зеркально левой, снова вставляя оба штифта изнутри.",
      "С той же стороны вставьте длинный синий штифт коротким концом в крайнее отверстие короткого плеча.",
-     "Отложите обе опоры до шагов 51 и 53."
+     "Отложите обе опоры до шагов 52 и 54."
     ],
     [
      "Baue die rechte Stütze spiegelbildlich zur linken und stecke beide Stifte wieder von innen ein.",
      "Stecke von derselben Seite einen langen blauen Stift mit dem kurzen Ende zuerst ins letzte Loch des kurzen Arms.",
-     "Lege beide Stützen für Schritt 51 und 53 beiseite."
+     "Lege beide Stützen für Schritt 52 und 54 beiseite."
     ]
    ],
    "eye": [
@@ -2303,22 +2303,22 @@
    },
    "text": [
     [
-     "With the latch up, plug a 25 cm cable into the middle motor. It goes to port A in step 58.",
+     "With the latch up, plug a 25 cm cable into the middle motor. It goes to port A in step 59.",
      "Leave the free end behind the motor for now.",
      "Steps 46 and 47 show the plugs without the cables."
     ],
     [
-     "Sett en kabel på 25 cm i midtmotoren med låsetappen opp. Den skal i port A i trinn 58.",
+     "Sett en kabel på 25 cm i midtmotoren med låsetappen opp. Den skal i port A i trinn 59.",
      "La den frie enden ligge bak motoren foreløpig.",
      "Trinn 46 og 47 viser pluggene uten kablene."
     ],
     [
-     "Вставьте кабель 25 см в центральный мотор защёлкой вверх. На шаге 58 он пойдёт в порт A.",
+     "Вставьте кабель 25 см в центральный мотор защёлкой вверх. На шаге 59 он пойдёт в порт A.",
      "Пока оставьте свободный конец позади мотора.",
      "На шагах 46 и 47 штекеры показаны без кабелей."
     ],
     [
-     "Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 58 kommt es in Port A.",
+     "Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 59 kommt es in Port A.",
      "Lass das freie Ende zunächst hinter dem Motor liegen.",
      "In Schritt 46 und 47 siehst du die Stecker ohne Kabel."
     ]
@@ -2385,30 +2385,103 @@
    "id": "route-cables",
    "refs": [],
    "eye": [
-    -0.28,
-    -1.6,
-    0.48
+    0.5,
+    -1.1,
+    0.9
    ],
    "text": [
     [
-     "Run A from the middle motor and B from the left motor forward over the left motor. Run C over the right motor.",
-     "A passes under B, then lies to the left of it. Lay the cables flat, not on top of the middle motor and clear of the wheels.",
-     "Leave the plugs loose at the front until step 58. From the robot’s left they are A, B and C."
+     "Run A from the middle motor and B from the left motor forward over the left motor.",
+     "A passes under B, then lies to the left of it.",
+     "The next step adds C."
     ],
     [
-     "Legg A fra midtmotoren og B fra venstre motor fremover over venstre motor. Legg C over høyre motor.",
-     "A går under B og ligger så til venstre for den. Legg kablene flatt, ikke oppå midtmotoren og unna hjulene.",
-     "La pluggene være løse foran til trinn 58. Fra robotens venstre side er de A, B og C."
+     "Legg A fra midtmotoren og B fra venstre motor fremover over venstre motor.",
+     "A går under B og ligger så til venstre for den.",
+     "C kommer i neste trinn."
     ],
     [
-     "Проведите A от центрального мотора и B от левого мотора вперёд поверх левого мотора. C проведите поверх правого.",
-     "A проходит под B, а дальше лежит левее. Уложите кабели плашмя, не на центральный мотор и в стороне от колёс.",
-     "До шага 58 оставьте штекеры спереди свободными. С левой стороны робота они идут так: A, B, C."
+     "Проведите A от центрального мотора и B от левого мотора вперёд поверх левого мотора.",
+     "A проходит под B, а дальше лежит левее.",
+     "C будет на следующем шаге."
     ],
     [
-     "Führe A vom mittleren Motor und B vom linken Motor über den linken Motor nach vorn. Führe C über den rechten Motor.",
-     "A läuft unter B durch und liegt dann links davon. Lege die Kabel flach, nicht auf den mittleren Motor und fern von den Rädern.",
-     "Lass die Stecker bis Schritt 58 vorn lose. Von der linken Seite des Roboters aus sind es A, B und C."
+     "Führe A vom Motor in der Mitte und B vom linken Motor über den linken Motor nach vorn.",
+     "A läuft unter B durch und liegt dann links davon.",
+     "C folgt im nächsten Schritt."
+    ]
+   ],
+   "routes": [
+    "loose-A",
+    "loose-B"
+   ],
+   "tags": {
+    "A": [
+     215,
+     -143,
+     72
+    ],
+    "B": [
+     243,
+     -143,
+     -26
+    ]
+   },
+   "arrows": [
+    [
+     [
+      -45,
+      -128,
+      78
+     ],
+     [
+      25,
+      -112,
+      62
+     ]
+    ],
+    [
+     [
+      0,
+      -140,
+      4
+     ],
+     [
+      70,
+      -140,
+      4
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "route-right-cable",
+   "refs": [],
+   "eye": [
+    0.45,
+    -1.5,
+    0.8
+   ],
+   "text": [
+    [
+     "Run C from the right motor forward over that motor.",
+     "Lay all three cables flat, not on top of the middle motor and clear of the wheels.",
+     "Leave the plugs loose at the front until step 59. From the robot’s left they are A, B and C."
+    ],
+    [
+     "Legg C fra høyre motor fremover over den motoren.",
+     "Legg alle tre kablene flatt, ikke oppå midtmotoren og unna hjulene.",
+     "La pluggene være løse foran til trinn 59. Fra robotens venstre side er de A, B og C."
+    ],
+    [
+     "Проведите C от правого мотора вперёд поверх него.",
+     "Уложите все три кабеля плашмя, не на центральный мотор и в стороне от колёс.",
+     "До шага 59 оставьте штекеры спереди свободными. С левой стороны робота они идут так: A, B, C."
+    ],
+    [
+     "Führe C vom rechten Motor über diesen Motor nach vorn.",
+     "Lege alle drei Kabel flach, nicht auf den Motor in der Mitte und fern von den Rädern.",
+     "Lass die Stecker bis Schritt 59 vorn lose. Von der linken Seite des Roboters aus sind es A, B und C."
     ]
    ],
    "routes": [
@@ -2418,7 +2491,7 @@
    ],
    "tags": {
     "A": [
-     187,
+     215,
      -143,
      72
     ],
@@ -2428,48 +2501,28 @@
      -26
     ],
     "C": [
-     243,
+     222,
      -143,
-     -91
+     -58
     ]
    },
    "arrows": [
     [
      [
-      0,
-      -135,
-      38
-     ],
-     [
-      70,
-      -135,
-      38
-     ]
-    ],
-    [
-     [
-      0,
-      -139,
-      18
-     ],
-     [
-      70,
-      -139,
-      18
-     ]
-    ],
-    [
-     [
-      0,
+      -5,
       -138,
-      -120
+      -103
      ],
      [
-      70,
-      -138,
-      -120
+      65,
+      -128,
+      -72
      ]
     ]
+   ],
+   "fixedRoutes": [
+    "loose-A",
+    "loose-B"
    ]
   },
   {
@@ -2531,22 +2584,22 @@
     [
      "Lower the brick with ports A–D forward and the cables between the legs.",
      "Fit the front legs outside the motor brackets without pinching the cables.",
-     "Hold the brick for steps 50–53 (cables hidden in steps 50–58)."
+     "Hold the brick for steps 51–54 (cables hidden in steps 51–59)."
     ],
     [
      "Senk klossen med portene A–D forover og kablene mellom beina.",
      "Sett forbeina utenpå motorbrakettene uten å klemme kablene.",
-     "Hold klossen fast i trinn 50–53 (kablene er skjult i trinn 50–58)."
+     "Hold klossen fast i trinn 51–54 (kablene er skjult i trinn 51–59)."
     ],
     [
      "Опустите блок портами A–D вперёд, оставив кабели между ножками.",
      "Поставьте передние ножки снаружи кронштейнов моторов, не прижав кабели.",
-     "Придерживайте блок на шагах 50–53 (кабели не показаны на шагах 50–58)."
+     "Придерживайте блок на шагах 51–54 (кабели не показаны на шагах 51–59)."
     ],
     [
      "Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.",
      "Setze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.",
-     "Halte den Stein bei Schritt 50–53 fest (Kabel in Schritt 50–58 ausgeblendet)."
+     "Halte den Stein bei Schritt 51–54 fest (Kabel in Schritt 51–59 ausgeblendet)."
     ]
    ],
    "eye": [
@@ -2595,22 +2648,22 @@
     [
      "Push a dark tan 3-long axle with a stud into the left front leg from outside.",
      "It goes through the bottom hole of the leg, the motor bracket and the grey beam.",
-     "Leave the stud outside for removal in step 61."
+     "Leave the stud outside for removal in step 62."
     ],
     [
      "Skyv en mørkebeige aksling med lengde 3 og knott inn i det venstre forbeinet utenfra.",
      "Den går gjennom det nederste hullet i beinet, braketten på motoren og den grå bjelken.",
-     "La knotten være på utsiden så du kan trekke ut akslingen i trinn 61."
+     "La knotten være på utsiden så du kan trekke ut akslingen i trinn 62."
     ],
     [
      "Вставьте снаружи в левую переднюю ножку тёмно-бежевую ось длиной 3 с шипом.",
      "Она проходит через нижнее отверстие ножки, кронштейн мотора и серую балку.",
-     "Оставьте шип снаружи, чтобы извлечь ось на шаге 61."
+     "Оставьте шип снаружи, чтобы извлечь ось на шаге 62."
     ],
     [
      "Schiebe von außen eine dunkelbeige 3er-Achse mit Noppe in das linke Vorderbein.",
      "Sie geht durch das unterste Loch des Beins, die Motorhalterung und den grauen Balken.",
-     "Lass die Noppe außen, damit du die Achse in Schritt 61 herausziehen kannst."
+     "Lass die Noppe außen, damit du die Achse in Schritt 62 herausziehen kannst."
     ]
    ],
    "eye": [
@@ -2861,22 +2914,22 @@
     [
      "Push the left wheel onto its axle up to the grey bush.",
      "Almost one hole’s length of axle sticks out.",
-     "The wheel stays loose until step 57."
+     "The wheel stays loose until step 58."
     ],
     [
      "Skyv venstre hjul inn på akslingen helt til den grå bøssingen.",
      "Akslingen stikker ut nesten én hullengde.",
-     "Hjulet sitter løst til trinn 57."
+     "Hjulet sitter løst til trinn 58."
     ],
     [
      "Наденьте левое колесо на ось до серой втулки.",
      "Ось выступает почти на одно отверстие.",
-     "До шага 57 колесо ещё не закреплено."
+     "До шага 58 колесо ещё не закреплено."
     ],
     [
      "Schiebe das linke Rad auf die Achse bis an die graue Buchse.",
      "Die Achse steht fast eine Lochlänge über.",
-     "Bis Schritt 57 sitzt das Rad noch lose."
+     "Bis Schritt 58 sitzt das Rad noch lose."
     ]
    ],
    "eye": [
@@ -2926,22 +2979,22 @@
     [
      "Push the right wheel up to its grey bush too.",
      "Almost one hole’s length of axle sticks out.",
-     "Step 57 secures both wheels."
+     "Step 58 secures both wheels."
     ],
     [
      "Skyv også høyre hjul helt inn til den grå bøssingen.",
      "Akslingen stikker ut nesten én hullengde.",
-     "Trinn 57 låser begge hjulene."
+     "Trinn 58 låser begge hjulene."
     ],
     [
      "Наденьте правое колесо тоже до серой втулки.",
      "Ось выступает почти на одно отверстие.",
-     "На шаге 57 вы закрепите оба колеса."
+     "На шаге 58 вы закрепите оба колеса."
     ],
     [
      "Schiebe auch das rechte Rad bis an die graue Buchse.",
      "Die Achse steht fast eine Lochlänge über.",
-     "Schritt 57 sichert beide Räder."
+     "Schritt 58 sichert beide Räder."
     ]
    ],
    "eye": [
@@ -3078,7 +3131,7 @@
      "Подключите правый мотор к порту C."
     ],
     [
-     "Halte die Rastnasen oben und stecke das Kabel des mittleren Motors in Port A.",
+     "Halte die Rastnasen oben und stecke das Kabel vom Motor in der Mitte in Port A.",
      "Verbinde den linken Motor mit Port B.",
      "Verbinde den rechten Motor mit Port C."
     ]
@@ -3170,22 +3223,22 @@
    },
    "text": [
     [
-     "Without a gyro, continue at step 60.",
+     "Without a gyro, continue at step 61.",
      "Connect the gyro to port 2 with a 25 cm cable.",
      "Keep the loop high behind the brick, clear of the ball and charging socket."
     ],
     [
-     "Uten gyro går du til trinn 60.",
+     "Uten gyro går du til trinn 61.",
      "Koble gyroen til port 2 med en kabel på 25 cm.",
      "Hold løkken høyt bak klossen, unna kulen og ladekontakten."
     ],
     [
-     "Без гироскопа перейдите к шагу 60.",
+     "Без гироскопа перейдите к шагу 61.",
      "Подключите гироскоп к порту 2 кабелем 25 см.",
      "Уложите петлю повыше за блоком, подальше от шара и разъёма зарядки."
     ],
     [
-     "Ohne Gyrosensor geht es bei Schritt 60 weiter.",
+     "Ohne Gyrosensor geht es bei Schritt 61 weiter.",
      "Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.",
      "Halte die Schlaufe hoch hinter dem Stein, weg von Kugel und Ladebuchse."
     ]
@@ -3480,24 +3533,24 @@
    ],
    "text": [
     [
-     "Reverse the removal steps to refit the brick and supports, as shown in steps 48–53.",
-     "Reconnect A, B and C as in step 58.",
-     "If fitted, check the gyro cable against step 59."
+     "Reverse the removal steps to refit the brick and supports, as shown in steps 48–54.",
+     "Reconnect A, B and C as in step 59.",
+     "If fitted, check the gyro cable against step 60."
     ],
     [
-     "Følg trinnene for demontering i omvendt rekkefølge og fest klossen og støttene som vist i trinn 48–53.",
-     "Koble til A, B og C igjen som i trinn 58.",
-     "Har du gyro, sjekk kabelen mot trinn 59."
+     "Følg trinnene for demontering i omvendt rekkefølge og fest klossen og støttene som vist i trinn 48–54.",
+     "Koble til A, B og C igjen som i trinn 59.",
+     "Har du gyro, sjekk kabelen mot trinn 60."
     ],
     [
-     "Установите блок и опоры в обратном порядке, как показано на шагах 48–53.",
-     "Подключите кабели A, B и C, как в шаге 58.",
-     "Если есть гироскоп, проверьте его кабель по шагу 59."
+     "Установите блок и опоры в обратном порядке, как показано на шагах 48–54.",
+     "Подключите кабели A, B и C, как в шаге 59.",
+     "Если есть гироскоп, проверьте его кабель по шагу 60."
     ],
     [
-     "Setze den Stein und die Stützen in umgekehrter Reihenfolge wieder ein wie in Schritt 48–53.",
-     "Schließe A, B und C wie in Schritt 58 wieder an.",
-     "Prüfe bei eingebautem Gyrosensor das Kabel anhand von Schritt 59."
+     "Setze den Stein und die Stützen in umgekehrter Reihenfolge wieder ein wie in Schritt 48–54.",
+     "Schließe A, B und C wie in Schritt 59 wieder an.",
+     "Prüfe bei eingebautem Gyrosensor das Kabel anhand von Schritt 60."
     ]
    ],
    "tags": {
