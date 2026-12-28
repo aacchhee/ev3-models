@@ -308,22 +308,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Push the axle through the top hole of the triangle beams.
+1. Push the axle through the middle hole of the upright row in the triangle beams, second from the top.
 2. Slide a grey 24-tooth gear onto it from the other side. It meshes with the worm gear.
 
 **NB**
 
-1. Skyv akselen gjennom det øverste hullet i trekantbjelkene.
+1. Skyv akselen gjennom det midterste hullet i den loddrette raden på trekantbjelkene, nummer to ovenfra.
 2. Skyv et grått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.
 
 **RU**
 
-1. Вставьте ось в верхнее отверстие треугольных балок.
+1. Вставьте ось в среднее отверстие вертикального ряда треугольных балок, второе сверху.
 2. Наденьте на неё с другой стороны серую шестерню на 24 зуба. Она входит в зацепление с червяком.
 
 **DE**
 
-1. Schiebe die Achse durch das obere Loch der Dreiecksbalken.
+1. Schiebe die Achse durch das mittlere Loch der senkrechten Reihe in den Dreiecksbalken, das zweite von oben.
 2. Schiebe von der anderen Seite ein graues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke.
 
 ### 13 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=10)
@@ -853,22 +853,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 **EN**
 
 1. Push a 3L axle into the end cross hole of a white 4 × 4 bent beam.
-2. Push a long blue pin into the third hole of the same arm. Both are level on the back.
+2. Push a long blue pin into the third hole of the same arm, short end first, up to its collar. Both are level on the back.
 
 **NB**
 
 1. Skyv en 3L-aksel inn i krysshullet i enden av en hvit 4 × 4 bøyd bjelke.
-2. Skyv en lang blå pinne inn i det tredje hullet i samme arm. Begge er i flukt med baksiden.
+2. Skyv en lang blå pinne inn i det tredje hullet i samme arm, med den korte enden først, helt til kragen. Begge er i flukt med baksiden.
 
 **RU**
 
 1. Вставьте ось 3L в крайнее крестовое отверстие белой изогнутой балки 4 × 4.
-2. Вставьте длинный синий штифт в третье отверстие того же плеча. Оба — заподлицо с обратной стороной.
+2. Вставьте длинный синий штифт коротким концом в третье отверстие того же плеча до буртика. Оба — заподлицо с обратной стороной.
 
 **DE**
 
 1. Schiebe eine 3L-Achse in das Kreuzloch am Ende eines weißen 4 × 4 Winkelbalkens.
-2. Stecke einen langen blauen Stift in das dritte Loch desselben Arms. Beide sind hinten bündig.
+2. Stecke einen langen blauen Stift mit dem kurzen Ende voran bis zum Kragen in das dritte Loch desselben Arms. Beide sind hinten bündig.
 
 ### 35 · [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=28)
 
@@ -1032,31 +1032,57 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 ![42 · rail-a-pins](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a-pins.png)
 
-1 × `2780-0` · 1 × `6558-1` · 1 × `41669-15` · 1 × `6590-71`
+1 × `2780-0` · 1 × `6558-1`
 
 **EN**
 
-1. Push a long blue pin through both beams and a black pin into the hole beside it.
-2. Slide a bush onto the axle next to the blue pin and a white tooth onto the axle behind it.
+1. Push a long blue pin through both beams.
+2. Push a black pin into the hole beside it.
 
 **NB**
 
-1. Skyv en lang blå pinne gjennom begge bjelkene og en svart pinne inn i hullet ved siden av.
-2. Skyv en bøssing inn på akselen ved den blå pinnen og en hvit tann inn på akselen bak.
+1. Skyv en lang blå pinne gjennom begge bjelkene.
+2. Skyv en svart pinne inn i hullet ved siden av.
 
 **RU**
 
-1. Вставьте длинный синий штифт через обе балки и чёрный штифт в соседнее отверстие.
-2. Наденьте втулку на ось рядом с синим штифтом и белый зубец на следующую ось.
+1. Вставьте длинный синий штифт через обе балки.
+2. Вставьте чёрный штифт в соседнее отверстие.
 
 **DE**
 
-1. Stecke einen langen blauen Stift durch beide Balken und einen schwarzen Stift in das Loch daneben.
-2. Schiebe eine Buchse auf die Achse neben dem blauen Stift und einen weißen Zahn auf die Achse dahinter.
+1. Stecke einen langen blauen Stift durch beide Balken.
+2. Stecke einen schwarzen Stift in das Loch daneben.
 
-### 43 · [LEGO 35](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=35)
+### 43 · [LEGO 34](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=34)
 
-![43 · rail-a](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a.png)
+![43 · rail-a-stops](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a-stops.png)
+
+1 × `41669-15` · 1 × `6590-71`
+
+**EN**
+
+1. Slide a bush onto the axle next to the blue pin.
+2. Slide a white tooth onto the axle behind it.
+
+**NB**
+
+1. Skyv en bøssing inn på akselen ved den blå pinnen.
+2. Skyv en hvit tann inn på akselen bak.
+
+**RU**
+
+1. Наденьте втулку на ось рядом с синим штифтом.
+2. Наденьте белый зубец на следующую ось.
+
+**DE**
+
+1. Schiebe eine Buchse auf die Achse neben dem blauen Stift.
+2. Schiebe einen weißen Zahn auf die Achse dahinter.
+
+### 44 · [LEGO 35](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=35)
+
+![44 · rail-a](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a.png)
 
 1 × `32525-71` · 1 × `41669-15`
 
@@ -1080,9 +1106,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke einen 11L-Balken mit Loch 1 auf den schwarzen Stift und mit den anderen Löchern auf die Achsen.
 2. Schiebe einen weißen Zahn auf das Ende der 9L-Achse. Alle vier Zähne zeigen zum Schwanz.
 
-### 44 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=36)
+### 45 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=36)
 
-![44 · rail-a-block](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a-block.png)
+![45 · rail-a-block](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a-block.png)
 
 2 × `2780-0` · 1 × `63869-71`
 
@@ -1106,9 +1132,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke schwarze Stifte in die Löcher 7 und 9 des Balkens.
 2. Drücke einen 3 × 2 Kreuzblock auf beide. Sein Kreuzloch ist unten.
 
-### 45 · [LEGO 37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=37)
+### 46 · [LEGO 37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=37)
 
-![45 · rail-b-block](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-b-block.png)
+![46 · rail-b-block](../../../../../studio/guides/lessons/cad-tracked/puppy-rail-b-block.png)
 
 1 × `63869-71`
 
@@ -1130,9 +1156,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 ## Motors and floor · Motorer og gulv · Моторы и днище · Motoren und Boden
 
-### 46 · [LEGO 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=38)
+### 47 · [LEGO 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=38)
 
-![46 · motor-b](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-b.png)
+![47 · motor-b](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-b.png)
 
 1 × `3749-19` · 2 × `6558-1` · 1 × `95658-15`
 
@@ -1156,9 +1182,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke einen beigen Stift mit dem Kreuzende voran in die Mitte der roten Nabe eines großen Motors.
 2. Stecke von derselben Seite zwei lange blaue Stifte wie gezeigt in die untere Kante des Motors.
 
-### 47 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=39)
+### 48 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=39)
 
-![47 · hang-b](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-b.png)
+![48 · hang-b](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-b.png)
 
 2 × `6536-71` · 1 × `4519-71` · 1 × `42003-72`
 
@@ -1182,9 +1208,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe eine 3L-Achse in das Kreuzloch am Ende eines dunkelgrauen 3L-Kreuzblocks. Sie steht auf beiden Seiten gleich weit vor.
 2. Schiebe auf jedes Ende einen kleinen grauen Kreuzblock. Die runden Löcher sind unten.
 
-### 48 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=39)
+### 49 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=39)
 
-![48 · hang-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-b-join.png)
+![49 · hang-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-b-join.png)
 
 2 × `32054-4`
 
@@ -1204,9 +1230,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Halte diese Einheit an den Motor. Stecke durch jeden kleinen Block einen roten Stift mit Anschlag in den Motor.
 
-### 49 · [LEGO 40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=40)
+### 50 · [LEGO 40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=40)
 
-![49 · motor-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-b-join.png)
+![50 · motor-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-b-join.png)
 
 **EN**
 
@@ -1228,9 +1254,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke das obere Loch des dunkelgrauen Blocks auf den langen blauen Stift an der linken Seite des Roboters.
 2. Die rote Nabe ist beim Schwanz. Halte den Motor bis zum nächsten Schritt.
 
-### 50 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=41)
+### 51 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=41)
 
-![50 · seat-b](../../../../../studio/guides/lessons/cad-tracked/puppy-seat-b.png)
+![51 · seat-b](../../../../../studio/guides/lessons/cad-tracked/puppy-seat-b.png)
 
 1 × `6590-71` · 1 × `6587-28`
 
@@ -1254,9 +1280,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe eine Buchse auf eine dunkelbeige 3L-Achse, bis zur Noppe.
 2. Schiebe die Achse von vorn durch den Kreuzblock in den Motor.
 
-### 51 · [LEGO 43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=43)
+### 52 · [LEGO 43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=43)
 
-![51 · floor](../../../../../studio/guides/lessons/cad-tracked/puppy-floor.png)
+![52 · floor](../../../../../studio/guides/lessons/cad-tracked/puppy-floor.png)
 
 2 × `6558-1` · 2 × `64179-71`
 
@@ -1280,9 +1306,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke zwei lange blaue Stifte neben dem mittleren Loch in eine kurze Seite eines 5 × 7 Rahmens. Höre auf, wenn sie auf einer Seite bündig sind.
 2. Drücke einen zweiten Rahmen darauf.
 
-### 52 · [LEGO 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=44)
+### 53 · [LEGO 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=44)
 
-![52 · floor-red](../../../../../studio/guides/lessons/cad-tracked/puppy-floor-red.png)
+![53 · floor-red](../../../../../studio/guides/lessons/cad-tracked/puppy-floor-red.png)
 
 1 × `32523-4`
 
@@ -1302,9 +1328,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Drücke einen roten 3L-Balken auf die freien Enden der Stifte, innerhalb eines Rahmens.
 
-### 53 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=45)
+### 54 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=45)
 
-![53 · stops](../../../../../studio/guides/lessons/cad-tracked/puppy-stops.png)
+![54 · stops](../../../../../studio/guides/lessons/cad-tracked/puppy-stops.png)
 
 3 × `45590-0` · 1 × `4519-71`
 
@@ -1328,9 +1354,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe drei schwarze Gummiverbinder nebeneinander auf eine 3L-Achse.
 2. Die freien Löcher liegen in einer Linie.
 
-### 54 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=45)
+### 55 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=45)
 
-![54 · stops-join](../../../../../studio/guides/lessons/cad-tracked/puppy-stops-join.png)
+![55 · stops-join](../../../../../studio/guides/lessons/cad-tracked/puppy-stops-join.png)
 
 **EN**
 
@@ -1352,9 +1378,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Senke sie in den Rahmen mit dem roten Balken, an dessen äußerem Ende.
 2. Die freien Löcher liegen in einer Linie mit dem zweiten Loch der Längsseiten.
 
-### 55 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=45)
+### 56 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=45)
 
-![55 · stops-lock](../../../../../studio/guides/lessons/cad-tracked/puppy-stops-lock.png)
+![56 · stops-lock](../../../../../studio/guides/lessons/cad-tracked/puppy-stops-lock.png)
 
 1 × `44294-71`
 
@@ -1374,9 +1400,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Schiebe eine 7L-Achse durch den Rahmen und alle drei Gummiverbinder. Sie steht auf beiden Seiten gleich weit vor.
 
-### 56 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=46)
+### 57 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=46)
 
-![56 · floor-join](../../../../../studio/guides/lessons/cad-tracked/puppy-floor-join.png)
+![57 · floor-join](../../../../../studio/guides/lessons/cad-tracked/puppy-floor-join.png)
 
 **EN**
 
@@ -1394,9 +1420,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Drücke den Boden auf die drei Stifte des linken Motors. Die Gummiverbinder sind beim Schwanz und stehen unten vor.
 
-### 57 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=47)
+### 58 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=47)
 
-![57 · floor-blocks](../../../../../studio/guides/lessons/cad-tracked/puppy-floor-blocks.png)
+![58 · floor-blocks](../../../../../studio/guides/lessons/cad-tracked/puppy-floor-blocks.png)
 
 2 × `32184-0`
 
@@ -1420,9 +1446,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke auf jeder Seite einen schwarzen 3L-Kreuzblock auf die zwei Achsenden.
 2. Sie verbinden Schwanz und Boden.
 
-### 58 · [LEGO 48](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=48)
+### 59 · [LEGO 48](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=48)
 
-![58 · motor-a](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-a.png)
+![59 · motor-a](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-a.png)
 
 1 × `3749-19` · 2 × `6558-1` · 1 × `95658-15`
 
@@ -1450,9 +1476,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Stecke einen beigen Stift mit dem Kreuzende voran in die Mitte der roten Nabe.
 3. Stecke von derselben Seite zwei lange blaue Stifte in die untere Kante des Motors.
 
-### 59 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=49)
+### 60 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=49)
 
-![59 · hang-a](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-a.png)
+![60 · hang-a](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-a.png)
 
 2 × `6536-71` · 1 × `4519-71` · 1 × `42003-72`
 
@@ -1476,9 +1502,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe eine 3L-Achse in das Kreuzloch am Ende eines dunkelgrauen 3L-Kreuzblocks. Sie steht auf beiden Seiten gleich weit vor.
 2. Schiebe auf jedes Ende einen kleinen grauen Kreuzblock. Die runden Löcher sind unten.
 
-### 60 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=49)
+### 61 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=49)
 
-![60 · hang-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-a-join.png)
+![61 · hang-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hang-a-join.png)
 
 2 × `32054-4`
 
@@ -1498,9 +1524,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Halte diese Einheit an den Motor. Stecke durch jeden kleinen Block einen roten Stift mit Anschlag in den Motor.
 
-### 61 · [LEGO 50](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=50)
+### 62 · [LEGO 50](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=50)
 
-![61 · motor-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-a-join.png)
+![62 · motor-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-motor-a-join.png)
 
 **EN**
 
@@ -1522,9 +1548,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke den rechten Motor auf den langen blauen Stift des Roboters.
 2. Stecke gleichzeitig seine drei Stifte in den Boden.
 
-### 62 · [LEGO 51](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=51)
+### 63 · [LEGO 51](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=51)
 
-![62 · seat-a](../../../../../studio/guides/lessons/cad-tracked/puppy-seat-a.png)
+![63 · seat-a](../../../../../studio/guides/lessons/cad-tracked/puppy-seat-a.png)
 
 1 × `6590-71` · 1 × `6587-28`
 
@@ -1550,9 +1576,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 ## Back · Ryggen · Спина · Rücken
 
-### 63 · [LEGO 52](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=52)
+### 64 · [LEGO 52](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=52)
 
-![63 · links](../../../../../studio/guides/lessons/cad-tracked/puppy-links.png)
+![64 · links](../../../../../studio/guides/lessons/cad-tracked/puppy-links.png)
 
 2 × `60483-0` · 2 × `2780-0`
 
@@ -1576,9 +1602,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe auf jedes Ende der oberen Achse einen schwarzen 2L-Balken mit dem Kreuzloch.
 2. Stecke in das andere Loch jedes Balkens einen schwarzen Stift. Die Stifte stehen außen vor.
 
-### 64 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=54)
+### 65 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=54)
 
-![64 · paddle-b](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b.png)
+![65 · paddle-b](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b.png)
 
 2 × `3749-19` · 2 × `32034-0` · 1 × `87086-0`
 
@@ -1602,9 +1628,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke zwei beige Stifte mit dem runden Ende voran hinten in ein kleines schwarzes Paneel.
 2. Schiebe auf jeden Stift einen geraden schwarzen Verbinder.
 
-### 65 · [LEGO 57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=57)
+### 66 · [LEGO 57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=57)
 
-![65 · paddle-b-end](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-end.png)
+![66 · paddle-b-end](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-end.png)
 
 1 × `3673-71` · 1 × `60483-0` · 1 × `32014-0`
 
@@ -1628,9 +1654,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke einen grauen Stift in das Loch eines schwarzen Winkelverbinders.
 2. Drücke einen schwarzen 2L-Balken mit dem runden Loch darauf.
 
-### 66 · [LEGO 57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=57)
+### 67 · [LEGO 57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=57)
 
-![66 · paddle-b-end-pin](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-end-pin.png)
+![67 · paddle-b-end-pin](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-end-pin.png)
 
 1 × `43093-1` · 1 × `32013-0`
 
@@ -1654,9 +1680,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke einen blauen Stift mit dem Kreuzende in das andere Loch des 2L-Balkens.
 2. Drücke einen kurzen schwarzen Verbinder auf den Stift.
 
-### 67 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=56)
+### 68 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=56)
 
-![67 · paddle-b-end-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-end-join.png)
+![68 · paddle-b-end-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-end-join.png)
 
 2 × `32062-4`
 
@@ -1680,9 +1706,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe in jeden geraden Verbinder eine rote 2L-Achse.
 2. Drücke das Endstück auf beide Achsen.
 
-### 68 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=58)
+### 69 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=58)
 
-![68 · paddle-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-join.png)
+![69 · paddle-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-b-join.png)
 
 **EN**
 
@@ -1704,9 +1730,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke das Paneel auf das Achsende und den schwarzen Stift an der linken Seite des Rückens.
 2. Das offene Ende zeigt zum Kopf.
 
-### 69 · [LEGO 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=59)
+### 70 · [LEGO 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=59)
 
-![69 · paddle-a](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a.png)
+![70 · paddle-a](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a.png)
 
 2 × `3749-19` · 2 × `32034-0` · 1 × `87080-0`
 
@@ -1734,9 +1760,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Stecke zwei beige Stifte mit dem runden Ende voran hinten in ein kleines schwarzes Paneel.
 3. Schiebe auf jeden Stift einen geraden schwarzen Verbinder.
 
-### 70 · [LEGO 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=62)
+### 71 · [LEGO 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=62)
 
-![70 · paddle-a-end](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-end.png)
+![71 · paddle-a-end](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-end.png)
 
 1 × `3673-71` · 1 × `60483-0` · 1 × `32014-0`
 
@@ -1760,9 +1786,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke einen grauen Stift in das Loch eines schwarzen Winkelverbinders.
 2. Drücke einen schwarzen 2L-Balken mit dem runden Loch darauf.
 
-### 71 · [LEGO 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=62)
+### 72 · [LEGO 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=62)
 
-![71 · paddle-a-end-pin](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-end-pin.png)
+![72 · paddle-a-end-pin](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-end-pin.png)
 
 1 × `43093-1` · 1 × `32013-0`
 
@@ -1786,9 +1812,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke einen blauen Stift mit dem Kreuzende in das andere Loch des 2L-Balkens.
 2. Drücke einen kurzen schwarzen Verbinder auf den Stift.
 
-### 72 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=61)
+### 73 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=61)
 
-![72 · paddle-a-end-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-end-join.png)
+![73 · paddle-a-end-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-end-join.png)
 
 2 × `32062-4`
 
@@ -1812,9 +1838,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe in jeden geraden Verbinder eine rote 2L-Achse.
 2. Drücke das Endstück auf beide Achsen.
 
-### 73 · [LEGO 63](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=63)
+### 74 · [LEGO 63](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=63)
 
-![73 · paddle-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-join.png)
+![74 · paddle-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-paddle-a-join.png)
 
 **EN**
 
@@ -1838,9 +1864,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 ## Front legs · Forbein · Передние ноги · Vorderbeine
 
-### 74 · [LEGO 64](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=64)
+### 75 · [LEGO 64](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=64)
 
-![74 · fore-a](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a.png)
+![75 · fore-a](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a.png)
 
 4 × `2780-0` · 1 × `32271-71`
 
@@ -1864,9 +1890,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Nimm einen grauen 3 × 7 Winkelbalken. Zähle die Löcher vom Ende des langen Arms.
 2. Stecke schwarze Stifte von einer Seite in die Löcher 2 und 4 und von der anderen in 5 und 7.
 
-### 75 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=65)
+### 76 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=65)
 
-![75 · fore-a-long](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-long.png)
+![76 · fore-a-long](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-long.png)
 
 3 × `2780-0` · 1 × `32524-71` · 1 × `40490-71`
 
@@ -1890,9 +1916,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke schwarze Stifte in die Löcher 1, 6 und 9 eines 9L-Balkens.
 2. Drücke einen 7L-Balken auf die Stifte in den Löchern 1 und 6. Sein erstes Loch bleibt oben frei.
 
-### 76 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=65)
+### 77 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=65)
 
-![76 · fore-a-long-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-long-join.png)
+![77 · fore-a-long-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-long-join.png)
 
 **EN**
 
@@ -1910,9 +1936,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Drücke das freie Loch des 7L-Balkens auf den Stift in Loch 5 des Winkelbalkens.
 
-### 77 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=66)
+### 78 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=66)
 
-![77 · fore-a-elbow](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-elbow.png)
+![78 · fore-a-elbow](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-elbow.png)
 
 1 × `43093-1` · 1 × `32271-71` · 1 × `32062-4`
 
@@ -1940,9 +1966,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Drücke diesen Balken auf den freien schwarzen Stift.
 3. Sichere beide kurzen Enden mit einer roten 2L-Achse.
 
-### 78 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=67)
+### 79 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=67)
 
-![78 · fore-a-back](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-back.png)
+![79 · fore-a-back](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-back.png)
 
 2 × `2780-0` · 1 × `6558-1` · 1 × `40490-71`
 
@@ -1966,9 +1992,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke einen schwarzen Stift in Loch 2 eines weiteren 9L-Balkens. Stecke von der anderen Seite einen in Loch 7.
 2. Schiebe einen langen blauen Stift durch Loch 9. Er steht auf beiden Seiten gleich weit vor.
 
-### 79 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=67)
+### 80 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=67)
 
-![79 · fore-a-back-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-back-join.png)
+![80 · fore-a-back-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-back-join.png)
 
 1 × `32523-0`
 
@@ -1992,9 +2018,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke diesen Balken an das Bein: sein schwarzer Stift in Loch 2, der blaue Stift des Beins in Loch 6.
 2. Drücke am Fuß einen schwarzen 3L-Balken auf die zwei Stifte.
 
-### 80 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=69)
+### 81 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=69)
 
-![80 · fore-a-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-wheel.png)
+![81 · fore-a-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-wheel.png)
 
 1 × `2815-0` · 1 × `43093-1` · 1 × `4185a-72`
 
@@ -2018,9 +2044,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke einen schwarzen Reifen auf ein graues Rad.
 2. Stecke einen blauen Stift mit dem Kreuzende in die Mitte.
 
-### 81 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=69)
+### 82 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=69)
 
-![81 · fore-a-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-wheel-join.png)
+![82 · fore-a-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-wheel-join.png)
 
 **EN**
 
@@ -2042,9 +2068,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke das Rad innen an das Bein.
 2. Der blaue Stift kommt in das Loch zwischen den zwei Stiften des Beins. Diese passen in zwei Löcher des Rads.
 
-### 82 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=70)
+### 83 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=70)
 
-![82 · fore-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-join.png)
+![83 · fore-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-a-join.png)
 
 **EN**
 
@@ -2066,9 +2092,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke die zwei freien schwarzen Stifte in die untere Kante des rechten Motors.
 2. Das Rad ist innen, der Fuß zeigt nach unten.
 
-### 83 · [LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=71)
+### 84 · [LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=71)
 
-![83 · cross](../../../../../studio/guides/lessons/cad-tracked/puppy-cross.png)
+![84 · cross](../../../../../studio/guides/lessons/cad-tracked/puppy-cross.png)
 
 2 × `55615-71` · 1 × `32525-71`
 
@@ -2088,9 +2114,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Stecke von unten in die Löcher 1 und 3 an jedem Ende eines 11L-Balkens einen grauen Eckverbinder mit vier Stiften.
 
-### 84 · [LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=71)
+### 85 · [LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=71)
 
-![84 · cross-join](../../../../../studio/guides/lessons/cad-tracked/puppy-cross-join.png)
+![85 · cross-join](../../../../../studio/guides/lessons/cad-tracked/puppy-cross-join.png)
 
 **EN**
 
@@ -2112,9 +2138,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke die zwei freien Stifte eines Eckverbinders von innen in das rechte Vorderbein.
 2. Sie kommen in die Löcher 1 und 3 des vorderen Balkens, von oben gezählt.
 
-### 85 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=72)
+### 86 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=72)
 
-![85 · fore-b](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b.png)
+![86 · fore-b](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b.png)
 
 4 × `2780-0` · 1 × `32271-71`
 
@@ -2142,9 +2168,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Nimm einen grauen 3 × 7 Winkelbalken. Zähle die Löcher vom Ende des langen Arms.
 3. Stecke schwarze Stifte von einer Seite in die Löcher 2 und 4 und von der anderen in 5 und 7.
 
-### 86 · [LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=73)
+### 87 · [LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=73)
 
-![86 · fore-b-long](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-long.png)
+![87 · fore-b-long](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-long.png)
 
 3 × `2780-0` · 1 × `32524-71` · 1 × `40490-71`
 
@@ -2168,9 +2194,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke schwarze Stifte in die Löcher 1, 6 und 9 eines 9L-Balkens.
 2. Drücke einen 7L-Balken auf die Stifte in den Löchern 1 und 6. Sein erstes Loch bleibt oben frei.
 
-### 87 · [LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=73)
+### 88 · [LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=73)
 
-![87 · fore-b-long-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-long-join.png)
+![88 · fore-b-long-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-long-join.png)
 
 **EN**
 
@@ -2188,9 +2214,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Drücke das freie Loch des 7L-Balkens auf den Stift in Loch 5 des Winkelbalkens.
 
-### 88 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=74)
+### 89 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=74)
 
-![88 · fore-b-elbow](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-elbow.png)
+![89 · fore-b-elbow](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-elbow.png)
 
 1 × `43093-1` · 1 × `32271-71` · 1 × `32062-4`
 
@@ -2218,9 +2244,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Drücke diesen Balken auf den freien schwarzen Stift.
 3. Sichere beide kurzen Enden mit einer roten 2L-Achse.
 
-### 89 · [LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=75)
+### 90 · [LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=75)
 
-![89 · fore-b-back](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-back.png)
+![90 · fore-b-back](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-back.png)
 
 2 × `2780-0` · 1 × `6558-1` · 1 × `40490-71`
 
@@ -2244,9 +2270,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke einen schwarzen Stift in Loch 2 eines weiteren 9L-Balkens. Stecke von der anderen Seite einen in Loch 7.
 2. Schiebe einen langen blauen Stift durch Loch 9. Er steht auf beiden Seiten gleich weit vor.
 
-### 90 · [LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=75)
+### 91 · [LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=75)
 
-![90 · fore-b-back-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-back-join.png)
+![91 · fore-b-back-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-back-join.png)
 
 1 × `32523-0`
 
@@ -2270,9 +2296,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke diesen Balken an das Bein: sein schwarzer Stift in Loch 2, der blaue Stift des Beins in Loch 6.
 2. Drücke am Fuß einen schwarzen 3L-Balken auf die zwei Stifte.
 
-### 91 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=77)
+### 92 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=77)
 
-![91 · fore-b-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-wheel.png)
+![92 · fore-b-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-wheel.png)
 
 1 × `2815-0` · 1 × `43093-1` · 1 × `4185a-72`
 
@@ -2296,9 +2322,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke einen schwarzen Reifen auf ein graues Rad.
 2. Stecke einen blauen Stift mit dem Kreuzende in die Mitte.
 
-### 92 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=77)
+### 93 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=77)
 
-![92 · fore-b-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-wheel-join.png)
+![93 · fore-b-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-wheel-join.png)
 
 **EN**
 
@@ -2320,9 +2346,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke das Rad innen an das Bein.
 2. Der blaue Stift kommt in das Loch zwischen den zwei Stiften des Beins. Diese passen in zwei Löcher des Rads.
 
-### 93 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=78)
+### 94 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=78)
 
-![93 · fore-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-join.png)
+![94 · fore-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-fore-b-join.png)
 
 **EN**
 
@@ -2346,9 +2372,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 ## Hind legs · Bakbein · Задние ноги · Hinterbeine
 
-### 94 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=79)
+### 95 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=79)
 
-![94 · hind-b](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b.png)
+![95 · hind-b](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b.png)
 
 3 × `2780-0` · 1 × `32316-71`
 
@@ -2368,9 +2394,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Stecke schwarze Stifte in die Löcher 2, 3 und 5 eines 5L-Balkens, alle von derselben Seite.
 
-### 95 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=80)
+### 96 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=80)
 
-![95 · hind-b-foot](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-foot.png)
+![96 · hind-b-foot](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-foot.png)
 
 2 × `43093-1` · 1 × `60484-0`
 
@@ -2394,9 +2420,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke einen schwarzen T-Balken auf die Stifte in den Löchern 3 und 5.
 2. Stecke von hinten in jedes Ende des T einen blauen Stift, rundes Ende voran.
 
-### 96 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=81)
+### 97 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=81)
 
-![96 · hind-b-bent](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-bent.png)
+![97 · hind-b-bent](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-bent.png)
 
 1 × `32009-15` · 1 × `6629-0`
 
@@ -2424,9 +2450,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Drücke einen schwarzen 4 × 6 Winkelbalken ebenso auf den anderen.
 3. Beide Knicke zeigen in dieselbe Richtung.
 
-### 97 · [LEGO 82](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=82)
+### 98 · [LEGO 82](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=82)
 
-![97 · hind-b-knee](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-knee.png)
+![98 · hind-b-knee](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-knee.png)
 
 2 × `2780-0` · 1 × `60484-0`
 
@@ -2450,9 +2476,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke je einen schwarzen Stift in den weißen und in den schwarzen Balken, ein Loch über dem Ende des 5L-Balkens.
 2. Drücke einen weiteren schwarzen T-Balken kopfüber auf alle drei Stifte.
 
-### 98 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=85)
+### 99 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=85)
 
-![98 · hind-b-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-wheel.png)
+![99 · hind-b-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-wheel.png)
 
 1 × `2815-0` · 1 × `3749-19` · 1 × `4185a-72`
 
@@ -2476,9 +2502,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke einen schwarzen Reifen auf ein graues Rad.
 2. Stecke einen beigen Stift mit dem Kreuzende in die Mitte.
 
-### 99 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=85)
+### 100 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=85)
 
-![99 · hind-b-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-wheel-join.png)
+![100 · hind-b-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-wheel-join.png)
 
 1 × `2780-0` · 1 × `43093-1`
 
@@ -2506,9 +2532,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Stecke von innen einen blauen Stift mit dem Kreuzende voran in das Endloch des weißen Balkens.
 3. Stecke einen schwarzen Stift in sein drittes Loch.
 
-### 100 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=86)
+### 101 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=86)
 
-![100 · hind-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-join.png)
+![101 · hind-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-join.png)
 
 **EN**
 
@@ -2530,9 +2556,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drehe die rote Nabe des linken Motors, bis zwei ihrer Löcher zu den Stiften passen.
 2. Stecke beide Stifte hinein. Das Rad ist innen, das Bein zeigt nach unten.
 
-### 101 · [LEGO 87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=87)
+### 102 · [LEGO 87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=87)
 
-![101 · hind-b-axle](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-axle.png)
+![102 · hind-b-axle](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-b-axle.png)
 
 1 × `3705-0` · 1 × `94925-71`
 
@@ -2556,9 +2582,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe eine schwarze 4L-Achse in ein graues Zahnrad mit 16 Zähnen, bis sie außen bündig ist.
 2. Schiebe die Achse durch das Bein in die Mitte der Nabe.
 
-### 102 · [LEGO 88](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=88)
+### 103 · [LEGO 88](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=88)
 
-![102 · hind-a](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a.png)
+![103 · hind-a](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a.png)
 
 3 × `2780-0` · 1 × `32316-71`
 
@@ -2582,9 +2608,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Baue das rechte Hinterbein spiegelverkehrt.
 2. Stecke schwarze Stifte in die Löcher 2, 3 und 5 eines 5L-Balkens, alle von derselben Seite.
 
-### 103 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=89)
+### 104 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=89)
 
-![103 · hind-a-foot](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-foot.png)
+![104 · hind-a-foot](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-foot.png)
 
 2 × `43093-1` · 1 × `60484-0`
 
@@ -2608,9 +2634,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke einen schwarzen T-Balken auf die Stifte in den Löchern 3 und 5.
 2. Stecke von hinten in jedes Ende des T einen blauen Stift, rundes Ende voran.
 
-### 104 · [LEGO 90](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=90)
+### 105 · [LEGO 90](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=90)
 
-![104 · hind-a-bent](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-bent.png)
+![105 · hind-a-bent](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-bent.png)
 
 1 × `32009-15` · 1 × `6629-0`
 
@@ -2638,9 +2664,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Drücke einen schwarzen 4 × 6 Winkelbalken ebenso auf den anderen.
 3. Beide Knicke zeigen in dieselbe Richtung.
 
-### 105 · [LEGO 91](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=91)
+### 106 · [LEGO 91](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=91)
 
-![105 · hind-a-knee](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-knee.png)
+![106 · hind-a-knee](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-knee.png)
 
 2 × `2780-0` · 1 × `60484-0`
 
@@ -2664,9 +2690,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke je einen schwarzen Stift in den weißen und in den schwarzen Balken, ein Loch über dem Ende des 5L-Balkens.
 2. Drücke einen weiteren schwarzen T-Balken kopfüber auf alle drei Stifte.
 
-### 106 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=94)
+### 107 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=94)
 
-![106 · hind-a-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-wheel.png)
+![107 · hind-a-wheel](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-wheel.png)
 
 1 × `2815-0` · 1 × `3749-19` · 1 × `4185a-72`
 
@@ -2690,9 +2716,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke einen schwarzen Reifen auf ein graues Rad.
 2. Stecke einen beigen Stift mit dem Kreuzende in die Mitte.
 
-### 107 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=94)
+### 108 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=94)
 
-![107 · hind-a-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-wheel-join.png)
+![108 · hind-a-wheel-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-wheel-join.png)
 
 1 × `2780-0` · 1 × `43093-1`
 
@@ -2720,9 +2746,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Stecke von innen einen blauen Stift mit dem Kreuzende voran in das Endloch des weißen Balkens.
 3. Stecke einen schwarzen Stift in sein drittes Loch.
 
-### 108 · [LEGO 95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=95)
+### 109 · [LEGO 95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=95)
 
-![108 · hind-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-join.png)
+![109 · hind-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-join.png)
 
 **EN**
 
@@ -2744,9 +2770,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drehe die rote Nabe des rechten Motors genauso und stecke beide Stifte hinein.
 2. Beide Hinterbeine stehen im selben Winkel.
 
-### 109 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=96)
+### 110 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=96)
 
-![109 · hind-a-axle](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-axle.png)
+![110 · hind-a-axle](../../../../../studio/guides/lessons/cad-tracked/puppy-hind-a-axle.png)
 
 1 × `3705-0` · 1 × `94925-71`
 
@@ -2770,9 +2796,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe eine schwarze 4L-Achse in ein graues Zahnrad mit 16 Zähnen, bis sie außen bündig ist.
 2. Schiebe die Achse durch das Bein in die Mitte der Nabe.
 
-### 110 · [LEGO 97](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=97)
+### 111 · [LEGO 97](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=97)
 
-![110 · lead-a](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-a.png)
+![111 · lead-a](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-a.png)
 
 1 × 25 cm · A
 
@@ -2792,35 +2818,35 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Stecke ein Ende eines 25-cm-Kabels in den rechten Motor, bis es klickt.
 
-### 111 · [LEGO 98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=98)
+### 112 · [LEGO 98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=98)
 
-![111 · fold](../../../../../studio/guides/lessons/cad-tracked/puppy-fold.png)
+![112 · fold](../../../../../studio/guides/lessons/cad-tracked/puppy-fold.png)
 
 **EN**
 
 1. Lift both cables up in front of the large gears and lay them back over the robot.
-2. The cable of the small motor runs in the middle, that of the right motor outside the large gears.
+2. The cable of the medium motor runs in the middle, that of the right motor outside the large gears.
 
 **NB**
 
 1. Løft begge kablene opp foran de store tannhjulene og legg dem bakover over roboten.
-2. Kabelen fra den lille motoren går i midten, den fra høyre motor på utsiden av de store tannhjulene.
+2. Kabelen fra den mellomstore motoren går i midten, den fra høyre motor på utsiden av de store tannhjulene.
 
 **RU**
 
 1. Поднимите оба кабеля перед большими шестернями и откиньте их назад на робота.
-2. Кабель малого мотора идёт посередине, кабель правого мотора — снаружи от больших шестерён.
+2. Кабель среднего мотора идёт посередине, кабель правого мотора — снаружи от больших шестерён.
 
 **DE**
 
 1. Hebe beide Kabel vor den großen Zahnrädern hoch und lege sie nach hinten über den Roboter.
-2. Das Kabel des kleinen Motors läuft in der Mitte, das des rechten Motors außen an den großen Zahnrädern vorbei.
+2. Das Kabel des mittleren Motors läuft in der Mitte, das des rechten Motors außen an den großen Zahnrädern vorbei.
 
 ## Head · Hode · Голова · Kopf
 
-### 112 · [LEGO 99](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=99)
+### 113 · [LEGO 99](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=99)
 
-![112 · head-a](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a.png)
+![113 · head-a](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a.png)
 
 1 × `2780-0` · 1 × `4519-71` · 1 × `6558-1` · 1 × `32348-15`
 
@@ -2848,9 +2874,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Schiebe eine 3L-Achse in das Kreuzloch am Ende und einen langen blauen Stift in das Loch daneben.
 3. Stecke einen schwarzen Stift in das Eckloch.
 
-### 113 · [LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=100)
+### 114 · [LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=100)
 
-![113 · head-a-rail](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-rail.png)
+![114 · head-a-rail](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-rail.png)
 
 1 × `41239-71`
 
@@ -2870,9 +2896,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Drücke die Löcher 7, 9 und 10 eines 13L-Balkens auf den schwarzen Stift, den blauen Stift und die Achse.
 
-### 114 · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=101)
+### 115 · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=101)
 
-![114 · head-a-pins](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-pins.png)
+![115 · head-a-pins](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-pins.png)
 
 2 × `2780-0` · 2 × `6558-1`
 
@@ -2896,9 +2922,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke schwarze Stifte in die Löcher 2 und 3 des 13L-Balkens.
 2. Schiebe lange blaue Stifte durch die Löcher 11 und 12. Sie stehen auf beiden Seiten gleich weit vor.
 
-### 115 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=102)
+### 116 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=102)
 
-![115 · head-a-blocks](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-blocks.png)
+![116 · head-a-blocks](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-blocks.png)
 
 1 × `32140-4` · 2 × `42003-72`
 
@@ -2922,9 +2948,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke auf jedes Stiftpaar einen dunkelgrauen 3L-Kreuzblock. Die Kreuzlöcher liegen außen zu den Enden hin.
 2. Drücke einen roten L-Balken auf die Achse und den blauen Stift daneben.
 
-### 116 · [LEGO 103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=103)
+### 117 · [LEGO 103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=103)
 
-![116 · head-a-stops](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-stops.png)
+![117 · head-a-stops](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-stops.png)
 
 2 × `32062-4` · 2 × `32054-4`
 
@@ -2948,9 +2974,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe in das Kreuzloch jedes dunkelgrauen Blocks eine rote 2L-Achse.
 2. Schiebe auf jede Achse einen roten Stift mit Anschlag, Anschlag voran.
 
-### 117 · [LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=104)
+### 118 · [LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=104)
 
-![117 · colour-axle](../../../../../studio/guides/lessons/cad-tracked/puppy-colour-axle.png)
+![118 · colour-axle](../../../../../studio/guides/lessons/cad-tracked/puppy-colour-axle.png)
 
 1 × `32073-71` · 1 × `6590-71` · 1 × `32140-4`
 
@@ -2974,9 +3000,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe eine 5L-Achse bündig in das Kreuzloch am Ende des langen Arms eines weiteren roten L-Balkens.
 2. Schiebe eine Buchse darauf.
 
-### 118 · [LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=104)
+### 119 · [LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=104)
 
-![118 · colour-sensor](../../../../../studio/guides/lessons/cad-tracked/puppy-colour-sensor.png)
+![119 · colour-sensor](../../../../../studio/guides/lessons/cad-tracked/puppy-colour-sensor.png)
 
 1 × `95650-71` · 1 × `6590-71`
 
@@ -3000,9 +3026,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe den Farbsensor und noch eine Buchse auf die Achse.
 2. Der Sensor zeigt in dieselbe Richtung wie im Bild.
 
-### 119 · [LEGO 105](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=105)
+### 120 · [LEGO 105](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=105)
 
-![119 · colour-join](../../../../../studio/guides/lessons/cad-tracked/puppy-colour-join.png)
+![120 · colour-join](../../../../../studio/guides/lessons/cad-tracked/puppy-colour-join.png)
 
 **EN**
 
@@ -3020,9 +3046,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Schiebe die Achse in den roten L-Balken an der rechten Seite des Kopfes.
 
-### 120 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=106)
+### 121 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=106)
 
-![120 · head-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-join.png)
+![121 · head-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-head-a-join.png)
 
 **EN**
 
@@ -3044,9 +3070,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Prüfe, dass die Kreuze in den großen Zahnrädern noch aufrecht stehen.
 2. Schiebe das Kreuzloch am Ende des weißen Balkens auf das rechte Ende der schwarzen 10L-Achse. Dieser Arm liegt waagerecht.
 
-### 121 · [LEGO 107](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=107)
+### 122 · [LEGO 107](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=107)
 
-![121 · strap-a](../../../../../studio/guides/lessons/cad-tracked/puppy-strap-a.png)
+![122 · strap-a](../../../../../studio/guides/lessons/cad-tracked/puppy-strap-a.png)
 
 1 × `32449-0`
 
@@ -3066,9 +3092,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Schiebe einen dünnen schwarzen 4L-Balken auf das Ende der Achse. Er zeigt nach vorn, in einer Linie mit dem grauen Körperbalken.
 
-### 122 · [LEGO 108](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=108)
+### 123 · [LEGO 108](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=108)
 
-![122 · lead-d](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-d.png)
+![123 · lead-d](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-d.png)
 
 1 × 25 cm · D
 
@@ -3092,9 +3118,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke ein Ende eines 25-cm-Kabels in den linken Motor, bis es klickt.
 2. Führe es vor dem grauen Körperbalken nach oben und lege es links nach hinten.
 
-### 123 · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=109)
+### 124 · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=109)
 
-![123 · head-b](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b.png)
+![124 · head-b](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b.png)
 
 1 × `2780-0` · 1 × `4519-71` · 1 × `6558-1` · 1 × `32348-15`
 
@@ -3122,9 +3148,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Schiebe eine 3L-Achse in das Kreuzloch am Ende und einen langen blauen Stift in das Loch daneben.
 3. Stecke einen schwarzen Stift in das Eckloch.
 
-### 124 · [LEGO 110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=110)
+### 125 · [LEGO 110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=110)
 
-![124 · head-b-rail](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-rail.png)
+![125 · head-b-rail](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-rail.png)
 
 1 × `41239-71`
 
@@ -3144,9 +3170,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Drücke die Löcher 7, 9 und 10 eines 13L-Balkens auf den schwarzen Stift, den blauen Stift und die Achse.
 
-### 125 · [LEGO 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=111)
+### 126 · [LEGO 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=111)
 
-![125 · head-b-pins](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-pins.png)
+![126 · head-b-pins](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-pins.png)
 
 2 × `2780-0` · 2 × `6558-1`
 
@@ -3170,9 +3196,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke schwarze Stifte in die Löcher 2 und 3 des 13L-Balkens.
 2. Schiebe lange blaue Stifte durch die Löcher 11 und 12. Sie stehen auf beiden Seiten gleich weit vor.
 
-### 126 · [LEGO 112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=112)
+### 127 · [LEGO 112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=112)
 
-![126 · head-b-blocks](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-blocks.png)
+![127 · head-b-blocks](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-blocks.png)
 
 2 × `42003-72`
 
@@ -3196,9 +3222,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Drücke auf jedes Stiftpaar einen dunkelgrauen 3L-Kreuzblock. Die Kreuzlöcher liegen außen zu den Enden hin.
 2. Die Achse und der Stift in der Mitte bleiben frei.
 
-### 127 · [LEGO 113](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=113)
+### 128 · [LEGO 113](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=113)
 
-![127 · head-b-stops](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-stops.png)
+![128 · head-b-stops](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-stops.png)
 
 2 × `32062-4` · 2 × `32054-4`
 
@@ -3222,9 +3248,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe in das Kreuzloch jedes dunkelgrauen Blocks eine rote 2L-Achse.
 2. Schiebe auf jede Achse einen roten Stift mit Anschlag, Anschlag voran.
 
-### 128 · [LEGO 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=114)
+### 129 · [LEGO 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=114)
 
-![128 · head-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-join.png)
+![129 · head-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-head-b-join.png)
 
 **EN**
 
@@ -3246,9 +3272,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Schiebe den weißen Balken auf das linke Ende der schwarzen 10L-Achse. Das linke Kabel bleibt zwischen Körperbalken und Kopf.
 2. Schiebe die 3L-Achse und den blauen Stift in den roten L-Balken.
 
-### 129 · [LEGO 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=115)
+### 130 · [LEGO 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=115)
 
-![129 · strap-b](../../../../../studio/guides/lessons/cad-tracked/puppy-strap-b.png)
+![130 · strap-b](../../../../../studio/guides/lessons/cad-tracked/puppy-strap-b.png)
 
 1 × `32449-0`
 
@@ -3268,9 +3294,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Schiebe den zweiten dünnen schwarzen 4L-Balken auf das linke Ende der Achse, ebenfalls in einer Linie mit dem grauen Körperbalken.
 
-### 130 · [LEGO 116](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=116)
+### 131 · [LEGO 116](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=116)
 
-![130 · head-side-pins](../../../../../studio/guides/lessons/cad-tracked/puppy-head-side-pins.png)
+![131 · head-side-pins](../../../../../studio/guides/lessons/cad-tracked/puppy-head-side-pins.png)
 
 4 × `6558-1`
 
@@ -3294,9 +3320,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke von außen lange blaue Stifte in die Löcher 4 und 5 beider 13L-Balken, von oben gezählt.
 2. Innen sind sie bündig.
 
-### 131 · [LEGO 117](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=117)
+### 132 · [LEGO 117](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=117)
 
-![131 · lead-4](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-4.png)
+![132 · lead-4](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-4.png)
 
 1 × 25 cm · 4
 
@@ -3322,9 +3348,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 ## EV3, cables and ears · EV3, kabler og ører · EV3, кабели и уши · EV3, Kabel und Ohren
 
-### 132 · [LEGO 118](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=118)
+### 133 · [LEGO 118](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=118)
 
-![132 · battery](../../../../../studio/guides/lessons/cad-tracked/puppy-battery.png)
+![133 · battery](../../../../../studio/guides/lessons/cad-tracked/puppy-battery.png)
 
 1 × `95656-71` · 1 × `99141c01-15`
 
@@ -3348,9 +3374,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Setze den Akku in die Rückseite des EV3 ein.
 2. Drücke ihn an, bis beide Clips klicken.
 
-### 133 · [LEGO 119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=119)
+### 134 · [LEGO 119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=119)
 
-![133 · brick](../../../../../studio/guides/lessons/cad-tracked/puppy-brick.png)
+![134 · brick](../../../../../studio/guides/lessons/cad-tracked/puppy-brick.png)
 
 **EN**
 
@@ -3372,9 +3398,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Halte alle Kabel hinter dem Kopf aus dem Weg.
 2. Drücke den EV3 auf die vier roten Stifte. Die Anschlüsse A bis D sind oben.
 
-### 134 · [LEGO 119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=119)
+### 135 · [LEGO 119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=119)
 
-![134 · port-c](../../../../../studio/guides/lessons/cad-tracked/puppy-port-c.png)
+![135 · port-c](../../../../../studio/guides/lessons/cad-tracked/puppy-port-c.png)
 
 **EN**
 
@@ -3396,9 +3422,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Nimm das Kabel des mittleren Motors, in der Mitte hinter dem EV3.
 2. Führe es in einem Bogen nach oben und stecke es in Anschluss C, bis es klickt.
 
-### 135 · [LEGO 120](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=120)
+### 136 · [LEGO 120](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=120)
 
-![135 · port-4](../../../../../studio/guides/lessons/cad-tracked/puppy-port-4.png)
+![136 · port-4](../../../../../studio/guides/lessons/cad-tracked/puppy-port-4.png)
 
 **EN**
 
@@ -3424,9 +3450,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Führe es zwischen diesem Balken und dem EV3 nach unten.
 3. Stecke es in Eingang 4, bis es klickt.
 
-### 136 · [LEGO 121](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=121)
+### 137 · [LEGO 121](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=121)
 
-![136 · temple-b](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-b.png)
+![137 · temple-b](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-b.png)
 
 2 × `41678-0`
 
@@ -3446,9 +3472,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Schiebe auf jedes Paar langer blauer Stifte einen schwarzen 2 × 2 Kreuzblock, einen oben und einen unten.
 
-### 137 · [LEGO 122](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=122)
+### 138 · [LEGO 122](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=122)
 
-![137 · port-d](../../../../../studio/guides/lessons/cad-tracked/puppy-port-d.png)
+![138 · port-d](../../../../../studio/guides/lessons/cad-tracked/puppy-port-d.png)
 
 **EN**
 
@@ -3470,9 +3496,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Nimm das Kabel des linken Motors.
 2. Führe es in einem Bogen nach oben und stecke es in Anschluss D, bis es klickt.
 
-### 138 · [LEGO 123](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=123)
+### 139 · [LEGO 123](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=123)
 
-![138 · temple-b-beam](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-b-beam.png)
+![139 · temple-b-beam](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-b-beam.png)
 
 1 × `2780-0` · 1 × `32526-15`
 
@@ -3496,9 +3522,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke wie gezeigt einen schwarzen Stift in die Seite des EV3.
 2. Drücke einen weißen 3 × 5 L-Balken auf diesen Stift und die zwei oberen blauen Stifte.
 
-### 139 · [LEGO 124](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=124)
+### 140 · [LEGO 124](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=124)
 
-![139 · ear-b](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-b.png)
+![140 · ear-b](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-b.png)
 
 1 × `87082-71` · 1 × `62462-71` · 1 × `64392-0`
 
@@ -3522,9 +3548,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Nimm ein großes schwarzes Paneel. Stecke einen grauen Stift mit Loch in der Mitte innen in das Endloch.
 2. Schiebe auf das andere Ende des Stifts ein graues Rohr.
 
-### 140 · [LEGO 125](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=125)
+### 141 · [LEGO 125](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=125)
 
-![140 · ear-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-b-join.png)
+![141 · ear-b-join](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-b-join.png)
 
 1 × `3673-71`
 
@@ -3548,9 +3574,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke wie gezeigt einen grauen Stift über dem weißen Balken in die Seite des EV3.
 2. Drücke das Ohr mit dem mittleren Loch darauf. Die Spitze zeigt nach unten.
 
-### 141 · [LEGO 126](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=126)
+### 142 · [LEGO 126](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=126)
 
-![141 · lead-1](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-1.png)
+![142 · lead-1](../../../../../studio/guides/lessons/cad-tracked/puppy-lead-1.png)
 
 1 × 25 cm · 1
 
@@ -3570,9 +3596,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Stecke ein Ende des letzten 25-cm-Kabels in den Berührungssensor auf dem Rücken, bis es klickt.
 
-### 142 · [LEGO 127](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=127)
+### 143 · [LEGO 127](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=127)
 
-![142 · port-1](../../../../../studio/guides/lessons/cad-tracked/puppy-port-1.png)
+![143 · port-1](../../../../../studio/guides/lessons/cad-tracked/puppy-port-1.png)
 
 **EN**
 
@@ -3598,9 +3624,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Führe es zwischen 13L-Balken und EV3 zur Unterseite.
 3. Stecke es in Eingang 1, bis es klickt.
 
-### 143 · [LEGO 128](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=128)
+### 144 · [LEGO 128](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=128)
 
-![143 · port-a](../../../../../studio/guides/lessons/cad-tracked/puppy-port-a.png)
+![144 · port-a](../../../../../studio/guides/lessons/cad-tracked/puppy-port-a.png)
 
 **EN**
 
@@ -3622,9 +3648,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Nimm das Kabel des rechten Motors.
 2. Führe es in einem Bogen nach oben und stecke es in Anschluss A, bis es klickt.
 
-### 144 · [LEGO 129](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=129)
+### 145 · [LEGO 129](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=129)
 
-![144 · temple-a](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-a.png)
+![145 · temple-a](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-a.png)
 
 2 × `41678-0`
 
@@ -3644,9 +3670,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Schiebe auf jedes Paar langer blauer Stifte einen schwarzen 2 × 2 Kreuzblock, einen oben und einen unten.
 
-### 145 · [LEGO 131](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=131)
+### 146 · [LEGO 130](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=130)
 
-![145 · temple-a-beam](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-a-beam.png)
+![146 · temple-a-beam](../../../../../studio/guides/lessons/cad-tracked/puppy-temple-a-beam.png)
 
 1 × `2780-0` · 1 × `32526-15`
 
@@ -3670,9 +3696,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke wie gezeigt einen schwarzen Stift in die Seite des EV3.
 2. Drücke einen weißen 3 × 5 L-Balken auf diesen Stift und die zwei oberen blauen Stifte.
 
-### 146 · [LEGO 131](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=131)
+### 147 · [LEGO 131](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=131)
 
-![146 · ear-a](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-a.png)
+![147 · ear-a](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-a.png)
 
 1 × `87082-71` · 1 × `62462-71` · 1 × `64682-0`
 
@@ -3700,9 +3726,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 2. Nimm ein großes schwarzes Paneel. Stecke einen grauen Stift mit Loch in der Mitte innen in das Endloch.
 3. Schiebe auf das andere Ende des Stifts ein graues Rohr.
 
-### 147 · [LEGO 132](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=132)
+### 148 · [LEGO 132](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=132)
 
-![147 · ear-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-a-join.png)
+![148 · ear-a-join](../../../../../studio/guides/lessons/cad-tracked/puppy-ear-a-join.png)
 
 1 × `3673-71`
 
@@ -3726,9 +3752,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Stecke wie gezeigt einen grauen Stift über dem weißen Balken in die Seite des EV3.
 2. Drücke das Ohr mit dem mittleren Loch darauf. Die Spitze zeigt nach unten.
 
-### 148 · [LEGO 133](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=133)
+### 149 · [LEGO 133](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=133)
 
-![148 · finish](../../../../../studio/guides/lessons/cad-tracked/puppy-finish.png)
+![149 · finish](../../../../../studio/guides/lessons/cad-tracked/puppy-finish.png)
 
 **EN**
 
@@ -3746,9 +3772,9 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Lege den Knochen vor Puppy. Der Farbsensor unter dem Kopf erkennt seine Farben.
 
-### 149 · [LEGO 134](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=134)
+### 150 · [LEGO 134](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=134)
 
-![149 · start](../../../../../studio/guides/lessons/cad-tracked/puppy-start.png)
+![150 · start](../../../../../studio/guides/lessons/cad-tracked/puppy-start.png)
 
 **EN**
 
@@ -3769,3 +3795,31 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Startposition: Der dünne schwarze Balken am Hals liegt in einer Linie mit dem grauen Körperbalken.
 2. Wenn nicht, öffne auf dem EV3 Motor Control und fahre Motor C, bis es stimmt. Drehe den Kopf nie von Hand.
+
+### 151 · [LEGO 134](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=134)
+
+![151 · sit](../../../../../studio/guides/lessons/cad-tracked/puppy-sit.png)
+
+**EN**
+
+1. Before you start the program, let Puppy sit down.
+2. Fold both hind legs forward by hand until the black rubber connectors at the back rest on the table.
+3. No program may be running while you do this.
+
+**NB**
+
+1. La Puppy sette seg før du starter programmet.
+2. Fold begge bakbeina fremover for hånd til de svarte gummikoblingene bak hviler på bordet.
+3. Ingen programmer må kjøre mens du gjør dette.
+
+**RU**
+
+1. Перед запуском программы усадите Puppy.
+2. Сложите руками обе задние ноги вперёд, пока чёрные резиновые муфты сзади не лягут на стол.
+3. В это время никакая программа не должна работать.
+
+**DE**
+
+1. Setze Puppy hin, bevor du das Programm startest.
+2. Klappe beide Hinterbeine von Hand nach vorn, bis die schwarzen Gummiverbinder hinten auf dem Tisch liegen.
+3. Dabei darf kein Programm laufen.

@@ -1,6 +1,8 @@
 """Puppy's leg and head directions. No robot is connected."""
 
+import json
 from pathlib import Path
+import re
 from unittest import TestCase
 
 from models import PROFILES, Puppy, robot_for
@@ -18,7 +20,7 @@ class PuppyTests(TestCase):
     def placed(self, name):
         return [[float(v) for v in row[2:14]] for row in self.rows if row[:1] == ["1"] and row[14] == name]
 
-    def test_stretch_rises_from_lying_and_returns(self):
+    def test_stretch_rises_from_sitting_and_returns(self):
         """A large motor turns its hub about its own -x axis. LDraw's y points down."""
         (sensor,), motors = self.placed("95650.dat"), self.placed("95658.dat")
         self.assertEqual(sorted(motor[0] for motor in motors), [-80, 80])
@@ -41,6 +43,14 @@ class PuppyTests(TestCase):
         self.assertGreater(down[1], 0)
         self.assertEqual(up[2], down[2])
         self.assertIs(PROFILES["puppy"].robot, Puppy)
+
+    def test_notes_name_the_right_steps(self):
+        """The battery goes in and motor C may first run at the steps that the preparation notes name."""
+        steps = [step["id"] for step in json.loads(MODEL.with_name("plan.json").read_text(encoding="utf8"))["steps"]]
+        notes = (Path(__file__).parents[1] / "studio/guides/lessons/needs.yml").read_text(encoding="utf8")
+        fit = notes[notes.index("\npuppy:\n"):].partition("  fit:\n")[2].splitlines()[:2]
+        for line, step in zip(fit, ("battery", "start"), strict=True):
+            self.assertEqual(re.findall(r"\d+", line), [str(steps.index(step) + 1)] * 4)
 
     def test_devices(self):
         model, fitted = PROFILES["puppy"], {"A": 7, "C": 8, "D": 7, "1": 16, "4": 29}

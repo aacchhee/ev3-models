@@ -10,22 +10,23 @@ Build from the [numbered drawings](BUILD.md). They use the same parts, holes and
 | --- | --- | --- |
 | 3 | 1–4 | Bone |
 | 4–16 | 5–21 | Head drive with the medium motor |
-| 18–37 | 22–45 | Touch sensor, back, tail and the cable for motor C |
-| 38–51 | 46–62 | Large motors and floor |
-| 52–63 | 63–73 | Moving back above the touch sensor |
-| 64–96 | 74–109 | Front and hind legs |
-| 97–98 | 110–111 | Cable for motor A |
-| 99–117 | 112–131 | Head and the cables for motor D and the colour sensor |
-| 118–133 | 132–148 | EV3, cables, ears and bone |
-| 134 | 149 | Starting position of the head |
+| 18–37 | 22–46 | Touch sensor, back, tail and the cable for motor C |
+| 38–51 | 47–63 | Large motors and floor |
+| 52–63 | 64–74 | Moving back above the touch sensor |
+| 64–96 | 75–110 | Front and hind legs |
+| 97–98 | 111–112 | Cable for motor A |
+| 99–117 | 113–132 | Head and the cables for motor D and the colour sensor |
+| 118–133 | 133–149 | EV3, cables, ears and bone |
+| 134 | 150 | Starting position of the head |
+| none | 151 | Sitting position for the Python lesson |
 
 ## Wiring and motion
 
 Left and right are as seen by Puppy. D is the left hind leg, A the right one and C the head. The touch sensor under the back is on input 1, the colour sensor under the chin on input 4. As in LEGO's manual, C uses a 35 cm cable and the others 25 cm.
 
-By calculation, negative power on A and D moves the hind feet back and lifts Puppy. Positive power folds them forward until it lies down. Positive power on C lowers the head. One turn of the head takes 72 turns of the motor.
+By calculation, negative power on A and D moves the hind feet back and lifts Puppy. Positive power folds them forward until it sits. Positive power on C lowers the head. One turn of the head takes 72 turns of the motor.
 
-The [Python lesson](../../../../../examples/core.py) starts with Puppy lying down and its head raised. Line up the neck as in step 149. With the program stopped, fold the hind legs forward by hand until the tail end rests on the table. `stretch` turns the legs 25 degrees, so that Puppy rises a little, and lies down again. `nod` lowers the head by 5 degrees and raises it again.
+The [Python lesson](../../../../../examples/core.py) starts with Puppy sitting and its head raised. Line up the neck as in step 150, then fold the hind legs forward by hand as in step 151. No program may be running. By calculation Puppy sits on the rubber connectors at the back when the legs are 44 degrees forward. `stretch` turns the legs 25 degrees, so that Puppy rises a little, and sits down again. `nod` lowers the head by 5 degrees and raises it again.
 
 Colours in the cable drawings tell the routes apart and the badges name the EV3 ports. The cables of the set are black. They are drawn flat, 6.4 × 2.4 mm (16 × 6 LDU). This is the cable exit of the LDraw plug, not a measurement of a real cable. Each run in [flat_cable.py](../../../../flat_cable.py) shares the twist it needs evenly along its length. While one end is still loose, the drawings show the cable held aside. To unplug, press the latch and pull the plug.
 
@@ -39,7 +40,7 @@ Colours in the cable drawings tell the routes apart and the badges name the EV3 
 
 Real cables bend and sag differently. The checks sample the cable runs in every position, the way in for each plug and the room to press each latch, and move every later part past the finished cables. The latches at motors A and D sit under a bush, so press them with a fingernail from the side. Check the slack by hand when the head goes up and down.
 
-The checks turn the head 20 degrees up and down, the hind legs from lying down to a long stretch, and the back until it presses the touch sensor. The red button is 1.1 mm away when the back is at rest.
+The checks turn the head 20 degrees up and down, the hind legs from sitting to a long stretch, and the back until it presses the touch sensor. The red button is 1.1 mm away when the back is at rest.
 
 ## Parts
 
@@ -63,7 +64,7 @@ python "$model/generate.py" --only brick,134-143 --output build/puppy-preview
 python "$model/generate.py" --images
 python "$model/generate.py" --check --bundle build/puppy
 python "$model/check_fit.py"
-python tools/routine-check/routine.py build/puppy/model.ldr --library build/puppy/library.zip --sets 45544
+python tools/routine-check/routine.py build/puppy/models/puppy/model.ldr --library build/puppy/library.zip --sets 45544
 python -m studio.guides.catalogue
 python tools/inventory.py --check
 python -m unittest tests.test_puppy

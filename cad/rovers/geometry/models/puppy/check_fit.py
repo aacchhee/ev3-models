@@ -155,7 +155,7 @@ def added(*names):
 def turns():
     """The head, the hind legs and the paddle on the back move freely as far as needed.
 
-    The hind feet go forward by about 45 degrees when Puppy lies down and back when it stretches.
+    The hind feet go forward by about 45 degrees when Puppy sits down and back when it stretches.
     """
     robot = [i for i in PARTS if i not in BONE]
     motor, = find('95648')

@@ -220,10 +220,10 @@
     },
     {
       "text": [
-        "Push the axle through the top hole of the triangle beams.\nSlide a grey 24-tooth gear onto it from the other side. It meshes with the worm gear.",
-        "Skyv akselen gjennom det øverste hullet i trekantbjelkene.\nSkyv et grått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.",
-        "Вставьте ось в верхнее отверстие треугольных балок.\nНаденьте на неё с другой стороны серую шестерню на 24 зуба. Она входит в зацепление с червяком.",
-        "Schiebe die Achse durch das obere Loch der Dreiecksbalken.\nSchiebe von der anderen Seite ein graues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke."
+        "Push the axle through the middle hole of the upright row in the triangle beams, second from the top.\nSlide a grey 24-tooth gear onto it from the other side. It meshes with the worm gear.",
+        "Skyv akselen gjennom det midterste hullet i den loddrette raden på trekantbjelkene, nummer to ovenfra.\nSkyv et grått tannhjul med 24 tenner inn på den fra den andre siden. Det griper inn i snekkehjulet.",
+        "Вставьте ось в среднее отверстие вертикального ряда треугольных балок, второе сверху.\nНаденьте на неё с другой стороны серую шестерню на 24 зуба. Она входит в зацепление с червяком.",
+        "Schiebe die Achse durch das mittlere Loch der senkrechten Reihe in den Dreiecksbalken, das zweite von oben.\nSchiebe von der anderen Seite ein graues Zahnrad mit 24 Zähnen darauf. Es greift in die Schnecke."
       ],
       "parts": {
         "3648b-72": 1
@@ -576,10 +576,10 @@
     },
     {
       "text": [
-        "Push a 3L axle into the end cross hole of a white 4 × 4 bent beam.\nPush a long blue pin into the third hole of the same arm. Both are level on the back.",
-        "Skyv en 3L-aksel inn i krysshullet i enden av en hvit 4 × 4 bøyd bjelke.\nSkyv en lang blå pinne inn i det tredje hullet i samme arm. Begge er i flukt med baksiden.",
-        "Вставьте ось 3L в крайнее крестовое отверстие белой изогнутой балки 4 × 4.\nВставьте длинный синий штифт в третье отверстие того же плеча. Оба — заподлицо с обратной стороной.",
-        "Schiebe eine 3L-Achse in das Kreuzloch am Ende eines weißen 4 × 4 Winkelbalkens.\nStecke einen langen blauen Stift in das dritte Loch desselben Arms. Beide sind hinten bündig."
+        "Push a 3L axle into the end cross hole of a white 4 × 4 bent beam.\nPush a long blue pin into the third hole of the same arm, short end first, up to its collar. Both are level on the back.",
+        "Skyv en 3L-aksel inn i krysshullet i enden av en hvit 4 × 4 bøyd bjelke.\nSkyv en lang blå pinne inn i det tredje hullet i samme arm, med den korte enden først, helt til kragen. Begge er i flukt med baksiden.",
+        "Вставьте ось 3L в крайнее крестовое отверстие белой изогнутой балки 4 × 4.\nВставьте длинный синий штифт коротким концом в третье отверстие того же плеча до буртика. Оба — заподлицо с обратной стороной.",
+        "Schiebe eine 3L-Achse in das Kreuzloch am Ende eines weißen 4 × 4 Winkelbalkens.\nStecke einen langen blauen Stift mit dem kurzen Ende voran bis zum Kragen in das dritte Loch desselben Arms. Beide sind hinten bündig."
       ],
       "parts": {
         "4519-71": 1,
@@ -705,21 +705,36 @@
     },
     {
       "text": [
-        "Push a long blue pin through both beams and a black pin into the hole beside it.\nSlide a bush onto the axle next to the blue pin and a white tooth onto the axle behind it.",
-        "Skyv en lang blå pinne gjennom begge bjelkene og en svart pinne inn i hullet ved siden av.\nSkyv en bøssing inn på akselen ved den blå pinnen og en hvit tann inn på akselen bak.",
-        "Вставьте длинный синий штифт через обе балки и чёрный штифт в соседнее отверстие.\nНаденьте втулку на ось рядом с синим штифтом и белый зубец на следующую ось.",
-        "Stecke einen langen blauen Stift durch beide Balken und einen schwarzen Stift in das Loch daneben.\nSchiebe eine Buchse auf die Achse neben dem blauen Stift und einen weißen Zahn auf die Achse dahinter."
+        "Push a long blue pin through both beams.\nPush a black pin into the hole beside it.",
+        "Skyv en lang blå pinne gjennom begge bjelkene.\nSkyv en svart pinne inn i hullet ved siden av.",
+        "Вставьте длинный синий штифт через обе балки.\nВставьте чёрный штифт в соседнее отверстие.",
+        "Stecke einen langen blauen Stift durch beide Balken.\nStecke einen schwarzen Stift in das Loch daneben."
       ],
       "parts": {
         "2780-0": 1,
-        "6558-1": 1,
-        "41669-15": 1,
-        "6590-71": 1
+        "6558-1": 1
       },
       "id": "rail-a-pins",
       "page": 34,
       "pictures": [
         "../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide a bush onto the axle next to the blue pin.\nSlide a white tooth onto the axle behind it.",
+        "Skyv en bøssing inn på akselen ved den blå pinnen.\nSkyv en hvit tann inn på akselen bak.",
+        "Наденьте втулку на ось рядом с синим штифтом.\nНаденьте белый зубец на следующую ось.",
+        "Schiebe eine Buchse auf die Achse neben dem blauen Stift.\nSchiebe einen weißen Zahn auf die Achse dahinter."
+      ],
+      "parts": {
+        "41669-15": 1,
+        "6590-71": 1
+      },
+      "id": "rail-a-stops",
+      "page": 34,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/puppy-rail-a-stops.png"
       ]
     },
     {
@@ -1840,10 +1855,10 @@
     },
     {
       "text": [
-        "Lift both cables up in front of the large gears and lay them back over the robot.\nThe cable of the small motor runs in the middle, that of the right motor outside the large gears.",
-        "Løft begge kablene opp foran de store tannhjulene og legg dem bakover over roboten.\nKabelen fra den lille motoren går i midten, den fra høyre motor på utsiden av de store tannhjulene.",
-        "Поднимите оба кабеля перед большими шестернями и откиньте их назад на робота.\nКабель малого мотора идёт посередине, кабель правого мотора — снаружи от больших шестерён.",
-        "Hebe beide Kabel vor den großen Zahnrädern hoch und lege sie nach hinten über den Roboter.\nDas Kabel des kleinen Motors läuft in der Mitte, das des rechten Motors außen an den großen Zahnrädern vorbei."
+        "Lift both cables up in front of the large gears and lay them back over the robot.\nThe cable of the medium motor runs in the middle, that of the right motor outside the large gears.",
+        "Løft begge kablene opp foran de store tannhjulene og legg dem bakover over roboten.\nKabelen fra den mellomstore motoren går i midten, den fra høyre motor på utsiden av de store tannhjulene.",
+        "Поднимите оба кабеля перед большими шестернями и откиньте их назад на робота.\nКабель среднего мотора идёт посередине, кабель правого мотора — снаружи от больших шестерён.",
+        "Hebe beide Kabel vor den großen Zahnrädern hoch und lege sie nach hinten über den Roboter.\nDas Kabel des mittleren Motors läuft in der Mitte, das des rechten Motors außen an den großen Zahnrädern vorbei."
       ],
       "parts": {},
       "id": "fold",
@@ -2386,7 +2401,7 @@
         "32526-15": 1
       },
       "id": "temple-a-beam",
-      "page": 131,
+      "page": 130,
       "pictures": [
         "../../../../../studio/guides/lessons/cad-tracked/puppy-temple-a-beam.png"
       ]
@@ -2451,6 +2466,20 @@
       "page": 134,
       "pictures": [
         "../../../../../studio/guides/lessons/cad-tracked/puppy-start.png"
+      ]
+    },
+    {
+      "text": [
+        "Before you start the program, let Puppy sit down.\nFold both hind legs forward by hand until the black rubber connectors at the back rest on the table.\nNo program may be running while you do this.",
+        "La Puppy sette seg før du starter programmet.\nFold begge bakbeina fremover for hånd til de svarte gummikoblingene bak hviler på bordet.\nIngen programmer må kjøre mens du gjør dette.",
+        "Перед запуском программы усадите Puppy.\nСложите руками обе задние ноги вперёд, пока чёрные резиновые муфты сзади не лягут на стол.\nВ это время никакая программа не должна работать.",
+        "Setze Puppy hin, bevor du das Programm startest.\nKlappe beide Hinterbeine von Hand nach vorn, bis die schwarzen Gummiverbinder hinten auf dem Tisch liegen.\nDabei darf kein Programm laufen."
+      ],
+      "parts": {},
+      "id": "sit",
+      "page": 134,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/puppy-sit.png"
       ]
     }
   ]

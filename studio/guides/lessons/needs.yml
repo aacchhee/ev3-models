@@ -283,5 +283,5 @@ puppy:
   base:
     - ["Core Set 45544 with its rechargeable battery", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
   fit:
-    - ["Charge the battery before step 132.", "Lad batteriet før trinn 132.", "Зарядите аккумулятор до шага 132.", "Lade den Akku vor Schritt 132."]
-    - ["Keep the motors off. Coloured lines show black cables.", "La motorene være slått av. Fargede linjer viser svarte kabler.", "Не включайте моторы. Цветные линии обозначают чёрные кабели.", "Lass die Motoren aus. Farbige Linien zeigen die schwarzen Kabel."]
+    - ["Charge the battery before step 133.", "Lad batteriet før trinn 133.", "Зарядите аккумулятор до шага 133.", "Lade den Akku vor Schritt 133."]
+    - ["Keep the motors off until step 150. Coloured lines show black cables.", "La motorene være slått av til trinn 150. Fargede linjer viser svarte kabler.", "Не включайте моторы до шага 150. Цветные линии обозначают чёрные кабели.", "Lass die Motoren bis Schritt 150 aus. Farbige Linien zeigen die schwarzen Kabel."]

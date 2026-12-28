@@ -209,7 +209,7 @@ def render(plan, parts, frames, numbers, dest, cover):
                     print('Update secondViews for', step['id'], flush=True)
             elif step.get('whole'):
                 image = draw.step(scratch, number, [], [(*item, (0, 0, 0)) for item in earlier],
-                                  step['eye'], **opts)
+                                  step['eye'], arrows=step.get('arrows', []), **opts)
             else:
                 image = draw.step(scratch, number, earlier, [], step['eye'], arrows=step.get('arrows', []), **opts)
             taken = [plan['routes'][name] for name in fresh if 0 in plan['routes'][name]['ends']]
@@ -226,7 +226,7 @@ def render(plan, parts, frames, numbers, dest, cover):
                           for name in names]
                 image = frame_detail(image, draw.straight(scene, detail['eye'], 900, 640))
             elif detail:
-                image = frame_detail(image, detail_picture(items, detail))
+                image = frame_detail(image, detail_picture(items, detail), detail.get('below', False))
             credit(image, dest / (plate(step) + '.png'))
 
 
@@ -310,18 +310,32 @@ def detail_picture(items, detail):
     """The right and the wrong way round, or a cut that shows how deep a part goes in."""
     import draw
     from assembly import lib, rotation
-    from PIL import Image, ImageFilter
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFilter
 
     eye = detail['eye']
     if detail['kind'] == 'orientation':
-        result = Image.new('RGB', (632, 295), 'white')
-        for side in (0, 1):
-            turn = rotation(side * detail['angle'], detail['axis'], detail['pivot'])
-            example = [(*items[key][:2], turn @ items[key][2] if key in detail['pins'] else items[key][2], True)
-                       for key in detail['parts']]
-            panel = draw.straight(example, eye, 304, 287)
+        width, height = detail.get('size', (304, 287))
+        result = Image.new('RGB', (2 * width + 24, height + 8), 'white')
+        for side, angle in enumerate(detail.get('angles', (0, detail.get('angle')))):
+            turn = rotation(angle, detail['axis'], detail['pivot'])
+            # The whole model leans until it rests on the table.
+            lean = rotation(detail.get('lean', (0, 0))[side], detail['axis'], detail['pivot'])
+            example = [(*items[key][:2], lean @ turn @ items[key][2] if key in detail['pins'] else lean @ items[key][2],
+                        True) for key in detail['parts']]
+            if 'scale' in detail:
+                x, y = (draw.camera(eye) @ detail['centre'])[:2]
+                scale = detail['scale']
+                pixels, _ = draw.raster(example, eye, width, height,
+                                        (x - width / 2 / scale, y - height / 2 / scale, scale), 2)
+                panel = Image.fromarray(pixels.astype('uint8'))
+            else:
+                panel = draw.straight(example, eye, width, height)
+            if 'lean' in detail:
+                table = np.flatnonzero(np.any(np.asarray(panel) < 248, axis=(1, 2)))[-1] + 3
+                ImageDraw.Draw(panel).line((0, table, width, table), fill=(120, 140, 150), width=4)
             draw.tick(panel, not side, xy=(0, 0))
-            result.paste(panel, (side * 318 + 6, 4))
+            result.paste(panel, (side * (width + 14) + 6, 4))
         return result
 
     axle = items[detail['axle']]
@@ -355,13 +369,13 @@ def detail_picture(items, detail):
     return section
 
 
-def frame_detail(image, picture):
+def frame_detail(image, picture, below=False):
     from PIL import Image, ImageDraw
     import draw
     import numpy as np
-    if draw.inset(image, picture, np.any(np.asarray(image) < 248, axis=2)):
+    if not below and draw.inset(image, picture, np.any(np.asarray(image) < 248, axis=2)):
         return image
-    # Reserve space below the plate when nothing else is free.
+    # Reserve space below the plate when nothing else is free or the detail has to stay large.
     w, h = image.size
     page = Image.new('RGB', (max(w, picture.width + 40), h + picture.height + 32), 'white')
     page.paste(image, ((page.width - w) // 2, 0))
@@ -450,9 +464,13 @@ def manual(plan, data):
 
 
 def bundle(where, plan, data, parts):
-    """Write the model with step marks and its reader for the shared checks."""
+    """Write the parts library and the stepped model with its reader for the shared checks.
+
+    The checks look for plan.json and joint-exceptions.json beside a model in a folder called models.
+    """
     from shutil import copyfile
-    where.mkdir(exist_ok=True, parents=True)
+    model = where / 'models' / HERE.name
+    model.mkdir(exist_ok=True, parents=True)
     lines = (HERE / 'model.ldr').read_text(encoding='utf8').splitlines()[:5]
     steps = []
     for spec, step in zip(plan['steps'], data['steps'], strict=True):
@@ -461,11 +479,13 @@ def bundle(where, plan, data, parts):
         for key in spec['refs']:
             lines.extend([f'0 !BRICKSTUDIO ID {key}', parts[key]])
         picture = plate(spec) + '.png'
-        copyfile(ART / picture, where / picture)
+        copyfile(ART / picture, model / picture)
         steps.append({**step, 'pictures': [picture]})
     copyfile(ROOT / 'ldraw/used-parts.zip', where / 'library.zip')
-    (where / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
-    (where / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
+    for name in ('plan.json', 'joint-exceptions.json'):
+        copyfile(HERE / name, model / name)
+    (model / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
+    (model / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
 
 
 def main():
