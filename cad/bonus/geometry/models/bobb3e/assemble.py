@@ -13,6 +13,8 @@ ARROWS = {}   # Ways and turns that no straight pull shows.
 ZOOM = {}     # Crops around the new parts, or around their joints alone.
 CLOSE = {}
 SECTIONS = {}  # How far an axle goes in.
+# From the side where the pin goes in.
+TURNS = {29: [0.74, -0.5, 0.6], 35: [-0.74, -0.5, 0.6], 46: [-1, 0.04, 1.22, 0, 0.8, -0.6]}
 PARKED = {}   # Pins away from their seat in the picture of one step.
 MARKS = True  # A green ring or cross on every hole that takes a part.
 CABLES = {}
@@ -249,10 +251,10 @@ def track(s, page, side):
         pin(190*s, 0, z)
     away((100*s, 0, 0), n)
     stage(page+4, outside,
-          f"Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the ringed middle hole of the rear 3-hole beam and the last hole of the long beam, until the rim meets the 3-hole beam. The wheel stays loose until step {len(STEPS)+2}.",
-          f"Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom det midterste hullet med ring i den bakre 3-hullsbjelken og det siste hullet i den lange bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn {len(STEPS)+2}.",
-          f"Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через среднее отверстие с кольцом в задней балке на 3 отверстия и последнее отверстие длинной балки, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага {len(STEPS)+2}.",
-          f"Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch das mittlere Loch mit Ring im hinteren 3er-Träger und das letzte Loch des langen Trägers, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt {len(STEPS)+2} lose.",
+          f"Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle, so that one hole's width of axle sticks out. Push the axle through the ringed middle hole of the rear 3-hole beam, the last hole of the long beam and the bent beam, until the rim meets the 3-hole beam. The wheel stays loose until step {len(STEPS)+2}.",
+          f"Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen, slik at én hullbredde av akselen stikker ut. Skyv akselen gjennom det midterste hullet med ring i den bakre 3-hullsbjelken, det siste hullet i den lange bjelken og den bøyde bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn {len(STEPS)+2}.",
+          f"Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку так, чтобы ось выступала на ширину одного отверстия. Проденьте ось через среднее отверстие с кольцом в задней балке на 3 отверстия, последнее отверстие длинной балки и гнутую балку, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага {len(STEPS)+2}.",
+          f"Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse so auf die 6L-Achse, dass die Achse eine Lochbreite übersteht. Schiebe die Achse durch das mittlere Loch mit Ring im hinteren 3er-Träger, das letzte Loch des langen Trägers und den gebogenen Träger, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt {len(STEPS)+2} lose.",
           table)
     n = count()
     bar(15, 200*s, 0, -160)
@@ -479,7 +481,7 @@ def tower(s, page, side, dock, view):
               f"Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den {side[3]} Motor, neben den ersten roten Block (erstes kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke."))))
 
 
-tower(1, 22, ("right", "høyre", "правую", "rechten", "правому", "Turn the model around. ", "Snu modellen. ", "Поверните модель. ", "Drehe das Modell um. "), (
+tower(1, 22, ("right", "høyre", "правую", "rechten", "правому", "Turn the right rear corner of the model towards you. ", "Snu modellen med høyre bakre hjørne mot deg. ", "Поверните модель к себе правым задним углом. ", "Drehe das Modell mit der rechten hinteren Ecke zu dir. "), (
     "Turn the model around, rear towards you. Push the right tower from outside onto the upright L beam of the ladder. Its two lowest pins go into the two upper holes of the L beam.",
     "Snu modellen med baksiden mot deg. Skyv høyre tårn utenfra inn på den oppreiste L-bjelken i stigen. De to nederste pinnene skal i de to øverste hullene i L-bjelken.",
     "Поверните модель задней стороной к себе. Снаружи наденьте правую стойку на вертикальную Г-образную балку перемычки. Два нижних штифта входят в два верхних отверстия этой балки.",
@@ -653,13 +655,13 @@ for s in sides:
     away((80*s, 0, 0), n)
 again(across_it, unit)
 # Until here the unit is the same upside down. The motor fixes the side of the gear, so show it in full colour.
-for picture in ('', 'a'):
+for picture in ('', 'a', 'b', 'c'):
     PULL[f'{len(STEPS)+1:02}{picture}'].append(((wheel, sleeve), (0, 0, 0)))
 stage(44, turned,
-      "Turn the unit until the tan axle points right and the black gear is nearest to you, the grey sleeve behind it. The other way up, the forks later move the wrong way. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.",
-      "Snu enheten til den lysebrune akselen peker mot høyre og det svarte tannhjulet er nærmest deg, med den grå hylsen bak. Ligger den andre veien opp, går gaflene feil vei senere. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (første lille bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.",
-      "Поверните узел так, чтобы бежевая ось смотрела вправо, чёрная шестерня была ближе к вам, а серая втулка за ней. Иначе вилы потом пойдут в обратную сторону. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (первый малый рисунок). Затем проденьте красные штифты через блоки в мотор.",
-      "Drehe die Einheit, bis die beige Achse nach rechts zeigt und das schwarze Zahnrad dir am nächsten ist, die graue Hülse dahinter. Liegt sie andersherum, bewegt sich die Gabel später falsch. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (erstes kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor.", lift)
+      "Turn the unit until the tan axle points right and the black gear is nearest to you, the grey sleeve behind it, or the forks will move the wrong way. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (small pictures 1 and 4). Then push the red pins through the blocks into the motor.",
+      "Snu enheten til den lysebrune akselen peker mot høyre og det svarte tannhjulet er nærmest deg, med den grå hylsen bak, ellers går gaflene feil vei. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (små bilder 1 og 4). Skyv så de røde pinnene gjennom klossene og inn i motoren.",
+      "Поверните узел так, чтобы бежевая ось смотрела вправо, чёрная шестерня была ближе к вам, а серая втулка за ней, иначе вилы пойдут в обратную сторону. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (малые рисунки 1 и 4). Затем проденьте красные штифты через блоки в мотор.",
+      "Drehe die Einheit, bis die beige Achse nach rechts zeigt und das schwarze Zahnrad dir am nächsten ist, die graue Hülse dahinter, sonst bewegt sich die Gabel falsch herum. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (kleine Bilder 1 und 4). Schiebe dann die roten Stifte durch die Blöcke in den Motor.", lift)
 for s in sides:
     n = count()
     bed(32184, red, 40*s, 20, 140)
@@ -861,10 +863,10 @@ for s in sides:
         arrow((70*s, lift_y-118, lift_z), (70*s, lift_y-12, lift_z))
     arrow((60*s, -218, -60), (60*s, -112, -60))
 stage(60, front,
-      f"Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams. The unit is still loose. Step {len(STEPS)+2} holds it.",
-      f"Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene. Enheten er fortsatt løs. Trinn {len(STEPS)+2} holder den.",
-      f"Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок. Узел пока держится свободно. Его закрепит шаг {len(STEPS)+2}.",
-      f"Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern. Die Einheit ist noch lose. Schritt {len(STEPS)+2} hält sie.")
+      f"Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams. The unit stays loose until step {len(STEPS)+2}.",
+      f"Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene. Enheten er løs til trinn {len(STEPS)+2}.",
+      f"Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок. Узел держится свободно до шага {len(STEPS)+2}.",
+      f"Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern. Die Einheit bleibt bis Schritt {len(STEPS)+2} lose.")
 for s in sides:
     n = count()
     put(4519, grey, 100*s, lift_y, lift_z)
@@ -879,10 +881,10 @@ for ids, side in (((half-1, half), 'a'), ((half+1, half+2), 'b')):  # The holes 
     DETAILS.setdefault(len(STEPS)+1, []).append(([0.89*s, -0.17, 0.42], range(half-2), ids[0]-1, ids[1]))
 look([-0.7, -0.5, -1], 0)
 stage(60, front,
-      "Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture from behind).",
-      "Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde akselskjøtene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde bakfra).",
-      "Снаружи проденьте оси 3L через верхние отверстия в красные муфты. Снаружи остаётся одна ширина отверстия. Длинные синие штифты вставьте длинным концом сквозь красные балки в Т-балки. Подключите кабель A к мотору подъёма, а кабель 4 к датчику (малый рисунок сзади).",
-      "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild von hinten).")
+      "Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture 3).",
+      "Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde akselskjøtene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde 3).",
+      "Снаружи проденьте оси 3L через верхние отверстия в красные муфты. Снаружи остаётся одна ширина отверстия. Длинные синие штифты вставьте длинным концом сквозь красные балки в Т-балки. Подключите кабель A к мотору подъёма, а кабель 4 к датчику (малый рисунок 3).",
+      "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild 3).")
 for s in sides:
     n = count()
     put(60484, black, 80*s, -100, -60, 'zxy')
