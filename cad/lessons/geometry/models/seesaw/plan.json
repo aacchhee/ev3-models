@@ -6,6 +6,687 @@
   1
  ],
  "faces": 22,
+ "cover": {
+  "eye": [
+   -1,
+   -0.5,
+   -0.75
+  ]
+ },
+ "routes": {
+  "B": {
+   "plugs": [
+    "1",
+    "174:B"
+   ],
+   "cm": 25,
+   "colour": 25,
+   "points": [
+    [
+     0,
+     -244,
+     -441
+    ],
+    [
+     0,
+     -270,
+     -441
+    ],
+    [
+     3.2,
+     -319.2,
+     -424.1
+    ],
+    [
+     33.5,
+     -160.9,
+     -271.3
+    ],
+    [
+     33.4,
+     -76.1,
+     -223.9
+    ],
+    [
+     32.6,
+     -64.5,
+     -211.3
+    ],
+    [
+     29.4,
+     -42,
+     -160
+    ],
+    [
+     29.4,
+     -42,
+     -144
+    ]
+   ],
+   "flat": {}
+  },
+  "C": {
+   "plugs": [
+    "75",
+    "174:C"
+   ],
+   "cm": 50,
+   "colour": 1,
+   "points": [
+    [
+     0,
+     -244,
+     441
+    ],
+    [
+     0,
+     -268,
+     441
+    ],
+    [
+     -30.1,
+     -339.8,
+     392.5
+    ],
+    [
+     -104.6,
+     -259.1,
+     248.1
+    ],
+    [
+     -122.8,
+     -137.2,
+     156.1
+    ],
+    [
+     -133.8,
+     -68.8,
+     58.7
+    ],
+    [
+     -147.6,
+     -34.7,
+     -82.4
+    ],
+    [
+     -138.4,
+     -34.9,
+     -187.6
+    ],
+    [
+     -63.1,
+     -41.7,
+     -255.1
+    ],
+    [
+     -3.6,
+     -42.6,
+     -193.2
+    ],
+    [
+     1.5,
+     -42,
+     -160
+    ],
+    [
+     1.5,
+     -42,
+     -144
+    ]
+   ],
+   "flat": {
+    "4": [
+     -0.249,
+     0.951,
+     0.181
+    ],
+    "6": [
+     -0.112,
+     0.991,
+     -0.071
+    ],
+    "8": [
+     -0.277,
+     0.666,
+     -0.693
+    ]
+   }
+  },
+  "B-lifted": {
+   "plugs": [
+    "1",
+    "174:B"
+   ],
+   "pose": "lifted",
+   "cm": 25,
+   "colour": 25,
+   "points": [
+    [
+     0,
+     -244,
+     -441
+    ],
+    [
+     0,
+     -270,
+     -441
+    ],
+    [
+     15.3,
+     -358.7,
+     -413.5
+    ],
+    [
+     26.3,
+     -379.4,
+     -386.3
+    ],
+    [
+     35.8,
+     -229.5,
+     -229.5
+    ],
+    [
+     31.4,
+     -203.2,
+     -198.3
+    ],
+    [
+     29.4,
+     -192,
+     -160
+    ],
+    [
+     29.4,
+     -192,
+     -144
+    ]
+   ],
+   "flat": {}
+  },
+  "C-lifted": {
+   "plugs": [
+    "75",
+    "174:C"
+   ],
+   "pose": "lifted",
+   "cm": 50,
+   "colour": 1,
+   "points": [
+    [
+     0.0,
+     -244.0,
+     441.0
+    ],
+    [
+     0.0,
+     -268.0,
+     441.0
+    ],
+    [
+     -59.1,
+     -362.7,
+     402.4
+    ],
+    [
+     -140.9,
+     -305.9,
+     244.6
+    ],
+    [
+     -129.5,
+     -240.7,
+     134.0
+    ],
+    [
+     -126.9,
+     -207.3,
+     4.8
+    ],
+    [
+     -148.7,
+     -179.4,
+     -101.7
+    ],
+    [
+     -151.6,
+     -166.4,
+     -178.5
+    ],
+    [
+     -76.3,
+     -171.5,
+     -262.0
+    ],
+    [
+     -0.9,
+     -187.3,
+     -211.8
+    ],
+    [
+     1.5,
+     -192.0,
+     -160.0
+    ],
+    [
+     1.5,
+     -192.0,
+     -144.0
+    ]
+   ],
+   "flat": {
+    "4": [
+     -0.279,
+     0.957,
+     0.085
+    ],
+    "6": [
+     -0.237,
+     0.944,
+     0.229
+    ],
+    "8": [
+     -0.913,
+     0.359,
+     -0.192
+    ]
+   }
+  },
+  "B-turned": {
+   "plugs": [
+    "1",
+    "174:B"
+   ],
+   "pose": "turned",
+   "cm": 25,
+   "colour": 25,
+   "points": [
+    [
+     0.0,
+     -244.0,
+     -441.0
+    ],
+    [
+     0.0,
+     -270.0,
+     -441.0
+    ],
+    [
+     8.3,
+     -368.6,
+     -399.8
+    ],
+    [
+     4.5,
+     -288.2,
+     -272.7
+    ],
+    [
+     -5.9,
+     -234.1,
+     -230.5
+    ],
+    [
+     -13.0,
+     -212.6,
+     -201.1
+    ],
+    [
+     -18.0,
+     -200.6,
+     -160.0
+    ],
+    [
+     -18.0,
+     -200.6,
+     -144.0
+    ]
+   ],
+   "flat": {
+    "3": [
+     0.997,
+     0.078,
+     -0.005
+    ]
+   }
+  },
+  "C-turned": {
+   "plugs": [
+    "75",
+    "174:C"
+   ],
+   "pose": "turned",
+   "cm": 50,
+   "colour": 1,
+   "points": [
+    [
+     0.0,
+     -244.0,
+     441.0
+    ],
+    [
+     0.0,
+     -268.0,
+     441.0
+    ],
+    [
+     20.1,
+     -317.2,
+     429.0
+    ],
+    [
+     37.0,
+     -385.0,
+     268.6
+    ],
+    [
+     30.6,
+     -387.1,
+     200.7
+    ],
+    [
+     48.1,
+     -390.5,
+     21.1
+    ],
+    [
+     76.7,
+     -399.0,
+     -124.9
+    ],
+    [
+     75.5,
+     -386.5,
+     -183.9
+    ],
+    [
+     23.4,
+     -314.1,
+     -241.2
+    ],
+    [
+     -4.6,
+     -243.2,
+     -203.6
+    ],
+    [
+     -18.0,
+     -228.5,
+     -166.0
+    ],
+    [
+     -18.0,
+     -228.5,
+     -144.0
+    ]
+   ],
+   "flat": {
+    "4": [
+     0.714,
+     -0.467,
+     -0.522
+    ],
+    "6": [
+     0.855,
+     0.345,
+     0.387
+    ],
+    "8": [
+     0.948,
+     0.277,
+     0.16
+    ]
+   }
+  }
+ },
+ "poses": {
+  "lifted": [
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    -150
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1
+   ]
+  ],
+  "turned": [
+   [
+    0,
+    -1,
+    0,
+    -60
+   ],
+   [
+    1,
+    0,
+    0,
+    -230
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1
+   ]
+  ]
+ },
+ "drawing": {
+  "41": {
+   "routes": [
+    "B",
+    "C"
+   ],
+   "seated": true,
+   "tags": {
+    "B motor": [
+     46,
+     -335,
+     -428
+    ],
+    "B port": [
+     34,
+     -32,
+     -250
+    ],
+    "C motor": [
+     -62,
+     -345,
+     440
+    ],
+    "C port": [
+     -60,
+     -10,
+     -262
+    ]
+   },
+   "closeups": [
+    {
+     "show": [
+      1
+     ],
+     "plugs": {
+      "1": "B"
+     },
+     "eye": [
+      -0.5,
+      -0.45,
+      0.9
+     ],
+     "tags": {
+      "B": [
+       0,
+       -345,
+       -441
+      ]
+     }
+    },
+    {
+     "show": [
+      174
+     ],
+     "plugs": {
+      "174:B": "B",
+      "174:C": "C"
+     },
+     "eye": [
+      -0.45,
+      -0.6,
+      -1
+     ],
+     "tags": {
+      "B": [
+       29.4,
+       -42,
+       -255
+      ],
+      "C": [
+       1.5,
+       -42,
+       -255
+      ]
+     }
+    }
+   ]
+  },
+  "42": {
+   "routes": [
+    "B",
+    "C"
+   ],
+   "tags": {
+    "B motor": [
+     46,
+     -335,
+     -428
+    ],
+    "C motor": [
+     -62,
+     -345,
+     440
+    ]
+   }
+  },
+  "44": {
+   "routes": [
+    "B-lifted",
+    "C-lifted"
+   ],
+   "closeup": false,
+   "tags": {
+    "B": [
+     60,
+     -385,
+     -413
+    ],
+    "C": [
+     -96,
+     -352,
+     430
+    ]
+   }
+  },
+  "45": {
+   "routes": [
+    "B-turned",
+    "C-turned"
+   ],
+   "pose": "turned",
+   "lid": 130,
+   "cells": true,
+   "closeups": [
+    {
+     "show": [
+      174
+     ],
+     "eye": [
+      -0.75,
+      0.5,
+      -0.8
+     ],
+     "arrows": [
+      [
+       [
+        -165,
+        20,
+        50
+       ],
+       [
+        -92,
+        20,
+        50
+       ]
+      ],
+      [
+       [
+        -165,
+        20,
+        -50
+       ],
+       [
+        -92,
+        20,
+        -50
+       ]
+      ]
+     ]
+    }
+   ],
+   "tags": {
+    "B": [
+     -18,
+     -240,
+     -262
+    ],
+    "C": [
+     10,
+     -300,
+     -262
+    ]
+   },
+   "size": 552
+  },
+  "46": {
+   "routes": [
+    "B-lifted",
+    "C-lifted"
+   ],
+   "tags": {
+    "B": [
+     60,
+     -385,
+     -413
+    ],
+    "C": [
+     -96,
+     -352,
+     430
+    ]
+   }
+  }
+ },
  "steps": [
   {
    "chapter": [
@@ -233,7 +914,7 @@
       18
      ],
      [
-      -45,
+      -80,
       0,
       0
      ]
@@ -243,7 +924,7 @@
       25
      ],
      [
-      45,
+      80,
       0,
       0
      ]
@@ -253,7 +934,7 @@
       19
      ],
      [
-      -115,
+      -80,
       0,
       0
      ]
@@ -263,16 +944,16 @@
       26
      ],
      [
-      115,
+      80,
       0,
       0
      ]
     ]
    ],
    "eye": [
-    0.45,
-    -0.5,
-    -1
+    1,
+    -0.35,
+    0.8
    ]
   },
   {
@@ -382,22 +1063,22 @@
     [
      "Put the first hole of a 7-hole beam on the lower grey pin of the back beam.",
      "Push a grey pin into its last hole, from the outside.",
-     "Do the same on the other side."
+     "Do the same on the other side. Both beams still swing loosely. Step 14 holds them."
     ],
     [
      "Sett det første hullet på en bjelke med 7 hull på den nederste grå pinnen på ryggbjelken.",
      "Skyv en grå pinne inn i det siste hullet, utenfra.",
-     "Gjør det samme på den andre siden."
+     "Gjør det samme på den andre siden. Begge bjelkene henger fortsatt løst. Trinn 14 holder dem fast."
     ],
     [
      "Наденьте балку на 7 отверстий первым отверстием на нижний серый штифт задней балки.",
      "В последнее отверстие вставьте снаружи серый штифт.",
-     "С другой стороны сделайте так же."
+     "С другой стороны сделайте так же. Обе балки пока болтаются. Их закрепит шаг 14."
     ],
     [
      "Stecke einen 7-Loch-Balken mit dem ersten Loch auf den unteren grauen Stift des hinteren Balkens.",
      "Stecke von außen einen grauen Stift in das letzte Loch.",
-     "Mache es auf der anderen Seite genauso."
+     "Mache es auf der anderen Seite genauso. Beide Balken hängen noch lose. Schritt 14 hält sie fest."
     ]
    ]
   },
@@ -460,19 +1141,23 @@
    "text": [
     [
      "Hang one beam on each side: its third hole goes on the grey pin of the lower beam.",
-     "The end with two pins side by side is at the top. All black pins point outwards."
+     "The end with two pins side by side is at the top. All black pins point outwards.",
+     "These two beams also still swing. Step 14 holds them."
     ],
     [
      "Heng en bjelke på hver side: det tredje hullet går på den grå pinnen på den nederste bjelken.",
-     "Enden med to pinner ved siden av hverandre er øverst. Alle de svarte pinnene peker utover."
+     "Enden med to pinner ved siden av hverandre er øverst. Alle de svarte pinnene peker utover.",
+     "Disse to bjelkene svinger også fortsatt. Trinn 14 holder dem fast."
     ],
     [
      "Повесьте с каждой стороны по балке: третье отверстие садится на серый штифт нижней балки.",
-     "Конец с двумя штифтами рядом находится сверху. Все чёрные штифты смотрят наружу."
+     "Конец с двумя штифтами рядом находится сверху. Все чёрные штифты смотрят наружу.",
+     "Эти две балки тоже пока качаются. Их закрепит шаг 14."
     ],
     [
      "Hänge auf jeder Seite einen Balken ein: Das dritte Loch kommt auf den grauen Stift des unteren Balkens.",
-     "Das Ende mit zwei Stiften nebeneinander ist oben. Alle schwarzen Stifte zeigen nach außen."
+     "Das Ende mit zwei Stiften nebeneinander ist oben. Alle schwarzen Stifte zeigen nach außen.",
+     "Auch diese zwei Balken schwingen noch. Schritt 14 hält sie fest."
     ]
    ]
   },
@@ -1588,19 +2273,19 @@
    "page": 11,
    "text": [
     [
-     "Put charged batteries in the EV3 first. The lid is out of reach later.",
+     "Put the rechargeable battery or six AA batteries into the EV3 first. The lid is out of reach later.",
      "Press the EV3 down onto the four blue pins, screen up."
     ],
     [
-     "Sett ladede batterier i EV3 først. Du kommer ikke til lokket senere.",
+     "Sett det oppladbare batteriet eller seks AA-batterier i EV3 først. Du kommer ikke til lokket senere.",
      "Trykk EV3 ned på de fire blå pinnene, med skjermen opp."
     ],
     [
-     "Сначала вставьте в EV3 заряженные батареи. Потом до крышки не добраться.",
+     "Сначала вставьте в EV3 аккумулятор или шесть батареек AA. Потом до крышки не добраться.",
      "Наденьте EV3 сверху на четыре синих штифта, экраном вверх."
     ],
     [
-     "Setze zuerst geladene Akkus in den EV3 ein. An den Deckel kommst du später nicht mehr.",
+     "Setze zuerst den Akku oder sechs AA-Batterien in den EV3 ein. An den Deckel kommst du später nicht mehr.",
      "Drücke den EV3 von oben auf die vier blauen Stifte, Bildschirm nach oben."
     ]
    ]
@@ -1838,6 +2523,11 @@
      "Drücke auf jede Seite einen weißen 15-Loch-Balken, auf den langen blauen Stift und den grauen Verbinder.",
      "Die Enden aller drei Balken liegen auf gleicher Höhe."
     ]
+   ],
+   "eye": [
+    1,
+    -0.9,
+    0.35
    ]
   },
   {
@@ -2228,30 +2918,35 @@
    ],
    "cables": {
     "11145": 1,
-    "11146": 1
+    "11147": 1
    },
    "page": 15,
    "text": [
     [
      "Connect the motor of the rider by the screen to port B with a 25 cm cable.",
-     "Connect the other motor to port C with a 35 cm cable. Too tight? Take a 50 cm cable.",
-     "Lead the cables along the sides, away from the legs and the stand."
+     "Connect the other motor to port C with a 50 cm cable. Lead it past the loudspeaker, clear of the legs.",
+     "At the motors the latch faces the EV3. At the EV3 both latches point up."
     ],
     [
      "Koble motoren til figuren ved skjermen til port B med en kabel på 25 cm.",
-     "Koble den andre motoren til port C med en kabel på 35 cm. For stram? Bruk en på 50 cm.",
-     "Legg kablene langs sidene, unna beina og stativet."
+     "Koble den andre motoren til port C med en kabel på 50 cm. Legg den forbi høyttaleren, unna beina.",
+     "Ved motorene vender låsetappen mot EV3. Ved EV3 peker begge låsetappene opp."
     ],
     [
      "Мотор фигурки у экрана подключите к порту B кабелем 25 см.",
-     "Другой мотор подключите к порту C кабелем 35 см. Слишком натянут? Возьмите кабель 50 см.",
-     "Проведите кабели по бокам, подальше от ног и подставки."
+     "Другой мотор подключите к порту C кабелем 50 см. Проведите его мимо динамика, подальше от ног.",
+     "У моторов защёлка смотрит на EV3. У EV3 обе защёлки смотрят вверх."
     ],
     [
      "Verbinde den Motor der Figur am Bildschirm mit Anschluss B, mit einem 25-cm-Kabel.",
-     "Verbinde den anderen Motor mit Anschluss C, mit einem 35-cm-Kabel. Zu straff? Nimm eines mit 50 cm.",
-     "Führe die Kabel an den Seiten entlang, weg von den Beinen und dem Ständer."
+     "Verbinde den anderen Motor mit Anschluss C, mit einem 50-cm-Kabel. Führe es am Lautsprecher vorbei, weg von den Beinen.",
+     "An den Motoren zeigt die Rastnase zum EV3. Am EV3 zeigen beide Rastnasen nach oben."
     ]
+   ],
+   "eye": [
+    -0.62,
+    -0.55,
+    -0.8
    ]
   },
   {
@@ -2279,6 +2974,11 @@
      "Drehe beide Beine vorsichtig von Hand und fühle, wo sie anstoßen. Sie schwingen etwa 55 Grad.",
      "Lass beide Beine in der oberen Stellung, bevor du das Programm startest."
     ]
+   ],
+   "eye": [
+    -0.8,
+    -0.5,
+    -0.7
    ]
   },
   {
@@ -2351,77 +3051,60 @@
     ]
    ],
    "eye": [
-    -0.91,
-    0.24,
-    -0.42
+    -0.71,
+    -0.4,
+    -0.71
    ],
    "text": [
     [
-     "Switch off and charge in place below ports 1–4.",
-     "For replacement, have a helper hold the seesaw level as you lift the EV3 straight up 6 cm off four pins.",
-     "If a cable tightens, stop, press its latch and unplug it."
+     "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.",
+     "Switch off the EV3. A helper holds the seesaw level.",
+     "Lift the EV3 straight up off the four blue pins, about 6 cm. Leave both cables plugged in."
     ],
     [
-     "Slå av og lad på plass under portene 1–4.",
-     "Ved bytte holder en hjelper vippen vannrett mens du løfter EV3-en rett opp 6 cm fra fire pinner.",
-     "Strammes en kabel, så stopp, trykk inn låsetappen og trekk ut pluggen."
+     "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.",
+     "Slå av EV3. En hjelper holder vippen vannrett.",
+     "Løft EV3 rett opp fra de fire blå pinnene, omtrent 6 cm. La begge kablene stå i."
     ],
     [
-     "Выключите EV3 и заряжайте его на месте через разъём под портами 1–4.",
-     "Для замены помощник держит качели горизонтально, а вы поднимаете EV3 вертикально на 6 см с четырёх штифтов.",
-     "Если кабель натянется, остановитесь, нажмите на защёлку и выньте штекер."
+     "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.",
+     "Выключите EV3. Помощник держит качели горизонтально.",
+     "Поднимите EV3 с четырёх синих штифтов вертикально вверх, примерно на 6 см. Оба кабеля не отключайте."
     ],
     [
-     "Schalte aus und lade direkt unter den Anschlüssen 1–4.",
-     "Zum Wechsel hält jemand die Wippe waagerecht, während du den EV3 gerade 6 cm von vier Stiften abhebst.",
-     "Bei Kabelzug halte an, drücke die Rastnase und ziehe den Stecker ab."
+     "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.",
+     "Schalte den EV3 aus. Jemand hält die Wippe waagerecht.",
+     "Hebe den EV3 gerade von den vier blauen Stiften ab, etwa 6 cm. Beide Kabel bleiben eingesteckt."
     ]
    ]
   },
   {
    "refs": [],
-   "off": [
-    [
-     [
-      174
-     ],
-     [
-      0,
-      -150,
-      0
-     ],
-     []
-    ]
-   ],
-   "draw": [
-    174
-   ],
    "eye": [
-    -0.45,
-    1,
-    -0.45
+    -0.62,
+    -0.35,
+    -1
    ],
-   "flip": true,
    "text": [
     [
-     "Hold the brick up and release the catches underneath, as shown on the AA lid.",
-     "Remove the lid or pack and clip in a charged EV3 pack.",
-     "Alternatively fit six matching AA cells following + and − and snap the lid shut."
+     "Turn the EV3 on its side in your hand, loudspeaker up. The cables stay plugged in.",
+     "Press the two tabs beside the loudspeaker and take the battery lid off.",
+     "Put in six new AA batteries as drawn and close the lid. The rechargeable battery also fits and needs no lid."
     ],
     [
-     "Hold klossen oppe og løsne låsetappene under, som vist på AA-dekselet.",
-     "Ta av dekselet eller pakken og klikk inn en oppladet EV3-batteripakke.",
-     "Som reserve setter du i seks like AA-batterier etter merkene + og − og lukker dekselet."
+     "Snu EV3 på siden i hånden, med høyttaleren opp. Kablene står fortsatt i.",
+     "Klem på de to tappene ved høyttaleren, og ta batterilokket av.",
+     "Sett i seks nye AA-batterier som på tegningen, og sett lokket på. Det oppladbare batteriet passer også og trenger ikke lokk."
     ],
     [
-     "Держите блок на весу и отожмите нижние защёлки, показанные на крышке AA.",
-     "Снимите крышку или аккумулятор и защёлкните заряженный аккумулятор EV3.",
-     "Для запасного варианта вставьте шесть одинаковых батареек AA по меткам + и − и защёлкните крышку."
+     "Поверните EV3 в руках набок, динамиком вверх. Кабели остаются подключёнными.",
+     "Нажмите на два язычка у динамика и снимите крышку батарейного отсека.",
+     "Вставьте шесть новых батареек AA, как на рисунке, и закройте крышку. Аккумулятор тоже подходит, крышка ему не нужна."
     ],
     [
-     "Halte den EV3 hoch und löse unten die Rastnasen wie am abgebildeten AA-Deckel.",
-     "Entferne Deckel oder Akku und raste einen geladenen EV3-Akku ein.",
-     "Setze ersatzweise sechs gleiche AA-Batterien gemäß + und − ein und schließe den Deckel."
+     "Drehe den EV3 in der Hand auf die Seite, den Lautsprecher nach oben. Die Kabel bleiben eingesteckt.",
+     "Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.",
+     "Setze sechs neue AA-Batterien wie gezeichnet ein und schließe den Deckel. Der Akku passt auch und braucht keinen Deckel."
     ]
    ]
   },
@@ -2463,29 +3146,29 @@
    ],
    "eye": [
     -0.71,
-    -0.55,
+    -0.4,
     -0.71
    ],
    "text": [
     [
-     "Keep cables clear, screen up and ports A–D towards the rider with the shorter cable.",
-     "Press straight down onto all four blue pins until flush.",
-     "Connect the rider by the screen to B and the other to C, then repeat steps 41–42."
+     "Turn the EV3 back, screen up. Ports A to D point towards the rider with the 25 cm cable.",
+     "Press it straight down onto the four blue pins. No cable lies under it.",
+     "Compare both cables with step 42."
     ],
     [
-     "Hold kablene unna, skjermen opp og portene A–D mot figuren med kortest kabel.",
-     "Trykk rett ned på alle fire blå pinner til klossen ligger tett inntil.",
-     "Koble figuren ved skjermen til B og den andre til C og gjenta trinn 41–42."
+     "Snu EV3 tilbake med skjermen opp. Port A til D peker mot figuren med kabelen på 25 cm.",
+     "Trykk den rett ned på de fire blå pinnene. Ingen kabel ligger under.",
+     "Sammenlign begge kablene med trinn 42."
     ],
     [
-     "Отведите кабели и держите блок экраном вверх, портами A–D к фигурке с коротким кабелем.",
-     "Насадите блок сверху до упора на все четыре синих штифта.",
-     "Подключите фигурку у экрана к B, вторую к C и повторите шаги 41–42."
+     "Поверните EV3 обратно экраном вверх. Порты A–D смотрят на фигурку с кабелем 25 см.",
+     "Наденьте его сверху на четыре синих штифта. Под ним не должно быть кабелей.",
+     "Сравните оба кабеля с рисунком шага 42."
     ],
     [
-     "Halte Kabel fern, Display nach oben und Anschlüsse A–D zur Figur mit kürzerem Kabel.",
-     "Drücke den Baustein von oben bündig auf alle vier blauen Stifte.",
-     "Verbinde die Figur am Display mit B und die andere mit C und wiederhole Schritte 41–42."
+     "Drehe den EV3 zurück, Bildschirm nach oben. Die Anschlüsse A bis D zeigen zur Figur mit dem 25-cm-Kabel.",
+     "Drücke ihn gerade auf die vier blauen Stifte. Kein Kabel liegt darunter.",
+     "Vergleiche beide Kabel mit Schritt 42."
     ]
    ]
   }
