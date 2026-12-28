@@ -15,9 +15,9 @@ ROOT = HERE.parents[2]
 TOOLS = ROOT / "tools" / "routine-check"
 GUIDE = ROOT / "robots" / HERE.name / "guide"
 sys.path.extend([str(HERE.parent), str(TOOLS)])
-from assembly import lib, placed
+from assembly import lib, placed, rotation
 from pull import joints
-from steps import FRAMES, GUIDE as generated, PARTS, PLAN, ROWS
+from steps import FRAMES, GUIDE as generated, PARTS, PLAN, ROWS, leads
 import count_guide
 
 
@@ -66,6 +66,37 @@ def check_joints():
                 raise ValueError(f"Wheel pin {pin} must align with the axle cross")
     if not np.isclose(abs(PARTS[109][2][0, 3] - PARTS[103][2][0, 3]), 80):
         raise ValueError("Check the support pin beneath the medium motor")
+
+
+def check_cables():
+    """Flat cables with both plugs: length, bends, distance to the parts, each other and what turns."""
+    import draw
+
+    def shape(key, turn=np.eye(4)):
+        name, _, at = PARTS[key]
+        return placed(draw.coloured(name + ".dat")[0], turn @ at)
+
+    # The EV3 with its battery cover.
+    pack = placed(draw.coloured("95646c01.dat")[0], PARTS[1][2])
+    whole = leads.scene([shape(key) for key in PARTS] + [pack])
+    stages = {frame.step["id"]: frame for frame in FRAMES}
+    base = PLAN["cover"]["refs"]
+    flag = [key for key in stages["flag-cable"].before if key not in base]
+    axle = PARTS[PLAN["flagDrive"]["axle"]][2][:3, 3]
+    turning = [leads.scene([shape(key, rotation(angle, "x", axle)) for key in flag])
+               for angle in range(-30, 81, 5)]
+    for side in (28, 38):
+        centre = PARTS[side][2][:3, 3]
+        wheel = [key for key in stages["mount-wheels"].step["join"] if PARTS[key][2][0, 3] * centre[0] > 0]
+        turning += [leads.scene([shape(key, rotation(angle, "x", centre)) for key in wheel])
+                    for angle in range(0, 180, 15)]
+    fitted = {}
+    for name, route in PLAN["routes"].items():
+        rings, plugs = leads.check(name, route, PARTS, whole)
+        for other in turning + list(fitted.values()):
+            if leads.gap(other, rings) <= .5:
+                raise ValueError(f"Cable {name} touches another cable, a wheel or the flag")
+        fitted[name] = leads.scene(leads.solids(rings, plugs))
 
 
 def check_build(reader, options, routine):
@@ -127,5 +158,6 @@ if __name__ == "__main__":
     if generated != reader:
         raise ValueError("Regenerate the reader from plan.json")
     check_joints()
+    check_cables()
     for choices in ([0], [0, 1], [0, 2], [0, 1, 2]):
         check_build(reader, choices, args.routine)

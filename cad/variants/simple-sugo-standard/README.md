@@ -30,7 +30,7 @@ Set 45544 supplies the base and flag. Steps 32–34 require a second EV3 colour 
 
 The left and right wheels are driven directly by B and C as seen from behind. The downward colour sensor on the port 4 side plugs into 3. Port 4 takes the ultrasonic sensor. The optional colour sensor plugs into 1. The cable paths show which sockets and clips to use. Keep excess cable off the wheels, steel ball, support, lenses and flag.
 
-Cable drawings show one possible route. The model includes the full nominal cable lengths, including the plugs. Real leads vary in flexibility. Leave the plugs unstressed and check that the loops stay clear when the wheels and flag turn.
+Cable drawings show one possible route for flat cables with both EV3 plugs. Each fits the nominal length from tip to tip. `check.py` measures the bends and the distance to the parts, the other cables, the turning wheels and the flag from −80° to +30°. Real leads vary in flexibility. Leave the plugs unstressed and check that the loops stay clear when the wheels and flag turn.
 
 For the single-sensor base use `second_edge=None` and `flag_motor=None`. Select the optional ports only for connected accessories. Before running the [flag example](../../../EV3LESSONS.md#simple-sugo-with-standard-parts), turn the flag upright by hand. Start the program with `zero_flag()`. Each `move_flag()` angle is relative. The sequence −80°, +80°, +30°, −30° returns through upright and ends upright.
 

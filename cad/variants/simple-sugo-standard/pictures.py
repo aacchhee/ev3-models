@@ -5,7 +5,10 @@ from PIL import Image, ImageDraw, ImageChops
 import assembly as g
 import draw
 from draw import REPORT, raster, straight, tick
-from steps import FRAMES, PLAN, PARTS, pieces, scene
+from steps import FRAMES, PLAN, PARTS, leads, pieces, scene
+
+# A cable reaches draw.step as the centreline, rings and plugs of leads.lead.
+draw.tube = lambda name, cable: leads.solid(draw, f"{name}-{len(draw.TUBE)}", *cable)
 
 
 def motor_depth(detail):
@@ -81,13 +84,21 @@ def axle_section(file, section, new):
     else:
         low, high = draw.frame(body + shaft, eye)
     if "route" in section:
+        # Show the cable between the two pins only. Exclude the long loop
+        # in front of the section, which would mask the channel.
         route = PLAN["routes"][section["route"]]
-        # Show the cable locally between the two pin axes. Exclude the
-        # long loop in front of the section, which would mask the channel.
-        start, centre, end = route["points"][section["bend"] - 1:section["bend"] + 2]
-        segment = [np.average([centre, point], axis=0, weights=[4, 1]) for point in (start, end)]
-        tube = draw.tube("section", [segment[0], centre, segment[1]], plug=0)
-        body.append((tube, route["colour"], np.eye(4), True))
+        centres, rings, _ = leads.lead(route, PARTS)
+        middle = np.mean([PARTS[k][2][:3, 3] for k in (key, *section["pins"])], axis=0)
+        away = np.linalg.norm(centres - middle, axis=1)
+        start = stop = int(away.argmin())
+        while away[start] < section["reach"]:
+            start -= 1
+        while away[stop] < section["reach"]:
+            stop += 1
+        # Close both ends of the cut stretch.
+        caps = centres[[start, stop], None].repeat(rings.shape[1], axis=1)
+        cut = np.concatenate([caps[:1], rings[start:stop + 1], caps[1:]])
+        body.append((draw.tube("section", (None, cut, [])), route["colour"], np.eye(4), True))
     scale = min((width - 32) / (high[0] - low[0]), (height - 32) / (high[1] - low[1]))
     cx, cy = (low + high) / 2
     box = (cx - width / scale / 2, cy - height / scale / 2, scale)
@@ -229,7 +240,8 @@ def cable_detail(directory, frame, old, options, spec):
         left, right = (PLAN["routes"][key] for key in ("left", "right"))
         points = list(left["points"])
         points[-3] = spec["held"]
-        cables = [(points, left["colour"], True), (right["points"], right["colour"], True)]
+        cables = [(leads.lead(route, PARTS), route["colour"], True)
+                  for route in (dict(left, points=points), right)]
         tags = spec["tags"]
     else:
         tags = [spec["tag"]]

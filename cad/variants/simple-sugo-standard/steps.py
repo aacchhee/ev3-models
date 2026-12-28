@@ -7,6 +7,7 @@ from connections import reference
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
+import keyed_leads as leads
 from step_plan import load, reader
 
 
@@ -40,7 +41,7 @@ def scene(frame):
     routes = [PLAN["routes"][key] for key in step.get("routes", [])]
     if routes:
         active = {tag[-1] for tag in step.get("tags", [])}
-        options["cables"] = [(r["points"], r["colour"], r["cm"] if r["colour"] in active else 0)
+        options["cables"] = [(leads.lead(r, PARTS), r["colour"], r["cm"] if r["colour"] in active else 0)
                              for r in routes]
     if step.get("tags"):
         options["tags"] = step["tags"]
