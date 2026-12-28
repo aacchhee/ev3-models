@@ -208,7 +208,7 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 **EN** · Left and right refer to the upright robot seen from behind. Push the black 10L axle through the left motor hub into the middle one. Push the grey 5L axle into the right hub. Leave 16 mm outside each hub for the wheels.
 
-**NB** · Venstre og høyre gjelder når roboten står rett vei sett bakfra. Skyv den svarte 10L-akselen gjennom navet på venstre motor og inn i det midterste navet. Skyv den grå 5L-akselen inn i høyre nav. La 16 mm av hver aksel stikke ut til hjulene.
+**NB** · Venstre og høyre gjelder når roboten står rett vei sett bakfra. Skyv den svarte 10L-akslingen gjennom navet på venstre motor og inn i det midterste navet. Skyv den grå 5L-akslingen inn i høyre nav. La 16 mm av hver aksling stikke ut til hjulene.
 
 **RU** · Стороны указаны для стоящего прямо робота при взгляде сзади. Вставьте чёрную ось 10L через ступицу левого мотора в ступицу среднего. Вставьте серую ось 5L в правую ступицу. Оставьте снаружи по 16 мм каждой оси для колёс.
 
@@ -224,7 +224,7 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 **EN** · Fit the tyres to the black rims. Push each wheel up to the red hub with the deep recess facing out. One stud of axle should show inside each recess.
 
-**NB** · Sett dekkene på de svarte felgene. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut. En tapplengde av akselen skal synes i hver fordypning.
+**NB** · Sett dekkene på de svarte felgene. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut. En tapplengde av akslingen skal synes i hver fordypning.
 
 **RU** · Наденьте шины на чёрные диски. Наденьте каждое колесо до красной ступицы глубоким углублением наружу. В каждом углублении должен выступать конец оси длиной в одно деление.
 

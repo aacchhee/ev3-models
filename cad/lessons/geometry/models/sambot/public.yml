@@ -246,7 +246,7 @@
         - plate: sambot-step-51
           page: 42
           hint: fromBehind upsideDown
-          text: ["Set the weights behind the grey bricks.\nThe single weight goes in first.\nHold the weights in place until the plate in step 52 traps them.", "Sett loddene bak de grå klossene.\nLoddet som sitter alene, går inn først.\nHold vektene på plass til platen i trinn 52 låser dem.", "Поставьте грузы за серыми кирпичиками.\nОдиночный груз входит первым.\nПридерживайте грузы, пока не закрепите их пластиной на шаге 52.", "Setze die Gewichte hinter die grauen Steine.\nDas einzelne Gewicht kommt zuerst hinein.\nHalte die Gewichte fest, bis die Platte in Schritt 52 sie sichert."]
+          text: ["Set the weights behind the grey bricks.\nThe single weight goes in first.\nHold the weights in place until the plate in step 52 traps them.", "Sett loddene bak de grå klossene.\nLoddet som sitter alene, går inn først.\nHold loddene på plass til platen i trinn 52 låser dem.", "Поставьте грузы за серыми кирпичиками.\nОдиночный груз входит первым.\nПридерживайте грузы, пока не закрепите их пластиной на шаге 52.", "Setze die Gewichte hinter die grauen Steine.\nDas einzelne Gewicht kommt zuerst hinein.\nHalte die Gewichte fest, bis die Platte in Schritt 52 sie sichert."]
         - plate: sambot-step-52
           page: 43
           tray: 3028-71:1
@@ -256,7 +256,7 @@
           page: 44
           tray: 3737-0:1
           hint: fromBehind mirrored upsideDown
-          text: ["From outside, push the black 10L axle through the left motor hub and into the middle one.\nTurn a red hub slightly if the axle stops.\nLeave 16 mm outside the left hub.", "Skyv den svarte 10L-akselen utenfra gjennom navet på venstre motor og inn i det midterste navet.\nVri litt på et rødt nav hvis akselen stopper.\nLa 16 mm stikke ut av venstre nav.", "Снаружи вставьте чёрную ось 10L через ступицу левого мотора в ступицу среднего.\nЕсли ось застрянет, слегка поверните красную ступицу.\nОставьте снаружи левой ступицы 16 мм оси.", "Schiebe die schwarze 10L-Achse von außen durch die linke Motornabe in die mittlere.\nDrehe eine rote Nabe etwas, falls die Achse stockt.\nLass links 16 mm aus der Nabe ragen."]
+          text: ["From outside, push the black 10L axle through the left motor hub and into the middle one.\nTurn a red hub slightly if the axle stops.\nLeave 16 mm outside the left hub.", "Skyv den svarte 10L-akslingen utenfra gjennom navet på venstre motor og inn i det midterste navet.\nVri litt på et rødt nav hvis akslingen stopper.\nLa 16 mm stikke ut av venstre nav.", "Снаружи вставьте чёрную ось 10L через ступицу левого мотора в ступицу среднего.\nЕсли ось застрянет, слегка поверните красную ступицу.\nОставьте снаружи левой ступицы 16 мм оси.", "Schiebe die schwarze 10L-Achse von außen durch die linke Motornabe in die mittlere.\nDrehe eine rote Nabe etwas, falls die Achse stockt.\nLass links 16 mm aus der Nabe ragen."]
         - plate: sambot-step-54
           page: 44
           tray: 32073-71:1
@@ -270,7 +270,7 @@
         - plate: sambot-step-56
           page: 45
           hint: fromBehind mirrored upsideDown secondBehind
-          text: ["Push each wheel up to the red hub with the deep recess facing out.\nOne stud of axle should show inside each recess.\nThe left wheel also turns the middle motor.", "Trykk hvert hjul inntil det røde navet med den dype fordypningen ut.\nEn tapplengde av akselen skal synes i hver fordypning.\nVenstre hjul dreier også den midterste motoren.", "Наденьте каждое колесо до красной ступицы глубоким углублением наружу.\nВ каждом углублении должен выступать конец оси длиной в одно деление.\nЛевое колесо вращает и средний мотор.", "Drücke jedes Rad bis an die rote Nabe, die tiefe Mulde nach außen.\nIn jeder Mulde soll die Achse eine Noppe weit herausragen.\nDas linke Rad dreht auch den mittleren Motor."]
+          text: ["Push each wheel up to the red hub with the deep recess facing out.\nOne stud of axle should show inside each recess.\nThe left wheel also turns the middle motor.", "Trykk hvert hjul inntil det røde navet med den dype fordypningen ut.\nEn tapplengde av akslingen skal synes i hver fordypning.\nVenstre hjul dreier også den midterste motoren.", "Наденьте каждое колесо до красной ступицы глубоким углублением наружу.\nВ каждом углублении должен выступать конец оси длиной в одно деление.\nЛевое колесо вращает и средний мотор.", "Drücke jedes Rad bis an die rote Nabe, die tiefe Mulde nach außen.\nIn jeder Mulde soll die Achse eine Noppe weit herausragen.\nDas linke Rad dreht auch den mittleren Motor."]
         - plate: sambot-step-57
           page: 46
           tray: 2780-0:2

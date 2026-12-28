@@ -1352,7 +1352,7 @@ Page 41 of the author's guide.
 
 1. Sett loddene bak de grå klossene.
 2. Loddet som sitter alene, går inn først.
-3. Hold vektene på plass til platen i trinn 52 låser dem.
+3. Hold loddene på plass til platen i trinn 52 låser dem.
 
 **RU**
 
@@ -1406,8 +1406,8 @@ Page 43 of the author's guide.
 
 **NB**
 
-1. Skyv den svarte 10L-akselen utenfra gjennom navet på venstre motor og inn i det midterste navet.
-2. Vri litt på et rødt nav hvis akselen stopper.
+1. Skyv den svarte 10L-akslingen utenfra gjennom navet på venstre motor og inn i det midterste navet.
+2. Vri litt på et rødt nav hvis akslingen stopper.
 3. La 16 mm stikke ut av venstre nav.
 
 **RU**
@@ -1495,7 +1495,7 @@ Page 45 of the author's guide.
 **NB**
 
 1. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut.
-2. En tapplengde av akselen skal synes i hver fordypning.
+2. En tapplengde av akslingen skal synes i hver fordypning.
 3. Venstre hjul dreier også den midterste motoren.
 
 **RU**
