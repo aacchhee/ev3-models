@@ -605,6 +605,8 @@ robots:
   - models: ["bobb3e"]
     summary: ["A tracked forklift can line up with a pallet and raise its forks.","En gaffeltruck på belter kan rette seg inn mot en pall og løfte gaflene.","Гусеничный погрузчик подъезжает к поддону и поднимает вилы.","Ein Gabelstapler auf Ketten kann an eine Palette heranfahren und die Gabel heben."]
     projects: ["fork","dock","lift"]
+    use:
+      - ["At a plus speed it drives screen first. Choose a minus speed to drive forks first.", "Med pluss foran farten kjører den med skjermen først. Velg minus for å kjøre med gaflene først.", "При скорости со знаком плюс он едет экраном вперёд. Чтобы он ехал вилами вперёд, выберите минус.", "Bei Plus fährt er mit dem Display voran. Wähle Minus, damit er mit der Gabel voran fährt."]
   - models: ["dinor3x"]
     summary: ["A walking dinosaur combines moving legs with a motorised jaw.","En gående dinosaur har bevegelige bein og motorstyrt kjeve.","Шагающий динозавр двигает ногами и управляет челюстью с помощью мотора.","Ein laufender Dinosaurier hat bewegliche Beine und einen motorisierten Kiefer."]
     projects: ["stride","tracks","freeze"]
