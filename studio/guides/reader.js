@@ -134,8 +134,8 @@ function art(src,alt='') {
   return img;
 }
 // A picture that never arrived, as offline before saving, says so in words where it would stand.
-el('drawings').addEventListener('error',({target})=>{
-  const frame=target.closest('.drawing,.sheetPreview');
+for (const area of ['drawings','portrait']) el(area).addEventListener('error',({target})=>{
+  const frame=target.closest('.drawing,.sheetPreview,.portrait');
   if (!frame) return;
   // A part keeps its count and number, without a broken picture.
   if (frame.dataset.kind==='parts') { target.style.visibility='hidden'; return; }
@@ -517,15 +517,23 @@ function printSheet() {
     words.append(box('printText',...[chapter.querySelector('h2'),step,!el('frameHint').hidden && el('frameHint')]
       .map(part=>part && paper(part))));
   }
-  const last=paging ? current===pagesFor(section).length : !about && steps.selectedIndex===steps.options.length-1;
+  // As on the screen, the ports come with the last building step, not with the batteries after it.
+  const last=paging ? current===pagesFor(section).length : !about && steps.selectedIndex===Number(steps.dataset.built)-1;
   if (last && !el('guideWiring').hidden)
     words.append(box('printPorts',node('h2',el('wiring').textContent),paper(el('ports'))));
   const sheet=box('',head,box('printMain',figure,words),printCredits());
   sheet.id='printSheet';
   document.body.append(sheet);
 }
-window.addEventListener('beforeprint',printSheet);
-window.addEventListener('afterprint',()=>el('printSheet')?.remove());
+let readAt=0;
+window.addEventListener('beforeprint',()=>{
+  readAt=scrollY;
+  printSheet();
+});
+window.addEventListener('afterprint',()=>{
+  el('printSheet')?.remove();
+  scrollTo(0,readAt);
+});
 // The button prints the guide alone, without the site around its frame.
 for (const id of ['printStep','printPage']) el(id).onclick=async()=>{
   await Promise.all(Array.from(el('instructions').querySelectorAll('img[src]'),img=>img.decode().catch(()=>{})));
@@ -689,8 +697,9 @@ function showCourse() {
   options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+numbers[i]+
     (i>=built ? ' · '+(i+1-built)+'/'+service : (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+built)]));
   numbers.forEach((n,i)=>select.options[i].dataset.number=n);
+  select.dataset.built=built;
   select.onchange=()=>choose(select.selectedIndex);
-  el('stepPrev').onclick=()=>select.selectedIndex ? choose(select.selectedIndex-1,false,true) : introduce();
+  el('stepPrev').onclick=()=>select.selectedIndex ? choose(select.selectedIndex-1,false,true) : start.onclick();
   el('stepNext').onclick=()=>choose(select.selectedIndex+1,false,true);
   // The overview holds what is true of the whole robot. No step repeats it.
   function introduce() {
@@ -1175,7 +1184,10 @@ function openReport(kind) {
   const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
   el('reportStep').hidden=kind!=='problem' || !steps.options.length;
   el('reportStep').querySelector('span').textContent=t('step');
-  step.replaceChildren(...Array.from(steps.options,(_,i)=>new Option(steps.options[i].dataset.number,steps.options[i].dataset.number,false,i===steps.selectedIndex)));
+  // A report from the overview is about the overview, unless a step is chosen.
+  const overview=!el('about').hidden;
+  step.replaceChildren(new Option(t('about'),'',false,overview),...Array.from(steps.options,({dataset:{number}},i)=>
+    new Option(number,number,false,!overview && i===steps.selectedIndex)));
   el('reportTicks').replaceChildren(...ticks[kind].filter(key=>!displayOnly() || !powered.includes(key)).map(key=>{
     const label=node('label',''), box=node('input','');
     box.type='checkbox';
@@ -1186,8 +1198,8 @@ function openReport(kind) {
   // The title stays in English, so all reports sort together.
   const fill=()=>{
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
-    const at=el('reportStep').hidden ? '' : ' · step '+step.value;
-    const body=['**'+name+'**'+(at&&' · '+t('step')+' '+step.value),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
+    const at=el('reportStep').hidden ? '' : step.value ? ' · step '+step.value : ' · overview';
+    const body=['**'+name+'**'+(at&&' · '+(step.value ? t('step')+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
@@ -1485,7 +1497,10 @@ el('clear').onclick=()=>{
   drawCards();
   el('find').focus();
 };
-el('module').onchange=show;
+el('module').onchange=()=>{
+  introducing=true;
+  show();
+};
 el('lang').onchange=()=>{
   locale=el('lang').selectedIndex;
   translate();

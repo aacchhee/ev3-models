@@ -51,7 +51,7 @@ plott3r:
 sambot:
   - ["Two ultrasonic sensors compare left and right to find the other robot.","To ultralydsensorer sammenligner venstre og høyre for å finne motstanderen.","Два ультразвуковых датчика сравнивают, что слева и справа, и находят соперника.","Zwei Ultraschallsensoren vergleichen links und rechts und finden so den Gegner."]
   - ["The wide scoop slides under the opponent.","Den brede skuffa glir inn under motstanderen.","Широкий ковш подъезжает под соперника.","Die breite Schaufel schiebt sich unter den Gegner."]
-  - ["Three large motors work on two wheels for extra push.","Tre store motorer driver to hjul og gir ekstra skyvekraft.","Три больших мотора вращают два колеса, чтобы толкать сильнее.","Drei große Motoren treiben zwei Räder an und schieben extra kräftig."]
+  - ["Two large motors drive the wheels. A third one is there for programs of your own.","To store motorer driver hjulene. En tredje er klar for dine egne programmer.","Два больших мотора вращают колёса. Третий ждёт ваших собственных программ.","Zwei große Motoren treiben die Räder an. Ein dritter wartet auf deine eigenen Programme."]
   - ["Its screen leans back, so you can read it from above.","Skjermen heller bakover, så du kan lese den ovenfra.","Экран наклонён назад, и его удобно читать сверху.","Das Display ist geneigt, damit du es von oben ablesen kannst."]
 discovery:
   - ["Choose your build: only the driving base, or with up to four sensors.","Velg selv: bare kjørebasen, eller med opptil fire sensorer.","Выбирайте сами: только шасси или шасси с датчиками, до четырёх штук.","Du entscheidest: nur das Fahrgestell oder mit bis zu vier Sensoren."]
