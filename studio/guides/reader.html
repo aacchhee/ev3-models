@@ -47,18 +47,15 @@
       </div>
     </div>
   </nav>
-  <div id="intro">
-    <div id="portrait"></div>
-    <div>
-      <div class="guideTitle">
-        <h1 id="title" tabindex="-1"></h1>
-        <details id="sure" hidden>
-          <summary><b id="mark" class="mark"><span id="statusLabel"></span></b></summary>
-          <p id="why"></p>
-        </details>
-      </div>
-      <p id="summary"></p>
+  <div id="place">
+    <div class="guideTitle">
+      <h1 id="title" tabindex="-1"></h1>
+      <details id="sure" hidden>
+        <summary><b id="mark" class="mark"><span id="statusLabel"></span></b></summary>
+        <p id="why"></p>
+      </details>
     </div>
+    <nav id="chapters"></nav>
   </div>
   <dialog id="report" aria-labelledby="reportTitle">
     <div class="bar"><h2 id="reportTitle"></h2><button id="closeReport">×</button></div>
@@ -76,9 +73,17 @@
     <div id="versions"></div>
   </div>
   <div id="instructions" role="tabpanel" aria-labelledby="buildTab">
+  <section id="about" hidden aria-labelledby="title">
+    <div id="portrait"></div>
+    <div id="aboutText">
+      <p id="summary"></p>
+      <p id="facts"></p>
+      <section id="abilities" hidden aria-labelledby="abilitiesTitle"><h2 id="abilitiesTitle"></h2><ul id="features"></ul></section>
+      <section id="needs" hidden aria-labelledby="needsTitle"><h2 id="needsTitle"></h2><div id="partsList"></div></section>
+    </div>
+    <div class="stepBar"><button id="startBuild"></button></div>
+  </section>
   <section id="workshop" hidden>
-    <nav id="chapters"></nav>
-    <section id="needs" hidden aria-labelledby="needsTitle"><h2 id="needsTitle"></h2><div id="partsList"></div></section>
     <div id="guideContent"><!--QUARTO--></div>
     <p id="frameHint" hidden></p>
     <div id="drawings"></div>

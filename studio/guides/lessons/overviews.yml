@@ -1,0 +1,110 @@
+# What each robot can do, shown on its overview before step 1.
+# Three or four rows for every cleared robot: English, Norwegian Bokmål, Russian, German.
+# Name what only this robot has. Check every row against its model, ports and guide.
+# Difficulty, step count, sets and extra parts come from their own files.
+cor3:
+  - ["Large gears run right behind the wheels. That keeps the robot short and strong.","Store tannhjul går rett bak hjulene. Det gjør roboten kort og sterk.","Большие шестерни стоят прямо за колёсами, поэтому робот короткий и сильный.","Große Zahnräder laufen direkt hinter den Rädern. So bleibt der Roboter kurz und stark."]
+  - ["The medium motor can drive a tool of your own at the front.","Den mellomstore motoren kan drive ditt eget verktøy foran.","Средний мотор может вращать спереди инструмент, который вы придумаете сами.","Der mittlere Motor kann vorn dein eigenes Werkzeug antreiben."]
+  - ["Up front, one sensor feels walls and another reads the floor.","Foran kjenner én sensor vegger, og en annen leser gulvet.","Спереди один датчик чувствует стены, а другой смотрит на пол.","Vorn fühlt ein Sensor Wände, ein anderer liest den Boden."]
+  - ["It turns on the spot, because a steel ball holds up the back.","Den snur på stedet fordi en stålkule bærer bakenden.","Он разворачивается на месте: сзади его держит стальной шарик.","Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel."]
+homi3:
+  - ["Rails all the way round protect the wheels from bumps.","Skinner hele veien rundt beskytter hjulene mot støt.","Рама со всех сторон защищает колёса от ударов.","Schienen rundherum schützen die Räder vor Stößen."]
+  - ["A geared motor in the middle is ready for a lift or an arm.","En motor med tannhjul i midten er klar for en heis eller en arm.","Мотор с шестернями в центре готов поднимать груз или двигать руку.","Ein Motor mit Zahnrädern in der Mitte ist bereit für einen Lift oder einen Arm."]
+  - ["The colour sensor looks down and finds lines on the floor.","Fargesensoren ser ned og finner linjer på gulvet.","Датчик цвета смотрит вниз и находит линии на полу.","Der Farbsensor schaut nach unten und findet Linien auf dem Boden."]
+simple-sugo:
+  - ["Two colour sensors spot the white edge before the robot leaves the ring.","To fargesensorer ser den hvite kanten før roboten kjører ut av ringen.","Два датчика цвета замечают белый край раньше, чем робот выедет с ринга.","Zwei Farbsensoren sehen den weißen Rand, bevor der Roboter den Ring verlässt."]
+  - ["Wide wheels grip the floor and push hard.","Brede hjul griper gulvet og dytter hardt.","Широкие колёса цепко держат пол и сильно толкают.","Breite Räder greifen gut und schieben kräftig."]
+  - ["The strong beam on top also works as a handle.","Den kraftige bjelken på toppen er også et håndtak.","Прочная балка сверху служит и ручкой.","Der kräftige Balken oben ist zugleich ein Griff."]
+simple-sugo-standard:
+  - ["The distance sensor finds the other robot in the ring.","Avstandssensoren finner den andre roboten i ringen.","Датчик расстояния находит соперника на ринге.","Der Abstandssensor findet den anderen Roboter im Ring."]
+  - ["The colour sensor sees the white edge in time to turn back.","Fargesensoren ser den hvite kanten tidsnok til å snu.","Датчик цвета вовремя замечает белый край, чтобы повернуть назад.","Der Farbsensor sieht den weißen Rand rechtzeitig zum Umkehren."]
+  - ["Blue beams below the front bar catch the robot when it is tipped forward.","Blå bjelker under frontstangen tar imot når roboten vippes framover.","Синие балки под передней планкой не дают роботу клюнуть носом.","Blaue Balken unter der Frontstange fangen den Roboter ab, wenn er nach vorn kippt."]
+  - ["It can wave a victory flag with its own motor.","Den kan vinke med et seiersflagg som har egen motor.","После победы он машет флагом с помощью отдельного мотора.","Mit einem eigenen Motor schwenkt er eine Siegesfahne."]
+quadcopter:
+  - ["Four rotors on four large motors show how a real drone is laid out.","Fire rotorer på fire store motorer viser hvordan en ekte drone er bygd.","Четыре винта на четырёх больших моторах показывают, как устроен настоящий дрон.","Vier Rotoren an vier großen Motoren zeigen, wie eine echte Drohne aufgebaut ist."]
+  - ["It stays on the table. You fly a simulated drone on the EV3 screen.","Den blir stående på bordet. Du flyr en simulert drone på EV3-skjermen.","Модель стоит на столе, а летает нарисованный дрон на экране EV3.","Das Modell bleibt auf dem Tisch. Du fliegst eine simulierte Drohne auf dem EV3-Display."]
+  - ["You also build a controller with a lever from a second EV3.","Du bygger også en kontroller med spak av en EV3 nummer to.","Из второго EV3 вы соберёте пульт с рычагом.","Aus einem zweiten EV3 baust du eine Steuerung mit Hebel."]
+porter:
+  - ["It really walks. One motor moves both legs with a crank.","Den går på ordentlig. Én motor beveger begge beina med en sveiv.","Он по-настоящему шагает: один мотор двигает обе ноги кривошипом.","Er läuft wirklich. Ein Motor bewegt beide Beine über eine Kurbel."]
+  - ["The EV3 rides in the cart that the porter pushes.","EV3-en sitter i vogna som bæreren skyver.","Блок EV3 едет в тележке, которую толкает носильщик.","Der EV3 fährt in dem Wagen mit, den der Träger schiebt."]
+  - ["A small wheel below the cart steers it.","Et lite hjul under vogna styrer.","Тележкой управляет маленькое колесо снизу.","Ein kleines Rad unter dem Wagen lenkt."]
+  - ["Its head is an infrared sensor, so it can follow the remote control.","Hodet er en infrarød sensor, så den kan styres med fjernkontrollen.","Вместо головы у него ИК-датчик, поэтому он слушается пульта.","Sein Kopf ist ein Infrarotsensor. So hört er auf die Fernbedienung."]
+rac3r:
+  - ["The front wheels steer like on a real truck.","Forhjulene svinger som på en ekte lastebil.","Передние колёса поворачивают, как у настоящего грузовика.","Die Vorderräder lenken wie bei einem echten Lkw."]
+  - ["Two large motors drive the rear wheels, one for each side.","To store motorer driver bakhjulene, én på hver side.","Два больших мотора крутят задние колёса, по одному на сторону.","Zwei große Motoren treiben die Hinterräder an, einer auf jeder Seite."]
+  - ["The infrared sensor in the bumper takes orders from the remote control.","Den infrarøde sensoren i støtfangeren tar imot signaler fra fjernkontrollen.","ИК-датчик в бампере принимает команды с пульта.","Der Infrarotsensor in der Stoßstange empfängt die Fernbedienung."]
+  - ["A cab with mudguards makes it look like a racing truck.","Førerhus og skjermer får den til å ligne en racerlastebil.","С кабиной и крыльями он похож на гоночный грузовик.","Mit Kabine und Kotflügeln sieht er aus wie ein Renntruck."]
+bobb3e:
+  - ["A motor raises and lowers the forks at the front.","En motor hever og senker gaflene foran.","Мотор поднимает и опускает вилы.","Ein Motor hebt und senkt die Gabel vorn."]
+  - ["Linked arms keep the forks almost level on the way up.","Doble armer holder gaflene nesten vannrette på vei opp.","Двойные рычаги держат вилы почти ровно при подъёме.","Doppelte Arme halten die Gabel beim Heben fast waagerecht."]
+  - ["Rubber tracks let it turn on the spot.","Gummibelter lar den snu på stedet.","На резиновых гусеницах он разворачивается на месте.","Auf Gummiketten dreht er auf der Stelle."]
+  - ["The infrared sensor on top listens to the remote control.","Den infrarøde sensoren på toppen følger fjernkontrollen.","ИК-датчик наверху принимает команды пульта.","Der Infrarotsensor oben hört auf die Fernbedienung."]
+robodoz3r:
+  - ["A motor lifts the big blade and lowers it to the floor.","En motor løfter det store skjæret og senker det mot gulvet.","Мотор поднимает большой отвал и опускает его к полу.","Ein Motor hebt das große Schild und senkt es auf den Boden."]
+  - ["Tracks and gear wheels give it a real bulldozer look.","Belter og tannhjul får den til å ligne en ekte bulldoser.","С гусеницами и большими шестернями он похож на настоящий бульдозер.","Mit Ketten und Zahnrädern sieht er aus wie eine echte Planierraupe."]
+  - ["Drive it with the infrared remote control that comes with the set.","Kjør den med den infrarøde fjernkontrollen fra settet.","Им можно управлять с ИК-пульта из набора.","Steuere ihn mit der Infrarot-Fernbedienung aus dem Set."]
+  - ["A red button at the back can switch from remote control to driving by itself.","En rød knapp bak kan bytte fra fjernstyring til selvkjøring.","Красная кнопка сзади может переключать его с пульта на самостоятельную езду.","Ein roter Knopf hinten kann von Fernsteuerung auf selbstständiges Fahren umschalten."]
+plott3r:
+  - ["It draws on a strip of paper with an ordinary felt-tip pen.","Den tegner på en papirstrimmel med en vanlig tusj.","Он рисует на полоске бумаги обычным фломастером.","Er zeichnet mit einem normalen Filzstift auf einen Papierstreifen."]
+  - ["One motor feeds the paper, one moves the pen and one lifts it.","Én motor mater papiret, én flytter pennen og én løfter den.","Один мотор подаёт бумагу, второй двигает фломастер, третий его поднимает.","Ein Motor schiebt das Papier, einer bewegt den Stift und einer hebt ihn an."]
+  - ["A crank turns the motor’s circles into strokes from side to side.","En sveiv gjør motorens runder om til streker fram og tilbake.","Кривошип превращает вращение мотора в движение туда и обратно.","Eine Kurbel macht aus der Drehung des Motors ein Hin und Her."]
+sambot:
+  - ["Two ultrasonic sensors compare left and right to find the other robot.","To ultralydsensorer sammenligner venstre og høyre for å finne motstanderen.","Два ультразвуковых датчика сравнивают, что слева и справа, и находят соперника.","Zwei Ultraschallsensoren vergleichen links und rechts und finden so den Gegner."]
+  - ["The wide scoop slides under the opponent.","Den brede skuffa glir inn under motstanderen.","Широкий ковш подъезжает под соперника.","Die breite Schaufel schiebt sich unter den Gegner."]
+  - ["Three large motors work on two wheels for extra push.","Tre store motorer driver to hjul og gir ekstra skyvekraft.","Три больших мотора вращают два колеса, чтобы толкать сильнее.","Drei große Motoren treiben zwei Räder an und schieben extra kräftig."]
+  - ["Its screen leans back, so you can read it from above.","Skjermen heller bakover, så du kan lese den ovenfra.","Экран наклонён назад, и его удобно читать сверху.","Das Display ist geneigt, damit du es von oben ablesen kannst."]
+discovery:
+  - ["Choose your build: only the driving base, or with up to four sensors.","Velg selv: bare kjørebasen, eller med opptil fire sensorer.","Выбирайте сами: только шасси или шасси с датчиками, до четырёх штук.","Du entscheidest: nur das Fahrgestell oder mit bis zu vier Sensoren."]
+  - ["The front motor turns a long axle. Put your own tool on its ends.","Frontmotoren dreier en lang aksling. Sett ditt eget verktøy på endene.","Передний мотор вращает длинную ось. На её концы можно надеть свой инструмент.","Der Motor vorn dreht eine lange Achse. Stecke dein eigenes Werkzeug auf die Enden."]
+  - ["It senses the floor, walls, bumps and its own turns.","Den merker gulvet, vegger, støt og sine egne svinger.","Он замечает линии на полу, стены, столкновения и собственные повороты.","Er erkennt Boden, Wände, Stöße und seine eigenen Drehungen."]
+  - ["A steel ball at the back lets it turn on the spot.","En stålkule bak lar den snu på stedet.","Благодаря стальному шарику сзади он разворачивается на месте.","Dank der Stahlkugel hinten dreht er auf der Stelle."]
+endeavour:
+  - ["It sees a wall from a distance and feels it with the button in front.","Den ser en vegg på avstand og kjenner den med knappen foran.","Он видит стену издалека и чувствует её передней кнопкой.","Er sieht eine Wand von Weitem und fühlt sie mit dem Knopf vorn."]
+  - ["The colour sensor sits well protected between the motors and reads the floor.","Fargesensoren sitter godt beskyttet mellom motorene og leser gulvet.","Датчик цвета спрятан между моторами и смотрит на пол.","Der Farbsensor sitzt geschützt zwischen den Motoren und liest den Boden."]
+  - ["Add a third motor for a tool, or a gyro for exact turns.","Legg til en tredje motor for verktøy eller en gyro for nøyaktige svinger.","Можно добавить третий мотор для инструмента или гироскоп для точных поворотов.","Ergänze einen dritten Motor für ein Werkzeug oder einen Gyro für genaue Drehungen."]
+  - ["The EV3 lifts off quickly when the batteries need changing.","EV3-en er rask å løfte av når batteriene må byttes.","Блок EV3 легко снять, чтобы поменять батарейки.","Der EV3 lässt sich zum Batteriewechsel schnell abnehmen."]
+droidbot-2:
+  - ["Two colour sensors help it stop straight on a line.","To fargesensorer hjelper den å stoppe rett på en linje.","Два датчика цвета помогают ему ровно встать на линию.","Zwei Farbsensoren helfen ihm, gerade an einer Linie zu halten."]
+  - ["Small wheels at the front corners roll along a wall and keep it straight.","Små hjul i hjørnene foran ruller langs en vegg og holder den rett.","Маленькие ролики по углам катятся вдоль стены и держат робота ровно.","Kleine Rollen an den vorderen Ecken laufen an der Wand entlang und halten ihn gerade."]
+  - ["The gyro measures every turn.","Gyroen måler hver sving.","Гироскоп измеряет каждый поворот.","Der Gyro misst jede Drehung."]
+  - ["The medium motor is ready to move a tool of your own.","Den mellomstore motoren er klar til å bevege ditt eget verktøy.","Средний мотор готов двигать инструмент, который вы придумаете сами.","Der mittlere Motor ist bereit für dein eigenes Werkzeug."]
+compact-bot:
+  - ["Three large motors form the frame, so the robot is short and strong.","Tre store motorer er selve rammen. Derfor er roboten kort og sterk.","Три больших мотора сами образуют раму, поэтому робот короткий и прочный.","Drei große Motoren bilden den Rahmen. So ist der Roboter kurz und stabil."]
+  - ["The middle motor turns an arm at the front. Add your own tool to it.","Motoren i midten dreier en arm foran. Fest ditt eget verktøy der.","Средний из моторов вращает рычаг спереди. К нему можно прикрепить свой инструмент.","Der Motor in der Mitte dreht vorn einen Arm. Befestige daran dein eigenes Werkzeug."]
+  - ["Pull out two axles and the EV3 lifts off for new batteries.","Trekk ut to akslinger, så kan EV3-en løftes av for nye batterier.","Вытащите две оси, и блок EV3 снимается для замены батареек.","Zieh zwei Achsen heraus, und der EV3 geht zum Batteriewechsel ab."]
+  - ["Add a gyro and it can measure its turns.","Med en gyro kan den måle svingene sine.","С гироскопом он может измерять свои повороты.","Mit einem Gyro kann er seine Drehungen messen."]
+triple-torque:
+  - ["One large motor lifts two forks to tip the opponent.","En stor motor løfter to gafler og vipper motstanderen.","Большой мотор поднимает две вилы и опрокидывает соперника.","Ein großer Motor hebt zwei Zinken und kippt den Gegner."]
+  - ["Gears make the wheels turn three times as fast as the motors.","Tannhjul får hjulene til å gå tre ganger så fort som motorene.","Благодаря шестерням колёса крутятся втрое быстрее моторов.","Zahnräder drehen die Räder dreimal so schnell wie die Motoren."]
+  - ["Two colour sensors watch the white edge on both sides.","To fargesensorer følger med på den hvite kanten på begge sider.","Два датчика цвета следят за белым краем с обеих сторон.","Zwei Farbsensoren achten auf beiden Seiten auf den weißen Rand."]
+  - ["The ultrasonic sensor looks for the opponent straight ahead.","Ultralydsensoren leter etter motstanderen rett foran.","Ультразвуковой датчик ищет соперника прямо впереди.","Der Ultraschallsensor sucht den Gegner direkt voraus."]
+color-sorter:
+  - ["It reads the colour of each brick and remembers the order.","Den leser fargen på hver kloss og husker rekkefølgen.","Она определяет цвет каждого кубика и запоминает порядок.","Er liest die Farbe jedes Steins und merkt sich die Reihenfolge."]
+  - ["A conveyor belt drives to the right place for each colour.","Et samlebånd kjører til riktig sted for hver farge.","Лента подъезжает к нужному месту для каждого цвета.","Ein Förderband fährt für jede Farbe an die richtige Stelle."]
+  - ["A chute holds the bricks, and a motor ejects them one by one.","En renne holder klossene, og en motor dytter dem ut én etter én.","Кубики лежат в жёлобе, а мотор выталкивает их по одному.","Eine Rutsche hält die Steine, und ein Motor schiebt sie einzeln heraus."]
+  - ["A touch sensor at the end tells the belt where it starts.","En trykksensor i enden forteller båndet hvor det starter.","Датчик касания на краю показывает ленте её начальное положение.","Ein Tastsensor am Ende zeigt dem Band seine Startposition."]
+gyro-boy:
+  - ["It stands on only two wheels, and a gyro senses which way it tips.","Den står på bare to hjul, og en gyro merker hvilken vei den vipper.","Он стоит всего на двух колёсах, а гироскоп чувствует, куда он наклоняется.","Er steht auf nur zwei Rädern, und ein Gyro spürt, wohin er kippt."]
+  - ["One motor swings both arms.","Én motor svinger begge armene.","Один мотор машет обеими руками.","Ein Motor schwingt beide Arme."]
+  - ["Show it coloured cards to give it commands.","Vis den fargede kort for å gi kommandoer.","Команды ему можно подавать цветными карточками.","Mit farbigen Karten gibst du ihm Befehle."]
+  - ["The ultrasonic sensor notices what stands in its way.","Ultralydsensoren merker hva som står i veien.","Ультразвуковой датчик замечает препятствия на пути.","Der Ultraschallsensor bemerkt, was im Weg steht."]
+robot-arm:
+  - ["The hand grips an object, lifts it and puts it down somewhere else.","Hånden griper en ting, løfter den og setter den ned et annet sted.","Захват берёт предмет, поднимает его и ставит в другое место.","Die Hand greift einen Gegenstand, hebt ihn an und setzt ihn woanders ab."]
+  - ["The whole arm turns on a base that stands still.","Hele armen dreier på en fot som står stille.","Вся рука поворачивается на неподвижном основании.","Der ganze Arm dreht sich auf einem festen Fuß."]
+  - ["Two sensors help it find the same starting position every time.","To sensorer hjelper den å finne samme startstilling hver gang.","Два датчика помогают ей каждый раз находить одно и то же начальное положение.","Zwei Sensoren helfen ihm, immer dieselbe Startposition zu finden."]
+driving-base:
+  - ["One base, many robots: clip on the sensor or tool you need.","Én base, mange roboter: klips på sensoren eller verktøyet du trenger.","Одно шасси, много роботов: добавляйте нужный датчик или инструмент.","Ein Fahrgestell, viele Roboter: Stecke den Sensor oder das Werkzeug an, das du brauchst."]
+  - ["Each wheel has its own motor, so it turns on the spot.","Hvert hjul har sin egen motor, så den snur på stedet.","У каждого колеса свой мотор, поэтому робот разворачивается на месте.","Jedes Rad hat einen eigenen Motor. So dreht er auf der Stelle."]
+  - ["The attachments come off again, so you can try the next one.","Tilbehøret kan tas av igjen, så du kan prøve det neste.","Насадки легко снять и попробовать следующую.","Die Anbauteile gehen wieder ab, und du probierst das nächste."]
+puppy:
+  - ["It stands up and sits down on motorised legs.","Den reiser seg og setter seg på bein med motorer.","Он встаёт и садится: в лапах работают моторы.","Er steht auf und setzt sich auf motorisierte Beine."]
+  - ["Press the touch sensor to pat it.","Trykk på berøringssensoren for å klappe den.","Нажмите на датчик касания, чтобы его погладить.","Drücke den Tastsensor, um ihn zu streicheln."]
+  - ["Feed it coloured bricks. The colour sensor recognises them.","Mat den med fargede klosser. Fargesensoren kjenner dem igjen.","Кормите его цветными кубиками, датчик цвета их узнаёт.","Füttere ihn mit bunten Steinen. Der Farbsensor erkennt sie."]
+wytch3:
+  - ["A witch on a broom rides on two tracks.","En heks på sopelime kjører på to belter.","Ведьма на метле едет на двух гусеницах.","Eine Hexe auf dem Besen fährt auf zwei Ketten."]
+  - ["The infrared remote control makes her glide and spin.","Den infrarøde fjernkontrollen får henne til å gli og snurre.","По командам с ИК-пульта она скользит и кружится.","Die Infrarot-Fernbedienung lässt sie gleiten und wirbeln."]
+  - ["You know her at once by her hat and broom.","Hatten og sopelimen gjør henne lett å kjenne igjen.","Её сразу узнаешь по шляпе и метле.","An Hut und Besen erkennt man sie sofort."]
+droidbot-jr:
+  - ["The big handle makes it easy to carry.","Det store håndtaket gjør den lett å bære.","За большую ручку его удобно носить.","Am großen Griff trägst du ihn ganz leicht."]
+  - ["Swap the front motor for a colour sensor to follow lines.","Bytt frontmotoren med en fargesensor for å følge linjer.","Поставьте вместо переднего мотора датчик цвета, и он поедет по линии.","Tausche den Motor vorn gegen einen Farbsensor, und er folgt Linien."]
+  - ["An infrared sensor listens to the remote control.","En infrarød sensor følger fjernkontrollen.","ИК-датчик принимает команды с пульта.","Ein Infrarotsensor hört auf die Fernbedienung."]

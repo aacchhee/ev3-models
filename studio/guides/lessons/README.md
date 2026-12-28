@@ -2,11 +2,15 @@
 
 For new or revised drawings, see [the step plan standard](../../../STEP-PLANS.md) and [guide rules](../../../BUILDING-GUIDE-RULES.md).
 
+## Overview
+
+Follow [the overview rules](../../../BUILDING-GUIDE-RULES.md#overview). Add three or four features for each profile to [overviews.yml](overviews.yml), one row per feature in English, Norwegian Bokmål, Russian and German. A version without rows of its own uses those of its robot. The picture is the catalogue picture, the summary comes from [projects.yml](projects.yml), and the difficulty and sets from their own files. A module shows its own cover when it has one.
+
 ## Preparation notes
 
 Follow [Sets and parts](../../../BUILDING-GUIDE-RULES.md#3-sets-and-parts). Keep [needs.yml](needs.yml) and [sets.yml](sets.yml) together. Use a short translated row for a simple kit. Group longer notes by purpose, with one row per item in English, Norwegian Bokmål, Russian and German. The heading translations live in [labels.yml](../labels.yml). Start with `base` for one set or `sets` for several. If no set is specified, start with `devices`. Follow the SamBot order of `devices`, `frame`, `wheels` and special assemblies, skipping unused groups. Say once that the parts are additional. In the list write “1 large motor”. Use `choose` for alternative combinations and `details` for secondary information only. A version can override the shared guide note using its profile ID. A separate module with its own motors and sensors can have a note under `guide/module`, for example `quadcopter/controller`. The reader then hides **Ports**, which belong to the main build.
 
-A missing motor, sensor, rim or axle is an extra part. Identify the part and its possible sources without telling people how to acquire it. Use `core-plus` or `home-plus` for a few extras. When the only extra is a colour sensor, use `core-colour` or `home-colour`. The filter groups these with extras and the card names the sensor. Count a second EV3 brick as another set, including a brick used in a controller. Test the version filters and language changes, then check the note disappears after the first step.
+A missing motor, sensor, rim or axle is an extra part. Identify the part and its possible sources without telling people how to acquire it. Use `core-plus` or `home-plus` for a few extras. When the only extra is a colour sensor, use `core-colour` or `home-colour`. The filter groups these with extras and the card names the sensor. Count a second EV3 brick as another set, including a brick used in a controller. Test the version filters and language changes, then check that the note stands on the overview and on no step.
 
 ## Part cards
 

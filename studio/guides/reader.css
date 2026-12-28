@@ -26,7 +26,7 @@ button:hover,a:hover{border-color:#6256c7;background:#f8f7ff}
 #more{border-radius:0 .65rem .65rem 0}
 .narrow-guide #zoomControls{position:absolute;z-index:5;inset:calc(100% + .3rem) 0 auto auto;width:10rem;padding:.35rem;border:1px solid #cbd4e3;
   border-radius:.85rem;background:white;box-shadow:0 .3rem 1rem #19284626}
-#zoomMenu{display:flex;align-items:center;justify-content:center;gap:.2rem;width:100%;min-height:2.8rem;padding-inline:.25rem;
+#zoomMenu{display:flex;align-items:center;justify-content:center;gap:.15rem;width:100%;min-height:2.8rem;padding-inline:.15rem;
   list-style:none;border:1px solid #cbd4e3;border-radius:.65rem;background:white;cursor:pointer;touch-action:manipulation;
   font-size:.9rem;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 #zoomMenu::-webkit-details-marker{display:none}
@@ -42,7 +42,7 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 .portrait>img{display:block;width:100%;height:11.4rem;object-fit:contain}
 .portrait .cutout{max-width:calc(11.4rem * var(--ratio))}
 #workshop{margin-top:1rem;padding:clamp(.7rem,3vw,1.4rem);background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
-#chapters{display:flex;gap:.36rem;overflow-x:auto;margin-bottom:.8rem;padding:.25rem .22rem .38rem}
+#chapters{display:flex;gap:.36rem;overflow-x:auto;padding:.25rem .22rem .38rem}
 #chapters button{flex:1 0 auto;font-weight:600;color:#364765;padding:.4rem .65rem;white-space:nowrap}
 #chapters [aria-current]{background:#146759;color:white;border-color:#146759}
 #guideContent{max-width:53rem;margin:auto;line-height:1.5}
@@ -107,7 +107,6 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 }
 @media(max-width:360px){#drawings:has(>:nth-child(3)){grid-template-columns:1fr}}
 #cards small{color:#48597a}
-h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
 #detail{max-width:64rem;margin:auto}
 #guideNav{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;
   padding:.45rem;background:white;border:1px solid #d9dfee;border-radius:.85rem;margin-bottom:.7rem}
@@ -144,7 +143,12 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
    directly so navigation and the step buttons remain usable at every zoom. */
 @media screen{:root:not(.narrow-guide){zoom:var(--zoom)}}
 .narrow-guide main{padding-inline:.65rem}
-.narrow-guide :is(#guideContent,#needs,#frameHint,#projects,#variants,#summary,#guideWiring,
+/* A phone shows the numbers of the sections and the name of the open one. */
+.narrow-guide #chapters button:not([aria-current]) span+span{display:none}
+.narrow-guide #chapters button{min-width:2.4rem;padding-inline:.3rem;font-size:.95rem}
+.narrow-guide #title{font-size:.95rem}
+.narrow-guide #place .guideTitle{max-width:48%}
+.narrow-guide :is(#guideContent,#about,#frameHint,#projects,#variants,#guideWiring,
   #attribution,#cards,#pageDetail,#sheet),.narrow-guide #drawings>*{zoom:var(--zoom)}
 .narrow-guide body:has(#guideTabs>#lang) header{display:none}
 .narrow-guide #guideNav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3rem;padding:.25rem;margin-bottom:.3rem}
@@ -164,15 +168,7 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 .narrow-guide #guideTabs>#lang option{color:#192846}
 .narrow-guide #guideZoom{width:3.85rem}
 .narrow-guide #results #guideZoom{width:3.85rem;justify-self:end}
-.narrow-guide #intro #portrait{display:none}
-.narrow-guide #detail #intro #title{font-size:1rem;letter-spacing:-.025em}
-#intro{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
-#portrait{flex:0 1 15rem;max-width:100%;margin:auto}
-#portrait:empty{display:none}
-#intro>div:last-child{flex:1 1 18rem;min-width:0}
-#intro h1{margin:0;line-height:1.15}
 .guideTitle{display:flex;align-items:center;position:relative;max-width:100%}
-#summary{font-size:1.12rem;margin:.55rem 0 1rem;max-width:58ch}
 #use{padding:.9rem 1rem;border-radius:1rem;background:#fdf3d0;color:#3b3312}
 #use h2{margin:0;font-size:1.1rem}
 #use p{margin:.45rem 0 0;max-width:80ch}
@@ -197,17 +193,6 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
   .guideChoice{flex:1 1 10rem;min-width:0;flex-wrap:nowrap}
   .guideChoice select{flex:1 1 5rem;padding-inline:.4rem}
   #guideNav #list,#guideNav [role=tab]{padding-inline:.5rem;font-size:.94rem}
-  #intro{gap:.65rem}
-  #intro>div:last-child{flex:1 1 10rem}
-  #intro h1{font-size:1.4rem}
-  #portrait{flex:0 0 min(7rem,32%);margin:0}
-  #portrait .portrait{height:6.6rem;padding:.25rem}
-  #portrait .portrait>img{height:6.1rem}
-  #portrait .cutout{max-width:calc(6.1rem * var(--ratio))}
-  #summary{font-size:.95rem;margin:.35rem 0 0}
-  #chapters{gap:.25rem}
-  #chapters button{flex-grow:0;font-size:.89rem;padding-inline:.34rem}
-  #chapters .chapterIndex{display:none}
 }
 #page{width:4.3rem;padding-inline:.35rem}
 #jump{width:100%;accent-color:#5142be;cursor:pointer}
@@ -330,20 +315,42 @@ h2{font-size:1.2rem;margin:0}
 
 /* Library: robots first, then plain rows for guides that live elsewhere. */
 
+/* The name shares one line with the sections of the guide, so the drawing gets the height. */
+#place{display:flex;align-items:center;gap:.2rem .7rem}
+#place .guideTitle{flex:0 1 auto;max-width:42%}
+#title{margin:0;font-size:1.2rem;line-height:1.2;letter-spacing:-.025em}
+#chapters{flex:1 1 0;min-width:0}
+
+/* The overview: the finished robot, what it can do and what it takes. */
+#about{margin-top:.4rem;padding:.7rem .7rem 0;background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
+#portrait:empty{display:none}
+#portrait .portrait{height:auto;padding:0;border-radius:0}
+#portrait .portrait>img{height:var(--lead)}
+#portrait .portrait .cutout{max-width:min(calc(var(--lead) * var(--ratio)),calc(var(--natural) * 2.5))}
+#aboutText>*{margin:0 0 .8rem}
+#summary{font-size:1.15rem;line-height:1.4;max-width:58ch}
+#facts{display:flex;flex-wrap:wrap;gap:.2rem 1rem;color:#37516a;font-size:.95rem}
+#abilities h2{font-size:1.1rem}
+#features{margin:.35rem 0 0;padding-inline-start:1.15em;max-width:58ch}
+#features li+li{margin-top:.3rem}
+#features li::marker{color:#5142be}
+#about .stepBar{grid-column:1/-1;grid-template-columns:1fr;margin-top:0}
+#about .stepBar::before{display:none}
+#startBuild{background:#8be6cf;border-color:#8be6cf;color:#103a33}
+#startBuild:hover{background:#b3ffed;border-color:#8be6cf}
+.side #about{display:grid;grid-template-columns:minmax(0,1fr) clamp(calc(16rem / var(--zoom)),34%,calc(30rem / var(--zoom)));gap:0 calc(1.4rem / var(--zoom))}
+.side #about:not(:has(.portrait)){grid-template-columns:minmax(0,1fr)}
+.side #about:not(:has(.portrait)) .stepBar{grid-column:1;justify-self:start;min-width:16rem}
+.side #portrait{grid-row:1/3}
+.side #aboutText{align-self:end;padding-top:.3rem}
+.side #about .stepBar{grid-column:2;align-self:start;margin-inline:0;padding-inline:0}
+@media(min-width:1600px){.side #aboutText{font-size:1.12rem}}
+.side #about:not(:has(.portrait)) #portrait{display:none}
+
 /* A step is one screen: the drawing leads, words and parts stay beside it. */
-#intro{flex-wrap:nowrap;gap:1rem}
-#portrait{flex:0 0 min(10rem,30%);margin:0}
-#portrait .portrait{height:7.4rem;padding:.3rem}
-#portrait .portrait>img{height:6.8rem}
-#portrait .cutout{max-width:calc(6.8rem * var(--ratio))}
-#summary{margin-bottom:0}
-.stepping:has(#projects[hidden]) #intro :is(#portrait,#summary),
-.stepping:has(#projects[hidden]) #portrait{display:none}
-.stepping:has(#projects[hidden]) #intro h1{font-size:1rem;letter-spacing:0;color:#475874}
 #detail{max-width:none;container:guide / inline-size}
 main:has(>#detail:not([hidden])){max-width:120rem}
 #workshop{margin-top:.6rem;padding:.7rem clamp(.7rem,2vw,1.2rem)}
-#chapters{margin-bottom:.4rem}
 #chapters button{flex-grow:0}
 #guideContent,#frameHint,#workshop .bar,.stepBar,#drawings{max-width:none}
 #guideContent p{max-width:70ch}
@@ -391,12 +398,12 @@ html:has(#partCard[open]){overflow:hidden}
 /* .side is set by the reader, because media queries do not see the guide zoom. */
 .side #workshop{display:grid;grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),21%,calc(19rem / var(--zoom)));
   grid-template-rows:repeat(6,auto) minmax(0,1fr) auto;column-gap:calc(1.1rem / var(--zoom))}
-.side #workshop>#chapters,.side #workshop>.stepBar{grid-column:1/-1}
+.side #workshop>.stepBar{grid-column:1/-1}
 .side #workshop>.stepBar{grid-row:8;margin-inline:0}
-.side #workshop>:is(#guideContent,#needs,#frameHint,#references),.side #drawings>*{grid-column:2;margin-inline:0;min-width:0}
+.side #workshop>:is(#guideContent,#frameHint,#references),.side #drawings>*{grid-column:2;margin-inline:0;min-width:0}
 .side #drawings,.side #drawings:has(>:nth-child(3)),.side #drawings:has(.sheetPreview.drawing){display:contents}
 .side #drawings>*{margin-top:.6rem;align-self:start}
-.side #drawings>.lead{grid-column:1;grid-row:2/8;margin-top:0;align-self:stretch}
+.side #drawings>.lead{grid-column:1;grid-row:1/8;margin-top:0;align-self:stretch}
 .side #workshop>#references{align-self:end;justify-content:flex-start}
 .side #workshop #references button{padding-inline:0}
 /* In a narrow window the drawing comes first, then the words. */
@@ -417,14 +424,8 @@ html:not(.side) #drawings .drawing[data-kind=parts]>.inventory{flex:1 1 4.6rem;m
 html:not(.side) #drawings .drawing[data-kind=parts] b{flex-direction:column;align-items:flex-start}
 html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 @media(max-width:580px){
-  #portrait{flex-basis:min(6rem,28%)}
-  #portrait .portrait{height:5.2rem}
-  #portrait .portrait>img{height:4.6rem}
-  #portrait .cutout{max-width:calc(4.6rem * var(--ratio))}
   .guideChoice{flex:1 1 auto}
 }
-/* Keep the Core Set actions together with the drawing, above the longer kit notes. */
-#workshop.boxed>#needs{order:3}
 /* A parts box printed into a drawing is too small to read on a small screen. The tray repeats it there. */
 @media(min-height:30rem){:root:not(.narrow-guide) #workshop.boxed .drawing[data-kind=parts]{display:none}}
 /* Leave room for the numbered actions under the small steps on phones. */
@@ -480,8 +481,6 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
    for words beside the drawing at 100 %. */
 :root{--lead:clamp(15rem,calc(var(--screen) - 27rem),46rem)}
 :root.wide{--lead:clamp(11rem,calc(var(--screen) - 16.8rem),80rem)}
-/* A row of chapters stands above the drawing in longer guides. */
-.wide #detail:has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 20.6rem),80rem)}
 #drawings .lead .plate{height:var(--lead)}
 #drawings .lead.sheetPreview img{max-height:var(--lead)}
 /* A small drawing grows, but not until it blurs. */
@@ -495,7 +494,6 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 #drawings .lead.sheetPreview .many .cutout{max-width:calc((var(--lead) - 1rem) / var(--rows) * var(--ratio));background:white;outline:1px solid #d9dfee}
 .side #drawings .lead.sheetPreview .many .cutout{max-width:calc((var(--lead) - .6rem) / var(--down) * var(--ratio))}
 .side #workshop{padding:.5rem .7rem 0;margin-top:.4rem}
-.side #chapters{margin-bottom:.1rem;padding-block:.1rem .3rem}
 .side #workshop>#references{margin-top:.6rem;gap:.1rem .8rem}
 #savePictures{font-size:.93rem}
 .side.compact-guide main{padding:.4rem .7rem}
@@ -506,7 +504,6 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 .side .panes:not(.many,.split){display:grid;align-items:center}
 .panes.split .cutout{flex:1 1 0;margin:0 auto}
 .panes.split .tag{flex:0 1 auto;align-self:flex-start;margin:0;width:min(26%,calc(var(--natural) * .8))}
-.side #workshop:has(>#chapters[hidden])>#drawings>.lead{grid-row:1/8}
 html:not(.side) #drawings .lead{order:-1}
 /* The margins beside a drawing keep their size on a zoomed page, so zoom never makes it narrower. */
 :root:not(.narrow-guide) main{padding-inline:calc(1.15rem / var(--zoom))}
@@ -535,13 +532,6 @@ html:not(.side) #drawings .lead{order:-1}
   #drawings .lead{padding-inline:0}
   html:not(.side) #drawings .lead .plate{height:auto;min-height:10rem;max-height:var(--lead)}
 }
-/* The first step keeps its introduction in two lines, because the drawing shows the robot already. */
-.side #detail:has(#projects[hidden]) #portrait{display:none}
-.side #detail:not(.stepping):has(#projects[hidden]) #intro>div:last-child{display:flex;align-items:baseline;gap:.2rem 1rem;flex-wrap:wrap}
-.side #detail:not(.stepping):has(#projects[hidden]) #intro h1{font-size:1.25rem}
-.side #detail:not(.stepping):has(#projects[hidden]) #summary{font-size:1rem;margin:0;max-width:none}
-.wide #detail:not(.stepping){--lead:clamp(11rem,calc(var(--screen) - 18.2rem),80rem)}
-.wide #detail:not(.stepping):has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 24.4rem),80rem)}
 /* Step numbers, part boxes and cut-aways are printed into the corners of drawings, so the label stands above. */
 #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
 #drawings .lead>b{margin-inline:.15rem}

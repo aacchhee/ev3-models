@@ -182,6 +182,12 @@ module.exports = function stage(dist) {
       profile.optionalParts[port]=number;
     }
   }
+  // What this robot can do, for its overview. A version may have a list of its own.
+  const overviews=yaml.parse(get('lessons/overviews.yml'));
+  for (const [id,rows] of Object.entries(overviews)) {
+    assert.ok(items.some(item=>item.profiles.some(p=>p.id===id)),id);
+    assert.ok(rows.length>=3 && rows.length<=4 && rows.every(translated),id+' needs three or four features');
+  }
   const setNumbers=new Set([...Object.keys(stock),'9797']);
   // A short note has one string per language. Longer notes keep each row and heading together.
   const modules=items.flatMap(item=>Object.keys(item.modules||{}).map(key=>item.id+'/'+key));
@@ -202,6 +208,19 @@ module.exports = function stage(dist) {
           assert.ok(setNumbers.has(number) || partCards[partAliases[number] || number],id+' needs a picture for '+number);
         assert.doesNotMatch(text,/(?:^|[^\p{L}])(?:buy(?:ing)?|purchase|kjøp|kauf|купить|купите|покупа)/iu,id);
       }
+    }
+  }
+  // Which batteries fit goes into every parts note of the robot, before the folded details.
+  const {home:notInHome,...batteries}=yaml.parse(get('lessons/batteries.yml'));
+  const powered=new Set();
+  for (const [kind,{text,robots}] of Object.entries(batteries)) for (const id of robots) {
+    const item=items.find(entry=>entry.id===id);
+    assert.ok(item && !powered.has(id) && [...text,notInHome].every(translated),id+' batteries '+kind);
+    powered.add(id);
+    for (const key of [id,...item.profiles.map(p=>p.id)].filter((key,i,all)=>needs[key] && all.indexOf(key)===i)) {
+      const {details,...rest}=needs[key];
+      const home=kind!=='aa' && (sets[key] || sets[item.profiles[0].id]).every(set=>set.startsWith('home'));
+      needs[key]={...rest,power:[...text,...home ? [notInHome] : []],...details && {details}};
     }
   }
   const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
@@ -230,6 +249,10 @@ module.exports = function stage(dist) {
   for (const item of items) for (const p of item.profiles) {
     if (!illustrated.includes(p.guide || item.id)) assert.equal(status[p.id],'incomplete',p.id);
   }
+  for (const item of items) for (const p of item.profiles)
+    assert.ok(reasons[status[p.id]].colour==='red' || overviews[p.id] || overviews[p.guide || item.id],'Write an overview for '+p.id);
+  for (const item of items)
+    assert.ok(item.profiles.every(p=>reasons[status[p.id]].colour==='red') || powered.has(item.id),'Say which batteries fit in '+item.id);
   // The catalogue: a kind for every robot, and how much work each guide is.
   const kinds=yaml.parse(get('lessons/kinds.yml')), levels={}, kindOf={};
   for (const [kind,{name,cover,robots}] of Object.entries(kinds)) {
@@ -266,9 +289,9 @@ module.exports = function stage(dist) {
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(inventory.map(({id})=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

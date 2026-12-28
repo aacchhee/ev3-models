@@ -32,7 +32,7 @@ function placeGuideNav() {
   const narrow=width<=700;
   const focused=document.activeElement;
   if (fits && nav.parentElement!==header) language.before(nav);
-  if (!fits && nav.parentElement!==el('detail')) el('intro').before(nav);
+  if (!fits && nav.parentElement!==el('detail')) el('place').before(nav);
   const module=el('module'), moduleHome=narrow ? nav : nav.querySelector('.guideChoice');
   if (module.parentElement!==moduleHome) moduleHome.append(module);
   const tools=el('guideTabs'), languageHome=narrow && detail && !tabbed && !embedded ? tools : header;
@@ -123,6 +123,8 @@ function versionMark(id,withText=false) {
   return mark;
 }
 const progress = new Map();
+// A robot opens on its overview. Step 1 is the first thing to build.
+let introducing=true;
 // Captions and quantity labels stay as text even when a drawing is enlarged.
 function art(src,alt='') {
   const img=node('img','');
@@ -480,13 +482,25 @@ function printCredits() {
 function printSheet() {
   el('printSheet')?.remove();
   const paging=!el('reader').hidden;
-  if (el('detail').hidden || el('instructions').hidden || !paging && el('workshop').hidden) return;
+  const about=!el('about').hidden;
+  if (el('detail').hidden || el('instructions').hidden || !paging && !about && el('workshop').hidden) return;
   const module=el('module'), steps=el('stepNumber');
   const head=box('printHead',
     node('h1',el('title').textContent+(module.hidden ? '' : ' · '+module.selectedOptions[0].text)),
-    node('b',paging ? t('page')+' '+current+' / '+pagesFor(section).length : steps.selectedOptions[0].text));
+    node('b',about ? t('about') : paging ? t('page')+' '+current+' / '+pagesFor(section).length : steps.selectedOptions[0].text));
   const figure=box('printFigure'), words=box('printWords');
-  if (paging) figure.append(box('printPicture',paper(el('picture'))));
+  if (about) {
+    const [picture]=el('portrait').children;
+    if (picture) figure.append(box('printPicture',paper(picture.firstElementChild)));
+    words.append(paper(el('summary')),paper(el('facts')));
+    if (!el('abilities').hidden) words.append(box('',...paper(el('abilities')).children));
+    if (!el('needs').hidden) {
+      const needs=paper(el('needs'));
+      for (const fold of needs.querySelectorAll('details')) fold.open=true;
+      words.append(box('printNotes',...needs.children));
+    }
+  }
+  else if (paging) figure.append(box('printPicture',paper(el('picture'))));
   else {
     // Our drawing of the build, else the author's page, else a close-up. The parts box stands above it.
     const views=[...el('drawings').children];
@@ -502,13 +516,8 @@ function printSheet() {
     const step=chapter.querySelector('p:not([hidden]) .step');
     words.append(box('printText',...[chapter.querySelector('h2'),step,!el('frameHint').hidden && el('frameHint')]
       .map(part=>part && paper(part))));
-    if (!el('needs').hidden) {
-      const needs=paper(el('needs'));
-      for (const fold of needs.querySelectorAll('details')) fold.open=true;
-      words.append(box('printNotes',...needs.children));
-    }
   }
-  const last=paging ? current===pagesFor(section).length : steps.selectedIndex===steps.options.length-1;
+  const last=paging ? current===pagesFor(section).length : !about && steps.selectedIndex===steps.options.length-1;
   if (last && !el('guideWiring').hidden)
     words.append(box('printPorts',node('h2',el('wiring').textContent),paper(el('ports'))));
   const sheet=box('',head,box('printMain',figure,words),printCredits());
@@ -632,7 +641,6 @@ function showCourse() {
   el('workshop').hidden = !course;
   el('toSteps').hidden = !course;
   showCredits(course);
-  el('detail').classList.remove('stepping');
   if (!course) return;
   // Translate a step only when it is shown. Chapter names also appear in the navigation.
   for (const item of courses.values()) {
@@ -642,7 +650,6 @@ function showCourse() {
   const info=supplements[section];
   el('workshop').classList.toggle('boxed',!!info?.boxed);
   el('workshop').classList.toggle('actionLines',!!info?.redrawn);
-  el('chapters').hidden=!!info?.own;
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
   // A single path covers every illustrated step, including separate modules.
@@ -651,17 +658,24 @@ function showCourse() {
     const numbers=sequences[section]?.[index];
     return (numbers?.length?numbers:[null]).map(frame=>({step,index,frame}));
   });
+  const start=node('button','');
+  const zero=node('span','0'), startTitle=node('span',' · '+t('about'));
+  zero.className='chapterIndex';
+  start.append(zero,startTitle);
+  start.setAttribute('aria-label','0 · '+t('about'));
+  start.onclick=()=>{ introduce(); el('title').focus({preventScroll:true}); };
   const buttons = chapters.map((chapter,i)=>{
     for (const span of chapter.querySelectorAll('h2 span[lang]')) span.hidden=span.lang!==root.lang;
     const title=chapter.dataset.tab?t(chapter.dataset.tab):chapter.querySelector('h2 span:not([hidden])').textContent;
     const button=node('button','');
-    const number=node('span',(i+1)+' · ');
+    const number=node('span',String(i+1));
     number.className='chapterIndex';
-    button.append(number,title);
+    button.append(number,node('span',' · '+title));
+    button.setAttribute('aria-label',(i+1)+' · '+title);
     button.onclick=()=>choose(route.findIndex(r=>r.step===chapter.querySelector('.step')),true);
     return button;
   });
-  el('chapters').replaceChildren(...buttons);
+  el('chapters').replaceChildren(start,...buttons);
   el('chapters').setAttribute('aria-label',el('title').textContent);
   const select=el('stepNumber');
   select.parentElement.hidden=route.length<2;
@@ -671,19 +685,35 @@ function showCourse() {
     (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+route.length]));
   numbers.forEach((n,i)=>select.options[i].dataset.number=n);
   select.onchange=()=>choose(select.selectedIndex);
-  el('stepPrev').onclick=()=>choose(select.selectedIndex-1,false,true);
+  el('stepPrev').onclick=()=>select.selectedIndex ? choose(select.selectedIndex-1,false,true) : introduce();
   el('stepNext').onclick=()=>choose(select.selectedIndex+1,false,true);
+  // The overview holds what is true of the whole robot. No step repeats it.
+  function introduce() {
+    introducing=true;
+    closePages();
+    el('about').hidden=false;
+    el('workshop').hidden=true;
+    el('guideWiring').open=false;
+    for (const button of buttons) button.removeAttribute('aria-current');
+    start.setAttribute('aria-current','step');
+    revealChapter();
+    const at=progress.get(section) || 0, first=el('startBuild');
+    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t('startBuild');
+    first.onclick=()=>choose(at,true);
+    scrollTo(0,0);
+  }
   function choose(position,focus=false,move=false) {
     if (!route[position]) return;
+    introducing=false;
+    closePages();
+    el('about').hidden=true;
+    el('workshop').hidden=false;
+    start.removeAttribute('aria-current');
     const {step,index,frame}=route[position];
     for (const span of step.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
     numberLines(step);
     progress.set(section,position);
     el('guideWiring').open=position===route.length-1;
-    // The introduction has done its job once building starts.
-    el('detail').classList.toggle('stepping',position>0);
-    el('needs').hidden=position>0 || !el('partsList').childElementCount ||
-      (guide==='driving-base' && section!==guide);
     select.parentElement.style.setProperty('--done',(position+1)/route.length);
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
@@ -697,7 +727,6 @@ function showCourse() {
       if (s.parentElement.hidden!==hide) s.parentElement.hidden=hide;
     }
     select.selectedIndex=position;
-    el('stepPrev').disabled=position===0;
     el('stepNext').disabled=position===route.length-1;
     const page=Number(step.dataset.page);
     sourceLink(page,step.dataset.extraPages);
@@ -776,9 +805,6 @@ function showCourse() {
       if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
     }
     el('toSteps').onclick=()=>{
-      closeOverview();
-      el('reader').hidden=true;
-      el('workshop').hidden=false;
       let start=steps.findIndex(s=>Number(s.dataset.page)===current);
       if (start<0) {
         const prior=Math.max(0,...steps.map(s=>Number(s.dataset.page)).filter(n=>n<=current));
@@ -790,15 +816,31 @@ function showCourse() {
     const views=[...el('drawings').children];
     const lead=views.find(v=>['build','reference'].includes(v.dataset.kind)) || views[0];
     lead?.classList.add('lead');
-    if (move && el('workshop').getBoundingClientRect().top<0) el('workshop').scrollIntoView();
+    if (move && el('workshop').getBoundingClientRect().top<0) el('place').scrollIntoView();
     if (focus) {
       const heading=active.querySelector('h2');
       heading.tabIndex=-1;
       heading.focus({preventScroll:true});
-      el('workshop').scrollIntoView();
+      el('place').scrollIntoView();
     }
   }
-  choose(progress.get(section)||0);
+  about(route.length);
+  if (introducing) introduce();
+  else choose(progress.get(section)||0);
+}
+function about(steps) {
+  const whole=section===guide, own=supplements[section];
+  const shown=whole || own?.own || own?.cover ? section : guide;
+  const old=el('portrait').querySelector('img');
+  if (old?.src.startsWith('blob:')) URL.revokeObjectURL(old.src);
+  el('portrait').replaceChildren(...(hasPictures(shown) ? [cataloguePicture(shown)] : []));
+  const facts=[whole && levels[guide] && t('level-'+levels[guide].level), t('steps').replace('#',steps), kitLabel(version)].filter(Boolean);
+  el('facts').replaceChildren(node('span',facts.join(' · ')),versionMark(version,true));
+  const rows=whole && (overviews[version] || overviews[guide]) || [];
+  el('abilities').hidden=!rows.length;
+  el('abilitiesTitle').textContent=t('abilities');
+  el('features').replaceChildren(...rows.map(row=>node('li',row[locale])));
+  el('needs').hidden=!el('partsList').childElementCount || (guide==='driving-base' && !whole);
 }
 // Frame a part of a page in CSS without altering the original page or its credits.
 function cutout(picture,w,h,[x,y,width,height]) {
@@ -863,7 +905,7 @@ function card(item,fitting) {
     options('module',[[item.id,t(item.id==='quadcopter'?'quadAirframe':'base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,moduleName(item,k)])]);
     view(true);
     selectTab(el('buildTab'));
-    el('portrait').replaceChildren(...(ready ? [cataloguePicture(shown)] : []));
+    introducing=true;
     show();
     el('title').focus();
     scrollTo(0,0);
@@ -959,6 +1001,7 @@ function selectTab(active) {
     tab.tabIndex=tab===active ? 0 : -1;
     el(tab.getAttribute('aria-controls')).hidden=tab!==active;
   }
+  el('chapters').hidden=active!==el('buildTab');
   if (active===el('buildTab')) revealChapter();
 }
 for (const tab of tabs) {
@@ -987,6 +1030,7 @@ function showVersions() {
       node('small',[p.id===version && '✓ '+t('variantNow'),kitLabel(p.id) || (p.kit!=='EV3' && p.kit)].filter(Boolean).join(' · ')));
     button.onclick=()=>{
       version=p.id;
+      introducing=true;
       show();
       selectTab(el('buildTab'));
       el('buildTab').focus();
@@ -1152,7 +1196,6 @@ function show() {
   el('module').hidden = !selected.modules || !!p.guide;
   showVersions();
   el('title').textContent = p.guide ? profileName(selected.profiles[0])+' · '+variants[p.id].name[locale] : profileName(p);
-  if (selected.profiles.some(p=>p.guide)) el('portrait').replaceChildren(cataloguePicture(guide));
   introduction(selected.id);
   el('sure').open=false;
   sure();
@@ -1319,6 +1362,10 @@ function storedPack() {
   });
 }
 let thumbnails=[];
+function closePages() {
+  closeOverview();
+  el('reader').hidden=true;
+}
 function closeOverview() {
   el('thumbs').replaceChildren();
   el('thumbs').hidden=true;
@@ -1493,6 +1540,10 @@ document.addEventListener('keydown',event=>{
     else if (embedded) el('back').click();
   }
   if (!selected || el('instructions').hidden || /INPUT|SELECT/.test(event.target.tagName)) return;
+  if (!el('about').hidden) {
+    if (event.key==='ArrowRight') el('startBuild').click();
+    return;
+  }
   const stepMode=!el('workshop').hidden;
   if (!stepMode && el('reader').hidden) return;
   if (event.key==='ArrowRight') el(stepMode?'stepNext':'next').click();
