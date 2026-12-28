@@ -120,13 +120,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=8) · 2 × `2780:0` · 1 × `32123b:14` · 1 × `32524:0` · 1 × `3706:0` · 1 × `56145:0`
 
-**EN** · Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step 8.
+**EN** · Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the ringed middle hole of the rear 3-hole beam and the last hole of the long beam, until the rim meets the 3-hole beam. The wheel stays loose until step 8.
 
-**NB** · Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom de siste hullene til felgen når 3-hullsbjelken. Hjulet er løst til trinn 8.
+**NB** · Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom det midterste hullet med ring i den bakre 3-hullsbjelken og det siste hullet i den lange bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn 8.
 
-**RU** · Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через последние отверстия, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага 8.
+**RU** · Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через среднее отверстие с кольцом в задней балке на 3 отверстия и последнее отверстие длинной балки, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага 8.
 
-**DE** · Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch die letzten Löcher, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt 8 lose.
+**DE** · Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch das mittlere Loch mit Ring im hinteren 3er-Träger und das letzte Loch des langen Trägers, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt 8 lose.
 
 ![BOBB3E · 7](steps/bobb3e-07.png)
 
@@ -292,13 +292,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=17) · 2 × `2780:0` · 1 × `32123b:14` · 1 × `32524:0` · 1 × `3706:0` · 1 × `56145:0`
 
-**EN** · Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step 19.
+**EN** · Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the ringed middle hole of the rear 3-hole beam and the last hole of the long beam, until the rim meets the 3-hole beam. The wheel stays loose until step 19.
 
-**NB** · Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom de siste hullene til felgen når 3-hullsbjelken. Hjulet er løst til trinn 19.
+**NB** · Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom det midterste hullet med ring i den bakre 3-hullsbjelken og det siste hullet i den lange bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn 19.
 
-**RU** · Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через последние отверстия, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага 19.
+**RU** · Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через среднее отверстие с кольцом в задней балке на 3 отверстия и последнее отверстие длинной балки, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага 19.
 
-**DE** · Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch die letzten Löcher, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt 19 lose.
+**DE** · Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch das mittlere Loch mit Ring im hinteren 3er-Träger und das letzte Loch des langen Trägers, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt 19 lose.
 
 ![BOBB3E · 18](steps/bobb3e-18.png)
 
@@ -722,13 +722,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=43) · 4 × `2780:0` · 2 × `6558:1`
 
-**EN** · Count the holes in the sides of the frame from the motor end. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.
+**EN** · Count the holes that face sideways from the end with the tan axle. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.
 
-**NB** · Tell hullene i sidene av rammen fra motorenden. De lange blå pinnene skal i hull 1, den korte enden først, svarte pinner i hull 3. De to siste svarte pinnene skal i tverrbjelken på hver side av den lysebrune akselen.
+**NB** · Tell hullene som peker ut til siden, fra enden med den lysebrune akselen. De lange blå pinnene skal i hull 1, den korte enden først, svarte pinner i hull 3. De to siste svarte pinnene skal i tverrbjelken på hver side av den lysebrune akselen.
 
-**RU** · Считайте отверстия в боковинах рамы от конца с мотором. Длинные синие штифты вставьте в отверстие 1 коротким концом вперёд, чёрные в отверстие 3. Ещё два чёрных штифта вставьте в поперечину по бокам бежевой оси.
+**RU** · Считайте отверстия, которые смотрят вбок, от конца с бежевой осью. Длинные синие штифты вставьте в отверстие 1 коротким концом вперёд, чёрные в отверстие 3. Ещё два чёрных штифта вставьте в поперечину по бокам бежевой оси.
 
-**DE** · Zähle die Löcher in den Seiten des Rahmens vom Motorende aus. Die langen blauen Stifte kommen mit dem kurzen Ende voran in Loch 1, schwarze Stifte in Loch 3. Die letzten zwei schwarzen Stifte kommen neben der beigen Achse in den Quersteg.
+**DE** · Zähle die Löcher, die zur Seite zeigen, vom Ende mit der beigen Achse aus. Die langen blauen Stifte kommen mit dem kurzen Ende voran in Loch 1, schwarze Stifte in Loch 3. Die letzten zwei schwarzen Stifte kommen neben der beigen Achse in den Quersteg.
 
 ![BOBB3E · 45](steps/bobb3e-45.png)
 
@@ -738,13 +738,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=44) · 2 × `32054:4` · 2 × `43093:1` · 2 × `6536:4` · 1 × `99455:15`
 
-**EN** · Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.
+**EN** · Turn the unit until the tan axle points right and the black gear is nearest to you, the grey sleeve behind it. The other way up, the forks later move the wrong way. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.
 
-**NB** · Snu enheten. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (første lille bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.
+**NB** · Snu enheten til den lysebrune akselen peker mot høyre og det svarte tannhjulet er nærmest deg, med den grå hylsen bak. Ligger den andre veien opp, går gaflene feil vei senere. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (første lille bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.
 
-**RU** · Переверните узел. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (первый малый рисунок). Затем проденьте красные штифты через блоки в мотор.
+**RU** · Поверните узел так, чтобы бежевая ось смотрела вправо, чёрная шестерня была ближе к вам, а серая втулка за ней. Иначе вилы потом пойдут в обратную сторону. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (первый малый рисунок). Затем проденьте красные штифты через блоки в мотор.
 
-**DE** · Drehe die Einheit um. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (erstes kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor.
+**DE** · Drehe die Einheit, bis die beige Achse nach rechts zeigt und das schwarze Zahnrad dir am nächsten ist, die graue Hülse dahinter. Liegt sie andersherum, bewegt sich die Gabel später falsch. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (erstes kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor.
 
 ![BOBB3E · 46](steps/bobb3e-46.png)
 
@@ -832,7 +832,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 **RU** · Соберите кожух на столе. Считайте отверстия изогнутой балки от крестового отверстия на прямом конце. Серая ось проходит через 1, длинный синий штифт через 5. Оба выступают с каждой стороны на ширину одного отверстия.
 
-**DE** · Baue die Haube auf dem Tisch. Zähle die Löcher des gebogenen Trägers vom Kreuzloch am geraden Ende aus. Die graue Achse geht durch 1, der lange blaue Stift durch 5. Beide stehen auf jeder Seite eine Lochbreite über.
+**DE** · Baue die Abdeckung auf dem Tisch. Zähle die Löcher des gebogenen Trägers vom Kreuzloch am geraden Ende aus. Die graue Achse geht durch 1, der lange blaue Stift durch 5. Beide stehen auf jeder Seite eine Lochbreite über.
 
 ![BOBB3E · 51](steps/bobb3e-51.png)
 
@@ -1024,13 +1024,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=60)
 
-**EN** · Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams.
+**EN** · Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams. The unit is still loose. Step 65 holds it.
 
-**NB** · Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene.
+**NB** · Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene. Enheten er fortsatt løs. Trinn 65 holder den.
 
-**RU** · Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок.
+**RU** · Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок. Узел пока держится свободно. Его закрепит шаг 65.
 
-**DE** · Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern.
+**DE** · Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern. Die Einheit ist noch lose. Schritt 65 hält sie.
 
 ![BOBB3E · 64](steps/bobb3e-64.png)
 
@@ -1040,11 +1040,11 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 **EN** · Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture from behind).
 
-**NB** · Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde hylsene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde bakfra).
+**NB** · Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde akselskjøtene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde bakfra).
 
 **RU** · Снаружи проденьте оси 3L через верхние отверстия в красные муфты. Снаружи остаётся одна ширина отверстия. Длинные синие штифты вставьте длинным концом сквозь красные балки в Т-балки. Подключите кабель A к мотору подъёма, а кабель 4 к датчику (малый рисунок сзади).
 
-**DE** · Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Muffen. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild von hinten).
+**DE** · Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild von hinten).
 
 ![BOBB3E · 65](steps/bobb3e-65.png)
 

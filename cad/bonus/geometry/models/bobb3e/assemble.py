@@ -249,10 +249,10 @@ def track(s, page, side):
         pin(190*s, 0, z)
     away((100*s, 0, 0), n)
     stage(page+4, outside,
-          f"Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step {len(STEPS)+2}.",
-          f"Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom de siste hullene til felgen når 3-hullsbjelken. Hjulet er løst til trinn {len(STEPS)+2}.",
-          f"Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через последние отверстия, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага {len(STEPS)+2}.",
-          f"Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch die letzten Löcher, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt {len(STEPS)+2} lose.",
+          f"Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the ringed middle hole of the rear 3-hole beam and the last hole of the long beam, until the rim meets the 3-hole beam. The wheel stays loose until step {len(STEPS)+2}.",
+          f"Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom det midterste hullet med ring i den bakre 3-hullsbjelken og det siste hullet i den lange bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn {len(STEPS)+2}.",
+          f"Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через среднее отверстие с кольцом в задней балке на 3 отверстия и последнее отверстие длинной балки, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага {len(STEPS)+2}.",
+          f"Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch das mittlere Loch mit Ring im hinteren 3er-Träger und das letzte Loch des langen Trägers, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt {len(STEPS)+2} lose.",
           table)
     n = count()
     bar(15, 200*s, 0, -160)
@@ -470,6 +470,7 @@ def tower(s, page, side, dock, view):
     n = count()
     put(6587, 28, 61*s, -120, lift_z, across(s))
     away((130*s, 0, 0), n)
+    crop(110)
     stage(page+5, [s, -0.7, -0.75],
           *(turn+text for turn, text in zip(side[5:] or ('',)*4, (
               f"Press the small red block with its black pin onto the {side[0]} motor from behind, beside the first red block (first small picture). Then push the tan axle with stud through both blocks from outside.",
@@ -632,10 +633,10 @@ for s in sides:
 away(slope(0, 0, 60), n)
 again([-0.53, -0.37, 0.76, *upright], unit)
 stage(43, above,
-      "Count the holes in the sides of the frame from the motor end. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.",
-      "Tell hullene i sidene av rammen fra motorenden. De lange blå pinnene skal i hull 1, den korte enden først, svarte pinner i hull 3. De to siste svarte pinnene skal i tverrbjelken på hver side av den lysebrune akselen.",
-      "Считайте отверстия в боковинах рамы от конца с мотором. Длинные синие штифты вставьте в отверстие 1 коротким концом вперёд, чёрные в отверстие 3. Ещё два чёрных штифта вставьте в поперечину по бокам бежевой оси.",
-      "Zähle die Löcher in den Seiten des Rahmens vom Motorende aus. Die langen blauen Stifte kommen mit dem kurzen Ende voran in Loch 1, schwarze Stifte in Loch 3. Die letzten zwei schwarzen Stifte kommen neben der beigen Achse in den Quersteg.", lift)
+      "Count the holes that face sideways from the end with the tan axle. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.",
+      "Tell hullene som peker ut til siden, fra enden med den lysebrune akselen. De lange blå pinnene skal i hull 1, den korte enden først, svarte pinner i hull 3. De to siste svarte pinnene skal i tverrbjelken på hver side av den lysebrune akselen.",
+      "Считайте отверстия, которые смотрят вбок, от конца с бежевой осью. Длинные синие штифты вставьте в отверстие 1 коротким концом вперёд, чёрные в отверстие 3. Ещё два чёрных штифта вставьте в поперечину по бокам бежевой оси.",
+      "Zähle die Löcher, die zur Seite zeigen, vom Ende mit der beigen Achse aus. Die langen blauen Stifte kommen mit dem kurzen Ende voran in Loch 1, schwarze Stifte in Loch 3. Die letzten zwei schwarzen Stifte kommen neben der beigen Achse in den Quersteg.", lift)
 n = count()
 bed(99455, white, 0, 0, 70)
 away(slope(0, 0, 110), n, picture='a')
@@ -651,11 +652,14 @@ for s in sides:
     bed(32054, red, 40*s, 20, 80, across(-s))
     away((80*s, 0, 0), n)
 again(across_it, unit)
+# Until here the unit is the same upside down. The motor fixes the side of the gear, so show it in full colour.
+for picture in ('', 'a'):
+    PULL[f'{len(STEPS)+1:02}{picture}'].append(((wheel, sleeve), (0, 0, 0)))
 stage(44, turned,
-      "Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.",
-      "Snu enheten. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (første lille bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.",
-      "Переверните узел. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (первый малый рисунок). Затем проденьте красные штифты через блоки в мотор.",
-      "Drehe die Einheit um. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (erstes kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor.", lift)
+      "Turn the unit until the tan axle points right and the black gear is nearest to you, the grey sleeve behind it. The other way up, the forks later move the wrong way. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.",
+      "Snu enheten til den lysebrune akselen peker mot høyre og det svarte tannhjulet er nærmest deg, med den grå hylsen bak. Ligger den andre veien opp, går gaflene feil vei senere. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (første lille bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.",
+      "Поверните узел так, чтобы бежевая ось смотрела вправо, чёрная шестерня была ближе к вам, а серая втулка за ней. Иначе вилы потом пойдут в обратную сторону. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (первый малый рисунок). Затем проденьте красные штифты через блоки в мотор.",
+      "Drehe die Einheit, bis die beige Achse nach rechts zeigt und das schwarze Zahnrad dir am nächsten ist, die graue Hülse dahinter. Liegt sie andersherum, bewegt sich die Gabel später falsch. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (erstes kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor.", lift)
 for s in sides:
     n = count()
     bed(32184, red, 40*s, 20, 140)
@@ -714,7 +718,7 @@ stage(49, level(0.6, -1, 1),
       "Build the cover on the table. Count the holes of the bent beam from its cross hole at the straight end. The grey axle goes through 1, the long blue pin through 5. Both stick out one hole's width on each side.",
       "Bygg dekselet på bordet. Tell hullene i den bøyde bjelken fra krysshullet i den rette enden. Den grå akselen skal gjennom 1, den lange blå pinnen gjennom 5. Begge stikker ut én hullbredde på hver side.",
       "Соберите кожух на столе. Считайте отверстия изогнутой балки от крестового отверстия на прямом конце. Серая ось проходит через 1, длинный синий штифт через 5. Оба выступают с каждой стороны на ширину одного отверстия.",
-      "Baue die Haube auf dem Tisch. Zähle die Löcher des gebogenen Trägers vom Kreuzloch am geraden Ende aus. Die graue Achse geht durch 1, der lange blaue Stift durch 5. Beide stehen auf jeder Seite eine Lochbreite über.", cover)
+      "Baue die Abdeckung auf dem Tisch. Zähle die Löcher des gebogenen Trägers vom Kreuzloch am geraden Ende aus. Die graue Achse geht durch 1, der lange blaue Stift durch 5. Beide stehen auf jeder Seite eine Lochbreite über.", cover)
 
 
 def shells(s, page, words):
@@ -857,10 +861,10 @@ for s in sides:
         arrow((70*s, lift_y-118, lift_z), (70*s, lift_y-12, lift_z))
     arrow((60*s, -218, -60), (60*s, -112, -60))
 stage(60, front,
-      "Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams.",
-      "Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene.",
-      "Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок.",
-      "Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern.")
+      f"Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams. The unit is still loose. Step {len(STEPS)+2} holds it.",
+      f"Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene. Enheten er fortsatt løs. Trinn {len(STEPS)+2} holder den.",
+      f"Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок. Узел пока держится свободно. Его закрепит шаг {len(STEPS)+2}.",
+      f"Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern. Die Einheit ist noch lose. Schritt {len(STEPS)+2} hält sie.")
 for s in sides:
     n = count()
     put(4519, grey, 100*s, lift_y, lift_z)
@@ -876,9 +880,9 @@ for ids, side in (((half-1, half), 'a'), ((half+1, half+2), 'b')):  # The holes 
 look([-0.7, -0.5, -1], 0)
 stage(60, front,
       "Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture from behind).",
-      "Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde hylsene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde bakfra).",
+      "Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde akselskjøtene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde bakfra).",
       "Снаружи проденьте оси 3L через верхние отверстия в красные муфты. Снаружи остаётся одна ширина отверстия. Длинные синие штифты вставьте длинным концом сквозь красные балки в Т-балки. Подключите кабель A к мотору подъёма, а кабель 4 к датчику (малый рисунок сзади).",
-      "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Muffen. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild von hinten).")
+      "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild von hinten).")
 for s in sides:
     n = count()
     put(60484, black, 80*s, -100, -60, 'zxy')
@@ -933,10 +937,10 @@ for s, words in ((1, ((
     # The panel is on top in the picture.
     stage(page, [0.07*s, -0.57, 0.82, -s, -1, 0], *words[0], len(STEPS)+1)
     away((0, 0, -80), base)
-    crop(70)
+    crop(35)
     # The way of the outer edge while the panel turns on the blue pin.
     arrow(*((s*(40+84*sin(radians(a))), head_y-40-84*cos(radians(a)), head_z-60) for a in (70, 50, 30, 10, -10)))
-    again([-0.08*s, 0.37, -0.92], zoom=70)  # The hole from below.
+    again([-0.08*s, 0.37, -0.92], zoom=35)  # The hole from below.
     stage(page, back, *words[1])
 
 
@@ -1133,10 +1137,10 @@ stage(71, behind,
       "Trykk EV3-klossen på de to blå pinnene igjen, ingen kabel må komme i klem.",
       "Снова прижмите блок EV3 к двум синим штифтам, не защемите кабели.",
       "Drücke den EV3-Stein wieder auf die zwei blauen Stifte und klemme kein Kabel ein.")
-locks([-0.95, -0.4, -0.5])
+locks([-0.67, -0.57, -0.47])
 look([-0.12, -1.1, -0.7], 0)
 look([0.5, 0.8, -1], 0)
-stage(71, [-0.95, -0.4, -0.5],
+stage(71, [-0.67, -0.57, -0.47],
       "Push the four red pins in from outside. Plug the cables back in as in step 39.",
       "Skyv de fire røde pinnene inn utenfra. Sett i kablene igjen som i trinn 39.",
       "Вставьте снаружи четыре красных штифта. Подключите кабели, как в шаге 39.",

@@ -58,7 +58,7 @@
 1 1 180 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
 1 71 160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
 0 STEP
-0 // 7 | PDF 8-8 | Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step 8.
+0 // 7 | PDF 8-8 | Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the ringed middle hole of the rear 3-hole beam and the last hole of the long beam, until the rim meets the 3-hole beam. The wheel stays loose until step 8.
 1 0 150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
 1 0 160 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 56145.dat
 1 14 185 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 32123b.dat
@@ -137,7 +137,7 @@
 1 1 -180 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 71 -160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
 0 STEP
-0 // 18 | PDF 17-17 | Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step 19.
+0 // 18 | PDF 17-17 | Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the ringed middle hole of the rear 3-hole beam and the last hole of the long beam, until the rim meets the 3-hole beam. The wheel stays loose until step 19.
 1 0 -150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
 1 0 -160 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 56145.dat
 1 14 -185 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 32123b.dat
@@ -356,7 +356,7 @@
 1 19 0 -191.8 -182.4 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 6589.dat
 1 19 0 -190 -180 0 0 -1 0.6 0.8 0 0.8 -0.6 0 99008.dat
 0 STEP
-0 // 45 | PDF 43-43 | Count the holes in the sides of the frame from the motor end. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.
+0 // 45 | PDF 43-43 | Count the holes that face sideways from the end with the tan axle. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.
 1 0 -50 -196 -188 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
 1 1 -60 -160 -140 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 6558.dat
 1 0 50 -196 -188 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
@@ -364,7 +364,7 @@
 1 0 -20 -178 -164 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
 1 0 20 -178 -164 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
 0 STEP
-0 // 46 | PDF 44-44 | Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.
+0 // 46 | PDF 44-44 | Turn the unit until the tan axle points right and the black gear is nearest to you, the grey sleeve behind it. The other way up, the forks later move the wrong way. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.
 1 15 0 -178 -164 1 0 0 0 0.8 0.6 0 -0.6 0.8 99455.dat
 1 4 -40 -168 -184 0 0 1 0.8 0.6 0 -0.6 0.8 0 6536.dat
 1 1 -40 -176 -178 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
@@ -465,7 +465,7 @@
 1 71 0 -280 -300 1 0 0 0 0.8 0.6 0 -0.6 0.8 32073.dat
 1 71 0 -268 -284 1 0 0 0 0.8 0.6 0 -0.6 0.8 32073.dat
 0 STEP
-0 // 64 | PDF 60-60 | Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams.
+0 // 64 | PDF 60-60 | Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams. The unit is still loose. Step 65 holds it.
 0 STEP
 0 // 65 | PDF 60-60 | Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture from behind).
 1 71 -100 -220 -220 1 0 0 0 1 0 0 0 1 4519.dat
