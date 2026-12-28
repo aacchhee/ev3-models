@@ -711,7 +711,7 @@ puppy:
         - page: 118
           plate: puppy-battery
           hint: "added"
-          text: ["Set the rechargeable battery into the back of the EV3.\nPress it down until both clips click.", "Sett det oppladbare batteriet inn på baksiden av EV3-en.\nTrykk det ned til begge klipsene klikker.", "Вставьте аккумулятор в EV3 с задней стороны.\nПрижмите его до щелчка обеих защёлок.", "Setze den Akku in die Rückseite des EV3 ein.\nDrücke ihn an, bis beide Clips klicken."]
+          text: ["Set the rechargeable battery into the back of the EV3.\nPress it down until both clips click.\nOr put in six AA batteries and close the lid.", "Sett det oppladbare batteriet inn på baksiden av EV3-en.\nTrykk det ned til begge klipsene klikker.\nEller sett i seks AA-batterier og lukk dekselet.", "Вставьте аккумулятор в EV3 с задней стороны.\nПрижмите его до щелчка обеих защёлок.\nИли вставьте шесть батареек AA и закройте крышку.", "Setze den Akku in die Rückseite des EV3 ein.\nDrücke ihn an, bis beide Clips klicken.\nOder setze sechs AA-Batterien ein und schließe den Deckel."]
         - page: 119
           plate: puppy-brick
           hint: "added secondView"
@@ -784,6 +784,29 @@ puppy:
           plate: puppy-sit
           hint: ""
           text: ["Before you start the program, let Puppy sit down.\nFold both hind legs forward by hand until the black rubber connectors at the back rest on the table.\nNo program may be running while you do this.", "La Puppy sette seg før du starter programmet.\nFold begge bakbeina fremover for hånd til de svarte gummikoblingene bak hviler på bordet.\nIngen programmer må kjøre mens du gjør dette.", "Перед запуском программы усадите Puppy.\nСложите руками обе задние ноги вперёд, пока чёрные резиновые муфты сзади не лягут на стол.\nВ это время никакая программа не должна работать.", "Setze Puppy hin, bevor du das Programm startest.\nKlappe beide Hinterbeine von Hand nach vorn, bis die schwarzen Gummiverbinder hinten auf dem Tisch liegen.\nDabei darf kein Programm laufen."]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
+      steps:
+        - plate: puppy-batteries-cables
+          hint: ""
+          text: ["Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3.\nUnplug cables A, C and D at the top.", "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3-en.\nTrekk ut kabel A, C og D øverst.", "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3.\nОтсоедините сверху кабели A, C и D.", "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus.\nZiehe oben die Kabel A, C und D ab."]
+        - plate: puppy-batteries-cables-low
+          hint: ""
+          text: ["Unplug cables 1 and 4 at the bottom.\nLeave every cable plugged in at its motor or sensor.", "Trekk ut kabel 1 og 4 nederst.\nLa hver kabel sitte i motoren eller sensoren sin.", "Отсоедините снизу кабели 1 и 4.\nОт моторов и датчиков кабели не отсоединяйте.", "Ziehe unten die Kabel 1 und 4 ab.\nAn den Motoren und Sensoren bleiben alle Kabel stecken."]
+        - plate: puppy-batteries-ears
+          hint: "secondView"
+          text: ["Pull the ear outwards off the EV3 on each side.", "Trekk øret utover og av EV3-en på hver side.", "С каждой стороны снимите ухо с EV3, потянув его наружу.", "Ziehe auf jeder Seite das Ohr nach außen vom EV3 ab."]
+        - plate: puppy-batteries-beams
+          hint: "secondView"
+          text: ["On each side, pull the white 3 × 5 L beam outwards off the EV3 and the two blue pins.", "Trekk den hvite 3 × 5 L-bjelken utover og av EV3-en og de to blå pinnene på hver side.", "С каждой стороны снимите белую Г-образную балку 3 × 5 с EV3 и двух синих штифтов, потянув её наружу.", "Ziehe auf jeder Seite den weißen 3 × 5 L-Balken nach außen vom EV3 und von den zwei blauen Stiften ab."]
+        - plate: puppy-batteries-brick
+          hint: "secondView"
+          text: ["Hold the cables aside and hold the head still.\nPull the EV3 straight off the four red pins.", "Hold kablene til side, og hold hodet i ro.\nTrekk EV3-en rett av de fire røde pinnene.", "Отведите кабели в сторону и придерживайте голову.\nСнимите EV3 с четырёх красных штифтов, не наклоняя его.", "Halte die Kabel zur Seite und den Kopf fest.\nZiehe den EV3 gerade von den vier roten Stiften ab."]
+        - plate: puppy-batteries-lid
+          hint: ""
+          text: ["Now the back of the EV3 is free.\nPut in six new AA batteries and close the lid, or put in the rechargeable battery.", "Nå er baksiden av EV3-en fri.\nSett i seks nye AA-batterier og lukk dekselet, eller sett i det oppladbare batteriet.", "Теперь задняя сторона EV3 свободна.\nВставьте шесть новых батареек AA и закройте крышку или вставьте аккумулятор.", "Jetzt ist die Rückseite des EV3 frei.\nSetze sechs neue AA-Batterien ein und schließe den Deckel, oder setze den Akku ein."]
+        - plate: puppy-batteries-back
+          hint: "secondView"
+          text: ["Put everything back in reverse order, from step 156 to step 152.\nStart with the EV3, ports A to D at the top.\nCompare the cables with step 149.", "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 156 til trinn 152.\nBegynn med EV3-en, med port A til D øverst.\nSammenlign kablene med trinn 149.", "Соберите всё в обратном порядке, от шага 156 до шага 152.\nСначала поставьте EV3 портами A–D вверх.\nСверьте кабели с шагом 149.", "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 156 bis Schritt 152.\nBeginne mit dem EV3, Anschlüsse A bis D oben.\nVergleiche die Kabel mit Schritt 149."]
 
 robot-arm:
   credit: ["LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0", "LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0", "LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0", "LEGO Education · 45544 · © LEGO Group · LDraw CC BY 2.0 / 4.0"]

@@ -15,7 +15,8 @@ ROOT = HERE.parents[4]
 CAD = ROOT / 'cad'
 ART = ROOT / 'studio/guides/lessons/cad-tracked'
 sys.path[:0] = [str(CAD / 'variants/simple-sugo-standard'), str(CAD / 'variants'), str(CAD)]
-from step_plan import load, reader
+from battery_steps import load, outwards, unplugged
+from step_plan import reader
 from generate import select_steps
 
 LANGUAGES = ['EN', 'NB', 'RU', 'DE']
@@ -206,25 +207,27 @@ def render(plan, parts, frames, numbers, dest, cover):
             names = step.get('routes', [])
             fresh = [n for n in names if plan['routes'][n]['first'] == step['id']]
             # A new part that stays in place while others join it is as bright as they are.
+            hand = [*step.get('arrows', []), *unplugged(step, routes)]
             opts = dict(boxparts=[items[i][:2] for i in step['refs']], tags=step.get('tags', []), W=1280, H=1024,
                         fixed_count=len(step.get('fixed', [])),
-                        cables=[(*routes[name], name in fresh or not groups and step.get('whole', False),
+                        cables=[(*routes[name], name in fresh or name in step.get('unplug', {}) or not groups and step.get('whole', False),
                                  plan['routes'][name].get('loose', False)) for name in names])
             print(number, step['id'], flush=True)
             if groups:
                 # A part lowered into a gap and then pushed sideways has hand-drawn arrows.
                 pull.joints = partial(grips, moulded=not step.get('arrows'))
-                image = draw.auto(scratch, number, earlier, groups, step['eye'],
-                                  hand=step.get('arrows', []), whole=step.get('whole', False),
-                                  view=not step.get('alone'), **opts)
+                with outwards(step):
+                    image = draw.auto(scratch, number, earlier, groups, step['eye'],
+                                      hand=hand, whole=step.get('whole', False),
+                                      view=not step.get('alone'), **opts)
                 print('Visibility', number, *draw.REPORT[number], flush=True)
                 if ('+ second view' in draw.REPORT[number]) != (step['id'] in plan['secondViews']):
                     print('Update secondViews for', step['id'], flush=True)
             elif step.get('whole'):
                 image = draw.step(scratch, number, [], [(*item, (0, 0, 0)) for item in earlier],
-                                  step['eye'], arrows=step.get('arrows', []), **opts)
+                                  step['eye'], arrows=hand, **opts)
             else:
-                image = draw.step(scratch, number, earlier, [], step['eye'], arrows=step.get('arrows', []), **opts)
+                image = draw.step(scratch, number, earlier, [], step['eye'], arrows=hand, **opts)
             taken = [plan['routes'][name] for name in fresh if 0 in plan['routes'][name]['ends']]
             if taken:
                 lead_tray(image, taken)
@@ -409,7 +412,7 @@ def guide(plan, parts):
             counts[name] += int(quantity)
         item['id'] = step['id']
         item['parts'] = dict(counts)
-        item['page'] = plan['sourcePages'][step['id']]
+        item['page'] = plan['sourcePages'].get(step['id'])
         item['pictures'] = ['../../../../../studio/guides/lessons/cad-tracked/' + plate(step) + '.png']
     return data
 
@@ -425,14 +428,16 @@ def lesson(plan, data):
     for i, (step, spec) in enumerate(zip(data['steps'], plan['steps'], strict=True), 1):
         if str(i) in plan['chapters']:
             lines.extend(['    - title: ' + packed(plan['chapters'][str(i)]), '      steps:'])
-        hints = ['added'] * bool(spec['pull'])
+        hints = ['added'] * bool(spec['refs'] or spec.get('join'))
         if i == 1:
             hints.append('rings')
         if step['id'] in plan['secondViews']:
             hints.append('secondView')
-        lines.extend(['        - page: ' + str(step['page']),
-                      '          plate: ' + plate(step),
-                      '          hint: ' + packed(' '.join(hints)),
+        if step['page']:
+            lines.extend(['        - page: ' + str(step['page']), '          plate: ' + plate(step)])
+        else:
+            lines.append('        - plate: ' + plate(step))
+        lines.extend(['          hint: ' + packed(' '.join(hints)),
                       '          text: ' + packed(step['text'])])
     return '\n'.join(lines) + '\n'
 
@@ -464,7 +469,8 @@ def manual(plan, data):
         if str(i) in plan['chapters']:
             lines += ['## ' + ' · '.join(plan['chapters'][str(i)]), '']
         page = step['page']
-        lines += [f'### {i} · [LEGO {page}]({data["source"]}#page={page})', '',
+        source = f' · [LEGO {page}]({data["source"]}#page={page})' if page else ''
+        lines += [f'### {i}{source}', '',
                   f'![{i} · {step["id"]}]({step["pictures"][0]})', '']
         leads = [route for route in plan['routes'].values() if route['first'] == step['id'] and 0 in route['ends']]
         parts = [f'{n} × `{name}`' for name, n in step['parts'].items()]

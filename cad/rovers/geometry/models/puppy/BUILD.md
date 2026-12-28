@@ -6,7 +6,7 @@
 
 **EN** · Puppy stands up, sits down, nods, feels pats on its back and recognises the colours of its bone. Start with loose pieces. Build the bone and the neck first, then the body, the legs and the head. Left and right are as seen by Puppy.
 
-Core Set 45544 · The charged rechargeable battery of the set.
+Core Set 45544 · The charged rechargeable battery of the set, or 6 AA batteries.
 
 Earlier parts are pale and new parts have their full colour. A green circle marks a round hole and a green cross a cross-shaped hole. A green frame shows the same step from another side. The cables of the set are black. Their colours in the drawings tell the routes apart.
 
@@ -14,7 +14,7 @@ Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC B
 
 **NB** · Puppy reiser seg, setter seg, nikker, merker klapp på ryggen og kjenner igjen fargene på beinet sitt. Begynn med løse deler. Bygg først beinet og halsen, så kroppen, beina og hodet. Venstre og høyre er sett fra Puppy.
 
-Grunnsett 45544 · Det oppladbare batteriet i settet, ladet.
+Grunnsett 45544 · Det oppladbare batteriet i settet, ladet, eller 6 AA-batterier.
 
 Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.
 
@@ -22,7 +22,7 @@ Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org 
 
 **RU** · Puppy встаёт, садится, кивает, чувствует поглаживания по спине и узнаёт цвета своей косточки. Начните с отдельных деталей. Сначала соберите косточку и шею, затем корпус, ноги и голову. Левая и правая стороны — с точки зрения Puppy.
 
-Базовый набор 45544 · Заряженный аккумулятор из набора.
+Базовый набор 45544 · Заряженный аккумулятор из набора или 6 батареек AA.
 
 Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.
 
@@ -30,7 +30,7 @@ Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org 
 
 **DE** · Puppy steht auf, setzt sich, nickt, spürt Streicheln am Rücken und erkennt die Farben seines Knochens. Beginne mit losen Teilen. Baue zuerst den Knochen und den Hals, dann den Körper, die Beine und den Kopf. Links und rechts gelten aus der Sicht von Puppy.
 
-Basis-Set 45544 · Der geladene Akku aus dem Set.
+Basis-Set 45544 · Der geladene Akku aus dem Set oder 6 AA-Batterien.
 
 Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel.
 
@@ -3358,21 +3358,25 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Set the rechargeable battery into the back of the EV3.
 2. Press it down until both clips click.
+3. Or put in six AA batteries and close the lid.
 
 **NB**
 
 1. Sett det oppladbare batteriet inn på baksiden av EV3-en.
 2. Trykk det ned til begge klipsene klikker.
+3. Eller sett i seks AA-batterier og lukk dekselet.
 
 **RU**
 
 1. Вставьте аккумулятор в EV3 с задней стороны.
 2. Прижмите его до щелчка обеих защёлок.
+3. Или вставьте шесть батареек AA и закройте крышку.
 
 **DE**
 
 1. Setze den Akku in die Rückseite des EV3 ein.
 2. Drücke ihn an, bis beide Clips klicken.
+3. Oder setze sechs AA-Batterien ein und schließe den Deckel.
 
 ### 134 · [LEGO 119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=119)
 
@@ -3823,3 +3827,173 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 1. Setze Puppy hin, bevor du das Programm startest.
 2. Klappe beide Hinterbeine von Hand nach vorn, bis die schwarzen Gummiverbinder hinten auf dem Tisch liegen.
 3. Dabei darf kein Programm laufen.
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 152
+
+![152 · batteries-cables](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-cables.png)
+
+**EN**
+
+1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
+2. Switch off the EV3.
+3. Unplug cables A, C and D at the top.
+
+**NB**
+
+1. Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.
+2. Slå av EV3-en.
+3. Trekk ut kabel A, C og D øverst.
+
+**RU**
+
+1. Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.
+2. Выключите EV3.
+3. Отсоедините сверху кабели A, C и D.
+
+**DE**
+
+1. Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.
+2. Schalte den EV3 aus.
+3. Ziehe oben die Kabel A, C und D ab.
+
+### 153
+
+![153 · batteries-cables-low](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-cables-low.png)
+
+**EN**
+
+1. Unplug cables 1 and 4 at the bottom.
+2. Leave every cable plugged in at its motor or sensor.
+
+**NB**
+
+1. Trekk ut kabel 1 og 4 nederst.
+2. La hver kabel sitte i motoren eller sensoren sin.
+
+**RU**
+
+1. Отсоедините снизу кабели 1 и 4.
+2. От моторов и датчиков кабели не отсоединяйте.
+
+**DE**
+
+1. Ziehe unten die Kabel 1 und 4 ab.
+2. An den Motoren und Sensoren bleiben alle Kabel stecken.
+
+### 154
+
+![154 · batteries-ears](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-ears.png)
+
+**EN**
+
+1. Pull the ear outwards off the EV3 on each side.
+
+**NB**
+
+1. Trekk øret utover og av EV3-en på hver side.
+
+**RU**
+
+1. С каждой стороны снимите ухо с EV3, потянув его наружу.
+
+**DE**
+
+1. Ziehe auf jeder Seite das Ohr nach außen vom EV3 ab.
+
+### 155
+
+![155 · batteries-beams](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-beams.png)
+
+**EN**
+
+1. On each side, pull the white 3 × 5 L beam outwards off the EV3 and the two blue pins.
+
+**NB**
+
+1. Trekk den hvite 3 × 5 L-bjelken utover og av EV3-en og de to blå pinnene på hver side.
+
+**RU**
+
+1. С каждой стороны снимите белую Г-образную балку 3 × 5 с EV3 и двух синих штифтов, потянув её наружу.
+
+**DE**
+
+1. Ziehe auf jeder Seite den weißen 3 × 5 L-Balken nach außen vom EV3 und von den zwei blauen Stiften ab.
+
+### 156
+
+![156 · batteries-brick](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-brick.png)
+
+**EN**
+
+1. Hold the cables aside and hold the head still.
+2. Pull the EV3 straight off the four red pins.
+
+**NB**
+
+1. Hold kablene til side, og hold hodet i ro.
+2. Trekk EV3-en rett av de fire røde pinnene.
+
+**RU**
+
+1. Отведите кабели в сторону и придерживайте голову.
+2. Снимите EV3 с четырёх красных штифтов, не наклоняя его.
+
+**DE**
+
+1. Halte die Kabel zur Seite und den Kopf fest.
+2. Ziehe den EV3 gerade von den vier roten Stiften ab.
+
+### 157
+
+![157 · batteries-lid](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-lid.png)
+
+**EN**
+
+1. Now the back of the EV3 is free.
+2. Put in six new AA batteries and close the lid, or put in the rechargeable battery.
+
+**NB**
+
+1. Nå er baksiden av EV3-en fri.
+2. Sett i seks nye AA-batterier og lukk dekselet, eller sett i det oppladbare batteriet.
+
+**RU**
+
+1. Теперь задняя сторона EV3 свободна.
+2. Вставьте шесть новых батареек AA и закройте крышку или вставьте аккумулятор.
+
+**DE**
+
+1. Jetzt ist die Rückseite des EV3 frei.
+2. Setze sechs neue AA-Batterien ein und schließe den Deckel, oder setze den Akku ein.
+
+### 158
+
+![158 · batteries-back](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-back.png)
+
+**EN**
+
+1. Put everything back in reverse order, from step 156 to step 152.
+2. Start with the EV3, ports A to D at the top.
+3. Compare the cables with step 149.
+
+**NB**
+
+1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 156 til trinn 152.
+2. Begynn med EV3-en, med port A til D øverst.
+3. Sammenlign kablene med trinn 149.
+
+**RU**
+
+1. Соберите всё в обратном порядке, от шага 156 до шага 152.
+2. Сначала поставьте EV3 портами A–D вверх.
+3. Сверьте кабели с шагом 149.
+
+**DE**
+
+1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 156 bis Schritt 152.
+2. Beginne mit dem EV3, Anschlüsse A bis D oben.
+3. Vergleiche die Kabel mit Schritt 149.
