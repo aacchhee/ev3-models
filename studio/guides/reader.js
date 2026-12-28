@@ -686,6 +686,11 @@ function showCourse() {
   // An upright tablet keeps room for close-ups on every step of a guide that has some.
   el('workshop').classList.toggle('withCloseUps',!!(info?.own?.some(([,detail])=>detail) ||
     pieces[section]?.some((_,i)=>details[section+'-'+(i+1)])));
+  // One step with three close-ups or with ten kinds of parts gives the whole guide a wider column beside the drawing,
+  // so the drawing keeps its size from step to step.
+  el('workshop').classList.toggle('crowded',!!(info?.own?.some(([,detail])=>detail>2) ||
+    pieces[section]?.some((_,i)=>details[section+'-'+(i+1)]>2) ||
+    [...course.querySelectorAll('[data-tray]')].some(step=>step.dataset.tray.split(' ').length>9)));
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
   // A single path covers every illustrated step, including separate modules.
@@ -846,7 +851,13 @@ function showCourse() {
       el('drawings').append(thumb);
     } else {
       // A counted tray can accompany an unaltered page of the original manual.
-      el('drawings').append(...companionPage(page,openPage));
+      const [thumb]=companionPage(page,openPage);
+      // Between our own drawings the page has a line above it as they do, so it stands in the same place.
+      if (thumb && course.querySelector('[data-plate]')) {
+        thumb.classList.add('drawing');
+        thumb.prepend(node('b',t('original')+' · '+page));
+      }
+      el('drawings').append(...thumb ? [thumb] : []);
       if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
     }
     el('toSteps').onclick=()=>{
