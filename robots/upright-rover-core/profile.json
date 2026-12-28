@@ -1,0 +1,30 @@
+{
+  "id": "upright-rover-core",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/377-space-explorer-lego-mindstorms-robot-for-exploring-the-space",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "upright-rover-core",
+      "name": "Upright Rover, one core set",
+      "kit": 45544,
+      "lesson": "upright-rover-core",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "roles": {
+        "B": "left",
+        "C": "right",
+        "4": "ultrasonic"
+      },
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}

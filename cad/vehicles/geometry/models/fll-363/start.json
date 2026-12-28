@@ -1,0 +1,25 @@
+{
+ "name": "Passive Scoop",
+ "sets": [
+  "45544"
+ ],
+ "extra_parts": [],
+ "from_expansion_set": [],
+ "overview": [
+  "The two fixed arms can push an upright wheel. The sensor above them looks for tall obstacles. Try a stack at least 40 mm high and under 70 mm wide. A flat tyre can slip under the arms. The sensor looks over low objects. Leave room for the arms and the load when stopping.",
+  "De to faste armene kan skyve et stående hjul. Sensoren over dem ser etter høye hindringer. Prøv en stabel som er minst 40 mm høy og under 70 mm bred. Et flattliggende dekk kan gli under armene. Sensoren ser over lave ting. Gi plass til armene og lasten når du stopper.",
+  "Две неподвижные лапы могут толкать стоящее колесо. Датчик над ними замечает высокие препятствия. Попробуйте стопку высотой от 40 мм и шириной меньше 70 мм. Лежащая плашмя шина может проскользнуть под лапами. Датчик смотрит поверх низких предметов. При остановке оставляйте место для лап и груза.",
+  "Die beiden festen Arme können ein aufrecht stehendes Rad schieben. Der Sensor darüber erkennt hohe Hindernisse. Probiere einen Stapel ab 40 mm Höhe und unter 70 mm Breite. Ein flach liegender Reifen kann unter den Armen durchrutschen. Der Sensor blickt über niedrige Gegenstände hinweg. Lass beim Anhalten Platz für Arme und Ladung."
+ ],
+ "before_you_start": [
+  "Charge the rechargeable battery and fit it. Keep six AA batteries as a backup.\nSeen from behind, connect the left motor to B and the right motor to C with 25 cm cables.\nConnect the ultrasonic sensor to port 4 with a 35 cm cable.",
+  "Lad det oppladbare batteriet, og sett det inn. Seks AA-batterier er et alternativ.\nSett bakfra kobler du venstre motor til B og høyre motor til C med kabler på 25 cm.\nKoble ultralydsensoren til port 4 med en kabel på 35 cm.",
+  "Зарядите аккумулятор и установите его. На замену подойдут шесть батареек AA.\nЕсли смотреть сзади, подключите левый мотор к B, правый к C кабелями по 25 см.\nПодключите ультразвуковой датчик к порту 4 кабелем 35 см.",
+  "Lade den Akku und setze ihn ein. Als Ersatz eignen sich sechs AA-Batterien.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C. Nimm dafür zwei 25-cm-Kabel.\nSchließe den Ultraschallsensor mit einem 35-cm-Kabel an Anschluss 4 an."
+ ],
+ "pictures": [
+  "front.png",
+  "back.png"
+ ],
+ "credit": "Model inspired by Fllcasts"
+}

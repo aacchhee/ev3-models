@@ -1,0 +1,130 @@
+{
+  "power": [
+    "Use the rechargeable battery. Charge it in the EV3 below ports 1–4. To change the six backup AA batteries, remove the rear beam, move both motors apart and lift off the scoop. Leave all cables connected.",
+    "Bruk det oppladbare batteriet. Lad det i EV3-en under portene 1–4. For å bytte de seks AA-batteriene tar du av den bakre bjelken, trekker motorene fra hverandre og løfter av skuffen. La alle kablene sitte i.",
+    "Используйте аккумулятор. Заряжайте его прямо в EV3 через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите заднюю балку, раздвиньте моторы и снимите лапы. Оставьте все кабели подключёнными.",
+    "Nimm den Akku. Lade ihn im EV3 unter den Anschlüssen 1–4. Zum Wechseln der sechs AA-Batterien nimm den hinteren Balken ab, ziehe die Motoren auseinander und hebe die Schaufel ab. Lass alle Kabel eingesteckt."
+  ],
+  "steps": [
+    {
+      "id": "prepare-service",
+      "text": [
+        "Switch off the EV3.\nUnplug only the charger.\nAsk a helper to support both motors throughout.",
+        "Slå av EV3-en.\nKoble bare fra laderen.\nBe en hjelper støtte begge motorene hele tiden.",
+        "Выключите EV3.\nОтсоедините только зарядное устройство.\nПопросите помощника всё время поддерживать оба мотора.",
+        "Schalte den EV3 aus.\nZiehe nur das Ladekabel ab.\nBitte jemanden, beide Motoren die ganze Zeit zu stützen."
+      ],
+      "image": "battery/1.webp"
+    },
+    {
+      "id": "remove-crossbar",
+      "text": [
+        "Hold the EV3 with the underside towards you.\nPull the white 15L beam and ball holder straight back.\nLeave all six pins on the robot.",
+        "Hold EV3-en med undersiden mot deg.\nTrekk den hvite 15L-bjelken med kuleholderen rett bakover.\nLa alle seks pinnene sitte i roboten.",
+        "Держите EV3 нижней стороной к себе.\nСтяните белую балку 15L с держателем шарика прямо назад.\nОставьте все шесть штифтов на роботе.",
+        "Halte den EV3 mit der Unterseite zu dir.\nZiehe den weißen 15L-Balken mit dem Kugelhalter gerade nach hinten ab.\nLass alle sechs Stifte am Roboter."
+      ],
+      "image": "battery/2.webp"
+    },
+    {
+      "id": "remove-elbows",
+      "text": [
+        "Pull both grey elbows straight off the underside of the EV3.\nKeep the black pins in place.",
+        "Trekk begge de grå vinkelklossene rett ut fra undersiden av EV3-en.\nLa de svarte pinnene sitte.",
+        "Снимите оба серых угловых соединителя, потянув их прямо от дна EV3.\nОставьте в них чёрные штифты.",
+        "Ziehe beide grauen Winkelverbinder gerade von der Unterseite des EV3 ab.\nLass die schwarzen Stifte stecken."
+      ],
+      "image": "battery/3.webp"
+    },
+    {
+      "id": "spread-motors",
+      "text": [
+        "Keep each motor, wheel and white angle together.\nSlide each unit out three hole spacings (24 mm) without pulling the cables.\nLeave the black pins in the side beams.",
+        "Hold hver motor sammen med hjulet og den hvite vinkelen.\nTrekk hver enhet ut tre hullavstander (24 mm) med slakke kabler.\nLa de svarte pinnene sitte i sidebjelkene.",
+        "Держите каждый мотор вместе с колесом и белым уголком.\nСдвиньте каждый узел наружу на три шага отверстий (24 мм), не натягивая кабели.\nОставьте чёрные штифты в боковых балках.",
+        "Halte Motor, Rad und weißen Winkel jeweils zusammen.\nZiehe jede Einheit bei lockeren Kabeln drei Lochabstände (24 mm) nach außen.\nLass die schwarzen Stifte in den Seitenbalken."
+      ],
+      "image": "battery/4.webp"
+    },
+    {
+      "id": "remove-scoop",
+      "text": [
+        "Grip both grey blocks under ports 1–4.\nPull the whole scoop straight away from the underside.",
+        "Grip begge de grå klossene under portene 1–4.\nTrekk hele skuffen rett ut fra undersiden.",
+        "Возьмитесь за оба серых соединителя под портами 1–4.\nПотяните обе лапы вместе прямо от дна EV3.",
+        "Greife beide grauen Verbinder unter den Anschlüssen 1–4.\nZiehe die ganze Schaufel gerade von der Unterseite ab."
+      ],
+      "image": "battery/5.webp"
+    },
+    {
+      "id": "open-battery",
+      "text": [
+        "Press both tabs towards the middle of the rechargeable battery or AA lid.\nLift that edge first.\nPull towards the tabs to free the hooks.",
+        "Trykk begge flikene inn mot midten av det oppladbare batteriet eller AA-lokket.\nLøft denne kanten først.\nTrekk mot flikene for å løsne krokene.",
+        "Нажмите на обе защёлки к центру аккумулятора или крышки AA.\nСначала приподнимите этот край.\nПотяните в сторону защёлок, чтобы освободить крючки.",
+        "Drücke beide Laschen zur Mitte des Akkus oder AA-Deckels.\nHebe diese Kante zuerst an.\nZiehe zu den Laschen hin, um die Haken zu lösen."
+      ],
+      "image": "battery/6.webp"
+    },
+    {
+      "id": "close-battery",
+      "text": [
+        "Charge the rechargeable battery or fit six new AA batteries as marked + and −.\nHook in the rechargeable battery or AA lid.\nPress the other edge until both tabs click.",
+        "Lad det oppladbare batteriet, eller sett inn seks nye AA-batterier etter merkene + og −.\nHekt inn det oppladbare batteriet eller AA-lokket.\nTrykk på motsatt kant til begge flikene klikker på plass.",
+        "Зарядите аккумулятор или вставьте шесть новых батареек AA по меткам + и −.\nЗацепите крючки аккумулятора или крышки AA.\nНажмите на другой край до щелчка обеих защёлок.",
+        "Lade den Akku oder setze sechs neue AA-Batterien passend zu + und − ein.\nHänge den Akku oder den AA-Deckel ein.\nDrücke auf die andere Kante, bis beide Laschen einrasten."
+      ],
+      "image": "battery/7.webp"
+    },
+    {
+      "id": "refit-scoop",
+      "text": [
+        "Refit the units in reverse order, starting with the scoop.\nAlign all four grey pins under ports 1–4.\nPress both grey blocks in evenly.",
+        "Monter enhetene i motsatt rekkefølge med skuffen først.\nRett inn alle fire grå pinner under portene 1–4.\nTrykk begge de grå klossene jevnt inn.",
+        "Соберите узлы в обратном порядке, начиная с лап.\nСовместите четыре серых штифта с отверстиями под портами 1–4.\nРавномерно вдавите оба серых соединителя.",
+        "Baue die Einheiten in umgekehrter Reihenfolge wieder an, die Schaufel zuerst.\nRichte alle vier grauen Stifte unter den Anschlüssen 1–4 aus.\nDrücke beide grauen Verbinder gleichmäßig ein."
+      ],
+      "image": "battery/8.webp"
+    },
+    {
+      "id": "refit-motors",
+      "text": [
+        "Point both motor sockets towards the rear.\nPress hole 2 from the top of each white angle onto its black pin.\nKeep supporting both motors.",
+        "La begge motorkontaktene vende bakover.\nTrykk hver hvite vinkel på sin svarte pinne i hull 2 ovenfra.\nFortsett å støtte begge motorene.",
+        "Направьте разъёмы обоих моторов назад.\nНаденьте белые уголки вторым отверстием сверху на чёрные штифты.\nПродолжайте поддерживать оба мотора.",
+        "Richte beide Motoranschlüsse nach hinten.\nDrücke jeden weißen Winkel mit Loch 2 von oben auf seinen schwarzen Stift.\nStütze weiterhin beide Motoren."
+      ],
+      "image": "battery/9.webp"
+    },
+    {
+      "id": "refit-elbows",
+      "text": [
+        "Point the two black pins towards the rear.\nPress the grey elbows into the four holes under ports A–D.",
+        "La de to svarte pinnene peke bakover.\nTrykk de grå vinkelklossene inn i de fire hullene under portene A–D.",
+        "Направьте два чёрных штифта назад.\nВставьте серые угловые соединители в четыре отверстия под портами A–D.",
+        "Richte die zwei schwarzen Stifte nach hinten.\nDrücke die grauen Winkelverbinder in die vier Löcher unter den Anschlüssen A–D."
+      ],
+      "image": "battery/10.webp"
+    },
+    {
+      "id": "refit-crossbar",
+      "text": [
+        "Line up holes 5 and 11 of the white 15L beam with the black pins.\nGuide the long blue pins into the two end holes on each side.\nPress evenly with the steel ball towards the floor.",
+        "Rett inn hull 5 og 11 i den hvite 15L-bjelken mot de svarte pinnene.\nFør de lange blå pinnene inn i de to ytterste hullene på hver side.\nTrykk jevnt med stålkulen vendt mot gulvet.",
+        "Совместите отверстия 5 и 11 белой балки 15L с чёрными штифтами.\nВведите длинные синие штифты в два крайних отверстия с каждой стороны.\nРавномерно прижмите балку стальным шариком к полу.",
+        "Richte Loch 5 und 11 des weißen 15L-Balkens auf die schwarzen Stifte aus.\nFühre die langen blauen Stifte an jeder Seite in die beiden äußeren Löcher.\nDrücke den Balken gleichmäßig an, die Stahlkugel zeigt zum Boden."
+      ],
+      "image": "battery/11.webp"
+    },
+    {
+      "id": "check-drive",
+      "text": [
+        "Check that the rear beam and both motors sit firmly.\nKeep all cables clear of the wheels and floor.\nTurn both wheels and the steel ball by hand.",
+        "Sjekk at den bakre bjelken og begge motorene sitter fast.\nHold alle kabler unna hjulene og gulvet.\nDrei begge hjulene og stålkulen for hånd.",
+        "Проверьте крепление задней балки и обоих моторов.\nОтведите кабели от колёс и пола.\nПрокрутите оба колеса и стальной шарик рукой.",
+        "Prüfe den festen Sitz des hinteren Balkens und beider Motoren.\nHalte alle Kabel von Rädern und Boden fern.\nDrehe beide Räder und die Stahlkugel von Hand."
+      ],
+      "image": "battery/12.webp"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Upright Rover, one core set",
+  "api": [
+    "upright-rover-core"
+  ],
+  "guide": "illustrated",
+  "model": "cad/variants/upright-rover-core/model.ldr",
+  "inspiration": "fll-377"
+}

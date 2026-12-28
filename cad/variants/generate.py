@@ -115,19 +115,24 @@ def select_steps(spec, count, ids=None):
     return sorted(numbers)
 
 
-def render(model, guide, output, numbers, include_cover):
+def render(model, guide, output, numbers, include_cover, planned):
     from PIL import Image
 
+    options = {"quality": 90, "method": 4}
     cover = output / "cover.webp"
     with TemporaryDirectory(dir=output) as scratch:
         temp = Path(scratch)
-        if model == SUGO:
+        if planned:
             import pictures
 
+            if credit := getattr(pictures, "CREDIT", None):
+                exif = Image.Exif()
+                exif[0x8298] = credit
+                options["exif"] = exif
             if include_cover:
                 pictures.cover(temp / "cover.png")
                 with Image.open(temp / "cover.png") as picture:
-                    picture.save(cover, quality=90)
+                    picture.save(cover, **options)
             if numbers:
                 pictures.frames(temp, numbers)
                 for number, result in sorted(pictures.REPORT.items()):
@@ -136,14 +141,14 @@ def render(model, guide, output, numbers, include_cover):
             set_cover(model, guide["variantOf"], cover)
         for number in numbers:
             frame = temp / f"{number}.png"
-            if model != SUGO:
+            if not planned:
                 from steps import picture
 
                 picture(guide["variantOf"], number, frame)
             with Image.open(frame) as rendered:
                 destination = output / f"{number}.webp"
-                if model == SUGO:
-                    rendered.save(destination, quality=90, method=4)
+                if planned:
+                    rendered.save(destination, **options)
                 else:
                     from steps import reader_picture
 
@@ -163,27 +168,36 @@ def main():
     draw.add_argument("--only", metavar="STEPS", help="render step numbers or stable IDs, e.g. 3,7-9 or flag-axle")
     args = parser.parse_args()
     model = args.model
-    sys.path.insert(0, str(HERE / (SUGO if model == SUGO else "sets")))
+    planned = (HERE / model / "plan.json").exists()
+    sys.path.insert(0, str(HERE / (model if planned else "sets")))
     saved_guide = GUIDES / model / "guide" / "model.json"
-    guide = sugo_guide() if model == SUGO else json.loads(saved_guide.read_text(encoding="utf8"))
+    if planned:
+        from steps import GUIDE, PLAN, ROWS
+        guide = sugo_guide() if model == SUGO else GUIDE
+        for step, page in zip(PLAN["steps"], guide["steps"], strict=True):
+            check_counts([page], [ROWS[i] for i in step["refs"]])
+    else:
+        guide = json.loads(saved_guide.read_text(encoding="utf8"))
     count = len(guide["steps"])
     numbers = range(1, count + 1) if args.images else []
     if args.only is not None:
         try:
             ids = {}
-            if model == SUGO:
-                from steps import PLAN
+            if planned:
                 ids = {step["id"]: i for i, step in enumerate(PLAN["steps"], 1)}
             numbers = select_steps(args.only, count, ids)
         except ValueError as exc:
             parser.error(str(exc))
-        if model != SUGO:
+        if not planned:
             args.check = True
-    files = {} if model == SUGO else set_files(guide)
+    files = {} if planned else set_files(guide)
     output = args.output / model
     if not args.check or args.cover or numbers:
         output.mkdir(parents=True, exist_ok=True)
-    if model == SUGO:
+    if planned:
+        if guide.get("leadSteps"):
+            from battery_chapter import append_service
+            guide = append_service(guide, saved_guide.parent.parent, None if args.only else output, check=args.check)
         if args.check:
             if guide != json.loads(saved_guide.read_text(encoding="utf8")):
                 raise ValueError(f"{model}/guide/model.json differs from plan.json")
@@ -197,7 +211,7 @@ def main():
         else:
             (output / name).write_text(text, encoding="utf8")
     if numbers or args.cover:
-        render(model, guide, output, numbers, args.images or args.cover)
+        render(model, guide, output, numbers, args.images or args.cover, planned)
         if args.only:
             print("Rendered only", ", ".join(map(str, numbers)), "in", output)
     print(f"{model}: {len(guide['steps'])} steps, {sum(tray_counts(guide['steps']).values())} parts")
