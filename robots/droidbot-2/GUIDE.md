@@ -21,6 +21,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 - [82 · Front frame](#step-82)
 - [90 · Colour sensors](#step-90)
 - [100 · Marker and wiring](#step-100)
+- [106 · Change the batteries](#step-106)
 
 ## Motor cradle
 
@@ -1005,3 +1006,45 @@ This adaptation changes the build order and reserves input 1 for the left colour
 2. Check each side separately over a dark strip before driving.
 
 ![Step 105](../../studio/guides/lessons/cad-tracked/droidbot-2-final-check-p138.png)
+
+## Change the batteries
+
+### Step 106
+
+1. Switch off the EV3 and leave the rechargeable battery in place for charging.
+2. For six AA cells, press the clips and unplug cables 2 and 4 at the EV3.
+3. Lay both loops behind the robot.
+
+![Step 106](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-loops-p138.png)
+
+### Step 107
+
+1. Hold the EV3 steady (cables hidden in both brace views).
+2. Pull the white left brace straight out with the red tab, black T and grey rail.
+3. Keep the brace in one piece.
+
+![Step 107](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-left-p138.png)
+
+### Step 108
+
+1. Hold cable 3 ahead of the tip of the long grey rail.
+2. Support the EV3 and pull the right brace straight out with the red tab and rail.
+3. The EV3 now rests on just two blue pins at the back.
+
+![Step 108](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-right-p138.png)
+
+### Step 109
+
+1. Hold the grey rear beam down.
+2. Lift the EV3 straight off both blue pins.
+3. Leave the other five cables connected and keep them slack.
+
+![Step 109](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-lift-p138.png)
+
+### Step 110
+
+1. Support the EV3 and unclip the lid underneath.
+2. Replace all six AA batteries, matching + and −.
+3. Snap the lid shut and put everything back in reverse order, including plugs 2 and 4.
+
+![Step 110](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-lid-p138.png)

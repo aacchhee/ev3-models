@@ -21,6 +21,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 - [82 · Frontrahmen](#schritt-82)
 - [90 · Farbsensoren](#schritt-90)
 - [100 · Markierung und Kabel](#schritt-100)
+- [106 · Batterien wechseln](#schritt-106)
 
 ## Motorrahmen
 
@@ -1005,3 +1006,45 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 2. Prüfe vor dem Fahren jede Seite einzeln über einem dunklen Streifen.
 
 ![Schritt 105](../../studio/guides/lessons/cad-tracked/droidbot-2-final-check-p138.png)
+
+## Batterien wechseln
+
+### Schritt 106
+
+1. Schalte den EV3 aus und lass den Akku zum Laden im Roboter.
+2. Bei sechs AA-Batterien drücke die Laschen und ziehe die Stecker 2 und 4 am EV3 heraus.
+3. Lege beide Kabelschlaufen hinter den Roboter.
+
+![Schritt 106](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-loops-p138.png)
+
+### Schritt 107
+
+1. Halte den EV3 fest (Kabel in beiden Ansichten der Stützen ausgeblendet).
+2. Ziehe die weiße linke Stütze mit der roten Lasche, dem schwarzen T und dem grauen Balken gerade nach außen.
+3. Lass die Teile zusammen.
+
+![Schritt 107](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-left-p138.png)
+
+### Schritt 108
+
+1. Halte Kabel 3 vor das Ende des langen grauen Balkens.
+2. Stütze den EV3 und ziehe die rechte Stütze mit der roten Lasche und dem Balken gerade nach außen.
+3. Der EV3 sitzt jetzt nur noch auf zwei blauen Stiften hinten.
+
+![Schritt 108](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-right-p138.png)
+
+### Schritt 109
+
+1. Halte den grauen Balken hinten unten.
+2. Hebe den EV3 gerade von beiden blauen Stiften ab.
+3. Lass die anderen fünf Kabel locker angeschlossen.
+
+![Schritt 109](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-lift-p138.png)
+
+### Schritt 110
+
+1. Halte den EV3 und löse den Deckel an der Unterseite.
+2. Wechsle alle sechs AA-Batterien und beachte die Zeichen + und −.
+3. Drücke den Deckel zu und setze alles in umgekehrter Reihenfolge zurück, auch die Stecker 2 und 4.
+
+![Schritt 110](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-lid-p138.png)

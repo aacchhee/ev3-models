@@ -21,6 +21,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 - [82 · Frontramme](#trinn-82)
 - [90 · Fargesensorer](#trinn-90)
 - [100 · Merke og kabler](#trinn-100)
+- [106 · Bytt batterier](#trinn-106)
 
 ## Motorfeste
 
@@ -1005,3 +1006,45 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 2. Sjekk hver side for seg over en mørk stripe før kjøring.
 
 ![Trinn 105](../../studio/guides/lessons/cad-tracked/droidbot-2-final-check-p138.png)
+
+## Bytt batterier
+
+### Trinn 106
+
+1. Slå av EV3 og la det oppladbare batteriet sitte i under lading.
+2. Med seks AA-batterier trykker du inn klipsene og trekker ut pluggene 2 og 4 på EV3.
+3. Legg begge kabelløkkene bak roboten.
+
+![Trinn 106](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-loops-p138.png)
+
+### Trinn 107
+
+1. Hold EV3 stødig (kablene er skjult på begge bildene av støttene).
+2. Trekk den hvite venstre støtten rett ut sammen med den røde fliken, den svarte T-en og den grå bjelken.
+3. Hold delene sammen.
+
+![Trinn 107](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-left-p138.png)
+
+### Trinn 108
+
+1. Hold kabel 3 foran enden av den lange grå bjelken.
+2. Støtt EV3 og trekk høyre støtte rett ut sammen med den røde fliken og bjelken.
+3. Nå hviler EV3 bare på to blå pinner bak.
+
+![Trinn 108](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-right-p138.png)
+
+### Trinn 109
+
+1. Hold den grå bjelken bak nede.
+2. Løft EV3 rett opp fra begge de blå pinnene.
+3. La de fem andre kablene sitte i uten å stramme dem.
+
+![Trinn 109](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-lift-p138.png)
+
+### Trinn 110
+
+1. Støtt EV3 og løsne lokket på undersiden.
+2. Bytt alle seks AA-batteriene etter merkene + og −.
+3. Klikk lokket på plass og sett alt tilbake i motsatt rekkefølge, også pluggene 2 og 4.
+
+![Trinn 110](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-lid-p138.png)

@@ -73,6 +73,15 @@
           "Markierung und Kabel"
         ],
         "start": "marker"
+      },
+      {
+        "title": [
+          "Change the batteries",
+          "Bytt batterier",
+          "Замена батареек",
+          "Batterien wechseln"
+        ],
+        "start": "battery-loops"
       }
     ],
     "pages": 138,
@@ -189,7 +198,12 @@
     "mount-marker": 135,
     "wire-left": 136,
     "wire-right": 138,
-    "final-check": 138
+    "final-check": 138,
+    "battery-loops": 138,
+    "battery-left": 138,
+    "battery-right": 138,
+    "battery-lift": 138,
+    "battery-lid": 138
   },
   "routes": {
     "tool": {
@@ -7731,6 +7745,354 @@
           906
         ]
       ]
+    },
+    {
+      "id": "battery-loops",
+      "refs": [],
+      "text": [
+        [
+          "Switch off the EV3 and leave the rechargeable battery in place for charging.",
+          "For six AA cells, press the clips and unplug cables 2 and 4 at the EV3.",
+          "Lay both loops behind the robot."
+        ],
+        [
+          "Slå av EV3 og la det oppladbare batteriet sitte i under lading.",
+          "Med seks AA-batterier trykker du inn klipsene og trekker ut pluggene 2 og 4 på EV3.",
+          "Legg begge kabelløkkene bak roboten."
+        ],
+        [
+          "Выключите EV3 и заряжайте аккумулятор прямо в роботе.",
+          "Если стоят шесть батареек AA, нажмите на защёлки и выньте штекеры 2 и 4 из EV3.",
+          "Уложите обе петли кабелей позади робота."
+        ],
+        [
+          "Schalte den EV3 aus und lass den Akku zum Laden im Roboter.",
+          "Bei sechs AA-Batterien drücke die Laschen und ziehe die Stecker 2 und 4 am EV3 heraus.",
+          "Lege beide Kabelschlaufen hinter den Roboter."
+        ]
+      ],
+      "eye": [
+        1,
+        -1.4,
+        0.19
+      ],
+      "draw": [
+        73,
+        72,
+        155,
+        156,
+        157,
+        43,
+        70
+      ],
+      "routes": [
+        "leftColour",
+        "gyro",
+        "rightColour",
+        "sonar"
+      ]
+    },
+    {
+      "id": "battery-left",
+      "refs": [],
+      "text": [
+        [
+          "Hold the EV3 steady (cables hidden in both brace views).",
+          "Pull the white left brace straight out with the red tab, black T and grey rail.",
+          "Keep the brace in one piece."
+        ],
+        [
+          "Hold EV3 stødig (kablene er skjult på begge bildene av støttene).",
+          "Trekk den hvite venstre støtten rett ut sammen med den røde fliken, den svarte T-en og den grå bjelken.",
+          "Hold delene sammen."
+        ],
+        [
+          "Придерживайте EV3 (на обоих рисунках стоек кабели скрыты).",
+          "Снимите белую левую стойку вместе с красной планкой, чёрной Т-деталью и серой балкой, потянув вбок.",
+          "Не разбирайте стойку."
+        ],
+        [
+          "Halte den EV3 fest (Kabel in beiden Ansichten der Stützen ausgeblendet).",
+          "Ziehe die weiße linke Stütze mit der roten Lasche, dem schwarzen T und dem grauen Balken gerade nach außen.",
+          "Lass die Teile zusammen."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.47,
+        0.58
+      ],
+      "arrows": [
+        [
+          [
+            30,
+            -310,
+            11
+          ],
+          [
+            30,
+            -310,
+            236
+          ]
+        ],
+        [
+          [
+            150,
+            -170,
+            11
+          ],
+          [
+            150,
+            -170,
+            236
+          ]
+        ],
+        [
+          [
+            -30,
+            -130,
+            -10
+          ],
+          [
+            -30,
+            -130,
+            216
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "battery-right",
+      "refs": [],
+      "text": [
+        [
+          "Hold cable 3 ahead of the tip of the long grey rail.",
+          "Support the EV3 and pull the right brace straight out with the red tab and rail.",
+          "The EV3 now rests on just two blue pins at the back."
+        ],
+        [
+          "Hold kabel 3 foran enden av den lange grå bjelken.",
+          "Støtt EV3 og trekk høyre støtte rett ut sammen med den røde fliken og bjelken.",
+          "Nå hviler EV3 bare på to blå pinner bak."
+        ],
+        [
+          "Отведите кабель 3 вперёд за конец длинной серой балки.",
+          "Придерживая EV3, потяните правую стойку вбок вместе с красной планкой и балкой.",
+          "Теперь EV3 держится только на двух синих штифтах сзади."
+        ],
+        [
+          "Halte Kabel 3 vor das Ende des langen grauen Balkens.",
+          "Stütze den EV3 und ziehe die rechte Stütze mit der roten Lasche und dem Balken gerade nach außen.",
+          "Der EV3 sitzt jetzt nur noch auf zwei blauen Stiften hinten."
+        ]
+      ],
+      "eye": [
+        -1,
+        -0.47,
+        -0.58
+      ],
+      "away": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        169
+      ],
+      "arrows": [
+        [
+          [
+            30,
+            -310,
+            -211
+          ],
+          [
+            30,
+            -310,
+            -436
+          ]
+        ],
+        [
+          [
+            150,
+            -170,
+            -231
+          ],
+          [
+            150,
+            -170,
+            -456
+          ]
+        ],
+        [
+          [
+            -30,
+            -130,
+            -190
+          ],
+          [
+            -30,
+            -130,
+            -416
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "battery-lift",
+      "refs": [],
+      "text": [
+        [
+          "Hold the grey rear beam down.",
+          "Lift the EV3 straight off both blue pins.",
+          "Leave the other five cables connected and keep them slack."
+        ],
+        [
+          "Hold den grå bjelken bak nede.",
+          "Løft EV3 rett opp fra begge de blå pinnene.",
+          "La de fem andre kablene sitte i uten å stramme dem."
+        ],
+        [
+          "Прижмите серую балку сзади.",
+          "Поднимите EV3 строго вверх с обоих синих штифтов.",
+          "Оставьте остальные пять кабелей подключёнными и не натягивайте их."
+        ],
+        [
+          "Halte den grauen Balken hinten unten.",
+          "Hebe den EV3 gerade von beiden blauen Stiften ab.",
+          "Lass die anderen fünf Kabel locker angeschlossen."
+        ]
+      ],
+      "eye": [
+        -0.55,
+        -0.29,
+        1
+      ],
+      "away": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        169,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "routes": [
+        "tool",
+        "leftDrive",
+        "rightDrive",
+        "leftColour",
+        "rightColour"
+      ],
+      "arrows": [
+        [
+          [
+            -170,
+            -241,
+            -60
+          ],
+          [
+            -170,
+            -357,
+            -60
+          ]
+        ],
+        [
+          [
+            -170,
+            -241,
+            -140
+          ],
+          [
+            -170,
+            -357,
+            -140
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "battery-lid",
+      "refs": [],
+      "text": [
+        [
+          "Support the EV3 and unclip the lid underneath.",
+          "Replace all six AA batteries, matching + and −.",
+          "Snap the lid shut and put everything back in reverse order, including plugs 2 and 4."
+        ],
+        [
+          "Støtt EV3 og løsne lokket på undersiden.",
+          "Bytt alle seks AA-batteriene etter merkene + og −.",
+          "Klikk lokket på plass og sett alt tilbake i motsatt rekkefølge, også pluggene 2 og 4."
+        ],
+        [
+          "Придерживая EV3, отстегните крышку снизу.",
+          "Замените все шесть батареек AA по меткам + и −.",
+          "Защёлкните крышку и соберите всё в обратном порядке, включая штекеры 2 и 4."
+        ],
+        [
+          "Halte den EV3 und löse den Deckel an der Unterseite.",
+          "Wechsle alle sechs AA-Batterien und beachte die Zeichen + und −.",
+          "Drücke den Deckel zu und setze alles in umgekehrter Reihenfolge zurück, auch die Stecker 2 und 4."
+        ]
+      ],
+      "eye": [
+        0.52,
+        0.48,
+        1
+      ],
+      "draw": [
+        73,
+        72,
+        155,
+        156,
+        157
+      ],
+      "routes": [
+        "tool",
+        "leftDrive",
+        "rightDrive",
+        "leftColour",
+        "gyro",
+        "rightColour",
+        "sonar"
+      ],
+      "arrows": [
+        [
+          [
+            17,
+            -217,
+            -60
+          ],
+          [
+            17,
+            -174,
+            -60
+          ]
+        ],
+        [
+          [
+            -93,
+            -217,
+            -60
+          ],
+          [
+            -93,
+            -174,
+            -60
+          ]
+        ]
+      ]
     }
   ],
   "drawings": {
@@ -8879,6 +9241,82 @@
     "end-blocks": {
       "kind": "fit",
       "adaptedOrder": true
+    },
+    "battery-loops": {
+      "kind": "service",
+      "adaptedOrder": true,
+      "unplug": [
+        "gyro",
+        "sonar"
+      ],
+      "gap": 75
+    },
+    "battery-left": {
+      "kind": "service",
+      "adaptedOrder": true,
+      "off": [
+        [
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          169
+        ],
+        [
+          0,
+          0,
+          249
+        ]
+      ]
+    },
+    "battery-right": {
+      "kind": "service",
+      "adaptedOrder": true,
+      "off": [
+        [
+          67,
+          68,
+          69,
+          70,
+          71
+        ],
+        [
+          0,
+          0,
+          -249
+        ]
+      ]
+    },
+    "battery-lift": {
+      "kind": "service",
+      "adaptedOrder": true,
+      "off": [
+        [
+          73,
+          72,
+          155,
+          156,
+          157
+        ],
+        [
+          0,
+          -140,
+          0
+        ]
+      ]
+    },
+    "battery-lid": {
+      "kind": "service",
+      "adaptedOrder": true,
+      "lid": [
+        0,
+        90,
+        0
+      ]
     }
   }
 }

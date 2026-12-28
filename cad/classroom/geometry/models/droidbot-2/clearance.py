@@ -30,6 +30,10 @@ def clearances(rows, routes):
 
     # The battery back is the lower half of the EV3.
     brick = assembly.placed(draw.coloured('95646c01.dat')[0], parts[73][2])
+    pack_gap = (70 - ((brick - centre) @ normal).max()) * .4
+    if pack_gap <= 0:
+        raise ValueError('The rechargeable battery reaches the floor')
+    print(f'EV3 with rechargeable battery {pack_gap:.1f} mm above floor')
     solids, fitted = keyed_leads.scene([*geometry.values(), brick]), {}
     for name, route in routes.items():
         rings, plugs = keyed_leads.check(name, route, parts, solids)

@@ -260,6 +260,42 @@ def render(output, selected):
         out.paste(panel, ((image.width-width)//2, image.height + 18))
         return out
 
+    def service(path, n, frame, info):
+        """Show the parts moving out. Short cable ends keep the working area visible."""
+        step = frame.step
+        removed, delta = info.get('off', ([], [0, 0, 0]))
+        old = pieces([i for i in frame.before if i not in removed and not (i == 73 and 'lid' in info)])
+        new = [(*part, np.array(delta)) for part in pieces(removed)]
+        arrows, tags = list(step.get('arrows', [])), []
+        if 'lid' in info:
+            # The two children of 95646 are the case and the snap-on lid.
+            for name, at in g.lib.refs('95646.dat'):
+                item = (Path(name).stem, 71 if name == '99143.dat' else 15, parts[73][2] @ at)
+                if name == '99143.dat':
+                    new.append((*item, np.array(info['lid'])))
+                else:
+                    old.append(item)
+
+        for key in step.get('routes', []):
+            if 'lid' in info and key in PLATES['battery-loops']['unplug']:
+                continue
+            route = ROUTES[key]
+            _, rings, (_, plug) = keyed_leads.lead(route, parts)
+            # Close the cut and use a different mesh for every view.
+            cable = keyed_leads.solid(draw, f'droidbot-2-{n}-{key}', None,
+                                      leads.cut(rings[-12:]), [plug])
+            item = cable, route['colour'], np.eye(4)
+            if key in info.get('unplug', []):
+                axis, centre = plug[:3, 2], plug[:3, 3]
+                new.append((*item, info['gap'] * axis))
+                arrows.append((centre + 10 * axis, centre + (info['gap'] - 18) * axis))
+                tags.append((route['to'][1], centre, 0, -78, route['colour']))
+            elif removed:
+                new.append((*item, np.array(delta)))
+            else:
+                old.append(item)
+        draw.step(path, n, old, new, step['eye'], arrows=arrows, tags=tags, boxparts=[])
+
     for name in selected:
         if name == 'cover':
             path = output / 'cad-covers' / (MODEL + '.png')
@@ -277,7 +313,9 @@ def render(output, selected):
         path = output / 'cad-tracked' / (plate(name) + '.png')
         path.parent.mkdir(parents=True, exist_ok=True)
         eye = step['eye']
-        if 'spans' in info:
+        if info['kind'] == 'service':
+            service(path, n, frame, info)
+        elif 'spans' in info:
             image = leads.render(path, n, frame, parts, ROUTES, info)
             if 'latch' in info:
                 image = latch_section(image, info)

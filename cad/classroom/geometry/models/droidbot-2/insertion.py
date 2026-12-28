@@ -81,6 +81,26 @@ def check_collars(frames):
     return checked
 
 
+def check_removal(world):
+    """Sweep the service drawings from the complete build, using each actual pull."""
+    remaining = set(ROWS)
+    for frame in FRAMES:
+        step = frame.step
+        drawing = PLAN['drawings'].get(step['id'], {})
+        if 'off' not in drawing:
+            continue
+        group, delta = drawing['off']
+        if not set(group) <= remaining or set(frame.before) != remaining:
+            raise ValueError('Check brace order and visible supports')
+        direction = np.sign(delta)
+        if np.count_nonzero(direction) != 1:
+            raise ValueError('The braces and brick slide straight off their pins')
+        sweep(world, step['id'], group, remaining, direction, max(map(abs, delta)))
+        remaining.difference_update(group)
+    if 73 in remaining:
+        raise ValueError('Lift the EV3 clear of its rear pins before opening the lid')
+
+
 def check():
     print(check_collars(FRAMES), 'moving pin contacts checked', flush=True)
     geometry.init(str(ROOT / 'ldraw/used-parts.zip'))
@@ -115,6 +135,7 @@ def check():
             installed.update(unit)
     if installed != set(ROWS):
         raise ValueError('Incomplete assembly')
+    check_removal(world)
 
 
 if __name__ == '__main__':

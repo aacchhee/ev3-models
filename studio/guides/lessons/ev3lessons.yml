@@ -395,6 +395,28 @@ droidbot-2:
           plate: droidbot-2-final-check-p138
           hint: ""
           text: ["Both lenses face the floor, about 96 mm apart at their centres.\nCheck each side separately over a dark strip before driving.", "Begge linser peker mot gulvet med omtrent 96 mm mellom sentrene.\nSjekk hver side for seg over en mørk stripe før kjøring.", "Обе линзы смотрят вниз, между центрами около 96 мм.\nДо поездки проверьте каждую сторону отдельно над тёмной полосой.", "Beide Linsen zeigen zum Boden, die Mittelpunkte liegen etwa 96 mm auseinander.\nPrüfe vor dem Fahren jede Seite einzeln über einem dunklen Streifen."]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
+      steps:
+        -
+          plate: droidbot-2-battery-loops-p138
+          hint: ""
+          text: ["Switch off the EV3 and leave the rechargeable battery in place for charging.\nFor six AA cells, press the clips and unplug cables 2 and 4 at the EV3.\nLay both loops behind the robot.", "Slå av EV3 og la det oppladbare batteriet sitte i under lading.\nMed seks AA-batterier trykker du inn klipsene og trekker ut pluggene 2 og 4 på EV3.\nLegg begge kabelløkkene bak roboten.", "Выключите EV3 и заряжайте аккумулятор прямо в роботе.\nЕсли стоят шесть батареек AA, нажмите на защёлки и выньте штекеры 2 и 4 из EV3.\nУложите обе петли кабелей позади робота.", "Schalte den EV3 aus und lass den Akku zum Laden im Roboter.\nBei sechs AA-Batterien drücke die Laschen und ziehe die Stecker 2 und 4 am EV3 heraus.\nLege beide Kabelschlaufen hinter den Roboter."]
+        -
+          plate: droidbot-2-battery-left-p138
+          hint: ""
+          text: ["Hold the EV3 steady (cables hidden in both brace views).\nPull the white left brace straight out with the red tab, black T and grey rail.\nKeep the brace in one piece.", "Hold EV3 stødig (kablene er skjult på begge bildene av støttene).\nTrekk den hvite venstre støtten rett ut sammen med den røde fliken, den svarte T-en og den grå bjelken.\nHold delene sammen.", "Придерживайте EV3 (на обоих рисунках стоек кабели скрыты).\nСнимите белую левую стойку вместе с красной планкой, чёрной Т-деталью и серой балкой, потянув вбок.\nНе разбирайте стойку.", "Halte den EV3 fest (Kabel in beiden Ansichten der Stützen ausgeblendet).\nZiehe die weiße linke Stütze mit der roten Lasche, dem schwarzen T und dem grauen Balken gerade nach außen.\nLass die Teile zusammen."]
+        -
+          plate: droidbot-2-battery-right-p138
+          hint: ""
+          text: ["Hold cable 3 ahead of the tip of the long grey rail.\nSupport the EV3 and pull the right brace straight out with the red tab and rail.\nThe EV3 now rests on just two blue pins at the back.", "Hold kabel 3 foran enden av den lange grå bjelken.\nStøtt EV3 og trekk høyre støtte rett ut sammen med den røde fliken og bjelken.\nNå hviler EV3 bare på to blå pinner bak.", "Отведите кабель 3 вперёд за конец длинной серой балки.\nПридерживая EV3, потяните правую стойку вбок вместе с красной планкой и балкой.\nТеперь EV3 держится только на двух синих штифтах сзади.", "Halte Kabel 3 vor das Ende des langen grauen Balkens.\nStütze den EV3 und ziehe die rechte Stütze mit der roten Lasche und dem Balken gerade nach außen.\nDer EV3 sitzt jetzt nur noch auf zwei blauen Stiften hinten."]
+        -
+          plate: droidbot-2-battery-lift-p138
+          hint: ""
+          text: ["Hold the grey rear beam down.\nLift the EV3 straight off both blue pins.\nLeave the other five cables connected and keep them slack.", "Hold den grå bjelken bak nede.\nLøft EV3 rett opp fra begge de blå pinnene.\nLa de fem andre kablene sitte i uten å stramme dem.", "Прижмите серую балку сзади.\nПоднимите EV3 строго вверх с обоих синих штифтов.\nОставьте остальные пять кабелей подключёнными и не натягивайте их.", "Halte den grauen Balken hinten unten.\nHebe den EV3 gerade von beiden blauen Stiften ab.\nLass die anderen fünf Kabel locker angeschlossen."]
+        -
+          plate: droidbot-2-battery-lid-p138
+          hint: ""
+          text: ["Support the EV3 and unclip the lid underneath.\nReplace all six AA batteries, matching + and −.\nSnap the lid shut and put everything back in reverse order, including plugs 2 and 4.", "Støtt EV3 og løsne lokket på undersiden.\nBytt alle seks AA-batteriene etter merkene + og −.\nKlikk lokket på plass og sett alt tilbake i motsatt rekkefølge, også pluggene 2 og 4.", "Придерживая EV3, отстегните крышку снизу.\nЗамените все шесть батареек AA по меткам + и −.\nЗащёлкните крышку и соберите всё в обратном порядке, включая штекеры 2 и 4.", "Halte den EV3 und löse den Deckel an der Unterseite.\nWechsle alle sechs AA-Batterien und beachte die Zeichen + und −.\nDrücke den Deckel zu und setze alles in umgekehrter Reihenfolge zurück, auch die Stecker 2 und 4."]
 
 cor3:
   credit: ["Original design by Michael Buss Andersen · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Originaldesign av Michael Buss Andersen · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Автор оригинала — Майкл Бусс Андерсен · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0"]
