@@ -507,7 +507,11 @@ def sweep(target, ids):
 def main():
     check_frames()
     base = [i for s in PLAN['steps'] if not s.get('optional') for i in s['refs']]
-    require(set(base) == set(PLAN['cover']['refs']), 'Cover differs from the base')
+    cover = set(PLAN['cover']['refs'])
+    require(any(cover == {*base, *(i for s in PLAN['steps'] if s.get('optional') == n for i in s['refs'])}
+                for n, _ in enumerate(TOOLS, 1)), 'The cover needs the base with one whole tool')
+    require({PLAN['routes'][name].get('port') for name in PLAN['cover']['routes']} == set('ABC14'),
+            'The cover needs all five leads in their ports')
     links = joints_and_stock(base, 'base')
     wheels(links)
     # Without the upper long pins the motor and both sensors tip on a single line.

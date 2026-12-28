@@ -1818,25 +1818,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 **EN**
 
 1. Feed only lead 1 up through the opening behind the 5L axle.
-2. Check that all three plugs sit straight.
+2. Check that the plugs of leads B and C sit straight.
 3. Press the short blue ends into the top rear motor holes.
 
 **NB**
 
 1. Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.
-2. Kjenn at alle tre pluggene sitter rett.
+2. Kjenn at pluggene på kabel B og C sitter rett.
 3. Trykk de korte blå endene inn i de øverste hullene bak på motorene.
 
 **RU**
 
 1. Проведите вверх через проём за осью 5L только провод 1.
-2. Проверьте, что все три штекера стоят прямо.
+2. Проверьте, что штекеры проводов B и C стоят прямо.
 3. Вставьте короткие синие концы в верхние задние отверстия моторов.
 
 **DE**
 
 1. Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.
-2. Prüfe, ob alle drei Stecker gerade sitzen.
+2. Prüfe, ob die Stecker von Kabel B und C gerade sitzen.
 3. Drücke die kurzen blauen Enden in die oberen hinteren Motorlöcher.
 
 ### 66 · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=24)

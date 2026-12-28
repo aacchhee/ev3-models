@@ -691,7 +691,7 @@ cor3:
           hint: "corOriginal added"
         - page: 26
           plate: cor3-install-back-frame
-          text: ["Feed only lead 1 up through the opening behind the 5L axle.\nCheck that all three plugs sit straight.\nPress the short blue ends into the top rear motor holes.", "Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.\nKjenn at alle tre pluggene sitter rett.\nTrykk de korte blå endene inn i de øverste hullene bak på motorene.", "Проведите вверх через проём за осью 5L только провод 1.\nПроверьте, что все три штекера стоят прямо.\nВставьте короткие синие концы в верхние задние отверстия моторов.", "Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.\nPrüfe, ob alle drei Stecker gerade sitzen.\nDrücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."]
+          text: ["Feed only lead 1 up through the opening behind the 5L axle.\nCheck that the plugs of leads B and C sit straight.\nPress the short blue ends into the top rear motor holes.", "Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.\nKjenn at pluggene på kabel B og C sitter rett.\nTrykk de korte blå endene inn i de øverste hullene bak på motorene.", "Проведите вверх через проём за осью 5L только провод 1.\nПроверьте, что штекеры проводов B и C стоят прямо.\nВставьте короткие синие концы в верхние задние отверстия моторов.", "Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.\nPrüfe, ob die Stecker von Kabel B und C gerade sitzen.\nDrücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."]
           hint: "corOriginal corDetail corCable"
         - page: 24
           plate: cor3-bar-pins

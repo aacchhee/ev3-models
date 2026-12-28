@@ -126,7 +126,11 @@ def render(plan, parts, frames, numbers, dest, cover):
         scratch = Path(folder) / 'temp.png'
         if cover:
             spec = plan['cover']
-            image = draw.straight([(*items[i], True) for i in spec['refs']], spec['eye'], 1300, 1080)
+            scene = [(*items[i], True) for i in spec['refs']]
+            for name in spec['routes']:
+                part = draw.tube('cover-' + name, lead(plan['routes'], name, items))
+                scene.append((part, plan['routes'][name]['colour'], np.eye(4), True))
+            image = draw.straight(scene, spec['eye'], 1500, 1100)
             credit(image, dest / 'cor3-adapted.png')
         for number in numbers:
             frame = frames[number - 1]

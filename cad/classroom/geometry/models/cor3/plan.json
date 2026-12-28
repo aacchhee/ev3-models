@@ -2,9 +2,9 @@
   "source": "model.ldr",
   "cover": {
     "eye": [
-      0.85,
-      -0.57,
-      1
+      -1,
+      -0.6,
+      0.6
     ],
     "refs": [
       1,
@@ -184,7 +184,34 @@
       166,
       171,
       173,
-      175
+      175,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250
+    ],
+    "routes": [
+      "left",
+      "right",
+      "tool",
+      "colour",
+      "touch"
     ]
   },
   "reader": {
@@ -6259,22 +6286,22 @@
       "text": [
         [
           "Feed only lead 1 up through the opening behind the 5L axle.",
-          "Check that all three plugs sit straight.",
+          "Check that the plugs of leads B and C sit straight.",
           "Press the short blue ends into the top rear motor holes."
         ],
         [
           "Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.",
-          "Kjenn at alle tre pluggene sitter rett.",
+          "Kjenn at pluggene på kabel B og C sitter rett.",
           "Trykk de korte blå endene inn i de øverste hullene bak på motorene."
         ],
         [
           "Проведите вверх через проём за осью 5L только провод 1.",
-          "Проверьте, что все три штекера стоят прямо.",
+          "Проверьте, что штекеры проводов B и C стоят прямо.",
           "Вставьте короткие синие концы в верхние задние отверстия моторов."
         ],
         [
           "Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.",
-          "Prüfe, ob alle drei Stecker gerade sitzen.",
+          "Prüfe, ob die Stecker von Kabel B und C gerade sitzen.",
           "Drücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."
         ]
       ],
@@ -12983,7 +13010,7 @@
         ]
       ],
       "eye": [
-        -0.73,
+        0.5,
         -0.35,
         -1
       ],
@@ -13167,7 +13194,7 @@
         ]
       ],
       "eye": [
-        -0.73,
+        0.5,
         -0.35,
         -1
       ],
