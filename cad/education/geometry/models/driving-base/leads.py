@@ -48,6 +48,17 @@ def seated(name, matrix, port=None):
     return matrix @ socket @ SEAT
 
 
+def held(brick, offset, degrees=0):
+    """The motion that takes the EV3 off its pins into the hand. It can turn end over end."""
+    a = np.radians(degrees)
+    turn = np.eye(4)
+    turn[1:3, 1:3] = [[np.cos(a), -np.sin(a)], [np.sin(a), np.cos(a)]]
+    # The middle of the brick, 35 LDU below the plane of its own origin.
+    centre = brick[:3, 3] + 35*brick[:3, 1]
+    turn[:3, 3] = centre - turn[:3, :3] @ centre + offset
+    return turn
+
+
 def tail(pose):
     return pose[:3, 3] + EXIT * pose[:3, 2]
 
@@ -82,8 +93,12 @@ def geometry(route, parts):
     """Centre line, ribbon section and both plug poses. Parts give (name, matrix) by ID.
 
     `roll` turns the ribbon by some degrees at a waypoint, measured from the untwisted
-    ribbon. Use it where a lead has to leave a plug sideways.
+    ribbon. Use it where a lead has to leave a plug sideways. With `ev3`, the brick is off the
+    base with the lead still in its port, see `held`.
     """
+    if "ev3" in route:
+        name, seat = parts[BRICK]
+        parts = {**parts, BRICK: (name, held(seat, **route["ev3"]) @ seat)}
     points = np.array(route["points"], float)
     loose = route.get("loose")
     first = last = None

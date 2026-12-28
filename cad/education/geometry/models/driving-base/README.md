@@ -24,6 +24,14 @@ List `device` or `port` under `plugs` in `illustrations` to add a close view of 
 
 The side sensors and the gyro mast leave too little room for a plug and a finger once they are in place. The forward colour sensor and the touch sensor get their lead on the table at steps 76 and 83, and the gyro lead goes into input 2 at step 97 before the mast. To change the lead in input 2 or 3 later, pull the gyro mast off first.
 
+## Changing the batteries
+
+The last section, steps 161 to 168, is our own. [batteries.json](batteries.json) takes the finished base apart, one unit in each step, until the lid under the EV3 is free. Its steps are in no count of steps or parts. `off` lists the units that come off with the drawn offset, and `back` the one that returns. `ev3` holds the brick away from the base, and `leads` gives a motor lead that is held aside its own waypoints. Write a step ID in braces for its number in the guide.
+
+Both wheels cover the lower ends of the white braces, and the braces hold the EV3 on its four pins. The two motor leads are long enough to stay plugged in while the EV3 is turned over. `fit.py --meshes` slides every unit out on the drawn line with all other modules in place, and checks the length, bend and clearance of both leads.
+
+The charging plug reaches the rechargeable battery on the finished robot with every module except the gyro. The middle bend of the gyro mast stands 20 mm behind the socket, so pull the mast off its two red pins before charging. The length of the real plug has not been measured.
+
 ## Regeneration
 
 From the repository root, use Python 3.12.14, NumPy 2.3.5, SciPy 1.17.0, Pillow 13.0.0, Open3D CPU 0.19.0 and DejaVu Sans. [LDraw](../../../../../ldraw/README.md) is pinned by [used-parts.sha256](../../../../../ldraw/used-parts.sha256). The renderer reads this archive directly.

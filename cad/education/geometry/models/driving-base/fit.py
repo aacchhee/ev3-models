@@ -440,6 +440,72 @@ def cable_paths(parts, routes, plans, frames, shapes):
     print(f"Fork stays {.4*reach:.0f} mm from the leads")
 
 
+def battery_change(parts, routes, plans, frames):
+    """Take the base apart in the order of the battery section, with every other module still in place.
+
+    Each unit slides out on the drawn line. Only the parts it was pressed onto may touch it.
+    """
+    import numpy as np
+    import leads as flat
+    import vox
+    from connections import placed
+    vox.g.setup(HERE.parents[4] / "ldraw/used-parts.zip")
+    steps = json.loads((HERE / "batteries.json").read_text(encoding="utf8"))["steps"]
+    lib = flat.lib
+    shape = {i: (name[:-4], m) for i, (name, m) in parts.items()}
+    bounds = {i: np.array(vox.aabb(*shape[i])) for i in shape}
+    held = {}
+    for step in steps:
+        pose = step.get("ev3") or next(({"offset": v} for ids, v in step.get("off", []) + step.get("back", [])
+                                        if flat.BRICK in ids), None)
+        for name in ("B", "C"):
+            route = {**routes[name], "points": step.get("leads", {}).get(name, routes[name]["points"])}
+            held[f"{step['id']} {name}"] = {**route, "ev3": pose} if pose else route
+    shapes = leads(parts, held)
+
+    fitted = set(frames[""][-1].assembled)
+    others = [i for name, plan in plans.items() if name not in ("", "gyro", "cuboid")
+              for step in plan["steps"] for i in step["refs"]]
+    moves, closest = 0, []
+    for step in steps:
+        for unit, offset in step.get("off", []):
+            if step.get("show"):
+                continue
+            fitted -= set(unit)
+            offset = np.array(offset, float)
+            count = int(np.ceil(np.linalg.norm(offset)/2))
+            module = unit[0] not in frames[""][-1].assembled
+            for a in unit:
+                way = [np.minimum(bounds[a][0], bounds[a][0]+offset), np.maximum(bounds[a][1], bounds[a][1]+offset)]
+                for b in [*fitted, *others]:
+                    if not vox.near(way, bounds[b], pad=-.01):
+                        continue
+                    seat = vox.count(*shape[a], *shape[b])[0]
+                    for k in range(1, count+1):
+                        shift = offset*k/count
+                        if vox.near(bounds[a]+shift, bounds[b]):
+                            extra = vox.count(shape[a][0], vox.shiftm(shape[a][1], shift), *shape[b])[0] - seat
+                            check((step["id"], a, b, "way out", extra), extra <= 72)
+            body = scene(*[placed(lib.triangles(parts[i][0]), parts[i][1]) for i in unit])
+            for name in ("B", "C"):
+                if flat.BRICK in unit:
+                    continue
+                _, rings, plugs = shapes[f"{step['id']} {name}"]
+                skin = np.concatenate([rings.reshape(-1, 3), *[m.reshape(-1, 3) for m in flat.shells(plugs)]])
+                gap = min(body(skin - offset*k/count) for k in range(count+1))
+                check((step["id"], name, "lead", gap), gap > (2.5 if module else 4))
+                closest.append((gap, step["id"], name))
+            moves += 1
+        # The leads still have room beside everything that stays on the base.
+        still = scene(*[placed(lib.triangles(parts[i][0]), parts[i][1]) for i in fitted if i != flat.BRICK])
+        for name in ("B", "C"):
+            gap = still(shapes[f"{step['id']} {name}"][1][12:-12])
+            check((step["id"], name, "lead on the base", gap), gap > 4)
+            closest.append((gap, step["id"], name))
+    print(f"{moves} units come off in a straight line, closest lead {.4*min(closest)[0]:.1f} mm "
+          f"at {' '.join(min(closest)[1:])}")
+
+
 def meshes():
     """Test cross alignment, the sensor faces and the fork travel on the pinned LDraw meshes."""
     import numpy as np
@@ -522,4 +588,5 @@ if __name__ == "__main__":
     shapes = leads(parts, routes)
     if "--meshes" in sys.argv:
         cable_paths(parts, routes, plans, frames, shapes)
+        battery_change(parts, routes, plans, frames)
         meshes()

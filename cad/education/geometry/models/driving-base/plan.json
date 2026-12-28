@@ -1295,10 +1295,10 @@
       "id": "driving-base-13",
       "refs": [73, 86],
       "text": [
-        ["Leave the EV3 off.", "Remove the AA cover and cells.", "Hook in the rechargeable pack until it clicks."],
-        ["La EV3 være avslått.", "Ta av dekselet og ta ut AA-batteriene.", "Hekt inn batteripakken til den klikker."],
-        ["Выключите EV3.", "Снимите крышку и выньте пальчиковые батарейки.", "Заведите аккумулятор в пазы до щелчка."],
-        ["Lass den EV3 aus.", "Entferne Deckel und AA-Batterien.", "Hake den Akku ein, bis er einrastet."]
+        ["Leave the EV3 off. Take off the battery lid and take out any AA batteries.", "Hook in the rechargeable battery until it clicks.", "Or put in six AA batteries and close the lid."],
+        ["La EV3 være avslått. Ta av batterilokket og ta ut AA-batteriene hvis det er noen.", "Hekt inn det oppladbare batteriet til det klikker.", "Eller sett i seks AA-batterier og lukk lokket."],
+        ["Выключите EV3. Снимите крышку батарейного отсека и выньте батарейки AA, если они есть.", "Заведите аккумулятор в пазы до щелчка.", "Или вставьте шесть батареек AA и закройте крышку."],
+        ["Lass den EV3 aus. Nimm den Batteriedeckel ab und AA-Batterien heraus, falls welche drin sind.", "Hake den Akku ein, bis er einrastet.", "Oder setze sechs AA-Batterien ein und schließe den Deckel."]
       ],
       "eye": [0.73, 0.72, -1],
       "only": [],

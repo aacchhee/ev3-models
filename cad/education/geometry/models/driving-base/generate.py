@@ -4,6 +4,7 @@ from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import json
+import re
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -17,6 +18,31 @@ from lead_tray import add_leads
 import step_plan
 from count_guide import norm, short
 from variants.generate import select_steps
+
+
+def batteries(groups):
+    """Read the last section. It takes the finished base apart and adds no part, so no count includes it."""
+    section = json.loads((HERE / "batteries.json").read_text(encoding="utf8"))
+    _, _, rows, frames = groups[0]
+    ids = [s["id"] for _, plan, _, _ in groups for s in plan["steps"]] + [s["id"] for s in section["steps"]]
+    if len(set(ids)) != len(ids):
+        raise ValueError("Repeated step ID in the battery section")
+    numbers = {name: str(n) for n, name in enumerate(ids, 1)}
+    fitted = list(frames[-1].assembled)
+    for step in section["steps"]:
+        moved = [i for units, _ in step.get("off", []) + step.get("back", []) for i in units]
+        extra = [i for i in moved if i not in rows]
+        if len(set(moved)) != len(moved):
+            raise ValueError(f"Check the parts taken off at {step['id']}")
+        if step.get("off") and not (set(moved) <= set(fitted) or extra == moved or step.get("show")):
+            raise ValueError(f"Part already taken off at {step['id']}")
+        step["before"] = fitted = [i for i in fitted if i not in moved]
+        lines = {len(caption) for caption in step["text"]}
+        if len(step["text"]) != 4 or len(lines) != 1 or max(lines) > 3:
+            raise ValueError(f"Check the captions at {step['id']}")
+        step["text"] = [[re.sub(r"\{([a-z0-9-]+)\}", lambda m: numbers[m[1]], line) for line in caption]
+                        for caption in step["text"]]
+    return section
 
 
 def builds():
@@ -44,6 +70,10 @@ def builds():
         item["page"] = source[0] if isinstance(source, list) else source
         if isinstance(source, list) and len(source) > 1:
             item["extraPages"] = source[1:]
+    section = batteries(builds)
+    guide["extra"].append(section["title"])
+    guide["steps"] += [{"text": ["\n".join(caption) for caption in step["text"]], "parts": "",
+                        "optional": len(guide["extra"])} for step in section["steps"]]
     return builds, guide, rows
 
 
@@ -494,10 +524,7 @@ def render(groups, rows, output, selection, cover):
                         ink.text((x, y), label, fill=draw.DARK, font=draw.F(36), anchor="rm")
                     page = place(page, inset)
                 if spec.get("turned"):
-                    pen = ImageDraw.Draw(page)
-                    x = 36 + pen.textlength(str(n), font=draw.F(84)) + 70
-                    pen.ellipse((x-42, 25, x+42, 109), outline=(120, 200, 165), width=4)
-                    pen.text((x, 66), "\u21bb", font=draw.F(66), fill=draw.DARK, anchor="mm")
+                    turn_mark(draw, page, n)
                 if spec.get("sample"):
                     finished = [(*parts[i], True) for i in frames[-1].assembled]
                     sample = draw.straight(finished, (.55, -1, .73), 470, 315)
@@ -511,6 +538,75 @@ def render(groups, rows, output, selection, cover):
                         ink.text((x, 59), label, font=draw.F(50), fill="white", anchor="mm")
                 save(add_leads(page, n, plan, step), f"{n}.webp")
                 print(n, step["id"], *draw.REPORT.get(n, ()), flush=True)
+
+        def leads_at(step, pose):
+            """The two motor leads stay in their ports. Only one that is held aside gets its colour."""
+            found = []
+            for name in ("B", "C"):
+                route = {**groups[0][1]["routes"][name], "fitted": name not in step.get("handled", [])}
+                if name in step.get("leads", {}):
+                    route["points"] = step["leads"][name]
+                if pose:
+                    route["ev3"] = pose
+                found.append((route, route["colour"]))
+            return found
+        draw.straight = small
+        battery_views(draw, batteries(groups), parts, leads_at, dest, n+1, selection, save)
+
+
+def turn_mark(draw, page, n):
+    """Show beside the number that a loose unit is turned over in this step."""
+    from PIL import ImageDraw
+    pen = ImageDraw.Draw(page)
+    x = 36 + pen.textlength(str(n), font=draw.F(84)) + 70
+    pen.ellipse((x-42, 25, x+42, 109), outline=(120, 200, 165), width=4)
+    pen.text((x, 66), "\u21bb", font=draw.F(66), fill=draw.DARK, anchor="mm")
+
+
+def battery_views(draw, section, parts, leads_at, dest, first, selection, save):
+    """Draw each unit that comes off in full colour, with arrows that lead away from the robot."""
+    import numpy as np
+    import leads
+    import pull
+    import assembly
+    from sight import Sight
+    # The section is for AA cells, so the brick has its lid in place of the pack.
+    pack = 86
+    parts = {**parts, pack: (section["lid"], parts[pack][1], parts[pack][2])}
+    for n, step in enumerate(section["steps"], first):
+        if n not in selection:
+            continue
+        pose = step.get("ev3")
+        motion = leads.held(parts[leads.BRICK][2], **pose) if pose else np.eye(4)
+        at = {i: motion @ m if i in (leads.BRICK, pack) else m for i, (_, _, m) in parts.items()}
+        old = [(*parts[i][:2], at[i]) for i in step["before"] if i not in step.get("show", [])]
+        units = step.get("off", []) + step.get("back", [])
+        for ids, offset in units:
+            if leads.BRICK in ids:
+                pose = {"offset": offset}
+        cables = leads_at(step, pose)
+        pulls = [([(*parts[i][:2], at[i]) for i in ids], offset) for ids, offset in units]
+        if "back" in step:
+            draw.SMALL = 0
+            page = draw.auto(dest, n, old, pulls, step["eye"], whole=True, boxparts=[], cables=cables)
+        else:
+            still = old + [(*parts[i][:2], at[i]) for i in step.get("show", [])]
+            rows = [[p, c, m[:3, 3], m[:3, :3]] for p, c, m in still]
+            moves, new = [], [(*parts[i][:2], at[i], np.zeros(3)) for i in step.get("show", [])]
+            for unit, offset in pulls:
+                moves.append((list(range(len(rows), len(rows)+len(unit))), offset))
+                rows += [[p, c, m[:3, 3], m[:3, :3]] for p, c, m in unit]
+                new += [(*item, np.array(offset, float)) for item in unit]
+            # The arrows start at the hole. `past` carries them through a unit that would cover their heads.
+            arrows = [(b, a + step.get("past", 0)*(a-b)/np.linalg.norm(a-b))
+                      for a, b in np.array(pull.pull(assembly.lib, rows, moves)[1], float)]
+            arrows += step.get("arrows", [])
+            page = draw.step(dest, n, old, new, step["eye"], arrows=arrows, boxparts=[], cables=cables,
+                             tags=step.get("tags", []))
+        if step.get("turned"):
+            turn_mark(draw, page, n)
+        save(page, f"{n}.webp")
+        print(n, step["id"], *draw.REPORT.get(n, ()), flush=True)
 
 
 def bill(groups):
@@ -611,6 +707,14 @@ def pages(groups, guide):
             text.extend([f"### {number} · {links}", ""])
             text.extend(f"{i}. {line}" for i, line in enumerate(step["text"][0], 1))
             text.extend(["", f"![{title} step {number}]({images}/{number}.webp)", ""])
+        if base:
+            section = batteries(groups)
+            text.extend([f"## {section['title'][0]}", "",
+                         "These steps are our own and come after the last module. They use no new parts.", ""])
+            for n, step in enumerate(section["steps"], sum(len(g[3]) for g in groups) + 1):
+                text.extend([f"### {n}", ""])
+                text.extend(f"{i}. {line}" for i, line in enumerate(step["text"][0], 1))
+                text.extend(["", f"![{title} step {n}]({images}/{n}.webp)", ""])
         credits = [f"# {title}", "", "Author: Brick Studio", "",
                    f"Original design and manual by {source} for Education Core Set 45544. "
                    "The original publication and design retain their own terms.", "",
@@ -664,7 +768,7 @@ def main():
     if not args.check and not args.only:
         (args.output / "model.json").write_text(json.dumps(guide, ensure_ascii=False, indent=2)+"\n")
     if args.images or args.only:
-        ids = [s["id"] for _, plan, _, _ in groups for s in plan["steps"]]
+        ids = [s["id"] for _, plan, _, _ in groups for s in plan["steps"]] + [s["id"] for s in batteries(groups)["steps"]]
         selection = select_steps(args.only, len(ids), {v:k+1 for k,v in enumerate(ids)}) if args.only else range(1,len(ids)+1)
         render(groups, rows, args.output, selection, not args.only)
 

@@ -116,6 +116,12 @@
       "Frittstående kloss",
       "Отдельный брусок",
       "Separater Quader"
+    ],
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батареек",
+      "Batterien wechseln"
     ]
   ],
   "steps": [
@@ -621,10 +627,10 @@
     },
     {
       "text": [
-        "Leave the EV3 off.\nRemove the AA cover and cells.\nHook in the rechargeable pack until it clicks.",
-        "La EV3 være avslått.\nTa av dekselet og ta ut AA-batteriene.\nHekt inn batteripakken til den klikker.",
-        "Выключите EV3.\nСнимите крышку и выньте пальчиковые батарейки.\nЗаведите аккумулятор в пазы до щелчка.",
-        "Lass den EV3 aus.\nEntferne Deckel und AA-Batterien.\nHake den Akku ein, bis er einrastet."
+        "Leave the EV3 off. Take off the battery lid and take out any AA batteries.\nHook in the rechargeable battery until it clicks.\nOr put in six AA batteries and close the lid.",
+        "La EV3 være avslått. Ta av batterilokket og ta ut AA-batteriene hvis det er noen.\nHekt inn det oppladbare batteriet til det klikker.\nEller sett i seks AA-batterier og lukk lokket.",
+        "Выключите EV3. Снимите крышку батарейного отсека и выньте батарейки AA, если они есть.\nЗаведите аккумулятор в пазы до щелчка.\nИли вставьте шесть батареек AA и закройте крышку.",
+        "Lass den EV3 aus. Nimm den Batteriedeckel ab und AA-Batterien heraus, falls welche drin sind.\nHake den Akku ein, bis er einrastet.\nOder setze sechs AA-Batterien ein und schließe den Deckel."
       ],
       "parts": "99141c01-15:1 95656-71:1",
       "page": 36
@@ -1822,6 +1828,86 @@
       "parts": "",
       "optional": 7,
       "page": 7
+    },
+    {
+      "text": [
+        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3. If the gyro is fitted, pull its mast off first. Do this before charging too.\nOther modules stay on. Unplug all cables except B and C.",
+        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3. Er gyroen montert, trekker du av masten først. Gjør det også før du lader.\nAndre moduler blir sittende. Trekk ut alle kabler unntatt B og C.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3. Если стоит гироскоп, сначала снимите его стойку. Делайте это и перед зарядкой.\nДругие модули остаются на месте. Отсоедините все кабели, кроме B и C.",
+        "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus. Ist der Gyrosensor montiert, ziehe zuerst seinen Mast ab. Das gilt auch vor dem Laden.\nAndere Module bleiben dran. Ziehe alle Kabel außer B und C ab."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Pull the right wheel off its axle. The white tooth comes with it.\nThe axle stays in the motor.",
+        "Trekk høyre hjul av akselen. Den hvite tannen følger med.\nAkselen blir sittende i motoren.",
+        "Снимите правое колесо с оси вместе с белым зубцом.\nОсь остаётся в моторе.",
+        "Ziehe das rechte Rad von der Achse. Der weiße Zahn kommt mit.\nDie Achse bleibt im Motor."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Lift cable C a little.\nPull the white brace straight out.\nA pin may stay in the EV3. That does not matter.",
+        "Løft kabel C litt.\nTrekk det hvite staget rett ut.\nEn pinne kan bli sittende i EV3. Det gjør ikke noe.",
+        "Немного приподнимите кабель C.\nСнимите белую распорку, потянув её прямо наружу.\nЕсли штифт останется в EV3, это не страшно.",
+        "Hebe Kabel C etwas an.\nZiehe die weiße Strebe gerade nach außen ab.\nEin Stift kann im EV3 stecken bleiben. Das macht nichts."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Pull the left wheel off its axle. The white tooth comes with it.\nThe axle stays in the motor.",
+        "Trekk venstre hjul av akselen. Den hvite tannen følger med.\nAkselen blir sittende i motoren.",
+        "Снимите левое колесо с оси вместе с белым зубцом.\nОсь остаётся в моторе.",
+        "Ziehe das linke Rad von der Achse. Der weiße Zahn kommt mit.\nDie Achse bleibt im Motor."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Lift cable B a little.\nPull the white brace straight out.",
+        "Løft kabel B litt.\nTrekk det hvite staget rett ut.",
+        "Немного приподнимите кабель B.\nСнимите белую распорку, потянув её прямо наружу.",
+        "Hebe Kabel B etwas an.\nZiehe die weiße Strebe gerade nach außen ab."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Hold the base down.\nLift the EV3 straight up off the four pins.\nCables B and C stay plugged in.",
+        "Hold understellet nede.\nLøft EV3 rett opp fra de fire pinnene.\nKabel B og C blir sittende.",
+        "Придерживайте шасси.\nПоднимите EV3 прямо вверх с четырёх штифтов.\nКабели B и C не отсоединяйте.",
+        "Halte das Fahrgestell fest.\nHebe den EV3 gerade nach oben von den vier Stiften ab.\nKabel B und C bleiben stecken."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Turn the EV3 over. Now the battery lid is free.\nOpen it and put in six new AA batteries, or the rechargeable battery.\nClose it.",
+        "Snu EV3. Nå er batterilokket fritt.\nÅpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.\nLukk igjen.",
+        "Переверните EV3. Теперь крышка батарейного отсека свободна.\nОткройте её и вставьте шесть новых батареек AA или аккумулятор.\nЗакройте отсек.",
+        "Drehe den EV3 um. Jetzt ist der Batteriedeckel frei.\nÖffne ihn und setze sechs neue AA-Batterien oder den Akku ein.\nSchließe das Fach."
+      ],
+      "parts": "",
+      "optional": 8
+    },
+    {
+      "text": [
+        "Put everything back in reverse order, from step 166 to step 161.\nStart with the EV3. Ports A–D face the forks.\nCompare the cables with steps 63 and 64 and with the last step of each module.",
+        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 166 til trinn 161.\nBegynn med EV3. Portene A–D vender mot gaflene.\nSammenlign kablene med trinn 63 og 64 og med siste trinn for hver modul.",
+        "Соберите всё в обратном порядке, от шага 166 до шага 161.\nНачните с EV3. Порты A–D направлены к вилкам.\nСверьте кабели с шагами 63 и 64 и с последним шагом каждого модуля.",
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 166 bis Schritt 161.\nBeginne mit dem EV3. A–D zeigen zu den Gabeln.\nVergleiche die Kabel mit den Schritten 63 und 64 und mit dem letzten Schritt jedes Moduls."
+      ],
+      "parts": "",
+      "optional": 8
     }
   ]
 }
