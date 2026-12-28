@@ -402,7 +402,7 @@ def lesson(plan, data):
     """The chapters of the online reader. It adds the redraw credit and the licence itself."""
     bylines = [text.partition('EV3Lessons.com')[0] + 'EV3Lessons.com' for text in data['credit']]
     lines = ['droidbot-jr:', '  credit: ' + packed(bylines), '  license: ' + data['license'],
-             '  pages: 63', '  cover: ' + data['cover'], '  chapters:']
+             '  pages: 63', '  cover: ' + data['cover'], '  actionLines: true', '  chapters:']
     for i, (step, spec) in enumerate(zip(data['steps'], plan['steps'], strict=True), 1):
         if str(i) in plan['chapters']:
             lines.extend(['    - title: ' + packed(plan['chapters'][str(i)]), '      steps:'])
@@ -461,9 +461,13 @@ def manual(plan, data):
 
 
 def bundle(where, plan, data, parts):
-    """Write the model with step marks and its reader for the shared checks."""
+    """Write the parts library and the stepped model with its reader for the shared checks.
+
+    The checks look for plan.json and joint-exceptions.json beside a model in a folder called models.
+    """
     from shutil import copyfile
-    where.mkdir(exist_ok=True, parents=True)
+    model = where / 'models' / HERE.name
+    model.mkdir(exist_ok=True, parents=True)
     lines = (HERE / 'model.ldr').read_text(encoding='utf8').splitlines()[:4]
     steps = []
     for spec, step in zip(plan['steps'], data['steps'], strict=True):
@@ -472,11 +476,13 @@ def bundle(where, plan, data, parts):
         for key in spec['refs']:
             lines.extend([f'0 !BRICKSTUDIO ID {key}', parts[key]])
         picture = plate(spec) + '.png'
-        copyfile(ART / picture, where / picture)
+        copyfile(ART / picture, model / picture)
         steps.append({**step, 'pictures': [picture]})
     copyfile(ROOT / 'ldraw/used-parts.zip', where / 'library.zip')
-    (where / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
-    (where / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
+    for name in ('plan.json', 'joint-exceptions.json'):
+        copyfile(HERE / name, model / name)
+    (model / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
+    (model / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
 
 
 def main():

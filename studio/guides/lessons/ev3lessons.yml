@@ -941,6 +941,7 @@ droidbot-jr:
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 63
   cover: droidbot-jr-cover
+  actionLines: true
   chapters:
     - title: ["Motor frame, upside down", "Motorramme, opp ned", "Моторная рама, вверх дном", "Motorrahmen, kopfüber"]
       steps:

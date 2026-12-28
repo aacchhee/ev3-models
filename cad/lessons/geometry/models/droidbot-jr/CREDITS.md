@@ -59,7 +59,7 @@ python "$model/generate.py" --only frame,70-75 --output build/droidbot-jr-previe
 python "$model/generate.py" --images
 python "$model/generate.py" --check --bundle build/droidbot-jr
 python "$model/check_fit.py"
-python tools/routine-check/routine.py build/droidbot-jr/model.ldr --library build/droidbot-jr/library.zip --sets 31313
+python tools/routine-check/routine.py build/droidbot-jr/models/droidbot-jr/model.ldr --library build/droidbot-jr/library.zip --sets 31313
 python -m studio.guides.catalogue
 python tools/inventory.py --check
 python -m unittest tests.test_droidbot_jr tests.test_ev3lessons
