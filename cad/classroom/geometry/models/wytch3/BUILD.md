@@ -2010,21 +2010,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Push the free pin into the 7L beam on the handle, in the second hole from its front end.
 2. The bent top of the back points to the front.
+3. The back still turns on this pin. The legs lock it in steps 88 and 96.
 
 **NB**
 
 1. Skyv den frie pinnen inn i 7L-bjelken på skaftet, i det andre hullet fra den fremre enden.
 2. Den bøyde toppen av ryggen peker fremover.
+3. Ryggen kan fortsatt vippe på pinnen. Beina låser den i trinn 88 og 96.
 
 **RU**
 
 1. Вставьте свободный штифт в балку 7L на черенке, во второе отверстие от её переднего конца.
 2. Изогнутый верх спины смотрит вперёд.
+3. Спина пока качается на этом штифте. Ноги закрепят её на шагах 88 и 96.
 
 **DE**
 
 1. Stecke den freien Stift in den 7L-Balken am Stiel, in das zweite Loch von dessen vorderem Ende.
 2. Das gebogene obere Ende des Rückens zeigt nach vorn.
+3. Der Rücken kippt noch um diesen Stift. Die Beine halten ihn in Schritt 88 und 96 fest.
 
 ### 80 · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=24)
 
@@ -2036,21 +2040,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Put black pins in the same two places on the other side.
 2. Press the second 3 × 7 bent beam onto both.
+3. The back still turns on these pins until the legs lock it in steps 88 and 96.
 
 **NB**
 
 1. Sett svarte pinner på de samme to stedene på den andre siden.
 2. Trykk den andre 3 × 7 bøyde bjelken inn på begge.
+3. Ryggen kan fortsatt vippe på pinnene til beina låser den i trinn 88 og 96.
 
 **RU**
 
 1. Вставьте чёрные штифты в те же два места с другой стороны.
 2. Наденьте на них вторую изогнутую балку 3 × 7.
+3. Спина ещё качается на этих штифтах, пока ноги не закрепят её на шагах 88 и 96.
 
 **DE**
 
 1. Stecke auf der anderen Seite schwarze Stifte an dieselben zwei Stellen.
 2. Drücke den zweiten 3 × 7 Winkelbalken auf beide.
+3. Der Rücken kippt noch um diese Stifte, bis ihn die Beine in Schritt 88 und 96 festhalten.
 
 ## Legs · Bein · Ноги · Beine
 
@@ -4136,19 +4144,23 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+1. Now the battery lid is free. Press the two tabs beside the loudspeaker and take it off.
+2. Put in six new AA batteries and put the lid back on, or put in the rechargeable battery.
 
 **NB**
 
-1. Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+1. Nå er batterilokket fritt. Klem på de to tappene ved høyttaleren, og ta det av.
+2. Sett i seks nye AA-batterier og sett lokket på igjen, eller sett i det oppladbare batteriet.
 
 **RU**
 
-1. Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+1. Теперь крышка батарейного отсека свободна. Нажмите на два язычка у динамика и снимите её.
+2. Вставьте шесть новых батареек AA и верните крышку на место или вставьте аккумулятор.
 
 **DE**
 
-1. Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+1. Jetzt ist der Batteriedeckel frei. Drücke auf die zwei Laschen am Lautsprecher und nimm ihn ab.
+2. Setze sechs neue AA-Batterien ein und den Deckel wieder auf, oder setze den Akku ein.
 
 ### 165
 
@@ -4158,22 +4170,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Put everything back in reverse order, from step 163 to step 158.
 2. Start with the EV3, ports A to D at the front. Then lower the broom and the witch.
-3. Compare the cables with step 55.
+3. Compare the cables with steps 158 and 159.
 
 **NB**
 
 1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 163 til trinn 158.
 2. Begynn med EV3-en, med port A til D foran. Senk så ned kosten med heksa.
-3. Sammenlign kablene med trinn 55.
+3. Sammenlign kablene med trinn 158 og 159.
 
 **RU**
 
 1. Соберите всё в обратном порядке, от шага 163 до шага 158.
 2. Сначала поставьте EV3 портами A–D вперёд. Затем опустите метлу с ведьмой.
-3. Сверьте кабели с шагом 55.
+3. Сверьте кабели с шагами 158 и 159.
 
 **DE**
 
 1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 163 bis Schritt 158.
 2. Beginne mit dem EV3, Anschlüsse A bis D nach vorn. Senke dann den Besen mit der Hexe ab.
-3. Vergleiche die Kabel mit Schritt 55.
+3. Vergleiche die Kabel mit den Schritten 158 und 159.
