@@ -85,7 +85,6 @@ droidbot-2:
 droidbot-jr:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
-    - ["Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries", "Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier", "Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA", "EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien"]
     - ["6 small stickers for the cables", "6 små klistrelapper til kablene", "6 маленьких наклеек для кабелей", "6 kleine Aufkleber für die Kabel"]
 east3r-bunny: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 endeavour:
@@ -267,14 +266,12 @@ triple-torque:
 wytch3:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
-    - ["Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries", "Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier", "Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA", "EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien"]
     - ["The infrared beacon with 2 AAA batteries, to steer the witch", "Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa", "ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой", "Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern"]
   alternatives:
     - ["The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye. Slide it on until it touches the red block. It then holds on 4 mm of the axle, like a half bush. We have not built this.", "Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye. Skyv den inn til den berører den røde blokken. Da sitter den på 4 mm av akselen, som en halvbøssing. Vi har ikke bygd dette.", "В модели 12 жёлтых полувтулок (32123), а в наборе 11. Для одного глаза возьмите красную втулку. Наденьте её до упора в красный блок. Она держится на 4 мм оси, как и полувтулка. Мы это ещё не собирали.", "Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge eine rote Buchse. Schiebe sie bis an den roten Block. Sie sitzt dann auf 4 mm der Achse, wie eine Halbbuchse. Wir haben das nicht gebaut."]
 puppy:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
-    - ["The rechargeable battery of the set, or 6 AA batteries", "Det oppladbare batteriet i settet, eller 6 AA-batterier", "Аккумулятор из набора или 6 батареек AA", "Der Akku aus dem Set oder 6 AA-Batterien"]
   fit:
     - ["Charge the battery before step 133.", "Lad batteriet før trinn 133.", "Зарядите аккумулятор до шага 133.", "Lade den Akku vor Schritt 133."]
     - ["Keep the motors off until step 150. Coloured lines show black cables.", "La motorene være slått av til trinn 150. Fargede linjer viser svarte kabler.", "Не включайте моторы до шага 150. Цветные линии обозначают чёрные кабели.", "Lass die Motoren bis Schritt 150 aus. Farbige Linien zeigen die schwarzen Kabel."]
