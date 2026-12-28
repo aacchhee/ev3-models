@@ -137,6 +137,10 @@ def render(output, selected):
 
     parts = {key: placement(line) for key, line in ROWS.items()}
 
+    def cable(key):
+        mesh = keyed_leads.solid(draw, 'cable-' + key, *keyed_leads.lead(ROUTES[key], parts))
+        return mesh, ROUTES[key]['colour'], np.eye(4)
+
     def pieces(keys):
         return [parts[i] for i in keys]
 
@@ -261,7 +265,8 @@ def render(output, selected):
             path = output / 'cad-covers' / (MODEL + '.png')
             path.parent.mkdir(parents=True, exist_ok=True)
             cover = PLAN['cover']
-            draw.step(path, None, [], [(*part, np.zeros(3)) for part in pieces(cover['refs'])],
+            shown = pieces(cover['refs']) + [cable(key) for key in ROUTES]
+            draw.step(path, None, [], [(*part, np.zeros(3)) for part in shown],
                       cover['eye'], boxparts=[], W=1050, H=900)
             credit(path)
             print(name, flush=True)
@@ -473,9 +478,11 @@ def render(output, selected):
             old, new = pieces(ids), []
             if info["kind"] == "assembled":
                 old, new = [], [(*part, np.zeros(3)) for part in old]
-            for key in step.get('routes', []):
-                cable = keyed_leads.solid(draw, 'cable-' + key, *keyed_leads.lead(ROUTES[key], parts))
-                new.append((cable, ROUTES[key]['colour'], np.eye(4), np.zeros(3)))
+            # Cables that are already plugged into the EV3 are faded like the earlier parts.
+            wired = [key for f in FRAMES[:n-1] if PLAN['drawings'].get(f.step['id'], {}).get('kind') == 'wiring'
+                     for key in f.step['routes'] if ROUTES[key]['to'][0] in f.assembled]
+            old += [cable(key) for key in wired if key not in step.get('routes', [])]
+            new += [(*cable(key), np.zeros(3)) for key in step.get('routes', [])]
             draw.step(path, n, old, new, eye, boxparts=[], tags=step.get('tags', []))
         credit(path)
 

@@ -2406,8 +2406,8 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Plug a 35 cm lead into each outer motor.
-2. Plug a 25 cm lead into the middle motor.
+1. Plug a 35 cm cable into each outer motor.
+2. Plug a 25 cm cable into the middle motor.
 3. Steps 87 and 88 show the motor plugs without the cables.
 
 **NB**
@@ -2464,7 +2464,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Loop extra cable up behind the EV3.
 2. Keep the loops clear of the wheels and skids.
-3. Only the motor leads are shown. Leave plug 4 loose above the sensor.
+3. Only the motor cables are shown. Leave plug 4 loose above the sensor.
 
 **NB**
 
@@ -2548,25 +2548,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Loop the slack above the sensors and behind the ultrasonic eyes.
 2. Keep both forks and lenses clear.
-3. Only the sensor leads are shown. Leave the motor loops in place.
+3. Leave the motor loops in place.
 
 **NB**
 
 1. Legg løkkene over sensorene og bak ultralydøynene.
 2. Hold begge gaflene og linsene fri.
-3. Bare sensorkablene vises. La motorkablene ligge i løkker som før.
+3. La motorkablene ligge i løkker som før.
 
 **RU**
 
 1. Сверните лишнюю длину в петли над датчиками позади глазков дальномера.
 2. Оставьте обе вилки и линзы свободными.
-3. Показаны только кабели датчиков. Оставьте петли кабелей моторов на месте.
+3. Оставьте петли кабелей моторов на месте.
 
 **DE**
 
 1. Lege die Schlaufen über die Sensoren und hinter die Ultraschallaugen.
 2. Halte beide Gabeln und Linsen frei.
-3. Du siehst nur die Sensorkabel. Lass die Schlaufen der Motorkabel an ihrem Platz.
+3. Lass die Schlaufen der Motorkabel an ihrem Platz.
 
 ### 93 / 93
 

@@ -1407,7 +1407,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. Lower the brick with ports A–D forward and the cables between the legs.
-2. Fit the front legs outside the motor brackets without pinching the leads.
+2. Fit the front legs outside the motor brackets without pinching the cables.
 3. Hold the brick for steps 50–53 (cable runs hidden in steps 50–59).
 
 **NB**

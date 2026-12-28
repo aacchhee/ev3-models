@@ -97,8 +97,7 @@ def resolve(plan, parts):
             for tag, point in step.get("tags", {}).items():
                 require(tag and len(point) == 3 and all(map(isfinite, point)), "invalid plug tag")
             fixed = step.get("fixedRoutes", [])
-            require(not fixed or (step.get("off") and set(fixed) <= set(step.get("routes", []))),
-                    "stationary cables must be shown in the removal step")
+            require(set(fixed) <= set(step.get("routes", [])), "faded cables must be among the routes of the step")
             for route in step.get("routes", []):
                 points = plan["routes"][route]
                 points = points["points"] if isinstance(points, dict) else points

@@ -2422,7 +2422,7 @@
    "text": [
     [
      "Lower the brick with ports A–D forward and the cables between the legs.",
-     "Fit the front legs outside the motor brackets without pinching the leads.",
+     "Fit the front legs outside the motor brackets without pinching the cables.",
      "Hold the brick for steps 50–53 (cable runs hidden in steps 50–59)."
     ],
     [
@@ -3066,7 +3066,17 @@
      -204,
      -21
     ]
-   }
+   },
+   "routes": [
+    "A",
+    "B",
+    "C"
+   ],
+   "fixedRoutes": [
+    "A",
+    "B",
+    "C"
+   ]
   },
   {
    "id": "test",
@@ -3103,7 +3113,24 @@
     "B",
     "C",
     "2"
-   ]
+   ],
+   "tags": {
+    "A": [
+     77,
+     -250,
+     17
+    ],
+    "B": [
+     77,
+     -250,
+     -11
+    ],
+    "C": [
+     77,
+     -250,
+     -38
+    ]
+   }
   },
   {
    "id": "release-ev3",
@@ -3337,7 +3364,29 @@
      "Schließe A, B und C wie in Schritt 58 wieder an.",
      "Prüfe bei eingebautem Gyro das Kabel anhand von Schritt 59."
     ]
-   ]
+   ],
+   "tags": {
+    "A": [
+     77,
+     -250,
+     17
+    ],
+    "B": [
+     77,
+     -250,
+     -11
+    ],
+    "C": [
+     77,
+     -250,
+     -38
+    ],
+    "2": [
+     -217,
+     -250,
+     -21
+    ]
+   }
   }
  ],
  "additionalSources": [

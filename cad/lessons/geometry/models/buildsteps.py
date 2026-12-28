@@ -714,13 +714,13 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
                 extra.setdefault(n, []).append((way, [str(folder/file.replace(".png", f"-{way}.png")), along, shown, 0, True, [], False, [], None, 400]))
         if step.get("routes"):
             from lesson import routed
-            # During removal, fade cables that remain on the stationary assembly.
+            # Fade cables that stay as they are in this step.
             fixed = step.get("fixedRoutes", [])
             rows = routed(rows[:before], fixed) + rows[before:]
             before += len(fixed)
             rows = routed(rows, [route for route in step["routes"] if route not in fixed])
             if not new and step.get("away"):
-                before = len(rows) - len(step["routes"])
+                before = len(rows) - len(step["routes"]) + len(fixed)
         tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags")])
     out = render(tasks, source)
     if extra: render([task for step in extra.values() for _, task in step], source)
