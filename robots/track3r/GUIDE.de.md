@@ -1,0 +1,934 @@
+# TRACK3R · Nur Ketten
+
+[English](GUIDE.md) · [Norsk bokmål](GUIDE.nb.md) · [Русский](GUIDE.ru.md) · [Deutsch](GUIDE.de.md)
+
+[Nur Ketten](GUIDE.de.md) · [Ballschleuder](GUIDE-ball.de.md) · [Greifer](GUIDE-claw.de.md) · [Hammer](GUIDE-hammer.de.md) · [Kreisel](GUIDE-spinner.de.md)
+
+Der Kettenroboter ohne Werkzeug vorne.
+
+## 0 · Überblick
+
+![TRACK3R · Nur Ketten](../../studio/guides/lessons/cad-tracked/track3r-base-cover.png)
+
+Originalentwurf von LEGO. Von Brick Studio nach dem TRACK3R-Modell von Philippe Hurbain (CC BY 2.0) und der LEGO-Anleitung neu gezeichnet, mit Teilen von LDraw.org (CC BY 2.0 und 4.0).
+
+[LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw.org](../../ldraw/AUTHORS.md)
+
+**[31313 · Teile](PARTS.md)**
+
+[Philippe Hurbain · TRACK3R](https://library.ldraw.org/omr/sets/1018) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CREDITS.md](../../cad/lessons/geometry/models/track3r/CREDITS.md)
+
+Home-Set 31313
+
+Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien.
+
+- [1 · Fahrgestell](#schritt-1)
+- [17 · Linke Kette](#schritt-17)
+- [37 · Rechte Kette](#schritt-37)
+- [57 · Antriebskabel](#schritt-57)
+- [60 · Seitenverkleidung](#schritt-60)
+- [70 · Infrarotsensor hinten](#schritt-70)
+- [79 · Nur Ketten](#schritt-79)
+- [80 · Batterien wechseln](#schritt-80)
+
+## Fahrgestell
+
+### Schritt 1
+
+<img src="trays/track3r-step-01.png" alt="1× 64179" width="106">
+
+*Von vorn gesehen.*
+
+1. Lege einen kleinen Rahmen flach hin.
+
+![Schritt 1](../../studio/guides/lessons/cad-tracked/track3r-step-01.png)
+
+### Schritt 2
+
+<img src="trays/track3r-step-02.png" alt="1× 48989" width="106">
+
+*Von vorn gesehen.*
+
+1. Drücke den Verbinder in die Kante vor dir.
+2. Lass das mittlere Loch frei.
+
+![Schritt 2](../../studio/guides/lessons/cad-tracked/track3r-step-02.png)
+
+### Schritt 3
+
+<img src="trays/track3r-step-03.png" alt="1× 64179" width="106">
+
+*Von hinten gesehen.*
+
+1. Drücke den zweiten Rahmen von der anderen Seite auf.
+
+![Schritt 3](../../studio/guides/lessons/cad-tracked/track3r-step-03.png)
+
+### Schritt 4
+
+<img src="trays/track3r-step-04.png" alt="4× 2780" width="106">
+
+*Von vorn gesehen.*
+
+1. Stecke die Stifte von vorn ein.
+2. Lass an jedem Rahmen das äußerste Seitenloch frei.
+
+![Schritt 4](../../studio/guides/lessons/cad-tracked/track3r-step-04.png)
+
+### Schritt 5
+
+<img src="trays/track3r-step-05.png" alt="1× 64178" width="106">
+
+*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Drücke den langen Rahmen von vorn auf alle vier Stifte.
+
+![Schritt 5](../../studio/guides/lessons/cad-tracked/track3r-step-05.png)
+
+### Schritt 6
+
+<img src="trays/track3r-step-06.png" alt="4× 2780" width="106">
+
+*Von hinten gesehen.*
+
+1. Stecke die Stifte von hinten ein.
+2. Lass an jedem Rahmen das äußerste Seitenloch frei.
+
+![Schritt 6](../../studio/guides/lessons/cad-tracked/track3r-step-06.png)
+
+### Schritt 7
+
+<img src="trays/track3r-step-07.png" alt="1× 64178" width="106">
+
+*Von vorn gesehen. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Drücke den langen Rahmen von hinten auf alle vier Stifte.
+
+![Schritt 7](../../studio/guides/lessons/cad-tracked/track3r-step-07.png)
+
+### Schritt 8
+
+<img src="trays/track3r-step-08.png" alt="2× 48989" width="106">
+
+*Von der linken Seite des Roboters gesehen.*
+
+1. Setze die Verbinder in die Öffnungen.
+2. Schiebe beide nach außen.
+
+![Schritt 8](../../studio/guides/lessons/cad-tracked/track3r-step-08.png)
+
+### Schritt 9
+
+<img src="trays/track3r-step-09.png" alt="2× 48989" width="106">
+
+*Von der rechten Seite des Roboters gesehen.*
+
+1. Setze die Verbinder in die Öffnungen.
+2. Schiebe beide nach außen.
+
+![Schritt 9](../../studio/guides/lessons/cad-tracked/track3r-step-09.png)
+
+### Schritt 10
+
+<img src="trays/track3r-step-10.png" alt="1× 95658" width="106">
+
+*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts.*
+
+1. Senke die Motorfüße über den rechten Rahmenrand.
+2. Die rote Nabe zeigt nach vorn.
+3. Halte den losen Motor, bis beide Stifte in Schritt 11 greifen.
+
+![Schritt 10](../../studio/guides/lessons/cad-tracked/track3r-step-10.png)
+
+### Schritt 11
+
+<img src="trays/track3r-step-11.png" alt="2× 32054" width="106">
+
+*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Drücke die roten Stifte von innen nach außen.
+
+![Schritt 11](../../studio/guides/lessons/cad-tracked/track3r-step-11.png)
+
+### Schritt 12
+
+<img src="trays/track3r-step-12.png" alt="4× 6558" width="106">
+
+*Von vorn gesehen.*
+
+1. Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.
+2. Nimm die äußeren Löcher.
+3. Lass zwei Noppen nach oben ragen.
+
+![Schritt 12](../../studio/guides/lessons/cad-tracked/track3r-step-12.png)
+
+### Schritt 13
+
+<img src="trays/track3r-step-13.png" alt="1× 95658" width="106">
+
+*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts.*
+
+1. Senke die Motorfüße über den linken Rahmenrand.
+2. Beide roten Naben gehören ans gleiche Ende.
+3. Halte den losen Motor, bis beide Stifte in Schritt 14 greifen.
+
+![Schritt 13](../../studio/guides/lessons/cad-tracked/track3r-step-13.png)
+
+### Schritt 14
+
+<img src="trays/track3r-step-14.png" alt="2× 32054" width="106">
+
+*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Drücke die roten Stifte von innen nach außen.
+
+![Schritt 14](../../studio/guides/lessons/cad-tracked/track3r-step-14.png)
+
+### Schritt 15
+
+<img src="trays/track3r-step-15.png" alt="2× 32316 (5)" width="106">
+
+*Von vorn gesehen.*
+
+1. Setze die Balken von oben mit den Endlöchern auf die Stifte.
+2. Lass jeweils eine Noppe herausragen.
+
+![Schritt 15](../../studio/guides/lessons/cad-tracked/track3r-step-15.png)
+
+### Schritt 16
+
+<img src="trays/track3r-step-16.png" alt="1× 95646" width="106">
+
+*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von unten gesehen.*
+
+1. Setze den Akku oder sechs AA-Batterien mit Deckel ein.
+2. Drehe die Anschlüsse A–D zu den Motorbuchsen.
+3. Drücke den Stein auf alle vier Stifte.
+
+![Schritt 16](../../studio/guides/lessons/cad-tracked/track3r-step-16.png)
+
+## Linke Kette
+
+### Schritt 17
+
+<img src="trays/track3r-step-17.png" alt="1× 41239 (13), 2× 2780, 1× 6558" width="318">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke alle drei Stifte von deiner Seite ein.
+2. Stecke je einen schwarzen Stift ins zweite Loch von jedem Ende.
+3. Blauer Stift mit kurzem Ende zuerst in Loch 4 von links.
+
+![Schritt 17](../../studio/guides/lessons/cad-tracked/track3r-step-17.png)
+
+### Schritt 18
+
+<img src="trays/track3r-step-18.png" alt="2× 32523" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Stecke die kurzen Balken von deiner Seite mit einem Loch Überstand auf.
+2. Halte alle Balken flach in einer Linie.
+3. Die Achsen in Schritt 19 und 32 verhindern das Verdrehen.
+
+![Schritt 18](../../studio/guides/lessons/cad-tracked/track3r-step-18.png)
+
+### Schritt 19
+
+<img src="trays/track3r-step-19.png" alt="1× 55013 (8)" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Wähle das Ende weiter weg vom blauen Stift.
+2. Schiebe die Achse vom langen Balken aus bis zum Anschlag ein.
+3. Halte den Achskopf bis zur Halbbuchse in Schritt 21 fest.
+
+![Schritt 19](../../studio/guides/lessons/cad-tracked/track3r-step-19.png)
+
+### Schritt 20
+
+<img src="trays/track3r-step-20.png" alt="1× 56145" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+
+![Schritt 20](../../studio/guides/lessons/cad-tracked/track3r-step-20.png)
+
+### Schritt 21
+
+<img src="trays/track3r-step-21.png" alt="1× 32123b" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Drücke die gelbe Halbbuchse von der Speichenseite aus fest.
+
+![Schritt 21](../../studio/guides/lessons/cad-tracked/track3r-step-21.png)
+
+### Schritt 22
+
+<img src="trays/track3r-step-22.png" alt="1× 55013 (8)" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Nimm das Loch neben dem blauen Stift zum Rad hin.
+2. Schiebe die Achse von der Seite des ersten Anschlags ein.
+3. Halte die lose Achse für alle drei Verbinder in Schritt 23–26 fest.
+
+![Schritt 22](../../studio/guides/lessons/cad-tracked/track3r-step-22.png)
+
+### Schritt 23
+
+<img src="trays/track3r-step-23.png" alt="1× 60483" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe den Verbinder von der Seite mit dem blauen Stift auf.
+2. Das Kreuzloch gehört auf die Achse.
+
+![Schritt 23](../../studio/guides/lessons/cad-tracked/track3r-step-23.png)
+
+### Schritt 24
+
+<img src="trays/track3r-step-24.png" alt="1× 60483" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe den Verbinder von der Seite mit dem blauen Stift auf.
+2. Das Kreuzloch gehört auf die Achse.
+
+![Schritt 24](../../studio/guides/lessons/cad-tracked/track3r-step-24.png)
+
+### Schritt 25
+
+<img src="trays/track3r-step-25.png" alt="1× 60483, 1× 2780" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke den schwarzen Stift von deiner Seite ins runde Loch.
+
+![Schritt 25](../../studio/guides/lessons/cad-tracked/track3r-step-25.png)
+
+### Schritt 26
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Schiebe den dritten Verbinder vom Achsende her auf, Stift zu dir.
+
+![Schritt 26](../../studio/guides/lessons/cad-tracked/track3r-step-26.png)
+
+### Schritt 27
+
+<img src="trays/track3r-step-27.png" alt="1× 32073 (5), 1× 3713" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Schiebe die rote Buchse vom nahen Ende bis zur Mitte.
+
+![Schritt 27](../../studio/guides/lessons/cad-tracked/track3r-step-27.png)
+
+### Schritt 28
+
+<img src="trays/track3r-step-28.png" alt="2× 32498" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Drücke von beiden Seiten ein Zahnrad an die Buchse.
+
+![Schritt 28](../../studio/guides/lessons/cad-tracked/track3r-step-28.png)
+
+### Schritt 29
+
+*Baue diese Baugruppe separat.*
+
+1. Lege den Balken flach mit dem Rad nach oben.
+2. Setze die Zahnräder von oben mit zwei Löchern Abstand ein.
+3. Die Zahnräder bleiben bis zum Balken in Schritt 33 lose.
+
+![Schritt 29](../../studio/guides/lessons/cad-tracked/track3r-step-29.png)
+
+### Schritt 30
+
+<img src="trays/track3r-step-30.png" alt="1× 32073 (5), 1× 32123b" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Schiebe die Halbbuchse auf das nähere Achsende.
+2. Lass die Achse eine Noppe über die Halbbuchse hinausragen.
+
+![Schritt 30](../../studio/guides/lessons/cad-tracked/track3r-step-30.png)
+
+### Schritt 31
+
+<img src="trays/track3r-step-31.png" alt="1× 56145" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Schiebe die Felge vom längeren Ende auf, Speichen zur Buchse.
+
+![Schritt 31](../../studio/guides/lessons/cad-tracked/track3r-step-31.png)
+
+### Schritt 32
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+2. Halte beide losen Achsenden bis zum Balken in Schritt 33 fest.
+
+![Schritt 32](../../studio/guides/lessons/cad-tracked/track3r-step-32.png)
+
+### Schritt 33
+
+<img src="trays/track3r-step-33.png" alt="1× 41239 (13)" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Richte die vier Achsen und den Stift aus.
+2. Drücke den Balken gleichmäßig von oben auf.
+
+![Schritt 33](../../studio/guides/lessons/cad-tracked/track3r-step-33.png)
+
+### Schritt 34
+
+<img src="trays/track3r-step-34.png" alt="1× 2780" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke den Stift von außen in den neuen Balken.
+2. Nimm das Loch neben der langen Achse in Richtung Zahnräder.
+
+![Schritt 34](../../studio/guides/lessons/cad-tracked/track3r-step-34.png)
+
+### Schritt 35
+
+<img src="trays/track3r-step-35.png" alt="1× 53992" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Lege die Kette von oben um die Felge mit der langen Achse.
+2. Lass die Zähne einrasten.
+3. Spanne die Kette über die andere Felge.
+
+![Schritt 35](../../studio/guides/lessons/cad-tracked/track3r-step-35.png)
+
+### Schritt 36
+
+*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts. Grüner Rahmen: derselbe Schritt von unten gesehen.*
+
+1. Führe die Endachse von links in die rote Nabe.
+2. Führe Mittelachse und Stift in den Motorfuß.
+3. Prüfe von Hand, ob die Kette frei läuft.
+
+![Schritt 36](../../studio/guides/lessons/cad-tracked/track3r-step-36.png)
+
+## Rechte Kette
+
+### Schritt 37
+
+<img src="trays/track3r-step-37.png" alt="1× 41239 (13), 2× 2780, 1× 6558" width="318">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke alle drei Stifte von deiner Seite ein.
+2. Stecke je einen schwarzen Stift ins zweite Loch von jedem Ende.
+3. Blauer Stift mit kurzem Ende zuerst in Loch 4 von rechts.
+
+![Schritt 37](../../studio/guides/lessons/cad-tracked/track3r-step-37.png)
+
+### Schritt 38
+
+<img src="trays/track3r-step-38.png" alt="2× 32523" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Stecke die kurzen Balken von deiner Seite mit einem Loch Überstand auf.
+2. Halte alle Balken flach in einer Linie.
+3. Die Achsen in Schritt 39 und 52 verhindern das Verdrehen.
+
+![Schritt 38](../../studio/guides/lessons/cad-tracked/track3r-step-38.png)
+
+### Schritt 39
+
+<img src="trays/track3r-step-39.png" alt="1× 55013 (8)" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Wähle das Ende weiter weg vom blauen Stift.
+2. Schiebe die Achse vom langen Balken aus bis zum Anschlag ein.
+3. Halte den Achskopf bis zur Halbbuchse in Schritt 41 fest.
+
+![Schritt 39](../../studio/guides/lessons/cad-tracked/track3r-step-39.png)
+
+### Schritt 40
+
+<img src="trays/track3r-step-40.png" alt="1× 56145" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe die Felge vom kurzen Balken her mit den Speichen zu dir auf.
+
+![Schritt 40](../../studio/guides/lessons/cad-tracked/track3r-step-40.png)
+
+### Schritt 41
+
+<img src="trays/track3r-step-41.png" alt="1× 32123b" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Drücke die gelbe Halbbuchse von der Speichenseite aus fest.
+
+![Schritt 41](../../studio/guides/lessons/cad-tracked/track3r-step-41.png)
+
+### Schritt 42
+
+<img src="trays/track3r-step-42.png" alt="1× 55013 (8)" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Nimm das Loch neben dem blauen Stift zum Rad hin.
+2. Schiebe die Achse von der Seite des ersten Anschlags ein.
+3. Halte die lose Achse für alle drei Verbinder in Schritt 43–46 fest.
+
+![Schritt 42](../../studio/guides/lessons/cad-tracked/track3r-step-42.png)
+
+### Schritt 43
+
+<img src="trays/track3r-step-43.png" alt="1× 60483" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe den Verbinder von der Seite mit dem blauen Stift auf.
+2. Das Kreuzloch gehört auf die Achse.
+
+![Schritt 43](../../studio/guides/lessons/cad-tracked/track3r-step-43.png)
+
+### Schritt 44
+
+<img src="trays/track3r-step-44.png" alt="1× 60483" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe den Verbinder von der Seite mit dem blauen Stift auf.
+2. Das Kreuzloch gehört auf die Achse.
+
+![Schritt 44](../../studio/guides/lessons/cad-tracked/track3r-step-44.png)
+
+### Schritt 45
+
+<img src="trays/track3r-step-45.png" alt="1× 60483, 1× 2780" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke den schwarzen Stift von deiner Seite ins runde Loch.
+
+![Schritt 45](../../studio/guides/lessons/cad-tracked/track3r-step-45.png)
+
+### Schritt 46
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Schiebe den dritten Verbinder vom Achsende her auf, Stift zu dir.
+
+![Schritt 46](../../studio/guides/lessons/cad-tracked/track3r-step-46.png)
+
+### Schritt 47
+
+<img src="trays/track3r-step-47.png" alt="1× 32073 (5), 1× 3713" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Schiebe die rote Buchse vom nahen Ende bis zur Mitte.
+
+![Schritt 47](../../studio/guides/lessons/cad-tracked/track3r-step-47.png)
+
+### Schritt 48
+
+<img src="trays/track3r-step-48.png" alt="2× 32498" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Drücke von beiden Seiten ein Zahnrad an die Buchse.
+
+![Schritt 48](../../studio/guides/lessons/cad-tracked/track3r-step-48.png)
+
+### Schritt 49
+
+*Baue diese Baugruppe separat.*
+
+1. Lege den Balken flach mit dem Rad nach oben.
+2. Setze die Zahnräder von oben mit zwei Löchern Abstand ein.
+3. Die Zahnräder bleiben bis zum Balken in Schritt 53 lose.
+
+![Schritt 49](../../studio/guides/lessons/cad-tracked/track3r-step-49.png)
+
+### Schritt 50
+
+<img src="trays/track3r-step-50.png" alt="1× 32073 (5), 1× 32123b" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Schiebe die Halbbuchse auf das nähere Achsende.
+2. Lass die Achse eine Noppe über die Halbbuchse hinausragen.
+
+![Schritt 50](../../studio/guides/lessons/cad-tracked/track3r-step-50.png)
+
+### Schritt 51
+
+<img src="trays/track3r-step-51.png" alt="1× 56145" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Schiebe die Felge vom längeren Ende auf, Speichen zur Buchse.
+
+![Schritt 51](../../studio/guides/lessons/cad-tracked/track3r-step-51.png)
+
+### Schritt 52
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+2. Halte beide losen Achsenden bis zum Balken in Schritt 53 fest.
+
+![Schritt 52](../../studio/guides/lessons/cad-tracked/track3r-step-52.png)
+
+### Schritt 53
+
+<img src="trays/track3r-step-53.png" alt="1× 41239 (13)" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Richte die vier Achsen und den Stift aus.
+2. Drücke den Balken gleichmäßig von oben auf.
+
+![Schritt 53](../../studio/guides/lessons/cad-tracked/track3r-step-53.png)
+
+### Schritt 54
+
+<img src="trays/track3r-step-54.png" alt="1× 2780" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke den Stift von außen in den neuen Balken.
+2. Nimm das Loch neben der langen Achse in Richtung Zahnräder.
+
+![Schritt 54](../../studio/guides/lessons/cad-tracked/track3r-step-54.png)
+
+### Schritt 55
+
+<img src="trays/track3r-step-55.png" alt="1× 53992" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Lege die Kette von oben um die Felge mit der langen Achse.
+2. Lass die Zähne einrasten.
+3. Spanne die Kette über die andere Felge.
+
+![Schritt 55](../../studio/guides/lessons/cad-tracked/track3r-step-55.png)
+
+### Schritt 56
+
+*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts. Grüner Rahmen: derselbe Schritt von unten gesehen.*
+
+1. Führe die Endachse von rechts in die rote Nabe.
+2. Führe Mittelachse und Stift in den Motorfuß.
+3. Prüfe von Hand, ob die Kette frei läuft.
+
+![Schritt 56](../../studio/guides/lessons/cad-tracked/track3r-step-56.png)
+
+## Antriebskabel
+
+### Schritt 57
+
+<img src="trays/track3r-step-57.png" alt="1× 25 cm" width="106">
+
+*Von hinten gesehen.*
+
+1. Die Farben zeigen den Verlauf der schwarzen Kabel.
+2. Verbinde C von hinten mit dem rechten Motor (25 cm).
+3. Beide Rastnasen zeigen nach oben.
+
+![Schritt 57](../../studio/guides/lessons/cad-tracked/track3r-step-57.png)
+
+### Schritt 58
+
+<img src="trays/track3r-step-58.png" alt="1× 25 cm" width="106">
+
+*Von hinten gesehen.*
+
+1. Verbinde B von hinten mit dem linken Motor (25 cm).
+2. Beide Rastnasen zeigen nach oben.
+3. Halte die Schlaufe von Kette und Boden fern.
+
+![Schritt 58](../../studio/guides/lessons/cad-tracked/track3r-step-58.png)
+
+### Schritt 59
+
+*Von hinten gesehen.*
+
+1. Kreuze die Kabel hinter dem Stein.
+2. Schiebe die Schlaufen zwischen den Ketten hoch.
+3. Halte die Kabel vom Boden und von beiden Rädern fern.
+
+![Schritt 59](../../studio/guides/lessons/cad-tracked/track3r-step-59.png)
+
+## Seitenverkleidung
+
+### Schritt 60
+
+<img src="trays/track3r-step-60.png" alt="1× 64681, 2× 2780" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Richte die Spitze von Verkleidung 5 nach rechts.
+2. Stecke beide Stifte von deiner Seite ein.
+3. Lass ein Loch zwischen den Stiften frei.
+
+![Schritt 60](../../studio/guides/lessons/cad-tracked/track3r-step-60.png)
+
+### Schritt 61
+
+<img src="trays/track3r-step-61.png" alt="2× 2780, 1× 43093" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke die schwarzen Stifte unten in die Ecken des breiten Endes.
+2. Stecke den blauen Stift darüber mit dem runden Ende voran ein.
+
+![Schritt 61](../../studio/guides/lessons/cad-tracked/track3r-step-61.png)
+
+### Schritt 62
+
+<img src="trays/track3r-step-62.png" alt="1× 32526" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Drücke den Winkelbalken mit kurzem Ende nach unten auf die Seitenstifte.
+
+![Schritt 62](../../studio/guides/lessons/cad-tracked/track3r-step-62.png)
+
+### Schritt 63
+
+<img src="trays/track3r-step-63.png" alt="1× 41669" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Schiebe den Zahn vom breiten Ende auf den blauen Stift.
+2. Die Spitze zeigt vom Winkelbalken weg.
+
+![Schritt 63](../../studio/guides/lessons/cad-tracked/track3r-step-63.png)
+
+### Schritt 64
+
+*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Drehe den weißen Zahn etwas nach oben, bis er den Motor nicht mehr berührt.
+2. Drücke beide Stifte von hinten über der Motorbuchse ein.
+3. Führe das Kabel unter der Verkleidung.
+
+![Schritt 64](../../studio/guides/lessons/cad-tracked/track3r-step-64.png)
+
+### Schritt 65
+
+<img src="trays/track3r-step-65.png" alt="1× 64393, 2× 2780" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Richte die Spitze von Verkleidung 6 nach links.
+2. Stecke beide Stifte von deiner Seite ein.
+3. Lass ein Loch zwischen den Stiften frei.
+
+![Schritt 65](../../studio/guides/lessons/cad-tracked/track3r-step-65.png)
+
+### Schritt 66
+
+<img src="trays/track3r-step-66.png" alt="2× 2780, 1× 43093" width="212">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke die schwarzen Stifte unten in die Ecken des breiten Endes.
+2. Stecke den blauen Stift darüber mit dem runden Ende voran ein.
+
+![Schritt 66](../../studio/guides/lessons/cad-tracked/track3r-step-66.png)
+
+### Schritt 67
+
+<img src="trays/track3r-step-67.png" alt="1× 32526" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Drücke den Winkelbalken mit kurzem Ende nach unten auf die Seitenstifte.
+
+![Schritt 67](../../studio/guides/lessons/cad-tracked/track3r-step-67.png)
+
+### Schritt 68
+
+<img src="trays/track3r-step-68.png" alt="1× 41669" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+
+1. Schiebe den Zahn vom breiten Ende auf den blauen Stift.
+2. Die Spitze zeigt vom Winkelbalken weg.
+
+![Schritt 68](../../studio/guides/lessons/cad-tracked/track3r-step-68.png)
+
+### Schritt 69
+
+*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Drehe den weißen Zahn etwas nach oben, bis er den Motor nicht mehr berührt.
+2. Drücke beide Stifte von hinten über der Motorbuchse ein.
+3. Führe das Kabel unter der Verkleidung.
+
+![Schritt 69](../../studio/guides/lessons/cad-tracked/track3r-step-69.png)
+
+## Infrarotsensor hinten
+
+### Schritt 70
+
+<img src="trays/track3r-step-70.png" alt="1× 32140, 1× 4519 (3), 2× 6558" width="318">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke die Achse von deiner Seite ins hohe Ende.
+2. Stecke die Stifte von derselben Seite mit kurzem Ende voran ein.
+
+![Schritt 70](../../studio/guides/lessons/cad-tracked/track3r-step-70.png)
+
+### Schritt 71
+
+<img src="trays/track3r-step-71.png" alt="1× 60483, 1× 95654" width="212">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe den Sensor von den langen Stiftenden auf.
+2. Setze den kurzen Balken mit dem Kreuzloch nach unten auf.
+3. Der kurze Balken ist bis zur Achse in Schritt 73 drehbar.
+
+![Schritt 71](../../studio/guides/lessons/cad-tracked/track3r-step-71.png)
+
+### Schritt 72
+
+<img src="trays/track3r-step-72.png" alt="1× 32140" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Drücke den zweiten Winkelbalken auf die freien Enden.
+
+![Schritt 72](../../studio/guides/lessons/cad-tracked/track3r-step-72.png)
+
+### Schritt 73
+
+<img src="trays/track3r-step-73.png" alt="1× 32073 (5)" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Schiebe die Achse von deiner Seite durch die unteren Löcher.
+2. Zentriere sie im Halter.
+
+![Schritt 73](../../studio/guides/lessons/cad-tracked/track3r-step-73.png)
+
+### Schritt 74
+
+<img src="trays/track3r-step-74.png" alt="2× 42003" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Schiebe die roten Verbinder mit den Löchern nach unten auf die Achsenden.
+
+![Schritt 74](../../studio/guides/lessons/cad-tracked/track3r-step-74.png)
+
+### Schritt 75
+
+<img src="trays/track3r-step-75.png" alt="2× 32054" width="106">
+
+*Baue diese Baugruppe separat.*
+
+1. Stecke die roten Stifte von der Linsenseite in die untersten Löcher.
+2. Die dünnen Enden sollen auf der anderen Seite eine Noppe herausragen.
+
+![Schritt 75](../../studio/guides/lessons/cad-tracked/track3r-step-75.png)
+
+### Schritt 76
+
+<img src="trays/track3r-step-76.png" alt="1× 25 cm" width="106">
+
+*Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.
+2. Das freie Ende kommt in Schritt 78 an Anschluss 4.
+
+![Schritt 76](../../studio/guides/lessons/cad-tracked/track3r-step-76.png)
+
+### Schritt 77
+
+*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von unten gesehen.*
+
+1. Richte die schwarze Linse nach hinten.
+2. Hebe das lose Kabel über die Antriebskabel.
+3. Drücke beide Stifte von hinten in den Rahmen.
+
+![Schritt 77](../../studio/guides/lessons/cad-tracked/track3r-step-77.png)
+
+### Schritt 78
+
+*Von vorn gesehen. Die linke Seite des Roboters ist im Bild rechts. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Führe das Kabel am linken Rand des Steins entlang.
+2. Stecke es von vorn in Anschluss 4, Rastnase oben.
+3. Lass die Ladebuchse unter den Anschlüssen 1–4 frei.
+
+![Schritt 78](../../studio/guides/lessons/cad-tracked/track3r-step-78.png)
+
+## Nur Ketten
+
+### Schritt 79
+
+*Von hinten gesehen.*
+
+1. Prüfe B (links), C (rechts) und 4 (Infrarot).
+2. Auch beim Kippen nach hinten müssen beide Schlaufen frei bleiben.
+3. Prüfe beide Ketten am angehobenen Roboter von Hand.
+
+![Schritt 79](../../studio/guides/lessons/cad-tracked/track3r-step-79.png)
+
+## Batterien wechseln
+
+### Schritt 80
+
+*Von hinten gesehen.*
+
+1. Schalte den EV3 zum AA-Wechsel aus.
+2. Lass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.
+3. Lockere die Schlaufen, auch an A und 3, falls belegt.
+
+![Schritt 80](../../studio/guides/lessons/cad-tracked/track3r-step-260.png)
+
+### Schritt 81
+
+*Von vorn gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+
+1. Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.
+2. Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.
+3. Halte an, sobald ein Kabel spannt.
+
+![Schritt 81](../../studio/guides/lessons/cad-tracked/track3r-step-261.png)
+
+### Schritt 82
+
+*Von vorn gesehen.*
+
+1. Löse beide Deckellaschen, während jemand den EV3 hält.
+2. Wechsle alle sechs AA-Batterien nach den Zeichen + und −.
+3. Drücke den Deckel von unten wieder fest.
+
+![Schritt 82](../../studio/guides/lessons/cad-tracked/track3r-step-262.png)
+
+### Schritt 83
+
+*Von vorn gesehen. Grüner Rahmen: derselbe Schritt von unten gesehen.*
+
+1. Mache Schritt 81 und 80 rückgängig, Kabel weg vom Akku.
+2. Drücke den EV3 von oben auf alle vier Stifte.
+3. Vergleiche die Kabel mit Schritt 79.
+
+![Schritt 83](../../studio/guides/lessons/cad-tracked/track3r-step-263.png)

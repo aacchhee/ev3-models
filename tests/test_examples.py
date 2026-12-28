@@ -67,7 +67,7 @@ class Examples(unittest.TestCase):
             events = replay(name, keys=range(1, 9)).events
             self.assertEqual([(e[3], e[4]) for e in events if e[0] == "sync"],
                              [(v, sign * turn) for v, turn in expected])
-        for name, active in (("ball", [25]), ("spinner", [15, 15]), ("claw", [-20, 20])):
+        for name, active in (("ball", [25]), ("spinner", [15, 15]), ("claw", [20, -20])):
             events = replay(name, keys=(9, 9, 0, 10, 11)).events
             self.assertEqual([e[3] for e in events if e[0] in ("step", "time")], active)
             self.assertFalse(any(e[0] == "sync" for e in events))

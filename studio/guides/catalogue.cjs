@@ -65,7 +65,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
     return name;
   }
   const {asDrawn}=yaml.parse(get('labels.yml'));
-  for (const file of ['kits','partners','ev3lessons']) {
+  for (const file of ['kits','partners','ev3lessons','track3r']) {
     const lessons=yaml.parse(get('lessons/'+file+'.yml'));
     for (const [id,lesson] of Object.entries(lessons)) {
       const [family,module]=id.split('/');

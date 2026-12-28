@@ -1,6 +1,7 @@
 """Bounded robot adaptations. One command finishes before the next sensor poll."""
 
-from models import BallArm, Claw, Ev3rstorm, Explor3r, Gripp3r, Hammer, R3ptar, Spik3r, Spinner, Track3r
+from examples.community import rover_lesson
+from models import Ev3rstorm, Explor3r, Gripp3r, R3ptar, Spik3r
 from robot import brick_lesson, command
 from robotsquare import Dinor3x, Ev3d4
 
@@ -11,7 +12,7 @@ def tracks(robot):
     ticks = 0
     while ticks < 10:
         ticks += 1
-        key = robot.remote(4)
+        key = robot.remote()
         robot.log(key)
         if previous == 9 and key != 9:
             robot.release()
@@ -31,11 +32,11 @@ def tracks(robot):
     robot.led("off")
 
 
-tracker = brick_lesson(tracks, robot=Track3r, max_iterations=10)
-claw = brick_lesson(tracks, robot=Claw, max_iterations=10)
-spinner = brick_lesson(tracks, robot=Spinner, max_iterations=10)
-hammer = brick_lesson(tracks, robot=Hammer, max_iterations=10)
-ball = brick_lesson(tracks, robot=BallArm, max_iterations=10)
+tracker = rover_lesson("track3r", tracks, max_iterations=10)
+claw = rover_lesson("track3r-claw", tracks, max_iterations=10)
+spinner = rover_lesson("track3r-spinner", tracks, max_iterations=10)
+hammer = rover_lesson("track3r-hammer", tracks, max_iterations=10)
+ball = rover_lesson("track3r-ball", tracks, max_iterations=10)
 droid = brick_lesson(tracks, robot=Ev3d4, max_iterations=10)
 
 

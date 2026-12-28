@@ -75,6 +75,26 @@ flipper-sumo:
   - ["Each large motor drives two wheels side by side.","Hver store motor driver to hjul ved siden av hverandre.","Каждый большой мотор вращает два колеса, стоящих рядом.","Jeder große Motor treibt zwei Räder nebeneinander an."]
   - ["The colour sensor looks down and finds the edge of the ring.","Fargesensoren ser ned og finner kanten av ringen.","Датчик цвета смотрит вниз и находит край ринга.","Der Farbsensor schaut nach unten und findet den Rand des Rings."]
   - ["The infrared sensor at the front takes orders from the remote control.","Den infrarøde sensoren foran tar imot signaler fra fjernkontrollen.","ИК-датчик спереди принимает команды с пульта.","Der Infrarotsensor vorn empfängt die Fernbedienung."]
+track3r:
+  - ["Each large motor drives one rubber track.","Hver store motor driver ett gummibelte.","Каждый большой мотор вращает одну резиновую гусеницу.","Jeder große Motor treibt eine Gummikette an."]
+  - ["It turns on the spot when the tracks run in opposite directions.","Den snur på stedet når beltene går hver sin vei.","Он разворачивается на месте, когда гусеницы крутятся в разные стороны.","Er dreht auf der Stelle, wenn die Ketten in verschiedene Richtungen laufen."]
+  - ["The infrared sensor at the back takes orders from the remote control.","Den infrarøde sensoren bak tar imot signaler fra fjernkontrollen.","ИК-датчик сзади принимает команды с пульта.","Der Infrarotsensor hinten empfängt die Fernbedienung."]
+track3r-ball:
+  - ["The magazine on top holds three red balls.","Magasinet på toppen har plass til tre røde kuler.","Магазин сверху вмещает три красных шарика.","Das Magazin oben fasst drei rote Kugeln."]
+  - ["The barrel rocks on two pins while the plunger slides inside it.","Løpet vipper på to tapper mens stempelet glir inni det.","Ствол качается на двух штифтах, пока внутри движется толкатель.","Der Lauf wippt auf zwei Stiften, während der Stößel darin gleitet."]
+  - ["A gear with 12 teeth turns one with 36. That makes the crank slower but stronger.","Et tannhjul med 12 tenner dreier et med 36. Da går sveiven langsommere, men kraftigere.","Шестерня с 12 зубьями вращает шестерню с 36 зубьями. Так кривошип крутится медленнее, но сильнее.","Ein Zahnrad mit 12 Zähnen dreht eines mit 36. So läuft die Kurbel langsamer, aber kräftiger."]
+track3r-claw:
+  - ["One medium motor moves both jaws at the same time.","Én mellomstor motor beveger begge gripearmene samtidig.","Один средний мотор двигает обе половины клешни сразу.","Ein mittlerer Motor bewegt beide Greifarme gleichzeitig."]
+  - ["Two black links join the jaws to the wheels on the motor.","To svarte ledd kobler gripearmene til hjulene på motoren.","Две чёрные тяги соединяют клешню с колёсами на моторе.","Zwei schwarze Balken verbinden die Greifarme mit den Rädern am Motor."]
+  - ["The motor turns only 10° to bring the jaws closer together.","Motoren dreier bare 10° for å føre gripearmene nærmere hverandre.","Мотор поворачивается всего на 10°, и половины клешни сближаются.","Der Motor dreht sich nur um 10° und bringt die Greifarme näher zusammen."]
+track3r-hammer:
+  - ["The hammer rests above the motor and swings almost half a turn to the front.","Hammeren hviler over motoren og svinger nesten en halv omdreining fram.","Молот лежит над мотором и опускается вперёд почти на пол-оборота.","Der Hammer ruht über dem Motor und schwingt fast eine halbe Drehung nach vorn."]
+  - ["The head of the hammer is a tyre.","Hodet på hammeren er et dekk.","Бойком молота служит шина.","Der Kopf des Hammers ist ein Reifen."]
+  - ["Two knob wheels carry the motor’s turn around a corner.","To knotthjul fører kraften fra motoren rundt et hjørne.","Два кулачковых колеса передают вращение мотора под прямым углом.","Zwei Knopfräder leiten die Drehung des Motors um die Ecke."]
+track3r-spinner:
+  - ["The spinner sits straight on the medium motor, without gears.","Propellen sitter rett på den mellomstore motoren, uten tannhjul.","Вертушка надета прямо на средний мотор, без шестерён.","Der Rotor sitzt direkt auf dem mittleren Motor, ohne Zahnräder."]
+  - ["The blades sweep low over a flat floor and push things aside.","Bladene går lavt over et flatt gulv og skyver ting til siden.","Лопасти проходят низко над ровным полом и сдвигают предметы в сторону.","Die Blätter streichen dicht über den ebenen Boden und schieben Gegenstände weg."]
+  - ["For Mission 5 you add a colour sensor that looks down at the floor.","Til oppdrag 5 setter du på en fargesensor som ser ned på gulvet.","Для миссии 5 вы добавите датчик цвета, который смотрит вниз на пол.","Für Mission 5 baust du einen Farbsensor an, der auf den Boden blickt."]
 endeavour:
   - ["It sees a wall from a distance and feels it with the button in front.","Den ser en vegg på avstand og kjenner den med knappen foran.","Он видит стену издалека и чувствует её передней кнопкой.","Er sieht eine Wand von Weitem und fühlt sie mit dem Knopf vorn."]
   - ["The colour sensor sits well protected between the motors and reads the floor.","Fargesensoren sitter godt beskyttet mellom motorene og leser gulvet.","Датчик цвета спрятан между моторами и смотрит на пол.","Der Farbsensor sitzt geschützt zwischen den Motoren und liest den Boden."]

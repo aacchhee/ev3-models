@@ -332,6 +332,8 @@ class GyroBoy(Mechanism):
 
 
 class Track3r(Robot):
+    tool_motor = "A"
+
     @command
     def engage(self):
         self.led("orange")
@@ -343,11 +345,6 @@ class Track3r(Robot):
     @command
     def held(self):
         self.wait(0.1)
-
-    @command
-    def hammer(self):
-        self.motor("A", degrees=45, speed=20)
-        self.motor("A", degrees=45, speed=-20)
 
 
 class Gripp3r(Robot):
@@ -400,6 +397,18 @@ class Spik3r(Mechanism):
 
 
 TRACKS = {"A": "medium", **BASE, "4": "infrared"}
+
+
+def _tracked_build(robot, lesson, title):
+    wiring = TRACKS.copy()
+    roles = dict(tool_motor=robot.tool_motor, left_motor="B", right_motor="C", infrared="4")
+    optional = robot.tool_motor if robot is Track3r else ""
+    if lesson == "spinner":
+        # Mission 5 adds the colour sensor to the four-blade spinner.
+        roles["color"] = optional = "3"
+        wiring[optional] = "color"
+    return Model(31313, title, robot, lesson, wiring, optional, roles)
+
 LEGS = {"A": "large", "C": "medium", "D": "large"}
 BODY = {"A": "medium", "B": "large", "D": "large", "4": "infrared"}
 
@@ -413,7 +422,7 @@ STANDARD_MODELS = {
                       {**LEGS, "1": "color", "2": "gyro", "3": "touch", "4": "ultrasonic"}),
     "puppy": Model(45544, "Puppy", Puppy, "puppy", {**LEGS, "1": "touch", "4": "color"}),
     "robot-arm": Model(45544, "Robot Arm H25", RobotArmH25, "robot-arm", ARM_WIRING),
-    "track3r": Model(31313, "TRACK3R", Track3r, "tracker", TRACKS, "A"),
+    "track3r": _tracked_build(Track3r, "tracker", "TRACK3R"),
     "gripp3r": Model(31313, "GRIPP3R", Gripp3r, "gripper", {**TRACKS, "1": "touch"}),
     "ev3rstorm": Model(31313, "EV3RSTORM", Ev3rstorm, "storm",
                        {**TRACKS, "1": "touch", "3": "color"}),
@@ -424,39 +433,42 @@ STANDARD_MODELS = {
 
 class Hammer(Track3r):
     @command
+    def hammer(self):
+        """Swing from the level parked position and return before polling again."""
+        self.motor(self.tool_motor, degrees=175, speed=15)
+        self.motor(self.tool_motor, degrees=175, speed=-15)
+
+    @command
     def engage(self):
         self.hammer()
 
 
-class _OtherAttachment(Track3r):
-    def hammer(self):
-        raise ValueError("fit the hammer attachment for this command")
-
-
-class BallArm(_OtherAttachment):
+class BallArm(Track3r):
     @command
     def engage(self):
-        self.motor("A", rotations=3, speed=25)
+        self.motor(self.tool_motor, rotations=3, speed=25)
 
 
-class Claw(_OtherAttachment):
+class Claw(Track3r):
+    """Start in the open position shown in the guide. One stroke per beacon cycle."""
+
     @command
     def engage(self):
-        self.motor("A", degrees=75, speed=-20)
+        self.motor(self.tool_motor, degrees=10, speed=20)
 
     @command
     def release(self):
-        self.motor("A", degrees=75, speed=20)
+        self.motor(self.tool_motor, degrees=10, speed=-20)
 
 
-class Spinner(_OtherAttachment):
+class Spinner(Track3r):
     @command
     def engage(self):
         self.held()
 
     @command
     def held(self):
-        self.motor("A", seconds=0.2, speed=15)
+        self.motor(self.tool_motor, seconds=0.2, speed=15)
 
 
 class Explor3r(Robot):
@@ -493,7 +505,7 @@ EXAMPLE_PROFILES = {
     "balanc3r-remote": Model("EV3", "BALANC3R remote", Balanc3r, "balance-remote",
                               EXAMPLE_MODELS["balanc3r"].wiring),
     "mindcub3r-white": Model("EV3", "MINDCUB3R white", MindCub3r, "white", {"3": "color"}),
-    **{f"track3r-{key}": Model(31313, f"TRACK3R {key}", cls, key, TRACKS)
+    **{f"track3r-{key}": _tracked_build(cls, key, f"TRACK3R {key}")
        for key, cls in (("ball", BallArm), ("claw", Claw), ("hammer", Hammer), ("spinner", Spinner))},
 }
 

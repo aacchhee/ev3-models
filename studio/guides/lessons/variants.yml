@@ -4,16 +4,16 @@ track3r:
   about: ["The tracked robot without a tool in front.", "Belteroboten uten verktøy foran.", "Гусеничный робот без инструмента спереди.", "Der Kettenroboter ohne Werkzeug vorne."]
 track3r-ball:
   name: ["Ball shooter", "Ballskyter", "Пушка для шариков", "Ballschleuder"]
-  about: ["The medium motor shoots balls. See part 5 of the guide.", "Den mellomstore motoren skyter baller. Se del 5 i veiledningen.", "Средний мотор стреляет шариками. Смотрите часть 5 инструкции.", "Der mittlere Motor schießt Bälle ab. Siehe Teil 5 der Anleitung."]
+  about: ["A geared crank connects the motor to a sliding plunger.", "Et tannhjul med sveiv kobler motoren til et stempel.", "Кривошип на шестерне соединяет мотор с подвижным толкателем.", "Eine Kurbel am Zahnrad verbindet den Motor mit einem Schieber."]
 track3r-claw:
   name: ["Claw", "Klo", "Клешня", "Greifer"]
-  about: ["The medium motor opens and closes a claw. See part 5 of the guide.", "Den mellomstore motoren åpner og lukker en klo. Se del 5 i veiledningen.", "Средний мотор раскрывает и сжимает клешню. Смотрите часть 5 инструкции.", "Der mittlere Motor öffnet und schließt einen Greifer. Siehe Teil 5 der Anleitung."]
+  about: ["The medium motor opens and closes a claw.", "Den mellomstore motoren åpner og lukker en klo.", "Средний мотор раскрывает и сжимает клешню.", "Der mittlere Motor öffnet und schließt einen Greifer."]
 track3r-hammer:
   name: ["Hammer", "Hammer", "Молот", "Hammer"]
-  about: ["The medium motor swings a hammer. See part 5 of the guide.", "Den mellomstore motoren svinger en hammer. Se del 5 i veiledningen.", "Средний мотор машет молотом. Смотрите часть 5 инструкции.", "Der mittlere Motor schwingt einen Hammer. Siehe Teil 5 der Anleitung."]
+  about: ["The medium motor swings a hammer.", "Den mellomstore motoren svinger en hammer.", "Средний мотор машет молотом.", "Der mittlere Motor schwingt einen Hammer."]
 track3r-spinner:
   name: ["Spinner", "Spinner", "Вертушка", "Kreisel"]
-  about: ["The medium motor turns two blades. See part 4 of the guide.", "Den mellomstore motoren snurrer to blader. Se del 4 i veiledningen.", "Средний мотор вращает две лопасти. Смотрите часть 4 инструкции.", "Der mittlere Motor dreht zwei Flügel. Siehe Teil 4 der Anleitung."]
+  about: ["The medium motor turns two pairs of blades.", "Den mellomstore motoren driver to par blader.", "Средний мотор вращает две пары лопастей.", "Der mittlere Motor dreht zwei Flügelpaare."]
 enterprise:
   name: ["Basic", "Enkel", "Простая", "Einfach"]
   about: ["A two-motor rover that can drive straight or turn on the spot.", "En robot med to motorer som kan kjøre rett frem eller snu på stedet.", "Робот с двумя моторами едет прямо и разворачивается на месте.", "Ein Fahrzeug mit zwei Motoren, das geradeaus fährt und sich auf der Stelle drehen kann."]

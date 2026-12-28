@@ -11,13 +11,13 @@ def _mission(robot):
     robot.mission()
 
 
-def rover_lesson(profile, body):
+def rover_lesson(profile, body, *, max_iterations=MOTION_LIMIT):
     """Bind a rover demo to the same wiring setup as a custom lesson."""
     @wraps(body)
     def lesson(**settings):
         return brick_lesson(_mission, robot=robot_for(profile, **settings))()
 
-    lesson.max_iterations = MOTION_LIMIT
+    lesson.max_iterations = max_iterations
     return lesson
 
 

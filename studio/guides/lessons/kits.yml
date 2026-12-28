@@ -1448,25 +1448,6 @@ robot-arm:
           hint: added
           text: ["Push the white beam and its two red feet back on, as in step 193.\nSet the robot down on all eight feet.\nBefore the next test, start again at step 184.", "Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 193.\nSett roboten ned på alle åtte føttene.\nFør neste test begynner du igjen på trinn 184.", "Установите белую балку с двумя красными ножками обратно, как на шаге 193.\nПоставьте робота на все восемь ножек.\nПеред следующей проверкой начните снова с шага 184.", "Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 193.\nStell den Roboter auf alle acht Füße.\nBeginne vor dem nächsten Test wieder bei Schritt 184."]
 
-track3r:
-  credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
-  cover: track3r-cover
-  # Only the TRACK3R manual has these page anchors. Imported packs keep their own reader.
-  pageForPlate: {track3r-01: 6, track3r-05: 12, track3r-15: 17, track3r-23: 32, track3r-26: 28}
-  chapters:
-    - include: tracked-base
-    - include: spinner
-    - title: ["Other tools", "Andre verktøy", "Другие насадки", "Weitere Werkzeuge"]
-      steps:
-        - page: 39
-          text: ["For the ball attachment, remove the spinner. Assemble the geared unit between its side plates and leave it empty.", "Ta av rotoren for å montere ballmodulen. Bygg giret mellom sideplatene og la modulen være tom.", "Для модуля с шариками снимите ротор. Соберите передачу между боковыми пластинами. Оставьте модуль пустым.", "Ziehe für den Ballaufsatz den Rotor ab. Baue das Getriebe zwischen den Seitenplatten und lass den Aufsatz leer."]
-        - page: 54
-          text: ["For the claw, build the two hooked arms. Line up their tips before meshing the gears.", "Til kloen bygger du to krokformede armer. Rett inn spissene før du kobler tannhjulene sammen.", "Для захвата соберите два крючка. Выровняйте концы и введите шестерни в зацепление.", "Baue für die Klaue zwei Hakenarme. Richte die Spitzen aus, bevor du die Zahnräder ineinanderschiebst."]
-        - page: 69
-          text: ["For the hammer, build the black linkage and add the white striking panels. Keep the swing clear of cables.", "Til hammeren bygger du det svarte leddet og setter på de hvite slagplatene. Legg kablene utenfor svingen.", "Для молотка соберите чёрный рычаг и добавьте белые ударные панели. Уберите кабели с пути молотка.", "Baue für den Hammer das schwarze Gelenk und ergänze die weißen Schlagflächen. Halte die Kabel aus dem Schwenkbereich."]
-        - page: 86
-          text: ["The last version has the spinner again. Mount the colour sensor below it and route the lead to 3.", "Den siste varianten har rotoren igjen. Fest fargesensoren under den og før kabelen til 3.", "В последнем варианте снова стоит ротор. Закрепите под ним датчик цвета и подключите ко входу 3.", "Die letzte Variante trägt wieder den Rotor. Montiere darunter den Farbsensor und führe sein Kabel zu 3."]
-
 gripp3r:
   credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
   chapters:

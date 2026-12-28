@@ -22,6 +22,11 @@ module.exports = function stage(dist) {
       assert.notEqual(item.kind,'video');
     }
     urls[item.id]=item.url;
+    // Each TRACK3R tool has a complete guide of its own, from the same LEGO source.
+    if (item.id==='track3r') for (const profile of item.profiles.filter(p=>p.id!==item.id)) {
+      profile.guide=profile.id;
+      urls[profile.id]=item.url;
+    }
     for (const [part,url] of Object.entries(item.modules||{})) urls[item.id+'/'+part]=url;
   }
   for (const url of Object.values(urls)) assert.equal(new URL(url).protocol,'https:');
@@ -303,7 +308,7 @@ module.exports = function stage(dist) {
   }
   for (const guide of Object.values(supplements)) delete guide.pictures;
   // A report names the text it is about, so an old one is easy to recognise.
-  const editions=Object.fromEntries(inventory.map(({id})=>[id,createHash('sha256')
+  const editions=Object.fromEntries([...new Set([...inventory.map(({id})=>id),...illustrated])].map(id=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
   const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews,portraits}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])

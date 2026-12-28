@@ -277,5 +277,5 @@ class Lessons(unittest.TestCase):
         self.assertEqual([row[-1] for row in run.data.rows], [0, 5, 5, 7, 6, 8, 5, 8, 8, 0, 0, 0])
 
     def test_hammer_and_driving_base(self):
-        self.assertEqual(moves(replay("hammer", keys=[9, 9, 0]).events), [(1, 20, 45), (1, -20, 45)])
+        self.assertEqual(moves(replay("hammer", keys=[9, 9, 0]).events), [(1, 15, 175), (1, -15, 175)])
         self.assertEqual([m[0] for m in moves(replay("driving-base").events)], [6, 6, 6])
