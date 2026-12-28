@@ -1,1600 +1,3793 @@
-# WYTCH3
+# Wytch3
 
-Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · [LDraw](model.ldr) · [Source notes](CREDITS.md)
+![Wytch3](../../../../../studio/guides/lessons/cad-tracked/wytch3-cover.png)
 
-**EN** · Unpowered adaptation. Start with loose pieces. Earlier parts appear pale. In addition to Home 31313, set out two grey 44374 rotors, one yellow half bush and one white panel each of 11946 and 11947. The EV3 shown has a rechargeable pack. Leave cables off. No physical test.
+[Ahmad Sahar, Tomafuwi Productions · EV3Lessons](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](model.ldr) · [Parts](stock.csv) · [Sources and recipe](CREDITS.md)
 
-**NB** · Tilpasset modell uten strøm. Start med løse deler. Tidligere deler vises i lyse farger. I tillegg til Home 31313 trenger du to grå rotorer 44374, én gul halvbøssing og ett hvitt panel av hver type, 11946 og 11947. EV3 vises med oppladbart batteri. La kablene være frakoblet. Ikke testet fysisk.
+**EN** · A witch rides a motor broom on tracks. Start with loose pieces and build the chassis first, then the broom and the rider. Every joint has its own drawing.
 
-**RU** · Адаптированная модель без питания. Начните с отдельных деталей. Установленные детали показаны бледным цветом. К набору Home 31313 добавьте два серых ротора 44374, одну жёлтую полувтулку и по одной белой панели 11946 и 11947. На рисунке у EV3 аккумулятор. Не подключайте кабели. Сборка не проверена на практике.
+Home Set 31313 · 6 AA batteries · The infrared beacon with 2 AAA batteries, to steer the witch. The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye, or for both.
 
-**DE** · Angepasster Aufbau ohne Strom. Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Ergänze Home 31313 um zwei graue Rotoren 44374, eine gelbe Halbbuchse und je ein weißes Paneel 11946 und 11947. Der EV3 ist mit Akku abgebildet. Lass die Kabel abgezogen. Kein Praxistest.
+Earlier parts are pale and new parts have their full colour. A green circle marks a round hole and a green cross a cross-shaped hole. A green frame shows the same step from another side. The cables of the set are black. Their colours in the drawings tell the routes apart.
 
-![WYTCH3](wytch3-reference.png)
+Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R chassis by LEGO, digital model by Philippe Hurbain (CC BY 2.0). Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). CC BY-NC-SA 4.0.
 
-## 1 / 99
+**NB** · En heks rir på en motorkost på belter. Begynn med løse deler. Bygg først understellet, så kosten og rytteren. Hver kobling har sin egen tegning.
 
-**EN** · Keep the power off. Build the TRACK3R chassis shown on page 2. Join the two small frames with the grey connector and put four black pins on each side.
+Home-sett 31313 · 6 AA-batterier · Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa. Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye, eller til begge.
 
-**NB** · La strømmen være av. Bygg TRACK3R-understellet på side 2. Koble de små rammene sammen med den grå koblingen og sett fire svarte pinner på hver side.
+Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.
 
-**RU** · Не включайте питание. Соберите шасси TRACK3R со страницы 2. Соедините две малые рамки серым блоком и вставьте по четыре чёрных штифта с каждой стороны.
+Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-understell av LEGO, digital modell av Philippe Hurbain (CC BY 2.0). Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). CC BY-NC-SA 4.0.
 
-**DE** · Lass den Strom aus. Baue das TRACK3R-Fahrgestell von Seite 2. Verbinde die kleinen Rahmen mit dem grauen Verbinder und stecke auf jeder Seite vier schwarze Stifte ein.
+**RU** · Ведьма летит на моторной метле с гусеницами. Начните с отдельных деталей. Сначала соберите шасси, затем метлу и фигурку. У каждого соединения есть свой рисунок.
 
-2 × `64179` · 1 × `48989` · 8 × `2780`
+Домашний набор 31313 · 6 батареек AA · ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой. В модели 12 жёлтых полувтулок (32123), а в наборе 11. Возьмите красную втулку для одного глаза или для обоих.
 
-![WYTCH3 · 1](steps/wytch3-reference-01.png)
+Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. Шасси TRACK3R — LEGO, цифровая модель — Philippe Hurbain (CC BY 2.0). Перерисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). CC BY-NC-SA 4.0.
 
-## 2 / 99
+**DE** · Eine Hexe reitet auf einem Motorbesen mit Ketten. Beginne mit losen Teilen. Baue zuerst das Fahrgestell, dann den Besen und die Reiterin. Jede Verbindung hat eine eigene Zeichnung.
 
-**EN** · Push the two large frames onto the pins. Fit the four grey double connectors across the ends.
+Home-Set 31313 · 6 AA-Batterien · Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern. Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge oder für beide eine rote Buchse.
 
-**NB** · Skyv de to store rammene inn på pinnene. Sett de fire grå dobbeltkoblingene på tvers i endene.
+Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel.
 
-**RU** · Наденьте две большие рамки на штифты. Установите четыре серых двойных соединителя по краям.
+Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-Fahrgestell von LEGO, digitales Modell von Philippe Hurbain (CC BY 2.0). Von Brick Studio neu gezeichnet mit Teilen von LDraw.org (CC BY 2.0 und 4.0). CC BY-NC-SA 4.0.
 
-**DE** · Schiebe die beiden großen Rahmen auf die Stifte. Setze die vier grauen Doppelverbinder quer an den Enden ein.
+## Frame · Ramme · Рама · Rahmen
 
-2 × `64178` · 4 × `48989`
+### 1 · [LEGO 8](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=8)
 
-![WYTCH3 · 2](steps/wytch3-reference-02.png)
+![1 · frame-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-first.png)
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1 × `48989-71` · 1 × `64179-71`
 
-## 3 / 99
+**EN**
 
-**EN** · Fit the first large motor with two red pins. Place the four black pins upright for the EV3.
+1. Lay the small frame flat.
+2. Push the grey connector into its two outer end holes.
 
-**NB** · Monter den første store motoren med to røde pinner. Sett de fire svarte pinnene loddrett til EV3-klossen.
+**NB**
 
-**RU** · Закрепите первый большой мотор двумя красными штифтами. Поставьте четыре чёрных штифта вертикально под блок EV3.
+1. Legg den lille rammen flatt.
+2. Skyv den grå koblingen inn i de to ytre hullene i enden.
 
-**DE** · Befestige den ersten großen Motor mit zwei roten Stiften. Stecke die vier schwarzen Stifte für den EV3 senkrecht ein.
+**RU**
 
-1 × `95658` · 2 × `32054` · 4 × `2780`
+1. Положите малую рамку плашмя.
+2. Вставьте серый соединитель в два крайних отверстия на её конце.
 
-![WYTCH3 · 3](steps/wytch3-reference-03.png)
+**DE**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Lege den kleinen Rahmen flach hin.
+2. Schiebe den grauen Verbinder in die zwei äußeren Löcher am Ende.
 
-## 4 / 99
+### 2 · [LEGO 8](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=8)
 
-**EN** · Mount the other large motor. Lower the EV3 with the buttons towards the motor hubs.
+![2 · frame-second](../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-second.png)
 
-**NB** · Fest den andre store motoren. Senk EV3-klossen ned med knappene mot motornavene.
+1 × `64179-71`
 
-**RU** · Закрепите второй большой мотор. Опустите блок EV3 кнопками в сторону ступиц моторов.
+**EN**
 
-**DE** · Setze den zweiten großen Motor ein. Senke den EV3 mit den Tasten zu den Motornaben hin ab.
+1. Push the second small frame onto the other two pins.
 
-2 × `32054` · 1 × `95658` · 1 × `95646c01`
+**NB**
 
-![WYTCH3 · 4](steps/wytch3-reference-04.png)
+1. Skyv den andre lille rammen inn på de to andre pinnene.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+**RU**
 
-## 5 / 99
+1. Наденьте вторую малую рамку на два других штифта.
 
-**EN** · Start the first track separately. Pin two 3L beams to the 13L rail. Keep the long end of the blue pin inside.
+**DE**
 
-**NB** · Bygg det første beltet for seg. Fest to 3L-bjelker til 13L-bjelken. La den lange enden av den blå pinnen peke innover.
+1. Schiebe den zweiten kleinen Rahmen auf die beiden anderen Stifte.
 
-**RU** · Соберите первую гусеницу отдельно. Прикрепите две балки 3L к балке 13L. Длинный конец синего штифта направьте внутрь.
+### 3 · [LEGO 9](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=9)
 
-**DE** · Baue das erste Kettenmodul separat. Befestige zwei 3L-Balken am 13L-Balken. Das lange Ende des blauen Stifts zeigt nach innen.
+![3 · frame-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-pins.png)
 
-1 × `41239` · 2 × `2780` · 1 × `6558` · 2 × `32523`
+8 × `2780-0`
 
-![WYTCH3 · 5](steps/wytch3-reference-05.png)
+**EN**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Put four black pins into each long side.
+2. Use the second and fourth holes of each frame.
 
-## 6 / 99
+**NB**
 
-**EN** · Slide in the two 8L axles. Fit the first rim and half bush on one, then two black spacers on the other.
+1. Sett fire svarte pinner i hver langside.
+2. Bruk hull 2 og 4 i hver ramme.
 
-**NB** · Skyv inn de to 8L-akslene. Sett den første felgen og en halvbøssing på den ene og to svarte avstandsstykker på den andre.
+**RU**
 
-**RU** · Вставьте две оси 8L. На одну наденьте обод и полувтулку, на другую два чёрных разделителя.
+1. Вставьте по четыре чёрных штифта в каждую длинную сторону.
+2. Занимайте второе и четвёртое отверстия каждой рамки.
 
-**DE** · Schiebe die zwei 8L-Achsen ein. Setze die erste Felge und eine Halbbuchse auf die eine, zwei schwarze Abstandhalter auf die andere.
+**DE**
 
-2 × `55013` · 1 × `56145` · 1 × `32123b` · 2 × `74695`
+1. Stecke vier schwarze Stifte in jede Längsseite.
+2. Nimm bei jedem Rahmen das zweite und das vierte Loch.
 
-![WYTCH3 · 6](steps/wytch3-reference-06.png)
+### 4 · [LEGO 9](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=9)
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+![4 · frame-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-long.png)
 
-## 7 / 99
+2 × `64178-71`
 
-**EN** · Pin the third spacer. Fit the two large gears on the 5L axle with a red bush between them.
+**EN**
 
-**NB** · Fest det tredje avstandsstykket. Sett de to store tannhjulene på 5L-akselen med en rød bøssing mellom.
+1. Press one long frame onto the pins on each side.
 
-**RU** · Закрепите третий разделитель. Наденьте на ось 5L две большие шестерни с красной втулкой между ними.
+**NB**
 
-**DE** · Befestige den dritten Abstandhalter. Setze die beiden großen Zahnräder mit einer roten Buchse dazwischen auf die 5L-Achse.
+1. Trykk en lang ramme inn på pinnene på hver side.
 
-1 × `74695` · 1 × `2780` · 1 × `32073` · 2 × `32498` · 1 × `3713`
+**RU**
 
-![WYTCH3 · 7](steps/wytch3-reference-07.png)
+1. Наденьте по длинной рамке на штифты с каждой стороны.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+**DE**
 
-## 8 / 99
+1. Drücke auf jeder Seite einen langen Rahmen auf die Stifte.
 
-**EN** · Fit the remaining 5L axle and the other rim. Keep the half bush on the inner side.
+### 5 · [LEGO 10](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=10)
 
-**NB** · Monter den siste 5L-akselen og den andre felgen. La halvbøssingen sitte på innsiden.
+![5 · frame-connectors-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-connectors-a.png)
 
-**RU** · Установите оставшуюся ось 5L и второй обод. Полувтулка должна быть с внутренней стороны.
+2 × `48989-71`
 
-**DE** · Setze die übrige 5L-Achse und die zweite Felge ein. Die Halbbuchse sitzt innen.
+**EN**
 
-1 × `32073` · 1 × `32123b` · 1 × `56145`
+1. Lower a grey connector into each side window.
+2. Push both towards the same end. Two pins of each connector enter the end bar.
 
-![WYTCH3 · 8](steps/wytch3-reference-08.png)
+**NB**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Senk en grå kobling ned i hvert sidevindu.
+2. Skyv begge mot samme ende. To pinner på hver kobling går inn i endestykket.
 
-## 9 / 99
+**RU**
 
-**EN** · Close the track with the second 13L rail. Stretch one continuous tread over both rims and gears. Seat the module on the motor.
+1. Опустите по серому соединителю в каждое боковое окно.
+2. Сдвиньте оба к одному и тому же концу. Два штифта каждого соединителя войдут в перекладину.
 
-**NB** · Lukk med den andre 13L-bjelken. Tre ett sammenhengende belte over begge felgene og tannhjulene. Fest enheten til motoren.
+**DE**
 
-**RU** · Замкните модуль второй балкой 13L. Натяните одну цельную гусеницу на оба обода и шестерни. Установите модуль на мотор.
+1. Senke in jedes seitliche Fenster einen grauen Verbinder.
+2. Schiebe beide zum gleichen Ende. Je zwei Stifte greifen in den Quersteg.
 
-**DE** · Schließe das Modul mit dem zweiten 13L-Balken. Spanne eine durchgehende Gummikette über beide Felgen und Zahnräder. Setze das Modul auf den Motor.
+### 6 · [LEGO 10](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=10)
 
-1 × `41239` · 1 × `2780` · 1 × rubber tread (53992)
+![6 · frame-connectors-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-connectors-b.png)
 
-![WYTCH3 · 9](steps/wytch3-reference-09.png)
+2 × `48989-71`
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+**EN**
 
-## 10 / 99
+1. Fit the other two connectors in the same way.
+2. Push them towards the opposite end.
 
-**EN** · Mirror the first track. Pin the two 3L beams to a new 13L rail. The long blue end again points inwards.
+**NB**
 
-**NB** · Bygg det andre beltet speilvendt. Fest to 3L-bjelker til en ny 13L-bjelke. Den lange blå enden peker innover.
+1. Sett inn de to andre koblingene på samme måte.
+2. Skyv dem mot den motsatte enden.
 
-**RU** · Соберите вторую гусеницу зеркально. Соедините две балки 3L с новой балкой 13L. Длинный синий конец направьте внутрь.
+**RU**
 
-**DE** · Baue das zweite Kettenmodul spiegelbildlich. Verbinde die beiden 3L-Balken mit einem weiteren 13L-Balken. Das lange blaue Ende zeigt nach innen.
+1. Так же вставьте два других соединителя.
+2. Сдвиньте их к противоположному концу.
 
-1 × `41239` · 2 × `2780` · 1 × `6558` · 2 × `32523`
+**DE**
 
-![WYTCH3 · 10](steps/wytch3-reference-10.png)
+1. Setze die beiden anderen Verbinder genauso ein.
+2. Schiebe sie zum gegenüberliegenden Ende.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+### 7 · [LEGO 11](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=11)
 
-## 11 / 99
+![7 · motor-right](../../../../../studio/guides/lessons/cad-tracked/wytch3-motor-right.png)
 
-**EN** · Slide in the two 8L axles. Fit the first rim and half bush on one, then two black spacers on the other.
+1 × `95658-15` · 2 × `32054-4`
 
-**NB** · Skyv inn de to 8L-akslene. Sett den første felgen og en halvbøssing på den ene og to svarte avstandsstykker på den andre.
+**EN**
 
-**RU** · Вставьте две оси 8L. На одну наденьте обод и полувтулку, на другую два чёрных разделителя.
+1. Hold the first large motor against the frame. Its red hub points to the back.
+2. Push two red pins through the frame into the motor.
 
-**DE** · Schiebe die zwei 8L-Achsen ein. Setze die erste Felge und eine Halbbuchse auf die eine, zwei schwarze Abstandhalter auf die andere.
+**NB**
 
-2 × `55013` · 1 × `56145` · 1 × `32123b` · 2 × `74695`
+1. Hold den første store motoren inntil rammen. Det røde navet peker bakover.
+2. Skyv to røde pinner gjennom rammen og inn i motoren.
 
-![WYTCH3 · 11](steps/wytch3-reference-11.png)
+**RU**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Приложите первый большой мотор к раме. Красная ступица смотрит назад.
+2. Вставьте два красных штифта через раму в мотор.
 
-## 12 / 99
+**DE**
 
-**EN** · Pin the third spacer. Fit the two large gears on the 5L axle with a red bush between them.
+1. Halte den ersten großen Motor an den Rahmen. Die rote Nabe zeigt nach hinten.
+2. Schiebe zwei rote Stifte durch den Rahmen in den Motor.
 
-**NB** · Fest det tredje avstandsstykket. Sett de to store tannhjulene på 5L-akselen med en rød bøssing mellom.
+### 8 · [LEGO 12](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=12)
 
-**RU** · Закрепите третий разделитель. Наденьте на ось 5L две большие шестерни с красной втулкой между ними.
+![8 · brick-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-brick-pins.png)
 
-**DE** · Befestige den dritten Abstandhalter. Setze die beiden großen Zahnräder mit einer roten Buchse dazwischen auf die 5L-Achse.
+4 × `2780-0`
 
-1 × `74695` · 1 × `2780` · 1 × `32073` · 2 × `32498` · 1 × `3713`
+**EN**
 
-![WYTCH3 · 12](steps/wytch3-reference-12.png)
+1. Set four black pins upright in the grey connectors.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+**NB**
 
-## 13 / 99
+1. Sett fire svarte pinner rett opp i de grå koblingene.
 
-**EN** · Fit the remaining 5L axle and the other rim. Keep the half bush on the inner side.
+**RU**
 
-**NB** · Monter den siste 5L-akselen og den andre felgen. La halvbøssingen sitte på innsiden.
+1. Вставьте четыре чёрных штифта вертикально в серые соединители.
 
-**RU** · Установите оставшуюся ось 5L и второй обод. Полувтулка должна быть с внутренней стороны.
+**DE**
 
-**DE** · Setze die übrige 5L-Achse und die zweite Felge ein. Die Halbbuchse sitzt innen.
+1. Stecke vier schwarze Stifte senkrecht in die grauen Verbinder.
 
-1 × `32073` · 1 × `32123b` · 1 × `56145`
+### 9 · [LEGO 13](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=13)
 
-![WYTCH3 · 13](steps/wytch3-reference-13.png)
+![9 · motor-left](../../../../../studio/guides/lessons/cad-tracked/wytch3-motor-left.png)
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1 × `95658-15` · 2 × `32054-4`
 
-## 14 / 99
+**EN**
 
-**EN** · Close the track with the second 13L rail. Stretch one continuous tread over both rims and gears. Seat the module on the motor.
+1. Fit the second large motor on the other side in the same way.
 
-**NB** · Lukk med den andre 13L-bjelken. Tre ett sammenhengende belte over begge felgene og tannhjulene. Fest enheten til motoren.
+**NB**
 
-**RU** · Замкните модуль второй балкой 13L. Натяните одну цельную гусеницу на оба обода и шестерни. Установите модуль на мотор.
+1. Fest den andre store motoren på den andre siden på samme måte.
 
-**DE** · Schließe das Modul mit dem zweiten 13L-Balken. Spanne eine durchgehende Gummikette über beide Felgen und Zahnräder. Setze das Modul auf den Motor.
+**RU**
 
-1 × `41239` · 1 × `2780` · 1 × rubber tread (53992)
+1. Так же закрепите второй большой мотор с другой стороны.
 
-![WYTCH3 · 14](steps/wytch3-reference-14.png)
+**DE**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Befestige den zweiten großen Motor genauso auf der anderen Seite.
 
-## 15 / 99
+### 10 · [LEGO 14](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=14)
 
-**EN** · Fit a red pin above each large motor. Leave the socket ends exposed.
+![10 · brick](../../../../../studio/guides/lessons/cad-tracked/wytch3-brick.png)
 
-**NB** · Sett én rød pinne over hver stor motor. La hylseendene stikke ut.
+1 × `95646-15`
 
-**RU** · Установите по красному штифту над каждым большим мотором. Концы с гнёздами оставьте снаружи.
+**EN**
 
-**DE** · Setze über jedem großen Motor einen roten Stift ein. Lass die Buchsenenden frei.
+1. Put six AA batteries in the EV3 and close the lid.
+2. Turn ports A to D away from the red hubs.
+3. Press the EV3 onto the four black pins.
 
-2 × `32054`
+**NB**
 
-![WYTCH3 · 15](steps/wytch3-reference-15.png)
+1. Sett seks AA-batterier i EV3-en og lukk dekselet.
+2. Vend portene A til D bort fra de røde navene.
+3. Trykk EV3-en ned på de fire svarte pinnene.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+**RU**
 
-## 16 / 99
+1. Вставьте в EV3 шесть батареек AA и закройте крышку.
+2. Поверните порты A–D в сторону от красных ступиц.
+3. Наденьте EV3 на четыре чёрных штифта.
 
-**EN** · Start a separate motor unit. Centre the 5L axle in the medium motor. Make the first red support with two black pins and four blue axle pins.
+**DE**
 
-**NB** · Bygg en egen motorenhet. Sentrer 5L-akselen i mellomstor motor. Lag den første røde støtten med to svarte pinner og fire blå akselpinner.
+1. Setze sechs AA-Batterien in den EV3 ein und schließe den Deckel.
+2. Drehe die Anschlüsse A bis D von den roten Naben weg.
+3. Drücke den EV3 auf die vier schwarzen Stifte.
 
-**RU** · Соберите моторный узел отдельно. Выровняйте ось 5L в среднем моторе. Соберите первую красную опору с двумя чёрными и четырьмя синими штифтами с полуосями.
+### 11 · [PDF 38](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=38)
 
-**DE** · Baue den Motorblock separat. Zentriere die 5L-Achse im mittleren Motor. Baue die erste rote Stütze mit zwei schwarzen Stiften und vier blauen Achsstiften.
+![11 · link-pins-low](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-pins-low.png)
 
-1 × `99455` · 1 × `32073` · 4 × `43093` · 2 × `32034` · 2 × `2780`
+2 × `6628-0`
 
-![WYTCH3 · 16](steps/wytch3-reference-16.png)
+**EN**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Push a black ball pin into the lowest hole of the front column on each side of the EV3.
+2. The balls point outwards. They hold the steering links later.
 
-## 17 / 99
+**NB**
 
-**EN** · Mirror the two red connectors. Press on the two remaining outer axle pins.
+1. Skyv en svart kulepinne inn i det nederste hullet i den fremste raden på hver side av EV3-en.
+2. Kulene peker utover. De holder styreleddene senere.
 
-**NB** · Monter de to røde koblingene speilvendt. Sett inn de to ytre akselpinnene.
+**RU**
 
-**RU** · Зеркально установите два красных соединителя. Вставьте два оставшихся наружных штифта с полуосями.
+1. С каждой стороны EV3 вставьте чёрный шаровой штифт в нижнее отверстие переднего ряда.
+2. Шарики смотрят наружу. Позже на них наденутся рулевые тяги.
 
-**DE** · Setze die beiden roten Verbinder spiegelbildlich ein. Stecke die beiden äußeren Achsstifte ein.
+**DE**
 
-2 × `32034` · 2 × `2780` · 2 × `43093`
+1. Schiebe auf jeder Seite des EV3 einen schwarzen Kugelstift in das unterste Loch der vorderen Reihe.
+2. Die Kugeln zeigen nach außen. Sie halten später die Lenkstangen.
 
-![WYTCH3 · 17](steps/wytch3-reference-17.png)
+## Tracks · Belter · Гусеницы · Ketten
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+### 12 · [LEGO 15](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=15)
 
-## 18 / 99
+![12 · track-left-rail](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-rail.png)
 
-**EN** · Centre the 7L axle with a red bush and grey axle joiner on each side.
+2 × `2780-0` · 1 × `6558-1` · 1 × `41239-0`
 
-**NB** · Sentrer 7L-akselen med én rød bøssing og én grå akselkobling på hver side.
+**EN**
 
-**RU** · Выровняйте ось 7L с красной втулкой и серой муфтой с каждой стороны.
+1. Build the first track on the table.
+2. Put two black pins and one long blue pin in the 13L beam. The longer end of the blue pin points towards you.
 
-**DE** · Zentriere die 7L-Achse mit je einer roten Buchse und einem grauen Achsverbinder pro Seite.
+**NB**
 
-1 × `44294` · 2 × `3713` · 2 × `59443`
+1. Bygg det første beltet på bordet.
+2. Sett to svarte pinner og én lang blå pinne i 13L-bjelken. Den lengste enden av den blå pinnen peker mot deg.
 
-![WYTCH3 · 18](steps/wytch3-reference-18.png)
+**RU**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Соберите первую гусеницу на столе.
+2. Вставьте в балку 13L два чёрных штифта и один длинный синий. Длинный конец синего штифта смотрит на вас.
 
-## 19 / 99
+**DE**
 
-**EN** · Add both bent beams, black pins and short axles. Point the white teeth outwards.
+1. Baue die erste Kette auf dem Tisch.
+2. Stecke zwei schwarze Stifte und einen langen blauen Stift in den 13L-Balken. Das längere Ende des blauen Stifts zeigt zu dir.
 
-**NB** · Sett på begge vinkelbjelkene, svarte pinner og korte aksler. La de hvite tennene peke utover.
+### 13 · [LEGO 15](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=15)
 
-**RU** · Установите обе изогнутые балки, чёрные штифты и короткие оси. Белые зубцы направьте наружу.
+![13 · track-left-stubs](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-stubs.png)
 
-**DE** · Füge beide Winkelbalken, die schwarzen Stifte und die kurzen Achsen hinzu. Die weißen Zähne zeigen nach außen.
+2 × `32523-0`
 
-2 × `4519` · 2 × `32348` · 2 × `2780` · 2 × `41669`
+**EN**
 
-![WYTCH3 · 19](steps/wytch3-reference-19.png)
+1. Press a 3L beam onto each black pin.
+2. Both beams stick out past the ends of the long beam.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+**NB**
 
-## 20 / 99
+1. Trykk en 3L-bjelke inn på hver svarte pinne.
+2. Begge bjelkene stikker ut forbi endene på den lange bjelken.
 
-**EN** · Fit the two remaining bent beams with blue axle pins. Mount the unit at the front of the chassis.
+**RU**
 
-**NB** · Fest de to siste vinkelbjelkene med blå akselpinner. Monter enheten foran på understellet.
+1. Наденьте на каждый чёрный штифт балку 3L.
+2. Обе балки выступают за концы длинной балки.
 
-**RU** · Закрепите оставшиеся две изогнутые балки синими штифтами с полуосями. Установите узел спереди на шасси.
+**DE**
 
-**DE** · Befestige die übrigen Winkelbalken mit blauen Achsstiften. Setze den Motorblock vorne auf das Fahrgestell.
+1. Drücke auf jeden schwarzen Stift einen 3L-Balken.
+2. Beide Balken stehen über die Enden des langen Balkens hinaus.
 
-2 × `32348` · 2 × `43093`
+### 14 · [LEGO 16](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=16)
 
-![WYTCH3 · 20](steps/wytch3-reference-20.png)
+![14 · track-left-front-rim](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-front-rim.png)
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1 × `55013-72` · 1 × `56145-0` · 1 × `32123b-14`
 
-## 21 / 99
+**EN**
 
-**EN** · Secure the motor unit with the two studded axles and red bushes.
+1. Push an 8L axle with a stop through the end hole from behind.
+2. Slide on a rim with its spokes towards you.
+3. Close with a yellow half bush.
 
-**NB** · Lås motorenheten med de to akslene med knott og de røde bøssingene.
+**NB**
 
-**RU** · Закрепите моторный узел двумя осями с выступом и красными втулками.
+1. Skyv en 8L-aksel med stopp gjennom endehullet bakfra.
+2. Sett på en felg med eikene mot deg.
+3. Lås med en gul halvbøssing.
 
-**DE** · Sichere den Motorblock mit den beiden Achsen mit Noppe und den roten Buchsen.
+**RU**
 
-2 × `6587` · 2 × `3713`
+1. Вставьте сзади в крайнее отверстие ось 8L с упором.
+2. Наденьте обод спицами к себе.
+3. Закрепите жёлтой полувтулкой.
 
-![WYTCH3 · 21](steps/wytch3-reference-21.png)
+**DE**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Schiebe eine 8L-Achse mit Anschlag von hinten durch das Endloch.
+2. Stecke eine Felge mit den Speichen zu dir auf.
+3. Sichere sie mit einer gelben Halbbuchse.
 
-## 22 / 99
+### 15 · [LEGO 17](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=17)
 
-**EN** · Build the rear bracket separately. Fit the grey 3L axle and both long blue pins to the small L.
+![15 · track-left-spacers](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-spacers.png)
 
-**NB** · Bygg bakfestet for seg. Sett den grå 3L-akselen og begge de lange blå pinnene i den lille L-bjelken.
+1 × `55013-72` · 2 × `74695-0`
 
-**RU** · Соберите заднее крепление отдельно. Вставьте в малую Г-образную балку серую ось 3L и оба длинных синих штифта.
+**EN**
 
-**DE** · Baue die hintere Halterung separat. Stecke die graue 3L-Achse und die beiden langen blauen Stifte in den kleinen Winkel.
+1. Push the second 8L axle through the beam from behind.
+2. Slide two short 2L beams onto the axle and the blue pin.
 
-1 × `32140` · 1 × `4519` · 2 × `6558`
+**NB**
 
-![WYTCH3 · 22](steps/wytch3-reference-22.png)
+1. Skyv den andre 8L-akselen gjennom bjelken bakfra.
+2. Sett to korte 2L-bjelker på akselen og den blå pinnen.
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+**RU**
 
-## 23 / 99
+1. Вставьте сзади в балку вторую ось 8L.
+2. Наденьте две короткие балки 2L на ось и синий штифт.
 
-**EN** · Fit the infrared sensor facing away from the medium motor. Close the bracket and clip it onto the chassis. Leave all leads disconnected.
+**DE**
 
-**NB** · La den infrarøde sensoren vende bort fra den mellomstore motoren. Lukk festet og trykk det på understellet. La alle kablene være frakoblet.
+1. Schiebe die zweite 8L-Achse von hinten durch den Balken.
+2. Schiebe zwei kurze 2L-Balken auf die Achse und den blauen Stift.
 
-**RU** · Направьте ИК-датчик от среднего мотора. Замкните крепление и установите на шасси. Не подключайте провода.
+### 16 · [LEGO 17](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=17)
 
-**DE** · Richte den Infrarotsensor vom mittleren Motor weg. Schließe die Halterung und drücke sie an das Fahrgestell. Lass alle Kabel abgezogen.
+![16 · track-left-spacer-pin](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-spacer-pin.png)
 
-1 × `74695` · 1 × `95654` · 1 × `32140` · 1 × `32073` · 2 × `42003` · 2 × `32054`
+1 × `74695-0` · 1 × `2780-0`
 
-![WYTCH3 · 23](steps/wytch3-reference-23.png)
+**EN**
 
-[WYTCH3 · 2](../../../../../studio/guides/lessons/ev3lessons/wytch3/2.webp) · [PDF 2](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=2)
+1. Add the third 2L beam.
+2. Put a black pin in its free hole.
 
-## 24 / 99
+**NB**
 
-**EN** · Slide the red 2L axle into the medium motor. Fit the lower pulley. Put two black pins on each side with one empty hole between them.
+1. Sett på den tredje 2L-bjelken.
+2. Sett en svart pinne i det ledige hullet.
 
-**NB** · Skyv den røde 2L-akselen inn i den mellomstore motoren. Sett på den nedre remskiven. Sett to svarte pinner på hver side med ett tomt hull imellom.
+**RU**
 
-**RU** · Вставьте красную ось 2L в средний мотор. Наденьте нижний шкив. Вставьте по два чёрных штифта с каждой стороны, пропустив одно отверстие.
+1. Наденьте третью балку 2L.
+2. Вставьте в свободное отверстие чёрный штифт.
 
-**DE** · Schiebe die rote 2L-Achse in den mittleren Motor. Setze die untere Riemenscheibe auf. Setze auf jeder Seite zwei schwarze Stifte mit einem freien Loch dazwischen ein.
+**DE**
 
-1 × `32062` · 1 × `4185a` · 4 × `2780`
+1. Setze den dritten 2L-Balken auf.
+2. Stecke einen schwarzen Stift in das freie Loch.
 
-![WYTCH3 · 24](steps/wytch3-reference-24.png)
+### 17 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
-[WYTCH3 · 4](../../../../../studio/guides/lessons/ev3lessons/wytch3/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=4)
+![17 · track-left-gears](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-gears.png)
 
-## 25 / 99
+2 × `32498-0` · 1 × `32073-71` · 1 × `3713-4`
 
-**EN** · Line up both grey eyes. Slide the 4L axle through from the handle side until the stop seats in the recess.
+**EN**
 
-**NB** · Rett inn de to grå øynene. Før 4L-akselen inn fra skaftsiden til stoppen sitter i fordypningen.
+1. Fit a red bush in the middle of a 5L axle.
+2. Push a large gear against it from each side.
 
-**RU** · Совместите обе серые проушины. Со стороны рукоятки вставьте ось 4L до посадки упора в углубление.
+**NB**
 
-**DE** · Richte die beiden grauen Ösen aus. Schiebe die 4L-Achse von der Stielseite durch, bis der Anschlag in der Vertiefung sitzt.
+1. Sett en rød bøssing midt på en 5L-aksel.
+2. Skyv et stort tannhjul inn mot den fra hver side.
 
-2 × `87082` · 1 × `87083`
+**RU**
 
-![WYTCH3 · 25](steps/wytch3-reference-25.png)
+1. Наденьте на середину оси 5L красную втулку.
+2. Придвиньте к ней с каждой стороны большую шестерню.
 
-[WYTCH3 · 5](../../../../../studio/guides/lessons/ev3lessons/wytch3/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=5)
+**DE**
 
-## 26 / 99
+1. Setze eine rote Buchse auf die Mitte einer 5L-Achse.
+2. Schiebe von jeder Seite ein großes Zahnrad dagegen.
 
-**EN** · Slide the first upper pulley against the grey eye. Keep the side pins parallel.
+### 18 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
-**NB** · Skyv den første øvre remskiven inn til det grå øyet. Hold sidepinnene parallelle.
+![18 · track-left-gear-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-gear-join.png)
 
-**RU** · Надвиньте первый верхний шкив до серой проушины. Боковые штифты должны быть параллельны.
+**EN**
 
-**DE** · Schiebe die erste obere Riemenscheibe an die graue Öse. Halte die seitlichen Stifte parallel.
+1. Push the gear axle into the free hole in the middle of the 13L beam.
 
-1 × `4185a`
+**NB**
 
-![WYTCH3 · 26](steps/wytch3-reference-26.png)
+1. Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.
 
-[WYTCH3 · 6](../../../../../studio/guides/lessons/ev3lessons/wytch3/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+**RU**
 
-## 27 / 99
+1. Вставьте ось с шестернями в свободное отверстие посередине балки 13L.
 
-**EN** · Hold the shaft four hole spacings above the motor axle. Loop the red band around both grooves without crossing it. Keep supporting the shaft through step 39.
+**DE**
 
-**NB** · Hold akselen fire hullavstander over motorakselen. Legg den røde strikken i begge sporene uten å krysse den. Støtt akselen til og med trinn 39.
+1. Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens.
 
-**RU** · Удерживайте вал на четыре шага отверстий выше оси мотора. Проложите красную резинку в обоих пазах без перекрещивания. Поддерживайте вал до конца шага 39.
+### 19 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
-**DE** · Halte die Welle vier Lochabstände über der Motorachse. Lege das rote Band ohne Kreuzung in beide Rillen. Stütze die Welle bis einschließlich Schritt 39.
+![19 · track-left-rear-rim](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-rear-rim.png)
 
-1 × `belt4544143`
+1 × `32073-71` · 1 × `56145-0` · 1 × `32123b-14`
 
-![WYTCH3 · 27](steps/wytch3-reference-27.png)
+**EN**
 
-[WYTCH3 · 6](../../../../../studio/guides/lessons/ev3lessons/wytch3/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+1. Push a 5L axle through the free end hole from behind.
+2. Fit the other rim with its spokes towards you and a yellow half bush.
 
-## 28 / 99
+**NB**
 
-**EN** · Slide the second disc onto the shaft outside the band. Leave the band in the groove next to the bearing.
+1. Skyv en 5L-aksel gjennom det ledige endehullet bakfra.
+2. Sett på den andre felgen med eikene mot deg og en gul halvbøssing.
 
-**NB** · Skyv den andre skiven på akselen utenfor strikken. La strikken ligge i sporet nærmest lageret.
+**RU**
 
-**RU** · Наденьте второй диск с внешней стороны ремня. Оставьте ремень в пазу рядом с опорой.
+1. Вставьте сзади в свободное крайнее отверстие ось 5L.
+2. Наденьте второй обод спицами к себе и жёлтую полувтулку.
 
-**DE** · Schiebe die zweite Scheibe außen auf die Welle. Das Band bleibt in der Rille neben dem Lager.
+**DE**
 
-1 × `4185a`
+1. Schiebe eine 5L-Achse von hinten durch das freie Endloch.
+2. Stecke die zweite Felge mit den Speichen zu dir und eine gelbe Halbbuchse auf.
 
-![WYTCH3 · 28](steps/wytch3-reference-28.png)
+### 20 · [LEGO 19](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=19)
 
-[WYTCH3 · 6](../../../../../studio/guides/lessons/ev3lessons/wytch3/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+![20 · track-left-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-close.png)
 
-## 29 / 99
+1 × `41239-0` · 1 × `2780-0`
 
-**EN** · Build a separate three-blade rotor. Push the red roots through the three outer cross holes of a grey 44374. Match the blade faces to the drawing.
+**EN**
 
-**NB** · Bygg en egen rotor med tre blader. Skyv de røde festene gjennom de tre ytre krysshullene i en grå 44374. Vend bladene som vist.
+1. Press the other 13L beam onto all axles and the pins.
+2. Put a black pin in the hole beside the long axle.
 
-**RU** · Соберите отдельный ротор с тремя лопастями. Вставьте красные хвостовики в три крайних крестообразных отверстия серой детали 44374. Разверните лопасти по рисунку.
+**NB**
 
-**DE** · Baue einen separaten Rotor mit drei Blättern. Stecke die roten Schäfte durch die drei äußeren Kreuzlöcher eines grauen 44374. Richte die Blätter wie abgebildet aus.
+1. Trykk den andre 13L-bjelken inn på alle akslene og pinnene.
+2. Sett en svart pinne i hullet ved siden av den lange akselen.
 
-1 × `44374` · 3 × `98568p02`
+**RU**
 
-![WYTCH3 · 29](steps/wytch3-reference-29.png)
+1. Наденьте вторую балку 13L на все оси и штифты.
+2. Вставьте чёрный штифт в отверстие рядом с длинной осью.
 
-[WYTCH3 · 5](../../../../../studio/guides/lessons/ev3lessons/wytch3/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=5)
+**DE**
 
-## 30 / 99
+1. Drücke den anderen 13L-Balken auf alle Achsen und Stifte.
+2. Stecke einen schwarzen Stift in das Loch neben der langen Achse.
 
-**EN** · Lock all three roots with yellow half bushes. Slide this rotor onto the shaft with the bushes facing the disc.
+### 21 · [LEGO 20](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=20)
 
-**NB** · Lås alle tre festene med gule halvbøssinger. Skyv rotoren på akselen med bøssingene mot skiven.
+![21 · track-left-tread](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-tread.png)
 
-**RU** · Зафиксируйте все три хвостовика жёлтыми полувтулками. Наденьте ротор на вал полувтулками к диску.
+1 × `53992-0`
 
-**DE** · Sichere alle drei Schäfte mit gelben Halbbuchsen. Schiebe den Rotor mit den Buchsen zur Scheibe auf die Welle.
+**EN**
 
-3 × `32123a`
+1. Stretch one rubber tread over both rims and the gears.
+2. The gear teeth fit between its ribs.
 
-![WYTCH3 · 30](steps/wytch3-reference-30.png)
+**NB**
 
-[WYTCH3 · 6](../../../../../studio/guides/lessons/ev3lessons/wytch3/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+1. Tre ett gummibelte over begge felgene og tannhjulene.
+2. Tennene griper mellom ribbene på beltet.
 
-## 31 / 99
+**RU**
 
-**EN** · Build a separate three-blade rotor. Push the red roots through the three outer cross holes of a grey 44374. Match the blade faces to the drawing.
+1. Натяните резиновую гусеницу на оба обода и шестерни.
+2. Зубья входят между её рёбрами.
 
-**NB** · Bygg en egen rotor med tre blader. Skyv de røde festene gjennom de tre ytre krysshullene i en grå 44374. Vend bladene som vist.
+**DE**
 
-**RU** · Соберите отдельный ротор с тремя лопастями. Вставьте красные хвостовики в три крайних крестообразных отверстия серой детали 44374. Разверните лопасти по рисунку.
+1. Ziehe eine Gummikette über beide Felgen und die Zahnräder.
+2. Die Zähne greifen zwischen ihre Rippen.
 
-**DE** · Baue einen separaten Rotor mit drei Blättern. Stecke die roten Schäfte durch die drei äußeren Kreuzlöcher eines grauen 44374. Richte die Blätter wie abgebildet aus.
+### 22 · [LEGO 20](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=20)
 
-1 × `44374` · 3 × `98568p02`
+![22 · track-left-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-mount.png)
 
-![WYTCH3 · 31](steps/wytch3-reference-31.png)
+**EN**
 
-[WYTCH3 · 5](../../../../../studio/guides/lessons/ev3lessons/wytch3/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=5)
+1. Push the long axle at the red hub into the motor.
+2. Seat the other axle and the black pin in the frame until the track is tight against it.
 
-## 32 / 99
+**NB**
 
-**EN** · Fit the remaining three half bushes. Turn the second rotor half a turn relative to the first. Seat it between the blades on the last half stud of shaft.
+1. Skyv den lange akselen ved det røde navet inn i motoren.
+2. Før den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.
 
-**NB** · Sett på de tre siste halvbøssingene. Drei den andre rotoren en halv omdreining i forhold til den første. Skyv den mellom bladene på den siste halve knotten av akselen.
+**RU**
 
-**RU** · Наденьте ещё три полувтулки. Разверните второй ротор на пол-оборота относительно первого. Посадите его между лопастями на последние полмодуля вала.
+1. Вставьте длинную ось у красной ступицы в мотор.
+2. Вторую ось и чёрный штифт вставьте в раму до упора.
 
-**DE** · Setze die übrigen drei Halbbuchsen auf. Drehe den zweiten Rotor gegenüber dem ersten um eine halbe Umdrehung. Schiebe ihn zwischen den Blättern auf die letzte halbe Noppenlänge der Welle.
+**DE**
 
-3 × `32123a`
+1. Schiebe die lange Achse an der roten Nabe in den Motor.
+2. Setze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt.
 
-![WYTCH3 · 32](steps/wytch3-reference-32.png)
+### 23 · [LEGO 15](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=15)
 
-[WYTCH3 · 6](../../../../../studio/guides/lessons/ev3lessons/wytch3/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+![23 · track-right-rail](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-rail.png)
 
-## 33 / 99
+2 × `2780-0` · 1 × `6558-1` · 1 × `41239-0`
 
-**EN** · Fit a 3L beam on each side of the eye next to the pulley. Put a black pin in each middle hole, pointing out.
+**EN**
 
-**NB** · Sett en 3L-bjelke på hver side av øyet ved remskiven. Sett en svart pinne utover i hvert midtre hull.
+1. Build the second track as a mirror image.
+2. Put two black pins and one long blue pin in the 13L beam.
 
-**RU** · Наденьте по балке 3L с каждой стороны проушины у шкива. Вставьте чёрные штифты в средние отверстия концами наружу.
+**NB**
 
-**DE** · Setze je einen 3L-Balken seitlich an die Öse neben der Riemenscheibe. Stecke je einen schwarzen Stift nach außen in die mittleren Löcher.
+1. Bygg det andre beltet speilvendt.
+2. Sett to svarte pinner og én lang blå pinne i 13L-bjelken.
 
-2 × `32523` · 2 × `2780`
+**RU**
 
-![WYTCH3 · 33](steps/wytch3-reference-33.png)
+1. Соберите вторую гусеницу зеркально.
+2. Вставьте в балку 13L два чёрных штифта и один длинный синий.
 
-[WYTCH3 · 7](../../../../../studio/guides/lessons/ev3lessons/wytch3/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=7)
+**DE**
 
-## 34 / 99
+1. Baue die zweite Kette spiegelverkehrt.
+2. Stecke zwei schwarze Stifte und einen langen blauen Stift in den 13L-Balken.
 
-**EN** · Thread long pins through holes 1 and 2 of the first 15L beam. Seat the first T on both pins and the rear eye.
+### 24 · [LEGO 15](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=15)
 
-**NB** · Før lange pinner gjennom hull 1 og 2 i den første 15L-bjelken. Trykk den første T-bjelken på begge pinnene og det bakerste øyet.
+![24 · track-right-stubs](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-stubs.png)
 
-**RU** · Вставьте длинные штифты в отверстия 1 и 2 первой балки 15L. Наденьте первую Т-балку на оба штифта и заднюю проушину.
+2 × `32523-0`
 
-**DE** · Stecke lange Stifte in Loch 1 und 2 des ersten 15L-Balkens. Drücke den ersten T-Balken auf beide Stifte und die hintere Öse.
+**EN**
 
-1 × `32278` · 2 × `6558` · 1 × `60484`
+1. Press a 3L beam onto each black pin.
+2. Both beams stick out past the ends of the long beam.
 
-![WYTCH3 · 34](steps/wytch3-reference-34.png)
+**NB**
 
-[WYTCH3 · 7](../../../../../studio/guides/lessons/ev3lessons/wytch3/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=7)
+1. Trykk en 3L-bjelke inn på hver svarte pinne.
+2. Begge bjelkene stikker ut forbi endene på den lange bjelken.
 
-## 35 / 99
+**RU**
 
-**EN** · Fit the other T from the opposite side. Both stems point down.
+1. Наденьте на каждый чёрный штифт балку 3L.
+2. Обе балки выступают за концы длинной балки.
 
-**NB** · Fest den andre T-bjelken fra motsatt side. Begge stammene peker ned.
+**DE**
 
-**RU** · Установите вторую Т-балку с другой стороны. Обе ножки направьте вниз.
+1. Drücke auf jeden schwarzen Stift einen 3L-Balken.
+2. Beide Balken stehen über die Enden des langen Balkens hinaus.
 
-**DE** · Setze den zweiten T-Balken von der Gegenseite auf. Beide Schenkel zeigen nach unten.
+### 25 · [LEGO 16](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=16)
 
-1 × `60484`
+![25 · track-right-front-rim](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-front-rim.png)
 
-![WYTCH3 · 35](steps/wytch3-reference-35.png)
+1 × `55013-72` · 1 × `56145-0` · 1 × `32123b-14`
 
-[WYTCH3 · 8](../../../../../studio/guides/lessons/ev3lessons/wytch3/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
+**EN**
 
-## 36 / 99
+1. Push an 8L axle with a stop through the end hole from behind.
+2. Slide on a rim with its spokes towards you.
+3. Close with a yellow half bush.
 
-**EN** · Place one black pin at the free end of the 3L and the other in the middle of the T stem.
+**NB**
 
-**NB** · Sett én svart pinne i den frie enden av 3L-bjelken og den andre midt på stammen til T-bjelken.
+1. Skyv en 8L-aksel med stopp gjennom endehullet bakfra.
+2. Sett på en felg med eikene mot deg.
+3. Lås med en gul halvbøssing.
 
-**RU** · Вставьте один чёрный штифт в свободный конец балки 3L, другой в середину ножки Т-балки.
+**RU**
 
-**DE** · Setze einen schwarzen Stift ins freie Ende des 3L-Balkens und den anderen in die Mitte des T-Schenkels.
+1. Вставьте сзади в крайнее отверстие ось 8L с упором.
+2. Наденьте обод спицами к себе.
+3. Закрепите жёлтой полувтулкой.
 
-2 × `2780`
+**DE**
 
-![WYTCH3 · 36](steps/wytch3-reference-36.png)
+1. Schiebe eine 8L-Achse mit Anschlag von hinten durch das Endloch.
+2. Stecke eine Felge mit den Speichen zu dir auf.
+3. Sichere sie mit einer gelben Halbbuchse.
 
-[WYTCH3 · 8](../../../../../studio/guides/lessons/ev3lessons/wytch3/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
+### 26 · [LEGO 17](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=17)
 
-## 37 / 99
+![26 · track-right-spacers](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-spacers.png)
 
-**EN** · Fit a 3 × 5 L over the three upper pins and two motor pins. Keep the short arm at the top.
+1 × `55013-72` · 2 × `74695-0`
 
-**NB** · Sett en 3 × 5 L-bjelke på de tre øvre pinnene og de to motorpinnene. Hold den korte armen øverst.
+**EN**
 
-**RU** · Наденьте Г-балку 3 × 5 на три верхних штифта и два штифта мотора. Короткое плечо должно быть сверху.
+1. Push the second 8L axle through the beam from behind.
+2. Slide two short 2L beams onto the axle and the blue pin.
 
-**DE** · Setze einen 3 × 5-Winkel auf die drei oberen Stifte und die beiden Motorstifte. Der kurze Schenkel liegt oben.
+**NB**
 
-1 × `32526`
+1. Skyv den andre 8L-akselen gjennom bjelken bakfra.
+2. Sett to korte 2L-bjelker på akselen og den blå pinnen.
 
-![WYTCH3 · 37](steps/wytch3-reference-37.png)
+**RU**
 
-[WYTCH3 · 9](../../../../../studio/guides/lessons/ev3lessons/wytch3/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=9)
+1. Вставьте сзади в балку вторую ось 8L.
+2. Наденьте две короткие балки 2L на ось и синий штифт.
 
-## 38 / 99
+**DE**
 
-**EN** · Place one black pin at the free end of the 3L and the other in the middle of the T stem.
+1. Schiebe die zweite 8L-Achse von hinten durch den Balken.
+2. Schiebe zwei kurze 2L-Balken auf die Achse und den blauen Stift.
 
-**NB** · Sett én svart pinne i den frie enden av 3L-bjelken og den andre midt på stammen til T-bjelken.
+### 27 · [LEGO 17](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=17)
 
-**RU** · Вставьте один чёрный штифт в свободный конец балки 3L, другой в середину ножки Т-балки.
+![27 · track-right-spacer-pin](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-spacer-pin.png)
 
-**DE** · Setze einen schwarzen Stift ins freie Ende des 3L-Balkens und den anderen in die Mitte des T-Schenkels.
+1 × `74695-0` · 1 × `2780-0`
 
-2 × `2780`
+**EN**
 
-![WYTCH3 · 38](steps/wytch3-reference-38.png)
+1. Add the third 2L beam.
+2. Put a black pin in its free hole.
 
-[WYTCH3 · 9](../../../../../studio/guides/lessons/ev3lessons/wytch3/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=9)
+**NB**
 
-## 39 / 99
+1. Sett på den tredje 2L-bjelken.
+2. Sett en svart pinne i det ledige hullet.
 
-**EN** · Fit a 3 × 5 L over the three upper pins and two motor pins. Keep the short arm at the top.
+**RU**
 
-**NB** · Sett en 3 × 5 L-bjelke på de tre øvre pinnene og de to motorpinnene. Hold den korte armen øverst.
+1. Наденьте третью балку 2L.
+2. Вставьте в свободное отверстие чёрный штифт.
 
-**RU** · Наденьте Г-балку 3 × 5 на три верхних штифта и два штифта мотора. Короткое плечо должно быть сверху.
+**DE**
 
-**DE** · Setze einen 3 × 5-Winkel auf die drei oberen Stifte und die beiden Motorstifte. Der kurze Schenkel liegt oben.
+1. Setze den dritten 2L-Balken auf.
+2. Stecke einen schwarzen Stift in das freie Loch.
 
-1 × `32526`
+### 28 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
-![WYTCH3 · 39](steps/wytch3-reference-39.png)
+![28 · track-right-gears](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-gears.png)
 
-[WYTCH3 · 10](../../../../../studio/guides/lessons/ev3lessons/wytch3/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=10)
+2 × `32498-0` · 1 × `32073-71` · 1 × `3713-4`
 
-## 40 / 99
+**EN**
 
-**EN** · Start long pins in both ends of a 7L. Push them into holes 3 and 9 of the 15L, counting from the rotor. Add a long pin at hole 15.
+1. Fit a red bush in the middle of a 5L axle.
+2. Push a large gear against it from each side.
 
-**NB** · Sett lange pinner i begge ender av en 7L-bjelke. Trykk dem inn i hull 3 og 9 på 15L-bjelken fra rotoren. Sett en lang pinne i hull 15.
+**NB**
 
-**RU** · Вставьте длинные штифты в концы балки 7L и в отверстия 3 и 9 балки 15L, считая от ротора. Ещё один длинный штифт поставьте в отверстие 15.
+1. Sett en rød bøssing midt på en 5L-aksel.
+2. Skyv et stort tannhjul inn mot den fra hver side.
 
-**DE** · Stecke lange Stifte in beide Enden eines 7L-Balkens und in Loch 3 und 9 des 15L-Balkens, vom Rotor aus gezählt. Setze einen langen Stift in Loch 15.
+**RU**
 
-1 × `32524` · 3 × `6558`
+1. Наденьте на середину оси 5L красную втулку.
+2. Придвиньте к ней с каждой стороны большую шестерню.
 
-![WYTCH3 · 40](steps/wytch3-reference-40.png)
+**DE**
 
-[WYTCH3 · 13](../../../../../studio/guides/lessons/ev3lessons/wytch3/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=13)
+1. Setze eine rote Buchse auf die Mitte einer 5L-Achse.
+2. Schiebe von jeder Seite ein großes Zahnrad dagegen.
 
-## 41 / 99
+### 29 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
-**EN** · Slide the other 7L onto the first two pins.
+![29 · track-right-gear-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-gear-join.png)
 
-**NB** · Skyv den andre 7L-bjelken på de to første pinnene.
+**EN**
 
-**RU** · Наденьте вторую балку 7L на первые два штифта.
+1. Push the gear axle into the free hole in the middle of the 13L beam.
 
-**DE** · Schiebe den zweiten 7L-Balken auf die ersten beiden Stifte.
+**NB**
 
-1 × `32524`
+1. Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.
 
-![WYTCH3 · 41](steps/wytch3-reference-41.png)
+**RU**
 
-[WYTCH3 · 14](../../../../../studio/guides/lessons/ev3lessons/wytch3/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=14)
+1. Вставьте ось с шестернями в свободное отверстие посередине балки 13L.
 
-## 42 / 99
+**DE**
 
-**EN** · Place long pins at holes 1, 7 and 15 of a new 15L. Seat it next to the 7L with hole 6 on the free pin.
+1. Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens.
 
-**NB** · Sett lange pinner i hull 1, 7 og 15 på en ny 15L-bjelke. Legg den inntil 7L-bjelken med hull 6 på den ledige pinnen.
+### 30 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
-**RU** · Вставьте длинные штифты в отверстия 1, 7 и 15 новой балки 15L. Установите её вплотную к балке 7L, надев отверстие 6 на свободный штифт.
+![30 · track-right-rear-rim](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-rear-rim.png)
 
-**DE** · Setze lange Stifte in Loch 1, 7 und 15 eines neuen 15L-Balkens. Setze ihn direkt neben den 7L-Balken mit Loch 6 auf den freien Stift.
+1 × `32073-71` · 1 × `56145-0` · 1 × `32123b-14`
 
-1 × `32278` · 3 × `6558`
+**EN**
 
-![WYTCH3 · 42](steps/wytch3-reference-42.png)
+1. Push a 5L axle through the free end hole from behind.
+2. Fit the other rim with its spokes towards you and a yellow half bush.
 
-[WYTCH3 · 16](../../../../../studio/guides/lessons/ev3lessons/wytch3/16.webp) · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=16)
+**NB**
 
-## 43 / 99
+1. Skyv en 5L-aksel gjennom det ledige endehullet bakfra.
+2. Sett på den andre felgen med eikene mot deg og en gul halvbøssing.
 
-**EN** · Extend the centre line with the next 15L. Fit holes 1 and 9 onto the two exposed pins.
+**RU**
 
-**NB** · Forleng midten med neste 15L-bjelke. Trykk hull 1 og 9 på de to frie pinnene.
+1. Вставьте сзади в свободное крайнее отверстие ось 5L.
+2. Наденьте второй обод спицами к себе и жёлтую полувтулку.
 
-**RU** · Продолжите средний ряд следующей балкой 15L. Наденьте отверстия 1 и 9 на два выступающих штифта.
+**DE**
 
-**DE** · Verlängere die Mitte mit dem nächsten 15L-Balken. Setze Loch 1 und 9 auf die beiden freien Stifte.
+1. Schiebe eine 5L-Achse von hinten durch das freie Endloch.
+2. Stecke die zweite Felge mit den Speichen zu dir und eine gelbe Halbbuchse auf.
 
-1 × `32278`
+### 31 · [LEGO 19](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=19)
 
-![WYTCH3 · 43](steps/wytch3-reference-43.png)
+![31 · track-right-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-close.png)
 
-[WYTCH3 · 17](../../../../../studio/guides/lessons/ev3lessons/wytch3/17.webp) · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=17)
+1 × `41239-0` · 1 × `2780-0`
 
-## 44 / 99
+**EN**
 
-**EN** · Press the last 15L onto all four pins on the other side. The two centre beams meet end to end.
+1. Press the other 13L beam onto all axles and the pins.
+2. Put a black pin in the hole beside the long axle.
 
-**NB** · Trykk den siste 15L-bjelken på alle fire pinnene på motsatt side. Midtbjelkene møtes ende mot ende.
+**NB**
 
-**RU** · С другой стороны наденьте последнюю балку 15L на четыре штифта. Средние балки должны стоять встык.
+1. Trykk den andre 13L-bjelken inn på alle akslene og pinnene.
+2. Sett en svart pinne i hullet ved siden av den lange akselen.
 
-**DE** · Drücke den letzten 15L-Balken von der Gegenseite auf alle vier Stifte. Die mittleren Balken stoßen an den Enden zusammen.
+**RU**
 
-1 × `32278`
+1. Наденьте вторую балку 13L на все оси и штифты.
+2. Вставьте чёрный штифт в отверстие рядом с длинной осью.
 
-![WYTCH3 · 44](steps/wytch3-reference-44.png)
+**DE**
 
-[WYTCH3 · 19](../../../../../studio/guides/lessons/ev3lessons/wytch3/19.webp) · [PDF 19](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=19)
+1. Drücke den anderen 13L-Balken auf alle Achsen und Stifte.
+2. Stecke einen schwarzen Stift in das Loch neben der langen Achse.
 
-## 45 / 99
+### 32 · [LEGO 20](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=20)
 
-**EN** · Start the spine separately. Count from the long end of the double bend, including its cross hole. Insert blue pins in holes 4 and 6.
+![32 · track-right-tread](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-tread.png)
 
-**NB** · Bygg ryggen for seg. Tell fra den lange enden av den dobbeltbøyde bjelken, med krysshullet som nummer én. Sett blå pinner i hull 4 og 6.
+1 × `53992-0`
 
-**RU** · Соберите спинку отдельно. Считайте от длинного конца балки с двумя изгибами, начиная с крестообразного отверстия. Вставьте синие штифты в отверстия 4 и 6.
+**EN**
 
-**DE** · Baue die Rückenstütze separat. Zähle vom langen Ende des doppelt gebogenen Balkens aus, das Kreuzloch zählt mit. Setze blaue Stifte in Loch 4 und 6.
+1. Stretch one rubber tread over both rims and the gears.
+2. The gear teeth fit between its ribs.
 
-1 × `32009` · 2 × `6558`
+**NB**
 
-![WYTCH3 · 45](steps/wytch3-reference-45.png)
+1. Tre ett gummibelte over begge felgene og tannhjulene.
+2. Tennene griper mellom ribbene på beltet.
 
-[WYTCH3 · 21](../../../../../studio/guides/lessons/ev3lessons/wytch3/21.webp) · [PDF 21](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=21)
+**RU**
 
-## 46 / 99
+1. Натяните резиновую гусеницу на оба обода и шестерни.
+2. Зубья входят между её рёбрами.
 
-**EN** · Fit a 9L on either side using holes 1 and 3 from the head end. Leave the lower ends free.
+**DE**
 
-**NB** · Sett en 9L på hver side med hull 1 og 3 fra hodeenden. La de nedre endene være frie.
+1. Ziehe eine Gummikette über beide Felgen und die Zahnräder.
+2. Die Zähne greifen zwischen ihre Rippen.
 
-**RU** · С обеих сторон наденьте балки 9L отверстиями 1 и 3 от верхнего конца. Нижние концы оставьте свободными.
+### 33 · [LEGO 20](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=20)
 
-**DE** · Setze beidseitig einen 9L-Balken mit Loch 1 und 3 vom Kopfende aus auf. Die unteren Enden bleiben frei.
+![33 · track-right-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-mount.png)
 
-2 × `40490`
+**EN**
 
-![WYTCH3 · 46](steps/wytch3-reference-46.png)
+1. Push the long axle at the red hub into the motor.
+2. Seat the other axle and the black pin in the frame until the track is tight against it.
 
-[WYTCH3 · 22](../../../../../studio/guides/lessons/ev3lessons/wytch3/22.webp) · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=22)
+**NB**
 
-## 47 / 99
+1. Skyv den lange akselen ved det røde navet inn i motoren.
+2. Før den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.
 
-**EN** · Fit black pins in the second hole of the long arm and the middle hole of the short arm. Join the second hole of the 9L from the hip to the 7L one hole from the rider end.
+**RU**
 
-**NB** · Sett svarte pinner i det andre hullet på den lange armen og i det midterste på den korte. Koble det andre hullet på 9L fra hoften til det nest siste hullet på 7L mot rytteren.
+1. Вставьте длинную ось у красной ступицы в мотор.
+2. Вторую ось и чёрный штифт вставьте в раму до упора.
 
-**RU** · Вставьте штифты во второе отверстие длинного плеча и среднее отверстие короткого. Соедините второе отверстие балки 9L от бедра с предпоследним отверстием балки 7L со стороны седока.
+**DE**
 
-**DE** · Setze schwarze Stifte ins zweite Loch des langen und ins mittlere Loch des kurzen Schenkels. Verbinde das zweite Loch des 9L-Balkens ab Hüfte mit dem vorletzten Loch des 7L-Balkens auf der Fahrerseite.
+1. Schiebe die lange Achse an der roten Nabe in den Motor.
+2. Setze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt.
 
-1 × `32271` · 2 × `2780`
+## Drive motor cables · Kabler til drivmotorene · Кабели приводных моторов · Kabel der Antriebsmotoren
 
-![WYTCH3 · 47](steps/wytch3-reference-47.png)
+### 34 · [LEGO 21](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=21)
 
-[WYTCH3 · 23](../../../../../studio/guides/lessons/ev3lessons/wytch3/23.webp) · [PDF 23](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=23)
+![34 · lead-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-b.png)
 
-## 48 / 99
+1 × 25 cm · B
 
-**EN** · Fit black pins in the second hole of the long arm and the middle hole of the short arm. Join the second hole of the 9L from the hip to the 7L one hole from the rider end.
+**EN**
 
-**NB** · Sett svarte pinner i det andre hullet på den lange armen og i det midterste på den korte. Koble det andre hullet på 9L fra hoften til det nest siste hullet på 7L mot rytteren.
+1. Push one plug of a 25 cm cable into the large motor beside port D. All cables are black, colours only show the routes.
+2. Loop the cable clear of the track and push the other plug into port B until it clicks.
 
-**RU** · Вставьте штифты во второе отверстие длинного плеча и среднее отверстие короткого. Соедините второе отверстие балки 9L от бедра с предпоследним отверстием балки 7L со стороны седока.
+**NB**
 
-**DE** · Setze schwarze Stifte ins zweite Loch des langen und ins mittlere Loch des kurzen Schenkels. Verbinde das zweite Loch des 9L-Balkens ab Hüfte mit dem vorletzten Loch des 7L-Balkens auf der Fahrerseite.
+1. Sett den ene pluggen på en 25 cm-kabel i den store motoren ved port D. Alle kablene er svarte, fargene viser bare hvor de går.
+2. Legg kabelen i en løkke unna beltet og skyv den andre pluggen inn i port B til den klikker.
 
-1 × `32271` · 2 × `2780`
+**RU**
 
-![WYTCH3 · 48](steps/wytch3-reference-48.png)
+1. Вставьте один разъём кабеля 25 см в большой мотор рядом с портом D. Все кабели чёрные, цвета только показывают их путь.
+2. Уложите кабель петлёй в стороне от гусеницы и вставьте другой разъём в порт B до щелчка.
 
-[WYTCH3 · 24](../../../../../studio/guides/lessons/ev3lessons/wytch3/24.webp) · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=24)
+**DE**
 
-## 49 / 99
+1. Stecke ein Ende eines 25-cm-Kabels in den großen Motor neben Anschluss D. Alle Kabel sind schwarz, die Farben zeigen nur den Verlauf.
+2. Lege das Kabel in einer Schlaufe neben die Kette und stecke das andere Ende in Anschluss B, bis es klickt.
 
-**EN** · Pin the short L to the last two holes of the 5L. Put a black pin in the middle hole facing inwards.
+### 35 · [LEGO 21](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=21)
 
-**NB** · Fest den lille L-bjelken i de to siste hullene på 5L. Sett en svart pinne innover i det midterste hullet.
+![35 · lead-c](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-c.png)
 
-**RU** · Прикрепите малую Г-балку к двум последним отверстиям балки 5L. В среднее отверстие вставьте чёрный штифт внутрь.
+1 × 25 cm · C
 
-**DE** · Befestige den kleinen Winkel an den letzten zwei Löchern des 5L-Balkens. Stecke einen schwarzen Stift nach innen ins mittlere Loch.
+**EN**
 
-1 × `32316` · 1 × `32140` · 3 × `2780`
+1. Push one plug of another 25 cm cable into the large motor beside port A.
+2. Loop it low in front of the frame, clear of the track, and push the other plug into port C until it clicks.
 
-![WYTCH3 · 49](steps/wytch3-reference-49.png)
+**NB**
 
-[WYTCH3 · 25](../../../../../studio/guides/lessons/ev3lessons/wytch3/25.webp) · [PDF 25](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=25)
+1. Sett den ene pluggen på en ny 25 cm-kabel i den store motoren ved port A.
+2. Legg den i en lav løkke foran rammen, unna beltet, og skyv den andre pluggen inn i port C til den klikker.
 
-## 50 / 99
+**RU**
 
-**EN** · Pin the bent leg to the two free holes. Press the middle pin into hole 4 of the outer 15L from the 7L. Insert the grey axle from outside through the hip and both black beams.
+1. Вставьте один разъём второго кабеля 25 см в большой мотор рядом с портом A.
+2. Уложите его низкой петлёй перед рамой в стороне от гусеницы и вставьте другой разъём в порт C до щелчка.
 
-**NB** · Fest det bøyde beinet i de to ledige hullene. Sett midtpinnen i hull 4 på den ytre 15L fra 7L. Skyv den grå akselen utenfra gjennom hoften og begge de svarte bjelkene.
+**DE**
 
-**RU** · Закрепите изогнутую ногу в двух свободных отверстиях. Вставьте средний штифт в отверстие 4 внешней балки 15L от балки 7L. Снаружи проденьте серую ось через бедро и обе чёрные балки.
+1. Stecke ein Ende eines weiteren 25-cm-Kabels in den großen Motor neben Anschluss A.
+2. Lege es in einer tiefen Schlaufe vor den Rahmen, frei von der Kette, und stecke das andere Ende in Anschluss C, bis es klickt.
 
-**DE** · Befestige das gebogene Bein an beiden freien Löchern. Drücke den mittleren Stift in Loch 4 des äußeren 15L-Balkens ab dem 7L-Balken. Schiebe die graue Achse von außen durch Hüfte und beide schwarzen Balken.
+## Broom motor · Kostmotor · Мотор метлы · Besenmotor
 
-1 × `32009` · 2 × `2780` · 1 × `4519`
+### 36 · [LEGO 26](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=26)
 
-![WYTCH3 · 50](steps/wytch3-reference-50.png)
+![36 · mm-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-axle.png)
 
-[WYTCH3 · 28](../../../../../studio/guides/lessons/ev3lessons/wytch3/28.webp) · [PDF 28](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=28)
+1 × `32073-71` · 2 × `43093-1` · 1 × `99455-15`
 
-## 51 / 99
+**EN**
 
-**EN** · Push the round ends of two blue axle pins into the red block from opposite sides. Attach the small elbow to the middle pin.
+1. Slide a 5L axle through the medium motor’s mount until it is centred.
+2. Push a blue pin into the hole beside it on each side, round end first.
 
-**NB** · Trykk de runde endene av to blå akselpinner inn i den røde klossen fra hver sin side. Sett den lille vinkelkoblingen på den midtre pinnen.
+**NB**
 
-**RU** · Вставьте круглые концы синих штифтов с двух сторон красного блока. Наденьте малый уголок на средний штифт.
+1. Skyv en 5L-aksel gjennom festet på den mellomstore motoren til den står midt i.
+2. Skyv en blå pinne inn i hullet ved siden av på hver side, med den runde enden først.
 
-**DE** · Stecke die runden Enden der blauen Achsstifte von entgegengesetzten Seiten in den roten Block. Setze den kleinen Winkel auf den mittleren Stift.
+**RU**
 
-1 × `42003` · 2 × `43093` · 1 × `6536`
+1. Вставьте ось 5L в крепление среднего мотора так, чтобы она стояла посередине.
+2. С каждой стороны вставьте рядом синий штифт круглым концом внутрь.
 
-![WYTCH3 · 51](steps/wytch3-reference-51.png)
+**DE**
 
-[WYTCH3 · 26](../../../../../studio/guides/lessons/ev3lessons/wytch3/26.webp) · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
+1. Schiebe eine 5L-Achse mittig durch die Halterung des mittleren Motors.
+2. Stecke auf jeder Seite daneben einen blauen Stift mit dem runden Ende voran ein.
 
-## 52 / 99
+### 37 · [LEGO 26](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=26)
 
-**EN** · Fit both blue pins to the twin block. Key them into the first block and tooth. Slide the red axle through the elbow into the twin block. Press the shoe onto the ankle.
+![37 · mm-red](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-red.png)
 
-**NB** · Sett to blå pinner i dobbeltklossen. Fest akselendene i den første klossen og tannen. Skyv den røde akselen gjennom vinkelkoblingen inn i dobbeltklossen. Trykk skoen på ankelen.
+4 × `32034-4`
 
-**RU** · Вставьте оба синих штифта в двойной блок, а их концы в первый блок и зубец. Проденьте красную ось через уголок в двойной блок. Наденьте башмак на лодыжку.
+**EN**
 
-**DE** · Stecke beide blauen Stifte in den Doppelblock und die Achsenden in den ersten Block und den Zahn. Schiebe die rote Achse durch den Winkel in den Doppelblock. Drücke den Schuh ans Fußgelenk.
+1. Push two red connectors side by side onto the axle and the blue pin.
+2. Do the same on the other side.
 
-1 × `32291` · 2 × `43093` · 1 × `41669` · 1 × `32062`
+**NB**
 
-![WYTCH3 · 52](steps/wytch3-reference-52.png)
+1. Skyv to røde koblinger ved siden av hverandre inn på akselen og den blå pinnen.
+2. Gjør det samme på den andre siden.
 
-[WYTCH3 · 29](../../../../../studio/guides/lessons/ev3lessons/wytch3/29.webp) · [PDF 29](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=29)
+**RU**
 
-## 53 / 99
+1. Наденьте рядом два красных соединителя: один на ось, другой на синий штифт.
+2. Повторите с другой стороны.
 
-**EN** · Pin the short L to the last two holes of the 5L. Put a black pin in the middle hole facing inwards.
+**DE**
 
-**NB** · Fest den lille L-bjelken i de to siste hullene på 5L. Sett en svart pinne innover i det midterste hullet.
+1. Schiebe zwei rote Verbinder nebeneinander auf die Achse und den blauen Stift.
+2. Wiederhole das auf der anderen Seite.
 
-**RU** · Прикрепите малую Г-балку к двум последним отверстиям балки 5L. В среднее отверстие вставьте чёрный штифт внутрь.
+### 38 · [LEGO 27](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=27)
 
-**DE** · Befestige den kleinen Winkel an den letzten zwei Löchern des 5L-Balkens. Stecke einen schwarzen Stift nach innen ins mittlere Loch.
+![38 · mm-blue](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-blue.png)
 
-1 × `32316` · 1 × `32140` · 3 × `2780`
+4 × `43093-1`
 
-![WYTCH3 · 53](steps/wytch3-reference-53.png)
+**EN**
 
-[WYTCH3 · 30](../../../../../studio/guides/lessons/ev3lessons/wytch3/30.webp) · [PDF 30](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=30)
+1. Push four blue pins into the red connectors, cross-shaped end first.
 
-## 54 / 99
+**NB**
 
-**EN** · Pin the bent leg to the two free holes. Press the middle pin into hole 4 of the outer 15L from the 7L. Insert the grey axle from outside through the hip and both black beams.
+1. Skyv fire blå pinner inn i de røde koblingene med kryssenden først.
 
-**NB** · Fest det bøyde beinet i de to ledige hullene. Sett midtpinnen i hull 4 på den ytre 15L fra 7L. Skyv den grå akselen utenfra gjennom hoften og begge de svarte bjelkene.
+**RU**
 
-**RU** · Закрепите изогнутую ногу в двух свободных отверстиях. Вставьте средний штифт в отверстие 4 внешней балки 15L от балки 7L. Снаружи проденьте серую ось через бедро и обе чёрные балки.
+1. Вставьте в красные соединители четыре синих штифта крестовым концом внутрь.
 
-**DE** · Befestige das gebogene Bein an beiden freien Löchern. Drücke den mittleren Stift in Loch 4 des äußeren 15L-Balkens ab dem 7L-Balken. Schiebe die graue Achse von außen durch Hüfte und beide schwarzen Balken.
+**DE**
 
-1 × `32009` · 2 × `2780` · 1 × `4519`
+1. Stecke vier blaue Stifte mit dem Kreuzende voran in die roten Verbinder.
 
-![WYTCH3 · 54](steps/wytch3-reference-54.png)
+### 39 · [LEGO 27](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=27)
 
-[WYTCH3 · 33](../../../../../studio/guides/lessons/ev3lessons/wytch3/33.webp) · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=33)
+![39 · mm-long-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-long-axle.png)
 
-## 55 / 99
+1 × `59443-4` · 1 × `44294-71` · 1 × `3713-4`
 
-**EN** · Push the round ends of two blue axle pins into the red block from opposite sides. Attach the small elbow to the middle pin.
+**EN**
 
-**NB** · Trykk de runde endene av to blå akselpinner inn i den røde klossen fra hver sin side. Sett den lille vinkelkoblingen på den midtre pinnen.
+1. Slide a red bush and a red axle joiner onto one end of the 7L axle.
+2. The axle goes halfway into the joiner.
 
-**RU** · Вставьте круглые концы синих штифтов с двух сторон красного блока. Наденьте малый уголок на средний штифт.
+**NB**
 
-**DE** · Stecke die runden Enden der blauen Achsstifte von entgegengesetzten Seiten in den roten Block. Setze den kleinen Winkel auf den mittleren Stift.
+1. Sett en rød bøssing og en rød akselkobling på den ene enden av 7L-akselen.
+2. Akselen går halvveis inn i koblingen.
 
-1 × `42003` · 2 × `43093` · 1 × `6536`
+**RU**
 
-![WYTCH3 · 55](steps/wytch3-reference-55.png)
+1. Наденьте на один конец оси 7L красную втулку и красную муфту.
+2. Ось входит в муфту наполовину.
 
-[WYTCH3 · 31](../../../../../studio/guides/lessons/ev3lessons/wytch3/31.webp) · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
+**DE**
 
-## 56 / 99
+1. Schiebe eine rote Buchse und einen roten Achsverbinder auf ein Ende der 7L-Achse.
+2. Die Achse steckt halb im Verbinder.
 
-**EN** · Fit both blue pins to the twin block. Key them into the first block and tooth. Slide the red axle through the elbow into the twin block. Press the shoe onto the ankle.
+### 40 · [LEGO 27](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=27)
 
-**NB** · Sett to blå pinner i dobbeltklossen. Fest akselendene i den første klossen og tannen. Skyv den røde akselen gjennom vinkelkoblingen inn i dobbeltklossen. Trykk skoen på ankelen.
+![40 · mm-long-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-long-join.png)
 
-**RU** · Вставьте оба синих штифта в двойной блок, а их концы в первый блок и зубец. Проденьте красную ось через уголок в двойной блок. Наденьте башмак на лодыжку.
+1 × `3713-4` · 1 × `59443-4`
 
-**DE** · Stecke beide blauen Stifte in den Doppelblock und die Achsenden in den ersten Block und den Zahn. Schiebe die rote Achse durch den Winkel in den Doppelblock. Drücke den Schuh ans Fußgelenk.
+**EN**
 
-1 × `32291` · 2 × `43093` · 1 × `41669` · 1 × `32062`
+1. Slide the axle through the last free hole of the mount.
+2. Add a red bush and a red axle joiner on the other side.
 
-![WYTCH3 · 56](steps/wytch3-reference-56.png)
+**NB**
 
-[WYTCH3 · 34](../../../../../studio/guides/lessons/ev3lessons/wytch3/34.webp) · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=34)
+1. Skyv akselen gjennom det siste ledige hullet i festet.
+2. Sett på en rød bøssing og en rød akselkobling på den andre siden.
 
-## 57 / 99
+**RU**
 
-**EN** · Pin an extra 3L rocker to the second round hole after the bend towards the shoe. Put ball pins in its free end and the EV3. Snap on the 9L link.
+1. Вставьте ось в последнее свободное отверстие крепления.
+2. С другой стороны наденьте красную втулку и красную муфту.
 
-**NB** · Fest en ekstra 3L-vippe i det andre runde hullet etter bøyen mot skoen. Sett kulepinner i den frie enden og i EV3-klossen. Klikk på 9L-staget.
+**DE**
 
-**RU** · Закрепите дополнительное коромысло 3L во втором круглом отверстии после изгиба к башмаку. Поставьте шаровые штифты в свободный конец и в EV3. Защёлкните тягу 9L.
+1. Schiebe die Achse durch das letzte freie Loch der Halterung.
+2. Setze auf der anderen Seite eine rote Buchse und einen roten Achsverbinder auf.
 
-**DE** · Setze einen zusätzlichen 3L-Hebel ans zweite runde Loch nach der Biegung zum Schuh. Setze Kugelstifte ins freie Ende und in den EV3. Klipse die 9L-Stange auf.
+### 41 · [LEGO 28](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=28)
 
-1 × `2780` · 1 × `32523` · 2 × `6628` · 1 × `32293`
+![41 · mm-beams](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-beams.png)
 
-![WYTCH3 · 57](steps/wytch3-reference-57.png)
+2 × `32348-0` · 2 × `4519-71`
 
-[WYTCH3 · 36](../../../../../studio/guides/lessons/ev3lessons/wytch3/36.webp) · [PDF 36](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=36)
+**EN**
 
-## 58 / 99
+1. Press a bent beam onto the two blue pins on each side. The bend points down.
+2. Push a 3L axle through the beam into the red joiner.
 
-**EN** · Pin an extra 3L rocker to the second round hole after the bend towards the shoe. Put ball pins in its free end and the EV3. Snap on the 9L link.
+**NB**
 
-**NB** · Fest en ekstra 3L-vippe i det andre runde hullet etter bøyen mot skoen. Sett kulepinner i den frie enden og i EV3-klossen. Klikk på 9L-staget.
+1. Trykk en bøyd bjelke inn på de to blå pinnene på hver side. Bøyen peker ned.
+2. Skyv en 3L-aksel gjennom bjelken og inn i den røde koblingen.
 
-**RU** · Закрепите дополнительное коромысло 3L во втором круглом отверстии после изгиба к башмаку. Поставьте шаровые штифты в свободный конец и в EV3. Защёлкните тягу 9L.
+**RU**
 
-**DE** · Setze einen zusätzlichen 3L-Hebel ans zweite runde Loch nach der Biegung zum Schuh. Setze Kugelstifte ins freie Ende und in den EV3. Klipse die 9L-Stange auf.
+1. С каждой стороны наденьте изогнутую балку на два синих штифта. Изгиб смотрит вниз.
+2. Вставьте ось 3L через балку в красную муфту.
 
-1 × `2780` · 1 × `32523` · 2 × `6628` · 1 × `32293`
+**DE**
 
-![WYTCH3 · 58](steps/wytch3-reference-58.png)
+1. Drücke auf jeder Seite einen gebogenen Balken auf die zwei blauen Stifte. Die Biegung zeigt nach unten.
+2. Schiebe eine 3L-Achse durch den Balken in den roten Verbinder.
 
-[WYTCH3 · 39](../../../../../studio/guides/lessons/ev3lessons/wytch3/39.webp) · [PDF 39](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=39)
+### 42 · [LEGO 28](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=28)
 
-## 59 / 99
+![42 · mm-teeth](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-teeth.png)
 
-**EN** · Make a separate shoulder. Use the two holes beyond the corner of one L and the first two holes of the other long arm. Fold the upper short arm towards the rotor.
+2 × `41669-15` · 2 × `2780-0`
 
-**NB** · Bygg en skulder for seg. Bruk de to hullene etter hjørnet på den ene L-bjelken og de to første på den andre lange armen. Vend den korte armen øverst mot rotoren.
+**EN**
 
-**RU** · Соберите плечо отдельно. Соедините два отверстия за углом одной Г-балки с двумя первыми отверстиями длинного плеча другой. Верхнее короткое плечо направьте к ротору.
+1. Push a white tooth onto each axle end.
+2. Put a black pin in the lowest hole of each bent beam.
 
-**DE** · Baue eine Schulter separat. Verbinde die zwei Löcher nach der ersten Ecke mit den ersten zwei Löchern des anderen langen Schenkels. Richte den oberen kurzen Schenkel zum Rotor.
+**NB**
 
-2 × `32526` · 2 × `2780`
+1. Skyv en hvit tann inn på hver akselende.
+2. Sett en svart pinne i det nederste hullet i hver bøyde bjelke.
 
-![WYTCH3 · 59](steps/wytch3-reference-59.png)
+**RU**
 
-[WYTCH3 · 43](../../../../../studio/guides/lessons/ev3lessons/wytch3/43.webp) · [PDF 43](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=43)
+1. Наденьте на каждый конец оси белый зубец.
+2. Вставьте чёрный штифт в нижнее отверстие каждой изогнутой балки.
 
-## 60 / 99
+**DE**
 
-**EN** · Put black pins into holes 4 and 8 of the 9L from the hip. Press both ends of the lower L onto them.
+1. Schiebe auf jedes Achsende einen weißen Zahn.
+2. Stecke einen schwarzen Stift in das unterste Loch jedes gebogenen Balkens.
 
-**NB** · Sett svarte pinner i hull 4 og 8 på 9L fra hoften. Trykk begge endene av den nederste lange armen på pinnene.
+### 43 · [LEGO 29](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=29)
 
-**RU** · Вставьте чёрные штифты в отверстия 4 и 8 балки 9L от бедра. Наденьте на них концы нижнего длинного плеча.
+![43 · mm-arms](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-arms.png)
 
-**DE** · Stecke schwarze Stifte in Loch 4 und 8 des 9L-Balkens ab Hüfte. Drücke beide Enden des unteren langen Schenkels darauf.
+2 × `32348-0` · 2 × `43093-1`
 
-2 × `2780`
+**EN**
 
-![WYTCH3 · 60](steps/wytch3-reference-60.png)
+1. Put a blue pin in the cross-shaped end hole of each of the other two bent beams.
+2. Press the beams onto the outside, on the black pins.
 
-[WYTCH3 · 46](../../../../../studio/guides/lessons/ev3lessons/wytch3/46.webp) · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=46)
+**NB**
 
-## 61 / 99
+1. Sett en blå pinne i det kryssformede endehullet på hver av de to andre bøyde bjelkene.
+2. Trykk bjelkene på utsiden, inn på de svarte pinnene.
 
-**EN** · Fit the axle pin and long pin in holes 2 and 3 of the lower L from the hip. Slide on the 2L spacer. Leave the long pin projecting outwards.
+**RU**
 
-**NB** · Sett akselpinnen og den lange pinnen i hull 2 og 3 på den nedre L-bjelken fra hoften. Skyv på 2L-avstandsstykket. La den lange pinnen stikke ut.
+1. Вставьте по синему штифту в крестовое крайнее отверстие двух других изогнутых балок.
+2. Наденьте балки снаружи на чёрные штифты.
 
-**RU** · Установите штифт с полуосью и длинный штифт в отверстия 2 и 3 нижней Г-балки от бедра. Наденьте вставку 2L. Длинный штифт должен выступать наружу.
+**DE**
 
-**DE** · Stecke den Achsstift und den langen Stift in Loch 2 und 3 des unteren Winkels ab Hüfte. Schiebe das 2L-Distanzstück auf. Der lange Stift ragt nach außen.
+1. Stecke je einen blauen Stift in das Kreuzloch am Ende der beiden anderen gebogenen Balken.
+2. Drücke die Balken von außen auf die schwarzen Stifte.
 
-1 × `43093` · 1 × `6558` · 1 × `60483`
+### 44 · [LEGO 30](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=30)
 
-![WYTCH3 · 61](steps/wytch3-reference-61.png)
+![44 · mm-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-mount.png)
 
-[WYTCH3 · 47](../../../../../studio/guides/lessons/ev3lessons/wytch3/47.webp) · [PDF 47](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=47)
+**EN**
 
-## 62 / 99
+1. Lower the motor behind the EV3, above the red hubs.
+2. Hold it there. The next pins lock it.
 
-**EN** · Make a separate shoulder. Use the two holes beyond the corner of one L and the first two holes of the other long arm. Fold the upper short arm towards the rotor.
+**NB**
 
-**NB** · Bygg en skulder for seg. Bruk de to hullene etter hjørnet på den ene L-bjelken og de to første på den andre lange armen. Vend den korte armen øverst mot rotoren.
+1. Senk motoren ned bak EV3-en, over de røde navene.
+2. Hold den der. De neste pinnene låser den.
 
-**RU** · Соберите плечо отдельно. Соедините два отверстия за углом одной Г-балки с двумя первыми отверстиями длинного плеча другой. Верхнее короткое плечо направьте к ротору.
+**RU**
 
-**DE** · Baue eine Schulter separat. Verbinde die zwei Löcher nach der ersten Ecke mit den ersten zwei Löchern des anderen langen Schenkels. Richte den oberen kurzen Schenkel zum Rotor.
+1. Опустите мотор позади EV3 над красными ступицами.
+2. Придержите его. Следующие штифты закрепят его.
 
-2 × `32526` · 2 × `2780`
+**DE**
 
-![WYTCH3 · 62](steps/wytch3-reference-62.png)
+1. Senke den Motor hinter dem EV3 über den roten Naben ab.
+2. Halte ihn fest. Die nächsten Stifte sichern ihn.
 
-[WYTCH3 · 43](../../../../../studio/guides/lessons/ev3lessons/wytch3/43.webp) · [PDF 43](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=43)
+### 45 · [LEGO 31](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=31)
 
-## 63 / 99
+![45 · mm-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-pins.png)
 
-**EN** · Put black pins into holes 4 and 8 of the 9L from the hip. Press both ends of the lower L onto them.
+2 × `32054-4` · 2 × `3713-4` · 2 × `6587-28`
 
-**NB** · Sett svarte pinner i hull 4 og 8 på 9L fra hoften. Trykk begge endene av den nederste lange armen på pinnene.
+**EN**
 
-**RU** · Вставьте чёрные штифты в отверстия 4 и 8 балки 9L от бедра. Наденьте на них концы нижнего длинного плеча.
+1. On each side, push a red pin through the drive motor into the bent beam.
+2. Put a red bush on a brown 3L axle with stud and push it into the hole next to it.
 
-**DE** · Stecke schwarze Stifte in Loch 4 und 8 des 9L-Balkens ab Hüfte. Drücke beide Enden des unteren langen Schenkels darauf.
+**NB**
 
-2 × `2780`
+1. Skyv en rød pinne gjennom drivmotoren og inn i den bøyde bjelken på hver side.
+2. Sett en rød bøssing på en brun 3L-aksel med knott og skyv den inn i hullet ved siden av.
 
-![WYTCH3 · 63](steps/wytch3-reference-63.png)
+**RU**
 
-[WYTCH3 · 46](../../../../../studio/guides/lessons/ev3lessons/wytch3/46.webp) · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=46)
+1. С каждой стороны вставьте красный штифт через приводной мотор в изогнутую балку.
+2. Наденьте красную втулку на коричневую ось 3L с выступом и вставьте её в соседнее отверстие.
 
-## 64 / 99
+**DE**
 
-**EN** · Fit the axle pin and long pin in holes 2 and 3 of the lower L from the hip. Slide on the 2L spacer. Leave the long pin projecting outwards.
+1. Schiebe auf jeder Seite einen roten Stift durch den Antriebsmotor in den gebogenen Balken.
+2. Setze eine rote Buchse auf eine braune 3L-Achse mit Noppe und schiebe sie in das Loch daneben.
 
-**NB** · Sett akselpinnen og den lange pinnen i hull 2 og 3 på den nedre L-bjelken fra hoften. Skyv på 2L-avstandsstykket. La den lange pinnen stikke ut.
+### 46 · [LEGO 32](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=32)
 
-**RU** · Установите штифт с полуосью и длинный штифт в отверстия 2 и 3 нижней Г-балки от бедра. Наденьте вставку 2L. Длинный штифт должен выступать наружу.
+![46 · lead-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-a.png)
 
-**DE** · Stecke den Achsstift und den langen Stift in Loch 2 und 3 des unteren Winkels ab Hüfte. Schiebe das 2L-Distanzstück auf. Der lange Stift ragt nach außen.
+1 × 35 cm · A
 
-1 × `43093` · 1 × `6558` · 1 × `60483`
+**EN**
 
-![WYTCH3 · 64](steps/wytch3-reference-64.png)
+1. Push one plug of a 35 cm cable into the back of the medium motor.
+2. Lead it down past the EV3 beside port A and under the frame.
+3. Bring it up again and push the plug into port A until it clicks.
 
-[WYTCH3 · 47](../../../../../studio/guides/lessons/ev3lessons/wytch3/47.webp) · [PDF 47](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=47)
+**NB**
 
-## 65 / 99
+1. Sett den ene pluggen på en 35 cm-kabel bak i den mellomstore motoren.
+2. Før den ned langs EV3-en på siden ved port A og videre under rammen.
+3. Ta den opp i den andre enden og skyv pluggen inn i port A til den klikker.
 
-**EN** · Centre the grey 9L axle through the handle two holes back from the last blue pin. Slide on the two red hands, round holes down.
+**RU**
 
-**NB** · Sentrer den grå 9L-akselen gjennom skaftet to hull tilbake fra den siste blå pinnen. Skyv på de to røde hendene med de runde hullene ned.
+1. Вставьте один разъём кабеля 35 см сзади в средний мотор.
+2. Проведите кабель вниз вдоль EV3 со стороны порта A и дальше под рамой.
+3. Поднимите его с другого конца и вставьте разъём в порт A до щелчка.
 
-**RU** · Выровняйте серую ось 9L в рукоятке на два отверстия ближе к ротору от последнего синего штифта. Наденьте красные кисти круглыми отверстиями вниз.
+**DE**
 
-**DE** · Zentriere die graue 9L-Achse zwei Löcher vor dem letzten blauen Stift im Stiel. Schiebe beide roten Hände mit den runden Löchern nach unten auf.
+1. Stecke ein Ende eines 35-cm-Kabels hinten in den mittleren Motor.
+2. Führe es auf der Seite von Anschluss A am EV3 hinab und unter dem Rahmen hindurch.
+3. Führe es am anderen Ende hoch und stecke es in Anschluss A, bis es klickt.
 
-1 × `60485` · 2 × `6536`
+## Infrared sensor · Infrarødsensor · Инфракрасный датчик · Infrarotsensor
 
-![WYTCH3 · 65](steps/wytch3-reference-65.png)
+### 47 · [LEGO 37](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=37)
 
-[WYTCH3 · 50](../../../../../studio/guides/lessons/ev3lessons/wytch3/50.webp) · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+![47 · ir-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-first.png)
 
-## 66 / 99
+1 × `4519-71` · 2 × `6558-1` · 1 × `32140-0`
 
-**EN** · Slide one end of a 5L forearm onto the wrist. Add a red bush. Point the free end towards the rotor and a little down.
+**EN**
 
-**NB** · Skyv den ene enden av en 5L-underarm på håndleddet. Sett på en rød bøssing. Rett den frie enden mot rotoren og litt ned.
+1. Push a 3L axle into the cross hole of a 2 × 4 L beam.
+2. Push long blue pins into the hole next to it and into the corner hole.
 
-**RU** · Наденьте конец предплечья 5L на запястье. Поставьте красную втулку. Свободный конец направьте к ротору и немного вниз.
+**NB**
 
-**DE** · Schiebe ein Ende eines 5L-Unterarms auf das Handgelenk. Setze eine rote Buchse auf. Richte das freie Ende zum Rotor und etwas nach unten.
+1. Skyv en 3L-aksel inn i krysshullet på en 2 × 4 L-bjelke.
+2. Skyv lange blå pinner inn i hullet ved siden av og i hjørnehullet.
 
-1 × `32316` · 1 × `3713`
+**RU**
 
-![WYTCH3 · 66](steps/wytch3-reference-66.png)
+1. Вставьте ось 3L в крестовое отверстие Г-образной балки 2 × 4.
+2. Вставьте длинные синие штифты в соседнее и в угловое отверстие.
 
-[WYTCH3 · 51](../../../../../studio/guides/lessons/ev3lessons/wytch3/51.webp) · [PDF 51](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=51)
+**DE**
 
-## 67 / 99
+1. Schiebe eine 3L-Achse in das Kreuzloch eines 2 × 4 L-Balkens.
+2. Stecke lange blaue Stifte in das Loch daneben und in das Eckloch.
 
-**EN** · Put a grey pin in the elbow. Press the 9L upper arm onto the shoulder pin and the elbow pin.
+### 48 · [LEGO 38](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=38)
 
-**NB** · Sett en grå pinne i albuen. Trykk 9L-overarmen på skulderpinnen og albuepinnen.
+![48 · ir-sensor](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-sensor.png)
 
-**RU** · Вставьте серый штифт в локоть. Наденьте верхнюю балку руки 9L на плечевой и локтевой штифты.
+1 × `74695-0` · 1 × `95654-15`
 
-**DE** · Stecke einen grauen Stift in den Ellbogen. Drücke den 9L-Oberarm auf den Schulter- und den Ellbogenstift.
+**EN**
 
-1 × `3673` · 1 × `40490`
+1. Press a 2L beam onto the pin in the corner.
+2. Push the infrared sensor onto the axle and the other blue pin.
 
-![WYTCH3 · 67](steps/wytch3-reference-67.png)
+**NB**
 
-[WYTCH3 · 52](../../../../../studio/guides/lessons/ev3lessons/wytch3/52.webp) · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
+1. Trykk en 2L-bjelke inn på pinnen i hjørnet.
+2. Skyv infrarødsensoren inn på akselen og den andre blå pinnen.
 
-## 68 / 99
+**RU**
 
-**EN** · Slide one end of a 5L forearm onto the wrist. Add a red bush. Point the free end towards the rotor and a little down.
+1. Наденьте балку 2L на штифт в углу.
+2. Наденьте инфракрасный датчик на ось и другой синий штифт.
 
-**NB** · Skyv den ene enden av en 5L-underarm på håndleddet. Sett på en rød bøssing. Rett den frie enden mot rotoren og litt ned.
+**DE**
 
-**RU** · Наденьте конец предплечья 5L на запястье. Поставьте красную втулку. Свободный конец направьте к ротору и немного вниз.
+1. Drücke einen 2L-Balken auf den Stift in der Ecke.
+2. Schiebe den Infrarotsensor auf die Achse und den anderen blauen Stift.
 
-**DE** · Schiebe ein Ende eines 5L-Unterarms auf das Handgelenk. Setze eine rote Buchse auf. Richte das freie Ende zum Rotor und etwas nach unten.
+### 49 · [LEGO 38](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=38)
 
-1 × `32316` · 1 × `3713`
+![49 · ir-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-close.png)
 
-![WYTCH3 · 68](steps/wytch3-reference-68.png)
+1 × `32140-0` · 1 × `32073-71`
 
-[WYTCH3 · 51](../../../../../studio/guides/lessons/ev3lessons/wytch3/51.webp) · [PDF 51](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=51)
+**EN**
 
-## 69 / 99
+1. Press the second L beam onto the axle and both pins.
+2. Push a 5L axle through both short arms and the 2L beam.
 
-**EN** · Put a grey pin in the elbow. Press the 9L upper arm onto the shoulder pin and the elbow pin.
+**NB**
 
-**NB** · Sett en grå pinne i albuen. Trykk 9L-overarmen på skulderpinnen og albuepinnen.
+1. Trykk den andre L-bjelken inn på akselen og begge pinnene.
+2. Skyv en 5L-aksel gjennom begge de korte armene og 2L-bjelken.
 
-**RU** · Вставьте серый штифт в локоть. Наденьте верхнюю балку руки 9L на плечевой и локтевой штифты.
+**RU**
 
-**DE** · Stecke einen grauen Stift in den Ellbogen. Drücke den 9L-Oberarm auf den Schulter- und den Ellbogenstift.
+1. Наденьте вторую Г-образную балку на ось и оба штифта.
+2. Вставьте ось 5L через оба коротких плеча и балку 2L.
 
-1 × `3673` · 1 × `40490`
+**DE**
 
-![WYTCH3 · 69](steps/wytch3-reference-69.png)
+1. Drücke den zweiten L-Balken auf die Achse und beide Stifte.
+2. Schiebe eine 5L-Achse durch beide kurzen Arme und den 2L-Balken.
 
-[WYTCH3 · 52](../../../../../studio/guides/lessons/ev3lessons/wytch3/52.webp) · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
+### 50 · [LEGO 39](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=39)
 
-## 70 / 99
+![50 · ir-blocks](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-blocks.png)
 
-**EN** · Put black pins in holes 2 and 3 of the 7L from the rotor.
+2 × `42003-4`
 
-**NB** · Sett svarte pinner i hull 2 og 3 på 7L fra rotoren.
+**EN**
 
-**RU** · Вставьте чёрные штифты в отверстия 2 и 3 балки 7L от ротора.
+1. Slide a red 3L cross block onto each end of the axle. Both point down.
 
-**DE** · Stecke schwarze Stifte in Loch 2 und 3 des 7L-Balkens vom Rotor aus.
+**NB**
 
-2 × `2780`
+1. Skyv en rød 3L-kryssblokk inn på hver ende av akselen. Begge peker ned.
 
-![WYTCH3 · 70](steps/wytch3-reference-70.png)
+**RU**
 
-[WYTCH3 · 55](../../../../../studio/guides/lessons/ev3lessons/wytch3/55.webp) · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=55)
+1. Наденьте на каждый конец оси красный крестовой блок 3L. Оба смотрят вниз.
 
-## 71 / 99
+**DE**
 
-**EN** · Press on the short white panel with its tip towards the rider.
+1. Schiebe auf jedes Achsende einen roten 3L-Kreuzblock. Beide zeigen nach unten.
 
-**NB** · Sett på det korte hvite panelet med spissen mot rytteren.
+### 51 · [LEGO 39](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=39)
 
-**RU** · Наденьте короткую белую панель остриём к седоку.
+![51 · ir-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-mount.png)
 
-**DE** · Setze das kurze weiße Paneel mit der Spitze zur Reiterin auf.
+2 × `32054-4`
 
-1 × `11947`
+**EN**
 
-![WYTCH3 · 71](steps/wytch3-reference-71.png)
+1. Hold the sensor in front of ports A to D, facing outwards.
+2. Push a red pin through the lowest hole of each cross block into the frame.
 
-[WYTCH3 · 55](../../../../../studio/guides/lessons/ev3lessons/wytch3/55.webp) · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=55)
+**NB**
 
-## 72 / 99
+1. Hold sensoren foran portene A til D, vendt utover.
+2. Skyv en rød pinne gjennom det nederste hullet i hver kryssblokk og inn i rammen.
 
-**EN** · Put black pins in holes 2 and 3 of the 7L from the rotor.
+**RU**
 
-**NB** · Sett svarte pinner i hull 2 og 3 på 7L fra rotoren.
+1. Держите датчик перед портами A–D, лицом наружу.
+2. Вставьте красный штифт через нижнее отверстие каждого крестового блока в раму.
 
-**RU** · Вставьте чёрные штифты в отверстия 2 и 3 балки 7L от ротора.
+**DE**
 
-**DE** · Stecke schwarze Stifte in Loch 2 und 3 des 7L-Balkens vom Rotor aus.
+1. Halte den Sensor vor die Anschlüsse A bis D, nach außen gerichtet.
+2. Schiebe durch das unterste Loch jedes Kreuzblocks einen roten Stift in den Rahmen.
 
-2 × `2780`
+### 52 · [LEGO 40](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=40)
 
-![WYTCH3 · 72](steps/wytch3-reference-72.png)
+![52 · lead-4](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-4.png)
 
-[WYTCH3 · 55](../../../../../studio/guides/lessons/ev3lessons/wytch3/55.webp) · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=55)
+1 × 25 cm · 4
 
-## 73 / 99
+**EN**
 
-**EN** · Press on the short white panel with its tip towards the rider.
+1. Move the other cables aside and push one plug of a 25 cm cable into the infrared sensor.
+2. Lead it down past port D and under the frame to the other end.
+3. Push the other plug into input 4 until it clicks.
 
-**NB** · Sett på det korte hvite panelet med spissen mot rytteren.
+**NB**
 
-**RU** · Наденьте короткую белую панель остриём к седоку.
+1. Hold de andre kablene unna og skyv den ene pluggen på en 25 cm-kabel inn i infrarødsensoren.
+2. Før kabelen ned forbi port D og under rammen til den andre enden.
+3. Skyv den andre pluggen inn i inngang 4 til den klikker.
 
-**DE** · Setze das kurze weiße Paneel mit der Spitze zur Reiterin auf.
+**RU**
 
-1 × `11946`
+1. Отведите другие кабели и вставьте один разъём кабеля 25 см в инфракрасный датчик.
+2. Проведите кабель вниз мимо порта D и под рамой к другому концу.
+3. Вставьте другой разъём во вход 4 до щелчка.
 
-![WYTCH3 · 73](steps/wytch3-reference-73.png)
+**DE**
 
-[WYTCH3 · 55](../../../../../studio/guides/lessons/ev3lessons/wytch3/55.webp) · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=55)
+1. Halte die anderen Kabel beiseite und stecke ein Ende eines 25-cm-Kabels in den Infrarotsensor.
+2. Führe das Kabel an Anschluss D vorbei nach unten und unter dem Rahmen zum anderen Ende.
+3. Stecke das andere Ende in Eingang 4, bis es klickt.
 
-## 74 / 99
+## Broom · Kost · Метла · Besen
 
-**EN** · Build the cloak separately. Fit long pins in holes 3 and 4 of a 5L, counting towards the head. Slide the last two holes of a red 11L over them.
+### 53 · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=4)
 
-**NB** · Bygg kappen for seg. Sett lange pinner i hull 3 og 4 på en 5L, telt mot hodet. Skyv de to siste hullene i en rød 11L på pinnene.
+![53 · pulley](../../../../../studio/guides/lessons/cad-tracked/wytch3-pulley.png)
 
-**RU** · Соберите плащ отдельно. Вставьте длинные штифты в отверстия 3 и 4 балки 5L, считая к голове. Наденьте на них два последних отверстия красной балки 11L.
+1 × `32062-4` · 1 × `4185a-71` · 4 × `2780-0`
 
-**DE** · Baue den Umhang separat. Setze lange Stifte in Loch 3 und 4 eines 5L-Balkens, zum Kopf hin gezählt. Schiebe die letzten zwei Löcher eines roten 11L-Balkens darauf.
+**EN**
 
-1 × `32316` · 2 × `6558` · 1 × `32525`
+1. Push the notched 2L axle into the motor and a grey pulley onto it.
+2. Put two black pins in each side of the motor.
 
-![WYTCH3 · 74](steps/wytch3-reference-74.png)
+**NB**
 
-[WYTCH3 · 57](../../../../../studio/guides/lessons/ev3lessons/wytch3/57.webp) · [PDF 57](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=57)
+1. Skyv den korte 2L-akselen inn i motoren og en grå remskive inn på den.
+2. Sett to svarte pinner i hver side av motoren.
 
-## 75 / 99
+**RU**
 
-**EN** · Close with the other 5L. Put black pins into both ends of each 5L, pointing out.
+1. Вставьте в мотор короткую ось 2L и наденьте на неё серый шкив.
+2. С каждой стороны мотора вставьте по два чёрных штифта.
 
-**NB** · Lukk med den andre 5L-bjelken. Sett svarte pinner utover i begge ender av hver 5L.
+**DE**
 
-**RU** · Добавьте вторую балку 5L. В концы обеих балок 5L вставьте чёрные штифты наружу.
+1. Schiebe die kurze 2L-Achse in den Motor und eine graue Riemenscheibe darauf.
+2. Stecke in jede Seite des Motors zwei schwarze Stifte.
 
-**DE** · Setze den zweiten 5L-Balken auf. Stecke schwarze Stifte nach außen in beide Enden jedes 5L-Balkens.
+### 54 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-1 × `32316` · 4 × `2780`
+![54 · blades-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-first.png)
 
-![WYTCH3 · 75](steps/wytch3-reference-75.png)
+2 × `98568p02-4` · 2 × `32123b-14` · 1 × `4185a-71`
 
-[WYTCH3 · 58](../../../../../studio/guides/lessons/ev3lessons/wytch3/58.webp) · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+**EN**
 
-## 76 / 99
+1. Push the axle ends of two blades through opposite holes of a grey pulley.
+2. Lock each with a yellow half bush. The red teeth point outwards.
 
-**EN** · Put two pins in the end holes of the upper short arm. Join the cloak to the shoulder with a red 11L. Use holes 3, 5, 6 and 10 from the head end.
+**NB**
 
-**NB** · Sett to pinner i ytterhullene på den øvre korte armen. Fest kappen til skulderen med en rød 11L. Bruk hull 3, 5, 6 og 10 fra hodeenden.
+1. Skyv akselendene på to blader gjennom motstående hull i en grå remskive.
+2. Lås hvert blad med en gul halvbøssing. De røde taggene peker utover.
 
-**RU** · Вставьте два штифта в крайние отверстия верхнего короткого плеча. Соедините плащ и плечо красной балкой 11L. Используйте отверстия 3, 5, 6 и 10 от головы.
+**RU**
 
-**DE** · Stecke zwei Stifte in die äußeren Löcher des oberen kurzen Schenkels. Verbinde Umhang und Schulter mit einem roten 11L-Balken. Nutze Loch 3, 5, 6 und 10 vom Kopfende.
+1. Вставьте концы двух лезвий в противоположные отверстия серого шкива.
+2. Закрепите каждое жёлтой полувтулкой. Красные зубцы смотрят наружу.
 
-2 × `2780` · 1 × `32525`
+**DE**
 
-![WYTCH3 · 76](steps/wytch3-reference-76.png)
+1. Schiebe die Achsenden von zwei Klingen durch gegenüberliegende Löcher einer grauen Riemenscheibe.
+2. Sichere jede mit einer gelben Halbbuchse. Die roten Zacken zeigen nach außen.
 
-[WYTCH3 · 60](../../../../../studio/guides/lessons/ev3lessons/wytch3/60.webp) · [PDF 60](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=60)
+### 55 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-## 77 / 99
+![55 · blades-second](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-second.png)
 
-**EN** · Fit black pins in holes 7 and 9 from the head end.
+2 × `98568p02-4` · 2 × `32123b-14`
 
-**NB** · Sett svarte pinner i hull 7 og 9 fra hodeenden.
+**EN**
 
-**RU** · Вставьте чёрные штифты в отверстия 7 и 9 от головы.
+1. Add two more blades with half bushes, opposite each other.
 
-**DE** · Setze schwarze Stifte in Loch 7 und 9 vom Kopfende.
+**NB**
 
-2 × `2780`
+1. Sett på to blader til med halvbøssinger, rett overfor hverandre.
 
-![WYTCH3 · 77](steps/wytch3-reference-77.png)
+**RU**
 
-[WYTCH3 · 59](../../../../../studio/guides/lessons/ev3lessons/wytch3/59.webp) · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+1. Добавьте ещё два лезвия с полувтулками друг напротив друга.
 
-## 78 / 99
+**DE**
 
-**EN** · Attach the long white panel with its tip towards the rotor.
+1. Setze zwei weitere Klingen mit Halbbuchsen einander gegenüber ein.
 
-**NB** · Fest det lange hvite panelet med spissen mot rotoren.
+### 56 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-**RU** · Установите длинную белую панель остриём к ротору.
+![56 · blades-third](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-third.png)
 
-**DE** · Befestige das lange weiße Paneel mit der Spitze zum Rotor.
+2 × `98568p02-4` · 2 × `32123b-14`
 
-1 × `64393`
+**EN**
 
-![WYTCH3 · 78](steps/wytch3-reference-78.png)
+1. Fit the last two blades with their half bushes.
+2. All six are turned the same way around the pulley.
 
-[WYTCH3 · 59](../../../../../studio/guides/lessons/ev3lessons/wytch3/59.webp) · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+**NB**
 
-## 79 / 99
+1. Sett på de to siste bladene med halvbøssinger.
+2. Alle seks er vridd samme vei rundt remskiven.
 
-**EN** · Put two pins in the end holes of the upper short arm. Join the cloak to the shoulder with a red 11L. Use holes 3, 5, 6 and 10 from the head end.
+**RU**
 
-**NB** · Sett to pinner i ytterhullene på den øvre korte armen. Fest kappen til skulderen med en rød 11L. Bruk hull 3, 5, 6 og 10 fra hodeenden.
+1. Установите два последних лезвия с полувтулками.
+2. Все шесть повёрнуты по кругу в одну сторону.
 
-**RU** · Вставьте два штифта в крайние отверстия верхнего короткого плеча. Соедините плащ и плечо красной балкой 11L. Используйте отверстия 3, 5, 6 и 10 от головы.
+**DE**
 
-**DE** · Stecke zwei Stifte in die äußeren Löcher des oberen kurzen Schenkels. Verbinde Umhang und Schulter mit einem roten 11L-Balken. Nutze Loch 3, 5, 6 und 10 vom Kopfende.
+1. Setze die letzten beiden Klingen mit Halbbuchsen ein.
+2. Alle sechs sind rundum in dieselbe Richtung gedreht.
 
-2 × `2780` · 1 × `32525`
+### 57 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![WYTCH3 · 79](steps/wytch3-reference-79.png)
+![57 · bearing](../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing.png)
 
-[WYTCH3 · 61](../../../../../studio/guides/lessons/ev3lessons/wytch3/61.webp) · [PDF 61](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=61)
+2 × `87082-71` · 1 × `87083-72` · 1 × `4185a-71`
 
-## 80 / 99
+**EN**
 
-**EN** · Fit black pins in holes 7 and 9 from the head end.
+1. Push a 4L axle with a stop through two grey pin blocks.
+2. Slide a grey pulley onto it, up to the first block.
 
-**NB** · Sett svarte pinner i hull 7 og 9 fra hodeenden.
+**NB**
 
-**RU** · Вставьте чёрные штифты в отверстия 7 и 9 от головы.
+1. Skyv en 4L-aksel med stopp gjennom to grå pinneblokker.
+2. Sett på en grå remskive, helt inn til den første blokken.
 
-**DE** · Setze schwarze Stifte in Loch 7 und 9 vom Kopfende.
+**RU**
 
-2 × `2780`
+1. Вставьте ось 4L с упором через два серых блока со штифтами.
+2. Наденьте серый шкив вплотную к первому блоку.
 
-![WYTCH3 · 80](steps/wytch3-reference-80.png)
+**DE**
 
-[WYTCH3 · 59](../../../../../studio/guides/lessons/ev3lessons/wytch3/59.webp) · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+1. Schiebe eine 4L-Achse mit Anschlag durch zwei graue Stiftblöcke.
+2. Setze eine graue Riemenscheibe bis an den ersten Block auf.
 
-## 81 / 99
+### 58 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-**EN** · Attach the long white panel with its tip towards the rotor.
+![58 · band](../../../../../studio/guides/lessons/cad-tracked/wytch3-band.png)
 
-**NB** · Fest det lange hvite panelet med spissen mot rotoren.
+1 × `belt4544143-4`
 
-**RU** · Установите длинную белую панель остриём к ротору.
+**EN**
 
-**DE** · Befestige das lange weiße Paneel mit der Spitze zum Rotor.
+1. Lay the red band in the groove of this pulley and let it hang down.
 
-1 × `64681`
+**NB**
 
-![WYTCH3 · 81](steps/wytch3-reference-81.png)
+1. Legg den røde strikken i sporet på denne remskiven og la den henge ned.
 
-[WYTCH3 · 59](../../../../../studio/guides/lessons/ev3lessons/wytch3/59.webp) · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+**RU**
 
-## 82 / 99
+1. Наденьте красную резинку в канавку этого шкива, пусть она свисает.
 
-**EN** · Start the face separately. Fit the 3L axle through the grey cross hole. Push three long pins sideways through the block with all collars on one side.
+**DE**
 
-**NB** · Bygg ansiktet for seg. Før 3L-akselen gjennom det grå krysshullet. Skyv tre lange pinner på tvers gjennom klossen med alle kragene på samme side.
+1. Lege den roten Gummiring in die Rille dieser Riemenscheibe und lass ihn herunterhängen.
 
-**RU** · Соберите лицо отдельно. Проденьте ось 3L через серое крестообразное отверстие. Вставьте поперёк блока три длинных штифта буртиками на одну сторону.
+### 59 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-**DE** · Baue das Gesicht separat. Stecke die 3L-Achse durch das graue Kreuzloch. Schiebe drei lange Stifte quer durch den Block. Alle Kragen liegen auf derselben Seite.
+![59 · blade-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-blade-join.png)
 
-1 × `63869` · 3 × `6558` · 1 × `4519`
+**EN**
 
-![WYTCH3 · 82](steps/wytch3-reference-82.png)
+1. Push the blade wheel onto the end of the axle. The yellow half bushes face the red band.
 
-[WYTCH3 · 63](../../../../../studio/guides/lessons/ev3lessons/wytch3/63.webp) · [PDF 63](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=63)
+**NB**
 
-## 83 / 99
+1. Skyv bladhjulet inn på enden av akselen. De gule halvbøssingene vender mot den røde strikken.
 
-**EN** · Fit two red blocks to the top two short pin ends. Push the short ends of two more long pins into their middle holes. The long ends face the neck.
+**RU**
 
-**NB** · Sett to røde klosser på de to øverste korte pinneendene. Sett de korte endene av to nye lange pinner i de midtre hullene. Langendene peker mot halsen.
+1. Наденьте колесо с лезвиями на конец оси. Жёлтые полувтулки обращены к красной резинке.
 
-**RU** · Наденьте два красных блока на два верхних коротких конца. Вставьте короткие концы ещё двух длинных штифтов в средние отверстия блоков. Длинные концы направьте к шее.
+**DE**
 
-**DE** · Stecke zwei rote Blöcke auf die oberen beiden kurzen Stiftenden. Setze die kurzen Enden zweier weiterer langer Stifte in die mittleren Löcher. Die langen Enden zeigen zum Hals.
+1. Schiebe das Klingenrad auf das Achsende. Die gelben Halbbuchsen zeigen zum roten Gummiring.
 
-2 × `42003` · 2 × `6558`
+### 60 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![WYTCH3 · 83](steps/wytch3-reference-83.png)
+![60 · bearing-beams](../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing-beams.png)
 
-[WYTCH3 · 64](../../../../../studio/guides/lessons/ev3lessons/wytch3/64.webp) · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=64)
+2 × `32523-0` · 2 × `2780-0`
 
-## 84 / 99
+**EN**
 
-**EN** · Slide the two blue ends through the hole at the upper bend of the spine and the adjacent end of its slot. Press on the two opposite blocks with the cross holes at the back.
+1. Press a 3L beam onto both pins of the block next to the pulley.
+2. Put a black pin in the middle hole of each beam.
 
-**NB** · Før de blå endene gjennom hullet i den øvre bøyen og den nærmeste enden av sporet. Sett på de to motsatte klossene med krysshullene bak.
+**NB**
 
-**RU** · Проденьте синие концы через отверстие верхнего изгиба спинки и ближний конец прорези. Поставьте два блока с другой стороны крестообразными отверстиями назад.
+1. Trykk en 3L-bjelke inn på hver pinne på blokken ved remskiven.
+2. Sett en svart pinne i det midterste hullet i hver bjelke.
 
-**DE** · Führe die blauen Enden durch das Loch am oberen Knick der Rückenstütze und das benachbarte Ende des Schlitzes. Setze die gegenüberliegenden Blöcke mit den Kreuzlöchern nach hinten auf.
+**RU**
 
-2 × `42003`
+1. Наденьте по балке 3L на оба штифта блока рядом со шкивом.
+2. Вставьте чёрный штифт в среднее отверстие каждой балки.
 
-![WYTCH3 · 84](steps/wytch3-reference-84.png)
+**DE**
 
-[WYTCH3 · 65](../../../../../studio/guides/lessons/ev3lessons/wytch3/65.webp) · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
+1. Drücke auf beide Stifte des Blocks neben der Riemenscheibe je einen 3L-Balken.
+2. Stecke in das mittlere Loch jedes Balkens einen schwarzen Stift.
 
-## 85 / 99
+### 61 · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=7)
 
-**EN** · Join each cheek tooth to a red elbow with a 2L axle. Point the teeth up and fit the elbows to the bottom blue pin.
+![61 · handle-start](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-start.png)
 
-**NB** · Koble hver kinnspiss til en rød vinkelkobling med en 2L-aksel. La spissene peke opp og sett koblingene på den nederste blå pinnen.
+2 × `6558-1` · 1 × `60484-0` · 1 × `32278-0`
 
-**RU** · Соедините каждый зубец щеки с красным уголком осью 2L. Направьте зубцы вверх и наденьте уголки на нижний синий штифт.
+**EN**
 
-**DE** · Verbinde jeden Wangenzahn mit einer 2L-Achse mit einem roten Winkel. Richte die Spitzen nach oben und stecke die Winkel auf den unteren blauen Stift.
+1. Push two long blue pins through the last two holes of a 15L beam.
+2. Press a T beam onto them. Its stem points down.
 
-2 × `6536` · 2 × `32062` · 2 × `41669`
+**NB**
 
-![WYTCH3 · 85](steps/wytch3-reference-85.png)
+1. Skyv to lange blå pinner gjennom de to siste hullene i en 15L-bjelke.
+2. Trykk en T-bjelke inn på dem. Stammen peker ned.
 
-[WYTCH3 · 68](../../../../../studio/guides/lessons/ev3lessons/wytch3/68.webp) · [PDF 68](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=68)
+**RU**
 
-## 86 / 99
+1. Вставьте два длинных синих штифта в два крайних отверстия балки 15L.
+2. Наденьте на них Т-образную балку. Её ножка смотрит вниз.
 
-**EN** · Push the angled chin onto the lower end of the grey axle. Key the pointed nose onto the upper end facing forwards.
+**DE**
 
-**NB** · Skyv den vinklede haken på nedre ende av den grå akselen. Fest den spisse nesen øverst med spissen fremover.
+1. Schiebe zwei lange blaue Stifte durch die letzten beiden Löcher eines 15L-Balkens.
+2. Drücke einen T-Balken darauf. Sein Steg zeigt nach unten.
 
-**RU** · Установите изогнутый подбородок на нижний конец серой оси. Сверху наденьте нос остриём вперёд.
+### 62 · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
 
-**DE** · Schiebe das abgewinkelte Kinn auf das untere Ende der grauen Achse. Setze oben die Nase mit der Spitze nach vorne auf.
+![62 · handle-bearing](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-bearing.png)
 
-1 × `32192` · 1 × `41669`
+1 × `60484-0`
 
-![WYTCH3 · 86](steps/wytch3-reference-86.png)
+**EN**
 
-[WYTCH3 · 70](../../../../../studio/guides/lessons/ev3lessons/wytch3/70.webp) · [PDF 70](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=70)
+1. Push the free block of the blade unit into the end hole of the T beam.
+2. Press the second T beam on from the other side.
 
-## 87 / 99
+**NB**
 
-**EN** · Set grey eye sockets above both pairs of rear cross holes, open ends facing forwards. Push a 5L axle down through each socket and both red blocks. Leave 2L above.
+1. Skyv den ledige blokken på bladenheten inn i endehullet på T-bjelken.
+2. Trykk den andre T-bjelken på fra den andre siden.
 
-**NB** · Plasser de grå øyeholderne over begge parene med bakre krysshull. Vend de åpne endene fremover. Skyv en 5L-aksel ned gjennom hver holder og begge røde klosser. La 2L stikke opp.
+**RU**
 
-**RU** · Установите серые держатели глаз над обеими парами задних крестообразных отверстий, открытыми концами вперёд. Проденьте ось 5L вниз через каждый держатель и оба красных блока. Сверху оставьте 2L.
+1. Вставьте свободный блок узла с лезвиями в крайнее отверстие Т-образной балки.
+2. С другой стороны наденьте вторую Т-образную балку.
 
-**DE** · Setze die grauen Augenhalter über beide Paare hinterer Kreuzlöcher. Die Öffnungen zeigen nach vorne. Drücke je eine 5L-Achse von oben durch Halter und beide roten Blöcke. Lass oben 2L überstehen.
+**DE**
 
-2 × `32039` · 2 × `32073`
+1. Stecke den freien Block der Klingeneinheit in das Endloch des T-Balkens.
+2. Drücke den zweiten T-Balken von der anderen Seite auf.
 
-![WYTCH3 · 87](steps/wytch3-reference-87.png)
+### 63 · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
 
-[WYTCH3 · 73](../../../../../studio/guides/lessons/ev3lessons/wytch3/73.webp) · [PDF 73](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=73)
+![63 · handle-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-pins.png)
 
-## 88 / 99
+4 × `2780-0`
 
-**EN** · Make the eyes separately. Push both 3L axles through the red bridge. Fit yellow half bushes flush with the front ends.
+**EN**
 
-**NB** · Bygg øynene for seg. Før begge 3L-akslene gjennom den røde broen. Fest gule halvbøssinger i flukt med akselendene foran.
+1. Put two more black pins in each side: one in the 3L beam and one in the T beam.
 
-**RU** · Соберите глаза отдельно. Вставьте две оси 3L в красную перемычку. Поставьте жёлтые полувтулки заподлицо с передними концами.
+**NB**
 
-**DE** · Baue die Augen separat. Schiebe beide 3L-Achsen durch die rote Brücke. Schließe die vorderen Enden bündig mit gelben Halbbuchsen ab.
+1. Sett to svarte pinner til i hver side: én i 3L-bjelken og én i T-bjelken.
 
-1 × `32184` · 2 × `4519` · 2 × `32123a`
+**RU**
 
-![WYTCH3 · 88](steps/wytch3-reference-88.png)
+1. С каждой стороны вставьте ещё два чёрных штифта: один в балку 3L и один в Т-образную балку.
 
-[WYTCH3 · 75](../../../../../studio/guides/lessons/ev3lessons/wytch3/75.webp) · [PDF 75](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=75)
+**DE**
 
-## 89 / 99
+1. Stecke auf jeder Seite zwei weitere schwarze Stifte ein: einen in den 3L-Balken und einen in den T-Balken.
 
-**EN** · Pin the small red elbow to the top of the bridge. Press both grey axles into the eye sockets. Leave a half-stud gap in front of the sockets.
+### 64 · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=9)
 
-**NB** · Fest den lille røde vinkelkoblingen oppå broen. Skyv begge grå aksler inn i øyeholderne. La det være en halv knott mellom holderne og broen.
+![64 · handle-angle](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-angle.png)
 
-**RU** · Закрепите малый красный уголок сверху перемычки. Вставьте обе серые оси в держатели глаз. Оставьте перед держателями зазор в полмодуля.
+1 × `32526-0`
 
-**DE** · Befestige den kleinen roten Winkel oben auf der Brücke. Drücke beide grauen Achsen in die Augenhalterungen. Lass vor den Halterungen eine halbe Noppenlänge frei.
+**EN**
 
-1 × `2780` · 1 × `6536`
+1. Press an L beam onto the three pins on this side. Its long arm points down.
 
-![WYTCH3 · 89](steps/wytch3-reference-89.png)
+**NB**
 
-[WYTCH3 · 78](../../../../../studio/guides/lessons/ev3lessons/wytch3/78.webp) · [PDF 78](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=78)
+1. Trykk en L-bjelke inn på de tre pinnene på denne siden. Den lange armen peker ned.
 
-## 90 / 99
+**RU**
 
-**EN** · Fit the two red hat mounts over the grey shafts. Insert blue axle pins at the front, round tips up.
+1. Наденьте Г-образную балку на три штифта с этой стороны. Длинное плечо смотрит вниз.
 
-**NB** · Sett de to røde hattefestene på de grå akslene. Sett blå akselpinner foran med de runde endene opp.
+**DE**
 
-**RU** · Наденьте два красных крепления шляпы на серые оси. Спереди вставьте синие штифты круглыми концами вверх.
+1. Drücke einen L-Balken auf die drei Stifte dieser Seite. Der lange Arm zeigt nach unten.
 
-**DE** · Setze die beiden roten Huthalter auf die grauen Achsen. Stecke vorne blaue Achsstifte mit den runden Enden nach oben ein.
+### 65 · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=10)
 
-2 × `32184` · 2 × `43093`
+![65 · broom-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-mount.png)
 
-![WYTCH3 · 90](steps/wytch3-reference-90.png)
+**EN**
 
-[WYTCH3 · 81](../../../../../studio/guides/lessons/ev3lessons/wytch3/81.webp) · [PDF 81](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=81)
+1. Slide the broom over the medium motor. The L beam fits onto its two black pins.
+2. Hook the red band over the pulley on the motor.
 
-## 91 / 99
+**NB**
 
-**EN** · Centre one black 9L beam across the front blue pins and the other across the rear axles. Use holes 4 and 6 in both.
+1. Skyv kosten inn over den mellomstore motoren. L-bjelken går inn på de to svarte pinnene.
+2. Hekt den røde strikken over remskiven på motoren.
 
-**NB** · Sentrer én svart 9L-bjelke på de fremre blå pinnene og en annen på de bakre akslene. Bruk hull 4 og 6 på begge.
+**RU**
 
-**RU** · Установите одну чёрную балку 9L на передние синие штифты, вторую на задние оси. На обеих используйте отверстия 4 и 6.
+1. Наденьте метлу поверх среднего мотора. Г-образная балка садится на два чёрных штифта.
+2. Накиньте красную резинку на шкив мотора.
 
-**DE** · Zentriere je einen schwarzen 9L-Balken auf den vorderen blauen Stiften und auf den hinteren Achsen. Nutze jeweils Loch 4 und 6.
+**DE**
 
-2 × `40490`
+1. Schiebe den Besen über den mittleren Motor. Der L-Balken sitzt auf den zwei schwarzen Stiften.
+2. Lege den roten Gummiring über die Riemenscheibe am Motor.
 
-![WYTCH3 · 91](steps/wytch3-reference-91.png)
+### 66 · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=10)
 
-[WYTCH3 · 82](../../../../../studio/guides/lessons/ev3lessons/wytch3/82.webp) · [PDF 82](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=82)
+![66 · broom-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-lock.png)
 
-## 92 / 99
+1 × `32526-0`
 
-**EN** · Put black pins down through holes 1, 3, 5 and 7 of a 7L. Seat the middle pins on the ends of the two 9L beams.
+**EN**
 
-**NB** · Sett svarte pinner ned i hull 1, 3, 5 og 7 på en 7L. Sett de midtre pinnene i endene på de to 9L-bjelkene.
+1. Press the other L beam onto the five pins on the opposite side.
+2. Turn the blades by hand. The band must run freely.
 
-**RU** · Вставьте чёрные штифты вниз в отверстия 1, 3, 5 и 7 балки 7L. Установите средние штифты в концы обеих балок 9L.
+**NB**
 
-**DE** · Stecke schwarze Stifte nach unten in Loch 1, 3, 5 und 7 eines 7L-Balkens. Setze die mittleren Stifte in die Enden der beiden 9L-Balken.
+1. Trykk den andre L-bjelken inn på de fem pinnene på motsatt side.
+2. Drei bladene for hånd. Strikken skal gå fritt.
 
-1 × `32524` · 4 × `2780`
+**RU**
 
-![WYTCH3 · 92](steps/wytch3-reference-92.png)
+1. Наденьте вторую Г-образную балку на пять штифтов с другой стороны.
+2. Проверните лезвия рукой. Резинка должна идти свободно.
 
-[WYTCH3 · 90](../../../../../studio/guides/lessons/ev3lessons/wytch3/90.webp) · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+**DE**
 
-## 93 / 99
+1. Drücke den anderen L-Balken auf die fünf Stifte der Gegenseite.
+2. Drehe die Klingen von Hand. Der Gummiring muss frei laufen.
 
-**EN** · Put black pins down through holes 1, 3, 5 and 7 of a 7L. Seat the middle pins on the ends of the two 9L beams.
+## Broom handle · Kosteskaft · Черенок метлы · Besenstiel
 
-**NB** · Sett svarte pinner ned i hull 1, 3, 5 og 7 på en 7L. Sett de midtre pinnene i endene på de to 9L-bjelkene.
+### 67 · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=12)
 
-**RU** · Вставьте чёрные штифты вниз в отверстия 1, 3, 5 и 7 балки 7L. Установите средние штифты в концы обеих балок 9L.
+![67 · stick-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first.png)
 
-**DE** · Stecke schwarze Stifte nach unten in Loch 1, 3, 5 und 7 eines 7L-Balkens. Setze die mittleren Stifte in die Enden der beiden 9L-Balken.
+2 × `6558-1` · 1 × `32524-0`
 
-1 × `32524` · 4 × `2780`
+**EN**
 
-![WYTCH3 · 93](steps/wytch3-reference-93.png)
+1. Push a long blue pin into each end hole of a 7L beam until it is level on the back.
 
-[WYTCH3 · 90](../../../../../studio/guides/lessons/ev3lessons/wytch3/90.webp) · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+**NB**
 
-## 94 / 99
+1. Skyv en lang blå pinne inn i hvert endehull på en 7L-bjelke til den er i flukt med baksiden.
 
-**EN** · Close the rectangular brim from underneath. Press one 9L onto each pair of free corner pins.
+**RU**
 
-**NB** · Lukk den rektangulære hattebremmen fra undersiden. Trykk en 9L på hvert par med ledige hjørnepinner.
+1. Вставьте по длинному синему штифту в крайние отверстия балки 7L заподлицо с обратной стороной.
 
-**RU** · Замкните прямоугольные поля шляпы снизу. На каждую пару свободных угловых штифтов наденьте балку 9L.
+**DE**
 
-**DE** · Schließe die rechteckige Hutkrempe von unten. Drücke je einen 9L-Balken auf ein Paar freier Eckstifte.
+1. Stecke in jedes Endloch eines 7L-Balkens einen langen blauen Stift, bis er hinten bündig ist.
 
-2 × `40490`
+### 68 · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=13)
 
-![WYTCH3 · 94](steps/wytch3-reference-94.png)
+![68 · stick-first-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first-join.png)
 
-[WYTCH3 · 94](../../../../../studio/guides/lessons/ev3lessons/wytch3/94.webp) · [PDF 94](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=94)
+1 × `6558-1`
 
-## 95 / 99
+**EN**
 
-**EN** · Place four black pins upright. Use holes 2 and 3 in both middle rails, counting inwards from this side.
+1. Push both pins into the broom handle, into holes 3 and 9 counted from the blades.
+2. Put another long blue pin in the last hole of the handle. It sticks out equally on both sides.
 
-**NB** · Sett fire svarte pinner loddrett. Bruk hull 2 og 3 i begge midtbjelkene, telt innover fra denne siden.
+**NB**
 
-**RU** · Поставьте четыре чёрных штифта вертикально. Займите отверстия 2 и 3 обеих средних балок, считая от этого края.
+1. Skyv begge pinnene inn i kosteskaftet, i hull 3 og 9 talt fra bladene.
+2. Sett en lang blå pinne til i det siste hullet i skaftet. Den stikker like langt ut på begge sider.
 
-**DE** · Setze vier schwarze Stifte senkrecht ein. Nutze bei beiden mittleren Balken Loch 2 und 3 von dieser Seite aus.
+**RU**
 
-4 × `2780`
+1. Вставьте оба штифта в черенок метлы, в отверстия 3 и 9, считая от лезвий.
+2. Вставьте ещё один длинный синий штифт в последнее отверстие черенка. Он выступает одинаково с обеих сторон.
 
-![WYTCH3 · 95](steps/wytch3-reference-95.png)
+**DE**
 
-[WYTCH3 · 84](../../../../../studio/guides/lessons/ev3lessons/wytch3/84.webp) · [PDF 84](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=84)
+1. Stecke beide Stifte in den Besenstiel, in die Löcher 3 und 9, von den Klingen aus gezählt.
+2. Stecke einen weiteren langen blauen Stift in das letzte Loch des Stiels. Er steht auf beiden Seiten gleich weit vor.
 
-## 96 / 99
+### 69 · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=14)
 
-**EN** · Place four black pins upright. Use holes 2 and 3 in both middle rails, counting inwards from this side.
+![69 · stick-second](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-second.png)
 
-**NB** · Sett fire svarte pinner loddrett. Bruk hull 2 og 3 i begge midtbjelkene, telt innover fra denne siden.
+1 × `32524-0`
 
-**RU** · Поставьте четыре чёрных штифта вертикально. Займите отверстия 2 и 3 обеих средних балок, считая от этого края.
+**EN**
 
-**DE** · Setze vier schwarze Stifte senkrecht ein. Nutze bei beiden mittleren Balken Loch 2 und 3 von dieser Seite aus.
+1. Press another 7L beam onto the same two pins from the other side.
 
-4 × `2780`
+**NB**
 
-![WYTCH3 · 96](steps/wytch3-reference-96.png)
+1. Trykk en ny 7L-bjelke inn på de samme to pinnene fra den andre siden.
 
-[WYTCH3 · 84](../../../../../studio/guides/lessons/ev3lessons/wytch3/84.webp) · [PDF 84](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=84)
+**RU**
 
-## 97 / 99
+1. Наденьте вторую балку 7L на эти же два штифта с другой стороны.
 
-**EN** · Work off the brim. Pair the white panels with their smooth sides out. Insert the short ends of long pins from inside at the lowest of the three side holes.
+**DE**
 
-**NB** · Arbeid separat fra bremmen. Sett sammen de hvite panelene med glatt side ut. Sett de korte endene av lange pinner innenfra i det nederste av de tre sidehullene.
+1. Drücke einen weiteren 7L-Balken von der anderen Seite auf dieselben zwei Stifte.
 
-**RU** · Собирайте тулью отдельно. Поставьте белые панели гладкой стороной наружу. Изнутри вставьте короткие концы длинных штифтов в нижние из трёх боковых отверстий.
+### 70 · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=16)
 
-**DE** · Baue die Hutkrone separat. Stelle die weißen Paneele mit der glatten Seite nach außen zusammen. Setze die kurzen Enden langer Stifte von innen in das unterste der drei seitlichen Löcher.
+![70 · stick-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long.png)
 
-1 × `64391` · 2 × `6558` · 1 × `64683`
+3 × `6558-1` · 2 × `32278-0`
 
-![WYTCH3 · 97](steps/wytch3-reference-97.png)
+**EN**
 
-[WYTCH3 · 85](../../../../../studio/guides/lessons/ev3lessons/wytch3/85.webp) · [PDF 85](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=85)
+1. Push long blue pins into holes 1, 7 and 15 of a 15L beam until they are level on the back.
+2. Press another 15L beam onto the pins in holes 7 and 15. It sticks out at the end.
 
-## 98 / 99
+**NB**
 
-**EN** · Build the two 7L ribs separately. Pin their upper ends to opposite ends of a 3L. Spread the lower ends to fit over the two long pins.
+1. Skyv lange blå pinner inn i hull 1, 7 og 15 på en 15L-bjelke til de er i flukt med baksiden.
+2. Trykk en ny 15L-bjelke inn på pinnene i hull 7 og 15. Den stikker ut i enden.
 
-**NB** · Bygg de to 7L-spilene for seg. Fest de øvre endene til hver sin ende av en 3L. Spre de nedre endene så de passer over de to lange pinnene.
+**RU**
 
-**RU** · Отдельно соберите два ребра 7L. Прикрепите их верхние концы к краям балки 3L. Разведите нижние концы под два длинных штифта.
+1. Вставьте длинные синие штифты в отверстия 1, 7 и 15 балки 15L заподлицо с обратной стороной.
+2. Наденьте другую балку 15L на штифты в отверстиях 7 и 15. Она выступает за конец.
 
-**DE** · Baue die beiden 7L-Streben separat. Befestige die oberen Enden an den Enden eines 3L-Balkens. Spreize die unteren Enden passend für die beiden langen Stifte.
+**DE**
 
-1 × `32523` · 2 × `32524` · 2 × `2780`
+1. Stecke lange blaue Stifte in die Löcher 1, 7 und 15 eines 15L-Balkens, bis sie hinten bündig sind.
+2. Drücke einen weiteren 15L-Balken auf die Stifte in den Löchern 7 und 15. Er steht am Ende vor.
 
-![WYTCH3 · 98](steps/wytch3-reference-98.png)
+### 71 · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=17)
 
-[WYTCH3 · 87](../../../../../studio/guides/lessons/ev3lessons/wytch3/87.webp) · [PDF 87](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=87)
+![71 · stick-long-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long-join.png)
 
-## 99 / 99
+**EN**
 
-**EN** · Press the ribs onto the pins. Close the crown with the remaining white panels. Lower it onto all eight brim pins. Check the uncovered joints by hand. Leave the EV3 off.
+1. Press this unit onto the side of the handle. The two inner 15L beams meet end to end.
 
-**NB** · Trykk spilene på pinnene. Lukk hatten med de siste hvite panelene. Senk den ned på alle åtte pinnene i bremmen. Kontroller festene for hånd. La EV3 være avslått.
+**NB**
 
-**RU** · Наденьте рёбра на штифты. Закройте тулью оставшимися белыми панелями. Опустите её на все восемь штифтов полей. Проверьте доступные соединения вручную. Не включайте EV3.
+1. Trykk denne enheten inn på siden av skaftet. De to innerste 15L-bjelkene møtes ende mot ende.
 
-**DE** · Drücke die Streben auf die Stifte. Schließe die Krone mit den übrigen weißen Paneelen. Senke sie auf alle acht Stifte der Krempe ab. Prüfe die zugänglichen Verbindungen von Hand. Lass den EV3 aus.
+**RU**
 
-1 × `64683` · 1 × `64391`
+1. Прижмите этот узел к боку черенка. Две внутренние балки 15L встречаются торцами.
 
-![WYTCH3 · 99](steps/wytch3-reference-99.png)
+**DE**
 
-[WYTCH3 · 97](../../../../../studio/guides/lessons/ev3lessons/wytch3/97.webp) · [PDF 97](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=97)
+1. Drücke diese Einheit seitlich auf den Stiel. Die beiden inneren 15L-Balken stoßen aneinander.
 
-© 2020 EV3Lessons.com · Ahmad Sahar, Tomafuwi Productions. Brick Studio · LDraw reconstruction and new instructions · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Parts library](https://library.ldraw.org/).
-TRACK3R · [Philippe Hurbain](https://library.ldraw.org/omr/sets/1018) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · adapted chassis.
+### 72 · [PDF 19](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=19)
+
+![72 · stick-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-close.png)
+
+1 × `32278-0`
+
+**EN**
+
+1. Press the last 15L beam onto the four blue pins from the other side.
+
+**NB**
+
+1. Trykk den siste 15L-bjelken inn på de fire blå pinnene fra den andre siden.
+
+**RU**
+
+1. Наденьте последнюю балку 15L на четыре синих штифта с другой стороны.
+
+**DE**
+
+1. Drücke den letzten 15L-Balken von der anderen Seite auf die vier blauen Stifte.
+
+## Back · Rygg · Спина · Rücken
+
+### 73 · [PDF 21](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=21)
+
+![73 · spine-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-pins.png)
+
+2 × `6558-1` · 1 × `32009-0`
+
+**EN**
+
+1. Push two long blue pins through the long arm of a double bent beam: the last hole and the third from the end.
+2. They stick out equally on both sides.
+
+**NB**
+
+1. Skyv to lange blå pinner gjennom den lange armen på en dobbeltbøyd bjelke: det siste hullet og det tredje fra enden.
+2. De stikker like langt ut på begge sider.
+
+**RU**
+
+1. Вставьте два длинных синих штифта в длинное плечо дважды изогнутой балки: в последнее отверстие и в третье с конца.
+2. Они выступают одинаково с обеих сторон.
+
+**DE**
+
+1. Schiebe zwei lange blaue Stifte durch den langen Arm eines doppelt gebogenen Balkens: letztes Loch und drittes vom Ende.
+2. Sie stehen auf beiden Seiten gleich weit vor.
+
+### 74 · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=22)
+
+![74 · spine-rails](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-rails.png)
+
+2 × `40490-0`
+
+**EN**
+
+1. Press a 9L beam onto both pins on each side. The other ends point away from the bend.
+
+**NB**
+
+1. Trykk en 9L-bjelke inn på begge pinnene på hver side. De andre endene peker bort fra bøyen.
+
+**RU**
+
+1. С каждой стороны наденьте на оба штифта балку 9L. Другие концы смотрят в сторону от изгиба.
+
+**DE**
+
+1. Drücke auf jeder Seite einen 9L-Balken auf beide Stifte. Die anderen Enden zeigen vom Knick weg.
+
+### 75 · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=22)
+
+![75 · spine-side](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-side.png)
+
+2 × `2780-0` · 1 × `32271-0`
+
+**EN**
+
+1. Put a black pin in the second hole from the free end of one 9L beam.
+2. Press a 3 × 7 bent beam onto it.
+3. Put another black pin in the end hole of the short arm, pointing inwards.
+
+**NB**
+
+1. Sett en svart pinne i det andre hullet fra den frie enden på den ene 9L-bjelken.
+2. Trykk en 3 × 7 bøyd bjelke inn på den.
+3. Sett en ny svart pinne i endehullet på den korte armen, vendt innover.
+
+**RU**
+
+1. Вставьте чёрный штифт во второе отверстие от свободного конца одной балки 9L.
+2. Наденьте на него изогнутую балку 3 × 7.
+3. Вставьте ещё один чёрный штифт в крайнее отверстие короткого плеча, концом внутрь.
+
+**DE**
+
+1. Stecke einen schwarzen Stift in das zweite Loch vom freien Ende eines 9L-Balkens.
+2. Drücke einen 3 × 7 Winkelbalken darauf.
+3. Stecke einen weiteren schwarzen Stift nach innen in das Endloch des kurzen Arms.
+
+### 76 · [PDF 23](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=23)
+
+![76 · spine-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-mount.png)
+
+**EN**
+
+1. Push the free pin into the 7L beam on the handle, in the second hole from its front end.
+2. The bent top of the back points to the front.
+
+**NB**
+
+1. Skyv den frie pinnen inn i 7L-bjelken på skaftet, i det andre hullet fra den fremre enden.
+2. Den bøyde toppen av ryggen peker fremover.
+
+**RU**
+
+1. Вставьте свободный штифт в балку 7L на черенке, во второе отверстие от её переднего конца.
+2. Изогнутый верх спины смотрит вперёд.
+
+**DE**
+
+1. Stecke den freien Stift in den 7L-Balken am Stiel, in das zweite Loch von dessen vorderem Ende.
+2. Das gebogene obere Ende des Rückens zeigt nach vorn.
+
+### 77 · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=24)
+
+![77 · spine-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-lock.png)
+
+2 × `2780-0` · 1 × `32271-0`
+
+**EN**
+
+1. Put black pins in the same two places on the other side.
+2. Press the second 3 × 7 bent beam onto both.
+
+**NB**
+
+1. Sett svarte pinner på de samme to stedene på den andre siden.
+2. Trykk den andre 3 × 7 bøyde bjelken inn på begge.
+
+**RU**
+
+1. Вставьте чёрные штифты в те же два места с другой стороны.
+2. Наденьте на них вторую изогнутую балку 3 × 7.
+
+**DE**
+
+1. Stecke auf der anderen Seite schwarze Stifte an dieselben zwei Stellen.
+2. Drücke den zweiten 3 × 7 Winkelbalken auf beide.
+
+## Legs · Bein · Ноги · Beine
+
+### 78 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
+
+![78 · leg-a-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-pins.png)
+
+5 × `2780-0` · 1 × `32316-0`
+
+**EN**
+
+1. Put four black pins in a 5L beam, all on one side. Leave the middle hole free.
+2. Put a fifth black pin in the middle hole from the other side.
+
+**NB**
+
+1. Sett fire svarte pinner i en 5L-bjelke, alle på samme side. La det midterste hullet stå åpent.
+2. Sett en femte svart pinne i det midterste hullet fra den andre siden.
+
+**RU**
+
+1. Вставьте в балку 5L четыре чёрных штифта с одной стороны. Среднее отверстие оставьте свободным.
+2. Вставьте пятый чёрный штифт в среднее отверстие с другой стороны.
+
+**DE**
+
+1. Stecke vier schwarze Stifte auf einer Seite in einen 5L-Balken. Lass das mittlere Loch frei.
+2. Stecke einen fünften schwarzen Stift von der anderen Seite in das mittlere Loch.
+
+### 79 · [PDF 28](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=28)
+
+![79 · leg-a-bend](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-bend.png)
+
+1 × `32140-0` · 1 × `32009-0` · 1 × `4519-71`
+
+**EN**
+
+1. Press an L beam onto two pins and the short arm of a double bent beam onto the other two.
+2. Push a 3L axle through the cross hole from outside until it is level.
+
+**NB**
+
+1. Trykk en L-bjelke inn på to av pinnene og den korte armen på en dobbeltbøyd bjelke inn på de to andre.
+2. Skyv en 3L-aksel gjennom krysshullet utenfra til den er i flukt.
+
+**RU**
+
+1. Наденьте на два штифта Г-образную балку, а на два других — короткое плечо дважды изогнутой балки.
+2. Вставьте снаружи в крестовое отверстие ось 3L заподлицо.
+
+**DE**
+
+1. Drücke einen L-Balken auf zwei Stifte und den kurzen Arm eines doppelt gebogenen Balkens auf die anderen beiden.
+2. Schiebe von außen eine 3L-Achse bündig in das Kreuzloch.
+
+### 80 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
+
+![80 · leg-a-ankle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-ankle.png)
+
+2 × `43093-1` · 1 × `6536-4` · 1 × `42003-4`
+
+**EN**
+
+1. Push a blue pin into each round hole of a red 3L cross block, one from each side, round end first.
+2. Press a red 2L cross block onto the pin in the middle.
+
+**NB**
+
+1. Skyv en blå pinne inn i hvert av de runde hullene på en rød 3L-kryssblokk, én fra hver side, med den runde enden først.
+2. Trykk en rød 2L-kryssblokk inn på pinnen i midten.
+
+**RU**
+
+1. Вставьте в круглые отверстия красного крестового блока 3L по синему штифту, по одному с каждой стороны, круглым концом внутрь.
+2. Наденьте красный крестовой блок 2L на средний штифт.
+
+**DE**
+
+1. Stecke in jedes runde Loch eines roten 3L-Kreuzblocks einen blauen Stift, je einen von jeder Seite, rundes Ende voran.
+2. Drücke einen roten 2L-Kreuzblock auf den mittleren Stift.
+
+### 81 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
+
+![81 · leg-a-toe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-toe.png)
+
+2 × `43093-1` · 1 × `41669-4` · 1 × `32291-4`
+
+**EN**
+
+1. Push two blue pins into a red 2 × 2 cross block, round end first.
+2. Push a red tooth onto one of them as shown.
+
+**NB**
+
+1. Skyv to blå pinner inn i en rød 2 × 2 kryssblokk med den runde enden først.
+2. Skyv en rød tann inn på den ene, som vist.
+
+**RU**
+
+1. Вставьте два синих штифта круглым концом в красный крестовой блок 2 × 2.
+2. Наденьте на один из них красный зубец, как на рисунке.
+
+**DE**
+
+1. Stecke zwei blaue Stifte mit dem runden Ende voran in einen roten 2 × 2 Kreuzblock.
+2. Schiebe wie gezeigt einen roten Zahn auf einen davon.
+
+### 82 · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=27)
+
+![82 · leg-a-shoe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe.png)
+
+**EN**
+
+1. Push the free blue pin up into the cross hole of the 3L block.
+
+**NB**
+
+1. Skyv den frie blå pinnen opp i krysshullet på 3L-blokken.
+
+**RU**
+
+1. Вставьте свободный синий штифт снизу в крестовое отверстие блока 3L.
+
+**DE**
+
+1. Schiebe den freien blauen Stift von unten in das Kreuzloch des 3L-Blocks.
+
+### 83 · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=27)
+
+![83 · leg-a-shoe-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe-axle.png)
+
+1 × `32062-4`
+
+**EN**
+
+1. Push a red 2L axle through both small red blocks from the heel until it is level.
+
+**NB**
+
+1. Skyv en rød 2L-aksel gjennom begge de små røde blokkene fra hælen til den er i flukt.
+
+**RU**
+
+1. Вставьте со стороны пятки красную ось 2L через оба малых красных блока заподлицо.
+
+**DE**
+
+1. Schiebe von der Ferse eine rote 2L-Achse bündig durch die beiden kleinen roten Blöcke.
+
+### 84 · [PDF 28](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=28)
+
+![84 · leg-a-foot](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-foot.png)
+
+**EN**
+
+1. Push the last blue pin into the end of the long arm. The tooth points the same way as the L beam.
+
+**NB**
+
+1. Skyv den siste blå pinnen inn i enden av den lange armen. Tannen peker samme vei som L-bjelken.
+
+**RU**
+
+1. Вставьте последний синий штифт в конец длинного плеча. Зубец смотрит в ту же сторону, что и Г-образная балка.
+
+**DE**
+
+1. Stecke den letzten blauen Stift in das Ende des langen Arms. Der Zahn zeigt in dieselbe Richtung wie der L-Balken.
+
+### 85 · [PDF 29](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=29)
+
+![85 · leg-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-mount.png)
+
+**EN**
+
+1. Push the 3L axle into the lowest hole of the back and the black pin into the broom handle.
+2. The red tooth points to the front.
+
+**NB**
+
+1. Skyv 3L-akselen inn i det nederste hullet i ryggen og den svarte pinnen inn i kosteskaftet.
+2. Den røde tannen peker fremover.
+
+**RU**
+
+1. Вставьте ось 3L в нижнее отверстие спины, а чёрный штифт — в черенок метлы.
+2. Красный зубец смотрит вперёд.
+
+**DE**
+
+1. Schiebe die 3L-Achse in das unterste Loch des Rückens und den schwarzen Stift in den Besenstiel.
+2. Der rote Zahn zeigt nach vorn.
+
+### 86 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
+
+![86 · leg-b-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-pins.png)
+
+5 × `2780-0` · 1 × `32316-0`
+
+**EN**
+
+1. Build the other leg as a mirror image.
+2. Put four black pins in a 5L beam, all on one side. Leave the middle hole free.
+3. Put a fifth black pin in the middle hole from the other side.
+
+**NB**
+
+1. Bygg det andre beinet speilvendt.
+2. Sett fire svarte pinner i en 5L-bjelke, alle på samme side. La det midterste hullet stå åpent.
+3. Sett en femte svart pinne i det midterste hullet fra den andre siden.
+
+**RU**
+
+1. Соберите вторую ногу зеркально.
+2. Вставьте в балку 5L четыре чёрных штифта с одной стороны. Среднее отверстие оставьте свободным.
+3. Вставьте пятый чёрный штифт в среднее отверстие с другой стороны.
+
+**DE**
+
+1. Baue das andere Bein spiegelverkehrt.
+2. Stecke vier schwarze Stifte auf einer Seite in einen 5L-Balken. Lass das mittlere Loch frei.
+3. Stecke einen fünften schwarzen Stift von der anderen Seite in das mittlere Loch.
+
+### 87 · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=33)
+
+![87 · leg-b-bend](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-bend.png)
+
+1 × `32140-0` · 1 × `32009-0` · 1 × `4519-71`
+
+**EN**
+
+1. Press an L beam onto two pins and the short arm of a double bent beam onto the other two.
+2. Push a 3L axle through the cross hole from outside until it is level.
+
+**NB**
+
+1. Trykk en L-bjelke inn på to av pinnene og den korte armen på en dobbeltbøyd bjelke inn på de to andre.
+2. Skyv en 3L-aksel gjennom krysshullet utenfra til den er i flukt.
+
+**RU**
+
+1. Наденьте на два штифта Г-образную балку, а на два других — короткое плечо дважды изогнутой балки.
+2. Вставьте снаружи в крестовое отверстие ось 3L заподлицо.
+
+**DE**
+
+1. Drücke einen L-Balken auf zwei Stifte und den kurzen Arm eines doppelt gebogenen Balkens auf die anderen beiden.
+2. Schiebe von außen eine 3L-Achse bündig in das Kreuzloch.
+
+### 88 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
+
+![88 · leg-b-ankle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-ankle.png)
+
+2 × `43093-1` · 1 × `6536-4` · 1 × `42003-4`
+
+**EN**
+
+1. Push a blue pin into each round hole of a red 3L cross block, one from each side, round end first.
+2. Press a red 2L cross block onto the pin in the middle.
+
+**NB**
+
+1. Skyv en blå pinne inn i hvert av de runde hullene på en rød 3L-kryssblokk, én fra hver side, med den runde enden først.
+2. Trykk en rød 2L-kryssblokk inn på pinnen i midten.
+
+**RU**
+
+1. Вставьте в круглые отверстия красного крестового блока 3L по синему штифту, по одному с каждой стороны, круглым концом внутрь.
+2. Наденьте красный крестовой блок 2L на средний штифт.
+
+**DE**
+
+1. Stecke in jedes runde Loch eines roten 3L-Kreuzblocks einen blauen Stift, je einen von jeder Seite, rundes Ende voran.
+2. Drücke einen roten 2L-Kreuzblock auf den mittleren Stift.
+
+### 89 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
+
+![89 · leg-b-toe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-toe.png)
+
+2 × `43093-1` · 1 × `41669-4` · 1 × `32291-4`
+
+**EN**
+
+1. Push two blue pins into a red 2 × 2 cross block, round end first.
+2. Push a red tooth onto one of them as shown.
+
+**NB**
+
+1. Skyv to blå pinner inn i en rød 2 × 2 kryssblokk med den runde enden først.
+2. Skyv en rød tann inn på den ene, som vist.
+
+**RU**
+
+1. Вставьте два синих штифта круглым концом в красный крестовой блок 2 × 2.
+2. Наденьте на один из них красный зубец, как на рисунке.
+
+**DE**
+
+1. Stecke zwei blaue Stifte mit dem runden Ende voran in einen roten 2 × 2 Kreuzblock.
+2. Schiebe wie gezeigt einen roten Zahn auf einen davon.
+
+### 90 · [PDF 32](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=32)
+
+![90 · leg-b-shoe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe.png)
+
+**EN**
+
+1. Push the free blue pin up into the cross hole of the 3L block.
+
+**NB**
+
+1. Skyv den frie blå pinnen opp i krysshullet på 3L-blokken.
+
+**RU**
+
+1. Вставьте свободный синий штифт снизу в крестовое отверстие блока 3L.
+
+**DE**
+
+1. Schiebe den freien blauen Stift von unten in das Kreuzloch des 3L-Blocks.
+
+### 91 · [PDF 32](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=32)
+
+![91 · leg-b-shoe-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe-axle.png)
+
+1 × `32062-4`
+
+**EN**
+
+1. Push a red 2L axle through both small red blocks from the heel until it is level.
+
+**NB**
+
+1. Skyv en rød 2L-aksel gjennom begge de små røde blokkene fra hælen til den er i flukt.
+
+**RU**
+
+1. Вставьте со стороны пятки красную ось 2L через оба малых красных блока заподлицо.
+
+**DE**
+
+1. Schiebe von der Ferse eine rote 2L-Achse bündig durch die beiden kleinen roten Blöcke.
+
+### 92 · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=33)
+
+![92 · leg-b-foot](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-foot.png)
+
+**EN**
+
+1. Push the last blue pin into the end of the long arm. The tooth points the same way as the L beam.
+
+**NB**
+
+1. Skyv den siste blå pinnen inn i enden av den lange armen. Tannen peker samme vei som L-bjelken.
+
+**RU**
+
+1. Вставьте последний синий штифт в конец длинного плеча. Зубец смотрит в ту же сторону, что и Г-образная балка.
+
+**DE**
+
+1. Stecke den letzten blauen Stift in das Ende des langen Arms. Der Zahn zeigt in dieselbe Richtung wie der L-Balken.
+
+### 93 · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=34)
+
+![93 · leg-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-mount.png)
+
+**EN**
+
+1. Push the 3L axle into the lowest hole of the back and the black pin into the broom handle.
+2. The red tooth points to the front.
+
+**NB**
+
+1. Skyv 3L-akselen inn i det nederste hullet i ryggen og den svarte pinnen inn i kosteskaftet.
+2. Den røde tannen peker fremover.
+
+**RU**
+
+1. Вставьте ось 3L в нижнее отверстие спины, а чёрный штифт — в черенок метлы.
+2. Красный зубец смотрит вперёд.
+
+**DE**
+
+1. Schiebe die 3L-Achse in das unterste Loch des Rückens und den schwarzen Stift in den Besenstiel.
+2. Der rote Zahn zeigt nach vorn.
+
+### 94 · [PDF 35](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=35)
+
+![94 · link-pins-top](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-pins-top.png)
+
+2 × `6628-0`
+
+**EN**
+
+1. Push a black ball pin into the hole at the bend of each leg.
+2. The balls point outwards.
+
+**NB**
+
+1. Skyv en svart kulepinne inn i hullet ved bøyen på hvert bein.
+2. Kulene peker utover.
+
+**RU**
+
+1. Вставьте чёрный шаровой штифт в отверстие у изгиба каждой ноги.
+2. Шарики смотрят наружу.
+
+**DE**
+
+1. Schiebe einen schwarzen Kugelstift in das Loch am Knick jedes Beins.
+2. Die Kugeln zeigen nach außen.
+
+### 95 · [PDF 36](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=36)
+
+![95 · link-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-a.png)
+
+1 × `32293-0`
+
+**EN**
+
+1. Hold the motor cable aside.
+2. Press the ends of a 9L steering link onto the two balls until they click.
+
+**NB**
+
+1. Hold motorkabelen unna.
+2. Trykk endene på et 9L-styreledd inn på de to kulene til de klikker.
+
+**RU**
+
+1. Отведите кабель мотора.
+2. Наденьте концы рулевой тяги 9L на два шарика до щелчка.
+
+**DE**
+
+1. Halte das Motorkabel beiseite.
+2. Drücke die Enden einer 9L-Lenkstange auf die beiden Kugeln, bis sie einrasten.
+
+### 96 · [PDF 39](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=39)
+
+![96 · link-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-b.png)
+
+1 × `32293-0`
+
+**EN**
+
+1. Fit the second steering link on the other side in the same way.
+
+**NB**
+
+1. Fest det andre styreleddet på den andre siden på samme måte.
+
+**RU**
+
+1. Так же наденьте вторую рулевую тягу с другой стороны.
+
+**DE**
+
+1. Befestige die zweite Lenkstange auf der anderen Seite genauso.
+
+### 97 · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=42)
+
+![97 · thighs](../../../../../studio/guides/lessons/cad-tracked/wytch3-thighs.png)
+
+2 × `2780-0` · 1 × `64391-15` · 1 × `64683-15`
+
+**EN**
+
+1. Put a black pin in the side of the handle on each side, in front of the legs.
+2. Press a small white panel onto each pin. The tips point up.
+
+**NB**
+
+1. Sett en svart pinne i skaftet på hver side, foran beina.
+2. Trykk et lite hvitt panel inn på hver pinne. Spissene peker opp.
+
+**RU**
+
+1. С каждой стороны вставьте в черенок чёрный штифт перед ногами.
+2. Наденьте на каждый штифт малую белую панель. Острые концы смотрят вверх.
+
+**DE**
+
+1. Stecke auf jeder Seite vor den Beinen einen schwarzen Stift in den Stiel.
+2. Drücke auf jeden Stift ein kleines weißes Paneel. Die Spitzen zeigen nach oben.
+
+## Chest and arms · Bryst og armer · Туловище и руки · Brust und Arme
+
+### 98 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
+
+![98 · chest-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a.png)
+
+2 × `6558-1` · 1 × `61070-15` · 1 × `60483-0` · 1 × `32316-0`
+
+**EN**
+
+1. Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.
+2. Press a curved white panel onto one pin and a 2L beam onto the other.
+
+**NB**
+
+1. Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.
+2. Trykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.
+
+**RU**
+
+1. Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.
+2. Наденьте на один штифт изогнутую белую панель, на другой — балку 2L.
+
+**DE**
+
+1. Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.
+2. Drücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken.
+
+### 99 · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=46)
+
+![99 · chest-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a-mount.png)
+
+1 × `32062-4` · 1 × `2780-0`
+
+**EN**
+
+1. Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.
+2. Put a red 2L axle in the cross hole and a black pin in the hole next to it.
+
+**NB**
+
+1. Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.
+2. Sett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.
+
+**RU**
+
+1. Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.
+2. Вставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.
+
+**DE**
+
+1. Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.
+2. Stecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben.
+
+### 100 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
+
+![100 · chest-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b.png)
+
+2 × `6558-1` · 1 × `61071-15` · 1 × `60483-0` · 1 × `32316-0`
+
+**EN**
+
+1. Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.
+2. Press a curved white panel onto one pin and a 2L beam onto the other.
+
+**NB**
+
+1. Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.
+2. Trykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.
+
+**RU**
+
+1. Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.
+2. Наденьте на один штифт изогнутую белую панель, на другой — балку 2L.
+
+**DE**
+
+1. Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.
+2. Drücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken.
+
+### 101 · [PDF 47](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=47)
+
+![101 · chest-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b-mount.png)
+
+1 × `32062-4` · 1 × `2780-0`
+
+**EN**
+
+1. Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.
+2. Put a red 2L axle in the cross hole and a black pin in the hole next to it.
+
+**NB**
+
+1. Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.
+2. Sett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.
+
+**RU**
+
+1. Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.
+2. Вставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.
+
+**DE**
+
+1. Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.
+2. Stecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben.
+
+### 102 · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=49)
+
+![102 · arm-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a.png)
+
+2 × `2780-0` · 1 × `32316-0` · 1 × `32271-0`
+
+**EN**
+
+1. Put two black pins in the last two holes of the short arm of a 3 × 7 bent beam.
+2. Press a 5L beam onto them. It makes the arm longer.
+
+**NB**
+
+1. Sett to svarte pinner i de to siste hullene på den korte armen på en 3 × 7 bøyd bjelke.
+2. Trykk en 5L-bjelke inn på dem. Den gjør armen lengre.
+
+**RU**
+
+1. Вставьте два чёрных штифта в два последних отверстия короткого плеча изогнутой балки 3 × 7.
+2. Наденьте на них балку 5L. Она удлиняет руку.
+
+**DE**
+
+1. Stecke zwei schwarze Stifte in die letzten beiden Löcher am kurzen Arm eines 3 × 7 Winkelbalkens.
+2. Drücke einen 5L-Balken darauf. Er verlängert den Arm.
+
+### 103 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+
+![103 · arm-a-hand](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-hand.png)
+
+1 × `92907-71`
+
+**EN**
+
+1. Slide a grey fork over the end of the 5L beam. This is the hand.
+
+**NB**
+
+1. Skyv en grå gaffel inn over enden av 5L-bjelken. Dette er hånden.
+
+**RU**
+
+1. Наденьте серую вилку на конец балки 5L. Это кисть.
+
+**DE**
+
+1. Schiebe eine graue Gabel über das Ende des 5L-Balkens. Das ist die Hand.
+
+### 104 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+
+![104 · arm-a-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-lock.png)
+
+1 × `32062-4`
+
+**EN**
+
+1. Lock the hand with a red 2L axle through the fork and the beam.
+
+**NB**
+
+1. Lås hånden med en rød 2L-aksel gjennom gaffelen og bjelken.
+
+**RU**
+
+1. Закрепите кисть красной осью 2L через вилку и балку.
+
+**DE**
+
+1. Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken.
+
+### 105 · [PDF 51](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=51)
+
+![105 · arm-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-mount.png)
+
+**EN**
+
+1. Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.
+
+**NB**
+
+1. Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.
+
+**RU**
+
+1. Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.
+
+**DE**
+
+1. Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn.
+
+### 106 · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=49)
+
+![106 · arm-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b.png)
+
+2 × `2780-0` · 1 × `32316-0` · 1 × `32271-0`
+
+**EN**
+
+1. Put two black pins in the last two holes of the short arm of a 3 × 7 bent beam.
+2. Press a 5L beam onto them. It makes the arm longer.
+
+**NB**
+
+1. Sett to svarte pinner i de to siste hullene på den korte armen på en 3 × 7 bøyd bjelke.
+2. Trykk en 5L-bjelke inn på dem. Den gjør armen lengre.
+
+**RU**
+
+1. Вставьте два чёрных штифта в два последних отверстия короткого плеча изогнутой балки 3 × 7.
+2. Наденьте на них балку 5L. Она удлиняет руку.
+
+**DE**
+
+1. Stecke zwei schwarze Stifte in die letzten beiden Löcher am kurzen Arm eines 3 × 7 Winkelbalkens.
+2. Drücke einen 5L-Balken darauf. Er verlängert den Arm.
+
+### 107 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+
+![107 · arm-b-hand](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-hand.png)
+
+1 × `92907-71`
+
+**EN**
+
+1. Slide a grey fork over the end of the 5L beam. This is the hand.
+
+**NB**
+
+1. Skyv en grå gaffel inn over enden av 5L-bjelken. Dette er hånden.
+
+**RU**
+
+1. Наденьте серую вилку на конец балки 5L. Это кисть.
+
+**DE**
+
+1. Schiebe eine graue Gabel über das Ende des 5L-Balkens. Das ist die Hand.
+
+### 108 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+
+![108 · arm-b-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-lock.png)
+
+1 × `32062-4`
+
+**EN**
+
+1. Lock the hand with a red 2L axle through the fork and the beam.
+
+**NB**
+
+1. Lås hånden med en rød 2L-aksel gjennom gaffelen og bjelken.
+
+**RU**
+
+1. Закрепите кисть красной осью 2L через вилку и балку.
+
+**DE**
+
+1. Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken.
+
+### 109 · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
+
+![109 · arm-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-mount.png)
+
+**EN**
+
+1. Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.
+
+**NB**
+
+1. Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.
+
+**RU**
+
+1. Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.
+
+**DE**
+
+1. Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn.
+
+### 110 · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
+
+![110 · wrist-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-wrist-axle.png)
+
+1 × `60485-71`
+
+**EN**
+
+1. Push a 9L axle through both hands and the broom handle. It sticks out equally on both sides.
+
+**NB**
+
+1. Skyv en 9L-aksel gjennom begge hendene og kosteskaftet. Den stikker like langt ut på begge sider.
+
+**RU**
+
+1. Вставьте ось 9L через обе кисти и черенок метлы. Она выступает одинаково с обеих сторон.
+
+**DE**
+
+1. Schiebe eine 9L-Achse durch beide Hände und den Besenstiel. Sie steht auf beiden Seiten gleich weit vor.
+
+### 111 · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=55)
+
+![111 · handle-panels](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-panels.png)
+
+2 × `2780-0` · 1 × `64681-15` · 1 × `64393-15`
+
+**EN**
+
+1. Put a black pin in the side of the handle on each side, behind the back.
+2. Press a long white panel onto each pin. The tips point up and to the front.
+
+**NB**
+
+1. Sett en svart pinne i skaftet på hver side, bak ryggen.
+2. Trykk et langt hvitt panel inn på hver pinne. Spissene peker opp og fremover.
+
+**RU**
+
+1. С каждой стороны вставьте в черенок чёрный штифт позади спины.
+2. Наденьте на каждый штифт длинную белую панель. Острые концы смотрят вверх и вперёд.
+
+**DE**
+
+1. Stecke auf jeder Seite hinter dem Rücken einen schwarzen Stift in den Stiel.
+2. Drücke auf jeden Stift ein langes weißes Paneel. Die Spitzen zeigen nach oben und vorn.
+
+## Cloak · Kappe · Плащ · Umhang
+
+### 112 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+
+![112 · cloak-start](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-start.png)
+
+2 × `6558-1` · 1 × `42003-4`
+
+**EN**
+
+1. Push two long blue pins through the round holes of a red 3L cross block. They stick out equally on both sides.
+
+**NB**
+
+1. Skyv to lange blå pinner gjennom de runde hullene i en rød 3L-kryssblokk. De stikker like langt ut på begge sider.
+
+**RU**
+
+1. Вставьте два длинных синих штифта в круглые отверстия красного крестового блока 3L. Они выступают одинаково с обеих сторон.
+
+**DE**
+
+1. Schiebe zwei lange blaue Stifte durch die runden Löcher eines roten 3L-Kreuzblocks. Sie stehen auf beiden Seiten gleich weit vor.
+
+### 113 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+
+![113 · cloak-red](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-red.png)
+
+1 × `32525-4` · 1 × `6558-1`
+
+**EN**
+
+1. Press holes 4 and 5 of a red 11L beam onto both pins.
+2. Push a long blue pin into hole 1 from the side of the block, level on the outside.
+
+**NB**
+
+1. Trykk hull 4 og 5 på en rød 11L-bjelke inn på begge pinnene.
+2. Skyv en lang blå pinne inn i hull 1 fra samme side som blokken, i flukt med utsiden.
+
+**RU**
+
+1. Наденьте красную балку 11L отверстиями 4 и 5 на оба штифта.
+2. Со стороны блока вставьте длинный синий штифт в отверстие 1 заподлицо с наружной стороной.
+
+**DE**
+
+1. Drücke die Löcher 4 und 5 eines roten 11L-Balkens auf beide Stifte.
+2. Stecke von der Seite des Blocks einen langen blauen Stift in Loch 1, außen bündig.
+
+### 114 · [PDF 57](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=57)
+
+![114 · cloak-centre](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-centre.png)
+
+2 × `6558-1` · 1 × `32525-4`
+
+**EN**
+
+1. Push long blue pins through holes 9 and 11 of a second red 11L beam. They stick out equally on both sides.
+
+**NB**
+
+1. Skyv lange blå pinner gjennom hull 9 og 11 på en ny rød 11L-bjelke. De stikker like langt ut på begge sider.
+
+**RU**
+
+1. Вставьте длинные синие штифты в отверстия 9 и 11 второй красной балки 11L. Они выступают одинаково с обеих сторон.
+
+**DE**
+
+1. Schiebe lange blaue Stifte durch die Löcher 9 und 11 eines zweiten roten 11L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.
+
+### 115 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+
+![115 · cloak-inner](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-inner.png)
+
+2 × `40490-0`
+
+**EN**
+
+1. Press holes 6 and 8 of a black 9L beam onto the pins on each side.
+
+**NB**
+
+1. Trykk hull 6 og 8 på en svart 9L-bjelke inn på pinnene på hver side.
+
+**RU**
+
+1. С каждой стороны наденьте на штифты чёрную балку 9L отверстиями 6 и 8.
+
+**DE**
+
+1. Drücke auf jeder Seite die Löcher 6 und 8 eines schwarzen 9L-Balkens auf die Stifte.
+
+### 116 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+
+![116 · cloak-outer-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-a.png)
+
+1 × `40490-0` · 2 × `6558-1`
+
+**EN**
+
+1. Lay another 9L beam against this side, holes 5 and 7 over holes 7 and 9 of the first.
+2. Push long blue pins through both. They stick out on the outside.
+
+**NB**
+
+1. Legg en ny 9L-bjelke inntil denne siden, med hull 5 og 7 over hull 7 og 9 på den første.
+2. Skyv lange blå pinner gjennom begge. De stikker ut på utsiden.
+
+**RU**
+
+1. Приложите с этой стороны ещё одну балку 9L: отверстия 5 и 7 напротив отверстий 7 и 9 первой.
+2. Вставьте через обе длинные синие штифты. Они выступают наружу.
+
+**DE**
+
+1. Lege einen weiteren 9L-Balken an diese Seite, Löcher 5 und 7 über Löcher 7 und 9 des ersten.
+2. Schiebe lange blaue Stifte durch beide. Sie stehen außen vor.
+
+### 117 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+
+![117 · cloak-outer-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-b.png)
+
+1 × `40490-0` · 2 × `6558-1`
+
+**EN**
+
+1. Do the same with the last 9L beam on the other side.
+
+**NB**
+
+1. Gjør det samme med den siste 9L-bjelken på den andre siden.
+
+**RU**
+
+1. Сделайте то же с последней балкой 9L с другой стороны.
+
+**DE**
+
+1. Mach dasselbe mit dem letzten 9L-Balken auf der anderen Seite.
+
+### 118 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+
+![118 · cloak-tops](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-tops.png)
+
+1 × `64393-15` · 1 × `64681-15`
+
+**EN**
+
+1. Press a long white panel onto the two pins on each side.
+2. The tips point towards the free end of the red beam.
+
+**NB**
+
+1. Trykk et langt hvitt panel inn på de to pinnene på hver side.
+2. Spissene peker mot den frie enden av den røde bjelken.
+
+**RU**
+
+1. С каждой стороны наденьте на два штифта длинную белую панель.
+2. Острые концы смотрят к свободному концу красной балки.
+
+**DE**
+
+1. Drücke auf jeder Seite ein langes weißes Paneel auf die zwei Stifte.
+2. Die Spitzen zeigen zum freien Ende des roten Balkens.
+
+### 119 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+
+![119 · cloak-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-join.png)
+
+1 × `6558-1` · 1 × `2780-0` · 1 × `64393-15`
+
+**EN**
+
+1. Lay the two red beams side by side so that three holes overlap.
+2. Push a long blue pin through hole 11 of the first beam into the second. Put a black pin in hole 10.
+3. Press a long white panel onto both.
+
+**NB**
+
+1. Legg de to røde bjelkene side om side slik at tre hull overlapper.
+2. Skyv en lang blå pinne gjennom hull 11 på den første bjelken og inn i den andre. Sett en svart pinne i hull 10.
+3. Trykk et langt hvitt panel inn på begge.
+
+**RU**
+
+1. Приложите две красные балки бок о бок, чтобы совпали три отверстия.
+2. Вставьте длинный синий штифт через отверстие 11 первой балки во вторую. Чёрный штифт вставьте в отверстие 10.
+3. Наденьте на оба длинную белую панель.
+
+**DE**
+
+1. Lege die beiden roten Balken so nebeneinander, dass sich drei Löcher überdecken.
+2. Schiebe einen langen blauen Stift durch Loch 11 des ersten Balkens in den zweiten. Stecke einen schwarzen Stift in Loch 10.
+3. Drücke ein langes weißes Paneel auf beide.
+
+### 120 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+
+![120 · cloak-lid](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-lid.png)
+
+1 × `6558-1` · 1 × `2780-0` · 1 × `64681-15` · 1 × `32525-4`
+
+**EN**
+
+1. Push a long blue pin through hole 10 of the last red beam, so that it sticks out on both sides.
+2. Push a black pin into hole 11.
+3. Press the last long white panel onto both.
+
+**NB**
+
+1. Skyv en lang blå pinne gjennom hull 10 på den siste røde bjelken, slik at den stikker ut på begge sider.
+2. Skyv en svart pinne inn i hull 11.
+3. Trykk det siste lange hvite panelet inn på begge.
+
+**RU**
+
+1. Вставьте длинный синий штифт в отверстие 10 последней красной балки, чтобы он выступал с обеих сторон.
+2. Вставьте чёрный штифт в отверстие 11.
+3. Наденьте на оба последнюю длинную белую панель.
+
+**DE**
+
+1. Schiebe einen langen blauen Stift durch Loch 10 des letzten roten Balkens, sodass er auf beiden Seiten vorsteht.
+2. Schiebe einen schwarzen Stift in Loch 11.
+3. Drücke das letzte lange weiße Paneel auf beide.
+
+### 121 · [PDF 60](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=60)
+
+![121 · cloak-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-mount.png)
+
+**EN**
+
+1. Push the front blue pin of the cloak through the back, just below its bent top.
+2. The white panels hang over the broom.
+
+**NB**
+
+1. Skyv den fremste blå pinnen på kappen gjennom ryggen, rett under den bøyde toppen.
+2. De hvite panelene henger over kosten.
+
+**RU**
+
+1. Вставьте передний синий штифт плаща в спину сразу под её изогнутым верхом.
+2. Белые панели свисают над метлой.
+
+**DE**
+
+1. Stecke den vorderen blauen Stift des Umhangs durch den Rücken, direkt unter dessen gebogenem Ende.
+2. Die weißen Paneele hängen über dem Besen.
+
+### 122 · [PDF 61](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=61)
+
+![122 · cloak-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-close.png)
+
+**EN**
+
+1. Press the last red beam onto the three free blue pins.
+2. Its own blue pin goes into the middle red beam.
+
+**NB**
+
+1. Trykk den siste røde bjelken inn på de tre frie blå pinnene.
+2. Dens egen blå pinne går inn i den midterste røde bjelken.
+
+**RU**
+
+1. Наденьте последнюю красную балку на три свободных синих штифта.
+2. Её собственный синий штифт входит в среднюю красную балку.
+
+**DE**
+
+1. Drücke den letzten roten Balken auf die drei freien blauen Stifte.
+2. Sein eigener blauer Stift steckt im mittleren roten Balken.
+
+## Head · Hode · Голова · Kopf
+
+### 123 · [PDF 63](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=63)
+
+![123 · head-block](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-block.png)
+
+3 × `6558-1` · 1 × `4519-71` · 1 × `63869-71`
+
+**EN**
+
+1. Push three long blue pins through a grey cross block. They stick out equally on both sides.
+2. Push a 3L axle through its cross hole until it is centred.
+
+**NB**
+
+1. Skyv tre lange blå pinner gjennom en grå kryssblokk. De stikker like langt ut på begge sider.
+2. Skyv en 3L-aksel gjennom krysshullet til den står midt i.
+
+**RU**
+
+1. Вставьте три длинных синих штифта в серый крестовой блок. Они выступают одинаково с обеих сторон.
+2. Вставьте в крестовое отверстие ось 3L так, чтобы она стояла посередине.
+
+**DE**
+
+1. Schiebe drei lange blaue Stifte durch einen grauen Kreuzblock. Sie stehen auf beiden Seiten gleich weit vor.
+2. Schiebe eine 3L-Achse mittig durch das Kreuzloch.
+
+### 124 · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=64)
+
+![124 · head-cheeks](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-cheeks.png)
+
+2 × `42003-4`
+
+**EN**
+
+1. Press a red 3L cross block onto the two lower pins on each side.
+2. The end with the cross hole is at the bottom.
+
+**NB**
+
+1. Trykk en rød 3L-kryssblokk inn på de to nederste pinnene på hver side.
+2. Enden med krysshullet er nederst.
+
+**RU**
+
+1. С каждой стороны наденьте на два нижних штифта красный крестовой блок 3L.
+2. Конец с крестовым отверстием находится внизу.
+
+**DE**
+
+1. Drücke auf jeder Seite einen roten 3L-Kreuzblock auf die zwei unteren Stifte.
+2. Das Ende mit dem Kreuzloch ist unten.
+
+### 125 · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=64)
+
+![125 · head-temple](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-temple.png)
+
+1 × `42003-4` · 1 × `6558-1`
+
+**EN**
+
+1. Press a third red 3L cross block onto the upper pin on one side, pointing backwards.
+2. Push a long blue pin through its free round hole until it is level outside.
+
+**NB**
+
+1. Trykk en tredje rød 3L-kryssblokk inn på den øverste pinnen på den ene siden, vendt bakover.
+2. Skyv en lang blå pinne gjennom det frie runde hullet til den er i flukt med utsiden.
+
+**RU**
+
+1. Наденьте третий красный крестовой блок 3L на верхний штифт с одной стороны, концом назад.
+2. Вставьте длинный синий штифт в его свободное круглое отверстие заподлицо снаружи.
+
+**DE**
+
+1. Drücke einen dritten roten 3L-Kreuzblock auf einer Seite auf den oberen Stift, nach hinten gerichtet.
+2. Schiebe einen langen blauen Stift durch sein freies rundes Loch, bis er außen bündig ist.
+
+### 126 · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
+
+![126 · head-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-mount.png)
+
+**EN**
+
+1. Push this pin through the third hole from the top of the back. The grey axle points up at the front.
+
+**NB**
+
+1. Skyv denne pinnen gjennom det tredje hullet ovenfra i ryggen. Den grå akselen står loddrett foran.
+
+**RU**
+
+1. Вставьте этот штифт в третье сверху отверстие спины. Серая ось стоит вертикально спереди.
+
+**DE**
+
+1. Stecke diesen Stift durch das dritte Loch von oben im Rücken. Die graue Achse steht vorn senkrecht.
+
+### 127 · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
+
+![127 · head-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-lock.png)
+
+1 × `42003-4`
+
+**EN**
+
+1. Press the fourth red 3L cross block onto the two free pins on the other side.
+
+**NB**
+
+1. Trykk den fjerde røde 3L-kryssblokken inn på de to frie pinnene på den andre siden.
+
+**RU**
+
+1. Наденьте четвёртый красный крестовой блок 3L на два свободных штифта с другой стороны.
+
+**DE**
+
+1. Drücke den vierten roten 3L-Kreuzblock auf die zwei freien Stifte der anderen Seite.
+
+### 128 · [PDF 68](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=68)
+
+![128 · head-teeth](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-teeth.png)
+
+2 × `32062-4` · 2 × `41669-4`
+
+**EN**
+
+1. Push a red 2L axle into the lower cross hole of each cheek.
+2. Push a red tooth onto each axle, tip up.
+
+**NB**
+
+1. Skyv en rød 2L-aksel inn i det nederste krysshullet på hvert kinn.
+2. Skyv en rød tann inn på hver aksel med spissen opp.
+
+**RU**
+
+1. Вставьте красную ось 2L в нижнее крестовое отверстие каждой щеки.
+2. Наденьте на каждую ось красный зубец остриём вверх.
+
+**DE**
+
+1. Schiebe eine rote 2L-Achse in das untere Kreuzloch jeder Wange.
+2. Schiebe auf jede Achse einen roten Zahn mit der Spitze nach oben.
+
+### 129 · [PDF 70](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=70)
+
+![129 · head-nose](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-nose.png)
+
+1 × `41669-4` · 1 × `32192-4`
+
+**EN**
+
+1. Push a red tooth onto the top of the grey axle, tip to the front. This is the nose.
+2. Push a red angle connector onto the bottom end as the chin.
+
+**NB**
+
+1. Skyv en rød tann inn på toppen av den grå akselen med spissen fremover. Dette er nesen.
+2. Skyv en rød vinkelkobling inn på den nederste enden som hake.
+
+**RU**
+
+1. Наденьте на верх серой оси красный зубец остриём вперёд. Это нос.
+2. Наденьте на нижний конец красный угловой соединитель как подбородок.
+
+**DE**
+
+1. Schiebe oben auf die graue Achse einen roten Zahn mit der Spitze nach vorn. Das ist die Nase.
+2. Schiebe unten einen roten Winkelverbinder als Kinn auf.
+
+### 130 · [PDF 73](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=73)
+
+![130 · head-sockets](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-sockets.png)
+
+2 × `32039-71` · 2 × `4519-71`
+
+**EN**
+
+1. Hold a grey connector over the rear cross hole on each side, its long end to the front.
+2. Push a 3L axle down through each connector into the red block.
+
+**NB**
+
+1. Hold en grå kobling over det bakre krysshullet på hver side, med den lange enden fremover.
+2. Skyv en 3L-aksel ned gjennom hver kobling og inn i den røde blokken.
+
+**RU**
+
+1. С каждой стороны держите серый соединитель над задним крестовым отверстием, длинным концом вперёд.
+2. Вставьте ось 3L сверху через каждый соединитель в красный блок.
+
+**DE**
+
+1. Halte auf jeder Seite einen grauen Verbinder über das hintere Kreuzloch, das lange Ende nach vorn.
+2. Schiebe durch jeden Verbinder eine 3L-Achse nach unten in den roten Block.
+
+### 131 · [PDF 75](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=75)
+
+![131 · eyes](../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes.png)
+
+2 × `4519-71` · 2 × `32123b-14` · 1 × `32184-4`
+
+**EN**
+
+1. Push two 3L axles through the outer cross holes of a red 3L block.
+2. Push a yellow half bush onto each front end. These are the eyes.
+
+**NB**
+
+1. Skyv to 3L-aksler gjennom de ytre krysshullene i en rød 3L-blokk.
+2. Skyv en gul halvbøssing inn på hver ende foran. Dette er øynene.
+
+**RU**
+
+1. Вставьте две оси 3L в крайние крестовые отверстия красного блока 3L.
+2. Наденьте на передние концы по жёлтой полувтулке. Это глаза.
+
+**DE**
+
+1. Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.
+2. Stecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen.
+
+### 132 · [PDF 76](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=76)
+
+![132 · eyes-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes-join.png)
+
+**EN**
+
+1. Push both axles into the grey connectors. The eyes look to the front.
+
+**NB**
+
+1. Skyv begge akslene inn i de grå koblingene. Øynene ser fremover.
+
+**RU**
+
+1. Вставьте обе оси в серые соединители. Глаза смотрят вперёд.
+
+**DE**
+
+1. Schiebe beide Achsen in die grauen Verbinder. Die Augen schauen nach vorn.
+
+### 133 · [PDF 78](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=78)
+
+![133 · brow](../../../../../studio/guides/lessons/cad-tracked/wytch3-brow.png)
+
+1 × `2780-0` · 1 × `6536-4`
+
+**EN**
+
+1. Put a black pin in the middle hole from above.
+2. Press a red 2L cross block onto it, pointing backwards.
+
+**NB**
+
+1. Sett en svart pinne i det midterste hullet ovenfra.
+2. Trykk en rød 2L-kryssblokk inn på den, vendt bakover.
+
+**RU**
+
+1. Вставьте чёрный штифт сверху в среднее отверстие.
+2. Наденьте на него красный крестовой блок 2L концом назад.
+
+**DE**
+
+1. Stecke von oben einen schwarzen Stift in das mittlere Loch.
+2. Drücke einen roten 2L-Kreuzblock darauf, nach hinten gerichtet.
+
+### 134 · [PDF 81](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=81)
+
+![134 · ears](../../../../../studio/guides/lessons/cad-tracked/wytch3-ears.png)
+
+2 × `32184-4` · 2 × `43093-1`
+
+**EN**
+
+1. Press the rear cross hole of a red 3L block onto each grey axle.
+2. Push a blue pin into the front cross hole of each, cross end down.
+
+**NB**
+
+1. Trykk det bakre krysshullet på en rød 3L-blokk ned på hver grå aksel.
+2. Skyv en blå pinne ned i det fremre krysshullet på hver, med kryssenden ned.
+
+**RU**
+
+1. Наденьте на каждую серую ось красный блок 3L задним крестовым отверстием.
+2. Вставьте в переднее крестовое отверстие каждого блока синий штифт крестовым концом вниз.
+
+**DE**
+
+1. Drücke auf jede graue Achse das hintere Kreuzloch eines roten 3L-Blocks.
+2. Stecke in das vordere Kreuzloch jedes Blocks einen blauen Stift mit dem Kreuzende nach unten.
+
+## Hat crown · Hattepull · Тулья шляпы · Hutkrone
+
+### 135 · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=83)
+
+![135 · crown-half-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-a.png)
+
+2 × `2780-0` · 1 × `64683-15` · 1 × `64391-15`
+
+**EN**
+
+1. Put two black pins in the outer holes of the row inside a small white panel.
+2. Press its mirror image onto them, back to back.
+
+**NB**
+
+1. Sett to svarte pinner i de ytre hullene i raden inni et lite hvitt panel.
+2. Trykk det speilvendte panelet inn på dem, rygg mot rygg.
+
+**RU**
+
+1. Вставьте два чёрных штифта в крайние отверстия ряда внутри малой белой панели.
+2. Наденьте на них зеркальную панель, спинками друг к другу.
+
+**DE**
+
+1. Stecke zwei schwarze Stifte in die äußeren Löcher der Reihe innen in einem kleinen weißen Paneel.
+2. Drücke das spiegelbildliche Paneel Rücken an Rücken darauf.
+
+### 136 · [PDF 84](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=84)
+
+![136 · crown-ribs](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-ribs.png)
+
+2 × `32524-0` · 2 × `6558-1`
+
+**EN**
+
+1. Push a long blue pin through the end hole of each of two 7L beams.
+2. Push the pins into the round corner holes inside the white half. The beams lean together at the top.
+
+**NB**
+
+1. Skyv en lang blå pinne gjennom endehullet på hver av to 7L-bjelker.
+2. Skyv pinnene inn i de runde hjørnehullene inni den hvite halvdelen. Bjelkene lener seg sammen på toppen.
+
+**RU**
+
+1. Вставьте по длинному синему штифту в крайние отверстия двух балок 7L.
+2. Вставьте штифты в круглые угловые отверстия внутри белой половины. Балки сходятся вверху.
+
+**DE**
+
+1. Schiebe durch das Endloch von zwei 7L-Balken je einen langen blauen Stift.
+2. Stecke die Stifte in die runden Ecklöcher innen in der weißen Hälfte. Die Balken lehnen oben aneinander.
+
+### 137 · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=83)
+
+![137 · crown-half-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-b.png)
+
+2 × `2780-0` · 1 × `64391-15` · 1 × `64683-15`
+
+**EN**
+
+1. Build the second half in the same way with the last two small white panels.
+
+**NB**
+
+1. Bygg den andre halvdelen på samme måte med de to siste små hvite panelene.
+
+**RU**
+
+1. Соберите вторую половину так же из двух последних малых белых панелей.
+
+**DE**
+
+1. Baue die zweite Hälfte genauso mit den letzten beiden kleinen weißen Paneelen.
+
+### 138 · [PDF 85](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=85)
+
+![138 · crown-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-close.png)
+
+**EN**
+
+1. Press the second half onto both blue pins until the white edges meet.
+
+**NB**
+
+1. Trykk den andre halvdelen inn på begge de blå pinnene til de hvite kantene møtes.
+
+**RU**
+
+1. Наденьте вторую половину на оба синих штифта, пока белые края не сойдутся.
+
+**DE**
+
+1. Drücke die zweite Hälfte auf beide blauen Stifte, bis sich die weißen Kanten berühren.
+
+### 139 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
+
+![139 · crown-sides](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-sides.png)
+
+4 × `2780-0` · 2 × `32140-0`
+
+**EN**
+
+1. Look at the hat from below. Put two black pins in the holes at the seam on each closed side.
+2. Press the short arm of an L beam onto each pair. The long arm points outwards.
+
+**NB**
+
+1. Se hatten nedenfra. Sett to svarte pinner i hullene ved skjøten på hver lukket side.
+2. Trykk den korte armen på en L-bjelke inn på hvert par. Den lange armen peker utover.
+
+**RU**
+
+1. Посмотрите на шляпу снизу. С каждой закрытой стороны вставьте у стыка два чёрных штифта.
+2. Наденьте на каждую пару короткое плечо Г-образной балки. Длинное плечо смотрит наружу.
+
+**DE**
+
+1. Schau von unten in den Hut. Stecke auf jeder geschlossenen Seite zwei schwarze Stifte in die Löcher an der Naht.
+2. Drücke auf jedes Paar den kurzen Arm eines L-Balkens. Der lange Arm zeigt nach außen.
+
+### 140 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
+
+![140 · crown-front](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-front.png)
+
+3 × `2780-0` · 1 × `60484-0`
+
+**EN**
+
+1. Put two black pins in the holes at one open side.
+2. Press a T beam onto them, stem outwards.
+3. Put a black pin in the end hole of the stem from above.
+
+**NB**
+
+1. Sett to svarte pinner i hullene på den ene åpne siden.
+2. Trykk en T-bjelke inn på dem med stammen utover.
+3. Sett en svart pinne i endehullet på stammen ovenfra.
+
+**RU**
+
+1. Вставьте два чёрных штифта в отверстия с одной открытой стороны.
+2. Наденьте на них Т-образную балку ножкой наружу.
+3. Вставьте сверху чёрный штифт в крайнее отверстие ножки.
+
+**DE**
+
+1. Stecke zwei schwarze Stifte in die Löcher an einer offenen Seite.
+2. Drücke einen T-Balken darauf, Steg nach außen.
+3. Stecke von oben einen schwarzen Stift in das Endloch des Stegs.
+
+### 141 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
+
+![141 · crown-rear](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-rear.png)
+
+3 × `2780-0` · 1 × `60484-0`
+
+**EN**
+
+1. Fit the second T beam on the opposite side in the same way.
+
+**NB**
+
+1. Fest den andre T-bjelken på motsatt side på samme måte.
+
+**RU**
+
+1. Так же закрепите вторую Т-образную балку с противоположной стороны.
+
+**DE**
+
+1. Befestige den zweiten T-Balken genauso auf der gegenüberliegenden Seite.
+
+### 142 · [PDF 88](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=88)
+
+![142 · crown-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-mount.png)
+
+**EN**
+
+1. Lower the hat onto the two blue pins on the head. One T beam points to the front.
+
+**NB**
+
+1. Senk hatten ned på de to blå pinnene på hodet. Den ene T-bjelken peker fremover.
+
+**RU**
+
+1. Опустите шляпу на два синих штифта на голове. Одна Т-образная балка смотрит вперёд.
+
+**DE**
+
+1. Senke den Hut auf die beiden blauen Stifte am Kopf. Ein T-Balken zeigt nach vorn.
+
+## Hat brim · Hattebrem · Поля шляпы · Hutkrempe
+
+### 143 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+
+![143 · brim-a-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-long.png)
+
+3 × `2780-0` · 1 × `32523-0` · 1 × `32524-0`
+
+**EN**
+
+1. Put black pins in holes 1, 4 and 6 of a 7L beam.
+2. Press a 3L beam onto the pins in holes 4 and 6.
+
+**NB**
+
+1. Sett svarte pinner i hull 1, 4 og 6 på en 7L-bjelke.
+2. Trykk en 3L-bjelke inn på pinnene i hull 4 og 6.
+
+**RU**
+
+1. Вставьте чёрные штифты в отверстия 1, 4 и 6 балки 7L.
+2. Наденьте балку 3L на штифты в отверстиях 4 и 6.
+
+**DE**
+
+1. Stecke schwarze Stifte in die Löcher 1, 4 und 6 eines 7L-Balkens.
+2. Drücke einen 3L-Balken auf die Stifte in den Löchern 4 und 6.
+
+### 144 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+
+![144 · brim-a-short](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-short.png)
+
+3 × `2780-0` · 1 × `6536-4` · 1 × `32316-0`
+
+**EN**
+
+1. Put black pins in holes 1, 2 and 4 of a 5L beam.
+2. Press the round hole of a red 2L cross block onto the pin in hole 4. It lies over hole 3.
+
+**NB**
+
+1. Sett svarte pinner i hull 1, 2 og 4 på en 5L-bjelke.
+2. Trykk det runde hullet på en rød 2L-kryssblokk inn på pinnen i hull 4. Den ligger over hull 3.
+
+**RU**
+
+1. Вставьте чёрные штифты в отверстия 1, 2 и 4 балки 5L.
+2. Наденьте на штифт в отверстии 4 красный крестовой блок 2L круглым отверстием. Он лежит над отверстием 3.
+
+**DE**
+
+1. Stecke schwarze Stifte in die Löcher 1, 2 und 4 eines 5L-Balkens.
+2. Drücke das runde Loch eines roten 2L-Kreuzblocks auf den Stift in Loch 4. Er liegt über Loch 3.
+
+### 145 · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=92)
+
+![145 · brim-a-corner](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-corner.png)
+
+1 × `32526-0`
+
+**EN**
+
+1. Lay both beams at a right angle, pins up.
+2. Press a 3 × 5 L beam onto the three free pins.
+
+**NB**
+
+1. Legg begge bjelkene i rett vinkel med pinnene opp.
+2. Trykk en 3 × 5 L-bjelke inn på de tre frie pinnene.
+
+**RU**
+
+1. Положите обе балки под прямым углом штифтами вверх.
+2. Наденьте Г-образную балку 3 × 5 на три свободных штифта.
+
+**DE**
+
+1. Lege beide Balken im rechten Winkel hin, Stifte nach oben.
+2. Drücke einen 3 × 5 L-Balken auf die drei freien Stifte.
+
+### 146 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+
+![146 · brim-b-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-long.png)
+
+3 × `2780-0` · 1 × `32523-0` · 1 × `32524-0`
+
+**EN**
+
+1. Build the other half of the brim.
+2. Put black pins in holes 1, 4 and 6 of a 7L beam.
+3. Press a 3L beam onto the pins in holes 4 and 6.
+
+**NB**
+
+1. Bygg den andre halvdelen av bremmen.
+2. Sett svarte pinner i hull 1, 4 og 6 på en 7L-bjelke.
+3. Trykk en 3L-bjelke inn på pinnene i hull 4 og 6.
+
+**RU**
+
+1. Соберите вторую половину полей.
+2. Вставьте чёрные штифты в отверстия 1, 4 и 6 балки 7L.
+3. Наденьте балку 3L на штифты в отверстиях 4 и 6.
+
+**DE**
+
+1. Baue die andere Hälfte der Krempe.
+2. Stecke schwarze Stifte in die Löcher 1, 4 und 6 eines 7L-Balkens.
+3. Drücke einen 3L-Balken auf die Stifte in den Löchern 4 und 6.
+
+### 147 · [PDF 91](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=91)
+
+![147 · brim-b-short](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-short.png)
+
+3 × `2780-0` · 1 × `43093-1` · 1 × `60483-0` · 1 × `32316-0`
+
+**EN**
+
+1. Put black pins in holes 1, 2 and 4 of a 5L beam and a blue pin in hole 3, round end down.
+2. Press a 2L beam onto the pins in holes 3 and 4.
+
+**NB**
+
+1. Sett svarte pinner i hull 1, 2 og 4 på en 5L-bjelke og en blå pinne i hull 3, med den runde enden ned.
+2. Trykk en 2L-bjelke inn på pinnene i hull 3 og 4.
+
+**RU**
+
+1. Вставьте чёрные штифты в отверстия 1, 2 и 4 балки 5L, а синий — в отверстие 3 круглым концом вниз.
+2. Наденьте балку 2L на штифты в отверстиях 3 и 4.
+
+**DE**
+
+1. Stecke schwarze Stifte in die Löcher 1, 2 und 4 eines 5L-Balkens und einen blauen in Loch 3, rundes Ende nach unten.
+2. Drücke einen 2L-Balken auf die Stifte in den Löchern 3 und 4.
+
+### 148 · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=92)
+
+![148 · brim-b-corner](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-corner.png)
+
+1 × `32526-0`
+
+**EN**
+
+1. Lay both beams at a right angle, pins up.
+2. Press a 3 × 5 L beam onto the three free pins.
+
+**NB**
+
+1. Legg begge bjelkene i rett vinkel med pinnene opp.
+2. Trykk en 3 × 5 L-bjelke inn på de tre frie pinnene.
+
+**RU**
+
+1. Положите обе балки под прямым углом штифтами вверх.
+2. Наденьте Г-образную балку 3 × 5 на три свободных штифта.
+
+**DE**
+
+1. Lege beide Balken im rechten Winkel hin, Stifte nach oben.
+2. Drücke einen 3 × 5 L-Balken auf die drei freien Stifte.
+
+### 149 · [PDF 93](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=93)
+
+![149 · brim-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-close.png)
+
+4 × `2780-0` · 2 × `32523-0`
+
+**EN**
+
+1. Lay both halves opposite each other.
+2. Put a black pin in each of the four free ends.
+3. Press a 3L beam across each pair.
+
+**NB**
+
+1. Legg de to halvdelene overfor hverandre.
+2. Sett en svart pinne i hver av de fire frie endene.
+3. Trykk en 3L-bjelke på tvers over hvert par.
+
+**RU**
+
+1. Положите половины друг напротив друга.
+2. Вставьте по чёрному штифту в четыре свободных конца.
+3. Наденьте на каждую пару балку 3L.
+
+**DE**
+
+1. Lege die beiden Hälften einander gegenüber.
+2. Stecke in jedes der vier freien Enden einen schwarzen Stift.
+3. Drücke auf jedes Paar einen 3L-Balken.
+
+### 150 · [PDF 94](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=94)
+
+![150 · brim-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-mount.png)
+
+**EN**
+
+1. Turn the red block to the front.
+2. Lower the brim over the hat onto the two black pins of the T beams.
+
+**NB**
+
+1. Vend den røde blokken fremover.
+2. Senk bremmen ned over hatten og ned på de to svarte pinnene på T-bjelkene.
+
+**RU**
+
+1. Поверните красный блок вперёд.
+2. Опустите поля поверх шляпы на два чёрных штифта Т-образных балок.
+
+**DE**
+
+1. Drehe den roten Block nach vorn.
+2. Senke die Krempe über den Hut auf die beiden schwarzen Stifte der T-Balken.

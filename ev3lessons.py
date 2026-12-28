@@ -584,9 +584,27 @@ class Quadcopter(Mechanism):
 
 
 class Wytch3(Robot):
+    """Positive power drives the broom end first by calculation. The witch and the infrared
+    sensor face the other way, so C is on her left and forward power is negative.
+    """
+
+    ratio = -1
+
+    def __init__(self):
+        super().__init__("CB")
+
     @command
     def twirl(self):
         self._drive_wheels(0.25, speed=15, turn=200)
+
+    @command
+    def ride(self):
+        self._drive_wheels(0.2, speed=15)
+
+    @command
+    def sweep(self):
+        """Turn the broom blades a quarter turn."""
+        self.motor("A", degrees=90, speed=20)
 
 
 class Seesaw(Mechanism):

@@ -1,0 +1,2523 @@
+{
+  "kit": 31313,
+  "designer": "Ahmad Sahar, Tomafuwi Productions",
+  "cover": "wytch3-cover",
+  "source": "https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credit": [
+    "Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R chassis by LEGO, digital model by Philippe Hurbain (CC BY 2.0). Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). CC BY-NC-SA 4.0.",
+    "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-understell av LEGO, digital modell av Philippe Hurbain (CC BY 2.0). Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). CC BY-NC-SA 4.0.",
+    "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. Шасси TRACK3R — LEGO, цифровая модель — Philippe Hurbain (CC BY 2.0). Перерисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). CC BY-NC-SA 4.0.",
+    "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-Fahrgestell von LEGO, digitales Modell von Philippe Hurbain (CC BY 2.0). Von Brick Studio neu gezeichnet mit Teilen von LDraw.org (CC BY 2.0 und 4.0). CC BY-NC-SA 4.0."
+  ],
+  "intro": [
+    "A witch rides a motor broom on tracks. Start with loose pieces and build the chassis first, then the broom and the rider. Every joint has its own drawing.",
+    "En heks rir på en motorkost på belter. Begynn med løse deler. Bygg først understellet, så kosten og rytteren. Hver kobling har sin egen tegning.",
+    "Ведьма летит на моторной метле с гусеницами. Начните с отдельных деталей. Сначала соберите шасси, затем метлу и фигурку. У каждого соединения есть свой рисунок.",
+    "Eine Hexe reitet auf einem Motorbesen mit Ketten. Beginne mit losen Teilen. Baue zuerst das Fahrgestell, dann den Besen und die Reiterin. Jede Verbindung hat eine eigene Zeichnung."
+  ],
+  "needs": [
+    [
+      "Home Set 31313",
+      "Home-sett 31313",
+      "Домашний набор 31313",
+      "Home-Set 31313"
+    ],
+    [
+      "6 AA batteries",
+      "6 AA-batterier",
+      "6 батареек AA",
+      "6 AA-Batterien"
+    ],
+    [
+      "The infrared beacon with 2 AAA batteries, to steer the witch",
+      "Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa",
+      "ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой",
+      "Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern"
+    ]
+  ],
+  "swap": [
+    [
+      "The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye, or for both.",
+      "Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye, eller til begge.",
+      "В модели 12 жёлтых полувтулок (32123), а в наборе 11. Возьмите красную втулку для одного глаза или для обоих.",
+      "Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge oder für beide eine rote Buchse."
+    ]
+  ],
+  "view": [
+    "Earlier parts are pale and new parts have their full colour. A green circle marks a round hole and a green cross a cross-shaped hole. A green frame shows the same step from another side. The cables of the set are black. Their colours in the drawings tell the routes apart.",
+    "Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.",
+    "Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.",
+    "Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel."
+  ],
+  "steps": [
+    {
+      "text": [
+        "Lay the small frame flat.\nPush the grey connector into its two outer end holes.",
+        "Legg den lille rammen flatt.\nSkyv den grå koblingen inn i de to ytre hullene i enden.",
+        "Положите малую рамку плашмя.\nВставьте серый соединитель в два крайних отверстия на её конце.",
+        "Lege den kleinen Rahmen flach hin.\nSchiebe den grauen Verbinder in die zwei äußeren Löcher am Ende."
+      ],
+      "parts": {
+        "48989-71": 1,
+        "64179-71": 1
+      },
+      "id": "frame-first",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-first.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the second small frame onto the other two pins.",
+        "Skyv den andre lille rammen inn på de to andre pinnene.",
+        "Наденьте вторую малую рамку на два других штифта.",
+        "Schiebe den zweiten kleinen Rahmen auf die beiden anderen Stifte."
+      ],
+      "parts": {
+        "64179-71": 1
+      },
+      "id": "frame-second",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-second.png"
+      ]
+    },
+    {
+      "text": [
+        "Put four black pins into each long side.\nUse the second and fourth holes of each frame.",
+        "Sett fire svarte pinner i hver langside.\nBruk hull 2 og 4 i hver ramme.",
+        "Вставьте по четыре чёрных штифта в каждую длинную сторону.\nЗанимайте второе и четвёртое отверстия каждой рамки.",
+        "Stecke vier schwarze Stifte in jede Längsseite.\nNimm bei jedem Rahmen das zweite und das vierte Loch."
+      ],
+      "parts": {
+        "2780-0": 8
+      },
+      "id": "frame-pins",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press one long frame onto the pins on each side.",
+        "Trykk en lang ramme inn på pinnene på hver side.",
+        "Наденьте по длинной рамке на штифты с каждой стороны.",
+        "Drücke auf jeder Seite einen langen Rahmen auf die Stifte."
+      ],
+      "parts": {
+        "64178-71": 2
+      },
+      "id": "frame-long",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-long.png"
+      ]
+    },
+    {
+      "text": [
+        "Lower a grey connector into each side window.\nPush both towards the same end. Two pins of each connector enter the end bar.",
+        "Senk en grå kobling ned i hvert sidevindu.\nSkyv begge mot samme ende. To pinner på hver kobling går inn i endestykket.",
+        "Опустите по серому соединителю в каждое боковое окно.\nСдвиньте оба к одному и тому же концу. Два штифта каждого соединителя войдут в перекладину.",
+        "Senke in jedes seitliche Fenster einen grauen Verbinder.\nSchiebe beide zum gleichen Ende. Je zwei Stifte greifen in den Quersteg."
+      ],
+      "parts": {
+        "48989-71": 2
+      },
+      "id": "frame-connectors-a",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-connectors-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the other two connectors in the same way.\nPush them towards the opposite end.",
+        "Sett inn de to andre koblingene på samme måte.\nSkyv dem mot den motsatte enden.",
+        "Так же вставьте два других соединителя.\nСдвиньте их к противоположному концу.",
+        "Setze die beiden anderen Verbinder genauso ein.\nSchiebe sie zum gegenüberliegenden Ende."
+      ],
+      "parts": {
+        "48989-71": 2
+      },
+      "id": "frame-connectors-b",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-frame-connectors-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the first large motor against the frame. Its red hub points to the back.\nPush two red pins through the frame into the motor.",
+        "Hold den første store motoren inntil rammen. Det røde navet peker bakover.\nSkyv to røde pinner gjennom rammen og inn i motoren.",
+        "Приложите первый большой мотор к раме. Красная ступица смотрит назад.\nВставьте два красных штифта через раму в мотор.",
+        "Halte den ersten großen Motor an den Rahmen. Die rote Nabe zeigt nach hinten.\nSchiebe zwei rote Stifte durch den Rahmen in den Motor."
+      ],
+      "parts": {
+        "95658-15": 1,
+        "32054-4": 2
+      },
+      "id": "motor-right",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-motor-right.png"
+      ]
+    },
+    {
+      "text": [
+        "Set four black pins upright in the grey connectors.",
+        "Sett fire svarte pinner rett opp i de grå koblingene.",
+        "Вставьте четыре чёрных штифта вертикально в серые соединители.",
+        "Stecke vier schwarze Stifte senkrecht in die grauen Verbinder."
+      ],
+      "parts": {
+        "2780-0": 4
+      },
+      "id": "brick-pins",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brick-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the second large motor on the other side in the same way.",
+        "Fest den andre store motoren på den andre siden på samme måte.",
+        "Так же закрепите второй большой мотор с другой стороны.",
+        "Befestige den zweiten großen Motor genauso auf der anderen Seite."
+      ],
+      "parts": {
+        "95658-15": 1,
+        "32054-4": 2
+      },
+      "id": "motor-left",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-motor-left.png"
+      ]
+    },
+    {
+      "text": [
+        "Put six AA batteries in the EV3 and close the lid.\nTurn ports A to D away from the red hubs.\nPress the EV3 onto the four black pins.",
+        "Sett seks AA-batterier i EV3-en og lukk dekselet.\nVend portene A til D bort fra de røde navene.\nTrykk EV3-en ned på de fire svarte pinnene.",
+        "Вставьте в EV3 шесть батареек AA и закройте крышку.\nПоверните порты A–D в сторону от красных ступиц.\nНаденьте EV3 на четыре чёрных штифта.",
+        "Setze sechs AA-Batterien in den EV3 ein und schließe den Deckel.\nDrehe die Anschlüsse A bis D von den roten Naben weg.\nDrücke den EV3 auf die vier schwarzen Stifte."
+      ],
+      "parts": {
+        "95646-15": 1
+      },
+      "id": "brick",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brick.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a black ball pin into the lowest hole of the front column on each side of the EV3.\nThe balls point outwards. They hold the steering links later.",
+        "Skyv en svart kulepinne inn i det nederste hullet i den fremste raden på hver side av EV3-en.\nKulene peker utover. De holder styreleddene senere.",
+        "С каждой стороны EV3 вставьте чёрный шаровой штифт в нижнее отверстие переднего ряда.\nШарики смотрят наружу. Позже на них наденутся рулевые тяги.",
+        "Schiebe auf jeder Seite des EV3 einen schwarzen Kugelstift in das unterste Loch der vorderen Reihe.\nDie Kugeln zeigen nach außen. Sie halten später die Lenkstangen."
+      ],
+      "parts": {
+        "6628-0": 2
+      },
+      "id": "link-pins-low",
+      "page": 38,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-link-pins-low.png"
+      ]
+    },
+    {
+      "text": [
+        "Build the first track on the table.\nPut two black pins and one long blue pin in the 13L beam. The longer end of the blue pin points towards you.",
+        "Bygg det første beltet på bordet.\nSett to svarte pinner og én lang blå pinne i 13L-bjelken. Den lengste enden av den blå pinnen peker mot deg.",
+        "Соберите первую гусеницу на столе.\nВставьте в балку 13L два чёрных штифта и один длинный синий. Длинный конец синего штифта смотрит на вас.",
+        "Baue die erste Kette auf dem Tisch.\nStecke zwei schwarze Stifte und einen langen blauen Stift in den 13L-Balken. Das längere Ende des blauen Stifts zeigt zu dir."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "6558-1": 1,
+        "41239-0": 1
+      },
+      "id": "track-left-rail",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-rail.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 3L beam onto each black pin.\nBoth beams stick out past the ends of the long beam.",
+        "Trykk en 3L-bjelke inn på hver svarte pinne.\nBegge bjelkene stikker ut forbi endene på den lange bjelken.",
+        "Наденьте на каждый чёрный штифт балку 3L.\nОбе балки выступают за концы длинной балки.",
+        "Drücke auf jeden schwarzen Stift einen 3L-Balken.\nBeide Balken stehen über die Enden des langen Balkens hinaus."
+      ],
+      "parts": {
+        "32523-0": 2
+      },
+      "id": "track-left-stubs",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-stubs.png"
+      ]
+    },
+    {
+      "text": [
+        "Push an 8L axle with a stop through the end hole from behind.\nSlide on a rim with its spokes towards you.\nClose with a yellow half bush.",
+        "Skyv en 8L-aksel med stopp gjennom endehullet bakfra.\nSett på en felg med eikene mot deg.\nLås med en gul halvbøssing.",
+        "Вставьте сзади в крайнее отверстие ось 8L с упором.\nНаденьте обод спицами к себе.\nЗакрепите жёлтой полувтулкой.",
+        "Schiebe eine 8L-Achse mit Anschlag von hinten durch das Endloch.\nStecke eine Felge mit den Speichen zu dir auf.\nSichere sie mit einer gelben Halbbuchse."
+      ],
+      "parts": {
+        "55013-72": 1,
+        "56145-0": 1,
+        "32123b-14": 1
+      },
+      "id": "track-left-front-rim",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-front-rim.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the second 8L axle through the beam from behind.\nSlide two short 2L beams onto the axle and the blue pin.",
+        "Skyv den andre 8L-akselen gjennom bjelken bakfra.\nSett to korte 2L-bjelker på akselen og den blå pinnen.",
+        "Вставьте сзади в балку вторую ось 8L.\nНаденьте две короткие балки 2L на ось и синий штифт.",
+        "Schiebe die zweite 8L-Achse von hinten durch den Balken.\nSchiebe zwei kurze 2L-Balken auf die Achse und den blauen Stift."
+      ],
+      "parts": {
+        "55013-72": 1,
+        "74695-0": 2
+      },
+      "id": "track-left-spacers",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-spacers.png"
+      ]
+    },
+    {
+      "text": [
+        "Add the third 2L beam.\nPut a black pin in its free hole.",
+        "Sett på den tredje 2L-bjelken.\nSett en svart pinne i det ledige hullet.",
+        "Наденьте третью балку 2L.\nВставьте в свободное отверстие чёрный штифт.",
+        "Setze den dritten 2L-Balken auf.\nStecke einen schwarzen Stift in das freie Loch."
+      ],
+      "parts": {
+        "74695-0": 1,
+        "2780-0": 1
+      },
+      "id": "track-left-spacer-pin",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-spacer-pin.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit a red bush in the middle of a 5L axle.\nPush a large gear against it from each side.",
+        "Sett en rød bøssing midt på en 5L-aksel.\nSkyv et stort tannhjul inn mot den fra hver side.",
+        "Наденьте на середину оси 5L красную втулку.\nПридвиньте к ней с каждой стороны большую шестерню.",
+        "Setze eine rote Buchse auf die Mitte einer 5L-Achse.\nSchiebe von jeder Seite ein großes Zahnrad dagegen."
+      ],
+      "parts": {
+        "32498-0": 2,
+        "32073-71": 1,
+        "3713-4": 1
+      },
+      "id": "track-left-gears",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-gears.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the gear axle into the free hole in the middle of the 13L beam.",
+        "Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.",
+        "Вставьте ось с шестернями в свободное отверстие посередине балки 13L.",
+        "Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens."
+      ],
+      "parts": {},
+      "id": "track-left-gear-join",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-gear-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a 5L axle through the free end hole from behind.\nFit the other rim with its spokes towards you and a yellow half bush.",
+        "Skyv en 5L-aksel gjennom det ledige endehullet bakfra.\nSett på den andre felgen med eikene mot deg og en gul halvbøssing.",
+        "Вставьте сзади в свободное крайнее отверстие ось 5L.\nНаденьте второй обод спицами к себе и жёлтую полувтулку.",
+        "Schiebe eine 5L-Achse von hinten durch das freie Endloch.\nStecke die zweite Felge mit den Speichen zu dir und eine gelbe Halbbuchse auf."
+      ],
+      "parts": {
+        "32073-71": 1,
+        "56145-0": 1,
+        "32123b-14": 1
+      },
+      "id": "track-left-rear-rim",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-rear-rim.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the other 13L beam onto all axles and the pins.\nPut a black pin in the hole beside the long axle.",
+        "Trykk den andre 13L-bjelken inn på alle akslene og pinnene.\nSett en svart pinne i hullet ved siden av den lange akselen.",
+        "Наденьте вторую балку 13L на все оси и штифты.\nВставьте чёрный штифт в отверстие рядом с длинной осью.",
+        "Drücke den anderen 13L-Balken auf alle Achsen und Stifte.\nStecke einen schwarzen Stift in das Loch neben der langen Achse."
+      ],
+      "parts": {
+        "41239-0": 1,
+        "2780-0": 1
+      },
+      "id": "track-left-close",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Stretch one rubber tread over both rims and the gears.\nThe gear teeth fit between its ribs.",
+        "Tre ett gummibelte over begge felgene og tannhjulene.\nTennene griper mellom ribbene på beltet.",
+        "Натяните резиновую гусеницу на оба обода и шестерни.\nЗубья входят между её рёбрами.",
+        "Ziehe eine Gummikette über beide Felgen und die Zahnräder.\nDie Zähne greifen zwischen ihre Rippen."
+      ],
+      "parts": {
+        "53992-0": 1
+      },
+      "id": "track-left-tread",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-tread.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the long axle at the red hub into the motor.\nSeat the other axle and the black pin in the frame until the track is tight against it.",
+        "Skyv den lange akselen ved det røde navet inn i motoren.\nFør den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.",
+        "Вставьте длинную ось у красной ступицы в мотор.\nВторую ось и чёрный штифт вставьте в раму до упора.",
+        "Schiebe die lange Achse an der roten Nabe in den Motor.\nSetze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt."
+      ],
+      "parts": {},
+      "id": "track-left-mount",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-left-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Build the second track as a mirror image.\nPut two black pins and one long blue pin in the 13L beam.",
+        "Bygg det andre beltet speilvendt.\nSett to svarte pinner og én lang blå pinne i 13L-bjelken.",
+        "Соберите вторую гусеницу зеркально.\nВставьте в балку 13L два чёрных штифта и один длинный синий.",
+        "Baue die zweite Kette spiegelverkehrt.\nStecke zwei schwarze Stifte und einen langen blauen Stift in den 13L-Balken."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "6558-1": 1,
+        "41239-0": 1
+      },
+      "id": "track-right-rail",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-rail.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 3L beam onto each black pin.\nBoth beams stick out past the ends of the long beam.",
+        "Trykk en 3L-bjelke inn på hver svarte pinne.\nBegge bjelkene stikker ut forbi endene på den lange bjelken.",
+        "Наденьте на каждый чёрный штифт балку 3L.\nОбе балки выступают за концы длинной балки.",
+        "Drücke auf jeden schwarzen Stift einen 3L-Balken.\nBeide Balken stehen über die Enden des langen Balkens hinaus."
+      ],
+      "parts": {
+        "32523-0": 2
+      },
+      "id": "track-right-stubs",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-stubs.png"
+      ]
+    },
+    {
+      "text": [
+        "Push an 8L axle with a stop through the end hole from behind.\nSlide on a rim with its spokes towards you.\nClose with a yellow half bush.",
+        "Skyv en 8L-aksel med stopp gjennom endehullet bakfra.\nSett på en felg med eikene mot deg.\nLås med en gul halvbøssing.",
+        "Вставьте сзади в крайнее отверстие ось 8L с упором.\nНаденьте обод спицами к себе.\nЗакрепите жёлтой полувтулкой.",
+        "Schiebe eine 8L-Achse mit Anschlag von hinten durch das Endloch.\nStecke eine Felge mit den Speichen zu dir auf.\nSichere sie mit einer gelben Halbbuchse."
+      ],
+      "parts": {
+        "55013-72": 1,
+        "56145-0": 1,
+        "32123b-14": 1
+      },
+      "id": "track-right-front-rim",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-front-rim.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the second 8L axle through the beam from behind.\nSlide two short 2L beams onto the axle and the blue pin.",
+        "Skyv den andre 8L-akselen gjennom bjelken bakfra.\nSett to korte 2L-bjelker på akselen og den blå pinnen.",
+        "Вставьте сзади в балку вторую ось 8L.\nНаденьте две короткие балки 2L на ось и синий штифт.",
+        "Schiebe die zweite 8L-Achse von hinten durch den Balken.\nSchiebe zwei kurze 2L-Balken auf die Achse und den blauen Stift."
+      ],
+      "parts": {
+        "55013-72": 1,
+        "74695-0": 2
+      },
+      "id": "track-right-spacers",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-spacers.png"
+      ]
+    },
+    {
+      "text": [
+        "Add the third 2L beam.\nPut a black pin in its free hole.",
+        "Sett på den tredje 2L-bjelken.\nSett en svart pinne i det ledige hullet.",
+        "Наденьте третью балку 2L.\nВставьте в свободное отверстие чёрный штифт.",
+        "Setze den dritten 2L-Balken auf.\nStecke einen schwarzen Stift in das freie Loch."
+      ],
+      "parts": {
+        "74695-0": 1,
+        "2780-0": 1
+      },
+      "id": "track-right-spacer-pin",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-spacer-pin.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit a red bush in the middle of a 5L axle.\nPush a large gear against it from each side.",
+        "Sett en rød bøssing midt på en 5L-aksel.\nSkyv et stort tannhjul inn mot den fra hver side.",
+        "Наденьте на середину оси 5L красную втулку.\nПридвиньте к ней с каждой стороны большую шестерню.",
+        "Setze eine rote Buchse auf die Mitte einer 5L-Achse.\nSchiebe von jeder Seite ein großes Zahnrad dagegen."
+      ],
+      "parts": {
+        "32498-0": 2,
+        "32073-71": 1,
+        "3713-4": 1
+      },
+      "id": "track-right-gears",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-gears.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the gear axle into the free hole in the middle of the 13L beam.",
+        "Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.",
+        "Вставьте ось с шестернями в свободное отверстие посередине балки 13L.",
+        "Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens."
+      ],
+      "parts": {},
+      "id": "track-right-gear-join",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-gear-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a 5L axle through the free end hole from behind.\nFit the other rim with its spokes towards you and a yellow half bush.",
+        "Skyv en 5L-aksel gjennom det ledige endehullet bakfra.\nSett på den andre felgen med eikene mot deg og en gul halvbøssing.",
+        "Вставьте сзади в свободное крайнее отверстие ось 5L.\nНаденьте второй обод спицами к себе и жёлтую полувтулку.",
+        "Schiebe eine 5L-Achse von hinten durch das freie Endloch.\nStecke die zweite Felge mit den Speichen zu dir und eine gelbe Halbbuchse auf."
+      ],
+      "parts": {
+        "32073-71": 1,
+        "56145-0": 1,
+        "32123b-14": 1
+      },
+      "id": "track-right-rear-rim",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-rear-rim.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the other 13L beam onto all axles and the pins.\nPut a black pin in the hole beside the long axle.",
+        "Trykk den andre 13L-bjelken inn på alle akslene og pinnene.\nSett en svart pinne i hullet ved siden av den lange akselen.",
+        "Наденьте вторую балку 13L на все оси и штифты.\nВставьте чёрный штифт в отверстие рядом с длинной осью.",
+        "Drücke den anderen 13L-Balken auf alle Achsen und Stifte.\nStecke einen schwarzen Stift in das Loch neben der langen Achse."
+      ],
+      "parts": {
+        "41239-0": 1,
+        "2780-0": 1
+      },
+      "id": "track-right-close",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Stretch one rubber tread over both rims and the gears.\nThe gear teeth fit between its ribs.",
+        "Tre ett gummibelte over begge felgene og tannhjulene.\nTennene griper mellom ribbene på beltet.",
+        "Натяните резиновую гусеницу на оба обода и шестерни.\nЗубья входят между её рёбрами.",
+        "Ziehe eine Gummikette über beide Felgen und die Zahnräder.\nDie Zähne greifen zwischen ihre Rippen."
+      ],
+      "parts": {
+        "53992-0": 1
+      },
+      "id": "track-right-tread",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-tread.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the long axle at the red hub into the motor.\nSeat the other axle and the black pin in the frame until the track is tight against it.",
+        "Skyv den lange akselen ved det røde navet inn i motoren.\nFør den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.",
+        "Вставьте длинную ось у красной ступицы в мотор.\nВторую ось и чёрный штифт вставьте в раму до упора.",
+        "Schiebe die lange Achse an der roten Nabe in den Motor.\nSetze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt."
+      ],
+      "parts": {},
+      "id": "track-right-mount",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-track-right-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Push one plug of a 25 cm cable into the large motor beside port D. All cables are black, colours only show the routes.\nLoop the cable clear of the track and push the other plug into port B until it clicks.",
+        "Sett den ene pluggen på en 25 cm-kabel i den store motoren ved port D. Alle kablene er svarte, fargene viser bare hvor de går.\nLegg kabelen i en løkke unna beltet og skyv den andre pluggen inn i port B til den klikker.",
+        "Вставьте один разъём кабеля 25 см в большой мотор рядом с портом D. Все кабели чёрные, цвета только показывают их путь.\nУложите кабель петлёй в стороне от гусеницы и вставьте другой разъём в порт B до щелчка.",
+        "Stecke ein Ende eines 25-cm-Kabels in den großen Motor neben Anschluss D. Alle Kabel sind schwarz, die Farben zeigen nur den Verlauf.\nLege das Kabel in einer Schlaufe neben die Kette und stecke das andere Ende in Anschluss B, bis es klickt."
+      ],
+      "parts": {},
+      "id": "lead-b",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Push one plug of another 25 cm cable into the large motor beside port A.\nLoop it low in front of the frame, clear of the track, and push the other plug into port C until it clicks.",
+        "Sett den ene pluggen på en ny 25 cm-kabel i den store motoren ved port A.\nLegg den i en lav løkke foran rammen, unna beltet, og skyv den andre pluggen inn i port C til den klikker.",
+        "Вставьте один разъём второго кабеля 25 см в большой мотор рядом с портом A.\nУложите его низкой петлёй перед рамой в стороне от гусеницы и вставьте другой разъём в порт C до щелчка.",
+        "Stecke ein Ende eines weiteren 25-cm-Kabels in den großen Motor neben Anschluss A.\nLege es in einer tiefen Schlaufe vor den Rahmen, frei von der Kette, und stecke das andere Ende in Anschluss C, bis es klickt."
+      ],
+      "parts": {},
+      "id": "lead-c",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-c.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide a 5L axle through the medium motor’s mount until it is centred.\nPush a blue pin into the hole beside it on each side, round end first.",
+        "Skyv en 5L-aksel gjennom festet på den mellomstore motoren til den står midt i.\nSkyv en blå pinne inn i hullet ved siden av på hver side, med den runde enden først.",
+        "Вставьте ось 5L в крепление среднего мотора так, чтобы она стояла посередине.\nС каждой стороны вставьте рядом синий штифт круглым концом внутрь.",
+        "Schiebe eine 5L-Achse mittig durch die Halterung des mittleren Motors.\nStecke auf jeder Seite daneben einen blauen Stift mit dem runden Ende voran ein."
+      ],
+      "parts": {
+        "32073-71": 1,
+        "43093-1": 2,
+        "99455-15": 1
+      },
+      "id": "mm-axle",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two red connectors side by side onto the axle and the blue pin.\nDo the same on the other side.",
+        "Skyv to røde koblinger ved siden av hverandre inn på akselen og den blå pinnen.\nGjør det samme på den andre siden.",
+        "Наденьте рядом два красных соединителя: один на ось, другой на синий штифт.\nПовторите с другой стороны.",
+        "Schiebe zwei rote Verbinder nebeneinander auf die Achse und den blauen Stift.\nWiederhole das auf der anderen Seite."
+      ],
+      "parts": {
+        "32034-4": 4
+      },
+      "id": "mm-red",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-red.png"
+      ]
+    },
+    {
+      "text": [
+        "Push four blue pins into the red connectors, cross-shaped end first.",
+        "Skyv fire blå pinner inn i de røde koblingene med kryssenden først.",
+        "Вставьте в красные соединители четыре синих штифта крестовым концом внутрь.",
+        "Stecke vier blaue Stifte mit dem Kreuzende voran in die roten Verbinder."
+      ],
+      "parts": {
+        "43093-1": 4
+      },
+      "id": "mm-blue",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-blue.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide a red bush and a red axle joiner onto one end of the 7L axle.\nThe axle goes halfway into the joiner.",
+        "Sett en rød bøssing og en rød akselkobling på den ene enden av 7L-akselen.\nAkselen går halvveis inn i koblingen.",
+        "Наденьте на один конец оси 7L красную втулку и красную муфту.\nОсь входит в муфту наполовину.",
+        "Schiebe eine rote Buchse und einen roten Achsverbinder auf ein Ende der 7L-Achse.\nDie Achse steckt halb im Verbinder."
+      ],
+      "parts": {
+        "59443-4": 1,
+        "44294-71": 1,
+        "3713-4": 1
+      },
+      "id": "mm-long-axle",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-long-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the axle through the last free hole of the mount.\nAdd a red bush and a red axle joiner on the other side.",
+        "Skyv akselen gjennom det siste ledige hullet i festet.\nSett på en rød bøssing og en rød akselkobling på den andre siden.",
+        "Вставьте ось в последнее свободное отверстие крепления.\nС другой стороны наденьте красную втулку и красную муфту.",
+        "Schiebe die Achse durch das letzte freie Loch der Halterung.\nSetze auf der anderen Seite eine rote Buchse und einen roten Achsverbinder auf."
+      ],
+      "parts": {
+        "3713-4": 1,
+        "59443-4": 1
+      },
+      "id": "mm-long-join",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-long-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a bent beam onto the two blue pins on each side. The bend points down.\nPush a 3L axle through the beam into the red joiner.",
+        "Trykk en bøyd bjelke inn på de to blå pinnene på hver side. Bøyen peker ned.\nSkyv en 3L-aksel gjennom bjelken og inn i den røde koblingen.",
+        "С каждой стороны наденьте изогнутую балку на два синих штифта. Изгиб смотрит вниз.\nВставьте ось 3L через балку в красную муфту.",
+        "Drücke auf jeder Seite einen gebogenen Balken auf die zwei blauen Stifte. Die Biegung zeigt nach unten.\nSchiebe eine 3L-Achse durch den Balken in den roten Verbinder."
+      ],
+      "parts": {
+        "32348-0": 2,
+        "4519-71": 2
+      },
+      "id": "mm-beams",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-beams.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a white tooth onto each axle end.\nPut a black pin in the lowest hole of each bent beam.",
+        "Skyv en hvit tann inn på hver akselende.\nSett en svart pinne i det nederste hullet i hver bøyde bjelke.",
+        "Наденьте на каждый конец оси белый зубец.\nВставьте чёрный штифт в нижнее отверстие каждой изогнутой балки.",
+        "Schiebe auf jedes Achsende einen weißen Zahn.\nStecke einen schwarzen Stift in das unterste Loch jedes gebogenen Balkens."
+      ],
+      "parts": {
+        "41669-15": 2,
+        "2780-0": 2
+      },
+      "id": "mm-teeth",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-teeth.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a blue pin in the cross-shaped end hole of each of the other two bent beams.\nPress the beams onto the outside, on the black pins.",
+        "Sett en blå pinne i det kryssformede endehullet på hver av de to andre bøyde bjelkene.\nTrykk bjelkene på utsiden, inn på de svarte pinnene.",
+        "Вставьте по синему штифту в крестовое крайнее отверстие двух других изогнутых балок.\nНаденьте балки снаружи на чёрные штифты.",
+        "Stecke je einen blauen Stift in das Kreuzloch am Ende der beiden anderen gebogenen Balken.\nDrücke die Balken von außen auf die schwarzen Stifte."
+      ],
+      "parts": {
+        "32348-0": 2,
+        "43093-1": 2
+      },
+      "id": "mm-arms",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-arms.png"
+      ]
+    },
+    {
+      "text": [
+        "Lower the motor behind the EV3, above the red hubs.\nHold it there. The next pins lock it.",
+        "Senk motoren ned bak EV3-en, over de røde navene.\nHold den der. De neste pinnene låser den.",
+        "Опустите мотор позади EV3 над красными ступицами.\nПридержите его. Следующие штифты закрепят его.",
+        "Senke den Motor hinter dem EV3 über den roten Naben ab.\nHalte ihn fest. Die nächsten Stifte sichern ihn."
+      ],
+      "parts": {},
+      "id": "mm-mount",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "On each side, push a red pin through the drive motor into the bent beam.\nPut a red bush on a brown 3L axle with stud and push it into the hole next to it.",
+        "Skyv en rød pinne gjennom drivmotoren og inn i den bøyde bjelken på hver side.\nSett en rød bøssing på en brun 3L-aksel med knott og skyv den inn i hullet ved siden av.",
+        "С каждой стороны вставьте красный штифт через приводной мотор в изогнутую балку.\nНаденьте красную втулку на коричневую ось 3L с выступом и вставьте её в соседнее отверстие.",
+        "Schiebe auf jeder Seite einen roten Stift durch den Antriebsmotor in den gebogenen Balken.\nSetze eine rote Buchse auf eine braune 3L-Achse mit Noppe und schiebe sie in das Loch daneben."
+      ],
+      "parts": {
+        "32054-4": 2,
+        "3713-4": 2,
+        "6587-28": 2
+      },
+      "id": "mm-pins",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Push one plug of a 35 cm cable into the back of the medium motor.\nLead it down past the EV3 beside port A and under the frame.\nBring it up again and push the plug into port A until it clicks.",
+        "Sett den ene pluggen på en 35 cm-kabel bak i den mellomstore motoren.\nFør den ned langs EV3-en på siden ved port A og videre under rammen.\nTa den opp i den andre enden og skyv pluggen inn i port A til den klikker.",
+        "Вставьте один разъём кабеля 35 см сзади в средний мотор.\nПроведите кабель вниз вдоль EV3 со стороны порта A и дальше под рамой.\nПоднимите его с другого конца и вставьте разъём в порт A до щелчка.",
+        "Stecke ein Ende eines 35-cm-Kabels hinten in den mittleren Motor.\nFühre es auf der Seite von Anschluss A am EV3 hinab und unter dem Rahmen hindurch.\nFühre es am anderen Ende hoch und stecke es in Anschluss A, bis es klickt."
+      ],
+      "parts": {},
+      "id": "lead-a",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a 3L axle into the cross hole of a 2 × 4 L beam.\nPush long blue pins into the hole next to it and into the corner hole.",
+        "Skyv en 3L-aksel inn i krysshullet på en 2 × 4 L-bjelke.\nSkyv lange blå pinner inn i hullet ved siden av og i hjørnehullet.",
+        "Вставьте ось 3L в крестовое отверстие Г-образной балки 2 × 4.\nВставьте длинные синие штифты в соседнее и в угловое отверстие.",
+        "Schiebe eine 3L-Achse in das Kreuzloch eines 2 × 4 L-Balkens.\nStecke lange blaue Stifte in das Loch daneben und in das Eckloch."
+      ],
+      "parts": {
+        "4519-71": 1,
+        "6558-1": 2,
+        "32140-0": 1
+      },
+      "id": "ir-first",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-first.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 2L beam onto the pin in the corner.\nPush the infrared sensor onto the axle and the other blue pin.",
+        "Trykk en 2L-bjelke inn på pinnen i hjørnet.\nSkyv infrarødsensoren inn på akselen og den andre blå pinnen.",
+        "Наденьте балку 2L на штифт в углу.\nНаденьте инфракрасный датчик на ось и другой синий штифт.",
+        "Drücke einen 2L-Balken auf den Stift in der Ecke.\nSchiebe den Infrarotsensor auf die Achse und den anderen blauen Stift."
+      ],
+      "parts": {
+        "74695-0": 1,
+        "95654-15": 1
+      },
+      "id": "ir-sensor",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-sensor.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the second L beam onto the axle and both pins.\nPush a 5L axle through both short arms and the 2L beam.",
+        "Trykk den andre L-bjelken inn på akselen og begge pinnene.\nSkyv en 5L-aksel gjennom begge de korte armene og 2L-bjelken.",
+        "Наденьте вторую Г-образную балку на ось и оба штифта.\nВставьте ось 5L через оба коротких плеча и балку 2L.",
+        "Drücke den zweiten L-Balken auf die Achse und beide Stifte.\nSchiebe eine 5L-Achse durch beide kurzen Arme und den 2L-Balken."
+      ],
+      "parts": {
+        "32140-0": 1,
+        "32073-71": 1
+      },
+      "id": "ir-close",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide a red 3L cross block onto each end of the axle. Both point down.",
+        "Skyv en rød 3L-kryssblokk inn på hver ende av akselen. Begge peker ned.",
+        "Наденьте на каждый конец оси красный крестовой блок 3L. Оба смотрят вниз.",
+        "Schiebe auf jedes Achsende einen roten 3L-Kreuzblock. Beide zeigen nach unten."
+      ],
+      "parts": {
+        "42003-4": 2
+      },
+      "id": "ir-blocks",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-blocks.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the sensor in front of ports A to D, facing outwards.\nPush a red pin through the lowest hole of each cross block into the frame.",
+        "Hold sensoren foran portene A til D, vendt utover.\nSkyv en rød pinne gjennom det nederste hullet i hver kryssblokk og inn i rammen.",
+        "Держите датчик перед портами A–D, лицом наружу.\nВставьте красный штифт через нижнее отверстие каждого крестового блока в раму.",
+        "Halte den Sensor vor die Anschlüsse A bis D, nach außen gerichtet.\nSchiebe durch das unterste Loch jedes Kreuzblocks einen roten Stift in den Rahmen."
+      ],
+      "parts": {
+        "32054-4": 2
+      },
+      "id": "ir-mount",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Move the other cables aside and push one plug of a 25 cm cable into the infrared sensor.\nLead it down past port D and under the frame to the other end.\nPush the other plug into input 4 until it clicks.",
+        "Hold de andre kablene unna og skyv den ene pluggen på en 25 cm-kabel inn i infrarødsensoren.\nFør kabelen ned forbi port D og under rammen til den andre enden.\nSkyv den andre pluggen inn i inngang 4 til den klikker.",
+        "Отведите другие кабели и вставьте один разъём кабеля 25 см в инфракрасный датчик.\nПроведите кабель вниз мимо порта D и под рамой к другому концу.\nВставьте другой разъём во вход 4 до щелчка.",
+        "Halte die anderen Kabel beiseite und stecke ein Ende eines 25-cm-Kabels in den Infrarotsensor.\nFühre das Kabel an Anschluss D vorbei nach unten und unter dem Rahmen zum anderen Ende.\nStecke das andere Ende in Eingang 4, bis es klickt."
+      ],
+      "parts": {},
+      "id": "lead-4",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-4.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the notched 2L axle into the motor and a grey pulley onto it.\nPut two black pins in each side of the motor.",
+        "Skyv den korte 2L-akselen inn i motoren og en grå remskive inn på den.\nSett to svarte pinner i hver side av motoren.",
+        "Вставьте в мотор короткую ось 2L и наденьте на неё серый шкив.\nС каждой стороны мотора вставьте по два чёрных штифта.",
+        "Schiebe die kurze 2L-Achse in den Motor und eine graue Riemenscheibe darauf.\nStecke in jede Seite des Motors zwei schwarze Stifte."
+      ],
+      "parts": {
+        "32062-4": 1,
+        "4185a-71": 1,
+        "2780-0": 4
+      },
+      "id": "pulley",
+      "page": 4,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-pulley.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the axle ends of two blades through opposite holes of a grey pulley.\nLock each with a yellow half bush. The red teeth point outwards.",
+        "Skyv akselendene på to blader gjennom motstående hull i en grå remskive.\nLås hvert blad med en gul halvbøssing. De røde taggene peker utover.",
+        "Вставьте концы двух лезвий в противоположные отверстия серого шкива.\nЗакрепите каждое жёлтой полувтулкой. Красные зубцы смотрят наружу.",
+        "Schiebe die Achsenden von zwei Klingen durch gegenüberliegende Löcher einer grauen Riemenscheibe.\nSichere jede mit einer gelben Halbbuchse. Die roten Zacken zeigen nach außen."
+      ],
+      "parts": {
+        "98568p02-4": 2,
+        "32123b-14": 2,
+        "4185a-71": 1
+      },
+      "id": "blades-first",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-first.png"
+      ]
+    },
+    {
+      "text": [
+        "Add two more blades with half bushes, opposite each other.",
+        "Sett på to blader til med halvbøssinger, rett overfor hverandre.",
+        "Добавьте ещё два лезвия с полувтулками друг напротив друга.",
+        "Setze zwei weitere Klingen mit Halbbuchsen einander gegenüber ein."
+      ],
+      "parts": {
+        "98568p02-4": 2,
+        "32123b-14": 2
+      },
+      "id": "blades-second",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-second.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the last two blades with their half bushes.\nAll six are turned the same way around the pulley.",
+        "Sett på de to siste bladene med halvbøssinger.\nAlle seks er vridd samme vei rundt remskiven.",
+        "Установите два последних лезвия с полувтулками.\nВсе шесть повёрнуты по кругу в одну сторону.",
+        "Setze die letzten beiden Klingen mit Halbbuchsen ein.\nAlle sechs sind rundum in dieselbe Richtung gedreht."
+      ],
+      "parts": {
+        "98568p02-4": 2,
+        "32123b-14": 2
+      },
+      "id": "blades-third",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-third.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a 4L axle with a stop through two grey pin blocks.\nSlide a grey pulley onto it, up to the first block.",
+        "Skyv en 4L-aksel med stopp gjennom to grå pinneblokker.\nSett på en grå remskive, helt inn til den første blokken.",
+        "Вставьте ось 4L с упором через два серых блока со штифтами.\nНаденьте серый шкив вплотную к первому блоку.",
+        "Schiebe eine 4L-Achse mit Anschlag durch zwei graue Stiftblöcke.\nSetze eine graue Riemenscheibe bis an den ersten Block auf."
+      ],
+      "parts": {
+        "87082-71": 2,
+        "87083-72": 1,
+        "4185a-71": 1
+      },
+      "id": "bearing",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay the red band in the groove of this pulley and let it hang down.",
+        "Legg den røde strikken i sporet på denne remskiven og la den henge ned.",
+        "Наденьте красную резинку в канавку этого шкива, пусть она свисает.",
+        "Lege den roten Gummiring in die Rille dieser Riemenscheibe und lass ihn herunterhängen."
+      ],
+      "parts": {
+        "belt4544143-4": 1
+      },
+      "id": "band",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-band.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the blade wheel onto the end of the axle. The yellow half bushes face the red band.",
+        "Skyv bladhjulet inn på enden av akselen. De gule halvbøssingene vender mot den røde strikken.",
+        "Наденьте колесо с лезвиями на конец оси. Жёлтые полувтулки обращены к красной резинке.",
+        "Schiebe das Klingenrad auf das Achsende. Die gelben Halbbuchsen zeigen zum roten Gummiring."
+      ],
+      "parts": {},
+      "id": "blade-join",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-blade-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 3L beam onto both pins of the block next to the pulley.\nPut a black pin in the middle hole of each beam.",
+        "Trykk en 3L-bjelke inn på hver pinne på blokken ved remskiven.\nSett en svart pinne i det midterste hullet i hver bjelke.",
+        "Наденьте по балке 3L на оба штифта блока рядом со шкивом.\nВставьте чёрный штифт в среднее отверстие каждой балки.",
+        "Drücke auf beide Stifte des Blocks neben der Riemenscheibe je einen 3L-Balken.\nStecke in das mittlere Loch jedes Balkens einen schwarzen Stift."
+      ],
+      "parts": {
+        "32523-0": 2,
+        "2780-0": 2
+      },
+      "id": "bearing-beams",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing-beams.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two long blue pins through the last two holes of a 15L beam.\nPress a T beam onto them. Its stem points down.",
+        "Skyv to lange blå pinner gjennom de to siste hullene i en 15L-bjelke.\nTrykk en T-bjelke inn på dem. Stammen peker ned.",
+        "Вставьте два длинных синих штифта в два крайних отверстия балки 15L.\nНаденьте на них Т-образную балку. Её ножка смотрит вниз.",
+        "Schiebe zwei lange blaue Stifte durch die letzten beiden Löcher eines 15L-Balkens.\nDrücke einen T-Balken darauf. Sein Steg zeigt nach unten."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "60484-0": 1,
+        "32278-0": 1
+      },
+      "id": "handle-start",
+      "page": 7,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-start.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the free block of the blade unit into the end hole of the T beam.\nPress the second T beam on from the other side.",
+        "Skyv den ledige blokken på bladenheten inn i endehullet på T-bjelken.\nTrykk den andre T-bjelken på fra den andre siden.",
+        "Вставьте свободный блок узла с лезвиями в крайнее отверстие Т-образной балки.\nС другой стороны наденьте вторую Т-образную балку.",
+        "Stecke den freien Block der Klingeneinheit in das Endloch des T-Balkens.\nDrücke den zweiten T-Balken von der anderen Seite auf."
+      ],
+      "parts": {
+        "60484-0": 1
+      },
+      "id": "handle-bearing",
+      "page": 8,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-bearing.png"
+      ]
+    },
+    {
+      "text": [
+        "Put two more black pins in each side: one in the 3L beam and one in the T beam.",
+        "Sett to svarte pinner til i hver side: én i 3L-bjelken og én i T-bjelken.",
+        "С каждой стороны вставьте ещё два чёрных штифта: один в балку 3L и один в Т-образную балку.",
+        "Stecke auf jeder Seite zwei weitere schwarze Stifte ein: einen in den 3L-Balken und einen in den T-Balken."
+      ],
+      "parts": {
+        "2780-0": 4
+      },
+      "id": "handle-pins",
+      "page": 8,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press an L beam onto the three pins on this side. Its long arm points down.",
+        "Trykk en L-bjelke inn på de tre pinnene på denne siden. Den lange armen peker ned.",
+        "Наденьте Г-образную балку на три штифта с этой стороны. Длинное плечо смотрит вниз.",
+        "Drücke einen L-Balken auf die drei Stifte dieser Seite. Der lange Arm zeigt nach unten."
+      ],
+      "parts": {
+        "32526-0": 1
+      },
+      "id": "handle-angle",
+      "page": 9,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-angle.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the broom over the medium motor. The L beam fits onto its two black pins.\nHook the red band over the pulley on the motor.",
+        "Skyv kosten inn over den mellomstore motoren. L-bjelken går inn på de to svarte pinnene.\nHekt den røde strikken over remskiven på motoren.",
+        "Наденьте метлу поверх среднего мотора. Г-образная балка садится на два чёрных штифта.\nНакиньте красную резинку на шкив мотора.",
+        "Schiebe den Besen über den mittleren Motor. Der L-Balken sitzt auf den zwei schwarzen Stiften.\nLege den roten Gummiring über die Riemenscheibe am Motor."
+      ],
+      "parts": {},
+      "id": "broom-mount",
+      "page": 10,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the other L beam onto the five pins on the opposite side.\nTurn the blades by hand. The band must run freely.",
+        "Trykk den andre L-bjelken inn på de fem pinnene på motsatt side.\nDrei bladene for hånd. Strikken skal gå fritt.",
+        "Наденьте вторую Г-образную балку на пять штифтов с другой стороны.\nПроверните лезвия рукой. Резинка должна идти свободно.",
+        "Drücke den anderen L-Balken auf die fünf Stifte der Gegenseite.\nDrehe die Klingen von Hand. Der Gummiring muss frei laufen."
+      ],
+      "parts": {
+        "32526-0": 1
+      },
+      "id": "broom-lock",
+      "page": 10,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a long blue pin into each end hole of a 7L beam until it is level on the back.",
+        "Skyv en lang blå pinne inn i hvert endehull på en 7L-bjelke til den er i flukt med baksiden.",
+        "Вставьте по длинному синему штифту в крайние отверстия балки 7L заподлицо с обратной стороной.",
+        "Stecke in jedes Endloch eines 7L-Balkens einen langen blauen Stift, bis er hinten bündig ist."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "32524-0": 1
+      },
+      "id": "stick-first",
+      "page": 12,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first.png"
+      ]
+    },
+    {
+      "text": [
+        "Push both pins into the broom handle, into holes 3 and 9 counted from the blades.\nPut another long blue pin in the last hole of the handle. It sticks out equally on both sides.",
+        "Skyv begge pinnene inn i kosteskaftet, i hull 3 og 9 talt fra bladene.\nSett en lang blå pinne til i det siste hullet i skaftet. Den stikker like langt ut på begge sider.",
+        "Вставьте оба штифта в черенок метлы, в отверстия 3 и 9, считая от лезвий.\nВставьте ещё один длинный синий штифт в последнее отверстие черенка. Он выступает одинаково с обеих сторон.",
+        "Stecke beide Stifte in den Besenstiel, in die Löcher 3 und 9, von den Klingen aus gezählt.\nStecke einen weiteren langen blauen Stift in das letzte Loch des Stiels. Er steht auf beiden Seiten gleich weit vor."
+      ],
+      "parts": {
+        "6558-1": 1
+      },
+      "id": "stick-first-join",
+      "page": 13,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Press another 7L beam onto the same two pins from the other side.",
+        "Trykk en ny 7L-bjelke inn på de samme to pinnene fra den andre siden.",
+        "Наденьте вторую балку 7L на эти же два штифта с другой стороны.",
+        "Drücke einen weiteren 7L-Balken von der anderen Seite auf dieselben zwei Stifte."
+      ],
+      "parts": {
+        "32524-0": 1
+      },
+      "id": "stick-second",
+      "page": 14,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-second.png"
+      ]
+    },
+    {
+      "text": [
+        "Push long blue pins into holes 1, 7 and 15 of a 15L beam until they are level on the back.\nPress another 15L beam onto the pins in holes 7 and 15. It sticks out at the end.",
+        "Skyv lange blå pinner inn i hull 1, 7 og 15 på en 15L-bjelke til de er i flukt med baksiden.\nTrykk en ny 15L-bjelke inn på pinnene i hull 7 og 15. Den stikker ut i enden.",
+        "Вставьте длинные синие штифты в отверстия 1, 7 и 15 балки 15L заподлицо с обратной стороной.\nНаденьте другую балку 15L на штифты в отверстиях 7 и 15. Она выступает за конец.",
+        "Stecke lange blaue Stifte in die Löcher 1, 7 und 15 eines 15L-Balkens, bis sie hinten bündig sind.\nDrücke einen weiteren 15L-Balken auf die Stifte in den Löchern 7 und 15. Er steht am Ende vor."
+      ],
+      "parts": {
+        "6558-1": 3,
+        "32278-0": 2
+      },
+      "id": "stick-long",
+      "page": 16,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long.png"
+      ]
+    },
+    {
+      "text": [
+        "Press this unit onto the side of the handle. The two inner 15L beams meet end to end.",
+        "Trykk denne enheten inn på siden av skaftet. De to innerste 15L-bjelkene møtes ende mot ende.",
+        "Прижмите этот узел к боку черенка. Две внутренние балки 15L встречаются торцами.",
+        "Drücke diese Einheit seitlich auf den Stiel. Die beiden inneren 15L-Balken stoßen aneinander."
+      ],
+      "parts": {},
+      "id": "stick-long-join",
+      "page": 17,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the last 15L beam onto the four blue pins from the other side.",
+        "Trykk den siste 15L-bjelken inn på de fire blå pinnene fra den andre siden.",
+        "Наденьте последнюю балку 15L на четыре синих штифта с другой стороны.",
+        "Drücke den letzten 15L-Balken von der anderen Seite auf die vier blauen Stifte."
+      ],
+      "parts": {
+        "32278-0": 1
+      },
+      "id": "stick-close",
+      "page": 19,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two long blue pins through the long arm of a double bent beam: the last hole and the third from the end.\nThey stick out equally on both sides.",
+        "Skyv to lange blå pinner gjennom den lange armen på en dobbeltbøyd bjelke: det siste hullet og det tredje fra enden.\nDe stikker like langt ut på begge sider.",
+        "Вставьте два длинных синих штифта в длинное плечо дважды изогнутой балки: в последнее отверстие и в третье с конца.\nОни выступают одинаково с обеих сторон.",
+        "Schiebe zwei lange blaue Stifte durch den langen Arm eines doppelt gebogenen Balkens: letztes Loch und drittes vom Ende.\nSie stehen auf beiden Seiten gleich weit vor."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "32009-0": 1
+      },
+      "id": "spine-pins",
+      "page": 21,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 9L beam onto both pins on each side. The other ends point away from the bend.",
+        "Trykk en 9L-bjelke inn på begge pinnene på hver side. De andre endene peker bort fra bøyen.",
+        "С каждой стороны наденьте на оба штифта балку 9L. Другие концы смотрят в сторону от изгиба.",
+        "Drücke auf jeder Seite einen 9L-Balken auf beide Stifte. Die anderen Enden zeigen vom Knick weg."
+      ],
+      "parts": {
+        "40490-0": 2
+      },
+      "id": "spine-rails",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-rails.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a black pin in the second hole from the free end of one 9L beam.\nPress a 3 × 7 bent beam onto it.\nPut another black pin in the end hole of the short arm, pointing inwards.",
+        "Sett en svart pinne i det andre hullet fra den frie enden på den ene 9L-bjelken.\nTrykk en 3 × 7 bøyd bjelke inn på den.\nSett en ny svart pinne i endehullet på den korte armen, vendt innover.",
+        "Вставьте чёрный штифт во второе отверстие от свободного конца одной балки 9L.\nНаденьте на него изогнутую балку 3 × 7.\nВставьте ещё один чёрный штифт в крайнее отверстие короткого плеча, концом внутрь.",
+        "Stecke einen schwarzen Stift in das zweite Loch vom freien Ende eines 9L-Balkens.\nDrücke einen 3 × 7 Winkelbalken darauf.\nStecke einen weiteren schwarzen Stift nach innen in das Endloch des kurzen Arms."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "32271-0": 1
+      },
+      "id": "spine-side",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-side.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the free pin into the 7L beam on the handle, in the second hole from its front end.\nThe bent top of the back points to the front.",
+        "Skyv den frie pinnen inn i 7L-bjelken på skaftet, i det andre hullet fra den fremre enden.\nDen bøyde toppen av ryggen peker fremover.",
+        "Вставьте свободный штифт в балку 7L на черенке, во второе отверстие от её переднего конца.\nИзогнутый верх спины смотрит вперёд.",
+        "Stecke den freien Stift in den 7L-Balken am Stiel, in das zweite Loch von dessen vorderem Ende.\nDas gebogene obere Ende des Rückens zeigt nach vorn."
+      ],
+      "parts": {},
+      "id": "spine-mount",
+      "page": 23,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Put black pins in the same two places on the other side.\nPress the second 3 × 7 bent beam onto both.",
+        "Sett svarte pinner på de samme to stedene på den andre siden.\nTrykk den andre 3 × 7 bøyde bjelken inn på begge.",
+        "Вставьте чёрные штифты в те же два места с другой стороны.\nНаденьте на них вторую изогнутую балку 3 × 7.",
+        "Stecke auf der anderen Seite schwarze Stifte an dieselben zwei Stellen.\nDrücke den zweiten 3 × 7 Winkelbalken auf beide."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "32271-0": 1
+      },
+      "id": "spine-lock",
+      "page": 24,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Put four black pins in a 5L beam, all on one side. Leave the middle hole free.\nPut a fifth black pin in the middle hole from the other side.",
+        "Sett fire svarte pinner i en 5L-bjelke, alle på samme side. La det midterste hullet stå åpent.\nSett en femte svart pinne i det midterste hullet fra den andre siden.",
+        "Вставьте в балку 5L четыре чёрных штифта с одной стороны. Среднее отверстие оставьте свободным.\nВставьте пятый чёрный штифт в среднее отверстие с другой стороны.",
+        "Stecke vier schwarze Stifte auf einer Seite in einen 5L-Balken. Lass das mittlere Loch frei.\nStecke einen fünften schwarzen Stift von der anderen Seite in das mittlere Loch."
+      ],
+      "parts": {
+        "2780-0": 5,
+        "32316-0": 1
+      },
+      "id": "leg-a-pins",
+      "page": 26,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press an L beam onto two pins and the short arm of a double bent beam onto the other two.\nPush a 3L axle through the cross hole from outside until it is level.",
+        "Trykk en L-bjelke inn på to av pinnene og den korte armen på en dobbeltbøyd bjelke inn på de to andre.\nSkyv en 3L-aksel gjennom krysshullet utenfra til den er i flukt.",
+        "Наденьте на два штифта Г-образную балку, а на два других — короткое плечо дважды изогнутой балки.\nВставьте снаружи в крестовое отверстие ось 3L заподлицо.",
+        "Drücke einen L-Balken auf zwei Stifte und den kurzen Arm eines doppelt gebogenen Balkens auf die anderen beiden.\nSchiebe von außen eine 3L-Achse bündig in das Kreuzloch."
+      ],
+      "parts": {
+        "32140-0": 1,
+        "32009-0": 1,
+        "4519-71": 1
+      },
+      "id": "leg-a-bend",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-bend.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a blue pin into each round hole of a red 3L cross block, one from each side, round end first.\nPress a red 2L cross block onto the pin in the middle.",
+        "Skyv en blå pinne inn i hvert av de runde hullene på en rød 3L-kryssblokk, én fra hver side, med den runde enden først.\nTrykk en rød 2L-kryssblokk inn på pinnen i midten.",
+        "Вставьте в круглые отверстия красного крестового блока 3L по синему штифту, по одному с каждой стороны, круглым концом внутрь.\nНаденьте красный крестовой блок 2L на средний штифт.",
+        "Stecke in jedes runde Loch eines roten 3L-Kreuzblocks einen blauen Stift, je einen von jeder Seite, rundes Ende voran.\nDrücke einen roten 2L-Kreuzblock auf den mittleren Stift."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "6536-4": 1,
+        "42003-4": 1
+      },
+      "id": "leg-a-ankle",
+      "page": 26,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-ankle.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two blue pins into a red 2 × 2 cross block, round end first.\nPush a red tooth onto one of them as shown.",
+        "Skyv to blå pinner inn i en rød 2 × 2 kryssblokk med den runde enden først.\nSkyv en rød tann inn på den ene, som vist.",
+        "Вставьте два синих штифта круглым концом в красный крестовой блок 2 × 2.\nНаденьте на один из них красный зубец, как на рисунке.",
+        "Stecke zwei blaue Stifte mit dem runden Ende voran in einen roten 2 × 2 Kreuzblock.\nSchiebe wie gezeigt einen roten Zahn auf einen davon."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "41669-4": 1,
+        "32291-4": 1
+      },
+      "id": "leg-a-toe",
+      "page": 26,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-toe.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the free blue pin up into the cross hole of the 3L block.",
+        "Skyv den frie blå pinnen opp i krysshullet på 3L-blokken.",
+        "Вставьте свободный синий штифт снизу в крестовое отверстие блока 3L.",
+        "Schiebe den freien blauen Stift von unten in das Kreuzloch des 3L-Blocks."
+      ],
+      "parts": {},
+      "id": "leg-a-shoe",
+      "page": 27,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a red 2L axle through both small red blocks from the heel until it is level.",
+        "Skyv en rød 2L-aksel gjennom begge de små røde blokkene fra hælen til den er i flukt.",
+        "Вставьте со стороны пятки красную ось 2L через оба малых красных блока заподлицо.",
+        "Schiebe von der Ferse eine rote 2L-Achse bündig durch die beiden kleinen roten Blöcke."
+      ],
+      "parts": {
+        "32062-4": 1
+      },
+      "id": "leg-a-shoe-axle",
+      "page": 27,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the last blue pin into the end of the long arm. The tooth points the same way as the L beam.",
+        "Skyv den siste blå pinnen inn i enden av den lange armen. Tannen peker samme vei som L-bjelken.",
+        "Вставьте последний синий штифт в конец длинного плеча. Зубец смотрит в ту же сторону, что и Г-образная балка.",
+        "Stecke den letzten blauen Stift in das Ende des langen Arms. Der Zahn zeigt in dieselbe Richtung wie der L-Balken."
+      ],
+      "parts": {},
+      "id": "leg-a-foot",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-foot.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the 3L axle into the lowest hole of the back and the black pin into the broom handle.\nThe red tooth points to the front.",
+        "Skyv 3L-akselen inn i det nederste hullet i ryggen og den svarte pinnen inn i kosteskaftet.\nDen røde tannen peker fremover.",
+        "Вставьте ось 3L в нижнее отверстие спины, а чёрный штифт — в черенок метлы.\nКрасный зубец смотрит вперёд.",
+        "Schiebe die 3L-Achse in das unterste Loch des Rückens und den schwarzen Stift in den Besenstiel.\nDer rote Zahn zeigt nach vorn."
+      ],
+      "parts": {},
+      "id": "leg-a-mount",
+      "page": 29,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Build the other leg as a mirror image.\nPut four black pins in a 5L beam, all on one side. Leave the middle hole free.\nPut a fifth black pin in the middle hole from the other side.",
+        "Bygg det andre beinet speilvendt.\nSett fire svarte pinner i en 5L-bjelke, alle på samme side. La det midterste hullet stå åpent.\nSett en femte svart pinne i det midterste hullet fra den andre siden.",
+        "Соберите вторую ногу зеркально.\nВставьте в балку 5L четыре чёрных штифта с одной стороны. Среднее отверстие оставьте свободным.\nВставьте пятый чёрный штифт в среднее отверстие с другой стороны.",
+        "Baue das andere Bein spiegelverkehrt.\nStecke vier schwarze Stifte auf einer Seite in einen 5L-Balken. Lass das mittlere Loch frei.\nStecke einen fünften schwarzen Stift von der anderen Seite in das mittlere Loch."
+      ],
+      "parts": {
+        "2780-0": 5,
+        "32316-0": 1
+      },
+      "id": "leg-b-pins",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press an L beam onto two pins and the short arm of a double bent beam onto the other two.\nPush a 3L axle through the cross hole from outside until it is level.",
+        "Trykk en L-bjelke inn på to av pinnene og den korte armen på en dobbeltbøyd bjelke inn på de to andre.\nSkyv en 3L-aksel gjennom krysshullet utenfra til den er i flukt.",
+        "Наденьте на два штифта Г-образную балку, а на два других — короткое плечо дважды изогнутой балки.\nВставьте снаружи в крестовое отверстие ось 3L заподлицо.",
+        "Drücke einen L-Balken auf zwei Stifte und den kurzen Arm eines doppelt gebogenen Balkens auf die anderen beiden.\nSchiebe von außen eine 3L-Achse bündig in das Kreuzloch."
+      ],
+      "parts": {
+        "32140-0": 1,
+        "32009-0": 1,
+        "4519-71": 1
+      },
+      "id": "leg-b-bend",
+      "page": 33,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-bend.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a blue pin into each round hole of a red 3L cross block, one from each side, round end first.\nPress a red 2L cross block onto the pin in the middle.",
+        "Skyv en blå pinne inn i hvert av de runde hullene på en rød 3L-kryssblokk, én fra hver side, med den runde enden først.\nTrykk en rød 2L-kryssblokk inn på pinnen i midten.",
+        "Вставьте в круглые отверстия красного крестового блока 3L по синему штифту, по одному с каждой стороны, круглым концом внутрь.\nНаденьте красный крестовой блок 2L на средний штифт.",
+        "Stecke in jedes runde Loch eines roten 3L-Kreuzblocks einen blauen Stift, je einen von jeder Seite, rundes Ende voran.\nDrücke einen roten 2L-Kreuzblock auf den mittleren Stift."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "6536-4": 1,
+        "42003-4": 1
+      },
+      "id": "leg-b-ankle",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-ankle.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two blue pins into a red 2 × 2 cross block, round end first.\nPush a red tooth onto one of them as shown.",
+        "Skyv to blå pinner inn i en rød 2 × 2 kryssblokk med den runde enden først.\nSkyv en rød tann inn på den ene, som vist.",
+        "Вставьте два синих штифта круглым концом в красный крестовой блок 2 × 2.\nНаденьте на один из них красный зубец, как на рисунке.",
+        "Stecke zwei blaue Stifte mit dem runden Ende voran in einen roten 2 × 2 Kreuzblock.\nSchiebe wie gezeigt einen roten Zahn auf einen davon."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "41669-4": 1,
+        "32291-4": 1
+      },
+      "id": "leg-b-toe",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-toe.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the free blue pin up into the cross hole of the 3L block.",
+        "Skyv den frie blå pinnen opp i krysshullet på 3L-blokken.",
+        "Вставьте свободный синий штифт снизу в крестовое отверстие блока 3L.",
+        "Schiebe den freien blauen Stift von unten in das Kreuzloch des 3L-Blocks."
+      ],
+      "parts": {},
+      "id": "leg-b-shoe",
+      "page": 32,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a red 2L axle through both small red blocks from the heel until it is level.",
+        "Skyv en rød 2L-aksel gjennom begge de små røde blokkene fra hælen til den er i flukt.",
+        "Вставьте со стороны пятки красную ось 2L через оба малых красных блока заподлицо.",
+        "Schiebe von der Ferse eine rote 2L-Achse bündig durch die beiden kleinen roten Blöcke."
+      ],
+      "parts": {
+        "32062-4": 1
+      },
+      "id": "leg-b-shoe-axle",
+      "page": 32,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the last blue pin into the end of the long arm. The tooth points the same way as the L beam.",
+        "Skyv den siste blå pinnen inn i enden av den lange armen. Tannen peker samme vei som L-bjelken.",
+        "Вставьте последний синий штифт в конец длинного плеча. Зубец смотрит в ту же сторону, что и Г-образная балка.",
+        "Stecke den letzten blauen Stift in das Ende des langen Arms. Der Zahn zeigt in dieselbe Richtung wie der L-Balken."
+      ],
+      "parts": {},
+      "id": "leg-b-foot",
+      "page": 33,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-foot.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the 3L axle into the lowest hole of the back and the black pin into the broom handle.\nThe red tooth points to the front.",
+        "Skyv 3L-akselen inn i det nederste hullet i ryggen og den svarte pinnen inn i kosteskaftet.\nDen røde tannen peker fremover.",
+        "Вставьте ось 3L в нижнее отверстие спины, а чёрный штифт — в черенок метлы.\nКрасный зубец смотрит вперёд.",
+        "Schiebe die 3L-Achse in das unterste Loch des Rückens und den schwarzen Stift in den Besenstiel.\nDer rote Zahn zeigt nach vorn."
+      ],
+      "parts": {},
+      "id": "leg-b-mount",
+      "page": 34,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a black ball pin into the hole at the bend of each leg.\nThe balls point outwards.",
+        "Skyv en svart kulepinne inn i hullet ved bøyen på hvert bein.\nKulene peker utover.",
+        "Вставьте чёрный шаровой штифт в отверстие у изгиба каждой ноги.\nШарики смотрят наружу.",
+        "Schiebe einen schwarzen Kugelstift in das Loch am Knick jedes Beins.\nDie Kugeln zeigen nach außen."
+      ],
+      "parts": {
+        "6628-0": 2
+      },
+      "id": "link-pins-top",
+      "page": 35,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-link-pins-top.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the motor cable aside.\nPress the ends of a 9L steering link onto the two balls until they click.",
+        "Hold motorkabelen unna.\nTrykk endene på et 9L-styreledd inn på de to kulene til de klikker.",
+        "Отведите кабель мотора.\nНаденьте концы рулевой тяги 9L на два шарика до щелчка.",
+        "Halte das Motorkabel beiseite.\nDrücke die Enden einer 9L-Lenkstange auf die beiden Kugeln, bis sie einrasten."
+      ],
+      "parts": {
+        "32293-0": 1
+      },
+      "id": "link-a",
+      "page": 36,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-link-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the second steering link on the other side in the same way.",
+        "Fest det andre styreleddet på den andre siden på samme måte.",
+        "Так же наденьте вторую рулевую тягу с другой стороны.",
+        "Befestige die zweite Lenkstange auf der anderen Seite genauso."
+      ],
+      "parts": {
+        "32293-0": 1
+      },
+      "id": "link-b",
+      "page": 39,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-link-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a black pin in the side of the handle on each side, in front of the legs.\nPress a small white panel onto each pin. The tips point up.",
+        "Sett en svart pinne i skaftet på hver side, foran beina.\nTrykk et lite hvitt panel inn på hver pinne. Spissene peker opp.",
+        "С каждой стороны вставьте в черенок чёрный штифт перед ногами.\nНаденьте на каждый штифт малую белую панель. Острые концы смотрят вверх.",
+        "Stecke auf jeder Seite vor den Beinen einen schwarzen Stift in den Stiel.\nDrücke auf jeden Stift ein kleines weißes Paneel. Die Spitzen zeigen nach oben."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "64391-15": 1,
+        "64683-15": 1
+      },
+      "id": "thighs",
+      "page": 42,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-thighs.png"
+      ]
+    },
+    {
+      "text": [
+        "Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.\nPress a curved white panel onto one pin and a 2L beam onto the other.",
+        "Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.\nTrykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.",
+        "Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.\nНаденьте на один штифт изогнутую белую панель, на другой — балку 2L.",
+        "Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.\nDrücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "61070-15": 1,
+        "60483-0": 1,
+        "32316-0": 1
+      },
+      "id": "chest-a",
+      "page": 45,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.\nPut a red 2L axle in the cross hole and a black pin in the hole next to it.",
+        "Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.\nSett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.",
+        "Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.\nВставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.",
+        "Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.\nStecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben."
+      ],
+      "parts": {
+        "32062-4": 1,
+        "2780-0": 1
+      },
+      "id": "chest-a-mount",
+      "page": 46,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.\nPress a curved white panel onto one pin and a 2L beam onto the other.",
+        "Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.\nTrykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.",
+        "Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.\nНаденьте на один штифт изогнутую белую панель, на другой — балку 2L.",
+        "Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.\nDrücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "61071-15": 1,
+        "60483-0": 1,
+        "32316-0": 1
+      },
+      "id": "chest-b",
+      "page": 45,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.\nPut a red 2L axle in the cross hole and a black pin in the hole next to it.",
+        "Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.\nSett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.",
+        "Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.\nВставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.",
+        "Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.\nStecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben."
+      ],
+      "parts": {
+        "32062-4": 1,
+        "2780-0": 1
+      },
+      "id": "chest-b-mount",
+      "page": 47,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Put two black pins in the last two holes of the short arm of a 3 × 7 bent beam.\nPress a 5L beam onto them. It makes the arm longer.",
+        "Sett to svarte pinner i de to siste hullene på den korte armen på en 3 × 7 bøyd bjelke.\nTrykk en 5L-bjelke inn på dem. Den gjør armen lengre.",
+        "Вставьте два чёрных штифта в два последних отверстия короткого плеча изогнутой балки 3 × 7.\nНаденьте на них балку 5L. Она удлиняет руку.",
+        "Stecke zwei schwarze Stifte in die letzten beiden Löcher am kurzen Arm eines 3 × 7 Winkelbalkens.\nDrücke einen 5L-Balken darauf. Er verlängert den Arm."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "32316-0": 1,
+        "32271-0": 1
+      },
+      "id": "arm-a",
+      "page": 49,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide a grey fork over the end of the 5L beam. This is the hand.",
+        "Skyv en grå gaffel inn over enden av 5L-bjelken. Dette er hånden.",
+        "Наденьте серую вилку на конец балки 5L. Это кисть.",
+        "Schiebe eine graue Gabel über das Ende des 5L-Balkens. Das ist die Hand."
+      ],
+      "parts": {
+        "92907-71": 1
+      },
+      "id": "arm-a-hand",
+      "page": 50,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-hand.png"
+      ]
+    },
+    {
+      "text": [
+        "Lock the hand with a red 2L axle through the fork and the beam.",
+        "Lås hånden med en rød 2L-aksel gjennom gaffelen og bjelken.",
+        "Закрепите кисть красной осью 2L через вилку и балку.",
+        "Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken."
+      ],
+      "parts": {
+        "32062-4": 1
+      },
+      "id": "arm-a-lock",
+      "page": 50,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.",
+        "Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.",
+        "Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.",
+        "Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn."
+      ],
+      "parts": {},
+      "id": "arm-a-mount",
+      "page": 51,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Put two black pins in the last two holes of the short arm of a 3 × 7 bent beam.\nPress a 5L beam onto them. It makes the arm longer.",
+        "Sett to svarte pinner i de to siste hullene på den korte armen på en 3 × 7 bøyd bjelke.\nTrykk en 5L-bjelke inn på dem. Den gjør armen lengre.",
+        "Вставьте два чёрных штифта в два последних отверстия короткого плеча изогнутой балки 3 × 7.\nНаденьте на них балку 5L. Она удлиняет руку.",
+        "Stecke zwei schwarze Stifte in die letzten beiden Löcher am kurzen Arm eines 3 × 7 Winkelbalkens.\nDrücke einen 5L-Balken darauf. Er verlängert den Arm."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "32316-0": 1,
+        "32271-0": 1
+      },
+      "id": "arm-b",
+      "page": 49,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide a grey fork over the end of the 5L beam. This is the hand.",
+        "Skyv en grå gaffel inn over enden av 5L-bjelken. Dette er hånden.",
+        "Наденьте серую вилку на конец балки 5L. Это кисть.",
+        "Schiebe eine graue Gabel über das Ende des 5L-Balkens. Das ist die Hand."
+      ],
+      "parts": {
+        "92907-71": 1
+      },
+      "id": "arm-b-hand",
+      "page": 50,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-hand.png"
+      ]
+    },
+    {
+      "text": [
+        "Lock the hand with a red 2L axle through the fork and the beam.",
+        "Lås hånden med en rød 2L-aksel gjennom gaffelen og bjelken.",
+        "Закрепите кисть красной осью 2L через вилку и балку.",
+        "Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken."
+      ],
+      "parts": {
+        "32062-4": 1
+      },
+      "id": "arm-b-lock",
+      "page": 50,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.",
+        "Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.",
+        "Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.",
+        "Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn."
+      ],
+      "parts": {},
+      "id": "arm-b-mount",
+      "page": 52,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a 9L axle through both hands and the broom handle. It sticks out equally on both sides.",
+        "Skyv en 9L-aksel gjennom begge hendene og kosteskaftet. Den stikker like langt ut på begge sider.",
+        "Вставьте ось 9L через обе кисти и черенок метлы. Она выступает одинаково с обеих сторон.",
+        "Schiebe eine 9L-Achse durch beide Hände und den Besenstiel. Sie steht auf beiden Seiten gleich weit vor."
+      ],
+      "parts": {
+        "60485-71": 1
+      },
+      "id": "wrist-axle",
+      "page": 52,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-wrist-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a black pin in the side of the handle on each side, behind the back.\nPress a long white panel onto each pin. The tips point up and to the front.",
+        "Sett en svart pinne i skaftet på hver side, bak ryggen.\nTrykk et langt hvitt panel inn på hver pinne. Spissene peker opp og fremover.",
+        "С каждой стороны вставьте в черенок чёрный штифт позади спины.\nНаденьте на каждый штифт длинную белую панель. Острые концы смотрят вверх и вперёд.",
+        "Stecke auf jeder Seite hinter dem Rücken einen schwarzen Stift in den Stiel.\nDrücke auf jeden Stift ein langes weißes Paneel. Die Spitzen zeigen nach oben und vorn."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "64681-15": 1,
+        "64393-15": 1
+      },
+      "id": "handle-panels",
+      "page": 55,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-panels.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two long blue pins through the round holes of a red 3L cross block. They stick out equally on both sides.",
+        "Skyv to lange blå pinner gjennom de runde hullene i en rød 3L-kryssblokk. De stikker like langt ut på begge sider.",
+        "Вставьте два длинных синих штифта в круглые отверстия красного крестового блока 3L. Они выступают одинаково с обеих сторон.",
+        "Schiebe zwei lange blaue Stifte durch die runden Löcher eines roten 3L-Kreuzblocks. Sie stehen auf beiden Seiten gleich weit vor."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "42003-4": 1
+      },
+      "id": "cloak-start",
+      "page": 58,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-start.png"
+      ]
+    },
+    {
+      "text": [
+        "Press holes 4 and 5 of a red 11L beam onto both pins.\nPush a long blue pin into hole 1 from the side of the block, level on the outside.",
+        "Trykk hull 4 og 5 på en rød 11L-bjelke inn på begge pinnene.\nSkyv en lang blå pinne inn i hull 1 fra samme side som blokken, i flukt med utsiden.",
+        "Наденьте красную балку 11L отверстиями 4 и 5 на оба штифта.\nСо стороны блока вставьте длинный синий штифт в отверстие 1 заподлицо с наружной стороной.",
+        "Drücke die Löcher 4 und 5 eines roten 11L-Balkens auf beide Stifte.\nStecke von der Seite des Blocks einen langen blauen Stift in Loch 1, außen bündig."
+      ],
+      "parts": {
+        "32525-4": 1,
+        "6558-1": 1
+      },
+      "id": "cloak-red",
+      "page": 58,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-red.png"
+      ]
+    },
+    {
+      "text": [
+        "Push long blue pins through holes 9 and 11 of a second red 11L beam. They stick out equally on both sides.",
+        "Skyv lange blå pinner gjennom hull 9 og 11 på en ny rød 11L-bjelke. De stikker like langt ut på begge sider.",
+        "Вставьте длинные синие штифты в отверстия 9 и 11 второй красной балки 11L. Они выступают одинаково с обеих сторон.",
+        "Schiebe lange blaue Stifte durch die Löcher 9 und 11 eines zweiten roten 11L-Balkens. Sie stehen auf beiden Seiten gleich weit vor."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "32525-4": 1
+      },
+      "id": "cloak-centre",
+      "page": 57,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-centre.png"
+      ]
+    },
+    {
+      "text": [
+        "Press holes 6 and 8 of a black 9L beam onto the pins on each side.",
+        "Trykk hull 6 og 8 på en svart 9L-bjelke inn på pinnene på hver side.",
+        "С каждой стороны наденьте на штифты чёрную балку 9L отверстиями 6 и 8.",
+        "Drücke auf jeder Seite die Löcher 6 und 8 eines schwarzen 9L-Balkens auf die Stifte."
+      ],
+      "parts": {
+        "40490-0": 2
+      },
+      "id": "cloak-inner",
+      "page": 58,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-inner.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay another 9L beam against this side, holes 5 and 7 over holes 7 and 9 of the first.\nPush long blue pins through both. They stick out on the outside.",
+        "Legg en ny 9L-bjelke inntil denne siden, med hull 5 og 7 over hull 7 og 9 på den første.\nSkyv lange blå pinner gjennom begge. De stikker ut på utsiden.",
+        "Приложите с этой стороны ещё одну балку 9L: отверстия 5 и 7 напротив отверстий 7 и 9 первой.\nВставьте через обе длинные синие штифты. Они выступают наружу.",
+        "Lege einen weiteren 9L-Balken an diese Seite, Löcher 5 und 7 über Löcher 7 und 9 des ersten.\nSchiebe lange blaue Stifte durch beide. Sie stehen außen vor."
+      ],
+      "parts": {
+        "40490-0": 1,
+        "6558-1": 2
+      },
+      "id": "cloak-outer-a",
+      "page": 58,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Do the same with the last 9L beam on the other side.",
+        "Gjør det samme med den siste 9L-bjelken på den andre siden.",
+        "Сделайте то же с последней балкой 9L с другой стороны.",
+        "Mach dasselbe mit dem letzten 9L-Balken auf der anderen Seite."
+      ],
+      "parts": {
+        "40490-0": 1,
+        "6558-1": 2
+      },
+      "id": "cloak-outer-b",
+      "page": 58,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a long white panel onto the two pins on each side.\nThe tips point towards the free end of the red beam.",
+        "Trykk et langt hvitt panel inn på de to pinnene på hver side.\nSpissene peker mot den frie enden av den røde bjelken.",
+        "С каждой стороны наденьте на два штифта длинную белую панель.\nОстрые концы смотрят к свободному концу красной балки.",
+        "Drücke auf jeder Seite ein langes weißes Paneel auf die zwei Stifte.\nDie Spitzen zeigen zum freien Ende des roten Balkens."
+      ],
+      "parts": {
+        "64393-15": 1,
+        "64681-15": 1
+      },
+      "id": "cloak-tops",
+      "page": 59,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-tops.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay the two red beams side by side so that three holes overlap.\nPush a long blue pin through hole 11 of the first beam into the second. Put a black pin in hole 10.\nPress a long white panel onto both.",
+        "Legg de to røde bjelkene side om side slik at tre hull overlapper.\nSkyv en lang blå pinne gjennom hull 11 på den første bjelken og inn i den andre. Sett en svart pinne i hull 10.\nTrykk et langt hvitt panel inn på begge.",
+        "Приложите две красные балки бок о бок, чтобы совпали три отверстия.\nВставьте длинный синий штифт через отверстие 11 первой балки во вторую. Чёрный штифт вставьте в отверстие 10.\nНаденьте на оба длинную белую панель.",
+        "Lege die beiden roten Balken so nebeneinander, dass sich drei Löcher überdecken.\nSchiebe einen langen blauen Stift durch Loch 11 des ersten Balkens in den zweiten. Stecke einen schwarzen Stift in Loch 10.\nDrücke ein langes weißes Paneel auf beide."
+      ],
+      "parts": {
+        "6558-1": 1,
+        "2780-0": 1,
+        "64393-15": 1
+      },
+      "id": "cloak-join",
+      "page": 59,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a long blue pin through hole 10 of the last red beam, so that it sticks out on both sides.\nPush a black pin into hole 11.\nPress the last long white panel onto both.",
+        "Skyv en lang blå pinne gjennom hull 10 på den siste røde bjelken, slik at den stikker ut på begge sider.\nSkyv en svart pinne inn i hull 11.\nTrykk det siste lange hvite panelet inn på begge.",
+        "Вставьте длинный синий штифт в отверстие 10 последней красной балки, чтобы он выступал с обеих сторон.\nВставьте чёрный штифт в отверстие 11.\nНаденьте на оба последнюю длинную белую панель.",
+        "Schiebe einen langen blauen Stift durch Loch 10 des letzten roten Balkens, sodass er auf beiden Seiten vorsteht.\nSchiebe einen schwarzen Stift in Loch 11.\nDrücke das letzte lange weiße Paneel auf beide."
+      ],
+      "parts": {
+        "6558-1": 1,
+        "2780-0": 1,
+        "64681-15": 1,
+        "32525-4": 1
+      },
+      "id": "cloak-lid",
+      "page": 59,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-lid.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the front blue pin of the cloak through the back, just below its bent top.\nThe white panels hang over the broom.",
+        "Skyv den fremste blå pinnen på kappen gjennom ryggen, rett under den bøyde toppen.\nDe hvite panelene henger over kosten.",
+        "Вставьте передний синий штифт плаща в спину сразу под её изогнутым верхом.\nБелые панели свисают над метлой.",
+        "Stecke den vorderen blauen Stift des Umhangs durch den Rücken, direkt unter dessen gebogenem Ende.\nDie weißen Paneele hängen über dem Besen."
+      ],
+      "parts": {},
+      "id": "cloak-mount",
+      "page": 60,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the last red beam onto the three free blue pins.\nIts own blue pin goes into the middle red beam.",
+        "Trykk den siste røde bjelken inn på de tre frie blå pinnene.\nDens egen blå pinne går inn i den midterste røde bjelken.",
+        "Наденьте последнюю красную балку на три свободных синих штифта.\nЕё собственный синий штифт входит в среднюю красную балку.",
+        "Drücke den letzten roten Balken auf die drei freien blauen Stifte.\nSein eigener blauer Stift steckt im mittleren roten Balken."
+      ],
+      "parts": {},
+      "id": "cloak-close",
+      "page": 61,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Push three long blue pins through a grey cross block. They stick out equally on both sides.\nPush a 3L axle through its cross hole until it is centred.",
+        "Skyv tre lange blå pinner gjennom en grå kryssblokk. De stikker like langt ut på begge sider.\nSkyv en 3L-aksel gjennom krysshullet til den står midt i.",
+        "Вставьте три длинных синих штифта в серый крестовой блок. Они выступают одинаково с обеих сторон.\nВставьте в крестовое отверстие ось 3L так, чтобы она стояла посередине.",
+        "Schiebe drei lange blaue Stifte durch einen grauen Kreuzblock. Sie stehen auf beiden Seiten gleich weit vor.\nSchiebe eine 3L-Achse mittig durch das Kreuzloch."
+      ],
+      "parts": {
+        "6558-1": 3,
+        "4519-71": 1,
+        "63869-71": 1
+      },
+      "id": "head-block",
+      "page": 63,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-block.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a red 3L cross block onto the two lower pins on each side.\nThe end with the cross hole is at the bottom.",
+        "Trykk en rød 3L-kryssblokk inn på de to nederste pinnene på hver side.\nEnden med krysshullet er nederst.",
+        "С каждой стороны наденьте на два нижних штифта красный крестовой блок 3L.\nКонец с крестовым отверстием находится внизу.",
+        "Drücke auf jeder Seite einen roten 3L-Kreuzblock auf die zwei unteren Stifte.\nDas Ende mit dem Kreuzloch ist unten."
+      ],
+      "parts": {
+        "42003-4": 2
+      },
+      "id": "head-cheeks",
+      "page": 64,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-cheeks.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a third red 3L cross block onto the upper pin on one side, pointing backwards.\nPush a long blue pin through its free round hole until it is level outside.",
+        "Trykk en tredje rød 3L-kryssblokk inn på den øverste pinnen på den ene siden, vendt bakover.\nSkyv en lang blå pinne gjennom det frie runde hullet til den er i flukt med utsiden.",
+        "Наденьте третий красный крестовой блок 3L на верхний штифт с одной стороны, концом назад.\nВставьте длинный синий штифт в его свободное круглое отверстие заподлицо снаружи.",
+        "Drücke einen dritten roten 3L-Kreuzblock auf einer Seite auf den oberen Stift, nach hinten gerichtet.\nSchiebe einen langen blauen Stift durch sein freies rundes Loch, bis er außen bündig ist."
+      ],
+      "parts": {
+        "42003-4": 1,
+        "6558-1": 1
+      },
+      "id": "head-temple",
+      "page": 64,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-temple.png"
+      ]
+    },
+    {
+      "text": [
+        "Push this pin through the third hole from the top of the back. The grey axle points up at the front.",
+        "Skyv denne pinnen gjennom det tredje hullet ovenfra i ryggen. Den grå akselen står loddrett foran.",
+        "Вставьте этот штифт в третье сверху отверстие спины. Серая ось стоит вертикально спереди.",
+        "Stecke diesen Stift durch das dritte Loch von oben im Rücken. Die graue Achse steht vorn senkrecht."
+      ],
+      "parts": {},
+      "id": "head-mount",
+      "page": 65,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the fourth red 3L cross block onto the two free pins on the other side.",
+        "Trykk den fjerde røde 3L-kryssblokken inn på de to frie pinnene på den andre siden.",
+        "Наденьте четвёртый красный крестовой блок 3L на два свободных штифта с другой стороны.",
+        "Drücke den vierten roten 3L-Kreuzblock auf die zwei freien Stifte der anderen Seite."
+      ],
+      "parts": {
+        "42003-4": 1
+      },
+      "id": "head-lock",
+      "page": 65,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a red 2L axle into the lower cross hole of each cheek.\nPush a red tooth onto each axle, tip up.",
+        "Skyv en rød 2L-aksel inn i det nederste krysshullet på hvert kinn.\nSkyv en rød tann inn på hver aksel med spissen opp.",
+        "Вставьте красную ось 2L в нижнее крестовое отверстие каждой щеки.\nНаденьте на каждую ось красный зубец остриём вверх.",
+        "Schiebe eine rote 2L-Achse in das untere Kreuzloch jeder Wange.\nSchiebe auf jede Achse einen roten Zahn mit der Spitze nach oben."
+      ],
+      "parts": {
+        "32062-4": 2,
+        "41669-4": 2
+      },
+      "id": "head-teeth",
+      "page": 68,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-teeth.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a red tooth onto the top of the grey axle, tip to the front. This is the nose.\nPush a red angle connector onto the bottom end as the chin.",
+        "Skyv en rød tann inn på toppen av den grå akselen med spissen fremover. Dette er nesen.\nSkyv en rød vinkelkobling inn på den nederste enden som hake.",
+        "Наденьте на верх серой оси красный зубец остриём вперёд. Это нос.\nНаденьте на нижний конец красный угловой соединитель как подбородок.",
+        "Schiebe oben auf die graue Achse einen roten Zahn mit der Spitze nach vorn. Das ist die Nase.\nSchiebe unten einen roten Winkelverbinder als Kinn auf."
+      ],
+      "parts": {
+        "41669-4": 1,
+        "32192-4": 1
+      },
+      "id": "head-nose",
+      "page": 70,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-nose.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold a grey connector over the rear cross hole on each side, its long end to the front.\nPush a 3L axle down through each connector into the red block.",
+        "Hold en grå kobling over det bakre krysshullet på hver side, med den lange enden fremover.\nSkyv en 3L-aksel ned gjennom hver kobling og inn i den røde blokken.",
+        "С каждой стороны держите серый соединитель над задним крестовым отверстием, длинным концом вперёд.\nВставьте ось 3L сверху через каждый соединитель в красный блок.",
+        "Halte auf jeder Seite einen grauen Verbinder über das hintere Kreuzloch, das lange Ende nach vorn.\nSchiebe durch jeden Verbinder eine 3L-Achse nach unten in den roten Block."
+      ],
+      "parts": {
+        "32039-71": 2,
+        "4519-71": 2
+      },
+      "id": "head-sockets",
+      "page": 73,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-head-sockets.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two 3L axles through the outer cross holes of a red 3L block.\nPush a yellow half bush onto each front end. These are the eyes.",
+        "Skyv to 3L-aksler gjennom de ytre krysshullene i en rød 3L-blokk.\nSkyv en gul halvbøssing inn på hver ende foran. Dette er øynene.",
+        "Вставьте две оси 3L в крайние крестовые отверстия красного блока 3L.\nНаденьте на передние концы по жёлтой полувтулке. Это глаза.",
+        "Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.\nStecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen."
+      ],
+      "parts": {
+        "4519-71": 2,
+        "32123b-14": 2,
+        "32184-4": 1
+      },
+      "id": "eyes",
+      "page": 75,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes.png"
+      ]
+    },
+    {
+      "text": [
+        "Push both axles into the grey connectors. The eyes look to the front.",
+        "Skyv begge akslene inn i de grå koblingene. Øynene ser fremover.",
+        "Вставьте обе оси в серые соединители. Глаза смотрят вперёд.",
+        "Schiebe beide Achsen in die grauen Verbinder. Die Augen schauen nach vorn."
+      ],
+      "parts": {},
+      "id": "eyes-join",
+      "page": 76,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a black pin in the middle hole from above.\nPress a red 2L cross block onto it, pointing backwards.",
+        "Sett en svart pinne i det midterste hullet ovenfra.\nTrykk en rød 2L-kryssblokk inn på den, vendt bakover.",
+        "Вставьте чёрный штифт сверху в среднее отверстие.\nНаденьте на него красный крестовой блок 2L концом назад.",
+        "Stecke von oben einen schwarzen Stift in das mittlere Loch.\nDrücke einen roten 2L-Kreuzblock darauf, nach hinten gerichtet."
+      ],
+      "parts": {
+        "2780-0": 1,
+        "6536-4": 1
+      },
+      "id": "brow",
+      "page": 78,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brow.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the rear cross hole of a red 3L block onto each grey axle.\nPush a blue pin into the front cross hole of each, cross end down.",
+        "Trykk det bakre krysshullet på en rød 3L-blokk ned på hver grå aksel.\nSkyv en blå pinne ned i det fremre krysshullet på hver, med kryssenden ned.",
+        "Наденьте на каждую серую ось красный блок 3L задним крестовым отверстием.\nВставьте в переднее крестовое отверстие каждого блока синий штифт крестовым концом вниз.",
+        "Drücke auf jede graue Achse das hintere Kreuzloch eines roten 3L-Blocks.\nStecke in das vordere Kreuzloch jedes Blocks einen blauen Stift mit dem Kreuzende nach unten."
+      ],
+      "parts": {
+        "32184-4": 2,
+        "43093-1": 2
+      },
+      "id": "ears",
+      "page": 81,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-ears.png"
+      ]
+    },
+    {
+      "text": [
+        "Put two black pins in the outer holes of the row inside a small white panel.\nPress its mirror image onto them, back to back.",
+        "Sett to svarte pinner i de ytre hullene i raden inni et lite hvitt panel.\nTrykk det speilvendte panelet inn på dem, rygg mot rygg.",
+        "Вставьте два чёрных штифта в крайние отверстия ряда внутри малой белой панели.\nНаденьте на них зеркальную панель, спинками друг к другу.",
+        "Stecke zwei schwarze Stifte in die äußeren Löcher der Reihe innen in einem kleinen weißen Paneel.\nDrücke das spiegelbildliche Paneel Rücken an Rücken darauf."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "64683-15": 1,
+        "64391-15": 1
+      },
+      "id": "crown-half-a",
+      "page": 83,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a long blue pin through the end hole of each of two 7L beams.\nPush the pins into the round corner holes inside the white half. The beams lean together at the top.",
+        "Skyv en lang blå pinne gjennom endehullet på hver av to 7L-bjelker.\nSkyv pinnene inn i de runde hjørnehullene inni den hvite halvdelen. Bjelkene lener seg sammen på toppen.",
+        "Вставьте по длинному синему штифту в крайние отверстия двух балок 7L.\nВставьте штифты в круглые угловые отверстия внутри белой половины. Балки сходятся вверху.",
+        "Schiebe durch das Endloch von zwei 7L-Balken je einen langen blauen Stift.\nStecke die Stifte in die runden Ecklöcher innen in der weißen Hälfte. Die Balken lehnen oben aneinander."
+      ],
+      "parts": {
+        "32524-0": 2,
+        "6558-1": 2
+      },
+      "id": "crown-ribs",
+      "page": 84,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-ribs.png"
+      ]
+    },
+    {
+      "text": [
+        "Build the second half in the same way with the last two small white panels.",
+        "Bygg den andre halvdelen på samme måte med de to siste små hvite panelene.",
+        "Соберите вторую половину так же из двух последних малых белых панелей.",
+        "Baue die zweite Hälfte genauso mit den letzten beiden kleinen weißen Paneelen."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "64391-15": 1,
+        "64683-15": 1
+      },
+      "id": "crown-half-b",
+      "page": 83,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the second half onto both blue pins until the white edges meet.",
+        "Trykk den andre halvdelen inn på begge de blå pinnene til de hvite kantene møtes.",
+        "Наденьте вторую половину на оба синих штифта, пока белые края не сойдутся.",
+        "Drücke die zweite Hälfte auf beide blauen Stifte, bis sich die weißen Kanten berühren."
+      ],
+      "parts": {},
+      "id": "crown-close",
+      "page": 85,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Look at the hat from below. Put two black pins in the holes at the seam on each closed side.\nPress the short arm of an L beam onto each pair. The long arm points outwards.",
+        "Se hatten nedenfra. Sett to svarte pinner i hullene ved skjøten på hver lukket side.\nTrykk den korte armen på en L-bjelke inn på hvert par. Den lange armen peker utover.",
+        "Посмотрите на шляпу снизу. С каждой закрытой стороны вставьте у стыка два чёрных штифта.\nНаденьте на каждую пару короткое плечо Г-образной балки. Длинное плечо смотрит наружу.",
+        "Schau von unten in den Hut. Stecke auf jeder geschlossenen Seite zwei schwarze Stifte in die Löcher an der Naht.\nDrücke auf jedes Paar den kurzen Arm eines L-Balkens. Der lange Arm zeigt nach außen."
+      ],
+      "parts": {
+        "2780-0": 4,
+        "32140-0": 2
+      },
+      "id": "crown-sides",
+      "page": 86,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-sides.png"
+      ]
+    },
+    {
+      "text": [
+        "Put two black pins in the holes at one open side.\nPress a T beam onto them, stem outwards.\nPut a black pin in the end hole of the stem from above.",
+        "Sett to svarte pinner i hullene på den ene åpne siden.\nTrykk en T-bjelke inn på dem med stammen utover.\nSett en svart pinne i endehullet på stammen ovenfra.",
+        "Вставьте два чёрных штифта в отверстия с одной открытой стороны.\nНаденьте на них Т-образную балку ножкой наружу.\nВставьте сверху чёрный штифт в крайнее отверстие ножки.",
+        "Stecke zwei schwarze Stifte in die Löcher an einer offenen Seite.\nDrücke einen T-Balken darauf, Steg nach außen.\nStecke von oben einen schwarzen Stift in das Endloch des Stegs."
+      ],
+      "parts": {
+        "2780-0": 3,
+        "60484-0": 1
+      },
+      "id": "crown-front",
+      "page": 86,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-front.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the second T beam on the opposite side in the same way.",
+        "Fest den andre T-bjelken på motsatt side på samme måte.",
+        "Так же закрепите вторую Т-образную балку с противоположной стороны.",
+        "Befestige den zweiten T-Balken genauso auf der gegenüberliegenden Seite."
+      ],
+      "parts": {
+        "2780-0": 3,
+        "60484-0": 1
+      },
+      "id": "crown-rear",
+      "page": 86,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-rear.png"
+      ]
+    },
+    {
+      "text": [
+        "Lower the hat onto the two blue pins on the head. One T beam points to the front.",
+        "Senk hatten ned på de to blå pinnene på hodet. Den ene T-bjelken peker fremover.",
+        "Опустите шляпу на два синих штифта на голове. Одна Т-образная балка смотрит вперёд.",
+        "Senke den Hut auf die beiden blauen Stifte am Kopf. Ein T-Balken zeigt nach vorn."
+      ],
+      "parts": {},
+      "id": "crown-mount",
+      "page": 88,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-mount.png"
+      ]
+    },
+    {
+      "text": [
+        "Put black pins in holes 1, 4 and 6 of a 7L beam.\nPress a 3L beam onto the pins in holes 4 and 6.",
+        "Sett svarte pinner i hull 1, 4 og 6 på en 7L-bjelke.\nTrykk en 3L-bjelke inn på pinnene i hull 4 og 6.",
+        "Вставьте чёрные штифты в отверстия 1, 4 и 6 балки 7L.\nНаденьте балку 3L на штифты в отверстиях 4 и 6.",
+        "Stecke schwarze Stifte in die Löcher 1, 4 und 6 eines 7L-Balkens.\nDrücke einen 3L-Balken auf die Stifte in den Löchern 4 und 6."
+      ],
+      "parts": {
+        "2780-0": 3,
+        "32523-0": 1,
+        "32524-0": 1
+      },
+      "id": "brim-a-long",
+      "page": 90,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-long.png"
+      ]
+    },
+    {
+      "text": [
+        "Put black pins in holes 1, 2 and 4 of a 5L beam.\nPress the round hole of a red 2L cross block onto the pin in hole 4. It lies over hole 3.",
+        "Sett svarte pinner i hull 1, 2 og 4 på en 5L-bjelke.\nTrykk det runde hullet på en rød 2L-kryssblokk inn på pinnen i hull 4. Den ligger over hull 3.",
+        "Вставьте чёрные штифты в отверстия 1, 2 и 4 балки 5L.\nНаденьте на штифт в отверстии 4 красный крестовой блок 2L круглым отверстием. Он лежит над отверстием 3.",
+        "Stecke schwarze Stifte in die Löcher 1, 2 und 4 eines 5L-Balkens.\nDrücke das runde Loch eines roten 2L-Kreuzblocks auf den Stift in Loch 4. Er liegt über Loch 3."
+      ],
+      "parts": {
+        "2780-0": 3,
+        "6536-4": 1,
+        "32316-0": 1
+      },
+      "id": "brim-a-short",
+      "page": 90,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-short.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay both beams at a right angle, pins up.\nPress a 3 × 5 L beam onto the three free pins.",
+        "Legg begge bjelkene i rett vinkel med pinnene opp.\nTrykk en 3 × 5 L-bjelke inn på de tre frie pinnene.",
+        "Положите обе балки под прямым углом штифтами вверх.\nНаденьте Г-образную балку 3 × 5 на три свободных штифта.",
+        "Lege beide Balken im rechten Winkel hin, Stifte nach oben.\nDrücke einen 3 × 5 L-Balken auf die drei freien Stifte."
+      ],
+      "parts": {
+        "32526-0": 1
+      },
+      "id": "brim-a-corner",
+      "page": 92,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-corner.png"
+      ]
+    },
+    {
+      "text": [
+        "Build the other half of the brim.\nPut black pins in holes 1, 4 and 6 of a 7L beam.\nPress a 3L beam onto the pins in holes 4 and 6.",
+        "Bygg den andre halvdelen av bremmen.\nSett svarte pinner i hull 1, 4 og 6 på en 7L-bjelke.\nTrykk en 3L-bjelke inn på pinnene i hull 4 og 6.",
+        "Соберите вторую половину полей.\nВставьте чёрные штифты в отверстия 1, 4 и 6 балки 7L.\nНаденьте балку 3L на штифты в отверстиях 4 и 6.",
+        "Baue die andere Hälfte der Krempe.\nStecke schwarze Stifte in die Löcher 1, 4 und 6 eines 7L-Balkens.\nDrücke einen 3L-Balken auf die Stifte in den Löchern 4 und 6."
+      ],
+      "parts": {
+        "2780-0": 3,
+        "32523-0": 1,
+        "32524-0": 1
+      },
+      "id": "brim-b-long",
+      "page": 90,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-long.png"
+      ]
+    },
+    {
+      "text": [
+        "Put black pins in holes 1, 2 and 4 of a 5L beam and a blue pin in hole 3, round end down.\nPress a 2L beam onto the pins in holes 3 and 4.",
+        "Sett svarte pinner i hull 1, 2 og 4 på en 5L-bjelke og en blå pinne i hull 3, med den runde enden ned.\nTrykk en 2L-bjelke inn på pinnene i hull 3 og 4.",
+        "Вставьте чёрные штифты в отверстия 1, 2 и 4 балки 5L, а синий — в отверстие 3 круглым концом вниз.\nНаденьте балку 2L на штифты в отверстиях 3 и 4.",
+        "Stecke schwarze Stifte in die Löcher 1, 2 und 4 eines 5L-Balkens und einen blauen in Loch 3, rundes Ende nach unten.\nDrücke einen 2L-Balken auf die Stifte in den Löchern 3 und 4."
+      ],
+      "parts": {
+        "2780-0": 3,
+        "43093-1": 1,
+        "60483-0": 1,
+        "32316-0": 1
+      },
+      "id": "brim-b-short",
+      "page": 91,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-short.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay both beams at a right angle, pins up.\nPress a 3 × 5 L beam onto the three free pins.",
+        "Legg begge bjelkene i rett vinkel med pinnene opp.\nTrykk en 3 × 5 L-bjelke inn på de tre frie pinnene.",
+        "Положите обе балки под прямым углом штифтами вверх.\nНаденьте Г-образную балку 3 × 5 на три свободных штифта.",
+        "Lege beide Balken im rechten Winkel hin, Stifte nach oben.\nDrücke einen 3 × 5 L-Balken auf die drei freien Stifte."
+      ],
+      "parts": {
+        "32526-0": 1
+      },
+      "id": "brim-b-corner",
+      "page": 92,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-corner.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay both halves opposite each other.\nPut a black pin in each of the four free ends.\nPress a 3L beam across each pair.",
+        "Legg de to halvdelene overfor hverandre.\nSett en svart pinne i hver av de fire frie endene.\nTrykk en 3L-bjelke på tvers over hvert par.",
+        "Положите половины друг напротив друга.\nВставьте по чёрному штифту в четыре свободных конца.\nНаденьте на каждую пару балку 3L.",
+        "Lege die beiden Hälften einander gegenüber.\nStecke in jedes der vier freien Enden einen schwarzen Stift.\nDrücke auf jedes Paar einen 3L-Balken."
+      ],
+      "parts": {
+        "2780-0": 4,
+        "32523-0": 2
+      },
+      "id": "brim-close",
+      "page": 93,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-close.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn the red block to the front.\nLower the brim over the hat onto the two black pins of the T beams.",
+        "Vend den røde blokken fremover.\nSenk bremmen ned over hatten og ned på de to svarte pinnene på T-bjelkene.",
+        "Поверните красный блок вперёд.\nОпустите поля поверх шляпы на два чёрных штифта Т-образных балок.",
+        "Drehe den roten Block nach vorn.\nSenke die Krempe über den Hut auf die beiden schwarzen Stifte der T-Balken."
+      ],
+      "parts": {},
+      "id": "brim-mount",
+      "page": 94,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-mount.png"
+      ]
+    }
+  ]
+}

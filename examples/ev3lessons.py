@@ -215,7 +215,7 @@ def wytch3(robot):
     if key == 9:
         robot.twirl()
     elif key == 5:
-        robot.drive(0.2, speed=15)
+        robot.ride()
 
 
 @brick_lesson(robot=build.Seesaw)

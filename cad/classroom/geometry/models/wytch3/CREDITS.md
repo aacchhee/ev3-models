@@ -1,11 +1,79 @@
-# Wytch3
+# Wytch3 · sources and rebuilding
 
-Author: Brick Studio after Ahmad Sahar and Philippe Hurbain
+Original design by Ahmad Sahar, Tomafuwi Productions. [Original building guide](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) © 2020 EV3Lessons.com. Chassis: TRACK3R by LEGO, [digital model](https://library.ldraw.org/omr/sets/1018) by Philippe Hurbain under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Redrawn by Brick Studio, with parts from LDraw.org under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Individual LDraw authors and terms](../../../../../ldraw/AUTHORS.md). The original and this adaptation retain [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-!LICENSE CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+Build from the [numbered drawings](BUILD.md). The [author's 97 pages](../../../../../studio/guides/lessons/ev3lessons/wytch3/) remain as a separate reference. The author starts from a finished TRACK3R chassis. Steps 1–52 build that chassis from loose pieces and follow pages 8–40 of [LEGO's TRACK3R booklet](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf). LEGO's pictures are not copied.
 
-https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf
+| Author's pages | Changes in the numbered adaptation |
+| --- | --- |
+| 2–3 | The author shows the finished chassis without LEGO's four white side panels and their pins. Steps 1–52 leave them out too. |
+| 4–10 | Same blades, bearing and motor mount. The six blades go into the pulley two at a time. |
+| 11–20 | Same broom handle, one beam at a time. |
+| 21–34 | Same back and legs. |
+| 35–39 | Same 9L steering links and the same hole in each leg. The lower ball pin sits two holes lower on the EV3, in the lowest hole of the front column. In the author's hole the two balls are 5.1 cm apart, while the link needs 6.4 cm, so it bends the broom upwards. In the lowest hole they are 6.37 cm apart. The lower pins go in at step 11, before the cables, and the links snap on at steps 95 and 96. |
+| 40–61 | Same thighs, chest, arms, handle panels and cloak. |
+| 62–81 | Same head. |
+| 82–94 | Same hat. |
+| 95–97 | The finished robot. The cables are routed anew, see below. |
 
-https://library.ldraw.org/omr/sets/1018
+The author's photos are small. Hole positions were read from the [author's slide show](https://www.youtube.com/watch?v=feP-9Xp7YA4), which shows the same pictures in more detail.
 
-Redrawn by Brick Studio. Parts from LDraw.org under CC BY 2.0 and 4.0. See the ldraw directory for individual authors and licences.
+## Wiring and motion
+
+The witch looks towards the infrared sensor. The broom blades and the medium motor are behind her. Seen from her seat, C drives the left track and B the right one. A turns the blades and input 4 is the infrared sensor. Use 25 cm cables on B, C and 4 and a 35 cm cable on A. LEGO's TRACK3R uses 25 cm on A with a shorter route.
+
+By calculation, positive power on B and C drives the chassis with the medium motor first, as on LEGO's TRACK3R. That is backwards for the witch. The [profile](../../../../../robots/wytch3/profile.json) and `robot_for("wytch3")` take care of it: `ride`, `twirl`, `move` and `beacon` count forwards as the way she looks. `drive` and `motor` keep the raw motor directions.
+
+```python
+from models import robot_for
+from robot import brick_lesson
+
+@brick_lesson(robot=robot_for("wytch3"))
+def patrol(witch):
+    witch.ride()
+    witch.sweep()
+    witch.twirl()
+```
+
+Colours in the cable drawings tell the routes apart and the badges name the EV3 ports. The cables of the set are black. They are drawn flat, 6.4 × 2.4 mm (16 × 6 LDU). This is the cable exit of the LDraw plug, not a measurement of a real cable. Each run in [flat_cable.py](../../../../flat_cable.py) shares the twist it needs evenly along its length. The close-ups at 34, 35, 46 and 52 show each plug before and after seating. To unplug, press the latch and pull the plug.
+
+| Cable | Length with plugs | Smallest gap to the model | Lowest point above the floor |
+| --- | ---: | ---: | ---: |
+| B, 25 cm | 24.6 cm | 2.8 mm | 9.6 mm |
+| C, 25 cm | 24.6 cm | 0.6 mm | 5.2 mm |
+| A, 35 cm | 34.2 cm | 0.6 mm | 8.4 mm |
+| 4, 25 cm | 24.9 cm | 0.8 mm | 10.4 mm |
+
+Real cables bend and sag differently. The checks sample the cable runs, the way in for each plug and the room to press each latch, and move every later part past the cables. Check the latches, the slack and the floor by hand, above all under the sensor.
+
+The blades turn 0.4 mm beside the short beams of their bearing and the red band clears its beam by 1.4 mm. Turn the pulley by hand before the first run. The two steering links hold the broom up. If one end jumps off its ball, press it on again until it clicks.
+
+## Parts
+
+[Inventory by design and colour](stock.csv). The model has 442 solid placements and four cables. All fit one 31313, except that it uses 12 yellow half bushes (32123) and the set has 11. A red bush (6590) fits in place of the half bush on one or both eyes. The model uses six of the nine red bushes. Substituting a different colour of the same mould is fine.
+
+The EV3 is drawn with the cover for six AA batteries, as in 31313. The rechargeable pack from 45544 is deeper and was not checked with this frame.
+
+## Recipe
+
+The verified LDraw library is release 2026-11. The [preserved archive](../../../../../ldraw/used-parts.zip) holds the part files and [belt4544143.dat](belt4544143.dat) the red band around the two pulleys. The saved PNGs are [here](../../../../../studio/guides/lessons/cad-tracked/) with filenames beginning `wytch3-`.
+
+The LDraw file contains the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps. Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures).
+
+```sh
+model=cad/classroom/geometry/models/wytch3
+python tools/prepare_drawings.py
+python ldraw/check.py "$model"
+python tools/hole-marks/check_shapes.py
+python cad/step_plan.py "$model" --step blades-first --output build/wytch3-blades.ldr
+python "$model/generate.py" --only blades-first,94-97 --output build/wytch3-preview
+python "$model/generate.py" --images
+python "$model/generate.py" --check --bundle build/wytch3
+python "$model/check_fit.py"
+python tools/routine-check/routine.py build/wytch3/model.ldr --library build/wytch3/library.zip --sets 31313
+python -m studio.guides.catalogue
+python tools/inventory.py --check
+python -m unittest tests.test_wytch3 tests.test_ev3lessons
+```
+
+Motion and clearance checks use nominal geometry. No physical build is recorded.

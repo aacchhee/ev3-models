@@ -264,4 +264,10 @@ triple-torque:
     - ["For step 86, use 6 AA batteries or the charged EV3 battery pack (95656) from Core 45544.", "Til trinn 86 trenger du 6 AA-batterier eller det oppladede EV3-batteriet (95656) fra grunnsett 45544.", "Для шага 86 возьмите 6 батареек AA или заряженный аккумулятор EV3 (95656) из базового набора 45544.", "Nimm für Schritt 86 sechs AA-Batterien oder den geladenen EV3-Akku (95656) aus dem Basis-Set 45544."]
   details:
     - ["Both extras are in Core 45544 and Home 31313. The four 7-hole beams in 45544 are enough.", "Begge delene finnes i 45544 og 31313. De fire bjelkene med 7 hull i 45544 er nok.", "Обе детали есть в наборах 45544 и 31313. Четырёх балок на 7 отверстий из 45544 достаточно.", "Beide Teile gibt es in 45544 und 31313. Die vier 7er-Balken aus 45544 reichen aus."]
-wytch3: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+wytch3:
+  base:
+    - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+    - ["6 AA batteries", "6 AA-batterier", "6 батареек AA", "6 AA-Batterien"]
+    - ["The infrared beacon with 2 AAA batteries, to steer the witch", "Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa", "ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой", "Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern"]
+  alternatives:
+    - ["The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye, or for both.", "Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye, eller til begge.", "В модели 12 жёлтых полувтулок (32123), а в наборе 11. Возьмите красную втулку для одного глаза или для обоих.", "Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge oder für beide eine rote Buchse."]
