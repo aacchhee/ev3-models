@@ -10,7 +10,9 @@ Stable numbers in the LDraw files identify individual pieces. Edit `steps` to sp
 
 Use `roll` in degrees to rotate a view in the image plane. Set `fullInset` to keep the whole loose unit and its sockets in the second view. The `close` direction centres the picture on the joint and adds an orientation view. Step 138 uses `opposite` to show both outer entries into the sleeves and a single section through the seated bar.
 
-For a view through a covering part, list its IDs in `without`, turn the picture with `up` and set the visible area with `window` in LDraw units.
+For a view through a covering part, list its IDs in `without`, turn the picture with `up` and set the visible area with `window` in LDraw units. Set `turned` to add the turn mark to a step that flips a loose unit.
+
+The motor leads stay on once they are connected. Later views of the whole base draw them pale, and the finished models in their own colour. Views with `without` leave them out, and the caption says so.
 
 For a cutaway, set `sectionView.eye` perpendicular to the shaft and `sectionView.up` towards the top of the inset. Step 69 looks up from the floor so that the sensor housing leaves the beam, sensor foot and lever visible around the axle.
 

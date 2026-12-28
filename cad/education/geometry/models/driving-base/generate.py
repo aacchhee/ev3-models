@@ -345,11 +345,24 @@ def render(groups, rows, output, selection, cover):
         offset = np.array(route.get("offset", (0, 0, 0)))
         draw.TUBE[name + ".dat"] = (np.concatenate([wire, *shells]) + offset,
                                      np.concatenate([np.full(len(wire), 16), housing, housing]))
+        if route.get("fitted"):
+            fitted.add(name)
         return name
     draw.tube = flat_lead
 
-    def cables(plan, routes, pulls=()):
+    fitted = set()
+    shaded, small = draw.raster, draw.straight
+
+    def raster(items, *args, **kw):
+        """Draw a lead that is already connected as pale as the other fitted parts."""
+        return shaded([(*item[:3], item[3] and item[0] not in fitted) for item in items], *args, **kw)
+    draw.raster = raster
+
+    def cables(plan, routes, pulls=(), before=()):
         routes_by_name = {**groups[0][1]["routes"], **plan.get("routes", {})}
+        for name in before:
+            route = routes_by_name[name]
+            yield {**route, "fitted": True}, route["colour"]
         for name in routes:
             route = routes_by_name[name]
             if route.get("loose") == "port" and "moved" not in route:
@@ -389,9 +402,22 @@ def render(groups, rows, output, selection, cover):
                 step = f.step
                 old = [parts[i] for i in f.before]
                 pulls = [([parts[i] for i in ids], offset) for ids, offset in f.pull]
-                opts = dict(boxparts=[parts[i][:2] for i in step["refs"]],
-                            cables=list(cables(plan, (["B","C"] if step["id"].endswith("-ready") and key != HERE.name and key != "cuboid" else []) + step.get("routes", []), f.pull)), tags=step.get("tags", []))
                 spec = plan.get("illustrations", {}).get(step["id"], {})
+                ready = step["id"].endswith("-ready")
+                # The two motor leads stay on once the base is finished. The finished
+                # models show them in colour, the other views of the whole base pale.
+                drive = [] if key in (HERE.name, "cuboid") else ["B", "C"]
+                if step["id"] == "right-cable":
+                    drive = ["B"]
+                shown = "only" not in step and "without" not in spec and not ready
+                leads_before = list(cables(plan, [], before=drive if shown else []))
+                opts = dict(boxparts=[parts[i][:2] for i in step["refs"]],
+                            cables=leads_before + list(cables(plan, (drive if ready else []) + step.get("routes", []), f.pull)),
+                            tags=step.get("tags", []))
+                # The small view of the whole robot shows the same leads.
+                draw.straight = lambda items, *args, leads_before=leads_before, **kw: small(
+                    items + [(draw.tube(f"small{n}{i}", route), colour, np.eye(4), False)
+                             for i, (route, colour) in enumerate(leads_before)], *args, **kw)
                 draw.SMALL = 100 if step["id"] in ("gyro-02", "gyro-left-seat", "gyro-right-seat") else 56
                 if "boxEye" in spec:
                     opts["box_eye"] = spec["boxEye"]
@@ -409,7 +435,7 @@ def render(groups, rows, output, selection, cover):
                     opts.update(up=spec["up"], focus=spec["window"])
                 if spec.get("manual") or spec.get("mouths") or spec.get("wide") or spec.get("opposite"):
                     page = connections_view(draw, dest, n, old, pulls, f, spec, opts)
-                elif step["id"].endswith("-ready"):
+                elif ready:
                     # A finished model is a reference. Show its real colours.
                     finished = [(*item, np.zeros(3)) for item in old]
                     page = draw.step(dest, n, [], finished, step["eye"], **opts)
@@ -467,11 +493,16 @@ def render(groups, rows, output, selection, cover):
                     for x, y, label in ((79, 318, "0°"), (108, 80, "45°")):
                         ink.text((x, y), label, fill=draw.DARK, font=draw.F(36), anchor="rm")
                     page = place(page, inset)
+                if spec.get("turned"):
+                    pen = ImageDraw.Draw(page)
+                    x = 36 + pen.textlength(str(n), font=draw.F(84)) + 70
+                    pen.ellipse((x-42, 25, x+42, 109), outline=(120, 200, 165), width=4)
+                    pen.text((x, 66), "\u21bb", font=draw.F(66), fill=draw.DARK, anchor="mm")
                 if spec.get("sample"):
                     finished = [(*parts[i], True) for i in frames[-1].assembled]
                     sample = draw.straight(finished, (.55, -1, .73), 470, 315)
                     page = place(page, sample)
-                if step["id"].endswith("-ready") and key != "cuboid":
+                if ready and key != "cuboid":
                     ink = ImageDraw.Draw(page)
                     for j, (_, colour) in enumerate(opts["cables"]):
                         label = ["B", "C", plan["routes"][step["routes"][0]]["port"]][j]

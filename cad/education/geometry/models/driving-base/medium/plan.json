@@ -895,10 +895,10 @@
       "eye": [0, -1, -0.029],
       "routes": ["feed"],
       "text": [
-        ["Look down from above. The EV3 and its battery are hidden here.", "Run the cable behind the white brace."],
-        ["Se ned ovenfra. EV3 og batteriet er skjult her.", "Legg kabelen bak det hvite staget."],
-        ["Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.", "Проложите кабель за белой распоркой."],
-        ["Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.", "Führe das Kabel hinter der weißen Strebe entlang."]
+        ["Look down from above. The EV3, its battery and the motor cables are hidden here.", "Run the cable behind the white brace."],
+        ["Se ned ovenfra. EV3, batteriet og motorkablene er skjult her.", "Legg kabelen bak det hvite staget."],
+        ["Посмотрите сверху. Блок EV3, аккумулятор и кабели моторов здесь скрыты.", "Проложите кабель за белой распоркой."],
+        ["Schau von oben. Der EV3, sein Akku und die Motorkabel sind hier ausgeblendet.", "Führe das Kabel hinter der weißen Strebe entlang."]
       ]
     },
     {
@@ -935,10 +935,10 @@
       "eye": [0, -1, -0.029],
       "routes": ["held"],
       "text": [
-        ["Look down from above. The EV3 and its battery are hidden here.", "Push the motor in until the side holes line up.", "Leave the plug loose and all four pin holes clear."],
-        ["Se ned ovenfra. EV3 og batteriet er skjult her.", "Skyv motoren inn til sidehullene ligger på linje.", "La pluggen være løs og alle fire pinnehullene frie."],
-        ["Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.", "Вдвиньте мотор, чтобы боковые отверстия совпали.", "Оставьте штекер и все четыре отверстия для штифтов свободными."],
-        ["Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.", "Schiebe den Motor hinein, bis die seitlichen Löcher fluchten.", "Lass den Stecker lose und alle vier Stiftlöcher frei."]
+        ["Look down from above. The EV3, its battery and the motor cables are hidden here.", "Push the motor in until the side holes line up.", "Leave the plug loose and all four pin holes clear."],
+        ["Se ned ovenfra. EV3, batteriet og motorkablene er skjult her.", "Skyv motoren inn til sidehullene ligger på linje.", "La pluggen være løs og alle fire pinnehullene frie."],
+        ["Посмотрите сверху. Блок EV3, аккумулятор и кабели моторов здесь скрыты.", "Вдвиньте мотор, чтобы боковые отверстия совпали.", "Оставьте штекер и все четыре отверстия для штифтов свободными."],
+        ["Schau von oben. Der EV3, sein Akku und die Motorkabel sind hier ausgeblendet.", "Schiebe den Motor hinein, bis die seitlichen Löcher fluchten.", "Lass den Stecker lose und alle vier Stiftlöcher frei."]
       ]
     },
     {
@@ -950,7 +950,7 @@
         ["Вставьте два красных штифта через раму в чёрную деталь."],
         ["Stecke zwei rote Stifte durch den Rahmen in den schwarzen Verbinder."]
       ],
-      "eye": [-1, -0.45, 0.81],
+      "eye": [-1, -0.25, 0.81],
       "optional": 6,
       "pull": [
         [
@@ -968,7 +968,7 @@
         ["Вставьте два красных штифта через раму в чёрную деталь."],
         ["Stecke zwei rote Stifte durch den Rahmen in den schwarzen Verbinder."]
       ],
-      "eye": [1, -0.45, 0.81],
+      "eye": [1, -0.25, 0.81],
       "optional": 6,
       "pull": [
         [

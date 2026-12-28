@@ -237,7 +237,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 143 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=18)
 
-1. Look down from above. The EV3 and its battery are hidden here.
+1. Look down from above. The EV3, its battery and the motor cables are hidden here.
 2. Run the cable behind the white brace.
 
 ![Motorised lift step 143](../../../../../../robots/driving-base/guide/143.webp)
@@ -251,7 +251,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 145 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=18)
 
-1. Look down from above. The EV3 and its battery are hidden here.
+1. Look down from above. The EV3, its battery and the motor cables are hidden here.
 2. Push the motor in until the side holes line up.
 3. Leave the plug loose and all four pin holes clear.
 

@@ -1627,10 +1627,10 @@
     },
     {
       "text": [
-        "Look down from above. The EV3 and its battery are hidden here.\nRun the cable behind the white brace.",
-        "Se ned ovenfra. EV3 og batteriet er skjult her.\nLegg kabelen bak det hvite staget.",
-        "Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.\nПроложите кабель за белой распоркой.",
-        "Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.\nFühre das Kabel hinter der weißen Strebe entlang."
+        "Look down from above. The EV3, its battery and the motor cables are hidden here.\nRun the cable behind the white brace.",
+        "Se ned ovenfra. EV3, batteriet og motorkablene er skjult her.\nLegg kabelen bak det hvite staget.",
+        "Посмотрите сверху. Блок EV3, аккумулятор и кабели моторов здесь скрыты.\nПроложите кабель за белой распоркой.",
+        "Schau von oben. Der EV3, sein Akku und die Motorkabel sind hier ausgeblendet.\nFühre das Kabel hinter der weißen Strebe entlang."
       ],
       "parts": "",
       "optional": 6,
@@ -1649,10 +1649,10 @@
     },
     {
       "text": [
-        "Look down from above. The EV3 and its battery are hidden here.\nPush the motor in until the side holes line up.\nLeave the plug loose and all four pin holes clear.",
-        "Se ned ovenfra. EV3 og batteriet er skjult her.\nSkyv motoren inn til sidehullene ligger på linje.\nLa pluggen være løs og alle fire pinnehullene frie.",
-        "Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.\nВдвиньте мотор, чтобы боковые отверстия совпали.\nОставьте штекер и все четыре отверстия для штифтов свободными.",
-        "Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.\nSchiebe den Motor hinein, bis die seitlichen Löcher fluchten.\nLass den Stecker lose und alle vier Stiftlöcher frei."
+        "Look down from above. The EV3, its battery and the motor cables are hidden here.\nPush the motor in until the side holes line up.\nLeave the plug loose and all four pin holes clear.",
+        "Se ned ovenfra. EV3, batteriet og motorkablene er skjult her.\nSkyv motoren inn til sidehullene ligger på linje.\nLa pluggen være løs og alle fire pinnehullene frie.",
+        "Посмотрите сверху. Блок EV3, аккумулятор и кабели моторов здесь скрыты.\nВдвиньте мотор, чтобы боковые отверстия совпали.\nОставьте штекер и все четыре отверстия для штифтов свободными.",
+        "Schau von oben. Der EV3, sein Akku und die Motorkabel sind hier ausgeblendet.\nSchiebe den Motor hinein, bis die seitlichen Löcher fluchten.\nLass den Stecker lose und alle vier Stiftlöcher frei."
       ],
       "parts": "",
       "optional": 6,
@@ -1770,10 +1770,10 @@
     },
     {
       "text": [
-        "Start a separate lid.\nInsert black pins in alternate holes.",
-        "Begynn på et løst lokk.\nSett svarte pinner i annethvert hull.",
-        "Соберите крышку отдельно.\nВставьте чёрные штифты через одно отверстие.",
-        "Beginne den Deckel separat.\nSetze schwarze Stifte in jedes zweite Loch."
+        "Start a separate lid. It lies upside down.\nInsert black pins in alternate holes.",
+        "Begynn på et løst lokk. Det ligger opp ned.\nSett svarte pinner i annethvert hull.",
+        "Соберите крышку отдельно. Она лежит перевёрнутой.\nВставьте чёрные штифты через одно отверстие.",
+        "Beginne den Deckel separat. Er liegt umgedreht.\nSetze schwarze Stifte in jedes zweite Loch."
       ],
       "parts": "64179-71:1 2780-0:4",
       "optional": 7,
@@ -1792,10 +1792,10 @@
     },
     {
       "text": [
-        "Fit the four remaining beams.\nMatch the lid colours to the base.",
-        "Sett på de fire siste bjelkene.\nLa fargene stemme med bunnen.",
-        "Установите четыре оставшиеся балки.\nСовместите цвета крышки и основания.",
-        "Setze die letzten vier Balken auf.\nOrdne die Farben passend zum Unterteil an."
+        "Fit the four remaining beams.\nCopy the colour order in this picture.",
+        "Sett på de fire siste bjelkene.\nFølg fargerekkefølgen på dette bildet.",
+        "Установите четыре оставшиеся балки.\nПовторите порядок цветов на этом рисунке.",
+        "Setze die letzten vier Balken auf.\nÜbernimm die Farbreihenfolge aus diesem Bild."
       ],
       "parts": "32523-4:1 32523-2:1 32523-1:1 32523-14:1",
       "optional": 7,
@@ -1803,10 +1803,10 @@
     },
     {
       "text": [
-        "Hold the lid with the beams facing down.\nMatch all four colours.\nPress onto the four centre pins.",
-        "Hold lokket med bjelkene ned.\nLa alle fire fargene stemme overens.\nTrykk lokket på de fire midtpinnene.",
-        "Держите крышку балками вниз.\nСовместите все четыре цвета.\nНадавите на крышку над четырьмя средними штифтами.",
-        "Halte den Deckel mit den Balken nach unten.\nOrdne alle vier Farben passend zu.\nDrücke den Deckel auf die vier mittleren Stifte."
+        "Turn the lid over so that the beams face down.\nMatch all four colours.\nPress onto the four centre pins.",
+        "Snu lokket så bjelkene vender ned.\nLa alle fire fargene stemme overens.\nTrykk lokket på de fire midtpinnene.",
+        "Переверните крышку балками вниз.\nСовместите все четыре цвета.\nНадавите на крышку над четырьмя средними штифтами.",
+        "Drehe den Deckel um, sodass die Balken nach unten zeigen.\nOrdne alle vier Farben passend zu.\nDrücke den Deckel auf die vier mittleren Stifte."
       ],
       "parts": "",
       "optional": 7,

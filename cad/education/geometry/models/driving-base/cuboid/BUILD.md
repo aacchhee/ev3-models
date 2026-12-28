@@ -49,7 +49,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 156 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=6)
 
-1. Start a separate lid.
+1. Start a separate lid. It lies upside down.
 2. Insert black pins in alternate holes.
 
 ![Separate cuboid step 156](../../../../../../robots/driving-base/guide/156.webp)
@@ -63,13 +63,13 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 158 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=5)
 
 1. Fit the four remaining beams.
-2. Match the lid colours to the base.
+2. Copy the colour order in this picture.
 
 ![Separate cuboid step 158](../../../../../../robots/driving-base/guide/158.webp)
 
 ### 159 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=7)
 
-1. Hold the lid with the beams facing down.
+1. Turn the lid over so that the beams face down.
 2. Match all four colours.
 3. Press onto the four centre pins.
 
