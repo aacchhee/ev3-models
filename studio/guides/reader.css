@@ -336,6 +336,8 @@ h2{font-size:1.2rem;margin:0}
 /* Where the tabs stand above the name, the whole robot still ends above the Start button. */
 @media(min-height:30rem){.wide:not(.compact-guide) #portrait{--lead:clamp(11rem,calc(var(--screen) - 19.2rem),80rem)}}
 #portrait .portrait>img{height:var(--lead)}
+/* Where the words stand below, the picture is only as high as it needs. Zoom would leave an empty area above the robot. */
+html:not(.side) #portrait .portrait>img{height:auto;min-height:8rem;max-height:var(--lead)}
 #portrait .portrait .cutout{max-width:min(calc(var(--lead) * var(--ratio)),calc(var(--natural) * 2.5))}
 #aboutText>*{margin:0 0 .8rem}
 #summary{font-size:1.15rem;line-height:1.4;max-width:58ch}
@@ -549,8 +551,29 @@ html:not(.side) #drawings .lead{order:-1}
 :root:not(.narrow-guide) #workshop{padding-inline:calc(clamp(.7rem,2vw,1.2rem) / var(--zoom))}
 :root.side.compact-guide main,:root.side:not(.narrow-guide) #workshop{padding-inline:calc(.7rem / var(--zoom))}
 #drawings .lead{padding-inline:calc(.35rem / var(--zoom))}
-/* On an upright tablet the drawing is as high as its width allows, and leaves the rest to close-ups, parts and words. */
-@media(min-width:581px){html:not(.side) .shared #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 27rem),46rem),calc(72vw / var(--zoom)))}}
+/* On an upright tablet the drawing is as high as its width allows, and leaves the rest to close-ups, parts and words.
+   A guide with close-ups keeps more room under the drawing, on every step, so the drawing keeps its size. So does a
+   step that gathers many kinds of parts. A zoomed computer is wide, and its drawing does not shrink. */
+@media(min-width:581px){
+  html:not(.side) .shared #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 27rem),46rem),calc(72vw / var(--zoom)))}
+  html:not(.wide) .shared:is(.withCloseUps,:has(.inventory>:nth-child(10))) #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 31.5rem),46rem),calc(72vw / var(--zoom)))}
+}
+/* Where such a screen is not very high, up to five kinds of parts stand in one row beside the close-ups. */
+@media(max-height:1150px){
+  @container closeUps (min-width:34rem){
+    html:not(.wide) .closeUps .inventory:has(>:nth-child(4)){--columns:4}
+    html:not(.wide) .closeUps .inventory:has(>:nth-child(5)){--columns:5}
+  }
+}
+/* Ten kinds of parts or more are shown smaller, more to a row. */
+#drawings .closeUps .inventory:has(>:nth-child(10)){gap:.35rem .5rem}
+#drawings .closeUps .inventory:has(>:nth-child(10))>span{width:4rem;font-size:.86rem}
+#drawings .closeUps .inventory:has(>:nth-child(10)) img{height:2.4rem}
+/* Beside the drawing, three close-ups or more and long parts lists get a wider column, or they are too small to read. */
+@media(min-height:30rem){
+  .side #workshop.shared:has(.closeUps>.many,.closeUps .inventory>:nth-child(10)){grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),40%,calc(32rem / var(--zoom)))}
+  .side .closeUps>.many [data-kind=detail]>.insets{min-height:max(100%,13rem)}
+}
 /* A phone held sideways: the drawing gets the height of the window, and the step buttons stay in
    view. Beside the words they stand in the words' column, clear of the drawing. */
 @media(orientation:landscape) and (max-height:30rem){
@@ -616,6 +639,7 @@ h2+.grid{margin-top:0}
 .grid .mark{margin-left:auto}
 .grid small{color:#48597a;font-size:.92rem}
 #downloadGuides{display:block;margin:1.6rem auto 0;background:transparent;font-size:.95rem}
+#downloadGuides:disabled{opacity:.8}
 /* A shelf is one row: hide the cards that would start a second one. */
 @media(min-width:1240px){.short>:nth-child(n+7){display:none}}
 @media(max-width:1239.9px){.short{grid-template-columns:repeat(4,minmax(0,1fr))}.short>:nth-child(n+5){display:none}}
