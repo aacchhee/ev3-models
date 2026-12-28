@@ -1,6 +1,6 @@
 # Motorised lift
 
-43 pieces · 38 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
+43 pieces · 40 steps · [LDraw](model.ldr) · [Step plan](plan.json) · [Credits](CREDITS.md)
 
 [Return to the driving base](../BUILD.md)
 
@@ -72,7 +72,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 119 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=6)
 
-1. Push through both blocks.
+1. Push the axle through both blocks.
 2. Leave one stud at the top.
 
 ![Motorised lift step 119](../../../../../../robots/driving-base/guide/119.webp)
@@ -111,7 +111,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 125 · [PDF page 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=9)
 
-1. Slide outwards through both beams.
+1. Slide the axle outwards through both beams.
 2. Leave the sleeve inside.
 3. Leave two studs of grey axle outside.
 
@@ -147,7 +147,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 130 · [PDF page 11](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=11)
 
-1. Push through both blocks.
+1. Push the axle through both blocks.
 2. Leave one stud at the top.
 
 ![Motorised lift step 130](../../../../../../robots/driving-base/guide/130.webp)
@@ -190,7 +190,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 136 · [PDF page 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=14)
 
 1. Slide the short end onto the axle.
-2. Turn the knob wheel gently until the long section points forward, parallel to the motor.
+2. Turn the knob wheel gently until the long section points forwards, parallel to the motor.
 
 ![Motorised lift step 136](../../../../../../robots/driving-base/guide/136.webp)
 
@@ -231,42 +231,56 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Rest the lift in front of the base. It is hidden here.
 2. Feed the loose plug through the front frame under the EV3.
-3. Guide the plug behind the white brace and out above the left wheel.
+3. Bring it out above the left wheel.
 
 ![Motorised lift step 142](../../../../../../robots/driving-base/guide/142.webp)
 
 ### 143 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=18)
 
-1. Pull the slack out above the left wheel as you slide the motor in.
-2. Align the side holes.
-3. Leave the plug loose and all four pin holes clear.
+1. Look down from above. The EV3 and its battery are hidden here.
+2. Run the cable behind the white brace.
 
 ![Motorised lift step 143](../../../../../../robots/driving-base/guide/143.webp)
 
-### 144 · [PDF page 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=19)
+### 144 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=18)
 
-1. Push two red pins through the frame into the black block.
+1. Slide the motor into the front frame.
+2. Pull the slack out above the left wheel as you go.
 
 ![Motorised lift step 144](../../../../../../robots/driving-base/guide/144.webp)
 
-### 145 · [PDF page 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=19)
+### 145 · [PDF page 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=18)
 
-1. Push two red pins through the frame into the black block.
+1. Look down from above. The EV3 and its battery are hidden here.
+2. Push the motor in until the side holes line up.
+3. Leave the plug loose and all four pin holes clear.
 
 ![Motorised lift step 145](../../../../../../robots/driving-base/guide/145.webp)
 
-### 146 · [PDF page 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=20)
+### 146 · [PDF page 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=19)
+
+1. Push two red pins through the frame into the black block.
+
+![Motorised lift step 146](../../../../../../robots/driving-base/guide/146.webp)
+
+### 147 · [PDF page 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=19)
+
+1. Push two red pins through the frame into the black block.
+
+![Motorised lift step 147](../../../../../../robots/driving-base/guide/147.webp)
+
+### 148 · [PDF page 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=20)
 
 1. With the EV3 off, bring the plug up behind the white brace.
 2. Connect it to A.
 3. Keep the cable clear of the tyre and knob wheels.
 
-![Motorised lift step 146](../../../../../../robots/driving-base/guide/146.webp)
+![Motorised lift step 148](../../../../../../robots/driving-base/guide/148.webp)
 
-### 147 · [PDF page 21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=21)
+### 149 · [PDF page 21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=21)
 
 1. Stop at any resistance.
 2. Lift the arms by hand from 0° to at most 45°.
 3. Lower only to 0°.
 
-![Motorised lift step 147](../../../../../../robots/driving-base/guide/147.webp)
+![Motorised lift step 149](../../../../../../robots/driving-base/guide/149.webp)

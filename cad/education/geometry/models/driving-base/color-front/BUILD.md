@@ -42,7 +42,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 77 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=4)
 
 1. Align the holes in the thick beam, sensor foot and lever.
-2. Slide onto the right axle, thick beam first.
+2. Slide the mount onto the right axle, thick beam first.
 3. Keep the cable above the tyre.
 
 ![Colour sensor forward step 77](../../../../../../robots/driving-base/guide/77.webp)

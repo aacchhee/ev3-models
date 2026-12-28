@@ -232,8 +232,8 @@
     {
       "text": [
         "Line up both blue pins.\nPoint the axle outwards.",
-        "Rett inn begge blå pinnene.\nLa akselen peke utover.",
-        "Совместите оба синих штифта.\nОсь направьте наружу.",
+        "Rett inn begge de blå pinnene.\nLa akselen peke utover.",
+        "Совместите оба синих штифта с отверстиями.\nОсь направьте наружу.",
         "Richte beide blauen Stifte aus.\nDie Achse zeigt nach außen."
       ],
       "parts": "",
@@ -272,7 +272,7 @@
     {
       "text": [
         "Press the bridge onto both blue pins.\nKeep the black pins upright.",
-        "Trykk broen på begge blå pinnene.\nHold de svarte pinnene loddrett.",
+        "Trykk broen på begge de blå pinnene.\nHold de svarte pinnene loddrett.",
         "Насадите перемычку на оба синих штифта.\nЧёрные штифты направьте вверх.",
         "Drücke die Brücke auf beide blauen Stifte.\nDie schwarzen Stifte zeigen nach oben."
       ],
@@ -281,10 +281,10 @@
     },
     {
       "text": [
-        "Push to the centre stop.\nTwo studs remain outside.",
-        "Skyv til midtstoppen.\nTo knotter stikker ut.",
-        "Вставьте до упора посередине.\nСнаружи останется длина в два модуля.",
-        "Schiebe bis zum mittleren Anschlag.\nZwei Noppen stehen über."
+        "Push the axle to the centre stop.\nTwo studs remain outside.",
+        "Skyv akselen til midtstoppen.\nTo knotter stikker ut.",
+        "Вставьте ось до упора посередине.\nСнаружи останется длина в два модуля.",
+        "Schiebe die Achse bis zum mittleren Anschlag.\nZwei Noppen stehen über."
       ],
       "parts": "4519-71:1",
       "page": 14
@@ -402,8 +402,8 @@
     {
       "text": [
         "Line up both blue pins.\nPoint the axle outwards.",
-        "Rett inn begge blå pinnene.\nLa akselen peke utover.",
-        "Совместите оба синих штифта.\nОсь направьте наружу.",
+        "Rett inn begge de blå pinnene.\nLa akselen peke utover.",
+        "Совместите оба синих штифта с отверстиями.\nОсь направьте наружу.",
         "Richte beide blauen Stifte aus.\nDie Achse zeigt nach außen."
       ],
       "parts": "",
@@ -421,10 +421,10 @@
     },
     {
       "text": [
-        "Turn over.\nLay the long frame across the motor tails.",
-        "Snu modellen.\nLegg den lange rammen på tvers bak på motorene.",
-        "Переверните модель.\nПоложите длинную раму поперёк задних концов моторов.",
-        "Drehe das Modell um.\nLege den langen Rahmen quer über die hinteren Motorenden."
+        "Turn the model over.\nFit the short bars of the long frame into the grooves under the motors.\nLine up the marked holes.",
+        "Snu modellen.\nSett de korte stavene på den lange rammen ned i sporene under motorene.\nRett inn de merkede hullene.",
+        "Переверните модель.\nВставьте короткие перекладины длинной рамы в пазы под моторами.\nСовместите отмеченные отверстия.",
+        "Drehe das Modell um.\nSetze die kurzen Stege des langen Rahmens in die Nuten unter den Motoren.\nRichte die markierten Löcher aus."
       ],
       "parts": "64178-71:1",
       "page": 23
@@ -482,8 +482,8 @@
     {
       "text": [
         "Press on the second red elbow.",
-        "Trykk på den andre røde vinkelen.",
-        "Прижмите второй красный уголок.",
+        "Sett på den andre røde vinkelen.",
+        "Наденьте второй красный уголок.",
         "Drücke den zweiten roten Winkel auf."
       ],
       "parts": "32140-4:1",
@@ -502,7 +502,7 @@
     {
       "text": [
         "Push both blue cross ends into the black connector.",
-        "Trykk begge blå kryssendene i den svarte koblingen.",
+        "Trykk begge de blå kryssendene inn i den svarte koblingen.",
         "Вставьте крестовые концы обоих синих штифтов в чёрную деталь.",
         "Stecke beide blauen Kreuzenden in den schwarzen Verbinder."
       ],
@@ -532,7 +532,7 @@
     {
       "text": [
         "Push both blue cross ends into the black connector.",
-        "Trykk begge blå kryssendene i den svarte koblingen.",
+        "Trykk begge de blå kryssendene inn i den svarte koblingen.",
         "Вставьте крестовые концы обоих синих штифтов в чёрную деталь.",
         "Stecke beide blauen Kreuzenden in den schwarzen Verbinder."
       ],
@@ -804,9 +804,9 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the right axle, thick beam first.",
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the right axle, thick beam first.",
         "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på høyre aksel med den tykke bjelken først.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте на правую ось толстой балкой вперёд.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на правую ось толстой балкой вперёд.",
         "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."
       ],
       "parts": "",
@@ -895,9 +895,9 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the right axle, thick beam first.\nKeep the cable above the tyre.",
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the right axle, thick beam first.\nKeep the cable above the tyre.",
         "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på høyre aksel med den tykke bjelken først.\nHold kabelen over dekket.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте на правую ось толстой балкой вперёд.\nДержите кабель над шиной.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на правую ось толстой балкой вперёд.\nДержите кабель над шиной.",
         "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse.\nHalte das Kabel über dem Reifen."
       ],
       "parts": "",
@@ -975,9 +975,9 @@
     },
     {
       "text": [
-        "Align the holes in the thick beam, sensor foot and lever.\nSlide onto the left axle, thick beam first.\nKeep the cable above the tyre.",
+        "Align the holes in the thick beam, sensor foot and lever.\nSlide the mount onto the left axle, thick beam first.\nKeep the cable above the tyre.",
         "Rett inn hullene i den tykke bjelken, sensorfoten og spaken.\nTre holderen på venstre aksel med den tykke bjelken først.\nHold kabelen over dekket.",
-        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте на левую ось толстой балкой вперёд.\nДержите кабель над шиной.",
+        "Совместите отверстия в толстой балке, лапке датчика и рычажке.\nНаденьте крепление на левую ось толстой балкой вперёд.\nДержите кабель над шиной.",
         "Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.\nSchiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse.\nHalte das Kabel über dem Reifen."
       ],
       "parts": "",
@@ -1088,7 +1088,7 @@
     },
     {
       "text": [
-        "Slide this block onto the bottom axle.\nPoint the red pin forward.",
+        "Slide this block onto the bottom axle.\nPoint the red pin forwards.",
         "Tre koblingen på den nederste akselen.\nVend den røde pinnen fremover.",
         "Наденьте деталь на нижнюю ось.\nНаправьте красный штифт вперёд.",
         "Schiebe den Verbinder auf die untere Achse.\nDer rote Stift zeigt nach vorn."
@@ -1110,7 +1110,7 @@
     },
     {
       "text": [
-        "Slide this block onto the bottom axle.\nPoint the red pin forward.",
+        "Slide this block onto the bottom axle.\nPoint the red pin forwards.",
         "Tre koblingen på den nederste akselen.\nVend den røde pinnen fremover.",
         "Наденьте деталь на нижнюю ось.\nНаправьте красный штифт вперёд.",
         "Schiebe den Verbinder auf die untere Achse.\nDer rote Stift zeigt nach vorn."
@@ -1167,7 +1167,7 @@
       "text": [
         "Start a separate bar.\nPut a black pin at each end.",
         "Start med en løs bjelke.\nSett en svart pinne i hver ende.",
-        "Возьмите отдельную балку.\nВставьте по чёрному штифту на концах.",
+        "Возьмите отдельную балку.\nВставьте по чёрному штифту в каждый конец.",
         "Nimm einen losen Balken.\nStecke an jedes Ende einen schwarzen Stift."
       ],
       "parts": "32524-71:1 2780-0:2",
@@ -1188,7 +1188,7 @@
     {
       "text": [
         "Press on both T pieces with their stems down.",
-        "Trykk på begge T-stykkene med stilkene ned.",
+        "Sett på begge T-stykkene med stilkene ned.",
         "Наденьте обе Т-образные детали ножками вниз.",
         "Drücke beide T-Stücke mit den Schenkeln nach unten auf."
       ],
@@ -1209,7 +1209,7 @@
     },
     {
       "text": [
-        "Slide the sensor onto the two black pins, eyes forward.",
+        "Slide the sensor onto the two black pins, eyes forwards.",
         "Tre sensoren på de to svarte pinnene med øynene fremover.",
         "Наденьте датчик на оба чёрных штифта глазами вперёд.",
         "Schiebe den Sensor mit den Augen nach vorn auf beide schwarzen Stifte."
@@ -1221,7 +1221,7 @@
     {
       "text": [
         "Push both blue pins into the bottom of the front frame.\nLeave the centre open.",
-        "Trykk begge blå pinnene inn nederst på frontrammen.\nLa midten stå åpen.",
+        "Trykk begge de blå pinnene inn nederst på frontrammen.\nLa midten stå åpen.",
         "Вставьте синие штифты в нижний ряд передней рамы.\nСередину оставьте пустой.",
         "Stecke beide blauen Stifte unten in den vorderen Rahmen.\nLass die Mitte frei."
       ],
@@ -1243,8 +1243,8 @@
     {
       "text": [
         "Stand the model upright.\nPlug the other end into input 4.\nKeep the cable above the floor.",
-        "Sett modellen opp.\nSett den andre enden i inngang 4.\nHold kabelen over gulvet.",
-        "Поставьте модель прямо.\nПодключите другой конец ко входу 4.\nОн не должен касаться пола.",
+        "Sett modellen på hjulene igjen.\nSett den andre enden i inngang 4.\nHold kabelen over gulvet.",
+        "Поставьте модель прямо.\nПодключите другой конец ко входу 4.\nКабель не должен касаться пола.",
         "Stelle das Modell aufrecht.\nStecke das andere Ende in Eingang 4.\nHalte das Kabel über dem Boden."
       ],
       "parts": "",
@@ -1309,7 +1309,7 @@
     {
       "text": [
         "Press on the knob wheel.\nTurn the four knobs to form an X.",
-        "Trykk på knasthjulet.\nDrei de fire knastene til en X.",
+        "Sett på knasthjulet.\nDrei de fire knastene til en X.",
         "Наденьте шестерню.\nПоверните четыре зубца буквой X.",
         "Drücke das Knopfrad auf.\nDrehe die vier Knöpfe in eine X-Stellung."
       ],
@@ -1342,7 +1342,7 @@
     {
       "text": [
         "Slide both grey blocks over the axle and pins.\nKeep the cross holes vertical.",
-        "Tre begge grå koblinger på akselen og pinnene.\nHold krysshullene loddrett.",
+        "Tre begge de grå koblingene på akselen og pinnene.\nHold krysshullene loddrett.",
         "Наденьте серые детали на ось и штифты.\nКрестовые отверстия должны быть вертикальными.",
         "Schiebe die grauen Verbinder über Achse und Stifte.\nDie Kreuzlöcher stehen senkrecht."
       ],
@@ -1363,8 +1363,8 @@
     },
     {
       "text": [
-        "Push through both blocks.\nLeave one stud at the top.",
-        "Skyv gjennom begge koblingene.\nLa én knott stikke opp.",
+        "Push the axle through both blocks.\nLeave one stud at the top.",
+        "Skyv akselen gjennom begge koblingene.\nLa én knott stikke opp.",
         "Вставьте ось в обе детали.\nОставьте сверху длину в один модуль.",
         "Schiebe die Achse durch beide Verbinder.\nLass oben eine Noppe überstehen."
       ],
@@ -1429,7 +1429,7 @@
     },
     {
       "text": [
-        "Slide outwards through both beams.\nLeave the sleeve inside.\nLeave two studs of grey axle outside.",
+        "Slide the axle outwards through both beams.\nLeave the sleeve inside.\nLeave two studs of grey axle outside.",
         "Tre akselen utover gjennom begge bjelkene.\nLa hylsen stå på innsiden.\nLa to knotter av den grå akselen stikke ut.",
         "Вставьте ось изнутри через обе балки.\nОставьте муфту внутри.\nСнаружи оставьте два модуля серой оси.",
         "Schiebe die Achse von innen durch beide Balken.\nDie Hülse bleibt innen.\nLass die graue Achse außen zwei Noppen überstehen."
@@ -1484,8 +1484,8 @@
     },
     {
       "text": [
-        "Push through both blocks.\nLeave one stud at the top.",
-        "Skyv gjennom begge koblingene.\nLa én knott stikke opp.",
+        "Push the axle through both blocks.\nLeave one stud at the top.",
+        "Skyv akselen gjennom begge koblingene.\nLa én knott stikke opp.",
         "Вставьте ось в обе детали.\nОставьте сверху длину в один модуль.",
         "Schiebe die Achse durch beide Verbinder.\nLass oben eine Noppe überstehen."
       ],
@@ -1550,7 +1550,7 @@
     },
     {
       "text": [
-        "Slide the short end onto the axle.\nTurn the knob wheel gently until the long section points forward, parallel to the motor.",
+        "Slide the short end onto the axle.\nTurn the knob wheel gently until the long section points forwards, parallel to the motor.",
         "Tre den korte enden på akselen.\nDrei knasthjulet forsiktig til den lange armen peker fremover, parallelt med motoren.",
         "Наденьте короткое плечо на ось.\nОсторожно поверните шестерню, чтобы длинное плечо смотрело вперёд параллельно мотору.",
         "Schiebe das kurze Ende auf die Achse.\nDrehe das Knopfrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."
@@ -1573,7 +1573,7 @@
     {
       "text": [
         "Insert both short axles up to their middle grooves.",
-        "Sett inn begge korte akslene til sporene i midten.",
+        "Sett inn begge de korte akslene til sporene i midten.",
         "Вставьте обе короткие оси до средних канавок.",
         "Stecke beide kurzen Achsen bis zur mittleren Nut ein."
       ],
@@ -1616,10 +1616,10 @@
     },
     {
       "text": [
-        "Rest the lift in front of the base. It is hidden here.\nFeed the loose plug through the front frame under the EV3.\nGuide the plug behind the white brace and out above the left wheel.",
-        "Legg løfteren foran understellet. Den er skjult her.\nTre den løse pluggen gjennom frontrammen under EV3.\nFør pluggen bak det hvite staget og ut over venstre hjul.",
-        "Положите подъёмник перед шасси. Здесь он скрыт.\nПроденьте свободный штекер через переднюю раму под EV3.\nПроведите штекер за белой распоркой и выведите над левым колесом.",
-        "Lege den Heber vor das Fahrgestell. Er ist hier ausgeblendet.\nFühre den freien Stecker durch den vorderen Rahmen unter den EV3.\nFühre den Stecker hinter der weißen Strebe über dem linken Rad heraus."
+        "Rest the lift in front of the base. It is hidden here.\nFeed the loose plug through the front frame under the EV3.\nBring it out above the left wheel.",
+        "Legg løfteren foran understellet. Den er skjult her.\nTre den løse pluggen gjennom frontrammen under EV3.\nFør den ut over venstre hjul.",
+        "Положите подъёмник перед шасси. Здесь он скрыт.\nПроденьте свободный штекер через переднюю раму под EV3.\nВыведите его над левым колесом.",
+        "Lege den Heber vor das Fahrgestell. Er ist hier ausgeblendet.\nFühre den freien Stecker durch den vorderen Rahmen unter den EV3.\nFühre ihn über dem linken Rad heraus."
       ],
       "parts": "",
       "optional": 6,
@@ -1627,10 +1627,32 @@
     },
     {
       "text": [
-        "Pull the slack out above the left wheel as you slide the motor in.\nAlign the side holes.\nLeave the plug loose and all four pin holes clear.",
-        "Trekk ut slakken over venstre hjul mens du skyver motoren inn.\nRett inn sidehullene.\nLa pluggen være løs og alle fire pinnehullene frie.",
-        "Вытягивайте кабель над левым колесом, пока вставляете мотор.\nСовместите боковые отверстия.\nОставьте штекер и все четыре отверстия для штифтов свободными.",
-        "Ziehe beim Einschieben des Motors das lose Kabel über dem linken Rad heraus.\nRichte die seitlichen Löcher aus.\nLass den Stecker lose und alle vier Stiftlöcher frei."
+        "Look down from above. The EV3 and its battery are hidden here.\nRun the cable behind the white brace.",
+        "Se ned ovenfra. EV3 og batteriet er skjult her.\nLegg kabelen bak det hvite staget.",
+        "Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.\nПроложите кабель за белой распоркой.",
+        "Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.\nFühre das Kabel hinter der weißen Strebe entlang."
+      ],
+      "parts": "",
+      "optional": 6,
+      "page": 18
+    },
+    {
+      "text": [
+        "Slide the motor into the front frame.\nPull the slack out above the left wheel as you go.",
+        "Skyv motoren inn i frontrammen.\nTrekk ut slakken over venstre hjul samtidig.",
+        "Вставьте мотор в переднюю раму.\nОдновременно вытягивайте кабель над левым колесом.",
+        "Schiebe den Motor in den vorderen Rahmen.\nZiehe dabei das lose Kabel über dem linken Rad heraus."
+      ],
+      "parts": "",
+      "optional": 6,
+      "page": 18
+    },
+    {
+      "text": [
+        "Look down from above. The EV3 and its battery are hidden here.\nPush the motor in until the side holes line up.\nLeave the plug loose and all four pin holes clear.",
+        "Se ned ovenfra. EV3 og batteriet er skjult her.\nSkyv motoren inn til sidehullene ligger på linje.\nLa pluggen være løs og alle fire pinnehullene frie.",
+        "Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.\nВдвиньте мотор, чтобы боковые отверстия совпали.\nОставьте штекер и все четыре отверстия для штифтов свободными.",
+        "Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.\nSchiebe den Motor hinein, bis die seitlichen Löcher fluchten.\nLass den Stecker lose und alle vier Stiftlöcher frei."
       ],
       "parts": "",
       "optional": 6,

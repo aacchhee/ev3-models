@@ -399,8 +399,8 @@
       "refs": [],
       "text": [
         ["Line up both blue pins.", "Point the axle outwards."],
-        ["Rett inn begge blå pinnene.", "La akselen peke utover."],
-        ["Совместите оба синих штифта.", "Ось направьте наружу."],
+        ["Rett inn begge de blå pinnene.", "La akselen peke utover."],
+        ["Совместите оба синих штифта с отверстиями.", "Ось направьте наружу."],
         ["Richte beide blauen Stifte aus.", "Die Achse zeigt nach außen."]
       ],
       "eye": [1, -0.52, 1],
@@ -476,7 +476,7 @@
       "refs": [],
       "text": [
         ["Press the bridge onto both blue pins.", "Keep the black pins upright."],
-        ["Trykk broen på begge blå pinnene.", "Hold de svarte pinnene loddrett."],
+        ["Trykk broen på begge de blå pinnene.", "Hold de svarte pinnene loddrett."],
         ["Насадите перемычку на оба синих штифта.", "Чёрные штифты направьте вверх."],
         ["Drücke die Brücke auf beide blauen Stifte.", "Die schwarzen Stifte zeigen nach oben."]
       ],
@@ -494,10 +494,10 @@
       "id": "driving-base-05",
       "refs": [25],
       "text": [
-        ["Push to the centre stop.", "Two studs remain outside."],
-        ["Skyv til midtstoppen.", "To knotter stikker ut."],
-        ["Вставьте до упора посередине.", "Снаружи останется длина в два модуля."],
-        ["Schiebe bis zum mittleren Anschlag.", "Zwei Noppen stehen über."]
+        ["Push the axle to the centre stop.", "Two studs remain outside."],
+        ["Skyv akselen til midtstoppen.", "To knotter stikker ut."],
+        ["Вставьте ось до упора посередине.", "Снаружи останется длина в два модуля."],
+        ["Schiebe die Achse bis zum mittleren Anschlag.", "Zwei Noppen stehen über."]
       ],
       "eye": [-0.8, -0.58, -1],
       "pull": [
@@ -780,8 +780,8 @@
       "refs": [],
       "text": [
         ["Line up both blue pins.", "Point the axle outwards."],
-        ["Rett inn begge blå pinnene.", "La akselen peke utover."],
-        ["Совместите оба синих штифта.", "Ось направьте наружу."],
+        ["Rett inn begge de blå pinnene.", "La akselen peke utover."],
+        ["Совместите оба синих штифта с отверстиями.", "Ось направьте наружу."],
         ["Richte beide blauen Stifte aus.", "Die Achse zeigt nach außen."]
       ],
       "eye": [-1, -0.52, 1],
@@ -832,12 +832,12 @@
       "id": "driving-base-09",
       "refs": [43],
       "text": [
-        ["Turn over.", "Lay the long frame across the motor tails."],
-        ["Snu modellen.", "Legg den lange rammen på tvers bak på motorene."],
-        ["Переверните модель.", "Положите длинную раму поперёк задних концов моторов."],
-        ["Drehe das Modell um.", "Lege den langen Rahmen quer über die hinteren Motorenden."]
+        ["Turn the model over.", "Fit the short bars of the long frame into the grooves under the motors.", "Line up the marked holes."],
+        ["Snu modellen.", "Sett de korte stavene på den lange rammen ned i sporene under motorene.", "Rett inn de merkede hullene."],
+        ["Переверните модель.", "Вставьте короткие перекладины длинной рамы в пазы под моторами.", "Совместите отмеченные отверстия."],
+        ["Drehe das Modell um.", "Setze die kurzen Stege des langen Rahmens in die Nuten unter den Motoren.", "Richte die markierten Löcher aus."]
       ],
-      "eye": [-0.75, 1, -0.7],
+      "eye": [-1, 0.6, -0.68],
       "pull": [
         [
           [43],
@@ -846,8 +846,12 @@
       ],
       "arrows": [
         [
-          [0.0, 104.58388, -157.04207],
-          [0.0, 19.61941, -159.499462]
+          [-90.0, 107.6, -176.96],
+          [-90.0, 19.2, -179.51]
+        ],
+        [
+          [-90.0, 106.4, -136.99],
+          [-90.0, 18.0, -139.54]
         ]
       ]
     },
@@ -997,8 +1001,8 @@
       "refs": [53],
       "text": [
         ["Press on the second red elbow."],
-        ["Trykk på den andre røde vinkelen."],
-        ["Прижмите второй красный уголок."],
+        ["Sett på den andre røde vinkelen."],
+        ["Наденьте второй красный уголок."],
         ["Drücke den zweiten roten Winkel auf."]
       ],
       "eye": [1, 0.5, -0.76],
@@ -1043,7 +1047,7 @@
       "refs": [55, 57, 58],
       "text": [
         ["Push both blue cross ends into the black connector."],
-        ["Trykk begge blå kryssendene i den svarte koblingen."],
+        ["Trykk begge de blå kryssendene inn i den svarte koblingen."],
         ["Вставьте крестовые концы обоих синих штифтов в чёрную деталь."],
         ["Stecke beide blauen Kreuzenden in den schwarzen Verbinder."]
       ],
@@ -1103,7 +1107,7 @@
       "refs": [59, 61, 62],
       "text": [
         ["Push both blue cross ends into the black connector."],
-        ["Trykk begge blå kryssendene i den svarte koblingen."],
+        ["Trykk begge de blå kryssendene inn i den svarte koblingen."],
         ["Вставьте крестовые концы обоих синих штифтов в чёрную деталь."],
         ["Stecke beide blauen Kreuzenden in den schwarzen Verbinder."]
       ],
@@ -1641,6 +1645,31 @@
   ],
   "options": ["color-down", "color-front", "touch", "gyro", "ultrasonic", "medium", "cuboid"],
   "illustrations": {
+    "driving-base-09": {
+      "manual": true,
+      "mouths": [
+        [
+          26,
+          [-80.0, 5.2, -179.92],
+          [-1, 0, 0]
+        ],
+        [
+          26,
+          [-80.0, 4.05, -139.94],
+          [-1, 0, 0]
+        ],
+        [
+          43,
+          [-60.0, 5.2, -179.92],
+          [-1, 0, 0]
+        ],
+        [
+          43,
+          [-60.0, 4.05, -139.94],
+          [-1, 0, 0]
+        ]
+      ]
+    },
     "driving-base-10": {
       "shaftPair": [49, 50],
       "sectionView": {"eye": [0, 1, 0], "up": [0, 0, -1]},

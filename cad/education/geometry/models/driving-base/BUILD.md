@@ -149,7 +149,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 17 · [PDF page 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=14)
 
-1. Push to the centre stop.
+1. Push the axle to the centre stop.
 2. Two studs remain outside.
 
 ![Robot Educator step 17](../../../../../robots/driving-base/guide/17.webp)
@@ -243,8 +243,9 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 31 · [PDF page 23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=23)
 
-1. Turn over.
-2. Lay the long frame across the motor tails.
+1. Turn the model over.
+2. Fit the short bars of the long frame into the grooves under the motors.
+3. Line up the marked holes.
 
 ![Robot Educator step 31](../../../../../robots/driving-base/guide/31.webp)
 

@@ -58,7 +58,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 94 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=7)
 
 1. Slide this block onto the bottom axle.
-2. Point the red pin forward.
+2. Point the red pin forwards.
 
 ![Gyro sensor step 94](../../../../../../robots/driving-base/guide/94.webp)
 
@@ -71,7 +71,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 ### 96 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=7)
 
 1. Slide this block onto the bottom axle.
-2. Point the red pin forward.
+2. Point the red pin forwards.
 
 ![Gyro sensor step 96](../../../../../../robots/driving-base/guide/96.webp)
 

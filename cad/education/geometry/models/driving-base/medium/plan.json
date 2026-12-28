@@ -46,7 +46,9 @@
     "medium-06": 14,
     "medium-07": 19,
     "medium-08": 20,
-    "medium-thread": 18
+    "medium-thread": 18,
+    "medium-turn": 18,
+    "medium-seated": 18
   },
   "routes": {
     "start": {
@@ -215,7 +217,7 @@
       "refs": [609],
       "text": [
         ["Press on the knob wheel.", "Turn the four knobs to form an X."],
-        ["Trykk på knasthjulet.", "Drei de fire knastene til en X."],
+        ["Sett på knasthjulet.", "Drei de fire knastene til en X."],
         ["Наденьте шестерню.", "Поверните четыре зубца буквой X."],
         ["Drücke das Knopfrad auf.", "Drehe die vier Knöpfe in eine X-Stellung."]
       ],
@@ -289,7 +291,7 @@
       "refs": [611, 612],
       "text": [
         ["Slide both grey blocks over the axle and pins.", "Keep the cross holes vertical."],
-        ["Tre begge grå koblinger på akselen og pinnene.", "Hold krysshullene loddrett."],
+        ["Tre begge de grå koblingene på akselen og pinnene.", "Hold krysshullene loddrett."],
         ["Наденьте серые детали на ось и штифты.", "Крестовые отверстия должны быть вертикальными."],
         ["Schiebe die grauen Verbinder über Achse und Stifte.", "Die Kreuzlöcher stehen senkrecht."]
       ],
@@ -340,8 +342,8 @@
       "id": "medium-right-key",
       "refs": [614],
       "text": [
-        ["Push through both blocks.", "Leave one stud at the top."],
-        ["Skyv gjennom begge koblingene.", "La én knott stikke opp."],
+        ["Push the axle through both blocks.", "Leave one stud at the top."],
+        ["Skyv akselen gjennom begge koblingene.", "La én knott stikke opp."],
         ["Вставьте ось в обе детали.", "Оставьте сверху длину в один модуль."],
         ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Noppe überstehen."]
       ],
@@ -486,7 +488,7 @@
       "id": "medium-pivot",
       "refs": [],
       "text": [
-        ["Slide outwards through both beams.", "Leave the sleeve inside.", "Leave two studs of grey axle outside."],
+        ["Slide the axle outwards through both beams.", "Leave the sleeve inside.", "Leave two studs of grey axle outside."],
         ["Tre akselen utover gjennom begge bjelkene.", "La hylsen stå på innsiden.", "La to knotter av den grå akselen stikke ut."],
         ["Вставьте ось изнутри через обе балки.", "Оставьте муфту внутри.", "Снаружи оставьте два модуля серой оси."],
         ["Schiebe die Achse von innen durch beide Balken.", "Die Hülse bleibt innen.", "Lass die graue Achse außen zwei Noppen überstehen."]
@@ -612,8 +614,8 @@
       "id": "medium-left-key",
       "refs": [626],
       "text": [
-        ["Push through both blocks.", "Leave one stud at the top."],
-        ["Skyv gjennom begge koblingene.", "La én knott stikke opp."],
+        ["Push the axle through both blocks.", "Leave one stud at the top."],
+        ["Skyv akselen gjennom begge koblingene.", "La én knott stikke opp."],
         ["Вставьте ось в обе детали.", "Оставьте сверху длину в один модуль."],
         ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Noppe überstehen."]
       ],
@@ -741,7 +743,7 @@
       "id": "medium-06",
       "refs": [633],
       "text": [
-        ["Slide the short end onto the axle.", "Turn the knob wheel gently until the long section points forward, parallel to the motor."],
+        ["Slide the short end onto the axle.", "Turn the knob wheel gently until the long section points forwards, parallel to the motor."],
         ["Tre den korte enden på akselen.", "Drei knasthjulet forsiktig til den lange armen peker fremover, parallelt med motoren."],
         ["Наденьте короткое плечо на ось.", "Осторожно поверните шестерню, чтобы длинное плечо смотрело вперёд параллельно мотору."],
         ["Schiebe das kurze Ende auf die Achse.", "Drehe das Knopfrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."]
@@ -801,7 +803,7 @@
       "refs": [635, 638],
       "text": [
         ["Insert both short axles up to their middle grooves."],
-        ["Sett inn begge korte akslene til sporene i midten."],
+        ["Sett inn begge de korte akslene til sporene i midten."],
         ["Вставьте обе короткие оси до средних канавок."],
         ["Stecke beide kurzen Achsen bis zur mittleren Nut ein."]
       ],
@@ -880,20 +882,33 @@
       "eye": [-1, -0.37, 0.96],
       "routes": ["feed"],
       "text": [
-        ["Rest the lift in front of the base. It is hidden here.", "Feed the loose plug through the front frame under the EV3.", "Guide the plug behind the white brace and out above the left wheel."],
-        ["Legg løfteren foran understellet. Den er skjult her.", "Tre den løse pluggen gjennom frontrammen under EV3.", "Før pluggen bak det hvite staget og ut over venstre hjul."],
-        ["Положите подъёмник перед шасси. Здесь он скрыт.", "Проденьте свободный штекер через переднюю раму под EV3.", "Проведите штекер за белой распоркой и выведите над левым колесом."],
-        ["Lege den Heber vor das Fahrgestell. Er ist hier ausgeblendet.", "Führe den freien Stecker durch den vorderen Rahmen unter den EV3.", "Führe den Stecker hinter der weißen Strebe über dem linken Rad heraus."]
+        ["Rest the lift in front of the base. It is hidden here.", "Feed the loose plug through the front frame under the EV3.", "Bring it out above the left wheel."],
+        ["Legg løfteren foran understellet. Den er skjult her.", "Tre den løse pluggen gjennom frontrammen under EV3.", "Før den ut over venstre hjul."],
+        ["Положите подъёмник перед шасси. Здесь он скрыт.", "Проденьте свободный штекер через переднюю раму под EV3.", "Выведите его над левым колесом."],
+        ["Lege den Heber vor das Fahrgestell. Er ist hier ausgeblendet.", "Führe den freien Stecker durch den vorderen Rahmen unter den EV3.", "Führe ihn über dem linken Rad heraus."]
+      ]
+    },
+    {
+      "id": "medium-turn",
+      "optional": 6,
+      "refs": [],
+      "eye": [0, -1, -0.029],
+      "routes": ["feed"],
+      "text": [
+        ["Look down from above. The EV3 and its battery are hidden here.", "Run the cable behind the white brace."],
+        ["Se ned ovenfra. EV3 og batteriet er skjult her.", "Legg kabelen bak det hvite staget."],
+        ["Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.", "Проложите кабель за белой распоркой."],
+        ["Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.", "Führe das Kabel hinter der weißen Strebe entlang."]
       ]
     },
     {
       "id": "medium-mount",
       "refs": [],
       "text": [
-        ["Pull the slack out above the left wheel as you slide the motor in.", "Align the side holes.", "Leave the plug loose and all four pin holes clear."],
-        ["Trekk ut slakken over venstre hjul mens du skyver motoren inn.", "Rett inn sidehullene.", "La pluggen være løs og alle fire pinnehullene frie."],
-        ["Вытягивайте кабель над левым колесом, пока вставляете мотор.", "Совместите боковые отверстия.", "Оставьте штекер и все четыре отверстия для штифтов свободными."],
-        ["Ziehe beim Einschieben des Motors das lose Kabel über dem linken Rad heraus.", "Richte die seitlichen Löcher aus.", "Lass den Stecker lose und alle vier Stiftlöcher frei."]
+        ["Slide the motor into the front frame.", "Pull the slack out above the left wheel as you go."],
+        ["Skyv motoren inn i frontrammen.", "Trekk ut slakken over venstre hjul samtidig."],
+        ["Вставьте мотор в переднюю раму.", "Одновременно вытягивайте кабель над левым колесом."],
+        ["Schiebe den Motor in den vorderen Rahmen.", "Ziehe dabei das lose Kabel über dem linken Rad heraus."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -912,6 +927,19 @@
         ]
       ],
       "routes": ["feed"]
+    },
+    {
+      "id": "medium-seated",
+      "optional": 6,
+      "refs": [],
+      "eye": [0, -1, -0.029],
+      "routes": ["held"],
+      "text": [
+        ["Look down from above. The EV3 and its battery are hidden here.", "Push the motor in until the side holes line up.", "Leave the plug loose and all four pin holes clear."],
+        ["Se ned ovenfra. EV3 og batteriet er skjult her.", "Skyv motoren inn til sidehullene ligger på linje.", "La pluggen være løs og alle fire pinnehullene frie."],
+        ["Посмотрите сверху. Блок EV3 и аккумулятор здесь скрыты.", "Вдвиньте мотор, чтобы боковые отверстия совпали.", "Оставьте штекер и все четыре отверстия для штифтов свободными."],
+        ["Schau von oben. Der EV3 und sein Akku sind hier ausgeblendet.", "Schiebe den Motor hinein, bis die seitlichen Löcher fluchten.", "Lass den Stecker lose und alle vier Stiftlöcher frei."]
+      ]
     },
     {
       "id": "medium-07",
@@ -987,6 +1015,16 @@
   ],
   "illustrations": {
     "medium-plug": {"plugs": ["device"]},
+    "medium-turn": {
+      "without": [73, 86],
+      "up": [0, 0.029, -1],
+      "window": [[-205, -156], [232, 155]]
+    },
+    "medium-seated": {
+      "without": [73, 86],
+      "up": [0, 0.029, -1],
+      "window": [[-205, -156], [205, 155]]
+    },
     "medium-08": {"plugs": ["port"]},
     "medium-mesh": {
       "mountedDepth": {

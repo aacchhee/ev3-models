@@ -10,6 +10,8 @@ Stable numbers in the LDraw files identify individual pieces. Edit `steps` to sp
 
 Use `roll` in degrees to rotate a view in the image plane. Set `fullInset` to keep the whole loose unit and its sockets in the second view. The `close` direction centres the picture on the joint and adds an orientation view. Step 138 uses `opposite` to show both outer entries into the sleeves and a single section through the seated bar.
 
+For a view through a covering part, list its IDs in `without`, turn the picture with `up` and set the visible area with `window` in LDraw units.
+
 For a cutaway, set `sectionView.eye` perpendicular to the shaft and `sectionView.up` towards the top of the inset. Step 69 looks up from the floor so that the sensor housing leaves the beam, sensor foot and lever visible around the axle.
 
 ## Leads
@@ -42,14 +44,14 @@ Compare regenerated images and data before replacing the reader files. Run `pyth
 
 ## Reading the visibility report
 
-The shared renderer checks socket visibility before adding the cutaway. It reports buried holes on steps 32–33 (pins through the underside frame), 69, 77 and 84 (the sensor carrier), 119 and 130 (the axle between the two halves of the bracket), and 144–145 (the two latches on each side). Check the marked outer openings in the main view and the seated tip in the side cutaway. The two parallel pins on the same side take the same depth. Recheck the entrance and seated length after moving either the support or the shaft.
+The shared renderer checks socket visibility before adding the cutaway. It reports buried holes on steps 32–33 (pins through the underside frame), 69, 77 and 84 (the sensor carrier), 119 and 130 (the axle between the two halves of the bracket), and 146–147 (the two latches on each side). Check the marked outer openings in the main view and the seated tip in the side cutaway. The two parallel pins on the same side take the same depth. Recheck the entrance and seated length after moving either the support or the shaft.
 
 ## Fit checks
 
-The model uses a 0.4 mm LDraw unit and a 20-unit stud pitch. Its 56 mm tyres and steel ball share one floor. The crossbar is the datum for lift travel. Measure from the illustrated position with the long white arms parallel to the motor. The identical knob wheels give a nominal one-to-one ratio. Clockwise shaft rotation seen from the output raises the fork. For the unpowered check in step 146 start at 0° and lift only to 45°. Stop immediately at any resistance. The CAD clearance test samples a wider arc up to 90° to examine the gear mesh. Do not run it down past the illustrated position. The arms intersect the sensor mounts by 25 degrees below it. The simulation samples the gears and nearby supports. It cannot measure motor backlash, cable stiffness or how much load the fork can carry.
+The model uses a 0.4 mm LDraw unit and a 20-unit stud pitch. Its 56 mm tyres and steel ball share one floor. The crossbar is the datum for lift travel. Measure from the illustrated position with the long white arms parallel to the motor. The identical knob wheels give a nominal one-to-one ratio. Clockwise shaft rotation seen from the output raises the fork. For the unpowered check in step 149 start at 0° and lift only to 45°. Stop immediately at any resistance. The CAD clearance test samples a wider arc up to 90° to examine the gear mesh. Do not run it down past the illustrated position. The arms intersect the sensor mounts by 25 degrees below it. The simulation samples the gears and nearby supports. It cannot measure motor backlash, cable stiffness or how much load the fork can carry.
 
 Before powering the model, verify that the ball rolls, the tyres spin without rubbing, the battery clicks in and the leads stay clear of all wheels. Check the gyro loop behind the mast and the downward sensor clearance. Move the unloaded fork gently to check the mesh and stop at any resistance.
 
-The lift lead goes in before the motor. At step 142 the top view hides the EV3 and pack to show the turn behind the left brace. Step 143 shows the seated bend.
+The lift lead goes in before the motor. Steps 143 and 145 look down with the EV3 and pack hidden. They show the turn behind the left brace and the bend once the motor is seated.
 
 With `--meshes`, `fit.py` compares every seated lead with every part and lead in the 52 supported builds. It then pushes the real plug straight into each socket in the order of the guide, with the other modules and their leads already in place, and keeps a line to each catch open. It slides the sensors, mast and lift on past the connected leads, passes the spare lift plug under the EV3 with its catch up, and swings the fork. The downward colour sensor has the least spare lead, about 6 mm. The drawn curves are one possible position. Measure the plugs and check the bend and slack on the build. Stop if a plug catches.

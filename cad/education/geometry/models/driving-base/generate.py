@@ -148,7 +148,7 @@ def connections_view(draw, dest, n, old, pulls, frame, spec, opts):
         if target is None:
             raise ValueError(f"Step {n}, no receiving hole at {point}")
         socket = socket_marks.Socket(i, rows[i][0], tuple(point), None)
-        rings.append((centre + 10*np.array(normal), normal, socket))
+        rings.append((shifts[i] + centre + 10*np.array(normal), normal, socket))
     meshes = [assembly.placed(draw.coloured(p+".dat")[0], m) + d
               for (p, c, m), d in zip(items, shifts)]
     whole = step.get("whole")
@@ -403,6 +403,10 @@ def render(groups, rows, output, selection, cover):
                     opts["up"] = np.sin(a)*right - np.cos(a)*down
                 if "width" in spec:
                     opts["W"] = spec["width"]
+                if "without" in spec:
+                    # Leave out the parts that cover the subject of a view from above.
+                    old = [parts[i] for i in f.before if i not in spec["without"]]
+                    opts.update(up=spec["up"], focus=spec["window"])
                 if spec.get("manual") or spec.get("mouths") or spec.get("wide") or spec.get("opposite"):
                     page = connections_view(draw, dest, n, old, pulls, f, spec, opts)
                 elif step["id"].endswith("-ready"):
@@ -433,21 +437,6 @@ def render(groups, rows, output, selection, cover):
                     panels = [connector(draw, f"lead{n}", end, route, parts, *[eyes[end]] if end in eyes else [])
                               for end in spec["plugs"]]
                     page = connectors(page, panels)
-                if step["id"] in ("medium-thread", "medium-mount"):
-                    # Look down through the brick and battery, with the forks
-                    # towards the bottom of the page. Show the final bend before
-                    # the red pins lock the motor in the front frame.
-                    threaded = step["id"] == "medium-thread"
-                    lead = plan["routes"]["feed" if threaded else "held"]
-                    visible = [(*parts[i], False) for i in f.assembled if i not in (73, 86)]
-                    visible.append((draw.tube(f"bend{n}", lead), lead["colour"], np.eye(4), True))
-                    eye = (0, -1, -.029)
-                    up = (0, .029, -1)
-                    w, h = 565, 435
-                    box = (-200, -156, 1.4) if threaded else (-182, -156, 1.9)
-                    data, _ = draw.raster(visible, eye, w, h, box, 2, up)
-                    inset = Image.fromarray(data.astype("uint8"))
-                    page = place(page, inset)
                 if step["id"] == "driving-base-13":
                     # Pivot the open pack about the two fixed tabs.
                     name, colour, seat = parts[86]
