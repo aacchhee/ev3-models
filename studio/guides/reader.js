@@ -1039,7 +1039,8 @@ function showParts() {
   if (el('partCard').open) el('partCard').close();
   const list=el('partsList');
   list.replaceChildren();
-  const groups=Object.entries(needs[section] || needs[version] || needs[guide] || {});
+  // A module's note goes before the version's, and both before the guide's own.
+  const groups=Object.entries((section!==guide && needs[section]) || needs[version] || needs[guide] || {});
   el('needsTitle').textContent=groups.length ? t('need-'+groups[0][0]) : '';
   for (const [group,rows] of groups) {
     const fold=group==='details';

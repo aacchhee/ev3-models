@@ -67,7 +67,7 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #references button,#printPage{font-size:.93rem;color:#125a51;background:none;border-color:transparent;text-decoration:underline;text-underline-offset:.18em}
 #references button:hover,#printPage:hover{background:#eef8f6}
 #toSteps{color:#125a51;border-color:#9bcbc5}
-@media(min-height:30rem){.stepBar{position:sticky;bottom:0;z-index:2}}
+@media(min-height:30rem),(orientation:landscape){.stepBar{position:sticky;bottom:0;z-index:2}}
 #toSteps{margin-top:.8rem}
 #drawings{max-width:53rem;display:grid;margin:1rem auto 0;gap:.75rem;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
 #drawings:has(>:nth-child(3)){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}
@@ -142,7 +142,7 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 }
 /* WebKit scales rem lengths with the root. On narrow screens enlarge the content
    directly so navigation and the step buttons remain usable at every zoom. */
-:root:not(.narrow-guide){zoom:var(--zoom)}
+@media screen{:root:not(.narrow-guide){zoom:var(--zoom)}}
 .narrow-guide main{padding-inline:.65rem}
 .narrow-guide :is(#guideContent,#needs,#frameHint,#projects,#variants,#summary,#guideWiring,
   #attribution,#cards,#pageDetail,#sheet),.narrow-guide #drawings>*{zoom:var(--zoom)}
@@ -440,7 +440,7 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 #largeDrawing .bar{flex:none}
 #detailScroll{min-height:0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-@media(max-height:29.99rem){.stepBar{position:relative}}
+@media(max-height:29.99rem) and (orientation:portrait){.stepBar{position:relative}}
 
 /* How sure we are: a colour, a shape and words, so the colour is never alone. */
 .mark{display:inline-flex;align-items:center;gap:.4rem;font-size:.9rem;font-weight:600;color:#273653}
@@ -513,16 +513,20 @@ html:not(.side) #drawings .lead{order:-1}
 :root:not(.narrow-guide) #workshop{padding-inline:calc(clamp(.7rem,2vw,1.2rem) / var(--zoom))}
 :root.side.compact-guide main,:root.side:not(.narrow-guide) #workshop{padding-inline:calc(.7rem / var(--zoom))}
 #drawings .lead{padding-inline:calc(.35rem / var(--zoom))}
-/* A phone held sideways: the drawing gets the height of the window, and beside the words
-   leaves room for the step buttons under it. */
+/* A phone held sideways: the drawing gets the height of the window, and the step buttons stay in
+   view. Beside the words they stand in the words' column, clear of the drawing. */
 @media(orientation:landscape) and (max-height:30rem){
-  #drawings{--lead:max(11rem,calc(var(--screen) - 4rem))}
-  .side #drawings{--lead:max(11rem,calc(var(--screen) - 6rem))}
+  #drawings{--lead:max(11rem,calc(var(--screen) - 5.5rem))}
+  .stepBar{padding-block:.25rem}
+  .side #workshop{grid-template-columns:minmax(0,1fr) 17rem;column-gap:.6rem}
+  .side #workshop>.stepBar{grid-column:2;grid-template-columns:auto minmax(0,1fr) auto}
+  .side .stepBar button,.side #stepNumber{min-width:2.75rem;padding:.35rem .2rem;font-size:.88rem}
   /* The rows above the drawing stand closer, so more of it is on the first screen. */
   .side main{padding-top:.25rem}
   .side #guideNav{margin-bottom:.25rem;padding-block:.1rem}
   .side #sure summary{height:2rem}
-  .side #workshop{margin-top:0;padding-top:0}
+  :root #workshop{margin-top:0;padding-top:0}
+  html:not(.side) #drawings>.lead{margin-top:0}
 }
 /* On an upright phone the drawing takes the whole width, and a tall one the height that is free. */
 @media(max-width:580px) and (orientation:portrait){
@@ -541,7 +545,6 @@ html:not(.side) #drawings .lead{order:-1}
 /* Step numbers, part boxes and cut-aways are printed into the corners of drawings, so the label stands above. */
 #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
 #drawings .lead>b{margin-inline:.15rem}
-.boxed #drawings .lead .plate{height:max(10rem,calc(var(--lead) - 1.6rem))}
 .side #drawings>.lead{align-self:start}
 /* A missing picture. */
 .missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}
@@ -617,7 +620,7 @@ h2+.grid{margin-top:0}
 #printSheet{display:none}
 @media print{
   @page{margin:10mm}
-  html:root{zoom:1;overflow:visible;background:white}
+  html:root{overflow:visible;background:white}
   body{background:white}
   body:has(>#printSheet)>:not(#printSheet){display:none!important}
   #printSheet{display:flex;flex-direction:column;gap:3mm;min-height:calc(100vh - 1mm);
@@ -652,15 +655,12 @@ h2+.grid{margin-top:0}
   #printSheet .printDetails img{width:100%;height:42mm;max-height:none;object-fit:contain}
   .printWords:empty{display:none}
   .printWords>*+*{margin-top:2.5mm}
-  .printNotes{font-size:10pt;line-height:1.25}
+  .printNotes{columns:2;column-gap:7mm;font-size:10pt;line-height:1.25}
   .printNotes :is(h2,h3){break-after:avoid}
   #printSheet .printPorts>div{display:flex;flex-wrap:wrap;gap:2mm 7mm}
   #printSheet .printPorts>div>div{display:flex;align-items:center;gap:2mm}
   #printSheet .printPorts b{display:grid;place-items:center;width:7mm;height:7mm;border:1.5px solid;border-radius:1.5mm}
   .printCredits{padding-top:1.5mm;border-top:1px solid #777;font-size:8pt;line-height:1.35;break-inside:avoid}
-}
-@media print and (orientation:portrait){
-  .printNotes{columns:2;column-gap:7mm}
 }
 @media print and (orientation:landscape){
   .printMain{flex-direction:row;gap:6mm}
