@@ -57,10 +57,10 @@
       "id": "color-down-01",
       "refs": [201, 202],
       "text": [
-        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two hole spacings outside."],
-        ["Velg én stilling for denne holderen til fargesensoren.", "Tre akselen inn i krysshullet.", "La to hullavstander stikke ut."],
-        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестовое отверстие.", "Снаружи ось выступает на два шага отверстий."],
-        ["Wähle eine Position für diese Farbsensorhalterung.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Lochabstände überstehen."]
+        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two studs outside."],
+        ["Velg én stilling for denne holderen til fargesensoren.", "Tre akselen inn i krysshullet.", "La to knotter stikke ut."],
+        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестовое отверстие.", "Оставьте снаружи длину в два модуля."],
+        ["Wähle eine Position für diese Farbsensorhalterung.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Noppen überstehen."]
       ],
       "eye": [1, -0.56, 0.84],
       "optional": 1,
