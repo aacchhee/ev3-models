@@ -109,6 +109,15 @@ def axle_section(file, section, new):
                 mask=Image.fromarray(mask.astype(np.uint8) * 255).resize(panel.size, Image.LANCZOS))
     with Image.open(file) as source:
         page = source.copy()
+    if section.get("extendHeader"):
+        # Leave the tray and the new side view level, without obscuring the build.
+        # Trays have different heights, especially where an axle has a length badge.
+        split = 110 + int(np.flatnonzero(np.all(np.asarray(page)[110:] == 255, axis=(1, 2)))[0])
+        extra = max(0, y + height + 22 - split)
+        extended = Image.new("RGB", (page.width, page.height + extra), "white")
+        extended.paste(page.crop((0, 0, page.width, split)))
+        extended.paste(page.crop((0, split, page.width, page.height)), (0, split + extra))
+        page = extended
     border = (x - 4, y - 4, x + width + 4, y + height + 4)
     if page.crop(border).getextrema() != ((255, 255),) * 3:
         raise ValueError("The axle detail would hide part of the main view")
@@ -232,19 +241,15 @@ def cable_detail(directory, frame, old, options, spec):
     half = np.asarray(spec["span"]) / 2
     w, h = spec["size"]
     new, arrows = [], []
-    if "held" in spec:
-        # Rear approach with the pin seated. Temporarily move the loose bend
-        # of B to the left so the connector can slide in below C.
+    if "move" in spec:
+        # Bring the block in just past the pin tip, under C. Both leads stay seated.
         _, block = frame.step["refs"]
         old = pieces([key for key in frame.assembled if key != block])
         new = [(*PARTS[block], spec["move"])]
         origin = PARTS[block][2][:3, 3]
         arrows = [(origin + spec["move"], origin + spec["target"])]
         left, right = (PLAN["routes"][key] for key in ("left", "right"))
-        points = list(left["points"])
-        points[-3] = spec["held"]
-        cables = [(leads.lead(route, PARTS), route["colour"], True)
-                  for route in (dict(left, points=points), right)]
+        cables = [(leads.lead(route, PARTS), route["colour"], True) for route in (left, right)]
         tags = spec["tags"]
     else:
         tags = [spec["tag"]]

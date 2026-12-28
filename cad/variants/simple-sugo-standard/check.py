@@ -39,6 +39,7 @@ def check_joints():
     required = {
         28: {10, 26, 33}, 34: {10, 26, 33}, 35: {10, 26, 33},
         38: {11, 36, 43}, 44: {11, 36, 43}, 45: {11, 36, 43},
+        73: {70, 72}, 96: {95, 97, 99}, 138: {135, 137},
         107: {62, 108}, 109: {106, 110}, 111: {108, 110},
         129: {103, 106, 112, 130, 132}, 131: {112, 130},
     }
@@ -47,6 +48,7 @@ def check_joints():
             raise ValueError(f"Check part {pin} against {holes}")
     # Axle limits in LDraw units include the small bevels at each end.
     for key, axis, ends in [(28, 0, [-210, -90]), (38, 0, [90, 210]),
+                            (73, 0, [-150, -110]), (96, 0, [-30, 30]), (138, 0, [110, 150]),
                             (111, 1, [10, 70]), (129, 0, [70, 170])]:
         part, _, m = PARTS[key]
         installed = placed(lib.pin_axis(part + ".dat"), m)
@@ -90,12 +92,29 @@ def check_cables():
         wheel = [key for key in stages["mount-wheels"].step["join"] if PARTS[key][2][0, 3] * centre[0] > 0]
         turning += [leads.scene([shape(key, rotation(angle, "x", centre)) for key in wheel])
                     for angle in range(0, 180, 15)]
+    # The side approach in step 29 must clear both leads at every position.
+    # Sample at half-LDU intervals, including the turn onto the pin.
+    approach = PLAN["drawing"]["support-pin"]["approach"]
+    move, target = (np.asarray(approach[k]) for k in ("move", "target"))
+    pin, block = stages["support-pin"].step["refs"]
+    zero = np.zeros(3)
+    paths = [(pin, target, zero), (block, move, target), (block, target, zero)]
+    sweeps = []
+    for key, start, stop in paths:
+        mesh = shape(key)
+        steps = int(np.ceil(2 * np.linalg.norm(start - stop)))
+        sweeps.append(leads.scene([mesh + delta for delta in np.linspace(start, stop, steps + 1)]))
     fitted = {}
     for name, route in PLAN["routes"].items():
         rings, plugs = leads.check(name, route, PARTS, whole)
         for other in turning + list(fitted.values()):
             if leads.gap(other, rings) <= .5:
                 raise ValueError(f"Cable {name} touches another cable, a wheel or the flag")
+        if name in ("left", "right"):
+            clearance = min(leads.gap(sweep, rings) for sweep in sweeps)
+            print(f"Support entry past {name}: {clearance:.2f} mm")
+            if clearance <= .5:
+                raise ValueError(f"Check the path of the support past {name}")
         fitted[name] = leads.scene(leads.solids(rings, plugs))
 
 
