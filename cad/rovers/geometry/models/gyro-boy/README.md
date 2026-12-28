@@ -19,7 +19,8 @@ At steps 93–97, hold leads 2 and 3 straight up above the gyro while fitting
 the long axle in front of them. At 98, bring both forwards over the axle
 between the blocks. Hold the ends up as the blue beam and both tread links
 go on. At 101, swing the ends high over the hinge and down the front.
-Keep both leads clear of the knob wheels. At 125 and 130 drape the drive
+LEGO page 77 shows both leads hanging behind the second tread link. Here they
+lie over it. Keep both leads clear of the knob wheels. At 125 and 130 drape the drive
 leads over the red collars, inside the posts. Keep any spare cable in loose
 curves away from the tyres. The coloured cables show positions for the leads
 as you work, including the two changes of grip before the joins.
@@ -34,6 +35,12 @@ At steps 149–153 and 175–179, fit the black ring from inside the opening,
 then snap on the fork. LEGO pages 84–85 and 100–101 show the red stop started
 early. Here it stays loose until the frame is on the shoulder, so its tip
 can enter the grey beam directly.
+
+LEGO finishes the robot's left side before the EV3 goes on and the right side
+after it. This guide does the reverse at steps 134–137 and 144–147, and fits
+the red bars to the left post first at 125. The LEGO pages linked there show
+the same work on the opposite side. The two posts at 115–122 and 126–133 link
+to the pages for their own side.
 
 ## Parts and ports
 

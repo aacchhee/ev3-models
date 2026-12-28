@@ -1578,7 +1578,7 @@
 
 ## 34 · The separate stand
 
-1. Push the white teeth onto the long axle.
+1. Push the white teeth onto the long axle, hollow sides inwards.
 2. Point them towards green and set the stand aside.
 
 :::
@@ -1587,7 +1587,7 @@
 
 ## 34 · Det løse stativet
 
-1. Skyv de hvite tennene på den lange akslingen.
+1. Skyv de hvite tennene på den lange akslingen med de hule sidene inn.
 2. La dem peke mot grønt og legg stativet til side.
 
 :::
@@ -1596,7 +1596,7 @@
 
 ## 34 · Отдельная подставка
 
-1. Наденьте белые зубцы на длинную ось.
+1. Наденьте белые зубцы на длинную ось полыми сторонами внутрь.
 2. Направьте их к зелёному краю и отложите подставку.
 
 :::
@@ -1605,7 +1605,7 @@
 
 ## 34 · Der separate Ständer
 
-1. Schiebe die weißen Zähne auf die lange Achse.
+1. Schiebe die weißen Zähne mit den hohlen Seiten nach innen auf die lange Achse.
 2. Richte sie zur grünen Seite und stelle den Ständer beiseite.
 
 :::
@@ -2308,8 +2308,9 @@
 
 ## 49 · Drive wheels
 
-1. Fit three black pins in the front row, farthest from the wheel axle.
-2. Fit a black pin and the short end of a long blue pin in the back row.
+1. Fit two black pins in the front row, farthest from the wheel axle.
+2. Leave the hole on the tyre side empty.
+3. In the back row, fit a long blue pin, short end first, between two black pins.
 
 :::
 
@@ -2317,8 +2318,9 @@
 
 ## 49 · Drivhjul
 
-1. Sett tre svarte pinner i fremre rad, lengst fra hjulakslingen.
-2. Sett en svart pinne og kortenden av en lang blå pinne i bakre rad.
+1. Sett to svarte pinner i fremre rad, lengst fra hjulakslingen.
+2. La hullet på dekksiden være tomt.
+3. Sett en lang blå pinne med kortenden først mellom to svarte pinner i bakre rad.
 
 :::
 
@@ -2326,8 +2328,9 @@
 
 ## 49 · Ведущие колёса
 
-1. Вставьте три чёрных штифта в передний ряд, дальний от оси колеса.
-2. В задний ряд вставьте чёрный штифт и короткий конец длинного синего.
+1. Вставьте два чёрных штифта в передний ряд, дальний от оси колеса.
+2. Отверстие со стороны шины оставьте пустым.
+3. В задний ряд между двумя чёрными штифтами вставьте длинный синий коротким концом.
 
 :::
 
@@ -2335,8 +2338,9 @@
 
 ## 49 · Antriebsräder
 
-1. Stecke drei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.
-2. Stecke hinten einen schwarzen Stift und das kurze Ende eines langen blauen ein.
+1. Stecke zwei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.
+2. Das Loch auf der Reifenseite bleibt leer.
+3. Stecke hinten einen langen blauen Stift mit dem kurzen Ende zwischen zwei schwarze.
 
 :::
 
@@ -2358,8 +2362,8 @@
 
 ## 50 · Drive wheels
 
-1. Fit the shorter beam over the blue and black pins at the back.
-2. Fit the longer beam over the three black pins at the front.
+1. Fit the end holes of the longer beam over the three pins at the back.
+2. Fit the end holes of the shorter beam over the two black pins at the front.
 3. Keep the free ends on the same side.
 
 :::
@@ -2368,8 +2372,8 @@
 
 ## 50 · Drivhjul
 
-1. Sett den korte bjelken på den blå og den svarte pinnen bak.
-2. Sett den lange bjelken på de tre svarte pinnene foran.
+1. Sett endehullene i den lange bjelken på de tre pinnene bak.
+2. Sett endehullene i den korte bjelken på de to svarte pinnene foran.
 3. La de frie endene peke samme vei.
 
 :::
@@ -2378,8 +2382,8 @@
 
 ## 50 · Ведущие колёса
 
-1. Наденьте короткую балку на синий и чёрный штифты сзади.
-2. Наденьте длинную балку на три чёрных штифта спереди.
+1. Наденьте длинную балку крайними отверстиями на три штифта сзади.
+2. Наденьте короткую балку крайними отверстиями на два чёрных штифта спереди.
 3. Свободные концы направлены в одну сторону.
 
 :::
@@ -2388,8 +2392,8 @@
 
 ## 50 · Antriebsräder
 
-1. Stecke den kürzeren Balken hinten auf den blauen und den schwarzen Stift.
-2. Stecke den längeren Balken vorne auf die drei schwarzen Stifte.
+1. Stecke den längeren Balken mit den Endlöchern hinten auf die drei Stifte.
+2. Stecke den kürzeren Balken mit den Endlöchern vorne auf die zwei schwarzen Stifte.
 3. Die freien Enden zeigen zur gleichen Seite.
 
 :::
@@ -3092,8 +3096,9 @@
 
 ## 65 · Drive wheels
 
-1. Fit three black pins in the front row, farthest from the wheel axle.
-2. Fit a black pin and the short end of a long blue pin in the back row.
+1. Fit two black pins in the front row, farthest from the wheel axle.
+2. Leave the hole on the tyre side empty.
+3. In the back row, fit a long blue pin, short end first, between two black pins.
 
 :::
 
@@ -3101,8 +3106,9 @@
 
 ## 65 · Drivhjul
 
-1. Sett tre svarte pinner i fremre rad, lengst fra hjulakslingen.
-2. Sett en svart pinne og kortenden av en lang blå pinne i bakre rad.
+1. Sett to svarte pinner i fremre rad, lengst fra hjulakslingen.
+2. La hullet på dekksiden være tomt.
+3. Sett en lang blå pinne med kortenden først mellom to svarte pinner i bakre rad.
 
 :::
 
@@ -3110,8 +3116,9 @@
 
 ## 65 · Ведущие колёса
 
-1. Вставьте три чёрных штифта в передний ряд, дальний от оси колеса.
-2. В задний ряд вставьте чёрный штифт и короткий конец длинного синего.
+1. Вставьте два чёрных штифта в передний ряд, дальний от оси колеса.
+2. Отверстие со стороны шины оставьте пустым.
+3. В задний ряд между двумя чёрными штифтами вставьте длинный синий коротким концом.
 
 :::
 
@@ -3119,8 +3126,9 @@
 
 ## 65 · Antriebsräder
 
-1. Stecke drei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.
-2. Stecke hinten einen schwarzen Stift und das kurze Ende eines langen blauen ein.
+1. Stecke zwei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.
+2. Das Loch auf der Reifenseite bleibt leer.
+3. Stecke hinten einen langen blauen Stift mit dem kurzen Ende zwischen zwei schwarze.
 
 :::
 
@@ -3196,7 +3204,7 @@
 
 ## 67 · Drive wheels
 
-1. Fit grey pins in the longer beam and black pins in the shorter one.
+1. Fit grey pins in the shorter beam and black pins in the longer one.
 2. Leave the centre holes free.
 
 :::
@@ -3205,7 +3213,7 @@
 
 ## 67 · Drivhjul
 
-1. Sett grå pinner i den lange bjelken og svarte i den korte.
+1. Sett grå pinner i den korte bjelken og svarte i den lange.
 2. La midthullene være åpne.
 
 :::
@@ -3214,7 +3222,7 @@
 
 ## 67 · Ведущие колёса
 
-1. Вставьте серые штифты в длинную балку, а чёрные в короткую.
+1. Вставьте серые штифты в короткую балку, а чёрные в длинную.
 2. Центральные отверстия оставьте свободными.
 
 :::
@@ -3223,7 +3231,7 @@
 
 ## 67 · Antriebsräder
 
-1. Stecke graue Stifte in den längeren und schwarze in den kürzeren Balken.
+1. Stecke graue Stifte in den kürzeren und schwarze in den längeren Balken.
 2. Lass die mittleren Löcher frei.
 
 :::
@@ -3245,7 +3253,7 @@
 ## 68 · Gyro and rear motor
 
 1. Slide a dark block onto the stop axle.
-2. Use the cross socket and leave one stud between the block and the end of the stop.
+2. Use the cross socket and push the block up to the stop.
 
 :::
 
@@ -3254,7 +3262,7 @@
 ## 68 · Gyrosensor og bakre motor
 
 1. Tre en mørk kloss på akslingen med stopper.
-2. Bruk krysshullet og la det være én enhet fra klossen til enden av stopperen.
+2. Bruk krysshullet og skyv klossen helt inn til stopperen.
 
 :::
 
@@ -3263,7 +3271,7 @@
 ## 68 · Гиродатчик и задний мотор
 
 1. Наденьте тёмный блок на ось с упором.
-2. Вставьте ось в крестообразное отверстие, оставив один модуль от блока до конца упора.
+2. Вставьте ось в крестообразное отверстие и сдвиньте блок вплотную к упору.
 
 :::
 
@@ -3272,7 +3280,7 @@
 ## 68 · Gyrosensor und hinterer Motor
 
 1. Schiebe einen dunklen Block auf die Achse mit Anschlag.
-2. Nutze das Kreuzloch und lass vom Block bis zum Ende des Anschlags eine Einheit frei.
+2. Nutze das Kreuzloch und schiebe den Block bis an den Anschlag.
 
 :::
 
@@ -3295,7 +3303,7 @@
 ## 69 · Gyro and rear motor
 
 1. Add the grey block, then the second dark one.
-2. Leave the tip flush with the lower block.
+2. Leave one stud of axle beyond the second block.
 3. The grey spacer keeps the dark blocks one stud apart.
 
 :::
@@ -3305,7 +3313,7 @@
 ## 69 · Gyrosensor og bakre motor
 
 1. Sett på den grå klossen, så den andre mørke.
-2. La spissen flukte med den nederste klossen.
+2. La én enhet av akslingen stikke ut etter den andre klossen.
 3. Den grå klossen holder én enhet mellom de mørke klossene.
 
 :::
@@ -3315,7 +3323,7 @@
 ## 69 · Гиродатчик и задний мотор
 
 1. Добавьте серый блок, затем второй тёмный.
-2. Конец оси вровень с нижним блоком.
+2. Оставьте один модуль оси за вторым блоком.
 3. Серый блок оставляет зазор в один модуль между тёмными блоками.
 
 :::
@@ -3325,7 +3333,7 @@
 ## 69 · Gyrosensor und hinterer Motor
 
 1. Stecke den grauen und dann den zweiten dunklen Block auf.
-2. Die Spitze schließt unten bündig ab.
+2. Hinter dem zweiten Block steht die Achse eine Einheit vor.
 3. Der graue Abstandhalter lässt eine Einheit Platz zwischen den dunklen Blöcken.
 
 :::
@@ -3553,7 +3561,7 @@
 ## 74 · Gyro and rear motor
 
 1. Slide a dark block onto the stop axle.
-2. Use the cross socket and leave one stud between the block and the end of the stop.
+2. Use the cross socket and push the block up to the stop.
 
 :::
 
@@ -3562,7 +3570,7 @@
 ## 74 · Gyrosensor og bakre motor
 
 1. Tre en mørk kloss på akslingen med stopper.
-2. Bruk krysshullet og la det være én enhet fra klossen til enden av stopperen.
+2. Bruk krysshullet og skyv klossen helt inn til stopperen.
 
 :::
 
@@ -3571,7 +3579,7 @@
 ## 74 · Гиродатчик и задний мотор
 
 1. Наденьте тёмный блок на ось с упором.
-2. Вставьте ось в крестообразное отверстие, оставив один модуль от блока до конца упора.
+2. Вставьте ось в крестообразное отверстие и сдвиньте блок вплотную к упору.
 
 :::
 
@@ -3580,7 +3588,7 @@
 ## 74 · Gyrosensor und hinterer Motor
 
 1. Schiebe einen dunklen Block auf die Achse mit Anschlag.
-2. Nutze das Kreuzloch und lass vom Block bis zum Ende des Anschlags eine Einheit frei.
+2. Nutze das Kreuzloch und schiebe den Block bis an den Anschlag.
 
 :::
 
@@ -3603,7 +3611,7 @@
 ## 75 · Gyro and rear motor
 
 1. Add the grey block, then the second dark one.
-2. Leave the tip flush with the lower block.
+2. Leave one stud of axle beyond the second block.
 3. The grey spacer keeps the dark blocks one stud apart.
 
 :::
@@ -3613,7 +3621,7 @@
 ## 75 · Gyrosensor og bakre motor
 
 1. Sett på den grå klossen, så den andre mørke.
-2. La spissen flukte med den nederste klossen.
+2. La én enhet av akslingen stikke ut etter den andre klossen.
 3. Den grå klossen holder én enhet mellom de mørke klossene.
 
 :::
@@ -3623,7 +3631,7 @@
 ## 75 · Гиродатчик и задний мотор
 
 1. Добавьте серый блок, затем второй тёмный.
-2. Конец оси вровень с нижним блоком.
+2. Оставьте один модуль оси за вторым блоком.
 3. Серый блок оставляет зазор в один модуль между тёмными блоками.
 
 :::
@@ -3633,7 +3641,7 @@
 ## 75 · Gyrosensor und hinterer Motor
 
 1. Stecke den grauen und dann den zweiten dunklen Block auf.
-2. Die Spitze schließt unten bündig ab.
+2. Hinter dem zweiten Block steht die Achse eine Einheit vor.
 3. Der graue Abstandhalter lässt eine Einheit Platz zwischen den dunklen Blöcken.
 
 :::
@@ -4398,7 +4406,7 @@
 
 ## 91 · Gyro and rear motor
 
-1. Push a white tooth onto each end.
+1. Push a white tooth onto each end, hollow side inwards.
 2. Point both teeth towards the red button.
 
 :::
@@ -4407,7 +4415,7 @@
 
 ## 91 · Gyrosensor og bakre motor
 
-1. Sett en hvit tann på hver ende.
+1. Sett en hvit tann på hver ende med den hule siden inn.
 2. La begge peke mot den røde knappen.
 
 :::
@@ -4416,7 +4424,7 @@
 
 ## 91 · Гиродатчик и задний мотор
 
-1. Наденьте по белому зубцу на оба конца.
+1. Наденьте по белому зубцу на оба конца полой стороной внутрь.
 2. Направьте их к красной кнопке.
 
 :::
@@ -4425,7 +4433,7 @@
 
 ## 91 · Gyrosensor und hinterer Motor
 
-1. Schiebe auf jedes Ende einen weißen Zahn.
+1. Schiebe auf jedes Ende einen weißen Zahn, die hohle Seite nach innen.
 2. Beide zeigen zum roten Knopf.
 
 :::
@@ -4898,7 +4906,7 @@
 
 ## 101 · Gyro and rear motor
 
-1. Keep 2 and 3 up as you clip on the second link and fold it down.
+1. Keep 2 and 3 up as you clip on the second link, grooves outwards, and fold it down.
 2. Swing both ends forward high over the hinge.
 3. Drape them over the links, clear of the hinge and the tyres.
 
@@ -4908,7 +4916,7 @@
 
 ## 101 · Gyrosensor og bakre motor
 
-1. Hold 2 og 3 oppe mens du klikker på det andre leddet og bretter det ned.
+1. Hold 2 og 3 oppe mens du klikker på det andre leddet med rillene ut og bretter det ned.
 2. Før begge endene frem i en høy bue over hengslet.
 3. Legg dem over leddene, unna hengslet og dekkene.
 
@@ -4918,7 +4926,7 @@
 
 ## 101 · Гиродатчик и задний мотор
 
-1. Удерживая кабели 2 и 3 вверху, защёлкните второе звено и отогните его вниз.
+1. Удерживая кабели 2 и 3 вверху, защёлкните второе звено рёбрами наружу и отогните его вниз.
 2. Перенесите оба конца вперёд по высокой дуге над шарниром.
 3. Уложите их поверх звеньев, не задевая шарнир и шины.
 
@@ -4928,7 +4936,7 @@
 
 ## 101 · Gyrosensor und hinterer Motor
 
-1. Halte 2 und 3 hoch, während du das zweite Glied anklipst und nach unten klappst.
+1. Halte 2 und 3 hoch, während du das zweite Glied mit den Rillen nach außen anklipst und nach unten klappst.
 2. Schwenke beide Enden in einem hohen Bogen über das Gelenk nach vorn.
 3. Lege sie über die Glieder, weg von Gelenk und Reifen.
 
@@ -5622,7 +5630,7 @@
 
 :::
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ::: {.views}
 
@@ -5672,7 +5680,7 @@
 
 :::
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ::: {.views}
 
@@ -5689,7 +5697,7 @@
 ## 117 · Tilted EV3 brick
 
 1. Put the grey pin with a hole in the first round hole beside the cross at the short end.
-2. Keep the round opening vertical and leave the outer end free.
+2. Turn its hole in line with the short end and leave the outer end free.
 
 :::
 
@@ -5698,7 +5706,7 @@
 ## 117 · Skrå EV3-kloss
 
 1. Sett den grå pinnen med hull i det første runde hullet ved krysset på kortsiden.
-2. La det runde hullet gå loddrett og la den ytre enden være fri.
+2. Vri hullet i pinnen på linje med kortsiden og la den ytre enden være fri.
 
 :::
 
@@ -5707,7 +5715,7 @@
 ## 117 · Наклонный блок EV3
 
 1. Вставьте серый штифт с отверстием в первое круглое отверстие у креста на коротком конце.
-2. Направьте круглое отверстие вертикально и оставьте внешний конец свободным.
+2. Поверните отверстие штифта вдоль короткого конца и оставьте внешний конец свободным.
 
 :::
 
@@ -5716,11 +5724,11 @@
 ## 117 · Geneigter EV3-Stein
 
 1. Stecke den grauen Stift mit Loch in das erste runde Loch neben dem Kreuz am kurzen Ende.
-2. Richte das runde Loch senkrecht aus und lass das äußere Ende frei.
+2. Drehe das Loch im Stift in Richtung des kurzen Endes und lass das äußere Ende frei.
 
 :::
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ::: {.views}
 
@@ -5768,7 +5776,7 @@
 
 :::
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ::: {.views}
 
@@ -5822,7 +5830,7 @@
 
 :::
 
-[LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=70)
+[LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=74)
 
 ::: {.views}
 
@@ -5872,7 +5880,7 @@
 
 :::
 
-[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
+[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
 
 ::: {.views}
 
@@ -5916,7 +5924,7 @@
 
 :::
 
-[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
+[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
 
 ::: {.views}
 
@@ -5964,7 +5972,7 @@
 
 :::
 
-[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
+[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
 
 ::: {.views}
 
@@ -6166,7 +6174,7 @@
 
 :::
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ::: {.views}
 
@@ -6216,7 +6224,7 @@
 
 :::
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ::: {.views}
 
@@ -6233,7 +6241,7 @@
 ## 128 · Tilted EV3 brick
 
 1. Put the grey pin with a hole in the first round hole beside the cross at the short end.
-2. Keep the round opening vertical and leave the outer end free.
+2. Turn its hole in line with the short end and leave the outer end free.
 
 :::
 
@@ -6242,7 +6250,7 @@
 ## 128 · Skrå EV3-kloss
 
 1. Sett den grå pinnen med hull i det første runde hullet ved krysset på kortsiden.
-2. La det runde hullet gå loddrett og la den ytre enden være fri.
+2. Vri hullet i pinnen på linje med kortsiden og la den ytre enden være fri.
 
 :::
 
@@ -6251,7 +6259,7 @@
 ## 128 · Наклонный блок EV3
 
 1. Вставьте серый штифт с отверстием в первое круглое отверстие у креста на коротком конце.
-2. Направьте круглое отверстие вертикально и оставьте внешний конец свободным.
+2. Поверните отверстие штифта вдоль короткого конца и оставьте внешний конец свободным.
 
 :::
 
@@ -6260,11 +6268,11 @@
 ## 128 · Geneigter EV3-Stein
 
 1. Stecke den grauen Stift mit Loch in das erste runde Loch neben dem Kreuz am kurzen Ende.
-2. Richte das runde Loch senkrecht aus und lass das äußere Ende frei.
+2. Drehe das Loch im Stift in Richtung des kurzen Endes und lass das äußere Ende frei.
 
 :::
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ::: {.views}
 
@@ -6316,7 +6324,7 @@
 
 :::
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ::: {.views}
 
@@ -6370,7 +6378,7 @@
 
 :::
 
-[LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=74)
+[LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=70)
 
 ::: {.views}
 
@@ -6420,7 +6428,7 @@
 
 :::
 
-[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
+[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
 
 ::: {.views}
 
@@ -6464,7 +6472,7 @@
 
 :::
 
-[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
+[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
 
 ::: {.views}
 
@@ -6512,7 +6520,7 @@
 
 :::
 
-[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
+[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
 
 ::: {.views}
 

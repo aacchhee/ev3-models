@@ -8,7 +8,7 @@ From step 66 a helper holds the robot upright while you work.
 
 ![Gyro Boy](../../../../../robots/gyro-boy/guide/cover.webp)
 
-Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Some steps are in a different order and the cables follow different paths.
+Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Some steps are in a different order and the cables follow different paths. For steps 125, 134–137 and 144–147, the linked LEGO pages show the same work on the opposite side of the robot.
 
 [LEGO guide](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us) · [Credits](CREDITS.md) · [Drawing licence](https://creativecommons.org/licenses/by-sa/4.0/)
 · [Parts](PARTS.md) · [Rebuild and check](README.md)
@@ -327,7 +327,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![34](../../../../../robots/gyro-boy/guide/34.webp)
 
-1. Push the white teeth onto the long axle.
+1. Push the white teeth onto the long axle, hollow sides inwards.
 2. Point them towards green and set the stand aside.
 
 [LEGO 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=19)
@@ -476,8 +476,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![49 · +](../../../../../robots/gyro-boy/guide/49-d.webp)
 
-1. Fit three black pins in the front row, farthest from the wheel axle.
-2. Fit a black pin and the short end of a long blue pin in the back row.
+1. Fit two black pins in the front row, farthest from the wheel axle.
+2. Leave the hole on the tyre side empty.
+3. In the back row, fit a long blue pin, short end first, between two black pins.
 
 [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=28)
 
@@ -485,8 +486,8 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![50](../../../../../robots/gyro-boy/guide/50.webp)
 
-1. Fit the shorter beam over the blue and black pins at the back.
-2. Fit the longer beam over the three black pins at the front.
+1. Fit the end holes of the longer beam over the three pins at the back.
+2. Fit the end holes of the shorter beam over the two black pins at the front.
 3. Keep the free ends on the same side.
 
 [LEGO 29](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=29)
@@ -633,8 +634,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![65 · +](../../../../../robots/gyro-boy/guide/65-d.webp)
 
-1. Fit three black pins in the front row, farthest from the wheel axle.
-2. Fit a black pin and the short end of a long blue pin in the back row.
+1. Fit two black pins in the front row, farthest from the wheel axle.
+2. Leave the hole on the tyre side empty.
+3. In the back row, fit a long blue pin, short end first, between two black pins.
 
 [LEGO 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=38)
 
@@ -654,7 +656,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![67](../../../../../robots/gyro-boy/guide/67.webp)
 
-1. Fit grey pins in the longer beam and black pins in the shorter one.
+1. Fit grey pins in the shorter beam and black pins in the longer one.
 2. Leave the centre holes free.
 
 [LEGO 40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=40)
@@ -668,7 +670,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ![68 · +](../../../../../robots/gyro-boy/guide/68-d.webp)
 
 1. Slide a dark block onto the stop axle.
-2. Use the cross socket and leave one stud between the block and the end of the stop.
+2. Use the cross socket and push the block up to the stop.
 
 [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=42)
 
@@ -679,7 +681,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ![69 · +](../../../../../robots/gyro-boy/guide/69-d.webp)
 
 1. Add the grey block, then the second dark one.
-2. Leave the tip flush with the lower block.
+2. Leave one stud of axle beyond the second block.
 3. The grey spacer keeps the dark blocks one stud apart.
 
 [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=42)
@@ -733,7 +735,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ![74 · +](../../../../../robots/gyro-boy/guide/74-d.webp)
 
 1. Slide a dark block onto the stop axle.
-2. Use the cross socket and leave one stud between the block and the end of the stop.
+2. Use the cross socket and push the block up to the stop.
 
 [LEGO 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=44)
 
@@ -744,7 +746,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 ![75 · +](../../../../../robots/gyro-boy/guide/75-d.webp)
 
 1. Add the grey block, then the second dark one.
-2. Leave the tip flush with the lower block.
+2. Leave one stud of axle beyond the second block.
 3. The grey spacer keeps the dark blocks one stud apart.
 
 [LEGO 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=44)
@@ -904,7 +906,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![91](../../../../../robots/gyro-boy/guide/91.webp)
 
-1. Push a white tooth onto each end.
+1. Push a white tooth onto each end, hollow side inwards.
 2. Point both teeth towards the red button.
 
 [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=53) · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=54)
@@ -1007,7 +1009,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![101 · +](../../../../../robots/gyro-boy/guide/101-d.webp)
 
-1. Keep 2 and 3 up as you clip on the second link and fold it down.
+1. Keep 2 and 3 up as you clip on the second link, grooves outwards, and fold it down.
 2. Swing both ends forward high over the hinge.
 3. Drape them over the links, clear of the hinge and the tyres.
 
@@ -1155,7 +1157,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Fit the two black pins and long blue pin into the grey bent beam.
 2. The short end of the blue pin goes into the beam.
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ### 116
 
@@ -1164,16 +1166,16 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Fit the tan pin below the blue one, cross end first.
 2. Push the black T beam onto both black pins.
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ### 117
 
 ![117](../../../../../robots/gyro-boy/guide/117.webp)
 
 1. Put the grey pin with a hole in the first round hole beside the cross at the short end.
-2. Keep the round opening vertical and leave the outer end free.
+2. Turn its hole in line with the short end and leave the outer end free.
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ### 118
 
@@ -1184,7 +1186,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Press the post onto the black T beam on the medium motor.
 2. Check that the pins seat fully.
 
-[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
 
 ### 119
 
@@ -1196,7 +1198,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 2. Guide D up inside the post.
 3. Have your helper hold it high behind the post.
 
-[LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=70)
+[LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=74)
 
 ### 120
 
@@ -1205,7 +1207,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Insert the red pin one hole from the bend on the longer arm.
 2. Insert both black pins from the opposite side.
 
-[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
+[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
 
 ### 121
 
@@ -1213,7 +1215,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 1. Insert the blue axle pin in the upper hole, cross end first.
 
-[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
+[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
 
 ### 122
 
@@ -1222,7 +1224,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Keep D inside the post, away from the upper hole.
 2. Fit the lower cross hole onto the long axle and the upper pin into the post.
 
-[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
+[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
 
 ### 123
 
@@ -1267,7 +1269,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Fit the two black pins and long blue pin into the grey bent beam.
 2. The short end of the blue pin goes into the beam.
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ### 127
 
@@ -1276,16 +1278,16 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Fit the tan pin below the blue one, cross end first.
 2. Push the black T beam onto both black pins.
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ### 128
 
 ![128](../../../../../robots/gyro-boy/guide/128.webp)
 
 1. Put the grey pin with a hole in the first round hole beside the cross at the short end.
-2. Keep the round opening vertical and leave the outer end free.
+2. Turn its hole in line with the short end and leave the outer end free.
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ### 129
 
@@ -1297,7 +1299,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 2. Align the blue and tan pins with the black T beam on the medium motor.
 3. Press the post straight in.
 
-[LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+[LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
 
 ### 130
 
@@ -1309,7 +1311,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 2. Guide A up inside the new post and over both red collars by it.
 3. Let the end hang behind the motor.
 
-[LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=74)
+[LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=70)
 
 ### 131
 
@@ -1318,7 +1320,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Insert the red pin one hole from the bend on the longer arm.
 2. Insert both black pins from the opposite side.
 
-[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
+[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
 
 ### 132
 
@@ -1326,7 +1328,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 1. Insert the blue axle pin in the upper hole, cross end first.
 
-[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
+[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
 
 ### 133
 
@@ -1335,7 +1337,7 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 1. Keep A inside the post, away from the upper hole.
 2. Fit the lower cross hole onto the long axle and the upper pin into the post.
 
-[LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
+[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
 
 ### 134
 

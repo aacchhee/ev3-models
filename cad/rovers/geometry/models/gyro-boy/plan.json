@@ -6,10 +6,10 @@
   "url": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us",
   "designer": "LEGO Education",
   "credit": [
-   "Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Some steps are in a different order and the cables follow different paths.",
-   "Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Noen trinn har fått ny rekkefølge, og kablene er lagt på en annen måte.",
-   "Оригинальная модель LEGO. Иллюстрации заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Изменены порядок некоторых шагов и прокладка кабелей.",
-   "Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Die Reihenfolge einiger Schritte und die Kabelführung wurden geändert."
+   "Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Some steps are in a different order and the cables follow different paths. For steps 125, 134–137 and 144–147, the linked LEGO pages show the same work on the opposite side of the robot.",
+   "Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Noen trinn har fått ny rekkefølge, og kablene er lagt på en annen måte. For trinn 125, 134–137 og 144–147 viser LEGO-sidene samme arbeid på motsatt side av roboten.",
+   "Оригинальная модель LEGO. Иллюстрации заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Изменены порядок некоторых шагов и прокладка кабелей. Для шагов 125, 134–137 и 144–147 страницы LEGO показывают ту же работу на противоположной стороне робота.",
+   "Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Die Reihenfolge einiger Schritte und die Kabelführung wurden geändert. Bei den Schritten 125, 134–137 und 144–147 zeigen die LEGO-Seiten dieselbe Arbeit auf der gegenüberliegenden Seite des Roboters."
   ],
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "boxed": true,
@@ -470,25 +470,25 @@
   "rear-rails": "67",
   "rear-stops": "67",
   "rear-mount": "68",
-  "right-post": "69",
-  "right-post-tee": "69",
-  "right-post-eye": "69",
-  "right-upright": "69",
-  "right-drive": "70",
-  "right-link": "71",
-  "right-upper-pin": "71",
-  "right-slope": "71",
+  "right-post": "73",
+  "right-post-tee": "73",
+  "right-post-eye": "73",
+  "right-upright": "73",
+  "right-drive": "74",
+  "right-link": "75",
+  "right-upper-pin": "75",
+  "right-slope": "75",
   "bridges": "72",
   "bridge-two": "72",
   "bridge-mount": "72",
-  "left-post": "73",
-  "left-post-tee": "73",
-  "left-post-eye": "73",
-  "left-upright": "73",
-  "left-drive": "74",
-  "left-link": "75",
-  "left-upper-pin": "75",
-  "left-slope": "75",
+  "left-post": "69",
+  "left-post-tee": "69",
+  "left-post-eye": "69",
+  "left-upright": "69",
+  "left-drive": "70",
+  "left-link": "71",
+  "left-upper-pin": "71",
+  "left-slope": "71",
   "left-rail": "75",
   "left-grey": "76",
   "left-white": "77",
@@ -1777,63 +1777,63 @@
     ],
     [
      3.2,
-     -232.1,
-     -18.2
+     -231.8,
+     -17.9
     ],
     [
-     1.4,
+     1.6,
      -248.2,
      -8.4
     ],
     [
-     0.2,
-     -253.7,
+     0.5,
+     -253.6,
      3.9
     ],
     [
-     4,
-     -255,
-     26
+     4.2,
+     -255.3,
+     25.9
     ],
     [
-     12,
-     -257.5,
-     55
+     11.9,
+     -257.2,
+     55.1
     ],
     [
-     13,
-     -255.2,
-     106
+     13.1,
+     -260.2,
+     108.7
     ],
     [
      15,
-     -243,
-     148.1
+     -245.6,
+     151.4
     ],
     [
-     31,
+     30.9,
      -197.1,
-     166.1
+     166.2
     ],
     [
-     47,
+     47.1,
      -140,
-     169
+     169.2
     ],
     [
-     63,
+     63.2,
      -83,
-     169
+     169.2
     ],
     [
-     69,
+     69.1,
      -44,
-     164.9
+     165
     ],
     [
-     74,
+     74.2,
      -5.8,
-     162.9
+     162.6
     ]
    ],
    "colour": 4,
@@ -1865,12 +1865,12 @@
     [
      0,
      -156,
-     -92
+     -91.9
     ],
     [
      0,
-     -163,
-     -80
+     -162.9,
+     -79.9
     ],
     [
      0,
@@ -1879,73 +1879,73 @@
     ],
     [
      0,
-     -207,
-     -43
+     -206.9,
+     -42.7
     ],
     [
      0,
-     -232,
-     -37
+     -232.1,
+     -37.2
     ],
     [
      0,
-     -255.5,
-     -24
-    ],
-    [
-     0,
-     -262.6,
-     -4
+     -255.8,
+     -24.3
     ],
     [
      0,
      -262.8,
+     -4
+    ],
+    [
+     0.1,
+     -262.8,
      12
     ],
     [
-     -5,
-     -262.6,
-     30
+     -4.9,
+     -262.9,
+     30.1
     ],
     [
-     -12,
-     -262,
-     55
+     -12.6,
+     -262.1,
+     54.9
     ],
     [
-     -13,
-     -255.2,
-     106
+     -12.6,
+     -261.4,
+     109
     ],
     [
-     -15,
-     -243,
-     148
+     -14.4,
+     -245.7,
+     150.2
     ],
     [
-     -31,
+     -31.1,
      -197,
-     166
+     165.9
     ],
     [
      -47,
      -140,
-     169
+     168.9
     ],
     [
-     -63,
+     -62.9,
      -83,
-     169
+     168.9
     ],
     [
-     -69,
+     -69.1,
      -44,
      165.1
     ],
     [
-     -71.9,
-     -19.9,
-     162.9
+     -71.8,
+     -20.8,
+     162.8
     ]
    ],
    "colour": 901,
@@ -6362,6 +6362,7 @@
     -1
    ],
    "also": [
+    68,
     69
    ],
    "narrow": true,
@@ -6384,6 +6385,7 @@
     -1
    ],
    "also": [
+    92,
     93
    ],
    "narrow": true,
@@ -8375,19 +8377,19 @@
    ],
    "text": [
     [
-     "Push the white teeth onto the long axle.",
+     "Push the white teeth onto the long axle, hollow sides inwards.",
      "Point them towards green and set the stand aside."
     ],
     [
-     "Skyv de hvite tennene på den lange akslingen.",
+     "Skyv de hvite tennene på den lange akslingen med de hule sidene inn.",
      "La dem peke mot grønt og legg stativet til side."
     ],
     [
-     "Наденьте белые зубцы на длинную ось.",
+     "Наденьте белые зубцы на длинную ось полыми сторонами внутрь.",
      "Направьте их к зелёному краю и отложите подставку."
     ],
     [
-     "Schiebe die weißen Zähne auf die lange Achse.",
+     "Schiebe die weißen Zähne mit den hohlen Seiten nach innen auf die lange Achse.",
      "Richte sie zur grünen Seite und stelle den Ständer beiseite."
     ]
    ],
@@ -9470,20 +9472,24 @@
    ],
    "text": [
     [
-     "Fit three black pins in the front row, farthest from the wheel axle.",
-     "Fit a black pin and the short end of a long blue pin in the back row."
+     "Fit two black pins in the front row, farthest from the wheel axle.",
+     "Leave the hole on the tyre side empty.",
+     "In the back row, fit a long blue pin, short end first, between two black pins."
     ],
     [
-     "Sett tre svarte pinner i fremre rad, lengst fra hjulakslingen.",
-     "Sett en svart pinne og kortenden av en lang blå pinne i bakre rad."
+     "Sett to svarte pinner i fremre rad, lengst fra hjulakslingen.",
+     "La hullet på dekksiden være tomt.",
+     "Sett en lang blå pinne med kortenden først mellom to svarte pinner i bakre rad."
     ],
     [
-     "Вставьте три чёрных штифта в передний ряд, дальний от оси колеса.",
-     "В задний ряд вставьте чёрный штифт и короткий конец длинного синего."
+     "Вставьте два чёрных штифта в передний ряд, дальний от оси колеса.",
+     "Отверстие со стороны шины оставьте пустым.",
+     "В задний ряд между двумя чёрными штифтами вставьте длинный синий коротким концом."
     ],
     [
-     "Stecke drei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.",
-     "Stecke hinten einen schwarzen Stift und das kurze Ende eines langen blauen ein."
+     "Stecke zwei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.",
+     "Das Loch auf der Reifenseite bleibt leer.",
+     "Stecke hinten einen langen blauen Stift mit dem kurzen Ende zwischen zwei schwarze."
     ]
    ],
    "pull": [
@@ -9566,23 +9572,23 @@
    ],
    "text": [
     [
-     "Fit the shorter beam over the blue and black pins at the back.",
-     "Fit the longer beam over the three black pins at the front.",
+     "Fit the end holes of the longer beam over the three pins at the back.",
+     "Fit the end holes of the shorter beam over the two black pins at the front.",
      "Keep the free ends on the same side."
     ],
     [
-     "Sett den korte bjelken på den blå og den svarte pinnen bak.",
-     "Sett den lange bjelken på de tre svarte pinnene foran.",
+     "Sett endehullene i den lange bjelken på de tre pinnene bak.",
+     "Sett endehullene i den korte bjelken på de to svarte pinnene foran.",
      "La de frie endene peke samme vei."
     ],
     [
-     "Наденьте короткую балку на синий и чёрный штифты сзади.",
-     "Наденьте длинную балку на три чёрных штифта спереди.",
+     "Наденьте длинную балку крайними отверстиями на три штифта сзади.",
+     "Наденьте короткую балку крайними отверстиями на два чёрных штифта спереди.",
      "Свободные концы направлены в одну сторону."
     ],
     [
-     "Stecke den kürzeren Balken hinten auf den blauen und den schwarzen Stift.",
-     "Stecke den längeren Balken vorne auf die drei schwarzen Stifte.",
+     "Stecke den längeren Balken mit den Endlöchern hinten auf die drei Stifte.",
+     "Stecke den kürzeren Balken mit den Endlöchern vorne auf die zwei schwarzen Stifte.",
      "Die freien Enden zeigen zur gleichen Seite."
     ]
    ],
@@ -10420,20 +10426,24 @@
    ],
    "text": [
     [
-     "Fit three black pins in the front row, farthest from the wheel axle.",
-     "Fit a black pin and the short end of a long blue pin in the back row."
+     "Fit two black pins in the front row, farthest from the wheel axle.",
+     "Leave the hole on the tyre side empty.",
+     "In the back row, fit a long blue pin, short end first, between two black pins."
     ],
     [
-     "Sett tre svarte pinner i fremre rad, lengst fra hjulakslingen.",
-     "Sett en svart pinne og kortenden av en lang blå pinne i bakre rad."
+     "Sett to svarte pinner i fremre rad, lengst fra hjulakslingen.",
+     "La hullet på dekksiden være tomt.",
+     "Sett en lang blå pinne med kortenden først mellom to svarte pinner i bakre rad."
     ],
     [
-     "Вставьте три чёрных штифта в передний ряд, дальний от оси колеса.",
-     "В задний ряд вставьте чёрный штифт и короткий конец длинного синего."
+     "Вставьте два чёрных штифта в передний ряд, дальний от оси колеса.",
+     "Отверстие со стороны шины оставьте пустым.",
+     "В задний ряд между двумя чёрными штифтами вставьте длинный синий коротким концом."
     ],
     [
-     "Stecke drei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.",
-     "Stecke hinten einen schwarzen Stift und das kurze Ende eines langen blauen ein."
+     "Stecke zwei schwarze Stifte in die vordere Reihe, am weitesten von der Radachse entfernt.",
+     "Das Loch auf der Reifenseite bleibt leer.",
+     "Stecke hinten einen langen blauen Stift mit dem kurzen Ende zwischen zwei schwarze."
     ]
    ],
    "pull": [
@@ -10626,19 +10636,19 @@
    ],
    "text": [
     [
-     "Fit grey pins in the longer beam and black pins in the shorter one.",
+     "Fit grey pins in the shorter beam and black pins in the longer one.",
      "Leave the centre holes free."
     ],
     [
-     "Sett grå pinner i den lange bjelken og svarte i den korte.",
+     "Sett grå pinner i den korte bjelken og svarte i den lange.",
      "La midthullene være åpne."
     ],
     [
-     "Вставьте серые штифты в длинную балку, а чёрные в короткую.",
+     "Вставьте серые штифты в короткую балку, а чёрные в длинную.",
      "Центральные отверстия оставьте свободными."
     ],
     [
-     "Stecke graue Stifte in den längeren und schwarze in den kürzeren Balken.",
+     "Stecke graue Stifte in den kürzeren und schwarze in den längeren Balken.",
      "Lass die mittleren Löcher frei."
     ]
    ],
@@ -10722,19 +10732,19 @@
    "text": [
     [
      "Slide a dark block onto the stop axle.",
-     "Use the cross socket and leave one stud between the block and the end of the stop."
+     "Use the cross socket and push the block up to the stop."
     ],
     [
      "Tre en mørk kloss på akslingen med stopper.",
-     "Bruk krysshullet og la det være én enhet fra klossen til enden av stopperen."
+     "Bruk krysshullet og skyv klossen helt inn til stopperen."
     ],
     [
      "Наденьте тёмный блок на ось с упором.",
-     "Вставьте ось в крестообразное отверстие, оставив один модуль от блока до конца упора."
+     "Вставьте ось в крестообразное отверстие и сдвиньте блок вплотную к упору."
     ],
     [
      "Schiebe einen dunklen Block auf die Achse mit Anschlag.",
-     "Nutze das Kreuzloch und lass vom Block bis zum Ende des Anschlags eine Einheit frei."
+     "Nutze das Kreuzloch und schiebe den Block bis an den Anschlag."
     ]
    ],
    "pull": [
@@ -10775,22 +10785,22 @@
    "text": [
     [
      "Add the grey block, then the second dark one.",
-     "Leave the tip flush with the lower block.",
+     "Leave one stud of axle beyond the second block.",
      "The grey spacer keeps the dark blocks one stud apart."
     ],
     [
      "Sett på den grå klossen, så den andre mørke.",
-     "La spissen flukte med den nederste klossen.",
+     "La én enhet av akslingen stikke ut etter den andre klossen.",
      "Den grå klossen holder én enhet mellom de mørke klossene."
     ],
     [
      "Добавьте серый блок, затем второй тёмный.",
-     "Конец оси вровень с нижним блоком.",
+     "Оставьте один модуль оси за вторым блоком.",
      "Серый блок оставляет зазор в один модуль между тёмными блоками."
     ],
     [
      "Stecke den grauen und dann den zweiten dunklen Block auf.",
-     "Die Spitze schließt unten bündig ab.",
+     "Hinter dem zweiten Block steht die Achse eine Einheit vor.",
      "Der graue Abstandhalter lässt eine Einheit Platz zwischen den dunklen Blöcken."
     ]
    ],
@@ -10801,7 +10811,7 @@
      ],
      [
       0,
-      58,
+      72,
       0
      ]
     ],
@@ -10811,7 +10821,7 @@
      ],
      [
       0,
-      107,
+      121,
       0
      ]
     ]
@@ -11170,19 +11180,19 @@
    "text": [
     [
      "Slide a dark block onto the stop axle.",
-     "Use the cross socket and leave one stud between the block and the end of the stop."
+     "Use the cross socket and push the block up to the stop."
     ],
     [
      "Tre en mørk kloss på akslingen med stopper.",
-     "Bruk krysshullet og la det være én enhet fra klossen til enden av stopperen."
+     "Bruk krysshullet og skyv klossen helt inn til stopperen."
     ],
     [
      "Наденьте тёмный блок на ось с упором.",
-     "Вставьте ось в крестообразное отверстие, оставив один модуль от блока до конца упора."
+     "Вставьте ось в крестообразное отверстие и сдвиньте блок вплотную к упору."
     ],
     [
      "Schiebe einen dunklen Block auf die Achse mit Anschlag.",
-     "Nutze das Kreuzloch und lass vom Block bis zum Ende des Anschlags eine Einheit frei."
+     "Nutze das Kreuzloch und schiebe den Block bis an den Anschlag."
     ]
    ],
    "pull": [
@@ -11223,22 +11233,22 @@
    "text": [
     [
      "Add the grey block, then the second dark one.",
-     "Leave the tip flush with the lower block.",
+     "Leave one stud of axle beyond the second block.",
      "The grey spacer keeps the dark blocks one stud apart."
     ],
     [
      "Sett på den grå klossen, så den andre mørke.",
-     "La spissen flukte med den nederste klossen.",
+     "La én enhet av akslingen stikke ut etter den andre klossen.",
      "Den grå klossen holder én enhet mellom de mørke klossene."
     ],
     [
      "Добавьте серый блок, затем второй тёмный.",
-     "Конец оси вровень с нижним блоком.",
+     "Оставьте один модуль оси за вторым блоком.",
      "Серый блок оставляет зазор в один модуль между тёмными блоками."
     ],
     [
      "Stecke den grauen und dann den zweiten dunklen Block auf.",
-     "Die Spitze schließt unten bündig ab.",
+     "Hinter dem zweiten Block steht die Achse eine Einheit vor.",
      "Der graue Abstandhalter lässt eine Einheit Platz zwischen den dunklen Blöcken."
     ]
    ],
@@ -11249,7 +11259,7 @@
      ],
      [
       0,
-      58,
+      72,
       0
      ]
     ],
@@ -11259,7 +11269,7 @@
      ],
      [
       0,
-      107,
+      121,
       0
      ]
     ]
@@ -12360,19 +12370,19 @@
    ],
    "text": [
     [
-     "Push a white tooth onto each end.",
+     "Push a white tooth onto each end, hollow side inwards.",
      "Point both teeth towards the red button."
     ],
     [
-     "Sett en hvit tann på hver ende.",
+     "Sett en hvit tann på hver ende med den hule siden inn.",
      "La begge peke mot den røde knappen."
     ],
     [
-     "Наденьте по белому зубцу на оба конца.",
+     "Наденьте по белому зубцу на оба конца полой стороной внутрь.",
      "Направьте их к красной кнопке."
     ],
     [
-     "Schiebe auf jedes Ende einen weißen Zahn.",
+     "Schiebe auf jedes Ende einen weißen Zahn, die hohle Seite nach innen.",
      "Beide zeigen zum roten Knopf."
     ]
    ],
@@ -13213,22 +13223,22 @@
    ],
    "text": [
     [
-     "Keep 2 and 3 up as you clip on the second link and fold it down.",
+     "Keep 2 and 3 up as you clip on the second link, grooves outwards, and fold it down.",
      "Swing both ends forward high over the hinge.",
      "Drape them over the links, clear of the hinge and the tyres."
     ],
     [
-     "Hold 2 og 3 oppe mens du klikker på det andre leddet og bretter det ned.",
+     "Hold 2 og 3 oppe mens du klikker på det andre leddet med rillene ut og bretter det ned.",
      "Før begge endene frem i en høy bue over hengslet.",
      "Legg dem over leddene, unna hengslet og dekkene."
     ],
     [
-     "Удерживая кабели 2 и 3 вверху, защёлкните второе звено и отогните его вниз.",
+     "Удерживая кабели 2 и 3 вверху, защёлкните второе звено рёбрами наружу и отогните его вниз.",
      "Перенесите оба конца вперёд по высокой дуге над шарниром.",
      "Уложите их поверх звеньев, не задевая шарнир и шины."
     ],
     [
-     "Halte 2 und 3 hoch, während du das zweite Glied anklipst und nach unten klappst.",
+     "Halte 2 und 3 hoch, während du das zweite Glied mit den Rillen nach außen anklipst und nach unten klappst.",
      "Schwenke beide Enden in einem hohen Bogen über das Gelenk nach vorn.",
      "Lege sie über die Glieder, weg von Gelenk und Reifen."
     ]
@@ -14356,19 +14366,19 @@
    "text": [
     [
      "Put the grey pin with a hole in the first round hole beside the cross at the short end.",
-     "Keep the round opening vertical and leave the outer end free."
+     "Turn its hole in line with the short end and leave the outer end free."
     ],
     [
      "Sett den grå pinnen med hull i det første runde hullet ved krysset på kortsiden.",
-     "La det runde hullet gå loddrett og la den ytre enden være fri."
+     "Vri hullet i pinnen på linje med kortsiden og la den ytre enden være fri."
     ],
     [
      "Вставьте серый штифт с отверстием в первое круглое отверстие у креста на коротком конце.",
-     "Направьте круглое отверстие вертикально и оставьте внешний конец свободным."
+     "Поверните отверстие штифта вдоль короткого конца и оставьте внешний конец свободным."
     ],
     [
      "Stecke den grauen Stift mit Loch in das erste runde Loch neben dem Kreuz am kurzen Ende.",
-     "Richte das runde Loch senkrecht aus und lass das äußere Ende frei."
+     "Drehe das Loch im Stift in Richtung des kurzen Endes und lass das äußere Ende frei."
     ]
    ],
    "pull": [
@@ -15185,19 +15195,19 @@
    "text": [
     [
      "Put the grey pin with a hole in the first round hole beside the cross at the short end.",
-     "Keep the round opening vertical and leave the outer end free."
+     "Turn its hole in line with the short end and leave the outer end free."
     ],
     [
      "Sett den grå pinnen med hull i det første runde hullet ved krysset på kortsiden.",
-     "La det runde hullet gå loddrett og la den ytre enden være fri."
+     "Vri hullet i pinnen på linje med kortsiden og la den ytre enden være fri."
     ],
     [
      "Вставьте серый штифт с отверстием в первое круглое отверстие у креста на коротком конце.",
-     "Направьте круглое отверстие вертикально и оставьте внешний конец свободным."
+     "Поверните отверстие штифта вдоль короткого конца и оставьте внешний конец свободным."
     ],
     [
      "Stecke den grauen Stift mit Loch in das erste runde Loch neben dem Kreuz am kurzen Ende.",
-     "Richte das runde Loch senkrecht aus und lass das äußere Ende frei."
+     "Drehe das Loch im Stift in Richtung des kurzen Endes und lass das äußere Ende frei."
     ]
    ],
    "pull": [
