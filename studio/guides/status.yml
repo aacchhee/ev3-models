@@ -14,7 +14,7 @@ redrawn:
 lego-pages:
   colour: green
   text: ["We redrew LEGO's guide page by page in small steps, and a second check found no errors.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
-  models: [rac3r, bobb3e, plott3r]
+  models: [rac3r, bobb3e]
 author-pages:
   colour: green
   text: ["We drew the author's guide again in small steps. A second check found no errors.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию автора маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
@@ -31,6 +31,10 @@ changed:
   colour: yellow
   text: ["This is LEGO's robot, but we moved two beams so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men vi har flyttet to bjelker så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но мы сдвинули две балки, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber wir haben zwei Balken versetzt, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
   models: [robodoz3r]
+raised:
+  colour: yellow
+  text: ["This is LEGO's robot, but the EV3 sits one hole higher so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men EV3 sitter ett hull høyere så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но блок EV3 стоит на одно отверстие выше, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber der EV3 sitzt ein Loch höher, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]
+  models: [plott3r]
 review-pending:
   colour: red
   text: ["We still need to verify all the steps in this version.", "Vi må fortsatt kontrollere alle trinnene i denne versjonen.", "Проверка всех шагов этой версии ещё не завершена.", "Die Prüfung aller Schritte dieser Version ist noch nicht abgeschlossen."]

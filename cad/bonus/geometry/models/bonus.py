@@ -325,7 +325,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             if not all(0 < i <= starts[n-1]+len(groups[n-1][1]) for i in (detail["axis"],*detail["show"])):
                 raise ValueError(("section of a part that comes later", n, detail))
             letter = ascii_lowercase[len(names[n])-1]
-            cuts.append((f"steps/{robot}-{n:02}{letter}.png",detail,steps[n-1][0]))
+            cuts.append((f"steps/{robot}-{n:02}{letter}.png",detail,steps[n-1][0],n))
             names[n].append(cuts[-1][0])
     if unknown := {*pulls, *extra, *zoom, *close, *poses} - {Path(job[0]).stem.removeprefix(robot+"-") for job in jobs}:
         raise ValueError(("PULL, ARROWS, ZOOM or POSE for no picture", sorted(unknown)))
@@ -381,8 +381,12 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                     raise ValueError("hidden plugs")
         if cuts:
             import sections as section  # Needs Open3D, like holes.
-            for name,detail,page in cuts:
-                section.draw(joints,parts,detail,tmp / name,{
+            for name,detail,page,n in cuts:
+                rows = parts
+                if detail.get("parked"):  # The parts as they wait after this step, such as a pin that is only halfway in.
+                    waits = {i: way for i,(until,way) in parked.items() if until > n}
+                    rows = [[pid,col,[a+b for a,b in zip(at,waits.get(i,(0,0,0)))],m] for i,(pid,col,at,m) in enumerate(parts,1)]
+                section.draw(joints,rows,detail,tmp / name,{
                     "Source": f"{url}#page={page}", "Copyright": credit,
                     "Description": f"Design by {author}. Independent static reconstruction using LDraw.org parts.",
                     "License": f"LDraw parts only: {LIBRARY}"})
@@ -405,7 +409,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             ") · Original parts and primitives used in the drawings. Colours and world transforms come from the model.\n\n"+
             "\n".join(f"- {a} — "+", ".join(f"`{p}`" for p in authors[a]) for a in sorted(authors))+"\n").encode())
     if check or library:
-        for name,page in [*((job[0],job[5]) for job in jobs),*((name,page) for name,_,page in cuts),*apiece]:
+        for name,page in [*((job[0],job[5]) for job in jobs),*((name,page) for name,_,page,_ in cuts),*apiece]:
             png = (images / name).read_bytes()
             if not all(key in png for key in [b"\x89PNG\r\n\x1a\n", (url+f"#page={page}").encode(),
                                                author.encode("latin1"), LIBRARY.encode()]):

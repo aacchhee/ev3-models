@@ -175,10 +175,10 @@ def roller(page, z, lead):
         pull(way, 0, 0)
 
     stage(page, page, *(a+b for a, b in zip(lead, (
-          "Push the 7L axle halfway into a red joiner.",
-          "Skyv 7L-akselen halvveis inn i en rød kobling.",
+          "Push the 7L axle halfway into a red axle joiner.",
+          "Skyv 7L-akselen halvveis inn i en rød akselkobling.",
           "Вставьте ось 7L в красную муфту до середины.",
-          "Schiebe die 7L-Achse bis zur Mitte in einen roten Verbinder."))), SOCKETS)
+          "Schiebe die 7L-Achse bis zur Mitte in einen roten Achsverbinder."))), SOCKETS)
     axial(44294, grey, 60, 70, 'xyz')
     axial(59443, red, -10, 0)
     stage(page, page,
@@ -195,10 +195,10 @@ def roller(page, z, lead):
           "Ziehe einen Reifen auf eine Felge. Schiebe das Rad auf der 7L-Achse bis an die Buchse. Die tiefe Seite der Felge zeigt zum Verbinder.", SOCKETS)
     wheel(1, 150)
     stage(page, page,
-          "Fit the second wheel from the other side, deep side of the rim towards the joiner. Hold it with a red bush.",
-          "Sett på det andre hjulet fra den andre siden, med den dype siden av felgen mot koblingen. Hold det på plass med en rød bøssing.",
-          "Наденьте второе колесо с другой стороны, глубокой стороной обода к муфте. Закрепите его красной втулкой.",
-          "Setze das zweite Rad von der anderen Seite auf, die tiefe Seite der Felge zum Verbinder. Sichere es mit einer roten Buchse.", SOCKETS)
+          "Fit the second wheel from the other side up to the joiner, deep side of the rim first. Hold it with a red bush.",
+          "Sett på det andre hjulet fra den andre siden, helt inntil koblingen, med den dype siden av felgen først. Hold det på plass med en rød bøssing.",
+          "Наденьте второе колесо с другой стороны вплотную к муфте, глубокой стороной обода вперёд. Закрепите его красной втулкой.",
+          "Setze das zweite Rad von der anderen Seite bis an den Verbinder auf, die tiefe Seite der Felge voran. Sichere es mit einer roten Buchse.", SOCKETS)
     wheel(-1, -190)
     axial(3713, red, -60, -225)
     stage(page, page,
@@ -215,10 +215,10 @@ table()
 roller(3, 60, ("Build the first roller on the table. ", "Bygg den første rullen på bordet. ",
                "Соберите на столе первый валик. ", "Baue die erste Walze auf dem Tisch. "))
 mount(4, 4,
-      "Push the long axle end through the round middle hole of an outer block. The small gear and the long axle end are on the same side of the rail.",
-      "Skyv den lange akselenden gjennom det runde midthullet i en av de ytre klossene. Det lille tannhjulet og den lange akselenden er på samme side av skinnen.",
-      "Проденьте длинный конец оси через круглое среднее отверстие крайнего блока. Малая шестерня и длинный конец оси находятся с одной стороны балки.",
-      "Schiebe das lange Achsende durch das runde Mittelloch eines äußeren Blocks. Das kleine Zahnrad und das lange Achsende liegen auf derselben Seite der Schiene.",
+      "Push the long axle end through the round middle hole of an outer block. The small gear and the long axle end are on the same side of the rail. The roller stays loose until step 19.",
+      "Skyv den lange akselenden gjennom det runde midthullet i en av de ytre klossene. Det lille tannhjulet og den lange akselenden er på samme side av skinnen. Rullen er løs fram til trinn 19.",
+      "Проденьте длинный конец оси через круглое среднее отверстие крайнего блока. Малая шестерня и длинный конец оси находятся с одной стороны балки. До шага 19 валик держится свободно.",
+      "Schiebe das lange Achsende durch das runde Mittelloch eines äußeren Blocks. Das kleine Zahnrad und das lange Achsende liegen auf derselben Seite der Schiene. Die Walze bleibt bis Schritt 19 lose.",
       (-130, 0, 0), SOCKETS)
 table()
 rail_b = count()
@@ -237,10 +237,10 @@ mount(7, 7,
 pull(-230, 0, 0, range(rail_b+1, roller_b+1))
 
 stage(8, 8,
-      "Turn the model around, gears towards you. Slide a grey frame over the ends of both rails on each side, then lift it onto the black pins.",
-      "Snu modellen så tannhjulet vender mot deg. Skyv en grå ramme over endene av begge skinnene på hver side, og løft den opp på de svarte pinnene.",
-      "Поверните модель шестернёй к себе. С каждой стороны наденьте серую раму на концы обеих балок и поднимите её на чёрные штифты.",
-      "Drehe das Modell um, das Zahnrad zu dir. Schiebe auf jeder Seite einen grauen Rahmen über die Enden beider Schienen und hebe ihn auf die schwarzen Stifte.")
+      "Turn the model around, the small gear towards you. Slide a grey frame over the ends of both rails on each side, then lift it onto the black pins.",
+      "Snu modellen så det lille tannhjulet vender mot deg. Skyv en grå ramme over endene av begge skinnene på hver side, og løft den opp på de svarte pinnene.",
+      "Поверните модель малой шестернёй к себе. С каждой стороны наденьте серую раму на концы обеих балок и поднимите её на чёрные штифты.",
+      "Drehe das Modell um, das kleine Zahnrad zu dir. Schiebe auf jeder Seite einen grauen Rahmen über die Enden beider Schienen und hebe ihn auf die schwarzen Stifte.")
 for s in sides:
     put(64178, grey, 0, 0, 140*s, 'yzx')
     park(0, 25, 90*s)
@@ -255,11 +255,12 @@ for s in sides:
 pull(90, 0, 0)
 
 LOCK_UP, LOCK_SIDE = 90, 92  # The steps that push the red pins home, pp. 42 and 44.
+MOTOR_ON = 53  # The step whose motor holds the 13-hole beam on its axles.
 stage(9, 9,
-      f"Pin a 5-hole beam to the end hole of the frame, in line with the frame. Push a red pin into the second hole from its outer end, from below and only halfway. You push it home in step {LOCK_UP}.",
-      f"Fest en bjelke med 5 hull til endehullet i rammen, inntil skinnen. Skyv en rød pinne halvveis inn i det andre hullet fra den ytre enden, nedenfra. Du skyver den helt inn i trinn {LOCK_UP}.",
-      f"Закрепите балку с 5 отверстиями в крайнем отверстии рамы рядом с балкой валиков. Во второе отверстие от её свободного конца вставьте снизу красный штифт только до половины. До конца он входит на шаге {LOCK_UP}.",
-      f"Stecke einen Träger mit 5 Löchern in das Endloch des Rahmens, neben die Schiene. Stecke von unten einen roten Stift nur halb in das zweite Loch vom freien Ende. Ganz hinein kommt er in Schritt {LOCK_UP}.")
+      f"Pin a 5-hole beam onto the end hole of the lower frame bar, so that it continues the bar outwards. Push a red pin into the second hole from its outer end, from below and only halfway. You push it home in step {LOCK_UP}.",
+      f"Fest en bjelke med 5 hull på endehullet i den nederste rammebjelken, slik at den forlenger den utover. Skyv en rød pinne halvveis inn i det andre hullet fra den ytre enden, nedenfra. Du skyver den helt inn i trinn {LOCK_UP}.",
+      f"Закрепите балку с 5 отверстиями на крайнем отверстии нижней стороны рамы, чтобы она продолжала её наружу. Во второе отверстие от её свободного конца вставьте снизу красный штифт только до половины. До конца он входит на шаге {LOCK_UP}.",
+      f"Stecke einen Träger mit 5 Löchern auf das Endloch der unteren Rahmenseite, sodass er sie nach außen verlängert. Stecke von unten einen roten Stift nur halb in das zweite Loch vom freien Ende. Ganz hinein kommt er in Schritt {LOCK_UP}.")
 bar(5, 140, 20, -140, 'zyX')
 park(0, -40, 0)  # The frame's upper bar is in the way further up.
 pin(100, 30, -140, 'yxZ')
@@ -271,10 +272,10 @@ park(0, 20, 0, LOCK_UP)
 arrow((160, 48, -140), (160, -8, -140))
 pull(0, 40, 0)
 stage(10, 10,
-      f"Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, red bushes towards the wheels. The pins go home in step {LOCK_SIDE}.",
-      f"Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull. Skyv bjelken inn på de tre akselendene med de røde kragene mot hjulene. Pinnene skyves helt inn i trinn {LOCK_SIDE}.",
-      f"Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями. Наденьте балку на три конца осей красными втулками к колёсам. До конца штифты входят на шаге {LOCK_SIDE}.",
-      f"Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern. Schiebe den Träger auf die drei Achsenden, die roten Köpfe zu den Rädern. Ganz hinein kommen die Stifte in Schritt {LOCK_SIDE}.")
+      f"Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, the collars of the pins towards the wheels. It stays loose until step {MOTOR_ON}, and the pins go home in step {LOCK_SIDE}.",
+      f"Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull. Skyv bjelken inn på de tre akselendene med kragene på pinnene mot hjulene. Den er løs fram til trinn {MOTOR_ON}, og pinnene skyves helt inn i trinn {LOCK_SIDE}.",
+      f"Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями. Наденьте балку на три конца осей буртиками штифтов к колёсам. До шага {MOTOR_ON} она держится свободно, а до конца штифты входят на шаге {LOCK_SIDE}.",
+      f"Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern. Schiebe den Träger auf die drei Achsenden, die Kragen der Stifte zu den Rädern. Er bleibt bis Schritt {MOTOR_ON} lose, und ganz hinein kommen die Stifte in Schritt {LOCK_SIDE}.")
 bar(13, 120, 0, -60)
 pull(100, 0, 0)
 for z in (-140, -180):
@@ -428,10 +429,10 @@ def guide(page, z, lead):
         pull(0, -50, 0)
     else:
         stage(page, page, *(a+b for a, b in zip(lead, (
-              "Push two blue axle pins into the side of a grey block, round end first. Press the cross hole of a 2-hole beam onto each. The beams hang down.",
-              "Skyv to blå akselpinner inn i siden av en grå kloss, den runde enden først. Trykk krysshullet i en bjelke med 2 hull på hver av dem. Bjelkene henger ned.",
-              "Вставьте сбоку в серый блок два синих осевых штифта круглым концом. На каждый наденьте крестовым отверстием балку с 2 отверстиями. Балки свисают вниз.",
-              "Stecke zwei blaue Achsstifte seitlich in einen grauen Block, das runde Ende zuerst. Drücke auf jeden das Kreuzloch eines Trägers mit 2 Löchern. Die Träger hängen nach unten."))), SOCKETS)
+              "Push two blue axle pins into the side of a grey block, round end first. Press the cross hole of a 2-hole beam onto each, so that the beams hang down.",
+              "Skyv to blå akselpinner inn i siden av en grå kloss, den runde enden først. Trykk krysshullet i en bjelke med 2 hull på hver av dem, slik at bjelkene henger ned.",
+              "Вставьте сбоку в серый блок два синих осевых штифта круглым концом. На каждый наденьте крестовым отверстием балку с 2 отверстиями, чтобы балки свисали вниз.",
+              "Stecke zwei blaue Achsstifte seitlich in einen grauen Block, das runde Ende zuerst. Drücke auf jeden das Kreuzloch eines Trägers mit 2 Löchern, sodass die Träger nach unten hängen."))), SOCKETS)
         block(1)
         pull(0, 0, 0)
         for offset in (0, -40):
@@ -532,10 +533,10 @@ table()
 guide(26, -40, ("Build the second pen guide on the table. ", "Bygg den andre penneføringen på bordet. ",
                 "Соберите на столе вторую направляющую. ", "Baue die zweite Stiftführung auf dem Tisch. "))
 mount(27, 27,
-      "Press the second pen guide onto the upper beams, parallel to the first. The 2-hole beams hang on the gear side.",
-      "Trykk den andre penneføringen på de øvre bjelkene, parallelt med den første. Bjelkene med 2 hull henger på tannhjulssiden.",
-      "Наденьте вторую направляющую на верхние балки параллельно первой. Балки с 2 отверстиями висят со стороны шестерён.",
-      "Drücke die zweite Stiftführung auf die oberen Träger, parallel zur ersten. Die Träger mit 2 Löchern hängen auf der Zahnradseite.",
+      "Press the second pen guide onto the upper beams, its red beam over the second hole on the other side of the middle. The 2-hole beams hang on the gear side.",
+      "Trykk den andre penneføringen på de øvre bjelkene, med den røde bjelken over det andre hullet på den andre siden av midten. Bjelkene med 2 hull henger på tannhjulssiden.",
+      "Наденьте вторую направляющую на верхние балки так, чтобы её красная балка легла над вторым отверстием по другую сторону от середины. Балки с 2 отверстиями висят со стороны шестерён.",
+      "Drücke die zweite Stiftführung auf die oberen Träger, ihren roten Träger über das zweite Loch auf der anderen Seite der Mitte. Die Träger mit 2 Löchern hängen auf der Zahnradseite.",
       (0, -100, 0), SOCKETS)
 
 # The 48989 block at x=140 reaches both the x=120 guide and the
@@ -646,10 +647,10 @@ put(62462, grey, -120, -10, 0, 'yxZ')
 pull(70, -60, 0)
 arrow((-50, -46, 0), (-50, -12, 0))
 stage(32, 32,
-      "Push a second grey double pin into the top of the tube. Press the middle hole of a red joiner onto it, lying along the motor.",
-      "Skyv en grå dobbeltpinne til ned i toppen av røret. Trykk midthullet i en rød kobling på den, slik at den ligger langs motoren.",
-      "Вставьте сверху в трубку второй серый двойной штифт. Наденьте на него средним отверстием красный соединитель вдоль мотора.",
-      "Stecke einen zweiten grauen Doppelstift oben in das Rohr. Drücke das Mittelloch eines roten Verbinders darauf, er liegt längs zum Motor.")
+      "Push a second grey double pin into the top of the tube. Press a red joiner with a round middle hole onto it, lying along the motor.",
+      "Skyv en grå dobbeltpinne til ned i toppen av røret. Trykk et rødt koblingsstykke med rundt midthull på den, slik at det ligger langs motoren.",
+      "Вставьте сверху в трубку второй серый двойной штифт. Наденьте на него вдоль мотора красный соединитель с круглым отверстием посередине.",
+      "Stecke einen zweiten grauen Doppelstift oben in das Rohr. Drücke einen roten Verbinder mit rundem Mittelloch darauf, er liegt längs zum Motor.")
 put(87082, grey, -120, -40, 0, 'yxZ')
 pull(0, -50, 0)
 put(32034, red, -120, -60, 0, 'yxZ')
@@ -778,10 +779,10 @@ def crank_phase(code):
 # motor face at Z=70 with the teeth towards the vertical drive.
 table()
 stage(38, 38,
-      "Build the carriage motor on the table. Push the red 2L axle into the medium motor. Slide on the tan gear, teeth outwards.",
-      "Bygg vognmotoren på bordet. Skyv den røde 2L-akselen inn i den mellomstore motoren. Sett på det lysebrune tannhjulet med tennene utover.",
-      "Соберите на столе мотор каретки. Вставьте красную ось 2L в средний мотор. Наденьте бежевую шестерню зубьями наружу.",
-      "Baue den Schlittenmotor auf dem Tisch. Schiebe die rote 2L-Achse in den mittleren Motor. Setze das beige Zahnrad auf, Zähne nach außen.", SOCKETS)
+      "Build the carriage motor on the table. Push the red 2L axle halfway into the medium motor. Slide on the tan gear up to the motor, teeth outwards.",
+      "Bygg vognmotoren på bordet. Skyv den røde 2L-akselen halvveis inn i den mellomstore motoren. Skyv på det lysebrune tannhjulet helt inntil motoren, med tennene utover.",
+      "Соберите на столе мотор каретки. Вставьте красную ось 2L до половины в средний мотор. Наденьте бежевую шестерню вплотную к мотору, зубьями наружу.",
+      "Baue den Schlittenmotor auf dem Tisch. Schiebe die rote 2L-Achse zur Hälfte in den mittleren Motor. Schiebe das beige Zahnrad bis an den Motor auf, Zähne nach außen.", SOCKETS)
 put(99455, white, 200, -40, 70, 'XYz')
 pull(0, 0, 0)
 put(32062, red, 200, -40, 70, bevel_phase('zyX'))
@@ -934,10 +935,10 @@ stage(43, 43,
 bar(9, 120, -100, 60, 'zyX')
 pull(0, -80, 0)
 stage(44, 45,
-      "Turn the model around. Push the two red pins sideways into the large motor on the gear side, until their bushes touch the 13-hole beam.",
+      "Turn the model around. Push the two red pins sideways into the large motor on the gear side, until their collars touch the 13-hole beam.",
       "Snu modellen. Skyv de to røde pinnene sidelengs inn i den store motoren på tannhjulssiden, til kragene ligger mot bjelken med 13 hull.",
-      "Поверните модель. Вдвиньте два красных штифта вбок в большой мотор со стороны шестерён, пока их втулки не коснутся балки с 13 отверстиями.",
-      "Drehe das Modell um. Drücke die zwei roten Stifte seitlich in den großen Motor auf der Zahnradseite, bis ihre Köpfe am Träger mit 13 Löchern anliegen.", SOCKETS)
+      "Поверните модель. Вдвиньте два красных штифта вбок в большой мотор со стороны шестерён, пока их буртики не коснутся балки с 13 отверстиями.",
+      "Drehe das Modell um. Drücke die zwei roten Stifte seitlich in den großen Motor auf der Zahnradseite, bis ihre Kragen am Träger mit 13 Löchern anliegen.", SOCKETS)
 for z in (-140, -180):
     arrow((-10, 0, z), (66, 0, z))
 assert len(STEPS) == LOCK_SIDE
@@ -970,16 +971,16 @@ def long_axle(y, z, tip, ways):
 
 table()
 stage(46, 46,
-      "Build the paper guide on the table. Push two 5L axles into a red joiner, as far as they go.",
-      "Bygg papirføringen på bordet. Skyv to 5L-aksler inn i en rød kobling, så langt de går.",
-      "Соберите на столе направляющую для бумаги. Вставьте две оси 5L в красный соединитель до упора.",
-      "Baue die Papierführung auf dem Tisch. Schiebe zwei 5L-Achsen bis zum Anschlag in einen roten Verbinder.", SOCKETS)
+      "Build the paper guide on the table. Push two 5L axles into a red joiner with a round middle hole, as far as they go.",
+      "Bygg papirføringen på bordet. Skyv to 5L-aksler inn i et rødt koblingsstykke med rundt midthull, så langt de går.",
+      "Соберите на столе направляющую для бумаги. Вставьте до упора две оси 5L в красный соединитель с круглым отверстием посередине.",
+      "Baue die Papierführung auf dem Tisch. Schiebe zwei 5L-Achsen bis zum Anschlag in einen roten Verbinder mit rundem Mittelloch.", SOCKETS)
 long_axle(-100, pivot, 0, (-60, 0, 60))
 stage(46, 46,
-      "Slide a red bush onto each end. Slide a double-bent arm onto one end by its second hole, the round one, so that it swings freely.",
-      "Skyv en rød bøssing inn på hver ende. Skyv en dobbeltbøyd arm inn på den ene enden gjennom det andre hullet, det runde, slik at den svinger fritt.",
-      "Наденьте на каждый конец по красной втулке. На один конец наденьте рычаг с двойным изгибом вторым, круглым отверстием, чтобы он свободно качался.",
-      "Schiebe auf jedes Ende eine rote Buchse. Schiebe einen doppelt gebogenen Arm mit seinem zweiten, runden Loch auf ein Ende, sodass er frei schwingt.", SOCKETS)
+      "Slide a red bush onto each end, one hole (8 mm) away from the joiner. Slide a double-bent arm onto one end by its second hole, the round one, so that it swings freely.",
+      "Skyv en rød bøssing inn på hver ende, ett hull (8 mm) fra koblingsstykket. Skyv en dobbeltbøyd arm inn på den ene enden gjennom det andre hullet, det runde, slik at den svinger fritt.",
+      "Наденьте на каждый конец по красной втулке на расстоянии одного отверстия (8 мм) от соединителя. На один конец наденьте рычаг с двойным изгибом вторым, круглым отверстием, чтобы он свободно качался.",
+      "Schiebe auf jedes Ende eine rote Buchse, ein Loch (8 mm) vom Verbinder entfernt. Schiebe einen doppelt gebogenen Arm mit seinem zweiten, runden Loch auf ein Ende, sodass er frei schwingt.", SOCKETS)
 for s in sides:
     put(3713, red, 60*s, -100, pivot, hub(s))
     pull(80*s, 0, 0)
@@ -1000,10 +1001,10 @@ for s in sides:
     put(6536, red, 100*s, -100, pivot, 'xZy')
     pull(110 if s > 0 else -60, 0, 0)
 mount(47, 48,
-      "Turn the model around, gears towards you. Press the two red blocks onto the free grey pins beside the front red beam. Swing the arms by hand: they move up and down together.",
-      "Snu modellen så tannhjulene vender mot deg. Trykk de to røde klossene på de ledige grå pinnene ved den fremste røde bjelken. Sving armene for hånd: De går opp og ned sammen.",
-      "Поверните модель шестернями к себе. Наденьте два красных блока на свободные серые штифты у передней красной балки. Покачайте рычаги рукой: они поднимаются и опускаются вместе.",
-      "Drehe das Modell um, die Zahnräder zu dir. Drücke die zwei roten Blöcke auf die freien grauen Stifte am vorderen roten Träger. Schwenke die Arme von Hand: Sie gehen gemeinsam auf und ab.",
+      "Turn the model around, gears towards you. Press the two red blocks onto the free grey pins beside the red beam nearer to you. Swing the arms by hand: they move up and down together.",
+      "Snu modellen så tannhjulene vender mot deg. Trykk de to røde klossene på de ledige grå pinnene ved den røde bjelken nærmest deg. Sving armene for hånd: De går opp og ned sammen.",
+      "Поверните модель шестернями к себе. Наденьте два красных блока на свободные серые штифты у ближней к вам красной балки. Покачайте рычаги рукой: они поднимаются и опускаются вместе.",
+      "Drehe das Modell um, die Zahnräder zu dir. Drücke die zwei roten Blöcke auf die freien grauen Stifte am roten Träger, der dir näher ist. Schwenke die Arme von Hand: Sie gehen gemeinsam auf und ab.",
       (0, -90, 0))
 
 # Pp. 49-52. The 32005 sockets span 100 LDU.
@@ -1093,10 +1094,10 @@ forks(20, 110)
 put(55013, dark, slide+22, -120, 20)
 pull(230, 0, 0)
 stage(50, 50,
-      "Press a grey clamp piece onto each black pin, open sides facing each other. Push a 5L axle through the inner cross holes of each piece.",
-      "Trykk et grått klemmestykke på hver svarte pinne med åpningene mot hverandre. Skyv en 5L-aksel gjennom de indre krysshullene i hvert stykke.",
-      "Наденьте на каждый чёрный штифт серую половину зажима, открытыми сторонами друг к другу. Проденьте через внутренние крестовые отверстия каждой половины ось 5L.",
-      "Drücke auf jeden schwarzen Stift ein graues Klemmstück, die offenen Seiten zueinander. Schiebe durch die inneren Kreuzlöcher jedes Stücks eine 5L-Achse.", SOCKETS)
+      "Press a grey clamp piece onto each black pin, open sides facing each other. Push a 5L axle through both cross holes of each piece.",
+      "Trykk et grått klemmestykke på hver svarte pinne med åpningene mot hverandre. Skyv en 5L-aksel gjennom begge krysshullene i hvert stykke.",
+      "Наденьте на каждый чёрный штифт серую половину зажима, открытыми сторонами друг к другу. Проденьте через оба крестовых отверстия каждой половины ось 5L.",
+      "Drücke auf jeden schwarzen Stift ein graues Klemmstück, die offenen Seiten zueinander. Schiebe durch beide Kreuzlöcher jedes Stücks eine 5L-Achse.", SOCKETS)
 for s in sides:
     put(92907, grey, slide+s*40, -180, 0, 'ZXy' if s>0 else 'zxy')
 pull(0, -60, 0)
@@ -1159,16 +1160,16 @@ arc(200, -55, 20, 74, 200, 335, lambda a: (cos(a), 0, sin(a)))
 # the inner row meets the stand. The port letters face the motor sockets.
 table()
 stage(53, 53,
-      "Put the rechargeable battery or six AA batteries into the EV3. Work on the side with the loudspeaker. Push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.",
-      "Sett det oppladbare batteriet eller seks AA-batterier i EV3. Arbeid på siden med høyttaleren. Skyv tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.",
-      "Вставьте в EV3 аккумулятор или шесть батареек AA. Работайте с той стороны, где динамик. Вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.",
-      "Setze den Akku oder sechs AA-Batterien in den EV3 ein. Arbeite an der Seite mit dem Lautsprecher. Stecke an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst.")
-put(95646, white, -340, 60, -160, 'XyZ')
+      "Put the rechargeable battery or six AA batteries into the EV3. On the loudspeaker side, push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.",
+      "Sett det oppladbare batteriet eller seks AA-batterier i EV3. På høyttalersiden skyver du tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.",
+      "Вставьте в EV3 аккумулятор или шесть батареек AA. Со стороны динамика вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.",
+      "Setze den Akku oder sechs AA-Batterien in den EV3 ein. Stecke auf der Lautsprecherseite an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst.")
+put(95646, white, -340, 40, -160, 'XyZ')
 pull(0, 0, 0)
 for s in sides:
-    for y in (60, 80, 100):
+    for y in (40, 60, 80):
         pin(-250, y, -160 + 80*s)
-    pin(-240, 60, -160 + 40*s, 'xyz', 6558)
+    pin(-240, 40, -160 + 40*s, 'xyz', 6558)
 pull(80, 0, 0)
 stage(53, 53,
       "Press on four elbows. At each end the upper one holds the blue pin and points down, the lower one points up. They fit into each other around the three black pins.",
@@ -1176,8 +1177,8 @@ stage(53, 53,
       "Наденьте четыре уголка. На каждом конце верхний уголок держит синий штифт и смотрит вниз, нижний смотрит вверх. Вместе они охватывают три чёрных штифта.",
       "Drücke vier Winkel auf. An jedem Ende hält der obere den blauen Stift und zeigt nach unten, der untere zeigt nach oben. Sie greifen um die drei schwarzen Stifte ineinander.")
 for s in sides:
-    put(32140, black, -240, 60, -160 + 80*s+20*s, 'yXz' if s < 0 else 'yxZ')
-    put(32140, black, -240, 100, -160 + 40*s-20*s, 'YXZ' if s < 0 else 'Yxz')
+    put(32140, black, -240, 40, -160 + 80*s+20*s, 'yXz' if s < 0 else 'yxZ')
+    put(32140, black, -240, 80, -160 + 40*s-20*s, 'YXZ' if s < 0 else 'Yxz')
 pull(90, 0, 0)
 stage(54, 54,
       "Push two black pins into the elbows below each blue pin.",
@@ -1185,49 +1186,42 @@ stage(54, 54,
       "Вставьте в уголки под каждым синим штифтом по два чёрных.",
       "Stecke unter jedem blauen Stift zwei schwarze Stifte in die Winkel.")
 for s in sides:
-    for y in (80, 100):
+    for y in (60, 80):
         pin(-230, y, -160 + 40*s)
 pull(70, 0, 0)
 mount(55, 55,
-      "Turn the EV3 around with the screen up. The ports A to D point the same way as the motor sockets. Press the pins into the three lowest holes of the straight part of each leg, the blue pin on top.",
-      "Snu EV3 med skjermen opp. Portene A til D peker samme vei som motorkontaktene. Trykk pinnene inn i de tre nederste hullene i den rette delen av hvert bein, med den blå pinnen øverst.",
-      "Поверните EV3 экраном вверх. Порты A–D смотрят туда же, куда разъёмы моторов. Вставьте штифты в три нижних отверстия прямой части каждой ноги, синий штифт сверху.",
-      "Drehe den EV3 mit dem Display nach oben um. Die Anschlüsse A bis D zeigen in dieselbe Richtung wie die Motorbuchsen. Drücke die Stifte in die drei unteren Löcher im geraden Teil jedes Beins, der blaue Stift oben.",
+      "Turn the EV3 around with the screen up and ports A to D on the same side as the motor sockets. Press the pins into both legs of the stand on the side without gears, the blue pins on top. The lowest hole of the straight part of each leg stays empty.",
+      "Snu EV3 med skjermen opp og portene A til D på samme side som motorkontaktene. Trykk pinnene inn i begge beina på stativet på siden uten tannhjul, med de blå pinnene øverst. Det nederste hullet i den rette delen av hvert bein står tomt.",
+      "Поверните EV3 экраном вверх, чтобы порты A–D были с той же стороны, что и разъёмы моторов. Вставьте штифты в обе ноги подставки со стороны без шестерён, синие штифты сверху. Самое нижнее отверстие прямой части каждой ноги остаётся пустым.",
+      "Drehe den EV3 um, das Display nach oben und die Anschlüsse A bis D auf der Seite der Motorbuchsen. Drücke die Stifte in beide Beine des Ständers auf der Seite ohne Zahnräder, die blauen Stifte oben. Das unterste Loch im geraden Teil jedes Beins bleibt leer.",
       (-130, 0, 0), SOCKETS)
 
 
-def lead(first, last, length, en, nb, ru, de, *way):
-    stage(first, last, en, nb, ru, de, SOCKETS)
+def cable(page, length, en, nb, ru, de):
+    stage(page, page, en, nb, ru, de, SOCKETS)
     CABLES[len(STEPS)] = {length: 1}
-    arrow(*way)
 
 
-# The four output sockets lie 28 LDU apart in the end of the EV3, D to A away from the printer.
-lead(56, 56, '50 cm',
-     "Connect the 50 cm lead to port A. Take it under the printer to the medium motor on the far side.",
-     "Koble 50 cm-kabelen til port A. Før den under skriveren til den mellomstore motoren på den andre siden.",
-     "Подключите кабель 50 см к порту A. Проведите его под принтером к среднему мотору на дальней стороне.",
-     "Stecke das 50-cm-Kabel in Anschluss A. Führe es unter dem Drucker zum mittleren Motor auf der anderen Seite.",
-     (-396, 75, -288), (-370, 95, -345), (-220, 110, -350), (-60, 110, -250), (0, 110, -60), (110, 110, 170), (200, 50, 310), (200, -36, 256))
-DETAILS[len(STEPS)] = [(GEARS, range(count()), count(), count())]
-ARROWS[f"{len(STEPS)}a"] = ARROWS[str(len(STEPS))]
-lead(57, 57, '25 cm',
-     "Connect the 25 cm lead to port B and to the large motor next to the EV3.",
-     "Koble 25 cm-kabelen til port B og til den store motoren ved siden av EV3.",
-     "Подключите кабель 25 см к порту B и к большому мотору рядом с EV3.",
-     "Stecke das 25-cm-Kabel in Anschluss B und in den großen Motor neben dem EV3.",
-     (-368, 75, -288), (-330, 95, -350), (-220, 60, -375), (-160, -20, -330), (-160, -60, -246))
-lead(58, 58, '35 cm',
-     "Connect the 35 cm lead to port C and to the large motor on the gear side. Port D stays empty. Keep all leads clear of the wheels, gears and paper.",
-     "Koble 35 cm-kabelen til port C og til den store motoren på tannhjulssiden. Port D står tom. Hold alle kablene unna hjul, tannhjul og papir.",
-     "Подключите кабель 35 см к порту C и к большому мотору со стороны шестерён. Порт D остаётся пустым. Кабели не должны задевать колёса, шестерни и бумагу.",
-     "Stecke das 35-cm-Kabel in Anschluss C und in den großen Motor auf der Zahnradseite. Anschluss D bleibt leer. Halte alle Kabel von Rädern, Zahnrädern und Papier fern.",
-     (-340, 75, -288), (-290, 95, -350), (-60, 100, -390), (110, 40, -360), (160, -60, -246))
+cable(56, '50 cm',
+      "Plug a 50 cm cable into port A. Lead it under the printer to the gear side. Plug it into the medium motor.",
+      "Sett en 50 cm kabel i port A. Før den under skriveren til tannhjulssiden. Sett den i den mellomstore motoren.",
+      "Вставьте кабель 50 см в порт A. Проведите его под принтером на сторону с шестернями. Подключите его к среднему мотору.",
+      "Stecke ein 50-cm-Kabel in Anschluss A. Führe es unter dem Drucker auf die Zahnradseite. Stecke es in den mittleren Motor.")
+cable(57, '25 cm',
+      "Plug a 25 cm cable into port B. Plug the other end into the large motor next to the EV3.",
+      "Sett en 25 cm kabel i port B. Sett den andre enden i den store motoren ved siden av EV3.",
+      "Вставьте кабель 25 см в порт B. Другой конец вставьте в большой мотор рядом с EV3.",
+      "Stecke ein 25-cm-Kabel in Anschluss B. Stecke das andere Ende in den großen Motor neben dem EV3.")
+cable(58, '35 cm',
+      "Plug a 35 cm cable into port C, port D stays empty. Plug the other end into the large motor on the gear side. No cable may touch the wheels, the gears or the paper.",
+      "Sett en 35 cm kabel i port C, port D står tom. Sett den andre enden i den store motoren på tannhjulssiden. Ingen kabel må ta borti hjulene, tannhjulene eller papiret.",
+      "Вставьте кабель 35 см в порт C, порт D остаётся пустым. Другой конец вставьте в большой мотор со стороны шестерён. Кабели не должны касаться колёс, шестерён и бумаги.",
+      "Stecke ein 35-cm-Kabel in Anschluss C, Anschluss D bleibt leer. Stecke das andere Ende in den großen Motor auf der Zahnradseite. Kein Kabel darf Räder, Zahnräder oder Papier berühren.")
 stage(58, 58,
-      f"Look at the printer from the other end of the EV3. Turn the handle from step {HANDLE} until the grey rod under the carriage is at its lowest. Slide the pen up or down until its tip just touches the paper.",
-      f"Se på skriveren fra den andre enden av EV3. Drei håndtaket fra trinn {HANDLE} til den grå stangen under vognen er helt nede. Skyv tusjen opp eller ned til spissen så vidt berører papiret.",
-      f"Посмотрите на принтер с другого конца EV3. Поверните ручку из шага {HANDLE}, пока серый стержень под кареткой не окажется в самом низу. Сдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.",
-      f"Schau den Drucker vom anderen Ende des EV3 an. Drehe den Griff aus Schritt {HANDLE}, bis die graue Stange unter dem Schlitten ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt.", BACK)
+      f"Slide a strip of paper, at most 5.5 cm wide, over both rollers and under the pen. Turn the handle from step {HANDLE} until the grey tube is at its lowest. Slide the pen up or down until its tip just touches the paper.",
+      f"Skyv en papirstrimmel på høyst 5,5 cm bredde over begge rullene og under tusjen. Drei håndtaket fra trinn {HANDLE} til det grå røret er helt nede. Skyv tusjen opp eller ned til spissen så vidt berører papiret.",
+      f"Протяните над обоими валиками под фломастером полоску бумаги шириной не больше 5,5 см. Поверните ручку из шага {HANDLE}, пока серая трубка не окажется в самом низу. Сдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.",
+      f"Schiebe einen höchstens 5,5 cm breiten Papierstreifen über beide Walzen und unter den Stift. Drehe den Griff aus Schritt {HANDLE}, bis das graue Rohr ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt.", BACK)
 ZOOM[str(len(STEPS))] = 90
 show(*range(rod, rod+5), handle-1, handle, "pen")
 arrow((slide-30, -330, 0), (slide-30, -270, 0))
@@ -1235,10 +1229,10 @@ arc(-222, 0, 0, 34, 20, 300, lambda a: (0, sin(a), cos(a)))
 
 # Page 59 shows the finished printer from both ends of the EV3.
 stage(59, 59,
-      "Your BANNER PRINT3R is ready. Design by Ralph Hempel. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.",
-      "Din BANNER PRINT3R er ferdig. Konstruksjon av Ralph Hempel. Original byggeveiledning av Ralph Hempel og Philippe «Philo» Hurbain.",
-      "Ваш BANNER PRINT3R готов. Конструкция: Ralph Hempel. Оригинальная инструкция: Ralph Hempel и Philippe «Philo» Hurbain.",
-      "Dein BANNER PRINT3R ist fertig. Entwurf von Ralph Hempel. Originalbauanleitung von Ralph Hempel und Philippe „Philo“ Hurbain.", SOCKETS)
+      "Your PLOTT3R is ready. LEGO calls it BANNER PRINT3R in its booklet. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.",
+      "Din PLOTT3R er ferdig. LEGO kaller den BANNER PRINT3R i sitt hefte. Original byggeveiledning av Ralph Hempel og Philippe «Philo» Hurbain.",
+      "Ваш PLOTT3R готов. В инструкции LEGO он называется BANNER PRINT3R. Оригинальная инструкция: Ralph Hempel и Philippe «Philo» Hurbain.",
+      "Dein PLOTT3R ist fertig. In der Anleitung von LEGO heißt er BANNER PRINT3R. Originalbauanleitung von Ralph Hempel und Philippe „Philo“ Hurbain.", SOCKETS)
 DETAILS[len(STEPS)] = [(BACK, range(count()), count(), count())]
 for letter in ("", "a"):
     show(*range(1, count()+1), "pen", label=f"{len(STEPS)}{letter}")
@@ -1257,22 +1251,58 @@ for step, *options in (
         (93, (-.35,-.57,-.74)), (95, (-.35,-.57,-.74)), (97, (-.47,-.74,.47), 0, 40), (114, (.07,-.57,-.82), 0, 40)):
     again(globals(), step, *options)
 del ARROWS['20a']  # The main picture has the way in. The frames hide it here.
+again(globals(), 104, (-.62, -.57, -.54))
+# Cable A at the medium motor and its way under the printer.
+again(globals(), 115, GEARS)
+again(globals(), 115, (.35, .8, -.5))
 # The same side as the main picture, closer, where the whole printer makes the rings small.
 for step in (53, 57, 67, 71, 75, 89, 91, 92, 114):
     again(globals(), step, STEPS[step-1][4], close=40)
 ZOOM |= {'20': 60, '26': 60, '28': 60, '30': 60}
 # How far the axles go in. turn stands an upright axle on end, as in the step.
 section(SECTIONS, 3, 11, 4, 12)
+section(SECTIONS, 5, 15, 16, overhang=110, crop=True)
 section(SECTIONS, 6, 15, 16, 17, 18, overhang=110, crop=True)
 section(SECTIONS, 9, 15, 19, 21, 16, 17, 18, 23, 24, width=90, overhang=110, crop=True)
+section(SECTIONS, 14, 37, 38, overhang=110, crop=True)
 section(SECTIONS, 15, 37, 38, 39, 40, overhang=110, crop=True)
 section(SECTIONS, 18, 37, 41, 43, 38, 39, 40, 45, 46, width=90, overhang=110, crop=True)
 section(SECTIONS, 21, 15, 19, 7, 24, 50, width=90)
+for step, red, held in ((22, 53, 51), (24, 61, 58)):  # The red pins sit only halfway in for now.
+    section(SECTIONS, step, red, held, eye=(0, 0, -1), turn=1, parked=True)
+section(SECTIONS, 23, 55, 54, parked=True)
 section(SECTIONS, 51, 128, 124, 127, width=90)
-section(SECTIONS, 53, 11, 124, 4, 12, 127, 128, width=90, overhang=60, crop=True)
+section(SECTIONS, 53, 11, 54, 124, 4, 12, 127, 128, width=90, overhang=60, crop=True)
 section(SECTIONS, 66, 155, 142, 156, width=90)
+section(SECTIONS, 76, 181, 180, 182)
 section(SECTIONS, 87, 208, 206, 192, 207, 204, eye=(0,0,-1), width=90, turn=1)
 section(SECTIONS, 94, 211, 216, 212, 214)
+section(SECTIONS, 95, 217, 216, 218)
 section(SECTIONS, 96, 213, 220, 212, 215, 222)
 section(SECTIONS, 103, 245, 237, 238, 241, 242, 243, 244)
 section(SECTIONS, 106, 251, 249, 253, 254)
+
+
+# Ways of the flat cables from the device to the EV3 with their first step, see cables.py.
+LEADS = {
+    "A": dict(cm=50, device=180, brick=257, ways=[
+        (115, dict(ends="device brick", points=[(-200, -38, 242), (-244.5, -57.6, 224.4), (-196.7, -6.3, 308.9),
+            (-179.9, 89.7, 254.1), (-114.7, 101.7, 102.8), (10.8, 89.1, -27.2), (88.9, 78.4, -98.7),
+            (224.4, 110.4, -283.5), (352.7, 105.4, -356.5), (376.7, 69.3, -309), (397, 58, -290)],
+            flat={3: (0.98, 0.17, 0.14), 5: (0.34, -0.07, -0.94), 7: (0.9, -0.36, -0.24)})),
+    ]),
+    "B": dict(cm=25, device=142, brick=257, ways=[
+        (116, dict(ends="device brick", points=[(160, -59, -230), (147.5, -279.1, -225), (160.8, -35.5, -302.6),
+            (171.6, 2.1, -359.7), (261.1, 53.8, -452.8), (339.1, 62.8, -436.8), (403.5, -63.5, -300.2),
+            (369, 58, -290)],
+            flat={2: (0.82, 0.14, -0.56), 3: (0.86, -0.48, -0.14), 4: (0.23, -0.85, -0.47),
+                  5: (-0.45, -0.84, -0.3)})),
+    ]),
+    "C": dict(cm=35, device=124, brick=257, ways=[
+        (117, dict(ends="device brick", points=[(-160, -59, -230), (-211.6, -36, -221), (-149.5, 2.4, -340),
+            (-96.6, 75.5, -356.6), (13.3, 100.3, -370.6), (170.9, 105.7, -398), (296.5, 92.1, -399.5),
+            (374, 73.6, -295.6), (341, 58, -290)],
+            flat={2: (0.25, -0.95, 0.19), 4: (-0.35, 0.93, -0.09), 6: (0.34, 0.7, 0.62)})),
+    ]),
+}
+# End of the ways.

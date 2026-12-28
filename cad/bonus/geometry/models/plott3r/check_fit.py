@@ -352,18 +352,19 @@ def check(archive, articulated=None):
         print(f'link #{link} lies {tread-near:.2f} LDU inside the nominal tread radius {tread:.2f}')
 
     # Pages 53–55. Every upper elbow points down under the blue pin.
-    same(point(257, 95646, 0, 0, 120), [340, 60, -280], 'EV3 output end')
-    same(point(257, 95646, 90, 0, 0), [250, 60, -160], 'speaker side')
+    # The EV3 sits one hole higher than there, so that the rechargeable battery stays above the table.
+    same(point(257, 95646, 0, 0, 120), [340, 40, -280], 'EV3 output end')
+    same(point(257, 95646, 90, 0, 0), [250, 40, -160], 'speaker side')
     # The outer pins #258-260 and #262-264, the blue ones #261 and #265 and the
     # inner pins #270-273 stand in this order from top to bottom.
     for side, outer, inner, upper, post in ((-1, 258, 270, 266, 167), (1, 262, 272, 268, 168)):
         inner_z, outer_z = -160 + side*40, -160 + side*80
-        for pin, y, elbow in ((outer, 60, upper), (outer+1, 80, upper+1), (outer+2, 100, upper+1)):
+        for pin, y, elbow in ((outer, 40, upper), (outer+1, 60, upper+1), (outer+2, 80, upper+1)):
             crossing(shaft(pin, 2780), elbow, 32140, [240, y, outer_z], 20)
             crossing(shaft(pin, 2780), 257, 95646, [259, y, outer_z], 18)
-        for pin, y, elbow in ((outer+3, 60, upper), (inner, 80, upper), (inner+1, 100, upper+1)):
-            ends = shaft(pin, 6558 if y == 60 else 2780)
-            if y == 60:
+        for pin, y, elbow in ((outer+3, 40, upper), (inner, 60, upper), (inner+1, 80, upper+1)):
+            ends = shaft(pin, 6558 if y == 40 else 2780)
+            if y == 40:
                 crossing(ends, 257, 95646, [259, y, inner_z], 18)
             crossing(ends, elbow, 32140, [240, y, inner_z], 20)
             crossing(ends, post, 32009, [220, y, inner_z], 20)
