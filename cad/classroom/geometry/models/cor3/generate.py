@@ -3,6 +3,7 @@ from argparse import ArgumentParser
 from collections import Counter
 from contextlib import contextmanager
 from dataclasses import replace
+from itertools import count
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -70,6 +71,7 @@ def drawing_views():
     from assembly import lib, placed
     from leads import cable_mesh
     tube, step, marks = draw.tube, draw.step, draw.marks
+    serial = count()
 
     def bores(rows, shifts):
         # Mark the actual keyed bore. Moving its cross onto the outer rim
@@ -79,6 +81,10 @@ def drawing_views():
     def fitted(name, cable):
         wire, plugs = cable_mesh(cable)
         triangles = np.concatenate([wire, *plugs])
+        # draw keeps the first mesh it meets under a name.
+        known = draw.TUBE.get(name + '.dat')
+        if known is not None and not np.array_equal(known[0], triangles):
+            raise ValueError(f'Two shapes for {name}')
         draw.TUBE[name + '.dat'] = triangles, np.full(len(triangles), 16)
         return name
 
@@ -86,8 +92,8 @@ def drawing_views():
         # COR3 counts and labels its leads in its own tray. Pass the fitted
         # meshes as coloured objects, including the two plugs on each lead.
         objects = list(new)
-        for i, (route, colour) in enumerate(cables):
-            part = fitted(f'cable{number}{i}', route)
+        for route, colour in cables:
+            part = fitted(f'cable{next(serial)}', route)
             objects.append((part, colour, np.eye(4), np.zeros(3)))
         if flush_axle is not None:
             # Coaxial but separate joints. A beam cannot slide onto an end
@@ -383,25 +389,27 @@ def detail_picture(items, detail):
     """A common projection for the fitted support, hub and exposed section."""
     import numpy as np
     import draw
-    from assembly import lib, rotation
+    from assembly import lib, rotation, shift
     from PIL import Image, ImageDraw, ImageFilter
 
     eye = detail['eye']
     axes = detail['parts']
     if 'battery' in detail:
-        # Show the fitted grey pack on the underside of the controller.
+        # The grey pack under its well. The view beside it shows the pack seated.
         brick, colour, matrix = items[detail['battery']]
-        fitted = []
+        scene = []
         for name, local in lib.refs(brick + '.dat'):
-            battery = name == '95656.dat'
-            fitted.append((Path(name).stem, 71 if battery else colour, matrix @ local, battery))
-        # Show the contacts aligned under the battery well, then the seated pack.
-        from assembly import shift
-        separate = [(part, c, shift(0, 110, 0) @ m if new else m, new)
-                    for part, c, m, new in fitted]
-        panel = Image.new('RGB', (1030, 490), 'white')
-        panel.paste(draw.straight(separate, [-.64, .5, -1], 510, 490))
-        panel.paste(draw.straight(fitted, eye, 500, 480), (530, 5))
+            pack = name == '95656.dat'
+            m = shift(0, detail['drop'], 0) @ matrix @ local if pack else matrix @ local
+            scene.append((Path(name).stem, 71 if pack else colour, m, pack))
+        panel = draw.straight(scene, eye, 316, 456)
+        lo, hi = draw.frame(scene, eye)
+        zoom = min(286 / (hi[0] - lo[0]), 426 / (hi[1] - lo[1]))
+        (x, low), (_, high) = [((draw.camera(eye) @ point)[:2] - (lo + hi) / 2) * zoom + [158, 228]
+                               for point in detail['arrow']]
+        pen = ImageDraw.Draw(panel)
+        pen.line((x, low, x, high + 24), fill=draw.GREEN, width=8)
+        pen.polygon([(x, high), (x - 13, high + 30), (x + 13, high + 30)], fill=draw.GREEN)
         return panel
     if 'shaft' in detail:
         # Looking into the sleeve from the button side. Project the actual
@@ -507,6 +515,22 @@ def frame_detail(image, picture):
     return page
 
 
+def beside(image, pack, leads):
+    """The plate and its three small views in one wide page."""
+    from PIL import Image, ImageDraw
+
+    # draw.auto leaves the plate on the left and its second camera in this box.
+    under = image.crop((704, 232, 1256, 792)).resize((449, 456), Image.LANCZOS)
+    page = Image.new('RGB', (1510, 1024), 'white')
+    page.paste(image.crop((0, 0, 700, 1024)))
+    pen = ImageDraw.Draw(page)
+    for panel, x, y in ((under, 710, 24), (pack, 1174, 24), (leads, 710, 506)):
+        page.paste(panel, (x, y))
+        pen.rounded_rectangle((x - 4, y - 4, x + panel.width + 4, y + panel.height + 4), 14,
+                              outline=(120, 200, 165), width=4)
+    return page
+
+
 def base_details(image, items, frame, plan):
     """Local construction views and the seated position in the full base."""
     from PIL import Image, ImageDraw
@@ -561,18 +585,17 @@ def base_details(image, items, frame, plan):
             cable = lead(plan['routes'], name, items)
             part = draw.tube('detail-' + name, cable)
             scene.append((part, plan['routes'][name]['colour'], np.eye(4), True))
-        view = draw.straight(scene, spec['eye'], 752, 470)
+        view = draw.straight(scene, spec['eye'], 780, 490)
         lo, hi = draw.frame(scene, spec['eye'])
-        zoom = min(722 / (hi[0] - lo[0]), 440 / (hi[1] - lo[1]))
+        zoom = min(750 / (hi[0] - lo[0]), 460 / (hi[1] - lo[1]))
         pen = ImageDraw.Draw(view)
         for name, point in spec['tags']:
             colour = plan['routes'][name]['colour']
             port = plan['routes'][plan['routes'][name]['lead']]['port']
-            x, y = ((draw.camera(spec['eye']) @ point)[:2] - (lo + hi) / 2) * zoom + [376, 235]
-            pen.rounded_rectangle((x - 24, y - 24, x + 24, y + 24), 11, fill='#' + draw.PAL[colour])
-            pen.text((x, y), port, font=draw.F(32), fill='white', anchor='mm')
-        show(view)
-        show(detail_picture(items, detail))
+            x, y = ((draw.camera(spec['eye']) @ point)[:2] - (lo + hi) / 2) * zoom + [390, 245]
+            pen.rounded_rectangle((x - 29, y - 29, x + 29, y + 29), 13, fill='#' + draw.PAL[colour])
+            pen.text((x, y), port, font=draw.F(38), fill='white', anchor='mm')
+        image = beside(image, detail_picture(items, detail), view)
     elif 'partial' in detail:
         # The axle starts in the colour tower and supports both half bushes
         # before its tip enters the other T. Compare with the seated section.

@@ -5918,24 +5918,24 @@
       "refs": [],
       "text": [
         [
-          "Power off. Set the base upright with the rear facing you.",
-          "Click 35 cm leads into both large motors, latch up. B is on the button side, C on the colour side.",
-          "Curve the leads outwards beyond the rigid plugs."
+          "Set the base upright with the rear facing you.",
+          "Click 35 cm leads into both large motors, latch up.",
+          "Curve them outwards beyond the rigid plugs."
         ],
         [
-          "Strøm av. Sett understellet riktig vei med bakenden mot deg.",
-          "Klikk kabler på 35 cm inn i begge store motorer med låsetappen opp. B er på knappsiden, C på fargesiden.",
-          "Bøy kablene utover etter de stive pluggene."
+          "Sett understellet riktig vei med bakenden mot deg.",
+          "Klikk kabler på 35 cm inn i begge store motorer med låsetappen opp.",
+          "Bøy dem utover etter de stive pluggene."
         ],
         [
-          "Питание выключено. Поставьте основание задней стороной к себе, шариком вниз.",
-          "Вставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка. B со стороны кнопки, C со стороны датчика цвета.",
-          "Отведите провода в стороны, не сгибая штекеры."
+          "Поставьте основание задней стороной к себе, шариком вниз.",
+          "Вставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка.",
+          "Отведите их в стороны, не сгибая штекеры."
         ],
         [
-          "Strom aus. Stelle das Fahrgestell aufrecht mit dem Heck zu dir.",
-          "Lass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten. B ist auf der Tasterseite, C auf der Farbseite.",
-          "Führe die Kabel erst hinter den festen Steckern nach außen."
+          "Stelle das Fahrgestell aufrecht mit dem Heck zu dir.",
+          "Lass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten.",
+          "Führe sie erst hinter den festen Steckern nach außen."
         ]
       ],
       "eye": [
@@ -6258,24 +6258,24 @@
       "refs": [],
       "text": [
         [
-          "Feed lead 1 up through the opening behind the 5L axle.",
-          "Keep the tan pins up and leads B and C outside.",
-          "Check that all three plugs sit straight, then press the short blue ends into the top rear motor holes."
+          "Feed only lead 1 up through the opening behind the 5L axle.",
+          "Check that all three plugs sit straight.",
+          "Press the short blue ends into the top rear motor holes."
         ],
         [
-          "Før kabel 1 opp gjennom åpningen bak 5L-akselen.",
-          "Hold de beige pinnene opp og kabel B og C utenfor.",
-          "Kjenn at alle tre pluggene sitter rett, og trykk de korte blå endene inn i de øverste hullene bak på motorene."
+          "Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.",
+          "Kjenn at alle tre pluggene sitter rett.",
+          "Trykk de korte blå endene inn i de øverste hullene bak på motorene."
         ],
         [
-          "Проведите провод 1 вверх через проём за осью 5L.",
-          "Бежевые штифты смотрят вверх, провода B и C снаружи.",
-          "Проверьте, что все три штекера стоят прямо, и вставьте короткие синие концы в верхние задние отверстия моторов."
+          "Проведите вверх через проём за осью 5L только провод 1.",
+          "Проверьте, что все три штекера стоят прямо.",
+          "Вставьте короткие синие концы в верхние задние отверстия моторов."
         ],
         [
-          "Führe Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.",
-          "Halte die beigen Stifte oben und die Kabel B und C außen.",
-          "Prüfe, ob alle drei Stecker gerade sitzen, und drücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."
+          "Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.",
+          "Prüfe, ob alle drei Stecker gerade sitzen.",
+          "Drücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."
         ]
       ],
       "eye": [
@@ -8305,22 +8305,22 @@
         [
           "Press the second white guard up onto all four ends.",
           "Roll the base gently through one full wheel turn on the floor.",
-          "If a tyre rubs, press that wheel’s frame and guard fully onto their pins. Roll again."
+          "If a tyre rubs, press that wheel’s frame and guard fully onto their pins."
         ],
         [
           "Trykk den andre hvite skjermen opp på alle fire endene.",
           "Rull understellet forsiktig én hel hjulomdreining på gulvet.",
-          "Subber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene. Rull på nytt."
+          "Subber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene."
         ],
         [
           "Наденьте снизу второе белое ограждение на все четыре конца.",
           "Плавно прокатите основание по полу на полный оборот колёс.",
-          "Если трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса. Прокатите снова."
+          "Если трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса."
         ],
         [
           "Drücke den zweiten weißen Schutzbügel von unten auf alle vier Enden.",
           "Rolle das Fahrgestell vorsichtig eine volle Radumdrehung über den Boden.",
-          "Schleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte. Rolle noch einmal."
+          "Schleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte."
         ]
       ],
       "eye": [
@@ -8406,22 +8406,22 @@
       "text": [
         [
           "With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.",
-          "Lay lead A across the button-side motor with its loop outside. Lead 1 hangs out at the back.",
+          "Lay lead A across the button-side motor with its loop outside.",
           "Lower the brick onto both tan pins with the letters forward."
         ],
         [
           "Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.",
-          "Legg kabel A på tvers over motoren på knappsiden med løkken utenfor. Kabel 1 henger ut bak.",
+          "Legg kabel A på tvers over motoren på knappsiden med løkken utenfor.",
           "Senk EV3-klossen ned på de beige pinnene med bokstavene foran."
         ],
         [
           "Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.",
-          "Проложите провод A поперёк мотора со стороны кнопки, петлёй наружу. Провод 1 свисает сзади.",
+          "Проложите провод A поперёк мотора со стороны кнопки, петлёй наружу.",
           "Опустите блок на оба бежевых штифта буквами вперёд."
         ],
         [
           "Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.",
-          "Lege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen. Kabel 1 hängt hinten heraus.",
+          "Lege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen.",
           "Senke den Stein mit den Buchstaben nach vorn auf die beigen Stifte."
         ]
       ],
@@ -8453,9 +8453,9 @@
           161
         ],
         "eye": [
-          -0.42,
-          1,
-          -0.46
+          -0.64,
+          0.5,
+          -1
         ],
         "exit": {
           "parts": [
@@ -8492,7 +8492,20 @@
               ]
             ]
           ]
-        }
+        },
+        "drop": 150,
+        "arrow": [
+          [
+            0,
+            -25,
+            -211
+          ],
+          [
+            0,
+            -135,
+            -211
+          ]
+        ]
       },
       "tags": [
         [
@@ -9008,24 +9021,24 @@
       "refs": [],
       "text": [
         [
-          "Power off. Roll the robot one full wheel turn on the floor.",
-          "If a tyre rubs, press its frame and guard fully onto the pins. Tuck rubbing leads behind the brick.",
-          "First move leads away from the gears, then gently turn a red sleeve."
+          "Move every lead clear of the wheels and gears.",
+          "Roll the robot one full wheel turn on the floor.",
+          "Gently turn a red sleeve. Nothing may rub."
         ],
         [
-          "Strøm av. Rull roboten én hel hjulomdreining på gulvet.",
-          "Subber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene. Legg kabler som subber, bak klossen.",
-          "Flytt først kablene bort fra tannhjulene, og vri så forsiktig på en rød hylse."
+          "Legg alle kablene unna hjulene og tannhjulene.",
+          "Rull roboten én hel hjulomdreining på gulvet.",
+          "Vri forsiktig på en rød hylse. Ingenting skal subbe."
         ],
         [
-          "Питание выключено. Прокатите робота по полу на полный оборот колёс.",
-          "Если трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса. Трущийся провод уберите за блок.",
-          "Сначала отведите провода от шестерён, затем осторожно поверните красную муфту."
+          "Отведите все провода от колёс и шестерён.",
+          "Прокатите робота по полу на полный оборот колёс.",
+          "Осторожно поверните красную муфту. Ничто не должно тереться."
         ],
         [
-          "Strom aus. Rolle den Roboter eine volle Radumdrehung über den Boden.",
-          "Schleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte. Lege schleifende Kabel hinter den Stein.",
-          "Lege zuerst die Kabel von den Zahnrädern weg, dann drehe vorsichtig eine rote Hülse."
+          "Lege alle Kabel von den Rädern und Zahnrädern weg.",
+          "Rolle den Roboter eine volle Radumdrehung über den Boden.",
+          "Drehe vorsichtig eine rote Hülse. Nichts darf schleifen."
         ]
       ],
       "eye": [
@@ -9103,24 +9116,24 @@
       "refs": [],
       "text": [
         [
-          "First build → collector 99, forks 116 or hook 132. Skip removal.",
-          "Power off for changes. On the collector, remove both bars first.",
-          "Hold the red sleeve and pull each arm sideways away from the gears."
+          "First build → collector 99, forks 116 or hook 132.",
+          "Tool change → with power off, first take both bars off the collector.",
+          "Then hold the red sleeve and pull each arm sideways away from the gears."
         ],
         [
-          "Første bygg → samler 99, gafler 116 eller krok 132. Hopp over demontering.",
-          "Bytt med strømmen av. På samleren tar du av begge tverrbjelkene først.",
-          "Hold den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene."
+          "Første bygg → samler 99, gafler 116 eller krok 132.",
+          "Bytte av verktøy → ta først begge tverrbjelkene av samleren, med strømmen av.",
+          "Hold så den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene."
         ],
         [
-          "Первая сборка → сборщик 99, вилки 116 или крюк 132. Пропустите снятие.",
-          "Меняйте насадку при выключенном питании. У сборщика сначала снимите обе балки.",
-          "Держите красную муфту и вытягивайте каждое плечо вбок от шестерён."
+          "Первая сборка → сборщик 99, вилки 116 или крюк 132.",
+          "Смена насадки → при выключенном питании сначала снимите обе балки сборщика.",
+          "Затем держите красную муфту и вытягивайте каждое плечо вбок от шестерён."
         ],
         [
-          "Erster Bau → Sammler 99, Gabeln 116 oder Haken 132. Abbau überspringen.",
-          "Zum Wechsel Strom aus. Beim Sammler zuerst beide Querbalken abnehmen.",
-          "Halte die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg."
+          "Erster Bau → Sammler 99, Gabeln 116 oder Haken 132.",
+          "Werkzeugwechsel → Strom aus und beim Sammler zuerst beide Querbalken abnehmen.",
+          "Halte dann die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg."
         ]
       ],
       "eye": [
@@ -10296,24 +10309,24 @@
       "refs": [],
       "text": [
         [
-          "Power off. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.",
+          "From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.",
           "Lower it 15° and return to this 34° start mark.",
-          "If it rubs, stop, push both arms fully in and retry."
+          "If it rubs, push both arms fully in and retry."
         ],
         [
-          "Strøm av. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.",
+          "Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.",
           "Senk armen 15° og hev den til startmerket på 34°.",
-          "Subber den, stopper du, trykker begge armene helt inn og prøver igjen."
+          "Subber den, trykker du begge armene helt inn og prøver igjen."
         ],
         [
-          "Питание выключено. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.",
+          "Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.",
           "Опустите плечо на 15° и верните его к этой стартовой метке 34°.",
-          "Если плечо трёт, остановитесь, вставьте оба плеча до упора и повторите."
+          "Если плечо трёт, вставьте оба плеча до упора и повторите."
         ],
         [
-          "Strom aus. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.",
+          "Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.",
           "Senke ihn 15° und führe ihn zu dieser 34°-Startmarke zurück.",
-          "Schleift er, halte an, drücke beide Arme ganz ein und wiederhole."
+          "Schleift er, drücke beide Arme ganz ein und wiederhole."
         ]
       ],
       "eye": [
@@ -11481,24 +11494,24 @@
       "refs": [],
       "text": [
         [
-          "Power off. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.",
+          "From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.",
           "Lower it 15° and return to this 34° start mark.",
-          "If it rubs, stop, push both arms fully in and retry."
+          "If it rubs, push both arms fully in and retry."
         ],
         [
-          "Strøm av. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.",
+          "Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.",
           "Senk armen 15° og hev den til startmerket på 34°.",
-          "Subber den, stopper du, trykker begge armene helt inn og prøver igjen."
+          "Subber den, trykker du begge armene helt inn og prøver igjen."
         ],
         [
-          "Питание выключено. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.",
+          "Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.",
           "Опустите плечо на 15° и верните его к этой стартовой метке 34°.",
-          "Если плечо трёт, остановитесь, вставьте оба плеча до упора и повторите."
+          "Если плечо трёт, вставьте оба плеча до упора и повторите."
         ],
         [
-          "Strom aus. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.",
+          "Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.",
           "Senke ihn 15° und führe ihn zu dieser 34°-Startmarke zurück.",
-          "Schleift er, halte an, drücke beide Arme ganz ein und wiederhole."
+          "Schleift er, drücke beide Arme ganz ein und wiederhole."
         ]
       ],
       "eye": [
@@ -12210,24 +12223,24 @@
       "refs": [],
       "text": [
         [
-          "Power off. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.",
+          "From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.",
           "Lower it 15° and return to this 34° start mark.",
-          "If it rubs, stop, push the arm fully in and retry."
+          "If it rubs, push the arm fully in and retry."
         ],
         [
-          "Strøm av. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.",
+          "Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.",
           "Senk armen 15° og hev den til startmerket på 34°.",
-          "Subber den, stopper du, trykker armen helt inn og prøver igjen."
+          "Subber den, trykker du armen helt inn og prøver igjen."
         ],
         [
-          "Питание выключено. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.",
+          "Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.",
           "Опустите плечо на 15° и верните его к этой стартовой метке 34°.",
-          "Если плечо трёт, остановитесь, вставьте его до упора и повторите."
+          "Если плечо трёт, вставьте его до упора и повторите."
         ],
         [
-          "Strom aus. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.",
+          "Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.",
           "Senke ihn 15° und führe ihn zu dieser 34°-Startmarke zurück.",
-          "Schleift er, halte an, drücke den Arm ganz ein und wiederhole."
+          "Schleift er, drücke den Arm ganz ein und wiederhole."
         ]
       ],
       "eye": [

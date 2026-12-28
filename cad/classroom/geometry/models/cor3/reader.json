@@ -1029,10 +1029,10 @@
     },
     {
       "text": [
-        "Power off. Set the base upright with the rear facing you.\nClick 35 cm leads into both large motors, latch up. B is on the button side, C on the colour side.\nCurve the leads outwards beyond the rigid plugs.",
-        "Strøm av. Sett understellet riktig vei med bakenden mot deg.\nKlikk kabler på 35 cm inn i begge store motorer med låsetappen opp. B er på knappsiden, C på fargesiden.\nBøy kablene utover etter de stive pluggene.",
-        "Питание выключено. Поставьте основание задней стороной к себе, шариком вниз.\nВставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка. B со стороны кнопки, C со стороны датчика цвета.\nОтведите провода в стороны, не сгибая штекеры.",
-        "Strom aus. Stelle das Fahrgestell aufrecht mit dem Heck zu dir.\nLass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten. B ist auf der Tasterseite, C auf der Farbseite.\nFühre die Kabel erst hinter den festen Steckern nach außen."
+        "Set the base upright with the rear facing you.\nClick 35 cm leads into both large motors, latch up.\nCurve them outwards beyond the rigid plugs.",
+        "Sett understellet riktig vei med bakenden mot deg.\nKlikk kabler på 35 cm inn i begge store motorer med låsetappen opp.\nBøy dem utover etter de stive pluggene.",
+        "Поставьте основание задней стороной к себе, шариком вниз.\nВставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка.\nОтведите их в стороны, не сгибая штекеры.",
+        "Stelle das Fahrgestell aufrecht mit dem Heck zu dir.\nLass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten.\nFühre sie erst hinter den festen Steckern nach außen."
       ],
       "parts": {},
       "id": "drive-leads",
@@ -1125,10 +1125,10 @@
     },
     {
       "text": [
-        "Feed lead 1 up through the opening behind the 5L axle.\nKeep the tan pins up and leads B and C outside.\nCheck that all three plugs sit straight, then press the short blue ends into the top rear motor holes.",
-        "Før kabel 1 opp gjennom åpningen bak 5L-akselen.\nHold de beige pinnene opp og kabel B og C utenfor.\nKjenn at alle tre pluggene sitter rett, og trykk de korte blå endene inn i de øverste hullene bak på motorene.",
-        "Проведите провод 1 вверх через проём за осью 5L.\nБежевые штифты смотрят вверх, провода B и C снаружи.\nПроверьте, что все три штекера стоят прямо, и вставьте короткие синие концы в верхние задние отверстия моторов.",
-        "Führe Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.\nHalte die beigen Stifte oben und die Kabel B und C außen.\nPrüfe, ob alle drei Stecker gerade sitzen, und drücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."
+        "Feed only lead 1 up through the opening behind the 5L axle.\nCheck that all three plugs sit straight.\nPress the short blue ends into the top rear motor holes.",
+        "Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.\nKjenn at alle tre pluggene sitter rett.\nTrykk de korte blå endene inn i de øverste hullene bak på motorene.",
+        "Проведите вверх через проём за осью 5L только провод 1.\nПроверьте, что все три штекера стоят прямо.\nВставьте короткие синие концы в верхние задние отверстия моторов.",
+        "Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.\nPrüfe, ob alle drei Stecker gerade sitzen.\nDrücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."
       ],
       "parts": {},
       "id": "install-back-frame",
@@ -1497,10 +1497,10 @@
     },
     {
       "text": [
-        "Press the second white guard up onto all four ends.\nRoll the base gently through one full wheel turn on the floor.\nIf a tyre rubs, press that wheel’s frame and guard fully onto their pins. Roll again.",
-        "Trykk den andre hvite skjermen opp på alle fire endene.\nRull understellet forsiktig én hel hjulomdreining på gulvet.\nSubber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene. Rull på nytt.",
-        "Наденьте снизу второе белое ограждение на все четыре конца.\nПлавно прокатите основание по полу на полный оборот колёс.\nЕсли трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса. Прокатите снова.",
-        "Drücke den zweiten weißen Schutzbügel von unten auf alle vier Enden.\nRolle das Fahrgestell vorsichtig eine volle Radumdrehung über den Boden.\nSchleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte. Rolle noch einmal."
+        "Press the second white guard up onto all four ends.\nRoll the base gently through one full wheel turn on the floor.\nIf a tyre rubs, press that wheel’s frame and guard fully onto their pins.",
+        "Trykk den andre hvite skjermen opp på alle fire endene.\nRull understellet forsiktig én hel hjulomdreining på gulvet.\nSubber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene.",
+        "Наденьте снизу второе белое ограждение на все четыре конца.\nПлавно прокатите основание по полу на полный оборот колёс.\nЕсли трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса.",
+        "Drücke den zweiten weißen Schutzbügel von unten auf alle vier Enden.\nRolle das Fahrgestell vorsichtig eine volle Radumdrehung über den Boden.\nSchleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte."
       ],
       "parts": {
         "32009-15": 1
@@ -1513,10 +1513,10 @@
     },
     {
       "text": [
-        "With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.\nLay lead A across the button-side motor with its loop outside. Lead 1 hangs out at the back.\nLower the brick onto both tan pins with the letters forward.",
-        "Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.\nLegg kabel A på tvers over motoren på knappsiden med løkken utenfor. Kabel 1 henger ut bak.\nSenk EV3-klossen ned på de beige pinnene med bokstavene foran.",
-        "Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.\nПроложите провод A поперёк мотора со стороны кнопки, петлёй наружу. Провод 1 свисает сзади.\nОпустите блок на оба бежевых штифта буквами вперёд.",
-        "Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.\nLege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen. Kabel 1 hängt hinten heraus.\nSenke den Stein mit den Buchstaben nach vorn auf die beigen Stifte."
+        "With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.\nLay lead A across the button-side motor with its loop outside.\nLower the brick onto both tan pins with the letters forward.",
+        "Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.\nLegg kabel A på tvers over motoren på knappsiden med løkken utenfor.\nSenk EV3-klossen ned på de beige pinnene med bokstavene foran.",
+        "Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.\nПроложите провод A поперёк мотора со стороны кнопки, петлёй наружу.\nОпустите блок на оба бежевых штифта буквами вперёд.",
+        "Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.\nLege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen.\nSenke den Stein mit den Buchstaben nach vorn auf die beigen Stifte."
       ],
       "parts": {
         "95646c01-15": 1
@@ -1633,10 +1633,10 @@
     },
     {
       "text": [
-        "Power off. Roll the robot one full wheel turn on the floor.\nIf a tyre rubs, press its frame and guard fully onto the pins. Tuck rubbing leads behind the brick.\nFirst move leads away from the gears, then gently turn a red sleeve.",
-        "Strøm av. Rull roboten én hel hjulomdreining på gulvet.\nSubber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene. Legg kabler som subber, bak klossen.\nFlytt først kablene bort fra tannhjulene, og vri så forsiktig på en rød hylse.",
-        "Питание выключено. Прокатите робота по полу на полный оборот колёс.\nЕсли трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса. Трущийся провод уберите за блок.\nСначала отведите провода от шестерён, затем осторожно поверните красную муфту.",
-        "Strom aus. Rolle den Roboter eine volle Radumdrehung über den Boden.\nSchleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte. Lege schleifende Kabel hinter den Stein.\nLege zuerst die Kabel von den Zahnrädern weg, dann drehe vorsichtig eine rote Hülse."
+        "Move every lead clear of the wheels and gears.\nRoll the robot one full wheel turn on the floor.\nGently turn a red sleeve. Nothing may rub.",
+        "Legg alle kablene unna hjulene og tannhjulene.\nRull roboten én hel hjulomdreining på gulvet.\nVri forsiktig på en rød hylse. Ingenting skal subbe.",
+        "Отведите все провода от колёс и шестерён.\nПрокатите робота по полу на полный оборот колёс.\nОсторожно поверните красную муфту. Ничто не должно тереться.",
+        "Lege alle Kabel von den Rädern und Zahnrädern weg.\nRolle den Roboter eine volle Radumdrehung über den Boden.\nDrehe vorsichtig eine rote Hülse. Nichts darf schleifen."
       ],
       "parts": {},
       "id": "check-wiring",
@@ -1647,10 +1647,10 @@
     },
     {
       "text": [
-        "First build → collector 99, forks 116 or hook 132. Skip removal.\nPower off for changes. On the collector, remove both bars first.\nHold the red sleeve and pull each arm sideways away from the gears.",
-        "Første bygg → samler 99, gafler 116 eller krok 132. Hopp over demontering.\nBytt med strømmen av. På samleren tar du av begge tverrbjelkene først.\nHold den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene.",
-        "Первая сборка → сборщик 99, вилки 116 или крюк 132. Пропустите снятие.\nМеняйте насадку при выключенном питании. У сборщика сначала снимите обе балки.\nДержите красную муфту и вытягивайте каждое плечо вбок от шестерён.",
-        "Erster Bau → Sammler 99, Gabeln 116 oder Haken 132. Abbau überspringen.\nZum Wechsel Strom aus. Beim Sammler zuerst beide Querbalken abnehmen.\nHalte die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg."
+        "First build → collector 99, forks 116 or hook 132.\nTool change → with power off, first take both bars off the collector.\nThen hold the red sleeve and pull each arm sideways away from the gears.",
+        "Første bygg → samler 99, gafler 116 eller krok 132.\nBytte av verktøy → ta først begge tverrbjelkene av samleren, med strømmen av.\nHold så den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene.",
+        "Первая сборка → сборщик 99, вилки 116 или крюк 132.\nСмена насадки → при выключенном питании сначала снимите обе балки сборщика.\nЗатем держите красную муфту и вытягивайте каждое плечо вбок от шестерён.",
+        "Erster Bau → Sammler 99, Gabeln 116 oder Haken 132.\nWerkzeugwechsel → Strom aus und beim Sammler zuerst beide Querbalken abnehmen.\nHalte dann die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg."
       ],
       "parts": {},
       "id": "start-here",

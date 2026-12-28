@@ -1663,27 +1663,27 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Power off. Set the base upright with the rear facing you.
-2. Click 35 cm leads into both large motors, latch up. B is on the button side, C on the colour side.
-3. Curve the leads outwards beyond the rigid plugs.
+1. Set the base upright with the rear facing you.
+2. Click 35 cm leads into both large motors, latch up.
+3. Curve them outwards beyond the rigid plugs.
 
 **NB**
 
-1. Strøm av. Sett understellet riktig vei med bakenden mot deg.
-2. Klikk kabler på 35 cm inn i begge store motorer med låsetappen opp. B er på knappsiden, C på fargesiden.
-3. Bøy kablene utover etter de stive pluggene.
+1. Sett understellet riktig vei med bakenden mot deg.
+2. Klikk kabler på 35 cm inn i begge store motorer med låsetappen opp.
+3. Bøy dem utover etter de stive pluggene.
 
 **RU**
 
-1. Питание выключено. Поставьте основание задней стороной к себе, шариком вниз.
-2. Вставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка. B со стороны кнопки, C со стороны датчика цвета.
-3. Отведите провода в стороны, не сгибая штекеры.
+1. Поставьте основание задней стороной к себе, шариком вниз.
+2. Вставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка.
+3. Отведите их в стороны, не сгибая штекеры.
 
 **DE**
 
-1. Strom aus. Stelle das Fahrgestell aufrecht mit dem Heck zu dir.
-2. Lass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten. B ist auf der Tasterseite, C auf der Farbseite.
-3. Führe die Kabel erst hinter den festen Steckern nach außen.
+1. Stelle das Fahrgestell aufrecht mit dem Heck zu dir.
+2. Lass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten.
+3. Führe sie erst hinter den festen Steckern nach außen.
 
 ### 60 · [PDF 25](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=25)
 
@@ -1817,27 +1817,27 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Feed lead 1 up through the opening behind the 5L axle.
-2. Keep the tan pins up and leads B and C outside.
-3. Check that all three plugs sit straight, then press the short blue ends into the top rear motor holes.
+1. Feed only lead 1 up through the opening behind the 5L axle.
+2. Check that all three plugs sit straight.
+3. Press the short blue ends into the top rear motor holes.
 
 **NB**
 
-1. Før kabel 1 opp gjennom åpningen bak 5L-akselen.
-2. Hold de beige pinnene opp og kabel B og C utenfor.
-3. Kjenn at alle tre pluggene sitter rett, og trykk de korte blå endene inn i de øverste hullene bak på motorene.
+1. Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.
+2. Kjenn at alle tre pluggene sitter rett.
+3. Trykk de korte blå endene inn i de øverste hullene bak på motorene.
 
 **RU**
 
-1. Проведите провод 1 вверх через проём за осью 5L.
-2. Бежевые штифты смотрят вверх, провода B и C снаружи.
-3. Проверьте, что все три штекера стоят прямо, и вставьте короткие синие концы в верхние задние отверстия моторов.
+1. Проведите вверх через проём за осью 5L только провод 1.
+2. Проверьте, что все три штекера стоят прямо.
+3. Вставьте короткие синие концы в верхние задние отверстия моторов.
 
 **DE**
 
-1. Führe Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.
-2. Halte die beigen Stifte oben und die Kabel B und C außen.
-3. Prüfe, ob alle drei Stecker gerade sitzen, und drücke die kurzen blauen Enden in die oberen hinteren Motorlöcher.
+1. Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.
+2. Prüfe, ob alle drei Stecker gerade sitzen.
+3. Drücke die kurzen blauen Enden in die oberen hinteren Motorlöcher.
 
 ### 66 · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=24)
 
@@ -2413,25 +2413,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 1. Press the second white guard up onto all four ends.
 2. Roll the base gently through one full wheel turn on the floor.
-3. If a tyre rubs, press that wheel’s frame and guard fully onto their pins. Roll again.
+3. If a tyre rubs, press that wheel’s frame and guard fully onto their pins.
 
 **NB**
 
 1. Trykk den andre hvite skjermen opp på alle fire endene.
 2. Rull understellet forsiktig én hel hjulomdreining på gulvet.
-3. Subber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene. Rull på nytt.
+3. Subber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene.
 
 **RU**
 
 1. Наденьте снизу второе белое ограждение на все четыре конца.
 2. Плавно прокатите основание по полу на полный оборот колёс.
-3. Если трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса. Прокатите снова.
+3. Если трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса.
 
 **DE**
 
 1. Drücke den zweiten weißen Schutzbügel von unten auf alle vier Enden.
 2. Rolle das Fahrgestell vorsichtig eine volle Radumdrehung über den Boden.
-3. Schleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte. Rolle noch einmal.
+3. Schleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte.
 
 ## EV3 brick · EV3-enhet · Блок EV3 · EV3-Stein
 
@@ -2444,25 +2444,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 **EN**
 
 1. With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.
-2. Lay lead A across the button-side motor with its loop outside. Lead 1 hangs out at the back.
+2. Lay lead A across the button-side motor with its loop outside.
 3. Lower the brick onto both tan pins with the letters forward.
 
 **NB**
 
 1. Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.
-2. Legg kabel A på tvers over motoren på knappsiden med løkken utenfor. Kabel 1 henger ut bak.
+2. Legg kabel A på tvers over motoren på knappsiden med løkken utenfor.
 3. Senk EV3-klossen ned på de beige pinnene med bokstavene foran.
 
 **RU**
 
 1. Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.
-2. Проложите провод A поперёк мотора со стороны кнопки, петлёй наружу. Провод 1 свисает сзади.
+2. Проложите провод A поперёк мотора со стороны кнопки, петлёй наружу.
 3. Опустите блок на оба бежевых штифта буквами вперёд.
 
 **DE**
 
 1. Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.
-2. Lege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen. Kabel 1 hängt hinten heraus.
+2. Lege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen.
 3. Senke den Stein mit den Buchstaben nach vorn auf die beigen Stifte.
 
 ### 90 · [PDF 35](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=35)
@@ -2669,27 +2669,27 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Power off. Roll the robot one full wheel turn on the floor.
-2. If a tyre rubs, press its frame and guard fully onto the pins. Tuck rubbing leads behind the brick.
-3. First move leads away from the gears, then gently turn a red sleeve.
+1. Move every lead clear of the wheels and gears.
+2. Roll the robot one full wheel turn on the floor.
+3. Gently turn a red sleeve. Nothing may rub.
 
 **NB**
 
-1. Strøm av. Rull roboten én hel hjulomdreining på gulvet.
-2. Subber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene. Legg kabler som subber, bak klossen.
-3. Flytt først kablene bort fra tannhjulene, og vri så forsiktig på en rød hylse.
+1. Legg alle kablene unna hjulene og tannhjulene.
+2. Rull roboten én hel hjulomdreining på gulvet.
+3. Vri forsiktig på en rød hylse. Ingenting skal subbe.
 
 **RU**
 
-1. Питание выключено. Прокатите робота по полу на полный оборот колёс.
-2. Если трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса. Трущийся провод уберите за блок.
-3. Сначала отведите провода от шестерён, затем осторожно поверните красную муфту.
+1. Отведите все провода от колёс и шестерён.
+2. Прокатите робота по полу на полный оборот колёс.
+3. Осторожно поверните красную муфту. Ничто не должно тереться.
 
 **DE**
 
-1. Strom aus. Rolle den Roboter eine volle Radumdrehung über den Boden.
-2. Schleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte. Lege schleifende Kabel hinter den Stein.
-3. Lege zuerst die Kabel von den Zahnrädern weg, dann drehe vorsichtig eine rote Hülse.
+1. Lege alle Kabel von den Rädern und Zahnrädern weg.
+2. Rolle den Roboter eine volle Radumdrehung über den Boden.
+3. Drehe vorsichtig eine rote Hülse. Nichts darf schleifen.
 
 ## Choose one tool · Velg ett verktøy · Выберите одну насадку · Ein Werkzeug auswählen
 
@@ -2699,27 +2699,27 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. First build → collector 99, forks 116 or hook 132. Skip removal.
-2. Power off for changes. On the collector, remove both bars first.
-3. Hold the red sleeve and pull each arm sideways away from the gears.
+1. First build → collector 99, forks 116 or hook 132.
+2. Tool change → with power off, first take both bars off the collector.
+3. Then hold the red sleeve and pull each arm sideways away from the gears.
 
 **NB**
 
-1. Første bygg → samler 99, gafler 116 eller krok 132. Hopp over demontering.
-2. Bytt med strømmen av. På samleren tar du av begge tverrbjelkene først.
-3. Hold den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene.
+1. Første bygg → samler 99, gafler 116 eller krok 132.
+2. Bytte av verktøy → ta først begge tverrbjelkene av samleren, med strømmen av.
+3. Hold så den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene.
 
 **RU**
 
-1. Первая сборка → сборщик 99, вилки 116 или крюк 132. Пропустите снятие.
-2. Меняйте насадку при выключенном питании. У сборщика сначала снимите обе балки.
-3. Держите красную муфту и вытягивайте каждое плечо вбок от шестерён.
+1. Первая сборка → сборщик 99, вилки 116 или крюк 132.
+2. Смена насадки → при выключенном питании сначала снимите обе балки сборщика.
+3. Затем держите красную муфту и вытягивайте каждое плечо вбок от шестерён.
 
 **DE**
 
-1. Erster Bau → Sammler 99, Gabeln 116 oder Haken 132. Abbau überspringen.
-2. Zum Wechsel Strom aus. Beim Sammler zuerst beide Querbalken abnehmen.
-3. Halte die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg.
+1. Erster Bau → Sammler 99, Gabeln 116 oder Haken 132.
+2. Werkzeugwechsel → Strom aus und beim Sammler zuerst beide Querbalken abnehmen.
+3. Halte dann die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg.
 
 ## Option 1 · Collector · Valg 1 · Samler · Вариант 1 · Сборщик · Option 1 · Sammler
 
@@ -3095,27 +3095,27 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Power off. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.
+1. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.
 2. Lower it 15° and return to this 34° start mark.
-3. If it rubs, stop, push both arms fully in and retry.
+3. If it rubs, push both arms fully in and retry.
 
 **NB**
 
-1. Strøm av. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.
+1. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.
 2. Senk armen 15° og hev den til startmerket på 34°.
-3. Subber den, stopper du, trykker begge armene helt inn og prøver igjen.
+3. Subber den, trykker du begge armene helt inn og prøver igjen.
 
 **RU**
 
-1. Питание выключено. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.
+1. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.
 2. Опустите плечо на 15° и верните его к этой стартовой метке 34°.
-3. Если плечо трёт, остановитесь, вставьте оба плеча до упора и повторите.
+3. Если плечо трёт, вставьте оба плеча до упора и повторите.
 
 **DE**
 
-1. Strom aus. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.
+1. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.
 2. Senke ihn 15° und führe ihn zu dieser 34°-Startmarke zurück.
-3. Schleift er, halte an, drücke beide Arme ganz ein und wiederhole.
+3. Schleift er, drücke beide Arme ganz ein und wiederhole.
 
 ### 113
 
@@ -3563,27 +3563,27 @@ Bei Klemmen oder falscher Bewegung sofort Back drücken. Der Stoßfänger wird n
 
 **EN**
 
-1. Power off. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.
+1. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.
 2. Lower it 15° and return to this 34° start mark.
-3. If it rubs, stop, push both arms fully in and retry.
+3. If it rubs, push both arms fully in and retry.
 
 **NB**
 
-1. Strøm av. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.
+1. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.
 2. Senk armen 15° og hev den til startmerket på 34°.
-3. Subber den, stopper du, trykker begge armene helt inn og prøver igjen.
+3. Subber den, trykker du begge armene helt inn og prøver igjen.
 
 **RU**
 
-1. Питание выключено. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.
+1. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.
 2. Опустите плечо на 15° и верните его к этой стартовой метке 34°.
-3. Если плечо трёт, остановитесь, вставьте оба плеча до упора и повторите.
+3. Если плечо трёт, вставьте оба плеча до упора и повторите.
 
 **DE**
 
-1. Strom aus. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.
+1. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.
 2. Senke ihn 15° und führe ihn zu dieser 34°-Startmarke zurück.
-3. Schleift er, halte an, drücke beide Arme ganz ein und wiederhole.
+3. Schleift er, drücke beide Arme ganz ein und wiederhole.
 
 ### 129
 
@@ -3817,27 +3817,27 @@ Bei Klemmen oder falscher Bewegung sofort Back drücken. Der Stoßfänger wird n
 
 **EN**
 
-1. Power off. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.
+1. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.
 2. Lower it 15° and return to this 34° start mark.
-3. If it rubs, stop, push the arm fully in and retry.
+3. If it rubs, push the arm fully in and retry.
 
 **NB**
 
-1. Strøm av. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.
+1. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.
 2. Senk armen 15° og hev den til startmerket på 34°.
-3. Subber den, stopper du, trykker armen helt inn og prøver igjen.
+3. Subber den, trykker du armen helt inn og prøver igjen.
 
 **RU**
 
-1. Питание выключено. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.
+1. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.
 2. Опустите плечо на 15° и верните его к этой стартовой метке 34°.
-3. Если плечо трёт, остановитесь, вставьте его до упора и повторите.
+3. Если плечо трёт, вставьте его до упора и повторите.
 
 **DE**
 
-1. Strom aus. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.
+1. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.
 2. Senke ihn 15° und führe ihn zu dieser 34°-Startmarke zurück.
-3. Schleift er, halte an, drücke den Arm ganz ein und wiederhole.
+3. Schleift er, drücke den Arm ganz ein und wiederhole.
 
 ### 137
 
