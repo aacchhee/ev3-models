@@ -2,13 +2,13 @@
 
 [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../../../../ldraw/AUTHORS.md)
 
-**EN** · Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, jaw tips and arm pivots. An adult prepares a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer, sets them in place in step 118 and leads steps 183–192. A helper holds the gripper motor in steps 160–169 and removes the stand in step 183.
+**EN** · Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, gripper and joints. An adult prepares a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer, sets them in place in step 118 and leads steps 183–192. A helper holds the gripper motor in steps 160–169 and removes the stand in step 183.
 
-**NB** · Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klospisser og ledd. En voksen lager en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm, setter dem på plass i trinn 118 og leder trinn 183–192. En hjelper holder klomotoren i trinn 160–169 og fjerner støtten i trinn 183.
+**NB** · Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klo og ledd. En voksen lager en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm, setter dem på plass i trinn 118 og leder trinn 183–192. En hjelper holder klomotoren i trinn 160–169 og fjerner støtten i trinn 183.
 
-**RU** · Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Возьми один набор 45544. Оставь EV3 выключенным. Держи пальцы подальше от шестерён, концов захвата и шарниров. Взрослый готовит устойчивую опору высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм, ставит их на шаге 118 и руководит шагами 183–192. Помощник держит мотор захвата на шагах 160–169 и убирает опору на шаге 183.
+**RU** · Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Возьмите один набор 45544. Оставьте EV3 выключенным. Держите пальцы подальше от шестерён, захвата и шарниров. Взрослый готовит устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм, ставит их на шаге 118 и руководит шагами 183–192. Помощник держит мотор захвата на шагах 160–169 и убирает подставку на шаге 183.
 
-**DE** · Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greiferspitzen und Gelenken fern. Ein Erwachsener bereitet eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm), und eine weiche, 16 mm dicke Einlage vor, setzt beide in Schritt 118 ein und leitet die Schritte 183–192. Ein Helfer hält den Greifermotor in den Schritten 160–169 und entfernt die Stütze in Schritt 183.
+**DE** · Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greifer und Gelenken fern. Ein Erwachsener bereitet eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm), und eine weiche, 16 mm dicke Einlage vor, setzt beide in Schritt 118 ein und leitet die Schritte 183–192. Ein Helfer hält den Greifermotor in den Schritten 160–169 und entfernt die Stütze in Schritt 183.
 
 ![Robot Arm H25](../../../../../studio/guides/lessons/cad-tracked/robot-arm-reference.png)
 
@@ -16,10 +16,10 @@
 
 | EV3 | Motor / Sensor | cm | Step · Trinn · Шаг · Schritt |
 |---|---|---:|---:|
-| **C** | Base · Sokkel · Основание · Drehsockel | 25 | [43](#step-43) → [EV3 · 44](#step-44) |
+| **C** | Swivel · Sving · Поворот · Schwenken | 25 | [43](#step-43) → [EV3 · 44](#step-44) |
 | **1** | Touch · Trykk · Касание · Berührung | 25 | [43](#step-43) → [EV3 · 44](#step-44) |
 | **A** | Gripper · Klo · Захват · Greifer | 50 | [161](#step-161) |
-| **B** | Lift · Løft · Подъём · Hubarm | 35 | [175](#step-175) |
+| **B** | Lift · Løft · Подъём · Hub | 35 | [175](#step-175) |
 | **3** | Colour · Farge · Цвет · Farbe | 35 | [178](#step-178) |
 
 ## 45544 · 282 + 5 = 287
@@ -108,7 +108,7 @@
 
 **NB** · 1. Bygg to laster på bordet.<br>2. Skyv akslene med knott inn ovenfra.
 
-**RU** · 1. Собери на столе два груза.<br>2. Вставь оси с выступами сверху.
+**RU** · 1. Соберите на столе два груза.<br>2. Вставьте оси с выступами сверху.
 
 **DE** · 1. Baue zwei Lasten auf dem Tisch.<br>2. Schiebe die Achsen mit Noppen von oben durch.
 
@@ -124,7 +124,7 @@
 
 **NB** · 1. Skyv de nedre kjedehjulene på til de innfelte navene er i flukt med akselendene.<br>2. Sett lastene til side med knottene opp.
 
-**RU** · 1. Надень нижние звёздочки так, чтобы концы осей были вровень с утопленными ступицами.<br>2. Отставь грузы выступами вверх.
+**RU** · 1. Наденьте нижние звёздочки так, чтобы концы осей были вровень с утопленными ступицами.<br>2. Отставьте грузы выступами вверх.
 
 **DE** · 1. Schiebe die unteren Kettenräder auf, bis die Achsenden bündig mit den vertieften Naben sind.<br>2. Stell die Lasten mit den Noppen nach oben beiseite.
 
@@ -136,11 +136,11 @@
 
 ![H25 · 3](../../../../../studio/guides/lessons/cad-tracked/robot-arm-03.png)
 
-**EN** · 1. Keep the EV3 off throughout the build.<br>2. Click the rechargeable pack into the open battery bay.
+**EN** · 1. Keep the EV3 off throughout the build.<br>2. Click the rechargeable battery into the open battery bay.
 
-**NB** · 1. La EV3 være avslått under hele byggingen.<br>2. Klikk batteripakken på plass i det åpne batterirommet.
+**NB** · 1. La EV3 være avslått under hele byggingen.<br>2. Klikk det oppladbare batteriet på plass i det åpne batterirommet.
 
-**RU** · 1. До конца сборки не включай EV3.<br>2. Защёлкни аккумулятор в открытом отсеке.
+**RU** · 1. До конца сборки не включайте EV3.<br>2. Защёлкните аккумулятор в открытом отсеке.
 
 **DE** · 1. Lass den EV3 beim Bauen ausgeschaltet.<br>2. Raste den Akku im offenen Batteriefach ein.
 
@@ -154,11 +154,11 @@
 
 **EN** · 1. Insert the black pins underneath, near ports A and 1.
 
-**NB** · 1. Sett inn de svarte pinnene under klossen ved A og 1.
+**NB** · 1. Sett inn de svarte pinnene på undersiden, ved portene A og 1.
 
-**RU** · 1. Вставь чёрные штифты снизу у портов A и 1.
+**RU** · 1. Вставьте чёрные штифты снизу у портов A и 1.
 
-**DE** · 1. Stecke die schwarzen Stifte unten bei A und 1 ein.
+**DE** · 1. Stecke die schwarzen Stifte unten bei den Anschlüssen A und 1 ein.
 
 <a id="step-5"></a>
 
@@ -168,13 +168,13 @@
 
 ![H25 · 5](../../../../../studio/guides/lessons/cad-tracked/robot-arm-05.png)
 
-**EN** · 1. Build a skid on the table.<br>2. Count from the end, with red feet at 1 and 13.
+**EN** · 1. Build a skid on the table.<br>2. Count from the end and fit red feet in holes 1 and 13.
 
-**NB** · 1. Bygg en meie på bordet.<br>2. Tell fra enden og sett røde føtter i 1 og 13.
+**NB** · 1. Bygg en meie på bordet.<br>2. Tell fra enden og sett røde føtter i hull 1 og 13.
 
-**RU** · 1. Собери на столе полоз.<br>2. Считая от края, поставь красные опоры в позиции 1 и 13.
+**RU** · 1. Соберите на столе полоз.<br>2. Считая от края, вставьте красные ножки в отверстия 1 и 13.
 
-**DE** · 1. Baue eine Kufe auf dem Tisch.<br>2. Setze die roten Füße vom Ende aus auf Platz 1 und 13.
+**DE** · 1. Baue eine Kufe auf dem Tisch.<br>2. Zähle vom Ende aus und setze rote Füße in Loch 1 und 13.
 
 <a id="step-6"></a>
 
@@ -184,13 +184,13 @@
 
 ![H25 · 6](../../../../../studio/guides/lessons/cad-tracked/robot-arm-06.png)
 
-**EN** · 1. Turn the skid over and fill the free end.
+**EN** · 1. Turn the skid over and fit a pin in the free end.
 
-**NB** · 1. Snu meien og sett pinnen i den ledige enden.
+**NB** · 1. Snu meien og sett en pinne i den ledige enden.
 
-**RU** · 1. Переверни полоз и вставь штифт в свободный конец.
+**RU** · 1. Переверните полоз и вставьте штифт в свободный конец.
 
-**DE** · 1. Drehe die Kufe um und bestücke das freie Ende.
+**DE** · 1. Drehe die Kufe um und stecke einen Stift in das freie Ende.
 
 <a id="step-7"></a>
 
@@ -204,7 +204,7 @@
 
 **NB** · 1. La sidetappene peke mot enden uten den svarte pinnen.
 
-**RU** · 1. Направь боковые штифты к концу без чёрного штифта.
+**RU** · 1. Направьте боковые штифты к концу без чёрного штифта.
 
 **DE** · 1. Die seitlichen Zapfen zeigen zum Ende ohne schwarzen Stift.
 
@@ -216,13 +216,13 @@
 
 ![H25 · 8](../../../../../studio/guides/lessons/cad-tracked/robot-arm-08.png)
 
-**EN** · 1. Slide the L onto both side pegs.<br>2. Keep its short arm at the top, facing in.
+**EN** · 1. Slide the white L-beam onto both side pegs.<br>2. Keep its short arm at the top, facing in.
 
-**NB** · 1. Skyv L-bjelken inn på begge sidetappene.<br>2. Den korte armen skal vende innover øverst.
+**NB** · 1. Skyv den hvite L-bjelken inn på begge sidetappene.<br>2. Den korte armen skal vende innover øverst.
 
-**RU** · 1. Надень Г-образную балку на оба боковых штифта.<br>2. Короткое плечо сверху направь внутрь.
+**RU** · 1. Наденьте белую Г-образную балку на оба боковых штифта.<br>2. Направьте короткое плечо сверху внутрь.
 
-**DE** · 1. Schiebe den L-Träger auf beide seitlichen Zapfen.<br>2. Der kurze Arm zeigt oben nach innen.
+**DE** · 1. Schiebe den weißen L-Balken auf beide seitlichen Zapfen.<br>2. Der kurze Schenkel zeigt oben nach innen.
 
 <a id="step-9"></a>
 
@@ -234,7 +234,7 @@
 
 **NB** · 1. Fest meien under bokstavportene med føttene ned.
 
-**RU** · 1. Закрепи полоз под буквенными портами опорами вниз.
+**RU** · 1. Закрепите полоз под буквенными портами ножками вниз.
 
 **DE** · 1. Befestige die Kufe unter den Buchstabenanschlüssen mit den Füßen nach unten.
 
@@ -250,7 +250,7 @@
 
 **NB** · 1. Bygg den andre meien på bordet.<br>2. Bruk samme avstand mellom de røde føttene.
 
-**RU** · 1. Собери второй полоз на столе.<br>2. Сохрани расстояние между красными опорами.
+**RU** · 1. Соберите второй полоз на столе.<br>2. Сохраните то же расстояние между красными ножками.
 
 **DE** · 1. Baue die andere Kufe auf dem Tisch.<br>2. Halte denselben Abstand zwischen den roten Füßen ein.
 
@@ -262,13 +262,13 @@
 
 ![H25 · 11](../../../../../studio/guides/lessons/cad-tracked/robot-arm-11.png)
 
-**EN** · 1. Turn the skid over and fill the free end.
+**EN** · 1. Turn the skid over and fit a pin in the free end.
 
-**NB** · 1. Snu meien og sett pinnen i den ledige enden.
+**NB** · 1. Snu meien og sett en pinne i den ledige enden.
 
-**RU** · 1. Переверни полоз и вставь штифт в свободный конец.
+**RU** · 1. Переверните полоз и вставьте штифт в свободный конец.
 
-**DE** · 1. Drehe die Kufe um und bestücke das freie Ende.
+**DE** · 1. Drehe die Kufe um und stecke einen Stift in das freie Ende.
 
 <a id="step-12"></a>
 
@@ -282,7 +282,7 @@
 
 **NB** · 1. La sidetappene peke mot enden uten den svarte pinnen.
 
-**RU** · 1. Направь боковые штифты к концу без чёрного штифта.
+**RU** · 1. Направьте боковые штифты к концу без чёрного штифта.
 
 **DE** · 1. Die seitlichen Zapfen zeigen zum Ende ohne schwarzen Stift.
 
@@ -294,13 +294,13 @@
 
 ![H25 · 13](../../../../../studio/guides/lessons/cad-tracked/robot-arm-13.png)
 
-**EN** · 1. Slide the L onto both side pegs.<br>2. Keep its short arm at the top, facing in.
+**EN** · 1. Slide the white L-beam onto both side pegs.<br>2. Keep its short arm at the top, facing in.
 
-**NB** · 1. Skyv L-bjelken inn på begge sidetappene.<br>2. Den korte armen skal vende innover øverst.
+**NB** · 1. Skyv den hvite L-bjelken inn på begge sidetappene.<br>2. Den korte armen skal vende innover øverst.
 
-**RU** · 1. Надень Г-образную балку на оба боковых штифта.<br>2. Короткое плечо сверху направь внутрь.
+**RU** · 1. Наденьте белую Г-образную балку на оба боковых штифта.<br>2. Направьте короткое плечо сверху внутрь.
 
-**DE** · 1. Schiebe den L-Träger auf beide seitlichen Zapfen.<br>2. Der kurze Arm zeigt oben nach innen.
+**DE** · 1. Schiebe den weißen L-Balken auf beide seitlichen Zapfen.<br>2. Der kurze Schenkel zeigt oben nach innen.
 
 <a id="step-14"></a>
 
@@ -312,7 +312,7 @@
 
 **NB** · 1. Fest denne meien under tallportene.
 
-**RU** · 1. Закрепи этот полоз под цифровыми портами.
+**RU** · 1. Закрепите этот полоз под цифровыми портами.
 
 **DE** · 1. Setze diese Kufe unter die Zahlenanschlüsse.
 
@@ -328,7 +328,7 @@
 
 **NB** · 1. Skyv de korte endene på de lange blå pinnene inn i hylsene.
 
-**RU** · 1. Вставь короткие концы длинных синих штифтов в гильзы.
+**RU** · 1. Вставьте короткие концы длинных синих штифтов в гильзы.
 
 **DE** · 1. Schiebe die kurzen Enden der langen blauen Stifte in die Hülsen.
 
@@ -338,13 +338,13 @@
 
 ![H25 · 16](../../../../../studio/guides/lessons/cad-tracked/robot-arm-16.png)
 
-**EN** · 1. Push through the white elbows into the EV3.<br>2. Leave the sleeve ends open.
+**EN** · 1. Push the blue ends through the white L-beams into the EV3.<br>2. Leave the sleeve ends open.
 
-**NB** · 1. Skyv gjennom de hvite vinklene og inn i EV3.<br>2. La hylseendene være åpne.
+**NB** · 1. Skyv de blå endene gjennom de hvite L-bjelkene og inn i EV3.<br>2. La hylseendene være åpne.
 
-**RU** · 1. Вставь через белые уголки в EV3.<br>2. Оставь торцы гильз свободными.
+**RU** · 1. Вставьте синие концы через белые Г-образные балки в EV3.<br>2. Оставьте торцы гильз свободными.
 
-**DE** · 1. Drücke die Stifte durch die weißen Winkel in den EV3.<br>2. Lass die Hülsenenden frei.
+**DE** · 1. Drücke die blauen Enden durch die weißen L-Balken in den EV3.<br>2. Lass die Hülsenenden frei.
 
 <a id="step-17"></a>
 
@@ -354,13 +354,13 @@
 
 ![H25 · 17](../../../../../studio/guides/lessons/cad-tracked/robot-arm-17.png)
 
-**EN** · 1. Build the swivel on the table with a large motor for C.<br>2. Point the second pair of pegs down.
+**EN** · 1. Build the swivel drive on the table with a large motor for C.<br>2. Point the second pair of pegs down.
 
-**NB** · 1. Bygg drevet på bordet med en stor motor til C.<br>2. La det andre tapparet peke ned.
+**NB** · 1. Bygg svingdrevet på bordet med en stor motor til C.<br>2. La det andre tapparet peke ned.
 
-**RU** · 1. На столе собери привод поворота с большим мотором C.<br>2. Направь вторую пару штифтов вниз.
+**RU** · 1. Соберите на столе привод поворота с большим мотором C.<br>2. Направьте вторую пару штифтов вниз.
 
-**DE** · 1. Baue den Drehantrieb mit einem großen Motor für C auf dem Tisch.<br>2. Das zweite Zapfenpaar zeigt nach unten.
+**DE** · 1. Baue den Schwenkantrieb mit einem großen Motor für C auf dem Tisch.<br>2. Das zweite Zapfenpaar zeigt nach unten.
 
 <a id="step-18"></a>
 
@@ -370,13 +370,13 @@
 
 ![H25 · 18](../../../../../studio/guides/lessons/cad-tracked/robot-arm-18.png)
 
-**EN** · 1. Slide the bush flush with one end.
+**EN** · 1. Slide the bush flush with one end of the axle.
 
-**NB** · 1. Skyv bøssingen kant i kant med den ene enden.
+**NB** · 1. Skyv bøssingen kant i kant med den ene enden av akselen.
 
-**RU** · 1. Надень втулку заподлицо с торцом.
+**RU** · 1. Наденьте втулку заподлицо с одним концом оси.
 
-**DE** · 1. Schiebe die Buchse bündig auf ein Ende.
+**DE** · 1. Schiebe die Buchse bündig auf ein Ende der Achse.
 
 <a id="step-19"></a>
 
@@ -388,7 +388,7 @@
 
 **NB** · 1. Før den frie enden opp gjennom det røde navet.
 
-**RU** · 1. Пропусти свободный конец снизу через красную ступицу.
+**RU** · 1. Пропустите свободный конец снизу через красную ступицу.
 
 **DE** · 1. Führe das freie Ende von unten durch die rote Nabe.
 
@@ -402,11 +402,11 @@
 
 **EN** · 1. Seat the 12-tooth gear above the hub without squeezing it.
 
-**NB** · 1. Sett hjulet med 12 tenner over navet uten å klemme.
+**NB** · 1. Sett tannhjulet med 12 tenner over navet uten å klemme.
 
-**RU** · 1. Поставь шестерню на 12 зубьев над ступицей без нажима.
+**RU** · 1. Поставьте шестерню на 12 зубьев над ступицей без нажима.
 
-**DE** · 1. Setze das Rad mit 12 Zähnen ohne Druck über die Nabe.
+**DE** · 1. Setze das Zahnrad mit 12 Zähnen ohne Druck über die Nabe.
 
 <a id="step-21"></a>
 
@@ -418,11 +418,11 @@
 
 **EN** · 1. Push the long end up through the motor lug nearest the hub.
 
-**NB** · 1. Før den lange enden opp gjennom festet nærmest navet.
+**NB** · 1. Før den lange enden opp gjennom motorfestet nærmest navet.
 
-**RU** · 1. Вставь длинный конец снизу в ушко у ступицы.
+**RU** · 1. Вставьте длинный конец снизу в ушко мотора у ступицы.
 
-**DE** · 1. Schiebe das lange Ende von unten durch die Lasche an der Nabe.
+**DE** · 1. Schiebe das lange Ende von unten durch die Motorlasche an der Nabe.
 
 <a id="step-22"></a>
 
@@ -434,9 +434,9 @@
 
 **EN** · 1. Centre the grey beam on the upper end.
 
-**NB** · 1. Fest den grå bjelken midt på over pinnen.
+**NB** · 1. Fest den grå bjelken midt på den øvre enden.
 
-**RU** · 1. Надень серую балку средним отверстием на верхний конец.
+**RU** · 1. Наденьте серую балку средним отверстием на верхний конец.
 
 **DE** · 1. Setze den grauen Balken mittig auf das obere Ende.
 
@@ -452,7 +452,7 @@
 
 **NB** · 1. Fest den grønne bjelken under, mot kabelkontakten.
 
-**RU** · 1. Поставь зелёную балку снизу в сторону разъёма.
+**RU** · 1. Поставьте зелёную балку снизу в сторону разъёма.
 
 **DE** · 1. Setze den grünen Balken unten in Richtung Kabelbuchse.
 
@@ -468,7 +468,7 @@
 
 **NB** · 1. La den lange enden stikke ned under den grønne bjelken.
 
-**RU** · 1. Оставь длинный конец под зелёной балкой.
+**RU** · 1. Оставьте длинный конец под зелёной балкой.
 
 **DE** · 1. Das lange Ende ragt unter dem grünen Balken hervor.
 
@@ -480,13 +480,13 @@
 
 ![H25 · 25](../../../../../studio/guides/lessons/cad-tracked/robot-arm-25.png)
 
-**EN** · 1. Fit the axle to the touch sensor on the table.<br>2. Leave one beam thickness below the mounting tab.
+**EN** · 1. Fit the axle to the touch sensor on the table.<br>2. Leave one beam thickness below the lug.
 
 **NB** · 1. Sett akselen i trykksensoren på bordet.<br>2. La akselen stikke én bjelketykkelse ut under festet.
 
-**RU** · 1. На столе вставь ось в датчик касания.<br>2. Выпусти ось под креплением на толщину одной балки.
+**RU** · 1. На столе вставьте ось в датчик касания.<br>2. Выпустите ось под ушком на толщину одной балки.
 
-**DE** · 1. Stecke die Achse auf dem Tisch in den Berührungssensor.<br>2. Lass die Achse unten um eine Balkenstärke vorstehen.
+**DE** · 1. Stecke die Achse auf dem Tisch in den Berührungssensor.<br>2. Lass die Achse unter der Lasche um eine Balkenstärke vorstehen.
 
 <a id="step-26"></a>
 
@@ -494,13 +494,13 @@
 
 ![H25 · 26](../../../../../studio/guides/lessons/cad-tracked/robot-arm-26.png)
 
-**EN** · 1. Align both holes with the button towards the gears.<br>2. Start the shaft first.<br>3. Slide the sensor up the blue pin as the shaft passes through both beams and the motor.
+**EN** · 1. Align both holes with the button towards the gears.<br>2. Start the axle first.<br>3. Slide the touch sensor up the blue pin as the axle passes through both beams and the motor.
 
-**NB** · 1. Rett inn begge hullene med knappen mot tannhjulene.<br>2. Før inn akselen først.<br>3. Skyv sensoren opp på den blå pinnen mens akselen går gjennom begge bjelkene og motoren.
+**NB** · 1. Rett inn begge hullene med knappen mot tannhjulene.<br>2. Før inn akselen først.<br>3. Skyv trykksensoren opp på den blå pinnen mens akselen går gjennom begge bjelkene og motoren.
 
-**RU** · 1. Совмести оба отверстия, направив кнопку к шестерням.<br>2. Сначала заведи ось.<br>3. Надвигай датчик на синий штифт, проводя ось через обе балки и мотор.
+**RU** · 1. Совместите оба отверстия, направив кнопку к шестерням.<br>2. Сначала заведите ось.<br>3. Надвиньте датчик касания на синий штифт, проводя ось через обе балки и мотор.
 
-**DE** · 1. Richte beide Löcher mit dem Knopf zu den Zahnrädern aus.<br>2. Führe zuerst die Achse ein.<br>3. Schiebe den Sensor auf den blauen Stift und dabei die Achse durch beide Balken und den Motor.
+**DE** · 1. Richte beide Löcher mit dem Knopf zu den Zahnrädern aus.<br>2. Führe zuerst die Achse ein.<br>3. Schiebe den Berührungssensor auf den blauen Stift und dabei die Achse durch beide Balken und den Motor.
 
 <a id="step-27"></a>
 
@@ -510,13 +510,13 @@
 
 ![H25 · 27](../../../../../studio/guides/lessons/cad-tracked/robot-arm-27.png)
 
-**EN** · 1. Build the stop on the table.<br>2. Push the axle up through the second hole, the round one beside the end cross.<br>3. Seat the flat head underneath.
+**EN** · 1. Build the stop on the table.<br>2. Push the axle up through the second hole, the round one beside the end cross hole.<br>3. Seat the flat head underneath.
 
-**NB** · 1. Bygg stopperen på bordet.<br>2. Før akselen opp gjennom det andre hullet, det runde ved endekrysset.<br>3. Legg det flate hodet under.
+**NB** · 1. Bygg stopperen på bordet.<br>2. Før akselen opp gjennom det andre hullet, det runde ved krysshullet ytterst.<br>3. Legg det flate hodet under.
 
-**RU** · 1. Собери упор на столе.<br>2. Вставь ось снизу во второе отверстие, круглое рядом с крайним крестовым.<br>3. Оставь плоскую головку снизу.
+**RU** · 1. Соберите упор на столе.<br>2. Вставьте ось снизу во второе отверстие, круглое рядом с крайним крестовым.<br>3. Оставьте плоскую головку снизу.
 
-**DE** · 1. Baue den Anschlag auf dem Tisch.<br>2. Schiebe die Achse von unten durch das zweite Loch, das runde neben dem endständigen Kreuzloch.<br>3. Der flache Kopf sitzt unten.
+**DE** · 1. Baue den Anschlag auf dem Tisch.<br>2. Schiebe die Achse von unten durch das zweite Loch, das runde neben dem äußersten Kreuzloch.<br>3. Der flache Kopf sitzt unten.
 
 <a id="step-28"></a>
 
@@ -526,13 +526,13 @@
 
 ![H25 · 28](../../../../../studio/guides/lessons/cad-tracked/robot-arm-28.png)
 
-**EN** · 1. Point the white tooth opposite the short arm of the bend.
+**EN** · 1. Point the white pointer away from the short arm of the bent beam.
 
-**NB** · 1. La den hvite tannen peke motsatt vei av den korte armen.
+**NB** · 1. La den hvite viseren peke motsatt vei av den korte armen på den bøyde bjelken.
 
-**RU** · 1. Направь белый зуб в сторону, противоположную короткому плечу.
+**RU** · 1. Направьте белый указатель в сторону, противоположную короткому плечу.
 
-**DE** · 1. Der weiße Zahn zeigt gegen die Richtung des kurzen Schenkels.
+**DE** · 1. Der weiße Zeiger zeigt vom kurzen Schenkel des abgewinkelten Balkens weg.
 
 <a id="step-29"></a>
 
@@ -542,13 +542,13 @@
 
 ![H25 · 29](../../../../../studio/guides/lessons/cad-tracked/robot-arm-29.png)
 
-**EN** · 1. Slide the first bush down to the white tooth.
+**EN** · 1. Slide the first bush down to the white pointer.
 
-**NB** · 1. Skyv den første bøssingen ned til den hvite tannen.
+**NB** · 1. Skyv den første bøssingen ned til den hvite viseren.
 
-**RU** · 1. Сдвинь первую втулку до белого зуба.
+**RU** · 1. Сдвиньте первую втулку до белого указателя.
 
-**DE** · 1. Schiebe die erste Buchse bis zum weißen Zahn.
+**DE** · 1. Schiebe die erste Buchse bis zum weißen Zeiger.
 
 <a id="step-30"></a>
 
@@ -562,7 +562,7 @@
 
 **NB** · 1. Sett den andre bøssingen oppå den første.
 
-**RU** · 1. Надень вторую втулку поверх первой.
+**RU** · 1. Наденьте вторую втулку поверх первой.
 
 **DE** · 1. Schiebe die zweite Buchse auf die erste.
 
@@ -572,13 +572,13 @@
 
 ![H25 · 31](../../../../../studio/guides/lessons/cad-tracked/robot-arm-31.png)
 
-**EN** · 1. Fit the long shaft through the grey beam.<br>2. Seat the switch shaft and blue pin in the white beam.<br>3. Fit just one motor peg under the bend as shown.
+**EN** · 1. Fit the long axle through the grey beam.<br>2. Seat the touch sensor axle and blue pin in the white bent beam.<br>3. Fit just one motor peg under the bend as shown.
 
-**NB** · 1. Før den lange akselen gjennom den grå bjelken.<br>2. Fest bryterakselen og den blå pinnen i den hvite bjelken.<br>3. Fest bare den ene motortappen under bøyen som vist.
+**NB** · 1. Før den lange akselen gjennom den grå bjelken.<br>2. Fest akselen fra trykksensoren og den blå pinnen i den hvite bøyde bjelken.<br>3. Fest bare den ene motortappen under bøyen som vist.
 
-**RU** · 1. Продень длинную ось через серую балку.<br>2. Вставь ось датчика и синий штифт в белую балку.<br>3. Под изгиб вставь только один выступ соединителя мотора, как на рисунке.
+**RU** · 1. Проденьте длинную ось через серую балку.<br>2. Вставьте ось датчика касания и синий штифт в белую балку.<br>3. Под изгиб вставьте только один штифт соединителя мотора, как на рисунке.
 
-**DE** · 1. Führe die lange Achse durch den grauen Balken.<br>2. Setze Tasterachse und blauen Stift in den weißen Balken.<br>3. Stecke wie gezeigt nur einen Motorzapfen unter den Knick.
+**DE** · 1. Führe die lange Achse durch den grauen Balken.<br>2. Setze die Achse des Berührungssensors und den blauen Stift in den weißen abgewinkelten Balken.<br>3. Stecke wie gezeigt nur einen Motorzapfen unter den Knick.
 
 <a id="step-32"></a>
 
@@ -590,11 +590,11 @@
 
 **EN** · 1. Mesh the 36-tooth gear with the small gear.<br>2. Check free movement away from the button.
 
-**NB** · 1. La hjulet med 36 tenner gripe inn i det lille hjulet.<br>2. Sjekk fri bevegelse bort fra knappen.
+**NB** · 1. La tannhjulet med 36 tenner gripe inn i det lille tannhjulet.<br>2. Sjekk fri bevegelse bort fra knappen.
 
-**RU** · 1. Введи шестерню на 36 зубьев в зацепление с малой.<br>2. Проверь свободный ход от кнопки.
+**RU** · 1. Введите шестерню на 36 зубьев в зацепление с малой шестернёй.<br>2. Проверьте свободный ход от кнопки.
 
-**DE** · 1. Lass das Rad mit 36 Zähnen ins kleine Rad greifen.<br>2. Prüfe den freien Lauf vom Knopf weg.
+**DE** · 1. Lass das Zahnrad mit 36 Zähnen ins kleine Zahnrad greifen.<br>2. Prüfe den freien Lauf vom Knopf weg.
 
 <a id="step-33"></a>
 
@@ -608,7 +608,7 @@
 
 **NB** · 1. Bygg rammeleddet på bordet.<br>2. Sett den ene akselenden i den rette koblingen.
 
-**RU** · 1. Собери узел рамы на столе.<br>2. Вставь конец оси в прямой соединитель.
+**RU** · 1. Соберите узел рам на столе.<br>2. Вставьте конец оси в прямой соединитель.
 
 **DE** · 1. Baue den Rahmenverbinder auf dem Tisch.<br>2. Stecke ein Achsende in den geraden Verbinder.
 
@@ -624,7 +624,7 @@
 
 **NB** · 1. Sett på vinkelen med den ledige åpningen ned.
 
-**RU** · 1. Надень уголок свободным гнездом вниз.
+**RU** · 1. Наденьте уголок свободным гнездом вниз.
 
 **DE** · 1. Schiebe den Winkel mit der freien Öffnung nach unten auf.
 
@@ -640,7 +640,7 @@
 
 **NB** · 1. Sentrer de glatte beige pinnene i de runde hullene.
 
-**RU** · 1. Выровняй гладкие бежевые штифты по центру круглых отверстий.
+**RU** · 1. Выровняйте гладкие бежевые штифты по центру круглых отверстий.
 
 **DE** · 1. Zentriere die glatten beigen Stifte in den runden Löchern.
 
@@ -656,9 +656,9 @@
 
 **NB** · 1. Fest leddet mellom rammene.<br>2. Hold åpningen under vinkelen fri.
 
-**RU** · 1. Зажми соединители между рамами.<br>2. Оставь нижнее гнездо уголка свободным.
+**RU** · 1. Зажмите этот узел между рамами.<br>2. Оставьте нижнее гнездо уголка свободным.
 
-**DE** · 1. Setze das Gelenk zwischen die Rahmen.<br>2. Lass die Winkelöffnung unten frei.
+**DE** · 1. Setze den Rahmenverbinder zwischen die Rahmen.<br>2. Lass die Winkelöffnung unten frei.
 
 <a id="step-37"></a>
 
@@ -672,9 +672,9 @@
 
 **NB** · 1. Bygg tverrbjelken på bordet med de lange endene gjennom bjelken.
 
-**RU** · 1. Собери поперечину на столе, продев длинные концы через балку.
+**RU** · 1. Соберите поперечину на столе, продев длинные концы через балку.
 
-**DE** · 1. Baue die Querstrebe auf dem Tisch und stecke die langen Enden durch den Balken.
+**DE** · 1. Baue den Querbalken auf dem Tisch und stecke die langen Enden durch den Balken.
 
 <a id="step-38"></a>
 
@@ -682,13 +682,13 @@
 
 ![H25 · 38](../../../../../studio/guides/lessons/cad-tracked/robot-arm-38.png)
 
-**EN** · 1. Press the bar onto the straight connector end of the frames.
+**EN** · 1. Press the crossbar onto the straight connector end of the frames.
 
 **NB** · 1. Fest tverrbjelken ved den rette koblingen på rammene.
 
-**RU** · 1. Закрепи поперечину со стороны прямого соединителя рам.
+**RU** · 1. Закрепите поперечину со стороны прямого соединителя рам.
 
-**DE** · 1. Drücke die Querstrebe am Rahmenende mit dem geraden Verbinder an.
+**DE** · 1. Drücke den Querbalken am Rahmenende mit dem geraden Verbinder an.
 
 <a id="step-39"></a>
 
@@ -696,13 +696,13 @@
 
 ![H25 · 39](../../../../../studio/guides/lessons/cad-tracked/robot-arm-39.png)
 
-**EN** · 1. Lower the elbow onto the exposed switch shaft.
+**EN** · 1. Lower the elbow onto the exposed touch sensor axle.
 
-**NB** · 1. Senk vinkelen ned på den frie bryterakselen.
+**NB** · 1. Senk vinkelen ned på den frie akselen fra trykksensoren.
 
-**RU** · 1. Надень уголок сверху на ось датчика.
+**RU** · 1. Наденьте уголок сверху на ось датчика касания.
 
-**DE** · 1. Senke den Winkel auf die freie Tasterachse.
+**DE** · 1. Senke den Winkel auf die freie Achse des Berührungssensors.
 
 <a id="step-40"></a>
 
@@ -712,13 +712,13 @@
 
 ![H25 · 40](../../../../../studio/guides/lessons/cad-tracked/robot-arm-40.png)
 
-**EN** · 1. Build a red bracket on the table with the blue pin’s cross-shaped end in the cross.
+**EN** · 1. On the table, push the blue pin’s cross-shaped end into the cross hole of a red L-beam.
 
-**NB** · 1. Bygg en rød brakett på bordet med den blå akselenden i krysset.
+**NB** · 1. Sett den kryssformede enden av den blå pinnen i krysshullet i en rød L-bjelke på bordet.
 
-**RU** · 1. На столе вставь синий крестообразный конец в крестовое гнездо красного уголка.
+**RU** · 1. На столе вставьте синий крестообразный конец в крестовое отверстие красной Г-образной балки.
 
-**DE** · 1. Baue auf dem Tisch einen roten Halter mit dem blauen Achsende im Kreuzloch.
+**DE** · 1. Stecke auf dem Tisch das kreuzförmige Ende des blauen Stifts in das Kreuzloch eines roten L-Balkens.
 
 <a id="step-41"></a>
 
@@ -728,13 +728,13 @@
 
 ![H25 · 41](../../../../../studio/guides/lessons/cad-tracked/robot-arm-41.png)
 
-**EN** · 1. Mirror the bracket with all pins facing the same way.
+**EN** · 1. Build the other red L-beam as a mirror image with all pins facing the same way.
 
-**NB** · 1. Speilvend den andre braketten med alle pinnene samme vei.
+**NB** · 1. Bygg den andre røde L-bjelken speilvendt med alle pinnene samme vei.
 
-**RU** · 1. Собери второй уголок зеркально, направив все штифты в ту же сторону.
+**RU** · 1. Соберите вторую красную Г-образную балку зеркально, направив все штифты в ту же сторону.
 
-**DE** · 1. Spiegle den Halter mit allen Stiften in derselben Richtung.
+**DE** · 1. Baue den anderen roten L-Balken spiegelbildlich mit allen Stiften in derselben Richtung.
 
 <a id="step-42"></a>
 
@@ -742,13 +742,13 @@
 
 ![H25 · 42](../../../../../studio/guides/lessons/cad-tracked/robot-arm-42.png)
 
-**EN** · 1. Push the black pins into the bar and the blue ends into the motor.
+**EN** · 1. Push the black pins into the crossbar and the blue ends into the motor.
 
-**NB** · 1. Skyv de svarte pinnene inn i bjelken og de blå endene inn i motoren.
+**NB** · 1. Skyv de svarte pinnene inn i tverrbjelken og de blå endene inn i motoren.
 
-**RU** · 1. Вставь чёрные штифты в балку, а синие концы в мотор.
+**RU** · 1. Вставьте чёрные штифты в поперечину, а синие концы в мотор.
 
-**DE** · 1. Drücke die schwarzen Stifte in den Balken und die blauen Enden in den Motor.
+**DE** · 1. Drücke die schwarzen Stifte in den Querbalken und die blauen Enden in den Motor.
 
 <a id="step-43"></a>
 
@@ -758,13 +758,13 @@
 
 ![H25 · 43](../../../../../studio/guides/lessons/cad-tracked/robot-arm-43.png)
 
-**EN** · 1. Bring a 25 cm lead in sideways and plug it straight into the switch.<br>2. Feed its free end up through the frame beside the switch.<br>3. Plug the other 25 cm lead into the swivel motor.
+**EN** · 1. Bring a 25 cm cable in sideways and plug it straight into the touch sensor.<br>2. Feed its free end up through the frame beside the touch sensor.<br>3. Plug the other 25 cm cable into the swivel motor.
 
-**NB** · 1. Før en 25 cm-kabel inn fra siden og sett pluggen rett inn i bryteren.<br>2. Tre den frie enden opp gjennom rammen ved bryteren.<br>3. Koble den andre 25 cm-kabelen til svingmotoren.
+**NB** · 1. Før en 25 cm-kabel inn fra siden og sett pluggen rett inn i trykksensoren.<br>2. Tre den frie enden opp gjennom rammen ved trykksensoren.<br>3. Koble den andre 25 cm-kabelen til svingmotoren.
 
-**RU** · 1. Подведи кабель 25 см сбоку и вставь штекер прямо в датчик касания.<br>2. Протяни свободный конец вверх через раму у датчика.<br>3. Подключи второй кабель 25 см к мотору поворота.
+**RU** · 1. Подведите кабель 25 см сбоку и вставьте штекер прямо в датчик касания.<br>2. Протяните свободный конец вверх через раму у датчика касания.<br>3. Подключите второй кабель 25 см к мотору поворота.
 
-**DE** · 1. Führe ein 25-cm-Kabel seitlich heran und stecke es gerade in den Taster.<br>2. Fädle das freie Ende durch den Rahmen am Taster nach oben.<br>3. Stecke das zweite 25-cm-Kabel in den Schwenkmotor.
+**DE** · 1. Führe ein 25-cm-Kabel seitlich heran und stecke es gerade in den Berührungssensor.<br>2. Fädle das freie Ende durch den Rahmen am Berührungssensor nach oben.<br>3. Stecke das zweite 25-cm-Kabel in den Schwenkmotor.
 
 <a id="step-44"></a>
 
@@ -772,13 +772,13 @@
 
 ![H25 · 44](../../../../../studio/guides/lessons/cad-tracked/robot-arm-44.png)
 
-**EN** · 1. Seat the crossbar pins in the grey sleeves without trapping either lead.<br>2. Connect the swivel motor to C and the switch to 1.<br>3. Keep C low outside the base and loop 1 above the frame, clear of the red locks.
+**EN** · 1. Seat the crossbar pins in the grey sleeves without trapping either cable.<br>2. Connect the swivel motor to C and the touch sensor to 1.<br>3. Keep C low outside the base and loop 1 above the frames.
 
-**NB** · 1. Sett tappene på tverrbjelken i de grå hylsene uten å klemme kablene.<br>2. Koble svingmotoren til C og bryteren til 1.<br>3. Legg C lavt utenfor sokkelen og 1 i en bue over rammen, unna de røde låsene.
+**NB** · 1. Sett pinnene på tverrbjelken i de grå hylsene uten å klemme kablene.<br>2. Koble svingmotoren til C og trykksensoren til 1.<br>3. Legg C lavt utenfor sokkelen og 1 i en bue over rammene.
 
-**RU** · 1. Вставь штифты поперечины в серые втулки, не зажав провода.<br>2. Подключи мотор поворота к C, датчик касания к 1.<br>3. Проложи C низко снаружи основания, а 1 дугой над рамой вдали от красных фиксаторов.
+**RU** · 1. Вставьте штифты поперечины в серые гильзы, не зажав кабели.<br>2. Подключите мотор поворота к C, а датчик касания к 1.<br>3. Проложите C низко снаружи основания, а 1 дугой над рамами.
 
-**DE** · 1. Setze die Querstifte in die grauen Hülsen, ohne die Kabel einzuklemmen.<br>2. Verbinde den Schwenkmotor mit C und den Taster mit 1.<br>3. Lege C außen tief am Sockel und 1 im Bogen über den Rahmen, frei von den roten Riegeln.
+**DE** · 1. Setze die Stifte des Querbalkens in die grauen Hülsen, ohne die Kabel einzuklemmen.<br>2. Verbinde den Schwenkmotor mit C und den Berührungssensor mit 1.<br>3. Lege C außen tief am Sockel und 1 im Bogen über den Rahmen.
 
 <a id="step-45"></a>
 
@@ -792,7 +792,7 @@
 
 **NB** · 1. Bygg frontstøtten på bordet.<br>2. Fest de røde føttene nedenfra i speilvendte par.
 
-**RU** · 1. Собери переднюю опору на столе.<br>2. Установи красные ножки снизу зеркально.
+**RU** · 1. Соберите переднюю опору на столе.<br>2. Вставьте красные ножки снизу зеркально.
 
 **DE** · 1. Baue die vordere Stütze auf dem Tisch.<br>2. Setze die roten Füße von unten spiegelbildlich ein.
 
@@ -804,13 +804,13 @@
 
 ![H25 · 46](../../../../../studio/guides/lessons/cad-tracked/robot-arm-46.png)
 
-**EN** · 1. Insert the axle ends into the four tips, round ends up.
+**EN** · 1. Insert the blue pins’ cross-shaped ends into the four tips, round ends up.
 
-**NB** · 1. Sett akselendene i de fire spissene med de runde endene opp.
+**NB** · 1. Sett de kryssformede endene av de blå pinnene i de fire spissene med de runde endene opp.
 
-**RU** · 1. Вставь крестообразные концы в четыре крайних гнезда, круглыми концами вверх.
+**RU** · 1. Вставьте синие крестообразные концы в четыре крайних отверстия, круглыми концами вверх.
 
-**DE** · 1. Stecke die Achsenden in die vier Spitzen, die runden Enden zeigen nach oben.
+**DE** · 1. Stecke die kreuzförmigen Enden der blauen Stifte in die vier Spitzen, die runden Enden zeigen nach oben.
 
 <a id="step-47"></a>
 
@@ -824,7 +824,7 @@
 
 **NB** · 1. Forbind de korte armene med bjelken med 7 hull.
 
-**RU** · 1. Соедини короткие плечи балкой на 7 отверстий.
+**RU** · 1. Соедините короткие плечи балкой на 7 отверстий.
 
 **DE** · 1. Verbinde die kurzen Schenkel mit dem Balken mit 7 Löchern.
 
@@ -836,13 +836,13 @@
 
 ![H25 · 48](../../../../../studio/guides/lessons/cad-tracked/robot-arm-48.png)
 
-**EN** · 1. Point both pairs of side pegs towards the 7-hole crossbar.
+**EN** · 1. Point both pairs of side pegs towards the 7-hole beam.
 
-**NB** · 1. La begge parene med sidetapper peke mot tverrbjelken med 7 hull.
+**NB** · 1. La begge parene med sidetapper peke mot bjelken med 7 hull.
 
-**RU** · 1. Направь обе пары боковых штифтов к поперечине на 7 отверстий.
+**RU** · 1. Направьте обе пары боковых штифтов к балке на 7 отверстий.
 
-**DE** · 1. Beide seitlichen Zapfenpaare zeigen zur Querstrebe mit 7 Löchern.
+**DE** · 1. Beide seitlichen Zapfenpaare zeigen zum Balken mit 7 Löchern.
 
 <a id="step-49"></a>
 
@@ -852,13 +852,13 @@
 
 ![H25 · 49](../../../../../studio/guides/lessons/cad-tracked/robot-arm-49.png)
 
-**EN** · 1. Extend both rails towards the brick.
+**EN** · 1. Extend both rails towards the EV3.
 
-**NB** · 1. Forleng begge skinnene mot klossen.
+**NB** · 1. Forleng begge skinnene mot EV3.
 
-**RU** · 1. Удлини обе направляющие в сторону блока.
+**RU** · 1. Удлините обе направляющие в сторону EV3.
 
-**DE** · 1. Verlängere beide Schienen zum Stein hin.
+**DE** · 1. Verlängere beide Schienen zum EV3 hin.
 
 <a id="step-50"></a>
 
@@ -866,11 +866,11 @@
 
 ![H25 · 50](../../../../../studio/guides/lessons/cad-tracked/robot-arm-50.png)
 
-**EN** · 1. Lower both rails onto the skid pins, keeping the leads clear.<br>2. Stand the base on all eight red feet.
+**EN** · 1. Lower both rails onto the skid pins, keeping the cables clear.<br>2. Stand the base on all eight red feet.
 
 **NB** · 1. Senk begge skinnene ned på pinnene på meiene uten å klemme kablene.<br>2. Sett sokkelen på alle åtte røde føtter.
 
-**RU** · 1. Надень направляющие на штифты полозьев, не зажав провода.<br>2. Поставь основание на все восемь красных опор.
+**RU** · 1. Наденьте обе направляющие на штифты полозьев, не зажав кабели.<br>2. Поставьте основание на все восемь красных ножек.
 
 **DE** · 1. Setze beide Schienen auf die Kufenstifte, ohne die Kabel einzuklemmen.<br>2. Stell den Sockel auf alle acht roten Füße.
 
@@ -886,9 +886,9 @@
 
 **NB** · 1. Bygg plattformen på bordet.<br>2. Sett inn de svarte pinnene symmetrisk med tre tomme hull i midten.
 
-**RU** · 1. Собери платформу на столе.<br>2. Расставь чёрные штифты симметрично, оставив три свободных отверстия посередине.
+**RU** · 1. Соберите платформу на столе.<br>2. Расставьте чёрные штифты симметрично, оставив три свободных отверстия посередине.
 
-**DE** · 1. Baue die Plattform auf dem Tisch.<br>2. Setze die schwarzen Stifte symmetrisch ein und lasse in der Mitte drei Löcher frei.
+**DE** · 1. Baue die Plattform auf dem Tisch.<br>2. Setze die schwarzen Stifte symmetrisch ein und lass in der Mitte drei Löcher frei.
 
 <a id="step-52"></a>
 
@@ -898,13 +898,13 @@
 
 ![H25 · 52](../../../../../studio/guides/lessons/cad-tracked/robot-arm-52.png)
 
-**EN** · 1. Turn the beam over.<br>2. Keep the central pin’s through-hole vertical.
+**EN** · 1. Turn the beam over.<br>2. Keep the hollow pin’s opening vertical.
 
-**NB** · 1. Snu bjelken.<br>2. La hullet i midtpinnen stå loddrett.
+**NB** · 1. Snu bjelken.<br>2. La åpningen i den hule pinnen stå loddrett.
 
-**RU** · 1. Переверни балку.<br>2. Направь сквозное отверстие центрального штифта вертикально.
+**RU** · 1. Переверните балку.<br>2. Направьте отверстие полого штифта вертикально.
 
-**DE** · 1. Drehe den Balken um.<br>2. Lass die Querbohrung des mittleren Stifts senkrecht stehen.
+**DE** · 1. Drehe den Balken um.<br>2. Lass die Öffnung des hohlen Stifts senkrecht stehen.
 
 <a id="step-53"></a>
 
@@ -914,13 +914,13 @@
 
 ![H25 · 53](../../../../../studio/guides/lessons/cad-tracked/robot-arm-53.png)
 
-**EN** · 1. Press a connector onto each end, with the transverse holes vertical.
+**EN** · 1. Press a grey connector onto each end, with the transverse holes vertical.
 
-**NB** · 1. Fest en kobling i hver ende med tverrhullene loddrett.
+**NB** · 1. Fest en grå kobling i hver ende med tverrhullene loddrett.
 
-**RU** · 1. Поставь по соединителю с каждого края, поперечными отверстиями вверх.
+**RU** · 1. Поставьте по серому соединителю с каждого края, поперечные отверстия вертикально.
 
-**DE** · 1. Stecke an jedes Ende einen Verbinder mit senkrechten Querbohrungen.
+**DE** · 1. Stecke an jedes Ende einen grauen Verbinder mit senkrechten Querbohrungen.
 
 <a id="step-54"></a>
 
@@ -934,9 +934,9 @@
 
 **NB** · 1. Sett de korte blå endene inn på hver side av midten.<br>2. La to bjelketykkelser stikke ut mot dreieskiven.
 
-**RU** · 1. По обе стороны от центра вставь синие штифты короткими концами.<br>2. Со стороны поворотного круга оставь по две толщины балки.
+**RU** · 1. По обе стороны от центра вставьте синие штифты короткими концами.<br>2. Со стороны поворотного круга оставьте по две толщины балки.
 
-**DE** · 1. Stecke die kurzen blauen Enden beiderseits der Mitte ein.<br>2. Lass zur Drehscheibe hin je zwei Balkenstärken frei.
+**DE** · 1. Stecke die kurzen blauen Enden beiderseits der Mitte ein.<br>2. Lass zum Drehteller hin je zwei Balkenstärken frei.
 
 <a id="step-55"></a>
 
@@ -946,11 +946,11 @@
 
 ![H25 · 55](../../../../../studio/guides/lessons/cad-tracked/robot-arm-55.png)
 
-**EN** · 1. Snap the black turntable onto its grey base.<br>2. Check that the top rotates freely.
+**EN** · 1. Snap the black turntable onto its grey lower half.<br>2. Check that the top rotates freely.
 
-**NB** · 1. Klikk den svarte dreieskiven på den grå bunnen.<br>2. Sjekk at toppen går fritt rundt.
+**NB** · 1. Klikk den svarte dreieskiven på den grå underdelen.<br>2. Sjekk at toppen går fritt rundt.
 
-**RU** · 1. Защёлкни чёрный поворотный круг на сером основании.<br>2. Проверь свободное вращение.
+**RU** · 1. Защёлкните чёрный поворотный круг на серой нижней части.<br>2. Проверьте свободное вращение верха.
 
 **DE** · 1. Raste den schwarzen Drehteller auf dem grauen Unterteil ein.<br>2. Prüfe den freien Lauf.
 
@@ -960,11 +960,11 @@
 
 ![H25 · 56](../../../../../studio/guides/lessons/cad-tracked/robot-arm-56.png)
 
-**EN** · 1. Slide the grey base over both blue pins, teeth up.
+**EN** · 1. Slide the grey lower half over both blue pins, teeth up.
 
-**NB** · 1. Skyv den grå bunnen inn på de blå pinnene med tennene opp.
+**NB** · 1. Skyv den grå underdelen inn på de blå pinnene med tennene opp.
 
-**RU** · 1. Надень серую часть на синие штифты зубьями вверх.
+**RU** · 1. Наденьте серую нижнюю часть на синие штифты зубьями вверх.
 
 **DE** · 1. Schiebe das graue Unterteil über beide blauen Stifte, Zähne nach oben.
 
@@ -980,7 +980,7 @@
 
 **NB** · 1. Lukk plattformen med den andre lange bjelken.
 
-**RU** · 1. Замкни платформу второй длинной балкой.
+**RU** · 1. Замкните платформу второй длинной балкой.
 
 **DE** · 1. Schließe die Plattform mit dem zweiten langen Balken.
 
@@ -996,7 +996,7 @@
 
 **NB** · 1. Fest de svarte armene med de bøyde endene ned og utover.
 
-**RU** · 1. Поставь чёрные рычаги изогнутыми концами вниз и наружу.
+**RU** · 1. Поставьте чёрные рычаги изогнутыми концами вниз и наружу.
 
 **DE** · 1. Setze die schwarzen Arme mit den geknickten Enden nach unten und außen auf.
 
@@ -1012,7 +1012,7 @@
 
 **NB** · 1. Bygg to broer på bordet.<br>2. Sett inn en rød aksel fra hver ende av hver svarte kobling.
 
-**RU** · 1. Собери две перемычки на столе.<br>2. Вставь по красной оси с обоих торцов каждого чёрного соединителя.
+**RU** · 1. Соберите две перемычки на столе.<br>2. Вставьте по красной оси с обоих концов каждого чёрного соединителя.
 
 **DE** · 1. Baue zwei Brücken auf dem Tisch.<br>2. Stecke in jedes Ende der schwarzen Verbinder eine rote Achse.
 
@@ -1026,9 +1026,9 @@
 
 **NB** · 1. Sett en bro i hver bøyde ende.
 
-**RU** · 1. Вставь по перемычке в каждый изгиб.
+**RU** · 1. Вставьте по перемычке в каждый изогнутый конец.
 
-**DE** · 1. Stecke je eine Brücke in das abgewinkelte Ende.
+**DE** · 1. Stecke je eine Brücke in das geknickte Ende.
 
 <a id="step-61"></a>
 
@@ -1042,7 +1042,7 @@
 
 **NB** · 1. Tell fra hver ende av den grå bjelken.<br>2. Sett de korte blå endene i hull 2 og de svarte pinnene i hull 4.
 
-**RU** · 1. Считай с каждого края серой балки.<br>2. Вставь короткие синие концы в отверстия 2, а чёрные штифты в отверстия 4.
+**RU** · 1. Считайте с каждого края серой балки.<br>2. Вставьте короткие синие концы в отверстия 2, а чёрные штифты в отверстия 4.
 
 **DE** · 1. Zähle von jedem Ende des grauen Balkens.<br>2. Stecke die kurzen blauen Enden in Loch 2 und die schwarzen Stifte in Loch 4.
 
@@ -1058,7 +1058,7 @@
 
 **NB** · 1. Bygg to speilvendte armer på bordet.<br>2. Sett en svart pinne ved hver bøy.
 
-**RU** · 1. Собери два зеркальных рычага на столе.<br>2. Вставь чёрный штифт у каждого изгиба.
+**RU** · 1. Соберите два зеркальных рычага на столе.<br>2. Вставьте чёрный штифт у каждого изгиба.
 
 **DE** · 1. Baue zwei spiegelbildliche Arme auf dem Tisch.<br>2. Setze an jeden Knick einen schwarzen Stift.
 
@@ -1072,7 +1072,7 @@
 
 **NB** · 1. Skyv armene på de blå og svarte pinnene og de røde akslene samtidig.
 
-**RU** · 1. Надень рычаги одновременно на синие и чёрные штифты и красные оси.
+**RU** · 1. Наденьте рычаги одновременно на синие и чёрные штифты и красные оси.
 
 **DE** · 1. Schiebe beide Arme gleichzeitig auf die blauen und schwarzen Stifte und die roten Achsen.
 
@@ -1084,13 +1084,13 @@
 
 ![H25 · 64](../../../../../studio/guides/lessons/cad-tracked/robot-arm-64.png)
 
-**EN** · 1. Build the end bar on the table with a pin at each tip.
+**EN** · 1. Build the end beam on the table with a pin at each tip.
 
 **NB** · 1. Bygg endebjelken på bordet med en pinne i hver ende.
 
-**RU** · 1. Собери на столе поперечину со штифтами по краям.
+**RU** · 1. Соберите на столе концевую балку со штифтами по краям.
 
-**DE** · 1. Baue die Endstrebe auf dem Tisch mit je einem Stift an den Enden.
+**DE** · 1. Baue den Endbalken auf dem Tisch mit je einem Stift an den Enden.
 
 <a id="step-65"></a>
 
@@ -1098,13 +1098,13 @@
 
 ![H25 · 65](../../../../../studio/guides/lessons/cad-tracked/robot-arm-65.png)
 
-**EN** · 1. Bridge the two black arms, leaving both blue ends clear.
+**EN** · 1. Bridge the two black arms with the end beam, leaving both blue ends clear.
 
-**NB** · 1. Forbind de svarte armene med de blå endene fri.
+**NB** · 1. Forbind de svarte armene med endebjelken og hold de blå endene fri.
 
-**RU** · 1. Соедини чёрные рычаги, оставив синие концы свободными.
+**RU** · 1. Соедините чёрные рычаги концевой балкой, оставив синие концы свободными.
 
-**DE** · 1. Verbinde die schwarzen Arme und lasse die blauen Enden frei.
+**DE** · 1. Verbinde die schwarzen Arme mit dem Endbalken und lass die blauen Enden frei.
 
 <a id="step-66"></a>
 
@@ -1112,11 +1112,11 @@
 
 ![H25 · 66](../../../../../studio/guides/lessons/cad-tracked/robot-arm-66.png)
 
-**EN** · 1. Keep the blue ends away from the EV3.<br>2. Lower the platform over both shafts, the longer one through the centre.
+**EN** · 1. Keep the blue ends away from the EV3.<br>2. Lower the platform over both axles, the longer one through the centre.
 
 **NB** · 1. Vend de blå endene bort fra EV3.<br>2. Senk plattformen over begge akslene med den lengste i midten.
 
-**RU** · 1. Направь синие концы от EV3.<br>2. Опусти платформу на обе оси, пропустив длинную через центр.
+**RU** · 1. Направьте синие концы от EV3.<br>2. Опустите платформу на обе оси, пропустив длинную через центр.
 
 **DE** · 1. Die blauen Enden zeigen vom EV3 weg.<br>2. Senke die Plattform über beide Achsen, die längere durch die Mitte.
 
@@ -1128,11 +1128,11 @@
 
 ![H25 · 67](../../../../../studio/guides/lessons/cad-tracked/robot-arm-67.png)
 
-**EN** · 1. Push the red pins from inside the frames into the black arms.<br>2. Leave the wide heads inside.<br>3. Keep lead 1 off the red pins.
+**EN** · 1. Push the red pins from inside the frames into the black arms.<br>2. Leave the wide heads inside.<br>3. Keep cable 1 off the red pins.
 
 **NB** · 1. Skyv de røde pinnene fra innsiden av rammene inn i de svarte armene.<br>2. La de brede hodene være innenfor.<br>3. Hold kabel 1 unna de røde pinnene.
 
-**RU** · 1. Вставь красные штифты изнутри рам в чёрные рычаги.<br>2. Широкие головки остаются внутри.<br>3. Отведи кабель 1 от красных штифтов.
+**RU** · 1. Вставьте красные штифты изнутри рам в чёрные рычаги.<br>2. Оставьте широкие головки внутри.<br>3. Отведите кабель 1 от красных штифтов.
 
 **DE** · 1. Drücke die roten Stifte von innen durch die Rahmen in die schwarzen Arme.<br>2. Die breiten Köpfe bleiben innen.<br>3. Halte Kabel 1 von den roten Stiften fern.
 
@@ -1144,13 +1144,13 @@
 
 ![H25 · 68](../../../../../studio/guides/lessons/cad-tracked/robot-arm-68.png)
 
-**EN** · 1. Lock each side with a grey L, short arm up and in.
+**EN** · 1. Lock each side with a grey L-beam, short arm up and in.
 
-**NB** · 1. Lås hver side med en grå L, kort arm øverst og innover.
+**NB** · 1. Lås hver side med en grå L-bjelke, kort arm øverst og innover.
 
-**RU** · 1. Закрепи по серому уголку с каждой стороны, коротким плечом сверху внутрь.
+**RU** · 1. Закрепите каждую сторону серой Г-образной балкой, коротким плечом сверху внутрь.
 
-**DE** · 1. Sichere jede Seite mit einem grauen Winkel, kurzer Schenkel oben nach innen.
+**DE** · 1. Sichere jede Seite mit einem grauen L-Balken, kurzer Schenkel oben nach innen.
 
 <a id="step-69"></a>
 
@@ -1164,7 +1164,7 @@
 
 **NB** · 1. Sentrer den blå pinnen i det runde hullet i den svarte koblingen.
 
-**RU** · 1. Отцентруй синий штифт в круглом отверстии чёрного соединителя.
+**RU** · 1. Отцентруйте синий штифт в круглом отверстии чёрного соединителя.
 
 **DE** · 1. Zentriere den blauen Stift im runden Loch des schwarzen Verbinders.
 
@@ -1174,13 +1174,13 @@
 
 ![H25 · 70](../../../../../studio/guides/lessons/cad-tracked/robot-arm-70.png)
 
-**EN** · 1. Set the white pointer just against the switch as in step 78.<br>2. Align the blue pin and turntable holes towards the EV3.<br>3. Press the connector onto the centre shaft.
+**EN** · 1. Set the white pointer just against the touch sensor button as in step 78.<br>2. Align the blue pin and turntable holes towards the EV3.<br>3. Press the black connector onto the centre axle.
 
-**NB** · 1. Sett den hvite viseren så vidt mot bryteren som i trinn 78.<br>2. Rett den blå pinnen og hullene i dreieskiven mot EV3.<br>3. Trykk koblingen på akselen i midten.
+**NB** · 1. Sett den hvite viseren så vidt mot knappen på trykksensoren som i trinn 78.<br>2. Rett den blå pinnen og hullene i dreieskiven mot EV3.<br>3. Trykk den svarte koblingen på akselen i midten.
 
-**RU** · 1. Подведи белый указатель вплотную к кнопке, как на шаге 78.<br>2. Направь синий штифт и отверстия поворотного круга к блоку EV3.<br>3. Надень соединитель на центральную ось.
+**RU** · 1. Подведите белый указатель вплотную к кнопке датчика касания, как на шаге 78.<br>2. Направьте синий штифт и отверстия поворотного круга к EV3.<br>3. Наденьте чёрный соединитель на центральную ось.
 
-**DE** · 1. Lege den weißen Zeiger wie in Schritt 78 leicht an den Taster.<br>2. Richte den blauen Stift und die Löcher im Drehkranz zum EV3 aus.<br>3. Drücke den Verbinder auf die Mittelachse.
+**DE** · 1. Lege den weißen Zeiger wie in Schritt 78 leicht an den Knopf des Berührungssensors.<br>2. Richte den blauen Stift und die Löcher im Drehteller zum EV3 aus.<br>3. Drücke den schwarzen Verbinder auf die Mittelachse.
 
 <a id="step-71"></a>
 
@@ -1194,7 +1194,7 @@
 
 **NB** · 1. Tell fra venstre ende på bildet.<br>2. Sett de korte endene i hull 1 og 3.<br>3. Skyv de lange endene gjennom hull 4 og 6 fra samme side.
 
-**RU** · 1. Считай слева, как на рисунке.<br>2. Вставь короткие концы в отверстия 1 и 3.<br>3. С той же стороны продень длинные концы в отверстия 4 и 6.
+**RU** · 1. Считайте слева, как на рисунке.<br>2. Вставьте короткие концы в отверстия 1 и 3.<br>3. С той же стороны проденьте длинные концы в отверстия 4 и 6.
 
 **DE** · 1. Zähle im Bild vom linken Ende aus.<br>2. Stecke die kurzen Enden in Loch 1 und 3.<br>3. Schiebe die langen Enden von derselben Seite durch Loch 4 und 6.
 
@@ -1210,7 +1210,7 @@
 
 **NB** · 1. Sett den hule pinnen i den frie enden med åpningen langs bjelken.
 
-**RU** · 1. Вставь полый штифт с края, направив отверстие вдоль балки.
+**RU** · 1. Вставьте полый штифт в свободный конец, направив отверстие вдоль балки.
 
 **DE** · 1. Stecke den hohlen Stift am freien Ende mit der Öffnung längs zum Balken ein.
 
@@ -1222,11 +1222,11 @@
 
 ![H25 · 73](../../../../../studio/guides/lessons/cad-tracked/robot-arm-73.png)
 
-**EN** · 1. Slide the grey 3×2 block onto pins 1 and 3 with the single hole down.
+**EN** · 1. Slide the grey 3×2 block onto the pins in holes 1 and 3 with the single hole down.
 
 **NB** · 1. Skyv den grå 3×2-klossen på pinnene i hull 1 og 3 med enkelthullet ned.
 
-**RU** · 1. Надень серый блок 3×2 на штифты в отверстиях 1 и 3 одиночным отверстием вниз.
+**RU** · 1. Наденьте серый блок 3×2 на штифты в отверстиях 1 и 3 одиночным отверстием вниз.
 
 **DE** · 1. Schiebe den grauen 3×2-Block auf die Stifte in Loch 1 und 3, das einzelne Loch zeigt nach unten.
 
@@ -1240,7 +1240,7 @@
 
 **NB** · 1. Vend den grå klossen mot enden med A–D på EV3.<br>2. Rett inn hull 5 etter pinnen fra trinn 69.<br>3. Trykk pinnene i hull 4 og 6 inn i dreieskiven.
 
-**RU** · 1. Направь серый блок в сторону портов A–D на EV3.<br>2. Совмести отверстие 5 со штифтом из шага 69.<br>3. Вставь штифты из отверстий 4 и 6 в поворотный круг.
+**RU** · 1. Направьте серый блок в сторону портов A–D на EV3.<br>2. Совместите отверстие 5 со штифтом из шага 69.<br>3. Вставьте штифты из отверстий 4 и 6 в поворотный круг.
 
 **DE** · 1. Richte den grauen Block zum Ende mit den EV3-Anschlüssen A–D aus.<br>2. Richte Loch 5 auf den Stift aus Schritt 69 aus.<br>3. Drücke die Stifte aus Loch 4 und 6 in den Drehteller.
 
@@ -1256,7 +1256,7 @@
 
 **NB** · 1. Tell fra enden som skal inn på den hule pinnen fra trinn 72.<br>2. Sett de svarte pinnene i hull 2 og 4.
 
-**RU** · 1. Считай от конца, который наденешь на полый штифт из шага 72.<br>2. Вставь чёрные штифты в отверстия 2 и 4.
+**RU** · 1. Считайте от конца, который наденете на полый штифт из шага 72.<br>2. Вставьте чёрные штифты в отверстия 2 и 4.
 
 **DE** · 1. Zähle vom Ende aus, das auf den hohlen Stift aus Schritt 72 kommt.<br>2. Stecke die schwarzen Stifte in Loch 2 und 4.
 
@@ -1266,13 +1266,13 @@
 
 ![H25 · 76](../../../../../studio/guides/lessons/cad-tracked/robot-arm-76.png)
 
-**EN** · 1. Close the support with the black pins sticking out.
+**EN** · 1. Close the turntable support with the black pins sticking out.
 
-**NB** · 1. Lukk støtten med de svarte pinnene ut.
+**NB** · 1. Lukk dreiestøtten med de svarte pinnene ut.
 
-**RU** · 1. Замкни опору, оставив чёрные штифты снаружи.
+**RU** · 1. Замкните поворотную опору чёрными штифтами наружу.
 
-**DE** · 1. Schließe die Stütze mit den schwarzen Stiften nach außen.
+**DE** · 1. Schließe die Drehstütze mit den schwarzen Stiften nach außen.
 
 <a id="step-77"></a>
 
@@ -1282,13 +1282,13 @@
 
 ![H25 · 77](../../../../../studio/guides/lessons/cad-tracked/robot-arm-77.png)
 
-**EN** · 1. Press both T-pieces on with the stems upright.
+**EN** · 1. Press both T-beams on with the stems upright.
 
-**NB** · 1. Fest begge T-stykkene med stammene opp.
+**NB** · 1. Fest begge T-bjelkene med stammene opp.
 
-**RU** · 1. Надень обе Т-образные детали ножками вверх.
+**RU** · 1. Наденьте обе Т-образные балки стойками вверх.
 
-**DE** · 1. Stecke beide T-Stücke mit den Schäften nach oben auf.
+**DE** · 1. Stecke beide T-Balken mit den Schäften nach oben auf.
 
 <a id="step-78"></a>
 
@@ -1296,13 +1296,13 @@
 
 ![H25 · 78](../../../../../studio/guides/lessons/cad-tracked/robot-arm-78.png)
 
-**EN** · 1. Turn the support gently until the white pointer just presses the switch.<br>2. If the top view differs, refit from step 70 without forcing the gears.<br>3. Stop if the base rocks or the axle head drags.
+**EN** · 1. Turn the turntable support gently until the white pointer just presses the touch sensor button.<br>2. If the top view differs, refit from step 70 without forcing the gears.<br>3. Stop if the base rocks or the axle head drags.
 
-**NB** · 1. Vri støtten forsiktig til den hvite viseren så vidt trykker inn bryteren.<br>2. Stemmer ikke bildet ovenfra, monter på nytt fra trinn 70 uten å tvinge tannhjulene.<br>3. Stopp hvis sokkelen vipper eller akselhodet subber.
+**NB** · 1. Vri dreiestøtten forsiktig til den hvite viseren så vidt trykker inn knappen på trykksensoren.<br>2. Stemmer ikke bildet ovenfra, monter på nytt fra trinn 70 uten å tvinge tannhjulene.<br>3. Stopp hvis sokkelen vipper eller akselhodet subber.
 
-**RU** · 1. Плавно поверни опору до лёгкого нажатия белой стрелки на кнопку датчика.<br>2. Если вид сверху отличается, повтори сборку с шага 70 без усилия.<br>3. Остановись, если основание качается или головка оси трётся о стол.
+**RU** · 1. Плавно вращайте поворотную опору, пока белый указатель слегка не нажмёт кнопку датчика касания.<br>2. Если вид сверху отличается, повторите сборку с шага 70 без усилия.<br>3. Остановитесь, если основание качается или головка оси трётся о стол.
 
-**DE** · 1. Drehe den Träger sanft, bis der weiße Zeiger den Taster gerade eindrückt.<br>2. Bei anderer Draufsicht ab Schritt 70 ohne Gewalt neu montieren.<br>3. Stopp, wenn der Sockel wackelt oder der Achskopf schleift.
+**DE** · 1. Drehe die Drehstütze sanft, bis der weiße Zeiger den Knopf des Berührungssensors gerade eindrückt.<br>2. Bei anderer Draufsicht ab Schritt 70 ohne Gewalt neu montieren.<br>3. Stopp, wenn der Sockel wackelt oder der Achskopf schleift.
 
 <a id="step-79"></a>
 
@@ -1312,11 +1312,11 @@
 
 ![H25 · 79](../../../../../studio/guides/lessons/cad-tracked/robot-arm-79.png)
 
-**EN** · 1. Build the lift on the table with the other large motor for B.<br>2. Centre the long shaft through the red hub.
+**EN** · 1. Build the lift drive on the table with the other large motor for B.<br>2. Centre the long axle through the red hub.
 
-**NB** · 1. Bygg løftet på bordet med den andre store motoren til B.<br>2. Sentrer den lange akselen i det røde navet.
+**NB** · 1. Bygg løftedrevet på bordet med den andre store motoren til B.<br>2. Sentrer den lange akselen i det røde navet.
 
-**RU** · 1. Собери подъёмник на столе со вторым большим мотором B.<br>2. Отцентруй длинную ось в красной ступице.
+**RU** · 1. Соберите привод подъёма на столе со вторым большим мотором B.<br>2. Отцентруйте длинную ось в красной ступице.
 
 **DE** · 1. Baue den Hubantrieb auf dem Tisch mit dem zweiten großen Motor für B.<br>2. Zentriere die lange Achse in der roten Nabe.
 
@@ -1332,7 +1332,7 @@
 
 **NB** · 1. Sentrer den korte akselen i den ene enden av den svarte klossen.
 
-**RU** · 1. Отцентруй короткую ось в одном конце чёрного блока.
+**RU** · 1. Отцентруйте короткую ось в одном конце чёрного блока.
 
 **DE** · 1. Zentriere die kurze Achse an einem Ende des schwarzen Blocks.
 
@@ -1342,13 +1342,13 @@
 
 ![H25 · 81](../../../../../studio/guides/lessons/cad-tracked/robot-arm-81.png)
 
-**EN** · 1. Slide the free end between the lugs along the sloping motor body.<br>2. Hold the block in line with both holes for the next step.
+**EN** · 1. Slide the free end between the lugs along the sloping motor casing.<br>2. Hold the block in line with both holes for the next step.
 
-**NB** · 1. Skyv den frie enden inn mellom festene langs det skrå motorhuset.<br>2. Hold klossen på linje med begge hullene til neste trinn.
+**NB** · 1. Skyv den frie enden inn mellom motorfestene langs det skrå motorhuset.<br>2. Hold klossen på linje med begge hullene til neste trinn.
 
-**RU** · 1. Заведи свободный конец между ушками вдоль наклонного корпуса мотора.<br>2. Удерживай блок на одной линии с обоими отверстиями до следующего шага.
+**RU** · 1. Заведите свободный конец между ушками вдоль наклонного корпуса мотора.<br>2. Удерживайте блок на одной линии с обоими отверстиями до следующего шага.
 
-**DE** · 1. Schiebe das freie Ende am schrägen Motorgehäuse entlang zwischen die Laschen.<br>2. Halte den Block für den nächsten Schritt in einer Linie mit beiden Löchern.
+**DE** · 1. Schiebe das freie Ende am schrägen Motorgehäuse entlang zwischen die Motorlaschen.<br>2. Halte den Block für den nächsten Schritt in einer Linie mit beiden Löchern.
 
 <a id="step-82"></a>
 
@@ -1360,11 +1360,11 @@
 
 **EN** · 1. Pass the 7L axle through both lugs and the black block.<br>2. Keep equal lengths outside.
 
-**NB** · 1. Før 7L-akselen gjennom begge festene og den svarte klossen.<br>2. La like mye stikke ut på hver side.
+**NB** · 1. Før 7L-akselen gjennom begge motorfestene og den svarte klossen.<br>2. La like mye stikke ut på hver side.
 
-**RU** · 1. Продень ось 7L через ушки и чёрный блок.<br>2. Выровняй выступающие концы.
+**RU** · 1. Проденьте ось 7L через оба ушка и чёрный блок.<br>2. Выровняйте выступающие концы.
 
-**DE** · 1. Führe die 7L-Achse durch beide Laschen und den schwarzen Block.<br>2. Lass beide Enden gleich weit vorstehen.
+**DE** · 1. Führe die 7L-Achse durch beide Motorlaschen und den schwarzen Block.<br>2. Lass beide Enden gleich weit vorstehen.
 
 <a id="step-83"></a>
 
@@ -1378,7 +1378,7 @@
 
 **NB** · 1. Skyv hver 3L-aksel inn i en rød hylse og la to bjelketykkelser stikke ut.
 
-**RU** · 1. Вставь оси 3L в красные гильзы так, чтобы снаружи осталось по две толщины балки.
+**RU** · 1. Вставьте оси 3L в красные гильзы так, чтобы снаружи осталось по две толщины балки.
 
 **DE** · 1. Schiebe die 3L-Achsen in die roten Hülsen, sodass jeweils zwei Balkenstärken herausragen.
 
@@ -1392,7 +1392,7 @@
 
 **NB** · 1. Forleng den nedre akselen på begge sider med de røde hylsene.
 
-**RU** · 1. Удлини нижнюю ось с обеих сторон красными гильзами.
+**RU** · 1. Удлините нижнюю ось с обеих сторон красными гильзами.
 
 **DE** · 1. Verlängere die untere Achse beidseitig mit den roten Hülsen.
 
@@ -1404,11 +1404,11 @@
 
 ![H25 · 85](../../../../../studio/guides/lessons/cad-tracked/robot-arm-85.png)
 
-**EN** · 1. Build two mirrored braces on the table.<br>2. Leave one beam thickness on each side.
+**EN** · 1. Build two mirrored braces on the table.<br>2. Leave the pins out by one beam thickness on each side.
 
-**NB** · 1. Bygg to speilvendte stag på bordet.<br>2. La én bjelketykkelse stikke ut på hver side.
+**NB** · 1. Bygg to speilvendte skråstag på bordet.<br>2. La pinnene stikke én bjelketykkelse ut på hver side.
 
-**RU** · 1. Собери два зеркальных подкоса на столе.<br>2. Выпусти штифты с каждой стороны на толщину балки.
+**RU** · 1. Соберите два зеркальных подкоса на столе.<br>2. Выпустите штифты с каждой стороны на толщину балки.
 
 **DE** · 1. Baue zwei spiegelbildliche Streben auf dem Tisch.<br>2. Die Stifte stehen beidseits um eine Balkenstärke vor.
 
@@ -1418,11 +1418,11 @@
 
 ![H25 · 86](../../../../../studio/guides/lessons/cad-tracked/robot-arm-86.png)
 
-**EN** · 1. Guide each brace over both shafts and press the pin into the motor.
+**EN** · 1. Guide each brace over both axles and press the pin into the motor.
 
-**NB** · 1. Tre hvert stag på begge akslene og trykk pinnen inn i motoren.
+**NB** · 1. Tre hvert skråstag på begge akslene og trykk pinnen inn i motoren.
 
-**RU** · 1. Надень подкосы на обе оси и вставь штифты в мотор.
+**RU** · 1. Наденьте подкосы на обе оси и вставьте штифты в мотор.
 
 **DE** · 1. Schiebe jede Strebe über beide Achsen und drücke den Stift in den Motor.
 
@@ -1436,11 +1436,11 @@
 
 **EN** · 1. Insert the blue pins’ cross-shaped ends with the round ends facing inwards.
 
-**NB** · 1. Sett inn de blå akselendene med de runde endene innover.
+**NB** · 1. Sett inn de kryssformede endene av de blå pinnene med de runde endene innover.
 
-**RU** · 1. Вставь синие крестообразные концы так, чтобы круглые смотрели внутрь.
+**RU** · 1. Вставьте синие крестообразные концы, круглые направьте внутрь.
 
-**DE** · 1. Stecke die blauen Achsenden ein, die runden Enden zeigen nach innen.
+**DE** · 1. Stecke die kreuzförmigen Enden der blauen Stifte ein, die runden Enden zeigen nach innen.
 
 <a id="step-88"></a>
 
@@ -1448,13 +1448,13 @@
 
 ![H25 · 88](../../../../../studio/guides/lessons/cad-tracked/robot-arm-88.png)
 
-**EN** · 1. Fit the angled beams over both grey axle ends on each side.<br>2. Press the round blue ends into the braces, long arms down.
+**EN** · 1. Fit the grey bent beams over both grey axle ends on each side.<br>2. Press the round blue ends into the braces, long arms down.
 
-**NB** · 1. Fest vinkelbjelkene på begge grå akselender på hver side.<br>2. Trykk de runde blå endene inn i stagene med de lange armene ned.
+**NB** · 1. Fest de grå bøyde bjelkene på begge grå akselender på hver side.<br>2. Trykk de runde blå endene inn i skråstagene med de lange armene ned.
 
-**RU** · 1. Надень угловые балки на обе серые оси с каждой стороны.<br>2. Вставь круглые синие концы в распорки, направив длинные плечи вниз.
+**RU** · 1. Наденьте серые изогнутые балки на обе серые оси с каждой стороны.<br>2. Вставьте круглые синие концы в подкосы, направив длинные плечи вниз.
 
-**DE** · 1. Setze die Winkelbalken beidseits auf beide grauen Achsenden.<br>2. Drücke die runden blauen Enden in die Streben, lange Schenkel nach unten.
+**DE** · 1. Setze die grauen abgewinkelten Balken beidseits auf beide grauen Achsenden.<br>2. Drücke die runden blauen Enden in die Streben, lange Schenkel nach unten.
 
 <a id="step-89"></a>
 
@@ -1464,13 +1464,13 @@
 
 ![H25 · 89](../../../../../studio/guides/lessons/cad-tracked/robot-arm-89.png)
 
-**EN** · 1. Slide the dark grey connectors over the outer axle tips, round holes up.
+**EN** · 1. Slide the dark grey blocks over the outer axle tips, round holes up.
 
-**NB** · 1. Skyv de mørkegrå koblingene på de ytre akselspissene med de runde hullene øverst.
+**NB** · 1. Skyv de mørkegrå klossene på de ytre akselspissene med de runde hullene øverst.
 
-**RU** · 1. Надень тёмно-серые соединители на концы осей круглыми отверстиями вверх.
+**RU** · 1. Наденьте тёмно-серые блоки на внешние концы осей круглыми отверстиями вверх.
 
-**DE** · 1. Schiebe die dunkelgrauen Verbinder auf die äußeren Achsenden, runde Löcher oben.
+**DE** · 1. Schiebe die dunkelgrauen Blöcke auf die äußeren Achsenden, runde Löcher oben.
 
 <a id="step-90"></a>
 
@@ -1484,7 +1484,7 @@
 
 **NB** · 1. Bygg en sidestøtte på bordet.<br>2. La den korte akselen ligge i flukt med utsiden og den runde blå enden vende inn.
 
-**RU** · 1. Собери боковую опору на столе.<br>2. Снаружи ось должна быть заподлицо, круглый синий конец направь внутрь.
+**RU** · 1. Соберите боковую опору на столе.<br>2. Поставьте короткую ось снаружи заподлицо, а круглый синий конец направьте внутрь.
 
 **DE** · 1. Baue eine Seitenstütze auf dem Tisch.<br>2. Setze die kurze Achse außen bündig ein, das runde blaue Ende zeigt nach innen.
 
@@ -1500,7 +1500,7 @@
 
 **NB** · 1. Sett inn de svarte pinnene fra samme side som den blå.
 
-**RU** · 1. Вставь чёрные штифты с той же стороны, что и синий.
+**RU** · 1. Вставьте чёрные штифты с той же стороны, что и синий.
 
 **DE** · 1. Stecke die schwarzen Stifte von derselben Seite wie den blauen ein.
 
@@ -1512,13 +1512,13 @@
 
 ![H25 · 92](../../../../../studio/guides/lessons/cad-tracked/robot-arm-92.png)
 
-**EN** · 1. Fit the red elbow onto the upper pair with its long arm extending back.
+**EN** · 1. Fit the red L-beam onto the upper pair of pins with its long arm extending back.
 
-**NB** · 1. Fest den røde vinkelen på det øvre paret med den lange armen bakover.
+**NB** · 1. Fest den røde L-bjelken på det øvre pinneparet med den lange armen bakover.
 
-**RU** · 1. Надень красный уголок на верхнюю пару длинным плечом назад.
+**RU** · 1. Наденьте красную Г-образную балку на верхнюю пару штифтов длинным плечом назад.
 
-**DE** · 1. Setze den roten Winkel auf das obere Paar, langer Schenkel nach hinten.
+**DE** · 1. Setze den roten L-Balken auf das obere Stiftpaar, langer Schenkel nach hinten.
 
 <a id="step-93"></a>
 
@@ -1526,11 +1526,11 @@
 
 ![H25 · 93](../../../../../studio/guides/lessons/cad-tracked/robot-arm-93.png)
 
-**EN** · 1. Slide the side support onto the long shaft.<br>2. Seat the lower pins in the brace.
+**EN** · 1. Slide the side support onto the long axle.<br>2. Seat the lower pins in the brace.
 
-**NB** · 1. Skyv sidestøtten på den lange akselen.<br>2. Sett de nedre pinnene i staget.
+**NB** · 1. Skyv sidestøtten på den lange akselen.<br>2. Sett de nedre pinnene i skråstaget.
 
-**RU** · 1. Надень боковую опору на длинную ось.<br>2. Вставь нижние штифты в подкос.
+**RU** · 1. Наденьте боковую опору на длинную ось.<br>2. Вставьте нижние штифты в подкос.
 
 **DE** · 1. Schiebe die Seitenstütze auf die lange Achse.<br>2. Drücke die unteren Stifte in die Strebe.
 
@@ -1542,13 +1542,13 @@
 
 ![H25 · 94](../../../../../studio/guides/lessons/cad-tracked/robot-arm-94.png)
 
-**EN** · 1. Fit the small 8-tooth gear outside the support.
+**EN** · 1. Fit the small 8-tooth gear outside the side support.
 
-**NB** · 1. Sett det lille hjulet med 8 tenner utenpå støtten.
+**NB** · 1. Sett det lille tannhjulet med 8 tenner utenpå sidestøtten.
 
-**RU** · 1. Надень шестерню на 8 зубьев снаружи опоры.
+**RU** · 1. Наденьте малую шестерню на 8 зубьев снаружи боковой опоры.
 
-**DE** · 1. Setze das kleine Rad mit 8 Zähnen außen an die Stütze.
+**DE** · 1. Setze das kleine Zahnrad mit 8 Zähnen außen an die Seitenstütze.
 
 <a id="step-95"></a>
 
@@ -1558,13 +1558,13 @@
 
 ![H25 · 95](../../../../../studio/guides/lessons/cad-tracked/robot-arm-95.png)
 
-**EN** · 1. Insert a red axle at each end of the black connector.
+**EN** · 1. Build the rear bridge with a red axle at each end of the black connector.
 
-**NB** · 1. Sett en rød aksel i hver ende av den svarte koblingen.
+**NB** · 1. Bygg den bakre broen med en rød aksel i hver ende av den svarte koblingen.
 
-**RU** · 1. Вставь в чёрный соединитель по красной оси с обоих концов.
+**RU** · 1. Соберите заднюю перемычку, вставив по красной оси с обоих концов чёрного соединителя.
 
-**DE** · 1. Stecke in jedes Ende des schwarzen Verbinders eine rote Achse.
+**DE** · 1. Baue die hintere Brücke mit je einer roten Achse in jedem Ende des schwarzen Verbinders.
 
 <a id="step-96"></a>
 
@@ -1572,13 +1572,13 @@
 
 ![H25 · 96](../../../../../studio/guides/lessons/cad-tracked/robot-arm-96.png)
 
-**EN** · 1. Press one end into the red elbow.<br>2. Leave the other end free.
+**EN** · 1. Press one end into the red L-beam.<br>2. Leave the other end free.
 
-**NB** · 1. Trykk den ene enden inn i den røde vinkelen.<br>2. La den andre enden være fri.
+**NB** · 1. Trykk den ene enden inn i den røde L-bjelken.<br>2. La den andre enden være fri.
 
-**RU** · 1. Вставь один конец в красный уголок.<br>2. Оставь второй конец свободным.
+**RU** · 1. Вставьте один конец в красную Г-образную балку.<br>2. Оставьте другой конец свободным.
 
-**DE** · 1. Drücke ein Ende in den roten Winkel.<br>2. Lass das andere Ende frei.
+**DE** · 1. Drücke ein Ende in den roten L-Balken.<br>2. Lass das andere Ende frei.
 
 <a id="step-97"></a>
 
@@ -1586,13 +1586,13 @@
 
 ![H25 · 97](../../../../../studio/guides/lessons/cad-tracked/robot-arm-97.png)
 
-**EN** · 1. Face the little 8-tooth gear towards the EV3.<br>2. Lower the motor onto both T-supports.<br>3. Hold the motor housing until all four pins are in.
+**EN** · 1. Face the small 8-tooth gear towards the EV3.<br>2. Lower the motor onto both T-beams.<br>3. Hold the motor casing until all four pins are in.
 
-**NB** · 1. Vend det lille tannhjulet med 8 tenner mot EV3.<br>2. Senk motoren ned på begge T-støttene.<br>3. Hold motorhuset til alle fire pinnene er på plass.
+**NB** · 1. Vend det lille tannhjulet med 8 tenner mot EV3.<br>2. Senk motoren ned på begge T-bjelkene.<br>3. Hold motorhuset til alle fire pinnene er på plass.
 
-**RU** · 1. Направь малую шестерню с 8 зубьями к EV3.<br>2. Опусти мотор на обе Т-образные опоры.<br>3. Придерживай корпус мотора, пока не вставишь все четыре штифта.
+**RU** · 1. Направьте малую шестерню на 8 зубьев к EV3.<br>2. Опустите мотор на обе Т-образные балки.<br>3. Придерживайте корпус мотора, пока не вставите все четыре штифта.
 
-**DE** · 1. Richte das kleine Zahnrad mit 8 Zähnen zum EV3 aus.<br>2. Senke den Motor auf beide T-Stützen.<br>3. Halte das Motorgehäuse, bis alle vier Stifte sitzen.
+**DE** · 1. Richte das kleine Zahnrad mit 8 Zähnen zum EV3 aus.<br>2. Senke den Motor auf beide T-Balken.<br>3. Halte das Motorgehäuse, bis alle vier Stifte sitzen.
 
 <a id="step-98"></a>
 
@@ -1606,7 +1606,7 @@
 
 **NB** · 1. Hold fortsatt motoren mens du trykker inn de røde pinnene parvis.<br>2. La de brede hodene være utenfor.
 
-**RU** · 1. Придерживая мотор, попарно вставь красные штифты снаружи.<br>2. Широкие головки оставь снаружи.
+**RU** · 1. Придерживая мотор, попарно вставьте красные штифты внутрь.<br>2. Оставьте широкие головки снаружи.
 
 **DE** · 1. Halte den Motor weiter fest und drücke die roten Stifte paarweise nach innen.<br>2. Die breiten Köpfe bleiben außen.
 
@@ -1622,7 +1622,7 @@
 
 **NB** · 1. Bygg det nedre staget på bordet.<br>2. La to hull stå tomme mellom de svarte pinnene.
 
-**RU** · 1. Собери нижнюю тягу на столе.<br>2. Оставь два свободных отверстия между чёрными штифтами.
+**RU** · 1. Соберите нижнюю тягу на столе.<br>2. Оставьте два свободных отверстия между чёрными штифтами.
 
 **DE** · 1. Baue den unteren Lenker auf dem Tisch.<br>2. Lass zwei Löcher zwischen den schwarzen Stiften frei.
 
@@ -1638,7 +1638,7 @@
 
 **NB** · 1. Legg bjelkene med fire hull overlapp.
 
-**RU** · 1. Соедини балки с нахлёстом в четыре отверстия.
+**RU** · 1. Соедините балки с нахлёстом в четыре отверстия.
 
 **DE** · 1. Lass die Balken um vier Löcher überlappen.
 
@@ -1654,7 +1654,7 @@
 
 **NB** · 1. Sett den korte beige enden i den frie spissen.<br>2. La to bjelketykkelser stikke inn.
 
-**RU** · 1. Вставь короткий бежевый конец в крайнее отверстие.<br>2. Внутри оставь длину на две балки.
+**RU** · 1. Вставьте короткий бежевый конец в свободное крайнее отверстие.<br>2. Оставьте с внутренней стороны две толщины балки.
 
 **DE** · 1. Stecke das kurze beige Ende in die freie Spitze.<br>2. Lass den Stift innen zwei Balkenstärken überstehen.
 
@@ -1666,13 +1666,13 @@
 
 ![H25 · 102](../../../../../studio/guides/lessons/cad-tracked/robot-arm-102.png)
 
-**EN** · 1. Centre the long blue pins on the straight arm of the white bend.
+**EN** · 1. Centre the long blue pins on the straight arm of the white bent beam.
 
-**NB** · 1. Sentrer de lange blå pinnene på den rette armen av den hvite vinkelen.
+**NB** · 1. Sentrer de lange blå pinnene på den rette armen av den hvite bøyde bjelken.
 
-**RU** · 1. Отцентруй длинные синие штифты на прямом плече белой детали.
+**RU** · 1. Отцентруйте длинные синие штифты на прямом плече белой изогнутой балки.
 
-**DE** · 1. Zentriere die langen blauen Stifte am geraden Schenkel des weißen Winkels.
+**DE** · 1. Zentriere die langen blauen Stifte am geraden Schenkel des weißen abgewinkelten Balkens.
 
 <a id="step-103"></a>
 
@@ -1680,13 +1680,13 @@
 
 ![H25 · 103](../../../../../studio/guides/lessons/cad-tracked/robot-arm-103.png)
 
-**EN** · 1. Attach the white brace near the overlap with the short arm up.<br>2. The white tip will carry the yellow light target.
+**EN** · 1. Attach the white bent beam near the overlap with the short arm up.<br>2. The white tip will carry the yellow reflector.
 
-**NB** · 1. Fest det hvite staget ved overlappingen med den korte armen opp.<br>2. Den hvite spissen skal bære den gule reflektoren.
+**NB** · 1. Fest den hvite bøyde bjelken ved overlappingen med den korte armen opp.<br>2. Den hvite spissen skal bære den gule reflektoren.
 
-**RU** · 1. Закрепи белую распорку у нахлёста коротким плечом вверх.<br>2. На белом кончике будет жёлтая мишень для датчика.
+**RU** · 1. Закрепите белую изогнутую балку у нахлёста коротким плечом вверх.<br>2. На белом кончике будет жёлтый отражатель.
 
-**DE** · 1. Befestige die weiße Strebe an der Überlappung, kurzer Schenkel nach oben.<br>2. Die weiße Spitze trägt später das gelbe Ziel für den Sensor.
+**DE** · 1. Befestige den weißen abgewinkelten Balken an der Überlappung, kurzer Schenkel nach oben.<br>2. Die weiße Spitze trägt später den gelben Reflektor.
 
 <a id="step-104"></a>
 
@@ -1696,11 +1696,11 @@
 
 ![H25 · 104](../../../../../studio/guides/lessons/cad-tracked/robot-arm-104.png)
 
-**EN** · 1. Build the crank on the table.<br>2. Fit both axles in the end crosses of a thin black beam.
+**EN** · 1. Build the crank on the table.<br>2. Fit both axles in the end cross holes of a thin black beam.
 
-**NB** · 1. Bygg veiven på bordet.<br>2. Sett akslene i kryssene i endene av en tynn svart bjelke.
+**NB** · 1. Bygg sveiven på bordet.<br>2. Sett begge akslene i krysshullene i endene av en tynn svart bjelke.
 
-**RU** · 1. Собери кривошип на столе.<br>2. Вставь оси в крайние крестовые отверстия тонкой чёрной балки.
+**RU** · 1. Соберите кривошип на столе.<br>2. Вставьте обе оси в крайние крестовые отверстия тонкой чёрной балки.
 
 **DE** · 1. Baue die Kurbel auf dem Tisch.<br>2. Stecke beide Achsen in die äußeren Kreuzlöcher eines dünnen schwarzen Balkens.
 
@@ -1716,7 +1716,7 @@
 
 **NB** · 1. Legg den andre tynne bjelken inntil den første.<br>2. Sentrer paret på begge akslene.
 
-**RU** · 1. Прижми вторую тонкую балку к первой.<br>2. Выровняй обе по центру осей.
+**RU** · 1. Прижмите вторую тонкую балку к первой.<br>2. Выровняйте обе по центру осей.
 
 **DE** · 1. Lege den zweiten dünnen Balken am ersten an.<br>2. Zentriere das Paar auf beiden Achsen.
 
@@ -1728,13 +1728,13 @@
 
 ![H25 · 106](../../../../../studio/guides/lessons/cad-tracked/robot-arm-106.png)
 
-**EN** · 1. Lay the red elbows side by side with both short arms down.<br>2. Push the long blue ends through from inside, staggered as shown.<br>3. Insert the black pins from outside.
+**EN** · 1. Lay the red L-beams side by side with both short arms down.<br>2. Push the long blue ends through from inside, staggered as shown.<br>3. Insert the black pins from outside.
 
-**NB** · 1. Legg de røde vinklene ved siden av hverandre, begge korte armer ned.<br>2. Skyv de lange blå endene gjennom innenfra, forskjøvet som vist.<br>3. Sett inn de svarte pinnene utenfra.
+**NB** · 1. Legg de røde L-bjelkene ved siden av hverandre med begge korte armer ned.<br>2. Skyv de lange blå endene gjennom innenfra, forskjøvet som vist.<br>3. Sett inn de svarte pinnene utenfra.
 
-**RU** · 1. Положи красные уголки рядом короткими плечами вниз.<br>2. Изнутри продень длинные синие концы в разные отверстия, как на рисунке.<br>3. Вставь чёрные штифты снаружи.
+**RU** · 1. Положите красные Г-образные балки рядом короткими плечами вниз.<br>2. Изнутри проденьте длинные синие концы со сдвигом, как на рисунке.<br>3. Вставьте чёрные штифты снаружи.
 
-**DE** · 1. Lege die roten Winkel nebeneinander, beide kurzen Schenkel nach unten.<br>2. Schiebe die langen blauen Enden wie gezeigt versetzt von innen durch.<br>3. Stecke die schwarzen Stifte von außen ein.
+**DE** · 1. Lege die roten L-Balken nebeneinander, beide kurzen Schenkel nach unten.<br>2. Schiebe die langen blauen Enden wie gezeigt versetzt von innen durch.<br>3. Stecke die schwarzen Stifte von außen ein.
 
 <a id="step-107"></a>
 
@@ -1742,13 +1742,13 @@
 
 ![H25 · 107](../../../../../studio/guides/lessons/cad-tracked/robot-arm-107.png)
 
-**EN** · 1. Sandwich the thin pair between the elbows, short red arms down.
+**EN** · 1. Sandwich the thin beams between the red L-beams, short arms down.
 
-**NB** · 1. Fest de tynne bjelkene mellom vinklene med de korte røde armene ned.
+**NB** · 1. Fest de tynne bjelkene mellom de røde L-bjelkene med de korte armene ned.
 
-**RU** · 1. Зажми тонкие балки между уголками короткими красными плечами вниз.
+**RU** · 1. Зажмите тонкие балки между красными Г-образными, короткими плечами вниз.
 
-**DE** · 1. Setze die dünnen Balken zwischen die Winkel, kurze rote Schenkel nach unten.
+**DE** · 1. Setze die dünnen Balken zwischen die roten L-Balken, kurze Schenkel nach unten.
 
 <a id="step-108"></a>
 
@@ -1760,7 +1760,7 @@
 
 **NB** · 1. Fest sveiven i den enden av staget som er lengst fra den beige pinnen.<br>2. Bruk endehullet til den lengste akselen.
 
-**RU** · 1. Поставь кривошип на конец напротив бежевого штифта.<br>2. Продень длинную ось в крайнее отверстие.
+**RU** · 1. Наденьте кривошип на конец тяги напротив бежевого штифта.<br>2. Проденьте длинную ось в крайнее отверстие.
 
 **DE** · 1. Setze die Kurbel ans Ende gegenüber dem beigen Stift.<br>2. Führe die längere Achse durchs Endloch.
 
@@ -1770,13 +1770,13 @@
 
 ![H25 · 109](../../../../../studio/guides/lessons/cad-tracked/robot-arm-109.png)
 
-**EN** · 1. Support the lower link horizontally.<br>2. Pass the long axle through the upright above the small gear.
+**EN** · 1. Support the lower link horizontally.<br>2. Pass the long axle through the side support above the small gear.
 
-**NB** · 1. Hold det nedre staget vannrett.<br>2. Før den lange akselen gjennom støtten over det lille tannhjulet.
+**NB** · 1. Hold det nedre staget vannrett.<br>2. Før den lange akselen gjennom sidestøtten over det lille tannhjulet.
 
-**RU** · 1. Удерживай нижнюю тягу горизонтально.<br>2. Вставь длинную ось в стойку над малой шестернёй.
+**RU** · 1. Удерживайте нижнюю тягу горизонтально.<br>2. Проденьте длинную ось через боковую опору над малой шестернёй.
 
-**DE** · 1. Halte den unteren Lenker waagerecht.<br>2. Schiebe die lange Achse über dem kleinen Zahnrad durch die Stütze.
+**DE** · 1. Halte den unteren Lenker waagerecht.<br>2. Schiebe die lange Achse über dem kleinen Zahnrad durch die Seitenstütze.
 
 <a id="step-110"></a>
 
@@ -1786,13 +1786,13 @@
 
 ![H25 · 110](../../../../../studio/guides/lessons/cad-tracked/robot-arm-110.png)
 
-**EN** · 1. Mesh the 40-tooth wheel with the small gear.<br>2. Turn the motor shaft gently to align the teeth.
+**EN** · 1. Mesh the 40-tooth gear with the small gear.<br>2. Turn the motor axle gently to align the teeth.
 
-**NB** · 1. La hjulet med 40 tenner gripe inn i det lille hjulet.<br>2. Drei motorakselen forsiktig til tennene passer.
+**NB** · 1. La tannhjulet med 40 tenner gripe inn i det lille tannhjulet.<br>2. Drei motorakselen forsiktig til tennene passer.
 
-**RU** · 1. Введи колесо на 40 зубьев в зацепление с малой шестернёй.<br>2. Осторожно поверни ось мотора до совпадения зубьев.
+**RU** · 1. Введите шестерню на 40 зубьев в зацепление с малой шестернёй.<br>2. Осторожно поверните ось мотора до совпадения зубьев.
 
-**DE** · 1. Lass das Rad mit 40 Zähnen ins kleine Rad greifen.<br>2. Drehe die Motorachse vorsichtig, bis die Zähne passen.
+**DE** · 1. Lass das Zahnrad mit 40 Zähnen ins kleine Zahnrad greifen.<br>2. Drehe die Motorachse vorsichtig, bis die Zähne passen.
 
 <a id="step-111"></a>
 
@@ -1806,7 +1806,7 @@
 
 **NB** · 1. Bygg det øvre staget på bordet.<br>2. Bruk de to nabohullene i enden.
 
-**RU** · 1. Собери верхнюю тягу на столе.<br>2. Используй два соседних отверстия с края.
+**RU** · 1. Соберите верхнюю тягу на столе.<br>2. Используйте два соседних отверстия с края.
 
 **DE** · 1. Baue den oberen Lenker auf dem Tisch.<br>2. Nimm die beiden benachbarten Löcher am Ende.
 
@@ -1822,7 +1822,7 @@
 
 **NB** · 1. La den korte bjelken overlappe med to hull.
 
-**RU** · 1. Соедини короткую балку с нахлёстом в два отверстия.
+**RU** · 1. Соедините короткую балку с нахлёстом в два отверстия.
 
 **DE** · 1. Lass den kürzeren Balken um zwei Löcher überlappen.
 
@@ -1838,7 +1838,7 @@
 
 **NB** · 1. Sett den korte beige enden i den frie spissen.<br>2. La to bjelketykkelser stikke inn.
 
-**RU** · 1. Вставь короткий бежевый конец в крайнее отверстие.<br>2. Внутри оставь длину на две балки.
+**RU** · 1. Вставьте короткий бежевый конец в свободное крайнее отверстие.<br>2. Оставьте с внутренней стороны две толщины балки.
 
 **DE** · 1. Stecke das kurze beige Ende in die freie Spitze.<br>2. Lass den Stift innen zwei Balkenstärken überstehen.
 
@@ -1850,13 +1850,13 @@
 
 ![H25 · 114](../../../../../studio/guides/lessons/cad-tracked/robot-arm-114.png)
 
-**EN** · 1. Centre the axle and pin in the black block, axle in the cross.
+**EN** · 1. Centre the axle and blue pin in the black 2-hole beam, axle in the cross hole.
 
-**NB** · 1. Sentrer akselen og pinnen i den svarte klossen med akselen i krysset.
+**NB** · 1. Sentrer akselen og den blå pinnen i den svarte bjelken med 2 hull, med akselen i krysshullet.
 
-**RU** · 1. Отцентруй ось и штифт в чёрном блоке, вставив ось в крестовое гнездо.
+**RU** · 1. Отцентруйте ось и синий штифт в чёрной балке на 2 отверстия, ось в крестовом отверстии.
 
-**DE** · 1. Zentriere Achse und Stift im schwarzen Block, die Achse im Kreuzloch.
+**DE** · 1. Zentriere Achse und blauen Stift im schwarzen Balken mit 2 Löchern, die Achse im Kreuzloch.
 
 <a id="step-115"></a>
 
@@ -1864,13 +1864,13 @@
 
 ![H25 · 115](../../../../../studio/guides/lessons/cad-tracked/robot-arm-115.png)
 
-**EN** · 1. Fit the block next to the overlap, blue pin closest to it.
+**EN** · 1. Fit the black 2-hole beam next to the overlap, blue pin closest to it.
 
-**NB** · 1. Sett klossen ved overlappingen med den blå pinnen nærmest.
+**NB** · 1. Sett den svarte bjelken med 2 hull ved overlappingen med den blå pinnen nærmest.
 
-**RU** · 1. Поставь блок рядом с нахлёстом, синим штифтом к нему.
+**RU** · 1. Поставьте чёрную балку на 2 отверстия рядом с нахлёстом, синим штифтом к нему.
 
-**DE** · 1. Befestige den Block neben der Überlappung, blauer Stift zur Überlappung.
+**DE** · 1. Befestige den schwarzen Balken mit 2 Löchern neben der Überlappung, blauer Stift zur Überlappung.
 
 <a id="step-116"></a>
 
@@ -1878,13 +1878,13 @@
 
 ![H25 · 116](../../../../../studio/guides/lessons/cad-tracked/robot-arm-116.png)
 
-**EN** · 1. Tilt the free end up about 20° to clear the white bend.<br>2. Slide the link onto the top axle.<br>3. Lower it parallel to the lower link.
+**EN** · 1. Tilt the free end up about 20° to clear the white bent beam.<br>2. Slide the link onto the top axle.<br>3. Lower it parallel to the lower link.
 
-**NB** · 1. Løft den frie enden omtrent 20° over den hvite knekken.<br>2. Skyv staget inn på den øverste akselen.<br>3. Senk det parallelt med det nedre staget.
+**NB** · 1. Løft den frie enden omtrent 20° over den hvite bøyde bjelken.<br>2. Skyv staget inn på den øverste akselen.<br>3. Senk det parallelt med det nedre staget.
 
-**RU** · 1. Приподними свободный конец примерно на 20°, чтобы обойти белый изгиб.<br>2. Надень тягу на верхнюю ось.<br>3. Опусти её параллельно нижней тяге.
+**RU** · 1. Приподнимите свободный конец примерно на 20°, чтобы обойти белую изогнутую балку.<br>2. Наденьте тягу на верхнюю ось.<br>3. Опустите её параллельно нижней тяге.
 
-**DE** · 1. Hebe das freie Ende etwa 20° über den weißen Knick.<br>2. Schiebe den Lenker auf die obere Achse.<br>3. Senke ihn parallel zum unteren Lenker ab.
+**DE** · 1. Hebe das freie Ende etwa 20° über den weißen abgewinkelten Balken.<br>2. Schiebe den Lenker auf die obere Achse.<br>3. Senke ihn parallel zum unteren Lenker ab.
 
 <a id="step-117"></a>
 
@@ -1898,7 +1898,7 @@
 
 **NB** · 1. Skyv 3L-akselen én bjelketykkelse inn i den svarte koblingen, med 2L utenfor.
 
-**RU** · 1. Вставь ось 3L в чёрный соединитель на толщину одной балки, оставив снаружи 2L.
+**RU** · 1. Вставьте ось 3L в чёрный соединитель на толщину одной балки, оставив снаружи 2L.
 
 **DE** · 1. Stecke die 3L-Achse eine Balkenstärke in den schwarzen Verbinder, sodass 2L herausragen.
 
@@ -1908,13 +1908,13 @@
 
 ![H25 · 118](../../../../../studio/guides/lessons/cad-tracked/robot-arm-118.png)
 
-**EN** · 1. Fit the connector on the upper axle without pinching the pivot.<br>2. Ask an adult to prop the level lower beam as shown.<br>3. Slip the soft spacer above the stand, between holes 3 and 4 from the free end.
+**EN** · 1. Fit the black connector on the upper axle without pinching the joint.<br>2. Ask an adult to prop the lower link level as shown.<br>3. Slip the soft spacer above the stand, between holes 3 and 4 from the free end.
 
-**NB** · 1. Fest koblingen på øvre aksel uten å klemme leddet.<br>2. Be en voksen støtte den vannrette nedre bjelken som vist.<br>3. Legg mellomlegget over støtten mellom hull 3 og 4 fra den frie enden.
+**NB** · 1. Fest den svarte koblingen på den øvre akselen uten å klemme leddet.<br>2. Be en voksen støtte det nedre staget vannrett som vist.<br>3. Legg det myke mellomlegget over støtten, mellom hull 3 og 4 fra den frie enden.
 
-**RU** · 1. Надень соединитель на верхнюю ось, не зажимая шарнир.<br>2. Попроси взрослого подпереть нижнюю балку горизонтально, как на рисунке.<br>3. Вставь мягкую прокладку над опорой между отверстиями 3 и 4 от свободного конца.
+**RU** · 1. Наденьте чёрный соединитель на верхнюю ось, не зажимая шарнир.<br>2. Попросите взрослого подпереть нижнюю тягу горизонтально, как на рисунке.<br>3. Вставьте мягкую прокладку над подставкой между отверстиями 3 и 4 от свободного конца.
 
-**DE** · 1. Setze den Verbinder auf die obere Achse, ohne das Gelenk zu klemmen.<br>2. Bitte einen Erwachsenen, den unteren Balken wie gezeigt waagerecht abzustützen.<br>3. Schiebe die weiche Einlage über die Stütze zwischen Loch 3 und 4 ab dem freien Ende.
+**DE** · 1. Setze den schwarzen Verbinder auf die obere Achse, ohne das Gelenk zu klemmen.<br>2. Bitte einen Erwachsenen, den unteren Lenker wie gezeigt waagerecht abzustützen.<br>3. Schiebe die weiche Einlage über die Stütze zwischen Loch 3 und 4 ab dem freien Ende.
 
 <a id="step-119"></a>
 
@@ -1928,7 +1928,7 @@
 
 **NB** · 1. Bygg håndleddet på bordet.<br>2. Sett en 5L-aksel i flukt med utsiden av den svarte klossen.
 
-**RU** · 1. Собери запястье на столе.<br>2. Вставь ось 5L заподлицо с наружной гранью чёрного блока.
+**RU** · 1. Соберите запястье на столе.<br>2. Вставьте ось 5L заподлицо с наружной гранью чёрного блока.
 
 **DE** · 1. Baue das Handgelenk auf dem Tisch.<br>2. Setze eine 5L-Achse außen bündig in den schwarzen Block ein.
 
@@ -1944,7 +1944,7 @@
 
 **NB** · 1. Skyv på den grå koblingen med det runde hullet under akselen.
 
-**RU** · 1. Надень серый соединитель круглым отверстием под осью.
+**RU** · 1. Наденьте серый соединитель круглым отверстием под осью.
 
 **DE** · 1. Schiebe den grauen Verbinder mit dem runden Loch unter der Achse auf.
 
@@ -1960,7 +1960,7 @@
 
 **NB** · 1. Sett bjelken med 9 hull loddrett på akselen.
 
-**RU** · 1. Поставь балку на 9 отверстий вертикально на ось.
+**RU** · 1. Поставьте балку на 9 отверстий вертикально на ось.
 
 **DE** · 1. Stelle den Balken mit 9 Löchern senkrecht auf die Achse.
 
@@ -1976,7 +1976,7 @@
 
 **NB** · 1. Skyv på den grå koblingen med det runde hullet under akselen.
 
-**RU** · 1. Надень серый соединитель круглым отверстием под осью.
+**RU** · 1. Наденьте серый соединитель круглым отверстием под осью.
 
 **DE** · 1. Schiebe den grauen Verbinder mit dem runden Loch unter der Achse auf.
 
@@ -1992,7 +1992,7 @@
 
 **NB** · 1. Fest den andre svarte klossen med de øverste hullene på linje.
 
-**RU** · 1. Надень второй чёрный блок, совместив верхние отверстия.
+**RU** · 1. Наденьте второй чёрный блок, совместив верхние отверстия.
 
 **DE** · 1. Setze den zweiten schwarzen Block so auf, dass die oberen Löcher fluchten.
 
@@ -2008,7 +2008,7 @@
 
 **NB** · 1. Skyv de svarte pinnene inn i de nedre grå hullene.
 
-**RU** · 1. Вставь чёрные штифты в нижние серые отверстия.
+**RU** · 1. Вставьте чёрные штифты в нижние серые отверстия.
 
 **DE** · 1. Stecke die schwarzen Stifte in die unteren grauen Löcher.
 
@@ -2024,7 +2024,7 @@
 
 **NB** · 1. Bygg trekanten på bordet med spissen ned.<br>2. Sett begge akslene i flukt med baksiden.
 
-**RU** · 1. Собери на столе треугольник остриём вниз.<br>2. Поставь обе оси заподлицо с задней стороной.
+**RU** · 1. Соберите на столе треугольник остриём вниз.<br>2. Поставьте обе оси заподлицо с задней стороной.
 
 **DE** · 1. Baue das Dreieck auf dem Tisch mit der Spitze nach unten.<br>2. Setze beide Achsen hinten bündig ein.
 
@@ -2040,7 +2040,7 @@
 
 **NB** · 1. Skyv de gule halvbøssingene inntil trekanten.
 
-**RU** · 1. Сдвинь жёлтые полувтулки до треугольника.
+**RU** · 1. Сдвиньте жёлтые полувтулки до треугольника.
 
 **DE** · 1. Schiebe die gelben Halbbuchsen bis zum Dreieck.
 
@@ -2054,7 +2054,7 @@
 
 **NB** · 1. Trykk trekanten på begge pinnene med akslene utover.
 
-**RU** · 1. Надень треугольник на оба штифта осями наружу.
+**RU** · 1. Наденьте треугольник на оба штифта осями наружу.
 
 **DE** · 1. Drücke das Dreieck auf beide Stifte mit den Achsen nach außen.
 
@@ -2066,13 +2066,13 @@
 
 ![H25 · 128](../../../../../studio/guides/lessons/cad-tracked/robot-arm-128.png)
 
-**EN** · 1. Seat the 24-tooth wheel flush with one end of the axle.
+**EN** · 1. Seat the 24-tooth gear flush with one end of the axle.
 
-**NB** · 1. Sett hjulet med 24 tenner i flukt med den ene akselenden.
+**NB** · 1. Sett tannhjulet med 24 tenner i flukt med den ene akselenden.
 
-**RU** · 1. Надень колесо на 24 зуба заподлицо с концом оси.
+**RU** · 1. Наденьте шестерню на 24 зуба заподлицо с одним концом оси.
 
-**DE** · 1. Setze das Rad mit 24 Zähnen bündig auf ein Achsende.
+**DE** · 1. Setze das Zahnrad mit 24 Zähnen bündig auf ein Achsende.
 
 <a id="step-129"></a>
 
@@ -2080,13 +2080,13 @@
 
 ![H25 · 129](../../../../../studio/guides/lessons/cad-tracked/robot-arm-129.png)
 
-**EN** · 1. Feed the axle through the bottom hole from the side opposite the yellow bushes.<br>2. Leave room for the next wheel as shown.
+**EN** · 1. Feed the axle through the bottom hole from the side opposite the yellow half bushes.<br>2. Leave room for the next gear as shown.
 
-**NB** · 1. Før akselen gjennom nederste hull fra motsatt side av de gule bøssingene.<br>2. La det være plass til neste hjul som vist.
+**NB** · 1. Før akselen gjennom nederste hull fra motsatt side av de gule halvbøssingene.<br>2. La det være plass til neste tannhjul som vist.
 
-**RU** · 1. Продень ось в нижнее отверстие со стороны без жёлтых втулок.<br>2. Оставь место для следующей шестерни, как на рисунке.
+**RU** · 1. Проденьте ось в нижнее отверстие со стороны без жёлтых полувтулок.<br>2. Оставьте место для следующей шестерни, как на рисунке.
 
-**DE** · 1. Führe die Achse von der Seite ohne gelbe Buchsen durch das unterste Loch.<br>2. Lass wie gezeigt Platz für das nächste Zahnrad.
+**DE** · 1. Führe die Achse von der Seite ohne gelbe Halbbuchsen durch das unterste Loch.<br>2. Lass wie gezeigt Platz für das nächste Zahnrad.
 
 <a id="step-130"></a>
 
@@ -2100,7 +2100,7 @@
 
 **NB** · 1. Skyv det beige koniske tannhjulet mot trekanten med tennene ut.
 
-**RU** · 1. Надень бежевую коническую шестерню зубьями наружу до треугольника.
+**RU** · 1. Наденьте бежевую коническую шестерню зубьями наружу до треугольника.
 
 **DE** · 1. Schiebe das beige Kegelrad bis zum Dreieck, Zähne nach außen.
 
@@ -2116,7 +2116,7 @@
 
 **NB** · 1. Bygg motorfestet på bordet med det grønne midthullet åpent.
 
-**RU** · 1. Собери крепление мотора на столе, оставив среднее отверстие зелёной балки свободным.
+**RU** · 1. Соберите крепление мотора на столе, оставив среднее отверстие зелёной балки свободным.
 
 **DE** · 1. Baue die Motorhalterung auf dem Tisch und lass das grüne Mittelloch frei.
 
@@ -2132,7 +2132,7 @@
 
 **NB** · 1. Sett den mellomstore motoren til A med kabelkontakten opp.
 
-**RU** · 1. Поставь средний мотор A разъёмом вверх.
+**RU** · 1. Поставьте средний мотор A разъёмом вверх.
 
 **DE** · 1. Stelle den mittleren Motor für A mit der Kabelbuchse nach oben auf.
 
@@ -2146,7 +2146,7 @@
 
 **NB** · 1. Trykk den grønne bjelken på tvers over motorutgangen.
 
-**RU** · 1. Закрепи зелёную балку поперёк выхода мотора.
+**RU** · 1. Закрепите зелёную балку поперёк выхода мотора.
 
 **DE** · 1. Drücke den grünen Balken quer über den Motorabtrieb.
 
@@ -2162,7 +2162,7 @@
 
 **NB** · 1. Før akselen gjennom det runde hullet og inn i motoren til én bjelketykkelse står igjen.
 
-**RU** · 1. Вставь ось через круглое отверстие в мотор, оставив снаружи длину на одну балку.
+**RU** · 1. Вставьте ось через круглое отверстие в мотор, оставив снаружи толщину одной балки.
 
 **DE** · 1. Schiebe die Achse durchs runde Loch in den Motor, bis eine Balkenstärke herausragt.
 
@@ -2176,11 +2176,11 @@
 
 **EN** · 1. Fit the black 12-tooth gear and check it turns clear of the beam.
 
-**NB** · 1. Sett på det svarte hjulet med 12 tenner og sjekk at det går fritt fra bjelken.
+**NB** · 1. Sett på det svarte tannhjulet med 12 tenner og sjekk at det går fritt fra bjelken.
 
-**RU** · 1. Надень чёрную шестерню на 12 зубьев и проверь, что она не трёт балку.
+**RU** · 1. Наденьте чёрную шестерню на 12 зубьев и проверьте, что она не трётся о балку.
 
-**DE** · 1. Setze das schwarze Rad mit 12 Zähnen auf und prüfe den freien Lauf am Balken.
+**DE** · 1. Setze das schwarze Zahnrad mit 12 Zähnen auf und prüfe den freien Lauf am Balken.
 
 <a id="step-136"></a>
 
@@ -2194,7 +2194,7 @@
 
 **NB** · 1. Bygg en sidebrakett på bordet.<br>2. Sentrer de lange blå pinnene i de øvre hullene.
 
-**RU** · 1. Собери боковой кронштейн на столе.<br>2. Отцентруй длинные синие штифты в верхних отверстиях.
+**RU** · 1. Соберите боковой кронштейн на столе.<br>2. Отцентруйте длинные синие штифты в верхних отверстиях.
 
 **DE** · 1. Baue einen Seitenhalter auf dem Tisch.<br>2. Zentriere beide langen blauen Stifte in den oberen Löchern.
 
@@ -2210,7 +2210,7 @@
 
 **NB** · 1. Sett en mørkegrå kloss på hver side med krysshullene ned.
 
-**RU** · 1. Поставь с обеих сторон по тёмно-серому блоку крестовыми отверстиями вниз.
+**RU** · 1. Поставьте с обеих сторон по тёмно-серому блоку крестовыми отверстиями вниз.
 
 **DE** · 1. Stecke auf jede Seite einen dunkelgrauen Block, Kreuzlöcher nach unten.
 
@@ -2224,11 +2224,11 @@
 
 **EN** · 1. Insert the short blue pins’ cross-shaped ends, round ends towards the motor.
 
-**NB** · 1. Sett inn de korte blå akselendene med de runde endene mot motoren.
+**NB** · 1. Sett inn de kryssformede endene av de korte blå pinnene med de runde endene mot motoren.
 
-**RU** · 1. Вставь короткие синие крестообразные концы, круглые направь к мотору.
+**RU** · 1. Вставьте короткие синие крестообразные концы, круглые направьте к мотору.
 
-**DE** · 1. Stecke die kurzen blauen Achsenden ein, die runden Enden zeigen zum Motor.
+**DE** · 1. Stecke die kreuzförmigen Enden der kurzen blauen Stifte ein, die runden Enden zeigen zum Motor.
 
 <a id="step-139"></a>
 
@@ -2240,7 +2240,7 @@
 
 **NB** · 1. Trykk begge runde ender inn i motorsiden.
 
-**RU** · 1. Вставь оба круглых конца в боковую стенку мотора.
+**RU** · 1. Вставьте оба круглых конца в боковую стенку мотора.
 
 **DE** · 1. Drücke beide runden Enden seitlich in den Motor.
 
@@ -2256,7 +2256,7 @@
 
 **NB** · 1. Gjenta trinn 136 for den andre siden.
 
-**RU** · 1. Повтори шаг 136 для другой стороны.
+**RU** · 1. Повторите шаг 136 для другой стороны.
 
 **DE** · 1. Wiederhole Schritt 136 für die andere Seite.
 
@@ -2272,7 +2272,7 @@
 
 **NB** · 1. Sett en mørkegrå kloss på hver side med krysshullene ned.
 
-**RU** · 1. Поставь с обеих сторон по тёмно-серому блоку крестовыми отверстиями вниз.
+**RU** · 1. Поставьте с обеих сторон по тёмно-серому блоку крестовыми отверстиями вниз.
 
 **DE** · 1. Stecke auf jede Seite einen dunkelgrauen Block, Kreuzlöcher nach unten.
 
@@ -2286,11 +2286,11 @@
 
 **EN** · 1. Insert the short blue pins’ cross-shaped ends, round ends towards the motor.
 
-**NB** · 1. Sett inn de korte blå akselendene med de runde endene mot motoren.
+**NB** · 1. Sett inn de kryssformede endene av de korte blå pinnene med de runde endene mot motoren.
 
-**RU** · 1. Вставь короткие синие крестообразные концы, круглые направь к мотору.
+**RU** · 1. Вставьте короткие синие крестообразные концы, круглые направьте к мотору.
 
-**DE** · 1. Stecke die kurzen blauen Achsenden ein, die runden Enden zeigen zum Motor.
+**DE** · 1. Stecke die kreuzförmigen Enden der kurzen blauen Stifte ein, die runden Enden zeigen zum Motor.
 
 <a id="step-143"></a>
 
@@ -2298,13 +2298,13 @@
 
 ![H25 · 143](../../../../../studio/guides/lessons/cad-tracked/robot-arm-143.png)
 
-**EN** · 1. Fit the second bracket with both beams level.
+**EN** · 1. Fit the second side bracket with both beams level.
 
-**NB** · 1. Fest den andre braketten med begge bjelkene i samme høyde.
+**NB** · 1. Fest den andre sidebraketten med begge bjelkene i samme høyde.
 
-**RU** · 1. Установи второй кронштейн так, чтобы балки были на одной высоте.
+**RU** · 1. Установите второй боковой кронштейн так, чтобы обе балки были на одной высоте.
 
-**DE** · 1. Befestige den zweiten Halter mit beiden Balken auf gleicher Höhe.
+**DE** · 1. Befestige den zweiten Seitenhalter mit beiden Balken auf gleicher Höhe.
 
 <a id="step-144"></a>
 
@@ -2312,13 +2312,13 @@
 
 ![H25 · 144](../../../../../studio/guides/lessons/cad-tracked/robot-arm-144.png)
 
-**EN** · 1. Slide the brackets over the two top axles.<br>2. Mesh the black gear with the tan bevel gear.
+**EN** · 1. Slide the side brackets over the two top axles.<br>2. Mesh the black gear with the tan bevel gear.
 
-**NB** · 1. Skyv brakettene på de to øverste akslene.<br>2. La det svarte hjulet gripe inn i det beige koniske hjulet.
+**NB** · 1. Skyv sidebrakettene på de to øverste akslene.<br>2. La det svarte tannhjulet gripe inn i det beige koniske tannhjulet.
 
-**RU** · 1. Надень кронштейны на две верхние оси.<br>2. Введи чёрную шестерню в зацепление с бежевой конической.
+**RU** · 1. Наденьте боковые кронштейны на две верхние оси.<br>2. Введите чёрную шестерню в зацепление с бежевой конической.
 
-**DE** · 1. Schiebe die Halter über die beiden oberen Achsen.<br>2. Lass das schwarze Zahnrad ins beige Kegelrad greifen.
+**DE** · 1. Schiebe die Seitenhalter über die beiden oberen Achsen.<br>2. Lass das schwarze Zahnrad ins beige Kegelrad greifen.
 
 <a id="step-145"></a>
 
@@ -2328,13 +2328,13 @@
 
 ![H25 · 145](../../../../../studio/guides/lessons/cad-tracked/robot-arm-145.png)
 
-**EN** · 1. Pass the 5L axle through both blocks, motor tabs and the upright.<br>2. Set both ends flush.
+**EN** · 1. Pass the 5L axle through both black blocks, the motor lugs and the upright beam.<br>2. Set both ends flush.
 
-**NB** · 1. Før 5L-akselen gjennom begge klossene, motorfestene og den loddrette bjelken.<br>2. Sett begge ender i flukt.
+**NB** · 1. Før 5L-akselen gjennom begge de svarte klossene, motorfestene og den loddrette bjelken.<br>2. Sett begge ender i flukt.
 
-**RU** · 1. Продень ось 5L через оба блока, ушки мотора и стойку.<br>2. Выровняй торцы заподлицо.
+**RU** · 1. Проденьте ось 5L через оба чёрных блока, ушки мотора и вертикальную балку.<br>2. Выровняйте торцы заподлицо.
 
-**DE** · 1. Führe die 5L-Achse durch beide Blöcke, Motorlaschen und den senkrechten Balken.<br>2. Setze beide Enden bündig.
+**DE** · 1. Führe die 5L-Achse durch beide schwarzen Blöcke, die Motorlaschen und den senkrechten Balken.<br>2. Setze beide Enden bündig.
 
 <a id="step-146"></a>
 
@@ -2348,7 +2348,7 @@
 
 **NB** · 1. Skyv en gul halvbøssing mot hver sidebrakett.
 
-**RU** · 1. Прижми по жёлтой полувтулке к каждому кронштейну.
+**RU** · 1. Прижмите по жёлтой полувтулке к каждому боковому кронштейну.
 
 **DE** · 1. Schiebe je eine gelbe Halbbuchse an die Seitenhalter.
 
@@ -2364,7 +2364,7 @@
 
 **NB** · 1. Tre den ytre trekanten på alle tre akslene med spissen ned.
 
-**RU** · 1. Надень внешний треугольник на все три оси остриём вниз.
+**RU** · 1. Наденьте внешний треугольник на все три оси остриём вниз.
 
 **DE** · 1. Setze das äußere Dreieck mit der Spitze nach unten auf alle drei Achsen.
 
@@ -2380,9 +2380,9 @@
 
 **NB** · 1. Bygg to hengsler på bordet.<br>2. La én bjelketykkelse stå utenfor hver bøssing.
 
-**RU** · 1. Собери два шарнира на столе.<br>2. Выпусти ось из каждой втулки на толщину балки.
+**RU** · 1. Соберите две петли на столе.<br>2. Выпустите ось из каждой втулки на толщину балки.
 
-**DE** · 1. Baue zwei Gelenke auf dem Tisch.<br>2. Lass an jeder Buchse außen eine Balkenstärke frei.
+**DE** · 1. Baue zwei Scharniere auf dem Tisch.<br>2. Lass an jeder Buchse außen eine Balkenstärke frei.
 
 <a id="step-149"></a>
 
@@ -2394,7 +2394,7 @@
 
 **NB** · 1. Før de lengste endene gjennom de nederste hullene i sidebjelkene.
 
-**RU** · 1. Вставь длинные концы в самые нижние отверстия боковых балок.
+**RU** · 1. Вставьте длинные концы в самые нижние отверстия боковых балок.
 
 **DE** · 1. Schiebe die längeren Enden durch die untersten Löcher der Seitenbalken.
 
@@ -2410,9 +2410,9 @@
 
 **NB** · 1. Sett på bøssingene bakfra slik at begge hengslene kan dreie fritt.
 
-**RU** · 1. Надень втулки сзади, сохранив свободное вращение шарниров.
+**RU** · 1. Наденьте втулки сзади, сохранив свободное вращение петель.
 
-**DE** · 1. Schiebe die Buchsen von hinten auf und lass beide Gelenke frei beweglich.
+**DE** · 1. Schiebe die Buchsen von hinten auf und lass beide Scharniere frei beweglich.
 
 <a id="step-151"></a>
 
@@ -2422,13 +2422,13 @@
 
 ![H25 · 151](../../../../../studio/guides/lessons/cad-tracked/robot-arm-151.png)
 
-**EN** · 1. Set the outer 24-tooth wheel flush with the axle end.<br>2. Match its hole pattern to the inner wheel.
+**EN** · 1. Set the outer 24-tooth gear flush with the axle end.<br>2. Match its hole pattern to the inner gear.
 
-**NB** · 1. Sett det ytre hjulet med 24 tenner i flukt med akselenden.<br>2. Rett inn hullene etter det indre hjulet.
+**NB** · 1. Sett det ytre tannhjulet med 24 tenner i flukt med akselenden.<br>2. Rett inn hullene etter det indre tannhjulet.
 
-**RU** · 1. Надень внешнее колесо на 24 зуба заподлицо с концом оси.<br>2. Совмести отверстия с отверстиями внутреннего колеса.
+**RU** · 1. Наденьте внешнюю шестерню на 24 зуба заподлицо с концом оси.<br>2. Совместите её отверстия с отверстиями внутренней шестерни.
 
-**DE** · 1. Setze das äußere Rad mit 24 Zähnen bündig auf das Achsende.<br>2. Richte die Löcher wie beim inneren Rad aus.
+**DE** · 1. Setze das äußere Zahnrad mit 24 Zähnen bündig auf das Achsende.<br>2. Richte die Löcher wie beim inneren Zahnrad aus.
 
 <a id="step-152"></a>
 
@@ -2438,13 +2438,13 @@
 
 ![H25 · 152](../../../../../studio/guides/lessons/cad-tracked/robot-arm-152.png)
 
-**EN** · 1. Keep motor A and the wrist attached in all close-ups.<br>2. Turn the outer wheel until two opposite holes are level.<br>3. Insert the smooth grey pins in this pair.
+**EN** · 1. Keep motor A and the wrist attached in all close-ups.<br>2. Turn the outer gear until two opposite holes are level.<br>3. Insert the smooth grey pins in this pair.
 
-**NB** · 1. La motor A og håndleddet sitte på i alle nærbilder.<br>2. Drei det ytre hjulet til to motstående hull står vannrett.<br>3. Sett de glatte grå pinnene i disse to hullene.
+**NB** · 1. La motor A og håndleddet sitte på i alle nærbilder.<br>2. Drei det ytre tannhjulet til to motstående hull står i samme høyde.<br>3. Sett de glatte grå pinnene i disse to hullene.
 
-**RU** · 1. Во всех крупных планах мотор A и запястье остаются на месте.<br>2. Поверни внешнюю шестерню так, чтобы два противоположных отверстия были на одной высоте.<br>3. Вставь в них гладкие серые штифты.
+**RU** · 1. На всех крупных планах оставляйте мотор A и запястье на месте.<br>2. Поверните внешнюю шестерню так, чтобы два противоположных отверстия были на одной высоте.<br>3. Вставьте в них гладкие серые штифты.
 
-**DE** · 1. Lass Motor A und das Handgelenk bei allen Nahansichten montiert.<br>2. Drehe das äußere Rad, bis zwei gegenüberliegende Löcher auf gleicher Höhe sind.<br>3. Stecke die glatten grauen Stifte in diese beiden Löcher.
+**DE** · 1. Lass Motor A und das Handgelenk bei allen Nahansichten montiert.<br>2. Drehe das äußere Zahnrad, bis zwei gegenüberliegende Löcher auf gleicher Höhe sind.<br>3. Stecke die glatten grauen Stifte in diese beiden Löcher.
 
 <a id="step-153"></a>
 
@@ -2458,7 +2458,7 @@
 
 **NB** · 1. Fest begge fingrene med spissene ned og bøyene utover.
 
-**RU** · 1. Поставь оба пальца концами вниз, изгибами наружу.
+**RU** · 1. Наденьте оба пальца концами вниз, изгибами наружу.
 
 **DE** · 1. Stecke beide Finger mit den Spitzen nach unten und den Knicken nach außen auf.
 
@@ -2474,9 +2474,9 @@
 
 **NB** · 1. Sett en glatt grå pinne ved hvert hengsel mot bøyen.
 
-**RU** · 1. Вставь гладкий серый штифт рядом с каждым шарниром в сторону изгиба.
+**RU** · 1. Вставьте гладкий серый штифт рядом с каждой петлёй в сторону изгиба.
 
-**DE** · 1. Stecke neben jedem Gelenk einen glatten grauen Stift in Richtung Knick ein.
+**DE** · 1. Stecke neben jedem Scharnier einen glatten grauen Stift in Richtung Knick ein.
 
 <a id="step-155"></a>
 
@@ -2490,7 +2490,7 @@
 
 **NB** · 1. Forbind hvert pinnepar med et rødt stag.<br>2. La midthullene stå tomme.
 
-**RU** · 1. Соедини каждую пару штифтов красной тягой.<br>2. Оставь средние отверстия пустыми.
+**RU** · 1. Соедините каждую пару штифтов красной тягой.<br>2. Оставьте средние отверстия пустыми.
 
 **DE** · 1. Verbinde jedes Stiftpaar mit einem roten Lenker.<br>2. Lass die mittleren Löcher frei.
 
@@ -2502,13 +2502,13 @@
 
 ![H25 · 156](../../../../../studio/guides/lessons/cad-tracked/robot-arm-156.png)
 
-**EN** · 1. Turn the whole gripper around, leaving the first fingers and links on the far side.<br>2. Fit pins in the same horizontal pair of holes on the inner wheel.
+**EN** · 1. Turn the whole gripper around, leaving the first fingers and links on the far side.<br>2. Fit pins in the same horizontal pair of holes on the inner gear.
 
-**NB** · 1. Snu hele kloen med de første fingrene og leddene på baksiden.<br>2. Sett pinner i samme vannrette hullpar på det indre hjulet.
+**NB** · 1. Snu hele kloen med de første fingrene og stagene på baksiden.<br>2. Sett pinner i samme vannrette hullpar på det indre tannhjulet.
 
-**RU** · 1. Разверни весь захват, оставив первые пальцы и тяги с обратной стороны.<br>2. Вставь штифты в такую же горизонтальную пару отверстий внутреннего колеса.
+**RU** · 1. Разверните весь захват, оставив первые пальцы и тяги с обратной стороны.<br>2. Вставьте штифты в такую же горизонтальную пару отверстий внутренней шестерни.
 
-**DE** · 1. Drehe den Greifer mit montierten Fingern und Laschen auf die andere Seite.<br>2. Bestücke dasselbe waagerechte Lochpaar am inneren Rad.
+**DE** · 1. Drehe den Greifer mit montierten Fingern und Lenkern auf die andere Seite.<br>2. Stecke Stifte in dasselbe waagerechte Lochpaar am inneren Zahnrad.
 
 <a id="step-157"></a>
 
@@ -2518,11 +2518,11 @@
 
 ![H25 · 157](../../../../../studio/guides/lessons/cad-tracked/robot-arm-157.png)
 
-**EN** · 1. Align the inner fingers with the outer fingers on the same shafts.
+**EN** · 1. Align the inner fingers with the outer fingers on the same axles.
 
 **NB** · 1. Rett inn de indre fingrene etter de ytre på samme aksler.
 
-**RU** · 1. Совмести внутренние пальцы с внешними на тех же осях.
+**RU** · 1. Совместите внутренние пальцы с внешними на тех же осях.
 
 **DE** · 1. Richte die inneren Finger an den äußeren auf denselben Achsen aus.
 
@@ -2538,9 +2538,9 @@
 
 **NB** · 1. Sett en glatt grå pinne ved hvert hengsel mot bøyen.
 
-**RU** · 1. Вставь гладкий серый штифт рядом с каждым шарниром в сторону изгиба.
+**RU** · 1. Вставьте гладкий серый штифт рядом с каждой петлёй в сторону изгиба.
 
-**DE** · 1. Stecke neben jedem Gelenk einen glatten grauen Stift in Richtung Knick ein.
+**DE** · 1. Stecke neben jedem Scharnier einen glatten grauen Stift in Richtung Knick ein.
 
 <a id="step-159"></a>
 
@@ -2550,13 +2550,13 @@
 
 ![H25 · 159](../../../../../studio/guides/lessons/cad-tracked/robot-arm-159.png)
 
-**EN** · 1. Fit both red links.<br>2. Check that both crank pin pairs stay horizontal with the jaws open.
+**EN** · 1. Fit both red links.<br>2. Check that both pin pairs on the gears stay horizontal with the gripper open.
 
-**NB** · 1. Fest begge røde stag.<br>2. Sjekk at begge pinneparene på hjulene står vannrett med åpen klo.
+**NB** · 1. Fest begge røde stag.<br>2. Sjekk at begge pinneparene på tannhjulene står vannrett med åpen klo.
 
-**RU** · 1. Установи обе красные тяги.<br>2. При открытом захвате обе пары штифтов на колёсах должны быть горизонтальны.
+**RU** · 1. Установите обе красные тяги.<br>2. При открытом захвате проверьте, что обе пары штифтов на шестернях горизонтальны.
 
-**DE** · 1. Setze beide roten Lenker auf.<br>2. Prüfe bei offenem Greifer die waagerechte Lage beider Kurbelstiftpaare.
+**DE** · 1. Setze beide roten Lenker auf.<br>2. Prüfe bei offenem Greifer, ob beide Stiftpaare an den Zahnrädern waagerecht stehen.
 
 <a id="step-160"></a>
 
@@ -2564,13 +2564,13 @@
 
 ![H25 · 160](../../../../../studio/guides/lessons/cad-tracked/robot-arm-160.png)
 
-**EN** · 1. Have a helper hold motor A upright by its case through step 169.<br>2. Count holes 1 and 4 from the top of the 9-hole beam.<br>3. Slide both holes onto the tan pins together.
+**EN** · 1. Have a helper hold motor A upright by its casing through step 169.<br>2. Count holes 1 and 4 from the top of the 9-hole beam.<br>3. Slide both holes onto the tan pins together.
 
-**NB** · 1. La en hjelper holde A loddrett i motorhuset til og med trinn 169.<br>2. Finn hull 1 og 4 fra toppen av bjelken med 9 hull.<br>3. Skyv begge hullene inn på de lysebrune pinnene samtidig.
+**NB** · 1. La en hjelper holde motor A loddrett i motorhuset til og med trinn 169.<br>2. Finn hull 1 og 4 fra toppen av bjelken med 9 hull.<br>3. Skyv begge hullene inn på de beige pinnene samtidig.
 
-**RU** · 1. Пусть помощник держит A вертикально за корпус до конца шага 169.<br>2. Найди отверстия 1 и 4 сверху на балке с 9 отверстиями.<br>3. Одновременно надень оба отверстия на бежевые штифты.
+**RU** · 1. Попросите помощника держать мотор A вертикально за корпус до конца шага 169.<br>2. Найдите отверстия 1 и 4 сверху на балке на 9 отверстий.<br>3. Одновременно наденьте оба отверстия на бежевые штифты.
 
-**DE** · 1. Ein Helfer hält A bis einschließlich Schritt 169 am Gehäuse aufrecht.<br>2. Suche Loch 1 und 4 von oben am Balken mit 9 Löchern.<br>3. Schiebe beide Löcher gleichzeitig auf die beigen Stifte.
+**DE** · 1. Ein Helfer hält Motor A bis einschließlich Schritt 169 am Gehäuse aufrecht.<br>2. Suche Loch 1 und 4 von oben am Balken mit 9 Löchern.<br>3. Schiebe beide Löcher gleichzeitig auf die beigen Stifte.
 
 <a id="step-161"></a>
 
@@ -2580,13 +2580,13 @@
 
 ![H25 · 161](../../../../../studio/guides/lessons/cad-tracked/robot-arm-161.png)
 
-**EN** · 1. Connect the gripper motor to A with the 50 cm lead.<br>2. Arch the slack high outside the wrist, above the fitted leads shown in grey.<br>3. Keep the loop off links and gears.
+**EN** · 1. Connect the gripper motor to A with the 50 cm cable.<br>2. Arch the slack high outside the wrist, above the fitted cables shown in grey.<br>3. Keep the loop off links and gears.
 
-**NB** · 1. Koble klomotoren til A med 50 cm-kabelen.<br>2. Legg slakken i en høy bue utenfor håndleddet, over de tilkoblede kablene som er vist i grått.<br>3. Hold buen unna armer og tannhjul.
+**NB** · 1. Koble klomotoren til A med 50 cm-kabelen.<br>2. Legg slakken i en høy bue utenfor håndleddet, over de tilkoblede kablene som er vist i grått.<br>3. Hold buen unna stag og tannhjul.
 
-**RU** · 1. Подключи мотор захвата к A кабелем 50 см.<br>2. Уложи запас кабеля высокой дугой снаружи запястья над уже подключёнными кабелями, показанными серым.<br>3. Держи петлю вдали от тяг и шестерён.
+**RU** · 1. Подключите мотор захвата к A кабелем 50 см.<br>2. Уложите запас кабеля высокой дугой снаружи запястья над уже подключёнными кабелями, показанными серым.<br>3. Держите петлю кабеля вдали от тяг и шестерён.
 
-**DE** · 1. Verbinde den Greifermotor über das 50-cm-Kabel mit A.<br>2. Lege den freien Bogen hoch außen am Handgelenk über die schon angeschlossenen, grau gezeigten Kabel.<br>3. Halte die Schlaufe von Hebeln und Zahnrädern fern.
+**DE** · 1. Verbinde den Greifermotor über das 50-cm-Kabel mit A.<br>2. Lege den freien Bogen hoch außen am Handgelenk über die schon angeschlossenen, grau gezeigten Kabel.<br>3. Halte die Schlaufe von Lenkern und Zahnrädern fern.
 
 <a id="step-162"></a>
 
@@ -2600,7 +2600,7 @@
 
 **NB** · 1. Bygg det andre nedre staget på bordet.<br>2. Speilvend pinnemønsteret fra trinn 99.
 
-**RU** · 1. Собери вторую нижнюю тягу на столе.<br>2. Повтори зеркально расположение штифтов из шага 99.
+**RU** · 1. Соберите вторую нижнюю тягу на столе.<br>2. Повторите зеркально расположение штифтов из шага 99.
 
 **DE** · 1. Baue den gegenüberliegenden unteren Lenker auf dem Tisch.<br>2. Spiegle die Stiftanordnung aus Schritt 99.
 
@@ -2616,7 +2616,7 @@
 
 **NB** · 1. Legg bjelkene med fire hull overlapp.
 
-**RU** · 1. Соедини балки с нахлёстом в четыре отверстия.
+**RU** · 1. Соедините балки с нахлёстом в четыре отверстия.
 
 **DE** · 1. Lass die Balken um vier Löcher überlappen.
 
@@ -2626,11 +2626,11 @@
 
 ![H25 · 164](../../../../../studio/guides/lessons/cad-tracked/robot-arm-164.png)
 
-**EN** · 1. Support motor A while aligning the wrist pin and both blue brace pins.<br>2. Line up the four ends at the crank.<br>3. Press evenly along the link.
+**EN** · 1. Support motor A while aligning the link with the wrist pin and both blue pins.<br>2. Line up the four ends at the crank.<br>3. Press evenly along the link.
 
-**NB** · 1. Støtt motor A mens du retter inn håndleddspinnen og begge blå pinner i staget.<br>2. Rett inn de fire endene ved sveiven.<br>3. Trykk jevnt langs hele staget.
+**NB** · 1. Støtt motor A mens du retter inn staget etter håndleddspinnen og begge blå pinner.<br>2. Rett inn de fire endene ved sveiven.<br>3. Trykk jevnt langs hele staget.
 
-**RU** · 1. Придерживая мотор A, совмести отверстия со штифтом запястья и двумя синими штифтами распорки.<br>2. Совмести четыре конца у кривошипа с отверстиями.<br>3. Нажимай равномерно по всей тяге.
+**RU** · 1. Придерживая мотор A, совместите тягу со штифтом запястья и двумя синими штифтами.<br>2. Совместите четыре конца у кривошипа с отверстиями.<br>3. Нажимайте равномерно по всей тяге.
 
 **DE** · 1. Stütze Motor A und richte den Lenker am Handgelenkstift und beiden blauen Stiften aus.<br>2. Richte die vier Enden an der Kurbel aus.<br>3. Drücke den Lenker gleichmäßig an.
 
@@ -2642,13 +2642,13 @@
 
 ![H25 · 165](../../../../../studio/guides/lessons/cad-tracked/robot-arm-165.png)
 
-**EN** · 1. Keep holding A while the beams rest on the stand.<br>2. Build the sensor link on the table.<br>3. Insert the two black pins in adjacent end holes of the shorter beam.
+**EN** · 1. Keep holding motor A while the links rest on the stand.<br>2. Build the sensor link on the table.<br>3. Insert the two black pins in adjacent end holes of the shorter beam.
 
-**NB** · 1. Hold fortsatt A mens bjelkene hviler på støtten.<br>2. Bygg sensorstaget på bordet.<br>3. Sett de svarte pinnene i to nabohull ved enden av den korte bjelken.
+**NB** · 1. Hold fortsatt motor A mens stagene hviler på støtten.<br>2. Bygg sensorstaget på bordet.<br>3. Sett de to svarte pinnene i to nabohull ved enden av den korte bjelken.
 
-**RU** · 1. Пусть помощник держит A, пока балки лежат на опоре.<br>2. Собери тягу датчика на столе.<br>3. Вставь чёрные штифты в два соседних отверстия на конце короткой балки.
+**RU** · 1. Помощник по-прежнему держит мотор A, пока тяги лежат на подставке.<br>2. Соберите тягу датчика на столе.<br>3. Вставьте чёрные штифты в два соседних отверстия на конце короткой балки.
 
-**DE** · 1. Der Helfer hält A weiter fest, während die Balken auf der Stütze ruhen.<br>2. Baue den Sensorlenker auf dem Tisch.<br>3. Setze die schwarzen Stifte in die beiden benachbarten Endlöcher des kürzeren Balkens.
+**DE** · 1. Der Helfer hält Motor A weiter fest, während die Lenker auf der Stütze ruhen.<br>2. Baue den Sensorlenker auf dem Tisch.<br>3. Setze die beiden schwarzen Stifte in die benachbarten Endlöcher des kürzeren Balkens.
 
 <a id="step-166"></a>
 
@@ -2662,7 +2662,7 @@
 
 **NB** · 1. Bruk to hull til overlapping med den lengste bjelken ytterst.
 
-**RU** · 1. Соедини с нахлёстом в два отверстия, длинной балкой наружу.
+**RU** · 1. Соедините балки с нахлёстом в два отверстия, длинной балкой наружу.
 
 **DE** · 1. Lass zwei Löcher überlappen, der längere Balken liegt außen.
 
@@ -2678,7 +2678,7 @@
 
 **NB** · 1. Fest den grå koblingen på innsiden av den lange bjelken med de frie tappene innover.
 
-**RU** · 1. Закрепи серый соединитель на внутренней стороне длинной балки свободными штифтами внутрь.
+**RU** · 1. Закрепите серый соединитель на внутренней стороне длинной балки свободными штифтами внутрь.
 
 **DE** · 1. Setze den grauen Verbinder innen an den längeren Balken mit den freien Zapfen nach innen.
 
@@ -2694,9 +2694,9 @@
 
 **NB** · 1. Sett på fargesensoren med linsene mot håndleddet og kontakten mot tannhjulene.
 
-**RU** · 1. Установи датчик цвета линзами к запястью и разъёмом к шестерням.
+**RU** · 1. Установите датчик цвета линзами к запястью и разъёмом к шестерням.
 
-**DE** · 1. Setze den Farbsensor mit den Linsen zum Handgelenk und der Buchse zum Getriebe ein.
+**DE** · 1. Setze den Farbsensor mit den Linsen zum Handgelenk und der Buchse zu den Zahnrädern ein.
 
 <a id="step-169"></a>
 
@@ -2704,13 +2704,13 @@
 
 ![H25 · 169](../../../../../studio/guides/lessons/cad-tracked/robot-arm-169.png)
 
-**EN** · 1. Fit the upper link over both pivots and the black block’s pins.<br>2. The lenses face just above the white tip from step 103.<br>3. Let go of A only if the wrist stays upright on the supported links.
+**EN** · 1. Fit the sensor link over both joints and the black 2-hole beam’s axle and blue pin.<br>2. The lenses face just above the white tip from step 103.<br>3. Let go of motor A only if the wrist stays upright on the supported links.
 
-**NB** · 1. Fest det øvre staget på begge leddene og pinnene i den svarte klossen.<br>2. Linsene peker rett over den hvite spissen fra trinn 103.<br>3. Slipp A bare hvis håndleddet står loddrett med bjelkene på støtten.
+**NB** · 1. Fest sensorstaget på begge leddene og på akselen og den blå pinnen i den svarte bjelken med 2 hull.<br>2. Linsene peker rett over den hvite spissen fra trinn 103.<br>3. Slipp motor A bare hvis håndleddet står loddrett med stagene på støtten.
 
-**RU** · 1. Надень верхнюю тягу на оба шарнира и выступы чёрного блока.<br>2. Линзы смотрят чуть выше белого кончика из шага 103.<br>3. Отпускай A, только если запястье остаётся вертикальным при опоре под балками.
+**RU** · 1. Наденьте тягу датчика на оба шарнира, серую ось и синий штифт чёрной балки на 2 отверстия.<br>2. Направьте линзы чуть выше белого кончика из шага 103.<br>3. Отпускайте мотор A, только если запястье остаётся вертикальным, когда тяги лежат на подставке.
 
-**DE** · 1. Setze den oberen Lenker auf beide Gelenke und die Stifte des schwarzen Blocks.<br>2. Die Linsen zeigen knapp über die weiße Spitze aus Schritt 103.<br>3. Lass A nur los, wenn das Handgelenk bei abgestützten Balken aufrecht bleibt.
+**DE** · 1. Setze den Sensorlenker auf beide Gelenke sowie Achse und blauen Stift des schwarzen Balkens mit 2 Löchern.<br>2. Die Linsen zeigen knapp über die weiße Spitze aus Schritt 103.<br>3. Lass Motor A nur los, wenn das Handgelenk bei abgestützten Lenkern aufrecht bleibt.
 
 <a id="step-170"></a>
 
@@ -2720,13 +2720,13 @@
 
 ![H25 · 170](../../../../../studio/guides/lessons/cad-tracked/robot-arm-170.png)
 
-**EN** · 1. Build the other side support on the table.<br>2. Mirror the pin positions, blue pin’s cross-shaped end in the lowest cross.
+**EN** · 1. Build the other side support on the table.<br>2. Mirror the pin positions, blue pin’s cross-shaped end in the lowest cross hole.
 
-**NB** · 1. Bygg den andre sidestøtten på bordet.<br>2. Speilvend pinnene med den blå akselenden i nederste kryss.
+**NB** · 1. Bygg den andre sidestøtten på bordet.<br>2. Speilvend pinnene med den kryssformede blå enden i nederste krysshull.
 
-**RU** · 1. Собери вторую боковую опору на столе.<br>2. Размести штифты зеркально, синий крестообразный конец вставь в нижнее гнездо.
+**RU** · 1. Соберите вторую боковую опору на столе.<br>2. Вставьте штифты зеркально, синий крестообразный конец в нижнее крестовое отверстие.
 
-**DE** · 1. Baue die andere Seitenstütze auf dem Tisch.<br>2. Spiegle die Stifte mit dem blauen Achsende im untersten Kreuzloch.
+**DE** · 1. Baue die andere Seitenstütze auf dem Tisch.<br>2. Spiegle die Stifte mit dem kreuzförmigen blauen Ende im untersten Kreuzloch.
 
 <a id="step-171"></a>
 
@@ -2736,13 +2736,13 @@
 
 ![H25 · 171](../../../../../studio/guides/lessons/cad-tracked/robot-arm-171.png)
 
-**EN** · 1. Fit the red elbow onto the upper pair with its long arm extending back.
+**EN** · 1. Fit the red L-beam onto the upper pair of pins with its long arm extending back.
 
-**NB** · 1. Fest den røde vinkelen på det øvre paret med den lange armen bakover.
+**NB** · 1. Fest den røde L-bjelken på det øvre pinneparet med den lange armen bakover.
 
-**RU** · 1. Надень красный уголок на верхнюю пару длинным плечом назад.
+**RU** · 1. Наденьте красную Г-образную балку на верхнюю пару штифтов длинным плечом назад.
 
-**DE** · 1. Setze den roten Winkel auf das obere Paar, langer Schenkel nach hinten.
+**DE** · 1. Setze den roten L-Balken auf das obere Stiftpaar, langer Schenkel nach hinten.
 
 <a id="step-172"></a>
 
@@ -2750,13 +2750,13 @@
 
 ![H25 · 172](../../../../../studio/guides/lessons/cad-tracked/robot-arm-172.png)
 
-**EN** · 1. Slide the support onto all three shafts.<br>2. Seat the red elbow on the rear bridge and the lower pins in the brace.
+**EN** · 1. Slide the side support onto all three axles.<br>2. Seat the red L-beam on the rear bridge and the lower pins in the brace.
 
-**NB** · 1. Skyv støtten på alle tre akslene.<br>2. Fest den røde vinkelen på den bakre broen og de nedre pinnene i staget.
+**NB** · 1. Skyv sidestøtten på alle tre akslene.<br>2. Fest den røde L-bjelken på den bakre broen og de nedre pinnene i skråstaget.
 
-**RU** · 1. Надень опору на все три оси.<br>2. Соедини красный уголок с задней перемычкой и вставь нижние штифты в подкос.
+**RU** · 1. Наденьте боковую опору на все три оси.<br>2. Соедините красную Г-образную балку с задней перемычкой, а нижние штифты с подкосом.
 
-**DE** · 1. Schiebe die Stütze auf alle drei Achsen.<br>2. Verbinde den roten Winkel mit der hinteren Brücke und die unteren Stifte mit der Strebe.
+**DE** · 1. Schiebe die Seitenstütze auf alle drei Achsen.<br>2. Verbinde den roten L-Balken mit der hinteren Brücke und die unteren Stifte mit der Strebe.
 
 <a id="step-173"></a>
 
@@ -2766,13 +2766,13 @@
 
 ![H25 · 173](../../../../../studio/guides/lessons/cad-tracked/robot-arm-173.png)
 
-**EN** · 1. Fit the remaining 8-tooth gear on the motor shaft.
+**EN** · 1. Fit the remaining 8-tooth gear on the motor axle.
 
-**NB** · 1. Sett det siste hjulet med 8 tenner på motorakselen.
+**NB** · 1. Sett det siste tannhjulet med 8 tenner på motorakselen.
 
-**RU** · 1. Надень оставшуюся шестерню на 8 зубьев на ось мотора.
+**RU** · 1. Наденьте вторую шестерню на 8 зубьев на ось мотора.
 
-**DE** · 1. Setze das zweite Rad mit 8 Zähnen auf die Motorachse.
+**DE** · 1. Setze das zweite Zahnrad mit 8 Zähnen auf die Motorachse.
 
 <a id="step-174"></a>
 
@@ -2782,13 +2782,13 @@
 
 ![H25 · 174](../../../../../studio/guides/lessons/cad-tracked/robot-arm-174.png)
 
-**EN** · 1. Fit the 40-tooth wheel to match the opposite side.<br>2. Check both meshes without forcing the arm.
+**EN** · 1. Fit the 40-tooth gear to match the opposite side.<br>2. Check both gear pairs without forcing the arm.
 
-**NB** · 1. Sett på hjulet med 40 tenner som på motsatt side.<br>2. Sjekk begge tannhjulspar uten å tvinge armen.
+**NB** · 1. Sett på tannhjulet med 40 tenner som på motsatt side.<br>2. Sjekk begge tannhjulsparene uten å tvinge armen.
 
-**RU** · 1. Поставь колесо на 40 зубьев, как с другой стороны.<br>2. Без усилия проверь зацепление обеих пар.
+**RU** · 1. Поставьте шестерню на 40 зубьев, как с другой стороны.<br>2. Без усилия проверьте зацепление обеих пар.
 
-**DE** · 1. Setze das Rad mit 40 Zähnen wie auf der Gegenseite auf.<br>2. Prüfe beide Zahnradpaare ohne Gewalt.
+**DE** · 1. Setze das Zahnrad mit 40 Zähnen wie auf der Gegenseite auf.<br>2. Prüfe beide Zahnradpaare, ohne den Arm zu zwingen.
 
 <a id="step-175"></a>
 
@@ -2798,11 +2798,11 @@
 
 ![H25 · 175](../../../../../studio/guides/lessons/cad-tracked/robot-arm-175.png)
 
-**EN** · 1. Connect the lift motor to B with a 35 cm lead.<br>2. Loop B out under the arm, above C and below A.<br>3. Leave the turntable and gears clear.
+**EN** · 1. Connect the lift motor to B with a 35 cm cable.<br>2. Loop B out under the arm, above C and below A.<br>3. Leave the turntable and gears clear.
 
 **NB** · 1. Koble løftemotoren til B med en 35 cm-kabel.<br>2. Legg B i en bue ut under armen, over C og under A.<br>3. Hold dreieskiven og tannhjulene fri.
 
-**RU** · 1. Подключи мотор подъёма к B кабелем 35 см.<br>2. Выведи петлю B из-под стрелы наружу, выше C и ниже A.<br>3. Оставь зазор до поворотного круга и шестерён.
+**RU** · 1. Подключите мотор подъёма к B кабелем 35 см.<br>2. Выведите петлю кабеля B из-под стрелы наружу, выше C и ниже A.<br>3. Оставьте зазор до поворотного круга и шестерён.
 
 **DE** · 1. Verbinde den Hubmotor über ein 35-cm-Kabel mit B.<br>2. Führe B unter dem Arm nach außen, im Bogen über C und unter A.<br>3. Halte Drehteller und Zahnräder frei.
 
@@ -2818,7 +2818,7 @@
 
 **NB** · 1. Legg panelene nr. 17 og 18 ved siden av hverandre.<br>2. Bruk de to hullene nærmest den brede enden med pinnene innover.
 
-**RU** · 1. Положи панели № 17 и № 18 рядом.<br>2. Вставь штифты в два отверстия ближе к широкому краю каждой панели, направив их внутрь.
+**RU** · 1. Положите панели № 17 и № 18 рядом.<br>2. Вставьте штифты в два отверстия у широкого края каждой панели, направив их внутрь.
 
 **DE** · 1. Lege die Verkleidungen Nr. 17 und 18 nebeneinander.<br>2. Nutze die beiden Löcher am breiten Ende, Stifte nach innen.
 
@@ -2828,13 +2828,13 @@
 
 ![H25 · 177](../../../../../studio/guides/lessons/cad-tracked/robot-arm-177.png)
 
-**EN** · 1. Fit the panels to the dark grey connectors, tapered ends towards the gears.<br>2. Keep cables clear of the panels.
+**EN** · 1. Fit the panels to the dark grey blocks, tapered ends towards the gears.<br>2. Keep cables clear of the panels.
 
-**NB** · 1. Fest panelene på de mørkegrå koblingene med spissene mot tannhjulene.<br>2. Hold kablene unna panelene.
+**NB** · 1. Fest panelene på de mørkegrå klossene med spissene mot tannhjulene.<br>2. Hold kablene unna panelene.
 
-**RU** · 1. Установи панели на тёмно-серые соединители узкими концами к шестерням.<br>2. Отведи провода от панелей.
+**RU** · 1. Наденьте панели на тёмно-серые блоки узкими концами к шестерням.<br>2. Отведите кабели от панелей.
 
-**DE** · 1. Stecke die Verkleidungen auf die dunkelgrauen Verbinder, Spitzen zum Getriebe.<br>2. Halte die Kabel von den Verkleidungen fern.
+**DE** · 1. Stecke die Verkleidungen auf die dunkelgrauen Blöcke, Spitzen zu den Zahnrädern.<br>2. Halte die Kabel von den Verkleidungen fern.
 
 <a id="step-178"></a>
 
@@ -2844,11 +2844,11 @@
 
 ![H25 · 178](../../../../../studio/guides/lessons/cad-tracked/robot-arm-178.png)
 
-**EN** · 1. Connect the colour sensor to 3 with the other 35 cm lead.<br>2. Loop the slack out over lead 1, clear of the joints.<br>3. Stop if any cable pulls, rubs or rests on a gear.
+**EN** · 1. Connect the colour sensor to 3 with the other 35 cm cable.<br>2. Loop the slack out over cable 1, clear of the joints.<br>3. Stop if any cable pulls, rubs or rests on a gear.
 
 **NB** · 1. Koble fargesensoren til 3 med den andre 35 cm-kabelen.<br>2. Legg kabelen i en løs bue over kabel 1, unna leddene.<br>3. Stopp hvis en kabel strammer, subber eller ligger på et tannhjul.
 
-**RU** · 1. Подключи датчик цвета к 3 вторым кабелем 35 см.<br>2. Выведи петлю наружу над кабелем 1, вдали от шарниров.<br>3. Остановись, если провод натянут, трётся или лежит на шестерне.
+**RU** · 1. Подключите датчик цвета к 3 вторым кабелем 35 см.<br>2. Выведите петлю кабеля наружу над кабелем 1, вдали от шарниров.<br>3. Остановитесь, если кабель натянут, трётся или лежит на шестерне.
 
 **DE** · 1. Verbinde den Farbsensor über das zweite 35-cm-Kabel mit 3.<br>2. Führe den Bogen außen über Kabel 1, weg von den Gelenken.<br>3. Stopp, wenn ein Kabel spannt, reibt oder auf einem Zahnrad liegt.
 
@@ -2868,13 +2868,13 @@
 
 ![H25 · 179](../../../../../studio/guides/lessons/cad-tracked/robot-arm-179.png)
 
-**EN** · 1. Make a raised light target on the table, cross hole down.<br>2. Fit both 3L axles flush on the far side.<br>3. Hold the upper axle in its round hole.
+**EN** · 1. Build the reflector on the table, cross hole down.<br>2. Fit both 3L axles flush on the far side.<br>3. Hold the upper axle in its round hole.
 
-**NB** · 1. Lag et forhøyet lysmål på bordet med krysshullet nederst.<br>2. Sett begge 3L-akslene i flukt med baksiden.<br>3. Hold den øvre akselen i det runde hullet.
+**NB** · 1. Bygg reflektoren på bordet med krysshullet nederst.<br>2. Sett begge 3L-akslene i flukt med baksiden.<br>3. Hold den øvre akselen i det runde hullet.
 
-**RU** · 1. Собери на столе высокую мишень для датчика, крестовое отверстие внизу.<br>2. Вставь обе оси 3L заподлицо с обратной стороны.<br>3. Придерживай верхнюю ось в круглом отверстии.
+**RU** · 1. Соберите отражатель на столе, крестовым отверстием вниз.<br>2. Вставьте обе оси 3L заподлицо с обратной стороны.<br>3. Придерживайте верхнюю ось в круглом отверстии.
 
-**DE** · 1. Baue auf dem Tisch ein erhöhtes Ziel für den Sensor, Kreuzloch unten.<br>2. Stecke beide 3L-Achsen hinten bündig ein.<br>3. Halte die obere Achse im runden Loch fest.
+**DE** · 1. Baue den Reflektor auf dem Tisch, Kreuzloch unten.<br>2. Stecke beide 3L-Achsen hinten bündig ein.<br>3. Halte die obere Achse im runden Loch fest.
 
 <a id="step-180"></a>
 
@@ -2888,7 +2888,7 @@
 
 **NB** · 1. Skyv begge gule halvbøssingene inn på den øverste akselen mot den svarte bjelken.<br>2. La én bjelketykkelse være fri ytterst.
 
-**RU** · 1. Надень обе жёлтые полувтулки на верхнюю ось до чёрной балки.<br>2. Оставь конец свободным на толщину одной балки.
+**RU** · 1. Наденьте обе жёлтые полувтулки на верхнюю ось до чёрной балки.<br>2. Оставьте конец оси свободным на толщину одной балки.
 
 **DE** · 1. Schiebe beide gelben Halbbuchsen auf der oberen Achse bis an den schwarzen Balken.<br>2. Lass am Ende eine Balkenstärke frei.
 
@@ -2898,13 +2898,13 @@
 
 ![H25 · 181](../../../../../studio/guides/lessons/cad-tracked/robot-arm-181.png)
 
-**EN** · 1. Slide the bare axle through the cross at the white tip from step 103.<br>2. Keep the yellow rings above the tip, opposite the lenses.
+**EN** · 1. Slide the bare axle through the cross hole at the white tip from step 103.<br>2. Keep the yellow half bushes above the tip, opposite the lenses.
 
-**NB** · 1. Skyv den bare akselen gjennom krysset i den hvite spissen fra trinn 103.<br>2. Hold de gule ringene over spissen, rett foran linsene.
+**NB** · 1. Skyv den bare akselen gjennom krysshullet i den hvite spissen fra trinn 103.<br>2. Hold de gule halvbøssingene over spissen, rett foran linsene.
 
-**RU** · 1. Продень свободную ось в крест на белом кончике из шага 103.<br>2. Жёлтые кольца должны быть над кончиком, напротив линз.
+**RU** · 1. Проденьте свободную ось в крестовое отверстие белого кончика из шага 103.<br>2. Расположите жёлтые полувтулки над кончиком, напротив линз.
 
-**DE** · 1. Schiebe die freie Achse durch das Kreuz der weißen Spitze aus Schritt 103.<br>2. Die gelben Ringe sitzen über der Spitze vor den Linsen.
+**DE** · 1. Schiebe die freie Achse durch das Kreuzloch der weißen Spitze aus Schritt 103.<br>2. Die gelben Halbbuchsen sitzen über der Spitze vor den Linsen.
 
 <a id="step-182"></a>
 
@@ -2914,13 +2914,13 @@
 
 ![H25 · 182](../../../../../studio/guides/lessons/cad-tracked/robot-arm-182.png)
 
-**EN** · 1. Fit the second black beam from the other side, cross hole down.<br>2. Set both axle ends flush to trap the yellow rings in the middle.
+**EN** · 1. Fit the second black beam from the other side, cross hole down.<br>2. Set both axle ends flush to trap the yellow half bushes in the middle.
 
-**NB** · 1. Sett på den andre svarte bjelken fra motsatt side med krysshullet ned.<br>2. Sett begge akselendene i flukt slik at de gule ringene holdes i midten.
+**NB** · 1. Sett på den andre svarte bjelken fra motsatt side med krysshullet ned.<br>2. Sett begge akselendene i flukt slik at de gule halvbøssingene holdes i midten.
 
-**RU** · 1. С другой стороны установи вторую чёрную балку крестовым отверстием вниз.<br>2. Выровняй торцы осей заподлицо, чтобы жёлтые кольца остались посередине.
+**RU** · 1. С другой стороны установите вторую чёрную балку крестовым отверстием вниз.<br>2. Выровняйте торцы осей заподлицо, чтобы жёлтые полувтулки остались посередине.
 
-**DE** · 1. Stecke den zweiten schwarzen Balken von der Gegenseite auf, Kreuzloch unten.<br>2. Richte beide Achsenden bündig aus, damit die gelben Ringe in der Mitte bleiben.
+**DE** · 1. Stecke den zweiten schwarzen Balken von der Gegenseite auf, Kreuzloch unten.<br>2. Richte beide Achsenden bündig aus, damit die gelben Halbbuchsen in der Mitte bleiben.
 
 <a id="step-183"></a>
 
@@ -2928,23 +2928,23 @@
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
-**EN** · Trace every lead before power. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
+**EN** · Trace every cable before switching on. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
 
 **NB** · Følg kablene før du slår på. Mellomstor A griper, stor B løfter, stor C svinger. En skanning skiller ikke B fra C. La D stå tom.
 
-**RU** · До включения проследи кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставь D свободным.
+**RU** · До включения проследите кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставьте D свободным.
 
 **DE** · Verfolge vor dem Einschalten die Kabel. Mittel A greift, groß B hebt, groß C schwenkt. Der Scan unterscheidet B und C nicht. Lass D frei.
 
 ![H25 · 183](../../../../../studio/guides/lessons/cad-tracked/robot-arm-183.png)
 
-**EN** · 1. With power off and no load, an adult supports motor A by its casing.<br>2. A helper slides the soft spacer away from the EV3 brick.<br>3. The helper slides the stand out the same way, towards the link from step 164.
+**EN** · 1. With power off and the gripper empty, an adult supports motor A by its casing.<br>2. A helper slides the soft spacer away from the EV3.<br>3. The helper slides the stand out the same way, towards the link from step 164.
 
-**NB** · 1. Med strømmen av og kloa tom støtter en voksen motor A ved å holde i motorhuset.<br>2. En hjelper skyver det myke mellomlegget vekk fra EV3-klossen.<br>3. Hjelperen skyver støtten ut samme vei, mot staget fra trinn 164.
+**NB** · 1. Med strømmen av og kloen tom støtter en voksen motor A ved å holde i motorhuset.<br>2. En hjelper skyver det myke mellomlegget vekk fra EV3.<br>3. Hjelperen skyver støtten ut samme vei, mot staget fra trinn 164.
 
-**RU** · 1. При выключенном питании и пустом захвате взрослый поддерживает мотор A за корпус.<br>2. Помощник выдвигает мягкую прокладку в сторону от блока EV3.<br>3. Затем помощник выдвигает опору в ту же сторону, к тяге из шага 164.
+**RU** · 1. При выключенном питании и пустом захвате взрослый поддерживает мотор A за корпус.<br>2. Помощник выдвигает мягкую прокладку в сторону от EV3.<br>3. Затем помощник выдвигает подставку в ту же сторону, к тяге из шага 164.
 
-**DE** · 1. Ohne Strom und Last stützt ein Erwachsener Motor A am Gehäuse.<br>2. Ein Helfer schiebt die weiche Einlage vom EV3-Stein weg.<br>3. Dann schiebt er die Stütze in dieselbe Richtung heraus, zum Balken aus Schritt 164.
+**DE** · 1. Ohne Strom und mit leerem Greifer stützt ein Erwachsener Motor A am Gehäuse.<br>2. Ein Helfer schiebt die weiche Einlage vom EV3 weg.<br>3. Dann schiebt er die Stütze in dieselbe Richtung heraus, zum Lenker aus Schritt 164.
 
 <a id="step-184"></a>
 
@@ -2952,23 +2952,23 @@
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
-**EN** · Trace every lead before power. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
+**EN** · Trace every cable before switching on. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
 
 **NB** · Følg kablene før du slår på. Mellomstor A griper, stor B løfter, stor C svinger. En skanning skiller ikke B fra C. La D stå tom.
 
-**RU** · До включения проследи кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставь D свободным.
+**RU** · До включения проследите кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставьте D свободным.
 
 **DE** · Verfolge vor dem Einschalten die Kabel. Mittel A greift, groß B hebt, groß C schwenkt. Der Scan unterscheidet B und C nicht. Lass D frei.
 
 ![H25 · 184](../../../../../studio/guides/lessons/cad-tracked/robot-arm-184.png)
 
-**EN** · 1. With power off, hold the links level.<br>2. Match both horizontal pin pairs with the jaws open.<br>3. Turn the base gently until the pointer just presses the switch.
+**EN** · 1. With power off, hold the links level.<br>2. Set both pin pairs on the gears horizontal with the gripper open.<br>3. Turn the arm gently until the white pointer just presses the touch sensor button.
 
-**NB** · 1. Hold bjelkene vannrette med strømmen av.<br>2. Still begge tappeparene vannrett med åpen klo.<br>3. Vri sokkelen forsiktig til viseren så vidt trykker inn bryteren.
+**NB** · 1. Hold stagene vannrette med strømmen av.<br>2. Still begge pinneparene på tannhjulene vannrett med åpen klo.<br>3. Vri armen forsiktig til den hvite viseren så vidt trykker inn knappen på trykksensoren.
 
-**RU** · 1. При выключенном питании держите рычаги горизонтально.<br>2. Установите обе пары штифтов горизонтально при открытом захвате.<br>3. Плавно поверните основание до лёгкого нажатия стрелки на кнопку.
+**RU** · 1. При выключенном питании держите тяги горизонтально.<br>2. При открытом захвате поставьте обе пары штифтов на шестернях горизонтально.<br>3. Плавно поворачивайте стрелу, пока белый указатель слегка не нажмёт кнопку датчика касания.
 
-**DE** · 1. Halte die Balken ohne Strom waagerecht.<br>2. Richte beide Stiftpaare bei offenem Greifer waagerecht aus.<br>3. Drehe den Sockel sanft, bis der Zeiger den Taster gerade eindrückt.
+**DE** · 1. Halte die Lenker ohne Strom waagerecht.<br>2. Richte beide Stiftpaare an den Zahnrädern bei offenem Greifer waagerecht aus.<br>3. Drehe den Arm sanft, bis der weiße Zeiger den Knopf des Berührungssensors gerade eindrückt.
 
 <a id="step-185"></a>
 
@@ -2976,23 +2976,23 @@
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
-**EN** · Trace every lead before power. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
+**EN** · Trace every cable before switching on. Medium A grips, large B lifts, large C swivels. A scan cannot tell B from C. Leave D empty.
 
 **NB** · Følg kablene før du slår på. Mellomstor A griper, stor B løfter, stor C svinger. En skanning skiller ikke B fra C. La D stå tom.
 
-**RU** · До включения проследи кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставь D свободным.
+**RU** · До включения проследите кабели. Средний A управляет захватом, большой B поднимает, большой C поворачивает. Проверка не различает B и C. Оставьте D свободным.
 
 **DE** · Verfolge vor dem Einschalten die Kabel. Mittel A greift, groß B hebt, groß C schwenkt. Der Scan unterscheidet B und C nicht. Lass D frei.
 
 ![H25 · 185](../../../../../studio/guides/lessons/cad-tracked/robot-arm-185.png)
 
-**EN** · 1. With the EV3 off, an adult clears the space below the arm.<br>2. The adult eases their hand away from A to the side.<br>3. If the arm shifts, put the stand and spacer back with the EV3 still off.
+**EN** · 1. With the EV3 off, an adult clears the space below the arm.<br>2. The adult eases their hand away from motor A to the side.<br>3. If the arm shifts, put the stand and spacer back with the EV3 still off.
 
-**NB** · 1. En voksen rydder plassen under armen mens EV3 er av.<br>2. Den voksne trekker hånden rolig til siden fra A.<br>3. Hvis armen beveger seg, sett tilbake støtten og mellomlegget mens EV3 fortsatt er av.
+**NB** · 1. En voksen rydder plassen under armen mens EV3 er av.<br>2. Den voksne trekker hånden rolig til siden fra motor A.<br>3. Hvis armen beveger seg, sett tilbake støtten og mellomlegget mens EV3 fortsatt er av.
 
-**RU** · 1. Взрослый освобождает место под стрелой при выключенном EV3.<br>2. Взрослый медленно убирает руку с A в сторону.<br>3. Если стрела сместилась, верните опору и прокладку, не включая EV3.
+**RU** · 1. Взрослый освобождает место под стрелой при выключенном EV3.<br>2. Взрослый медленно убирает руку от мотора A в сторону.<br>3. Если стрела сместилась, верните подставку и прокладку, не включая EV3.
 
-**DE** · 1. Ein Erwachsener räumt bei ausgeschaltetem EV3 den Platz unter dem Arm frei.<br>2. Der Erwachsene zieht die Hand langsam seitlich von A weg.<br>3. Bewegt sich der Arm, setze Stütze und Einlage bei ausgeschaltetem EV3 wieder ein.
+**DE** · 1. Ein Erwachsener räumt bei ausgeschaltetem EV3 den Platz unter dem Arm frei.<br>2. Der Erwachsene zieht die Hand langsam seitlich von Motor A weg.<br>3. Bewegt sich der Arm, setze Stütze und Einlage bei ausgeschaltetem EV3 wieder ein.
 
 <a id="step-186"></a>
 
@@ -3004,19 +3004,19 @@
 
 **NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
 
-**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+**RU** · Штатный EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
 
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
 ![H25 · 186](../../../../../studio/guides/lessons/cad-tracked/robot-arm-186.png)
 
-**EN** · 1. Only if level unaided, switch on and open Brick Apps → Port View.<br>2. Check that touch 1 is pressed and reflected light on 3 is at least 32%.<br>3. If either fails, switch off without lifting the arm.
+**EN** · 1. Only if the arm stays level unaided, switch on and open Brick Apps → Port View.<br>2. Check that touch sensor 1 is pressed and reflected light on 3 is at least 32%.<br>3. If either fails, switch off without lifting the arm.
 
-**NB** · 1. Slå på og åpne Brick Apps → Port View bare hvis armen holder seg vannrett selv.<br>2. Sjekk at bryter 1 er inne og 3 viser minst 32 % reflektert lys.<br>3. Ved avvik, slå av uten å løfte armen.
+**NB** · 1. Slå på og åpne Brick Apps → Port View bare hvis armen holder seg vannrett selv.<br>2. Sjekk at trykksensor 1 er trykket inn og 3 viser minst 32 % reflektert lys.<br>3. Ved avvik, slå av uten å løfte armen.
 
-**RU** · 1. Только если стрела держится горизонтально без опоры, включите EV3 и откройте Brick Apps → Port View.<br>2. Проверьте нажатие на 1 и отражённый свет на 3 не ниже 32 %.<br>3. При отклонении выключите EV3, не поднимая стрелу.
+**RU** · 1. Только если стрела держится горизонтально без поддержки, включите EV3 и откройте Brick Apps → Port View.<br>2. Проверьте, что датчик касания 1 нажат, а отражённый свет на 3 не ниже 32 %.<br>3. При отклонении выключите EV3, не поднимая стрелу.
 
-**DE** · 1. Nur wenn der Arm selbst waagerecht bleibt, einschalten und Brick Apps → Port View öffnen.<br>2. Taster 1 muss gedrückt sein und 3 mindestens 32 % Reflexion zeigen.<br>3. Bei Abweichung ausschalten, ohne den Arm anzuheben.
+**DE** · 1. Nur wenn der Arm selbst waagerecht bleibt, einschalten und Brick Apps → Port View öffnen.<br>2. Berührungssensor 1 muss gedrückt sein und 3 mindestens 32 % Reflexion zeigen.<br>3. Bei Abweichung ausschalten, ohne den Arm anzuheben.
 
 <a id="step-187"></a>
 
@@ -3028,7 +3028,7 @@
 
 **NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
 
-**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+**RU** · Штатный EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
 
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
@@ -3052,19 +3052,19 @@
 
 **NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
 
-**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+**RU** · Штатный EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
 
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
 ![H25 · 188](../../../../../studio/guides/lessons/cad-tracked/robot-arm-188.png)
 
-**EN** · 1. When the test runs, C first swings the arm 10° away from the EV3.<br>2. C then swings it back to the switch.<br>3. Remember these moves, but do not start yet.
+**EN** · 1. When the test runs, C first swings the arm 10° away from the EV3.<br>2. C then swings it back to the touch sensor.<br>3. Remember these moves, but do not start yet.
 
-**NB** · 1. Når testen går, svinger C først armen 10° bort fra EV3-klossen.<br>2. Deretter svinger C den tilbake til bryteren.<br>3. Husk disse bevegelsene, men ikke start ennå.
+**NB** · 1. Når testen går, svinger C først armen 10° bort fra EV3.<br>2. Deretter svinger C den tilbake til trykksensoren.<br>3. Husk disse bevegelsene, men ikke start ennå.
 
-**RU** · 1. Во время проверки C сначала поворачивает стрелу на 10° от блока EV3.<br>2. Затем C возвращает её к кнопке.<br>3. Запомните эти движения, но пока не запускайте программу.
+**RU** · 1. Во время проверки C сначала поворачивает стрелу на 10° от EV3.<br>2. Затем C возвращает её к датчику касания.<br>3. Запомните эти движения, но пока не запускайте программу.
 
-**DE** · 1. Im Test schwenkt C den Arm zuerst 10° vom EV3 weg.<br>2. Danach schwenkt C ihn zurück zum Taster.<br>3. Merke dir diese Bewegungen, aber starte noch nicht.
+**DE** · 1. Im Test schwenkt C den Arm zuerst 10° vom EV3 weg.<br>2. Danach schwenkt C ihn zurück zum Berührungssensor.<br>3. Merke dir diese Bewegungen, aber starte noch nicht.
 
 <a id="step-189"></a>
 
@@ -3076,13 +3076,13 @@
 
 **NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
 
-**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+**RU** · Штатный EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
 
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
 ![H25 · 189](../../../../../studio/guides/lessons/cad-tracked/robot-arm-189.png)
 
-**EN** · 1. Next, B lowers the arm by 6°.<br>2. A closes the empty jaws, then opens them again.<br>3. B lifts the arm back to level.
+**EN** · 1. Next, B lowers the arm by 6°.<br>2. A closes the empty gripper, then opens it again.<br>3. B lifts the arm back to level.
 
 **NB** · 1. Så senker B armen 6°.<br>2. A lukker den tomme kloen og åpner den igjen.<br>3. B løfter armen tilbake til vannrett.
 
@@ -3100,17 +3100,17 @@
 
 **NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
 
-**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+**RU** · Штатный EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
 
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
 ![H25 · 190](../../../../../studio/guides/lessons/cad-tracked/robot-arm-190.png)
 
-**EN** · 1. Clear the jaws and the red area around and below the arm.<br>2. Check that the arm stays level without support.<br>3. Keep a finger ready at Back to stop a wrong move, rubbing or a stall.
+**EN** · 1. Clear the gripper and the red area around and below the arm.<br>2. Check that the arm stays level without support.<br>3. Keep a finger ready at Back to stop a wrong move, rubbing or a stall.
 
 **NB** · 1. Rydd kloen og det røde området rundt og under armen.<br>2. Sjekk at armen holder seg vannrett uten støtte.<br>3. Hold en finger klar ved Back for å stoppe feil bevegelse, gnissing eller stans.
 
-**RU** · 1. Освободите захват и красную зону вокруг стрелы и под ней.<br>2. Проверьте, что стрела держится горизонтально без опоры.<br>3. Держите палец у Back, чтобы остановить неверное движение, трение или заедание.
+**RU** · 1. Освободите захват и красную зону вокруг стрелы и под ней.<br>2. Проверьте, что стрела держится горизонтально без поддержки.<br>3. Держите палец у Back, чтобы остановить неверное движение, трение или заедание.
 
 **DE** · 1. Räume den Greifer und den roten Bereich um und unter dem Arm frei.<br>2. Prüfe, ob der Arm ohne Stütze waagerecht bleibt.<br>3. Halte einen Finger an Back bereit, um falsche Bewegung, Reiben oder Stocken zu stoppen.
 
@@ -3124,19 +3124,19 @@
 
 **NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
 
-**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+**RU** · Штатный EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
 
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
 ![H25 · 191](../../../../../studio/guides/lessons/cad-tracked/robot-arm-191.png)
 
-**EN** · 1. If all is well in step 190, an adult holds Enter to start File Navigation → PyRBF → RobotArm.<br>2. Compare each first move with steps 188 and 189.<br>3. Press Back at once if anything differs.
+**EN** · 1. If all is well in step 190, an adult holds Enter to start File Navigation → PyRBF → RobotArm.<br>2. Compare each motor’s first move with steps 188 and 189.<br>3. Press Back at once if anything differs.
 
-**NB** · 1. Hvis alt stemmer i trinn 190, holder en voksen Enter inne for å starte File Navigation → PyRBF → RobotArm.<br>2. Sammenlign hver første bevegelse med trinn 188 og 189.<br>3. Trykk straks Back hvis noe avviker.
+**NB** · 1. Hvis alt stemmer i trinn 190, holder en voksen Enter inne for å starte File Navigation → PyRBF → RobotArm.<br>2. Sammenlign den første bevegelsen til hver motor med trinn 188 og 189.<br>3. Trykk straks Back hvis noe avviker.
 
 **RU** · 1. Если на шаге 190 всё в порядке, взрослый удерживает Enter для запуска File Navigation → PyRBF → RobotArm.<br>2. Сравните первое движение каждого мотора с шагами 188 и 189.<br>3. Сразу нажмите Back, если что-то отличается.
 
-**DE** · 1. Passt in Schritt 190 alles, hält ein Erwachsener Enter zum Start von File Navigation → PyRBF → RobotArm gedrückt.<br>2. Vergleiche jede erste Bewegung mit Schritt 188 und 189.<br>3. Drücke sofort Back, wenn etwas abweicht.
+**DE** · 1. Passt in Schritt 190 alles, hält ein Erwachsener Enter zum Start von File Navigation → PyRBF → RobotArm gedrückt.<br>2. Vergleiche die erste Bewegung jedes Motors mit Schritt 188 und 189.<br>3. Drücke sofort Back, wenn etwas abweicht.
 
 <a id="step-192"></a>
 
@@ -3148,7 +3148,7 @@
 
 **NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
 
-**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+**RU** · Штатный EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
 
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
@@ -3158,6 +3158,6 @@
 
 **NB** · 1. Hold avstand når motorene slipper og armen kan falle.<br>2. Vent til alt står stille.<br>3. Slå av før du berører eller stiller tilbake armen.
 
-**RU** · 1. Держитесь в стороне, при отпускании моторов стрела может упасть.<br>2. Дождитесь полной остановки.<br>3. Выключите питание, прежде чем касаться стрелы или возвращать её в исходное положение.
+**RU** · 1. Держитесь в стороне, потому что при отпускании моторов стрела может упасть.<br>2. Дождитесь полной остановки.<br>3. Выключите питание, прежде чем касаться стрелы или возвращать её в исходное положение.
 
 **DE** · 1. Halte Abstand, denn beim Freigeben der Motoren kann der Arm absinken.<br>2. Warte, bis alles stillsteht.<br>3. Schalte aus, bevor du den Arm berührst oder zurückstellst.

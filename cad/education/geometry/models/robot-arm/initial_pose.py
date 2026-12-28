@@ -80,7 +80,8 @@ def turned(angle):
     return assembly.rotation(-angle, 'y', [0, 0, 0])
 
 
-ARM = [*range(111, 261), *range(279, 285)]
+# Everything that turns with the turntable, including the second side support and both panels.
+ARM = [*range(111, 276), *range(279, 285)]
 ABOVE = [0, -1, 0], [0, 0, -1]
 
 
@@ -129,20 +130,21 @@ def first_moves(pieces, step, height=None):
         joint = pieces[249][2][:, 3]
         return assembly.shift(*(assembly.rotation(angle, 'x', pieces[167][2][:3, 3]) @ joint - joint)[:3])
 
-    links = [*range(160, 177), *range(178, 185), *range(186, 261), *range(279, 285)]
+    # The 40-tooth gears 177 and 269 turn with the crank.
+    links = [*range(160, 185), *range(186, 261), 269, *range(279, 285)]
     lower, upper = [assembly.rotation(6, 'x', pieces[k][2][:3, 3]) for k in (167, 146)]
     if not np.allclose(upper @ pieces[250][2][:, 3], wrist(6) @ pieces[250][2][:, 3]):
         raise ValueError('Wrist pivots must translate together')
 
     def dipped(i):
-        if i < 177 or 251 <= i <= 254 or i >= 279:
+        if i <= 177 or 251 <= i <= 254 or i >= 269:
             return lower
         return wrist(6) if 186 <= i <= 250 else upper
 
     jaws = closed(pieces, 35)
     # Outer edge of both front fingers, just above the tips.
     tips = [(side, (pieces[k][2] @ [0, 0, 88, 1])[:3]) for side, k in ((1, 241), (-1, 233))]
-    base = [k for k in pieces if 7 <= k <= 110 or k == 276]
+    base = [k for k in pieces if 7 <= k <= 110 or 276 <= k <= 278]
     tower = [*base, *(k for k in ARM if k not in links)]
     level = {k: pieces[k][2] for k in pieces}
     away = {k: turned(10) @ level[k] for k in ARM}
