@@ -1,6 +1,6 @@
 """Check the stationary display, both plans, trays, supports and combined stock."""
 from collections import Counter
-from itertools import combinations, product
+from itertools import combinations
 import json
 from pathlib import Path
 import sys
@@ -13,8 +13,7 @@ sys.path[:0] = [str(ROOT/'cad'), str(ROOT/'tools/routine-check')]
 import count_guide
 import pull
 import step_plan
-from build import row
-from aids import TOOLS, CROWN
+from build import drawn, row
 
 
 def require(test, message):
@@ -37,9 +36,9 @@ def inspect(folder, library, n):
         box = Counter(f"{line.split()[-1][:-4]}-{line.split()[1]}" for _,line in placements)
         require(box == item['parts'], name+' mismatched tray')
         require(all((folder/p).is_file() for p in item['pictures']), name+' missing picture')
-        ids = frame.before+[i for group,_ in frame.pull for i in group]
+        ids, shown = drawn(parts,frame)
         moves = [([ids.index(i) for i in group],vector) for group,vector in frame.pull]
-        pull.pull(library, [row(parts[i]) for i in ids], moves, ids)
+        pull.pull(library, shown, moves, ids)
     totals = Counter(count_guide.norm(r[0]) for r in rows)
     mates = Counter((keys[i],keys[j]) for i,j,*_ in pull.joints(library,rows))
     meshes = {}
@@ -89,67 +88,31 @@ def clear_path(wheel, fixed, offset):
     return True
 
 
-def box_contact(mesh, low, high):
-    """Triangle vs axis-aligned tool. Include face contact for the seating tests."""
-    triangles = mesh.reshape(-1,3,3)
-    faces = triangles[((triangles.max(1)>=low) & (triangles.min(1)<=high)).all(1)]
-    if not len(faces):
-        return False
-    edges = np.roll(faces,1,axis=1)-faces
-    axes = np.concatenate([np.cross(edges[:,0],edges[:,1])[:,None],
-                           *(np.cross(e,edges) for e in np.eye(3))],axis=1).transpose(0,2,1)
-    vertices = np.array(list(product(*zip(low,high))))
-    a, b = faces@axes, vertices@axes
-    apart = (a.max(1)<b.min(1)-1e-7) | (a.min(1)>b.max(1)+1e-7)
-    return bool((~apart.any(1)).any())
-
-
-def check_aids(a, rows, i):
-    """Return each arm to the same local frame to check contact and removal."""
+def check_arm(a, rows, i):
+    """Return one arm to the front pose and follow its loose parts into place."""
     rotation = np.linalg.matrix_power([[0,0,1],[0,1,0],[-1,0,0]],i//30)
     local = {k:a[k+i]@rotation for k in range(40,70)}
-    eps = .001  # LDraw mesh rounding, not a manufactured clearance.
-    expected = {'shim':[63,64,65], 'brace':[64], 'jaw-a':[64], 'jaw-b':[64], 'pad':[40]}
-    for tool, (_,start,end) in TOOLS.items():
-        low, high = np.array(start), np.array(end)
-        for host in expected[tool]:
-            require(box_contact(local[host], low-eps, high+eps), f'{tool} misses {host+i}')
-        # The handle travels along -Z. The envelope also includes the inward
-        # path of the strip as the upright slides along X.
-        if tool != 'pad':
-            low[2] -= 125
-        for key,mesh in local.items():
-            end = high.copy()
-            if tool == 'shim' and key < 63:
-                end[0] += 108
-            require(not box_contact(mesh,low+eps,end-eps), f'{tool} inside {key+i}')
-        if tool in ('brace','jaw-a','jaw-b'):
-            # The 3L axle, upright and upper gear approach along +X in
-            # the exploded view. Neither the brace nor a jaw may block them.
-            for key in (63,65,68):
-                require(not box_contact(local[key],low-[108,0,0]+eps,high-eps),
-                        f'{tool} obstructs closure at {key+i}')
-        if tool in ('brace','shim'):
-            for key in (66,67):
-                require(not box_contact(local[key],low-[71,0,0]+eps,high-eps),
-                        f'{tool} obstructs gear seating at {key+i}')
-        if tool == 'pad':
-            # Check the two bearing surfaces separately.
-            for zlow,zhigh in ((-335,-300),(-270,-210)):
-                start = np.maximum(low, [low[0],low[1],zlow])
-                stop = np.minimum(high, [high[0],high[1],zhigh])
-                require(box_contact(local[40],start-eps,stop+eps), 'Support misses motor case')
-        if tool.startswith('jaw'):
-            # A diagonal lift sweeps the tweezer tip from the open side.
-            corners = np.array(list(product(*zip(low+eps,high-eps))))
-            faces = [[0,1,3],[0,3,2],[4,5,7],[4,7,6],[0,4,6],[0,6,2],
-                     [1,5,7],[1,7,3],[0,1,5],[0,5,4],[2,3,7],[2,7,6]]
-            for key in range(40,63):
-                require(clear_path(corners[faces], local[key], np.array([64,32,0])),
-                        f'{tool} blocked by {key+i} during lift')
-    require(np.isclose(TOOLS['shim'][2][0]-TOOLS['shim'][1][0],3.75),'Gauge thickness')
-    require(np.isclose(local[63][:,1].min(),CROWN,atol=eps),'Check the X shaft')
-    require(np.isclose(local[64][:,0].max()-local[63][:,0].min(),15.75),'Short shaft depth')
+    out = np.array([1.,0,0])
+    # The rotor wheel goes in from the open side while the closing beam is off. It ends
+    # flush against the lower guide, so start a hair below.
+    for key in range(40,59):
+        require(clear_path(local[60]+[0,.05,0],local[key],72*out),f'Rotor wheel blocked by {key+i}')
+    # The closing beam arrives with both small gears and its knob wheel. Only the 6L axle
+    # and the two blue pins enter its holes. Flush faces get the same hair of room.
+    for part in (64,65,66,67,68):
+        for key in range(40,63):
+            if part == 65 and key in (51,55,58) or (part,key) == (64,60):
+                continue
+            require(clear_path(local[part]+.05*out,local[key],108*out),
+                    f'{part+i} meets {key+i} on the way in')
+    # A seated 1:1 pair touches in the drawing. The outward knob must pass freely between
+    # the two knobs of the other wheel once it is 0.2 mm slimmer all round.
+    hub = np.array([0,-60,-400])
+    knob = local[60].reshape(-1,3,3)-hub
+    knob = knob[(knob[:,:,0] > 10).all(1)]
+    require(np.allclose(np.abs(knob).max((0,1)),[30,7,8],atol=.01),'Recheck the knob size')
+    slim = (knob-[22,0,0])*(1-.5/8)+[22,0,0]+hub
+    require(clear_path(local[64],slim.reshape(-1,3),108*out),f'Knob wheels jam at {60+i}')
     # Seated axle cross, knob pair, idler, and both gears in the arm's face-on view.
     for key,angle in ((51,0),(63,45),(64,45),(66,22.5),(67,22.5),(68,45),(69,0)):
         basis = rotation.T @ np.reshape(rows[key+i][3],(3,3))
@@ -164,7 +127,7 @@ def check_aids(a, rows, i):
 def check(archive):
     library = pull.Library(archive)
     air,rows,a,j = inspect(HERE,library,185)
-    pad,buttons,c,b = inspect(HERE/'controller',library,52)
+    pad,buttons,c,b = inspect(HERE/'controller',library,51)
     require(not count_guide.short(air+pad,[('45544',2)]), 'Combined stock exceeded')
     require(not count_guide.short(pad,[('45544',1)]), 'Controller needs more than one set')
     require(air['95658']==4 and pad['99455']==1 and air['6629']==8, 'Motor or blade mismatch')
@@ -177,7 +140,7 @@ def check(archive):
     require(j[182,105]==j[184,105]==2,'Gyro bracket needs all four pegs')
     for i in (12,13):
         require(b[i,11]==2 and b[i,5 if i==12 else 17]==2, f'Loose controller corner {i}')
-    for pair in [(52,1),(52,20),(52,21),(23,21),(22,1),(22,20),(24,20),(24,25),
+    for pair in [(52,1),(52,20),(52,21),(23,21),(22,1),(22,20),(26,20),
                  (26,25),(26,27),(29,28),(29,30),(29,1),(31,28),(31,32),(31,1),
                  (44,45),(44,43),(44,47),(49,46),(49,50),(49,51)]:
         require(b[pair], f'Unseated controller connection {pair}')
@@ -189,14 +152,23 @@ def check(archive):
     axle = np.linalg.norm((c[44]-centre)[:,1:],axis=1).max()
     require(eye + .001 >= axle and b[44,43] == 1, 'Axle too large for the eye')
     print(f'Pivot eye / shaft radii {eye:.3f} / {axle:.3f} LDU')
-    require(c[24][:,1].max() <= 11 and c[24][:,1].min() >= -30,'Crank hits hub floor')
-    require(np.isclose(c[25][:,1].min()-c[27][:,1].max(),20),'Crank gap must be 1L')
-    for key in (20,24,25,26,27):
+    require(np.isclose(c[26][:,1].min(),c[27][:,1].min(),atol=1),'Crank axle ends flush')
+    require(np.isclose(c[25][:,1].min(),c[27][:,1].max(),atol=1),'Crank blocks must touch')
+    for key in (20,25,26,27):
         basis = np.reshape(buttons[key][3],(3,3))
         require(np.allclose(abs(basis).max(0),1),f'Controller cross of {key} must be square')
-    require(all(np.allclose(np.subtract(buttons[k][2],buttons[20][2])[[0,2]],[0,z])
-                for k,z in ((24,0),(25,20),(26,40),(27,60))),'Crank must point to A–D')
-    require(c[1][:,0].min()-c[25][:,0].max()>=20,'Parked crank too near EV3')
+    shaft = np.array(buttons[26][2])[[0,2]]
+    reach = [np.linalg.norm(c[k][:,[0,2]]-shaft,axis=1).max() for k in (25,27)]
+    require(c[25][:,0].max()-shaft[0] > 40 < shaft[0]-c[27][:,0].min(),'Blocks must point apart')
+    # The lower block turns above the EV3. Nothing else may reach up into either circle.
+    for key,mesh in c.items():
+        if key in (20,25,26,27):
+            continue
+        near = np.clip(shaft,mesh[:,[0,2]].min(0),mesh[:,[0,2]].max(0))
+        if np.linalg.norm(near-shaft) < max(reach):
+            room = mesh[:,1].min()-c[25][:,1].max()
+            require(room >= 10,f'Crank meets {key}')
+            print(f'Crank passes {room*.4:.1f} mm above part {key}')
     # +Y down. In the controller pose only the grip reaches the lowest plane.
     grip = c[11]
     bottom = grip[:,1].max()
@@ -209,17 +181,16 @@ def check(archive):
     print(f'Nominal floor clearance {clearance*.4:.2f} mm. Controller needs hand support.')
     _,_,frames = step_plan.load(HERE)
     sequence = [f.step['id'] for f in frames]
-    require(sequence[49:57] == ['place-spacer','output','wheel-brace','close','idler',
-                                'spur-gears','remove-brace','check-gap'], 'Gauge sequence changed')
-    require(all(set(f.step['tags']['strips']) == {'brace','shim'} for f in frames[53:55]),
-            'Both strips must stay in place until the small gears are seated')
-    approach = next(f for f in frames if f.step['id']=='output')
-    require(approach.pull==[[[64],[64,32,0]]], 'Recheck loose knob-wheel approach')
+    # The captions send the builder back to this step for the other three arms.
+    require(sequence.index('motor-frame') == 29 and sequence.index('finished-arm') == 50,
+            'Correct the step numbers in the captions and introductions')
+    close = next(f for f in frames if f.step['id']=='close')
+    require(close.pull==[[[64,63,65,68,66,67],[108,0,0]]], 'Recheck the closing path')
     shafts = []
     radii = []
     for number,wall in enumerate((18,2,21,25)):
         i=number*30
-        check_aids(a,rows,i)
+        check_arm(a,rows,i)
         for pin in (41+i,43+i):
             require(j[pin,wall] and j[pin,40+i], 'Motor misses its rail')
         for pin in (42+i,44+i):
@@ -236,12 +207,10 @@ def check(archive):
         # the other wheel, whose knobs straddle it at 45 degrees.
         upright = (p(65)-p(52))/80
         vertical = np.array([0,1,0])
-        require(np.allclose(p(64)-p(60),16.25*upright+20*vertical),'Knob centres')
+        require(np.allclose(p(64)-p(60),20*upright+20*vertical),'Knob centres')
         require(np.allclose(p(63)-p(65),-20*vertical),'Centre the short axle')
         gap = (a[65+i]@upright).min()-(a[64+i]@upright).max()
-        require(np.isclose(gap*.4,1.5),'Wheel to upright gap')
-        travel = 64*upright+32*vertical
-        require(clear_path(a[64+i],a[60+i],travel),f'Knob-wheel interference on arm {number+1}')
+        require(abs(gap)<.05,'Wheel must sit against the closing beam')
         knob = lambda n: np.reshape(rows[n+i][3],(3,3))[:,:2]
         require(np.isclose(np.max(abs(upright@knob(60))),1),'Knob must face open side')
         require(np.allclose(abs(vertical@knob(64)),2**-.5),'Diagonal knobs required')
@@ -264,8 +233,8 @@ def check(archive):
             require(np.linalg.norm(near-shaft)>radius, f'Obstacle {k} in blade envelope')
     print(f'Shaft spacing {pitch:.2f}, blade radius {max(radii):.2f}, '
           f'minimum tip gap {pitch-2*max(radii):.2f} LDU')
-    print('Four sets of alignment, tool clearance and axial gear checks passed.')
-    print('237 pieces covered by two 45544 sets. Unpowered geometry only.')
+    print('Four sets of alignment, closing-path and axial gear checks passed.')
+    print('236 pieces covered by two 45544 sets. Unpowered geometry only.')
 
 
 if __name__=='__main__':

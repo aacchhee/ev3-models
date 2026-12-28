@@ -3857,410 +3857,368 @@ quadcopter:
         - page: 2
           plate: quadcopter-rail-layers
           tray: 32525-71:1
-          hint: quadStatic quadChannels quadChanges
-          text: ["Use two 45544 sets.\nFit both covers over empty battery compartments.\nStart with an 11-hole beam.", "Bruk to sett 45544.\nSett på begge dekslene over tomme batterirom.\nStart med en bjelke med 11 hull.", "Возьмите два набора 45544.\nЗакройте оба пустых батарейных отсека.\nНачните с балки на 11 отверстий.", "Nimm zwei Sets 45544.\nSchließe beide leeren Batteriefächer.\nBeginne mit einem Balken mit 11 Löchern."]
+          hint: quadStatic
+          text: ["Start with an 11-hole beam.", "Start med en bjelke med 11 hull.", "Начните с балки на 11 отверстий.", "Beginne mit einem Balken mit 11 Löchern."]
         - page: 2
           plate: quadcopter-long-pins
           tray: 6558-1:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Long ends first, one hole in from each end.", "Lang ende først, i nest ytterste hull på hver side.", "Вставьте длинные концы во вторые отверстия с краёв.", "Stecke die langen Enden in das zweite Loch von jedem Ende."]
         - page: 4
           plate: quadcopter-short-pins
           tray: 6558-1:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Insert the short ends into the end holes from the same side.", "Sett de korte endene i endehullene fra samme side.", "С той же стороны вставьте короткие концы в крайние отверстия.", "Stecke die kurzen Enden von derselben Seite in die äußeren Löcher."]
         - page: 3
           plate: quadcopter-outer
           tray: 40490-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Turn over.\nFit the 9-hole beam.", "Snu.\nSett på bjelken med 9 hull.", "Переверните.\nПоставьте балку на 9 отверстий.", "Umdrehen.\nSetze den Balken mit 9 Löchern auf."]
         - page: 3
           plate: quadcopter-middle
           tray: 41239-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Centre the 13-hole beam on the other side.", "Sentrer bjelken med 13 hull på motsatt side.", "С другой стороны поставьте по центру балку на 13 отверстий.", "Setze den Balken mit 13 Löchern mittig auf die andere Seite."]
         - page: 5
           plate: quadcopter-white
           tray: 32278-15:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Centre the white beam on the two tips.", "Sentrer den hvite bjelken på de to endene.", "Закрепите белую балку по центру на двух концах штифтов.", "Setze den weißen Balken mittig auf die beiden Spitzen."]
         - page: 5
           plate: quadcopter-anchors
           tray: 2780-0:3
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Black pins at both ends and in the middle.", "Svarte pinner i endene og midten.", "Чёрные штифты по краям и в центре.", "Schwarze Stifte an den Enden und in der Mitte."]
         - page: 6
           plate: quadcopter-studs
           tray: 6558-1:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Insert the short ends in the fourth holes from the ends.", "Sett de korte endene i fjerde hull fra hver ende.", "Вставьте короткие концы в четвёртые отверстия с краёв.", "Stecke die kurzen Enden in das vierte Loch von jedem Ende."]
         - page: 6
           plate: quadcopter-rail-inner
           tray: 40490-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Fit the 9-hole beam over both blue pins and the middle black pin.", "Tre bjelken med 9 hull over de to blå pinnene og den svarte i midten.", "Наденьте балку на 9 отверстий на оба синих штифта и средний чёрный.", "Schiebe den Balken mit 9 Löchern auf beide blauen Stifte und den mittleren schwarzen."]
         - page: 6
           plate: quadcopter-inner-pins
           tray: 2780-0:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Leave one hole empty beside each blue pin.", "La ett hull stå åpent ved hver blå pinne.", "Оставьте рядом с каждым синим штифтом одно пустое отверстие.", "Lass neben jedem blauen Stift ein Loch frei."]
         - page: 7
           plate: quadcopter-corners
           tray: 55615-71:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["At each end, line up the middle hole of the corner with the black pin.\nOne peg at each end stays outside the white beam.", "Rett midthullet i hvert hjørne mot den svarte pinnen.\nÉn tapp i hver ende blir utenfor den hvite bjelken.", "Совместите среднее отверстие каждого уголка с чёрным штифтом.\nПо одному выступу с каждого края остаётся за пределами белой балки.", "Richte das mittlere Loch jeder Ecke auf den schwarzen Stift aus.\nEin Zapfen an jedem Ende bleibt außerhalb des weißen Balkens."]
         - page: 8
           plate: quadcopter-brick
           tray: 95646-15:1
-          hint: quadStatic quadChanges added
-          text: ["Switch the EV3 off.\nKeep the screen facing up.\nClip the four pins into the row by the screen.", "Slå av EV3.\nHold skjermen opp.\nFest de fire pinnene i raden ved skjermen.", "Выключите EV3.\nЭкран сверху.\nВставьте четыре штифта в ряд у экрана.", "Schalte den EV3 aus.\nDisplay nach oben.\nStecke die vier Stifte in die Reihe am Display."]
+          hint: added
+          text: ["Leave the batteries out and fit the EV3’s cover.\nKeep the screen facing up.\nClip the four pins into the row by the screen.", "La batteriene være ute og sett dekselet på EV3.\nHold skjermen opp.\nFest de fire pinnene i raden ved skjermen.", "Не вставляйте батарейки, закройте крышку EV3.\nЭкран сверху.\nВставьте четыре штифта в ряд у экрана.", "Lass die Batterien weg und schließe den Deckel des EV3.\nDisplay nach oben.\nStecke die vier Stifte in die Reihe am Display."]
         - page: 9
           plate: quadcopter-front-beam
           tray: 41239-71:1
-          hint: quadStatic quadChanges
+          hint: ''
           text: ["Take a 13-hole beam.", "Ta en bjelke med 13 hull.", "Возьмите балку на 13 отверстий.", "Nimm einen Balken mit 13 Löchern."]
         - page: 9
           plate: quadcopter-front-corner
           tray: 55615-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Use the second and fourth holes.\nPoint the free pins outwards.", "Bruk andre og fjerde hull.\nLa de ledige pinnene peke utover.", "Используйте второе и четвёртое отверстия.\nСвободные штифты направьте наружу.", "Nimm das zweite und vierte Loch.\nDie freien Stifte zeigen nach außen."]
         - page: 9
           plate: quadcopter-end-rails
-          hint: quadStatic quadChanges added
-          text: ["Fit at ports 1–4.\nKeep one hole free at each end.", "Fest ved portene 1–4.\nLa ett hull stå åpent i hver ende.", "Установите со стороны портов 1–4.\nОставьте по отверстию с краёв.", "Montiere den Balken an den Anschlüssen 1–4.\nLass an beiden Enden ein Loch frei."]
+          hint: added
+          text: ["Fit at ports 1–4.\nThis end is the front.\nKeep one hole free at each end.", "Fest ved portene 1–4.\nDenne enden er foran.\nLa ett hull stå åpent i hver ende.", "Установите со стороны портов 1–4.\nЭто передняя сторона.\nОставьте по отверстию с краёв.", "Montiere den Balken an den Anschlüssen 1–4.\nDiese Seite ist vorn.\nLass an beiden Enden ein Loch frei."]
         - page: 9
           plate: quadcopter-back-beam
           tray: 41239-71:1
-          hint: quadStatic quadChanges
+          hint: ''
           text: ["Take a 13-hole beam.", "Ta en bjelke med 13 hull.", "Возьмите балку на 13 отверстий.", "Nimm einen Balken mit 13 Löchern."]
         - page: 9
           plate: quadcopter-back-corner
           tray: 55615-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Use the second and fourth holes.\nPoint the free pins outwards.", "Bruk andre og fjerde hull.\nLa de ledige pinnene peke utover.", "Используйте второе и четвёртое отверстия.\nСвободные штифты направьте наружу.", "Nimm das zweite und vierte Loch.\nDie freien Stifte zeigen nach außen."]
         - page: 9
           plate: quadcopter-rear-rail
-          hint: quadStatic quadChanges added
-          text: ["Fit at ports A–D.\nThe free pins face the open side.", "Fest ved portene A–D.\nPinnene peker mot den åpne siden.", "Установите со стороны портов A–D.\nНаправьте штифты к открытой стороне.", "Montiere den Balken an den Anschlüssen A–D.\nDie freien Stifte zeigen zur offenen Seite."]
+          hint: added
+          text: ["Fit at ports A–D.\nThis end is the rear.\nThe free pins face the open side.", "Fest ved portene A–D.\nDenne enden er bak.\nPinnene peker mot den åpne siden.", "Установите со стороны портов A–D.\nЭто задняя сторона.\nНаправьте штифты к открытой стороне.", "Montiere den Balken an den Anschlüssen A–D.\nDiese Seite ist hinten.\nDie freien Stifte zeigen zur offenen Seite."]
         - page: 10
           plate: quadcopter-second-rail-layers
           tray: 32525-71:1
-          hint: quadStatic quadChanges
+          hint: ''
           text: ["Build a second rail on the table.", "Bygg en ny skinne på bordet.", "На столе соберите вторую боковину.", "Baue die zweite Leiste auf dem Tisch."]
         - page: 10
           plate: quadcopter-second-long-pins
           tray: 6558-1:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Long ends first, one hole in from each end.", "Lang ende først, i nest ytterste hull på hver side.", "Вставьте длинные концы во вторые отверстия с краёв.", "Stecke die langen Enden in das zweite Loch von jedem Ende."]
         - page: 12
           plate: quadcopter-second-short-pins
           tray: 6558-1:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Insert the short ends into the end holes from the same side.", "Sett de korte endene i endehullene fra samme side.", "С той же стороны вставьте короткие концы в крайние отверстия.", "Stecke die kurzen Enden von derselben Seite in die äußeren Löcher."]
         - page: 11
           plate: quadcopter-second-outer
           tray: 40490-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Turn over.\nFit the 9-hole beam.", "Snu.\nSett på bjelken med 9 hull.", "Переверните.\nПоставьте балку на 9 отверстий.", "Umdrehen.\nSetze den Balken mit 9 Löchern auf."]
         - page: 11
           plate: quadcopter-second-middle
           tray: 41239-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Centre the 13-hole beam on the other side.", "Sentrer bjelken med 13 hull på motsatt side.", "С другой стороны поставьте по центру балку на 13 отверстий.", "Setze den Balken mit 13 Löchern mittig auf die andere Seite."]
         - page: 13
           plate: quadcopter-second-white
           tray: 32278-15:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Centre the white beam on the two tips.", "Sentrer den hvite bjelken på de to endene.", "Закрепите белую балку по центру на двух концах штифтов.", "Setze den weißen Balken mittig auf die beiden Spitzen."]
         - page: 13
           plate: quadcopter-second-anchors
           tray: 2780-0:3
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Black pins at both ends and in the middle.", "Svarte pinner i endene og midten.", "Чёрные штифты по краям и в центре.", "Schwarze Stifte an den Enden und in der Mitte."]
         - page: 14
           plate: quadcopter-second-studs
           tray: 6558-1:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Insert the short ends in the fourth holes from the ends.", "Sett de korte endene i fjerde hull fra hver ende.", "Вставьте короткие концы в четвёртые отверстия с краёв.", "Stecke die kurzen Enden in das vierte Loch von jedem Ende."]
         - page: 14
           plate: quadcopter-second-rail-inner
           tray: 40490-71:1
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Fit the 9-hole beam over both blue pins and the middle black pin.", "Tre bjelken med 9 hull over de to blå pinnene og den svarte i midten.", "Наденьте балку на 9 отверстий на оба синих штифта и средний чёрный.", "Schiebe den Balken mit 9 Löchern auf beide blauen Stifte und den mittleren schwarzen."]
         - page: 14
           plate: quadcopter-second-inner-pins
           tray: 2780-0:2
-          hint: quadStatic quadChanges added
+          hint: added
           text: ["Leave one hole empty beside each blue pin.", "La ett hull stå åpent ved hver blå pinne.", "Оставьте рядом с каждым синим штифтом одно пустое отверстие.", "Lass neben jedem blauen Stift ein Loch frei."]
         - page: 15
           plate: quadcopter-opposite-rail
-          hint: quadStatic quadChanges added
-          text: ["Have an adult line up each end pin with the middle hole of its corner.\nStart the four inner pins in the row by the screen.\nPress evenly only when all eight tips have started.", "La en voksen rette hver endepinne mot midthullet i sitt hjørne.\nSett de fire indre pinnene så vidt inn i raden ved skjermen.\nTrykk jevnt først når alle åtte tappene er på plass i hullene.", "Попросите взрослого совместить крайние штифты со средними отверстиями уголков.\nНаживите четыре внутренних штифта в ряду у экрана.\nТолько когда все восемь концов вошли в отверстия, нажмите равномерно.", "Ein Erwachsener richtet die Endstifte auf die mittleren Löcher der Eckteile aus.\nSetze die vier inneren Stifte an der Reihe am Display an.\nDrücke erst gleichmäßig, wenn alle acht Spitzen angesetzt sind."]
+          hint: added
+          text: ["Line up each end pin with the middle hole of its corner.\nStart the four inner pins in the row by the screen.\nPress evenly once all eight tips have started.", "Rett hver endepinne mot midthullet i hjørnet.\nSett de fire indre pinnene så vidt inn i raden ved skjermen.\nTrykk jevnt når alle åtte tappene er på plass i hullene.", "Совместите крайние штифты со средними отверстиями уголков.\nНаживите четыре внутренних штифта в ряду у экрана.\nКогда все восемь концов вошли в отверстия, нажмите равномерно.", "Richte die Endstifte auf die mittleren Löcher der Eckteile aus.\nSetze die vier inneren Stifte an der Reihe am Display an.\nDrücke gleichmäßig, sobald alle acht Spitzen angesetzt sind."]
     - title: ["Four identical arms", "Fire like armer", "Четыре одинаковых луча", "Vier gleiche Arme"]
       steps:
         - page: 16
           plate: quadcopter-motor-frame
           tray: 95658-15:4
-          hint: quadStatic quadFour
-          text: ["Have an adult steady the motor on a firm pad.\nFinish one arm before starting the next.\nEach tray counts parts for all four.", "La en voksen støtte motoren på et fast underlag.\nGjør én arm ferdig før du begynner på den neste.\nHver deleliste gjelder alle fire.", "Пусть взрослый придерживает мотор на твёрдой подкладке.\nЗакончите один луч перед началом следующего.\nВ списке указаны детали на все четыре луча.", "Ein Erwachsener hält den Motor auf einer festen Unterlage.\nBaue einen Arm fertig, bevor du den nächsten beginnst.\nJede Teileliste gilt für alle vier Arme."]
+          hint: quadFour
+          text: ["Take a large motor.\nFinish one arm before starting the next.\nEach parts box counts all four arms.", "Ta en stor motor.\nGjør én arm ferdig før du begynner på den neste.\nHver deleliste gjelder alle fire armene.", "Возьмите большой мотор.\nЗакончите один луч, прежде чем начинать следующий.\nВ каждом списке указаны детали на все четыре луча.", "Nimm einen großen Motor.\nBaue einen Arm fertig, bevor du den nächsten beginnst.\nJede Teileliste gilt für alle vier Arme."]
         - page: 16
           plate: quadcopter-motor-pins
           tray: 2780-0:16
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Take four black pins per motor.\nUse the two outside holes in both rows at the cable end.", "Bruk fire svarte pinner per motor.\nBruk de to ytterste hullene i begge radene ved kontakten.", "Возьмите по четыре чёрных штифта на мотор.\nУ разъёма займите крайние отверстия обоих рядов.", "Nimm vier schwarze Stifte pro Motor.\nNutze in beiden Reihen am Kabelanschluss die äußeren Löcher."]
         - page: 17
           plate: quadcopter-small-frame
           tray: 64179-71:4
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Press the short edge of the frame onto the upper pins.", "Trykk kortsiden av rammen på de øvre pinnene.", "Прижмите короткий край рамки к верхним штифтам.", "Drücke die kurze Seite des Rahmens auf die oberen Stifte."]
         - page: 18
           plate: quadcopter-bracket-pins
           tray: 32062-4:4 2780-0:4
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Fit the red axle in the cross.\nLeave 1L of the red axle exposed.\nInsert the black pin beside it.", "Sett den røde akselen i krysset.\nLa 1L av den røde akselen stikke ut.\nSett den svarte pinnen ved siden av.", "Вставьте красную ось в крестовину.\nОставьте снаружи 1L красной оси.\nВставьте рядом чёрный штифт.", "Stecke die rote Achse ins Kreuz.\nLass die rote Achse 1L herausragen.\nStecke den schwarzen Stift daneben."]
         - page: 19
           plate: quadcopter-bracket
           tray: 32140-4:4
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Point the short end upwards.", "La den korte enden peke opp.", "Направьте короткий конец вверх.", "Das kurze Ende zeigt nach oben."]
         - page: 20
           plate: quadcopter-upright-pins
           tray: 2780-0:8
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Fit two black pins at the bend.", "Sett to svarte pinner i vinkelen.", "Вставьте два чёрных штифта в уголок у сгиба.", "Stecke zwei schwarze Stifte in den Knick."]
-        - page: 20
-          plate: quadcopter-hub-index
-          hint: quadStatic quadRepeat
-          text: ["Look straight into the red hub, bracket side.\nBefore fitting any gears, line up its + with the two black pins.\nIf the bare hub resists, stop here.", "Se rett inn i det røde navet fra siden med vinkelen.\nRett inn + i navet etter de to svarte pinnene før du monterer tannhjul.\nStopp her hvis navet gir motstand.", "Посмотрите прямо на красную ступицу со стороны угольника.\nДо установки шестерён выровняйте + ступицы по двум чёрным штифтам.\nЕсли свободная ступица не поддаётся, остановитесь.", "Blicke von der Winkelseite gerade auf die rote Nabe.\nRichte vor dem Einbau der Zahnräder das + an den beiden schwarzen Stiften aus.\nBei Widerstand an der freien Nabe hier aufhören."]
         - page: 20
           plate: quadcopter-motor-axle
           tray: 3706-0:4
-          hint: quadStatic quadFour added
-          text: ["Push the 6L axle through the hub.\nLeave 1L on the bracket side and 2L opposite.\nCheck the + against the pin centres again.", "Skyv 6L-akselen gjennom navet.\nLa 1L stå ut ved vinkelen og 2L på motsatt side.\nSjekk + mot midten av pinnene igjen.", "Вставьте ось 6L в ступицу.\nОставьте 1L у уголка и 2L с другой стороны.\nЕщё раз сверьте + с центрами штифтов.", "Schiebe die 6L-Achse durch die Nabe.\nLass am Winkel 1L überstehen, gegenüber 2L.\nPrüfe das + erneut an den Stiftmitten."]
+          hint: quadFour
+          text: ["Push the 6L axle through the hub.\nLeave 1L on the bracket side and 2L opposite.", "Skyv 6L-akselen gjennom navet.\nLa 1L stå ut ved vinkelen og 2L på motsatt side.", "Вставьте ось 6L в ступицу.\nОставьте 1L у уголка и 2L с другой стороны.", "Schiebe die 6L-Achse durch die Nabe.\nLass am Winkel 1L überstehen, gegenüber 2L."]
         - page: 21
           plate: quadcopter-upright
           tray: 40490-71:4
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Use the second hole from the bottom for the axle.", "Bruk andre hull nedenfra til akselen.", "Наденьте второе отверстие снизу на ось.", "Die Achse kommt ins zweite Loch von unten."]
         - page: 21
           plate: quadcopter-top-pins
           tray: 43093-1:8
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Look from the other side.\nKeep the beam upright.\nLeave both blue crosses pointing out.", "Se fra den andre siden.\nHold bjelken loddrett.\nLa begge de blå kryssene peke ut.", "Посмотрите с другой стороны.\nДержите балку вертикально.\nОба синих крестообразных конца направьте наружу.", "Schau von der anderen Seite.\nHalte den Balken senkrecht.\nBeide blauen Kreuzenden zeigen nach außen."]
         - page: 22
           plate: quadcopter-guides
           tray: 32034-0:8
-          hint: quadStatic quadFour added
-          text: ["Stack the guides with both round holes facing up.", "Legg føringene oppå hverandre med begge runde hull opp.", "Поставьте направляющие друг на друга круглыми отверстиями вверх.", "Setze die Führungen mit beiden runden Löchern nach oben übereinander."]
+          hint: quadFour
+          text: ["Stack two black guides with both round holes facing up.", "Legg to svarte føringer oppå hverandre med begge runde hull opp.", "Поставьте две чёрные направляющие друг на друга круглыми отверстиями вверх.", "Setze zwei schwarze Führungen übereinander, beide runden Löcher nach oben."]
         - page: 23
           plate: quadcopter-guide-pins
           tray: 43093-1:8
-          hint: quadStatic quadFour added
+          hint: quadFour
           text: ["Push the blue cross ends in.\nLeave round tips outside.", "Trykk inn de blå kryssendene.\nLa runde ender stå ut.", "Вставьте синие кресты.\nСнаружи оставьте круглые концы.", "Drücke die blauen Kreuzenden hinein.\nRunde Enden bleiben außen."]
         - page: 24
-          plate: quadcopter-rotor-wheel
-          tray: 32072-0:4
-          hint: quadStatic quadHold quadFour added
-          text: ["Have your helper pinch the two opposite knobs shown.\nHold one knob wheel flat under the guides.\nPoint one knob towards the open side.", "La hjelperen holde de to motstående knastene som vist.\nHold ett knotthjul flatt under føringene.\nLa én knast peke mot den åpne siden.", "Пусть помощник возьмётся за два показанных противоположных выступа.\nПоддерживайте кулачковое колесо плашмя под направляющими.\nНаправьте один выступ к открытой стороне.", "Dein Helfer hält die beiden gezeigten gegenüberliegenden Nocken.\nHalte ein Knopfrad flach unter die Führungen.\nEin Nocken zeigt zur offenen Seite."]
-        - page: 24
           plate: quadcopter-rotor-shaft
-          tray: 32073-71:4
-          hint: quadStatic quadHold quadFour added
-          text: ["Slide the 5L axle down flush with the underside of the wheel.\nLeave 2L above the guides.\nHave your helper keep the wheel level until both blades are seated.", "Før 5L-akselen ned i flukt med undersiden av hjulet.\nLa 2L stå over føringene.\nLa hjelperen holde hjulet vannrett til begge bladene sitter.", "Опустите ось 5L заподлицо с низом колеса.\nОставьте 2L над направляющими.\nПомощник держит колесо горизонтально до установки обеих лопастей.", "Schiebe die 5L-Achse unten bündig ins Rad.\nOben bleiben 2L frei.\nDein Helfer hält das Rad waagerecht, bis beide Blätter sitzen."]
+          tray: 32072-0:4 32073-71:4
+          hint: quadFour
+          text: ["Hold a knob wheel flat under the guides, one knob pointing straight away from the beam.\nPush the 5L axle down until it is flush under the wheel.\nLeave 2L above the guides.", "Hold et knasthjul flatt under føringene med én knast rett ut fra bjelken.\nSkyv 5L-akselen ned til den er i flukt med undersiden av hjulet.\nLa 2L stå over føringene.", "Держите кулачковое колесо плашмя под направляющими, один кулачок прямо от балки.\nВставьте ось 5L сверху заподлицо с низом колеса.\nОставьте 2L над направляющими.", "Halte ein Knopfrad flach unter die Führungen, ein Knopf zeigt gerade vom Balken weg.\nSchiebe die 5L-Achse von oben ein, bis sie unten am Rad bündig ist.\nOben bleiben 2L frei."]
         - page: 25
           plate: quadcopter-rotor
           tray: 6629-0:4
-          hint: quadStatic quadHold quadFour added
-          text: ["Use the end hole on the long leg of the 6 × 4 beam.\nLeave 1L of axle above it.", "Bruk endehullet på den lange siden av 6 × 4-bjelken.\nLa 1L av akselen stikke opp.", "Используйте крайнее отверстие на длинном плече балки 6 × 4.\nОставьте над балкой 1L оси.", "Nimm das Endloch am langen Schenkel des 6 × 4-Balkens.\nLass die Achse oben 1L herausragen."]
+          hint: quadFour
+          text: ["Press the end hole of the long leg onto the axle.\nHold a finger under the axle as you press.\nLeave 1L of axle above the blade.", "Trykk endehullet på den lange siden ned på akselen.\nHold en finger under akselen mens du trykker.\nLa 1L av akselen stikke opp over bladet.", "Наденьте крайнее отверстие длинного плеча на ось.\nНажимая, придерживайте ось снизу пальцем.\nОставьте над лопастью 1L оси.", "Drücke das Endloch des langen Schenkels auf die Achse.\nHalte dabei einen Finger unter die Achse.\nÜber dem Blatt bleibt 1L der Achse frei."]
         - page: 25
           plate: quadcopter-upper-blade
           tray: 6629-0:4
-          hint: quadStatic quadHold quadFour added
-          text: ["Fit the second long leg on the same axle, facing the opposite way.\nSeat it flush.\nKeep both blades still.", "Sett den andre lange siden på samme aksel i motsatt retning.\nSett den i flukt med akselen.\nHold begge bladene i ro.", "На ту же ось наденьте длинное плечо второй лопасти в противоположную сторону.\nУстановите заподлицо.\nНе вращайте лопасти.", "Setze den zweiten langen Schenkel entgegengesetzt auf dieselbe Achse.\nSetze ihn bündig auf.\nHalte beide Blätter still."]
-        - page: 27
-          plate: quadcopter-gauge
-          hint: quadStatic quadHold quadRepeat
-          text: ["Ask an adult for the smooth plastic strips shown.\nZero the caliper with the jaws closed.\nUse the thin strip only if both ends and the middle read 1.50 mm.", "Be en voksen om de glatte plaststrimlene på bildet.\nNullstill skyvelæret med lukkede kjefter.\nBruk bare den tynne strimmelen hvis begge ender og midten måler 1,50 mm.", "Попросите взрослого подготовить показанные гладкие пластиковые полоски.\nОбнулите штангенциркуль с сомкнутыми губками.\nБерите тонкую полоску только при толщине 1,50 мм на обоих концах и посередине.", "Bitte einen Erwachsenen um die gezeigten glatten Kunststoffstreifen.\nStelle den geschlossenen Messschieber auf null.\nNutze den dünnen Streifen nur bei 1,50 mm an beiden Enden und in der Mitte."]
+          hint: quadFour
+          text: ["Press the second blade onto the same axle, pointing the other way.\nIts top is flush with the axle.", "Trykk det andre bladet på samme aksel i motsatt retning.\nToppen er i flukt med akselen.", "На ту же ось наденьте вторую лопасть в противоположную сторону.\nЕё верх заподлицо с концом оси.", "Drücke das zweite Blatt entgegengesetzt auf dieselbe Achse.\nOben schließt es bündig mit der Achse ab."]
+        - page: 26
+          plate: quadcopter-short-shaft
+          tray: 32072-0:4 4519-71:4
+          hint: quadFour
+          text: ["Put the arm aside.\nPush a 3L axle into a second knob wheel.\nIts end is flush with the back of the wheel.", "Legg armen til side.\nSkyv en 3L-aksel inn i et nytt knasthjul.\nEnden er i flukt med baksiden av hjulet.", "Отложите луч в сторону.\nВставьте ось 3L во второе кулачковое колесо.\nЕё конец заподлицо с задней стороной колеса.", "Lege den Arm beiseite.\nSchiebe eine 3L-Achse in ein zweites Knopfrad.\nIhr Ende ist bündig mit der Rückseite des Rads."]
         - page: 27
           plate: quadcopter-closing-upright
           tray: 40490-71:4
-          hint: quadStatic quadHold quadFour
-          text: ["Lay a loose 9-hole upright on the table.", "Legg en løs stolpe med 9 hull på bordet.", "Положите отдельную стойку на 9 отверстий на стол.", "Lege eine lose Strebe mit 9 Löchern auf den Tisch."]
-        - page: 26
-          plate: quadcopter-short-shaft
-          tray: 4519-71:4
-          hint: quadStatic quadHold quadFour added
-          text: ["Centre a 3L axle in the fourth hole from the top.\nSet the axle cross like an X.", "Sentrer en 3L-aksel i fjerde hull ovenfra.\nStill akselkrysset som en X.", "Вставьте ось 3L в четвёртое отверстие сверху, оставив одинаковые концы.\nПоверните крестовину оси буквой X.", "Setze die 3L-Achse mittig ins vierte Loch von oben.\nRichte das Achskreuz wie ein X aus."]
+          hint: quadFour
+          text: ["Slide a 9-hole beam onto the axle, fourth hole from the top.\nPush it right up to the wheel.", "Tre en bjelke med 9 hull på akselen, fjerde hull ovenfra.\nSkyv den helt inntil hjulet.", "Наденьте на ось балку на 9 отверстий, четвёртым отверстием сверху.\nСдвиньте её вплотную к колесу.", "Stecke einen Balken mit 9 Löchern auf die Achse, viertes Loch von oben.\nSchiebe ihn bis ans Rad."]
         - page: 29
           plate: quadcopter-upper-gear
           tray: 10928-72:4
-          hint: quadStatic quadHold quadFour added
-          text: ["Hold the inner end of the axle steady.\nSlide one 8-tooth gear flush onto the outside end.\nKeep the inner cross at X.", "Hold den indre akselenden i ro.\nSkyv ett tannhjul med 8 tenner i flukt med den ytre enden.\nHold det indre krysset som en X.", "Придержите внутренний конец оси.\nНаденьте шестерню с 8 зубьями вровень с наружным концом оси.\nОставьте внутренний крест в положении X.", "Halte das innere Achsende fest.\nSchiebe ein Zahnrad mit 8 Zähnen bündig auf das äußere Ende.\nDas innere Kreuz bleibt als X ausgerichtet."]
-        - page: 27
-          plate: quadcopter-place-spacer
-          hint: quadStatic quadHold quadRepeat
-          text: ["Rest the 1.50 mm strip (yellow) on the X axle against the inner wall.\nLeave the long end pointing away from the motor body.\nHold it against the upright with a fingertip.", "Legg strimmelen på 1,50 mm (gul) oppå X-akselen inntil innsiden av stolpen.\nLa den lange enden peke bort fra motorhuset.\nHold den mot stolpen med en fingertupp.", "Положите полоску 1,50 мм (жёлтую) сверху на ось X у внутренней стенки стойки.\nДлинный конец направьте от корпуса мотора.\nПридержите полоску пальцем у стойки.", "Lege den 1,50-mm-Streifen (gelb) auf die X-Achse an die Innenseite der Strebe.\nDas lange Ende zeigt vom Motorgehäuse weg.\nHalte ihn mit der Fingerkuppe an der Strebe."]
-        - page: 26
-          plate: quadcopter-output
-          tray: 32072-0:4
-          hint: quadStatic quadHold quadFour added
-          text: ["The adult grips the near lower knob with flat tweezers (orange).\nThe four knobs form an X.\nThe adult lifts the wheel diagonally from the open side under the flat wheel.", "Den voksne holder nærmeste nedre knast med flat pinsett (oransje).\nDe fire knastene danner en X.\nDen voksne løfter hjulet skrått inn under det flate hjulet fra den åpne siden.", "Взрослый берёт ближний нижний выступ плоским пинцетом (оранжевый).\nЧетыре выступа образуют букву X.\nВзрослый заводит колесо наискосок с открытой стороны под плоское колесо.", "Der Erwachsene hält den vorderen unteren Nocken mit der Flachpinzette (orange).\nDie vier Nocken bilden ein X.\nDer Erwachsene hebt das Rad von der offenen Seite schräg unter das flache Rad."]
-        - page: 27
-          plate: quadcopter-wheel-brace
-          hint: quadStatic quadHold quadRepeat
-          text: ["The adult keeps the lower knob in the tweezers.\nSlide the broad strip (blue) in from the motor’s outer end.\nBrace the back of the wheel hub with its flat face.", "Den voksne holder fortsatt den nedre knasten med pinsetten.\nSkyv den brede strimmelen (blå) inn fra motorens ytterende.\nStøtt baksiden av hjulnavet med flatsiden.", "Взрослый удерживает нижний выступ пинцетом.\nВставьте широкую полоску (синюю) с наружного торца мотора.\nПрижмите плоскую сторону к ступице колеса сзади.", "Der Erwachsene hält den unteren Nocken weiter mit der Pinzette.\nSchiebe den breiten Streifen (blau) vom äußeren Motorende ein.\nStütze die Nabe des Rads von hinten mit der flachen Seite."]
-        - page: 27
-          plate: quadcopter-close
-          hint: quadStatic quadGap quadRepeat added
-          text: ["Start the upright on the 6L axle and both blue pins.\nStart the 3L axle in the wheel’s X.\nPress the 3L end with your thumb until both faces just touch the strip.", "Før stolpen inn på 6L-akselen og begge blå pinner.\nFør 3L-akselen inn i hjulets X.\nTrykk på 3L-enden med tommelen til begge flatene så vidt berører strimmelen.", "Наживите стойку на ось 6L и оба синих штифта.\nВведите ось 3L в крест X колеса.\nНажмите большим пальцем на торец оси 3L до касания полоски с обеих сторон.", "Setze die Strebe auf die 6L-Achse und beide blauen Stifte.\nSetze die 3L-Achse ins X des Rads.\nDrücke mit dem Daumen auf das 3L-Ende, bis beide Flächen den Streifen gerade berühren."]
+          hint: quadFour
+          text: ["Slide an 8-tooth gear onto the axle.\nIt ends up flush with the axle.", "Skyv et tannhjul med 8 tenner på akselen.\nDet skal være i flukt med akselenden.", "Наденьте на ось шестерню на 8 зубьев.\nОна должна быть вровень с концом оси.", "Schiebe ein Zahnrad mit 8 Zähnen auf die Achse.\nEs schließt bündig mit dem Achsende ab."]
         - page: 28
           plate: quadcopter-idler
           tray: 3749-19:4
-          hint: quadStatic quadGap quadFour added
-          text: ["Once the axle is seated, the adult slides the tweezers out.\nFit the tan pin in the middle hole, cross out.\nSet the free tan cross halfway between + and X.", "Når akselen er på plass, trekker den voksne ut pinsetten.\nSett den lysebrune pinnen i midthullet med krysset ut.\nStill det frie lysebrune krysset midt mellom + og X.", "Когда ось сядет на место, взрослый вынимает пинцет.\nВставьте бежевый штифт в среднее отверстие крестом наружу.\nПоставьте свободный бежевый крест посередине между + и X.", "Sobald die Achse sitzt, zieht der Erwachsene die Pinzette heraus.\nSetze den hellbraunen Stift mit dem Kreuz nach außen ins mittlere Loch.\nRichte das freie hellbraune Kreuz mittig zwischen + und X aus."]
+          hint: quadFour
+          text: ["Fit the tan pin in the middle hole, just below the gear.\nThe cross end points out.", "Sett den lysebrune pinnen i midthullet, rett under tannhjulet.\nKryssenden peker ut.", "Вставьте бежевый штифт в среднее отверстие, сразу под шестернёй.\nКрестообразный конец смотрит наружу.", "Setze den hellbraunen Stift ins mittlere Loch, direkt unter dem Zahnrad.\nDas Kreuzende zeigt nach außen."]
         - page: 29
           plate: quadcopter-spur-gears
           tray: 10928-72:4
-          hint: quadStatic quadGap quadFour added
-          text: ["Line up the teeth of the loose 8-tooth gear with the gaps above.\nSlide it onto the tan tip, level with the upper gear.\nStop if the tips meet.", "Rett tennene på det løse 8-tannshjulet mot mellomrommene over.\nSkyv det på den lysebrune tuppen i flukt med det øvre hjulet.\nStopp hvis tannspissene møtes.", "Совместите зубья свободной шестерни на 8 зубьев со впадинами верхней.\nНаденьте её на бежевый конец вровень с верхней шестернёй.\nОстановитесь, если зубья упираются вершинами.", "Richte die Zähne des losen 8er-Rads auf die Lücken oben aus.\nSchiebe es bündig zum oberen Rad auf das hellbraune Ende.\nBei Kontakt der Zahnspitzen aufhören."]
-        - page: 29
-          plate: quadcopter-remove-brace
-          hint: quadStatic quadRepeat
-          text: ["Ease off the broad brace.\nDraw it straight out towards the end of the arm.\nPull the thin strip out the same way.", "Slipp trykket på den brede støtten.\nTrekk den rett ut mot enden av armen.\nTrekk ut den tynne strimmelen samme vei.", "Ослабьте нажим широкой подпорки.\nВытяните её прямо к концу луча.\nТак же извлеките тонкую полоску.", "Entlaste die breite Stütze.\nZiehe sie gerade zum Armende heraus.\nZiehe den dünnen Streifen genauso heraus."]
-        - page: 29
-          plate: quadcopter-check-gap
-          hint: quadStatic quadRepeat
-          text: ["Slide the 1.50 mm strip back above the axle to check the gap.\nStop if it binds, rattles or shifts the wheel.\nRemove the strip completely.", "Skyv strimmelen på 1,50 mm inn over akselen igjen for å sjekke avstanden.\nStopp hvis den kiler seg, slarker eller flytter hjulet.\nFjern strimmelen helt.", "Для проверки снова введите полоску 1,50 мм над осью.\nОстановитесь, если полоску зажимает, она болтается или сдвигает колесо.\nВыньте полоску полностью.", "Schiebe den 1,50-mm-Streifen zur Kontrolle wieder über der Achse ein.\nHör auf, wenn er klemmt, wackelt oder das Rad verschiebt.\nZiehe den Streifen ganz heraus."]
-        - page: 29
-          plate: quadcopter-axle-check
-          hint: quadStatic quadRepeat
-          text: ["Before meshing, look straight at the bare 6L end.\nAlign only this disconnected axle’s + with the upright holes.\nLeave the small gears still.", "Se rett på den frie 6L-enden før inngrep.\nRett bare + på denne frakoblede akselen etter hullene i stolpen.\nLa de små hjulene stå i ro.", "До зацепления посмотрите прямо на свободный торец оси 6L.\nВыровняйте только + этой несцепленной оси по отверстиям стойки.\nМалые шестерни неподвижны.", "Blicke vor dem Eingriff gerade auf das freie 6L-Ende.\nRichte nur das + dieser entkoppelten Achse an den Löchern der Strebe aus.\nDie kleinen Räder bleiben still."]
+          hint: quadFour
+          text: ["Slide a second 8-tooth gear onto the tan pin.\nTurn it until its teeth fit between the teeth above.", "Skyv et nytt tannhjul med 8 tenner på den lysebrune pinnen.\nDrei det til tennene går inn mellom tennene over.", "Наденьте на бежевый штифт вторую шестерню на 8 зубьев.\nПоверните её, чтобы зубья вошли между зубьями верхней.", "Schiebe ein zweites Zahnrad mit 8 Zähnen auf den hellbraunen Stift.\nDrehe es, bis seine Zähne zwischen die oberen greifen."]
+        - page: 27
+          plate: quadcopter-close
+          hint: added
+          text: ["Turn the loose wheel until its four knobs form an X.\nSlide the beam onto the 6L axle and both blue pins.\nPress it flush.", "Drei det løse hjulet til de fire knastene danner en X.\nSkyv bjelken inn på 6L-akselen og begge blå pinner.\nTrykk den helt inn.", "Поверните свободное колесо, чтобы четыре кулачка образовали X.\nНаденьте балку на ось 6L и оба синих штифта.\nПрижмите до упора.", "Drehe das lose Rad, bis die vier Knöpfe ein X bilden.\nSchiebe den Balken auf die 6L-Achse und beide blauen Stifte.\nDrücke ihn ganz an."]
         - page: 29
           plate: quadcopter-large-gear
           tray: 3649-71:4
-          hint: quadStatic quadFour added
-          text: ["Match the + of the 40-tooth gear to the 6L axle.\nSlide it straight on, level with the small gears.\nStop immediately if teeth meet tip to tip.", "Rett + på 40-tannshjulet etter 6L-akselen.\nSkyv det rett inn i flukt med de små hjulene.\nStopp straks hvis tannspissene møtes.", "Совместите + шестерни на 40 зубьев с осью 6L.\nНадвиньте её прямо вровень с малыми шестернями.\nЕсли зубья упрутся вершинами, сразу остановитесь.", "Richte das + des 40er-Rads an der 6L-Achse aus.\nSchiebe es gerade und bündig zu den kleinen Rädern auf.\nWenn Zahnspitzen aufeinandertreffen, sofort aufhören."]
+          hint: quadFour
+          text: ["Slide the 40-tooth gear onto the 6L axle, level with the small gears.\nIf teeth meet tip to tip, turn the red motor hub a little and try again.", "Skyv tannhjulet med 40 tenner på 6L-akselen, i flukt med de små.\nMøtes tannspissene, drei det røde motornavet litt og prøv igjen.", "Наденьте шестерню на 40 зубьев на ось 6L вровень с малыми.\nЕсли зубья упёрлись вершинами, чуть поверните красную ступицу мотора и попробуйте снова.", "Schiebe das Zahnrad mit 40 Zähnen auf die 6L-Achse, bündig zu den kleinen.\nTreffen Zahnspitzen aufeinander, drehe die rote Motornabe ein wenig und versuche es erneut."]
         - page: 29
-          plate: quadcopter-retry
-          hint: quadStatic quadRepeat
-          text: ["If tips clash, pull the unmeshed 40-tooth gear completely off.\nRealign only the disconnected 6L axle to +.\nIf it will not slide on freely with blades still, leave it off.", "Ved tannkollisjon trekk det løse 40-tannshjulet helt av.\nRett bare den frakoblede 6L-akselen til +.\nLa hjulet være av hvis det ikke glir lett på med bladene i ro.", "Если зубья упираются, полностью снимите не вошедшую в зацепление шестерню на 40 зубьев.\nВыровняйте только свободную ось 6L в положение +.\nЕсли шестерня не надевается легко при неподвижных лопастях, оставьте её снятой.", "Bei Zahnkontakt das noch lose 40er-Rad ganz abziehen.\nRichte nur die entkoppelte 6L-Achse auf + aus.\nLass das Rad weg, falls es bei stillen Blättern nicht leicht aufgleitet."]
-        - page: 30
-          plate: quadcopter-support
-          hint: quadStatic quadBrace quadRepeat
-          text: ["Support the motor case on a firm pad about 24 mm high.\nCheck that the large gear clears both pad and table.\nRepeat from step 30 for the other three arms.", "Støtt motorhuset på et fast underlag omtrent 24 mm høyt.\nSjekk at det store tannhjulet går klar av både støtten og bordet.\nGjenta fra trinn 30 for de tre andre armene.", "Подоприте корпус мотора твёрдой подкладкой высотой около 24 мм.\nУбедитесь, что большая шестерня не касается ни подкладки, ни стола.\nПовторите с шага 30 для остальных трёх лучей.", "Stütze das Motorgehäuse auf einer festen, etwa 24 mm hohen Unterlage.\nPrüfe, ob das große Zahnrad weder Unterlage noch Tisch berührt.\nWiederhole ab Schritt 30 für die drei übrigen Arme."]
+          plate: quadcopter-finished-arm
+          hint: ''
+          text: ["Compare your arm with the picture.\nBuild three more, starting again at step 30.", "Sammenlign armen din med bildet.\nBygg tre til, og start på trinn 30 igjen.", "Сравните свой луч с рисунком.\nСоберите ещё три, начиная с шага 30.", "Vergleiche deinen Arm mit dem Bild.\nBaue drei weitere, wieder ab Schritt 30."]
     - title: ["Fit the arms", "Monter armene", "Установка лучей", "Arme befestigen"]
       steps:
         - page: 35
           plate: quadcopter-centre-locks
           tray: 48989-71:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Take one loose arm.\nFit a four-pin connector across the free short edge.", "Ta én løs arm.\nFest en kobling med fire pinner på den frie kortsiden.", "Возьмите один свободный луч.\nНа короткой стороне рамки поставьте соединитель с четырьмя штифтами.", "Nimm einen losen Arm.\nSetze einen Vierfachverbinder auf die freie kurze Seite."]
         - page: 35
           plate: quadcopter-red-lock
           tray: 32523-4:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Cover the free tips with the red beam.", "Dekk de ledige endene med den røde bjelken.", "Наденьте красную балку на свободные концы.", "Setze den roten Balken auf die freien Spitzen."]
         - page: 30
           plate: quadcopter-front-arm
-          hint: quadStatic quadBrace quadChanges added
-          text: ["Keep the screen up despite the view from below.\nFit a red-ended arm at ports 1–4.\nPress the lower pins into the holes beside the centre.", "Hold skjermen opp selv om bildet viser undersiden.\nSett en arm med rød ende ved portene 1–4.\nTrykk de nedre pinnene inn i hullene ved midten.", "Хотя вид снизу, держите экран сверху.\nПриставьте луч с красным концом к портам 1–4.\nВставьте нижние штифты по бокам от центра.", "Lass das Display trotz der Unteransicht oben.\nSetze einen Arm mit rotem Ende an die Anschlüsse 1–4.\nDrücke die unteren Stifte in die Löcher neben der Mitte."]
+          hint: added
+          text: ["Take an arm with a red end.\nPress its two lower pins into the front beam, at ports 1–4.\nUse the holes on either side of the middle hole.", "Ta en arm med rød ende.\nTrykk de to nedre pinnene inn i bjelken foran, ved portene 1–4.\nBruk hullene på hver side av midthullet.", "Возьмите луч с красным концом.\nВставьте два нижних штифта в переднюю балку, у портов 1–4.\nЗаймите отверстия по обе стороны от среднего.", "Nimm einen Arm mit rotem Ende.\nDrücke die zwei unteren Stifte in den vorderen Balken an den Anschlüssen 1–4.\nNimm die beiden Löcher neben dem mittleren."]
         - page: 32
           plate: quadcopter-left-arm
-          hint: quadStatic quadBrace quadChanges added
-          text: ["With the screen up and 1–4 nearest, find the left side.\nFit a plain arm there.\nUnderside view with the front arm hidden.", "Finn venstre side med skjermen opp og 1–4 mot deg.\nFest en arm uten rød bjelke der.\nUndersiden med fremre arm skjult.", "Найдите левый край, держа блок экраном вверх и портами 1–4 к себе.\nПоставьте там луч без красной балки.\nВид снизу, передний луч скрыт.", "Suche bei oben liegendem Display und 1–4 zu dir die linke Seite.\nBefestige dort einen Arm ohne roten Balken.\nUnteransicht ohne den vorderen Arm."]
+          hint: added
+          text: ["Turn ports 1–4 towards you.\nFit an arm without a red end on the left.\nUse the holes on either side of the middle hole.", "Vend portene 1–4 mot deg.\nFest en arm uten rød ende til venstre.\nBruk hullene på hver side av midthullet.", "Поверните порты 1–4 к себе.\nПоставьте слева луч без красного конца.\nЗаймите отверстия по обе стороны от среднего.", "Drehe die Anschlüsse 1–4 zu dir.\nSetze links einen Arm ohne rotes Ende an.\nNimm die beiden Löcher neben dem mittleren."]
         - page: 35
           plate: quadcopter-rear-lock
           tray: 48989-71:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Take one loose arm.\nFit a four-pin connector across the free short edge.", "Ta én løs arm.\nFest en kobling med fire pinner på den frie kortsiden.", "Возьмите один свободный луч.\nНа короткой стороне рамки поставьте соединитель с четырьмя штифтами.", "Nimm einen losen Arm.\nSetze einen Vierfachverbinder auf die freie kurze Seite."]
         - page: 35
           plate: quadcopter-rear-red
           tray: 32523-4:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Cover the free tips with the red beam.", "Dekk de ledige endene med den røde bjelken.", "Наденьте красную балку на свободные концы.", "Setze den roten Balken auf die freien Spitzen."]
         - page: 33
           plate: quadcopter-rear-arm
-          hint: quadStatic quadBrace quadChanges added
-          text: ["Underside view with earlier arms hidden.\nFit the other red-ended arm at ports A–D.", "Undersiden med de monterte armene skjult.\nFest den andre armen med rød ende ved portene A–D.", "Вид снизу, предыдущие лучи скрыты.\nУ портов A–D поставьте второй луч с красным концом.", "Unteransicht ohne die bisherigen Arme.\nSetze den zweiten Arm mit rotem Ende an die Anschlüsse A–D."]
+          hint: added
+          text: ["Fit the other arm with a red end at the rear, ports A–D.\nUse the holes on either side of the middle hole.", "Fest den andre armen med rød ende bak, ved portene A–D.\nBruk hullene på hver side av midthullet.", "Сзади, у портов A–D, поставьте второй луч с красным концом.\nЗаймите отверстия по обе стороны от среднего.", "Setze den zweiten Arm mit rotem Ende hinten an die Anschlüsse A–D.\nNimm die beiden Löcher neben dem mittleren."]
         - page: 31
           plate: quadcopter-right-arm
-          hint: quadStatic quadBrace quadChanges added
-          text: ["Underside view with earlier arms hidden.\nFit the last arm on the open side.\nSupport the four motors as you work.", "Undersiden med de monterte armene skjult.\nFest den siste armen på den ledige siden.\nStøtt de fire motorene under arbeidet.", "Вид снизу, предыдущие лучи скрыты.\nУстановите последний луч на свободной стороне.\nПридерживайте все четыре мотора.", "Unteransicht ohne die bisherigen Arme.\nSetze den letzten Arm an der freien Seite an.\nStütze alle vier Motoren ab."]
+          hint: added
+          text: ["Fit the last arm on the right.\nUse the holes on either side of the middle hole.", "Fest den siste armen til høyre.\nBruk hullene på hver side av midthullet.", "Поставьте последний луч справа.\nЗаймите отверстия по обе стороны от среднего.", "Setze den letzten Arm rechts an.\nNimm die beiden Löcher neben dem mittleren."]
         - page: 34
           plate: quadcopter-bridge-pins
           tray: 2780-0:4
-          hint: quadStatic quadBrace quadChanges added
-          text: ["Centre only, viewed from above.\nKeep all four arms in place.\nPut four black pins in the side frames.", "Bare midten sett ovenfra.\nLa alle fire armene sitte på.\nSett fire svarte pinner i siderammene.", "Показан только центр сверху.\nОставьте все четыре луча на месте.\nВставьте четыре чёрных штифта в боковые рамки.", "Nur die Mitte von oben.\nLass alle vier Arme montiert.\nStecke vier schwarze Stifte in die Seitenrahmen."]
+          hint: added
+          text: ["This picture shows only the middle, from above.\nPut two black pins in each side frame.", "Bildet viser bare midten, sett ovenfra.\nSett to svarte pinner i hver av siderammene.", "На рисунке только середина, вид сверху.\nВставьте по два чёрных штифта в каждую боковую рамку.", "Das Bild zeigt nur die Mitte von oben.\nStecke zwei schwarze Stifte in jeden Seitenrahmen."]
         - page: 36
           plate: quadcopter-bridge
           tray: 64178-71:1
-          hint: quadStatic quadBrace quadChanges added
-          text: ["Centre detail from above.\nLower the long frame over all four pins.", "Midten sett ovenfra.\nSenk den lange rammen over alle fire pinnene.", "Центр крупным планом сверху.\nОпустите длинную рамку на все четыре штифта.", "Mitte von oben im Detail.\nSenke den langen Rahmen auf alle vier Stifte."]
+          hint: added
+          text: ["Lower the long frame over all four pins.", "Senk den lange rammen over alle fire pinnene.", "Опустите длинную рамку на все четыре штифта.", "Senke den langen Rahmen auf alle vier Stifte."]
         - page: 36
           plate: quadcopter-red-stops
           tray: 32054-4:4
-          hint: quadStatic quadBrace quadChanges added
-          text: ["Centre detail from above.\nPush through the frame into both grey connectors.\nKeep the stops on top.", "Midten sett ovenfra.\nTrykk gjennom rammen og inn i begge grå koblinger.\nLa stoppene være øverst.", "Центр крупным планом сверху.\nВставьте через рамку в оба серых соединителя.\nОставьте упоры сверху.", "Mitte von oben im Detail.\nDrücke die Stifte durch den Rahmen in beide grauen Verbinder.\nDie Anschläge bleiben oben."]
+          hint: added
+          text: ["Push four red pins through the frame into both grey connectors.\nThe stops stay on top.", "Trykk fire røde pinner gjennom rammen og inn i begge grå koblinger.\nStoppene blir værende øverst.", "Вставьте четыре красных штифта через рамку в оба серых соединителя.\nУпоры остаются сверху.", "Drücke vier rote Stifte durch den Rahmen in beide grauen Verbinder.\nDie Anschläge bleiben oben."]
     - title: ["Gyro and final check", "Gyro og sluttkontroll", "Гироскоп и проверка", "Gyrosensor und Kontrolle"]
       steps:
         - page: 37
           plate: quadcopter-gyro-body
           tray: 99380-15:1
-          hint: quadStatic quadBrace quadChanges
+          hint: ''
           text: ["Build the gyro bracket on the table.\nFace the raised side plate towards you.", "Bygg gyrofestet på bordet.\nVend den opphøyde sideplaten mot deg.", "Соберите крепление гироскопа на столе.\nПоверните выступающую боковую пластину к себе.", "Baue den Gyrohalter auf dem Tisch.\nDrehe die erhöhte Seitenplatte zu dir."]
         - page: 37
           plate: quadcopter-gyro-pins
           tray: 6558-1:2
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Push both long ends through the sensor up to the collars.", "Før begge lange ender gjennom sensoren til kragene.", "Проденьте длинные концы через датчик до буртиков.", "Schiebe beide langen Enden bis zum Bund durch den Sensor."]
         - page: 38
           plate: quadcopter-first-cheek
           tray: 32316-71:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Centre a 5-hole beam on the two blue pins.", "Sentrer en bjelke med 5 hull på de blå pinnene.", "Наденьте по центру балку на 5 отверстий на синие штифты.", "Setze einen Balken mit 5 Löchern mittig auf die blauen Stifte."]
         - page: 38
           plate: quadcopter-first-pins
           tray: 2780-0:2
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Use the middle hole and the end nearest the socket.", "Bruk midthullet og enden nærmest kontakten.", "Займите среднее отверстие и ближайшее к разъёму крайнее.", "Nimm die Mitte und das Ende an der Buchse."]
         - page: 39
           plate: quadcopter-first-lock
           tray: 48989-71:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Press the connector onto the black pins.\nKeep its pegs vertical.", "Trykk koblingen på de svarte pinnene.\nHold tappene loddrett.", "Наденьте соединитель на чёрные штифты.\nЕго выступы направьте вверх и вниз.", "Drücke den Verbinder auf die schwarzen Stifte.\nSeine Zapfen stehen senkrecht."]
         - page: 39
           plate: quadcopter-first-cap
           tray: 32523-4:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Cover the top pegs with a red beam.", "Sett en rød bjelke på de øvre tappene.", "Наденьте красную балку на верхние выступы.", "Stecke einen roten Balken auf die oberen Zapfen."]
         - page: 40
           plate: quadcopter-last-cheek
           tray: 32316-71:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Centre a 5-hole beam on the two blue pins.", "Sentrer en bjelke med 5 hull på de blå pinnene.", "Наденьте по центру балку на 5 отверстий на синие штифты.", "Setze einen Balken mit 5 Löchern mittig auf die blauen Stifte."]
         - page: 40
           plate: quadcopter-last-pins
           tray: 2780-0:2
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Use the middle hole and the end nearest the socket.", "Bruk midthullet og enden nærmest kontakten.", "Займите среднее отверстие и ближайшее к разъёму крайнее.", "Nimm die Mitte und das Ende an der Buchse."]
         - page: 41
           plate: quadcopter-last-lock
           tray: 48989-71:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Press the connector onto the black pins.\nKeep its pegs vertical.", "Trykk koblingen på de svarte pinnene.\nHold tappene loddrett.", "Наденьте соединитель на чёрные штифты.\nЕго выступы направьте вверх и вниз.", "Drücke den Verbinder auf die schwarzen Stifte.\nSeine Zapfen stehen senkrecht."]
         - page: 41
           plate: quadcopter-last-cap
           tray: 32523-4:1
-          hint: quadStatic quadBrace quadChanges added
+          hint: added
           text: ["Cover the top pegs with a red beam.", "Sett en rød bjelke på de øvre tappene.", "Наденьте красную балку на верхние выступы.", "Stecke einen roten Balken auf die oberen Zapfen."]
         - page: 42
           plate: quadcopter-gyro
-          hint: quadStatic quadBrace quadChanges added
-          text: ["Rear detail with rails, other motors and rotors hidden.\nPoint the gyro socket towards the centre of the EV3.\nAt ports A–D, clip the four lower pegs into the rear frame.", "Utsnitt bak uten skinner, øvrige motorer og rotorer.\nVend kontakten på gyrosensoren mot midten av EV3.\nFest de fire nedre tappene i bakrammen ved A–D.", "Вид сзади без балок, остальных моторов и винтов.\nНаправьте разъём гироскопа к центру блока EV3.\nУ портов A–D вставьте четыре нижних выступа в заднюю рамку.", "Heckausschnitt ohne Schienen, andere Motoren und Rotoren.\nRichte die Buchse des Gyrosensors zur Mitte des EV3 aus.\nDrücke die vier unteren Zapfen in den hinteren Rahmen bei A–D."]
+          hint: added
+          text: ["This picture shows only the middle and the rear arm.\nPoint the gyro’s socket towards the middle of the EV3.\nPress the four lower pegs into the rear frame.", "Bildet viser bare midten og armen bak.\nVend kontakten på gyrosensoren mot midten av EV3.\nTrykk de fire nedre tappene inn i bakrammen.", "На рисунке только середина и задний луч.\nНаправьте разъём гироскопа к центру блока EV3.\nВставьте четыре нижних выступа в заднюю рамку.", "Das Bild zeigt nur die Mitte und den hinteren Arm.\nRichte die Buchse des Gyrosensors zur Mitte des EV3 aus.\nDrücke die vier unteren Zapfen in den hinteren Rahmen."]
         - page: 42
           plate: quadcopter-stationary
-          hint: quadStatic quadChannels quadBrace quadChanges
-          text: ["Rest the EV3 on its empty battery cover.\nCheck all four gears for floor clearance by eye.\nLeave the pads under any sagging arms.", "La EV3 hvile på dekselet til det tomme batterirommet.\nSjekk med øynene at alle fire tannhjul går klar av bordet.\nLa støttene stå under armer som siger.", "Поставьте EV3 на крышку пустого батарейного отсека.\nУбедитесь на глаз, что все четыре шестерни приподняты над столом.\nОставьте подпорки под провисающими лучами.", "Stelle den EV3 auf den Deckel des leeren Batteriefachs.\nPrüfe mit den Augen den Bodenabstand aller vier Zahnräder.\nLass die Stützen unter durchhängenden Armen."]
+          hint: ''
+          text: ["Stand the EV3 on its battery cover.\nIf a large gear touches the table, push that arm’s pins fully in.\nThis is a display model. Leave it unplugged and do not turn the blades.", "La EV3 stå på batteridekselet.\nHvis et stort tannhjul tar borti bordet, trykk pinnene på den armen helt inn.\nDette er en utstillingsmodell. Ikke koble den til, og ikke drei bladene.", "Поставьте EV3 на крышку батарейного отсека.\nЕсли большая шестерня касается стола, вставьте штифты этого луча до упора.\nЭто модель для показа. Не подключайте её и не вращайте лопасти.", "Stelle den EV3 auf den Batteriedeckel.\nBerührt ein großes Zahnrad den Tisch, drücke die Stifte dieses Arms ganz hinein.\nDas ist ein Ausstellungsmodell. Schließe nichts an und drehe die Blätter nicht."]
 
 quadcopter/controller:
   credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LDraw CC BY 2.0 / 4.0"]
@@ -4274,227 +4232,222 @@ quadcopter/controller:
         - page: 2
           plate: quadcopter-controller-stand
           tray: 95646-15:1
-          hint: quadControls quadChanges
-          text: ["Close the second EV3’s empty battery compartment.\nHave a helper support the EV3 from below throughout the build.\nFace ports 1–4 towards you.", "Lukk det tomme batterirommet på den andre EV3-klossen.\nLa en hjelper støtte EV3 nedenfra under hele byggingen.\nVend portene 1–4 mot deg.", "Закройте пустой батарейный отсек второго EV3.\nПусть помощник держит EV3 снизу до конца сборки.\nНаправьте порты 1–4 к себе.", "Schließe das leere Batteriefach des zweiten EV3.\nEin Helfer stützt den EV3 beim gesamten Bau von unten.\nRichte die Anschlüsse 1–4 zu dir."]
+          hint: quadStatic
+          text: ["Take the second EV3. Leave the batteries out and fit its cover.\nTurn ports 1–4 towards you.\nThe model cannot stand alone. Hold it or lay it down as you build.", "Ta den andre EV3-klossen. La batteriene være ute og sett på dekselet.\nVend portene 1–4 mot deg.\nModellen kan ikke stå alene. Hold den eller legg den ned mens du bygger.", "Возьмите второй EV3. Не вставляйте батарейки, закройте крышку.\nПоверните порты 1–4 к себе.\nМодель не стоит сама. Во время сборки держите её или кладите на стол.", "Nimm den zweiten EV3. Lass die Batterien weg und schließe den Deckel.\nDrehe die Anschlüsse 1–4 zu dir.\nDas Modell steht nicht allein. Halte es beim Bauen oder lege es hin."]
         - page: 3
           plate: quadcopter-controller-side-pins
           tray: 43093-1:1 2780-0:3
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Use the two lower holes in each right corner.\nLeave the blue cross pointing out at the numbered end.", "Bruk de to nederste hullene i hvert høyre hjørne.\nLa det blå krysset peke ut ved tallene.", "Справа в обоих углах займите два нижних отверстия.\nСиний крест направьте наружу со стороны цифр.", "Nimm an beiden rechten Ecken die unteren zwei Löcher.\nDas blaue Kreuz zeigt an der Zahlenseite nach außen."]
         - page: 3
           plate: quadcopter-controller-legs
           tray: 32271-71:1 32525-71:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Fit the bent beam by the numbers with its tip pointing back.\nHang the straight beam by the letters.\nLeave the bottom of the straight beam free.", "Fest vinkelbjelken ved tallene med spissen bakover.\nHeng den rette bjelken ved bokstavene.\nLa den rette bjelken være løs nederst.", "Поставьте угловую балку у цифр, загнув конец назад.\nПрямую балку закрепите у букв.\nОставьте нижний конец прямой балки свободным.", "Befestige den Winkelbalken an den Zahlen mit der Spitze nach hinten.\nHänge den geraden Balken an der Buchstabenseite ein.\nLass das untere Ende des geraden Balkens frei."]
         - page: 4
           plate: quadcopter-controller-diagonal-pins
           tray: 2780-0:1 43093-1:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Black pin at the bend.\nBlue cross into the tip.", "Svart pinne i bøyen.\nBlått kryss i spissen.", "Чёрный штифт в сгиб.\nСиний крест в конец.", "Schwarzer Stift am Knick.\nBlaues Kreuz in die Spitze."]
         - page: 4
           plate: quadcopter-controller-diagonal
           tray: 32525-71:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Count from the numbered end.\nUse holes 3 and 5.", "Tell fra enden ved tallene.\nBruk hull 3 og 5.", "Считайте от края у цифр.\nЗаймите отверстия 3 и 5.", "Zähle vom Ende bei den Zahlen.\nNimm Loch 3 und 5."]
         - page: 5
           plate: quadcopter-controller-crossbar
           tray: 41239-71:1
-          hint: quadControls quadChanges
-          text: ["Use the 13-hole crossbar as a handgrip.\nKeep the weight off the grip.", "Bruk tverrbjelken med 13 hull som håndtak.\nIkke la modellen hvile på håndtaket.", "Поперечина на 13 отверстий послужит ручкой.\nНе ставьте пульт на ручку.", "Der Querbalken mit 13 Löchern dient als Griff.\nStütze das Modell nie auf dem Griff ab."]
+          hint: ''
+          text: ["Take a 13-hole beam for the grip.", "Ta en bjelke med 13 hull til håndtaket.", "Возьмите балку на 13 отверстий для ручки.", "Nimm einen Balken mit 13 Löchern für den Griff."]
         - page: 5
           plate: quadcopter-controller-corners
           tray: 55615-71:2
-          hint: quadControls quadChanges added
-          text: ["Use the second and fourth holes from each end.\nPoint the other pegs outwards.", "Rett midthullet i hvert hjørne mot den svarte pinnen.\nLa de andre tappene peke utover.", "Используйте вторые и четвёртые отверстия от краёв.\nОстальные выступы направьте наружу.", "Nimm das zweite und vierte Loch von jedem Ende.\nDie übrigen Zapfen zeigen nach außen."]
+          hint: added
+          text: ["Use the second and fourth holes from each end.\nPoint the other pegs outwards.", "Bruk andre og fjerde hull fra hver ende.\nLa de andre tappene peke utover.", "Используйте вторые и четвёртые отверстия от краёв.\nОстальные выступы направьте наружу.", "Nimm das zweite und vierte Loch von jedem Ende.\nDie übrigen Zapfen zeigen nach außen."]
         - page: 5
           plate: quadcopter-controller-crossbar-fit
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Count from the lower end of the sloping beam.\nClip the grip into holes 1 and 3.", "Tell fra nedre ende av den skrå bjelken.\nFest håndtaket i hull 1 og 3.", "Считайте от нижнего конца наклонной балки.\nВставьте штифты ручки в отверстия 1 и 3.", "Zähle vom unteren Ende des schrägen Balkens.\nSetze die beiden Zapfen des Griffs in Loch 1 und 3."]
         - page: 6
           plate: quadcopter-controller-far-pins
           tray: 43093-1:1 2780-0:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Repeat on the left by the numbers.\nKeep the top hole free.", "Gjenta til venstre ved tallene.\nHold øverste hull åpent.", "Повторите слева у цифр.\nВерхнее отверстие оставьте пустым.", "Wiederhole es links bei den Zahlen.\nLass das oberste Loch frei."]
         - page: 6
           plate: quadcopter-controller-far-leg
           tray: 32271-71:1
-          hint: quadControls quadChanges added
-          text: ["Point the bent tip towards the crossbar.", "La den bøyde spissen peke mot tverrbjelken.", "Загнутый конец направьте к поперечине.", "Richte die Spitze zum Querbalken."]
+          hint: added
+          text: ["Point the bent tip towards the grip.", "La den bøyde spissen peke mot håndtaket.", "Загнутый конец направьте к ручке.", "Richte die Spitze zum Griff."]
         - page: 6
           plate: quadcopter-controller-far-brace
           tray: 2780-0:1 43093-1:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Fit the black pin at the bend.\nPush the blue cross into the tip.", "Sett den svarte pinnen i vinkelen.\nTrykk det blå krysset inn i spissen.", "Чёрный штифт в сгиб.\nСиний крест вставьте в конец.", "Stecke den schwarzen Stift an den Knick.\nDrücke das blaue Kreuz in die Spitze."]
         - page: 6
           plate: quadcopter-controller-other-slope
           tray: 32525-71:1
-          hint: quadControls quadChanges added
-          text: ["Start holes 3 and 5 from the top on the two pins.\nAlign holes 1 and 3 from below with the grip.\nPress all four tips home together.", "Før hull 3 og 5 ovenfra litt inn på pinnene.\nRett hull 1 og 3 nedenfra mot grepet.\nTrykk alle fire tappene inn samtidig.", "Наденьте балку на два штифта отверстиями 3 и 5 сверху, не до конца.\nСовместите отверстия 1 и 3 снизу с рукояткой.\nВдавите все четыре конца вместе.", "Setze die Löcher 3 und 5 von oben leicht auf die Stifte.\nRichte die Löcher 1 und 3 von unten am Griff aus.\nDrücke alle vier Spitzen zusammen hinein."]
+          hint: added
+          text: ["Start holes 3 and 5 from the top on the two pins.\nAlign holes 1 and 3 from below with the grip.\nPress all four tips home together.", "Før hull 3 og 5 ovenfra litt inn på pinnene.\nRett hull 1 og 3 nedenfra mot håndtaket.\nTrykk alle fire tappene inn samtidig.", "Наденьте балку на два штифта отверстиями 3 и 5 сверху, не до конца.\nСовместите отверстия 1 и 3 снизу с ручкой.\nВдавите все четыре конца вместе.", "Setze die Löcher 3 und 5 von oben leicht auf die Stifte.\nRichte die Löcher 1 und 3 von unten am Griff aus.\nDrücke alle vier Spitzen zusammen hinein."]
     - title: ["Medium motor and crank", "Mellomstor motor og sveiv", "Средний мотор и рукоятка", "Mittlerer Motor und Kurbel"]
       steps:
         - page: 7
           plate: quadcopter-controller-crank-motor
           tray: 99455-15:1
-          hint: quadControls quadFork
-          text: ["Hold the loose medium motor with its red hub facing up.\nLine up its + with the straight sides of the case.\nIf it resists, omit the crank in steps 18–21.", "Hold den løse mellomstore motoren med det røde navet opp.\nRett + etter de rette sidene på huset.\nHopp over sveiven i trinn 18–21 ved motstand.", "Держите отдельный средний мотор красной ступицей вверх.\nВыровняйте + по прямым граням корпуса.\nПри сопротивлении пропустите сборку кривошипа на шагах 18–21.", "Halte den losen mittleren Motor mit der roten Nabe nach oben.\nRichte das + an den geraden Gehäuseseiten aus.\nLass bei Widerstand die Kurbel in den Schritten 18–21 weg."]
+          hint: ''
+          text: ["Take the medium motor, red hub up.", "Ta den mellomstore motoren med det røde navet opp.", "Возьмите средний мотор красной ступицей вверх.", "Nimm den mittleren Motor, rote Nabe nach oben."]
         - page: 8
           plate: quadcopter-controller-fork
           tray: 32525-71:1
-          hint: quadControls quadFork added
-          text: ["Hold an 11-hole beam between the fork arms.\nAlign the top three holes.", "Hold en bjelke med 11 hull i gaffelen.\nRett inn de tre øverste hullene.", "Вставьте балку на 11 отверстий между щеками вилки.\nСовместите три верхних отверстия.", "Halte einen Balken mit 11 Löchern in die Gabel.\nRichte die obersten drei Löcher aus."]
-        - page: 8
+          hint: added
+          text: ["Hold an 11-hole beam between the fork arms.\nLine up its top two holes with the cross and the bottom hole of the fork.", "Hold en bjelke med 11 hull i gaffelen.\nRett de to øverste hullene mot krysset og det nederste hullet i gaffelen.", "Вставьте балку на 11 отверстий между щеками вилки.\nСовместите два её верхних отверстия с крестом и нижним отверстием вилки.", "Halte einen Balken mit 11 Löchern in die Gabel.\nRichte seine zwei obersten Löcher auf das Kreuz und das untere Gabelloch aus."]
+        - page: 10
           plate: quadcopter-controller-fork-axle
           tray: 4519-71:1
-          hint: quadControls quadFork added
+          hint: added
           text: ["Insert a 3L axle through the middle cross.\nSeat both ends flush.", "Sett en 3L-aksel i det midterste krysset.\nBegge ender skal ligge i flukt.", "Вставьте ось 3L в средний крест.\nОба конца заподлицо.", "Schiebe eine 3L-Achse durch das mittlere Kreuz.\nBeide Enden schließen bündig ab."]
         - page: 8
           plate: quadcopter-controller-fork-pins
           tray: 2780-0:1 6558-1:1
-          hint: quadControls quadFork added
-          text: ["Fit the black pin beside the hub.\nPush the long blue end through the top fork hole into the beam.", "Sett den svarte pinnen ved navet.\nSkyv den lange blå enden gjennom øverste gaffelhull inn i bjelken.", "Вставьте чёрный штифт у ступицы.\nДлинный конец синего штифта вставьте через верхнее отверстие вилки в балку.", "Setze den schwarzen Stift neben die Nabe.\nSchiebe das lange blaue Ende durch das obere Gabelloch in den Balken."]
+          hint: added
+          text: ["Fit a black pin in the top hole of the fork.\nPush the long end of a blue pin through the bottom hole into the beam.", "Sett en svart pinne i det øverste hullet i gaffelen.\nSkyv den lange enden av en blå pinne gjennom det nederste hullet og inn i bjelken.", "Вставьте чёрный штифт в верхнее отверстие вилки.\nДлинный конец синего штифта вставьте через нижнее отверстие в балку.", "Setze einen schwarzen Stift ins obere Gabelloch.\nSchiebe das lange Ende eines blauen Stifts durch das untere Loch in den Balken."]
         - page: 9
           plate: quadcopter-controller-mount
-          hint: quadControls quadFork added
-          text: ["Keep supporting the EV3 underneath.\nSeat both pins on the left by the letters.\nLet the beam hang straight with its lower end free.", "Støtt fortsatt EV3 nedenfra.\nSett begge pinnene til venstre ved bokstavene.\nLa bjelken henge rett ned med nedre ende fri.", "Продолжайте поддерживать EV3 снизу.\nВставьте оба штифта слева у буквенных портов.\nПусть балка висит вертикально, нижний конец свободен.", "Stütze den EV3 weiter von unten.\nSetze beide Stifte links bei den Buchstaben ein.\nLass den Balken mit freiem unterem Ende senkrecht hängen."]
-        - page: 10
+          hint: added
+          text: ["Fit the motor on the left by the letters.\nUse the top and bottom holes of the corner.\nThe beam hangs down freely.", "Fest motoren til venstre ved bokstavene.\nBruk øverste og nederste hull i hjørnet.\nBjelken henger fritt ned.", "Установите мотор слева, у букв.\nЗаймите верхнее и нижнее отверстия угла.\nБалка свободно висит.", "Setze den Motor links bei den Buchstaben an.\nNimm das oberste und das unterste Loch der Ecke.\nDer Balken hängt frei nach unten."]
+        - page: 11
           plate: quadcopter-controller-crank
-          tray: 32062-4:1
-          hint: quadControls quadFork added
-          text: ["If the + is skewed, skip to step 22.\nUse a red 2L axle in the shallow hub.\nLeave 1L above it.", "Gå til trinn 22 hvis + står skjevt.\nBruk en rød 2L-aksel i det grunne navet.\nLa 1L stå opp.", "Если + перекошен, перейдите к шагу 22.\nВ неглубокую ступицу вставьте красную ось 2L.\nОставьте снаружи 1L.", "Steht das + schief, gehe zu Schritt 22.\nSetze eine rote 2L-Achse in die flache Nabe.\nOben bleibt 1L frei."]
+          tray: 4519-71:1
+          hint: added
+          text: ["Push a 3L axle into the red hub.\nLeave 2L above it.", "Skyv en 3L-aksel inn i det røde navet.\nLa 2L stå over det.", "Вставьте ось 3L в красную ступицу.\nОставьте снаружи 2L.", "Schiebe eine 3L-Achse in die rote Nabe.\nOben bleiben 2L frei."]
         - page: 11
           plate: quadcopter-controller-first-block
-          tray: 32184-0:1
-          hint: quadControls quadFork added
-          text: ["Fit the lower crank block towards the letters.\nDark grey blocks of the same shape also fit.\nIf it will not seat straight, skip the crank and go to step 22.", "Fest nedre sveivkloss mot bokstavene.\nMørkegrå klosser med samme form passer også.\nHvis den ikke sitter rett, hopp over sveiven og gå til trinn 22.", "Установите нижний блок кривошипа в сторону букв.\nТёмно-серые блоки такой же формы тоже подойдут.\nЕсли блок не садится прямо, пропустите кривошип и перейдите к шагу 22.", "Richte den unteren Kurbelblock zu den Buchstaben.\nDunkelgraue Blöcke derselben Form passen auch.\nSitzt er schief, lass die Kurbel weg und gehe zu Schritt 22."]
-        - page: 11
-          plate: quadcopter-controller-crank-pin
-          tray: 4519-71:1
-          hint: quadControls quadFork added
-          text: ["Insert a 3L axle flush with the underside of the free end.", "Sett en 3L-aksel i den ledige enden i flukt med undersiden.", "Вставьте ось 3L в свободный конец заподлицо с нижней гранью.", "Schiebe eine 3L-Achse am freien Ende unten bündig ein."]
+          tray: 42003-72:1
+          hint: added
+          text: ["Slide a block onto the axle, down to the hub.\nPoint it over the EV3.", "Skyv en kloss på akselen, helt ned til navet.\nLa den peke inn over EV3.", "Наденьте блок на ось до самой ступицы.\nНаправьте его в сторону EV3.", "Schiebe einen Block auf die Achse bis zur Nabe.\nEr zeigt über den EV3."]
         - page: 11
           plate: quadcopter-controller-second-block
-          tray: 32184-0:1
-          hint: quadControls quadFork added
-          text: ["Point the upper block the same way as the lower one.\nSeat it flush with the tip.\nCheck for a 1L gap between blocks.", "La den øvre klossen peke samme vei som den nedre.\nSett den i flukt med tuppen.\nSjekk at avstanden mellom klossene er 1L.", "Направьте верхний блок туда же, куда и нижний.\nНаденьте вровень с концом оси.\nПроверьте зазор 1L между блоками.", "Der obere Block zeigt in dieselbe Richtung wie der untere.\nSetze ihn bündig mit der Spitze auf.\nPrüfe den Abstand von 1L zwischen den Blöcken."]
+          tray: 42003-72:1
+          hint: added
+          text: ["Slide on the second block, pointing the other way.\nIts top is flush with the axle.", "Skyv på den andre klossen i motsatt retning.\nToppen er i flukt med akselen.", "Наденьте второй блок в противоположную сторону.\nЕго верх заподлицо с концом оси.", "Schiebe den zweiten Block entgegengesetzt auf.\nEr schließt oben bündig mit der Achse ab."]
     - title: ["Touch sensors", "Trykksensorer", "Датчики касания", "Berührungssensoren"]
       steps:
         - page: 12
           plate: quadcopter-controller-control-frame
           tray: 64178-71:1
-          hint: quadControls quadFrame
-          text: ["Keep the EV3 supported while you work.\nLay the large frame flat on the table.", "Hold EV3 støttet mens du arbeider.\nLegg den store rammen flatt på bordet.", "Пусть помощник по-прежнему поддерживает EV3.\nПоложите большую рамку на стол плашмя.", "Lass den EV3 weiter halten.\nLege den großen Rahmen flach auf den Tisch."]
+          hint: ''
+          text: ["Lay the large frame flat on the table.", "Legg den store rammen flatt på bordet.", "Положите большую рамку на стол плашмя.", "Lege den großen Rahmen flach auf den Tisch."]
         - page: 13
           plate: quadcopter-controller-red-inner
           tray: 32523-4:1
-          hint: quadControls quadChanges
+          hint: ''
           text: ["Take a red beam for the numbered end.", "Ta en rød bjelke til enden ved tallene.", "Для стороны с цифрами возьмите красную балку.", "Nimm einen roten Balken für die Zahlenseite."]
         - page: 14
           plate: quadcopter-controller-red-pin
           tray: 6558-1:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Short end into the outermost hole.", "Kort ende i ytterste hull.", "Короткий конец в крайнее отверстие.", "Kurzes Ende ins äußerste Loch."]
         - page: 14
           plate: quadcopter-controller-buttons
           tray: 95648-15:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Slide the touch sensor onto the pin with its button towards the free end.", "Tre trykksensoren på pinnen med knappen mot den ledige enden.", "Наденьте датчик касания на штифт кнопкой к свободному концу.", "Schiebe den Berührungssensor mit dem Knopf zum freien Ende auf den Stift."]
         - page: 15
           plate: quadcopter-controller-red-outer
           tray: 32523-4:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Fit a matching beam on the other side.", "Fest en lik bjelke på motsatt side.", "С другой стороны наденьте такую же балку.", "Setze einen gleichen Balken auf die andere Seite."]
         - page: 16
           plate: quadcopter-controller-red-fit
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Lift the unit into the frame from below, button inwards.\nHold the centre holes in line.", "Løft enheten inn i rammen nedenfra med knappen innover.\nHold midthullene på linje.", "Поднимите узел снизу в рамку кнопкой внутрь.\nСовместите центральные отверстия.", "Hebe die Einheit von unten mit dem Knopf nach innen in den Rahmen.\nHalte die mittleren Löcher in einer Linie."]
         - page: 16
           plate: quadcopter-controller-red-axle
           tray: 32073-71:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Pass a 5L axle through both walls and the sensor.\nSeat it flush.", "Skyv en 5L-aksel gjennom begge vegger og sensoren.\nEndene skal ligge i flukt.", "Проденьте ось 5L через обе стенки и датчик.\nКонцы заподлицо.", "Schiebe eine 5L-Achse durch beide Wände und den Sensor.\nDie Enden schließen bündig ab."]
         - page: 16
           plate: quadcopter-controller-red-pins
           tray: 6558-1:1 32054-4:1
-          hint: quadControls quadFrame added
+          hint: added
           text: ["Insert the long blue end through the frame and inner beam.\nPush the red stop pin in from the opposite side.\nThe short blue tip faces the EV3.", "Sett den lange blå enden gjennom rammen og den indre bjelken.\nTrykk den røde stopptappen inn fra motsatt side.\nDen korte blå enden vender mot EV3.", "Проденьте длинный конец синего штифта через рамку и внутреннюю балку.\nС другой стороны вставьте красный штифт с упором.\nКороткий синий конец обращён к EV3.", "Schiebe das lange blaue Ende durch Rahmen und inneren Balken.\nDrücke den roten Anschlagstift von der Gegenseite hinein.\nDas kurze blaue Ende zeigt zum EV3."]
         - page: 13
           plate: quadcopter-controller-green-inner
           tray: 32523-2:1
-          hint: quadControls quadChanges
+          hint: ''
           text: ["Take a green beam for the lettered end.", "Ta en grønn bjelke til enden ved bokstavene.", "Для стороны с буквами возьмите зелёную балку.", "Nimm einen grünen Balken für die Buchstabenseite."]
         - page: 17
           plate: quadcopter-controller-green-pin
           tray: 6558-1:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Short end into the outermost hole.", "Kort ende i ytterste hull.", "Короткий конец в крайнее отверстие.", "Kurzes Ende ins äußerste Loch."]
         - page: 17
           plate: quadcopter-controller-second-button
           tray: 95648-15:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Slide the touch sensor onto the pin with its button towards the free end.", "Tre trykksensoren på pinnen med knappen mot den ledige enden.", "Наденьте датчик касания на штифт кнопкой к свободному концу.", "Schiebe den Berührungssensor mit dem Knopf zum freien Ende auf den Stift."]
         - page: 18
           plate: quadcopter-controller-green-outer
           tray: 32523-2:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Fit a matching beam on the other side.", "Fest en lik bjelke på motsatt side.", "С другой стороны наденьте такую же балку.", "Setze einen gleichen Balken auf die andere Seite."]
         - page: 19
           plate: quadcopter-controller-green-fit
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Lift the unit into the frame from below, button inwards.\nHold the centre holes in line.", "Løft enheten inn i rammen nedenfra med knappen innover.\nHold midthullene på linje.", "Поднимите узел снизу в рамку кнопкой внутрь.\nСовместите центральные отверстия.", "Hebe die Einheit von unten mit dem Knopf nach innen in den Rahmen.\nHalte die mittleren Löcher in einer Linie."]
         - page: 19
           plate: quadcopter-controller-green-axle
           tray: 32073-71:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Pass a 5L axle through both walls and the sensor.\nSeat it flush.", "Skyv en 5L-aksel gjennom begge vegger og sensoren.\nEndene skal ligge i flukt.", "Проденьте ось 5L через обе стенки и датчик.\nКонцы заподлицо.", "Schiebe eine 5L-Achse durch beide Wände und den Sensor.\nDie Enden schließen bündig ab."]
         - page: 19
           plate: quadcopter-controller-green-pins
           tray: 6558-1:1 32054-4:1
-          hint: quadControls quadFrame added
+          hint: added
           text: ["Insert the long blue end through the frame and inner beam.\nPush the red stop pin in from the opposite side.\nThe short blue tip faces the EV3.", "Sett den lange blå enden gjennom rammen og den indre bjelken.\nTrykk den røde stopptappen inn fra motsatt side.\nDen korte blå enden vender mot EV3.", "Проденьте длинный конец синего штифта через рамку и внутреннюю балку.\nС другой стороны вставьте красный штифт с упором.\nКороткий синий конец обращён к EV3.", "Schiebe das lange blaue Ende durch Rahmen und inneren Balken.\nDrücke den roten Anschlagstift von der Gegenseite hinein.\nDas kurze blaue Ende zeigt zum EV3."]
     - title: ["Lever and discs", "Spak og skiver", "Рычаг и диски", "Hebel und Scheiben"]
       steps:
         - page: 20
           plate: quadcopter-controller-lever
           tray: 87082-71:1
-          hint: quadControls quadChanges
+          hint: ''
           text: ["Take the double pin with a side eye.", "Ta dobbeltpinnen med et hull på siden.", "Возьмите двойной штифт с поперечным отверстием.", "Nimm den Doppelstift mit seitlicher Öse."]
         - page: 20
           plate: quadcopter-controller-sleeves
           tray: 62462-71:2
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Press a round sleeve onto each end.", "Trykk en rund hylse på hver ende.", "Наденьте круглую муфту на каждый конец.", "Drücke je eine runde Hülse auf beide Enden."]
         - page: 20
-          plate: quadcopter-controller-pivot
-          tray: 3713-71:2
-          hint: quadControls quadChanges
-          text: ["Set out the two bushes and the lever in this order.\nKeep the lever upright with the eye facing sideways.\nFit one piece at a time in steps 40–41.", "Legg de to foringene og spaken i denne rekkefølgen.\nHold spaken loddrett med hullet mot siden.\nMonter én del om gangen i trinn 40–41.", "Разложите обе втулки и рычаг в таком порядке.\nДержите рычаг вертикально, отверстием вбок.\nСтавьте по одной детали на шагах 40–41.", "Lege die beiden Buchsen und den Hebel in dieser Reihenfolge bereit.\nHalte den Hebel senkrecht mit der Öffnung zur Seite.\nBaue in den Schritten 40–41 jeweils ein Teil ein."]
-        - page: 20
           plate: quadcopter-controller-pivot-start
-          tray: 32073-71:1
-          hint: quadControls quadChanges added
-          text: ["Start the 5L axle through the near wall at the centre.\nFeed it through the first bush.\nStop at the inner face of that bush.", "Før 5L-akselen inn i midthullet på nærmeste side.\nFør den gjennom den første foringen.\nStopp ved innsiden av foringen.", "Вставьте ось 5L в среднее отверстие ближней стенки.\nПроденьте её в первую втулку.\nОстановитесь у внутреннего края втулки.", "Stecke die 5L-Achse ins mittlere Loch der nahen Seitenwand.\nSchiebe sie durch die erste Buchse.\nHalte an der Innenseite dieser Buchse an."]
+          tray: 3713-71:1 32073-71:1
+          hint: added
+          text: ["Hold a bush inside the frame, at the middle hole.\nPush a 5L axle through the wall into the bush.\nStop when it is flush with the bush.", "Hold en foring inne i rammen ved midthullet.\nSkyv en 5L-aksel gjennom veggen og inn i foringen.\nStopp når den er i flukt med foringen.", "Держите втулку внутри рамки у среднего отверстия.\nВставьте ось 5L через стенку во втулку.\nОстановитесь вровень с краем втулки.", "Halte eine Buchse innen an das mittlere Loch des Rahmens.\nSchiebe eine 5L-Achse durch die Wand in die Buchse.\nHalte an, wenn sie bündig mit der Buchse ist."]
+        - page: 20
+          plate: quadcopter-controller-pivot
+          hint: added
+          text: ["Lower the lever into the frame, its eye next to the bush.\nPush the axle through the eye.", "Senk spaken ned i rammen med øyet inntil foringen.\nSkyv akselen gjennom øyet.", "Опустите рычаг в рамку, ушком к втулке.\nПроденьте ось через ушко.", "Senke den Hebel in den Rahmen, die Öse an der Buchse.\nSchiebe die Achse durch die Öse."]
         - page: 20
           plate: quadcopter-controller-pivot-axle
-          hint: quadControls quadPath added
-          text: ["Feed the axle through the lever eye.\nThread the second bush onto it.\nPush through the far wall until both ends are flush.", "Før akselen gjennom øyet på spaken.\nTre den andre foringen på akselen.\nSkyv gjennom den andre veggen til begge ender er i flukt.", "Проденьте ось в ушко рычага.\nНаденьте вторую втулку.\nПроденьте ось через дальнюю стенку вровень с обоими краями.", "Schiebe die Achse durch die Hebelöse.\nFädle die zweite Buchse auf.\nSchiebe sie durch die andere Wand, bis beide Enden bündig sind."]
+          tray: 3713-71:1
+          hint: added
+          text: ["Hold the second bush between the lever and the far wall.\nPush the axle on until both ends are flush.", "Hold den andre foringen mellom spaken og den andre veggen.\nSkyv akselen videre til begge ender er i flukt.", "Держите вторую втулку между рычагом и дальней стенкой.\nПродвиньте ось, пока оба конца не станут заподлицо.", "Halte die zweite Buchse zwischen Hebel und hinterer Wand.\nSchiebe die Achse weiter, bis beide Enden bündig sind."]
         - page: 21
           plate: quadcopter-controller-disc-pin
           tray: 43093-1:1
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Push the round end into the top sleeve.", "Trykk den runde enden inn i øvre hylse.", "Вставьте круглый конец в верхнюю муфту.", "Drücke das runde Ende in die obere Hülse."]
         - page: 21
           plate: quadcopter-controller-discs
           tray: 4185a-72:2
-          hint: quadControls quadChanges added
+          hint: added
           text: ["Stack both discs on the cross end.", "Tre begge skivene på kryssenden.", "Наденьте оба диска на крестовину.", "Stecke beide Scheiben auf das Kreuzende."]
         - page: 12
           plate: quadcopter-controller-controls
-          hint: quadControls quadFrame added
-          text: ["Have a helper hold the EV3 from below, screen up.\nRed by the numbers, green by the letters.\nSeat both blue pins in the top row on the right.", "Be noen holde EV3 nedenfra med skjermen opp.\nRødt ved tallene og grønt ved bokstavene.\nSett begge blå pinner i øverste rad til høyre.", "Попросите помощника держать EV3 снизу экраном вверх.\nКрасный край к цифрам, зелёный к буквам.\nВставьте оба синих штифта в верхний ряд справа.", "Lass jemanden den EV3 von unten halten, Display nach oben.\nRot zu den Zahlen, Grün zu den Buchstaben.\nStecke beide blauen Stifte rechts in die oberste Reihe."]
+          hint: added
+          text: ["Red by the numbers, green by the letters.\nSeat both blue pins in the top row on the right.", "Rødt ved tallene og grønt ved bokstavene.\nSett begge blå pinner i øverste rad til høyre.", "Красный край к цифрам, зелёный к буквам.\nВставьте оба синих штифта в верхний ряд справа.", "Rot zu den Zahlen, Grün zu den Buchstaben.\nStecke beide blauen Stifte rechts in die oberste Reihe."]
         - page: 21
           plate: quadcopter-controller-rest
-          hint: quadControls quadChanges
-          text: ["Support the EV3 and grip in both hands.\nKeep the lever centred.\nLeave the crank still, clear of the EV3.", "Hold EV3 og håndtaket med begge hender.\nHold spaken i midten.\nLa sveiven stå stille uten å berøre EV3.", "Держите пульт двумя руками за EV3 и ручку.\nОставьте рычаг по центру.\nОставьте кривошип неподвижным, с зазором до EV3.", "Halte den EV3 und den Griff mit beiden Händen.\nLass den Hebel mittig.\nLass die Kurbel stillstehen, mit Abstand zum EV3."]
+          hint: ''
+          text: ["Hold it by the grip, or lay it down.\nKeep the lever in the middle.\nThis is a display model. Leave it unplugged.", "Hold den i håndtaket, eller legg den ned.\nLa spaken stå i midten.\nDette er en utstillingsmodell. Ikke koble den til.", "Держите модель за ручку или положите её.\nОставьте рычаг посередине.\nЭто модель для показа. Не подключайте её.", "Halte es am Griff oder lege es hin.\nDer Hebel bleibt in der Mitte.\nDas ist ein Ausstellungsmodell. Schließe nichts an."]
 
 wytch3:
   credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · New captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Новые подписи · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Neue Bildtexte · CC BY-NC-SA 4.0"]

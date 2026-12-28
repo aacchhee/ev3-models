@@ -4,19 +4,19 @@
 
 Original design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com. [Original manual](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf). Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-Two 45544 core sets cover the 185-piece airframe and the optional 52-piece controller together. Close both empty battery compartments. Leave both EV3s switched off and unplugged.
+Two 45544 core sets cover the 185-piece airframe and the optional 51-piece controller together. Both are display models. Leave the batteries out and connect no cables.
 
-Use the revised drawings and parts boxes. The original pages are for comparison. The fork and hub differ at steps 15–18. Fit the black pin from page 7 together with the blue pin from page 8 at step 16. Fit the frame pins from page 12 in steps 29 and 36, then mount the whole frame in step 44.
+Follow the drawings and parts boxes. The original pages are for comparison.
 
-This separate display uses one medium motor and two touch sensors. A helper must support the EV3 underneath throughout. Keep the crank still, it can hit the EV3. The crossbar is a grip. The frame cannot stand alone.
+This separate model uses one medium motor and two touch sensors. It cannot stand alone. Hold it or lay it down while you build.
 
 ## Handheld frame
 
 ### Step 1
 
-1. Close the second EV3’s empty battery compartment.
-2. Have a helper support the EV3 from below throughout the build.
-3. Face ports 1–4 towards you.
+1. Take the second EV3. Leave the batteries out and fit its cover.
+2. Turn ports 1–4 towards you.
+3. The model cannot stand alone. Hold it or lay it down as you build.
 
 | <img width="72" alt="95646-15" src="../../../../../../studio/guides/own/parts/95646-15.webp"><br>× 1 |
 |:---:|
@@ -76,8 +76,7 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ### Step 6
 
-1. Use the 13-hole crossbar as a handgrip.
-2. Keep the weight off the grip.
+1. Take a 13-hole beam for the grip.
 
 | <img width="72" alt="41239-71" src="../../../../../../studio/guides/own/parts/41239-71.webp"><br>× 1<br><img width="25" alt="13" src="../lengths/13.png"> |
 |:---:|
@@ -121,7 +120,7 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ### Step 10
 
-1. Point the bent tip towards the crossbar.
+1. Point the bent tip towards the grip.
 
 | <img width="72" alt="32271-71" src="../../../../../../studio/guides/own/parts/32271-71.webp"><br>× 1 |
 |:---:|
@@ -159,9 +158,7 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ### Step 13
 
-1. Hold the loose medium motor with its red hub facing up.
-2. Line up its + with the straight sides of the case.
-3. If it resists, omit the crank in steps 18–21.
+1. Take the medium motor, red hub up.
 
 | <img width="72" alt="99455-15" src="../../../../../../studio/guides/own/parts/99455-15.webp"><br>× 1 |
 |:---:|
@@ -173,7 +170,7 @@ This separate display uses one medium motor and two touch sensors. A helper must
 ### Step 14
 
 1. Hold an 11-hole beam between the fork arms.
-2. Align the top three holes.
+2. Line up its top two holes with the cross and the bottom hole of the fork.
 
 | <img width="72" alt="32525-71" src="../../../../../../studio/guides/own/parts/32525-71.webp"><br>× 1<br><img width="25" alt="11" src="../lengths/11.png"> |
 |:---:|
@@ -192,12 +189,12 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ![Step 15](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-fork-axle.png)
 
-[Source page 8](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=8)
+[Source page 10](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=10)
 
 ### Step 16
 
-1. Fit the black pin beside the hub.
-2. Push the long blue end through the top fork hole into the beam.
+1. Fit a black pin in the top hole of the fork.
+2. Push the long end of a blue pin through the bottom hole into the beam.
 
 | <img width="72" alt="2780-0" src="../../../../../../studio/guides/own/parts/2780-0.webp"><br>× 1 | <img width="72" alt="6558-1" src="../../../../../../studio/guides/own/parts/6558-1.webp"><br>× 1 |
 |:---:|:---:|
@@ -208,9 +205,9 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ### Step 17
 
-1. Keep supporting the EV3 underneath.
-2. Seat both pins on the left by the letters.
-3. Let the beam hang straight with its lower end free.
+1. Fit the motor on the left by the letters.
+2. Use the top and bottom holes of the corner.
+3. The beam hangs down freely.
 
 ![Step 17](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-mount.png)
 
@@ -218,24 +215,22 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ### Step 18
 
-1. If the + is skewed, skip to step 22.
-2. Use a red 2L axle in the shallow hub.
-3. Leave 1L above it.
+1. Push a 3L axle into the red hub.
+2. Leave 2L above it.
 
-| <img width="72" alt="32062-4" src="../../../../../../studio/guides/own/parts/32062-4.webp"><br>× 1 |
+| <img width="72" alt="4519-71" src="../../../../../../studio/guides/own/parts/4519-71.webp"><br>× 1<br><img width="25" alt="3" src="../lengths/3.png"> |
 |:---:|
 
 ![Step 18](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-crank.png)
 
-[Source page 10](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=10)
+[Source page 11](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=11)
 
 ### Step 19
 
-1. Fit the lower crank block towards the letters.
-2. Dark grey blocks of the same shape also fit.
-3. If it will not seat straight, skip the crank and go to step 22.
+1. Slide a block onto the axle, down to the hub.
+2. Point it over the EV3.
 
-| <img width="72" alt="32184-0" src="../../../../../../studio/guides/own/parts/32184-0.webp"><br>× 1 |
+| <img width="72" alt="42003-72" src="../../../../../../studio/guides/own/parts/42003-72.webp"><br>× 1 |
 |:---:|
 
 ![Step 19](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-first-block.png)
@@ -244,96 +239,83 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ### Step 20
 
-1. Insert a 3L axle flush with the underside of the free end.
+1. Slide on the second block, pointing the other way.
+2. Its top is flush with the axle.
 
-| <img width="72" alt="4519-71" src="../../../../../../studio/guides/own/parts/4519-71.webp"><br>× 1<br><img width="25" alt="3" src="../lengths/3.png"> |
+| <img width="72" alt="42003-72" src="../../../../../../studio/guides/own/parts/42003-72.webp"><br>× 1 |
 |:---:|
 
-![Step 20](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-crank-pin.png)
-
-[Source page 11](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=11)
-
-### Step 21
-
-1. Point the upper block the same way as the lower one.
-2. Seat it flush with the tip.
-3. Check for a 1L gap between blocks.
-
-| <img width="72" alt="32184-0" src="../../../../../../studio/guides/own/parts/32184-0.webp"><br>× 1 |
-|:---:|
-
-![Step 21](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-second-block.png)
+![Step 20](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-second-block.png)
 
 [Source page 11](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=11)
 
 ## Touch sensors
 
-### Step 22
+### Step 21
 
-1. Keep the EV3 supported while you work.
-2. Lay the large frame flat on the table.
+1. Lay the large frame flat on the table.
 
 | <img width="72" alt="64178-71" src="../../../../../../studio/guides/own/parts/64178-71.webp"><br>× 1 |
 |:---:|
 
-![Step 22](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-control-frame.png)
+![Step 21](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-control-frame.png)
 
 [Source page 12](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=12)
 
-### Step 23
+### Step 22
 
 1. Take a red beam for the numbered end.
 
 | <img width="72" alt="32523-4" src="../../../../../../studio/guides/own/parts/32523-4.webp"><br>× 1 |
 |:---:|
 
-![Step 23](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-inner.png)
+![Step 22](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-inner.png)
 
 [Source page 13](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=13)
 
-### Step 24
+### Step 23
 
 1. Short end into the outermost hole.
 
 | <img width="72" alt="6558-1" src="../../../../../../studio/guides/own/parts/6558-1.webp"><br>× 1 |
 |:---:|
 
-![Step 24](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-pin.png)
+![Step 23](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-pin.png)
 
 [Source page 14](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=14)
 
-### Step 25
+### Step 24
 
 1. Slide the touch sensor onto the pin with its button towards the free end.
 
 | <img width="72" alt="95648-15" src="../../../../../../studio/guides/own/parts/95648-15.webp"><br>× 1 |
 |:---:|
 
-![Step 25](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-buttons.png)
+![Step 24](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-buttons.png)
 
 [Source page 14](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=14)
 
-### Step 26
+### Step 25
 
 1. Fit a matching beam on the other side.
 
 | <img width="72" alt="32523-4" src="../../../../../../studio/guides/own/parts/32523-4.webp"><br>× 1 |
 |:---:|
 
-![Step 26](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-outer.png)
+![Step 25](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-outer.png)
 
 [Source page 15](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=15)
 
-### Step 27
+### Step 26
 
 1. Lift the unit into the frame from below, button inwards.
 2. Hold the centre holes in line.
 
-![Step 27](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-fit.png)
+![Step 26](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-fit.png)
 
 [Source page 16](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=16)
 
-### Step 28
+### Step 27
 
 1. Pass a 5L axle through both walls and the sensor.
 2. Seat it flush.
@@ -341,11 +323,11 @@ This separate display uses one medium motor and two touch sensors. A helper must
 | <img width="72" alt="32073-71" src="../../../../../../studio/guides/own/parts/32073-71.webp"><br>× 1<br><img width="25" alt="5" src="../lengths/5.png"> |
 |:---:|
 
-![Step 28](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-axle.png)
+![Step 27](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-axle.png)
 
 [Source page 16](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=16)
 
-### Step 29
+### Step 28
 
 1. Insert the long blue end through the frame and inner beam.
 2. Push the red stop pin in from the opposite side.
@@ -354,64 +336,64 @@ This separate display uses one medium motor and two touch sensors. A helper must
 | <img width="72" alt="6558-1" src="../../../../../../studio/guides/own/parts/6558-1.webp"><br>× 1 | <img width="72" alt="32054-4" src="../../../../../../studio/guides/own/parts/32054-4.webp"><br>× 1 |
 |:---:|:---:|
 
-![Step 29](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-pins.png)
+![Step 28](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-red-pins.png)
 
 [Source page 16](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=16)
 
-### Step 30
+### Step 29
 
 1. Take a green beam for the lettered end.
 
 | <img width="72" alt="32523-2" src="../../../../../../studio/guides/own/parts/32523-2.webp"><br>× 1 |
 |:---:|
 
-![Step 30](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-inner.png)
+![Step 29](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-inner.png)
 
 [Source page 13](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=13)
 
-### Step 31
+### Step 30
 
 1. Short end into the outermost hole.
 
 | <img width="72" alt="6558-1" src="../../../../../../studio/guides/own/parts/6558-1.webp"><br>× 1 |
 |:---:|
 
-![Step 31](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-pin.png)
+![Step 30](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-pin.png)
 
 [Source page 17](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=17)
 
-### Step 32
+### Step 31
 
 1. Slide the touch sensor onto the pin with its button towards the free end.
 
 | <img width="72" alt="95648-15" src="../../../../../../studio/guides/own/parts/95648-15.webp"><br>× 1 |
 |:---:|
 
-![Step 32](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-second-button.png)
+![Step 31](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-second-button.png)
 
 [Source page 17](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=17)
 
-### Step 33
+### Step 32
 
 1. Fit a matching beam on the other side.
 
 | <img width="72" alt="32523-2" src="../../../../../../studio/guides/own/parts/32523-2.webp"><br>× 1 |
 |:---:|
 
-![Step 33](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-outer.png)
+![Step 32](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-outer.png)
 
 [Source page 18](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=18)
 
-### Step 34
+### Step 33
 
 1. Lift the unit into the frame from below, button inwards.
 2. Hold the centre holes in line.
 
-![Step 34](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-fit.png)
+![Step 33](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-fit.png)
 
 [Source page 19](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=19)
 
-### Step 35
+### Step 34
 
 1. Pass a 5L axle through both walls and the sensor.
 2. Seat it flush.
@@ -419,11 +401,11 @@ This separate display uses one medium motor and two touch sensors. A helper must
 | <img width="72" alt="32073-71" src="../../../../../../studio/guides/own/parts/32073-71.webp"><br>× 1<br><img width="25" alt="5" src="../lengths/5.png"> |
 |:---:|
 
-![Step 35](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-axle.png)
+![Step 34](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-axle.png)
 
 [Source page 19](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=19)
 
-### Step 36
+### Step 35
 
 1. Insert the long blue end through the frame and inner beam.
 2. Push the red stop pin in from the opposite side.
@@ -432,42 +414,51 @@ This separate display uses one medium motor and two touch sensors. A helper must
 | <img width="72" alt="6558-1" src="../../../../../../studio/guides/own/parts/6558-1.webp"><br>× 1 | <img width="72" alt="32054-4" src="../../../../../../studio/guides/own/parts/32054-4.webp"><br>× 1 |
 |:---:|:---:|
 
-![Step 36](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-pins.png)
+![Step 35](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-green-pins.png)
 
 [Source page 19](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=19)
 
 ## Lever and discs
 
-### Step 37
+### Step 36
 
 1. Take the double pin with a side eye.
 
 | <img width="72" alt="87082-71" src="../../../../../../studio/guides/own/parts/87082-71.webp"><br>× 1 |
 |:---:|
 
-![Step 37](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-lever.png)
+![Step 36](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-lever.png)
 
 [Source page 20](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=20)
 
-### Step 38
+### Step 37
 
 1. Press a round sleeve onto each end.
 
 | <img width="72" alt="62462-71" src="../../../../../../studio/guides/own/parts/62462-71.webp"><br>× 2 |
 |:---:|
 
-![Step 38](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-sleeves.png)
+![Step 37](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-sleeves.png)
+
+[Source page 20](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=20)
+
+### Step 38
+
+1. Hold a bush inside the frame, at the middle hole.
+2. Push a 5L axle through the wall into the bush.
+3. Stop when it is flush with the bush.
+
+| <img width="72" alt="3713-71" src="../../../../../../studio/guides/own/parts/3713-71.webp"><br>× 1 | <img width="72" alt="32073-71" src="../../../../../../studio/guides/own/parts/32073-71.webp"><br>× 1<br><img width="25" alt="5" src="../lengths/5.png"> |
+|:---:|:---:|
+
+![Step 38](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-pivot-start.png)
 
 [Source page 20](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=20)
 
 ### Step 39
 
-1. Set out the two bushes and the lever in this order.
-2. Keep the lever upright with the eye facing sideways.
-3. Fit one piece at a time in steps 40–41.
-
-| <img width="72" alt="3713-71" src="../../../../../../studio/guides/own/parts/3713-71.webp"><br>× 2 |
-|:---:|
+1. Lower the lever into the frame, its eye next to the bush.
+2. Push the axle through the eye.
 
 ![Step 39](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-pivot.png)
 
@@ -475,68 +466,54 @@ This separate display uses one medium motor and two touch sensors. A helper must
 
 ### Step 40
 
-1. Start the 5L axle through the near wall at the centre.
-2. Feed it through the first bush.
-3. Stop at the inner face of that bush.
+1. Hold the second bush between the lever and the far wall.
+2. Push the axle on until both ends are flush.
 
-| <img width="72" alt="32073-71" src="../../../../../../studio/guides/own/parts/32073-71.webp"><br>× 1<br><img width="25" alt="5" src="../lengths/5.png"> |
+| <img width="72" alt="3713-71" src="../../../../../../studio/guides/own/parts/3713-71.webp"><br>× 1 |
 |:---:|
 
-![Step 40](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-pivot-start.png)
+![Step 40](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-pivot-axle.png)
 
 [Source page 20](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=20)
 
 ### Step 41
-
-The drawing shows the whole axle path. Keep the first bush on the axle.
-
-1. Feed the axle through the lever eye.
-2. Thread the second bush onto it.
-3. Push through the far wall until both ends are flush.
-
-![Step 41](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-pivot-axle.png)
-
-[Source page 20](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=20)
-
-### Step 42
 
 1. Push the round end into the top sleeve.
 
 | <img width="72" alt="43093-1" src="../../../../../../studio/guides/own/parts/43093-1.webp"><br>× 1 |
 |:---:|
 
-![Step 42](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-disc-pin.png)
+![Step 41](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-disc-pin.png)
 
 [Source page 21](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=21)
 
-### Step 43
+### Step 42
 
 1. Stack both discs on the cross end.
 
 | <img width="72" alt="4185a-72" src="../../../../../../studio/guides/own/parts/4185a-72.webp"><br>× 2 |
 |:---:|
 
-![Step 43](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-discs.png)
+![Step 42](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-discs.png)
 
 [Source page 21](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=21)
 
-### Step 44
+### Step 43
 
-1. Have a helper hold the EV3 from below, screen up.
-2. Red by the numbers, green by the letters.
-3. Seat both blue pins in the top row on the right.
+1. Red by the numbers, green by the letters.
+2. Seat both blue pins in the top row on the right.
 
-![Step 44](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-controls.png)
+![Step 43](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-controls.png)
 
 [Source page 12](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=12)
 
-### Step 45
+### Step 44
 
-1. Support the EV3 and grip in both hands.
-2. Keep the lever centred.
-3. Leave the crank still, clear of the EV3.
+1. Hold it by the grip, or lay it down.
+2. Keep the lever in the middle.
+3. This is a display model. Leave it unplugged.
 
-![Step 45](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-rest.png)
+![Step 44](../../../../../../studio/guides/lessons/cad-tracked/quadcopter-controller-rest.png)
 
 [Source page 21](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf#page=21)
 
@@ -546,9 +523,7 @@ The drawing shows the whole axle path. Keep the first bush on the axle.
 |---|---:|
 | 2780-0 | 7 |
 | 32054-4 | 2 |
-| 32062-4 | 1 |
 | 32073-71 | 3 |
-| 32184-0 | 2 |
 | 32271-71 | 2 |
 | 32523-2 | 2 |
 | 32523-4 | 2 |
@@ -556,6 +531,7 @@ The drawing shows the whole axle path. Keep the first bush on the axle.
 | 3713-71 | 2 |
 | 41239-71 | 1 |
 | 4185a-72 | 2 |
+| 42003-72 | 2 |
 | 43093-1 | 5 |
 | 4519-71 | 2 |
 | 55615-71 | 2 |
@@ -566,4 +542,4 @@ The drawing shows the whole axle path. Keep the first bush on the axle.
 | 95646-15 | 1 |
 | 95648-15 | 2 |
 | 99455-15 | 1 |
-| **Total** | **52** |
+| **Total** | **51** |

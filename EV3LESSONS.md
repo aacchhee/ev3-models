@@ -188,7 +188,7 @@ elevated ring or a full competition round. Leave mechanisms empty.
 
 | Design and instructions | Lesson | What to inspect |
 |---|---|---|
-| [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) · Seshan brothers | `quadcopter` | Two 45544 sets cover the 185-piece display and optional 52-piece [controller](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf). Keep both EV3s off and all cables out. Four large motors on the airframe, one medium on the separate controller. The virtual mixer logs requests only. |
+| [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) · Seshan brothers | `quadcopter` | Two 45544 sets cover the 185-piece display and optional 51-piece [controller](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf). Keep both EV3s off and all cables out. Four large motors on the airframe, one medium on the separate controller. The virtual mixer logs requests only. |
 | [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · Ahmad Sahar | `wytch3` | 31313 tracked base. IR on 4 selects a twirl or forward motion. |
 | [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) · Young-jun Yi | `seesaw` | 45544 + 45560. Enter lets the rider on B push off, then the one on C. Raise both legs by hand first. By calculation they swing only from about 10° to 65° below level. |
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) · Young-jun Yi | `porter` | 31313. IR on 4 selects the leg crank on D or steering on A. |
@@ -285,8 +285,8 @@ The simulated buttons change pitch or roll. Roll shows the left and right
 requests. Pitch and neutral show the front and rear requests. The log keeps
 all four values for each sample. Each opposite pair of logged requests
 sums to twice the common setting. With 1–4 facing you, the default virtual labels
-are front A, rear B, left C and right D. Gyro input 2 is optional. The mixer
-does not read it. No motor connection or controller link is needed.
+are front A, rear B, left C and right D. The gyro is part of the model, but
+a program can leave out input 2. The mixer does not read it. No motor connection or controller link is needed.
 
 ```python
 from ev3lessons import QuadcopterWiring

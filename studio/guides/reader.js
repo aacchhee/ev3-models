@@ -935,7 +935,7 @@ function showParts() {
   if (el('partCard').open) el('partCard').close();
   const list=el('partsList');
   list.replaceChildren();
-  const groups=Object.entries(needs[version] || needs[guide] || {});
+  const groups=Object.entries(needs[section] || needs[version] || needs[guide] || {});
   el('needsTitle').textContent=groups.length ? t('need-'+groups[0][0]) : '';
   for (const [group,rows] of groups) {
     const fold=group==='details';
@@ -1049,7 +1049,8 @@ function show() {
   el('sure').open=false;
   sure();
   el('wiring').textContent=t('wiring')+(guide==='quadcopter'?' · '+t('quadVirtual'):'');
-  el('guideWiring').hidden=!Object.keys(p.ports).length;
+  // A module with its own preparation note has its own devices, not the ports of the main build.
+  el('guideWiring').hidden=!Object.keys(p.ports).length || (section!==guide && !!needs[section]);
   el('guideWiring').open=false;
   el('ports').replaceChildren();
   for (const port of 'ABCD1234') {

@@ -63,23 +63,6 @@ def profile(library, rows, keys, tag, direction, flip=False):
         tile=tile.transpose(Image.Transpose.ROTATE_270)
     elif direction < 0:
         tile=tile.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
-    if 'gap' in tag:
-        (_,a,_),(b,_,_) = sorted(seats)[:2]
-        if not np.isclose((b-a)*.4, tag['gap']):
-            raise ValueError('Gap differs from the seated geometry')
-        start,end = [round((pos-low)*scale) for pos in (a,b)]
-        if direction < 0:
-            start,end = w-1-end,w-1-start
-        panel = Image.new('RGB',(w,h+104),'white')
-        panel.paste(tile,(0,104))
-        d = ImageDraw.Draw(panel)
-        for x,sgn in ((start,-1),(end,1)):
-            d.line((x,60,x,117),fill=dark,width=3)
-            d.line((x,79,x+sgn*64,79),fill=dark,width=4)
-            d.polygon([(x,79),(x+sgn*21,68),(x+sgn*21,90)],fill=dark)
-        font = ImageFont.truetype('DejaVuSans-Bold.ttf',48)
-        d.text(((start+end)//2,29),f"{tag['gap']:.2f} mm",font=font,anchor='mm',fill=dark)
-        tile = panel
     return tile
 
 
@@ -120,6 +103,9 @@ def inset_jobs(library,frame,rows,base):
     import sight
 
     detail = frame.step['detail']
+    if detail.get('face'):
+        yield face_job(library,detail,rows,base)
+        return
     keys = detail['parts']
     eye = detail['eye']
     placed = [rows[k] for k in keys]
@@ -148,6 +134,23 @@ def inset_jobs(library,frame,rows,base):
             pos = np.add(point,wrong.get('offset',[0,0,0]))
             example[keys.index(k)] = [piece,colour,pos.tolist(),pose.ravel().tolist()]
         yield dict(job,parts=example,file=str(base)+'-wrong.png')
+
+
+def face_job(library,detail,rows,base):
+    """Look straight at a beam and mark the holes that take the named pins."""
+    import sight
+    import socket_marks
+
+    keys = detail['parts']+detail['pins']
+    placed = [rows[k] for k in keys]
+    eye = np.array(detail['eye'],float)
+    away = np.array([[0,0,0]]*len(detail['parts'])+[eye*100]*len(detail['pins']))
+    marks = [socket_marks.renderer_mark(centre,normal,hole.arm)
+             for centre,normal,hole in sight.marks(library,placed,away) if normal@eye > .9]
+    if len(marks) != len(detail['pins']):
+        raise ValueError('A pin misses the beam')
+    return dict(old=0,arrows=[],rings=marks,eye=detail['eye'],parts=placed[:len(detail['parts'])],
+                file=str(base)+'-detail.png')
 
 
 def inset(detail,base):
@@ -203,12 +206,6 @@ def finish(library,frame,rows,path,back,scratch):
         detail = Image.open(back).convert('RGB')
     else:
         detail = None
-    if tags.get('aid'):
-        from aids import illustrate
-        image, detail = illustrate(tags['aid'],image,detail,scratch/path.stem)
-        if detail is None:
-            image.save(path,pnginfo=meta,compress_level=7)
-            return
     if detail is None:
         return
     if back and ('section' in tags or 'detail' in frame.step):

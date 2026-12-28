@@ -15,6 +15,8 @@ PLATES = LESSONS / 'cad-tracked'
 sys.path[:0] = [str(ROOT / x) for x in ('cad','cad/classroom','tools/routine-check','tools/hole-marks')]
 import step_plan
 
+ARMS = range(40,160)  # Part IDs of the four identical arms
+
 
 def row(line):
     q = line.split()
@@ -26,25 +28,32 @@ def plate(folder, frame):
     return prefix + frame.step['id']
 
 
+def drawn(parts, frame):
+    """The rows of one drawing, before its new parts are pulled out."""
+    keys = frame.before + [i for ids,_ in frame.pull for i in ids]
+    rows = [row(parts[k]) for k in keys]
+    tags = frame.step.get('tags',{})
+    if 'start' in tags:
+        # An axle that goes in over several steps, drawn where the last one left it.
+        shaft,_,axis = tags['section']
+        rows[keys.index(shaft)][2][axis] += tags['start']
+    return keys, rows
+
+
 def jobs(library, folder, parts, frame):
     import pull
     import sight
     name = plate(folder,frame)
     before = len(frame.before)
-    keys = frame.before + [i for ids,_ in frame.pull for i in ids]
-    rows = [row(parts[k]) for k in keys]
+    keys, rows = drawn(parts,frame)
+    tags = frame.step.get('tags',{})
     eye = frame.step['eye']
     moves = [([keys.index(i) for i in ids],v) for ids,v in frame.pull]
     moved,arrows = pull.pull(library,rows,moves,keys)
     rings, second = [], None
-    if frame.step.get('tags', {}).get('layout'):
-        # A loose picking order. The next plate installs the retaining axle.
-        if arrows:
-            raise ValueError('Loose parts cannot have insertion arrows')
-    elif arrows:
+    if arrows:
         view = sight.check(library, rows, moves, before, eye, whole=bool(frame.step.get('join')))
         if view['left']:
-            tags = frame.step.get('tags',{})
             shafts = set(tags.get('section',[])[:1]) | {tags.get('other')}
             seats = {b for a,b,*_ in pull.joints(library,rows) if keys[a] in shafts}
             if any(socket.row not in seats for socket in view['left']):
@@ -53,18 +62,18 @@ def jobs(library, folder, parts, frame):
         eye,second,rings = view['eye'],view['second'],view['rings']
         if view['hidden'] != ([],[]):
             print(name,'new camera', [round(x,2) for x in eye], 'and second' if second else '')
+        if second and 'reverse' in frame.step.get('detail',{}):
+            # The holes face away here. This picture is for the pins.
+            second = frame.step['detail']['reverse']
+            if sight.check(library,rows,moves,before,second,whole=True)['hidden'][1]:
+                raise ValueError(f'{name}: the reverse picture hides a pin')
+            view['rings2'] = []
     elif moves and before:
         arrows = frame.step['arrows']
     else:
         before = 0
-    # The two strips stay in the gap and behind the wheel while the lower
-    # gear is fitted. Draw them at full colour without adding them to the tray.
-    from aids import tool, tool_views
-    tags = frame.step.get('tags',{})
-    props = [tool(strip) for strip in tags.get('strips',[])]
-    base = dict(parts=moved + props,old=before,arrows=arrows)
+    base = dict(parts=moved,old=before,arrows=arrows)
     yield dict(base,eye=eye,rings=rings,file=str(PLATES/(name+'.png')))
-    yield from tool_views(frame, {i:row(line) for i,line in parts.items()}, LIB/name)
     if 'detail' in frame.step:
         from sections import inset_jobs
         yield from inset_jobs(library,frame,dict(zip(keys,rows)),LIB/name)
@@ -79,8 +88,6 @@ def render(folder,parts,frames,selected):
     from connections import Library
     prepare.BUILD = LIB
     prepare.geometry({row(x)[0] for x in parts.values()},prefix='quadcopter-')
-    from aids import add_tools
-    add_tools(LIB/'quadcopter-cad.json')
     library = Library(ROOT/'ldraw/used-parts.zip')
     batch = []
     for frame in frames:
@@ -135,26 +142,15 @@ def project(folder, plan, parts, frames):
            '[Original manual](' + book['source'] + '). '
            'Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). '
            '[CC BY-NC-SA 4.0](' + book['license'] + ').', '',
-           'Two 45544 core sets cover the 185-piece airframe and the optional 52-piece controller together. '
-           'Close both empty battery compartments. Leave both EV3s switched off and unplugged.', '',
-           'Use the revised drawings and parts boxes. The original pages are for comparison. '
-           + ('The fork and hub differ at steps 15–18. Fit the black pin from page 7 together with the blue pin from page 8 at step 16. '
-              'Fit the frame pins from page 12 in steps 29 and 36, '
-              'then mount the whole frame in step 44.' if controller else
-              'In steps 30–61 the tray counts all four arms. Complete one arm at a time with an adult. '
-              'Fit front, left, rear and right in that order. These match PDF pages 30, 32, 33 and 31 respectively.'), '']
+           'Two 45544 core sets cover the 185-piece airframe and the optional 51-piece controller together. '
+           'Both are display models. Leave the batteries out and connect no cables.', '',
+           'Follow the drawings and parts boxes. The original pages are for comparison.', '']
     if controller:
-        doc.extend(['This separate display uses one medium motor and two touch sensors. '
-                    'A helper must support the EV3 underneath throughout. Keep the crank still, it can hit the EV3. The crossbar is a grip. The frame cannot stand alone.', ''])
+        doc.extend(['This separate model uses one medium motor and two touch sensors. '
+                    'It cannot stand alone. Hold it or lay it down while you build.', ''])
     else:
-        doc.extend(['Use four large motors. The direction labels for the software exercise are virtual. '
-                    'With ports 1–4 nearest you, A is front, B rear, C left and D right. '
-                    'The gyro is an optional simulated input on 2. Never power the blades.', ''])
-        doc.extend(['Never turn the blades. Stop at any resistance. Support each motor case on a firm pad '
-                    'about 24 mm high and 28 × 50 mm across. Use a caliper, blunt flat tweezers (6 mm wide with tips at most 1 mm thick) '
-                    'and two smooth rigid plastic strips, 1.50 × 2 × 50 mm and 3 × 6 × 50 mm. '
-                    'Fit the upper 8-tooth gear early as an axle stop. Keep the motor supported and both strips '
-                    'in place during closure and gear fitting until step 56.', ''])
+        doc.extend(['The end with ports 1–4 is the front. In steps 30–50 each parts box counts all four arms. '
+                    'Finish one arm before starting the next. Never turn or power the blades.', ''])
     totals = Counter()
     for number,(frame,item) in enumerate(zip(frames,book['steps'],strict=True),1):
         step = frame.step
@@ -170,37 +166,18 @@ def project(folder, plan, parts, frames):
         tray = item['parts']
         if tray:
             lines.append('          tray: '+tray)
-        hints = ['quadControls' if controller else 'quadChannels']
-        if not controller:
-            hints = ['quadStatic']
-            if number in (1,84):
-                hints.append('quadChannels')
-            if 42 <= number <= 52:
-                hints.append('quadHold')
-            if 53 <= number <= 55:
-                hints.append('quadGap')
-            if 61 <= number <= 84:
-                hints.append('quadBrace')
-        if controller and k == 'pivot-axle':
-            hints.append('quadPath')
-        elif controller and 13 <= number <= 21:
-            hints.append('quadFork')
-        elif controller and number in (22,29,36,44):
-            hints.append('quadFrame')
-        elif not controller and 30 <= number <= 61:
-            hints.append('quadFour' if tray else 'quadRepeat')
+        if number == 1:
+            hint = 'quadStatic'
+        elif not controller and set(step['refs']) & set(ARMS):
+            hint = 'quadFour'
         else:
-            hints.append('quadChanges')
-        if frame.before and frame.pull and not step.get('tags', {}).get('layout'):
-            hints.append('added')
-        lines.append('          hint: ' + ' '.join(hints))
+            hint = 'added' if frame.before and frame.pull else ''
+        lines.append('          hint: ' + (hint or "''"))
         lines.append('          text: '+json.dumps(item['text'],ensure_ascii=False))
         item['parts'] = {part:int(n) for part,n in (tok.split(':') for tok in tray.split())}
         item['pictures'] = [path]
         totals.update(item['parts'])
         doc.extend([f'### Step {number}',''])
-        if controller and k == 'pivot-axle':
-            doc.extend(['The drawing shows the whole axle path. Keep the first bush on the axle.', ''])
         doc.extend(f'{i}. {line}' for i,line in enumerate(step['text'][0],1))
         doc.append('')
         if tray:

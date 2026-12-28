@@ -177,8 +177,9 @@ module.exports = function stage(dist) {
   }
   const setNumbers=new Set([...Object.keys(stock),'9797']);
   // A short note has one string per language. Longer notes keep each row and heading together.
+  const modules=items.flatMap(item=>Object.keys(item.modules||{}).map(key=>item.id+'/'+key));
   for (const [id,note] of Object.entries(needs)) {
-    assert.ok(sets[id],id);
+    assert.ok(sets[id] || modules.includes(id),id);
     if (translated(note)) {
       const columns=note.map(text=>text.split('\n'));
       assert.ok(columns.every(column=>column.length===columns[0].length),id);
