@@ -1,10 +1,4 @@
 """Produce independent illustrated build guides from staged LDraw reference models.
-
-A step in steps.json holds page (null = not in the author's booklet), eye and four texts. Optional, with rows counted from 1:
-  "only":  "1-91,105" draws only these earlier rows beside the new ones, for a group that is built on the table
-  "join":  "105,106" earlier rows that move in this step. They are drawn in full colour too
-  "moved": {"105": [0, 0, 20]} draws rows away from their final place, for example a pin that is only started
-  "up":    [0, 1, 0] turns the picture upside down, like an author page where the robot lies on its back
 """
 import argparse
 import json
@@ -17,7 +11,6 @@ from render import HERE, stages
 
 # Model name, original booklet, designer, camera for the completed assembly
 MODELS = {
-    "droidbot-jr": ("DroidBot Jr", "DroidJR.pdf", "Sanjay Seshan & Arvind Seshan · PDF by Anderson Harayashiki Moreira", [1,-.6,.78]),
     "nxt-driving-base": ("NXT Driving Base", "NXTBase.pdf", "Muhannad Al-Khodari, roboticarena.net", [-.82,-.65,1]),
     "simple-sugo": ("Simple SuGo Bot", "EV3SuGo.pdf", "Phil Malone, GEARS", [-.81,-.68,1]),
     "sambot": ("SamBot", "SamBot.pdf", "Anderson Harayashiki Moreira", [-.8,-.52,1]),
@@ -38,16 +31,6 @@ INTRO = (
     "Начните с отдельных деталей. Ранее установленные детали показаны бледным цветом. Сверяйте скрытые крепления и проводку с оригиналом. Сборка не проверена на практике.",
     "Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Prüfe verdeckte Verbindungen und Kabel im Original. Der Aufbau wurde nicht praktisch getestet.",
 )
-
-
-# Drawn like the step guides: 1200 pixels, new parts with an outline.
-OUTLINED = {"droidbot-jr"}
-
-
-def numbers(text):
-    """Row numbers, counted from 0, of a text like "1-91,105"."""
-    ends = [part.split("-") for part in text.split(",") if part]
-    return [n for end in ends for n in range(int(end[0])-1, int(end[-1]))]
 
 
 def captions(values):
@@ -72,15 +55,12 @@ def document(key):
             raise ValueError((key, n, "invalid camera"))
         if not all(isinstance(t, str) and t.strip() for t in text) or len(text) != 4:
             raise ValueError((key, n, "missing caption"))
-        if key == "droidbot-jr" and page is None:
-            source = f"[LXF]({BASE}DroidJR.lxf)"
-        else:
-            if type(page) is not int or page <= 0:
-                raise ValueError((key, n, "page number"))
-            original = "../" * (3 + len(Path(key).parts)) + f"lessons/ev3lessons/{key}/{page}.webp"
-            if not (folder / original).is_file():
-                raise ValueError((key, n, original))
-            source = f"[{name} · {page}]({original}) · [PDF {page}]({BASE}{pdf}#page={page})"
+        if type(page) is not int or page <= 0:
+            raise ValueError((key, n, "page number"))
+        original = "../" * (3 + len(Path(key).parts)) + f"lessons/ev3lessons/{key}/{page}.webp"
+        if not (folder / original).is_file():
+            raise ValueError((key, n, original))
+        source = f"[{name} · {page}]({original}) · [PDF {page}]({BASE}{pdf}#page={page})"
         file = f"steps/{stem}-{n:02}.png"
         counted = additions
         if key == "seesaw":
@@ -90,19 +70,10 @@ def document(key):
         lines += [f"## {n} / {len(groups)}", "", *captions(text), inventory(counted), "",
                   f"![{name} · {n}]({file})", "", source, ""]
         old, rows = len(rows), rows + additions
-        new = numbers(step.get("join", "")) + list(range(old, len(rows)))
-        before = numbers(step["only"]) if "only" in step else [r for r in range(old) if r not in new]
-        if any(not 0 <= r < old for r in before + new[:len(new)-len(additions)]):
-            raise ValueError((key, n, "earlier rows"))
-        moved = {r: shift for some, shift in step.get("moved", {}).items() for r in numbers(some)}
-        shown = [[*rows[r][:2], [a+b for a, b in zip(rows[r][2], moved.get(r, (0, 0, 0)))], rows[r][3]] for r in before + new]
-        jobs.append([f"{key}/{file}", eye, shown, len(before), *((1200, step.get("up", [0, -1, 0]), 2) if key in OUTLINED else (850,))])
+        jobs.append([f"{key}/{file}", eye, rows, old, 850])
     lines += [f"© 2020 EV3Lessons.com · {by}. Brick Studio · LDraw reconstruction and new instructions · "
               f"[CC BY-NC-SA 4.0]({LICENCE}) · [Parts library](https://library.ldraw.org/)."]
     jobs.append([f"{key}/{stem}.png", final_eye, rows, 0, 1100])
-    if key == "droidbot-jr":
-        # The finished robot with the infrared module (rows 117 to 136) in full colour, for the last step of the public guide.
-        jobs.append([f"{key}/droidbot-jr-infrared.png", [-1,-.35,.75], rows[:116]+rows[136:]+rows[116:136], 132, 1200, [0,-1,0], 2])
     print(f"{key}: {len(groups)} stages, {len(rows)} placements", flush=True)
     return "\n".join(lines) + "\n", jobs
 
