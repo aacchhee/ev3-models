@@ -92,7 +92,7 @@ def scenes():
                 if a != b:
                     raise ValueError(("chassis differs", robot, n))
         if robot == "wytch3":
-            continue  # guides.py owns the four-language plates and the flexible belt mesh.
+            continue  # Wytch3 has its own program, which also draws the flexible belt.
         for n, (_, additions) in enumerate(groups, 1):
             count = len(rows)
             rows.extend(additions)
