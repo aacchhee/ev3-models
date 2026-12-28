@@ -1,6 +1,6 @@
 # ROBODOZ3R
 
-LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · [LDraw](model.ldr) · [Notes](CREDITS.md) · [Parts](PARTS.md)
+LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie, Philippe "Philo" Hurbain · [PDF](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · [LDraw](model.ldr) · [Notes](CREDITS.md) · [Parts](PARTS.md)
 
 **EN** · Pale parts are already in place. New parts are in full colour, white and light grey ones with a thin dark line around them. Green arrows show where parts go. Smaller pictures show the same step from another side or in building order. Each link opens the matching page of the LEGO booklet. This redrawn version has not been built with real bricks yet.
 
@@ -780,13 +780,13 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=30) · 2 × `6587:28`
 
-**EN** · Set the hood between the two posts from above. On each side, push a dark tan 3L axle with stop through the second hole of the post from the top, through the white panel and into the hood.
+**EN** · Set the hood between the two posts from above. On each side, push a dark tan 3L axle with stop into the hood. It goes through the second hole of the post from the top and the leg of the double-bent beam behind it.
 
-**NB** · Sett panseret ned mellom de to stolpene ovenfra. På hver side skyver du en mørk beige 3L-aksel med stopp gjennom det andre hullet ovenfra i stolpen, gjennom det hvite panelet og inn i panseret.
+**NB** · Sett panseret ned mellom de to stolpene ovenfra. På hver side skyver du en mørk beige 3L-aksel med stopp inn i panseret. Den går gjennom det andre hullet ovenfra i stolpen og beinet på den dobbeltbøyde bjelken bak den.
 
-**RU** · Опустите капот сверху между двумя стойками. С каждой стороны проденьте тёмно-бежевую ось 3L с упором через второе сверху отверстие стойки, через белую панель и в капот.
+**RU** · Опустите капот сверху между двумя стойками. С каждой стороны вставьте в капот тёмно-бежевую ось 3L с упором. Она проходит через второе сверху отверстие стойки и ножку балки с двойным изгибом за ней.
 
-**DE** · Setze die Haube von oben zwischen die beiden Pfosten. Schiebe auf jeder Seite eine dunkelbeige 3L-Achse mit Anschlag durch das zweite Loch des Pfostens von oben, durch die weiße Verkleidung und in die Haube.
+**DE** · Setze die Haube von oben zwischen die beiden Pfosten. Schiebe auf jeder Seite eine dunkelbeige 3L-Achse mit Anschlag in die Haube. Sie geht durch das zweite Loch des Pfostens von oben und den Schenkel des doppelt gebogenen Trägers dahinter.
 
 ![ROBODOZ3R · 52](steps/robodoz3r-52.png)
 
@@ -796,13 +796,13 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=31) · 1 × `2780:0` · 1 × `32009:0` · 1 × `43093:1` · 1 × `87083:72`
 
-**EN** · Build the left support roller on the table. Hold a double-bent beam with its long leg down. Count from the bottom and push everything in from the back side. Blue axle pin into hole 1, cross end first. Black pin into hole 2. Dark grey 4L axle with stop through hole 3.
+**EN** · Build the left support roller on the table. Hold a double-bent beam with its long leg down and count its holes from the bottom. From the back, push a blue axle pin into hole 1, cross end first, and a black pin into hole 2. Push a dark grey 4L axle with stop through hole 3.
 
-**NB** · Bygg venstre støtterulle på bordet. Hold en dobbeltbøyd bjelke med det lange beinet ned. Tell nedenfra, og skyv alt inn fra baksiden. Blå akselpinne i hull 1 med kryssenden først. Svart pinne i hull 2. Mørkegrå 4L-aksel med stopp gjennom hull 3.
+**NB** · Bygg venstre støtterulle på bordet. Hold en dobbeltbøyd bjelke med det lange beinet ned, og tell hullene nedenfra. Skyv fra baksiden en blå akselpinne inn i hull 1 med kryssenden først og en svart pinne inn i hull 2. Skyv en mørkegrå 4L-aksel med stopp gjennom hull 3.
 
-**RU** · Соберите левый опорный ролик на столе. Держите балку с двойным изгибом длинным плечом вниз. Считайте снизу и вставляйте всё с обратной стороны. Синий осевой штифт в отверстие 1 крестообразным концом. Чёрный штифт в отверстие 2. Тёмно-серую ось 4L с упором в отверстие 3.
+**RU** · Соберите левый опорный ролик на столе. Держите балку с двойным изгибом длинным плечом вниз и считайте отверстия снизу. С обратной стороны вставьте синий осевой штифт крестообразным концом в отверстие 1 и чёрный штифт в отверстие 2. Проденьте тёмно-серую ось 4L с упором через отверстие 3.
 
-**DE** · Baue die linke Stützrolle auf dem Tisch. Halte einen doppelt gebogenen Träger mit dem langen Schenkel nach unten. Zähle von unten und stecke alles von der Rückseite ein. Blauer Achsstift in Loch 1, Kreuzende zuerst. Schwarzer Stift in Loch 2. Dunkelgraue 4L-Achse mit Anschlag durch Loch 3.
+**DE** · Baue die linke Stützrolle auf dem Tisch. Halte einen doppelt gebogenen Träger mit dem langen Schenkel nach unten und zähle die Löcher von unten. Stecke von der Rückseite einen blauen Achsstift mit dem Kreuzende zuerst in Loch 1 und einen schwarzen Stift in Loch 2. Schiebe eine dunkelgraue 4L-Achse mit Anschlag durch Loch 3.
 
 ![ROBODOZ3R · 53](steps/robodoz3r-53.png)
 
@@ -1640,13 +1640,13 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 62–63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=62) · 1 × `72156:15`
 
-**EN** · Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures: B and C in the first, A, 1 and 4 in the second. No cable may touch the blade links or the tracks. Original building instructions by Mark Crosbie and Philippe “Philo” Hurbain.
+**EN** · Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures: B and C in the first, A, 1 and 4 in the second. No cable may touch the blade links or the tracks.
 
-**NB** · Snu roboten: ROBODOZ3R er ferdig, med fjernkontrollen ved siden av. Sammenlign kablene med de små bildene: B og C i det første, A, 1 og 4 i det andre. Ingen kabel må ta borti skjærstengene eller beltene. Original byggeveiledning av Mark Crosbie og Philippe «Philo» Hurbain.
+**NB** · Snu roboten: ROBODOZ3R er ferdig, med fjernkontrollen ved siden av. Sammenlign kablene med de små bildene: B og C i det første, A, 1 og 4 i det andre. Ingen kabel må ta borti skjærstengene eller beltene.
 
-**RU** · Поверните робота: ROBODOZ3R готов, пульт лежит рядом. Сравните кабели с маленькими рисунками: B и C на первом, A, 1 и 4 на втором. Кабели не должны касаться тяг отвала и гусениц. Оригинальная инструкция: Mark Crosbie и Philippe «Philo» Hurbain.
+**RU** · Поверните робота: ROBODOZ3R готов, пульт лежит рядом. Сравните кабели с маленькими рисунками: B и C на первом, A, 1 и 4 на втором. Кабели не должны касаться тяг отвала и гусениц.
 
-**DE** · Drehe den Roboter um: Dein ROBODOZ3R ist fertig, die Fernbedienung liegt daneben. Vergleiche die Kabel mit den kleinen Bildern: B und C im ersten, A, 1 und 4 im zweiten. Kein Kabel darf die Schildstangen oder die Ketten berühren. Originalbauanleitung von Mark Crosbie und Philippe „Philo“ Hurbain.
+**DE** · Drehe den Roboter um: Dein ROBODOZ3R ist fertig, die Fernbedienung liegt daneben. Vergleiche die Kabel mit den kleinen Bildern: B und C im ersten, A, 1 und 4 im zweiten. Kein Kabel darf die Schildstangen oder die Ketten berühren.
 
 ![ROBODOZ3R · 110](steps/robodoz3r-110.png)
 
@@ -1746,13 +1746,13 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
-**EN** · Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side.
+**EN** · Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side. Now the beam lies loose.
 
-**NB** · Trekk den røde bjelken over EV3 ett hull mot USB-siden. De to svarte pinnene må komme ut av rullestøtten på høyttalersiden.
+**NB** · Trekk den røde bjelken over EV3 ett hull mot USB-siden. De to svarte pinnene må komme ut av rullestøtten på høyttalersiden. Nå ligger bjelken løs.
 
-**RU** · Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры с роликами со стороны динамика.
+**RU** · Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры с роликами со стороны динамика. Теперь балка лежит свободно.
 
-**DE** · Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen.
+**DE** · Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen. Jetzt liegt der Träger lose.
 
 ![ROBODOZ3R · 117](steps/robodoz3r-117.png)
 
@@ -1774,13 +1774,13 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
-**EN** · Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit and the tracks stay where they are.
+**EN** · Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit with cable 1 and the other track stay where they are.
 
-**NB** · Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3, sammen med kabel A. Skjæret, drivenheten og beltene blir der de er.
+**NB** · Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3, sammen med kabel A. Skjæret, drivenheten med kabel 1 og det andre beltet blir der de er.
 
-**RU** · Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх вместе с кабелем A. Отвал, привод и гусеницы остаются на месте.
+**RU** · Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх вместе с кабелем A. Отвал, привод с кабелем 1 и вторая гусеница остаются на месте.
 
-**DE** · Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab, zusammen mit Kabel A. Schild, Antriebseinheit und Ketten bleiben, wo sie sind.
+**DE** · Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab, zusammen mit Kabel A. Schild, Antriebseinheit mit Kabel 1 und die andere Kette bleiben, wo sie sind.
 
 ![ROBODOZ3R · 119](steps/robodoz3r-119.png)
 
@@ -1816,6 +1816,6 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 4 × `2736:71` · 69 × `2780:0` · 9 × `32009:0` · 1 × `32034:4` · 6 × `32054:4` · 2 × `32062:4` · 4 × `32073:71` · 4 × `32123b:14` · 8 × `32140:0` · 10 × `32184:4` · 2 × `32209:72` · 1 × `32270:0` · 11 × `32271:0` · 2 × `32278:0` · 2 × `32291:4` · 2 × `32293:0` · 6 × `32316:0` · 2 × `32348:0` · 4 × `32498:0` · 7 × `32523:0` · 2 × `32524:0` · 1 × `32525:4` · 2 × `32526:0` · 4 × `3713:4` · 4 × `40490:0` · 4 × `41239:0` · 2 × `41669:4` · 3 × `42003:4` · 3 × `42610:71` · 22 × `43093:1` · 1 × `44294:71` · 7 × `4519:71` · 2 × `48989:71` · 72 × `53992k01:256` · 2 × `55013:72` · 4 × `56145:0` · 6 × `60483:0` · 2 × `60484:0` · 1 × `61070:15` · 1 × `61071:15` · 2 × `62462:71` · 1 × `64179:71` · 2 × `64391:15` · 2 × `64683:15` · 34 × `6558:1` · 2 × `6587:28` · 1 × `6589:19` · 1 × `72156:15` · 2 × `87083:72` · 1 × `87408:0` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95654:15` · 2 × `95658:15` · 1 × `99455:15`
 
-[ROBODOZ3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) design, building and programming instructions ©2013 Mark Crosbie, made for The LEGO Group · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
+[ROBODOZ3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) design, building and programming instructions ©2013 Mark Crosbie, Philippe "Philo" Hurbain, made for The LEGO Group · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
 
 PDF SHA-256 `59e660be8c1bacc43d7dae3153ec19cea93a960012127375f1d08e3dc534f2d8` · [Reproduction](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/)

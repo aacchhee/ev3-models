@@ -102,9 +102,10 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     props = source.get("PROPS", {})
     # GONE = [(112, 116, ids)] leaves parts out of the pictures of these steps. OFF = {110} turns the arrows of PULL
     # around, away from the robot. Both are for steps at the end that take the model apart, such as to change the
-    # batteries.
+    # batteries. BARE = {110} leaves out the second arrows on the far side of the parts that come off.
     # EXTRA = [(109, titles)] gives the steps from there on a section of their own on the website.
     gone, off, extras = source.get("GONE", []), source.get("OFF", ()), source.get("EXTRA", [])
+    bare = source.get("BARE", ())
     cables = source.get("CABLES", {})  # {step: {length: count}}
     # MARKS = True puts a green ring or cross on every hole that takes a part. Each one has to show in a picture
     # of its step. UNSEEN = {step: {"hole": count}} accepts connections that no view can show.
@@ -205,7 +206,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                 arrows = found+arrows
                 if n in off:
                     moved = [row for i,row in zip(order,rows) if any(i in ids for ids,_ in pulls[label])]
-                    arrows = outwards(joints, moved, found)+arrows[len(found):]
+                    lines = outwards(joints, moved, found)
+                    arrows = (lines[::2] if n in bare else lines)+arrows[len(found):]
             except ValueError as fault:
                 faults.append(f"{label}: {fault}")
         if marked and n < min([first for first,_ in extras], default=n+1):  # The way back in later does not count.

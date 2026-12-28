@@ -32,7 +32,7 @@ porter:
 rac3r:
   - ["The front wheels steer like on a real truck.","Forhjulene svinger som på en ekte lastebil.","Передние колёса поворачивают, как у настоящего грузовика.","Die Vorderräder lenken wie bei einem echten Lkw."]
   - ["Two large motors drive the rear wheels, one for each side.","To store motorer driver bakhjulene, én på hver side.","Два больших мотора крутят задние колёса, по одному на сторону.","Zwei große Motoren treiben die Hinterräder an, einer auf jeder Seite."]
-  - ["The infrared sensor in the bumper takes orders from the remote control.","Den infrarøde sensoren i støtfangeren tar imot signaler fra fjernkontrollen.","ИК-датчик в бампере принимает команды с пульта.","Der Infrarotsensor in der Stoßstange empfängt die Fernbedienung."]
+  - ["The infrared sensor above the front bumper takes orders from the remote control.","Den infrarøde sensoren over støtfangeren foran tar imot signaler fra fjernkontrollen.","ИК-датчик над передним бампером принимает команды с пульта.","Der Infrarotsensor über der vorderen Stoßstange empfängt die Fernbedienung."]
   - ["A cab with mudguards makes it look like a racing truck.","Førerhus og skjermer får den til å ligne en racerlastebil.","С кабиной и крыльями он похож на гоночный грузовик.","Mit Kabine und Kotflügeln sieht er aus wie ein Renntruck."]
 bobb3e:
   - ["A motor raises and lowers the forks at the front.","En motor hever og senker gaflene foran.","Мотор поднимает и опускает вилы.","Ein Motor hebt und senkt die Gabel vorn."]
@@ -43,7 +43,6 @@ robodoz3r:
   - ["A motor lifts the big blade and lowers it to the floor.","En motor løfter det store skjæret og senker det mot gulvet.","Мотор поднимает большой отвал и опускает его к полу.","Ein Motor hebt das große Schild und senkt es auf den Boden."]
   - ["Tracks and gear wheels give it a real bulldozer look.","Belter og tannhjul får den til å ligne en ekte bulldoser.","С гусеницами и большими шестернями он похож на настоящий бульдозер.","Mit Ketten und Zahnrädern sieht er aus wie eine echte Planierraupe."]
   - ["Drive it with the infrared remote control that comes with the set.","Kjør den med den infrarøde fjernkontrollen fra settet.","Им можно управлять с ИК-пульта из набора.","Steuere ihn mit der Infrarot-Fernbedienung aus dem Set."]
-  - ["A red button at the back can switch from remote control to driving by itself.","En rød knapp bak kan bytte fra fjernstyring til selvkjøring.","Красная кнопка сзади может переключать его с пульта на самостоятельную езду.","Ein roter Knopf hinten kann von Fernsteuerung auf selbstständiges Fahren umschalten."]
 plott3r:
   - ["It draws on a strip of paper with an ordinary felt-tip pen.","Den tegner på en papirstrimmel med en vanlig tusj.","Он рисует на полоске бумаги обычным фломастером.","Er zeichnet mit einem normalen Filzstift auf einen Papierstreifen."]
   - ["One motor feeds the paper, one moves the pen and one lifts it.","Én motor mater papiret, én flytter pennen og én løfter den.","Один мотор подаёт бумагу, второй двигает фломастер, третий его поднимает.","Ein Motor schiebt das Papier, einer bewegt den Stift und einer hebt ihn an."]

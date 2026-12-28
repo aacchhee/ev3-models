@@ -1,6 +1,6 @@
 # ROBODOZ3R
 
-Design by Mark Crosbie
+Design by Mark Crosbie. Building instructions by Mark Crosbie and Philippe “Philo” Hurbain.
 
 https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf
 

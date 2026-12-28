@@ -13,7 +13,7 @@ UPSIDE_DOWN = [1,.6,1,0,1,0]  # From behind, for a sensor that lies on its head.
 MARKS = True
 FOCUS, DETAILS, PARKED, PULL, ARROWS, ZOOM, CABLES = {}, {}, {}, {}, {}, {}, {}  # See bonus.py.
 SHA256 = '59e660be8c1bacc43d7dae3153ec19cea93a960012127375f1d08e3dc534f2d8'
-SITE = dict(title='ROBODOZ3R', designer='Mark Crosbie', cables={'25 cm': 3, '35 cm': 2}, ports={
+SITE = dict(title='ROBODOZ3R', designer='Mark Crosbie, Philippe "Philo" Hurbain', cables={'25 cm': 3, '35 cm': 2}, ports={
     'A': ['medium motor, blade', 'mellomstor motor, skjær', 'средний мотор, отвал', 'mittlerer Motor, Schild'],
     'B': ['large motor, right track (USB side)', 'stor motor, høyre belte (USB-siden)', 'большой мотор, правая гусеница (сторона USB)', 'großer Motor, rechte Kette (USB-Seite)'],
     'C': ['large motor, left track (speaker side)', 'stor motor, venstre belte (høyttalersiden)', 'большой мотор, левая гусеница (сторона динамика)', 'großer Motor, linke Kette (Lautsprecherseite)'],
@@ -761,10 +761,10 @@ pin(-100,-290,-40,'yx')
 p(42610,71,-100,-300,-40,'xz')
 
 stage(30,30,FRONT_RIGHT,"""
-Set the hood between the two posts from above. On each side, push a dark tan 3L axle with stop through the second hole of the post from the top, through the white panel and into the hood.
-Sett panseret ned mellom de to stolpene ovenfra. På hver side skyver du en mørk beige 3L-aksel med stopp gjennom det andre hullet ovenfra i stolpen, gjennom det hvite panelet og inn i panseret.
-Опустите капот сверху между двумя стойками. С каждой стороны проденьте тёмно-бежевую ось 3L с упором через второе сверху отверстие стойки, через белую панель и в капот.
-Setze die Haube von oben zwischen die beiden Pfosten. Schiebe auf jeder Seite eine dunkelbeige 3L-Achse mit Anschlag durch das zweite Loch des Pfostens von oben, durch die weiße Verkleidung und in die Haube.
+Set the hood between the two posts from above. On each side, push a dark tan 3L axle with stop into the hood. It goes through the second hole of the post from the top and the leg of the double-bent beam behind it.
+Sett panseret ned mellom de to stolpene ovenfra. På hver side skyver du en mørk beige 3L-aksel med stopp inn i panseret. Den går gjennom det andre hullet ovenfra i stolpen og beinet på den dobbeltbøyde bjelken bak den.
+Опустите капот сверху между двумя стойками. С каждой стороны вставьте в капот тёмно-бежевую ось 3L с упором. Она проходит через второе сверху отверстие стойки и ножку балки с двойным изгибом за ней.
+Setze die Haube von oben zwischen die beiden Pfosten. Schiebe auf jeder Seite eine dunkelbeige 3L-Achse mit Anschlag in die Haube. Sie geht durch das zweite Loch des Pfostens von oben und den Schenkel des doppelt gebogenen Trägers dahinter.
 """)
 dock()
 for s in sides:
@@ -790,10 +790,10 @@ def roller(s):
 
 
 stage(31,31,REAR_LEFT,"""
-Build the left support roller on the table. Hold a double-bent beam with its long leg down. Count from the bottom and push everything in from the back side. Blue axle pin into hole 1, cross end first. Black pin into hole 2. Dark grey 4L axle with stop through hole 3.
-Bygg venstre støtterulle på bordet. Hold en dobbeltbøyd bjelke med det lange beinet ned. Tell nedenfra, og skyv alt inn fra baksiden. Blå akselpinne i hull 1 med kryssenden først. Svart pinne i hull 2. Mørkegrå 4L-aksel med stopp gjennom hull 3.
-Соберите левый опорный ролик на столе. Держите балку с двойным изгибом длинным плечом вниз. Считайте снизу и вставляйте всё с обратной стороны. Синий осевой штифт в отверстие 1 крестообразным концом. Чёрный штифт в отверстие 2. Тёмно-серую ось 4L с упором в отверстие 3.
-Baue die linke Stützrolle auf dem Tisch. Halte einen doppelt gebogenen Träger mit dem langen Schenkel nach unten. Zähle von unten und stecke alles von der Rückseite ein. Blauer Achsstift in Loch 1, Kreuzende zuerst. Schwarzer Stift in Loch 2. Dunkelgraue 4L-Achse mit Anschlag durch Loch 3.
+Build the left support roller on the table. Hold a double-bent beam with its long leg down and count its holes from the bottom. From the back, push a blue axle pin into hole 1, cross end first, and a black pin into hole 2. Push a dark grey 4L axle with stop through hole 3.
+Bygg venstre støtterulle på bordet. Hold en dobbeltbøyd bjelke med det lange beinet ned, og tell hullene nedenfra. Skyv fra baksiden en blå akselpinne inn i hull 1 med kryssenden først og en svart pinne inn i hull 2. Skyv en mørkegrå 4L-aksel med stopp gjennom hull 3.
+Соберите левый опорный ролик на столе. Держите балку с двойным изгибом длинным плечом вниз и считайте отверстия снизу. С обратной стороны вставьте синий осевой штифт крестообразным концом в отверстие 1 и чёрный штифт в отверстие 2. Проденьте тёмно-серую ось 4L с упором через отверстие 3.
+Baue die linke Stützrolle auf dem Tisch. Halte einen doppelt gebogenen Träger mit dem langen Schenkel nach unten und zähle die Löcher von unten. Stecke von der Rückseite einen blauen Achsstift mit dem Kreuzende zuerst in Loch 1 und einen schwarzen Stift in Loch 2. Schiebe eine dunkelgraue 4L-Achse mit Anschlag durch Loch 3.
 """,True)
 support(1)
 
@@ -1433,10 +1433,10 @@ for s in sides:
 near()
 
 stage(62,63,FRONT_RIGHT,"""
-Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures: B and C in the first, A, 1 and 4 in the second. No cable may touch the blade links or the tracks. Original building instructions by Mark Crosbie and Philippe “Philo” Hurbain.
-Snu roboten: ROBODOZ3R er ferdig, med fjernkontrollen ved siden av. Sammenlign kablene med de små bildene: B og C i det første, A, 1 og 4 i det andre. Ingen kabel må ta borti skjærstengene eller beltene. Original byggeveiledning av Mark Crosbie og Philippe «Philo» Hurbain.
-Поверните робота: ROBODOZ3R готов, пульт лежит рядом. Сравните кабели с маленькими рисунками: B и C на первом, A, 1 и 4 на втором. Кабели не должны касаться тяг отвала и гусениц. Оригинальная инструкция: Mark Crosbie и Philippe «Philo» Hurbain.
-Drehe den Roboter um: Dein ROBODOZ3R ist fertig, die Fernbedienung liegt daneben. Vergleiche die Kabel mit den kleinen Bildern: B und C im ersten, A, 1 und 4 im zweiten. Kein Kabel darf die Schildstangen oder die Ketten berühren. Originalbauanleitung von Mark Crosbie und Philippe „Philo“ Hurbain.
+Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures: B and C in the first, A, 1 and 4 in the second. No cable may touch the blade links or the tracks.
+Snu roboten: ROBODOZ3R er ferdig, med fjernkontrollen ved siden av. Sammenlign kablene med de små bildene: B og C i det første, A, 1 og 4 i det andre. Ingen kabel må ta borti skjærstengene eller beltene.
+Поверните робота: ROBODOZ3R готов, пульт лежит рядом. Сравните кабели с маленькими рисунками: B и C на первом, A, 1 и 4 на втором. Кабели не должны касаться тяг отвала и гусениц.
+Drehe den Roboter um: Dein ROBODOZ3R ist fertig, die Fernbedienung liegt daneben. Vergleiche die Kabel mit den kleinen Bildern: B und C im ersten, A, 1 und 4 im zweiten. Kein Kabel darf die Schildstangen oder die Ketten berühren.
 """)
 p(72156,15,-320,-5,-100,'zy')
 pulled().append((range(1,count()+1), WAY))  # The finished robot in full colour.
@@ -1551,10 +1551,10 @@ Ziehe die Rollenstütze seitlich heraus.
 off(SUPPORT, x=-90)
 
 stage(63,63,[-.8,-.8,1],"""
-Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side.
-Trekk den røde bjelken over EV3 ett hull mot USB-siden. De to svarte pinnene må komme ut av rullestøtten på høyttalersiden.
-Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры с роликами со стороны динамика.
-Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen.
+Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side. Now the beam lies loose.
+Trekk den røde bjelken over EV3 ett hull mot USB-siden. De to svarte pinnene må komme ut av rullestøtten på høyttalersiden. Nå ligger bjelken løs.
+Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры с роликами со стороны динамика. Теперь балка лежит свободно.
+Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen. Jetzt liegt der Träger lose.
 """)
 shifted()
 pulled().append((CROSSBAR, (0,0,0)))
@@ -1574,10 +1574,10 @@ pulled().append((LINKS, (0,0,0)))
 near(60)
 
 stage(63,63,FRONT_LEFT,"""
-Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit and the tracks stay where they are.
-Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3, sammen med kabel A. Skjæret, drivenheten og beltene blir der de er.
-Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх вместе с кабелем A. Отвал, привод и гусеницы остаются на месте.
-Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab, zusammen mit Kabel A. Schild, Antriebseinheit und Ketten bleiben, wo sie sind.
+Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit with cable 1 and the other track stay where they are.
+Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3, sammen med kabel A. Skjæret, drivenheten med kabel 1 og det andre beltet blir der de er.
+Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх вместе с кабелем A. Отвал, привод с кабелем 1 и вторая гусеница остаются на месте.
+Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab, zusammen mit Kabel A. Schild, Antriebseinheit mit Kabel 1 und die andere Kette bleiben, wo sie sind.
 """)
 shifted()
 hang()
@@ -1631,7 +1631,7 @@ PULL['51a'] = [([i+1], (0,-42*k,0)) for k,i in enumerate(exhaust) if k]
 # How far an axle goes in, cut open along it: the axle and the parts around it, the hindmost first.
 UP, SIDE = [0,-1,0], [1,0,0]
 SECTIONS = {step: [dict(axis=axis, show=show, eye=eye, width=110)] for step,axis,show,eye in (
-    (9, 31, [20], SIDE), (12, 37, [32,36], UP), (31, 86, [85], UP), (34, 87, [88,90,92,93,95], UP),
+    (9, 31, [20], SIDE), (12, 37, [32,36], UP), (31, 86, [85], UP), (34, 87, [88,89,90,92,93,95], UP),
     (54, 148, [145,149,150,151], UP), (58, 164, [161], UP), (70, 197, [195], UP), (74, 210, [202,208], UP),
     (77, 211, [205,209,145], UP), (81, 225, [226,227], UP), (96, 295, [296,297], UP), (84, 231, [215,223,232,233], UP), (85, 235, [234,236,237], UP),
     (91, 278, [275,279,280,281], UP), (99, 301, [285,293,302,303], UP), (100, 305, [304,306,307], UP))}
@@ -1815,10 +1815,12 @@ LEADS = {
             (-83.5, -90, 251.2), (-58.6, -61.8, 173), (-57.4, -21, 154.2), (-86.7, 19.5, 112.8), (-57, -18, 130)],
             flat={2: (0.41, -0.74, 0.53), 3: (0.83, -0.33, 0.45), 4: (0.77, -0.48, 0.41), 5: (0.24, -0.12, 0.96),
                   6: (0.25, 0.87, 0.42)})),
-        (77, dict(ends="device brick", fold=True, points=[(0, -286, 240), (57.3, -377.8, 192.7),
-            (-5.9, -245.2, 170.6), (-88.3, -238.8, 114.6), (-71.1, -174.5, 70.5), (-68.9, -126.7, 141.8),
-            (-76, -73.1, 162.3), (-57, -33, 154.5), (-36.7, 35.7, 143.1), (-57, -18, 130)],
-            flat={2: (0.62, -0.76, 0.21), 3: (0.32, -0.62, -0.72), 4: (0.95, -0.32, 0.02), 5: (0.91, 0.14, 0.4)})),
+        (77, dict(ends="device brick", fold=True, points=[(0, -286, 240), (-63.5, -250.3, 229.6),
+            (-37.5, -251.3, 194.6), (-90.9, -256.4, 218.4), (-114.8, -229, 256.6), (-159.1, -185, 242.1),
+            (-112.6, -117, 180.7), (-91.6, -102.2, 158.9), (-61.7, -53.6, 158.9), (-57.5, -30.8, 153.9),
+            (-65.7, 8.8, 128.1), (-57, -18, 130)],
+            flat={2: (0.03, 0.98, 0.21), 3: (0.49, 0.11, -0.86), 4: (0.03, 0.96, -0.28), 5: (0.41, -0.61, -0.67),
+                  6: (-0.14, -0.67, 0.73), 7: (0.58, -0.81, 0.06)})),
     ]),
     "4": dict(cm=25, device=85, brick=1, by=1, ways=[
         (40, dict(ends="device brick", fold=True, points=[(0, -346, 160), (67.1, -351.4, 194.4), (24.4, -310, 220.1),

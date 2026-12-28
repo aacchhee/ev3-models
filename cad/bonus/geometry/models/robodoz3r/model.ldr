@@ -1,6 +1,6 @@
 0 ROBODOZ3R | LEGO MINDSTORMS EV3 31313 | static review
 0 Name: model.ldr
-0 // Design by Mark Crosbie
+0 // Design by Mark Crosbie, Philippe "Philo" Hurbain
 0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf
 0 // PDF SHA256 59e660be8c1bacc43d7dae3153ec19cea93a960012127375f1d08e3dc534f2d8
 0 // See CREDITS.md for scope and inferences.
@@ -248,11 +248,11 @@
 1 0 -100 -290 -40 0 1 0 1 0 0 0 0 -1 2780.dat
 1 71 -100 -300 -40 1 0 0 0 0 -1 0 1 0 42610.dat
 0 STEP
-0 // 52 | PDF 30-30 | Set the hood between the two posts from above. On each side, push a dark tan 3L axle with stop through the second hole of the post from the top, through the white panel and into the hood.
+0 // 52 | PDF 30-30 | Set the hood between the two posts from above. On each side, push a dark tan 3L axle with stop into the hood. It goes through the second hole of the post from the top and the leg of the double-bent beam behind it.
 1 28 -60 -220 0 -1 0 0 0 1 0 0 0 -1 6587.dat
 1 28 60 -220 0 1 0 0 0 1 0 0 0 1 6587.dat
 0 STEP
-0 // 53 | PDF 31-31 | Build the left support roller on the table. Hold a double-bent beam with its long leg down. Count from the bottom and push everything in from the back side. Blue axle pin into hole 1, cross end first. Black pin into hole 2. Dark grey 4L axle with stop through hole 3.
+0 // 53 | PDF 31-31 | Build the left support roller on the table. Hold a double-bent beam with its long leg down and count its holes from the bottom. From the back, push a blue axle pin into hole 1, cross end first, and a black pin into hole 2. Push a dark grey 4L axle with stop through hole 3.
 1 0 100 -180 80 0 -1 0 0 0 -1 1 0 0 32009.dat
 1 1 90 -20 80 1 0 0 0 1 0 0 0 1 43093.dat
 1 0 90 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
@@ -576,7 +576,7 @@
 1 4 -100 -300 160 0 1 0 -1 0 0 0 0 1 41669.dat
 1 4 100 -300 160 0 -1 0 1 0 0 0 0 1 41669.dat
 0 STEP
-0 // 110 | PDF 62-63 | Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures: B and C in the first, A, 1 and 4 in the second. No cable may touch the blade links or the tracks. Original building instructions by Mark Crosbie and Philippe “Philo” Hurbain.
+0 // 110 | PDF 62-63 | Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures: B and C in the first, A, 1 and 4 in the second. No cable may touch the blade links or the tracks.
 1 15 -320 -5 -100 0 0 -1 0 1 0 1 0 0 72156.dat
 0 STEP
 0 // 111 | PDF 63-63 | Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3. Unplug cables A, B and C from the front of the EV3 and cable 4 from the infrared sensor.
@@ -591,11 +591,11 @@
 0 STEP
 0 // 116 | PDF 63-63 | Pull the roller support out sideways.
 0 STEP
-0 // 117 | PDF 63-63 | Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side.
+0 // 117 | PDF 63-63 | Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side. Now the beam lies loose.
 0 STEP
 0 // 118 | PDF 63-63 | Unclip the upper end of the black link from its ball on each side. Pull it outwards and let the link hang down.
 0 STEP
-0 // 119 | PDF 63-63 | Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit and the tracks stay where they are.
+0 // 119 | PDF 63-63 | Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit with cable 1 and the other track stay where they are.
 0 STEP
 0 // 120 | PDF 63-63 | Now the battery lid is free. Press its two tabs on the speaker side and lift it off. Put in six new AA batteries, or the rechargeable battery, and close it.
 0 STEP

@@ -144,7 +144,13 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
     xmin=Math.min(xmin,x-3);xmax=Math.max(xmax,x+3);ymin=Math.min(ymin,y-3);ymax=Math.max(ymax,y+3);
     widen(x,y);
   }
-  for(const [centre] of options.marks||[])widen(...rot(camera,centre));
+  for(const hole of options.marks||[]){
+    widen(...rot(camera,hole[0]));
+    for(const face of mark(hole))for(let i=1;i<=3;i++){  // No ring may be cut off by the edge.
+      const [x,y]=rot(camera,face[i]);
+      xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y);
+    }
+  }
   if(options.zoom){
     xmin=Math.max(xmin,near[0]-options.zoom);xmax=Math.min(xmax,near[1]+options.zoom);
     ymin=Math.max(ymin,near[2]-options.zoom);ymax=Math.min(ymax,near[3]+options.zoom);
