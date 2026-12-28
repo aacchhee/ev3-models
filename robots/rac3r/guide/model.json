@@ -12,10 +12,10 @@
  "steps": [
   {
    "text": [
-    "Lay the medium motor with both grey mounts up.\nThe red hub is the front of the truck.\nThe truck stays upside down until step 23.",
+    "Lay the medium motor with both grey mounts up.\nThe red hub is the front of the truck.\nThe truck stays upside down up to and including step 23.",
     "Legg den mellomstore motoren med begge de grå festene opp.\nDet røde navet er fronten på bilen.\nBilen ligger opp ned til og med trinn 23.",
     "Положите средний мотор серыми проушинами вверх.\nКрасная ступица смотрит вперёд.\nМашина лежит вверх дном до шага 23 включительно.",
-    "Lege den mittleren Motor so hin, dass beide grauen Laschen oben sind.\nDie rote Nabe ist die Front des Trucks.\nBis Schritt 23 liegt der Truck auf dem Kopf."
+    "Lege den mittleren Motor so hin, dass beide grauen Laschen oben sind.\nDie rote Nabe ist die Front des Trucks.\nBis einschließlich Schritt 23 liegt der Truck auf dem Kopf."
    ],
    "parts": "2780-0:6 99455-15:1",
    "detail": 1
@@ -127,10 +127,10 @@
   },
   {
    "text": [
-    "Hold the gear above the beam with its teeth down and the yellow half bush below the beam.\nPush the axle up until it sticks out 2 cm above the gear (small picture).\nWhen you turn the red connector, the axle must turn too.",
-    "Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken.\nSkyv akselen opp til den stikker 2 cm ut over tannhjulet (lite bilde).\nNår du vrir på den røde hylsen, skal akselen gå rundt.",
-    "Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой.\nПроденьте ось снизу, чтобы она вышла над шестернёй на 2 см (малый рисунок).\nПри повороте красного соединителя ось тоже должна вращаться.",
-    "Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter.\nSchiebe die Achse von unten ein, bis sie 2 cm über das Zahnrad hinausragt (kleines Bild).\nWenn du den roten Verbinder drehst, muss sich die Achse mitdrehen."
+    "Hold the gear above the beam with its teeth down and the yellow half bush below the beam.\nPush the axle up until three holes of it stick out above the beam (small picture).\nWhen you turn the red connector, the axle must turn too.",
+    "Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken.\nSkyv akselen opp til tre hull av den stikker ut over bjelken (lite bilde).\nNår du vrir på den røde hylsen, skal akselen gå rundt.",
+    "Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой.\nПроденьте ось снизу, чтобы над балкой выступала длина в три отверстия (малый рисунок).\nПри повороте красного соединителя ось тоже должна вращаться.",
+    "Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter.\nSchiebe die Achse von unten ein, bis drei Löcher davon über den Träger hinausragen (kleines Bild).\nWenn du den roten Verbinder drehst, muss sich die Achse mitdrehen."
    ],
    "parts": "32123b-14:1 32198a-19:1 60485-71:1",
    "detail": 1
@@ -347,10 +347,10 @@
   },
   {
    "text": [
-    "Build the side part on the table.\nThe long blue pins go in with the short end.\nPush the red pin in only until its tip is level with the thick end of the panel.",
-    "Bygg sidedelen på bordet.\nDe lange blå pinnene settes inn med den korte enden.\nSkyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.",
-    "Соберите боковую часть на столе.\nДлинные синие штифты вставьте коротким концом.\nКрасный штифт вставьте только вровень с толстым концом панели.",
-    "Baue das Seitenteil auf dem Tisch.\nDie langen blauen Stifte kommen mit dem kurzen Ende hinein.\nSchiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist."
+    "Build the side part on the table.\nThe long blue pins go in with the short end.\nPush the red pin in only until its tip is level with the thick end of the panel.\nYou push it home in step 41.",
+    "Bygg sidedelen på bordet.\nDe lange blå pinnene settes inn med den korte enden.\nSkyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.\nDu skyver den helt inn i trinn 41.",
+    "Соберите боковую часть на столе.\nДлинные синие штифты вставьте коротким концом.\nКрасный штифт вставьте только вровень с толстым концом панели.\nДо конца вы вдвинете его в шаге 41.",
+    "Baue das Seitenteil auf dem Tisch.\nDie langen blauen Stifte kommen mit dem kurzen Ende hinein.\nSchiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist.\nGanz hinein kommt er in Schritt 41."
    ],
    "parts": "32054-4:1 64393-15:1 6558-1:2"
   },
@@ -403,10 +403,10 @@
   },
   {
    "text": [
-    "Build the other side as a mirror image, with the other panel.\nPush the red pin in only until its tip is level with the thick end of the panel.",
-    "Bygg den andre siden speilvendt, med det andre panelet.\nSkyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.",
-    "Другую сторону соберите зеркально, с другой панелью.\nКрасный штифт вставьте только вровень с толстым концом панели.",
-    "Baue die andere Seite spiegelbildlich mit der anderen Verkleidung.\nSchiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist."
+    "Build the other side as a mirror image, with the other panel.\nPush the red pin in only until its tip is level with the thick end of the panel.\nYou push it home in step 47.",
+    "Bygg den andre siden speilvendt, med det andre panelet.\nSkyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.\nDu skyver den helt inn i trinn 47.",
+    "Другую сторону соберите зеркально, с другой панелью.\nКрасный штифт вставьте только вровень с толстым концом панели.\nДо конца вы вдвинете его в шаге 47.",
+    "Baue die andere Seite spiegelbildlich mit der anderen Verkleidung.\nSchiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist.\nGanz hinein kommt er in Schritt 47."
    ],
    "parts": "32054-4:1 64681-15:1 6558-1:2"
   },
@@ -497,10 +497,10 @@
   },
   {
    "text": [
-    "The thin ends of both panels point outwards and up.\nEach panel hangs on one pin and can still turn.",
-    "De tynne endene på begge panelene peker utover og opp.\nHvert panel henger på én pinne og kan fortsatt vippe.",
-    "Тонкие концы обеих панелей смотрят наружу и вверх.\nКаждая панель держится на одном штифте и пока может поворачиваться.",
-    "Die dünnen Enden beider Verkleidungen zeigen nach außen und oben.\nJede Verkleidung hängt an einem Stift und lässt sich noch drehen."
+    "The thin ends of both panels point outwards and up.\nEach panel hangs on one pin and can still turn.\nStep 54 holds them.",
+    "De tynne endene på begge panelene peker utover og opp.\nHvert panel henger på én pinne og kan fortsatt vippe.\nTrinn 54 holder dem fast.",
+    "Тонкие концы обеих панелей смотрят наружу и вверх.\nКаждая панель держится на одном штифте и пока может поворачиваться.\nИх закрепит шаг 54.",
+    "Die dünnen Enden beider Verkleidungen zeigen nach außen und oben.\nJede Verkleidung hängt an einem Stift und lässt sich noch drehen.\nSchritt 54 hält sie fest."
    ],
    "parts": "64391-15:1 64683-15:1",
    "detail": 1
@@ -536,9 +536,9 @@
   {
    "text": [
     "Plug a 25 cm cable into the sensor until it clicks.\nLead it over the front of the grey frame, down inside, under the black 9L beam and out between the motors.\nPress the two rear holes of the sensor onto the grey double pin and the black pin at the front.",
-    "Sett en 25 cm-kabel i sensoren til den klikker.\nFør den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene.\nTrykk de to hullene bak på sensoren på den grå pinnen og den svarte pinnen foran.",
-    "Подключите к датчику кабель 25 см до щелчка.\nПроведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами.\nНаденьте датчик двумя задними отверстиями на серый и чёрный штифты спереди.",
-    "Stecke ein 25-cm-Kabel in den Sensor, bis es klickt.\nFühre es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus.\nDrücke die zwei hinteren Löcher des Sensors auf den grauen und den schwarzen Stift vorn."
+    "Sett en 25 cm-kabel i sensoren til den klikker.\nFør den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene.\nTrykk de to hullene bak på sensoren på den grå dobbeltpinnen og den svarte pinnen foran.",
+    "Подключите к датчику кабель 25 см до щелчка.\nПроведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами.\nНаденьте датчик двумя задними отверстиями на серый двойной штифт и чёрный штифт спереди.",
+    "Stecke ein 25-cm-Kabel in den Sensor, bis es klickt.\nFühre es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus.\nDrücke die zwei hinteren Löcher des Sensors auf den grauen Doppelstift und den schwarzen Stift vorn."
    ],
    "parts": "95654-15:1 11145-0:1",
    "detail": 2

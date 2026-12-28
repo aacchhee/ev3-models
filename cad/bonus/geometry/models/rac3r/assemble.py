@@ -136,10 +136,10 @@ sides = (-1,1)
 
 # ---- page 3
 stage(3, (
-    "Lay the medium motor with both grey mounts up. The red hub is the front of the truck. The truck stays upside down until step 23.|"
+    "Lay the medium motor with both grey mounts up. The red hub is the front of the truck. The truck stays upside down up to and including step 23.|"
     "Legg den mellomstore motoren med begge de grå festene opp. Det røde navet er fronten på bilen. Bilen ligger opp ned til og med trinn 23.|"
     "Положите средний мотор серыми проушинами вверх. Красная ступица смотрит вперёд. Машина лежит вверх дном до шага 23 включительно.|"
-    "Lege den mittleren Motor so hin, dass beide grauen Laschen oben sind. Die rote Nabe ist die Front des Trucks. Bis Schritt 23 liegt der Truck auf dem Kopf."), over(.78,.7,-1))
+    "Lege den mittleren Motor so hin, dass beide grauen Laschen oben sind. Die rote Nabe ist die Front des Trucks. Bis einschließlich Schritt 23 liegt der Truck auf dem Kopf."), over(.78,.7,-1))
 p(99455,15,0,0,0)
 for s in sides:
     with out(60*s):
@@ -269,10 +269,10 @@ pull(since(bracket),-150)
 
 # ---- page 6
 stage(6, (
-    "Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until it sticks out 2 cm above the gear (small picture). When you turn the red connector, the axle must turn too.|"
-    "Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken. Skyv akselen opp til den stikker 2 cm ut over tannhjulet (lite bilde). Når du vrir på den røde hylsen, skal akselen gå rundt.|"
-    "Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой. Проденьте ось снизу, чтобы она вышла над шестернёй на 2 см (малый рисунок). При повороте красного соединителя ось тоже должна вращаться.|"
-    "Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter. Schiebe die Achse von unten ein, bis sie 2 cm über das Zahnrad hinausragt (kleines Bild). Wenn du den roten Verbinder drehst, muss sich die Achse mitdrehen."), over(.78,.6,-1))
+    "Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until three holes of it stick out above the beam (small picture). When you turn the red connector, the axle must turn too.|"
+    "Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken. Skyv akselen opp til tre hull av den stikker ut over bjelken (lite bilde). Når du vrir på den røde hylsen, skal akselen gå rundt.|"
+    "Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой. Проденьте ось снизу, чтобы над балкой выступала длина в три отверстия (малый рисунок). При повороте красного соединителя ось тоже должна вращаться.|"
+    "Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter. Schiebe die Achse von unten ein, bis drei Löcher davon über den Träger hinausragen (kleines Bild). Wenn du den roten Verbinder drehst, muss sich die Achse mitdrehen."), over(.78,.6,-1))
 p('32198a',19,40,17,-90,'xZ')
 p('32123b',14,40,-15,-90,'xz')
 with out(y=-120):
@@ -566,10 +566,10 @@ def sill(s, page, texts):
 
 
 sill(-1,14,[(
-    "Build the side part on the table. The long blue pins go in with the short end. Push the red pin in only until its tip is level with the thick end of the panel.|"
-    "Bygg sidedelen på bordet. De lange blå pinnene settes inn med den korte enden. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.|"
-    "Соберите боковую часть на столе. Длинные синие штифты вставьте коротким концом. Красный штифт вставьте только вровень с толстым концом панели.|"
-    "Baue das Seitenteil auf dem Tisch. Die langen blauen Stifte kommen mit dem kurzen Ende hinein. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist."),(
+    "Build the side part on the table. The long blue pins go in with the short end. Push the red pin in only until its tip is level with the thick end of the panel. You push it home in step 41.|"
+    "Bygg sidedelen på bordet. De lange blå pinnene settes inn med den korte enden. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet. Du skyver den helt inn i trinn 41.|"
+    "Соберите боковую часть на столе. Длинные синие штифты вставьте коротким концом. Красный штифт вставьте только вровень с толстым концом панели. До конца вы вдвинете его в шаге 41.|"
+    "Baue das Seitenteil auf dem Tisch. Die langen blauen Stifte kommen mit dem kurzen Ende hinein. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist. Ganz hinein kommt er in Schritt 41."),(
     "The blue pins go through holes 3 and 4 of the 7L beam, counted from the thick end of the panel. The black pin goes into hole 1.|"
     "De blå pinnene går gjennom hull 3 og 4 i 7L-bjelken, regnet fra den tykke enden av panelet. Den svarte pinnen går i hull 1.|"
     "Синие штифты проходят через отверстия 3 и 4 балки 7L, считая от толстого конца панели. Чёрный штифт входит в отверстие 1.|"
@@ -591,10 +591,10 @@ sill(-1,14,[(
     "Вдавите синий штифт, ось и чёрный штифт в наружную проушину мотора. Затем вдвиньте красный штифт вперёд в крайнее отверстие балки 13L, пока его втулка не упрётся в панель.|"
     "Drücke den blauen Stift, die Achse und den schwarzen Stift in die äußere Lasche des Motors. Schiebe dann den roten Stift nach vorn in das Endloch des 13L-Trägers, bis seine Buchse an der Verkleidung anliegt.")])
 sill(1,16,[(
-    "Build the other side as a mirror image, with the other panel. Push the red pin in only until its tip is level with the thick end of the panel.|"
-    "Bygg den andre siden speilvendt, med det andre panelet. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.|"
-    "Другую сторону соберите зеркально, с другой панелью. Красный штифт вставьте только вровень с толстым концом панели.|"
-    "Baue die andere Seite spiegelbildlich mit der anderen Verkleidung. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist."),(
+    "Build the other side as a mirror image, with the other panel. Push the red pin in only until its tip is level with the thick end of the panel. You push it home in step 47.|"
+    "Bygg den andre siden speilvendt, med det andre panelet. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet. Du skyver den helt inn i trinn 47.|"
+    "Другую сторону соберите зеркально, с другой панелью. Красный штифт вставьте только вровень с толстым концом панели. До конца вы вдвинете его в шаге 47.|"
+    "Baue die andere Seite spiegelbildlich mit der anderen Verkleidung. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist. Ganz hinein kommt er in Schritt 47."),(
     "Again the blue pins go through holes 3 and 4 and the black pin into hole 1, counted from the thick end.|"
     "Også her går de blå pinnene gjennom hull 3 og 4 og den svarte i hull 1, regnet fra den tykke enden.|"
     "Здесь тоже синие штифты проходят через отверстия 3 и 4, чёрный входит в отверстие 1, считая от толстого конца.|"
@@ -679,10 +679,10 @@ with out(z=-60):
         pin(20*s,40,-140,'zx',6628)
 
 stage(19, (
-    "The thin ends of both panels point outwards and up. Each panel hangs on one pin and can still turn.|"
-    "De tynne endene på begge panelene peker utover og opp. Hvert panel henger på én pinne og kan fortsatt vippe.|"
-    "Тонкие концы обеих панелей смотрят наружу и вверх. Каждая панель держится на одном штифте и пока может поворачиваться.|"
-    "Die dünnen Enden beider Verkleidungen zeigen nach außen und oben. Jede Verkleidung hängt an einem Stift und lässt sich noch drehen."), [1,-.5,-.6], alone=bumper)
+    "The thin ends of both panels point outwards and up. Each panel hangs on one pin and can still turn. Step 54 holds them.|"
+    "De tynne endene på begge panelene peker utover og opp. Hvert panel henger på én pinne og kan fortsatt vippe. Trinn 54 holder dem fast.|"
+    "Тонкие концы обеих панелей смотрят наружу и вверх. Каждая панель держится на одном штифте и пока может поворачиваться. Их закрепит шаг 54.|"
+    "Die dünnen Enden beider Verkleidungen zeigen nach außen und oben. Jede Verkleidung hängt an einem Stift und lässt sich noch drehen. Schritt 54 hält sie fest."), [1,-.5,-.6], alone=bumper)
 panels = count()+1
 for s in sides:
     # Page 19, step 23. The panel turns on the plain pin until its red bush
@@ -726,9 +726,9 @@ pull(since(bumper),z=-100)
 # ---- page 20
 stage(20, (
     "Plug a 25 cm cable into the sensor until it clicks. Lead it over the front of the grey frame, down inside, under the black 9L beam and out between the motors. Press the two rear holes of the sensor onto the grey double pin and the black pin at the front.|"
-    "Sett en 25 cm-kabel i sensoren til den klikker. Før den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene. Trykk de to hullene bak på sensoren på den grå pinnen og den svarte pinnen foran.|"
-    "Подключите к датчику кабель 25 см до щелчка. Проведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами. Наденьте датчик двумя задними отверстиями на серый и чёрный штифты спереди.|"
-    "Stecke ein 25-cm-Kabel in den Sensor, bis es klickt. Führe es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus. Drücke die zwei hinteren Löcher des Sensors auf den grauen und den schwarzen Stift vorn."), EYE)
+    "Sett en 25 cm-kabel i sensoren til den klikker. Før den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene. Trykk de to hullene bak på sensoren på den grå dobbeltpinnen og den svarte pinnen foran.|"
+    "Подключите к датчику кабель 25 см до щелчка. Проведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами. Наденьте датчик двумя задними отверстиями на серый двойной штифт и чёрный штифт спереди.|"
+    "Stecke ein 25-cm-Kabel in den Sensor, bis es klickt. Führe es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus. Drücke die zwei hinteren Löcher des Sensors auf den grauen Doppelstift und den schwarzen Stift vorn."), EYE)
 CABLES[len(STEPS)] = {'25 cm': 1}
 with out(z=-140):
     p(95654,15,0,-80,-90,'XY')
@@ -1146,6 +1146,7 @@ look([.1,-.81,.57], 40)
 FINISHED, LAST = len(STEPS), len(STEPS)+7
 EXTRA = [(FINISHED+1, ['Change the batteries', 'Bytt batterier', 'Замена батареек', 'Batterien wechseln'])]
 OFF, GONE = {FINISHED+1, FINISHED+2, FINISHED+3, FINISHED+4}, []
+BARE = {FINISHED+3}  # A second row of arrows would seem to lift the roof off the EV3.
 ROOF, BLOCK = range(first(roof), brick), [brick, *range(first(feet), first(feet+2))]
 top, links = [*ROOF, *BLOCK], [count()-1, count()]
 GONE.append((FINISHED+4, FINISHED+5, [n for n in range(1, count()+1) if n not in top]))

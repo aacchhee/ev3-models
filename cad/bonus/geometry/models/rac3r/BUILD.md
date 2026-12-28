@@ -20,13 +20,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=3) · 6 × `2780:0` · 1 × `99455:15`
 
-**EN** · Lay the medium motor with both grey mounts up. The red hub is the front of the truck. The truck stays upside down until step 23.
+**EN** · Lay the medium motor with both grey mounts up. The red hub is the front of the truck. The truck stays upside down up to and including step 23.
 
 **NB** · Legg den mellomstore motoren med begge de grå festene opp. Det røde navet er fronten på bilen. Bilen ligger opp ned til og med trinn 23.
 
 **RU** · Положите средний мотор серыми проушинами вверх. Красная ступица смотрит вперёд. Машина лежит вверх дном до шага 23 включительно.
 
-**DE** · Lege den mittleren Motor so hin, dass beide grauen Laschen oben sind. Die rote Nabe ist die Front des Trucks. Bis Schritt 23 liegt der Truck auf dem Kopf.
+**DE** · Lege den mittleren Motor so hin, dass beide grauen Laschen oben sind. Die rote Nabe ist die Front des Trucks. Bis einschließlich Schritt 23 liegt der Truck auf dem Kopf.
 
 ![RAC3R (RAC3 TRUCK) · 1](steps/rac3r-01.png)
 
@@ -202,13 +202,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=6) · 1 × `32123b:14` · 1 × `32198a:19` · 1 × `60485:71`
 
-**EN** · Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until it sticks out 2 cm above the gear (small picture). When you turn the red connector, the axle must turn too.
+**EN** · Hold the gear above the beam with its teeth down and the yellow half bush below the beam. Push the axle up until three holes of it stick out above the beam (small picture). When you turn the red connector, the axle must turn too.
 
-**NB** · Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken. Skyv akselen opp til den stikker 2 cm ut over tannhjulet (lite bilde). Når du vrir på den røde hylsen, skal akselen gå rundt.
+**NB** · Hold tannhjulet over bjelken med tennene ned og den gule halvbøssingen under bjelken. Skyv akselen opp til tre hull av den stikker ut over bjelken (lite bilde). Når du vrir på den røde hylsen, skal akselen gå rundt.
 
-**RU** · Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой. Проденьте ось снизу, чтобы она вышла над шестернёй на 2 см (малый рисунок). При повороте красного соединителя ось тоже должна вращаться.
+**RU** · Держите шестерню над балкой зубьями вниз, а жёлтую полувтулку под балкой. Проденьте ось снизу, чтобы над балкой выступала длина в три отверстия (малый рисунок). При повороте красного соединителя ось тоже должна вращаться.
 
-**DE** · Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter. Schiebe die Achse von unten ein, bis sie 2 cm über das Zahnrad hinausragt (kleines Bild). Wenn du den roten Verbinder drehst, muss sich die Achse mitdrehen.
+**DE** · Halte das Zahnrad mit den Zähnen nach unten über den Träger und die gelbe Halbbuchse darunter. Schiebe die Achse von unten ein, bis drei Löcher davon über den Träger hinausragen (kleines Bild). Wenn du den roten Verbinder drehst, muss sich die Achse mitdrehen.
 
 ![RAC3R (RAC3 TRUCK) · 13](steps/rac3r-13.png)
 
@@ -552,13 +552,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=14) · 1 × `32054:4` · 1 × `64393:15` · 2 × `6558:1`
 
-**EN** · Build the side part on the table. The long blue pins go in with the short end. Push the red pin in only until its tip is level with the thick end of the panel.
+**EN** · Build the side part on the table. The long blue pins go in with the short end. Push the red pin in only until its tip is level with the thick end of the panel. You push it home in step 41.
 
-**NB** · Bygg sidedelen på bordet. De lange blå pinnene settes inn med den korte enden. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.
+**NB** · Bygg sidedelen på bordet. De lange blå pinnene settes inn med den korte enden. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet. Du skyver den helt inn i trinn 41.
 
-**RU** · Соберите боковую часть на столе. Длинные синие штифты вставьте коротким концом. Красный штифт вставьте только вровень с толстым концом панели.
+**RU** · Соберите боковую часть на столе. Длинные синие штифты вставьте коротким концом. Красный штифт вставьте только вровень с толстым концом панели. До конца вы вдвинете его в шаге 41.
 
-**DE** · Baue das Seitenteil auf dem Tisch. Die langen blauen Stifte kommen mit dem kurzen Ende hinein. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist.
+**DE** · Baue das Seitenteil auf dem Tisch. Die langen blauen Stifte kommen mit dem kurzen Ende hinein. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist. Ganz hinein kommt er in Schritt 41.
 
 ![RAC3R (RAC3 TRUCK) · 36](steps/rac3r-36.png)
 
@@ -642,13 +642,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=16) · 1 × `32054:4` · 1 × `64681:15` · 2 × `6558:1`
 
-**EN** · Build the other side as a mirror image, with the other panel. Push the red pin in only until its tip is level with the thick end of the panel.
+**EN** · Build the other side as a mirror image, with the other panel. Push the red pin in only until its tip is level with the thick end of the panel. You push it home in step 47.
 
-**NB** · Bygg den andre siden speilvendt, med det andre panelet. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet.
+**NB** · Bygg den andre siden speilvendt, med det andre panelet. Skyv den røde pinnen bare inn til tuppen er jevn med den tykke enden av panelet. Du skyver den helt inn i trinn 47.
 
-**RU** · Другую сторону соберите зеркально, с другой панелью. Красный штифт вставьте только вровень с толстым концом панели.
+**RU** · Другую сторону соберите зеркально, с другой панелью. Красный штифт вставьте только вровень с толстым концом панели. До конца вы вдвинете его в шаге 47.
 
-**DE** · Baue die andere Seite spiegelbildlich mit der anderen Verkleidung. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist.
+**DE** · Baue die andere Seite spiegelbildlich mit der anderen Verkleidung. Schiebe den roten Stift nur ein, bis seine Spitze bündig mit dem dicken Ende der Verkleidung ist. Ganz hinein kommt er in Schritt 47.
 
 ![RAC3R (RAC3 TRUCK) · 42](steps/rac3r-42.png)
 
@@ -794,13 +794,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=19) · 1 × `64391:15` · 1 × `64683:15`
 
-**EN** · The thin ends of both panels point outwards and up. Each panel hangs on one pin and can still turn.
+**EN** · The thin ends of both panels point outwards and up. Each panel hangs on one pin and can still turn. Step 54 holds them.
 
-**NB** · De tynne endene på begge panelene peker utover og opp. Hvert panel henger på én pinne og kan fortsatt vippe.
+**NB** · De tynne endene på begge panelene peker utover og opp. Hvert panel henger på én pinne og kan fortsatt vippe. Trinn 54 holder dem fast.
 
-**RU** · Тонкие концы обеих панелей смотрят наружу и вверх. Каждая панель держится на одном штифте и пока может поворачиваться.
+**RU** · Тонкие концы обеих панелей смотрят наружу и вверх. Каждая панель держится на одном штифте и пока может поворачиваться. Их закрепит шаг 54.
 
-**DE** · Die dünnen Enden beider Verkleidungen zeigen nach außen und oben. Jede Verkleidung hängt an einem Stift und lässt sich noch drehen.
+**DE** · Die dünnen Enden beider Verkleidungen zeigen nach außen und oben. Jede Verkleidung hängt an einem Stift und lässt sich noch drehen. Schritt 54 hält sie fest.
 
 ![RAC3R (RAC3 TRUCK) · 52](steps/rac3r-52.png)
 
@@ -856,11 +856,11 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 **EN** · Plug a 25 cm cable into the sensor until it clicks. Lead it over the front of the grey frame, down inside, under the black 9L beam and out between the motors. Press the two rear holes of the sensor onto the grey double pin and the black pin at the front.
 
-**NB** · Sett en 25 cm-kabel i sensoren til den klikker. Før den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene. Trykk de to hullene bak på sensoren på den grå pinnen og den svarte pinnen foran.
+**NB** · Sett en 25 cm-kabel i sensoren til den klikker. Før den over forkanten av den grå rammen, ned på innsiden, under den svarte 9L-bjelken og ut mellom motorene. Trykk de to hullene bak på sensoren på den grå dobbeltpinnen og den svarte pinnen foran.
 
-**RU** · Подключите к датчику кабель 25 см до щелчка. Проведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами. Наденьте датчик двумя задними отверстиями на серый и чёрный штифты спереди.
+**RU** · Подключите к датчику кабель 25 см до щелчка. Проведите его над передней стороной серой рамы, вниз внутрь, под чёрной балкой 9L и наружу между моторами. Наденьте датчик двумя задними отверстиями на серый двойной штифт и чёрный штифт спереди.
 
-**DE** · Stecke ein 25-cm-Kabel in den Sensor, bis es klickt. Führe es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus. Drücke die zwei hinteren Löcher des Sensors auf den grauen und den schwarzen Stift vorn.
+**DE** · Stecke ein 25-cm-Kabel in den Sensor, bis es klickt. Führe es über die Vorderseite des grauen Rahmens, innen nach unten, unter dem schwarzen 9L-Träger durch und zwischen den Motoren heraus. Drücke die zwei hinteren Löcher des Sensors auf den grauen Doppelstift und den schwarzen Stift vorn.
 
 ![RAC3R (RAC3 TRUCK) · 56](steps/rac3r-56.png)
 
