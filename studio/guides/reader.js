@@ -706,6 +706,7 @@ function showCourse() {
   }
   function choose(position,focus=false,move=false) {
     if (!route[position]) return;
+    const reading=move && scrollY>0;
     introducing=false;
     closePages();
     el('about').hidden=true;
@@ -818,13 +819,16 @@ function showCourse() {
     const views=[...el('drawings').children];
     const lead=views.find(v=>['build','reference'].includes(v.dataset.kind)) || views[0];
     lead?.classList.add('lead');
-    if (move && el('workshop').getBoundingClientRect().top<0) el('place').scrollIntoView();
     if (focus) {
       const heading=active.querySelector('h2');
       heading.tabIndex=-1;
       heading.focus({preventScroll:true});
-      el('place').scrollIntoView();
     }
+    // A photo has no height before it arrives. Until then the step is as tall as the screen, so the page can stay in place.
+    const picture=lead?.querySelector('img'), coming=(focus || reading) && picture && !picture.complete;
+    el('workshop').style.minHeight=coming ? '100dvh' : '';
+    if (coming) picture.addEventListener('load',()=>{ if (picture.isConnected) el('workshop').style.minHeight=''; },{once:true});
+    if (focus || reading) el('place').scrollIntoView();
   }
   about(built);
   if (introducing) introduce();
