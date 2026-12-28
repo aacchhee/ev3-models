@@ -1,0 +1,26 @@
+{
+  "id": "egg-decorator-core",
+  "group": "YouTube",
+  "author": "Filipp Sudanov",
+  "url": "https://www.youtube.com/watch?v=1yc62Ku6-4I",
+  "kind": "video",
+  "profiles": [
+    {
+      "id": "egg-decorator-core",
+      "name": "Egg Decorator Core",
+      "kit": 45544,
+      "lesson": "egg-decorator-core",
+      "ports": {
+        "A": "large",
+        "B": "medium",
+        "C": "large"
+      },
+      "optional": "",
+      "roles": {
+        "A": "wireEgg",
+        "B": "wirePen",
+        "C": "wireSweep"
+      }
+    }
+  ]
+}
