@@ -164,6 +164,7 @@ def prop(name, rings, colour):
 EGG = dict(centre=(-57, -20, 0), half=70, radius=53.75)
 PEN = dict(at=(-60, 1.5), radius=12.5, tip=EGG['centre'][1] - EGG['radius'] - .5)
 BANDS = (-158, -182)
+SCREEN = (205, 228)
 
 
 def supplies(marker=True, egg=True):
@@ -236,14 +237,63 @@ def near(items, eye, centre, width, moves, W=1400, H=1000):
     return result
 
 
+def pattern_eggs(size=330):
+    """One turn of each pattern as seen from the side, with the name that the screen shows."""
+    k, half, deep = 3, 28, 21.5
+    turn = np.linspace(-90, 90, 361)
+    curves = {
+        'Stripes': [(np.full_like(turn, 3.9*i), turn) for i in range(-2, 3)],
+        'Waves': [(7.8*np.sin(np.radians(4*turn)), turn)],
+        'Zigzag': [(np.abs(turn % 60 - 30)*.52 - 7.8, turn)],
+        'Dots': [(np.array([5.2*i]), np.array([a])) for i in (-1, 0, 1) for a in range(-75 if i else -60, 76, 30)],
+    }
+    sheet = Image.new('RGB', (2*size, 2*size), 'white')
+    for n, (name, lines) in enumerate(curves.items()):
+        egg = Image.new('RGB', (size*k, size*k), 'white')
+        pen, scale, middle = ImageDraw.Draw(egg), size*k/64, (size*k/2, size*k*.43)
+        pen.ellipse((middle[0]-half*scale, middle[1]-deep*scale, middle[0]+half*scale, middle[1]+deep*scale),
+                    fill=(250, 250, 247), outline=(120, 130, 138), width=3*k)
+        for along, angle in lines:
+            around = deep * np.sqrt(1 - (along/half)**2) * np.sin(np.radians(angle))
+            points = [(middle[0] + x*scale, middle[1] + y*scale) for x, y in zip(along, around)]
+            if len(points) > 1:
+                pen.line(points, fill=(18, 97, 196), width=6*k, joint='curve')
+            else:
+                x, y = points[0]
+                pen.ellipse((x-6*k, y-6*k, x+6*k, y+6*k), fill=(18, 97, 196))
+        egg = egg.resize((size, size), Image.Resampling.LANCZOS)
+        ImageDraw.Draw(egg).text((size/2, size*.9), name, font=draw.F(34), fill=(24, 48, 43), anchor='mm')
+        sheet.paste(egg, (n % 2 * size, n // 2 * size))
+    return sheet
+
+
+def menu():
+    """The EV3 from above with its screen and buttons, beside the four patterns."""
+    up, k = (1, 0, 0), 3.2
+    middle = (draw.camera((0, -1, 0), up) @ parts[1][2][:3, 3])[:2]
+    pixels, _ = draw.raster([(*parts[1], True)], (0, -1, 0), 780, 1140, (middle[0] - 390/k, middle[1] - 570/k, k), 2, up)
+    sheet = Image.new('RGB', (1560, 1140), 'white')
+    sheet.paste(Image.fromarray(pixels.astype('uint8')), (0, 0))
+    pen = ImageDraw.Draw(sheet)
+    # The screen as the program shows it. The words are the same in every language.
+    x, y = SCREEN
+    for row, words in ((0, '<   Pattern   >'), (2, 'Waves'), (4, 'Centre: draw'), (6, 'Back: finish')):
+        pen.text((x, y + row*32), words, font=draw.F(32, row == 2), fill=(24, 48, 43), anchor='lm')
+    eggs = pattern_eggs(380)
+    sheet.paste(eggs, (800, 190))
+    return sheet
+
+
 def wiring(step):
     leads = cable_parts(step)
     k = step['id']
+    if k == 'pattern-menu':
+        return menu()
     wire = k.startswith('cable-')
     items = [(*parts[i],not wire) for i in plan['cover']['refs']]
     if not wire:
         items.extend(supplies(k not in ('open-cups', 'practice-egg'), k!='open-cups'))
-        if k=='pattern-menu':
+        if k=='start-program':
             leads = [(*item[:3],True) for item in leads]
         if k in NEAR:
             return near(items+leads, *NEAR[k])

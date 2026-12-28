@@ -2601,30 +2601,68 @@
    ]
   },
   {
+   "id": "start-program",
+   "refs": [],
+   "eye": [0.35, -0.65, -1],
+   "pull": [],
+   "text": [
+    [
+     "Download patterns.py from Model files at the bottom of this page.",
+     "Open it in Brick Studio and start it.",
+     "The screen asks for the arm and the tip. When both are right, press the centre button. The pen lifts."
+    ],
+    [
+     "Last ned patterns.py fra Modellfiler nederst på denne siden.",
+     "Åpne den i Brick Studio og start den.",
+     "Skjermen spør om armen og spissen. Trykk på midtknappen når begge står riktig. Pennen løfter seg."
+    ],
+    [
+     "Скачайте patterns.py: ссылка «Файлы модели» внизу этой страницы.",
+     "Откройте файл в Brick Studio и запустите.",
+     "Экран спросит про рычаг и кончик. Если оба на месте, нажмите центральную кнопку. Фломастер поднимется."
+    ],
+    [
+     "Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.",
+     "Öffne die Datei in Brick Studio und starte sie.",
+     "Der Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Stift hebt sich."
+    ]
+   ],
+   "routes": [
+    "A",
+    "B",
+    "C"
+   ],
+   "fixedRoutes": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  {
    "id": "pattern-menu",
    "refs": [],
    "eye": [0.35, -0.65, -1],
    "pull": [],
    "text": [
     [
-     "Start the program. The pen lifts first.",
-     "Choose a pattern with left and right. The centre button draws it.",
-     "Hold Down to lift the pen and stop."
+     "Choose a pattern with the left and right buttons.",
+     "Press the centre button to draw it.",
+     "Hold Down to stop early. Press Back only when the pen is up."
     ],
     [
-     "Start programmet. Pennen løfter seg først.",
-     "Velg mønster med venstre og høyre. Midtknappen tegner det.",
-     "Hold ned-knappen inne for å løfte pennen og stoppe."
+     "Velg et mønster med venstre og høyre knapp.",
+     "Trykk på midtknappen for å tegne det.",
+     "Hold ned-knappen inne for å stoppe før tiden. Trykk bare på tilbakeknappen når pennen er oppe."
     ],
     [
-     "Запустите программу. Сначала фломастер поднимется.",
-     "Выберите узор кнопками влево и вправо. Центральная кнопка начнёт рисовать.",
-     "Удерживайте кнопку вниз, чтобы поднять фломастер и остановиться."
+     "Выберите узор кнопками влево и вправо.",
+     "Нажмите центральную кнопку, чтобы его нарисовать.",
+     "Чтобы остановиться раньше, удерживайте кнопку вниз. Кнопку «Назад» нажимайте, только когда фломастер поднят."
     ],
     [
-     "Starte das Programm. Zuerst hebt sich der Stift.",
-     "Wähle mit links und rechts ein Muster. Die mittlere Taste zeichnet es.",
-     "Halte die untere Taste gedrückt, um den Stift zu heben und zu stoppen."
+     "Wähle mit der linken und rechten Taste ein Muster.",
+     "Drücke die mittlere Taste, um es zu zeichnen.",
+     "Zum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Stift oben ist."
     ]
    ],
    "routes": [
