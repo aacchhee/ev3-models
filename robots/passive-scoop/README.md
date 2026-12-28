@@ -1,8 +1,20 @@
 # Passive Scoop
 
-Work in progress
+Illustrated
+
+[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)
 
 [LDraw model](../../cad/vehicles/geometry/models/fll-363/model.ldr)
+
+[Step plan](../../cad/vehicles/geometry/models/fll-363/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+[Python example, simulation and changing ports](PYTHON.md)
+
+Source · Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/363-simple-catch-bot-lego-mindstorms-robot-for-catching-objects)
+
+[Python profiles](profile.json) · `passive-scoop`
+
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bpassive-scoop%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/passive-scoop)
 
 [Step descriptions and parts](guide/model.json)
 
@@ -40,3 +52,18 @@ Work in progress
 [Step 30](guide/30.webp)
 [Step 31](guide/31.webp)
 [Step 32](guide/32.webp)
+
+## Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
+
+[2.1](guide/33.webp)
+[2.2](guide/34.webp)
+[2.3](guide/35.webp)
+[2.4](guide/36.webp)
+[2.5](guide/37.webp)
+[2.6](guide/38.webp)
+[2.7](guide/39.webp)
+[2.8](guide/40.webp)
+[2.9](guide/41.webp)
+[2.10](guide/42.webp)
+[2.11](guide/43.webp)
+[2.12](guide/44.webp)

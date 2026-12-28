@@ -1,5 +1,9 @@
 {
   "name": "Passive Scoop",
-  "guide": "work-in-progress",
-  "model": "cad/vehicles/geometry/models/fll-363/model.ldr"
+  "api": [
+    "passive-scoop"
+  ],
+  "guide": "illustrated",
+  "model": "cad/vehicles/geometry/models/fll-363/model.ldr",
+  "inspiration": "fll-363"
 }

@@ -1,0 +1,30 @@
+{
+  "id": "passive-scoop",
+  "group": "Brick Studio",
+  "author": "Brick Studio",
+  "url": "https://www.fllcasts.com/materials/363-simple-catch-bot-lego-mindstorms-robot-for-catching-objects",
+  "kind": "ownModel",
+  "profiles": [
+    {
+      "id": "passive-scoop",
+      "name": "Passive Scoop",
+      "kit": 45544,
+      "lesson": "passive-scoop",
+      "ports": {
+        "B": "large",
+        "C": "large",
+        "4": "ultrasonic"
+      },
+      "optional": "",
+      "roles": {
+        "B": "left",
+        "C": "right",
+        "4": "ultrasonic"
+      },
+      "drive": [
+        "B",
+        "C"
+      ]
+    }
+  ]
+}
