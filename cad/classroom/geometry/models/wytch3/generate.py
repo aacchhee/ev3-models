@@ -151,15 +151,20 @@ def drawing_views():
             bounds.append(box(name, *place.ravel().tolist()))
         low, high = (np.array(side) for side in zip(*bounds))
 
-        def owner(point):
-            gap = np.linalg.norm(np.maximum(0, np.maximum(low - point, point - high)), axis=1)
-            touching = np.flatnonzero(gap < gap.min() + .5)
+        def owner(point, rows):
+            rows = np.array(rows)
+            gap = np.linalg.norm(np.maximum(0, np.maximum(low[rows] - point, point - high[rows])), axis=1)
+            touching = rows[gap < gap.min() + .5]
             return min(touching, key=lambda i: np.prod(high[i] - low[i]))
 
         kept = []
         for start, end in arrows:
             start, end = np.array(start, float), np.array(end, float)
-            first, last = owner(start), owner(end)
+            # An arrow starts at a part that moves its way and ends at one that moves differently.
+            aimed = [i for i, offset in enumerate(way) if offset @ (start - end) > .99 * np.linalg.norm(offset)
+                     * np.linalg.norm(start - end) > 0]
+            first = owner(start, aimed)
+            last = owner(end, [i for i, offset in enumerate(way) if np.linalg.norm(offset - way[first]) > .1])
             if np.linalg.norm(end - start) > np.linalg.norm(way[first] - way[last]) + 1:
                 continue
             size = np.prod(high[first] - low[first])
@@ -504,8 +509,14 @@ def bundle(where, plan, data, parts):
     copyfile(ROOT / 'ldraw/used-parts.zip', where / 'library.zip')
     with ZipFile(where / 'library.zip', 'a') as archive:
         archive.write(HERE / (BELT + '.dat'), f'ldraw/parts/{BELT}.dat')
-    for name in ('plan.json', 'joint-exceptions.json'):
-        copyfile(HERE / name, model / name)
+    copyfile(HERE / 'plan.json', model / 'plan.json')
+    # The notes count the placements as model.ldr lists them. The stepped model has its own order.
+    saved, order = list(parts), [key for spec in plan['steps'] for key in spec['refs']]
+    notes = json.loads((HERE / 'joint-exceptions.json').read_text(encoding='utf8'))
+    for note in notes:
+        numbers = [order.index(saved[number - 1]) + 1 for number in note['placements']]
+        note['placements'] = sorted(numbers) if note['finding'] == 'overlap' else numbers
+    (model / 'joint-exceptions.json').write_text(json.dumps(notes, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
     (model / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
     (model / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
 
