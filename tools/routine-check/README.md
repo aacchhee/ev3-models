@@ -33,8 +33,9 @@ parts. Part shapes are cached in the system temp folder (`EV3_CHECK_CACHE` moves
 | 6 pictures | step without picture, file missing, empty, unreadable or blank | under 700 or over 6000 px, over 25 % empty margin, same picture twice, unused files |
 | 7 step size | | more than 8 new parts, a repeated pin counted once and track links not at all |
 
-Documented joint exceptions are read from `joint-exceptions.json` two folders above the model folder
-(the CAD tree layout). They name parts by number, so adding a part line above them shifts them.
+Documented joint exceptions are read from `joint-exceptions.json`, either two folders above the model
+folder or beside the model when its folder lies in one called `models`, as in the CAD tree and in the check
+packages that `generate.py --bundle` writes. They name parts by number, so adding a part line above them shifts them.
 
 ### Separate objects and the rechargeable battery
 
