@@ -91,11 +91,12 @@ cover were compared with a fresh render at conversion before revising the drawin
   pushes it through both bushes and angle 32. The renderer and insertion
   sweep use these stops. The common LDraw snapshot uses the final transform
   for each part in the tray.
-- The gear check samples a 90° period in 3° increments. The cable test follows
-  the drawn spline between sockets, with a thicker plug at each end, against
-  the meshes and other simultaneous leads. It also checks the loose plug
-  positions in the motor and sensor mounting views. Slack loops and bends
-  are schematic. Confirm that each plug can turn through its gap and latch.
+- The gear check samples a 90° period in 3° increments. The cable test measures
+  the flat cables as drawn, with both plugs in their sockets (`cad/leads.py`):
+  length from tip to tip against the 25, 35 or 50 cm cable, bends, and the gap
+  to the parts, the other plugs and the leads in place at the same time. It
+  also checks the loose plugs in the motor and sensor mounting views. A real
+  cable takes its own curve. Confirm that each plug can turn through its gap and latch.
   Route surplus cable beside the brick. Keep it clear of tyres, gears and the caster.
 - Check the front beam clearance physically before driving. The narrowest nominal
   gap to the swept 56 mm tyres is about 0.6 mm at the beam and roughly

@@ -56,69 +56,36 @@ def test_pulls(parts, np):
     print(f'{total} insertion sweeps, including joined units and both battery covers')
 
 
-def curve(points, np):
-    """Same Catmull–Rom spline as draw.tube, sampled four times as often."""
-    q = np.array(points)
-    e = np.vstack([2*q[0]-q[1],q,2*q[-1]-q[-2]])
-    a,b,c,d = (x[:,None,:] for x in (e[:-3],e[1:-2],e[2:-1],e[3:]))
-    t = np.linspace(0,1,96,endpoint=False)[None,:,None]
-    path = .5*(2*b + (c-a)*t + (2*a-5*b+4*c-d)*t*t + (-a+3*b-3*c+d)*t*t*t)
-    return np.vstack([path.reshape(-1,3),q[-1]])
-
-
-def check_route(name, scene, np):
-    route = plan['routes'][name]
-    path = curve(route['points'], np)
-    length = np.r_[0,np.cumsum(np.linalg.norm(np.diff(path,axis=0),axis=1))]
-    if length[-1]*.04 > route['cm']:
-        raise ValueError(f'{name} cable exceeds {route["cm"]} cm')
-    radius = np.where((length<24)|(length>length[-1]-24), 8., 3.6)
-    distances = scene.compute_distance(path.astype(np.float32),nthreads=1).numpy()-radius
-    if distances.min()<0:
-        raise ValueError(f'{name} intersects model near {path[distances.argmin()]}')
-    print(f'{name} to {route["port"]}: {length[-1]*.04:.1f} of {route["cm"]} cm')
-    return path, radius
-
-
 def test_cables(pictures, np):
-    import open3d as o3
-    from scipy.spatial.distance import cdist
+    """Flat cables with both plugs: length, bends, distance to the parts and to each other."""
+    leads, parts, routes = pictures.leads, pictures.parts, plan['routes']
 
     def scene_for(placements):
-        scene = o3.t.geometry.RaycastingScene()
-        for key, offset in placements.items():
-            surfaces = [pictures.triangles(key)]
-            if key == 75:
-                pack, _ = pictures.draw.coloured('95646c01.dat')
-                surfaces.append(pictures.g.placed(pack, pictures.parts[key][2]))
-            for surface in surfaces:
-                v = (surface.reshape((-1,3))+offset).astype(np.float32)
-                scene.add_triangles(v,np.arange(len(v),dtype=np.uint32).reshape(-1,3))
-        return scene
+        solids = [pictures.triangles(key) + offset for key, offset in placements.items()]
+        if 75 in placements:
+            pack, _ = pictures.draw.coloured('95646c01.dat')
+            solids.append(pictures.g.placed(pack, parts[75][2]) + placements[75])
+        return leads.scene(solids)
 
-    paths = {}
-    scene = scene_for(dict.fromkeys(pictures.parts, 0))
+    fitted = {}
+    whole = scene_for(dict.fromkeys(parts, 0))
     for name in sum(plan['trays'].values(), []):
-        path, r = check_route(name, scene, np)
-        for key, (other,radius) in paths.items():
-            if plan['routes'][name]['port'] == plan['routes'][key]['port']:
-                continue
-            gap = cdist(path, other)-r[:,None]-radius[None,:]
-            if gap.min()<0:
-                raise ValueError(f'Cables {name} and {key} intersect')
-        paths[name] = path,r
+        rings, plugs = leads.check(name, routes[name], parts, whole)
+        for other, solids in fitted.items():
+            # Two cables for the same port are never in place together.
+            if routes[name]['port'] != routes[other]['port'] and leads.gap(leads.scene(solids), rings) <= .5:
+                raise ValueError(f'Cables {name} and {other} touch')
+        fitted[name] = leads.solids(rings, plugs)
 
-    # Check the loose plugs before mounting, including the exact offsets
-    # of the motor and sensor units in their insertion drawings.
-    staged = set(plan['routes']) - paths.keys()
+    # Check the loose plugs before mounting, with the motor and sensor units pulled out as drawn.
+    staged = set(routes) - fitted.keys()
     for frame in frames:
         for name in frame.step.get('routes', []):
-            if name not in staged:
-                continue
-            offsets = dict.fromkeys(frame.before, 0)
-            offsets.update({k:v for group,v in frame.pull for k in group})
-            check_route(name, scene_for(offsets), np)
-            staged.remove(name)
+            if name in staged:
+                offsets = dict.fromkeys(frame.before, 0)
+                offsets.update({k: np.array(v) for group, v in frame.pull for k in group})
+                leads.check(name, routes[name], parts, scene_for(offsets), (offsets[routes[name]['from']], 0))
+                staged.remove(name)
     if staged:
         raise ValueError(f'Unused leads: {sorted(staged)}')
 

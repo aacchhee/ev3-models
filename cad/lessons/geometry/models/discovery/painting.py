@@ -5,12 +5,11 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from labels import save
-from pictures import plan, frames, stage, parts, draw, raster, g, triangles, joints
+from pictures import leads, plan, frames, stage, parts, draw, raster, g, triangles, joints
 
-# draw.step uses num for both printed numbers and its tube mesh names.
+# draw.step uses num for both printed numbers and its cable mesh names.
 # Reader numbers are external. Give each distinct mesh a new name instead.
-original = draw.tube
-draw.tube = lambda _, pts: original(f'cable{len(draw.TUBE)}', pts)
+draw.tube = lambda _, cable: leads.solid(draw, f'cable{len(draw.TUBE)}', *cable)
 
 
 def trim(image):
@@ -102,7 +101,10 @@ def view(frame, eye, complete=False):
         old.append((typ, colour, pose))
     new = [(*parts[k], shifts[i]) for i,k in enumerate(ids) if i>=split]
     routes = plan['routes']
-    cables = [(routes[k]['points'], routes[k]['colour']) for k in step.get('routes', [])]
+    # A plug goes with its motor or sensor while that is pulled out.
+    moved = dict(zip(ids, shifts))
+    cables = [(leads.lead(routes[k], parts, (moved.get(routes[k]['from'], 0), 0)), routes[k]['colour'])
+              for k in step.get('routes', [])]
     tags = []
     for key in step.get('tags', []):
         route = routes[key]
@@ -117,7 +119,7 @@ def view(frame, eye, complete=False):
         camera = draw.camera(eye)[:2]
         extent = [(triangles(k).reshape(-1, 3)+v) @ camera.T for k, v in zip(ids, shifts)]
         extent.append(np.array(arrows).reshape(-1, 3) @ camera.T)
-        extent.extend(np.asarray(points) @ camera.T for points, _ in cables)
+        extent.extend(rings.reshape(-1, 3) @ camera.T for (_, rings, _), _ in cables)
         corners = np.vstack(extent)
         focus = (corners.min(axis=0) - 10, corners.max(axis=0) + 10)
     file = BytesIO()
@@ -161,8 +163,10 @@ def render(n, folder):
 
 
 def cover(folder):
-    spec = plan['cover']
-    image = draw.straight([(*parts[k], True) for k in spec['refs']], spec['eye'], 740, 740)
-    image = trim(image)
+    """The finished robot with its cables, seen from the cover's side."""
+    last = frames[-1]
+    if {*stage(last)[0]} != {*plan['cover']['refs']}:
+        raise ValueError('The cover and the last step show different parts')
+    image, _ = view(replace(last, step={**last.step, 'tags': []}), plan['cover']['eye'])
     image.thumbnail((720,720), Image.LANCZOS)
     save(image, folder/'discovery.png')

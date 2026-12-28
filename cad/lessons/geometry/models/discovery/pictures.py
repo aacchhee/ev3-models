@@ -12,6 +12,7 @@ VARIANTS = ROOT/'cad/variants'
 sys.path[:0] = [str(VARIANTS), str(VARIANTS/'simple-sugo-standard'), str(ROOT/'cad')]
 import assembly as g
 import draw
+import leads
 import pull
 import sight
 import socket_marks
