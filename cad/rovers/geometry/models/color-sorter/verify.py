@@ -196,8 +196,9 @@ def directions():
 
 
 def references():
-    """Keep the step numbers and the direction test values in the captions current."""
+    """Keep the step numbers and the measured values in the captions current."""
     import re
+    import batteries as change
     import trials
     plan, _, _ = load(HERE)
     number = {s['id']:n for n,s in enumerate(plan['steps'],1)}
@@ -207,7 +208,7 @@ def references():
              'touch-wire':['console-front'],'route':['feet-lock'],'retainer':['retainer-seat'],
              'slider':['crank-seat','top-triangles-seat'],'lay-feeder':['close-loop'],
              'find-index':['lay-feeder'],'return':['index'],'release':['return','index'],
-             'battery-back':['socket-three','battery-out','battery-lead','loom']}
+             'battery-back':['socket-three','battery-out','battery-aside','colour-wire']}
     for key,rows in text.items():
         for language,row in enumerate(rows):
             found = [int(n) for n in re.findall(word+r' (\d+)',row)]
@@ -219,13 +220,14 @@ def references():
             raise ValueError(('Trial steps',row))
     values = {'direction-start':[trials.START],
               'direction-belt':[trials.BELT,trials.POWER,trials.LINK],
-              'direction-gate':[trials.GATE,trials.POWER,2,trials.GATE,trials.POWER,2]}
+              'direction-gate':[trials.GATE,trials.POWER,2,trials.GATE,trials.POWER,2],
+              'battery-aside':[round(.4*change.PINS),1]}
     for key,expected in values.items():
         for row in text[key]:
             found = [int(n) for n in re.findall(r'(?<!EV)\d+',row)]
             if found!=expected:
-                raise ValueError(('Direction test values',key,found))
-    print('Step references and direction test values agree in all four languages')
+                raise ValueError(('Caption values',key,found))
+    print('Step references and measured values agree in all four languages')
 
 
 def inventory(rows):

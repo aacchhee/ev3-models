@@ -40,14 +40,14 @@
    "Die Schalen gehören nicht zum Set. Lasse den Strom beim Bauen und bei den Handprüfungen aus."
   ],
   [
-   "Blue part numbers show lengths in studs and cable lengths are in cm. Coloured lines trace black leads.",
+   "Blue numbers show part lengths in studs and cable lengths are in cm. Coloured lines show black leads.",
    "Blå tall viser delelengder i knotter og kabellengder står i cm. Fargede linjer viser svarte kabler.",
-   "Синие цифры показывают длину в модулях, длина кабелей дана в см. Цветные линии показывают чёрные провода.",
+   "Синие цифры показывают длину деталей в модулях, длина кабелей дана в см. Цветные линии показывают чёрные кабели.",
    "Blaue Zahlen zeigen Teilelängen in Noppen, Kabellängen stehen in cm. Farbige Linien zeigen schwarze Kabel."
   ],
   [
-   "Count 392 items including the pack and four leads. Keep a ruler handy. Close-ups omit parts and leads for clarity. Leave them attached.",
-   "Tell 392 deler med batteriet og fire kabler. Finn en linjal. Detaljbilder utelater noen deler og kabler. La dem sitte på.",
+   "Count 392 parts with the rechargeable battery and four leads. Keep a ruler handy. Close-ups omit some parts and leads. Leave them attached.",
+   "Tell 392 deler med det oppladbare batteriet og fire kabler. Finn en linjal. Detaljbilder utelater noen deler og kabler. La dem sitte på.",
    "Всего 392 детали, включая аккумулятор и четыре кабеля. Приготовьте линейку. На крупных планах видны не все детали и кабели. Оставьте их на месте.",
    "Zähle 392 Teile mit Akku und vier Kabeln. Lege ein Lineal bereit. Die Detailbilder blenden einige Teile und Kabel aus. Lass sie montiert."
   ],
@@ -227,10 +227,10 @@
   },
   {
    "text": [
-    "Switch off the EV3, take off the battery lid and remove any old batteries.\nHook in the two tabs of the rechargeable battery and swing it down until it clicks.\nIf you do not have one, put in six AA batteries and close the lid.",
-    "Slå av EV3, ta av batterilokket og ta ut eventuelle gamle batterier.\nHekt fast begge tappene på det oppladbare batteriet og vipp det ned til det klikker.\nHar du ikke det, sett i seks AA-batterier og lukk lokket.",
-    "Выключите EV3, снимите крышку батарейного отсека и выньте старые батарейки, если они есть.\nВставьте оба выступа аккумулятора и опустите его до щелчка.\nЕсли аккумулятора нет, вставьте шесть батареек AA и закройте крышку.",
-    "Schalte den EV3 aus, nimm den Batteriedeckel ab und entferne alle alten Batterien.\nHänge beide Laschen des Akkus ein und klappe ihn bis zum Klicken herunter.\nSetze ohne Akku sechs AA-Batterien ein und schließe den Deckel."
+    "Switch off the EV3 and take off the battery lid.\nSet the rechargeable battery in at an angle and swing it down until it clicks.\nIf you do not have one, put in six AA batteries and close the lid.",
+    "Slå av EV3 og ta av batterilokket.\nSett det oppladbare batteriet skrått inn og vipp det ned til det klikker.\nHar du ikke det, sett i seks AA-batterier og lukk lokket.",
+    "Выключите EV3 и снимите крышку батарейного отсека.\nВставьте аккумулятор под наклоном и опустите его до щелчка.\nЕсли аккумулятора нет, вставьте шесть батареек AA и закройте крышку.",
+    "Schalte den EV3 aus und nimm den Batteriedeckel ab.\nSetze den Akku schräg ein und klappe ihn bis zum Klicken herunter.\nSetze ohne Akku sechs AA-Batterien ein und schließe den Deckel."
    ],
    "parts": "95646c01-15:1 95656-71:1",
    "page": 8
@@ -1193,20 +1193,20 @@
   },
   {
    "text": [
-    "Seat both long axles flush in the end holes of a thin strip.\nKeep both sensor leads clear of the axles.",
+    "Seat both long axles flush in the end holes of a thin beam.\nKeep both sensor leads clear of the axles.",
     "Sett akslene i endehullene på en tynn list så endene ligger plant.\nHold begge sensorkablene unna akslene.",
     "Вставьте оси заподлицо в крайние отверстия тонкой планки.\nОтведите кабели обоих датчиков от осей.",
-    "Stecke die langen Achsen bündig in die Endlöcher eines dünnen Streifens.\nHalte beide Sensorkabel von den Achsen fern."
+    "Stecke die langen Achsen bündig in die Endlöcher eines dünnen Balkens.\nHalte beide Sensorkabel von den Achsen fern."
    ],
    "parts": "32449-0:1 3707-0:2",
    "page": 60
   },
   {
    "text": [
-    "Use holes 3 and 6 on each foot, counting from the EV3 end.\nPass the axle in hole 3 through the long frame too.\nFit the second strip before your helper lets go.",
+    "Use holes 3 and 6 on each foot, counting from the EV3 end.\nPass the axle in hole 3 through the long frame too.\nFit the second thin beam before your helper lets go.",
     "Bruk hull 3 og 6 på hver fot, telt fra EV3-enden.\nFør akselen i hull 3 gjennom den lange rammen også.\nSett på den andre listen før hjelperen slipper.",
     "Используйте отверстия 3 и 6 в каждой ножке, считая со стороны EV3.\nОсь в отверстии 3 проведите и через длинную рамку.\nЗакрепите второй планкой, затем помощник может отпустить раму.",
-    "Nimm Loch 3 und 6 an jedem Fuß, vom EV3 aus gezählt.\nFühre die Achse in Loch 3 auch durch den langen Rahmen.\nStecke den zweiten Streifen auf, bevor dein Helfer loslässt."
+    "Nimm Loch 3 und 6 an jedem Fuß, vom EV3 aus gezählt.\nFühre die Achse in Loch 3 auch durch den langen Rahmen.\nStecke den zweiten dünnen Balken auf, bevor dein Helfer loslässt."
    ],
    "parts": "32449-0:1",
    "page": 60
@@ -2287,30 +2287,30 @@
   },
   {
    "text": [
-    "Start at the end without the touch sensor, clips first.\nFeed the strip under all four wheels and above both cross axles.",
-    "Begynn i enden uten trykksensor, med klipsene først.\nFør remsen under alle fire hjulene og over begge tverrakslene.",
-    "Начните со стороны без датчика касания, зажимами вперёд.\nПроведите ленту под всеми четырьмя колёсами и над обеими поперечными осями.",
-    "Beginne am Ende ohne Berührungssensor, mit den Clips voran.\nFühre den Streifen unter allen vier Rädern und über beiden Querachsen hindurch."
+    "Start at the end without the touch sensor, clips first.\nFeed the strip under all four sprockets and above both cross axles.",
+    "Begynn i enden uten trykksensor, med klipsene først.\nFør remsen under alle fire beltehjulene og over begge tverrakslene.",
+    "Начните со стороны без датчика касания, зажимами вперёд.\nПроведите полосу под всеми четырьмя звёздочками и над обеими поперечными осями.",
+    "Beginne am Ende ohne Berührungssensor, mit den Clips voran.\nFühre den Streifen unter allen vier Kettenrädern und über beiden Querachsen hindurch."
    ],
    "parts": "",
    "page": 111
   },
   {
    "text": [
-    "Lift the strip onto the teeth.\nRoll 5 links around the wheel at the touch sensor by hand.\nLeave 20 links below and the clips free at the top.",
-    "Løft remsen opp på tennene.\nRull 5 ledd for hånd rundt hjulet ved trykksensoren.\nLa 20 ledd ligge under og klipsene være frie øverst.",
-    "Поднимите ленту на зубья.\nВручную обведите 5 звеньев вокруг колеса у датчика касания.\nОставьте 20 звеньев снизу, а зажимы свободными наверху.",
-    "Hebe den Streifen auf die Zähne.\nDrehe von Hand 5 Glieder um das Rad am Berührungssensor.\nLass 20 Glieder unten und die Clips oben frei."
+    "Lift the strip onto the teeth.\nRoll 5 links around the sprocket at the touch sensor by hand.\nLeave 20 links below and the clips free at the top.",
+    "Løft remsen opp på tennene.\nRull 5 ledd for hånd rundt beltehjulet ved trykksensoren.\nLa 20 ledd ligge under og klipsene være frie øverst.",
+    "Поднимите полосу на зубья.\nВручную обведите 5 звеньев вокруг звёздочки у датчика касания.\nОставьте 20 звеньев снизу, а зажимы свободными наверху.",
+    "Hebe den Streifen auf die Zähne.\nDrehe von Hand 5 Glieder um das Kettenrad am Berührungssensor.\nLass 20 Glieder unten und die Clips oben frei."
    ],
    "parts": "",
    "page": 111
   },
   {
    "text": [
-    "Have a helper hold the feeder upright with the outlet facing you.\nSupport the belt as they lower link 2 from the right onto the inner wheel nearest the touch sensor.\nHave your helper keep the feeder upright until the belt closes in step 230.",
-    "Be en hjelper holde materen oppreist med utløpet mot deg.\nStøtt beltet mens hjelperen senker ledd 2 fra høyre ned på det indre hjulet nærmest trykksensoren.\nLa hjelperen holde materen oppreist til beltet lukkes i trinn 230.",
-    "Попросите помощника держать податчик вертикально, выходом к вам.\nПридерживайте ленту, пока помощник опускает звено 2 справа на внутреннее колесо со стороны датчика касания.\nПусть помощник удерживает податчик вертикально до замыкания ленты на шаге 230.",
-    "Lass die Zuführung aufrecht mit dem Auslass zu dir halten.\nStütze das Band, während dein Helfer Glied 2 von rechts auf das innere Rad näher am Berührungssensor senkt.\nDein Helfer hält die Zuführung aufrecht, bis das Band in Schritt 230 geschlossen ist."
+    "Have a helper hold the feeder upright with the outlet facing you.\nSupport the strip as they lower the feeder’s link 2, counted from the right, onto the inner sprocket nearest the touch sensor.\nThey keep it upright until the belt closes in step 230.",
+    "Be en hjelper holde materen oppreist med utløpet mot deg.\nStøtt remsen mens hjelperen senker ledd 2 på materen, telt fra høyre, ned på det indre beltehjulet nærmest trykksensoren.\nLa hjelperen holde materen oppreist til beltet lukkes i trinn 230.",
+    "Попросите помощника держать податчик вертикально, выходом к вам.\nПридерживайте полосу, пока помощник опускает звено 2 податчика, считая справа, на внутреннюю звёздочку со стороны датчика касания.\nПусть помощник удерживает податчик вертикально до замыкания ленты на шаге 230.",
+    "Lass die Zuführung aufrecht mit dem Auslass zu dir halten.\nStütze den Streifen, während dein Helfer Glied 2 der Zuführung, von rechts gezählt, auf das innere Kettenrad näher am Berührungssensor senkt.\nDein Helfer hält die Zuführung aufrecht, bis das Band in Schritt 230 geschlossen ist."
    ],
    "parts": "",
    "page": 111
@@ -2349,7 +2349,7 @@
    "text": [
     "Snap the exposed bar of the 12-link strip into the clips on the feeder.\nLower the strip onto the teeth and count 45 links.",
     "Klikk den frie stangen på remsen med 12 ledd inn i klipsene på materen.\nSenk remsen ned på tennene og tell 45 ledd.",
-    "Защёлкните свободный стержень полосы из 12 звеньев в зажимах податчика.\nОпустите ленту на зубья и насчитайте 45 звеньев.",
+    "Защёлкните свободный стержень полосы из 12 звеньев в зажимах податчика.\nОпустите полосу на зубья и насчитайте 45 звеньев.",
     "Klipse den freien Steg des Streifens aus 12 Gliedern in die Clips der Zuführung.\nSenke den Streifen auf die Zähne und zähle 45 Glieder."
    ],
    "parts": "",
@@ -2357,50 +2357,50 @@
   },
   {
    "text": [
-    "Start at the lower bar and wrap four more links up around the far wheel.\nCount 49 links with one gap at the top.",
-    "Begynn ved den nedre stangen og legg fire ledd til opp rundt det siste hjulet.\nTell 49 ledd med ett mellomrom øverst.",
-    "Начните с нижнего стержня и добавьте четыре звена вокруг крайнего колеса снизу вверх.\nНасчитайте 49 звеньев с промежутком для одного звена наверху.",
-    "Beginne am unteren Steg und lege vier weitere Glieder von unten um das letzte Rad.\nZähle 49 Glieder mit einer Lücke oben."
+    "Start at the lower bar and wrap four more links up around the far sprocket.\nCount 49 links with one gap at the top.",
+    "Begynn ved den nedre stangen og legg fire ledd til opp rundt det siste beltehjulet.\nTell 49 ledd med ett mellomrom øverst.",
+    "Начните с нижнего стержня и добавьте четыре звена вокруг крайней звёздочки снизу вверх.\nНасчитайте 49 звеньев с промежутком для одного звена наверху.",
+    "Beginne am unteren Steg und lege vier weitere Glieder von unten um das letzte Kettenrad.\nZähle 49 Glieder mit einer Lücke oben."
    ],
    "parts": "57518-0:4",
    "page": 111
   },
   {
    "text": [
-    "While your helper holds the feeder upright, align the clips and bar above the wheel.\nSnap in the last link without stretching the belt.\nLet go only when all 50 links are seated.",
-    "Rett inn klipsene og stangen over hjulet mens hjelperen holder materen oppreist.\nKlikk på det siste leddet uten å strekke beltet.\nSlipp først når alle 50 ledd sitter på plass.",
-    "Пока помощник держит податчик вертикально, совместите зажимы и стержень над колесом.\nЗащёлкните последнее звено, не растягивая ленту.\nОтпустите податчик, только когда все 50 звеньев встанут на место.",
-    "Richte Clips und Steg über dem Rad aus, während dein Helfer die Zuführung aufrecht hält.\nKlipse das letzte Glied ein, ohne das Band zu dehnen.\nLasst erst los, wenn alle 50 Glieder sitzen."
+    "While your helper holds the feeder upright, align the clips and bar above the sprocket.\nSnap in the last link without stretching the belt.\nLet go only when all 50 links are seated.",
+    "Rett inn klipsene og stangen over beltehjulet mens hjelperen holder materen oppreist.\nKlikk på det siste leddet uten å strekke beltet.\nSlipp først når alle 50 ledd sitter på plass.",
+    "Пока помощник держит податчик вертикально, совместите зажимы и стержень над звёздочкой.\nЗащёлкните последнее звено, не растягивая ленту.\nОтпустите податчик, только когда все 50 звеньев встанут на место.",
+    "Richte Clips und Steg über dem Kettenrad aus, während dein Helfer die Zuführung aufrecht hält.\nKlipse das letzte Glied ein, ohne das Band zu dehnen.\nLasst erst los, wenn alle 50 Glieder sitzen."
    ],
    "parts": "57518-0:1",
    "page": 111
   },
   {
    "text": [
-    "Turn the rollers slowly by hand.\nSeat both rows of teeth on each wheel.\nStop if a link catches.",
-    "Drei rullene sakte for hånd.\nSett begge tannradene på plass på alle hjul.\nStopp hvis et ledd hekter.",
-    "Медленно прокрутите ролики рукой.\nСовместите оба ряда зубьев на каждом колесе.\nЕсли звено цепляется, остановитесь.",
-    "Drehe die Rollen langsam von Hand.\nBeide Zahnreihen müssen auf jedem Rad greifen.\nHalte an, wenn ein Glied hakt."
+    "Turn the rollers slowly by hand.\nSeat both rows of teeth on each sprocket.\nStop if a link catches.",
+    "Drei rullene sakte for hånd.\nSett begge tannradene på plass på alle beltehjulene.\nStopp hvis et ledd hekter.",
+    "Медленно прокрутите ролики рукой.\nСовместите оба ряда зубьев на каждой звёздочке.\nЕсли звено цепляется, остановитесь.",
+    "Drehe die Rollen langsam von Hand.\nBeide Zahnreihen müssen auf jedem Kettenrad greifen.\nHalte an, wenn ein Glied hakt."
    ],
    "parts": "",
    "page": 112
   },
   {
    "text": [
-    "Connect A to the medium motor with the 35 cm lead.\nKeep the ends straight and form a high, wide loop behind the chute.\nAllow room for the loop to open and close without tugging either plug.",
-    "Koble A til den mellomstore motoren med kabelen på 35 cm.\nHold endene rette og lag en høy, bred løkke bak rennen.\nGi løkken plass til å åpne og lukke seg uten å dra i pluggene.",
-    "Соедините A со средним мотором кабелем 35 см.\nОставьте концы прямыми и сделайте высокую широкую петлю позади лотка.\nОставьте петле место для движения без натяжения на штекерах.",
-    "Verbinde A über das 35 cm lange Kabel mit dem mittleren Motor.\nLass die Enden gerade und lege eine hohe, weite Schlaufe hinter die Rutsche.\nLass der Schlaufe Platz zum Öffnen und Schließen, ohne an den Steckern zu ziehen."
+    "Connect A to the medium motor with the 35 cm lead.\nKeep the ends straight and form a high, wide loop behind the feeder.\nAllow room for the loop to open and close without tugging either plug.",
+    "Koble A til den mellomstore motoren med kabelen på 35 cm.\nHold endene rette og lag en høy, bred løkke bak materen.\nGi løkken plass til å åpne og lukke seg uten å dra i pluggene.",
+    "Соедините A со средним мотором кабелем 35 см.\nОставьте концы прямыми и сделайте высокую широкую петлю позади податчика.\nОставьте петле место для движения без натяжения на штекерах.",
+    "Verbinde A über das 35 cm lange Kabel mit dem mittleren Motor.\nLass die Enden gerade und lege eine hohe, weite Schlaufe hinter die Zuführung.\nLass der Schlaufe Platz zum Öffnen und Schließen, ohne an den Steckern zu ziehen."
    ],
    "parts": "11146-0:1",
    "page": 113
   },
   {
    "text": [
-    "Check all four leads.\nWith power off, roll the empty chute one link towards the end without the touch sensor and back.\nStop if a plug pulls, the belt rubs or the chute rocks.",
-    "Kontroller alle fire kabler.\nMed strømmen av, rull den tomme rennen ett ledd mot enden uten trykksensor og tilbake.\nStopp hvis en kabel strammer, beltet gnisser eller rennen vipper.",
-    "Проверьте четыре кабеля.\nПри выключенном питании вручную сдвиньте пустой лоток на одно звено к концу без датчика касания и обратно.\nОстановитесь, если кабель натянулся, лента трётся или лоток качается.",
-    "Prüfe alle vier Kabel.\nRolle die leere Rutsche bei ausgeschaltetem Strom um ein Glied zum Ende ohne Berührungssensor und zurück.\nHalte bei Zug am Stecker, Reiben des Bands oder Kippeln der Rutsche an."
+    "Check all four leads.\nWith power off, roll the empty feeder one link towards the end without the touch sensor and back.\nStop if a plug pulls, the belt rubs or the feeder rocks.",
+    "Kontroller alle fire kabler.\nMed strømmen av, rull den tomme materen ett ledd mot enden uten trykksensor og tilbake.\nStopp hvis en kabel strammer, beltet gnisser eller materen vipper.",
+    "Проверьте четыре кабеля.\nПри выключенном питании вручную сдвиньте пустой податчик на одно звено к концу без датчика касания и обратно.\nОстановитесь, если кабель натянулся, лента трётся или податчик качается.",
+    "Prüfe alle vier Kabel.\nRolle die leere Zuführung bei ausgeschaltetem Strom um ein Glied zum Ende ohne Berührungssensor und zurück.\nHalte bei Zug am Stecker, Reiben des Bands oder Kippeln der Zuführung an."
    ],
    "parts": "",
    "page": 114
@@ -2437,10 +2437,10 @@
   },
   {
    "text": [
-    "Leave power off and the black arm down (angles show expected motor D travel).\nRoll the empty outlet by hand to each cup centre in turn.\nReturn each time to the first click or stop at 10 mm without a click as in step 235.",
-    "Hold strømmen av og den svarte armen nede (vinklene viser forventet dreining av motor D).\nRull det tomme utløpet for hånd til midten av hver kopp.\nRull tilbake til første klikk hver gang eller stopp ved 10 mm uten klikk som i trinn 235.",
-    "Оставьте питание выключенным, а чёрный рычаг опущенным (углы показывают расчётный поворот мотора D).\nВручную подведите выход пустого лотка по очереди к центру каждой чашки.\nКаждый раз возвращайте до первого щелчка или остановитесь при 10 мм без щелчка, как в шаге 235.",
-    "Lass den Strom aus und den schwarzen Arm unten (Winkel für die erwartete Drehung von Motor D).\nRolle den leeren Auslass von Hand nacheinander über jede Schalenmitte.\nKehre stets bis zum ersten Klick zurück oder stoppe ohne Klick bei 10 mm wie in Schritt 235."
+    "Leave power off and the black arm down (angles show expected motor D travel).\nRoll the empty feeder by hand until the outlet is over each cup centre.\nEach time, return to the first click or the 10 mm limit, as in step 235.",
+    "Hold strømmen av og den svarte armen nede (vinklene viser forventet dreining av motor D).\nRull den tomme materen for hånd til utløpet står over midten av hver kopp.\nRull hver gang tilbake til første klikk eller grensen på 10 mm, som i trinn 235.",
+    "Оставьте питание выключенным, а чёрный рычаг опущенным (углы показывают расчётный поворот мотора D).\nВручную катите пустой податчик, подводя выход по очереди к центру каждой чашки.\nКаждый раз возвращайте его до первого щелчка или до предела 10 мм, как в шаге 235.",
+    "Lass den Strom aus und den schwarzen Arm unten (Winkel zeigen erwartete Drehung von Motor D).\nRolle die leere Zuführung von Hand, bis der Auslass über jeder Schalenmitte steht.\nKehre stets zum ersten Klick oder zur Grenze von 10 mm zurück wie in Schritt 235."
    ],
    "parts": "",
    "page": 114
@@ -2449,7 +2449,7 @@
    "text": [
     "Turn on the EV3 with motors stopped and open Port View on input 3 in Colour mode.\nHold the solid yellow face just above the lens.\nStop if it misses yellow.",
     "Slå på EV3 med motorene stanset og åpne Port View på inngang 3 i fargemodus.\nHold den hele gule flaten rett over linsen.\nStopp hvis den ikke viser gult.",
-    "Включите EV3 с остановленными моторами и откройте Port View для входа 3 в режиме цвета.\nПоднесите сплошную жёлтую грань к объективу.\nОстановитесь, если жёлтый цвет не распознан.",
+    "Включите EV3 с остановленными моторами и откройте Port View для входа 3 в режиме цвета.\nДержите сплошную жёлтую грань прямо над линзой.\nОстановитесь, если жёлтый цвет не распознан.",
     "Schalte den EV3 bei stillstehenden Motoren ein und öffne Port View an Eingang 3 im Farbmodus.\nHalte die geschlossene gelbe Fläche knapp über die Linse.\nHalte an, wenn Gelb nicht erkannt wird."
    ],
    "parts": "",
@@ -2467,20 +2467,20 @@
   },
   {
    "text": [
-    "Keep the EV3 off, the chute empty and the black arm down.\nRoll the outlet by hand to the yellow cup, 102 mm from the mark.\nKeep hands clear for the two motor tests that follow.",
-    "La EV3 være av, rennen tom og den svarte armen nede.\nRull utløpet for hånd til den gule koppen, 102 mm fra merket.\nHold hendene unna under de to motortestene som følger.",
-    "Оставьте EV3 выключенным, лоток пустым, а чёрный рычаг опущенным.\nВручную подведите выход к жёлтой чашке, 102 мм от отметки.\nВо время двух следующих проверок моторов держите руки в стороне.",
-    "Lass den EV3 aus, die Rutsche leer und den schwarzen Arm unten.\nRolle den Auslass von Hand zur gelben Schale, 102 mm von der Markierung.\nHalte bei den beiden folgenden Motortests die Hände fern."
+    "Keep the EV3 off, the chute empty and the black arm down.\nRoll the feeder by hand until the outlet is over the yellow cup, 102 mm from the mark.\nKeep hands clear for the two motor tests that follow.",
+    "La EV3 være av, rennen tom og den svarte armen nede.\nRull materen for hånd til utløpet står over den gule koppen, 102 mm fra merket.\nHold hendene unna under de to motortestene som følger.",
+    "Оставьте EV3 выключенным, лоток пустым, а чёрный рычаг опущенным.\nКатите податчик вручную, пока выход не окажется над жёлтой чашкой, 102 мм от отметки.\nВо время двух следующих проверок моторов держите руки в стороне.",
+    "Lass den EV3 aus, die Rutsche leer und den schwarzen Arm unten.\nRolle die Zuführung von Hand, bis der Auslass über der gelben Schale steht, 102 mm von der Markierung.\nHalte bei den beiden folgenden Motortests die Hände fern."
    ],
    "parts": "",
    "page": 115
   },
   {
    "text": [
-    "Switch on and run one block once in Brick Studio, motor D for 36° at 10 %.\nThe chute must roll one link (12 mm) away from the touch sensor.\nIf it does not, press the Back button on the EV3 and stop here.",
-    "Slå på og kjør én kloss én gang i Brick Studio, motor D i 36° med fart 10 %.\nRennen skal rulle ett ledd (12 mm) bort fra trykksensoren.\nHvis ikke, trykk på Tilbake-knappen på EV3 og stopp her.",
-    "Включите питание и один раз запустите в Brick Studio один блок, мотор D на 36° со скоростью 10 %.\nЛоток должен отъехать от датчика касания на одно звено (12 мм).\nИначе нажмите кнопку «Назад» на EV3 и прекратите проверку.",
-    "Schalte ein und starte in Brick Studio einmal nur einen Block, Motor D um 36° mit 10 % Tempo.\nDie Rutsche muss ein Glied (12 mm) vom Berührungssensor wegrollen.\nAndernfalls drücke die Zurück-Taste am EV3 und brich ab."
+    "Switch on and run one block once in Brick Studio, motor D for 36° at 10 %.\nThe feeder must roll one link (12 mm) away from the touch sensor.\nIf it does not, press the Back button on the EV3 and stop here.",
+    "Slå på og kjør én kloss én gang i Brick Studio, motor D i 36° med fart 10 %.\nMateren skal rulle ett ledd (12 mm) bort fra trykksensoren.\nHvis ikke, trykk på Tilbake-knappen på EV3 og stopp her.",
+    "Включите питание и один раз запустите в Brick Studio один блок, мотор D на 36° со скоростью 10 %.\nПодатчик должен отъехать от датчика касания на одно звено (12 мм).\nИначе нажмите кнопку «Назад» на EV3 и прекратите проверку.",
+    "Schalte ein und starte in Brick Studio einmal nur einen Block, Motor D um 36° mit 10 % Tempo.\nDie Zuführung muss ein Glied (12 mm) vom Berührungssensor wegrollen.\nAndernfalls drücke die Zurück-Taste am EV3 und brich ab."
    ],
    "parts": "",
    "page": 115
@@ -2518,10 +2518,10 @@
   },
   {
    "text": [
-    "Hold the robot and slide the EV3 sideways towards the touch sensor until it is off the pins.\nThe upright and the brace on that side come off with it.\nLeave leads 1, A and D plugged in.",
-    "Hold i roboten og skyv EV3 sidelengs mot trykksensoren til den er fri fra pinnene.\nStolpen og støtten på den siden følger med.\nLa kablene 1, A og D stå i.",
-    "Придерживайте робота и сдвиньте EV3 вбок к датчику касания, пока он не сойдёт со штифтов.\nСтойка и раскос с этой стороны снимутся вместе с ним.\nКабели 1, A и D оставьте подключёнными.",
-    "Halte den Roboter fest und schiebe den EV3 seitlich zum Berührungssensor, bis er von den Stiften frei ist.\nStütze und Strebe auf dieser Seite kommen mit.\nLass die Kabel 1, A und D eingesteckt."
+    "Hold the robot and slide the EV3 about 10 mm sideways towards the touch sensor until it is off the pins.\nThe upright and the brace on that side come off with it.\nLeave leads 1, A and D plugged in.",
+    "Hold i roboten og skyv EV3 ca. 10 mm sidelengs mot trykksensoren til den er fri fra pinnene.\nStolpen og støtten på den siden følger med.\nLa kablene 1, A og D stå i.",
+    "Придерживайте робота и сдвиньте EV3 примерно на 10 мм вбок к датчику касания, пока он не сойдёт со штифтов.\nСтойка и раскос с этой стороны снимутся вместе с ним.\nКабели 1, A и D оставьте подключёнными.",
+    "Halte den Roboter fest und schiebe den EV3 etwa 10 mm seitlich zum Berührungssensor, bis er von den Stiften frei ist.\nStütze und Strebe auf dieser Seite kommen mit.\nLass die Kabel 1, A und D eingesteckt."
    ],
    "parts": "",
    "optional": 1,
@@ -2551,10 +2551,10 @@
   },
   {
    "text": [
-    "Feed lead 3 through the light grey frame first, as in step 21.\nThen put everything back in reverse order, from step 246 to step 244.\nCompare the leads with step 233.",
-    "Tre først kabel 3 gjennom den lysegrå rammen, som i trinn 21.\nSett så alt på plass i motsatt rekkefølge, fra trinn 246 til trinn 244.\nSammenlign kablene med trinn 233.",
-    "Сначала проденьте кабель 3 через светло-серую рамку, как в шаге 21.\nЗатем верните всё на место в обратном порядке, от шага 246 до шага 244.\nСравните кабели с шагом 233.",
-    "Fädle zuerst Kabel 3 durch den hellgrauen Rahmen, wie in Schritt 21.\nSetze dann alles in umgekehrter Reihenfolge wieder ein, von Schritt 246 bis Schritt 244.\nVergleiche die Kabel mit Schritt 233."
+    "Feed lead 3 through the light grey frame first, as in step 21.\nThen put the EV3 back by doing step 246 and step 245 in reverse.\nLast, plug lead 3 into the colour sensor as in step 33.",
+    "Tre først kabel 3 gjennom den lysegrå rammen, som i trinn 21.\nSett så EV3 på plass ved å gjøre trinn 246 og trinn 245 baklengs.\nKoble til slutt kabel 3 til fargesensoren, som i trinn 33.",
+    "Сначала проденьте кабель 3 через светло-серую рамку, как в шаге 21.\nЗатем установите EV3 на место, выполнив шаг 246 и шаг 245 в обратном порядке.\nВ конце подключите кабель 3 к датчику цвета, как в шаге 33.",
+    "Fädle zuerst Kabel 3 durch den hellgrauen Rahmen, wie in Schritt 21.\nSetze dann den EV3 wieder ein, indem du Schritt 246 und Schritt 245 rückwärts ausführst.\nStecke zuletzt Kabel 3 in den Farbsensor, wie in Schritt 33."
    ],
    "parts": "",
    "optional": 1,

@@ -8,8 +8,8 @@ Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Stud
 
 Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups, each 40 mm in diameter.
 The cups are separate. Keep the power off during assembly and hand checks.
-Blue part numbers show lengths in studs and cable lengths are in cm. Coloured lines trace black leads.
-Count 392 items including the pack and four leads. Keep a ruler handy. Close-ups omit parts and leads for clarity. Leave them attached.
+Blue numbers show part lengths in studs and cable lengths are in cm. Coloured lines show black leads.
+Count 392 parts with the rechargeable battery and four leads. Keep a ruler handy. Close-ups omit some parts and leads. Leave them attached.
 Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in cups 1–3. Red goes in cup 4.
 Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the touch sensor under power.
 
@@ -164,8 +164,8 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 17 · [LEGO p. 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=8)
 
-1. Switch off the EV3, take off the battery lid and remove any old batteries.
-2. Hook in the two tabs of the rechargeable battery and swing it down until it clicks.
+1. Switch off the EV3 and take off the battery lid.
+2. Set the rechargeable battery in at an angle and swing it down until it clicks.
 3. If you do not have one, put in six AA batteries and close the lid.
 
 1 × `95646c01-15` · 1 × `95656-71`
@@ -938,7 +938,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 113 · [LEGO p. 60](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=60)
 
-1. Seat both long axles flush in the end holes of a thin strip.
+1. Seat both long axles flush in the end holes of a thin beam.
 2. Keep both sensor leads clear of the axles.
 
 1 × `32449-0` · 2 × `3707-0`
@@ -949,7 +949,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 1. Use holes 3 and 6 on each foot, counting from the EV3 end.
 2. Pass the axle in hole 3 through the long frame too.
-3. Fit the second strip before your helper lets go.
+3. Fit the second thin beam before your helper lets go.
 
 1 × `32449-0`
 
@@ -965,7 +965,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ![Step 115](../../../../../robots/color-sorter/guide/115.webp)
 
-## Feed gate
+## Feeder
 
 ### 116 · [LEGO p. 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=62)
 
@@ -1585,7 +1585,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ![Step 192](../../../../../robots/color-sorter/guide/192.webp)
 
-## Sliding gate and panels
+## Slide and panels
 
 ### 193 · [LEGO p. 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=101)
 
@@ -1832,14 +1832,14 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 222 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
 1. Start at the end without the touch sensor, clips first.
-2. Feed the strip under all four wheels and above both cross axles.
+2. Feed the strip under all four sprockets and above both cross axles.
 
 ![Step 222](../../../../../robots/color-sorter/guide/222.webp)
 
 ### 223 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
 1. Lift the strip onto the teeth.
-2. Roll 5 links around the wheel at the touch sensor by hand.
+2. Roll 5 links around the sprocket at the touch sensor by hand.
 3. Leave 20 links below and the clips free at the top.
 
 ![Step 223](../../../../../robots/color-sorter/guide/223.webp)
@@ -1847,8 +1847,8 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 224 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
 1. Have a helper hold the feeder upright with the outlet facing you.
-2. Support the belt as they lower link 2 from the right onto the inner wheel nearest the touch sensor.
-3. Have your helper keep the feeder upright until the belt closes in step 230.
+2. Support the strip as they lower the feeder’s link 2, counted from the right, onto the inner sprocket nearest the touch sensor.
+3. They keep it upright until the belt closes in step 230.
 
 ![Step 224](../../../../../robots/color-sorter/guide/224.webp)
 
@@ -1887,7 +1887,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 229 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-1. Start at the lower bar and wrap four more links up around the far wheel.
+1. Start at the lower bar and wrap four more links up around the far sprocket.
 2. Count 49 links with one gap at the top.
 
 4 × `57518-0`
@@ -1896,7 +1896,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 230 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-1. While your helper holds the feeder upright, align the clips and bar above the wheel.
+1. While your helper holds the feeder upright, align the clips and bar above the sprocket.
 2. Snap in the last link without stretching the belt.
 3. Let go only when all 50 links are seated.
 
@@ -1907,7 +1907,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 231 · [LEGO p. 112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=112)
 
 1. Turn the rollers slowly by hand.
-2. Seat both rows of teeth on each wheel.
+2. Seat both rows of teeth on each sprocket.
 3. Stop if a link catches.
 
 ![Step 231](../../../../../robots/color-sorter/guide/231.webp)
@@ -1917,7 +1917,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 232 · [LEGO p. 113](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=113)
 
 1. Connect A to the medium motor with the 35 cm lead.
-2. Keep the ends straight and form a high, wide loop behind the chute.
+2. Keep the ends straight and form a high, wide loop behind the feeder.
 3. Allow room for the loop to open and close without tugging either plug.
 
 1 × 35 cm lead
@@ -1927,8 +1927,8 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 233 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
 1. Check all four leads.
-2. With power off, roll the empty chute one link towards the end without the touch sensor and back.
-3. Stop if a plug pulls, the belt rubs or the chute rocks.
+2. With power off, roll the empty feeder one link towards the end without the touch sensor and back.
+3. Stop if a plug pulls, the belt rubs or the feeder rocks.
 
 ![Step 233](../../../../../robots/color-sorter/guide/233.webp)
 
@@ -1959,8 +1959,8 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 237 · [LEGO p. 114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=114)
 
 1. Leave power off and the black arm down (angles show expected motor D travel).
-2. Roll the empty outlet by hand to each cup centre in turn.
-3. Return each time to the first click or stop at 10 mm without a click as in step 235.
+2. Roll the empty feeder by hand until the outlet is over each cup centre.
+3. Each time, return to the first click or the 10 mm limit, as in step 235.
 
 ![Step 237](../../../../../robots/color-sorter/guide/237.webp)
 
@@ -1985,7 +1985,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 240 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
 
 1. Keep the EV3 off, the chute empty and the black arm down.
-2. Roll the outlet by hand to the yellow cup, 102 mm from the mark.
+2. Roll the feeder by hand until the outlet is over the yellow cup, 102 mm from the mark.
 3. Keep hands clear for the two motor tests that follow.
 
 ![Step 240](../../../../../robots/color-sorter/guide/240.webp)
@@ -1993,7 +1993,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 241 · [LEGO p. 115](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=115)
 
 1. Switch on and run one block once in Brick Studio, motor D for 36° at 10 %.
-2. The chute must roll one link (12 mm) away from the touch sensor.
+2. The feeder must roll one link (12 mm) away from the touch sensor.
 3. If it does not, press the Back button on the EV3 and stop here.
 
 ![Step 241](../../../../../robots/color-sorter/guide/241.webp)
@@ -2026,7 +2026,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 245
 
-1. Hold the robot and slide the EV3 sideways towards the touch sensor until it is off the pins.
+1. Hold the robot and slide the EV3 about 10 mm sideways towards the touch sensor until it is off the pins.
 2. The upright and the brace on that side come off with it.
 3. Leave leads 1, A and D plugged in.
 
@@ -2050,7 +2050,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 248
 
 1. Feed lead 3 through the light grey frame first, as in step 21.
-2. Then put everything back in reverse order, from step 246 to step 244.
-3. Compare the leads with step 233.
+2. Then put the EV3 back by doing step 246 and step 245 in reverse.
+3. Last, plug lead 3 into the colour sensor as in step 33.
 
 ![Step 248](../../../../../robots/color-sorter/guide/248.webp)
