@@ -19,6 +19,7 @@
         "4": "infrared"
       },
       "optional": "A13",
+      "fitted": "A13",
       "drive": [
         "B",
         "C"
