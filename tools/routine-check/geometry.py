@@ -11,7 +11,8 @@ sys.dont_write_bytecode = True
 import numpy as np
 import audit_geometry as g
 
-VOLUME = 700  # LDU3. Below this, parts that only touch or are drawn a bit too close.
+VOLUME = 700  # LDU3. A fault from here on.
+CLOSE = 150  # LDU3. Up to VOLUME, a thin plate in a beam or parts drawn a bit too close: look at it.
 COLLAR = 100  # LDU3 shared by a pin and a part when its collar lies in the hole.
 TRACK = re.compile(r'Chain Tread|Link Tread|Caterpillar Track|Track Link', re.I)
 # Parts that bend, or that the model shows in one of many shapes, and loose game pieces.
@@ -212,7 +213,7 @@ def volume_faults(R):
                     or (part, other) == ('95656', '99141c01') and battery_seat(R[b][4], R[a][4])):
                 continue
             h = g.shared((part, R[a][4]), (R[b][2], R[b][4]))
-            if h and h[0] >= VOLUME:
+            if h and h[0] >= CLOSE:
                 yield int(b), int(h[0])
 
     hits = []  # (volume, a, b, note)
@@ -230,7 +231,7 @@ def volume_faults(R):
             hits += [(v, a, b, f', only with the {name}') for b, v in pairs(a, rest, g.bounds(other, t), other)]
     out = []
     for v, a, b, note in sorted(hits, reverse=True):
-        level = 'LOOK' if note or flexible(R[a][2]) or flexible(R[b][2]) else 'FAULT'
+        level = 'LOOK' if v < VOLUME or note or flexible(R[a][2]) or flexible(R[b][2]) else 'FAULT'
         out.append((level, max(R[a][1], R[b][1]), f'{ident(R, a)} x {ident(R, b)}: share {v} LDU3{note}'))
     return out
 
