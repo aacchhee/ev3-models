@@ -2,7 +2,7 @@
 
 ## Core of the frame · Kjernen i rammen · Основа рамы · Kern des Rahmens
 
-### 1 / 69
+### 1 / 74
 
 **EN**
 
@@ -28,7 +28,7 @@
 
 ![1](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-01.png)
 
-### 2 / 69
+### 2 / 74
 
 **EN**
 
@@ -58,7 +58,7 @@
 
 ![2](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-02.png)
 
-### 3 / 69
+### 3 / 74
 
 **EN**
 
@@ -84,7 +84,7 @@
 
 ![3](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-03.png)
 
-### 4 / 69
+### 4 / 74
 
 **EN**
 
@@ -114,7 +114,7 @@
 
 ![4](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-04.png)
 
-### 5 / 69
+### 5 / 74
 
 **EN**
 
@@ -144,7 +144,7 @@
 
 ![5](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-05.png)
 
-### 6 / 69
+### 6 / 74
 
 **EN**
 
@@ -170,7 +170,7 @@
 
 ![6](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-06.png)
 
-### 7 / 69
+### 7 / 74
 
 **EN**
 
@@ -192,7 +192,7 @@
 
 ![7](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-07.png)
 
-### 8 / 69
+### 8 / 74
 
 **EN**
 
@@ -220,7 +220,7 @@
 
 ## Drive motors · Drivmotorer · Ведущие моторы · Fahrmotoren
 
-### 9 / 69
+### 9 / 74
 
 **EN**
 
@@ -246,7 +246,7 @@
 
 ![9](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-09.png)
 
-### 10 / 69
+### 10 / 74
 
 **EN**
 
@@ -272,7 +272,7 @@
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-10.png)
 
-### 11 / 69
+### 11 / 74
 
 **EN**
 
@@ -298,7 +298,7 @@
 
 ![11](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-11.png)
 
-### 12 / 69
+### 12 / 74
 
 **EN**
 
@@ -320,7 +320,7 @@
 
 ![12](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-12.png)
 
-### 13 / 69
+### 13 / 74
 
 **EN**
 
@@ -346,7 +346,7 @@
 
 ![13](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-13.png)
 
-### 14 / 69
+### 14 / 74
 
 **EN**
 
@@ -376,7 +376,7 @@
 
 ![14](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-14.png)
 
-### 15 / 69
+### 15 / 74
 
 **EN**
 
@@ -402,7 +402,7 @@
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-15.png)
 
-### 16 / 69
+### 16 / 74
 
 **EN**
 
@@ -424,7 +424,7 @@
 
 ![16](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-16.png)
 
-### 17 / 69
+### 17 / 74
 
 **EN**
 
@@ -448,7 +448,7 @@
 
 ## Rear wheel · Bakhjul · Заднее колесо · Hinterrad
 
-### 18 / 69
+### 18 / 74
 
 **EN**
 
@@ -474,7 +474,7 @@
 
 ![18](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-18.png)
 
-### 19 / 69
+### 19 / 74
 
 **EN**
 
@@ -500,7 +500,7 @@
 
 ![19](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-19.png)
 
-### 20 / 69
+### 20 / 74
 
 **EN**
 
@@ -522,7 +522,7 @@
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-20.png)
 
-### 21 / 69
+### 21 / 74
 
 **EN**
 
@@ -548,7 +548,7 @@
 
 ![21](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-21.png)
 
-### 22 / 69
+### 22 / 74
 
 **EN**
 
@@ -570,7 +570,7 @@
 
 ![22](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-22.png)
 
-### 23 / 69
+### 23 / 74
 
 **EN**
 
@@ -596,7 +596,7 @@
 
 ![23](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-23.png)
 
-### 24 / 69
+### 24 / 74
 
 **EN**
 
@@ -628,7 +628,7 @@
 
 ## Front sensors · Sensorer foran · Передние датчики · Sensoren vorn
 
-### 25 / 69
+### 25 / 74
 
 **EN**
 
@@ -654,7 +654,7 @@
 
 ![25](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-25.png)
 
-### 26 / 69
+### 26 / 74
 
 **EN**
 
@@ -684,7 +684,7 @@
 
 ![26](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-26.png)
 
-### 27 / 69
+### 27 / 74
 
 **EN**
 
@@ -714,7 +714,7 @@
 
 ![27](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-27.png)
 
-### 28 / 69
+### 28 / 74
 
 **EN**
 
@@ -736,7 +736,7 @@
 
 ![28](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-28.png)
 
-### 29 / 69
+### 29 / 74
 
 **EN**
 
@@ -758,7 +758,7 @@
 
 ![29](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-29.png)
 
-### 30 / 69
+### 30 / 74
 
 **EN**
 
@@ -786,7 +786,7 @@
 
 ## Brick · Kloss · Блок · Stein
 
-### 31 / 69
+### 31 / 74
 
 **EN**
 
@@ -816,7 +816,7 @@
 
 ![31](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-31.png)
 
-### 32 / 69
+### 32 / 74
 
 **EN**
 
@@ -838,7 +838,7 @@
 
 ![32](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-32.png)
 
-### 33 / 69
+### 33 / 74
 
 **EN**
 
@@ -860,7 +860,7 @@
 
 ![33](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-33.png)
 
-### 34 / 69
+### 34 / 74
 
 **EN**
 
@@ -882,7 +882,7 @@
 
 ![34](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-34.png)
 
-### 35 / 69
+### 35 / 74
 
 **EN**
 
@@ -908,7 +908,7 @@
 
 ![35](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-35.png)
 
-### 36 / 69
+### 36 / 74
 
 **EN**
 
@@ -934,7 +934,7 @@
 
 ![36](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-36.png)
 
-### 37 / 69
+### 37 / 74
 
 **EN**
 
@@ -960,7 +960,7 @@
 
 ![37](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-37.png)
 
-### 38 / 69
+### 38 / 74
 
 **EN**
 
@@ -982,7 +982,7 @@
 
 ![38](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-38.png)
 
-### 39 / 69
+### 39 / 74
 
 **EN**
 
@@ -1006,7 +1006,7 @@
 
 ## Front motor · Frontmotor · Передний мотор · Vorderer Motor
 
-### 40 / 69
+### 40 / 74
 
 **EN**
 
@@ -1032,7 +1032,7 @@
 
 ![40](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-40.png)
 
-### 41 / 69
+### 41 / 74
 
 **EN**
 
@@ -1058,7 +1058,7 @@
 
 ![41](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-41.png)
 
-### 42 / 69
+### 42 / 74
 
 **EN**
 
@@ -1084,7 +1084,7 @@
 
 ![42](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-42.png)
 
-### 43 / 69
+### 43 / 74
 
 **EN**
 
@@ -1110,7 +1110,7 @@
 
 ![43](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-43.png)
 
-### 44 / 69
+### 44 / 74
 
 **EN**
 
@@ -1132,7 +1132,7 @@
 
 ![44](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-44.png)
 
-### 45 / 69
+### 45 / 74
 
 **EN**
 
@@ -1154,7 +1154,7 @@
 
 ![45](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-45.png)
 
-### 46 / 69
+### 46 / 74
 
 **EN**
 
@@ -1180,7 +1180,7 @@
 
 ![46](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-46.png)
 
-### 47 / 69
+### 47 / 74
 
 **EN**
 
@@ -1204,7 +1204,7 @@
 
 ## Handle · Håndtak · Ручка · Griff
 
-### 48 / 69
+### 48 / 74
 
 **EN**
 
@@ -1234,7 +1234,7 @@
 
 ![48](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-48.png)
 
-### 49 / 69
+### 49 / 74
 
 **EN**
 
@@ -1260,7 +1260,7 @@
 
 ![49](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-49.png)
 
-### 50 / 69
+### 50 / 74
 
 **EN**
 
@@ -1286,7 +1286,7 @@
 
 ![50](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-50.png)
 
-### 51 / 69
+### 51 / 74
 
 **EN**
 
@@ -1312,7 +1312,7 @@
 
 ![51](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-51.png)
 
-### 52 / 69
+### 52 / 74
 
 **EN**
 
@@ -1340,7 +1340,7 @@
 
 ## Wheels and cables · Hjul og kabler · Колёса и кабели · Räder und Kabel
 
-### 53 / 69
+### 53 / 74
 
 **EN**
 
@@ -1366,7 +1366,7 @@
 
 ![53](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-53.png)
 
-### 54 / 69
+### 54 / 74
 
 **EN**
 
@@ -1392,7 +1392,7 @@
 
 ![54](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-54.png)
 
-### 55 / 69
+### 55 / 74
 
 **EN**
 
@@ -1422,7 +1422,7 @@
 
 ![55](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-55.png)
 
-### 56 / 69
+### 56 / 74
 
 **EN**
 
@@ -1444,7 +1444,7 @@
 
 ![56](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-56.png)
 
-### 57 / 69
+### 57 / 74
 
 **EN**
 
@@ -1466,7 +1466,7 @@
 
 ![57](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-57.png)
 
-### 58 / 69
+### 58 / 74
 
 **EN**
 
@@ -1488,7 +1488,7 @@
 
 ![58](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-58.png)
 
-### 59 / 69
+### 59 / 74
 
 **EN**
 
@@ -1520,7 +1520,7 @@
 
 ## Option: colour sensor instead of the front motor · Tillegg: fargesensor i stedet for frontmotoren · Вариант: датчик цвета вместо переднего мотора · Variante: Farbsensor statt vorderem Motor
 
-### 60 / 69
+### 60 / 74
 
 **EN**
 
@@ -1550,7 +1550,7 @@
 
 ![60](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-60.png)
 
-### 61 / 69
+### 61 / 74
 
 **EN**
 
@@ -1572,7 +1572,7 @@
 
 ![61](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-61.png)
 
-### 62 / 69
+### 62 / 74
 
 **EN**
 
@@ -1598,7 +1598,7 @@
 
 ![62](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-62.png)
 
-### 63 / 69
+### 63 / 74
 
 **EN**
 
@@ -1624,7 +1624,7 @@
 
 ![63](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-63.png)
 
-### 64 / 69
+### 64 / 74
 
 **EN**
 
@@ -1650,7 +1650,7 @@
 
 ![64](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-64.png)
 
-### 65 / 69
+### 65 / 74
 
 **EN**
 
@@ -1676,7 +1676,7 @@
 
 ![65](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-65.png)
 
-### 66 / 69
+### 66 / 74
 
 **EN**
 
@@ -1702,7 +1702,7 @@
 
 ![66](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-66.png)
 
-### 67 / 69
+### 67 / 74
 
 **EN**
 
@@ -1728,7 +1728,7 @@
 
 ![67](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-67.png)
 
-### 68 / 69
+### 68 / 74
 
 **EN**
 
@@ -1750,7 +1750,7 @@
 
 ![68](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-68.png)
 
-### 69 / 69
+### 69 / 74
 
 **EN**
 
@@ -1775,3 +1775,155 @@
 
 
 ![69](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-69.png)
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 70 / 74
+
+**EN**
+
+1. Switch off. To charge the pack, plug the charger in below ports 1–4 without taking anything off.
+2. Leave the colour sensor or front motor in place.
+3. To change batteries, support the frame and pull the left wheel, axle and both bushes out together.
+
+**NB**
+
+1. Slå av. Lad batteripakken via kontakten under portene 1–4 uten å ta av noe.
+2. La fargesensoren eller frontmotoren sitte på.
+3. Ved batteribytte støtter du rammen og trekker ut venstre hjul sammen med akslingen og begge bøssingene.
+
+**RU**
+
+1. Выключите робот. Для зарядки аккумулятора подключите зарядное устройство под портами 1–4, ничего не снимая.
+2. Оставьте датчик цвета или передний мотор на месте.
+3. Для замены батареек поддерживайте раму и вытяните левое колесо вместе с осью и обеими втулками.
+
+**DE**
+
+1. Schalte den Roboter aus. Schließe das Ladegerät unter den Anschlüssen 1–4 an, um den Akku ohne Ausbau zu laden.
+2. Lass den Farbsensor oder den vorderen Motor montiert.
+3. Stütze zum Batteriewechsel den Rahmen und ziehe das linke Rad samt Achse und beiden Buchsen heraus.
+
+
+
+![70](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-70.png)
+
+### 71 / 74
+
+**EN**
+
+1. Have someone hold the brick and the handle.
+2. Pull the left upright and the dark bent beam off together to the left. Keep them joined.
+3. Pull the straight 9-hole beam off the same way. Leave the blue pins in place.
+
+**NB**
+
+1. Få noen til å holde klossen og håndtaket.
+2. Trekk den venstre stolpen og den mørke vinklede bjelken av mot venstre. La dem sitte sammen.
+3. Trekk av den rette 9-hulls bjelken samme vei. La de blå pinnene sitte.
+
+**RU**
+
+1. Попросите помощника придержать блок и ручку.
+2. Снимите левую стойку вместе с тёмной изогнутой балкой, потянув влево. Не разъединяйте их.
+3. Так же снимите прямую балку на 9 отверстий. Оставьте синие штифты на месте.
+
+**DE**
+
+1. Lass dir den Baustein und den Griff festhalten.
+2. Ziehe die linke Stütze zusammen mit dem dunklen geknickten Balken nach links ab. Lass beide zusammen.
+3. Ziehe den geraden Balken mit 9 Löchern ebenso ab. Lass die blauen Stifte stecken.
+
+
+
+![71](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-71.png)
+
+### 72 / 74
+
+**EN**
+
+1. Free the cable loops and keep them clear of the pins.
+2. Slide the brick with its pins about 10 cm to the left until the battery clears the motor.
+3. If a cable tightens, stop, press its latch and unplug it at the brick.
+
+**NB**
+
+1. Løsne kabelløkkene og hold dem unna pinnene.
+2. Skyv klossen med pinnene ca. 10 cm mot venstre til batteriet er helt forbi motoren.
+3. Hvis en kabel strammes, stopp, trykk inn låsetappen og trekk pluggen ut av klossen.
+
+**RU**
+
+1. Освободите петли кабелей и отведите их от штифтов.
+2. Сдвиньте блок со штифтами примерно на 10 см влево, чтобы мотор не мешал снять батарею.
+3. Если кабель натянется, остановитесь, нажмите на защёлку и выньте штекер из блока.
+
+**DE**
+
+1. Löse die Kabelschlaufen und halte sie von den Stiften fern.
+2. Schiebe den Baustein samt Stiften etwa 10 cm nach links, bis der Motor das Batteriefach freigibt.
+3. Strafft sich ein Kabel, halte an, drücke die Rastnase und ziehe den Stecker am Baustein ab.
+
+
+
+![72](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-72.png)
+
+### 73 / 74
+
+**EN**
+
+1. Hold the brick. The picture shows the AA lid under the NXT.
+2. Unclip the pack or lid. Fit a charged pack for your NXT or EV3.
+3. For backup, fit six matching AA cells. Follow the + and − marks and close the lid.
+
+**NB**
+
+1. Støtt klossen. Bildet viser AA-dekselet under NXT-klossen.
+2. Løsne låsetappene og løft av pakken eller dekselet. Sett inn en oppladet batteripakke til NXT eller EV3.
+3. Som reserve kan du i stedet sette inn seks like AA-batterier. Følg merkene + og − og klikk dekselet på plass.
+
+**RU**
+
+1. Придерживайте блок. На рисунке показана крышка отсека AA снизу блока NXT.
+2. Отожмите защёлки и снимите аккумулятор или крышку. Установите заряженный аккумулятор для вашего блока NXT или EV3.
+3. Запасной вариант — шесть одинаковых батареек AA. Установите их по меткам + и − и защёлкните крышку.
+
+**DE**
+
+1. Stütze den Baustein. Das Bild zeigt den AA-Deckel unter dem NXT.
+2. Löse die Rastnasen am Akku oder Deckel. Setze einen geladenen Akku für deinen NXT oder EV3 ein.
+3. Als Ersatz passen sechs gleiche AA-Batterien. Beachte + und − und schließe den Deckel.
+
+
+
+![73](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-73.png)
+
+### 74 / 74
+
+**EN**
+
+1. Keep cables clear and slide the brick in from the left. Omit lower black pins on EV3.
+2. Support the brick and refit beams and wheel in reverse order.
+3. Reconnect loose plugs to the same ports and check that the wheels turn freely.
+
+**NB**
+
+1. Hold kablene unna og skyv klossen inn igjen fra venstre. EV3-klossen har ingen nedre svarte pinner.
+2. Fortsett å støtte klossen og sett på bjelkene og hjulet i omvendt rekkefølge.
+3. Koble løse plugger til de samme portene og sjekk at hjulene går fritt.
+
+**RU**
+
+1. Отведите кабели и вставьте блок слева. У EV3 нет нижних чёрных штифтов.
+2. Придерживая блок, верните балки и колесо на место в обратном порядке.
+3. Подсоедините снятые штекеры к прежним портам и проверьте, свободно ли вращаются колёса.
+
+**DE**
+
+1. Halte die Kabel frei und schiebe den Baustein von links ein. Beim EV3 fehlen die unteren schwarzen Stifte.
+2. Stütze den Baustein und montiere Balken und Rad in umgekehrter Reihenfolge.
+3. Schließe lose Stecker wie zuvor an und prüfe, ob die Räder frei drehen.
+
+
+
+![74](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-74.png)
