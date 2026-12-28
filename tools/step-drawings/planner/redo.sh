@@ -3,7 +3,7 @@ export ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"
 cd "$ROOT" || exit 1
 [[ "$1" =~ ^[a-z0-9-]+$ ]] || exit 2
 # redo.sh MODEL COLS SIZE: like auto.sh, but keeps the views that are known and lists the drawings that changed in $ROOT/build/v-MODEL.png
-M=$1; cd $ROOT/tools/step-drawings/planner; python3 p_${M//-/_}.py || exit 1
+M=$1
 cd $ROOT/cad/lessons/geometry/models
 rm -rf $ROOT/build/was-$M; cp -r $M/steps $ROOT/build/was-$M
 python3 -B buildsteps.py $M --draw $ROOT/build/lib-1 --views --keep || exit 1
