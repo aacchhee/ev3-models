@@ -634,6 +634,9 @@ function showCredits(course) {
   }
   el('description').textContent=t('description');
   el('originalPicture').textContent=t('originalPicture');
+  // Our drawings use LDraw parts. Guides with only the author's pages name just the author.
+  el('illustrator').hidden=!el('credits').textContent.includes('LDraw');
+  el('illustrator').textContent=t('illustrator');
 }
 function showCourse() {
   const course = courses.get(section);

@@ -96,6 +96,7 @@ Every guide opens on **0 · Overview**, so the builder sees which robot this is 
 6. Credits, in all four languages:
    - Guides we redrew: the copyright line says "Redrawn by Brick Studio". The original designer, the link to the original and the LDraw credit stay beside it, for example "Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)".
    - Robots of our own design: "Drawn by Brick Studio", with the LDraw credit. "Model inspired by Fllcasts" stays where it is used.
+   - Every guide with our drawings also shows a separate line, "Guide redesign and drawings: Andrey Chesnokov". The reader adds it by itself. Never put this name beside the original designer's or in place of it.
    - Photos and pages by the original authors: only the author's credit.
 
 ## 5. Checks before a guide counts as finished
