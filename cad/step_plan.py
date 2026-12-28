@@ -40,7 +40,7 @@ class Frame:
 STEP_KEYS = {
     "id", "refs", "text", "eye", "pull", "only", "join", "away", "draw", "fixed",
     "optional", "detail", "routes", "tags", "arrows", "alone", "sourceOrder",
-    "spread", "whole", "halves",
+    "spread", "whole", "halves", "fixedRoutes",
 }
 
 

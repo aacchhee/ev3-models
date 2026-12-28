@@ -18,7 +18,7 @@ lego-pages:
 author-pages:
   colour: green
   text: ["We drew the author's guide again in small steps. A second check found no errors.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию автора маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
-  models: [sambot]
+  models: []
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
@@ -26,7 +26,7 @@ built:
 checked:
   colour: yellow
   text: ["Our instructions are complete and passed all checks and independent reviews. Nobody has built this version from them yet.", "Veiledningen vår er komplett og har bestått alle kontroller og uavhengige gjennomganger. Ingen har bygd denne versjonen etter den ennå.", "Наша инструкция полная и прошла все проверки, включая независимую. По ней ещё никто не собирал эту версию.", "Unsere Anleitung ist vollständig und hat alle Prüfungen einschließlich der unabhängigen Begutachtung bestanden. Noch hat niemand diese Version danach gebaut."]
-  models: [discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter]
+  models: [sambot, discovery, discovery-range, discovery-dual, endeavour, droidbot-2, compact-bot, triple-torque, color-sorter, gyro-boy, quadcopter]
 changed:
   colour: yellow
   text: ["This is LEGO's robot, but we moved two beams so the rechargeable battery fits. The steps passed an independent check. Nobody has built this version from them yet.", "Dette er LEGOs robot, men vi har flyttet to bjelker så det oppladbare batteriet får plass. Trinnene har bestått en uavhengig kontroll. Ingen har bygd denne versjonen etter dem ennå.", "Это робот LEGO, но мы сдвинули две балки, чтобы поместился аккумулятор. Шаги прошли независимую проверку. По ним ещё никто не собирал эту версию.", "Das ist der Roboter von LEGO, aber wir haben zwei Balken versetzt, damit der Akku passt. Die Schritte haben eine unabhängige Prüfung bestanden. Noch hat niemand diese Version danach gebaut."]

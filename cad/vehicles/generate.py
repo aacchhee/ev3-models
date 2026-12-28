@@ -273,7 +273,9 @@ def orientation(spec, parts):
 def draw_step(target, plan, parts, frame, settings, scene, preview):
     old, new, marks, arrows, eyes, _ = scene
     step = frame.step
-    for cable in cables(plan, step, parts):
+    fixed = step.get("fixedRoutes", [])  # Cables that stay as they are in this step are pale.
+    old = old + cables(plan, {"routes": fixed}, parts)
+    for cable in cables(plan, {"routes": [k for k in step.get("routes", []) if k not in fixed]}, parts):
         new.append((*cable, np.zeros(3)))
     if not new or (step.get("whole") and not frame.pull):
         new, old = [(*part, np.zeros(3)) for part in old] + new, []

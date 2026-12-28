@@ -291,7 +291,7 @@
     "Start the arch on the table with the grey angle’s short leg at the top.\nUse the two end holes of that leg.\nPush the long blue pins in from the left, short end first.",
     "Begynn på buen på bordet med den korte armen på den grå vinkelen øverst.\nBruk de to endehullene på den korte armen.\nTrykk de lange blå pinnene inn fra venstre med den korte enden først.",
     "Начните сборку арки на столе, короткое плечо серого уголка сверху.\nНайдите крайние отверстия короткого плеча.\nВставьте длинные синие штифты слева коротким концом вперёд.",
-    "Beginne den Bogen auf dem Tisch, der kurze Schenkel des grauen Winkels zeigt nach oben.\nNimm die beiden äußeren Löcher dieses Schenkels.\nStecke die langen blauen Stifte von links ein, kurzes Ende zuerst."
+    "Beginne den Bogen auf dem Tisch, der kurze Schenkel des grauen Winkels liegt oben.\nNimm die beiden äußeren Löcher dieses Schenkels.\nStecke die langen blauen Stifte von links ein, kurzes Ende zuerst."
    ],
    "parts": {
     "32526-71": 1,
@@ -374,7 +374,7 @@
   {
    "text": [
     "Push the red pins in from outside, split end first.\nGo through both end holes of each white foot into the EV3.\nPress until the collars touch the feet.",
-    "Skyv de røde pinnene inn utenfra med den delte enden først.\nFør dem gjennom endehullene i hver hvite fot og inn i EV3-klossen.\nTrykk til kragene ligger mot føttene.",
+    "Skyv de røde pinnene inn utenfra med den delte enden først.\nFør dem gjennom endehullene i hver hvit fot og inn i EV3-klossen.\nTrykk til kragene ligger mot føttene.",
     "Вставьте красные штифты снаружи разрезным концом вперёд.\nПроведите их через крайние отверстия белых опор в блок EV3.\nНажмите до упора втулок в опоры.",
     "Schiebe die roten Stifte von außen ein, geschlitztes Ende zuerst.\nFühre sie durch beide äußeren Löcher jedes weißen Fußes in den EV3.\nDrücke, bis die Anschläge an den Füßen anliegen."
    ],
@@ -388,7 +388,7 @@
   {
    "text": [
     "Push a 7L axle into each red hub from outside.\nStop flush on the inside. Four hole spacings stick out.\nSlide a grey bush along each axle from outside up to the hub.",
-    "Skyv en 7L-aksel inn i hvert røde nav utenfra.\nStopp i flukt med innsiden. Fire hullavstander stikker ut.\nSkyv en grå bøssing utenfra langs hver aksel helt inn til navet.",
+    "Skyv en 7L-aksel inn i hvert rødt nav utenfra.\nStopp i flukt med innsiden. Fire hullavstander stikker ut.\nSkyv en grå bøssing utenfra langs hver aksel helt inn til navet.",
     "Снаружи вставьте ось 7L в каждую красную ступицу.\nИзнутри ось должна быть заподлицо. Снаружи она выступает на 4 шага отверстий.\nСнаружи наденьте на каждую ось серую втулку до упора в ступицу.",
     "Schiebe von außen je eine 7L-Achse in die rote Nabe.\nStoppe innen bündig. Außen stehen vier Lochabstände über.\nSchiebe von außen je eine graue Buchse auf die Achse bis zur Nabe."
    ],

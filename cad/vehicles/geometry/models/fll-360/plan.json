@@ -426,7 +426,7 @@
           "From outside, push each red stop pin through hole 1 into the EV3, split end first."
         ],
         [
-          "Skyv hver røde stoppepinne utenfra gjennom hull 1 inn i EV3-klossen, den delte enden først."
+          "Skyv hver rød stoppepinne utenfra gjennom hull 1 inn i EV3-klossen, den delte enden først."
         ],
         [
           "Снаружи вставьте красные штифты с упором через отверстия 1 в EV3 разрезным концом вперёд."
@@ -558,7 +558,7 @@
         ],
         [
           "Trykk inn en blå akselpinne utenfra, kryssenden først.",
-          "Bruk det nederste hullet i hver røde vinkel."
+          "Bruk det nederste hullet i hver rød vinkel."
         ],
         [
           "Вставьте снаружи синий осевой штифт крестовым концом вперёд.",
@@ -1325,7 +1325,7 @@
           "The foot pin goes through the rear hole of the black beam into the motor."
         ],
         [
-          "Hold hver hvite bjelke utenfor roboten med foten nede og pekende fremover.",
+          "Hold hver hvit bjelke utenfor roboten med foten nede og pekende fremover.",
           "Hull 3 ovenfra går på den blå akselpinnen.",
           "Pinnen i foten går gjennom det bakre hullet i den svarte bjelken og inn i motoren."
         ],
@@ -2304,6 +2304,7 @@
     "wheels": {
       "orientation": {
         "parts": [
+          71,
           75
         ],
         "flip": [

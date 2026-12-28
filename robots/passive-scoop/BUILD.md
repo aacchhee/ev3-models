@@ -717,7 +717,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **DE**
 
-1. Beginne den Bogen auf dem Tisch, der kurze Schenkel des grauen Winkels zeigt nach oben.
+1. Beginne den Bogen auf dem Tisch, der kurze Schenkel des grauen Winkels liegt oben.
 2. Nimm die beiden äußeren Löcher dieses Schenkels.
 3. Stecke die langen blauen Stifte von links ein, kurzes Ende zuerst.
 
@@ -893,7 +893,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **NB**
 
 1. Skyv de røde pinnene inn utenfra med den delte enden først.
-2. Før dem gjennom endehullene i hver hvite fot og inn i EV3-klossen.
+2. Før dem gjennom endehullene i hver hvit fot og inn i EV3-klossen.
 3. Trykk til kragene ligger mot føttene.
 
 **RU**
@@ -925,7 +925,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **NB**
 
-1. Skyv en 7L-aksel inn i hvert røde nav utenfra.
+1. Skyv en 7L-aksel inn i hvert rødt nav utenfra.
 2. Stopp i flukt med innsiden. Fire hullavstander stikker ut.
 3. Skyv en grå bøssing utenfra langs hver aksel helt inn til navet.
 

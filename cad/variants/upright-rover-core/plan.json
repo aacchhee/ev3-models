@@ -1412,7 +1412,7 @@
           "Press a black pin into the hole just ahead of it."
         ],
         [
-          "Arbeid utenfra på den bakre enden av hver hvite bjelke.",
+          "Arbeid utenfra på den bakre enden av hver hvit bjelke.",
           "Trykk en kort blå pinne inn i det bakerste hullet med kryssenden først.",
           "Trykk en svart pinne inn i hullet rett foran."
         ],
@@ -1724,7 +1724,7 @@
           "Leave 2½ studs of axle showing."
         ],
         [
-          "Skyv en grå 7L-aksel utenfra inn i hvert røde nav til den flukter på innsiden.",
+          "Skyv en grå 7L-aksel utenfra inn i hvert rødt nav til den flukter på innsiden.",
           "Skyv en grå bøssing inntil hvert nav og en gul halvbøssing inntil bøssingen.",
           "La 2½ knotter av akselen stikke ut."
         ],
@@ -2972,6 +2972,9 @@
       "routes": [
         "4a"
       ],
+      "fixedRoutes": [
+        "4a"
+      ],
       "text": [
         [
           "Count to hole 7 from the front on both lower 9L beams.",
@@ -3083,6 +3086,9 @@
         "4b",
         "B",
         "C"
+      ],
+      "fixedRoutes": [
+        "4b"
       ],
       "text": [
         [

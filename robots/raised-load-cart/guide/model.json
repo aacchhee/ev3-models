@@ -89,7 +89,7 @@
   {
    "text": [
     "From outside, push each red stop pin through hole 1 into the EV3, split end first.",
-    "Skyv hver røde stoppepinne utenfra gjennom hull 1 inn i EV3-klossen, den delte enden først.",
+    "Skyv hver rød stoppepinne utenfra gjennom hull 1 inn i EV3-klossen, den delte enden først.",
     "Снаружи вставьте красные штифты с упором через отверстия 1 в EV3 разрезным концом вперёд.",
     "Schiebe die roten Stoppstifte von außen durch Loch 1 in den EV3, das geschlitzte Ende zuerst."
    ],
@@ -107,7 +107,7 @@
   {
    "text": [
     "Push a blue axle pin in from outside, cross end first.\nUse the bottom hole of each red angle.",
-    "Trykk inn en blå akselpinne utenfra, kryssenden først.\nBruk det nederste hullet i hver røde vinkel.",
+    "Trykk inn en blå akselpinne utenfra, kryssenden først.\nBruk det nederste hullet i hver rød vinkel.",
     "Вставьте снаружи синий осевой штифт крестовым концом вперёд.\nИспользуйте нижнее отверстие каждого красного уголка.",
     "Stecke einen blauen Achsstift von außen mit dem Kreuzende voran ein.\nNimm das unterste Loch jedes roten Winkels."
    ],
@@ -215,7 +215,7 @@
   {
    "text": [
     "Hold each white beam outside the robot with the foot low and pointing forward.\nHole 3 from the top goes onto the blue axle pin.\nThe foot pin goes through the rear hole of the black beam into the motor.",
-    "Hold hver hvite bjelke utenfor roboten med foten nede og pekende fremover.\nHull 3 ovenfra går på den blå akselpinnen.\nPinnen i foten går gjennom det bakre hullet i den svarte bjelken og inn i motoren.",
+    "Hold hver hvit bjelke utenfor roboten med foten nede og pekende fremover.\nHull 3 ovenfra går på den blå akselpinnen.\nPinnen i foten går gjennom det bakre hullet i den svarte bjelken og inn i motoren.",
     "Держите каждую белую балку сбоку от робота, лапкой вниз и вперёд.\nТретье отверстие сверху садится на синий осевой штифт.\nШтифт лапки проходит через заднее отверстие чёрной балки в мотор.",
     "Halte jeden weißen Balken außen neben den Roboter, der Fuß liegt unten und zeigt nach vorn.\nDas dritte Loch, von oben gezählt, kommt auf den blauen Achsstift.\nDer Stift im Fuß geht durch das hintere Loch des schwarzen Balkens in den Motor."
    ],
@@ -351,7 +351,7 @@
   {
    "parts": "",
    "text": [
-    "To change batteries, work at the EV3 plugs only.\nPress the catches to unplug B first, then C.\nLay each plug behind its motor, catch up.",
+    "To change batteries, work at the EV3 plugs only.\nPress the latches to unplug B first, then C.\nLay each plug behind its motor, latch up.",
     "Ved batteribytte, løsne bare pluggene på EV3-klossen.\nTrykk inn klipsene for å trekke ut B først, så C.\nLegg hver plugg bak motoren med klipset opp.",
     "При замене батареек отсоедините кабели только от EV3.\nНажимая на защёлки, выньте сначала штекер B, затем C.\nПоложите каждый штекер за своим мотором защёлкой вверх.",
     "Löse zum Batteriewechsel nur die Stecker am EV3.\nZiehe bei gedrückter Rastnase zuerst B ab, dann C.\nLege jeden Stecker mit der Rastnase nach oben hinter seinen Motor."
@@ -381,10 +381,10 @@
   {
    "parts": "",
    "text": [
-    "Hold the grey 7L beam against the EV3.\nLift the EV3, rails and front rollers straight up together.\nKeep both blue pins in the beam.",
-    "Hold den grå 7L-bjelken mot EV3-klossen.\nLøft klossen, sidebjelkene og frontrullene rett opp som én del.\nLa begge blå pinner sitte i bjelken.",
-    "Прижмите серую балку 7L к блоку EV3.\nПоднимите блок прямо вверх вместе с боковыми балками и передними роликами.\nОставьте оба синих штифта в балке.",
-    "Halte den grauen 7L-Balken am EV3 fest.\nHebe den EV3 mit Seitenbalken und Frontrollen gerade nach oben ab.\nLass beide blauen Stifte im Balken."
+    "Hold the grey 7L beam against the EV3.\nLift the EV3, 13L beams and front rollers straight up together.\nKeep both blue pins in the beam.",
+    "Hold den grå 7L-bjelken mot EV3-klossen.\nLøft klossen, 13L-bjelkene og frontrullene rett opp som én del.\nLa begge blå pinner sitte i bjelken.",
+    "Прижмите серую балку 7L к блоку EV3.\nПоднимите блок прямо вверх вместе с балками 13L и передними роликами.\nОставьте оба синих штифта в балке.",
+    "Halte den grauen 7L-Balken am EV3 fest.\nHebe den EV3 mit den 13L-Balken und Frontrollen gerade nach oben ab.\nLass beide blauen Stifte im Balken."
    ],
    "optional": 1
   },
@@ -412,19 +412,19 @@
    "parts": "",
    "text": [
     "Reassemble in reverse order, screen up and cables clear.\nLower both blue pins into the rear holes of the grey blocks.\nPress the 7L beam onto both blocks.",
-    "Monter i motsatt rekkefølge med skjermen opp og kablene til side.\nSenk begge blå pinnene ned i de bakerste hullene på de grå blokkene.\nTrykk 7L-bjelken ned på begge blokkene.",
-    "Соберите в обратном порядке, экраном вверх и с кабелями в стороне.\nОпустите синие штифты в задние отверстия серых блоков.\nПрижмите балку 7L к обоим блокам.",
-    "Baue alles in umgekehrter Reihenfolge an, Display oben, Kabel zur Seite.\nSenke die blauen Stifte in die hinteren Löcher der grauen Blöcke.\nDrücke den 7L-Balken auf beide Blöcke."
+    "Monter i motsatt rekkefølge med skjermen opp og kablene til side.\nSenk begge blå pinnene ned i de bakerste hullene på de grå koblingene.\nTrykk 7L-bjelken ned på begge koblingene.",
+    "Соберите в обратном порядке, экраном вверх и с кабелями в стороне.\nОпустите синие штифты в задние отверстия серых соединителей.\nПрижмите балку 7L к обоим соединителям.",
+    "Baue alles in umgekehrter Reihenfolge an, Display oben, Kabel zur Seite.\nSenke die blauen Stifte in die hinteren Löcher der grauen Verbinder.\nDrücke den 7L-Balken auf beide Verbinder."
    ],
    "optional": 1
   },
   {
    "parts": "",
    "text": [
-    "Align the upper pins with rail holes 3 and 4 from the front.\nAim the lower pin at the top hole of the grey angle.\nPress each T-beam into place.",
-    "Rett de øvre pinnene mot hull 3 og 4 forfra på sidebjelken.\nRett den nedre pinnen mot det øverste hullet på den grå vinkelen.\nTrykk hver T-bjelke på plass.",
-    "Совместите верхние штифты с отверстиями 3 и 4 боковой балки, считая спереди.\nНаправьте нижний штифт в верхнее отверстие серого уголка.\nПрижмите каждую Т-образную балку.",
-    "Richte die oberen Stifte auf Loch 3 und 4 des Seitenbalkens von vorn aus.\nRichte den unteren Stift auf das oberste Loch im grauen Winkel.\nDrücke beide T-Balken fest."
+    "Align the upper pins with holes 3 and 4 of the grey 13L beam, counted from the front.\nAim the lower pin at the top hole of the grey angle.\nPress each T-beam into place.",
+    "Rett de øvre pinnene mot hull 3 og 4 på den grå 13L-bjelken, telt forfra.\nRett den nedre pinnen mot det øverste hullet på den grå vinkelen.\nTrykk hver T-bjelke på plass.",
+    "Совместите верхние штифты с отверстиями 3 и 4 серой балки 13L, считая спереди.\nНаправьте нижний штифт в верхнее отверстие серого уголка.\nПрижмите каждую Т-образную балку.",
+    "Richte die oberen Stifte auf Loch 3 und 4 des grauen 13L-Balkens aus, von vorn gezählt.\nRichte den unteren Stift auf das oberste Loch im grauen Winkel.\nDrücke beide T-Balken fest."
    ],
    "optional": 1
   },
@@ -432,7 +432,7 @@
    "parts": "",
    "text": [
     "Line up hole 3 from the top of each white brace with the blue axle pin.\nAim the foot pin through the black beam’s rear hole at the motor.\nPress each brace into place.",
-    "Rett hull 3 ovenfra på hver hvite støtte mot den blå akselpinnen.\nRett pinnen i foten mot motoren gjennom det bakre hullet i den svarte bjelken.\nTrykk hver støtte på plass.",
+    "Rett hull 3 ovenfra på hver hvit støtte mot den blå akselpinnen.\nRett pinnen i foten mot motoren gjennom det bakre hullet i den svarte bjelken.\nTrykk hver støtte på plass.",
     "Совместите третье отверстие сверху каждой белой опоры с синим осевым штифтом.\nНаправьте штифт лапки в мотор через заднее отверстие чёрной балки.\nПрижмите каждую опору.",
     "Richte Loch 3 von oben an jeder weißen Strebe auf den blauen Achsstift aus.\nFühre den Stift am Fuß durchs hintere Loch des schwarzen Balkens zum Motor.\nDrücke beide Streben fest."
    ],
@@ -452,7 +452,7 @@
  "power": [
   "Choose the rechargeable pack first. Charge it on the cart under ports 1–4. Lift off the EV3 unit to change the six AA backup cells.",
   "Bruk helst den oppladbare batteripakken. Lad den på vognen under portene 1–4. Bruker du seks AA-batterier som reserve, må du løfte av EV3-delen for å bytte dem.",
-  "Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть с EV3.",
+  "Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть вместе с блоком EV3.",
   "Nutze am besten den Akku. Lade ihn am Wagen unter den Anschlüssen 1–4. Wenn du ersatzweise sechs AA-Batterien verwendest, hebe zum Wechseln das EV3-Oberteil ab."
  ],
  "extra": [

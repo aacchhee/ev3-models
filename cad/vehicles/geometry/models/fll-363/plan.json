@@ -1437,7 +1437,7 @@
           "Вставьте длинные синие штифты слева коротким концом вперёд."
         ],
         [
-          "Beginne den Bogen auf dem Tisch, der kurze Schenkel des grauen Winkels zeigt nach oben.",
+          "Beginne den Bogen auf dem Tisch, der kurze Schenkel des grauen Winkels liegt oben.",
           "Nimm die beiden äußeren Löcher dieses Schenkels.",
           "Stecke die langen blauen Stifte von links ein, kurzes Ende zuerst."
         ]
@@ -1862,7 +1862,7 @@
         ],
         [
           "Skyv de røde pinnene inn utenfra med den delte enden først.",
-          "Før dem gjennom endehullene i hver hvite fot og inn i EV3-klossen.",
+          "Før dem gjennom endehullene i hver hvit fot og inn i EV3-klossen.",
           "Trykk til kragene ligger mot føttene."
         ],
         [
@@ -1921,7 +1921,7 @@
           "Slide a grey bush along each axle from outside up to the hub."
         ],
         [
-          "Skyv en 7L-aksel inn i hvert røde nav utenfra.",
+          "Skyv en 7L-aksel inn i hvert rødt nav utenfra.",
           "Stopp i flukt med innsiden. Fire hullavstander stikker ut.",
           "Skyv en grå bøssing utenfra langs hver aksel helt inn til navet."
         ],
@@ -2213,6 +2213,10 @@
         "left",
         "right",
         "range"
+      ],
+      "fixedRoutes": [
+        "left",
+        "right"
       ],
       "tags": [
         [

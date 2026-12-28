@@ -351,7 +351,7 @@ Schalte zum Laden des Akkus den EV3 aus und lege den Rover auf die Motoren. Nutz
 
 **NB**
 
-1. Arbeid utenfra på den bakre enden av hver hvite bjelke.
+1. Arbeid utenfra på den bakre enden av hver hvit bjelke.
 2. Trykk en kort blå pinne inn i det bakerste hullet med kryssenden først.
 3. Trykk en svart pinne inn i hullet rett foran.
 
@@ -478,7 +478,7 @@ Schalte zum Laden des Akkus den EV3 aus und lege den Rover auf die Motoren. Nutz
 
 **NB**
 
-1. Skyv en grå 7L-aksel utenfra inn i hvert røde nav til den flukter på innsiden.
+1. Skyv en grå 7L-aksel utenfra inn i hvert rødt nav til den flukter på innsiden.
 2. Skyv en grå bøssing inntil hvert nav og en gul halvbøssing inntil bøssingen.
 3. La 2½ knotter av akselen stikke ut.
 

@@ -68,7 +68,7 @@ Start sakte, for hard bremsing kan vippe vognen frem på rullene.
 - При резком торможении она может наклониться вперёд. Её подхватят два маленьких ролика.
 - Она разворачивается на месте: сзади её держит стальной шарик.
 
-Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть с EV3.
+Лучше использовать аккумулятор. Заряжайте его прямо на тележке через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите верхнюю часть вместе с блоком EV3.
 
 Защёлкните заряженный аккумулятор EV3. Запасной вариант — шесть батареек AA под плоской крышкой.
 
@@ -187,7 +187,7 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 
 **NB**
 
-1. Skyv hver røde stoppepinne utenfra gjennom hull 1 inn i EV3-klossen, den delte enden først.
+1. Skyv hver rød stoppepinne utenfra gjennom hull 1 inn i EV3-klossen, den delte enden først.
 
 **RU**
 
@@ -246,7 +246,7 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 **NB**
 
 1. Trykk inn en blå akselpinne utenfra, kryssenden først.
-2. Bruk det nederste hullet i hver røde vinkel.
+2. Bruk det nederste hullet i hver rød vinkel.
 
 **RU**
 
@@ -622,7 +622,7 @@ Starte langsam, denn beim starken Bremsen kann der Wagen nach vorne auf die Roll
 
 **NB**
 
-1. Hold hver hvite bjelke utenfor roboten med foten nede og pekende fremover.
+1. Hold hver hvit bjelke utenfor roboten med foten nede og pekende fremover.
 2. Hull 3 ovenfra går på den blå akselpinnen.
 3. Pinnen i foten går gjennom det bakre hullet i den svarte bjelken og inn i motoren.
 
@@ -1101,8 +1101,8 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. To change batteries, work at the EV3 plugs only.
-2. Press the catches to unplug B first, then C.
-3. Lay each plug behind its motor, catch up.
+2. Press the latches to unplug B first, then C.
+3. Lay each plug behind its motor, latch up.
 
 **NB**
 
@@ -1177,25 +1177,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Hold the grey 7L beam against the EV3.
-2. Lift the EV3, rails and front rollers straight up together.
+2. Lift the EV3, 13L beams and front rollers straight up together.
 3. Keep both blue pins in the beam.
 
 **NB**
 
 1. Hold den grå 7L-bjelken mot EV3-klossen.
-2. Løft klossen, sidebjelkene og frontrullene rett opp som én del.
+2. Løft klossen, 13L-bjelkene og frontrullene rett opp som én del.
 3. La begge blå pinner sitte i bjelken.
 
 **RU**
 
 1. Прижмите серую балку 7L к блоку EV3.
-2. Поднимите блок прямо вверх вместе с боковыми балками и передними роликами.
+2. Поднимите блок прямо вверх вместе с балками 13L и передними роликами.
 3. Оставьте оба синих штифта в балке.
 
 **DE**
 
 1. Halte den grauen 7L-Balken am EV3 fest.
-2. Hebe den EV3 mit Seitenbalken und Frontrollen gerade nach oben ab.
+2. Hebe den EV3 mit den 13L-Balken und Frontrollen gerade nach oben ab.
 3. Lass beide blauen Stifte im Balken.
 
 ### 2.6
@@ -1267,20 +1267,20 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **NB**
 
 1. Monter i motsatt rekkefølge med skjermen opp og kablene til side.
-2. Senk begge blå pinnene ned i de bakerste hullene på de grå blokkene.
-3. Trykk 7L-bjelken ned på begge blokkene.
+2. Senk begge blå pinnene ned i de bakerste hullene på de grå koblingene.
+3. Trykk 7L-bjelken ned på begge koblingene.
 
 **RU**
 
 1. Соберите в обратном порядке, экраном вверх и с кабелями в стороне.
-2. Опустите синие штифты в задние отверстия серых блоков.
-3. Прижмите балку 7L к обоим блокам.
+2. Опустите синие штифты в задние отверстия серых соединителей.
+3. Прижмите балку 7L к обоим соединителям.
 
 **DE**
 
 1. Baue alles in umgekehrter Reihenfolge an, Display oben, Kabel zur Seite.
-2. Senke die blauen Stifte in die hinteren Löcher der grauen Blöcke.
-3. Drücke den 7L-Balken auf beide Blöcke.
+2. Senke die blauen Stifte in die hinteren Löcher der grauen Verbinder.
+3. Drücke den 7L-Balken auf beide Verbinder.
 
 ### 2.9
 
@@ -1288,25 +1288,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Align the upper pins with rail holes 3 and 4 from the front.
+1. Align the upper pins with holes 3 and 4 of the grey 13L beam, counted from the front.
 2. Aim the lower pin at the top hole of the grey angle.
 3. Press each T-beam into place.
 
 **NB**
 
-1. Rett de øvre pinnene mot hull 3 og 4 forfra på sidebjelken.
+1. Rett de øvre pinnene mot hull 3 og 4 på den grå 13L-bjelken, telt forfra.
 2. Rett den nedre pinnen mot det øverste hullet på den grå vinkelen.
 3. Trykk hver T-bjelke på plass.
 
 **RU**
 
-1. Совместите верхние штифты с отверстиями 3 и 4 боковой балки, считая спереди.
+1. Совместите верхние штифты с отверстиями 3 и 4 серой балки 13L, считая спереди.
 2. Направьте нижний штифт в верхнее отверстие серого уголка.
 3. Прижмите каждую Т-образную балку.
 
 **DE**
 
-1. Richte die oberen Stifte auf Loch 3 und 4 des Seitenbalkens von vorn aus.
+1. Richte die oberen Stifte auf Loch 3 und 4 des grauen 13L-Balkens aus, von vorn gezählt.
 2. Richte den unteren Stift auf das oberste Loch im grauen Winkel.
 3. Drücke beide T-Balken fest.
 
@@ -1322,7 +1322,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **NB**
 
-1. Rett hull 3 ovenfra på hver hvite støtte mot den blå akselpinnen.
+1. Rett hull 3 ovenfra på hver hvit støtte mot den blå akselpinnen.
 2. Rett pinnen i foten mot motoren gjennom det bakre hullet i den svarte bjelken.
 3. Trykk hver støtte på plass.
 
