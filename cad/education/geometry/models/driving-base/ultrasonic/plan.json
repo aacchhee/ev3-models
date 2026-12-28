@@ -1,0 +1,248 @@
+{
+  "source": "model.ldr",
+  "reader": {
+    "title": ["Ultrasonic sensor", "Ultralydsensor", "Ультразвуковой датчик", "Ultraschallsensor"]
+  },
+  "cover": {
+    "refs": [501, 502, 503, 504, 505, 506, 507, 508, 509, 510],
+    "eye": [0.86, -0.53, 1]
+  },
+  "pdfSha256": "72c4463f77517095a352f002d1894e3a6be42ed7a4b547c078daf47fd3c4b214",
+  "sourcePages": {
+    "ultrasonic-blue": 2,
+    "ultrasonic-pins": 4,
+    "ultrasonic-under": 7,
+    "ultrasonic-wire": 8,
+    "ultrasonic-ready": 9,
+    "ultrasonic-01": 2,
+    "ultrasonic-02": 3,
+    "ultrasonic-03": 5,
+    "ultrasonic-04": 6
+  },
+  "routes": {
+    "ultrasonic-loose": {
+      "device": 510,
+      "port": "4",
+      "mm": 250,
+      "colour": 905,
+      "loose": "port",
+      "points": [
+        [1.8, -3.1, -4.3],
+        [14.9, 12.6, -68.8],
+        [44.9, 28.2, -157.5],
+        [75.0, 25.7, -241.3],
+        [97.1, 18.3, -311.7],
+        [119.8, -3.1, -411.1],
+        [130.0, -23.7, -473.6]
+      ]
+    },
+    "ultrasonic": {
+      "device": 510,
+      "port": "4",
+      "mm": 250,
+      "colour": 905,
+      "points": [
+        [1.9, -3.5, -2.0],
+        [16.8, 16.7, -67.5],
+        [48.4, 40.4, -147.3],
+        [83.6, 22.2, -233.1],
+        [87.1, -53.0, -264.5],
+        [72.1, -121.0, -268.2],
+        [60.9, -169.8, -259.3]
+      ]
+    }
+  },
+  "steps": [
+    {
+      "id": "ultrasonic-01",
+      "refs": [501, 502, 504],
+      "text": [
+        ["Start a separate bar.", "Put a black pin at each end."],
+        ["Start med en løs bjelke.", "Sett en svart pinne i hver ende."],
+        ["Возьмите отдельную балку.", "Вставьте по чёрному штифту в каждый конец."],
+        ["Nimm einen losen Balken.", "Stecke an jedes Ende einen schwarzen Stift."]
+      ],
+      "eye": [-0.8, -0.58, -1],
+      "optional": 5,
+      "only": [],
+      "pull": [
+        [
+          [501],
+          [0, 0, 0]
+        ],
+        [
+          [502, 504],
+          [0.0, 2.139377, -73.969068]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-blue",
+      "refs": [503, 505],
+      "text": [
+        ["Leave the centre open.", "Press the short blue ends in from the black pin side."],
+        ["La midten stå åpen.", "Trykk inn de korte blå endene fra siden med de svarte pinnene."],
+        ["Оставьте середину свободной.", "Вставьте короткие синие концы со стороны чёрных штифтов."],
+        ["Lass die Mitte frei.", "Drücke die kurzen blauen Enden von der Seite mit den schwarzen Stiften hinein."]
+      ],
+      "eye": [-0.54, -0.48, -1],
+      "optional": 5,
+      "only": [501, 502, 504],
+      "pull": [
+        [
+          [503, 505],
+          [0.0, 2.804318, -96.959454]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-02",
+      "refs": [506, 508],
+      "text": [
+        ["Press on both T pieces with their stems down."],
+        ["Sett på begge T-stykkene med stilkene ned."],
+        ["Наденьте обе Т-образные детали ножками вниз."],
+        ["Drücke beide T-Stücke mit den Schenkeln nach unten auf."]
+      ],
+      "eye": [-0.8, -0.58, -1],
+      "optional": 5,
+      "only": [501, 502, 503, 504, 505],
+      "pull": [
+        [
+          [506, 508],
+          [0.0, 3.180155, -109.95402]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-pins",
+      "refs": [507, 509],
+      "text": [
+        ["Point two black pins forwards from the bottom holes."],
+        ["Sett to svarte pinner fremover i de nederste hullene."],
+        ["Вставьте два чёрных штифта в нижние отверстия концами вперёд."],
+        ["Stecke zwei schwarze Stifte nach vorn in die unteren Löcher."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 5,
+      "only": [501, 502, 503, 504, 505, 506, 508],
+      "pull": [
+        [
+          [507, 509],
+          [0.0, -2.081556, 71.969904]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-03",
+      "refs": [510],
+      "text": [
+        ["Slide the sensor onto the two black pins, eyes forwards."],
+        ["Tre sensoren på de to svarte pinnene med øynene fremover."],
+        ["Наденьте датчик на оба чёрных штифта глазами вперёд."],
+        ["Schiebe den Sensor mit den Augen nach vorn auf beide schwarzen Stifte."]
+      ],
+      "eye": [-1, -0.6, -0.8],
+      "optional": 5,
+      "only": [501, 502, 503, 504, 505, 506, 507, 508, 509],
+      "pull": [
+        [
+          [510],
+          [0.0, -3.411439, 117.950676]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-04",
+      "refs": [],
+      "text": [
+        ["Push both blue pins into the bottom of the front frame.", "Leave the centre open."],
+        ["Trykk begge de blå pinnene inn nederst på frontrammen.", "La midten stå åpen."],
+        ["Вставьте синие штифты в нижний ряд передней рамы.", "Середину оставьте пустой."],
+        ["Stecke beide blauen Stifte unten in den vorderen Rahmen.", "Lass die Mitte frei."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 5,
+      "join": [501, 502, 503, 504, 505, 506, 507, 508, 509, 510],
+      "whole": true,
+      "pull": [
+        [
+          [501, 502, 503, 504, 505, 506, 507, 508, 509, 510],
+          [0.0, -5.20389, 179.92476]
+        ]
+      ],
+      "arrows": [
+        [
+          [-20, -46.05, 208.76],
+          [-20, -41.49, 50.82]
+        ],
+        [
+          [20, -46.05, 208.76],
+          [20, -41.49, 50.82]
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-under",
+      "refs": [],
+      "text": [
+        ["Turn the model over.", "Push the 25 cm cable into the ultrasonic sensor until it clicks.", "Run the loose end under the motors, clear of the ball."],
+        ["Snu modellen.", "Trykk kabelen på 25 cm inn i ultralydsensoren til den klikker.", "Før den løse enden under motorene, unna kulen."],
+        ["Переверните модель.", "Вставьте кабель длиной 25 см в ультразвуковой датчик до щелчка.", "Проведите свободный конец под моторами в обход шарика."],
+        ["Drehe das Modell um.", "Stecke das 25 cm lange Kabel in den Ultraschallsensor, bis es klickt.", "Führe das lose Ende unter den Motoren entlang, mit Abstand zur Kugel."]
+      ],
+      "eye": [0.64, 1, 0.75],
+      "optional": 5,
+      "routes": ["ultrasonic-loose"]
+    },
+    {
+      "id": "ultrasonic-wire",
+      "refs": [],
+      "text": [
+        ["Stand the model upright.", "Plug the other end into port 4.", "Keep the cable above the floor."],
+        ["Sett modellen på hjulene igjen.", "Sett den andre enden i port 4.", "Hold kabelen over gulvet."],
+        ["Поставьте модель прямо.", "Подключите другой конец к порту 4.", "Кабель не должен касаться пола."],
+        ["Stelle das Modell aufrecht.", "Stecke das andere Ende in Anschluss 4.", "Halte das Kabel über dem Boden."]
+      ],
+      "eye": [0.75, -0.49, -1],
+      "optional": 5,
+      "routes": ["ultrasonic"],
+      "tags": [
+        [
+          "4",
+          [57.0, -196.583746, -224.777289],
+          0,
+          -66,
+          905
+        ]
+      ]
+    },
+    {
+      "id": "ultrasonic-ready",
+      "refs": [],
+      "text": [
+        ["Keep both eyes clear.", "Roll by hand to check the cable clears the ball and floor.", "Remove this bracket before fitting the lift."],
+        ["Hold begge øynene fri.", "Trill for hånd og sjekk at kabelen går klar av kulen og gulvet.", "Ta av festet før du monterer løfteren."],
+        ["Оба «глаза» датчика должны оставаться открытыми.", "Прокатите модель рукой и проверьте, что кабель не задевает шарик и пол.", "Перед установкой подъёмника снимите это крепление."],
+        ["Halte beide Augen frei.", "Beim Schieben darf das Kabel weder Kugel noch Boden berühren.", "Entferne diese Halterung vor dem Einbau des Hebers."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 5,
+      "routes": ["ultrasonic"]
+    }
+  ],
+  "illustrations": {
+    "ultrasonic-under": {"plugs": ["device"], "plugEyes": {"device": [0.95, -0.28, 0.81]}},
+    "ultrasonic-wire": {"plugs": ["port"]},
+    "ultrasonic-04": {
+      "manual": true
+    },
+    "ultrasonic-03": {
+      "roll": 43,
+      "fullInset": true
+    }
+  },
+  "leadTrays": {
+    "ultrasonic-under": [25, 1]
+  }
+}

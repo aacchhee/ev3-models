@@ -2,6 +2,12 @@
 
 Illustrated
 
+[LDraw model](../../cad/classroom/geometry/models/wytch3/model.ldr)
+
+[Step plan](../../cad/classroom/geometry/models/wytch3/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+[Build notes](../../cad/classroom/geometry/models/wytch3/BUILD.md)
+
 Source · [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · [YouTube](https://www.youtube.com/watch?v=feP-9Xp7YA4)
 
 [Python profiles](profile.json) · `wytch3`

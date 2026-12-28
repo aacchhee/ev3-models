@@ -1,0 +1,1401 @@
+{
+  "kit": 31313,
+  "designer": "Sanjay Seshan & Arvind Seshan",
+  "cover": "droidbot-jr-cover",
+  "source": "https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credit": [
+    "Design by Sanjay Seshan & Arvind Seshan · Instructions by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Redrawn by Brick Studio with parts from LDraw.org · CC BY-NC-SA 4.0",
+    "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio med deler fra LDraw.org · CC BY-NC-SA 4.0",
+    "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Заново нарисовано Brick Studio с деталями LDraw.org · CC BY-NC-SA 4.0",
+    "Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio mit Teilen von LDraw.org · CC BY-NC-SA 4.0"
+  ],
+  "intro": [
+    "DroidBot Jr drives on two large motors. Its infrared sensor looks backwards, the colour sensor looks at the floor and the touch sensor points forwards. Build the lower half first, upside down. Then turn it over and add the EV3. Left and right are the robot's own, seen from behind.",
+    "DroidBot Jr kjører med to store motorer. Infrarødsensoren ser bakover, fargesensoren ser mot gulvet og trykksensoren peker forover. Bygg først den nederste halvdelen, opp ned. Snu den så og sett på EV3. Venstre og høyre er robotens egne, sett bakfra.",
+    "DroidBot Jr ездит на двух больших моторах. Инфракрасный датчик смотрит назад, датчик цвета — на пол, датчик касания — вперёд. Сначала соберите нижнюю половину вверх дном. Затем переверните её и установите EV3. Левая и правая стороны — с точки зрения робота, если смотреть сзади.",
+    "DroidBot Jr fährt mit zwei großen Motoren. Der Infrarotsensor schaut nach hinten, der Farbsensor auf den Boden und der Berührungssensor nach vorn. Baue zuerst die untere Hälfte, kopfüber. Drehe sie dann um und setze den EV3 auf. Links und rechts gelten für den Roboter selbst, von hinten gesehen."
+  ],
+  "needs": [
+    [
+      "Home Set 31313",
+      "Home-sett 31313",
+      "Домашний набор 31313",
+      "Home-Set 31313"
+    ],
+    [
+      "Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries",
+      "Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier",
+      "Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA",
+      "EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien"
+    ],
+    [
+      "6 small stickers for the cables",
+      "6 små klistrelapper til kablene",
+      "6 маленьких наклеек для кабелей",
+      "6 kleine Aufkleber für die Kabel"
+    ]
+  ],
+  "view": [
+    "Earlier parts are pale and new parts have their full colour. A green circle marks a round hole and a green cross a cross-shaped hole. A green frame shows the same step from another side. The cables of the set are black. Their colours in the drawings tell the routes apart.",
+    "Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.",
+    "Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.",
+    "Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel."
+  ],
+  "extra": [
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батареек",
+      "Batterien wechseln"
+    ]
+  ],
+  "steps": [
+    {
+      "text": [
+        "Build the lower half upside down for now.\nLower one short side of the grey frame from above into the slot of a large motor.",
+        "Bygg den nederste halvdelen opp ned foreløpig.\nSenk den ene kortsiden av den grå rammen ovenfra ned i sporet på en stor motor.",
+        "Пока собирайте нижнюю половину вверх дном.\nОпустите одну короткую сторону серой рамы сверху в паз большого мотора.",
+        "Baue die untere Hälfte vorerst kopfüber.\nSetze eine kurze Seite des grauen Rahmens von oben in den Schlitz eines großen Motors."
+      ],
+      "parts": {
+        "64179-71": 1,
+        "95658-15": 1
+      },
+      "id": "frame",
+      "page": 4,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-frame.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two long blue pins into the motor from outside, long end first.\nThey go through the first and third hole and into the frame.",
+        "Trykk to lange blå pinner inn i motoren utenfra, med den lange enden først.\nDe går gjennom første og tredje hull og inn i rammen.",
+        "Вставьте в мотор снаружи два длинных синих штифта длинным концом вперёд.\nОни проходят через первое и третье отверстия в раму.",
+        "Drücke zwei lange blaue Stifte von außen in den Motor, das lange Ende voran.\nSie gehen durch das erste und dritte Loch bis in den Rahmen."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "motor-pins-r",
+      "page": 5,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-motor-pins-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Now the other side: push the second large motor from below onto the other short side of the frame.",
+        "Så den andre siden: Skyv den andre store motoren nedenfra inn på den andre kortsiden av rammen.",
+        "Теперь другая сторона: наденьте второй большой мотор снизу на другую короткую сторону рамы.",
+        "Nun die andere Seite: Schiebe den zweiten großen Motor von unten auf die andere kurze Seite des Rahmens."
+      ],
+      "parts": {
+        "95658-15": 1
+      },
+      "id": "motor-l",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-motor-l.png"
+      ]
+    },
+    {
+      "text": [
+        "Lock the second motor with two long blue pins in the same way, long end first.",
+        "Lås den andre motoren på samme måte med to lange blå pinner, med den lange enden først.",
+        "Закрепите второй мотор так же: двумя длинными синими штифтами, длинным концом вперёд.",
+        "Sichere den zweiten Motor genauso mit zwei langen blauen Stiften, das lange Ende voran."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "motor-pins-l",
+      "page": 7,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-motor-pins-l.png"
+      ]
+    },
+    {
+      "text": [
+        "On each side, press a 13L beam onto the two blue pins: fourth and sixth hole, counted from the drive hubs.",
+        "Trykk en 13L-bjelke på de to blå pinnene på hver side: fjerde og sjette hull, regnet fra drivnavene.",
+        "С каждой стороны наденьте балку 13L на два синих штифта: четвёртым и шестым отверстиями, считая от ступиц моторов.",
+        "Drücke auf jeder Seite einen 13L-Balken auf die zwei blauen Stifte: viertes und sechstes Loch, von den Antriebsnaben gezählt."
+      ],
+      "parts": {
+        "41239-0": 2
+      },
+      "id": "rails-in",
+      "page": 8,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rails-in.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two long blue pins into the beam from outside, short end first: first and fifth hole, counted from the drive hubs.\nThe long ends stick out.",
+        "Trykk to lange blå pinner inn i bjelken utenfra, med den korte enden først: første og femte hull, regnet fra drivnavene.\nDe lange endene stikker ut.",
+        "Вставьте в балку снаружи два длинных синих штифта коротким концом вперёд: в первое и пятое отверстия, считая от ступиц моторов.\nДлинные концы остаются снаружи.",
+        "Drücke von außen zwei lange blaue Stifte in den Balken, das kurze Ende voran: erstes und fünftes Loch, von den Antriebsnaben gezählt.\nDie langen Enden schauen heraus."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "rail-pins-r",
+      "page": 9,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rail-pins-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Do the same on the other side: two long blue pins, short end first, in the first and fifth hole.\nThe long ends stick out.",
+        "Gjør det samme på den andre siden: to lange blå pinner, med den korte enden først, i første og femte hull.\nDe lange endene stikker ut.",
+        "Повторите с другой стороны: два длинных синих штифта коротким концом вперёд в первое и пятое отверстия.\nДлинные концы остаются снаружи.",
+        "Mache es auf der anderen Seite genauso: zwei lange blaue Stifte, das kurze Ende voran, in das erste und fünfte Loch.\nDie langen Enden schauen heraus."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "rail-pins-l",
+      "page": 9,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rail-pins-l.png"
+      ]
+    },
+    {
+      "text": [
+        "On each side, press a 5L beam onto the two pins.",
+        "Trykk en 5L-bjelke på de to pinnene på hver side.",
+        "С каждой стороны наденьте на два штифта балку 5L.",
+        "Drücke auf jeder Seite einen 5L-Balken auf die zwei Stifte."
+      ],
+      "parts": {
+        "32316-0": 2
+      },
+      "id": "rail-5",
+      "page": 10,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rail-5.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two long blue pins into the rear of each beam, short end first: second and fourth hole from the end.",
+        "Trykk to lange blå pinner inn bak i hver bjelke, med den korte enden først: andre og fjerde hull fra enden.",
+        "Сзади вставьте в каждую балку два длинных синих штифта коротким концом вперёд: во второе и четвёртое отверстия от конца.",
+        "Drücke hinten zwei lange blaue Stifte in jeden Balken, das kurze Ende voran: zweites und viertes Loch vom Ende."
+      ],
+      "parts": {
+        "6558-1": 4
+      },
+      "id": "rail-pins-rear",
+      "page": 11,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rail-pins-rear.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a black L-beam onto the two rear pins on each side.\nThe short arm points up for now.",
+        "Trykk en svart L-bjelke på de to bakre pinnene på hver side.\nDen korte armen peker opp foreløpig.",
+        "С каждой стороны наденьте на два задних штифта чёрную Г-образную балку.\nКороткое плечо пока смотрит вверх.",
+        "Drücke auf jeder Seite einen schwarzen L-Balken auf die zwei hinteren Stifte.\nDer kurze Arm zeigt vorerst nach oben."
+      ],
+      "parts": {
+        "32140-0": 2
+      },
+      "id": "red-arms",
+      "page": 12,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-red-arms.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a second 13L beam onto the four pins on each side.",
+        "Trykk en ny 13L-bjelke på de fire pinnene på hver side.",
+        "С каждой стороны наденьте на четыре штифта ещё одну балку 13L.",
+        "Drücke auf jeder Seite einen zweiten 13L-Balken auf die vier Stifte."
+      ],
+      "parts": {
+        "41239-0": 2
+      },
+      "id": "rails-out",
+      "page": 13,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rails-out.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two blue axle pins into a red connector, cross ends first.\nMake four of these.",
+        "Skyv to blå akselpinner inn i en rød kobling, med kryssendene først.\nLag fire slike.",
+        "В красный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.\nСоберите четыре такие детали.",
+        "Stecke zwei blaue Achsstifte in einen roten Verbinder, mit den Kreuzenden voran.\nBaue das viermal."
+      ],
+      "parts": {
+        "43093-1": 8,
+        "32184-4": 4
+      },
+      "id": "blocks",
+      "page": 14,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-blocks.png"
+      ]
+    },
+    {
+      "text": [
+        "Press two red connectors onto the outer beam.\nUse the second and fourth hole from the drive hubs, and the third and fifth hole from the rear.",
+        "Trykk to røde koblinger på den ytre bjelken.\nBruk andre og fjerde hull fra drivnavene, og tredje og femte hull bakfra.",
+        "Вставьте два красных соединителя во внешнюю балку.\nВозьмите второе и четвёртое отверстия от ступиц моторов, а также третье и пятое сзади.",
+        "Drücke zwei rote Verbinder an den äußeren Balken.\nNimm das zweite und vierte Loch von den Antriebsnaben sowie das dritte und fünfte Loch von hinten."
+      ],
+      "parts": {},
+      "id": "blocks-join-r",
+      "page": 14,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-blocks-join-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the other two red connectors onto the outer beam on the other side, in the same holes.",
+        "Trykk de to andre røde koblingene på den ytre bjelken på den andre siden, i de samme hullene.",
+        "Два других красных соединителя вставьте во внешнюю балку с другой стороны, в такие же отверстия.",
+        "Drücke die anderen zwei roten Verbinder an den äußeren Balken auf der anderen Seite, in die gleichen Löcher."
+      ],
+      "parts": {},
+      "id": "blocks-join-l",
+      "page": 14,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-blocks-join-l.png"
+      ]
+    },
+    {
+      "text": [
+        "Put the model aside for now.\nPush two long blue pins through the holder of the colour sensor, long end first.\nBoth ends stick out.",
+        "Legg modellen til side foreløpig.\nSkyv to lange blå pinner gjennom festet på fargesensoren, med den lange enden først.\nBegge endene stikker ut.",
+        "Пока отложите модель.\nПроденьте два длинных синих штифта через крепление датчика цвета длинным концом вперёд.\nОба конца выступают.",
+        "Lege das Modell erst einmal beiseite.\nSchiebe zwei lange blaue Stifte durch die Halterung des Farbsensors, das lange Ende voran.\nBeide Enden schauen heraus."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "95650-15": 1
+      },
+      "id": "colour-pins",
+      "page": 30,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 5L beam onto each side: first and third hole, counted from the cable socket.",
+        "Trykk en 5L-bjelke på hver side: første og tredje hull, regnet fra kabelkontakten.",
+        "С каждой стороны наденьте балку 5L: первым и третьим отверстиями, считая от разъёма для кабеля.",
+        "Drücke auf jede Seite einen 5L-Balken: erstes und drittes Loch, von der Kabelbuchse gezählt."
+      ],
+      "parts": {
+        "32316-0": 2
+      },
+      "id": "colour-beams",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-beams.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two black pins into each beam from outside, in the two holes nearest the lens.",
+        "Trykk to svarte pinner inn i hver bjelke utenfra, i de to hullene nærmest linsen.",
+        "Вставьте в каждую балку снаружи два чёрных штифта: в два отверстия у линзы.",
+        "Drücke von außen zwei schwarze Stifte in jeden Balken, in die zwei Löcher bei der Linse."
+      ],
+      "parts": {
+        "2780-0": 4
+      },
+      "id": "colour-black-pins",
+      "page": 32,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-black-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a red cross block onto the two black pins on each side.\nThe cross hole is farthest from the lens.",
+        "Trykk en rød kryssblokk på de to svarte pinnene på hver side.\nKrysshullet er lengst unna linsen.",
+        "С каждой стороны наденьте на два чёрных штифта красный крестовый блок.\nКрестовое отверстие дальше всего от линзы.",
+        "Drücke auf jeder Seite einen roten Kreuzblock auf die zwei schwarzen Stifte.\nDas Kreuzloch ist am weitesten von der Linse entfernt."
+      ],
+      "parts": {
+        "42003-4": 2
+      },
+      "id": "colour-blocks",
+      "page": 33,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-blocks.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a blue axle pin into each cross block, cross end first.",
+        "Skyv en blå akselpinne inn i hver kryssblokk, med kryssenden først.",
+        "В каждый крестовый блок вставьте синий штифт с осью, крестовым концом внутрь.",
+        "Stecke in jeden Kreuzblock einen blauen Achsstift, mit dem Kreuzende voran."
+      ],
+      "parts": {
+        "43093-1": 2
+      },
+      "id": "colour-blue-pins",
+      "page": 34,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-blue-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the two round pin ends of the colour sensor into the frame from behind.\nThe lens points up for now.",
+        "Trykk de to runde pinneendene på fargesensoren inn i rammen bakfra.\nLinsen peker opp foreløpig.",
+        "Вставьте два круглых конца штифтов датчика цвета в раму сзади.\nЛинза пока смотрит вверх.",
+        "Drücke die zwei runden Stiftenden am Farbsensor von hinten in den Rahmen.\nDie Linse zeigt vorerst nach oben."
+      ],
+      "parts": {},
+      "id": "colour-join",
+      "page": 35,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Join three red axle joiners with two red 2L axles.\nThis is the red tube.",
+        "Sett sammen tre røde mellomstykker med to røde 2L-akslinger.\nDette er det røde røret.",
+        "Соедините три красные осевые муфты двумя красными осями 2L.\nЭто красная трубка.",
+        "Verbinde drei rote Achsverbinder mit zwei roten 2L-Achsen.\nDas ist das rote Rohr."
+      ],
+      "parts": {
+        "32062-4": 2,
+        "59443-4": 3
+      },
+      "id": "tube",
+      "page": 40,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-tube.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a black rim on each end of the red tube.\nThe open sides point inwards.",
+        "Sett en svart felg på hver ende av det røde røret.\nDe åpne sidene vender innover.",
+        "К каждому концу красной трубки приставьте чёрный обод.\nОткрытые стороны смотрят внутрь.",
+        "Setze an jedes Ende des roten Rohrs eine schwarze Felge.\nDie offenen Seiten zeigen nach innen."
+      ],
+      "parts": {
+        "56145-0": 2
+      },
+      "id": "rims",
+      "page": 39,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rims.png"
+      ]
+    },
+    {
+      "text": [
+        "Lower the tube with both rims between the black beams, behind the colour sensor.\nHold it there until both axles are in.",
+        "Senk røret med begge felgene ned mellom de svarte bjelkene, bak fargesensoren.\nHold det der til begge akslingene er på plass.",
+        "Опустите трубку с ободами между чёрными балками, за датчик цвета.\nДержите её там, пока не вставите обе оси.",
+        "Senke das Rohr mit beiden Felgen zwischen die schwarzen Balken, hinter den Farbsensor.\nHalte es dort, bis beide Achsen sitzen."
+      ],
+      "parts": {},
+      "id": "rims-join",
+      "page": 41,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rims-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold a red bush against the middle of the rim, and a yellow half bush between it and the black beam.\nFrom outside, push a dark grey 5.5L axle through all of them until its stop touches the beam.",
+        "Hold en rød bøssing mot midten av felgen, og en gul halvbøssing mellom den og den svarte bjelken.\nSkyv en mørkegrå 5,5L-aksling utenfra gjennom alt til stopperen treffer bjelken.",
+        "Приложите красную втулку к середине обода, а жёлтую полувтулку — между ней и чёрной балкой.\nСнаружи проденьте через них тёмно-серую ось 5,5L, пока упор не коснётся балки.",
+        "Halte eine rote Buchse an die Mitte der Felge und eine gelbe Halbbuchse zwischen sie und den schwarzen Balken.\nSchiebe von außen eine dunkelgraue 5,5L-Achse durch alles, bis der Anschlag den Balken berührt."
+      ],
+      "parts": {
+        "59426-72": 1,
+        "6590-4": 1,
+        "32123a-14": 1
+      },
+      "id": "axle-r",
+      "page": 38,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-axle-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Do the same on the other side with a bush, a half bush and an axle.\nCheck that the rims turn easily.",
+        "Gjør det samme på den andre siden med en bøssing, en halvbøssing og en aksling.\nSjekk at felgene går lett rundt.",
+        "Повторите с другой стороны: втулка, полувтулка и ось.\nПроверьте, что ободья легко вращаются.",
+        "Mache es auf der anderen Seite genauso, mit Buchse, Halbbuchse und Achse.\nPrüfe, ob sich die Felgen leicht drehen."
+      ],
+      "parts": {
+        "59426-72": 1,
+        "6590-4": 1,
+        "32123a-14": 1
+      },
+      "id": "axle-l",
+      "page": 42,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-axle-l.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn the robot the right way up.\nPut a smooth grey pin into each red connector from above.",
+        "Snu roboten riktig vei.\nSett en glatt grå pinne i hver rød kobling ovenfra.",
+        "Переверните робота в нормальное положение.\nВ каждый красный соединитель вставьте сверху гладкий серый штифт.",
+        "Drehe den Roboter richtig herum.\nStecke von oben einen glatten grauen Stift in jeden roten Verbinder."
+      ],
+      "parts": {
+        "3673-71": 4
+      },
+      "id": "caster-pins",
+      "page": 15,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-caster-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a small grey wheel on each grey pin.\nCheck that the four small wheels turn freely.",
+        "Sett et lite grått hjul på hver grå pinne.\nSjekk at de fire små hjulene går lett rundt.",
+        "На каждый серый штифт наденьте маленькое серое колесо.\nПроверьте, что четыре маленьких колеса легко вращаются.",
+        "Setze auf jeden grauen Stift ein kleines graues Rad.\nPrüfe, ob sich die vier kleinen Räder leicht drehen."
+      ],
+      "parts": {
+        "42610-71": 4
+      },
+      "id": "casters",
+      "page": 16,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-casters.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay the second grey frame flat between the two motors, above the drive hubs.\nHold it there.",
+        "Legg den andre grå rammen flatt mellom de to motorene, over drivnavene.\nHold den der.",
+        "Положите вторую серую раму плашмя между двумя моторами, над ступицами.\nПридержите её.",
+        "Lege den zweiten grauen Rahmen flach zwischen die beiden Motoren, über die Antriebsnaben.\nHalte ihn dort fest."
+      ],
+      "parts": {
+        "64179-71": 1
+      },
+      "id": "top-frame",
+      "page": 17,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-top-frame.png"
+      ]
+    },
+    {
+      "text": [
+        "This is the left side. Push a long blue pin in from outside, long end first.\nIt goes through the front hole of the motor mount and into the frame.",
+        "Dette er venstre side. Skyv en lang blå pinne inn utenfra, med den lange enden først.\nDen går gjennom det fremste hullet i motorfestet og inn i rammen.",
+        "Это левая сторона. Вставьте снаружи длинный синий штифт длинным концом вперёд.\nОн проходит через переднее отверстие крепления мотора в раму.",
+        "Das ist die linke Seite. Schiebe von außen einen langen blauen Stift hinein, das lange Ende voran.\nEr geht durch das vordere Loch der Motorhalterung in den Rahmen."
+      ],
+      "parts": {
+        "6558-1": 1
+      },
+      "id": "top-pin-l",
+      "page": 18,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-top-pin-l.png"
+      ]
+    },
+    {
+      "text": [
+        "Do the same on the right side: one long blue pin, long end first, through the front hole.",
+        "Gjør det samme på høyre side: en lang blå pinne, med den lange enden først, gjennom det fremste hullet.",
+        "Повторите с правой стороны: длинный синий штифт длинным концом вперёд через переднее отверстие.",
+        "Mache es auf der rechten Seite genauso: ein langer blauer Stift, das lange Ende voran, durch das vordere Loch."
+      ],
+      "parts": {
+        "6558-1": 1
+      },
+      "id": "top-pin-r",
+      "page": 18,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-top-pin-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Push one more long blue pin into the rear hole of each motor mount, short end first.\nThe long end sticks out.",
+        "Trykk en lang blå pinne til inn i det bakerste hullet i hvert motorfeste, med den korte enden først.\nDen lange enden stikker ut.",
+        "В заднее отверстие крепления каждого мотора вставьте ещё один длинный синий штифт коротким концом вперёд.\nДлинный конец остаётся снаружи.",
+        "Drücke in das hintere Loch jeder Motorhalterung einen weiteren langen blauen Stift, das kurze Ende voran.\nDas lange Ende schaut heraus."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "side-pins",
+      "page": 20,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-side-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Stand the medium motor on the frame, with its red shaft facing forwards.\nHold it, it is still loose.",
+        "Sett den mellomstore motoren på rammen, med den røde akslingen forover.\nHold den, den er fortsatt løs.",
+        "Поставьте средний мотор на раму красной осью вперёд.\nПридержите его, он пока не закреплён.",
+        "Stelle den mittleren Motor mit der roten Achse nach vorn auf den Rahmen.\nHalte ihn fest, er ist noch lose."
+      ],
+      "parts": {
+        "99455-15": 1
+      },
+      "id": "medium-motor",
+      "page": 21,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-medium-motor.png"
+      ]
+    },
+    {
+      "text": [
+        "From the right, push two long blue pins through the frame and into the medium motor, long end first.\nThe short ends stick out.",
+        "Skyv to lange blå pinner fra høyre gjennom rammen og inn i den mellomstore motoren, med den lange enden først.\nDe korte endene stikker ut.",
+        "Справа вставьте два длинных синих штифта через раму в средний мотор длинным концом вперёд.\nКороткие концы остаются снаружи.",
+        "Schiebe von rechts zwei lange blaue Stifte durch den Rahmen in den mittleren Motor, das lange Ende voran.\nDie kurzen Enden schauen heraus."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "medium-pins",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-medium-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "From the left, push two red pins with a stop through the frame and into the medium motor.",
+        "Skyv to røde pinner med stopper fra venstre gjennom rammen og inn i den mellomstore motoren.",
+        "Слева вставьте два красных штифта с упором через раму в средний мотор.",
+        "Schiebe von links zwei rote Stifte mit Anschlag durch den Rahmen in den mittleren Motor."
+      ],
+      "parts": {
+        "32054-4": 2
+      },
+      "id": "medium-stops",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-medium-stops.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a blue axle pin into the hollow end of each red pin, cross end first.",
+        "Skyv en blå akselpinne inn i den hule enden av hver røde pinne, med kryssenden først.",
+        "В полый конец каждого красного штифта вставьте синий штифт с осью, крестовым концом вперёд.",
+        "Stecke in das hohle Ende jedes roten Stifts einen blauen Achsstift, das Kreuzende voran."
+      ],
+      "parts": {
+        "43093-1": 2
+      },
+      "id": "stop-pins",
+      "page": 24,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-stop-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 9L beam onto the four blue pin ends: holes 1, 3, 5 and 7 from the rear.\nPush a black pin into hole 2.",
+        "Trykk en 9L-bjelke på de fire blå pinneendene: hull 1, 3, 5 og 7 bakfra.\nSkyv en svart pinne inn i hull 2.",
+        "Наденьте балку 9L на четыре синих конца штифтов: отверстиями 1, 3, 5 и 7, считая сзади.\nВ отверстие 2 вставьте чёрный штифт.",
+        "Drücke einen 9L-Balken auf die vier blauen Stiftenden: Löcher 1, 3, 5 und 7 von hinten.\nStecke einen schwarzen Stift in Loch 2."
+      ],
+      "parts": {
+        "40490-0": 1,
+        "2780-0": 1
+      },
+      "id": "side-beam-l",
+      "page": 25,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-side-beam-l.png"
+      ]
+    },
+    {
+      "text": [
+        "Now the right side. Press the touch sensor onto the two front blue pins.\nThe red button faces forwards.",
+        "Så høyre side. Trykk trykksensoren på de to fremste blå pinnene.\nDen røde knappen vender forover.",
+        "Теперь правая сторона. Наденьте датчик касания на два передних синих штифта.\nКрасная кнопка смотрит вперёд.",
+        "Nun die rechte Seite. Drücke den Berührungssensor auf die zwei vorderen blauen Stifte.\nDer rote Taster zeigt nach vorn."
+      ],
+      "parts": {
+        "95648-15": 1
+      },
+      "id": "touch",
+      "page": 26,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-touch.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a blue axle pin into the cross hole of the touch sensor, cross end first.",
+        "Skyv en blå akselpinne inn i krysshullet på trykksensoren, med kryssenden først.",
+        "Вставьте синий штифт с осью в крестовое отверстие датчика касания крестовым концом вперёд.",
+        "Stecke einen blauen Achsstift in das Kreuzloch des Berührungssensors, das Kreuzende voran."
+      ],
+      "parts": {
+        "43093-1": 1
+      },
+      "id": "touch-pin",
+      "page": 27,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-touch-pin.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a 9L beam onto the three blue pin ends: holes 1, 3 and 6 from the rear.\nPush a black pin into hole 2.",
+        "Trykk en 9L-bjelke på de tre blå pinneendene: hull 1, 3 og 6 bakfra.\nSkyv en svart pinne inn i hull 2.",
+        "Наденьте балку 9L на три синих конца штифтов: отверстиями 1, 3 и 6, считая сзади.\nВ отверстие 2 вставьте чёрный штифт.",
+        "Drücke einen 9L-Balken auf die drei blauen Stiftenden: Löcher 1, 3 und 6 von hinten.\nStecke einen schwarzen Stift in Loch 2."
+      ],
+      "parts": {
+        "40490-0": 1,
+        "2780-0": 1
+      },
+      "id": "side-beam-r",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-side-beam-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Plug a 25 cm cable into the back of the medium motor.\nLay it out to the right and mark its free end with a sticker: A.\nAll cables in the set are black. The colours only show the routes.",
+        "Sett en kabel på 25 cm bak i den mellomstore motoren.\nLegg den ut til høyre, og merk den løse enden med en klistrelapp: A.\nAlle kablene i settet er svarte. Fargene viser bare veien.",
+        "Подключите кабель 25 см сзади к среднему мотору.\nВыведите его вправо и пометьте свободный конец наклейкой: A.\nВсе кабели в наборе чёрные. Цвета только показывают их путь.",
+        "Stecke ein 25-cm-Kabel hinten in den mittleren Motor.\nLege es nach rechts heraus und markiere das freie Ende mit einem Aufkleber: A.\nAlle Kabel im Set sind schwarz. Die Farben zeigen nur den Verlauf."
+      ],
+      "parts": {},
+      "id": "lead-a",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-lead-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Plug a 25 cm cable into the back of the touch sensor.\nLay it out to the right, in front of cable A.\nMark its free end: 1.",
+        "Sett en kabel på 25 cm bak i trykksensoren.\nLegg den ut til høyre, foran kabel A.\nMerk den løse enden: 1.",
+        "Подключите кабель 25 см сзади к датчику касания.\nВыведите его вправо, перед кабелем A.\nПометьте свободный конец: 1.",
+        "Stecke ein 25-cm-Kabel hinten in den Berührungssensor.\nLege es nach rechts heraus, vor Kabel A.\nMarkiere das freie Ende: 1."
+      ],
+      "parts": {},
+      "id": "lead-1",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-lead-1.png"
+      ]
+    },
+    {
+      "text": [
+        "Plug a 35 cm cable into the colour sensor from above.\nLead it forwards between the large motors, then out to the left.\nMark its free end: 3.",
+        "Sett en kabel på 35 cm i fargesensoren ovenfra.\nFør den forover mellom de store motorene, og så ut til venstre.\nMerk den løse enden: 3.",
+        "Подключите кабель 35 см сверху к датчику цвета.\nПроведите его вперёд между большими моторами, затем влево наружу.\nПометьте свободный конец: 3.",
+        "Stecke ein 35-cm-Kabel von oben in den Farbsensor.\nFühre es nach vorn zwischen die großen Motoren und dann links heraus.\nMarkiere das freie Ende: 3."
+      ],
+      "parts": {},
+      "id": "lead-3",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-lead-3.png"
+      ]
+    },
+    {
+      "text": [
+        "Plug a 25 cm cable into the left large motor.\nLet it hang out behind.\nMark its free end: B.",
+        "Sett en kabel på 25 cm i den venstre store motoren.\nLa den henge ut bak.\nMerk den løse enden: B.",
+        "Подключите кабель 25 см к левому большому мотору.\nПусть он пока свисает сзади.\nПометьте свободный конец: B.",
+        "Stecke ein 25-cm-Kabel in den linken großen Motor.\nLass es hinten heraushängen.\nMarkiere das freie Ende: B."
+      ],
+      "parts": {},
+      "id": "lead-b",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-lead-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Plug a 25 cm cable into the right large motor.\nLet it hang out behind.\nMark its free end: C.",
+        "Sett en kabel på 25 cm i den høyre store motoren.\nLa den henge ut bak.\nMerk den løse enden: C.",
+        "Подключите кабель 25 см к правому большому мотору.\nПусть он пока свисает сзади.\nПометьте свободный конец: C.",
+        "Stecke ein 25-cm-Kabel in den rechten großen Motor.\nLass es hinten heraushängen.\nMarkiere das freie Ende: C."
+      ],
+      "parts": {},
+      "id": "lead-c",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-lead-c.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a black pin into the back of each large motor, in the middle hole of the top row.",
+        "Sett en svart pinne bak i hver stor motor, i det midterste hullet i den øverste raden.",
+        "Сзади в каждый большой мотор вставьте чёрный штифт: в среднее отверстие верхнего ряда.",
+        "Stecke hinten in jeden großen Motor einen schwarzen Stift, in das mittlere Loch der oberen Reihe."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "id": "motor-back-pins",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-motor-back-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Put the model aside for now.\nPush a grey 5L axle through the cross hole of the infrared sensor.\nBoth ends stick out equally far.",
+        "Legg modellen til side foreløpig.\nSkyv en grå 5L-aksling gjennom krysshullet i infrarødsensoren.\nBegge endene stikker like langt ut.",
+        "Пока отложите модель.\nПроденьте серую ось 5L через крестовое отверстие инфракрасного датчика.\nОба конца выступают одинаково.",
+        "Lege das Modell erst einmal beiseite.\nSchiebe eine graue 5L-Achse durch das Kreuzloch des Infrarotsensors.\nBeide Enden schauen gleich weit heraus."
+      ],
+      "parts": {
+        "32073-71": 1,
+        "95654-15": 1
+      },
+      "id": "ir-axle",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-ir-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a red bush onto each end of the axle.",
+        "Skyv en rød bøssing på hver ende av akslingen.",
+        "На каждый конец оси наденьте красную втулку.",
+        "Stecke auf jedes Ende der Achse eine rote Buchse."
+      ],
+      "parts": {
+        "6590-4": 2
+      },
+      "id": "ir-bushes",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-ir-bushes.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a grey cross block onto each end of the axle.\nThe three round holes are on the side of the cable socket.",
+        "Skyv en grå kryssblokk på hver ende av akslingen.\nDe tre runde hullene er på samme side som kabelkontakten.",
+        "На каждый конец оси наденьте серый крестовый блок.\nТри круглых отверстия находятся со стороны разъёма для кабеля.",
+        "Stecke auf jedes Ende der Achse einen grauen Kreuzblock.\nDie drei runden Löcher sind auf der Seite der Kabelbuchse."
+      ],
+      "parts": {
+        "63869-71": 2
+      },
+      "id": "ir-blocks",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-ir-blocks.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a black pin halfway into the inner hole of each cross block from above.",
+        "Trykk en svart pinne halvveis inn i det innerste hullet i hver kryssblokk ovenfra.",
+        "В ближнее к датчику отверстие каждого крестового блока вставьте сверху до половины чёрный штифт.",
+        "Drücke von oben einen schwarzen Stift halb in das innere Loch jedes Kreuzblocks."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "id": "ir-pins",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-ir-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two blue axle pins into a red connector, cross ends down.\nPress a black 3L beam onto the round ends.\nMake two of these supports.",
+        "Skyv to blå akselpinner inn i en rød kobling, med kryssendene ned.\nTrykk en svart 3L-bjelke på de runde endene.\nLag to slike støtter.",
+        "В красный соединитель вставьте два синих штифта с осью, крестовыми концами вниз.\nНа круглые концы наденьте чёрную балку 3L.\nСоберите две такие опоры.",
+        "Stecke zwei blaue Achsstifte in einen roten Verbinder, die Kreuzenden nach unten.\nDrücke auf die runden Enden einen schwarzen 3L-Balken.\nBaue zwei solche Stützen."
+      ],
+      "parts": {
+        "43093-1": 4,
+        "32523-0": 2,
+        "32184-4": 2
+      },
+      "id": "support",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-support.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold a support under the outer hole of each cross block.\nFrom above, push a long blue pin through this hole and into the support, long end first.",
+        "Hold en støtte under det ytterste hullet i hver kryssblokk.\nSkyv en lang blå pinne ovenfra gjennom dette hullet og inn i støtten, med den lange enden først.",
+        "Подставьте по опоре под наружное отверстие каждого крестового блока.\nСверху вставьте через это отверстие в опору длинный синий штифт длинным концом вперёд.",
+        "Halte unter das äußere Loch jedes Kreuzblocks eine Stütze.\nSchiebe von oben einen langen blauen Stift durch dieses Loch in die Stütze, das lange Ende voran."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "support-join",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-support-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Plug a 35 cm cable into the infrared sensor.\nMark its free end: 4.",
+        "Sett en kabel på 35 cm i infrarødsensoren.\nMerk den løse enden: 4.",
+        "Подключите кабель 35 см к инфракрасному датчику.\nПометьте свободный конец: 4.",
+        "Stecke ein 35-cm-Kabel in den Infrarotsensor.\nMarkiere das freie Ende: 4."
+      ],
+      "parts": {},
+      "id": "lead-4",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-lead-4.png"
+      ]
+    },
+    {
+      "text": [
+        "Lead cable 4 forwards between the motors and out to the left, on top of cable 3.\nPush the red connectors onto the two black pins from behind.",
+        "Før kabel 4 forover mellom motorene og ut til venstre, oppå kabel 3.\nSkyv de røde koblingene inn på de to svarte pinnene bakfra.",
+        "Проведите кабель 4 вперёд между моторами и влево наружу, поверх кабеля 3.\nНаденьте красные соединители сзади на два чёрных штифта.",
+        "Führe Kabel 4 nach vorn zwischen die Motoren und links heraus, über Kabel 3.\nSchiebe die roten Verbinder von hinten auf die zwei schwarzen Stifte."
+      ],
+      "parts": {},
+      "id": "ir-join",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-ir-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Put the rechargeable battery or six AA batteries into the EV3 now.\nTurn the EV3 over on the table and find the row of six holes under ports 1 to 4.\nPush in four black pins. The outer two holes stay free.",
+        "Sett det oppladbare batteriet eller seks AA-batterier i EV3 nå.\nSnu EV3 opp ned på bordet og finn raden med seks hull under port 1 til 4.\nSkyv inn fire svarte pinner. De to ytterste hullene er fortsatt ledige.",
+        "Вставьте в EV3 аккумулятор или шесть батареек AA.\nПереверните EV3 на столе и найдите ряд из шести отверстий под портами 1–4.\nВставьте четыре чёрных штифта. Два крайних отверстия остаются свободными.",
+        "Setze jetzt den Akku oder sechs AA-Batterien in den EV3 ein.\nDrehe den EV3 auf dem Tisch um und suche die Reihe aus sechs Löchern unter den Anschlüssen 1 bis 4.\nStecke vier schwarze Stifte hinein. Die zwei äußeren Löcher bleiben frei."
+      ],
+      "parts": {
+        "2780-0": 4,
+        "95646-15": 1
+      },
+      "id": "brick-pins",
+      "page": 46,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-brick-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a black L-beam onto each pair of pins, with its short arm.\nThe long arms stick out in front of ports 1 to 4.",
+        "Trykk en svart L-bjelke på hvert par pinner, med den korte armen.\nDe lange armene stikker ut foran port 1 til 4.",
+        "На каждую пару штифтов наденьте чёрную Г-образную балку коротким плечом.\nДлинные плечи выступают перед портами 1–4.",
+        "Drücke auf jedes Stiftpaar einen schwarzen L-Balken, mit dem kurzen Arm.\nDie langen Arme ragen vor den Anschlüssen 1 bis 4 heraus."
+      ],
+      "parts": {
+        "32140-0": 2
+      },
+      "id": "brick-arms",
+      "page": 46,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-brick-arms.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn the EV3 the right way up.\nFrom above, push a grey 3L axle into the end hole of each black beam, until it is level with the underside.",
+        "Snu EV3 riktig vei.\nSkyv en grå 3L-aksling ovenfra inn i endehullet på hver svarte bjelke, til den er i flukt med undersiden.",
+        "Переверните EV3 обратно.\nСверху вставьте в крайнее отверстие каждой чёрной балки серую ось 3L вровень с нижней стороной.",
+        "Drehe den EV3 wieder richtig herum.\nSchiebe von oben in das Endloch jedes schwarzen Balkens eine graue 3L-Achse, bis sie mit der Unterseite bündig ist."
+      ],
+      "parts": {
+        "4519-71": 2
+      },
+      "id": "brick-axles",
+      "page": 46,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-brick-axles.png"
+      ]
+    },
+    {
+      "text": [
+        "Find the row of three holes beside the screen on each side.\nPush a black pin into the top hole.\nPush a long blue pin into the bottom hole, short end first.",
+        "Finn raden med tre hull ved siden av skjermen på hver side.\nSkyv en svart pinne inn i det øverste hullet.\nSkyv en lang blå pinne inn i det nederste hullet, med den korte enden først.",
+        "Найдите с каждой стороны ряд из трёх отверстий рядом с экраном.\nВ верхнее отверстие вставьте чёрный штифт.\nВ нижнее вставьте длинный синий штифт коротким концом вперёд.",
+        "Suche auf jeder Seite die Reihe aus drei Löchern neben dem Bildschirm.\nStecke in das obere Loch einen schwarzen Stift.\nStecke in das untere Loch einen langen blauen Stift, das kurze Ende voran."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "2780-0": 2
+      },
+      "id": "side-long-pins",
+      "page": 47,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-side-long-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press an 11L beam onto the pins on each side: bottom hole and third hole from the bottom.",
+        "Trykk en 11L-bjelke på pinnene på hver side: nederste hull og tredje hull nedenfra.",
+        "С каждой стороны наденьте на штифты балку 11L: нижним отверстием и третьим снизу.",
+        "Drücke auf jeder Seite einen 11L-Balken auf die Stifte: unterstes Loch und drittes Loch von unten."
+      ],
+      "parts": {
+        "32525-4": 2
+      },
+      "id": "uprights",
+      "page": 48,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-uprights.png"
+      ]
+    },
+    {
+      "text": [
+        "From inside, press a grey pin connector into the first and third hole from the top.\nPress a black 3L beam onto its inner pins.",
+        "Trykk en grå pinnekobling innenfra inn i første og tredje hull ovenfra.\nTrykk en svart 3L-bjelke på de indre pinnene.",
+        "Изнутри вставьте серый соединитель со штифтами в первое и третье отверстия сверху.\nНа его внутренние штифты наденьте чёрную балку 3L.",
+        "Drücke von innen einen grauen Stiftverbinder in das erste und dritte Loch von oben.\nDrücke auf die inneren Stifte einen schwarzen 3L-Balken."
+      ],
+      "parts": {
+        "48989-71": 1,
+        "32523-0": 1
+      },
+      "id": "top-r",
+      "page": 49,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-top-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Do the same on the other side with a grey pin connector and a black 3L beam.",
+        "Gjør det samme på den andre siden med en grå pinnekobling og en svart 3L-bjelke.",
+        "Повторите с другой стороны: серый соединитель и чёрная балка 3L.",
+        "Mache es auf der anderen Seite genauso, mit einem grauen Stiftverbinder und einem schwarzen 3L-Balken."
+      ],
+      "parts": {
+        "48989-71": 1,
+        "32523-0": 1
+      },
+      "id": "top-l",
+      "page": 50,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-top-l.png"
+      ]
+    },
+    {
+      "text": [
+        "From the front, push a long blue pin through the top hole of each grey connector, long end first.\nBoth ends stick out.",
+        "Skyv en lang blå pinne forfra gjennom det øverste hullet i hver grå kobling, med den lange enden først.\nBegge endene stikker ut.",
+        "Спереди проденьте через верхнее отверстие каждого серого соединителя длинный синий штифт длинным концом вперёд.\nОба конца выступают.",
+        "Schiebe von vorn einen langen blauen Stift durch das oberste Loch jedes grauen Verbinders, das lange Ende voran.\nBeide Enden schauen heraus."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "cross-pins",
+      "page": 51,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-cross-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Join the two sides with one 9L beam in front and one behind.",
+        "Koble de to sidene sammen med en 9L-bjelke foran og en bak.",
+        "Соедините обе стороны двумя балками 9L: одной спереди и одной сзади.",
+        "Verbinde beide Seiten mit einem 9L-Balken vorn und einem hinten."
+      ],
+      "parts": {
+        "40490-0": 2
+      },
+      "id": "cross-beams",
+      "page": 52,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-cross-beams.png"
+      ]
+    },
+    {
+      "text": [
+        "On each side, hang an 11L beam on the lower long blue pin by its top hole.\nIt hangs straight down.",
+        "Heng en 11L-bjelke på den nederste lange blå pinnen på hver side, i det øverste hullet.\nDen henger rett ned.",
+        "С каждой стороны наденьте верхним отверстием на нижний длинный синий штифт балку 11L.\nОна свисает прямо вниз.",
+        "Hänge auf jeder Seite einen 11L-Balken mit dem obersten Loch an den unteren langen blauen Stift.\nEr hängt gerade nach unten."
+      ],
+      "parts": {
+        "32525-4": 2
+      },
+      "id": "low-uprights",
+      "page": 53,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-low-uprights.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay cables A and 1 to the right, 3 and 4 to the left, B and C behind.\nLower the EV3. The hanging beams slide between the two bottom beams on each side.\nThe four infrared pins go into the holes under the EV3.",
+        "Legg kabel A og 1 ut til høyre, 3 og 4 til venstre, B og C bak.\nSenk EV3. De hengende bjelkene glir ned mellom de to bunnbjelkene på hver side.\nDe fire pinnene på infrarøddelen går inn i hullene under EV3.",
+        "Выведите кабели A и 1 вправо, 3 и 4 влево, B и C назад.\nОпустите EV3. Свисающие балки входят между двумя нижними балками с каждой стороны.\nЧетыре штифта узла с инфракрасным датчиком входят в отверстия снизу EV3.",
+        "Lege Kabel A und 1 nach rechts, 3 und 4 nach links, B und C nach hinten.\nSenke den EV3 ab. Die hängenden Balken gleiten auf jeder Seite zwischen die zwei unteren Balken.\nDie vier Stifte am Infrarotteil gehen in die Löcher unter dem EV3."
+      ],
+      "parts": {},
+      "id": "ev3-join",
+      "page": 54,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-ev3-join.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a red pin with a stop into the outer bottom beam: hole 8 from the rear.\nIt goes through the lowest hole of the hanging beam.",
+        "Skyv en rød pinne med stopper inn i den ytre bunnbjelken: hull 8 bakfra.\nDen går gjennom det nederste hullet i den hengende bjelken.",
+        "Вставьте красный штифт с упором во внешнюю нижнюю балку: в отверстие 8, считая сзади.\nОн проходит через нижнее отверстие свисающей балки.",
+        "Schiebe einen roten Stift mit Anschlag in den äußeren unteren Balken: Loch 8 von hinten.\nEr geht durch das unterste Loch des hängenden Balkens."
+      ],
+      "parts": {
+        "32054-4": 1
+      },
+      "id": "red-stop-l",
+      "page": 55,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-red-stop-l.png"
+      ]
+    },
+    {
+      "text": [
+        "Lock the hanging beam on the other side in the same way with a red pin.",
+        "Lås den hengende bjelken på den andre siden på samme måte med en rød pinne.",
+        "Так же закрепите красным штифтом свисающую балку с другой стороны.",
+        "Sichere den hängenden Balken auf der anderen Seite genauso mit einem roten Stift."
+      ],
+      "parts": {
+        "32054-4": 1
+      },
+      "id": "red-stop-r",
+      "page": 55,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-red-stop-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a blue axle pin into the end hole of the long arm of a black bent beam, cross end first.\nPush a black pin into the next hole, from the same side.\nMake a second one as a mirror image.",
+        "Skyv en blå akselpinne inn i endehullet på den lange armen av en svart, bøyd bjelke, med kryssenden først.\nSkyv en svart pinne inn i neste hull, fra samme side.\nLag en til, speilvendt.",
+        "В крайнее отверстие длинного плеча чёрной изогнутой балки вставьте синий штифт с осью крестовым концом вперёд.\nВ соседнее отверстие с той же стороны вставьте чёрный штифт.\nСоберите вторую такую же, но зеркально.",
+        "Stecke in das Endloch am langen Arm eines schwarzen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.\nStecke von derselben Seite einen schwarzen Stift in das nächste Loch.\nBaue einen zweiten spiegelverkehrt."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "2780-0": 2,
+        "32009-0": 2
+      },
+      "id": "white-pins",
+      "page": 57,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold cables 3 and 4 back, so that they come out behind the bent beam.\nPress its two pins into the middle and bottom holes on the side of the EV3, at the front.\nPress the short arm onto the two pins on the robot.",
+        "Hold kabel 3 og 4 bakover, så de kommer ut bak den bøyde bjelken.\nTrykk de to pinnene inn i det midterste og nederste hullet på siden av EV3, foran.\nTrykk den korte armen på de to pinnene på roboten.",
+        "Отведите кабели 3 и 4 назад, чтобы они выходили за изогнутой балкой.\nВставьте её два штифта в среднее и нижнее отверстия спереди на боку EV3.\nКороткое плечо наденьте на два штифта робота.",
+        "Halte Kabel 3 und 4 zurück, damit sie hinter dem geknickten Balken herauskommen.\nDrücke seine zwei Stifte vorn an der Seite des EV3 in das mittlere und untere Loch.\nDrücke den kurzen Arm auf die zwei Stifte am Roboter."
+      ],
+      "parts": {},
+      "id": "white-l",
+      "page": 58,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-l.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the second bent beam in the same way on the right.\nCables A and 1 come out behind it.",
+        "Sett den andre bøyde bjelken på samme måte på høyre side.\nKabel A og 1 kommer ut bak den.",
+        "Так же установите вторую изогнутую балку справа.\nКабели A и 1 выходят за ней.",
+        "Baue den zweiten geknickten Balken genauso rechts an.\nKabel A und 1 kommen dahinter heraus."
+      ],
+      "parts": {},
+      "id": "white-r",
+      "page": 57,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-r.png"
+      ]
+    },
+    {
+      "text": [
+        "Lead cable A from the medium motor back and plug it into port A.",
+        "Før kabel A fra den mellomstore motoren bakover, og sett den i port A.",
+        "Проведите кабель A от среднего мотора назад и подключите к порту A.",
+        "Führe Kabel A vom mittleren Motor nach hinten und stecke es in Anschluss A."
+      ],
+      "parts": {},
+      "id": "port-a",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-port-a.png"
+      ]
+    },
+    {
+      "text": [
+        "Lead cable 1 from the touch sensor forwards and plug it into port 1.",
+        "Før kabel 1 fra trykksensoren forover, og sett den i port 1.",
+        "Проведите кабель 1 от датчика касания вперёд и подключите к порту 1.",
+        "Führe Kabel 1 vom Berührungssensor nach vorn und stecke es in Anschluss 1."
+      ],
+      "parts": {},
+      "id": "port-1",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-port-1.png"
+      ]
+    },
+    {
+      "text": [
+        "Lead cable 3 from the colour sensor forwards and plug it into port 3.",
+        "Før kabel 3 fra fargesensoren forover, og sett den i port 3.",
+        "Проведите кабель 3 от датчика цвета вперёд и подключите к порту 3.",
+        "Führe Kabel 3 vom Farbsensor nach vorn und stecke es in Anschluss 3."
+      ],
+      "parts": {},
+      "id": "port-3",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-port-3.png"
+      ]
+    },
+    {
+      "text": [
+        "Lead cable 4 from the infrared sensor forwards and plug it into port 4.",
+        "Før kabel 4 fra infrarødsensoren forover, og sett den i port 4.",
+        "Проведите кабель 4 от инфракрасного датчика вперёд и подключите к порту 4.",
+        "Führe Kabel 4 vom Infrarotsensor nach vorn und stecke es in Anschluss 4."
+      ],
+      "parts": {},
+      "id": "port-4",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-port-4.png"
+      ]
+    },
+    {
+      "text": [
+        "Lead cable B from the left motor past the infrared sensor and plug it into port B.\nIts loop passes beside and above the dark window of the sensor, never in front of it.",
+        "Før kabel B fra den venstre motoren forbi infrarødsensoren, og sett den i port B.\nSløyfen går ved siden av og over det mørke vinduet på sensoren, aldri foran det.",
+        "Проведите кабель B от левого мотора мимо инфракрасного датчика и подключите к порту B.\nПетля проходит сбоку от тёмного окна датчика и выше него, но не перед ним.",
+        "Führe Kabel B vom linken Motor am Infrarotsensor vorbei und stecke es in Anschluss B.\nDie Schlaufe verläuft neben und über dem dunklen Fenster des Sensors, nie davor."
+      ],
+      "parts": {},
+      "id": "port-b",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-port-b.png"
+      ]
+    },
+    {
+      "text": [
+        "Lead cable C from the right motor past the infrared sensor and plug it into port C.\nCables B and C cross above the sensor.",
+        "Før kabel C fra den høyre motoren forbi infrarødsensoren, og sett den i port C.\nKabel B og C krysser hverandre over sensoren.",
+        "Проведите кабель C от правого мотора мимо инфракрасного датчика и подключите к порту C.\nКабели B и C пересекаются над датчиком.",
+        "Führe Kabel C vom rechten Motor am Infrarotsensor vorbei und stecke es in Anschluss C.\nKabel B und C kreuzen sich über dem Sensor."
+      ],
+      "parts": {},
+      "id": "port-c",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-port-c.png"
+      ]
+    },
+    {
+      "text": [
+        "Pull a tyre onto a black rim.\nMake two wheels.",
+        "Sett et dekk på en svart felg.\nLag to hjul.",
+        "Наденьте на чёрный обод шину.\nСоберите два колеса.",
+        "Ziehe einen Reifen auf eine schwarze Felge.\nBaue zwei Räder."
+      ],
+      "parts": {
+        "44309-0": 2,
+        "56145-0": 2
+      },
+      "id": "tyres",
+      "page": 59,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-tyres.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a dark grey 4L axle with a stop through each rim from the open side.\nPush a yellow half bush onto the axle on the other side.\nDo this with both wheels.",
+        "Skyv en mørkegrå 4L-aksling med stopper gjennom felgen fra den åpne siden.\nSkyv en gul halvbøssing inn på akslingen på den andre siden.\nGjør dette med begge hjulene.",
+        "Проденьте через обод с открытой стороны тёмно-серую ось 4L с упором.\nС другой стороны наденьте на ось жёлтую полувтулку.\nСделайте так с обоими колёсами.",
+        "Schiebe von der offenen Seite eine dunkelgraue 4L-Achse mit Anschlag durch die Felge.\nStecke auf der anderen Seite eine gelbe Halbbuchse auf die Achse.\nMache das bei beiden Rädern."
+      ],
+      "parts": {
+        "87083-72": 2,
+        "32123a-14": 2
+      },
+      "id": "wheel-axles",
+      "page": 61,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-wheel-axles.png"
+      ]
+    },
+    {
+      "text": [
+        "Push each axle into a red drive hub.\nThe open side of the rim faces outwards.\nCheck that no cable touches a wheel.",
+        "Skyv hver aksling inn i et rødt drivnav.\nDen åpne siden av felgen vender utover.\nSjekk at ingen kabel er borti et hjul.",
+        "Вставьте каждую ось в красную ступицу мотора.\nОткрытая сторона обода смотрит наружу.\nПроверьте, что ни один кабель не касается колёс.",
+        "Schiebe jede Achse in eine rote Antriebsnabe.\nDie offene Seite der Felge zeigt nach außen.\nPrüfe, dass kein Kabel ein Rad berührt."
+      ],
+      "parts": {},
+      "id": "wheels-join",
+      "page": 62,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-wheels-join.png"
+      ]
+    },
+    {
+      "text": [
+        "The robot is finished.\nThe infrared sensor looks backwards. So the program drives backwards, towards what it sees.",
+        "Roboten er ferdig.\nInfrarødsensoren ser bakover. Derfor kjører programmet roboten bakover, mot det sensoren ser.",
+        "Робот готов.\nИнфракрасный датчик смотрит назад. Поэтому программа ведёт робота задним ходом, к тому, что видит датчик.",
+        "Der Roboter ist fertig.\nDer Infrarotsensor schaut nach hinten. Darum fährt das Programm rückwärts, auf das zu, was der Sensor sieht."
+      ],
+      "parts": {},
+      "id": "finished",
+      "page": 62,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-finished.png"
+      ]
+    },
+    {
+      "text": [
+        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3.\nUnplug cables 1, 3 and 4 at the front.",
+        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3.\nTrekk ut kabel 1, 3 og 4 foran.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.\nВыключите EV3.\nОтсоедините спереди кабели 1, 3 и 4.",
+        "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus.\nZiehe vorn die Kabel 1, 3 und 4 ab."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-cables",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-cables.png"
+      ]
+    },
+    {
+      "text": [
+        "Unplug cables A, B and C at the back.\nLeave every cable plugged in at its motor or sensor.",
+        "Trekk ut kabel A, B og C bak.\nLa hver kabel sitte i motoren eller sensoren sin.",
+        "Отсоедините сзади кабели A, B и C.\nОт моторов и датчиков кабели не отсоединяйте.",
+        "Ziehe hinten die Kabel A, B und C ab.\nAn den Motoren und Sensoren bleiben alle Kabel stecken."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-cables-back",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-cables-back.png"
+      ]
+    },
+    {
+      "text": [
+        "Pull the black bent beam outwards off the EV3 and the robot on each side.\nIts two pins stay in the beam.",
+        "Trekk den svarte, bøyde bjelken utover og av EV3 og roboten på hver side.\nDe to pinnene blir i bjelken.",
+        "С каждой стороны снимите чёрную изогнутую балку с EV3 и робота, потянув её наружу.\nДва её штифта остаются в балке.",
+        "Ziehe auf jeder Seite den schwarzen geknickten Balken nach außen vom EV3 und vom Roboter ab.\nSeine zwei Stifte bleiben im Balken."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-beams",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-beams.png"
+      ]
+    },
+    {
+      "text": [
+        "Pull the red pin with a stop out of the bottom beam on each side.",
+        "Trekk den røde pinnen med stopper ut av bunnbjelken på hver side.",
+        "С каждой стороны вытяните из нижней балки красный штифт с упором.",
+        "Ziehe auf jeder Seite den roten Stift mit Anschlag aus dem unteren Balken."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-pins",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the cables aside.\nLift the EV3 straight up with its frame. It comes off the four pins under it.",
+        "Hold kablene til side.\nLøft EV3 med rammen rett opp. Den løsner fra de fire pinnene under.",
+        "Отведите кабели в стороны.\nСнимите EV3 вместе с рамкой прямо вверх. Он сойдёт с четырёх штифтов под ним.",
+        "Halte die Kabel zur Seite.\nHebe den EV3 mit seinem Rahmen gerade nach oben ab. Er löst sich von den vier Stiften darunter."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-brick",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-brick.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the two tabs beside the loudspeaker and take the battery lid off.\nPut in six new AA batteries, or the rechargeable battery.\nPut the lid back on. The rechargeable battery needs no lid.",
+        "Klem på de to tappene ved høyttaleren, og ta batterilokket av.\nSett i seks nye AA-batterier eller det oppladbare batteriet.\nSett lokket på igjen. Det oppladbare batteriet trenger ikke lokk.",
+        "Нажмите на два язычка у динамика и снимите крышку батарейного отсека.\nВставьте шесть новых батареек AA или аккумулятор.\nВерните крышку на место. Аккумулятору крышка не нужна.",
+        "Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.\nSetze sechs neue AA-Batterien oder den Akku ein.\nSetze den Deckel wieder auf. Der Akku braucht keinen Deckel."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-lid",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-lid.png"
+      ]
+    },
+    {
+      "text": [
+        "Put everything back in reverse order, from step 84 to step 80.\nStart with the EV3, ports 1 to 4 at the front.\nCompare the cables with steps 70 to 75.",
+        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 84 til trinn 80.\nBegynn med EV3, med port 1 til 4 foran.\nSammenlign kablene med trinn 70 til 75.",
+        "Соберите всё в обратном порядке, от шага 84 до шага 80.\nСначала поставьте EV3 портами 1–4 вперёд.\nСверьте кабели с шагами 70–75.",
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 84 bis Schritt 80.\nBeginne mit dem EV3, Anschlüsse 1 bis 4 nach vorn.\nVergleiche die Kabel mit den Schritten 70 bis 75."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "batteries-back",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-batteries-back.png"
+      ]
+    }
+  ]
+}

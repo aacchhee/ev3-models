@@ -1,0 +1,8 @@
+[
+  {
+    "model": "quadcopter/controller/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [43, 47],
+    "reason": "Controller p20. Part 87082 has a transverse round pin hole. Its two pin ends are separated by that opening. The generic pin-core test instead samples the whole length as solid. The 5L pivot runs through the empty centre of this eye. check_build.py measures the bore and the axle against the meshes."
+  }
+]

@@ -1,0 +1,90 @@
+0 Colour cuboid - 45544
+0 Name: model.ldr
+0 Author: Brick Studio
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us
+0 // Independent reconstruction. See CREDITS.md for scope and limitations.
+0 // cuboid-01
+0 !BRICKSTUDIO ID 701
+1 71 0 0 0 0 0 -1 0 1 0 1 0 0 64179.dat
+0 STEP
+0 // cuboid-blue-a
+0 !BRICKSTUDIO ID 702
+1 1 -60 -20 40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 !BRICKSTUDIO ID 703
+1 1 -20 -20 40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 !BRICKSTUDIO ID 704
+1 1 20 -20 40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 !BRICKSTUDIO ID 705
+1 1 60 -20 40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 STEP
+0 // cuboid-blue-b
+0 !BRICKSTUDIO ID 706
+1 1 -60 -20 -40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 !BRICKSTUDIO ID 707
+1 1 -20 -20 -40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 !BRICKSTUDIO ID 708
+1 1 20 -20 -40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 !BRICKSTUDIO ID 709
+1 1 60 -20 -40 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 STEP
+0 // cuboid-02
+0 !BRICKSTUDIO ID 710
+1 4 -40 -20 40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 713
+1 2 40 -20 40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 716
+1 1 -40 -20 -40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 719
+1 14 40 -20 -40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 STEP
+0 // cuboid-second
+0 !BRICKSTUDIO ID 711
+1 4 -40 -40 40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 714
+1 2 40 -40 40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 717
+1 1 -40 -40 -40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 720
+1 14 40 -40 -40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 STEP
+0 // cuboid-centres
+0 !BRICKSTUDIO ID 712
+1 0 -40 -50 40 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 !BRICKSTUDIO ID 715
+1 0 40 -50 40 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 !BRICKSTUDIO ID 718
+1 0 -40 -50 -40 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 !BRICKSTUDIO ID 721
+1 0 40 -50 -40 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 STEP
+0 // cuboid-03
+0 !BRICKSTUDIO ID 722
+1 71 0 -80 0 0 0 -1 0 1 0 1 0 0 64179.dat
+0 !BRICKSTUDIO ID 723
+1 0 -60 -70 40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 !BRICKSTUDIO ID 724
+1 0 -20 -70 40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 !BRICKSTUDIO ID 726
+1 0 20 -70 40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 !BRICKSTUDIO ID 727
+1 0 60 -70 40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 STEP
+0 // cuboid-lid-b
+0 !BRICKSTUDIO ID 729
+1 0 -60 -70 -40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 !BRICKSTUDIO ID 730
+1 0 -20 -70 -40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 !BRICKSTUDIO ID 732
+1 0 20 -70 -40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 !BRICKSTUDIO ID 733
+1 0 60 -70 -40 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 STEP
+0 // cuboid-lid-colours
+0 !BRICKSTUDIO ID 725
+1 4 -40 -60 40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 728
+1 2 40 -60 40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 731
+1 1 -40 -60 -40 0 0 1 0 1 0 -1 0 0 32523.dat
+0 !BRICKSTUDIO ID 734
+1 14 40 -60 -40 0 0 1 0 1 0 -1 0 0 32523.dat

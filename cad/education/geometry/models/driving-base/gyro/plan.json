@@ -1,0 +1,413 @@
+{
+  "source": "model.ldr",
+  "reader": {
+    "title": ["Gyro sensor", "Gyrosensor", "Гироскоп", "Gyrosensor"]
+  },
+  "cover": {
+    "refs": [401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412],
+    "eye": [0.86, -0.53, 1]
+  },
+  "pdfSha256": "5af50391a77a83948b47f35a984a2e593b4bc9a273b573a08372ee017556ec40",
+  "sourcePages": {
+    "gyro-shafts": 3,
+    "gyro-sensor": 4,
+    "gyro-lock": 6,
+    "gyro-close": 5,
+    "gyro-left-seat": 7,
+    "gyro-right-block": 7,
+    "gyro-right-seat": 7,
+    "gyro-plug": 9,
+    "gyro-wire": 9,
+    "gyro-ready": 10,
+    "gyro-01": 2,
+    "gyro-02": 4,
+    "gyro-03": 7,
+    "gyro-04": 8
+  },
+  "routes": {
+    "gyro-loose": {
+      "device": 404,
+      "port": "2",
+      "mm": 500,
+      "colour": 905,
+      "loose": "device",
+      "roll": [[12, -6.7], [13, -8.0]],
+      "points": [
+        [-347.5, -112.7, -413.9],
+        [-239.8, -125.7, -403.7],
+        [-180.9, -143.2, -400.1],
+        [-145.0, -209.4, -400.8],
+        [-172.6, -255.7, -404.9],
+        [-230.2, -280.9, -405.9],
+        [-316.3, -282.8, -402.4],
+        [-375.8, -177.7, -374.2],
+        [-303.2, -108.3, -359.8],
+        [-210.6, -110.0, -358.8],
+        [-154.5, -126.1, -352.3],
+        [-125.1, -141.0, -342.8],
+        [-97.0, -171.1, -330.9],
+        [-53.0, -198.5, -291.4],
+        [-26.3, -197.5, -258.9]
+      ]
+    },
+    "gyro": {
+      "device": 404,
+      "port": "2",
+      "mm": 500,
+      "colour": 905,
+      "roll": [[17, 47.7], [18, 50.5]],
+      "points": [
+        [-1.7, -239.1, -378.0],
+        [-6.4, -240.7, -403.6],
+        [-23.3, -264.8, -438.5],
+        [-50.1, -344.8, -461.5],
+        [-35.3, -395.5, -405.7],
+        [-20.4, -346.9, -342.3],
+        [-43.3, -263.1, -345.6],
+        [-55.7, -252.6, -363.4],
+        [-80.4, -269.6, -426.8],
+        [-79.5, -318.4, -456.5],
+        [-48.1, -375.0, -416.3],
+        [-47.3, -361.3, -384.5],
+        [-57.9, -310.4, -379.3],
+        [-66.0, -253.2, -410.2],
+        [-70.4, -198.2, -409.9],
+        [-67.6, -177.2, -375.0],
+        [-60.6, -177.1, -343.2],
+        [-54.7, -169.8, -307.8],
+        [-27.1, -182.3, -256.7]
+      ]
+    }
+  },
+  "steps": [
+    {
+      "id": "gyro-01",
+      "refs": [401],
+      "text": [
+        ["Lay out one white bend for the rear mast."],
+        ["Legg frem en hvit vinkelbjelke til masten bak."],
+        ["Подготовьте белую угловую балку для задней стойки."],
+        ["Lege einen weißen Winkelbalken für den hinteren Mast bereit."]
+      ],
+      "eye": [-0.8, -0.58, -1],
+      "optional": 4,
+      "only": [],
+      "pull": [
+        [
+          [401],
+          [0, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-shafts",
+      "refs": [402, 403],
+      "text": [
+        ["Insert one axle at each end.", "Leave two studs of each outside."],
+        ["Sett en aksel i hver ende.", "La to knotter stikke ut på hver."],
+        ["Вставьте по оси в оба конца.", "Оставьте снаружи по два модуля каждой оси."],
+        ["Stecke eine Achse in jedes Ende.", "Lass jeweils zwei Noppen überstehen."]
+      ],
+      "eye": [1, -0.44, -0.8],
+      "optional": 4,
+      "only": [401],
+      "pull": [
+        [
+          [402, 403],
+          [106, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 401,
+        "beam": 401,
+        "axle": 402,
+        "pins": [],
+        "hub": "",
+        "size": [470, 258],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [401]
+      }
+    },
+    {
+      "id": "gyro-sensor",
+      "refs": [404],
+      "text": [
+        ["Slide the gyro onto the upper axle, socket to the rear."],
+        ["Tre gyroen på øvre aksel med kontakten bakover."],
+        ["Наденьте гироскоп на верхнюю ось разъёмом назад."],
+        ["Schiebe den Gyrosensor auf die obere Achse, Buchse nach hinten."]
+      ],
+      "eye": [1, -0.46, -0.75],
+      "optional": 4,
+      "only": [401, 402, 403],
+      "pull": [
+        [
+          [404],
+          [113, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-02",
+      "refs": [405],
+      "text": [
+        ["Fit the bend over the lower axle.", "Point the free tip down."],
+        ["Tre knekket på den nedre akselen.", "Vend den frie spissen ned."],
+        ["Наденьте сгиб на нижнюю ось.", "Свободный конец направьте вниз."],
+        ["Stecke den Knick auf die untere Achse.", "Die freie Spitze zeigt nach unten."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 4,
+      "only": [401, 402, 403, 404],
+      "pull": [
+        [
+          [405],
+          [116, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-lock",
+      "refs": [407, 408],
+      "text": [
+        ["Push the upper axle through both bends, flush on the far side.", "Centre the lower axle with one stud on each side."],
+        ["Skyv den øvre akselen gjennom begge vinklene til den flukter på baksiden.", "Sentrer den nedre akselen med én knott på hver side."],
+        ["Вставьте верхнюю ось через оба уголка заподлицо с дальней стороной.", "Нижняя ось должна выступать на один модуль с каждой стороны."],
+        ["Schiebe die obere Achse durch beide Winkel, bis sie hinten bündig ist.", "Lass die untere Achse auf beiden Seiten eine Noppe überstehen."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 4,
+      "only": [401, 402, 403, 404, 405],
+      "pull": [
+        [
+          [407, 408],
+          [128, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 401,
+        "beam": 405,
+        "axle": 407,
+        "pins": [],
+        "hub": "",
+        "size": [470, 258],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [401, 405]
+      }
+    },
+    {
+      "id": "gyro-close",
+      "refs": [406],
+      "text": [
+        ["Close the upper arm with the last white bend."],
+        ["Lukk overarmen med den siste hvite vinkelbjelken."],
+        ["Установите последнюю белую угловую балку, чтобы закрыть верхнее плечо."],
+        ["Schließe den oberen Arm mit dem letzten weißen Winkelbalken."]
+      ],
+      "eye": [1, -0.57, 0.85],
+      "optional": 4,
+      "only": [401, 402, 403, 404, 405, 407, 408],
+      "pull": [
+        [
+          [406],
+          [98, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-03",
+      "refs": [409, 410],
+      "text": [
+        ["Insert a red pin in the upper round hole."],
+        ["Sett en rød pinne i det øvre runde hullet."],
+        ["Вставьте красный штифт в верхнее круглое отверстие."],
+        ["Setze einen roten Stift ins obere runde Loch."]
+      ],
+      "eye": [-1, -0.47, 0.8],
+      "optional": 4,
+      "only": [],
+      "pull": [
+        [
+          [409],
+          [0, 0, 0]
+        ],
+        [
+          [410],
+          [0.0, 2.457393, -84.96447]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-left-seat",
+      "refs": [],
+      "text": [
+        ["Slide this block onto the bottom axle.", "Point the red pin forwards."],
+        ["Tre koblingen på den nederste akselen.", "Vend den røde pinnen fremover."],
+        ["Наденьте деталь на нижнюю ось.", "Направьте красный штифт вперёд."],
+        ["Schiebe den Verbinder auf die untere Achse.", "Der rote Stift zeigt nach vorn."]
+      ],
+      "eye": [-1, -0.55, 1],
+      "optional": 4,
+      "only": [401, 402, 403, 404, 405, 406, 407, 408],
+      "join": [409, 410],
+      "whole": true,
+      "pull": [
+        [
+          [409, 410],
+          [-88, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-right-block",
+      "refs": [411, 412],
+      "text": [
+        ["Insert a red pin in the upper round hole."],
+        ["Sett en rød pinne i det øvre runde hullet."],
+        ["Вставьте красный штифт в верхнее круглое отверстие."],
+        ["Setze einen roten Stift ins obere runde Loch."]
+      ],
+      "eye": [1, -0.47, 0.8],
+      "optional": 4,
+      "only": [],
+      "pull": [
+        [
+          [411],
+          [0, 0, 0]
+        ],
+        [
+          [412],
+          [0.0, 2.457393, -84.96447]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-right-seat",
+      "refs": [],
+      "text": [
+        ["Slide this block onto the bottom axle.", "Point the red pin forwards."],
+        ["Tre koblingen på den nederste akselen.", "Vend den røde pinnen fremover."],
+        ["Наденьте деталь на нижнюю ось.", "Направьте красный штифт вперёд."],
+        ["Schiebe den Verbinder auf die untere Achse.", "Der rote Stift zeigt nach vorn."]
+      ],
+      "eye": [1, -0.55, 1],
+      "optional": 4,
+      "only": [401, 402, 403, 404, 405, 406, 407, 408, 409, 410],
+      "join": [411, 412],
+      "whole": true,
+      "pull": [
+        [
+          [411, 412],
+          [88, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-plug",
+      "refs": [],
+      "text": [
+        ["Push the 50 cm cable into port 2 until it clicks.", "Run the cable out to the left.", "Keep the other end loose."],
+        ["Trykk kabelen på 50 cm inn i port 2 til den klikker.", "Før kabelen ut til venstre.", "La den andre enden være løs."],
+        ["Вставьте кабель длиной 50 см в порт 2 до щелчка.", "Выведите кабель влево.", "Второй конец оставьте свободным."],
+        ["Stecke das 50 cm lange Kabel in Anschluss 2, bis es klickt.", "Führe das Kabel nach links heraus.", "Lass das andere Ende lose."]
+      ],
+      "eye": [-0.67, -0.55, -1],
+      "optional": 4,
+      "routes": ["gyro-loose"],
+      "tags": [
+        [
+          "2",
+          [-19.0, -196.583746, -224.777289],
+          -110,
+          -43,
+          905
+        ]
+      ]
+    },
+    {
+      "id": "gyro-04",
+      "refs": [],
+      "text": [
+        ["Hold the cable to the left.", "Push the red pins into the rear beam.", "Leave its centre empty."],
+        ["Hold kabelen til venstre.", "Trykk de røde pinnene inn i den bakre bjelken.", "La midten stå åpen."],
+        ["Держите кабель слева.", "Вставьте красные штифты в заднюю балку.", "Оставьте середину свободной."],
+        ["Halte das Kabel links.", "Drücke die roten Stifte in den hinteren Balken.", "Lass die Mitte frei."]
+      ],
+      "eye": [-0.8, -0.58, -1],
+      "optional": 4,
+      "join": [401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412],
+      "whole": true,
+      "routes": ["gyro-loose"],
+      "pull": [
+        [
+          [401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412],
+          [0.0, 5.724279, -197.917236]
+        ]
+      ]
+    },
+    {
+      "id": "gyro-wire",
+      "refs": [],
+      "text": [
+        ["Plug the loose end into the gyro sensor.", "Loop spare cable high behind the mast, clear of the ball."],
+        ["Sett den løse enden i gyrosensoren.", "Legg slakken i en løkke høyt bak masten, unna kulen."],
+        ["Подключите свободный конец к гироскопу.", "Оставьте петлю высоко за стойкой, подальше от шарика."],
+        ["Stecke das lose Ende in den Gyrosensor.", "Lege die Schlaufe oben hinter den Mast, weg von der Kugel."]
+      ],
+      "eye": [-0.67, -0.55, -1],
+      "optional": 4,
+      "routes": ["gyro"],
+      "tags": [
+        [
+          "2",
+          [-19.0, -196.583746, -224.777289],
+          -110,
+          -43,
+          905
+        ]
+      ]
+    },
+    {
+      "id": "gyro-ready",
+      "refs": [],
+      "text": [
+        ["Keep the loop clear of the ball.", "To charge the battery or reach ports 2 and 3 later, pull the mast off first.", "Keep the sensor level and still when you switch on."],
+        ["Hold løkken unna kulen.", "Skal du lade batteriet eller nå port 2 og 3 senere, trekker du av masten først.", "Hold sensoren vannrett og i ro ved oppstart."],
+        ["Петля не должна задевать шарик.", "Чтобы потом зарядить аккумулятор или добраться до портов 2 и 3, сначала снимите стойку.", "При включении держите датчик горизонтально и неподвижно."],
+        ["Halte die Schlaufe von der Kugel fern.", "Zieh zuerst den Mast ab, wenn du später den Akku laden willst oder an Anschluss 2 oder 3 musst.", "Halte den Sensor beim Einschalten waagerecht und ruhig."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "optional": 4,
+      "routes": ["gyro"]
+    }
+  ],
+  "leadTrays": {
+    "gyro-plug": [50, 1]
+  },
+  "illustrations": {
+    "gyro-shafts": {
+      "shaftPair": [402, 403],
+      "sectionView": {"eye": [0, 0, -1], "up": [0, -1, 0]},
+      "fullInset": true
+    },
+    "gyro-plug": {"plugs": ["port"]},
+    "gyro-wire": {"plugs": ["device"]},
+    "gyro-lock": {
+      "shaftPair": [407, 408],
+      "fullInset": true
+    },
+    "gyro-01": {
+      "roll": -27
+    },
+    "gyro-close": {
+      "roll": -41,
+      "width": 1250
+    }
+  }
+}

@@ -11,12 +11,18 @@
       "kit": 45544,
       "lesson": "color-sorter",
       "ports": {
-        "A": "motor",
-        "D": "motor",
+        "A": "medium",
+        "D": "large",
         "1": "touch",
         "3": "color"
       },
-      "optional": ""
+      "optional": "",
+      "roles": {
+        "A": "feeder",
+        "D": "conveyor",
+        "1": "index",
+        "3": "color"
+      }
     }
   ],
   "youtube": "https://www.youtube.com/watch?v=PQcxRmU_dY8"

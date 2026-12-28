@@ -1,0 +1,278 @@
+{
+  "source": "model.ldr",
+  "reader": {
+    "title": ["Separate cuboid", "Frittstående kloss", "Отдельный брусок", "Separater Quader"]
+  },
+  "cover": {
+    "refs": [701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734],
+    "eye": [0.86, -0.53, 1]
+  },
+  "pdfSha256": "eae5562acd445f1490add93ce89a99ec283febe6552122573cbb9661182058b4",
+  "sourcePages": {
+    "cuboid-blue-a": 2,
+    "cuboid-blue-b": 2,
+    "cuboid-second": 3,
+    "cuboid-centres": 4,
+    "cuboid-lid-b": 6,
+    "cuboid-lid-colours": 5,
+    "cuboid-ready": 7,
+    "cuboid-01": 2,
+    "cuboid-02": 3,
+    "cuboid-03": 6,
+    "cuboid-04": 7
+  },
+  "routes": {},
+  "steps": [
+    {
+      "id": "cuboid-01",
+      "refs": [701],
+      "text": [
+        ["Build this target separately.", "Leave it off the robot."],
+        ["Bygg denne klossen for seg.", "Den skal ikke festes til roboten."],
+        ["Соберите брусок отдельно.", "К роботу его крепить не нужно."],
+        ["Baue den Quader separat.", "Er bleibt vom Roboter getrennt."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 7,
+      "pull": [
+        [
+          [701],
+          [0, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-blue-a",
+      "refs": [702, 703, 704, 705],
+      "text": [
+        ["Use every other hole along the long edge.", "Leave the long ends up."],
+        ["Bruk annethvert hull langs langsiden.", "La de lange endene peke opp."],
+        ["Вставьте штифты через одно отверстие вдоль длинной стороны.", "Длинные концы должны смотреть вверх."],
+        ["Belege jedes zweite Loch der Längsseite.", "Die langen Enden zeigen nach oben."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 7,
+      "pull": [
+        [
+          [702, 703, 704, 705],
+          [0, -85, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-blue-b",
+      "refs": [706, 707, 708, 709],
+      "text": [
+        ["Repeat along the opposite edge."],
+        ["Gjenta på motsatt langside."],
+        ["Повторите на противоположной стороне."],
+        ["Wiederhole das an der gegenüberliegenden Seite."]
+      ],
+      "eye": [-0.55, -1, -0.8],
+      "optional": 7,
+      "pull": [
+        [
+          [706, 707, 708, 709],
+          [0, -85, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-02",
+      "refs": [710, 713, 716, 719],
+      "text": [
+        ["Press the first four beams down to the frame.", "Check the colour order."],
+        ["Trykk de første fire bjelkene ned til rammen.", "Sjekk fargerekkefølgen."],
+        ["Прижмите первые четыре балки к раме.", "Проверьте порядок цветов."],
+        ["Drücke die ersten vier Balken bis zum Rahmen hinunter.", "Prüfe die Farbreihenfolge."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 7,
+      "pull": [
+        [
+          [710, 713, 716, 719],
+          [0, -85, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-second",
+      "refs": [711, 714, 717, 720],
+      "text": [
+        ["Stack a matching colour on each beam."],
+        ["Legg en bjelke i samme farge oppå hver bjelke."],
+        ["Наденьте сверху балки тех же цветов."],
+        ["Setze auf jeden Balken einen gleichfarbigen."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 7,
+      "pull": [
+        [
+          [711, 714, 717, 720],
+          [0, -85, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-centres",
+      "refs": [712, 715, 718, 721],
+      "text": [
+        ["Put a black pin in each middle hole."],
+        ["Sett en svart pinne i hvert midtre hull."],
+        ["Вставьте по чёрному штифту в средние отверстия."],
+        ["Stecke in jedes mittlere Loch einen schwarzen Stift."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 7,
+      "pull": [
+        [
+          [712, 715, 718, 721],
+          [0, -85, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-03",
+      "refs": [722, 723, 724, 726, 727],
+      "text": [
+        ["Start a separate lid. It lies upside down.", "Insert black pins in alternate holes."],
+        ["Begynn på et løst lokk. Det ligger opp ned.", "Sett svarte pinner i annethvert hull."],
+        ["Соберите крышку отдельно. Она лежит перевёрнутой.", "Вставьте чёрные штифты через одно отверстие."],
+        ["Beginne den Deckel separat. Er liegt umgedreht.", "Setze schwarze Stifte in jedes zweite Loch."]
+      ],
+      "eye": [0.53, 1, -0.79],
+      "optional": 7,
+      "only": [],
+      "pull": [
+        [
+          [722],
+          [0, 0, 0]
+        ],
+        [
+          [723, 724, 726, 727],
+          [0, 79, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-lid-b",
+      "refs": [729, 730, 732, 733],
+      "text": [
+        ["Repeat on the opposite edge."],
+        ["Gjenta på motsatt side."],
+        ["Повторите на противоположной стороне."],
+        ["Wiederhole das an der gegenüberliegenden Seite."]
+      ],
+      "eye": [0.53, 1, -0.79],
+      "optional": 7,
+      "only": [722, 723, 724, 726, 727],
+      "pull": [
+        [
+          [729, 730, 732, 733],
+          [0, 79, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-lid-colours",
+      "refs": [725, 728, 731, 734],
+      "text": [
+        ["Fit the four remaining beams.", "Copy the colour order in this picture."],
+        ["Sett på de fire siste bjelkene.", "Følg fargerekkefølgen på dette bildet."],
+        ["Установите четыре оставшиеся балки.", "Повторите порядок цветов на этом рисунке."],
+        ["Setze die letzten vier Balken auf.", "Übernimm die Farbreihenfolge aus diesem Bild."]
+      ],
+      "eye": [0.53, 1, -0.79],
+      "optional": 7,
+      "only": [722, 723, 724, 726, 727, 729, 730, 732, 733],
+      "pull": [
+        [
+          [725, 728, 731, 734],
+          [0, 86, 0]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-04",
+      "refs": [],
+      "text": [
+        ["Turn the lid over so that the beams face down.", "Match all four colours.", "Press onto the four centre pins."],
+        ["Snu lokket så bjelkene vender ned.", "La alle fire fargene stemme overens.", "Trykk lokket på de fire midtpinnene."],
+        ["Переверните крышку балками вниз.", "Совместите все четыре цвета.", "Надавите на крышку над четырьмя средними штифтами."],
+        ["Drehe den Deckel um, sodass die Balken nach unten zeigen.", "Ordne alle vier Farben passend zu.", "Drücke den Deckel auf die vier mittleren Stifte."]
+      ],
+      "eye": [0.53, 1, -0.79],
+      "optional": 7,
+      "join": [722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734],
+      "whole": true,
+      "pull": [
+        [
+          [722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734],
+          [0, -122, 0]
+        ]
+      ],
+      "arrows": [
+        [
+          [-40.0, -170.771684, -44.955886],
+          [-40.0, -60.817664, -41.775731]
+        ],
+        [
+          [-40.0, -173.084524, 35.010674],
+          [-40.0, -63.130504, 38.190829]
+        ],
+        [
+          [40.0, -170.771684, -44.955886],
+          [40.0, -60.817664, -41.775731]
+        ],
+        [
+          [40.0, -173.084524, 35.010674],
+          [40.0, -63.130504, 38.190829]
+        ]
+      ]
+    },
+    {
+      "id": "cuboid-ready",
+      "refs": [],
+      "text": [
+        ["Check for four stacks of three matching beams."],
+        ["Sjekk at alle fire stablene har tre bjelker i samme farge."],
+        ["Проверьте четыре стопки по три балки одного цвета."],
+        ["Prüfe alle vier Stapel auf je drei gleichfarbige Balken."]
+      ],
+      "eye": [0.55, -1, 0.73],
+      "optional": 7
+    }
+  ],
+  "illustrations": {
+    "cuboid-04": {
+      "manual": true,
+      "turned": true,
+      "sample": true
+    },
+    "cuboid-second": {
+      "sample": true
+    },
+    "cuboid-lid-b": {
+      "roll": 180
+    },
+    "cuboid-lid-colours": {
+      "roll": 180,
+      "width": 1240
+    },
+    "cuboid-ready": {
+      "width": 1300
+    },
+    "cuboid-02": {
+      "roll": -23,
+      "width": 1340
+    },
+    "cuboid-centres": {
+      "roll": -23,
+      "width": 1240
+    },
+    "cuboid-03": {
+      "roll": 157,
+      "width": 1250
+    }
+  }
+}

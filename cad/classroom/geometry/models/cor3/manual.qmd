@@ -1,0 +1,10 @@
+---
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+pagetitle: "COR3"
+---
+
+{{< include BUILD.md >}}

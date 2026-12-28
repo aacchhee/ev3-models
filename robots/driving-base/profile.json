@@ -29,11 +29,33 @@
         "4": "ultrasonic"
       },
       "optional": "A1234",
+      "roles": {
+        "B": "left",
+        "C": "right",
+        "A": "lift",
+        "1": "touch",
+        "2": "gyro",
+        "3": "color",
+        "4": "ultrasonic"
+      },
       "drive": [
         "B",
         "C"
       ]
     }
   ],
-  "youtube": "https://www.youtube.com/watch?v=V-G9_qiH7Qc"
+  "youtube": "https://www.youtube.com/watch?v=V-G9_qiH7Qc",
+  "partPorts": {
+    "base": "BC",
+    "color-down": "BC3",
+    "color-front": "BC3",
+    "touch": "BC1",
+    "gyro": "BC2",
+    "ultrasonic": "BC4",
+    "medium": "ABC2",
+    "cuboid": ""
+  },
+  "partOptional": {
+    "medium": "2"
+  }
 }

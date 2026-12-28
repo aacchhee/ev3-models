@@ -1,0 +1,26 @@
+0 COR3 - adapted EV3 hook
+0 Name: hook.ldr
+0 Author: Brick Studio, after Michael Buss Andersen
+0 Original guide (c) 2020 EV3Lessons.com. Redraw CC BY-NC-SA 4.0.
+0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf
+0 +Z front, +Y down. See CREDITS.md for changes and stock.
+0 // hook-button-arm
+0 !BRICKSTUDIO ID 251
+1 0 -140 -120 100 0 1 0 -0.55557 0 0.83147 0.83147 0 0.55557 6629.dat
+0 !BRICKSTUDIO ID 252
+1 71 -120 -120 100 1 0 0 0 0.83147 -0.55557 0 0.55557 0.83147 4519.dat
+0 STEP
+0 // hook-button-collars
+0 !BRICKSTUDIO ID 253
+1 14 -115 -120 100 0 0 1 0.55557 0.83147 0 -0.83147 0.55557 0 32123b.dat
+0 !BRICKSTUDIO ID 254
+1 14 -125 -120 100 0 0 1 0.55557 0.83147 0 -0.83147 0.55557 0 32123b.dat
+0 STEP
+0 // hook-button-finger
+0 !BRICKSTUDIO ID 255
+1 71 -120.0 -33.587504 215.468093 1.0 0.0 0.0 0.0 0.054426 -0.998518 0.0 0.998518 0.054426 4519.dat
+0 STEP
+0 // hook-button-mount
+0 STEP
+0 // hook-test

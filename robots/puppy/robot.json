@@ -4,5 +4,7 @@
   "api": [
     "puppy"
   ],
-  "guide": "incomplete"
+  "guide": "illustrated",
+  "model": "cad/rovers/geometry/models/puppy/model.ldr",
+  "plan": "cad/rovers/geometry/models/puppy/plan.json"
 }

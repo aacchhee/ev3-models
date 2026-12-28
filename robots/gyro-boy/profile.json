@@ -16,9 +16,19 @@
         "D": "large",
         "1": "color",
         "2": "gyro",
+        "3": "touch",
         "4": "ultrasonic"
       },
-      "optional": ""
+      "optional": "",
+      "roles": {
+        "D": "left",
+        "A": "right",
+        "C": "arms",
+        "1": "color",
+        "2": "gyro",
+        "3": "support",
+        "4": "ultrasonic"
+      }
     }
   ],
   "youtube": "https://www.youtube.com/watch?v=P6b60zf1g18"

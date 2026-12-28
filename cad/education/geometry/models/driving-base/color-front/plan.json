@@ -1,0 +1,231 @@
+{
+  "source": "model.ldr",
+  "reader": {
+    "title": ["Colour sensor forward", "Fargesensor fremover", "Датчик цвета вперёд", "Farbsensor nach vorn"]
+  },
+  "cover": {
+    "refs": [101, 102, 103, 104],
+    "eye": [0.86, -0.53, 1]
+  },
+  "pdfSha256": "fa96610a537d30e07f84dcf530066d7da03fd8edc6c95d3c153889ba2e9f8f52",
+  "sourcePages": {
+    "color-front-lever": 3,
+    "color-front-plug": 6,
+    "color-front-wire": 6,
+    "color-front-ready": 7,
+    "color-front-01": 2,
+    "color-front-02": 3,
+    "color-front-03": [5, 4]
+  },
+  "routes": {
+    "color-front-loose": {
+      "device": 103,
+      "port": "3",
+      "mm": 250,
+      "colour": 905,
+      "loose": "port",
+      "points": [
+        [143.6, -59.1, 62.9],
+        [154.1, -90.3, 44.3],
+        [171.8, -127.6, 32.6],
+        [195.9, -164.9, 16.8],
+        [224.2, -196.4, -13.4],
+        [251.1, -216.4, -59.5],
+        [274.1, -224.4, -126.6],
+        [287.6, -221.7, -195.6],
+        [296.2, -213.2, -268.9]
+      ]
+    },
+    "color-front": {
+      "device": 103,
+      "port": "3",
+      "mm": 250,
+      "colour": 905,
+      "points": [
+        [139.9, -53.7, 70.2],
+        [139.9, -76.5, 38.8],
+        [141.5, -90.8, 1.4],
+        [147.7, -96.0, -93.7],
+        [141.3, -96.9, -202.4],
+        [113.3, -118.3, -267.3],
+        [72.7, -151.3, -289.6],
+        [29.4, -185.3, -264.6]
+      ]
+    }
+  },
+  "steps": [
+    {
+      "id": "color-front-01",
+      "refs": [101, 102],
+      "text": [
+        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two hole spacings outside."],
+        ["Velg én stilling for denne holderen til fargesensoren.", "Tre akselen inn i krysshullet.", "La to hullavstander stikke ut."],
+        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестовое отверстие.", "Снаружи ось выступает на два шага отверстий."],
+        ["Wähle eine Position für diese Farbsensorhalterung.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Lochabstände überstehen."]
+      ],
+      "eye": [1, -0.56, 0.84],
+      "optional": 2,
+      "only": [],
+      "pull": [
+        [
+          [102],
+          [0, 0, 0]
+        ],
+        [
+          [101],
+          [98, 0, 0]
+        ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 102,
+        "beam": 102,
+        "axle": 101,
+        "pins": [],
+        "hub": "",
+        "size": [500, 310],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [102]
+      }
+    },
+    {
+      "id": "color-front-02",
+      "refs": [103],
+      "text": [
+        ["Point the lens forwards and the socket back."],
+        ["Vend linsen fremover og kontakten bakover."],
+        ["Направьте линзу вперёд, а разъём назад."],
+        ["Die Linse zeigt nach vorn, die Buchse nach hinten."]
+      ],
+      "eye": [1, 0.88, 0.84],
+      "optional": 2,
+      "only": [101, 102],
+      "pull": [
+        [
+          [103],
+          [139, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "color-front-lever",
+      "refs": [104],
+      "text": [
+        ["Slide the lever onto the axle.", "Push its small pin into the sensor foot."],
+        ["Tre spaken på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
+        ["Наденьте рычажок на ось.", "Вставьте его штифт в лапку датчика."],
+        ["Schiebe den Hebel auf die Achse.", "Drücke den kleinen Stift in den Sensorfuß."]
+      ],
+      "eye": [1, 0.75, 0.84],
+      "optional": 2,
+      "only": [101, 102, 103],
+      "pull": [
+        [
+          [104],
+          [117, 0, 0]
+        ]
+      ],
+      "arrows": [
+        [
+          [244.0, 0.875994, 108.070498],
+          [152.0, 0.875994, 108.070498]
+        ]
+      ]
+    },
+    {
+      "id": "color-front-plug",
+      "refs": [],
+      "text": [
+        ["Push the 25 cm cable into the colour sensor until it clicks.", "Run the cable upwards.", "Keep the other end loose."],
+        ["Trykk kabelen på 25 cm inn i fargesensoren til den klikker.", "Før kabelen oppover.", "La den andre enden være løs."],
+        ["Вставьте кабель длиной 25 см в датчик цвета до щелчка.", "Направьте кабель вверх.", "Второй конец оставьте свободным."],
+        ["Stecke das 25 cm lange Kabel in den Farbsensor, bis es klickt.", "Führe das Kabel nach oben.", "Lass das andere Ende lose."]
+      ],
+      "eye": [-0.75, -0.62, -1],
+      "optional": 2,
+      "only": [101, 102, 103, 104],
+      "routes": ["color-front-loose"]
+    },
+    {
+      "id": "color-front-03",
+      "refs": [],
+      "text": [
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide the mount onto the right axle, thick beam first, up to the white bent beam.", "Keep the cable above the tyre."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på høyre aksel med den tykke bjelken først, helt inn til den hvite vinkelbjelken.", "Hold kabelen over dekket."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте крепление на правую ось толстой балкой вперёд, до упора в белую изогнутую балку.", "Держите кабель над шиной."],
+        ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse, bis an den weißen Winkelbalken.", "Halte das Kabel über dem Reifen."]
+      ],
+      "eye": [1, -0.32, 1],
+      "optional": 2,
+      "join": [101, 102, 103, 104],
+      "whole": true,
+      "routes": ["color-front-loose"],
+      "pull": [
+        [
+          [101, 102, 103, 104],
+          [177, 0, 0]
+        ]
+      ]
+    },
+    {
+      "id": "color-front-wire",
+      "refs": [],
+      "text": [
+        ["Gyro already fitted? Pull its mast off first.", "Run the loose end back above the tyre.", "Plug the loose end into port 3."],
+        ["Er gyroen montert? Trekk av masten først.", "Før den løse enden bakover over dekket.", "Sett den løse enden i port 3."],
+        ["Гироскоп уже стоит? Сначала снимите его стойку.", "Проведите свободный конец назад над шиной.", "Подключите свободный конец к порту 3."],
+        ["Ist der Gyrosensor schon montiert? Zieh zuerst seinen Mast ab.", "Führe das lose Ende über dem Reifen nach hinten.", "Stecke das lose Ende in Anschluss 3."]
+      ],
+      "eye": [1, -0.68, -1],
+      "optional": 2,
+      "routes": ["color-front"],
+      "tags": [
+        [
+          "3",
+          [19.0, -196.583746, -224.777289],
+          0,
+          -66,
+          905
+        ]
+      ]
+    },
+    {
+      "id": "color-front-ready",
+      "refs": [],
+      "text": [
+        ["Put the gyro mast back if you took it off.", "Keep the cable clear of the lens and the turning tyre.", "To unplug the sensor later, slide its mount off first."],
+        ["Sett gyromasten på igjen hvis du tok den av.", "Hold kabelen unna linsen og dekket.", "Skal du koble fra sensoren senere, trekker du av holderen først."],
+        ["Верните стойку гироскопа, если снимали её.", "Кабель не должен закрывать линзу и задевать шину.", "Чтобы потом отсоединить датчик, сначала снимите его крепление с оси."],
+        ["Stecke den Gyromast wieder an, falls du ihn abgezogen hast.", "Das Kabel darf weder die Linse verdecken noch am Reifen schleifen.", "Zieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst."]
+      ],
+      "eye": [1, -0.46, 1],
+      "optional": 2,
+      "routes": ["color-front"]
+    }
+  ],
+  "illustrations": {
+    "color-front-plug": {"plugs": ["device"], "plugEyes": {"device": [-1.15, 1.05, 1]}},
+    "color-front-wire": {"plugs": ["port"]},
+    "color-front-lever": {
+      "mouths": [
+        [103, [140.0, 0.875994, 108.070498], [1, 0, 0]]
+      ]
+    },
+    "color-front-03": {
+      "mountedDepth": {
+        "axle": 17,
+        "parts": [102, 103, 104],
+        "size": [470, 230]
+      }
+    },
+    "color-front-02": {
+      "boxEye": [0.55, -0.45, -1],
+      "roll": 11
+    }
+  },
+  "leadTrays": {
+    "color-front-plug": [25, 1]
+  }
+}

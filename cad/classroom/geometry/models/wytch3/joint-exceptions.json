@@ -1,0 +1,14 @@
+[
+  {
+    "model": "wytch3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [198, 200],
+    "reason": "Author's pages 6-8, bearing and blade-join steps. 87082 is open across its transverse eye at Y=-244 Z=0 over X=-258..-238. The shaft 87083 passes through this bore. The checker treats the two side pins as continuous through the eye."
+  },
+  {
+    "model": "wytch3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [199, 200],
+    "reason": "Author's pages 6-8, bearing and blade-join steps. 87082 is open across its transverse eye at Y=-244 Z=0 over X=-238..-218. The shaft 87083 passes through this bore. The checker treats the two side pins as continuous through the eye. The stop at X=-220..-218 seats in the recess."
+  }
+]

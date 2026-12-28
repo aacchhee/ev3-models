@@ -1,0 +1,196 @@
+{
+  "title": ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"],
+  "lid": "99143",
+  "steps": [
+    {
+      "id": "batteries-start",
+      "text": [
+        [
+          "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.",
+          "Switch off the EV3.",
+          "If no module is fitted, go straight to step {batteries-right-wheel}."
+        ],
+        [
+          "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.",
+          "Slå av EV3.",
+          "Er ingen modul montert, går du rett til trinn {batteries-right-wheel}."
+        ],
+        [
+          "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.",
+          "Выключите EV3.",
+          "Если модулей нет, сразу переходите к шагу {batteries-right-wheel}."
+        ],
+        [
+          "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.",
+          "Schalte den EV3 aus.",
+          "Ist kein Modul montiert, gehe direkt zu Schritt {batteries-right-wheel}."
+        ]
+      ],
+      "eye": [-0.35, -1, -0.45],
+      "show": [73],
+      "arrows": [[[-50, -310, -88], [-50, -228, -88]]]
+    },
+    {
+      "id": "batteries-gyro",
+      "text": [
+        ["Only with the gyro: pull its mast straight out.", "Leave its cable plugged in for now.", "Take the mast off before charging too."],
+        ["Bare med gyro: Trekk masten rett ut.", "Kabelen blir sittende foreløpig.", "Ta av masten også før du lader."],
+        ["Только с гироскопом: снимите стойку, потянув её прямо наружу.", "Кабель пока не отсоединяйте.", "Снимайте стойку и перед зарядкой."],
+        ["Nur mit Gyrosensor: Ziehe den Mast gerade nach außen ab.", "Das Kabel bleibt vorerst stecken.", "Nimm den Mast auch vor dem Laden ab."]
+      ],
+      "eye": [-0.62, -0.62, -1],
+      "off": [[[401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412], [0, 5.724279, -197.917236]]],
+      "past": 95,
+      "handled": ["gyro"],
+      "tags": [["2", [-19, -196.58, -224.78], -110, -43, 905]],
+      "leads": {
+        "gyro": [[0, -245, -700], [-90, -200, -780], [-170, -100, -720], [-200, -60, -580], [-185, -80, -450], [-105, -150, -330]]
+      }
+    },
+    {
+      "id": "batteries-cables",
+      "text": [
+        ["Only with modules: unplug their cables from ports 1–4 and A.", "Cables B and C stay plugged in.", "The other modules stay on the robot."],
+        ["Bare med moduler: Trekk kablene deres ut av port 1–4 og A.", "Kabel B og C blir sittende.", "De andre modulene blir sittende på roboten."],
+        ["Только с модулями: отсоедините их кабели от портов 1–4 и A.", "Кабели B и C не отсоединяйте.", "Остальные модули остаются на роботе."],
+        ["Nur mit Modulen: Ziehe ihre Kabel aus den Anschlüssen 1–4 und A.", "Kabel B und C bleiben stecken.", "Die anderen Module bleiben am Roboter."]
+      ],
+      "eye": [-0.35, -1, -0.45],
+      "unplug": {"1": 902, "2": 905, "3": 906, "4": 903, "A": 4},
+      "tags": [
+        ["1", [-57, -196.58, -224.78], 0, -60, 902],
+        ["2", [-19, -196.58, -224.78], 0, -60, 905],
+        ["3", [19, -196.58, -224.78], 0, -60, 906],
+        ["4", [57, -196.58, -224.78], 0, -60, 903],
+        ["A", [-57, -204.62, 53.11], 0, -60, 4]
+      ]
+    },
+    {
+      "id": "batteries-right-wheel",
+      "text": [
+        ["Pull the right wheel off its axle. The white tooth comes with it.", "The axle stays in the motor."],
+        ["Trekk høyre hjul av akselen. Den hvite tannen følger med.", "Akselen blir sittende i motoren."],
+        ["Снимите правое колесо с оси вместе с белым зубцом.", "Ось остаётся в моторе."],
+        ["Ziehe das rechte Rad von der Achse. Der weiße Zahn kommt mit.", "Die Achse bleibt im Motor."]
+      ],
+      "eye": [0.59, -0.51, 1],
+      "off": [[[77, 78, 79], [130, 0, 0]]],
+      "past": 100
+    },
+    {
+      "id": "batteries-right-brace",
+      "text": [
+        ["Lift cable C a little.", "Pull the white brace straight out.", "A pin may stay in the EV3. That does not matter."],
+        ["Løft kabel C litt.", "Trekk det hvite staget rett ut.", "En pinne kan bli sittende i EV3. Det gjør ikke noe."],
+        ["Немного приподнимите кабель C.", "Снимите белую распорку, потянув её прямо наружу.", "Если штифт останется в EV3, это не страшно."],
+        ["Hebe Kabel C etwas an.", "Ziehe die weiße Strebe gerade nach außen ab.", "Ein Stift kann im EV3 stecken bleiben. Das macht nichts."]
+      ],
+      "eye": [1, -0.53, 0.86],
+      "off": [[[74, 75, 76], [110, 0, 0]]],
+      "past": 85,
+      "handled": ["C"],
+      "tags": [["C", [-1, -204.62, 53.11], -65, -60, 904]],
+      "leads": {
+        "C": [[61.7, -60.1, -272.0], [84.6, -140.3, -294.7], [155.1, -238.0, -209.9], [135.4, -266.5, -57.4], [131.1, -289.5, 63.9], [35.7, -235.3, 119.9]]
+      }
+    },
+    {
+      "id": "batteries-left-wheel",
+      "text": [
+        ["Pull the left wheel off its axle. The white tooth comes with it.", "The axle stays in the motor."],
+        ["Trekk venstre hjul av akselen. Den hvite tannen følger med.", "Akselen blir sittende i motoren."],
+        ["Снимите левое колесо с оси вместе с белым зубцом.", "Ось остаётся в моторе."],
+        ["Ziehe das linke Rad von der Achse. Der weiße Zahn kommt mit.", "Die Achse bleibt im Motor."]
+      ],
+      "eye": [-0.59, -0.51, 1],
+      "off": [[[83, 84, 85], [-130, 0, 0]]],
+      "past": 100
+    },
+    {
+      "id": "batteries-left-brace",
+      "text": [
+        ["Lift cable B a little.", "Pull the white brace straight out."],
+        ["Løft kabel B litt.", "Trekk det hvite staget rett ut."],
+        ["Немного приподнимите кабель B.", "Снимите белую распорку, потянув её прямо наружу."],
+        ["Hebe Kabel B etwas an.", "Ziehe die weiße Strebe gerade nach außen ab."]
+      ],
+      "eye": [-1, -0.53, 0.86],
+      "off": [[[80, 81, 82], [-110, 0, 0]]],
+      "past": 85,
+      "handled": ["B"],
+      "tags": [["B", [-29, -204.62, 53.11], 65, -60, 1]],
+      "leads": {
+        "B": [[-61.0, -60.4, -272.5], [-107.4, -140.2, -289.8], [-195.4, -235.4, -206.9], [-141.7, -268.2, -57.4], [-152.2, -254.7, 70.7], [-74.8, -225.3, 121.0]]
+      }
+    },
+    {
+      "id": "batteries-ev3",
+      "text": [
+        ["Hold the base down.", "Lift the EV3 straight up off the four pins.", "Cables B and C stay plugged in."],
+        ["Hold understellet nede.", "Løft EV3 rett opp fra de fire pinnene.", "Kabel B og C blir sittende."],
+        ["Придерживайте шасси.", "Поднимите EV3 прямо вверх с четырёх штифтов.", "Кабели B и C не отсоединяйте."],
+        ["Halte das Fahrgestell fest.", "Hebe den EV3 gerade nach oben von den vier Stiften ab.", "Kabel B und C bleiben stecken."]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "off": [[[73, 86], [0, -154.9, -4.5]]],
+      "tags": [["B", [-29, -359.5, 48.6], 52, 52, 1], ["C", [-1, -359.5, 48.6], -40, -66, 904]],
+      "leads": {
+        "B": [[-64.7, -58.7, -272.7], [-106.1, -119.8, -287.6], [-164.2, -208.3, -223.8], [-151.4, -332.7, -16.2], [-157.1, -382.5, 73.0], [-84.1, -371.3, 120.3]],
+        "C": [[66.1, -60.4, -273.7], [103.7, -116.1, -284.0], [138.0, -180.7, -220.2], [153.4, -329.2, -13.4], [154.7, -377.8, 73.5], [37.4, -371.9, 120.2]]
+      }
+    },
+    {
+      "id": "batteries-lid",
+      "text": [
+        ["Turn the EV3 over. Now the battery lid is free.", "Open it and put in six new AA batteries, or the rechargeable battery.", "Close it."],
+        ["Snu EV3. Nå er batterilokket fritt.", "Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.", "Lukk igjen."],
+        ["Переверните EV3. Теперь крышка батарейного отсека свободна.", "Откройте её и вставьте шесть новых батареек AA или аккумулятор.", "Закройте отсек."],
+        ["Drehe den EV3 um. Jetzt ist der Batteriedeckel frei.", "Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein.", "Schließe das Fach."]
+      ],
+      "eye": [-0.8, -0.75, -0.9],
+      "off": [[[86], [0, -95, 0]]],
+      "show": [73],
+      "ev3": {
+        "offset": [0, -230, 0],
+        "degrees": 180
+      },
+      "turned": true,
+      "arrows": [[[-92, -492, -160], [-92, -556, -160]], [[-92, -492, -10], [-92, -556, -10]], [[62, -492, -212], [62, -556, -212]]],
+      "leads": {
+        "B": [[-62, -56, -278], [-78, -80, -370], [-96, -160, -480], [-90, -270, -520], [-88, -360, -460], [-48, -392, -350], [-30, -392, -290]],
+        "C": [[62, -56, -278], [78, -80, -370], [96, -160, -480], [90, -270, -520], [60, -360, -460], [20, -392, -350], [2, -392, -290]]
+      }
+    },
+    {
+      "id": "batteries-back",
+      "text": [
+        [
+          "Put everything back in reverse order, from step {batteries-ev3} to step {batteries-gyro}.",
+          "Start with the EV3. Ports A–D face the forks.",
+          "Compare the cables with steps {left-cable} and {right-cable} and with the last step of each module."
+        ],
+        [
+          "Sett alt på plass igjen i omvendt rekkefølge, fra trinn {batteries-ev3} til trinn {batteries-gyro}.",
+          "Begynn med EV3. Portene A–D vender mot gaflene.",
+          "Sammenlign kablene med trinn {left-cable} og {right-cable} og med siste trinn for hver modul."
+        ],
+        [
+          "Соберите всё в обратном порядке, от шага {batteries-ev3} до шага {batteries-gyro}.",
+          "Начните с EV3. Порты A–D направлены к вилкам.",
+          "Сверьте кабели с шагами {left-cable} и {right-cable} и с последним шагом каждого модуля."
+        ],
+        [
+          "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt {batteries-ev3} bis Schritt {batteries-gyro}.",
+          "Beginne mit dem EV3. Die Anschlüsse A–D zeigen zu den Gabeln.",
+          "Vergleiche die Kabel mit den Schritten {left-cable} und {right-cable} und mit dem letzten Schritt jedes Moduls."
+        ]
+      ],
+      "eye": [-1, -0.57, 0.85],
+      "back": [[[73, 86], [0, -154.9, -4.5]]],
+      "leads": {
+        "B": [[-64.7, -58.7, -272.7], [-106.1, -119.8, -287.6], [-164.2, -208.3, -223.8], [-151.4, -332.7, -16.2], [-157.1, -382.5, 73.0], [-84.1, -371.3, 120.3]],
+        "C": [[66.1, -60.4, -273.7], [103.7, -116.1, -284.0], [138.0, -180.7, -220.2], [153.4, -329.2, -13.4], [154.7, -377.8, 73.5], [37.4, -371.9, 120.2]]
+      }
+    }
+  ]
+}

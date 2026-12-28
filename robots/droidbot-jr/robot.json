@@ -4,5 +4,7 @@
     "droidbot-jr"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/droidbot-jr/model.ldr"
+  "fitted": "A13",
+  "model": "cad/lessons/geometry/models/droidbot-jr/model.ldr",
+  "plan": "cad/lessons/geometry/models/droidbot-jr/plan.json"
 }

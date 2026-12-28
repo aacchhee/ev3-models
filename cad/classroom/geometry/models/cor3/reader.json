@@ -1,0 +1,1761 @@
+{
+  "kit": 45544,
+  "designer": "Michael Buss Andersen",
+  "cover": "cor3-adapted",
+  "source": "https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf",
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "credit": [
+    "Original design by Michael Buss Andersen · © 2020 EV3Lessons.com. Adaptation redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). CC BY-NC-SA 4.0.",
+    "Originaldesign av Michael Buss Andersen · © 2020 EV3Lessons.com. Tilpasning tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). CC BY-NC-SA 4.0.",
+    "Автор оригинала — Майкл Бусс Андерсен · © 2020 EV3Lessons.com. Адаптацию заново нарисовала Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). CC BY-NC-SA 4.0.",
+    "Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung von Brick Studio neu gezeichnet mit Teilen von LDraw.org (CC BY 2.0 und 4.0). CC BY-NC-SA 4.0."
+  ],
+  "intro": [
+    "Build the numbered adaptation. The original pages show a different drive and tool mount. Use one 45544 core set and build one tool at a time.",
+    "Bygg etter de nummererte tegningene. Originalsidene viser et annet drivverk og verktøyfeste. Bruk ett grunnsett 45544 og bygg ett verktøy om gangen.",
+    "Собирайте по пронумерованным рисункам. На страницах оригинала другой привод и крепление насадок. Используйте один набор 45544 и собирайте по одной насадке.",
+    "Baue nach den nummerierten Zeichnungen. Die Originalseiten zeigen einen anderen Antrieb und Werkzeughalter. Nutze ein Grundset 45544 und baue jeweils ein Werkzeug."
+  ],
+  "test": [
+    "Press Back immediately if anything binds or moves the wrong way. The bumper is checked only twice. Before a restart, switch off and set the arm to the 34° start mark.",
+    "Trykk Back straks hvis noe butter imot eller går feil vei. Støtfangeren sjekkes bare to ganger. Før ny start slår du av og stiller armen på startmerket på 34°.",
+    "При заедании или неверном движении сразу нажмите Back. Бампер проверяется лишь дважды. Перед повтором выключите питание и верните плечо на метку 34°.",
+    "Bei Klemmen oder falscher Bewegung sofort Back drücken. Der Stoßfänger wird nur zweimal geprüft. Vor dem Neustart ausschalten und den Arm auf die Startmarke bei 34° stellen."
+  ],
+  "needs": [
+    "Power off. Choose one tool. Collector 99–115 · Forks 116–131 · Hook 132–139. For a first build, skip removal.",
+    "Strøm av. Velg ett verktøy. Samler 99–115 · Gafler 116–131 · Krok 132–139. Hopp over demontering ved første bygging.",
+    "Питание выключено. Выберите одну насадку. Сборщик 99–115 · Вилки 116–131 · Крюк 132–139. При первой сборке пропустите демонтаж.",
+    "Strom aus. Wähle ein Werkzeug. Sammler 99–115 · Gabeln 116–131 · Haken 132–139. Beim ersten Bau entfällt der Abbau."
+  ],
+  "recheck": [
+    "Collector +26 · Forks +20 · Hook +5. Keep hands away from gear teeth. After stopping, the motors release. Support the tool before switching off.",
+    "Samler +26 · Gafler +20 · Krok +5. Hold fingrene unna tannhjulene. Motorene slipper etter stopp. Støtt verktøyet før du slår av.",
+    "Сборщик +26 · Вилки +20 · Крюк +5. Берегите пальцы от шестерён. После остановки моторы не удерживают насадку. Поддержите её перед выключением.",
+    "Sammler +26 · Gabeln +20 · Haken +5. Halte die Hände von den Zahnrädern fern. Nach dem Stopp lösen sich die Motorbremsen. Stütze das Werkzeug vor dem Ausschalten."
+  ],
+  "power": [
+    "Use the rechargeable battery of set 45544. Six AA batteries fit too. The EV3 and its battery count as one assembled unit in the parts box. Counting the battery separately adds one to each total.",
+    "Bruk det oppladbare batteriet fra 45544. Seks AA-batterier passer også. EV3 og batteriet telles som én enhet i delefeltet. Telles batteriet separat, øker hver sum med én.",
+    "Используйте аккумулятор из 45544. Шесть батареек AA тоже подходят. В рамке деталей блок EV3 и аккумулятор считаются одной сборкой. При отдельном подсчёте аккумулятора прибавьте единицу к каждому итогу.",
+    "Verwende den Akku aus 45544. Sechs AA-Batterien passen auch. Im Teilekasten zählen EV3 und Akku als eine Einheit. Zählst du den Akku einzeln, kommt pro Gesamtzahl ein Teil dazu."
+  ],
+  "start": [
+    "Core Set 45544 with rechargeable battery. A strip of tape to label one lead. Switch off. Build one tool at a time.",
+    "Grunnsett 45544 med oppladbart batteri. En teipbit til å merke én kabel. Slå av. Bygg ett verktøy om gangen.",
+    "Базовый набор 45544 с аккумулятором. Кусочек скотча для метки на проводе. Выключите питание. Собирайте по одной насадке.",
+    "Basis-Set 45544 mit Akku. Ein Klebestreifen zum Markieren eines Kabels. Strom aus. Baue jeweils ein Werkzeug."
+  ],
+  "view": [
+    "Route colours identify cables in the drawings. Loose loops are shortened in the intermediate views. Leave earlier parts and cables attached when a close-up hides them. The new forks replace the original dispenser. The collector and hook have different mounts.",
+    "Fargene skiller kablene på tegningene. Løse sløyfer er forkortet i mellomtrinnene. La monterte deler og kabler sitte i nærbildene. De nye gaflene erstatter den opprinnelige dispenseren. Samler og krok har andre fester.",
+    "Цвета различают кабели на схемах. На промежуточных шагах свободные петли показаны короче. На крупных планах оставляйте все детали и провода на месте. Новые вилки заменяют дозатор. Крепления сборщика и крюка изменены.",
+    "Farben unterscheiden die Kabel in den Zeichnungen. Lose Schlaufen sind in den Zwischenschritten verkürzt dargestellt. Lass verdeckte Teile und Kabel in Nahansichten montiert. Die neuen Gabeln ersetzen den Spender. Sammler und Haken haben andere Halterungen."
+  ],
+  "spares": [
+    [
+      "To keep all three tools assembled, add both items below.",
+      "For å ha alle tre verktøyene ferdigbygd trenger du begge tilleggene nedenfor.",
+      "Чтобы оставить все три насадки в сборе, добавьте обе позиции ниже.",
+      "Damit alle drei Werkzeuge zusammengebaut bleiben, brauchst du zusätzlich beide folgenden Posten."
+    ],
+    [
+      "6 half bushes (32123)",
+      "6 halvbøssinger (32123)",
+      "6 полувтулок (32123)",
+      "6 halbe Buchsen (32123)"
+    ],
+    [
+      "2 bent beams, 2 × 4 (32140)",
+      "2 vinkelbjelker, 2 × 4 (32140)",
+      "2 угловые балки 2 × 4 (32140)",
+      "2 Winkelbalken, 2 × 4 (32140)"
+    ]
+  ],
+  "gearSafety": [
+    "For the gear exercise, switch off and remove the entire tool. Use only the bare red sleeve as the input. Keep fingers off the teeth. Stop if it resists.",
+    "Til tannhjulsøvelsen må du slå av og ta av hele verktøyet. Drei bare på den frie røde hylsen. Hold fingrene unna tennene. Stopp ved motstand.",
+    "Для опыта с шестернями выключите питание и снимите всю насадку. Вращайте только свободную красную муфту. Не касайтесь зубьев. При сопротивлении остановитесь.",
+    "Für die Zahnradaufgabe schalte den EV3 aus und nimm das ganze Werkzeug ab. Drehe nur an der freien roten Hülse. Finger weg von den Zähnen. Bei Widerstand sofort stoppen."
+  ],
+  "preflight": [
+    "A scan cannot tell left from right.",
+    "En skanning skiller ikke venstre fra høyre.",
+    "Проверка не различает левый и правый моторы.",
+    "Der Scan erkennt links und rechts nicht."
+  ],
+  "kitNote": [
+    "One 45544 set covers any one tool with the base. Keeping all three tools assembled requires six extra half bushes (32123) and two 2×4 bent beams (32140).",
+    "Ett 45544-sett dekker basen og ett verktøy. Til alle tre samtidig trengs seks ekstra halvbøssinger (32123) og to 2×4-vinkelbjelker (32140).",
+    "Одного набора 45544 хватает на базу и одну насадку. Для всех трёх одновременно нужны ещё шесть полувтулок (32123) и два уголка 2×4 (32140).",
+    "Ein Set 45544 reicht für die Basis und ein Werkzeug. Für alle drei gleichzeitig brauchst du zusätzlich sechs Halbbuchsen (32123) und zwei 2×4-Winkelbalken (32140)."
+  ],
+  "steps": [
+    {
+      "text": [
+        "Start on the colour side and count from the rear, at the left of the 7L beam.\nPush short blue ends into 1, 3 and 4.\nPut black in 5, pointing out too.",
+        "Start på fargesiden og tell bakfra, fra venstre ende av 7L-bjelken.\nSett korte blå ender i 1, 3 og 4.\nSvart i 5 peker også ut.",
+        "Начните со стороны датчика цвета и считайте от левого, заднего конца балки 7L.\nВставьте короткие синие концы в 1, 3 и 4.\nЧёрный в 5 тоже направьте наружу.",
+        "Beginne auf der Farbseite und zähle vom hinteren Ende des 7L-Balkens links.\nStecke kurze blaue Enden in 1, 3 und 4.\nSchwarz in 5 zeigt ebenfalls nach außen."
+      ],
+      "parts": {
+        "32524-71": 1,
+        "6558-1": 3,
+        "2780-0": 1
+      },
+      "id": "inner-rail",
+      "page": 3,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-inner-rail.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the rear and front holes of the motor lug onto pins 1 and 3.\nThe red hub faces forward.",
+        "Skyv bakre og fremre hull i motorfestet på pinne 1 og 3.\nDet røde navet peker frem.",
+        "Наденьте крайние отверстия крепления мотора на штифты 1 и 3.\nКрасная ступица впереди.",
+        "Schiebe die äußeren Löcher der Motorlasche auf Stift 1 und 3.\nDie rote Nabe liegt vorn."
+      ],
+      "parts": {
+        "95658-15": 1
+      },
+      "id": "colour-drive",
+      "page": 3,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-drive.png"
+      ]
+    },
+    {
+      "text": [
+        "Inner white L on 4 and 5, short leg up.\nOuter L on the three blue tips, its corner on the front one, short leg up.",
+        "Indre hvit L på 4 og 5, kort arm opp.\nYtre L på de tre blå endene med hjørnet på den fremste, kort arm opp.",
+        "Внутренний белый уголок на 4 и 5, коротким концом вверх.\nВнешний на три синих конца, углом на передний, короткой стороной вверх.",
+        "Innerer weißer Winkel auf 4 und 5, kurzer Schenkel nach oben.\nÄußerer Winkel auf die drei blauen Enden, die Ecke auf das vordere, kurzer Schenkel nach oben."
+      ],
+      "parts": {
+        "32526-15": 2
+      },
+      "id": "outer-angles",
+      "page": 3,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-outer-angles.png"
+      ]
+    },
+    {
+      "text": [
+        "Build a separate T with the stem pointing back.\nPut black pins in its horizontal row, pointing out.",
+        "Bygg en løs T med stammen bakover.\nSett svarte pinner utover i den vannrette raden.",
+        "Соберите Т-деталь отдельно, ножкой назад.\nВставьте чёрные штифты наружу в горизонтальный ряд.",
+        "Baue ein separates T mit dem Fuß nach hinten.\nStecke schwarze Stifte nach außen in die waagerechte Reihe."
+      ],
+      "parts": {
+        "60484-0": 1,
+        "2780-0": 3
+      },
+      "id": "first-t-and-pins",
+      "page": 5,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-first-t-and-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Hang the red L on the rear two pins, cross hole down.\nFit the tall grey L to the front pin, its foot pointing back.",
+        "Heng den røde L-en på de to bakre pinnene med korshullet nederst.\nFest den høye grå L-en på fremste pinne med foten bakover.",
+        "На два задних штифта наденьте красный уголок крестовым отверстием внизу.\nНа передний поставьте серый уголок короткой стороной назад.",
+        "Hänge den roten Winkel mit dem Kreuzloch unten an die beiden hinteren Stifte.\nSetze den hohen grauen Winkel auf den vorderen Stift, den Fuß nach hinten."
+      ],
+      "parts": {
+        "32140-4": 1,
+        "32526-71": 1
+      },
+      "id": "first-tower",
+      "page": 4,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-first-tower.png"
+      ]
+    },
+    {
+      "text": [
+        "Push one long blue end from inside through the back hole of the grey foot.\nPush the other through the red L, just above its cross hole.\nPress the blue cross into that cross hole from outside.",
+        "Før den ene lange blå enden innenfra gjennom bakre hull i den grå foten.\nFør den andre gjennom den røde L-en, rett over krysshullet.\nTrykk det blå korset inn i krysshullet utenfra.",
+        "Изнутри вставьте один длинный синий конец в заднее отверстие короткой стороны серого уголка.\nВторой вставьте в красный уголок, сразу над крестовым отверстием.\nСнаружи вставьте синий крест в это крестовое отверстие.",
+        "Stecke ein langes blaues Ende von innen durch das hintere Loch im grauen Fuß.\nStecke das andere durch den roten Winkel, direkt über dem Kreuzloch.\nDrücke das blaue Kreuz von außen in dieses Kreuzloch."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "43093-1": 1
+      },
+      "id": "colour-tower-pins",
+      "page": 4,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-tower-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press all three round ends into the front white upright from inside.\nKeep the grey foot at the bottom. The short ends of both long pins stay free.",
+        "Trykk alle tre runde ender inn i den fremre hvite stolpen innenfra.\nHold den grå foten nederst. De korte endene av begge de lange pinnene skal være frie.",
+        "Изнутри вставьте все три круглых конца в переднюю белую стойку.\nКороткая сторона серого уголка внизу. Короткие концы обоих длинных штифтов остаются свободными.",
+        "Drücke alle drei runden Enden von innen in die vordere weiße Stütze.\nDer graue Fuß bleibt unten. Die kurzen Enden beider langen Stifte bleiben frei."
+      ],
+      "parts": {},
+      "id": "tower-mounting",
+      "page": 5,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-tower-mounting.png"
+      ]
+    },
+    {
+      "text": [
+        "Set the side aside.\nInsert the 4L axle fully into the red centre socket.\nLeave 3 studs outside.",
+        "Legg siden til side.\nSkyv 4L-akselen helt inn i det røde midthullet.\nLa 3 knotter stikke ut.",
+        "Отложите боковину.\nВставьте ось 4L до упора в красное центральное гнездо.\nОставьте снаружи 3 модуля.",
+        "Lege die Seite beiseite.\nSchiebe die 4L-Achse ganz in die rote Mittelbuchse.\nLass 3 Noppen herausragen."
+      ],
+      "parts": {
+        "99455-15": 1,
+        "3705-0": 1
+      },
+      "id": "medium-motor",
+      "page": 5,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-medium-motor.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the 12T double bevel up to the hub.\nLeave 2 studs free.",
+        "Skyv det doble koniske 12T-hjulet inn til navet.\nLa 2 knotter være frie.",
+        "Наденьте двойную коническую шестерню 12T до ступицы.\nОставьте 2 модуля свободными.",
+        "Schiebe das 12T-Doppelkegelrad bis zur Nabe.\nLass 2 Noppen frei."
+      ],
+      "parts": {
+        "32270-0": 1
+      },
+      "id": "drive-bevel",
+      "page": 5,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-drive-bevel.png"
+      ]
+    },
+    {
+      "text": [
+        "Stack the two thin triangles, points down.\nCentre the 3L axle through both front crosses.\nLeave 1 stud on each side.",
+        "Legg de tynne trekantene sammen med spissene ned.\nSentrer 3L-akselen gjennom begge fremre kors.\nLa 1 knott stikke ut på hver side.",
+        "Сложите два тонких треугольника вершинами вниз.\nВставьте ось 3L в передние кресты.\nОставьте по 1 модулю с обеих сторон.",
+        "Lege die dünnen Dreiecke mit den Spitzen nach unten zusammen.\nZentriere die 3L-Achse in beiden vorderen Kreuzen.\nLass je 1 Noppe frei."
+      ],
+      "parts": {
+        "99773-71": 2,
+        "4519-71": 1
+      },
+      "id": "triangular-bracket",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-triangular-bracket.png"
+      ]
+    },
+    {
+      "text": [
+        "Hang a black 2L from the axle by its cross.\nPut the short blue end in the centre just below the long row.",
+        "Heng en svart 2L på akselen etter korset.\nSett den korte blå enden i midten rett under den lange raden.",
+        "Подвесьте чёрную 2L крестом на ось.\nВставьте короткий синий конец в центр под длинным рядом.",
+        "Hänge einen schwarzen 2L am Kreuz auf die Achse.\nStecke das kurze blaue Ende mittig unter die lange Reihe."
+      ],
+      "parts": {
+        "60483-0": 1,
+        "6558-1": 1
+      },
+      "id": "touch-pins",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-touch-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the round hole of the second black 2L onto the blue pin.\nPoint its cross hole forward.",
+        "Skyv det runde hullet på den andre svarte 2L-bjelken over den blå pinnen.\nLa korshullet peke frem.",
+        "Наденьте вторую чёрную балку 2L круглым отверстием на синий штифт.\nНаправьте крестовое отверстие вперёд.",
+        "Schiebe das runde Loch des zweiten schwarzen 2L-Balkens auf den blauen Stift.\nRichte das Kreuzloch nach vorn."
+      ],
+      "parts": {
+        "60483-0": 1
+      },
+      "id": "button-rail",
+      "page": 6,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-button-rail.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the red 2L axle in the horizontal beam’s cross.\nFit the black pin in the lower hole of the hanging beam.",
+        "Sett den røde 2L-akselen i korset på den vannrette bjelken.\nSett den svarte pinnen i det nederste hullet på bjelken som henger ned.",
+        "Вставьте красную ось 2L в крест горизонтальной балки.\nВставьте чёрный штифт в нижнее отверстие свисающей балки.",
+        "Stecke die rote 2L-Achse ins Kreuz des waagerechten Balkens.\nStecke den schwarzen Stift ins untere Loch des hängenden Balkens."
+      ],
+      "parts": {
+        "32062-4": 1,
+        "2780-0": 1
+      },
+      "id": "button-pegs",
+      "page": 7,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-button-pegs.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the touch sensor onto all three ends together.\nThe red button faces forward.\nThe red axle enters the centre cross hole.",
+        "Skyv berøringssensoren inn på alle tre endene samtidig.\nDen røde knappen peker frem.\nDen røde akselen går inn i korshullet i midten.",
+        "Наденьте датчик касания сразу на все три конца.\nКрасная кнопка смотрит вперёд.\nКрасная ось входит в центральное крестовое отверстие.",
+        "Schiebe den Berührungssensor gleichzeitig auf alle drei Enden.\nDer rote Taster zeigt nach vorn.\nDie rote Achse greift ins mittlere Kreuzloch."
+      ],
+      "parts": {
+        "95648-15": 1
+      },
+      "id": "touch-sensor",
+      "page": 7,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-touch-sensor.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the 2L axle in the button and slide a bush onto it.\nPress gently and release. It must spring back.",
+        "Sett 2L-akselen i knappen og tre på en bøssing.\nTrykk forsiktig og slipp. Knappen skal fjære tilbake.",
+        "Вставьте ось 2L в кнопку и наденьте втулку.\nМягко нажмите и отпустите. Кнопка должна вернуться.",
+        "Stecke die 2L-Achse in den Taster und schiebe eine Buchse darauf.\nDrücke vorsichtig und lasse los. Die Taste muss zurückspringen."
+      ],
+      "parts": {
+        "32062-4": 1,
+        "3713-71": 1
+      },
+      "id": "bumper",
+      "page": 7,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-bumper.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn the bracket round so the button points right.\nInsert short blue ends in top holes 3 and 4 from the rear, and in the bottom hole.",
+        "Snu festet så knappen peker mot høyre.\nSett korte blå ender i øvre hull 3 og 4 bakfra og i det nederste hullet.",
+        "Поверните крепление кнопкой вправо.\nВставьте короткие синие концы в верхние отверстия 3 и 4 сзади и в нижнее отверстие.",
+        "Drehe den Halter so, dass der Taster nach rechts zeigt.\nStecke kurze blaue Enden oben in Loch 3 und 4 von hinten und unten ins letzte Loch."
+      ],
+      "parts": {
+        "6558-1": 3
+      },
+      "id": "colour-spacers",
+      "page": 8,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-spacers.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide one red 3L over both top pins and the axle.\nSlide one blue 3L onto the bottom pin, pointing forward.\nBlack pin in the middle of blue.",
+        "Tre en rød 3L over begge øvre pinner og akselen.\nTre en blå 3L på nederste pinne med enden frem.\nSvart pinne midt i blått.",
+        "Наденьте красную 3L на верхние штифты и ось.\nНаденьте синюю 3L на нижний штифт концом вперёд.\nЧёрный штифт в середину синей балки.",
+        "Schiebe einen roten 3L über beide oberen Stifte und die Achse.\nStecke einen blauen 3L nach vorn auf den unteren Stift.\nSchwarzer Stift in die Mitte von Blau."
+      ],
+      "parts": {
+        "32523-4": 1,
+        "32523-1": 1,
+        "2780-0": 1
+      },
+      "id": "sensor-links",
+      "page": 8,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-sensor-links.png"
+      ]
+    },
+    {
+      "text": [
+        "Add another 3L on each pair of pins.\nPut black pins in both free front holes.",
+        "Sett en 3L til på hvert pinnepar.\nSett svarte pinner i begge frie hull foran.",
+        "Поставьте ещё по 3L на каждую пару штифтов.\nВставьте чёрные штифты в свободные отверстия спереди.",
+        "Setze einen weiteren 3L auf jedes Stiftpaar.\nStecke schwarze Stifte in die freien Löcher vorn."
+      ],
+      "parts": {
+        "32523-4": 1,
+        "32523-1": 1,
+        "2780-0": 2
+      },
+      "id": "sensor-fork",
+      "page": 8,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-sensor-fork.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the colour sensor onto the pins with the windows down.\nLeave the top socket clear.",
+        "Press fargesensoren på pinnene med vinduene ned.\nHold kontakten på toppen fri.",
+        "Наденьте датчик цвета на штифты окошками вниз.\nОставьте верхний разъём свободным.",
+        "Drücke den Farbsensor mit den Fenstern nach unten auf die Stifte.\nHalte die obere Buchse frei."
+      ],
+      "parts": {
+        "95650-15": 1
+      },
+      "id": "colour-sensor",
+      "page": 9,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-sensor.png"
+      ]
+    },
+    {
+      "text": [
+        "Lift the rear of the triangles into the narrow slot under the medium motor.\nLine up the rear cross holes.",
+        "Løft bakenden av trekantene inn i sporet under den mellomstore motoren.\nStill de bakre korshullene på linje.",
+        "Поднимите заднюю часть треугольников в паз под средним мотором.\nСовместите задние крестовые отверстия.",
+        "Hebe die Dreiecke hinten in den Schlitz unter dem mittleren Motor.\nRichte die hinteren Kreuzlöcher aus."
+      ],
+      "parts": {},
+      "id": "dock-sensors",
+      "page": 9,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-dock-sensors.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a 3L axle through all four layers.\nBoth ends sit flush.",
+        "Skyv en 3L-aksel gjennom alle fire lagene.\nBegge ender skal ligge i flukt.",
+        "Проведите ось 3L через все четыре слоя.\nОба конца заподлицо.",
+        "Stecke eine 3L-Achse durch alle vier Lagen.\nBeide Enden schließen bündig ab."
+      ],
+      "parts": {
+        "4519-71": 1
+      },
+      "id": "lock-both-triangles",
+      "page": 9,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-lock-both-triangles.png"
+      ]
+    },
+    {
+      "text": [
+        "Power off. Colours trace the black leads, numbers name their EV3 ports.\nPlug 25 cm into the button, latch down, and let the lead hang.\nPlug 50 cm into the colour sensor, latch to the front, and loop it above.",
+        "Strøm av. Fargene skiller de svarte kablene, tallene er portene på EV3.\nKoble 25 cm til knappen med låsetappen ned, og la kabelen henge.\nKoble 50 cm til fargesensoren med låsetappen frem, og legg kabelen i en løkke over den.",
+        "Питание выключено. Цвета различают чёрные провода, цифры обозначают порты EV3.\nПодключите к кнопке провод 25 см защёлкой вниз и дайте ему свисать.\nПодключите к датчику цвета провод 50 см защёлкой вперёд и уложите петлёй сверху.",
+        "Strom aus. Farben unterscheiden die schwarzen Kabel, Zahlen nennen den EV3-Anschluss.\nStecke 25 cm mit der Rastnase nach unten am Taster ein und lass das Kabel hängen.\nStecke 50 cm mit der Rastnase nach vorn am Farbsensor ein und lege oben eine Schlaufe."
+      ],
+      "parts": {},
+      "id": "sensor-leads",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-sensor-leads.png"
+      ]
+    },
+    {
+      "text": [
+        "Plug the other 25 cm lead into the medium motor, latch up.\nMark this lead A with a strip of tape and loop it up on the button side.\nLeave all three ends loose, even when hidden later.",
+        "Koble den andre kabelen på 25 cm til den mellomstore motoren med låsetappen opp.\nMerk kabelen A med en teipbit og legg løkken opp på knappsiden.\nLa alle tre endene være løse også når de ikke vises senere.",
+        "Вставьте второй провод 25 см в средний мотор защёлкой вверх.\nПометьте кабель буквой A на кусочке скотча и поднимите петлю со стороны кнопки.\nОставьте все три конца свободными, даже когда их не видно на рисунках.",
+        "Stecke das zweite 25-cm-Kabel mit der Rastnase nach oben in den mittleren Motor.\nMarkiere das Kabel mit einem Klebestreifen als A und lege die Schlaufe auf der Tasterseite nach oben.\nLass alle drei Enden frei, auch wenn sie später ausgeblendet sind."
+      ],
+      "parts": {},
+      "id": "tool-lead",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-tool-lead.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay the colour side flat on the table, white L-beams down and both free blue pins up.\nLower the medium motor unit onto it, with the two side holes beside the gear on these pins.\nLet leads 1, 4 and A lie loose beside it.",
+        "Legg fargesiden flatt på bordet med de hvite L-bjelkene ned og begge de frie blå pinnene opp.\nSenk delen med den mellomstore motoren ned på den, med de to sidehullene ved tannhjulet på pinnene.\nLa kabel 1, 4 og A ligge løst ved siden av.",
+        "Положите боковину со стороны датчика цвета плашмя на стол, белыми уголками вниз, обоими свободными синими штифтами вверх.\nОпустите на неё узел со средним мотором, двумя боковыми отверстиями у шестерни на эти штифты.\nПровода 1, 4 и A пусть свободно лежат рядом.",
+        "Lege die Farbseite flach auf den Tisch, die weißen Winkel nach unten, beide freien blauen Stifte nach oben.\nSenke die Baugruppe mit dem mittleren Motor darauf, die beiden Seitenlöcher am Zahnrad auf diese Stifte.\nLass die Kabel 1, 4 und A lose daneben liegen."
+      ],
+      "parts": {},
+      "id": "first-side-and-rear-shaft",
+      "page": 5,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-first-side-and-rear-shaft.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the 5L axle down into the middle hole of the upper rear lug, one stud deep.\nLeave 4 studs free.",
+        "Trykk 5L-akselen ned i midthullet i det øvre festet bak, én knott dypt.\nLa 4 knotter være frie.",
+        "Вставьте ось 5L сверху в среднее отверстие верхней задней проушины на один модуль.\nОставьте 4 модуля свободными.",
+        "Drücke die 5L-Achse von oben ins mittlere Loch der oberen hinteren Lasche, eine Noppe tief.\nLass 4 Noppen frei."
+      ],
+      "parts": {
+        "32073-71": 1
+      },
+      "id": "rear-shaft",
+      "page": 12,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-shaft.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide three full bushes down onto this axle.\nLeave one stud for the second drive.",
+        "Tre tre hele bøssinger ned på akselen.\nLa én knott stå fri til den andre motoren.",
+        "Наденьте сверху на ось три полные втулки.\nОставьте один модуль для второго мотора.",
+        "Schiebe drei ganze Buchsen von oben auf die Achse.\nLass eine Noppe für den zweiten Motor frei."
+      ],
+      "parts": {
+        "3713-71": 3
+      },
+      "id": "rear-spacers",
+      "page": 12,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-spacers.png"
+      ]
+    },
+    {
+      "text": [
+        "Build the mirror side on the table, counting from the rear at the right.\nShort blue ends in holes 1, 3 and 4.\nBlack in 5, all long ends pointing out.",
+        "Bygg den andre siden speilvendt på bordet og tell bakfra, fra høyre.\nKorte blå ender i hull 1, 3 og 4.\nSvart i 5, alle lange ender utover.",
+        "Соберите вторую сторону на столе зеркально, считая от правого, заднего конца.\nКороткие синие концы в отверстия 1, 3 и 4.\nЧёрный в 5, все длинные концы наружу.",
+        "Baue die Gegenseite spiegelverkehrt auf dem Tisch und zähle vom hinteren Ende rechts.\nKurze blaue Enden in Loch 1, 3 und 4.\nSchwarz in 5, alle langen Enden nach außen."
+      ],
+      "parts": {
+        "32524-71": 1,
+        "6558-1": 3,
+        "2780-0": 1
+      },
+      "id": "second-rail",
+      "page": 14,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-second-rail.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the rear and front holes of the motor lug onto pins 1 and 3.\nThe red hub faces forward.",
+        "Skyv bakre og fremre hull i motorfestet på pinne 1 og 3.\nDet røde navet peker frem.",
+        "Наденьте крайние отверстия крепления мотора на штифты 1 и 3.\nКрасная ступица впереди.",
+        "Schiebe die äußeren Löcher der Motorlasche auf Stift 1 und 3.\nDie rote Nabe liegt vorn."
+      ],
+      "parts": {
+        "95658-15": 1
+      },
+      "id": "touch-drive",
+      "page": 13,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-touch-drive.png"
+      ]
+    },
+    {
+      "text": [
+        "Inner white L on 4 and 5, short leg up.\nOuter L on the three blue tips, its corner on the front one, short leg up.",
+        "Indre hvit L på 4 og 5, kort arm opp.\nYtre L på de tre blå endene med hjørnet på den fremste, kort arm opp.",
+        "Внутренний белый уголок на 4 и 5, коротким концом вверх.\nВнешний на три синих конца, углом на передний, короткой стороной вверх.",
+        "Innerer weißer Winkel auf 4 und 5, kurzer Schenkel nach oben.\nÄußerer Winkel auf die drei blauen Enden, die Ecke auf das vordere, kurzer Schenkel nach oben."
+      ],
+      "parts": {
+        "32526-15": 2
+      },
+      "id": "opposite-drive",
+      "page": 14,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-opposite-drive.png"
+      ]
+    },
+    {
+      "text": [
+        "Build a separate T with the stem pointing back.\nPut black pins in its horizontal row, pointing out.",
+        "Bygg en løs T med stammen bakover.\nSett svarte pinner utover i den vannrette raden.",
+        "Соберите Т-деталь отдельно, ножкой назад.\nВставьте чёрные штифты наружу в горизонтальный ряд.",
+        "Baue ein separates T mit dem Fuß nach hinten.\nStecke schwarze Stifte nach außen in die waagerechte Reihe."
+      ],
+      "parts": {
+        "60484-0": 1,
+        "2780-0": 3
+      },
+      "id": "second-t-and-pins",
+      "page": 11,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-second-t-and-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Hang the red L on the rear two pins, cross hole down.\nFit the tall grey L to the front pin, its foot pointing back.",
+        "Heng den røde L-en på de to bakre pinnene med korshullet nederst.\nFest den høye grå L-en på fremste pinne med foten bakover.",
+        "На два задних штифта наденьте красный уголок крестовым отверстием внизу.\nНа передний поставьте серый уголок короткой стороной назад.",
+        "Hänge den roten Winkel mit dem Kreuzloch unten an die beiden hinteren Stifte.\nSetze den hohen grauen Winkel auf den vorderen Stift, den Fuß nach hinten."
+      ],
+      "parts": {
+        "32140-4": 1,
+        "32526-71": 1
+      },
+      "id": "second-tower",
+      "page": 10,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-second-tower.png"
+      ]
+    },
+    {
+      "text": [
+        "Push one long blue end from inside through the back hole of the grey foot.\nPush the other through the red L, just above its cross hole.\nPress the blue cross into that cross hole from outside.",
+        "Før den ene lange blå enden innenfra gjennom bakre hull i den grå foten.\nFør den andre gjennom den røde L-en, rett over krysshullet.\nTrykk det blå korset inn i krysshullet utenfra.",
+        "Изнутри вставьте один длинный синий конец в заднее отверстие короткой стороны серого уголка.\nВторой вставьте в красный уголок, сразу над крестовым отверстием.\nСнаружи вставьте синий крест в это крестовое отверстие.",
+        "Stecke ein langes blaues Ende von innen durch das hintere Loch im grauen Fuß.\nStecke das andere durch den roten Winkel, direkt über dem Kreuzloch.\nDrücke das blaue Kreuz von außen in dieses Kreuzloch."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "43093-1": 1
+      },
+      "id": "touch-tower-pins",
+      "page": 10,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-touch-tower-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press all three round ends into the front white upright from inside.\nKeep the grey foot at the bottom. The short ends of both long pins stay free.",
+        "Trykk alle tre runde ender inn i den fremre hvite stolpen innenfra.\nHold den grå foten nederst. De korte endene av begge de lange pinnene skal være frie.",
+        "Изнутри вставьте все три круглых конца в переднюю белую стойку.\nКороткая сторона серого уголка внизу. Короткие концы обоих длинных штифтов остаются свободными.",
+        "Drücke alle drei runden Enden von innen in die vordere weiße Stütze.\nDer graue Fuß bleibt unten. Die kurzen Enden beider langen Stifte bleiben frei."
+      ],
+      "parts": {},
+      "id": "mount-second-tower",
+      "page": 10,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-mount-second-tower.png"
+      ]
+    },
+    {
+      "text": [
+        "On the table, slide the second 12T bevel all the way to the stop of the dark 4L axle.",
+        "På bordet skyver du det andre 12T-hjulet helt til stoppen på den mørke 4L-akselen.",
+        "На столе наденьте вторую шестерню 12T до упора на тёмную ось 4L.",
+        "Schiebe auf dem Tisch das zweite 12T-Kegelrad ganz bis zum Anschlag der dunklen 4L-Achse."
+      ],
+      "parts": {
+        "87083-72": 1,
+        "32270-0": 1
+      },
+      "id": "pinion",
+      "page": 17,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-pinion.png"
+      ]
+    },
+    {
+      "text": [
+        "Feed the free end out through the grey upright, second hole from the bottom.\nThe bevel stays inside.\nSlide a grey 16T gear on outside. It keeps the axle from falling out.",
+        "Før den frie enden ut gjennom den grå stolpen, andre hull nedenfra.\nDet koniske hjulet blir på innsiden.\nTre et grått 16T-hjul på utsiden. Det holder akselen på plass.",
+        "Выведите свободный конец наружу через второе снизу отверстие серой стойки.\nКоническая шестерня остаётся внутри.\nСнаружи наденьте серую шестерню 16T. Она не даст оси выпасть.",
+        "Führe das freie Ende durch das zweite Loch von unten der grauen Stütze nach außen.\nDas Kegelrad bleibt innen.\nSchiebe außen ein graues 16T-Rad auf. Es hält die Achse fest."
+      ],
+      "parts": {
+        "94925-71": 1
+      },
+      "id": "stopped-shaft",
+      "page": 17,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-stopped-shaft.png"
+      ]
+    },
+    {
+      "text": [
+        "Go back to the first side, still lying flat.\nLay lead 1 between the medium motor and the three bushes.\nLet its free end stick out at the rear. Leads 4 and A stay outside.",
+        "Gå tilbake til den første siden, som fortsatt ligger flatt.\nLegg kabel 1 mellom den mellomstore motoren og de tre bøssingene.\nLa den frie enden stikke ut bak. Kabel 4 og A skal være utenfor.",
+        "Вернитесь к первой боковине, которая всё ещё лежит плашмя.\nПроложите провод 1 между средним мотором и тремя втулками.\nСвободный конец пусть выходит сзади. Провода 4 и A остаются снаружи.",
+        "Nimm wieder die erste Seite, die noch flach liegt.\nLege Kabel 1 zwischen den mittleren Motor und die drei Buchsen.\nLass das freie Ende hinten herausstehen. Die Kabel 4 und A bleiben außen."
+      ],
+      "parts": {},
+      "id": "lead-between-drives",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-lead-between-drives.png"
+      ]
+    },
+    {
+      "text": [
+        "Lower the second side onto the first, white L-beams up.\nGuide the standing axle into the rear lug and both blue pins into the medium motor.\nTurn the 16T gear gently until the bevels mesh, then press the sides together.",
+        "Senk den andre siden ned på den første med de hvite L-bjelkene opp.\nFør den stående akselen inn i festet bak og begge de blå pinnene inn i den mellomstore motoren.\nDrei 16T-hjulet forsiktig til de koniske hjulene griper, og trykk sidene sammen.",
+        "Опустите вторую боковину на первую, белыми уголками вверх.\nНаправьте стоящую ось в заднюю проушину, а оба синих штифта в средний мотор.\nОсторожно поворачивайте шестерню 16T, пока конические шестерни не зацепятся, затем сожмите боковины.",
+        "Senke die zweite Seite mit den weißen Winkeln nach oben auf die erste.\nFühre die stehende Achse in die hintere Lasche und beide blauen Stifte in den mittleren Motor.\nDrehe das 16T-Rad vorsichtig, bis die Kegelräder greifen, und drücke die Seiten zusammen."
+      ],
+      "parts": {},
+      "id": "close-both-sides",
+      "page": 13,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-close-both-sides.png"
+      ]
+    },
+    {
+      "text": [
+        "Set the base upright again.\nFit one bush at the tip of the forward axle.\nLeave a small running gap so the bevels turn freely.",
+        "Sett understellet opp igjen.\nSett en bøssing ytterst på akselen foran.\nLa det være litt klaring så de koniske hjulene roterer fritt.",
+        "Снова поставьте основание прямо.\nНа кончик передней оси наденьте втулку.\nОставьте небольшой зазор, чтобы конические шестерни вращались свободно.",
+        "Stelle das Fahrgestell wieder aufrecht hin.\nSetze eine Buchse auf die Spitze der vorderen Achse.\nLass etwas Spiel, damit die Kegelräder frei laufen."
+      ],
+      "parts": {
+        "3713-71": 1
+      },
+      "id": "forward-bush",
+      "page": 17,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-forward-bush.png"
+      ]
+    },
+    {
+      "text": [
+        "Leave the base on the table and keep the leads clear.\nPinch both half bushes together with their crosses aligned.\nHold them between the bottom holes of the two black T pieces.",
+        "La understellet stå på bordet og hold kablene unna.\nKlem halvbøssingene sammen med korsene på linje.\nHold dem mellom de nederste hullene i de svarte T-delene.",
+        "Оставьте основание на столе и уберите провода в сторону.\nЗажмите пальцами обе полувтулки, совместив кресты.\nДержите их между нижними отверстиями чёрных Т-деталей.",
+        "Lass das Fahrgestell auf dem Tisch stehen und halte die Kabel frei.\nHalte die Halbbuchsen mit ausgerichteten Kreuzen zusammen.\nHalte sie zwischen die unteren Löcher der schwarzen T-Stücke."
+      ],
+      "parts": {
+        "32123b-14": 2
+      },
+      "id": "yellow-pair",
+      "page": 15,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-yellow-pair.png"
+      ]
+    },
+    {
+      "text": [
+        "Feed the 9L axle from the colour side through the grey upright and black T.\nSlide it through both half bushes before letting go.\nPush through the other side, leaving 2 studs free at each end.",
+        "Før 9L-akselen fra fargesiden gjennom den grå stolpen og den svarte T-delen.\nSkyv den gjennom begge halvbøssingene før du slipper.\nSkyv gjennom den andre siden med 2 knotter fri i hver ende.",
+        "Со стороны датчика цвета проденьте ось 9L через серую стойку и чёрную Т-деталь.\nОтпустите полувтулки, когда ось пройдёт через обе.\nПродвиньте ось через вторую сторону, оставив по 2 модуля снаружи.",
+        "Schiebe die 9L-Achse von der Farbseite durch die graue Stütze und das schwarze T.\nLass beide Halbbuchsen erst los, wenn die Achse hindurchgeht.\nSchiebe sie durch die Gegenseite und lass beidseits 2 Noppen frei."
+      ],
+      "parts": {
+        "60485-71": 1
+      },
+      "id": "transverse-output",
+      "page": 15,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-transverse-output.png"
+      ]
+    },
+    {
+      "text": [
+        "Add the other 16T gear above the first and mesh their teeth.\nOn the colour side, slide a black 3L beam onto the axle by its top hole.\nPush the long end of a blue pin through its bottom hole into the grey upright.",
+        "Sett det andre 16T-hjulet over det første så tennene griper inn.\nTre en svart 3L-bjelke inn på akselen på fargesiden med det øverste hullet.\nSkyv den lange enden av en blå pinne gjennom det nederste hullet og inn i den grå stolpen.",
+        "Наденьте вторую шестерню 16T над первой, зацепив зубья.\nСо стороны датчика цвета наденьте на ось чёрную балку 3L верхним отверстием.\nДлинный конец синего штифта вставьте через её нижнее отверстие в серую стойку.",
+        "Setze das zweite 16T-Rad über das erste und verzahne beide.\nSchiebe auf der Farbseite einen schwarzen 3L-Balken mit dem oberen Loch auf die Achse.\nStecke das lange Ende eines blauen Stifts durch das untere Loch in die graue Stütze."
+      ],
+      "parts": {
+        "94925-71": 1,
+        "32523-0": 1,
+        "6558-1": 1
+      },
+      "id": "outer-gear-pair",
+      "page": 16,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-outer-gear-pair.png"
+      ]
+    },
+    {
+      "text": [
+        "Push both red sleeves up to their internal dividers.\nLeave their outer sockets open.\nGently turn a sleeve. If the gears bind, ease both sleeves out a little.",
+        "Skyv begge røde hylser til skilleveggen inni.\nLa de ytre hullene være åpne.\nDrei forsiktig på en hylse. Går tannhjulene tregt, trekker du begge hylsene litt ut.",
+        "Наденьте красные муфты до внутренних перегородок.\nНаружные гнёзда оставьте свободными.\nОсторожно поверните муфту. Если шестерни идут туго, немного отодвиньте обе муфты.",
+        "Schiebe beide roten Hülsen bis zur inneren Trennwand.\nLass die äußeren Buchsen offen.\nDrehe vorsichtig eine Hülse. Laufen die Zahnräder schwer, ziehe beide Hülsen etwas nach außen."
+      ],
+      "parts": {
+        "59443-4": 2
+      },
+      "id": "output-sleeves",
+      "page": 16,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-output-sleeves.png"
+      ]
+    },
+    {
+      "text": [
+        "On each inner white L, push an axle pin into the hole just behind the corner.\nRound end in, cross out.",
+        "På hver indre hvite L trykker du en akselpinne inn i hullet rett bak hjørnet.\nRund ende inn, kors ut.",
+        "На каждом внутреннем белом уголке вставьте штифт с осью в отверстие сразу за углом.\nКруглым концом внутрь, крестом наружу.",
+        "Drücke an jedem inneren weißen Winkel einen Achsstift ins Loch direkt hinter der Ecke.\nRundes Ende nach innen, Kreuz nach außen."
+      ],
+      "parts": {
+        "43093-1": 2
+      },
+      "id": "front-axle-pins",
+      "page": 17,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-front-axle-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Put each red L on a blue cross, long leg forward and tip up.\nThe hole in the tip goes over the dark axle on the button side and over the long blue pin on the colour side.",
+        "Sett hver røde L på et blått kors med den lange armen frem og spissen opp.\nHullet i spissen går over den mørke akselen på knappsiden og over den lange blå pinnen på fargesiden.",
+        "Наденьте на каждый синий крест красный уголок длинной стороной вперёд, концом вверх.\nОтверстие на конце наденьте со стороны кнопки на тёмную ось, а со стороны датчика цвета на длинный синий штифт.",
+        "Stecke jeden roten Winkel mit langem Arm nach vorn auf ein blaues Kreuz, die Spitze nach oben.\nDas Loch in der Spitze gehört am Taster auf die dunkle Achse, am Farbsensor auf den langen blauen Stift."
+      ],
+      "parts": {
+        "32140-4": 2
+      },
+      "id": "two-short-arms",
+      "page": 17,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-two-short-arms.png"
+      ]
+    },
+    {
+      "text": [
+        "Put two black pins in the front two holes of each long horizontal leg, including the corner.",
+        "Sett to svarte pinner i de to fremste hullene i hver lange vannrette arm, også i hjørnet.",
+        "Вставьте по два чёрных штифта в два передних отверстия каждой длинной стороны, включая угол.",
+        "Setze zwei schwarze Stifte in die vorderen beiden Löcher jedes langen waagerechten Arms, auch in die Ecke."
+      ],
+      "parts": {
+        "2780-0": 4
+      },
+      "id": "front-block-pins",
+      "page": 18,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-front-block-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press a dark block onto each pair of pins.\nThe vertical cross hole goes at the front.",
+        "Press en mørk kloss på hvert pinnepar.\nDet loddrette korshullet skal være foran.",
+        "Наденьте тёмный блок на каждую пару штифтов.\nВертикальное крестовое отверстие впереди.",
+        "Drücke einen dunklen Block auf jedes Stiftpaar.\nDas senkrechte Kreuzloch liegt vorn."
+      ],
+      "parts": {
+        "42003-72": 2
+      },
+      "id": "front-support-blocks",
+      "page": 18,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-front-support-blocks.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn the base upside down, rear facing you.\nPlace one black № 1 block between the rear lugs of each large motor, cross facing back.\nUse step 48 to secure each side in turn.",
+        "Snu understellet opp ned med bakenden mot deg.\nLegg én svart blokk nr. 1 mellom de bakre festene på hver stor motor, med krysset bakover.\nFest én side om gangen som i trinn 48.",
+        "Переверните основание вверх дном, задом к себе.\nПоместите по одному чёрному блоку № 1 между задними проушинами каждого большого мотора, крестом назад.\nЗакрепите стороны по очереди по шагу 48.",
+        "Stelle das Fahrgestell auf den Kopf, das Heck zu dir.\nSetze je einen schwarzen Block Nr. 1 zwischen die hinteren Laschen jedes großen Motors, Kreuz nach hinten.\nSichere jede Seite einzeln wie in Schritt 48."
+      ],
+      "parts": {
+        "32013-0": 2
+      },
+      "id": "rear-lugs",
+      "page": 20,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-lugs.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the long blue ends through the outer lugs into the blocks.\nPut black pins in the outer lugs two holes forward.",
+        "Før lange blå ender gjennom de ytre festene og inn i klossene.\nSett svarte pinner i de ytre festene to hull lenger frem.",
+        "Вставьте длинные синие концы сквозь внешние проушины в блоки.\nУстановите чёрные штифты на два отверстия впереди снаружи.",
+        "Stecke die langen blauen Enden durch die äußeren Laschen in die Blöcke.\nSetze schwarze Stifte außen zwei Löcher weiter vorn ein."
+      ],
+      "parts": {
+        "6558-1": 2,
+        "2780-0": 2
+      },
+      "id": "rear-anchors",
+      "page": 20,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-anchors.png"
+      ]
+    },
+    {
+      "text": [
+        "Lay both frames flat with the long sides front to back.\nCounting from the rear, slide side holes 2 and 3 onto the pins.\nLeave the rear side hole empty.",
+        "Legg rammene flatt med langsidene i kjøreretningen.\nTell bakfra og skyv sidehull 2 og 3 inn på pinnene.\nLa det bakerste sidehullet stå tomt.",
+        "Положите обе рамки плашмя длинными сторонами вдоль корпуса.\nСчитая сзади, наденьте боковые отверстия 2 и 3 на штифты.\nЗаднее боковое отверстие оставьте пустым.",
+        "Lege beide Rahmen flach mit den langen Seiten in Fahrtrichtung.\nZähle von hinten und schiebe die seitlichen Löcher 2 und 3 auf die Stifte.\nLass das hintere Seitenloch frei."
+      ],
+      "parts": {
+        "64179-71": 2
+      },
+      "id": "side-frames",
+      "page": 20,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-side-frames.png"
+      ]
+    },
+    {
+      "text": [
+        "Build a caster on the table.\nSlide the long end of a blue pin into the round hole.\nLeave 1 stud free at each end.",
+        "Bygg et kulehjul på bordet.\nSkyv den lange enden av en blå pinne inn i rundhullet.\nLa 1 knott stikke ut på hver side.",
+        "Соберите шаровую опору отдельно.\nВставьте длинный конец синего штифта в круглое отверстие.\nОставьте по 1 модулю с обеих сторон.",
+        "Baue eine Kugelrolle auf dem Tisch.\nSchiebe das lange Ende eines blauen Stifts ins Rundloch.\nLass je 1 Noppe frei."
+      ],
+      "parts": {
+        "6536-71": 1,
+        "6558-1": 1
+      },
+      "id": "caster-yoke",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-caster-yoke.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the red blocks over the ends.\nThe vertical holes sit below the pin, one on each outer edge.",
+        "Sett de røde klossene på endene.\nDe loddrette hullene skal være under pinnen, ett på hver ytterkant.",
+        "Наденьте красные блоки на концы.\nВертикальные отверстия должны быть под штифтом, по одному с каждого внешнего края.",
+        "Setze die roten Blöcke auf die Enden.\nDie senkrechten Löcher sitzen unter dem Stift, je eines am äußeren Rand."
+      ],
+      "parts": {
+        "44809-4": 2
+      },
+      "id": "caster-red",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-caster-red.png"
+      ]
+    },
+    {
+      "text": [
+        "Insert one black pin in each lower hole, ends facing forward.",
+        "Sett en svart pinne i hvert nedre hull med endene frem.",
+        "Вставьте по чёрному штифту в нижние отверстия концами вперёд.",
+        "Stecke je einen schwarzen Stift mit dem Ende nach vorn in die unteren Löcher."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "id": "caster-pins",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-caster-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the cup onto the black pins from the front.\nThe opening faces down.",
+        "Tre koppen inn på de svarte pinnene forfra.\nÅpningen vender ned.",
+        "Надвиньте держатель на чёрные штифты спереди.\nОткрытая сторона внизу.",
+        "Schiebe die Schale von vorn auf die schwarzen Stifte.\nDie Öffnung zeigt nach unten."
+      ],
+      "parts": {
+        "92911-72": 1
+      },
+      "id": "caster-cup",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-caster-cup.png"
+      ]
+    },
+    {
+      "text": [
+        "Push a red 2L axle down through the grey block into the cup.\nStop flush with the top.",
+        "Skyv en rød 2L-aksel ned gjennom den grå klossen og inn i koppen.\nStopp i flukt med toppen.",
+        "Вставьте красную ось 2L сверху через серый блок в держатель.\nОстановитесь заподлицо с верхом.",
+        "Drücke eine rote 2L-Achse durch den grauen Block in die Schale.\nSie schließt oben bündig ab."
+      ],
+      "parts": {
+        "32062-4": 1
+      },
+      "id": "caster-lock",
+      "page": 23,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-caster-lock.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the round ends of two axle pins into the outer red holes.\nLower the black blocks over the crosses, paired holes towards the motors.",
+        "Sett de runde endene av to akselpinner i de ytterste røde hullene.\nSenk de svarte klossene over korsene med hullparene mot motorene.",
+        "Вставьте круглые концы двух штифтов с осью в крайние красные отверстия.\nОпустите на кресты чёрные блоки парами отверстий к моторам.",
+        "Stecke die runden Enden zweier Achsstifte in die äußeren roten Löcher.\nSetze die schwarzen Blöcke auf die Kreuze, die Lochpaare zu den Motoren."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "32291-0": 2
+      },
+      "id": "upper-blocks",
+      "page": 21,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-upper-blocks.png"
+      ]
+    },
+    {
+      "text": [
+        "Face the front of the bracket.\nPut a black pin in each top hole and a blue axle pin below it.\nBoth cross ends point forward.",
+        "Se på festet forfra.\nSett en svart pinne i hvert øvre hull og en blå akselpinne under.\nBegge korsendene peker fremover.",
+        "Посмотрите на крепление спереди.\nВ верхние отверстия вставьте чёрные штифты, под ними — синие штифты с осью.\nОба креста смотрят вперёд.",
+        "Schau von vorn auf den Halter.\nSetze oben je einen schwarzen Stift ein, darunter einen blauen Achsstift.\nBeide Kreuzenden zeigen nach vorn."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "2780-0": 2
+      },
+      "id": "rear-pegs",
+      "page": 21,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-pegs.png"
+      ]
+    },
+    {
+      "text": [
+        "Keep the base upside down. Turn the caster over so the cup opens upwards.\nSlide it in from behind. Blue crosses enter the black blocks and black pins enter the motor lugs.",
+        "Hold understellet opp ned. Snu kulehjulet så koppen er åpen oppover.\nSkyv det inn bakfra. Blå kors går i de svarte klossene og svarte pinner i motorfestene.",
+        "Держите основание вверх дном. Переверните шаровую опору отверстием вверх.\nЗадвиньте её сзади. Синие кресты входят в чёрные блоки, чёрные штифты в проушины моторов.",
+        "Lass das Fahrgestell auf dem Kopf. Drehe die Kugelhalterung um, die Öffnung nach oben.\nSchiebe sie von hinten ein. Blaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen."
+      ],
+      "parts": {},
+      "id": "install-caster",
+      "page": 23,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-install-caster.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the steel ball down into the open cup.\nCheck it rolls freely.",
+        "Trykk stålkulen ned i den åpne koppen.\nSjekk at den ruller fritt.",
+        "Вставьте стальной шар сверху в открытый держатель.\nУбедитесь, что он свободно вращается.",
+        "Drücke die Stahlkugel von oben in die offene Schale.\nPrüfe, ob sie frei rollt."
+      ],
+      "parts": {
+        "99948-383": 1
+      },
+      "id": "ball",
+      "page": 22,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-ball.png"
+      ]
+    },
+    {
+      "text": [
+        "Set the base upright with the rear facing you.\nClick 35 cm leads into both large motors, latch up.\nCurve them outwards beyond the rigid plugs.",
+        "Sett understellet riktig vei med bakenden mot deg.\nKlikk kabler på 35 cm inn i begge store motorer med låsetappen opp.\nBøy dem utover etter de stive pluggene.",
+        "Поставьте основание задней стороной к себе, шариком вниз.\nВставьте провода 35 см в оба больших мотора защёлкой вверх до щелчка.\nОтведите их в стороны, не сгибая штекеры.",
+        "Stelle das Fahrgestell aufrecht mit dem Heck zu dir.\nLass 35-cm-Kabel mit der Rastnase nach oben in beide großen Motoren einrasten.\nFühre sie erst hinter den festen Steckern nach außen."
+      ],
+      "parts": {},
+      "id": "drive-leads",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-drive-leads.png"
+      ]
+    },
+    {
+      "text": [
+        "Make a separate rear bridge.\nPut a № 6 elbow at each end of a 5L axle.",
+        "Bygg bakbroen separat.\nSett en vinkel nr 6 i hver ende av en 5L-aksel.",
+        "Соберите заднюю перемычку отдельно.\nНа концы оси 5L наденьте уголки № 6.",
+        "Baue die hintere Brücke separat.\nStecke auf jedes Ende einer 5L-Achse einen Winkel № 6."
+      ],
+      "parts": {
+        "32073-71": 1,
+        "32014-0": 2
+      },
+      "id": "rear-bridge",
+      "page": 25,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-bridge.png"
+      ]
+    },
+    {
+      "text": [
+        "Cross ends of the tan pins go down into the elbows, round ends up.",
+        "Sett de beige korsendene ned i vinklene med de runde endene opp.",
+        "Вставьте бежевые штифты крестом вниз, круглым концом вверх.",
+        "Setze die beigen Stifte mit dem Kreuz nach unten ein, die runden Enden zeigen nach oben."
+      ],
+      "parts": {
+        "6562-19": 2
+      },
+      "id": "tan-supports",
+      "page": 26,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-tan-supports.png"
+      ]
+    },
+    {
+      "text": [
+        "With the tan pins up, push the long blue ends through from the front.\nThe short ends point towards the motors.",
+        "Hold de beige pinnene opp og skyv de lange blå endene gjennom forfra.\nDe korte endene peker mot motorene.",
+        "Держите бежевые штифты вверх и вставьте длинные синие концы спереди.\nКороткие концы смотрят к моторам.",
+        "Halte die beigen Stifte nach oben und schiebe die langen blauen Enden von vorn durch.\nDie kurzen Enden zeigen zu den Motoren."
+      ],
+      "parts": {
+        "6558-1": 2
+      },
+      "id": "bridge-pins",
+      "page": 25,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-bridge-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn to the back and slide a grey sleeve onto each long end.\nPut a black pin in the free end of each sleeve.",
+        "Snu til baksiden og skyv en grå hylse på hver lange ende.\nSett en svart pinne i den frie enden av hver hylse.",
+        "Поверните задней стороной к себе и наденьте серые муфты на длинные концы.\nВ свободные концы муфт вставьте чёрные штифты.",
+        "Drehe die Rückseite zu dir und schiebe eine graue Hülse auf jedes lange Ende.\nSetze einen schwarzen Stift ins freie Ende jeder Hülse."
+      ],
+      "parts": {
+        "62462-71": 2,
+        "2780-0": 2
+      },
+      "id": "rear-sleeves",
+      "page": 25,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-sleeves.png"
+      ]
+    },
+    {
+      "text": [
+        "Attach the upright frame at its two top corners.\nThe two short blue ends face away from the frame.",
+        "Fest den stående rammen i begge øvre hjørner.\nDe to korte blå endene peker vekk fra rammen.",
+        "Закрепите вертикальную рамку за два верхних угла.\nДва коротких синих конца направлены от рамки.",
+        "Befestige den senkrechten Rahmen an den oberen Ecken.\nDie beiden kurzen blauen Enden zeigen vom Rahmen weg."
+      ],
+      "parts": {
+        "64179-71": 1
+      },
+      "id": "bridge-frame",
+      "page": 26,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-bridge-frame.png"
+      ]
+    },
+    {
+      "text": [
+        "Feed only lead 1 up through the opening behind the 5L axle.\nCheck that the plugs of leads B and C sit straight.\nPress the short blue ends into the top rear motor holes.",
+        "Før bare kabel 1 opp gjennom åpningen bak 5L-akselen.\nKjenn at pluggene på kabel B og C sitter rett.\nTrykk de korte blå endene inn i de øverste hullene bak på motorene.",
+        "Проведите вверх через проём за осью 5L только провод 1.\nПроверьте, что штекеры проводов B и C стоят прямо.\nВставьте короткие синие концы в верхние задние отверстия моторов.",
+        "Führe nur Kabel 1 durch die Öffnung hinter der 5L-Achse nach oben.\nPrüfe, ob die Stecker von Kabel B und C gerade sitzen.\nDrücke die kurzen blauen Enden in die oberen hinteren Motorlöcher."
+      ],
+      "parts": {},
+      "id": "install-back-frame",
+      "page": 26,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-install-back-frame.png"
+      ]
+    },
+    {
+      "text": [
+        "Under the frame put a black pin in the centre.\nPut the short ends of the long blue pins in the two outer holes.",
+        "Sett en svart pinne midt under rammen.\nSett kortendene på de lange blå pinnene i de to ytterste hullene.",
+        "Снизу вставьте чёрный штифт в центр рамки.\nВставьте длинные синие штифты короткими концами в два крайних отверстия.",
+        "Stecke unten mittig einen schwarzen Stift in den Rahmen.\nStecke die langen blauen Stifte mit den kurzen Enden in die beiden äußeren Löcher."
+      ],
+      "parts": {
+        "2780-0": 1,
+        "6558-1": 2
+      },
+      "id": "bar-pins",
+      "page": 24,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-bar-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Centre the 13L beam under the three pins.\nBoth blue tips must project below it.",
+        "Sentrer 13L-bjelken under de tre pinnene.\nBegge blå spisser skal stikke ut på undersiden.",
+        "Установите балку 13L по центру на три штифта.\nСиние концы должны выступать снизу.",
+        "Zentriere den 13L-Balken unter den drei Stiften.\nBeide blauen Spitzen müssen unten herausragen."
+      ],
+      "parts": {
+        "41239-71": 1
+      },
+      "id": "rear-bar",
+      "page": 24,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rear-bar.png"
+      ]
+    },
+    {
+      "text": [
+        "On the outer edge of each flat frame, push a black pin up into the rear corner hole.\nPush a round blue end into the second hole from the back, cross down.\nPut black pins one hole in from the ends of the 13L beam.",
+        "Trykk en svart pinne opp i hullet i bakre hjørne på ytterkanten av hver flat ramme.\nSkyv en rund blå ende opp i det andre hullet bakfra med korset ned.\nSett svarte pinner i det andre hullet fra hver ende på 13L-bjelken.",
+        "Снизу вставьте чёрный штифт в заднее угловое отверстие на внешней стороне каждой рамки.\nВо второе отверстие сзади вставьте снизу круглый синий конец, крестом вниз.\nПоставьте чёрные штифты во вторые отверстия от концов балки на 13 отверстий.",
+        "Drücke am Außenrand jedes flachen Rahmens von unten einen schwarzen Stift in das hintere Eckloch.\nSchiebe ein rundes blaues Ende von unten in das zweite Loch von hinten, Kreuz nach unten.\nStecke schwarze Stifte ins zweite Loch von jedem Ende des 13L-Balkens."
+      ],
+      "parts": {
+        "43093-1": 2,
+        "2780-0": 4
+      },
+      "id": "guard-pins",
+      "page": 23,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-guard-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press each white bend up onto all four ends.\nThe long leg follows the rear bar.",
+        "Trykk hver hvite vinkel opp på alle fire ender.\nDen lange armen følger bakbjelken.",
+        "Наденьте снизу каждый белый уголок сразу на четыре конца.\nДлинное плечо вдоль задней балки.",
+        "Drücke jeden weißen Winkel von unten auf alle vier Enden.\nDer lange Schenkel folgt dem hinteren Balken."
+      ],
+      "parts": {
+        "32009-15": 2
+      },
+      "id": "lower-corners",
+      "page": 23,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-lower-corners.png"
+      ]
+    },
+    {
+      "text": [
+        "On the button side slide an 8L axle through the motor hub until flush inside.\nFit a full bush against the hub.",
+        "På knappsiden skyver du en 8L-aksel gjennom motornavet til den flukter på innsiden.\nSett en hel bøssing mot navet.",
+        "Со стороны кнопки вставьте ось 8L в ступицу мотора заподлицо с внутренней стороной.\nНаденьте полную втулку вплотную к ступице.",
+        "Schiebe auf der Tasterseite eine 8L-Achse innen bündig durch die Motornabe.\nSetze eine ganze Buchse an die Nabe."
+      ],
+      "parts": {
+        "3707-0": 1,
+        "3713-71": 1
+      },
+      "id": "button-side-axle",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-button-side-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Seat the tyre evenly around the rim.\nThe face marked ✓ goes towards the motor.",
+        "Legg dekket jevnt rundt felgen.\nSiden med ✓ skal vende mot motoren.",
+        "Ровно наденьте шину на обод.\nСторона со знаком ✓ обращена к мотору.",
+        "Ziehe den Reifen gleichmäßig auf die Felge.\nDie mit ✓ markierte Seite zeigt zum Motor."
+      ],
+      "parts": {
+        "56908-71": 1,
+        "41897-0": 1
+      },
+      "id": "first-tyre",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-first-tyre.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the wheel against the inner bush, then add the outer bush.\nLeave 1 stud of axle free for the bearing.",
+        "Skyv hjulet inn til den indre bøssingen og sett på den ytre.\nLa 1 knott av akselen stå fri til lageret.",
+        "Прижмите колесо к внутренней втулке и наденьте внешнюю.\nОставьте 1 модуль оси для опоры.",
+        "Schiebe das Rad bis zur inneren Buchse und füge die äußere an.\nLass 1 Noppe der Achse für das Lager frei."
+      ],
+      "parts": {
+        "3713-71": 1
+      },
+      "id": "first-outer-bush",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-first-outer-bush.png"
+      ]
+    },
+    {
+      "text": [
+        "On the colour side insert the second 8L axle flush inside the hub.\nAdd the inner bush.",
+        "På fargesiden setter du den andre 8L-akselen i flukt med innsiden av navet.\nSett på den indre bøssingen.",
+        "Со стороны датчика цвета вставьте вторую ось 8L заподлицо с внутренним краем ступицы.\nДобавьте внутреннюю втулку.",
+        "Setze auf der Farbseite die zweite 8L-Achse innen bündig in die Nabe.\nSchiebe die innere Buchse auf."
+      ],
+      "parts": {
+        "3707-0": 1,
+        "3713-71": 1
+      },
+      "id": "colour-side-axle",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-side-axle.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the second tyre.\nThe face marked ✓ goes towards the motor.",
+        "Monter det andre dekket.\nSiden med ✓ skal vende mot motoren.",
+        "Наденьте вторую шину.\nСторона со знаком ✓ обращена к мотору.",
+        "Ziehe den zweiten Reifen auf.\nDie mit ✓ markierte Seite zeigt zum Motor."
+      ],
+      "parts": {
+        "56908-71": 1,
+        "41897-0": 1
+      },
+      "id": "second-tyre",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-second-tyre.png"
+      ]
+    },
+    {
+      "text": [
+        "Push the wheel against the inner bush, then add the outer bush.\nLeave 1 stud of axle free for the bearing.",
+        "Skyv hjulet inn til den indre bøssingen og sett på den ytre.\nLa 1 knott av akselen stå fri til lageret.",
+        "Прижмите колесо к внутренней втулке и наденьте внешнюю.\nОставьте 1 модуль оси для опоры.",
+        "Schiebe das Rad bis zur inneren Buchse und füge die äußere an.\nLass 1 Noppe der Achse für das Lager frei."
+      ],
+      "parts": {
+        "3713-71": 1
+      },
+      "id": "second-outer-bush",
+      "page": 31,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-second-outer-bush.png"
+      ]
+    },
+    {
+      "text": [
+        "On the outer edge of each frame, find the last two holes towards the front.\nPush black pins up into both, including the front corner.",
+        "Finn de to siste hullene mot fronten på ytterkanten av hver ramme.\nTrykk svarte pinner opp i begge, også i fremre hjørne.",
+        "Найдите на внешней стороне каждой рамки два последних отверстия спереди.\nВставьте снизу чёрные штифты в оба, включая передний угол.",
+        "Suche am Außenrand jedes Rahmens die letzten beiden Löcher vorn.\nDrücke von unten schwarze Stifte in beide, auch an der vorderen Ecke."
+      ],
+      "parts": {
+        "2780-0": 4
+      },
+      "id": "rail-pins",
+      "page": 27,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rail-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Fit the grey 7L rails beneath the pins.\nLeave one hole behind the rear pin and three ahead of the front pin.",
+        "Fest de grå 7L-skinnene under pinnene.\nLa ett hull stå fritt bak bakerste pinne og tre foran fremste pinne.",
+        "Установите снизу серые рейки 7L.\nЗа задним штифтом оставьте одно отверстие, перед передним три.",
+        "Setze die grauen 7L-Schienen unten auf.\nLass hinter dem hinteren Stift ein Loch und vor dem vorderen drei Löcher frei."
+      ],
+      "parts": {
+        "32524-71": 2
+      },
+      "id": "side-rails",
+      "page": 27,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-side-rails.png"
+      ]
+    },
+    {
+      "text": [
+        "Put a black pin down through the front hole of each rail.\nLeave the top halves free.",
+        "Sett en svart pinne ned i det fremste hullet på hver skinne.\nLa øvre halvdel stå fri.",
+        "Вставьте чёрные штифты сверху в передние отверстия реек.\nОставьте верхние половины свободными.",
+        "Stecke je einen schwarzen Stift von oben ins vordere Loch jeder Schiene.\nDie obere Hälfte bleibt frei."
+      ],
+      "parts": {
+        "2780-0": 2
+      },
+      "id": "rail-tip-pins",
+      "page": 27,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rail-tip-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "On the front of each rail attach a black 2L beam by its round hole.\nIts cross hole projects forward.",
+        "Fest en svart 2L-bjelke med rundhullet oppå fremre ende av hver skinne.\nKorshullet stikker frem.",
+        "Сверху на передние концы реек закрепите чёрные балки 2L круглыми отверстиями.\nКрестовые отверстия выступают вперёд.",
+        "Befestige oben am vorderen Ende jeder Schiene einen schwarzen 2L-Balken am Rundloch.\nDas Kreuzloch ragt nach vorn."
+      ],
+      "parts": {
+        "60483-0": 2
+      },
+      "id": "rail-tips",
+      "page": 27,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-rail-tips.png"
+      ]
+    },
+    {
+      "text": [
+        "Insert a short red axle upwards into each front grey block.\nLeave one stud below.",
+        "Sett en kort rød aksel opp i hver grå kloss foran.\nLa én knott stikke ut under.",
+        "Снизу вставьте короткие красные оси в передние серые блоки.\nОставьте снизу по одному модулю.",
+        "Schiebe eine kurze rote Achse von unten in jeden vorderen grauen Block.\nLass unten eine Noppe frei."
+      ],
+      "parts": {
+        "32062-4": 2
+      },
+      "id": "upper-post-axles",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-upper-post-axles.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide a № 2 connector over each red end.\nThe round holes face out towards the wheels.",
+        "Skyv en kobling nr 2 over hver rød ende.\nDe runde hullene vender ut mot hjulene.",
+        "На красные концы наденьте соединители № 2.\nКруглые отверстия смотрят наружу, к колёсам.",
+        "Schiebe einen Verbinder № 2 auf jedes rote Ende.\nDie runden Löcher zeigen nach außen zu den Rädern."
+      ],
+      "parts": {
+        "32034-0": 2
+      },
+      "id": "front-pillars",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-front-pillars.png"
+      ]
+    },
+    {
+      "text": [
+        "Push four red 2L axles up from below, one per post and rail tip.\nLeave one stud pointing down on each.",
+        "Skyv fire røde 2L-aksler opp nedenfra, én i hver stolpe og skinnespiss.\nLa én knott stikke ned på hver.",
+        "Вставьте четыре красные оси 2L снизу вверх в стойки и концы реек.\nОставьте по одному модулю снизу.",
+        "Schiebe vier rote 2L-Achsen von unten in die Pfosten und Schienenenden.\nLass jeweils eine Noppe nach unten herausragen."
+      ],
+      "parts": {
+        "32062-4": 4
+      },
+      "id": "lower-post-axles",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-lower-post-axles.png"
+      ]
+    },
+    {
+      "text": [
+        "Slide the round middle bearing onto the button-side axle.",
+        "Tre det runde midtlageret på akselen på knappsiden.",
+        "Наденьте опору центральным круглым отверстием на ось со стороны кнопки.",
+        "Schiebe das runde Mittellager auf die Achse der Tasterseite."
+      ],
+      "parts": {
+        "32184-0": 1
+      },
+      "id": "button-side-bearing",
+      "page": 30,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-button-side-bearing.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two blue cross ends up into its outer holes, round tips down.",
+        "Skyv to blå korsender opp i de ytre hullene, med runde spisser ned.",
+        "Вставьте два синих штифта в крайние отверстия крестами вверх, круглыми концами вниз.",
+        "Drücke zwei blaue Kreuzenden nach oben in die äußeren Löcher, runde Spitzen nach unten."
+      ],
+      "parts": {
+        "43093-1": 2
+      },
+      "id": "button-bearing-pins",
+      "page": 30,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-button-bearing-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the white guard up onto both red axles and both blue pins together.\nIts short end turns towards the centre at the front.",
+        "Trykk den hvite skjermen opp på begge røde aksler og begge blå pinner samtidig.\nDen korte enden vender inn mot midten foran.",
+        "Снизу надвиньте белое ограждение одновременно на две красные оси и два синих штифта.\nКороткий конец спереди направлен к центру.",
+        "Drücke den weißen Schutzbügel gleichzeitig von unten auf beide roten Achsen und blauen Stifte.\nDas kurze Ende biegt vorn zur Mitte ab."
+      ],
+      "parts": {
+        "32009-15": 1
+      },
+      "id": "button-side-guard",
+      "page": 30,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-button-side-guard.png"
+      ]
+    },
+    {
+      "text": [
+        "On the colour side slide the other bearing onto the axle.",
+        "Tre det andre lageret på akselen på fargesiden.",
+        "Со стороны датчика цвета наденьте вторую опору на ось.",
+        "Setze auf der Farbseite das zweite Lager auf die Achse."
+      ],
+      "parts": {
+        "32184-0": 1
+      },
+      "id": "colour-side-bearing",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-side-bearing.png"
+      ]
+    },
+    {
+      "text": [
+        "Push two blue cross ends up into its outer holes, round tips down.",
+        "Skyv to blå korsender opp i de ytre hullene, med runde spisser ned.",
+        "Вставьте два синих штифта в крайние отверстия крестами вверх, круглыми концами вниз.",
+        "Drücke zwei blaue Kreuzenden nach oben in die äußeren Löcher, runde Spitzen nach unten."
+      ],
+      "parts": {
+        "43093-1": 2
+      },
+      "id": "colour-bearing-pins",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-bearing-pins.png"
+      ]
+    },
+    {
+      "text": [
+        "Press the second white guard up onto all four ends.\nRoll the base gently through one full wheel turn on the floor.\nIf a tyre rubs, press that wheel’s frame and guard fully onto their pins.",
+        "Trykk den andre hvite skjermen opp på alle fire endene.\nRull understellet forsiktig én hel hjulomdreining på gulvet.\nSubber et dekk, trykker du rammen og skjermen ved hjulet helt inn på pinnene.",
+        "Наденьте снизу второе белое ограждение на все четыре конца.\nПлавно прокатите основание по полу на полный оборот колёс.\nЕсли трёт шина, до конца прижмите к штифтам рамку и ограждение этого колеса.",
+        "Drücke den zweiten weißen Schutzbügel von unten auf alle vier Enden.\nRolle das Fahrgestell vorsichtig eine volle Radumdrehung über den Boden.\nSchleift ein Reifen, drücke Rahmen und Schutzbügel an diesem Rad ganz auf die Stifte."
+      ],
+      "parts": {
+        "32009-15": 1
+      },
+      "id": "colour-side-guard",
+      "page": 28,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-colour-side-guard.png"
+      ]
+    },
+    {
+      "text": [
+        "With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.\nLay lead A across the button-side motor with its loop outside.\nLower the brick onto both tan pins with the letters forward.",
+        "Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.\nLegg kabel A på tvers over motoren på knappsiden med løkken utenfor.\nSenk EV3-klossen ned på de beige pinnene med bokstavene foran.",
+        "Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.\nПроложите провод A поперёк мотора со стороны кнопки, петлёй наружу.\nОпустите блок на оба бежевых штифта буквами вперёд.",
+        "Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.\nLege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen.\nSenke den Stein mit den Buchstaben nach vorn auf die beigen Stifte."
+      ],
+      "parts": {
+        "95646c01-15": 1
+      },
+      "id": "controller",
+      "page": 32,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-controller.png"
+      ]
+    },
+    {
+      "text": [
+        "On the button side, put black pins in the rear white upright’s top hole and the brick’s lowest front hole.\nPress an upright 5L beam onto both.\nSupport the brick until both beams hold it, keeping A free.",
+        "På knappsiden setter du svarte pinner i det øverste hullet i den bakre hvite stolpen og i klossens nederste hull foran.\nTrykk en loddrett 5L-bjelke på begge.\nStøtt klossen til begge bjelkene holder den, og hold A fri.",
+        "Со стороны кнопки вставьте чёрные штифты в верхнее отверстие задней белой стойки и в нижнее переднее отверстие блока.\nНаденьте на оба вертикальную балку 5L.\nПридерживайте блок, пока его не держат обе балки, и не зажимайте A.",
+        "Setze auf der Tasterseite schwarze Stifte ins oberste Loch der hinteren weißen Stütze und ins unterste vordere Loch am Stein.\nDrücke einen senkrechten 5L-Balken auf beide.\nStütze den Stein, bis ihn beide Balken halten, und halte A frei."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "32316-71": 1
+      },
+      "id": "first-upright",
+      "page": 35,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-first-upright.png"
+      ]
+    },
+    {
+      "text": [
+        "Do the same on the colour side.\nEach beam ends about 8 mm above its tyre.\nTo take the brick off later, pull off both beams first.",
+        "Gjør det samme på fargesiden.\nHver bjelke slutter omtrent 8 mm over dekket.\nSkal klossen av senere, må begge bjelkene av først.",
+        "Сделайте то же со стороны датчика цвета.\nКаждая балка заканчивается примерно в 8 мм над шиной.\nЧтобы позже снять блок, сначала снимите обе балки.",
+        "Mache dasselbe auf der Farbseite.\nJeder Balken endet etwa 8 mm über seinem Reifen.\nWillst du den Stein später abnehmen, ziehe zuerst beide Balken ab."
+      ],
+      "parts": {
+        "2780-0": 2,
+        "32316-71": 1
+      },
+      "id": "second-upright",
+      "page": 33,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-second-upright.png"
+      ]
+    },
+    {
+      "text": [
+        "Keep power off, using the colours to trace each lead.\nRun lead A up behind the button-side beam and over its top end.\nPlug into A, latch up towards the screen. Leave D empty.",
+        "La strømmen være av og følg fargene for hver kabel.\nFør kabel A opp bak bjelken på knappsiden og over toppen av den.\nSett den i A med låsetappen opp mot skjermen. La D stå tom.",
+        "Не включая питание, следите за проводами по цветам.\nПоднимите провод A позади балки со стороны кнопки и проведите над её верхним концом.\nПодключите к A защёлкой вверх, к экрану. Порт D оставьте свободным.",
+        "Lass den Strom aus und verfolge die Kabel anhand der Farben.\nFühre Kabel A hinter dem Balken der Tasterseite nach oben und über sein oberes Ende.\nStecke es mit der Rastnase nach oben zum Bildschirm in A. Lass D frei."
+      ],
+      "parts": {},
+      "id": "wire-tool",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-wire-tool.png"
+      ]
+    },
+    {
+      "text": [
+        "Connect the large motor on the button side to B.\nRoute B up along the brick and over lead A.\nLatch up in every EV3 port. To unplug, press the latch and pull the plug, not the lead.",
+        "Koble den store motoren på knappsiden til B.\nFør B opp langs klossen og over kabel A.\nLåsetappen opp i alle EV3-porter. For å løsne trykker du inn tappen og drar i pluggen, ikke i kabelen.",
+        "Подключите большой мотор со стороны кнопки к B.\nПроложите провод B вверх вдоль блока, поверх провода A.\nВо всех портах EV3 защёлка сверху. Чтобы отключить, нажмите защёлку и тяните за штекер, а не за провод.",
+        "Schließe den großen Motor auf der Tasterseite an B an.\nFühre B am Stein entlang nach oben und über Kabel A.\nRastnase in jedem EV3-Anschluss nach oben. Zum Lösen die Rastnase drücken und am Stecker ziehen, nicht am Kabel."
+      ],
+      "parts": {},
+      "id": "wire-left",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-wire-left.png"
+      ]
+    },
+    {
+      "text": [
+        "Connect the large motor on the colour side to C.\nTuck the spare length of B and C beside the brick, clear of the wheels.",
+        "Koble den store motoren på fargesiden til C.\nLegg den ekstra lengden av B og C inntil klossen, klar av hjulene.",
+        "Подключите большой мотор со стороны датчика цвета к C.\nУложите запас проводов B и C вдоль блока, подальше от колёс.",
+        "Schließe den großen Motor auf der Farbseite an C an.\nLege die Überlänge von B und C neben den Stein, fern von den Rädern."
+      ],
+      "parts": {},
+      "id": "wire-right",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-wire-right.png"
+      ]
+    },
+    {
+      "text": [
+        "Take the button lead that comes up behind the brick.\nPlug it into 1, latch up.\nTuck the slack above the rear frame. If it pulls tight, free it at the bushes between the motors.",
+        "Ta knappledningen som kommer opp bak klossen.\nSett den i 1 med låsetappen opp.\nLegg slakken over rammen bak. Strammer den, løsner du den ved bøssingene mellom motorene.",
+        "Возьмите провод кнопки, который выходит вверх за блоком.\nПодключите его к 1 защёлкой вверх.\nУложите запас над задней рамкой. Если провод натянут, освободите его у втулок между моторами.",
+        "Nimm das Tasterkabel, das hinter dem Stein nach oben kommt.\nStecke es mit der Rastnase nach oben in 1.\nLege den Rest über den hinteren Rahmen. Spannt es, löse es an den Buchsen zwischen den Motoren."
+      ],
+      "parts": {},
+      "id": "wire-touch",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-wire-touch.png"
+      ]
+    },
+    {
+      "text": [
+        "Run the colour sensor lead over the red sleeve, along the brick and under lead C.\nLoop the spare length behind the brick, above the frame, and plug into 4.\nIf it touches the arm, gears or floor, pull more lead to the back.",
+        "Før kabelen fra fargesensoren over den røde hylsen, langs klossen og under kabel C.\nLegg resten i en løkke bak klossen, over rammen, og koble til 4.\nBerører den armen, tannhjulene eller gulvet, trekker du mer kabel bakover.",
+        "Проведите провод датчика цвета над красной муфтой, вдоль блока и под проводом C.\nУложите запас петлёй за блоком, над рамкой, и подключите к 4.\nЕсли провод касается плеча насадки, шестерён или пола, подтяните его назад.",
+        "Führe das Kabel des Farbsensors über die rote Hülse, am Stein entlang und unter Kabel C hindurch.\nLege den Rest als Schlaufe hinter den Stein über den Rahmen und stecke es in 4.\nBerührt es Arm, Zahnräder oder Boden, ziehe mehr Kabel nach hinten."
+      ],
+      "parts": {},
+      "id": "wire-colour",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-wire-colour.png"
+      ]
+    },
+    {
+      "text": [
+        "Move every lead clear of the wheels and gears.\nRoll the robot one full wheel turn on the floor.\nGently turn a red sleeve. Nothing may rub.",
+        "Legg alle kablene unna hjulene og tannhjulene.\nRull roboten én hel hjulomdreining på gulvet.\nVri forsiktig på en rød hylse. Ingenting skal subbe.",
+        "Отведите все провода от колёс и шестерён.\nПрокатите робота по полу на полный оборот колёс.\nОсторожно поверните красную муфту. Ничто не должно тереться.",
+        "Lege alle Kabel von den Rädern und Zahnrädern weg.\nRolle den Roboter eine volle Radumdrehung über den Boden.\nDrehe vorsichtig eine rote Hülse. Nichts darf schleifen."
+      ],
+      "parts": {},
+      "id": "check-wiring",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-check-wiring.png"
+      ]
+    },
+    {
+      "text": [
+        "First build → collector 99, forks 116 or hook 132.\nTool change → with power off, first take both bars off the collector.\nThen hold the red sleeve and pull each arm sideways away from the gears.",
+        "Første bygg → samler 99, gafler 116 eller krok 132.\nBytte av verktøy → ta først begge tverrbjelkene av samleren, med strømmen av.\nHold så den røde hylsen og trekk hver arm sidelengs bort fra tannhjulene.",
+        "Первая сборка → сборщик 99, вилки 116 или крюк 132.\nСмена насадки → при выключенном питании сначала снимите обе балки сборщика.\nЗатем держите красную муфту и вытягивайте каждое плечо вбок от шестерён.",
+        "Erster Bau → Sammler 99, Gabeln 116 oder Haken 132.\nWerkzeugwechsel → Strom aus und beim Sammler zuerst beide Querbalken abnehmen.\nHalte dann die rote Hülse und ziehe jeden Arm seitlich von den Zahnrädern weg."
+      ],
+      "parts": {},
+      "id": "start-here",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-start-here.png"
+      ]
+    },
+    {
+      "text": [
+        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3. The tool can stay on.\nUnplug leads A, B, C, 1 and 4 at the EV3. Press each latch and pull the plug.",
+        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3. Verktøyet kan sitte på.\nTrekk ut kabel A, B, C, 1 og 4 ved EV3. Trykk inn hver låsetapp og dra i pluggen.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.\nВыключите EV3. Насадку можно не снимать.\nОтключите провода A, B, C, 1 и 4 от EV3. Нажмите на каждую защёлку и тяните за штекер.",
+        "Folge diesen Schritten nur, wenn du AA-Batterien wechselst. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus. Das Werkzeug kann dranbleiben.\nZiehe die Kabel A, B, C, 1 und 4 am EV3 ab. Drücke jede Rastnase und ziehe am Stecker."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-unplug",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-unplug.png"
+      ]
+    },
+    {
+      "text": [
+        "On the button side, pull the upright 5L beam straight off the brick and the rear white upright.\nIts two black pins may stay in or come off with it.",
+        "På knappsiden trekker du den loddrette 5L-bjelken rett ut fra klossen og den bakre hvite stolpen.\nDe to svarte pinnene kan bli sittende eller følge med.",
+        "Со стороны кнопки снимите вертикальную балку 5L с блока и задней белой стойки, потянув её прямо вбок.\nДва чёрных штифта могут остаться на месте или сняться вместе с ней.",
+        "Ziehe auf der Tasterseite den senkrechten 5L-Balken gerade vom Stein und von der hinteren weißen Stütze ab.\nDie zwei schwarzen Stifte dürfen stecken bleiben oder mitkommen."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-button-beam",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-button-beam.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the brick with one hand and pull off the 5L beam on the colour side in the same way.\nNow only the two tan pins at the back hold the brick.",
+        "Hold klossen med én hånd, og trekk av 5L-bjelken på fargesiden på samme måte.\nNå holdes klossen bare av de to beige pinnene bak.",
+        "Придерживайте блок одной рукой и так же снимите балку 5L со стороны датчика цвета.\nТеперь блок держится только на двух бежевых штифтах сзади.",
+        "Halte den Stein mit einer Hand fest und ziehe den 5L-Balken auf der Farbseite genauso ab.\nJetzt halten nur noch die zwei beigen Stifte hinten den Stein."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-colour-beam",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-colour-beam.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the rear frame down and lift the brick straight up off both tan pins.\nThe rest of the robot stays together on its wheels. Keep the leads clear.",
+        "Hold rammen bak nede og løft klossen rett opp av de to beige pinnene.\nResten av roboten blir stående på hjulene. Hold kablene unna.",
+        "Придерживайте заднюю рамку и снимите блок с обоих бежевых штифтов прямо вверх.\nОстальная часть робота остаётся стоять на колёсах. Отведите провода в сторону.",
+        "Halte den hinteren Rahmen unten und hebe den Stein gerade nach oben von beiden beigen Stiften.\nDer Rest des Roboters bleibt auf den Rädern stehen. Halte die Kabel frei."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-lift",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-lift.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn the brick over. Now the battery lid is free.\nOpen it and put in six new AA batteries, or the rechargeable battery.\nClose it.",
+        "Snu klossen. Nå er batterilokket fritt.\nÅpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.\nLukk igjen.",
+        "Переверните блок. Теперь крышка батарейного отсека свободна.\nОткройте её и вставьте шесть новых батареек AA или аккумулятор.\nЗакройте отсек.",
+        "Drehe den Stein um. Jetzt ist der Batteriedeckel frei.\nÖffne ihn und setze sechs neue AA-Batterien oder den Akku ein.\nSchließe das Fach."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-open",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-open.png"
+      ]
+    },
+    {
+      "text": [
+        "Put everything back in reverse order, from step 143 to step 140.\nStart with the brick: lower it onto both tan pins with the letters forward.\nThen fit both beams and plug in the leads. Compare them with step 97.",
+        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 143 til trinn 140.\nBegynn med klossen: Senk den ned på de to beige pinnene med bokstavene foran.\nSett så på begge bjelkene og koble til kablene. Sammenlign dem med trinn 97.",
+        "Соберите всё в обратном порядке, от шага 143 до шага 140.\nНачните с блока: опустите его на оба бежевых штифта буквами вперёд.\nЗатем наденьте обе балки и подключите провода. Сверьте их с шагом 97.",
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 143 bis Schritt 140.\nBeginne mit dem Stein: Senke ihn mit den Buchstaben nach vorn auf beide beigen Stifte.\nStecke dann beide Balken auf und schließe die Kabel an. Vergleiche sie mit Schritt 97."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-close",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-close.png"
+      ]
+    }
+  ],
+  "extra": [
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батареек",
+      "Batterien wechseln"
+    ]
+  ]
+}
