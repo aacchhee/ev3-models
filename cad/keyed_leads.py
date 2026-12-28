@@ -9,16 +9,15 @@ Leave out "from" or "to" for a loose plug. It then sits on that end of the point
 from functools import cache
 
 import numpy as np
-from scipy.interpolate import CubicSpline
 
 import assembly as g
-from flat_cable import surface, sweep, unit
+from flat_cable import surface
+from ribbon import bends, cable, gap, loose, scene
 
 PLUG = '933c01.dat'
 SOCKET = '54732bs01.dat'
 # Sockets of the EV3 brick by their X position. A to D are at +Z, 1 to 4 at -Z.
 PORTS = {'A': -57, 'B': -29, 'C': -1, 'D': 27, '1': -57, '2': -19, '3': 19, '4': 57}
-HOUSING = 31  # LDU from the tip of a plug to its cable.
 
 
 @cache
@@ -39,19 +38,6 @@ def seated(part, port=None):
     return at @ pose @ g.shift(0, -17, 9) @ np.diag([1, -1, -1, 1])
 
 
-def tail(pose):
-    return pose[:3, 3] + 14 * pose[:3, 2]
-
-
-def loose(points, level):
-    """A plug on the last of these points, in line with the cable. Its latch looks along level."""
-    z = unit(points[-2] - points[-1])
-    x = unit(np.cross(level, z))
-    pose = np.eye(4)
-    pose[:3] = np.column_stack([x, np.cross(z, x), z, points[-1]])
-    return pose
-
-
 def ends(route, parts):
     points = np.array(route['points'], float)
     level = route.get('level', [0, -1, 0])
@@ -62,43 +48,8 @@ def ends(route, parts):
 
 def lead(route, parts, offsets=(0, 0)):
     """Centreline, cable rings and the two plug poses. offsets move the two plugs with a unit that is pulled out."""
-    first, last = (g.shift(*(np.zeros(3) + move)) @ pose for pose, move in zip(ends(route, parts), offsets))
-    points = np.array(route['points'], float)
-    # Start and finish on the cable stubs of the moulded plugs.
-    points[0], points[-1] = tail(first), tail(last)
-    for i, j, end in ((0, 1, first), (-1, -2, last)):
-        axis = end[:3, 2]
-        points[j] = points[i] + axis * max(6, (points[j] - points[i]) @ axis)
-    stations = np.r_[0, np.linalg.norm(np.diff(points, axis=0), axis=1).cumsum()]
-    curve = CubicSpline(stations, points, bc_type=((1, first[:3, 2]), (1, -last[:3, 2])))
-    sample = np.linspace(0, stations[-1], int(stations[-1] / 2) + 2)
-    centres = curve(sample)
-    # Share the twist by length between the places where the width is given.
-    rings, start, frame = [], 0, first
-    turns = [(int(np.abs(sample - stations[int(k)]).argmin()), width) for k, width in route.get('flat', {}).items()]
-    for stop, width in [*sorted(turns, key=lambda t: t[0]), (len(sample) - 1, None)]:
-        following = last
-        if width is not None:
-            z = unit(centres[stop-1] - centres[stop+1])
-            x = unit(np.array(width, float) - z * (z @ np.array(width, float)))
-            following = np.eye(4)
-            following[:3, :3] = np.column_stack([x, np.cross(z, x), z])
-        part = sweep(centres[start:stop+1], frame, following)
-        rings.append(part if not start else part[1:])
-        # Seen from the next stretch the same section faces the other way.
-        start, frame = stop, following @ np.diag([1, -1, -1, 1])
-    return centres, np.concatenate(rings), [first, last]
-
-
-def bends(centres, rings):
-    """Length with both plugs in cm, least bend radius over the flat and on edge in mm."""
-    arc = np.r_[0, np.linalg.norm(np.diff(centres, axis=0), axis=1).cumsum()]
-    along = unit(np.gradient(centres, arc, axis=0))
-    bend = np.gradient(along, arc, axis=0)
-    width = unit(rings[:, 4] - rings[:, 13])
-    edge = (bend * width).sum(1)
-    flat = np.linalg.norm(bend - edge[:, None] * width, axis=1)
-    return (arc[-1] + 2*HOUSING) / 25, .4/flat.max(), .4/abs(edge).max()
+    plugs = [g.shift(*(np.zeros(3) + move)) @ pose for pose, move in zip(ends(route, parts), offsets)]
+    return *cable(route['points'], *plugs, route.get('flat', {})), plugs
 
 
 def solid(draw, name, centres, rings, plugs):
@@ -113,28 +64,6 @@ def solid(draw, name, centres, rings, plugs):
     draw.TUBE[name + '.dat'] = (np.concatenate([wire, *(g.placed(shell, pose) for pose in plugs)]),
                                 np.concatenate([np.full(len(wire), 16), *[inks] * len(plugs)]))
     return name
-
-
-def scene(triangles):
-    import open3d as o3d
-    corners = np.concatenate([np.reshape(t, (-1, 3)) for t in triangles]).astype(np.float32)
-    view = o3d.t.geometry.RaycastingScene()
-    view.add_triangles(o3d.core.Tensor(corners), o3d.core.Tensor(
-        np.arange(len(corners), dtype=np.uint32).reshape(-1, 3)))
-    return view
-
-
-def gap(view, rings):
-    """Least distance in mm from the cable to the solids in view, 0 if it runs through one."""
-    import open3d as o3d
-    # Close each 18-point section with points across its two flat faces. The first and last 8 LDU stay in the plugs.
-    t = np.linspace(0, 1, 6)[1:-1, None]
-    faces = [rings[:, i, None] * (1-t) + rings[:, j, None] * t for i, j in ((8, 9), (17, 0))]
-    skin = np.concatenate([rings, *faces], axis=1)[4:-4]
-    rays = np.concatenate([skin[:-1], np.diff(skin, axis=0)], axis=2).reshape(-1, 6).astype(np.float32)
-    if (view.cast_rays(o3d.core.Tensor(rays))['t_hit'].numpy() < 1).any():
-        return 0.
-    return .4 * float(view.compute_distance(o3d.core.Tensor(skin.reshape(-1, 3).astype(np.float32))).numpy().min())
 
 
 def solids(rings, plugs):
