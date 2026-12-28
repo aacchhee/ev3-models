@@ -272,11 +272,11 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Push the axle through all three blocks from the side. One hole sticks out on each side.
+1. Push the axle through all three blocks from the side. It sticks out by one hole on each side.
 
 **NB**
 
-1. Skyv akslingen gjennom alle tre klossene fra siden. Ett hull stikker ut på hver side.
+1. Skyv akslingen gjennom alle tre klossene fra siden. Den stikker ut ett hull på hver side.
 
 **RU**
 
@@ -550,7 +550,7 @@ Practise on a plastic or hard-boiled egg.
 **NB**
 
 1. Skyv to svarte pinner inn i den hvite vinkelen, på hver side av akslingen.
-2. Trykk den svarte T-en på dem. Den skal peke opp.
+2. Trykk den svarte T-en på dem, så den peker opp.
 
 **RU**
 
@@ -660,19 +660,19 @@ Practise on a plastic or hard-boiled egg.
 
 **EN**
 
-1. Push the axle into the cross hole. One hole sticks out on each side.
+1. Push the axle into the cross hole. It sticks out by one hole on each side.
 
 **NB**
 
-1. Skyv akslingen inn i krysshullet. Ett hull stikker ut på hver side.
+1. Skyv akslingen inn i krysshullet. Den stikker ut ett hull på hver side.
 
 **RU**
 
-1. Вставьте ось в крестовое отверстие. С каждой стороны выступает одно отверстие.
+1. Вставьте ось в крестовое отверстие. С каждой стороны она выступает на одно отверстие.
 
 **DE**
 
-1. Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht ein Loch über.
+1. Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht sie ein Loch weit über.
 
 ### 31 / 86
 
@@ -784,7 +784,7 @@ Practise on a plastic or hard-boiled egg.
 
 **NB**
 
-1. Trykk motoren med bunnen på de to svarte pinnene forfra.
+1. Trykk motoren med bunnrammen på de to svarte pinnene forfra.
 
 **RU**
 
@@ -1289,12 +1289,12 @@ Practise on a plastic or hard-boiled egg.
 **EN**
 
 1. Push the axle through the red hub from outside.
-2. One hole sticks out on the egg side.
+2. It sticks out by one hole on the egg side.
 
 **NB**
 
 1. Skyv akslingen gjennom det røde navet utenfra.
-2. Ett hull stikker ut på eggsiden.
+2. Den stikker ut ett hull på eggsiden.
 
 **RU**
 
@@ -1448,7 +1448,7 @@ Practise on a plastic or hard-boiled egg.
 **DE**
 
 1. Verbinde beide Teile mit zwei Balken mit 7 Löchern.
-2. Die beiden vorderen Stifte bleiben frei. Dort liegt später der Stift an.
+2. Die beiden vorderen Stifte bleiben frei. Dort liegt später der Filzstift an.
 
 ### 67 / 86
 
@@ -1501,12 +1501,12 @@ Practise on a plastic or hard-boiled egg.
 **EN**
 
 1. Slide the axle through the lowest holes from the left.
-2. Two holes stick out on the left, three on the right.
+2. It sticks out by two holes on the left and three on the right.
 
 **NB**
 
 1. Skyv akslingen gjennom de nederste hullene fra venstre.
-2. To hull stikker ut til venstre, tre til høyre.
+2. Den stikker ut to hull til venstre og tre til høyre.
 
 **RU**
 
@@ -1761,12 +1761,12 @@ Practise on a plastic or hard-boiled egg.
 **EN**
 
 1. Use a 25 cm cable from the arm motor to port C.
-2. Lay the loop flat on the table beside the robot.
+2. Let the loop stand out to the side of the robot.
 
 **NB**
 
 1. Bruk en 25 cm kabel fra armmotoren til port C.
-2. La sløyfen ligge ut til siden for roboten.
+2. La sløyfen stå ut til siden for roboten.
 
 **RU**
 
@@ -1776,7 +1776,7 @@ Practise on a plastic or hard-boiled egg.
 **DE**
 
 1. Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.
-2. Lass die Schlaufe seitlich neben dem Roboter liegen.
+2. Lass die Schlaufe seitlich vom Roboter abstehen.
 
 ### 81 / 86
 
@@ -1848,14 +1848,14 @@ Practise on a plastic or hard-boiled egg.
 
 **RU**
 
-1. Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, стержнем вниз.
+1. Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, кончиком вниз.
 2. Наденьте резинку на фломастер и обе стойки сразу над нижними балками.
 3. Наденьте вторую сразу под верхними балками.
 
 **DE**
 
 1. Halte einen Filzstift, 8 bis 15 mm dick, an die Enden der vier grauen Balken, Spitze nach unten.
-2. Lege ein Gummiband um den Stift und beide senkrechten Balken, direkt über den unteren Balken.
+2. Lege ein Gummiband um den Filzstift und beide senkrechten Balken, direkt über den unteren Balken.
 3. Lege ein zweites direkt unter die oberen Balken.
 
 ### 84 / 86
@@ -1879,8 +1879,8 @@ Practise on a plastic or hard-boiled egg.
 
 **DE**
 
-1. Drehe den Arm von Hand, bis der Stift senkrecht über der Mitte des Eis steht.
-2. Schiebe den Stift nach unten, bis die Spitze die Schale gerade berührt.
+1. Drehe den Arm von Hand, bis der Filzstift senkrecht über der Mitte des Eis steht.
+2. Schiebe den Filzstift nach unten, bis die Spitze die Schale gerade berührt.
 
 ### 85 / 86
 
@@ -1908,7 +1908,7 @@ Practise on a plastic or hard-boiled egg.
 
 1. Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.
 2. Öffne die Datei in Brick Studio und starte sie.
-3. Der Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Stift hebt sich.
+3. Der Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Filzstift hebt sich.
 
 ### 86 / 86
 
@@ -1936,4 +1936,4 @@ Practise on a plastic or hard-boiled egg.
 
 1. Wähle mit der linken und rechten Taste ein Muster.
 2. Drücke die mittlere Taste, um es zu zeichnen.
-3. Zum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Stift oben ist.
+3. Zum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Filzstift oben ist.

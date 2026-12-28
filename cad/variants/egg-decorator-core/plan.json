@@ -368,10 +368,10 @@
    ],
    "text": [
     [
-     "Push the axle through all three blocks from the side. One hole sticks out on each side."
+     "Push the axle through all three blocks from the side. It sticks out by one hole on each side."
     ],
     [
-     "Skyv akslingen gjennom alle tre klossene fra siden. Ett hull stikker ut på hver side."
+     "Skyv akslingen gjennom alle tre klossene fra siden. Den stikker ut ett hull på hver side."
     ],
     [
      "Проденьте ось сбоку через все три блока. С каждой стороны она выступает на одно отверстие."
@@ -779,7 +779,7 @@
     ],
     [
      "Skyv to svarte pinner inn i den hvite vinkelen, på hver side av akslingen.",
-     "Trykk den svarte T-en på dem. Den skal peke opp."
+     "Trykk den svarte T-en på dem, så den peker opp."
     ],
     [
      "Вставьте два чёрных штифта в белый уголок по обе стороны от оси.",
@@ -931,16 +931,16 @@
    ],
    "text": [
     [
-     "Push the axle into the cross hole. One hole sticks out on each side."
+     "Push the axle into the cross hole. It sticks out by one hole on each side."
     ],
     [
-     "Skyv akslingen inn i krysshullet. Ett hull stikker ut på hver side."
+     "Skyv akslingen inn i krysshullet. Den stikker ut ett hull på hver side."
     ],
     [
-     "Вставьте ось в крестовое отверстие. С каждой стороны выступает одно отверстие."
+     "Вставьте ось в крестовое отверстие. С каждой стороны она выступает на одно отверстие."
     ],
     [
-     "Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht ein Loch über."
+     "Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht sie ein Loch weit über."
     ]
    ],
    "detail": {
@@ -1099,7 +1099,7 @@
      "Press the motor and base onto the two black pins from the front."
     ],
     [
-     "Trykk motoren med bunnen på de to svarte pinnene forfra."
+     "Trykk motoren med bunnrammen på de to svarte pinnene forfra."
     ],
     [
      "Наденьте мотор с основанием спереди на два чёрных штифта."
@@ -1800,11 +1800,11 @@
    "text": [
     [
      "Push the axle through the red hub from outside.",
-     "One hole sticks out on the egg side."
+     "It sticks out by one hole on the egg side."
     ],
     [
      "Skyv akslingen gjennom det røde navet utenfra.",
-     "Ett hull stikker ut på eggsiden."
+     "Den stikker ut ett hull på eggsiden."
     ],
     [
      "Вставьте ось в красную ступицу снаружи.",
@@ -2016,7 +2016,7 @@
     ],
     [
      "Verbinde beide Teile mit zwei Balken mit 7 Löchern.",
-     "Die beiden vorderen Stifte bleiben frei. Dort liegt später der Stift an."
+     "Die beiden vorderen Stifte bleiben frei. Dort liegt später der Filzstift an."
     ]
    ]
   },
@@ -2094,11 +2094,11 @@
    "text": [
     [
      "Slide the axle through the lowest holes from the left.",
-     "Two holes stick out on the left, three on the right."
+     "It sticks out by two holes on the left and three on the right."
     ],
     [
      "Skyv akslingen gjennom de nederste hullene fra venstre.",
-     "To hull stikker ut til venstre, tre til høyre."
+     "Den stikker ut to hull til venstre og tre til høyre."
     ],
     [
      "Проденьте ось слева через нижние отверстия.",
@@ -2431,11 +2431,11 @@
    "text": [
     [
      "Use a 25 cm cable from the arm motor to port C.",
-     "Lay the loop flat on the table beside the robot."
+     "Let the loop stand out to the side of the robot."
     ],
     [
      "Bruk en 25 cm kabel fra armmotoren til port C.",
-     "La sløyfen ligge ut til siden for roboten."
+     "La sløyfen stå ut til siden for roboten."
     ],
     [
      "Соедините мотор рычага с портом C кабелем 25 см.",
@@ -2443,7 +2443,7 @@
     ],
     [
      "Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.",
-     "Lass die Schlaufe seitlich neben dem Roboter liegen."
+     "Lass die Schlaufe seitlich vom Roboter abstehen."
     ]
    ],
    "routes": [
@@ -2545,13 +2545,13 @@
      "Legg en til rett under de øverste bjelkene."
     ],
     [
-     "Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, стержнем вниз.",
+     "Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, кончиком вниз.",
      "Наденьте резинку на фломастер и обе стойки сразу над нижними балками.",
      "Наденьте вторую сразу под верхними балками."
     ],
     [
      "Halte einen Filzstift, 8 bis 15 mm dick, an die Enden der vier grauen Balken, Spitze nach unten.",
-     "Lege ein Gummiband um den Stift und beide senkrechten Balken, direkt über den unteren Balken.",
+     "Lege ein Gummiband um den Filzstift und beide senkrechten Balken, direkt über den unteren Balken.",
      "Lege ein zweites direkt unter die oberen Balken."
     ]
    ],
@@ -2585,8 +2585,8 @@
      "Опустите фломастер, чтобы кончик едва касался скорлупы."
     ],
     [
-     "Drehe den Arm von Hand, bis der Stift senkrecht über der Mitte des Eis steht.",
-     "Schiebe den Stift nach unten, bis die Spitze die Schale gerade berührt."
+     "Drehe den Arm von Hand, bis der Filzstift senkrecht über der Mitte des Eis steht.",
+     "Schiebe den Filzstift nach unten, bis die Spitze die Schale gerade berührt."
     ]
    ],
    "routes": [
@@ -2624,7 +2624,7 @@
     [
      "Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.",
      "Öffne die Datei in Brick Studio und starte sie.",
-     "Der Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Stift hebt sich."
+     "Der Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Filzstift hebt sich."
     ]
    ],
    "routes": [
@@ -2662,7 +2662,7 @@
     [
      "Wähle mit der linken und rechten Taste ein Muster.",
      "Drücke die mittlere Taste, um es zu zeichnen.",
-     "Zum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Stift oben ist."
+     "Zum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Filzstift oben ist."
     ]
    ],
    "routes": [

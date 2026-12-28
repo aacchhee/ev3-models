@@ -136,8 +136,8 @@
     },
     {
       "text": [
-        "Push the axle through all three blocks from the side. One hole sticks out on each side.",
-        "Skyv akslingen gjennom alle tre klossene fra siden. Ett hull stikker ut på hver side.",
+        "Push the axle through all three blocks from the side. It sticks out by one hole on each side.",
+        "Skyv akslingen gjennom alle tre klossene fra siden. Den stikker ut ett hull på hver side.",
         "Проденьте ось сбоку через все три блока. С каждой стороны она выступает на одно отверстие.",
         "Schiebe die Achse von der Seite durch alle drei Blöcke. Auf jeder Seite steht sie ein Loch weit über."
       ],
@@ -245,7 +245,7 @@
     {
       "text": [
         "Push two black pins into the white angle, on either side of the axle.\nPress the black T onto them, pointing up.",
-        "Skyv to svarte pinner inn i den hvite vinkelen, på hver side av akslingen.\nTrykk den svarte T-en på dem. Den skal peke opp.",
+        "Skyv to svarte pinner inn i den hvite vinkelen, på hver side av akslingen.\nTrykk den svarte T-en på dem, så den peker opp.",
         "Вставьте два чёрных штифта в белый уголок по обе стороны от оси.\nНаденьте на них чёрную Т-образную деталь ножкой вверх.",
         "Schiebe zwei schwarze Stifte in den weißen Winkel, links und rechts der Achse.\nDrücke das schwarze T darauf, der Steg zeigt nach oben."
       ],
@@ -289,10 +289,10 @@
     },
     {
       "text": [
-        "Push the axle into the cross hole. One hole sticks out on each side.",
-        "Skyv akslingen inn i krysshullet. Ett hull stikker ut på hver side.",
-        "Вставьте ось в крестовое отверстие. С каждой стороны выступает одно отверстие.",
-        "Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht ein Loch über."
+        "Push the axle into the cross hole. It sticks out by one hole on each side.",
+        "Skyv akslingen inn i krysshullet. Den stikker ut ett hull på hver side.",
+        "Вставьте ось в крестовое отверстие. С каждой стороны она выступает на одно отверстие.",
+        "Schiebe die Achse in das Kreuzloch. Auf jeder Seite steht sie ein Loch weit über."
       ],
       "parts": "4519-71:1"
     },
@@ -344,7 +344,7 @@
     {
       "text": [
         "Press the motor and base onto the two black pins from the front.",
-        "Trykk motoren med bunnen på de to svarte pinnene forfra.",
+        "Trykk motoren med bunnrammen på de to svarte pinnene forfra.",
         "Наденьте мотор с основанием спереди на два чёрных штифта.",
         "Drücke den Motor mit dem Unterbau von vorn auf die beiden schwarzen Stifte."
       ],
@@ -550,8 +550,8 @@
     },
     {
       "text": [
-        "Push the axle through the red hub from outside.\nOne hole sticks out on the egg side.",
-        "Skyv akslingen gjennom det røde navet utenfra.\nEtt hull stikker ut på eggsiden.",
+        "Push the axle through the red hub from outside.\nIt sticks out by one hole on the egg side.",
+        "Skyv akslingen gjennom det røde navet utenfra.\nDen stikker ut ett hull på eggsiden.",
         "Вставьте ось в красную ступицу снаружи.\nСо стороны яйца она выступает на одно отверстие.",
         "Schiebe die Achse von außen durch die rote Nabe.\nAuf der Eiseite steht sie ein Loch weit über."
       ],
@@ -616,7 +616,7 @@
         "Press two 7-hole beams onto the pins to join both parts.\nThe two front pins stay free. The pen will rest against them.",
         "Trykk to bjelker med 7 hull på pinnene så begge delene henger sammen.\nDe to fremste pinnene forblir frie. Pennen skal ligge mot dem.",
         "Соедините обе части двумя балками на 7 отверстий.\nДва передних штифта остаются свободными. К ним прижмётся фломастер.",
-        "Verbinde beide Teile mit zwei Balken mit 7 Löchern.\nDie beiden vorderen Stifte bleiben frei. Dort liegt später der Stift an."
+        "Verbinde beide Teile mit zwei Balken mit 7 Löchern.\nDie beiden vorderen Stifte bleiben frei. Dort liegt später der Filzstift an."
       ],
       "parts": "32524-71:2"
     },
@@ -640,8 +640,8 @@
     },
     {
       "text": [
-        "Slide the axle through the lowest holes from the left.\nTwo holes stick out on the left, three on the right.",
-        "Skyv akslingen gjennom de nederste hullene fra venstre.\nTo hull stikker ut til venstre, tre til høyre.",
+        "Slide the axle through the lowest holes from the left.\nIt sticks out by two holes on the left and three on the right.",
+        "Skyv akslingen gjennom de nederste hullene fra venstre.\nDen stikker ut to hull til venstre og tre til høyre.",
         "Проденьте ось слева через нижние отверстия.\nСлева она выступает на два отверстия, справа на три.",
         "Schiebe die Achse von links durch die untersten Löcher.\nLinks steht sie zwei Löcher weit über, rechts drei."
       ],
@@ -739,10 +739,10 @@
     },
     {
       "text": [
-        "Use a 25 cm cable from the arm motor to port C.\nLay the loop flat on the table beside the robot.",
-        "Bruk en 25 cm kabel fra armmotoren til port C.\nLa sløyfen ligge ut til siden for roboten.",
+        "Use a 25 cm cable from the arm motor to port C.\nLet the loop stand out to the side of the robot.",
+        "Bruk en 25 cm kabel fra armmotoren til port C.\nLa sløyfen stå ut til siden for roboten.",
         "Соедините мотор рычага с портом C кабелем 25 см.\nОтведите петлю в сторону от робота.",
-        "Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.\nLass die Schlaufe seitlich neben dem Roboter liegen."
+        "Verbinde den Armmotor über ein 25-cm-Kabel mit Anschluss C.\nLass die Schlaufe seitlich vom Roboter abstehen."
       ],
       "parts": ""
     },
@@ -768,8 +768,8 @@
       "text": [
         "Hold a felt pen, 8 to 15 mm thick, against the ends of the four grey beams, tip down.\nLoop one rubber band around the pen and both upright beams, just above the lower beams.\nLoop another one just below the upper beams.",
         "Hold en tusjpenn, 8 til 15 mm tykk, mot endene av de fire grå bjelkene, med spissen ned.\nLegg en strikk rundt pennen og begge de stående bjelkene, rett over de nederste bjelkene.\nLegg en til rett under de øverste bjelkene.",
-        "Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, стержнем вниз.\nНаденьте резинку на фломастер и обе стойки сразу над нижними балками.\nНаденьте вторую сразу под верхними балками.",
-        "Halte einen Filzstift, 8 bis 15 mm dick, an die Enden der vier grauen Balken, Spitze nach unten.\nLege ein Gummiband um den Stift und beide senkrechten Balken, direkt über den unteren Balken.\nLege ein zweites direkt unter die oberen Balken."
+        "Приложите фломастер толщиной 8–15 мм к концам четырёх серых балок, кончиком вниз.\nНаденьте резинку на фломастер и обе стойки сразу над нижними балками.\nНаденьте вторую сразу под верхними балками.",
+        "Halte einen Filzstift, 8 bis 15 mm dick, an die Enden der vier grauen Balken, Spitze nach unten.\nLege ein Gummiband um den Filzstift und beide senkrechten Balken, direkt über den unteren Balken.\nLege ein zweites direkt unter die oberen Balken."
       ],
       "parts": ""
     },
@@ -778,7 +778,7 @@
         "Turn the arm by hand until the pen stands upright over the middle of the egg.\nSlide the pen down until its tip just touches the shell.",
         "Drei armen for hånd til pennen står rett over midten av egget.\nSkyv pennen ned til spissen så vidt berører skallet.",
         "Рукой поверните рычаг, чтобы фломастер стоял вертикально над серединой яйца.\nОпустите фломастер, чтобы кончик едва касался скорлупы.",
-        "Drehe den Arm von Hand, bis der Stift senkrecht über der Mitte des Eis steht.\nSchiebe den Stift nach unten, bis die Spitze die Schale gerade berührt."
+        "Drehe den Arm von Hand, bis der Filzstift senkrecht über der Mitte des Eis steht.\nSchiebe den Filzstift nach unten, bis die Spitze die Schale gerade berührt."
       ],
       "parts": ""
     },
@@ -787,7 +787,7 @@
         "Download patterns.py from Model files at the bottom of this page.\nOpen it in Brick Studio and start it.\nThe screen asks for the arm and the tip. When both are right, press the centre button. The pen lifts.",
         "Last ned patterns.py fra Modellfiler nederst på denne siden.\nÅpne den i Brick Studio og start den.\nSkjermen spør om armen og spissen. Trykk på midtknappen når begge står riktig. Pennen løfter seg.",
         "Скачайте patterns.py: ссылка «Файлы модели» внизу этой страницы.\nОткройте файл в Brick Studio и запустите.\nЭкран спросит про рычаг и кончик. Если оба на месте, нажмите центральную кнопку. Фломастер поднимется.",
-        "Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.\nÖffne die Datei in Brick Studio und starte sie.\nDer Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Stift hebt sich."
+        "Lade patterns.py herunter, unter Modelldateien am Ende dieser Seite.\nÖffne die Datei in Brick Studio und starte sie.\nDer Bildschirm fragt nach Arm und Spitze. Stimmt beides, drücke die mittlere Taste. Der Filzstift hebt sich."
       ],
       "parts": ""
     },
@@ -796,7 +796,7 @@
         "Choose a pattern with the left and right buttons.\nPress the centre button to draw it.\nHold Down to stop early. Press Back only when the pen is up.",
         "Velg et mønster med venstre og høyre knapp.\nTrykk på midtknappen for å tegne det.\nHold ned-knappen inne for å stoppe før tiden. Trykk bare på tilbakeknappen når pennen er oppe.",
         "Выберите узор кнопками влево и вправо.\nНажмите центральную кнопку, чтобы его нарисовать.\nЧтобы остановиться раньше, удерживайте кнопку вниз. Кнопку «Назад» нажимайте, только когда фломастер поднят.",
-        "Wähle mit der linken und rechten Taste ein Muster.\nDrücke die mittlere Taste, um es zu zeichnen.\nZum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Stift oben ist."
+        "Wähle mit der linken und rechten Taste ein Muster.\nDrücke die mittlere Taste, um es zu zeichnen.\nZum Abbrechen halte die untere Taste gedrückt. Drücke Zurück nur, wenn der Filzstift oben ist."
       ],
       "parts": ""
     }
