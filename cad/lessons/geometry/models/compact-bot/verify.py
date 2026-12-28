@@ -18,7 +18,7 @@ GUIDES = ROOT / "studio/guides"
 sys.path[:0] = [str(HERE.parent), str(ROOT / "cad"), str(ROOT / "tools/routine-check")]
 from buildsteps import piece, plug, rows
 from count_guide import norm, short
-from lesson import LessonLibrary, check_leads, loose
+from lesson import LessonLibrary, check_leads, lead, loose
 from step_plan import load
 
 # Device, plug at the device, plug at the brick. Count each lead only once.
@@ -61,6 +61,9 @@ def inventory(option, plan, parts, steps):
             if detail.get("reverse"):
                 right = -right
             require(right @ axis > 0, f"Reversed section at step {number}")
+            rim = {70, 85}.intersection(detail["show"])
+            if rim:
+                require(detail.get("hub") in rim, f"Rim hides the wheel seats at step {number}")
         tray = Counter()
         for ref in step["refs"]:
             name, colour, *_ = parts[ref]
@@ -140,6 +143,34 @@ def routes(parts, plan, solids, shell):
         check_leads(group, plan, parts, list(solids.values()), shell)
 
 
+def moving_clearance(parts, plan, solids):
+    """Keep the ribbons outside conservative swept cylinders and the charging plug path."""
+    def cylinder(points, radius, low, high):
+        x, y, z = points.T
+        radial = np.maximum(0, np.hypot(x, y) - radius)
+        axial = np.maximum(0, np.maximum(low - z, z - high))
+        return .4 * np.hypot(radial, axial).min()
+
+    envelopes = []
+    for hub, group in ((5, [70, 71, 72, 113]), (46, [85, 86, 87, 114]), (54, [76, 77, 78])):
+        centre = parts[hub][2]
+        vertices = np.concatenate([solids[i] for i in group]).reshape(-1, 3) - centre
+        x, y, z = vertices.T
+        envelopes.append((centre, np.hypot(x, y).max(), z.min(), z.max()))
+
+    _, _, brick, orientation = parts[28]
+    for key, route in plan["routes"].items():
+        end = plan.get("routeEnds", {}).get(key)
+        _, rings, _ = lead(route, parts, end and loose(end))
+        points = rings.reshape(-1, 3)
+        for centre, radius, low, high in envelopes:
+            require(cylinder(points - centre, radius, low, high) > .5, f"Moving parts near cable {key}")
+        if key in plan["cover"]["routes"]:
+            # Same local plug axis, length and radius as tools/routine-check/battery.py.
+            local = (points - brick) @ np.reshape(orientation, (3, 3))
+            require(cylinder(local - [0, 80, 0], 10, -186, -111) > .5, f"Charging plug near {key}")
+
+
 def drive(parts, solids):
     # In the plane of rotation a point sweeps a circle. Compare its radius and
     # axial position against the tyres and rims throughout one full revolution.
@@ -166,6 +197,9 @@ def drive(parts, solids):
         for ref in solids.keys() - {motor+1, axle, rim, tyre, inner, outer}:
             distance = tree.query(section(ref), distance_upper_bound=7)[0].min()
             require(distance > 7, f"Wheel {rim} clearance at {ref}")
+
+
+def floor(solids):
     for ref, triangles in solids.items():
         # Nominal slope between steel ball and tyres, with y positive down.
         gap = (60 + .025*(triangles[..., 0]-90) - triangles[..., 1]).min()
@@ -178,6 +212,7 @@ def main():
     args = parser.parse_args()
     library = LessonLibrary(ROOT / "ldraw/used-parts.zip")
     reader = yaml.safe_load((HERE / "public.yml").read_text())
+    require(reader["chapters"][-1]["title"][0] == "Change the batteries", "Battery chapter heading")
     pages = [step for chapter in reader["chapters"] for step in chapter["steps"]]
     book = json.loads((HERE / "plan.json").read_text())
     steps = {step["id"]: (i, page)
@@ -196,9 +231,12 @@ def main():
         solids = {ref: library.triangles(name + ".dat") @ np.reshape(rotation, (3, 3)).T + pos
                   for ref, (name, _, pos, rotation) in parts.items() if name != "933c01"}
         drive(parts, solids)
+        moving_clearance(parts, plan, solids)
+        floor(solids)
         routes(parts, plan, solids, library.triangles("933c01.dat"))
         _, _, pos, rotation = parts[28]
         solids[28] = library.triangles("95646c01.dat") @ np.reshape(rotation, (3, 3)).T + pos
+        floor(solids)
         routes(parts, plan, solids, library.triangles("933c01.dat"))
 
 

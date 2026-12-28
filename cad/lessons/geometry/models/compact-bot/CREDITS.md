@@ -21,7 +21,7 @@ One motor comprises a case and a red hub in LDraw. Each pair of plugs counts as 
 
 ## Reproduce and inspect
 
-Use the repository [drawing setup](../../../../../DRAWINGS.md) with Open3D, SciPy, NumPy, Pillow, PyYAML and the DejaVu Sans Bold font. Run from the repository root. The renderer uses the checked-in LDraw subset. The example uses a fresh scratch folder so the two options and the published plates stay separate.
+Use the repository [drawing setup](../../../../../DRAWINGS.md) with Python 3.12.14, Open3D 0.19.0, SciPy 1.17.0, NumPy 2.3.5, Pillow 13.0.0, PyYAML 6.0.5, Node.js 24.22.3 and the DejaVu Sans Bold font. Run from the repository root. The renderer uses the checked-in LDraw subset. The example uses a fresh scratch folder so the two options and the published plates stay separate.
 
 ```sh
 model=cad/lessons/geometry/models/compact-bot
@@ -32,6 +32,8 @@ python "$builder" compact-bot --draw build/lib --output build/compact --visibili
 python "$builder" compact-bot --draw build/lib --output build/one --only wheel-locks
 python cad/step_plan.py "$model" --option spacer --step test --output build/spacer.ldr
 python cad/lessons/geometry/check.py ldraw/used-parts.zip --root build/compact build/compact/order-*.ldr
+python "$builder" compact-bot --check
+python tools/routine-check/battery.py build/compact/order-*.ldr
 python "$model/verify.py"
 ```
 
@@ -44,6 +46,6 @@ For battery service, steps 61–62 release the supports and lift the brick. Step
 
 LDraw uses 0.4 mm per unit. The front is +X and the robot’s left is +Z. A drives the middle attachment. B and C drive the left and right wheels directly. The two drive cases have the same orientation, so both motors use the same forward sign. The drive centres are 160 LDraw units (64 mm) apart and the tread centres are 295 units (118 mm) apart. Each 56 mm tyre contacts the ground. The steel ball sits 7.5 units higher in the level model, so the chassis settles about 1.4° towards the rear over a 300-unit wheel-to-ball distance.
 
-Each 8L stop axle goes through a rail, a motor hub, a grey bush and a rim. The outward cross socket ends 17.5 units before the axle tip. A 10-unit half bush sits against the rim and leaves 7.5 units outside. The sweep check compares radial and axial coordinates sampled on the rims and tyres against the fixed parts. The flexible tyres grip their rims.
+Each 8L stop axle goes through a rail, a motor hub, a grey bush and a rim. The outward cross socket ends 17.5 units before the axle tip. A 10-unit half bush sits against the rim and leaves 7.5 units outside. The sweep check compares radial and axial coordinates sampled on the rims and tyres against the fixed parts. The flexible tyres grip their rims. The sections in steps 55–57 show the rim at its central socket so both bushes remain visible. Check floor contact with each battery fitted.
 
-The drawings show one possible route for each flat cable with both EV3 plugs. `verify.py` measures it against both battery shapes and the other leads, with the front plugs seated, pulled out and loose. From tip to tip A, B and C take about 22, 22 and 24 cm, and the gyro 22 cm, all within the 25 cm leads. Keep the flat cables against the tops of the side motors and the excess behind the brick or above the motors. CAD checks cannot determine the actual stiffness of the leads, wheel drag or the loaded caster contact. Check those on the physical build.
+The drawings show one possible route for each flat cable with both EV3 plugs. `verify.py` measures it against both battery shapes and the other leads, with the front plugs seated, pulled out and loose. It also checks the ribbons against the swept cylinders of the wheels and middle beam and the charging plug path. From tip to tip A, B and C take about 22, 22 and 24 cm, and the gyro 22 cm, all within the 25 cm leads. Keep the flat cables against the tops of the side motors and the excess behind the brick or above the motors. CAD checks cannot determine the actual stiffness of the leads, wheel drag or the loaded caster contact. Check those on the physical build.

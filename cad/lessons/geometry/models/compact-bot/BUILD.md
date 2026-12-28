@@ -62,27 +62,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Use 3 large motors in total.
-2. The red hub marks the front and faces you.
-3. Insert the 4L stop axle from the robot’s right.
+1. Point the middle motor’s red hub towards you.
+2. Push the 4L axle in from the robot’s right until the stop touches the hub.
+3. Step 3 locks the axle in place.
 
 **NB**
 
-1. Bruk 3 store motorer i alt.
-2. Det røde navet viser hvor fronten er og vender mot deg.
-3. Skyv inn 4L-akslingen med stoppkant fra robotens høyre side.
+1. Vend det røde navet på midtmotoren mot deg.
+2. Skyv 4L-akslingen inn fra robotens høyre side til stoppkanten møter navet.
+3. Trinn 3 låser akslingen.
 
 **RU**
 
-1. Всего нужно 3 больших мотора.
-2. Красная ступица спереди, она обращена к вам.
-3. Вставьте ось 4L с упором с правой стороны робота.
+1. Поверните центральный мотор красной ступицей к себе.
+2. Вставьте ось 4L с правой стороны робота до касания упора со ступицей.
+3. На шаге 3 вы закрепите ось.
 
 **DE**
 
-1. Insgesamt brauchst du 3 große Motoren.
-2. Die rote Nabe ist vorn und zeigt zu dir.
-3. Schiebe die 4L-Achse mit Anschlag von der rechten Roboterseite ein.
+1. Drehe die rote Nabe des mittleren Motors zu dir.
+2. Schiebe die 4L-Achse von der rechten Roboterseite ein, bis der Anschlag die Nabe berührt.
+3. Schritt 3 sichert die Achse.
 
 ### 2 / 63
 
@@ -94,19 +94,19 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Push two black pins into the holes in front of the axle and behind it.
+1. From the robot’s right, push a black pin into each hole in front of and behind the axle.
 
 **NB**
 
-1. Skyv to svarte pinner inn i hullene foran og bak akslingen.
+1. Skyv inn en svart pinne foran og en bak akslingen fra robotens høyre side.
 
 **RU**
 
-1. Вставьте два чёрных штифта в отверстия перед осью и за ней.
+1. С правой стороны робота вставьте по чёрному штифту перед осью и за ней.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in die Löcher vor und hinter der Achse.
+1. Stecke von der rechten Roboterseite je einen schwarzen Stift vor und hinter der Achse ein.
 
 ### 3 / 63
 
@@ -146,19 +146,23 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Push the short end of a long blue pin into the middle hole of a dark grey cross block.
+1. Hold the dark grey block with the cross hole at the front.
+2. From the robot’s left, push a long blue pin into the middle hole, short end first.
 
 **NB**
 
-1. Skyv den korte enden av en lang blå pinne inn i det midterste hullet på en mørkegrå kryssblokk.
+1. Hold den mørkegrå blokken med krysshullet foran.
+2. Skyv en lang blå pinne inn i det midterste hullet fra robotens venstre side, med den korte enden først.
 
 **RU**
 
-1. Вставьте короткий конец длинного синего штифта в среднее отверстие тёмно-серого крестового блока.
+1. Держите тёмно-серый блок крестообразным отверстием вперёд.
+2. С левой стороны робота вставьте длинный синий штифт коротким концом в среднее отверстие.
 
 **DE**
 
-1. Stecke das kurze Ende eines langen blauen Stifts in das mittlere Loch eines dunkelgrauen Kreuzblocks.
+1. Halte den dunkelgrauen Block mit dem Kreuzloch nach vorn.
+2. Stecke von der linken Roboterseite einen langen blauen Stift mit dem kurzen Ende zuerst ins mittlere Loch.
 
 ### 5 / 63
 
@@ -172,21 +176,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. From the robot’s right, push the pin through the front hole of the top bracket.
 2. Fit the second block from the robot’s left.
+3. The blocks can still turn until step 6.
 
 **NB**
 
 1. Skyv pinnen fra robotens høyre side gjennom det fremre hullet i den øvre braketten.
 2. Trykk den andre blokken på fra robotens venstre side.
+3. Blokkene kan fortsatt dreie til trinn 6.
 
 **RU**
 
 1. С правой стороны робота вставьте штифт в переднее отверстие верхнего кронштейна.
 2. Наденьте второй блок с левой стороны робота.
+3. До шага 6 блоки могут поворачиваться.
 
 **DE**
 
 1. Schiebe den Stift von der rechten Roboterseite durch das vordere Loch der oberen Halterung.
 2. Drücke den zweiten Block von der linken Roboterseite auf.
+3. Die Blöcke lassen sich bis Schritt 6 noch drehen.
 
 ### 6 / 63
 
@@ -198,19 +206,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Push a 3-long axle through the rear holes of both blocks and the middle hole of the bracket.
+1. From the robot’s left, push the 3L axle into the block’s rear hole.
+2. Turn the axle to fit the cross hole in the motor bracket.
+3. Push it through to the far side of the second block.
 
 **NB**
 
-1. Skyv en aksling med lengde 3 gjennom de bakre hullene i begge blokkene og det midterste hullet i braketten.
+1. Skyv 3L-akslingen inn i det bakre hullet i blokken fra robotens venstre side.
+2. Vri akslingen så den passer i krysshullet i motorbraketten.
+3. Skyv den helt gjennom den andre blokken.
 
 **RU**
 
-1. Проденьте ось длиной 3 через задние отверстия обоих блоков и среднее отверстие кронштейна.
+1. С левой стороны робота вставьте ось 3L в заднее отверстие блока.
+2. Поверните ось, чтобы она вошла в крестообразное отверстие крепления мотора.
+3. Продвиньте ось до дальнего края второго блока.
 
 **DE**
 
-1. Schiebe eine 3er-Achse durch die hinteren Löcher beider Blöcke und das mittlere Loch der Halterung.
+1. Schiebe die 3L-Achse von der linken Roboterseite ins hintere Loch des Blocks.
+2. Drehe sie passend zum Kreuzloch der Motorhalterung.
+3. Schiebe sie bis zur Außenseite des zweiten Blocks durch.
 
 ### 7 / 63
 
@@ -222,23 +238,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Build two long rails on the table.
-2. Push an 8-long axle with a stop through the end hole of a grey 13-hole beam until the stop meets the beam.
+1. Make two rails on the table.
+2. Push an 8L axle through the end hole of each grey 13-hole beam until the stop touches the beam.
+3. The axles can slide until you fit the bushes in steps 21 and 23.
 
 **NB**
 
-1. Bygg to lange bjelker på bordet.
-2. Skyv en aksling med lengde 8 og stoppkant gjennom endehullet i en grå bjelke med 13 hull til stoppkanten møter bjelken.
+1. Lag to skinner på bordet.
+2. Skyv en 8L-aksling gjennom det ytterste hullet i hver grå bjelke med 13 hull til stoppkanten møter bjelken.
+3. Akslingene kan gli til du setter på bøssingene i trinn 21 og 23.
 
 **RU**
 
-1. Соберите на столе две длинные направляющие.
-2. Проденьте ось длиной 8 с упором через крайнее отверстие серой балки на 13 отверстий, пока упор не коснётся балки.
+1. Соберите две направляющие на столе.
+2. Вставьте ось 8L в крайнее отверстие каждой серой балки на 13 отверстий до упора.
+3. Оси могут сдвигаться, пока вы не наденете втулки на шагах 21 и 23.
 
 **DE**
 
-1. Baue auf dem Tisch zwei lange Träger.
-2. Schiebe eine 8er-Achse mit Anschlag durch das Endloch eines grauen Balkens mit 13 Löchern, bis der Anschlag am Balken anliegt.
+1. Baue zwei Schienen auf dem Tisch.
+2. Schiebe je eine 8L-Achse bis zum Anschlag ins letzte Loch eines grauen Balkens mit 13 Löchern.
+3. Die Achsen können noch rutschen, bis du in Schritt 21 und 23 die Buchsen aufsteckst.
 
 ### 8 / 63
 
@@ -340,25 +360,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Build the ball holder separately on the table.
 2. Count from the rear of a grey 7-hole beam.
-3. Push the short ends of two long blue pins into holes 1 and 3.
+3. From the robot’s left, push two long blue pins into holes 1 and 3, short ends first.
 
 **NB**
 
 1. Bygg kuleholderen for seg på bordet.
 2. Tell bakfra på en grå bjelke med 7 hull.
-3. Sett de korte endene av to lange blå pinner i hull 1 og 3.
+3. Skyv to lange blå pinner inn i hull 1 og 3 fra robotens venstre side, med de korte endene først.
 
 **RU**
 
 1. Отдельно соберите на столе держатель шара.
 2. Считайте сзади на серой балке с 7 отверстиями.
-3. Вставьте короткие концы двух длинных синих штифтов в отверстия 1 и 3.
+3. С левой стороны робота вставьте два длинных синих штифта короткими концами в отверстия 1 и 3.
 
 **DE**
 
 1. Baue den Kugelhalter separat auf dem Tisch.
 2. Zähle am grauen Balken mit 7 Löchern von hinten.
-3. Stecke die kurzen Enden zweier langer blauer Stifte in die Löcher 1 und 3.
+3. Stecke von der linken Roboterseite zwei lange blaue Stifte mit den kurzen Enden zuerst in Loch 1 und 3.
 
 ### 12 / 63
 
@@ -370,19 +390,23 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Slide the dark grey ball socket onto the pins, with the open cup down.
+1. With the cup open at the bottom, slide it along the pins up to the beam.
+2. One hole’s length of each pin stays free for step 13.
 
 **NB**
 
-1. Skyv den mørkegrå kuleskålen inn på pinnene, med åpningen ned.
+1. Skyv skålen inn på pinnene helt til bjelken med åpningen ned.
+2. La en hullengde av hver pinne være fri til trinn 13.
 
 **RU**
 
-1. Наденьте на штифты тёмно-серое гнездо для шара открытой чашей вниз.
+1. Наденьте чашу отверстием вниз на штифты до самой балки.
+2. Штифты выступают на одно отверстие для шага 13.
 
 **DE**
 
-1. Schiebe die dunkelgraue Kugelaufnahme auf die Stifte, die offene Schale zeigt nach unten.
+1. Schiebe die Schale mit der Öffnung nach unten auf den Stiften bis an den Balken.
+2. Für Schritt 13 bleibt von jedem Stift eine Lochlänge frei.
 
 ### 13 / 63
 
@@ -564,27 +588,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Press a large motor onto the other two pins of each beam.
-2. They go into the outer two holes of the bracket on top of the motor.
-3. The red hubs point forwards and the grey beams are on the inner sides.
+1. Set both motors on the table with their red hubs at the front.
+2. From the inside, press each beam’s two back pins into the outer holes of the top bracket.
+3. Keep the motors supported as you fit them in steps 20 and 22.
 
 **NB**
 
-1. Trykk en stor motor på de to andre pinnene på hver bjelke.
-2. De går inn i de to ytterste hullene i braketten oppå motoren.
-3. De røde navene peker forover, og de grå bjelkene er på innsiden.
+1. Legg begge motorene på bordet med de røde navene foran.
+2. Trykk de to bakerste pinnene på hver bjelke inn i de ytterste hullene på den øvre braketten fra innsiden.
+3. Støtt motorene når du fester dem i trinn 20 og 22.
 
 **RU**
 
-1. На два других штифта каждой балки наденьте большой мотор.
-2. Штифты входят в два крайних отверстия кронштейна сверху на моторе.
-3. Красные ступицы смотрят вперёд, серые балки находятся с внутренней стороны.
+1. Положите оба мотора на стол красными ступицами вперёд.
+2. Изнутри вставьте два задних штифта каждой балки в крайние отверстия верхнего крепления.
+3. Поддерживайте моторы при установке на шагах 20 и 22.
 
 **DE**
 
-1. Drücke auf die zwei anderen Stifte jedes Balkens einen großen Motor.
-2. Sie kommen in die zwei äußeren Löcher der Halterung oben am Motor.
-3. Die roten Naben zeigen nach vorn, die grauen Balken liegen auf den Innenseiten.
+1. Lege beide Motoren mit den roten Naben nach vorn auf den Tisch.
+2. Drücke die beiden hinteren Stifte jedes Balkens von innen in die äußeren Löcher der oberen Halterung.
+3. Stütze die Motoren beim Einbau in Schritt 20 und 22 ab.
 
 ### 20 / 63
 
@@ -762,19 +786,19 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Push a blue axle pin into each of the four upright holes, cross end down.
+1. From above, press a blue axle pin into each cross hole, cross end first.
 
 **NB**
 
-1. Skyv en blå akselpinne ned i hvert av de fire loddrette hullene, med kryssenden ned.
+1. Trykk en blå akselpinne ned i hvert krysshull ovenfra, med kryssenden først.
 
 **RU**
 
-1. В каждое из четырёх вертикальных отверстий вставьте короткий синий штифт крестовым концом вниз.
+1. Сверху вставьте в каждое крестообразное отверстие синий штифт-ось крестообразным концом вперёд.
 
 **DE**
 
-1. Stecke in jedes der vier senkrechten Löcher einen blauen Achsstift, das Kreuzende nach unten.
+1. Stecke von oben einen blauen Achsstift mit dem Kreuzende zuerst in jedes Kreuzloch.
 
 ### 27 / 63
 
@@ -817,22 +841,22 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. Build the side beams on the table, starting on the left.
-2. Push the short end of a long blue pin into the left corner connector, into the hole between two of its pins.
+2. From the side with two pins, push a long blue pin into the hole between them, short end first.
 
 **NB**
 
 1. Bygg sidebjelkene på bordet, med venstre først.
-2. Skyv den korte enden av en lang blå pinne inn i det venstre hjørnestykket, i hullet mellom to av pinnene på det.
+2. Fra siden med to pinner skyver du en lang blå pinne inn i hullet mellom dem, med den korte enden først.
 
 **RU**
 
 1. Соберите боковые балки на столе, начиная с левой.
-2. Вставьте короткий конец длинного синего штифта в левый угловой соединитель, в отверстие между двумя его штифтами.
+2. Со стороны двух штифтов вставьте в отверстие между ними длинный синий штифт коротким концом вперёд.
 
 **DE**
 
 1. Baue die Seitenträger auf dem Tisch, zuerst den linken.
-2. Stecke das kurze Ende eines langen blauen Stifts in das linke Eckstück, in das Loch zwischen zwei seiner Stifte.
+2. Stecke von der Seite mit den zwei Stiften einen langen blauen Stift mit dem kurzen Ende zuerst ins Loch dazwischen.
 
 ### 29 / 63
 
@@ -844,19 +868,23 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Press these three pins into holes 1, 2 and 3 of a grey 11-hole beam, counted from the rear.
+1. From the outside, press the grey 11-hole beam onto the three pins using holes 1, 2 and 3 from the rear.
+2. One hole’s length of the blue pin sticks out for step 51.
 
 **NB**
 
-1. Trykk disse tre pinnene inn i hull 1, 2 og 3 på en grå bjelke med 11 hull, telt bakfra.
+1. Trykk den grå bjelken med 11 hull på de tre pinnene utenfra i hull 1, 2 og 3 bakfra.
+2. Den blå pinnen stikker ut én hullengde til trinn 51.
 
 **RU**
 
-1. Вставьте эти три штифта в отверстия 1, 2 и 3 серой балки на 11 отверстий, считая сзади.
+1. Снаружи наденьте серую балку на 11 отверстий на три штифта через отверстия 1, 2 и 3, считая сзади.
+2. Синий штифт выступает на одно отверстие для шага 51.
 
 **DE**
 
-1. Drücke diese drei Stifte in die Löcher 1, 2 und 3 eines grauen Balkens mit 11 Löchern, von hinten gezählt.
+1. Drücke den grauen Balken mit 11 Löchern von außen mit Loch 1, 2 und 3 von hinten auf die drei Stifte.
+2. Der blaue Stift steht für Schritt 51 eine Lochlänge über.
 
 ### 30 / 63
 
@@ -998,27 +1026,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. This white L beam is for the left side, with the long arm up and the short arm pointing backwards.
-2. Push a black pin into the top hole and the round end of a blue axle pin into the hole below it.
-3. Both point right.
+1. Hold the left white L-beam with its long arm up and its short arm pointing back.
+2. From the inside, push a black pin into the top hole.
+3. From the same side, insert a blue axle pin below it, round end first.
 
 **NB**
 
-1. Denne hvite L-bjelken skal på venstre side, med den lange armen opp og den korte bakover.
-2. Skyv en svart pinne inn i det øverste hullet og den runde enden av en blå akselpinne inn i hullet under.
-3. Begge peker mot høyre.
+1. Hold den venstre hvite L-bjelken med den lange armen opp og den korte bakover.
+2. Skyv en svart pinne inn i det øverste hullet fra innsiden.
+3. Sett en blå akselpinne i hullet under fra samme side, med den runde enden først.
 
 **RU**
 
-1. Эта белая Г-образная балка для левой стороны: длинное плечо смотрит вверх, короткое назад.
-2. В верхнее отверстие вставьте чёрный штифт, а в отверстие под ним короткий синий штифт круглым концом.
-3. Оба направлены вправо.
+1. Держите левую белую Г-образную балку длинным плечом вверх, коротким назад.
+2. Изнутри вставьте чёрный штифт в верхнее отверстие.
+3. С той же стороны вставьте ниже синий штифт-ось круглым концом вперёд.
 
 **DE**
 
-1. Dieser weiße L-Balken ist für die linke Seite, der lange Arm zeigt nach oben und der kurze nach hinten.
-2. Stecke einen schwarzen Stift in das oberste Loch und das runde Ende eines blauen Achsstifts in das Loch darunter.
-3. Beide zeigen nach rechts.
+1. Halte den linken weißen L-Balken mit dem langen Arm nach oben und dem kurzen nach hinten.
+2. Stecke von innen einen schwarzen Stift ins oberste Loch.
+3. Stecke von derselben Seite einen blauen Achsstift mit dem runden Ende zuerst ins Loch darunter.
 
 ### 36 / 63
 
@@ -1030,27 +1058,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Make the right side as a mirror image, with the pins pointing to the left.
-2. Here you also push the short end of a long blue pin into the last hole of the short arm.
-3. Put this part aside too.
+1. Mirror the left support for the right side, inserting both pins from the inside again.
+2. From the same side, push a long blue pin into the last hole of the short arm, short end first.
+3. Set both supports aside for steps 51 and 53.
 
 **NB**
 
-1. Lag høyre side speilvendt, med pinnene mot venstre.
-2. Her skyver du også den korte enden av en lang blå pinne inn i det ytterste hullet på den korte armen.
-3. Legg denne delen til side også.
+1. Speilvend venstre støtte for høyre side og sett pinnene inn fra innsiden.
+2. Skyv inn en lang blå pinne fra samme side i det siste hullet på den korte armen, kort ende først.
+3. Spar støttene til trinn 51 og 53.
 
 **RU**
 
-1. Соберите правую деталь зеркально, штифты смотрят влево.
-2. Здесь вставьте ещё короткий конец длинного синего штифта в крайнее отверстие короткого плеча.
-3. Эту деталь тоже отложите.
+1. Соберите правую опору зеркально левой, снова вставляя оба штифта изнутри.
+2. С той же стороны вставьте длинный синий штифт коротким концом в крайнее отверстие короткого плеча.
+3. Отложите обе опоры до шагов 51 и 53.
 
 **DE**
 
-1. Baue die rechte Seite spiegelbildlich, die Stifte zeigen nach links.
-2. Hier steckst du außerdem das kurze Ende eines langen blauen Stifts in das äußerste Loch des kurzen Arms.
-3. Lege auch dieses Teil beiseite.
+1. Baue die rechte Stütze spiegelbildlich zur linken und stecke beide Stifte wieder von innen ein.
+2. Stecke von derselben Seite einen langen blauen Stift mit dem kurzen Ende zuerst ins letzte Loch des kurzen Arms.
+3. Lege beide Stützen für Schritt 51 und 53 beiseite.
 
 ### 37 / 63
 
@@ -1062,27 +1090,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Fit the battery in the EV3 brick before mounting it.
+1. Fit the rechargeable battery in the EV3 brick, or use 6 AA batteries.
 2. Set the brick screen up, ports A–D forward, as seen from behind.
-3. On the left, pin the upper front holes 2 and 3, counting from the front.
+3. From the left, push black pins into the upper front holes 2 and 3, counting from the front.
 
 **NB**
 
-1. Sett batteriet i EV3-klossen på bordet, ved siden av understellet.
+1. Sett det oppladbare batteriet i EV3-klossen, eller bruk 6 AA-batterier.
 2. Se bakfra med skjermen opp og portene A–D fremover.
-3. Sett svarte pinner til venstre i hull 2 og 3 i øverste rad foran, telt forfra.
+3. Skyv svarte pinner inn fra venstre i hull 2 og 3 i øverste rad foran, telt forfra.
 
 **RU**
 
-1. На столе рядом с шасси установите батареи в блок EV3.
+1. Установите в блок EV3 аккумулятор или 6 батареек AA.
 2. Вид сзади, экран сверху, порты A–D спереди.
 3. Слева вставьте чёрные штифты в отверстия 2 и 3 верхнего переднего ряда, считая спереди.
 
 **DE**
 
-1. Setze die Batterien am Tisch neben dem Fahrgestell in den EV3-Stein ein.
+1. Setze den Akku in den EV3-Stein ein oder verwende 6 AA-Batterien.
 2. Blick von hinten, Bildschirm oben, Ports A–D vorn.
-3. Stecke links schwarze Stifte in die Löcher 2 und 3 der oberen vorderen Reihe, von vorn gezählt.
+3. Stecke von links schwarze Stifte in Loch 2 und 3 der oberen vorderen Reihe, von vorn gezählt.
 
 ### 38 / 63
 
@@ -1095,25 +1123,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. With a gyro, go to step 39 instead.
-2. Otherwise fit the red beam with two long blue pins, long ends first through its rear holes.
+2. Otherwise push two long blue pins through the two rear holes of the red beam from the left, long ends first.
 3. Use the top rear row, then go to step 42.
 
 **NB**
 
 1. Med gyro går du rett til trinn 39.
-2. Fest ellers den røde bjelken med to lange blå pinner, lange ender først gjennom de bakerste hullene.
+2. Ellers skyver du to lange blå pinner fra venstre gjennom de to bakerste hullene i den røde bjelken, med de lange endene først.
 3. Bruk øverste rad bak og gå til trinn 42.
 
 **RU**
 
 1. С гироскопом переходите сразу к шагу 39.
-2. Иначе закрепите красную балку двумя длинными синими штифтами, вставив их длинными концами в задние отверстия.
+2. Иначе слева вставьте два длинных синих штифта длинными концами в два задних отверстия красной балки.
 3. Используйте верхний задний ряд и переходите к шагу 42.
 
 **DE**
 
 1. Mit Gyrosensor geht es direkt zu Schritt 39.
-2. Sonst befestige den roten Balken mit zwei langen blauen Stiften, die langen Enden zuerst durch die hinteren Löcher.
+2. Sonst schiebe von links zwei lange blaue Stifte mit den langen Enden zuerst durch die beiden hinteren Löcher des roten Balkens.
 3. Nimm die obere hintere Reihe und geh zu Schritt 42.
 
 ### 39 / 63
@@ -1127,26 +1155,26 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. For the gyro, count the top rear holes from the front.
-2. Put a black pin in hole 1.
-3. Insert the short end of a long blue pin in hole 3.
+2. From the left, push a black pin into hole 1.
+3. From the same side, push a long blue pin into hole 3, short end first.
 
 **NB**
 
 1. For gyroen teller du hullene øverst bak fra fronten.
-2. Sett en svart pinne i hull 1.
-3. Sett den korte enden av en lang blå pinne i hull 3.
+2. Skyv en svart pinne inn i hull 1 fra venstre.
+3. Skyv en lang blå pinne inn i hull 3 fra samme side, med den korte enden først.
 
 **RU**
 
 1. Для гироскопа считайте отверстия верхнего заднего ряда спереди.
-2. Вставьте чёрный штифт в отверстие 1.
-3. Вставьте короткий конец длинного синего штифта в отверстие 3.
+2. Слева вставьте чёрный штифт в отверстие 1.
+3. С той же стороны вставьте длинный синий штифт коротким концом в отверстие 3.
 
 **DE**
 
 1. Für den Gyrosensor zählst du die Löcher oben hinten von vorn.
-2. Stecke einen schwarzen Stift in Loch 1.
-3. Stecke das kurze Ende eines langen blauen Stifts in Loch 3.
+2. Stecke von links einen schwarzen Stift in Loch 1.
+3. Stecke von derselben Seite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 3.
 
 ### 40 / 63
 
@@ -1158,23 +1186,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Slide the gyro sensor onto the two rear pins.
+1. Slide the gyro along the two rear pins up to the brick.
 2. The arrows face up and the cable socket points backwards.
+3. One hole’s length of the blue pin stays free for step 42.
 
 **NB**
 
-1. Skyv gyrosensoren inn på de to bakerste pinnene.
+1. Skyv gyroen inn på de to bakerste pinnene helt til klossen.
 2. Pilene vender opp og kabelkontakten peker bakover.
+3. La én hullengde av den blå pinnen være fri til trinn 42.
 
 **RU**
 
-1. Наденьте гироскопический датчик на два задних штифта.
+1. Наденьте гироскоп на два задних штифта до самого блока.
 2. Стрелки смотрят вверх, разъём назад.
+3. Синий штифт выступает на одно отверстие для шага 42.
 
 **DE**
 
-1. Schiebe den Gyrosensor auf die zwei hinteren Stifte.
+1. Schiebe den Gyrosensor auf den beiden hinteren Stiften bis an den Stein.
 2. Die Pfeile zeigen nach oben, die Kabelbuchse nach hinten.
+3. Der blaue Stift steht für Schritt 42 eine Lochlänge über.
 
 ### 41 / 63
 
@@ -1186,19 +1218,19 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Push the cross end of a blue axle pin into the middle hole of the sensor.
+1. From the left, push a blue axle pin into the middle hole of the gyro, cross end first.
 
 **NB**
 
-1. Skyv kryssenden av en blå akselpinne inn i det midterste hullet på sensoren.
+1. Skyv en blå akselpinne inn i det midterste hullet på gyroen fra venstre, med kryssenden først.
 
 **RU**
 
-1. В среднее отверстие датчика вставьте короткий синий штифт крестовым концом.
+1. Слева вставьте синий штифт-ось в среднее отверстие гироскопа крестообразным концом вперёд.
 
 **DE**
 
-1. Stecke das Kreuzende eines blauen Achsstifts in das mittlere Loch des Sensors.
+1. Stecke von links einen blauen Achsstift mit dem Kreuzende zuerst ins mittlere Loch des Gyrosensors.
 
 ### 42 / 63
 
@@ -1271,22 +1303,22 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. Hold the red 3-hole beam against the rear group.
-2. Push two long blue pins, long end first, through its two rear holes into the brick.
+2. From the right, push two long blue pins through its two rear holes into the brick, long ends first.
 
 **NB**
 
 1. Hold den røde bjelken med 3 hull mot den bakre gruppen.
-2. Skyv to lange blå pinner, med den lange enden først, gjennom de to bakerste hullene og inn i klossen.
+2. Skyv to lange blå pinner fra høyre gjennom de to bakerste hullene og inn i klossen, med de lange endene først.
 
 **RU**
 
 1. Приложите к задней группе красную балку на 3 отверстия.
-2. Через два её задних отверстия вставьте в блок два длинных синих штифта длинным концом вперёд.
+2. Справа вставьте через два задних отверстия балки в блок два длинных синих штифта длинными концами вперёд.
 
 **DE**
 
 1. Halte den roten Balken mit 3 Löchern an die hintere Gruppe.
-2. Schiebe zwei lange blaue Stifte mit dem langen Ende voran durch seine zwei hinteren Löcher in den Stein.
+2. Schiebe von rechts zwei lange blaue Stifte mit den langen Enden zuerst durch die beiden hinteren Löcher in den Stein.
 
 ### 45 / 63
 
@@ -1326,22 +1358,22 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Plug a 25 cm cable into the middle motor.
+1. With the latch up, plug a 25 cm cable into the middle motor.
 2. Leave the free end behind the motor for now.
 
 **NB**
 
-1. Sett en kabel på 25 cm i midtmotoren.
+1. Sett en kabel på 25 cm i midtmotoren med låsetappen opp.
 2. La den frie enden ligge bak motoren foreløpig.
 
 **RU**
 
-1. Подключите кабель 25 см к центральному мотору.
+1. Вставьте кабель 25 см в центральный мотор защёлкой вверх.
 2. Пока оставьте свободный конец позади мотора.
 
 **DE**
 
-1. Stecke ein 25-cm-Kabel in den Motor in der Mitte.
+1. Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte.
 2. Lass das freie Ende zunächst hinter dem Motor liegen.
 
 ### 47 / 63
@@ -1354,22 +1386,22 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Give each drive motor its own 25 cm cable.
+1. Plug a 25 cm cable into each drive motor, latch up.
 2. Keep track of left B and right C.
 
 **NB**
 
-1. Koble en kabel på 25 cm til hver drivmotor.
+1. Sett en kabel på 25 cm i hver drivmotor med låsetappen opp.
 2. Hold rede på venstre B og høyre C.
 
 **RU**
 
-1. Подключите к каждому ведущему мотору кабель 25 см.
+1. Вставьте в каждый приводной мотор кабель 25 см защёлкой вверх.
 2. Запомните, какой кабель слева (B) и какой справа (C).
 
 **DE**
 
-1. Verbinde jeden Fahrmotor mit einem eigenen 25-cm-Kabel.
+1. Stecke in jeden Antriebsmotor ein 25-cm-Kabel mit der Rastnase nach oben.
 2. Merke dir B links und C rechts.
 
 ### 48 / 63
@@ -1380,25 +1412,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Run A and B forward over the left motor and C over the right.
 2. Keep the cables flat, away from the raised centre and the wheels.
-3. Leave all three plugs loose at the front.
+3. Leave all three plugs loose at the front until step 58.
 
 **NB**
 
 1. Legg A og B fremover over venstre motor og C over høyre.
 2. Legg kablene flatt, unna den høye midtdelen og hjulene.
-3. La de tre pluggene være løse foran.
+3. La de tre pluggene være løse foran til trinn 58.
 
 **RU**
 
 1. Проложите A и B вперёд поверх левого мотора, а C поверх правого.
 2. Уложите кабели плашмя, в стороне от центрального выступа и колёс.
-3. Оставьте все три штекера свободными спереди.
+3. До шага 58 оставьте все три штекера свободными спереди.
 
 **DE**
 
 1. Führe A und B über den linken Motor nach vorn und C über den rechten.
 2. Lege die Kabel flach, fern vom hohen Mittelteil und den Rädern.
-3. Lass alle drei Stecker vorn lose.
+3. Lass alle drei Stecker bis Schritt 58 vorn lose.
 
 ### 49 / 63
 
@@ -1494,19 +1526,19 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Fix the right front leg with the other dark tan axle in the same way.
+1. Push the other dark tan axle into the right front leg from outside, plain end first.
 
 **NB**
 
-1. Fest det høyre forbeinet på samme måte med den andre mørkebeige akslingen.
+1. Skyv den andre mørkebeige akslingen inn i høyre forbein utenfra, med enden uten knott først.
 
 **RU**
 
-1. Так же закрепите правую переднюю опору второй тёмно-бежевой осью.
+1. Снаружи вставьте в правую переднюю опору вторую тёмно-бежевую ось концом без шипа вперёд.
 
 **DE**
 
-1. Befestige das rechte Vorderbein genauso mit der anderen dunkelbeigen Achse.
+1. Schiebe die zweite dunkelbeige Achse von außen mit dem Ende ohne Noppe zuerst ins rechte Vorderbein.
 
 ### 53 / 63
 
@@ -1572,23 +1604,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Seen from the front: push the wheel onto the left axle until it touches the bush.
-2. A short piece of axle sticks out of the wheel.
+1. Push the left wheel onto its axle up to the grey bush.
+2. Almost one hole’s length of axle sticks out.
+3. The wheel stays loose until step 57.
 
 **NB**
 
-1. Sett forfra: Skyv hjulet inn på den venstre akslingen til det møter bøssingen.
-2. Et lite stykke av akslingen stikker ut av hjulet.
+1. Skyv venstre hjul inn på akslingen helt til den grå bøssingen.
+2. Akslingen stikker ut nesten én hullengde.
+3. Hjulet sitter løst til trinn 57.
 
 **RU**
 
-1. Вид спереди: насадите колесо на левую ось до втулки.
-2. Небольшой кусочек оси выступает из колеса.
+1. Наденьте левое колесо на ось до серой втулки.
+2. Ось выступает почти на одно отверстие.
+3. До шага 57 колесо ещё не закреплено.
 
 **DE**
 
-1. Von vorn gesehen: Schiebe das Rad auf die linke Achse, bis es die Buchse berührt.
-2. Ein kurzes Stück Achse steht aus dem Rad heraus.
+1. Schiebe das linke Rad auf die Achse bis an die graue Buchse.
+2. Die Achse steht fast eine Lochlänge über.
+3. Bis Schritt 57 sitzt das Rad noch lose.
 
 ### 56 / 63
 
@@ -1596,23 +1632,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Fit the right wheel in the same way.
-2. With the power off, turn both wheels by hand. They must not rub against the legs or beams.
+1. Push the right wheel up to its grey bush too.
+2. Almost one hole’s length of axle sticks out.
+3. Step 57 secures both wheels.
 
 **NB**
 
-1. Sett på det høyre hjulet på samme måte.
-2. Drei begge hjulene for hånd med strømmen av. De må ikke gnisse mot beina eller bjelkene.
+1. Skyv også høyre hjul helt inn til den grå bøssingen.
+2. Akslingen stikker ut nesten én hullengde.
+3. Trinn 57 låser begge hjulene.
 
 **RU**
 
-1. Так же наденьте правое колесо.
-2. При выключенном питании проверните оба колеса рукой. Они не должны тереться о стойки или балки.
+1. Наденьте правое колесо тоже до серой втулки.
+2. Ось выступает почти на одно отверстие.
+3. На шаге 57 вы закрепите оба колеса.
 
 **DE**
 
-1. Stecke das rechte Rad genauso auf.
-2. Drehe beide Räder bei ausgeschaltetem Strom von Hand. Sie dürfen nicht an den Beinen oder Balken reiben.
+1. Schiebe auch das rechte Rad bis an die graue Buchse.
+2. Die Achse steht fast eine Lochlänge über.
+3. Schritt 57 sichert beide Räder.
 
 ### 57 / 63
 
@@ -1625,22 +1665,22 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. Slide one yellow half bush onto each axle up to the rim.
-2. Spin both wheels by hand and check for rubbing.
+2. With the EV3 off, turn both wheels by hand and check that neither rubs against a leg or beam.
 
 **NB**
 
 1. Skyv en gul halvbøssing inn til felgen på hver aksling.
-2. Drei begge hjulene for hånd og sjekk at de ikke gnisser.
+2. Slå av EV3-klossen, drei begge hjulene for hånd og sjekk at de ikke gnisser mot bein eller bjelker.
 
 **RU**
 
 1. Наденьте на каждую ось жёлтую полувтулку до обода диска.
-2. Прокрутите оба колеса рукой и убедитесь, что они ничего не задевают.
+2. При выключенном блоке EV3 проверните оба колеса рукой и убедитесь, что они не задевают опоры и балки.
 
 **DE**
 
 1. Schiebe auf jede Achse eine gelbe Halbbuchse bis zur Felge.
-2. Drehe beide Räder von Hand und prüfe, ob etwas schleift.
+2. Drehe bei ausgeschaltetem EV3 beide Räder von Hand und prüfe, ob sie frei an Beinen und Balken vorbeilaufen.
 
 ### 58 / 63
 
@@ -1648,25 +1688,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Connect the middle motor to port A.
+1. With the latches up, plug the middle motor cable into port A.
 2. Connect the left motor to port B.
 3. Connect the right motor to port C.
 
 **NB**
 
-1. Koble midtmotoren til port A.
+1. Hold låsetappene opp og sett kabelen fra midtmotoren i port A.
 2. Koble den venstre motoren til port B.
 3. Koble den høyre motoren til port C.
 
 **RU**
 
-1. Подключите центральный мотор к порту A.
+1. Поверните штекеры защёлками вверх и вставьте кабель центрального мотора в порт A.
 2. Подключите левый мотор к порту B.
 3. Подключите правый мотор к порту C.
 
 **DE**
 
-1. Verbinde den Motor in der Mitte mit Port A.
+1. Halte die Rastnasen oben und stecke das Kabel des mittleren Motors in Port A.
 2. Verbinde den linken Motor mit Port B.
 3. Verbinde den rechten Motor mit Port C.
 
@@ -1682,25 +1722,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Without a gyro, continue at step 60.
 2. Connect the gyro to port 2 with a 25 cm cable.
-3. Loop the slack behind the brick, clear of the ball.
+3. Keep the loop high behind the brick, clear of the ball and charging socket.
 
 **NB**
 
 1. Uten gyro går du til trinn 60.
 2. Koble gyroen til port 2 med en kabel på 25 cm.
-3. Legg slakken i en løkke bak klossen, unna kulen.
+3. Hold løkken høyt bak klossen, unna kulen og ladekontakten.
 
 **RU**
 
 1. Без гироскопа перейдите к шагу 60.
 2. Подключите гироскоп к порту 2 кабелем 25 см.
-3. Соберите запас кабеля петлёй за блоком, подальше от шарика.
+3. Уложите петлю повыше за блоком, подальше от шарика и разъёма зарядки.
 
 **DE**
 
 1. Ohne Gyrosensor geht es bei Schritt 60 weiter.
 2. Verbinde den Gyrosensor über ein 25-cm-Kabel mit Port 2.
-3. Lege den Kabelrest in eine Schlaufe hinter dem Stein, weg von der Kugel.
+3. Halte die Schlaufe hoch hinter dem Stein, weg von Kugel und Ladebuchse.
 
 ### 60 / 63
 
@@ -1738,25 +1778,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. With the EV3 off, unplug only A, B and C.
-2. Pull out the two front axles by their studs.
+1. With the EV3 off, press the latches and unplug only A, B and C at the brick.
+2. Pull the two front leg axles out by their studs.
 3. Support the brick while removing the two L beams.
 
 **NB**
 
-1. Med EV3 slått av, koble bare fra A, B og C.
-2. Trekk ut begge forakslene etter knottene.
+1. Slå av EV3-klossen, trykk ned låsetappene og trekk bare ut A, B og C på klossen.
+2. Trekk akslingene ut av begge forbeina etter knottene.
 3. Støtt klossen mens du tar av begge L-bjelkene.
 
 **RU**
 
-1. На выключенном блоке EV3 отсоедините только кабели A, B и C.
+1. Выключите блок EV3, нажмите на защёлки и отсоедините от блока только кабели A, B и C.
 2. Вытяните обе оси передних опор за шипы.
 3. Снимите обе Г-образные балки, придерживая блок.
 
 **DE**
 
-1. Ziehe am ausgeschalteten EV3 nur die Kabel A, B und C ab.
+1. Drücke am ausgeschalteten EV3 die Rastnasen und ziehe nur A, B und C am Stein ab.
 2. Ziehe beide Achsen der Vorderbeine an den Noppen heraus.
 3. Halte den Stein beim Abziehen beider L-Balken fest.
 
@@ -1767,22 +1807,22 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. Lift the brick straight up with its four legs and the gyro or red spacer.
-2. Change the batteries.
+2. Set the brick aside and replace the rechargeable battery or the 6 AA batteries.
 
 **NB**
 
 1. Løft klossen rett opp med de fire beina og gyroen eller det røde avstandsstykket.
-2. Bytt batteriene.
+2. Legg klossen til side og bytt det oppladbare batteriet eller de 6 AA-batteriene.
 
 **RU**
 
 1. Поднимите блок вертикально вместе с четырьмя опорами и гироскопом или красной проставкой.
-2. Замените батарейки.
+2. Положите блок в сторону и замените аккумулятор или 6 батареек AA.
 
 **DE**
 
 1. Hebe den Stein mit allen vier Beinen und dem Gyro oder dem roten Abstandhalter gerade hoch.
-2. Wechsle die Batterien.
+2. Lege den Stein zur Seite und wechsle den Akku oder die 6 AA-Batterien.
 
 ### 63 / 63
 
@@ -1790,24 +1830,24 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Refit the brick as in steps 48–53.
+1. Reverse the removal steps to refit the brick and supports, as shown in steps 48–53.
 2. Reconnect A, B and C as in step 58.
 3. If fitted, check the gyro cable against step 59.
 
 **NB**
 
-1. Sett klossen på igjen som i trinn 48–53.
+1. Følg trinnene for demontering i omvendt rekkefølge og fest klossen og støttene som vist i trinn 48–53.
 2. Koble til A, B og C igjen som i trinn 58.
 3. Har du gyro, sjekk kabelen mot trinn 59.
 
 **RU**
 
-1. Установите блок по шагам 48–53.
+1. Установите блок и опоры в обратном порядке, как показано на шагах 48–53.
 2. Подключите кабели A, B и C, как в шаге 58.
 3. Если есть гироскоп, проверьте его кабель по шагу 59.
 
 **DE**
 
-1. Setze den Stein wie in den Schritten 48–53 wieder ein.
+1. Setze den Stein und die Stützen in umgekehrter Reihenfolge wieder ein wie in Schritt 48–53.
 2. Schließe A, B und C wie in Schritt 58 wieder an.
 3. Prüfe bei eingebautem Gyro das Kabel anhand von Schritt 59.
