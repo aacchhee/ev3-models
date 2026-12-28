@@ -49,13 +49,14 @@ class SocketTests(unittest.TestCase):
         # the gear to check that the green cross rotates with the part.
         d = np.sqrt(.5)
         rotation = np.array([[d, -d, 0], [d, d, 0], [0, 0, 1]])
-        row = ("3648b", 72, [0, 0, 0], rotation)
         ends = np.array([[0., 0, -10], [0., 0, 10]])
-        np.testing.assert_allclose(socket_marks.cross_arm(self.lib, row, ends), [d, d, 0])
-        for x in (-10, 10):
-            for y in (-10, 10):
-                crank = ends + rotation @ [x, y, 0]
-                self.assertIsNone(socket_marks.cross_arm(self.lib, row, crank))
+        for number in ("3648b", "3648"):
+            row = (number, 72, [0, 0, 0], rotation)
+            np.testing.assert_allclose(socket_marks.cross_arm(self.lib, row, ends), [d, d, 0])
+            for x in (-10, 10):
+                for y in (-10, 10):
+                    crank = ends + rotation @ [x, y, 0]
+                    self.assertIsNone(socket_marks.cross_arm(self.lib, row, crank))
 
     def test_lesson_marks(self):
         marks = sight.marks(self.lib, self.rows, self.shifts)
