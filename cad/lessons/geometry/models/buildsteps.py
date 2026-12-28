@@ -464,6 +464,7 @@ def main():
     book = json.loads((folder / "plan.json").read_text(encoding="utf8"))
     stable = book.get("format") == "lessons"
     if stable:
+        WHOLE["95646c01"] = "95646"  # Count the EV3 brick under its own number with either battery.
         sys.path.insert(0, str(HERE.parents[2]))
         from step_plan import load
         # The combined reader includes mutually exclusive actions. Validate
@@ -554,6 +555,7 @@ def main():
                         order.extend([f"0 !BRICKSTUDIO ID {ref}", lines[ref-1]])
                     readers[option].append({
                         "id": step["id"], "text": step["text"],
+                        **({"optional": step["optional"]} if "optional" in step else {}),
                         "parts": {k: int(v) for k, v in (t.split(":") for t in got.split())},
                         "pictures": [f"steps/{a.model}-step-{n:02}.png"]})
             if "chapter" in step:
@@ -573,13 +575,15 @@ def main():
             if book.get("front") and "only" in step: view = ["moduleView", *view]  # a group on the table
             if second and step.get("own", True): view += [other(front if view else None, eye, second)]
             what = ["takeOff"] if step.get("off") or step.get("unplug") else ["added"] if shows and (n == 1 or not book.get("front")) else []
-            if n == 1: what += ["rings"]
+            if n == 1: what = [] if a.model == "flipper-sumo" else [*what, "rings"]  # It starts with a motor on its own.
             hint = [] if view+what == ["added"] else [f"          hint: {' '.join(view+what)}" if view+what else "          hint: ''"]
             page = step.get("page") or (1 if n == finished and not ours else None)
             if step.get("own", True):
                 public += [f"        - plate: {a.model}-step-{n:02}", *([f"          page: {page}"] if page else []), *([f"          tray: {got}"] if got else []), *hint]
             else:
                 public += [f"        - page: {page}"]
+            if stable and "optional" in step:
+                public += [f"          optional: {q(step['optional'])}"]
             public += [f"          text: [{', '.join(q(chr(10).join(t)) for t in step['text'])}]"]
         outputs = {build_file: "\n".join(build), "public.yml": "\n".join(public)+"\n"}
         for target, value in outputs.items():
@@ -592,7 +596,8 @@ def main():
             for option in options:
                 suffix = "-" + option if option else ""
                 (folder / f"order{suffix}.ldr").write_text("\n".join(orders[option])+"\n", encoding="utf8")
-                data = json.dumps({"steps": readers[option]}, ensure_ascii=False)
+                extra = {"extra": book["reader"]["extra"]} if "extra" in book["reader"] else {}
+                data = json.dumps({**extra, "steps": readers[option]}, ensure_ascii=False)
                 (folder / f"reader{suffix}.json").write_text(data, encoding="utf8")
         return views
 
@@ -637,7 +642,7 @@ def main():
     prepare.geometry({p[0] for j in jobs for p in j[3]} | {p[0] for p in full}, prefix=a.model+"-")
     source = prepare.BUILD / f"{a.model}-cad.json"
     if stable:
-        add_routes(source, book.get("routes", {}), book.get("routeEnds"), {ref+1: row for ref, row in parts.items()})
+        add_routes(source, book.get("routes", {}), book.get("routeEnds"), {ref+1: row for ref, row in parts.items()}, book.get("flat"))
     if cover:
         full = routed(full, cover.get("routes", []))
         render([[str(folder / f"{a.model}.png"), cover["eye"], full, 0, False, [], False, [], None, 720]], source)
@@ -725,6 +730,14 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
             for kind, panel in extra.get(n, []):
                 if kind in ("second", "whole"):
                     panel[2:4] = rows, before
+            # A second camera can show the offset catch on a single loose plug.
+            # Include the lead in the crop and keep the arrow and socket in view.
+            if second and not step.get("secondWhole") and len(new) == 1 and rows[before][0] == "933c01":
+                ends = [rows[before][2], *[arrow[1] for arrow in arrows]]
+                reach = 40 * np.concatenate([np.eye(3), -np.eye(3)])
+                for kind, panel in extra[n]:
+                    if kind == "second":
+                        panel[8] = (np.array(ends)[:, None, :] + reach).reshape(-1, 3).tolist()
         tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags")])
     out = render(tasks, source)
     if extra: render([task for step in extra.values() for _, task in step], source)

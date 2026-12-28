@@ -116,6 +116,9 @@ module.exports = function stage(dist) {
     assert.ok(page>0 && page<=supplements[id].pages && width>0 && height>0 &&
       x>=0 && y>=0 && x+width<=w && y+height<=h,id);
   }
+  // Versions that share the drawings of their robot but show themselves finished on the overview.
+  const portraits=items.flatMap(item=>item.profiles.filter(p=>p.id!==item.id && !p.guide &&
+    fs.existsSync(posters+'/'+p.id+'.png')).map(p=>p.id));
   // Related robots can share a challenge without copying four translations.
   const {activities,sources,robots}=yaml.parse(get('lessons/projects.yml'));
   const introductions={};
@@ -300,9 +303,9 @@ module.exports = function stage(dist) {
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(inventory.map(({id})=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews,portraits}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews,portraits}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

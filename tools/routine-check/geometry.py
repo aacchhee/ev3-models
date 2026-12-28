@@ -237,14 +237,15 @@ def volume_faults(R):
 
 
 def motor_bearings(R):
-    """95658 may be split into housing and rotor, with a free rotation about local X."""
+    """The two halves of 99617c01 reflect across local X, so its axle has no preferred end."""
     for i, (_, _, part, _, case) in enumerate(R):
         if part != '99550c01':
             continue
         matches = [j for j, (_, _, hub, _, rotor) in enumerate(R)
                    if hub == '99617c01'
                    and np.linalg.norm(case[:3, 3] - rotor[:3, 3]) < .01
-                   and np.linalg.norm(case[:3, 0] - rotor[:3, 0]) < .001]
+                   and min(np.linalg.norm(case[:3, 0] - sign * rotor[:3, 0])
+                           for sign in (1, -1)) < .001]
         if len(matches) == 1:
             yield i, matches[0]
 

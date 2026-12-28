@@ -23,17 +23,42 @@ def norm(p):
     return D['same'].get(p, p)
 
 
+def manufactured(rows):
+    """Count one moulded 53992 per 24 straight and 12 curved sections.
+
+    Group by placement step and colour. Keep other belt representations
+    unchanged. Geometry and duplicate checks still use every section.
+    """
+    groups = collections.defaultdict(list)
+    for row in rows:
+        _, step, part, colour, _ = row
+        if part in ('53992k01', '53992k02'):
+            groups[step, colour].append(row)
+        else:
+            yield row
+    for (step, colour), parts in groups.items():
+        n, remainder = divmod(len(parts), 36)
+        if remainder or sum(p[2] == '53992k01' for p in parts) != 24 * n:
+            yield from parts
+            continue
+        for number, _, _, _, pose in parts[::36]:
+            yield number, step, '53992', colour, pose
+
+
 def steps(file):
     text = Path(file).read_text(encoding='utf-8')
     out = [collections.Counter()]
     if file.endswith('.ldr'):
+        rows = []
         for l in text.splitlines():
             f = l.split(None, 14)
             if l.strip().upper() == '0 STEP':
                 out.append(collections.Counter())
             elif len(f) == 15 and f[0] == '1':
-                p = norm(f[14])
-                if p: out[-1][p] += 1
+                rows.append((len(rows) + 1, len(out), Path(f[14].lower()).stem, f[1], None))
+        for _, step, part, _, _ in manufactured(rows):
+            if p := norm(part):
+                out[step - 1][p] += 1
         return [c for c in out if c]
     d = json.loads(text); out = []
     for s in d['steps'] if isinstance(d, dict) else d:

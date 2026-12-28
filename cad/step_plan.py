@@ -48,7 +48,7 @@ STEP_KEYS = {
 # pulls derived from the actual joints. Keep the original strict format intact.
 LESSON_KEYS = {
     "id", "refs", "text", "eye", "pull", "only", "join", "away", "draw",
-    "detail", "routes", "tags", "arrows", "chapter", "sourceStep", "second",
+    "detail", "routes", "tags", "arrows", "optional", "chapter", "sourceStep", "second",
     "secondWhole", "fixedRoutes", "restore", "closeup", "flip", "slide", "turned", "off", "side", "cables", "page",
 }
 
@@ -98,6 +98,12 @@ def resolve(plan, parts):
                 require(tag and len(point) == 3 and all(map(isfinite, point)), "invalid plug tag")
             fixed = step.get("fixedRoutes", [])
             require(set(fixed) <= set(step.get("routes", [])), "faded cables must be among the routes of the step")
+            if not step.get("off"):
+                for route in fixed:
+                    if route in plan.get("flat", {}):
+                        plugs = plan["flat"][route]["plugs"]
+                        require(len(plugs) == 2 and plugs[0] in placed and not set(plugs) & (new | set(join)),
+                                "a faded cable must already be in place")
             for route in step.get("routes", []):
                 points = plan["routes"][route]
                 points = points["points"] if isinstance(points, dict) else points
@@ -188,7 +194,13 @@ def choose(plan, parts, option):
     members = [name for names in choices.values() for name in names]
     if len(members) != len(set(members)) or set(members) - {s["id"] for s in plan["steps"]}:
         raise ValueError("Unknown or repeated choice step")
-    skipped = set(members) - set(choices[option])
+    # A module common to all powered options can be omitted on a bare chassis.
+    exclude = plan.get("exclude", {})
+    shared = {s["id"] for s in plan["steps"]} - set(members)
+    if set(exclude) - set(choices) or any(
+            len(names) != len(set(names)) or set(names) - shared for names in exclude.values()):
+        raise ValueError("Expected shared step IDs for each excluded group")
+    skipped = (set(members) - set(choices[option])) | set(exclude.get(option, []))
     omitted = {r for s in plan["steps"] if s["id"] in skipped for r in s["refs"]}
     plan["steps"] = [s for s in plan["steps"] if s["id"] not in skipped]
     for step in plan["steps"]:
@@ -209,6 +221,7 @@ def choose(plan, parts, option):
             del plan["routes"][route]
             del plan["routeParts"][route]
             plan.get("routeEnds", {}).pop(route, None)
+            plan.get("flat", {}).pop(route, None)
     for view in [*plan["steps"], plan.get("cover", {})]:
         for key in ("routes", "fixedRoutes"):
             if key in view:

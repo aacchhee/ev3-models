@@ -82,6 +82,7 @@ def check_counts(rows, reader, titles, sets):
             out.append(('FAULT', step, f'#{n} {part}: same part in the same place as #{seen[key]}, counted twice'))
         seen[key] = n
 
+    rows = list(count_guide.manufactured(rows))
     if reader:
         steps = reader['steps']
         last = max(r[1] for r in rows)

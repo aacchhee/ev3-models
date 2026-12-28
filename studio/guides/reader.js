@@ -614,7 +614,7 @@ function showCredits(course) {
   else video.href=selected.youtube;
   if (['robot-arm','cor3'].includes(guide)) video.textContent='YouTube · '+t('originalVersion');
   const changes=link.hidden ? '' : credit.slice(byline.length);
-  const rover=['discovery','endeavour','droidbot-2'].includes(section);
+  const rover=['discovery','enterprise','endeavour','droidbot-2'].includes(section);
   const mechanism=['robot-arm','cor3','quadcopter'].includes(guide);
   const addCredit=(redrawn||hasPlates) && (mechanism || !(rover ? credit.includes('LDraw.org') : credit.includes('LDraw')));
   const redrawLabel=mechanism && info?.redrawn ? 'modelRedraw' : rover ? 'roverRedraw' : 'redraw';
@@ -626,7 +626,7 @@ function showCredits(course) {
   el('licence').hidden=!course || !!info && !info.license && !info.own;
   el('licence').href=shareAlike ? info.license : info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
   el('licence').textContent=shareAlike ? 'CC BY-SA 4.0' : info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
-  el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(section);
+  el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(selected.id);
   el('cadSources').hidden=!models[section];
   if (models[section]) {
     el('description').href='https://ev3lessons.com/en/RobotDesigns.html#panel'+models[section][0];
@@ -785,6 +785,8 @@ function showCourse() {
       }
       el('drawings').append(drawing(view,'build',index+1));
     } else if (pieces[section]) {
+      // Changing the batteries is ours, so it has no page in the author's manual.
+      el('seePage').hidden=!page;
       el('seePage').textContent=t('fullPage')+' '+page;
       el('seePage').onclick=openPage;
       // Steps that build a module on the table say so above the drawing.
@@ -843,7 +845,7 @@ function about(steps) {
   const shown=whole || own?.own || own?.cover ? section : guide;
   const old=el('portrait').querySelector('img');
   if (old?.src.startsWith('blob:')) URL.revokeObjectURL(old.src);
-  el('portrait').replaceChildren(...(hasPictures(shown) ? [cataloguePicture(shown)] : []));
+  el('portrait').replaceChildren(...(hasPictures(shown) ? [cataloguePicture(shown,whole && version)] : []));
   const facts=[whole && levels[guide] && t('level-'+levels[guide].level), t('steps').replace('#',steps), kitLabel(version)].filter(Boolean);
   el('facts').replaceChildren(node('span',facts.join(' · ')),versionMark(version,true));
   const rows=whole && (overviews[version] || overviews[guide]) || [];
@@ -866,7 +868,7 @@ function cutout(picture,w,h,[x,y,width,height]) {
   window.append(picture);
   return window;
 }
-function cataloguePicture(id) {
+function cataloguePicture(id,variant) {
   const wrapper=node('span','');
   wrapper.className='portrait';
   const picture=node('img','');
@@ -887,6 +889,8 @@ function cataloguePicture(id) {
     picture.src=sheets.has(id)||bundled.has(id)?'illustrations/covers/'+id+'.png':sourceFor(id,0);
     wrapper.append(picture);
   }
+  // Versions that share a guide can each have a picture of the finished robot.
+  if (portraits.includes(variant)) picture.src='illustrations/covers/'+variant+'.png';
   return wrapper;
 }
 let kind='';
@@ -930,9 +934,9 @@ function drawCards() {
   const found=Object.fromEntries(Object.keys(kinds).map(id=>[id,{cards:[]}]));
   for (const item of items) {
     let profiles=item.profiles;
-    // Discovery shares one guide. Match a version name or kit number
+    // Match a version name or kit number
     // (e.g. 95650) on the same profile as the set and colour filters.
-    if (searching && item.id==='discovery') {
+    if (searching && ['discovery','enterprise','track3r'].includes(item.id)) {
       const matches=profiles.map(p=>[p.name,profileName(p),p.id,p.kit,...variants[p.id].name].join(' ').toLowerCase().split(/\s+/));
       const specific=term.filter(w=>matches.some(words=>words.includes(w)));
       profiles=profiles.filter((p,i)=>specific.every(w=>matches[i].includes(w)));
@@ -1035,7 +1039,7 @@ function showVersions() {
     const {name,about}=variants[p.id], button=node('button','');
     button.dataset.version=p.id;
     button.setAttribute('aria-pressed',String(p.id===version));
-    if (profiles.some(p=>p.guide)) button.append(cataloguePicture(p.guide || selected.id));
+    if (profiles.some(p=>p.guide || portraits.includes(p.id))) button.append(cataloguePicture(p.guide || selected.id,p.id));
     button.append(node('b',name[locale]),versionMark(p.id,true),node('span',about?.[locale] || ''),
       node('small',[p.id===version && '✓ '+t('variantNow'),kitLabel(p.id) || (p.kit!=='EV3' && p.kit)].filter(Boolean).join(' · ')));
     button.onclick=()=>{
@@ -1094,7 +1098,7 @@ function showParts() {
   const list=el('partsList');
   list.replaceChildren();
   // A module's note goes before the version's, and both before the guide's own.
-  const groups=Object.entries((section!==guide && needs[section]) || needs[version] || needs[guide] || {});
+  const groups=Object.entries((section!==guide && needs[section]) || needs[version] || needs[guide] || needs[selected.id] || {});
   el('needsTitle').textContent=groups.length ? t('need-'+groups[0][0]) : '';
   for (const [group,rows] of groups) {
     const fold=group==='details';
@@ -1112,7 +1116,8 @@ function showParts() {
 }
 function introduction(id) {
   const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
-  el('summary').textContent=(guide!==id && variants[guide]?.about || summary)[locale];
+  // A version with features of its own, or with its own drawings, says what it is in its own words.
+  el('summary').textContent=((guide!==id || version!==id && overviews[version]) && variants[version]?.about || summary)[locale];
   // Limits and motor directions of our own models belong beside the tasks, where the program is written.
   el('use').hidden=!use.length;
   el('useTitle').textContent=t('projectSetup');
@@ -1200,7 +1205,7 @@ function show() {
   const p = selected.profiles.find(p=>p.id===version);
   // Most versions share the robot's guide. A few have drawings of their own.
   guide = p.guide || selected.id;
-  el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(guide);
+  el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(selected.id==='track3r' ? selected.id : guide);
   el('modelDirectory').querySelector('span').textContent=t('modelDirectory');
   section = p.guide || el('module').value;
   el('module').hidden = !selected.modules || !!p.guide;
@@ -1221,7 +1226,7 @@ function show() {
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
-    const pair=(version==='discovery-dual' || version==='droidbot-2') && p.ports[port]==='color';
+    const pair=['discovery-dual','enterprise-dual','droidbot-2'].includes(version) && p.ports[port]==='color';
     const role=p.roles?.[port];
     const kind=p.ports[port];
     const roleName=role && labels['role-'+role]?.[locale];

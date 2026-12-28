@@ -10,7 +10,7 @@ from connections import Library, placed, unit
 
 sys.path.append(str(Path(__file__).resolve().parents[3]))
 import ribbon  # noqa: E402
-from flat_cable import surface  # noqa: E402
+from flat_cable import surface, sweep  # noqa: E402
 
 
 class LessonLibrary(Library):
@@ -60,16 +60,64 @@ def loose(line):
     return [Path(fields[14]).stem, int(fields[1]), *(list(map(float, fields[a:b])) for a, b in ((2, 5), (5, 14)))]
 
 
-def add_routes(source, routes, ends, parts):
-    """Extend the disposable renderer input only. Cables never enter the parts count."""
+def cable_path(points):
+    """Round each bend without changing the socket positions or exit tangents."""
+    points = np.asarray(points, float)
+    path = [points[0]]
+    for a, b, c in zip(points, points[1:], points[2:]):
+        start = b + .45 * (a-b)
+        end = b + .45 * (c-b)
+        path.extend((1-t)**2*start + 2*t*(1-t)*b + t*t*end for t in np.linspace(0, 1, 9))
+    return np.array([*path, points[-1]])
+
+
+def flat_lead(points, spec, parts):
+    """Triangles of a flat cable in a plan that keeps its routes as polylines and the plugs in "flat".
+
+    Straight runs with rounded corners, where lead() draws a spline. Flipper Sumo and TRACK3R use it.
+    parts[ref - 1] is the row of a placement. "offsets" and "poses" place the plugs of an exploded or loose cable.
+    """
+    poses = []
+    for key, offset, override in zip(spec["plugs"], spec.get("offsets", [[0, 0, 0]] * 2),
+                                     spec.get("poses", [None, None]), strict=True):
+        name, _, origin, rotation = parts[key - 1]
+        if name != "933c01":
+            raise ValueError(f"Expected a cable plug at part {key}")
+        if override is not None:
+            origin, rotation = override
+        matrix = np.eye(4)
+        matrix[:3, :3] = np.reshape(rotation, (3, 3))
+        matrix[:3, 3] = np.add(origin, offset)
+        poses.append(matrix)
+    exits = [pose[:3, 3] + pose[:3, 2] * 14 for pose in poses]
+    path = cable_path(points)
+    if not np.allclose(path[[0, -1]], exits, atol=.1):
+        raise ValueError(f"Lead {spec['plugs']} should start and end at {exits}")
+    for pose, i, j in zip(poses, [0, -1], [1, -2], strict=True):
+        if unit(path[j] - path[i]) @ pose[:3, 2] < .999:
+            raise ValueError(f"Lead {spec['plugs']} bends at the plug")
+    return surface(sweep(path, *poses))
+
+
+def add_routes(source, routes, ends, parts, flat=None):
+    """Extend the disposable renderer input only. Cables never enter the parts count.
+
+    parts holds the row of each placement ID. flat is the entry of that name in a plan with polylines.
+    """
     if not routes:
         return
     data = json.loads(source.read_bytes())
     for key, route in routes.items():
         end = (ends or {}).get(key)
-        _, rings, _ = lead(route, parts, end and loose(end))
+        if flat and key in flat:
+            colour = int(flat[key].get("colour", 0))
+            lines = [f"3 {colour} " + " ".join(f"{x:.4f}" for x in triangle.ravel())
+                     for triangle in flat_lead(route, flat[key], {ref-1: row for ref, row in parts.items()})]
+        else:
+            _, rings, _ = lead(route, parts, end and loose(end))
+            lines = ribbon.quads(rings)
         # Show a loose plug before its numbered part is seated in a socket.
-        data[f"cord-{key}.dat"] = [*ribbon.quads(rings), *([end] if end else [])]
+        data[f"cord-{key}.dat"] = [*lines, *([end] if end else [])]
     source.write_text(json.dumps(data, separators=(",", ":")), encoding="utf8")
 
 

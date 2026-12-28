@@ -4,7 +4,7 @@ For new or revised drawings, see [the step plan standard](../../../STEP-PLANS.md
 
 ## Overview
 
-Follow [the overview rules](../../../BUILDING-GUIDE-RULES.md#overview). Add three or four features for each profile to [overviews.yml](overviews.yml), one row per feature in English, Norwegian Bokmål, Russian and German. A version without rows of its own uses those of its robot. The picture is the catalogue picture, the summary comes from [projects.yml](projects.yml), and the difficulty and sets from their own files. A module shows its own cover when it has one.
+Follow [the overview rules](../../../BUILDING-GUIDE-RULES.md#overview). Add three or four features for each profile to [overviews.yml](overviews.yml), one row per feature in English, Norwegian Bokmål, Russian and German. A version without rows of its own uses those of its robot. The picture is the catalogue picture, the summary comes from [projects.yml](projects.yml), and the difficulty and sets from their own files. A module shows its own cover when it has one. So does a version that shares the drawings of its robot, from `cad-covers/<version>.png`. A version with rows of its own takes its summary from `about` in [variants.yml](variants.yml).
 
 ## Preparation notes
 

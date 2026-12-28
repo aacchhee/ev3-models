@@ -5,7 +5,7 @@ from pathlib import Path
 import tempfile
 from unittest import TestCase
 
-from cad.step_plan import assembly_lines, load, part_rows, reader, resolve
+from cad.step_plan import assembly_lines, choose, load, part_rows, reader, resolve
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = ROOT / "cad/variants/simple-sugo-standard"
@@ -76,3 +76,34 @@ class StepPlan(TestCase):
             (folder / "model.ldr").write_text(("0 !BRICKSTUDIO ID 1\n" + self.rows[1] + "\n") * 2, encoding="utf8")
             with self.assertRaisesRegex(ValueError, "Duplicate part ID"):
                 load(folder)
+
+    def test_exclude_shared_module_on_one_variant(self):
+        plan = {"steps": [{"id": name, "refs": [i]} for i, name in
+                          enumerate(["frame", "motor", "fork", "claw"], 1)],
+                "choices": {"base": [], "lift": ["fork"], "grab": ["claw"]},
+                "exclude": {"base": ["motor"]}}
+        parts = dict.fromkeys(range(1, 5))
+        for name, ids in (("base", {1}), ("lift", {1, 2, 3}), ("grab", {1, 2, 4})):
+            projected, rows = choose(plan, parts, name)
+            self.assertEqual(rows.keys(), ids)
+            self.assertEqual(len(projected["steps"]), len(ids))
+        for invalid in ({"base": ["fork"]}, {"unknown": []}, {"base": ["motor", "motor"]}):
+            with self.assertRaisesRegex(ValueError, "shared step"):
+                choose(dict(plan, exclude=invalid), parts, "base")
+
+    def test_omitted_tool_hides_every_cable_pose(self):
+        plan = {
+            "steps": [{"id": "chassis", "refs": [1]}, {"id": "tool", "refs": [2, 3]}],
+            "choices": {"base": [], "full": ["tool"]},
+            "cover": {"refs": [1, 2, 3], "routes": ["drive", "A"], "fixedRoutes": ["A"]},
+            "routeParts": {"drive": [1], "A": [2, 3], "A-fit": [2, 3]},
+        }
+        for field in ("routes", "flat", "routeEnds"):
+            plan[field] = dict.fromkeys(plan["routeParts"], {})
+        parts = dict.fromkeys([1, 2, 3])
+        base, _ = choose(plan, parts, "base")
+        full, _ = choose(plan, parts, "full")
+        for field in ("routes", "flat", "routeEnds", "routeParts"):
+            self.assertEqual(set(base[field]), {"drive"})
+            self.assertEqual(set(full[field]), {"drive", "A", "A-fit"})
+        self.assertEqual(base["cover"], {"refs": [1], "routes": ["drive"], "fixedRoutes": []})
