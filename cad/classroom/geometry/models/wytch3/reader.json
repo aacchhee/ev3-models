@@ -439,10 +439,10 @@
     },
     {
       "text": [
-        "Push the long axle at the red hub into the motor.\nSeat the other axle and the black pin in the frame until the track is tight against it.",
-        "Skyv den lange akselen ved det røde navet inn i motoren.\nFør den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.",
-        "Вставьте длинную ось у красной ступицы в мотор.\nВторую ось и чёрный штифт вставьте в раму до упора.",
-        "Schiebe die lange Achse an der roten Nabe in den Motor.\nSetze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt."
+        "Push the long axle at the red hub into the motor.\nPush the other axle and the black pin into the marked holes low on the motor.\nPress until the track is tight against it.",
+        "Skyv den lange akselen ved det røde navet inn i motoren.\nSkyv den andre akselen og den svarte pinnen inn i de merkede hullene nederst på motoren.\nTrykk til beltet sitter tett inntil.",
+        "Вставьте длинную ось у красной ступицы в мотор.\nВторую ось и чёрный штифт вставьте в отмеченные отверстия внизу мотора.\nПрижмите гусеницу вплотную к мотору.",
+        "Schiebe die lange Achse an der roten Nabe in den Motor.\nSchiebe die andere Achse und den schwarzen Stift in die markierten Löcher unten am Motor.\nDrücke, bis die Kette dicht anliegt."
       ],
       "parts": {},
       "id": "track-left-mount",
@@ -622,10 +622,10 @@
     },
     {
       "text": [
-        "Push the long axle at the red hub into the motor.\nSeat the other axle and the black pin in the frame until the track is tight against it.",
-        "Skyv den lange akselen ved det røde navet inn i motoren.\nFør den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.",
-        "Вставьте длинную ось у красной ступицы в мотор.\nВторую ось и чёрный штифт вставьте в раму до упора.",
-        "Schiebe die lange Achse an der roten Nabe in den Motor.\nSetze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt."
+        "Push the long axle at the red hub into the motor.\nPush the other axle and the black pin into the marked holes low on the motor.\nPress until the track is tight against it.",
+        "Skyv den lange akselen ved det røde navet inn i motoren.\nSkyv den andre akselen og den svarte pinnen inn i de merkede hullene nederst på motoren.\nTrykk til beltet sitter tett inntil.",
+        "Вставьте длинную ось у красной ступицы в мотор.\nВторую ось и чёрный штифт вставьте в отмеченные отверстия внизу мотора.\nПрижмите гусеницу вплотную к мотору.",
+        "Schiebe die lange Achse an der roten Nabe in den Motor.\nSchiebe die andere Achse und den schwarzen Stift in die markierten Löcher unten am Motor.\nDrücke, bis die Kette dicht anliegt."
       ],
       "parts": {},
       "id": "track-right-mount",
@@ -958,7 +958,7 @@
     },
     {
       "text": [
-        "Push the notched 2L axle into the motor and a grey pulley onto it.\nPut two black pins in each side of the motor.",
+        "Push the short 2L axle into the motor and a grey pulley onto it.\nPut two black pins in each side of the motor.",
         "Skyv den korte 2L-akselen inn i motoren og en grå remskive inn på den.\nSett to svarte pinner i hver side av motoren.",
         "Вставьте в мотор короткую ось 2L и наденьте на неё серый шкив.\nС каждой стороны мотора вставьте по два чёрных штифта.",
         "Schiebe die kurze 2L-Achse in den Motor und eine graue Riemenscheibe darauf.\nStecke in jede Seite des Motors zwei schwarze Stifte."
@@ -1173,10 +1173,10 @@
     },
     {
       "text": [
-        "Press the other L beam onto the five pins on the opposite side.\nTurn the blades by hand. The band must run freely.",
-        "Trykk den andre L-bjelken inn på de fem pinnene på motsatt side.\nDrei bladene for hånd. Strikken skal gå fritt.",
-        "Наденьте вторую Г-образную балку на пять штифтов с другой стороны.\nПроверните лезвия рукой. Резинка должна идти свободно.",
-        "Drücke den anderen L-Balken auf die fünf Stifte der Gegenseite.\nDrehe die Klingen von Hand. Der Gummiring muss frei laufen."
+        "Press the other L beam onto the five pins on the opposite side.\nTurn the blades by hand. The band must run freely.\nThe broom still rocks on the motor. The steering links hold it in steps 98 and 99.",
+        "Trykk den andre L-bjelken inn på de fem pinnene på motsatt side.\nDrei bladene for hånd. Strikken skal gå fritt.\nKosten kan fortsatt vippe på motoren. Styreleddene holder den fast i trinn 98 og 99.",
+        "Наденьте вторую Г-образную балку на пять штифтов с другой стороны.\nПроверните лезвия рукой. Резинка должна идти свободно.\nМетла пока качается на моторе. Рулевые тяги закрепят её на шагах 98 и 99.",
+        "Drücke den anderen L-Balken auf die fünf Stifte der Gegenseite.\nDrehe die Klingen von Hand. Der Gummiring muss frei laufen.\nDer Besen kippt noch auf dem Motor. Die Lenkstangen halten ihn in Schritt 98 und 99 fest."
       ],
       "parts": {
         "32526-0": 1
@@ -1672,10 +1672,10 @@
     },
     {
       "text": [
-        "Put a black pin in the side of the handle on each side, in front of the legs.\nPress a small white panel onto each pin. The tips point up.",
-        "Sett en svart pinne i skaftet på hver side, foran beina.\nTrykk et lite hvitt panel inn på hver pinne. Spissene peker opp.",
-        "С каждой стороны вставьте в черенок чёрный штифт перед ногами.\nНаденьте на каждый штифт малую белую панель. Острые концы смотрят вверх.",
-        "Stecke auf jeder Seite vor den Beinen einen schwarzen Stift in den Stiel.\nDrücke auf jeden Stift ein kleines weißes Paneel. Die Spitzen zeigen nach oben."
+        "Put a black pin in the side of the handle on each side, in front of the legs.\nPress a small white panel onto each pin. Turn the tips up.",
+        "Sett en svart pinne i skaftet på hver side, foran beina.\nTrykk et lite hvitt panel inn på hver pinne. Drei spissene opp.",
+        "С каждой стороны вставьте в черенок чёрный штифт перед ногами.\nНаденьте на каждый штифт малую белую панель. Поверните острые концы вверх.",
+        "Stecke auf jeder Seite vor den Beinen einen schwarzen Stift in den Stiel.\nDrücke auf jeden Stift ein kleines weißes Paneel. Drehe die Spitzen nach oben."
       ],
       "parts": {
         "2780-0": 2,
@@ -1810,10 +1810,10 @@
     },
     {
       "text": [
-        "Push a black pin into the first round hole from the end of the long arm, on the side of the hand.\nPress the curved white panel onto it by its marked hole. It can still turn.",
-        "Skyv en svart pinne inn i det første runde hullet fra enden av den lange armen, på samme side som hånden.\nTrykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.",
-        "Вставьте чёрный штифт в первое круглое отверстие от конца длинного плеча, со стороны кисти.\nНаденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.",
-        "Schiebe einen schwarzen Stift in das erste runde Loch vom Ende des langen Arms, auf der Seite der Hand.\nDrücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen."
+        "Push a black pin into the first round hole from the end of the long arm, on the side of the hand.\nPress the curved white panel onto it by its marked hole.\nIt can still turn. Set it as in the picture.",
+        "Skyv en svart pinne inn i det første runde hullet fra enden av den lange armen, på samme side som hånden.\nTrykk det buede hvite panelet inn på den med det merkede hullet.\nPanelet kan fortsatt dreies. Still det som på bildet.",
+        "Вставьте чёрный штифт в первое круглое отверстие от конца длинного плеча, со стороны кисти.\nНаденьте на него изогнутую белую панель отмеченным отверстием.\nПанель ещё поворачивается. Установите её, как на рисунке.",
+        "Schiebe einen schwarzen Stift in das erste runde Loch vom Ende des langen Arms, auf der Seite der Hand.\nDrücke das gewölbte weiße Paneel mit dem markierten Loch darauf.\nEs lässt sich noch drehen. Stelle es wie im Bild ein."
       ],
       "parts": {
         "2780-0": 1,
@@ -1891,10 +1891,10 @@
     },
     {
       "text": [
-        "Push a black pin into the first round hole from the end of the long arm, on the side of the hand.\nPress the curved white panel onto it by its marked hole. It can still turn.",
-        "Skyv en svart pinne inn i det første runde hullet fra enden av den lange armen, på samme side som hånden.\nTrykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.",
-        "Вставьте чёрный штифт в первое круглое отверстие от конца длинного плеча, со стороны кисти.\nНаденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.",
-        "Schiebe einen schwarzen Stift in das erste runde Loch vom Ende des langen Arms, auf der Seite der Hand.\nDrücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen."
+        "Push a black pin into the first round hole from the end of the long arm, on the side of the hand.\nPress the curved white panel onto it by its marked hole.\nIt can still turn. Set it as in the picture.",
+        "Skyv en svart pinne inn i det første runde hullet fra enden av den lange armen, på samme side som hånden.\nTrykk det buede hvite panelet inn på den med det merkede hullet.\nPanelet kan fortsatt dreies. Still det som på bildet.",
+        "Вставьте чёрный штифт в первое круглое отверстие от конца длинного плеча, со стороны кисти.\nНаденьте на него изогнутую белую панель отмеченным отверстием.\nПанель ещё поворачивается. Установите её, как на рисунке.",
+        "Schiebe einen schwarzen Stift in das erste runde Loch vom Ende des langen Arms, auf der Seite der Hand.\nDrücke das gewölbte weiße Paneel mit dem markierten Loch darauf.\nEs lässt sich noch drehen. Stelle es wie im Bild ein."
       ],
       "parts": {
         "2780-0": 1,
@@ -1938,10 +1938,10 @@
     },
     {
       "text": [
-        "Put a black pin in the side of the handle on each side, behind the back.\nPress a long white panel onto each pin. The tips point up and to the front.",
-        "Sett en svart pinne i skaftet på hver side, bak ryggen.\nTrykk et langt hvitt panel inn på hver pinne. Spissene peker opp og fremover.",
-        "С каждой стороны вставьте в черенок чёрный штифт позади спины.\nНаденьте на каждый штифт длинную белую панель. Острые концы смотрят вверх и вперёд.",
-        "Stecke auf jeder Seite hinter dem Rücken einen schwarzen Stift in den Stiel.\nDrücke auf jeden Stift ein langes weißes Paneel. Die Spitzen zeigen nach oben und vorn."
+        "Put a black pin in the side of the handle on each side, behind the back.\nPress a long white panel onto each pin. Turn the tips up and to the front.",
+        "Sett en svart pinne i skaftet på hver side, bak ryggen.\nTrykk et langt hvitt panel inn på hver pinne. Drei spissene opp og fremover.",
+        "С каждой стороны вставьте в черенок чёрный штифт позади спины.\nНаденьте на каждый штифт длинную белую панель. Поверните острые концы вверх и вперёд.",
+        "Stecke auf jeder Seite hinter dem Rücken einen schwarzen Stift in den Stiel.\nDrücke auf jeden Stift ein langes weißes Paneel. Drehe die Spitzen nach oben und vorn."
       ],
       "parts": {
         "2780-0": 2,
@@ -2153,10 +2153,10 @@
     },
     {
       "text": [
-        "Press the last long white panel onto the two free blue pins.\nIts tip lies over the panel next to it.",
-        "Trykk det siste lange hvite panelet inn på de to frie blå pinnene.\nSpissen ligger over panelet ved siden av.",
-        "Наденьте последнюю длинную белую панель на два свободных синих штифта.\nЕё острый конец лежит поверх соседней панели.",
-        "Drücke das letzte lange weiße Paneel auf die zwei freien blauen Stifte.\nSeine Spitze liegt über dem Paneel daneben."
+        "Press the last long white panel onto the two free blue pins.\nIts tip lies over the panel next to it.\nThe cloak can turn on its front pin. Lower its tail as far as it goes.",
+        "Trykk det siste lange hvite panelet inn på de to frie blå pinnene.\nSpissen ligger over panelet ved siden av.\nKappen kan dreies om den fremste pinnen. Senk halen så langt den går.",
+        "Наденьте последнюю длинную белую панель на два свободных синих штифта.\nЕё острый конец лежит поверх соседней панели.\nПлащ поворачивается на переднем штифте. Опустите его задний конец до упора.",
+        "Drücke das letzte lange weiße Paneel auf die zwei freien blauen Stifte.\nSeine Spitze liegt über dem Paneel daneben.\nDer Umhang dreht sich um seinen vorderen Stift. Senke das hintere Ende, bis es anliegt."
       ],
       "parts": {
         "64681-15": 1
@@ -2221,9 +2221,9 @@
     {
       "text": [
         "Push this pin through the second round hole from the top of the back. The grey axle points up at the front.",
-        "Skyv denne pinnen gjennom det andre runde hullet ovenfra i ryggen. Den grå akselen står loddrett foran.",
-        "Вставьте этот штифт во второе сверху круглое отверстие спины. Серая ось стоит вертикально спереди.",
-        "Stecke diesen Stift durch das zweite runde Loch von oben im Rücken. Die graue Achse steht vorn senkrecht."
+        "Skyv denne pinnen gjennom det andre runde hullet ovenfra i ryggen. Den grå akselen peker opp foran.",
+        "Вставьте этот штифт во второе сверху круглое отверстие спины. Серая ось смотрит вверх спереди.",
+        "Stecke diesen Stift durch das zweite runde Loch von oben im Rücken. Die graue Achse zeigt vorn nach oben."
       ],
       "parts": {},
       "id": "head-mount",
@@ -2234,10 +2234,10 @@
     },
     {
       "text": [
-        "Press the fourth red 3L cross block onto the two free pins on the other side.",
-        "Trykk den fjerde røde 3L-kryssblokken inn på de to frie pinnene på den andre siden.",
-        "Наденьте четвёртый красный крестовой блок 3L на два свободных штифта с другой стороны.",
-        "Drücke den vierten roten 3L-Kreuzblock auf die zwei freien Stifte der anderen Seite."
+        "Press the fourth red 3L cross block onto the two free pins on the other side.\nThe red blocks and the head can turn. Set the grey axle almost upright, leaning slightly back.",
+        "Trykk den fjerde røde 3L-kryssblokken inn på de to frie pinnene på den andre siden.\nDe røde blokkene og hodet kan dreies. Still den grå akselen nesten loddrett, lent litt bakover.",
+        "Наденьте четвёртый красный крестовой блок 3L на два свободных штифта с другой стороны.\nКрасные блоки и голова поворачиваются. Поставьте серую ось почти вертикально, с небольшим наклоном назад.",
+        "Drücke den vierten roten 3L-Kreuzblock auf die zwei freien Stifte der anderen Seite.\nDie roten Blöcke und der Kopf lassen sich drehen. Stelle die graue Achse fast senkrecht, leicht nach hinten geneigt."
       ],
       "parts": {
         "42003-4": 1
@@ -2301,10 +2301,10 @@
     },
     {
       "text": [
-        "Push two 3L axles through the outer cross holes of a red 3L block.\nPush a yellow half bush onto each front end. These are the eyes.",
-        "Skyv to 3L-aksler gjennom de ytre krysshullene i en rød 3L-blokk.\nSkyv en gul halvbøssing inn på hver ende foran. Dette er øynene.",
-        "Вставьте две оси 3L в крайние крестовые отверстия красного блока 3L.\nНаденьте на передние концы по жёлтой полувтулке. Это глаза.",
-        "Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.\nStecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen."
+        "Push two 3L axles through the outer cross holes of a red 3L block.\nPush a yellow half bush onto each front end. These are the eyes.\nSet 31313 has only one left. Use a red bush for the other eye.",
+        "Skyv to 3L-aksler gjennom de ytre krysshullene i en rød 3L-blokk.\nSkyv en gul halvbøssing inn på hver ende foran. Dette er øynene.\nI sett 31313 er det bare én igjen. Bruk en rød bøssing til det andre øyet.",
+        "Вставьте две оси 3L в крайние крестовые отверстия красного блока 3L.\nНаденьте на передние концы по жёлтой полувтулке. Это глаза.\nВ наборе 31313 осталась только одна. Для другого глаза возьмите красную втулку.",
+        "Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.\nStecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen.\nIm Set 31313 ist nur noch eine übrig. Nimm für das andere Auge eine rote Buchse."
       ],
       "parts": {
         "4519-71": 2,
@@ -2385,10 +2385,10 @@
     },
     {
       "text": [
-        "Push a long blue pin through the end hole of each of two 7L beams.\nPush the pins into the round corner holes inside the white half. The beams lean together at the top.",
-        "Skyv en lang blå pinne gjennom endehullet på hver av to 7L-bjelker.\nSkyv pinnene inn i de runde hjørnehullene inni den hvite halvdelen. Bjelkene lener seg sammen på toppen.",
-        "Вставьте по длинному синему штифту в крайние отверстия двух балок 7L.\nВставьте штифты в круглые угловые отверстия внутри белой половины. Балки сходятся вверху.",
-        "Schiebe durch das Endloch von zwei 7L-Balken je einen langen blauen Stift.\nStecke die Stifte in die runden Ecklöcher innen in der weißen Hälfte. Die Balken lehnen oben aneinander."
+        "Push a long blue pin through the end hole of each of two 7L beams.\nPush the pins into the round corner holes inside the white half. Turn the beams until they meet at the top.",
+        "Skyv en lang blå pinne gjennom endehullet på hver av to 7L-bjelker.\nSkyv pinnene inn i de runde hjørnehullene inni den hvite halvdelen. Drei bjelkene til de møtes på toppen.",
+        "Вставьте по длинному синему штифту в крайние отверстия двух балок 7L.\nВставьте штифты в круглые угловые отверстия внутри белой половины. Поверните балки, чтобы они сошлись вверху.",
+        "Schiebe durch das Endloch von zwei 7L-Balken je einen langen blauen Stift.\nStecke die Stifte in die runden Ecklöcher innen in der weißen Hälfte. Drehe die Balken, bis sie sich oben berühren."
       ],
       "parts": {
         "32524-0": 2,
@@ -2725,10 +2725,10 @@
     },
     {
       "text": [
-        "Now the battery lid is free. Press the two tabs beside the loudspeaker and take it off.\nPut in six new AA batteries and put the lid back on, or put in the rechargeable battery.",
-        "Nå er batterilokket fritt. Klem på de to tappene ved høyttaleren, og ta det av.\nSett i seks nye AA-batterier og sett lokket på igjen, eller sett i det oppladbare batteriet.",
-        "Теперь крышка батарейного отсека свободна. Нажмите на два язычка у динамика и снимите её.\nВставьте шесть новых батареек AA и верните крышку на место или вставьте аккумулятор.",
-        "Jetzt ist der Batteriedeckel frei. Drücke auf die zwei Laschen am Lautsprecher und nimm ihn ab.\nSetze sechs neue AA-Batterien ein und den Deckel wieder auf, oder setze den Akku ein."
+        "Press the two tabs beside the loudspeaker and take the battery lid off.\nPut in six new AA batteries, or the rechargeable battery.\nPut the lid back on. The rechargeable battery needs no lid.",
+        "Klem på de to tappene ved høyttaleren, og ta batterilokket av.\nSett i seks nye AA-batterier eller det oppladbare batteriet.\nSett lokket på igjen. Det oppladbare batteriet trenger ikke lokk.",
+        "Нажмите на два язычка у динамика и снимите крышку батарейного отсека.\nВставьте шесть новых батареек AA или аккумулятор.\nВерните крышку на место. Аккумулятору крышка не нужна.",
+        "Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.\nSetze sechs neue AA-Batterien oder den Akku ein.\nSetze den Deckel wieder auf. Der Akku braucht keinen Deckel."
       ],
       "parts": {},
       "optional": 1,

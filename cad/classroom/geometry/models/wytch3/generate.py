@@ -253,9 +253,26 @@ def render(plan, parts, frames, numbers, dest, cover):
                 scene += [(draw.tube(f'under-{name}', routes[name][0]), routes[name][1], np.eye(4), name in fresh)
                           for name in names]
                 image = frame_detail(image, draw.straight(scene, detail['eye'], 900, 640))
+            elif detail.get('holes'):
+                image = frame_detail(image, hole_view(scratch, earlier, groups, detail))
             elif detail:
                 image = frame_detail(image, detail_picture(items, detail))
             credit(image, dest / (plate(step) + '.png'))
+
+
+def hole_view(file, earlier, units, detail):
+    """Mark the holes near one point that receive the units, without the units in front of them."""
+    import draw
+    import numpy as np
+    new = [(part, offset) for unit, offset in units for part in unit]
+    rows = [[name, colour, matrix[:3, 3].tolist(), matrix[:3, :3].ravel().tolist()]
+            for name, colour, matrix in [*earlier, *(part for part, _ in new)]]
+    shifts = np.array([[0, 0, 0]] * len(earlier) + [offset for _, offset in new], float)
+    rings = [ring for ring in draw.marks(rows, shifts)
+             if ring[2].row < len(earlier) and np.linalg.norm(ring[0] - np.array(detail['near'])) < 40]
+    points = (np.array([ring[0] for ring in rings]) @ draw.camera(detail['eye']).T)[:, :2]
+    return draw.step(file, None, earlier, [], detail['eye'], rings=rings, W=460, H=350, boxparts=[],
+                     focus=(points.min(axis=0) - 24, points.max(axis=0) + 24))
 
 
 def connector_detail(route, items):

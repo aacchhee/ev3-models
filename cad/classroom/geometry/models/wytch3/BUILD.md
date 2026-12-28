@@ -625,22 +625,26 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Push the long axle at the red hub into the motor.
-2. Seat the other axle and the black pin in the frame until the track is tight against it.
+2. Push the other axle and the black pin into the marked holes low on the motor.
+3. Press until the track is tight against it.
 
 **NB**
 
 1. Skyv den lange akselen ved det røde navet inn i motoren.
-2. Før den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.
+2. Skyv den andre akselen og den svarte pinnen inn i de merkede hullene nederst på motoren.
+3. Trykk til beltet sitter tett inntil.
 
 **RU**
 
 1. Вставьте длинную ось у красной ступицы в мотор.
-2. Вторую ось и чёрный штифт вставьте в раму до упора.
+2. Вторую ось и чёрный штифт вставьте в отмеченные отверстия внизу мотора.
+3. Прижмите гусеницу вплотную к мотору.
 
 **DE**
 
 1. Schiebe die lange Achse an der roten Nabe in den Motor.
-2. Setze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt.
+2. Schiebe die andere Achse und den schwarzen Stift in die markierten Löcher unten am Motor.
+3. Drücke, bis die Kette dicht anliegt.
 
 ### 25 · [LEGO 15](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=15)
 
@@ -907,22 +911,26 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Push the long axle at the red hub into the motor.
-2. Seat the other axle and the black pin in the frame until the track is tight against it.
+2. Push the other axle and the black pin into the marked holes low on the motor.
+3. Press until the track is tight against it.
 
 **NB**
 
 1. Skyv den lange akselen ved det røde navet inn i motoren.
-2. Før den andre akselen og den svarte pinnen inn i rammen til beltet sitter inntil.
+2. Skyv den andre akselen og den svarte pinnen inn i de merkede hullene nederst på motoren.
+3. Trykk til beltet sitter tett inntil.
 
 **RU**
 
 1. Вставьте длинную ось у красной ступицы в мотор.
-2. Вторую ось и чёрный штифт вставьте в раму до упора.
+2. Вторую ось и чёрный штифт вставьте в отмеченные отверстия внизу мотора.
+3. Прижмите гусеницу вплотную к мотору.
 
 **DE**
 
 1. Schiebe die lange Achse an der roten Nabe in den Motor.
-2. Setze die andere Achse und den schwarzen Stift in den Rahmen, bis die Kette anliegt.
+2. Schiebe die andere Achse und den schwarzen Stift in die markierten Löcher unten am Motor.
+3. Drücke, bis die Kette dicht anliegt.
 
 ## Drive motor cables · Kabler til drivmotorene · Кабели приводных моторов · Kabel der Antriebsmotoren
 
@@ -1450,7 +1458,7 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Push the notched 2L axle into the motor and a grey pulley onto it.
+1. Push the short 2L axle into the motor and a grey pulley onto it.
 2. Put two black pins in each side of the motor.
 
 **NB**
@@ -1766,21 +1774,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Press the other L beam onto the five pins on the opposite side.
 2. Turn the blades by hand. The band must run freely.
+3. The broom still rocks on the motor. The steering links hold it in steps 98 and 99.
 
 **NB**
 
 1. Trykk den andre L-bjelken inn på de fem pinnene på motsatt side.
 2. Drei bladene for hånd. Strikken skal gå fritt.
+3. Kosten kan fortsatt vippe på motoren. Styreleddene holder den fast i trinn 98 og 99.
 
 **RU**
 
 1. Наденьте вторую Г-образную балку на пять штифтов с другой стороны.
 2. Проверните лезвия рукой. Резинка должна идти свободно.
+3. Метла пока качается на моторе. Рулевые тяги закрепят её на шагах 98 и 99.
 
 **DE**
 
 1. Drücke den anderen L-Balken auf die fünf Stifte der Gegenseite.
 2. Drehe die Klingen von Hand. Der Gummiring muss frei laufen.
+3. Der Besen kippt noch auf dem Motor. Die Lenkstangen halten ihn in Schritt 98 und 99 fest.
 
 ## Broom handle · Kosteskaft · Черенок метлы · Besenstiel
 
@@ -2529,22 +2541,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Put a black pin in the side of the handle on each side, in front of the legs.
-2. Press a small white panel onto each pin. The tips point up.
+2. Press a small white panel onto each pin. Turn the tips up.
 
 **NB**
 
 1. Sett en svart pinne i skaftet på hver side, foran beina.
-2. Trykk et lite hvitt panel inn på hver pinne. Spissene peker opp.
+2. Trykk et lite hvitt panel inn på hver pinne. Drei spissene opp.
 
 **RU**
 
 1. С каждой стороны вставьте в черенок чёрный штифт перед ногами.
-2. Наденьте на каждый штифт малую белую панель. Острые концы смотрят вверх.
+2. Наденьте на каждый штифт малую белую панель. Поверните острые концы вверх.
 
 **DE**
 
 1. Stecke auf jeder Seite vor den Beinen einen schwarzen Stift in den Stiel.
-2. Drücke auf jeden Stift ein kleines weißes Paneel. Die Spitzen zeigen nach oben.
+2. Drücke auf jeden Stift ein kleines weißes Paneel. Drehe die Spitzen nach oben.
 
 ## Chest and arms · Bryst og armer · Туловище и руки · Brust und Arme
 
@@ -2739,22 +2751,26 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Push a black pin into the first round hole from the end of the long arm, on the side of the hand.
-2. Press the curved white panel onto it by its marked hole. It can still turn.
+2. Press the curved white panel onto it by its marked hole.
+3. It can still turn. Set it as in the picture.
 
 **NB**
 
 1. Skyv en svart pinne inn i det første runde hullet fra enden av den lange armen, på samme side som hånden.
-2. Trykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.
+2. Trykk det buede hvite panelet inn på den med det merkede hullet.
+3. Panelet kan fortsatt dreies. Still det som på bildet.
 
 **RU**
 
 1. Вставьте чёрный штифт в первое круглое отверстие от конца длинного плеча, со стороны кисти.
-2. Наденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.
+2. Наденьте на него изогнутую белую панель отмеченным отверстием.
+3. Панель ещё поворачивается. Установите её, как на рисунке.
 
 **DE**
 
 1. Schiebe einen schwarzen Stift in das erste runde Loch vom Ende des langen Arms, auf der Seite der Hand.
-2. Drücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen.
+2. Drücke das gewölbte weiße Paneel mit dem markierten Loch darauf.
+3. Es lässt sich noch drehen. Stelle es wie im Bild ein.
 
 ### 109 · [PDF 51](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=51)
 
@@ -2859,22 +2875,26 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Push a black pin into the first round hole from the end of the long arm, on the side of the hand.
-2. Press the curved white panel onto it by its marked hole. It can still turn.
+2. Press the curved white panel onto it by its marked hole.
+3. It can still turn. Set it as in the picture.
 
 **NB**
 
 1. Skyv en svart pinne inn i det første runde hullet fra enden av den lange armen, på samme side som hånden.
-2. Trykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.
+2. Trykk det buede hvite panelet inn på den med det merkede hullet.
+3. Panelet kan fortsatt dreies. Still det som på bildet.
 
 **RU**
 
 1. Вставьте чёрный штифт в первое круглое отверстие от конца длинного плеча, со стороны кисти.
-2. Наденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.
+2. Наденьте на него изогнутую белую панель отмеченным отверстием.
+3. Панель ещё поворачивается. Установите её, как на рисунке.
 
 **DE**
 
 1. Schiebe einen schwarzen Stift in das erste runde Loch vom Ende des langen Arms, auf der Seite der Hand.
-2. Drücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen.
+2. Drücke das gewölbte weiße Paneel mit dem markierten Loch darauf.
+3. Es lässt sich noch drehen. Stelle es wie im Bild ein.
 
 ### 114 · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
 
@@ -2931,22 +2951,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Put a black pin in the side of the handle on each side, behind the back.
-2. Press a long white panel onto each pin. The tips point up and to the front.
+2. Press a long white panel onto each pin. Turn the tips up and to the front.
 
 **NB**
 
 1. Sett en svart pinne i skaftet på hver side, bak ryggen.
-2. Trykk et langt hvitt panel inn på hver pinne. Spissene peker opp og fremover.
+2. Trykk et langt hvitt panel inn på hver pinne. Drei spissene opp og fremover.
 
 **RU**
 
 1. С каждой стороны вставьте в черенок чёрный штифт позади спины.
-2. Наденьте на каждый штифт длинную белую панель. Острые концы смотрят вверх и вперёд.
+2. Наденьте на каждый штифт длинную белую панель. Поверните острые концы вверх и вперёд.
 
 **DE**
 
 1. Stecke auf jeder Seite hinter dem Rücken einen schwarzen Stift in den Stiel.
-2. Drücke auf jeden Stift ein langes weißes Paneel. Die Spitzen zeigen nach oben und vorn.
+2. Drücke auf jeden Stift ein langes weißes Paneel. Drehe die Spitzen nach oben und vorn.
 
 ## Cloak · Kappe · Плащ · Umhang
 
@@ -3260,21 +3280,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Press the last long white panel onto the two free blue pins.
 2. Its tip lies over the panel next to it.
+3. The cloak can turn on its front pin. Lower its tail as far as it goes.
 
 **NB**
 
 1. Trykk det siste lange hvite panelet inn på de to frie blå pinnene.
 2. Spissen ligger over panelet ved siden av.
+3. Kappen kan dreies om den fremste pinnen. Senk halen så langt den går.
 
 **RU**
 
 1. Наденьте последнюю длинную белую панель на два свободных синих штифта.
 2. Её острый конец лежит поверх соседней панели.
+3. Плащ поворачивается на переднем штифте. Опустите его задний конец до упора.
 
 **DE**
 
 1. Drücke das letzte lange weiße Paneel auf die zwei freien blauen Stifte.
 2. Seine Spitze liegt über dem Paneel daneben.
+3. Der Umhang dreht sich um seinen vorderen Stift. Senke das hintere Ende, bis es anliegt.
 
 ## Head · Hode · Голова · Kopf
 
@@ -3366,15 +3390,15 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **NB**
 
-1. Skyv denne pinnen gjennom det andre runde hullet ovenfra i ryggen. Den grå akselen står loddrett foran.
+1. Skyv denne pinnen gjennom det andre runde hullet ovenfra i ryggen. Den grå akselen peker opp foran.
 
 **RU**
 
-1. Вставьте этот штифт во второе сверху круглое отверстие спины. Серая ось стоит вертикально спереди.
+1. Вставьте этот штифт во второе сверху круглое отверстие спины. Серая ось смотрит вверх спереди.
 
 **DE**
 
-1. Stecke diesen Stift durch das zweite runde Loch von oben im Rücken. Die graue Achse steht vorn senkrecht.
+1. Stecke diesen Stift durch das zweite runde Loch von oben im Rücken. Die graue Achse zeigt vorn nach oben.
 
 ### 134 · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
 
@@ -3385,18 +3409,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Press the fourth red 3L cross block onto the two free pins on the other side.
+2. The red blocks and the head can turn. Set the grey axle almost upright, leaning slightly back.
 
 **NB**
 
 1. Trykk den fjerde røde 3L-kryssblokken inn på de to frie pinnene på den andre siden.
+2. De røde blokkene og hodet kan dreies. Still den grå akselen nesten loddrett, lent litt bakover.
 
 **RU**
 
 1. Наденьте четвёртый красный крестовой блок 3L на два свободных штифта с другой стороны.
+2. Красные блоки и голова поворачиваются. Поставьте серую ось почти вертикально, с небольшим наклоном назад.
 
 **DE**
 
 1. Drücke den vierten roten 3L-Kreuzblock auf die zwei freien Stifte der anderen Seite.
+2. Die roten Blöcke und der Kopf lassen sich drehen. Stelle die graue Achse fast senkrecht, leicht nach hinten geneigt.
 
 ### 135 · [PDF 68](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=68)
 
@@ -3486,21 +3514,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Push two 3L axles through the outer cross holes of a red 3L block.
 2. Push a yellow half bush onto each front end. These are the eyes.
+3. Set 31313 has only one left. Use a red bush for the other eye.
 
 **NB**
 
 1. Skyv to 3L-aksler gjennom de ytre krysshullene i en rød 3L-blokk.
 2. Skyv en gul halvbøssing inn på hver ende foran. Dette er øynene.
+3. I sett 31313 er det bare én igjen. Bruk en rød bøssing til det andre øyet.
 
 **RU**
 
 1. Вставьте две оси 3L в крайние крестовые отверстия красного блока 3L.
 2. Наденьте на передние концы по жёлтой полувтулке. Это глаза.
+3. В наборе 31313 осталась только одна. Для другого глаза возьмите красную втулку.
 
 **DE**
 
 1. Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.
 2. Stecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen.
+3. Im Set 31313 ist nur noch eine übrig. Nimm für das andere Auge eine rote Buchse.
 
 ### 139 · [PDF 76](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=76)
 
@@ -3611,22 +3643,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Push a long blue pin through the end hole of each of two 7L beams.
-2. Push the pins into the round corner holes inside the white half. The beams lean together at the top.
+2. Push the pins into the round corner holes inside the white half. Turn the beams until they meet at the top.
 
 **NB**
 
 1. Skyv en lang blå pinne gjennom endehullet på hver av to 7L-bjelker.
-2. Skyv pinnene inn i de runde hjørnehullene inni den hvite halvdelen. Bjelkene lener seg sammen på toppen.
+2. Skyv pinnene inn i de runde hjørnehullene inni den hvite halvdelen. Drei bjelkene til de møtes på toppen.
 
 **RU**
 
 1. Вставьте по длинному синему штифту в крайние отверстия двух балок 7L.
-2. Вставьте штифты в круглые угловые отверстия внутри белой половины. Балки сходятся вверху.
+2. Вставьте штифты в круглые угловые отверстия внутри белой половины. Поверните балки, чтобы они сошлись вверху.
 
 **DE**
 
 1. Schiebe durch das Endloch von zwei 7L-Balken je einen langen blauen Stift.
-2. Stecke die Stifte in die runden Ecklöcher innen in der weißen Hälfte. Die Balken lehnen oben aneinander.
+2. Stecke die Stifte in die runden Ecklöcher innen in der weißen Hälfte. Drehe die Balken, bis sie sich oben berühren.
 
 ### 144 · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=83)
 
@@ -4144,23 +4176,27 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Now the battery lid is free. Press the two tabs beside the loudspeaker and take it off.
-2. Put in six new AA batteries and put the lid back on, or put in the rechargeable battery.
+1. Press the two tabs beside the loudspeaker and take the battery lid off.
+2. Put in six new AA batteries, or the rechargeable battery.
+3. Put the lid back on. The rechargeable battery needs no lid.
 
 **NB**
 
-1. Nå er batterilokket fritt. Klem på de to tappene ved høyttaleren, og ta det av.
-2. Sett i seks nye AA-batterier og sett lokket på igjen, eller sett i det oppladbare batteriet.
+1. Klem på de to tappene ved høyttaleren, og ta batterilokket av.
+2. Sett i seks nye AA-batterier eller det oppladbare batteriet.
+3. Sett lokket på igjen. Det oppladbare batteriet trenger ikke lokk.
 
 **RU**
 
-1. Теперь крышка батарейного отсека свободна. Нажмите на два язычка у динамика и снимите её.
-2. Вставьте шесть новых батареек AA и верните крышку на место или вставьте аккумулятор.
+1. Нажмите на два язычка у динамика и снимите крышку батарейного отсека.
+2. Вставьте шесть новых батареек AA или аккумулятор.
+3. Верните крышку на место. Аккумулятору крышка не нужна.
 
 **DE**
 
-1. Jetzt ist der Batteriedeckel frei. Drücke auf die zwei Laschen am Lautsprecher und nimm ihn ab.
-2. Setze sechs neue AA-Batterien ein und den Deckel wieder auf, oder setze den Akku ein.
+1. Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.
+2. Setze sechs neue AA-Batterien oder den Akku ein.
+3. Setze den Deckel wieder auf. Der Akku braucht keinen Deckel.
 
 ### 165
 

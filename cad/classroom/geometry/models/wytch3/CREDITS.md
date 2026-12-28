@@ -13,8 +13,8 @@ Build from the [numbered drawings](BUILD.md). The [author's 97 pages](../../../.
 | 21–34 | Same back and legs. |
 | 35–39 | Same 9L steering links. The lower ball pin sits two holes lower on the EV3, in the lowest hole of the front column. The upper one sits two holes further along the long arm of the leg. In the author's holes the two balls would be 4.8 cm apart, while the link needs 6.4 cm, so it would bend the broom upwards. Here they are 6.45 cm apart. The lower pins go in at step 12, before the EV3 sits between the motors, because the cable sockets of the motors leave no way in afterwards. The links snap on at steps 98 and 99. |
 | 40–53 | Same thighs, chest beams and arms. The author hangs each curved chest panel on a lower chest pin and on the black pin of the arm. Both pins together press its plate 2 to 4 mm into the beams of the back. Here the panel hangs on the black pin of the arm alone and turns until its plate lies in front of those beams, 7 mm from the author's place. The lower chest pin then ends in the 5L beam, so it is a black pin instead of a long blue one. The panels go on at steps 108 and 113. |
-| 54–61 | Same handle panels and cloak. The tips of the two long panels on each side of the cloak rest on each other, as in the author's pictures. They overlap by 0.3 mm in the drawing. The panel that lies underneath goes on first, so that the tip of the other can lie on it. |
-| 62–81 | Same head. It turns on one pin and is tilted 11° back, so that the hat clears the back. The author's photos show about 9°. |
+| 54–61 | Same handle panels and cloak. The tips of the two long panels on each side of the cloak rest on each other, as in the author's pictures. In the drawing the upper tip dips up to 0.8 mm into the lower panel. We keep the author's place: the thin tip is 4.7 cm from its nearest pin and can give way that much. The panel that lies underneath goes on first. The cloak turns on its front pin and its rear end rests on the back. |
+| 62–81 | Same head. Its red blocks turn on one pin in the back and the head on one pin in the blocks. It is tilted 11° back, so that the hat clears the back. The author's photos show about 9°. |
 | 82–94 | Same hat. |
 | 95–97 | The finished robot. The cables are routed anew, see below. |
 
@@ -52,7 +52,7 @@ The blades turn 0.4 mm beside the short beams of their bearing and the red band 
 
 ## Parts
 
-[Inventory by design and colour](stock.csv). The model has 442 solid placements and four cables. All fit one 31313, except that it uses 12 yellow half bushes (32123) and the set has 11. A red bush (6590) can take the place of the half bush on one eye. It touches the red block and holds on the last 4 mm of the axle, the same length as a half bush, and clears the hat by calculation. This has not been built. The model uses four of the nine red bushes. Substituting a different colour of the same mould is fine.
+[Inventory by design and colour](stock.csv). The model has 442 solid placements and four cables. All fit one 31313, except that it uses 12 yellow half bushes (32123) and the set has 11. At step 138 a red bush (6590) takes the place of the half bush on one eye. It touches the red block and holds on the last 4 mm of the axle, the same length as a half bush, and clears the hat by calculation. This has not been built. The model uses four of the nine red bushes. Substituting a different colour of the same mould is fine.
 
 The rechargeable battery (95656) and six AA batteries both fit. 31313 comes without the rechargeable one, so the EV3 is drawn with the cover for AA batteries. The rechargeable battery is 7 mm deeper and stays 0.8 mm above the frame. Its charging plug reaches the socket below inputs 1 to 4 on the finished robot. For AA batteries the EV3 has to come off, as steps 158–165 show. The way out of each part was checked on the model. No battery has been tried in a real robot.
 
@@ -77,5 +77,7 @@ python -m studio.guides.catalogue
 python tools/inventory.py --check
 python -m unittest tests.test_wytch3 tests.test_ev3lessons
 ```
+
+The routine check lists three points. One is the twelfth half bush, see [Parts](#parts). The other two are the rear rims of the tracks at steps 21 and 32, which it takes for blocked by the 3L beam next to them. It works with cubes of 0.8 mm. Measured on the part surfaces, each rim slides out over the beam with 0.8 mm of air all round, so both are false alarms.
 
 Motion and clearance checks use nominal geometry. No physical build is recorded.
