@@ -2,13 +2,13 @@
 
 [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../../../../ldraw/AUTHORS.md)
 
-**EN** · Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, gripper and joints. An adult prepares a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer, sets them in place in step 118 and leads steps 183–192. A helper holds the gripper motor in steps 160–169 and removes the stand in step 183.
+**EN** · Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, gripper and joints. An adult prepares a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer, sets them in place in step 118 and leads steps 183–192 and 194–196. A helper holds the gripper motor in steps 160–169, removes the stand in step 183 and changes the batteries in steps 194–196.
 
-**NB** · Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klo og ledd. En voksen lager en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm, setter dem på plass i trinn 118 og leder trinn 183–192. En hjelper holder klomotoren i trinn 160–169 og fjerner støtten i trinn 183.
+**NB** · Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klo og ledd. En voksen lager en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm, setter dem på plass i trinn 118 og leder trinn 183–192 og 194–196. En hjelper holder klomotoren i trinn 160–169, fjerner støtten i trinn 183 og bytter batteriene i trinn 194–196.
 
-**RU** · Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Возьмите один набор 45544. Оставьте EV3 выключенным. Держите пальцы подальше от шестерён, захвата и шарниров. Взрослый готовит устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм, ставит их на шаге 118 и руководит шагами 183–192. Помощник держит мотор захвата на шагах 160–169 и убирает подставку на шаге 183.
+**RU** · Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Возьмите один набор 45544. Оставьте EV3 выключенным. Держите пальцы подальше от шестерён, захвата и шарниров. Взрослый готовит устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм, ставит их на шаге 118 и руководит шагами 183–192 и 194–196. Помощник держит мотор захвата на шагах 160–169, убирает подставку на шаге 183 и меняет батарейки на шагах 194–196.
 
-**DE** · Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greifer und Gelenken fern. Ein Erwachsener bereitet eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm), und eine weiche, 16 mm dicke Einlage vor, setzt beide in Schritt 118 ein und leitet die Schritte 183–192. Ein Helfer hält den Greifermotor in den Schritten 160–169 und entfernt die Stütze in Schritt 183.
+**DE** · Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greifer und Gelenken fern. Ein Erwachsener bereitet eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm), und eine weiche, 16 mm dicke Einlage vor, setzt beide in Schritt 118 ein und leitet die Schritte 183–192 und 194–196. Ein Helfer hält den Greifermotor in den Schritten 160–169, entfernt die Stütze in Schritt 183 und wechselt die Batterien in den Schritten 194–196.
 
 ![Robot Arm H25](../../../../../studio/guides/lessons/cad-tracked/robot-arm-reference.png)
 
@@ -136,13 +136,13 @@
 
 ![H25 · 3](../../../../../studio/guides/lessons/cad-tracked/robot-arm-03.png)
 
-**EN** · 1. Keep the EV3 off throughout the build.<br>2. Click the rechargeable battery into the open bay, or put in six AA batteries and the lid.
+**EN** · 1. Keep the EV3 off throughout the build.<br>2. Hook the rechargeable battery in along its far edge, then press the loudspeaker side until both clips click.<br>3. Or put in six AA batteries and close the lid the same way.
 
-**NB** · 1. La EV3 være avslått under hele byggingen.<br>2. Klikk det oppladbare batteriet på plass i det åpne batterirommet, eller sett i seks AA-batterier og lokket.
+**NB** · 1. La EV3 være avslått under hele byggingen.<br>2. Hekt det oppladbare batteriet på plass langs den bakre kanten, og trykk på høyttalersiden til begge klipsene klikker.<br>3. Eller sett i seks AA-batterier og lukk lokket på samme måte.
 
-**RU** · 1. До конца сборки не включайте EV3.<br>2. Защёлкните аккумулятор в открытом отсеке или вставьте шесть батареек AA и закройте крышку.
+**RU** · 1. До конца сборки не включайте EV3.<br>2. Зацепите аккумулятор дальним краем и прижмите сторону у динамика до щелчка обеих защёлок.<br>3. Или вставьте шесть батареек AA и так же закройте крышку.
 
-**DE** · 1. Lass den EV3 beim Bauen ausgeschaltet.<br>2. Raste den Akku im offenen Batteriefach ein oder setze sechs AA-Batterien und den Deckel ein.
+**DE** · 1. Lass den EV3 beim Bauen ausgeschaltet.<br>2. Hake den Akku an der hinteren Kante ein und drücke die Lautsprecherseite an, bis beide Clips einrasten.<br>3. Oder setze sechs AA-Batterien ein und schließe den Deckel genauso.
 
 <a id="step-4"></a>
 

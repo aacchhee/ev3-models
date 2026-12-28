@@ -448,6 +448,19 @@ def wrist_targets(file, step, pieces, w=672, h=456):
     return view
 
 
+def tilted(pose, keys, pieces):
+    """Turn a unit about the point where it is held, a fitted part or the hooks of the battery."""
+    pivot = pose["at"] if "at" in pose else pieces[pose["pivot"]][2][:3, 3]
+    turn = assembly.rotation(pose["degrees"], pose["axis"], pivot)
+    return turn, {**pieces, **{k: (*pieces[k][:2], turn @ pieces[k][2]) for k in keys}}
+
+
+def latches(pose):
+    """Arrows from both clips of the open battery or lid to their catches in the EV3."""
+    turn = assembly.rotation(pose["degrees"], pose["axis"], pose["at"])
+    return [((turn @ [*clip, 1])[:3], np.array(clip, float)) for clip in pose["clips"]]
+
+
 def battery(file, n, frame, plan, pieces):
     """The extra section for AA batteries. The lid takes the place of the rechargeable battery.
 
@@ -461,6 +474,12 @@ def battery(file, n, frame, plan, pieces):
     old = [pieces[k] for k in rest if k not in fresh]
     new = [(*pieces[k], [0, 0, 0]) for k in fresh] + [(*pieces[k], way) for k in unit]
     arrows, marks = [], []
+    if name in plan["tilt"]:
+        # The lid swings open about its hooks, away from the clips.
+        pose = plan["tilt"][name]
+        _, shown = tilted(pose, pose["parts"], pieces)
+        new = [(*shown[k], [0, 0, 0]) for k in fresh]
+        arrows = [(b, a) for a, b in latches(pose)]
     if unit:
         rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()]
                 for p, c, m in (pieces[k] for k in rest + unit)]
@@ -489,12 +508,7 @@ def render(file, n, frame, plan, pieces):
     name = step["id"]
     if name in plan.get("tilt", {}):
         pose = plan["tilt"][name]
-        pivot = pieces[pose["pivot"]][2][:3, 3]
-        transform = assembly.rotation(pose["degrees"], pose["axis"], pivot)
-        pieces = pieces.copy()
-        for key in step["join"]:
-            design, colour, matrix = pieces[key]
-            pieces[key] = design, colour, transform @ matrix
+        _, pieces = tilted(pose, pose.get("parts", step.get("join")), pieces)
     # Separate loose mirrored units in the drawing so their insertion
     # paths cannot overlap. The assembled transforms stay untouched.
     if "spread" in step:
@@ -558,6 +572,7 @@ def render(file, n, frame, plan, pieces):
         # For an axle that exits an enclosed stack, look along the axle
         # from the far end. An oblique return view points into the case.
         selector, marks = draw.plan, draw.marks
+        hand = latches(plan["tilt"][name]) if name == "stage-02" else step.get("arrows", [])
         covered = step.get("detail", {}).get("covered", [])
         if covered:
             # An earlier part hides these holes. Its own ring marks the way in.
@@ -573,7 +588,7 @@ def render(file, n, frame, plan, pieces):
                 return first, far, hidden & unseen
             draw.plan = end_view
         try:
-            im = draw.auto(file, n, old, groups, eye, hand=step.get("arrows", []),
+            im = draw.auto(file, n, old, groups, eye, hand=hand,
                            whole=step.get("whole", False), **options)
         finally:
             draw.plan, draw.marks = selector, marks

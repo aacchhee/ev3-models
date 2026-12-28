@@ -961,9 +961,9 @@
     276
    ],
    "eye": [
-    0.44,
-    0.76,
-    -1
+    -1,
+    0.45,
+    -0.55
    ],
    "pull": [
     [
@@ -972,7 +972,7 @@
      ],
      [
       0,
-      180,
+      0,
       0
      ]
     ]
@@ -980,37 +980,27 @@
    "text": [
     [
      "Keep the EV3 off throughout the build.",
-     "Click the rechargeable battery into the open bay, or put in six AA batteries and the lid."
+     "Hook the rechargeable battery in along its far edge, then press the loudspeaker side until both clips click.",
+     "Or put in six AA batteries and close the lid the same way."
     ],
     [
      "La EV3 være avslått under hele byggingen.",
-     "Klikk det oppladbare batteriet på plass i det åpne batterirommet, eller sett i seks AA-batterier og lokket."
+     "Hekt det oppladbare batteriet på plass langs den bakre kanten, og trykk på høyttalersiden til begge klipsene klikker.",
+     "Eller sett i seks AA-batterier og lukk lokket på samme måte."
     ],
     [
      "До конца сборки не включайте EV3.",
-     "Защёлкните аккумулятор в открытом отсеке или вставьте шесть батареек AA и закройте крышку."
+     "Зацепите аккумулятор дальним краем и прижмите сторону у динамика до щелчка обеих защёлок.",
+     "Или вставьте шесть батареек AA и так же закройте крышку."
     ],
     [
      "Lass den EV3 beim Bauen ausgeschaltet.",
-     "Raste den Akku im offenen Batteriefach ein oder setze sechs AA-Batterien und den Deckel ein."
+     "Hake den Akku an der hinteren Kante ein und drücke die Lautsprecherseite an, bis beide Clips einrasten.",
+     "Oder setze sechs AA-Batterien ein und schließe den Deckel genauso."
     ]
    ],
    "fixed": [
     7
-   ],
-   "arrows": [
-    [
-     [
-      -300,
-      94,
-      -86
-     ],
-     [
-      -300,
-      -32,
-      -86
-     ]
-    ]
    ]
   },
   {
@@ -16058,6 +16048,54 @@
    "pivot": 146,
    "axis": "x",
    "degrees": -20
+  },
+  "stage-02": {
+   "at": [
+    -276,
+    -55,
+    0
+   ],
+   "axis": "z",
+   "degrees": -40,
+   "parts": [
+    276
+   ],
+   "clips": [
+    [
+     -440,
+     -62,
+     -50
+    ],
+    [
+     -440,
+     -62,
+     50
+    ]
+   ]
+  },
+  "battery-lid": {
+   "at": [
+    -276,
+    -55,
+    0
+   ],
+   "axis": "z",
+   "degrees": -40,
+   "parts": [
+    276
+   ],
+   "clips": [
+    [
+     -440,
+     -62,
+     -50
+    ],
+    [
+     -440,
+     -62,
+     50
+    ]
+   ]
   }
  },
  "fullSections": [
