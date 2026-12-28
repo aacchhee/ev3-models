@@ -3928,25 +3928,25 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Hold cables A, C and D aside and hold the head still.
+1. Hold cables A, C and D aside and hold the head still. The picture leaves these cables out.
 2. Pull the EV3 straight off the four red pins.
 3. Cables 1 and 4 stay on the 13L beams.
 
 **NB**
 
-1. Hold kabel A, C og D til side, og hold hodet i ro.
+1. Hold kabel A, C og D til side, og hold hodet i ro. Bildet viser ikke disse kablene.
 2. Trekk EV3-en rett av de fire røde pinnene.
 3. Kabel 1 og 4 blir liggende på 13L-bjelkene.
 
 **RU**
 
-1. Отведите в сторону кабели A, C и D и придерживайте голову.
+1. Отведите в сторону кабели A, C и D и придерживайте голову. Эти кабели на рисунке не показаны.
 2. Снимите EV3 с четырёх красных штифтов, не наклоняя его.
 3. Кабели 1 и 4 остаются на балках 13L.
 
 **DE**
 
-1. Halte die Kabel A, C und D zur Seite und den Kopf fest.
+1. Halte die Kabel A, C und D zur Seite und den Kopf fest. Das Bild zeigt diese Kabel nicht.
 2. Ziehe den EV3 gerade von den vier roten Stiften ab.
 3. Die Kabel 1 und 4 bleiben auf den 13L-Balken liegen.
 
