@@ -1,13 +1,13 @@
 step,page,parts_box,holes,note
 1,2-3,same,same,steps 1 and 2 joined
-2,3,same,same,step 3
+2,3,same,one hole further out,"step 3; ours, see CREDITS.md"
 3,4,same,same,step 4; picture turned slightly
 4,4,same,same,step 5
 5,5,same,same,step 6
 6,5,same,same,step 7; three cables as lines
 7,6,same,same,steps 1 and 2 joined
-8,6,same,same,step 3
-9,7,same,same,step 4
+8,6,two red blocks and an axle instead of one and a pin,outer hole of the blocks,"step 3; ours, see CREDITS.md"
+9,7,two red blocks and an axle instead of one and a pin,outer hole of the blocks,"step 4; ours, see CREDITS.md"
 10,7,same,same,step 5
 11,7,same,same,step 6
 12,8,same,same,step 7; gear turned half a tooth so the teeth mesh
@@ -26,7 +26,7 @@ step,page,parts_box,holes,note
 25,16,same,same,"step 13, small yellow box; second picture from the inner side"
 26,16,same,same,step 13
 27,17,same,same,step 14
-28,18,same,same,"step 15, small yellow box; second picture from the inner side"
+28,18,a 5L beam and 2 pins instead of a 3L beam an L beam and 4 pins,one hole further out,"ours, see CREDITS.md; step 15, small yellow box; second picture from the inner side"
 29,18,same,same,step 15
 30,19,same,same,steps 1 and 2 joined
 31,19,same,same,step 3
@@ -37,7 +37,7 @@ step,page,parts_box,holes,note
 36,22,same,same,step 10
 37,22,same,same,step 11
 38,23-24,same,same,steps 16 and 17 joined; cable into port 4
-39,25,same,same,"step 18, small yellow box; second picture from the inner side"
+39,25,a 5L beam and 2 pins instead of a 3L beam an L beam and 4 pins,one hole further out,"ours, see CREDITS.md; step 18, small yellow box; second picture from the inner side"
 40,25,same,same,step 18
 41,26,same,same,step 1
 42,26,same,same,"step 2, small yellow box"

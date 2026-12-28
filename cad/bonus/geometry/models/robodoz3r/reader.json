@@ -42,10 +42,10 @@
  "steps": [
   {
    "text": [
-    "Put six AA batteries into the EV3, the rechargeable battery is too deep here. Lay the EV3 on its screen, ports A to D are the front of the robot. Push a black pin into the middle hole at each corner.",
-    "Sett seks AA-batterier i EV3, det oppladbare batteriet er for dypt her. Legg EV3 med skjermen ned, portene A til D er fronten på roboten. Skyv en svart pinne inn i det midterste hullet i hvert hjørne.",
-    "Вставьте в EV3 шесть батареек AA, аккумулятор здесь слишком глубокий. Положите EV3 экраном вниз, сторона с портами A–D будет передом робота. В каждом углу вставьте чёрный штифт в среднее отверстие.",
-    "Setze sechs AA-Batterien in den EV3 ein, der Akku ist hier zu tief. Lege den EV3 auf das Display, die Anschlüsse A bis D sind vorn am Roboter. Stecke in jeder Ecke einen schwarzen Stift in das mittlere Loch."
+    "Put the charged rechargeable battery or six AA batteries into the EV3. Lay the EV3 on its screen, ports A to D are the front of the robot. Push a black pin into the outer hole at each corner.",
+    "Sett det oppladede batteriet eller seks AA-batterier i EV3. Legg EV3 med skjermen ned, portene A til D er fronten på roboten. Skyv en svart pinne inn i det ytterste hullet i hvert hjørne.",
+    "Вставьте в EV3 заряженный аккумулятор или шесть батареек AA. Положите EV3 экраном вниз, сторона с портами A–D будет передом робота. В каждом углу вставьте чёрный штифт в крайнее наружное отверстие.",
+    "Setze den geladenen Akku oder sechs AA-Batterien in den EV3 ein. Lege den EV3 auf das Display, die Anschlüsse A bis D sind vorn am Roboter. Stecke in jeder Ecke einen schwarzen Stift in das äußere Loch."
    ],
    "pages": [
     2,
@@ -134,10 +134,10 @@
   },
   {
    "text": [
-    "Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay all three between the beams, loose ends to the back.",
-    "Sett en 25 cm kabel i port A. Sett en 35 cm kabel i port B og en til i port C. Legg alle tre mellom bjelkene med de løse endene bakover.",
-    "Подключите кабель 25 см к порту A. Подключите по кабелю 35 см к портам B и C. Проложите все три между балками свободными концами назад.",
-    "Stecke ein 25-cm-Kabel in Anschluss A. Stecke je ein 35-cm-Kabel in Anschluss B und C. Lege alle drei zwischen die Träger, die losen Enden nach hinten."
+    "Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay A and B along the outside of the beam on the USB side, C along the speaker side, loose ends to the back.",
+    "Sett en 25 cm kabel i port A. Sett en 35 cm kabel i port B og en til i port C. Legg A og B langs utsiden av bjelken på USB-siden og C langs høyttalersiden, med de løse endene bakover.",
+    "Подключите кабель 25 см к порту A. Подключите по кабелю 35 см к портам B и C. Проложите A и B снаружи вдоль балки со стороны USB, а C со стороны динамика, свободными концами назад.",
+    "Stecke ein 25-cm-Kabel in Anschluss A. Stecke je ein 35-cm-Kabel in Anschluss B und C. Lege A und B außen am Träger auf der USB-Seite entlang, C auf der Lautsprecherseite, die losen Enden nach hinten."
    ],
    "pages": [
     5,
@@ -168,23 +168,25 @@
     "99455-15": 1
    },
    "pictures": [
-    "steps/robodoz3r-07.png"
+    "steps/robodoz3r-07.png",
+    "steps/robodoz3r-07a.png"
    ]
   },
   {
    "text": [
-    "Push two blue axle pins into a red block, cross end first. Press them into the two outer holes below the motor, on the right side.",
-    "Skyv to blå akselpinner inn i en rød blokk med kryssenden først. Trykk dem inn i de to ytterste hullene under motoren, på høyre side.",
-    "Вставьте в красный блок два синих осевых штифта крестообразным концом. Вставьте их справа в два крайних отверстия под мотором.",
-    "Stecke zwei blaue Achsstifte mit dem Kreuzende in einen roten Block. Drücke sie rechts in die beiden äußeren Löcher unter dem Motor."
+    "Push a blue axle pin into one end hole of a red block, cross end first. Push a grey 3L axle halfway through the other end hole. Slide a second red block onto the axle. Press the pin and the axle into the two outer holes below the motor on the right side, the axle nearer to the red hub.",
+    "Skyv en blå akselpinne inn i det ene endehullet i en rød blokk med kryssenden først. Skyv en grå 3L-aksel halvveis gjennom det andre endehullet. Skyv en rød blokk til på akselen. Trykk pinnen og akselen inn i de to ytterste hullene under motoren på høyre side, med akselen nærmest det røde navet.",
+    "Вставьте в крайнее отверстие красного блока синий осевой штифт крестообразным концом. В другое крайнее отверстие вставьте серую ось 3L до середины. Наденьте на ось второй красный блок. Вставьте штифт и ось справа в два крайних отверстия под мотором, ось ближе к красной ступице.",
+    "Stecke einen blauen Achsstift mit dem Kreuzende in ein Endloch eines roten Blocks. Schiebe eine graue 3L-Achse bis zur Mitte durch das andere Endloch. Schiebe einen zweiten roten Block auf die Achse. Drücke Stift und Achse rechts in die beiden äußeren Löcher unter dem Motor, die Achse näher an der roten Nabe."
    ],
    "pages": [
     6,
     6
    ],
    "parts": {
-    "32184-4": 1,
-    "43093-1": 2
+    "32184-4": 2,
+    "43093-1": 1,
+    "4519-71": 1
    },
    "pictures": [
     "steps/robodoz3r-08.png"
@@ -192,22 +194,23 @@
   },
   {
    "text": [
-    "Turn the motor to its other side. Fit the second red block in the same way. Push a grey 3L axle into the red hub.",
-    "Snu motoren til den andre siden. Fest den andre røde blokken på samme måte. Skyv en grå 3L-aksel inn i det røde navet.",
-    "Поверните мотор другой стороной. Так же закрепите второй красный блок. Вставьте в красную ступицу серую ось 3L.",
-    "Drehe den Motor auf die andere Seite. Befestige den zweiten roten Block genauso. Stecke eine graue 3L-Achse in die rote Nabe."
+    "Turn the motor to its other side. Build a second unit from two red blocks, a blue axle pin and a grey 3L axle, and fit it in the same way. Push a grey 3L axle into the red hub. Two holes of it still stick out.",
+    "Snu motoren til den andre siden. Bygg en ny del av to røde blokker, en blå akselpinne og en grå 3L-aksel, og fest den på samme måte. Skyv en grå 3L-aksel inn i det røde navet. To hull av den stikker fortsatt ut.",
+    "Поверните мотор другой стороной. Соберите второй такой же узел из двух красных блоков, синего осевого штифта и серой оси 3L и закрепите его так же. Вставьте в красную ступицу серую ось 3L. Снаружи остаётся длина в два отверстия.",
+    "Drehe den Motor auf die andere Seite. Baue eine zweite Einheit aus zwei roten Blöcken, einem blauen Achsstift und einer grauen 3L-Achse und befestige sie genauso. Stecke eine graue 3L-Achse in die rote Nabe. Zwei Löcher davon schauen noch heraus."
    ],
    "pages": [
     7,
     7
    ],
    "parts": {
-    "32184-4": 1,
-    "43093-1": 2,
-    "4519-71": 1
+    "32184-4": 2,
+    "43093-1": 1,
+    "4519-71": 2
    },
    "pictures": [
-    "steps/robodoz3r-09.png"
+    "steps/robodoz3r-09.png",
+    "steps/robodoz3r-09a.png"
    ]
   },
   {
@@ -263,7 +266,8 @@
     "6589-19": 1
    },
    "pictures": [
-    "steps/robodoz3r-12.png"
+    "steps/robodoz3r-12.png",
+    "steps/robodoz3r-12a.png"
    ]
   },
   {
@@ -287,10 +291,10 @@
   },
   {
    "text": [
-    "Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the red blocks. Plug the cable from port A into the motor.",
-    "Sett løftemotoren på roboten med tannhjulene foran. De to ledige svarte pinnene går inn i midten av de røde blokkene. Koble kabelen fra port A til motoren.",
-    "Поставьте подъёмный мотор на робота шестернями вперёд. Два свободных чёрных штифта войдут в середину красных блоков. Подключите к мотору кабель от порта A.",
-    "Setze den Hubmotor auf den Roboter, die Zahnräder nach vorn. Die zwei freien schwarzen Stifte gehen in die Mitte der roten Blöcke. Stecke das Kabel von Anschluss A in den Motor."
+    "Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the outer red blocks. Plug the cable from port A into the motor.",
+    "Sett løftemotoren på roboten med tannhjulene foran. De to ledige svarte pinnene går inn i midten av de ytterste røde blokkene. Koble kabelen fra port A til motoren.",
+    "Поставьте подъёмный мотор на робота шестернями вперёд. Два свободных чёрных штифта войдут в середину наружных красных блоков. Подключите к мотору кабель от порта A.",
+    "Setze den Hubmotor auf den Roboter, die Zahnräder nach vorn. Die zwei freien schwarzen Stifte gehen in die Mitte der äußeren roten Blöcke. Stecke das Kabel von Anschluss A in den Motor."
    ],
    "pages": [
     9,
@@ -298,7 +302,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/robodoz3r-14.png"
+    "steps/robodoz3r-14.png",
+    "steps/robodoz3r-14a.png"
    ]
   },
   {
@@ -469,7 +474,8 @@
     "2736-71": 2
    },
    "pictures": [
-    "steps/robodoz3r-23.png"
+    "steps/robodoz3r-23.png",
+    "steps/robodoz3r-23a.png"
    ]
   },
   {
@@ -547,20 +553,19 @@
   },
   {
    "text": [
-    "Build a post on the table. Push black pins into an L beam: one into the top hole of the long leg, three into the short leg. Press on the 7L beam: holes 3 and 7 from the top. Press on the 3L beam beside it.",
-    "Bygg en stolpe på bordet. Skyv svarte pinner inn i en vinkelbjelke: én i det øverste hullet i det lange beinet, tre i det korte beinet. Trykk på 7L-bjelken: hull 3 og 7 ovenfra. Trykk på 3L-bjelken ved siden av.",
-    "Соберите на столе стойку. Вставьте в угловую балку чёрные штифты: один в верхнее отверстие длинного плеча, три в короткое плечо. Наденьте балку 7L отверстиями 3 и 7, считая сверху. Рядом наденьте балку 3L.",
-    "Baue einen Pfosten auf dem Tisch. Stecke schwarze Stifte in einen Winkelträger: einen in das oberste Loch des langen Schenkels, drei in den kurzen Schenkel. Drücke den 7L-Träger auf: Loch 3 und 7 von oben. Drücke daneben den 3L-Träger auf."
+    "Build a post on the table. Push black pins into the top and bottom holes of a 5L beam. Press on the 7L beam: holes 3 and 7 from the top.",
+    "Bygg en stolpe på bordet. Skyv svarte pinner inn i det øverste og det nederste hullet i en 5L-bjelke. Trykk på 7L-bjelken: hull 3 og 7 ovenfra.",
+    "Соберите на столе стойку. Вставьте чёрные штифты в верхнее и нижнее отверстия балки 5L. Наденьте балку 7L отверстиями 3 и 7, считая сверху.",
+    "Baue einen Pfosten auf dem Tisch. Stecke schwarze Stifte in das oberste und das unterste Loch eines 5L-Trägers. Drücke den 7L-Träger auf: Loch 3 und 7 von oben."
    ],
    "pages": [
     18,
     18
    ],
    "parts": {
-    "2780-0": 4,
-    "32523-0": 1,
-    "32524-0": 1,
-    "32526-0": 1
+    "2780-0": 2,
+    "32316-0": 1,
+    "32524-0": 1
    },
    "pictures": [
     "steps/robodoz3r-28.png",
@@ -580,7 +585,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/robodoz3r-29.png"
+    "steps/robodoz3r-29.png",
+    "steps/robodoz3r-29a.png"
    ]
   },
   {
@@ -599,7 +605,8 @@
     "95654-15": 1
    },
    "pictures": [
-    "steps/robodoz3r-30.png"
+    "steps/robodoz3r-30.png",
+    "steps/robodoz3r-30a.png"
    ]
   },
   {
@@ -655,7 +662,8 @@
     "3713-4": 2
    },
    "pictures": [
-    "steps/robodoz3r-33.png"
+    "steps/robodoz3r-33.png",
+    "steps/robodoz3r-33a.png"
    ]
   },
   {
@@ -767,10 +775,9 @@
     25
    ],
    "parts": {
-    "2780-0": 4,
-    "32523-0": 1,
-    "32524-0": 1,
-    "32526-0": 1
+    "2780-0": 2,
+    "32316-0": 1,
+    "32524-0": 1
    },
    "pictures": [
     "steps/robodoz3r-39.png",
@@ -790,7 +797,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/robodoz3r-40.png"
+    "steps/robodoz3r-40.png",
+    "steps/robodoz3r-40a.png"
    ]
   },
   {
@@ -943,7 +951,8 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/robodoz3r-48.png"
+    "steps/robodoz3r-48.png",
+    "steps/robodoz3r-48a.png"
    ]
   },
   {
@@ -981,7 +990,8 @@
     "6587-28": 2
    },
    "pictures": [
-    "steps/robodoz3r-50.png"
+    "steps/robodoz3r-50.png",
+    "steps/robodoz3r-50a.png"
    ]
   },
   {
@@ -1007,10 +1017,10 @@
   },
   {
    "text": [
-    "Slide a large gear, a red bush and a second large gear onto the axle.",
-    "Skyv et stort tannhjul, en rød bøssing og et stort tannhjul til på akselen.",
-    "Наденьте на ось большую шестерню, красную втулку и вторую большую шестерню.",
-    "Schiebe ein großes Zahnrad, eine rote Buchse und ein zweites großes Zahnrad auf die Achse."
+    "Slide a large gear, a red bush and a second large gear onto the axle. The last gear ends level with the axle.",
+    "Skyv et stort tannhjul, en rød bøssing og et stort tannhjul til på akselen. Det siste tannhjulet slutter jevnt med akselen.",
+    "Наденьте на ось большую шестерню, красную втулку и вторую большую шестерню. Последняя шестерня должна быть вровень с концом оси.",
+    "Schiebe ein großes Zahnrad, eine rote Buchse und ein zweites großes Zahnrad auf die Achse. Das letzte Zahnrad schließt bündig mit der Achse ab."
    ],
    "pages": [
     31,
@@ -1021,7 +1031,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/robodoz3r-52.png"
+    "steps/robodoz3r-52.png",
+    "steps/robodoz3r-52a.png"
    ]
   },
   {
@@ -1095,7 +1106,9 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/robodoz3r-56.png"
+    "steps/robodoz3r-56.png",
+    "steps/robodoz3r-56a.png",
+    "steps/robodoz3r-56b.png"
    ]
   },
   {
@@ -1204,7 +1217,8 @@
     "6558-1": 4
    },
    "pictures": [
-    "steps/robodoz3r-62.png"
+    "steps/robodoz3r-62.png",
+    "steps/robodoz3r-62a.png"
    ]
   },
   {
@@ -1278,7 +1292,8 @@
     "64683-15": 1
    },
    "pictures": [
-    "steps/robodoz3r-66.png"
+    "steps/robodoz3r-66.png",
+    "steps/robodoz3r-66a.png"
    ]
   },
   {
@@ -1317,7 +1332,8 @@
     "95648-15": 1
    },
    "pictures": [
-    "steps/robodoz3r-68.png"
+    "steps/robodoz3r-68.png",
+    "steps/robodoz3r-68a.png"
    ]
   },
   {
@@ -1371,15 +1387,16 @@
     "6558-1": 4
    },
    "pictures": [
-    "steps/robodoz3r-71.png"
+    "steps/robodoz3r-71.png",
+    "steps/robodoz3r-71a.png"
    ]
   },
   {
    "text": [
-    "From outside, push a red pin through the short leg of each L beam. The hollow end stays outside. Push a grey 3L axle into the hollow end on the left side only.",
-    "Skyv en rød pinne gjennom det korte beinet på hver vinkelbjelke fra utsiden. Den hule enden blir på utsiden. Skyv en grå 3L-aksel inn i den hule enden bare på venstre side.",
-    "Снаружи проденьте через короткое плечо каждой угловой балки красный штифт. Полый конец остаётся снаружи. Серую ось 3L вставьте в полый конец только слева.",
-    "Schiebe von außen einen roten Stift durch den kurzen Schenkel jedes Winkelträgers. Das hohle Ende bleibt außen. Stecke eine graue 3L-Achse nur links in das hohle Ende."
+    "From outside, push a red pin through the short leg of each L beam. The hollow end stays outside. Push a grey 3L axle into the hollow end on the left side only. Two holes of it still stick out.",
+    "Skyv en rød pinne gjennom det korte beinet på hver vinkelbjelke fra utsiden. Den hule enden blir på utsiden. Skyv en grå 3L-aksel inn i den hule enden bare på venstre side. To hull av den stikker fortsatt ut.",
+    "Снаружи проденьте через короткое плечо каждой угловой балки красный штифт. Полый конец остаётся снаружи. Серую ось 3L вставьте в полый конец только слева. Снаружи остаётся длина в два отверстия.",
+    "Schiebe von außen einen roten Stift durch den kurzen Schenkel jedes Winkelträgers. Das hohle Ende bleibt außen. Stecke eine graue 3L-Achse nur links in das hohle Ende. Zwei Löcher davon schauen noch heraus."
    ],
    "pages": [
     41,
@@ -1390,7 +1407,9 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/robodoz3r-72.png"
+    "steps/robodoz3r-72.png",
+    "steps/robodoz3r-72a.png",
+    "steps/robodoz3r-72b.png"
    ]
   },
   {
@@ -1427,10 +1446,10 @@
   },
   {
    "text": [
-    "From outside, push a grey 3L axle through the free end hole of the roller support into the red pin. Now the drive unit holds on this side.",
-    "Skyv en grå 3L-aksel fra utsiden gjennom det ledige ytterste hullet i rullestøtten og inn i den røde pinnen. Nå sitter drivenheten fast på denne siden.",
-    "Снаружи проденьте серую ось 3L через свободное крайнее отверстие опоры ролика в красный штифт. Теперь блок привода держится с этой стороны.",
-    "Schiebe von außen eine graue 3L-Achse durch das freie Endloch der Rollenstütze in den roten Stift. Jetzt hält die Antriebseinheit auf dieser Seite."
+    "From outside, push a grey 3L axle through the free end hole of the roller support into the red pin. One hole of it still sticks out. Now the drive unit holds on this side.",
+    "Skyv en grå 3L-aksel fra utsiden gjennom det ledige ytterste hullet i rullestøtten og inn i den røde pinnen. Ett hull av den stikker fortsatt ut. Nå sitter drivenheten fast på denne siden.",
+    "Снаружи проденьте серую ось 3L через свободное крайнее отверстие опоры ролика в красный штифт. Снаружи остаётся длина в одно отверстие. Теперь блок привода держится с этой стороны.",
+    "Schiebe von außen eine graue 3L-Achse durch das freie Endloch der Rollenstütze in den roten Stift. Ein Loch davon schaut noch heraus. Jetzt hält die Antriebseinheit auf dieser Seite."
    ],
    "pages": [
     42,
@@ -1440,7 +1459,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/robodoz3r-75.png"
+    "steps/robodoz3r-75.png",
+    "steps/robodoz3r-75a.png"
    ]
   },
   {
@@ -1518,7 +1538,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-79.png"
+    "steps/robodoz3r-79.png",
+    "steps/robodoz3r-79a.png"
    ]
   },
   {
@@ -1558,10 +1579,10 @@
   },
   {
    "text": [
-    "From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush.",
-    "Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing.",
-    "С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку.",
-    "Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf."
+    "From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush. The axle sticks out 3 mm.",
+    "Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing. Akselen stikker ut 3 mm.",
+    "С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку. Ось выступает на 3 мм.",
+    "Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf. Die Achse schaut 3 mm heraus."
    ],
    "pages": [
     45,
@@ -1573,15 +1594,16 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-82.png"
+    "steps/robodoz3r-82.png",
+    "steps/robodoz3r-82a.png"
    ]
   },
   {
    "text": [
-    "Build the outer rail. From outside, push the dark grey 8L axle with stop through the second hole from the rear of a 13L beam. Slide on a yellow half bush and a black rim.",
-    "Bygg den ytre skinnen. Skyv den mørkegrå 8L-akselen med stopp fra utsiden gjennom det nest bakerste hullet i en 13L-bjelke. Skyv på en gul halvbøssing og en svart felg.",
-    "Соберите наружную балку. Снаружи проденьте тёмно-серую ось 8L с упором через второе сзади отверстие балки 13L. Наденьте жёлтую полувтулку и чёрный обод.",
-    "Baue die äußere Schiene. Schiebe die dunkelgraue 8L-Achse mit Anschlag von außen durch das zweite Loch von hinten eines 13L-Trägers. Schiebe eine gelbe Halbbuchse und eine schwarze Felge auf."
+    "Build the outer rail. From outside, push the dark grey 8L axle with stop through the second hole from the rear of a 13L beam. Slide on a yellow half bush and a black rim. Four holes of the axle stay free beyond the rim.",
+    "Bygg den ytre skinnen. Skyv den mørkegrå 8L-akselen med stopp fra utsiden gjennom det nest bakerste hullet i en 13L-bjelke. Skyv på en gul halvbøssing og en svart felg. Fire hull av akselen er fri utenfor felgen.",
+    "Соберите наружную балку. Снаружи проденьте тёмно-серую ось 8L с упором через второе сзади отверстие балки 13L. Наденьте жёлтую полувтулку и чёрный обод. За ободом остаётся свободная часть оси длиной в четыре отверстия.",
+    "Baue die äußere Schiene. Schiebe die dunkelgraue 8L-Achse mit Anschlag von außen durch das zweite Loch von hinten eines 13L-Trägers. Schiebe eine gelbe Halbbuchse und eine schwarze Felge auf. Hinter der Felge bleiben vier Löcher der Achse frei."
    ],
    "pages": [
     46,
@@ -1594,7 +1616,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-83.png"
+    "steps/robodoz3r-83.png",
+    "steps/robodoz3r-83a.png"
    ]
   },
   {
@@ -1610,7 +1633,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/robodoz3r-84.png"
+    "steps/robodoz3r-84.png",
+    "steps/robodoz3r-84a.png"
    ]
   },
   {
@@ -1626,7 +1650,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/robodoz3r-85.png"
+    "steps/robodoz3r-85.png",
+    "steps/robodoz3r-85a.png"
    ]
   },
   {
@@ -1688,10 +1713,10 @@
   },
   {
    "text": [
-    "Slide on a large gear, a red bush and the last large gear.",
-    "Skyv på et stort tannhjul, en rød bøssing og det siste store tannhjulet.",
-    "Наденьте большую шестерню, красную втулку и последнюю большую шестерню.",
-    "Schiebe ein großes Zahnrad, eine rote Buchse und das letzte große Zahnrad auf."
+    "Slide on a large gear, a red bush and the last large gear. The last gear ends level with the axle.",
+    "Skyv på et stort tannhjul, en rød bøssing og det siste store tannhjulet. Det siste tannhjulet slutter jevnt med akselen.",
+    "Наденьте большую шестерню, красную втулку и последнюю большую шестерню. Последняя шестерня должна быть вровень с концом оси.",
+    "Schiebe ein großes Zahnrad, eine rote Buchse und das letzte große Zahnrad auf. Das letzte Zahnrad schließt bündig mit der Achse ab."
    ],
    "pages": [
     50,
@@ -1702,7 +1727,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/robodoz3r-89.png"
+    "steps/robodoz3r-89.png",
+    "steps/robodoz3r-89a.png"
    ]
   },
   {
@@ -1796,7 +1822,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-94.png"
+    "steps/robodoz3r-94.png",
+    "steps/robodoz3r-94a.png"
    ]
   },
   {
@@ -1836,10 +1863,10 @@
   },
   {
    "text": [
-    "From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush.",
-    "Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing.",
-    "С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку.",
-    "Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf."
+    "From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush. The axle sticks out 3 mm.",
+    "Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing. Akselen stikker ut 3 mm.",
+    "С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку. Ось выступает на 3 мм.",
+    "Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf. Die Achse schaut 3 mm heraus."
    ],
    "pages": [
     54,
@@ -1851,15 +1878,16 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-97.png"
+    "steps/robodoz3r-97.png",
+    "steps/robodoz3r-97a.png"
    ]
   },
   {
    "text": [
-    "Build the second outer rail as a mirror image of the first.",
-    "Bygg den andre ytre skinnen som et speilbilde av den første.",
-    "Соберите вторую наружную балку зеркально первой.",
-    "Baue die zweite äußere Schiene als Spiegelbild der ersten."
+    "Build the second outer rail as a mirror image of the first. Four holes of the axle stay free beyond the rim.",
+    "Bygg den andre ytre skinnen som et speilbilde av den første. Fire hull av akselen er fri utenfor felgen.",
+    "Соберите вторую наружную балку зеркально первой. За ободом остаётся свободная часть оси длиной в четыре отверстия.",
+    "Baue die zweite äußere Schiene als Spiegelbild der ersten. Hinter der Felge bleiben vier Löcher der Achse frei."
    ],
    "pages": [
     55,
@@ -1872,7 +1900,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-98.png"
+    "steps/robodoz3r-98.png",
+    "steps/robodoz3r-98a.png"
    ]
   },
   {
@@ -1888,7 +1917,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/robodoz3r-99.png"
+    "steps/robodoz3r-99.png",
+    "steps/robodoz3r-99a.png"
    ]
   },
   {
@@ -1904,7 +1934,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/robodoz3r-100.png"
+    "steps/robodoz3r-100.png",
+    "steps/robodoz3r-100a.png"
    ]
   },
   {
@@ -2054,6 +2085,185 @@
     "steps/robodoz3r-108a.png",
     "steps/robodoz3r-108b.png"
    ]
+  },
+  {
+   "text": [
+    "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3. Unplug cables A, B and C at the front and cable 4 at the back. Draw B and C out to the back.",
+    "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten. Slå av EV3. Trekk ut kabel A, B og C foran og kabel 4 bak. Dra B og C ut bakover.",
+    "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе. Выключите EV3. Отсоедините спереди кабели A, B и C, а сзади кабель 4. Вытяните B и C назад.",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen. Schalte den EV3 aus. Ziehe vorn die Kabel A, B und C und hinten das Kabel 4 ab. Ziehe B und C nach hinten heraus."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-109.png",
+    "steps/robodoz3r-109a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "On the speaker side, pull the white cover, the 9L beam and the L beam off in one piece. The track stays on.",
+    "Trekk det hvite dekselet, 9L-bjelken og vinkelbjelken av i ett stykke på høyttalersiden. Beltet blir sittende.",
+    "Со стороны динамика снимите одним куском белый кожух, балку 9L и угловую балку. Гусеница остаётся на месте.",
+    "Ziehe auf der Lautsprecherseite die weiße Abdeckung, den 9L-Träger und den Winkelträger in einem Stück ab. Die Kette bleibt dran."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-110.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Turn the robot around. Pull the same piece off the USB side.",
+    "Snu roboten. Trekk det samme stykket av på USB-siden.",
+    "Поверните робота. Снимите такой же кусок со стороны USB.",
+    "Drehe den Roboter um. Ziehe das gleiche Stück auf der USB-Seite ab."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-111.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Take the rubber track off its wheels on this side.",
+    "Ta gummibeltet av hjulene på denne siden.",
+    "Снимите с этой стороны резиновую гусеницу с колёс.",
+    "Nimm auf dieser Seite die Gummikette von den Rädern."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-112.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Pull the roller support out sideways.",
+    "Trekk rullestøtten rett ut til siden.",
+    "Вытяните вбок опору с роликами.",
+    "Ziehe die Rollenstütze seitlich heraus."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-113.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side.",
+    "Trekk den røde bjelken over EV3 ett hull mot USB-siden. De to svarte pinnene må komme ut av rullestøtten på høyttalersiden.",
+    "Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры с роликами со стороны динамика.",
+    "Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-114.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Unclip the upper end of the black link from its ball on each side. Pull it outwards and let the link hang down.",
+    "Knepp den øverste enden av den svarte stangen av kulen på hver side. Trekk den utover, og la stangen henge ned.",
+    "С каждой стороны снимите верхний конец чёрной тяги с шара. Тяните наружу, потом опустите тягу вниз.",
+    "Löse auf jeder Seite das obere Ende der schwarzen Stange von der Kugel. Ziehe es nach außen und lass die Stange herunterhängen."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-115.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3. The blade, the drive unit and the tracks stay where they are.",
+    "Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3. Skjæret, drivenheten og beltene blir der de er.",
+    "Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх. Отвал, привод и гусеницы остаются на месте.",
+    "Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab. Schild, Antriebseinheit und Ketten bleiben, wo sie sind."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-116.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.",
+    "Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.",
+    "Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
+    "Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-117.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Put everything back in reverse order, from step 116 to step 109. Start with the cab: it goes onto the four black pins at the corners. Compare the cables with step 108.",
+    "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 116 til trinn 109. Begynn med førerhuset: Det skal ned på de fire svarte pinnene i hjørnene. Sammenlign kablene med trinn 108.",
+    "Соберите всё в обратном порядке, от шага 116 до шага 109. Начните с кабины: она надевается на четыре чёрных штифта по углам. Сверьте кабели с шагом 108.",
+    "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 116 bis Schritt 109. Beginne mit dem Fahrerhaus: Es kommt auf die vier schwarzen Stifte an den Ecken. Vergleiche die Kabel mit Schritt 108."
+   ],
+   "pages": [
+    63,
+    63
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/robodoz3r-118.png"
+   ],
+   "optional": 1
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }

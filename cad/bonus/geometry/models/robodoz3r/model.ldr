@@ -4,51 +4,53 @@
 0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf
 0 // PDF SHA256 59e660be8c1bacc43d7dae3153ec19cea93a960012127375f1d08e3dc534f2d8
 0 // See CREDITS.md for scope and inferences.
-0 // 1 | PDF 2-3 | Put six AA batteries into the EV3, the rechargeable battery is too deep here. Lay the EV3 on its screen, ports A to D are the front of the robot. Push a black pin into the middle hole at each corner.
+0 // 1 | PDF 2-3 | Put the charged rechargeable battery or six AA batteries into the EV3. Lay the EV3 on its screen, ports A to D are the front of the robot. Push a black pin into the outer hole at each corner.
 1 15 0 0 0 1 0 0 0 -1 0 0 0 -1 95646.dat
-1 0 -40 -90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 -40 -90 120 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 40 -90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 40 -90 120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -60 -90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -60 -90 120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 -90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 -90 120 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 // 2 | PDF 3-3 | Press a 13L beam onto the two pins on each side.
-1 0 -40 -100 0 1 0 0 0 1 0 0 0 1 41239.dat
-1 0 40 -100 0 1 0 0 0 1 0 0 0 1 41239.dat
+1 0 -60 -100 0 1 0 0 0 1 0 0 0 1 41239.dat
+1 0 60 -100 0 1 0 0 0 1 0 0 0 1 41239.dat
 0 STEP
 0 // 3 | PDF 4-4 | Count the holes from the front. Long blue pins go into holes 2 and 4, short end first. Black pins go into holes 6 and 9.
-1 1 -40 -120 -100 0 1 0 -1 0 0 0 0 1 6558.dat
-1 1 -40 -120 -60 0 1 0 -1 0 0 0 0 1 6558.dat
-1 0 -40 -110 -20 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 -40 -110 40 0 1 0 1 0 0 0 0 -1 2780.dat
-1 1 40 -120 -100 0 1 0 -1 0 0 0 0 1 6558.dat
-1 1 40 -120 -60 0 1 0 -1 0 0 0 0 1 6558.dat
-1 0 40 -110 -20 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 40 -110 40 0 1 0 1 0 0 0 0 -1 2780.dat
+1 1 -60 -120 -100 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -60 -120 -60 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 -60 -110 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -60 -110 40 0 1 0 1 0 0 0 0 -1 2780.dat
+1 1 60 -120 -100 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 60 -120 -60 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 60 -110 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 -110 40 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 // 4 | PDF 4-4 | Press a 5L beam onto the three front pins on each side. The black pin behind them stays free.
-1 0 -40 -120 -60 1 0 0 0 1 0 0 0 1 32316.dat
-1 0 40 -120 -60 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -60 -120 -60 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 60 -120 -60 1 0 0 0 1 0 0 0 1 32316.dat
 0 STEP
 0 // 5 | PDF 5-5 | Press a 3L beam onto the long blue pins on each side.
-1 0 -40 -140 -80 1 0 0 0 1 0 0 0 1 32523.dat
-1 0 40 -140 -80 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 -60 -140 -80 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 60 -140 -80 1 0 0 0 1 0 0 0 1 32523.dat
 0 STEP
-0 // 6 | PDF 5-5 | Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay all three between the beams, loose ends to the back.
+0 // 6 | PDF 5-5 | Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay A and B along the outside of the beam on the USB side, C along the speaker side, loose ends to the back.
 0 STEP
 0 // 7 | PDF 6-6 | Build the lift motor on the table. Hold the medium motor with the red hub towards you and the three holes below. Press a grey block with four pins onto each side.
 1 15 0 -160 -10 1 0 0 0 1 0 0 0 1 99455.dat
 1 71 -40 -160 0 0 0 1 0 1 0 -1 0 0 48989.dat
 1 71 40 -160 0 0 0 1 0 1 0 -1 0 0 48989.dat
 0 STEP
-0 // 8 | PDF 6-6 | Push two blue axle pins into a red block, cross end first. Press them into the two outer holes below the motor, on the right side.
+0 // 8 | PDF 6-6 | Push a blue axle pin into one end hole of a red block, cross end first. Push a grey 3L axle halfway through the other end hole. Slide a second red block onto the axle. Press the pin and the axle into the two outer holes below the motor on the right side, the axle nearer to the red hub.
 1 4 40 -120 40 1 0 0 0 0 -1 0 1 0 32184.dat
-1 1 30 -120 20 1 0 0 0 1 0 0 0 1 43093.dat
 1 1 30 -120 60 1 0 0 0 1 0 0 0 1 43093.dat
+1 71 40 -120 20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 60 -120 40 1 0 0 0 0 -1 0 1 0 32184.dat
 0 STEP
-0 // 9 | PDF 7-7 | Turn the motor to its other side. Fit the second red block in the same way. Push a grey 3L axle into the red hub.
+0 // 9 | PDF 7-7 | Turn the motor to its other side. Build a second unit from two red blocks, a blue axle pin and a grey 3L axle, and fit it in the same way. Push a grey 3L axle into the red hub. Two holes of it still stick out.
 1 4 -40 -120 40 1 0 0 0 0 -1 0 1 0 32184.dat
-1 1 -30 -120 20 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 1 -30 -120 60 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 71 -40 -120 20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -60 -120 40 1 0 0 0 0 -1 0 1 0 32184.dat
 1 71 0 -160 -20 0 0.965926 -0.258819 0 0.258819 0.965926 1 0 0 4519.dat
 0 STEP
 0 // 10 | PDF 7-7 | Push two blue axle pins into the back of the black fork, one on each side of the middle hole, cross end first. Slide the fork over the axle and press it firmly onto the motor.
@@ -69,7 +71,7 @@
 1 4 40 -180 -60 1 0 0 0 1 0 0 0 1 32184.dat
 1 71 50 -200 -60 -1 0 0 0 1 0 0 0 -1 2736.dat
 0 STEP
-0 // 14 | PDF 9-9 | Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the red blocks. Plug the cable from port A into the motor.
+0 // 14 | PDF 9-9 | Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the outer red blocks. Plug the cable from port A into the motor.
 0 STEP
 0 // 15 | PDF 10-10 | Build the first blade arm on the table. Push a blue axle pin into the cross hole at each end of the long beam, cross end first. Push a black pin into the hole beside the front blue pin. Press on the T beam with the two holes of its stem.
 1 0 100 -40 -80 0 -1 0 -0.838776 0 0.544477 -0.544477 0 -0.838776 32348.dat
@@ -136,14 +138,11 @@
 1 0 -62 -200 -60 0 0.927025 -0.375 0.794798 0.227578 0.562588 0.606875 -0.298049 -0.736797 32293.dat
 1 0 62 -200 -60 0 -0.927025 0.375 -0.794798 0.227578 0.562588 -0.606875 -0.298049 -0.736797 32293.dat
 0 STEP
-0 // 28 | PDF 18-18 | Build a post on the table. Push black pins into an L beam: one into the top hole of the long leg, three into the short leg. Press on the 7L beam: holes 3 and 7 from the top. Press on the 3L beam beside it.
-1 0 60 -200 0 0 1 0 0 0 1 1 0 0 32526.dat
+0 // 28 | PDF 18-18 | Build a post on the table. Push black pins into the top and bottom holes of a 5L beam. Press on the 7L beam: holes 3 and 7 from the top.
+1 0 60 -160 0 0 1 0 0 0 1 1 0 0 32316.dat
 1 0 70 -120 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 70 -120 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 70 -120 40 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 70 -200 0 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 80 -180 0 0 1 0 0 0 1 1 0 0 32524.dat
-1 0 80 -120 40 0 1 0 1 0 0 0 0 -1 32523.dat
 0 STEP
 0 // 29 | PDF 18-18 | Turn the robot around. Press the post onto the grey pins of the lift motor on the speaker side.
 0 STEP
@@ -189,13 +188,10 @@
 0 // 38 | PDF 23-24 | Turn the back of the robot to you. Push the black pin at the front of the frame into the top hole of the post on the speaker side. Plug a 25 cm cable into the infrared sensor and into port 4.
 0 STEP
 0 // 39 | PDF 25-25 | Build the second post as a mirror image of the first. The 7L beam goes on with holes 3 and 7 from the top.
-1 0 -60 -200 0 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 -60 -160 0 0 1 0 0 0 1 1 0 0 32316.dat
 1 0 -70 -120 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -70 -120 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -70 -120 40 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -70 -200 0 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -80 -180 0 0 1 0 0 0 1 1 0 0 32524.dat
-1 0 -80 -120 40 0 1 0 1 0 0 0 0 -1 32523.dat
 0 STEP
 0 // 40 | PDF 25-25 | Turn the robot around. Press the post onto the grey pins of the lift motor and onto the black pin of the sensor frame.
 0 STEP
@@ -258,7 +254,7 @@
 1 0 90 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
 1 72 130 -60 80 -1 0 0 0 1 0 0 0 -1 87083.dat
 0 STEP
-0 // 52 | PDF 31-31 | Slide a large gear, a red bush and a second large gear onto the axle.
+0 // 52 | PDF 31-31 | Slide a large gear, a red bush and a second large gear onto the axle. The last gear ends level with the axle.
 1 0 120 -60 80 0 0 -1 0 1 0 1 0 0 32498.dat
 1 4 140 -60 80 0 0 -1 0 1 0 1 0 0 3713.dat
 1 0 160 -60 80 0 0 -1 0 1 0 1 0 0 32498.dat
@@ -357,7 +353,7 @@
 1 1 80 -140 180 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 80 -180 180 -1 0 0 0 1 0 0 0 -1 6558.dat
 0 STEP
-0 // 72 | PDF 41-41 | From outside, push a red pin through the short leg of each L beam. The hollow end stays outside. Push a grey 3L axle into the hollow end on the left side only.
+0 // 72 | PDF 41-41 | From outside, push a red pin through the short leg of each L beam. The hollow end stays outside. Push a grey 3L axle into the hollow end on the left side only. Two holes of it still stick out.
 1 4 -60 -180 160 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 60 -180 160 -1 0 0 0 1 0 0 0 -1 32054.dat
 1 71 -100 -180 160 1 0 0 0 1 0 0 0 1 4519.dat
@@ -366,7 +362,7 @@
 0 STEP
 0 // 74 | PDF 42-42 | Slide the drive unit straight against the back of the robot. Lift the robot a little until the free end hole of the roller support meets the red pin. Hold both together.
 0 STEP
-0 // 75 | PDF 42-42 | From outside, push a grey 3L axle through the free end hole of the roller support into the red pin. Now the drive unit holds on this side.
+0 // 75 | PDF 42-42 | From outside, push a grey 3L axle through the free end hole of the roller support into the red pin. One hole of it still sticks out. Now the drive unit holds on this side.
 1 71 100 -180 160 1 0 0 0 1 0 0 0 1 4519.dat
 0 STEP
 0 // 76 | PDF 43-43 | Turn the robot around. Push black pins into holes 2 and 4 of a 9L beam. Press the beam onto the red pin and the three blue pins on the speaker side.
@@ -400,12 +396,12 @@
 0 STEP
 0 // 81 | PDF 45-45 | Push the axle of the bridge into hole 6 of the 15L beam and its black pin into hole 7.
 0 STEP
-0 // 82 | PDF 45-45 | From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush.
+0 // 82 | PDF 45-45 | From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush. The axle sticks out 3 mm.
 1 72 125 0 -40 1 0 0 0 1 0 0 0 1 32209.dat
 1 0 140 0 -40 0 0 -1 0 1 0 1 0 0 56145.dat
 1 14 165 0 -40 0 0 1 0 1 0 -1 0 0 32123b.dat
 0 STEP
-0 // 83 | PDF 46-46 | Build the outer rail. From outside, push the dark grey 8L axle with stop through the second hole from the rear of a 13L beam. Slide on a yellow half bush and a black rim.
+0 // 83 | PDF 46-46 | Build the outer rail. From outside, push the dark grey 8L axle with stop through the second hole from the rear of a 13L beam. Slide on a yellow half bush and a black rim. Four holes of the axle stay free beyond the rim.
 1 0 180 0 80 0 1 0 1 0 0 0 0 -1 41239.dat
 1 72 110 0 180 1 0 0 0 1 0 0 0 1 55013.dat
 1 14 165 0 180 0 0 1 0 1 0 -1 0 0 32123b.dat
@@ -462,7 +458,7 @@
 1 0 -90 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
 1 72 -130 -60 80 1 0 0 0 1 0 0 0 1 87083.dat
 0 STEP
-0 // 89 | PDF 50-50 | Slide on a large gear, a red bush and the last large gear.
+0 // 89 | PDF 50-50 | Slide on a large gear, a red bush and the last large gear. The last gear ends level with the axle.
 1 0 -120 -60 80 0 0 -1 0 1 0 1 0 0 32498.dat
 1 4 -140 -60 80 0 0 -1 0 1 0 1 0 0 3713.dat
 1 0 -160 -60 80 0 0 -1 0 1 0 1 0 0 32498.dat
@@ -500,12 +496,12 @@
 0 STEP
 0 // 96 | PDF 54-54 | Push the axle of the bridge into hole 6 of the 15L beam and its black pin into hole 7, counted from the front.
 0 STEP
-0 // 97 | PDF 54-54 | From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush.
+0 // 97 | PDF 54-54 | From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush. The axle sticks out 3 mm.
 1 72 -125 0 -40 -1 0 0 0 1 0 0 0 -1 32209.dat
 1 0 -140 0 -40 0 0 1 0 1 0 -1 0 0 56145.dat
 1 14 -165 0 -40 0 0 1 0 1 0 -1 0 0 32123b.dat
 0 STEP
-0 // 98 | PDF 55-55 | Build the second outer rail as a mirror image of the first.
+0 // 98 | PDF 55-55 | Build the second outer rail as a mirror image of the first. Four holes of the axle stay free beyond the rim.
 1 0 -180 0 80 0 1 0 1 0 0 0 0 -1 41239.dat
 1 72 -110 0 180 -1 0 0 0 1 0 0 0 -1 55013.dat
 1 14 -165 0 180 0 0 1 0 1 0 -1 0 0 32123b.dat
@@ -578,3 +574,23 @@
 0 STEP
 0 // 108 | PDF 62-63 | Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures. The first shows B to the right motor and C to the left motor. The second shows A to the blade motor, 1 to the touch sensor and 4 to the infrared sensor. No cable may touch the blade links or the tracks. Original building instructions by Mark Crosbie and Philippe “Philo” Hurbain.
 1 15 -320 -5 -100 0 0 -1 0 1 0 1 0 0 72156.dat
+0 STEP
+0 // 109 | PDF 63-63 | Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3. Unplug cables A, B and C at the front and cable 4 at the back. Draw B and C out to the back.
+0 STEP
+0 // 110 | PDF 63-63 | On the speaker side, pull the white cover, the 9L beam and the L beam off in one piece. The track stays on.
+0 STEP
+0 // 111 | PDF 63-63 | Turn the robot around. Pull the same piece off the USB side.
+0 STEP
+0 // 112 | PDF 63-63 | Take the rubber track off its wheels on this side.
+0 STEP
+0 // 113 | PDF 63-63 | Pull the roller support out sideways.
+0 STEP
+0 // 114 | PDF 63-63 | Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side.
+0 STEP
+0 // 115 | PDF 63-63 | Unclip the upper end of the black link from its ball on each side. Pull it outwards and let the link hang down.
+0 STEP
+0 // 116 | PDF 63-63 | Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3. The blade, the drive unit and the tracks stay where they are.
+0 STEP
+0 // 117 | PDF 63-63 | Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+0 STEP
+0 // 118 | PDF 63-63 | Put everything back in reverse order, from step 116 to step 109. Start with the cab: it goes onto the four black pins at the corners. Compare the cables with step 108.

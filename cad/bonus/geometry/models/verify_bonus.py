@@ -110,11 +110,14 @@ def chapter(robot, last_page):
     with TemporaryDirectory(prefix=robot+'-check-') as tmp:
         generate(robot, Path(tmp), None, True)
     groups = stages(folder / 'model.ldr', empty=True)
-    steps = runpy.run_path(str(folder / 'assemble.py'))['STEPS']
+    source = runpy.run_path(str(folder / 'assemble.py'))
+    steps = source['STEPS']
+    # Extra sections, such as changing the batteries, are not in the booklet.
+    booklet = steps[:min([n for n, _ in source.get('EXTRA', [])], default=len(steps)+1)-1]
     first = 3 if robot == 'rac3r' else 2  # RAC3 TRUCK page 2 is an inventory.
     # Several steps may share a page. Together they follow the booklet without a gap.
     covered = [first-1]
-    for a, b, *_ in steps:
+    for a, b, *_ in booklet:
         if a not in (covered[-1], covered[-1]+1):
             raise ValueError((robot, 'check source page order', a, b))
         covered.extend(range(a, b+1))
@@ -123,7 +126,7 @@ def chapter(robot, last_page):
     if (log := folder / 'pages.csv').is_file():
         with log.open(encoding='utf8', newline='') as file:
             checked = [(row['step'], row['page']) for row in csv.DictReader(file)]
-        if checked != [(str(n), '-'.join(map(str, sorted({*step[:2]})))) for n, step in enumerate(steps, 1)]:
+        if checked != [(str(n), '-'.join(map(str, sorted({*step[:2]})))) for n, step in enumerate(booklet, 1)]:
             raise ValueError((robot, 'pages.csv does not list every step with its pages'))
     text = (folder / 'assemblies.yml').read_text(encoding='utf8')
     labels = [json.loads(t) for t in re.findall(r'^        text: (.+)$', text, re.M)]

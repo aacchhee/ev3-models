@@ -10,6 +10,7 @@ EYE = [.78, -.52, -1]
 # The four sides from which the booklet shows the robot.
 FRONT_LEFT, FRONT_RIGHT, REAR_LEFT, REAR_RIGHT = [1,-.6,-1], [-1,-.6,-1], [1,-.6,1], [-1,-.6,1]
 UPSIDE_DOWN = [1,.6,1,0,1,0]  # From behind, for a sensor that lies on its head.
+MARKS = True
 FOCUS, DETAILS, PARKED, PULL, ARROWS, ZOOM, CABLES = {}, {}, {}, {}, {}, {}, {}  # See bonus.py.
 SHA256 = '59e660be8c1bacc43d7dae3153ec19cea93a960012127375f1d08e3dc534f2d8'
 SITE = dict(title='ROBODOZ3R', designer='Mark Crosbie', cables={'25 cm': 3, '35 cm': 2}, ports={
@@ -146,18 +147,18 @@ def into(s):
 
 
 stage(2,3,FRONT_LEFT,"""
-Put six AA batteries into the EV3, the rechargeable battery is too deep here. Lay the EV3 on its screen, ports A to D are the front of the robot. Push a black pin into the middle hole at each corner.
-Sett seks AA-batterier i EV3, det oppladbare batteriet er for dypt her. Legg EV3 med skjermen ned, portene A til D er fronten på roboten. Skyv en svart pinne inn i det midterste hullet i hvert hjørne.
-Вставьте в EV3 шесть батареек AA, аккумулятор здесь слишком глубокий. Положите EV3 экраном вниз, сторона с портами A–D будет передом робота. В каждом углу вставьте чёрный штифт в среднее отверстие.
-Setze sechs AA-Batterien in den EV3 ein, der Akku ist hier zu tief. Lege den EV3 auf das Display, die Anschlüsse A bis D sind vorn am Roboter. Stecke in jeder Ecke einen schwarzen Stift in das mittlere Loch.
+Put the charged rechargeable battery or six AA batteries into the EV3. Lay the EV3 on its screen, ports A to D are the front of the robot. Push a black pin into the outer hole at each corner.
+Sett det oppladede batteriet eller seks AA-batterier i EV3. Legg EV3 med skjermen ned, portene A til D er fronten på roboten. Skyv en svart pinne inn i det ytterste hullet i hvert hjørne.
+Вставьте в EV3 заряженный аккумулятор или шесть батареек AA. Положите EV3 экраном вниз, сторона с портами A–D будет передом робота. В каждом углу вставьте чёрный штифт в крайнее наружное отверстие.
+Setze den geladenen Akku oder sechs AA-Batterien in den EV3 ein. Lege den EV3 auf das Display, die Anschlüsse A bis D sind vorn am Roboter. Stecke in jeder Ecke einen schwarzen Stift in das äußere Loch.
 """)
 p(95646,15,0,0,0,'xY')
 way(y=-70)
 for s in sides:
     for z in (-120,120):
-        pin(40*s,-90,z,'yx')
+        pin(60*s,-90,z,'yx')
 
-stage(3,3,FRONT_LEFT,"""
+stage(3,3,[.58,-.57,-.58],"""
 Press a 13L beam onto the two pins on each side.
 Trykk en 13L-bjelke på de to pinnene på hver side.
 Наденьте с каждой стороны балку 13L на два штифта.
@@ -165,9 +166,9 @@ Drücke auf jeder Seite einen 13L-Träger auf die zwei Stifte.
 """)
 way(y=-70)
 for s in sides:
-    beam(13,40*s,-100,0)
+    beam(13,60*s,-100,0)
 
-stage(4,4,[1,-.6,-.87],"""
+stage(4,4,[.58,-.57,-.58],"""
 Count the holes from the front. Long blue pins go into holes 2 and 4, short end first. Black pins go into holes 6 and 9.
 Tell hullene forfra. Lange blå pinner skal i hull 2 og 4 med den korte enden først. Svarte pinner skal i hull 6 og 9.
 Считайте отверстия спереди. Длинные синие штифты вставьте в отверстия 2 и 4 коротким концом. Чёрные штифты вставьте в отверстия 6 и 9.
@@ -176,9 +177,9 @@ Zähle die Löcher von vorn. Lange blaue Stifte kommen in Loch 2 und 4, kurzes E
 way(y=-70)
 for s in sides:
     for z in (-100,-60):
-        pin(40*s,-120,z,'Yx',6558)
+        pin(60*s,-120,z,'Yx',6558)
     for z in (-20,40):
-        pin(40*s,-110,z,'yx')
+        pin(60*s,-110,z,'yx')
 
 stage(4,4,FRONT_LEFT,"""
 Press a 5L beam onto the three front pins on each side. The black pin behind them stays free.
@@ -188,7 +189,7 @@ Drücke auf jeder Seite einen 5L-Träger auf die drei vorderen Stifte. Der schwa
 """)
 way(y=-80)
 for s in sides:
-    beam(5,40*s,-120,-60)
+    beam(5,60*s,-120,-60)
 
 stage(5,5,FRONT_LEFT,"""
 Press a 3L beam onto the long blue pins on each side.
@@ -198,18 +199,25 @@ Drücke auf jeder Seite einen 3L-Träger auf die langen blauen Stifte.
 """)
 way(y=-70)
 for s in sides:
-    beam(3,40*s,-140,-80)
+    beam(3,60*s,-140,-80)
 
 stage(5,5,FRONT_LEFT,"""
-Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay all three between the beams, loose ends to the back.
-Sett en 25 cm kabel i port A. Sett en 35 cm kabel i port B og en til i port C. Legg alle tre mellom bjelkene med de løse endene bakover.
-Подключите кабель 25 см к порту A. Подключите по кабелю 35 см к портам B и C. Проложите все три между балками свободными концами назад.
-Stecke ein 25-cm-Kabel in Anschluss A. Stecke je ein 35-cm-Kabel in Anschluss B und C. Lege alle drei zwischen die Träger, die losen Enden nach hinten.
+Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay A and B along the outside of the beam on the USB side, C along the speaker side, loose ends to the back.
+Sett en 25 cm kabel i port A. Sett en 35 cm kabel i port B og en til i port C. Legg A og B langs utsiden av bjelken på USB-siden og C langs høyttalersiden, med de løse endene bakover.
+Подключите кабель 25 см к порту A. Подключите по кабелю 35 см к портам B и C. Проложите A и B снаружи вдоль балки со стороны USB, а C со стороны динамика, свободными концами назад.
+Stecke ein 25-cm-Kabel in Anschluss A. Stecke je ein 35-cm-Kabel in Anschluss B und C. Lege A und B außen am Träger auf der USB-Seite entlang, C auf der Lautsprecherseite, die losen Enden nach hinten.
 """)
 CABLES[len(STEPS)] = {'25 cm': 1, '35 cm': 2}
 # Ports A to D lie at X=-57, -30, 2 and 28 in the front, 1 to 4 at X=-57, -20, 20 and 57 in the back.
-for port,x in ((-57,-20), (-30,0), (2,20)):
-    cable((port,-18,-141), (port,-20,-180), (x,-75,-185), (x,-105,-140), (x,-100,-40), (x,-100,80), (x,-125,180), (x,-200,215))
+# The rechargeable battery leaves no room under the lift motor. The cables lie in the
+# free strip between the 13L beams and the edge of the EV3, X=70 to 90.
+def side(port, x, *rest):
+    cable((port,-18,-141), (port,-20,-170), (x,-60,-172), (x,-100,-140), (x,-100,112), *rest)
+
+
+side(-57, -84, (-84,-120,170), (-60,-180,215))
+side(-30, -76, (-76,-125,170), (-45,-200,215))
+side(2, 80, (80,-120,170), (50,-200,215))
 
 # Pages 6–9. Lift motor.
 stage(6,6,FRONT_LEFT,"""
@@ -225,26 +233,28 @@ for s in sides:
 
 
 def rail_block(s):
-    # The cross ends sit in the block, the round ends in the outer holes below the motor.
-    way(x=70*s)
+    # The inner block sits against the motor, the outer one above the 13L beam. The 3L axle
+    # crosses both and ends in the front hole below the motor, the blue pin goes into the rear one.
     p(32184,4,40*s,-120,40,'xz')
-    for z in (20,60):
-        pin(30*s,-120,z,out(s),43093)
+    pin(30*s,-120,60,out(s),43093)
+    p(4519,71,40*s,-120,20)
+    p(32184,4,60*s,-120,40,'xz')
+    apart(([1,2,3],(55*s,0,0)), ([4],(120*s,0,0)))
 
 
 stage(6,6,FRONT_LEFT,"""
-Push two blue axle pins into a red block, cross end first. Press them into the two outer holes below the motor, on the right side.
-Skyv to blå akselpinner inn i en rød blokk med kryssenden først. Trykk dem inn i de to ytterste hullene under motoren, på høyre side.
-Вставьте в красный блок два синих осевых штифта крестообразным концом. Вставьте их справа в два крайних отверстия под мотором.
-Stecke zwei blaue Achsstifte mit dem Kreuzende in einen roten Block. Drücke sie rechts in die beiden äußeren Löcher unter dem Motor.
+Push a blue axle pin into one end hole of a red block, cross end first. Push a grey 3L axle halfway through the other end hole. Slide a second red block onto the axle. Press the pin and the axle into the two outer holes below the motor on the right side, the axle nearer to the red hub.
+Skyv en blå akselpinne inn i det ene endehullet i en rød blokk med kryssenden først. Skyv en grå 3L-aksel halvveis gjennom det andre endehullet. Skyv en rød blokk til på akselen. Trykk pinnen og akselen inn i de to ytterste hullene under motoren på høyre side, med akselen nærmest det røde navet.
+Вставьте в крайнее отверстие красного блока синий осевой штифт крестообразным концом. В другое крайнее отверстие вставьте серую ось 3L до середины. Наденьте на ось второй красный блок. Вставьте штифт и ось справа в два крайних отверстия под мотором, ось ближе к красной ступице.
+Stecke einen blauen Achsstift mit dem Kreuzende in ein Endloch eines roten Blocks. Schiebe eine graue 3L-Achse bis zur Mitte durch das andere Endloch. Schiebe einen zweiten roten Block auf die Achse. Drücke Stift und Achse rechts in die beiden äußeren Löcher unter dem Motor, die Achse näher an der roten Nabe.
 """,True)
 rail_block(1)
 
 stage(7,7,FRONT_RIGHT,"""
-Turn the motor to its other side. Fit the second red block in the same way. Push a grey 3L axle into the red hub.
-Snu motoren til den andre siden. Fest den andre røde blokken på samme måte. Skyv en grå 3L-aksel inn i det røde navet.
-Поверните мотор другой стороной. Так же закрепите второй красный блок. Вставьте в красную ступицу серую ось 3L.
-Drehe den Motor auf die andere Seite. Befestige den zweiten roten Block genauso. Stecke eine graue 3L-Achse in die rote Nabe.
+Turn the motor to its other side. Build a second unit from two red blocks, a blue axle pin and a grey 3L axle, and fit it in the same way. Push a grey 3L axle into the red hub. Two holes of it still stick out.
+Snu motoren til den andre siden. Bygg en ny del av to røde blokker, en blå akselpinne og en grå 3L-aksel, og fest den på samme måte. Skyv en grå 3L-aksel inn i det røde navet. To hull av den stikker fortsatt ut.
+Поверните мотор другой стороной. Соберите второй такой же узел из двух красных блоков, синего осевого штифта и серой оси 3L и закрепите его так же. Вставьте в красную ступицу серую ось 3L. Снаружи остаётся длина в два отверстия.
+Drehe den Motor auf die andere Seite. Baue eine zweite Einheit aus zwei roten Blöcken, einem blauen Achsstift und einer grauen 3L-Achse und befestige sie genauso. Stecke eine graue 3L-Achse in die rote Nabe. Zwei Löcher davon schauen noch heraus.
 """,True)
 rail_block(-1)
 # With both cranks upright the teeth of the two bevels only mesh when the motor shaft
@@ -253,7 +263,7 @@ half_tooth = 15
 way(z=-70)
 p(4519,71,0,-160,-20,'zx',half_tooth,'z')
 
-stage(7,7,FRONT_RIGHT,"""
+stage(7,7,[-1,-1,-1],"""
 Push two blue axle pins into the back of the black fork, one on each side of the middle hole, cross end first. Slide the fork over the axle and press it firmly onto the motor.
 Skyv to blå akselpinner inn i baksiden av den svarte gaffelen, én på hver side av hullet i midten, med kryssenden først. Skyv gaffelen over akselen og trykk den godt inn på motoren.
 Вставьте сзади в чёрную вилку два синих осевых штифта крестообразным концом, по одному с каждой стороны от среднего отверстия. Наденьте вилку на ось и плотно прижмите к мотору.
@@ -297,13 +307,13 @@ for s in sides:
     p(2736,71,50*s,crank_y,crank_z,into(s))
 
 stage(9,9,FRONT_LEFT,"""
-Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the red blocks. Plug the cable from port A into the motor.
-Sett løftemotoren på roboten med tannhjulene foran. De to ledige svarte pinnene går inn i midten av de røde blokkene. Koble kabelen fra port A til motoren.
-Поставьте подъёмный мотор на робота шестернями вперёд. Два свободных чёрных штифта войдут в середину красных блоков. Подключите к мотору кабель от порта A.
-Setze den Hubmotor auf den Roboter, die Zahnräder nach vorn. Die zwei freien schwarzen Stifte gehen in die Mitte der roten Blöcke. Stecke das Kabel von Anschluss A in den Motor.
+Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the outer red blocks. Plug the cable from port A into the motor.
+Sett løftemotoren på roboten med tannhjulene foran. De to ledige svarte pinnene går inn i midten av de ytterste røde blokkene. Koble kabelen fra port A til motoren.
+Поставьте подъёмный мотор на робота шестернями вперёд. Два свободных чёрных штифта войдут в середину наружных красных блоков. Подключите к мотору кабель от порта A.
+Setze den Hubmotor auf den Roboter, die Zahnräder nach vorn. Die zwei freien schwarzen Stifte gehen in die Mitte der äußeren roten Blöcke. Stecke das Kabel von Anschluss A in den Motor.
 """)
 dock(y=-110)
-cable((-20,-100,0), (-20,-102,90), (-15,-120,170), (0,-200,215), (0,-268,215), (0,-272,166))
+side(-57, -80, (-45,-160,185), (0,-220,205), (0,-268,205), (0,-272,166))
 
 
 # Pages 10–17. The 32348 front leg and 60484 stem share two holes.
@@ -491,22 +501,21 @@ for s in sides:
 
 
 def post(s):
-    p(32526,0,60*s,-200,0,'zx')
-    for y,z in [(-120,0),(-120,20),(-120,40),(-200,0)]:
-        pin(70*s,y,z)
+    beam(5,60*s,-160,0,'zx')
+    for y in (-120,-200):
+        pin(70*s,y,0)
     beam(7,80*s,-180,0,'zx')
-    beam(3,80*s,-120,40,'yx')
-    apart((range(2,6),(50*s,0,0)), ([6],(110*s,0,0)), ([7],(130*s,0,0)))
+    apart(([2,3],(50*s,0,0)), ([4],(110*s,0,0)))
 
 
 stage(18,18,FRONT_LEFT,"""
-Build a post on the table. Push black pins into an L beam: one into the top hole of the long leg, three into the short leg. Press on the 7L beam: holes 3 and 7 from the top. Press on the 3L beam beside it.
-Bygg en stolpe på bordet. Skyv svarte pinner inn i en vinkelbjelke: én i det øverste hullet i det lange beinet, tre i det korte beinet. Trykk på 7L-bjelken: hull 3 og 7 ovenfra. Trykk på 3L-bjelken ved siden av.
-Соберите на столе стойку. Вставьте в угловую балку чёрные штифты: один в верхнее отверстие длинного плеча, три в короткое плечо. Наденьте балку 7L отверстиями 3 и 7, считая сверху. Рядом наденьте балку 3L.
-Baue einen Pfosten auf dem Tisch. Stecke schwarze Stifte in einen Winkelträger: einen in das oberste Loch des langen Schenkels, drei in den kurzen Schenkel. Drücke den 7L-Träger auf: Loch 3 und 7 von oben. Drücke daneben den 3L-Träger auf.
+Build a post on the table. Push black pins into the top and bottom holes of a 5L beam. Press on the 7L beam: holes 3 and 7 from the top.
+Bygg en stolpe på bordet. Skyv svarte pinner inn i det øverste og det nederste hullet i en 5L-bjelke. Trykk på 7L-bjelken: hull 3 og 7 ovenfra.
+Соберите на столе стойку. Вставьте чёрные штифты в верхнее и нижнее отверстия балки 5L. Наденьте балку 7L отверстиями 3 и 7, считая сверху.
+Baue einen Pfosten auf dem Tisch. Stecke schwarze Stifte in das oberste und das unterste Loch eines 5L-Trägers. Drücke den 7L-Träger auf: Loch 3 und 7 von oben.
 """,BOX)
 post(1)
-behind(FRONT_RIGHT, 6, 90, -1)
+behind(FRONT_RIGHT, 4, 90)
 
 stage(18,18,FRONT_LEFT,"""
 Turn the robot around. Press the post onto the grey pins of the lift motor on the speaker side.
@@ -527,7 +536,7 @@ p(95654,15,0,-300,140)
 way(x=-90)
 p(32073,71,0,-300,140)
 
-stage(19,19,UPSIDE_DOWN,"""
+stage(19,19,[1,1.1,1,0,1,0],"""
 Push a grey 7L axle through the end hole of a red block. Slide the other end hole onto the 5L axle. The 7L axle lies on the side nearest to you.
 Skyv en grå 7L-aksel gjennom det ytterste hullet i en rød blokk. Skyv det andre ytterste hullet på 5L-akselen. 7L-akselen ligger på siden nærmest deg.
 Проденьте серую ось 7L через крайнее отверстие красного блока. Другое крайнее отверстие наденьте на ось 5L. Ось 7L лежит с ближней к вам стороны.
@@ -546,7 +555,7 @@ Schiebe den zweiten roten Block von der anderen Seite auf beide Achsen. Jede Ach
 way(x=90)
 p(32184,4,20,-300,160,'xz')
 
-stage(20,20,UPSIDE_DOWN,"""
+stage(20,20,[1,1.1,1,0,1,0],"""
 Slide a red bush onto each end of the 7L axle. Push a red pin onto each of the four axle ends, hollow end first.
 Skyv en rød bøssing på hver ende av 7L-akselen. Skyv en rød pinne på hver av de fire akselendene med den hule enden først.
 Наденьте на оба конца оси 7L по красной втулке. На все четыре конца осей наденьте красные штифты полым концом.
@@ -627,7 +636,7 @@ Bygg den andre stolpen som et speilbilde av den første. 7L-bjelken skal på med
 Baue den zweiten Pfosten als Spiegelbild des ersten. Der 7L-Träger kommt mit Loch 3 und 7 von oben auf die Stifte.
 """,BOX)
 post(-1)
-behind(FRONT_LEFT, 6, -90, -1)
+behind(FRONT_LEFT, 4, -90)
 
 stage(25,25,FRONT_RIGHT,"""
 Turn the robot around. Press the post onto the grey pins of the lift motor and onto the black pin of the sensor frame.
@@ -713,7 +722,7 @@ Baue die zweite Lampe als Spiegelbild der ersten.
 """,BOX)
 lamp(-1)
 
-stage(28,28,FRONT_RIGHT,"""
+stage(28,28,[-.42,-.17,-.89],"""
 Press the lamp onto this side of the hood, into the same two holes.
 Trykk lykten på denne siden av panseret, i de samme to hullene.
 Прикрепите фару к капоту с этой стороны в такие же два отверстия.
@@ -784,14 +793,14 @@ Baue die linke Stützrolle auf dem Tisch. Halte einen doppelt gebogenen Träger 
 support(1)
 
 stage(31,31,[.5,-.6,1],"""
-Slide a large gear, a red bush and a second large gear onto the axle.
-Skyv et stort tannhjul, en rød bøssing og et stort tannhjul til på akselen.
-Наденьте на ось большую шестерню, красную втулку и вторую большую шестерню.
-Schiebe ein großes Zahnrad, eine rote Buchse und ein zweites großes Zahnrad auf die Achse.
+Slide a large gear, a red bush and a second large gear onto the axle. The last gear ends level with the axle.
+Skyv et stort tannhjul, en rød bøssing og et stort tannhjul til på akselen. Det siste tannhjulet slutter jevnt med akselen.
+Наденьте на ось большую шестерню, красную втулку и вторую большую шестерню. Последняя шестерня должна быть вровень с концом оси.
+Schiebe ein großes Zahnrad, eine rote Buchse und ein zweites großes Zahnrad auf die Achse. Das letzte Zahnrad schließt bündig mit der Achse ab.
 """,True)
 roller(1)
 
-stage(32,32,REAR_LEFT,"""
+stage(32,32,[.53,-.37,.76],"""
 Turn the robot around. Press the roller into the EV3 on the speaker side: rear group of holes, black pin into the top hole, blue pin into the hole below it.
 Snu roboten. Trykk rullen inn i EV3 på høyttalersiden: bakerste hullgruppe, svart pinne i øverste hull og blå pinne i hullet under.
 Поверните робота. Вставьте ролик в EV3 со стороны динамика: задняя группа отверстий, чёрный штифт в верхнее отверстие, синий в отверстие под ним.
@@ -866,7 +875,7 @@ Drücke den hinteren blauen Stift der Halterung in das mittlere Loch des roten T
 """,True)
 dock(z=-90)
 
-stage(35,35,[-.35,-.75,1],"""
+stage(35,35,[.35,-.57,.74],"""
 Slide the crossbar in from behind, over the lift motor. Push its two black pins on the speaker side into the first two holes of the roller support. The end hole stays free.
 Skyv tverrbjelken inn bakfra over løftemotoren. Skyv de to svarte pinnene på høyttalersiden inn i de to første hullene i rullestøtten. Det ytterste hullet skal stå fritt.
 Вдвиньте поперечину сзади над подъёмным мотором. Вставьте два её чёрных штифта со стороны динамика в первые два отверстия опоры ролика. Крайнее отверстие остаётся свободным.
@@ -972,7 +981,7 @@ way(x=-70)
 pin(0,-240,240,'xy',6558)
 p(4519,71,0,-240,260)
 
-stage(40,40,UPSIDE_DOWN,"""
+stage(40,40,[1,1.1,1,0,1,0],"""
 Press a red cross block onto the axle and the long blue pin from each side. Push a blue axle pin into the cross hole of each block, cross end first.
 Trykk en rød kryssblokk på akselen og den lange blå pinnen fra hver side. Skyv en blå akselpinne inn i krysshullet i hver blokk med kryssenden først.
 С каждой стороны наденьте красный крестовый блок на ось и длинный синий штифт. В крестообразное отверстие каждого блока вставьте крестообразным концом синий осевой штифт.
@@ -1006,10 +1015,10 @@ for s in sides:
         pin(80*s,y,180,into(s),6558)
 
 stage(41,41,FRONT_LEFT,"""
-From outside, push a red pin through the short leg of each L beam. The hollow end stays outside. Push a grey 3L axle into the hollow end on the left side only.
-Skyv en rød pinne gjennom det korte beinet på hver vinkelbjelke fra utsiden. Den hule enden blir på utsiden. Skyv en grå 3L-aksel inn i den hule enden bare på venstre side.
-Снаружи проденьте через короткое плечо каждой угловой балки красный штифт. Полый конец остаётся снаружи. Серую ось 3L вставьте в полый конец только слева.
-Schiebe von außen einen roten Stift durch den kurzen Schenkel jedes Winkelträgers. Das hohle Ende bleibt außen. Stecke eine graue 3L-Achse nur links in das hohle Ende.
+From outside, push a red pin through the short leg of each L beam. The hollow end stays outside. Push a grey 3L axle into the hollow end on the left side only. Two holes of it still stick out.
+Skyv en rød pinne gjennom det korte beinet på hver vinkelbjelke fra utsiden. Den hule enden blir på utsiden. Skyv en grå 3L-aksel inn i den hule enden bare på venstre side. To hull av den stikker fortsatt ut.
+Снаружи проденьте через короткое плечо каждой угловой балки красный штифт. Полый конец остаётся снаружи. Серую ось 3L вставьте в полый конец только слева. Снаружи остаётся длина в два отверстия.
+Schiebe von außen einen roten Stift durch den kurzen Schenkel jedes Winkelträgers. Das hohle Ende bleibt außen. Stecke eine graue 3L-Achse nur links in das hohle Ende. Zwei Löcher davon schauen noch heraus.
 """,True)
 for s in sides:
     way(x=70*s)
@@ -1041,11 +1050,11 @@ dock(z=110)
 for s in sides:
     cable((90*s,-180,256), (90*s,-180,174))
 
-stage(42,42,[1,-.7,.8],"""
-From outside, push a grey 3L axle through the free end hole of the roller support into the red pin. Now the drive unit holds on this side.
-Skyv en grå 3L-aksel fra utsiden gjennom det ledige ytterste hullet i rullestøtten og inn i den røde pinnen. Nå sitter drivenheten fast på denne siden.
-Снаружи проденьте серую ось 3L через свободное крайнее отверстие опоры ролика в красный штифт. Теперь блок привода держится с этой стороны.
-Schiebe von außen eine graue 3L-Achse durch das freie Endloch der Rollenstütze in den roten Stift. Jetzt hält die Antriebseinheit auf dieser Seite.
+stage(42,42,[.67,-.57,.47],"""
+From outside, push a grey 3L axle through the free end hole of the roller support into the red pin. One hole of it still sticks out. Now the drive unit holds on this side.
+Skyv en grå 3L-aksel fra utsiden gjennom det ledige ytterste hullet i rullestøtten og inn i den røde pinnen. Ett hull av den stikker fortsatt ut. Nå sitter drivenheten fast på denne siden.
+Снаружи проденьте серую ось 3L через свободное крайнее отверстие опоры ролика в красный штифт. Снаружи остаётся длина в одно отверстие. Теперь блок привода держится с этой стороны.
+Schiebe von außen eine graue 3L-Achse durch das freie Endloch der Rollenstütze in den roten Stift. Ein Loch davon schaut noch heraus. Jetzt hält die Antriebseinheit auf dieser Seite.
 """)
 # The bent support stands in the way of this axle until the unit is in place.
 p(4519,71,100,-180,160)
@@ -1192,7 +1201,7 @@ Stecke das kurze Ende eines langen blauen Stifts in das runde Loch eines zweiten
 """,MORE)
 bridge_end(1)
 
-stage(45,45,FRONT_LEFT,"""
+stage(45,45,[1,-.5,-.7],"""
 Push the axle of the bridge into hole 6 of the 15L beam and its black pin into hole 7.
 Skyv akselen på broen inn i hull 6 i 15L-bjelken og den svarte pinnen inn i hull 7.
 Вставьте ось мостика в отверстие 6 балки 15L, а чёрный штифт в отверстие 7.
@@ -1201,18 +1210,18 @@ Stecke die Achse der Brücke in Loch 6 des 15L-Trägers und den schwarzen Stift 
 dock(x=80)
 
 stage(45,45,FRONT_LEFT,"""
-From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush.
-Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing.
-С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку.
-Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf.
+From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush. The axle sticks out 3 mm.
+Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing. Akselen stikker ut 3 mm.
+С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку. Ось выступает на 3 мм.
+Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf. Die Achse schaut 3 mm heraus.
 """,True)
 front_wheel(1)
 
 stage(46,46,FRONT_LEFT,"""
-Build the outer rail. From outside, push the dark grey 8L axle with stop through the second hole from the rear of a 13L beam. Slide on a yellow half bush and a black rim.
-Bygg den ytre skinnen. Skyv den mørkegrå 8L-akselen med stopp fra utsiden gjennom det nest bakerste hullet i en 13L-bjelke. Skyv på en gul halvbøssing og en svart felg.
-Соберите наружную балку. Снаружи проденьте тёмно-серую ось 8L с упором через второе сзади отверстие балки 13L. Наденьте жёлтую полувтулку и чёрный обод.
-Baue die äußere Schiene. Schiebe die dunkelgraue 8L-Achse mit Anschlag von außen durch das zweite Loch von hinten eines 13L-Trägers. Schiebe eine gelbe Halbbuchse und eine schwarze Felge auf.
+Build the outer rail. From outside, push the dark grey 8L axle with stop through the second hole from the rear of a 13L beam. Slide on a yellow half bush and a black rim. Four holes of the axle stay free beyond the rim.
+Bygg den ytre skinnen. Skyv den mørkegrå 8L-akselen med stopp fra utsiden gjennom det nest bakerste hullet i en 13L-bjelke. Skyv på en gul halvbøssing og en svart felg. Fire hull av akselen er fri utenfor felgen.
+Соберите наружную балку. Снаружи проденьте тёмно-серую ось 8L с упором через второе сзади отверстие балки 13L. Наденьте жёлтую полувтулку и чёрный обод. За ободом остаётся свободная часть оси длиной в четыре отверстия.
+Baue die äußere Schiene. Schiebe die dunkelgraue 8L-Achse mit Anschlag von außen durch das zweite Loch von hinten eines 13L-Trägers. Schiebe eine gelbe Halbbuchse und eine schwarze Felge auf. Hinter der Felge bleiben vier Löcher der Achse frei.
 """,BOX)
 outer_rail(1)
 
@@ -1258,14 +1267,14 @@ Baue die rechte Stützrolle auf dem Tisch als Spiegelbild der linken. Von unten:
 support(-1)
 
 stage(50,50,[-.5,-.6,-1],"""
-Slide on a large gear, a red bush and the last large gear.
-Skyv på et stort tannhjul, en rød bøssing og det siste store tannhjulet.
-Наденьте большую шестерню, красную втулку и последнюю большую шестерню.
-Schiebe ein großes Zahnrad, eine rote Buchse und das letzte große Zahnrad auf.
+Slide on a large gear, a red bush and the last large gear. The last gear ends level with the axle.
+Skyv på et stort tannhjul, en rød bøssing og det siste store tannhjulet. Det siste tannhjulet slutter jevnt med akselen.
+Наденьте большую шестерню, красную втулку и последнюю большую шестерню. Последняя шестерня должна быть вровень с концом оси.
+Schiebe ein großes Zahnrad, eine rote Buchse und das letzte große Zahnrad auf. Das letzte Zahnrad schließt bündig mit der Achse ab.
 """,True)
 roller(-1)
 
-stage(51,51,FRONT_RIGHT,"""
+stage(51,51,[-.7,-.5,-1],"""
 Turn the robot around. Press the roller onto the USB side. At the top, the two black pins of the crossbar and the 3L axle go into the support. At the bottom, its own two pins go into the rear holes of the EV3.
 Snu roboten. Trykk rullen på USB-siden. Øverst går de to svarte pinnene på tverrbjelken og 3L-akselen inn i støtten. Nederst går de to pinnene på støtten inn i de bakre hullene i EV3.
 Поверните робота. Прижмите ролик со стороны USB. Вверху два чёрных штифта поперечины и ось 3L входят в опору. Внизу два её собственных штифта входят в задние отверстия EV3.
@@ -1313,7 +1322,7 @@ Stecke das kurze Ende eines langen blauen Stifts in einen 2L-Träger. Schiebe di
 """,MORE)
 bridge_end(-1)
 
-stage(54,54,FRONT_RIGHT,"""
+stage(54,54,[-1,-1,-1],"""
 Push the axle of the bridge into hole 6 of the 15L beam and its black pin into hole 7, counted from the front.
 Skyv akselen på broen inn i hull 6 i 15L-bjelken og den svarte pinnen inn i hull 7, talt forfra.
 Вставьте ось мостика в отверстие 6 балки 15L, а чёрный штифт в отверстие 7, считая спереди.
@@ -1322,18 +1331,18 @@ Stecke die Achse der Brücke in Loch 6 des 15L-Trägers und den schwarzen Stift 
 dock(x=-80)
 
 stage(54,54,FRONT_RIGHT,"""
-From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush.
-Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing.
-С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку.
-Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf.
+From the inner side, push the dark grey axle with stop through hole 3 until the stop touches the beam. Slide on a black rim and a yellow half bush. The axle sticks out 3 mm.
+Fra innsiden skyver du den mørkegrå akselen med stopp gjennom hull 3 til stoppen møter bjelken. Skyv på en svart felg og en gul halvbøssing. Akselen stikker ut 3 mm.
+С внутренней стороны проденьте тёмно-серую ось с упором через отверстие 3, пока упор не коснётся балки. Наденьте чёрный обод и жёлтую полувтулку. Ось выступает на 3 мм.
+Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf. Die Achse schaut 3 mm heraus.
 """,True)
 front_wheel(-1)
 
 stage(55,55,FRONT_RIGHT,"""
-Build the second outer rail as a mirror image of the first.
-Bygg den andre ytre skinnen som et speilbilde av den første.
-Соберите вторую наружную балку зеркально первой.
-Baue die zweite äußere Schiene als Spiegelbild der ersten.
+Build the second outer rail as a mirror image of the first. Four holes of the axle stay free beyond the rim.
+Bygg den andre ytre skinnen som et speilbilde av den første. Fire hull av akselen er fri utenfor felgen.
+Соберите вторую наружную балку зеркально первой. За ободом остаётся свободная часть оси длиной в четыре отверстия.
+Baue die zweite äußere Schiene als Spiegelbild der ersten. Hinter der Felge bleiben vier Löcher der Achse frei.
 """,BOX)
 outer_rail(-1)
 
@@ -1413,7 +1422,7 @@ Drehe den Roboter um. Drücke den Winkelträger auf der Lautsprecherseite auf di
 dock(x=80)
 near()
 
-stage(61,61,REAR_LEFT,"""
+stage(61,61,[1,-1,1],"""
 Turn the back of the robot to you. Push a red tooth onto the blue axle pin on each side of the cab. The point faces the front, the smooth side is outside.
 Snu baksiden av roboten mot deg. Skyv en rød tann på den blå akselpinnen på hver side av førerhuset. Spissen peker fremover, og den glatte siden er utvendig.
 Поверните робота задней стороной к себе. С каждой стороны кабины наденьте на синий осевой штифт красный зуб. Остриё смотрит вперёд, гладкая сторона наружу.
@@ -1440,9 +1449,186 @@ short = [i for i,name in enumerate(placed) if name in ('95646.dat','99455.dat','
 long = sorted(short+[i for i,name in enumerate(placed) if name == '95658.dat'])
 DETAILS[len(STEPS)] = [([1,-.8,-.35], long, count(), count()), ([.8,-.8,.6], short, count(), count())]
 ARROWS[f'{len(STEPS)}a'] = [
-    [(-30,-18,-141), (-30,-20,-180), (-15,-75,-185), (0,-105,-140), (-10,-100,60), (-50,-150,108), (-50,-240,140), (-60,-300,190), (-60,-290,236), (-60,-243,238)],
-    [(2,-18,-141), (2,-20,-180), (15,-75,-185), (20,-105,-140), (25,-100,60), (50,-150,108), (50,-240,140), (60,-300,190), (60,-290,236), (60,-243,238)]]
+    [(-30,-18,-141), (-30,-20,-170), (-76,-60,-172), (-76,-100,-140), (-76,-100,60), (-60,-150,108), (-50,-240,140), (-60,-300,190), (-60,-290,236), (-60,-243,238)],
+    [(2,-18,-141), (2,-20,-170), (80,-60,-172), (80,-100,-140), (80,-100,60), (60,-150,108), (50,-240,140), (60,-300,190), (60,-290,236), (60,-243,238)]]
 ARROWS[f'{len(STEPS)}b'] = [
-    [(-57,-18,-141), (-57,-20,-180), (-35,-75,-185), (-20,-105,-140), (-15,-102,90), (-15,-105,165), (-5,-125,205), (0,-160,210), (0,-162,166)],
+    [(-57,-18,-141), (-57,-20,-170), (-84,-60,-172), (-84,-100,-140), (-84,-100,90), (-60,-105,165), (-20,-125,205), (0,-160,210), (0,-162,166)],
     [(-57,-18,143), (-57,-30,185), (-35,-90,210), (-10,-200,200), (0,-270,190), (0,-290,200), (0,-286,228)],
     [(57,-18,143), (57,-30,185), (60,-110,215), (50,-230,215), (20,-335,215), (0,-343,172)]]
+
+# Page 63 again. Change the batteries: our own steps, with the fewest parts to take off. The order was checked on
+# the model part by part: every unit slides free in the direction drawn.
+FINISHED = len(STEPS)
+GONE, OFF, POSE = [], set(), {}
+LAST = FINISHED+10
+EXTRA = [(FINISHED+1, ['Change the batteries', 'Bytt batterier', 'Замена батареек', 'Batterien wechseln'])]
+
+
+def of(*spans):
+    """The #n of all parts of these steps, each span being (first, last)."""
+    ends = [0]
+    for step in STEPS:
+        ends.append(ends[-1]+len(step[3]))
+    return [i for a,b in spans for i in range(ends[a-1]+1, ends[b]+1)]
+
+
+CAB, CROSSBAR, LINKS = of((2,14),(28,50),(107,107)), of((54,60)), of((27,27))
+SPEAKER, USB = of((76,76),(87,87),(105,105)), of((91,91),(102,103))
+SUPPORT, BELT, REMOTE = of((88,89)), of((101,101)), of((108,108))
+GONE.append((FINISHED+1, LAST, REMOTE))
+GONE.append((FINISHED+1, FINISHED+1, range(2, count()+1)))  # The first picture shows only the ports.
+
+
+def off(ids, x=0, y=0, z=0, until=LAST):
+    """Draw these parts taken off, and leave them out of the steps after this one."""
+    n = len(STEPS)
+    OFF.add(n)
+    pulled().append((ids, (x,y,z)))
+    GONE.append((n+1, until, ids))
+
+
+def shifted():
+    """The red beam has moved one hole towards the USB side."""
+    POSE.setdefault(f'{len(STEPS):02}', []).append((CROSSBAR, lambda pos,m: ([pos[0]-22,*pos[1:]],m)))
+
+
+def hang():
+    """The links hang down in front of the blade on their lower balls."""
+    c,d = cos(LINK_TURN), sin(LINK_TURN)
+
+    def move(pos, m):
+        y,z = pos[1]-tip_y, pos[2]-tip_z
+        return [pos[0], tip_y+c*y-d*z, tip_z+d*y+c*z], [
+            *m[:3], *(c*a-d*b for a,b in zip(m[3:6],m[6:])), *(d*a+c*b for a,b in zip(m[3:6],m[6:]))]
+
+    POSE.setdefault(f'{len(STEPS):02}', []).append((LINKS, move))
+
+
+LINK_TURN = radians(100)
+
+stage(63,63,[-.7,-.4,-1],"""
+Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3. Unplug cables A, B and C at the front and cable 4 at the back. Draw B and C out to the back.
+Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten. Slå av EV3. Trekk ut kabel A, B og C foran og kabel 4 bak. Dra B og C ut bakover.
+Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе. Выключите EV3. Отсоедините спереди кабели A, B и C, а сзади кабель 4. Вытяните B и C назад.
+Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen. Schalte den EV3 aus. Ziehe vorn die Kabel A, B und C und hinten das Kabel 4 ab. Ziehe B und C nach hinten heraus.
+""")
+DETAILS[len(STEPS)] = [([.7,-.45,1], range(1), 1, 1)]
+for port in (-57,-30,2):
+    ARROWS.setdefault(f'{len(STEPS):02}', []).append([(port,-18,-141), (port,-18,-215)])
+ARROWS[f'{len(STEPS):02}a'] = [[(57,-18,143), (57,-18,215)]]
+
+stage(63,63,FRONT_LEFT,"""
+On the speaker side, pull the white cover, the 9L beam and the L beam off in one piece. The track stays on.
+Trekk det hvite dekselet, 9L-bjelken og vinkelbjelken av i ett stykke på høyttalersiden. Beltet blir sittende.
+Со стороны динамика снимите одним куском белый кожух, балку 9L и угловую балку. Гусеница остаётся на месте.
+Ziehe auf der Lautsprecherseite die weiße Abdeckung, den 9L-Träger und den Winkelträger in einem Stück ab. Die Kette bleibt dran.
+""")
+off(SPEAKER, x=90)
+
+stage(63,63,FRONT_RIGHT,"""
+Turn the robot around. Pull the same piece off the USB side.
+Snu roboten. Trekk det samme stykket av på USB-siden.
+Поверните робота. Снимите такой же кусок со стороны USB.
+Drehe den Roboter um. Ziehe das gleiche Stück auf der USB-Seite ab.
+""")
+off(USB, x=-90)
+
+stage(63,63,FRONT_RIGHT,"""
+Take the rubber track off its wheels on this side.
+Ta gummibeltet av hjulene på denne siden.
+Снимите с этой стороны резиновую гусеницу с колёс.
+Nimm auf dieser Seite die Gummikette von den Rädern.
+""")
+off(BELT, x=-110)
+for y,z in ((20,-65), (20,205), (-95,80)):
+    ARROWS.setdefault(f'{len(STEPS):02}', []).append([(-150,y,z), (-222,y,z)])
+
+stage(63,63,FRONT_RIGHT,"""
+Pull the roller support out sideways.
+Trekk rullestøtten rett ut til siden.
+Вытяните вбок опору с роликами.
+Ziehe die Rollenstütze seitlich heraus.
+""")
+off(SUPPORT, x=-90)
+
+stage(63,63,[-.8,-.8,1],"""
+Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side.
+Trekk den røde bjelken over EV3 ett hull mot USB-siden. De to svarte pinnene må komme ut av rullestøtten på høyttalersiden.
+Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры с роликами со стороны динамика.
+Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen.
+""")
+shifted()
+pulled().append((CROSSBAR, (0,0,0)))
+ARROWS[f'{len(STEPS):02}'] = [[(-136,-180,z), (-190,-180,z)] for z in (120,140)]
+near(90)
+
+stage(63,63,[1,-.2,-1],"""
+Unclip the upper end of the black link from its ball on each side. Pull it outwards and let the link hang down.
+Knepp den øverste enden av den svarte stangen av kulen på hver side. Trekk den utover, og la stangen henge ned.
+С каждой стороны снимите верхний конец чёрной тяги с шара. Тяните наружу, потом опустите тягу вниз.
+Löse auf jeder Seite das obere Ende der schwarzen Stange von der Kugel. Ziehe es nach außen und lass die Stange herunterhängen.
+""")
+shifted()
+for s in sides:
+    ARROWS.setdefault(f'{len(STEPS):02}', []).append([(78*s,crank_y,crank_z), (150*s,crank_y,crank_z)])
+pulled().append((LINKS, (0,0,0)))
+near(60)
+
+stage(63,63,FRONT_LEFT,"""
+Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3. The blade, the drive unit and the tracks stay where they are.
+Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3. Skjæret, drivenheten og beltene blir der de er.
+Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх. Отвал, привод и гусеницы остаются на месте.
+Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab. Schild, Antriebseinheit und Ketten bleiben, wo sie sind.
+""")
+shifted()
+hang()
+off(CAB+CROSSBAR, y=-150, until=LAST-1)
+
+stage(63,63,[.55,-1.5,-1],"""
+Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+""")
+hang()
+pulled().append(([1], (0,0,0)))
+
+stage(63,63,FRONT_LEFT,f"""
+Put everything back in reverse order, from step {len(STEPS)-1} to step {FINISHED+1}. Start with the cab: it goes onto the four black pins at the corners. Compare the cables with step {FINISHED}.
+Sett alt på plass igjen i omvendt rekkefølge, fra trinn {len(STEPS)-1} til trinn {FINISHED+1}. Begynn med førerhuset: Det skal ned på de fire svarte pinnene i hjørnene. Sammenlign kablene med trinn {FINISHED}.
+Соберите всё в обратном порядке, от шага {len(STEPS)-1} до шага {FINISHED+1}. Начните с кабины: она надевается на четыре чёрных штифта по углам. Сверьте кабели с шагом {FINISHED}.
+Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt {len(STEPS)-1} bis Schritt {FINISHED+1}. Beginne mit dem Fahrerhaus: Es kommt auf die vier schwarzen Stifte an den Ecken. Vergleiche die Kabel mit Schritt {FINISHED}.
+""")
+shifted()
+hang()
+pulled().append((CAB+CROSSBAR, (0,-150,0)))
+assert len(STEPS) == LAST
+
+
+def also(n, eye):
+    """Show step n from another side too, for the holes its picture hides."""
+    first = [0]
+    for step in STEPS:
+        first.append(first[-1]+len(step[3]))
+    views = DETAILS.setdefault(n, [])
+    label, new = f'{n:02}', f"{n:02}{'abc'[len(views)]}"
+    views.append((eye, range(first[FOCUS.get(n,1)-1], first[n-1]), first[n-1], first[n]))
+    for table in (PULL, ARROWS, ZOOM, POSE):
+        if label in table:
+            table[new] = table[label]
+
+
+for n, eye in {7: FRONT_RIGHT, 14: [.2,-1,.6], 23: FRONT_RIGHT, 29: FRONT_RIGHT, 40: FRONT_LEFT, 48: [-.6,1.2,-.6],
+               50: [1,-.6,1], 56: REAR_RIGHT, 62: REAR_LEFT, 66: FRONT_LEFT, 71: FRONT_RIGHT, 72: FRONT_RIGHT,
+               84: [-.4,-.6,1], 85: [.56,.62,-.56], 99: [.4,-.6,1], 100: [-.56,.62,-.56]}.items():
+    also(n, eye)
+PULL['50a'] = PULL['50'][::2]  # Only the axle on the near side.
+# How far an axle goes in, cut open along it: the axle and the parts around it, the hindmost first.
+UP, SIDE = [0,-1,0], [1,0,0]
+SECTIONS = {step: [dict(axis=axis, show=show, eye=eye, width=110)] for step,axis,show,eye in (
+    (9, 31, [20], SIDE), (12, 37, [32,36], UP), (30, 86, [85], UP), (33, 87, [88,90,92,93,95], UP),
+    (52, 148, [145,149,150,151], UP), (56, 164, [161], UP), (68, 197, [195], UP), (72, 210, [202,208], UP),
+    (75, 211, [205,209,145], UP), (79, 225, [226,227], UP), (94, 295, [296,297], UP), (82, 231, [215,232,233], UP), (83, 235, [234,236,237], UP),
+    (89, 278, [275,279,280,281], UP), (97, 301, [285,302,303], UP), (98, 305, [304,306,307], UP))}
+# The big unit goes back on in one move. Its pins and holes show in step 60.
+UNSEEN = {118: dict(hole=2, pin=2)}
