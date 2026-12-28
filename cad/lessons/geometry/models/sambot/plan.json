@@ -1287,22 +1287,22 @@
    "text": [
     [
      "Push the arm onto the right T-beam from outside.",
-     "Only a custom program powers the middle motor.",
+     "Only a custom program powers the motor in the middle.",
      "For that option, plug an extra 25 cm cable into it now and leave it behind the motors until step 66."
     ],
     [
      "Trykk armen på høyre T-bjelke utenfra.",
-     "Bare et eget program driver den midterste motoren.",
+     "Bare et eget program driver motoren i midten.",
      "Da kobler du til en ekstra kabel på 25 cm nå og legger den bak motorene til trinn 66."
     ],
     [
      "Снаружи наденьте рычаг на правую Т-образную балку.",
-     "Только своя программа включает средний мотор.",
+     "Только своя программа включает мотор посередине.",
      "Для неё подключите к нему дополнительный кабель 25 см и оставьте кабель за моторами до шага 66."
     ],
     [
      "Drücke den Arm von außen auf den rechten T-Balken.",
-     "Nur ein eigenes Programm treibt den mittleren Motor an.",
+     "Nur ein eigenes Programm treibt den Motor in der Mitte an.",
      "Stecke dafür jetzt ein zusätzliches 25-cm-Kabel ein und lasse es bis Schritt 66 hinter den Motoren."
     ]
    ]
@@ -2146,22 +2146,22 @@
     [
      "Push each wheel up to the red hub with the deep recess facing out.",
      "One stud of axle should show inside each recess.",
-     "The left wheel also turns the middle motor."
+     "The left wheel also turns the motor in the middle."
     ],
     [
      "Trykk hvert hjul inntil det røde navet med den dype fordypningen ut.",
-     "En tapplengde av akslingen skal synes i hver fordypning.",
-     "Venstre hjul dreier også den midterste motoren."
+     "Én knott av akslingen skal synes i hver fordypning.",
+     "Venstre hjul dreier også motoren i midten."
     ],
     [
      "Наденьте каждое колесо до красной ступицы глубоким углублением наружу.",
      "В каждом углублении должен выступать конец оси длиной в одно деление.",
-     "Левое колесо вращает и средний мотор."
+     "Левое колесо вращает и мотор посередине."
     ],
     [
      "Drücke jedes Rad bis an die rote Nabe, die tiefe Mulde nach außen.",
      "In jeder Mulde soll die Achse eine Noppe weit herausragen.",
-     "Das linke Rad dreht auch den mittleren Motor."
+     "Das linke Rad dreht auch den Motor in der Mitte."
     ]
    ],
    "pull": [
