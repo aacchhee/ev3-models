@@ -32,6 +32,7 @@ discovery-dual: [Discovery dual, Discovery med to fargesensorer, Discovery с д
 wiringAdvice: ["Check the ports below.", "Sjekk portene nedenfor.", "Сверьтесь со схемой портов ниже.", "Prüfe die Anschlüsse unten."]
 length: [Length, Lengde, Длина, Länge]
 plug: [Cable end, Kabelplugg, Штекер, Kabelstecker]
+cm: [cm, cm, см, cm]
 summaryView: [View this stage, Vis hele byggetrinnet, Весь этап, Bauabschnitt ansehen]
 stepBack: [Back, Tilbake, Назад, Zurück]
 stepForward: [Next, Neste, Далее, Weiter]
