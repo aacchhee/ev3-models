@@ -176,6 +176,7 @@
     "lead-4": 40
   },
   "secondViews": ["motor-right-pins", "motor-left-pins", "link-pins-low", "brick", "track-left-front-rim", "track-left-spacers", "track-left-rear-rim", "track-right-front-rim", "track-right-spacers", "track-right-rear-rim", "mm-axle", "mm-red", "mm-blue", "mm-long-join", "mm-side-a", "mm-side-b", "ir-close", "pulley", "blade-join", "handle-pins", "thighs", "handle-panels", "cloak-low", "cloak-close", "crown-close", "crown-mount", "brim-b-corner", "batteries-pins", "batteries-brick"],
+  "arrowGaps": {"eyes": 15},
   "chapters": {
     "1": ["Frame", "Ramme", "Рама", "Rahmen"],
     "14": ["Tracks", "Belter", "Гусеницы", "Ketten"],
