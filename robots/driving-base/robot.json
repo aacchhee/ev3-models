@@ -5,5 +5,18 @@
     "driving-base"
   ],
   "guide": "illustrated",
-  "model": "cad/education/geometry/models/driving-base/model.ldr"
+  "model": "cad/education/geometry/models/driving-base/model.ldr",
+  "partPorts": {
+    "base": "BC",
+    "color-down": "BC3",
+    "color-front": "BC3",
+    "touch": "BC1",
+    "gyro": "BC2",
+    "ultrasonic": "BC4",
+    "medium": "ABC2",
+    "cuboid": ""
+  },
+  "partOptional": {
+    "medium": "2"
+  }
 }

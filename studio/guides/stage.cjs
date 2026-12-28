@@ -28,6 +28,11 @@ module.exports = function stage(dist) {
   // Our own models have no page elsewhere, so they stay out of the index of sources.
   const own=Object.fromEntries(fs.readdirSync('guides/own').filter(id=>id!=='parts').sort().map(id=>
     [id,JSON.parse(get('own/'+id+'/model.json'))]));
+  // The attachments of a robot stand in the order of their steps.
+  for (const item of items) {
+    const order=own[item.id]?.modules;
+    if (order) item.modules=Object.fromEntries(Object.entries(item.modules).sort(([a],[b])=>order.indexOf(a)-order.indexOf(b)));
+  }
   for (const [id,{name,kit,lesson,ports,optional,designer,variantOf}] of Object.entries(own)) {
     // A version of another robot with its own drawings. It shares that robot's card, summary and projects.
     if (variantOf) {

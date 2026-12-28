@@ -85,6 +85,14 @@ def catalogue():
                     r"https://www\.youtube\.com/watch\?v=[a-zA-Z0-9_-]{11}", link):
                 raise ValueError(f"Check the YouTube link in {record}")
             entry["youtube"] = link
+        if "partPorts" in spec:  # A guide in parts. Each part lists what it plugs in itself.
+            used, optional = spec["partPorts"], spec.get("partOptional", {})
+            ports = entry["profiles"][0]["ports"]
+            if set(used) != {"base", *entry.get("modules", {})} or not set(optional) <= set(used) or any(
+                    not set(used[part]) <= set(ports) or not set(optional.get(part, "")) <= set(used[part])
+                    for part in used):
+                raise ValueError(f"Check the ports of each part in {record}")
+            entry.update(partPorts=used, partOptional=optional)
         for profile in entry["profiles"]:
             if "fitted" in spec:  # Every drawn build has these devices. Only programs can do without them.
                 if not set(spec["fitted"]) <= set(profile["optional"]):
