@@ -111,7 +111,7 @@ class Guides(unittest.TestCase):
             for step in model["steps"]:
                 optional = step.get("optional", 0)
                 named[parts[optional if optional < len(parts) else 0]].update(re.findall(
-                    r"(?:\binto input|\bmotor to|\bConnect it to) ([A-D1-4])\b", step["text"][0]))
+                    r"\b(?:into|to) port ([A-D1-4])\b", step["text"][0]))
             self.assertTrue(named["base"], record.parent.name)
             for part in parts:
                 with self.subTest(guide=record.parent.name, part=part):
