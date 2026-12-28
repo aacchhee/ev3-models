@@ -35,10 +35,10 @@
     "Sammler +26 · Gabeln +20 · Haken +5. Halte die Hände von den Zahnrädern fern. Nach dem Stopp lösen sich die Motorbremsen. Stütze das Werkzeug vor dem Ausschalten."
   ],
   "power": [
-    "Use the 45544 rechargeable pack. The EV3 and pack count as one assembled unit in the parts box. Counting the pack separately adds one to each total.",
-    "Bruk det oppladbare batteriet fra 45544. EV3 og batteriet telles som én enhet i delefeltet. Telles batteriet separat, øker hver sum med én.",
-    "Используйте аккумулятор из 45544. В рамке деталей блок EV3 и аккумулятор считаются одной сборкой. При отдельном подсчёте аккумулятора прибавьте единицу к каждому итогу.",
-    "Verwende den Akku aus 45544. Im Teilekasten zählen EV3 und Akku als eine Einheit. Zählst du den Akku einzeln, kommt pro Gesamtzahl ein Teil dazu."
+    "Use the 45544 rechargeable pack. Six AA batteries fit too. The EV3 and pack count as one assembled unit in the parts box. Counting the pack separately adds one to each total.",
+    "Bruk det oppladbare batteriet fra 45544. Seks AA-batterier passer også. EV3 og batteriet telles som én enhet i delefeltet. Telles batteriet separat, øker hver sum med én.",
+    "Используйте аккумулятор из 45544. Шесть батареек AA тоже подходят. В рамке деталей блок EV3 и аккумулятор считаются одной сборкой. При отдельном подсчёте аккумулятора прибавьте единицу к каждому итогу.",
+    "Verwende den Akku aus 45544. Sechs AA-Batterien passen auch. Im Teilekasten zählen EV3 und Akku als eine Einheit. Zählst du den Akku einzeln, kommt pro Gesamtzahl ein Teil dazu."
   ],
   "start": [
     "Core Set 45544 with rechargeable pack. A strip of tape to label one lead. Switch off. Build one tool at a time.",
@@ -1513,10 +1513,10 @@
     },
     {
       "text": [
-        "Fit the charged EV3 pack with power off.\nLay lead A across the button-side motor with its loop outside. Lead 1 hangs out at the back.\nLower the brick onto both tan pins with the letters forward.",
-        "Sett inn det ladede EV3-batteriet med strømmen av.\nLegg kabel A på tvers over motoren på knappsiden med løkken utenfor. Kabel 1 henger ut bak.\nSenk EV3-klossen ned på de beige pinnene med bokstavene foran.",
-        "Установите заряженный аккумулятор EV3 без включения питания.\nПроложите провод A поперёк мотора со стороны кнопки, петлёй наружу. Провод 1 свисает сзади.\nОпустите блок на оба бежевых штифта буквами вперёд.",
-        "Setze bei ausgeschaltetem EV3 den geladenen Akku ein.\nLege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen. Kabel 1 hängt hinten heraus.\nSenke den Stein mit den Buchstaben nach vorn auf die beigen Stifte."
+        "With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.\nLay lead A across the button-side motor with its loop outside. Lead 1 hangs out at the back.\nLower the brick onto both tan pins with the letters forward.",
+        "Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.\nLegg kabel A på tvers over motoren på knappsiden med løkken utenfor. Kabel 1 henger ut bak.\nSenk EV3-klossen ned på de beige pinnene med bokstavene foran.",
+        "Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.\nПроложите провод A поперёк мотора со стороны кнопки, петлёй наружу. Провод 1 свисает сзади.\nОпустите блок на оба бежевых штифта буквами вперёд.",
+        "Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.\nLege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen. Kabel 1 hängt hinten heraus.\nSenke den Stein mit den Buchstaben nach vorn auf die beigen Stifte."
       ],
       "parts": {
         "95646c01-15": 1
@@ -1658,6 +1658,104 @@
       "pictures": [
         "../../../../../studio/guides/lessons/cad-tracked/cor3-start-here.png"
       ]
+    },
+    {
+      "text": [
+        "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3. The tool can stay on.\nUnplug leads A, B, C, 1 and 4 at the EV3. Press each latch and pull the plug.",
+        "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3. Verktøyet kan sitte på.\nTrekk ut kabel A, B, C, 1 og 4 ved EV3. Trykk inn hver låsetapp og dra i pluggen.",
+        "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.\nВыключите EV3. Насадку можно не снимать.\nОтключите провода A, B, C, 1 и 4 от EV3. Нажмите на каждую защёлку и тяните за штекер.",
+        "Folge diesen Schritten nur, wenn du AA-Batterien wechselst. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus. Das Werkzeug kann dranbleiben.\nZiehe die Kabel A, B, C, 1 und 4 am EV3 ab. Drücke jede Rastnase und ziehe am Stecker."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-unplug",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-unplug.png"
+      ]
+    },
+    {
+      "text": [
+        "On the button side, pull the upright 5L beam straight off the brick and the rear white upright.\nIts two black pins may stay in or come off with it.",
+        "På knappsiden trekker du den loddrette 5L-bjelken rett ut fra klossen og den bakre hvite stolpen.\nDe to svarte pinnene kan bli sittende eller følge med.",
+        "Со стороны кнопки снимите вертикальную балку 5L с блока и задней белой стойки, потянув её прямо вбок.\nДва чёрных штифта могут остаться на месте или сняться вместе с ней.",
+        "Ziehe auf der Tasterseite den senkrechten 5L-Balken gerade vom Stein und von der hinteren weißen Stütze ab.\nDie zwei schwarzen Stifte dürfen stecken bleiben oder mitkommen."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-button-beam",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-button-beam.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the brick with one hand and pull off the 5L beam on the colour side in the same way.\nNow only the two tan pins at the back hold the brick.",
+        "Hold klossen med én hånd, og trekk av 5L-bjelken på fargesiden på samme måte.\nNå holdes klossen bare av de to beige pinnene bak.",
+        "Придерживайте блок одной рукой и так же снимите балку 5L со стороны датчика цвета.\nТеперь блок держится только на двух бежевых штифтах сзади.",
+        "Halte den Stein mit einer Hand fest und ziehe den 5L-Balken auf der Farbseite genauso ab.\nJetzt halten nur noch die zwei beigen Stifte hinten den Stein."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-colour-beam",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-colour-beam.png"
+      ]
+    },
+    {
+      "text": [
+        "Hold the rear frame down and lift the brick straight up off both tan pins.\nThe rest of the robot stays together on its wheels. Keep the leads clear.",
+        "Hold rammen bak nede og løft klossen rett opp av de to beige pinnene.\nResten av roboten blir stående på hjulene. Hold kablene unna.",
+        "Придерживайте заднюю рамку и снимите блок с обоих бежевых штифтов прямо вверх.\nОстальная часть робота остаётся стоять на колёсах. Отведите провода в сторону.",
+        "Halte den hinteren Rahmen unten und hebe den Stein gerade nach oben von beiden beigen Stiften.\nDer Rest des Roboters bleibt auf den Rädern stehen. Halte die Kabel frei."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-lift",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-lift.png"
+      ]
+    },
+    {
+      "text": [
+        "Turn the brick over. Now the battery lid is free.\nOpen it and put in six new AA batteries, or the rechargeable battery.\nClose it.",
+        "Snu klossen. Nå er batterilokket fritt.\nÅpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.\nLukk igjen.",
+        "Переверните блок. Теперь крышка батарейного отсека свободна.\nОткройте её и вставьте шесть новых батареек AA или аккумулятор.\nЗакройте отсек.",
+        "Drehe den Stein um. Jetzt ist der Batteriedeckel frei.\nÖffne ihn und setze sechs neue AA-Batterien oder den Akku ein.\nSchließe das Fach."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-open",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-open.png"
+      ]
+    },
+    {
+      "text": [
+        "Put everything back in reverse order, from step 143 to step 140.\nStart with the brick: lower it onto both tan pins with the letters forward.\nThen fit both beams and plug in the leads. Compare them with step 97.",
+        "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 143 til trinn 140.\nBegynn med klossen: Senk den ned på de to beige pinnene med bokstavene foran.\nSett så på begge bjelkene og koble til kablene. Sammenlign dem med trinn 97.",
+        "Соберите всё в обратном порядке, от шага 143 до шага 140.\nНачните с блока: опустите его на оба бежевых штифта буквами вперёд.\nЗатем наденьте обе балки и подключите провода. Сверьте их с шагом 97.",
+        "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 143 bis Schritt 140.\nBeginne mit dem Stein: Senke ihn mit den Buchstaben nach vorn auf beide beigen Stifte.\nStecke dann beide Balken auf und schließe die Kabel an. Vergleiche sie mit Schritt 97."
+      ],
+      "parts": {},
+      "optional": 1,
+      "id": "battery-close",
+      "page": null,
+      "pictures": [
+        "../../../../../studio/guides/lessons/cad-tracked/cor3-battery-close.png"
+      ]
     }
+  ],
+  "extra": [
+    [
+      "Change the batteries",
+      "Bytt batterier",
+      "Замена батареек",
+      "Batterien wechseln"
+    ]
   ]
 }

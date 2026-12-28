@@ -16,6 +16,13 @@ ART = ROOT / 'studio/guides/lessons/cad-tracked'
 sys.path[:0] = [str(CAD / 'variants/simple-sugo-standard'), str(CAD / 'variants'), str(CAD)]
 from step_plan import load, reader
 from generate import select_steps
+import battery_view
+
+# Steps with this `optional` number form the last section. 1 to 3 are the tools.
+BATTERIES = 4
+BATTERY_HINTS = {'battery-unplug': 'corCable corPorts', 'battery-button-beam': 'takeOff',
+                 'battery-colour-beam': 'takeOff', 'battery-lift': 'fromBehind takeOff',
+                 'battery-open': '', 'battery-close': 'fromBehind added'}
 
 
 def row(line):
@@ -118,6 +125,8 @@ def render(plan, parts, frames, numbers, dest, cover):
         for number in numbers:
             frame = frames[number - 1]
             items = parts_upright
+            if frame.step.get('optional') == BATTERIES:
+                items = battery_view.with_lid(items)
             roll = turned(plan, frame.step['id'])
             if roll is not None:
                 items, frame = rolled(items, frame, roll)
@@ -149,6 +158,13 @@ def render(plan, parts, frames, numbers, dest, cover):
                                   hand=step.get('arrows', []), whole=step.get('whole', False),
                                   view=not step.get('alone'), halves=step.get('halves', False), **opts)
                 print('Visibility', number, *draw.REPORT[number], flush=True)
+            elif step['id'] in plan['apart']:
+                spec = plan['apart'][step['id']]
+                image = draw.step(scratch, number, earlier, battery_view.moved(items, spec),
+                                  step['eye'], arrows=spec['arrows'], **opts)
+            elif step['id'] == 'battery-open':
+                pieces, arrows = battery_view.opened(items)
+                image = draw.step(scratch, number, [], pieces, step['eye'], arrows=arrows, **opts)
             elif step.get('whole') and (step.get('optional') or step['id'] == 'start-here'):
                 # The final inspection shows the actual colour of the completed build.
                 assembled = [(*item, (0, 0, 0)) for item in earlier]
@@ -170,6 +186,8 @@ def render(plan, parts, frames, numbers, dest, cover):
                 image = frame_detail(image, changeover(items))
             if step['id'].endswith('-launch'):
                 image = frame_detail(image, button_panel(items[161]))
+            if step['id'] == 'battery-unplug':
+                image = frame_detail(image, battery_view.unplugged(routes, items))
             credit(image, dest / (plate(step) + '.png'))
 
 
@@ -615,13 +633,15 @@ def lesson(plan, data):
             hints.extend(('corTrace', 'benchGuide'))
         elif step['id'].endswith(('-launch', '-test')):
             hints.extend(('corStop', 'benchGuide'))
+        elif step.get('optional') == BATTERIES:
+            hints.extend(BATTERY_HINTS[step['id']].split())
         elif step.get('optional'):
             hints.append('corForks' if step['optional'] == 2 else 'corRevisedTool')
         elif step.get('page'):
             hints.append('corOriginal')
         if i == 1:
             hints.append('corByline')
-        if spec.get('draw') or spec.get('away') and not spec.get('whole'):
+        if (spec.get('draw') or spec.get('away') and not spec.get('whole')) and step.get('optional') != BATTERIES:
             hints.append('corDetail')
         if spec.get('routes') and not step.get('optional') and step['id'] != 'start-here':
             hints.append('corCable')
@@ -638,7 +658,8 @@ def stock(plan, data):
     from io import StringIO
     counts = [Counter() for _ in range(4)]
     for step in data['steps']:
-        counts[step.get('optional', 0)].update(step['parts'])
+        if step.get('optional') != BATTERIES:
+            counts[step.get('optional', 0)].update(step['parts'])
     out = StringIO()
     writer = csv.writer(out, lineterminator='\n')
     writer.writerow(['LDraw', 'Colour', 'Base', '+Collector', '+Forks', '+Hook',
@@ -688,20 +709,35 @@ def manual(plan, data):
     return '\n'.join(lines)
 
 
+def base_guide(plan, data):
+    """The base alone, with the battery section as its only extra section."""
+    steps = []
+    for number, step in enumerate(data['steps'], 1):
+        if step.get('optional') == BATTERIES:
+            extra = plan['chapters'].get(str(number)) or extra
+            steps.append({**step, 'optional': 1})
+        elif not step.get('optional'):
+            steps.append(step)
+    return {**data, 'extra': [extra], 'steps': steps}
+
+
 def bundle(where, plan, data, parts, option):
     # The general classroom checker takes one complete assembly at a time.
     where.mkdir(exist_ok=True, parents=True)
     from shutil import copyfile
     lines = (HERE / 'model.ldr').read_text().splitlines()[:7]
+    if option:
+        data = {**data, 'steps': [s for s in data['steps'] if s.get('optional', 0) in (0, option)]}
+    else:
+        data = base_guide(plan, data)
+    refs = {step['id']: step['refs'] for step in plan['steps']}
     selected = []
-    for row, info in zip(plan['steps'], data['steps'], strict=True):
-        if row.get('optional', 0) not in (0, option):
-            continue
+    for info in data['steps']:
         if selected:
             lines.append('0 STEP')
-        for key in row['refs']:
+        for key in refs[info['id']]:
             lines.extend(['0 !BRICKSTUDIO ID ' + str(key), parts[key]])
-        picture = plate(row) + '.png'
+        picture = plate(info) + '.png'
         copyfile(ART / picture, where / picture)
         selected.append({**info, 'pictures': [picture]})
     (where / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
@@ -738,8 +774,7 @@ def main():
     docs = {
         HERE / 'stock.csv': stock(plan, data),
         HERE / 'BUILD.md': manual(plan, data),
-        HERE / 'reader.json': json.dumps({**data, 'steps': [s for s in data['steps'] if not s.get('optional')]},
-                                          indent=2, ensure_ascii=False) + '\n',
+        HERE / 'reader.json': json.dumps(base_guide(plan, data), indent=2, ensure_ascii=False) + '\n',
         book: previous[:previous.index('\ncor3:\n') + 1] + lesson(plan, data)
               + previous[previous.index('\ndroidbot-jr:\n') + 1:],
         meta: notes[:start] + equipment + notes[end:],
@@ -760,7 +795,7 @@ def main():
                 if im.info.get('Source') != data['source'] or im.info.get('License') != data['license']:
                     raise ValueError('Missing source or licence on ' + name)
                 im.verify()
-    print(len(frames), 'steps including three alternative tools. One 45544 per build.')
+    print(len(frames), 'steps including three alternative tools and the battery change. One 45544 per build.')
 
 
 if __name__ == '__main__':

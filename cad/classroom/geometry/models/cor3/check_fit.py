@@ -28,6 +28,7 @@ PLAN, LINES, FRAMES = load(HERE)
 PARTS = {i: reference(line.split()) for i, line in LINES.items()}
 # Ball in its cup and tyres on their rims. No pin or axle holds these.
 SNAPPED = [(92, 102), (127, 128), (132, 133)]
+TOOLS = ['collector', 'forks', 'hook']
 
 
 def require(value, message):
@@ -422,6 +423,51 @@ def cables(base):
     return surfaces
 
 
+def battery_change(base, links, tools, fitted):
+    """The charging plug reaches the finished robot and the EV3 comes off for AA batteries."""
+    import leads
+    # The socket lies between the two lower blocks under ports 1 to 4. The plug
+    # needs the 20 LDU wide groove behind it over 30 mm.
+    across = np.arange(-10, 11, 2)
+    plug = np.array([(x, 80 + y, z) for x in across for y in across if np.hypot(x, y) <= 10
+                     for z in range(-187, -111, 3)], float)
+    plug = placed(plug, PARTS[161][1])
+    for name, target in [('base', scene(mesh(i) for i in base if i != 161)),
+                         ('leads', scene(fitted)),
+                         *((name, scene(mesh(i) for i in ids)) for name, ids in tools.items())]:
+        gap = distance(target, plug).min()
+        require(gap > 5, ('Charging plug', name, gap))
+        print('Charging plug to', name, round(float(gap), 1), 'LDU')
+    # The EV3 carries the rechargeable pack here, which is deeper than the AA lid.
+    # The unplugged leads hang as drawn in these steps.
+    items = {i: (name[:-4], int(LINES[i].split()[1]), m) for i, (name, m) in PARTS.items()}
+    hanging = {name: leads.lead(PLAN['routes'], name, items)
+               for name in PLAN['crossed']['battery-lift']}
+    require({PLAN['routes'][name]['lead'] for name in hanging} == {'tool', 'left', 'right', 'touch', 'colour'},
+            'A lead is missing from the battery section')
+    hanging = scene(np.concatenate([wire, *plugs]) for wire, plugs in map(leads.cable_mesh, hanging.values()))
+    gone = set()
+    for step in ('battery-button-beam', 'battery-colour-beam', 'battery-lift'):
+        spec = PLAN['apart'][step]
+        group, offset = spec['parts'], np.array(spec['offset'], float)
+        gone |= set(group)
+        rest = [i for i in base if i not in gone]
+        near = set.union(*(links[i] for i in group)) & set(rest)
+        points = np.unique(np.concatenate([mesh(i).reshape(-1, 3) for i in group]), axis=0)
+        way = np.linspace(0, 1, int(np.linalg.norm(offset) / 4) + 1)
+        paths = points + way[:, None, None] * offset
+        clear = way * np.linalg.norm(offset) > 21  # The pins have left their holes.
+        targets = {'the base': (scene(mesh(i) for i in rest if i not in near), slice(None)),
+                   'its pins': (scene(mesh(i) for i in near), clear),
+                   'the hanging leads': (hanging, slice(None)),
+                   **{name: (scene(mesh(i) for i in ids), slice(None)) for name, ids in tools.items()}}
+        for name, (target, part) in targets.items():
+            gaps = distance(target, paths[part]).min(axis=1)
+            # A piece may slide along a face that it touched from the start.
+            require(gaps.min() > min(.5, gaps[0] - .05), (step, 'Way out blocked by', name, gaps.min()))
+    print('EV3 comes off for new AA batteries after two beams, with any tool fitted')
+
+
 def start_mark(target, ids, arm):
     """The rear edge of the arm shows the start angle on the front end of block 74.
 
@@ -462,7 +508,8 @@ def main():
     check_frames()
     base = [i for s in PLAN['steps'] if not s.get('optional') for i in s['refs']]
     require(set(base) == set(PLAN['cover']['refs']), 'Cover differs from the base')
-    wheels(joints_and_stock(base, 'base'))
+    links = joints_and_stock(base, 'base')
+    wheels(links)
     # Without the upper long pins the motor and both sensors tip on a single line.
     tipping = max(moving_units([i for i in base if i not in (191, 192)]), key=len)
     require({17, 29, 36} <= tipping, 'The search misses a motor on a single line of pins')
@@ -472,9 +519,11 @@ def main():
     firm([i for s in front for i in s['refs']], 'the front before the guards')
     gears()
     leads = cables(base)
+    battery_change(base, links, {name: [i for s in PLAN['steps'] if s.get('optional') == n for i in s['refs']]
+                                 for n, name in enumerate(TOOLS, 1)}, leads)
     target = scene([mesh(i) for i in base if i not in (63, 64, 66, 67) and mesh(i)[..., 2].max() > 22]
                    + leads)
-    for n, name in enumerate(['collector', 'forks', 'hook'], 1):
+    for n, name in enumerate(TOOLS, 1):
         option = [i for s in PLAN['steps'] if s.get('optional') == n for i in s['refs']]
         joints_and_stock(base + option, name)
         sweep(target, option)

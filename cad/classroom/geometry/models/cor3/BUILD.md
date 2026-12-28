@@ -12,7 +12,7 @@ Power off. Choose one tool. Collector 99–115 · Forks 116–131 · Hook 132–
 
 One 45544 set covers any one tool with the base. Keeping all three tools assembled requires six extra half bushes (32123) and two 2×4 bent beams (32140).
 
-Use the 45544 rechargeable pack. The EV3 and pack count as one assembled unit in the parts box. Counting the pack separately adds one to each total.
+Use the 45544 rechargeable pack. Six AA batteries fit too. The EV3 and pack count as one assembled unit in the parts box. Counting the pack separately adds one to each total.
 
 Collector +26 · Forks +20 · Hook +5. Keep hands away from gear teeth. After stopping, the motors release. Support the tool before switching off.
 
@@ -28,7 +28,7 @@ Strøm av. Velg ett verktøy. Samler 99–115 · Gafler 116–131 · Krok 132–
 
 Ett 45544-sett dekker basen og ett verktøy. Til alle tre samtidig trengs seks ekstra halvbøssinger (32123) og to 2×4-vinkelbjelker (32140).
 
-Bruk det oppladbare batteriet fra 45544. EV3 og batteriet telles som én enhet i delefeltet. Telles batteriet separat, øker hver sum med én.
+Bruk det oppladbare batteriet fra 45544. Seks AA-batterier passer også. EV3 og batteriet telles som én enhet i delefeltet. Telles batteriet separat, øker hver sum med én.
 
 Samler +26 · Gafler +20 · Krok +5. Hold fingrene unna tannhjulene. Motorene slipper etter stopp. Støtt verktøyet før du slår av.
 
@@ -44,7 +44,7 @@ Originaldesign av Michael Buss Andersen · © 2020 EV3Lessons.com. Tilpasning te
 
 Одного набора 45544 хватает на базу и одну насадку. Для всех трёх одновременно нужны ещё шесть полувтулок (32123) и два уголка 2×4 (32140).
 
-Используйте аккумулятор из 45544. В рамке деталей блок EV3 и аккумулятор считаются одной сборкой. При отдельном подсчёте аккумулятора прибавьте единицу к каждому итогу.
+Используйте аккумулятор из 45544. Шесть батареек AA тоже подходят. В рамке деталей блок EV3 и аккумулятор считаются одной сборкой. При отдельном подсчёте аккумулятора прибавьте единицу к каждому итогу.
 
 Сборщик +26 · Вилки +20 · Крюк +5. Берегите пальцы от шестерён. После остановки моторы не удерживают насадку. Поддержите её перед выключением.
 
@@ -60,7 +60,7 @@ Strom aus. Wähle ein Werkzeug. Sammler 99–115 · Gabeln 116–131 · Haken 13
 
 Ein Set 45544 reicht für die Basis und ein Werkzeug. Für alle drei gleichzeitig brauchst du zusätzlich sechs Halbbuchsen (32123) und zwei 2×4-Winkelbalken (32140).
 
-Verwende den Akku aus 45544. Im Teilekasten zählen EV3 und Akku als eine Einheit. Zählst du den Akku einzeln, kommt pro Gesamtzahl ein Teil dazu.
+Verwende den Akku aus 45544. Sechs AA-Batterien passen auch. Im Teilekasten zählen EV3 und Akku als eine Einheit. Zählst du den Akku einzeln, kommt pro Gesamtzahl ein Teil dazu.
 
 Sammler +26 · Gabeln +20 · Haken +5. Halte die Hände von den Zahnrädern fern. Nach dem Stopp lösen sich die Motorbremsen. Stütze das Werkzeug vor dem Ausschalten.
 
@@ -2443,25 +2443,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Fit the charged EV3 pack with power off.
+1. With power off, fit the charged rechargeable EV3 battery, or else six AA batteries.
 2. Lay lead A across the button-side motor with its loop outside. Lead 1 hangs out at the back.
 3. Lower the brick onto both tan pins with the letters forward.
 
 **NB**
 
-1. Sett inn det ladede EV3-batteriet med strømmen av.
+1. Sett inn det ladede EV3-batteriet med strømmen av, eller seks AA-batterier hvis du ikke har det.
 2. Legg kabel A på tvers over motoren på knappsiden med løkken utenfor. Kabel 1 henger ut bak.
 3. Senk EV3-klossen ned på de beige pinnene med bokstavene foran.
 
 **RU**
 
-1. Установите заряженный аккумулятор EV3 без включения питания.
+1. Установите заряженный аккумулятор EV3 без включения питания, а если его нет, шесть батареек AA.
 2. Проложите провод A поперёк мотора со стороны кнопки, петлёй наружу. Провод 1 свисает сзади.
 3. Опустите блок на оба бежевых штифта буквами вперёд.
 
 **DE**
 
-1. Setze bei ausgeschaltetem EV3 den geladenen Akku ein.
+1. Setze bei ausgeschaltetem EV3 den geladenen Akku ein, oder sechs AA-Batterien, wenn du keinen hast.
 2. Lege Kabel A quer über den Motor der Tasterseite, die Schlaufe außen. Kabel 1 hängt hinten heraus.
 3. Senke den Stein mit den Buchstaben nach vorn auf die beigen Stifte.
 
@@ -3952,3 +3952,161 @@ Trykk Back straks hvis noe butter imot eller går feil vei. Støtfangeren sjekke
 При заедании или неверном движении сразу нажмите Back. Бампер проверяется лишь дважды. Перед повтором выключите питание и верните плечо на метку 34°.
 
 Bei Klemmen oder falscher Bewegung sofort Back drücken. Der Stoßfänger wird nur zweimal geprüft. Vor dem Neustart ausschalten und den Arm auf die Startmarke bei 34° stellen.
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 140
+
+![140 · battery-unplug](../../../../../studio/guides/lessons/cad-tracked/cor3-battery-unplug.png)
+
+**EN**
+
+1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
+2. Switch off the EV3. The tool can stay on.
+3. Unplug leads A, B, C, 1 and 4 at the EV3. Press each latch and pull the plug.
+
+**NB**
+
+1. Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.
+2. Slå av EV3. Verktøyet kan sitte på.
+3. Trekk ut kabel A, B, C, 1 og 4 ved EV3. Trykk inn hver låsetapp og dra i pluggen.
+
+**RU**
+
+1. Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.
+2. Выключите EV3. Насадку можно не снимать.
+3. Отключите провода A, B, C, 1 и 4 от EV3. Нажмите на каждую защёлку и тяните за штекер.
+
+**DE**
+
+1. Folge diesen Schritten nur, wenn du AA-Batterien wechselst. Der Akku wird im fertigen Roboter geladen.
+2. Schalte den EV3 aus. Das Werkzeug kann dranbleiben.
+3. Ziehe die Kabel A, B, C, 1 und 4 am EV3 ab. Drücke jede Rastnase und ziehe am Stecker.
+
+### 141
+
+![141 · battery-button-beam](../../../../../studio/guides/lessons/cad-tracked/cor3-battery-button-beam.png)
+
+**EN**
+
+1. On the button side, pull the upright 5L beam straight off the brick and the rear white upright.
+2. Its two black pins may stay in or come off with it.
+
+**NB**
+
+1. På knappsiden trekker du den loddrette 5L-bjelken rett ut fra klossen og den bakre hvite stolpen.
+2. De to svarte pinnene kan bli sittende eller følge med.
+
+**RU**
+
+1. Со стороны кнопки снимите вертикальную балку 5L с блока и задней белой стойки, потянув её прямо вбок.
+2. Два чёрных штифта могут остаться на месте или сняться вместе с ней.
+
+**DE**
+
+1. Ziehe auf der Tasterseite den senkrechten 5L-Balken gerade vom Stein und von der hinteren weißen Stütze ab.
+2. Die zwei schwarzen Stifte dürfen stecken bleiben oder mitkommen.
+
+### 142
+
+![142 · battery-colour-beam](../../../../../studio/guides/lessons/cad-tracked/cor3-battery-colour-beam.png)
+
+**EN**
+
+1. Hold the brick with one hand and pull off the 5L beam on the colour side in the same way.
+2. Now only the two tan pins at the back hold the brick.
+
+**NB**
+
+1. Hold klossen med én hånd, og trekk av 5L-bjelken på fargesiden på samme måte.
+2. Nå holdes klossen bare av de to beige pinnene bak.
+
+**RU**
+
+1. Придерживайте блок одной рукой и так же снимите балку 5L со стороны датчика цвета.
+2. Теперь блок держится только на двух бежевых штифтах сзади.
+
+**DE**
+
+1. Halte den Stein mit einer Hand fest und ziehe den 5L-Balken auf der Farbseite genauso ab.
+2. Jetzt halten nur noch die zwei beigen Stifte hinten den Stein.
+
+### 143
+
+![143 · battery-lift](../../../../../studio/guides/lessons/cad-tracked/cor3-battery-lift.png)
+
+**EN**
+
+1. Hold the rear frame down and lift the brick straight up off both tan pins.
+2. The rest of the robot stays together on its wheels. Keep the leads clear.
+
+**NB**
+
+1. Hold rammen bak nede og løft klossen rett opp av de to beige pinnene.
+2. Resten av roboten blir stående på hjulene. Hold kablene unna.
+
+**RU**
+
+1. Придерживайте заднюю рамку и снимите блок с обоих бежевых штифтов прямо вверх.
+2. Остальная часть робота остаётся стоять на колёсах. Отведите провода в сторону.
+
+**DE**
+
+1. Halte den hinteren Rahmen unten und hebe den Stein gerade nach oben von beiden beigen Stiften.
+2. Der Rest des Roboters bleibt auf den Rädern stehen. Halte die Kabel frei.
+
+### 144
+
+![144 · battery-open](../../../../../studio/guides/lessons/cad-tracked/cor3-battery-open.png)
+
+**EN**
+
+1. Turn the brick over. Now the battery lid is free.
+2. Open it and put in six new AA batteries, or the rechargeable battery.
+3. Close it.
+
+**NB**
+
+1. Snu klossen. Nå er batterilokket fritt.
+2. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.
+3. Lukk igjen.
+
+**RU**
+
+1. Переверните блок. Теперь крышка батарейного отсека свободна.
+2. Откройте её и вставьте шесть новых батареек AA или аккумулятор.
+3. Закройте отсек.
+
+**DE**
+
+1. Drehe den Stein um. Jetzt ist der Batteriedeckel frei.
+2. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein.
+3. Schließe das Fach.
+
+### 145
+
+![145 · battery-close](../../../../../studio/guides/lessons/cad-tracked/cor3-battery-close.png)
+
+**EN**
+
+1. Put everything back in reverse order, from step 143 to step 140.
+2. Start with the brick: lower it onto both tan pins with the letters forward.
+3. Then fit both beams and plug in the leads. Compare them with step 97.
+
+**NB**
+
+1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 143 til trinn 140.
+2. Begynn med klossen: Senk den ned på de to beige pinnene med bokstavene foran.
+3. Sett så på begge bjelkene og koble til kablene. Sammenlign dem med trinn 97.
+
+**RU**
+
+1. Соберите всё в обратном порядке, от шага 143 до шага 140.
+2. Начните с блока: опустите его на оба бежевых штифта буквами вперёд.
+3. Затем наденьте обе балки и подключите провода. Сверьте их с шагом 97.
+
+**DE**
+
+1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 143 bis Schritt 140.
+2. Beginne mit dem Stein: Senke ihn mit den Buchstaben nach vorn auf beide beigen Stifte.
+3. Stecke dann beide Balken auf und schließe die Kabel an. Vergleiche sie mit Schritt 97.
