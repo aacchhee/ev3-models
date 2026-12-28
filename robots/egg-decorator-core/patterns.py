@@ -16,7 +16,7 @@ def lesson(robot: ClassroomRobot):
         robot.motor_to(PEN, 12, 10)
 
     def lower():
-        # A little below 0, so the pen rests on the egg with its own weight.
+        # A little below 0, so the tip stays on the shell. The rubber bands give way.
         robot.motor_to(PEN, -4, 5)
 
     def place_arm(place):
