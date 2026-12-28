@@ -195,7 +195,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett forfra.*
 
-1. Senk bjelkene på tappene med endehullene først.
+1. Senk bjelkene ned på tappene gjennom endehullene.
 2. La én knott stikke opp av hvert hull.
 
 ![Trinn 15](../../studio/guides/lessons/cad-tracked/track3r-step-15.png)
@@ -1596,11 +1596,11 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 ### Trinn 145
 
-*Sett forfra. Robotens venstre side er til høyre på bildet.*
+*Sett forfra.*
 
 1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
 2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
-3. Still tilbake til 5° mot høyre bare med EV3 og fjernkontrollen av.
+3. Still tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.
 
 ![Trinn 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1616,11 +1616,11 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 ### Trinn 147
 
-*Sett forfra. Robotens venstre side er til høyre på bildet.*
+*Sett forfra.*
 
 1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
 2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
-3. Trykk igjen med en gang for å åpne. Programmet slutter etter omtrent ett sekund uten signal.
+3. Trykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.
 
 ![Trinn 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 

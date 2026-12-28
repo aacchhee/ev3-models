@@ -79,7 +79,7 @@ track3r:
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene ned på tappene gjennom endehullene.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -497,7 +497,7 @@ track3r-spinner:
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene ned på tappene gjennom endehullene.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -1209,7 +1209,7 @@ track3r-claw:
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene ned på tappene gjennom endehullene.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -1845,16 +1845,16 @@ track3r-claw:
           text: ["With power off, align both pivots and the centre axle.\nPress all five ends straight in from the front.", "Rett inn begge dreiepunktene og midtakselen med strømmen av.\nTrykk alle fem ender rett inn forfra.", "При выключенном питании совместите две боковые оси и центральную.\nВставьте все пять концов прямо спереди.", "Richte bei ausgeschaltetem EV3 beide Drehachsen und die Mittelachse aus.\nDrücke alle fünf Enden gerade von vorn ein."]
         - plate: track3r-step-177
           page: 66
-          hint: "fromFront mirrored"
-          text: ["On level ground with power off, turn the top peg by hand from 5° to 15°.\nIf a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.\nReset to 5° right of vertical only with the EV3 and the remote off.", "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.\nSkraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.\nStill tilbake til 5° mot høyre bare med EV3 og fjernkontrollen av.", "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.\nЕсли губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.\nВозвращайте штифт на 5° вправо только при выключенных EV3 и пульте.", "Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.\nSchleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.\nStelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° rechts zurück."]
+          hint: "fromFront"
+          text: ["On level ground with power off, turn the top pin by hand from 5° to 15°.\nIf a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.\nReset to 5° clockwise from vertical only with the EV3 and the remote off.", "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.\nSkraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.\nStill tilbake til 5° med klokken fra loddrett bare med EV3 og fjernkontrollen av.", "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.\nЕсли губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.\nВозвращайте штифт на 5° по часовой стрелке от вертикали только при выключенных EV3 и пульте.", "Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.\nSchleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.\nStelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° im Uhrzeigersinn neben der Senkrechten zurück."]
         - plate: track3r-step-178
           page: 90
           hint: "fromBehind"
           text: ["Fit two AAA cells in the remote as shown.\nSet the red slider to channel 1 for the example program.\nAim at the rear infrared sensor.", "Sett to AAA-batterier i fjernkontrollen som vist.\nSett den røde bryteren på kanal 1 for eksempelprogrammet.\nSikt mot den bakre infrarøde sensoren.", "Вставьте в пульт две батарейки AAA, как показано.\nДля примера программы установите красный ползунок на канал 1.\nНаправьте пульт на задний ИК-датчик.", "Lege wie abgebildet zwei AAA-Batterien in die Fernbedienung.\nStelle den roten Schieber für das Beispielprogramm auf Kanal 1.\nZiele auf den hinteren Infrarotsensor."]
         - plate: track3r-step-179
           page: 66
-          hint: "fromFront mirrored"
-          text: ["Start the program with the top peg at 5° and fingers clear.\nPress the top grey button on the remote at once. A turns 10° clockwise.\nPress again right away to reopen. The program ends after about one second without a signal.", "Start programmet med øvre tapp på 5°. Hold fingrene unna.\nTrykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.\nTrykk igjen med en gang for å åpne. Programmet slutter etter omtrent ett sekund uten signal.", "Уберите пальцы. Запустите программу с верхним штифтом на 5°.\nСразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.\nТут же нажмите снова, чтобы раскрыть клешню. Без сигнала программа закончится примерно через секунду.", "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.\nDrücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.\nDrücke zum Öffnen gleich nochmal. Ohne Signal endet das Programm nach etwa einer Sekunde."]
+          hint: "fromFront"
+          text: ["Start the program with the top pin at 5° and fingers clear.\nPress the top grey button on the remote at once. A turns 10° clockwise.\nPress it again at once to reopen. The program ends about one second after the start.", "Start programmet med øvre tapp på 5°. Hold fingrene unna.\nTrykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.\nTrykk igjen med en gang for å åpne. Programmet slutter omtrent ett sekund etter start.", "Уберите пальцы. Запустите программу с верхним штифтом на 5°.\nСразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.\nТут же нажмите снова, чтобы раскрыть клешню. Программа закончится примерно через секунду после запуска.", "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.\nDrücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.\nDrücke zum Öffnen gleich nochmal. Das Programm endet etwa eine Sekunde nach dem Start."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: track3r-step-260
@@ -1954,7 +1954,7 @@ track3r-ball:
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene ned på tappene gjennom endehullene.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -2726,7 +2726,7 @@ track3r-hammer:
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene ned på tappene gjennom endehullene.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -3303,7 +3303,7 @@ track3r-hammer:
           page: 77
           tray: 48989-71:1
           hint: "moduleView"
-          text: ["Slide the upper hole of the block onto the free axle end.\nHold the loose block upright until step 135.\nThe next elbow stops it sliding off.", "Skyv klossen inn på den frie akselenden gjennom det øvre hullet.\nHold den løse klossen loddrett til trinn 135.\nDen neste vinkelen hindrer klossen i å gli av.", "Наденьте блок верхним отверстием на свободный конец оси.\nПридерживайте блок вертикально до шага 135.\nСледующий уголок не даст блоку соскользнуть.", "Schiebe den Block mit dem oberen Loch auf das freie Achsende.\nHalte den losen Block bis Schritt 135 senkrecht.\nDer nächste Winkel verhindert, dass der Block abrutscht."]
+          text: ["Slide the upper hole of the block onto the free axle end.\nHold the loose block upright until step 135.\nThe next elbow stops it sliding off.", "Skyv klossen inn på den frie akselenden gjennom det øvre hullet.\nHold den løse klossen loddrett til trinn 135.\nDen neste vinkelen hindrer klossen i å gli av.", "Наденьте блок верхним отверстием на свободный конец оси.\nПридерживайте блок вертикально до шага 135.\nСледующий уголок не даст блоку соскользнуть.", "Schiebe den Verbinder mit dem oberen Loch auf das freie Achsende.\nHalte den losen Verbinder bis Schritt 135 senkrecht.\nDer nächste Winkel verhindert, dass der Verbinder abrutscht."]
         - plate: track3r-step-246
           page: 77
           tray: 32039-71:1
@@ -3368,7 +3368,7 @@ track3r-hammer:
         - plate: track3r-step-259
           page: 82
           hint: "fromFront"
-          text: ["Park the arm level above the motor before each run.\nKeep hands clear of the full swing.\nFacing the motor output, test A slowly 175° clockwise and back.", "Legg armen vannrett over motoren før hver kjøring.\nHold hendene unna hele svingen.\nSett mot motorakselen, test A sakte 175° med klokken og tilbake.", "Перед пуском установите рычаг горизонтально над мотором.\nНе подносите руки к траектории бойка.\nГлядя на ступицу мотора, медленно поверните A на 175° по часовой стрелке и обратно.", "Lege den Arm vor jedem Start waagerecht über den Motor.\nHalte die Hände aus dem gesamten Schwenkbereich.\nBlick auf die Motorwelle, A langsam 175° im Uhrzeigersinn und zurück."]
+          text: ["Park the arm level above the motor before each run.\nKeep hands clear of the full swing.\nFacing the motor output, test A slowly 175° clockwise and back.", "Legg armen vannrett over motoren før hver kjøring.\nHold hendene unna hele svingen.\nSett mot motorakselen, test A sakte 175° med klokken og tilbake.", "Перед пуском установите рычаг горизонтально над мотором.\nНе подносите руки к траектории бойка.\nГлядя на ступицу мотора, медленно поверните A на 175° по часовой стрелке и обратно.", "Lege den Arm vor jedem Start waagerecht über den Motor.\nHalte die Hände aus dem gesamten Schwenkbereich.\nTeste A langsam 175° im Uhrzeigersinn und zurück, mit Blick auf die Motornabe."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: track3r-step-260
