@@ -214,7 +214,7 @@ role-right: ["Right drive", "Høyre drivmotor", "Правый привод", "Re
 role-lift: ["Lift", "Løfter", "Подъёмник", "Heber"]
 role-feeder: ["Feeder", "Mater", "Податчик", "Zuführung"]
 role-conveyor: ["Conveyor", "Transportbånd", "Конвейер", "Förderband"]
-role-index: ["Home switch", "Startbryter", "Концевой выключатель", "Referenzschalter"]
+role-index: ["Start position", "Startposisjon", "Начальное положение", "Startposition"]
 role-arms: ["Arms", "Armer", "Руки", "Arme"]
 role-support: ["Rear touch button", "Trykknapp bak", "Задняя кнопка датчика касания", "Hinterer Berührungssensor"]
 role-touch: ["Bumper", "Støtfanger", "Бампер", "Stoßfänger"]

@@ -81,8 +81,8 @@ triple-torque:
 color-sorter:
   - ["It reads the colour of each brick and remembers the order.","Den leser fargen på hver kloss og husker rekkefølgen.","Она определяет цвет каждого кубика и запоминает порядок.","Er liest die Farbe jedes Steins und merkt sich die Reihenfolge."]
   - ["A conveyor belt drives to the right place for each colour.","Et samlebånd kjører til riktig sted for hver farge.","Лента подъезжает к нужному месту для каждого цвета.","Ein Förderband fährt für jede Farbe an die richtige Stelle."]
-  - ["A chute holds the bricks, and a motor ejects them one by one.","En renne holder klossene, og en motor dytter dem ut én etter én.","Кубики лежат в жёлобе, а мотор выталкивает их по одному.","Eine Rutsche hält die Steine, und ein Motor schiebt sie einzeln heraus."]
-  - ["A touch sensor at the end tells the belt where it starts.","En trykksensor i enden forteller båndet hvor det starter.","Датчик касания на краю показывает ленте её начальное положение.","Ein Tastsensor am Ende zeigt dem Band seine Startposition."]
+  - ["A chute holds the bricks, and a motor ejects them one by one.","En renne holder klossene, og en motor dytter dem ut én etter én.","Кубики лежат в лотке, а мотор выталкивает их по одному.","Eine Rutsche hält die Steine, und ein Motor schiebt sie einzeln heraus."]
+  - ["A touch sensor at the end tells the belt where it starts.","En trykksensor i enden forteller beltet hvor det starter.","Датчик касания на краю показывает ленте её начальное положение.","Ein Berührungssensor am Ende zeigt dem Band seine Startposition."]
 gyro-boy:
   - ["It stands on only two wheels, and a gyro senses which way it tips.","Den står på bare to hjul, og en gyro merker hvilken vei den vipper.","Он стоит всего на двух колёсах, а гироскоп чувствует, куда он наклоняется.","Er steht auf nur zwei Rädern, und ein Gyro spürt, wohin er kippt."]
   - ["Both arms hang on one motor and swing together.","Begge armene sitter på én motor og svinger sammen.","Обе руки соединены с одним мотором и качаются вместе.","Beide Arme sitzen an einem Motor und schwingen zusammen."]
