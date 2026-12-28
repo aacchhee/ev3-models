@@ -265,7 +265,7 @@
     ],
     [
      "Слева вставьте штифты длинными концами вперёд в крайние отверстия нижнего выступа.",
-     "С каждой стороны оставьте по одному делению."
+     "С каждой стороны оставьте по одному модулю."
     ],
     [
      "Schiebe die Stifte von links durch die beiden äußeren Löcher der unteren Lasche, die langen Enden zuerst.",
@@ -425,7 +425,7 @@
     [
      "Поверните ступицу так, чтобы верхнее отверстие сместилось немного назад.",
      "Слева вставьте круглый конец синего штифта в верхнее отверстие, а крестовой конец второго штифта в центр.",
-     "Вставьте чёрный штифт снизу."
+     "Вставьте чёрный штифт в нижнее отверстие."
     ],
     [
      "Drehe die Nabe, bis das obere Loch leicht nach hinten versetzt ist.",
@@ -669,8 +669,8 @@
     ],
     [
      "Придерживайте ступицу и работайте справа.",
-     "Вставьте синий круглый конец сверху, а синий крестовой — в центр.",
-     "Вставьте чёрный штифт снизу."
+     "Вставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.",
+     "Вставьте чёрный штифт в нижнее отверстие."
     ],
     [
      "Halte die Nabe fest und arbeite von rechts.",
@@ -1170,7 +1170,7 @@
      "Rammen ligger løst til den bakre bjelken binder motorene sammen i trinn 62."
     ],
     [
-     "Положите средний мотор с вилкой на стол выступами вверх.",
+     "Положите средний мотор с вилками на стол выступами вверх.",
      "Опустите раму на выступы сверху мотора.",
      "Рама останется незакреплённой, пока задняя балка не соединит моторы на шаге 62."
     ],
@@ -1284,7 +1284,7 @@
     ],
     [
      "Вставьте длинные концы снаружи в нижний выступ.",
-     "С каждой стороны оставьте по одному делению."
+     "С каждой стороны оставьте по одному модулю."
     ],
     [
      "Stecke die langen Enden von außen durch die untere Lasche.",
@@ -1366,7 +1366,7 @@
    "only": [],
    "text": [
     [
-     "Take a loose L-beam with arms of 3 and 5 holes.",
+     "Take a loose L-beam with legs of 3 and 5 holes.",
      "Point the short leg up."
     ],
     [
@@ -1760,7 +1760,7 @@
      "Skyv akslingen på 8 knotter gjennom midten helt til stoppen."
     ],
     [
-     "Вставьте ось длиной 8 делений в центр до упора."
+     "Вставьте ось длиной 8 модулей в центр до упора."
     ],
     [
      "Schiebe die 8er-Achse bis zum Anschlag durch die Mitte."
@@ -1916,7 +1916,7 @@
     ],
     [
      "Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.",
-     "Со стороны шестерни оставьте одно деление."
+     "Со стороны шестерни оставьте один модуль."
     ],
     [
      "Schiebe die 4er-Achse von der Seite mit dem großen Zahnrad in die rote Nabe.",
@@ -2113,16 +2113,16 @@
    "only": [],
    "text": [
     [
-     "Take a loose rim and find the raised centre."
+     "Take a loose rim and find the side with the broad flat spokes."
     ],
     [
-     "Ta en løs felg og finn siden med det opphøyde navet."
+     "Ta en løs felg og finn siden med de brede, flate eikene."
     ],
     [
-     "Возьмите диск и найдите выступающий центр."
+     "Возьмите диск и найдите сторону с широкими плоскими спицами."
     ],
     [
-     "Nimm eine lose Felge und suche die erhöhte Nabe."
+     "Nimm eine lose Felge und suche die Seite mit den breiten, flachen Speichen."
     ]
    ]
   },
@@ -2219,16 +2219,16 @@
    ],
    "text": [
     [
-     "With the raised centre facing out, slide the wheel up to the two yellow half bushes."
+     "With the broad flat spokes facing out, slide the wheel up to the two yellow half bushes."
     ],
     [
-     "Skyv hjulet inntil de to gule halvbøssingene med den opphøyde midten vendt utover."
+     "Skyv hjulet inntil de to gule halvbøssingene med de brede, flate eikene ut."
     ],
     [
-     "Надвиньте колесо выступом наружу до двух жёлтых полувтулок."
+     "Надвиньте колесо до двух жёлтых полувтулок, широкими плоскими спицами наружу."
     ],
     [
-     "Schiebe das Rad mit der erhöhten Mitte nach außen bis an die beiden gelben Halbbuchsen."
+     "Schiebe das Rad bis an die beiden gelben Halbbuchsen. Die breiten, flachen Speichen zeigen nach außen."
     ]
    ],
    "detail": {
@@ -2529,7 +2529,7 @@
     ],
     [
      "Вставьте длинные концы снаружи в нижний выступ.",
-     "С каждой стороны оставьте по одному делению."
+     "С каждой стороны оставьте по одному модулю."
     ],
     [
      "Stecke die langen Enden von außen durch die untere Lasche.",
@@ -2611,7 +2611,7 @@
    "only": [],
    "text": [
     [
-     "Take a loose L-beam with arms of 3 and 5 holes.",
+     "Take a loose L-beam with legs of 3 and 5 holes.",
      "Point the short leg up."
     ],
     [
@@ -3004,7 +3004,7 @@
      "Skyv akslingen på 8 knotter gjennom midten helt til stoppen."
     ],
     [
-     "Вставьте ось длиной 8 делений в центр до упора."
+     "Вставьте ось длиной 8 модулей в центр до упора."
     ],
     [
      "Schiebe die 8er-Achse bis zum Anschlag durch die Mitte."
@@ -3160,7 +3160,7 @@
     ],
     [
      "Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.",
-     "Со стороны шестерни оставьте одно деление."
+     "Со стороны шестерни оставьте один модуль."
     ],
     [
      "Schiebe die 4er-Achse von der Seite mit dem großen Zahnrad in die rote Nabe.",
@@ -3357,16 +3357,16 @@
    "only": [],
    "text": [
     [
-     "Take a loose rim and find the raised centre."
+     "Take a loose rim and find the side with the broad flat spokes."
     ],
     [
-     "Ta en løs felg og finn siden med det opphøyde navet."
+     "Ta en løs felg og finn siden med de brede, flate eikene."
     ],
     [
-     "Возьмите диск и найдите выступающий центр."
+     "Возьмите диск и найдите сторону с широкими плоскими спицами."
     ],
     [
-     "Nimm eine lose Felge und suche die erhöhte Nabe."
+     "Nimm eine lose Felge und suche die Seite mit den breiten, flachen Speichen."
     ]
    ]
   },
@@ -3463,16 +3463,16 @@
    ],
    "text": [
     [
-     "With the raised centre facing out, slide the wheel up to the two yellow half bushes."
+     "With the broad flat spokes facing out, slide the wheel up to the two yellow half bushes."
     ],
     [
-     "Skyv hjulet inntil de to gule halvbøssingene med den opphøyde midten vendt utover."
+     "Skyv hjulet inntil de to gule halvbøssingene med de brede, flate eikene ut."
     ],
     [
-     "Надвиньте колесо выступом наружу до двух жёлтых полувтулок."
+     "Надвиньте колесо до двух жёлтых полувтулок, широкими плоскими спицами наружу."
     ],
     [
-     "Schiebe das Rad mit der erhöhten Mitte nach außen bis an die beiden gelben Halbbuchsen."
+     "Schiebe das Rad bis an die beiden gelben Halbbuchsen. Die breiten, flachen Speichen zeigen nach außen."
     ]
    ],
    "detail": {
@@ -4167,10 +4167,10 @@
     1
    ],
    "chapter": [
-    "Range sensor",
-    "Avstandssensor",
-    "Дальномер",
-    "Abstandssensor"
+    "Ultrasonic sensor",
+    "Ultralydsensor",
+    "Ультразвуковой датчик",
+    "Ultraschallsensor"
    ],
    "pull": [
     [
@@ -4187,19 +4187,19 @@
    "only": [],
    "text": [
     [
-     "Build the range sensor mount on the table.",
+     "Build the ultrasonic sensor mount on the table.",
      "Point the short leg forward."
     ],
     [
-     "Bygg avstandssensorfestet på bordet.",
+     "Bygg festet til ultralydsensoren på bordet.",
      "La den korte armen peke fremover."
     ],
     [
-     "Соберите крепление дальномера на столе.",
+     "Соберите крепление ультразвукового датчика на столе.",
      "Короткое плечо направьте вперёд."
     ],
     [
-     "Baue die Halterung des Abstandssensors auf dem Tisch.",
+     "Baue die Halterung des Ultraschallsensors auf dem Tisch.",
      "Der kurze Schenkel zeigt nach vorn."
     ]
    ]
@@ -4240,7 +4240,7 @@
    ],
    "text": [
     [
-     "From the side facing you, put black pins at both ends of the short arm.",
+     "From the side facing you, put black pins at both ends of the short leg.",
      "Push the blue pin in between them, round end first.",
      "Add two black pins just below the corner from the same side."
     ],
@@ -4542,7 +4542,7 @@
     ],
     [
      "Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.",
-     "С каждой стороны оставьте по одному делению."
+     "С каждой стороны оставьте по одному модулю."
     ],
     [
      "Schiebe die 5er-Achse von rechts durch alle drei Kreuzlöcher.",
@@ -4832,19 +4832,19 @@
    "text": [
     [
      "Press both lower tips into the grey block.",
-     "Leave the hole nearest the fork centre free."
+     "Leave the hole nearest the middle of the robot free."
     ],
     [
      "Trykk begge de nedre endene inn i den grå klossen.",
-     "La hullet nærmest midten av gaffelen være ledig."
+     "La hullet nærmest midten av roboten være ledig."
     ],
     [
      "Вставьте оба нижних конца в серый соединитель.",
-     "Оставьте свободным отверстие ближе к середине вилки."
+     "Оставьте свободным отверстие ближе к середине робота."
     ],
     [
      "Drücke die beiden unteren Enden in den grauen Verbinder.",
-     "Lass das Loch zur Gabelmitte hin frei."
+     "Lass das Loch frei, das der Robotermitte am nächsten ist."
     ]
    ]
   },
@@ -5055,19 +5055,19 @@
    "text": [
     [
      "Press both lower tips into the grey block.",
-     "Leave the hole nearest the fork centre free."
+     "Leave the hole nearest the middle of the robot free."
     ],
     [
      "Trykk begge de nedre endene inn i den grå klossen.",
-     "La hullet nærmest midten av gaffelen være ledig."
+     "La hullet nærmest midten av roboten være ledig."
     ],
     [
      "Вставьте оба нижних конца в серый соединитель.",
-     "Оставьте свободным отверстие ближе к середине вилки."
+     "Оставьте свободным отверстие ближе к середине робота."
     ],
     [
      "Drücke die beiden unteren Enden in den grauen Verbinder.",
-     "Lass das Loch zur Gabelmitte hin frei."
+     "Lass das Loch frei, das der Robotermitte am nächsten ist."
     ]
    ]
   },
@@ -5123,7 +5123,7 @@
     [
      "Установите аккумулятор EV3 или шесть батареек AA.",
      "Держите петлю и свободный штекер кабеля 4 впереди, над ультразвуковым датчиком.",
-     "Наденьте EV3 на восемь коротких штифтов цифровыми портами вперёд."
+     "Наденьте EV3 на восемь коротких штифтов портами 1–4 вперёд."
     ],
     [
      "Setze den EV3-Akku oder sechs AA-Batterien ein.",
@@ -5289,7 +5289,7 @@
      "La plugg 4 ligge over sensoren. Bare motorkablene vises."
     ],
     [
-     "Сверните лишние участки кабеля в петли за блоком EV3.",
+     "Уложите лишний кабель петлями вверх за блоком EV3.",
      "Петли не должны задевать колёса и полозья.",
      "Оставьте штекер 4 над датчиком. Показаны только кабели моторов."
     ],
@@ -5501,22 +5501,18 @@
    "text": [
     [
      "Start with both fork tips about 7 mm above the floor.",
-     "Use the 10° lift test only from this position.",
      "Check both colour sensors over the white line on a dark, flat floor."
     ],
     [
      "Start med begge gaffelspissene omtrent 7 mm over gulvet.",
-     "Bruk løftetesten på 10° bare fra denne stillingen.",
      "Test begge fargesensorene over den hvite linjen på et mørkt, flatt gulv."
     ],
     [
-     "Начните с обоими концами вилки примерно в 7 мм от пола.",
-     "Запускайте проверку подъёма на 10° только из этого положения.",
+     "Начните с концами обеих вилок примерно в 7 мм от пола.",
      "Проверьте оба датчика цвета над белой линией на ровном тёмном полу."
     ],
     [
      "Starte mit beiden Gabelspitzen etwa 7 mm über dem Boden.",
-     "Starte den 10°-Hubtest nur aus dieser Position.",
      "Prüfe beide Farbsensoren über der weißen Linie auf einem dunklen, ebenen Boden."
     ]
    ],
@@ -5607,22 +5603,22 @@
    "text": [
     [
      "Switch off the EV3 with all six cables still plugged in.",
-     "Hold the supports down as a helper lifts the EV3 straight up about 6 cm.",
+     "Hold down both front supports and the 9-hole beam from step 69 while a helper lifts the EV3 straight up about 6 cm.",
      "Change the batteries and put everything back in reverse order."
     ],
     [
      "Slå av EV3-klossen med alle seks kablene tilkoblet.",
-     "Hold støttene nede mens en hjelper løfter EV3-klossen rett opp ca. 6 cm.",
+     "Hold nede begge støttene foran og 9-hullsbjelken fra trinn 69 mens en hjelper løfter EV3-klossen rett opp ca. 6 cm.",
      "Bytt batteriene og sett alt tilbake i motsatt rekkefølge."
     ],
     [
      "Выключите EV3, оставив все шесть кабелей подключёнными.",
-     "Придержите опоры, пока помощник поднимает EV3 прямо вверх примерно на 6 см.",
+     "Придерживайте обе передние опоры и балку с 9 отверстиями из шага 69, пока помощник поднимает EV3 прямо вверх примерно на 6 см.",
      "Замените батарейки и соберите всё в обратном порядке."
     ],
     [
      "Schalte den EV3 aus und lass alle sechs Kabel eingesteckt.",
-     "Halte die Stützen fest, während jemand den EV3 etwa 6 cm senkrecht anhebt.",
+     "Halte beide vorderen Stützen und den 9er-Balken aus Schritt 69 unten, während jemand den EV3 etwa 6 cm senkrecht anhebt.",
      "Wechsle die Batterien und baue alles in umgekehrter Reihenfolge wieder zusammen."
     ]
    ]

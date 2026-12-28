@@ -97,7 +97,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Слева вставьте штифты длинными концами вперёд в крайние отверстия нижнего выступа.
-2. С каждой стороны оставьте по одному делению.
+2. С каждой стороны оставьте по одному модулю.
 
 **DE**
 
@@ -194,7 +194,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Поверните ступицу так, чтобы верхнее отверстие сместилось немного назад.
 2. Слева вставьте круглый конец синего штифта в верхнее отверстие, а крестовой конец второго штифта в центр.
-3. Вставьте чёрный штифт снизу.
+3. Вставьте чёрный штифт в нижнее отверстие.
 
 **DE**
 
@@ -331,8 +331,8 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Придерживайте ступицу и работайте справа.
-2. Вставьте синий круглый конец сверху, а синий крестовой — в центр.
-3. Вставьте чёрный штифт снизу.
+2. Вставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.
+3. Вставьте чёрный штифт в нижнее отверстие.
 
 **DE**
 
@@ -596,7 +596,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Положите средний мотор с вилкой на стол выступами вверх.
+1. Положите средний мотор с вилками на стол выступами вверх.
 2. Опустите раму на выступы сверху мотора.
 3. Рама останется незакреплённой, пока задняя балка не соединит моторы на шаге 62.
 
@@ -657,7 +657,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Вставьте длинные концы снаружи в нижний выступ.
-2. С каждой стороны оставьте по одному делению.
+2. С каждой стороны оставьте по одному модулю.
 
 **DE**
 
@@ -702,7 +702,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Take a loose L-beam with arms of 3 and 5 holes.
+1. Take a loose L-beam with legs of 3 and 5 holes.
 2. Point the short leg up.
 
 **NB**
@@ -892,7 +892,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Вставьте ось длиной 8 делений в центр до упора.
+1. Вставьте ось длиной 8 модулей в центр до упора.
 
 **DE**
 
@@ -947,7 +947,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.
-2. Со стороны шестерни оставьте одно деление.
+2. Со стороны шестерни оставьте один модуль.
 
 **DE**
 
@@ -1020,19 +1020,19 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Take a loose rim and find the raised centre.
+1. Take a loose rim and find the side with the broad flat spokes.
 
 **NB**
 
-1. Ta en løs felg og finn siden med det opphøyde navet.
+1. Ta en løs felg og finn siden med de brede, flate eikene.
 
 **RU**
 
-1. Возьмите диск и найдите выступающий центр.
+1. Возьмите диск и найдите сторону с широкими плоскими спицами.
 
 **DE**
 
-1. Nimm eine lose Felge und suche die erhöhte Nabe.
+1. Nimm eine lose Felge und suche die Seite mit den breiten, flachen Speichen.
 
 ### 37 / 94
 
@@ -1064,19 +1064,19 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. With the raised centre facing out, slide the wheel up to the two yellow half bushes.
+1. With the broad flat spokes facing out, slide the wheel up to the two yellow half bushes.
 
 **NB**
 
-1. Skyv hjulet inntil de to gule halvbøssingene med den opphøyde midten vendt utover.
+1. Skyv hjulet inntil de to gule halvbøssingene med de brede, flate eikene ut.
 
 **RU**
 
-1. Надвиньте колесо выступом наружу до двух жёлтых полувтулок.
+1. Надвиньте колесо до двух жёлтых полувтулок, широкими плоскими спицами наружу.
 
 **DE**
 
-1. Schiebe das Rad mit der erhöhten Mitte nach außen bis an die beiden gelben Halbbuchsen.
+1. Schiebe das Rad bis an die beiden gelben Halbbuchsen. Die breiten, flachen Speichen zeigen nach außen.
 
 ### 39 / 94
 
@@ -1185,7 +1185,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Вставьте длинные концы снаружи в нижний выступ.
-2. С каждой стороны оставьте по одному делению.
+2. С каждой стороны оставьте по одному модулю.
 
 **DE**
 
@@ -1230,7 +1230,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Take a loose L-beam with arms of 3 and 5 holes.
+1. Take a loose L-beam with legs of 3 and 5 holes.
 2. Point the short leg up.
 
 **NB**
@@ -1420,7 +1420,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Вставьте ось длиной 8 делений в центр до упора.
+1. Вставьте ось длиной 8 модулей в центр до упора.
 
 **DE**
 
@@ -1475,7 +1475,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.
-2. Со стороны шестерни оставьте одно деление.
+2. Со стороны шестерни оставьте один модуль.
 
 **DE**
 
@@ -1548,19 +1548,19 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Take a loose rim and find the raised centre.
+1. Take a loose rim and find the side with the broad flat spokes.
 
 **NB**
 
-1. Ta en løs felg og finn siden med det opphøyde navet.
+1. Ta en løs felg og finn siden med de brede, flate eikene.
 
 **RU**
 
-1. Возьмите диск и найдите выступающий центр.
+1. Возьмите диск и найдите сторону с широкими плоскими спицами.
 
 **DE**
 
-1. Nimm eine lose Felge und suche die erhöhte Nabe.
+1. Nimm eine lose Felge und suche die Seite mit den breiten, flachen Speichen.
 
 ### 57 / 94
 
@@ -1592,19 +1592,19 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. With the raised centre facing out, slide the wheel up to the two yellow half bushes.
+1. With the broad flat spokes facing out, slide the wheel up to the two yellow half bushes.
 
 **NB**
 
-1. Skyv hjulet inntil de to gule halvbøssingene med den opphøyde midten vendt utover.
+1. Skyv hjulet inntil de to gule halvbøssingene med de brede, flate eikene ut.
 
 **RU**
 
-1. Надвиньте колесо выступом наружу до двух жёлтых полувтулок.
+1. Надвиньте колесо до двух жёлтых полувтулок, широкими плоскими спицами наружу.
 
 **DE**
 
-1. Schiebe das Rad mit der erhöhten Mitte nach außen bis an die beiden gelben Halbbuchsen.
+1. Schiebe das Rad bis an die beiden gelben Halbbuchsen. Die breiten, flachen Speichen zeigen nach außen.
 
 ### 59 / 94
 
@@ -1910,7 +1910,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Richte den 9er-Balken mittig über den roten Stiften aus.
 2. Drücke ihn herunter und lasse beide Endlöcher frei.
 
-## Range sensor · Avstandssensor · Дальномер · Abstandssensor
+## Ultrasonic sensor · Ultralydsensor · Ультразвуковой датчик · Ultraschallsensor
 
 ### 70 / 94
 
@@ -1922,22 +1922,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Build the range sensor mount on the table.
+1. Build the ultrasonic sensor mount on the table.
 2. Point the short leg forward.
 
 **NB**
 
-1. Bygg avstandssensorfestet på bordet.
+1. Bygg festet til ultralydsensoren på bordet.
 2. La den korte armen peke fremover.
 
 **RU**
 
-1. Соберите крепление дальномера на столе.
+1. Соберите крепление ультразвукового датчика на столе.
 2. Короткое плечо направьте вперёд.
 
 **DE**
 
-1. Baue die Halterung des Abstandssensors auf dem Tisch.
+1. Baue die Halterung des Ultraschallsensors auf dem Tisch.
 2. Der kurze Schenkel zeigt nach vorn.
 
 ### 71 / 94
@@ -1950,7 +1950,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. From the side facing you, put black pins at both ends of the short arm.
+1. From the side facing you, put black pins at both ends of the short leg.
 2. Push the blue pin in between them, round end first.
 3. Add two black pins just below the corner from the same side.
 
@@ -2109,7 +2109,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **RU**
 
 1. Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.
-2. С каждой стороны оставьте по одному делению.
+2. С каждой стороны оставьте по одному модулю.
 
 **DE**
 
@@ -2237,22 +2237,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Press both lower tips into the grey block.
-2. Leave the hole nearest the fork centre free.
+2. Leave the hole nearest the middle of the robot free.
 
 **NB**
 
 1. Trykk begge de nedre endene inn i den grå klossen.
-2. La hullet nærmest midten av gaffelen være ledig.
+2. La hullet nærmest midten av roboten være ledig.
 
 **RU**
 
 1. Вставьте оба нижних конца в серый соединитель.
-2. Оставьте свободным отверстие ближе к середине вилки.
+2. Оставьте свободным отверстие ближе к середине робота.
 
 **DE**
 
 1. Drücke die beiden unteren Enden in den grauen Verbinder.
-2. Lass das Loch zur Gabelmitte hin frei.
+2. Lass das Loch frei, das der Robotermitte am nächsten ist.
 
 ### 82 / 94
 
@@ -2345,22 +2345,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Press both lower tips into the grey block.
-2. Leave the hole nearest the fork centre free.
+2. Leave the hole nearest the middle of the robot free.
 
 **NB**
 
 1. Trykk begge de nedre endene inn i den grå klossen.
-2. La hullet nærmest midten av gaffelen være ledig.
+2. La hullet nærmest midten av roboten være ledig.
 
 **RU**
 
 1. Вставьте оба нижних конца в серый соединитель.
-2. Оставьте свободным отверстие ближе к середине вилки.
+2. Оставьте свободным отверстие ближе к середине робота.
 
 **DE**
 
 1. Drücke die beiden unteren Enden in den grauen Verbinder.
-2. Lass das Loch zur Gabelmitte hin frei.
+2. Lass das Loch frei, das der Robotermitte am nächsten ist.
 
 ### 86 / 94
 
@@ -2386,7 +2386,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Установите аккумулятор EV3 или шесть батареек AA.
 2. Держите петлю и свободный штекер кабеля 4 впереди, над ультразвуковым датчиком.
-3. Наденьте EV3 на восемь коротких штифтов цифровыми портами вперёд.
+3. Наденьте EV3 на восемь коротких штифтов портами 1–4 вперёд.
 
 **DE**
 
@@ -2474,7 +2474,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Сверните лишние участки кабеля в петли за блоком EV3.
+1. Уложите лишний кабель петлями вверх за блоком EV3.
 2. Петли не должны задевать колёса и полозья.
 3. Оставьте штекер 4 над датчиком. Показаны только кабели моторов.
 
@@ -2575,26 +2575,22 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Start with both fork tips about 7 mm above the floor.
-2. Use the 10° lift test only from this position.
-3. Check both colour sensors over the white line on a dark, flat floor.
+2. Check both colour sensors over the white line on a dark, flat floor.
 
 **NB**
 
 1. Start med begge gaffelspissene omtrent 7 mm over gulvet.
-2. Bruk løftetesten på 10° bare fra denne stillingen.
-3. Test begge fargesensorene over den hvite linjen på et mørkt, flatt gulv.
+2. Test begge fargesensorene over den hvite linjen på et mørkt, flatt gulv.
 
 **RU**
 
-1. Начните с обоими концами вилки примерно в 7 мм от пола.
-2. Запускайте проверку подъёма на 10° только из этого положения.
-3. Проверьте оба датчика цвета над белой линией на ровном тёмном полу.
+1. Начните с концами обеих вилок примерно в 7 мм от пола.
+2. Проверьте оба датчика цвета над белой линией на ровном тёмном полу.
 
 **DE**
 
 1. Starte mit beiden Gabelspitzen etwa 7 mm über dem Boden.
-2. Starte den 10°-Hubtest nur aus dieser Position.
-3. Prüfe beide Farbsensoren über der weißen Linie auf einem dunklen, ebenen Boden.
+2. Prüfe beide Farbsensoren über der weißen Linie auf einem dunklen, ebenen Boden.
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
@@ -2605,23 +2601,23 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Switch off the EV3 with all six cables still plugged in.
-2. Hold the supports down as a helper lifts the EV3 straight up about 6 cm.
+2. Hold down both front supports and the 9-hole beam from step 69 while a helper lifts the EV3 straight up about 6 cm.
 3. Change the batteries and put everything back in reverse order.
 
 **NB**
 
 1. Slå av EV3-klossen med alle seks kablene tilkoblet.
-2. Hold støttene nede mens en hjelper løfter EV3-klossen rett opp ca. 6 cm.
+2. Hold nede begge støttene foran og 9-hullsbjelken fra trinn 69 mens en hjelper løfter EV3-klossen rett opp ca. 6 cm.
 3. Bytt batteriene og sett alt tilbake i motsatt rekkefølge.
 
 **RU**
 
 1. Выключите EV3, оставив все шесть кабелей подключёнными.
-2. Придержите опоры, пока помощник поднимает EV3 прямо вверх примерно на 6 см.
+2. Придерживайте обе передние опоры и балку с 9 отверстиями из шага 69, пока помощник поднимает EV3 прямо вверх примерно на 6 см.
 3. Замените батарейки и соберите всё в обратном порядке.
 
 **DE**
 
 1. Schalte den EV3 aus und lass alle sechs Kabel eingesteckt.
-2. Halte die Stützen fest, während jemand den EV3 etwa 6 cm senkrecht anhebt.
+2. Halte beide vorderen Stützen und den 9er-Balken aus Schritt 69 unten, während jemand den EV3 etwa 6 cm senkrecht anhebt.
 3. Wechsle die Batterien und baue alles in umgekehrter Reihenfolge wieder zusammen.
