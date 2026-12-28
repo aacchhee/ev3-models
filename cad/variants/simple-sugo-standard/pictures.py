@@ -153,7 +153,10 @@ def add_detail(file, number, detail):
 
 def cover(file):
     spec = PLAN["cover"]
-    draw.step(file, None, [], [(*q, np.zeros(3)) for q in pieces(spec["refs"])], spec["eye"], boxparts=[])
+    cables = [(leads.lead(route, PARTS), route["colour"], route["cm"])
+              for route in (PLAN["routes"][key] for key in spec["routes"])]
+    draw.step(file, None, [], [(*q, np.zeros(3)) for q in pieces(spec["refs"])], spec["eye"],
+              boxparts=[], cables=cables)
 
 
 def flag_motion(spec):

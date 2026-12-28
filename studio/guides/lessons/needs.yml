@@ -259,6 +259,8 @@ simple-sugo-standard:
   options:
     - ["Steps 32–34 need 1 extra colour sensor (95650) from another 45544 or Home 31313.", "Trinn 32–34 krever 1 ekstra fargesensor (95650) fra et annet 45544 eller fra 31313.", "Для шагов 32–34 возьмите 1 дополнительный датчик цвета (95650) из второго набора 45544 или из 31313.", "Für die Schritte 32–34 brauchst du 1 zusätzlichen Farbsensor (95650) aus einem weiteren 45544 oder aus 31313."]
     - ["For the flag alone, go from step 31 to step 35.", "For bare flagget går du fra trinn 31 til trinn 35.", "Если нужен только флаг, после шага 31 перейдите к шагу 35.", "Für die Flagge allein gehe von Schritt 31 zu Schritt 35."]
+  details:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 triple-torque:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
