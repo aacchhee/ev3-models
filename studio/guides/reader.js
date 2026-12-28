@@ -519,7 +519,7 @@ function printSheet() {
   else if (paging) figure.append(box('printPicture',paper(el('picture'))));
   else {
     // Our drawing of the build, else the author's page, else a close-up. The parts box stands above it.
-    const views=[...el('drawings').children];
+    const views=[...el('drawings').querySelectorAll('.drawing,.sheetPreview')];
     const main=views.find(v=>['build','reference'].includes(v.dataset.kind)) ||
       views.find(v=>v.classList.contains('sheetPreview')) || views.find(v=>v.dataset.kind!=='parts');
     const close=views.filter(v=>v!==main && v.dataset.kind==='detail').map(v=>paper(v.lastElementChild));
@@ -677,6 +677,8 @@ function showCourse() {
   const info=supplements[section];
   el('workshop').classList.toggle('boxed',!!info?.boxed);
   el('workshop').classList.toggle('actionLines',!!info?.redrawn);
+  // Our own drawings share the screen with close-ups and parts lists. An author's page has it to itself.
+  el('workshop').classList.toggle('shared',!!(info?.own || pieces[section] || course.querySelector('[data-tray]')));
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
   // A single path covers every illustrated step, including separate modules.
@@ -696,6 +698,8 @@ function showCourse() {
   const buttons = chapters.map((chapter,i)=>{
     for (const span of chapter.querySelectorAll('h2 span[lang]')) span.hidden=span.lang!==root.lang;
     const title=chapter.dataset.tab?t(chapter.dataset.tab):chapter.querySelector('h2 span:not([hidden])').textContent;
+    // A heading that only repeats its button leaves the room to the step.
+    chapter.querySelector('h2').classList.toggle('repeated',!chapter.dataset.tab);
     const button=node('button','');
     const number=node('span',String(i+1));
     number.className='chapterIndex';
@@ -846,10 +850,23 @@ function showCourse() {
       }
       choose(page===current ? position : route.findIndex(r=>r.index===Math.max(start,0)),true);
     };
-    // One drawing leads. Parts, close-ups and source pages support it.
+    // One drawing leads. Next come the close-ups and the parts, together in one box, then the words and the source pages.
     const views=[...el('drawings').children];
     const lead=views.find(v=>['build','reference'].includes(v.dataset.kind)) || views[0];
     lead?.classList.add('lead');
+    const near=['detail','parts'].flatMap(kind=>views.filter(v=>v!==lead && v.dataset.kind===kind));
+    if (near.length) {
+      const row=node('div',''), strip=near[0].querySelector('.insets');
+      row.classList.toggle('pair',near.length>1);
+      // Three close-ups or more need the whole width of a narrow box.
+      row.classList.toggle('many',strip?.childElementCount>2);
+      row.append(...near);
+      const box=node('div','');
+      box.className='closeUps';
+      box.append(row);
+      lead.after(box);
+      fitCloseUps(strip);
+    }
     if (focus) {
       const heading=active.querySelector('h2');
       heading.tabIndex=-1;
@@ -864,6 +881,22 @@ function showCourse() {
   about(built);
   if (introducing) introduce();
   else choose(progress.get(section)||0);
+}
+// Two or more close-ups stand in as many columns as make them largest in the room beside the parts.
+let closeUpRoom;
+function fitCloseUps(strip) {
+  closeUpRoom?.disconnect();
+  if (!strip) return;
+  const pictures=[...strip.querySelectorAll('img')];
+  const fit=()=>{
+    const {clientWidth:w,clientHeight:h}=strip, widest=Math.max(...pictures.map(p=>p.naturalWidth/p.naturalHeight || 1));
+    const size=across=>Math.min(w/across/widest,h/Math.ceil(pictures.length/across));
+    const across=pictures.map((_,i)=>i+1).reduce((best,n)=>size(n)>size(best) ? n : best);
+    strip.style.setProperty('--across',across);
+  };
+  for (const picture of pictures) picture.addEventListener('load',fit,{once:true});
+  closeUpRoom=new ResizeObserver(fit);
+  closeUpRoom.observe(strip);
 }
 function about(steps) {
   const whole=section===guide, own=supplements[section];

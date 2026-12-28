@@ -408,29 +408,61 @@ html:has(#partCard[open]){overflow:hidden}
 
 /* .side is set by the reader, because media queries do not see the guide zoom. */
 .side #workshop{display:grid;grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),21%,calc(19rem / var(--zoom)));
-  grid-template-rows:repeat(6,auto) minmax(0,1fr) auto;column-gap:calc(1.1rem / var(--zoom))}
+  grid-template-rows:auto auto auto auto minmax(0,1fr) auto;column-gap:calc(1.1rem / var(--zoom))}
+/* Close-ups, parts and words take the width that a drawing 1.4 times as wide as high leaves over. */
+.side #workshop.shared{grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),calc(100% - var(--lead) * 1.4 - 1.1rem / var(--zoom)),calc(30rem / var(--zoom)))}
 .side #workshop>:is(#guideContent,#frameHint,#references),.side #drawings>*{grid-column:2;margin-inline:0;min-width:0}
 .side #drawings,.side #drawings:has(>:nth-child(3)),.side #drawings:has(.sheetPreview.drawing){display:contents}
 .side #drawings>*{margin-top:.6rem;align-self:start}
-.side #drawings>.lead{grid-column:1;grid-row:1/8;margin-top:0;align-self:stretch}
+.side #drawings>.lead{grid-column:1;grid-row:1/6;margin-top:0;align-self:stretch}
+/* Close-ups fill the height that the parts and the words leave beside the drawing. */
+.side #workshop:has(.closeUps [data-kind=detail]){grid-template-rows:minmax(auto,1fr) auto auto auto auto auto}
+.side #drawings>.closeUps{grid-row:1;margin-top:0;align-self:stretch}
+.side #guideContent{grid-row:2}
+.side #frameHint{grid-row:3}
+.side #drawings>.sheetPreview:not(.lead){grid-row:4}
+.side #workshop>#references{grid-row:6}
 .side #workshop>#references{align-self:end;justify-content:flex-start}
 .side #workshop #references button{padding-inline:0}
 /* In a narrow window the drawing comes first, then the words. */
 html:not(.side) #workshop{display:flex;flex-direction:column}
 html:not(.side) #workshop>*{flex:none;width:100%}
-/* First the build, then the words, the parts and last the author's page. */
+/* First the build, then the close-ups and parts, the words and last the author's page. */
 html:not(.side) #drawings,html:not(.side) #drawings:has(>:nth-child(3)),html:not(.side) #drawings:has(.sheetPreview.drawing){display:contents}
 html:not(.side) #drawings>*{order:4;margin-top:.6rem;flex:none;width:100%}
 html:not(.side) #drawings>.lead{order:1}
-html:not(.side) #workshop>:is(#guideContent,#frameHint){order:2;margin-top:.6rem}
-html:not(.side) #drawings>.drawing:is([data-kind=parts],[data-kind=detail]){order:3}
+html:not(.side) #drawings>.closeUps{order:2}
+html:not(.side) #workshop>:is(#guideContent,#frameHint){order:3;margin-top:.6rem}
 html:not(.side) #workshop>#references{order:6}
-html:not(.side) #drawings .drawing[data-kind=parts]{grid-template:auto/auto minmax(0,1fr);align-items:center;padding-block:.3rem}
-/* At large zoom even one part and its square length label need a full row. */
-html:not(.side) #drawings .drawing[data-kind=parts]:has(>.inventory){display:flex;flex-wrap:wrap}
-html:not(.side) #drawings .drawing[data-kind=parts]>.inventory{flex:1 1 4.6rem;min-width:0}
-html:not(.side) #drawings .drawing[data-kind=parts] b{flex-direction:column;align-items:flex-start}
-html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
+/* Close-ups and parts stand next to each other, or below each other in a narrow column. A close-up takes the room
+   it is given, so the box is as high as the parts need, or higher where the screen has room. */
+.closeUps{container:closeUps/inline-size;display:grid;min-width:0}
+.closeUps>div{display:grid;gap:.5rem;grid-template-rows:minmax(0,1fr) auto}
+.closeUps>div:not(:has([data-kind=detail])){grid-template-rows:auto}
+#drawings .closeUps .drawing{padding:.35rem .5rem .5rem;gap:.2rem;grid-template-rows:auto minmax(0,1fr)}
+.closeUps .drawing>b{min-height:1.5rem}
+.closeUps [data-kind=detail]>:is(.plate,.insets){height:0;min-height:max(100%,9rem);max-height:none}
+#drawings .closeUps .insets{gap:.4rem;grid-template-columns:repeat(var(--across,1),minmax(0,1fr));grid-auto-rows:minmax(0,1fr)}
+#drawings .closeUps .insets img{position:absolute;inset:0;height:100%;max-height:none}
+.closeUps .insets strong{z-index:1}
+#drawings .closeUps .inventory{align-content:start;align-self:start;gap:.35rem .5rem}
+#drawings .closeUps .inventory img{height:3.2rem;margin-bottom:.1rem}
+#drawings .closeUps .drawing{grid-column:auto}
+/* Beside a close-up, up to three parts make one column and more make two. A wide box saves height with up to three. */
+@container closeUps (min-width:17rem){
+  .closeUps>.pair:not(.many){grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr)}
+  #drawings .closeUps>.pair:not(.many) .inventory{display:grid;grid-template-columns:repeat(var(--columns,1),4.5rem)}
+  .closeUps .inventory:has(>:nth-child(4)){--columns:2}
+}
+@container closeUps (min-width:34rem){
+  .closeUps>.pair.pair{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr)}
+  #drawings .closeUps>.pair.pair .inventory{display:grid;grid-template-columns:repeat(var(--columns,1),4.5rem)}
+  .closeUps .inventory:has(>:nth-child(2)){--columns:2}
+  .closeUps .inventory:has(>:nth-child(3)){--columns:3}
+  .closeUps [data-kind=detail]>:is(.plate,.insets){min-height:max(100%,11rem)}
+}
+/* The words stay for a screen reader, and for the focus. */
+#guideContent .repeated{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:580px){
   .guideChoice{flex:1 1 auto}
 }
@@ -517,12 +549,14 @@ html:not(.side) #drawings .lead{order:-1}
 :root:not(.narrow-guide) #workshop{padding-inline:calc(clamp(.7rem,2vw,1.2rem) / var(--zoom))}
 :root.side.compact-guide main,:root.side:not(.narrow-guide) #workshop{padding-inline:calc(.7rem / var(--zoom))}
 #drawings .lead{padding-inline:calc(.35rem / var(--zoom))}
+/* On an upright tablet the drawing is as high as its width allows, and leaves the rest to close-ups, parts and words. */
+@media(min-width:581px){html:not(.side) .shared #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 27rem),46rem),calc(72vw / var(--zoom)))}}
 /* A phone held sideways: the drawing gets the height of the window, and the step buttons stay in
    view. Beside the words they stand in the words' column, clear of the drawing. */
 @media(orientation:landscape) and (max-height:30rem){
   #drawings{--lead:max(11rem,calc(var(--screen) - 5.5rem))}
   .stepBar{padding-block:.25rem}
-  .side #workshop{grid-template-columns:minmax(0,1fr) 17rem;column-gap:.6rem}
+  .side #workshop,.side #workshop.shared{grid-template-columns:minmax(0,1fr) 17rem;column-gap:.6rem}
   .side .stepBar{left:auto;right:calc(1.85rem / var(--zoom));width:17.2rem;padding-inline:0}
   .side.compact-guide .stepBar{right:calc(1.4rem / var(--zoom))}
   .side #workshop>.stepBar{grid-template-columns:auto minmax(0,1fr) auto}
