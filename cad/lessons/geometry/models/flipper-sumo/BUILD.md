@@ -28,7 +28,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Centre beam · Midtbjelke · Центральная балка · Mittelbalken
 
-### 1 / 110
+### 1 / 111
 
 | <img src="../../../../../studio/guides/own/parts/99455-15.webp" alt="99455-15" width="72"> |
 |:---:|
@@ -52,7 +52,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Nimm den mittleren Motor. Die rote Nabe zeigt nach vorn.
 
-### 2 / 110
+### 2 / 111
 
 | <img src="../../../../../studio/guides/own/parts/41239-0.webp" alt="41239-0" width="72"> |
 |:---:|
@@ -80,7 +80,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe ein Ende des 13-Loch-Balkens von unten zwischen die Laschen.
 2. Halte das Endloch vor dem Kreuzloch, bis du in Schritt 3 die Achse einsetzt.
 
-### 3 / 110
+### 3 / 111
 
 | <img src="../../../../../studio/guides/own/parts/4519-71.webp" alt="4519-71" width="72"> |
 |:---:|
@@ -108,7 +108,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die 3L-Achse von der linken Roboterseite bündig durch beide Laschen und den Balken.
 2. Halte den Balken waagerecht, bis der Stift in Schritt 4 ihn sichert.
 
-### 4 / 110
+### 4 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -136,7 +136,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke den blauen Stift von der rechten Roboterseite mit dem langen Ende voran neben die Achse.
 2. Schiebe ihn bis zum Bund hinein.
 
-### 5 / 110
+### 5 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -164,7 +164,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Zähle vom freien Balkenende aus.
 2. Schiebe die langen Enden von der linken Roboterseite bis zum Bund in Loch 3 und 4.
 
-### 6 / 110
+### 6 / 111
 
 | <img src="../../../../../studio/guides/own/parts/42003-4.webp" alt="42003-4" width="72"> |
 |:---:|
@@ -192,7 +192,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Richte das Kreuzloch des roten Verbinders zum Motor aus.
 2. Drücke den Verbinder von außen auf beide Stifte.
 
-### 7 / 110
+### 7 / 111
 
 | <img src="../../../../../studio/guides/own/parts/42003-4.webp" alt="42003-4" width="72"> |
 |:---:|
@@ -220,7 +220,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Richte das Kreuzloch des roten Verbinders zum Motor aus.
 2. Drücke den Verbinder von außen auf beide Stifte.
 
-### 8 / 110
+### 8 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32062-4.webp" alt="32062-4" width="72"> |
 |:---:|
@@ -248,7 +248,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die 2L-Achsen von unten in die roten Verbinder.
 2. Jede Achse ragt zur Hälfte nach oben heraus.
 
-### 9 / 110
+### 9 / 111
 
 | <img src="../../../../../studio/guides/own/parts/60483-0.webp" alt="60483-0" width="72"> |
 |:---:|
@@ -276,7 +276,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Richte die runden Löcher der schwarzen Verbinder zum Motor aus.
 2. Drücke die Verbinder von oben auf die Achsenden.
 
-### 10 / 110
+### 10 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -300,7 +300,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke von unten je einen schwarzen Stift in die runden Löcher.
 
-### 11 / 110
+### 11 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32316-0.webp" alt="32316-0" width="72"> |
 |:---:|
@@ -328,7 +328,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke einen 5-Loch-Balken von unten mit dem Endloch auf diesen Stift.
 2. Schwenke ihn im rechten Winkel zum langen Balken nach außen.
 
-### 12 / 110
+### 12 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -352,7 +352,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke einen schwarzen Stift von oben ins zweite Loch vom freien Ende.
 
-### 13 / 110
+### 13 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32184-4.webp" alt="32184-4" width="72"> |
 |:---:|
@@ -384,7 +384,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Richte den Block parallel zum langen Balken aus.
 3. Block und kurzer Balken bleiben bis zum Einsetzen der Achsen in Schritt 24 drehbar.
 
-### 14 / 110
+### 14 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32316-0.webp" alt="32316-0" width="72"> |
 |:---:|
@@ -412,7 +412,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke einen 5-Loch-Balken von unten mit dem Endloch auf diesen Stift.
 2. Schwenke ihn im rechten Winkel zum langen Balken nach außen.
 
-### 15 / 110
+### 15 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -436,7 +436,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke einen schwarzen Stift von oben ins zweite Loch vom freien Ende.
 
-### 16 / 110
+### 16 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32184-4.webp" alt="32184-4" width="72"> |
 |:---:|
@@ -468,7 +468,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Richte den Block parallel zum langen Balken aus.
 3. Block und kurzer Balken bleiben bis zum Einsetzen der Achsen in Schritt 25 drehbar.
 
-### 17 / 110
+### 17 / 111
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -502,7 +502,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Drive motors · Drivmotorer · Ходовые моторы · Antriebsmotoren
 
-### 18 / 110
+### 18 / 111
 
 | <img src="../../../../../studio/guides/own/parts/64179-71.webp" alt="64179-71" width="72"> |
 |:---:|
@@ -526,7 +526,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Lege einen Rahmen flach auf den Tisch.
 
-### 19 / 110
+### 19 / 111
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|:---:|
@@ -554,7 +554,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke den schwarzen Stift von außen ins mittlere Loch einer kurzen Seite.
 2. Stecke den blauen Stift von außen ins Loch rechts daneben im Bild, rundes Ende voran.
 
-### 20 / 110
+### 20 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|:---:|
@@ -582,7 +582,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke den schwarzen Stift von außen ins mittlere Loch der anderen kurzen Seite.
 2. Stecke den blauen Stift gegenüber dem ersten blauen von außen ein, rundes Ende voran.
 
-### 21 / 110
+### 21 / 111
 
 | <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> |
 |:---:|
@@ -610,7 +610,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Der blaue Stift passt ins Kreuzloch, der schwarze ins Loch näher an der Nabe.
 2. Drücke den Motor von außen auf beide Stifte, das Loch für die Radachse nach außen.
 
-### 22 / 110
+### 22 / 111
 
 | <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> |
 |:---:|
@@ -642,7 +642,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Drücke den Motor von außen auf beide Stifte, das Loch für die Radachse nach außen.
 3. Prüfe vor Schritt 23 die rechten Winkel zwischen den kurzen Balken und den roten Blöcken.
 
-### 23 / 110
+### 23 / 111
 
 ![23](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-23.png)
 
@@ -670,7 +670,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Jeder rote Block liegt zwischen den Laschen unter einem großen Motor.
 3. Halte Motoren und Blöcke zusammen, bis die Achsen in Schritt 24 und 25 beide Seiten sichern.
 
-### 24 / 110
+### 24 / 111
 
 | <img src="../../../../../studio/guides/own/parts/4519-71.webp" alt="4519-71" width="72"> |
 |:---:|
@@ -698,7 +698,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Halte den kurzen Balken im rechten Winkel zum roten Block unter diesem Motor.
 2. Schiebe zwei 3L-Achsen von außen bündig durch die Laschen und den Block.
 
-### 25 / 110
+### 25 / 111
 
 | <img src="../../../../../studio/guides/own/parts/4519-71.webp" alt="4519-71" width="72"> |
 |:---:|
@@ -726,7 +726,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Halte den kurzen Balken im rechten Winkel zum roten Block unter diesem Motor.
 2. Schiebe zwei 3L-Achsen von außen bündig durch die Laschen und den Block.
 
-### 26 / 110
+### 26 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -750,7 +750,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke einen schwarzen Stift von vorn ins äußere Loch auf der rechten Roboterseite.
 
-### 27 / 110
+### 27 / 111
 
 | <img src="../../../../../studio/guides/own/parts/64179-71.webp" alt="64179-71" width="72"> |
 |:---:|
@@ -782,7 +782,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Drücke ihn von vorn auf den schwarzen Stift.
 3. Halte ihn senkrecht, bis ihn der Stift in Schritt 28 sichert.
 
-### 28 / 110
+### 28 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -806,7 +806,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe das lange Ende des blauen Stifts von vorn durch beide Rahmen.
 
-### 29 / 110
+### 29 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32054-4.webp" alt="32054-4" width="72"> |
 |:---:|
@@ -830,7 +830,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe das dünne Ende von außen durch den stehenden Rahmen in den mittleren Motor.
 
-### 30 / 110
+### 30 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32054-4.webp" alt="32054-4" width="72"> |
 |:---:|
@@ -856,7 +856,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Edge sensor · Kantsensor · Датчик края · Randsensor
 
-### 31 / 110
+### 31 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -880,7 +880,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke von vorn einen schwarzen Stift ins unterste Loch unter dem blauen Stift.
 
-### 32 / 110
+### 32 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32316-0.webp" alt="32316-0" width="72"> |
 |:---:|
@@ -904,7 +904,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke die Enden des 5-Loch-Balkens von vorn auf die beiden Stifte.
 
-### 33 / 110
+### 33 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|:---:|
@@ -932,7 +932,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe das lange Ende des 3L-Stifts von vorn durch das mittlere Loch in den Rahmen.
 2. Stecke den kurzen Stift ein Loch höher von vorn ein, mit dem runden Ende voran.
 
-### 34 / 110
+### 34 / 111
 
 | <img src="../../../../../studio/guides/own/parts/95650-15.webp" alt="95650-15" width="72"> |
 |:---:|
@@ -956,7 +956,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke den Farbsensor von vorn mit der Linse nach unten auf beide Stifte.
 
-### 35 / 110
+### 35 / 111
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -986,7 +986,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Lifting fork · Løftegaffel · Подъёмная вилка · Hubgabel
 
-### 36 / 110
+### 36 / 111
 
 | <img src="../../../../../studio/guides/own/parts/87408-0.webp" alt="87408-0" width="72"> |
 |:---:|
@@ -1010,7 +1010,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Baue die Gabel auf dem Tisch. Nimm den schwarzen U-Verbinder.
 
-### 37 / 110
+### 37 / 111
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|
@@ -1034,7 +1034,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke die Kreuzenden von der geschlossenen Seite des U in die äußeren Kreuzlöcher.
 
-### 38 / 110
+### 38 / 111
 
 | <img src="../../../../../studio/guides/own/parts/4519-71.webp" alt="4519-71" width="72"> |
 |:---:|
@@ -1062,7 +1062,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe eine 3L-Achse von der Stiftseite ins runde Loch zwischen den Stiften.
 2. Halte das Ende beim Aufstecken von Zahnrad und halber Buchse bündig mit den Stiften (Schritt 39–40).
 
-### 39 / 110
+### 39 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6589-19.webp" alt="6589-19" width="72"> |
 |:---:|
@@ -1090,7 +1090,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe das 12er-Zahnrad von der offenen Seite mit der glatten Seite voran auf die Achse.
 2. Halte das Achsende für Schritt 40 bündig mit den Stiftspitzen.
 
-### 40 / 110
+### 40 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1122,7 +1122,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Prüfe, ob sich das Zahnrad leicht dreht.
 3. Halte das andere Ende bündig mit den Stiften, bis es in Schritt 46 im Motor sitzt.
 
-### 41 / 110
+### 41 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32198a-19.webp" alt="32198a-19" width="72"> |
 |:---:|
@@ -1154,7 +1154,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Lege die Rückseite innen an den im Bild linken Schenkel.
 3. Halte die Zähne im Eingriff, bis die Achse in Schritt 42 das Zahnrad sichert.
 
-### 42 / 110
+### 42 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32073-71.webp" alt="32073-71" width="72"> |
 |:---:|
@@ -1182,7 +1182,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe eine 5L-Achse von der Seite des großen Zahnrads durch beide Endlöcher und das Zahnrad.
 2. Lass auf jeder Seite 1 Noppe frei.
 
-### 43 / 110
+### 43 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32271-0.webp" alt="32271-0" width="72"> |
 |:---:|
@@ -1210,7 +1210,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke den kurzen Schenkel von der Seite gegenüber dem großen Zahnrad auf die Achse.
 2. Der lange Schenkel fällt zur Spitze hin leicht ab.
 
-### 44 / 110
+### 44 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32271-0.webp" alt="32271-0" width="72"> |
 |:---:|
@@ -1238,7 +1238,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke den kurzen Schenkel von der Seite mit dem großen Zahnrad auf die Achse.
 2. Der lange Schenkel fällt zur Spitze hin leicht ab.
 
-### 45 / 110
+### 45 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32073-71.webp" alt="32073-71" width="72"> |
 |:---:|
@@ -1266,7 +1266,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die zweite 5L-Achse von der Seite des großen Zahnrads bündig durch beide Spitzen.
 2. Drehe die Antriebsachse und prüfe, ob sich beide Arme gemeinsam bewegen.
 
-### 46 / 110
+### 46 / 111
 
 ![46](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-46.png)
 
@@ -1296,7 +1296,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Rear support · Bakstøtte · Задняя опора · Heckstütze
 
-### 47 / 110
+### 47 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -1324,7 +1324,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke schwarze Stifte von hinten in die beiden äußeren Löcher unter der Motorbuchse.
 2. Das mittlere Loch bleibt frei.
 
-### 48 / 110
+### 48 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -1352,7 +1352,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke schwarze Stifte von hinten in die beiden äußeren Löcher unter der Motorbuchse.
 2. Das mittlere Loch bleibt frei.
 
-### 49 / 110
+### 49 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32525-4.webp" alt="32525-4" width="72"> |
 |:---:|
@@ -1380,7 +1380,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Hebe Kabel A über die Stiftreihe.
 2. Drücke den roten 11-Loch-Balken von hinten auf alle vier Stifte.
 
-### 50 / 110
+### 50 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6587-28.webp" alt="6587-28" width="72"> |
 |:---:|
@@ -1404,7 +1404,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Lege eine 3L-Achse mit Noppe an einem Ende auf den Tisch.
 
-### 51 / 110
+### 51 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1428,7 +1428,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe eine halbe Buchse vom Ende ohne Noppe bis an die Noppe.
 
-### 52 / 110
+### 52 / 111
 
 | <img src="../../../../../studio/guides/own/parts/4185a-71.webp" alt="4185a-71" width="72"> |
 |:---:|
@@ -1452,7 +1452,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe eine graue Seilrolle vom selben Ende bis an die halbe Buchse.
 
-### 53 / 110
+### 53 / 111
 
 ![53](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-53.png)
 
@@ -1480,7 +1480,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Schiebe die Seilrolle bis an den Balken.
 3. Halte die Noppe fest, bis du in Schritt 54–55 die zweite Rolle und die halbe Buchse aufsteckst.
 
-### 54 / 110
+### 54 / 111
 
 | <img src="../../../../../studio/guides/own/parts/4185a-71.webp" alt="4185a-71" width="72"> |
 |:---:|
@@ -1508,7 +1508,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die zweite graue Seilrolle von der rechten Roboterseite auf die Achse.
 2. Halte die Noppe fest, bis die halbe Buchse in Schritt 55 die Achse sichert.
 
-### 55 / 110
+### 55 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1538,7 +1538,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## EV3 brick · EV3-kloss · Модуль EV3 · EV3-Stein
 
-### 56 / 110
+### 56 / 111
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|
@@ -1562,7 +1562,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke die runden Enden von hinten in die mittleren Löcher über den Motorbuchsen.
 
-### 57 / 110
+### 57 / 111
 
 | <img src="../../../../../studio/guides/own/parts/42003-4.webp" alt="42003-4" width="72"> |
 |:---:|
@@ -1594,7 +1594,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Drücke sie von hinten auf die Kreuzenden.
 3. Halte sie waagerecht, bis der Balken in Schritt 61 sie verbindet.
 
-### 58 / 110
+### 58 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -1622,7 +1622,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stütze den roten Verbinder von unten ab.
 2. Drücke zwei lange Stifte von oben mit den kurzen Enden voran hinein.
 
-### 59 / 110
+### 59 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -1650,7 +1650,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stütze den roten Verbinder von unten ab.
 2. Drücke zwei lange Stifte von oben mit den kurzen Enden voran hinein.
 
-### 60 / 110
+### 60 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -1678,7 +1678,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke die kurzen Enden oben in den stehenden Rahmen.
 2. Lass das mittlere Loch frei.
 
-### 61 / 110
+### 61 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32524-0.webp" alt="32524-0" width="72"> |
 |:---:|
@@ -1706,7 +1706,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den 7-Loch-Balken von oben auf alle vier Stifte, um die hinteren Stützen zu verbinden.
 2. Jeder Stift soll eine Noppe überstehen.
 
-### 62 / 110
+### 62 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32523-0.webp" alt="32523-0" width="72"> |
 |:---:|
@@ -1734,7 +1734,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den 3-Loch-Balken von oben auf die vorderen Stifte.
 2. Lass das mittlere Loch frei.
 
-### 63 / 110
+### 63 / 111
 
 | <img src="../../../../../studio/guides/own/parts/95646-15.webp" alt="95646-15" width="72"> |
 |:---:|
@@ -1766,7 +1766,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Die nummerierten Anschlüsse zeigen zur Gabel.
 3. Halte die Kabel frei und drücke den Stein auf alle sechs Stifte.
 
-### 64 / 110
+### 64 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -1790,7 +1790,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke drei schwarze Stifte von außen in die senkrechte Reihe vorn am EV3-Stein.
 
-### 65 / 110
+### 65 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32009-0.webp" alt="32009-0" width="72"> |
 |:---:|
@@ -1818,7 +1818,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den doppelt gebogenen Balken von außen auf alle drei Stifte, langer Schenkel nach oben.
 2. Lass das untere Ende frei, damit du den EV3-Stein abheben kannst.
 
-### 66 / 110
+### 66 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -1842,7 +1842,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke drei schwarze Stifte von außen in die senkrechte Reihe vorn am EV3-Stein.
 
-### 67 / 110
+### 67 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32009-0.webp" alt="32009-0" width="72"> |
 |:---:|
@@ -1870,7 +1870,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den doppelt gebogenen Balken von außen auf alle drei Stifte, langer Schenkel nach oben.
 2. Lass das untere Ende frei, damit du den EV3-Stein abheben kannst.
 
-### 68 / 110
+### 68 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6587-28.webp" alt="6587-28" width="72"> |
 |:---:|
@@ -1898,7 +1898,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Suche rechts am Roboter den schwarzen Balken neben den USB- und SD-Anschlüssen.
 2. Schiebe die 3L-Achse von außen mit dem Ende ohne Noppe durch das oberste Kreuzloch.
 
-### 69 / 110
+### 69 / 111
 
 | <img src="../../../../../studio/guides/own/parts/95654-15.webp" alt="95654-15" width="72"> |
 |:---:|
@@ -1932,7 +1932,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Twin wheels · Tvillinghjul · Сдвоенные колёса · Zwillingsräder
 
-### 70 / 110
+### 70 / 111
 
 | <img src="../../../../../studio/guides/own/parts/44294-71.webp" alt="44294-71" width="72"> |
 |:---:|
@@ -1960,7 +1960,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe eine 7L-Achse von außen in die Mitte der linken roten Nabe.
 2. Lass 38 mm herausragen.
 
-### 71 / 110
+### 71 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1984,7 +1984,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe eine halbe Buchse von außen auf die Achse bis an die Nabe.
 
-### 72 / 110
+### 72 / 111
 
 | <img src="../../../../../studio/guides/own/parts/56145-0.webp" alt="56145-0" width="72"> |
 |:---:|
@@ -2008,7 +2008,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Lege eine schwarze Felge mit Kreuzloch auf den Tisch.
 
-### 73 / 110
+### 73 / 111
 
 | <img src="../../../../../studio/guides/own/parts/44309-0.webp" alt="44309-0" width="72"> |
 |:---:|
@@ -2036,7 +2036,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Ziehe einen Reifen über die Felge.
 2. Beide Ränder sollen gleichmäßig sitzen.
 
-### 74 / 110
+### 74 / 111
 
 ![74](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-74.png)
 
@@ -2060,7 +2060,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe das Rad von außen mit der flacheren, gerippten Seite voran auf die Achse.
 2. Schiebe es bis an die halbe Buchse.
 
-### 75 / 110
+### 75 / 111
 
 | <img src="../../../../../studio/guides/own/parts/56145-0.webp" alt="56145-0" width="72"> |
 |:---:|
@@ -2084,7 +2084,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Lege eine schwarze Felge mit Kreuzloch auf den Tisch.
 
-### 76 / 110
+### 76 / 111
 
 | <img src="../../../../../studio/guides/own/parts/44309-0.webp" alt="44309-0" width="72"> |
 |:---:|
@@ -2112,7 +2112,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Ziehe einen Reifen über die Felge.
 2. Beide Ränder sollen gleichmäßig sitzen.
 
-### 77 / 110
+### 77 / 111
 
 ![77](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-77.png)
 
@@ -2136,7 +2136,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe das zweite Rad von außen mit der flacheren, gerippten Seite voran auf die Achse.
 2. Lass auf der Achse gerade Platz für eine halbe Buchse.
 
-### 78 / 110
+### 78 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -2164,7 +2164,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke die halbe Buchse von außen bündig aufs Achsende.
 2. Prüfe, ob die Reifen voneinander und vom Gehäuse frei bleiben.
 
-### 79 / 110
+### 79 / 111
 
 | <img src="../../../../../studio/guides/own/parts/44294-71.webp" alt="44294-71" width="72"> |
 |:---:|
@@ -2192,7 +2192,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe eine 7L-Achse von außen in die Mitte der rechten roten Nabe.
 2. Lass 38 mm herausragen.
 
-### 80 / 110
+### 80 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -2216,7 +2216,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe eine halbe Buchse von außen auf die Achse bis an die Nabe.
 
-### 81 / 110
+### 81 / 111
 
 | <img src="../../../../../studio/guides/own/parts/56145-0.webp" alt="56145-0" width="72"> |
 |:---:|
@@ -2240,7 +2240,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Lege eine schwarze Felge mit Kreuzloch auf den Tisch.
 
-### 82 / 110
+### 82 / 111
 
 | <img src="../../../../../studio/guides/own/parts/44309-0.webp" alt="44309-0" width="72"> |
 |:---:|
@@ -2268,7 +2268,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Ziehe einen Reifen über die Felge.
 2. Beide Ränder sollen gleichmäßig sitzen.
 
-### 83 / 110
+### 83 / 111
 
 ![83](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-83.png)
 
@@ -2292,7 +2292,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe das Rad von außen mit der flacheren, gerippten Seite voran auf die Achse.
 2. Schiebe es bis an die halbe Buchse.
 
-### 84 / 110
+### 84 / 111
 
 | <img src="../../../../../studio/guides/own/parts/56145-0.webp" alt="56145-0" width="72"> |
 |:---:|
@@ -2316,7 +2316,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Lege eine schwarze Felge mit Kreuzloch auf den Tisch.
 
-### 85 / 110
+### 85 / 111
 
 | <img src="../../../../../studio/guides/own/parts/44309-0.webp" alt="44309-0" width="72"> |
 |:---:|
@@ -2344,7 +2344,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Ziehe einen Reifen über die Felge.
 2. Beide Ränder sollen gleichmäßig sitzen.
 
-### 86 / 110
+### 86 / 111
 
 ![86](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-86.png)
 
@@ -2368,7 +2368,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe das zweite Rad von außen mit der flacheren, gerippten Seite voran auf die Achse.
 2. Lass auf der Achse gerade Platz für eine halbe Buchse.
 
-### 87 / 110
+### 87 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -2398,7 +2398,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Front rail · Frontbjelke · Передняя балка · Frontleiste
 
-### 88 / 110
+### 88 / 111
 
 | <img src="../../../../../studio/guides/own/parts/40490-0.webp" alt="40490-0" width="72"> |
 |:---:|
@@ -2430,7 +2430,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Auf jeder Seite stehen zwei Löcher über den Rahmen hinaus.
 3. Halte den Balken fest, bis ihn die Stifte in Schritt 89 sichern.
 
-### 89 / 110
+### 89 / 111
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -2458,7 +2458,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Zähle von jedem Ende drei Löcher ab.
 2. Schiebe die langen Enden der blauen Stifte von vorn durch den Balken in den Rahmen.
 
-### 90 / 110
+### 90 / 111
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -2482,7 +2482,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke von vorn je einen schwarzen Stift direkt außen neben den blauen.
 
-### 91 / 110
+### 91 / 111
 
 | <img src="../../../../../studio/guides/own/parts/42003-4.webp" alt="42003-4" width="72"> |
 |:---:|
@@ -2510,7 +2510,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Richte die Kreuzlöcher der roten Verbinder nach innen, damit das Kabel Platz hat.
 2. Drücke die Verbinder von vorn auf die Stiftpaare.
 
-### 92 / 110
+### 92 / 111
 
 | <img src="../../../../../studio/guides/own/parts/32062-4.webp" alt="32062-4" width="72"> |
 |:---:|
@@ -2540,7 +2540,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Cables · Kabler · Кабели · Kabel
 
-### 93 / 110
+### 93 / 111
 
 ![93](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-93.png)
 
@@ -2564,7 +2564,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Führe das Kabel des mittleren Motors über den roten Heckbalken.
 2. Lege eine Schlaufe hinter dem EV3 und stecke den Stecker von hinten in A, Lasche nach oben.
 
-### 94 / 110
+### 94 / 111
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -2592,7 +2592,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke ein 25-cm-Kabel von hinten in den linken Antriebsmotor, bis die Lasche oben einrastet.
 2. Das freie Ende kommt in Schritt 95 in Anschluss B.
 
-### 95 / 110
+### 95 / 111
 
 ![95](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-95.png)
 
@@ -2616,7 +2616,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Führe das Kabel des linken Motors in einer Schlaufe nach oben zu B.
 2. Stecke den Stecker von hinten mit der Lasche nach oben ein.
 
-### 96 / 110
+### 96 / 111
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -2644,7 +2644,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke ein 25-cm-Kabel von hinten in den rechten Antriebsmotor, bis die Lasche oben einrastet.
 2. Das freie Ende kommt in Schritt 97 in Anschluss C.
 
-### 97 / 110
+### 97 / 111
 
 ![97](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-97.png)
 
@@ -2668,7 +2668,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Führe das Kabel des rechten Motors hinter den anderen Schlaufen zu C.
 2. Stecke den Stecker von hinten mit der Lasche nach oben ein.
 
-### 98 / 110
+### 98 / 111
 
 ![98](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-98.png)
 
@@ -2692,7 +2692,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke das Kabel des Farbsensors von vorn in Anschluss 3, bis die Lasche oben einrastet.
 2. Die Schlaufe bleibt über Reifen und Gabel.
 
-### 99 / 110
+### 99 / 111
 
 | <img src="../../../../../studio/guides/own/parts/11146-0.webp" alt="11146-0" width="72"> |
 |:---:|
@@ -2720,7 +2720,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke ein 35-cm-Kabel von hinten in den Infrarotsensor, bis die Lasche oben einrastet.
 2. Das freie Ende kommt in Schritt 100 in Anschluss 4.
 
-### 100 / 110
+### 100 / 111
 
 ![100](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-100.png)
 
@@ -2744,7 +2744,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Führe das Kabel außen unter den Augen entlang.
 2. Stecke den Stecker von vorn in Anschluss 4, bis die Lasche oben einrastet.
 
-### 101 / 110
+### 101 / 111
 
 ![101](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-101.png)
 
@@ -2774,7 +2774,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
-### 102 / 110
+### 102 / 111
 
 ![102](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-102.png)
 
@@ -2802,7 +2802,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. AA-Wechsel → hol dir einen Helfer, schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.
 3. Nutze 103–106 nur für Kabel, die spannen.
 
-### 103 / 110
+### 103 / 111
 
 ![103](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-103.png)
 
@@ -2826,7 +2826,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Nur wenn Kabel 3 spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.
 2. Lass Kabel 4 an beiden Enden eingesteckt.
 
-### 104 / 110
+### 104 / 111
 
 ![104](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-104.png)
 
@@ -2850,7 +2850,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Nur wenn Kabel C spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.
 2. Lass das andere Ende in der Buchse des rechten Fahrmotors.
 
-### 105 / 110
+### 105 / 111
 
 ![105](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-105.png)
 
@@ -2874,7 +2874,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Nur wenn Kabel B spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.
 2. Lass das andere Ende in der Buchse des linken Fahrmotors.
 
-### 106 / 110
+### 106 / 111
 
 ![106](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-106.png)
 
@@ -2898,37 +2898,65 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Nur wenn Kabel A spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.
 2. Lass das andere Ende in der Buchse des Gabelmotors.
 
-### 107 / 110
+### 107 / 111
 
 ![107](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-107.png)
 
 **EN**
 
-1. Turn the robot upside down. Lay the EV3 screen down on a box or book at least 3 cm high. The infrared sensor must hang over the edge.
-2. Keep a hand on the EV3 and the cables free. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 110.
+1. Put a box or book at least 3 cm high on the table.
+2. Turn the robot upside down. Lay the EV3 on the box, screen down.
+3. Let the infrared sensor and its cable hang over the edge.
+
+**NB**
+
+1. Legg en eske eller bok som er minst 3 cm høy på bordet.
+2. Snu roboten opp ned. Legg EV3 på esken med skjermen ned.
+3. La IR-sensoren og kabelen dens henge utenfor kanten.
+
+**RU**
+
+1. Положите на стол коробку или книгу толщиной не меньше 3 см.
+2. Переверните робота. Положите EV3 на коробку экраном вниз.
+3. ИК-датчик и его кабель должны свисать за край.
+
+**DE**
+
+1. Lege eine Schachtel oder ein Buch auf den Tisch, mindestens 3 cm hoch.
+2. Drehe den Roboter um. Lege den EV3 mit dem Display nach unten darauf.
+3. Lass den Infrarotsensor und sein Kabel über die Kante hängen.
+
+### 108 / 111
+
+![108](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-108.png)
+
+**EN**
+
+1. Keep a hand on the EV3 and the cables free.
+2. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 111.
 3. If a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again.
 
 **NB**
 
-1. Snu roboten opp ned. Legg EV3 med skjermen ned på en eske eller bok som er minst 3 cm høy. IR-sensoren skal henge utenfor kanten.
-2. Hold en hånd på EV3 og kablene fri. Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 110.
+1. Hold en hånd på EV3 og kablene fri.
+2. Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 111.
 3. Strammes en kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen.
 
 **RU**
 
-1. Переверните робота. Положите EV3 экраном вниз на коробку или книгу толщиной не меньше 3 см. ИК-датчик должен висеть за краем.
-2. Придерживайте EV3 рукой и не прижимайте кабели. Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 110.
+1. Придерживайте EV3 рукой и не прижимайте кабели.
+2. Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 111.
 3. Кабель натянулся? Опустите шасси. Отсоедините только этот штекер (103–106) и повторите.
 
 **DE**
 
-1. Drehe den Roboter um. Lege den EV3 mit dem Display nach unten auf eine Schachtel oder ein Buch, mindestens 3 cm hoch. Der Infrarotsensor muss über die Kante ragen.
-2. Halte den EV3 mit einer Hand fest und die Kabel frei. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.
+1. Halte den EV3 mit einer Hand fest und die Kabel frei.
+2. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 111.
 3. Spannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut.
 
-### 108 / 110
+### 109 / 111
 
-![108](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-108.png)
+![109](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-109.png)
 
 **EN**
 
@@ -2954,9 +2982,9 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Schiebe den Deckel seitlich zwischen EV3 und Fahrgestell heraus.
 3. Nimm alle sechs alten AA-Zellen heraus.
 
-### 109 / 110
+### 110 / 111
 
-![109](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-109.png)
+![110](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
 
 **EN**
 
@@ -2982,9 +3010,9 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Oder setze sechs neue AA-Zellen nach + und − ein und schiebe den Deckel seitlich ein.
 3. Drücke nach unten, bis beide Rasten einrasten.
 
-### 110 / 110
+### 111 / 111
 
-![110](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
+![111](../../../../../studio/guides/lessons/cad-tracked/flipper-sumo-step-111.png)
 
 **EN**
 

@@ -1172,19 +1172,19 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett forfra.*
 
-1. Snu roboten opp ned. Legg EV3 med skjermen ned på en eske eller bok som er minst 3 cm høy. IR-sensoren skal henge utenfor kanten.
-2. Hold en hånd på EV3 og kablene fri. Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 110.
-3. Strammes en kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen.
+1. Legg en eske eller bok som er minst 3 cm høy på bordet.
+2. Snu roboten opp ned. Legg EV3 på esken med skjermen ned.
+3. La IR-sensoren og kabelen dens henge utenfor kanten.
 
 ![Trinn 107](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-107.png)
 
 ### Trinn 108
 
-*Sett fra robotens venstre side.*
+*Sett forfra.*
 
-1. Trykk inn begge låsene. Løft lokket ca. 5 cm forbi de svarte sidebjelkene.
-2. Skyv lokket sidelengs ut mellom EV3 og understellet.
-3. Ta ut alle seks gamle AA-batteriene.
+1. Hold en hånd på EV3 og kablene fri.
+2. Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 111.
+3. Strammes en kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen.
 
 ![Trinn 108](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-108.png)
 
@@ -1192,13 +1192,23 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett fra robotens venstre side.*
 
-1. Skyv batteripakken inn fra siden med kontakten ved portene med tall.
-2. Eller sett i seks nye AA-batterier etter + og − og skyv lokket inn fra siden.
-3. Trykk ned til begge låsene klikker.
+1. Trykk inn begge låsene. Løft lokket ca. 5 cm forbi de svarte sidebjelkene.
+2. Skyv lokket sidelengs ut mellom EV3 og understellet.
+3. Ta ut alle seks gamle AA-batteriene.
 
 ![Trinn 109](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-109.png)
 
 ### Trinn 110
+
+*Sett fra robotens venstre side.*
+
+1. Skyv batteripakken inn fra siden med kontakten ved portene med tall.
+2. Eller sett i seks nye AA-batterier etter + og − og skyv lokket inn fra siden.
+3. Trykk ned til begge låsene klikker.
+
+![Trinn 110](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
+
+### Trinn 111
 
 *Sett forfra.*
 
@@ -1206,4 +1216,4 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 2. Trykk delene sammen. Sett roboten på hjulene.
 3. Sett inn løse plugger med låsetappen opp. A–C bakfra, 3 forfra. Sjekk mot 101.
 
-![Trinn 110](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-110.png)
+![Trinn 111](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-111.png)

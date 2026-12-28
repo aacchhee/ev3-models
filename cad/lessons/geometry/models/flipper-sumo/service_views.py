@@ -1,5 +1,6 @@
 """Draw reversible battery service poses from the completed Flipper SumoBot."""
 import argparse
+import json
 from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
@@ -42,6 +43,13 @@ def lead_ends(plan, parts):
     return routes, flat
 
 
+def stand(low, high):
+    """The box or book under the EV3, as LDraw lines."""
+    corner = np.array([[(low, high)[bit][axis] for axis, bit in enumerate(np.unravel_index(i, (2, 2, 2)))] for i in range(8)])
+    faces = [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)]
+    return ["4 19 " + " ".join(f"{v:g}" for v in corner[list(face)].ravel()) for face in faces]
+
+
 def mouth(plug):
     matrix = np.reshape(plug[3], (3, 3))
     axis = matrix[:, 2]
@@ -66,7 +74,9 @@ def pose(plan, parts, step):
     def arrow(a, b):
         return [a, b] if spec["out"] else [b, a]
 
-    if mode == "charging":
+    if mode == "turn":
+        yield dict(eye=eye, full=[*routed(list(parts.values()), "ABC34"), ["cord-box", 0]], inverted=True)
+    elif mode == "charging":
         # The centre of the barrel in 95656 (11186) is 13 LDU above the pack origin.
         socket = [41, -197, 0]
         rows = routed(list(parts.values()), "ABC34")
@@ -143,6 +153,9 @@ def main():
         routes[key + "-lift"] = route
         flat[key + "-lift"] = dict(plan["flat"][key], offsets=[[0, 0, 0], plan["service"]["lift"]])
     add_routes(source, plan["routes"] | routes, None, parts, plan["flat"] | flat)
+    data = json.loads(source.read_bytes())
+    data["cord-box.dat"] = stand(*plan["service"]["box"])
+    source.write_text(json.dumps(data, separators=(",", ":")), encoding="utf8")
     with TemporaryDirectory() as tmp:
         jobs, extra, trays = [], {}, {}
         for n, step in enumerate(plan["steps"], 1):

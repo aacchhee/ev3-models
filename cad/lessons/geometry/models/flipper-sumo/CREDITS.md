@@ -54,7 +54,7 @@ python "$model/check_build.py" "$out"
 python tools/routine-check/routine.py "$out/order.ldr" "$out/reader.json" --library ldraw/used-parts.zip --sets 31313
 ```
 
-[service_views.py](service_views.py) adds an enlarged underside to a fresh step 63 and draws the nine optional steps from the service poses. For a single service drawing, pass its number with `--only` to this script. The service steps consume no new parts.
+[service_views.py](service_views.py) adds an enlarged underside to a fresh step 63 and draws the ten optional steps from the service poses. For a single service drawing, pass its number with `--only` to this script. The service steps consume no new parts.
 
 To redraw just step 101, add `--only ready` to the full drawing command, then run [fork_views.py](fork_views.py) once on that fresh output. It uses the same drawing library and cable geometry. The `fork` entry in plan.json specifies the side camera, drive and lift groups, pivot and motor turn. The two side views share a pivot and grid scale of one stud per square. The angles show the unloaded fork’s travel from its starting position. A 25° reverse turn of the motor rotates the hub, axle, pinion and half bush. The 20-tooth gear, axle, fork arms and tip axle turn together by 15°. The frame, plugs and cables stay fixed.
 
