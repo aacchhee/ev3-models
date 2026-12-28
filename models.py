@@ -301,7 +301,7 @@ class GyroBoy(Mechanism):
     roles = GYRO_BOY
 
     def _sensor_port(self, method, port, default):
-        # The unconfigured lesson also uses the colour sensor on the left arm.
+        # The unconfigured lesson also uses the colour sensor on the right arm.
         if port is None and method in ("color", "rgb", "reflection"):
             return self.roles["color"]
         if port is None and method == "pressed":
