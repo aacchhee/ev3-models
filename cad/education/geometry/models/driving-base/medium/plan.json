@@ -218,7 +218,7 @@
       "text": [
         ["Press on the knob wheel.", "Turn the four knobs to form an X."],
         ["Sett på knasthjulet.", "Drei de fire knastene til en X."],
-        ["Наденьте шестерню.", "Поверните четыре зубца буквой X."],
+        ["Наденьте кулачковое колесо.", "Поверните четыре кулачка буквой X."],
         ["Drücke das Knopfrad auf.", "Drehe die vier Knöpfe in eine X-Stellung."]
       ],
       "eye": [0.47, -0.45, 1],
@@ -530,7 +530,7 @@
       "text": [
         ["Slide the second knob wheel onto the black axle.", "Leave one stud free at the tip."],
         ["Tre det andre knasthjulet på den svarte akselen.", "La én knott stå fri ytterst."],
-        ["Наденьте вторую шестерню на чёрную ось.", "Оставьте на конце длину в один модуль."],
+        ["Наденьте второе кулачковое колесо на чёрную ось.", "Оставьте на конце длину в один модуль."],
         ["Schiebe das zweite Knopfrad auf die schwarze Achse.", "Lass am Ende eine Noppe frei."]
       ],
       "eye": [-1, -0.57, 0.85],
@@ -566,7 +566,7 @@
       "text": [
         ["Set one knob between two motor knobs.", "Slide the black axle one stud into the red sleeve."],
         ["Legg én knast mellom to på motoren.", "Skyv den svarte akselen én knott inn i den røde hylsen."],
-        ["Поместите зубец между двумя зубцами ведущей шестерни.", "Вставьте чёрную ось в красную муфту на один модуль."],
+        ["Поместите кулачок между двумя кулачками колеса на моторе.", "Вставьте чёрную ось в красную муфту на один модуль."],
         ["Setze einen Knopf zwischen zwei Knöpfe am Motor.", "Schiebe die schwarze Achse eine Noppe tief in die rote Hülse."]
       ],
       "eye": [-0.7, -0.7, 1],
@@ -726,7 +726,7 @@
       "text": [
         ["Add the other half bush.", "Turn the knob wheels gently to check the mesh."],
         ["Sett på den andre halvforingen.", "Drei knasthjulene forsiktig og sjekk inngrepet."],
-        ["Наденьте вторую полувтулку.", "Осторожно поверните шестерни и проверьте зацепление."],
+        ["Наденьте вторую полувтулку.", "Осторожно поверните кулачковые колёса и проверьте зацепление."],
         ["Stecke den zweiten halben Stopper auf.", "Drehe die Knopfräder vorsichtig und prüfe den Eingriff."]
       ],
       "eye": [-1, -0.57, 0.85],
@@ -745,7 +745,7 @@
       "text": [
         ["Slide the short end onto the axle.", "Turn the knob wheel gently until the long section points forwards, parallel to the motor."],
         ["Tre den korte enden på akselen.", "Drei knasthjulet forsiktig til den lange armen peker fremover, parallelt med motoren."],
-        ["Наденьте короткое плечо на ось.", "Осторожно поверните шестерню, чтобы длинное плечо смотрело вперёд параллельно мотору."],
+        ["Наденьте короткое плечо на ось.", "Осторожно поверните кулачковое колесо, чтобы длинное плечо смотрело вперёд параллельно мотору."],
         ["Schiebe das kurze Ende auf die Achse.", "Drehe das Knopfrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."]
       ],
       "eye": [-1, -0.57, 0.85],
@@ -981,9 +981,9 @@
       "id": "medium-08",
       "refs": [],
       "text": [
-        ["With the EV3 off, bring the plug up behind the white brace.", "Connect it to port A.", "Keep the cable clear of the tyre and knob wheels."],
+        ["Switch off the EV3 and bring the plug up behind the white brace.", "Connect it to port A.", "Keep the cable clear of the tyre and knob wheels."],
         ["Slå av EV3 og før pluggen opp bak det hvite staget.", "Koble den til port A.", "Hold kabelen unna dekket og knasthjulene."],
-        ["Выключите EV3 и поднимите штекер за белой распоркой.", "Вставьте его в порт A.", "Отведите кабель от шины и шестерён."],
+        ["Выключите EV3 и поднимите штекер за белой распоркой.", "Вставьте его в порт A.", "Отведите кабель от шины и кулачковых колёс."],
         ["Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.", "Stecke ihn in Anschluss A.", "Halte das Kabel von Reifen und Knopfrädern fern."]
       ],
       "eye": [-1, -0.57, 0.85],

@@ -271,7 +271,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 148 · [PDF page 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=20)
 
-1. With the EV3 off, bring the plug up behind the white brace.
+1. Switch off the EV3 and bring the plug up behind the white brace.
 2. Connect it to port A.
 3. Keep the cable clear of the tyre and knob wheels.
 

@@ -1329,7 +1329,7 @@
       "text": [
         ["Face ports A–D towards the forks.", "Lower the EV3 onto all four pins."],
         ["Vend portene A–D mot gaflene.", "Senk EV3 på alle fire pinnene."],
-        ["Поверните порты A–D к вилкам.", "Опустите EV3 на четыре штифта."],
+        ["Поверните порты A–D к вилкам.", "Опустите EV3 на все четыре штифта."],
         ["Richte die Anschlüsse A–D zu den Gabeln.", "Senke den EV3 auf alle vier Stifte."]
       ],
       "eye": [-1, -0.57, 0.85],

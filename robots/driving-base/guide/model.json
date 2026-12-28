@@ -639,7 +639,7 @@
       "text": [
         "Face ports A–D towards the forks.\nLower the EV3 onto all four pins.",
         "Vend portene A–D mot gaflene.\nSenk EV3 på alle fire pinnene.",
-        "Поверните порты A–D к вилкам.\nОпустите EV3 на четыре штифта.",
+        "Поверните порты A–D к вилкам.\nОпустите EV3 на все четыре штифта.",
         "Richte die Anschlüsse A–D zu den Gabeln.\nSenke den EV3 auf alle vier Stifte."
       ],
       "parts": "",
@@ -777,10 +777,10 @@
     },
     {
       "text": [
-        "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two studs outside.",
-        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
-        "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
-        "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
+        "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two hole spacings outside.",
+        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to hullavstander stikke ut.",
+        "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nСнаружи ось выступает на два шага отверстий.",
+        "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Lochabstände überstehen."
       ],
       "parts": "4519-71:1 60483-0:1",
       "optional": 1,
@@ -857,10 +857,10 @@
     },
     {
       "text": [
-        "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two studs outside.",
-        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to knotter stikke ut.",
-        "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nОставьте снаружи длину в два модуля.",
-        "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Noppen überstehen."
+        "Choose one position for this colour sensor mount.\nSlide the axle into the cross hole.\nLeave two hole spacings outside.",
+        "Velg én stilling for denne holderen til fargesensoren.\nTre akselen inn i krysshullet.\nLa to hullavstander stikke ut.",
+        "Выберите одно положение крепления датчика цвета.\nВставьте ось в крестовое отверстие.\nСнаружи ось выступает на два шага отверстий.",
+        "Wähle eine Position für diese Farbsensorhalterung.\nSchiebe die Achse ins Kreuzloch.\nLass zwei Lochabstände überstehen."
       ],
       "parts": "4519-71:1 60483-0:1",
       "optional": 2,
@@ -1316,7 +1316,7 @@
       "text": [
         "Press on the knob wheel.\nTurn the four knobs to form an X.",
         "Sett på knasthjulet.\nDrei de fire knastene til en X.",
-        "Наденьте шестерню.\nПоверните четыре зубца буквой X.",
+        "Наденьте кулачковое колесо.\nПоверните четыре кулачка буквой X.",
         "Drücke das Knopfrad auf.\nDrehe die vier Knöpfe in eine X-Stellung."
       ],
       "parts": "32072-0:1",
@@ -1459,7 +1459,7 @@
       "text": [
         "Slide the second knob wheel onto the black axle.\nLeave one stud free at the tip.",
         "Tre det andre knasthjulet på den svarte akselen.\nLa én knott stå fri ytterst.",
-        "Наденьте вторую шестерню на чёрную ось.\nОставьте на конце длину в один модуль.",
+        "Наденьте второе кулачковое колесо на чёрную ось.\nОставьте на конце длину в один модуль.",
         "Schiebe das zweite Knopfrad auf die schwarze Achse.\nLass am Ende eine Noppe frei."
       ],
       "parts": "3706-0:1 32072-0:1",
@@ -1470,7 +1470,7 @@
       "text": [
         "Set one knob between two motor knobs.\nSlide the black axle one stud into the red sleeve.",
         "Legg én knast mellom to på motoren.\nSkyv den svarte akselen én knott inn i den røde hylsen.",
-        "Поместите зубец между двумя зубцами ведущей шестерни.\nВставьте чёрную ось в красную муфту на один модуль.",
+        "Поместите кулачок между двумя кулачками колеса на моторе.\nВставьте чёрную ось в красную муфту на один модуль.",
         "Setze einen Knopf zwischen zwei Knöpfe am Motor.\nSchiebe die schwarze Achse eine Noppe tief in die rote Hülse."
       ],
       "parts": "",
@@ -1547,7 +1547,7 @@
       "text": [
         "Add the other half bush.\nTurn the knob wheels gently to check the mesh.",
         "Sett på den andre halvforingen.\nDrei knasthjulene forsiktig og sjekk inngrepet.",
-        "Наденьте вторую полувтулку.\nОсторожно поверните шестерни и проверьте зацепление.",
+        "Наденьте вторую полувтулку.\nОсторожно поверните кулачковые колёса и проверьте зацепление.",
         "Stecke den zweiten halben Stopper auf.\nDrehe die Knopfräder vorsichtig und prüfe den Eingriff."
       ],
       "parts": "32123a-14:1",
@@ -1558,7 +1558,7 @@
       "text": [
         "Slide the short end onto the axle.\nTurn the knob wheel gently until the long section points forwards, parallel to the motor.",
         "Tre den korte enden på akselen.\nDrei knasthjulet forsiktig til den lange armen peker fremover, parallelt med motoren.",
-        "Наденьте короткое плечо на ось.\nОсторожно поверните шестерню, чтобы длинное плечо смотрело вперёд параллельно мотору.",
+        "Наденьте короткое плечо на ось.\nОсторожно поверните кулачковое колесо, чтобы длинное плечо смотрело вперёд параллельно мотору.",
         "Schiebe das kurze Ende auf die Achse.\nDrehe das Knopfrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."
       ],
       "parts": "32009-15:1",
@@ -1688,9 +1688,9 @@
     },
     {
       "text": [
-        "With the EV3 off, bring the plug up behind the white brace.\nConnect it to port A.\nKeep the cable clear of the tyre and knob wheels.",
+        "Switch off the EV3 and bring the plug up behind the white brace.\nConnect it to port A.\nKeep the cable clear of the tyre and knob wheels.",
         "Slå av EV3 og før pluggen opp bak det hvite staget.\nKoble den til port A.\nHold kabelen unna dekket og knasthjulene.",
-        "Выключите EV3 и поднимите штекер за белой распоркой.\nВставьте его в порт A.\nОтведите кабель от шины и шестерён.",
+        "Выключите EV3 и поднимите штекер за белой распоркой.\nВставьте его в порт A.\nОтведите кабель от шины и кулачковых колёс.",
         "Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.\nStecke ihn in Anschluss A.\nHalte das Kabel von Reifen und Knopfrädern fern."
       ],
       "parts": "",
