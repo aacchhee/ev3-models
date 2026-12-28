@@ -13,9 +13,9 @@ ROOT = HERE.parents[4]
 EXPORT = ROOT / "build/triple-check/review/triple-torque"
 sys.path[:0] = [str(HERE.parent), str(ROOT / "cad"), str(ROOT / "tools/routine-check")]
 from buildsteps import piece, plug
-from connections import Library
+from connections import Library, placed
 from count_guide import short, steps
-from lesson import check_leads
+from lesson import check_leads, lead, loose
 from sight import scene
 from step_plan import load, part_rows
 
@@ -88,7 +88,7 @@ def ev3_plug(brick, key):
     return ["933c01", 0, position, rotation.ravel()]
 
 
-def cables(plan, parts, meshes, shell):
+def cables(plan, parts, meshes, lib):
     """Both plugs of each lead sit in their sockets and the drawn cable fits."""
     indexed = {i-1: row for i, row in parts.items()}
     for key, device, start, end, length in LEADS:
@@ -98,12 +98,38 @@ def cables(plan, parts, meshes, shell):
             require(list(actual[:2]) == expected[:2] and all(
                 np.allclose(actual[i], expected[i], atol=.001) for i in (2, 3)), f"Seat plug {ref} at {socket}")
         require(plan["routes"][key]["plugs"] == [start, end] and plan["routes"][key]["cm"] == length, f"Lead {key}")
-    solids = [mesh for ref, mesh in meshes.items() if parts[ref][0] != "933c01"]
-    check_leads([key for key, *_ in LEADS], plan, parts, solids, shell)
-    # The range sensor's lead is plugged in before the brick is there, and its other end lies loose.
-    require(plan["routes"]["loose-4"]["plugs"] == [13], "Lead loose-4")
-    placed = [mesh for ref, mesh in meshes.items() if parts[ref][0] != "933c01" and ref != 5]
-    check_leads(["loose-4"], plan, parts, placed, shell)
+    shell = lib.triangles("933c01.dat")
+    chassis = [mesh for ref, mesh in meshes.items() if parts[ref][0] != "933c01" and ref != 5]
+    # Both versions of the brick occupy the same mounting holes. Include the
+    # union of their surfaces in each distance check, including during service.
+    _, _, at, turn = parts[5]
+    rechargeable = lib.triangles("95646c01.dat") @ np.reshape(turn, (3, 3)).T + at
+    brick = np.concatenate([meshes[5], rechargeable])
+    clearance = (meshes[99][:, :, 1].max() - rechargeable[:, :, 1].max()) * .4
+    require(clearance > 0, "Rechargeable battery touches the floor")
+    print(f"Rechargeable battery {clearance:.1f} mm above tyre contact plane")
+    check_leads([key for key, *_ in LEADS], plan, parts, [*chassis, brick], shell)
+
+    # At step 86 the loop and its loose plug must stay forward of the entire
+    # brick as it comes down, not just clear of it in the exploded picture.
+    route = plan["routes"]["loose-4"]
+    require(route["plugs"] == [13], "Lead loose-4")
+    _, rings, plugs = lead(route, parts, loose(plan["routeEnds"]["loose-4"]))
+    gap = (min(rings[:, :, 0].min(), placed(shell, plugs[1])[:, :, 0].min()) - brick[:, :, 0].max()) * .4
+    require(gap > .5, "Move the loose ultrasonic lead forward to clear the descending EV3")
+    print(f"Loose lead {gap:.1f} mm ahead of the EV3 throughout insertion")
+    check_leads(["loose-4"], plan, parts, [*chassis, brick], shell)
+
+    service = plan["steps"][-1]
+    (group, shift, *_), = service["off"]
+    require(set(group) == {5, *(end for _, _, _, end, _ in LEADS)} and shift == [0, -160, 0],
+            "Lift just the EV3 with the six plugs")
+    for key, _, start, end, length in LEADS:
+        route = plan["routes"]["lifted-" + key]
+        require(route["plugs"] == [start, end] and route["cm"] == length
+                and route["moves"] == [[0, 0, 0], shift], f"Check service cable {key}")
+    require(set(service["routes"]) == {"lifted-" + key for key, *_ in LEADS}, "Show all six cables")
+    check_leads(service["routes"], plan, parts, [*chassis, brick + shift], shell)
 
 
 def gear_gap(pin, wheel):
@@ -201,7 +227,7 @@ def main():
     meshes = {i: lib.triangles(p+".dat") @ np.reshape(m, (3, 3)).T + pos
               for i, (p, _, pos, m) in parts.items()}
     transmission(parts, meshes)
-    cables(plan, parts, meshes, lib.triangles("933c01.dat"))
+    cables(plan, parts, meshes, lib)
     sweep(parts, meshes)
 
 

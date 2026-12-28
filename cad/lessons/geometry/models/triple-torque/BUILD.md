@@ -48,7 +48,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Lift motor · Løftemotor · Мотор подъёмника · Hubmotor
 
-### 1 / 93
+### 1 / 94
 
 | <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> |
 |:---:|
@@ -76,7 +76,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Nimm den ersten von drei großen Motoren.
 2. Halte die rote Nabe vorn oben.
 
-### 2 / 93
+### 2 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -86,25 +86,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the long ends through the two outer holes of the lower tab.
+1. From the left, push the pins through the two outer holes of the lower tab, long ends first.
 2. Leave one stud on each side.
 
 **NB**
 
-1. Skyv de lange endene gjennom de to ytterste hullene i den nedre tappen.
+1. Skyv pinnene inn fra venstre gjennom de to ytterste hullene i den nedre tappen, med de lange endene først.
 2. La én knott stikke ut på hver side.
 
 **RU**
 
-1. Вставьте длинные концы в крайние отверстия нижнего выступа.
+1. Слева вставьте штифты длинными концами вперёд в крайние отверстия нижнего выступа.
 2. С каждой стороны оставьте по одному делению.
 
 **DE**
 
-1. Schiebe die langen Enden durch die äußeren Löcher der unteren Lasche.
+1. Schiebe die Stifte von links durch die beiden äußeren Löcher der unteren Lasche, die langen Enden zuerst.
 2. Lass auf beiden Seiten je eine Noppe überstehen.
 
-### 3 / 93
+### 3 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32009-0.webp" alt="32009-0" width="72"> |
 |:---:|
@@ -136,7 +136,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Zähle von hinten und nutze Loch 2 und 4.
 3. Das kurze Ende zeigt nach oben.
 
-### 4 / 93
+### 4 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32009-0.webp" alt="32009-0" width="72"> |
 |:---:|
@@ -170,7 +170,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Left fork · Venstre gaffel · Левая вилка · Linke Gabel
 
-### 5 / 93
+### 5 / 94
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|:---:|
@@ -181,28 +181,28 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Turn the hub so its top hole leans slightly back.
-2. Put one blue pin round end first at the top and the other cross end first in the centre.
+2. From the left, push one blue pin round end first into the top hole and the other cross end first into the centre.
 3. Add the black pin below.
 
 **NB**
 
 1. Vri navet slik at det øverste hullet heller litt bakover.
-2. Sett den blå runde enden øverst og den blå akselenden i midten.
+2. Fra venstre trykker du den runde blå enden inn øverst og den blå akselenden inn i midten.
 3. Sett den svarte pinnen nederst.
 
 **RU**
 
 1. Поверните ступицу так, чтобы верхнее отверстие сместилось немного назад.
-2. Вставьте синий круглый конец сверху, а синий крестовой — в центр.
+2. Слева вставьте круглый конец синего штифта в верхнее отверстие, а крестовой конец второго штифта в центр.
 3. Вставьте чёрный штифт снизу.
 
 **DE**
 
 1. Drehe die Nabe, bis das obere Loch leicht nach hinten versetzt ist.
-2. Stecke das runde blaue Ende oben und das blaue Achsende in die Mitte.
+2. Stecke von links das runde blaue Ende ins obere Loch und das blaue Achsende in die Mitte.
 3. Setze den schwarzen Stift unten ein.
 
-### 6 / 93
+### 6 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32271-0.webp" alt="32271-0" width="72"> |
 |:---:|
@@ -230,7 +230,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den kurzen Schenkel des Winkelbalkens auf alle drei Stifte.
 2. Der lange Schenkel fällt nach vorn ab.
 
-### 7 / 93
+### 7 / 94
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -241,24 +241,24 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Leave the end cross free.
-2. Fill the next three holes with black pins.
+2. Push the black pins into the next three holes from the outside.
 
 **NB**
 
 1. La krysset i enden være ledig.
-2. Sett svarte pinner i de tre neste hullene.
+2. Trykk de svarte pinnene inn i de neste tre hullene fra utsiden.
 
 **RU**
 
 1. Оставьте крайнее крестовое отверстие свободным.
-2. Вставьте чёрные штифты в следующие три отверстия.
+2. Вставьте чёрные штифты снаружи в следующие три отверстия.
 
 **DE**
 
 1. Lass das Kreuzloch am Ende frei.
-2. Stecke schwarze Stifte in die nächsten drei Löcher.
+2. Drücke die schwarzen Stifte von außen in die nächsten drei Löcher.
 
-### 8 / 93
+### 8 / 94
 
 | <img src="../../../../../studio/guides/own/parts/40490-0.webp" alt="40490-0" width="72"> |
 |:---:|
@@ -282,7 +282,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke die ersten drei Löcher des 9er-Balkens auf die Stifte.
 
-### 9 / 93
+### 9 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32062-4.webp" alt="32062-4" width="72"> |
 |:---:|
@@ -292,23 +292,23 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Press the short red axle through both beams until flush.
+1. From outside, press the short red axle through both beams until flush.
 
 **NB**
 
-1. Trykk den korte røde akslingen gjennom begge bjelkene til den ligger jevnt med siden.
+1. Trykk den korte røde akslingen inn utenfra til den er i flukt med begge bjelkene.
 
 **RU**
 
-1. Вставьте короткую красную ось сквозь обе балки заподлицо.
+1. Вставьте короткую красную ось снаружи через обе балки заподлицо.
 
 **DE**
 
-1. Drücke die kurze rote Achse bündig durch beide Balken.
+1. Drücke die kurze rote Achse von außen durch beide Balken, bis sie bündig sitzt.
 
 ## Right fork · Høyre gaffel · Правая вилка · Rechte Gabel
 
-### 10 / 93
+### 10 / 94
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|:---:|
@@ -318,29 +318,29 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Keep the hub still and work on the other side.
+1. Hold the hub still and work from the right.
 2. Put one blue pin round end first at the top and the other cross end first in the centre.
 3. Add the black pin below.
 
 **NB**
 
-1. Hold navet i ro og jobb på den andre siden.
+1. Hold navet i ro og jobb fra høyre.
 2. Sett den blå runde enden øverst og den blå akselenden i midten.
 3. Sett den svarte pinnen nederst.
 
 **RU**
 
-1. Не поворачивая ступицу, перейдите на другую сторону.
+1. Придерживайте ступицу и работайте справа.
 2. Вставьте синий круглый конец сверху, а синий крестовой — в центр.
 3. Вставьте чёрный штифт снизу.
 
 **DE**
 
-1. Halte die Nabe fest und wechsle die Seite.
+1. Halte die Nabe fest und arbeite von rechts.
 2. Stecke das runde blaue Ende oben und das blaue Achsende in die Mitte.
 3. Setze den schwarzen Stift unten ein.
 
-### 11 / 93
+### 11 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32271-0.webp" alt="32271-0" width="72"> |
 |:---:|
@@ -368,7 +368,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den kurzen Schenkel des Winkelbalkens auf alle drei Stifte.
 2. Der lange Schenkel fällt nach vorn ab.
 
-### 12 / 93
+### 12 / 94
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -379,24 +379,24 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Leave the end cross free.
-2. Fill the next three holes with black pins.
+2. Push the black pins into the next three holes from the outside.
 
 **NB**
 
 1. La krysset i enden være ledig.
-2. Sett svarte pinner i de tre neste hullene.
+2. Trykk de svarte pinnene inn i de neste tre hullene fra utsiden.
 
 **RU**
 
 1. Оставьте крайнее крестовое отверстие свободным.
-2. Вставьте чёрные штифты в следующие три отверстия.
+2. Вставьте чёрные штифты снаружи в следующие три отверстия.
 
 **DE**
 
 1. Lass das Kreuzloch am Ende frei.
-2. Stecke schwarze Stifte in die nächsten drei Löcher.
+2. Drücke die schwarzen Stifte von außen in die nächsten drei Löcher.
 
-### 13 / 93
+### 13 / 94
 
 | <img src="../../../../../studio/guides/own/parts/40490-0.webp" alt="40490-0" width="72"> |
 |:---:|
@@ -420,7 +420,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke die ersten drei Löcher des 9er-Balkens auf die Stifte.
 
-### 14 / 93
+### 14 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32062-4.webp" alt="32062-4" width="72"> |
 |:---:|
@@ -430,23 +430,23 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Press the short red axle through both beams until flush.
+1. From outside, press the short red axle through both beams until flush.
 
 **NB**
 
-1. Trykk den korte røde akslingen gjennom begge bjelkene til den ligger jevnt med siden.
+1. Trykk den korte røde akslingen inn utenfra til den er i flukt med begge bjelkene.
 
 **RU**
 
-1. Вставьте короткую красную ось сквозь обе балки заподлицо.
+1. Вставьте короткую красную ось снаружи через обе балки заподлицо.
 
 **DE**
 
-1. Drücke die kurze rote Achse bündig durch beide Balken.
+1. Drücke die kurze rote Achse von außen durch beide Balken, bis sie bündig sitzt.
 
 ## Motor frame · Motorramme · Рама моторов · Motorrahmen
 
-### 15 / 93
+### 15 / 94
 
 | <img src="../../../../../studio/guides/own/parts/64178-71.webp" alt="64178-71" width="72"> |
 |:---:|
@@ -474,7 +474,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Baue den Rahmen auf dem Tisch.
 2. Lege den Rahmen mit seinen beiden Querstreben wie gezeigt hin.
 
-### 16 / 93
+### 16 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -484,25 +484,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the long ends through the outer holes of this crossbar.
+1. From outside the frame, push the pins through the outer holes of this crossbar, long ends first.
 2. Leave a tip on each side.
 
 **NB**
 
-1. Skyv de lange endene gjennom de ytterste hullene i denne tverrbjelken.
+1. Skyv pinnene inn fra utsiden av rammen gjennom de ytterste hullene i tverrbjelken, med de lange endene først.
 2. La en ende stikke ut på hver side.
 
 **RU**
 
-1. Вставьте длинные концы в крайние отверстия этой перекладины.
+1. Снаружи рамы вставьте штифты длинными концами вперёд в крайние отверстия этой перекладины.
 2. Оставьте по концу с каждой стороны.
 
 **DE**
 
-1. Schiebe die langen Enden durch die äußeren Löcher dieser Querstrebe.
+1. Schiebe die Stifte von außen durch die äußeren Löcher dieser Querstrebe, die langen Enden zuerst.
 2. Auf jeder Seite ragt ein Ende heraus.
 
-### 17 / 93
+### 17 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32523-0.webp" alt="32523-0" width="72"> |
 |:---:|
@@ -526,7 +526,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke einen 3er-Balken innen im Rahmen auf die Enden.
 
-### 18 / 93
+### 18 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -536,25 +536,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the long ends through the outer holes of this crossbar.
+1. From outside the frame, push the pins through the outer holes of this crossbar, long ends first.
 2. Leave a tip on each side.
 
 **NB**
 
-1. Skyv de lange endene gjennom de ytterste hullene i denne tverrbjelken.
+1. Skyv pinnene inn fra utsiden av rammen gjennom de ytterste hullene i tverrbjelken, med de lange endene først.
 2. La en ende stikke ut på hver side.
 
 **RU**
 
-1. Вставьте длинные концы в крайние отверстия этой перекладины.
+1. Снаружи рамы вставьте штифты длинными концами вперёд в крайние отверстия этой перекладины.
 2. Оставьте по концу с каждой стороны.
 
 **DE**
 
-1. Schiebe die langen Enden durch die äußeren Löcher dieser Querstrebe.
+1. Schiebe die Stifte von außen durch die äußeren Löcher dieser Querstrebe, die langen Enden zuerst.
 2. Auf jeder Seite ragt ein Ende heraus.
 
-### 19 / 93
+### 19 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32523-0.webp" alt="32523-0" width="72"> |
 |:---:|
@@ -578,7 +578,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke einen 3er-Balken innen im Rahmen auf die Enden.
 
-### 20 / 93
+### 20 / 94
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-20.png)
 
@@ -586,29 +586,29 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Rest the middle motor and forks on the table, tabs up.
 2. Lower the frame over the raised tabs on the motor.
-3. Leave the frame loose while you build both drives.
+3. The frame stays loose until the rear beam ties the motors together in step 62.
 
 **NB**
 
 1. Legg den midterste motoren og gaflene på bordet med tappene opp.
 2. Senk rammen over tappene oppå motoren.
-3. La rammen ligge løst mens du bygger begge drivverkene.
+3. Rammen ligger løst til den bakre bjelken binder motorene sammen i trinn 62.
 
 **RU**
 
 1. Положите средний мотор с вилкой на стол выступами вверх.
 2. Опустите раму на выступы сверху мотора.
-3. Оставьте раму незакреплённой, пока собираете оба привода.
+3. Рама останется незакреплённой, пока задняя балка не соединит моторы на шаге 62.
 
 **DE**
 
 1. Lege den mittleren Motor samt Gabeln mit den Laschen nach oben auf den Tisch.
 2. Senke den Rahmen über die Laschen oben am Motor.
-3. Lass den Rahmen lose liegen, während du beide Antriebe baust.
+3. Der Rahmen bleibt lose, bis der hintere Balken die Motoren in Schritt 62 verbindet.
 
 ## Right drive · Høyre drivverk · Правый привод · Rechter Antrieb
 
-### 21 / 93
+### 21 / 94
 
 | <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> |
 |:---:|
@@ -636,7 +636,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Baue den rechten Antrieb auf dem Tisch.
 2. Halte die Nabe oben und die Kabelbuchse hinten.
 
-### 22 / 93
+### 22 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -664,7 +664,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke die langen Enden von außen durch die untere Lasche.
 2. Lass auf jeder Seite eine Noppe überstehen.
 
-### 23 / 93
+### 23 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32524-0.webp" alt="32524-0" width="72"> |
 |:---:|
@@ -692,7 +692,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Verwende das erste und dritte Loch eines 7er-Balkens.
 2. Drücke ihn innen mit dem langen Ende nach vorn auf.
 
-### 24 / 93
+### 24 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32526-0.webp" alt="32526-0" width="72"> |
 |:---:|
@@ -720,7 +720,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Nimm einen losen Winkelbalken mit 3 und 5 Löchern.
 2. Der kurze Schenkel zeigt nach oben.
 
-### 25 / 93
+### 25 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -730,25 +730,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the long ends through the two holes next to the corner.
+1. From the side facing you, push both pins through the holes next to the corner, long ends first.
 2. Leave both end holes and the corner free.
 
 **NB**
 
-1. Skyv de lange endene gjennom de to hullene ved hjørnet.
+1. Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.
 2. La begge endehullene og hjørnet være ledige.
 
 **RU**
 
-1. Вставьте длинные концы в два отверстия рядом с углом.
+1. Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.
 2. Оставьте крайние отверстия и угол свободными.
 
 **DE**
 
-1. Schiebe die langen Enden durch die beiden Löcher neben der Ecke.
+1. Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.
 2. Lass beide Endlöcher und die Ecke frei.
 
-### 26 / 93
+### 26 / 94
 
 ![26](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-26.png)
 
@@ -772,7 +772,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den Winkelbalken in die letzten beiden Löcher des langen Balkens.
 2. Der kurze Schenkel bleibt oben.
 
-### 27 / 93
+### 27 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32524-0.webp" alt="32524-0" width="72"> |
 |:---:|
@@ -796,7 +796,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke einen zweiten 7er-Balken auf alle vier Enden.
 
-### 28 / 93
+### 28 / 94
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|:---:|
@@ -806,25 +806,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Put black pins in the corner and the top hole.
-2. Fit the blue pin between them with its axle end out.
+1. From outside, push black pins into the corner and the top hole.
+2. Push the blue pin in between them from the same side, round end first.
 
 **NB**
 
-1. Sett svarte pinner i hjørnet og det øverste hullet.
-2. Sett den blå pinnen mellom dem med akselenden ut.
+1. Trykk svarte pinner inn fra utsiden i hjørnet og det øverste hullet.
+2. Trykk den blå pinnen inn mellom dem fra samme side, med den runde enden først.
 
 **RU**
 
-1. Вставьте чёрные штифты в угол и верхнее отверстие.
-2. Между ними вставьте синий штифт крестовым концом наружу.
+1. Снаружи вставьте чёрные штифты в угловое и верхнее отверстия.
+2. С той же стороны вставьте между ними синий штифт круглым концом вперёд.
 
 **DE**
 
-1. Stecke schwarze Stifte in die Ecke und das oberste Loch.
-2. Setze den blauen Stift dazwischen, das Achsende nach außen.
+1. Drücke von außen schwarze Stifte in die Ecke und ins oberste Loch.
+2. Stecke den blauen Stift von derselben Seite dazwischen, das runde Ende zuerst.
 
-### 29 / 93
+### 29 / 94
 
 | <img src="../../../../../studio/guides/own/parts/95650-15.webp" alt="95650-15" width="72"> |
 |:---:|
@@ -850,7 +850,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Right wheel · Høyre hjul · Правое колесо · Rechtes Rad
 
-### 30 / 93
+### 30 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32498-0.webp" alt="32498-0" width="72"> |
 |:---:|
@@ -874,7 +874,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Nimm ein loses Zahnrad mit 36 Zähnen.
 
-### 31 / 93
+### 31 / 94
 
 | <img src="../../../../../studio/guides/own/parts/55013-72.webp" alt="55013-72" width="72"> |
 |:---:|
@@ -898,7 +898,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe die 8er-Achse bis zum Anschlag durch die Mitte.
 
-### 32 / 93
+### 32 / 94
 
 ![32](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-32.png)
 
@@ -906,23 +906,27 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Feed the axle from inside through all three beams.
 2. Use the hole directly below the red hub.
+3. The axle stays loose until the last half bush secures it in step 39.
 
 **NB**
 
 1. Før akslingen innenfra gjennom alle tre bjelkene.
 2. Bruk hullet rett under det røde navet.
+3. Akslingen er løs til den siste halvbøssingen låser den i trinn 39.
 
 **RU**
 
 1. Проведите ось изнутри сквозь все три балки.
 2. Используйте отверстие прямо под красной ступицей.
+3. Ось останется свободной до установки последней полувтулки на шаге 39.
 
 **DE**
 
 1. Führe die Achse von innen durch alle drei Balken.
 2. Nimm das Loch direkt unter der roten Nabe.
+3. Die Achse bleibt lose, bis die letzte Halbbuchse sie in Schritt 39 sichert.
 
-### 33 / 93
+### 33 / 94
 
 | <img src="../../../../../studio/guides/own/parts/3705-0.webp" alt="3705-0" width="72"> |
 |:---:|
@@ -932,25 +936,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the 4-stud axle into the red hub.
+1. Push the 4-stud axle into the red hub from the side with the large gear.
 2. Leave one stud sticking out on the gear side.
 
 **NB**
 
-1. Skyv akslingen på 4 knotter inn i det røde navet.
+1. Skyv akslingen på 4 knotter inn i det røde navet fra siden med det store tannhjulet.
 2. La én knott stikke ut på tannhjulsiden.
 
 **RU**
 
-1. Вставьте ось длиной 4 деления в красную ступицу.
+1. Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.
 2. Со стороны шестерни оставьте одно деление.
 
 **DE**
 
-1. Schiebe die 4er-Achse in die rote Nabe.
+1. Schiebe die 4er-Achse von der Seite mit dem großen Zahnrad in die rote Nabe.
 2. Lass auf der Zahnradseite eine Noppe überstehen.
 
-### 34 / 93
+### 34 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32270-0.webp" alt="32270-0" width="72"> |
 |:---:|
@@ -960,25 +964,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Fit the 12-tooth gear on the short tip.
+1. Slide the 12-tooth gear onto the tip up to the red hub.
 2. Turn the big gear slightly to mesh the teeth.
 
 **NB**
 
-1. Sett tannhjulet med 12 tenner på den korte enden.
+1. Skyv tannhjulet med 12 tenner inn på enden helt til det røde navet.
 2. Vri det store tannhjulet litt så tennene griper inn.
 
 **RU**
 
-1. Наденьте шестерню с 12 зубьями на короткий конец.
+1. Надвиньте шестерню с 12 зубьями на конец оси до красной ступицы.
 2. Слегка поверните большую шестерню до зацепления зубьев.
 
 **DE**
 
-1. Stecke das Zahnrad mit 12 Zähnen auf das kurze Ende.
+1. Schiebe das Zahnrad mit 12 Zähnen auf das Achsende bis zur roten Nabe.
 2. Drehe das große Zahnrad etwas, bis die Zähne greifen.
 
-### 35 / 93
+### 35 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1006,7 +1010,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe zwei gelbe Halbbuchsen auf die lange Achse.
 2. Lass am Balken etwas Spiel, damit sich die Achse drehen kann.
 
-### 36 / 93
+### 36 / 94
 
 | <img src="../../../../../studio/guides/own/parts/56908-71.webp" alt="56908-71" width="72"> |
 |:---:|
@@ -1030,7 +1034,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Nimm eine lose Felge und suche die erhöhte Nabe.
 
-### 37 / 93
+### 37 / 94
 
 | <img src="../../../../../studio/guides/own/parts/41897-0.webp" alt="41897-0" width="72"> |
 |:---:|
@@ -1054,27 +1058,27 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Ziehe den Reifen über beide Felgenränder.
 
-### 38 / 93
+### 38 / 94
 
 ![38](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-38.png)
 
 **EN**
 
-1. Push the wheel onto the axle with the raised centre out.
+1. With the raised centre facing out, slide the wheel up to the two yellow half bushes.
 
 **NB**
 
-1. Skyv hjulet på akslingen med det opphøyde navet ut.
+1. Skyv hjulet inntil de to gule halvbøssingene med den opphøyde midten vendt utover.
 
 **RU**
 
-1. Наденьте колесо на ось выступающим центром наружу.
+1. Надвиньте колесо выступом наружу до двух жёлтых полувтулок.
 
 **DE**
 
-1. Schiebe das Rad mit der erhöhten Nabe nach außen auf die Achse.
+1. Schiebe das Rad mit der erhöhten Mitte nach außen bis an die beiden gelben Halbbuchsen.
 
-### 39 / 93
+### 39 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1102,37 +1106,37 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die letzte Halbbuchse bis zum Rad.
 2. Drehe das Rad vorsichtig und prüfe, ob beide Zahnräder frei laufen.
 
-### 40 / 93
+### 40 / 94
 
 ![40](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-40.png)
 
 **EN**
 
-1. Check that the frame still fits over the middle motor tabs.
+1. Keep the motors on the table until the rear beams brace them in steps 62 and 65.
 2. Align the right drive with the two blue tips on the frame.
 3. Press the outer holes of the top tab onto both tips.
 
 **NB**
 
-1. Sjekk at rammen fortsatt ligger over tappene på den midterste motoren.
+1. La motorene hvile på bordet til de bakre bjelkene støtter dem i trinn 62 og 65.
 2. Rett inn høyre drivverk mot de to blå endene på rammen.
 3. Trykk de ytterste hullene i den øvre tappen på begge endene.
 
 **RU**
 
-1. Проверьте, что рама по-прежнему надета на выступы среднего мотора.
+1. Оставьте моторы на столе, пока задние балки не закрепят их на шагах 62 и 65.
 2. Совместите правый привод с двумя синими концами на раме.
 3. Наденьте крайние отверстия верхнего выступа на оба конца.
 
 **DE**
 
-1. Prüfe, ob der Rahmen noch über den Laschen des mittleren Motors sitzt.
+1. Lass die Motoren auf dem Tisch liegen, bis die hinteren Balken sie in den Schritten 62 und 65 abstützen.
 2. Richte den rechten Antrieb an den beiden blauen Enden des Rahmens aus.
 3. Drücke die äußeren Löcher der oberen Lasche auf beide Enden.
 
 ## Left drive · Venstre drivverk · Левый привод · Linker Antrieb
 
-### 41 / 93
+### 41 / 94
 
 | <img src="../../../../../studio/guides/own/parts/95658-15.webp" alt="95658-15" width="72"> |
 |:---:|
@@ -1160,7 +1164,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Baue den linken Antrieb auf dem Tisch.
 2. Halte die Nabe oben und die Kabelbuchse hinten.
 
-### 42 / 93
+### 42 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -1188,7 +1192,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke die langen Enden von außen durch die untere Lasche.
 2. Lass auf jeder Seite eine Noppe überstehen.
 
-### 43 / 93
+### 43 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32524-0.webp" alt="32524-0" width="72"> |
 |:---:|
@@ -1216,7 +1220,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Verwende das erste und dritte Loch eines 7er-Balkens.
 2. Drücke ihn innen mit dem langen Ende nach vorn auf.
 
-### 44 / 93
+### 44 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32526-0.webp" alt="32526-0" width="72"> |
 |:---:|
@@ -1244,7 +1248,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Nimm einen losen Winkelbalken mit 3 und 5 Löchern.
 2. Der kurze Schenkel zeigt nach oben.
 
-### 45 / 93
+### 45 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -1254,25 +1258,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the long ends through the two holes next to the corner.
+1. From the side facing you, push both pins through the holes next to the corner, long ends first.
 2. Leave both end holes and the corner free.
 
 **NB**
 
-1. Skyv de lange endene gjennom de to hullene ved hjørnet.
+1. Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.
 2. La begge endehullene og hjørnet være ledige.
 
 **RU**
 
-1. Вставьте длинные концы в два отверстия рядом с углом.
+1. Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.
 2. Оставьте крайние отверстия и угол свободными.
 
 **DE**
 
-1. Schiebe die langen Enden durch die beiden Löcher neben der Ecke.
+1. Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.
 2. Lass beide Endlöcher und die Ecke frei.
 
-### 46 / 93
+### 46 / 94
 
 ![46](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-46.png)
 
@@ -1296,7 +1300,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den Winkelbalken in die letzten beiden Löcher des langen Balkens.
 2. Der kurze Schenkel bleibt oben.
 
-### 47 / 93
+### 47 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32524-0.webp" alt="32524-0" width="72"> |
 |:---:|
@@ -1320,7 +1324,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke einen zweiten 7er-Balken auf alle vier Enden.
 
-### 48 / 93
+### 48 / 94
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|:---:|
@@ -1330,25 +1334,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Put black pins in the corner and the top hole.
-2. Fit the blue pin between them with its axle end out.
+1. From outside, push black pins into the corner and the top hole.
+2. Push the blue pin in between them from the same side, round end first.
 
 **NB**
 
-1. Sett svarte pinner i hjørnet og det øverste hullet.
-2. Sett den blå pinnen mellom dem med akselenden ut.
+1. Trykk svarte pinner inn fra utsiden i hjørnet og det øverste hullet.
+2. Trykk den blå pinnen inn mellom dem fra samme side, med den runde enden først.
 
 **RU**
 
-1. Вставьте чёрные штифты в угол и верхнее отверстие.
-2. Между ними вставьте синий штифт крестовым концом наружу.
+1. Снаружи вставьте чёрные штифты в угловое и верхнее отверстия.
+2. С той же стороны вставьте между ними синий штифт круглым концом вперёд.
 
 **DE**
 
-1. Stecke schwarze Stifte in die Ecke und das oberste Loch.
-2. Setze den blauen Stift dazwischen, das Achsende nach außen.
+1. Drücke von außen schwarze Stifte in die Ecke und ins oberste Loch.
+2. Stecke den blauen Stift von derselben Seite dazwischen, das runde Ende zuerst.
 
-### 49 / 93
+### 49 / 94
 
 | <img src="../../../../../studio/guides/own/parts/95650-15.webp" alt="95650-15" width="72"> |
 |:---:|
@@ -1374,7 +1378,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Left wheel · Venstre hjul · Левое колесо · Linkes Rad
 
-### 50 / 93
+### 50 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32498-0.webp" alt="32498-0" width="72"> |
 |:---:|
@@ -1398,7 +1402,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Nimm ein loses Zahnrad mit 36 Zähnen.
 
-### 51 / 93
+### 51 / 94
 
 | <img src="../../../../../studio/guides/own/parts/55013-72.webp" alt="55013-72" width="72"> |
 |:---:|
@@ -1422,7 +1426,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Schiebe die 8er-Achse bis zum Anschlag durch die Mitte.
 
-### 52 / 93
+### 52 / 94
 
 ![52](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-52.png)
 
@@ -1430,23 +1434,27 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Feed the axle from inside through all three beams.
 2. Use the hole directly below the red hub.
+3. The axle stays loose until the last half bush secures it in step 59.
 
 **NB**
 
 1. Før akslingen innenfra gjennom alle tre bjelkene.
 2. Bruk hullet rett under det røde navet.
+3. Akslingen er løs til den siste halvbøssingen låser den i trinn 59.
 
 **RU**
 
 1. Проведите ось изнутри сквозь все три балки.
 2. Используйте отверстие прямо под красной ступицей.
+3. Ось останется свободной до установки последней полувтулки на шаге 59.
 
 **DE**
 
 1. Führe die Achse von innen durch alle drei Balken.
 2. Nimm das Loch direkt unter der roten Nabe.
+3. Die Achse bleibt lose, bis die letzte Halbbuchse sie in Schritt 59 sichert.
 
-### 53 / 93
+### 53 / 94
 
 | <img src="../../../../../studio/guides/own/parts/3705-0.webp" alt="3705-0" width="72"> |
 |:---:|
@@ -1456,25 +1464,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the 4-stud axle into the red hub.
+1. Push the 4-stud axle into the red hub from the side with the large gear.
 2. Leave one stud sticking out on the gear side.
 
 **NB**
 
-1. Skyv akslingen på 4 knotter inn i det røde navet.
+1. Skyv akslingen på 4 knotter inn i det røde navet fra siden med det store tannhjulet.
 2. La én knott stikke ut på tannhjulsiden.
 
 **RU**
 
-1. Вставьте ось длиной 4 деления в красную ступицу.
+1. Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.
 2. Со стороны шестерни оставьте одно деление.
 
 **DE**
 
-1. Schiebe die 4er-Achse in die rote Nabe.
+1. Schiebe die 4er-Achse von der Seite mit dem großen Zahnrad in die rote Nabe.
 2. Lass auf der Zahnradseite eine Noppe überstehen.
 
-### 54 / 93
+### 54 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32270-0.webp" alt="32270-0" width="72"> |
 |:---:|
@@ -1484,25 +1492,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Fit the 12-tooth gear on the short tip.
+1. Slide the 12-tooth gear onto the tip up to the red hub.
 2. Turn the big gear slightly to mesh the teeth.
 
 **NB**
 
-1. Sett tannhjulet med 12 tenner på den korte enden.
+1. Skyv tannhjulet med 12 tenner inn på enden helt til det røde navet.
 2. Vri det store tannhjulet litt så tennene griper inn.
 
 **RU**
 
-1. Наденьте шестерню с 12 зубьями на короткий конец.
+1. Надвиньте шестерню с 12 зубьями на конец оси до красной ступицы.
 2. Слегка поверните большую шестерню до зацепления зубьев.
 
 **DE**
 
-1. Stecke das Zahnrad mit 12 Zähnen auf das kurze Ende.
+1. Schiebe das Zahnrad mit 12 Zähnen auf das Achsende bis zur roten Nabe.
 2. Drehe das große Zahnrad etwas, bis die Zähne greifen.
 
-### 55 / 93
+### 55 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1530,7 +1538,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe zwei gelbe Halbbuchsen auf die lange Achse.
 2. Lass am Balken etwas Spiel, damit sich die Achse drehen kann.
 
-### 56 / 93
+### 56 / 94
 
 | <img src="../../../../../studio/guides/own/parts/56908-71.webp" alt="56908-71" width="72"> |
 |:---:|
@@ -1554,7 +1562,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Nimm eine lose Felge und suche die erhöhte Nabe.
 
-### 57 / 93
+### 57 / 94
 
 | <img src="../../../../../studio/guides/own/parts/41897-0.webp" alt="41897-0" width="72"> |
 |:---:|
@@ -1578,27 +1586,27 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Ziehe den Reifen über beide Felgenränder.
 
-### 58 / 93
+### 58 / 94
 
 ![58](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-58.png)
 
 **EN**
 
-1. Push the wheel onto the axle with the raised centre out.
+1. With the raised centre facing out, slide the wheel up to the two yellow half bushes.
 
 **NB**
 
-1. Skyv hjulet på akslingen med det opphøyde navet ut.
+1. Skyv hjulet inntil de to gule halvbøssingene med den opphøyde midten vendt utover.
 
 **RU**
 
-1. Наденьте колесо на ось выступающим центром наружу.
+1. Надвиньте колесо выступом наружу до двух жёлтых полувтулок.
 
 **DE**
 
-1. Schiebe das Rad mit der erhöhten Nabe nach außen auf die Achse.
+1. Schiebe das Rad mit der erhöhten Mitte nach außen bis an die beiden gelben Halbbuchsen.
 
-### 59 / 93
+### 59 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32123a-14.webp" alt="32123a-14" width="72"> |
 |:---:|
@@ -1626,37 +1634,37 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die letzte Halbbuchse bis zum Rad.
 2. Drehe das Rad vorsichtig und prüfe, ob beide Zahnräder frei laufen.
 
-### 60 / 93
+### 60 / 94
 
 ![60](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-60.png)
 
 **EN**
 
-1. Check that the frame still fits over the middle motor tabs.
+1. Keep the motors on the table until the rear beams brace them in steps 62 and 65.
 2. Align the left drive with the two blue tips on the frame.
 3. Press the outer holes of the top tab onto both tips.
 
 **NB**
 
-1. Sjekk at rammen fortsatt ligger over tappene på den midterste motoren.
+1. La motorene hvile på bordet til de bakre bjelkene støtter dem i trinn 62 og 65.
 2. Rett inn venstre drivverk mot de to blå endene på rammen.
 3. Trykk de ytterste hullene i den øvre tappen på begge endene.
 
 **RU**
 
-1. Проверьте, что рама по-прежнему надета на выступы среднего мотора.
+1. Оставьте моторы на столе, пока задние балки не закрепят их на шагах 62 и 65.
 2. Совместите левый привод с двумя синими концами на раме.
 3. Наденьте крайние отверстия верхнего выступа на оба конца.
 
 **DE**
 
-1. Prüfe, ob der Rahmen noch über den Laschen des mittleren Motors sitzt.
+1. Lass die Motoren auf dem Tisch liegen, bis die hinteren Balken sie in den Schritten 62 und 65 abstützen.
 2. Richte den linken Antrieb an den beiden blauen Enden des Rahmens aus.
 3. Drücke die äußeren Löcher der oberen Lasche auf beide Enden.
 
 ## Rear braces and skids · Bakre støtter og meier · Задние балки и полозья · Hintere Streben und Kufen
 
-### 61 / 93
+### 61 / 94
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -1667,24 +1675,24 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Line up the three rear cable sockets.
-2. Put two black pins above each socket, leaving the middle hole free.
+2. Push two black pins in from the back above each socket, leaving the middle hole free.
 
 **NB**
 
 1. Rett inn de tre kabelkontaktene bak.
-2. Sett to svarte pinner over hver kontakt og la det midterste hullet stå åpent.
+2. Trykk inn to svarte pinner bakfra over hver kontakt, og la det midterste hullet være ledig.
 
 **RU**
 
 1. Выровняйте три задних разъёма.
-2. Вставьте два чёрных штифта над каждым разъёмом, оставив среднее отверстие пустым.
+2. Сзади вставьте по два чёрных штифта над каждым разъёмом, оставив среднее отверстие свободным.
 
 **DE**
 
 1. Richte die drei hinteren Buchsen aus.
-2. Setze zwei schwarze Stifte über jede Buchse und lasse das mittlere Loch frei.
+2. Drücke von hinten zwei schwarze Stifte über jeder Buchse ein und lass das mittlere Loch frei.
 
-### 62 / 93
+### 62 / 94
 
 | <img src="../../../../../studio/guides/own/parts/41239-0.webp" alt="41239-0" width="72"> |
 |:---:|
@@ -1712,7 +1720,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke einen 13er-Balken auf alle sechs Stifte.
 2. Benutze beide Endlöcher.
 
-### 63 / 93
+### 63 / 94
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> |
 |:---:|
@@ -1722,25 +1730,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Put two black pins below the centre socket.
+1. Push two black pins in from the back below the centre socket.
 2. Leave the middle hole free.
 
 **NB**
 
-1. Sett to svarte pinner under kontakten i midten.
+1. Trykk inn to svarte pinner bakfra under den midterste kontakten.
 2. La hullet i midten stå åpent.
 
 **RU**
 
-1. Вставьте два чёрных штифта под средним разъёмом.
+1. Сзади вставьте два чёрных штифта под средним разъёмом.
 2. Оставьте среднее отверстие свободным.
 
 **DE**
 
-1. Setze zwei schwarze Stifte unter die mittlere Buchse.
+1. Drücke von hinten zwei schwarze Stifte unter der mittleren Buchse ein.
 2. Lass das mittlere Loch frei.
 
-### 64 / 93
+### 64 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -1751,24 +1759,24 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Use the outer holes below each drive socket.
-2. Push in the short ends of the blue pins.
+2. Push the blue pins in from the back, short ends first.
 
 **NB**
 
 1. Bruk de ytterste hullene under hver drivmotorkontakt.
-2. Skyv inn de korte endene av de blå pinnene.
+2. Trykk inn de blå pinnene bakfra, med de korte endene først.
 
 **RU**
 
 1. Используйте крайние отверстия под разъёмами приводных моторов.
-2. Вставьте синие штифты короткими концами вперёд.
+2. Вставьте синие штифты сзади короткими концами вперёд.
 
 **DE**
 
 1. Nimm die äußeren Löcher unter beiden Antriebsbuchsen.
-2. Stecke die kurzen Enden der blauen Stifte hinein.
+2. Drücke die blauen Stifte von hinten hinein, die kurzen Enden zuerst.
 
-### 65 / 93
+### 65 / 94
 
 | <img src="../../../../../studio/guides/own/parts/41239-0.webp" alt="41239-0" width="72"> |
 |:---:|
@@ -1792,7 +1800,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Stecke den zweiten 13er-Balken auf alle sechs Stifte.
 
-### 66 / 93
+### 66 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32140-0.webp" alt="32140-0" width="72"> |
 |:---:|
@@ -1822,7 +1830,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Rear EV3 mount · Bakre EV3-feste · Задняя опора EV3 · Hintere EV3-Halterung
 
-### 67 / 93
+### 67 / 94
 
 | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|
@@ -1832,29 +1840,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Find the back of the grey frame.
-2. Push in the round blue ends from above.
-3. All four crosses point up.
+1. Find the four marked holes at the back of the grey frame.
+2. Push the blue pins in from above, round ends first.
 
 **NB**
 
-1. Finn bakkanten på den grå rammen.
-2. Skyv de runde blå endene inn ovenfra.
-3. Alle fire kryss peker opp.
+1. Finn de fire merkede hullene bakerst på den grå rammen.
+2. Trykk de blå pinnene inn ovenfra med de runde endene først.
 
 **RU**
 
-1. Найдите заднюю сторону серой рамы.
-2. Сверху вставьте круглые концы синих штифтов.
-3. Все четыре крестообразных конца направлены вверх.
+1. Найдите четыре отмеченных отверстия в задней части серой рамы.
+2. Вставьте синие штифты сверху круглыми концами вперёд.
 
 **DE**
 
-1. Suche die Hinterkante des grauen Rahmens.
-2. Stecke die runden blauen Enden von oben hinein.
-3. Alle vier Kreuze zeigen nach oben.
+1. Suche die vier markierten Löcher hinten am grauen Rahmen.
+2. Drücke die blauen Stifte von oben hinein, die runden Enden zuerst.
 
-### 68 / 93
+### 68 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32054-4.webp" alt="32054-4" width="72"> |
 |:---:|
@@ -1878,7 +1882,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Drücke die roten Hülsen auf die blauen Kreuze.
 
-### 69 / 93
+### 69 / 94
 
 | <img src="../../../../../studio/guides/own/parts/40490-0.webp" alt="40490-0" width="72"> |
 |:---:|
@@ -1908,7 +1912,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 ## Range sensor · Avstandssensor · Дальномер · Abstandssensor
 
-### 70 / 93
+### 70 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32526-0.webp" alt="32526-0" width="72"> |
 |:---:|
@@ -1936,7 +1940,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Baue die Halterung des Abstandssensors auf dem Tisch.
 2. Der kurze Schenkel zeigt nach vorn.
 
-### 71 / 93
+### 71 / 94
 
 | <img src="../../../../../studio/guides/own/parts/2780-0.webp" alt="2780-0" width="72"> | <img src="../../../../../studio/guides/own/parts/43093-1.webp" alt="43093-1" width="72"> |
 |:---:|:---:|
@@ -1946,29 +1950,29 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Fill the short leg with two black pins and one blue pin between them.
-2. The cross end of the blue pin sticks out.
-3. Put two black pins just below the corner.
+1. From the side facing you, put black pins at both ends of the short arm.
+2. Push the blue pin in between them, round end first.
+3. Add two black pins just below the corner from the same side.
 
 **NB**
 
-1. Sett to svarte pinner i den korte armen med en blå pinne mellom dem.
-2. Den blå akselenden stikker ut.
-3. Sett to svarte pinner like under hjørnet.
+1. Sett svarte pinner i begge ender av den korte armen fra siden som vender mot deg.
+2. Trykk den blå pinnen inn mellom dem med den runde enden først.
+3. Sett inn to svarte pinner like under hjørnet fra samme side.
 
 **RU**
 
-1. Вставьте два чёрных штифта в короткое плечо и синий между ними.
-2. Крестовой конец синего штифта выступает наружу.
-3. Вставьте два чёрных штифта сразу под углом.
+1. Со своей стороны вставьте чёрные штифты по краям короткого плеча.
+2. Между ними вставьте синий штифт круглым концом вперёд.
+3. С той же стороны вставьте два чёрных штифта сразу под углом.
 
 **DE**
 
-1. Setze zwei schwarze Stifte mit einem blauen dazwischen in den kurzen Schenkel.
-2. Das blaue Achsende steht vor.
-3. Setze zwei schwarze Stifte direkt unter die Ecke.
+1. Stecke von deiner Seite schwarze Stifte in beide Enden des kurzen Schenkels.
+2. Drücke den blauen Stift dazwischen, das runde Ende zuerst.
+3. Stecke von derselben Seite zwei schwarze Stifte direkt unter der Ecke ein.
 
-### 72 / 93
+### 72 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32140-0.webp" alt="32140-0" width="72"> |
 |:---:|
@@ -1996,7 +2000,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Setze den kleinen Winkelbalken auf die beiden unteren Stifte.
 2. Das Kreuzloch zeigt nach hinten.
 
-### 73 / 93
+### 73 / 94
 
 | <img src="../../../../../studio/guides/own/parts/95652-15.webp" alt="95652-15" width="72"> |
 |:---:|
@@ -2024,7 +2028,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke den Ultraschallsensor auf die drei oberen Enden.
 2. Die Augen zeigen nach vorn.
 
-### 74 / 93
+### 74 / 94
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -2056,31 +2060,35 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Halte den freien Stecker über dem Sensor.
 3. Das Kabel siehst du erst in Schritt 86.
 
-### 75 / 93
+### 75 / 94
 
 ![75](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-75.png)
 
 **EN**
 
 1. Slide the small L-beam between the two raised ends.
-2. Line up the three cross holes and hold them together.
+2. Line up the three cross holes.
+3. Hold the loose mount until the axle secures it in step 76.
 
 **NB**
 
 1. Skyv den lille L-bjelken mellom de to endene som peker opp.
-2. Rett inn de tre krysshullene og hold delene sammen.
+2. Rett inn de tre krysshullene.
+3. Hold det løse festet til akslingen låser det i trinn 76.
 
 **RU**
 
 1. Вставьте малый уголок между двумя поднятыми концами.
-2. Совместите три крестовых отверстия и удерживайте детали.
+2. Совместите три крестовых отверстия.
+3. Придерживайте крепление, пока ось не зафиксирует его на шаге 76.
 
 **DE**
 
 1. Schiebe den kleinen Winkelbalken zwischen die beiden aufstehenden Enden.
-2. Richte die drei Kreuzlöcher aus und halte die Teile zusammen.
+2. Richte die drei Kreuzlöcher aufeinander aus.
+3. Halte die lose Halterung fest, bis die Achse sie in Schritt 76 sichert.
 
-### 76 / 93
+### 76 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32073-71.webp" alt="32073-71" width="72"> |
 |:---:|
@@ -2090,25 +2098,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Slide the 5-stud axle through all three crosses.
+1. Slide the 5-stud axle through all three crosses from the right.
 2. Leave one stud on each side.
 
 **NB**
 
-1. Skyv akslingen på 5 knotter gjennom alle tre kryssene.
+1. Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra høyre.
 2. La én knott stikke ut på hver side.
 
 **RU**
 
-1. Проведите ось длиной 5 делений через три крестовых отверстия.
+1. Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.
 2. С каждой стороны оставьте по одному делению.
 
 **DE**
 
-1. Schiebe die 5er-Achse durch alle drei Kreuzlöcher.
+1. Schiebe die 5er-Achse von rechts durch alle drei Kreuzlöcher.
 2. Lass auf jeder Seite eine Noppe überstehen.
 
-### 77 / 93
+### 77 / 94
 
 | <img src="../../../../../studio/guides/own/parts/63869-71.webp" alt="63869-71" width="72"> |
 |:---:|
@@ -2118,27 +2126,27 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Slide a grey block onto each end of the axle.
+1. Slide a grey block onto each end of the axle up to the black beam.
 2. The three round holes face up behind the axle.
 
 **NB**
 
-1. Skyv en grå kloss på hver ende av akslingen.
+1. Skyv en grå kloss inn på hver ende av akslingen inntil den svarte bjelken.
 2. De tre runde hullene vender opp bak akslingen.
 
 **RU**
 
-1. Наденьте серый соединитель на каждый конец оси.
+1. Надвиньте по серому блоку на оба конца оси до чёрной балки.
 2. Три круглых отверстия смотрят вверх позади оси.
 
 **DE**
 
-1. Schiebe einen grauen Verbinder auf jedes Achsende.
+1. Schiebe auf jedes Achsende einen grauen Block bis an den schwarzen Balken.
 2. Die drei runden Löcher zeigen hinter der Achse nach oben.
 
 ## Front EV3 mount · Fremre EV3-feste · Передняя опора EV3 · Vordere EV3-Halterung
 
-### 78 / 93
+### 78 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32526-0.webp" alt="32526-0" width="72"> |
 |:---:|
@@ -2166,7 +2174,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Baue die rechte Stütze auf dem Tisch.
 2. Lege den Winkelbalken flach mit dem langen Schenkel nach vorn.
 
-### 79 / 93
+### 79 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -2194,7 +2202,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die langen Enden von oben durch den kurzen Schenkel.
 2. Lass die Ecke frei.
 
-### 80 / 93
+### 80 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -2204,29 +2212,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the short end into the second hole from the front.
-2. Leave the long end pointing up.
-3. This tall blue pin stays outside the EV3 in step 86.
+1. Push the blue pin in from above, short end first, in the second hole from the front.
+2. This tall pin stays outside the EV3 in step 86.
 
 **NB**
 
-1. Trykk den korte enden inn i det andre hullet forfra.
-2. La den lange enden peke opp.
-3. Denne høye blå pinnen blir stående utenfor EV3-klossen i trinn 86.
+1. Trykk den blå pinnen inn ovenfra med den korte enden først, i det andre hullet forfra.
+2. Denne høye pinnen blir stående utenfor EV3-klossen i trinn 86.
 
 **RU**
 
-1. Вставьте короткий конец во второе отверстие спереди.
-2. Длинный конец направьте вверх.
-3. На шаге 86 этот высокий синий штифт останется снаружи блока EV3.
+1. Вставьте синий штифт сверху коротким концом вперёд во второе отверстие спереди.
+2. На шаге 86 этот высокий штифт останется снаружи блока EV3.
 
 **DE**
 
-1. Drücke das kurze Ende von vorn gezählt ins zweite Loch.
-2. Das lange Ende zeigt nach oben.
-3. Dieser hohe blaue Stift bleibt in Schritt 86 außerhalb des EV3.
+1. Drücke den blauen Stift von oben mit dem kurzen Ende zuerst ins zweite Loch von vorn.
+2. Dieser hohe Stift bleibt in Schritt 86 außerhalb des EV3.
 
-### 81 / 93
+### 81 / 94
 
 ![81](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-81.png)
 
@@ -2250,7 +2254,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke die beiden unteren Enden in den grauen Verbinder.
 2. Lass das Loch zur Gabelmitte hin frei.
 
-### 82 / 93
+### 82 / 94
 
 | <img src="../../../../../studio/guides/own/parts/32526-0.webp" alt="32526-0" width="72"> |
 |:---:|
@@ -2278,7 +2282,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Baue die linke Stütze auf dem Tisch.
 2. Lege den Winkelbalken flach mit dem langen Schenkel nach vorn.
 
-### 83 / 93
+### 83 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -2306,7 +2310,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Schiebe die langen Enden von oben durch den kurzen Schenkel.
 2. Lass die Ecke frei.
 
-### 84 / 93
+### 84 / 94
 
 | <img src="../../../../../studio/guides/own/parts/6558-1.webp" alt="6558-1" width="72"> |
 |:---:|
@@ -2316,29 +2320,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Push the short end into the second hole from the front.
-2. Leave the long end pointing up.
-3. This tall blue pin stays outside the EV3 in step 86.
+1. Push the blue pin in from above, short end first, in the second hole from the front.
+2. This tall pin stays outside the EV3 in step 86.
 
 **NB**
 
-1. Trykk den korte enden inn i det andre hullet forfra.
-2. La den lange enden peke opp.
-3. Denne høye blå pinnen blir stående utenfor EV3-klossen i trinn 86.
+1. Trykk den blå pinnen inn ovenfra med den korte enden først, i det andre hullet forfra.
+2. Denne høye pinnen blir stående utenfor EV3-klossen i trinn 86.
 
 **RU**
 
-1. Вставьте короткий конец во второе отверстие спереди.
-2. Длинный конец направьте вверх.
-3. На шаге 86 этот высокий синий штифт останется снаружи блока EV3.
+1. Вставьте синий штифт сверху коротким концом вперёд во второе отверстие спереди.
+2. На шаге 86 этот высокий штифт останется снаружи блока EV3.
 
 **DE**
 
-1. Drücke das kurze Ende von vorn gezählt ins zweite Loch.
-2. Das lange Ende zeigt nach oben.
-3. Dieser hohe blaue Stift bleibt in Schritt 86 außerhalb des EV3.
+1. Drücke den blauen Stift von oben mit dem kurzen Ende zuerst ins zweite Loch von vorn.
+2. Dieser hohe Stift bleibt in Schritt 86 außerhalb des EV3.
 
-### 85 / 93
+### 85 / 94
 
 ![85](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-85.png)
 
@@ -2362,7 +2362,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Drücke die beiden unteren Enden in den grauen Verbinder.
 2. Lass das Loch zur Gabelmitte hin frei.
 
-### 86 / 93
+### 86 / 94
 
 | <img src="../../../../../studio/guides/own/parts/95646-15.webp" alt="95646-15" width="72"> |
 |:---:|
@@ -2372,31 +2372,31 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Fit the AA batteries or charged EV3 battery pack.
-2. Loop cable 4 up with its loose plug above the sensor.
+1. Fit the rechargeable EV3 battery or six AA batteries.
+2. Hold the loop and loose plug of cable 4 forward over the ultrasonic sensor.
 3. Press the EV3 onto the eight shorter pins, numbered ports forward.
 
 **NB**
 
-1. Sett inn AA-batteriene eller det fulladede EV3-batteriet.
-2. Legg kabel 4 i en løkke med den løse pluggen over sensoren.
+1. Sett inn det oppladbare EV3-batteriet eller seks AA-batterier.
+2. Hold løkken og den løse pluggen på kabel 4 fremover over ultralydsensoren.
 3. Trykk EV3-klossen på de åtte kortere pinnene med tallportene fremover.
 
 **RU**
 
-1. Вставьте батарейки AA или заряженный аккумулятор EV3.
-2. Уложите кабель 4 петлёй со свободным штекером над датчиком.
+1. Установите аккумулятор EV3 или шесть батареек AA.
+2. Держите петлю и свободный штекер кабеля 4 впереди, над ультразвуковым датчиком.
 3. Наденьте EV3 на восемь коротких штифтов цифровыми портами вперёд.
 
 **DE**
 
-1. Setze die AA-Batterien oder den geladenen EV3-Akku ein.
-2. Lege Kabel 4 in einer Schlaufe mit dem freien Stecker über den Sensor.
+1. Setze den EV3-Akku oder sechs AA-Batterien ein.
+2. Halte die Schlaufe und den losen Stecker von Kabel 4 vorn über dem Ultraschallsensor.
 3. Drücke den EV3 mit den nummerierten Buchsen nach vorn auf die acht kürzeren Stifte.
 
 ## Cables and final checks · Kabler og sluttkontroll · Кабели и проверка · Kabel und Abschlussprüfung
 
-### 87 / 93
+### 87 / 94
 
 | <img src="../../../../../studio/guides/own/parts/11146-0.webp" alt="11146-0" width="72"> | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|:---:|
@@ -2428,7 +2428,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Stecke ein 25 cm langes Kabel in den mittleren Motor.
 3. In Schritt 87 und 88 siehst du die Motorstecker ohne Kabel.
 
-### 88 / 93
+### 88 / 94
 
 ![88](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-88.png)
 
@@ -2456,7 +2456,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Verbinde den linken Motor mit B.
 3. Verbinde den rechten Motor mit C.
 
-### 89 / 93
+### 89 / 94
 
 ![89](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-89.png)
 
@@ -2464,27 +2464,27 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Loop extra cable up behind the EV3.
 2. Keep the loops clear of the wheels and skids.
-3. Only the motor cables are shown. Leave plug 4 loose above the sensor.
+3. Leave plug 4 above the sensor. Only the motor cables are shown.
 
 **NB**
 
 1. Legg overflødig kabel i løkker opp bak EV3-klossen.
 2. Hold løkkene unna hjulene og meiene.
-3. Bare motorkablene vises. La plugg 4 være løs over sensoren.
+3. La plugg 4 ligge over sensoren. Bare motorkablene vises.
 
 **RU**
 
 1. Сверните лишние участки кабеля в петли за блоком EV3.
 2. Петли не должны задевать колёса и полозья.
-3. Показаны только кабели моторов. Оставьте штекер 4 свободным над датчиком.
+3. Оставьте штекер 4 над датчиком. Показаны только кабели моторов.
 
 **DE**
 
 1. Lege die übrige Kabellänge in Schlaufen hinten am EV3 nach oben.
 2. Halte die Schlaufen von Rädern und Kufen fern.
-3. Du siehst nur die Motorkabel. Lass Stecker 4 lose über dem Sensor.
+3. Lass Stecker 4 über dem Sensor. Nur die Motorkabel sind abgebildet.
 
-### 90 / 93
+### 90 / 94
 
 | <img src="../../../../../studio/guides/own/parts/11145-0.webp" alt="11145-0" width="72"> |
 |:---:|
@@ -2512,7 +2512,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Stecke je ein 25 cm langes Kabel in die beiden Farbsensoren.
 2. In Schritt 90 und 91 siehst du die Stecker ohne Kabel.
 
-### 91 / 93
+### 91 / 94
 
 ![91](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-91.png)
 
@@ -2540,35 +2540,35 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 2. Verbinde den linken Farbsensor mit 3.
 3. Verbinde den Ultraschallsensor mit 4.
 
-### 92 / 93
+### 92 / 94
 
 ![92](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-92.png)
 
 **EN**
 
-1. Loop the slack above the sensors and behind the ultrasonic eyes.
+1. Loop the slack above the colour sensors and over the ultrasonic sensor.
 2. Keep both forks and lenses clear.
 3. Leave the motor loops in place.
 
 **NB**
 
-1. Legg løkkene over sensorene og bak ultralydøynene.
+1. Legg løkkene over fargesensorene og ultralydsensoren.
 2. Hold begge gaflene og linsene fri.
 3. La motorkablene ligge i løkker som før.
 
 **RU**
 
-1. Сверните лишнюю длину в петли над датчиками позади глазков дальномера.
+1. Уложите кабели петлями над датчиками цвета и ультразвуковым датчиком.
 2. Оставьте обе вилки и линзы свободными.
 3. Оставьте петли кабелей моторов на месте.
 
 **DE**
 
-1. Lege die Schlaufen über die Sensoren und hinter die Ultraschallaugen.
+1. Lege die Schlaufen über die Farbsensoren und den Ultraschallsensor.
 2. Halte beide Gabeln und Linsen frei.
 3. Lass die Schlaufen der Motorkabel an ihrem Platz.
 
-### 93 / 93
+### 93 / 94
 
 ![93](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-93.png)
 
@@ -2595,3 +2595,33 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 1. Starte mit beiden Gabelspitzen etwa 7 mm über dem Boden.
 2. Starte den 10°-Hubtest nur aus dieser Position.
 3. Prüfe beide Farbsensoren über der weißen Linie auf einem dunklen, ebenen Boden.
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 94 / 94
+
+![94](../../../../../studio/guides/lessons/cad-tracked/triple-torque-step-94.png)
+
+**EN**
+
+1. Switch off the EV3 with all six cables still plugged in.
+2. Hold the supports down as a helper lifts the EV3 straight up about 6 cm.
+3. Change the batteries and put everything back in reverse order.
+
+**NB**
+
+1. Slå av EV3-klossen med alle seks kablene tilkoblet.
+2. Hold støttene nede mens en hjelper løfter EV3-klossen rett opp ca. 6 cm.
+3. Bytt batteriene og sett alt tilbake i motsatt rekkefølge.
+
+**RU**
+
+1. Выключите EV3, оставив все шесть кабелей подключёнными.
+2. Придержите опоры, пока помощник поднимает EV3 прямо вверх примерно на 6 см.
+3. Замените батарейки и соберите всё в обратном порядке.
+
+**DE**
+
+1. Schalte den EV3 aus und lass alle sechs Kabel eingesteckt.
+2. Halte die Stützen fest, während jemand den EV3 etwa 6 cm senkrecht anhebt.
+3. Wechsle die Batterien und baue alles in umgekehrter Reihenfolge wieder zusammen.

@@ -721,6 +721,10 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
             rows = routed(rows, [route for route in step["routes"] if route not in fixed])
             if not new and step.get("away"):
                 before = len(rows) - len(step["routes"]) + len(fixed)
+            # Keep the same cable poses and fading in a second view or a locator.
+            for kind, panel in extra.get(n, []):
+                if kind in ("second", "whole"):
+                    panel[2:4] = rows, before
         tasks.append([str(folder/file), eye, rows, before, bool(new), arrows, down, rings, focus, 1200, step.get("tags")])
     out = render(tasks, source)
     if extra: render([task for step in extra.values() for _, task in step], source)
