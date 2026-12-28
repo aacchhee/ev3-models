@@ -147,7 +147,8 @@ def check(key, checks):
             sid = action["id"]
             step = guide["steps"][number]
             number += 1
-            if sid in names or step.get("optional", 0) != option:
+            # The base of a guide can end with an optional section of its own, such as changing the batteries.
+            if sid in names or step.get("optional", 0) != (option or action.get("optional", 0)):
                 raise ValueError((key, number, sid, "ID or branch"))
             names.add(sid)
             page = int(re.search(r"\d+", str(pages[sid]))[0])
@@ -168,8 +169,12 @@ def check(key, checks):
             if tray != expected:
                 raise ValueError((key, number, sid, "tray", tray - expected, expected - tray))
         print(label, len(frames), "steps,", len(parts), "pieces,", seats, "stop contacts,", collars, "pin approaches")
-    if number != len(guide["steps"]):
+    # A last section, such as Change the batteries, takes the base apart. It adds no part.
+    rest = guide["steps"][number:]
+    if any(step["parts"] or step.get("optional") != len(modules) + 1 for step in rest):
         raise ValueError((key, "extra steps"))
+    if modules and len(guide["extra"]) != len(modules) + bool(rest):
+        raise ValueError((key, "section headings"))
     recipes = {
         "driving-base": [("generate.py", "--check"), ("fit.py",)],
         "color-sorter": [("verify.py",)],

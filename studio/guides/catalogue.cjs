@@ -145,7 +145,9 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       groups.set(course,[]);
     }
     steps.forEach((step,i)=>{
-      const key=modules && step.optional ? id+'/'+modules[step.optional-1] : id;
+      // A section after the last module, such as Change the batteries, belongs to the base.
+      const attachment=modules?.[step.optional-1];
+      const key=attachment ? id+'/'+attachment : id;
       assert.ok(groups.has(key),key);
       groups.get(key).push({...step,number:i+1});
     });
@@ -180,7 +182,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         assert.ok(Array.isArray(extraPages) && extraPages.every(n=>Number.isInteger(n) && n>0 && page>0),key);
         assert.equal(new Set([page,...extraPages]).size,extraPages.length+1,key);
         const references=extraPages.length ? ' data-extra-pages="'+extraPages.join(' ')+'"' : '';
-        if (!modules && optional && rows[i-1]?.optional!==optional)
+        if (key===id && optional && rows[i-1]?.optional!==optional)
           html.push('</div><div class="chapter"><h2>'+translations(extra[optional-1])+'</h2>');
         // A step without new parts gets no hint about them.
         const hint=parts ? '' : ' data-hint=""';
