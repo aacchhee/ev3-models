@@ -377,10 +377,10 @@
       "id": "gyro-ready",
       "refs": [],
       "text": [
-        ["Keep the loop clear of the ball.", "To reach inputs 2 and 3 later, pull the mast off first.", "Keep the sensor level and still when you switch on."],
-        ["Hold løkken unna kulen.", "Skal du nå inngang 2 og 3 senere, trekker du av masten først.", "Hold sensoren vannrett og i ro ved oppstart."],
-        ["Петля не должна задевать шарик.", "Чтобы потом добраться до входов 2 и 3, сначала снимите стойку.", "При включении держите датчик горизонтально и неподвижно."],
-        ["Halte die Schlaufe von der Kugel fern.", "Zieh zuerst den Mast ab, wenn du später an Eingang 2 oder 3 musst.", "Halte den Sensor beim Einschalten waagerecht und ruhig."]
+        ["Keep the loop clear of the ball.", "To charge the battery or reach inputs 2 and 3 later, pull the mast off first.", "Keep the sensor level and still when you switch on."],
+        ["Hold løkken unna kulen.", "Skal du lade batteriet eller nå inngang 2 og 3 senere, trekker du av masten først.", "Hold sensoren vannrett og i ro ved oppstart."],
+        ["Петля не должна задевать шарик.", "Чтобы потом зарядить аккумулятор или добраться до входов 2 и 3, сначала снимите стойку.", "При включении держите датчик горизонтально и неподвижно."],
+        ["Halte die Schlaufe von der Kugel fern.", "Zieh zuerst den Mast ab, wenn du später den Akku laden willst oder an Eingang 2 oder 3 musst.", "Halte den Sensor beim Einschalten waagerecht und ruhig."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 4,

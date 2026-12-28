@@ -1160,10 +1160,10 @@
     },
     {
       "text": [
-        "Keep the loop clear of the ball.\nTo reach inputs 2 and 3 later, pull the mast off first.\nKeep the sensor level and still when you switch on.",
-        "Hold løkken unna kulen.\nSkal du nå inngang 2 og 3 senere, trekker du av masten først.\nHold sensoren vannrett og i ro ved oppstart.",
-        "Петля не должна задевать шарик.\nЧтобы потом добраться до входов 2 и 3, сначала снимите стойку.\nПри включении держите датчик горизонтально и неподвижно.",
-        "Halte die Schlaufe von der Kugel fern.\nZieh zuerst den Mast ab, wenn du später an Eingang 2 oder 3 musst.\nHalte den Sensor beim Einschalten waagerecht und ruhig."
+        "Keep the loop clear of the ball.\nTo charge the battery or reach inputs 2 and 3 later, pull the mast off first.\nKeep the sensor level and still when you switch on.",
+        "Hold løkken unna kulen.\nSkal du lade batteriet eller nå inngang 2 og 3 senere, trekker du av masten først.\nHold sensoren vannrett og i ro ved oppstart.",
+        "Петля не должна задевать шарик.\nЧтобы потом зарядить аккумулятор или добраться до входов 2 и 3, сначала снимите стойку.\nПри включении держите датчик горизонтально и неподвижно.",
+        "Halte die Schlaufe von der Kugel fern.\nZieh zuerst den Mast ab, wenn du später den Akku laden willst oder an Eingang 2 oder 3 musst.\nHalte den Sensor beim Einschalten waagerecht und ruhig."
       ],
       "parts": "",
       "optional": 4,
