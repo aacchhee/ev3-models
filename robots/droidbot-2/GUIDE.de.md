@@ -239,7 +239,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Verbinde jeden Fahrmotor mit einem 25 cm langen Kabel.
 2. Kennzeichne das linke Kabel mit B und das rechte mit C.
-3. Halte beide Stecker über dem Heckrahmen.
+3. Halte beide Stecker über dem hinteren Balken.
 
 ![Schritt 22](../../studio/guides/lessons/cad-tracked/droidbot-2-drive-leads-p29.png)
 
@@ -517,7 +517,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Lass den Roboter umgedreht liegen. Einige schon eingebaute Teile sind hier ausgeblendet.
 2. Führe den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.
-3. Senke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab.
+3. Senke den roten Winkel zwischen den zwei roten Naben ab, eine Noppe vor den Löchern.
 
 ![Schritt 53](../../studio/guides/lessons/cad-tracked/droidbot-2-line-up-sonar-p76.png)
 
