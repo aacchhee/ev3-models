@@ -2781,25 +2781,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 **EN**
 
 1. Charge the pack in place below the numbered ports.
-2. AA change → switch off and go to 107 with all leads connected.
-3. Use 103–106 only for leads that pull tight.
+2. AA change → find a helper, switch off and go to 107 with all cables connected.
+3. Use 103–106 only for cables that pull tight.
 
 **NB**
 
 1. Lad batteripakken på plass under portene med tall.
-2. Bytte AA-batterier → slå av og gå til 107 med alle kablene tilkoblet.
+2. Bytte AA-batterier → finn en hjelper, slå av og gå til 107 med alle kablene tilkoblet.
 3. Bruk 103–106 bare for kabler som strammes.
 
 **RU**
 
 1. Заряжайте аккумулятор на месте под пронумерованными портами.
-2. Замена батареек AA → выключите EV3 и перейдите к шагу 107, не отсоединяя провода.
-3. Шаги 103–106 нужны только для натянутых проводов.
+2. Замена батареек AA → позовите помощника, выключите EV3 и перейдите к шагу 107, не отсоединяя кабели.
+3. Шаги 103–106 нужны только для натянутых кабелей.
 
 **DE**
 
-1. Lade den eingebauten Akku unter den nummerierten Buchsen.
-2. AA-Wechsel → schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.
+1. Lade den eingebauten Akku unter den nummerierten Anschlüssen.
+2. AA-Wechsel → hol dir einen Helfer, schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.
 3. Nutze 103–106 nur für Kabel, die spannen.
 
 ### 103 / 110
@@ -2818,7 +2818,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Если провод 3 натянут, нажмите на защёлку и выньте штекер из EV3.
+1. Если кабель 3 натянут, нажмите на защёлку и выньте штекер из EV3.
 2. Оставьте оба конца кабеля 4 подключёнными.
 
 **DE**
@@ -2842,7 +2842,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Если провод C натянут, нажмите на защёлку и выньте штекер из EV3.
+1. Если кабель C натянут, нажмите на защёлку и выньте штекер из EV3.
 2. Оставьте другой конец в разъёме правого ходового мотора.
 
 **DE**
@@ -2866,7 +2866,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Если провод B натянут, нажмите на защёлку и выньте штекер из EV3.
+1. Если кабель B натянут, нажмите на защёлку и выньте штекер из EV3.
 2. Оставьте другой конец в разъёме левого ходового мотора.
 
 **DE**
@@ -2890,7 +2890,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **RU**
 
-1. Если провод A натянут, нажмите на защёлку и выньте штекер из EV3.
+1. Если кабель A натянут, нажмите на защёлку и выньте штекер из EV3.
 2. Оставьте другой конец в разъёме мотора вилки.
 
 **DE**
@@ -2904,26 +2904,26 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **EN**
 
-1. Turn the robot upside down. Support the EV3 without resting it on the IR sensor.
-2. Have a helper lift the chassis with its six pins straight up 7 cm and hold until 110.
-3. If a lead tightens, lower the chassis. Free only that plug (103–106) and retry.
+1. Turn the robot upside down. Lay the EV3 screen down on a box or book at least 3 cm high. The infrared sensor must hang over the edge.
+2. Keep a hand on the EV3 and the cables free. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 110.
+3. If a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again.
 
 **NB**
 
-1. Snu roboten opp ned. Støtt EV3 uten å la den hvile på IR-sensoren.
-2. Be en hjelper løfte understellet med de seks pinnene 7 cm rett opp og holde til 110.
-3. Stram kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen.
+1. Snu roboten opp ned. Legg EV3 med skjermen ned på en eske eller bok som er minst 3 cm høy. IR-sensoren skal henge utenfor kanten.
+2. Hold en hånd på EV3 og kablene fri. Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 110.
+3. Strammes en kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen.
 
 **RU**
 
-1. Переверните робота. Поддерживайте EV3, не опирая его на ИК-датчик.
-2. Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 110.
-3. Провод натянулся? Опустите шасси. Отсоедините только этот штекер (103–106) и повторите.
+1. Переверните робота. Положите EV3 экраном вниз на коробку или книгу толщиной не меньше 3 см. ИК-датчик должен висеть за краем.
+2. Придерживайте EV3 рукой и не прижимайте кабели. Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 110.
+3. Кабель натянулся? Опустите шасси. Отсоедините только этот штекер (103–106) и повторите.
 
 **DE**
 
-1. Drehe den Roboter um. Stütze den EV3, ohne ihn auf den IR-Sensor zu legen.
-2. Ein Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.
+1. Drehe den Roboter um. Lege den EV3 mit dem Display nach unten auf eine Schachtel oder ein Buch, mindestens 3 cm hoch. Der Infrarotsensor muss über die Kante ragen.
+2. Halte den EV3 mit einer Hand fest und die Kabel frei. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.
 3. Spannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut.
 
 ### 108 / 110
@@ -2994,18 +2994,18 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **NB**
 
-1. Hold kablene unna. Senk alle seks pinnene i hullene, tallportene mot gaffelen.
+1. Hold kablene unna. Senk alle seks tappene i hullene, portene med tall mot gaffelen.
 2. Trykk delene sammen. Sett roboten på hjulene.
-3. Sett inn løse plugger med låsen opp. A–C bakfra, 3 forfra. Sjekk mot 101.
+3. Sett inn løse plugger med låsetappen opp. A–C bakfra, 3 forfra. Sjekk mot 101.
 
 **RU**
 
-1. Уберите провода в сторону. Опустите шесть штифтов в отверстия, порты с цифрами к вилке.
+1. Уберите кабели в сторону. Опустите шесть штифтов в отверстия, порты с цифрами к вилке.
 2. Соедините до упора. Поставьте робота на колёса.
 3. Подключите снятые штекеры защёлкой вверх. A–C сзади, 3 спереди. Сверьтесь с шагом 101.
 
 **DE**
 
-1. Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, Zahlenbuchsen zur Gabel.
+1. Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.
 2. Drückt die Teile zusammen. Stellt den Roboter auf die Räder.
 3. Stecke lose Stecker mit Lasche oben ein. A–C von hinten, 3 von vorn. Prüfe wie in 101.

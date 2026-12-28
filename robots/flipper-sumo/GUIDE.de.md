@@ -1126,8 +1126,8 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von vorn gesehen.*
 
-1. Lade den eingebauten Akku unter den nummerierten Buchsen.
-2. AA-Wechsel → schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.
+1. Lade den eingebauten Akku unter den nummerierten Anschlüssen.
+2. AA-Wechsel → hol dir einen Helfer, schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.
 3. Nutze 103–106 nur für Kabel, die spannen.
 
 ![Schritt 102](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-102.png)
@@ -1172,8 +1172,8 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von vorn gesehen.*
 
-1. Drehe den Roboter um. Stütze den EV3, ohne ihn auf den IR-Sensor zu legen.
-2. Ein Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.
+1. Drehe den Roboter um. Lege den EV3 mit dem Display nach unten auf eine Schachtel oder ein Buch, mindestens 3 cm hoch. Der Infrarotsensor muss über die Kante ragen.
+2. Halte den EV3 mit einer Hand fest und die Kabel frei. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.
 3. Spannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut.
 
 ![Schritt 107](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-107.png)
@@ -1202,7 +1202,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von vorn gesehen.*
 
-1. Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, Zahlenbuchsen zur Gabel.
+1. Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.
 2. Drückt die Teile zusammen. Stellt den Roboter auf die Räder.
 3. Stecke lose Stecker mit Lasche oben ein. A–C von hinten, 3 von vorn. Prüfe wie in 101.
 

@@ -1127,8 +1127,8 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 *Seen from the front.*
 
 1. Charge the pack in place below the numbered ports.
-2. AA change → switch off and go to 107 with all leads connected.
-3. Use 103–106 only for leads that pull tight.
+2. AA change → find a helper, switch off and go to 107 with all cables connected.
+3. Use 103–106 only for cables that pull tight.
 
 ![Step 102](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-102.png)
 
@@ -1172,9 +1172,9 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from the front.*
 
-1. Turn the robot upside down. Support the EV3 without resting it on the IR sensor.
-2. Have a helper lift the chassis with its six pins straight up 7 cm and hold until 110.
-3. If a lead tightens, lower the chassis. Free only that plug (103–106) and retry.
+1. Turn the robot upside down. Lay the EV3 screen down on a box or book at least 3 cm high. The infrared sensor must hang over the edge.
+2. Keep a hand on the EV3 and the cables free. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 110.
+3. If a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again.
 
 ![Step 107](../../studio/guides/lessons/cad-tracked/flipper-sumo-step-107.png)
 

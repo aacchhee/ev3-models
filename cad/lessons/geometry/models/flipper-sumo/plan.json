@@ -5846,22 +5846,22 @@
    "text": [
     [
      "Charge the pack in place below the numbered ports.",
-     "AA change → switch off and go to 107 with all leads connected.",
-     "Use 103–106 only for leads that pull tight."
+     "AA change → find a helper, switch off and go to 107 with all cables connected.",
+     "Use 103–106 only for cables that pull tight."
     ],
     [
      "Lad batteripakken på plass under portene med tall.",
-     "Bytte AA-batterier → slå av og gå til 107 med alle kablene tilkoblet.",
+     "Bytte AA-batterier → finn en hjelper, slå av og gå til 107 med alle kablene tilkoblet.",
      "Bruk 103–106 bare for kabler som strammes."
     ],
     [
      "Заряжайте аккумулятор на месте под пронумерованными портами.",
-     "Замена батареек AA → выключите EV3 и перейдите к шагу 107, не отсоединяя провода.",
-     "Шаги 103–106 нужны только для натянутых проводов."
+     "Замена батареек AA → позовите помощника, выключите EV3 и перейдите к шагу 107, не отсоединяя кабели.",
+     "Шаги 103–106 нужны только для натянутых кабелей."
     ],
     [
-     "Lade den eingebauten Akku unter den nummerierten Buchsen.",
-     "AA-Wechsel → schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.",
+     "Lade den eingebauten Akku unter den nummerierten Anschlüssen.",
+     "AA-Wechsel → hol dir einen Helfer, schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.",
      "Nutze 103–106 nur für Kabel, die spannen."
     ]
    ],
@@ -5886,7 +5886,7 @@
      "La kabel 4 være koblet til i begge ender."
     ],
     [
-     "Если провод 3 натянут, нажмите на защёлку и выньте штекер из EV3.",
+     "Если кабель 3 натянут, нажмите на защёлку и выньте штекер из EV3.",
      "Оставьте оба конца кабеля 4 подключёнными."
     ],
     [
@@ -5915,7 +5915,7 @@
      "La den andre enden sitte i høyre drivmotor."
     ],
     [
-     "Если провод C натянут, нажмите на защёлку и выньте штекер из EV3.",
+     "Если кабель C натянут, нажмите на защёлку и выньте штекер из EV3.",
      "Оставьте другой конец в разъёме правого ходового мотора."
     ],
     [
@@ -5944,7 +5944,7 @@
      "La den andre enden sitte i venstre drivmotor."
     ],
     [
-     "Если провод B натянут, нажмите на защёлку и выньте штекер из EV3.",
+     "Если кабель B натянут, нажмите на защёлку и выньте штекер из EV3.",
      "Оставьте другой конец в разъёме левого ходового мотора."
     ],
     [
@@ -5973,7 +5973,7 @@
      "La den andre enden sitte i gaffelmotoren."
     ],
     [
-     "Если провод A натянут, нажмите на защёлку и выньте штекер из EV3.",
+     "Если кабель A натянут, нажмите на защёлку и выньте штекер из EV3.",
      "Оставьте другой конец в разъёме мотора вилки."
     ],
     [
@@ -5994,23 +5994,23 @@
    ],
    "text": [
     [
-     "Turn the robot upside down. Support the EV3 without resting it on the IR sensor.",
-     "Have a helper lift the chassis with its six pins straight up 7 cm and hold until 110.",
-     "If a lead tightens, lower the chassis. Free only that plug (103–106) and retry."
+     "Turn the robot upside down. Lay the EV3 screen down on a box or book at least 3 cm high. The infrared sensor must hang over the edge.",
+     "Keep a hand on the EV3 and the cables free. The helper lifts the chassis with its six pins straight up 7 cm and holds it until 110.",
+     "If a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again."
     ],
     [
-     "Snu roboten opp ned. Støtt EV3 uten å la den hvile på IR-sensoren.",
-     "Be en hjelper løfte understellet med de seks pinnene 7 cm rett opp og holde til 110.",
-     "Stram kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen."
+     "Snu roboten opp ned. Legg EV3 med skjermen ned på en eske eller bok som er minst 3 cm høy. IR-sensoren skal henge utenfor kanten.",
+     "Hold en hånd på EV3 og kablene fri. Hjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 110.",
+     "Strammes en kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen."
     ],
     [
-     "Переверните робота. Поддерживайте EV3, не опирая его на ИК-датчик.",
-     "Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 110.",
-     "Провод натянулся? Опустите шасси. Отсоедините только этот штекер (103–106) и повторите."
+     "Переверните робота. Положите EV3 экраном вниз на коробку или книгу толщиной не меньше 3 см. ИК-датчик должен висеть за краем.",
+     "Придерживайте EV3 рукой и не прижимайте кабели. Помощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 110.",
+     "Кабель натянулся? Опустите шасси. Отсоедините только этот штекер (103–106) и повторите."
     ],
     [
-     "Drehe den Roboter um. Stütze den EV3, ohne ihn auf den IR-Sensor zu legen.",
-     "Ein Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.",
+     "Drehe den Roboter um. Lege den EV3 mit dem Display nach unten auf eine Schachtel oder ein Buch, mindestens 3 cm hoch. Der Infrarotsensor muss über die Kante ragen.",
+     "Halte den EV3 mit einer Hand fest und die Kabel frei. Der Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 110.",
      "Spannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut."
     ]
    ],
@@ -6098,17 +6098,17 @@
      "Refit loose plugs, latches up. A–C from behind, 3 from the front. Check 101."
     ],
     [
-     "Hold kablene unna. Senk alle seks pinnene i hullene, tallportene mot gaffelen.",
+     "Hold kablene unna. Senk alle seks tappene i hullene, portene med tall mot gaffelen.",
      "Trykk delene sammen. Sett roboten på hjulene.",
-     "Sett inn løse plugger med låsen opp. A–C bakfra, 3 forfra. Sjekk mot 101."
+     "Sett inn løse plugger med låsetappen opp. A–C bakfra, 3 forfra. Sjekk mot 101."
     ],
     [
-     "Уберите провода в сторону. Опустите шесть штифтов в отверстия, порты с цифрами к вилке.",
+     "Уберите кабели в сторону. Опустите шесть штифтов в отверстия, порты с цифрами к вилке.",
      "Соедините до упора. Поставьте робота на колёса.",
      "Подключите снятые штекеры защёлкой вверх. A–C сзади, 3 спереди. Сверьтесь с шагом 101."
     ],
     [
-     "Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, Zahlenbuchsen zur Gabel.",
+     "Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.",
      "Drückt die Teile zusammen. Stellt den Roboter auf die Räder.",
      "Stecke lose Stecker mit Lasche oben ein. A–C von hinten, 3 von vorn. Prüfe wie in 101."
     ]
