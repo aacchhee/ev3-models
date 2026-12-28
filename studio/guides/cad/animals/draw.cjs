@@ -24,19 +24,6 @@ function plate(name,eye,parts,upVector){
   render(parts,eye,1280,file,2,upVector);
   console.log(name,parts.length,fs.statSync(file).size);
 }
-// The loose outside beam is deliberately separated, as in original step 17.
-plate('wytch3-p19',[-.12,.73,-1],[
-  beam(32278,60,0),beam(32278,-60,20),beam(32278,60,94),
-  [6558,1,[-80,20,0],down],[6558,1,[80,20,0],down],[6558,1,[200,20,0],down]
-]);
-// 9L steering link, ball centres eight hole pitches apart.
-plate('wytch3-p39',[.17,.52,-1],[
-  beam(32293,-80,0),...[-80,80].map(x=>[6628,0,[x,10,0],down])
-]);
-plate('wytch3-p76',[.38,-.91,-1],[
-  [32184,4,[0,0,0],[0,1,0,0,0,1,1,0,0]],
-  ...[-20,20].flatMap(x=>[[4519,71,[x,0,10],right],['32123a',14,[x,0,-15]]])
-]);
 // The eye of each connector faces the pin. Both free blue pin ends face right.
 plate('east3r-bunny-p38',[.24,-.8,-1],[1,-1].flatMap(s=>{
   const z=44*s;

@@ -10,7 +10,6 @@ from render import HERE, stages
 
 # Model name, original booklet, designer, camera for the completed assembly
 MODELS = {
-    "wytch3": ("WYTCH3", "wytch3.pdf", "Ahmad Sahar, Tomafuwi Productions", [.72,-.37,-1]),
     "east3r-bunny": ("EAST3R BUNNY", "EAST3RBUNNY.pdf", "Ahmad Sahar, Tomafuwi Productions", [.85,-.45,1]),
     "roost3r": ("ROOST3R", "ROOST3R.pdf", "Ahmad Sahar, Tomafuwi Productions", [.72,-.42,1]),
     "driving-bas3": ("Driving Bas3", "DrivingBas3.pdf", "Ahmad Sahar, Tomafuwi Productions", [-.82,-.55,1]),
@@ -33,17 +32,6 @@ INTRO = (
     "Начните с отдельных деталей. Ранее установленные детали показаны бледным цветом. Сверяйте скрытые крепления и проводку с оригиналом. Сборка не проверена на практике.",
     "Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Prüfe verdeckte Verbindungen und Kabel im Original. Der Aufbau wurde nicht praktisch getestet.",
 )
-
-
-def introduction(key):
-    if key != "wytch3":
-        return INTRO
-    return (
-        "Unpowered adaptation. Start with loose pieces. Earlier parts appear pale. In addition to Home 31313, set out two grey 44374 rotors, one yellow half bush and one white panel each of 11946 and 11947. The EV3 shown has a rechargeable pack. Leave cables off. No physical test.",
-        "Tilpasset modell uten strøm. Start med løse deler. Tidligere deler vises i lyse farger. I tillegg til Home 31313 trenger du to grå rotorer 44374, én gul halvbøssing og ett hvitt panel av hver type, 11946 og 11947. EV3 vises med oppladbart batteri. La kablene være frakoblet. Ikke testet fysisk.",
-        "Адаптированная модель без питания. Начните с отдельных деталей. Установленные детали показаны бледным цветом. К набору Home 31313 добавьте два серых ротора 44374, одну жёлтую полувтулку и по одной белой панели 11946 и 11947. На рисунке у EV3 аккумулятор. Не подключайте кабели. Сборка не проверена на практике.",
-        "Angepasster Aufbau ohne Strom. Beginne mit losen Teilen. Bereits montierte Teile erscheinen blass. Ergänze Home 31313 um zwei graue Rotoren 44374, eine gelbe Halbbuchse und je ein weißes Paneel 11946 und 11947. Der EV3 ist mit Akku abgebildet. Lass die Kabel abgezogen. Kein Praxistest.",
-    )
 
 
 def captions(values):
@@ -69,7 +57,7 @@ def document(key):
     groups = stages(folder / "model.ldr")
     steps = json.loads((folder / "steps.json").read_text(encoding="utf-8-sig"))
     lines = [f"# {name}", "", f"{by} · [PDF]({BASE}{pdf}) · [LDraw](model.ldr) · [Source notes](CREDITS.md)", "",
-             *captions(introduction(key)), f"![{name}]({stem}.png)", ""]
+             *captions(INTRO), f"![{name}]({stem}.png)", ""]
     if key == "east3r-bunny":
         lines += ["**Keep unpowered · Ikke slå på strømmen · Не включайте питание · Strom ausgeschaltet lassen**", ""]
     jobs, rows = [], []
@@ -103,9 +91,6 @@ def document(key):
     owner = "© GEARS Inc." if key == "simple-sugo" else "© 2020 EV3Lessons.com"
     lines += [f"{owner} · {by}. Brick Studio · LDraw reconstruction and new instructions · "
               f"[CC BY-NC-SA 4.0]({LICENCE}) · [Parts library](https://library.ldraw.org/)."]
-    if key == "wytch3":
-        lines += ["TRACK3R · [Philippe Hurbain](https://library.ldraw.org/omr/sets/1018) · "
-                  "[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · adapted chassis."]
     jobs.append([f"{key}/{stem}.png", final_eye, rows, 0, 1100])
     print(f"{key}: {len(groups)} stages, {len(rows)} placements", flush=True)
     return "\n".join(lines) + "\n", jobs
@@ -115,16 +100,7 @@ def meshes(prepare, ids, prefix):
     """Add the local third-party sensor envelope to the standard parts library."""
     if "99550c01" in ids and "99617c01" in ids:
         ids = ids | {"95658"}
-    prepare.geometry(ids - {"sugoeyes", "belt4544143"}, prefix=prefix)
-    if "belt4544143" in ids:
-        file = prepare.BUILD / (prefix+"cad.json")
-        data = json.loads(file.read_text(encoding="utf8"))
-        belt = HERE / "wytch3/belt4544143.dat"
-        surfaces = [line for line in belt.read_text(encoding="ascii").splitlines() if line.startswith("4 ")]
-        if not surfaces or any(len(line.split()) != 14 for line in surfaces):
-            raise ValueError("Invalid WYTCH3 belt")
-        data["belt4544143.dat"] = surfaces
-        file.write_text(json.dumps(data), encoding="utf8")
+    prepare.geometry(ids - {"sugoeyes"}, prefix=prefix)
     if "sugoeyes" in ids:
         file = prepare.BUILD / (prefix+"cad.json")
         data = json.loads(file.read_text(encoding="utf8"))

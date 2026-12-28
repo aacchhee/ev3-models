@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 import subprocess
 
-from guides import BASE, HERE, introduction, LANGS, LICENCE, MODELS, document, loose_parts, stages
+from guides import BASE, HERE, INTRO, LANGS, LICENCE, MODELS, document, loose_parts, stages
 
 LABELS = (
     ("English", "Assembly", "Step", "Back", "Next", "Parts", "Original", "Keep unpowered"),
@@ -90,15 +90,7 @@ def make(key, scratch, render):
     groups = [(label, loose_parts(key, rows)) for label, rows in stages(folder / 'model.ldr')]
     steps = json.loads((folder / 'steps.json').read_text(encoding='utf-8-sig'))
     def physical(rows):
-        counts = Counter((pid, colour) for pid, colour, *_ in rows)
-        if key == 'wytch3':
-            straight = counts.pop(('53992k01', 256), 0)
-            curve = counts.pop(('53992k02', 256), 0)
-            if straight or curve:
-                if straight != curve*2 or curve % 12:
-                    raise ValueError('Incomplete WYTCH3 tread')
-                counts['53992', 256] = curve // 12
-        return counts
+        return Counter((pid, colour) for pid, colour, *_ in rows)
 
     parts = sum((physical(rows) for _, rows in groups), Counter())
 
@@ -108,12 +100,6 @@ def make(key, scratch, render):
     if scratch:
         jobs = [[f'{key}/{icon(pid, colour)}', [.8, -.8, .56], [[pid, colour]], 0, 230]
                 for pid, colour in parts]
-        if key == 'wytch3':
-            # Render a single continuous tread in the tray, from the first track.
-            tread = [row for row in groups[8][1] if row[0] in ('53992k01', '53992k02')]
-            for job in jobs:
-                if job[2] == [['53992', 256]]:
-                    job[2] = tread
         subprocess.run(['node', str(HERE / 'render.cjs'), str(scratch.resolve() / 'gallery-cad.json')],
                        input=json.dumps(jobs), text=True, check=True)
 
@@ -135,9 +121,9 @@ def make(key, scratch, render):
             '<nav><button id="prev">‹</button><select id="page" aria-label="Step">' +
             ''.join(f'<option>{i}</option>' for i in range(len(steps)+1)) +
             '</select><button id="next">›</button></nav>']
-    if key in ('wytch3', 'east3r-bunny'):
+    if key == 'east3r-bunny':
         html.append(f'<strong>{labels(7)}</strong>')
-    html += [f'<article><p>{translated(introduction(key))}</p>',
+    html += [f'<article><p>{translated(INTRO)}</p>',
              f'<img class="plate" src="{stem}.png" alt="{name}">',
              f'<h2>{labels(5)} · {parts.total()}</h2>', tray(parts), '</article>']
     for n, ((_, rows), step) in enumerate(zip(groups, steps, strict=True), 1):
@@ -150,9 +136,6 @@ def make(key, scratch, render):
                  '</div></div></article>']
     owner = "© GEARS Inc." if key == "simple-sugo" else "© 2020 EV3Lessons.com"
     credit = "Brick Studio redraw and new instructions" if key == "simple-sugo" else "Brick Studio"
-    if key == 'wytch3':
-        credit = ('Brick Studio · TRACK3R <a href="https://library.ldraw.org/omr/sets/1018">Philippe Hurbain</a> '
-                  '(<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>) · WYTCH3 adaptation')
     html += [f'<footer><a href="{original}">{escape(author)}</a> · {owner} ·',
              f'{credit} · <a href="{LICENCE}">CC BY-NC-SA 4.0</a> ·',
              '<a href="https://library.ldraw.org/">LDraw.org</a></footer>',

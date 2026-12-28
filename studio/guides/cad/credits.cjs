@@ -24,7 +24,7 @@ const designs={
   'nxt-driving-base':['Muhannad Al-Khodari, roboticarena.net','NXTBase.pdf'],
   'four-wheel-sumo':['Sam Last','4WheelDriveSumoBot.lxf'],
   'flipper-sumo':['David Luders','Flipper.lxf'],
-  wytch3:[sahar,'wytch3.pdf#page=80'],
+  wytch3:[sahar,'wytch3.pdf'],
   'driving-bas3':[sahar,'DrivingBas3.pdf'],
   'nxt-rov3r':[sahar,'NXTRov3r.pdf'],
   'east3r-bunny':[sahar,'EAST3RBUNNY.pdf'],
@@ -68,7 +68,7 @@ function fields(file){
     Copyright:'Brick Studio redraw under CC BY-NC-SA 4.0. Original guides (c) 2020 EV3Lessons.com.',
     License:'https://creativecommons.org/licenses/by-nc-sa/4.0/',
     Source:page ? source.split('#')[0]+'#page='+page : source,
-    Description:credit+'. Redrawn with parts from LDraw.org.'
+    Description:credit+(id==='wytch3' ? '. TRACK3R chassis model by Philippe Hurbain, CC BY 2.0' : '')+'. Redrawn with parts from LDraw.org.'
   };
 }
 function texts(file){
