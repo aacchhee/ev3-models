@@ -3,8 +3,9 @@ from pathlib import Path
 from argparse import ArgumentParser
 from tempfile import TemporaryDirectory
 import json
+import re
 import numpy as np
-from PIL import Image, ImageDraw, ImageChops
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 from parts import HERE, ROOT, assembly, plan, frames, parts, reader, tray, check_assembly
 import draw
 import keyed_leads as lead
@@ -12,7 +13,7 @@ import pull
 
 OUT = ROOT / 'robots' / HERE.name / 'guide'
 CREDIT = ('Egg Decorator Core | Filipp Sudanov after RoboCamp. Adapted and redrawn by '
-          'Andrey Chesnokov, Brick Studio, CC BY-SA 4.0. LDraw.org parts CC BY 2.0 and 4.0. '
+          'Brick Studio, CC BY-SA 4.0. LDraw.org parts CC BY 2.0 and 4.0. '
           'https://www.youtube.com/watch?v=1yc62Ku6-4I')
 
 def save(image, name):
@@ -24,46 +25,106 @@ def save(image, name):
     exif[0x8298] = CREDIT
     image.save(OUT / f'{name}.webp', quality=91, method=4, exif=exif)
 
-def section(image, ids, key):
-    """Side cut through the seat with the installed shaft in full colour."""
-    if key not in ids:
-        raise ValueError("Missing shaft in depth view")
-    _, _, m = parts[key]
-    eye = [0, 0, -1] if abs(m[2, 0]) < .5 else [1, 0, 0]
-    rotate = np.eye(4)
-    if abs(m[1,0]) > .5:
-        rotate = assembly.rotation(-90, 'z', m[:3,3])
-    x,y = (draw.camera(eye) @ m[:3, 3])[:2]
-    scale = min(4, 600 / (20 + np.ptp(assembly.lib.triangles(parts[key][0]+'.dat')[:,:,0])))
-    box = (x-340/scale,y-130/scale,scale)
-    rgb,_ = draw.raster([(*parts[i][:2],rotate @ parts[i][2],False) for i in ids if i != key],eye,680,260,box,2)
-    panel = Image.fromarray(rgb.astype('uint8'))
-    rgb,mask = draw.raster([(*parts[key][:2],rotate @ m,True)],eye,680,260,box,2)
-    panel.paste(Image.fromarray(rgb.astype('uint8')),mask=Image.fromarray(mask.astype('uint8')*255).resize(panel.size,Image.Resampling.LANCZOS))
-    ImageDraw.Draw(panel).rounded_rectangle((1,1,678,258),12,outline=(90,169,136),width=4)
-    result = Image.new('RGB',(image.width,image.height+272),'white')
-    result.paste(image)
-    result.paste(panel,((image.width-680)//2,image.height))
+def cutaway(key, shown, eye, width):
+    """Cut away the near half of the supports along the shaft. Keep the shaft whole, front to the right."""
+    import open3d as o3d
+    from ribbon import scene
+
+    m = parts[key][2]
+    along, eye = m[:3, 0], np.array(eye, float)
+    if (np.cross([0, -1, 0], eye) @ along) < 0 and abs(along[1]) < .5:
+        along = -along  # The left end of the main picture stays on the left.
+    down = np.cross(eye, along)
+    if down @ [0, 1, -.5] < 0 and abs(along[1]) < .5:
+        down = -down
+    line = (assembly.placed(assembly.lib.triangles(parts[key][0] + '.dat').reshape(-1, 3), m) - m[:3, 3]) @ along
+    low, high = line.min() - 14, line.max() + 14
+    scale, ss = min(4.4, 900 / (high - low)), 2
+    w, h = round((high - low) * scale), round(width * scale)
+    y, x = np.mgrid[:h*ss, :w*ss]
+    start = m[:3, 3] + ((x[..., None] + .5) / (ss*scale) + low) * along + ((y[..., None] + .5) / (ss*scale) - width/2) * down
+    picture = np.full((h*ss, w*ss, 3), 255.)
+    light = np.array([-.35, -.55, 0]) @ np.stack([along, down, eye]) + eye
+    nearest = np.full(x.shape, np.inf)
+    for index in [*shown, key]:
+        solid = scene([assembly.placed(assembly.lib.triangles(parts[index][0] + '.dat'), parts[index][2])])
+        rays = np.concatenate([start + (30 if index == key else .02) * eye, np.broadcast_to(-eye, start.shape)], -1)
+        hit = solid.cast_rays(o3d.core.Tensor(rays.astype(np.float32)))
+        depth, normal = hit['t_hit'].numpy(), hit['primitive_normals'].numpy()
+        mask = np.isfinite(depth) if index == key else depth < nearest
+        if index != key:
+            nearest = np.where(mask, depth, nearest)
+        shade = .8 + .22 * np.maximum(0, np.abs(normal @ eye) * .6 + (np.sign(normal @ eye)[..., None] * normal) @ light * .5)
+        ink = draw.rgb(parts[index][1])
+        if index != key:
+            ink = .45 * ink + .55 * np.array([236, 241, 246])
+        picture[mask] = np.clip(ink * shade[mask][:, None], 0, 252)
+        solid_mask = Image.fromarray(mask.astype('uint8') * 255)
+        edge = mask & ~np.asarray(solid_mask.filter(ImageFilter.MinFilter(7)), bool)
+        picture[edge] = [62, 75, 86]
+    return Image.fromarray(picture.astype('uint8')).resize((w, h), Image.Resampling.LANCZOS)
+
+
+def section(image, detail, view):
+    """The seated shaft with the near half of its supports cut away, framed below the main picture."""
+    key, shown = detail['axle'], [i for i in detail['parts'] if i != detail['axle']]
+    m = parts[key][2]
+    upright = abs(m[1, 0]) > .5
+    eye = detail.get('eye', [0, 0, -1] if abs(m[2, 0]) < .5 else [np.sign(view[0]), 0, 0])
+    panel = cutaway(key, shown, eye, detail.get('width', 76))
+    if upright:
+        panel = panel.rotate(-90 if m[1, 0] > 0 else 90, expand=True)
+    pad = 18
+    framed = Image.new('RGB', (panel.width + 2*pad, panel.height + 2*pad), 'white')
+    framed.paste(panel, (pad, pad))
+    ImageDraw.Draw(framed).rounded_rectangle((2, 2, framed.width-3, framed.height-3), 14, outline=(90, 169, 136), width=5)
+    ink = ImageChops.difference(image, Image.new('RGB', image.size, 'white')).getbbox()
+    if upright:
+        result = Image.new('RGB', (ink[2] + framed.width + 60, max(image.height, framed.height)), 'white')
+        result.paste(image)
+        result.paste(framed, (ink[2] + 60, (result.height - framed.height) // 2))
+    else:
+        result = Image.new('RGB', (image.width, ink[3] + 20 + framed.height), 'white')
+        result.paste(image)
+        result.paste(framed, ((image.width - framed.width) // 2, ink[3] + 20))
     return result
 
-def manual_arrows(old,groups):
-    # Moulded pegs, parts held loose for the next axle, and module seats.
-    data = [*old]
-    moves = []
-    for group,shift in groups:
-        if any(shift):
-            moves.append((list(range(len(data),len(data)+len(group))),shift))
-        data.extend(group)
-    lines = [[p,c,m[:3,3].tolist(),m[:3,:3].ravel().tolist()] for p,c,m in data]
-    if not moves or pull.pull(assembly.lib,lines,moves)[1]:
-        return []
-    arrows = []
-    for group,shift in groups:
-        if not any(shift):
-            continue
-        pos = np.mean([m[:3,3] for _,_,m in group],axis=0)
-        arrows.append((pos+.85*np.array(shift),pos+.15*np.array(shift)))
-    return arrows
+def pegs(design):
+    """Ends of the pins moulded on a connector."""
+    result, stack = [], [(design, np.eye(4))]
+    while stack:
+        name, base = stack.pop()
+        for child, m in assembly.lib.refs(name):
+            if re.match(r'con(nect|fric)\d*\.dat', str(child).split('/')[-1]):
+                heights = assembly.lib.triangles(child)[..., 1]
+                result.append(assembly.placed(np.array([[0, heights.min(), 0], [0, heights.max(), 0]]), base @ m))
+            elif str(child).startswith('s/'):
+                stack.append((child, base @ m))
+    return result
+
+
+def joints(library, rows, loose=pull.joints):
+    """Add moulded pins, so that their holes and arrows are drawn like those of separate pins."""
+    yield from loose(library, rows)
+    poses = []
+    for _, _, centre, turn in rows:
+        pose = np.eye(4)
+        pose[:3, :3], pose[:3, 3] = np.reshape(turn, (3, 3)), centre
+        poses.append(pose)
+    for i, row in enumerate(rows):
+        for ends in pegs(row[0] + '.dat') if row[0] in ('48989', '55615', '87082') else []:
+            a, b = assembly.placed(ends, poses[i])
+            axis, length = (b - a) / np.linalg.norm(b - a), np.linalg.norm(b - a)
+            for k, other in enumerate(rows):
+                for start, end in assembly.placed(np.array(library.holes(other[0] + '.dat')).reshape(-1, 3), poses[k]).reshape(-1, 2, 3):
+                    low, high = sorted(((start - a) @ axis, (end - a) @ axis))
+                    if k != i and np.linalg.norm(np.cross(start - a, axis)) < 1 and np.linalg.norm(
+                            np.cross(end - a, axis)) < 1 and min(high, length) - max(low, 0) > 3:
+                        yield i, k, axis, (a, b), (start, end)
+
+
+pull.joints = joints
+
 
 def cable_parts(step):
     result = []
@@ -80,14 +141,15 @@ def plate(index, temp):
         return wiring(step)
     old = [parts[i] for i in frame.before]
     groups = [([parts[i] for i in ids],shift) for ids,shift in frame.pull]
+    # Near views crop the model and add a small picture of the whole. A step drawn alone keeps the full view.
+    draw.SMALL = 0 if step.get('alone') or step['id'] == 'brick-seat' else 56
     image = draw.auto(temp/'plate.png', index, old, groups, step['eye'],
-                      whole=bool(step.get('join')), boxparts=tray(step["refs"]),
-                      hand=step.get('arrows') or manual_arrows(old,groups),
+                      whole=bool(step.get('join')), view='detail' not in step and not step.get('alone'), boxparts=tray(step["refs"]),
+                      hand=step.get('arrows', ()),
                       W=1400,H=1120)
     print(index,step['id'],draw.REPORT.get(index),flush=True)
     if 'detail' in step:
-        shaft, = step['refs']
-        image = section(image,step['detail']['parts'],shaft)
+        image = section(image, step['detail'], step['eye'])
     return image
 
 def prop(name, rings, colour):
@@ -98,47 +160,79 @@ def prop(name, rings, colour):
     draw.TUBE[name+'.dat'] = (faces,np.full(len(faces),16))
     return (name,colour,np.eye(4),True)
 
-def supplies(marker=True):
-    # The egg, felt pen and elastic are reference shapes, outside the LEGO count.
-    a = np.linspace(0,2*np.pi,64,endpoint=False)
-    c,s = np.cos(a),np.sin(a)
-    items = [prop('egg',[np.column_stack((np.full_like(c,-62+67.45*np.sin(u)),
-                    -20+44.3*np.cos(u)*c,44.3*np.cos(u)*s))
-                    for u in np.linspace(-np.pi/2,np.pi/2,45)],15)]
+# A 56 x 43 mm egg between the cups and a 10 mm pen in its holder, with the arm in the middle.
+EGG = dict(centre=(-57, -20, 0), half=70, radius=53.75)
+PEN = dict(at=(-60, 1.5), radius=12.5, tip=EGG['centre'][1] - EGG['radius'] - .5)
+BANDS = (-158, -182)
+
+
+def supplies(marker=True, egg=True):
+    """The egg, felt pen and rubber bands are reference shapes, outside the LEGO count."""
+    a = np.linspace(0, 2*np.pi, 64, endpoint=False)
+    c, s = np.cos(a), np.sin(a)
+    items = []
+    if egg:
+        x, y, z = EGG['centre']
+        items.append(prop('egg', [np.column_stack((np.full_like(c, x + EGG['half']*np.sin(u)),
+                     y + EGG['radius']*np.cos(u)*c, z + EGG['radius']*np.cos(u)*s))
+                     for u in np.linspace(-np.pi/2, np.pi/2, 45)], 15))
     if marker:
-        def pen(y,r):
-            return np.column_stack((-40+r*c,np.full_like(s,y),43+r*s))
-        items.append(prop('pen',[pen(-274,0),pen(-274,8),pen(-55,8),pen(-36,1),pen(-32,.5),pen(-32,0)],901))
-        # Each elastic wraps both rails and the front of the barrel.
         from scipy.spatial import ConvexHull
-        outline = np.vstack([np.column_stack((x+r*c,z+r*s)) for x,z,r in
-                             [(-40,43,9),(-60,60,11),(-20,60,11)]])
-        x,z = outline[ConvexHull(outline).vertices].T
-        for y in (-200,-100):
-            items.append(prop('band'+str(y),[np.column_stack((x,np.full_like(x,y+d),z))
-                          for d in (-3,3)],4))
+        (x0, z0), r, tip = PEN['at'], PEN['radius'], PEN['tip']
+        ring = lambda y, q: np.column_stack((x0+q*c, np.full_like(s, y), z0+q*s))
+        items.append(prop('pen', [ring(tip-250, 0), ring(tip-250, r-2), ring(tip-240, r), ring(tip-30, r),
+                                  ring(tip-12, 4), ring(tip-10, 2), ring(tip, 1.2), ring(tip, 0)], 901))
+        # Each band goes around the front of the pen and the back of both upright beams.
+        outline = np.vstack([np.column_stack((x+q*c, z+q*s)) for x, z, q in
+                             [(x0, z0, r+1.2), (-60, 100, 12)]] + [np.array([[-71.5, 50], [-48.5, 50]])])
+        x, z = outline[ConvexHull(outline).vertices].T
+        for y in BANDS:
+            items.append(prop(f'band{-y}', [np.column_stack((x, np.full_like(x, y+d), z)) for d in (-3, 3)], 4))
     return items
 
-def nib_view(image):
-    """Look along a tangent to the shell at the pen, with the near cup omitted."""
-    eye = [1, 0, -.24]
-    x,y = (draw.camera(eye) @ [-40,-32,43])[:2]
-    scale = 23
-    box = (x-405/scale, y-230/scale, scale)
-    pixels,_ = draw.raster(supplies()[:2],eye,810,360,box,2)
-    panel = Image.fromarray(pixels.astype('uint8'))
-    ink = ImageDraw.Draw(panel)
-    ink.rounded_rectangle((2,2,807,357),16,outline='#26815d',width=5)
-    ink.text((152,230),'1 mm',font=draw.F(48),fill='#194b3d',anchor='mm')
-    ink.line([(244,230),(325,230)],fill='#26815d',width=4)
-    ink.line([(338,230),(391,230)],fill='#26815d',width=4)
-    ink.line([(348,222),(338,230),(348,238)],fill='#26815d',width=4)
-    ink.line([(381,222),(391,230),(381,238)],fill='#26815d',width=4)
-    # Put the inset immediately below the model, independent of the camera margins.
-    bottom = ImageChops.difference(image, Image.new('RGB', image.size, 'white')).getbbox()[3]
-    result = Image.new('RGB',(image.width,bottom+390),'white')
+
+def arc(centre, radius, start, stop):
+    """An arrow around an upright shaft, seen from above."""
+    x, y, z = centre
+    return [(x + radius*np.sin(u), y, z - radius*np.cos(u)) for u in np.linspace(np.radians(start), np.radians(stop), 40)]
+
+
+# Near views of the handling steps: view, middle, width in LDU and the movements to show. True adds an arrow head at the start.
+KNOB = (160, -47, -20)
+NEAR = {
+    'open-cups': ((.5, -.55, -1), (118, -20, 0), 360, [(arc(KNOB, 36, -80, 150), True), ([(-12, -20, -62), (40, -20, -62)], False)]),
+    'practice-egg': ((.5, -.55, -1), (55, -20, 0), 460, [(arc(KNOB, 36, -80, 150), True), ([(62, -20, -62), (16, -20, -62)], False)]),
+    'pen': ((.95, -.4, -1), (-50, -140, 30), 330, []),
+    'pen-height': ((.45, -.12, -1), (-55, -80, 0), 300, [([(-95, -190, 0), (-95, -110, 0)], False)]),
+}
+
+
+def near(items, eye, centre, width, moves, W=1400, H=1000):
+    """A close view of the handling, with green arrows and a small picture of the whole robot."""
+    whole = draw.straight(items, eye, 380, 300)
+    scale, cam = W / width, draw.camera(eye)
+    middle = (cam @ np.array(centre, float))[:2]
+    # The renderer outlines whatever touches its edge, so draw a margin and cut it off.
+    pixels, _ = draw.raster(items, eye, W + 40, H + 40, (middle[0] - (W/2 + 20)/scale, middle[1] - (H/2 + 20)/scale, scale), 2)
+    image, k = Image.fromarray(pixels.astype('uint8')).crop((20, 20, W + 20, H + 20)), 3
+    sheet = Image.new('RGBA', (W*k, H*k), (0, 0, 0, 0))
+    pen = ImageDraw.Draw(sheet)
+    for points, both in moves:
+        line = (np.array([(cam @ np.array(p, float))[:2] for p in points]) - middle) * scale * k + [W*k/2, H*k/2]
+        ends = [(line[-1], line[-1] - line[-2])] + ([(line[0], line[0] - line[1])] if both else [])
+        for colour, extra in (((255, 255, 255, 255), 5), (draw.GREEN + (255,), 0)):
+            pen.line([tuple(p) for p in line], fill=colour, width=(12 + 2*extra)*k, joint='curve')
+            for tip, way in ends:
+                way = way / np.linalg.norm(way)
+                side = np.array([-way[1], way[0]])
+                pen.polygon([tuple(p) for p in (tip + way*(26 + 1.6*extra)*k, tip + (side*(22 + 1.6*extra) - way*(12 + extra))*k,
+                                                tip - (side*(22 + 1.6*extra) + way*(12 + extra))*k)], fill=colour)
+    sheet = sheet.resize((W, H), Image.Resampling.LANCZOS)
+    image.paste(sheet, (0, 0), sheet)
+    result = Image.new('RGB', (W + 420, H), 'white')
     result.paste(image)
-    result.paste(panel,((image.width-panel.width)//2,bottom+22))
+    result.paste(whole, (W + 25, 25))
+    ImageDraw.Draw(result).rounded_rectangle((W + 15, 15, W + 415, 335), 14, outline=(120, 200, 165), width=4)
     return result
 
 
@@ -148,12 +242,12 @@ def wiring(step):
     wire = k.startswith('cable-')
     items = [(*parts[i],not wire) for i in plan['cover']['refs']]
     if not wire:
-        items.extend(supplies(k!='practice-egg'))
+        items.extend(supplies(k not in ('open-cups', 'practice-egg'), k!='open-cups'))
         if k=='pattern-menu':
             leads = [(*item[:3],True) for item in leads]
+        if k in NEAR:
+            return near(items+leads, *NEAR[k])
     image = draw.straight(items+leads,step['eye'],1490,1120)
-    if k=='pen-height':
-        return nib_view(image)
     if not wire:
         return image
     key = step['routes'][-1]
@@ -168,16 +262,12 @@ def wiring(step):
         axis,latch = pose[:3,2],pose[:3,1]
         # Show the real keyed plug just before seating. The large view shows the seated ends.
         eye = .55*axis-.95*pose[:3,0]+.8*latch
-        if i==10:
-            eye = .91*axis-.95*pose[:3,0]+.35*latch
         centre = pose[:3,3]+31*axis+4*latch
         x,y = (draw.camera(eye)@centre)[:2]
         scale = 4.6
         code,c,_,_ = leads[-1]
         free = (code,c,assembly.shift(*(53*axis)),True)
         context = [(*parts[i],False)]
-        if i==10:
-            context.append((*parts[82],False))
         pixels,_ = draw.raster(context+[free],eye,700,330,
                                  (x-350/scale,y-165/scale,scale),2)
         left = 25+j*740

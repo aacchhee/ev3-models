@@ -9,7 +9,21 @@ TOOLS = Path(os.environ.get('EV3_GUIDE_TOOLS', ROOT))
 sys.path[:0] = [str(d / loc) for loc in ('cad', 'cad/variants', 'tools/hole-marks', 'tools')
                 for d in (TOOLS, ROOT)]
 import assembly
+import numpy as np
 import step_plan
+
+
+def holes(part, known=assembly.lib.holes):
+    """Two LDraw files need help before their cross holes can be marked in the pictures."""
+    if part in ('3648.dat', '3648b.dat'):  # The hole of the 24-tooth gear is drawn with plain surfaces.
+        return known(part) + [(np.array([0., 0, -10]), np.array([0., 0, 10]))]
+    if part == '45590.dat':  # The holes of the rubber block come out 1 module too long.
+        return [(start, end * [1, 1, 0] + [0, 0, 10]) for start, end in known(part)]
+    return known(part)
+
+
+assembly.lib.holes = holes
+
 
 def placement(line):
     fields = line.split()
@@ -37,9 +51,7 @@ def reader():
 
 
 def check_assembly():
-    """Validate the split motor and the two separately built assemblies before drawing."""
-    import numpy as np
-
+    """Validate the split motor, the depth views and the units built apart before drawing."""
     case, hub = parts[10], parts[11]
     if case[:2] != ('99550c01', 15) or hub[:2] != ('99617c01', 4):
         raise ValueError('Check the two components of motor C')
@@ -53,14 +65,10 @@ def check_assembly():
         if not np.allclose(pose[1:3, 3], 0, atol=1e-5) or not np.allclose(
                 pose[:3, :3], np.round(pose[:3, :3]), atol=1e-5):
             raise ValueError(f'Check the alignment of sweep part {key}')
-    for frame in frames:
-        step = frame.step
-        if 'detail' in step:
-            shaft, = step['refs']
-            if shaft not in step['detail']['parts']:
-                raise ValueError(f"Missing shaft in {step['id']}")
-        if step['id'] in ('battery', 'brick-pegs', 'brick-brackets', 'brick-link'):
-            if not set(frame.before).issubset(range(1, 10)):
-                raise ValueError('Assemble the EV3 separately before joining it')
-        if step['id'] == 'brick-seat' and set(step['join']) != set(range(1, 10)):
-            raise ValueError('Attach the complete EV3 with both brackets')
+    for step in plan['steps']:
+        detail = step.get('detail')
+        if detail and (detail['axle'] not in detail['parts'] or detail['axle'] not in step['refs']):
+            raise ValueError(f"Missing shaft in {step['id']}")
+    brick = [f for f in frames if f.step['id'].startswith(('battery', 'brick-'))]
+    if any(not set(f.before) <= {i for g in brick for i in g.step['refs']} for f in brick[:-1]):
+        raise ValueError('Assemble the EV3 separately before joining it')
