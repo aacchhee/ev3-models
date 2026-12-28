@@ -26,11 +26,36 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 8. **Hidden insertion depth.** If the main picture cannot show how far a part goes in, keep that picture and add one small framed side cutaway. Cut along the insertion axis. Show the part in its final position, including where the tip stops and how much remains outside. Check the depth against the assembled model. Keep the detail free of extra arrows.
 
    For example, an axle passes through a round beam hole into a motor. Mark the beam hole with a green circle in the main picture. Show the axle seated in the hub in the cutaway. This is enough for a hidden socket with only one possible destination.
+
+   The same rule covers a part that slides along an axle, such as a wheel rim, gear or bush. If nothing in the picture stops it, add the cutaway and say how much axle stays visible beyond it, counted in holes: “One hole of the axle still sticks out.” When a neighbouring part does stop it, name that part: “Push the bush up to the beam.” If in doubt whether the depth is clear, add the cutaway.
 9. **Optional view from above.** When the builder could mistake the socket or its orientation, a small top-down view can show which one to use. Look straight into the opening and align a green cross with the arms of the actual axle socket. If the socket faces sideways, look along the axle instead. Keep the circle on the round opening in the main view. Omit the extra view when the main picture and cutaway already make the connection clear.
 10. **EV3 and NXT leads.** In new or revised wiring drawings, show the flat cable and the keyed plug with its offset latch. Show which way the latch faces, where the plug seats and how the cable leaves it. On a straight lead the two latches sit on [opposite faces along the same edge](https://philohome.com/nxtcables/nxtcable.htm). Use a close-up if the socket is hidden. Colour traces may distinguish leads. Explain that the colours identify routes and label the ports so the builder can follow the wires without relying on colour.
     Check the plug’s insertion path and room to release the latch. Check the cable’s width, thickness, bends, twist and slack through the permitted travel. Use the connector model’s cable exit as a reference and identify any estimated clearances. A simplified length symbol in the parts box is fine.
 
 ## 3. Sets and parts
+
+### Overview
+
+Every guide opens on **0 · Overview**, so the builder sees which robot this is and what it can do. A guide is not finished without it.
+
+1. Show one large picture of the finished robot. Use the final view of the model, with all its cables, or a clear photo by the original author. Frame it without empty margins.
+2. Everything about the whole robot belongs here: the short summary, difficulty, number of steps, sets, colour mark, extra parts and options. No step repeats it.
+3. Under **What it can do**, name three or four features of exactly this robot. Say what it does and which part makes that possible, for example “One large motor lifts two forks to tip the opponent.” Leave out anything true of every EV3 robot. Use one short sentence each, for a reader aged 12, in all four languages.
+4. Check each feature against the model, the ports and the guide. Say when a feature needs an optional part. Never promise movement that our program or model does not have.
+5. **Step 1 is the first real building step.** It has no introduction, parts note or general advice.
+6. Write the features in [overviews.yml](studio/guides/lessons/overviews.yml). The build fails when a green or yellow robot has none.
+
+### Batteries
+
+**The rechargeable battery is the default and six AA batteries are the backup.** Design every robot so that both fit. A robot that can't take the rechargeable battery needs a very strong argument, written down with the model. An original author's design that we show unchanged can be such a case.
+
+1. The rechargeable battery is 18 LDU (about 7 mm) deeper than the AA lid. Keep the space under the lid free, or carry the EV3 on beams outside the deeper part. No cable may run between the battery and a part next to it.
+2. The charging plug must reach the battery on the finished robot. The socket is in the middle below ports 1 to 4. Keep the way in front of it free, 30 mm long and 8 mm wide. A loose part that swings aside by hand may hang there.
+3. The AA lid should open and the battery should come out without taking anything off. Keep the EV3 easy to lift out where that isn't possible.
+4. Run `python tools/routine-check/battery.py cad/.../model.ldr` on the finished model. It checks the fit of both batteries, the charging plug and the way out.
+5. Say in the overview which batteries fit, that the robot can be charged as it is, and what to do when AA batteries are empty.
+6. When parts must come off to change AA batteries, add a last section **Change the batteries**. Take off as little as possible, in as few moves as possible, and keep the units together. Leave cables plugged in where they reach. Draw each move, then say that everything goes back in reverse order.
+7. The step that puts in the battery names the rechargeable battery first and AA batteries second.
 
 ### Base set and extra parts
 
@@ -38,8 +63,8 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 2. **Count a second EV3 brick as another set**, even if it only runs a controller. The quadcopter uses four large motors and a separate controller brick, so it takes two Core Sets.
 3. **A few extra parts count as one set plus those parts.** A second colour sensor means “Core Set 45544 + 1 colour sensor”. Both Core 45544 and Home 31313 contain one. State where a part can be found and leave the choice of borrowing or reusing it to the builder. Avoid shopping instructions.
 4. Count the shortfall against the set inventory. Under each heading, give the count and part name directly, for example “1 large motor”. Say once that the listed parts are in addition to the base set. Label totals separately. Give useful part numbers, sizes and tested substitutes. Ignore colour differences and trivial pin substitutions when they do not affect the build. Flag calculated fits and substitutions that still need a physical check.
-5. Keep the first step compact. Use the same order for every guide, with only the headings that apply. Start with the set, then **Motors and sensors**, **Frame**, **Wheels** and any special assembly, such as **Scoop and weights**. Keep one item or related pair per line. Separate required parts, optional accessories, alternative set combinations and equipment used only by a program. List shared extras once. Keep requirements visible and put secondary sourcing or fit details behind **Part details**.
-6. Check the card, set filter, version selector and first step together in English, Norwegian Bokmål, Russian and German. A version with a required extra sensor belongs under its base set plus extras. A version without it can stay in the single-set filter. Use the [reader source notes](studio/guides/lessons/README.md#preparation-notes).
+5. Put this note on the overview and keep it compact. Use the same order for every guide, with only the headings that apply. Start with the set, then **Motors and sensors**, **Frame**, **Wheels** and any special assembly, such as **Scoop and weights**. Keep one item or related pair per line. Separate required parts, optional accessories, alternative set combinations and equipment used only by a program. List shared extras once. Keep requirements visible and put secondary sourcing or fit details behind **Part details**.
+6. Check the card, set filter, version selector and overview together in English, Norwegian Bokmål, Russian and German. A version with a required extra sensor belongs under its base set plus extras. A version without it can stay in the single-set filter. Use the [reader source notes](studio/guides/lessons/README.md#preparation-notes).
 7. Offer a separate standard-parts variant when it can be verified. Keep the original guide available and describe the difference briefly.
 
 ### Part cards
@@ -52,7 +77,7 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 
 ### Reader and wiring
 
-- Keep navigation, zoom, projects and variants together. Allow the model and version name to wrap beside the status symbol. Show preparation notes on the first step only. Check phone and tablet in both orientations, desktop, and guide zoom from 100% to 300%.
+- Keep navigation, zoom, projects and variants together. The model and version name shares one line with the section buttons, beside the status symbol, and may wrap there. It never takes a line of its own. On a phone the closed sections show only their numbers. Show preparation notes on the overview only. Check phone and tablet in both orientations, desktop, and guide zoom from 100% to 300%.
 - On **Build**, put a compact **Ports** disclosure below the instructions whenever the version has port assignments. Start it **collapsed on every step except the final step**, including earlier cabling steps. Open it automatically on the final displayed step. Builders can open or close it at any time. Keep their choice when switching languages on the same step. Apply the default again when they move to another step. In the original page viewer use the final page. Keep **Projects** and **Versions** free of this row.
 - Show the selected version’s suggested port roles and optional devices. The diagram is static. Keep model files and the compact feedback row below the guide. Omit internal IDs, lesson labels, file format notes and duplicate headings.
 - Link the design credit to the original public source. Preserve the author, copyright, adaptation credit, changes and licence. Credit Brick Studio for a Core Set adaptation. Link a verified video externally, without embedding or preloading it. Distinguish a video of the original from instructions for a variant.

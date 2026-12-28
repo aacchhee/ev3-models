@@ -46,6 +46,15 @@ joins the robot, the check fails. Keep plan.json beside the LDraw export
 when checking another placement order. The EV3 battery clips are recognised
 only at the local offset and rotation in LDraw 95646c01.
 
+## Batteries
+
+    python3 -B battery.py MODEL.ldr [...]
+
+Tests a finished robot with the AA lid and with the rechargeable battery, whichever the model holds.
+It lists the parts that share space with each battery, the parts in the way when the battery comes
+straight out, and the parts in front of the charging socket. Cables that are only sketched in the
+pictures are not in the model, so follow them by eye. Each line with `fits` should say `free`.
+
 ## What it cannot see
 
 - **Pictures:** whether they show the step, the right side, the new parts or the arrows.
