@@ -15,7 +15,7 @@ ROOT = HERE.parents[4]
 CAD = ROOT / 'cad'
 ART = ROOT / 'studio/guides/lessons/cad-tracked'
 sys.path[:0] = [str(CAD / 'variants/simple-sugo-standard'), str(CAD / 'variants'), str(CAD)]
-from battery_steps import load, outwards, unplugged
+from battery_steps import lid_off, load, outwards, unplugged
 from step_plan import reader
 from generate import select_steps
 
@@ -203,11 +203,11 @@ def render(plan, parts, frames, numbers, dest, cover):
             frame = frames[number - 1]
             step = frame.step
             earlier = [items[i] for i in frame.before]
-            groups = [([items[i] for i in ids], offset) for ids, offset in frame.pull]
+            groups, opening = lid_off(step, [([items[i] for i in ids], offset) for ids, offset in frame.pull])
             names = step.get('routes', [])
             fresh = [n for n in names if plan['routes'][n]['first'] == step['id']]
             # A new part that stays in place while others join it is as bright as they are.
-            hand = [*step.get('arrows', []), *unplugged(step, routes)]
+            hand = [*step.get('arrows', []), *unplugged(step, routes), *opening]
             opts = dict(boxparts=[items[i][:2] for i in step['refs']], tags=step.get('tags', []), W=1280, H=1024,
                         fixed_count=len(step.get('fixed', [])),
                         cables=[(*routes[name], name in fresh or name in step.get('unplug', {}) or not groups and step.get('whole', False),

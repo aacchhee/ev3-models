@@ -3952,23 +3952,23 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Now the back of the EV3 is free.
-2. Put in six new AA batteries and close the lid, or put in the rechargeable battery.
+1. Now the battery lid is free. Press the two tabs beside the loudspeaker and take it off.
+2. Put in six new AA batteries and put the lid back on, or put in the rechargeable battery.
 
 **NB**
 
-1. Nå er baksiden av EV3-en fri.
-2. Sett i seks nye AA-batterier og lukk dekselet, eller sett i det oppladbare batteriet.
+1. Nå er batteridekselet fritt. Klem på de to tappene ved høyttaleren, og ta det av.
+2. Sett i seks nye AA-batterier og sett dekselet på igjen, eller sett i det oppladbare batteriet.
 
 **RU**
 
-1. Теперь задняя сторона EV3 свободна.
-2. Вставьте шесть новых батареек AA и закройте крышку или вставьте аккумулятор.
+1. Теперь крышка батарейного отсека свободна. Нажмите на два язычка у динамика и снимите её.
+2. Вставьте шесть новых батареек AA и верните крышку на место или вставьте аккумулятор.
 
 **DE**
 
-1. Jetzt ist die Rückseite des EV3 frei.
-2. Setze sechs neue AA-Batterien ein und schließe den Deckel, oder setze den Akku ein.
+1. Jetzt ist der Batteriedeckel frei. Drücke auf die zwei Laschen am Lautsprecher und nimm ihn ab.
+2. Setze sechs neue AA-Batterien ein und den Deckel wieder auf, oder setze den Akku ein.
 
 ### 158
 
@@ -3978,22 +3978,46 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 1. Put everything back in reverse order, from step 156 to step 152.
 2. Start with the EV3, ports A to D at the top.
-3. Compare the cables with step 149.
+3. Step 159 shows where each cable goes.
 
 **NB**
 
 1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 156 til trinn 152.
 2. Begynn med EV3-en, med port A til D øverst.
-3. Sammenlign kablene med trinn 149.
+3. Trinn 159 viser hvor hver kabel skal.
 
 **RU**
 
 1. Соберите всё в обратном порядке, от шага 156 до шага 152.
 2. Сначала поставьте EV3 портами A–D вверх.
-3. Сверьте кабели с шагом 149.
+3. Шаг 159 показывает, куда идёт каждый кабель.
 
 **DE**
 
 1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 156 bis Schritt 152.
 2. Beginne mit dem EV3, Anschlüsse A bis D oben.
-3. Vergleiche die Kabel mit Schritt 149.
+3. Schritt 159 zeigt, wohin jedes Kabel gehört.
+
+### 159
+
+![159 · batteries-ports](../../../../../studio/guides/lessons/cad-tracked/puppy-batteries-ports.png)
+
+**EN**
+
+1. Check the cables at the end. The right motor goes to A, the medium motor to C and the left motor to D.
+2. The touch sensor goes to 1 and the colour sensor to 4.
+
+**NB**
+
+1. Kontroller kablene til slutt. Høyre motor går til A, den mellomstore motoren til C og venstre motor til D.
+2. Trykksensoren går til 1 og fargesensoren til 4.
+
+**RU**
+
+1. В конце проверьте кабели. Правый мотор подключён к A, средний мотор к C, левый мотор к D.
+2. Датчик касания подключён к 1, датчик цвета к 4.
+
+**DE**
+
+1. Prüfe am Ende die Kabel. Der rechte Motor gehört an A, der mittlere Motor an C und der linke Motor an D.
+2. Der Berührungssensor gehört an 1 und der Farbsensor an 4.
