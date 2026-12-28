@@ -290,9 +290,9 @@ module.exports = function stage(dist) {
     const drawings=Object.values(crops[id]||{}).reduce((n,page)=>n+page.boxes.length-1,0);
     const model=own[id];
     const base=model?.modules ? {steps:model.steps.filter(step=>!step.optional)} : model;
-    // Older drawn guides keep the estimate by pages.
-    const boxes=/^(flipper-sumo|track3r)/.test(id) && [...guide.matchAll(/data-tray="([^"]+)"/g)].map(m=>m[1]);
-    levels[id]=require('./levels.cjs')({id,own:base,pieces:pieces[id] || boxes,steps,pages:steps+drawings});
+    // Drawn guides list the parts of every step. Only photos and author's pages need an estimate.
+    const boxes=[...guide.matchAll(/data-tray="([^"]+)"/g)].map(m=>m[1]);
+    levels[id]=require('./levels.cjs')({id,own:base,pieces:pieces[id] || (boxes.length ? boxes : null),steps,pages:steps+drawings});
   }
   // Beams and axles that show their length in the parts box (lengths.py).
   const lengths=Object.fromEntries(Object.entries(require('./lengths.json')).filter(([,size])=>size));
