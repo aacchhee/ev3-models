@@ -68,8 +68,32 @@ This guide connects the left drive to D first, then the right drive to A.
 Keep the leads on their own sides.
 The historical step IDs with left and right in their names identify the
 subassemblies as viewed from the front. Use the directions above for wiring.
-Fit the rechargeable battery shown on page 78. AA cells and their cover
-change the mass distribution and need a separate balance check.
+Fit the rechargeable battery shown on page 78. Six AA cells under their own
+cover are the backup. They change the mass distribution and need a separate
+balance check.
+
+## Change the batteries
+
+The rechargeable battery is charged in the finished robot. Its socket is under
+ports 1 to 4. Leads 2 and 3 pass 4 mm from the middle of the plug, so push them
+aside. The second tread link hangs in front of the socket. With 21 to 23 mm
+free the plug meets the clip of the link in every position of its hinge, and
+swinging the link does not help. It unclips forwards or downwards past all
+other parts, and then the way is clear for at least 50 mm. The length of the
+real plug has not been measured.
+
+The motors and the frame between them cover the lid for AA cells. The last
+section, steps 203 to 208, is our own. It takes the white L beam and the grey
+bent beam off the left side, slides the EV3 to the left off its two pins and
+lays it screen down in front of the robot. Leads 1 and 4 are long enough to
+stay plugged in. A, C, D, 2 and 3 come out of the EV3 first. These steps are in
+no count of steps or parts.
+
+The section stands under batteries in plan.json, drawn by
+[batteries.py](batteries.py). In each step off names the placements that move,
+after the steps whose parts are already away, pull the drawn offset and to the
+place of the EV3 under places. The lid replaces the rechargeable battery there.
+Its routes hold the leads that are moved aside or travel with the EV3.
 
 ## Checks with the EV3 off
 
@@ -107,7 +131,7 @@ python "$m/build.py" --only cover --output build/preview
 ```
 
 Edit placements in model.ldr. Its numbered placement IDs remain stable while
-plan.json controls the 202 reader steps. The LDraw STEP separators group
+plan.json controls the 202 building steps. The LDraw STEP separators group
 mechanical checks independently of the assembly order. The plan also holds
 captions, pages, camera directions, pulls, sections and cable control points.
 [leads.py](leads.py) seats a moulded plug in each socket and draws the flat
@@ -182,6 +206,13 @@ the free plugs over the new hinge. These poses describe the route and can
 shorten the drawn span as the free end travels. Real slack, stiffness and the
 force needed to clip the hinge are outside this check. It checks the loose
 brick separately, with the battery flat on the table.
+
+The battery check takes the finished robot apart in the order of steps 203 to
+208. It slides the five plugs out of the EV3, moves each unit along its drawn
+offset every 4 LDU (1.6 mm) and compares the shared volume with every part
+still in place. It lifts the lid 44 mm from the EV3 on the table. Every lead of
+each drawing gets the cable check above with the units on their way out and
+the tabletop. How the leads move from one drawing to the next is not modelled.
 
 For a short arm sweep the check moves the plug and the first three cable
 points with each sensor, allows the next point to move halfway and holds the rest

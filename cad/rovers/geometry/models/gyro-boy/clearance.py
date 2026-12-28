@@ -1,7 +1,8 @@
-"""Check the parked pose, rotating wheel and arm envelopes, and proposed cable paths."""
+"""Check the parked pose, moving envelopes, proposed cable paths and the way to the battery lid."""
 from collections import Counter
 from itertools import combinations
 from pathlib import Path
+import re
 import sys
 
 import numpy as np
@@ -11,9 +12,12 @@ from scipy.spatial.transform import Rotation
 
 HERE = Path(__file__).resolve().parent
 CAD = HERE.parents[3]
-sys.path[:0] = [str(HERE), str(CAD), str(CAD / 'variants')]
+sys.path[:0] = [str(HERE), str(CAD), str(CAD / 'variants'), str(CAD.parent / 'tools/routine-check')]
 from assembly import lib, reference, placed, shift
+import audit_geometry
+import batteries
 import leads
+import vox
 from flat_cable import surface
 from step_plan import load
 from pull import joints
@@ -142,6 +146,23 @@ class Lead:
         return 0 if crosses(mesh, self.rings) else clearance(mesh, self.rings)
 
 
+def check_path(name, lead, view):
+    """Check the stock length, both bend radii and the gap to the parts around a lead."""
+    stock = LENGTHS[leads.port(lead.key)]
+    gap = 0 if crosses(view, lead.free) else clearance(view, lead.free)
+    print(f'{name}: {lead.length:.2f}/{stock} cm tip to tip, least bend radius {lead.flat*.4:.1f} mm '
+          f'over the flat and {lead.edge*.4:.1f} mm on edge, surface gap {gap*.4:.2f} mm')
+    if lead.length > stock or gap <= 0 or lead.flat*.4 < 3.5 or lead.edge*.4 < 8:
+        raise ValueError(f'Check cable {name}')
+
+
+def check_crossings(paths):
+    gap, pair = min((paths[i].gap(paths[j]), i+' / '+j) for i, j in combinations(paths, 2))
+    print(f'Closest flat faces {pair}: {gap*.4:.2f} mm')
+    if gap <= 0:
+        raise ValueError(f'Check crossing {pair}')
+
+
 def check_support(lead, model):
     """Use the loose brick's own back plane before it moves onto the chassis."""
     key = lead.key
@@ -212,25 +233,17 @@ def check_cables(plan, model, parts, frames):
     brick = scene([model[205], model[283]])
     paths = {key: Lead(key, route, parts) for key, route in routes.items()}
     for key, lead in paths.items():
-        stock = LENGTHS[leads.port(key)]
         check_support(lead, model)
         loose = key in ('colour-free', 'range-free')
         around = brick if loose else views[stages[key]] if key in stages else view
-        gap = 0 if crosses(around, lead.free) else clearance(around, lead.free)
-        print(f'{key}: {lead.length:.2f}/{stock} cm tip to tip, least bend radius {lead.flat*.4:.1f} mm '
-              f'over the flat and {lead.edge*.4:.1f} mm on edge, surface gap {gap*.4:.2f} mm')
-        if lead.length > stock or gap <= 0 or lead.flat*.4 < 3.5 or lead.edge*.4 < 8:
-            raise ValueError(f'Check cable {key}')
+        check_path(key, lead, around)
     # Loose leads are held clear of each other before the final connections.
     staged = [p+'-rest' for p in 'AD2314']
     for stage in [['gyro', 'touch'], ['2-lift', '3-lift'], ['2-swing', '3-swing'], ['2-rest', '3-rest', 'D-free'],
                   ['colour-free', 'range-free'],
                   staged, ['A', 'D', *staged[2:]], ['A', 'D', '2', '3', *staged[4:]],
                   ['A', 'D', '2', '3', '1', '4-rest'], list(LENGTHS)]:
-        gap, pair = min((paths[i].gap(paths[j]), i+' / '+j) for i, j in combinations(stage, 2))
-        print(f'Closest flat faces {pair}: {gap*.4:.2f} mm')
-        if gap <= 0:
-            raise ValueError(f'Check crossing {pair}')
+        check_crossings({key: paths[key] for key in stage})
     check_plugs(model, parts, by_name)
     check_moves(by_name, model, paths)
     check_joins(plan, by_name, model, paths)
@@ -371,6 +384,90 @@ def check_arms(routes, model, parts, rear):
             raise ValueError(f'Check arm lead {key}')
 
 
+def solid(group):
+    return [placed(lib.triangles(name+'.dat'), pose) for name, _, pose in group.values()]
+
+
+def moved(group, by):
+    return {k: (name, colour, by @ pose) for k, (name, colour, pose) in group.items()}
+
+
+def overlap(group, others):
+    """Shared volume of two sets of placed parts, pair by pair, in cubic LDU."""
+    shared = {}
+    for i, (name, _, pose) in group.items():
+        for j, (other, _, at) in others.items():
+            if vox.near(vox.aabb(name, pose), vox.aabb(other, at)):
+                shared[i, j] = vox.count(name, pose, other, at)[0]
+    return shared
+
+
+def check_batteries(plan, parts):
+    """Take the finished robot apart up to the battery lid, in the order and directions pictured.
+
+    The changes of hold between two pictured cable paths are not modelled.
+    """
+    audit_geometry.setup(str(CAD.parent / 'ldraw/used-parts.zip'))
+    floor = placed(lib.triangles(parts[61][0]+'.dat'), parts[61][2])[:, :, 1].max()
+    desk = np.array([[[-1, 0, -1], [1, 0, -1], [1, 0, 1]], [[-1, 0, -1], [1, 0, 1], [-1, 0, 1]]])*900. + [0, floor, 0]
+    section = plan['batteries']['steps']
+
+    # The five plugs leave the EV3 with everything else in place.
+    fine = sample(lib.triangles(leads.PLUG), 2)
+    near = scene(solid({k: v for k, v in parts.items() if k != batteries.BRICK}))
+    for port in section[0]['unplug']:
+        pose = leads.seated(parts[batteries.BRICK], (leads.ENDS[port][1], port))
+        gap = min(clearance(near, housing(shift(*(pull*pose[:3, 2])) @ pose, fine)) for pull in range(0, 61, 3))
+        print(f'Unplug {port}: housing passes with {gap*.4:.1f} mm')
+        if gap <= 0:
+            raise ValueError(f'Check the way out of plug {port}')
+
+    for step in section:
+        name = step['id']
+        fixed, unit = batteries.state(plan, parts, step)
+        to = batteries.place(plan, step.get('to'))
+        paths = {key: Lead(*batteries.lead(plan, parts, key)) for key in step['cables']}
+        # Cables in the EV3 travel with it. All others stay where they are drawn.
+        follow = {key for key in step['cables'] if key.endswith(('-out', '-table'))}
+        here = [unit] if 'to' not in step else [moved(unit, to)]
+        if 'pull' in step:
+            offset = np.array(step['pull'], float)
+            way = [s*offset for s in np.linspace(0, 1, int(np.linalg.norm(offset)//4) + 1)]
+            seat, worst = overlap(unit, fixed), 0
+            for by in way:
+                for pair, volume in overlap(moved(unit, shift(*by)), fixed).items():
+                    worst = max(worst, volume - seat.get(pair, 0))
+            print(f'{name}: {len(unit)} parts leave over {np.linalg.norm(offset)*.4:.0f} mm, '
+                  f'largest added overlap {worst:.0f} LDU³')
+            if worst > 100:
+                raise ValueError(f'Check the way out at {name}')
+            if 'to' not in step:
+                here = [moved(unit, shift(*by)) for by in way]
+        elif 'to' in step:
+            # The lid opens upwards from the EV3 on the table.
+            bottom = np.concatenate(solid(here[0]))[:, :, 1].max()
+            lid = {batteries.PACK: here[0][batteries.PACK]}
+            opening = [moved(lid, shift(0, -rise, 0)) for rise in range(0, step['lift']+1, 5)]
+            worst = max((v for group in [here[0], *opening] for v in overlap(group, fixed).values()), default=0)
+            print(f'{name}: EV3 {(bottom-floor)*.4:+.2f} mm from the table, largest overlap with the robot {worst:.0f} LDU³')
+            if abs(bottom-floor) > .5 or worst:
+                raise ValueError(f'Check the place of the EV3 at {name}')
+            here += opening
+        view = scene([*solid(fixed), desk, *(m for group in here for m in solid(group))])
+        still = scene([*solid(fixed), desk, *solid(here[0])])
+        for key, lead in paths.items():
+            check_path(f'{name}, {key}', lead, still if key in follow and 'lift' not in step else view)
+        check_crossings(paths)
+
+    # Only the last step names others: the build it returns to and the range to undo.
+    first, last = (batteries.number(plan, step['id']) for step in (section[0], section[-1]))
+    for step in section:
+        expected = {first-1, first, last-1} if step is section[-1] else set()
+        for text in step['text']:
+            if {int(n) for n in re.findall(r'\b\d{3}\b', ' '.join(text))} != expected:
+                raise ValueError(f"Check the step numbers at {step['id']}: {text}")
+
+
 def check_stance(model):
     def points(indices):
         return np.concatenate([model[i] for i in indices]).reshape(-1, 3)
@@ -413,6 +510,7 @@ def main():
     check_sections(model)
     parts = {key: placement(line) for key, line in rows.items()}
     check_cables(plan, model, parts, frames)
+    check_batteries(plan, parts)
 
 
 if __name__ == '__main__':

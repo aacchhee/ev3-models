@@ -1380,8 +1380,9 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 
 ![138](../../../../../robots/gyro-boy/guide/138.webp)
 
-1. With the EV3 off, remove the AA cover and cells.
-2. Hook in the rechargeable pack and press until it latches.
+1. With the EV3 off, take off the battery lid.
+2. Hook in the rechargeable battery and press until it latches.
+3. Or put in six AA batteries and put the lid back on.
 
 [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=78)
 
@@ -2031,3 +2032,55 @@ Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC 
 3. LEGO’s balancing program is a separate exercise.
 
 [LEGO 118](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=118) · [LEGO 119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=119)
+
+## Change the batteries
+
+These steps are our own. They add no parts.
+
+### 203
+
+![203](../../../../../robots/gyro-boy/guide/203.webp)
+
+![203 · +](../../../../../robots/gyro-boy/guide/203-d.webp)
+
+1. Follow these steps only to change AA batteries.
+2. Charge the rechargeable battery in the finished robot. For the plug, push cables 2 and 3 aside and unclip the hanging tread link if needed.
+3. Switch off the EV3. Unplug A, C, D, 2 and 3 from it.
+
+### 204
+
+![204](../../../../../robots/gyro-boy/guide/204.webp)
+
+1. Your helper holds the robot on the stand until everything is back in place.
+2. Hold the EV3 and move cable 4 aside. Cables 1 and 4 stay plugged in.
+3. Pull the white L beam off its three pins.
+
+### 205
+
+![205](../../../../../robots/gyro-boy/guide/205.webp)
+
+1. Keep holding the EV3.
+2. Pull off the grey bent beam together with its blue axle pin.
+3. If another pin comes off with a beam, put it back where it was.
+
+### 206
+
+![206](../../../../../robots/gyro-boy/guide/206.webp)
+
+1. Slide the EV3 off its two pins, towards the robot’s left.
+2. Bring cables 1 and 4 along without pulling on them.
+
+### 207
+
+![207](../../../../../robots/gyro-boy/guide/207.webp)
+
+1. Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.
+2. Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+
+### 208
+
+![208](../../../../../robots/gyro-boy/guide/208.webp)
+
+1. Put everything back in reverse order, from step 207 to step 203.
+2. Start with the EV3. It slides back onto the two pins.
+3. Compare the cables with step 202.

@@ -1470,10 +1470,10 @@
   },
   {
    "text": [
-    "With the EV3 off, remove the AA cover and cells.\nHook in the rechargeable pack and press until it latches.",
-    "Slå av EV3 og ta ut dekselet og AA-batteriene.\nHekt på batteripakken og trykk til den låses.",
-    "Выключите EV3, снимите крышку и выньте батарейки AA.\nВставьте аккумулятор и защёлкните его.",
-    "Schalte den EV3 aus und entferne Deckel und AA-Batterien.\nHake den Akku ein und drücke ihn fest, bis er einrastet."
+    "With the EV3 off, take off the battery lid.\nHook in the rechargeable battery and press until it latches.\nOr put in six AA batteries and put the lid back on.",
+    "Slå av EV3 og ta av batterilokket.\nHekt på det oppladbare batteriet og trykk til det låses.\nEller sett i seks AA-batterier og sett lokket på igjen.",
+    "Выключите EV3 и снимите крышку батарейного отсека.\nВставьте аккумулятор и защёлкните его.\nИли вставьте шесть батареек AA и закройте крышку.",
+    "Schalte den EV3 aus und nimm den Batteriedeckel ab.\nHake den Akku ein und drücke ihn fest, bis er einrastet.\nOder setze sechs AA-Batterien ein und bringe den Deckel wieder an."
    ],
    "parts": "99141c01-15:1 95656-71:1",
    "page": 78
@@ -2185,6 +2185,81 @@
    "extraPages": [
     119
    ]
+  },
+  {
+   "text": [
+    "Follow these steps only to change AA batteries.\nCharge the rechargeable battery in the finished robot. For the plug, push cables 2 and 3 aside and unclip the hanging tread link if needed.\nSwitch off the EV3. Unplug A, C, D, 2 and 3 from it.",
+    "Følg disse trinnene bare når du skal bytte AA-batterier.\nDet oppladbare batteriet lader du i den ferdige roboten. Skyv kablene 2 og 3 til side for pluggen, og klikk av belteleddet som henger ned, hvis det er i veien.\nSlå av EV3. Trekk ut A, C, D, 2 og 3 fra EV3.",
+    "Эти шаги нужны только для замены батареек AA.\nАккумулятор заряжайте прямо в готовом роботе. Чтобы вставить штекер, отведите кабели 2 и 3 в стороны и при необходимости снимите висящее звено гусеницы.\nВыключите EV3. Отсоедините от него A, C, D, 2 и 3.",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln.\nLade den Akku im fertigen Roboter. Schiebe für den Stecker die Kabel 2 und 3 zur Seite und klipse das hängende Kettenglied ab, falls es stört.\nSchalte den EV3 aus. Ziehe A, C, D, 2 und 3 vom EV3 ab."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0,
+   "detail": 1
+  },
+  {
+   "text": [
+    "Your helper holds the robot on the stand until everything is back in place.\nHold the EV3 and move cable 4 aside. Cables 1 and 4 stay plugged in.\nPull the white L beam off its three pins.",
+    "Hjelperen holder roboten på stativet til alt er på plass igjen.\nHold EV3 og før kabel 4 til side. Kablene 1 og 4 blir sittende i.\nTrekk den hvite L-bjelken av de tre pinnene.",
+    "Помощник держит робота на подставке, пока всё не будет собрано.\nПридерживайте EV3 и отведите кабель 4 в сторону. Кабели 1 и 4 остаются подключёнными.\nСнимите белую Г-образную балку с трёх штифтов.",
+    "Dein Helfer hält den Roboter auf dem Ständer fest, bis alles wieder zusammengebaut ist.\nHalte den EV3 und führe Kabel 4 zur Seite. Die Kabel 1 und 4 bleiben eingesteckt.\nZiehe den weißen L-Balken von den drei Stiften."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Keep holding the EV3.\nPull off the grey bent beam together with its blue axle pin.\nIf another pin comes off with a beam, put it back where it was.",
+    "Hold fortsatt EV3.\nTrekk av den grå, bøyde bjelken sammen med den blå akselpinnen.\nHvis en annen pinne blir med en bjelke, setter du den tilbake der den satt.",
+    "Продолжайте держать EV3.\nСнимите серую изогнутую балку вместе с синим штифтом с осью.\nЕсли вместе с балкой снялся другой штифт, вставьте его на прежнее место.",
+    "Halte den EV3 weiter fest.\nZiehe den grauen Winkelbalken zusammen mit dem blauen Achsstift ab.\nKommt ein anderer Stift mit einem Balken heraus, stecke ihn wieder an seinen Platz."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Slide the EV3 off its two pins, towards the robot’s left.\nBring cables 1 and 4 along without pulling on them.",
+    "Skyv EV3 av de to pinnene, mot venstre side av roboten.\nLa kablene 1 og 4 følge med uten å stramme dem.",
+    "Сдвиньте EV3 с двух штифтов к левой стороне робота.\nКабели 1 и 4 перемещайте вместе с ним, не натягивая.",
+    "Schiebe den EV3 von den zwei Stiften, zur linken Seite des Roboters.\nFühre die Kabel 1 und 4 mit, ohne daran zu ziehen."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.\nNow the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.",
+    "Legg EV3 med skjermen ned foran roboten, med portene 1 til 4 mot roboten.\nNå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.",
+    "Положите EV3 экраном вниз перед роботом, портами 1–4 к роботу.\nТеперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
+    "Lege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter.\nJetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Put everything back in reverse order, from step 207 to step 203.\nStart with the EV3. It slides back onto the two pins.\nCompare the cables with step 202.",
+    "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 207 til trinn 203.\nBegynn med EV3. Den skal inn på de to pinnene igjen.\nSammenlign kablene med trinn 202.",
+    "Соберите всё в обратном порядке, от шага 207 до шага 203.\nНачните с EV3: он снова надевается на два штифта.\nСверьте кабели с шагом 202.",
+    "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 207 bis Schritt 203.\nBeginne mit dem EV3. Er kommt wieder auf die zwei Stifte.\nVergleiche die Kabel mit Schritt 202."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }

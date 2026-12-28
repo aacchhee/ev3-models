@@ -15920,20 +15920,24 @@
    ],
    "text": [
     [
-     "With the EV3 off, remove the AA cover and cells.",
-     "Hook in the rechargeable pack and press until it latches."
+     "With the EV3 off, take off the battery lid.",
+     "Hook in the rechargeable battery and press until it latches.",
+     "Or put in six AA batteries and put the lid back on."
     ],
     [
-     "Slå av EV3 og ta ut dekselet og AA-batteriene.",
-     "Hekt på batteripakken og trykk til den låses."
+     "Slå av EV3 og ta av batterilokket.",
+     "Hekt på det oppladbare batteriet og trykk til det låses.",
+     "Eller sett i seks AA-batterier og sett lokket på igjen."
     ],
     [
-     "Выключите EV3, снимите крышку и выньте батарейки AA.",
-     "Вставьте аккумулятор и защёлкните его."
+     "Выключите EV3 и снимите крышку батарейного отсека.",
+     "Вставьте аккумулятор и защёлкните его.",
+     "Или вставьте шесть батареек AA и закройте крышку."
     ],
     [
-     "Schalte den EV3 aus und entferne Deckel und AA-Batterien.",
-     "Hake den Akku ein und drücke ihn fest, bis er einrastet."
+     "Schalte den EV3 aus und nimm den Batteriedeckel ab.",
+     "Hake den Akku ein und drücke ihn fest, bis er einrastet.",
+     "Oder setze sechs AA-Batterien ein und bringe den Deckel wieder an."
     ]
    ],
    "pull": [
@@ -20597,5 +20601,969 @@
   "stand-lock-38",
   "right-inside",
   "left-outside"
- ]
+ ],
+ "batteries": {
+  "title": [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ],
+  "places": {
+   "out": [
+    1,
+    0,
+    0,
+    -150,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "table": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    -0.8,
+    0.6,
+    -309,
+    0,
+    -0.6,
+    -0.8,
+    170,
+    0,
+    0,
+    0,
+    1
+   ]
+  },
+  "routes": {
+   "4-aside": {
+    "points": [
+     [
+      -235,
+      -207,
+      -6
+     ],
+     [
+      -221.9,
+      -198.9,
+      -39.3
+     ],
+     [
+      -209.3,
+      -207,
+      -97.3
+     ],
+     [
+      -225.9,
+      -245.4,
+      -138
+     ],
+     [
+      -274.2,
+      -299,
+      -128.3
+     ],
+     [
+      -304.1,
+      -328.8,
+      -59.7
+     ],
+     [
+      -304,
+      -319.5,
+      29.6
+     ],
+     [
+      -264.2,
+      -290.2,
+      114.4
+     ],
+     [
+      -189.5,
+      -264.5,
+      179.4
+     ],
+     [
+      -115,
+      -259.1,
+      210.5
+     ],
+     [
+      -75.3,
+      -271.7,
+      203.7
+     ],
+     [
+      -58,
+      -293.1,
+      175.9
+     ],
+     [
+      -57,
+      -321,
+      139
+     ]
+    ],
+    "colour": 902
+   },
+   "C-rest": {
+    "points": [
+     [
+      0,
+      -240,
+      -251
+     ],
+     [
+      0,
+      -240,
+      -281
+     ],
+     [
+      2,
+      -225,
+      -325
+     ],
+     [
+      8,
+      -160,
+      -355
+     ],
+     [
+      15,
+      -70,
+      -370
+     ],
+     [
+      28,
+      10,
+      -390
+     ],
+     [
+      60,
+      56,
+      -440
+     ],
+     [
+      125,
+      64,
+      -495
+     ],
+     [
+      215,
+      64,
+      -520
+     ],
+     [
+      305,
+      63.9,
+      -490
+     ],
+     [
+      350,
+      64.2,
+      -410
+     ],
+     [
+      325,
+      62.9,
+      -325
+     ],
+     [
+      250,
+      60.4,
+      -289.9
+     ],
+     [
+      180,
+      62.8,
+      -300
+     ]
+    ],
+    "colour": 904,
+    "level": [
+     0,
+     -1,
+     0
+    ],
+    "flat": {
+     "7": [
+      0.459,
+      0,
+      0.889
+     ],
+     "9": [
+      -0.632,
+      0,
+      0.775
+     ],
+     "11": [
+      -0.768,
+      0,
+      -0.64
+     ]
+    }
+   },
+   "1-out": {
+    "at": "out",
+    "points": [
+     [
+      235,
+      -207,
+      -6
+     ],
+     [
+      222,
+      -199,
+      -39
+     ],
+     [
+      207.6,
+      -208.9,
+      -95.8
+     ],
+     [
+      179.6,
+      -255.6,
+      -124.9
+     ],
+     [
+      151.6,
+      -312.4,
+      -106.4
+     ],
+     [
+      138.9,
+      -341.6,
+      -49.4
+     ],
+     [
+      135,
+      -333.9,
+      29.6
+     ],
+     [
+      116.6,
+      -304.8,
+      119.2
+     ],
+     [
+      68.4,
+      -272.8,
+      193.3
+     ],
+     [
+      4.3,
+      -256.1,
+      223.2
+     ],
+     [
+      -53.3,
+      -259.7,
+      222.2
+     ],
+     [
+      -88,
+      -286,
+      194.4
+     ],
+     [
+      -93,
+      -321,
+      139
+     ]
+    ],
+    "colour": 904
+   },
+   "4-out": {
+    "at": "out",
+    "points": [
+     [
+      -235,
+      -207,
+      -6
+     ],
+     [
+      -221.9,
+      -198.9,
+      -39.2
+     ],
+     [
+      -206.9,
+      -206.6,
+      -97.5
+     ],
+     [
+      -214.9,
+      -245.1,
+      -139.9
+     ],
+     [
+      -255,
+      -305,
+      -145
+     ],
+     [
+      -290,
+      -345,
+      -95
+     ],
+     [
+      -300,
+      -350,
+      -20
+     ],
+     [
+      -295,
+      -320,
+      70
+     ],
+     [
+      -275,
+      -282,
+      150
+     ],
+     [
+      -245,
+      -262,
+      200
+     ],
+     [
+      -215.1,
+      -275,
+      204.9
+     ],
+     [
+      -207,
+      -296,
+      172
+     ],
+     [
+      -207,
+      -321,
+      139
+     ]
+    ],
+    "colour": 902
+   },
+   "1-table": {
+    "at": "table",
+    "points": [
+     [
+      235,
+      -207,
+      -6
+     ],
+     [
+      235,
+      -200,
+      -45
+     ],
+     [
+      245,
+      -160,
+      -80
+     ],
+     [
+      250,
+      -90,
+      -85
+     ],
+     [
+      245,
+      -20,
+      -50
+     ],
+     [
+      225,
+      30,
+      10
+     ],
+     [
+      190,
+      45,
+      80
+     ],
+     [
+      140,
+      45,
+      130
+     ],
+     [
+      90,
+      30,
+      150
+     ],
+     [
+      62,
+      15,
+      175
+     ],
+     [
+      57,
+      10,
+      200
+     ],
+     [
+      57,
+      10,
+      240
+     ]
+    ],
+    "colour": 904
+   },
+   "4-table": {
+    "at": "table",
+    "points": [
+     [
+      -235,
+      -207,
+      -6
+     ],
+     [
+      -235,
+      -200,
+      -45
+     ],
+     [
+      -245,
+      -160,
+      -80
+     ],
+     [
+      -250,
+      -90,
+      -85
+     ],
+     [
+      -245,
+      -20,
+      -50
+     ],
+     [
+      -225,
+      30,
+      10
+     ],
+     [
+      -190,
+      45,
+      80
+     ],
+     [
+      -140,
+      45,
+      130
+     ],
+     [
+      -90,
+      30,
+      150
+     ],
+     [
+      -62,
+      15,
+      175
+     ],
+     [
+      -57,
+      10,
+      200
+     ],
+     [
+      -57,
+      10,
+      240
+     ]
+    ],
+    "colour": 902
+   }
+  },
+  "steps": [
+   {
+    "id": "battery-cables",
+    "text": [
+     [
+      "Follow these steps only to change AA batteries.",
+      "Charge the rechargeable battery in the finished robot. For the plug, push cables 2 and 3 aside and unclip the hanging tread link if needed.",
+      "Switch off the EV3. Unplug A, C, D, 2 and 3 from it."
+     ],
+     [
+      "Følg disse trinnene bare når du skal bytte AA-batterier.",
+      "Det oppladbare batteriet lader du i den ferdige roboten. Skyv kablene 2 og 3 til side for pluggen, og klikk av belteleddet som henger ned, hvis det er i veien.",
+      "Slå av EV3. Trekk ut A, C, D, 2 og 3 fra EV3."
+     ],
+     [
+      "Эти шаги нужны только для замены батареек AA.",
+      "Аккумулятор заряжайте прямо в готовом роботе. Чтобы вставить штекер, отведите кабели 2 и 3 в стороны и при необходимости снимите висящее звено гусеницы.",
+      "Выключите EV3. Отсоедините от него A, C, D, 2 и 3."
+     ],
+     [
+      "Folge diesen Schritten nur, um AA-Batterien zu wechseln.",
+      "Lade den Akku im fertigen Roboter. Schiebe für den Stecker die Kabel 2 und 3 zur Seite und klipse das hängende Kettenglied ab, falls es stört.",
+      "Schalte den EV3 aus. Ziehe A, C, D, 2 und 3 vom EV3 ab."
+     ]
+    ],
+    "eye": [
+     1.0,
+     -0.8,
+     0.12
+    ],
+    "cables": [
+     "A",
+     "D",
+     "C",
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "unplug": [
+     "A",
+     "C",
+     "D",
+     "2",
+     "3"
+    ],
+    "width": 1200,
+    "tags": [
+     [
+      "A",
+      [
+       24.3,
+       -408.2,
+       -148.7
+      ],
+      0,
+      0,
+      901
+     ],
+     [
+      "D",
+      [
+       -52.9,
+       -510.3,
+       -208.4
+      ],
+      0,
+      -10,
+      902
+     ],
+     [
+      "C",
+      [
+       41,
+       -294,
+       -277.4
+      ],
+      0,
+      0,
+      904
+     ],
+     [
+      "2",
+      [
+       30.9,
+       -261,
+       267.6
+      ],
+      10,
+      34,
+      4
+     ],
+     [
+      "3",
+      [
+       -22.9,
+       -274.4,
+       206.4
+      ],
+      62,
+      2,
+      901
+     ]
+    ],
+    "plugs": [
+     {
+      "ports": [
+       "A",
+       "C",
+       "D"
+      ],
+      "eye": [
+       0.9,
+       -1,
+       -0.2
+      ],
+      "pull": 74,
+      "margin": [
+       60,
+       34
+      ],
+      "tags": [
+       [
+        "A",
+        [
+         57,
+         -484,
+         -75
+        ],
+        -300,
+        -60,
+        901
+       ],
+       [
+        "C",
+        [
+         1,
+         -484,
+         -75
+        ],
+        -330,
+        -60,
+        904
+       ],
+       [
+        "D",
+        [
+         -27,
+         -484,
+         -75
+        ],
+        -330,
+        -120,
+        902
+       ]
+      ]
+     },
+     {
+      "ports": [
+       "2",
+       "3"
+      ],
+      "eye": [
+       0.35,
+       -0.5,
+       1
+      ],
+      "pull": 74,
+      "margin": [
+       34,
+       44
+      ],
+      "tags": [
+       [
+        "2",
+        [
+         19,
+         -262,
+         221
+        ],
+        10,
+        42,
+        4
+       ],
+       [
+        "3",
+        [
+         -19,
+         -262,
+         221
+        ],
+        0,
+        40,
+        901
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "battery-white",
+    "text": [
+     [
+      "Your helper holds the robot on the stand until everything is back in place.",
+      "Hold the EV3 and move cable 4 aside. Cables 1 and 4 stay plugged in.",
+      "Pull the white L beam off its three pins."
+     ],
+     [
+      "Hjelperen holder roboten på stativet til alt er på plass igjen.",
+      "Hold EV3 og før kabel 4 til side. Kablene 1 og 4 blir sittende i.",
+      "Trekk den hvite L-bjelken av de tre pinnene."
+     ],
+     [
+      "Помощник держит робота на подставке, пока всё не будет собрано.",
+      "Придерживайте EV3 и отведите кабель 4 в сторону. Кабели 1 и 4 остаются подключёнными.",
+      "Снимите белую Г-образную балку с трёх штифтов."
+     ],
+     [
+      "Dein Helfer hält den Roboter auf dem Ständer fest, bis alles wieder zusammengebaut ist.",
+      "Halte den EV3 und führe Kabel 4 zur Seite. Die Kabel 1 und 4 bleiben eingesteckt.",
+      "Ziehe den weißen L-Balken von den drei Stiften."
+     ]
+    ],
+    "eye": [
+     -1.0,
+     -0.56,
+     0.72
+    ],
+    "off": [
+     210
+    ],
+    "pull": [
+     -114,
+     0,
+     0
+    ],
+    "gap": 34,
+    "cables": [
+     "A-rest",
+     "D-rest",
+     "2-rest",
+     "3-rest",
+     "C-rest",
+     "1",
+     "4-aside"
+    ],
+    "near": true
+   },
+   {
+    "id": "battery-grey",
+    "text": [
+     [
+      "Keep holding the EV3.",
+      "Pull off the grey bent beam together with its blue axle pin.",
+      "If another pin comes off with a beam, put it back where it was."
+     ],
+     [
+      "Hold fortsatt EV3.",
+      "Trekk av den grå, bøyde bjelken sammen med den blå akselpinnen.",
+      "Hvis en annen pinne blir med en bjelke, setter du den tilbake der den satt."
+     ],
+     [
+      "Продолжайте держать EV3.",
+      "Снимите серую изогнутую балку вместе с синим штифтом с осью.",
+      "Если вместе с балкой снялся другой штифт, вставьте его на прежнее место."
+     ],
+     [
+      "Halte den EV3 weiter fest.",
+      "Ziehe den grauen Winkelbalken zusammen mit dem blauen Achsstift ab.",
+      "Kommt ein anderer Stift mit einem Balken heraus, stecke ihn wieder an seinen Platz."
+     ]
+    ],
+    "eye": [
+     -1.0,
+     -0.56,
+     0.72
+    ],
+    "after": [
+     "battery-white"
+    ],
+    "off": [
+     208,
+     209
+    ],
+    "pull": [
+     -120,
+     0,
+     0
+    ],
+    "gap": 30,
+    "cables": [
+     "A-rest",
+     "D-rest",
+     "2-rest",
+     "3-rest",
+     "C-rest",
+     "1",
+     "4-aside"
+    ],
+    "near": true
+   },
+   {
+    "id": "battery-ev3",
+    "text": [
+     [
+      "Slide the EV3 off its two pins, towards the robot’s left.",
+      "Bring cables 1 and 4 along without pulling on them."
+     ],
+     [
+      "Skyv EV3 av de to pinnene, mot venstre side av roboten.",
+      "La kablene 1 og 4 følge med uten å stramme dem."
+     ],
+     [
+      "Сдвиньте EV3 с двух штифтов к левой стороне робота.",
+      "Кабели 1 и 4 перемещайте вместе с ним, не натягивая."
+     ],
+     [
+      "Schiebe den EV3 von den zwei Stiften, zur linken Seite des Roboters.",
+      "Führe die Kabel 1 und 4 mit, ohne daran zu ziehen."
+     ]
+    ],
+    "eye": [
+     -1.0,
+     -0.56,
+     0.72
+    ],
+    "after": [
+     "battery-white",
+     "battery-grey"
+    ],
+    "off": [
+     205,
+     206,
+     207,
+     283
+    ],
+    "pull": [
+     -150,
+     0,
+     0
+    ],
+    "gap": 36,
+    "to": "out",
+    "cables": [
+     "A-rest",
+     "D-rest",
+     "2-rest",
+     "3-rest",
+     "C-rest",
+     "1-out",
+     "4-out"
+    ],
+    "width": 1300
+   },
+   {
+    "id": "battery-lid",
+    "text": [
+     [
+      "Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.",
+      "Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it."
+     ],
+     [
+      "Legg EV3 med skjermen ned foran roboten, med portene 1 til 4 mot roboten.",
+      "Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen."
+     ],
+     [
+      "Положите EV3 экраном вниз перед роботом, портами 1–4 к роботу.",
+      "Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек."
+     ],
+     [
+      "Lege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter.",
+      "Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach."
+     ]
+    ],
+    "eye": [
+     -0.62,
+     -0.85,
+     1.0
+    ],
+    "after": [
+     "battery-white",
+     "battery-grey"
+    ],
+    "off": [
+     205,
+     206,
+     207,
+     283
+    ],
+    "to": "table",
+    "lift": 110,
+    "cables": [
+     "A-rest",
+     "D-rest",
+     "2-rest",
+     "3-rest",
+     "C-rest",
+     "1-table",
+     "4-table"
+    ],
+    "arrows": [
+     [
+      [
+       -84,
+       -42,
+       500
+      ],
+      [
+       -84,
+       -128,
+       500
+      ]
+     ]
+    ],
+    "width": 1300
+   },
+   {
+    "id": "battery-back",
+    "text": [
+     [
+      "Put everything back in reverse order, from step 207 to step 203.",
+      "Start with the EV3. It slides back onto the two pins.",
+      "Compare the cables with step 202."
+     ],
+     [
+      "Sett alt på plass igjen i omvendt rekkefølge, fra trinn 207 til trinn 203.",
+      "Begynn med EV3. Den skal inn på de to pinnene igjen.",
+      "Sammenlign kablene med trinn 202."
+     ],
+     [
+      "Соберите всё в обратном порядке, от шага 207 до шага 203.",
+      "Начните с EV3: он снова надевается на два штифта.",
+      "Сверьте кабели с шагом 202."
+     ],
+     [
+      "Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 207 bis Schritt 203.",
+      "Beginne mit dem EV3. Er kommt wieder auf die zwei Stifte.",
+      "Vergleiche die Kabel mit Schritt 202."
+     ]
+    ],
+    "eye": [
+     -1.0,
+     -0.56,
+     0.72
+    ],
+    "after": [
+     "battery-white",
+     "battery-grey"
+    ],
+    "off": [
+     205,
+     206,
+     207,
+     283
+    ],
+    "pull": [
+     -150,
+     0,
+     0
+    ],
+    "gap": 6,
+    "to": "out",
+    "back": true,
+    "cables": [
+     "A-rest",
+     "D-rest",
+     "2-rest",
+     "3-rest",
+     "C-rest",
+     "1-out",
+     "4-out"
+    ],
+    "width": 1300
+   }
+  ]
+ }
 }

@@ -20,7 +20,7 @@ ENDS = {'A': (73, 57), 'D': (49, -27), 'C': (126, 1), '1': (240, 57), '2': (118,
 # Leads drawn before their EV3 end is plugged in, and the two that start at the EV3.
 LOOSE = {'gyro': '2', 'touch': '3', 'D-free': 'D', 'colour-free': '1', 'range-free': '4',
          **{f'{p}-{state}': p for p in '23' for state in ('lift', 'swing')},
-         **{f'{p}-rest': p for p in 'AD2314'}}
+         **{f'{p}-rest': p for p in 'ACD2314'}}
 
 
 @cache
@@ -54,7 +54,8 @@ def ends(key, route, parts):
     name = port(key)
     device, x = ENDS[name]
     points = np.array(route['points'], float)
-    brick = seated(parts[205], (x, name))
+    # A route may name the place where the EV3 is held or laid down.
+    brick = np.reshape(route.get('brick', np.eye(4)), (4, 4)) @ seated(parts[205], (x, name))
     if key == name:
         return seated(parts[device]), brick
     first = brick if key in ('colour-free', 'range-free', '1-rest', '4-rest') else seated(parts[device])

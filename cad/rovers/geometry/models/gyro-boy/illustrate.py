@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 CAD = HERE.parents[3]
 sys.path[:0] = [str(HERE), str(CAD), str(CAD / 'variants'), str(CAD / 'variants/simple-sugo-standard')]
 import assembly as g
+import batteries
 import draw
 import leads
 from lead_tray import add_leads
@@ -419,6 +420,10 @@ def render(folder, numbers):
         if n == 0:
             cover(folder, plan, rows)
             continue
+        if n > len(frames):
+            draw._p.joints = joints
+            batteries.render(folder, plan, parts, n, trim)
+            continue
         frame = frames[n - 1]
         step = frame.step
         if spec := plan['sections'].get(step['id']):
@@ -523,7 +528,8 @@ def render(folder, numbers):
 
 if __name__ == '__main__':
     plan, _, frames = load(HERE)
-    names = {f.step['id']: i for i, f in enumerate(frames, 1)}
+    steps = [f.step for f in frames] + plan['batteries']['steps']
+    names = {step['id']: i for i, step in enumerate(steps, 1)}
     target = sys.argv[2]
-    selection = [0] if target == 'cover' else select_steps(target, len(frames), names) if target != 'sections' else target
+    selection = [0] if target == 'cover' else select_steps(target, len(steps), names) if target != 'sections' else target
     render(Path(sys.argv[1]), selection)

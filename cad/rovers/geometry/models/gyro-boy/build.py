@@ -9,6 +9,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
 sys.path[:0] = [str(HERE.parent), str(ROOT / 'cad'), str(ROOT / 'tools/routine-check')]
+import batteries
 import count_guide
 from guidefiles import Titles
 from checks import verify
@@ -41,6 +42,8 @@ def data(plan, parts):
         row['page'], *extra = source_pages(plan['pages'][step['id']])
         if extra:
             row['extraPages'] = extra
+    doc['extra'] = [plan['batteries']['title']]
+    doc['steps'].extend(batteries.rows(plan))
     return doc
 
 
@@ -70,7 +73,7 @@ def pick_list(plan, doc):
     """Tabulate actual step trays by LDraw design, including all helper assemblies."""
     names = Titles(ROOT / 'ldraw/used-parts.zip')
     stand, body = Counter(), Counter()
-    for source, step in zip(plan['steps'], doc['steps'], strict=True):
+    for source, step in zip(plan['steps'], doc['steps']):
         for token in step['parts'].split():
             code, quantity = token.split(':')
             (stand if source['id'].startswith('stand-') else body)[code.split('-')[0]] += int(quantity)
@@ -102,30 +105,36 @@ def publication(plan, doc):
           f'[LEGO guide]({manual}) · [Credits](CREDITS.md) · [Drawing licence]({doc["license"]})',
           '· [Parts](PARTS.md) · [Rebuild and check](README.md)', '']
     qmd = []
-    for i, (step, row) in enumerate(zip(plan['steps'], doc['steps'], strict=True), 1):
+    last = plan['batteries']
+    stages = [*plan['steps'], *last['steps']]
+    for i, (step, row) in enumerate(zip(stages, doc['steps'], strict=True), 1):
         key = step['id']
         if key in plan['chapters']:
             chapter = plan['chapters'][key]
             md.extend([f'## {chapter[0]}', ''])
+        elif step is last['steps'][0]:
+            chapter = last['title']
+            md.extend([f'## {chapter[0]}', '', 'These steps are our own. They add no parts.', ''])
         image = f'![{i}]({LINK}{i}.webp)'
         if row.get('detail'):
             image += f'\n\n![{i} · +]({LINK}{i}-d.webp)'
-        source = ' · '.join(f'[LEGO {page}]({manual}#page={page})'
-                            for page in [row['page'], *row.get('extraPages', [])])
+        links = [f'[LEGO {page}]({manual}#page={page})'
+                 for page in [row['page'], *row.get('extraPages', [])] if page]
+        source = [' · '.join(links), ''] if links else []
         qmd.extend([f'::::: {{#step-{i} .stage}}', ''])
         for language, heading, actions in zip(LANGUAGES, chapter, step['text'], strict=True):
             numbered = [f'{j}. {action}' for j, action in enumerate(actions, 1)]
             if language == 'en':
-                md.extend([f'### {i}', '', image, '', *numbered, '', source, ''])
+                md.extend([f'### {i}', '', image, '', *numbered, '', *source])
             qmd.extend([f'::: {{lang={language}}}', '', f'## {i} · {heading}', '', *numbered, '', ':::',''])
-        qmd.extend([source, '', '::: {.views}', '', image, '', ':::', '', ':::::', ''])
+        qmd.extend([*source, '::: {.views}', '', image, '', ':::', '', ':::::', ''])
     return {'PARTS.md': pick_list(plan, doc), 'BUILD.md': '\n'.join(md), '_steps.qmd': '\n'.join(qmd)}
 
 
 def routine_inputs(folder, plan, parts, doc):
     """Check connected builds separately. Re-index identified contacts after sorting by step."""
     cut = next(i for i, s in enumerate(plan['steps']) if s['id'] == 'right-leg')
-    for name, start, stop in [('stand', 0, cut), ('body', cut, len(doc['steps']))]:
+    for name, start, stop in [('stand', 0, cut), ('body', cut, len(plan['steps']))]:
         root = folder / name
         out = root / 'models' / 'gyro-boy'
         out.mkdir(parents=True, exist_ok=True)
@@ -175,7 +184,7 @@ def main():
     if args.check:
         if doc != json.loads((SAVED / 'model.json').read_text(encoding='utf8')):
             raise ValueError('Reader differs from plan')
-        files = {'model.json', 'cover.webp'} | {f'{i+1}.webp' for i in range(len(frames))}
+        files = {'model.json', 'cover.webp'} | {f'{i}.webp' for i in range(1, len(doc['steps'])+1)}
         files.update(f'{i}-d.webp' for i, s in enumerate(doc['steps'], 1) if s.get('detail'))
         if {p.name for p in SAVED.iterdir()} != files:
             raise ValueError('Reader pictures do not match step list')
@@ -184,9 +193,10 @@ def main():
     if args.routine_inputs:
         routine_inputs(out, plan, parts, doc)
     if args.images or args.only:
-        for target in (['cover', f'1-{len(frames)}'] if args.images else [args.only]):
+        for target in (['cover', f'1-{len(doc["steps"])}'] if args.images else [args.only]):
             subprocess.run([sys.executable, str(HERE / 'illustrate.py'), str(out), target], check=True)
-    print(f'Gyro Boy: {len(frames)} steps, {len(parts)} parts and 7 cables')
+    print(f'Gyro Boy: {len(frames)} steps, {len(parts)} parts and 7 cables, '
+          f'then {len(doc["steps"])-len(frames)} steps to change the batteries')
 
 
 if __name__ == '__main__':
