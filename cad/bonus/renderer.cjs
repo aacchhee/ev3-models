@@ -91,6 +91,21 @@ function arrow(points,radius){
   }
   return [shaft,cone];
 }
+// A mark on a hole that takes a part: a ring on a round hole, a cross on an axle socket. Same shapes as
+// tools/hole-marks/renderer.cjs. [mouth centre, outward normal, outline of a cross or nothing]
+function mark([centre,normal,outline],inner=7.4,outer=10){
+  if(outline){
+    const middle=centre.map((c,k)=>c+.8*normal[k]);
+    return outline.map((point,i)=>['arrow',middle,point,outline[(i+1)%outline.length]]);
+  }
+  const n=unit(normal),u=unit(cross(n,Math.abs(n[1])<.9?[0,1,0]:[1,0,0])),v=cross(n,u),sides=36,faces=[];
+  const at=(r,i)=>centre.map((c,k)=>c+n[k]*.8+r*(u[k]*Math.cos(2*Math.PI*i/sides)+v[k]*Math.sin(2*Math.PI*i/sides)));
+  for(let i=0;i<sides;i++){
+    const [a,b,c,d]=[at(inner,i),at(inner,i+1),at(outer,i),at(outer,i+1)];
+    faces.push(['arrow',a,b,d],['arrow',a,d,c]);
+  }
+  return faces;
+}
 // More than two points draw a smooth line through all of them, such as the way of a cable.
 function curve(points){
   if(points.length<3)return points;
@@ -112,22 +127,23 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
   let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
   // options.zoom frames the additions and arrows with this many model units around them.
   const near=[Infinity,-Infinity,Infinity,-Infinity];
-  const mark=(x,y)=>[x,-x,y,-y].forEach((v,i)=>{near[i]=i%2?Math.max(near[i],-v):Math.min(near[i],v)});
+  const widen=(x,y)=>[x,-x,y,-y].forEach((v,i)=>{near[i]=i%2?Math.max(near[i],-v):Math.min(near[i],v)});
   const instances=parts.map(([id,col,pos=[0,0,0],mat=identity],index)=>{
     const faces=shape(id,col),m=mul(camera,mat),t=rot(camera,pos);
     for(const F of faces) for(let i=1;i<=3;i++){
       const [x,y]=add(rot(m,F[i]),t);
       if(x<xmin)xmin=x;if(x>xmax)xmax=x;
       if(y<ymin)ymin=y;if(y>ymax)ymax=y;
-      if(options.zoom&&index>=previous)mark(x,y);
+      if(options.zoom&&index>=previous)widen(x,y);
     }
     return {faces,m,t};
   });
   for(const point of arrows.flat()) {
     const [x,y]=rot(camera,point);
     xmin=Math.min(xmin,x-3);xmax=Math.max(xmax,x+3);ymin=Math.min(ymin,y-3);ymax=Math.max(ymax,y+3);
-    mark(x,y);
+    widen(x,y);
   }
+  for(const [centre] of options.marks||[])widen(...rot(camera,centre));
   if(options.zoom){
     xmin=Math.max(xmin,near[0]-options.zoom);xmax=Math.min(xmax,near[1]+options.zoom);
     ymin=Math.max(ymin,near[2]-options.zoom);ymax=Math.min(ymax,near[3]+options.zoom);
@@ -135,6 +151,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
   const scale=(size-12)*ss/Math.max(xmax-xmin,ymax-ymin);
   // Shaft and head are drawn as two instances, so that a hidden head can be found.
   for(const points of arrows)for(const faces of arrow(points,size*ss/255/scale))instances.push({faces,m:camera,t:[0,0,0]});
+  for(const hole of options.marks||[])instances.push({faces:mark(hole),m:camera,t:[0,0,0]});
   const w=Math.ceil((xmax-xmin)*scale/ss)+12,h=Math.ceil((ymax-ymin)*scale/ss)+12;
   const W=w*ss,H=h*ss;
   const depth=new Float32Array(W*H).fill(-1e6),paint=new Uint32Array(W*H).fill(0xffffff);
@@ -142,7 +159,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
   const lamp=unit([-.45,-.82,.65]);
   // Assembly sequences keep new pieces at full contrast. Track which ones
   // survive the depth test so a hidden addition can get a different camera.
-  const owners=previous>0||seams||outline||arrows.length?new Uint16Array(W*H):null;
+  const owners=previous>0||seams||outline||arrows.length||options.marks?.length?new Uint16Array(W*H):null;
   let partIndex=0;
   for(const {faces,m,t} of instances){
     partIndex++;

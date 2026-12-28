@@ -93,6 +93,9 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # wherever the part before that step shows. It is in no count and not in model.ldr. PULL can name it.
     props = source.get("PROPS", {})
     cables = source.get("CABLES", {})  # {step: {length: count}}
+    # MARKS = True puts a green ring or cross on every hole that takes a part. Each one has to show in a picture
+    # of its step. UNSEEN = {step: {"hole": count}} accepts connections that no view can show.
+    marked, unseen = source.get("MARKS"), source.get("UNSEEN", {})
     joints = Library(library / "ldraw-library.zip") if library and pulls else None
     notice = source.get("COPYRIGHT_NOTICE")
     credit = notice or "Design rights retained by the original designer. LEGO instructions (c) The LEGO Group."
@@ -130,6 +133,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     if cables and sum(map(Counter, cables.values()), Counter()) != Counter(site["cables"]):
         raise ValueError(("cables", cables, site["cables"]))
     jobs, parts, starts, fresh, selections, faults = [], [], [], {}, {}, []
+    needed, covered_by = {}, {}  # Holes, pins and parts to see in each step, and those a picture shows.
 
     def scene(n, letter, pale, first, end):
         """Rows for a picture of step n, the number of pale ones among them and the #n of all.
@@ -163,6 +167,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                 row = [prop,colour,[sum(v) for v in zip(pos,*ways)],[1,0,0,0,1,0,0,0,1]]
                 (vivid if ways or n == step else faint).append(row)
         arrows = list(extra.get(label, []))
+        flat = rows
         if joints and label in pulls:
             try:
                 rows, found = pull(joints, rows, [([order.index(i) for i in ids if i not in props], way)
@@ -170,8 +175,27 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                 arrows = found+arrows
             except ValueError as fault:
                 faults.append(f"{label}: {fault}")
+        marks = []
+        if joints and marked and (not only or label in only or not draft):
+            import holes  # Needs Open3D, so only for models with MARKS.
+            seats = []
+            for i,row in zip(order,flat):
+                step, away = parked.get(i, (0, ()))
+                seats.append([*row[:2], [a-b for a,b in zip(row[2],away)] if n <= step else row[2], row[3]])
+            first = starts[n-1]
+            marks, every, hidden, better = holes.look(
+                joints, seats, rows, [k for k in range(prior,len(rows)) if order[k] > first],
+                [k for k in range(prior,len(rows)) if order[k] <= first], view, bool(draft))
+            named = {what: (what[0], order[what[1]], *what[2:]) for what in every}
+            needed.setdefault(n, set()).update(named.values())
+            covered_by.setdefault(n, set()).update(named[what] for what in every-hidden)
+            open_ = [what for what in hidden if what[0] != "part"]
+            if open_ and draft:
+                show = lambda some: ", ".join(sorted(f"{w[0]} #{order[w[1]]} {parts[order[w[1]]-1][0]}" for w in some if w[0] != "part"))
+                print(label, "hides", show(hidden), *(f"\n    {angle}° {side} hides {show(rest) or 'nothing'}"
+                                                      for _,angle,side,rest in better[:4]))
         return [name, camera(view), [*rows[:prior],*faint,*rows[prior:],*vivid], prior+len(faint), size, page,
-                arrows, zoom.get(label, 0)]
+                arrows, zoom.get(label, 0), marks]
 
     for n,((_,rows),step) in enumerate(zip(groups,steps),1):
         starts.append(len(parts))
@@ -207,6 +231,10 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             names[n].append(jobs[-1][0])
     if unknown := {*pulls, *extra, *zoom, *poses} - {Path(job[0]).stem.removeprefix(robot+"-") for job in jobs}:
         raise ValueError(("PULL, ARROWS, ZOOM or POSE for no picture", sorted(unknown)))
+    for n in sorted(needed):
+        missing = Counter(what[0] for what in needed[n]-covered_by[n] if what[0] != "part")
+        if missing != Counter(unseen.get(n, {})):
+            faults.append(f"step {n}: no picture shows {dict(missing)}, UNSEEN allows {unseen.get(n, {})}")
     if faults and not draft:
         raise ValueError("\n  ".join(["pictures", *faults]))
     x,y,z = eye

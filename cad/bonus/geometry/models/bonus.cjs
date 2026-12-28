@@ -6,7 +6,7 @@ process.env.EV3_CAD_SOURCE = mesh;
 const {render} = require('../../renderer.cjs');
 const seen = {}, faults = [];
 
-for (const [name, eye, parts, previous, size, page, arrows=[], zoom=0] of jobs) {
+for (const [name, eye, parts, previous, size, page, arrows=[], zoom=0, marks=[]] of jobs) {
   const file = path.resolve(dest, name);
   fs.mkdirSync(path.dirname(file), {recursive:true});
   const fields = {
@@ -19,7 +19,7 @@ for (const [name, eye, parts, previous, size, page, arrows=[], zoom=0] of jobs) 
   // Three numbers give the camera side, three more the direction that points up in the picture.
   const [view, up] = [eye.slice(0,3), eye.length > 3 ? eye.slice(3) : [0,-1,0]];
   const outline = site && /-\d+[a-z]?\.png$/.test(name);  // Not in the overviews.
-  const visible = seen[name] = render(parts,view,size,file,2,up,previous,{credits,outline,arrows,zoom});
+  const visible = seen[name] = render(parts,view,size,file,2,up,previous,{credits,outline,arrows,zoom,marks});
   if (visible.arrows.some(n => n < 150)) faults.push(name + ' hides an arrow: ' + visible.arrows);
   const hidden = visible.filter(n => n < 12).length;
   // Site models choose their own detail views.
