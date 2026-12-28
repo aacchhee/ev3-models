@@ -368,10 +368,10 @@
   },
   {
    "text": [
-    "One end of the grey double pin points to the front, the other to the rear. Push the red bush up until it touches the pin. Both blue pins go in with the axle end first.",
-    "Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover. Skyv den røde bøssingen opp til den når pinnen. Begge de blå pinnene settes inn med akselenden først.",
-    "Один конец серого двойного штифта смотрит вперёд, другой назад. Сдвиньте красную втулку вверх вплотную к нему. Оба синих штифта вставьте осевым концом.",
-    "Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten. Schiebe die rote Buchse hoch, bis sie den Stift berührt. Beide blauen Stifte kommen mit dem Achsende zuerst hinein."
+    "One end of the grey double pin points to the front, the other to the rear. Push it up to the black fork, then the red bush up to the pin. Both blue pins go in with the axle end first.",
+    "Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover. Skyv den opp til den svarte gaffelen, og så den røde bøssingen opp til pinnen. Begge de blå pinnene settes inn med akselenden først.",
+    "Один конец серого двойного штифта смотрит вперёд, другой назад. Сдвиньте его вверх вплотную к чёрной вилке, затем красную втулку вплотную к штифту. Оба синих штифта вставьте осевым концом.",
+    "Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten. Schiebe ihn hoch bis an die schwarze Gabel, dann die rote Buchse bis an den Stift. Beide blauen Stifte kommen mit dem Achsende zuerst hinein."
    ],
    "pages": [
     8,
@@ -1181,10 +1181,10 @@
   },
   {
    "text": [
-    "Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it.",
-    "Bygg førerhuset på bordet. Skyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den.",
-    "Соберите кабину на столе. Вставьте оси сверху в крайние отверстия балки 9L до упора.",
-    "Baue das Fahrerhaus auf dem Tisch. Schiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen."
+    "Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it. Push a yellow half bush up each axle to the beam.",
+    "Bygg førerhuset på bordet. Skyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den. Skyv en gul halvbøssing opp på hver aksel til bjelken.",
+    "Соберите кабину на столе. Вставьте оси сверху в крайние отверстия балки 9L до упора. Снизу наденьте на каждую ось жёлтую полувтулку вплотную к балке.",
+    "Baue das Fahrerhaus auf dem Tisch. Schiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen. Schiebe auf jede Achse von unten eine gelbe Halbbuchse bis an den Träger."
    ],
    "pages": [
     22,
@@ -1749,10 +1749,10 @@
   },
   {
    "text": [
-    "Turn the rear towards you. Plug the sensor cable into port 4. It is the lowest port on the left.",
-    "Snu baksiden mot deg. Koble sensorkabelen til port 4. Det er den nederste porten til venstre.",
-    "Разверните машину задней частью к себе. Подключите кабель датчика к порту 4. Это самый нижний порт слева.",
-    "Drehe das Heck zu dir. Stecke das Sensorkabel in Anschluss 4. Das ist der unterste Anschluss links."
+    "Turn the rear towards you. Lead the sensor cable from between the motors over the left motor to port 4. It is the lowest port on the left.",
+    "Snu baksiden mot deg. Før sensorkabelen fra mellomrommet mellom motorene over venstre motor til port 4. Det er den nederste porten til venstre.",
+    "Разверните машину задней частью к себе. Проведите кабель датчика из промежутка между моторами над левым мотором к порту 4. Это самый нижний порт слева.",
+    "Drehe das Heck zu dir. Führe das Sensorkabel zwischen den Motoren heraus und über den linken Motor zu Anschluss 4. Das ist der unterste Anschluss links."
    ],
    "pages": [
     30,
@@ -1891,10 +1891,10 @@
   },
   {
    "text": [
-    "Press the roof onto the EV3 as in step 85. Lead the sensor cable to the left and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.",
-    "Trykk taket på EV3 som i trinn 85. Legg sensorkabelen til venstre og de tre motorkablene til høyre. Trykk EV3 inn i den grå rammen, ingen kabel må komme i klem.",
-    "Прижмите крышу к EV3, как в шаге 85. Отведите кабель датчика влево, а три кабеля моторов вправо. Вдавите EV3 в серую раму, не защемите кабели.",
-    "Drücke das Dach auf den EV3 wie in Schritt 85. Lege das Sensorkabel nach links und die drei Motorkabel nach rechts. Drücke den EV3 in den grauen Rahmen und klemme kein Kabel ein."
+    "Press the roof onto the EV3 as in step 85. Lay the sensor cable out to the back between the motors and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.",
+    "Trykk taket på EV3 som i trinn 85. Legg sensorkabelen ut bakover mellom motorene og de tre motorkablene til høyre. Trykk EV3 inn i den grå rammen, ingen kabel må komme i klem.",
+    "Прижмите крышу к EV3, как в шаге 85. Выведите кабель датчика назад между моторами, а три кабеля моторов вправо. Вдавите EV3 в серую раму, не защемите кабели.",
+    "Drücke das Dach auf den EV3 wie in Schritt 85. Lege das Sensorkabel zwischen den Motoren nach hinten heraus und die drei Motorkabel nach rechts. Drücke den EV3 in den grauen Rahmen und klemme kein Kabel ein."
    ],
    "pages": [
     32,

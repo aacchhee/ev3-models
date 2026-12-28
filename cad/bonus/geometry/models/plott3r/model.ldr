@@ -101,7 +101,7 @@
 1 0 -100 30 -140 0 1 0 1 0 0 0 0 -1 2780.dat
 1 4 -160 20 -140 0 1 0 -1 0 0 0 0 1 32054.dat
 0 STEP
-0 // 23 | PDF 10-10 | Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, the collars of the pins towards the wheels. It stays loose until step 53, and the pins go home in step 92.
+0 // 23 | PDF 10-10 | Push two red pins halfway into the first and third holes of a 13-hole beam, from the side that will face the wheels (small picture 1). Slide the beam onto the three axle ends. It stays loose until step 53, and the pins go home in step 92.
 1 0 -120 0 -60 0 -1 0 1 0 0 0 0 1 41239.dat
 1 4 -120 0 -140 -1 0 0 0 -1 0 0 0 1 32054.dat
 1 4 -120 0 -180 -1 0 0 0 -1 0 0 0 1 32054.dat
@@ -237,7 +237,7 @@
 0 // 52 | PDF 28-28 | Turn the motor over. Press a grey block with four pins into the two outer holes on top of the motor, on the side without the gear.
 1 71 -140 -60 -60 0 0 -1 -1 0 0 0 1 0 48989.dat
 0 STEP
-0 // 53 | PDF 29-30 | Turn the model around, gears towards you. Slide the motor onto the axle of the small gear and the grey block into the 2-hole beams. Hold the motor until its stand is on.
+0 // 53 | PDF 29-30 | Turn the model around, gears towards you. Slide the motor onto the axle of the small gear and the grey block into the 2-hole beams. The motor hangs on its pins. Put the model down gently; step 57 gives it a stand.
 0 STEP
 0 // 54 | PDF 31-31 | Build a stand for the motor on the table. Push black pins into a 5-hole beam: second and fourth holes on one side, both end holes on the other.
 1 0 -200 0 -160 0 -1 0 1 0 0 0 0 1 32316.dat
@@ -292,7 +292,7 @@
 0 // 66 | PDF 33-33 | Slide a 20-tooth gear onto the axle. It is a handle for turning the motor.
 1 0 200 0 0 0 0 1 0 1 0 -1 0 0 32269.dat
 0 STEP
-0 // 67 | PDF 34-35 | Turn the model around, side without gears towards you. Push both grey blocks into the lower holes of the four upright beams. Hold the motor until its stand is on.
+0 // 67 | PDF 34-35 | Turn the model around, side without gears towards you. Push both grey blocks into the lower holes of the four upright beams. The motor hangs on its pins. Put the model down gently; step 71 gives it a stand.
 0 STEP
 0 // 68 | PDF 36-36 | Build a second stand on the table. Push black pins into a 5-hole beam: second and fourth holes on one side, both end holes on the other.
 1 0 200 0 -160 0 -1 0 1 0 0 0 0 1 32316.dat
@@ -511,6 +511,6 @@
 0 STEP
 0 // 117 | PDF 58-58 | Plug a 35 cm cable into port C, port D stays empty. Plug the other end into the large motor on the gear side. No cable may touch the wheels, the gears or the paper.
 0 STEP
-0 // 118 | PDF 58-58 | Slide a strip of paper, at most 5.5 cm wide, over both rollers and under the pen. Turn the handle from step 66 until the grey tube is at its lowest. Slide the pen up or down until its tip just touches the paper.
+0 // 118 | PDF 58-58 | Slide a strip of paper, at most 5.5 cm wide, under the bar of the paper guide, over both rollers and under the pen. Turn the handle from step 66 until the grey tube is at its lowest. Slide the pen up or down until its tip just touches the paper.
 0 STEP
 0 // 119 | PDF 59-59 | Your PLOTT3R is ready. LEGO calls it BANNER PRINT3R in its booklet. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.

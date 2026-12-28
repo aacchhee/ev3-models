@@ -214,13 +214,13 @@
   },
   {
    "text": [
-    "Push two red pins halfway into the first and third holes of a 13-hole beam.\nSlide the beam onto the three axle ends, the collars of the pins towards the wheels.\nIt stays loose until step 53, and the pins go home in step 92.",
-    "Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull.\nSkyv bjelken inn på de tre akselendene med kragene på pinnene mot hjulene.\nDen er løs fram til trinn 53, og pinnene skyves helt inn i trinn 92.",
-    "Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями.\nНаденьте балку на три конца осей буртиками штифтов к колёсам.\nДо шага 53 она держится свободно, а до конца штифты входят на шаге 92.",
-    "Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern.\nSchiebe den Träger auf die drei Achsenden, die Kragen der Stifte zu den Rädern.\nEr bleibt bis Schritt 53 lose, und ganz hinein kommen die Stifte in Schritt 92."
+    "Push two red pins halfway into the first and third holes of a 13-hole beam, from the side that will face the wheels (small picture 1).\nSlide the beam onto the three axle ends.\nIt stays loose until step 53, and the pins go home in step 92.",
+    "Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull, fra den siden som skal vende mot hjulene (lite bilde 1).\nSkyv bjelken inn på de tre akselendene.\nDen er løs fram til trinn 53, og pinnene skyves helt inn i trinn 92.",
+    "Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями с той стороны, которая будет обращена к колёсам (малый рисунок 1).\nНаденьте балку на три конца осей.\nДо шага 53 она держится свободно, а до конца штифты входят на шаге 92.",
+    "Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern, von der Seite, die zu den Rädern zeigen wird (kleines Bild 1).\nSchiebe den Träger auf die drei Achsenden.\nEr bleibt bis Schritt 53 lose, und ganz hinein kommen die Stifte in Schritt 92."
    ],
    "parts": "32054-4:2 41239-0:1",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -471,7 +471,7 @@
    "text": [
     "Hold the 20-tooth gear against the motor hub.\nPush the 4L axle with stop through both, until its stop is one hole (8 mm) from the gear.\nThe feed axle needs the rest of the hub.",
     "Hold tannhjulet med 20 tenner inntil motornavet.\nSkyv 4L-akselen med stopp gjennom begge til stoppen er ett hull (8 mm) fra tannhjulet.\nResten av navet trengs til mateakselen.",
-    "Приложите шестерню на 20 зубьев к ступице мотора.\nПроденьте через них ось 4L с упором, пока до упора не останется один шаг (8 мм).\nОстальное место в ступице нужно для оси подачи.",
+    "Приложите шестерню на 20 зубьев к ступице мотора.\nПроденьте через них ось 4L с упором, пока упор не окажется на расстоянии одного отверстия (8 мм) от шестерни.\nОстальное место в ступице нужно для оси подачи.",
     "Halte das Zahnrad mit 20 Zähnen an die Motornabe.\nSchiebe die 4L-Achse mit Anschlag durch beide, bis der Anschlag noch ein Loch (8 mm) vom Zahnrad entfernt ist.\nDen Rest der Nabe braucht die Einzugsachse."
    ],
    "parts": "32269-0:1 87083-72:1",
@@ -488,10 +488,10 @@
   },
   {
    "text": [
-    "Turn the model around, gears towards you.\nSlide the motor onto the axle of the small gear and the grey block into the 2-hole beams.\nHold the motor until its stand is on.",
-    "Snu modellen så tannhjulene vender mot deg.\nSkyv motoren inn på akselen til det lille tannhjulet og den grå klossen inn i bjelkene med 2 hull.\nHold motoren til stativet er på.",
-    "Поверните модель шестернями к себе.\nНаденьте мотор на ось малой шестерни, а серый блок вставьте в балки с 2 отверстиями.\nДержите мотор, пока не будет стойки.",
-    "Drehe das Modell um, die Zahnräder zu dir.\nSchiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern.\nHalte den Motor, bis sein Ständer sitzt."
+    "Turn the model around, gears towards you.\nSlide the motor onto the axle of the small gear and the grey block into the 2-hole beams.\nThe motor hangs on its pins.\nPut the model down gently; step 57 gives it a stand.",
+    "Snu modellen så tannhjulene vender mot deg.\nSkyv motoren inn på akselen til det lille tannhjulet og den grå klossen inn i bjelkene med 2 hull.\nMotoren henger på pinnene.\nSett modellen forsiktig ned, trinn 57 gir den et stativ.",
+    "Поверните модель шестернями к себе.\nНаденьте мотор на ось малой шестерни, а серый блок вставьте в балки с 2 отверстиями.\nМотор висит на штифтах.\nОсторожно поставьте модель: на шаге 57 у мотора появится стойка.",
+    "Drehe das Modell um, die Zahnräder zu dir.\nSchiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern.\nDer Motor hängt an seinen Stiften.\nStelle das Modell vorsichtig ab, in Schritt 57 bekommt er einen Ständer."
    ],
    "parts": "",
    "detail": 3
@@ -601,7 +601,7 @@
    "text": [
     "Push a 3L axle into the red hub.\nOne hole of its length sticks out.",
     "Skyv en 3L-aksel inn i det røde navet.\nEtt hull av lengden stikker ut.",
-    "Вставьте ось 3L в красную ступицу.\nНаружу выступает один шаг.",
+    "Вставьте ось 3L в красную ступицу.\nОсь выступает наружу на длину одного отверстия.",
     "Schiebe eine 3L-Achse in die rote Nabe.\nSie ragt ein Loch weit heraus."
    ],
    "parts": "4519-71:1"
@@ -618,10 +618,10 @@
   },
   {
    "text": [
-    "Turn the model around, side without gears towards you.\nPush both grey blocks into the lower holes of the four upright beams.\nHold the motor until its stand is on.",
-    "Snu modellen med siden uten tannhjul mot deg.\nSkyv begge de grå klossene inn i de nederste hullene i de fire stående bjelkene.\nHold motoren til stativet er på.",
-    "Поверните модель стороной без шестерён к себе.\nВставьте оба серых блока в нижние отверстия четырёх вертикальных балок.\nДержите мотор, пока не будет стойки.",
-    "Drehe das Modell um, die Seite ohne Zahnräder zu dir.\nDrücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger.\nHalte den Motor, bis sein Ständer sitzt."
+    "Turn the model around, side without gears towards you.\nPush both grey blocks into the lower holes of the four upright beams.\nThe motor hangs on its pins.\nPut the model down gently; step 71 gives it a stand.",
+    "Snu modellen med siden uten tannhjul mot deg.\nSkyv begge de grå klossene inn i de nederste hullene i de fire stående bjelkene.\nMotoren henger på pinnene.\nSett modellen forsiktig ned, trinn 71 gir den et stativ.",
+    "Поверните модель стороной без шестерён к себе.\nВставьте оба серых блока в нижние отверстия четырёх вертикальных балок.\nМотор висит на штифтах.\nОсторожно поставьте модель: на шаге 71 у мотора появится стойка.",
+    "Drehe das Modell um, die Seite ohne Zahnräder zu dir.\nDrücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger.\nDer Motor hängt an seinen Stiften.\nStelle das Modell vorsichtig ab, in Schritt 71 bekommt er einen Ständer."
    ],
    "parts": "",
    "detail": 2
@@ -1062,7 +1062,7 @@
    "text": [
     "Turn the EV3 around with the screen up and ports A to D on the same side as the motor sockets.\nPress the pins into both legs of the stand on the side without gears, the blue pins on top.\nThe lowest hole of the straight part of each leg stays empty.",
     "Snu EV3 med skjermen opp og portene A til D på samme side som motorkontaktene.\nTrykk pinnene inn i begge beina på stativet på siden uten tannhjul, med de blå pinnene øverst.\nDet nederste hullet i den rette delen av hvert bein står tomt.",
-    "Поверните EV3 экраном вверх, чтобы порты A–D были с той же стороны, что и разъёмы моторов.\nВставьте штифты в обе ноги подставки со стороны без шестерён, синие штифты сверху.\nСамое нижнее отверстие прямой части каждой ноги остаётся пустым.",
+    "Поверните EV3 экраном вверх, чтобы порты A–D были с той же стороны, что и разъёмы моторов.\nВставьте штифты в обе ноги стойки со стороны без шестерён, синие штифты сверху.\nСамое нижнее отверстие прямой части каждой ноги остаётся пустым.",
     "Drehe den EV3 um, das Display nach oben und die Anschlüsse A bis D auf der Seite der Motorbuchsen.\nDrücke die Stifte in beide Beine des Ständers auf der Seite ohne Zahnräder, die blauen Stifte oben.\nDas unterste Loch im geraden Teil jedes Beins bleibt leer."
    ],
    "parts": "",
@@ -1098,10 +1098,10 @@
   },
   {
    "text": [
-    "Slide a strip of paper, at most 5.5 cm wide, over both rollers and under the pen.\nTurn the handle from step 66 until the grey tube is at its lowest.\nSlide the pen up or down until its tip just touches the paper.",
-    "Skyv en papirstrimmel på høyst 5,5 cm bredde over begge rullene og under tusjen.\nDrei håndtaket fra trinn 66 til det grå røret er helt nede.\nSkyv tusjen opp eller ned til spissen så vidt berører papiret.",
-    "Протяните над обоими валиками под фломастером полоску бумаги шириной не больше 5,5 см.\nПоверните ручку из шага 66, пока серая трубка не окажется в самом низу.\nСдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.",
-    "Schiebe einen höchstens 5,5 cm breiten Papierstreifen über beide Walzen und unter den Stift.\nDrehe den Griff aus Schritt 66, bis das graue Rohr ganz unten ist.\nSchiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt."
+    "Slide a strip of paper, at most 5.5 cm wide, under the bar of the paper guide, over both rollers and under the pen.\nTurn the handle from step 66 until the grey tube is at its lowest.\nSlide the pen up or down until its tip just touches the paper.",
+    "Skyv en papirstrimmel på høyst 5,5 cm bredde under stangen på papirføringen, over begge rullene og under tusjen.\nDrei håndtaket fra trinn 66 til det grå røret er helt nede.\nSkyv tusjen opp eller ned til spissen så vidt berører papiret.",
+    "Протяните полоску бумаги шириной не больше 5,5 см под осью направляющей для бумаги, над обоими валиками и под фломастером.\nПоверните ручку из шага 66, пока серая трубка не окажется в самом низу.\nСдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.",
+    "Schiebe einen höchstens 5,5 cm breiten Papierstreifen unter der Stange der Papierführung durch, über beide Walzen und unter den Stift.\nDrehe den Griff aus Schritt 66, bis das graue Rohr ganz unten ist.\nSchiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt."
    ],
    "parts": ""
   },

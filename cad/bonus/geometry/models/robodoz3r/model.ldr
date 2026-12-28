@@ -75,7 +75,7 @@
 0 STEP
 0 // 15 | PDF 9-9 | Turn the back of the robot to you. Plug the loose end of cable A into the lift motor.
 0 STEP
-0 // 16 | PDF 10-10 | Build the first blade arm on the table. Push a blue axle pin into the cross hole at each end of the long beam, cross end first. Push a black pin into the hole beside the front blue pin. Press on the T beam with the two holes of its stem.
+0 // 16 | PDF 10-10 | Build the first blade arm on the table: push a blue axle pin into the cross hole at each end of the long beam, cross end first. The rear one goes in from the other side than the front one (small picture). Push a black pin into the hole beside the front blue pin. Press on the T beam with the two holes of its stem.
 1 0 100 -40 -80 0 -1 0 -0.838776 0 0.544477 -0.544477 0 -0.838776 32348.dat
 1 1 90 -40 -80 1 0 0 0 0.838776 -0.544477 0 0.544477 0.838776 43093.dat
 1 0 120 -21.104795 -167.880437 0 1 0 0.938847 0 -0.344335 -0.344335 0 -0.938847 60484.dat
@@ -127,7 +127,7 @@
 0 STEP
 0 // 25 | PDF 15-15 | Hold the blade with the balls at the top. Push its two black pins into the T beam of the arm: the two upper holes of the three.
 0 STEP
-0 // 26 | PDF 16-16 | Build the second blade arm as a mirror image of the first. The T beam goes on with the two holes of its stem.
+0 // 26 | PDF 16-16 | Build the second blade arm as a mirror image of the first. The rear axle pin again goes in from the other side than the front one. The T beam goes on with the two holes of its stem.
 1 0 -100 -40 -80 0 -1 0 -0.838776 0 0.544477 -0.544477 0 -0.838776 32348.dat
 1 1 -90 -40 -80 -1 0 0 0 0.838776 0.544477 0 0.544477 -0.838776 43093.dat
 1 0 -120 -21.104795 -167.880437 0 1 0 0.938847 0 -0.344335 -0.344335 0 -0.938847 60484.dat
@@ -252,7 +252,7 @@
 1 28 -60 -220 0 -1 0 0 0 1 0 0 0 -1 6587.dat
 1 28 60 -220 0 1 0 0 0 1 0 0 0 1 6587.dat
 0 STEP
-0 // 53 | PDF 31-31 | Build the left support roller on the table. Hold a double-bent beam with its long leg down and count its holes from the bottom. From the back, push a blue axle pin into hole 1, cross end first, and a black pin into hole 2. Push a dark grey 4L axle with stop through hole 3.
+0 // 53 | PDF 31-31 | Build the left roller support on the table. Hold a double-bent beam with its long leg down and count its holes from the bottom. From the back, push a blue axle pin into hole 1, cross end first, and a black pin into hole 2. Push a dark grey 4L axle with stop through hole 3.
 1 0 100 -180 80 0 -1 0 0 0 -1 1 0 0 32009.dat
 1 1 90 -20 80 1 0 0 0 1 0 0 0 1 43093.dat
 1 0 90 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
@@ -263,7 +263,7 @@
 1 4 140 -60 80 0 0 -1 0 1 0 1 0 0 3713.dat
 1 0 160 -60 80 0 0 -1 0 1 0 1 0 0 32498.dat
 0 STEP
-0 // 55 | PDF 32-32 | Turn the robot around. Press the roller into the EV3 on the speaker side: rear group of holes, black pin into the top hole, blue pin into the hole below it.
+0 // 55 | PDF 32-32 | Turn the robot around. Press the roller support into the EV3 on the speaker side: rear group of holes, black pin into the top hole, blue pin into the hole below it.
 0 STEP
 0 // 56 | PDF 33-33 | Build the crossbar on the table. Push a blue axle pin into the second hole from each end of the red 11L beam, round end first. Press a red block onto each cross end, its two holes below.
 1 4 0 -200 150 0 0 1 1 0 0 0 1 0 32525.dat
@@ -415,7 +415,7 @@
 0 STEP
 0 // 87 | PDF 47-47 | Press the track frame onto the speaker side of the robot. The pins and the short axle go into the EV3, the long axle into the red hub of the motor.
 0 STEP
-0 // 88 | PDF 48-48 | Stretch a rubber belt around both rims and over the two large gears. The wide ribs are outside, the small teeth inside. Turn it once around by hand.
+0 // 88 | PDF 48-48 | Stretch a rubber track around both rims and over the two large gears. The wide ribs are outside, the small teeth inside. Turn it once around by hand.
 1 256 140 0 180 0 0 -1 1 0 0 0 -1 0 53992k01.dat
 1 256 140 -0.000353 179.999772 0 0 -1 0.872835 -0.488016 0 -0.488016 -0.872835 0 53992k01.dat
 1 256 140 0.00011 179.99943 0 0 -1 0.5237 -0.851902 0 -0.851902 -0.5237 0 53992k01.dat
@@ -456,7 +456,7 @@
 0 // 89 | PDF 49-49 | Press a 2×4 L beam onto the 9L beam, short leg at the top and to the back. Its cross hole goes onto the 3L axle.
 1 0 120 -180 160 0 -1 0 0 0 -1 1 0 0 32140.dat
 0 STEP
-0 // 90 | PDF 50-50 | Build the right support roller on the table as a mirror image of the left one. Blue axle pin in hole 1 from the bottom, black pin in hole 2, dark grey 4L axle with stop in hole 3.
+0 // 90 | PDF 50-50 | Build the right roller support on the table as a mirror image of the left one. Blue axle pin in hole 1 from the bottom, black pin in hole 2, dark grey 4L axle with stop in hole 3.
 1 0 -100 -180 80 0 -1 0 0 0 -1 1 0 0 32009.dat
 1 1 -90 -20 80 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -90 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
@@ -467,7 +467,7 @@
 1 4 -140 -60 80 0 0 -1 0 1 0 1 0 0 3713.dat
 1 0 -160 -60 80 0 0 -1 0 1 0 1 0 0 32498.dat
 0 STEP
-0 // 92 | PDF 51-51 | Turn the robot around. Press the roller onto the USB side. At the top, the two black pins of the crossbar and the 3L axle go into the support. At the bottom, its own two pins go into the rear holes of the EV3.
+0 // 92 | PDF 51-51 | Turn the robot around. Press the roller support onto the USB side. At the top, the two black pins of the crossbar and the 3L axle go into it. At the bottom, its own two pins go into the rear holes of the EV3.
 0 STEP
 0 // 93 | PDF 52-52 | Count the holes of a 9L beam from the top and push black pins into holes 2 and 4. On the USB side, press the beam onto the red pin at the top and the three blue pins below it.
 1 0 -100 -220 180 0 1 0 0 0 1 1 0 0 40490.dat
@@ -515,7 +515,7 @@
 0 STEP
 0 // 102 | PDF 56-56 | Press the frame onto the USB side. The pins and the short axle go into the EV3, the long axle into the red hub of the motor.
 0 STEP
-0 // 103 | PDF 57-57 | Stretch the second belt around both rims and over the two large gears. Turn it once around by hand. Both belts must lie flat on the table.
+0 // 103 | PDF 57-57 | Stretch the second track around both rims and over the two large gears. Turn it once around by hand. Both tracks must lie flat on the table.
 1 256 -140 0 180 0 0 -1 1 0 0 0 -1 0 53992k01.dat
 1 256 -140 -0.000353 179.999772 0 0 -1 0.872835 -0.488016 0 -0.488016 -0.872835 0 53992k01.dat
 1 256 -140 0.00011 179.99943 0 0 -1 0.5237 -0.851902 0 -0.851902 -0.5237 0 53992k01.dat
@@ -581,13 +581,13 @@
 0 STEP
 0 // 111 | PDF 63-63 | Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3. Unplug cables A, B and C from the front of the EV3 and cable 4 from the infrared sensor.
 0 STEP
-0 // 112 | PDF 63-63 | Turn the back of the robot to you. Pull the loose ends of cables B and C out to the back over the red beam, one after the other. Leave them hanging from the large motors.
+0 // 112 | PDF 63-63 | Turn the back of the robot to you. Pull the loose ends of cables B and C out to the back over the red beam, one after the other. Pull the loose end of cable 4 off the red beam too, and down and out at the speaker side. B and C stay plugged into the large motors, cable 4 into port 4.
 0 STEP
-0 // 113 | PDF 63-63 | On the speaker side, pull the white cover, the 9L beam and the L beam off in one piece. The track stays on.
+0 // 113 | PDF 63-63 | On the speaker side, pull the 9L beam with both L beams and the white cover off in one piece. The track stays on.
 0 STEP
 0 // 114 | PDF 63-63 | Turn the robot around. Pull the same piece off the USB side.
 0 STEP
-0 // 115 | PDF 63-63 | Take the rubber track off its wheels on this side.
+0 // 115 | PDF 63-63 | Take the rubber track off its rims and gears on this side.
 0 STEP
 0 // 116 | PDF 63-63 | Pull the roller support out sideways.
 0 STEP
@@ -595,8 +595,8 @@
 0 STEP
 0 // 118 | PDF 63-63 | Unclip the upper end of the black link from its ball on each side. Pull it outwards and let the link hang down.
 0 STEP
-0 // 119 | PDF 63-63 | Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit with cable 1 and the other track stay where they are.
+0 // 119 | PDF 63-63 | Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit, cables 1, 4, B and C and the other track stay where they are.
 0 STEP
 0 // 120 | PDF 63-63 | Now the battery lid is free. Press its two tabs on the speaker side and lift it off. Put in six new AA batteries, or the rechargeable battery, and close it.
 0 STEP
-0 // 121 | PDF 63-63 | Put everything back in reverse order, from step 119 to step 111. Start with the cab: it goes onto the four black pins at the corners. Compare the cables with step 110.
+0 // 121 | PDF 63-63 | Put everything back in reverse order, from step 119 to step 111. Start with the cab: it goes onto the four black pins at the corners. At step 112, lead B and C forward over the red beam, and cable 4 up in front of it and back over it to the infrared sensor. Compare the cables with step 110.

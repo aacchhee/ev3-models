@@ -1,6 +1,7 @@
 # Which batteries fit, for the overview. Languages: en, nb, ru, de.
 # Checked on the 3D models with tools/routine-check/battery.py. A new robot belongs in both or open.
 # both = the charger reaches the robot as it is, but the AA lid is covered. lift = the same, and the EV3 comes off on its own. open = the lid is free too.
+# behind = like both, but the EV3 lies on its screen, so the socket is above the ports and faces the back.
 # under = both fit and no part is in the way, but the AA lid faces the table.
 # show = a model to look at, both fit and the lid is free.
 # aa = no room for the rechargeable battery. See "Batteries" in BUILDING-GUIDE-RULES.md.
@@ -8,7 +9,12 @@ both:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
     - ["6 AA batteries also fit, but some parts must come off to change them.", "6 AA-batterier passer også, men noen deler må av når du bytter dem.", "6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.", "6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."]
-  robots: [cor3, homi3, wytch3, rac3r, bobb3e, robodoz3r, sambot, discovery, endeavour, droidbot-2, compact-bot, color-sorter, gyro-boy, robot-arm, driving-base, puppy, droidbot-jr, enterprise, upright-rover-core, raised-load-cart, passive-scoop, cyberbot, seesaw, flipper-sumo]
+  robots: [cor3, homi3, wytch3, rac3r, bobb3e, sambot, discovery, endeavour, droidbot-2, compact-bot, color-sorter, gyro-boy, robot-arm, driving-base, puppy, droidbot-jr, enterprise, upright-rover-core, raised-load-cart, passive-scoop, cyberbot, seesaw, flipper-sumo]
+behind:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, from behind: the socket is above ports 1 to 4, between the two large motors.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, bakfra: Kontakten er over port 1 til 4, mellom de to store motorene.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе, сзади: гнездо находится над портами 1–4, между двумя большими моторами.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, von hinten: Die Buchse liegt über den Anschlüssen 1 bis 4, zwischen den zwei großen Motoren."]
+    - ["6 AA batteries also fit, but some parts must come off to change them.", "6 AA-batterier passer også, men noen deler må av når du bytter dem.", "6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.", "6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."]
+  robots: [robodoz3r]
 # lift = only the EV3 comes off for new AA batteries. Its cables and everything else stay on.
 lift:
   text:
@@ -23,7 +29,7 @@ open:
 under:
   text:
     - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
-    - ["6 AA batteries also fit. The lid is underneath: take out the pen and tip the robot on its side to change them.", "6 AA-batterier passer også. Lokket er på undersiden: Ta ut tusjen og legg roboten på siden når du bytter dem.", "6 батареек AA тоже подходят. Крышка находится снизу: для замены выньте фломастер и положите робота набок.", "6 AA-Batterien passen auch. Der Deckel liegt unten: Nimm zum Wechseln den Stift heraus und lege den Roboter auf die Seite."]
+    - ["6 AA batteries also fit, the lid is underneath. Take out the pen, unclip the link from the crank and lift off the pen carriage. Tip the robot onto its gear side, so that the EV3 is on top. Afterwards put the carriage back as in step 109 and set the pen as in step 118.", "6 AA-batterier passer også, lokket er på undersiden. Ta ut tusjen, løsne staget fra sveiven og løft av pennevognen. Legg roboten på siden med tannhjulene, slik at EV3 er øverst. Etterpå setter du vognen på igjen som i trinn 109 og stiller tusjen som i trinn 118.", "6 батареек AA тоже подходят, крышка находится снизу. Выньте фломастер, отстегните тягу от кривошипа и снимите каретку. Положите робота на сторону с шестернями, чтобы EV3 был сверху. Потом поставьте каретку, как в шаге 109, и отрегулируйте фломастер, как в шаге 118.", "6 AA-Batterien passen auch, der Deckel liegt unten. Nimm den Stift heraus, löse die Stange von der Kurbel und hebe den Stiftschlitten ab. Lege den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist. Setze danach den Schlitten wie in Schritt 109 wieder auf und stelle den Stift wie in Schritt 118 ein."]
   robots: [plott3r]
 show:
   text:

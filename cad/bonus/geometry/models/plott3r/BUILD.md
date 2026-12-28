@@ -358,17 +358,19 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=10) · 2 × `32054:4` · 1 × `41239:0`
 
-**EN** · Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, the collars of the pins towards the wheels. It stays loose until step 53, and the pins go home in step 92.
+**EN** · Push two red pins halfway into the first and third holes of a 13-hole beam, from the side that will face the wheels (small picture 1). Slide the beam onto the three axle ends. It stays loose until step 53, and the pins go home in step 92.
 
-**NB** · Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull. Skyv bjelken inn på de tre akselendene med kragene på pinnene mot hjulene. Den er løs fram til trinn 53, og pinnene skyves helt inn i trinn 92.
+**NB** · Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull, fra den siden som skal vende mot hjulene (lite bilde 1). Skyv bjelken inn på de tre akselendene. Den er løs fram til trinn 53, og pinnene skyves helt inn i trinn 92.
 
-**RU** · Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями. Наденьте балку на три конца осей буртиками штифтов к колёсам. До шага 53 она держится свободно, а до конца штифты входят на шаге 92.
+**RU** · Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями с той стороны, которая будет обращена к колёсам (малый рисунок 1). Наденьте балку на три конца осей. До шага 53 она держится свободно, а до конца штифты входят на шаге 92.
 
-**DE** · Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern. Schiebe den Träger auf die drei Achsenden, die Kragen der Stifte zu den Rädern. Er bleibt bis Schritt 53 lose, und ganz hinein kommen die Stifte in Schritt 92.
+**DE** · Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern, von der Seite, die zu den Rädern zeigen wird (kleines Bild 1). Schiebe den Träger auf die drei Achsenden. Er bleibt bis Schritt 53 lose, und ganz hinein kommen die Stifte in Schritt 92.
 
 ![PLOTT3R (BANNER PRINT3R) · 23](steps/plott3r-23.png)
 
 ![PLOTT3R (BANNER PRINT3R) · 23a](steps/plott3r-23a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 23b](steps/plott3r-23b.png)
 
 ## 24 / 119
 
@@ -760,7 +762,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 **NB** · Hold tannhjulet med 20 tenner inntil motornavet. Skyv 4L-akselen med stopp gjennom begge til stoppen er ett hull (8 mm) fra tannhjulet. Resten av navet trengs til mateakselen.
 
-**RU** · Приложите шестерню на 20 зубьев к ступице мотора. Проденьте через них ось 4L с упором, пока до упора не останется один шаг (8 мм). Остальное место в ступице нужно для оси подачи.
+**RU** · Приложите шестерню на 20 зубьев к ступице мотора. Проденьте через них ось 4L с упором, пока упор не окажется на расстоянии одного отверстия (8 мм) от шестерни. Остальное место в ступице нужно для оси подачи.
 
 **DE** · Halte das Zahnrad mit 20 Zähnen an die Motornabe. Schiebe die 4L-Achse mit Anschlag durch beide, bis der Anschlag noch ein Loch (8 mm) vom Zahnrad entfernt ist. Den Rest der Nabe braucht die Einzugsachse.
 
@@ -786,13 +788,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 29–30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=29)
 
-**EN** · Turn the model around, gears towards you. Slide the motor onto the axle of the small gear and the grey block into the 2-hole beams. Hold the motor until its stand is on.
+**EN** · Turn the model around, gears towards you. Slide the motor onto the axle of the small gear and the grey block into the 2-hole beams. The motor hangs on its pins. Put the model down gently; step 57 gives it a stand.
 
-**NB** · Snu modellen så tannhjulene vender mot deg. Skyv motoren inn på akselen til det lille tannhjulet og den grå klossen inn i bjelkene med 2 hull. Hold motoren til stativet er på.
+**NB** · Snu modellen så tannhjulene vender mot deg. Skyv motoren inn på akselen til det lille tannhjulet og den grå klossen inn i bjelkene med 2 hull. Motoren henger på pinnene. Sett modellen forsiktig ned, trinn 57 gir den et stativ.
 
-**RU** · Поверните модель шестернями к себе. Наденьте мотор на ось малой шестерни, а серый блок вставьте в балки с 2 отверстиями. Держите мотор, пока не будет стойки.
+**RU** · Поверните модель шестернями к себе. Наденьте мотор на ось малой шестерни, а серый блок вставьте в балки с 2 отверстиями. Мотор висит на штифтах. Осторожно поставьте модель: на шаге 57 у мотора появится стойка.
 
-**DE** · Drehe das Modell um, die Zahnräder zu dir. Schiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern. Halte den Motor, bis sein Ständer sitzt.
+**DE** · Drehe das Modell um, die Zahnräder zu dir. Schiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern. Der Motor hängt an seinen Stiften. Stelle das Modell vorsichtig ab, in Schritt 57 bekommt er einen Ständer.
 
 ![PLOTT3R (BANNER PRINT3R) · 53](steps/plott3r-53.png)
 
@@ -970,7 +972,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 **NB** · Skyv en 3L-aksel inn i det røde navet. Ett hull av lengden stikker ut.
 
-**RU** · Вставьте ось 3L в красную ступицу. Наружу выступает один шаг.
+**RU** · Вставьте ось 3L в красную ступицу. Ось выступает наружу на длину одного отверстия.
 
 **DE** · Schiebe eine 3L-Achse in die rote Nabe. Sie ragt ein Loch weit heraus.
 
@@ -996,13 +998,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 34–35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=34)
 
-**EN** · Turn the model around, side without gears towards you. Push both grey blocks into the lower holes of the four upright beams. Hold the motor until its stand is on.
+**EN** · Turn the model around, side without gears towards you. Push both grey blocks into the lower holes of the four upright beams. The motor hangs on its pins. Put the model down gently; step 71 gives it a stand.
 
-**NB** · Snu modellen med siden uten tannhjul mot deg. Skyv begge de grå klossene inn i de nederste hullene i de fire stående bjelkene. Hold motoren til stativet er på.
+**NB** · Snu modellen med siden uten tannhjul mot deg. Skyv begge de grå klossene inn i de nederste hullene i de fire stående bjelkene. Motoren henger på pinnene. Sett modellen forsiktig ned, trinn 71 gir den et stativ.
 
-**RU** · Поверните модель стороной без шестерён к себе. Вставьте оба серых блока в нижние отверстия четырёх вертикальных балок. Держите мотор, пока не будет стойки.
+**RU** · Поверните модель стороной без шестерён к себе. Вставьте оба серых блока в нижние отверстия четырёх вертикальных балок. Мотор висит на штифтах. Осторожно поставьте модель: на шаге 71 у мотора появится стойка.
 
-**DE** · Drehe das Modell um, die Seite ohne Zahnräder zu dir. Drücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger. Halte den Motor, bis sein Ständer sitzt.
+**DE** · Drehe das Modell um, die Seite ohne Zahnräder zu dir. Drücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger. Der Motor hängt an seinen Stiften. Stelle das Modell vorsichtig ab, in Schritt 71 bekommt er einen Ständer.
 
 ![PLOTT3R (BANNER PRINT3R) · 67](steps/plott3r-67.png)
 
@@ -1702,7 +1704,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 **NB** · Snu EV3 med skjermen opp og portene A til D på samme side som motorkontaktene. Trykk pinnene inn i begge beina på stativet på siden uten tannhjul, med de blå pinnene øverst. Det nederste hullet i den rette delen av hvert bein står tomt.
 
-**RU** · Поверните EV3 экраном вверх, чтобы порты A–D были с той же стороны, что и разъёмы моторов. Вставьте штифты в обе ноги подставки со стороны без шестерён, синие штифты сверху. Самое нижнее отверстие прямой части каждой ноги остаётся пустым.
+**RU** · Поверните EV3 экраном вверх, чтобы порты A–D были с той же стороны, что и разъёмы моторов. Вставьте штифты в обе ноги стойки со стороны без шестерён, синие штифты сверху. Самое нижнее отверстие прямой части каждой ноги остаётся пустым.
 
 **DE** · Drehe den EV3 um, das Display nach oben und die Anschlüsse A bis D auf der Seite der Motorbuchsen. Drücke die Stifte in beide Beine des Ständers auf der Seite ohne Zahnräder, die blauen Stifte oben. Das unterste Loch im geraden Teil jedes Beins bleibt leer.
 
@@ -1762,13 +1764,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=58)
 
-**EN** · Slide a strip of paper, at most 5.5 cm wide, over both rollers and under the pen. Turn the handle from step 66 until the grey tube is at its lowest. Slide the pen up or down until its tip just touches the paper.
+**EN** · Slide a strip of paper, at most 5.5 cm wide, under the bar of the paper guide, over both rollers and under the pen. Turn the handle from step 66 until the grey tube is at its lowest. Slide the pen up or down until its tip just touches the paper.
 
-**NB** · Skyv en papirstrimmel på høyst 5,5 cm bredde over begge rullene og under tusjen. Drei håndtaket fra trinn 66 til det grå røret er helt nede. Skyv tusjen opp eller ned til spissen så vidt berører papiret.
+**NB** · Skyv en papirstrimmel på høyst 5,5 cm bredde under stangen på papirføringen, over begge rullene og under tusjen. Drei håndtaket fra trinn 66 til det grå røret er helt nede. Skyv tusjen opp eller ned til spissen så vidt berører papiret.
 
-**RU** · Протяните над обоими валиками под фломастером полоску бумаги шириной не больше 5,5 см. Поверните ручку из шага 66, пока серая трубка не окажется в самом низу. Сдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.
+**RU** · Протяните полоску бумаги шириной не больше 5,5 см под осью направляющей для бумаги, над обоими валиками и под фломастером. Поверните ручку из шага 66, пока серая трубка не окажется в самом низу. Сдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.
 
-**DE** · Schiebe einen höchstens 5,5 cm breiten Papierstreifen über beide Walzen und unter den Stift. Drehe den Griff aus Schritt 66, bis das graue Rohr ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt.
+**DE** · Schiebe einen höchstens 5,5 cm breiten Papierstreifen unter der Stange der Papierführung durch, über beide Walzen und unter den Stift. Drehe den Griff aus Schritt 66, bis das graue Rohr ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt.
 
 ![PLOTT3R (BANNER PRINT3R) · 118](steps/plott3r-118.png)
 

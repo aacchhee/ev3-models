@@ -276,13 +276,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=8) · 1 × `2780:0` · 1 × `3713:4` · 2 × `43093:1` · 1 × `87082:71`
 
-**EN** · One end of the grey double pin points to the front, the other to the rear. Push the red bush up until it touches the pin. Both blue pins go in with the axle end first.
+**EN** · One end of the grey double pin points to the front, the other to the rear. Push it up to the black fork, then the red bush up to the pin. Both blue pins go in with the axle end first.
 
-**NB** · Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover. Skyv den røde bøssingen opp til den når pinnen. Begge de blå pinnene settes inn med akselenden først.
+**NB** · Den ene enden av den grå dobbeltpinnen peker fremover, den andre bakover. Skyv den opp til den svarte gaffelen, og så den røde bøssingen opp til pinnen. Begge de blå pinnene settes inn med akselenden først.
 
-**RU** · Один конец серого двойного штифта смотрит вперёд, другой назад. Сдвиньте красную втулку вверх вплотную к нему. Оба синих штифта вставьте осевым концом.
+**RU** · Один конец серого двойного штифта смотрит вперёд, другой назад. Сдвиньте его вверх вплотную к чёрной вилке, затем красную втулку вплотную к штифту. Оба синих штифта вставьте осевым концом.
 
-**DE** · Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten. Schiebe die rote Buchse hoch, bis sie den Stift berührt. Beide blauen Stifte kommen mit dem Achsende zuerst hinein.
+**DE** · Ein Ende des grauen Doppelstifts zeigt nach vorn, das andere nach hinten. Schiebe ihn hoch bis an die schwarze Gabel, dann die rote Buchse bis an den Stift. Beide blauen Stifte kommen mit dem Achsende zuerst hinein.
 
 ![RAC3R (RAC3 TRUCK) · 18](steps/rac3r-18.png)
 
@@ -916,13 +916,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=22) · 2 × `32123b:14` · 1 × `40490:0` · 2 × `87083:72`
 
-**EN** · Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it.
+**EN** · Build the cab on the table. Push the axles down through the end holes of the 9L beam until the stops touch it. Push a yellow half bush up each axle to the beam.
 
-**NB** · Bygg førerhuset på bordet. Skyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den.
+**NB** · Bygg førerhuset på bordet. Skyv akslene ned gjennom endehullene på 9L-bjelken til stoppen ligger inntil den. Skyv en gul halvbøssing opp på hver aksel til bjelken.
 
-**RU** · Соберите кабину на столе. Вставьте оси сверху в крайние отверстия балки 9L до упора.
+**RU** · Соберите кабину на столе. Вставьте оси сверху в крайние отверстия балки 9L до упора. Снизу наденьте на каждую ось жёлтую полувтулку вплотную к балке.
 
-**DE** · Baue das Fahrerhaus auf dem Tisch. Schiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen.
+**DE** · Baue das Fahrerhaus auf dem Tisch. Schiebe die Achsen von oben durch die Endlöcher des 9L-Trägers, bis die Anschläge aufliegen. Schiebe auf jede Achse von unten eine gelbe Halbbuchse bis an den Träger.
 
 ![RAC3R (RAC3 TRUCK) · 60](steps/rac3r-60.png)
 
@@ -1362,13 +1362,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=30)
 
-**EN** · Turn the rear towards you. Plug the sensor cable into port 4. It is the lowest port on the left.
+**EN** · Turn the rear towards you. Lead the sensor cable from between the motors over the left motor to port 4. It is the lowest port on the left.
 
-**NB** · Snu baksiden mot deg. Koble sensorkabelen til port 4. Det er den nederste porten til venstre.
+**NB** · Snu baksiden mot deg. Før sensorkabelen fra mellomrommet mellom motorene over venstre motor til port 4. Det er den nederste porten til venstre.
 
-**RU** · Разверните машину задней частью к себе. Подключите кабель датчика к порту 4. Это самый нижний порт слева.
+**RU** · Разверните машину задней частью к себе. Проведите кабель датчика из промежутка между моторами над левым мотором к порту 4. Это самый нижний порт слева.
 
-**DE** · Drehe das Heck zu dir. Stecke das Sensorkabel in Anschluss 4. Das ist der unterste Anschluss links.
+**DE** · Drehe das Heck zu dir. Führe das Sensorkabel zwischen den Motoren heraus und über den linken Motor zu Anschluss 4. Das ist der unterste Anschluss links.
 
 ![RAC3R (RAC3 TRUCK) · 90](steps/rac3r-90.png)
 
@@ -1480,13 +1480,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=32)
 
-**EN** · Press the roof onto the EV3 as in step 85. Lead the sensor cable to the left and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.
+**EN** · Press the roof onto the EV3 as in step 85. Lay the sensor cable out to the back between the motors and the three motor cables to the right. Press the EV3 into the grey frame, no cable may be pinched.
 
-**NB** · Trykk taket på EV3 som i trinn 85. Legg sensorkabelen til venstre og de tre motorkablene til høyre. Trykk EV3 inn i den grå rammen, ingen kabel må komme i klem.
+**NB** · Trykk taket på EV3 som i trinn 85. Legg sensorkabelen ut bakover mellom motorene og de tre motorkablene til høyre. Trykk EV3 inn i den grå rammen, ingen kabel må komme i klem.
 
-**RU** · Прижмите крышу к EV3, как в шаге 85. Отведите кабель датчика влево, а три кабеля моторов вправо. Вдавите EV3 в серую раму, не защемите кабели.
+**RU** · Прижмите крышу к EV3, как в шаге 85. Выведите кабель датчика назад между моторами, а три кабеля моторов вправо. Вдавите EV3 в серую раму, не защемите кабели.
 
-**DE** · Drücke das Dach auf den EV3 wie in Schritt 85. Lege das Sensorkabel nach links und die drei Motorkabel nach rechts. Drücke den EV3 in den grauen Rahmen und klemme kein Kabel ein.
+**DE** · Drücke das Dach auf den EV3 wie in Schritt 85. Lege das Sensorkabel zwischen den Motoren nach hinten heraus und die drei Motorkabel nach rechts. Drücke den EV3 in den grauen Rahmen und klemme kein Kabel ein.
 
 ![RAC3R (RAC3 TRUCK) · 98](steps/rac3r-98.png)
 

@@ -351,10 +351,10 @@ def pivot(s):
 
 
 stage(10,10,FRONT_LEFT,"""
-Build the first blade arm on the table. Push a blue axle pin into the cross hole at each end of the long beam, cross end first. Push a black pin into the hole beside the front blue pin. Press on the T beam with the two holes of its stem.
-Bygg den første skjærarmen på bordet. Skyv en blå akselpinne inn i krysshullet i hver ende av den lange bjelken med kryssenden først. Skyv en svart pinne inn i hullet ved siden av den fremste blå. Trykk på T-bjelken med de to hullene i stammen.
-Соберите на столе первый рычаг отвала. В крестообразные отверстия на концах длинной балки вставьте крестообразным концом по синему осевому штифту. В отверстие рядом с передним синим штифтом вставьте чёрный. Наденьте Т-образную балку двумя отверстиями ножки.
-Baue den ersten Schildarm auf dem Tisch. Stecke in das Kreuzloch an jedem Ende des langen Trägers einen blauen Achsstift, Kreuzende zuerst. Stecke einen schwarzen Stift in das Loch neben dem vorderen blauen. Drücke den T-Träger mit den zwei Löchern seines Stiels auf.
+Build the first blade arm on the table: push a blue axle pin into the cross hole at each end of the long beam, cross end first. The rear one goes in from the other side than the front one (small picture). Push a black pin into the hole beside the front blue pin. Press on the T beam with the two holes of its stem.
+Bygg den første skjærarmen på bordet: Skyv en blå akselpinne inn i krysshullet i hver ende av den lange bjelken med kryssenden først. Den bakre skal inn fra motsatt side av den fremste (lite bilde). Skyv en svart pinne inn i hullet ved siden av den fremste blå. Trykk på T-bjelken med de to hullene i stammen.
+Соберите на столе первый рычаг отвала: в крестообразные отверстия на концах длинной балки вставьте крестообразным концом по синему осевому штифту. Задний входит с другой стороны, чем передний (малый рисунок). В отверстие рядом с передним синим штифтом вставьте чёрный. Наденьте Т-образную балку двумя отверстиями ножки.
+Baue den ersten Schildarm auf dem Tisch: Stecke in das Kreuzloch an jedem Ende des langen Trägers einen blauen Achsstift, Kreuzende zuerst. Der hintere kommt von der anderen Seite als der vordere (kleines Bild). Stecke einen schwarzen Stift in das Loch neben dem vorderen blauen. Drücke den T-Träger mit den zwei Löchern seines Stiels auf.
 """,BOX)
 pivot(1)
 behind(FRONT_RIGHT, 3, 80)
@@ -459,10 +459,10 @@ dock(x=-90)
 behind([-.6,-.6,-1])
 
 stage(16,16,FRONT_RIGHT,"""
-Build the second blade arm as a mirror image of the first. The T beam goes on with the two holes of its stem.
-Bygg den andre skjærarmen som et speilbilde av den første. T-bjelken skal på med de to hullene i stammen.
-Соберите второй рычаг отвала зеркально первому. Т-образную балку наденьте двумя отверстиями ножки.
-Baue den zweiten Schildarm als Spiegelbild des ersten. Der T-Träger kommt mit den zwei Löchern seines Stiels auf die Stifte.
+Build the second blade arm as a mirror image of the first. The rear axle pin again goes in from the other side than the front one. The T beam goes on with the two holes of its stem.
+Bygg den andre skjærarmen som et speilbilde av den første. Den bakre akselpinnen skal igjen inn fra motsatt side av den fremste. T-bjelken skal på med de to hullene i stammen.
+Соберите второй рычаг отвала зеркально первому. Задний осевой штифт снова входит с другой стороны, чем передний. Т-образную балку наденьте двумя отверстиями ножки.
+Baue den zweiten Schildarm als Spiegelbild des ersten. Der hintere Achsstift kommt wieder von der anderen Seite als der vordere. Der T-Träger kommt mit den zwei Löchern seines Stiels auf die Stifte.
 """,BOX)
 pivot(-1)
 behind(FRONT_LEFT, 3, -80)
@@ -790,10 +790,10 @@ def roller(s):
 
 
 stage(31,31,REAR_LEFT,"""
-Build the left support roller on the table. Hold a double-bent beam with its long leg down and count its holes from the bottom. From the back, push a blue axle pin into hole 1, cross end first, and a black pin into hole 2. Push a dark grey 4L axle with stop through hole 3.
-Bygg venstre støtterulle på bordet. Hold en dobbeltbøyd bjelke med det lange beinet ned, og tell hullene nedenfra. Skyv fra baksiden en blå akselpinne inn i hull 1 med kryssenden først og en svart pinne inn i hull 2. Skyv en mørkegrå 4L-aksel med stopp gjennom hull 3.
-Соберите левый опорный ролик на столе. Держите балку с двойным изгибом длинным плечом вниз и считайте отверстия снизу. С обратной стороны вставьте синий осевой штифт крестообразным концом в отверстие 1 и чёрный штифт в отверстие 2. Проденьте тёмно-серую ось 4L с упором через отверстие 3.
-Baue die linke Stützrolle auf dem Tisch. Halte einen doppelt gebogenen Träger mit dem langen Schenkel nach unten und zähle die Löcher von unten. Stecke von der Rückseite einen blauen Achsstift mit dem Kreuzende zuerst in Loch 1 und einen schwarzen Stift in Loch 2. Schiebe eine dunkelgraue 4L-Achse mit Anschlag durch Loch 3.
+Build the left roller support on the table. Hold a double-bent beam with its long leg down and count its holes from the bottom. From the back, push a blue axle pin into hole 1, cross end first, and a black pin into hole 2. Push a dark grey 4L axle with stop through hole 3.
+Bygg venstre rullestøtte på bordet. Hold en dobbeltbøyd bjelke med det lange beinet ned, og tell hullene nedenfra. Skyv fra baksiden en blå akselpinne inn i hull 1 med kryssenden først og en svart pinne inn i hull 2. Skyv en mørkegrå 4L-aksel med stopp gjennom hull 3.
+Соберите левую опору ролика на столе. Держите балку с двойным изгибом длинным плечом вниз и считайте отверстия снизу. С обратной стороны вставьте синий осевой штифт крестообразным концом в отверстие 1 и чёрный штифт в отверстие 2. Проденьте тёмно-серую ось 4L с упором через отверстие 3.
+Baue die linke Rollenstütze auf dem Tisch. Halte einen doppelt gebogenen Träger mit dem langen Schenkel nach unten und zähle die Löcher von unten. Stecke von der Rückseite einen blauen Achsstift mit dem Kreuzende zuerst in Loch 1 und einen schwarzen Stift in Loch 2. Schiebe eine dunkelgraue 4L-Achse mit Anschlag durch Loch 3.
 """,True)
 support(1)
 
@@ -806,10 +806,10 @@ Schiebe ein großes Zahnrad, eine rote Buchse und ein zweites großes Zahnrad au
 roller(1)
 
 stage(32,32,[.53,-.37,.76],"""
-Turn the robot around. Press the roller into the EV3 on the speaker side: rear group of holes, black pin into the top hole, blue pin into the hole below it.
-Snu roboten. Trykk rullen inn i EV3 på høyttalersiden: bakerste hullgruppe, svart pinne i øverste hull og blå pinne i hullet under.
-Поверните робота. Вставьте ролик в EV3 со стороны динамика: задняя группа отверстий, чёрный штифт в верхнее отверстие, синий в отверстие под ним.
-Drehe den Roboter um. Drücke die Rolle auf der Lautsprecherseite in den EV3: hintere Lochgruppe, schwarzer Stift in das oberste Loch, blauer Stift in das Loch darunter.
+Turn the robot around. Press the roller support into the EV3 on the speaker side: rear group of holes, black pin into the top hole, blue pin into the hole below it.
+Snu roboten. Trykk rullestøtten inn i EV3 på høyttalersiden: bakerste hullgruppe, svart pinne i øverste hull og blå pinne i hullet under.
+Поверните робота. Вставьте опору ролика в EV3 со стороны динамика: задняя группа отверстий, чёрный штифт в верхнее отверстие, синий в отверстие под ним.
+Drehe den Roboter um. Drücke die Rollenstütze auf der Lautsprecherseite in den EV3: hintere Lochgruppe, schwarzer Stift in das oberste Loch, blauer Stift in das Loch darunter.
 """)
 dock(x=80)
 
@@ -1241,7 +1241,7 @@ Drücke den Kettenrahmen an die Lautsprecherseite des Roboters. Die Stifte und d
 dock(x=110)
 
 stage(48,48,[1,-.6,-.3],"""
-Stretch a rubber belt around both rims and over the two large gears. The wide ribs are outside, the small teeth inside. Turn it once around by hand.
+Stretch a rubber track around both rims and over the two large gears. The wide ribs are outside, the small teeth inside. Turn it once around by hand.
 Legg et gummibelte rundt begge felgene og over de to store tannhjulene. De brede ribbene er utvendig og de små tennene innvendig. Vri det rundt én gang for hånd.
 Натяните резиновую гусеницу на оба обода и на две большие шестерни. Широкие рёбра снаружи, мелкие зубцы внутри. Прокрутите её один раз рукой.
 Lege eine Gummikette um beide Felgen und über die zwei großen Zahnräder. Die breiten Rippen sind außen, die kleinen Zähne innen. Drehe sie einmal von Hand herum.
@@ -1258,10 +1258,10 @@ Drücke einen 2×4-Winkelträger auf den 9L-Träger, der kurze Schenkel oben und
 corner(1)
 
 stage(50,50,FRONT_RIGHT,"""
-Build the right support roller on the table as a mirror image of the left one. Blue axle pin in hole 1 from the bottom, black pin in hole 2, dark grey 4L axle with stop in hole 3.
-Bygg høyre støtterulle på bordet som et speilbilde av den venstre. Blå akselpinne i hull 1 nedenfra, svart pinne i hull 2 og mørkegrå 4L-aksel med stopp i hull 3.
-Соберите на столе правый опорный ролик зеркально левому. Считая снизу: синий осевой штифт в отверстие 1, чёрный штифт в отверстие 2, тёмно-серая ось 4L с упором в отверстие 3.
-Baue die rechte Stützrolle auf dem Tisch als Spiegelbild der linken. Von unten: blauer Achsstift in Loch 1, schwarzer Stift in Loch 2, dunkelgraue 4L-Achse mit Anschlag in Loch 3.
+Build the right roller support on the table as a mirror image of the left one. Blue axle pin in hole 1 from the bottom, black pin in hole 2, dark grey 4L axle with stop in hole 3.
+Bygg høyre rullestøtte på bordet som et speilbilde av den venstre. Blå akselpinne i hull 1 nedenfra, svart pinne i hull 2 og mørkegrå 4L-aksel med stopp i hull 3.
+Соберите на столе правую опору ролика зеркально левой. Считая снизу: синий осевой штифт в отверстие 1, чёрный штифт в отверстие 2, тёмно-серая ось 4L с упором в отверстие 3.
+Baue die rechte Rollenstütze auf dem Tisch als Spiegelbild der linken. Von unten: blauer Achsstift in Loch 1, schwarzer Stift in Loch 2, dunkelgraue 4L-Achse mit Anschlag in Loch 3.
 """,True)
 support(-1)
 
@@ -1274,10 +1274,10 @@ Schiebe ein großes Zahnrad, eine rote Buchse und das letzte große Zahnrad auf.
 roller(-1)
 
 stage(51,51,[-.7,-.5,-1],"""
-Turn the robot around. Press the roller onto the USB side. At the top, the two black pins of the crossbar and the 3L axle go into the support. At the bottom, its own two pins go into the rear holes of the EV3.
-Snu roboten. Trykk rullen på USB-siden. Øverst går de to svarte pinnene på tverrbjelken og 3L-akselen inn i støtten. Nederst går de to pinnene på støtten inn i de bakre hullene i EV3.
-Поверните робота. Прижмите ролик со стороны USB. Вверху два чёрных штифта поперечины и ось 3L входят в опору. Внизу два её собственных штифта входят в задние отверстия EV3.
-Drehe den Roboter um. Drücke die Rolle auf die USB-Seite. Oben gehen die zwei schwarzen Stifte des Querträgers und die 3L-Achse in die Stütze. Unten gehen ihre eigenen zwei Stifte in die hinteren Löcher des EV3.
+Turn the robot around. Press the roller support onto the USB side. At the top, the two black pins of the crossbar and the 3L axle go into it. At the bottom, its own two pins go into the rear holes of the EV3.
+Snu roboten. Trykk rullestøtten på USB-siden. Øverst går de to svarte pinnene på tverrbjelken og 3L-akselen inn i den. Nederst går de to pinnene på støtten inn i de bakre hullene i EV3.
+Поверните робота. Прижмите опору ролика со стороны USB. Вверху в неё входят два чёрных штифта поперечины и ось 3L. Внизу два её собственных штифта входят в задние отверстия EV3.
+Drehe den Roboter um. Drücke die Rollenstütze auf die USB-Seite. Oben gehen die zwei schwarzen Stifte des Querträgers und die 3L-Achse hinein. Unten gehen ihre eigenen zwei Stifte in die hinteren Löcher des EV3.
 """)
 dock(x=-90)
 
@@ -1362,7 +1362,7 @@ Drücke den Rahmen an die USB-Seite. Die Stifte und die kurze Achse gehen in den
 dock(x=-110)
 
 stage(57,57,[-1,-.6,-.3],"""
-Stretch the second belt around both rims and over the two large gears. Turn it once around by hand. Both belts must lie flat on the table.
+Stretch the second track around both rims and over the two large gears. Turn it once around by hand. Both tracks must lie flat on the table.
 Legg det andre beltet rundt begge felgene og over de to store tannhjulene. Vri det rundt én gang for hånd. Begge beltene skal ligge flatt på bordet.
 Натяните вторую гусеницу на оба обода и на две большие шестерни. Прокрутите её один раз рукой. Обе гусеницы должны ровно лежать на столе.
 Lege die zweite Kette um beide Felgen und über die zwei großen Zahnräder. Drehe sie einmal von Hand herum. Beide Ketten müssen flach auf dem Tisch liegen.
@@ -1508,19 +1508,20 @@ whole = [i for i in range(count()) if i+1 not in REMOTE]
 DETAILS[len(STEPS)] = [([.56,-.71,-.44], sorted(i for i in {*short,*long} if placed[i] not in ('95654.dat','95648.dat')), count(), count()), (REAR_LEFT, whole, count(), count())]
 
 stage(63,63,REAR_LEFT,"""
-Turn the back of the robot to you. Pull the loose ends of cables B and C out to the back over the red beam, one after the other. Leave them hanging from the large motors.
-Snu baksiden av roboten mot deg. Trekk de løse endene av kabel B og C ut bakover over den røde bjelken, én om gangen. La dem henge i de store motorene.
-Поверните робота задней стороной к себе. Вытяните свободные концы кабелей B и C назад над красной балкой, один за другим. Они остаются висеть на больших моторах.
-Drehe die Rückseite des Roboters zu dir. Ziehe die losen Enden der Kabel B und C nacheinander über den roten Träger nach hinten heraus. Lass sie an den großen Motoren hängen.
+Turn the back of the robot to you. Pull the loose ends of cables B and C out to the back over the red beam, one after the other. Pull the loose end of cable 4 off the red beam too, and down and out at the speaker side. B and C stay plugged into the large motors, cable 4 into port 4.
+Snu baksiden av roboten mot deg. Trekk de løse endene av kabel B og C ut bakover over den røde bjelken, én om gangen. Trekk også den løse enden av kabel 4 av den røde bjelken, ned og ut på høyttalersiden. B og C blir sittende i de store motorene, kabel 4 i port 4.
+Поверните робота задней стороной к себе. Вытяните свободные концы кабелей B и C назад над красной балкой, один за другим. Свободный конец кабеля 4 тоже снимите с красной балки и выведите вниз и наружу со стороны динамика. B и C остаются в больших моторах, кабель 4 в порту 4.
+Drehe die Rückseite des Roboters zu dir. Ziehe die losen Enden der Kabel B und C nacheinander über den roten Träger nach hinten heraus. Ziehe auch das lose Ende von Kabel 4 vom roten Träger und nach unten zur Lautsprecherseite heraus. B und C bleiben in den großen Motoren stecken, Kabel 4 in Anschluss 4.
 """)
 for s in sides:
     aim((100*s,-150,-50), (80*s,-215,130), (80*s,-240,330))
+aim((60,-215,130), (165,-150,120), (225,-75,190))  # Cable 4 comes down off the red beam.
 
 stage(63,63,FRONT_LEFT,"""
-On the speaker side, pull the white cover, the 9L beam and the L beam off in one piece. The track stays on.
-Trekk det hvite dekselet, 9L-bjelken og vinkelbjelken av i ett stykke på høyttalersiden. Beltet blir sittende.
-Со стороны динамика снимите одним куском белый кожух, балку 9L и угловую балку. Гусеница остаётся на месте.
-Ziehe auf der Lautsprecherseite die weiße Abdeckung, den 9L-Träger und den Winkelträger in einem Stück ab. Die Kette bleibt dran.
+On the speaker side, pull the 9L beam with both L beams and the white cover off in one piece. The track stays on.
+Trekk 9L-bjelken med begge vinkelbjelkene og det hvite dekselet av i ett stykke på høyttalersiden. Beltet blir sittende.
+Со стороны динамика снимите одним куском балку 9L с обеими угловыми балками и белым кожухом. Гусеница остаётся на месте.
+Ziehe auf der Lautsprecherseite den 9L-Träger mit beiden Winkelträgern und der weißen Abdeckung in einem Stück ab. Die Kette bleibt dran.
 """)
 off(SPEAKER, x=90)
 
@@ -1533,10 +1534,10 @@ Drehe den Roboter um. Ziehe das gleiche Stück auf der USB-Seite ab.
 off(USB, x=-90)
 
 stage(63,63,FRONT_RIGHT,"""
-Take the rubber track off its wheels on this side.
-Ta gummibeltet av hjulene på denne siden.
-Снимите с этой стороны резиновую гусеницу с колёс.
-Nimm auf dieser Seite die Gummikette von den Rädern.
+Take the rubber track off its rims and gears on this side.
+Ta gummibeltet av felgene og tannhjulene på denne siden.
+Снимите с этой стороны резиновую гусеницу с ободов и шестерён.
+Nimm auf dieser Seite die Gummikette von den Felgen und Zahnrädern.
 """)
 off(BELT, x=-110)
 for y,z in ((20,-65), (20,205), (-95,80)):
@@ -1545,7 +1546,7 @@ for y,z in ((20,-65), (20,205), (-95,80)):
 stage(63,63,FRONT_RIGHT,"""
 Pull the roller support out sideways.
 Trekk rullestøtten rett ut til siden.
-Вытяните вбок опору с роликами.
+Вытяните вбок опору ролика.
 Ziehe die Rollenstütze seitlich heraus.
 """)
 off(SUPPORT, x=-90)
@@ -1553,7 +1554,7 @@ off(SUPPORT, x=-90)
 stage(63,63,[-.8,-.8,1],"""
 Pull the red beam above the EV3 towards the USB side, by one hole. Its two black pins must come out of the roller support on the speaker side. Now the beam lies loose.
 Trekk den røde bjelken over EV3 ett hull mot USB-siden. De to svarte pinnene må komme ut av rullestøtten på høyttalersiden. Nå ligger bjelken løs.
-Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры с роликами со стороны динамика. Теперь балка лежит свободно.
+Сдвиньте красную балку над EV3 в сторону USB на одно отверстие. Два её чёрных штифта должны выйти из опоры ролика со стороны динамика. Теперь балка лежит свободно.
 Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen. Jetzt liegt der Träger lose.
 """)
 shifted()
@@ -1574,10 +1575,10 @@ pulled().append((LINKS, (0,0,0)))
 near(60)
 
 stage(63,63,FRONT_LEFT,"""
-Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit with cable 1 and the other track stay where they are.
-Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3, sammen med kabel A. Skjæret, drivenheten med kabel 1 og det andre beltet blir der de er.
-Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх вместе с кабелем A. Отвал, привод с кабелем 1 и вторая гусеница остаются на месте.
-Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab, zusammen mit Kabel A. Schild, Antriebseinheit mit Kabel 1 und die andere Kette bleiben, wo sie sind.
+Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit, cables 1, 4, B and C and the other track stay where they are.
+Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3, sammen med kabel A. Skjæret, drivenheten, kabel 1, 4, B og C og det andre beltet blir der de er.
+Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх вместе с кабелем A. Отвал, привод, кабели 1, 4, B и C и вторая гусеница остаются на месте.
+Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab, zusammen mit Kabel A. Schild, Antriebseinheit, die Kabel 1, 4, B und C und die andere Kette bleiben, wo sie sind.
 """)
 shifted()
 hang()
@@ -1595,10 +1596,10 @@ for z in (-46,46):
     aim((128,-138,z), (92,-80,z))  # The two tabs of the battery lid.
 
 stage(63,63,FRONT_LEFT,f"""
-Put everything back in reverse order, from step {len(STEPS)-1} to step {FINISHED+1}. Start with the cab: it goes onto the four black pins at the corners. Compare the cables with step {FINISHED}.
-Sett alt på plass igjen i omvendt rekkefølge, fra trinn {len(STEPS)-1} til trinn {FINISHED+1}. Begynn med førerhuset: Det skal ned på de fire svarte pinnene i hjørnene. Sammenlign kablene med trinn {FINISHED}.
-Соберите всё в обратном порядке, от шага {len(STEPS)-1} до шага {FINISHED+1}. Начните с кабины: она надевается на четыре чёрных штифта по углам. Сверьте кабели с шагом {FINISHED}.
-Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt {len(STEPS)-1} bis Schritt {FINISHED+1}. Beginne mit dem Fahrerhaus: Es kommt auf die vier schwarzen Stifte an den Ecken. Vergleiche die Kabel mit Schritt {FINISHED}.
+Put everything back in reverse order, from step {len(STEPS)-1} to step {FINISHED+1}. Start with the cab: it goes onto the four black pins at the corners. At step {FINISHED+2}, lead B and C forward over the red beam, and cable 4 up in front of it and back over it to the infrared sensor. Compare the cables with step {FINISHED}.
+Sett alt på plass igjen i omvendt rekkefølge, fra trinn {len(STEPS)-1} til trinn {FINISHED+1}. Begynn med førerhuset: Det skal ned på de fire svarte pinnene i hjørnene. På trinn {FINISHED+2} fører du B og C fremover over den røde bjelken, og kabel 4 opp foran den og bakover over den til IR-sensoren. Sammenlign kablene med trinn {FINISHED}.
+Соберите всё в обратном порядке, от шага {len(STEPS)-1} до шага {FINISHED+1}. Начните с кабины: она надевается на четыре чёрных штифта по углам. На шаге {FINISHED+2} проведите B и C вперёд над красной балкой, а кабель 4 вверх перед ней и назад над ней к ИК-датчику. Сверьте кабели с шагом {FINISHED}.
+Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt {len(STEPS)-1} bis Schritt {FINISHED+1}. Beginne mit dem Fahrerhaus: Es kommt auf die vier schwarzen Stifte an den Ecken. Bei Schritt {FINISHED+2} führst du B und C über den roten Träger nach vorn, und Kabel 4 vor ihm nach oben und über ihn zurück zum Infrarotsensor. Vergleiche die Kabel mit Schritt {FINISHED}.
 """)
 shifted()
 hang()
@@ -1828,12 +1829,17 @@ LEADS = {
             (93.6, -133.4, 157.2), (111.6, -100.1, 162.5), (60.5, -37, 153.2), (84, -8.5, 112.3), (57, -18, 130)],
             flat={2: (-0.76, -0.64, 0.11), 3: (-0.69, 0.62, 0.37), 4: (-0.66, 0.66, 0.35), 5: (-0.28, 0.91, -0.3),
                   6: (-0.97, -0.23, 0.1), 7: (-0.87, -0.33, 0.36)})),
-        (111, dict(ends="brick", fold=True, points=[(113.5, -328.6, 243.5), (129, -305.6, 250.9),
-            (165.8, -259.6, 254.7), (204.2, -226.7, 222.4), (222.4, -213.4, 153.5), (177.3, -173.7, 102.6),
-            (62.3, -68.1, 159), (57, -33, 154.5), (34, -30.8, 140.5), (57, -18, 130)],
-            flat={2: (-0.98, 0.19, -0.09), 3: (-0.74, 0.16, -0.65), 4: (-0.39, -0.02, -0.92),
-                  5: (-0.03, -0.89, -0.46)},
-            level=[[0, 0, 1], [0, 0, 1]])),
+        (111, dict(ends="brick", fold=True, points=[(-11.9, -362.8, 202), (17.8, -359.9, 210.4), (24.4, -313.2, 222),
+            (21.4, -262.7, 212.1), (17.4, -229.4, 141.1), (37.7, -206, 126.9), (69.5, -148, 117.5),
+            (91.4, -137.4, 154.8), (108.5, -100.6, 162.4), (60.3, -39.5, 154), (87.9, -12.5, 112.3), (57, -18, 130)],
+            flat={2: (-0.65, 0.69, 0.33), 3: (-0.72, -0.57, 0.4), 4: (-0.15, 0.97, -0.19), 5: (-0.8, 0.52, -0.31),
+                  6: (-0.81, 0.45, 0.38), 7: (-0.9, -0.3, 0.31)},
+            level=[[0, -1, 0], [0, 0, 1]])),
+        (112, dict(ends="brick", fold=True, named=True, points=[(191.1, -27.5, 359.3), (180, -35, 256.7),
+            (198.8, -121.7, 153.6), (174, -145.2, 113.4), (87.6, -100.8, 129.8), (79.5, -89.6, 141.1),
+            (61, -39.2, 153.1), (82.7, 79.4, 107.6), (57, -18, 130)],
+            flat={2: (0.4, 0.39, -0.83), 3: (-0.49, 0.33, -0.81), 4: (0.95, 0.15, 0.27)},
+            level=[[0, -1, 0], [0, 0, 1]])),
     ]),
 }
 for port, step, since in (("A", 110, 15), ("B", 110, 77), ("C", 110, 77), ("1", 110, 77), ("4", 110, 40)):
