@@ -15,7 +15,7 @@ sys.path[:0] = [str(HERE.parent), str(ROOT / "cad"), str(ROOT / "tools/routine-c
 from buildsteps import piece, plug
 from connections import Library
 from count_guide import short, steps
-from lesson import cable_path
+from lesson import check_leads
 from sight import scene
 from step_plan import load, part_rows
 
@@ -88,9 +88,8 @@ def ev3_plug(brick, key):
     return ["933c01", 0, position, rotation.ravel()]
 
 
-def cables(plan, parts, meshes):
-    """Sample the drawn 5 LDU radius cords at intervals of at most 1 LDU."""
-    routes, plug_ids = {}, {}
+def cables(plan, parts, meshes, shell):
+    """Both plugs of each lead sit in their sockets and the drawn cable fits."""
     indexed = {i-1: row for i, row in parts.items()}
     for key, device, start, end, length in LEADS:
         for ref, socket in [(start, str(device)), (end, f"5:{key}")]:
@@ -98,31 +97,13 @@ def cables(plan, parts, meshes):
             actual = parts[ref]
             require(list(actual[:2]) == expected[:2] and all(
                 np.allclose(actual[i], expected[i], atol=.001) for i in (2, 3)), f"Seat plug {ref} at {socket}")
-        plug_ids[key] = (start, end)
-        line = cable_path(plan["routes"][key])
-        require(np.allclose(line[[0, -1]], [parts[start][2], parts[end][2]], atol=.06), f"Cord ends {key}")
-        spans = np.linalg.norm(np.diff(line, axis=0), axis=1)
-        cm = spans.sum() * .04
-        require(cm < length, f"Lead too short at {key}")
-        points = np.concatenate([np.linspace(a, b, 1 + int(np.ceil(d)))
-                                 for a, b, d in zip(line[:-1], line[1:], spans, strict=True)])
-        for other, path in routes.items():
-            require(cKDTree(path).query(points)[0].min() > 10, f"Cords {other} and {key} intersect")
-        routes[key] = points
-        print(f"{key} drawn path {cm:.1f} cm, lead {length} cm")
-    for ref, mesh in meshes.items():
-        lo, hi = mesh.min((0, 1)), mesh.max((0, 1))
-        body = None
-        for key, points in routes.items():
-            if ref in plug_ids[key]:
-                continue
-            near = points[((points > lo-6) & (points < hi+6)).all(axis=1)]
-            if not len(near):
-                continue
-            if body is None:
-                body = scene(mesh)
-            dist = body.compute_distance(o3d.core.Tensor(near.astype(np.float32)), nthreads=1)
-            require(dist.numpy().min() > 5.5, f"Cord {key} touches part {ref}")
+        require(plan["routes"][key]["plugs"] == [start, end] and plan["routes"][key]["cm"] == length, f"Lead {key}")
+    solids = [mesh for ref, mesh in meshes.items() if parts[ref][0] != "933c01"]
+    check_leads([key for key, *_ in LEADS], plan, parts, solids, shell)
+    # The range sensor's lead is plugged in before the brick is there, and its other end lies loose.
+    require(plan["routes"]["loose-4"]["plugs"] == [13], "Lead loose-4")
+    placed = [mesh for ref, mesh in meshes.items() if parts[ref][0] != "933c01" and ref != 5]
+    check_leads(["loose-4"], plan, parts, placed, shell)
 
 
 def gear_gap(pin, wheel):
@@ -220,7 +201,7 @@ def main():
     meshes = {i: lib.triangles(p+".dat") @ np.reshape(m, (3, 3)).T + pos
               for i, (p, _, pos, m) in parts.items()}
     transmission(parts, meshes)
-    cables(plan, parts, meshes)
+    cables(plan, parts, meshes, lib.triangles("933c01.dat"))
     sweep(parts, meshes)
 
 

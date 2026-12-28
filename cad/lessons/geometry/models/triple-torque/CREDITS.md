@@ -6,7 +6,7 @@
 
 The [93-step guide](BUILD.md) builds the lift and the two mirrored drives separately. It installs the wheel axles from the inside before joining the motors. Both 36-tooth gears have their tooth gaps centred on the 12-tooth pinions. The tyres sit centrally on their rims. Each wheel has two half bushes between its rim and outer bearing and one outside the rim. The two 9-hole fork extensions follow the slopes of their arms.
 
-The ultrasonic bracket points forward to give its plug room behind the sensor. Its cable goes in before fitting the controller. Two blue friction pins replace the loose studded axles and a 9-hole rear support replaces the 7-hole one. The controller uses A for lift, B for left drive, C for right drive, 1 for right colour, 3 for left colour and 4 for range. The cord drawings show routes between plugs. Keep spare length looped clear of the moving parts.
+The ultrasonic bracket points forward to give its plug room behind the sensor. Its cable goes in before fitting the controller. Two blue friction pins replace the loose studded axles and a 9-hole rear support replaces the 7-hole one. The controller uses A for lift, B for left drive, C for right drive, 1 for right colour, 3 for left colour and 4 for range. The drawings show one possible route for each flat cable with both EV3 plugs. `check_build.py` measures the length from tip to tip, the bends and the distance to the parts and the other cables. Keep spare length looped clear of the moving parts.
 
 The kit uses 117 pieces and six cables. One 45544 needs one additional large motor and one additional colour sensor. A second 45544 or a 31313 supplies both. The 45544 already has the four 25 cm cables and two 35 cm cables. Its 50 cm cable is spare.
 

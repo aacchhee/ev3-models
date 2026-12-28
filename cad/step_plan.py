@@ -101,6 +101,7 @@ def resolve(plan, parts):
                     "stationary cables must be shown in the removal step")
             for route in step.get("routes", []):
                 points = plan["routes"][route]
+                points = points["points"] if isinstance(points, dict) else points
                 require(len(points) > 1 and all(len(p) == 3 and all(map(isfinite, p)) for p in points),
                         "invalid cable route")
             require(all(type(n) is int and n > 0 for n in step.get("cables", {}).values()),

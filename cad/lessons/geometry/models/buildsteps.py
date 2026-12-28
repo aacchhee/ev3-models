@@ -637,7 +637,7 @@ def main():
     prepare.geometry({p[0] for j in jobs for p in j[3]} | {p[0] for p in full}, prefix=a.model+"-")
     source = prepare.BUILD / f"{a.model}-cad.json"
     if stable:
-        add_routes(source, book.get("routes", {}), book.get("routeEnds"))
+        add_routes(source, book.get("routes", {}), book.get("routeEnds"), {ref+1: row for ref, row in parts.items()})
     if cover:
         full = routed(full, cover.get("routes", []))
         render([[str(folder / f"{a.model}.png"), cover["eye"], full, 0, False, [], False, [], None, 720]], source)

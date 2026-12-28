@@ -1,10 +1,16 @@
 """Geometry specific to stable EV3Lessons plans."""
 from functools import cache
 import json
+from pathlib import Path
+import sys
 
 import numpy as np
 
 from connections import Library, placed, unit
+
+sys.path.append(str(Path(__file__).resolve().parents[3]))
+import ribbon  # noqa: E402
+from flat_cable import surface  # noqa: E402
 
 
 class LessonLibrary(Library):
@@ -28,49 +34,65 @@ class LessonLibrary(Library):
         return [self.pin_axis(part)] if self.male(part) else []
 
 
-def cable_path(points):
-    """Round each bend without changing the socket positions or exit tangents."""
-    points = np.asarray(points, float)
-    path = [points[0]]
-    for a, b, c in zip(points, points[1:], points[2:]):
-        start = b + .45 * (a-b)
-        end = b + .45 * (c-b)
-        path.extend((1-t)**2*start + 2*t*(1-t)*b + t*t*end for t in np.linspace(0, 1, 9))
-    return np.array([*path, points[-1]])
+def lead(route, parts, end=None):
+    """Centreline, rings and plug poses of a flat cable.
+
+    A route in plan.json has "points" along the centreline, "flat" as in ribbon.py, the length "cm" and "plugs", the
+    placement IDs of its two 933c01 parts. "moves" shifts the two plugs, for a unit that is taken off with its plug.
+    end is the row of a second plug that lies loose, when the route names only one.
+    """
+    rows = [parts[ref] for ref in route["plugs"]] + ([end] if end else [])
+    plugs = []
+    for (name, _, at, turn), move in zip(rows, route.get("moves", np.zeros((2, 3))), strict=True):
+        if name != "933c01":
+            raise ValueError(f"A cable ends in {name}, which is no plug")
+        pose = np.eye(4)
+        pose[:3] = np.column_stack([np.reshape(turn, (3, 3)), np.add(at, move)])
+        plugs.append(pose)
+    return *ribbon.cable(route["points"], *plugs, route.get("flat", {})), plugs
 
 
-def tubes(points, radius=5):
-    """A black cord with smooth bends, depth-tested by the normal renderer."""
-    previous = None
-    path = cable_path(points)
-    radial = unit(np.cross(path[1]-path[0], np.eye(3)[np.argmin(abs(path[1]-path[0]))]))
-    for point, tangent in zip(path, np.gradient(path, axis=0), strict=True):
-        across = unit(np.cross(tangent, radial))
-        radial = unit(np.cross(across, tangent))
-        angles = np.linspace(0, 2*np.pi, 13)[:, None]
-        ring = point + radius*(np.cos(angles)*radial + np.sin(angles)*across)
-        if previous is not None:
-            for i in range(12):
-                quad = np.array([previous[i], previous[i+1], ring[i+1], ring[i]])
-                yield "4 16 " + " ".join(f"{v:.4f}" for v in quad.ravel())
-        previous = ring
+def loose(line):
+    """The row of a loose plug in "routeEnds"."""
+    fields = line.split()
+    if len(fields) != 15 or fields[0] != "1":
+        raise ValueError(f"Expected a type-1 plug reference, not {line}")
+    return [Path(fields[14]).stem, int(fields[1]), *(list(map(float, fields[a:b])) for a, b in ((2, 5), (5, 14)))]
 
 
-def add_routes(source, routes, ends=None):
-    """Extend the disposable renderer input only. Cords never enter the parts count."""
+def add_routes(source, routes, ends, parts):
+    """Extend the disposable renderer input only. Cables never enter the parts count."""
     if not routes:
         return
     data = json.loads(source.read_bytes())
-    for key, points in routes.items():
-        lines = list(tubes(points))
+    for key, route in routes.items():
+        end = (ends or {}).get(key)
+        _, rings, _ = lead(route, parts, end and loose(end))
         # Show a loose plug before its numbered part is seated in a socket.
-        if ends and key in ends:
-            plug = ends[key]
-            if len(plug.split()) != 15 or not plug.startswith("1 "):
-                raise ValueError(f"Expected a type-1 plug reference for {key}")
-            lines.append(plug)
-        data[f"cord-{key}.dat"] = lines
+        data[f"cord-{key}.dat"] = [*ribbon.quads(rings), *([end] if end else [])]
     source.write_text(json.dumps(data, separators=(",", ":")), encoding="utf8")
+
+
+def check_leads(names, plan, parts, solids, shell):
+    """Check these cables, all plugged in at the same time, against the parts and each other.
+
+    solids are the triangles of all parts but the plugs, shell those of one plug.
+    """
+    fitted, everything = {}, ribbon.scene(solids)
+    for key in names:
+        route, end = plan["routes"][key], plan.get("routeEnds", {}).get(key)
+        centres, rings, plugs = lead(route, parts, end and loose(end))
+        length, flat, edge = ribbon.bends(centres, rings)
+        gap = ribbon.gap(everything, rings)
+        if length > route["cm"] or flat < 3.5 or edge < 8 or gap <= .5:
+            raise ValueError(f"Cable {key}: {length:.1f} cm, bends {flat:.1f} and {edge:.1f} mm, gap {gap:.2f} mm")
+        body = ribbon.scene([surface(rings), *(placed(shell, pose) for pose in plugs)])
+        for other, (view, line) in fitted.items():
+            if min(ribbon.gap(view, rings), ribbon.gap(body, line)) <= .5:
+                raise ValueError(f"Cables {key} and {other} touch")
+        fitted[key] = body, rings
+        print(f"  {key} {length:.1f} of {route['cm']} cm from tip to tip, bends {flat:.1f} mm over the flat and "
+              f"{edge:.1f} mm on edge, {gap:.1f} mm from the parts")
 
 
 def routed(rows, names):

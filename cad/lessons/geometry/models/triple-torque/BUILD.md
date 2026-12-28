@@ -17,8 +17,6 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - 1 large motor (95658) for the lift
 - 1 colour sensor (95650) for the second edge
 
-**Options** · For step 86, use 6 AA batteries or the charged EV3 battery pack (95656) from Core 45544.
-
 **Part details** · Both extras are in Core 45544 and Home 31313. The four 7-hole beams in 45544 are enough.
 
 **Startsett** · Grunnsett 45544 + delene nedenfor
@@ -27,8 +25,6 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - 1 stor motor (95658) til løftet
 - 1 fargesensor (95650) til den andre siden
-
-**Valg** · Til trinn 86 trenger du 6 AA-batterier eller det oppladede EV3-batteriet (95656) fra grunnsett 45544.
 
 **Mer om delene** · Begge delene finnes i 45544 og 31313. De fire bjelkene med 7 hull i 45544 er nok.
 
@@ -39,8 +35,6 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 - 1 большой мотор (95658) для подъёма
 - 1 датчик цвета (95650) для второй стороны
 
-**Варианты** · Для шага 86 возьмите 6 батареек AA или заряженный аккумулятор EV3 (95656) из базового набора 45544.
-
 **Подробнее о деталях** · Обе детали есть в наборах 45544 и 31313. Четырёх балок на 7 отверстий из 45544 достаточно.
 
 **Ausgangsset** · Basis-Set 45544 + folgende Teile
@@ -49,8 +43,6 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 - 1 großer Motor (95658) für den Hub
 - 1 Farbsensor (95650) für die zweite Seite
-
-**Optionen** · Nimm für Schritt 86 sechs AA-Batterien oder den geladenen EV3-Akku (95656) aus dem Basis-Set 45544.
 
 **Details zu den Teilen** · Beide Teile gibt es in 45544 und 31313. Die vier 7er-Balken aus 45544 reichen aus.
 
