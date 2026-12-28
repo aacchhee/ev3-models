@@ -1564,13 +1564,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=53) · 6 × `2780:0` · 2 × `6558:1` · 1 × `95646:15`
 
-**EN** · Work on the side of the EV3 with the loudspeaker. Push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.
+**EN** · Put the rechargeable battery or six AA batteries into the EV3. Work on the side with the loudspeaker. Push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.
 
-**NB** · Arbeid på siden av EV3 med høyttaleren. Skyv tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.
+**NB** · Sett det oppladbare batteriet eller seks AA-batterier i EV3. Arbeid på siden med høyttaleren. Skyv tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.
 
-**RU** · Работайте с той стороны EV3, где динамик. Вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.
+**RU** · Вставьте в EV3 аккумулятор или шесть батареек AA. Работайте с той стороны, где динамик. Вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.
 
-**DE** · Arbeite an der Seite des EV3 mit dem Lautsprecher. Stecke an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst.
+**DE** · Setze den Akku oder sechs AA-Batterien in den EV3 ein. Arbeite an der Seite mit dem Lautsprecher. Stecke an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst.
 
 ![PLOTT3R (BANNER PRINT3R) · 111](steps/plott3r-111.png)
 

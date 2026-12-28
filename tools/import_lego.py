@@ -39,8 +39,10 @@ for robot in sys.argv[4:]:
             assert re.fullmatch(r'[0-9a-z]+-\d+', key), key
             if not (dest/'parts'/f'{key}.webp').is_file(): save(drawn/f'part-{key}.png', dest/'parts'/f'{key}.webp')
         steps.append(dict(text=lines(step['text']), parts=' '.join(f'{k}:{v}' for k, v in step['parts'].items()),
-                          **({'detail': len(close)} if close else {})))
+                          **({'detail': len(close)} if close else {}),
+                          **({'optional': step['optional']} if 'optional' in step else {})))
     save(models/robot/f'{robot}-reference.png', out/'cover.webp')
-    (out/'model.json').write_text(json.dumps(dict(designer=data['designer'], credit=data['designer']+' · LEGO', steps=steps),
+    (out/'model.json').write_text(json.dumps(dict(designer=data['designer'], credit=data['designer']+' · LEGO',
+        **({'extra': data['extra']} if 'extra' in data else {}), steps=steps),
                                              ensure_ascii=False, indent=1)+'\n', 'utf8')
     print(robot, len(steps), sum(f.stat().st_size for f in out.glob('*'))//1024, 'KB')

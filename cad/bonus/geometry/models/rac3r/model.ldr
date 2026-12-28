@@ -435,7 +435,7 @@
 0 STEP
 0 // 84 | PDF 27-27 | The black pins go into the middle holes of the two red blocks that lie flat.
 0 STEP
-0 // 85 | PDF 28-28 | Put the batteries into the EV3 first. Lay it on its screen with ports A to D on the left. On each side, the hole farthest from you stays empty.
+0 // 85 | PDF 28-28 | Put the rechargeable battery or six AA batteries into the EV3 first. Lay it on its screen with ports A to D on the left. On each side, the hole farthest from you stays empty.
 1 15 0 -180 110 0 0 -1 1 0 0 0 -1 0 95646.dat
 0 STEP
 0 // 86 | PDF 28-28 | Build two mirror images on the table. The two black pins on one side are for the EV3. On the other side, the blue pin goes into the end hole with its axle end and the black pin into hole 3 counted from there.

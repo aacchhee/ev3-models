@@ -1044,10 +1044,10 @@ pull(since(visor),z=-90)
 
 # ---- page 28
 stage(28, (
-    "Put the batteries into the EV3 first. Lay it on its screen with ports A to D on the left. On each side, the hole farthest from you stays empty.|"
-    "Sett batteriene i EV3 først. Legg den på skjermen med port A til D til venstre. På hver side står hullet lengst fra deg tomt.|"
-    "Сначала вставьте батареи в EV3. Положите его экраном вниз, портами A–D влево. С каждой стороны самое дальнее от вас отверстие остаётся пустым.|"
-    "Lege zuerst die Batterien in den EV3. Lege ihn auf das Display, die Anschlüsse A bis D links. Auf jeder Seite bleibt das von dir am weitesten entfernte Loch frei."), lying(-.7,.8,-.8), alone=roof)
+    "Put the rechargeable battery or six AA batteries into the EV3 first. Lay it on its screen with ports A to D on the left. On each side, the hole farthest from you stays empty.|"
+    "Sett først det oppladbare batteriet eller seks AA-batterier i EV3. Legg den på skjermen med port A til D til venstre. På hver side står hullet lengst fra deg tomt.|"
+    "Сначала вставьте в EV3 аккумулятор или шесть батареек AA. Положите его экраном вниз, портами A–D влево. С каждой стороны самое дальнее от вас отверстие остаётся пустым.|"
+    "Setze zuerst den Akku oder sechs AA-Batterien in den EV3 ein. Lege ihn auf das Display, die Anschlüsse A bis D links. Auf jeder Seite bleibt das von dir am weitesten entfernte Loch frei."), lying(-.7,.8,-.8), alone=roof)
 pull(range(first(roof),count()+1),z=-100)
 p(95646,15,0,-180,110,'yZ')
 brick = count()

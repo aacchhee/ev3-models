@@ -1202,13 +1202,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=28) · 1 × `95646:15`
 
-**EN** · Put the batteries into the EV3 first. Lay it on its screen with ports A to D on the left. On each side, the hole farthest from you stays empty.
+**EN** · Put the rechargeable battery or six AA batteries into the EV3 first. Lay it on its screen with ports A to D on the left. On each side, the hole farthest from you stays empty.
 
-**NB** · Sett batteriene i EV3 først. Legg den på skjermen med port A til D til venstre. På hver side står hullet lengst fra deg tomt.
+**NB** · Sett først det oppladbare batteriet eller seks AA-batterier i EV3. Legg den på skjermen med port A til D til venstre. På hver side står hullet lengst fra deg tomt.
 
-**RU** · Сначала вставьте батареи в EV3. Положите его экраном вниз, портами A–D влево. С каждой стороны самое дальнее от вас отверстие остаётся пустым.
+**RU** · Сначала вставьте в EV3 аккумулятор или шесть батареек AA. Положите его экраном вниз, портами A–D влево. С каждой стороны самое дальнее от вас отверстие остаётся пустым.
 
-**DE** · Lege zuerst die Batterien in den EV3. Lege ihn auf das Display, die Anschlüsse A bis D links. Auf jeder Seite bleibt das von dir am weitesten entfernte Loch frei.
+**DE** · Setze zuerst den Akku oder sechs AA-Batterien in den EV3 ein. Lege ihn auf das Display, die Anschlüsse A bis D links. Auf jeder Seite bleibt das von dir am weitesten entfernte Loch frei.
 
 ![RAC3R (RAC3 TRUCK) · 85](steps/rac3r-85.png)
 

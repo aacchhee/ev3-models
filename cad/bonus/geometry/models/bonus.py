@@ -94,6 +94,10 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # PROPS = {"pen": (step, colour, (x, y, z), rings)} draws a thing that is no LEGO part from that step on,
     # wherever the part before that step shows. It is in no count and not in model.ldr. PULL can name it.
     props = source.get("PROPS", {})
+    # GONE = [(112, 116, ids)] leaves parts out of the pictures of these steps. OFF = {110} turns the arrows of PULL around, away
+    # from the robot. Both are for steps at the end that take the model apart, such as to change the batteries.
+    # EXTRA = [(109, titles)] gives the steps from there on a section of their own on the website.
+    gone, off, extras = source.get("GONE", []), source.get("OFF", ()), source.get("EXTRA", [])
     cables = source.get("CABLES", {})  # {step: {length: count}}
     # MARKS = True puts a green ring or cross on every hole that takes a part. Each one has to show in a picture
     # of its step. UNSEEN = {step: {"hole": count}} accepts connections that no view can show.
@@ -149,7 +153,10 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         bright = {i for ids,_ in pulls.get(f"{n:02}{letter}", []) for i in ids}
         bright |= {i for i,(step,_) in parked.items() if step == n}
         old, new = [], []
+        absent = {i for since,until,ids in gone if since <= n <= until for i in ids}
         for i in (*pale, *range(first, end)):
+            if i+1 in absent:
+                continue
             pid, col, pos, m = parts[i]
             step, shift = parked.get(i+1, (0, ()))
             if n <= step:
@@ -177,7 +184,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             try:
                 rows, found = pull(joints, rows, [([order.index(i) for i in ids if i not in props], way)
                                                   for ids, way in pulls[label]], [f"#{i}" for i in order])
-                arrows = found+arrows
+                arrows = [a[::-1] for a in found]+arrows if n in off else found+arrows
             except ValueError as fault:
                 faults.append(f"{label}: {fault}")
         marks = []
@@ -342,8 +349,12 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                           dict(text=step[2],pages=step[:2],
                                parts={f"{pid}-{col}": k for (pid,col),k in
                                       sorted(Counter(r[:2] for r in map(tuple,rows)).items())},
-                               **({"cables": cables[n]} if n in cables else {}),pictures=names[n])
+                               **({"cables": cables[n]} if n in cables else {}),pictures=names[n],
+                               **{"optional": k for k,(first,_) in enumerate(extras,1)
+                                  if first <= n < [*extras,(len(steps)+1,)][k][0]})
                           for n,(step,(_,rows)) in enumerate(zip(steps,groups),1)])
+        if extras:
+            reader["extra"] = [title for _,title in extras]
         (tmp / "reader.json").write_bytes((json.dumps(reader,ensure_ascii=False,indent=1)+"\n").encode())
         files.append("reader.json")
     if library:
