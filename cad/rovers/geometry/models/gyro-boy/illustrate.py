@@ -202,7 +202,7 @@ def section(spec, parts, dest, plan):
             stage = next(s for s in plan['steps'] if s['id'] == 'sort-leads')
             image = draw.step(dest, None, [parts[k] for k in spec['parts']], [],
                               spec['eye'], boxparts=[], W=890, H=740,
-                              cables=wires(plan, parts, stage['routes']))
+                              cables=wires(plan, parts, stage['routes']), tags=spec.get('tags', []))
         size = image.size
     elif spec['type'] == 'choice':
         # Viewed along the axle, the two round holes flank a cross socket.

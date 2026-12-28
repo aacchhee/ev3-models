@@ -26,8 +26,9 @@ as you work, including the two changes of grip before the joins.
 
 Every step that connects a lead has a close-up of the open socket with the
 plug in line and its offset latch in view. Slide the plug in
-straight until the latch clicks. Press the latch to release it. Step 202
-labels all seven leads with their ports.
+straight until the latch clicks. Press the latch to release it. When a
+caption names a lead, the picture labels it with its port. Step 202 labels
+all seven.
 
 At steps 149–153 and 175–179, fit the black ring from inside the opening,
 then snap on the fork. LEGO pages 84–85 and 100–101 show the red stop started
