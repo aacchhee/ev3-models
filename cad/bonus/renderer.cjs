@@ -126,6 +126,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
 
   let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
   // options.zoom frames the additions and arrows with this many model units around them.
+  // options.close leaves out the additions, for a large part of which only the joints matter.
   const near=[Infinity,-Infinity,Infinity,-Infinity];
   const widen=(x,y)=>[x,-x,y,-y].forEach((v,i)=>{near[i]=i%2?Math.max(near[i],-v):Math.min(near[i],v)});
   const instances=parts.map(([id,col,pos=[0,0,0],mat=identity],index)=>{
@@ -134,7 +135,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
       const [x,y]=add(rot(m,F[i]),t);
       if(x<xmin)xmin=x;if(x>xmax)xmax=x;
       if(y<ymin)ymin=y;if(y>ymax)ymax=y;
-      if(options.zoom&&index>=previous)widen(x,y);
+      if(options.zoom&&!options.close&&index>=previous)widen(x,y);
     }
     return {faces,m,t};
   });

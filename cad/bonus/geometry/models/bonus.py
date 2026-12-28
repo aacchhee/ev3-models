@@ -86,6 +86,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     pulls, extra = source.get("PULL", {}), source.get("ARROWS", {})
     # ZOOM = {"05a": 80} frames the coloured parts and arrows of that picture with 80 LDU around them.
     zoom = source.get("ZOOM", {})
+    # CLOSE = {"05a": 80} does the same around the arrows and marks alone, for a unit too large to fit.
+    close = source.get("CLOSE", {})
     # POSE = {"05a": [([#n, ...], move)]} draws parts of that picture in another place, such as a tray before it
     # swings down. move(position, matrix) returns both. PULL starts from there.
     poses = source.get("POSE", {})
@@ -96,7 +98,10 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # MARKS = True puts a green ring or cross on every hole that takes a part. Each one has to show in a picture
     # of its step. UNSEEN = {step: {"hole": count}} accepts connections that no view can show.
     marked, unseen = source.get("MARKS"), source.get("UNSEEN", {})
-    joints = Library(library / "ldraw-library.zip") if library and pulls else None
+    # SECTIONS = {step: [{"axis": n, "show": [n, ...], "eye": [x, y, z]}]} adds a small side section as the last
+    # pictures of a step. It shows how far shaft #n goes in. See cutaway.py of the lesson models for the options.
+    sections = source.get("SECTIONS", {})
+    joints = Library(library / "ldraw-library.zip") if library and (pulls or sections) else None
     notice = source.get("COPYRIGHT_NOTICE")
     credit = notice or "Design rights retained by the original designer. LEGO instructions (c) The LEGO Group."
     if site:
@@ -176,7 +181,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             except ValueError as fault:
                 faults.append(f"{label}: {fault}")
         marks = []
-        if joints and marked and (not only or label in only or not draft):
+        if joints and marked and n not in off and (not only or label in only or not draft):
             import holes  # Needs Open3D, so only for models with MARKS.
             seats = []
             for i,row in zip(order,flat):
@@ -195,7 +200,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                 print(label, "hides", show(hidden), *(f"\n    {angle}° {side} hides {show(rest) or 'nothing'}"
                                                       for _,angle,side,rest in better[:4]))
         return [name, camera(view), [*rows[:prior],*faint,*rows[prior:],*vivid], prior+len(faint), size, page,
-                arrows, zoom.get(label, 0), marks]
+                arrows, zoom.get(label, 0) or close.get(label, 0), marks, label in close]
 
     for n,((_,rows),step) in enumerate(zip(groups,steps),1):
         starts.append(len(parts))
@@ -229,7 +234,15 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             fresh[n,letter] = order[prior:]
             jobs.append(drawing(f"steps/{robot}-{n:02}{letter}.png",order,view,shown,prior,900,steps[n-1][0]))
             names[n].append(jobs[-1][0])
-    if unknown := {*pulls, *extra, *zoom, *poses} - {Path(job[0]).stem.removeprefix(robot+"-") for job in jobs}:
+    cuts = []
+    for n,views in sorted(sections.items()):
+        for detail in views:
+            if not all(0 < i <= starts[n-1]+len(groups[n-1][1]) for i in (detail["axis"],*detail["show"])):
+                raise ValueError(("section of a part that comes later", n, detail))
+            letter = ascii_lowercase[len(names[n])-1]
+            cuts.append((f"steps/{robot}-{n:02}{letter}.png",detail,steps[n-1][0]))
+            names[n].append(cuts[-1][0])
+    if unknown := {*pulls, *extra, *zoom, *close, *poses} - {Path(job[0]).stem.removeprefix(robot+"-") for job in jobs}:
         raise ValueError(("PULL, ARROWS, ZOOM or POSE for no picture", sorted(unknown)))
     for n in sorted(needed):
         missing = Counter(what[0] for what in needed[n]-covered_by[n] if what[0] != "part")
@@ -243,6 +256,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         jobs.append([f"{robot}-{label}.png",view,done,0,1200 if site else 1080,1])
     if draft:
         jobs = [[str(draft / Path(name).name),*job] for name,*job in jobs
+                if not only or Path(name).stem.removeprefix(robot+"-") in only]
+        cuts = [(str(draft / Path(name).name),*cut) for name,*cut in cuts
                 if not only or Path(name).stem.removeprefix(robot+"-") in only]
         draft.mkdir(parents=True,exist_ok=True)
         print(*faults,sep="\n")
@@ -259,6 +274,13 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         data = dict(mesh=str(mesh),dest=str(tmp),author=author,url=url,jobs=jobs,
                     details=selections,credit=credit,outline=bool(site),draft=bool(draft))
         subprocess.run(["node",str(HERE / "bonus.cjs")],input=json.dumps(data),text=True,check=True)
+        if cuts:
+            import sections as section  # Needs Open3D, like holes.
+            for name,detail,page in cuts:
+                section.draw(joints,parts,detail,tmp / name,{
+                    "Source": f"{url}#page={page}", "Copyright": credit,
+                    "Description": f"Design by {author}. Independent static reconstruction using LDraw.org parts.",
+                    "License": f"LDraw parts only: {LIBRARY}"})
         if site:
             seen = {Path(k).stem: v for k,v in json.loads((tmp / "visible.json").read_text(encoding="utf8")).items()}
             best = Counter()
@@ -278,7 +300,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             ") · Original parts and primitives used in the drawings. Colours and world transforms come from the model.\n\n"+
             "\n".join(f"- {a} — "+", ".join(f"`{p}`" for p in authors[a]) for a in sorted(authors))+"\n").encode())
     if check or library:
-        for name,_,_,_,_,page,*_ in jobs:
+        for name,page in [*((job[0],job[5]) for job in jobs),*((name,page) for name,_,page in cuts)]:
             png = (images / name).read_bytes()
             if not all(key in png for key in [b"\x89PNG\r\n\x1a\n", (url+f"#page={page}").encode(),
                                                author.encode("latin1"), LIBRARY.encode()]):
@@ -302,7 +324,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             names[n].append(detail)
             md.append(f"![+ {n}]({detail})")
         md.extend(f"![{title} · {n}{letter}]({picture})" for letter,picture in
-                  zip(ascii_lowercase,names[n][1:]) if n in details)
+                  zip(ascii_lowercase,names[n][1:]) if n in details or n in sections)
         chapter.extend([f"      - plate: {Path(name).stem}", "        text: "+json.dumps(words,ensure_ascii=False)])
     rights = f"[Design]({COLLECTION}) © {author} · [Instructions]({url}) © The LEGO Group"
     if notice:
