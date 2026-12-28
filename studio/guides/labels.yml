@@ -155,6 +155,7 @@ green: ["Official or built", "Offisiell eller bygd", "По оригиналу и
 yellow: ["Our steps, checked but unbuilt", "Våre trinn, kontrollert, ikke bygd", "Наши шаги проверены, сборки ещё не было", "Eigene Schritte, geprüft, noch nicht gebaut"]
 red: ["Incomplete or unverified", "Ufullstendig eller ikke bekreftet", "Неполная или не проверена", "Unvollständig oder ungeprüft"]
 colours: [All colours, Alle farger, Все цвета, Alle Farben]
+illustrator: ["Guide redesign and drawings: Andrey Chesnokov", "Omarbeiding av veiledningen og tegninger: Andrey Chesnokov", "Переработка инструкции и иллюстрации: Андрей Чесноков", "Überarbeitung der Anleitung und Zeichnungen: Andrey Chesnokov"]
 ownModel: [Brick Studio model, Brick Studio-modell, Модель Brick Studio, Brick-Studio-Modell]
 ownCredit: ["Model inspired by Fllcasts · Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)", "Model inspired by Fllcasts · Tegnet av Brick Studio, med deler fra LDraw.org (CC BY 2.0 og 4.0)", "Model inspired by Fllcasts · Нарисовано Brick Studio, детали LDraw.org (CC BY 2.0 и 4.0)", "Model inspired by Fllcasts · Gezeichnet von Brick Studio, mit Teilen von LDraw.org (CC BY 2.0 und 4.0)"]
 redrawnGuide: ["Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)", "Tegnet på nytt av Brick Studio, med deler fra LDraw.org (CC BY 2.0 og 4.0)", "Перерисовано Brick Studio, детали LDraw.org (CC BY 2.0 и 4.0)", "Neu gezeichnet von Brick Studio, mit Teilen von LDraw.org (CC BY 2.0 und 4.0)"]

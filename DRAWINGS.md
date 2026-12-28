@@ -4,6 +4,8 @@ When preparing drawings, follow the [step plan standard](STEP-PLANS.md) and [gui
 
 Our original drawings and illustrations are licensed under [Creative Commons Attribution–ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). Commercial use is allowed. Credit the named illustrator or Brick Studio, link the source and licence, identify changes and share adaptations under the same or a compatible licence.
 
+The Brick Studio illustrator is **Andrey Chesnokov**. The guide page names the illustrator on a separate line below the original designer.
+
 This grant covers our original contributions only. A drawing credit does not transfer rights in someone else's design, manual, photographs, branding or parts. Keep the source and designer credits with each illustration, including on printed sheets. Specific asset terms take priority.
 
 | Material | What to preserve |

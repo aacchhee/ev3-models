@@ -7,6 +7,9 @@ Open [Brick Studio](https://aacchhee.github.io/brickstudio/?view=guides)
 to choose a guide, or see the [model inventory](MODEL-INVENTORY.md)
 and the [building guide rules](BUILDING-GUIDE-RULES.md).
 
+The guides are redesigned and redrawn by **Andrey Chesnokov** for Brick Studio.
+Every robot keeps the credit of its original designer.
+
 To create or revise instructions, follow the [LDraw and JSON step plan standard](STEP-PLANS.md).
 
 ## Run the examples
