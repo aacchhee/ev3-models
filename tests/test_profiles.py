@@ -115,7 +115,7 @@ def fixture(cls, name):
 @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
-        self.assertEqual(len(PROFILES.keys() - VEHICLE_MODELS.keys()), 207)
+        self.assertEqual(len(PROFILES.keys() - VEHICLE_MODELS.keys()), 208)
         for alias, model in PROFILES.items():
             with self.subTest(alias=alias):
                 demo = DEMOS[model.lesson]
@@ -249,3 +249,23 @@ class Mechanics(TestCase):
                                    (100, 500, []), (2550, 200, [])):
             events, _, _ = simulate(examples.aim(), inputs={2: (30, [left]), 4: (30, [right])})
             self.assertEqual([e[4] for e in events if e[0] == "sync"], turns)
+
+
+class EggCoreTests(TestCase):
+    def test_classroom_ports(self):
+        profile = PROFILES["egg-decorator-core"]
+        self.assertEqual(profile.roles, {"egg": "A", "pen": "B", "arm": "C"})
+        cls = profile.configure(egg="D", arm="A")
+        self.assertEqual(cls.profile.wiring, {"D": "large", "B": "medium", "A": "large"})
+        self.assertTrue(profile.mismatches({"A": KINDS["medium"][0], "B": KINDS["large"][0],
+                                            "C": KINDS["large"][0]}))
+        with self.assertRaises(ValueError):
+            profile.configure(egg="B")
+
+    def test_relative_moves(self):
+        cls = robot_for("egg-decorator-core")
+        for method, limit in (("pen", 4), ("swing_pen", 12), ("rotate_egg", 360)):
+            for direction in (-1, 1):
+                snippet(cls, [f"r.{method}({direction * limit})"]).compile()
+                with self.assertRaises(ValueError):
+                    snippet(cls, [f"r.{method}({direction * (limit + 1)})"]).compile()

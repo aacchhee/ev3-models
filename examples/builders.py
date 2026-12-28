@@ -1,7 +1,19 @@
 """A finite offline challenge for each additional build."""
 
-from builders import EggDecorator, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
+from builders import EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
 from robot import brick_lesson
+
+
+@brick_lesson(robot=EggDecoratorCore)
+def two_dots(r):
+    if r.button(2):
+        r.pen(4)
+        r.wait(0.12)
+        r.pen(-4)
+        r.rotate_egg(45)
+        r.pen(4)
+        r.wait(0.12)
+        r.pen(-4)
 
 
 @brick_lesson(robot=EggDecorator)
@@ -59,6 +71,8 @@ def walk(r):
 
 def cases(demo):
     book = "https://robotsquare.com/books/ev3discovery/"
+    yield "egg-decorator-core", demo(two_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
+                                      "Mark two dots one eighth of a turn apart", buttons=(2,))
     yield "egg-decorator", demo(decorate, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                  "Two alternating pen sweeps", buttons=(2,))
     yield "formula-ev3", demo(race, book, "Steer, advance and recenter", {4: (33, (1, 5, 3, 0))})

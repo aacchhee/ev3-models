@@ -294,3 +294,7 @@ upright-rover-core: ["Upright Rover, one core set", "Stående rover, ett grunnse
 raised-load-cart: ["Raised-load Cart", "Vogn med høy last", "Тележка с высоко поднятым грузом", "Wagen mit hochliegender Last"]
 passive-scoop: ["Passive Scoop", "Passiv skuffe", "Пассивный ковш", "Passive Schaufel"]
 leadPaths: ["The real cables are black. The colours show their routes.", "Kablene er svarte. Fargene viser hvor kablene skal gå.", "Все кабели чёрные. Цвета показывают, как их проложить.", "Die Kabel sind schwarz. Die Farben zeigen den Verlauf."]
+wireEgg: ["Egg rotation", "Eggrotasjon", "Вращение яйца", "Eidrehung"]
+wirePen: ["Pen lift", "Tusjløft", "Подъём фломастера", "Stifthub"]
+wireSweep: ["Pen arm", "Tusjarm", "Рычаг фломастера", "Stiftarm"]
+egg-decorator-core: ["Egg Decorator Core", "Eggdekoratør Core", "Раскраска яиц Core", "Eiermaler Core"]

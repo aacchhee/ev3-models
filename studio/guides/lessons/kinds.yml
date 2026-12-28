@@ -22,4 +22,4 @@ animals:
 machines:
   name: [Machines, Maskiner, Механизмы, Maschinen]
   cover: plott3r
-  robots: [color-sorter, quadcopter, seesaw, mr-b3am, plott3r, wack3m, sh3ll-game, el3ctric-guitar, egg-decorator]
+  robots: [color-sorter, quadcopter, seesaw, mr-b3am, plott3r, wack3m, sh3ll-game, el3ctric-guitar, egg-decorator, egg-decorator-core]

@@ -83,3 +83,7 @@ incomplete:
   colour: red
   text: ["The Python API is available. Our building steps are incomplete. Use the original instructions.", "Python-API-et er tilgjengelig. Byggetrinnene våre er ufullstendige. Bruk originalveiledningen.", "Python API доступен. Наши шаги сборки пока неполные. Используйте инструкцию автора.", "Die Python-API ist verfügbar. Unsere Bauanleitung ist noch unvollständig. Bitte verwende die Originalanleitung."]
   models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, kraz3, mr-b3am, r3ptar, sh3ll-game, spik3r, wack3m]
+egg-test:
+  colour: red
+  text: ["The gears and pen height still need a build test.", "Tannhjulene og tusjhøyden må prøves på en bygd modell.", "Зацепление шестерён и высоту фломастера ещё нужно проверить на собранной модели.", "Zahnräder und Stifthöhe müssen noch am gebauten Modell geprüft werden."]
+  models: [egg-decorator-core]

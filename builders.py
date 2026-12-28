@@ -1,9 +1,28 @@
-"""Five EV3 builds with original lesson fragments and explicit classroom port choices."""
+"""EV3 builds with original lesson fragments and explicit classroom port choices."""
 
 from methods import wheel_method
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, _PORTS, brick_method, command
 from robotsquare import Rac3r
+
+
+CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
+
+
+class EggDecoratorCore(Mechanism):
+    """Small relative moves from the marked starting pose."""
+
+    @command
+    def rotate_egg(self, degrees=45):
+        self.motor(CORE_PORTS["egg"], degrees=travel(degrees, 360), speed=7 if degrees > 0 else -7)
+
+    @command
+    def pen(self, degrees=4):
+        self.motor(CORE_PORTS["pen"], degrees=travel(degrees, 4), speed=5 if degrees > 0 else -5)
+
+    @command
+    def swing_pen(self, degrees=12):
+        self.motor(CORE_PORTS["arm"], degrees=travel(degrees, 12), speed=6 if degrees > 0 else -6)
 
 
 class EggDecorator(Mechanism):
@@ -130,6 +149,9 @@ class LavaR3x(Mechanism):
 
 
 BUILDERS = {
+    "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
+                                "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
+                                roles=CORE_PORTS),
     "egg-decorator": Model(45544, "Egg Decorator", EggDecorator, "egg-decorator",
                            {"A": "medium", **BASE}),
     "formula-ev3": Model(31313, "Formula EV3 Race Car", FormulaEV3, "formula-ev3",

@@ -165,3 +165,7 @@ seesaw:
   - ["Two riders take turns pushing off, and the seesaw rocks.","To figurer sparker fra etter tur, og vippen går opp og ned.","Две фигурки по очереди отталкиваются, и качели качаются.","Zwei Figuren stoßen sich abwechselnd ab, und die Wippe schaukelt."]
   - ["The body of each rider is a large motor that moves its leg.","Kroppen til hver figur er en stor motor som beveger beinet.","Тело каждой фигурки сделано из большого мотора, он двигает её ногу.","Der Körper jeder Figur ist ein großer Motor, der ihr Bein bewegt."]
   - ["The EV3 sits in the middle of the beam, between the riders.","EV3-en sitter midt på bjelken, mellom figurene.","Блок EV3 стоит посередине балки, между фигурками.","Der EV3 sitzt in der Mitte des Balkens, zwischen den Figuren."]
+egg-decorator-core:
+  - ["Two cups hold the egg. Turn the knob to change the gap.", "To skåler holder egget. Vri knotten for å endre avstanden.", "Две чашки держат яйцо. Поверните ручку, чтобы изменить расстояние.", "Zwei Schalen halten das Ei. Drehe den Knopf, um den Abstand einzustellen."]
+  - ["One motor turns the egg while another swings the pen.", "Én motor dreier egget mens en annen svinger tusjen.", "Один мотор вращает яйцо, другой качает фломастер.", "Ein Motor dreht das Ei, ein zweiter schwenkt den Stift."]
+  - ["The small motor lifts the tip between dots.", "Den lille motoren løfter spissen mellom prikkene.", "Маленький мотор поднимает кончик между точками.", "Der kleine Motor hebt die Spitze zwischen den Punkten an."]
