@@ -187,7 +187,7 @@ def manual(plan, data):
         *(t[0] for t in data['use']), '',
         'The 387 placements include eight loose colour samples and one EV3 with its pack. '
         'Count the brick and pack separately for 388 pieces. Add four black leads for 392 items.', '',
-        '| EV3 port | Device | Cable |', '| --- | --- | --- |',
+        '| EV3 port | Device | Lead |', '| --- | --- | --- |',
         '| A | Medium motor for the feed gate | 35 cm |',
         '| D | Large motor for the belt | 50 cm |',
         '| 1 | Touch sensor at the left end of the belt | 35 cm |',

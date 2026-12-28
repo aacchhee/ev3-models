@@ -2,20 +2,20 @@
 
 [Design and drawing credits](CREDITS.md) · [Model](model.ldr) · [Build plan](plan.json) · [Parts by colour and length](PARTS.md)
 
-Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and cable paths and added the touch sensor limits, cup positions, motor angles and return checks.
+Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and lead paths and added the touch sensor limits, cup positions, motor angles and return checks.
 
 ![Completed Color Sorter](../../../../../robots/color-sorter/guide/cover.webp)
 
 Use one LEGO Education EV3 Core Set 45544 with the rechargeable battery. Bring four shallow cups, each 40 mm in diameter.
 The cups are separate. Keep the power off during assembly and hand checks.
-Blue numbers show part lengths in studs and cable lengths are in cm. Coloured lines show black leads.
+Blue numbers show part lengths in studs and lead lengths are in cm. Coloured lines show black leads.
 Count 392 parts with the rechargeable battery and four leads. Keep a ruler handy. Close-ups omit some parts and leads. Leave them attached.
 Reuse the two samples of each colour for longer projects. For three colours use blue, green and yellow in cups 1–3. Red goes in cup 4.
 Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the touch sensor under power.
 
 The 387 placements include eight loose colour samples and one EV3 with its pack. Count the brick and pack separately for 388 pieces. Add four black leads for 392 items.
 
-| EV3 port | Device | Cable |
+| EV3 port | Device | Lead |
 | --- | --- | --- |
 | A | Medium motor for the feed gate | 35 cm |
 | D | Large motor for the belt | 50 cm |
@@ -600,7 +600,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 70 · [LEGO p. 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=38)
 
 1. Point the red button towards the rollers.
-2. Seat the pin beside the axle.
+2. Push the axle into the cross hole and the touch sensor onto the black pin that is already there.
 
 ![Step 70](../../../../../robots/color-sorter/guide/70.webp)
 
@@ -1036,7 +1036,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 124 · [LEGO p. 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=65)
 
-1. Fit the blue 3L pin at the bend, long end first up to the collar.
+1. Fit the blue 3L pin at the bend of the bent beam, long end first up to the collar.
 2. Fit the shorter grey pin in hole 3 from the long tip.
 
 1 × `32271-71` · 1 × `6558-1` · 1 × `3673-71`
@@ -1068,7 +1068,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 128 · [LEGO p. 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=67)
 
-1. Fit the blue 3L pin at the bend, long end first up to the collar.
+1. Fit the blue 3L pin at the bend of the bent beam, long end first up to the collar.
 2. Fit the shorter grey pin in hole 3 from the long tip.
 
 1 × `32271-71` · 1 × `6558-1` · 1 × `3673-71`
@@ -1152,7 +1152,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 139 · [LEGO p. 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=73)
 
 1. Lift the arms parallel from below with the shafts under the motor.
-2. Line up hole 8 from the bottom of each arm with the second hole from the long tip of the support.
+2. Line up hole 8 from the bottom of each arm with the second hole from the long tip of the bent beam.
 3. Hold the arms here.
 
 ![Step 139](../../../../../robots/color-sorter/guide/139.webp)
@@ -1832,7 +1832,7 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 222 · [LEGO p. 111](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
 1. Start at the end without the touch sensor, clips first.
-2. Feed the strip under all four sprockets and above both cross axles.
+2. Feed the strip under all four sprockets and above both long axles from step 113.
 
 ![Step 222](../../../../../robots/color-sorter/guide/222.webp)
 
@@ -2042,8 +2042,8 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 ### 247
 
 1. Lay the EV3 on its screen behind the robot.
-2. Now the battery lid is free.
-3. Open it, put in six new AA batteries or the rechargeable battery, and close it.
+2. Take off the battery lid, which is now free.
+3. Put in six new AA batteries and close the lid, or fit the rechargeable battery instead.
 
 ![Step 247](../../../../../robots/color-sorter/guide/247.webp)
 

@@ -2,7 +2,7 @@
 
 One LEGO Education EV3 Core Set 45544 supplies the 392 items below. Stock and element numbers follow the LEGO Education element survey for set 45544 (2013). The eight loose samples are included. The four sorting cups are separate classroom supplies.
 
-The CAD model combines the EV3 and pack as one placement and draws the four cables separately. Use the battery pack in place of the AA cover. The length column gives studs for numbered parts boxes.
+The CAD model combines the EV3 and pack as one placement and draws the four leads separately. Use the battery pack in place of the AA cover. The length column gives studs for numbered parts boxes.
 
 | Element | LDraw | Colour | Description | Length | Used | In set |
 | --- | --- | --- | --- | --- | --- | --- |

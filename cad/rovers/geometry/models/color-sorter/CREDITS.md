@@ -4,7 +4,7 @@ Original design by LEGO Education, © 2013 The LEGO Group. [LEGO Education EV3 C
 
 Redrawn by Brick Studio, with parts from [LDraw.org](https://www.ldraw.org/) under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [individual authors and licences](../../../../../ldraw/AUTHORS.md).
 
-The independent drawings and captions are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The build order, cable paths, manual touch sensor check, cup positions, empty motor test and single-sample procedure are Brick Studio’s interpretation. Source links identify the relevant original PDF pages, including both halves of combined roller steps and the earlier introductions of the two red pivots in step 140. LEGO shows the eight samples on a flat surface and illustrates scanning and loading on its final page. Cup spacing and encoder angles are trial settings for this guide.
+The independent drawings and captions are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The build order, lead paths, manual touch sensor check, cup positions, empty motor test and single-sample procedure are Brick Studio’s interpretation. Source links identify the relevant original PDF pages, including both halves of combined roller steps and the earlier introductions of the two red pivots in step 140. LEGO shows the eight samples on a flat surface and illustrates scanning and loading on its final page. Cup spacing and encoder angles are trial settings for this guide.
 
 ## Rebuild
 
@@ -55,7 +55,7 @@ Steps 240–242 check both motor directions once before any powered lesson. The 
 
 The published [Pybricks example](https://pybricks.com/ev3-micropython/examples/color_sorter.html) for the same LEGO model seeks the touch sensor with a negative conveyor speed and lifts the gate with a positive feeder speed. This agrees with the signs expected here, but it is not a test of this build. With the wrong sign the black arm would meet the grey block (198) after about 16°, so the test stops at 10°. The gate starts to lift only at about 93°, well beyond this test. From behind, 92 % of the round end remains visible over the EV3 in the calculated view.
 
-The model check repeats these distances, both directions of the black arm and the view from behind. It cannot establish the sign of a real motor or cable, the stopping distance, or free movement under power. Stop with Back at the first wrong move. Step 243 returns the feeder by hand with the power off. The touch sensor is never sought with a motor.
+The model check repeats these distances, both directions of the black arm and the view from behind. It cannot establish the sign of a real motor or lead, the stopping distance, or free movement under power. Stop with Back at the first wrong move. Step 243 returns the feeder by hand with the power off. The touch sensor is never sought with a motor.
 
 ## Battery change
 
@@ -63,11 +63,11 @@ Steps 244–248 are an addition by Brick Studio for AA batteries. The rechargeab
 
 The model check moves the EV3 out in 1.2 mm steps, which is also its way back in. It is free after 9.6 mm sideways. The seated plugs keep the same 0.2 mm at the latch as in step 22, and the feeder may stand anywhere on the belt. In all four poses the leads stay at least 1.6 mm from the parts and 6.5 mm from each other. The check cannot tell how tightly the pins hold or which half of a pin stays behind. Try this once with the actual parts.
 
-## Cable clearance
+## Lead clearance
 
-The drawing uses 0.4 mm per LDraw unit. Every lead is a flat cable, 6.4 × 2.4 mm, between two keyed 933c01 plugs with an offset latch. The plugs sit in the sockets of the LDraw parts. The section and the point where the cable leaves the plug follow the moulded cable stub of 933c01. The ribbon twists along its path so that it bends over its flat faces. The path between the plugs is an estimate for a real cable. The colours in the pictures only trace the black leads.
+The drawing uses 0.4 mm per LDraw unit. Every lead is a flat cable, 6.4 × 2.4 mm, between two keyed 933c01 plugs with an offset latch. The plugs sit in the sockets of the LDraw parts. The section and the point where the lead leaves the plug follow the moulded stub of 933c01. The ribbon twists along its path so that it bends over its flat faces. The path between the plugs is an estimate for a real lead. The colours in the pictures only trace the black leads.
 
-Input 1 opens beside the light grey 5 × 7 frame from step 16. The side view in step 22 shows this plug with its latch and the first bend of the lead. Feed the free plug of lead 3 through the opening first. The EV3 then slides along the same axis. The check moves both plugs and leads through that motion in 0.4 mm steps. The housings stay 4.0 mm from the frame and the first bend of lead 1 stays 2.2 mm away. The tips of both latches come within 0.4 mm of it, and the latch of plug 1 within 0.2 mm. A plug that is not fully in will touch. Stop and lift the EV3 out if a plug, latch or cable touches the frame. Never squeeze a plug or kink a cable to make it fit.
+Input 1 opens beside the light grey 5 × 7 frame from step 16. The side view in step 22 shows this plug with its latch and the first bend of the lead. Feed the free plug of lead 3 through the opening first. The EV3 then slides along the same axis. The check moves both plugs and leads through that motion in 0.4 mm steps. The housings stay 4.0 mm from the frame and the first bend of lead 1 stays 2.2 mm away. The tips of both latches come within 0.4 mm of it, and the latch of plug 1 within 0.2 mm. A plug that is not fully in will touch. Stop and lift the EV3 out if a plug, latch or lead touches the frame. Never squeeze a plug or kink a lead to make it fit.
 
 | Lead | Drawn length | Real length | Smallest bend over the flat faces | Smallest bend across the width | Smallest gap to a part |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -78,4 +78,4 @@ Input 1 opens beside the light grey 5 × 7 frame from step 16. The side view in 
 
 Lengths run from nose to nose of the plugs. Each plug slides 24 mm out of its socket without touching a part, with at least 7 mm of room beside its latch. The loose leads of steps 20 to 33 are drawn at their full length. Later parts pass the fitted leads with at least 1.8 mm to spare. A has no spare length in this estimate. Its loop opens and closes through 49 sampled poses and stays at least 15 mm from the other leads.
 
-Check real cable length, stiffness, slack and balance at both ends of travel. No program runs during the manual trials in steps 234–240 and 243. Before a powered lesson verify the click of the touch sensor, braking distance, free gate return and discharge with a supervisor.
+Check real lead length, stiffness, slack and balance at both ends of travel. No program runs during the manual trials in steps 234–240 and 243. Before a powered lesson verify the click of the touch sensor, braking distance, free gate return and discharge with a supervisor.

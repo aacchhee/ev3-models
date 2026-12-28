@@ -377,11 +377,12 @@ def battery(file,num,parts,spec):
     for z in (-56,56):
         end = pivot+seat[:3,3]+[0,0,z]
         arrows.append((end+offset,end))
-    draw.step(file,num,[(*body[:2],case)],[(*pack[:2],seat@swing,offset)],
+    # Both are new in this step, so both have their full colour.
+    draw.step(file,num,[],[(*body[:2],case,np.zeros(3)),(*pack[:2],seat@swing,offset)],
               [.12,.85,1],up=(0,1,0),arrows=arrows,boxparts=[body[:2],pack[:2]])
     inset = Image.new('RGB',(1100,395),'white')
     for i,q in enumerate([swing,np.eye(4)]):
-        items=[(*body[:2],case,False),(*pack[:2],seat@q,True)]
+        items=[(*body[:2],case,True),(*pack[:2],seat@q,True)]
         inset.paste(draw.straight(items,[0,.08,1],518,390,up=(0,1,0)),(i*582,2))
     ink=ImageDraw.Draw(inset)
     ink.text((550,198),'→',fill=draw.GREEN,font=draw.F(62),anchor='mm')

@@ -205,7 +205,7 @@ def references():
     text = {s['id']:[' '.join(t) for t in s['text']] for s in plan['steps']}
     word = r'(?:step|trinn|шаг\w*|Schritt)'
     links = {'socket-three':['console-front'],'belt-motor':['brace-seat'],
-             'touch-wire':['console-front'],'route':['feet-lock'],'retainer':['retainer-seat'],
+             'touch-wire':['console-front'],'route':['feet-lock'],'thread':['straps'],'retainer':['retainer-seat'],
              'slider':['crank-seat','top-triangles-seat'],'lay-feeder':['close-loop'],
              'find-index':['lay-feeder'],'return':['index'],'release':['return','index'],
              'battery-back':['socket-three','battery-out','battery-aside','colour-wire']}

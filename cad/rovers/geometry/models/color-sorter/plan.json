@@ -566,7 +566,7 @@
     "designer": "LEGO Education",
     "extra": [["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]],
     "credit": [
-      "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and cable paths and added the touch sensor limits, cup positions, motor angles and return checks.",
+      "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and lead paths and added the touch sensor limits, cup positions, motor angles and return checks.",
       "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio endret byggerekkefølgen og kabelføringen og la til stoppgrenser ved trykksensoren, koppeplasser, motorvinkler og returkontroller.",
       "Исходная модель LEGO Education, © 2013 The LEGO Group. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Brick Studio изменила порядок сборки и прокладку кабелей и добавила пределы хода у датчика касания, расположение чашек, углы поворота мотора и проверки возврата.",
       "Originalentwurf von LEGO Education, © 2013 The LEGO Group. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat die Baureihenfolge und die Kabelführung geändert und die Stoppgrenzen am Berührungssensor, Schalenpositionen, Motorwinkel und Rückkehrtests ergänzt."
@@ -587,7 +587,7 @@
         "Die Schalen gehören nicht zum Set. Lasse den Strom beim Bauen und bei den Handprüfungen aus."
       ],
       [
-        "Blue numbers show part lengths in studs and cable lengths are in cm. Coloured lines show black leads.",
+        "Blue numbers show part lengths in studs and lead lengths are in cm. Coloured lines show black leads.",
         "Blå tall viser delelengder i knotter og kabellengder står i cm. Fargede linjer viser svarte kabler.",
         "Синие цифры показывают длину деталей в модулях, длина кабелей дана в см. Цветные линии показывают чёрные кабели.",
         "Blaue Zahlen zeigen Teilelängen in Noppen, Kabellängen stehen in cm. Farbige Linien zeigen schwarze Kabel."
@@ -3073,19 +3073,19 @@
       "text": [
         [
           "Point the red button towards the rollers.",
-          "Seat the pin beside the axle."
+          "Push the axle into the cross hole and the touch sensor onto the black pin that is already there."
         ],
         [
           "Rett den røde knappen mot rullene.",
-          "Fest pinnen ved akselen."
+          "Skyv akselen inn i krysshullet og trykksensoren på den svarte pinnen som alt sitter der."
         ],
         [
           "Направьте красную кнопку к роликам.",
-          "Вставьте штифт рядом с осью."
+          "Вставьте ось в крестовое отверстие и наденьте датчик касания на уже установленный чёрный штифт."
         ],
         [
           "Richte den roten Knopf zu den Rollen.",
-          "Stecke den Stift neben der Achse ein."
+          "Schiebe die Achse ins Kreuzloch und den Berührungssensor auf den schwarzen Stift, der dort schon sitzt."
         ]
       ]
     },
@@ -4845,19 +4845,19 @@
       ],
       "text": [
         [
-          "Fit the blue 3L pin at the bend, long end first up to the collar.",
+          "Fit the blue 3L pin at the bend of the bent beam, long end first up to the collar.",
           "Fit the shorter grey pin in hole 3 from the long tip."
         ],
         [
-          "Sett den blå 3L-pinnen i bøyen, med langenden først til kragen.",
+          "Sett den blå 3L-pinnen i bøyen på den bøyde bjelken, med langenden først til kragen.",
           "Sett den kortere grå pinnen i hull 3 fra enden av den lange armen."
         ],
         [
-          "Вставьте синий штифт 3L в сгиб длинным концом до буртика.",
+          "Вставьте синий штифт 3L в сгиб изогнутой балки длинным концом до буртика.",
           "Вставьте короткий серый штифт в отверстие 3 от конца длинного плеча."
         ],
         [
-          "Stecke den blauen 3L-Stift in den Knick, langes Ende voran bis zum Kragen.",
+          "Stecke den blauen 3L-Stift in den Knick des geknickten Balkens, langes Ende voran bis zum Kragen.",
           "Stecke den kürzeren grauen Stift in Loch 3 vom langen Ende aus."
         ]
       ]
@@ -4971,19 +4971,19 @@
       ],
       "text": [
         [
-          "Fit the blue 3L pin at the bend, long end first up to the collar.",
+          "Fit the blue 3L pin at the bend of the bent beam, long end first up to the collar.",
           "Fit the shorter grey pin in hole 3 from the long tip."
         ],
         [
-          "Sett den blå 3L-pinnen i bøyen, med langenden først til kragen.",
+          "Sett den blå 3L-pinnen i bøyen på den bøyde bjelken, med langenden først til kragen.",
           "Sett den kortere grå pinnen i hull 3 fra enden av den lange armen."
         ],
         [
-          "Вставьте синий штифт 3L в сгиб длинным концом до буртика.",
+          "Вставьте синий штифт 3L в сгиб изогнутой балки длинным концом до буртика.",
           "Вставьте короткий серый штифт в отверстие 3 от конца длинного плеча."
         ],
         [
-          "Stecke den blauen 3L-Stift in den Knick, langes Ende voran bis zum Kragen.",
+          "Stecke den blauen 3L-Stift in den Knick des geknickten Balkens, langes Ende voran bis zum Kragen.",
           "Stecke den kürzeren grauen Stift in Loch 3 vom langen Ende aus."
         ]
       ]
@@ -5327,22 +5327,22 @@
       "text": [
         [
           "Lift the arms parallel from below with the shafts under the motor.",
-          "Line up hole 8 from the bottom of each arm with the second hole from the long tip of the support.",
+          "Line up hole 8 from the bottom of each arm with the second hole from the long tip of the bent beam.",
           "Hold the arms here."
         ],
         [
           "Løft armene parallelt nedenfra med akslene under motoren.",
-          "Rett inn hull 8 nedenfra på hver arm mot det andre hullet fra den lange spissen på støtten.",
+          "Rett inn hull 8 nedenfra på hver arm mot det andre hullet fra den lange spissen på den bøyde bjelken.",
           "Hold armene her."
         ],
         [
           "Поднимите рычаги снизу параллельно друг другу, оставив оси под мотором.",
-          "Совместите отверстие 8 снизу каждого рычага со вторым отверстием от длинного конца опоры.",
+          "Совместите отверстие 8 снизу каждого рычага со вторым отверстием от длинного конца изогнутой балки.",
           "Удерживайте рычаги в этом положении."
         ],
         [
           "Hebe die Arme parallel von unten an, die Achsen unter dem Motor.",
-          "Richte Loch 8 von unten an jedem Arm am zweiten Loch vom langen Ende der Stütze aus.",
+          "Richte Loch 8 von unten an jedem Arm am zweiten Loch vom langen Ende des geknickten Balkens aus.",
           "Halte die Arme fest."
         ]
       ]
@@ -8104,19 +8104,19 @@
       "text": [
         [
           "Start at the end without the touch sensor, clips first.",
-          "Feed the strip under all four sprockets and above both cross axles."
+          "Feed the strip under all four sprockets and above both long axles from step 113."
         ],
         [
           "Begynn i enden uten trykksensor, med klipsene først.",
-          "Før remsen under alle fire beltehjulene og over begge tverrakslene."
+          "Før remsen under alle fire beltehjulene og over begge de lange akslene fra trinn 113."
         ],
         [
           "Начните со стороны без датчика касания, зажимами вперёд.",
-          "Проведите полосу под всеми четырьмя звёздочками и над обеими поперечными осями."
+          "Проведите полосу под всеми четырьмя звёздочками и над обеими длинными осями из шага 113."
         ],
         [
           "Beginne am Ende ohne Berührungssensor, mit den Clips voran.",
-          "Führe den Streifen unter allen vier Kettenrädern und über beiden Querachsen hindurch."
+          "Führe den Streifen unter allen vier Kettenrädern und über beiden langen Achsen aus Schritt 113 hindurch."
         ]
       ]
     },
@@ -8929,23 +8929,23 @@
       "text": [
         [
           "Lay the EV3 on its screen behind the robot.",
-          "Now the battery lid is free.",
-          "Open it, put in six new AA batteries or the rechargeable battery, and close it."
+          "Take off the battery lid, which is now free.",
+          "Put in six new AA batteries and close the lid, or fit the rechargeable battery instead."
         ],
         [
           "Legg EV3 på skjermen bak roboten.",
-          "Nå er batterilokket fritt.",
-          "Åpne det, sett i seks nye AA-batterier eller det oppladbare batteriet, og lukk igjen."
+          "Ta av batterilokket, som nå er fritt.",
+          "Sett i seks nye AA-batterier og lukk lokket, eller sett i det oppladbare batteriet i stedet."
         ],
         [
           "Положите EV3 экраном вниз позади робота.",
-          "Теперь крышка батарейного отсека свободна.",
-          "Откройте её, вставьте шесть новых батареек AA или аккумулятор и закройте отсек."
+          "Снимите крышку батарейного отсека, теперь она свободна.",
+          "Вставьте шесть новых батареек AA и закройте крышку либо установите вместо них аккумулятор."
         ],
         [
           "Lege den EV3 hinter dem Roboter auf das Display.",
-          "Jetzt ist der Batteriedeckel frei.",
-          "Öffne ihn, setze sechs neue AA-Batterien oder den Akku ein und schließe das Fach."
+          "Nimm den Batteriedeckel ab, der jetzt frei ist.",
+          "Setze sechs neue AA-Batterien ein und schließe den Deckel, oder setze stattdessen den Akku ein."
         ]
       ]
     },
