@@ -96,8 +96,8 @@ python -O -m unittest tests.test_droidbot_2
 ```
 
 The routine check reads the rigid assembly and its photo selection. The guide
-publisher also checks the flexible leads. The clearance check samples the
-drawn lead centre lines and plug envelopes against the final assembly and one another. Leave
+publisher also checks the flexible leads. The clearance check measures the
+drawn flat cables with both plugs, from tip to tip, against the final assembly and one another. Leave
 slack above the frame and check both wheels turn freely after wiring. These
 estimates do not model cable stiffness, plug latches or tyre compression.
 
