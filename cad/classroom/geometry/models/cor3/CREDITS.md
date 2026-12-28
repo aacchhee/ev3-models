@@ -7,14 +7,16 @@ Build from the [numbered drawings](BUILD.md). The [50 original pages](../../../.
 | Original pages | Changes in the numbered adaptation |
 | --- | --- |
 | 1–2 | Same core set. The base includes the two inputs, two large motors and one medium motor. |
-| 3–15 | Assemble the sides separately and join them lying flat. Move the colour sensor forward by two studs for plug clearance and extend the button with an axle and bush. Connect the buried sockets before closing the sides. |
-| 15–18 | Use two 12-tooth double bevels followed by two 16-tooth spur gears in place of the four knob wheels. The two ratios are both 1 to 1. Retain the forward shaft with a bush. |
-| 19–31 | Use direct 8L wheel axles with bushes in place of the large spacer gears. Shift the flat frames two holes back for tyre clearance. Keep the lower rear frame and caster. Install drive leads before the upright rear frame and both wheels before their bearings and white guards. |
-| 32–36 | One upright 5L beam on each side joins the rear white upright directly to the EV3 and ends 8.4 mm above the tyre. It replaces the folding clamps and the bent 9L beam, whose tip ends just above the tyre. The outer white L-beams sit one hole further back for this. Pull off both 5L beams before lifting off the EV3. Route leads away from the tool and its teeth. |
+| 3–15 | Assemble the sides separately and join them lying flat. Move the colour sensor forward by two studs for plug clearance and extend the button with an axle and bush. Both sensors sit on 2L and 3L beams, pins and a red 2L axle in place of the original axles, cross blocks and round sleeves. One 5L axle with three bushes ties the rear lugs of the two large motors in place of the chain of black connectors and red axles (original steps 18–21). Connect the buried sockets before closing the sides. |
+| 15–18 | Use two 12-tooth double bevels followed by two 16-tooth spur gears in place of the four knob wheels. The two ratios are both 1 to 1. The first bevel sits right at the motor hub and one bush holds it there, so the black cross block that carries the longer original shaft in front of the motor (original step 25) and the long axle with stop that holds this block on the colour side (step 27) are left out. |
+| 19–31 | Use direct 8L wheel axles with bushes in place of the two large spacer gears and their four black pins. Two black pins and a red 2L axle hold the caster cup in place of two axles with stops and one blue axle pin. Shift the flat frames two holes back for tyre clearance. Keep the lower rear frame and caster. Install drive leads before the upright rear frame and both wheels before their bearings and white guards. |
+| 32–36 | One upright 5L beam on each side joins the rear white upright directly to the EV3 and ends 8.4 mm above the tyre. It replaces the folding clamps and the bent 9L beam, whose tip ends just above the tyre. Each 5L beam has one black pin at either end, where the original has two pins at the white upright. The outer white L-beams sit one hole further back for this. Pull off both 5L beams before lifting off the EV3. Route leads away from the tool and its teeth. |
 | 37–41 | Collector, steps 99–115. Two red elbows and stacked bars replace the original rectangle. |
 | 42–47 | The original dispenser is shown only in the original PDF. The two 11L forks at steps 116–131 are a new alternative. |
 | 48–49 | Hook, steps 132–139. Fit a 3L finger pointing inwards. Both top half bushes go inside the arm on all three tools. |
 | 50 | Original author credit retained. |
+
+Apart from the changes in the table, a page by page comparison found the pins of the original at every joint of the base. This includes two long pins on each side of the medium motor (steps 6 and 32), the second hold of each red arm on the gear shaft or the long pin through the black 3L beam (steps 41 and 44) and the black pin in the rear corner of each flat frame (step 68).
 
 The new wiring steps 22–23, 36, 59 and 92–97 have no equivalent cable diagram in the original. Steps 76–82 combine both sides from pages 27–30. Steps 83–85 show the touch side on page 30 and 86–88 show the colour side on page 28. Step 90 shows the USB side (original pages 35–36) and step 91 the speaker side (pages 33–34).
 
@@ -51,10 +53,10 @@ Robot = robot_for("cor3", ports=wires.ports())
 
 | Version | Solid placements | Leads | Total |
 | --- | ---: | ---: | ---: |
-| Bare base | 173 | 5 | 178 |
-| With collector | 199 | 5 | 204 |
-| With forks | 193 | 5 | 198 |
-| With hook | 178 | 5 | 183 |
+| Bare base | 178 | 5 | 183 |
+| With collector | 204 | 5 | 209 |
+| With forks | 198 | 5 | 203 |
+| With hook | 183 | 5 | 188 |
 
 The leads are common to all four builds.
 
@@ -70,7 +72,7 @@ One 45544 covers any one row of the assembly table. Holding the sleeve, pull eac
 
 The verified LDraw library is release 2026-11. The [preserved archive](../../../../../ldraw/used-parts.zip) has SHA-256 `c2c3f2aa7c0560c88dee0352a78010e8d2954fbc54d166ca879fdf64a1e32ffb`. The saved PNGs are [here](../../../../../studio/guides/lessons/cad-tracked/) with filenames beginning `cor3-`.
 
-The drawings used Python 3.12.13, NumPy 2.3.5, SciPy 1.17.0, Open3D CPU 0.20.0, Pillow 13.0.0, DejaVu Sans and Node 22.24.0. Software checks used ev3-libs 1.1.1. Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures). The LDraw files contain the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. Its `upsideDown` list names the steps drawn with the base rolled onto its top, and `lying` those drawn with the colour side flat on the table. Their pulls, arrows and cameras stay in upright coordinates. A loose lead marked `threaded` already passes between pieces, so the fit check tests it as drawn and not along the pull. Replaced steps have new IDs. Part IDs 23 and 30–33 were retired with the earlier sensor spacers, and 163, 165, 167–170, 172, 174 and 176–179 with the earlier brick clamps. Additional sources each start from the bare base. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps.
+The drawings used Python 3.12.13, NumPy 2.3.5, SciPy 1.17.0, Open3D CPU 0.20.0, Pillow 13.0.0, DejaVu Sans and Node 22.24.0. Software checks used ev3-libs 1.1.1. Run from the repository root using the [drawing dependencies](../../../../README.md#regenerating-pictures). The LDraw files contain the placements. Edit [plan.json](plan.json) for the steps, translations, cable paths and views. Its `upsideDown` list names the steps drawn with the base rolled onto its top, and `lying` those drawn with the colour side flat on the table. Their pulls, arrows and cameras stay in upright coordinates. A loose lead marked `threaded` already passes between pieces, so the fit check tests it as drawn and not along the pull. `crossed` names the fitted leads that stay visible, pale, while another one is routed over or under them. Replaced steps have new IDs. Part IDs 23 and 30–33 were retired with the earlier sensor spacers, 65 with a bush on the tool shaft, and 163, 165, 167–170, 172, 174 and 176–179 with the earlier brick clamps. Additional sources each start from the bare base. The [plan standard](../../../../../STEP-PLANS.md) explains how to split or reorder steps.
 
 ```sh
 model=cad/classroom/geometry/models/cor3
@@ -98,4 +100,4 @@ The sloped recess above the left motor lets the medium lead pass below the recha
 
 The powered tool is carried on a single transverse axis. The red sleeves and their cross axles transmit torque to both arms. Build each arm on the table, including both spacers, before inserting its axle into a sleeve. The hook finger is free at its inner end.
 
-The two motor lugs, nested triangles and caster have stacked bores. The visibility report includes buried surfaces even after the outside entry hole is visible. Use the green entry mark and seated section together. Motion and clearance checks use nominal geometry. No physical build is recorded.
+The two motor lugs, nested triangles and caster have stacked bores. The visibility report includes buried surfaces even after the outside entry hole is visible. Use the green entry mark and seated section together. The fit check also treats every pin and axle as a joint and rejects any unit that could still turn or slide on them, such as one held on a single line of pins. Only the two gear shafts with the mounted tool and the two rear sleeves may turn. The front is also checked before the wheel guards tie it together. Motion and clearance checks use nominal geometry. No physical build is recorded.

@@ -70,10 +70,10 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 | Assembly | Pieces | With five leads | With leads, pack counted separately |
 |---|---:|---:|---:|
-| Base | 173 | 178 | 179 |
-| Base + [collector](collector.ldr) | 199 | 204 | 205 |
-| Base + [forks](fork.ldr) | 193 | 198 | 199 |
-| Base + [hook](hook.ldr) | 178 | 183 | 184 |
+| Base | 178 | 183 | 184 |
+| Base + [collector](collector.ldr) | 204 | 209 | 210 |
+| Base + [forks](fork.ldr) | 198 | 203 | 204 |
+| Base + [hook](hook.ldr) | 183 | 188 | 189 |
 
 ## Colour side · Fargesiden · Сторона датчика цвета · Farbseite
 
@@ -215,27 +215,31 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 ![6 · colour-tower-pins](../../../../../studio/guides/lessons/cad-tracked/cor3-colour-tower-pins.png)
 
-1 × `6558-1` · 1 × `43093-1`
+2 × `6558-1` · 1 × `43093-1`
 
 **EN**
 
-1. Push the long blue end through the back hole of the grey foot from inside.
-2. Press the blue cross into the red L from outside.
+1. Push one long blue end from inside through the back hole of the grey foot.
+2. Push the other through the red L, just above its cross hole.
+3. Press the blue cross into that cross hole from outside.
 
 **NB**
 
-1. Før den lange blå enden innenfra gjennom bakre hull i den grå foten.
-2. Trykk det blå korset inn i den røde L-en utenfra.
+1. Før den ene lange blå enden innenfra gjennom bakre hull i den grå foten.
+2. Før den andre gjennom den røde L-en, rett over krysshullet.
+3. Trykk det blå korset inn i krysshullet utenfra.
 
 **RU**
 
-1. Изнутри вставьте длинный синий конец в заднее отверстие короткой стороны серого уголка.
-2. Снаружи вставьте синий крест в красный уголок.
+1. Изнутри вставьте один длинный синий конец в заднее отверстие короткой стороны серого уголка.
+2. Второй вставьте в красный уголок, сразу над крестовым отверстием.
+3. Снаружи вставьте синий крест в это крестовое отверстие.
 
 **DE**
 
-1. Stecke das lange blaue Ende von innen durch das hintere Loch im grauen Fuß.
-2. Drücke das blaue Kreuz von außen in den roten Winkel.
+1. Stecke ein langes blaues Ende von innen durch das hintere Loch im grauen Fuß.
+2. Stecke das andere durch den roten Winkel, direkt über dem Kreuzloch.
+3. Drücke das blaue Kreuz von außen in dieses Kreuzloch.
 
 ### 7 · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=5)
 
@@ -243,23 +247,23 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Press both round ends into the front white upright from inside.
-2. Keep the long pin below and its short end free.
+1. Press all three round ends into the front white upright from inside.
+2. Keep the grey foot at the bottom. The short ends of both long pins stay free.
 
 **NB**
 
-1. Trykk begge runde ender inn i den fremre hvite stolpen innenfra.
-2. Hold den lange pinnen nederst med den korte enden fri.
+1. Trykk alle tre runde ender inn i den fremre hvite stolpen innenfra.
+2. Hold den grå foten nederst. De korte endene av begge de lange pinnene skal være frie.
 
 **RU**
 
-1. Изнутри вставьте оба круглых конца в переднюю белую стойку.
-2. Длинный штифт внизу, короткий конец свободен.
+1. Изнутри вставьте все три круглых конца в переднюю белую стойку.
+2. Короткая сторона серого уголка внизу. Короткие концы обоих длинных штифтов остаются свободными.
 
 **DE**
 
-1. Drücke beide runden Enden von innen in die vordere weiße Stütze.
-2. Der lange Stift sitzt unten, das kurze Ende bleibt frei.
+1. Drücke alle drei runden Enden von innen in die vordere weiße Stütze.
+2. Der graue Fuß bleibt unten. Die kurzen Enden beider langen Stifte bleiben frei.
 
 ## Tool motor and sensors · Verktøymotor og sensorer · Мотор насадки и датчики · Werkzeugmotor und Sensoren
 
@@ -703,26 +707,26 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Lay the colour side flat on the table, white L-beams down and the free blue pin up.
-2. Lower the medium motor unit onto it, lower side hole on this pin.
+1. Lay the colour side flat on the table, white L-beams down and both free blue pins up.
+2. Lower the medium motor unit onto it, with the two side holes beside the gear on these pins.
 3. Let leads 1, 4 and A lie loose beside it.
 
 **NB**
 
-1. Legg fargesiden flatt på bordet med de hvite L-bjelkene ned og den frie blå pinnen opp.
-2. Senk delen med den mellomstore motoren ned på den, med det nedre sidehullet på denne pinnen.
+1. Legg fargesiden flatt på bordet med de hvite L-bjelkene ned og begge de frie blå pinnene opp.
+2. Senk delen med den mellomstore motoren ned på den, med de to sidehullene ved tannhjulet på pinnene.
 3. La kabel 1, 4 og A ligge løst ved siden av.
 
 **RU**
 
-1. Положите боковину со стороны датчика цвета плашмя на стол, белыми уголками вниз, свободным синим штифтом вверх.
-2. Опустите на неё узел со средним мотором, нижним боковым отверстием на этот штифт.
+1. Положите боковину со стороны датчика цвета плашмя на стол, белыми уголками вниз, обоими свободными синими штифтами вверх.
+2. Опустите на неё узел со средним мотором, двумя боковыми отверстиями у шестерни на эти штифты.
 3. Провода 1, 4 и A пусть свободно лежат рядом.
 
 **DE**
 
-1. Lege die Farbseite flach auf den Tisch, die weißen Winkel nach unten, den freien blauen Stift nach oben.
-2. Senke die Baugruppe mit dem mittleren Motor darauf, das untere Seitenloch auf diesen Stift.
+1. Lege die Farbseite flach auf den Tisch, die weißen Winkel nach unten, beide freien blauen Stifte nach oben.
+2. Senke die Baugruppe mit dem mittleren Motor darauf, die beiden Seitenlöcher am Zahnrad auf diese Stifte.
 3. Lass die Kabel 1, 4 und A lose daneben liegen.
 
 ### 25 · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=12)
@@ -917,27 +921,31 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 ![32 · touch-tower-pins](../../../../../studio/guides/lessons/cad-tracked/cor3-touch-tower-pins.png)
 
-1 × `6558-1` · 1 × `43093-1`
+2 × `6558-1` · 1 × `43093-1`
 
 **EN**
 
-1. Push the long blue end through the back hole of the grey foot from inside.
-2. Press the blue cross into the red L from outside.
+1. Push one long blue end from inside through the back hole of the grey foot.
+2. Push the other through the red L, just above its cross hole.
+3. Press the blue cross into that cross hole from outside.
 
 **NB**
 
-1. Før den lange blå enden innenfra gjennom bakre hull i den grå foten.
-2. Trykk det blå korset inn i den røde L-en utenfra.
+1. Før den ene lange blå enden innenfra gjennom bakre hull i den grå foten.
+2. Før den andre gjennom den røde L-en, rett over krysshullet.
+3. Trykk det blå korset inn i krysshullet utenfra.
 
 **RU**
 
-1. Изнутри вставьте длинный синий конец в заднее отверстие короткой стороны серого уголка.
-2. Снаружи вставьте синий крест в красный уголок.
+1. Изнутри вставьте один длинный синий конец в заднее отверстие короткой стороны серого уголка.
+2. Второй вставьте в красный уголок, сразу над крестовым отверстием.
+3. Снаружи вставьте синий крест в это крестовое отверстие.
 
 **DE**
 
-1. Stecke das lange blaue Ende von innen durch das hintere Loch im grauen Fuß.
-2. Drücke das blaue Kreuz von außen in den roten Winkel.
+1. Stecke ein langes blaues Ende von innen durch das hintere Loch im grauen Fuß.
+2. Stecke das andere durch den roten Winkel, direkt über dem Kreuzloch.
+3. Drücke das blaue Kreuz von außen in dieses Kreuzloch.
 
 ### 33 · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=10)
 
@@ -945,23 +953,23 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Press both round ends into the front white upright from inside.
-2. Keep the long pin below and its short end free.
+1. Press all three round ends into the front white upright from inside.
+2. Keep the grey foot at the bottom. The short ends of both long pins stay free.
 
 **NB**
 
-1. Trykk begge runde ender inn i den fremre hvite stolpen innenfra.
-2. Hold den lange pinnen nederst med den korte enden fri.
+1. Trykk alle tre runde ender inn i den fremre hvite stolpen innenfra.
+2. Hold den grå foten nederst. De korte endene av begge de lange pinnene skal være frie.
 
 **RU**
 
-1. Изнутри вставьте оба круглых конца в переднюю белую стойку.
-2. Длинный штифт внизу, короткий конец свободен.
+1. Изнутри вставьте все три круглых конца в переднюю белую стойку.
+2. Короткая сторона серого уголка внизу. Короткие концы обоих длинных штифтов остаются свободными.
 
 **DE**
 
-1. Drücke beide runden Enden von innen in die vordere weiße Stütze.
-2. Der lange Stift sitzt unten, das kurze Ende bleibt frei.
+1. Drücke alle drei runden Enden von innen in die vordere weiße Stütze.
+2. Der graue Fuß bleibt unten. Die kurzen Enden beider langen Stifte bleiben frei.
 
 ### 34 · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=17)
 
@@ -1050,25 +1058,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 **EN**
 
 1. Lower the second side onto the first, white L-beams up.
-2. Guide the standing axle into the rear lug and the blue pin into the medium motor.
+2. Guide the standing axle into the rear lug and both blue pins into the medium motor.
 3. Turn the 16T gear gently until the bevels mesh, then press the sides together.
 
 **NB**
 
 1. Senk den andre siden ned på den første med de hvite L-bjelkene opp.
-2. Før den stående akselen inn i festet bak og den blå pinnen inn i den mellomstore motoren.
+2. Før den stående akselen inn i festet bak og begge de blå pinnene inn i den mellomstore motoren.
 3. Drei 16T-hjulet forsiktig til de koniske hjulene griper, og trykk sidene sammen.
 
 **RU**
 
 1. Опустите вторую боковину на первую, белыми уголками вверх.
-2. Направьте стоящую ось в заднюю проушину, а синий штифт в средний мотор.
+2. Направьте стоящую ось в заднюю проушину, а оба синих штифта в средний мотор.
 3. Осторожно поворачивайте шестерню 16T, пока конические шестерни не зацепятся, затем сожмите боковины.
 
 **DE**
 
 1. Senke die zweite Seite mit den weißen Winkeln nach oben auf die erste.
-2. Führe die stehende Achse in die hintere Lasche und den blauen Stift in den mittleren Motor.
+2. Führe die stehende Achse in die hintere Lasche und beide blauen Stifte in den mittleren Motor.
 3. Drehe das 16T-Rad vorsichtig, bis die Kegelräder greifen, und drücke die Seiten zusammen.
 
 ## Gears and guards · Tannhjul og vern · Шестерни и защита · Zahnräder und Schutz
@@ -1167,31 +1175,31 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 ![41 · outer-gear-pair](../../../../../studio/guides/lessons/cad-tracked/cor3-outer-gear-pair.png)
 
-1 × `94925-71` · 1 × `3713-71`
+1 × `94925-71` · 1 × `32523-0` · 1 × `6558-1`
 
 **EN**
 
 1. Add the other 16T gear above the first and mesh their teeth.
-2. Add a full bush on the colour side.
-3. Leave 1 stud free at each end.
+2. On the colour side, slide a black 3L beam onto the axle by its top hole.
+3. Push the long end of a blue pin through its bottom hole into the grey upright.
 
 **NB**
 
 1. Sett det andre 16T-hjulet over det første så tennene griper inn.
-2. Sett en hel bøssing på fargesiden.
-3. La 1 knott være fri i hver ende.
+2. Tre en svart 3L-bjelke inn på akselen på fargesiden med det øverste hullet.
+3. Skyv den lange enden av en blå pinne gjennom det nederste hullet og inn i den grå stolpen.
 
 **RU**
 
 1. Наденьте вторую шестерню 16T над первой, зацепив зубья.
-2. Со стороны цвета поставьте полную втулку.
-3. Оставьте по 1 модулю с краёв.
+2. Со стороны датчика цвета наденьте на ось чёрную балку 3L верхним отверстием.
+3. Длинный конец синего штифта вставьте через её нижнее отверстие в серую стойку.
 
 **DE**
 
 1. Setze das zweite 16T-Rad über das erste und verzahne beide.
-2. Setze eine ganze Buchse auf die Farbseite.
-3. Lass an beiden Enden 1 Noppe frei.
+2. Schiebe auf der Farbseite einen schwarzen 3L-Balken mit dem oberen Loch auf die Achse.
+3. Stecke das lange Ende eines blauen Stifts durch das untere Loch in die graue Stütze.
 
 ### 42 · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=16)
 
@@ -1203,25 +1211,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 1. Push both red sleeves up to their internal dividers.
 2. Leave their outer sockets open.
-3. Gently turn a sleeve. If the gears bind, ease the bush and both sleeves out a little.
+3. Gently turn a sleeve. If the gears bind, ease both sleeves out a little.
 
 **NB**
 
 1. Skyv begge røde hylser til skilleveggen inni.
 2. La de ytre hullene være åpne.
-3. Drei forsiktig på en hylse. Går tannhjulene tregt, trekker du bøssingen og begge hylsene litt ut.
+3. Drei forsiktig på en hylse. Går tannhjulene tregt, trekker du begge hylsene litt ut.
 
 **RU**
 
 1. Наденьте красные муфты до внутренних перегородок.
 2. Наружные гнёзда оставьте свободными.
-3. Осторожно поверните муфту. Если шестерни идут туго, немного отодвиньте втулку и обе муфты.
+3. Осторожно поверните муфту. Если шестерни идут туго, немного отодвиньте обе муфты.
 
 **DE**
 
 1. Schiebe beide roten Hülsen bis zur inneren Trennwand.
 2. Lass die äußeren Buchsen offen.
-3. Drehe vorsichtig eine Hülse. Laufen die Zahnräder schwer, ziehe die Buchse und beide Hülsen etwas nach außen.
+3. Drehe vorsichtig eine Hülse. Laufen die Zahnräder schwer, ziehe beide Hülsen etwas nach außen.
 
 ### 43 · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=17)
 
@@ -1257,23 +1265,23 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Put each red L on a blue cross with its long leg forward.
-2. The button-side tip bends DOWN. The colour-side tip bends UP.
+1. Put each red L on a blue cross, long leg forward and tip up.
+2. The hole in the tip goes over the dark axle on the button side and over the long blue pin on the colour side.
 
 **NB**
 
-1. Sett hver røde L på et blått kors med den lange armen frem.
-2. Spissen ved knappen bøyer NED. Spissen ved fargesensoren bøyer OPP.
+1. Sett hver røde L på et blått kors med den lange armen frem og spissen opp.
+2. Hullet i spissen går over den mørke akselen på knappsiden og over den lange blå pinnen på fargesiden.
 
 **RU**
 
-1. На каждый синий крест наденьте красный уголок длинной стороной вперёд.
-2. Конец у кнопки направлен ВНИЗ. У датчика цвета — ВВЕРХ.
+1. Наденьте на каждый синий крест красный уголок длинной стороной вперёд, концом вверх.
+2. Отверстие на конце наденьте со стороны кнопки на тёмную ось, а со стороны датчика цвета на длинный синий штифт.
 
 **DE**
 
-1. Stecke die roten Winkel mit langem Arm nach vorn auf die blauen Kreuze.
-2. Die Spitze am Taster zeigt nach UNTEN. Die am Farbsensor zeigt nach OBEN.
+1. Stecke jeden roten Winkel mit langem Arm nach vorn auf ein blaues Kreuz, die Spitze nach oben.
+2. Das Loch in der Spitze gehört am Taster auf die dunkle Achse, am Farbsensor auf den langen blauen Stift.
 
 ### 45 · [PDF 18](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=18)
 
@@ -1283,23 +1291,19 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Put two black pins in the front two holes of each long horizontal leg.
-2. Leave the bent tips free.
+1. Put two black pins in the front two holes of each long horizontal leg, including the corner.
 
 **NB**
 
-1. Sett to svarte pinner i de to fremste hullene i hver lange vannrette arm.
-2. La de bøyde endene være frie.
+1. Sett to svarte pinner i de to fremste hullene i hver lange vannrette arm, også i hjørnet.
 
 **RU**
 
-1. Вставьте по два чёрных штифта в два передних отверстия каждой длинной стороны.
-2. Загнутые концы оставьте свободными.
+1. Вставьте по два чёрных штифта в два передних отверстия каждой длинной стороны, включая угол.
 
 **DE**
 
-1. Setze zwei schwarze Stifte in die vorderen beiden Löcher jedes langen waagerechten Arms.
-2. Lass die gebogenen Enden frei.
+1. Setze zwei schwarze Stifte in die vorderen beiden Löcher jedes langen waagerechten Arms, auch in die Ecke.
 
 ### 46 · [PDF 18](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=18)
 
@@ -1338,25 +1342,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 **EN**
 
 1. Turn the base upside down, rear facing you.
-2. Place a black № 1 block between the rear lugs, cross facing back.
+2. Place one black № 1 block between the rear lugs of each large motor, cross facing back.
 3. Use step 48 to secure each side in turn.
 
 **NB**
 
 1. Snu understellet opp ned med bakenden mot deg.
-2. Legg en svart blokk nr. 1 mellom de bakre festene med krysset bakover.
+2. Legg én svart blokk nr. 1 mellom de bakre festene på hver stor motor, med krysset bakover.
 3. Fest én side om gangen som i trinn 48.
 
 **RU**
 
 1. Переверните основание вверх дном, задом к себе.
-2. Поместите чёрный блок № 1 между задними проушинами крестом назад.
+2. Поместите по одному чёрному блоку № 1 между задними проушинами каждого большого мотора, крестом назад.
 3. Закрепите стороны по очереди по шагу 48.
 
 **DE**
 
 1. Stelle das Fahrgestell auf den Kopf, das Heck zu dir.
-2. Setze einen schwarzen Block Nr. 1 zwischen die hinteren Laschen, Kreuz nach hinten.
+2. Setze je einen schwarzen Block Nr. 1 zwischen die hinteren Laschen jedes großen Motors, Kreuz nach hinten.
 3. Sichere jede Seite einzeln wie in Schritt 48.
 
 ### 48 · [PDF 20](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=20)
@@ -1891,30 +1895,30 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 ![68 · guard-pins](../../../../../studio/guides/lessons/cad-tracked/cor3-guard-pins.png)
 
-2 × `43093-1` · 2 × `2780-0`
+2 × `43093-1` · 4 × `2780-0`
 
 **EN**
 
-1. Count from the back on each outer rail of the flat frames.
-2. Push the round blue ends up into hole 3, crosses down.
+1. On the outer edge of each flat frame, push a black pin up into the rear corner hole.
+2. Push a round blue end into the second hole from the back, cross down.
 3. Put black pins one hole in from the ends of the 13L beam.
 
 **NB**
 
-1. Tell bakfra på ytterkanten av hver flat ramme.
-2. Skyv de runde blå endene opp i hull 3 med korsene ned.
+1. Trykk en svart pinne opp i hullet i bakre hjørne på ytterkanten av hver flat ramme.
+2. Skyv en rund blå ende opp i det andre hullet bakfra med korset ned.
 3. Sett svarte pinner i det andre hullet fra hver ende på 13L-bjelken.
 
 **RU**
 
-1. Считайте от заднего края каждой рамки по внешней стороне.
-2. Снизу вверх вставьте круглые синие концы в отверстия 3, крестами вниз.
+1. Снизу вставьте чёрный штифт в заднее угловое отверстие на внешней стороне каждой рамки.
+2. Во второе отверстие сзади вставьте снизу круглый синий конец, крестом вниз.
 3. Поставьте чёрные штифты во вторые отверстия от концов балки на 13 отверстий.
 
 **DE**
 
-1. Zähle am Außenrand beider flacher Rahmen von hinten.
-2. Schiebe die runden blauen Enden von unten in Loch 3, Kreuze nach unten.
+1. Drücke am Außenrand jedes flachen Rahmens von unten einen schwarzen Stift in das hintere Eckloch.
+2. Schiebe ein rundes blaues Ende von unten in das zweite Loch von hinten, Kreuz nach unten.
 3. Stecke schwarze Stifte ins zweite Loch von jedem Ende des 13L-Balkens.
 
 ### 69 · [PDF 23](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=23)
@@ -1925,22 +1929,22 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Press each white bend up onto all three ends.
+1. Press each white bend up onto all four ends.
 2. The long leg follows the rear bar.
 
 **NB**
 
-1. Trykk hver hvite vinkel opp på alle tre ender.
+1. Trykk hver hvite vinkel opp på alle fire ender.
 2. Den lange armen følger bakbjelken.
 
 **RU**
 
-1. Наденьте снизу каждый белый уголок сразу на три конца.
+1. Наденьте снизу каждый белый уголок сразу на четыре конца.
 2. Длинное плечо вдоль задней балки.
 
 **DE**
 
-1. Drücke jeden weißen Winkel von unten auf alle drei Enden.
+1. Drücke jeden weißen Winkel von unten auf alle vier Enden.
 2. Der lange Schenkel folgt dem hinteren Balken.
 
 ## Wheels · Hjul · Колёса · Räder
@@ -2111,23 +2115,23 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Count from the back along each frame’s outer edge.
-2. Push black pins up into holes 5 and 7, including the front corner.
+1. On the outer edge of each frame, find the last two holes towards the front.
+2. Push black pins up into both, including the front corner.
 
 **NB**
 
-1. Tell bakfra langs ytterkanten av hver ramme.
-2. Trykk svarte pinner opp i hull 5 og 7, det siste i fremre hjørne.
+1. Finn de to siste hullene mot fronten på ytterkanten av hver ramme.
+2. Trykk svarte pinner opp i begge, også i fremre hjørne.
 
 **RU**
 
-1. Считайте от заднего края рамки по внешней стороне.
-2. Вставьте чёрные штифты снизу в отверстия 5 и 7, последнее в переднем углу.
+1. Найдите на внешней стороне каждой рамки два последних отверстия спереди.
+2. Вставьте снизу чёрные штифты в оба, включая передний угол.
 
 **DE**
 
-1. Zähle am Außenrand jedes Rahmens von hinten.
-2. Drücke schwarze Stifte von unten in Loch 5 und 7, das letzte an der vorderen Ecke.
+1. Suche am Außenrand jedes Rahmens die letzten beiden Löcher vorn.
+2. Drücke von unten schwarze Stifte in beide, auch an der vorderen Ecke.
 
 ### 77 · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=27)
 
@@ -3815,25 +3819,25 @@ Bei Klemmen oder falscher Bewegung sofort Back drücken. Der Stoßfänger wird n
 
 1. Power off. From the button side, turn the sleeve until the arm hides the dark grey block’s top front corner, not the bottom one.
 2. Lower it 15° and return to this 34° start mark.
-3. If it rubs, stop, push both arms fully in and retry.
+3. If it rubs, stop, push the arm fully in and retry.
 
 **NB**
 
 1. Strøm av. Se fra knappsiden og vri hylsen til armen dekker øvre fremre hjørne på den mørkegrå klossen, men ikke det nedre.
 2. Senk armen 15° og hev den til startmerket på 34°.
-3. Subber den, stopper du, trykker begge armene helt inn og prøver igjen.
+3. Subber den, stopper du, trykker armen helt inn og prøver igjen.
 
 **RU**
 
 1. Питание выключено. Глядя со стороны кнопки, поворачивайте муфту, пока плечо не закроет верхний передний угол тёмно-серого блока, но не нижний.
 2. Опустите плечо на 15° и верните его к этой стартовой метке 34°.
-3. Если плечо трёт, остановитесь, вставьте оба плеча до упора и повторите.
+3. Если плечо трёт, остановитесь, вставьте его до упора и повторите.
 
 **DE**
 
 1. Strom aus. Drehe von der Tasterseite die Hülse, bis der Arm am dunkelgrauen Block nur die obere vordere Ecke verdeckt, nicht die untere.
 2. Senke ihn 15° und führe ihn zu dieser 34°-Startmarke zurück.
-3. Schleift er, halte an, drücke beide Arme ganz ein und wiederhole.
+3. Schleift er, halte an, drücke den Arm ganz ein und wiederhole.
 
 ### 137
 

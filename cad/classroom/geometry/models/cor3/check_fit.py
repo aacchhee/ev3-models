@@ -21,10 +21,13 @@ import draw
 from assembly import basis, lib, placed, rotation
 from connections import reference
 from pull import joints, pull
+from socket_marks import cross_arm
 from step_plan import load
 
 PLAN, LINES, FRAMES = load(HERE)
 PARTS = {i: reference(line.split()) for i, line in LINES.items()}
+# Ball in its cup and tyres on their rims. No pin or axle holds these.
+SNAPPED = [(92, 102), (127, 128), (132, 133)]
 
 
 def require(value, message):
@@ -83,7 +86,7 @@ def joints_and_stock(ids, name):
         # The hook finger is deliberately free at one end.
         if lib.male(PARTS[i][0]) and i != 255:
             require(len(links[i]) > 1, (i, 'unseated pin or axle', links[i]))
-    for i, j in [(92, 102), (127, 128), (132, 133)]:
+    for i, j in SNAPPED:
         require(np.allclose(centre(i), centre(j)), 'Ball or tyre centre displaced')
         links[i].add(j)
         links[j].add(i)
@@ -94,13 +97,78 @@ def joints_and_stock(ids, name):
             seen.add(i)
             stack.extend(links[i] - seen)
     require(set(ids) == seen, f'Loose parts in {name}: {set(ids) - seen}')
+    firm(ids, name)
     require(links[29] == {25, 27, 28, 188} and links[36] == {34, 35}, 'Sensor seats')
     require(links[38] == {6, 39, 40, 41, 47}, 'Transverse drive tie')
     require(links[18] == {17, 19, 190}, 'Forward shaft, bevel or retainer')
-    require(links[59] == {55, 58, 60}, 'Stopped gear shaft')
-    require(links[63] == {9, 14, 50, 55, *range(61, 63), *range(64, 68)}, 'Tool shaft')
+    require(links[59] == {55, 58, 60, 70}, 'Stopped gear shaft')
+    require(links[63] == {9, 14, 50, 55, 61, 62, 64, 66, 67, 195}, 'Tool shaft')
     print(name, len(ids), 'connected pieces within one core set, plus five leads')
     return links
+
+
+def firm(ids, name):
+    """Let only the two gear shafts, the mounted tool and the two rear sleeves turn."""
+    tool = {i for i in ids if i > 200}
+    turning = [{58, 59, 60}, {61, 62, 63, 64, 66, 67} | tool, {110, 112}, {111, 113}]
+    for unit in moving_units(ids):
+        require(unit in turning, f'Unit can move on its pins in {name}: {sorted(unit)}')
+
+
+def moving_units(ids):
+    """Find pieces that can still turn or slide together when every pin holds.
+
+    A joint stops both ends of its overlap from moving sideways. A pin also stays put
+    along its line and an axle in a cross hole cannot turn or slide. Friction in a round
+    hole and contact between pieces do not count, so a unit on a single line of pins
+    shows up here even when it looks firm.
+    """
+    data = rows(ids)
+    limits, held = [], set()
+
+    def limit(a, b, point, axis, turn=False):
+        row = np.zeros(6 * len(ids))
+        for n, sign in ((a, 1), (b, -1)):
+            # Turns count per 100 LDU, which keeps them comparable with shifts.
+            row[6 * n:6 * n + 6] = sign * (np.r_[0, 0, 0, axis] if turn
+                                           else np.r_[axis, np.cross(point, axis) / 100])
+        limits.append(row)
+
+    for a, b, axis, (tip, end), hole in joints(lib, data):
+        start, stop = sorted((np.asarray(p) - tip) @ axis for p in hole)
+        near, far = max(start, 0), min(stop, np.linalg.norm(end - tip))
+        cross = cross_arm(lib, data[b], (tip + near * axis, tip + far * axis))
+        side = np.cross(axis, np.eye(3)[np.argmin(np.abs(axis))])
+        side /= np.linalg.norm(side)
+        for depth in (.9 * near + .1 * far, .1 * near + .9 * far):
+            for direction in (side, np.cross(axis, side)):
+                limit(a, b, tip + depth * axis, direction)
+        pin = 'Pin' in lib.title(data[a][0] + '.dat')
+        if cross or pin:
+            limit(a, b, tip, axis)
+        # A pin spinning by itself in round holes is no fault. Fix it in one of them.
+        if cross or pin and a not in held:
+            held.add(a)
+            limit(a, b, tip, axis, turn=True)
+    for i, j in SNAPPED:
+        for direction in np.eye(3) if i in ids else ():
+            for turn in (False, True):
+                limit(ids.index(i), ids.index(j), np.zeros(3), direction, turn)
+    system = np.array(limits)
+    strain, modes = np.linalg.eigh(system.T @ system)
+    free = modes[:, strain < 1e-9].T.reshape(-1, len(ids), 6)
+    free = free - free[:, :1]  # Relative to the first beam of the frame.
+    units = []
+    for n, i in enumerate(ids):
+        if np.abs(free[:, n]).max() < 1e-6:
+            continue
+        for m, unit in units:
+            if np.abs(free[:, n] - free[:, m]).max() < 1e-6:
+                unit.add(i)
+                break
+        else:
+            units.append((n, {i}))
+    return [unit for _, unit in units]
 
 
 def seats(ids):
@@ -110,7 +178,9 @@ def seats(ids):
         start, stop = sorted((np.asarray(p) - tip) @ axis for p in hole)
         inside = min(stop, np.linalg.norm(end - tip)) - max(start, 0)
         whole = inside > 18 and abs(inside - 20 * round(inside / 20)) < 1.6
-        require(whole or stop - start - inside < 1.6, (ids[i], ids[j], 'Partly seated', inside))
+        # The gear shaft with a stop ends 1 mm inside the outer face of the red arm.
+        short = 3 if (ids[i], ids[j]) == (59, 70) else 1.6
+        require(whole or stop - start - inside < short, (ids[i], ids[j], 'Partly seated', inside))
         for collar in collars(PARTS[ids[i]][0]):
             require(not start + 1.5 < collar < stop - 1.5, (ids[i], ids[j], 'Collar inside a hole'))
 
@@ -393,9 +463,16 @@ def main():
     base = [i for s in PLAN['steps'] if not s.get('optional') for i in s['refs']]
     require(set(base) == set(PLAN['cover']['refs']), 'Cover differs from the base')
     wheels(joints_and_stock(base, 'base'))
+    # Without the upper long pins the motor and both sensors tip on a single line.
+    tipping = max(moving_units([i for i in base if i not in (191, 192)]), key=len)
+    require({17, 29, 36} <= tipping, 'The search misses a motor on a single line of pins')
+    # The guards later tie the two red arms together. They must hold without them.
+    names = [s['id'] for s in PLAN['steps']]
+    front = PLAN['steps'][:names.index('front-support-blocks') + 1]
+    firm([i for s in front for i in s['refs']], 'the front before the guards')
     gears()
     leads = cables(base)
-    target = scene([mesh(i) for i in base if i not in range(63, 68) and mesh(i)[..., 2].max() > 22]
+    target = scene([mesh(i) for i in base if i not in (63, 64, 66, 67) and mesh(i)[..., 2].max() > 22]
                    + leads)
     for n, name in enumerate(['collector', 'forks', 'hook'], 1):
         option = [i for s in PLAN['steps'] if s.get('optional') == n for i in s['refs']]

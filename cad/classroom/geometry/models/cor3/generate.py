@@ -26,12 +26,18 @@ def row(line):
 
 
 def trim(image):
-    """Keep a narrow white gutter around all the marks and the parts tray."""
+    """Keep a narrow white gutter around all the marks and close wide empty bands."""
     from PIL import Image, ImageChops
+    import numpy as np
     difference = ImageChops.difference(image, Image.new('RGB', image.size, 'white'))
     left, top, right, bottom = difference.getbbox()
-    return image.crop((max(0, left - 18), max(0, top - 18),
-                       min(image.width, right + 18), min(image.height, bottom + 18)))
+    image = image.crop((max(0, left - 18), max(0, top - 18),
+                        min(image.width, right + 18), min(image.height, bottom + 18)))
+    pixels = np.asarray(image)
+    since = np.arange(len(pixels))
+    inked = np.any(pixels < 255, axis=(1, 2))
+    since -= np.maximum.accumulate(np.where(inked, since, 0))
+    return Image.fromarray(pixels[since <= 40])
 
 
 def credit(image, path):
@@ -121,6 +127,10 @@ def render(plan, parts, frames, numbers, dest, cover):
             routes = plan['routes']
             cables, tray = [], []
             unrolled = {i: offset for group, offset in frames[number - 1].pull for i in group}
+            # A lead that this one has to cross stays in the picture, pale like the build.
+            for name in plan['crossed'].get(step['id'], []):
+                part = draw.tube('crossed-' + name, lead(routes, name, parts_upright))
+                earlier.append((part, routes[name]['colour'], np.eye(4)))
             for name in step.get('routes', []):
                 spec = routes[name]
                 main = routes[spec['lead']] if 'lead' in spec else spec
@@ -213,7 +223,10 @@ def turn_over(items, keys, turn):
 
 
 def changeover(items):
-    """At a tool change remove the two collector bars before its arms."""
+    """At a tool change remove the two collector bars before its arms.
+
+    The numbers are those of the caption lines. Line 3 has a view before and after.
+    """
     from assembly import shift
     from PIL import Image, ImageDraw
     import draw
@@ -235,7 +248,10 @@ def changeover(items):
             eye = [-.4, -.97, -.74]
         x = 394*n
         panel.paste(draw.straight(scene, eye, 390, 342), (x, 48))
-        pen.text((x+18, 2), str(n+1), font=draw.F(43), fill=draw.DARK)
+        if n < 2:
+            pen.text((x+18, 2), str(n+2), font=draw.F(43), fill=draw.DARK)
+    pen.line((742, 34, 818, 34), width=9, fill=draw.DARK)
+    pen.polygon([(842, 34), (815, 19), (815, 49)], fill=draw.DARK)
     return panel
 
 
@@ -462,8 +478,9 @@ def frame_detail(image, picture):
         return image
     # Reserve space below the plate when the second camera fills the margin.
     w, h = image.size
+    h = min(h, int(np.flatnonzero(np.any(np.asarray(image) < 248, axis=(1, 2)))[-1]) + 19)
     page = Image.new('RGB', (w, h + picture.height + 32), 'white')
-    page.paste(image)
+    page.paste(image.crop((0, 0, w, h)))
     x = (w - picture.width) // 2
     page.paste(picture, (x, h + 12))
     ImageDraw.Draw(page).rounded_rectangle((x - 4, h + 8, x + picture.width + 4,
@@ -526,7 +543,17 @@ def base_details(image, items, frame, plan):
             cable = lead(plan['routes'], name, items)
             part = draw.tube('detail-' + name, cable)
             scene.append((part, plan['routes'][name]['colour'], np.eye(4), True))
-        show(draw.straight(scene, spec['eye'], 752, 470))
+        view = draw.straight(scene, spec['eye'], 752, 470)
+        lo, hi = draw.frame(scene, spec['eye'])
+        zoom = min(722 / (hi[0] - lo[0]), 440 / (hi[1] - lo[1]))
+        pen = ImageDraw.Draw(view)
+        for name, point in spec['tags']:
+            colour = plan['routes'][name]['colour']
+            port = plan['routes'][plan['routes'][name]['lead']]['port']
+            x, y = ((draw.camera(spec['eye']) @ point)[:2] - (lo + hi) / 2) * zoom + [376, 235]
+            pen.rounded_rectangle((x - 24, y - 24, x + 24, y + 24), 11, fill='#' + draw.PAL[colour])
+            pen.text((x, y), port, font=draw.F(32), fill='white', anchor='mm')
+        show(view)
         show(detail_picture(items, detail))
     elif 'partial' in detail:
         # The axle starts in the colour tower and supports both half bushes
@@ -535,11 +562,11 @@ def base_details(image, items, frame, plan):
         partial = shift(detail['partial'], 0, 0) @ m
         scene = [(*items[k], k in detail['pins']) for k in detail['parts']]
         scene.append((part, colour, partial, True))
-        top = draw.straight(scene, [0, -.24, -1], 674, 290)
-        bottom = detail_picture(items, detail)
-        panel = Image.new('RGB', (674, 302 + bottom.height), 'white')
-        panel.paste(top)
-        panel.paste(bottom, ((674 - bottom.width) // 2, 302))
+        start = draw.straight(scene, [0, -.24, -1], 600, 290)
+        seated = detail_picture(items, detail)
+        panel = Image.new('RGB', (610 + seated.width, 290), 'white')
+        panel.paste(start)
+        panel.paste(seated, (610, (290 - seated.height) // 2))
         show(panel)
     elif 'opposite' in detail:
         top = detail_picture(items, detail)
@@ -626,7 +653,7 @@ def stock(plan, data):
             shortages[key] = sum(used) - qty
         writer.writerow([*key.split('-'), *used, qty, mould, element])
     totals = [group.total() for group in counts]
-    if totals != [173, 26, 20, 5] or shortages != {'32123b-14': 6, '32140-4': 2}:
+    if totals != [178, 26, 20, 5] or shortages != {'32123b-14': 6, '32140-4': 2}:
         raise ValueError(f'Update the kit notes for {totals}, {shortages}')
     return out.getvalue()
 
@@ -640,8 +667,8 @@ def manual(plan, data):
         lines += ['**' + code + '** · ' + data['intro'][lang], '', data['view'][lang], '', data['needs'][lang],
                   '', data['kitNote'][lang], '', data['power'][lang], '', data['recheck'][lang], '', data['gearSafety'][lang], '', data['credit'][lang], '']
     lines += ['| Assembly | Pieces | With five leads | With leads, pack counted separately |', '|---|---:|---:|---:|',
-              '| Base | 173 | 178 | 179 |', '| Base + [collector](collector.ldr) | 199 | 204 | 205 |',
-              '| Base + [forks](fork.ldr) | 193 | 198 | 199 |', '| Base + [hook](hook.ldr) | 178 | 183 | 184 |', '']
+              '| Base | 178 | 183 | 184 |', '| Base + [collector](collector.ldr) | 204 | 209 | 210 |',
+              '| Base + [forks](fork.ldr) | 198 | 203 | 204 |', '| Base + [hook](hook.ldr) | 183 | 188 | 189 |', '']
     for i, step in enumerate(data['steps'], 1):
         if str(i) in plan['chapters']:
             lines += ['## ' + ' · '.join(plan['chapters'][str(i)]), '']
