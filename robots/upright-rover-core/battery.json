@@ -10,7 +10,7 @@
       "id": "support-rover",
       "image": "battery/1.webp",
       "text": [
-        "Switch off the EV3 and unplug the charger.\nSupport the rover upright with the motors facing you.\nLeave all three leads plugged in and the motor loops loose.",
+        "Switch off the EV3 and unplug the charger.\nSupport the rover upright with the motors facing you.\nLeave all three cables plugged in and the motor loops loose.",
         "Slå av EV3-en og trekk ut laderen.\nStøtt roveren oppreist med motorene mot deg.\nLa alle tre kablene sitte i, med løse buer over motorene.",
         "Выключите EV3 и отсоедините зарядное устройство.\nПодоприте ровер в вертикальном положении моторами к себе.\nОставьте все три кабеля подключёнными, с запасом над моторами.",
         "Schalte den EV3 aus und ziehe das Ladegerät ab.\nStütze den Rover aufrecht mit den Motoren zu dir ab.\nLass alle drei Kabel eingesteckt und die Motorkabel locker."
@@ -20,20 +20,20 @@
       "id": "slide-left",
       "image": "battery/2.webp",
       "text": [
-        "Hold the EV3 steady from behind.\nSlide both motors, wheels and the left grey L beam together 1½ studs left.\nLeave the right grey L beam on the EV3.",
-        "Hold EV3-en stødig bakfra.\nSkyv begge motorene, hjulene og den venstre grå L-bjelken samlet 1½ knott mot venstre.\nLa den høyre grå L-bjelken sitte på EV3-en.",
-        "Глядя сзади, придерживайте EV3.\nСдвиньте оба мотора, колёса и левую серую Г-образную балку вместе на 1½ модуля влево.\nОставьте правую серую Г-образную балку на EV3.",
-        "Halte den EV3 von hinten fest.\nSchiebe beide Motoren samt Rädern und linkem grauem L-Balken 1½ Noppen nach links.\nLass den rechten grauen L-Balken am EV3."
+        "Hold the EV3 steady from behind.\nSlide both motors, wheels and the left grey L beam together 1½ hole spacings left.\nLeave the right grey L beam on the EV3.",
+        "Hold EV3-en stødig bakfra.\nSkyv begge motorene, hjulene og den venstre grå L-bjelken samlet 1½ hullavstander mot venstre.\nLa den høyre grå L-bjelken sitte på EV3-en.",
+        "Глядя сзади, придерживайте EV3.\nСдвиньте оба мотора, колёса и левую серую Г-образную балку вместе на 1½ шага отверстий влево.\nОставьте правую серую Г-образную балку на EV3.",
+        "Halte den EV3 von hinten fest.\nSchiebe beide Motoren samt Rädern und linkem grauem L-Balken 1½ Lochabstände nach links.\nLass den rechten grauen L-Balken am EV3."
       ]
     },
     {
       "id": "roll-back",
       "image": "battery/3.webp",
       "text": [
-        "Leave two pins on the left white beam and two on the right motor.\nOnce clear, roll both motors together 12 studs straight back (9.6 cm).\nSupport both halves and keep the leads loose.",
-        "La to pinner sitte på venstre hvite bjelke og to på høyre motor.\nNår pinnene er fri, rull motorene samlet 12 knotter rett bakover (9,6 cm).\nStøtt begge delene og hold kablene løse.",
-        "Оставьте по два штифта на левой белой балке и на правом моторе.\nКогда штифты выйдут, откатите оба мотора прямо назад на 12 модулей (9,6 см).\nПодоприте обе части и не натягивайте кабели.",
-        "Lass je zwei Stifte am linken weißen Balken und am rechten Motor.\nSind die Stifte frei, rolle beide Motoren zusammen 12 Noppen gerade zurück (9,6 cm).\nStütze beide Teile ab und lass die Kabel locker."
+        "Leave two pins on the left white beam and two on the right motor.\nOnce clear, roll both motors together 12 hole spacings straight back (9.6 cm).\nSupport both halves and keep the cables loose.",
+        "La to pinner sitte på venstre hvite bjelke og to på høyre motor.\nNår pinnene er fri, rull motorene samlet 12 hullavstander rett bakover (9,6 cm).\nStøtt begge delene og hold kablene løse.",
+        "Оставьте по два штифта на левой белой балке и на правом моторе.\nКогда штифты выйдут, откатите оба мотора прямо назад на 12 шагов отверстий (9,6 см).\nПодоприте обе части и не натягивайте кабели.",
+        "Lass je zwei Stifte am linken weißen Balken und am rechten Motor.\nSind die Stifte frei, rolle beide Motoren zusammen 12 Lochabstände gerade zurück (9,6 cm).\nStütze beide Teile ab und lass die Kabel locker."
       ]
     },
     {
@@ -60,10 +60,10 @@
       "id": "roll-forward",
       "image": "battery/6.webp",
       "text": [
-        "Put everything back in reverse order.\nRoll the motors up to the EV3, still 1½ studs to the left.\nKeep the leads clear.",
-        "Sett alt tilbake i motsatt rekkefølge.\nRull motorene tilbake til EV3-en, fortsatt 1½ knott til venstre.\nHold kablene unna.",
-        "Соберите всё в обратном порядке.\nПодкатите моторы к EV3, сохраняя сдвиг на 1½ модуля влево.\nНе зажмите кабели.",
-        "Baue alles in umgekehrter Reihenfolge zusammen.\nRolle die Motoren zum EV3, noch 1½ Noppen nach links versetzt.\nHalte die Kabel frei."
+        "Put everything back in reverse order.\nRoll the motors up to the EV3, still 1½ hole spacings to the left.\nKeep the cables clear.",
+        "Sett alt tilbake i motsatt rekkefølge.\nRull motorene tilbake til EV3-en, fortsatt 1½ hullavstander til venstre.\nHold kablene unna.",
+        "Соберите всё в обратном порядке.\nПодкатите моторы к EV3, сохраняя сдвиг на 1½ шага отверстий влево.\nНе зажмите кабели.",
+        "Baue alles in umgekehrter Reihenfolge zusammen.\nRolle die Motoren zum EV3, noch 1½ Lochabstände nach links versetzt.\nHalte die Kabel frei."
       ]
     },
     {
@@ -80,7 +80,7 @@
       "id": "check-leads",
       "image": "battery/8.webp",
       "text": [
-        "Check from behind that B goes left, C right and 4 to the sensor.\nKeep the leads clear of wheels and floor.\nTurn both wheels by hand to check for rubbing.",
+        "Check from behind that B goes left, C right and 4 to the sensor.\nKeep the cables clear of wheels and floor.\nTurn both wheels by hand to check for rubbing.",
         "Sjekk bakfra at B går til venstre motor, C til høyre og 4 til sensoren.\nHold kablene unna hjul og gulv.\nDrei begge hjulene for hånd og sjekk at ingenting subber.",
         "Проверьте сзади, что B идёт к левому мотору, C к правому, а 4 к датчику.\nКабели не должны касаться колёс и пола.\nПрокрутите оба колеса рукой и проверьте, нет ли трения.",
         "Prüfe von hinten, ob B zum linken Motor führt, C zum rechten und 4 zum Sensor.\nHalte die Kabel von Rädern und Boden fern.\nDrehe beide Räder von Hand und prüfe, ob etwas schleift."

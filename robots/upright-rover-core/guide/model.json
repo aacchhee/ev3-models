@@ -163,10 +163,10 @@
     },
     {
       "text": [
-        "Push a grey 7L axle into each red hub from outside until flush inside.\nSlide a grey bush up to each hub, then a yellow half bush against it.\nLeave 2½ studs of axle showing.",
-        "Skyv en grå 7L-aksel utenfra inn i hvert rødt nav til den flukter på innsiden.\nSkyv en grå bøssing inntil hvert nav og en gul halvbøssing inntil bøssingen.\nLa 2½ knotter av akselen stikke ut.",
-        "Вставьте серую ось 7L снаружи в каждую красную ступицу заподлицо изнутри.\nСдвиньте серую втулку до ступицы, а жёлтую полувтулку до серой втулки.\nОставьте снаружи 2½ модуля оси.",
-        "Schiebe von außen eine graue 7L-Achse in jede rote Nabe, bis sie innen bündig ist.\nSchiebe eine graue Buchse bis zur Nabe und eine gelbe Halbbuchse bis zur Buchse.\nLass die Achse 2½ Noppen weit herausragen."
+        "Push a grey 7L axle into each red hub from outside until flush inside.\nSlide a grey bush up to each hub, then a yellow half bush against it.\nLeave 2½ hole spacings of axle showing.",
+        "Skyv en grå 7L-aksel utenfra inn i hvert rødt nav til den flukter på innsiden.\nSkyv en grå bøssing inntil hvert nav og en gul halvbøssing inntil bøssingen.\nLa 2½ hullavstander av akselen stikke ut.",
+        "Вставьте серую ось 7L снаружи в каждую красную ступицу заподлицо изнутри.\nСдвиньте серую втулку до ступицы, а жёлтую полувтулку до серой втулки.\nСнаружи ось выступает на 2½ шага отверстий.",
+        "Schiebe von außen eine graue 7L-Achse in jede rote Nabe, bis sie innen bündig ist.\nSchiebe eine graue Buchse bis zur Nabe und eine gelbe Halbbuchse bis zur Buchse.\nLass die Achse 2½ Lochabstände weit herausragen."
       ],
       "parts": "44294-71:2 3713-71:2 32123b-14:2"
     },
@@ -307,7 +307,7 @@
     },
     {
       "text": [
-        "Lay the rover on its motors.\nPlug a 25 cm lead into port 4, latch towards the screen.\nLeave the front end loose for step 31, clear of the buttons.",
+        "Lay the rover on its motors.\nPlug a 25 cm cable into port 4, latch towards the screen.\nLeave the front end loose for step 31, clear of the buttons.",
         "Legg roveren på motorene.\nSett en 25 cm kabel i port 4 med klipsen mot skjermen.\nLa enden foran ligge løs til trinn 31, unna knappene.",
         "Положите ровер на моторы.\nВставьте кабель 25 см в порт 4 защёлкой к экрану.\nДо шага 31 оставьте второй конец свободным спереди, в стороне от кнопок.",
         "Lege den Rover auf die Motoren.\nStecke ein 25-cm-Kabel in Anschluss 4, die Rastnase zum Display.\nLass das vordere Ende bis Schritt 31 lose und die Tasten frei."
@@ -316,10 +316,10 @@
     },
     {
       "text": [
-        "Count to hole 7 from the front on both lower 9L beams.\nSlide the black 12L axle in from the port 4 side, cable between axle and EV3.\nLeave half a stud at each end. Step 31 locks the loose axle.",
-        "Finn hull 7 forfra på begge nedre 9L-bjelker.\nSkyv den svarte 12L-akselen inn fra port 4-siden, kabelen mellom aksel og EV3.\nLa en halv knott stikke ut på hver side. Akselen er løs til trinn 31.",
-        "Отсчитайте седьмое отверстие спереди на обеих нижних балках 9L.\nВставьте чёрную ось 12L со стороны порта 4, оставив кабель между осью и EV3.\nОставьте по полмодуля с каждой стороны. Закрепите свободную ось на шаге 31.",
-        "Suche an beiden unteren 9L-Balken das siebte Loch von vorn.\nSchiebe die schwarze 12L-Achse von Anschluss 4 her ein, Kabel zwischen Achse und EV3.\nLass je eine halbe Noppe herausragen. Schritt 31 sichert die lose Achse."
+        "Count to hole 7 from the front on both lower 9L beams.\nSlide the black 12L axle in from the port 4 side, cable between axle and EV3.\nLeave half a hole spacing at each end. Step 31 locks the loose axle.",
+        "Finn hull 7 forfra på begge nedre 9L-bjelker.\nSkyv den svarte 12L-akselen inn fra port 4-siden, kabelen mellom aksel og EV3.\nLa en halv hullavstand stikke ut på hver side. Akselen er løs til trinn 31.",
+        "Отсчитайте седьмое отверстие спереди на обеих нижних балках 9L.\nВставьте чёрную ось 12L со стороны порта 4, оставив кабель между осью и EV3.\nОставьте по половине шага отверстий с каждой стороны. Закрепите свободную ось на шаге 31.",
+        "Suche an beiden unteren 9L-Balken das siebte Loch von vorn.\nSchiebe die schwarze 12L-Achse von Anschluss 4 her ein, Kabel zwischen Achse und EV3.\nLass je einen halben Lochabstand herausragen. Schritt 31 sichert die lose Achse."
       ],
       "parts": "3708-0:1"
     },
@@ -334,7 +334,7 @@
     },
     {
       "text": [
-        "Stand the rover upright with its back towards you.\nPlug in two 25 cm leads from above, left motor to B and right to C.\nSpread any twist along each loose loop, well above the wheels.",
+        "Stand the rover upright with its back towards you.\nPlug in two 25 cm cables from above, left motor to B and right to C.\nSpread any twist along each loose loop, well above the wheels.",
         "Sett roveren oppreist med baksiden mot deg.\nKoble til to kabler på 25 cm ovenfra, venstre motor til B og høyre til C.\nFordel eventuell vridning langs de løse kabelbuene, godt over hjulene.",
         "Поставьте ровер на колёса задней стороной к себе.\nСверху подключите кабелями по 25 см левый мотор к B, правый к C.\nРаспределите перекрут по длине каждой свободной петли высоко над колёсами.",
         "Stelle den Rover mit der Rückseite zu dir aufrecht hin.\nStecke zwei 25-cm-Kabel von oben ein, linker Motor an B, rechter an C.\nVerteile die Verdrehung auf die ganze lockere Schlaufe, weit über den Rädern."
@@ -344,7 +344,7 @@
     {
       "parts": "",
       "text": [
-        "Switch off the EV3 and unplug the charger.\nSupport the rover upright with the motors facing you.\nLeave all three leads plugged in and the motor loops loose.",
+        "Switch off the EV3 and unplug the charger.\nSupport the rover upright with the motors facing you.\nLeave all three cables plugged in and the motor loops loose.",
         "Slå av EV3-en og trekk ut laderen.\nStøtt roveren oppreist med motorene mot deg.\nLa alle tre kablene sitte i, med løse buer over motorene.",
         "Выключите EV3 и отсоедините зарядное устройство.\nПодоприте ровер в вертикальном положении моторами к себе.\nОставьте все три кабеля подключёнными, с запасом над моторами.",
         "Schalte den EV3 aus und ziehe das Ladegerät ab.\nStütze den Rover aufrecht mit den Motoren zu dir ab.\nLass alle drei Kabel eingesteckt und die Motorkabel locker."
@@ -354,20 +354,20 @@
     {
       "parts": "",
       "text": [
-        "Hold the EV3 steady from behind.\nSlide both motors, wheels and the left grey L beam together 1½ studs left.\nLeave the right grey L beam on the EV3.",
-        "Hold EV3-en stødig bakfra.\nSkyv begge motorene, hjulene og den venstre grå L-bjelken samlet 1½ knott mot venstre.\nLa den høyre grå L-bjelken sitte på EV3-en.",
-        "Глядя сзади, придерживайте EV3.\nСдвиньте оба мотора, колёса и левую серую Г-образную балку вместе на 1½ модуля влево.\nОставьте правую серую Г-образную балку на EV3.",
-        "Halte den EV3 von hinten fest.\nSchiebe beide Motoren samt Rädern und linkem grauem L-Balken 1½ Noppen nach links.\nLass den rechten grauen L-Balken am EV3."
+        "Hold the EV3 steady from behind.\nSlide both motors, wheels and the left grey L beam together 1½ hole spacings left.\nLeave the right grey L beam on the EV3.",
+        "Hold EV3-en stødig bakfra.\nSkyv begge motorene, hjulene og den venstre grå L-bjelken samlet 1½ hullavstander mot venstre.\nLa den høyre grå L-bjelken sitte på EV3-en.",
+        "Глядя сзади, придерживайте EV3.\nСдвиньте оба мотора, колёса и левую серую Г-образную балку вместе на 1½ шага отверстий влево.\nОставьте правую серую Г-образную балку на EV3.",
+        "Halte den EV3 von hinten fest.\nSchiebe beide Motoren samt Rädern und linkem grauem L-Balken 1½ Lochabstände nach links.\nLass den rechten grauen L-Balken am EV3."
       ],
       "optional": 1
     },
     {
       "parts": "",
       "text": [
-        "Leave two pins on the left white beam and two on the right motor.\nOnce clear, roll both motors together 12 studs straight back (9.6 cm).\nSupport both halves and keep the leads loose.",
-        "La to pinner sitte på venstre hvite bjelke og to på høyre motor.\nNår pinnene er fri, rull motorene samlet 12 knotter rett bakover (9,6 cm).\nStøtt begge delene og hold kablene løse.",
-        "Оставьте по два штифта на левой белой балке и на правом моторе.\nКогда штифты выйдут, откатите оба мотора прямо назад на 12 модулей (9,6 см).\nПодоприте обе части и не натягивайте кабели.",
-        "Lass je zwei Stifte am linken weißen Balken und am rechten Motor.\nSind die Stifte frei, rolle beide Motoren zusammen 12 Noppen gerade zurück (9,6 cm).\nStütze beide Teile ab und lass die Kabel locker."
+        "Leave two pins on the left white beam and two on the right motor.\nOnce clear, roll both motors together 12 hole spacings straight back (9.6 cm).\nSupport both halves and keep the cables loose.",
+        "La to pinner sitte på venstre hvite bjelke og to på høyre motor.\nNår pinnene er fri, rull motorene samlet 12 hullavstander rett bakover (9,6 cm).\nStøtt begge delene og hold kablene løse.",
+        "Оставьте по два штифта на левой белой балке и на правом моторе.\nКогда штифты выйдут, откатите оба мотора прямо назад на 12 шагов отверстий (9,6 см).\nПодоприте обе части и не натягивайте кабели.",
+        "Lass je zwei Stifte am linken weißen Balken und am rechten Motor.\nSind die Stifte frei, rolle beide Motoren zusammen 12 Lochabstände gerade zurück (9,6 cm).\nStütze beide Teile ab und lass die Kabel locker."
       ],
       "optional": 1
     },
@@ -394,10 +394,10 @@
     {
       "parts": "",
       "text": [
-        "Put everything back in reverse order.\nRoll the motors up to the EV3, still 1½ studs to the left.\nKeep the leads clear.",
-        "Sett alt tilbake i motsatt rekkefølge.\nRull motorene tilbake til EV3-en, fortsatt 1½ knott til venstre.\nHold kablene unna.",
-        "Соберите всё в обратном порядке.\nПодкатите моторы к EV3, сохраняя сдвиг на 1½ модуля влево.\nНе зажмите кабели.",
-        "Baue alles in umgekehrter Reihenfolge zusammen.\nRolle die Motoren zum EV3, noch 1½ Noppen nach links versetzt.\nHalte die Kabel frei."
+        "Put everything back in reverse order.\nRoll the motors up to the EV3, still 1½ hole spacings to the left.\nKeep the cables clear.",
+        "Sett alt tilbake i motsatt rekkefølge.\nRull motorene tilbake til EV3-en, fortsatt 1½ hullavstander til venstre.\nHold kablene unna.",
+        "Соберите всё в обратном порядке.\nПодкатите моторы к EV3, сохраняя сдвиг на 1½ шага отверстий влево.\nНе зажмите кабели.",
+        "Baue alles in umgekehrter Reihenfolge zusammen.\nRolle die Motoren zum EV3, noch 1½ Lochabstände nach links versetzt.\nHalte die Kabel frei."
       ],
       "optional": 1
     },
@@ -414,7 +414,7 @@
     {
       "parts": "",
       "text": [
-        "Check from behind that B goes left, C right and 4 to the sensor.\nKeep the leads clear of wheels and floor.\nTurn both wheels by hand to check for rubbing.",
+        "Check from behind that B goes left, C right and 4 to the sensor.\nKeep the cables clear of wheels and floor.\nTurn both wheels by hand to check for rubbing.",
         "Sjekk bakfra at B går til venstre motor, C til høyre og 4 til sensoren.\nHold kablene unna hjul og gulv.\nDrei begge hjulene for hånd og sjekk at ingenting subber.",
         "Проверьте сзади, что B идёт к левому мотору, C к правому, а 4 к датчику.\nКабели не должны касаться колёс и пола.\nПрокрутите оба колеса рукой и проверьте, нет ли трения.",
         "Prüfe von hinten, ob B zum linken Motor führt, C zum rechten und 4 zum Sensor.\nHalte die Kabel von Rädern und Boden fern.\nDrehe beide Räder von Hand und prüfe, ob etwas schleift."

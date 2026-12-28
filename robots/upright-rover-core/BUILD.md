@@ -474,25 +474,25 @@ Schalte zum Laden des Akkus den EV3 aus und lege den Rover auf die Motoren. Nutz
 
 1. Push a grey 7L axle into each red hub from outside until flush inside.
 2. Slide a grey bush up to each hub, then a yellow half bush against it.
-3. Leave 2½ studs of axle showing.
+3. Leave 2½ hole spacings of axle showing.
 
 **NB**
 
 1. Skyv en grå 7L-aksel utenfra inn i hvert rødt nav til den flukter på innsiden.
 2. Skyv en grå bøssing inntil hvert nav og en gul halvbøssing inntil bøssingen.
-3. La 2½ knotter av akselen stikke ut.
+3. La 2½ hullavstander av akselen stikke ut.
 
 **RU**
 
 1. Вставьте серую ось 7L снаружи в каждую красную ступицу заподлицо изнутри.
 2. Сдвиньте серую втулку до ступицы, а жёлтую полувтулку до серой втулки.
-3. Оставьте снаружи 2½ модуля оси.
+3. Снаружи ось выступает на 2½ шага отверстий.
 
 **DE**
 
 1. Schiebe von außen eine graue 7L-Achse in jede rote Nabe, bis sie innen bündig ist.
 2. Schiebe eine graue Buchse bis zur Nabe und eine gelbe Halbbuchse bis zur Buchse.
-3. Lass die Achse 2½ Noppen weit herausragen.
+3. Lass die Achse 2½ Lochabstände weit herausragen.
 
 ### 14 / 32
 
@@ -967,7 +967,7 @@ Schalte zum Laden des Akkus den EV3 aus und lege den Rover auf die Motoren. Nutz
 **EN**
 
 1. Lay the rover on its motors.
-2. Plug a 25 cm lead into port 4, latch towards the screen.
+2. Plug a 25 cm cable into port 4, latch towards the screen.
 3. Leave the front end loose for step 31, clear of the buttons.
 
 The real cables are black. The colours show their routes.
@@ -1008,7 +1008,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Count to hole 7 from the front on both lower 9L beams.
 2. Slide the black 12L axle in from the port 4 side, cable between axle and EV3.
-3. Leave half a stud at each end. Step 31 locks the loose axle.
+3. Leave half a hole spacing at each end. Step 31 locks the loose axle.
 
 The real cables are black. The colours show their routes.
 
@@ -1016,7 +1016,7 @@ The real cables are black. The colours show their routes.
 
 1. Finn hull 7 forfra på begge nedre 9L-bjelker.
 2. Skyv den svarte 12L-akselen inn fra port 4-siden, kabelen mellom aksel og EV3.
-3. La en halv knott stikke ut på hver side. Akselen er løs til trinn 31.
+3. La en halv hullavstand stikke ut på hver side. Akselen er løs til trinn 31.
 
 Kablene er svarte. Fargene viser hvor kablene skal gå.
 
@@ -1024,7 +1024,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 1. Отсчитайте седьмое отверстие спереди на обеих нижних балках 9L.
 2. Вставьте чёрную ось 12L со стороны порта 4, оставив кабель между осью и EV3.
-3. Оставьте по полмодуля с каждой стороны. Закрепите свободную ось на шаге 31.
+3. Оставьте по половине шага отверстий с каждой стороны. Закрепите свободную ось на шаге 31.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
@@ -1032,7 +1032,7 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 1. Suche an beiden unteren 9L-Balken das siebte Loch von vorn.
 2. Schiebe die schwarze 12L-Achse von Anschluss 4 her ein, Kabel zwischen Achse und EV3.
-3. Lass je eine halbe Noppe herausragen. Schritt 31 sichert die lose Achse.
+3. Lass je einen halben Lochabstand herausragen. Schritt 31 sichert die lose Achse.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
@@ -1084,7 +1084,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Stand the rover upright with its back towards you.
-2. Plug in two 25 cm leads from above, left motor to B and right to C.
+2. Plug in two 25 cm cables from above, left motor to B and right to C.
 3. Spread any twist along each loose loop, well above the wheels.
 
 The real cables are black. The colours show their routes.
@@ -1123,7 +1123,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Switch off the EV3 and unplug the charger.
 2. Support the rover upright with the motors facing you.
-3. Leave all three leads plugged in and the motor loops loose.
+3. Leave all three cables plugged in and the motor loops loose.
 
 **NB**
 
@@ -1150,25 +1150,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Hold the EV3 steady from behind.
-2. Slide both motors, wheels and the left grey L beam together 1½ studs left.
+2. Slide both motors, wheels and the left grey L beam together 1½ hole spacings left.
 3. Leave the right grey L beam on the EV3.
 
 **NB**
 
 1. Hold EV3-en stødig bakfra.
-2. Skyv begge motorene, hjulene og den venstre grå L-bjelken samlet 1½ knott mot venstre.
+2. Skyv begge motorene, hjulene og den venstre grå L-bjelken samlet 1½ hullavstander mot venstre.
 3. La den høyre grå L-bjelken sitte på EV3-en.
 
 **RU**
 
 1. Глядя сзади, придерживайте EV3.
-2. Сдвиньте оба мотора, колёса и левую серую Г-образную балку вместе на 1½ модуля влево.
+2. Сдвиньте оба мотора, колёса и левую серую Г-образную балку вместе на 1½ шага отверстий влево.
 3. Оставьте правую серую Г-образную балку на EV3.
 
 **DE**
 
 1. Halte den EV3 von hinten fest.
-2. Schiebe beide Motoren samt Rädern und linkem grauem L-Balken 1½ Noppen nach links.
+2. Schiebe beide Motoren samt Rädern und linkem grauem L-Balken 1½ Lochabstände nach links.
 3. Lass den rechten grauen L-Balken am EV3.
 
 ### 2.3
@@ -1178,25 +1178,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Leave two pins on the left white beam and two on the right motor.
-2. Once clear, roll both motors together 12 studs straight back (9.6 cm).
-3. Support both halves and keep the leads loose.
+2. Once clear, roll both motors together 12 hole spacings straight back (9.6 cm).
+3. Support both halves and keep the cables loose.
 
 **NB**
 
 1. La to pinner sitte på venstre hvite bjelke og to på høyre motor.
-2. Når pinnene er fri, rull motorene samlet 12 knotter rett bakover (9,6 cm).
+2. Når pinnene er fri, rull motorene samlet 12 hullavstander rett bakover (9,6 cm).
 3. Støtt begge delene og hold kablene løse.
 
 **RU**
 
 1. Оставьте по два штифта на левой белой балке и на правом моторе.
-2. Когда штифты выйдут, откатите оба мотора прямо назад на 12 модулей (9,6 см).
+2. Когда штифты выйдут, откатите оба мотора прямо назад на 12 шагов отверстий (9,6 см).
 3. Подоприте обе части и не натягивайте кабели.
 
 **DE**
 
 1. Lass je zwei Stifte am linken weißen Balken und am rechten Motor.
-2. Sind die Stifte frei, rolle beide Motoren zusammen 12 Noppen gerade zurück (9,6 cm).
+2. Sind die Stifte frei, rolle beide Motoren zusammen 12 Lochabstände gerade zurück (9,6 cm).
 3. Stütze beide Teile ab und lass die Kabel locker.
 
 ### 2.4
@@ -1262,25 +1262,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Put everything back in reverse order.
-2. Roll the motors up to the EV3, still 1½ studs to the left.
-3. Keep the leads clear.
+2. Roll the motors up to the EV3, still 1½ hole spacings to the left.
+3. Keep the cables clear.
 
 **NB**
 
 1. Sett alt tilbake i motsatt rekkefølge.
-2. Rull motorene tilbake til EV3-en, fortsatt 1½ knott til venstre.
+2. Rull motorene tilbake til EV3-en, fortsatt 1½ hullavstander til venstre.
 3. Hold kablene unna.
 
 **RU**
 
 1. Соберите всё в обратном порядке.
-2. Подкатите моторы к EV3, сохраняя сдвиг на 1½ модуля влево.
+2. Подкатите моторы к EV3, сохраняя сдвиг на 1½ шага отверстий влево.
 3. Не зажмите кабели.
 
 **DE**
 
 1. Baue alles in umgekehrter Reihenfolge zusammen.
-2. Rolle die Motoren zum EV3, noch 1½ Noppen nach links versetzt.
+2. Rolle die Motoren zum EV3, noch 1½ Lochabstände nach links versetzt.
 3. Halte die Kabel frei.
 
 ### 2.7
@@ -1318,7 +1318,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Check from behind that B goes left, C right and 4 to the sensor.
-2. Keep the leads clear of wheels and floor.
+2. Keep the cables clear of wheels and floor.
 3. Turn both wheels by hand to check for rubbing.
 
 **NB**

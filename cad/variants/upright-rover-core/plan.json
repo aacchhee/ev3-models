@@ -1721,22 +1721,22 @@
         [
           "Push a grey 7L axle into each red hub from outside until flush inside.",
           "Slide a grey bush up to each hub, then a yellow half bush against it.",
-          "Leave 2½ studs of axle showing."
+          "Leave 2½ hole spacings of axle showing."
         ],
         [
           "Skyv en grå 7L-aksel utenfra inn i hvert rødt nav til den flukter på innsiden.",
           "Skyv en grå bøssing inntil hvert nav og en gul halvbøssing inntil bøssingen.",
-          "La 2½ knotter av akselen stikke ut."
+          "La 2½ hullavstander av akselen stikke ut."
         ],
         [
           "Вставьте серую ось 7L снаружи в каждую красную ступицу заподлицо изнутри.",
           "Сдвиньте серую втулку до ступицы, а жёлтую полувтулку до серой втулки.",
-          "Оставьте снаружи 2½ модуля оси."
+          "Снаружи ось выступает на 2½ шага отверстий."
         ],
         [
           "Schiebe von außen eine graue 7L-Achse in jede rote Nabe, bis sie innen bündig ist.",
           "Schiebe eine graue Buchse bis zur Nabe und eine gelbe Halbbuchse bis zur Buchse.",
-          "Lass die Achse 2½ Noppen weit herausragen."
+          "Lass die Achse 2½ Lochabstände weit herausragen."
         ]
       ]
     },
@@ -2913,7 +2913,7 @@
       "text": [
         [
           "Lay the rover on its motors.",
-          "Plug a 25 cm lead into port 4, latch towards the screen.",
+          "Plug a 25 cm cable into port 4, latch towards the screen.",
           "Leave the front end loose for step 31, clear of the buttons."
         ],
         [
@@ -2979,22 +2979,22 @@
         [
           "Count to hole 7 from the front on both lower 9L beams.",
           "Slide the black 12L axle in from the port 4 side, cable between axle and EV3.",
-          "Leave half a stud at each end. Step 31 locks the loose axle."
+          "Leave half a hole spacing at each end. Step 31 locks the loose axle."
         ],
         [
           "Finn hull 7 forfra på begge nedre 9L-bjelker.",
           "Skyv den svarte 12L-akselen inn fra port 4-siden, kabelen mellom aksel og EV3.",
-          "La en halv knott stikke ut på hver side. Akselen er løs til trinn 31."
+          "La en halv hullavstand stikke ut på hver side. Akselen er løs til trinn 31."
         ],
         [
           "Отсчитайте седьмое отверстие спереди на обеих нижних балках 9L.",
           "Вставьте чёрную ось 12L со стороны порта 4, оставив кабель между осью и EV3.",
-          "Оставьте по полмодуля с каждой стороны. Закрепите свободную ось на шаге 31."
+          "Оставьте по половине шага отверстий с каждой стороны. Закрепите свободную ось на шаге 31."
         ],
         [
           "Suche an beiden unteren 9L-Balken das siebte Loch von vorn.",
           "Schiebe die schwarze 12L-Achse von Anschluss 4 her ein, Kabel zwischen Achse und EV3.",
-          "Lass je eine halbe Noppe herausragen. Schritt 31 sichert die lose Achse."
+          "Lass je einen halben Lochabstand herausragen. Schritt 31 sichert die lose Achse."
         ]
       ],
       "tags": [
@@ -3093,7 +3093,7 @@
       "text": [
         [
           "Stand the rover upright with its back towards you.",
-          "Plug in two 25 cm leads from above, left motor to B and right to C.",
+          "Plug in two 25 cm cables from above, left motor to B and right to C.",
           "Spread any twist along each loose loop, well above the wheels."
         ],
         [
