@@ -634,7 +634,7 @@ The end with ports 1–4 is the front. In steps 30–50 each parts box counts al
 
 ### Step 55
 
-1. Turn ports 1–4 towards you.
+1. This picture leaves out the front arm. Turn ports 1–4 towards you.
 2. Fit an arm without a red end on the left.
 3. Use the holes on either side of the middle hole.
 
@@ -667,8 +667,9 @@ The end with ports 1–4 is the front. In steps 30–50 each parts box counts al
 
 ### Step 58
 
-1. Fit the other arm with a red end at the rear, ports A–D.
-2. Use the holes on either side of the middle hole.
+1. This picture leaves out the arms already fitted.
+2. Fit the other arm with a red end at the rear, ports A–D.
+3. Use the holes on either side of the middle hole.
 
 ![Step 58](../../../../../studio/guides/lessons/cad-tracked/quadcopter-rear-arm.png)
 
@@ -676,8 +677,9 @@ The end with ports 1–4 is the front. In steps 30–50 each parts box counts al
 
 ### Step 59
 
-1. Fit the last arm on the right.
-2. Use the holes on either side of the middle hole.
+1. This picture leaves out the arms already fitted.
+2. Fit the last arm on the right.
+3. Use the holes on either side of the middle hole.
 
 ![Step 59](../../../../../studio/guides/lessons/cad-tracked/quadcopter-right-arm.png)
 

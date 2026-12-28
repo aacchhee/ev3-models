@@ -753,10 +753,10 @@
     },
     {
       "text": [
-        "Turn ports 1–4 towards you.\nFit an arm without a red end on the left.\nUse the holes on either side of the middle hole.",
-        "Vend portene 1–4 mot deg.\nFest en arm uten rød ende til venstre.\nBruk hullene på hver side av midthullet.",
-        "Поверните порты 1–4 к себе.\nПоставьте слева луч без красного конца.\nЗаймите отверстия по обе стороны от среднего.",
-        "Drehe die Anschlüsse 1–4 zu dir.\nSetze links einen Arm ohne rotes Ende an.\nNimm die beiden Löcher neben dem mittleren."
+        "This picture leaves out the front arm. Turn ports 1–4 towards you.\nFit an arm without a red end on the left.\nUse the holes on either side of the middle hole.",
+        "Bildet viser ikke armen foran. Vend portene 1–4 mot deg.\nFest en arm uten rød ende til venstre.\nBruk hullene på hver side av midthullet.",
+        "На рисунке нет переднего луча. Поверните порты 1–4 к себе.\nПоставьте слева луч без красного конца.\nЗаймите отверстия по обе стороны от среднего.",
+        "Das Bild zeigt den vorderen Arm nicht. Drehe die Anschlüsse 1–4 zu dir.\nSetze links einen Arm ohne rotes Ende an.\nNimm die beiden Löcher neben dem mittleren."
       ],
       "parts": {},
       "pictures": [
@@ -793,10 +793,10 @@
     },
     {
       "text": [
-        "Fit the other arm with a red end at the rear, ports A–D.\nUse the holes on either side of the middle hole.",
-        "Fest den andre armen med rød ende bak, ved portene A–D.\nBruk hullene på hver side av midthullet.",
-        "Сзади, у портов A–D, поставьте второй луч с красным концом.\nЗаймите отверстия по обе стороны от среднего.",
-        "Setze den zweiten Arm mit rotem Ende hinten an die Anschlüsse A–D.\nNimm die beiden Löcher neben dem mittleren."
+        "This picture leaves out the arms already fitted.\nFit the other arm with a red end at the rear, ports A–D.\nUse the holes on either side of the middle hole.",
+        "Bildet viser ikke armene som allerede er festet.\nFest den andre armen med rød ende bak, ved portene A–D.\nBruk hullene på hver side av midthullet.",
+        "На рисунке нет уже установленных лучей.\nСзади, у портов A–D, поставьте второй луч с красным концом.\nЗаймите отверстия по обе стороны от среднего.",
+        "Das Bild zeigt die schon befestigten Arme nicht.\nSetze den zweiten Arm mit rotem Ende hinten an die Anschlüsse A–D.\nNimm die beiden Löcher neben dem mittleren."
       ],
       "parts": {},
       "pictures": [
@@ -805,10 +805,10 @@
     },
     {
       "text": [
-        "Fit the last arm on the right.\nUse the holes on either side of the middle hole.",
-        "Fest den siste armen til høyre.\nBruk hullene på hver side av midthullet.",
-        "Поставьте последний луч справа.\nЗаймите отверстия по обе стороны от среднего.",
-        "Setze den letzten Arm rechts an.\nNimm die beiden Löcher neben dem mittleren."
+        "This picture leaves out the arms already fitted.\nFit the last arm on the right.\nUse the holes on either side of the middle hole.",
+        "Bildet viser ikke armene som allerede er festet.\nFest den siste armen til høyre.\nBruk hullene på hver side av midthullet.",
+        "На рисунке нет уже установленных лучей.\nПоставьте последний луч справа.\nЗаймите отверстия по обе стороны от среднего.",
+        "Das Bild zeigt die schon befestigten Arme nicht.\nSetze den letzten Arm rechts an.\nNimm die beiden Löcher neben dem mittleren."
       ],
       "parts": {},
       "pictures": [
