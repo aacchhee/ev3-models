@@ -5,7 +5,7 @@ from tempfile import TemporaryDirectory
 import json
 import numpy as np
 from PIL import Image, ImageDraw, ImageChops
-from parts import HERE, ROOT, assembly, plan, frames, parts, reader, tray
+from parts import HERE, ROOT, assembly, plan, frames, parts, reader, tray, check_assembly
 import draw
 import keyed_leads as lead
 import pull
@@ -119,6 +119,29 @@ def supplies(marker=True):
                           for d in (-3,3)],4))
     return items
 
+def nib_view(image):
+    """Look along a tangent to the shell at the pen, with the near cup omitted."""
+    eye = [1, 0, -.24]
+    x,y = (draw.camera(eye) @ [-40,-32,43])[:2]
+    scale = 23
+    box = (x-405/scale, y-230/scale, scale)
+    pixels,_ = draw.raster(supplies()[:2],eye,810,360,box,2)
+    panel = Image.fromarray(pixels.astype('uint8'))
+    ink = ImageDraw.Draw(panel)
+    ink.rounded_rectangle((2,2,807,357),16,outline='#26815d',width=5)
+    ink.text((152,230),'1 mm',font=draw.F(48),fill='#194b3d',anchor='mm')
+    ink.line([(244,230),(325,230)],fill='#26815d',width=4)
+    ink.line([(338,230),(391,230)],fill='#26815d',width=4)
+    ink.line([(348,222),(338,230),(348,238)],fill='#26815d',width=4)
+    ink.line([(381,222),(391,230),(381,238)],fill='#26815d',width=4)
+    # Put the inset immediately below the model, independent of the camera margins.
+    bottom = ImageChops.difference(image, Image.new('RGB', image.size, 'white')).getbbox()[3]
+    result = Image.new('RGB',(image.width,bottom+390),'white')
+    result.paste(image)
+    result.paste(panel,((image.width-panel.width)//2,bottom+22))
+    return result
+
+
 def wiring(step):
     leads = cable_parts(step)
     k = step['id']
@@ -129,6 +152,8 @@ def wiring(step):
         if k=='pattern-menu':
             leads = [(*item[:3],True) for item in leads]
     image = draw.straight(items+leads,step['eye'],1490,1120)
+    if k=='pen-height':
+        return nib_view(image)
     if not wire:
         return image
     key = step['routes'][-1]
@@ -141,11 +166,19 @@ def wiring(step):
     label.text((172,64),f"1 × {route['cm']} cm",font=draw.F(38),fill='white',anchor='mm')
     for j,(i,pose) in enumerate(zip((route['from'],1),lead.ends(route,parts))):
         axis,latch = pose[:3,2],pose[:3,1]
-        eye = axis-.7*pose[:3,0]+.76*latch
-        centre = pose[:3,3]+14*axis
+        # Show the real keyed plug just before seating. The large view shows the seated ends.
+        eye = .55*axis-.95*pose[:3,0]+.8*latch
+        if i==10:
+            eye = .91*axis-.95*pose[:3,0]+.35*latch
+        centre = pose[:3,3]+31*axis+4*latch
         x,y = (draw.camera(eye)@centre)[:2]
-        scale = 4.4
-        pixels,_ = draw.raster([(*parts[i],False),leads[-1]],eye,700,330,
+        scale = 4.6
+        code,c,_,_ = leads[-1]
+        free = (code,c,assembly.shift(*(53*axis)),True)
+        context = [(*parts[i],False)]
+        if i==10:
+            context.append((*parts[82],False))
+        pixels,_ = draw.raster(context+[free],eye,700,330,
                                  (x-350/scale,y-165/scale,scale),2)
         left = 25+j*740
         plate.paste(Image.fromarray(pixels.astype('uint8')),(left,1140))
@@ -161,6 +194,7 @@ def cover():
     return draw.straight(items+cable_parts(spec)+supplies(),spec['eye'],1500,1180)
 
 def generate():
+    check_assembly()
     parser = ArgumentParser()
     parser.add_argument('--only',help='comma-separated step numbers or stable IDs')
     parser.add_argument('--data',action='store_true')

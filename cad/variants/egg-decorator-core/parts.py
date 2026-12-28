@@ -34,3 +34,33 @@ def reader():
         counts = Counter(tray(step['refs']))
         record['parts'] = ' '.join(f'{p}-{c}:{n}' for (p, c), n in counts.items())
     return doc
+
+
+def check_assembly():
+    """Validate the split motor and the two separately built assemblies before drawing."""
+    import numpy as np
+
+    case, hub = parts[10], parts[11]
+    if case[:2] != ('99550c01', 15) or hub[:2] != ('99617c01', 4):
+        raise ValueError('Check the two components of motor C')
+    # The red hub rotates about the case's local X axis. Its cross must
+    # match the shaft as well as the 12-tooth pinion.
+    expected = case[2] @ assembly.rotation(15, 'x', [0, 0, 0])
+    if not np.allclose(hub[2], expected, atol=1e-6):
+        raise ValueError('Check the sweep hub centre and half-tooth rotation')
+    for key in (34, 33, 32):
+        pose = np.linalg.inv(hub[2]) @ parts[key][2]
+        if not np.allclose(pose[1:3, 3], 0, atol=1e-5) or not np.allclose(
+                pose[:3, :3], np.round(pose[:3, :3]), atol=1e-5):
+            raise ValueError(f'Check the alignment of sweep part {key}')
+    for frame in frames:
+        step = frame.step
+        if 'detail' in step:
+            shaft, = step['refs']
+            if shaft not in step['detail']['parts']:
+                raise ValueError(f"Missing shaft in {step['id']}")
+        if step['id'] in ('battery', 'brick-pegs', 'brick-brackets', 'brick-link'):
+            if not set(frame.before).issubset(range(1, 10)):
+                raise ValueError('Assemble the EV3 separately before joining it')
+        if step['id'] == 'brick-seat' and set(step['join']) != set(range(1, 10)):
+            raise ValueError('Attach the complete EV3 with both brackets')
