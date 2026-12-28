@@ -100,14 +100,15 @@ for s in (1, -1):
     stage('Page 30. First bent arm' if s == 1 else 'Pages 31-32. Tilted controller and second arm')
     if s == -1:
         # Page 31 seats the EV3 on the first arm. The short bent leg sets the screen angle:
-        # a 40 LDU spacing gives a 24:32 offset. Page 37 shows the raised rechargeable battery.
-        part('95646c01', white, 0, -320, 160, (-1, 0, 0, 0, .6, -.8, 0, -.8, -.6))
+        # move the black pin beside the blue tip. The blue tip now goes into hole 2.
+        # This shifts the EV3 by (0, -12, 16), clearing the battery shown on page 37.
+        part('95646c01', white, 0, -332, 176, (-1, 0, 0, 0, .6, -.8, 0, -.8, -.6))
     out = 'xyz' if s == 1 else 'XyZ'
     part(6629, black, 100*s, -120, 160, 'zXY')
     part(43093, blue, 90*s, -120, 160, out)
     # The end cross hole is square to the short leg, which rises 24 LDU over 32 LDU.
     part(43093, blue, 90*s, -256, 208, (s, 0, 0, 0, -.6, -.8*s, 0, .8, -.6*s))
-    for y, z in [(-140, 160), (-232, 176)]:
+    for y, z in [(-140, 160), (-244, 192)]:
         part(2780, black, 90*s, y, z)
 
 stage('Pages 33-36. Scoop made with eight brick separators')
@@ -153,10 +154,10 @@ for s in (-1, 1):
 stage('Page 50. Touch sensor beside the screen')
 # Page 50 inset: the short end of each 3L pin sits in the sensor, the long end crosses the beam.
 for z in (-80, -40):
-    part(6558, blue, -100, -320+.8*z, 160+.6*z, 'xyz')
-part(32523, grey, -100, -368, 124, (0, -1, 0, .6, 0, .8, -.8, 0, .6))
+    part(6558, blue, -100, -332+.8*z, 176+.6*z, 'xyz')
+part(32523, grey, -100, -380, 140, (0, -1, 0, .6, 0, .8, -.8, 0, .6))
 # PDF page 50 shows both long pins through the sensor's outer mounting holes.
-part(95648, white, -120, -368, 124, (1, 0, 0, 0, .6, .8, 0, -.8, .6))
+part(95648, white, -120, -380, 140, (1, 0, 0, 0, .6, .8, 0, -.8, .6))
 
 Path(__file__).with_name('model.ldr').write_text('\n'.join(rows) + '\n', encoding='utf-8', newline='\n')
 print(sum(row.startswith('1 ') for row in rows), 'part placements')

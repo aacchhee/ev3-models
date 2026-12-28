@@ -171,22 +171,22 @@
 1 71 -160 -40 160 0 1 0 0 0 1 1 0 0 32524.dat
 1 71 160 -40 160 0 1 0 0 0 1 1 0 0 32524.dat
 0 STEP
-0 // Step 37. Push a blue axle pin into each end hole of a black bent beam, cross end first. Push a black pin into the second hole from the lower end and another into the first hole above the bend.
+0 // Step 37. Push a blue axle pin into each end of a black bent beam, cross end first. From the same side, push a black pin into the hole beside each blue pin. The two upper pins must be neighbours to clear the battery.
 1 0 100 -120 160 0 -1 0 0 0 -1 1 0 0 6629.dat
 1 1 90 -120 160 1 0 0 0 1 0 0 0 1 43093.dat
 1 1 90 -256 208 1 0 0 0 -0.6 -0.8 0 0.8 -0.6 43093.dat
 1 0 90 -140 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 -232 176 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -244 192 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Step 39. Put the batteries into the EV3 first. Later the lid is covered. Press it onto the two upper pins of the arm, with the USB side against the arm. Use the first and the third hole of the short row next to ports 1 to 4, counted from the screen side.
-1 15 0 -320 160 -1 0 0 0 0.6 -0.8 0 -0.8 -0.6 95646c01.dat
+0 // Step 39. Fit the rechargeable pack or six AA cells and lid. Use holes 2 and 3 beside ports 1–4, counting from the screen. Slide the EV3 on from the left, USB side first, while a helper supports it until step 41.
+1 15 0 -332 176 -1 0 0 0 0.6 -0.8 0 -0.8 -0.6 95646c01.dat
 0 STEP
-0 // Step 40. Build the second arm as a mirror image. Leave the model standing on the table. Until the next step only one arm holds the EV3.
+0 // Step 40. Build a mirror image of the first arm. Keep each black pin next to a blue one. Keep the robot on the table. Only one arm holds the EV3 for now.
 1 0 -100 -120 160 0 -1 0 0 0 -1 1 0 0 6629.dat
 1 1 -90 -120 160 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 1 -90 -256 208 -1 0 0 0 -0.6 0.8 0 0.8 0.6 43093.dat
 1 0 -90 -140 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 -232 176 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -244 192 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
 0 // Step 42. Build a scoop. Hold a grey 16-stud brick with the studs down.
 1 71 0 10 180 -1 0 0 0 -1 0 0 0 1 3703.dat
@@ -204,10 +204,10 @@
 0 // Step 44. Press a second 16-stud brick on top, also with the studs down.
 1 71 0 -30 180 -1 0 0 0 -1 0 0 0 1 3703.dat
 0 STEP
-0 // Step 46. Turn the model upside down and hold it. It does not stand on its own. From behind, push a 16-stud brick onto the rear ends of the two blue pins that hold the scoop: second hole from each end. Its studs point the same way as the studs of the scoop.
+0 // Step 46. Hold the robot upside down so it cannot tip over. From behind, push a 16-stud brick onto the two blue scoop pins using the second hole from each end. Its studs point the same way as the studs of the scoop.
 1 71 0 10 140 -1 0 0 0 -1 0 0 0 1 3703.dat
 0 STEP
-0 // Step 47. Push two black pins into the outermost holes of this brick.
+0 // Step 47. From behind, push two black pins into the outermost holes of this brick.
 1 0 -140 0 130 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 140 0 130 0 0 -1 0 1 0 1 0 0 2780.dat
 0 STEP
@@ -228,7 +228,7 @@
 0 // Step 52. Press the 6 × 12 plate over the weights and the four small plates.
 1 71 0 26 130 -1 0 0 0 -1 0 0 0 1 3028.dat
 0 STEP
-0 // Step 53. Push the long black 10L axle into the red hub of the left motor. Push on until it is through the hub of the motor in the middle too. Does it stop? Turn a red hub a little.
+0 // Step 53. From outside, push the black 10L axle through the left motor hub and into the middle one. Turn a red hub slightly if the axle stops. Leave 16 mm outside the left hub.
 1 0 -70 0 0 1 0 0 0 1 0 0 0 1 3737.dat
 0 STEP
 0 // Step 54. Push the grey 5L axle into the hub of the right motor. Each axle must stick out 16 mm on the outside. The wheels go there.
@@ -263,7 +263,7 @@
 1 15 120 -200 140 0 -1 0 -1 0 0 0 0 -1 95652.dat
 0 STEP
 0 // Step 64. Push two long blue pins, short end first, into the outer holes of the touch sensor. Slide a grey 3-hole beam onto the pins.
-1 1 -100 -384 112 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 -100 -352 136 1 0 0 0 1 0 0 0 1 6558.dat
-1 71 -100 -368 124 0 -1 0 0.6 0 0.8 -0.8 0 0.6 32523.dat
-1 15 -120 -368 124 1 0 0 0 0.6 0.8 0 -0.8 0.6 95648.dat
+1 1 -100 -396 128 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -100 -364 152 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -100 -380 140 0 -1 0 0.6 0 0.8 -0.8 0 0.6 32523.dat
+1 15 -120 -380 140 1 0 0 0 0.6 0.8 0 -0.8 0.6 95648.dat
