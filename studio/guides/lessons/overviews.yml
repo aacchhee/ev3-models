@@ -5,7 +5,7 @@
 cor3:
   - ["You build three tools for the front and swap them: a collector, forks and a hook.","Du bygger tre verktøy til fronten og bytter mellom dem: en samler, gafler og en krok.","Вы соберёте три насадки для передней части и будете их менять: сборщик, вилки и крюк.","Du baust drei Werkzeuge für vorn und tauschst sie: einen Sammler, Gabeln und einen Haken."]
   - ["The medium motor tips the tool down and up again through gears.","Den mellomstore motoren vipper verktøyet ned og opp igjen med tannhjul.","Средний мотор через шестерни опускает и поднимает насадку.","Der mittlere Motor kippt das Werkzeug über Zahnräder nach unten und wieder hoch."]
-  - ["Up front, one sensor feels walls and another reads the floor.","Foran kjenner én sensor vegger, og en annen leser gulvet.","Спереди один датчик чувствует стены, а другой смотрит на пол.","Vorn fühlt ein Sensor Wände, ein anderer liest den Boden."]
+  - ["At the front, one sensor feels low obstacles and another reads the floor.","Foran kjenner én sensor lave hindringer, og en annen leser gulvet.","Спереди один датчик чувствует низкие препятствия, а другой смотрит на пол.","Vorn fühlt ein Sensor niedrige Hindernisse, ein anderer liest den Boden."]
   - ["It turns on the spot, because a steel ball holds up the back.","Den snur på stedet fordi en stålkule bærer bakenden.","Он разворачивается на месте: сзади его держит стальной шарик.","Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel."]
 homi3:
   - ["Rails all the way round protect the wheels from bumps.","Skinner hele veien rundt beskytter hjulene mot støt.","Рама со всех сторон защищает колёса от ударов.","Schienen rundherum schützen die Räder vor Stößen."]
