@@ -12,6 +12,7 @@ import numpy as np
 import audit_geometry as g
 
 VOLUME = 700  # LDU3. Below this, parts that only touch or are drawn a bit too close.
+COLLAR = 100  # LDU3 shared by a pin and a part when its collar lies in the hole.
 TRACK = re.compile(r'Chain Tread|Link Tread|Caterpillar Track|Track Link', re.I)
 # Parts that bend, or that the model shows in one of many shapes, and loose game pieces.
 FLEXIBLE = re.compile(r'Rubber|\bBelt\b|String|\bThread\b|Hose|Cable(?! Clip)|Flex|\bTread\b|Track|Ty[ir]e\b|Elastic|\bNet\b|'
@@ -170,6 +171,27 @@ def wall_faults(R):
             reach = [e @ along for e in ends]
             if min(reach) < -2 and max(reach) > 2 and all(np.linalg.norm(e - r * along) < 1 for e, r in zip(ends, reach)):
                 out.append(('FAULT', max(step, other), f'{ident(R, a)} x {ident(R, j)}: the axle runs through the wall in the middle of the joiner'))
+    return out
+
+
+def collar_faults(R):
+    """The collar of a pin rests on the face of a hole. Inside one, the pin is drawn at the wrong depth.
+
+    Such a pin shares only about 250 LDU3 with the part, far below VOLUME, so look at the collar itself.
+    """
+    from joints import joints
+    index = {r[0]: i for i, r in enumerate(R)}
+    out = []
+    for j in joints(R):
+        collars = [(m.start() + m.end()) / 2 for m in re.finditer('c+', j['k'])]
+        for h in j['holes']:
+            a, b = index[j['male']], index[h['hole']]
+            if g.lib.male(R[b][2] + '.dat') or not any(h['lo'] + 1.5 < c < h['hi'] - 1.5 for c in collars):
+                continue
+            # The library reads the holes of thin beams and some gears longer than they are.
+            shared = g.shared((R[a][2], R[a][4]), (R[b][2], R[b][4]))
+            if shared and shared[0] >= COLLAR:
+                out.append(('FAULT', max(R[a][1], R[b][1]), f'{ident(R, a)} x {ident(R, b)}: the collar of the pin lies inside the hole'))
     return out
 
 
@@ -349,6 +371,7 @@ def check_joints(path, volume=True):
     R = rows(path)
     found, known = connection_faults(R, path)
     found += wall_faults(R)
+    found += collar_faults(R)
     found += graph_faults(R, path)
     if volume:
         found += volume_faults(R)

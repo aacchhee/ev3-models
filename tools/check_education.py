@@ -75,7 +75,7 @@ def check_leads(label, plan):
     # conceal a swap between the short sensor and long drive leads.
     needed = {
         "driving-base": {"left-cable": [35, 1], "right-cable": [35, 1]},
-        "color-down": {"color-down-wire": [25, 1]},
+        "color-down": {"color-down-plug": [25, 1]},
         "color-front": {"color-front-plug": [25, 1]},
         "touch": {"touch-plug": [25, 1]},
         "ultrasonic": {"ultrasonic-under": [25, 1]},

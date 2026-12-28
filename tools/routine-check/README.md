@@ -25,7 +25,7 @@ parts. Part shapes are cached in the system temp folder (`EV3_CHECK_CACHE` moves
 
 | Check | FAULT | LOOK |
 |---|---|---|
-| 1 joints | pin or axle in no hole, round end in a cross hole, pin through plastic, crooked or overlapping holes, floating parts, an axle through the wall of a straight joiner (59443, 6538), shared volume from 700 LDU³ | a beam or panel held on one pin line, the EV3 only clashing with one battery, flexible parts |
+| 1 joints | pin or axle in no hole, round end in a cross hole, pin through plastic, crooked or overlapping holes, floating parts, an axle through the wall of a straight joiner (59443, 6538), a pin collar inside a hole, shared volume from 700 LDU³ | a beam or panel held on one pin line, the EV3 only clashing with one battery, flexible parts |
 | 2 insertion | a new part has no straight way to its place | only while earlier steps are loose, only if built apart, only with the rechargeable battery, tilted or flexible parts (often false) |
 | 3 hole names | | "holes 3 and 5" in the English text fits no beam joined in that step |
 | 4 counts | a part twice in one place, parts box differs from the model, sets do not hold the parts | only colour or mould differs, at most two pins short, set list incomplete (45560) |
