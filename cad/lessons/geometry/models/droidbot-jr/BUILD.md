@@ -2166,19 +2166,27 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 **EN**
 
-1. Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+1. Press the two tabs beside the loudspeaker and take the battery lid off.
+2. Put in six new AA batteries, or the rechargeable battery.
+3. Put the lid back on. The rechargeable battery needs no lid.
 
 **NB**
 
-1. Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+1. Klem på de to tappene ved høyttaleren, og ta batterilokket av.
+2. Sett i seks nye AA-batterier eller det oppladbare batteriet.
+3. Sett lokket på igjen. Det oppladbare batteriet trenger ikke lokk.
 
 **RU**
 
-1. Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+1. Нажмите на два язычка у динамика и снимите крышку батарейного отсека.
+2. Вставьте шесть новых батареек AA или аккумулятор.
+3. Верните крышку на место. Аккумулятору крышка не нужна.
 
 **DE**
 
-1. Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+1. Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.
+2. Setze sechs neue AA-Batterien oder den Akku ein.
+3. Setze den Deckel wieder auf. Der Akku braucht keinen Deckel.
 
 ### 86
 
