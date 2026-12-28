@@ -130,6 +130,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 8](steps/robodoz3r-08.png)
 
+![ROBODOZ3R · 8a](steps/robodoz3r-08a.png)
+
 ## 9 / 118
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=7) · 2 × `32184:4` · 1 × `43093:1` · 2 × `4519:71`
@@ -146,6 +148,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 9a](steps/robodoz3r-09a.png)
 
+![ROBODOZ3R · 9b](steps/robodoz3r-09b.png)
+
 ## 10 / 118
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=7) · 2 × `43093:1` · 1 × `87408:0`
@@ -159,6 +163,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 **DE** · Stecke hinten in die schwarze Gabel zwei blaue Achsstifte, je einen neben das mittlere Loch, Kreuzende zuerst. Schiebe die Gabel über die Achse und drücke sie fest an den Motor.
 
 ![ROBODOZ3R · 10](steps/robodoz3r-10.png)
+
+![ROBODOZ3R · 10a](steps/robodoz3r-10a.png)
 
 ## 11 / 118
 
@@ -203,6 +209,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 **DE** · Stecke in das Endloch jedes roten Blocks einen grauen Kugelstift. Drücke die Blöcke auf die Achse, beide senkrecht, Kugeln oben und außen. Drehe die Motorachse etwas, wenn die Zähne nicht passen.
 
 ![ROBODOZ3R · 13](steps/robodoz3r-13.png)
+
+![ROBODOZ3R · 13a](steps/robodoz3r-13a.png)
 
 ## 14 / 118
 
@@ -472,6 +480,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 31](steps/robodoz3r-31.png)
 
+![ROBODOZ3R · 31a](steps/robodoz3r-31a.png)
+
 ## 32 / 118
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=20) · 1 × `32184:4`
@@ -516,6 +526,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 34](steps/robodoz3r-34.png)
 
+![ROBODOZ3R · 34a](steps/robodoz3r-34a.png)
+
 ## 35 / 118
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=21) · 1 × `32526:0` · 1 × `43093:1` · 1 × `6558:1`
@@ -543,6 +555,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe den Sensor wieder um. Befestige den zweiten doppelt gebogenen Träger mit zwei schwarzen Stiften spiegelverkehrt.
 
 ![ROBODOZ3R · 36](steps/robodoz3r-36.png)
+
+![ROBODOZ3R · 36a](steps/robodoz3r-36a.png)
 
 ## 37 / 118
 
@@ -731,6 +745,8 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 **DE** · Baue das Auspuffrohr aus zwei grauen Hülsen, drei schwarzen Stiften und einer grauen Felge. Stecke es in das runde Loch der weißen Verkleidung auf dieser Seite.
 
 ![ROBODOZ3R · 49](steps/robodoz3r-49.png)
+
+![ROBODOZ3R · 49a](steps/robodoz3r-49a.png)
 
 ## 50 / 118
 

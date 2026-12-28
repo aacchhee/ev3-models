@@ -189,7 +189,8 @@
     "4519-71": 1
    },
    "pictures": [
-    "steps/robodoz3r-08.png"
+    "steps/robodoz3r-08.png",
+    "steps/robodoz3r-08a.png"
    ]
   },
   {
@@ -210,7 +211,8 @@
    },
    "pictures": [
     "steps/robodoz3r-09.png",
-    "steps/robodoz3r-09a.png"
+    "steps/robodoz3r-09a.png",
+    "steps/robodoz3r-09b.png"
    ]
   },
   {
@@ -229,7 +231,8 @@
     "87408-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-10.png"
+    "steps/robodoz3r-10.png",
+    "steps/robodoz3r-10a.png"
    ]
   },
   {
@@ -286,7 +289,8 @@
     "32184-4": 2
    },
    "pictures": [
-    "steps/robodoz3r-13.png"
+    "steps/robodoz3r-13.png",
+    "steps/robodoz3r-13a.png"
    ]
   },
   {
@@ -625,7 +629,8 @@
     "44294-71": 1
    },
    "pictures": [
-    "steps/robodoz3r-31.png"
+    "steps/robodoz3r-31.png",
+    "steps/robodoz3r-31a.png"
    ]
   },
   {
@@ -682,7 +687,8 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-34.png"
+    "steps/robodoz3r-34.png",
+    "steps/robodoz3r-34a.png"
    ]
   },
   {
@@ -721,7 +727,8 @@
     "32009-0": 1
    },
    "pictures": [
-    "steps/robodoz3r-36.png"
+    "steps/robodoz3r-36.png",
+    "steps/robodoz3r-36a.png"
    ]
   },
   {
@@ -972,7 +979,8 @@
     "62462-71": 2
    },
    "pictures": [
-    "steps/robodoz3r-49.png"
+    "steps/robodoz3r-49.png",
+    "steps/robodoz3r-49a.png"
    ]
   },
   {

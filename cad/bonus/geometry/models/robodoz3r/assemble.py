@@ -1623,6 +1623,10 @@ for n, eye in {7: FRONT_RIGHT, 14: [.2,-1,.6], 23: FRONT_RIGHT, 29: FRONT_RIGHT,
                84: [-.4,-.6,1], 85: [.56,.62,-.56], 99: [.4,-.6,1], 100: [-.56,.62,-.56]}.items():
     also(n, eye)
 PULL['50a'] = PULL['50'][::2]  # Only the axle on the near side.
+# The exhaust once more from below, leaning, with all six parts apart, to show the holes at the lower ends.
+exhaust = range(136, 142)
+DETAILS[49] = [([1,.7,.45,1,0,0], range(0), exhaust.start, exhaust.stop)]
+PULL['49a'] = [([i+1], (0,-42*k,0)) for k,i in enumerate(exhaust) if k]
 # How far an axle goes in, cut open along it: the axle and the parts around it, the hindmost first.
 UP, SIDE = [0,-1,0], [1,0,0]
 SECTIONS = {step: [dict(axis=axis, show=show, eye=eye, width=110)] for step,axis,show,eye in (
@@ -1630,5 +1634,6 @@ SECTIONS = {step: [dict(axis=axis, show=show, eye=eye, width=110)] for step,axis
     (52, 148, [145,149,150,151], UP), (56, 164, [161], UP), (68, 197, [195], UP), (72, 210, [202,208], UP),
     (75, 211, [205,209,145], UP), (79, 225, [226,227], UP), (94, 295, [296,297], UP), (82, 231, [215,232,233], UP), (83, 235, [234,236,237], UP),
     (89, 278, [275,279,280,281], UP), (97, 301, [285,302,303], UP), (98, 305, [304,306,307], UP))}
-# The big unit goes back on in one move. Its pins and holes show in step 60.
-UNSEEN = {118: dict(hole=2, pin=2)}
+# The circle on the rim in step 49 shows, but its raised middle covers half of what the check looks for.
+# The big unit in step 118 goes back on in one move. Its pins and holes show in step 60.
+UNSEEN = {49: dict(hole=1), 118: dict(hole=2, pin=2)}

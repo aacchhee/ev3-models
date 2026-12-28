@@ -81,7 +81,8 @@
     "Вставьте в крайнее отверстие красного блока синий осевой штифт крестообразным концом.\nВ другое крайнее отверстие вставьте серую ось 3L до середины.\nНаденьте на ось второй красный блок.\nВставьте штифт и ось справа в два крайних отверстия под мотором, ось ближе к красной ступице.",
     "Stecke einen blauen Achsstift mit dem Kreuzende in ein Endloch eines roten Blocks.\nSchiebe eine graue 3L-Achse bis zur Mitte durch das andere Endloch.\nSchiebe einen zweiten roten Block auf die Achse.\nDrücke Stift und Achse rechts in die beiden äußeren Löcher unter dem Motor, die Achse näher an der roten Nabe."
    ],
-   "parts": "32184-4:2 43093-1:1 4519-71:1"
+   "parts": "32184-4:2 43093-1:1 4519-71:1",
+   "detail": 1
   },
   {
    "text": [
@@ -91,7 +92,7 @@
     "Drehe den Motor auf die andere Seite.\nBaue eine zweite Einheit aus zwei roten Blöcken, einem blauen Achsstift und einer grauen 3L-Achse und befestige sie genauso.\nStecke eine graue 3L-Achse in die rote Nabe.\nZwei Löcher davon schauen noch heraus."
    ],
    "parts": "32184-4:2 43093-1:1 4519-71:2",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -100,7 +101,8 @@
     "Вставьте сзади в чёрную вилку два синих осевых штифта крестообразным концом, по одному с каждой стороны от среднего отверстия.\nНаденьте вилку на ось и плотно прижмите к мотору.",
     "Stecke hinten in die schwarze Gabel zwei blaue Achsstifte, je einen neben das mittlere Loch, Kreuzende zuerst.\nSchiebe die Gabel über die Achse und drücke sie fest an den Motor."
    ],
-   "parts": "43093-1:2 87408-0:1"
+   "parts": "43093-1:2 87408-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -128,7 +130,8 @@
     "Вставьте в крайнее отверстие каждого красного блока серый шаровой штифт.\nНаденьте блоки на ось вертикально, шарами вверх и наружу.\nЕсли зубья не сходятся, немного поверните ось мотора.",
     "Stecke in das Endloch jedes roten Blocks einen grauen Kugelstift.\nDrücke die Blöcke auf die Achse, beide senkrecht, Kugeln oben und außen.\nDrehe die Motorachse etwas, wenn die Zähne nicht passen."
    ],
-   "parts": "2736-71:2 32184-4:2"
+   "parts": "2736-71:2 32184-4:2",
+   "detail": 1
   },
   {
    "text": [
@@ -298,7 +301,8 @@
     "Проденьте серую ось 7L через крайнее отверстие красного блока.\nДругое крайнее отверстие наденьте на ось 5L.\nОсь 7L лежит с ближней к вам стороны.",
     "Schiebe eine graue 7L-Achse durch das Endloch eines roten Blocks.\nSchiebe das andere Endloch auf die 5L-Achse.\nDie 7L-Achse liegt auf der Seite, die dir am nächsten ist."
    ],
-   "parts": "32184-4:1 44294-71:1"
+   "parts": "32184-4:1 44294-71:1",
+   "detail": 1
   },
   {
    "text": [
@@ -326,7 +330,8 @@
     "Переверните датчик в обычное положение, передней стороной к себе.\nСчитайте отверстия балки с двойным изгибом от заднего конца: чёрный штифт вставьте в отверстие 4, ещё один в среднее отверстие переднего плеча.\nОтверстие 2 наденьте на красный штифт оси 5L.",
     "Drehe den Sensor richtig herum, die Vorderseite zu dir.\nZähle die Löcher eines doppelt gebogenen Trägers vom hinteren Ende: Ein schwarzer Stift kommt in Loch 4, ein anderer in das mittlere Loch des vorderen Schenkels.\nSchiebe Loch 2 auf den roten Stift der 5L-Achse."
    ],
-   "parts": "2780-0:2 32009-0:1"
+   "parts": "2780-0:2 32009-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -344,7 +349,8 @@
     "Снова поверните датчик.\nЗеркально установите вторую балку с двойным изгибом и двумя чёрными штифтами.",
     "Drehe den Sensor wieder um.\nBefestige den zweiten doppelt gebogenen Träger mit zwei schwarzen Stiften spiegelverkehrt."
    ],
-   "parts": "2780-0:2 32009-0:1"
+   "parts": "2780-0:2 32009-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -464,7 +470,8 @@
     "Соберите выхлопную трубу из двух серых трубок, трёх чёрных штифтов и серого обода.\nВставьте её в круглое отверстие белой панели с этой стороны.",
     "Baue das Auspuffrohr aus zwei grauen Hülsen, drei schwarzen Stiften und einer grauen Felge.\nStecke es in das runde Loch der weißen Verkleidung auf dieser Seite."
    ],
-   "parts": "2780-0:3 42610-71:1 62462-71:2"
+   "parts": "2780-0:3 42610-71:1 62462-71:2",
+   "detail": 1
   },
   {
    "text": [
