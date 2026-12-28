@@ -92,7 +92,7 @@ def check_arm(a, rows, i):
     """Return one arm to the front pose and follow its loose parts into place."""
     rotation = np.linalg.matrix_power([[0,0,1],[0,1,0],[-1,0,0]],i//30)
     local = {k:a[k+i]@rotation for k in range(40,70)}
-    out = np.array([1.,0,0])
+    out = np.array([-1.,0,0])
     # The rotor wheel goes in from the open side while the closing beam is off. It ends
     # flush against the lower guide, so start a hair below.
     for key in range(40,59):
@@ -105,16 +105,17 @@ def check_arm(a, rows, i):
                 continue
             require(clear_path(local[part]+.05*out,local[key],108*out),
                     f'{part+i} meets {key+i} on the way in')
-    # A seated 1:1 pair touches in the drawing. The outward knob must pass freely between
-    # the two knobs of the other wheel once it is 0.2 mm slimmer all round.
-    hub = np.array([0,-60,-400])
-    knob = local[60].reshape(-1,3,3)-hub
-    knob = knob[(knob[:,:,0] > 10).all(1)]
-    require(np.allclose(np.abs(knob).max((0,1)),[30,7,8],atol=.01),'Recheck the knob size')
-    slim = (knob-[22,0,0])*(1-.5/8)+[22,0,0]+hub
-    require(clear_path(local[64],slim.reshape(-1,3),108*out),f'Knob wheels jam at {60+i}')
+    # A seated 1:1 pair touches in the drawing. The top knob must pass freely between
+    # two knobs of the rotor wheel once it is 0.2 mm slimmer all round.
+    hub = np.array([-20,-40,-400])
+    wheel = local[64].reshape(-1,3,3)-hub
+    top = (wheel[:,:,1] < -10).all(1)
+    require(np.allclose(np.abs(wheel[top]).max((0,1)),[7,30,8],atol=.01),'Recheck the knob size')
+    slim = (wheel[top]+[0,22,0])*(1-.5/8)-[0,22,0]
+    for shape in (wheel[~top],slim):
+        require(clear_path((shape+hub).reshape(-1,3),local[60],108*out),f'Knob wheels jam at {60+i}')
     # Seated axle cross, knob pair, idler, and both gears in the arm's face-on view.
-    for key,angle in ((51,0),(63,45),(64,45),(66,22.5),(67,22.5),(68,45),(69,0)):
+    for key,angle in ((51,0),(63,0),(64,0),(66,22.5),(67,22.5),(68,0),(69,0)):
         basis = rotation.T @ np.reshape(rows[key+i][3],(3,3))
         column = basis[:,2] if key in (51,63,66) else basis[:,0]
         got = np.degrees(np.arctan2(column[1],column[2]))
@@ -185,7 +186,7 @@ def check(archive):
     require(sequence.index('motor-frame') == 29 and sequence.index('finished-arm') == 50,
             'Correct the step numbers in the captions and introductions')
     close = next(f for f in frames if f.step['id']=='close')
-    require(close.pull==[[[64,63,65,68,66,67],[108,0,0]]], 'Recheck the closing path')
+    require(close.pull==[[[64,63,65,68,66,67],[-108,0,0]]], 'Recheck the closing path')
     shafts = []
     radii = []
     for number,wall in enumerate((18,2,21,25)):
@@ -203,19 +204,28 @@ def check(archive):
         for centre,teeth in [(drive,40),(out,8)]:
             # 1 mm gear module, 2.5 LDU/mm. Two external meshes preserve direction.
             require(np.isclose(np.linalg.norm(centre-idler),1.25*(teeth+8)),'Incorrect pitch')
-        # In the closing view one knob on the vertical axle points towards
-        # the other wheel, whose knobs straddle it at 45 degrees.
+        # Looking outwards the authors have the red bracket on the left and the gears on the
+        # right, PDF pages 18-42. Here +Y is down.
         upright = (p(65)-p(52))/80
         vertical = np.array([0,1,0])
+        outward = (p(40)-p(45))/np.linalg.norm((p(40)-p(45))[[0,2]])*[1,0,1]
+        require(np.allclose(upright,np.cross(outward,-vertical)) and
+                np.allclose(p(48)-p(40),-20*upright-60*outward-60*vertical),'Arm is mirrored')
         require(np.allclose(p(64)-p(60),20*upright+20*vertical),'Knob centres')
         require(np.allclose(p(63)-p(65),-20*vertical),'Centre the short axle')
         gap = (a[65+i]@upright).min()-(a[64+i]@upright).max()
         require(abs(gap)<.05,'Wheel must sit against the closing beam')
         knob = lambda n: np.reshape(rows[n+i][3],(3,3))[:,:2]
-        require(np.isclose(np.max(abs(upright@knob(60))),1),'Knob must face open side')
-        require(np.allclose(abs(vertical@knob(64)),2**-.5),'Diagonal knobs required')
+        # Page 26. The top knob of the closing wheel stands between two knobs of the rotor wheel.
+        require(np.allclose(abs(upright@knob(60)),2**-.5),'A gap must face the open side')
+        require(np.isclose(np.max(abs(vertical@knob(64))),1),'One knob must point up')
         require(np.allclose((p(61)+p(62))[[0,2]],2*p(59)[[0,2]]),'Off-centre blades')
-        require(np.allclose(np.array(rows[61+i][3])[::3],-np.array(rows[62+i][3])[::3]),'Blade direction')
+        # Page 42. The upper long leg rests between the centre and the gears. Seen from
+        # above, both tips bend clockwise.
+        for key,turn in ((62,1),(61,-1)):
+            bend,_,leg = np.reshape(rows[key+i][3],(3,3)).T*turn
+            require(np.allclose(leg*2**.5,upright-outward) and
+                    np.allclose(bend*2**.5,-upright-outward),'Blade direction')
         shafts.append(p(59)[[0,2]])
         blades = np.vstack([a[61+i],a[62+i]])
         radii.append(np.linalg.norm(blades[:,[0,2]]-shafts[-1],axis=1).max())

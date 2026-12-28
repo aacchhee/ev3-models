@@ -4057,7 +4057,7 @@ quadcopter:
           plate: quadcopter-rotor-shaft
           tray: 32072-0:4 32073-71:4
           hint: quadFour
-          text: ["Hold a knob wheel flat under the guides, one knob pointing straight away from the beam.\nPush the 5L axle down until it is flush under the wheel.\nLeave 2L above the guides.", "Hold et knasthjul flatt under føringene med én knast rett ut fra bjelken.\nSkyv 5L-akselen ned til den er i flukt med undersiden av hjulet.\nLa 2L stå over føringene.", "Держите кулачковое колесо плашмя под направляющими, один кулачок прямо от балки.\nВставьте ось 5L сверху заподлицо с низом колеса.\nОставьте 2L над направляющими.", "Halte ein Knopfrad flach unter die Führungen, ein Knopf zeigt gerade vom Balken weg.\nSchiebe die 5L-Achse von oben ein, bis sie unten am Rad bündig ist.\nOben bleiben 2L frei."]
+          text: ["Hold a knob wheel flat under the guides, the gap between two knobs pointing straight away from the beam.\nPush the 5L axle down until it is flush under the wheel.\nLeave 2L above the guides.", "Hold et knasthjul flatt under føringene, med åpningen mellom to knaster rett ut fra bjelken.\nSkyv 5L-akselen ned til den er i flukt med undersiden av hjulet.\nLa 2L stå over føringene.", "Держите кулачковое колесо плашмя под направляющими, промежуток между двумя кулачками прямо от балки.\nВставьте ось 5L сверху заподлицо с низом колеса.\nОставьте 2L над направляющими.", "Halte ein Knopfrad flach unter die Führungen, die Lücke zwischen zwei Knöpfen zeigt gerade vom Balken weg.\nSchiebe die 5L-Achse von oben ein, bis sie unten am Rad bündig ist.\nOben bleiben 2L frei."]
         - page: 25
           plate: quadcopter-rotor
           tray: 6629-0:4
@@ -4096,7 +4096,7 @@ quadcopter:
         - page: 27
           plate: quadcopter-close
           hint: added
-          text: ["Turn the loose wheel until its four knobs form an X.\nSlide the beam onto the 6L axle and both blue pins.\nPress it flush.", "Drei det løse hjulet til de fire knastene danner en X.\nSkyv bjelken inn på 6L-akselen og begge blå pinner.\nTrykk den helt inn.", "Поверните свободное колесо, чтобы четыре кулачка образовали X.\nНаденьте балку на ось 6L и оба синих штифта.\nПрижмите до упора.", "Drehe das lose Rad, bis die vier Knöpfe ein X bilden.\nSchiebe den Balken auf die 6L-Achse und beide blauen Stifte.\nDrücke ihn ganz an."]
+          text: ["Turn the loose wheel until one knob points straight up.\nSlide the beam onto the 6L axle and both blue pins.\nPress it flush.", "Drei det løse hjulet til én knast peker rett opp.\nSkyv bjelken inn på 6L-akselen og begge blå pinner.\nTrykk den helt inn.", "Поверните свободное колесо, чтобы один кулачок смотрел прямо вверх.\nНаденьте балку на ось 6L и оба синих штифта.\nПрижмите до упора.", "Drehe das lose Rad, bis ein Knopf gerade nach oben zeigt.\nSchiebe den Balken auf die 6L-Achse und beide blauen Stifte.\nDrücke ihn ganz an."]
         - page: 29
           plate: quadcopter-large-gear
           tray: 3649-71:4

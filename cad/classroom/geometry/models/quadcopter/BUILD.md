@@ -469,7 +469,7 @@ The end with ports 1–4 is the front. In steps 30–50 each parts box counts al
 
 ### Step 41
 
-1. Hold a knob wheel flat under the guides, one knob pointing straight away from the beam.
+1. Hold a knob wheel flat under the guides, the gap between two knobs pointing straight away from the beam.
 2. Push the 5L axle down until it is flush under the wheel.
 3. Leave 2L above the guides.
 
@@ -568,7 +568,7 @@ The end with ports 1–4 is the front. In steps 30–50 each parts box counts al
 
 ### Step 49
 
-1. Turn the loose wheel until its four knobs form an X.
+1. Turn the loose wheel until one knob points straight up.
 2. Slide the beam onto the 6L axle and both blue pins.
 3. Press it flush.
 

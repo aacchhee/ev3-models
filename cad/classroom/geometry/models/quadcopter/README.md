@@ -30,10 +30,13 @@ beams (40490), one 5 × 7 frame (64179), four connectors (32034), four knob whee
   no tools and no helper.
 * The end with ports 1–4 is the front. Step 15 says so in the guide.
 * Steps 30–51 build one arm. The parts boxes there count all four arms.
+* Seen from the EV3 along any arm, the red bracket is on the left and the gears are on
+  the right. The blades rest diagonally with their tips bent clockwise from above, as on
+  PDF page 42.
 * The knob wheel on the 3L axle sits against the closing beam, as on PDF pages 26–28.
   Steps 44–48 build that beam on the table with its wheel and both small gears. Step 49
-  slides it on. One knob of the rotor wheel then stands between two knobs of the
-  other wheel. LDraw draws the seated pair touching by up to 0.12 mm on each side.
+  slides it on. Its top knob then stands between two knobs of the rotor wheel.
+  LDraw draws the seated pair touching by up to 0.12 mm on each side.
   check_build.py follows the wheel along its whole way in.
 * The 40-tooth gear only slides on when its teeth meet the gaps of the small gear.
   Turning the red motor hub by up to half a tooth, 4.5°, lines them up. Nothing
