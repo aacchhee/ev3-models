@@ -21,7 +21,7 @@ compact-bot:
   axles:
     - ["Use the 2 dark tan 3L axles with studs (6587) from 45544 for battery access.", "Bruk de 2 mørkebeige 3L-akslingene med knott (6587) fra 45544 for å komme til batteriene.", "Для доступа к батарейкам используйте 2 тёмно-бежевые оси 3L с шипом (6587) из 45544.", "Verwende für den Batteriewechsel die 2 dunkelbeigen 3L-Achsen mit Noppe (6587) aus 45544."]
   options:
-    - ["1 gyro sensor (99380) from 45544 or the red spacer (32523) shown in step 38.", "1 gyrosensor (99380) fra 45544 eller det røde avstandsstykket (32523) i trinn 38.", "1 гироскоп (99380) из 45544 или красная проставка (32523) из шага 38.", "1 Gyrosensor (99380) aus 45544 oder das rote Distanzstück (32523) aus Schritt 38."]
+    - ["1 gyro sensor (99380) from 45544 or the red spacer (32523) shown in step 38.", "1 gyrosensor (99380) fra 45544 eller det røde avstandsstykket (32523) i trinn 38.", "1 гироскоп (99380) из 45544 или красная проставка (32523) из шага 38.", "1 Gyrosensor (99380) aus 45544 oder der rote Abstandhalter (32523) aus Schritt 38."]
   details:
     - ["Core 45544 and Home 31313 both include the large motor.", "Både 45544 og 31313 har den store motoren.", "Большой мотор есть в наборах 45544 и 31313.", "Den großen Motor gibt es in 45544 und 31313."]
 cor3:

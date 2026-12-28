@@ -46,7 +46,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **Achsen** · Verwende für den Batteriewechsel die 2 dunkelbeigen 3L-Achsen mit Noppe (6587) aus 45544.
 
-**Optionen** · 1 Gyrosensor (99380) aus 45544 oder das rote Distanzstück (32523) aus Schritt 38.
+**Optionen** · 1 Gyrosensor (99380) aus 45544 oder der rote Abstandhalter (32523) aus Schritt 38.
 
 **Details zu den Teilen** · Den großen Motor gibt es in 45544 und 31313.
 
@@ -219,7 +219,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **RU**
 
 1. С левой стороны робота вставьте ось 3L в заднее отверстие блока.
-2. Поверните ось, чтобы она вошла в крестообразное отверстие крепления мотора.
+2. Поверните ось, чтобы она вошла в крестообразное отверстие кронштейна мотора.
 3. Продвиньте ось до дальнего края второго блока.
 
 **DE**
@@ -340,7 +340,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Спереди направьте ось одной балки вправо.
 2. Прижмите балку к центральному мотору справа.
-3. Штифты 3 и 5 входят в крайние отверстия нижнего крепления.
+3. Штифты 3 и 5 входят в крайние отверстия нижнего кронштейна.
 
 **DE**
 
@@ -601,7 +601,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **RU**
 
 1. Положите оба мотора на стол красными ступицами вперёд.
-2. Изнутри вставьте два задних штифта каждой балки в крайние отверстия верхнего крепления.
+2. Изнутри вставьте два задних штифта каждой балки в крайние отверстия верхнего кронштейна.
 3. Поддерживайте моторы при установке на шагах 20 и 22.
 
 **DE**
@@ -1014,7 +1014,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 1. Drücke von hinten einen grauen Balken mit 13 Löchern mit den Löchern 2, 4, 10 und 12 auf die vier Stifte der Eckstücke.
 2. Das ist der hintere Stoßfänger.
 
-## Brick and legs · EV3-klossen og beina · Блок EV3 и опоры · EV3-Stein und Beine
+## Brick and legs · EV3-klossen og beina · Блок EV3, ножки и опоры · EV3-Stein und Beine
 
 ### 35 / 63
 
@@ -1255,7 +1255,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **RU**
 
 1. Без гироскопа оставьте красную проставку там, где на следующих рисунках показан гироскоп.
-2. Установите две левые белые опоры короткими концами навстречу друг другу.
+2. Установите две левые белые ножки короткими концами навстречу друг другу.
 3. Наденьте их круглыми отверстиями на штифты, чёрные спереди и синие сзади.
 
 **DE**
@@ -1340,8 +1340,8 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **RU**
 
-1. Так же наденьте две правые опоры.
-2. Передняя опора надевается на чёрные штифты, задняя на синие.
+1. Так же наденьте две правые ножки.
+2. Передняя ножка надевается на чёрные штифты, задняя на синие.
 
 **DE**
 
@@ -1358,23 +1358,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. With the latch up, plug a 25 cm cable into the middle motor.
+1. With the latch up, plug a 25 cm cable into the middle motor. It goes to port A in step 58.
 2. Leave the free end behind the motor for now.
+3. Steps 46 and 47 show the plugs without the cables.
 
 **NB**
 
-1. Sett en kabel på 25 cm i midtmotoren med låsetappen opp.
+1. Sett en kabel på 25 cm i midtmotoren med låsetappen opp. Den skal i port A i trinn 58.
 2. La den frie enden ligge bak motoren foreløpig.
+3. Trinn 46 og 47 viser pluggene uten kablene.
 
 **RU**
 
-1. Вставьте кабель 25 см в центральный мотор защёлкой вверх.
+1. Вставьте кабель 25 см в центральный мотор защёлкой вверх. На шаге 58 он пойдёт в порт A.
 2. Пока оставьте свободный конец позади мотора.
+3. На шагах 46 и 47 штекеры показаны без кабелей.
 
 **DE**
 
-1. Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte.
+1. Stecke ein 25-cm-Kabel mit der Rastnase nach oben in den Motor in der Mitte. In Schritt 58 kommt es in Port A.
 2. Lass das freie Ende zunächst hinter dem Motor liegen.
+3. In Schritt 46 und 47 siehst du die Stecker ohne Kabel.
 
 ### 47 / 63
 
@@ -1387,22 +1391,22 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **EN**
 
 1. Plug a 25 cm cable into each drive motor, latch up.
-2. Keep track of left B and right C.
+2. The cable of the left motor is B. The cable of the right motor is C.
 
 **NB**
 
 1. Sett en kabel på 25 cm i hver drivmotor med låsetappen opp.
-2. Hold rede på venstre B og høyre C.
+2. Kabelen fra venstre motor er B. Kabelen fra høyre motor er C.
 
 **RU**
 
 1. Вставьте в каждый приводной мотор кабель 25 см защёлкой вверх.
-2. Запомните, какой кабель слева (B) и какой справа (C).
+2. Кабель от левого мотора обозначен B, от правого C.
 
 **DE**
 
 1. Stecke in jeden Antriebsmotor ein 25-cm-Kabel mit der Rastnase nach oben.
-2. Merke dir B links und C rechts.
+2. Das Kabel vom linken Motor ist B. Das Kabel vom rechten Motor ist C.
 
 ### 48 / 63
 
@@ -1410,27 +1414,27 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **EN**
 
-1. Run A and B forward over the left motor and C over the right.
-2. Keep the cables flat, away from the raised centre and the wheels.
-3. Leave all three plugs loose at the front until step 58.
+1. Run A from the middle motor and B from the left motor forward over the left motor. Run C over the right motor.
+2. A passes under B, then lies to the left of it. Lay the cables flat, not on top of the middle motor and clear of the wheels.
+3. Leave the plugs loose at the front until step 58. From the robot’s left they are A, B and C.
 
 **NB**
 
-1. Legg A og B fremover over venstre motor og C over høyre.
-2. Legg kablene flatt, unna den høye midtdelen og hjulene.
-3. La de tre pluggene være løse foran til trinn 58.
+1. Legg A fra midtmotoren og B fra venstre motor fremover over venstre motor. Legg C over høyre motor.
+2. A går under B og ligger så til venstre for den. Legg kablene flatt, ikke oppå midtmotoren og unna hjulene.
+3. La pluggene være løse foran til trinn 58. Fra robotens venstre side er de A, B og C.
 
 **RU**
 
-1. Проложите A и B вперёд поверх левого мотора, а C поверх правого.
-2. Уложите кабели плашмя, в стороне от центрального выступа и колёс.
-3. До шага 58 оставьте все три штекера свободными спереди.
+1. Проведите A от центрального мотора и B от левого мотора вперёд поверх левого мотора. C проведите поверх правого.
+2. A проходит под B, а дальше лежит левее. Уложите кабели плашмя, не на центральный мотор и в стороне от колёс.
+3. До шага 58 оставьте штекеры спереди свободными. С левой стороны робота они идут так: A, B, C.
 
 **DE**
 
-1. Führe A und B über den linken Motor nach vorn und C über den rechten.
-2. Lege die Kabel flach, fern vom hohen Mittelteil und den Rädern.
-3. Lass alle drei Stecker bis Schritt 58 vorn lose.
+1. Führe A vom mittleren Motor und B vom linken Motor über den linken Motor nach vorn. Führe C über den rechten Motor.
+2. A läuft unter B durch und liegt dann links davon. Lege die Kabel flach, nicht auf den mittleren Motor und fern von den Rädern.
+3. Lass die Stecker bis Schritt 58 vorn lose. Von der linken Seite des Roboters aus sind es A, B und C.
 
 ### 49 / 63
 
@@ -1440,25 +1444,25 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Lower the brick with ports A–D forward and the cables between the legs.
 2. Fit the front legs outside the motor brackets without pinching the cables.
-3. Hold the brick for steps 50–53 (cable runs hidden in steps 50–59).
+3. Hold the brick for steps 50–53 (cables hidden in steps 50–58).
 
 **NB**
 
 1. Senk klossen med portene A–D forover og kablene mellom beina.
 2. Sett forbeina utenpå motorbrakettene uten å klemme kablene.
-3. Hold klossen fast i trinn 50–53 (kablene er skjult i trinn 50–59).
+3. Hold klossen fast i trinn 50–53 (kablene er skjult i trinn 50–58).
 
 **RU**
 
-1. Опустите блок портами A–D вперёд, оставив кабели между опорами.
-2. Поставьте передние опоры снаружи креплений моторов, не прижав провода.
-3. Придерживайте блок на шагах 50–53 (провода не показаны на шагах 50–59).
+1. Опустите блок портами A–D вперёд, оставив кабели между ножками.
+2. Поставьте передние ножки снаружи кронштейнов моторов, не прижав кабели.
+3. Придерживайте блок на шагах 50–53 (кабели не показаны на шагах 50–58).
 
 **DE**
 
 1. Senke den Stein mit den Ports A–D nach vorn und den Kabeln zwischen den Beinen ab.
 2. Setze die Vorderbeine außen an die Motorhalterungen, ohne die Kabel einzuklemmen.
-3. Halte den Stein bei Schritt 50–53 fest (Kabel in Schritt 50–59 ausgeblendet).
+3. Halte den Stein bei Schritt 50–53 fest (Kabel in Schritt 50–58 ausgeblendet).
 
 ### 50 / 63
 
@@ -1482,8 +1486,8 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **RU**
 
-1. Вставьте снаружи в левую переднюю опору тёмно-бежевую ось длиной 3 с шипом.
-2. Она проходит через нижнее отверстие опоры, кронштейн мотора и серую балку.
+1. Вставьте снаружи в левую переднюю ножку тёмно-бежевую ось длиной 3 с шипом.
+2. Она проходит через нижнее отверстие ножки, кронштейн мотора и серую балку.
 3. Оставьте шип снаружи, чтобы извлечь ось на шаге 61.
 
 **DE**
@@ -1509,7 +1513,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **RU**
 
 1. Снаружи прижмите левую Г-образную балку.
-2. Два её штифта входят в заднюю опору, а два штифта боковой балки входят в её короткое плечо.
+2. Два её штифта входят в заднюю ножку, а два штифта боковой балки входят в её короткое плечо.
 
 **DE**
 
@@ -1534,7 +1538,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **RU**
 
-1. Снаружи вставьте в правую переднюю опору вторую тёмно-бежевую ось концом без шипа вперёд.
+1. Снаружи вставьте в правую переднюю ножку вторую тёмно-бежевую ось концом без шипа вперёд.
 
 **DE**
 
@@ -1560,7 +1564,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Снаружи прижмите правую Г-образную балку.
 2. Здесь длинный синий штифт Г-образной балки проходит через боковую балку в угловой соединитель.
-3. Теперь блок прочно стоит на четырёх опорах.
+3. Теперь блок прочно стоит на четырёх ножках.
 
 **DE**
 
@@ -1674,8 +1678,8 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **RU**
 
-1. Наденьте на каждую ось жёлтую полувтулку до обода диска.
-2. При выключенном блоке EV3 проверните оба колеса рукой и убедитесь, что они не задевают опоры и балки.
+1. Наденьте на каждую ось жёлтую полувтулку до диска.
+2. При выключенном блоке EV3 проверните оба колеса рукой и убедитесь, что они не задевают ножки и балки.
 
 **DE**
 
@@ -1734,7 +1738,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Без гироскопа перейдите к шагу 60.
 2. Подключите гироскоп к порту 2 кабелем 25 см.
-3. Уложите петлю повыше за блоком, подальше от шарика и разъёма зарядки.
+3. Уложите петлю повыше за блоком, подальше от шара и разъёма зарядки.
 
 **DE**
 
@@ -1761,8 +1765,8 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **RU**
 
 1. С красной проставкой вместо показанного гироскопа подключены только A, B и C.
-2. При выключенном блоке прокрутите колёса и чёрную балку рукой, не задевая провода над моторами.
-3. Прокатите робота вперёд и проверьте, свободно ли вращается шарик.
+2. При выключенном блоке прокрутите колёса и чёрную балку рукой, не задевая кабели над моторами.
+3. Прокатите робота вперёд и проверьте, свободно ли вращается шар.
 
 **DE**
 
@@ -1791,7 +1795,7 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 **RU**
 
 1. Выключите блок EV3, нажмите на защёлки и отсоедините от блока только кабели A, B и C.
-2. Вытяните обе оси передних опор за шипы.
+2. Вытяните обе оси передних ножек за шипы.
 3. Снимите обе Г-образные балки, придерживая блок.
 
 **DE**
@@ -1816,12 +1820,12 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 **RU**
 
-1. Поднимите блок вертикально вместе с четырьмя опорами и гироскопом или красной проставкой.
+1. Поднимите блок вертикально вместе с четырьмя ножками и гироскопом или красной проставкой.
 2. Положите блок в сторону и замените аккумулятор или 6 батареек AA.
 
 **DE**
 
-1. Hebe den Stein mit allen vier Beinen und dem Gyro oder dem roten Abstandhalter gerade hoch.
+1. Hebe den Stein mit allen vier Beinen und dem Gyrosensor oder dem roten Abstandhalter gerade hoch.
 2. Lege den Stein zur Seite und wechsle den Akku oder die 6 AA-Batterien.
 
 ### 63 / 63
@@ -1850,4 +1854,4 @@ Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Neu gezeichnet von Bri
 
 1. Setze den Stein und die Stützen in umgekehrter Reihenfolge wieder ein wie in Schritt 48–53.
 2. Schließe A, B und C wie in Schritt 58 wieder an.
-3. Prüfe bei eingebautem Gyro das Kabel anhand von Schritt 59.
+3. Prüfe bei eingebautem Gyrosensor das Kabel anhand von Schritt 59.
