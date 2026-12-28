@@ -172,6 +172,9 @@ def render(directory, plan, rows, frames, chosen, cover):
             print(n, f.step['id'], *draw.REPORT.get(n, ()), flush=True)
 
 
+LEADS = {'11145-0': 25, '11146-0': 35, '11147-0': 50}
+
+
 def manual(plan, data):
     folder = '../../../../../robots/color-sorter/guide'
     result = [
@@ -185,10 +188,10 @@ def manual(plan, data):
         '| EV3 port | Device | Cable |', '| --- | --- | --- |',
         '| A | Medium motor for the feed gate | 35 cm |',
         '| D | Large motor for the belt | 50 cm |',
-        '| 1 | Touch sensor at the switch end | 35 cm |',
+        '| 1 | Touch sensor at the left end of the belt | 35 cm |',
         '| 3 | Colour sensor beside the screen | 25 cm |', '',
         'Keep the feed gate empty during the hand checks and the motor test. The cup positions, motor directions, '
-        'cam travel and switch click need a trial on the physical model. Index the belt by hand.', '',
+        'travel of the black arm and click of the touch sensor need a trial on the physical model. Index the belt by hand.', '',
     ]
     for n,(spec,row) in enumerate(zip(plan['steps'],data['steps'],strict=True),1):
         if str(n) in plan['chapters']:
@@ -202,7 +205,7 @@ def manual(plan, data):
             labels = []
             for entry in row['parts'].split():
                 code,count = entry.split(':')
-                labels.append(f'{count} × `{code}`')
+                labels.append(f'{count} × {LEADS[code]} cm lead' if code in LEADS else f'{count} × `{code}`')
             result.extend(['', ' · '.join(labels)])
         result.extend(['',f'![Step {n}]({folder}/{n}.webp)',''])
     return '\n'.join(result)
@@ -224,6 +227,9 @@ def main():
         step['page'] = plan['sourcePages'][key]
         if key in plan['extraPages']:
             step['extraPages'] = plan['extraPages'][key]
+        # The EV3 part includes its pack and the leads are drawn as routes. List them in the reader's tray too.
+        if key in plan['trayExtras']:
+            step['parts'] = ' '.join(filter(None, [step['parts'], plan['trayExtras'][key]]))
     if args.check and data != json.loads((SAVED/'model.json').read_text(encoding='utf8')):
         raise ValueError('Guide differs from plan')
     book = manual(plan, data)

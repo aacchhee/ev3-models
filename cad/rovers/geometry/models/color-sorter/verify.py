@@ -24,8 +24,11 @@ def model_files(guide=SAVED):
         e['placements'] = [index[i] for i in e['placements']]
     (OUTPUT/'joint-exceptions.json').write_text(json.dumps(exceptions, indent=2), encoding='utf8')
     data = json.loads((guide/'model.json').read_text(encoding='utf8'))
-    for n, s in enumerate(data['steps'], 1):
+    for n, (s, step) in enumerate(zip(data['steps'], plan['steps'], strict=True), 1):
         s['parts'] = {k: int(v) for k,v in (t.split(':') for t in s['parts'].split())}
+        # The model has no separate pack or leads. See trays().
+        for t in plan['trayExtras'].get(step['id'], '').split():
+            del s['parts'][t.split(':')[0]]
         s['pictures'] = [str(guide/f'{n}.webp')]
     (path/'reader.json').write_text(json.dumps(data, ensure_ascii=False), encoding='utf8')
     return model, index
@@ -251,6 +254,23 @@ def inventory(rows):
     print('392 items by design and colour including the pack and four leads')
 
 
+def trays():
+    """The reader's trays add up to the parts list and name the leads that the pictures show."""
+    from illustrate import LEADS
+    plan, _, _ = load(HERE)
+    data = json.loads((SAVED/'model.json').read_text(encoding='utf8'))
+    leads, total = {}, 0
+    for spec,row in zip(plan['steps'],data['steps'],strict=True):
+        for entry in row['parts'].split():
+            code,count = entry.split(':')
+            total += int(count)
+            if code in LEADS:
+                leads[spec['id']] = [LEADS[code],int(count)]
+    if leads!=plan['leadTrays'] or total!=392:
+        raise ValueError(('Reader trays',leads,total))
+    print('Reader trays list 392 items, with the pack and the four leads shown in the pictures')
+
+
 def drawings(model):
     import guidefiles
     import routine as shared
@@ -382,6 +402,7 @@ if __name__ == '__main__':
     drawing_depths()
     directions()
     references()
+    trays()
     model, ids = model_files()
     drawings(model)
     if args.full:

@@ -487,10 +487,10 @@
       "Antriebsrollen"
     ],
     "51": [
-      "Motor and switch",
-      "Motor og bryter",
-      "Мотор и выключатель",
-      "Motor und Taster"
+      "Motor and touch sensor",
+      "Motor og trykksensor",
+      "Мотор и датчик касания",
+      "Motor und Berührungssensor"
     ],
     "74": [
       "Conveyor frame",
@@ -554,10 +554,10 @@
     "optional": "",
     "designer": "LEGO Education",
     "credit": [
-      "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and cable paths and added the switch limits, cup positions, motor angles and return checks.",
-      "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio endret byggerekkefølgen og kabelføringen og la til stoppgrenser ved bryteren, koppeplasser, motorvinkler og returkontroller.",
+      "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and cable paths and added the touch sensor limits, cup positions, motor angles and return checks.",
+      "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio endret byggerekkefølgen og kabelføringen og la til stoppgrenser ved trykksensoren, koppeplasser, motorvinkler og returkontroller.",
       "Исходная модель LEGO Education, © 2013 The LEGO Group. Рисунки заново выполнены Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Brick Studio изменила порядок сборки и прокладку кабелей и добавила пределы хода у датчика касания, расположение чашек, углы поворота мотора и проверки возврата.",
-      "Originalentwurf von LEGO Education, © 2013 The LEGO Group. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat die Baureihenfolge und die Kabelführung geändert und die Stoppgrenzen am Taster, Schalenpositionen, Motorwinkel und Rückkehrtests ergänzt."
+      "Originalentwurf von LEGO Education, © 2013 The LEGO Group. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Brick Studio hat die Baureihenfolge und die Kabelführung geändert und die Stoppgrenzen am Berührungssensor, Schalenpositionen, Motorwinkel und Rückkehrtests ergänzt."
     ],
     "license": "https://creativecommons.org/licenses/by-sa/4.0/",
     "boxed": true,
@@ -593,10 +593,10 @@
         "Verwende die beiden Proben jeder Farbe für längere Projekte mehrmals. Für drei Farben nimm Blau, Grün und Gelb in Schalen 1–3. Rot gehört in Schale 4."
       ],
       [
-        "Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the switch under power.",
-        "Trinn 234–243 er forsøk fra Brick Studio. Kjør motorene bare i trinn 241 og 242, med tom renne og hendene unna. Søk aldri etter bryteren med motoren.",
-        "Шаги 234–243 предложены Brick Studio. Включайте моторы только на шагах 241 и 242, с пустым лотком и убрав руки. Не ищите датчик с помощью мотора.",
-        "Die Schritte 234–243 sind Versuche von Brick Studio. Starte Motoren nur in den Schritten 241 und 242, mit leerer Rutsche und ohne Hände in der Nähe. Suche den Taster nie mit Motorantrieb."
+        "Steps 234–243 are Brick Studio trials. Run motors only in steps 241 and 242, with the chute empty and hands clear. Never seek the touch sensor under power.",
+        "Trinn 234–243 er forsøk fra Brick Studio. Kjør motorene bare i trinn 241 og 242, med tom renne og hendene unna. Søk aldri etter trykksensoren med motoren.",
+        "Шаги 234–243 предложены Brick Studio. Включайте моторы только на шагах 241 и 242, с пустым лотком и убрав руки. Не ищите датчик касания с помощью мотора.",
+        "Die Schritte 234–243 sind Versuche von Brick Studio. Starte Motoren nur in den Schritten 241 und 242, mit leerer Rutsche und ohne Hände in der Nähe. Suche den Berührungssensor nie mit Motorantrieb."
       ]
     ]
   },
@@ -2956,19 +2956,19 @@
       ],
       "text": [
         [
-          "Aim the red button at the belt.",
+          "Point the red button towards the rollers.",
           "Seat the pin beside the axle."
         ],
         [
-          "Rett den røde knappen mot beltet.",
+          "Rett den røde knappen mot rullene.",
           "Fest pinnen ved akselen."
         ],
         [
-          "Направьте красную кнопку к ленте.",
+          "Направьте красную кнопку к роликам.",
           "Вставьте штифт рядом с осью."
         ],
         [
-          "Richte den roten Knopf zum Band.",
+          "Richte den roten Knopf zu den Rollen.",
           "Stecke den Stift neben der Achse ein."
         ]
       ]
@@ -4297,12 +4297,12 @@
       "text": [
         [
           "Have a helper hold both ends upside down until the frame is locked in step 114.",
-          "Support both leads with the screen and switch clear of the table.",
+          "Support both leads with the screen and touch sensor clear of the table.",
           "Guide the leads behind the feet and clear of both axle holes."
         ],
         [
           "La en hjelper holde begge ender opp ned til rammen er låst i trinn 114.",
-          "Støtt begge kablene og hold skjermen og bryteren over bordet.",
+          "Støtt begge kablene og hold skjermen og trykksensoren over bordet.",
           "Før kablene bak føttene og utenom begge akselhullene."
         ],
         [
@@ -4312,7 +4312,7 @@
         ],
         [
           "Lass die umgedrehte Konstruktion an beiden Enden festhalten, bis sie in Schritt 114 gesichert ist.",
-          "Stütze beide Kabel und halte Display und Taster vom Tisch fern.",
+          "Stütze beide Kabel und halte Display und Berührungssensor vom Tisch fern.",
           "Führe die Kabel hinter die Füße und halte beide Achslöcher frei."
         ]
       ]
@@ -5211,12 +5211,12 @@
       "text": [
         [
           "Lift the arms parallel from below with the shafts under the motor.",
-          "Line up hole 8 from the bottom of each arm with the second hole from the long tip.",
+          "Line up hole 8 from the bottom of each arm with the second hole from the long tip of the support.",
           "Hold the arms here."
         ],
         [
           "Løft armene parallelt nedenfra med akslene under motoren.",
-          "Rett inn hull 8 nedenfra på hver arm mot det andre hullet fra den lange spissen.",
+          "Rett inn hull 8 nedenfra på hver arm mot det andre hullet fra den lange spissen på støtten.",
           "Hold armene her."
         ],
         [
@@ -5443,22 +5443,22 @@
       ],
       "text": [
         [
-          "Face the strip’s raised holes up with the free bar to your left, towards the switch end.",
+          "Face the strip’s raised holes up with the free bar to your left.",
           "Count from the right and press the corner pairs into links 2 and 6.",
           "Leave one link free at each end."
         ],
         [
-          "Vend de opphøyde hullene opp og den frie stangen mot venstre, mot bryterenden.",
+          "Vend de opphøyde hullene opp og den frie stangen mot venstre.",
           "Tell fra høyre og trykk hjørneparene i ledd 2 og 6.",
           "La ett ledd være fritt i hver ende."
         ],
         [
-          "Направьте выступающие отверстия вверх, а свободный стержень влево, к датчику касания.",
+          "Направьте выступающие отверстия вверх, а свободный стержень влево.",
           "Считая справа, вставьте пары уголков в звенья 2 и 6.",
           "Оставьте по свободному звену с каждого края."
         ],
         [
-          "Richte die erhöhten Löcher nach oben und den freien Steg nach links zur Tasterseite.",
+          "Richte die erhöhten Löcher nach oben und den freien Steg nach links.",
           "Zähle von rechts und drücke die Eckpaare in die Glieder 2 und 6.",
           "Lasse an jedem Ende ein Glied frei."
         ]
@@ -7298,22 +7298,22 @@
         [
           "Count from the outlet end of each light grey rail.",
           "Fit the two stacked triangles into hole 4 on each rail, tips uphill.",
-          "Let go of the slide and check it drops freely above the cam."
+          "Let go of the slide and check it drops freely above the black arm."
         ],
         [
           "Tell fra utløpsenden av hver lysegrå skinne.",
           "Sett de to trekantene oppå hverandre i hull 4 på hver skinne, med spissene oppover.",
-          "Slipp skyveren og sjekk at den faller fritt ned over kammen."
+          "Slipp skyveren og sjekk at den faller fritt ned over den svarte armen."
         ],
         [
           "Считайте от выходного конца каждой светло-серой направляющей.",
           "Вставьте пару сложенных треугольников в отверстие 4 каждой направляющей вершинами вверх по склону.",
-          "Отпустите ползун и убедитесь, что он свободно опускается над кулачком."
+          "Отпустите ползун и убедитесь, что он свободно опускается над чёрным рычагом."
         ],
         [
           "Zähle an jeder hellgrauen Schiene vom Auslass aus.",
           "Drücke die beiden gestapelten Dreiecke mit den Spitzen bergauf in Loch 4 jeder Schiene.",
-          "Lasst den Schieber los und prüft, ob er frei über dem Nocken absinkt."
+          "Lasst den Schieber los und prüft, ob er frei über dem schwarzen Arm absinkt."
         ]
       ]
     },
@@ -7949,11 +7949,11 @@
       "text": [
         [
           "Snap on another 5 links to make 25.",
-          "Flex each joint and keep the clips at the leading end towards the switch."
+          "Flex each joint and keep the clips at the leading end towards the touch sensor."
         ],
         [
           "Klikk på 5 ledd til så du får 25.",
-          "Bøy hvert ledd og hold klipsene foran mot bryteren."
+          "Bøy hvert ledd og hold klipsene foran mot trykksensoren."
         ],
         [
           "Добавьте ещё 5 звеньев, чтобы получилось 25.",
@@ -7961,7 +7961,7 @@
         ],
         [
           "Klipse weitere 5 Glieder an, bis es 25 sind.",
-          "Bewege jedes Gelenk und richte das vordere Ende mit den Clips zum Taster."
+          "Bewege jedes Gelenk und richte das vordere Ende mit den Clips zum Berührungssensor."
         ]
       ],
       "only": [363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382]
@@ -8054,12 +8054,12 @@
       "text": [
         [
           "Have a helper hold the feeder upright with the outlet facing you.",
-          "Support the belt as your helper lowers link 2 from the right onto the inner wheel nearest the switch.",
+          "Support the belt as they lower link 2 from the right onto the inner wheel nearest the touch sensor.",
           "Have your helper keep the feeder upright until the belt closes in step 230."
         ],
         [
           "Be en hjelper holde materen oppreist med utløpet mot deg.",
-          "Støtt beltet mens hjelperen senker ledd 2 fra høyre ned på det indre hjulet nærmest bryteren.",
+          "Støtt beltet mens hjelperen senker ledd 2 fra høyre ned på det indre hjulet nærmest trykksensoren.",
           "La hjelperen holde materen oppreist til beltet lukkes i trinn 230."
         ],
         [
@@ -8069,7 +8069,7 @@
         ],
         [
           "Lass die Zuführung aufrecht mit dem Auslass zu dir halten.",
-          "Stütze das Band, während dein Helfer Glied 2 von rechts auf das innere Rad näher am Taster senkt.",
+          "Stütze das Band, während dein Helfer Glied 2 von rechts auf das innere Rad näher am Berührungssensor senkt.",
           "Dein Helfer hält die Zuführung aufrecht, bis das Band in Schritt 230 geschlossen ist."
         ]
       ]
@@ -8097,12 +8097,12 @@
       ],
       "text": [
         [
-          "Support the clips at the switch and the free bar on the feeder.",
+          "Support the clips at the touch sensor and the free bar on the feeder.",
           "Snap the new link between them with its raised holes up.",
           "Count 33 links including the first seven."
         ],
         [
-          "Støtt klipsene ved bryteren og den frie stangen på materen.",
+          "Støtt klipsene ved trykksensoren og den frie stangen på materen.",
           "Klikk det nye leddet mellom dem med de opphøyde hullene opp.",
           "Tell 33 ledd med de første sju."
         ],
@@ -8112,7 +8112,7 @@
           "Насчитайте 33 звена вместе с первыми семью."
         ],
         [
-          "Stützt die Clips am Taster und den freien Steg der Zuführung.",
+          "Stützt die Clips am Berührungssensor und den freien Steg der Zuführung.",
           "Klipse das neue Glied mit den erhöhten Löchern oben dazwischen.",
           "Zähle 33 Glieder einschließlich der ersten sieben."
         ]
@@ -8425,12 +8425,12 @@
       "text": [
         [
           "Check all four leads.",
-          "With power off, roll the empty chute one link towards the end without a switch and back.",
+          "With power off, roll the empty chute one link towards the end without the touch sensor and back.",
           "Stop if a plug pulls, the belt rubs or the chute rocks."
         ],
         [
           "Kontroller alle fire kabler.",
-          "Med strømmen av, rull den tomme rennen ett ledd mot enden uten bryter og tilbake.",
+          "Med strømmen av, rull den tomme rennen ett ledd mot enden uten trykksensor og tilbake.",
           "Stopp hvis en kabel strammer, beltet gnisser eller rennen vipper."
         ],
         [
@@ -8440,7 +8440,7 @@
         ],
         [
           "Prüfe alle vier Kabel.",
-          "Rolle die leere Rutsche bei ausgeschaltetem Strom um ein Glied zum Ende ohne Taster und zurück.",
+          "Rolle die leere Rutsche bei ausgeschaltetem Strom um ein Glied zum Ende ohne Berührungssensor und zurück.",
           "Halte bei Zug am Stecker, Reiben des Bands oder Kippeln der Rutsche an."
         ]
       ]
@@ -8453,12 +8453,12 @@
       "text": [
         [
           "Find link 6 of the first seven, counting from the right as in step 224.",
-          "Face the axle end and the first hole in the dark grey foot at this switch-side mount.",
+          "Face the axle end and the first hole in the dark grey foot at the mount nearest the touch sensor.",
           "Hold a ruler horizontally in front of the marked centres."
         ],
         [
           "Finn ledd 6 av de sju første, telt fra høyre som i trinn 224.",
-          "Se rett mot akselenden og det første hullet i den mørkegrå foten ved festet nærmest bryteren.",
+          "Se rett mot akselenden og det første hullet i den mørkegrå foten ved festet nærmest trykksensoren.",
           "Hold en linjal vannrett foran de merkede midtpunktene."
         ],
         [
@@ -8468,7 +8468,7 @@
         ],
         [
           "Suche Glied 6 der ersten sieben, von rechts gezählt wie in Schritt 224.",
-          "Blicke gerade auf das Achsende und das erste Loch im dunkelgrauen Fuß an der tasterseitigen Halterung.",
+          "Blicke gerade auf das Achsende und das erste Loch im dunkelgrauen Fuß an der Halterung näher am Berührungssensor.",
           "Halte ein Lineal waagerecht vor die markierten Mittelpunkte."
         ]
       ]
@@ -8480,14 +8480,14 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
       "text": [
         [
-          "With power off, roll slowly by hand towards the switch until the first click.",
+          "With power off, roll slowly by hand towards the touch sensor until the first click.",
           "Stop at 10 mm horizontally between the marked centres, or sooner if unsure.",
-          "Without a click, check the switch, bumper, belt and clearance before retrying."
+          "Without a click, check the touch sensor, bumper, belt and clearance before retrying."
         ],
         [
-          "Med strømmen av, rull sakte for hånd mot bryteren til første klikk.",
+          "Med strømmen av, rull sakte for hånd mot trykksensoren til første klikk.",
           "Stopp ved 10 mm vannrett avstand mellom de merkede midtpunktene, eller før hvis du er usikker.",
-          "Uten klikk må du sjekke bryteren, støtfangeren, beltet og klaringen før nytt forsøk."
+          "Uten klikk må du sjekke trykksensoren, støtfangeren, beltet og klaringen før nytt forsøk."
         ],
         [
           "При выключенном питании медленно катите вручную к датчику касания до первого щелчка.",
@@ -8495,9 +8495,9 @@
           "Если щелчка нет, перед новой попыткой проверьте датчик касания, упор, ленту и зазор."
         ],
         [
-          "Rolle bei ausgeschaltetem Strom langsam von Hand zum Taster bis zum ersten Klick.",
+          "Rolle bei ausgeschaltetem Strom langsam von Hand zum Berührungssensor bis zum ersten Klick.",
           "Stoppe bei 10 mm waagerechtem Abstand zwischen den markierten Mittelpunkten, im Zweifel früher.",
-          "Bleibt der Klick aus, prüfe vor dem nächsten Versuch Taster, Anschlag, Band und Spiel."
+          "Bleibt der Klick aus, prüfe vor dem nächsten Versuch Berührungssensor, Anschlag, Band und Spiel."
         ]
       ]
     },
@@ -8510,12 +8510,12 @@
         [
           "Only after a click, mark the outlet centre at that position.",
           "Set the cup centres 68 mm in front of the belt centreline and 48 mm apart.",
-          "Measure from the mark away from the switch, blue 6 mm, green 54, yellow 102, red 150."
+          "Measure from the mark away from the touch sensor, blue 6 mm, green 54, yellow 102, red 150."
         ],
         [
           "Vent på et klikk, og merk først da midten av utløpet i denne stillingen.",
           "Sett koppene med midtpunktene 68 mm foran beltets midtlinje og 48 mm fra hverandre.",
-          "Mål fra merket bort fra bryteren, blå 6 mm, grønn 54, gul 102 og rød 150."
+          "Mål fra merket bort fra trykksensoren, blå 6 mm, grønn 54, gul 102 og rød 150."
         ],
         [
           "Продолжайте только после щелчка и отметьте центр выхода в этом положении.",
@@ -8525,7 +8525,7 @@
         [
           "Markiere erst nach dem Klick die Mitte des Auslasses an dieser Stelle.",
           "Setze die Schalenmitten 68 mm vor die Bandmittellinie und 48 mm auseinander.",
-          "Miss von der Markierung weg vom Taster, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
+          "Miss von der Markierung weg vom Berührungssensor, Blau 6 mm, Grün 54, Gelb 102 und Rot 150."
         ]
       ]
     },
@@ -8536,24 +8536,24 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387],
       "text": [
         [
-          "Leave power off and the cam down (angles show expected motor D travel).",
+          "Leave power off and the black arm down (angles show expected motor D travel).",
           "Roll the empty outlet by hand to each cup centre in turn.",
           "Return each time to the first click or stop at 10 mm without a click as in step 235."
         ],
         [
-          "La strømmen være av og kammen nede (vinklene viser forventet dreining av motor D).",
-          "Rull det tomme utløpet for hånd til midten av hver kopp etter tur.",
+          "Hold strømmen av og den svarte armen nede (vinklene viser forventet dreining av motor D).",
+          "Rull det tomme utløpet for hånd til midten av hver kopp.",
           "Rull tilbake til første klikk hver gang eller stopp ved 10 mm uten klikk som i trinn 235."
         ],
         [
-          "Оставьте питание выключенным, а кулачок опущенным (углы показывают расчётный поворот мотора D).",
+          "Оставьте питание выключенным, а чёрный рычаг опущенным (углы показывают расчётный поворот мотора D).",
           "Вручную подведите выход пустого лотка по очереди к центру каждой чашки.",
           "Каждый раз возвращайте до первого щелчка или остановитесь при 10 мм без щелчка, как в шаге 235."
         ],
         [
-          "Lass den Strom aus und den Nocken unten (Winkel für die erwartete Drehung von Motor D).",
+          "Lass den Strom aus und den schwarzen Arm unten (Winkel für die erwartete Drehung von Motor D).",
           "Rolle den leeren Auslass von Hand nacheinander über jede Schalenmitte.",
-          "Kehre jedes Mal bis zum ersten Klick zurück oder stoppe ohne Klick bei 10 mm wie in Schritt 235."
+          "Kehre stets bis zum ersten Klick zurück oder stoppe ohne Klick bei 10 mm wie in Schritt 235."
         ]
       ]
     },
@@ -8620,22 +8620,22 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
       "text": [
         [
-          "Keep the EV3 off, the chute empty and the cam down.",
+          "Keep the EV3 off, the chute empty and the black arm down.",
           "Roll the outlet by hand to the yellow cup, 102 mm from the mark.",
           "Keep hands clear for the two motor tests that follow."
         ],
         [
-          "La EV3 være av, rennen tom og kammen nede.",
+          "La EV3 være av, rennen tom og den svarte armen nede.",
           "Rull utløpet for hånd til den gule koppen, 102 mm fra merket.",
           "Hold hendene unna under de to motortestene som følger."
         ],
         [
-          "Оставьте EV3 выключенным, лоток пустым, а кулачок опущенным.",
+          "Оставьте EV3 выключенным, лоток пустым, а чёрный рычаг опущенным.",
           "Вручную подведите выход к жёлтой чашке, 102 мм от отметки.",
           "Во время двух следующих проверок моторов держите руки в стороне."
         ],
         [
-          "Lass den EV3 aus, die Rutsche leer und den Nocken unten.",
+          "Lass den EV3 aus, die Rutsche leer und den schwarzen Arm unten.",
           "Rolle den Auslass von Hand zur gelben Schale, 102 mm von der Markierung.",
           "Halte bei den beiden folgenden Motortests die Hände fern."
         ]
@@ -8648,24 +8648,24 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
       "text": [
         [
-          "Switch on and run one block once, motor D for 36° at 10 %.",
-          "The chute must roll one link (12 mm) away from the switch.",
-          "If it goes towards the switch, sticks or stays put, press Back and stop here."
+          "Switch on and run one block once in Brick Studio, motor D for 36° at 10 %.",
+          "The chute must roll one link (12 mm) away from the touch sensor.",
+          "If it does not, press the Back button on the EV3 and stop here."
         ],
         [
-          "Slå på og kjør én kloss én gang, motor D i 36° med fart 10 %.",
-          "Rennen skal rulle ett ledd (12 mm) bort fra bryteren.",
-          "Går den mot bryteren, setter seg fast eller står stille, trykk Tilbake og stopp her."
+          "Slå på og kjør én kloss én gang i Brick Studio, motor D i 36° med fart 10 %.",
+          "Rennen skal rulle ett ledd (12 mm) bort fra trykksensoren.",
+          "Hvis ikke, trykk på Tilbake-knappen på EV3 og stopp her."
         ],
         [
-          "Включите питание и один раз запустите один блок, мотор D на 36° со скоростью 10 %.",
+          "Включите питание и один раз запустите в Brick Studio один блок, мотор D на 36° со скоростью 10 %.",
           "Лоток должен отъехать от датчика касания на одно звено (12 мм).",
-          "Если он едет к датчику, застрял или стоит, нажмите «Назад» и прекратите проверку."
+          "Иначе нажмите кнопку «Назад» на EV3 и прекратите проверку."
         ],
         [
-          "Schalte ein und starte einmal nur einen Block, Motor D um 36° mit 10 % Tempo.",
-          "Die Rutsche muss ein Glied (12 mm) vom Taster wegrollen.",
-          "Rollt sie zum Taster, klemmt sie oder bleibt sie stehen, drücke Zurück und brich ab."
+          "Schalte ein und starte in Brick Studio einmal nur einen Block, Motor D um 36° mit 10 % Tempo.",
+          "Die Rutsche muss ein Glied (12 mm) vom Berührungssensor wegrollen.",
+          "Andernfalls drücke die Zurück-Taste am EV3 und brich ab."
         ]
       ]
     },
@@ -8677,23 +8677,23 @@
       "text": [
         [
           "Run A for 10° at 10 %, wait 2 s, then A for 10° at −10 %.",
-          "From behind, the round end of the black arm must first swing 2 mm towards the switch.",
-          "If it does anything else, press Back and stop here."
+          "From behind, the black arm’s round end must first swing 2 mm towards the touch sensor.",
+          "If it does not, press the Back button on the EV3 and stop here."
         ],
         [
-          "Kjør A i 10° med fart 10 %, vent 2 s, kjør så A i 10° med fart −10 %.",
-          "Sett bakfra skal den runde enden av den svarte armen først svinge 2 mm mot bryteren.",
-          "Gjør den noe annet, trykk Tilbake og stopp her."
+          "Kjør A i 10° med fart 10 %, vent 2 s, så A i 10° med fart −10 %.",
+          "Sett bakfra skal den runde enden av den svarte armen først svinge 2 mm mot trykksensoren.",
+          "Hvis ikke, trykk på Tilbake-knappen på EV3 og stopp her."
         ],
         [
           "Запустите A на 10° со скоростью 10 %, подождите 2 с, затем A на 10° со скоростью −10 %.",
-          "Если смотреть сзади, круглый конец чёрного рычага сначала сдвигается на 2 мм к датчику касания.",
-          "Если происходит что-то другое, нажмите «Назад» и прекратите проверку."
+          "Если смотреть сзади, круглый конец чёрного рычага должен сначала сдвинуться на 2 мм к датчику касания.",
+          "Иначе нажмите кнопку «Назад» на EV3 и прекратите проверку."
         ],
         [
           "Starte A um 10° mit 10 % Tempo, warte 2 s, dann A um 10° mit −10 % Tempo.",
-          "Von hinten gesehen muss das runde Ende des schwarzen Arms zuerst 2 mm zum Taster schwenken.",
-          "Macht es etwas anderes, drücke Zurück und brich ab."
+          "Von hinten gesehen muss das runde Ende des schwarzen Arms zuerst 2 mm zum Berührungssensor schwenken.",
+          "Andernfalls drücke die Zurück-Taste am EV3 und brich ab."
         ]
       ]
     },
@@ -8704,22 +8704,22 @@
       "draw": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 385, 386, 387],
       "text": [
         [
-          "Switch off and check that the chute is empty and the cam points down.",
+          "Switch off and check that the chute is empty and the black arm points down.",
           "Before any lesson, repeat step 237 by hand and finish at the first click.",
           "If there is no click before the 10 mm limit, stop and recheck step 235."
         ],
         [
-          "Slå av og sjekk at rennen er tom og kammen peker ned.",
-          "Før en øvelse må du gjenta trinn 237 for hånd og avslutte ved første klikk.",
+          "Slå av og sjekk at rennen er tom og den svarte armen peker ned.",
+          "Gjenta trinn 237 for hånd før en øvelse og avslutt ved første klikk.",
           "Stopp og sjekk trinn 235 på nytt hvis du ikke hører et klikk før grensen på 10 mm."
         ],
         [
-          "Выключите питание и проверьте, что лоток пуст, а кулачок направлен вниз.",
+          "Выключите питание и проверьте, что лоток пуст, а чёрный рычаг направлен вниз.",
           "Перед занятием повторите шаг 237 вручную и остановитесь при первом щелчке.",
           "Если до предела 10 мм нет щелчка, остановитесь и вернитесь к шагу 235."
         ],
         [
-          "Schalte aus und prüfe, ob die Rutsche leer ist und der Nocken nach unten zeigt.",
+          "Schalte aus und prüfe, ob die Rutsche leer ist und der schwarze Arm nach unten zeigt.",
           "Wiederhole vor jeder Übung Schritt 237 von Hand und stoppe beim ersten Klick.",
           "Bleibt der Klick vor der Grenze von 10 mm aus, stoppe und prüfe Schritt 235 erneut."
         ]
@@ -8731,6 +8731,13 @@
     "socket-three": [25, 1],
     "drive-wire": [50, 1],
     "feeder-wire": [35, 1]
+  },
+  "trayExtras": {
+    "battery": "95656-71:1",
+    "socket-one": "11146-0:1",
+    "socket-three": "11145-0:1",
+    "drive-wire": "11147-0:1",
+    "feeder-wire": "11146-0:1"
   },
   "extraPages": {
     "drive-rollers-outer": [21],
