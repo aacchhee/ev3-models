@@ -27,6 +27,7 @@ Wait for **Verified**. This checks the default wiring and reads the saved progra
 
 Keep everyone outside the swept area and away from gears. Allow for a drop when power releases. Only proceed if Back is safely reachable.
 Expect a 30° wheel roll, a 15° tool dip and return, then 30° in reverse if the bumper stays clear.
+The program does not notice a wheel or tool motor that turns the wrong way. Watch the first movement of each.
 
 For wrong motion, rubbing or a stall press **Back** immediately. The firmware stops the program. The example does not poll Back. Stay clear until everything settles. Power off before resetting to the illustrated start.
 
@@ -57,6 +58,7 @@ Vent på **Verified**. Verktøyet sjekker standardkoblingen og leser tilbake pro
 
 Hold alle unna tannhjul og hele bevegelsesområdet. Deler kan falle når motorene slipper. Du må nå Back trygt.
 Med fri støtfanger skal hjulene rulle 30° frem, verktøyet senkes 15° og gå tilbake, og hjulene rulle 30° bakover.
+Programmet merker ikke om et hjul eller verktøymotoren går feil vei. Følg med på den første bevegelsen til hver motor.
 
 Ved feil retning, gnissing eller låsing trykker du **Back** straks. Fastvaren stopper programmet. Eksemplet leser ikke Back. Hold avstand til alt står stille. Slå av før du stiller tilbake til startposisjonen.
 
@@ -87,6 +89,7 @@ python -m examples.send_checked --usb cor3 BRICK_ID
 
 Освободите всю зону движения и держитесь подальше от шестерён. При отпускании моторов механизм может опуститься. Нужен безопасный доступ к Back.
 При свободном бампере колёса повернутся на 30° вперёд, насадка опустится на 15° и вернётся, затем колёса повернутся на 30° назад.
+Программа не замечает, если колесо или мотор насадки вращается не в ту сторону. Следите за первым движением каждого мотора.
 
 Если механизм движется не туда, трётся или застрял, сразу нажмите **Back**. Программу останавливает прошивка. Сам пример не опрашивает Back. Дождитесь полной остановки, выключите питание и верните механизм в исходное положение.
 
@@ -117,6 +120,7 @@ Warte auf **Verified**. Das Werkzeug prüft die Standardbelegung und liest die g
 
 Halte den Bewegungsbereich frei und Abstand zu Zahnrädern. Beim Freigeben der Motoren können Teile absinken. Back muss sicher erreichbar sein.
 Bei freiem Taster rollen die Räder 30° vor, das Werkzeug senkt sich um 15° und kehrt zurück, die Räder rollen 30° zurück.
+Das Programm bemerkt nicht, wenn ein Rad oder der Werkzeugmotor falsch herum dreht. Beobachte die erste Bewegung jedes Motors.
 
 Drücke bei falscher Richtung, Reiben oder Blockieren sofort **Back**. Die Firmware beendet das Programm. Das Beispiel fragt Back nicht ab. Warte, bis alles stillsteht. Schalte vor dem Zurückstellen in die gezeigte Startlage aus.
 

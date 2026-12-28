@@ -491,22 +491,22 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Turn the bracket over.
+1. Turn the bracket round so the button points right.
 2. Insert short blue ends in top holes 3 and 4 from the rear, and in the bottom hole.
 
 **NB**
 
-1. Snu festet.
+1. Snu festet så knappen peker mot høyre.
 2. Sett korte blå ender i øvre hull 3 og 4 bakfra og i det nederste hullet.
 
 **RU**
 
-1. Переверните крепление.
+1. Поверните крепление кнопкой вправо.
 2. Вставьте короткие синие концы в верхние отверстия 3 и 4 сзади и в нижнее отверстие.
 
 **DE**
 
-1. Drehe den Halter um.
+1. Drehe den Halter so, dass der Taster nach rechts zeigt.
 2. Stecke kurze blaue Enden oben in Loch 3 und 4 von hinten und unten ins letzte Loch.
 
 ### 17 · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=8)
@@ -1307,25 +1307,25 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Turn the base upside down.
+1. Turn the base upside down, rear facing you.
 2. Place a black № 1 block between the rear lugs, cross facing back.
 3. Use step 47 to secure each side in turn.
 
 **NB**
 
-1. Snu understellet opp ned.
+1. Snu understellet opp ned med bakenden mot deg.
 2. Legg en svart blokk nr. 1 mellom de bakre ørene med krysset bakover.
 3. Fest én side om gangen som i trinn 47.
 
 **RU**
 
-1. Переверните основание.
+1. Переверните основание вверх дном, задом к себе.
 2. Поместите чёрный блок № 1 между задними проушинами крестом назад.
 3. Закрепите стороны по очереди по шагу 47.
 
 **DE**
 
-1. Drehe das Fahrgestell um.
+1. Stelle das Fahrgestell auf den Kopf, das Heck zu dir.
 2. Setze einen schwarzen Block Nr. 1 zwischen die hinteren Laschen, Kreuz nach hinten.
 3. Sichere jede Seite einzeln wie in Schritt 47.
 
@@ -1577,23 +1577,23 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Keep the base upside down and slide the caster in from behind.
-2. Blue crosses enter the black blocks and black pins enter the motor tabs.
+1. Keep the base upside down. Turn the caster over so the cup opens upwards.
+2. Slide it in from behind. Blue crosses enter the black blocks and black pins enter the motor tabs.
 
 **NB**
 
-1. Hold understellet opp ned og skyv inn kulehjulet bakfra.
-2. Blå kors går i de svarte klossene og svarte pinner i motorfestene.
+1. Hold understellet opp ned. Snu kulehjulet så koppen er åpen oppover.
+2. Skyv det inn bakfra. Blå kors går i de svarte klossene og svarte pinner i motorfestene.
 
 **RU**
 
-1. Держите основание вверх дном и задвиньте шаровую опору сзади.
-2. Синие кресты входят в чёрные блоки, чёрные штифты в ушки моторов.
+1. Держите основание вверх дном. Переверните шаровую опору отверстием вверх.
+2. Задвиньте её сзади. Синие кресты входят в чёрные блоки, чёрные штифты в ушки моторов.
 
 **DE**
 
-1. Lass das Fahrgestell auf dem Kopf und schiebe die Kugelhalterung von hinten ein.
-2. Blaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen.
+1. Lass das Fahrgestell auf dem Kopf. Drehe die Kugelhalterung um, die Öffnung nach oben.
+2. Schiebe sie von hinten ein. Blaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen.
 
 ### 57 · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf#page=22)
 
@@ -1603,22 +1603,22 @@ Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung v
 
 **EN**
 
-1. Press the steel ball into the cup from below.
+1. Press the steel ball down into the open cup.
 2. Check it rolls freely.
 
 **NB**
 
-1. Trykk stålkulen inn i koppen nedenfra.
+1. Trykk stålkulen ned i den åpne koppen.
 2. Sjekk at den ruller fritt.
 
 **RU**
 
-1. Вставьте стальной шар в держатель снизу.
+1. Вставьте стальной шар сверху в открытый держатель.
 2. Убедитесь, что он свободно вращается.
 
 **DE**
 
-1. Drücke die Stahlkugel von unten in die Schale.
+1. Drücke die Stahlkugel von oben in die offene Schale.
 2. Prüfe, ob sie frei rollt.
 
 ## Rear bridge · Bakre bro · Задняя перемычка · Hintere Brücke

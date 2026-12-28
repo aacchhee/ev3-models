@@ -1250,6 +1250,13 @@
       ]
     }
   },
+  "upsideDown": [
+    "rear-lugs",
+    "rear-anchors",
+    "side-frames",
+    "install-caster",
+    "ball"
+  ],
   "steps": [
     {
       "id": "inner-rail",
@@ -2186,19 +2193,19 @@
       ],
       "text": [
         [
-          "Turn the bracket over.",
+          "Turn the bracket round so the button points right.",
           "Insert short blue ends in top holes 3 and 4 from the rear, and in the bottom hole."
         ],
         [
-          "Snu festet.",
+          "Snu festet så knappen peker mot høyre.",
           "Sett korte blå ender i øvre hull 3 og 4 bakfra og i det nederste hullet."
         ],
         [
-          "Переверните крепление.",
+          "Поверните крепление кнопкой вправо.",
           "Вставьте короткие синие концы в верхние отверстия 3 и 4 сзади и в нижнее отверстие."
         ],
         [
-          "Drehe den Halter um.",
+          "Drehe den Halter so, dass der Taster nach rechts zeigt.",
           "Stecke kurze blaue Enden oben in Loch 3 und 4 von hinten und unten ins letzte Loch."
         ]
       ],
@@ -4962,22 +4969,22 @@
       ],
       "text": [
         [
-          "Turn the base upside down.",
+          "Turn the base upside down, rear facing you.",
           "Place a black № 1 block between the rear lugs, cross facing back.",
           "Use step 47 to secure each side in turn."
         ],
         [
-          "Snu understellet opp ned.",
+          "Snu understellet opp ned med bakenden mot deg.",
           "Legg en svart blokk nr. 1 mellom de bakre ørene med krysset bakover.",
           "Fest én side om gangen som i trinn 47."
         ],
         [
-          "Переверните основание.",
+          "Переверните основание вверх дном, задом к себе.",
           "Поместите чёрный блок № 1 между задними проушинами крестом назад.",
           "Закрепите стороны по очереди по шагу 47."
         ],
         [
-          "Drehe das Fahrgestell um.",
+          "Stelle das Fahrgestell auf den Kopf, das Heck zu dir.",
           "Setze einen schwarzen Block Nr. 1 zwischen die hinteren Laschen, Kreuz nach hinten.",
           "Sichere jede Seite einzeln wie in Schritt 47."
         ]
@@ -5193,7 +5200,7 @@
           84
         ],
         "eye": [
-          1,
+          -1,
           0,
           0
         ],
@@ -5622,20 +5629,20 @@
       "refs": [],
       "text": [
         [
-          "Keep the base upside down and slide the caster in from behind.",
-          "Blue crosses enter the black blocks and black pins enter the motor tabs."
+          "Keep the base upside down. Turn the caster over so the cup opens upwards.",
+          "Slide it in from behind. Blue crosses enter the black blocks and black pins enter the motor tabs."
         ],
         [
-          "Hold understellet opp ned og skyv inn kulehjulet bakfra.",
-          "Blå kors går i de svarte klossene og svarte pinner i motorfestene."
+          "Hold understellet opp ned. Snu kulehjulet så koppen er åpen oppover.",
+          "Skyv det inn bakfra. Blå kors går i de svarte klossene og svarte pinner i motorfestene."
         ],
         [
-          "Держите основание вверх дном и задвиньте шаровую опору сзади.",
-          "Синие кресты входят в чёрные блоки, чёрные штифты в ушки моторов."
+          "Держите основание вверх дном. Переверните шаровую опору отверстием вверх.",
+          "Задвиньте её сзади. Синие кресты входят в чёрные блоки, чёрные штифты в ушки моторов."
         ],
         [
-          "Lass das Fahrgestell auf dem Kopf und schiebe die Kugelhalterung von hinten ein.",
-          "Blaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen."
+          "Lass das Fahrgestell auf dem Kopf. Drehe die Kugelhalterung um, die Öffnung nach oben.",
+          "Schiebe sie von hinten ein. Blaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen."
         ]
       ],
       "eye": [
@@ -5697,19 +5704,19 @@
       ],
       "text": [
         [
-          "Press the steel ball into the cup from below.",
+          "Press the steel ball down into the open cup.",
           "Check it rolls freely."
         ],
         [
-          "Trykk stålkulen inn i koppen nedenfra.",
+          "Trykk stålkulen ned i den åpne koppen.",
           "Sjekk at den ruller fritt."
         ],
         [
-          "Вставьте стальной шар в держатель снизу.",
+          "Вставьте стальной шар сверху в открытый держатель.",
           "Убедитесь, что он свободно вращается."
         ],
         [
-          "Drücke die Stahlkugel von unten in die Schale.",
+          "Drücke die Stahlkugel von oben in die offene Schale.",
           "Prüfe, ob sie frei rollt."
         ]
       ],

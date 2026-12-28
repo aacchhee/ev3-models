@@ -469,7 +469,7 @@ cor3:
           hint: "corOriginal added"
         - page: 8
           plate: cor3-colour-spacers
-          text: ["Turn the bracket over.\nInsert short blue ends in top holes 3 and 4 from the rear, and in the bottom hole.", "Snu festet.\nSett korte blå ender i øvre hull 3 og 4 bakfra og i det nederste hullet.", "Переверните крепление.\nВставьте короткие синие концы в верхние отверстия 3 и 4 сзади и в нижнее отверстие.", "Drehe den Halter um.\nStecke kurze blaue Enden oben in Loch 3 und 4 von hinten und unten ins letzte Loch."]
+          text: ["Turn the bracket round so the button points right.\nInsert short blue ends in top holes 3 and 4 from the rear, and in the bottom hole.", "Snu festet så knappen peker mot høyre.\nSett korte blå ender i øvre hull 3 og 4 bakfra og i det nederste hullet.", "Поверните крепление кнопкой вправо.\nВставьте короткие синие концы в верхние отверстия 3 и 4 сзади и в нижнее отверстие.", "Drehe den Halter so, dass der Taster nach rechts zeigt.\nStecke kurze blaue Enden oben in Loch 3 und 4 von hinten und unten ins letzte Loch."]
           hint: "corOriginal added"
         - page: 8
           plate: cor3-sensor-links
@@ -593,7 +593,7 @@ cor3:
       steps:
         - page: 20
           plate: cor3-rear-lugs
-          text: ["Turn the base upside down.\nPlace a black № 1 block between the rear lugs, cross facing back.\nUse step 47 to secure each side in turn.", "Snu understellet opp ned.\nLegg en svart blokk nr. 1 mellom de bakre ørene med krysset bakover.\nFest én side om gangen som i trinn 47.", "Переверните основание.\nПоместите чёрный блок № 1 между задними проушинами крестом назад.\nЗакрепите стороны по очереди по шагу 47.", "Drehe das Fahrgestell um.\nSetze einen schwarzen Block Nr. 1 zwischen die hinteren Laschen, Kreuz nach hinten.\nSichere jede Seite einzeln wie in Schritt 47."]
+          text: ["Turn the base upside down, rear facing you.\nPlace a black № 1 block between the rear lugs, cross facing back.\nUse step 47 to secure each side in turn.", "Snu understellet opp ned med bakenden mot deg.\nLegg en svart blokk nr. 1 mellom de bakre ørene med krysset bakover.\nFest én side om gangen som i trinn 47.", "Переверните основание вверх дном, задом к себе.\nПоместите чёрный блок № 1 между задними проушинами крестом назад.\nЗакрепите стороны по очереди по шагу 47.", "Stelle das Fahrgestell auf den Kopf, das Heck zu dir.\nSetze einen schwarzen Block Nr. 1 zwischen die hinteren Laschen, Kreuz nach hinten.\nSichere jede Seite einzeln wie in Schritt 47."]
           hint: "corOriginal added"
         - page: 20
           plate: cor3-rear-anchors
@@ -633,11 +633,11 @@ cor3:
           hint: "corOriginal added"
         - page: 23
           plate: cor3-install-caster
-          text: ["Keep the base upside down and slide the caster in from behind.\nBlue crosses enter the black blocks and black pins enter the motor tabs.", "Hold understellet opp ned og skyv inn kulehjulet bakfra.\nBlå kors går i de svarte klossene og svarte pinner i motorfestene.", "Держите основание вверх дном и задвиньте шаровую опору сзади.\nСиние кресты входят в чёрные блоки, чёрные штифты в ушки моторов.", "Lass das Fahrgestell auf dem Kopf und schiebe die Kugelhalterung von hinten ein.\nBlaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen."]
+          text: ["Keep the base upside down. Turn the caster over so the cup opens upwards.\nSlide it in from behind. Blue crosses enter the black blocks and black pins enter the motor tabs.", "Hold understellet opp ned. Snu kulehjulet så koppen er åpen oppover.\nSkyv det inn bakfra. Blå kors går i de svarte klossene og svarte pinner i motorfestene.", "Держите основание вверх дном. Переверните шаровую опору отверстием вверх.\nЗадвиньте её сзади. Синие кресты входят в чёрные блоки, чёрные штифты в ушки моторов.", "Lass das Fahrgestell auf dem Kopf. Drehe die Kugelhalterung um, die Öffnung nach oben.\nSchiebe sie von hinten ein. Blaue Kreuze kommen in die schwarzen Blöcke, schwarze Stifte in die Motorlaschen."]
           hint: "corOriginal added"
         - page: 22
           plate: cor3-ball
-          text: ["Press the steel ball into the cup from below.\nCheck it rolls freely.", "Trykk stålkulen inn i koppen nedenfra.\nSjekk at den ruller fritt.", "Вставьте стальной шар в держатель снизу.\nУбедитесь, что он свободно вращается.", "Drücke die Stahlkugel von unten in die Schale.\nPrüfe, ob sie frei rollt."]
+          text: ["Press the steel ball down into the open cup.\nCheck it rolls freely.", "Trykk stålkulen ned i den åpne koppen.\nSjekk at den ruller fritt.", "Вставьте стальной шар сверху в открытый держатель.\nУбедитесь, что он свободно вращается.", "Drücke die Stahlkugel von oben in die offene Schale.\nPrüfe, ob sie frei rollt."]
           hint: "corOriginal corDetail added"
     - title: ["Rear bridge", "Bakre bro", "Задняя перемычка", "Hintere Brücke"]
       steps:

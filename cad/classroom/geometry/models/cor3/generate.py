@@ -2,6 +2,7 @@
 from argparse import ArgumentParser
 from collections import Counter
 from contextlib import contextmanager
+from dataclasses import replace
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -99,7 +100,7 @@ def render(plan, parts, frames, numbers, dest, cover):
     import draw
     from PIL import Image
     draw.thumb = __import__('functools').cache(draw.thumb)
-    items = {i: row(line) for i, line in parts.items()}
+    items = parts_upright = {i: row(line) for i, line in parts.items()}
     dest.mkdir(exist_ok=True, parents=True)
     from leads import lead
     with drawing_views(), TemporaryDirectory(dir=dest) as folder:
@@ -110,6 +111,9 @@ def render(plan, parts, frames, numbers, dest, cover):
             credit(image, dest / 'cor3-adapted.png')
         for number in numbers:
             frame = frames[number - 1]
+            items = parts_upright
+            if frame.step['id'] in plan['upsideDown']:
+                items, frame = upside_down(items, frame)
             step = frame.step
             earlier = [items[i] for i in frame.before]
             groups = [([items[i] for i in ids], offset) for ids, offset in frame.pull]
@@ -148,11 +152,51 @@ def render(plan, parts, frames, numbers, dest, cover):
                            if routes[name].get('first') == step['id'] or step['id'].startswith('wire-')]
             if connections:
                 image = frame_detail(image, connector_detail(routes, connections, items))
+            if step['id'] == 'rear-lugs':
+                image = frame_detail(image, turn_over(items, frame.before))
             if step['id'] == 'start-here':
                 image = frame_detail(image, changeover(items))
             if step['id'].endswith('-launch'):
                 image = frame_detail(image, button_panel(items[161]))
             credit(image, dest / (plate(step) + '.png'))
+
+
+def upside_down(items, frame):
+    """Roll the base over its long axis, front still ahead, as the builder holds it.
+
+    The plan keeps its placements, pulls, arrows and cameras in the upright frame.
+    """
+    from assembly import rotation
+    turn = rotation(180, 'z', [0, 0, 0])
+
+    def rolled(vector):
+        return [-vector[0], -vector[1], vector[2]]
+
+    step = {**frame.step, 'eye': rolled(frame.step['eye'])}
+    if 'arrows' in step:
+        step['arrows'] = [[rolled(point) for point in arrow] for arrow in step['arrows']]
+    if 'detail' in step:
+        step['detail'] = {**step['detail'], 'eye': rolled(step['detail']['eye'])}
+    turned = {i: (part, colour, turn @ m) for i, (part, colour, m) in items.items()}
+    return turned, replace(frame, step=step, pull=[(ids, rolled(v)) for ids, v in frame.pull])
+
+
+def turn_over(items, keys):
+    """The base before and after it is rolled onto its top, seen from the rear."""
+    import draw
+    from assembly import rotation
+    from PIL import Image, ImageDraw
+
+    turn = rotation(180, 'z', [0, 0, 0])
+    panel = Image.new('RGB', (1120, 390), 'white')
+    for x, roll in ((0, turn), (640, None)):
+        scene = [(part, colour, m if roll is None else roll @ m, True)
+                 for part, colour, m in (items[k] for k in keys)]
+        panel.paste(draw.straight(scene, [.42, -.5, -1], 480, 390), (x, 0))
+    pen = ImageDraw.Draw(panel)
+    pen.arc((505, 130, 615, 240), 180, 360, fill=draw.DARK, width=9)
+    pen.polygon([(610, 222), (590, 182), (631, 182)], fill=draw.DARK)
+    return panel
 
 
 def changeover(items):

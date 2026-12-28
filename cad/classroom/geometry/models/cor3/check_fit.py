@@ -73,6 +73,7 @@ def check_frames():
 def joints_and_stock(ids, name):
     counts = Counter(count_guide.norm(PARTS[i][0]) for i in ids)
     require(not count_guide.short(counts, [('45544', 1)]), f'Stock short for {name}')
+    seats(ids)
     links = defaultdict(set)
     for i, j, *_ in joints(lib, rows(ids)):
         a, b = ids[i], ids[j]
@@ -100,6 +101,27 @@ def joints_and_stock(ids, name):
     require(links[63] == {9, 14, 50, 55, *range(61, 63), *range(64, 68)}, 'Tool shaft')
     print(name, len(ids), 'connected pieces within one core set, plus five leads')
     return links
+
+
+def seats(ids):
+    """Every collar rests outside the holes and every pin or axle fills whole studs."""
+    placed_rows = rows(ids)
+    for i, j, axis, (tip, end), hole in joints(lib, placed_rows):
+        start, stop = sorted((np.asarray(p) - tip) @ axis for p in hole)
+        inside = min(stop, np.linalg.norm(end - tip)) - max(start, 0)
+        whole = inside > 18 and abs(inside - 20 * round(inside / 20)) < 1.6
+        require(whole or stop - start - inside < 1.6, (ids[i], ids[j], 'Partly seated', inside))
+        for collar in collars(PARTS[ids[i]][0]):
+            require(not start + 1.5 < collar < stop - 1.5, (ids[i], ids[j], 'Collar inside a hole'))
+
+
+@cache
+def collars(part):
+    """Centres of the collars of a pin, measured from its first end."""
+    points = lib.triangles(part).reshape(-1, 3)
+    wide = np.unique(points[np.linalg.norm(points[:, 1:], axis=1) > 6.95][:, 0])
+    groups = np.split(wide, np.flatnonzero(np.diff(wide) > 8) + 1) if len(wide) else []
+    return [(g[0] + g[-1]) / 2 - points[:, 0].min() for g in groups]
 
 
 def wheels(links):
