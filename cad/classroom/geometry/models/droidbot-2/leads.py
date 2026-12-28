@@ -3,30 +3,33 @@ import numpy as np
 from PIL import ImageDraw
 
 import draw
+import keyed_leads
 import pull
 
 
-def span(key, route, first, last, gap=0):
-    # Keep the spline tangents at both ends. Cut at the named control points
-    # so the far plug, which connects to the EV3 later, is never drawn here.
-    points = route['points']
-    name = draw.tube(f'lead-{key}-{first}-{last}-{gap}', points)
-    mesh, colours = draw.TUBE[name + '.dat']
-    # Each of the 14 sides has two triangles per interval, plus two end caps.
-    sides = mesh[:-28].reshape(-1, 28, 3, 3)
-    axis = sides[:, ::2, 0].mean(axis=1)
-    i, j = [np.argmin(np.linalg.norm(axis - points[k], axis=1)) for k in (first, last)]
-    strip = sides[i:j].reshape(-1, 3, 3).copy()
-    if gap:
-        # Slide the sleeve back along the plug axis, tapering this displacement
-        # to zero by the next bend, before the lead reaches the rear bar.
-        stop = max(-170, points[last][0]) if points[0][0] > -170 else points[last][0]
-        travel = points[0][0] - 24 - stop
-        if travel <= gap:
-            raise ValueError(f'Insufficient room to pull out the {key} plug')
-        strip[..., 0] -= gap * np.clip((strip[..., 0] - stop) / travel, 0, 1)
-    draw.TUBE[name + '.dat'] = strip, colours[:len(strip)]
+def cut(rings):
+    """Close both ends of a stretch of cable."""
+    caps = rings[[0, -1]].mean(axis=1, keepdims=True).repeat(rings.shape[1], axis=1)
+    return np.concatenate([caps[:1], rings, caps[1:]])
+
+
+def span(key, route, parts, start, stop, move=(0, 0, 0)):
+    """The cable from start to stop, in cm from its first plug. The far plug, which goes into the EV3 later, is hidden.
+
+    move is the offset of the first plug, for a route whose points already leave from there.
+    """
+    centres, rings, plugs = keyed_leads.lead(route, parts, (move, (0, 0, 0)))
+    arc = np.r_[0, np.linalg.norm(np.diff(centres, axis=0), axis=1).cumsum()] / 25
+    stretch = cut(rings[(arc >= start) & (arc <= stop)])
+    name = keyed_leads.solid(draw, f'lead-{key}-{len(draw.TUBE)}', None, stretch, [] if start else plugs[:1])
     return name, route['colour'], np.eye(4), np.zeros(3)
+
+
+def pulled(route, move):
+    """A plug that is pulled out takes the first 7 cm of its cable along, less and less."""
+    points = np.array(route['points'], float)
+    along = np.r_[0, np.linalg.norm(np.diff(points, axis=0), axis=1).cumsum()] / 25
+    return {**route, 'points': points + np.clip(1 - along / 7, 0, 1)[:, None] * move}
 
 
 def mark_ports(image, eye, old, new, ports):
@@ -69,14 +72,15 @@ def render(path, n, frame, parts, routes, info):
             raise ValueError(f'Step {n} needs both latch contacts')
     for key, start, stop, gap in info['spans']:
         route = routes[key]
-        new.append(span(key, route, start, stop, gap))
+        new.append(span(key, pulled(route, (-gap, 0, 0)), parts, start, stop, (-gap, 0, 0)))
         if gap:
-            end = np.array(route['points'][0])
+            # The plug slides in along +X, into the mouth of the socket.
+            end = (keyed_leads.ends(route, parts)[0] @ [0, -2, 9, 1])[:3]
             ports.append(end)
             tip = end - [gap, 0, 0]
             arrows.append((tip, end))
             dx, dy = info['offsets'][key]
-            extra.append((str(route['lengthCm']) + ' cm', tip - [14, 0, 0], dx, dy))
+            extra.append((str(route['cm']) + ' cm', tip - [14, 0, 0], dx, dy))
     image = draw.step(path, n, old, new, step['eye'], arrows=arrows, rings=rings,
                       extra=extra, boxparts=[], tags=step.get('tags', []))
     if draw.step.hidden:

@@ -56,6 +56,17 @@ optical pairs are 96 mm apart. The nominal wheel and caster contact plane
 gives about 9 mm of clearance beneath both sensor cases. Check illumination
 on the actual surface before line following.
 
+## Battery access
+
+The rechargeable battery charges below ports 1–4 with the robot assembled.
+For six AA cells, the additional drawings after step 105 start from the
+completed robot on page 138. Release only leads 2 and 4. Their loops cross
+the left brace. Hold lead 3 ahead of the right rail. The brace views omit
+the cables. The EV3 lifts straight off the rear latch, leaving the two blue
+pins and the beam in place. Short cable ends at the brick show which plugs
+stay in. The last view separates the AA lid from the case using the two
+components of part 95646. Reassemble in reverse order.
+
 ## Regenerate
 
 Run from the repository root on Linux with Python 3.12, NumPy 2.3.5,
@@ -73,6 +84,7 @@ python tools/prepare_drawings.py
 python cad/step_plan.py "$model"
 python cad/step_plan.py "$model" --step upper-locks --output build/upper-locks.ldr
 python "$model/generate.py" --only 2,top-hinges,cover --output build/preview
+python "$model/generate.py" --only 106,107,108,109,110 --output build/service --check
 python "$model/generate.py" --images --output "$out"
 ```
 
@@ -87,6 +99,7 @@ cp "$out/cad-covers/droidbot-2.png" studio/guides/lessons/cad-covers/
 python tools/rover_guide.py droidbot-2
 python tools/rover_guide.py droidbot-2 --check
 python "$model/insertion.py"
+python tools/routine-check/battery.py "$model/model.ldr"
 python "$model/generate.py" --check --clearance --stage "$out/routine"
 python tools/routine-check/routine.py "$out/routine/model.ldr" --sets 45544x2
 python tools/routine-check/count_guide.py "$model/model.ldr" --sets 45544
@@ -95,9 +108,13 @@ python -m unittest tests.test_droidbot_2
 python -O -m unittest tests.test_droidbot_2
 ```
 
+The insertion check also sweeps the two braces and the EV3 along the
+arrows in the battery drawings. Check the grip on the braces, the release
+of the clips and how freely the cables follow the lift on a physical build.
+
 The routine check reads the rigid assembly and its photo selection. The guide
-publisher also checks the flexible leads. The clearance check samples the
-drawn lead centre lines and plug envelopes against the final assembly and one another. Leave
+publisher also checks the flexible leads. The clearance check measures the
+drawn flat cables with both plugs, from tip to tip, against the final assembly and one another. Leave
 slack above the frame and check both wheels turn freely after wiring. These
 estimates do not model cable stiffness, plug latches or tyre compression.
 

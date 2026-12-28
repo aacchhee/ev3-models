@@ -82,9 +82,10 @@
         "A": "medium",
         "B": "large",
         "C": "large",
-        "4": "infrared"
+        "4": "infrared",
+        "3": "color"
       },
-      "optional": "",
+      "optional": "3",
       "drive": [
         "B",
         "C"

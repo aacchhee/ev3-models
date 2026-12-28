@@ -17,7 +17,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 - [25 · Kulehjul og drivhjul](#trinn-25)
 - [36 · EV3-kloss og kabler](#trinn-36)
 - [49 · Mellomstor motor og gyrosensor](#trinn-49)
-- [59 · Bytte batterier](#trinn-59)
+- [59 · Bytt batterier](#trinn-59)
 
 ## Ramme og fargesensor
 
@@ -44,8 +44,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/left-connectors.png" alt="1× 42003, 2× 2780, 1× 6536, 1× 43093" width="424">
 
-1. Skyv to svarte pinner inn i en mørkegrå kobling med 3 hull.
-2. Skyv kryssenden av en blå akselpinne inn i en lysegrå kobling med 2 hull.
+1. Skyv to svarte pinner inn i en mørkegrå kobling med 3 hull fra siden som vender mot deg.
+2. Skyv en blå akselpinne fra samme side inn i en lysegrå kobling med 2 hull, med kryssenden først.
 
 ![Trinn 3](../../studio/guides/lessons/cad-tracked/endeavour-step-03.png)
 
@@ -53,7 +53,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 1. Trykk den mørke koblingen ned på den venstre blå pinnen.
 2. Trykk den lyse koblingen opp på den venstre svarte pinnen.
-3. Alle tre nye pinner peker inn mot midten av rammen.
+3. Hold den lyse koblingen vendt innover til du fester den i trinn 5.
 
 ![Trinn 4](../../studio/guides/lessons/cad-tracked/endeavour-step-04.png)
 
@@ -61,8 +61,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/left-angle.png" alt="1× 32526" width="106">
 
-1. Trykk en grå L-bjelke på de tre pinnene.
-2. Den blå pinnen går inn i det tredje hullet ovenfra.
+1. Rett inn det tredje hullet ovenfra i en grå L-bjelke mot den blå pinnen.
+2. Trykk bjelken på alle tre pinnene fra innsiden av rammen.
 
 ![Trinn 5](../../studio/guides/lessons/cad-tracked/endeavour-step-05.png)
 
@@ -70,14 +70,15 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/right-connectors.png" alt="1× 42003, 2× 2780, 1× 6536, 1× 43093" width="424">
 
-1. Lag de samme to koblingene til høyre side.
+1. Speilvend trinn 3 for høyre side.
+2. Skyv alle tre pinnene inn fra siden som vender mot deg, den blå med kryssenden først.
 
 ![Trinn 6](../../studio/guides/lessons/cad-tracked/endeavour-step-06.png)
 
 ### Trinn 7
 
-1. Sett dem på høyre side på samme måte.
-2. Disse tre pinnene peker også inn mot midten.
+1. På høyre side trykker du den mørke koblingen på ovenfra og den lyse nedenfra.
+2. Hold den lyse koblingen vendt innover til du fester den i trinn 8.
 
 ![Trinn 7](../../studio/guides/lessons/cad-tracked/endeavour-step-07.png)
 
@@ -86,7 +87,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 <img src="trays/right-angle.png" alt="1× 32526" width="106">
 
 1. Skyv den andre L-bjelken rett inn forfra ved siden av den første.
-2. Trykk den sidelengs på de tre pinnene.
+2. Trykk den mot høyre på alle tre pinnene.
 3. Bruk en løs bjelke til å skyve med om nødvendig.
 
 ![Trinn 8](../../studio/guides/lessons/cad-tracked/endeavour-step-08.png)
@@ -97,7 +98,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 1. Skyv fargesensoren inn forfra, mellom L-bjelkene.
 2. Linsen peker ned og kabelkontakten opp.
-3. Hold sensoren der til neste trinn.
+3. Hold sensoren mens du setter inn pinnen i trinn 10.
 
 ![Trinn 9](../../studio/guides/lessons/cad-tracked/endeavour-step-09.png)
 
@@ -107,6 +108,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 1. Sett en lang blå pinne fra venstre inn i det nederste hullet med den lange enden først.
 2. Stopp ved kragen slik at én tapp stikker ut.
+3. Sensoren kan fortsatt vippe til akslingen i trinn 11 låser den.
 
 ![Trinn 10](../../studio/guides/lessons/cad-tracked/endeavour-step-10.png)
 
@@ -114,7 +116,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/colour-axle.png" alt="1× 4519 (3)" width="106">
 
-1. Skyv den grå 3-akslingen gjennom hullet over pinnen.
+1. Skyv den grå 3-akslingen fra venstre gjennom hullet over pinnen.
 2. Sentrer den slik at begge endene flukter med L-bjelkene.
 
 ![Trinn 11](../../studio/guides/lessons/cad-tracked/endeavour-step-11.png)
@@ -126,7 +128,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 <img src="trays/right-drive.png" alt="1× 95658, 2× 6558" width="212">
 
 1. Hold høyre motor mot rammen med det røde navet foran.
-2. Skyv to blå pinner gjennom toppfestet med den lange enden først.
+2. Skyv to blå pinner fra høyre gjennom toppfestet med den lange enden først.
 3. Bruk sidehull 2 og 3 forfra.
 
 ![Trinn 12](../../studio/guides/lessons/cad-tracked/endeavour-step-12.png)
@@ -144,7 +146,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/left-drive.png" alt="1× 95658" width="106">
 
-1. Skyv den andre store motoren inn på de to pinnene.
+1. Skyv den andre store motoren inn på de to pinnene fra venstre.
 2. Det røde navet er foran her også.
 
 ![Trinn 14](../../studio/guides/lessons/cad-tracked/endeavour-step-14.png)
@@ -155,7 +157,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 1. Se nedenfra.
 2. Legg den store rammen på tvers bak med tverrstengene mellom motorfestene.
-3. Hold den til neste trinn.
+3. Hold rammen til du fester den i trinn 16.
 
 ![Trinn 15](../../studio/guides/lessons/cad-tracked/endeavour-step-15.png)
 
@@ -164,7 +166,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 <img src="trays/frame-stops.png" alt="4× 32054" width="106">
 
 1. Skyv to røde pinner med stopper inn i hver motor, utenfra.
-2. De går gjennom øret og inn i tverrstykket.
+2. Trykk pinnene gjennom motorfestene og inn i tverrstangen helt til stopperen.
 
 ![Trinn 16](../../studio/guides/lessons/cad-tracked/endeavour-step-16.png)
 
@@ -174,7 +176,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/touch-rail.png" alt="1× 32525 (11), 2× 2780" width="212">
 
-1. Skyv to svarte pinner inn i en grå bjelke med 11 hull.
+1. Skyv to svarte pinner inn i en grå bjelke med 11 hull fra siden som vender mot deg.
 2. Bruk det tredje og femte hullet fra den ene enden. Denne enden blir foran.
 
 ![Trinn 17](../../studio/guides/lessons/cad-tracked/endeavour-step-17.png)
@@ -192,7 +194,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/touch-tip.png" alt="1× 32062" width="106">
 
-1. Skyv den røde 2-akslingen halvveis inn i knappen.
+1. Skyv den røde 2-akslingen halvveis inn i knappen forfra.
 2. Trykk og slipp for å sjekke at knappen spretter ut igjen.
 
 ![Trinn 19](../../studio/guides/lessons/cad-tracked/endeavour-step-19.png)
@@ -200,8 +202,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 ### Trinn 20
 
 1. Snu roboten riktig vei.
-2. Trykk denne delen fast på høyre side, med sensoren på innsiden.
-3. De blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra.
+2. Rett inn det første og tredje hullet bakfra i bjelken mot de blå pinnene.
+3. Trykk delen på fra høyre med trykksensoren på innsiden.
 
 ![Trinn 20](../../studio/guides/lessons/cad-tracked/endeavour-step-20.png)
 
@@ -209,7 +211,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/range-rail.png" alt="1× 32525 (11), 2× 2780" width="212">
 
-1. Skyv to svarte pinner inn i den andre bjelken med 11 hull.
+1. Skyv to svarte pinner inn i den andre bjelken med 11 hull fra siden som vender mot deg.
 2. Bruk det tredje og femte hullet fra enden foran her også.
 
 ![Trinn 21](../../studio/guides/lessons/cad-tracked/endeavour-step-21.png)
@@ -234,8 +236,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 ### Trinn 24
 
-1. Trykk delen med ultralydsensoren fast på venstre side, med sensoren på innsiden.
-2. De blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra.
+1. Rett inn det første og tredje hullet bakfra i bjelken mot de blå pinnene.
+2. Trykk delen på fra venstre med ultralydsensoren på innsiden.
 
 ![Trinn 24](../../studio/guides/lessons/cad-tracked/endeavour-step-24.png)
 
@@ -245,7 +247,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/caster-beam.png" alt="1× 32316 (5), 2× 2780, 2× 6558" width="318">
 
-1. Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull.
+1. Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull fra siden som vender fra deg.
 2. Skyv to lange blå pinner inn i det andre og fjerde hullet fra motsatt side, med den korte enden først.
 
 ![Trinn 25](../../studio/guides/lessons/cad-tracked/endeavour-step-25.png)
@@ -261,8 +263,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/caster-socket.png" alt="1× 92911" width="106">
 
-1. Trykk den mørkegrå holderen på de to blå pinnene.
-2. Åpningen vender ned.
+1. Trykk den mørkegrå holderen bakfra inn på de blå pinnene helt inntil den grå bjelken.
+2. Hold åpningen ned til bjelken i trinn 28 låser holderen på plass.
 
 ![Trinn 27](../../studio/guides/lessons/cad-tracked/endeavour-step-27.png)
 
@@ -270,7 +272,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/caster-lock.png" alt="1× 32523" width="106">
 
-1. Trykk den svarte 3-hullsbjelken på de to pinneendene.
+1. Trykk den svarte 3-hullsbjelken bakfra inn på pinnene helt inntil holderen.
 
 ![Trinn 28](../../studio/guides/lessons/cad-tracked/endeavour-step-28.png)
 
@@ -287,7 +289,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 <img src="trays/wheel-axles.png" alt="2× 55013 (8), 2× 6590" width="212">
 
 1. Lag to slike akslinger.
-2. Skyv en grå bøssing inn på en aksling med lengde 8, helt til stopperen.
+2. Skyv en grå bøssing fra den frie enden av hver 8-aksling helt til stopperen.
 
 ![Trinn 30](../../studio/guides/lessons/cad-tracked/endeavour-step-30.png)
 
@@ -304,7 +306,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/wheel-bushes.png" alt="2× 6590" width="106">
 
-1. Skyv en bøssing til inn på hver aksling, tett inntil felgen.
+1. Skyv en bøssing til inn på hver aksling helt inntil felgen.
+2. Omtrent 4 hull av akslingen skal fortsatt stikke ut.
 
 ![Trinn 32](../../studio/guides/lessons/cad-tracked/endeavour-step-32.png)
 
@@ -339,9 +342,9 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/brick-brackets.png" alt="2× 2780, 2× 44809" width="212">
 
-1. Finn de tre hullene på rad øverst bak på hver stor motor.
-2. Skyv en svart pinne inn i det midterste.
-3. Trykk en rød vinkelkobling på den, med den øvre armen framover.
+1. Skyv en svart pinne bakfra inn i det midterste av de tre øverste hullene på hver stor motor.
+2. Trykk en rød vinkelkobling på hver pinne med den øvre armen framover.
+3. Koblingene kan fortsatt vri seg til du setter på klossen i trinn 40.
 
 ![Trinn 36](../../studio/guides/lessons/cad-tracked/endeavour-step-36.png)
 
@@ -349,7 +352,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/upright-pins.png" alt="2× 2780" width="106">
 
-1. Skyv en svart pinne ned i toppen av hver rød kobling.
+1. Skyv en svart pinne ovenfra og ned i hver rød kobling.
 
 ![Trinn 37](../../studio/guides/lessons/cad-tracked/endeavour-step-37.png)
 
@@ -377,9 +380,9 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/ev3-brick.png" alt="1× 95646" width="106">
 
-1. Sett inn oppladede batterier før du fester klossen.
-2. Senk de ytterste bakre hullene på de to pinnene med portene A til D fremover.
-3. Sjekk at ingen kabel er i klem.
+1. Sett inn det oppladbare batteriet eller 6 AA-batterier som alternativ.
+2. Hold motorpluggene foran klossen og senk de ytterste bakre hullene på pinnene med portene A–D framover.
+3. Pass på at kablene ligger fritt og støtt klossen til sidestøtten i trinn 44 holder den.
 
 ![Trinn 40](../../studio/guides/lessons/cad-tracked/endeavour-step-40.png)
 
@@ -403,7 +406,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/left-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Skyv to svarte pinner inn i de to forreste hullene i den øverste raden på venstre side av klossen.
+1. Skyv to svarte pinner fra venstre inn i de to fremste hullene i øverste rad på klossen.
 2. Skyv den runde enden av en blå akselpinne inn i den lange bjelken, i det andre hullet bakfra.
 
 ![Trinn 43](../../studio/guides/lessons/cad-tracked/endeavour-step-43.png)
@@ -421,7 +424,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/left-hanger-pins.png" alt="2× 2780" width="106">
 
-1. Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
+1. Skyv to svarte pinner fra venstre inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
 
 ![Trinn 45](../../studio/guides/lessons/cad-tracked/endeavour-step-45.png)
 
@@ -429,7 +432,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/right-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Gjenta trinn 43 på høyre side med to nye svarte pinner og en blå akselpinne.
+1. Gjenta trinn 43 fra høyre med to svarte pinner og en blå akselpinne med den runde enden først.
 
 ![Trinn 46](../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
 
@@ -446,7 +449,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/right-hanger-pins.png" alt="2× 2780" width="106">
 
-1. Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
+1. Skyv to svarte pinner fra høyre inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
 
 ![Trinn 48](../../studio/guides/lessons/cad-tracked/endeavour-step-48.png)
 
@@ -456,7 +459,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/medium-bracket.png" alt="1× 32526, 2× 2780" width="212">
 
-1. Skyv to svarte pinner inn i den hvite L-bjelken.
+1. Skyv to svarte pinner inn i den hvite L-bjelken fra siden som vender mot deg.
 2. Bruk det første og tredje hullet fra enden av den lange armen.
 
 ![Trinn 49](../../studio/guides/lessons/cad-tracked/endeavour-step-49.png)
@@ -473,8 +476,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 ### Trinn 51
 
-1. Trykk denne delen fast på den venstre vinklede bjelken, med det røde navet foran.
-2. Pinnene går inn i de to øverste hullene i den korte armen.
+1. Rett inn de to øverste hullene i den korte armen mot pinnene på den venstre vinklede bjelken.
+2. Trykk delen på fra venstre med det røde navet foran.
 
 ![Trinn 51](../../studio/guides/lessons/cad-tracked/endeavour-step-51.png)
 
@@ -497,7 +500,7 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 <img src="trays/gyro-bracket.png" alt="1× 32009, 2× 2780" width="212">
 
-1. Skyv to svarte pinner inn i den tredje hvite vinklede bjelken.
+1. Skyv to svarte pinner inn i den tredje hvite vinklede bjelken fra siden som vender mot deg.
 2. Bruk det andre og fjerde hullet fra enden av den lange armen.
 
 ![Trinn 54](../../studio/guides/lessons/cad-tracked/endeavour-step-54.png)
@@ -514,8 +517,8 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 ### Trinn 56
 
-1. Trykk denne delen fast på den høyre vinklede bjelken.
-2. Pinnene går inn i det andre og tredje hullet i den korte armen, regnet ovenfra.
+1. Rett inn det andre og tredje hullet ovenfra i den korte armen mot pinnene på den høyre vinklede bjelken.
+2. Trykk delen på fra høyre.
 
 ![Trinn 56](../../studio/guides/lessons/cad-tracked/endeavour-step-56.png)
 
@@ -537,12 +540,13 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 ![Trinn 58](../../studio/guides/lessons/cad-tracked/endeavour-step-58.png)
 
-## Bytte batterier
+## Bytt batterier
 
 ### Trinn 59
 
-1. Slå av EV3 før batteribytte.
-2. Trykk inn klipsene og trekk alle fire sensorkablene ut av klossen.
+1. Lad det oppladbare batteriet i kontakten under portene 1 til 4 uten å ta av noe.
+2. Slå av EV3 før du bytter AA-batteriene.
+3. Trykk inn klipsene og trekk alle fire sensorkablene ut av klossen.
 
 ![Trinn 59](../../studio/guides/lessons/cad-tracked/endeavour-step-59.png)
 
@@ -555,15 +559,15 @@ For å kjøre mot en hindring kobler du trykksensoren til 1 og ultralydsensoren 
 
 ### Trinn 61
 
-1. Trekk begge de hvite sidestøttene utover.
+1. Støtt klossen mens du trekker begge de hvite sidestøttene utover.
 2. La mellomstor motor og gyrosensor sitte på støttene.
 
 ![Trinn 61](../../studio/guides/lessons/cad-tracked/endeavour-step-61.png)
 
 ### Trinn 62
 
-1. Løft av klossen og bytt batterier.
-2. Gjenta trinn 40–42 for å montere klossen og koble til drivmotorer og sensorer.
-3. Trykk begge støttene på plass og koble til A og 2 igjen.
+1. Løft klossen rett opp og bytt alle 6 AA-batteriene.
+2. Sett på klossen som i trinn 40 og trykk begge sidestøttene tilbake på pinnene.
+3. Koble til i omvendt rekkefølge, først motorene (trinn 42 og 53), så sensorene (41 og 57).
 
 ![Trinn 62](../../studio/guides/lessons/cad-tracked/endeavour-step-62.png)

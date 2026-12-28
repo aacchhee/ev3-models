@@ -85,12 +85,13 @@ def guide():
         step = frame.step
         key = step['id']
         printed = plan['printedStep'][key]
-        page = next(i for i, last in enumerate((7, 12, 13, 16, 19, 20), 3) if printed <= last)
+        page = next(i for i, last in enumerate((7, 12, 13, 16, 19, 20), 3) if printed <= last) if printed else 0
         if chapter := plan['chapters'].get(key):
             if n>1:
                 items.append('::::')
-            tab = chapter['tab']
-            items.append(f':::: {{.chapter data-tab="{tab}"}}')
+            tab = chapter.get('tab', 'Batteries')
+            attr = f'data-tab="{tab}"' if 'tab' in chapter else 'data-service="yes"'
+            items.append(f':::: {{.chapter {attr}}}')
             title = localized(chapter['title'], ' ')
             items.append(f'## {title} {{#discovery-{tab.lower()}}}')
         captions = localized(('<br>'.join(actions) for actions in step['text']), '\n')
@@ -130,6 +131,9 @@ def verify():
     for file, text in reader_files().items():
         if file.read_text(encoding='utf-8') != text:
             raise ValueError(f'Stale file {file}')
+    for name in plan['portraits']:
+        if not (LESSONS/'cad-covers'/(name+'.png')).is_file():
+            raise ValueError(f'Missing cover for {name}')
     files = {p.name for p in (LESSONS/'cad').glob('discovery-*.png')}
     if files != expected():
         raise ValueError(f'Stale Discovery plate set {sorted(files ^ expected())}')

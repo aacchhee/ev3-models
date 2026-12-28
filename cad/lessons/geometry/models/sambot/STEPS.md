@@ -2,7 +2,7 @@
 
 ## Three-motor chassis · Understell med tre motorer · Шасси с тремя моторами · Fahrgestell mit drei Motoren
 
-### 1 / 67
+### 1 / 71
 
 **EN**
 
@@ -30,7 +30,7 @@ Page 2 of the author's guide.
 
 ![1](../../../../../studio/guides/lessons/cad-tracked/sambot-step-01.png)
 
-### 2 / 67
+### 2 / 71
 
 **EN**
 
@@ -54,7 +54,7 @@ Page 3 of the author's guide.
 
 ![2](../../../../../studio/guides/lessons/cad-tracked/sambot-step-02.png)
 
-### 3 / 67
+### 3 / 71
 
 **EN**
 
@@ -86,7 +86,7 @@ Page 4 of the author's guide.
 
 ![3](../../../../../studio/guides/lessons/cad-tracked/sambot-step-03.png)
 
-### 4 / 67
+### 4 / 71
 
 **EN**
 
@@ -114,7 +114,7 @@ Page 4 of the author's guide.
 
 ![4](../../../../../studio/guides/lessons/cad-tracked/sambot-step-04.png)
 
-### 5 / 67
+### 5 / 71
 
 **EN**
 
@@ -142,7 +142,7 @@ Page 4 of the author's guide.
 
 ![5](../../../../../studio/guides/lessons/cad-tracked/sambot-step-05.png)
 
-### 6 / 67
+### 6 / 71
 
 **EN**
 
@@ -166,7 +166,7 @@ Page 5 of the author's guide.
 
 ![6](../../../../../studio/guides/lessons/cad-tracked/sambot-step-06.png)
 
-### 7 / 67
+### 7 / 71
 
 **EN**
 
@@ -190,7 +190,7 @@ Page 5 of the author's guide.
 
 ![7](../../../../../studio/guides/lessons/cad-tracked/sambot-step-07.png)
 
-### 8 / 67
+### 8 / 71
 
 **EN**
 
@@ -218,7 +218,7 @@ Page 5 of the author's guide.
 
 ![8](../../../../../studio/guides/lessons/cad-tracked/sambot-step-08.png)
 
-### 9 / 67
+### 9 / 71
 
 **EN**
 
@@ -242,7 +242,7 @@ Page 6 of the author's guide.
 
 ![9](../../../../../studio/guides/lessons/cad-tracked/sambot-step-09.png)
 
-### 10 / 67
+### 10 / 71
 
 **EN**
 
@@ -266,7 +266,7 @@ Page 7 of the author's guide.
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/sambot-step-10.png)
 
-### 11 / 67
+### 11 / 71
 
 **EN**
 
@@ -298,7 +298,7 @@ Page 8 of the author's guide.
 
 ![11](../../../../../studio/guides/lessons/cad-tracked/sambot-step-11.png)
 
-### 12 / 67
+### 12 / 71
 
 **EN**
 
@@ -326,7 +326,7 @@ Page 8 of the author's guide.
 
 ![12](../../../../../studio/guides/lessons/cad-tracked/sambot-step-12.png)
 
-### 13 / 67
+### 13 / 71
 
 **EN**
 
@@ -354,7 +354,7 @@ Page 9 of the author's guide.
 
 ![13](../../../../../studio/guides/lessons/cad-tracked/sambot-step-13.png)
 
-### 14 / 67
+### 14 / 71
 
 **EN**
 
@@ -382,7 +382,7 @@ Page 10 of the author's guide.
 
 ![14](../../../../../studio/guides/lessons/cad-tracked/sambot-step-14.png)
 
-### 15 / 67
+### 15 / 71
 
 **EN**
 
@@ -406,7 +406,7 @@ Page 11 of the author's guide.
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/sambot-step-15.png)
 
-### 16 / 67
+### 16 / 71
 
 **EN**
 
@@ -430,7 +430,7 @@ Page 12 of the author's guide.
 
 ![16](../../../../../studio/guides/lessons/cad-tracked/sambot-step-16.png)
 
-### 17 / 67
+### 17 / 71
 
 **EN**
 
@@ -454,7 +454,7 @@ Page 13 of the author's guide.
 
 ![17](../../../../../studio/guides/lessons/cad-tracked/sambot-step-17.png)
 
-### 18 / 67
+### 18 / 71
 
 **EN**
 
@@ -480,7 +480,7 @@ Page 14 of the author's guide.
 
 ## Forks and EV3 · Gafler og EV3 · Вилки и EV3 · Gabeln und EV3
 
-### 19 / 67
+### 19 / 71
 
 **EN**
 
@@ -508,7 +508,7 @@ Page 15 of the author's guide.
 
 ![19](../../../../../studio/guides/lessons/cad-tracked/sambot-step-19.png)
 
-### 20 / 67
+### 20 / 71
 
 **EN**
 
@@ -532,7 +532,7 @@ Page 15 of the author's guide.
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/sambot-step-20.png)
 
-### 21 / 67
+### 21 / 71
 
 **EN**
 
@@ -556,7 +556,7 @@ Page 16 of the author's guide.
 
 ![21](../../../../../studio/guides/lessons/cad-tracked/sambot-step-21.png)
 
-### 22 / 67
+### 22 / 71
 
 **EN**
 
@@ -580,7 +580,7 @@ Page 17 of the author's guide.
 
 ![22](../../../../../studio/guides/lessons/cad-tracked/sambot-step-22.png)
 
-### 23 / 67
+### 23 / 71
 
 **EN**
 
@@ -608,7 +608,7 @@ Page 18 of the author's guide.
 
 ![23](../../../../../studio/guides/lessons/cad-tracked/sambot-step-23.png)
 
-### 24 / 67
+### 24 / 71
 
 **EN**
 
@@ -636,7 +636,7 @@ Page 19 of the author's guide.
 
 ![24](../../../../../studio/guides/lessons/cad-tracked/sambot-step-24.png)
 
-### 25 / 67
+### 25 / 71
 
 **EN**
 
@@ -660,7 +660,7 @@ Page 20 of the author's guide.
 
 ![25](../../../../../studio/guides/lessons/cad-tracked/sambot-step-25.png)
 
-### 26 / 67
+### 26 / 71
 
 **EN**
 
@@ -688,7 +688,7 @@ Page 21 of the author's guide.
 
 ![26](../../../../../studio/guides/lessons/cad-tracked/sambot-step-26.png)
 
-### 27 / 67
+### 27 / 71
 
 **EN**
 
@@ -716,7 +716,7 @@ Page 22 of the author's guide.
 
 ![27](../../../../../studio/guides/lessons/cad-tracked/sambot-step-27.png)
 
-### 28 / 67
+### 28 / 71
 
 **EN**
 
@@ -744,7 +744,7 @@ Page 23 of the author's guide.
 
 ![28](../../../../../studio/guides/lessons/cad-tracked/sambot-step-28.png)
 
-### 29 / 67
+### 29 / 71
 
 **EN**
 
@@ -768,7 +768,7 @@ Page 24 of the author's guide.
 
 ![29](../../../../../studio/guides/lessons/cad-tracked/sambot-step-29.png)
 
-### 30 / 67
+### 30 / 71
 
 **EN**
 
@@ -796,7 +796,7 @@ Page 25 of the author's guide.
 
 ![30](../../../../../studio/guides/lessons/cad-tracked/sambot-step-30.png)
 
-### 31 / 67
+### 31 / 71
 
 **EN**
 
@@ -824,7 +824,7 @@ Page 26 of the author's guide.
 
 ![31](../../../../../studio/guides/lessons/cad-tracked/sambot-step-31.png)
 
-### 32 / 67
+### 32 / 71
 
 **EN**
 
@@ -856,7 +856,7 @@ Page 26 of the author's guide.
 
 ![32](../../../../../studio/guides/lessons/cad-tracked/sambot-step-32.png)
 
-### 33 / 67
+### 33 / 71
 
 **EN**
 
@@ -880,7 +880,7 @@ Page 27 of the author's guide.
 
 ![33](../../../../../studio/guides/lessons/cad-tracked/sambot-step-33.png)
 
-### 34 / 67
+### 34 / 71
 
 **EN**
 
@@ -904,7 +904,7 @@ Page 27 of the author's guide.
 
 ![34](../../../../../studio/guides/lessons/cad-tracked/sambot-step-34.png)
 
-### 35 / 67
+### 35 / 71
 
 **EN**
 
@@ -932,7 +932,7 @@ Page 28 of the author's guide.
 
 ![35](../../../../../studio/guides/lessons/cad-tracked/sambot-step-35.png)
 
-### 36 / 67
+### 36 / 71
 
 **EN**
 
@@ -956,149 +956,151 @@ Page 29 of the author's guide.
 
 ![36](../../../../../studio/guides/lessons/cad-tracked/sambot-step-36.png)
 
-### 37 / 67
+### 37 / 71
 
 **EN**
 
-1. Push a blue axle pin into each end hole of a black bent beam, cross end first.
-2. Push a black pin into the second hole from the lower end and another into the first hole above the bend.
+1. Push a blue axle pin into each end of a black bent beam, cross end first.
+2. From the same side, push a black pin into the hole beside each blue pin.
+3. The two upper pins must be neighbours to clear the battery.
 
 **NB**
 
-1. Skyv en blå akselpinne inn i hvert endehull på en svart, bøyd bjelke, med kryssenden først.
-2. Skyv en svart pinne inn i det andre hullet nedenfra og en i det første hullet over knekken.
+1. Skyv en blå akselpinne inn i hver ende av en svart bøyd bjelke, med kryssenden først.
+2. Skyv en svart pinne inn i hullet ved siden av hver blå pinne fra samme side.
+3. De to øverste pinnene skal stå sammen for å gi batteriet plass.
 
 **RU**
 
-1. В каждое крайнее отверстие чёрной изогнутой балки вставьте синий штифт с осью, крестовым концом вперёд.
-2. Чёрные штифты вставьте во второе отверстие снизу и в первое отверстие над изгибом.
+1. Вставьте по синему штифту с осью в оба конца чёрной изогнутой балки, осью вперёд.
+2. С той же стороны вставьте по чёрному штифту в соседнее с каждым синим штифтом отверстие.
+3. Два верхних штифта должны стоять рядом, чтобы поместился аккумулятор.
 
 **DE**
 
-1. Stecke in jedes Endloch eines schwarzen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.
-2. Stecke schwarze Stifte in das zweite Loch von unten und in das erste Loch über dem Knick.
+1. Stecke in beide Enden eines schwarzen Knickbalkens je einen blauen Achsstift, das Kreuzende voran.
+2. Stecke von derselben Seite je einen schwarzen Stift direkt neben jeden blauen Stift.
+3. Die oberen Stifte sitzen nebeneinander, damit der Akku Platz hat.
 
 6629-0 × 1 43093-1 × 2 2780-0 × 2
-
-Page 30 of the author's guide.
 
 ![37](../../../../../studio/guides/lessons/cad-tracked/sambot-step-37.png)
 
-### 38 / 67
+### 38 / 71
 
 **EN**
 
-1. Press the arm onto the right T-beam.
-2. Do you want to use the motor in the middle in a program of your own? Plug a 25 cm cable into it now. Later the EV3 covers the socket.
+1. Push the arm onto the right T-beam from outside.
+2. Only a custom program powers the middle motor.
+3. For that option, plug an extra 25 cm cable into it now and leave it behind the motors until step 66.
 
 **NB**
 
-1. Trykk armen på den høyre T-bjelken.
-2. Vil du bruke motoren i midten i et eget program? Sett en kabel på 25 cm i den nå. Senere dekker EV3 kontakten.
+1. Trykk armen på høyre T-bjelke utenfra.
+2. Bare et eget program driver den midterste motoren.
+3. Da kobler du til en ekstra kabel på 25 cm nå og legger den bak motorene til trinn 66.
 
 **RU**
 
-1. Наденьте деталь на правую Т-образную балку.
-2. Хотите использовать мотор посередине в своей программе? Подключите к нему кабель 25 см сейчас. Потом разъём закроет EV3.
+1. Снаружи наденьте рычаг на правую Т-образную балку.
+2. Только своя программа включает средний мотор.
+3. Для неё подключите к нему дополнительный кабель 25 см и оставьте кабель за моторами до шага 66.
 
 **DE**
 
-1. Drücke den Arm an den rechten T-Balken.
-2. Willst du den Motor in der Mitte in einem eigenen Programm nutzen? Stecke jetzt ein 25-cm-Kabel hinein. Später verdeckt der EV3 die Buchse.
+1. Drücke den Arm von außen auf den rechten T-Balken.
+2. Nur ein eigenes Programm treibt den mittleren Motor an.
+3. Stecke dafür jetzt ein zusätzliches 25-cm-Kabel ein und lasse es bis Schritt 66 hinter den Motoren.
 
 
-
-Page 30 of the author's guide.
 
 ![38](../../../../../studio/guides/lessons/cad-tracked/sambot-step-38.png)
 
-### 39 / 67
+### 39 / 71
 
 **EN**
 
-1. Put the batteries into the EV3 first. Later the lid is covered.
-2. Press it onto the two upper pins of the arm, with the USB side against the arm.
-3. Use the first and the third hole of the short row next to ports 1 to 4, counted from the screen side.
+1. Fit the rechargeable pack or six AA cells and lid.
+2. Use holes 2 and 3 beside ports 1–4, counting from the screen.
+3. Slide the EV3 on from the left, USB side first, while a helper supports it until step 41.
 
 **NB**
 
-1. Sett først batteriene i EV3. Senere er lokket dekket.
-2. Trykk den på de to øverste pinnene på armen, med USB-siden mot armen.
-3. Bruk det første og det tredje hullet i den korte raden ved port 1 til 4, regnet fra skjermsiden.
+1. Sett inn batteripakken eller seks AA-batterier med lokk.
+2. Bruk hull 2 og 3 ved portene 1–4, telt fra skjermen.
+3. Skyv EV3 på fra venstre med USB-siden først mens en hjelper støtter den til trinn 41.
 
 **RU**
 
-1. Сначала вставьте батарейки в EV3. Потом крышка будет закрыта.
-2. Наденьте его на два верхних штифта детали стороной с USB к ней.
-3. Нужны первое и третье отверстия короткого ряда возле портов 1–4, считая со стороны экрана.
+1. Установите аккумулятор или шесть батареек AA с крышкой.
+2. Используйте отверстия 2 и 3 у портов 1–4, считая от экрана.
+3. Наденьте EV3 слева стороной с USB вперёд и попросите помощника придерживать его до шага 41.
 
 **DE**
 
-1. Lege zuerst die Batterien in den EV3 ein. Später ist der Deckel verdeckt.
-2. Drücke ihn auf die zwei oberen Stifte des Arms, die USB-Seite am Arm.
-3. Nimm das erste und das dritte Loch der kurzen Reihe neben den Anschlüssen 1 bis 4, gezählt von der Bildschirmseite.
+1. Setze Akku oder sechs AA-Batterien mit Deckel ein.
+2. Nimm Loch 2 und 3 neben den Anschlüssen 1–4, vom Display aus gezählt.
+3. Schiebe den EV3 von links mit der USB-Seite voran auf, während jemand ihn bis Schritt 41 stützt.
 
 95646c01-15 × 1
 
-Page 31 of the author's guide.
-
 ![39](../../../../../studio/guides/lessons/cad-tracked/sambot-step-39.png)
 
-### 40 / 67
+### 40 / 71
 
 **EN**
 
-1. Build the second arm as a mirror image.
-2. Leave the model standing on the table. Until the next step only one arm holds the EV3.
+1. Build a mirror image of the first arm. Keep each black pin next to a blue one.
+2. Keep the robot on the table. Only one arm holds the EV3 for now.
 
 **NB**
 
-1. Bygg den andre armen speilvendt.
-2. La modellen stå på bordet. Bare én arm holder EV3 til neste trinn.
+1. Bygg den andre armen speilvendt. Hver svart pinne skal stå ved siden av en blå.
+2. La roboten stå på bordet. Foreløpig holder bare én arm EV3.
 
 **RU**
 
-1. Соберите вторую изогнутую балку зеркально.
-2. Оставьте модель стоять на столе. До следующего шага EV3 держится только с одной стороны.
+1. Соберите второй рычаг зеркально. Каждый чёрный штифт должен стоять рядом с синим.
+2. Оставьте робота на столе. Блок EV3 пока держится на одном рычаге.
 
 **DE**
 
-1. Baue den zweiten Arm spiegelbildlich.
-2. Lass das Modell auf dem Tisch stehen. Bis zum nächsten Schritt hält nur ein Arm den EV3.
+1. Baue den zweiten Arm spiegelbildlich. Jeder schwarze Stift sitzt neben einem blauen.
+2. Lass den Roboter auf dem Tisch stehen. Noch hält nur ein Arm den EV3.
 
 6629-0 × 1 43093-1 × 2 2780-0 × 2
 
-Page 32 of the author's guide.
-
 ![40](../../../../../studio/guides/lessons/cad-tracked/sambot-step-40.png)
 
-### 41 / 67
+### 41 / 71
 
 **EN**
 
-1. Press it on from the left side, into the EV3 and the left T-beam.
+1. Line up the upper pins with holes 2 and 3 again, counting from the screen.
+2. Push the arm in from the left into the EV3 and the left T-beam.
 
 **NB**
 
-1. Trykk den på fra venstre side, inn i EV3-klossen og den venstre T-bjelken.
+1. Rett også her inn de øverste pinnene mot hull 2 og 3, telt fra skjermen.
+2. Trykk armen inn fra venstre i EV3 og den venstre T-bjelken.
 
 **RU**
 
-1. Вставьте её с левой стороны в блок EV3 и в левую Т-образную балку.
+1. Снова совместите верхние штифты с отверстиями 2 и 3, считая от экрана.
+2. Вставьте рычаг слева в блок EV3 и левую Т-образную балку.
 
 **DE**
 
-1. Drücke ihn von links in den EV3 und in den linken T-Balken.
+1. Richte die oberen Stifte wieder auf Loch 2 und 3 aus, vom Display aus gezählt.
+2. Drücke den Arm von links in den EV3 und den linken T-Balken.
 
 
-
-Page 32 of the author's guide.
 
 ![41](../../../../../studio/guides/lessons/cad-tracked/sambot-step-41.png)
 
 ## Scoop, wheels and sensors · Skuffe, hjul og sensorer · Ковш, колёса и датчики · Schaufel, Räder und Sensoren
 
-### 42 / 67
+### 42 / 71
 
 **EN**
 
@@ -1126,7 +1128,7 @@ Page 33 of the author's guide.
 
 ![42](../../../../../studio/guides/lessons/cad-tracked/sambot-step-42.png)
 
-### 43 / 67
+### 43 / 71
 
 **EN**
 
@@ -1150,7 +1152,7 @@ Page 34 of the author's guide.
 
 ![43](../../../../../studio/guides/lessons/cad-tracked/sambot-step-43.png)
 
-### 44 / 67
+### 44 / 71
 
 **EN**
 
@@ -1174,7 +1176,7 @@ Page 35 of the author's guide.
 
 ![44](../../../../../studio/guides/lessons/cad-tracked/sambot-step-44.png)
 
-### 45 / 67
+### 45 / 71
 
 **EN**
 
@@ -1202,30 +1204,30 @@ Page 36 of the author's guide.
 
 ![45](../../../../../studio/guides/lessons/cad-tracked/sambot-step-45.png)
 
-### 46 / 67
+### 46 / 71
 
 **EN**
 
-1. Turn the model upside down and hold it. It does not stand on its own.
-2. From behind, push a 16-stud brick onto the rear ends of the two blue pins that hold the scoop: second hole from each end.
+1. Hold the robot upside down so it cannot tip over.
+2. From behind, push a 16-stud brick onto the two blue scoop pins using the second hole from each end.
 3. Its studs point the same way as the studs of the scoop.
 
 **NB**
 
-1. Snu modellen opp ned og hold den. Den står ikke av seg selv.
-2. Skyv en kloss med 16 knopper bakfra inn på de bakre endene av de to blå pinnene som holder skuffen: det andre hullet fra hver ende.
+1. Hold roboten opp ned så den ikke velter.
+2. Skyv en 16-knoppers kloss bakfra på de to blå pinnene til skuffen gjennom det andre hullet fra hver ende.
 3. Knoppene peker samme vei som knoppene på skuffen.
 
 **RU**
 
-1. Переверните модель вверх дном и придерживайте её. Сама она не стоит.
-2. Сзади наденьте кирпичик на 16 шипов на задние концы двух синих штифтов, которые держат ковш: второе отверстие с каждого конца.
+1. Переверните робота и придерживайте его, чтобы он не опрокинулся.
+2. Наденьте кирпичик на 16 шипов сзади на синие штифты ковша через второе отверстие с каждого конца.
 3. Его шипы направлены туда же, куда и шипы ковша.
 
 **DE**
 
-1. Stelle das Modell auf den Kopf und halte es fest. Es steht nicht von allein.
-2. Schiebe einen Stein mit 16 Noppen von hinten auf die hinteren Enden der zwei blauen Stifte, die die Schaufel halten: das zweite Loch von jedem Ende.
+1. Halte den Roboter kopfüber fest, damit er nicht umkippt.
+2. Schiebe einen 16-Noppen-Stein von hinten mit dem zweiten Loch von jedem Ende auf die beiden blauen Schaufelstifte.
 3. Seine Noppen zeigen in dieselbe Richtung wie die Noppen der Schaufel.
 
 3703-71 × 1
@@ -1234,23 +1236,23 @@ Page 37 of the author's guide.
 
 ![46](../../../../../studio/guides/lessons/cad-tracked/sambot-step-46.png)
 
-### 47 / 67
+### 47 / 71
 
 **EN**
 
-1. Push two black pins into the outermost holes of this brick.
+1. From behind, push two black pins into the outermost holes of this brick.
 
 **NB**
 
-1. Skyv to svarte pinner inn i de ytterste hullene på denne klossen.
+1. Skyv to svarte pinner bakfra inn i de ytterste hullene på denne klossen.
 
 **RU**
 
-1. В крайние отверстия этого кирпичика вставьте два чёрных штифта.
+1. Сзади вставьте два чёрных штифта в крайние отверстия этого кирпичика.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in die äußersten Löcher dieses Steins.
+1. Stecke zwei schwarze Stifte von hinten in die äußersten Löcher dieses Steins.
 
 2780-0 × 2
 
@@ -1258,7 +1260,7 @@ Page 38 of the author's guide.
 
 ![47](../../../../../studio/guides/lessons/cad-tracked/sambot-step-47.png)
 
-### 48 / 67
+### 48 / 71
 
 **EN**
 
@@ -1282,7 +1284,7 @@ Page 39 of the author's guide.
 
 ![48](../../../../../studio/guides/lessons/cad-tracked/sambot-step-48.png)
 
-### 49 / 67
+### 49 / 71
 
 **EN**
 
@@ -1310,7 +1312,7 @@ Page 40 of the author's guide.
 
 ![49](../../../../../studio/guides/lessons/cad-tracked/sambot-step-49.png)
 
-### 50 / 67
+### 50 / 71
 
 **EN**
 
@@ -1338,27 +1340,31 @@ Page 41 of the author's guide.
 
 ![50](../../../../../studio/guides/lessons/cad-tracked/sambot-step-50.png)
 
-### 51 / 67
+### 51 / 71
 
 **EN**
 
 1. Set the weights behind the grey bricks.
 2. The single weight goes in first.
+3. Hold the weights in place until the plate in step 52 traps them.
 
 **NB**
 
 1. Sett loddene bak de grå klossene.
 2. Loddet som sitter alene, går inn først.
+3. Hold loddene på plass til platen i trinn 52 låser dem.
 
 **RU**
 
 1. Поставьте грузы за серыми кирпичиками.
 2. Одиночный груз входит первым.
+3. Придерживайте грузы, пока не закрепите их пластиной на шаге 52.
 
 **DE**
 
 1. Setze die Gewichte hinter die grauen Steine.
 2. Das einzelne Gewicht kommt zuerst hinein.
+3. Halte die Gewichte fest, bis die Platte in Schritt 52 sie sichert.
 
 
 
@@ -1366,7 +1372,7 @@ Page 42 of the author's guide.
 
 ![51](../../../../../studio/guides/lessons/cad-tracked/sambot-step-51.png)
 
-### 52 / 67
+### 52 / 71
 
 **EN**
 
@@ -1390,31 +1396,31 @@ Page 43 of the author's guide.
 
 ![52](../../../../../studio/guides/lessons/cad-tracked/sambot-step-52.png)
 
-### 53 / 67
+### 53 / 71
 
 **EN**
 
-1. Push the long black 10L axle into the red hub of the left motor.
-2. Push on until it is through the hub of the motor in the middle too.
-3. Does it stop? Turn a red hub a little.
+1. From outside, push the black 10L axle through the left motor hub and into the middle one.
+2. Turn a red hub slightly if the axle stops.
+3. Leave 16 mm outside the left hub.
 
 **NB**
 
-1. Skyv den lange svarte 10L-akslingen inn i det røde navet på venstre motor.
-2. Skyv til den også er gjennom navet på motoren i midten.
-3. Stopper den? Drei et rødt nav litt.
+1. Skyv den svarte 10L-akslingen utenfra gjennom navet på venstre motor og inn i det midterste navet.
+2. Vri litt på et rødt nav hvis akslingen stopper.
+3. La 16 mm stikke ut av venstre nav.
 
 **RU**
 
-1. Вставьте длинную чёрную ось 10L в красную ступицу левого мотора.
-2. Продвиньте её и через ступицу мотора посередине.
-3. Ось не идёт дальше? Чуть поверните красную ступицу.
+1. Снаружи вставьте чёрную ось 10L через ступицу левого мотора в ступицу среднего.
+2. Если ось застрянет, слегка поверните красную ступицу.
+3. Оставьте снаружи левой ступицы 16 мм оси.
 
 **DE**
 
-1. Stecke die lange schwarze 10L-Achse in die rote Nabe des linken Motors.
-2. Schiebe weiter, bis sie auch durch die Nabe des Motors in der Mitte geht.
-3. Geht es nicht weiter? Drehe eine rote Nabe ein wenig.
+1. Schiebe die schwarze 10L-Achse von außen durch die linke Motornabe in die mittlere.
+2. Drehe eine rote Nabe etwas, falls die Achse stockt.
+3. Lass links 16 mm aus der Nabe ragen.
 
 3737-0 × 1
 
@@ -1422,7 +1428,7 @@ Page 44 of the author's guide.
 
 ![53](../../../../../studio/guides/lessons/cad-tracked/sambot-step-53.png)
 
-### 54 / 67
+### 54 / 71
 
 **EN**
 
@@ -1450,7 +1456,7 @@ Page 44 of the author's guide.
 
 ![54](../../../../../studio/guides/lessons/cad-tracked/sambot-step-54.png)
 
-### 55 / 67
+### 55 / 71
 
 **EN**
 
@@ -1478,27 +1484,31 @@ Page 45 of the author's guide.
 
 ![55](../../../../../studio/guides/lessons/cad-tracked/sambot-step-55.png)
 
-### 56 / 67
+### 56 / 71
 
 **EN**
 
-1. Push a wheel onto the end of each axle, with the deep hollow side facing out.
-2. The motor in the middle turns together with the left wheel.
+1. Push each wheel up to the red hub with the deep recess facing out.
+2. One stud of axle should show inside each recess.
+3. The left wheel also turns the middle motor.
 
 **NB**
 
-1. Skyv et hjul inn på enden av hver aksling, med den dype, hule siden ut.
-2. Motoren i midten går rundt sammen med venstre hjul.
+1. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut.
+2. En tapplengde av akslingen skal synes i hver fordypning.
+3. Venstre hjul dreier også den midterste motoren.
 
 **RU**
 
-1. На конец каждой оси наденьте колесо глубокой полой стороной наружу.
-2. Мотор посередине вращается вместе с левым колесом.
+1. Наденьте каждое колесо до красной ступицы глубоким углублением наружу.
+2. В каждом углублении должен выступать конец оси длиной в одно деление.
+3. Левое колесо вращает и средний мотор.
 
 **DE**
 
-1. Stecke ein Rad auf das Ende jeder Achse, die tiefe hohle Seite zeigt nach außen.
-2. Der Motor in der Mitte dreht sich mit dem linken Rad.
+1. Drücke jedes Rad bis an die rote Nabe, die tiefe Mulde nach außen.
+2. In jeder Mulde soll die Achse eine Noppe weit herausragen.
+3. Das linke Rad dreht auch den mittleren Motor.
 
 
 
@@ -1506,7 +1516,7 @@ Page 45 of the author's guide.
 
 ![56](../../../../../studio/guides/lessons/cad-tracked/sambot-step-56.png)
 
-### 57 / 67
+### 57 / 71
 
 **EN**
 
@@ -1534,7 +1544,7 @@ Page 46 of the author's guide.
 
 ![57](../../../../../studio/guides/lessons/cad-tracked/sambot-step-57.png)
 
-### 58 / 67
+### 58 / 71
 
 **EN**
 
@@ -1562,7 +1572,7 @@ Page 47 of the author's guide.
 
 ![58](../../../../../studio/guides/lessons/cad-tracked/sambot-step-58.png)
 
-### 59 / 67
+### 59 / 71
 
 **EN**
 
@@ -1590,7 +1600,7 @@ Page 47 of the author's guide.
 
 ![59](../../../../../studio/guides/lessons/cad-tracked/sambot-step-59.png)
 
-### 60 / 67
+### 60 / 71
 
 **EN**
 
@@ -1614,7 +1624,7 @@ Page 47 of the author's guide.
 
 ![60](../../../../../studio/guides/lessons/cad-tracked/sambot-step-60.png)
 
-### 61 / 67
+### 61 / 71
 
 **EN**
 
@@ -1638,7 +1648,7 @@ Page 48 of the author's guide.
 
 ![61](../../../../../studio/guides/lessons/cad-tracked/sambot-step-61.png)
 
-### 62 / 67
+### 62 / 71
 
 **EN**
 
@@ -1662,7 +1672,7 @@ Page 49 of the author's guide.
 
 ![62](../../../../../studio/guides/lessons/cad-tracked/sambot-step-62.png)
 
-### 63 / 67
+### 63 / 71
 
 **EN**
 
@@ -1688,7 +1698,7 @@ Page 49 of the author's guide.
 
 ## Touch sensor and cables · Trykksensor og kabler · Датчик касания и кабели · Berührungssensor und Kabel
 
-### 64 / 67
+### 64 / 71
 
 **EN**
 
@@ -1716,7 +1726,7 @@ Page 50 of the author's guide.
 
 ![64](../../../../../studio/guides/lessons/cad-tracked/sambot-step-64.png)
 
-### 65 / 67
+### 65 / 71
 
 **EN**
 
@@ -1748,58 +1758,176 @@ Page 50 of the author's guide.
 
 ![65](../../../../../studio/guides/lessons/cad-tracked/sambot-step-65.png)
 
-### 66 / 67
+### 66 / 71
 
 **EN**
 
-1. Connect the left motor to port B and the right motor to port C, each with a 25 cm cable.
-2. Left and right are the robot's own, seen from behind.
-3. The two cables cross.
+1. Connect any extra cable to A first. All clips face the scoop.
+2. From behind, use 25 cm cables from the left motor to B and the right to C.
+3. Colours identify the cables. Cross them above the EV3 with C closer to you.
 
 **NB**
 
-1. Koble venstre motor til port B og høyre motor til port C, hver med en kabel på 25 cm.
-2. Høyre og venstre er robotens egne, sett bakfra.
-3. De to kablene krysser hverandre.
+1. Sett eventuell ekstrakabel i A først. Alle klipsene peker mot skuffen.
+2. Koble med 25 cm lange kabler fra venstre motor til B og fra høyre til C, sett bakfra.
+3. Fargene skiller kablene. Kryss dem over EV3 med C nærmest deg.
 
 **RU**
 
-1. Подключите левый мотор к порту B, а правый к порту C, каждый кабелем 25 см.
-2. Лево и право указаны для самого робота, если смотреть сзади.
-3. Два кабеля перекрещиваются.
+1. Сначала подключите дополнительный кабель к A, если он есть. Все защёлки направлены к ковшу.
+2. Если смотреть сзади, проведите кабели по 25 см от левого мотора к B и от правого к C.
+3. Кабели выделены цветом. Перекрестите их над EV3, оставив C ближе к себе.
 
 **DE**
 
-1. Verbinde den linken Motor mit Anschluss B und den rechten mit Anschluss C, jeweils mit einem 25-cm-Kabel.
-2. Links und rechts gelten vom Roboter aus, von hinten gesehen.
-3. Die zwei Kabel kreuzen sich.
+1. Schließe das Zusatzkabel, falls vorhanden, zuerst an A an. Alle Rastnasen zeigen zur Schaufel.
+2. Verbinde von hinten gesehen den linken Motor mit B und den rechten mit C über 25-cm-Kabel.
+3. Farben kennzeichnen die Kabel. Kreuze sie über dem EV3 mit C näher bei dir.
 
 11145-0 × 2
 
 ![66](../../../../../studio/guides/lessons/cad-tracked/sambot-step-66.png)
 
-### 67 / 67
+### 67 / 71
 
 **EN**
 
-1. Connect the left ultrasonic sensor to port 2 and the right one to port 4, each with a 25 cm cable.
-2. The two cables cross.
+1. Plug two 25 cm cables into the ultrasonic sensors with the clips facing out.
+2. Loop them over the sensors, from the robot’s left sensor to 2 and its right sensor to 4.
+3. Cross them below the buttons with cable 4 in front of 2.
 
 **NB**
 
-1. Koble venstre ultralydsensor til port 2 og høyre til port 4, hver med en kabel på 25 cm.
-2. De to kablene krysser hverandre.
+1. Sett to kabler på 25 cm i ultralydsensorene med klipsene vendt utover.
+2. Legg kablene over sensorene fra robotens venstre sensor til 2 og fra høyre til 4.
+3. Kryss dem under knappene med kabel 4 foran kabel 2.
 
 **RU**
 
-1. Подключите левый ультразвуковой датчик к порту 2, а правый к порту 4, каждый кабелем 25 см.
-2. Два кабеля перекрещиваются.
+1. Вставьте два кабеля по 25 см в ультразвуковые датчики защёлками наружу.
+2. Проведите кабели над датчиками от левого датчика робота к порту 2 и от правого к порту 4.
+3. Перекрестите кабели под кнопками так, чтобы кабель 4 прошёл перед кабелем 2.
 
 **DE**
 
-1. Verbinde den linken Ultraschallsensor mit Anschluss 2 und den rechten mit Anschluss 4, jeweils mit einem 25-cm-Kabel.
-2. Die zwei Kabel kreuzen sich.
+1. Stecke zwei 25-cm-Kabel mit den Rastnasen nach außen in die Ultraschallsensoren.
+2. Führe die Kabel über die Sensoren, vom linken Sensor des Roboters zu 2 und vom rechten zu 4.
+3. Kreuze sie unter den Tasten so, dass Kabel 4 vor Kabel 2 liegt.
 
 11145-0 × 2
 
 ![67](../../../../../studio/guides/lessons/cad-tracked/sambot-step-67.png)
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 68 / 71
+
+**EN**
+
+1. Switch off the EV3 and keep cables 2 and 4 apart without unplugging them.
+2. Lift the right ultrasonic sensor and L-beam off both black pins.
+3. Leave the pins in the motor and set the sensor by the scoop’s right end.
+
+**NB**
+
+1. Slå av EV3 og hold kablene 2 og 4 fra hverandre uten å koble dem fra.
+2. Løft høyre ultralydsensor og L-bjelken av de to svarte pinnene.
+3. La pinnene stå i motoren og sett sensoren ved høyre ende av skuffen.
+
+**RU**
+
+1. Выключите EV3 и разведите кабели 2 и 4, не отключая их.
+2. Снимите правый ультразвуковой датчик с Г-образной балкой с двух чёрных штифтов.
+3. Оставьте штифты в моторе и поставьте датчик у правого края ковша.
+
+**DE**
+
+1. Schalte den EV3 aus und halte die eingesteckten Kabel 2 und 4 auseinander.
+2. Hebe den rechten Ultraschallsensor mit dem L-Balken von den beiden schwarzen Stiften ab.
+3. Lass die Stifte im Motor und lege den Sensor neben den rechten Schaufelrand.
+
+
+
+![68](../../../../../studio/guides/lessons/cad-tracked/sambot-step-68.png)
+
+### 69 / 71
+
+**EN**
+
+1. Hold the EV3 and pull the right black arm straight out to the right.
+2. Keep all four pins in the arm. Only the left arm holds the EV3 now.
+
+**NB**
+
+1. Hold EV3 og trekk den svarte armen på høyre side rett ut mot høyre.
+2. La alle fire pinnene stå i armen. Nå holder bare venstre arm EV3.
+
+**RU**
+
+1. Придерживая блок EV3, вытяните правый чёрный рычаг прямо вправо.
+2. Оставьте все четыре штифта в рычаге. Теперь блок EV3 держится только на левом рычаге.
+
+**DE**
+
+1. Halte den EV3 fest und ziehe den rechten schwarzen Arm gerade nach rechts ab.
+2. Lass alle vier Stifte im Arm. Jetzt hält nur noch der linke Arm den EV3.
+
+
+
+![69](../../../../../studio/guides/lessons/cad-tracked/sambot-step-69.png)
+
+### 70 / 71
+
+**EN**
+
+1. Slide the EV3 to the right, off the two pins of the left arm.
+2. Lift it a little towards the scoop. Keep the touch sensor on.
+
+**NB**
+
+1. Skyv EV3 mot høyre og av de to pinnene på venstre arm.
+2. Løft den litt opp mot skuffen. La trykksensoren sitte på.
+
+**RU**
+
+1. Сдвиньте блок EV3 вправо, снимая его с двух штифтов левого рычага.
+2. Приподнимите блок в сторону ковша. Датчик касания оставьте на месте.
+
+**DE**
+
+1. Schiebe den EV3 nach rechts von den zwei Stiften des linken Arms.
+2. Hebe ihn etwas an und bewege ihn zur Schaufel. Lass den Berührungssensor am EV3.
+
+
+
+![70](../../../../../studio/guides/lessons/cad-tracked/sambot-step-70.png)
+
+### 71 / 71
+
+**EN**
+
+1. Hold the EV3 above the motors. Press in the two catches and lift off the lid.
+2. Change all six AA batteries and snap the lid back on.
+3. Put everything back in reverse order. Check the loops in steps 66 and 67.
+
+**NB**
+
+1. Hold EV3 over motorene. Trykk inn de to låsene og løft av lokket.
+2. Bytt alle seks AA-batteriene og klikk lokket på plass.
+3. Sett alt tilbake i motsatt rekkefølge. Sjekk kabelbuene i trinn 66 og 67.
+
+**RU**
+
+1. Держите блок EV3 над моторами. Сожмите две защёлки и снимите крышку.
+2. Замените все шесть батареек AA и защёлкните крышку.
+3. Соберите всё в обратном порядке. Сверьте петли кабелей с шагами 66 и 67.
+
+**DE**
+
+1. Halte den EV3 über die Motoren. Drücke die beiden Laschen ein und nimm den Deckel ab.
+2. Wechsle alle sechs AA-Batterien und drücke den Deckel wieder fest.
+3. Baue alles in umgekehrter Reihenfolge wieder an. Prüfe die Kabelschlaufen wie in Schritt 66 und 67.
+
+
+
+![71](../../../../../studio/guides/lessons/cad-tracked/sambot-step-71.png)

@@ -38,6 +38,13 @@ const designs={
 };
 function fields(file){
   const name=path.basename(file,'.png');
+  if(name.startsWith('track3r-step-') || /^track3r-[a-z]+-cover$/.test(name)) return {
+    Copyright:'Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0).',
+    License:'https://creativecommons.org/licenses/by-sa/4.0/',
+    Source:'https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf',
+    Description:'Regrouped steps and cable routes. Chassis and spinner adapted from Philippe Hurbain '+
+      '(https://library.ldraw.org/omr/sets/1018, https://creativecommons.org/licenses/by/2.0/).'
+  };
   if(name.startsWith('track3r-')) return {
     Copyright:'TRACK3R model by Philippe Hurbain [Philo]. Redrawn by Brick Studio.',
     License:'https://creativecommons.org/licenses/by/2.0/',

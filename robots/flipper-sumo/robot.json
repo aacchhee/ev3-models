@@ -4,5 +4,6 @@
     "flipper-sumo"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/flipper-sumo/model.ldr"
+  "model": "cad/lessons/geometry/models/flipper-sumo/model.ldr",
+  "plan": "cad/lessons/geometry/models/flipper-sumo/plan.json"
 }

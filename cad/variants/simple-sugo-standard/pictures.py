@@ -5,7 +5,10 @@ from PIL import Image, ImageDraw, ImageChops
 import assembly as g
 import draw
 from draw import REPORT, raster, straight, tick
-from steps import FRAMES, PLAN, PARTS, pieces, scene
+from steps import FRAMES, PLAN, PARTS, leads, pieces, scene
+
+# A cable reaches draw.step as the centreline, rings and plugs of leads.lead.
+draw.tube = lambda name, cable: leads.solid(draw, f"{name}-{len(draw.TUBE)}", *cable)
 
 
 def motor_depth(detail):
@@ -81,13 +84,21 @@ def axle_section(file, section, new):
     else:
         low, high = draw.frame(body + shaft, eye)
     if "route" in section:
+        # Show the cable between the two pins only. Exclude the long loop
+        # in front of the section, which would mask the channel.
         route = PLAN["routes"][section["route"]]
-        # Show the cable locally between the two pin axes. Exclude the
-        # long loop in front of the section, which would mask the channel.
-        start, centre, end = route["points"][section["bend"] - 1:section["bend"] + 2]
-        segment = [np.average([centre, point], axis=0, weights=[4, 1]) for point in (start, end)]
-        tube = draw.tube("section", [segment[0], centre, segment[1]], plug=0)
-        body.append((tube, route["colour"], np.eye(4), True))
+        centres, rings, _ = leads.lead(route, PARTS)
+        middle = np.mean([PARTS[k][2][:3, 3] for k in (key, *section["pins"])], axis=0)
+        away = np.linalg.norm(centres - middle, axis=1)
+        start = stop = int(away.argmin())
+        while away[start] < section["reach"]:
+            start -= 1
+        while away[stop] < section["reach"]:
+            stop += 1
+        # Close both ends of the cut stretch.
+        caps = centres[[start, stop], None].repeat(rings.shape[1], axis=1)
+        cut = np.concatenate([caps[:1], rings[start:stop + 1], caps[1:]])
+        body.append((draw.tube("section", (None, cut, [])), route["colour"], np.eye(4), True))
     scale = min((width - 32) / (high[0] - low[0]), (height - 32) / (high[1] - low[1]))
     cx, cy = (low + high) / 2
     box = (cx - width / scale / 2, cy - height / scale / 2, scale)
@@ -98,6 +109,15 @@ def axle_section(file, section, new):
                 mask=Image.fromarray(mask.astype(np.uint8) * 255).resize(panel.size, Image.LANCZOS))
     with Image.open(file) as source:
         page = source.copy()
+    if section.get("extendHeader"):
+        # Leave the tray and the new side view level, without obscuring the build.
+        # Trays have different heights, especially where an axle has a length badge.
+        split = 110 + int(np.flatnonzero(np.all(np.asarray(page)[110:] == 255, axis=(1, 2)))[0])
+        extra = max(0, y + height + 22 - split)
+        extended = Image.new("RGB", (page.width, page.height + extra), "white")
+        extended.paste(page.crop((0, 0, page.width, split)))
+        extended.paste(page.crop((0, split, page.width, page.height)), (0, split + extra))
+        page = extended
     border = (x - 4, y - 4, x + width + 4, y + height + 4)
     if page.crop(border).getextrema() != ((255, 255),) * 3:
         raise ValueError("The axle detail would hide part of the main view")
@@ -142,7 +162,10 @@ def add_detail(file, number, detail):
 
 def cover(file):
     spec = PLAN["cover"]
-    draw.step(file, None, [], [(*q, np.zeros(3)) for q in pieces(spec["refs"])], spec["eye"], boxparts=[])
+    cables = [(leads.lead(route, PARTS), route["colour"], route["cm"])
+              for route in (PLAN["routes"][key] for key in spec["routes"])]
+    draw.step(file, None, [], [(*q, np.zeros(3)) for q in pieces(spec["refs"])], spec["eye"],
+              boxparts=[], cables=cables)
 
 
 def flag_motion(spec):
@@ -218,18 +241,15 @@ def cable_detail(directory, frame, old, options, spec):
     half = np.asarray(spec["span"]) / 2
     w, h = spec["size"]
     new, arrows = [], []
-    if "held" in spec:
-        # Rear approach with the pin seated. Temporarily move the loose bend
-        # of B to the left so the connector can slide in below C.
+    if "move" in spec:
+        # Bring the block in just past the pin tip, under C. Both leads stay seated.
         _, block = frame.step["refs"]
         old = pieces([key for key in frame.assembled if key != block])
         new = [(*PARTS[block], spec["move"])]
         origin = PARTS[block][2][:3, 3]
         arrows = [(origin + spec["move"], origin + spec["target"])]
         left, right = (PLAN["routes"][key] for key in ("left", "right"))
-        points = list(left["points"])
-        points[-3] = spec["held"]
-        cables = [(points, left["colour"], True), (right["points"], right["colour"], True)]
+        cables = [(leads.lead(route, PARTS), route["colour"], True) for route in (left, right)]
         tags = spec["tags"]
     else:
         tags = [spec["tag"]]

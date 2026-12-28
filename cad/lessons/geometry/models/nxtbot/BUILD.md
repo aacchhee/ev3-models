@@ -1700,7 +1700,7 @@
 
 ![65](../../../../../studio/guides/lessons/cad-tracked/nxtbot-step-65.png)
 
-## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
 ### 66 / 70
 

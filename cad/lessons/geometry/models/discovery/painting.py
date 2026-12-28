@@ -5,12 +5,11 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from labels import save
-from pictures import plan, frames, stage, parts, draw, raster, g, triangles, joints
+from pictures import service, leads, plan, frames, stage, parts, draw, raster, g, triangles, joints
 
-# draw.step uses num for both printed numbers and its tube mesh names.
+# draw.step uses num for both printed numbers and its cable mesh names.
 # Reader numbers are external. Give each distinct mesh a new name instead.
-original = draw.tube
-draw.tube = lambda _, pts: original(f'cable{len(draw.TUBE)}', pts)
+draw.tube = lambda _, cable: leads.solid(draw, f'cable{len(draw.TUBE)}', *cable)
 
 
 def trim(image):
@@ -38,7 +37,7 @@ def section(spec):
     drawing = Image.new('RGB', (w, h), 'white')
     for key in [*spec['through'], axle]:
         name, colour, pose = parts[key]
-        if key == axle:
+        if key == axle or key in spec.get('shift', []):
             pose = pose.copy()
             pose[:3,3] += offset
         highlight = key in (axle, 36)
@@ -46,10 +45,10 @@ def section(spec):
             ref, m = next((p,m) for p,m in g.lib.refs(name+'.dat') if p == '99617c01.dat')
             name, pose, colour, highlight = ref[:-4], pose@m, 4, True
         surface, mask = raster([(name, colour, pose, highlight)], eye, w,h,box,2)
-        if axle in (7, 143, 136) and key in (6, 8, 145, 138):
+        if axle in (7, 143, 136) and key in (6, 8, 145, 138) or (axle, key) == (148, 34):
             # The straight side view would hide the two free axle ends
-            # behind the casing. Show only each pierced lug, bounded by
-            # its real LDraw socket extent.
+            # behind the casing, and the front bar in the side of its frame.
+            # Show only each pierced lug, bounded by its real LDraw socket extent.
             ends = next(h for a,b,_,_,h in joints() if a==axle and b==key)
             x = (ends @ draw.camera(eye).T)[:,0]
             horizontal = (np.arange(mask.shape[1])+.5)/(2*scale)+box[0]
@@ -88,11 +87,23 @@ def framed(image):
     return box
 
 
+def earlier(frame):
+    """Cables plugged in at both ends before this step, on parts that the step shows and in ports it leaves alone."""
+    n = next(i for i, f in enumerate(frames) if f.step['id'] == frame.step['id'])
+    before = [k for f in frames[:n] for k in f.step.get('routes', [])]
+    routes = plan['routes']
+    taken = {routes[k]['port'] for k in frame.step.get('routes', []) if k not in before}
+    return [k for k in dict.fromkeys(before) if 'to' in routes[k] and routes[k]['port'] not in taken
+            and {routes[k]['from'], routes[k]['to'][0]} <= set(frame.before)]
+
+
 def view(frame, eye, complete=False):
     ids, shifts, joints, rings, arrows = stage(frame)
     step = frame.step
     name = step['id']
     split = 0 if complete or name in plan['checks'] else len(frame.before)
+    if name in service:
+        split = service[name][2]
     old = []
     for k, shift in zip(ids[:split], shifts):
         typ, colour, pose = parts[k]
@@ -101,8 +112,33 @@ def view(frame, eye, complete=False):
             pose[:3, 3] += shift
         old.append((typ, colour, pose))
     new = [(*parts[k], shifts[i]) for i,k in enumerate(ids) if i>=split]
+    if name == 'replace-cells':
+        # Split the actual 95646 shortcut into its case and removable AA lid.
+        case = next(i for i, key in enumerate(ids) if key == 75)
+        _, colour, at = old[case]
+        old[case] = ('99141c01', colour, at)
+        spec = plan['batteryMoves'][name]
+        lid = spec['lid']
+        if eye != step['eye']:
+            arrows, lid = spec['catches'], [0, 0, 0]
+        new.append(('99143', 71, at @ g.shift(0, 90, 0), lid))
+    if name == 'free-uprights':
+        # Each side gets its own view. Avoid projecting a far arrow through the EV3.
+        arrows = [(a, b) for a, b in arrows if (b[0] - a[0])*eye[0] > 0]
     routes = plan['routes']
-    cables = [(routes[k]['points'], routes[k]['colour']) for k in step.get('routes', [])]
+    if name == 'ease-cables':
+        routes = {k: dict(routes[k], points=plan['batteryPoses']['eased'][k]) for k in step['routes']}
+    # A plug goes with its motor or sensor while that is pulled out.
+    moved = dict(zip(ids, shifts))
+    # Cables from earlier steps stay plugged in. Draw them faded like the earlier parts.
+    # The battery steps move the drive cables aside and then leave them out.
+    shown = step.get('routes', [])
+    # Both drive cables were plugged into the motors before. This step plugs in their other ends.
+    kept = [] if complete or name == 'base' or name in service or name in plan['checks'] else earlier(frame)
+    for k in kept:
+        old.append((draw.tube(None, leads.lead(routes[k], parts)), routes[k]['colour'], np.eye(4)))
+    cables = [(leads.lead(routes[k], parts, (moved.get(routes[k]['from'], 0), 0)), routes[k]['colour'])
+              for k in shown if k not in kept]
     tags = []
     for key in step.get('tags', []):
         route = routes[key]
@@ -113,11 +149,12 @@ def view(frame, eye, complete=False):
     # For a push at the exposed end or a pull on a plug, include the
     # whole arrow in the frame, even where it extends past the parts.
     focus = None
-    if name in ('gear-seat', 'range'):
+    if name in ('gear-seat', 'range', 'slide-wheels', 'ease-cables', 'free-uprights', 'lift-uprights') or (
+            name == 'replace-cells' and eye != step['eye']):
         camera = draw.camera(eye)[:2]
         extent = [(triangles(k).reshape(-1, 3)+v) @ camera.T for k, v in zip(ids, shifts)]
         extent.append(np.array(arrows).reshape(-1, 3) @ camera.T)
-        extent.extend(np.asarray(points) @ camera.T for points, _ in cables)
+        extent.extend(rings.reshape(-1, 3) @ camera.T for (_, rings, _), _ in cables)
         corners = np.vstack(extent)
         focus = (corners.min(axis=0) - 10, corners.max(axis=0) + 10)
     file = BytesIO()
@@ -139,7 +176,11 @@ def render(n, folder):
     extras = []
     if options := plan['comparisons'].get(name):
         variant = replace(frame, step={**step, **options, 'tags':[]})
-        extras.append(view(variant, options['eye'], complete=True)[0])
+        seated = options.get('seated', False)
+        if seated:
+            # Turn the unit round with its new parts in place.
+            variant = replace(variant, pull=[(ids, [0, 0, 0]) for ids, _ in frame.pull])
+        extras.append(view(variant, options['eye'], complete=not seated)[0])
     if name in plan['otherEyes']:
         image, obscured = view(frame, plan['otherEyes'][name])
         hidden &= obscured
@@ -161,8 +202,10 @@ def render(n, folder):
 
 
 def cover(folder):
-    spec = plan['cover']
-    image = draw.straight([(*parts[k], True) for k in spec['refs']], spec['eye'], 740, 740)
-    image = trim(image)
-    image.thumbnail((720,720), Image.LANCZOS)
-    save(image, folder/'discovery.png')
+    """Each version with just the devices and cables that its program needs."""
+    steps = {f.step['id']: f for f in frames}
+    for name, spec in plan['portraits'].items():
+        frame = steps[spec['frame']]
+        step = {**frame.step, 'routes': spec['routes'], 'tags': []}
+        image, _ = view(replace(frame, step=step), spec['eye'], complete=True)
+        save(image, folder/(name+'.png'))

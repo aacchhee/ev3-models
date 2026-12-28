@@ -10,8 +10,8 @@
           text: ["Take the first of three large motors.\nHold the red hub high at the front.", "Ta den første av tre store motorer.\nHold det røde navet høyt foran.", "Возьмите первый из трёх больших моторов.\nКрасная ступица должна быть спереди вверху.", "Nimm den ersten von drei großen Motoren.\nHalte die rote Nabe vorn oben."]
         - plate: triple-torque-step-02
           tray: 6558-1:2
-          hint: fromFront
-          text: ["Push the long ends through the two outer holes of the lower tab.\nLeave one stud on each side.", "Skyv de lange endene gjennom de to ytterste hullene i den nedre tappen.\nLa én knott stikke ut på hver side.", "Вставьте длинные концы в крайние отверстия нижнего выступа.\nС каждой стороны оставьте по одному делению.", "Schiebe die langen Enden durch die äußeren Löcher der unteren Lasche.\nLass auf beiden Seiten je eine Noppe überstehen."]
+          hint: fromFront mirrored
+          text: ["From the left, push the pins through the two outer holes of the lower tab, long ends first.\nLeave one stud on each side.", "Skyv pinnene inn fra venstre gjennom de to ytterste hullene i den nedre tappen, med de lange endene først.\nLa én knott stikke ut på hver side.", "Слева вставьте штифты длинными концами вперёд в крайние отверстия нижнего выступа.\nС каждой стороны оставьте по одному модулю.", "Schiebe die Stifte von links durch die beiden äußeren Löcher der unteren Lasche, die langen Enden zuerst.\nLass auf beiden Seiten je eine Noppe überstehen."]
         - plate: triple-torque-step-03
           tray: 32009-0:1
           hint: fromFront mirrored
@@ -24,8 +24,8 @@
       steps:
         - plate: triple-torque-step-05
           tray: 43093-1:2 2780-0:1
-          hint: fromFront
-          text: ["Turn the hub so its top hole leans slightly back.\nPut one blue pin round end first at the top and the other cross end first in the centre.\nAdd the black pin below.", "Vri navet slik at det øverste hullet heller litt bakover.\nSett den blå runde enden øverst og den blå akselenden i midten.\nSett den svarte pinnen nederst.", "Поверните ступицу так, чтобы верхнее отверстие сместилось немного назад.\nВставьте синий круглый конец сверху, а синий крестовой — в центр.\nВставьте чёрный штифт снизу.", "Drehe die Nabe, bis das obere Loch leicht nach hinten versetzt ist.\nStecke das runde blaue Ende oben und das blaue Achsende in die Mitte.\nSetze den schwarzen Stift unten ein."]
+          hint: fromFront mirrored
+          text: ["Turn the hub so its top hole leans slightly back.\nFrom the left, push one blue pin round end first into the top hole and the other cross end first into the centre.\nAdd the black pin below.", "Vri navet slik at det øverste hullet heller litt bakover.\nFra venstre trykker du den runde blå enden inn øverst og den blå akselenden inn i midten.\nSett den svarte pinnen nederst.", "Поверните ступицу так, чтобы верхнее отверстие сместилось немного назад.\nСлева вставьте круглый конец синего штифта в верхнее отверстие, а крестовой конец второго штифта в центр.\nВставьте чёрный штифт в нижнее отверстие.", "Drehe die Nabe, bis das obere Loch leicht nach hinten versetzt ist.\nStecke von links das runde blaue Ende ins obere Loch und das blaue Achsende in die Mitte.\nSetze den schwarzen Stift unten ein."]
         - plate: triple-torque-step-06
           tray: 32271-0:1
           hint: fromFront
@@ -33,7 +33,7 @@
         - plate: triple-torque-step-07
           tray: 2780-0:3
           hint: fromFront
-          text: ["Leave the end cross free.\nFill the next three holes with black pins.", "La krysset i enden være ledig.\nSett svarte pinner i de tre neste hullene.", "Оставьте крайнее крестовое отверстие свободным.\nВставьте чёрные штифты в следующие три отверстия.", "Lass das Kreuzloch am Ende frei.\nStecke schwarze Stifte in die nächsten drei Löcher."]
+          text: ["Leave the end cross free.\nPush the black pins into the next three holes from the outside.", "La krysset i enden være ledig.\nTrykk de svarte pinnene inn i de neste tre hullene fra utsiden.", "Оставьте крайнее крестовое отверстие свободным.\nВставьте чёрные штифты снаружи в следующие три отверстия.", "Lass das Kreuzloch am Ende frei.\nDrücke die schwarzen Stifte von außen in die nächsten drei Löcher."]
         - plate: triple-torque-step-08
           tray: 40490-0:1
           hint: fromFront
@@ -41,13 +41,13 @@
         - plate: triple-torque-step-09
           tray: 32062-4:1
           hint: fromFront
-          text: ["Press the short red axle through both beams until flush.", "Trykk den korte røde akslingen gjennom begge bjelkene til den ligger jevnt med siden.", "Вставьте короткую красную ось сквозь обе балки заподлицо.", "Drücke die kurze rote Achse bündig durch beide Balken."]
+          text: ["From outside, press the short red axle through both beams until flush.", "Trykk den korte røde akslingen inn utenfra til den er i flukt med begge bjelkene.", "Вставьте короткую красную ось снаружи через обе балки заподлицо.", "Drücke die kurze rote Achse von außen durch beide Balken, bis sie bündig sitzt."]
     - title: ["Right fork", "Høyre gaffel", "Правая вилка", "Rechte Gabel"]
       steps:
         - plate: triple-torque-step-10
           tray: 43093-1:2 2780-0:1
-          hint: fromFront
-          text: ["Keep the hub still and work on the other side.\nPut one blue pin round end first at the top and the other cross end first in the centre.\nAdd the black pin below.", "Hold navet i ro og jobb på den andre siden.\nSett den blå runde enden øverst og den blå akselenden i midten.\nSett den svarte pinnen nederst.", "Не поворачивая ступицу, перейдите на другую сторону.\nВставьте синий круглый конец сверху, а синий крестовой — в центр.\nВставьте чёрный штифт снизу.", "Halte die Nabe fest und wechsle die Seite.\nStecke das runde blaue Ende oben und das blaue Achsende in die Mitte.\nSetze den schwarzen Stift unten ein."]
+          hint: fromFront mirrored
+          text: ["Hold the hub still and work from the right.\nPut one blue pin round end first at the top and the other cross end first in the centre.\nAdd the black pin below.", "Hold navet i ro og jobb fra høyre.\nSett den blå runde enden øverst og den blå akselenden i midten.\nSett den svarte pinnen nederst.", "Придерживайте ступицу и работайте справа.\nВставьте один синий штифт круглым концом в верхнее отверстие, а второй крестовым концом в центр.\nВставьте чёрный штифт в нижнее отверстие.", "Halte die Nabe fest und arbeite von rechts.\nStecke das runde blaue Ende oben und das blaue Achsende in die Mitte.\nSetze den schwarzen Stift unten ein."]
         - plate: triple-torque-step-11
           tray: 32271-0:1
           hint: fromFront
@@ -55,7 +55,7 @@
         - plate: triple-torque-step-12
           tray: 2780-0:3
           hint: fromFront
-          text: ["Leave the end cross free.\nFill the next three holes with black pins.", "La krysset i enden være ledig.\nSett svarte pinner i de tre neste hullene.", "Оставьте крайнее крестовое отверстие свободным.\nВставьте чёрные штифты в следующие три отверстия.", "Lass das Kreuzloch am Ende frei.\nStecke schwarze Stifte in die nächsten drei Löcher."]
+          text: ["Leave the end cross free.\nPush the black pins into the next three holes from the outside.", "La krysset i enden være ledig.\nTrykk de svarte pinnene inn i de neste tre hullene fra utsiden.", "Оставьте крайнее крестовое отверстие свободным.\nВставьте чёрные штифты снаружи в следующие три отверстия.", "Lass das Kreuzloch am Ende frei.\nDrücke die schwarzen Stifte von außen in die nächsten drei Löcher."]
         - plate: triple-torque-step-13
           tray: 40490-0:1
           hint: fromFront
@@ -63,7 +63,7 @@
         - plate: triple-torque-step-14
           tray: 32062-4:1
           hint: fromFront
-          text: ["Press the short red axle through both beams until flush.", "Trykk den korte røde akslingen gjennom begge bjelkene til den ligger jevnt med siden.", "Вставьте короткую красную ось сквозь обе балки заподлицо.", "Drücke die kurze rote Achse bündig durch beide Balken."]
+          text: ["From outside, press the short red axle through both beams until flush.", "Trykk den korte røde akslingen inn utenfra til den er i flukt med begge bjelkene.", "Вставьте короткую красную ось снаружи через обе балки заподлицо.", "Drücke die kurze rote Achse von außen durch beide Balken, bis sie bündig sitzt."]
     - title: ["Motor frame", "Motorramme", "Рама моторов", "Motorrahmen"]
       steps:
         - plate: triple-torque-step-15
@@ -73,7 +73,7 @@
         - plate: triple-torque-step-16
           tray: 6558-1:2
           hint: moduleView
-          text: ["Push the long ends through the outer holes of this crossbar.\nLeave a tip on each side.", "Skyv de lange endene gjennom de ytterste hullene i denne tverrbjelken.\nLa en ende stikke ut på hver side.", "Вставьте длинные концы в крайние отверстия этой перекладины.\nОставьте по концу с каждой стороны.", "Schiebe die langen Enden durch die äußeren Löcher dieser Querstrebe.\nAuf jeder Seite ragt ein Ende heraus."]
+          text: ["From outside the frame, push the pins through the outer holes of this crossbar, long ends first.\nLeave a tip on each side.", "Skyv pinnene inn fra utsiden av rammen gjennom de ytterste hullene i tverrbjelken, med de lange endene først.\nLa en ende stikke ut på hver side.", "Снаружи рамы вставьте штифты длинными концами вперёд в крайние отверстия этой перекладины.\nОставьте по концу с каждой стороны.", "Schiebe die Stifte von außen durch die äußeren Löcher dieser Querstrebe, die langen Enden zuerst.\nAuf jeder Seite ragt ein Ende heraus."]
         - plate: triple-torque-step-17
           tray: 32523-0:1
           hint: moduleView
@@ -81,14 +81,14 @@
         - plate: triple-torque-step-18
           tray: 6558-1:2
           hint: moduleView
-          text: ["Push the long ends through the outer holes of this crossbar.\nLeave a tip on each side.", "Skyv de lange endene gjennom de ytterste hullene i denne tverrbjelken.\nLa en ende stikke ut på hver side.", "Вставьте длинные концы в крайние отверстия этой перекладины.\nОставьте по концу с каждой стороны.", "Schiebe die langen Enden durch die äußeren Löcher dieser Querstrebe.\nAuf jeder Seite ragt ein Ende heraus."]
+          text: ["From outside the frame, push the pins through the outer holes of this crossbar, long ends first.\nLeave a tip on each side.", "Skyv pinnene inn fra utsiden av rammen gjennom de ytterste hullene i tverrbjelken, med de lange endene først.\nLa en ende stikke ut på hver side.", "Снаружи рамы вставьте штифты длинными концами вперёд в крайние отверстия этой перекладины.\nОставьте по концу с каждой стороны.", "Schiebe die Stifte von außen durch die äußeren Löcher dieser Querstrebe, die langen Enden zuerst.\nAuf jeder Seite ragt ein Ende heraus."]
         - plate: triple-torque-step-19
           tray: 32523-0:1
           hint: moduleView
           text: ["Press a 3-hole beam onto the tips inside the frame.", "Trykk en 3-hullsbjelke på endene inne i rammen.", "Наденьте балку с 3 отверстиями на концы внутри рамы.", "Drücke einen 3er-Balken innen im Rahmen auf die Enden."]
         - plate: triple-torque-step-20
           hint: fromBehind
-          text: ["Rest the middle motor and forks on the table, tabs up.\nLower the frame over the raised tabs on the motor.\nLeave the frame loose while you build both drives.", "Legg den midterste motoren og gaflene på bordet med tappene opp.\nSenk rammen over tappene oppå motoren.\nLa rammen ligge løst mens du bygger begge drivverkene.", "Положите средний мотор с вилкой на стол выступами вверх.\nОпустите раму на выступы сверху мотора.\nОставьте раму незакреплённой, пока собираете оба привода.", "Lege den mittleren Motor samt Gabeln mit den Laschen nach oben auf den Tisch.\nSenke den Rahmen über die Laschen oben am Motor.\nLass den Rahmen lose liegen, während du beide Antriebe baust."]
+          text: ["Rest the middle motor and forks on the table, tabs up.\nLower the frame over the raised tabs on the motor.\nThe frame stays loose until the rear beam ties the motors together in step 62.", "Legg den midterste motoren og gaflene på bordet med tappene opp.\nSenk rammen over tappene oppå motoren.\nRammen ligger løst til den bakre bjelken binder motorene sammen i trinn 62.", "Положите средний мотор с вилками на стол выступами вверх.\nОпустите раму на выступы сверху мотора.\nРама останется незакреплённой, пока задняя балка не соединит моторы на шаге 62.", "Lege den mittleren Motor samt Gabeln mit den Laschen nach oben auf den Tisch.\nSenke den Rahmen über die Laschen oben am Motor.\nDer Rahmen bleibt lose, bis der hintere Balken die Motoren in Schritt 62 verbindet."]
     - title: ["Right drive", "Høyre drivverk", "Правый привод", "Rechter Antrieb"]
       steps:
         - plate: triple-torque-step-21
@@ -98,7 +98,7 @@
         - plate: triple-torque-step-22
           tray: 6558-1:2
           hint: moduleView
-          text: ["Push both long ends through the lower tab from outside.\nLeave one stud on each side.", "Skyv begge de lange endene gjennom den nedre tappen utenfra.\nLa én knott stikke ut på hver side.", "Вставьте длинные концы снаружи в нижний выступ.\nС каждой стороны оставьте по одному делению.", "Stecke die langen Enden von außen durch die untere Lasche.\nLass auf jeder Seite eine Noppe überstehen."]
+          text: ["Push both long ends through the lower tab from outside.\nLeave one stud on each side.", "Skyv begge de lange endene gjennom den nedre tappen utenfra.\nLa én knott stikke ut på hver side.", "Вставьте длинные концы снаружи в нижний выступ.\nС каждой стороны оставьте по одному модулю.", "Stecke die langen Enden von außen durch die untere Lasche.\nLass auf jeder Seite eine Noppe überstehen."]
         - plate: triple-torque-step-23
           tray: 32524-0:1
           hint: moduleView
@@ -106,11 +106,11 @@
         - plate: triple-torque-step-24
           tray: 32526-0:1
           hint: moduleView
-          text: ["Take a loose L-beam with arms of 3 and 5 holes.\nPoint the short leg up.", "Ta en løs L-bjelke med armer på 3 og 5 hull.\nLa den korte armen peke opp.", "Возьмите отдельный уголок с плечами на 3 и 5 отверстий.\nКороткое плечо направьте вверх.", "Nimm einen losen Winkelbalken mit 3 und 5 Löchern.\nDer kurze Schenkel zeigt nach oben."]
+          text: ["Take a loose L-beam with legs of 3 and 5 holes.\nPoint the short leg up.", "Ta en løs L-bjelke med armer på 3 og 5 hull.\nLa den korte armen peke opp.", "Возьмите отдельный уголок с плечами на 3 и 5 отверстий.\nКороткое плечо направьте вверх.", "Nimm einen losen Winkelbalken mit 3 und 5 Löchern.\nDer kurze Schenkel zeigt nach oben."]
         - plate: triple-torque-step-25
           tray: 6558-1:2
           hint: moduleView
-          text: ["Push the long ends through the two holes next to the corner.\nLeave both end holes and the corner free.", "Skyv de lange endene gjennom de to hullene ved hjørnet.\nLa begge endehullene og hjørnet være ledige.", "Вставьте длинные концы в два отверстия рядом с углом.\nОставьте крайние отверстия и угол свободными.", "Schiebe die langen Enden durch die beiden Löcher neben der Ecke.\nLass beide Endlöcher und die Ecke frei."]
+          text: ["From the side facing you, push both pins through the holes next to the corner, long ends first.\nLeave both end holes and the corner free.", "Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.\nLa begge endehullene og hjørnet være ledige.", "Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.\nОставьте крайние отверстия и угол свободными.", "Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.\nLass beide Endlöcher und die Ecke frei."]
         - plate: triple-torque-step-26
           hint: moduleView
           text: ["Clip the L-beam to the last two holes of the long beam.\nKeep the short leg up.", "Fest L-bjelken i de to siste hullene i den lange bjelken.\nHold den korte armen opp.", "Вставьте уголок в два последних отверстия длинной балки.\nКороткое плечо смотрит вверх.", "Drücke den Winkelbalken in die letzten beiden Löcher des langen Balkens.\nDer kurze Schenkel bleibt oben."]
@@ -121,7 +121,7 @@
         - plate: triple-torque-step-28
           tray: 2780-0:2 43093-1:1
           hint: moduleView
-          text: ["Put black pins in the corner and the top hole.\nFit the blue pin between them with its axle end out.", "Sett svarte pinner i hjørnet og det øverste hullet.\nSett den blå pinnen mellom dem med akselenden ut.", "Вставьте чёрные штифты в угол и верхнее отверстие.\nМежду ними вставьте синий штифт крестовым концом наружу.", "Stecke schwarze Stifte in die Ecke und das oberste Loch.\nSetze den blauen Stift dazwischen, das Achsende nach außen."]
+          text: ["From outside, push black pins into the corner and the top hole.\nPush the blue pin in between them from the same side, round end first.", "Trykk svarte pinner inn fra utsiden i hjørnet og det øverste hullet.\nTrykk den blå pinnen inn mellom dem fra samme side, med den runde enden først.", "Снаружи вставьте чёрные штифты в угловое и верхнее отверстия.\nС той же стороны вставьте между ними синий штифт круглым концом вперёд.", "Drücke von außen schwarze Stifte in die Ecke und ins oberste Loch.\nStecke den blauen Stift von derselben Seite dazwischen, das runde Ende zuerst."]
         - plate: triple-torque-step-29
           tray: 95650-15:1
           hint: moduleView
@@ -135,18 +135,18 @@
         - plate: triple-torque-step-31
           tray: 55013-72:1
           hint: moduleView
-          text: ["Slide the 8-stud axle through its centre up to the stop.", "Skyv akslingen på 8 knotter gjennom midten helt til stoppen.", "Вставьте ось длиной 8 делений в центр до упора.", "Schiebe die 8er-Achse bis zum Anschlag durch die Mitte."]
+          text: ["Slide the 8-stud axle through its centre up to the stop.", "Skyv akslingen på 8 knotter gjennom midten helt til stoppen.", "Вставьте ось длиной 8 модулей в центр до упора.", "Schiebe die 8er-Achse bis zum Anschlag durch die Mitte."]
         - plate: triple-torque-step-32
           hint: moduleView secondFront
-          text: ["Feed the axle from inside through all three beams.\nUse the hole directly below the red hub.", "Før akslingen innenfra gjennom alle tre bjelkene.\nBruk hullet rett under det røde navet.", "Проведите ось изнутри сквозь все три балки.\nИспользуйте отверстие прямо под красной ступицей.", "Führe die Achse von innen durch alle drei Balken.\nNimm das Loch direkt unter der roten Nabe."]
+          text: ["Feed the axle from inside through all three beams.\nUse the hole directly below the red hub.\nThe axle stays loose until the last half bush secures it in step 39.", "Før akslingen innenfra gjennom alle tre bjelkene.\nBruk hullet rett under det røde navet.\nAkslingen er løs til den siste halvbøssingen låser den i trinn 39.", "Проведите ось изнутри сквозь все три балки.\nИспользуйте отверстие прямо под красной ступицей.\nОсь останется свободной до установки последней полувтулки на шаге 39.", "Führe die Achse von innen durch alle drei Balken.\nNimm das Loch direkt unter der roten Nabe.\nDie Achse bleibt lose, bis die letzte Halbbuchse sie in Schritt 39 sichert."]
         - plate: triple-torque-step-33
           tray: 3705-0:1
           hint: moduleView
-          text: ["Push the 4-stud axle into the red hub.\nLeave one stud sticking out on the gear side.", "Skyv akslingen på 4 knotter inn i det røde navet.\nLa én knott stikke ut på tannhjulsiden.", "Вставьте ось длиной 4 деления в красную ступицу.\nСо стороны шестерни оставьте одно деление.", "Schiebe die 4er-Achse in die rote Nabe.\nLass auf der Zahnradseite eine Noppe überstehen."]
+          text: ["Push the 4-stud axle into the red hub from the side with the large gear.\nLeave one stud sticking out on the gear side.", "Skyv akslingen på 4 knotter inn i det røde navet fra siden med det store tannhjulet.\nLa én knott stikke ut på tannhjulsiden.", "Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.\nСо стороны шестерни оставьте один модуль.", "Schiebe die 4er-Achse von der Seite mit dem großen Zahnrad in die rote Nabe.\nLass auf der Zahnradseite eine Noppe überstehen."]
         - plate: triple-torque-step-34
           tray: 32270-0:1
           hint: moduleView
-          text: ["Fit the 12-tooth gear on the short tip.\nTurn the big gear slightly to mesh the teeth.", "Sett tannhjulet med 12 tenner på den korte enden.\nVri det store tannhjulet litt så tennene griper inn.", "Наденьте шестерню с 12 зубьями на короткий конец.\nСлегка поверните большую шестерню до зацепления зубьев.", "Stecke das Zahnrad mit 12 Zähnen auf das kurze Ende.\nDrehe das große Zahnrad etwas, bis die Zähne greifen."]
+          text: ["Slide the 12-tooth gear onto the tip up to the red hub.\nTurn the big gear slightly to mesh the teeth.", "Skyv tannhjulet med 12 tenner inn på enden helt til det røde navet.\nVri det store tannhjulet litt så tennene griper inn.", "Надвиньте шестерню с 12 зубьями на конец оси до красной ступицы.\nСлегка поверните большую шестерню до зацепления зубьев.", "Schiebe das Zahnrad mit 12 Zähnen auf das Achsende bis zur roten Nabe.\nDrehe das große Zahnrad etwas, bis die Zähne greifen."]
         - plate: triple-torque-step-35
           tray: 32123a-14:2
           hint: moduleView
@@ -154,21 +154,21 @@
         - plate: triple-torque-step-36
           tray: 56908-71:1
           hint: moduleView
-          text: ["Take a loose rim and find the raised centre.", "Ta en løs felg og finn siden med det opphøyde navet.", "Возьмите диск и найдите выступающий центр.", "Nimm eine lose Felge und suche die erhöhte Nabe."]
+          text: ["Take a loose rim and find the side with the broad flat spokes.", "Ta en løs felg og finn siden med de brede, flate eikene.", "Возьмите диск и найдите сторону с широкими плоскими спицами.", "Nimm eine lose Felge und suche die Seite mit den breiten, flachen Speichen."]
         - plate: triple-torque-step-37
           tray: 41897-0:1
           hint: moduleView
           text: ["Stretch the tyre over both edges of the rim.", "Tre dekket over begge kantene på felgen.", "Натяните шину на оба края диска.", "Ziehe den Reifen über beide Felgenränder."]
         - plate: triple-torque-step-38
           hint: moduleView
-          text: ["Push the wheel onto the axle with the raised centre out.", "Skyv hjulet på akslingen med det opphøyde navet ut.", "Наденьте колесо на ось выступающим центром наружу.", "Schiebe das Rad mit der erhöhten Nabe nach außen auf die Achse."]
+          text: ["With the broad flat spokes facing out, slide the wheel up to the two yellow half bushes.", "Skyv hjulet inntil de to gule halvbøssingene med de brede, flate eikene ut.", "Надвиньте колесо до двух жёлтых полувтулок, широкими плоскими спицами наружу.", "Schiebe das Rad bis an die beiden gelben Halbbuchsen. Die breiten, flachen Speichen zeigen nach außen."]
         - plate: triple-torque-step-39
           tray: 32123a-14:1
           hint: moduleView
           text: ["Fit the last half bush against the wheel.\nTurn the wheel gently and check that both gears run freely.", "Sett den siste halvbøssingen inntil hjulet.\nDrei hjulet forsiktig og sjekk at begge tannhjulene går fritt.", "Наденьте последнюю полувтулку вплотную к колесу.\nОсторожно поверните колесо и проверьте свободный ход обеих шестерён.", "Schiebe die letzte Halbbuchse bis zum Rad.\nDrehe das Rad vorsichtig und prüfe, ob beide Zahnräder frei laufen."]
         - plate: triple-torque-step-40
           hint: fromBehind
-          text: ["Check that the frame still fits over the middle motor tabs.\nAlign the right drive with the two blue tips on the frame.\nPress the outer holes of the top tab onto both tips.", "Sjekk at rammen fortsatt ligger over tappene på den midterste motoren.\nRett inn høyre drivverk mot de to blå endene på rammen.\nTrykk de ytterste hullene i den øvre tappen på begge endene.", "Проверьте, что рама по-прежнему надета на выступы среднего мотора.\nСовместите правый привод с двумя синими концами на раме.\nНаденьте крайние отверстия верхнего выступа на оба конца.", "Prüfe, ob der Rahmen noch über den Laschen des mittleren Motors sitzt.\nRichte den rechten Antrieb an den beiden blauen Enden des Rahmens aus.\nDrücke die äußeren Löcher der oberen Lasche auf beide Enden."]
+          text: ["Keep the motors on the table until the rear beams brace them in steps 62 and 65.\nAlign the right drive with the two blue tips on the frame.\nPress the outer holes of the top tab onto both tips.", "La motorene hvile på bordet til de bakre bjelkene støtter dem i trinn 62 og 65.\nRett inn høyre drivverk mot de to blå endene på rammen.\nTrykk de ytterste hullene i den øvre tappen på begge endene.", "Оставьте моторы на столе, пока задние балки не закрепят их на шагах 62 и 65.\nСовместите правый привод с двумя синими концами на раме.\nНаденьте крайние отверстия верхнего выступа на оба конца.", "Lass die Motoren auf dem Tisch liegen, bis die hinteren Balken sie in den Schritten 62 und 65 abstützen.\nRichte den rechten Antrieb an den beiden blauen Enden des Rahmens aus.\nDrücke die äußeren Löcher der oberen Lasche auf beide Enden."]
     - title: ["Left drive", "Venstre drivverk", "Левый привод", "Linker Antrieb"]
       steps:
         - plate: triple-torque-step-41
@@ -178,7 +178,7 @@
         - plate: triple-torque-step-42
           tray: 6558-1:2
           hint: moduleView
-          text: ["Push both long ends through the lower tab from outside.\nLeave one stud on each side.", "Skyv begge de lange endene gjennom den nedre tappen utenfra.\nLa én knott stikke ut på hver side.", "Вставьте длинные концы снаружи в нижний выступ.\nС каждой стороны оставьте по одному делению.", "Stecke die langen Enden von außen durch die untere Lasche.\nLass auf jeder Seite eine Noppe überstehen."]
+          text: ["Push both long ends through the lower tab from outside.\nLeave one stud on each side.", "Skyv begge de lange endene gjennom den nedre tappen utenfra.\nLa én knott stikke ut på hver side.", "Вставьте длинные концы снаружи в нижний выступ.\nС каждой стороны оставьте по одному модулю.", "Stecke die langen Enden von außen durch die untere Lasche.\nLass auf jeder Seite eine Noppe überstehen."]
         - plate: triple-torque-step-43
           tray: 32524-0:1
           hint: moduleView
@@ -186,11 +186,11 @@
         - plate: triple-torque-step-44
           tray: 32526-0:1
           hint: moduleView
-          text: ["Take a loose L-beam with arms of 3 and 5 holes.\nPoint the short leg up.", "Ta en løs L-bjelke med armer på 3 og 5 hull.\nLa den korte armen peke opp.", "Возьмите отдельный уголок с плечами на 3 и 5 отверстий.\nКороткое плечо направьте вверх.", "Nimm einen losen Winkelbalken mit 3 und 5 Löchern.\nDer kurze Schenkel zeigt nach oben."]
+          text: ["Take a loose L-beam with legs of 3 and 5 holes.\nPoint the short leg up.", "Ta en løs L-bjelke med armer på 3 og 5 hull.\nLa den korte armen peke opp.", "Возьмите отдельный уголок с плечами на 3 и 5 отверстий.\nКороткое плечо направьте вверх.", "Nimm einen losen Winkelbalken mit 3 und 5 Löchern.\nDer kurze Schenkel zeigt nach oben."]
         - plate: triple-torque-step-45
           tray: 6558-1:2
           hint: moduleView
-          text: ["Push the long ends through the two holes next to the corner.\nLeave both end holes and the corner free.", "Skyv de lange endene gjennom de to hullene ved hjørnet.\nLa begge endehullene og hjørnet være ledige.", "Вставьте длинные концы в два отверстия рядом с углом.\nОставьте крайние отверстия и угол свободными.", "Schiebe die langen Enden durch die beiden Löcher neben der Ecke.\nLass beide Endlöcher und die Ecke frei."]
+          text: ["From the side facing you, push both pins through the holes next to the corner, long ends first.\nLeave both end holes and the corner free.", "Skyv begge pinnene inn fra siden som vender mot deg, med de lange endene først i hullene ved hjørnet.\nLa begge endehullene og hjørnet være ledige.", "Со своей стороны вставьте оба штифта длинными концами вперёд в отверстия рядом с углом.\nОставьте крайние отверстия и угол свободными.", "Schiebe beide Stifte von deiner Seite durch die Löcher neben der Ecke, die langen Enden zuerst.\nLass beide Endlöcher und die Ecke frei."]
         - plate: triple-torque-step-46
           hint: moduleView
           text: ["Clip the L-beam to the last two holes of the long beam.\nKeep the short leg up.", "Fest L-bjelken i de to siste hullene i den lange bjelken.\nHold den korte armen opp.", "Вставьте уголок в два последних отверстия длинной балки.\nКороткое плечо смотрит вверх.", "Drücke den Winkelbalken in die letzten beiden Löcher des langen Balkens.\nDer kurze Schenkel bleibt oben."]
@@ -201,7 +201,7 @@
         - plate: triple-torque-step-48
           tray: 2780-0:2 43093-1:1
           hint: moduleView
-          text: ["Put black pins in the corner and the top hole.\nFit the blue pin between them with its axle end out.", "Sett svarte pinner i hjørnet og det øverste hullet.\nSett den blå pinnen mellom dem med akselenden ut.", "Вставьте чёрные штифты в угол и верхнее отверстие.\nМежду ними вставьте синий штифт крестовым концом наружу.", "Stecke schwarze Stifte in die Ecke und das oberste Loch.\nSetze den blauen Stift dazwischen, das Achsende nach außen."]
+          text: ["From outside, push black pins into the corner and the top hole.\nPush the blue pin in between them from the same side, round end first.", "Trykk svarte pinner inn fra utsiden i hjørnet og det øverste hullet.\nTrykk den blå pinnen inn mellom dem fra samme side, med den runde enden først.", "Снаружи вставьте чёрные штифты в угловое и верхнее отверстия.\nС той же стороны вставьте между ними синий штифт круглым концом вперёд.", "Drücke von außen schwarze Stifte in die Ecke und ins oberste Loch.\nStecke den blauen Stift von derselben Seite dazwischen, das runde Ende zuerst."]
         - plate: triple-torque-step-49
           tray: 95650-15:1
           hint: moduleView
@@ -215,18 +215,18 @@
         - plate: triple-torque-step-51
           tray: 55013-72:1
           hint: moduleView
-          text: ["Slide the 8-stud axle through its centre up to the stop.", "Skyv akslingen på 8 knotter gjennom midten helt til stoppen.", "Вставьте ось длиной 8 делений в центр до упора.", "Schiebe die 8er-Achse bis zum Anschlag durch die Mitte."]
+          text: ["Slide the 8-stud axle through its centre up to the stop.", "Skyv akslingen på 8 knotter gjennom midten helt til stoppen.", "Вставьте ось длиной 8 модулей в центр до упора.", "Schiebe die 8er-Achse bis zum Anschlag durch die Mitte."]
         - plate: triple-torque-step-52
           hint: moduleView secondFront
-          text: ["Feed the axle from inside through all three beams.\nUse the hole directly below the red hub.", "Før akslingen innenfra gjennom alle tre bjelkene.\nBruk hullet rett under det røde navet.", "Проведите ось изнутри сквозь все три балки.\nИспользуйте отверстие прямо под красной ступицей.", "Führe die Achse von innen durch alle drei Balken.\nNimm das Loch direkt unter der roten Nabe."]
+          text: ["Feed the axle from inside through all three beams.\nUse the hole directly below the red hub.\nThe axle stays loose until the last half bush secures it in step 59.", "Før akslingen innenfra gjennom alle tre bjelkene.\nBruk hullet rett under det røde navet.\nAkslingen er løs til den siste halvbøssingen låser den i trinn 59.", "Проведите ось изнутри сквозь все три балки.\nИспользуйте отверстие прямо под красной ступицей.\nОсь останется свободной до установки последней полувтулки на шаге 59.", "Führe die Achse von innen durch alle drei Balken.\nNimm das Loch direkt unter der roten Nabe.\nDie Achse bleibt lose, bis die letzte Halbbuchse sie in Schritt 59 sichert."]
         - plate: triple-torque-step-53
           tray: 3705-0:1
           hint: moduleView
-          text: ["Push the 4-stud axle into the red hub.\nLeave one stud sticking out on the gear side.", "Skyv akslingen på 4 knotter inn i det røde navet.\nLa én knott stikke ut på tannhjulsiden.", "Вставьте ось длиной 4 деления в красную ступицу.\nСо стороны шестерни оставьте одно деление.", "Schiebe die 4er-Achse in die rote Nabe.\nLass auf der Zahnradseite eine Noppe überstehen."]
+          text: ["Push the 4-stud axle into the red hub from the side with the large gear.\nLeave one stud sticking out on the gear side.", "Skyv akslingen på 4 knotter inn i det røde navet fra siden med det store tannhjulet.\nLa én knott stikke ut på tannhjulsiden.", "Со стороны большой шестерни вставьте ось длиной 4 модуля в красную ступицу.\nСо стороны шестерни оставьте один модуль.", "Schiebe die 4er-Achse von der Seite mit dem großen Zahnrad in die rote Nabe.\nLass auf der Zahnradseite eine Noppe überstehen."]
         - plate: triple-torque-step-54
           tray: 32270-0:1
           hint: moduleView
-          text: ["Fit the 12-tooth gear on the short tip.\nTurn the big gear slightly to mesh the teeth.", "Sett tannhjulet med 12 tenner på den korte enden.\nVri det store tannhjulet litt så tennene griper inn.", "Наденьте шестерню с 12 зубьями на короткий конец.\nСлегка поверните большую шестерню до зацепления зубьев.", "Stecke das Zahnrad mit 12 Zähnen auf das kurze Ende.\nDrehe das große Zahnrad etwas, bis die Zähne greifen."]
+          text: ["Slide the 12-tooth gear onto the tip up to the red hub.\nTurn the big gear slightly to mesh the teeth.", "Skyv tannhjulet med 12 tenner inn på enden helt til det røde navet.\nVri det store tannhjulet litt så tennene griper inn.", "Надвиньте шестерню с 12 зубьями на конец оси до красной ступицы.\nСлегка поверните большую шестерню до зацепления зубьев.", "Schiebe das Zahnrad mit 12 Zähnen auf das Achsende bis zur roten Nabe.\nDrehe das große Zahnrad etwas, bis die Zähne greifen."]
         - plate: triple-torque-step-55
           tray: 32123a-14:2
           hint: moduleView
@@ -234,27 +234,27 @@
         - plate: triple-torque-step-56
           tray: 56908-71:1
           hint: moduleView
-          text: ["Take a loose rim and find the raised centre.", "Ta en løs felg og finn siden med det opphøyde navet.", "Возьмите диск и найдите выступающий центр.", "Nimm eine lose Felge und suche die erhöhte Nabe."]
+          text: ["Take a loose rim and find the side with the broad flat spokes.", "Ta en løs felg og finn siden med de brede, flate eikene.", "Возьмите диск и найдите сторону с широкими плоскими спицами.", "Nimm eine lose Felge und suche die Seite mit den breiten, flachen Speichen."]
         - plate: triple-torque-step-57
           tray: 41897-0:1
           hint: moduleView
           text: ["Stretch the tyre over both edges of the rim.", "Tre dekket over begge kantene på felgen.", "Натяните шину на оба края диска.", "Ziehe den Reifen über beide Felgenränder."]
         - plate: triple-torque-step-58
           hint: moduleView
-          text: ["Push the wheel onto the axle with the raised centre out.", "Skyv hjulet på akslingen med det opphøyde navet ut.", "Наденьте колесо на ось выступающим центром наружу.", "Schiebe das Rad mit der erhöhten Nabe nach außen auf die Achse."]
+          text: ["With the broad flat spokes facing out, slide the wheel up to the two yellow half bushes.", "Skyv hjulet inntil de to gule halvbøssingene med de brede, flate eikene ut.", "Надвиньте колесо до двух жёлтых полувтулок, широкими плоскими спицами наружу.", "Schiebe das Rad bis an die beiden gelben Halbbuchsen. Die breiten, flachen Speichen zeigen nach außen."]
         - plate: triple-torque-step-59
           tray: 32123a-14:1
           hint: moduleView
           text: ["Fit the last half bush against the wheel.\nTurn the wheel gently and check that both gears run freely.", "Sett den siste halvbøssingen inntil hjulet.\nDrei hjulet forsiktig og sjekk at begge tannhjulene går fritt.", "Наденьте последнюю полувтулку вплотную к колесу.\nОсторожно поверните колесо и проверьте свободный ход обеих шестерён.", "Schiebe die letzte Halbbuchse bis zum Rad.\nDrehe das Rad vorsichtig und prüfe, ob beide Zahnräder frei laufen."]
         - plate: triple-torque-step-60
           hint: fromBehind
-          text: ["Check that the frame still fits over the middle motor tabs.\nAlign the left drive with the two blue tips on the frame.\nPress the outer holes of the top tab onto both tips.", "Sjekk at rammen fortsatt ligger over tappene på den midterste motoren.\nRett inn venstre drivverk mot de to blå endene på rammen.\nTrykk de ytterste hullene i den øvre tappen på begge endene.", "Проверьте, что рама по-прежнему надета на выступы среднего мотора.\nСовместите левый привод с двумя синими концами на раме.\nНаденьте крайние отверстия верхнего выступа на оба конца.", "Prüfe, ob der Rahmen noch über den Laschen des mittleren Motors sitzt.\nRichte den linken Antrieb an den beiden blauen Enden des Rahmens aus.\nDrücke die äußeren Löcher der oberen Lasche auf beide Enden."]
+          text: ["Keep the motors on the table until the rear beams brace them in steps 62 and 65.\nAlign the left drive with the two blue tips on the frame.\nPress the outer holes of the top tab onto both tips.", "La motorene hvile på bordet til de bakre bjelkene støtter dem i trinn 62 og 65.\nRett inn venstre drivverk mot de to blå endene på rammen.\nTrykk de ytterste hullene i den øvre tappen på begge endene.", "Оставьте моторы на столе, пока задние балки не закрепят их на шагах 62 и 65.\nСовместите левый привод с двумя синими концами на раме.\nНаденьте крайние отверстия верхнего выступа на оба конца.", "Lass die Motoren auf dem Tisch liegen, bis die hinteren Balken sie in den Schritten 62 und 65 abstützen.\nRichte den linken Antrieb an den beiden blauen Enden des Rahmens aus.\nDrücke die äußeren Löcher der oberen Lasche auf beide Enden."]
     - title: ["Rear braces and skids", "Bakre støtter og meier", "Задние балки и полозья", "Hintere Streben und Kufen"]
       steps:
         - plate: triple-torque-step-61
           tray: 2780-0:6
           hint: fromBehind
-          text: ["Line up the three rear cable sockets.\nPut two black pins above each socket, leaving the middle hole free.", "Rett inn de tre kabelkontaktene bak.\nSett to svarte pinner over hver kontakt og la det midterste hullet stå åpent.", "Выровняйте три задних разъёма.\nВставьте два чёрных штифта над каждым разъёмом, оставив среднее отверстие пустым.", "Richte die drei hinteren Buchsen aus.\nSetze zwei schwarze Stifte über jede Buchse und lasse das mittlere Loch frei."]
+          text: ["Line up the three rear cable sockets.\nPush two black pins in from the back above each socket, leaving the middle hole free.", "Rett inn de tre kabelkontaktene bak.\nTrykk inn to svarte pinner bakfra over hver kontakt, og la det midterste hullet være ledig.", "Выровняйте три задних разъёма.\nСзади вставьте по два чёрных штифта над каждым разъёмом, оставив среднее отверстие свободным.", "Richte die drei hinteren Buchsen aus.\nDrücke von hinten zwei schwarze Stifte über jeder Buchse ein und lass das mittlere Loch frei."]
         - plate: triple-torque-step-62
           tray: 41239-0:1
           hint: fromBehind
@@ -262,11 +262,11 @@
         - plate: triple-torque-step-63
           tray: 2780-0:2
           hint: fromBehind
-          text: ["Put two black pins below the centre socket.\nLeave the middle hole free.", "Sett to svarte pinner under kontakten i midten.\nLa hullet i midten stå åpent.", "Вставьте два чёрных штифта под средним разъёмом.\nОставьте среднее отверстие свободным.", "Setze zwei schwarze Stifte unter die mittlere Buchse.\nLass das mittlere Loch frei."]
+          text: ["Push two black pins in from the back below the centre socket.\nLeave the middle hole free.", "Trykk inn to svarte pinner bakfra under den midterste kontakten.\nLa hullet i midten stå åpent.", "Сзади вставьте два чёрных штифта под средним разъёмом.\nОставьте среднее отверстие свободным.", "Drücke von hinten zwei schwarze Stifte unter der mittleren Buchse ein.\nLass das mittlere Loch frei."]
         - plate: triple-torque-step-64
           tray: 6558-1:4
           hint: fromBehind
-          text: ["Use the outer holes below each drive socket.\nPush in the short ends of the blue pins.", "Bruk de ytterste hullene under hver drivmotorkontakt.\nSkyv inn de korte endene av de blå pinnene.", "Используйте крайние отверстия под разъёмами приводных моторов.\nВставьте синие штифты короткими концами вперёд.", "Nimm die äußeren Löcher unter beiden Antriebsbuchsen.\nStecke die kurzen Enden der blauen Stifte hinein."]
+          text: ["Use the outer holes below each drive socket.\nPush the blue pins in from the back, short ends first.", "Bruk de ytterste hullene under hver drivmotorkontakt.\nTrykk inn de blå pinnene bakfra, med de korte endene først.", "Используйте крайние отверстия под разъёмами приводных моторов.\nВставьте синие штифты сзади короткими концами вперёд.", "Nimm die äußeren Löcher unter beiden Antriebsbuchsen.\nDrücke die blauen Stifte von hinten hinein, die kurzen Enden zuerst."]
         - plate: triple-torque-step-65
           tray: 41239-0:1
           hint: fromBehind
@@ -280,7 +280,7 @@
         - plate: triple-torque-step-67
           tray: 43093-1:4
           hint: fromBehind
-          text: ["Find the back of the grey frame.\nPush in the round blue ends from above.\nAll four crosses point up.", "Finn bakkanten på den grå rammen.\nSkyv de runde blå endene inn ovenfra.\nAlle fire kryss peker opp.", "Найдите заднюю сторону серой рамы.\nСверху вставьте круглые концы синих штифтов.\nВсе четыре крестообразных конца направлены вверх.", "Suche die Hinterkante des grauen Rahmens.\nStecke die runden blauen Enden von oben hinein.\nAlle vier Kreuze zeigen nach oben."]
+          text: ["Find the four marked holes at the back of the grey frame.\nPush the blue pins in from above, round ends first.", "Finn de fire merkede hullene bakerst på den grå rammen.\nTrykk de blå pinnene inn ovenfra med de runde endene først.", "Найдите четыре отмеченных отверстия в задней части серой рамы.\nВставьте синие штифты сверху круглыми концами вперёд.", "Suche die vier markierten Löcher hinten am grauen Rahmen.\nDrücke die blauen Stifte von oben hinein, die runden Enden zuerst."]
         - plate: triple-torque-step-68
           tray: 32054-4:4
           hint: fromBehind secondBelow
@@ -289,16 +289,16 @@
           tray: 40490-0:1
           hint: fromBehind
           text: ["Centre the 9-hole beam over the red pins.\nPress down, leaving both end holes free.", "Sentrer 9-hullsbjelken over de røde pinnene.\nTrykk ned og la begge endehullene stå åpne.", "Выровняйте балку с 9 отверстиями по центру над красными штифтами.\nНажмите вниз, оставив крайние отверстия свободными.", "Richte den 9er-Balken mittig über den roten Stiften aus.\nDrücke ihn herunter und lasse beide Endlöcher frei."]
-    - title: ["Range sensor", "Avstandssensor", "Дальномер", "Abstandssensor"]
+    - title: ["Ultrasonic sensor", "Ultralydsensor", "Ультразвуковой датчик", "Ultraschallsensor"]
       steps:
         - plate: triple-torque-step-70
           tray: 32526-0:1
           hint: moduleView
-          text: ["Build the range sensor mount on the table.\nPoint the short leg forward.", "Bygg avstandssensorfestet på bordet.\nLa den korte armen peke fremover.", "Соберите крепление дальномера на столе.\nКороткое плечо направьте вперёд.", "Baue die Halterung des Abstandssensors auf dem Tisch.\nDer kurze Schenkel zeigt nach vorn."]
+          text: ["Build the ultrasonic sensor mount on the table.\nPoint the short leg forward.", "Bygg festet til ultralydsensoren på bordet.\nLa den korte armen peke fremover.", "Соберите крепление ультразвукового датчика на столе.\nКороткое плечо направьте вперёд.", "Baue die Halterung des Ultraschallsensors auf dem Tisch.\nDer kurze Schenkel zeigt nach vorn."]
         - plate: triple-torque-step-71
           tray: 2780-0:4 43093-1:1
           hint: moduleView
-          text: ["Fill the short leg with two black pins and one blue pin between them.\nThe cross end of the blue pin sticks out.\nPut two black pins just below the corner.", "Sett to svarte pinner i den korte armen med en blå pinne mellom dem.\nDen blå akselenden stikker ut.\nSett to svarte pinner like under hjørnet.", "Вставьте два чёрных штифта в короткое плечо и синий между ними.\nКрестовой конец синего штифта выступает наружу.\nВставьте два чёрных штифта сразу под углом.", "Setze zwei schwarze Stifte mit einem blauen dazwischen in den kurzen Schenkel.\nDas blaue Achsende steht vor.\nSetze zwei schwarze Stifte direkt unter die Ecke."]
+          text: ["From the side facing you, put black pins at both ends of the short leg.\nPush the blue pin in between them, round end first.\nAdd two black pins just below the corner from the same side.", "Sett svarte pinner i begge ender av den korte armen fra siden som vender mot deg.\nTrykk den blå pinnen inn mellom dem med den runde enden først.\nSett inn to svarte pinner like under hjørnet fra samme side.", "Со своей стороны вставьте чёрные штифты по краям короткого плеча.\nМежду ними вставьте синий штифт круглым концом вперёд.\nС той же стороны вставьте два чёрных штифта сразу под углом.", "Stecke von deiner Seite schwarze Stifte in beide Enden des kurzen Schenkels.\nDrücke den blauen Stift dazwischen, das runde Ende zuerst.\nStecke von derselben Seite zwei schwarze Stifte direkt unter der Ecke ein."]
         - plate: triple-torque-step-72
           tray: 32140-0:1
           hint: moduleView
@@ -313,15 +313,15 @@
           text: ["Plug a 25 cm cable into the sensor now.\nKeep the free plug above the sensor.\nThe cable is hidden until step 86.", "Koble en kabel på 25 cm til sensoren nå.\nHold den løse pluggen over sensoren.\nKabelen vises først i trinn 86.", "Сейчас подключите кабель длиной 25 см к датчику.\nДержите свободный штекер над датчиком.\nСам кабель показан только с шага 86.", "Stecke jetzt ein 25 cm langes Kabel in den Sensor.\nHalte den freien Stecker über dem Sensor.\nDas Kabel siehst du erst in Schritt 86."]
         - plate: triple-torque-step-75
           hint: fromFront
-          text: ["Slide the small L-beam between the two raised ends.\nLine up the three cross holes and hold them together.", "Skyv den lille L-bjelken mellom de to endene som peker opp.\nRett inn de tre krysshullene og hold delene sammen.", "Вставьте малый уголок между двумя поднятыми концами.\nСовместите три крестовых отверстия и удерживайте детали.", "Schiebe den kleinen Winkelbalken zwischen die beiden aufstehenden Enden.\nRichte die drei Kreuzlöcher aus und halte die Teile zusammen."]
+          text: ["Slide the small L-beam between the two raised ends.\nLine up the three cross holes.\nHold the loose mount until the axle secures it in step 76.", "Skyv den lille L-bjelken mellom de to endene som peker opp.\nRett inn de tre krysshullene.\nHold det løse festet til akslingen låser det i trinn 76.", "Вставьте малый уголок между двумя поднятыми концами.\nСовместите три крестовых отверстия.\nПридерживайте крепление, пока ось не зафиксирует его на шаге 76.", "Schiebe den kleinen Winkelbalken zwischen die beiden aufstehenden Enden.\nRichte die drei Kreuzlöcher aufeinander aus.\nHalte die lose Halterung fest, bis die Achse sie in Schritt 76 sichert."]
         - plate: triple-torque-step-76
           tray: 32073-71:1
-          hint: fromFront
-          text: ["Slide the 5-stud axle through all three crosses.\nLeave one stud on each side.", "Skyv akslingen på 5 knotter gjennom alle tre kryssene.\nLa én knott stikke ut på hver side.", "Проведите ось длиной 5 делений через три крестовых отверстия.\nС каждой стороны оставьте по одному делению.", "Schiebe die 5er-Achse durch alle drei Kreuzlöcher.\nLass auf jeder Seite eine Noppe überstehen."]
+          hint: fromFront mirrored
+          text: ["Slide the 5-stud axle through all three crosses from the right.\nLeave one stud on each side.", "Skyv akslingen på 5 knotter gjennom alle tre krysshullene fra høyre.\nLa én knott stikke ut på hver side.", "Справа вставьте ось длиной 5 модулей через все три крестовых отверстия.\nС каждой стороны оставьте по одному модулю.", "Schiebe die 5er-Achse von rechts durch alle drei Kreuzlöcher.\nLass auf jeder Seite eine Noppe überstehen."]
         - plate: triple-torque-step-77
           tray: 63869-71:2
           hint: fromFront
-          text: ["Slide a grey block onto each end of the axle.\nThe three round holes face up behind the axle.", "Skyv en grå kloss på hver ende av akslingen.\nDe tre runde hullene vender opp bak akslingen.", "Наденьте серый соединитель на каждый конец оси.\nТри круглых отверстия смотрят вверх позади оси.", "Schiebe einen grauen Verbinder auf jedes Achsende.\nDie drei runden Löcher zeigen hinter der Achse nach oben."]
+          text: ["Slide a grey block onto each end of the axle up to the black beam.\nThe three round holes face up behind the axle.", "Skyv en grå kloss inn på hver ende av akslingen inntil den svarte bjelken.\nDe tre runde hullene vender opp bak akslingen.", "Надвиньте по серому блоку на оба конца оси до чёрной балки.\nТри круглых отверстия смотрят вверх позади оси.", "Schiebe auf jedes Achsende einen grauen Block bis an den schwarzen Balken.\nDie drei runden Löcher zeigen hinter der Achse nach oben."]
     - title: ["Front EV3 mount", "Fremre EV3-feste", "Передняя опора EV3", "Vordere EV3-Halterung"]
       steps:
         - plate: triple-torque-step-78
@@ -335,10 +335,10 @@
         - plate: triple-torque-step-80
           tray: 6558-1:1
           hint: moduleView
-          text: ["Push the short end into the second hole from the front.\nLeave the long end pointing up.\nThis tall blue pin stays outside the EV3 in step 86.", "Trykk den korte enden inn i det andre hullet forfra.\nLa den lange enden peke opp.\nDenne høye blå pinnen blir stående utenfor EV3-klossen i trinn 86.", "Вставьте короткий конец во второе отверстие спереди.\nДлинный конец направьте вверх.\nНа шаге 86 этот высокий синий штифт останется снаружи блока EV3.", "Drücke das kurze Ende von vorn gezählt ins zweite Loch.\nDas lange Ende zeigt nach oben.\nDieser hohe blaue Stift bleibt in Schritt 86 außerhalb des EV3."]
+          text: ["Push the blue pin in from above, short end first, in the second hole from the front.\nThis tall pin stays outside the EV3 in step 86.", "Trykk den blå pinnen inn ovenfra med den korte enden først, i det andre hullet forfra.\nDenne høye pinnen blir stående utenfor EV3-klossen i trinn 86.", "Вставьте синий штифт сверху коротким концом вперёд во второе отверстие спереди.\nНа шаге 86 этот высокий штифт останется снаружи блока EV3.", "Drücke den blauen Stift von oben mit dem kurzen Ende zuerst ins zweite Loch von vorn.\nDieser hohe Stift bleibt in Schritt 86 außerhalb des EV3."]
         - plate: triple-torque-step-81
           hint: fromFront
-          text: ["Press both lower tips into the grey block.\nLeave the hole nearest the fork centre free.", "Trykk begge de nedre endene inn i den grå klossen.\nLa hullet nærmest midten av gaffelen være ledig.", "Вставьте оба нижних конца в серый соединитель.\nОставьте свободным отверстие ближе к середине вилки.", "Drücke die beiden unteren Enden in den grauen Verbinder.\nLass das Loch zur Gabelmitte hin frei."]
+          text: ["Press both lower tips into the grey block.\nLeave the hole nearest the middle of the robot free.", "Trykk begge de nedre endene inn i den grå klossen.\nLa hullet nærmest midten av roboten være ledig.", "Вставьте оба нижних конца в серый соединитель.\nОставьте свободным отверстие ближе к середине робота.", "Drücke die beiden unteren Enden in den grauen Verbinder.\nLass das Loch frei, das der Robotermitte am nächsten ist."]
         - plate: triple-torque-step-82
           tray: 32526-0:1
           hint: moduleView
@@ -350,26 +350,26 @@
         - plate: triple-torque-step-84
           tray: 6558-1:1
           hint: moduleView
-          text: ["Push the short end into the second hole from the front.\nLeave the long end pointing up.\nThis tall blue pin stays outside the EV3 in step 86.", "Trykk den korte enden inn i det andre hullet forfra.\nLa den lange enden peke opp.\nDenne høye blå pinnen blir stående utenfor EV3-klossen i trinn 86.", "Вставьте короткий конец во второе отверстие спереди.\nДлинный конец направьте вверх.\nНа шаге 86 этот высокий синий штифт останется снаружи блока EV3.", "Drücke das kurze Ende von vorn gezählt ins zweite Loch.\nDas lange Ende zeigt nach oben.\nDieser hohe blaue Stift bleibt in Schritt 86 außerhalb des EV3."]
+          text: ["Push the blue pin in from above, short end first, in the second hole from the front.\nThis tall pin stays outside the EV3 in step 86.", "Trykk den blå pinnen inn ovenfra med den korte enden først, i det andre hullet forfra.\nDenne høye pinnen blir stående utenfor EV3-klossen i trinn 86.", "Вставьте синий штифт сверху коротким концом вперёд во второе отверстие спереди.\nНа шаге 86 этот высокий штифт останется снаружи блока EV3.", "Drücke den blauen Stift von oben mit dem kurzen Ende zuerst ins zweite Loch von vorn.\nDieser hohe Stift bleibt in Schritt 86 außerhalb des EV3."]
         - plate: triple-torque-step-85
           hint: fromFront
-          text: ["Press both lower tips into the grey block.\nLeave the hole nearest the fork centre free.", "Trykk begge de nedre endene inn i den grå klossen.\nLa hullet nærmest midten av gaffelen være ledig.", "Вставьте оба нижних конца в серый соединитель.\nОставьте свободным отверстие ближе к середине вилки.", "Drücke die beiden unteren Enden in den grauen Verbinder.\nLass das Loch zur Gabelmitte hin frei."]
+          text: ["Press both lower tips into the grey block.\nLeave the hole nearest the middle of the robot free.", "Trykk begge de nedre endene inn i den grå klossen.\nLa hullet nærmest midten av roboten være ledig.", "Вставьте оба нижних конца в серый соединитель.\nОставьте свободным отверстие ближе к середине робота.", "Drücke die beiden unteren Enden in den grauen Verbinder.\nLass das Loch frei, das der Robotermitte am nächsten ist."]
         - plate: triple-torque-step-86
           tray: 95646-15:1
           hint: fromLeft secondBelow
-          text: ["Fit the AA batteries or charged EV3 battery pack.\nLoop cable 4 up with its loose plug above the sensor.\nPress the EV3 onto the eight shorter pins, numbered ports forward.", "Sett inn AA-batteriene eller det fulladede EV3-batteriet.\nLegg kabel 4 i en løkke med den løse pluggen over sensoren.\nTrykk EV3-klossen på de åtte kortere pinnene med tallportene fremover.", "Вставьте батарейки AA или заряженный аккумулятор EV3.\nУложите кабель 4 петлёй со свободным штекером над датчиком.\nНаденьте EV3 на восемь коротких штифтов цифровыми портами вперёд.", "Setze die AA-Batterien oder den geladenen EV3-Akku ein.\nLege Kabel 4 in einer Schlaufe mit dem freien Stecker über den Sensor.\nDrücke den EV3 mit den nummerierten Buchsen nach vorn auf die acht kürzeren Stifte."]
+          text: ["Fit the rechargeable EV3 battery or six AA batteries.\nHold the loop and loose plug of cable 4 forward over the ultrasonic sensor.\nPress the EV3 onto the eight shorter pins, numbered ports forward.", "Sett inn det oppladbare EV3-batteriet eller seks AA-batterier.\nHold løkken og den løse pluggen på kabel 4 fremover over ultralydsensoren.\nTrykk EV3-klossen på de åtte kortere pinnene med tallportene fremover.", "Установите аккумулятор EV3 или шесть батареек AA.\nДержите петлю и свободный штекер кабеля 4 впереди, над ультразвуковым датчиком.\nНаденьте EV3 на восемь коротких штифтов портами 1–4 вперёд.", "Setze den EV3-Akku oder sechs AA-Batterien ein.\nHalte die Schlaufe und den losen Stecker von Kabel 4 vorn über dem Ultraschallsensor.\nDrücke den EV3 mit den nummerierten Buchsen nach vorn auf die acht kürzeren Stifte."]
     - title: ["Cables and final checks", "Kabler og sluttkontroll", "Кабели и проверка", "Kabel und Abschlussprüfung"]
       steps:
         - plate: triple-torque-step-87
           tray: 11146-0:2 11145-0:1
           hint: fromBehind
-          text: ["Plug a 35 cm lead into each outer motor.\nPlug a 25 cm lead into the middle motor.\nSteps 87 and 88 show the motor plugs without the cables.", "Koble en kabel på 35 cm til hver av de ytre motorene.\nKoble en kabel på 25 cm til den midterste motoren.\nTrinn 87 og 88 viser motorpluggene uten kablene.", "Подключите к крайним моторам по кабелю длиной 35 см.\nК среднему мотору подключите кабель длиной 25 см.\nНа шагах 87 и 88 штекеры моторов показаны без кабелей.", "Stecke je ein 35 cm langes Kabel in die beiden äußeren Motoren.\nStecke ein 25 cm langes Kabel in den mittleren Motor.\nIn Schritt 87 und 88 siehst du die Motorstecker ohne Kabel."]
+          text: ["Plug a 35 cm cable into each outer motor.\nPlug a 25 cm cable into the middle motor.\nSteps 87 and 88 show the motor plugs without the cables.", "Koble en kabel på 35 cm til hver av de ytre motorene.\nKoble en kabel på 25 cm til den midterste motoren.\nTrinn 87 og 88 viser motorpluggene uten kablene.", "Подключите к крайним моторам по кабелю длиной 35 см.\nК среднему мотору подключите кабель длиной 25 см.\nНа шагах 87 и 88 штекеры моторов показаны без кабелей.", "Stecke je ein 35 cm langes Kabel in die beiden äußeren Motoren.\nStecke ein 25 cm langes Kabel in den mittleren Motor.\nIn Schritt 87 und 88 siehst du die Motorstecker ohne Kabel."]
         - plate: triple-torque-step-88
           hint: fromBehind
           text: ["Connect the middle motor to A.\nConnect the left motor to B.\nConnect the right motor to C.", "Koble den midterste motoren til A.\nKoble venstre motor til B.\nKoble høyre motor til C.", "Подключите средний мотор к A.\nПодключите левый мотор к B.\nПодключите правый мотор к C.", "Verbinde den mittleren Motor mit A.\nVerbinde den linken Motor mit B.\nVerbinde den rechten Motor mit C."]
         - plate: triple-torque-step-89
           hint: fromBehind
-          text: ["Loop extra cable up behind the EV3.\nKeep the loops clear of the wheels and skids.\nOnly the motor leads are shown. Leave plug 4 loose above the sensor.", "Legg overflødig kabel i løkker opp bak EV3-klossen.\nHold løkkene unna hjulene og meiene.\nBare motorkablene vises. La plugg 4 være løs over sensoren.", "Сверните лишние участки кабеля в петли за блоком EV3.\nПетли не должны задевать колёса и полозья.\nПоказаны только кабели моторов. Оставьте штекер 4 свободным над датчиком.", "Lege die übrige Kabellänge in Schlaufen hinten am EV3 nach oben.\nHalte die Schlaufen von Rädern und Kufen fern.\nDu siehst nur die Motorkabel. Lass Stecker 4 lose über dem Sensor."]
+          text: ["Loop extra cable up behind the EV3.\nKeep the loops clear of the wheels and skids.\nLeave plug 4 above the sensor. Only the motor cables are shown.", "Legg overflødig kabel i løkker opp bak EV3-klossen.\nHold løkkene unna hjulene og meiene.\nLa plugg 4 ligge over sensoren. Bare motorkablene vises.", "Уложите лишний кабель петлями вверх за блоком EV3.\nПетли не должны задевать колёса и полозья.\nОставьте штекер 4 над датчиком. Показаны только кабели моторов.", "Lege die übrige Kabellänge in Schlaufen hinten am EV3 nach oben.\nHalte die Schlaufen von Rädern und Kufen fern.\nLass Stecker 4 über dem Sensor. Nur die Motorkabel sind abgebildet."]
         - plate: triple-torque-step-90
           tray: 11145-0:2
           hint: fromFront
@@ -379,8 +379,13 @@
           text: ["Connect the right colour sensor to 1.\nConnect the left colour sensor to 3.\nConnect the ultrasonic sensor to 4.", "Koble høyre fargesensor til 1.\nKoble venstre fargesensor til 3.\nKoble ultralydsensoren til 4.", "Подключите правый датчик цвета к 1.\nПодключите левый датчик цвета к 3.\nПодключите ультразвуковой датчик к 4.", "Verbinde den rechten Farbsensor mit 1.\nVerbinde den linken Farbsensor mit 3.\nVerbinde den Ultraschallsensor mit 4."]
         - plate: triple-torque-step-92
           hint: fromFront
-          text: ["Loop the slack above the sensors and behind the ultrasonic eyes.\nKeep both forks and lenses clear.\nOnly the sensor leads are shown. Leave the motor loops in place.", "Legg løkkene over sensorene og bak ultralydøynene.\nHold begge gaflene og linsene fri.\nBare sensorkablene vises. La motorkablene ligge i løkker som før.", "Сверните лишнюю длину в петли над датчиками позади глазков дальномера.\nОставьте обе вилки и линзы свободными.\nПоказаны только кабели датчиков. Оставьте петли кабелей моторов на месте.", "Lege die Schlaufen über die Sensoren und hinter die Ultraschallaugen.\nHalte beide Gabeln und Linsen frei.\nDu siehst nur die Sensorkabel. Lass die Schlaufen der Motorkabel an ihrem Platz."]
+          text: ["Loop the slack above the colour sensors and over the ultrasonic sensor.\nKeep both forks and lenses clear.\nLeave the motor loops in place.", "Legg løkkene over fargesensorene og ultralydsensoren.\nHold begge gaflene og linsene fri.\nLa motorkablene ligge i løkker som før.", "Уложите кабели петлями над датчиками цвета и ультразвуковым датчиком.\nОставьте обе вилки и линзы свободными.\nОставьте петли кабелей моторов на месте.", "Lege die Schlaufen über die Farbsensoren und den Ultraschallsensor.\nHalte beide Gabeln und Linsen frei.\nLass die Schlaufen der Motorkabel an ihrem Platz."]
         - plate: triple-torque-step-93
           page: 1
           hint: fromFront
-          text: ["Start with both fork tips about 7 mm above the floor.\nUse the 10° lift test only from this position.\nCheck both colour sensors over the white line on a dark, flat floor.", "Start med begge gaffelspissene omtrent 7 mm over gulvet.\nBruk løftetesten på 10° bare fra denne stillingen.\nTest begge fargesensorene over den hvite linjen på et mørkt, flatt gulv.", "Начните с обоими концами вилки примерно в 7 мм от пола.\nЗапускайте проверку подъёма на 10° только из этого положения.\nПроверьте оба датчика цвета над белой линией на ровном тёмном полу.", "Starte mit beiden Gabelspitzen etwa 7 mm über dem Boden.\nStarte den 10°-Hubtest nur aus dieser Position.\nPrüfe beide Farbsensoren über der weißen Linie auf einem dunklen, ebenen Boden."]
+          text: ["Start with both fork tips about 7 mm above the floor.\nCheck both colour sensors over the white line on a dark, flat floor.", "Start med begge gaffelspissene omtrent 7 mm over gulvet.\nTest begge fargesensorene over den hvite linjen på et mørkt, flatt gulv.", "Начните с концами обеих вилок примерно в 7 мм от пола.\nПроверьте оба датчика цвета над белой линией на ровном тёмном полу.", "Starte mit beiden Gabelspitzen etwa 7 mm über dem Boden.\nPrüfe beide Farbsensoren über der weißen Linie auf einem dunklen, ebenen Boden."]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
+      steps:
+        - plate: triple-torque-step-94
+          hint: fromLeft secondBelow takeOff
+          text: ["Switch off the EV3 with all six cables still plugged in.\nHold down both front supports and the 9-hole beam from step 69 while a helper lifts the EV3 straight up about 6 cm.\nChange the batteries and put everything back in reverse order.", "Slå av EV3-klossen med alle seks kablene tilkoblet.\nHold nede begge støttene foran og 9-hullsbjelken fra trinn 69 mens en hjelper løfter EV3-klossen rett opp ca. 6 cm.\nBytt batteriene og sett alt tilbake i motsatt rekkefølge.", "Выключите EV3, оставив все шесть кабелей подключёнными.\nПридерживайте обе передние опоры и балку с 9 отверстиями из шага 69, пока помощник поднимает EV3 прямо вверх примерно на 6 см.\nЗамените батарейки и соберите всё в обратном порядке.", "Schalte den EV3 aus und lass alle sechs Kabel eingesteckt.\nHalte beide vorderen Stützen und den 9er-Balken aus Schritt 69 unten, während jemand den EV3 etwa 6 cm senkrecht anhebt.\nWechsle die Batterien und baue alles in umgekehrter Reihenfolge wieder zusammen."]

@@ -272,8 +272,8 @@ def step(
         m = m.copy()
         m[:3, 3] += o
         items.append((p, c, m, True))
-    items += [(tube(f"cable{num}{i}", pts), c, np.eye(4), bool(length))
-              for i, (pts, c, length) in enumerate(cables)]
+    # coloured keeps the first mesh of a name, so every lead gets its own. A second view has no num.
+    items += [(tube(f"cable{len(TUBE)}", pts), c, np.eye(4), bool(length)) for pts, c, length in cables]
     tray = {}
     for p, c in boxparts if boxparts is not None else [(p, c) for p, c, _, _ in new]:
         tray[(p, c)] = tray.get((p, c), 0) + 1

@@ -2884,6 +2884,770 @@
      "Drücke den Knopf zum Testen des Programms mit der Hand."
     ]
    ]
+  },
+  {
+   "chapter": [
+    "Change the batteries",
+    "Bytt batterier",
+    "Замена батареек",
+    "Batterien wechseln"
+   ],
+   "refs": [],
+   "away": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92
+   ],
+   "off": [
+    [
+     [
+      30,
+      31,
+      32,
+      33,
+      34
+     ],
+     [
+      0,
+      0,
+      164
+     ],
+     []
+    ]
+   ],
+   "eye": [
+    0.7595,
+    -0.3746,
+    0.5318
+   ],
+   "text": [
+    [
+     "Switch off. To charge the pack, plug the charger in below ports 1–4 without taking anything off.",
+     "Leave the colour sensor or front motor in place.",
+     "To change batteries, support the frame and pull the left wheel, axle and both bushes out together."
+    ],
+    [
+     "Slå av. Lad batteripakken via kontakten under portene 1–4 uten å ta av noe.",
+     "La fargesensoren eller frontmotoren sitte på.",
+     "Ved batteribytte støtter du rammen og trekker ut venstre hjul sammen med akslingen og begge bøssingene."
+    ],
+    [
+     "Выключите робот. Для зарядки аккумулятора подключите зарядное устройство под портами 1–4, ничего не снимая.",
+     "Оставьте датчик цвета или передний мотор на месте.",
+     "Для замены батареек поддерживайте раму и вытяните левое колесо вместе с осью и обеими втулками."
+    ],
+    [
+     "Schalte den Roboter aus. Schließe das Ladegerät unter den Anschlüssen 1–4 an, um den Akku ohne Ausbau zu laden.",
+     "Lass den Farbsensor oder den vorderen Motor montiert.",
+     "Stütze zum Batteriewechsel den Rahmen und ziehe das linke Rad samt Achse und beiden Buchsen heraus."
+    ]
+   ],
+   "arrows": [
+    [
+     [
+      -20,
+      30,
+      120
+     ],
+     [
+      -20,
+      30,
+      210
+     ]
+    ]
+   ]
+  },
+  {
+   "refs": [],
+   "draw": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+   ],
+   "off": [
+    [
+     [
+      24,
+      93,
+      94,
+      99
+     ],
+     [
+      0,
+      0,
+      138
+     ],
+     []
+    ],
+    [
+     [
+      40
+     ],
+     [
+      0,
+      0,
+      138
+     ],
+     []
+    ]
+   ],
+   "eye": [
+    0.84,
+    -0.5,
+    0.76
+   ],
+   "text": [
+    [
+     "Have someone hold the brick and the handle.",
+     "Pull the left upright and the dark bent beam off together to the left. Keep them joined.",
+     "Pull the straight 9-hole beam off the same way. Leave the blue pins in place."
+    ],
+    [
+     "Få noen til å holde klossen og håndtaket.",
+     "Trekk den venstre stolpen og den mørke vinklede bjelken av mot venstre. La dem sitte sammen.",
+     "Trekk av den rette 9-hulls bjelken samme vei. La de blå pinnene sitte."
+    ],
+    [
+     "Попросите помощника придержать блок и ручку.",
+     "Снимите левую стойку вместе с тёмной изогнутой балкой, потянув влево. Не разъединяйте их.",
+     "Так же снимите прямую балку на 9 отверстий. Оставьте синие штифты на месте."
+    ],
+    [
+     "Lass dir den Baustein und den Griff festhalten.",
+     "Ziehe die linke Stütze zusammen mit dem dunklen geknickten Balken nach links ab. Lass beide zusammen.",
+     "Ziehe den geraden Balken mit 9 Löchern ebenso ab. Lass die blauen Stifte stecken."
+    ]
+   ],
+   "arrows": [
+    [
+     [
+      -140,
+      -310,
+      144
+     ],
+     [
+      -140,
+      -310,
+      232
+     ]
+    ],
+    [
+     [
+      -140,
+      -270,
+      144
+     ],
+     [
+      -140,
+      -270,
+      232
+     ]
+    ],
+    [
+     [
+      -140,
+      -170,
+      124
+     ],
+     [
+      -140,
+      -170,
+      212
+     ]
+    ],
+    [
+     [
+      -80,
+      -10,
+      124
+     ],
+     [
+      -80,
+      -10,
+      212
+     ]
+    ],
+    [
+     [
+      -40,
+      -170,
+      124
+     ],
+     [
+      -40,
+      -170,
+      212
+     ]
+    ],
+    [
+     [
+      -40,
+      -10,
+      124
+     ],
+     [
+      -40,
+      -10,
+      212
+     ]
+    ]
+   ]
+  },
+  {
+   "refs": [],
+   "draw": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    95,
+    96,
+    97,
+    98,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+   ],
+   "off": [
+    [
+     [
+      26,
+      29,
+      19,
+      38,
+      25,
+      20,
+      41
+     ],
+     [
+      0,
+      0,
+      250
+     ],
+     []
+    ]
+   ],
+   "arrows": [
+    [
+     [
+      -140,
+      -170,
+      -63
+     ],
+     [
+      -140,
+      -170,
+      144
+     ]
+    ],
+    [
+     [
+      -40,
+      -170,
+      -63
+     ],
+     [
+      -40,
+      -170,
+      144
+     ]
+    ]
+   ],
+   "eye": [
+    -0.86,
+    -0.56,
+    0.74
+   ],
+   "text": [
+    [
+     "Free the cable loops and keep them clear of the pins.",
+     "Slide the brick with its pins about 10 cm to the left until the battery clears the motor.",
+     "If a cable tightens, stop, press its latch and unplug it at the brick."
+    ],
+    [
+     "Løsne kabelløkkene og hold dem unna pinnene.",
+     "Skyv klossen med pinnene ca. 10 cm mot venstre til batteriet er helt forbi motoren.",
+     "Hvis en kabel strammes, stopp, trykk inn låsetappen og trekk pluggen ut av klossen."
+    ],
+    [
+     "Освободите петли кабелей и отведите их от штифтов.",
+     "Сдвиньте блок со штифтами примерно на 10 см влево, чтобы мотор не мешал снять батарею.",
+     "Если кабель натянется, остановитесь, нажмите на защёлку и выньте штекер из блока."
+    ],
+    [
+     "Löse die Kabelschlaufen und halte sie von den Stiften fern.",
+     "Schiebe den Baustein samt Stiften etwa 10 cm nach links, bis der Motor das Batteriefach freigibt.",
+     "Strafft sich ein Kabel, halte an, drücke die Rastnase und ziehe den Stecker am Baustein ab."
+    ]
+   ]
+  },
+  {
+   "refs": [],
+   "draw": [
+    26,
+    29,
+    19,
+    38,
+    25,
+    20,
+    41
+   ],
+   "off": [
+    [
+     [
+      26,
+      29,
+      19,
+      38,
+      25,
+      20,
+      41
+     ],
+     [
+      0,
+      0,
+      250
+     ],
+     []
+    ]
+   ],
+   "eye": [
+    -0.85,
+    0.48,
+    0.72
+   ],
+   "flip": true,
+   "text": [
+    [
+     "Hold the brick. The picture shows the AA lid under the NXT.",
+     "Unclip the pack or lid. Fit a charged pack for your NXT or EV3.",
+     "For backup, fit six matching AA cells. Follow the + and − marks and close the lid."
+    ],
+    [
+     "Støtt klossen. Bildet viser AA-dekselet under NXT-klossen.",
+     "Løsne låsetappene og løft av pakken eller dekselet. Sett inn en oppladet batteripakke til NXT eller EV3.",
+     "Som reserve kan du i stedet sette inn seks like AA-batterier. Følg merkene + og − og klikk dekselet på plass."
+    ],
+    [
+     "Придерживайте блок. На рисунке показана крышка отсека AA снизу блока NXT.",
+     "Отожмите защёлки и снимите аккумулятор или крышку. Установите заряженный аккумулятор для вашего блока NXT или EV3.",
+     "Запасной вариант — шесть одинаковых батареек AA. Установите их по меткам + и − и защёлкните крышку."
+    ],
+    [
+     "Stütze den Baustein. Das Bild zeigt den AA-Deckel unter dem NXT.",
+     "Löse die Rastnasen am Akku oder Deckel. Setze einen geladenen Akku für deinen NXT oder EV3 ein.",
+     "Als Ersatz passen sechs gleiche AA-Batterien. Beachte + und − und schließe den Deckel."
+    ]
+   ],
+   "arrows": [
+    [
+     [
+      -196,
+      -80,
+      260
+     ],
+     [
+      -196,
+      -3,
+      260
+     ]
+    ],
+    [
+     [
+      -5,
+      -80,
+      260
+     ],
+     [
+      -5,
+      -35,
+      260
+     ]
+    ]
+   ]
+  },
+  {
+   "refs": [],
+   "draw": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    25,
+    26,
+    27,
+    28,
+    29,
+    35,
+    36,
+    37,
+    38,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    95,
+    96,
+    97,
+    98,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+   ],
+   "off": [],
+   "back": [
+    [
+     [
+      26,
+      29,
+      19,
+      38,
+      25,
+      20,
+      41
+     ],
+     [
+      0,
+      0,
+      250
+     ],
+     []
+    ]
+   ],
+   "arrows": [
+    [
+     [
+      -140,
+      -170,
+      144
+     ],
+     [
+      -140,
+      -170,
+      -63
+     ]
+    ],
+    [
+     [
+      -40,
+      -170,
+      144
+     ],
+     [
+      -40,
+      -170,
+      -63
+     ]
+    ]
+   ],
+   "eye": [
+    -0.86,
+    -0.56,
+    0.74
+   ],
+   "text": [
+    [
+     "Keep cables clear and slide the brick in from the left. Omit lower black pins on EV3.",
+     "Support the brick and refit beams and wheel in reverse order.",
+     "Reconnect loose plugs to the same ports and check that the wheels turn freely."
+    ],
+    [
+     "Hold kablene unna og skyv klossen inn igjen fra venstre. EV3-klossen har ingen nedre svarte pinner.",
+     "Fortsett å støtte klossen og sett på bjelkene og hjulet i omvendt rekkefølge.",
+     "Koble løse plugger til de samme portene og sjekk at hjulene går fritt."
+    ],
+    [
+     "Отведите кабели и вставьте блок слева. У EV3 нет нижних чёрных штифтов.",
+     "Придерживая блок, верните балки и колесо на место в обратном порядке.",
+     "Подсоедините снятые штекеры к прежним портам и проверьте, свободно ли вращаются колёса."
+    ],
+    [
+     "Halte die Kabel frei und schiebe den Baustein von links ein. Beim EV3 fehlen die unteren schwarzen Stifte.",
+     "Stütze den Baustein und montiere Balken und Rad in umgekehrter Reihenfolge.",
+     "Schließe lose Stecker wie zuvor an und prüfe, ob die Räder frei drehen."
+    ]
+   ]
   }
- ]
+ ],
+ "lid": {
+  "step": 73,
+  "pull": [
+   0,
+   120,
+   0
+  ]
+ }
 }

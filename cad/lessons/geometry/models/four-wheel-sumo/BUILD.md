@@ -1582,7 +1582,7 @@
 
 ![59](../../../../../studio/guides/lessons/cad-tracked/four-wheel-sumo-step-59.png)
 
-## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
 ### 60 / 60
 

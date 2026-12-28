@@ -2,7 +2,7 @@
 
 ## First rider: the body · Første figur: kroppen · Первая фигурка: туловище · Erste Figur: der Körper
 
-### 1 / 43
+### 1 / 46
 
 **EN**
 
@@ -30,7 +30,7 @@ Page 2 of the author's guide.
 
 ![1](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-01.png)
 
-### 2 / 43
+### 2 / 46
 
 **EN**
 
@@ -62,7 +62,7 @@ Page 2 of the author's guide.
 
 ![2](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-02.png)
 
-### 3 / 43
+### 3 / 46
 
 **EN**
 
@@ -90,7 +90,7 @@ Page 2 of the author's guide.
 
 ![3](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-03.png)
 
-### 4 / 43
+### 4 / 46
 
 **EN**
 
@@ -118,7 +118,7 @@ Page 3 of the author's guide.
 
 ![4](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-04.png)
 
-### 5 / 43
+### 5 / 46
 
 **EN**
 
@@ -146,7 +146,7 @@ Page 3 of the author's guide.
 
 ![5](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-05.png)
 
-### 6 / 43
+### 6 / 46
 
 **EN**
 
@@ -180,7 +180,7 @@ Page 3 of the author's guide.
 
 ## First rider: the legs · Første figur: beina · Первая фигурка: ноги · Erste Figur: die Beine
 
-### 7 / 43
+### 7 / 46
 
 **EN**
 
@@ -212,7 +212,7 @@ Page 3 of the author's guide.
 
 ![7](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-07.png)
 
-### 8 / 43
+### 8 / 46
 
 **EN**
 
@@ -244,7 +244,7 @@ Page 4 of the author's guide.
 
 ![8](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-08.png)
 
-### 9 / 43
+### 9 / 46
 
 **EN**
 
@@ -272,7 +272,7 @@ Page 4 of the author's guide.
 
 ![9](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-09.png)
 
-### 10 / 43
+### 10 / 46
 
 **EN**
 
@@ -304,7 +304,7 @@ Page 4 of the author's guide.
 
 ![10](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-10.png)
 
-### 11 / 43
+### 11 / 46
 
 **EN**
 
@@ -332,7 +332,7 @@ Page 4 of the author's guide.
 
 ![11](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-11.png)
 
-### 12 / 43
+### 12 / 46
 
 **EN**
 
@@ -360,7 +360,7 @@ Page 4 of the author's guide.
 
 ![12](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-12.png)
 
-### 13 / 43
+### 13 / 46
 
 **EN**
 
@@ -388,7 +388,7 @@ Page 5 of the author's guide.
 
 ![13](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-13.png)
 
-### 14 / 43
+### 14 / 46
 
 **EN**
 
@@ -416,7 +416,7 @@ Page 5 of the author's guide.
 
 ![14](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-14.png)
 
-### 15 / 43
+### 15 / 46
 
 **EN**
 
@@ -448,7 +448,7 @@ Page 5 of the author's guide.
 
 ![15](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-15.png)
 
-### 16 / 43
+### 16 / 46
 
 **EN**
 
@@ -478,7 +478,7 @@ Page 5 of the author's guide.
 
 ## First rider: handle and arms · Første figur: håndtak og armer · Первая фигурка: ручка и руки · Erste Figur: Griff und Arme
 
-### 17 / 43
+### 17 / 46
 
 **EN**
 
@@ -506,7 +506,7 @@ Page 6 of the author's guide.
 
 ![17](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-17.png)
 
-### 18 / 43
+### 18 / 46
 
 **EN**
 
@@ -534,7 +534,7 @@ Page 6 of the author's guide.
 
 ![18](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-18.png)
 
-### 19 / 43
+### 19 / 46
 
 **EN**
 
@@ -562,7 +562,7 @@ Page 6 of the author's guide.
 
 ![19](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-19.png)
 
-### 20 / 43
+### 20 / 46
 
 **EN**
 
@@ -590,7 +590,7 @@ Page 7 of the author's guide.
 
 ![20](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-20.png)
 
-### 21 / 43
+### 21 / 46
 
 **EN**
 
@@ -622,7 +622,7 @@ Page 7 of the author's guide.
 
 ![21](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-21.png)
 
-### 22 / 43
+### 22 / 46
 
 **EN**
 
@@ -656,7 +656,7 @@ Page 7 of the author's guide.
 
 ## Second rider · Andre figur · Вторая фигурка · Zweite Figur
 
-### 23 / 43
+### 23 / 46
 
 **EN**
 
@@ -682,7 +682,7 @@ Page 8 of the author's guide.
 
 ## The long beam · Den lange bjelken · Длинная балка · Der lange Balken
 
-### 24 / 43
+### 24 / 46
 
 **EN**
 
@@ -710,7 +710,7 @@ Page 9 of the author's guide.
 
 ![24](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-24.png)
 
-### 25 / 43
+### 25 / 46
 
 **EN**
 
@@ -738,7 +738,7 @@ Page 9 of the author's guide.
 
 ![25](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-25.png)
 
-### 26 / 43
+### 26 / 46
 
 **EN**
 
@@ -766,7 +766,7 @@ Page 9 of the author's guide.
 
 ![26](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-26.png)
 
-### 27 / 43
+### 27 / 46
 
 **EN**
 
@@ -790,7 +790,7 @@ Page 9 of the author's guide.
 
 ![27](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-27.png)
 
-### 28 / 43
+### 28 / 46
 
 **EN**
 
@@ -820,7 +820,7 @@ Page 9 of the author's guide.
 
 ## The EV3 · EV3-klossen · Блок EV3 · Der EV3
 
-### 29 / 43
+### 29 / 46
 
 **EN**
 
@@ -848,7 +848,7 @@ Page 10 of the author's guide.
 
 ![29](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-29.png)
 
-### 30 / 43
+### 30 / 46
 
 **EN**
 
@@ -876,7 +876,7 @@ Page 10 of the author's guide.
 
 ![30](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-30.png)
 
-### 31 / 43
+### 31 / 46
 
 **EN**
 
@@ -900,7 +900,7 @@ Page 10 of the author's guide.
 
 ![31](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-31.png)
 
-### 32 / 43
+### 32 / 46
 
 **EN**
 
@@ -930,7 +930,7 @@ Page 11 of the author's guide.
 
 ## Stand and pivot · Stativ og dreiepunkt · Подставка и ось · Ständer und Drehpunkt
 
-### 33 / 43
+### 33 / 46
 
 **EN**
 
@@ -962,7 +962,7 @@ Page 12 of the author's guide.
 
 ![33](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-33.png)
 
-### 34 / 43
+### 34 / 46
 
 **EN**
 
@@ -990,7 +990,7 @@ Page 12 of the author's guide.
 
 ![34](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-34.png)
 
-### 35 / 43
+### 35 / 46
 
 **EN**
 
@@ -1018,7 +1018,7 @@ Page 12 of the author's guide.
 
 ![35](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-35.png)
 
-### 36 / 43
+### 36 / 46
 
 **EN**
 
@@ -1046,7 +1046,7 @@ Page 12 of the author's guide.
 
 ![36](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-36.png)
 
-### 37 / 43
+### 37 / 46
 
 **EN**
 
@@ -1074,7 +1074,7 @@ Page 13 of the author's guide.
 
 ![37](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-37.png)
 
-### 38 / 43
+### 38 / 46
 
 **EN**
 
@@ -1106,7 +1106,7 @@ Page 13 of the author's guide.
 
 ![38](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-38.png)
 
-### 39 / 43
+### 39 / 46
 
 **EN**
 
@@ -1134,7 +1134,7 @@ Page 14 of the author's guide.
 
 ![39](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-39.png)
 
-### 40 / 43
+### 40 / 46
 
 **EN**
 
@@ -1168,7 +1168,7 @@ Page 14 of the author's guide.
 
 ## Cables and first test · Kabler og første prøve · Кабели и первая проверка · Kabel und erster Versuch
 
-### 41 / 43
+### 41 / 46
 
 **EN**
 
@@ -1200,7 +1200,7 @@ Page 15 of the author's guide.
 
 ![41](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-41.png)
 
-### 42 / 43
+### 42 / 46
 
 **EN**
 
@@ -1232,7 +1232,7 @@ Page 15 of the author's guide.
 
 ![42](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-42.png)
 
-### 43 / 43
+### 43 / 46
 
 **EN**
 
@@ -1261,3 +1261,95 @@ Page 15 of the author's guide.
 
 
 Page 16 of the author's guide.
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 44 / 46
+
+**EN**
+
+1. Switch off and charge in place below ports 1–4.
+2. For replacement, have a helper hold the seesaw level as you lift the EV3 straight up 6 cm off four pins.
+3. If a cable tightens, stop, press its latch and unplug it.
+
+**NB**
+
+1. Slå av og lad på plass under portene 1–4.
+2. Ved bytte holder en hjelper vippen vannrett mens du løfter EV3-en rett opp 6 cm fra fire pinner.
+3. Strammes en kabel, så stopp, trykk inn låsetappen og trekk ut pluggen.
+
+**RU**
+
+1. Выключите EV3 и заряжайте его на месте через разъём под портами 1–4.
+2. Для замены помощник держит качели горизонтально, а вы поднимаете EV3 вертикально на 6 см с четырёх штифтов.
+3. Если кабель натянется, остановитесь, нажмите на защёлку и выньте штекер.
+
+**DE**
+
+1. Schalte aus und lade direkt unter den Anschlüssen 1–4.
+2. Zum Wechsel hält jemand die Wippe waagerecht, während du den EV3 gerade 6 cm von vier Stiften abhebst.
+3. Bei Kabelzug halte an, drücke die Rastnase und ziehe den Stecker ab.
+
+
+
+![44](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-44.png)
+
+### 45 / 46
+
+**EN**
+
+1. Hold the brick up and release the catches underneath, as shown on the AA lid.
+2. Remove the lid or pack and clip in a charged EV3 pack.
+3. Alternatively fit six matching AA cells following + and − and snap the lid shut.
+
+**NB**
+
+1. Hold klossen oppe og løsne låsetappene under, som vist på AA-dekselet.
+2. Ta av dekselet eller pakken og klikk inn en oppladet EV3-batteripakke.
+3. Som reserve setter du i seks like AA-batterier etter merkene + og − og lukker dekselet.
+
+**RU**
+
+1. Держите блок на весу и отожмите нижние защёлки, показанные на крышке AA.
+2. Снимите крышку или аккумулятор и защёлкните заряженный аккумулятор EV3.
+3. Для запасного варианта вставьте шесть одинаковых батареек AA по меткам + и − и защёлкните крышку.
+
+**DE**
+
+1. Halte den EV3 hoch und löse unten die Rastnasen wie am abgebildeten AA-Deckel.
+2. Entferne Deckel oder Akku und raste einen geladenen EV3-Akku ein.
+3. Setze ersatzweise sechs gleiche AA-Batterien gemäß + und − ein und schließe den Deckel.
+
+
+
+![45](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-45.png)
+
+### 46 / 46
+
+**EN**
+
+1. Keep cables clear, screen up and ports A–D towards the rider with the shorter cable.
+2. Press straight down onto all four blue pins until flush.
+3. Connect the rider by the screen to B and the other to C, then repeat steps 41–42.
+
+**NB**
+
+1. Hold kablene unna, skjermen opp og portene A–D mot figuren med kortest kabel.
+2. Trykk rett ned på alle fire blå pinner til klossen ligger tett inntil.
+3. Koble figuren ved skjermen til B og den andre til C og gjenta trinn 41–42.
+
+**RU**
+
+1. Отведите кабели и держите блок экраном вверх, портами A–D к фигурке с коротким кабелем.
+2. Насадите блок сверху до упора на все четыре синих штифта.
+3. Подключите фигурку у экрана к B, вторую к C и повторите шаги 41–42.
+
+**DE**
+
+1. Halte Kabel fern, Display nach oben und Anschlüsse A–D zur Figur mit kürzerem Kabel.
+2. Drücke den Baustein von oben bündig auf alle vier blauen Stifte.
+3. Verbinde die Figur am Display mit B und die andere mit C und wiederhole Schritte 41–42.
+
+
+
+![46](../../../../../studio/guides/lessons/cad-tracked/seesaw-step-46.png)

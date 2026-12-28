@@ -254,7 +254,7 @@
           page: 1
           hint: fromBehind
           text: ["Press both orange buttons, each must spring back.\nThe buttons only feel things that are at least 4 cm high and straight in front or behind.\nThe frame sits only about 2 mm above the floor, so drive on a smooth, flat surface.", "Trykk på begge de oransje knappene, begge må fjære tilbake.\nKnappene merker bare ting som er minst 4 cm høye og står rett foran eller rett bak.\nRammen er bare omtrent 2 mm over gulvet, så kjør på et glatt og flatt underlag.", "Нажмите обе оранжевые кнопки, каждая должна вернуться назад.\nКнопки чувствуют только предметы высотой от 4 см прямо спереди или сзади.\nРама находится всего примерно в 2 мм над полом, поэтому ездите по гладкой ровной поверхности.", "Drücke beide orangen Tasten, jede muss zurückfedern.\nDie Tasten spüren nur Dinge, die mindestens 4 cm hoch sind und genau davor oder dahinter stehen.\nDer Rahmen liegt nur etwa 2 mm über dem Boden, fahre deshalb auf glattem, ebenem Untergrund."]
-    - title: ["Changing the batteries", "Bytte batterier", "Замена батареек", "Batterien wechseln"]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: nxtbot-step-66
           hint: fromFront takeOff

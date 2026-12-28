@@ -17,7 +17,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 - [25 · Ball caster and wheels](#step-25)
 - [36 · Brick and cables](#step-36)
 - [49 · Medium motor and gyro sensor](#step-49)
-- [59 · Changing the batteries](#step-59)
+- [59 · Change the batteries](#step-59)
 
 ## Frame and colour sensor
 
@@ -44,8 +44,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/left-connectors.png" alt="1× 42003, 2× 2780, 1× 6536, 1× 43093" width="424">
 
-1. Push two black pins into a dark grey 3-hole connector.
-2. Push the cross end of a blue axle pin into a light grey 2-hole connector.
+1. Push two black pins into a dark grey 3-hole connector from the side facing you.
+2. From the same side, push a blue axle pin into a light grey 2-hole connector, cross end first.
 
 ![Step 3](../../studio/guides/lessons/cad-tracked/endeavour-step-03.png)
 
@@ -53,7 +53,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 1. Press the dark connector down onto the left blue pin.
 2. Press the light connector up onto the left black pin.
-3. All three new pins point to the middle of the frame.
+3. Hold the light connector facing inwards until step 5 secures it.
 
 ![Step 4](../../studio/guides/lessons/cad-tracked/endeavour-step-04.png)
 
@@ -61,8 +61,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/left-angle.png" alt="1× 32526" width="106">
 
-1. Press a grey L beam onto the three pins.
-2. The blue pin goes into the third hole from the top.
+1. Line up the third hole from the top of a grey L beam with the blue pin.
+2. Press the beam onto all three pins from inside the frame.
 
 ![Step 5](../../studio/guides/lessons/cad-tracked/endeavour-step-05.png)
 
@@ -70,14 +70,15 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/right-connectors.png" alt="1× 42003, 2× 2780, 1× 6536, 1× 43093" width="424">
 
-1. Make the same two connectors for the right side.
+1. Mirror step 3 for the right side.
+2. Push all three pins in from the side facing you, cross end first on the blue one.
 
 ![Step 6](../../studio/guides/lessons/cad-tracked/endeavour-step-06.png)
 
 ### Step 7
 
-1. Fit them on the right side in the same way.
-2. These three pins also point to the middle.
+1. On the right, press the dark connector on from above and the light one from below.
+2. Hold the light connector facing inwards until step 8 secures it.
 
 ![Step 7](../../studio/guides/lessons/cad-tracked/endeavour-step-07.png)
 
@@ -86,7 +87,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 <img src="trays/right-angle.png" alt="1× 32526" width="106">
 
 1. Slide the second L beam straight in from the front, beside the first.
-2. Press it sideways onto the three pins.
+2. Press it to the right onto all three pins.
 3. Use a spare beam to push if needed.
 
 ![Step 8](../../studio/guides/lessons/cad-tracked/endeavour-step-08.png)
@@ -97,7 +98,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 1. Slide the colour sensor in from the front, between the L beams.
 2. The lens points down, the cable socket up.
-3. Hold the sensor there until the next step.
+3. Hold the sensor while you fit the pin in step 10.
 
 ![Step 9](../../studio/guides/lessons/cad-tracked/endeavour-step-09.png)
 
@@ -107,6 +108,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 1. From the left, insert a long blue pin into the lowest hole, long end first.
 2. Stop at the collar with one stud still outside.
+3. The sensor can still pivot until the axle in step 11 locks it.
 
 ![Step 10](../../studio/guides/lessons/cad-tracked/endeavour-step-10.png)
 
@@ -114,7 +116,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/colour-axle.png" alt="1× 4519 (3)" width="106">
 
-1. Push the grey 3-stud axle through the hole above the pin.
+1. From the left, push the grey 3-stud axle through the hole above the pin.
 2. Centre it so both ends sit flush with the L beams.
 
 ![Step 11](../../studio/guides/lessons/cad-tracked/endeavour-step-11.png)
@@ -126,7 +128,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 <img src="trays/right-drive.png" alt="1× 95658, 2× 6558" width="212">
 
 1. Hold the right motor against the frame, red hub forward.
-2. Insert two blue pins through its top block, long ends first.
+2. From the right, push two blue pins through the top block, long ends first.
 3. Use side holes 2 and 3 from the front.
 
 ![Step 12](../../studio/guides/lessons/cad-tracked/endeavour-step-12.png)
@@ -144,7 +146,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/left-drive.png" alt="1× 95658" width="106">
 
-1. Slide the other large motor onto these two pins.
+1. Slide the other large motor onto these two pins from the left.
 2. The red hub is at the front again.
 
 ![Step 14](../../studio/guides/lessons/cad-tracked/endeavour-step-14.png)
@@ -155,7 +157,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 1. Look from underneath.
 2. Place the big frame across the back, its inner bars between the motor tabs.
-3. Hold it for the next step.
+3. Hold the frame until you secure it in step 16.
 
 ![Step 15](../../studio/guides/lessons/cad-tracked/endeavour-step-15.png)
 
@@ -164,7 +166,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 <img src="trays/frame-stops.png" alt="4× 32054" width="106">
 
 1. Push two red pins with stops into each motor, from the outside.
-2. They go through the ear and into the crossbar.
+2. Press through each tab into the crossbar up to the stop.
 
 ![Step 16](../../studio/guides/lessons/cad-tracked/endeavour-step-16.png)
 
@@ -174,7 +176,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/touch-rail.png" alt="1× 32525 (11), 2× 2780" width="212">
 
-1. Push two black pins into a grey 11-hole beam.
+1. Push two black pins into a grey 11-hole beam from the side facing you.
 2. Use the third and fifth holes from one end. This end will be the front.
 
 ![Step 17](../../studio/guides/lessons/cad-tracked/endeavour-step-17.png)
@@ -192,7 +194,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/touch-tip.png" alt="1× 32062" width="106">
 
-1. Slide the red 2-stud axle halfway into the button.
+1. From the front, push the red 2-stud axle halfway into the button.
 2. Press and release it to check that it springs back.
 
 ![Step 19](../../studio/guides/lessons/cad-tracked/endeavour-step-19.png)
@@ -200,8 +202,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 ### Step 20
 
 1. Turn the robot the right way up.
-2. Press this unit onto its right side, with the sensor on the inside.
-3. The blue pins go into the first and third holes of the beam, counted from the back.
+2. Line up the first and third beam holes from the back with the blue pins.
+3. Press the unit on from the right, with the touch sensor on the inside.
 
 ![Step 20](../../studio/guides/lessons/cad-tracked/endeavour-step-20.png)
 
@@ -209,7 +211,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/range-rail.png" alt="1× 32525 (11), 2× 2780" width="212">
 
-1. Push two black pins into the second 11-hole beam.
+1. Push two black pins into the second 11-hole beam from the side facing you.
 2. Again use the third and fifth holes from the front end.
 
 ![Step 21](../../studio/guides/lessons/cad-tracked/endeavour-step-21.png)
@@ -234,8 +236,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 ### Step 24
 
-1. Press the unit with the ultrasonic sensor onto the left side, with the sensor on the inside.
-2. The blue pins go into the first and third holes of the beam, counted from the back.
+1. Line up the first and third beam holes from the back with the blue pins.
+2. Press the unit on from the left, with the ultrasonic sensor on the inside.
 
 ![Step 24](../../studio/guides/lessons/cad-tracked/endeavour-step-24.png)
 
@@ -245,7 +247,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/caster-beam.png" alt="1× 32316 (5), 2× 2780, 2× 6558" width="318">
 
-1. Push a black pin into each end hole of a grey 5-hole beam.
+1. From the far side, push a black pin into each end hole of a grey 5-hole beam.
 2. From the other side, push two long blue pins into the second and fourth holes, short end first.
 
 ![Step 25](../../studio/guides/lessons/cad-tracked/endeavour-step-25.png)
@@ -261,8 +263,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/caster-socket.png" alt="1× 92911" width="106">
 
-1. Press the dark grey socket onto the two blue pins.
-2. The opening faces down.
+1. From the back, press the dark grey socket onto the blue pins up to the grey beam.
+2. Keep the opening down until the beam in step 28 locks the socket in place.
 
 ![Step 27](../../studio/guides/lessons/cad-tracked/endeavour-step-27.png)
 
@@ -270,7 +272,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/caster-lock.png" alt="1× 32523" width="106">
 
-1. Push the black 3-hole beam onto the two pin ends.
+1. From the back, push the black 3-hole beam onto the pins up to the socket.
 
 ![Step 28](../../studio/guides/lessons/cad-tracked/endeavour-step-28.png)
 
@@ -287,7 +289,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 <img src="trays/wheel-axles.png" alt="2× 55013 (8), 2× 6590" width="212">
 
 1. Make two axles like this.
-2. Slide a grey bush onto an axle that is 8 holes long, all the way to the stop.
+2. Slide a grey bush from the plain end of each 8-stud axle up to the stop.
 
 ![Step 30](../../studio/guides/lessons/cad-tracked/endeavour-step-30.png)
 
@@ -304,7 +306,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/wheel-bushes.png" alt="2× 6590" width="106">
 
-1. Slide a second bush onto each axle, close to the rim.
+1. Slide a second bush onto each axle until it touches the rim.
+2. About 4 holes of axle should still stick out.
 
 ![Step 32](../../studio/guides/lessons/cad-tracked/endeavour-step-32.png)
 
@@ -339,9 +342,9 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/brick-brackets.png" alt="2× 2780, 2× 44809" width="212">
 
-1. At the back of each large motor, find the three holes in a row near the top.
-2. Push a black pin into the middle one.
-3. Press a red corner connector onto it, with its upper arm pointing forward.
+1. From behind, push a black pin into the middle of the three top holes on each large motor.
+2. Press a red corner connector onto each pin, upper arm forward.
+3. The connectors can still turn until you fit the brick in step 40.
 
 ![Step 36](../../studio/guides/lessons/cad-tracked/endeavour-step-36.png)
 
@@ -349,7 +352,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/upright-pins.png" alt="2× 2780" width="106">
 
-1. Push a black pin into the top of each red connector.
+1. From above, push a black pin into each red connector.
 
 ![Step 37](../../studio/guides/lessons/cad-tracked/endeavour-step-37.png)
 
@@ -357,8 +360,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/sensor-leads.png" alt="2× 25 cm" width="106">
 
-1. Plug a 25 cm lead into each front sensor.
-2. Run both leads and the colour lead back between the motors.
+1. Plug a 25 cm cable into each front sensor.
+2. Run both cables and the colour cable back between the motors.
 3. Keep them clear of the two upright pins.
 
 ![Step 38](../../studio/guides/lessons/cad-tracked/endeavour-step-38.png)
@@ -377,9 +380,9 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/ev3-brick.png" alt="1× 95646" width="106">
 
-1. Fit charged batteries before mounting the brick.
-2. Lower its outer rear holes onto the two upright pins, ports A to D forward.
-3. Check that no cable is trapped.
+1. Fit the rechargeable battery or, as a backup, 6 AA batteries.
+2. Hold the motor plugs forward and lower the outer rear holes onto the pins, ports A–D forward.
+3. Avoid pinching cables and support the brick until step 44 secures it.
 
 ![Step 40](../../studio/guides/lessons/cad-tracked/endeavour-step-40.png)
 
@@ -403,7 +406,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/left-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. On the left, push two black pins into the two front holes in the top row of the brick.
+1. From the left, push two black pins into the two front holes in the top row of the brick.
 2. Push the round end of a blue axle pin into the long beam, in the second hole from the back.
 
 ![Step 43](../../studio/guides/lessons/cad-tracked/endeavour-step-43.png)
@@ -421,7 +424,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/left-hanger-pins.png" alt="2× 2780" width="106">
 
-1. Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom.
+1. From the left, push two black pins into the fifth and sixth holes of the bent beam, counting from the bottom.
 
 ![Step 45](../../studio/guides/lessons/cad-tracked/endeavour-step-45.png)
 
@@ -429,7 +432,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/right-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Repeat step 43 on the right with two more black pins and a blue axle pin.
+1. Repeat step 43 from the right with two black pins and a blue axle pin, round end first.
 
 ![Step 46](../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
 
@@ -446,7 +449,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/right-hanger-pins.png" alt="2× 2780" width="106">
 
-1. Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom.
+1. From the right, push two black pins into the fifth and sixth holes of the bent beam, counting from the bottom.
 
 ![Step 48](../../studio/guides/lessons/cad-tracked/endeavour-step-48.png)
 
@@ -456,7 +459,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/medium-bracket.png" alt="1× 32526, 2× 2780" width="212">
 
-1. Push two black pins into the white L beam.
+1. Push two black pins into the white L beam from the side facing you.
 2. Use the first and third holes from the end of the long arm.
 
 ![Step 49](../../studio/guides/lessons/cad-tracked/endeavour-step-49.png)
@@ -473,8 +476,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 ### Step 51
 
-1. Press this unit onto the left bent beam, with the red hub at the front.
-2. The pins go into the two upper holes of the short arm.
+1. Line up the top two holes of the short arm with the pins on the left bent beam.
+2. Press the unit on from the left, red hub forward.
 
 ![Step 51](../../studio/guides/lessons/cad-tracked/endeavour-step-51.png)
 
@@ -497,7 +500,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 <img src="trays/gyro-bracket.png" alt="1× 32009, 2× 2780" width="212">
 
-1. Push two black pins into the third white bent beam.
+1. Push two black pins into the third white bent beam from the side facing you.
 2. Use the second and fourth holes from the end of the long arm.
 
 ![Step 54](../../studio/guides/lessons/cad-tracked/endeavour-step-54.png)
@@ -514,8 +517,8 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 ### Step 56
 
-1. Press this unit onto the right bent beam.
-2. The pins go into the second and third holes of the short arm, counted from the top.
+1. Line up the second and third holes from the top of the short arm with the pins on the right bent beam.
+2. Press the unit on from the right.
 
 ![Step 56](../../studio/guides/lessons/cad-tracked/endeavour-step-56.png)
 
@@ -537,12 +540,13 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 ![Step 58](../../studio/guides/lessons/cad-tracked/endeavour-step-58.png)
 
-## Changing the batteries
+## Change the batteries
 
 ### Step 59
 
-1. For a battery change, switch the EV3 off.
-2. Press the clips and unplug all four sensor leads from the brick.
+1. To charge the pack, use the socket below ports 1 to 4 without taking anything off.
+2. To replace the AA batteries, switch off the EV3.
+3. Press the clips and unplug all four sensor cables from the brick.
 
 ![Step 59](../../studio/guides/lessons/cad-tracked/endeavour-step-59.png)
 
@@ -555,15 +559,15 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 
 ### Step 61
 
-1. Pull both white side braces outwards.
+1. Support the brick as you pull the two white side braces outwards.
 2. Keep the medium motor and gyro on their braces.
 
 ![Step 61](../../studio/guides/lessons/cad-tracked/endeavour-step-61.png)
 
 ### Step 62
 
-1. Lift the brick off and change the batteries.
-2. Repeat steps 40–42 to refit the brick and reconnect the drive and sensors.
-3. Press both braces back on, then reconnect A and 2.
+1. Lift the brick straight up and replace all 6 AA batteries.
+2. Refit the brick as in step 40, then press both braces back onto their pins.
+3. Reconnect in reverse order, motors (steps 42 and 53) then sensors (41 and 57).
 
 ![Step 62](../../studio/guides/lessons/cad-tracked/endeavour-step-62.png)

@@ -12,15 +12,27 @@ Ett sett 45544 dekker grunnmodellen og avstandsversjonen.
 Med to fargesensorer trenger du én ekstra (95650) fra et annet 45544 eller 31313.
 Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren eller venstre fargesensor.
 
+## 0 · Oversikt
+
 - **Enkel** · Koble venstre drivmotor til B og høyre til C. La de andre portene stå ledige.
+
+  ![Enkel](../../studio/guides/lessons/cad-covers/discovery.png)
+
 - **Måler avstand** · Monter ultralydsensoren i midten og koble den til 4.
+
+  ![Måler avstand](../../studio/guides/lessons/cad-covers/discovery-range.png)
+
 - **To fargesensorer** · La begge linsene vende ned. Koble venstre sensor til 1 og høyre til 3. Koble fra trykksensoren.
+
+  ![To fargesensorer](../../studio/guides/lessons/cad-covers/discovery-dual.png)
+
 
 - [1 · Motorramme og kulehjul](#trinn-1)
 - [25 · Kloss og hjul](#trinn-25)
 - [56 · Verktøy og trykksensor](#trinn-56)
 - [81 · Gyro og sensorer foran](#trinn-81)
 - [106 · Sluttkontroll](#trinn-106)
+- [109 · Bytt batterier](#trinn-109)
 
 ## Motorramme og kulehjul
 
@@ -748,25 +760,29 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 
 ### Trinn 77
 
-<img src="trays/touch-plug.png" alt="1× 25 cm" width="106">
+<img src="trays/touch-plug.png" alt="2× 2780, 1× 25 cm" width="212">
 
-1. Koble en kabel på 25 cm til trykksensoren før montering.
+1. Skyv en svart pinne inn i den runde åpningen på hver grå kobling fra siden med knappen.
+2. Koble en kabel på 25 cm til baksiden av trykksensoren.
+
+![Trinn 77](../../studio/guides/lessons/cad/discovery-77-d1.png)
 
 ![Trinn 77](../../studio/guides/lessons/cad/discovery-77.png)
 
 ### Trinn 78
 
-1. Senk begge koblingene ned i åpningen i verktøyrammen.
-2. Rett hullene inn med tverrbjelken foran, med knappen fremover.
-3. Før den frie pluggen ut på USB-siden.
+1. Senk trykksensoren ned i åpningen i verktøyrammen med knappen fremover.
+2. Hold begge pinnene like bak tverrbjelken foran, på høyde med hullene.
+3. Hold kablene B og C unna, og før den frie pluggen ut på USB-siden.
+
+![Trinn 78](../../studio/guides/lessons/cad/discovery-78-d1.png)
 
 ![Trinn 78](../../studio/guides/lessons/cad/discovery-78.png)
 
 ### Trinn 79
 
-<img src="trays/touch-pins.png" alt="2× 2780" width="106">
-
-1. Skyv begge svarte pinner forfra gjennom rammen og inn i koblingene.
+1. Skyv trykksensoren fremover. Begge pinnene går inn i tverrbjelken bakfra.
+2. Stopp når endene på pinnene er i flukt med forsiden av bjelken.
 
 ![Trinn 79](../../studio/guides/lessons/cad/discovery-79-d1.png)
 
@@ -875,6 +891,7 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 <img src="trays/range-plug.png" alt="1× 50 cm" width="106">
 
 1. Koble en kabel på 50 cm til ultralydsensoren før montering.
+2. Klipsen på pluggen vender bort fra de to pinnene.
 
 ![Trinn 91](../../studio/guides/lessons/cad/discovery-91.png)
 
@@ -1035,3 +1052,59 @@ Har du bare én, monterer du den til høyre. Bruk inngang 1 til trykksensoren el
 3. For kjøring bruker du hjul på 56 mm og omtrent 118 mm mellom dekksentrene.
 
 ![Trinn 108](../../studio/guides/lessons/cad/discovery-108.png)
+
+## Bytt batterier
+
+### Trinn 109
+
+1. Lad det oppladbare batteriet under port 1–4 mens roboten er ferdigbygd.
+2. Slå av EV3 før du bytter AA-batterier.
+3. La kablene stå i og trekk løkkene forsiktig bort fra de fire loddrette bjelkene.
+
+![Trinn 109](../../studio/guides/lessons/cad/discovery-109.png)
+
+### Trinn 110
+
+1. La kabler og tilbehør sitte på selv der de er skjult.
+2. Trekk hvert hjul 12 mm ut sammen med akslingen og den grå bøssingen.
+3. La begge akslingene stå i de røde navene.
+
+![Trinn 110](../../studio/guides/lessons/cad/discovery-110-d1.png)
+
+![Trinn 110](../../studio/guides/lessons/cad/discovery-110.png)
+
+### Trinn 111
+
+1. Trekk de to loddrette grå bjelkene på hver side rett ut til hver bjelke er fri fra alle tre pinnene.
+2. La pinnene sitte i EV3 og rammen.
+
+![Trinn 111](../../studio/guides/lessons/cad/discovery-111-d1.png)
+
+![Trinn 111](../../studio/guides/lessons/cad/discovery-111.png)
+
+### Trinn 112
+
+1. Løft de fire bjelkene ut mellom EV3 og kabelløkkene.
+2. Legg de to 11L-bjelkene ved hjulene og de to 13L-bjelkene ved kulehjulet.
+
+![Trinn 112](../../studio/guides/lessons/cad/discovery-112.png)
+
+### Trinn 113
+
+1. Løft EV3 rett av de seks pinnene. De røde bjelkene og en eventuell gyrosensor blir sittende på.
+2. Før en eventuell kabel i port 3 ut fra kabinettet.
+3. Be noen holde delene på siden med 5 cm mellomrom uten å stramme kablene.
+
+![Trinn 113](../../studio/guides/lessons/cad/discovery-113-d1.png)
+
+![Trinn 113](../../studio/guides/lessons/cad/discovery-113.png)
+
+### Trinn 114
+
+1. Trykk inn begge låsene på høyttalersiden og løft av lokket.
+2. Sett inn det oppladbare batteriet eller legg i seks AA-batterier etter merkingen og lukk lokket.
+3. Sett alt tilbake i omvendt rekkefølge og sjekk at hjulene går fritt.
+
+![Trinn 114](../../studio/guides/lessons/cad/discovery-114-d1.png)
+
+![Trinn 114](../../studio/guides/lessons/cad/discovery-114.png)

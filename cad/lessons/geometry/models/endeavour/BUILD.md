@@ -64,23 +64,23 @@
 
 **EN**
 
-1. Push two black pins into a dark grey 3-hole connector.
-2. Push the cross end of a blue axle pin into a light grey 2-hole connector.
+1. Push two black pins into a dark grey 3-hole connector from the side facing you.
+2. From the same side, push a blue axle pin into a light grey 2-hole connector, cross end first.
 
 **NB**
 
-1. Skyv to svarte pinner inn i en mørkegrå kobling med 3 hull.
-2. Skyv kryssenden av en blå akselpinne inn i en lysegrå kobling med 2 hull.
+1. Skyv to svarte pinner inn i en mørkegrå kobling med 3 hull fra siden som vender mot deg.
+2. Skyv en blå akselpinne fra samme side inn i en lysegrå kobling med 2 hull, med kryssenden først.
 
 **RU**
 
-1. Вставьте два чёрных штифта в тёмно-серый соединитель на 3 отверстия.
-2. Вставьте синий штифт крестообразным концом в светло-серый соединитель на 2 отверстия.
+1. Вставьте со своей стороны два чёрных штифта в тёмно-серый соединитель на 3 отверстия.
+2. С той же стороны вставьте синий штифт крестообразным концом в светло-серый соединитель на 2 отверстия.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in einen dunkelgrauen Verbinder mit 3 Löchern.
-2. Stecke einen blauen Achsstift mit dem Kreuzende in einen hellgrauen Verbinder mit 2 Löchern.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in einen dunkelgrauen Verbinder mit 3 Löchern.
+2. Stecke von derselben Seite einen blauen Achsstift mit dem Kreuzende voran in einen hellgrauen Verbinder mit 2 Löchern.
 
 42003-72 × 1 2780-0 × 2 6536-71 × 1 43093-1 × 1
 
@@ -92,25 +92,25 @@
 
 1. Press the dark connector down onto the left blue pin.
 2. Press the light connector up onto the left black pin.
-3. All three new pins point to the middle of the frame.
+3. Hold the light connector facing inwards until step 5 secures it.
 
 **NB**
 
 1. Trykk den mørke koblingen ned på den venstre blå pinnen.
 2. Trykk den lyse koblingen opp på den venstre svarte pinnen.
-3. Alle tre nye pinner peker inn mot midten av rammen.
+3. Hold den lyse koblingen vendt innover til du fester den i trinn 5.
 
 **RU**
 
 1. Наденьте тёмный соединитель сверху на левый синий штифт.
 2. Наденьте светлый соединитель снизу на левый чёрный штифт.
-3. Все три новых штифта смотрят к середине рамы.
+3. Придерживайте светлый соединитель повёрнутым внутрь, пока не закрепите его на шаге 5.
 
 **DE**
 
 1. Drücke den dunklen Verbinder von oben auf den linken blauen Stift.
 2. Drücke den hellen Verbinder von unten auf den linken schwarzen Stift.
-3. Alle drei neuen Stifte zeigen zur Mitte des Rahmens.
+3. Halte den hellen Verbinder nach innen gerichtet, bis du ihn in Schritt 5 sicherst.
 
 
 
@@ -120,23 +120,23 @@
 
 **EN**
 
-1. Press a grey L beam onto the three pins.
-2. The blue pin goes into the third hole from the top.
+1. Line up the third hole from the top of a grey L beam with the blue pin.
+2. Press the beam onto all three pins from inside the frame.
 
 **NB**
 
-1. Trykk en grå L-bjelke på de tre pinnene.
-2. Den blå pinnen går inn i det tredje hullet ovenfra.
+1. Rett inn det tredje hullet ovenfra i en grå L-bjelke mot den blå pinnen.
+2. Trykk bjelken på alle tre pinnene fra innsiden av rammen.
 
 **RU**
 
-1. Наденьте серую Г-образную балку на три штифта.
-2. Синий штифт входит в третье отверстие сверху.
+1. Совместите третье отверстие сверху на серой Г-образной балке с синим штифтом.
+2. Наденьте балку на все три штифта со стороны середины рамы.
 
 **DE**
 
-1. Drücke einen grauen L-Balken auf die drei Stifte.
-2. Der blaue Stift geht in das dritte Loch von oben.
+1. Richte das dritte Loch von oben im grauen L-Balken am blauen Stift aus.
+2. Drücke den Balken von der Rahmeninnenseite auf alle drei Stifte.
 
 32526-71 × 1
 
@@ -146,19 +146,23 @@
 
 **EN**
 
-1. Make the same two connectors for the right side.
+1. Mirror step 3 for the right side.
+2. Push all three pins in from the side facing you, cross end first on the blue one.
 
 **NB**
 
-1. Lag de samme to koblingene til høyre side.
+1. Speilvend trinn 3 for høyre side.
+2. Skyv alle tre pinnene inn fra siden som vender mot deg, den blå med kryssenden først.
 
 **RU**
 
-1. Соберите такие же два соединителя для правой стороны.
+1. Для правой стороны повторите шаг 3 зеркально.
+2. Вставьте все три штифта со своей стороны, синий — крестообразным концом вперёд.
 
 **DE**
 
-1. Baue die gleichen zwei Verbinder für die rechte Seite.
+1. Wiederhole Schritt 3 spiegelverkehrt für die rechte Seite.
+2. Stecke alle drei Stifte von deiner Seite aus ein, den blauen mit dem Kreuzende voran.
 
 42003-72 × 1 2780-0 × 2 6536-71 × 1 43093-1 × 1
 
@@ -168,23 +172,23 @@
 
 **EN**
 
-1. Fit them on the right side in the same way.
-2. These three pins also point to the middle.
+1. On the right, press the dark connector on from above and the light one from below.
+2. Hold the light connector facing inwards until step 8 secures it.
 
 **NB**
 
-1. Sett dem på høyre side på samme måte.
-2. Disse tre pinnene peker også inn mot midten.
+1. På høyre side trykker du den mørke koblingen på ovenfra og den lyse nedenfra.
+2. Hold den lyse koblingen vendt innover til du fester den i trinn 8.
 
 **RU**
 
-1. Установите их справа таким же образом.
-2. Эти три штифта тоже смотрят к середине.
+1. Справа наденьте тёмный соединитель сверху, а светлый снизу.
+2. Придерживайте светлый соединитель повёрнутым внутрь, пока не закрепите его на шаге 8.
 
 **DE**
 
-1. Setze sie genauso auf der rechten Seite an.
-2. Diese drei Stifte zeigen auch zur Mitte.
+1. Drücke rechts den dunklen Verbinder von oben und den hellen von unten auf die Stifte.
+2. Halte den hellen Verbinder nach innen gerichtet, bis du ihn in Schritt 8 sicherst.
 
 
 
@@ -195,25 +199,25 @@
 **EN**
 
 1. Slide the second L beam straight in from the front, beside the first.
-2. Press it sideways onto the three pins.
+2. Press it to the right onto all three pins.
 3. Use a spare beam to push if needed.
 
 **NB**
 
 1. Skyv den andre L-bjelken rett inn forfra ved siden av den første.
-2. Trykk den sidelengs på de tre pinnene.
+2. Trykk den mot høyre på alle tre pinnene.
 3. Bruk en løs bjelke til å skyve med om nødvendig.
 
 **RU**
 
 1. Задвиньте вторую Г-образную балку спереди рядом с первой.
-2. Сдвиньте её вбок на три штифта.
+2. Сдвиньте её вправо на все три штифта.
 3. При необходимости надавите запасной балкой.
 
 **DE**
 
 1. Schiebe den zweiten L-Balken von vorn direkt neben den ersten.
-2. Drücke ihn seitlich auf die drei Stifte.
+2. Drücke ihn nach rechts auf alle drei Stifte.
 3. Nimm bei Bedarf einen losen Balken zu Hilfe.
 
 32526-71 × 1
@@ -226,25 +230,25 @@
 
 1. Slide the colour sensor in from the front, between the L beams.
 2. The lens points down, the cable socket up.
-3. Hold the sensor there until the next step.
+3. Hold the sensor while you fit the pin in step 10.
 
 **NB**
 
 1. Skyv fargesensoren inn forfra, mellom L-bjelkene.
 2. Linsen peker ned og kabelkontakten opp.
-3. Hold sensoren der til neste trinn.
+3. Hold sensoren mens du setter inn pinnen i trinn 10.
 
 **RU**
 
 1. Вдвиньте датчик цвета спереди между Г-образными балками.
 2. Линза смотрит вниз, гнездо кабеля вверх.
-3. Придерживайте датчик до следующего шага.
+3. Придерживайте датчик, пока вставляете штифт на шаге 10.
 
 **DE**
 
 1. Schiebe den Farbsensor von vorne zwischen die L-Balken.
 2. Die Linse zeigt nach unten, die Kabelbuchse nach oben.
-3. Halte den Sensor bis zum nächsten Schritt fest.
+3. Halte den Sensor fest, während du in Schritt 10 den Stift einsetzt.
 
 95650-15 × 1
 
@@ -256,21 +260,25 @@
 
 1. From the left, insert a long blue pin into the lowest hole, long end first.
 2. Stop at the collar with one stud still outside.
+3. The sensor can still pivot until the axle in step 11 locks it.
 
 **NB**
 
 1. Sett en lang blå pinne fra venstre inn i det nederste hullet med den lange enden først.
 2. Stopp ved kragen slik at én tapp stikker ut.
+3. Sensoren kan fortsatt vippe til akslingen i trinn 11 låser den.
 
 **RU**
 
 1. Слева вставьте длинный синий штифт в нижнее отверстие длинным концом вперёд.
 2. Остановитесь у буртика, оставив снаружи одно деление.
+3. Датчик ещё может поворачиваться, пока его не закрепит ось на шаге 11.
 
 **DE**
 
 1. Stecke von links einen langen blauen Stift mit dem langen Ende zuerst ins unterste Loch.
 2. Schiebe ihn bis zum Bund hinein, sodass eine Noppe herausragt.
+3. Der Sensor kann noch kippen, bis ihn die Achse in Schritt 11 sichert.
 
 6558-1 × 1
 
@@ -280,22 +288,22 @@
 
 **EN**
 
-1. Push the grey 3-stud axle through the hole above the pin.
+1. From the left, push the grey 3-stud axle through the hole above the pin.
 2. Centre it so both ends sit flush with the L beams.
 
 **NB**
 
-1. Skyv den grå 3-akslingen gjennom hullet over pinnen.
+1. Skyv den grå 3-akslingen fra venstre gjennom hullet over pinnen.
 2. Sentrer den slik at begge endene flukter med L-bjelkene.
 
 **RU**
 
-1. Проденьте серую ось длиной 3 в отверстие над штифтом.
+1. Слева проденьте серую ось длиной 3 в отверстие над штифтом.
 2. Выровняйте концы оси заподлицо с Г-образными балками.
 
 **DE**
 
-1. Schiebe die graue 3er-Achse durch das Loch über dem Stift.
+1. Schiebe die graue 3er-Achse von links durch das Loch über dem Stift.
 2. Richte beide Enden bündig mit den L-Balken aus.
 
 4519-71 × 1
@@ -309,25 +317,25 @@
 **EN**
 
 1. Hold the right motor against the frame, red hub forward.
-2. Insert two blue pins through its top block, long ends first.
+2. From the right, push two blue pins through the top block, long ends first.
 3. Use side holes 2 and 3 from the front.
 
 **NB**
 
 1. Hold høyre motor mot rammen med det røde navet foran.
-2. Skyv to blå pinner gjennom toppfestet med den lange enden først.
+2. Skyv to blå pinner fra høyre gjennom toppfestet med den lange enden først.
 3. Bruk sidehull 2 og 3 forfra.
 
 **RU**
 
 1. Прижмите правый мотор к раме красной ступицей вперёд.
-2. Вставьте два синих штифта в верхнее крепление длинными концами вперёд.
+2. Справа вставьте два синих штифта в верхнее крепление длинными концами вперёд.
 3. Используйте боковые отверстия 2 и 3 спереди.
 
 **DE**
 
 1. Halte den rechten Motor mit der roten Nabe nach vorn an den Rahmen.
-2. Stecke zwei blaue Stifte mit dem langen Ende zuerst durch den oberen Block.
+2. Schiebe von rechts zwei blaue Stifte mit dem langen Ende voran durch den oberen Block.
 3. Nimm die Seitenlöcher 2 und 3 von vorn.
 
 95658-15 × 1 6558-1 × 2
@@ -364,22 +372,22 @@
 
 **EN**
 
-1. Slide the other large motor onto these two pins.
+1. Slide the other large motor onto these two pins from the left.
 2. The red hub is at the front again.
 
 **NB**
 
-1. Skyv den andre store motoren inn på de to pinnene.
+1. Skyv den andre store motoren inn på de to pinnene fra venstre.
 2. Det røde navet er foran her også.
 
 **RU**
 
-1. Наденьте второй большой мотор на эти два штифта.
+1. Слева наденьте второй большой мотор на эти два штифта.
 2. Красная ступица снова спереди.
 
 **DE**
 
-1. Schiebe den anderen großen Motor auf diese zwei Stifte.
+1. Schiebe den anderen großen Motor von links auf diese beiden Stifte.
 2. Die rote Nabe ist wieder vorne.
 
 95658-15 × 1
@@ -392,25 +400,25 @@
 
 1. Look from underneath.
 2. Place the big frame across the back, its inner bars between the motor tabs.
-3. Hold it for the next step.
+3. Hold the frame until you secure it in step 16.
 
 **NB**
 
 1. Se nedenfra.
 2. Legg den store rammen på tvers bak med tverrstengene mellom motorfestene.
-3. Hold den til neste trinn.
+3. Hold rammen til du fester den i trinn 16.
 
 **RU**
 
 1. Посмотрите снизу.
 2. Поставьте большую раму поперёк сзади, перекладинами между проушинами моторов.
-3. Придерживайте её до следующего шага.
+3. Придерживайте раму, пока не закрепите её на шаге 16.
 
 **DE**
 
 1. Schau von unten.
 2. Lege den großen Rahmen hinten quer mit den inneren Streben zwischen die Motorlaschen.
-3. Halte ihn bis zum nächsten Schritt fest.
+3. Halte den Rahmen fest, bis du ihn in Schritt 16 sicherst.
 
 64178-71 × 1
 
@@ -421,22 +429,22 @@
 **EN**
 
 1. Push two red pins with stops into each motor, from the outside.
-2. They go through the ear and into the crossbar.
+2. Press through each tab into the crossbar up to the stop.
 
 **NB**
 
 1. Skyv to røde pinner med stopper inn i hver motor, utenfra.
-2. De går gjennom øret og inn i tverrstykket.
+2. Trykk pinnene gjennom motorfestene og inn i tverrstangen helt til stopperen.
 
 **RU**
 
 1. Вставьте в каждый мотор снаружи по два красных штифта с упором.
-2. Они проходят через проушину в перекладину.
+2. Проденьте каждый штифт через проушину в перекладину до упора.
 
 **DE**
 
 1. Stecke in jeden Motor von außen zwei rote Stifte mit Anschlag.
-2. Sie gehen durch die Lasche in die Querstrebe.
+2. Drücke jeden Stift durch die Lasche bis zum Anschlag in die Querstrebe.
 
 32054-4 × 4
 
@@ -448,22 +456,22 @@
 
 **EN**
 
-1. Push two black pins into a grey 11-hole beam.
+1. Push two black pins into a grey 11-hole beam from the side facing you.
 2. Use the third and fifth holes from one end. This end will be the front.
 
 **NB**
 
-1. Skyv to svarte pinner inn i en grå bjelke med 11 hull.
+1. Skyv to svarte pinner inn i en grå bjelke med 11 hull fra siden som vender mot deg.
 2. Bruk det tredje og femte hullet fra den ene enden. Denne enden blir foran.
 
 **RU**
 
-1. Вставьте два чёрных штифта в серую балку на 11 отверстий.
+1. Вставьте со своей стороны два чёрных штифта в серую балку на 11 отверстий.
 2. Используйте третье и пятое отверстия от одного конца. Этот конец будет передним.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in einen grauen Balken mit 11 Löchern.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in einen grauen Balken mit 11 Löchern.
 2. Nimm das dritte und fünfte Loch von einem Ende aus. Dieses Ende kommt nach vorne.
 
 32525-71 × 1 2780-0 × 2
@@ -500,22 +508,22 @@
 
 **EN**
 
-1. Slide the red 2-stud axle halfway into the button.
+1. From the front, push the red 2-stud axle halfway into the button.
 2. Press and release it to check that it springs back.
 
 **NB**
 
-1. Skyv den røde 2-akslingen halvveis inn i knappen.
+1. Skyv den røde 2-akslingen halvveis inn i knappen forfra.
 2. Trykk og slipp for å sjekke at knappen spretter ut igjen.
 
 **RU**
 
-1. Вставьте красную ось длиной 2 в кнопку до половины.
+1. Спереди вставьте красную ось длиной 2 в кнопку до половины.
 2. Нажмите и отпустите кнопку, проверьте её возврат.
 
 **DE**
 
-1. Schiebe die rote 2er-Achse zur Hälfte in den Knopf.
+1. Schiebe die rote 2er-Achse von vorn bis zur Hälfte in den Knopf.
 2. Drücke ihn und prüfe, ob er zurückfedert.
 
 32062-4 × 1
@@ -527,26 +535,26 @@
 **EN**
 
 1. Turn the robot the right way up.
-2. Press this unit onto its right side, with the sensor on the inside.
-3. The blue pins go into the first and third holes of the beam, counted from the back.
+2. Line up the first and third beam holes from the back with the blue pins.
+3. Press the unit on from the right, with the touch sensor on the inside.
 
 **NB**
 
 1. Snu roboten riktig vei.
-2. Trykk denne delen fast på høyre side, med sensoren på innsiden.
-3. De blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra.
+2. Rett inn det første og tredje hullet bakfra i bjelken mot de blå pinnene.
+3. Trykk delen på fra høyre med trykksensoren på innsiden.
 
 **RU**
 
 1. Переверните робота в обычное положение.
-2. Прикрепите этот узел справа, датчиком внутрь.
-3. Синие штифты входят в первое и третье отверстия балки, считая сзади.
+2. Совместите первое и третье отверстия балки, считая сзади, с синими штифтами.
+3. Наденьте узел справа, датчиком касания внутрь.
 
 **DE**
 
 1. Stelle den Roboter richtig herum hin.
-2. Drücke diese Gruppe an seine rechte Seite, mit dem Sensor nach innen.
-3. Die blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt.
+2. Richte das erste und dritte Loch des Balkens von hinten an den blauen Stiften aus.
+3. Drücke die Baugruppe von rechts auf die Stifte, mit dem Berührungssensor innen.
 
 
 
@@ -556,22 +564,22 @@
 
 **EN**
 
-1. Push two black pins into the second 11-hole beam.
+1. Push two black pins into the second 11-hole beam from the side facing you.
 2. Again use the third and fifth holes from the front end.
 
 **NB**
 
-1. Skyv to svarte pinner inn i den andre bjelken med 11 hull.
+1. Skyv to svarte pinner inn i den andre bjelken med 11 hull fra siden som vender mot deg.
 2. Bruk det tredje og femte hullet fra enden foran her også.
 
 **RU**
 
-1. Вставьте два чёрных штифта во вторую балку на 11 отверстий.
+1. Вставьте со своей стороны два чёрных штифта во вторую балку на 11 отверстий.
 2. Снова используйте третье и пятое отверстия от переднего конца.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in den zweiten Balken mit 11 Löchern.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in den zweiten Balken mit 11 Löchern.
 2. Nimm wieder das dritte und fünfte Loch vom vorderen Ende aus.
 
 32525-71 × 1 2780-0 × 2
@@ -634,23 +642,23 @@
 
 **EN**
 
-1. Press the unit with the ultrasonic sensor onto the left side, with the sensor on the inside.
-2. The blue pins go into the first and third holes of the beam, counted from the back.
+1. Line up the first and third beam holes from the back with the blue pins.
+2. Press the unit on from the left, with the ultrasonic sensor on the inside.
 
 **NB**
 
-1. Trykk delen med ultralydsensoren fast på venstre side, med sensoren på innsiden.
-2. De blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra.
+1. Rett inn det første og tredje hullet bakfra i bjelken mot de blå pinnene.
+2. Trykk delen på fra venstre med ultralydsensoren på innsiden.
 
 **RU**
 
-1. Прикрепите узел с ультразвуковым датчиком слева, датчиком внутрь.
-2. Синие штифты входят в первое и третье отверстия балки, считая сзади.
+1. Совместите первое и третье отверстия балки, считая сзади, с синими штифтами.
+2. Наденьте узел слева, ультразвуковым датчиком внутрь.
 
 **DE**
 
-1. Drücke die Gruppe mit dem Ultraschallsensor an die linke Seite, mit dem Sensor nach innen.
-2. Die blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt.
+1. Richte das erste und dritte Loch des Balkens von hinten an den blauen Stiften aus.
+2. Drücke die Baugruppe von links auf die Stifte, mit dem Ultraschallsensor innen.
 
 
 
@@ -662,22 +670,22 @@
 
 **EN**
 
-1. Push a black pin into each end hole of a grey 5-hole beam.
+1. From the far side, push a black pin into each end hole of a grey 5-hole beam.
 2. From the other side, push two long blue pins into the second and fourth holes, short end first.
 
 **NB**
 
-1. Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull.
+1. Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull fra siden som vender fra deg.
 2. Skyv to lange blå pinner inn i det andre og fjerde hullet fra motsatt side, med den korte enden først.
 
 **RU**
 
-1. Вставьте по чёрному штифту в крайние отверстия серой балки на 5 отверстий.
+1. С дальней стороны вставьте по чёрному штифту в крайние отверстия серой балки на 5 отверстий.
 2. С другой стороны вставьте два длинных синих штифта коротким концом во второе и четвёртое отверстия.
 
 **DE**
 
-1. Stecke in jedes Endloch eines grauen Balkens mit 5 Löchern einen schwarzen Stift.
+1. Stecke von der abgewandten Seite aus je einen schwarzen Stift in die Endlöcher eines grauen Balkens mit 5 Löchern.
 2. Stecke von der anderen Seite zwei lange blaue Stifte mit dem kurzen Ende voran in das zweite und vierte Loch.
 
 32316-71 × 1 2780-0 × 2 6558-1 × 2
@@ -714,23 +722,23 @@
 
 **EN**
 
-1. Press the dark grey socket onto the two blue pins.
-2. The opening faces down.
+1. From the back, press the dark grey socket onto the blue pins up to the grey beam.
+2. Keep the opening down until the beam in step 28 locks the socket in place.
 
 **NB**
 
-1. Trykk den mørkegrå holderen på de to blå pinnene.
-2. Åpningen vender ned.
+1. Trykk den mørkegrå holderen bakfra inn på de blå pinnene helt inntil den grå bjelken.
+2. Hold åpningen ned til bjelken i trinn 28 låser holderen på plass.
 
 **RU**
 
-1. Наденьте тёмно-серое гнездо на два синих штифта.
-2. Отверстие направьте вниз.
+1. Сзади наденьте тёмно-серое гнездо на синие штифты вплотную к серой балке.
+2. Направьте отверстие вниз и придерживайте гнездо, пока не закрепите его балкой на шаге 28.
 
 **DE**
 
-1. Drücke die dunkelgraue Aufnahme auf die beiden blauen Stifte.
-2. Die Öffnung zeigt nach unten.
+1. Schiebe die dunkelgraue Aufnahme von hinten auf die blauen Stifte bis an den grauen Balken.
+2. Halte die Öffnung nach unten, bis der Balken in Schritt 28 die Aufnahme sichert.
 
 92911-72 × 1
 
@@ -740,19 +748,19 @@
 
 **EN**
 
-1. Push the black 3-hole beam onto the two pin ends.
+1. From the back, push the black 3-hole beam onto the pins up to the socket.
 
 **NB**
 
-1. Trykk den svarte 3-hullsbjelken på de to pinneendene.
+1. Trykk den svarte 3-hullsbjelken bakfra inn på pinnene helt inntil holderen.
 
 **RU**
 
-1. Наденьте чёрную балку на 3 отверстия на концы обоих штифтов.
+1. Сзади наденьте чёрную балку на 3 отверстия на штифты вплотную к гнезду.
 
 **DE**
 
-1. Drücke den schwarzen 3er-Balken auf die beiden Stiftenden.
+1. Drücke den schwarzen 3er-Balken von hinten auf die Stifte bis an die Aufnahme.
 
 32523-0 × 1
 
@@ -774,7 +782,7 @@
 
 **DE**
 
-1. Drücke die Stahlkugel von unten in die Fassung, bis sie einrastet.
+1. Drücke die Stahlkugel von unten in die Aufnahme, bis sie einrastet.
 
 99948-494 × 1
 
@@ -785,22 +793,22 @@
 **EN**
 
 1. Make two axles like this.
-2. Slide a grey bush onto an axle that is 8 holes long, all the way to the stop.
+2. Slide a grey bush from the plain end of each 8-stud axle up to the stop.
 
 **NB**
 
 1. Lag to slike akslinger.
-2. Skyv en grå bøssing inn på en aksling med lengde 8, helt til stopperen.
+2. Skyv en grå bøssing fra den frie enden av hver 8-aksling helt til stopperen.
 
 **RU**
 
 1. Соберите две такие оси.
-2. Наденьте серую втулку на ось длиной 8 до упора.
+2. Наденьте серую втулку со свободного конца каждой оси длиной 8 и сдвиньте её до упора.
 
 **DE**
 
 1. Baue zwei solche Achsen.
-2. Schiebe eine graue Buchse auf eine 8er-Achse, bis zum Anschlag.
+2. Schiebe von der freien Seite jeder 8er-Achse eine graue Buchse bis zum Anschlag.
 
 55013-72 × 2 6590-71 × 2
 
@@ -836,19 +844,23 @@
 
 **EN**
 
-1. Slide a second bush onto each axle, close to the rim.
+1. Slide a second bush onto each axle until it touches the rim.
+2. About 4 holes of axle should still stick out.
 
 **NB**
 
-1. Skyv en bøssing til inn på hver aksling, tett inntil felgen.
+1. Skyv en bøssing til inn på hver aksling helt inntil felgen.
+2. Omtrent 4 hull av akslingen skal fortsatt stikke ut.
 
 **RU**
 
-1. Наденьте на каждую ось вторую втулку, вплотную к диску.
+1. Наденьте на каждую ось вторую втулку вплотную к диску.
+2. Снаружи должно остаться около 4 делений оси.
 
 **DE**
 
-1. Schiebe auf jede Achse eine zweite Buchse, dicht an die Felge.
+1. Schiebe auf jede Achse eine zweite Buchse bis an die Felge.
+2. Die Achse soll noch etwa 4 Löcher weit herausragen.
 
 6590-71 × 2
 
@@ -946,27 +958,27 @@
 
 **EN**
 
-1. At the back of each large motor, find the three holes in a row near the top.
-2. Push a black pin into the middle one.
-3. Press a red corner connector onto it, with its upper arm pointing forward.
+1. From behind, push a black pin into the middle of the three top holes on each large motor.
+2. Press a red corner connector onto each pin, upper arm forward.
+3. The connectors can still turn until you fit the brick in step 40.
 
 **NB**
 
-1. Finn de tre hullene på rad øverst bak på hver stor motor.
-2. Skyv en svart pinne inn i det midterste.
-3. Trykk en rød vinkelkobling på den, med den øvre armen framover.
+1. Skyv en svart pinne bakfra inn i det midterste av de tre øverste hullene på hver stor motor.
+2. Trykk en rød vinkelkobling på hver pinne med den øvre armen framover.
+3. Koblingene kan fortsatt vri seg til du setter på klossen i trinn 40.
 
 **RU**
 
-1. Найдите сзади вверху на каждом большом моторе три отверстия в ряд.
-2. В среднее вставьте чёрный штифт.
-3. Наденьте на него красный угловой соединитель верхним плечом вперёд.
+1. Сзади вставьте чёрный штифт в среднее из трёх верхних отверстий каждого большого мотора.
+2. Наденьте на каждый штифт красный угловой соединитель верхним плечом вперёд.
+3. Соединители ещё могут поворачиваться, пока вы не установите блок на шаге 40.
 
 **DE**
 
-1. Suche hinten oben an jedem großen Motor die drei Löcher in einer Reihe.
-2. Stecke einen schwarzen Stift in das mittlere.
-3. Drücke einen roten Winkelverbinder darauf, den oberen Arm nach vorne.
+1. Stecke von hinten je einen schwarzen Stift in das mittlere der drei oberen Löcher an jedem großen Motor.
+2. Drücke auf jeden Stift einen roten Winkelverbinder, den oberen Arm nach vorn.
+3. Die Verbinder können sich noch drehen, bis du in Schritt 40 den Stein aufsetzt.
 
 2780-0 × 2 44809-4 × 2
 
@@ -976,11 +988,11 @@
 
 **EN**
 
-1. Push a black pin into the top of each red connector.
+1. From above, push a black pin into each red connector.
 
 **NB**
 
-1. Skyv en svart pinne ned i toppen av hver rød kobling.
+1. Skyv en svart pinne ovenfra og ned i hver rød kobling.
 
 **RU**
 
@@ -988,7 +1000,7 @@
 
 **DE**
 
-1. Stecke oben in jeden roten Verbinder einen schwarzen Stift.
+1. Stecke von oben je einen schwarzen Stift in die roten Verbinder.
 
 2780-0 × 2
 
@@ -998,8 +1010,8 @@
 
 **EN**
 
-1. Plug a 25 cm lead into each front sensor.
-2. Run both leads and the colour lead back between the motors.
+1. Plug a 25 cm cable into each front sensor.
+2. Run both cables and the colour cable back between the motors.
 3. Keep them clear of the two upright pins.
 
 **NB**
@@ -1058,27 +1070,27 @@
 
 **EN**
 
-1. Fit charged batteries before mounting the brick.
-2. Lower its outer rear holes onto the two upright pins, ports A to D forward.
-3. Check that no cable is trapped.
+1. Fit the rechargeable battery or, as a backup, 6 AA batteries.
+2. Hold the motor plugs forward and lower the outer rear holes onto the pins, ports A–D forward.
+3. Avoid pinching cables and support the brick until step 44 secures it.
 
 **NB**
 
-1. Sett inn oppladede batterier før du fester klossen.
-2. Senk de ytterste bakre hullene på de to pinnene med portene A til D fremover.
-3. Sjekk at ingen kabel er i klem.
+1. Sett inn det oppladbare batteriet eller 6 AA-batterier som alternativ.
+2. Hold motorpluggene foran klossen og senk de ytterste bakre hullene på pinnene med portene A–D framover.
+3. Pass på at kablene ligger fritt og støtt klossen til sidestøtten i trinn 44 holder den.
 
 **RU**
 
-1. Вставьте заряженные батарейки перед установкой блока.
-2. Опустите блок крайними задними отверстиями на оба штифта, портами A–D вперёд.
-3. Убедитесь, что кабели не зажаты.
+1. Установите аккумулятор или, если его нет, 6 батареек AA.
+2. Отведите штекеры моторов вперёд и опустите блок крайними задними отверстиями на штифты, портами A–D вперёд.
+3. Не зажимайте кабели и придерживайте блок, пока не закрепите его стойкой на шаге 44.
 
 **DE**
 
-1. Setze vor der Montage geladene Batterien ein.
-2. Senke die äußeren hinteren Löcher auf die beiden Stifte, Anschlüsse A bis D nach vorn.
-3. Prüfe, dass kein Kabel eingeklemmt ist.
+1. Setze den Akku oder ersatzweise 6 AA-Batterien ein.
+2. Halte die Motorstecker vorn und senke die äußeren hinteren Löcher auf die Stifte, Anschlüsse A–D nach vorn.
+3. Halte die Kabel frei und stütze den Stein, bis ihn die Seitenstütze in Schritt 44 hält.
 
 95646-15 × 1
 
@@ -1148,12 +1160,12 @@
 
 **EN**
 
-1. On the left, push two black pins into the two front holes in the top row of the brick.
+1. From the left, push two black pins into the two front holes in the top row of the brick.
 2. Push the round end of a blue axle pin into the long beam, in the second hole from the back.
 
 **NB**
 
-1. Skyv to svarte pinner inn i de to forreste hullene i den øverste raden på venstre side av klossen.
+1. Skyv to svarte pinner fra venstre inn i de to fremste hullene i øverste rad på klossen.
 2. Skyv den runde enden av en blå akselpinne inn i den lange bjelken, i det andre hullet bakfra.
 
 **RU**
@@ -1163,7 +1175,7 @@
 
 **DE**
 
-1. Stecke links zwei schwarze Stifte in die zwei vordersten Löcher der oberen Reihe am Stein.
+1. Stecke von links zwei schwarze Stifte in die beiden vordersten Löcher der oberen Reihe am Stein.
 2. Stecke das runde Ende eines blauen Achsstifts in das zweite Loch von hinten im langen Balken.
 
 2780-0 × 2 43093-1 × 1
@@ -1200,19 +1212,19 @@
 
 **EN**
 
-1. Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom.
+1. From the left, push two black pins into the fifth and sixth holes of the bent beam, counting from the bottom.
 
 **NB**
 
-1. Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
+1. Skyv to svarte pinner fra venstre inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
 
 **RU**
 
-1. Вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу.
+1. Слева вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
+1. Stecke von links zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
 
 2780-0 × 2
 
@@ -1222,19 +1234,19 @@
 
 **EN**
 
-1. Repeat step 43 on the right with two more black pins and a blue axle pin.
+1. Repeat step 43 from the right with two black pins and a blue axle pin, round end first.
 
 **NB**
 
-1. Gjenta trinn 43 på høyre side med to nye svarte pinner og en blå akselpinne.
+1. Gjenta trinn 43 fra høyre med to svarte pinner og en blå akselpinne med den runde enden først.
 
 **RU**
 
-1. Повторите шаг 43 справа с двумя новыми чёрными штифтами и синим штифтом с осью.
+1. Повторите шаг 43 справа с двумя чёрными штифтами и синим штифтом, вставляя его круглым концом вперёд.
 
 **DE**
 
-1. Wiederhole Schritt 43 rechts mit zwei weiteren schwarzen Stiften und einem blauen Achsstift.
+1. Wiederhole Schritt 43 von rechts mit zwei schwarzen Stiften und einem blauen Achsstift, rundes Ende voran.
 
 2780-0 × 2 43093-1 × 1
 
@@ -1270,19 +1282,19 @@
 
 **EN**
 
-1. Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom.
+1. From the right, push two black pins into the fifth and sixth holes of the bent beam, counting from the bottom.
 
 **NB**
 
-1. Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
+1. Skyv to svarte pinner fra høyre inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra.
 
 **RU**
 
-1. Вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу.
+1. Справа вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
+1. Stecke von rechts zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
 
 2780-0 × 2
 
@@ -1294,22 +1306,22 @@
 
 **EN**
 
-1. Push two black pins into the white L beam.
+1. Push two black pins into the white L beam from the side facing you.
 2. Use the first and third holes from the end of the long arm.
 
 **NB**
 
-1. Skyv to svarte pinner inn i den hvite L-bjelken.
+1. Skyv to svarte pinner inn i den hvite L-bjelken fra siden som vender mot deg.
 2. Bruk det første og tredje hullet fra enden av den lange armen.
 
 **RU**
 
-1. Вставьте два чёрных штифта в белую Г-образную балку.
+1. Вставьте со своей стороны два чёрных штифта в белую Г-образную балку.
 2. Используйте первое и третье отверстия от конца длинного плеча.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in den weißen L-Balken.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in den weißen L-Balken.
 2. Nimm das erste und dritte Loch vom Ende des langen Arms aus.
 
 32526-15 × 1 2780-0 × 2
@@ -1350,23 +1362,23 @@
 
 **EN**
 
-1. Press this unit onto the left bent beam, with the red hub at the front.
-2. The pins go into the two upper holes of the short arm.
+1. Line up the top two holes of the short arm with the pins on the left bent beam.
+2. Press the unit on from the left, red hub forward.
 
 **NB**
 
-1. Trykk denne delen fast på den venstre vinklede bjelken, med det røde navet foran.
-2. Pinnene går inn i de to øverste hullene i den korte armen.
+1. Rett inn de to øverste hullene i den korte armen mot pinnene på den venstre vinklede bjelken.
+2. Trykk delen på fra venstre med det røde navet foran.
 
 **RU**
 
-1. Прикрепите этот узел к левой изогнутой балке, красной ступицей вперёд.
-2. Штифты входят в два верхних отверстия короткого плеча.
+1. Совместите два верхних отверстия короткого плеча со штифтами на левой изогнутой балке.
+2. Наденьте узел слева, красной ступицей вперёд.
 
 **DE**
 
-1. Drücke diese Gruppe an den linken Winkelbalken, mit der roten Nabe nach vorne.
-2. Die Stifte gehen in die zwei oberen Löcher des kurzen Arms.
+1. Richte die beiden oberen Löcher des kurzen Arms an den Stiften des linken Winkelbalkens aus.
+2. Drücke die Baugruppe von links auf die Stifte, mit der roten Nabe nach vorn.
 
 
 
@@ -1424,22 +1436,22 @@
 
 **EN**
 
-1. Push two black pins into the third white bent beam.
+1. Push two black pins into the third white bent beam from the side facing you.
 2. Use the second and fourth holes from the end of the long arm.
 
 **NB**
 
-1. Skyv to svarte pinner inn i den tredje hvite vinklede bjelken.
+1. Skyv to svarte pinner inn i den tredje hvite vinklede bjelken fra siden som vender mot deg.
 2. Bruk det andre og fjerde hullet fra enden av den lange armen.
 
 **RU**
 
-1. Вставьте два чёрных штифта в третью белую изогнутую балку.
+1. Вставьте со своей стороны два чёрных штифта в третью белую изогнутую балку.
 2. Используйте второе и четвёртое отверстия от конца длинного плеча.
 
 **DE**
 
-1. Stecke zwei schwarze Stifte in den dritten weißen Winkelbalken.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in den dritten weißen Winkelbalken.
 2. Nimm das zweite und vierte Loch vom Ende des langen Arms aus.
 
 32009-15 × 1 2780-0 × 2
@@ -1480,23 +1492,23 @@
 
 **EN**
 
-1. Press this unit onto the right bent beam.
-2. The pins go into the second and third holes of the short arm, counted from the top.
+1. Line up the second and third holes from the top of the short arm with the pins on the right bent beam.
+2. Press the unit on from the right.
 
 **NB**
 
-1. Trykk denne delen fast på den høyre vinklede bjelken.
-2. Pinnene går inn i det andre og tredje hullet i den korte armen, regnet ovenfra.
+1. Rett inn det andre og tredje hullet ovenfra i den korte armen mot pinnene på den høyre vinklede bjelken.
+2. Trykk delen på fra høyre.
 
 **RU**
 
-1. Прикрепите этот узел к правой изогнутой балке.
-2. Штифты входят во второе и третье отверстия короткого плеча, считая сверху.
+1. Совместите второе и третье отверстия сверху на коротком плече со штифтами на правой изогнутой балке.
+2. Наденьте узел справа.
 
 **DE**
 
-1. Drücke diese Gruppe an den rechten Winkelbalken.
-2. Die Stifte gehen in das zweite und dritte Loch des kurzen Arms, von oben gezählt.
+1. Richte das zweite und dritte Loch von oben am kurzen Arm an den Stiften des rechten Winkelbalkens aus.
+2. Drücke die Baugruppe von rechts auf die Stifte.
 
 
 
@@ -1562,29 +1574,33 @@
 
 ![58](../../../../../studio/guides/lessons/cad-tracked/endeavour-step-58.png)
 
-## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
 ### 59 / 62
 
 **EN**
 
-1. For a battery change, switch the EV3 off.
-2. Press the clips and unplug all four sensor leads from the brick.
+1. To charge the pack, use the socket below ports 1 to 4 without taking anything off.
+2. To replace the AA batteries, switch off the EV3.
+3. Press the clips and unplug all four sensor cables from the brick.
 
 **NB**
 
-1. Slå av EV3 før batteribytte.
-2. Trykk inn klipsene og trekk alle fire sensorkablene ut av klossen.
+1. Lad det oppladbare batteriet i kontakten under portene 1 til 4 uten å ta av noe.
+2. Slå av EV3 før du bytter AA-batteriene.
+3. Trykk inn klipsene og trekk alle fire sensorkablene ut av klossen.
 
 **RU**
 
-1. Перед заменой батареек выключите EV3.
-2. Нажмите на защёлки и выньте четыре кабеля датчиков из блока.
+1. Заряжайте аккумулятор через гнездо под портами 1–4, не разбирая робота.
+2. Для замены батареек AA выключите EV3.
+3. Нажмите на защёлки и выньте четыре кабеля датчиков из блока.
 
 **DE**
 
-1. Schalte den EV3 zum Batteriewechsel aus.
-2. Drücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein.
+1. Lade den Akku an der Buchse unter den Anschlüssen 1 bis 4, ohne etwas abzubauen.
+2. Schalte zum Wechseln der AA-Batterien den EV3 aus.
+3. Drücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein.
 
 
 
@@ -1620,22 +1636,22 @@
 
 **EN**
 
-1. Pull both white side braces outwards.
+1. Support the brick as you pull the two white side braces outwards.
 2. Keep the medium motor and gyro on their braces.
 
 **NB**
 
-1. Trekk begge de hvite sidestøttene utover.
+1. Støtt klossen mens du trekker begge de hvite sidestøttene utover.
 2. La mellomstor motor og gyrosensor sitte på støttene.
 
 **RU**
 
-1. Потяните обе белые боковые стойки в стороны.
+1. Придерживая блок, потяните обе белые боковые стойки в стороны.
 2. Оставьте средний мотор и гироскоп на стойках.
 
 **DE**
 
-1. Ziehe beide weißen Seitenstützen nach außen.
+1. Stütze den Stein und ziehe beide weißen Seitenstützen nach außen.
 2. Lass den mittleren Motor und den Gyrosensor an den Stützen.
 
 
@@ -1646,27 +1662,27 @@
 
 **EN**
 
-1. Lift the brick off and change the batteries.
-2. Repeat steps 40–42 to refit the brick and reconnect the drive and sensors.
-3. Press both braces back on, then reconnect A and 2.
+1. Lift the brick straight up and replace all 6 AA batteries.
+2. Refit the brick as in step 40, then press both braces back onto their pins.
+3. Reconnect in reverse order, motors (steps 42 and 53) then sensors (41 and 57).
 
 **NB**
 
-1. Løft av klossen og bytt batterier.
-2. Gjenta trinn 40–42 for å montere klossen og koble til drivmotorer og sensorer.
-3. Trykk begge støttene på plass og koble til A og 2 igjen.
+1. Løft klossen rett opp og bytt alle 6 AA-batteriene.
+2. Sett på klossen som i trinn 40 og trykk begge sidestøttene tilbake på pinnene.
+3. Koble til i omvendt rekkefølge, først motorene (trinn 42 og 53), så sensorene (41 og 57).
 
 **RU**
 
-1. Снимите блок и замените батарейки.
-2. Повторите шаги 40–42 для установки блока и подключения ведущих моторов и датчиков.
-3. Установите обе стойки и снова подключите A и 2.
+1. Поднимите блок прямо вверх и замените все 6 батареек AA.
+2. Установите блок, как на шаге 40, и наденьте обе стойки обратно на штифты.
+3. Подключите кабели в обратном порядке, сначала моторы (шаги 42 и 53), затем датчики (41 и 57).
 
 **DE**
 
-1. Hebe den Stein ab und wechsle die Batterien.
-2. Wiederhole die Schritte 40–42, um den EV3-Stein wieder aufzusetzen und die Antriebsmotoren und Sensoren anzuschließen.
-3. Drücke die Stützen wieder an und verbinde A und 2 erneut.
+1. Hebe den Stein gerade nach oben ab und wechsle alle 6 AA-Batterien.
+2. Setze den Stein wie in Schritt 40 auf und drücke die Seitenstützen wieder fest.
+3. Verbinde in umgekehrter Reihenfolge zuerst die Motoren (Schritte 42 und 53), dann die Sensoren (41 und 57).
 
 
 

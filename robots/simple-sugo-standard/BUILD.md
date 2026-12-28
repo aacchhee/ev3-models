@@ -24,25 +24,25 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Push two long blue pins into each motor, short end first.
+1. From the inside face of each motor, push in two long blue pins, short end first.
 2. Fit a short blue pin between them, cross end first.
 3. Press a white L-beam onto each set of pins.
 
 **NB**
 
-1. Skyv to lange blå pinner inn i hver motor med den korte enden først.
+1. Skyv to lange blå pinner inn fra innsiden av hver motor, med kortenden først.
 2. Sett en kort blå pinne mellom dem med kryssenden først.
 3. Trykk en hvit L-bjelke på pinnene på hver motor.
 
 **RU**
 
-1. Вставьте в каждый мотор по два длинных синих штифта коротким концом вперёд.
+1. С внутренней стороны каждого мотора вставьте два длинных синих штифта коротким концом вперёд.
 2. Между ними вставьте короткий синий штифт крестовым концом вперёд.
 3. Наденьте на штифты каждого мотора белую Г-образную балку.
 
 **DE**
 
-1. Stecke zwei lange blaue Stifte mit dem kurzen Ende in jeden Motor.
+1. Stecke von der Innenseite jedes Motors zwei lange blaue Stifte mit dem kurzen Ende zuerst ein.
 2. Setze dazwischen einen kurzen blauen Stift mit dem Kreuzende ein.
 3. Drücke an jedem Motor einen weißen L-Balken auf die Stifte.
 
@@ -52,19 +52,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Press both motors onto the EV3. The long arms of the L beams point forward, the same way as ports 1 to 4.
+1. Fit the rechargeable battery or six AAs and the lid.
+2. Press the two separate motors onto the EV3 with the long arms towards ports 1–4.
+3. Hold the motors steady until the beams in step 3 secure them.
 
 **NB**
 
-1. Trykk begge motorene på EV3-en. De lange armene på L-bjelkene peker fremover, samme vei som port 1 til 4.
+1. Sett inn det oppladbare batteriet eller seks AA-batterier med lokk.
+2. Trykk de to løse motorene på EV3 med de lange armene mot port 1–4.
+3. Hold motorene i ro til bjelkene i trinn 3 låser dem.
 
 **RU**
 
-1. Прижмите оба мотора к блоку EV3. Длинные плечи Г-образных балок смотрят вперёд, в сторону портов 1–4.
+1. Установите аккумулятор или шесть батареек AA с крышкой.
+2. Прижмите оба отдельных мотора к EV3 длинными плечами к портам 1–4.
+3. Придерживайте моторы, пока балки на шаге 3 не закрепят их.
 
 **DE**
 
-1. Drücke beide Motoren an den EV3. Die langen Arme der L-Balken zeigen nach vorn, in Richtung der Anschlüsse 1 bis 4.
+1. Setze den Akku oder sechs AA-Batterien mit Deckel ein.
+2. Drücke die beiden losen Motoren an den EV3, die langen Arme zu den Anschlüssen 1–4.
+3. Halte die Motoren fest, bis die Balken in Schritt 3 sie sichern.
 
 ### 3 / 39
 
@@ -98,21 +106,25 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 1. Build this wheel twice, both the same.
 2. Put the tyre on the rim.
+3. Keep both wheels separate until step 8.
 
 **NB**
 
 1. Bygg dette hjulet to ganger, begge likt.
 2. Sett dekket på felgen.
+3. Hold begge hjulene løse til trinn 8.
 
 **RU**
 
 1. Соберите два одинаковых колеса.
 2. Наденьте шину на обод.
+3. Собирайте колёса отдельно от робота до шага 8.
 
 **DE**
 
 1. Baue dieses Rad zweimal, beide gleich.
 2. Zieh den Reifen auf die Felge.
+3. Baue beide Räder bis Schritt 8 getrennt vom Roboter.
 
 ### 5 / 39
 
@@ -120,27 +132,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. On each rim, leave the two holes on the orange line empty.
-2. Put black pins in the four circled holes.
-3. Slide the 6-stud axle through the cross until the tip sits just inside the far rim edge.
+1. Leave the two holes on the orange line empty on both rims.
+2. From the side that will face the motor, push black pins into the four circled holes.
+3. From the same side, slide the 6-stud axle just short of the far rim edge.
 
 **NB**
 
-1. La de to hullene på den oransje linjen stå åpne på hver felg.
-2. Sett svarte pinner i de fire markerte hullene.
-3. Skyv akselen med lengde 6 gjennom krysset til enden ligger like innenfor motsatt felgkant.
+1. La hullene på den oransje linjen stå åpne på begge felgene.
+2. Skyv svarte pinner inn i de fire merkede hullene fra siden som skal vende mot motoren.
+3. Skyv akselen med lengde 6 inn fra samme side til like før motsatt felgkant.
 
 **RU**
 
-1. На каждом ободе оставьте два отверстия на оранжевой линии пустыми.
-2. В четыре отмеченных кружками отверстия вставьте чёрные штифты.
-3. Вставьте ось длиной 6 в крестовое отверстие так, чтобы конец немного не доходил до дальнего края обода.
+1. На обоих ободах оставьте свободными отверстия на оранжевой линии.
+2. Со стороны будущего крепления к мотору вставьте чёрные штифты в четыре отмеченных отверстия.
+3. С той же стороны вставьте ось длиной 6 почти до дальнего края обода.
 
 **DE**
 
-1. Lass an jeder Felge die beiden Löcher auf der orangen Linie frei.
-2. Stecke schwarze Stifte in die vier eingekreisten Löcher.
-3. Schiebe die 6er-Achse durch das Kreuz bis knapp vor den gegenüberliegenden Felgenrand.
+1. Lass an beiden Felgen die Löcher auf der orangen Linie frei.
+2. Stecke von der späteren Motorseite schwarze Stifte in die vier markierten Löcher.
+3. Schiebe die 6er-Achse von derselben Seite bis knapp vor den gegenüberliegenden Felgenrand.
 
 ### 6 / 39
 
@@ -176,22 +188,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. On each wheel, push two long blue pins through the free holes, long ends first.
+1. From the disc side of each wheel, push two long blue pins through the free holes, long end first.
 2. Leave one stud of each pin outside the disc.
 
 **NB**
 
-1. Skyv to lange blå pinner gjennom de ledige hullene på hvert hjul med den lange enden først.
+1. Skyv to lange blå pinner gjennom de ledige hullene fra skivesiden på hvert hjul, med langenden først.
 2. La én tapp av hver pinne stikke ut av skiven.
 
 **RU**
 
-1. На каждом колесе вставьте в свободные отверстия два длинных синих штифта длинным концом вперёд.
+1. Со стороны диска каждого колеса вставьте в свободные отверстия два длинных синих штифта длинным концом вперёд.
 2. Каждый штифт должен выступать над диском на один модуль.
 
 **DE**
 
-1. Stecke an jedem Rad zwei lange blaue Stifte mit dem langen Ende voran durch die freien Löcher.
+1. Stecke an jedem Rad von der Scheibenseite zwei lange blaue Stifte mit dem langen Ende zuerst durch die freien Löcher.
 2. Lass jeden Stift eine Noppe weit aus der Scheibe ragen.
 
 ### 8 / 39
@@ -228,27 +240,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. On the table, lay the red L-beams with short arms facing each other.
-2. Fit the four black pins and the two long blue pins (blue short ends down).
-3. Push the cross ends of the short blue pins into the end sockets.
+1. Lay the red L-beams with short arms facing each other.
+2. From above, insert four black pins and two long blue pins, short blue ends first.
+3. From above, push the short blue pins into the end sockets, cross end first.
 
 **NB**
 
-1. Legg de røde L-bjelkene på bordet med de korte armene mot hverandre.
-2. Sett i fire svarte og to lange blå pinner (kortenden ned på de blå).
-3. Skyv kryssendene på de korte blå pinnene ned i krysshullene.
+1. Legg de røde L-bjelkene med de korte armene mot hverandre.
+2. Sett inn fire svarte og to lange blå pinner ovenfra, de blå med kortenden først.
+3. Skyv de korte blå pinnene ned i endehullene med kryssenden først.
 
 **RU**
 
-1. Положите красные Г-образные балки на стол короткими плечами друг к другу.
-2. Вставьте четыре чёрных и два длинных синих штифта (синие коротким концом вниз).
-3. Короткие синие штифты вставьте крестовыми концами в крайние отверстия.
+1. Положите красные Г-образные балки короткими плечами друг к другу.
+2. Сверху вставьте четыре чёрных и два длинных синих штифта, синие коротким концом вперёд.
+3. Сверху вставьте короткие синие штифты в крайние отверстия крестовым концом вперёд.
 
 **DE**
 
-1. Lege die roten L-Balken mit den kurzen Armen zueinander auf den Tisch.
-2. Setze vier schwarze und zwei lange blaue Stifte ein (nur die blauen mit dem kurzen Ende nach unten).
-3. Stecke die kurzen blauen Stifte mit dem Kreuzende in die Kreuzlöcher.
+1. Lege die roten L-Balken mit den kurzen Armen zueinander hin.
+2. Stecke von oben vier schwarze und zwei lange blaue Stifte ein, die blauen mit dem kurzen Ende zuerst.
+3. Stecke die kurzen blauen Stifte von oben mit dem Kreuzende zuerst in die Endlöcher.
 
 ### 10 / 39
 
@@ -257,18 +269,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 **EN**
 
 1. Press a yellow 3-hole beam onto the blue pins on each side.
+2. Keep the two sides separate until step 11 joins them.
 
 **NB**
 
 1. Trykk en gul bjelke med 3 hull på de blå pinnene på hver side.
+2. Hold sidene fra hverandre til du kobler dem sammen i trinn 11.
 
 **RU**
 
 1. С каждой стороны наденьте на синие штифты жёлтую балку на 3 отверстия.
+2. Половинки пока лежат отдельно, их соединит балка на шаге 11.
 
 **DE**
 
 1. Drücke auf jeder Seite einen gelben 3-Loch-Balken auf die blauen Stifte.
+2. Die beiden Seiten bleiben getrennt, bis Schritt 11 sie verbindet.
 
 ### 11 / 39
 
@@ -277,18 +293,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 **EN**
 
 1. Press the grey 5-hole beam onto the two long blue pins.
+2. Keep the sides parallel until step 13 fixes them to the EV3.
 
 **NB**
 
 1. Trykk den grå bjelken med 5 hull på de to lange blå pinnene.
+2. Hold sidene parallelle til du fester dem på EV3 i trinn 13.
 
 **RU**
 
 1. Наденьте серую балку на 5 отверстий на два длинных синих штифта.
+2. Держите обе стороны параллельно до крепления к EV3 на шаге 13.
 
 **DE**
 
 1. Drücke den grauen 5-Loch-Balken auf die beiden langen blauen Stifte.
+2. Halte die Seiten parallel, bis du sie in Schritt 13 am EV3 befestigst.
 
 ### 12 / 39
 
@@ -348,22 +368,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. At the other end, under ports 1 to 4, push black pins into the two outer holes on each side.
+1. Under ports 1–4, push black pins up into the two outer holes on each side.
 2. Press the short arms of two white L beams onto them. The long arms point forward.
 
 **NB**
 
-1. I den andre enden, under port 1 til 4, skyver du svarte pinner inn i de to ytterste hullene på hver side.
+1. Under port 1–4 skyver du svarte pinner opp i de to ytterste hullene på hver side.
 2. Trykk de korte armene på to hvite L-bjelker på dem. De lange armene peker fremover.
 
 **RU**
 
-1. С другой стороны, под портами 1–4, вставьте чёрные штифты в два внешних отверстия с каждой стороны.
+1. Под портами 1–4 вставьте снизу чёрные штифты в два крайних отверстия с каждой стороны.
 2. Наденьте на них короткие плечи двух белых Г-образных балок. Длинные плечи смотрят вперёд.
 
 **DE**
 
-1. Stecke am anderen Ende, unter den Anschlüssen 1 bis 4, auf jeder Seite schwarze Stifte in die beiden äußeren Löcher.
+1. Stecke unter den Anschlüssen 1–4 schwarze Stifte von unten in die beiden äußeren Löcher jeder Seite.
 2. Drücke die kurzen Arme von zwei weißen L-Balken darauf. Die langen Arme zeigen nach vorn.
 
 ### 15 / 39
@@ -372,22 +392,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Build the front bar on the table. Push three black pins into each grey L beam.
+1. On the table, push three black pins into each grey L-beam from above.
 2. Press the white 15-hole beam onto the front pins with its second and fourth hole from each end.
 
 **NB**
 
-1. Bygg frontbjelken på bordet. Skyv tre svarte pinner inn i hver grå L-bjelke.
+1. Skyv tre svarte pinner ned i hver grå L-bjelke på bordet.
 2. Trykk den hvite bjelken med 15 hull på de fremste pinnene, med det andre og fjerde hullet fra hver ende.
 
 **RU**
 
-1. Соберите переднюю балку на столе. Вставьте по три чёрных штифта в каждую серую Г-образную балку.
+1. На столе вставьте сверху по три чёрных штифта в каждую серую Г-образную балку.
 2. Наденьте белую балку на 15 отверстий на передние штифты вторым и четвёртым отверстиями от каждого конца.
 
 **DE**
 
-1. Baue den Frontbalken auf dem Tisch. Stecke in jeden grauen L-Balken drei schwarze Stifte.
+1. Stecke auf dem Tisch von oben drei schwarze Stifte in jeden grauen L-Balken.
 2. Drücke den weißen 15-Loch-Balken mit dem zweiten und vierten Loch von jedem Ende auf die vorderen Stifte.
 
 ### 16 / 39
@@ -396,19 +416,23 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Turn the front bar over and pin a blue 3-hole beam under each grey beam. They catch the robot when it leans forward.
+1. Turn the bar over and push two black pins into each grey beam from the underside.
+2. Press the blue 3-hole beams onto the pins to catch the robot if it tips forward.
 
 **NB**
 
-1. Snu frontbjelken og fest en blå bjelke med 3 hull under hver grå bjelke. De støtter roboten når den vipper fremover.
+1. Snu stangen og skyv to svarte pinner inn fra undersiden av hver grå bjelke.
+2. Trykk de blå 3-hullsbjelkene på pinnene som støtte hvis roboten vipper fremover.
 
 **RU**
 
-1. Переверните переднюю балку и закрепите под каждой серой балкой синюю балку на 3 отверстия. Они поддерживают робота, когда он наклоняется вперёд.
+1. Переверните планку и вставьте по два чёрных штифта с нижней стороны каждой серой балки.
+2. Наденьте синие балки на 3 отверстия, чтобы робот не опрокинулся вперёд.
 
 **DE**
 
-1. Drehe den Frontbalken um und befestige unter jedem grauen Balken einen blauen 3-Loch-Balken. Sie stützen den Roboter, wenn er sich nach vorn neigt.
+1. Drehe die Stange um und stecke je zwei schwarze Stifte von der Unterseite in die grauen Balken.
+2. Drücke die blauen 3-Loch-Balken als Kippschutz auf die Stifte.
 
 ### 17 / 39
 
@@ -444,25 +468,25 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. By port 4, fit the black pin in the third hole from the front.
+1. By port 4, push a black pin in from the outside, third hole from the front.
 2. Fit the blue pin one hole ahead, short end first.
 3. Press the red L-beam onto both pins with its long arm down.
 
 **NB**
 
-1. Ved port 4 setter du den svarte pinnen i tredje hull forfra.
+1. Ved port 4 skyver du en svart pinne inn utenfra i det tredje hullet forfra.
 2. Sett den blå pinnen ett hull lenger frem, kortenden først.
 3. Trykk den røde L-bjelken på begge pinnene med den lange armen ned.
 
 **RU**
 
-1. Со стороны порта 4 вставьте чёрный штифт в третье отверстие спереди.
+1. У порта 4 вставьте чёрный штифт снаружи в третье отверстие спереди.
 2. На одно отверстие ближе к переду вставьте синий штифт коротким концом вперёд.
 3. Наденьте красную Г-образную балку на оба штифта длинным плечом вниз.
 
 **DE**
 
-1. Setze bei Anschluss 4 den schwarzen Stift ins dritte Loch von vorne.
+1. Stecke bei Anschluss 4 einen schwarzen Stift von außen ins dritte Loch von vorn.
 2. Stecke den blauen Stift mit dem kurzen Ende ins Loch davor.
 3. Drücke den roten L-Balken mit dem langen Arm nach unten auf beide Stifte.
 
@@ -472,27 +496,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Fit a black pin in the third hole from the top of the red beam.
-2. Insert the red axle into the cross below it.
-3. Press on the colour sensor, lens down.
+1. From the outside, push a black pin into the third hole down the red beam.
+2. From the same side, push the red axle halfway into the cross below.
+3. Press the colour sensor against the beam, lens down.
 
 **NB**
 
-1. Sett en svart pinne i det tredje hullet ovenfra på den røde bjelken.
-2. Sett den røde akselen i krysshullet under.
-3. Trykk fargesensoren på med linsen ned.
+1. Skyv en svart pinne inn utenfra i det tredje hullet ovenfra på den røde bjelken.
+2. Skyv den røde akselen halvveis inn i krysshullet nedenfor fra samme side.
+3. Trykk fargesensoren inn mot bjelken med linsen ned.
 
 **RU**
 
-1. Вставьте чёрный штифт в третье сверху отверстие красной балки.
-2. Вставьте красную ось в крестовое отверстие под ним.
-3. Наденьте датчик цвета линзой вниз.
+1. Снаружи вставьте чёрный штифт в третье сверху отверстие красной балки.
+2. С той же стороны вставьте красную ось наполовину в крестовое отверстие ниже.
+3. Прижмите датчик цвета к балке линзой вниз.
 
 **DE**
 
-1. Stecke einen schwarzen Stift in das dritte Loch des roten Balkens von oben.
-2. Setze die rote Achse in das Kreuzloch darunter.
-3. Drücke den Farbsensor mit der Linse nach unten an.
+1. Stecke von außen einen schwarzen Stift in das dritte Loch von oben am roten Balken.
+2. Schiebe die rote Achse von derselben Seite zur Hälfte ins Kreuzloch darunter.
+3. Drücke den Farbsensor mit der Linse nach unten an den Balken.
 
 ### 20 / 39
 
@@ -502,25 +526,25 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 1. Turn the distance sensor upside down.
 2. Align the cross holes of both blocks with the middle hole of the sensor.
-3. Slide the 3-stud axle through all three pieces until both ends are flush.
+3. From the left in the picture, slide the 3-stud axle through all three pieces, flush at both ends.
 
 **NB**
 
 1. Snu avstandssensoren opp ned.
 2. Rett inn krysshullene i begge klossene mot det midterste hullet i sensoren.
-3. Skyv akselen med lengde 3 gjennom alle tre delene til begge endene flukter med klossene.
+3. Skyv akselen med lengde 3 inn fra venstre på bildet til begge endene flukter med klossene.
 
 **RU**
 
 1. Переверните датчик расстояния.
 2. Совместите крестовые отверстия обоих блоков со средним отверстием датчика.
-3. Вставьте ось длиной 3 через все три детали вровень с краями блоков.
+3. Слева на рисунке вставьте ось длиной 3 через все три детали вровень с краями блоков.
 
 **DE**
 
 1. Drehe den Abstandssensor auf den Kopf.
 2. Richte die Kreuzlöcher beider Blöcke auf das mittlere Loch des Sensors aus.
-3. Schiebe die 3er-Achse bündig durch alle drei Teile.
+3. Schiebe die 3er-Achse im Bild von links durch alle drei Teile, bis beide Enden bündig sind.
 
 ### 21 / 39
 
@@ -572,19 +596,19 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. At the back, push two long blue pins into each side of the EV3, short end first.
+1. At the rear, push two long blue pins into each side of the EV3 from outside, short end first.
 
 **NB**
 
-1. Bak skyver du to lange blå pinner inn i hver side av EV3-en, med den korte enden først.
+1. Bak på EV3 skyver du to lange blå pinner inn utenfra på hver side, med kortenden først.
 
 **RU**
 
-1. Сзади вставьте с каждой стороны EV3 по два длинных синих штифта коротким концом вперёд.
+1. Сзади по обеим сторонам EV3 вставьте снаружи по два длинных синих штифта коротким концом вперёд.
 
 **DE**
 
-1. Stecke hinten in jede Seite des EV3 zwei lange blaue Stifte, das kurze Ende voran.
+1. Stecke hinten auf jeder Seite des EV3 zwei lange blaue Stifte von außen mit dem kurzen Ende zuerst ein.
 
 ### 24 / 39
 
@@ -592,22 +616,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. By port A, fit two black pins directly ahead of the upper blue pin.
+1. By port A, push two black pins in from outside just ahead of the upper blue pin.
 2. Press the first three holes of the grey 13-hole beam over these three pins, long end pointing back.
 
 **NB**
 
-1. Ved port A setter du to svarte pinner rett foran den øverste blå pinnen.
+1. Ved port A skyver du to svarte pinner inn utenfra rett foran den øverste blå pinnen.
 2. Trykk de tre første hullene i den grå bjelken med 13 hull på disse pinnene med langsiden bakover.
 
 **RU**
 
-1. Со стороны порта A вставьте два чёрных штифта прямо перед верхним синим.
+1. У порта A вставьте снаружи два чёрных штифта прямо перед верхним синим.
 2. Наденьте серую балку на 13 отверстий первыми тремя отверстиями на эти штифты, длинным концом назад.
 
 **DE**
 
-1. Stecke bei Anschluss A zwei schwarze Stifte direkt vor den oberen blauen Stift.
+1. Stecke bei Anschluss A zwei schwarze Stifte von außen direkt vor dem oberen blauen Stift ein.
 2. Drücke die ersten drei Löcher des grauen 13-Loch-Balkens auf diese Stifte, das lange Ende nach hinten.
 
 ### 25 / 39
@@ -616,27 +640,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Plug a 35 cm cable into each drive motor.
-2. Thread each plug down between the white beams, over the rear beam, then between the rear tabs and blue pins.
-3. From behind, connect left to B and right to C under the 13-hole beam.
+1. Plug a 35 cm cable into each motor, latches forward.
+2. Feed the ends between the white beams and under the rear beam, then tuck the cables between rear tabs and blue pins.
+3. From behind, connect left to B and right to C, latches up.
 
 **NB**
 
-1. Sett en 35 cm kabel i hver drivmotor.
-2. Tre pluggene ned mellom de hvite bjelkene, over bakbjelken og så mellom de bakre festene og de blå pinnene.
-3. Sett bakfra går venstre kabel til B og høyre under bjelken med 13 hull til C.
+1. Koble en 35 cm kabel til hver motor med låsen fremover.
+2. Før endene mellom de hvite bjelkene og under den bakerste, og legg kablene mellom festene bak og de blå pinnene.
+3. Sett bakfra går venstre til B og høyre til C, med låsene opp.
 
 **RU**
 
-1. Вставьте в каждый приводной мотор кабель длиной 35 см.
-2. Проденьте штекеры вниз между белыми балками, над задней балкой, а затем между задними выступами и синими штифтами.
-3. Вид сзади. Левый мотор подключите к B, правый — к C под балкой на 13 отверстий.
+1. Подключите к моторам кабели 35 см защёлками вперёд.
+2. Проведите концы между белыми балками и под задней балкой, затем уложите кабели между задними выступами и синими штифтами.
+3. Если смотреть сзади, подключите левый кабель к B, правый к C, защёлками вверх.
 
 **DE**
 
-1. Stecke in jeden Antriebsmotor ein 35-cm-Kabel.
-2. Fädle die Stecker zwischen den weißen Balken nach unten, über den hinteren Balken und dann zwischen die hinteren Laschen und blauen Stifte.
-3. Von hinten gesehen kommt der linke Motor an B und der rechte unter dem 13er-Balken hindurch an C.
+1. Stecke je ein 35-cm-Kabel mit der Rastnase nach vorn in jeden Motor.
+2. Führe die Enden zwischen den weißen Balken unter dem hinteren durch und lege die Kabel zwischen Laschen und blaue Stifte.
+3. Von hinten gesehen links an B, rechts an C, Rastnasen oben.
 
 ### 26 / 39
 
@@ -668,27 +692,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. For every build, fit a black pin on each side of the medium motor’s red hub.
-2. From inside, press them into the first and third holes from the rear of the long beam.
-3. Check that the steel ball rests on the table.
+1. From inside, push two black pins into holes 1 and 3 of the beam, counting from the rear.
+2. Even without the flag, press the motor onto the pins with the red hub between them.
+3. Support the motor until step 30 braces it.
 
 **NB**
 
-1. I alle varianter setter du en svart pinne på hver side av det røde navet på den mellomstore motoren.
-2. Trykk pinnene inn fra innsiden i første og tredje hull bakfra på den lange bjelken.
-3. Sjekk at stålkulen hviler på bordet.
+1. Skyv to svarte pinner innenfra inn i hull 1 og 3 på bjelken, telt bakfra.
+2. Også uten flagg skal du trykke motoren på pinnene med det røde navet mellom dem.
+3. Støtt motoren til trinn 30 sikrer den.
 
 **RU**
 
-1. Для всех вариантов вставьте по чёрному штифту с обеих сторон красной ступицы среднего мотора.
-2. Вставьте их изнутри в первое и третье отверстия длинной балки, считая сзади.
-3. Проверьте, что стальной шарик опирается на стол.
+1. Изнутри вставьте два чёрных штифта в первое и третье отверстия балки, считая сзади.
+2. Даже без флага насадите мотор на штифты так, чтобы красная ступица оказалась между ними.
+3. Придерживайте мотор до установки опоры на шаге 30.
 
 **DE**
 
-1. Setze bei jeder Variante je einen schwarzen Stift neben die rote Nabe des mittleren Motors.
-2. Drücke beide von innen ins erste und dritte Loch des langen Balkens, von hinten gezählt.
-3. Prüfe, ob die Stahlkugel auf dem Tisch aufliegt.
+1. Drücke zwei schwarze Stifte von innen in Loch 1 und 3 des Balkens, von hinten gezählt.
+2. Drücke den Motor auch ohne Flagge auf die Stifte, mit der roten Nabe dazwischen.
+3. Stütze den Motor bis zur Befestigung in Schritt 30.
 
 ### 28 / 39
 
@@ -696,27 +720,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. By port A, put a black pin in the free rear hole of the yellow beam.
-2. Press the round hole of the black 2-hole beam onto it.
-3. Swing the cross hole towards the motor.
+1. By port A, push a black pin down into the free rear hole of the yellow beam.
+2. Press the black beam onto it by the round hole.
+3. Swing the free end towards the motor until step 30 locks it.
 
 **NB**
 
-1. Ved port A setter du en svart pinne i det ledige hullet bakerst på den gule bjelken.
-2. Trykk det runde hullet i den svarte bjelken med 2 hull på pinnen.
-3. Drei krysshullet mot motoren.
+1. Ved port A skyver du en svart pinne ned i det ledige bakre hullet på den gule bjelken.
+2. Trykk den svarte bjelken på med det runde hullet.
+3. Sving den løse enden mot motoren og fest den i trinn 30.
 
 **RU**
 
-1. Со стороны порта A вставьте чёрный штифт в свободное заднее отверстие жёлтой балки.
-2. Наденьте чёрную балку на 2 отверстия круглым отверстием на штифт.
-3. Поверните крестовое отверстие к мотору.
+1. У порта A вставьте сверху чёрный штифт в свободное заднее отверстие жёлтой балки.
+2. Наденьте на него чёрную балку круглым отверстием.
+3. Поверните свободный конец к мотору, его закрепит ось на шаге 30.
 
 **DE**
 
-1. Stecke bei Anschluss A einen schwarzen Stift in das freie hintere Loch des gelben Balkens.
-2. Drücke den schwarzen 2-Loch-Balken mit dem runden Loch auf den Stift.
-3. Drehe das Kreuzloch zum Motor.
+1. Stecke bei Anschluss A einen schwarzen Stift von oben ins freie hintere Loch des gelben Balkens.
+2. Drücke das runde Loch des schwarzen Balkens auf den Stift.
+3. Schwenke das lose Ende zum Motor, Schritt 30 sichert es.
 
 ### 29 / 39
 
@@ -724,27 +748,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. From behind, lift B to the left (chassis and cables hidden in main view).
-2. Push the pin into the round motor hole farthest from the long beam.
-3. Slide the block in from the right under C, round hole onto pin, crosses vertical.
+1. From the EV3 side, push the pin into the motor hole farthest from the long beam.
+2. Seen from behind, slide the block from the right under C just above the black beam.
+3. Press its round hole onto the pin, cross hole vertical.
 
 **NB**
 
-1. Løft B mot venstre sett bakfra (understell og kabler er skjult i hovedbildet).
-2. Sett pinnen i motorens rundhull lengst fra den lange bjelken.
-3. Skyv klossen inn fra høyre under C, med rundhullet på pinnen og krysshullene over hverandre.
+1. Skyv pinnen fra EV3-siden inn i motorhullet lengst fra den lange bjelken.
+2. Sett bakfra skyver du klossen fra høyre under C like over den svarte bjelken.
+3. Trykk rundhullet på pinnen med krysshullet loddrett.
 
 **RU**
 
-1. Сзади приподнимите кабель B влево (на основном рисунке шасси и кабели скрыты).
-2. Вставьте штифт в круглое отверстие мотора, самое дальнее от длинной балки.
-3. Справа под кабелем C наденьте деталь круглым отверстием на штифт, крестовые отверстия одно над другим.
+1. Со стороны EV3 вставьте штифт в дальнее от длинной балки отверстие мотора.
+2. Если смотреть сзади, введите блок справа под кабелем C прямо над чёрной балкой.
+3. Наденьте блок круглым отверстием на штифт, направив крестовое отверстие вертикально.
 
 **DE**
 
-1. Hebe B von hinten gesehen nach links (Fahrgestell und Kabel im Hauptbild ausgeblendet).
-2. Stecke den Stift ins runde Motorloch am weitesten vom langen Balken.
-3. Schiebe den Block von rechts unter C, das Rundloch auf den Stift und die Kreuzlöcher übereinander.
+1. Stecke den Stift von der EV3-Seite ins Motorloch am weitesten vom langen Balken.
+2. Schiebe von hinten gesehen den Block von rechts unter C knapp über den schwarzen Balken.
+3. Drücke das Rundloch auf den Stift, das Kreuzloch senkrecht.
 
 ### 30 / 39
 
@@ -754,25 +778,25 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 1. Push the 3-stud axle down through the grey block and black beam.
 2. Leave one stud above the grey block.
-3. Put B back as in step 25, clear of the ball and support.
+3. Keep B and C clear of the support and check that the ball rests on the table.
 
 **NB**
 
 1. Skyv akselen med lengde 3 ned gjennom den grå klossen og den svarte bjelken.
-2. La én tapp stikke opp over den grå klossen.
-3. Legg kabel B tilbake som i trinn 25, unna kulen og støtten.
+2. La én tapp stikke opp over klossen.
+3. Hold B og C unna støtten og sjekk at kula hviler på bordet.
 
 **RU**
 
 1. Вставьте ось длиной 3 сверху через серый блок и чёрную балку.
-2. Над серым блоком оставьте один модуль оси.
-3. Верните кабель B на место, как в шаге 25, подальше от шарика и опоры.
+2. Оставьте над блоком одно деление оси.
+3. Убедитесь, что кабели B и C не зажаты опорой, а шар касается стола.
 
 **DE**
 
 1. Schiebe die 3er-Achse von oben durch den grauen Block und den schwarzen Balken.
 2. Lass oben eine Noppe herausragen.
-3. Lege Kabel B wie in Schritt 25 zurück, weg von Kugel und Stütze.
+3. Halte B und C von der Stütze fern und prüfe, ob die Kugel auf dem Tisch ruht.
 
 ### 31 / 39
 
@@ -810,23 +834,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Without a second colour sensor from another set, finish here or go to step 35 for the flag.
-2. By port 1, mirror the red bracket from step 18 with the blue pin in front.
+1. Without a second colour sensor, stop or skip to step 35.
+2. By port 1, insert the pins from outside, counting from the front: black in hole 3, blue in hole 2, short end first.
+3. Fit the bracket as in step 18.
 
 **NB**
 
-1. Uten en ekstra fargesensor fra et annet sett kan du avslutte her eller gå til trinn 35 for flagget.
-2. Speilvend den røde braketten fra trinn 18 ved port 1 med den blå pinnen foran.
+1. Uten en ekstra fargesensor kan du stoppe eller gå til trinn 35.
+2. Ved port 1 setter du pinnene inn utenfra, regnet forfra: svart i hull 3, blå i hull 2 med kortenden først.
+3. Trykk på vinkelen som i trinn 18.
 
 **RU**
 
-1. Без второго датчика цвета из другого набора закончите сборку или перейдите к шагу 35 для флага.
-2. Со стороны порта 1 установите красный кронштейн зеркально шагу 18, синим штифтом спереди.
+1. Если второго датчика цвета нет, закончите здесь или перейдите к шагу 35.
+2. У порта 1 вставьте снаружи чёрный штифт в третье отверстие спереди, синий во второе коротким концом вперёд.
+3. Прижмите уголок, как на шаге 18.
 
 **DE**
 
-1. Ohne zweiten Farbsensor aus einem anderen Set bist du fertig oder kannst bei Schritt 35 die Flagge bauen.
-2. Montiere die rote Halterung aus Schritt 18 spiegelbildlich bei Anschluss 1 mit dem blauen Stift vorn.
+1. Ohne zweiten Farbsensor bist du fertig oder gehst zu Schritt 35.
+2. Stecke bei Anschluss 1 von außen Schwarz in Loch 3 von vorn und Blau mit dem kurzen Ende zuerst in Loch 2.
+3. Montiere den Winkel wie in Schritt 18.
 
 ### 33 / 39
 
@@ -834,22 +862,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. As in step 19, fit the black pin above the short red axle.
+1. From outside, push in the black pin and slide the short red axle halfway into the cross below, as in step 19.
 2. Press on the second colour sensor, lens down.
 
 **NB**
 
-1. Sett den svarte pinnen over den korte røde akselen som i trinn 19.
+1. Skyv inn den svarte pinnen utenfra og den korte røde akselen halvveis inn i krysshullet nedenfor, som i trinn 19.
 2. Trykk den andre fargesensoren på med linsen ned.
 
 **RU**
 
-1. Как в шаге 19, установите чёрный штифт над короткой красной осью.
+1. Снаружи вставьте чёрный штифт и введите короткую красную ось наполовину в крестовое отверстие ниже, как на шаге 19.
 2. Наденьте второй датчик цвета линзой вниз.
 
 **DE**
 
-1. Setze wie in Schritt 19 den schwarzen Stift über der kurzen roten Achse ein.
+1. Stecke von außen den schwarzen Stift ein und schiebe die kurze rote Achse zur Hälfte ins Kreuzloch darunter wie in Schritt 19.
 2. Drücke den zweiten Farbsensor mit der Linse nach unten an.
 
 ### 34 / 39
@@ -865,7 +893,7 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 **NB**
 
 1. Sett en 25 cm kabel i den andre fargesensoren.
-2. Tre den frie pluggen over den fremre bjelken og ned gjennom rammen. Sett den så i port 1.
+2. Før pluggen over den fremre bjelken og ned gjennom rammen til port 1.
 3. Hold linsen fri og sjekk at kula fortsatt berører bordet.
 
 **RU**
@@ -888,27 +916,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. After step 31 or 34, leave any second sensor in place (hidden in flag drawings).
-2. Put black pins in holes 1 and 3 of the white 15-hole beam.
-3. Press a grey 5-hole beam onto each pin by its end hole.
+1. Leave any second sensor fitted after step 34 (hidden here).
+2. From inside, push black pins into holes 1 and 3 from the top of the white beam.
+3. Fit the grey beams by their end holes and hold parallel for step 36.
 
 **NB**
 
-1. Etter trinn 31 eller 34 kan sensor nummer to bli sittende på selv om den ikke vises her.
-2. Sett svarte pinner i hull 1 og 3 på den hvite 15-hullsbjelken.
-3. Trykk endehullet i en grå 5-hullsbjelke på hver pinne.
+1. La en eventuell ekstra sensor sitte etter trinn 34 (skjult her).
+2. Skyv svarte pinner innenfra inn i hull 1 og 3 ovenfra på den hvite bjelken.
+3. Fest de grå bjelkene i endehullene og hold dem parallelle til trinn 36.
 
 **RU**
 
-1. После шага 31 или 34 оставьте второй датчик на месте, если он установлен (на рисунках флага его нет).
-2. Вставьте чёрные штифты в отверстия 1 и 3 белой балки на 15 отверстий.
-3. Наденьте на каждый штифт серую балку на 5 отверстий крайним отверстием.
+1. После шага 34 оставьте второй датчик на месте, если он есть (здесь скрыт).
+2. Изнутри вставьте чёрные штифты в первое и третье отверстия белой балки сверху.
+3. Наденьте серые балки крайними отверстиями и держите параллельно до шага 36.
 
 **DE**
 
-1. Lass nach Schritt 31 oder 34 den zweiten Sensor montiert, wenn vorhanden (auf den Flaggenbildern ausgeblendet).
-2. Stecke schwarze Stifte in Loch 1 und 3 des weißen 15-Loch-Balkens.
-3. Drücke auf jeden Stift das Endloch eines grauen 5-Loch-Balkens.
+1. Lass nach Schritt 34 den zweiten Sensor montiert, falls vorhanden (hier ausgeblendet).
+2. Stecke von innen schwarze Stifte in Loch 1 und 3 des weißen Balkens von oben.
+3. Setze die grauen Balken mit den Endlöchern auf und halte sie bis Schritt 36 parallel.
 
 ### 36 / 39
 
@@ -916,22 +944,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Push eight light grey pins into the free holes of the two grey beams.
+1. From the white beam side, push eight light grey pins into the free holes of the grey beams.
 2. Press on the 3-hole beams with their end holes: red next to the white beam, then yellow, green and blue.
 
 **NB**
 
-1. Skyv åtte lysegrå pinner inn i de ledige hullene i de to grå bjelkene.
+1. Fra siden med den hvite bjelken skyver du åtte lysegrå pinner inn i de ledige hullene i de grå bjelkene.
 2. Trykk på bjelkene med 3 hull med endehullene: rød ved den hvite bjelken, så gul, grønn og blå.
 
 **RU**
 
-1. Вставьте восемь светло-серых штифтов в свободные отверстия двух серых балок.
+1. Со стороны белой балки вставьте восемь светло-серых штифтов в свободные отверстия серых балок.
 2. Наденьте балки на 3 отверстия крайними отверстиями: красную рядом с белой балкой, затем жёлтую, зелёную и синюю.
 
 **DE**
 
-1. Stecke acht hellgraue Stifte in die freien Löcher der beiden grauen Balken.
+1. Stecke von der Seite des weißen Balkens acht hellgraue Stifte in die freien Löcher der grauen Balken.
 2. Drücke die 3-Loch-Balken mit den Endlöchern darauf: Rot neben den weißen Balken, dann Gelb, Grün und Blau.
 
 ### 37 / 39
@@ -940,27 +968,27 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 
 **EN**
 
-1. Push the 5-stud axle through the long beam fully into the red motor hub.
-2. Slide the black 2-hole beam onto the axle by its cross hole.
-3. Turn the round hole upwards and fit a black pin.
+1. From outside, push the 5-stud axle through the long beam fully into the red hub.
+2. Slide the black beam onto the axle by its cross hole up to the long beam.
+3. Turn the round hole up and insert a black pin from outside.
 
 **NB**
 
-1. Skyv akselen med lengde 5 gjennom den lange bjelken og helt inn i det røde motornavet.
-2. Skyv den svarte bjelken med 2 hull på akselen med krysshullet.
-3. Drei det runde hullet opp og sett i en svart pinne.
+1. Skyv akselen med lengde 5 utenfra gjennom den lange bjelken og helt inn i det røde navet.
+2. Skyv den svarte bjelken inn på akselen med krysshullet helt til den lange bjelken.
+3. Drei rundhullet opp og sett inn en svart pinne utenfra.
 
 **RU**
 
-1. Вставьте ось длиной 5 через длинную балку до упора в красную ступицу мотора.
-2. Наденьте чёрную балку на 2 отверстия крестовым отверстием на ось.
-3. Поверните круглое отверстие вверх и вставьте чёрный штифт.
+1. Снаружи вставьте ось длиной 5 через длинную балку до упора в красную ступицу.
+2. Надвиньте чёрную балку крестовым отверстием по оси до длинной балки.
+3. Поверните круглое отверстие вверх и вставьте чёрный штифт снаружи.
 
 **DE**
 
-1. Schiebe die 5er-Achse durch den langen Balken bis zum Anschlag in die rote Motornabe.
-2. Stecke den schwarzen 2-Loch-Balken mit dem Kreuzloch auf die Achse.
-3. Drehe das runde Loch nach oben und setze einen schwarzen Stift ein.
+1. Schiebe die 5er-Achse von außen durch den langen Balken ganz in die rote Nabe.
+2. Schiebe den schwarzen Balken mit dem Kreuzloch bis an den langen Balken.
+3. Drehe das runde Loch nach oben und stecke von außen einen schwarzen Stift ein.
 
 ### 38 / 39
 
@@ -969,22 +997,22 @@ Ein EV3 Education Basis-Set (45544) reicht für den Roboter mit Flagge. Nur für
 **EN**
 
 1. Slide the flag onto the axle and the black pin with the two lowest holes of the white beam. The coloured beams face outwards and point to the back.
-2. Push a grey bush onto the end of the axle.
+2. Push the grey bush against the white beam, flush with the axle tip.
 
 **NB**
 
 1. Skyv flagget inn på akselen og den svarte pinnen med de to nederste hullene i den hvite bjelken. De fargede bjelkene vender utover og peker bakover.
-2. Skyv en grå hylse inn på enden av akselen.
+2. Skyv den grå hylsen inn til den hvite bjelken så akselenden flukter med hylsen.
 
 **RU**
 
 1. Наденьте флаг на ось и чёрный штифт двумя нижними отверстиями белой балки. Цветные балки смотрят наружу и назад.
-2. Наденьте на конец оси серую втулку.
+2. Надвиньте серую втулку до белой балки, чтобы конец оси был вровень со втулкой.
 
 **DE**
 
 1. Schiebe die Flagge mit den beiden untersten Löchern des weißen Balkens auf die Achse und den schwarzen Stift. Die farbigen Balken zeigen nach außen und nach hinten.
-2. Schiebe eine graue Buchse auf das Achsende.
+2. Schiebe die graue Buchse bis an den weißen Balken, sodass die Achse bündig mit der Buchse abschließt.
 
 ### 39 / 39
 

@@ -20,6 +20,7 @@
         "4": "ultrasonic"
       },
       "optional": "A24",
+      "fitted": "A24",
       "drive": [
         "B",
         "C"

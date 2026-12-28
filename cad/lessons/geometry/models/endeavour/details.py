@@ -6,6 +6,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import buildsteps as sheets
+import ribbon
 from sight import scene, unit
 
 
@@ -59,47 +60,42 @@ def section(library, parts, detail):
     return sheets.framed(np.asarray(image.resize((512, image.height//2), Image.Resampling.LANCZOS)))
 
 
-def tube(path):
-    """A slim round guide to the centre line of a flexible cable, in LDraw units."""
-    points = np.array(path, float)
-    sides = np.linspace(0, 2*np.pi, 12, endpoint=False)
-    segments = np.diff(points, axis=0)
-    tangents = segments/np.linalg.norm(segments, axis=1)[:, None]
-    knots = np.vstack([tangents[0], tangents[:-1]+tangents[1:], tangents[-1]])
-    previous = None
-    u = np.eye(3)[np.argmin(np.abs(knots[0]))]
-    for position, direction in zip(points, knots, strict=True):
-        v = unit(np.cross(direction, u))
-        u = unit(np.cross(v, direction))
-        ring = position+3*(np.outer(np.cos(sides), u)+np.outer(np.sin(sides), v))
-        if previous is not None:
-            for j in range(len(ring)):
-                vertices = [previous[j-1], previous[j], ring[j], ring[j-1]]
-                yield "4 16 " + " ".join(f"{x:.3f}" for x in np.ravel(vertices))
-        previous = ring
+def lead(route, parts):
+    """Centreline, cross-sections and plug poses of a flat cable. Without a port the second plug still lies loose."""
+    def pose(where):
+        _, _, at, turn = sheets.plug(parts, where)
+        return np.block([[np.reshape(turn, (3, 3)), np.reshape(at, (3, 1))], [np.zeros((1, 3)), 1]])
+
+    far = pose("1:"+route["port"]) if "port" in route else ribbon.loose(np.array(route["points"]), [0, -1, 0])
+    plugs = [pose(route["device"]), far]
+    return *ribbon.cable(route["points"], *plugs, route["flat"]), plugs
 
 
-def cable_source(source, routes):
-    """Keep construction lines in the scratch rendering file, outside the library."""
+def cable_source(source, routes, parts):
+    """Keep the cables in the scratch rendering file, outside the library."""
     data = json.loads(source.read_text())
     for key, route in routes.items():
-        points = route["points"]
-        data[key+".dat"] = list(tube(points))
-        if n := route.get("beforeBrick"):
-            data[key+"-start.dat"] = list(tube(points[:n]))
+        _, rings, _ = lead(route, parts)
+        data[key+".dat"] = list(ribbon.quads(rings))
     source.write_text(json.dumps(data))
 
 
-def wires(routes, before_brick=False):
-    suffix = "-start" if before_brick else ""
-    return [[key+suffix, 0] for key in routes]
+def wires(names, routes, parts):
+    """The cables without their seated plugs, but with a plug that is still loose."""
+    rows = [[key, 0] for key in names]
+    for key in names:
+        if "port" not in routes[key]:
+            *_, (_, plug) = lead(routes[key], parts)
+            rows.append(["933c01", 0, plug[:3, 3].tolist(), plug[:3, :3].ravel().tolist()])
+    return rows
 
 
 def covers(book, parts, source, output):
     rows = [parts[k-1] for k in book["cover"]["refs"]]
-    for lead in book["routes"].values():
-        rows += [sheets.plug(parts, end) for end in [lead["device"], "1:"+lead["port"]]]
-    rows += wires(book["routes"])
+    fitted = [key for key, route in book["routes"].items() if "port" in route]
+    for route in map(book["routes"].get, fitted):
+        rows += [sheets.plug(parts, end) for end in [route["device"], "1:"+route["port"]]]
+    rows += wires(fitted, book["routes"], parts)
     script = """
     process.env.EV3_CAD_SOURCE=process.argv[1];
     const {render}=require(process.argv[2]);
@@ -111,19 +107,22 @@ def covers(book, parts, source, output):
                     str(output)], input=json.dumps([rows, book["cover"]]), text=True, check=True)
 
 
-def routing(jobs, plan, folder, source):
+def routing(jobs, plan, folder, source, cables, parts):
     """Seated frame, lead runs before fitting the EV3, external leads and final view."""
     tasks, panels = [], []
     for n, file, eye, rows, before, new, *_ in jobs:
         step = plan[n-1]
         if step["id"] == "final-check":
-            tasks.append([str(folder/file), eye, rows+wires(step["routes"]), 0, False, [], False, [], None, 1200])
+            tasks.append([str(folder/file), eye, rows+wires(step["routes"], cables, parts), 0, False, [], False, [], None, 1200])
         elif view := step.get("detailEye"):
             if routes := step.get("routes"):
-                # These rows have the plugs in their seats. Only show the wires
-                # up to the free ends before the brick has been lowered onto them.
-                before_brick = step["id"] in ("sensor-leads", "drive-leads")
-                rows = rows+wires(routes, before_brick)
+                # These rows have the plugs in their seats. Before the brick is lowered onto the cables
+                # their routes end in a loose plug.
+                # Cables from earlier steps are faded like the other parts.
+                earlier = {r for row in plan[:n-1] for r in row.get("routes", [])}
+                old = wires([r for r in routes if r in earlier], cables, parts)
+                rows = old+rows+wires([r for r in routes if r not in earlier], cables, parts)
+                before += len(old)
             detail = folder/file.replace(".png", "-detail.png")
             tasks.append([str(detail), view, rows, before, True, [], False, [], None, 710])
             panels.append((folder/file, detail))

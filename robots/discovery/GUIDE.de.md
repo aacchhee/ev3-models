@@ -12,15 +12,27 @@ Ein Set 45544 reicht für die Basis und die Variante mit Abstandssensor.
 Für zwei Farbsensoren brauchst du einen weiteren Sensor (95650) aus einem zweiten Set 45544 oder 31313.
 Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührungssensor oder der linke Farbsensor.
 
+## 0 · Überblick
+
 - **Einfach** · Schließe den linken Fahrmotor an B und den rechten an C an. Lass alle anderen Anschlüsse frei.
+
+  ![Einfach](../../studio/guides/lessons/cad-covers/discovery.png)
+
 - **Misst Abstand** · Montiere den Ultraschallsensor in der Mitte und schließe ihn an Eingang 4 an.
+
+  ![Misst Abstand](../../studio/guides/lessons/cad-covers/discovery-range.png)
+
 - **Zwei Farbsensoren** · Richte beide Linsen nach unten. Verbinde links mit 1 und rechts mit 3. Ziehe den Stecker des Berührungssensors ab.
+
+  ![Zwei Farbsensoren](../../studio/guides/lessons/cad-covers/discovery-dual.png)
+
 
 - [1 · Motorrahmen und Kugelrolle](#schritt-1)
 - [25 · Stein und Räder](#schritt-25)
 - [56 · Vorderes Werkzeug und Berührungssensor](#schritt-56)
 - [81 · Gyrosensor und Frontsensoren](#schritt-81)
 - [106 · Abschlusskontrolle](#schritt-106)
+- [109 · Batterien wechseln](#schritt-109)
 
 ## Motorrahmen und Kugelrolle
 
@@ -748,25 +760,29 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 
 ### Schritt 77
 
-<img src="trays/touch-plug.png" alt="1× 25 cm" width="106">
+<img src="trays/touch-plug.png" alt="2× 2780, 1× 25 cm" width="212">
 
-1. Stecke vor der Montage ein 25 cm langes Kabel in den Berührungssensor.
+1. Schiebe von der Seite mit dem Knopf je einen schwarzen Stift in die runde Öffnung jedes grauen Verbinders.
+2. Stecke ein 25 cm langes Kabel hinten in den Berührungssensor.
+
+![Schritt 77](../../studio/guides/lessons/cad/discovery-77-d1.png)
 
 ![Schritt 77](../../studio/guides/lessons/cad/discovery-77.png)
 
 ### Schritt 78
 
-1. Senke beide Verbinder in die Öffnung des Rahmens.
-2. Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn.
-3. Führe den freien Stecker auf der USB-Seite heraus.
+1. Senke den Berührungssensor in die Öffnung des Rahmens, mit dem Knopf nach vorn.
+2. Halte beide Stifte direkt hinter dem vorderen Steg, auf Höhe seiner Löcher.
+3. Halte die Kabel B und C zurück und führe den freien Stecker auf der USB-Seite heraus.
+
+![Schritt 78](../../studio/guides/lessons/cad/discovery-78-d1.png)
 
 ![Schritt 78](../../studio/guides/lessons/cad/discovery-78.png)
 
 ### Schritt 79
 
-<img src="trays/touch-pins.png" alt="2× 2780" width="106">
-
-1. Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder.
+1. Schiebe den Berührungssensor nach vorn. Beide Stifte gehen von hinten in den vorderen Steg.
+2. Halte an, wenn die Enden der Stifte mit der Vorderseite des Stegs abschließen.
 
 ![Schritt 79](../../studio/guides/lessons/cad/discovery-79-d1.png)
 
@@ -875,6 +891,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 <img src="trays/range-plug.png" alt="1× 50 cm" width="106">
 
 1. Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.
+2. Der Clip am Stecker zeigt von den beiden Stiften weg.
 
 ![Schritt 91](../../studio/guides/lessons/cad/discovery-91.png)
 
@@ -1035,3 +1052,59 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 3. Verwende zum Fahren 56 mm Raddurchmesser und etwa 118 mm Spurweite.
 
 ![Schritt 108](../../studio/guides/lessons/cad/discovery-108.png)
+
+## Batterien wechseln
+
+### Schritt 109
+
+1. Lade den Akku am fertigen Roboter unter den Anschlüssen 1–4.
+2. Schalte den EV3 zum Wechseln der AA-Batterien aus.
+3. Lass die Kabel eingesteckt und ziehe die Schlaufen vorsichtig von den vier senkrechten Balken weg.
+
+![Schritt 109](../../studio/guides/lessons/cad/discovery-109.png)
+
+### Schritt 110
+
+1. Lass Kabel und Anbauten montiert, auch wenn sie im Bild fehlen.
+2. Ziehe jedes Rad mit Achse und grauer Buchse 12 mm nach außen.
+3. Lass beide Achsen in den roten Naben.
+
+![Schritt 110](../../studio/guides/lessons/cad/discovery-110-d1.png)
+
+![Schritt 110](../../studio/guides/lessons/cad/discovery-110.png)
+
+### Schritt 111
+
+1. Ziehe auf jeder Seite die beiden senkrechten grauen Balken gerade nach außen, bis jeder von seinen drei Stiften frei ist.
+2. Lass die Stifte im EV3 und im Rahmen.
+
+![Schritt 111](../../studio/guides/lessons/cad/discovery-111-d1.png)
+
+![Schritt 111](../../studio/guides/lessons/cad/discovery-111.png)
+
+### Schritt 112
+
+1. Hebe die vier Balken zwischen EV3 und Kabelschlaufen heraus.
+2. Lege die beiden 11L-Balken zu den Rädern und die beiden 13L-Balken zur Kugelrolle.
+
+![Schritt 112](../../studio/guides/lessons/cad/discovery-112.png)
+
+### Schritt 113
+
+1. Hebe den EV3 gerade von allen sechs Stiften ab. Die roten Balken und ein angebauter Gyrosensor bleiben dran.
+2. Führe ein angeschlossenes Kabel an Anschluss 3 vom Gehäuse weg.
+3. Lass jemanden die Teile seitlich mit 5 cm Abstand halten, ohne die Kabel zu spannen.
+
+![Schritt 113](../../studio/guides/lessons/cad/discovery-113-d1.png)
+
+![Schritt 113](../../studio/guides/lessons/cad/discovery-113.png)
+
+### Schritt 114
+
+1. Drücke beide Laschen auf der Lautsprecherseite ein und nimm den Deckel ab.
+2. Setze den Akku ein oder lege sechs AA-Batterien nach den Markierungen ein und schließe den Deckel.
+3. Baue alles in umgekehrter Reihenfolge zusammen und prüfe, ob die Räder frei drehen.
+
+![Schritt 114](../../studio/guides/lessons/cad/discovery-114-d1.png)
+
+![Schritt 114](../../studio/guides/lessons/cad/discovery-114.png)

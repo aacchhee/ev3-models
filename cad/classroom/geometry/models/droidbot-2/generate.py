@@ -126,6 +126,8 @@ def render(output, selected):
     import numpy as np
     import assembly as g
     import draw
+    import keyed_leads
+    import leads
     from PIL import Image, ImageDraw, ImageFilter
 
     def placement(line):
@@ -134,6 +136,10 @@ def render(output, selected):
         return Path(part).stem, int(fields[1]), matrix
 
     parts = {key: placement(line) for key, line in ROWS.items()}
+
+    def cable(key):
+        mesh = keyed_leads.solid(draw, 'cable-' + key, *keyed_leads.lead(ROUTES[key], parts))
+        return mesh, ROUTES[key]['colour'], np.eye(4)
 
     def pieces(keys):
         return [parts[i] for i in keys]
@@ -231,13 +237,9 @@ def render(output, selected):
         items = [(*p, True) for p in pieces([77, 75, 148, 150, *pins])]
         for key in ('tool', 'gyro'):
             route = ROUTES[key]
-            name = draw.tube('section-' + key, route['points'])
-            rings = draw.TUBE[name + '.dat'][0][:-28].reshape(-1, 14, 2, 3, 3)
-            line = rings[:, :, 0, 0].mean(axis=1)
-            i = np.flatnonzero(line[:, 0] < centre[0])[0]
-            a, b = line[i-1], line[i]
-            p = a + (b-a) * ((centre[0]-a[0]) / (b[0]-a[0]))
-            stub = draw.tube('end-' + key, [p, p + [1, 0, 0]], plug=0)
+            centres, rings, _ = keyed_leads.lead(route, parts)
+            i = np.flatnonzero(centres[:, 0] < centre[0])[0]
+            stub = keyed_leads.solid(draw, 'end-' + key, None, leads.cut(rings[i-1:i+1]), [])
             items.append((stub, route['colour'], np.eye(4), True))
 
         width, height, scale = 1120, 490, 5.5
@@ -258,12 +260,49 @@ def render(output, selected):
         out.paste(panel, ((image.width-width)//2, image.height + 18))
         return out
 
+    def service(path, n, frame, info):
+        """Show the parts moving out. Short cable ends keep the working area visible."""
+        step = frame.step
+        removed, delta = info.get('off', ([], [0, 0, 0]))
+        old = pieces([i for i in frame.before if i not in removed and not (i == 73 and 'lid' in info)])
+        new = [(*part, np.array(delta)) for part in pieces(removed)]
+        arrows, tags = list(step.get('arrows', [])), []
+        if 'lid' in info:
+            # The two children of 95646 are the case and the snap-on lid.
+            for name, at in g.lib.refs('95646.dat'):
+                item = (Path(name).stem, 71 if name == '99143.dat' else 15, parts[73][2] @ at)
+                if name == '99143.dat':
+                    new.append((*item, np.array(info['lid'])))
+                else:
+                    old.append(item)
+
+        for key in step.get('routes', []):
+            if 'lid' in info and key in PLATES['battery-loops']['unplug']:
+                continue
+            route = ROUTES[key]
+            _, rings, (_, plug) = keyed_leads.lead(route, parts)
+            # Close the cut and use a different mesh for every view.
+            cable = keyed_leads.solid(draw, f'droidbot-2-{n}-{key}', None,
+                                      leads.cut(rings[-12:]), [plug])
+            item = cable, route['colour'], np.eye(4)
+            if key in info.get('unplug', []):
+                axis, centre = plug[:3, 2], plug[:3, 3]
+                new.append((*item, info['gap'] * axis))
+                arrows.append((centre + 10 * axis, centre + (info['gap'] - 18) * axis))
+                tags.append((route['to'][1], centre, 0, -78, route['colour']))
+            elif removed:
+                new.append((*item, np.array(delta)))
+            else:
+                old.append(item)
+        draw.step(path, n, old, new, step['eye'], arrows=arrows, tags=tags, boxparts=[])
+
     for name in selected:
         if name == 'cover':
             path = output / 'cad-covers' / (MODEL + '.png')
             path.parent.mkdir(parents=True, exist_ok=True)
             cover = PLAN['cover']
-            draw.step(path, None, [], [(*part, np.zeros(3)) for part in pieces(cover['refs'])],
+            shown = pieces(cover['refs']) + [cable(key) for key in ROUTES]
+            draw.step(path, None, [], [(*part, np.zeros(3)) for part in shown],
                       cover['eye'], boxparts=[], W=1050, H=900)
             credit(path)
             print(name, flush=True)
@@ -274,8 +313,9 @@ def render(output, selected):
         path = output / 'cad-tracked' / (plate(name) + '.png')
         path.parent.mkdir(parents=True, exist_ok=True)
         eye = step['eye']
-        if 'spans' in info:
-            import leads
+        if info['kind'] == 'service':
+            service(path, n, frame, info)
+        elif 'spans' in info:
             image = leads.render(path, n, frame, parts, ROUTES, info)
             if 'latch' in info:
                 image = latch_section(image, info)
@@ -406,18 +446,19 @@ def render(output, selected):
             # until the sensor and the rear pair are both level with the frame.
             offset = np.asarray(info['offset'])
             new = [(*part, offset) for part in pieces(info['unit'])]
+            # Only the start of the lead is drawn. The rest waits behind the robot.
+            feed = {key: value for key, value in ROUTES['sonar'].items() if key != 'to'} | info['feed']
+            new.append(leads.span('feed', feed, parts, 0, feed['shown'], offset))
             arrows = []
             for k in (27, 21):
                 point = parts[k][2][:3, 3] + offset
                 arrows.append((point, point - (0, offset[1], 0)))
             image = draw.step(path, n, pieces(info['support']), new, eye,
-                              up=(0, 1, 0), arrows=arrows, boxparts=[],
-                              cables=[(info['feed'], ROUTES['sonar']['colour'])])
+                              up=(0, 1, 0), arrows=arrows, boxparts=[])
             # Hide the near drive motor in the side view to expose the
             # channel below the large frame while the robot is inverted.
             detail = draw.step(path, None, pieces(info['side']), new, (0, .16, 1),
-                               up=(0, 1, 0), boxparts=[], W=1500, H=865,
-                               cables=[(info['feed'], ROUTES['sonar']['colour'])])
+                               up=(0, 1, 0), boxparts=[], W=1500, H=865)
             canvas = Image.new('RGB', (image.width, image.height + detail.height + 26), 'white')
             canvas.paste(image)
             canvas.paste(detail, (0, image.height + 26))
@@ -472,12 +513,15 @@ def render(output, selected):
             image.save(path)
         else:
             ids = step.get('draw', frame.assembled)
-            cables = [(ROUTES[key]['points'], ROUTES[key]['colour']) for key in step.get('routes', [])]
             old, new = pieces(ids), []
             if info["kind"] == "assembled":
                 old, new = [], [(*part, np.zeros(3)) for part in old]
-            draw.step(path, n, old, new, eye, boxparts=[], cables=cables,
-                      tags=step.get('tags', []))
+            # Cables that are already plugged into the EV3 are faded like the earlier parts.
+            wired = [key for f in FRAMES[:n-1] if PLAN['drawings'].get(f.step['id'], {}).get('kind') == 'wiring'
+                     for key in f.step['routes'] if ROUTES[key]['to'][0] in f.assembled]
+            old += [cable(key) for key in wired if key not in step.get('routes', [])]
+            new += [(*cable(key), np.zeros(3)) for key in step.get('routes', [])]
+            draw.step(path, n, old, new, eye, boxparts=[], tags=step.get('tags', []))
         credit(path)
 
 

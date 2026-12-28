@@ -239,7 +239,7 @@
           page: 1
           hint: fromFront mirrored secondRight
           text: ["Connect the left motor to B, the right motor to C, the light or colour sensor to 3 and the ultrasonic sensor to 4.\nKeep all cables away from gears and tyres.", "Koble den venstre motoren til B, den høyre til C, lys- eller fargesensoren til 3 og ultralydsensoren til 4.\nHold alle kablene unna tannhjul og dekk.", "Подключите левый мотор к B, правый к C, датчик света или цвета к 3, ультразвуковой к 4.\nДержите все кабели подальше от шестерён и шин.", "Verbinde den linken Motor mit B, den rechten mit C, den Licht- oder Farbsensor mit 3 und den Ultraschallsensor mit 4.\nHalte alle Kabel von Zahnrädern und Reifen fern."]
-    - title: ["Changing the batteries", "Bytte batterier", "Замена батареек", "Batterien wechseln"]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: four-wheel-sumo-step-60
           hint: fromFront secondFront takeOff

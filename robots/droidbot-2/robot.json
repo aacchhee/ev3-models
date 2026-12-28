@@ -4,6 +4,7 @@
     "droidbot-2"
   ],
   "guide": "illustrated",
+  "fitted": "A24",
   "model": "cad/classroom/geometry/models/droidbot-2/model.ldr",
   "plan": "cad/classroom/geometry/models/droidbot-2/plan.json"
 }

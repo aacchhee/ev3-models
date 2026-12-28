@@ -804,7 +804,7 @@
 
 ![30](../../../../../studio/guides/lessons/cad-tracked/nxt-camp-bot-step-30.png)
 
-## Changing the batteries · Bytte batterier · Замена батареек · Batterien wechseln
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
 
 ### 31 / 33
 

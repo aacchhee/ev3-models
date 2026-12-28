@@ -4,7 +4,7 @@
 0 // Original design (c) 2020 EV3Lessons.com
 0 // https://ev3lessons.com/RobotDesigns/instructions/enterprise.lxf
 0 // Adaptation under CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
-0 // LXF placements converted to LDraw for cad-covers/enterprise.png with simplified colours.
+0 // Adapted LXF placements converted to LDraw for cad-covers/enterprise.png with simplified colours.
 0 // Part shapes remain under the LDraw library terms https://library.ldraw.org/
 0 // Reference pose only. No flexible cable runs or physical fit verification.
 0 // The EV3 motors and switch use complete LDraw assemblies.
@@ -114,14 +114,15 @@
 1 0 210 -174 -60 0 0 -1 -1 0 0 0 1 0 32140.dat
 1 15 190 -174 -80 0 0 -1 0 1 0 1 0 0 95648.dat
 1 0 230 -74 30 0 0 1 0 1 0 -1 0 0 2780.dat
-1 4 150 -94 40 0 0 -1 0 -1 0 -1 0 0 32034.dat
-1 1 180 -94 40 -1 0 0 0 0 1 0 1 0 43093.dat
-1 1 150 -94 60 0 0 -1 0 1 0 1 0 0 6558.dat
+1 71 150 -94 40 0 0 1 0 -1 0 1 0 0 32039.dat
+1 28 172 -94 40 1 0 0 0 1 0 0 0 1 6587.dat
+1 71 130 -94 60 0 0 -1 0 1 0 1 0 0 4519.dat
 1 15 130 -94 60 0 0 -1 0 1 0 1 0 0 99380.dat
-1 4 150 -94 80 0 0 -1 0 -1 0 -1 0 0 32034.dat
-1 1 180 -94 80 -1 0 0 0 0 1 0 1 0 43093.dat
+1 71 150 -94 80 0 0 1 0 -1 0 1 0 0 32039.dat
+1 28 172 -94 80 1 0 0 0 1 0 0 0 1 6587.dat
 1 0 210 -114 10.01 0 0 1 0 1 0 -1 0 0 2780.dat
 1 0 230 -74 -9.99 0 0 -1 0 1 0 1 0 0 2780.dat
 1 15 230 -94 -19.99 0 -1 0 0 0 -1 1 0 0 95650.dat
 1 1 230 -94 -9.989999999999998 0 -1 0 0 0 1 -1 0 0 43093.dat
 1 0 230 -54 0.009999999999999787 -1 0 0 0 0 -1 0 -1 0 32140.dat
+1 0 170 -94 60 0 1 0 -1 0 0 0 0 1 32523.dat

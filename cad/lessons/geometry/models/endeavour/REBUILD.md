@@ -75,8 +75,9 @@ node -e "const c=require('./cad/lessons/credits.cjs'); c.check('build/endeavour/
 ```
 
 The visibility check tests the exposed pin tips, receiving holes, new parts
-and plug arrows across both views. It samples the cable centre lines against
-the model with the deeper rechargeable battery installed. The rigid model
-excludes flexible cables. Inspect each tyre's grip on the rim separately from
+and plug arrows across both views. It measures the length and the bends of
+every flat cable, and its distance to the parts and to the other cables, with
+the deeper rechargeable battery installed. The cables of steps 38 and 39 are
+measured before the EV3 is lowered. Real cables may lie differently. Inspect each tyre's grip on the rim separately from
 its running clearance beside the beam. Mount sensors on their loose beams
 and complete each wheel before joining those units to the chassis.

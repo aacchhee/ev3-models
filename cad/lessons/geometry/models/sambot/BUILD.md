@@ -126,13 +126,13 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 ## 8 / 16
 
-**EN** · Push a short blue pin, cross end first, into each end hole of the bent arm. Push a black pin into the second hole from the lower end and another into the first hole above the bend. Press the arm onto the right T beam, seen from behind.
+**EN** · Push a blue axle pin into each end of a black bent beam, cross end first. From the same side, push a black pin into the hole beside each blue pin. The two upper pins must be neighbours to clear the battery. Push the arm onto the right T-beam from the outside.
 
-**NB** · Skyv en kort blå pinne, med kryssenden først, inn i hvert endehull på den bøyde armen. Skyv en svart pinne inn i det andre hullet nedenfra og en i det første hullet over knekken. Trykk armen fast på den høyre T-bjelken, sett bakfra.
+**NB** · Skyv en blå akselpinne inn i hver ende av en svart bøyd bjelke, med kryssenden først. Skyv en svart pinne inn i hullet ved siden av hver blå pinne fra samme side. De to øverste pinnene skal stå sammen for å gi batteriet plass. Trykk armen inn på den høyre T-bjelken fra utsiden.
 
-**RU** · В каждое крайнее отверстие изогнутой балки вставьте короткий синий штифт крестообразным концом вперёд. Чёрные штифты вставьте во второе отверстие снизу и в первое отверстие над изгибом. Закрепите изогнутую балку на правой Т-образной балке, если смотреть сзади.
+**RU** · Вставьте по синему штифту с осью в оба конца чёрной изогнутой балки, осью вперёд. С той же стороны вставьте по чёрному штифту в соседнее с каждым синим штифтом отверстие. Два верхних штифта должны стоять рядом, чтобы поместился аккумулятор. Наденьте рычаг на правую Т-образную балку снаружи.
 
-**DE** · Stecke in jedes Endloch des geknickten Arms einen kurzen blauen Stift, das Kreuzende voran. Stecke schwarze Stifte in das zweite Loch von unten und in das erste Loch über dem Knick. Drücke den Arm auf den rechten T-Balken, von hinten gesehen.
+**DE** · Stecke in beide Enden eines schwarzen Knickbalkens je einen blauen Achsstift, das Kreuzende voran. Stecke von derselben Seite je einen schwarzen Stift direkt neben jeden blauen Stift. Die oberen Stifte sitzen nebeneinander, damit der Akku Platz hat. Drücke den Arm von außen auf den rechten T-Balken.
 
 1 × `6629` · 2 × `43093` · 2 × `2780`
 
@@ -142,13 +142,13 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 ## 9 / 16
 
-**EN** · Press the EV3 onto the two upper pins, with the USB side against the arm. The screen faces forward and leans back. Build the second arm as a mirror image. Press it on from the other side, into the EV3 and the left T beam.
+**EN** · Fit the rechargeable battery or six AA batteries and the lid now. Line up the upper pins with holes 2 and 3 beside ports 1–4, counting from the screen. Slide the EV3 on from the left, USB side first. Ask a helper to hold the EV3 until both arms are on. Build a mirror image of the first arm. Keep each black pin next to a blue one. Line up the upper pins with holes 2 and 3 again, counting from the screen. Push the arm in from the left into the EV3 and the left T-beam.
 
-**NB** · Trykk EV3 på de to øverste pinnene, med USB-siden mot armen. Skjermen vender fremover og heller bakover. Bygg den andre armen speilvendt. Trykk den på fra den andre siden, inn i EV3 og den venstre T-bjelken.
+**NB** · Sett inn det oppladbare batteriet eller seks AA-batterier med lokk nå. Rett inn de øverste pinnene mot hull 2 og 3 ved portene 1–4, telt fra skjermen. Skyv EV3 på fra venstre med USB-siden først. Be en hjelper holde EV3 til begge armene er på. Bygg den andre armen speilvendt. Hver svart pinne skal stå ved siden av en blå. Rett også her inn de øverste pinnene mot hull 2 og 3, telt fra skjermen. Trykk armen inn fra venstre i EV3 og den venstre T-bjelken.
 
-**RU** · Наденьте EV3 на два верхних штифта стороной с USB к изогнутой балке. Экран смотрит вперёд и наклонён назад. Соберите вторую изогнутую балку зеркально. Прижмите её с другой стороны к EV3 и к левой Т-образной балке.
+**RU** · Сейчас установите аккумулятор или шесть батареек AA с крышкой. Совместите верхние штифты с отверстиями 2 и 3 возле портов 1–4, считая от экрана. Наденьте блок EV3 слева, стороной с USB вперёд. Попросите помощника держать EV3 до установки обоих рычагов. Соберите второй рычаг зеркально. Каждый чёрный штифт должен стоять рядом с синим. Снова совместите верхние штифты с отверстиями 2 и 3, считая от экрана. Вставьте рычаг слева в блок EV3 и левую Т-образную балку.
 
-**DE** · Drücke den EV3 mit der USB-Seite auf die zwei oberen Stifte. Der Bildschirm zeigt nach vorn und ist nach hinten geneigt. Baue den zweiten Arm spiegelbildlich. Drücke ihn von der anderen Seite in den EV3 und den linken T-Balken.
+**DE** · Setze jetzt den Akku oder sechs AA-Batterien mit Deckel ein. Richte die oberen Stifte auf Loch 2 und 3 neben den Anschlüssen 1–4 aus. Zähle vom Display aus. Schiebe den EV3 von links mit der USB-Seite voran darauf. Lass den EV3 von jemandem halten, bis beide Arme sitzen. Baue den zweiten Arm spiegelbildlich. Jeder schwarze Stift sitzt neben einem blauen. Richte die oberen Stifte wieder auf Loch 2 und 3 aus, vom Display aus gezählt. Drücke den Arm von links in den EV3 und den linken T-Balken.
 
 1 × `95646c01` · 1 × `6629` · 2 × `43093` · 2 × `2780`
 
@@ -174,13 +174,13 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 ## 11 / 16
 
-**EN** · Turn the model upside down. Push a 16-stud brick from behind onto the rear ends of the two lower blue pins. Its studs point the same way as the studs of the scoop. Push two black pins into the outermost holes of this brick. Press another 16-stud brick onto these pins, with the studs the same way. Press four 2 × 4 plates across the scoop and both bricks.
+**EN** · Turn the model upside down. Push a 16-stud brick from behind onto the rear ends of the two lower blue pins. Its studs point the same way as the studs of the scoop. From behind, push two black pins into the outermost holes of this brick. Press another 16-stud brick onto these pins, with the studs the same way. Press four 2 × 4 plates across the scoop and both bricks.
 
-**NB** · Snu modellen opp ned. Skyv en kloss med 16 knopper bakfra inn på de bakre endene av de to nederste blå pinnene. Knoppene peker samme vei som knoppene på skuffen. Skyv to svarte pinner inn i de ytterste hullene på denne klossen. Trykk en ny kloss med 16 knopper på disse pinnene, med knoppene samme vei. Trykk fire 2 × 4-plater på tvers over skuffen og begge klossene.
+**NB** · Snu modellen opp ned. Skyv en kloss med 16 knopper bakfra inn på de bakre endene av de to nederste blå pinnene. Knoppene peker samme vei som knoppene på skuffen. Skyv to svarte pinner bakfra inn i de ytterste hullene på denne klossen. Trykk en ny kloss med 16 knopper på disse pinnene, med knoppene samme vei. Trykk fire 2 × 4-plater på tvers over skuffen og begge klossene.
 
-**RU** · Переверните модель вверх дном. Сзади наденьте кирпичик на 16 шипов на задние концы двух нижних синих штифтов. Его шипы направлены туда же, куда и шипы ковша. В крайние отверстия этого кирпичика вставьте два чёрных штифта. Наденьте на эти штифты ещё один кирпичик на 16 шипов, шипами в ту же сторону. Поперёк ковша и обоих кирпичиков прижмите четыре пластины 2 × 4.
+**RU** · Переверните модель вверх дном. Сзади наденьте кирпичик на 16 шипов на задние концы двух нижних синих штифтов. Его шипы направлены туда же, куда и шипы ковша. Сзади вставьте два чёрных штифта в крайние отверстия этого кирпичика. Наденьте на эти штифты ещё один кирпичик на 16 шипов, шипами в ту же сторону. Поперёк ковша и обоих кирпичиков прижмите четыре пластины 2 × 4.
 
-**DE** · Stelle das Modell auf den Kopf. Schiebe einen Stein mit 16 Noppen von hinten auf die hinteren Enden der zwei unteren blauen Stifte. Seine Noppen zeigen in dieselbe Richtung wie die Noppen der Schaufel. Stecke zwei schwarze Stifte in die äußersten Löcher dieses Steins. Drücke einen weiteren Stein mit 16 Noppen auf diese Stifte, die Noppen in dieselbe Richtung. Drücke vier 2 × 4-Platten quer über die Schaufel und beide Steine.
+**DE** · Stelle das Modell auf den Kopf. Schiebe einen Stein mit 16 Noppen von hinten auf die hinteren Enden der zwei unteren blauen Stifte. Seine Noppen zeigen in dieselbe Richtung wie die Noppen der Schaufel. Stecke zwei schwarze Stifte von hinten in die äußersten Löcher dieses Steins. Drücke einen weiteren Stein mit 16 Noppen auf diese Stifte, die Noppen in dieselbe Richtung. Drücke vier 2 × 4-Platten quer über die Schaufel und beide Steine.
 
 2 × `3703` · 2 × `2780` · 4 × `3020`
 
@@ -190,13 +190,13 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 ## 12 / 16
 
-**EN** · Put two black weights end to end with the studs up. Press the third one under the middle. Set the weights behind the grey bricks. The single weight goes in first. Press the 6 × 12 plate over the weights and the four small plates.
+**EN** · Put two black weights end to end with the studs up. Press the third one under the middle. Set the weights behind the grey bricks. The single weight goes in first. Hold the weights until the plate secures them. Press the 6 × 12 plate over the weights and the four small plates.
 
-**NB** · Legg to svarte lodd ende mot ende med knoppene opp. Trykk det tredje fast under midten. Sett loddene bak de grå klossene. Det ene loddet går inn først. Trykk platen på 6 × 12 over loddene og de fire små platene.
+**NB** · Legg to svarte lodd ende mot ende med knoppene opp. Trykk det tredje fast under midten. Sett loddene bak de grå klossene. Det ene loddet går inn først. Hold loddene til platen låser dem. Trykk platen på 6 × 12 over loddene og de fire små platene.
 
-**RU** · Положите два чёрных груза торцами друг к другу шипами вверх. Третий закрепите снизу посередине. Поставьте грузы за серыми кирпичиками. Одиночный груз входит первым. Прижмите пластину 6 × 12 поверх грузов и четырёх маленьких пластин.
+**RU** · Положите два чёрных груза торцами друг к другу шипами вверх. Третий закрепите снизу посередине. Поставьте грузы за серыми кирпичиками. Одиночный груз входит первым. Придерживайте грузы, пока пластина их не закрепит. Прижмите пластину 6 × 12 поверх грузов и четырёх маленьких пластин.
 
-**DE** · Lege zwei schwarze Gewichte mit den Noppen nach oben aneinander. Drücke das dritte mittig darunter. Setze die Gewichte hinter die grauen Steine. Das einzelne Gewicht kommt zuerst hinein. Drücke die 6 × 12-Platte auf die Gewichte und die vier kleinen Platten.
+**DE** · Lege zwei schwarze Gewichte mit den Noppen nach oben aneinander. Drücke das dritte mittig darunter. Setze die Gewichte hinter die grauen Steine. Das einzelne Gewicht kommt zuerst hinein. Halte die Gewichte, bis die Platte sie sichert. Drücke die 6 × 12-Platte auf die Gewichte und die vier kleinen Platten.
 
 3 × `73090b` · 1 × `3028`
 
@@ -206,13 +206,13 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 ## 13 / 16
 
-**EN** · In the picture the robot lies upside down. Push the long black 10L axle through the right and the middle hub in the picture, and the short grey 5L axle through the left one. On the outside, each axle sticks out 16 mm for the wheel. When the robot stands on its wheels, the long axle is on its left side, seen from behind. The motor in the middle now turns together with the left wheel.
+**EN** · Left and right refer to the upright robot seen from behind. Push the black 10L axle through the left motor hub into the middle one. Push the grey 5L axle into the right hub. Leave 16 mm outside each hub for the wheels.
 
-**NB** · På bildet ligger roboten opp ned. Skyv den lange svarte 10L-akslingen gjennom det høyre og det midterste navet på bildet, og den korte grå 5L-akslingen gjennom det venstre. Hver aksling stikker 16 mm ut på utsiden til hjulet. Når roboten står på hjulene, sitter den lange akslingen på venstre side, sett bakfra. Motoren i midten går nå rundt sammen med venstre hjul.
+**NB** · Venstre og høyre gjelder når roboten står rett vei sett bakfra. Skyv den svarte 10L-akslingen gjennom navet på venstre motor og inn i det midterste navet. Skyv den grå 5L-akslingen inn i høyre nav. La 16 mm av hver aksling stikke ut til hjulene.
 
-**RU** · На рисунке робот лежит вверх дном. Проденьте длинную чёрную ось 10L через правую и среднюю ступицы на рисунке, а короткую серую ось 5L через левую. Снаружи каждая ось выступает на 16 мм для колеса. Когда робот стоит на колёсах, длинная ось находится слева, если смотреть сзади. Мотор посередине теперь вращается вместе с левым колесом.
+**RU** · Стороны указаны для стоящего прямо робота при взгляде сзади. Вставьте чёрную ось 10L через ступицу левого мотора в ступицу среднего. Вставьте серую ось 5L в правую ступицу. Оставьте снаружи по 16 мм каждой оси для колёс.
 
-**DE** · Im Bild liegt der Roboter auf dem Kopf. Schiebe die lange schwarze 10L-Achse durch die rechte und die mittlere Nabe im Bild und die kurze graue 5L-Achse durch die linke. Außen steht jede Achse 16 mm für das Rad heraus. Steht der Roboter auf den Rädern, sitzt die lange Achse links, von hinten gesehen. Der Motor in der Mitte dreht sich jetzt mit dem linken Rad mit.
+**DE** · Links und rechts gelten für den aufrecht stehenden Roboter von hinten gesehen. Schiebe die schwarze 10L-Achse durch die linke Motornabe in die mittlere. Schiebe die graue 5L-Achse in die rechte Nabe. Lass auf beiden Seiten 16 mm für die Räder herausragen.
 
 1 × `32073` · 1 × `3737`
 
@@ -222,13 +222,13 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 ## 14 / 16
 
-**EN** · Put the tyres on the black rims. Push a wheel onto the end of each axle, with the deep hollow side facing out.
+**EN** · Fit the tyres to the black rims. Push each wheel up to the red hub with the deep recess facing out. One stud of axle should show inside each recess.
 
-**NB** · Sett dekkene på de svarte felgene. Skyv et hjul inn på enden av hver aksling, med den dype, hule siden ut.
+**NB** · Sett dekkene på de svarte felgene. Trykk hvert hjul inntil det røde navet med den dype fordypningen ut. En tapplengde av akslingen skal synes i hver fordypning.
 
-**RU** · Наденьте шины на чёрные диски. На конец каждой оси наденьте колесо глубокой полой стороной наружу.
+**RU** · Наденьте шины на чёрные диски. Наденьте каждое колесо до красной ступицы глубоким углублением наружу. В каждом углублении должен выступать конец оси длиной в одно деление.
 
-**DE** · Ziehe die Reifen auf die schwarzen Felgen. Stecke ein Rad auf das Ende jeder Achse, die tiefe hohle Seite zeigt nach außen.
+**DE** · Ziehe die Reifen auf die schwarzen Felgen. Drücke jedes Rad bis an die rote Nabe, die tiefe Mulde nach außen. In jeder Mulde soll die Achse eine Noppe weit herausragen.
 
 2 × `56145` · 2 × `55978`
 
