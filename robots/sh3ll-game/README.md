@@ -1,6 +1,6 @@
 # SH3LL Game
 
-Red · incomplete steps
+Original guide only
 
 Source · [Ricardo Oliveira](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf)
 

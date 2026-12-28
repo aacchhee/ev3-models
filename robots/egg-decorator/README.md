@@ -1,6 +1,6 @@
 # Egg Decorator
 
-Red · incomplete steps
+Original guide only
 
 Source · [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I)
 

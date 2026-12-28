@@ -1,6 +1,6 @@
 # EXPLOR3R
 
-Red · incomplete steps
+Original guide only
 
 Source · [Laurens Valk](https://robotsquare.com/2015/10/06/explor3r-building-instructions/) · [YouTube](https://www.youtube.com/watch?v=_cFDC3chuXM)
 

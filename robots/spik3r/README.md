@@ -1,6 +1,6 @@
 # SPIK3R
 
-Red · incomplete steps
+Original guide only
 
 Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=U1-bemOiQwo)
 

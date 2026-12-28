@@ -1,6 +1,6 @@
 # BALANC3R
 
-Red · incomplete steps
+Original guide only
 
 Source · [Laurens Valk](https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/) · [YouTube](https://www.youtube.com/watch?v=P6b60zf1g18)
 

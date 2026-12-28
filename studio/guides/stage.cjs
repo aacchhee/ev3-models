@@ -254,13 +254,14 @@ module.exports = function stage(dist) {
   // Each version carries its own assessment, even for shared instructions.
   const status={}, reasons={};
   for (const [reason,{colour,text,models}] of Object.entries(yaml.parse(get('status.yml')))) {
-    assert.ok(['green','yellow','red'].includes(colour) && translated(text),reason);
+    assert.ok(['green','yellow','red','white'].includes(colour) && translated(text),reason);
     reasons[reason]={colour,text};
     for (const id of models) {
       assert.ok(!status[id],'Two colours for '+id);
       status[id]=reason;
     }
   }
+  const finished=id=>['green','yellow'].includes(reasons[status[id]].colour);
   const illustrated=items.flatMap(item=>[item.id,...item.profiles.flatMap(p=>p.guide||[])]).filter(id=>
     pieces[id] || supplements[id]?.pages || supplements[id]?.cover || supplements[id]?.own);
   const profileIds=items.flatMap(item=>item.profiles.map(p=>p.id));
@@ -269,9 +270,9 @@ module.exports = function stage(dist) {
     if (!illustrated.includes(p.guide || item.id)) assert.equal(status[p.id],'incomplete',p.id);
   }
   for (const item of items) for (const p of item.profiles)
-    assert.ok(reasons[status[p.id]].colour==='red' || overviews[p.id] || overviews[p.guide || item.id],'Write an overview for '+p.id);
+    assert.ok(!finished(p.id) || overviews[p.id] || overviews[p.guide || item.id],'Write an overview for '+p.id);
   for (const item of items)
-    assert.ok(item.profiles.every(p=>reasons[status[p.id]].colour==='red') || powered.has(item.id),'Say which batteries fit in '+item.id);
+    assert.ok(!item.profiles.some(p=>finished(p.id)) || powered.has(item.id),'Say which batteries fit in '+item.id);
   // The catalogue: a kind for every robot, and how much work each guide is.
   const kinds=yaml.parse(get('lessons/kinds.yml')), levels={}, kindOf={};
   for (const [kind,{name,cover,robots}] of Object.entries(kinds)) {
@@ -283,6 +284,11 @@ module.exports = function stage(dist) {
     delete kinds[kind].robots;
   }
   for (const {id} of items) assert.ok(kindOf[id],'Give '+id+' a kind');
+  const search={};
+  for (const {words,robots} of yaml.parse(get('lessons/search.yml'))) for (const id of robots) {
+    assert.ok(kindOf[id],'Unknown search robot '+id);
+    search[id]=[search[id],words].filter(Boolean).join(' ');
+  }
   for (const id of illustrated) {
     const guide=html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1];
     const steps=guide.match(/class="step"/g).length;
@@ -310,9 +316,9 @@ module.exports = function stage(dist) {
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries([...new Set([...inventory.map(({id})=>id),...illustrated])].map(id=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews,portraits}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,search,levels,lengths,partCards,partAliases,offline,overviews,portraits}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline,overviews,portraits}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,search,levels,lengths,partCards,partAliases,offline,overviews,portraits}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

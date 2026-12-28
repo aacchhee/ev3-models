@@ -1,6 +1,6 @@
 # KRAZ3
 
-Red · incomplete steps
+Original guide only
 
 Source · [Marc-André Bazergui](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf)
 

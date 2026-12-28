@@ -1,6 +1,6 @@
 # DINOR3X
 
-Red · incomplete steps
+Original guide only
 
 Source · [Lasse Lauesen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf)
 

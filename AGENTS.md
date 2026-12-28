@@ -4,8 +4,8 @@ Start with a small, dependable classroom set. Prioritise the Education Core Set 
 
 ## Read and maintain the model inventory
 
-1. Before starting or resuming a model, fetch the latest development branch. Find its stable ID in [MODEL-INVENTORY.md](MODEL-INVENTORY.md) and compare the row with `robots/<id>/robot.json`, its profile and its guide. Check [status.yml](studio/guides/status.yml) for the catalogue warning and its reason. “Illustrated” describes the available material. It does not certify a complete, audited or physically tested build.
-2. Update the robot record as guide availability, API profiles or CAD paths change. Keep the profile and work-in-progress list in sync. Update the guide colour and reason only when the evidence changes. Keep each profile ID in exactly one status group. Keep drafts outside the catalogue.
+1. Before starting or resuming a model, fetch the latest development branch. Find its stable ID in [MODEL-INVENTORY.md](MODEL-INVENTORY.md) and compare the row with `robots/<id>/robot.json`, its profile and its guide. The mark and its reason come from [status.yml](studio/guides/status.yml). “Illustrated” in a robot record describes the available material. It does not certify a complete, audited or physically tested build.
+2. Update the robot record as guide availability, API profiles or CAD paths change. Keep the profile and work-in-progress list in sync. Update the mark and reason only when the evidence changes. Keep each profile ID in exactly one status group. Keep drafts outside the catalogue.
 3. The worker updates its own source files. The coordinator combines shared changes, runs `python -m studio.guides.catalogue` when profiles change, then `python tools/inventory.py` and `python tools/inventory.py --check`. Commit the generated inventory, source index and affected robot READMEs with the change. Never edit generated rows by hand.
 4. Refresh and check the index on each target branch after combining concurrent work. Preserve other robots' changes. Record progress, blockers, review evidence and the next action in the assigned private work record during the task. Keep that material out of public files and commits.
 
@@ -24,7 +24,7 @@ Follow [section 3 of the guide rules](BUILDING-GUIDE-RULES.md#3-sets-and-parts) 
 
 - Keep only main and development long lived. Give each open design one permanent robots/<id> directory. Start new work with `git switch -c cad/<id> development`. Integrate the reviewed change into development and retire the temporary branch. Promote only reviewed files and required dependencies to main. Do not merge unrelated drafts.
 - Put the profile, guide data and robot.json in the robot directory. Link to shared CAD family files from robot.json. Use the stable main directory for reports, including the step and variant when known. Draft links use development.
-- A new catalogue card requires a working Python API and complete build steps. Keep the existing API builds with incomplete instructions red until their steps are finished and checked. Prioritise the core set before expanding that backlog.
+- A new catalogue card requires a working Python API and complete build steps. Existing API builds without steps of ours keep the white mark until their steps are drawn. Prioritise the core set before expanding that backlog.
 - Keep our illustrated drafts without a dedicated API in work-in-progress.json. List each on the separate links page only. Keep proprietary entries exclusively in proprietary/links.json. Provide original source links only. Do not create branches, folders, guides or new implementations for them. Existing Python compatibility examples are separate from the catalogue.
 
 ## Completing a building guide
@@ -38,9 +38,9 @@ Read [BUILDING-GUIDE-RULES.md](BUILDING-GUIDE-RULES.md) in full before drawing, 
 
 ## Guide colours and versions
 
-Apply section 4 of the guide rules per version. Green requires exact agreement with the official manual or a successful physical build from our steps. Yellow requires our own complete instructions, all automated checks and independent audits clear, and no physical build yet. Otherwise use red. Record the reason for the specific version. Never copy a build result from another version.
+Apply section 4 of the guide rules per version. Green requires a successful physical build from our current steps, also for guides that follow the official manual. Yellow requires complete instructions with all automated checks and independent audits clear. Red is for steps that still need a check or a fix. White is for robots that people build from the original guide. Record the reason for the specific version. Never copy a build result from another version.
 
-Show and open the highest-rated matching version on the family card. Keep the original order for ties. In Versions show each option’s colour, symbol and translated meaning. Preserve an explicitly selected or linked version, including its wiring and report identity.
+Show and open the highest-rated matching version on the family card. Keep the original order for ties. In Versions show each option’s colour, symbol and translated meaning. On cards show the mark alone. Ask for a report in every guide, at the last building step. Preserve an explicitly selected or linked version, including its wiring and report identity.
 
 ## Drawing revisions
 
