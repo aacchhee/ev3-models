@@ -78,7 +78,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 <img src="trays/gyro-touch.png" alt="1× 99380, 1× 95648" width="212">
 
 1. Setze den Gyrosensor links an die Stelle mit der Aufschrift Gyro.
-2. Setze rechts den Tastsensor mit der Taste nach vorn ein.
+2. Setze rechts den Berührungssensor mit der Taste nach vorn ein.
 3. Setze die beiden mittleren blauen Stifte auf dem Foto erst in Schritt 7 ein.
 
 ![Schritt 6](../../studio/guides/lessons/cad-tracked/droidbot-2-gyro-touch-p6.png)
@@ -209,7 +209,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Schließe ein 25 cm langes Kabel am mittleren Motor an.
 2. Schließe ein 35 cm langes Kabel am Gyrosensor an.
-3. Lass die Buchse am Tastsensor frei.
+3. Lass die Buchse am Berührungssensor frei.
 
 ![Schritt 19](../../studio/guides/lessons/cad-tracked/droidbot-2-centre-leads-p24.png)
 
@@ -247,7 +247,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 <img src="trays/first-brace.png" alt="1× 32009, 1× 6558" width="212">
 
-1. Zähle vom Ende des langen weißen Arms aus.
+1. Zähle vom langen Ende der weißen Strebe aus.
 2. Schiebe das lange Ende des blauen Stifts durch Loch 2.
 3. Lass auf jeder Seite eine Noppe überstehen.
 
@@ -291,7 +291,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 ### Schritt 28
 
 1. Richte die schwarzen Stifte auf die beiden oberen Löcher am EV3 aus.
-2. Richte den blauen Stift auf den roten Balken und dessen Achse auf das Strebenende aus.
+2. Richte den blauen Stift auf den roten Halter und dessen Achse auf das Strebenende aus.
 3. Drücke die Strebe von rechts gerade hinein.
 
 ![Schritt 28](../../studio/guides/lessons/cad-tracked/droidbot-2-clip-brick-p37.png)
@@ -317,7 +317,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 <img src="trays/second-brace.png" alt="1× 32009, 1× 2780" width="212">
 
-1. Drehe die andere Stütze um.
+1. Drehe die andere Strebe um.
 2. Setze einen schwarzen Stift neben den Knick am kurzen Arm.
 
 ![Schritt 31](../../studio/guides/lessons/ev3lessons/droidbot-2/42.webp)
@@ -334,7 +334,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 ### Schritt 33
 
-1. Drücke die linke Stütze auf die rote Lasche und den EV3.
+1. Drücke die linke Strebe auf den roten Halter und den EV3.
 2. Prüfe, ob alle Kabel frei liegen.
 
 ![Schritt 33](../../studio/guides/lessons/cad-tracked/droidbot-2-fit-second-brace-p44.png)
@@ -444,7 +444,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Stecke rechts den längeren Balken mit dem hintersten Loch auf den blauen Stift.
 2. Lass vorn ein Loch vor dem schwarzen Stift frei.
-3. Lass den Tastsensor trotz des Kabels auf dem Foto ohne Anschluss.
+3. Lass den Berührungssensor trotz des Kabels auf dem Foto ohne Anschluss.
 
 ![Schritt 45](../../studio/guides/lessons/ev3lessons/droidbot-2/62.webp)
 
@@ -515,7 +515,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 ### Schritt 53
 
-1. Lass den Roboter umgedreht liegen.
+1. Lass den Roboter umgedreht liegen. Einige schon eingebaute Teile sind hier ausgeblendet.
 2. Führe den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.
 3. Senke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab.
 
@@ -568,7 +568,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 ### Schritt 58
 
-1. Zähle an jeder Stütze von vorn.
+1. Zähle an jedem Balken von vorn.
 2. Setze Loch 5 auf die Achse und den Stift an Loch 4 ins erste Loch der Schiene.
 3. Die kurzen Achsen zeigen nach vorn.
 
@@ -842,7 +842,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 <img src="trays/front-rails.png" alt="2× 40490 (9), 4× 2780, 2× 43093" width="318">
 
-1. Stecke schwarze Stifte unten in die Löcher 1 und 3 jeder grauen Strebe.
+1. Stecke schwarze Stifte unten in die Löcher 1 und 3 jeder grauen Schiene.
 2. Stecke die runden Enden in Loch 2, die blauen Achsenden zeigen hoch.
 
 ![Schritt 88](../../studio/guides/lessons/cad-tracked/droidbot-2-front-rails-p118.png)
@@ -986,7 +986,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Verbinde von hinten gesehen den linken Farbsensor über 35 cm Kabel mit 1.
 2. Halte die Schlaufe über dem vorderen Balken.
-3. Lege die übrige Kabellänge als Schlaufe neben den Stein, weg vom Zeiger.
+3. Lege die übrige Kabellänge als Schlaufe neben den Stein, weg von der grünen Markierung. Einige schon eingebaute Teile sind hier ausgeblendet.
 
 ![Schritt 103](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-left-p136.png)
 
@@ -996,7 +996,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 
 1. Verbinde den rechten Farbsensor über 25 cm Kabel mit 3.
 2. Halte die Kabel von Rädern, Tasten und Display fern.
-3. Lege das übrige Kabel über die rechte Schiene.
+3. Lege das übrige Kabel über die rechte Schiene. Einige schon eingebaute Teile sind hier ausgeblendet.
 
 ![Schritt 104](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-right-p138.png)
 
@@ -1012,15 +1012,15 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 ### Schritt 106
 
 1. Schalte den EV3 aus und lass den Akku zum Laden im Roboter.
-2. Bei sechs AA-Batterien drücke die Laschen und ziehe die Stecker 2 und 4 am EV3 heraus.
+2. Bei sechs AA-Batterien drücke die Rastnasen und ziehe die Stecker 2 und 4 am EV3 heraus.
 3. Lege beide Kabelschlaufen hinter den Roboter.
 
 ![Schritt 106](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-loops-p138.png)
 
 ### Schritt 107
 
-1. Halte den EV3 fest (Kabel in beiden Ansichten der Stützen ausgeblendet).
-2. Ziehe die weiße linke Stütze mit der roten Lasche, dem schwarzen T und dem grauen Balken gerade nach außen.
+1. Halte den EV3 fest (Kabel in beiden Ansichten der Streben ausgeblendet).
+2. Ziehe die weiße linke Strebe mit dem roten Halter, dem schwarzen T und dem grauen Balken gerade nach außen.
 3. Lass die Teile zusammen.
 
 ![Schritt 107](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-left-p138.png)
@@ -1028,7 +1028,7 @@ Diese Anpassung ändert die Baureihenfolge und reserviert Eingang 1 für den lin
 ### Schritt 108
 
 1. Halte Kabel 3 vor das Ende des langen grauen Balkens.
-2. Stütze den EV3 und ziehe die rechte Stütze mit der roten Lasche und dem Balken gerade nach außen.
+2. Stütze den EV3 und ziehe die rechte Strebe mit dem roten Halter und dem Balken gerade nach außen.
 3. Der EV3 sitzt jetzt nur noch auf zwei blauen Stiften hinten.
 
 ![Schritt 108](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-right-p138.png)

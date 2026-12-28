@@ -217,7 +217,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 <img src="trays/cable-latch.png" alt="2× 6558" width="106">
 
-1. Feed both leads back between the red corners.
+1. Feed both cables back between the red corners.
 2. Push the short ends of the blue pins down to the collars.
 3. Leave two studs above each corner.
 
@@ -229,7 +229,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 1. Press the 5-hole beam onto the pins using holes 1 and 5.
 2. Leave one stud of each pin above the beam.
-3. Check that both leads slide freely underneath.
+3. Check that both cables slide freely underneath.
 
 ![Step 21](../../studio/guides/lessons/cad-tracked/droidbot-2-close-latch-p27.png)
 
@@ -237,8 +237,8 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 <img src="trays/drive-leads.png" alt="2× 25 cm" width="106">
 
-1. Plug a 25 cm lead into each drive motor.
-2. Mark the left lead B and the right lead C.
+1. Plug a 25 cm cable into each drive motor.
+2. Mark the left cable B and the right cable C.
 3. Keep both plugs above the rear frame.
 
 ![Step 22](../../studio/guides/lessons/cad-tracked/droidbot-2-drive-leads-p29.png)
@@ -265,9 +265,9 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ### Step 25
 
-1. Take the gyro lead around the left rear corner.
+1. Take the gyro cable around the left rear corner.
 2. Bring it forward above the left motor.
-3. Keep all three motor leads behind the rear bar.
+3. Keep all three motor cables behind the rear bar.
 
 ![Step 25](../../studio/guides/lessons/cad-tracked/droidbot-2-gyro-loop-p33.png)
 
@@ -291,7 +291,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 ### Step 28
 
 1. Line up the black pins with the two upper holes on the EV3.
-2. Match the blue pin to the red beam and its axle to the brace tip.
+2. Match the blue pin to the red tab and the axle on the tab to the brace tip.
 3. Press the brace straight in from the right.
 
 ![Step 28](../../studio/guides/lessons/cad-tracked/droidbot-2-clip-brick-p37.png)
@@ -515,7 +515,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ### Step 53
 
-1. Keep the robot upside down.
+1. Keep the robot upside down. Some fitted parts are hidden here.
 2. Pass the plug between the hubs, then between the motors under the large frame.
 3. Lower the red bracket behind the motor, one stud forward of the holes.
 
@@ -568,7 +568,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ### Step 58
 
-1. Count from the front of each brace.
+1. Count from the front of each beam.
 2. Fit hole 5 over the exposed axle and the pin at hole 4 into the first rail hole.
 3. The short axles point forward.
 
@@ -585,7 +585,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 ### Step 60
 
-1. Plug the ultrasonic lead into 4.
+1. Plug the ultrasonic cable into 4.
 2. Leave 1 and 3 free for colour.
 
 ![Step 60](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-sonar-p85.png)
@@ -986,7 +986,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 1. From behind the robot, connect the left colour sensor to 1 with a 35 cm cable.
 2. Keep the loop above the front rail.
-3. Loop the extra cable beside the brick, clear of the marker.
+3. Loop the extra cable beside the brick, clear of the marker. Some fitted parts are hidden here.
 
 ![Step 103](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-left-p136.png)
 
@@ -996,7 +996,7 @@ This adaptation changes the build order and reserves input 1 for the left colour
 
 1. Connect the right colour sensor to 3 with a 25 cm cable.
 2. Keep all cables clear of wheels, buttons and screen.
-3. Tuck the spare length above the right rail.
+3. Tuck the spare length above the right rail. Some fitted parts are hidden here.
 
 ![Step 104](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-right-p138.png)
 

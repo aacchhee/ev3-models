@@ -102,7 +102,7 @@ endeavour:
   - ["A steel ball at the back rolls in every direction, so the robot can turn on the spot.","En stålkule bak ruller i alle retninger, så roboten kan snu på stedet.","Стальной шарик сзади катится в любую сторону, поэтому робот может развернуться на месте.","Eine Stahlkugel hinten rollt in jede Richtung. So kann er auf der Stelle drehen."]
 droidbot-2:
   - ["Two colour sensors help it stop straight on a line.","To fargesensorer hjelper den å stoppe rett på en linje.","Два датчика цвета помогают ему ровно встать на линию.","Zwei Farbsensoren helfen ihm, gerade an einer Linie zu halten."]
-  - ["Small wheels at the front corners roll along a wall and keep it straight.","Små hjul i hjørnene foran ruller langs en vegg og holder den rett.","Маленькие ролики по углам катятся вдоль стены и держат робота ровно.","Kleine Rollen an den vorderen Ecken laufen an der Wand entlang und halten ihn gerade."]
+  - ["Small wheels at the front corners roll along a wall and keep it straight.","Små hjul i hjørnene foran ruller langs en vegg og holder den rett.","Маленькие ролики на передних углах катятся вдоль стены и держат робота ровно.","Kleine Rollen an den vorderen Ecken laufen an der Wand entlang und halten ihn gerade."]
   - ["The gyro measures every turn.","Gyroen måler hver sving.","Гироскоп измеряет каждый поворот.","Der Gyro misst jede Drehung."]
   - ["The medium motor is ready to move a tool of your own.","Den mellomstore motoren er klar til å bevege ditt eget verktøy.","Средний мотор готов двигать инструмент, который вы придумаете сами.","Der mittlere Motor ist bereit für dein eigenes Werkzeug."]
 compact-bot:

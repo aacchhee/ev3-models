@@ -291,7 +291,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 ### Trinn 28
 
 1. Rett de svarte pinnene inn mot de to øvre hullene på EV3-klossen.
-2. Rett den blå pinnen mot den røde bjelken og akselen på bjelken mot enden av staget.
+2. Rett den blå pinnen mot det røde festet og akslingen på festet mot enden av staget.
 3. Trykk staget rett inn fra høyre.
 
 ![Trinn 28](../../studio/guides/lessons/cad-tracked/droidbot-2-clip-brick-p37.png)
@@ -317,7 +317,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 <img src="trays/second-brace.png" alt="1× 32009, 1× 2780" width="212">
 
-1. Snu den andre støtten.
+1. Snu det andre staget.
 2. Sett en svart pinne ved bøyen på den korte armen.
 
 ![Trinn 31](../../studio/guides/lessons/ev3lessons/droidbot-2/42.webp)
@@ -334,7 +334,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 33
 
-1. Trykk venstre støtte fast på det røde festet og EV3-klossen.
+1. Trykk det venstre staget fast på det røde festet og EV3-klossen.
 2. Sjekk at ingen kabel er i klem.
 
 ![Trinn 33](../../studio/guides/lessons/cad-tracked/droidbot-2-fit-second-brace-p44.png)
@@ -364,7 +364,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 <img src="trays/red-brackets.png" alt="2× 3705 (4), 2× 32140" width="212">
 
-1. Sett de svarte akslene i flukt med undersiden av klossene.
+1. Sett de svarte akslingene i flukt med undersiden av klossene.
 2. Skyv på de røde vinklene med de korte armene inn mot åpningen.
 
 ![Trinn 36](../../studio/guides/lessons/ev3lessons/droidbot-2/48.webp)
@@ -388,7 +388,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 39
 
-1. Skyv klossene på akslene med gaffelen på robotens høyre side.
+1. Skyv klossene på akslingene med gaffelen på robotens høyre side.
 2. Begge svarte pinner peker ut.
 
 ![Trinn 39](../../studio/guides/lessons/ev3lessons/droidbot-2/52.webp)
@@ -494,14 +494,14 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 <img src="trays/sonar-axle.png" alt="1× 4519 (3), 2× 6536, 2× 2780" width="318">
 
-1. Sentrer den korte akselen i den stående armen.
+1. Sentrer den korte akslingen i den stående armen.
 2. Sett svarte pinner i de små klossene slik at de peker bakover.
 
 ![Trinn 50](../../studio/guides/lessons/ev3lessons/droidbot-2/70.webp)
 
 ### Trinn 51
 
-1. Skyv klossene på akselen med svarte pinner over den.
+1. Skyv klossene på akslingen med svarte pinner over den.
 
 ![Trinn 51](../../studio/guides/lessons/ev3lessons/droidbot-2/71.webp)
 
@@ -515,7 +515,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 53
 
-1. La roboten ligge opp ned.
+1. La roboten ligge opp ned. Noen monterte deler er skjult her.
 2. Før pluggen mellom navene og videre mellom motorene under den store rammen.
 3. Senk den røde vinkelen bak motoren, én knott foran hullene.
 
@@ -537,7 +537,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 <img src="trays/brace-axle.png" alt="1× 32073 (5)" width="106">
 
-1. Sentrer akselen gjennom hull 2 på hver side og sensoren.
+1. Sentrer akslingen gjennom hull 2 på hver side og sensoren.
 2. La én knott stikke ut på hver side.
 
 ![Trinn 55](../../studio/guides/lessons/cad-tracked/droidbot-2-brace-axle-p79.png)
@@ -549,7 +549,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 <img src="trays/outriggers.png" alt="2× 41678, 2× 4519 (3), 4× 2780" width="318">
 
 1. Sett de to svarte pinnene på innsiden av hver gaffel.
-2. La én knott av akselen stikke frem.
+2. La én knott av akslingen stikke frem.
 
 ![Trinn 56](../../studio/guides/lessons/cad-tracked/droidbot-2-outriggers-p81.png)
 
@@ -568,7 +568,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 58
 
-1. Tell forfra på hver støtte.
+1. Tell forfra på hver bjelke.
 2. Sett hull 5 over akslingen og pinnen ved hull 4 i det første hullet i skinnen.
 3. De korte akslingene peker framover.
 
@@ -605,7 +605,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 <img src="trays/bearings.png" alt="2× 55013 (8), 2× 48989" width="212">
 
 1. Ta begge de grå hjullagrene.
-2. Skyv hver aksel gjennom et endehull i en grå lagerkloss.
+2. Skyv hver aksling gjennom et endehull i en grå lagerkloss.
 3. Skyv stoppen mot lagerklossen.
 
 ![Trinn 62](../../studio/guides/lessons/cad-tracked/droidbot-2-bearings-p87.png)
@@ -628,7 +628,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 <img src="trays/inner-bushes.png" alt="2× 6590" width="106">
 
 1. Sett på de indre bøssingene.
-2. La 3 knotter av hver aksel stå igjen til motoren.
+2. La 3 knotter av hver aksling stå igjen til motoren.
 
 ![Trinn 64](../../studio/guides/lessons/cad-tracked/droidbot-2-inner-bushes-p89.png)
 
@@ -636,7 +636,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 65
 
-1. Skyv akslene inn i de røde navene.
+1. Skyv akslingene inn i de røde navene.
 2. Rett begge lagrene fremover og la dem svinge fritt.
 
 ![Trinn 65](../../studio/guides/lessons/cad-tracked/droidbot-2-mount-wheels-p90.png)
@@ -923,7 +923,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 <img src="trays/rear-axles.png" alt="2× 4519 (3)" width="106">
 
 1. Rett inn de bakre klossene mot hull 4 forfra.
-2. Trykk en 3L-aksel gjennom begge klossene og skinnen til den er i flukt med toppen.
+2. Trykk en 3L-aksling gjennom begge klossene og skinnen til den er i flukt med toppen.
 3. Sjekk at begge sensorkontaktene vender opp.
 
 ![Trinn 96](../../studio/guides/lessons/cad-tracked/droidbot-2-rear-axles-p126.png)
@@ -975,7 +975,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 102
 
-1. Sett endehullene over de svarte akslene.
+1. Sett endehullene over de svarte akslingene.
 2. Hold kablene unna det grønne merket.
 
 ![Trinn 102](../../studio/guides/lessons/cad-tracked/droidbot-2-mount-marker-p135.png)
@@ -986,7 +986,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. Sett bakfra kobler du venstre fargesensor til 1 med en kabel på 35 cm.
 2. Hold løkken over den fremre bjelken.
-3. Legg resten av kabelen i en løkke ved siden av klossen, unna markøren.
+3. Legg resten av kabelen i en løkke ved siden av klossen, unna det grønne merket. Noen monterte deler er skjult her.
 
 ![Trinn 103](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-left-p136.png)
 
@@ -996,7 +996,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 1. Koble høyre fargesensor til 3 med en kabel på 25 cm.
 2. Hold kablene unna hjul, knapper og skjerm.
-3. Legg den ekstra kabellengden over høyre skinne.
+3. Legg den ekstra kabellengden over høyre skinne. Noen monterte deler er skjult her.
 
 ![Trinn 104](../../studio/guides/lessons/cad-tracked/droidbot-2-wire-right-p138.png)
 
@@ -1019,8 +1019,8 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 
 ### Trinn 107
 
-1. Hold EV3 stødig (kablene er skjult på begge bildene av støttene).
-2. Trekk den hvite venstre støtten rett ut sammen med den røde fliken, den svarte T-en og den grå bjelken.
+1. Hold EV3 stødig (kablene er skjult på begge bildene av stagene).
+2. Trekk det hvite venstre staget rett ut sammen med det røde festet, den svarte T-en og den grå bjelken.
 3. Hold delene sammen.
 
 ![Trinn 107](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-left-p138.png)
@@ -1028,7 +1028,7 @@ Denne tilpasningen endrer byggerekkefølgen og bruker inngang 1 til venstre farg
 ### Trinn 108
 
 1. Hold kabel 3 foran enden av den lange grå bjelken.
-2. Støtt EV3 og trekk høyre støtte rett ut sammen med den røde fliken og bjelken.
+2. Støtt EV3 og trekk det høyre staget rett ut sammen med det røde festet og bjelken.
 3. Nå hviler EV3 bare på to blå pinner bak.
 
 ![Trinn 108](../../studio/guides/lessons/cad-tracked/droidbot-2-battery-right-p138.png)

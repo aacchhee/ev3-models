@@ -1224,7 +1224,7 @@
         ],
         [
           "Setze den Gyrosensor links an die Stelle mit der Aufschrift Gyro.",
-          "Setze rechts den Tastsensor mit der Taste nach vorn ein.",
+          "Setze rechts den Berührungssensor mit der Taste nach vorn ein.",
           "Setze die beiden mittleren blauen Stifte auf dem Foto erst in Schritt 7 ein."
         ]
       ],
@@ -1997,7 +1997,7 @@
         [
           "Schließe ein 25 cm langes Kabel am mittleren Motor an.",
           "Schließe ein 35 cm langes Kabel am Gyrosensor an.",
-          "Lass die Buchse am Tastsensor frei."
+          "Lass die Buchse am Berührungssensor frei."
         ]
       ],
       "eye": [
@@ -2018,7 +2018,7 @@
       ],
       "text": [
         [
-          "Feed both leads back between the red corners.",
+          "Feed both cables back between the red corners.",
           "Push the short ends of the blue pins down to the collars.",
           "Leave two studs above each corner."
         ],
@@ -2085,7 +2085,7 @@
         [
           "Press the 5-hole beam onto the pins using holes 1 and 5.",
           "Leave one stud of each pin above the beam.",
-          "Check that both leads slide freely underneath."
+          "Check that both cables slide freely underneath."
         ],
         [
           "Trykk bjelken med 5 hull på pinnene gjennom hull 1 og 5.",
@@ -2144,8 +2144,8 @@
       "refs": [],
       "text": [
         [
-          "Plug a 25 cm lead into each drive motor.",
-          "Mark the left lead B and the right lead C.",
+          "Plug a 25 cm cable into each drive motor.",
+          "Mark the left cable B and the right cable C.",
           "Keep both plugs above the rear frame."
         ],
         [
@@ -2218,12 +2218,12 @@
           "La én knott stikke ut på hver side."
         ],
         [
-          "Считайте отверстия от конца длинного плеча белой балки.",
+          "Считайте отверстия от конца длинного плеча белой распорки.",
           "Вставьте синий штифт длинным концом во второе отверстие.",
           "С обеих сторон должен выступать один модуль."
         ],
         [
-          "Zähle vom Ende des langen weißen Arms aus.",
+          "Zähle vom langen Ende der weißen Strebe aus.",
           "Schiebe das lange Ende des blauen Stifts durch Loch 2.",
           "Lass auf jeder Seite eine Noppe überstehen."
         ]
@@ -2268,9 +2268,9 @@
           "Legg staget til side."
         ],
         [
-          "Переверните балку.",
+          "Переверните распорку.",
           "Вставьте чёрные штифты в оба круглых отверстия короткого плеча.",
-          "Отложите балку."
+          "Отложите распорку."
         ],
         [
           "Drehe die Strebe um.",
@@ -2306,9 +2306,9 @@
       "refs": [],
       "text": [
         [
-          "Take the gyro lead around the left rear corner.",
+          "Take the gyro cable around the left rear corner.",
           "Bring it forward above the left motor.",
-          "Keep all three motor leads behind the rear bar."
+          "Keep all three motor cables behind the rear bar."
         ],
         [
           "Før gyrokabelen rundt venstre bakre hjørne.",
@@ -2463,22 +2463,22 @@
       "text": [
         [
           "Line up the black pins with the two upper holes on the EV3.",
-          "Match the blue pin to the red beam and its axle to the brace tip.",
+          "Match the blue pin to the red tab and the axle on the tab to the brace tip.",
           "Press the brace straight in from the right."
         ],
         [
           "Rett de svarte pinnene inn mot de to øvre hullene på EV3-klossen.",
-          "Rett den blå pinnen mot den røde bjelken og akselen på bjelken mot enden av staget.",
+          "Rett den blå pinnen mot det røde festet og akslingen på festet mot enden av staget.",
           "Trykk staget rett inn fra høyre."
         ],
         [
           "Совместите чёрные штифты с двумя верхними отверстиями EV3.",
-          "Совместите синий штифт с отверстием красной балки, а её ось — с концом белой.",
-          "Прижмите белую балку справа без поворота."
+          "Совместите синий штифт с отверстием красного крепления, а ось крепления с концом распорки.",
+          "Прижмите белую распорку справа без поворота."
         ],
         [
           "Richte die schwarzen Stifte auf die beiden oberen Löcher am EV3 aus.",
-          "Richte den blauen Stift auf den roten Balken und dessen Achse auf das Strebenende aus.",
+          "Richte den blauen Stift auf den roten Halter und dessen Achse auf das Strebenende aus.",
           "Drücke die Strebe von rechts gerade hinein."
         ]
       ],
@@ -2724,15 +2724,15 @@
           "Put a black pin beside the bend on the short arm."
         ],
         [
-          "Snu den andre støtten.",
+          "Snu det andre staget.",
           "Sett en svart pinne ved bøyen på den korte armen."
         ],
         [
-          "Переверните другую опору.",
+          "Переверните другую распорку.",
           "Вставьте чёрный штифт рядом со сгибом на коротком плече."
         ],
         [
-          "Drehe die andere Stütze um.",
+          "Drehe die andere Strebe um.",
           "Setze einen schwarzen Stift neben den Knick am kurzen Arm."
         ]
       ],
@@ -2776,7 +2776,7 @@
         [
           "Переверните распорку. Считайте от длинного конца.",
           "Вставьте чёрный штифт в отверстие 3.",
-          "Вставьте синий в отверстие 2 так, чтобы он выступал на одно деление с каждой стороны."
+          "Вставьте синий в отверстие 2 так, чтобы он выступал на один модуль с каждой стороны."
         ],
         [
           "Drehe die Strebe um. Zähle vom langen Ende.",
@@ -2816,15 +2816,15 @@
           "Check that no cable is trapped."
         ],
         [
-          "Trykk venstre støtte fast på det røde festet og EV3-klossen.",
+          "Trykk det venstre staget fast på det røde festet og EV3-klossen.",
           "Sjekk at ingen kabel er i klem."
         ],
         [
-          "Прижмите левую опору к красному креплению и блоку EV3.",
+          "Прижмите левую распорку к красному креплению и блоку EV3.",
           "Проверьте, не зажаты ли кабели."
         ],
         [
-          "Drücke die linke Stütze auf die rote Lasche und den EV3.",
+          "Drücke die linke Strebe auf den roten Halter und den EV3.",
           "Prüfe, ob alle Kabel frei liegen."
         ]
       ],
@@ -2983,7 +2983,7 @@
           "Slide on the red brackets with short legs towards the gap."
         ],
         [
-          "Sett de svarte akslene i flukt med undersiden av klossene.",
+          "Sett de svarte akslingene i flukt med undersiden av klossene.",
           "Skyv på de røde vinklene med de korte armene inn mot åpningen."
         ],
         [
@@ -3151,7 +3151,7 @@
           "Both black pins point out."
         ],
         [
-          "Skyv klossene på akslene med gaffelen på robotens høyre side.",
+          "Skyv klossene på akslingene med gaffelen på robotens høyre side.",
           "Begge svarte pinner peker ut."
         ],
         [
@@ -3532,7 +3532,7 @@
         [
           "Stecke rechts den längeren Balken mit dem hintersten Loch auf den blauen Stift.",
           "Lass vorn ein Loch vor dem schwarzen Stift frei.",
-          "Lass den Tastsensor trotz des Kabels auf dem Foto ohne Anschluss."
+          "Lass den Berührungssensor trotz des Kabels auf dem Foto ohne Anschluss."
         ]
       ],
       "eye": [
@@ -3817,7 +3817,7 @@
           "Pin the small blocks with black pins pointing back."
         ],
         [
-          "Sentrer den korte akselen i den stående armen.",
+          "Sentrer den korte akslingen i den stående armen.",
           "Sett svarte pinner i de små klossene slik at de peker bakover."
         ],
         [
@@ -3868,7 +3868,7 @@
           "Slide the blocks onto the axle with black pins above it."
         ],
         [
-          "Skyv klossene på akselen med svarte pinner over den."
+          "Skyv klossene på akslingen med svarte pinner over den."
         ],
         [
           "Наденьте блоки на ось так, чтобы чёрные штифты были над осью и смотрели назад."
@@ -3942,22 +3942,22 @@
       "refs": [],
       "text": [
         [
-          "Keep the robot upside down.",
+          "Keep the robot upside down. Some fitted parts are hidden here.",
           "Pass the plug between the hubs, then between the motors under the large frame.",
           "Lower the red bracket behind the motor, one stud forward of the holes."
         ],
         [
-          "La roboten ligge opp ned.",
+          "La roboten ligge opp ned. Noen monterte deler er skjult her.",
           "Før pluggen mellom navene og videre mellom motorene under den store rammen.",
           "Senk den røde vinkelen bak motoren, én knott foran hullene."
         ],
         [
-          "Оставьте робота дном вверх.",
+          "Оставьте робота дном вверх. Некоторые установленные детали здесь скрыты.",
           "Проведите штекер между ступицами, затем между моторами под большой рамой.",
-          "Опустите красный уголок за мотором на одно деление впереди отверстий."
+          "Опустите красный уголок за мотором на один модуль впереди отверстий."
         ],
         [
-          "Lass den Roboter umgedreht liegen.",
+          "Lass den Roboter umgedreht liegen. Einige schon eingebaute Teile sind hier ausgeblendet.",
           "Führe den Stecker zwischen den Naben durch, dann zwischen den Motoren unter dem großen Rahmen hindurch.",
           "Senke den roten Winkel hinter dem Motor eine Noppe vor den Löchern ab."
         ]
@@ -3998,7 +3998,7 @@
         ],
         [
           "Ближний приводной мотор здесь скрыт.",
-          "Сдвиньте узел на одно деление назад.",
+          "Сдвиньте узел на один модуль назад.",
           "Передние штифты войдут в датчик, а задние одновременно с ними в раму."
         ],
         [
@@ -4085,12 +4085,12 @@
           "Leave one stud on each side."
         ],
         [
-          "Sentrer akselen gjennom hull 2 på hver side og sensoren.",
+          "Sentrer akslingen gjennom hull 2 på hver side og sensoren.",
           "La én knott stikke ut på hver side."
         ],
         [
           "Отцентрируйте ось в отверстиях 2 с обеих сторон и в датчике.",
-          "Оставьте по одному делению с каждой стороны."
+          "Оставьте по одному модулю с каждой стороны."
         ],
         [
           "Zentriere die Achse in Loch 2 auf jeder Seite und im Sensor.",
@@ -4144,11 +4144,11 @@
         ],
         [
           "Sett de to svarte pinnene på innsiden av hver gaffel.",
-          "La én knott av akselen stikke frem."
+          "La én knott av akslingen stikke frem."
         ],
         [
           "Вставьте по два чёрных штифта с внутренней стороны каждой вилки.",
-          "Оставьте спереди по одному делению оси."
+          "Оставьте спереди по одному модулю оси."
         ],
         [
           "Stecke die beiden schwarzen Stifte von innen in jede Gabel.",
@@ -4272,22 +4272,22 @@
       "refs": [],
       "text": [
         [
-          "Count from the front of each brace.",
+          "Count from the front of each beam.",
           "Fit hole 5 over the exposed axle and the pin at hole 4 into the first rail hole.",
           "The short axles point forward."
         ],
         [
-          "Tell forfra på hver støtte.",
+          "Tell forfra på hver bjelke.",
           "Sett hull 5 over akslingen og pinnen ved hull 4 i det første hullet i skinnen.",
           "De korte akslingene peker framover."
         ],
         [
-          "Считайте от переднего конца каждой опоры.",
+          "Считайте от переднего конца каждой балки.",
           "Наденьте отверстие 5 на ось и вставьте штифт у отверстия 4 в первое отверстие рейки.",
           "Короткие оси направлены вперёд."
         ],
         [
-          "Zähle an jeder Stütze von vorn.",
+          "Zähle an jedem Balken von vorn.",
           "Setze Loch 5 auf die Achse und den Stift an Loch 4 ins erste Loch der Schiene.",
           "Die kurzen Achsen zeigen nach vorn."
         ]
@@ -4373,7 +4373,7 @@
       "refs": [],
       "text": [
         [
-          "Plug the ultrasonic lead into 4.",
+          "Plug the ultrasonic cable into 4.",
           "Leave 1 and 3 free for colour."
         ],
         [
@@ -4493,7 +4493,7 @@
         ],
         [
           "Ta begge de grå hjullagrene.",
-          "Skyv hver aksel gjennom et endehull i en grå lagerkloss.",
+          "Skyv hver aksling gjennom et endehull i en grå lagerkloss.",
           "Skyv stoppen mot lagerklossen."
         ],
         [
@@ -4608,11 +4608,11 @@
         ],
         [
           "Sett på de indre bøssingene.",
-          "La 3 knotter av hver aksel stå igjen til motoren."
+          "La 3 knotter av hver aksling stå igjen til motoren."
         ],
         [
           "Наденьте внутренние втулки.",
-          "Оставьте по 3 деления оси для каждого мотора."
+          "Оставьте по 3 модуля оси для каждого мотора."
         ],
         [
           "Setze die inneren Buchsen auf.",
@@ -4666,7 +4666,7 @@
           "Aim both bearings forward and keep them free to swing."
         ],
         [
-          "Skyv akslene inn i de røde navene.",
+          "Skyv akslingene inn i de røde navene.",
           "Rett begge lagrene fremover og la dem svinge fritt."
         ],
         [
@@ -4743,7 +4743,7 @@
         ],
         [
           "На столе вставьте длинные штифты в отверстия 5 от обоих концов.",
-          "С каждой стороны оставьте по одному делению."
+          "С каждой стороны оставьте по одному модулю."
         ],
         [
           "Stecke auf dem Tisch die langen Stifte in Loch 5 von beiden Enden.",
@@ -5056,7 +5056,7 @@
         ],
         [
           "Наденьте балку на 13 отверстий на все 6 штифтов.",
-          "Оставьте снаружи по одному делению 4 длинных штифтов."
+          "Оставьте снаружи по одному модулю 4 длинных штифтов."
         ],
         [
           "Drücke den Balken mit 13 Löchern auf alle 6 Stifte.",
@@ -6330,7 +6330,7 @@
           "В отверстие 2 вставьте круглые концы синих штифтов, крестовиной вверх."
         ],
         [
-          "Stecke schwarze Stifte unten in die Löcher 1 und 3 jeder grauen Strebe.",
+          "Stecke schwarze Stifte unten in die Löcher 1 und 3 jeder grauen Schiene.",
           "Stecke die runden Enden in Loch 2, die blauen Achsenden zeigen hoch."
         ]
       ],
@@ -6546,7 +6546,7 @@
         ],
         [
           "Сзади вставьте длинные концы штифтов в верхние отверстия датчиков.",
-          "Оставьте по одному делению с обеих сторон."
+          "Оставьте по одному модулю с обеих сторон."
         ],
         [
           "Schiebe das lange Ende jedes Stifts von hinten durch das oberste Sensorloch.",
@@ -6930,7 +6930,7 @@
         ],
         [
           "Rett inn de bakre klossene mot hull 4 forfra.",
-          "Trykk en 3L-aksel gjennom begge klossene og skinnen til den er i flukt med toppen.",
+          "Trykk en 3L-aksling gjennom begge klossene og skinnen til den er i flukt med toppen.",
           "Sjekk at begge sensorkontaktene vender opp."
         ],
         [
@@ -7397,7 +7397,7 @@
           "Keep the green marker clear of the cables."
         ],
         [
-          "Sett endehullene over de svarte akslene.",
+          "Sett endehullene over de svarte akslingene.",
           "Hold kablene unna det grønne merket."
         ],
         [
@@ -7465,22 +7465,22 @@
         [
           "From behind the robot, connect the left colour sensor to 1 with a 35 cm cable.",
           "Keep the loop above the front rail.",
-          "Loop the extra cable beside the brick, clear of the marker."
+          "Loop the extra cable beside the brick, clear of the marker. Some fitted parts are hidden here."
         ],
         [
           "Sett bakfra kobler du venstre fargesensor til 1 med en kabel på 35 cm.",
           "Hold løkken over den fremre bjelken.",
-          "Legg resten av kabelen i en løkke ved siden av klossen, unna markøren."
+          "Legg resten av kabelen i en løkke ved siden av klossen, unna det grønne merket. Noen monterte deler er skjult her."
         ],
         [
           "Если смотреть сзади, подключите левый датчик цвета к 1 кабелем 35 см.",
           "Держите петлю над передней балкой.",
-          "Уложите лишний кабель петлёй сбоку от блока, подальше от указателя."
+          "Уложите лишний кабель петлёй сбоку от блока, подальше от зелёной метки. Некоторые установленные детали здесь скрыты."
         ],
         [
           "Verbinde von hinten gesehen den linken Farbsensor über 35 cm Kabel mit 1.",
           "Halte die Schlaufe über dem vorderen Balken.",
-          "Lege die übrige Kabellänge als Schlaufe neben den Stein, weg vom Zeiger."
+          "Lege die übrige Kabellänge als Schlaufe neben den Stein, weg von der grünen Markierung. Einige schon eingebaute Teile sind hier ausgeblendet."
         ]
       ],
       "eye": [
@@ -7551,22 +7551,22 @@
         [
           "Connect the right colour sensor to 3 with a 25 cm cable.",
           "Keep all cables clear of wheels, buttons and screen.",
-          "Tuck the spare length above the right rail."
+          "Tuck the spare length above the right rail. Some fitted parts are hidden here."
         ],
         [
           "Koble høyre fargesensor til 3 med en kabel på 25 cm.",
           "Hold kablene unna hjul, knapper og skjerm.",
-          "Legg den ekstra kabellengden over høyre skinne."
+          "Legg den ekstra kabellengden over høyre skinne. Noen monterte deler er skjult her."
         ],
         [
           "Подключите правый датчик цвета к 3 кабелем 25 см.",
           "Уберите кабели от колёс, кнопок и экрана.",
-          "Уложите запас кабеля над правой рейкой."
+          "Уложите запас кабеля над правой рейкой. Некоторые установленные детали здесь скрыты."
         ],
         [
           "Verbinde den rechten Farbsensor über 25 cm Kabel mit 3.",
           "Halte die Kabel von Rädern, Tasten und Display fern.",
-          "Lege das übrige Kabel über die rechte Schiene."
+          "Lege das übrige Kabel über die rechte Schiene. Einige schon eingebaute Teile sind hier ausgeblendet."
         ]
       ],
       "eye": [
@@ -7767,7 +7767,7 @@
         ],
         [
           "Schalte den EV3 aus und lass den Akku zum Laden im Roboter.",
-          "Bei sechs AA-Batterien drücke die Laschen und ziehe die Stecker 2 und 4 am EV3 heraus.",
+          "Bei sechs AA-Batterien drücke die Rastnasen und ziehe die Stecker 2 und 4 am EV3 heraus.",
           "Lege beide Kabelschlaufen hinter den Roboter."
         ]
       ],
@@ -7802,18 +7802,18 @@
           "Keep the brace in one piece."
         ],
         [
-          "Hold EV3 stødig (kablene er skjult på begge bildene av støttene).",
-          "Trekk den hvite venstre støtten rett ut sammen med den røde fliken, den svarte T-en og den grå bjelken.",
+          "Hold EV3 stødig (kablene er skjult på begge bildene av stagene).",
+          "Trekk det hvite venstre staget rett ut sammen med det røde festet, den svarte T-en og den grå bjelken.",
           "Hold delene sammen."
         ],
         [
-          "Придерживайте EV3 (на обоих рисунках стоек кабели скрыты).",
-          "Снимите белую левую стойку вместе с красной планкой, чёрной Т-деталью и серой балкой, потянув вбок.",
-          "Не разбирайте стойку."
+          "Придерживайте EV3 (на обоих рисунках распорок кабели скрыты).",
+          "Снимите белую левую распорку вместе с красным креплением, чёрной Т-деталью и серой балкой, потянув вбок.",
+          "Не разбирайте распорку."
         ],
         [
-          "Halte den EV3 fest (Kabel in beiden Ansichten der Stützen ausgeblendet).",
-          "Ziehe die weiße linke Stütze mit der roten Lasche, dem schwarzen T und dem grauen Balken gerade nach außen.",
+          "Halte den EV3 fest (Kabel in beiden Ansichten der Streben ausgeblendet).",
+          "Ziehe die weiße linke Strebe mit dem roten Halter, dem schwarzen T und dem grauen Balken gerade nach außen.",
           "Lass die Teile zusammen."
         ]
       ],
@@ -7872,17 +7872,17 @@
         ],
         [
           "Hold kabel 3 foran enden av den lange grå bjelken.",
-          "Støtt EV3 og trekk høyre støtte rett ut sammen med den røde fliken og bjelken.",
+          "Støtt EV3 og trekk det høyre staget rett ut sammen med det røde festet og bjelken.",
           "Nå hviler EV3 bare på to blå pinner bak."
         ],
         [
           "Отведите кабель 3 вперёд за конец длинной серой балки.",
-          "Придерживая EV3, потяните правую стойку вбок вместе с красной планкой и балкой.",
+          "Придерживая EV3, потяните правую распорку вбок вместе с красным креплением и балкой.",
           "Теперь EV3 держится только на двух синих штифтах сзади."
         ],
         [
           "Halte Kabel 3 vor das Ende des langen grauen Balkens.",
-          "Stütze den EV3 und ziehe die rechte Stütze mit der roten Lasche und dem Balken gerade nach außen.",
+          "Stütze den EV3 und ziehe die rechte Strebe mit dem roten Halter und dem Balken gerade nach außen.",
           "Der EV3 sitzt jetzt nur noch auf zwei blauen Stiften hinten."
         ]
       ],
@@ -8037,7 +8037,7 @@
         ],
         [
           "Придерживая EV3, отстегните крышку снизу.",
-          "Замените все шесть батареек AA по меткам + и −.",
+          "Замените все шесть батареек AA по знакам + и −.",
           "Защёлкните крышку и соберите всё в обратном порядке, включая штекеры 2 и 4."
         ],
         [
