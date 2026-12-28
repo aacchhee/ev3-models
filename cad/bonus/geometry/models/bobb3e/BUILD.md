@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 **406** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 84
+## 1 / 90
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=2) · 1 × `64179:71` · 4 × `6558:1` · 2 × `95658:15`
 
@@ -30,37 +30,43 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 1](steps/bobb3e-01.png)
 
-## 2 / 84
+![BOBB3E · 1a](steps/bobb3e-01a.png)
+
+## 2 / 90
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=3) · 2 × `2780:0` · 2 × `60484:0` · 2 × `6536:4` · 4 × `6558:1`
 
-**EN** · Turn the model over. Push two long blue pins into each T beam, short end first. Fit the T beams from the middle, one after the other (small picture). Press the red blocks with their black pins on from behind, cross holes at the top.
+**EN** · Turn the model over. Push two long blue pins into each T beam, short end first. Fit the T beams from the middle, one after the other (first two small pictures). Press the red blocks with their black pins on from behind, cross holes at the top.
 
-**NB** · Snu modellen. Skyv to lange blå pinner inn i hver T-bjelke, den korte enden først. Sett T-bjelkene på fra midten, én om gangen (lite bilde). Trykk de røde klossene med de svarte pinnene på bakfra, med krysshullene øverst.
+**NB** · Snu modellen. Skyv to lange blå pinner inn i hver T-bjelke, den korte enden først. Sett T-bjelkene på fra midten, én om gangen (de to første små bildene). Trykk de røde klossene med de svarte pinnene på bakfra, med krysshullene øverst.
 
-**RU** · Переверните модель. Вставьте в каждую Т-балку два длинных синих штифта коротким концом вперёд. Поставьте Т-балки со стороны середины, одну за другой (малый рисунок). Сзади прижмите красные блоки с чёрными штифтами, крестовые отверстия сверху.
+**RU** · Переверните модель. Вставьте в каждую Т-балку два длинных синих штифта коротким концом вперёд. Поставьте Т-балки со стороны середины, одну за другой (первые два малых рисунка). Сзади прижмите красные блоки с чёрными штифтами, крестовые отверстия сверху.
 
-**DE** · Drehe das Modell um. Stecke in jeden T-Träger zwei lange blaue Stifte, das kurze Ende voran. Setze die T-Träger nacheinander von der Mitte aus an (kleines Bild). Drücke die roten Blöcke mit ihren schwarzen Stiften von hinten an, die Kreuzlöcher oben.
+**DE** · Drehe das Modell um. Stecke in jeden T-Träger zwei lange blaue Stifte, das kurze Ende voran. Setze die T-Träger nacheinander von der Mitte aus an (die ersten zwei kleinen Bilder). Drücke die roten Blöcke mit ihren schwarzen Stiften von hinten an, die Kreuzlöcher oben.
 
 ![BOBB3E · 2](steps/bobb3e-02.png)
 
 ![BOBB3E · 2a](steps/bobb3e-02a.png)
 
-## 3 / 84
+![BOBB3E · 2b](steps/bobb3e-02b.png)
+
+![BOBB3E · 2c](steps/bobb3e-02c.png)
+
+## 3 / 90
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=4) · 7 × `2780:0` · 1 × `32270:0` · 1 × `32278:0` · 2 × `6558:1` · 1 × `87083:72`
 
-**EN** · Build the right track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.
+**EN** · Build the right track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Push long blue pins into 6 and 12 from inside, long end first.
 
-**NB** · Bygg høyre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Lange blå pinner skal i 6 og 12 med den lange enden utover.
+**NB** · Bygg høyre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Skyv lange blå pinner inn i 6 og 12 fra innsiden, den lange enden først.
 
-**RU** · Соберите правую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте в 6 и 12 длинным концом наружу.
+**RU** · Соберите правую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте изнутри в 6 и 12 длинным концом вперёд.
 
-**DE** · Baue die rechte Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Lange blaue Stifte kommen in 6 und 12, das lange Ende nach außen.
+**DE** · Baue die rechte Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Stecke lange blaue Stifte von innen in 6 und 12, das lange Ende voran.
 
 ![BOBB3E · 3](steps/bobb3e-03.png)
 
-## 4 / 84
+## 4 / 90
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=5) · 1 × `32009:0` · 1 × `32316:0` · 2 × `32523:0` · 1 × `32524:0` · 1 × `43093:1`
 
@@ -74,21 +80,27 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 4](steps/bobb3e-04.png)
 
-## 5 / 84
+![BOBB3E · 4a](steps/bobb3e-04a.png)
+
+## 5 / 90
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=6) · 1 × `32123b:14` · 1 × `32209:72` · 1 × `32269:0` · 1 × `56145:0`
 
-**EN** · Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.
+**EN** · Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside, up to its stop. Push the rim on against the 3-hole beam, hub outwards, then the half bush. Half a hole's width of axle sticks out.
 
-**NB** · Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden til tannhjulene griper inn i hverandre. Navet i felgen peker utover.
+**NB** · Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden, helt til stoppen. Skyv felgen inntil 3-hullsbjelken med navet utover, så halvbøssingen. En halv hullbredde av akselen stikker ut.
 
-**RU** · Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3, пока шестерни не войдут в зацепление. Ступица обода направлена наружу.
+**RU** · Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3 до упора. Наденьте обод вплотную к балке на 3 отверстия, ступицей наружу, затем полувтулку. Ось выступает на половину ширины отверстия.
 
-**DE** · Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen durch Loch 3, bis die Zahnräder ineinandergreifen. Die Nabe der Felge zeigt nach außen.
+**DE** · Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen bis zum Anschlag durch Loch 3. Schiebe die Felge bis an den 3er-Träger auf, die Nabe nach außen, dann die Halbbuchse. Die Achse steht eine halbe Lochbreite über.
 
 ![BOBB3E · 5](steps/bobb3e-05.png)
 
-## 6 / 84
+![BOBB3E · 5a](steps/bobb3e-05a.png)
+
+![BOBB3E · 5b](steps/bobb3e-05b.png)
+
+## 6 / 90
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=7) · 1 × `32138:71` · 1 × `48989:71` · 1 × `6558:1`
 
@@ -102,21 +114,27 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 6](steps/bobb3e-06.png)
 
-## 7 / 84
+![BOBB3E · 6a](steps/bobb3e-06a.png)
+
+## 7 / 90
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=8) · 2 × `2780:0` · 1 × `32123b:14` · 1 × `32524:0` · 1 × `3706:0` · 1 × `56145:0`
 
-**EN** · Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.
+**EN** · Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle, so that one hole's width of axle sticks out. Push the axle through the ringed middle hole of the rear 3-hole beam, the last hole of the long beam and the bent beam, until the rim meets the 3-hole beam. The wheel stays loose until step 8.
 
-**NB** · Sett den andre felgen og en halvbøssing på 6L-akselen med navet utover. La akselen stikke ut like langt som ett hull er bredt. Den andre enden skal gjennom den bakre 3-hullsbjelken og inn i det siste hullet i den lange bjelken.
+**NB** · Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen, slik at én hullbredde av akselen stikker ut. Skyv akselen gjennom det midterste hullet med ring i den bakre 3-hullsbjelken, det siste hullet i den lange bjelken og den bøyde bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn 8.
 
-**RU** · Наденьте второй обод и полувтулку на ось 6L ступицей наружу. Пусть ось выступает на ширину одного отверстия. Другой её конец проходит через заднюю балку на 3 отверстия в последнее отверстие длинной балки.
+**RU** · Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку так, чтобы ось выступала на ширину одного отверстия. Проденьте ось через среднее отверстие с кольцом в задней балке на 3 отверстия, последнее отверстие длинной балки и гнутую балку, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага 8.
 
-**DE** · Stecke die zweite Felge und eine Halbbuchse auf die 6L-Achse, die Nabe nach außen. Lass die Achse eine Lochbreite überstehen. Ihr anderes Ende geht durch den hinteren 3er-Träger in das letzte Loch des langen Trägers.
+**DE** · Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse so auf die 6L-Achse, dass die Achse eine Lochbreite übersteht. Schiebe die Achse durch das mittlere Loch mit Ring im hinteren 3er-Träger, das letzte Loch des langen Trägers und den gebogenen Träger, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt 8 lose.
 
 ![BOBB3E · 7](steps/bobb3e-07.png)
 
-## 8 / 84
+![BOBB3E · 7a](steps/bobb3e-07a.png)
+
+![BOBB3E · 7b](steps/bobb3e-07b.png)
+
+## 8 / 90
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=9) · 1 × `32278:0`
 
@@ -130,7 +148,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 8](steps/bobb3e-08.png)
 
-## 9 / 84
+## 9 / 90
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=10)
 
@@ -144,7 +162,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 9](steps/bobb3e-09.png)
 
-## 10 / 84
+![BOBB3E · 9a](steps/bobb3e-09a.png)
+
+## 10 / 90
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=11) · 2 × `2780:0` · 1 × `32523:0` · 1 × `40490:0` · 2 × `42003:4` · 2 × `43093:1` · 1 × `48989:71` · 2 × `6558:1`
 
@@ -158,7 +178,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 10](steps/bobb3e-10.png)
 
-## 11 / 84
+## 11 / 90
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=11)
 
@@ -172,7 +192,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 11](steps/bobb3e-11.png)
 
-## 12 / 84
+![BOBB3E · 11a](steps/bobb3e-11a.png)
+
+## 12 / 90
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=12) · 2 × `32034:4` · 4 × `32054:4` · 2 × `32184:4` · 2 × `32526:0` · 4 × `4519:71`
 
@@ -186,7 +208,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 12](steps/bobb3e-12.png)
 
-## 13 / 84
+![BOBB3E · 12a](steps/bobb3e-12a.png)
+
+## 13 / 90
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=12)
 
@@ -200,21 +224,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 13](steps/bobb3e-13.png)
 
-## 14 / 84
+## 14 / 90
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=13) · 7 × `2780:0` · 1 × `32270:0` · 1 × `32278:0` · 2 × `6558:1` · 1 × `87083:72`
 
-**EN** · Build the left track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.
+**EN** · Build the left track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Push long blue pins into 6 and 12 from inside, long end first.
 
-**NB** · Bygg venstre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Lange blå pinner skal i 6 og 12 med den lange enden utover.
+**NB** · Bygg venstre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Skyv lange blå pinner inn i 6 og 12 fra innsiden, den lange enden først.
 
-**RU** · Соберите левую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте в 6 и 12 длинным концом наружу.
+**RU** · Соберите левую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте изнутри в 6 и 12 длинным концом вперёд.
 
-**DE** · Baue die linke Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Lange blaue Stifte kommen in 6 und 12, das lange Ende nach außen.
+**DE** · Baue die linke Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Stecke lange blaue Stifte von innen in 6 und 12, das lange Ende voran.
 
 ![BOBB3E · 14](steps/bobb3e-14.png)
 
-## 15 / 84
+## 15 / 90
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=14) · 1 × `32009:0` · 1 × `32316:0` · 2 × `32523:0` · 1 × `32524:0` · 1 × `43093:1`
 
@@ -228,21 +252,27 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 15](steps/bobb3e-15.png)
 
-## 16 / 84
+![BOBB3E · 15a](steps/bobb3e-15a.png)
+
+## 16 / 90
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=15) · 1 × `32123b:14` · 1 × `32209:72` · 1 × `32269:0` · 1 × `56145:0`
 
-**EN** · Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.
+**EN** · Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside, up to its stop. Push the rim on against the 3-hole beam, hub outwards, then the half bush. Half a hole's width of axle sticks out.
 
-**NB** · Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden til tannhjulene griper inn i hverandre. Navet i felgen peker utover.
+**NB** · Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden, helt til stoppen. Skyv felgen inntil 3-hullsbjelken med navet utover, så halvbøssingen. En halv hullbredde av akselen stikker ut.
 
-**RU** · Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3, пока шестерни не войдут в зацепление. Ступица обода направлена наружу.
+**RU** · Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3 до упора. Наденьте обод вплотную к балке на 3 отверстия, ступицей наружу, затем полувтулку. Ось выступает на половину ширины отверстия.
 
-**DE** · Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen durch Loch 3, bis die Zahnräder ineinandergreifen. Die Nabe der Felge zeigt nach außen.
+**DE** · Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen bis zum Anschlag durch Loch 3. Schiebe die Felge bis an den 3er-Träger auf, die Nabe nach außen, dann die Halbbuchse. Die Achse steht eine halbe Lochbreite über.
 
 ![BOBB3E · 16](steps/bobb3e-16.png)
 
-## 17 / 84
+![BOBB3E · 16a](steps/bobb3e-16a.png)
+
+![BOBB3E · 16b](steps/bobb3e-16b.png)
+
+## 17 / 90
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=16) · 1 × `32138:71` · 1 × `48989:71` · 1 × `6558:1`
 
@@ -256,21 +286,27 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 17](steps/bobb3e-17.png)
 
-## 18 / 84
+![BOBB3E · 17a](steps/bobb3e-17a.png)
+
+## 18 / 90
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=17) · 2 × `2780:0` · 1 × `32123b:14` · 1 × `32524:0` · 1 × `3706:0` · 1 × `56145:0`
 
-**EN** · Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.
+**EN** · Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle, so that one hole's width of axle sticks out. Push the axle through the ringed middle hole of the rear 3-hole beam, the last hole of the long beam and the bent beam, until the rim meets the 3-hole beam. The wheel stays loose until step 19.
 
-**NB** · Sett den andre felgen og en halvbøssing på 6L-akselen med navet utover. La akselen stikke ut like langt som ett hull er bredt. Den andre enden skal gjennom den bakre 3-hullsbjelken og inn i det siste hullet i den lange bjelken.
+**NB** · Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen, slik at én hullbredde av akselen stikker ut. Skyv akselen gjennom det midterste hullet med ring i den bakre 3-hullsbjelken, det siste hullet i den lange bjelken og den bøyde bjelken, til felgen når 3-hullsbjelken. Hjulet er løst til trinn 19.
 
-**RU** · Наденьте второй обод и полувтулку на ось 6L ступицей наружу. Пусть ось выступает на ширину одного отверстия. Другой её конец проходит через заднюю балку на 3 отверстия в последнее отверстие длинной балки.
+**RU** · Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку так, чтобы ось выступала на ширину одного отверстия. Проденьте ось через среднее отверстие с кольцом в задней балке на 3 отверстия, последнее отверстие длинной балки и гнутую балку, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага 19.
 
-**DE** · Stecke die zweite Felge und eine Halbbuchse auf die 6L-Achse, die Nabe nach außen. Lass die Achse eine Lochbreite überstehen. Ihr anderes Ende geht durch den hinteren 3er-Träger in das letzte Loch des langen Trägers.
+**DE** · Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse so auf die 6L-Achse, dass die Achse eine Lochbreite übersteht. Schiebe die Achse durch das mittlere Loch mit Ring im hinteren 3er-Träger, das letzte Loch des langen Trägers und den gebogenen Träger, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt 19 lose.
 
 ![BOBB3E · 18](steps/bobb3e-18.png)
 
-## 19 / 84
+![BOBB3E · 18a](steps/bobb3e-18a.png)
+
+![BOBB3E · 18b](steps/bobb3e-18b.png)
+
+## 19 / 90
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=18) · 1 × `32278:0`
 
@@ -284,7 +320,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 19](steps/bobb3e-19.png)
 
-## 20 / 84
+## 20 / 90
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=19)
 
@@ -298,7 +334,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 20](steps/bobb3e-20.png)
 
-## 21 / 84
+![BOBB3E · 20a](steps/bobb3e-20a.png)
+
+## 21 / 90
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=20) · 2 × `2780:0` · 1 × `32523:0` · 1 × `40490:0` · 2 × `42003:4` · 2 × `43093:1` · 1 × `48989:71` · 2 × `6558:1`
 
@@ -312,7 +350,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 21](steps/bobb3e-21.png)
 
-## 22 / 84
+## 22 / 90
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=20)
 
@@ -326,7 +364,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 22](steps/bobb3e-22.png)
 
-## 23 / 84
+![BOBB3E · 22a](steps/bobb3e-22a.png)
+
+## 23 / 90
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=21) · 48 × `53992k01:256` · 24 × `53992k02:256`
 
@@ -342,21 +382,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 23a](steps/bobb3e-23a.png)
 
-## 24 / 84
+## 24 / 90
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=22) · 1 × `2780:0` · 1 × `32140:0` · 1 × `43093:1` · 2 × `6558:1`
 
-**EN** · Build the right tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the long blue pins into holes 1 and 3 from the top, long end first. The blue axle pin goes into the cross hole at the bottom.
+**EN** · Build the right tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
 
-**NB** · Bygg høyre tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv de lange blå pinnene inn i hull 1 og 3 ovenfra, den lange enden først. Den blå akselpinnen skal i krysshullet nederst.
+**NB** · Bygg høyre tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv pinnene inn fra innsiden. Lange blå pinner skal i hull 1 og 3, talt ovenfra, den lange enden først. En svart pinne skal i den korte armen og den blå akselpinnen i krysshullet.
 
-**RU** · Соберите правую стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Длинные синие штифты вставьте в отверстия 1 и 3 сверху длинным концом вперёд. Синий осевой штифт вставьте в крестовое отверстие внизу.
+**RU** · Соберите правую стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Вставляйте штифты изнутри. Длинные синие идут в отверстия 1 и 3, считая сверху, длинным концом вперёд. Чёрный штифт идёт в короткое плечо, а синий осевой в крестовое отверстие.
 
-**DE** · Baue den rechten Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Die langen blauen Stifte kommen mit dem langen Ende voran in Loch 1 und 3 von oben. Der blaue Achsstift kommt in das Kreuzloch unten.
+**DE** · Baue den rechten Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Stecke die Stifte von innen hinein. Lange blaue Stifte kommen in Loch 1 und 3, von oben gezählt, das lange Ende voran. Ein schwarzer Stift kommt in den kurzen Arm und der blaue Achsstift in das Kreuzloch.
 
 ![BOBB3E · 24](steps/bobb3e-24.png)
 
-## 25 / 84
+## 25 / 90
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=23) · 2 × `32316:0` · 1 × `32526:0` · 1 × `3673:71`
 
@@ -370,7 +410,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 25](steps/bobb3e-25.png)
 
-## 26 / 84
+![BOBB3E · 25a](steps/bobb3e-25a.png)
+
+## 26 / 90
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=24) · 4 × `2780:0` · 1 × `40490:0`
 
@@ -384,23 +426,27 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 26](steps/bobb3e-26.png)
 
-## 27 / 84
+![BOBB3E · 26a](steps/bobb3e-26a.png)
+
+## 27 / 90
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=25) · 3 × `2780:0` · 1 × `32009:0` · 1 × `42003:4` · 2 × `43093:1` · 1 × `6558:1`
 
-**EN** · Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+**EN** · Count the holes of the bent beam from the bottom (first small picture). From inside, push the blue axle pin into cross hole 1 and black pins into 2 and 7. From outside, push a black pin into 5 and the long blue pin into 3, long end first. Press the beam and the red block with its blue axle pin onto the tower.
 
-**NB** · Tell hullene i den bøyde bjelken nedenfra (lite bilde). På innsiden skal den blå akselpinnen i krysshull 1 og svarte pinner i 2 og 7. På utsiden skal en svart pinne i 5 og den lange blå i 3, den lange enden først.
+**NB** · Tell hullene i den bøyde bjelken nedenfra (første lille bilde). Fra innsiden skyver du den blå akselpinnen inn i krysshull 1 og svarte pinner i 2 og 7. Fra utsiden skyver du en svart pinne inn i 5 og den lange blå i 3, den lange enden først. Trykk bjelken og den røde klossen med den blå akselpinnen på tårnet.
 
-**RU** · Считайте отверстия изогнутой балки снизу (малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд.
+**RU** · Считайте отверстия изогнутой балки снизу (первый малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд. Прижмите к стойке балку и красный блок с синим осевым штифтом.
 
-**DE** · Zähle die Löcher des gebogenen Trägers von unten (kleines Bild). Innen kommt der blaue Achsstift in Kreuzloch 1, schwarze Stifte kommen in 2 und 7. Außen kommt ein schwarzer Stift in 5 und der lange blaue mit dem langen Ende voran in 3.
+**DE** · Zähle die Löcher des gebogenen Trägers von unten (erstes kleines Bild). Stecke von innen den blauen Achsstift in Kreuzloch 1 und schwarze Stifte in 2 und 7. Stecke von außen einen schwarzen Stift in 5 und den langen blauen in 3, das lange Ende voran. Drücke den Träger und den roten Block mit dem blauen Achsstift an den Turm.
 
 ![BOBB3E · 27](steps/bobb3e-27.png)
 
 ![BOBB3E · 27a](steps/bobb3e-27a.png)
 
-## 28 / 84
+![BOBB3E · 27b](steps/bobb3e-27b.png)
+
+## 28 / 90
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=26)
 
@@ -414,37 +460,39 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 28](steps/bobb3e-28.png)
 
-## 29 / 84
+## 29 / 90
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=27) · 1 × `2780:0` · 1 × `6536:4` · 1 × `6587:28`
 
-**EN** · Turn the model around. Press the small red block with its black pin onto the right motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.
+**EN** · Turn the right rear corner of the model towards you. Press the small red block with its black pin onto the right motor from behind, beside the first red block (first small picture). Then push the tan axle with stud through both blocks from outside.
 
-**NB** · Snu modellen. Trykk den lille røde klossen med den svarte pinnen bakfra på høyre motor ved siden av den første røde klossen (lite bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.
+**NB** · Snu modellen med høyre bakre hjørne mot deg. Trykk den lille røde klossen med den svarte pinnen bakfra på høyre motor ved siden av den første røde klossen (første lille bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.
 
-**RU** · Поверните модель. Сзади прижмите маленький красный блок с чёрным штифтом к правому мотору рядом с первым красным блоком (малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.
+**RU** · Поверните модель к себе правым задним углом. Сзади прижмите маленький красный блок с чёрным штифтом к правому мотору рядом с первым красным блоком (первый малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.
 
-**DE** · Drehe das Modell um. Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den rechten Motor, neben den ersten roten Block (kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke.
+**DE** · Drehe das Modell mit der rechten hinteren Ecke zu dir. Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den rechten Motor, neben den ersten roten Block (erstes kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke.
 
 ![BOBB3E · 29](steps/bobb3e-29.png)
 
 ![BOBB3E · 29a](steps/bobb3e-29a.png)
 
-## 30 / 84
+![BOBB3E · 29b](steps/bobb3e-29b.png)
+
+## 30 / 90
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=28) · 1 × `2780:0` · 1 × `32140:0` · 1 × `43093:1` · 2 × `6558:1`
 
-**EN** · Build the left tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the long blue pins into holes 1 and 3 from the top, long end first. The blue axle pin goes into the cross hole at the bottom.
+**EN** · Build the left tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
 
-**NB** · Bygg venstre tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv de lange blå pinnene inn i hull 1 og 3 ovenfra, den lange enden først. Den blå akselpinnen skal i krysshullet nederst.
+**NB** · Bygg venstre tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv pinnene inn fra innsiden. Lange blå pinner skal i hull 1 og 3, talt ovenfra, den lange enden først. En svart pinne skal i den korte armen og den blå akselpinnen i krysshullet.
 
-**RU** · Соберите левую стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Длинные синие штифты вставьте в отверстия 1 и 3 сверху длинным концом вперёд. Синий осевой штифт вставьте в крестовое отверстие внизу.
+**RU** · Соберите левую стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Вставляйте штифты изнутри. Длинные синие идут в отверстия 1 и 3, считая сверху, длинным концом вперёд. Чёрный штифт идёт в короткое плечо, а синий осевой в крестовое отверстие.
 
-**DE** · Baue den linken Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Die langen blauen Stifte kommen mit dem langen Ende voran in Loch 1 und 3 von oben. Der blaue Achsstift kommt in das Kreuzloch unten.
+**DE** · Baue den linken Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Stecke die Stifte von innen hinein. Lange blaue Stifte kommen in Loch 1 und 3, von oben gezählt, das lange Ende voran. Ein schwarzer Stift kommt in den kurzen Arm und der blaue Achsstift in das Kreuzloch.
 
 ![BOBB3E · 30](steps/bobb3e-30.png)
 
-## 31 / 84
+## 31 / 90
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=29) · 2 × `32316:0` · 1 × `32526:0` · 1 × `3673:71`
 
@@ -458,7 +506,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 31](steps/bobb3e-31.png)
 
-## 32 / 84
+![BOBB3E · 31a](steps/bobb3e-31a.png)
+
+## 32 / 90
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=30) · 4 × `2780:0` · 1 × `40490:0`
 
@@ -472,23 +522,27 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 32](steps/bobb3e-32.png)
 
-## 33 / 84
+![BOBB3E · 32a](steps/bobb3e-32a.png)
+
+## 33 / 90
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=31) · 3 × `2780:0` · 1 × `32009:0` · 1 × `42003:4` · 2 × `43093:1` · 1 × `6558:1`
 
-**EN** · Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+**EN** · Count the holes of the bent beam from the bottom (first small picture). From inside, push the blue axle pin into cross hole 1 and black pins into 2 and 7. From outside, push a black pin into 5 and the long blue pin into 3, long end first. Press the beam and the red block with its blue axle pin onto the tower.
 
-**NB** · Tell hullene i den bøyde bjelken nedenfra (lite bilde). På innsiden skal den blå akselpinnen i krysshull 1 og svarte pinner i 2 og 7. På utsiden skal en svart pinne i 5 og den lange blå i 3, den lange enden først.
+**NB** · Tell hullene i den bøyde bjelken nedenfra (første lille bilde). Fra innsiden skyver du den blå akselpinnen inn i krysshull 1 og svarte pinner i 2 og 7. Fra utsiden skyver du en svart pinne inn i 5 og den lange blå i 3, den lange enden først. Trykk bjelken og den røde klossen med den blå akselpinnen på tårnet.
 
-**RU** · Считайте отверстия изогнутой балки снизу (малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд.
+**RU** · Считайте отверстия изогнутой балки снизу (первый малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд. Прижмите к стойке балку и красный блок с синим осевым штифтом.
 
-**DE** · Zähle die Löcher des gebogenen Trägers von unten (kleines Bild). Innen kommt der blaue Achsstift in Kreuzloch 1, schwarze Stifte kommen in 2 und 7. Außen kommt ein schwarzer Stift in 5 und der lange blaue mit dem langen Ende voran in 3.
+**DE** · Zähle die Löcher des gebogenen Trägers von unten (erstes kleines Bild). Stecke von innen den blauen Achsstift in Kreuzloch 1 und schwarze Stifte in 2 und 7. Stecke von außen einen schwarzen Stift in 5 und den langen blauen in 3, das lange Ende voran. Drücke den Träger und den roten Block mit dem blauen Achsstift an den Turm.
 
 ![BOBB3E · 33](steps/bobb3e-33.png)
 
 ![BOBB3E · 33a](steps/bobb3e-33a.png)
 
-## 34 / 84
+![BOBB3E · 33b](steps/bobb3e-33b.png)
+
+## 34 / 90
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=32)
 
@@ -502,81 +556,93 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 34](steps/bobb3e-34.png)
 
-## 35 / 84
+## 35 / 90
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=33) · 1 × `2780:0` · 1 × `6536:4` · 1 × `6587:28`
 
-**EN** · Press the small red block with its black pin onto the left motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.
+**EN** · Press the small red block with its black pin onto the left motor from behind, beside the first red block (first small picture). Then push the tan axle with stud through both blocks from outside.
 
-**NB** · Trykk den lille røde klossen med den svarte pinnen bakfra på venstre motor ved siden av den første røde klossen (lite bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.
+**NB** · Trykk den lille røde klossen med den svarte pinnen bakfra på venstre motor ved siden av den første røde klossen (første lille bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.
 
-**RU** · Сзади прижмите маленький красный блок с чёрным штифтом к левому мотору рядом с первым красным блоком (малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.
+**RU** · Сзади прижмите маленький красный блок с чёрным штифтом к левому мотору рядом с первым красным блоком (первый малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.
 
-**DE** · Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den linken Motor, neben den ersten roten Block (kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke.
+**DE** · Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den linken Motor, neben den ersten roten Block (erstes kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke.
 
 ![BOBB3E · 35](steps/bobb3e-35.png)
 
 ![BOBB3E · 35a](steps/bobb3e-35a.png)
 
-## 36 / 84
+![BOBB3E · 35b](steps/bobb3e-35b.png)
+
+## 36 / 90
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=34) · 2 × 25 cm
 
-**EN** · Turn the rear of the model towards you. Plug a 25 cm lead into each drive motor and lead it up between the towers. Seen from the rear, the left lead goes to port B later and the right one to port C.
+**EN** · Turn the rear of the model towards you. Plug a 25 cm cable into each drive motor until it clicks. Lead each one up beside its own tower. Seen from the rear, the left one is for port B and the right one for port C.
 
-**NB** · Snu baksiden av modellen mot deg. Sett en 25 cm-kabel i hver drivmotor og før den opp mellom tårnene. Sett bakfra skal den venstre kabelen senere i port B og den høyre i port C.
+**NB** · Snu baksiden av modellen mot deg. Sett en 25 cm-kabel i hver drivmotor til den klikker. Før hver av dem opp langs sitt eget tårn. Sett bakfra er den venstre til port B og den høyre til port C.
 
-**RU** · Поверните модель задней стороной к себе. Подключите к каждому приводному мотору кабель 25 см и выведите его вверх между стойками. Если смотреть сзади, левый кабель потом пойдёт в порт B, правый в порт C.
+**RU** · Поверните модель задней стороной к себе. Подключите к каждому приводному мотору кабель 25 см до щелчка. Каждый выведите вверх вдоль своей стойки. Если смотреть сзади, левый предназначен для порта B, правый для порта C.
 
-**DE** · Drehe die Rückseite des Modells zu dir. Stecke in jeden Antriebsmotor ein 25-cm-Kabel und führe es zwischen den Türmen nach oben. Von hinten gesehen kommt das linke Kabel später an Port B, das rechte an Port C.
+**DE** · Drehe die Rückseite des Modells zu dir. Stecke in jeden Antriebsmotor ein 25-cm-Kabel, bis es klickt. Führe jedes an seinem eigenen Turm nach oben. Von hinten gesehen ist das linke für Port B und das rechte für Port C.
 
 ![BOBB3E · 36](steps/bobb3e-36.png)
 
-## 37 / 84
+![BOBB3E · 36a](steps/bobb3e-36a.png)
+
+## 37 / 90
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=35) · 2 × 25 cm
 
-**EN** · Lay a third 25 cm lead from the top between the towers and out at the front between the motors. It joins port A and the lift motor. Lay a fourth one from below up behind the motors, for port 4 and the infrared sensor.
+**EN** · Lay a 25 cm cable for port A down behind the motors and forwards between them. Its front end goes into the lift motor in step 65. Lay another one for port 4 up beside the right tower. Its upper end goes into the infrared sensor in step 65.
 
-**NB** · Legg en tredje 25 cm-kabel ovenfra mellom tårnene og ut foran mellom motorene. Den går fra port A til løftemotoren. Legg en fjerde nedenfra og opp bak motorene, til port 4 og den infrarøde sensoren.
+**NB** · Legg en 25 cm-kabel til port A ned bak motorene og fremover mellom dem. Den fremre enden skal i løftemotoren i trinn 65. Legg en til for port 4 opp langs høyre tårn. Den øvre enden skal i den infrarøde sensoren i trinn 65.
 
-**RU** · Третий кабель 25 см проложите сверху между стойками и выведите спереди между моторами. Он соединит порт A и мотор подъёма. Четвёртый проложите снизу вверх позади моторов, он для порта 4 и инфракрасного датчика.
+**RU** · Кабель 25 см для порта A проложите вниз позади моторов и вперёд между ними. Передний конец подключите к мотору подъёма в шаге 65. Ещё один, для порта 4, проложите вверх вдоль правой стойки. Верхний конец подключите к инфракрасному датчику в шаге 65.
 
-**DE** · Lege ein drittes 25-cm-Kabel von oben zwischen den Türmen hindurch und vorn zwischen den Motoren heraus. Es verbindet Port A und den Hubmotor. Lege ein viertes von unten hinter den Motoren nach oben, für Port 4 und den Infrarotsensor.
+**DE** · Lege ein 25-cm-Kabel für Port A hinter den Motoren nach unten und zwischen ihnen nach vorn. Sein vorderes Ende kommt in Schritt 65 in den Hubmotor. Lege noch eines für Port 4 am rechten Turm nach oben. Sein oberes Ende kommt in Schritt 65 in den Infrarotsensor.
 
 ![BOBB3E · 37](steps/bobb3e-37.png)
 
-## 38 / 84
+![BOBB3E · 37a](steps/bobb3e-37a.png)
+
+## 38 / 90
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=36) · 1 × `95646:15`
 
-**EN** · Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.
+**EN** · Put the rechargeable battery or six AA batteries into the EV3. Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No cable may be pinched.
 
-**NB** · Hold EV3-klossen bak med skjermen ut og portene A til D øverst. Trykk den på de to blå pinnene øverst i tårnene. Ingen kabel må komme i klem.
+**NB** · Sett det oppladbare batteriet eller seks AA-batterier i EV3. Hold EV3-klossen bak med skjermen ut og portene A til D øverst. Trykk den på de to blå pinnene øverst i tårnene. Ingen kabel må komme i klem.
 
-**RU** · Держите блок EV3 сзади экраном наружу, портами A–D вверх. Прижмите его к двум синим штифтам вверху стоек. Ни один кабель не должен быть зажат.
+**RU** · Вставьте в EV3 аккумулятор или шесть батареек AA. Держите блок EV3 сзади экраном наружу, портами A–D вверх. Прижмите его к двум синим штифтам вверху стоек. Ни один кабель не должен быть зажат.
 
-**DE** · Halte den EV3-Stein hinten an, Display nach außen, Ports A bis D oben. Drücke ihn auf die zwei blauen Stifte oben an den Türmen. Klemme kein Kabel ein.
+**DE** · Setze den Akku oder sechs AA-Batterien in den EV3 ein. Halte den EV3-Stein hinten an, Display nach außen, Ports A bis D oben. Drücke ihn auf die zwei blauen Stifte oben an den Türmen. Klemme kein Kabel ein.
 
 ![BOBB3E · 38](steps/bobb3e-38.png)
 
-## 39 / 84
+![BOBB3E · 38a](steps/bobb3e-38a.png)
+
+## 39 / 90
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=37) · 4 × `32054:4`
 
-**EN** · The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture), the sensor lead into 4 at the bottom.
+**EN** · Push the four red pins in from outside, they lock the EV3 between the towers. Plug the lift cable into A. Seen from the screen, the left motor goes into B and the right one into C. Plug the sensor cable into port 4 at the bottom (last small picture).
 
-**NB** · De røde pinnene låser EV3-klossen mellom tårnene. Sett fra skjermen skal venstre motor i B og høyre motor i C. Løftekabelen skal i A (lite bilde), sensorkabelen i 4 nederst.
+**NB** · Skyv de fire røde pinnene inn utenfra, de låser EV3-klossen mellom tårnene. Sett løftekabelen i A. Sett fra skjermen skal venstre motor i B og høyre motor i C. Sett sensorkabelen i port 4 nederst (siste lille bilde).
 
-**RU** · Красные штифты закрепляют блок EV3 между стойками. Если смотреть со стороны экрана, левый мотор подключите к B, правый к C. Кабель подъёма подключите к A (малый рисунок), кабель датчика к 4 внизу.
+**RU** · Вставьте снаружи четыре красных штифта, они закрепляют блок EV3 между стойками. Кабель подъёма подключите к A. Если смотреть со стороны экрана, левый мотор подключите к B, правый к C. Кабель датчика подключите к порту 4 внизу (последний малый рисунок).
 
-**DE** · Die roten Stifte halten den EV3-Stein zwischen den Türmen. Vom Display aus gesehen kommt der linke Motor an B und der rechte an C. Das Hubkabel kommt an A (kleines Bild), das Sensorkabel an 4 unten.
+**DE** · Stecke die vier roten Stifte von außen hinein, sie halten den EV3-Stein zwischen den Türmen. Stecke das Hubkabel in A. Vom Display aus gesehen kommt der linke Motor an B und der rechte an C. Stecke das Sensorkabel in Port 4 unten (letztes kleines Bild).
 
 ![BOBB3E · 39](steps/bobb3e-39.png)
 
 ![BOBB3E · 39a](steps/bobb3e-39a.png)
 
-## 40 / 84
+![BOBB3E · 39b](steps/bobb3e-39b.png)
+
+![BOBB3E · 39c](steps/bobb3e-39c.png)
+
+## 40 / 90
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=38) · 4 × `2780:0` · 1 × `64393:15` · 1 × `64681:15`
 
@@ -590,7 +656,11 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 40](steps/bobb3e-40.png)
 
-## 41 / 84
+![BOBB3E · 40a](steps/bobb3e-40a.png)
+
+![BOBB3E · 40b](steps/bobb3e-40b.png)
+
+## 41 / 90
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=39) · 1 × `32523:0` · 1 × `48989:71` · 1 × `64393:15`
 
@@ -604,7 +674,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 41](steps/bobb3e-41.png)
 
-## 42 / 84
+## 42 / 90
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=40) · 1 × `32523:0` · 1 × `48989:71` · 1 × `64681:15`
 
@@ -618,7 +688,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 42](steps/bobb3e-42.png)
 
-## 43 / 84
+## 43 / 90
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=41) · 1 × `32498:0` · 1 × `44294:71` · 1 × `62462:71` · 1 × `64178:71`
 
@@ -632,7 +702,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 43](steps/bobb3e-43.png)
 
-## 44 / 84
+## 44 / 90
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=42) · 2 × `59443:4` · 1 × `6589:19` · 1 × `99008:19`
 
@@ -646,37 +716,47 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 44](steps/bobb3e-44.png)
 
-## 45 / 84
+![BOBB3E · 44a](steps/bobb3e-44a.png)
+
+## 45 / 90
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=43) · 4 × `2780:0` · 2 × `6558:1`
 
-**EN** · Count the holes in the sides of the frame from the motor end. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.
+**EN** · Count the holes that face sideways from the end with the tan axle. The long blue pins go into hole 1, short end first, black pins into hole 3. The last two black pins go into the crossbar beside the tan axle.
 
-**NB** · Tell hullene i sidene av rammen fra motorenden. De lange blå pinnene skal i hull 1, den korte enden først, svarte pinner i hull 3. De to siste svarte pinnene skal i tverrbjelken på hver side av den lysebrune akselen.
+**NB** · Tell hullene som peker ut til siden, fra enden med den lysebrune akselen. De lange blå pinnene skal i hull 1, den korte enden først, svarte pinner i hull 3. De to siste svarte pinnene skal i tverrbjelken på hver side av den lysebrune akselen.
 
-**RU** · Считайте отверстия в боковинах рамы от конца с мотором. Длинные синие штифты вставьте в отверстие 1 коротким концом вперёд, чёрные в отверстие 3. Ещё два чёрных штифта вставьте в поперечину по бокам бежевой оси.
+**RU** · Считайте отверстия, которые смотрят вбок, от конца с бежевой осью. Длинные синие штифты вставьте в отверстие 1 коротким концом вперёд, чёрные в отверстие 3. Ещё два чёрных штифта вставьте в поперечину по бокам бежевой оси.
 
-**DE** · Zähle die Löcher in den Seiten des Rahmens vom Motorende aus. Die langen blauen Stifte kommen mit dem kurzen Ende voran in Loch 1, schwarze Stifte in Loch 3. Die letzten zwei schwarzen Stifte kommen neben der beigen Achse in den Quersteg.
+**DE** · Zähle die Löcher, die zur Seite zeigen, vom Ende mit der beigen Achse aus. Die langen blauen Stifte kommen mit dem kurzen Ende voran in Loch 1, schwarze Stifte in Loch 3. Die letzten zwei schwarzen Stifte kommen neben der beigen Achse in den Quersteg.
 
 ![BOBB3E · 45](steps/bobb3e-45.png)
 
-## 46 / 84
+![BOBB3E · 45a](steps/bobb3e-45a.png)
+
+## 46 / 90
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=44) · 2 × `32054:4` · 2 × `43093:1` · 2 × `6536:4` · 1 × `99455:15`
 
-**EN** · Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (small picture). Then push the red pins through the blocks into the motor.
+**EN** · Turn the unit until the tan axle points right and the black gear is nearest to you, the grey sleeve behind it, or the forks will move the wrong way. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (small pictures 1 and 4). Then push the red pins through the blocks into the motor.
 
-**NB** · Snu enheten. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (lite bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.
+**NB** · Snu enheten til den lysebrune akselen peker mot høyre og det svarte tannhjulet er nærmest deg, med den grå hylsen bak, ellers går gaflene feil vei. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (små bilder 1 og 4). Skyv så de røde pinnene gjennom klossene og inn i motoren.
 
-**RU** · Переверните узел. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (малый рисунок). Затем проденьте красные штифты через блоки в мотор.
+**RU** · Поверните узел так, чтобы бежевая ось смотрела вправо, чёрная шестерня была ближе к вам, а серая втулка за ней, иначе вилы пойдут в обратную сторону. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (малые рисунки 1 и 4). Затем проденьте красные штифты через блоки в мотор.
 
-**DE** · Drehe die Einheit um. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor.
+**DE** · Drehe die Einheit, bis die beige Achse nach rechts zeigt und das schwarze Zahnrad dir am nächsten ist, die graue Hülse dahinter, sonst bewegt sich die Gabel falsch herum. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (kleine Bilder 1 und 4). Schiebe dann die roten Stifte durch die Blöcke in den Motor.
 
 ![BOBB3E · 46](steps/bobb3e-46.png)
 
 ![BOBB3E · 46a](steps/bobb3e-46a.png)
 
-## 47 / 84
+![BOBB3E · 46b](steps/bobb3e-46b.png)
+
+![BOBB3E · 46c](steps/bobb3e-46c.png)
+
+![BOBB3E · 46d](steps/bobb3e-46d.png)
+
+## 47 / 90
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=45) · 2 × `32184:4` · 4 × `43093:1`
 
@@ -690,7 +770,11 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 47](steps/bobb3e-47.png)
 
-## 48 / 84
+![BOBB3E · 47a](steps/bobb3e-47a.png)
+
+![BOBB3E · 47b](steps/bobb3e-47b.png)
+
+## 48 / 90
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=46) · 4 × `2780:0` · 2 × `32525:4`
 
@@ -704,7 +788,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 48](steps/bobb3e-48.png)
 
-## 49 / 84
+![BOBB3E · 48a](steps/bobb3e-48a.png)
+
+## 49 / 90
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=47) · 2 × `42003:4` · 2 × `43093:1`
 
@@ -718,7 +804,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 49](steps/bobb3e-49.png)
 
-## 50 / 84
+![BOBB3E · 49a](steps/bobb3e-49a.png)
+
+## 50 / 90
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=48) · 2 × `43093:1` · 2 × `6536:4`
 
@@ -732,7 +820,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 50](steps/bobb3e-50.png)
 
-## 51 / 84
+![BOBB3E · 50a](steps/bobb3e-50a.png)
+
+## 51 / 90
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=49) · 1 × `32009:0` · 1 × `4519:71` · 1 × `6558:1`
 
@@ -742,11 +832,11 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 **RU** · Соберите кожух на столе. Считайте отверстия изогнутой балки от крестового отверстия на прямом конце. Серая ось проходит через 1, длинный синий штифт через 5. Оба выступают с каждой стороны на ширину одного отверстия.
 
-**DE** · Baue die Haube auf dem Tisch. Zähle die Löcher des gebogenen Trägers vom Kreuzloch am geraden Ende aus. Die graue Achse geht durch 1, der lange blaue Stift durch 5. Beide stehen auf jeder Seite eine Lochbreite über.
+**DE** · Baue die Abdeckung auf dem Tisch. Zähle die Löcher des gebogenen Trägers vom Kreuzloch am geraden Ende aus. Die graue Achse geht durch 1, der lange blaue Stift durch 5. Beide stehen auf jeder Seite eine Lochbreite über.
 
 ![BOBB3E · 51](steps/bobb3e-51.png)
 
-## 52 / 84
+## 52 / 90
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=50) · 4 × `2780:0` · 2 × `64683:15`
 
@@ -760,7 +850,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 52](steps/bobb3e-52.png)
 
-## 53 / 84
+## 53 / 90
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=50)
 
@@ -774,7 +864,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 53](steps/bobb3e-53.png)
 
-## 54 / 84
+## 54 / 90
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=51) · 1 × `32140:0` · 1 × `4519:71` · 1 × `6558:1`
 
@@ -788,7 +878,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 54](steps/bobb3e-54.png)
 
-## 55 / 84
+![BOBB3E · 54a](steps/bobb3e-54a.png)
+
+## 55 / 90
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=52) · 4 × `2780:0` · 2 × `64391:15`
 
@@ -802,7 +894,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 55](steps/bobb3e-55.png)
 
-## 56 / 84
+## 56 / 90
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=52)
 
@@ -816,35 +908,43 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 56](steps/bobb3e-56.png)
 
-## 57 / 84
+![BOBB3E · 56a](steps/bobb3e-56a.png)
+
+## 57 / 90
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=53)
 
-**EN** · Press the cover onto the lift unit. Its four black pins go into the frame beside the large gear. The bent end of the long beam points to the rear, away from the motor.
+**EN** · Press the cover onto the lift unit. Its four black pins go into the frame beside the large gear. The black arm that points down belongs at the motor end.
 
-**NB** · Trykk dekselet på løfteenheten. De fire svarte pinnene skal inn i rammen ved det store tannhjulet. Den bøyde enden av den lange bjelken peker bakover, bort fra motoren.
+**NB** · Trykk dekselet på løfteenheten. De fire svarte pinnene skal i rammen ved siden av det store tannhjulet. Den svarte armen som peker ned, skal være ved motorenden.
 
-**RU** · Прижмите кожух к подъёмному узлу. Четыре его чёрных штифта входят в раму рядом с большой шестернёй. Изогнутый конец длинной балки смотрит назад, от мотора.
+**RU** · Прижмите кожух к узлу подъёма. Четыре чёрных штифта входят в раму рядом с большой шестернёй. Чёрное плечо, направленное вниз, должно быть со стороны мотора.
 
-**DE** · Drücke die Haube auf die Hubeinheit. Ihre vier schwarzen Stifte kommen neben dem großen Zahnrad in den Rahmen. Das gebogene Ende des langen Trägers zeigt nach hinten, weg vom Motor.
+**DE** · Drücke die Abdeckung auf die Hubeinheit. Ihre vier schwarzen Stifte kommen neben dem großen Zahnrad in den Rahmen. Der schwarze Arm, der nach unten zeigt, gehört an das Motorende.
 
 ![BOBB3E · 57](steps/bobb3e-57.png)
 
-## 58 / 84
+![BOBB3E · 57a](steps/bobb3e-57a.png)
+
+## 58 / 90
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=54) · 1 × `41669:15` · 1 × `43093:1` · 1 × `64681:15` · 1 × `6628:0`
 
-**EN** · Build the left panel first. Push the black ball pin into the middle hole of its end. Push the blue axle pin into the tooth, axle end first, then into the outer lower hole at the corner. Turn the tooth inwards over the end.
+**EN** · Push the black ball pin into the middle hole at the end of the left panel. Push the blue axle pin into the tooth, axle end first, then into the outer lower hole at the corner. Turn the tooth inwards over the end. Press the panel down onto the two blue pins on the left.
 
-**NB** · Bygg venstre panel først. Skyv den svarte kulepinnen inn i det midterste hullet i enden. Skyv den blå akselpinnen inn i tannen, akselenden først, så inn i det ytre nedre hullet i hjørnet. Vri tannen innover foran enden.
+**NB** · Skyv den svarte kulepinnen inn i det midterste hullet i enden av venstre panel. Skyv den blå akselpinnen inn i tannen med akselenden først, så inn i det ytre nedre hullet i hjørnet. Vri tannen innover foran enden. Trykk panelet ned på de to blå pinnene til venstre.
 
-**RU** · Сначала соберите левую панель. Вставьте чёрный штифт с шаром в среднее отверстие её торца. Синий осевой штифт вставьте осевым концом в зуб, затем в наружное нижнее отверстие в углу. Поверните зуб внутрь вдоль торца.
+**RU** · Вставьте чёрный штифт с шаром в среднее отверстие на торце левой панели. Вставьте синий осевой штифт осевым концом в зуб, затем в наружное нижнее отверстие на углу. Поверните зуб внутрь, поперёк торца. Наденьте панель сверху на два синих штифта слева.
 
-**DE** · Baue zuerst die linke Verkleidung. Stecke den schwarzen Kugelstift in das mittlere Loch am Ende. Stecke den blauen Achsstift mit dem Achsende in den Zahn, dann in das äußere untere Loch in der Ecke. Drehe den Zahn nach innen vor das Ende.
+**DE** · Stecke den schwarzen Kugelstift in das mittlere Loch am Ende der linken Verkleidung. Stecke den blauen Achsstift mit dem Achsende zuerst in den Zahn, dann in das äußere untere Loch an der Ecke. Drehe den Zahn nach innen vor das Ende. Drücke die Verkleidung auf die zwei blauen Stifte links.
 
 ![BOBB3E · 58](steps/bobb3e-58.png)
 
-## 59 / 84
+![BOBB3E · 58a](steps/bobb3e-58a.png)
+
+![BOBB3E · 58b](steps/bobb3e-58b.png)
+
+## 59 / 90
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=55) · 1 × `41669:15` · 1 × `43093:1` · 1 × `64393:15` · 1 × `6628:0`
 
@@ -858,7 +958,11 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 59](steps/bobb3e-59.png)
 
-## 60 / 84
+![BOBB3E · 59a](steps/bobb3e-59a.png)
+
+![BOBB3E · 59b](steps/bobb3e-59b.png)
+
+## 60 / 90
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=56) · 1 × `32140:0` · 1 × `4519:71` · 1 × `6558:1`
 
@@ -872,7 +976,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 60](steps/bobb3e-60.png)
 
-## 61 / 84
+## 61 / 90
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=57) · 1 × `32271:0` · 1 × `4519:71` · 1 × `6558:1` · 1 × `95654:15`
 
@@ -886,7 +990,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 61](steps/bobb3e-61.png)
 
-## 62 / 84
+![BOBB3E · 61a](steps/bobb3e-61a.png)
+
+## 62 / 90
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=58) · 1 × `32271:0`
 
@@ -900,7 +1006,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 62](steps/bobb3e-62.png)
 
-## 63 / 84
+## 63 / 90
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=59) · 2 × `32073:71` · 2 × `3713:4`
 
@@ -914,51 +1020,59 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 63](steps/bobb3e-63.png)
 
-## 64 / 84
+## 64 / 90
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=60)
 
-**EN** · Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams.
+**EN** · Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams. The unit stays loose until step 65.
 
-**NB** · Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene.
+**NB** · Snu modellen med fronten mot deg. Senk løfteenheten ned mellom tårnene. De røde akselskjøtene skal stå ved de øverste hullene i tårnene, de røde bjelkene ved de indre T-bjelkene. Enheten er løs til trinn 65.
 
-**RU** · Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок.
+**RU** · Поверните модель передом к себе. Опустите подъёмный узел между стойками. Красные муфты встают у верхних отверстий стоек, красные балки у внутренних Т-балок. Узел держится свободно до шага 65.
 
-**DE** · Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern.
+**DE** · Drehe das Modell mit der Vorderseite zu dir. Senke die Hubeinheit zwischen die Türme. Die roten Achsverbinder stehen an den obersten Löchern der Türme, die roten Träger an den inneren T-Trägern. Die Einheit bleibt bis Schritt 65 lose.
 
 ![BOBB3E · 64](steps/bobb3e-64.png)
 
-## 65 / 84
+## 65 / 90
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=60) · 2 × `4519:71` · 2 × `6558:1`
 
-**EN** · Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture).
+**EN** · Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture 3).
 
-**NB** · Skyv 3L-akslene utenfra gjennom de øverste hullene og inn i de røde akselskjøtene. Skyv de lange blå pinnene gjennom de røde bjelkene og inn i T-bjelkene, den lange enden først. Sett kabelen fra port A i løftemotoren. Sett kabelen fra port 4 i sensoren (lite bilde).
+**NB** · Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde akselskjøtene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde 3).
 
-**RU** · Снаружи вставьте оси 3L через верхние отверстия в красные муфты. Длинные синие штифты вставьте длинным концом вперёд через красные балки в Т-балки. Кабель от порта A подключите к мотору подъёма. Кабель от порта 4 подключите к датчику (малый рисунок).
+**RU** · Снаружи проденьте оси 3L через верхние отверстия в красные муфты. Снаружи остаётся одна ширина отверстия. Длинные синие штифты вставьте длинным концом сквозь красные балки в Т-балки. Подключите кабель A к мотору подъёма, а кабель 4 к датчику (малый рисунок 3).
 
-**DE** · Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Schiebe die langen blauen Stifte mit dem langen Ende voran durch die roten Träger in die T-Träger. Stecke das Kabel von Port A in den Hubmotor. Stecke das Kabel von Port 4 in den Sensor (kleines Bild).
+**DE** · Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild 3).
 
 ![BOBB3E · 65](steps/bobb3e-65.png)
 
 ![BOBB3E · 65a](steps/bobb3e-65a.png)
 
-## 66 / 84
+![BOBB3E · 65b](steps/bobb3e-65b.png)
+
+![BOBB3E · 65c](steps/bobb3e-65c.png)
+
+![BOBB3E · 65d](steps/bobb3e-65d.png)
+
+## 66 / 90
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=61) · 2 × `60484:0`
 
-**EN** · Press a T beam onto the three blue pins on each side, stem up. Keep both leads clear of the gears.
+**EN** · Press a T beam onto the three blue pins on each side, stem up. Keep both cables clear of the gears.
 
 **NB** · Trykk en T-bjelke på de tre blå pinnene på hver side med stammen opp. Hold begge kablene unna tannhjulene.
 
-**RU** · С каждой стороны прижмите Т-балку к трём синим штифтам, ножкой вверх. Держите оба кабеля подальше от шестерён.
+**RU** · С каждой стороны наденьте на три синих штифта Т-балку ножкой вверх. Кабели не должны задевать шестерни.
 
 **DE** · Drücke auf jeder Seite einen T-Träger auf die drei blauen Stifte, den Steg nach oben. Halte beide Kabel von den Zahnrädern fern.
 
 ![BOBB3E · 66](steps/bobb3e-66.png)
 
-## 67 / 84
+![BOBB3E · 66a](steps/bobb3e-66a.png)
+
+## 67 / 90
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=62) · 2 × `2780:0` · 1 × `43093:1` · 1 × `61071:15` · 1 × `63869:71`
 
@@ -972,7 +1086,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 67](steps/bobb3e-67.png)
 
-## 68 / 84
+## 68 / 90
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=62)
 
@@ -986,7 +1100,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 68](steps/bobb3e-68.png)
 
-## 69 / 84
+![BOBB3E · 68a](steps/bobb3e-68a.png)
+
+## 69 / 90
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=63) · 2 × `2780:0` · 1 × `43093:1` · 1 × `61070:15` · 1 × `63869:71`
 
@@ -1000,7 +1116,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 69](steps/bobb3e-69.png)
 
-## 70 / 84
+## 70 / 90
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=63)
 
@@ -1014,7 +1130,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 70](steps/bobb3e-70.png)
 
-## 71 / 84
+![BOBB3E · 70a](steps/bobb3e-70a.png)
+
+## 71 / 90
 
 [PDF 64](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=64) · 2 × `2780:0` · 1 × `32316:0` · 1 × `41239:0`
 
@@ -1028,7 +1146,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 71](steps/bobb3e-71.png)
 
-## 72 / 84
+## 72 / 90
 
 [PDF 65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=65) · 2 × `2780:0` · 1 × `32271:0` · 1 × `41239:0`
 
@@ -1042,21 +1160,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 72](steps/bobb3e-72.png)
 
-## 73 / 84
+## 73 / 90
 
 [PDF 66](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=66) · 2 × `2780:0` · 1 × `32523:0` · 1 × `32524:0` · 1 × `32526:0` · 2 × `32556:19` · 3 × `6558:1`
 
-**EN** · Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first.
+**EN** · Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first. Press the 3-hole beam on at the top and the L beam below it.
 
-**NB** · Bygg venstre side av gaffelrammen på bordet. Tell hullene i 7-hullsbjelken ovenfra. Svarte pinner skal i 1 og 7. Lange blå pinner skal i 2, 4 og 6, den lange enden først. Lysebrune pinner skal i 3 og 5, den korte enden først.
+**NB** · Bygg venstre side av gaffelrammen på bordet. Tell hullene i 7-hullsbjelken ovenfra. Svarte pinner skal i 1 og 7. Lange blå pinner skal i 2, 4 og 6, den lange enden først. Lysebrune pinner skal i 3 og 5, den korte enden først. Trykk på 3-hullsbjelken øverst og L-bjelken under den.
 
-**RU** · Соберите левую сторону каретки вил на столе. Считайте отверстия балки на 7 отверстий сверху. Чёрные штифты вставьте в 1 и 7. Длинные синие вставьте в 2, 4 и 6 длинным концом вперёд. Бежевые вставьте в 3 и 5 коротким концом вперёд.
+**RU** · Соберите левую сторону каретки вил на столе. Считайте отверстия балки на 7 отверстий сверху. Чёрные штифты вставьте в 1 и 7. Длинные синие вставьте в 2, 4 и 6 длинным концом вперёд. Бежевые вставьте в 3 и 5 коротким концом вперёд. Наденьте сверху балку на 3 отверстия, под ней Г-образную балку.
 
-**DE** · Baue die linke Seite des Gabelrahmens auf dem Tisch. Zähle die Löcher des 7er-Trägers von oben. Schwarze Stifte kommen in 1 und 7. Lange blaue kommen mit dem langen Ende voran in 2, 4 und 6. Beige kommen mit dem kurzen Ende voran in 3 und 5.
+**DE** · Baue die linke Seite des Gabelrahmens auf dem Tisch. Zähle die Löcher des 7er-Trägers von oben. Schwarze Stifte kommen in 1 und 7. Lange blaue kommen mit dem langen Ende voran in 2, 4 und 6. Beige kommen mit dem kurzen Ende voran in 3 und 5. Drücke oben den 3er-Träger auf und darunter den L-Träger.
 
 ![BOBB3E · 73](steps/bobb3e-73.png)
 
-## 74 / 84
+## 74 / 90
 
 [PDF 66](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=66) · 1 × `64179:71`
 
@@ -1070,21 +1188,21 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 74](steps/bobb3e-74.png)
 
-## 75 / 84
+## 75 / 90
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=67) · 2 × `2780:0` · 1 × `32523:0` · 1 × `32524:0` · 1 × `32526:0` · 2 × `32556:19` · 3 × `6558:1`
 
-**EN** · Build the right side as a mirror image. The pins go into the same holes.
+**EN** · Build the right side as a mirror image. The pins and both small beams go in the same places.
 
-**NB** · Bygg høyre side som speilbilde. Pinnene skal i de samme hullene.
+**NB** · Bygg høyre side som speilbilde. Pinnene og begge de små bjelkene skal på de samme stedene.
 
-**RU** · Соберите правую сторону зеркально. Штифты вставьте в те же отверстия.
+**RU** · Соберите правую сторону зеркально. Штифты и обе маленькие балки ставятся на те же места.
 
-**DE** · Baue die rechte Seite spiegelbildlich. Die Stifte kommen in dieselben Löcher.
+**DE** · Baue die rechte Seite spiegelbildlich. Die Stifte und beide kleinen Träger kommen an dieselben Stellen.
 
 ![BOBB3E · 75](steps/bobb3e-75.png)
 
-## 76 / 84
+## 76 / 90
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=67)
 
@@ -1098,7 +1216,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 76](steps/bobb3e-76.png)
 
-## 77 / 84
+## 77 / 90
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=68) · 4 × `2780:0` · 1 × `40490:0`
 
@@ -1112,7 +1230,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 77](steps/bobb3e-77.png)
 
-## 78 / 84
+## 78 / 90
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=68) · 1 × `2780:0` · 1 × `32316:0` · 1 × `43093:1` · 1 × `60483:0`
 
@@ -1128,7 +1246,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 78a](steps/bobb3e-78a.png)
 
-## 79 / 84
+## 79 / 90
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=68) · 4 × `2780:0` · 1 × `40490:0`
 
@@ -1142,7 +1260,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 79](steps/bobb3e-79.png)
 
-## 80 / 84
+## 80 / 90
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=68) · 1 × `2780:0` · 1 × `32316:0` · 1 × `43093:1` · 1 × `60483:0`
 
@@ -1156,7 +1274,9 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 80](steps/bobb3e-80.png)
 
-## 81 / 84
+![BOBB3E · 80a](steps/bobb3e-80a.png)
+
+## 81 / 90
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=68)
 
@@ -1170,21 +1290,23 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 81](steps/bobb3e-81.png)
 
-## 82 / 84
+## 82 / 90
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=69)
 
-**EN** · Hold the carriage at the front of the model, tines forward. Push its two right tan pins into the front holes of the two right links.
+**EN** · Hold the carriage at the front of the model, tines forward. Push its two right tan pins into the front holes of the two right links. Keep holding it, the left side is loose until steps 83 and 84.
 
-**NB** · Hold gaffelrammen foran modellen med gaflene forover. Skyv de to høyre lysebrune pinnene inn i de fremste hullene i de to høyre stagene.
+**NB** · Hold gaffelrammen foran modellen med gaflene forover. Skyv de to høyre lysebrune pinnene inn i de fremste hullene i de to høyre stagene. Hold den fast, venstre side er løs til trinn 83 og 84.
 
-**RU** · Держите каретку перед моделью зубцами вперёд. Вставьте два правых бежевых штифта в передние отверстия двух правых тяг.
+**RU** · Держите каретку перед моделью зубцами вперёд. Вставьте два правых бежевых штифта в передние отверстия двух правых тяг. Придерживайте её, левая сторона свободна до шагов 83 и 84.
 
-**DE** · Halte den Gabelrahmen vorn an das Modell, die Zinken nach vorn. Schiebe seine zwei rechten beigen Stifte in die vorderen Löcher der zwei rechten Stangen.
+**DE** · Halte den Gabelrahmen vorn an das Modell, die Zinken nach vorn. Schiebe seine zwei rechten beigen Stifte in die vorderen Löcher der zwei rechten Stangen. Halte ihn weiter fest, die linke Seite ist bis Schritt 83 und 84 lose.
 
 ![BOBB3E · 82](steps/bobb3e-82.png)
 
-## 83 / 84
+![BOBB3E · 82a](steps/bobb3e-82a.png)
+
+## 83 / 90
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=70) · 2 × `2780:0` · 1 × `32316:0` · 1 × `41239:0`
 
@@ -1198,7 +1320,7 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![BOBB3E · 83](steps/bobb3e-83.png)
 
-## 84 / 84
+## 84 / 90
 
 [PDF 71–72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=71) · 2 × `2780:0` · 1 × `32271:0` · 1 × `41239:0`
 
@@ -1211,6 +1333,102 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 **DE** · Baue die letzte Stange wie rechts und schiebe sie auf die Hubachse und den oberen beigen Stift. Von hier geht die Gabel etwa 30° nach unten und 60° nach oben. Halte an, bevor der Gabelrahmen die roten Naben berührt oder die Stangen einander berühren.
 
 ![BOBB3E · 84](steps/bobb3e-84.png)
+
+## 85 / 90
+
+[PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=71)
+
+**EN** · Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot, from below. Switch off the EV3. Unplug cables A, B and C at the top. Lift the rear and unplug cable 4 below (small picture).
+
+**NB** · Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten, nedenfra. Slå av EV3. Trekk ut kabel A, B og C øverst. Løft roboten bak, og trekk ut kabel 4 under (lite bilde).
+
+**RU** · Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе, снизу. Выключите EV3. Отсоедините сверху кабели A, B и C. Приподнимите робота сзади и отсоедините снизу кабель 4 (малый рисунок).
+
+**DE** · Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter von unten geladen. Schalte den EV3 aus. Ziehe oben die Kabel A, B und C ab. Hebe den Roboter hinten an und ziehe unten das Kabel 4 ab (kleines Bild).
+
+![BOBB3E · 85](steps/bobb3e-85.png)
+
+![BOBB3E · 85a](steps/bobb3e-85a.png)
+
+## 86 / 90
+
+[PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=71)
+
+**EN** · Hold the EV3. Pull the two red pins out on each side. The white panels stay on.
+
+**NB** · Hold EV3-klossen. Trekk ut de to røde pinnene på hver side. De hvite panelene blir sittende.
+
+**RU** · Придерживайте блок EV3. С каждой стороны вытащите два красных штифта. Белые панели остаются на месте.
+
+**DE** · Halte den EV3-Stein fest. Ziehe auf jeder Seite die zwei roten Stifte heraus. Die weißen Verkleidungen bleiben dran.
+
+![BOBB3E · 86](steps/bobb3e-86.png)
+
+![BOBB3E · 86a](steps/bobb3e-86a.png)
+
+## 87 / 90
+
+[PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=71)
+
+**EN** · Pull the EV3 straight back off the two blue pins at the top of the towers.
+
+**NB** · Trekk EV3-klossen rett bakover av de to blå pinnene øverst i tårnene.
+
+**RU** · Снимите блок EV3 прямо назад с двух синих штифтов наверху стоек.
+
+**DE** · Ziehe den EV3-Stein gerade nach hinten von den zwei blauen Stiften oben an den Türmen.
+
+![BOBB3E · 87](steps/bobb3e-87.png)
+
+## 88 / 90
+
+[PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=71)
+
+**EN** · Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+
+**NB** · Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+
+**RU** · Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+
+**DE** · Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+
+![BOBB3E · 88](steps/bobb3e-88.png)
+
+## 89 / 90
+
+[PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=71)
+
+**EN** · Press the EV3 back onto the two blue pins, no cable may be pinched.
+
+**NB** · Trykk EV3-klossen på de to blå pinnene igjen, ingen kabel må komme i klem.
+
+**RU** · Снова прижмите блок EV3 к двум синим штифтам, не защемите кабели.
+
+**DE** · Drücke den EV3-Stein wieder auf die zwei blauen Stifte und klemme kein Kabel ein.
+
+![BOBB3E · 89](steps/bobb3e-89.png)
+
+![BOBB3E · 89a](steps/bobb3e-89a.png)
+
+## 90 / 90
+
+[PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=71)
+
+**EN** · Push the four red pins in from outside. Plug the cables back in as in step 39.
+
+**NB** · Skyv de fire røde pinnene inn utenfra. Sett i kablene igjen som i trinn 39.
+
+**RU** · Вставьте снаружи четыре красных штифта. Подключите кабели, как в шаге 39.
+
+**DE** · Schiebe die vier roten Stifte von außen hinein. Stecke die Kabel wieder an wie in Schritt 39.
+
+![BOBB3E · 90](steps/bobb3e-90.png)
+
+![BOBB3E · 90a](steps/bobb3e-90a.png)
+
+![BOBB3E · 90b](steps/bobb3e-90b.png)
+
+![BOBB3E · 90c](steps/bobb3e-90c.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 

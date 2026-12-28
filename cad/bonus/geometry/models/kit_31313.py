@@ -37,7 +37,8 @@ CALLOUTS = {
     },
     'robodoz3r': {
         '32140': (34, 34, 41, 41, 49, 58, 59, 60),
-        '32526': (18, 21, 22, 25),
+        # Pages 18 and 25 also show one each. Ours has 5L beams there, see its CREDITS.md.
+        '32526': (21, 22),
     },
     'ev3d4': {
         '6558': (5, 5, 8, 8, 10, 10, 13, 13, 13, 20,

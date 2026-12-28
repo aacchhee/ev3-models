@@ -26,7 +26,7 @@
 1 0 -80 30 -140 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 -80 30 140 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
-0 // 5 | PDF 3-3 | Build the first roller on the table. Push the 7L axle halfway into a red joiner.
+0 // 5 | PDF 3-3 | Build the first roller on the table. Push the 7L axle halfway into a red axle joiner.
 1 71 -60 0 60 1 0 0 0 0.996195 -0.087156 0 0.087156 0.996195 44294.dat
 1 4 10 0 60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 59443.dat
 0 STEP
@@ -38,7 +38,7 @@
 1 0 -30 0 60 0 0 1 0.087156 0.996195 0 -0.996195 0.087156 0 56145.dat
 1 0 -30 0 60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 44309.dat
 0 STEP
-0 // 8 | PDF 3-3 | Fit the second wheel from the other side, deep side of the rim towards the joiner. Hold it with a red bush.
+0 // 8 | PDF 3-3 | Fit the second wheel from the other side up to the joiner, deep side of the rim first. Hold it with a red bush.
 1 0 30 0 60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 56145.dat
 1 0 30 0 60 0 0 1 0.087156 0.996195 0 -0.996195 0.087156 0 44309.dat
 1 4 60 0 60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 3713.dat
@@ -46,7 +46,7 @@
 0 // 9 | PDF 3-3 | Slide the last red bush onto the long end, up to the wheel.
 1 4 -60 0 60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 3713.dat
 0 STEP
-0 // 10 | PDF 4-4 | Push the long axle end through the round middle hole of an outer block. The small gear and the long axle end are on the same side of the rail.
+0 // 10 | PDF 4-4 | Push the long axle end through the round middle hole of an outer block. The small gear and the long axle end are on the same side of the rail. The roller stays loose until step 19.
 0 STEP
 0 // 11 | PDF 5-5 | Build the second rail on the table. Push a blue axle pin into each end of three red blocks, cross end first. The round ends point down.
 1 4 80 0 -60 0 0 -1 -1 0 0 0 1 0 32184.dat
@@ -66,7 +66,7 @@
 1 0 80 30 -140 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 80 30 140 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
-0 // 14 | PDF 6-6 | Build the second roller on the table. Push the 7L axle halfway into a red joiner.
+0 // 14 | PDF 6-6 | Build the second roller on the table. Push the 7L axle halfway into a red axle joiner.
 1 71 -60 0 -60 1 0 0 0 0.996195 -0.087156 0 0.087156 0.996195 44294.dat
 1 4 10 0 -60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 59443.dat
 0 STEP
@@ -78,7 +78,7 @@
 1 0 -30 0 -60 0 0 1 0.087156 0.996195 0 -0.996195 0.087156 0 56145.dat
 1 0 -30 0 -60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 44309.dat
 0 STEP
-0 // 17 | PDF 6-6 | Fit the second wheel from the other side, deep side of the rim towards the joiner. Hold it with a red bush.
+0 // 17 | PDF 6-6 | Fit the second wheel from the other side up to the joiner, deep side of the rim first. Hold it with a red bush.
 1 0 30 0 -60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 56145.dat
 1 0 30 0 -60 0 0 1 0.087156 0.996195 0 -0.996195 0.087156 0 44309.dat
 1 4 60 0 -60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 3713.dat
@@ -88,7 +88,7 @@
 0 STEP
 0 // 19 | PDF 7-7 | Push the long end of the second roller through the other outer block. Slide the second rail onto both short axle ends. The rollers must turn freely.
 0 STEP
-0 // 20 | PDF 8-8 | Turn the model around, gears towards you. Slide a grey frame over the ends of both rails on each side, then lift it onto the black pins.
+0 // 20 | PDF 8-8 | Turn the model around, the small gear towards you. Slide a grey frame over the ends of both rails on each side, then lift it onto the black pins.
 1 71 0 0 -140 0 0 -1 -1 0 0 0 1 0 64178.dat
 1 71 0 0 140 0 0 -1 -1 0 0 0 1 0 64178.dat
 0 STEP
@@ -96,12 +96,12 @@
 1 0 -100 0 -60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 32498.dat
 1 0 -100 0 60 0 0 -1 -0.087156 0.996195 0 0.996195 0.087156 0 32498.dat
 0 STEP
-0 // 22 | PDF 9-9 | Pin a 5-hole beam to the end hole of the frame, in line with the frame. Push a red pin into the second hole from its outer end, from below and only halfway. You push it home in step 90.
+0 // 22 | PDF 9-9 | Pin a 5-hole beam onto the end hole of the lower frame bar, so that it continues the bar outwards. Push a red pin into the second hole from its outer end, from below and only halfway. You push it home in step 90.
 1 0 -140 20 -140 0 0 1 0 1 0 -1 0 0 32316.dat
 1 0 -100 30 -140 0 1 0 1 0 0 0 0 -1 2780.dat
 1 4 -160 20 -140 0 1 0 -1 0 0 0 0 1 32054.dat
 0 STEP
-0 // 23 | PDF 10-10 | Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, red bushes towards the wheels. The pins go home in step 92.
+0 // 23 | PDF 10-10 | Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, the collars of the pins towards the wheels. It stays loose until step 53, and the pins go home in step 92.
 1 0 -120 0 -60 0 -1 0 1 0 0 0 0 1 41239.dat
 1 4 -120 0 -140 -1 0 0 0 -1 0 0 0 1 32054.dat
 1 4 -120 0 -180 -1 0 0 0 -1 0 0 0 1 32054.dat
@@ -206,7 +206,7 @@
 0 STEP
 0 // 45 | PDF 25-25 | Press the cross brace onto the upper beams, right next to the red beam. The blue pins go into the holes on each side of the middle hole.
 0 STEP
-0 // 46 | PDF 26-26 | Build the second pen guide on the table. Push two blue axle pins into the side of a grey block, round end first. Press the cross hole of a 2-hole beam onto each. The beams hang down.
+0 // 46 | PDF 26-26 | Build the second pen guide on the table. Push two blue axle pins into the side of a grey block, round end first. Press the cross hole of a 2-hole beam onto each, so that the beams hang down.
 1 71 -100 -80 -60 1 0 0 0 0 1 0 -1 0 48989.dat
 1 1 -110 -80 -40 -1 0 0 0 -1 0 0 0 1 43093.dat
 1 1 -110 -80 -80 -1 0 0 0 -1 0 0 0 1 43093.dat
@@ -223,7 +223,7 @@
 1 0 120 -80 -40 0 -1 0 0 0 1 -1 0 0 32523.dat
 1 0 120 -80 -80 0 -1 0 0 0 1 -1 0 0 32523.dat
 0 STEP
-0 // 49 | PDF 27-27 | Press the second pen guide onto the upper beams, parallel to the first. The 2-hole beams hang on the gear side.
+0 // 49 | PDF 27-27 | Press the second pen guide onto the upper beams, its red beam over the second hole on the other side of the middle. The 2-hole beams hang on the gear side.
 0 STEP
 0 // 50 | PDF 28-28 | Build the paper motor. Hold a red block between the two ears of a large motor, its round hole on the side of the red hub. Push the 3L axle with stop through all three.
 1 15 -160 0 0 1 0 0 0 1 0 0 0 1 95658.dat
@@ -267,7 +267,7 @@
 1 71 120 20 0 0 -1 0 -1 0 0 0 0 -1 87082.dat
 1 71 120 -10 0 0 -1 0 -1 0 0 0 0 -1 62462.dat
 0 STEP
-0 // 60 | PDF 32-32 | Push a second grey double pin into the top of the tube. Press the middle hole of a red joiner onto it, lying along the motor.
+0 // 60 | PDF 32-32 | Push a second grey double pin into the top of the tube. Press a red joiner with a round middle hole onto it, lying along the motor.
 1 71 120 -40 0 0 -1 0 -1 0 0 0 0 -1 87082.dat
 1 4 120 -60 0 0 -1 0 -1 0 0 0 0 -1 32034.dat
 0 STEP
@@ -333,7 +333,7 @@
 0 STEP
 0 // 75 | PDF 37-37 | Press the bridge into both large motors, just above their sockets.
 0 STEP
-0 // 76 | PDF 38-38 | Build the carriage motor on the table. Push the red 2L axle into the medium motor. Slide on the tan gear, teeth outwards.
+0 // 76 | PDF 38-38 | Build the carriage motor on the table. Push the red 2L axle halfway into the medium motor. Slide on the tan gear up to the motor, teeth outwards.
 1 15 -200 -40 70 -1 0 0 0 -1 0 0 0 1 99455.dat
 1 4 -200 -40 70 0 -0.097751 0.995211 0 0.995211 0.097751 -1 0 0 32062.dat
 1 19 -200 -40 67 -0.995211 -0.097751 0 -0.097751 0.995211 0 0 0 -1 6589.dat
@@ -396,14 +396,14 @@
 0 // 91 | PDF 43-43 | Press a 9-hole beam onto the three upright black pins: first, fourth and sixth holes from the outer end.
 1 0 -120 -100 60 0 0 1 0 1 0 -1 0 0 40490.dat
 0 STEP
-0 // 92 | PDF 44-45 | Turn the model around. Push the two red pins sideways into the large motor on the gear side, until their bushes touch the 13-hole beam.
+0 // 92 | PDF 44-45 | Turn the model around. Push the two red pins sideways into the large motor on the gear side, until their collars touch the 13-hole beam.
 0 STEP
-0 // 93 | PDF 46-46 | Build the paper guide on the table. Push two 5L axles into a red joiner, as far as they go.
+0 // 93 | PDF 46-46 | Build the paper guide on the table. Push two 5L axles into a red joiner with a round middle hole, as far as they go.
 1 71 60 -100 100 1 0 0 0 1 0 0 0 1 32073.dat
 1 4 0 -100 100 0 0 1 0 1 0 -1 0 0 32034.dat
 1 71 -60 -100 100 1 0 0 0 1 0 0 0 1 32073.dat
 0 STEP
-0 // 94 | PDF 46-46 | Slide a red bush onto each end. Slide a double-bent arm onto one end by its second hole, the round one, so that it swings freely.
+0 // 94 | PDF 46-46 | Slide a red bush onto each end, one hole (8 mm) away from the joiner. Slide a double-bent arm onto one end by its second hole, the round one, so that it swings freely.
 1 4 60 -100 100 0 0 1 0 1 0 -1 0 0 3713.dat
 1 4 -60 -100 100 0 0 -1 0 1 0 1 0 0 3713.dat
 1 0 80 -30 221.243557 0 1 0 -0.866025 0 0.5 0.5 0 0.866025 32009.dat
@@ -418,7 +418,7 @@
 1 4 100 -100 100 1 0 0 0 0 1 0 -1 0 6536.dat
 1 4 -100 -100 100 1 0 0 0 0 1 0 -1 0 6536.dat
 0 STEP
-0 // 97 | PDF 47-48 | Turn the model around, gears towards you. Press the two red blocks onto the free grey pins beside the front red beam. Swing the arms by hand: they move up and down together.
+0 // 97 | PDF 47-48 | Turn the model around, gears towards you. Press the two red blocks onto the free grey pins beside the red beam nearer to you. Swing the arms by hand: they move up and down together.
 0 STEP
 0 // 98 | PDF 49-49 | Build the pen carriage on the table. Push four long blue pins through the feet of two T pieces, long end first, and into a 13-hole beam: second, fourth, sixth and eighth holes.
 1 0 90 -100 20 0 0 -1 -1 0 0 0 1 0 41239.dat
@@ -460,7 +460,7 @@
 1 4 10 -120 20 1 0 0 0 -1 0 0 0 -1 41678.dat
 1 72 28 -120 20 -1 0 0 0 -1 0 0 0 1 55013.dat
 0 STEP
-0 // 105 | PDF 50-50 | Press a grey clamp piece onto each black pin, open sides facing each other. Push a 5L axle through the inner cross holes of each piece.
+0 // 105 | PDF 50-50 | Press a grey clamp piece onto each black pin, open sides facing each other. Push a 5L axle through both cross holes of each piece.
 1 71 90 -180 0 0 -1 0 0 0 1 -1 0 0 92907.dat
 1 71 10 -180 0 0 1 0 0 0 1 1 0 0 92907.dat
 1 71 70 -200 0 0 0 1 0 1 0 -1 0 0 32073.dat
@@ -480,37 +480,37 @@
 0 STEP
 0 // 110 | PDF 52-52 | Turn the model a little, the crank towards you. Turn the large gear below the crank one full turn by hand. The carriage must run back and forth without touching anything.
 0 STEP
-0 // 111 | PDF 53-53 | Work on the side of the EV3 with the loudspeaker. Push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.
-1 15 340 60 -160 -1 0 0 0 1 0 0 0 -1 95646.dat
+0 // 111 | PDF 53-53 | Put the rechargeable battery or six AA batteries into the EV3. On the loudspeaker side, push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.
+1 15 340 40 -160 -1 0 0 0 1 0 0 0 -1 95646.dat
+1 0 250 40 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 250 60 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 250 80 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 0 250 100 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 1 240 60 -200 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 1 240 40 -200 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 0 250 40 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 250 60 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 250 80 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 0 250 100 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 1 240 60 -120 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 1 240 40 -120 -1 0 0 0 -1 0 0 0 1 6558.dat
 0 STEP
 0 // 112 | PDF 53-53 | Press on four elbows. At each end the upper one holds the blue pin and points down, the lower one points up. They fit into each other around the three black pins.
-1 0 240 60 -260 0 -1 0 1 0 0 0 0 1 32140.dat
-1 0 240 100 -180 0 -1 0 -1 0 0 0 0 -1 32140.dat
-1 0 240 60 -60 0 1 0 1 0 0 0 0 -1 32140.dat
-1 0 240 100 -140 0 1 0 -1 0 0 0 0 1 32140.dat
+1 0 240 40 -260 0 -1 0 1 0 0 0 0 1 32140.dat
+1 0 240 80 -180 0 -1 0 -1 0 0 0 0 -1 32140.dat
+1 0 240 40 -60 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 240 80 -140 0 1 0 -1 0 0 0 0 1 32140.dat
 0 STEP
 0 // 113 | PDF 54-54 | Push two black pins into the elbows below each blue pin.
+1 0 230 60 -200 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 230 80 -200 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 0 230 100 -200 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 60 -120 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 230 80 -120 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 0 230 100 -120 -1 0 0 0 -1 0 0 0 1 2780.dat
 0 STEP
-0 // 114 | PDF 55-55 | Turn the EV3 around with the screen up. The ports A to D point the same way as the motor sockets. Press the pins into the three lowest holes of the straight part of each leg, the blue pin on top.
+0 // 114 | PDF 55-55 | Turn the EV3 around with the screen up and ports A to D on the same side as the motor sockets. Press the pins into both legs of the stand on the side without gears, the blue pins on top. The lowest hole of the straight part of each leg stays empty.
 0 STEP
-0 // 115 | PDF 56-56 | Connect the 50 cm lead to port A. Take it under the printer to the medium motor on the far side.
+0 // 115 | PDF 56-56 | Plug a 50 cm cable into port A. Lead it under the printer to the gear side. Plug it into the medium motor.
 0 STEP
-0 // 116 | PDF 57-57 | Connect the 25 cm lead to port B and to the large motor next to the EV3.
+0 // 116 | PDF 57-57 | Plug a 25 cm cable into port B. Plug the other end into the large motor next to the EV3.
 0 STEP
-0 // 117 | PDF 58-58 | Connect the 35 cm lead to port C and to the large motor on the gear side. Port D stays empty. Keep all leads clear of the wheels, gears and paper.
+0 // 117 | PDF 58-58 | Plug a 35 cm cable into port C, port D stays empty. Plug the other end into the large motor on the gear side. No cable may touch the wheels, the gears or the paper.
 0 STEP
-0 // 118 | PDF 58-58 | Look at the printer from the other end of the EV3. Turn the handle from step 66 until the grey rod under the carriage is at its lowest. Slide the pen up or down until its tip just touches the paper.
+0 // 118 | PDF 58-58 | Slide a strip of paper, at most 5.5 cm wide, over both rollers and under the pen. Turn the handle from step 66 until the grey tube is at its lowest. Slide the pen up or down until its tip just touches the paper.
 0 STEP
-0 // 119 | PDF 59-59 | Your BANNER PRINT3R is ready. Design by Ralph Hempel. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.
+0 // 119 | PDF 59-59 | Your PLOTT3R is ready. LEGO calls it BANNER PRINT3R in its booklet. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.

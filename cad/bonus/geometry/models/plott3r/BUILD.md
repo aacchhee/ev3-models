@@ -58,6 +58,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 3](steps/plott3r-03.png)
 
+![PLOTT3R (BANNER PRINT3R) · 3a](steps/plott3r-03a.png)
+
 ## 4 / 119
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=2) · 2 × `2780:0`
@@ -76,15 +78,17 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `44294:71` · 1 × `59443:4`
 
-**EN** · Build the first roller on the table. Push the 7L axle halfway into a red joiner.
+**EN** · Build the first roller on the table. Push the 7L axle halfway into a red axle joiner.
 
-**NB** · Bygg den første rullen på bordet. Skyv 7L-akselen halvveis inn i en rød kobling.
+**NB** · Bygg den første rullen på bordet. Skyv 7L-akselen halvveis inn i en rød akselkobling.
 
 **RU** · Соберите на столе первый валик. Вставьте ось 7L в красную муфту до середины.
 
-**DE** · Baue die erste Walze auf dem Tisch. Schiebe die 7L-Achse bis zur Mitte in einen roten Verbinder.
+**DE** · Baue die erste Walze auf dem Tisch. Schiebe die 7L-Achse bis zur Mitte in einen roten Achsverbinder.
 
 ![PLOTT3R (BANNER PRINT3R) · 5](steps/plott3r-05.png)
+
+![PLOTT3R (BANNER PRINT3R) · 5a](steps/plott3r-05a.png)
 
 ## 6 / 119
 
@@ -100,6 +104,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 6](steps/plott3r-06.png)
 
+![PLOTT3R (BANNER PRINT3R) · 6a](steps/plott3r-06a.png)
+
 ## 7 / 119
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `44309:0` · 1 × `56145:0`
@@ -114,17 +120,19 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 7](steps/plott3r-07.png)
 
+![PLOTT3R (BANNER PRINT3R) · 7a](steps/plott3r-07a.png)
+
 ## 8 / 119
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `3713:4` · 1 × `44309:0` · 1 × `56145:0`
 
-**EN** · Fit the second wheel from the other side, deep side of the rim towards the joiner. Hold it with a red bush.
+**EN** · Fit the second wheel from the other side up to the joiner, deep side of the rim first. Hold it with a red bush.
 
-**NB** · Sett på det andre hjulet fra den andre siden, med den dype siden av felgen mot koblingen. Hold det på plass med en rød bøssing.
+**NB** · Sett på det andre hjulet fra den andre siden, helt inntil koblingen, med den dype siden av felgen først. Hold det på plass med en rød bøssing.
 
-**RU** · Наденьте второе колесо с другой стороны, глубокой стороной обода к муфте. Закрепите его красной втулкой.
+**RU** · Наденьте второе колесо с другой стороны вплотную к муфте, глубокой стороной обода вперёд. Закрепите его красной втулкой.
 
-**DE** · Setze das zweite Rad von der anderen Seite auf, die tiefe Seite der Felge zum Verbinder. Sichere es mit einer roten Buchse.
+**DE** · Setze das zweite Rad von der anderen Seite bis an den Verbinder auf, die tiefe Seite der Felge voran. Sichere es mit einer roten Buchse.
 
 ![PLOTT3R (BANNER PRINT3R) · 8](steps/plott3r-08.png)
 
@@ -142,17 +150,21 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 9](steps/plott3r-09.png)
 
+![PLOTT3R (BANNER PRINT3R) · 9a](steps/plott3r-09a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 9b](steps/plott3r-09b.png)
+
 ## 10 / 119
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=4)
 
-**EN** · Push the long axle end through the round middle hole of an outer block. The small gear and the long axle end are on the same side of the rail.
+**EN** · Push the long axle end through the round middle hole of an outer block. The small gear and the long axle end are on the same side of the rail. The roller stays loose until step 19.
 
-**NB** · Skyv den lange akselenden gjennom det runde midthullet i en av de ytre klossene. Det lille tannhjulet og den lange akselenden er på samme side av skinnen.
+**NB** · Skyv den lange akselenden gjennom det runde midthullet i en av de ytre klossene. Det lille tannhjulet og den lange akselenden er på samme side av skinnen. Rullen er løs fram til trinn 19.
 
-**RU** · Проденьте длинный конец оси через круглое среднее отверстие крайнего блока. Малая шестерня и длинный конец оси находятся с одной стороны балки.
+**RU** · Проденьте длинный конец оси через круглое среднее отверстие крайнего блока. Малая шестерня и длинный конец оси находятся с одной стороны балки. До шага 19 валик держится свободно.
 
-**DE** · Schiebe das lange Achsende durch das runde Mittelloch eines äußeren Blocks. Das kleine Zahnrad und das lange Achsende liegen auf derselben Seite der Schiene.
+**DE** · Schiebe das lange Achsende durch das runde Mittelloch eines äußeren Blocks. Das kleine Zahnrad und das lange Achsende liegen auf derselben Seite der Schiene. Die Walze bleibt bis Schritt 19 lose.
 
 ![PLOTT3R (BANNER PRINT3R) · 10](steps/plott3r-10.png)
 
@@ -202,15 +214,17 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `44294:71` · 1 × `59443:4`
 
-**EN** · Build the second roller on the table. Push the 7L axle halfway into a red joiner.
+**EN** · Build the second roller on the table. Push the 7L axle halfway into a red axle joiner.
 
-**NB** · Bygg den andre rullen på bordet. Skyv 7L-akselen halvveis inn i en rød kobling.
+**NB** · Bygg den andre rullen på bordet. Skyv 7L-akselen halvveis inn i en rød akselkobling.
 
 **RU** · Соберите на столе второй валик. Вставьте ось 7L в красную муфту до середины.
 
-**DE** · Baue die zweite Walze auf dem Tisch. Schiebe die 7L-Achse bis zur Mitte in einen roten Verbinder.
+**DE** · Baue die zweite Walze auf dem Tisch. Schiebe die 7L-Achse bis zur Mitte in einen roten Achsverbinder.
 
 ![PLOTT3R (BANNER PRINT3R) · 14](steps/plott3r-14.png)
+
+![PLOTT3R (BANNER PRINT3R) · 14a](steps/plott3r-14a.png)
 
 ## 15 / 119
 
@@ -226,6 +240,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 15](steps/plott3r-15.png)
 
+![PLOTT3R (BANNER PRINT3R) · 15a](steps/plott3r-15a.png)
+
 ## 16 / 119
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `44309:0` · 1 × `56145:0`
@@ -240,17 +256,19 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 16](steps/plott3r-16.png)
 
+![PLOTT3R (BANNER PRINT3R) · 16a](steps/plott3r-16a.png)
+
 ## 17 / 119
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `3713:4` · 1 × `44309:0` · 1 × `56145:0`
 
-**EN** · Fit the second wheel from the other side, deep side of the rim towards the joiner. Hold it with a red bush.
+**EN** · Fit the second wheel from the other side up to the joiner, deep side of the rim first. Hold it with a red bush.
 
-**NB** · Sett på det andre hjulet fra den andre siden, med den dype siden av felgen mot koblingen. Hold det på plass med en rød bøssing.
+**NB** · Sett på det andre hjulet fra den andre siden, helt inntil koblingen, med den dype siden av felgen først. Hold det på plass med en rød bøssing.
 
-**RU** · Наденьте второе колесо с другой стороны, глубокой стороной обода к муфте. Закрепите его красной втулкой.
+**RU** · Наденьте второе колесо с другой стороны вплотную к муфте, глубокой стороной обода вперёд. Закрепите его красной втулкой.
 
-**DE** · Setze das zweite Rad von der anderen Seite auf, die tiefe Seite der Felge zum Verbinder. Sichere es mit einer roten Buchse.
+**DE** · Setze das zweite Rad von der anderen Seite bis an den Verbinder auf, die tiefe Seite der Felge voran. Sichere es mit einer roten Buchse.
 
 ![PLOTT3R (BANNER PRINT3R) · 17](steps/plott3r-17.png)
 
@@ -267,6 +285,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Schiebe die letzte rote Buchse auf das lange Ende bis an das Rad.
 
 ![PLOTT3R (BANNER PRINT3R) · 18](steps/plott3r-18.png)
+
+![PLOTT3R (BANNER PRINT3R) · 18a](steps/plott3r-18a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 18b](steps/plott3r-18b.png)
 
 ## 19 / 119
 
@@ -286,15 +308,17 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=8) · 2 × `64178:71`
 
-**EN** · Turn the model around, gears towards you. Slide a grey frame over the ends of both rails on each side, then lift it onto the black pins.
+**EN** · Turn the model around, the small gear towards you. Slide a grey frame over the ends of both rails on each side, then lift it onto the black pins.
 
-**NB** · Snu modellen så tannhjulet vender mot deg. Skyv en grå ramme over endene av begge skinnene på hver side, og løft den opp på de svarte pinnene.
+**NB** · Snu modellen så det lille tannhjulet vender mot deg. Skyv en grå ramme over endene av begge skinnene på hver side, og løft den opp på de svarte pinnene.
 
-**RU** · Поверните модель шестернёй к себе. С каждой стороны наденьте серую раму на концы обеих балок и поднимите её на чёрные штифты.
+**RU** · Поверните модель малой шестернёй к себе. С каждой стороны наденьте серую раму на концы обеих балок и поднимите её на чёрные штифты.
 
-**DE** · Drehe das Modell um, das Zahnrad zu dir. Schiebe auf jeder Seite einen grauen Rahmen über die Enden beider Schienen und hebe ihn auf die schwarzen Stifte.
+**DE** · Drehe das Modell um, das kleine Zahnrad zu dir. Schiebe auf jeder Seite einen grauen Rahmen über die Enden beider Schienen und hebe ihn auf die schwarzen Stifte.
 
 ![PLOTT3R (BANNER PRINT3R) · 20](steps/plott3r-20.png)
+
+![PLOTT3R (BANNER PRINT3R) · 20a](steps/plott3r-20a.png)
 
 ## 21 / 119
 
@@ -310,33 +334,41 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 21](steps/plott3r-21.png)
 
+![PLOTT3R (BANNER PRINT3R) · 21a](steps/plott3r-21a.png)
+
 ## 22 / 119
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=9) · 1 × `2780:0` · 1 × `32054:4` · 1 × `32316:0`
 
-**EN** · Pin a 5-hole beam to the end hole of the frame, in line with the frame. Push a red pin into the second hole from its outer end, from below and only halfway. You push it home in step 90.
+**EN** · Pin a 5-hole beam onto the end hole of the lower frame bar, so that it continues the bar outwards. Push a red pin into the second hole from its outer end, from below and only halfway. You push it home in step 90.
 
-**NB** · Fest en bjelke med 5 hull til endehullet i rammen, inntil skinnen. Skyv en rød pinne halvveis inn i det andre hullet fra den ytre enden, nedenfra. Du skyver den helt inn i trinn 90.
+**NB** · Fest en bjelke med 5 hull på endehullet i den nederste rammebjelken, slik at den forlenger den utover. Skyv en rød pinne halvveis inn i det andre hullet fra den ytre enden, nedenfra. Du skyver den helt inn i trinn 90.
 
-**RU** · Закрепите балку с 5 отверстиями в крайнем отверстии рамы рядом с балкой валиков. Во второе отверстие от её свободного конца вставьте снизу красный штифт только до половины. До конца он входит на шаге 90.
+**RU** · Закрепите балку с 5 отверстиями на крайнем отверстии нижней стороны рамы, чтобы она продолжала её наружу. Во второе отверстие от её свободного конца вставьте снизу красный штифт только до половины. До конца он входит на шаге 90.
 
-**DE** · Stecke einen Träger mit 5 Löchern in das Endloch des Rahmens, neben die Schiene. Stecke von unten einen roten Stift nur halb in das zweite Loch vom freien Ende. Ganz hinein kommt er in Schritt 90.
+**DE** · Stecke einen Träger mit 5 Löchern auf das Endloch der unteren Rahmenseite, sodass er sie nach außen verlängert. Stecke von unten einen roten Stift nur halb in das zweite Loch vom freien Ende. Ganz hinein kommt er in Schritt 90.
 
 ![PLOTT3R (BANNER PRINT3R) · 22](steps/plott3r-22.png)
+
+![PLOTT3R (BANNER PRINT3R) · 22a](steps/plott3r-22a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 22b](steps/plott3r-22b.png)
 
 ## 23 / 119
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=10) · 2 × `32054:4` · 1 × `41239:0`
 
-**EN** · Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, red bushes towards the wheels. The pins go home in step 92.
+**EN** · Push two red pins halfway into the first and third holes of a 13-hole beam. Slide the beam onto the three axle ends, the collars of the pins towards the wheels. It stays loose until step 53, and the pins go home in step 92.
 
-**NB** · Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull. Skyv bjelken inn på de tre akselendene med de røde kragene mot hjulene. Pinnene skyves helt inn i trinn 92.
+**NB** · Skyv to røde pinner halvveis inn i første og tredje hull i en bjelke med 13 hull. Skyv bjelken inn på de tre akselendene med kragene på pinnene mot hjulene. Den er løs fram til trinn 53, og pinnene skyves helt inn i trinn 92.
 
-**RU** · Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями. Наденьте балку на три конца осей красными втулками к колёсам. До конца штифты входят на шаге 92.
+**RU** · Вставьте два красных штифта до половины в первое и третье отверстия балки с 13 отверстиями. Наденьте балку на три конца осей буртиками штифтов к колёсам. До шага 53 она держится свободно, а до конца штифты входят на шаге 92.
 
-**DE** · Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern. Schiebe den Träger auf die drei Achsenden, die roten Köpfe zu den Rädern. Ganz hinein kommen die Stifte in Schritt 92.
+**DE** · Stecke zwei rote Stifte halb in das erste und dritte Loch eines Trägers mit 13 Löchern. Schiebe den Träger auf die drei Achsenden, die Kragen der Stifte zu den Rädern. Er bleibt bis Schritt 53 lose, und ganz hinein kommen die Stifte in Schritt 92.
 
 ![PLOTT3R (BANNER PRINT3R) · 23](steps/plott3r-23.png)
+
+![PLOTT3R (BANNER PRINT3R) · 23a](steps/plott3r-23a.png)
 
 ## 24 / 119
 
@@ -351,6 +383,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Verbinde einen Träger mit 5 Löchern und einen mit 9 Löchern durch zwei lange blaue Stifte, die kurzen Enden nach oben. Drücke sie von unten in den Rahmen. Stecke den roten Stift bis Schritt 90 nur halb in das dritte Loch vom freien Ende.
 
 ![PLOTT3R (BANNER PRINT3R) · 24](steps/plott3r-24.png)
+
+![PLOTT3R (BANNER PRINT3R) · 24a](steps/plott3r-24a.png)
 
 ## 25 / 119
 
@@ -646,17 +680,19 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 45](steps/plott3r-45.png)
 
+![PLOTT3R (BANNER PRINT3R) · 45a](steps/plott3r-45a.png)
+
 ## 46 / 119
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=26) · 2 × `43093:1` · 1 × `48989:71` · 2 × `60483:0`
 
-**EN** · Build the second pen guide on the table. Push two blue axle pins into the side of a grey block, round end first. Press the cross hole of a 2-hole beam onto each. The beams hang down.
+**EN** · Build the second pen guide on the table. Push two blue axle pins into the side of a grey block, round end first. Press the cross hole of a 2-hole beam onto each, so that the beams hang down.
 
-**NB** · Bygg den andre penneføringen på bordet. Skyv to blå akselpinner inn i siden av en grå kloss, den runde enden først. Trykk krysshullet i en bjelke med 2 hull på hver av dem. Bjelkene henger ned.
+**NB** · Bygg den andre penneføringen på bordet. Skyv to blå akselpinner inn i siden av en grå kloss, den runde enden først. Trykk krysshullet i en bjelke med 2 hull på hver av dem, slik at bjelkene henger ned.
 
-**RU** · Соберите на столе вторую направляющую. Вставьте сбоку в серый блок два синих осевых штифта круглым концом. На каждый наденьте крестовым отверстием балку с 2 отверстиями. Балки свисают вниз.
+**RU** · Соберите на столе вторую направляющую. Вставьте сбоку в серый блок два синих осевых штифта круглым концом. На каждый наденьте крестовым отверстием балку с 2 отверстиями, чтобы балки свисали вниз.
 
-**DE** · Baue die zweite Stiftführung auf dem Tisch. Stecke zwei blaue Achsstifte seitlich in einen grauen Block, das runde Ende zuerst. Drücke auf jeden das Kreuzloch eines Trägers mit 2 Löchern. Die Träger hängen nach unten.
+**DE** · Baue die zweite Stiftführung auf dem Tisch. Stecke zwei blaue Achsstifte seitlich in einen grauen Block, das runde Ende zuerst. Drücke auf jeden das Kreuzloch eines Trägers mit 2 Löchern, sodass die Träger nach unten hängen.
 
 ![PLOTT3R (BANNER PRINT3R) · 46](steps/plott3r-46.png)
 
@@ -692,13 +728,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=27)
 
-**EN** · Press the second pen guide onto the upper beams, parallel to the first. The 2-hole beams hang on the gear side.
+**EN** · Press the second pen guide onto the upper beams, its red beam over the second hole on the other side of the middle. The 2-hole beams hang on the gear side.
 
-**NB** · Trykk den andre penneføringen på de øvre bjelkene, parallelt med den første. Bjelkene med 2 hull henger på tannhjulssiden.
+**NB** · Trykk den andre penneføringen på de øvre bjelkene, med den røde bjelken over det andre hullet på den andre siden av midten. Bjelkene med 2 hull henger på tannhjulssiden.
 
-**RU** · Наденьте вторую направляющую на верхние балки параллельно первой. Балки с 2 отверстиями висят со стороны шестерён.
+**RU** · Наденьте вторую направляющую на верхние балки так, чтобы её красная балка легла над вторым отверстием по другую сторону от середины. Балки с 2 отверстиями висят со стороны шестерён.
 
-**DE** · Drücke die zweite Stiftführung auf die oberen Träger, parallel zur ersten. Die Träger mit 2 Löchern hängen auf der Zahnradseite.
+**DE** · Drücke die zweite Stiftführung auf die oberen Träger, ihren roten Träger über das zweite Loch auf der anderen Seite der Mitte. Die Träger mit 2 Löchern hängen auf der Zahnradseite.
 
 ![PLOTT3R (BANNER PRINT3R) · 49](steps/plott3r-49.png)
 
@@ -730,6 +766,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 51](steps/plott3r-51.png)
 
+![PLOTT3R (BANNER PRINT3R) · 51a](steps/plott3r-51a.png)
+
 ## 52 / 119
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=28) · 1 × `48989:71`
@@ -757,6 +795,12 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe das Modell um, die Zahnräder zu dir. Schiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern. Halte den Motor, bis sein Ständer sitzt.
 
 ![PLOTT3R (BANNER PRINT3R) · 53](steps/plott3r-53.png)
+
+![PLOTT3R (BANNER PRINT3R) · 53a](steps/plott3r-53a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 53b](steps/plott3r-53b.png)
+
+![PLOTT3R (BANNER PRINT3R) · 53c](steps/plott3r-53c.png)
 
 ## 54 / 119
 
@@ -814,6 +858,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 57](steps/plott3r-57.png)
 
+![PLOTT3R (BANNER PRINT3R) · 57a](steps/plott3r-57a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 57b](steps/plott3r-57b.png)
+
 ## 58 / 119
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 1 × `3673:71` · 1 × `95658:15`
@@ -842,17 +890,19 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 59](steps/plott3r-59.png)
 
+![PLOTT3R (BANNER PRINT3R) · 59a](steps/plott3r-59a.png)
+
 ## 60 / 119
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 1 × `32034:4` · 1 × `87082:71`
 
-**EN** · Push a second grey double pin into the top of the tube. Press the middle hole of a red joiner onto it, lying along the motor.
+**EN** · Push a second grey double pin into the top of the tube. Press a red joiner with a round middle hole onto it, lying along the motor.
 
-**NB** · Skyv en grå dobbeltpinne til ned i toppen av røret. Trykk midthullet i en rød kobling på den, slik at den ligger langs motoren.
+**NB** · Skyv en grå dobbeltpinne til ned i toppen av røret. Trykk et rødt koblingsstykke med rundt midthull på den, slik at det ligger langs motoren.
 
-**RU** · Вставьте сверху в трубку второй серый двойной штифт. Наденьте на него средним отверстием красный соединитель вдоль мотора.
+**RU** · Вставьте сверху в трубку второй серый двойной штифт. Наденьте на него вдоль мотора красный соединитель с круглым отверстием посередине.
 
-**DE** · Stecke einen zweiten grauen Doppelstift oben in das Rohr. Drücke das Mittelloch eines roten Verbinders darauf, er liegt längs zum Motor.
+**DE** · Stecke einen zweiten grauen Doppelstift oben in das Rohr. Drücke einen roten Verbinder mit rundem Mittelloch darauf, er liegt längs zum Motor.
 
 ![PLOTT3R (BANNER PRINT3R) · 60](steps/plott3r-60.png)
 
@@ -940,6 +990,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 66](steps/plott3r-66.png)
 
+![PLOTT3R (BANNER PRINT3R) · 66a](steps/plott3r-66a.png)
+
 ## 67 / 119
 
 [PDF 34–35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=34)
@@ -953,6 +1005,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe das Modell um, die Seite ohne Zahnräder zu dir. Drücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger. Halte den Motor, bis sein Ständer sitzt.
 
 ![PLOTT3R (BANNER PRINT3R) · 67](steps/plott3r-67.png)
+
+![PLOTT3R (BANNER PRINT3R) · 67a](steps/plott3r-67a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 67b](steps/plott3r-67b.png)
 
 ## 68 / 119
 
@@ -1010,6 +1066,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 71](steps/plott3r-71.png)
 
+![PLOTT3R (BANNER PRINT3R) · 71a](steps/plott3r-71a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 71b](steps/plott3r-71b.png)
+
 ## 72 / 119
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=37) · 4 × `2780:0` · 2 × `40490:0`
@@ -1066,19 +1126,23 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 75](steps/plott3r-75.png)
 
+![PLOTT3R (BANNER PRINT3R) · 75a](steps/plott3r-75a.png)
+
 ## 76 / 119
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 1 × `32062:4` · 1 × `6589:19` · 1 × `99455:15`
 
-**EN** · Build the carriage motor on the table. Push the red 2L axle into the medium motor. Slide on the tan gear, teeth outwards.
+**EN** · Build the carriage motor on the table. Push the red 2L axle halfway into the medium motor. Slide on the tan gear up to the motor, teeth outwards.
 
-**NB** · Bygg vognmotoren på bordet. Skyv den røde 2L-akselen inn i den mellomstore motoren. Sett på det lysebrune tannhjulet med tennene utover.
+**NB** · Bygg vognmotoren på bordet. Skyv den røde 2L-akselen halvveis inn i den mellomstore motoren. Skyv på det lysebrune tannhjulet helt inntil motoren, med tennene utover.
 
-**RU** · Соберите на столе мотор каретки. Вставьте красную ось 2L в средний мотор. Наденьте бежевую шестерню зубьями наружу.
+**RU** · Соберите на столе мотор каретки. Вставьте красную ось 2L до половины в средний мотор. Наденьте бежевую шестерню вплотную к мотору, зубьями наружу.
 
-**DE** · Baue den Schlittenmotor auf dem Tisch. Schiebe die rote 2L-Achse in den mittleren Motor. Setze das beige Zahnrad auf, Zähne nach außen.
+**DE** · Baue den Schlittenmotor auf dem Tisch. Schiebe die rote 2L-Achse zur Hälfte in den mittleren Motor. Schiebe das beige Zahnrad bis an den Motor auf, Zähne nach außen.
 
 ![PLOTT3R (BANNER PRINT3R) · 76](steps/plott3r-76.png)
+
+![PLOTT3R (BANNER PRINT3R) · 76a](steps/plott3r-76a.png)
 
 ## 77 / 119
 
@@ -1236,6 +1300,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 87](steps/plott3r-87.png)
 
+![PLOTT3R (BANNER PRINT3R) · 87a](steps/plott3r-87a.png)
+
 ## 88 / 119
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=40) · 1 × `64179:71`
@@ -1266,6 +1332,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 89](steps/plott3r-89.png)
 
+![PLOTT3R (BANNER PRINT3R) · 89a](steps/plott3r-89a.png)
+
 ## 90 / 119
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=42)
@@ -1279,6 +1347,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drücke die zwei roten Stifte unten ganz nach oben. Einer hält den kleinen Rahmen, der andere den großen Motor.
 
 ![PLOTT3R (BANNER PRINT3R) · 90](steps/plott3r-90.png)
+
+![PLOTT3R (BANNER PRINT3R) · 90a](steps/plott3r-90a.png)
 
 ## 91 / 119
 
@@ -1294,47 +1364,55 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 91](steps/plott3r-91.png)
 
+![PLOTT3R (BANNER PRINT3R) · 91a](steps/plott3r-91a.png)
+
 ## 92 / 119
 
 [PDF 44–45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=44)
 
-**EN** · Turn the model around. Push the two red pins sideways into the large motor on the gear side, until their bushes touch the 13-hole beam.
+**EN** · Turn the model around. Push the two red pins sideways into the large motor on the gear side, until their collars touch the 13-hole beam.
 
 **NB** · Snu modellen. Skyv de to røde pinnene sidelengs inn i den store motoren på tannhjulssiden, til kragene ligger mot bjelken med 13 hull.
 
-**RU** · Поверните модель. Вдвиньте два красных штифта вбок в большой мотор со стороны шестерён, пока их втулки не коснутся балки с 13 отверстиями.
+**RU** · Поверните модель. Вдвиньте два красных штифта вбок в большой мотор со стороны шестерён, пока их буртики не коснутся балки с 13 отверстиями.
 
-**DE** · Drehe das Modell um. Drücke die zwei roten Stifte seitlich in den großen Motor auf der Zahnradseite, bis ihre Köpfe am Träger mit 13 Löchern anliegen.
+**DE** · Drehe das Modell um. Drücke die zwei roten Stifte seitlich in den großen Motor auf der Zahnradseite, bis ihre Kragen am Träger mit 13 Löchern anliegen.
 
 ![PLOTT3R (BANNER PRINT3R) · 92](steps/plott3r-92.png)
+
+![PLOTT3R (BANNER PRINT3R) · 92a](steps/plott3r-92a.png)
 
 ## 93 / 119
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32034:4` · 2 × `32073:71`
 
-**EN** · Build the paper guide on the table. Push two 5L axles into a red joiner, as far as they go.
+**EN** · Build the paper guide on the table. Push two 5L axles into a red joiner with a round middle hole, as far as they go.
 
-**NB** · Bygg papirføringen på bordet. Skyv to 5L-aksler inn i en rød kobling, så langt de går.
+**NB** · Bygg papirføringen på bordet. Skyv to 5L-aksler inn i et rødt koblingsstykke med rundt midthull, så langt de går.
 
-**RU** · Соберите на столе направляющую для бумаги. Вставьте две оси 5L в красный соединитель до упора.
+**RU** · Соберите на столе направляющую для бумаги. Вставьте до упора две оси 5L в красный соединитель с круглым отверстием посередине.
 
-**DE** · Baue die Papierführung auf dem Tisch. Schiebe zwei 5L-Achsen bis zum Anschlag in einen roten Verbinder.
+**DE** · Baue die Papierführung auf dem Tisch. Schiebe zwei 5L-Achsen bis zum Anschlag in einen roten Verbinder mit rundem Mittelloch.
 
 ![PLOTT3R (BANNER PRINT3R) · 93](steps/plott3r-93.png)
+
+![PLOTT3R (BANNER PRINT3R) · 93a](steps/plott3r-93a.png)
 
 ## 94 / 119
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32009:0` · 2 × `3713:4`
 
-**EN** · Slide a red bush onto each end. Slide a double-bent arm onto one end by its second hole, the round one, so that it swings freely.
+**EN** · Slide a red bush onto each end, one hole (8 mm) away from the joiner. Slide a double-bent arm onto one end by its second hole, the round one, so that it swings freely.
 
-**NB** · Skyv en rød bøssing inn på hver ende. Skyv en dobbeltbøyd arm inn på den ene enden gjennom det andre hullet, det runde, slik at den svinger fritt.
+**NB** · Skyv en rød bøssing inn på hver ende, ett hull (8 mm) fra koblingsstykket. Skyv en dobbeltbøyd arm inn på den ene enden gjennom det andre hullet, det runde, slik at den svinger fritt.
 
-**RU** · Наденьте на каждый конец по красной втулке. На один конец наденьте рычаг с двойным изгибом вторым, круглым отверстием, чтобы он свободно качался.
+**RU** · Наденьте на каждый конец по красной втулке на расстоянии одного отверстия (8 мм) от соединителя. На один конец наденьте рычаг с двойным изгибом вторым, круглым отверстием, чтобы он свободно качался.
 
-**DE** · Schiebe auf jedes Ende eine rote Buchse. Schiebe einen doppelt gebogenen Arm mit seinem zweiten, runden Loch auf ein Ende, sodass er frei schwingt.
+**DE** · Schiebe auf jedes Ende eine rote Buchse, ein Loch (8 mm) vom Verbinder entfernt. Schiebe einen doppelt gebogenen Arm mit seinem zweiten, runden Loch auf ein Ende, sodass er frei schwingt.
 
 ![PLOTT3R (BANNER PRINT3R) · 94](steps/plott3r-94.png)
+
+![PLOTT3R (BANNER PRINT3R) · 94a](steps/plott3r-94a.png)
 
 ## 95 / 119
 
@@ -1350,6 +1428,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 95](steps/plott3r-95.png)
 
+![PLOTT3R (BANNER PRINT3R) · 95a](steps/plott3r-95a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 95b](steps/plott3r-95b.png)
+
 ## 96 / 119
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32009:0` · 2 × `6536:4`
@@ -1364,19 +1446,23 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 96](steps/plott3r-96.png)
 
+![PLOTT3R (BANNER PRINT3R) · 96a](steps/plott3r-96a.png)
+
 ## 97 / 119
 
 [PDF 47–48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=47)
 
-**EN** · Turn the model around, gears towards you. Press the two red blocks onto the free grey pins beside the front red beam. Swing the arms by hand: they move up and down together.
+**EN** · Turn the model around, gears towards you. Press the two red blocks onto the free grey pins beside the red beam nearer to you. Swing the arms by hand: they move up and down together.
 
-**NB** · Snu modellen så tannhjulene vender mot deg. Trykk de to røde klossene på de ledige grå pinnene ved den fremste røde bjelken. Sving armene for hånd: De går opp og ned sammen.
+**NB** · Snu modellen så tannhjulene vender mot deg. Trykk de to røde klossene på de ledige grå pinnene ved den røde bjelken nærmest deg. Sving armene for hånd: De går opp og ned sammen.
 
-**RU** · Поверните модель шестернями к себе. Наденьте два красных блока на свободные серые штифты у передней красной балки. Покачайте рычаги рукой: они поднимаются и опускаются вместе.
+**RU** · Поверните модель шестернями к себе. Наденьте два красных блока на свободные серые штифты у ближней к вам красной балки. Покачайте рычаги рукой: они поднимаются и опускаются вместе.
 
-**DE** · Drehe das Modell um, die Zahnräder zu dir. Drücke die zwei roten Blöcke auf die freien grauen Stifte am vorderen roten Träger. Schwenke die Arme von Hand: Sie gehen gemeinsam auf und ab.
+**DE** · Drehe das Modell um, die Zahnräder zu dir. Drücke die zwei roten Blöcke auf die freien grauen Stifte am roten Träger, der dir näher ist. Schwenke die Arme von Hand: Sie gehen gemeinsam auf und ab.
 
 ![PLOTT3R (BANNER PRINT3R) · 97](steps/plott3r-97.png)
+
+![PLOTT3R (BANNER PRINT3R) · 97a](steps/plott3r-97a.png)
 
 ## 98 / 119
 
@@ -1462,6 +1548,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 103](steps/plott3r-103.png)
 
+![PLOTT3R (BANNER PRINT3R) · 103a](steps/plott3r-103a.png)
+
 ## 104 / 119
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 2 × `41678:4` · 1 × `55013:72`
@@ -1476,17 +1564,19 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 104](steps/plott3r-104.png)
 
+![PLOTT3R (BANNER PRINT3R) · 104a](steps/plott3r-104a.png)
+
 ## 105 / 119
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 2 × `32073:71` · 2 × `92907:71`
 
-**EN** · Press a grey clamp piece onto each black pin, open sides facing each other. Push a 5L axle through the inner cross holes of each piece.
+**EN** · Press a grey clamp piece onto each black pin, open sides facing each other. Push a 5L axle through both cross holes of each piece.
 
-**NB** · Trykk et grått klemmestykke på hver svarte pinne med åpningene mot hverandre. Skyv en 5L-aksel gjennom de indre krysshullene i hvert stykke.
+**NB** · Trykk et grått klemmestykke på hver svarte pinne med åpningene mot hverandre. Skyv en 5L-aksel gjennom begge krysshullene i hvert stykke.
 
-**RU** · Наденьте на каждый чёрный штифт серую половину зажима, открытыми сторонами друг к другу. Проденьте через внутренние крестовые отверстия каждой половины ось 5L.
+**RU** · Наденьте на каждый чёрный штифт серую половину зажима, открытыми сторонами друг к другу. Проденьте через оба крестовых отверстия каждой половины ось 5L.
 
-**DE** · Drücke auf jeden schwarzen Stift ein graues Klemmstück, die offenen Seiten zueinander. Schiebe durch die inneren Kreuzlöcher jedes Stücks eine 5L-Achse.
+**DE** · Drücke auf jeden schwarzen Stift ein graues Klemmstück, die offenen Seiten zueinander. Schiebe durch beide Kreuzlöcher jedes Stücks eine 5L-Achse.
 
 ![PLOTT3R (BANNER PRINT3R) · 105](steps/plott3r-105.png)
 
@@ -1503,6 +1593,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Verbinde beide Achsen auf jeder Seite mit einem roten Block, ganz an den grauen Stücken. Die Achsenden stehen 4 mm über.
 
 ![PLOTT3R (BANNER PRINT3R) · 106](steps/plott3r-106.png)
+
+![PLOTT3R (BANNER PRINT3R) · 106a](steps/plott3r-106a.png)
 
 ## 107 / 119
 
@@ -1564,13 +1656,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=53) · 6 × `2780:0` · 2 × `6558:1` · 1 × `95646:15`
 
-**EN** · Work on the side of the EV3 with the loudspeaker. Push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.
+**EN** · Put the rechargeable battery or six AA batteries into the EV3. On the loudspeaker side, push three black pins into the outer column at each end. Push a long blue pin into the top row, two holes further in, short end first.
 
-**NB** · Arbeid på siden av EV3 med høyttaleren. Skyv tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.
+**NB** · Sett det oppladbare batteriet eller seks AA-batterier i EV3. På høyttalersiden skyver du tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.
 
-**RU** · Работайте с той стороны EV3, где динамик. Вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.
+**RU** · Вставьте в EV3 аккумулятор или шесть батареек AA. Со стороны динамика вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.
 
-**DE** · Arbeite an der Seite des EV3 mit dem Lautsprecher. Stecke an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst.
+**DE** · Setze den Akku oder sechs AA-Batterien in den EV3 ein. Stecke auf der Lautsprecherseite an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst.
 
 ![PLOTT3R (BANNER PRINT3R) · 111](steps/plott3r-111.png)
 
@@ -1606,43 +1698,49 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=55)
 
-**EN** · Turn the EV3 around with the screen up. The ports A to D point the same way as the motor sockets. Press the pins into the three lowest holes of the straight part of each leg, the blue pin on top.
+**EN** · Turn the EV3 around with the screen up and ports A to D on the same side as the motor sockets. Press the pins into both legs of the stand on the side without gears, the blue pins on top. The lowest hole of the straight part of each leg stays empty.
 
-**NB** · Snu EV3 med skjermen opp. Portene A til D peker samme vei som motorkontaktene. Trykk pinnene inn i de tre nederste hullene i den rette delen av hvert bein, med den blå pinnen øverst.
+**NB** · Snu EV3 med skjermen opp og portene A til D på samme side som motorkontaktene. Trykk pinnene inn i begge beina på stativet på siden uten tannhjul, med de blå pinnene øverst. Det nederste hullet i den rette delen av hvert bein står tomt.
 
-**RU** · Поверните EV3 экраном вверх. Порты A–D смотрят туда же, куда разъёмы моторов. Вставьте штифты в три нижних отверстия прямой части каждой ноги, синий штифт сверху.
+**RU** · Поверните EV3 экраном вверх, чтобы порты A–D были с той же стороны, что и разъёмы моторов. Вставьте штифты в обе ноги подставки со стороны без шестерён, синие штифты сверху. Самое нижнее отверстие прямой части каждой ноги остаётся пустым.
 
-**DE** · Drehe den EV3 mit dem Display nach oben um. Die Anschlüsse A bis D zeigen in dieselbe Richtung wie die Motorbuchsen. Drücke die Stifte in die drei unteren Löcher im geraden Teil jedes Beins, der blaue Stift oben.
+**DE** · Drehe den EV3 um, das Display nach oben und die Anschlüsse A bis D auf der Seite der Motorbuchsen. Drücke die Stifte in beide Beine des Ständers auf der Seite ohne Zahnräder, die blauen Stifte oben. Das unterste Loch im geraden Teil jedes Beins bleibt leer.
 
 ![PLOTT3R (BANNER PRINT3R) · 114](steps/plott3r-114.png)
+
+![PLOTT3R (BANNER PRINT3R) · 114a](steps/plott3r-114a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 114b](steps/plott3r-114b.png)
 
 ## 115 / 119
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=56) · 1 × 50 cm
 
-**EN** · Connect the 50 cm lead to port A. Take it under the printer to the medium motor on the far side.
+**EN** · Plug a 50 cm cable into port A. Lead it under the printer to the gear side. Plug it into the medium motor.
 
-**NB** · Koble 50 cm-kabelen til port A. Før den under skriveren til den mellomstore motoren på den andre siden.
+**NB** · Sett en 50 cm kabel i port A. Før den under skriveren til tannhjulssiden. Sett den i den mellomstore motoren.
 
-**RU** · Подключите кабель 50 см к порту A. Проведите его под принтером к среднему мотору на дальней стороне.
+**RU** · Вставьте кабель 50 см в порт A. Проведите его под принтером на сторону с шестернями. Подключите его к среднему мотору.
 
-**DE** · Stecke das 50-cm-Kabel in Anschluss A. Führe es unter dem Drucker zum mittleren Motor auf der anderen Seite.
+**DE** · Stecke ein 50-cm-Kabel in Anschluss A. Führe es unter dem Drucker auf die Zahnradseite. Stecke es in den mittleren Motor.
 
 ![PLOTT3R (BANNER PRINT3R) · 115](steps/plott3r-115.png)
 
 ![PLOTT3R (BANNER PRINT3R) · 115a](steps/plott3r-115a.png)
 
+![PLOTT3R (BANNER PRINT3R) · 115b](steps/plott3r-115b.png)
+
 ## 116 / 119
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=57) · 1 × 25 cm
 
-**EN** · Connect the 25 cm lead to port B and to the large motor next to the EV3.
+**EN** · Plug a 25 cm cable into port B. Plug the other end into the large motor next to the EV3.
 
-**NB** · Koble 25 cm-kabelen til port B og til den store motoren ved siden av EV3.
+**NB** · Sett en 25 cm kabel i port B. Sett den andre enden i den store motoren ved siden av EV3.
 
-**RU** · Подключите кабель 25 см к порту B и к большому мотору рядом с EV3.
+**RU** · Вставьте кабель 25 см в порт B. Другой конец вставьте в большой мотор рядом с EV3.
 
-**DE** · Stecke das 25-cm-Kabel in Anschluss B und in den großen Motor neben dem EV3.
+**DE** · Stecke ein 25-cm-Kabel in Anschluss B. Stecke das andere Ende in den großen Motor neben dem EV3.
 
 ![PLOTT3R (BANNER PRINT3R) · 116](steps/plott3r-116.png)
 
@@ -1650,13 +1748,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=58) · 1 × 35 cm
 
-**EN** · Connect the 35 cm lead to port C and to the large motor on the gear side. Port D stays empty. Keep all leads clear of the wheels, gears and paper.
+**EN** · Plug a 35 cm cable into port C, port D stays empty. Plug the other end into the large motor on the gear side. No cable may touch the wheels, the gears or the paper.
 
-**NB** · Koble 35 cm-kabelen til port C og til den store motoren på tannhjulssiden. Port D står tom. Hold alle kablene unna hjul, tannhjul og papir.
+**NB** · Sett en 35 cm kabel i port C, port D står tom. Sett den andre enden i den store motoren på tannhjulssiden. Ingen kabel må ta borti hjulene, tannhjulene eller papiret.
 
-**RU** · Подключите кабель 35 см к порту C и к большому мотору со стороны шестерён. Порт D остаётся пустым. Кабели не должны задевать колёса, шестерни и бумагу.
+**RU** · Вставьте кабель 35 см в порт C, порт D остаётся пустым. Другой конец вставьте в большой мотор со стороны шестерён. Кабели не должны касаться колёс, шестерён и бумаги.
 
-**DE** · Stecke das 35-cm-Kabel in Anschluss C und in den großen Motor auf der Zahnradseite. Anschluss D bleibt leer. Halte alle Kabel von Rädern, Zahnrädern und Papier fern.
+**DE** · Stecke ein 35-cm-Kabel in Anschluss C, Anschluss D bleibt leer. Stecke das andere Ende in den großen Motor auf der Zahnradseite. Kein Kabel darf Räder, Zahnräder oder Papier berühren.
 
 ![PLOTT3R (BANNER PRINT3R) · 117](steps/plott3r-117.png)
 
@@ -1664,13 +1762,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=58)
 
-**EN** · Look at the printer from the other end of the EV3. Turn the handle from step 66 until the grey rod under the carriage is at its lowest. Slide the pen up or down until its tip just touches the paper.
+**EN** · Slide a strip of paper, at most 5.5 cm wide, over both rollers and under the pen. Turn the handle from step 66 until the grey tube is at its lowest. Slide the pen up or down until its tip just touches the paper.
 
-**NB** · Se på skriveren fra den andre enden av EV3. Drei håndtaket fra trinn 66 til den grå stangen under vognen er helt nede. Skyv tusjen opp eller ned til spissen så vidt berører papiret.
+**NB** · Skyv en papirstrimmel på høyst 5,5 cm bredde over begge rullene og under tusjen. Drei håndtaket fra trinn 66 til det grå røret er helt nede. Skyv tusjen opp eller ned til spissen så vidt berører papiret.
 
-**RU** · Посмотрите на принтер с другого конца EV3. Поверните ручку из шага 66, пока серый стержень под кареткой не окажется в самом низу. Сдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.
+**RU** · Протяните над обоими валиками под фломастером полоску бумаги шириной не больше 5,5 см. Поверните ручку из шага 66, пока серая трубка не окажется в самом низу. Сдвиньте фломастер вверх или вниз, чтобы наконечник едва касался бумаги.
 
-**DE** · Schau den Drucker vom anderen Ende des EV3 an. Drehe den Griff aus Schritt 66, bis die graue Stange unter dem Schlitten ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt.
+**DE** · Schiebe einen höchstens 5,5 cm breiten Papierstreifen über beide Walzen und unter den Stift. Drehe den Griff aus Schritt 66, bis das graue Rohr ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt.
 
 ![PLOTT3R (BANNER PRINT3R) · 118](steps/plott3r-118.png)
 
@@ -1678,13 +1776,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=59)
 
-**EN** · Your BANNER PRINT3R is ready. Design by Ralph Hempel. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.
+**EN** · Your PLOTT3R is ready. LEGO calls it BANNER PRINT3R in its booklet. Original building instructions by Ralph Hempel and Philippe “Philo” Hurbain.
 
-**NB** · Din BANNER PRINT3R er ferdig. Konstruksjon av Ralph Hempel. Original byggeveiledning av Ralph Hempel og Philippe «Philo» Hurbain.
+**NB** · Din PLOTT3R er ferdig. LEGO kaller den BANNER PRINT3R i sitt hefte. Original byggeveiledning av Ralph Hempel og Philippe «Philo» Hurbain.
 
-**RU** · Ваш BANNER PRINT3R готов. Конструкция: Ralph Hempel. Оригинальная инструкция: Ralph Hempel и Philippe «Philo» Hurbain.
+**RU** · Ваш PLOTT3R готов. В инструкции LEGO он называется BANNER PRINT3R. Оригинальная инструкция: Ralph Hempel и Philippe «Philo» Hurbain.
 
-**DE** · Dein BANNER PRINT3R ist fertig. Entwurf von Ralph Hempel. Originalbauanleitung von Ralph Hempel und Philippe „Philo“ Hurbain.
+**DE** · Dein PLOTT3R ist fertig. In der Anleitung von LEGO heißt er BANNER PRINT3R. Originalbauanleitung von Ralph Hempel und Philippe „Philo“ Hurbain.
 
 ![PLOTT3R (BANNER PRINT3R) · 119](steps/plott3r-119.png)
 
