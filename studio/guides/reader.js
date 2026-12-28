@@ -1295,6 +1295,8 @@ function sure() {
   el('builtIt').textContent=t('builtIt');
   el('problem').textContent=t('problem');
 }
+// The address of the service that opens an issue without a GitHub account. Empty: only the GitHub button.
+const REPORTS='';
 const ticks={builtIt:['builtHolds','builtSame','builtMoves','builtRuns'],
   problem:['issueFit','issuePicture','issueParts','issueText','issueLoose']};
 // A display model is never powered, as its own steps say, so its report asks only about building.
@@ -1303,7 +1305,13 @@ const displayOnly=()=>!!courses.get(guide)?.querySelector('[data-hint~="quadStat
 function openReport(kind) {
   const name=el('title').textContent;
   el('reportTitle').textContent=t(kind)+' · '+name;
-  el('reportHelp').textContent=t('reportHelp');
+  el('reportHelp').textContent=t(REPORTS ? 'reportAccount' : 'reportHelp');
+  el('reportDirect').hidden=!REPORTS;
+  el('reportDirect').querySelector('label').textContent=t('reportNote');
+  el('reportNote').value='';
+  el('reportPublic').textContent=t('reportPublic');
+  el('reportSend').textContent=t('reportSend');
+  el('reportState').replaceChildren();
   el('reportOpen').textContent=t('reportOpen');
   el('closeReport').setAttribute('aria-label',t('close'));
   const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
@@ -1331,10 +1339,39 @@ function openReport(kind) {
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
     url.searchParams.set('body',body);
     el('reportOpen').href=url.href;
+    el('reportSend').disabled=!el('reportNote').value.trim() && !el('reportTicks').querySelector(':checked');
   };
+  el('reportSend').onclick=()=>sendReport(kind);
   el('report').oninput=fill;
   fill();
   el('report').showModal();
+}
+// Whatever happens, the words stay in the form until the report has arrived.
+async function sendReport(kind) {
+  const button=el('reportSend'), state=el('reportState'), step=el('reportStep');
+  button.disabled=true;
+  state.textContent=t('reportSending');
+  let answer, result={};
+  try {
+    answer=await fetch(REPORTS,{method:'POST',referrerPolicy:'no-referrer',credentials:'omit',body:JSON.stringify({
+      kind:kind==='builtIt' ? 'built' : 'problem',robot:version,guide:section,step:Number(!step.hidden && step.querySelector('select').value) || null,
+      ticks:[...el('reportTicks').querySelectorAll(':checked')].map(box=>box.value),note:el('reportNote').value.trim(),
+      edition:editions[guide],label:colourOf(version),
+      // The apps show the guide in a closed frame without an address of its own.
+      from:self.origin==='null' || args.has('native') ? 'app' : 'website'})});
+    result=await answer.json();
+  } catch {}
+  if (!answer?.ok) {
+    button.disabled=false;
+    state.textContent=t(answer?.status===429 ? 'reportBusy' : 'reportFailed');
+    return;
+  }
+  el('report').oninput=null;
+  const link=node('a',t('reportSee'));
+  link.href=result.url;
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  state.replaceChildren(t('reportSent')+' ',link);
 }
 for (const kind of Object.keys(ticks)) el(kind).onclick=()=>openReport(kind);
 el('closeReport').onclick=()=>el('report').close();
