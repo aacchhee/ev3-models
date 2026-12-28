@@ -89,21 +89,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         pictures.add('assemblies/'+lesson.cover+'.png');
       }
       html.push('<div id="guide-'+id+'" class="course" hidden>');
-      if (lesson.actionLines===true) {
-        supplements[id].redrawn=true;
-        // Leave room for the numbered actions under these plates on phones.
-        const page='#workshop:has([id="guide-'+id+'"]:not([hidden]))';
-        // The drawing includes its step number and parts box in the top left.
-        html.push('<style>'+
-          page+' #drawings .lead{grid-template-rows:auto 1fr;row-gap:.2rem}'+
-          page+' #drawings .lead>b{position:static}'+
-          page+' .stepBar{position:relative}'+
-          '@media(max-width:42rem){'+
-          page+' #guideContent .lines{line-height:1.3}'+
-          page+' #guideContent .line{margin-top:.25rem}'+
-          page+' #guideContent h2{margin-top:.2rem}'+
-          '}</style>');
-      }
+      if (lesson.actionLines===true) supplements[id].redrawn=true;
       let count=0;
       // Expand once at build time. Both manuals get local step numbers and navigation.
       const expanded=chapters.flatMap(chapter=>{
@@ -181,11 +167,12 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         for (const part of parts ? parts.split(' ') : []) {
           assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,key);
           assert.ok(fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0);
-          if (!boxed) pictures.add('own/parts/'+part.split(':')[0]+'.webp');
+          pictures.add('own/parts/'+part.split(':')[0]+'.webp');
         }
-        return [boxed ? '' : parts,Number(detail||0)];
+        return [parts,Number(detail||0)];
       });
-      supplements[key]={pages:0,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,own:trays,pictures:[...pictures]};
+      // A boxed drawing has its parts printed in. Small screens still get the tray, which is readable.
+      supplements[key]={pages:0,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,boxed,own:trays,pictures:[...pictures]};
       const title=key===id ? ['Build','Bygg','Сборка','Bauen'] : extra[rows[0].optional-1];
       html.push('<div id="guide-'+key+'" class="course" hidden><div class="chapter"><h2>'+translations(title)+'</h2>');
       rows.forEach(({text,optional,page=0,extraPages=[],number,parts},i)=>{

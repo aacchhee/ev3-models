@@ -131,6 +131,16 @@ function art(src,alt='') {
   img.src=src;
   return img;
 }
+// A picture that never arrived, as offline before saving, says so in words where it would stand.
+el('drawings').addEventListener('error',({target})=>{
+  const frame=target.closest('.drawing,.sheetPreview');
+  if (!frame) return;
+  // A part keeps its count and number, without a broken picture.
+  if (frame.dataset.kind==='parts') { target.style.visibility='hidden'; return; }
+  const words=node('span',t('unavailable'));
+  words.className='missing';
+  frame.lastElementChild.replaceWith(words);
+},true);
 function drawing(area,label,step,caption=t('step')+' '+step) {
   const button=node('button','');
   button.className='drawing';
@@ -144,7 +154,7 @@ function drawing(area,label,step,caption=t('step')+' '+step) {
     el('detailScroll').replaceChildren(area.cloneNode(true));
     // In these plates the lengths are printed directly under the parts.
     // Enlarge the tray on the first tap when the dialog is phone-sized.
-    setDetailZoom(label==='build' && !!button.closest('.coreBuild') && innerWidth<=480);
+    setDetailZoom(label==='build' && !!button.closest('.boxed') && innerWidth<=480);
     el('largeDrawing').showModal();
   };
   return button;
@@ -233,7 +243,6 @@ function showFrame(index,n,step,overview,last){
   const join=sequences[section][index].includes(n+'.1');
   const view=art(frameUrl(section,n),name);
   view.className='plate';
-  view.onerror=()=>{view.alt=t('unavailable');};
   const parts=trays[section][n];
   const hint=nested?t('moduleView'):join?t('fitModule'):'';
   const label=el('frameHint');
@@ -303,7 +312,6 @@ function companionPage(page,open) {
   const thumb=node('button','');
   thumb.className='sheetPreview';
   const picture=art(sourceFor(section,page-1),t('page')+' '+page);
-  picture.onerror=()=>{picture.alt=t('unavailable');};
   const view=crops[section]?.[page];
   if (view) {
     const {size:[w,h],boxes,tag,paper}=view;
@@ -342,12 +350,32 @@ function setDetailZoom(big) {
 }
 el('fitDetail').onclick=()=>setDetailZoom(!el('detailScroll').classList.contains('big'));
 el('closeDetail').onclick=()=>el('largeDrawing').close();
-let resourceState='downloadGuides';
+const megabytes=bytes=>(bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1})+' MB';
+// Whether the offline cache holds all these files. A new version of the site empties the old cache,
+// so this is read from the cache itself and not noted anywhere.
+async function stored(files) {
+  const worker=navigator.serviceWorker.controller;
+  if (worker.state!=='activated') await new Promise(done=>worker.addEventListener('statechange',done,{once:true}));
+  const have=new Set();
+  for (const name of await caches.keys())
+    for (const request of await (await caches.open(name)).keys()) have.add(request.url);
+  return worker===navigator.serviceWorker.controller && files.every(file=>have.has(new URL(file,location.href).href));
+}
+let resourceState='downloadGuides', resourceBytes=0;
 function updateResourceButton() {
   const button=el('downloadGuides');
   button.hidden=!tabbed || !navigator.serviceWorker?.controller;
   button.disabled=resourceState==='downloadingGuides' || resourceState==='guidesReady';
-  button.textContent=t(resourceState);
+  button.textContent=t(resourceState)+(resourceState==='downloadGuides' && resourceBytes ? ' · '+megabytes(resourceBytes) : '');
+}
+// The button says how much it fetches, or that everything is here already.
+async function readResources() {
+  if (!tabbed || !navigator.serviceWorker?.controller) return;
+  const files=await (await fetch('guide-resources.json')).json();
+  const size=await fetch('guide-resources-size.json');
+  if (size.ok) resourceBytes=await size.json();
+  if (await stored(files) && resourceState==='downloadGuides') resourceState='guidesReady';
+  updateResourceButton();
 }
 el('downloadGuides').onclick=async()=>{
   const controller=navigator.serviceWorker.controller;
@@ -381,12 +409,17 @@ function downloadControl() {
   const button=el('savePictures'),robot=offline[selected?.id];
   button.hidden=!robot || !tabbed || !navigator.serviceWorker?.controller;
   if (button.hidden) return;
-  const state=downloads.get(selected.id);
-  const amount=(robot.bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
+  const id=selected.id,state=downloads.get(id);
+  // An earlier visit may have saved them all.
+  if (!state) stored(robot.files.map(file=>'illustrations/'+file)).then(all=>{
+    if (!all || downloads.has(id)) return;
+    downloads.set(id,{done:true});
+    if (selected?.id===id) downloadControl();
+  }).catch(()=>{});
   button.disabled=!!state && !state.failed;
   button.textContent=state?.done ? t('ready')+' ✓' :
     state?.failed ? t('retryPictures') : state ? state.count+' / '+robot.files.length :
-      t('savePictures')+' · '+amount+' MB';
+      t('savePictures')+' · '+megabytes(robot.bytes);
 }
 el('savePictures').onclick=async()=>{
   const controller=navigator.serviceWorker.controller;
@@ -412,6 +445,7 @@ if (tabbed) navigator.serviceWorker?.addEventListener('controllerchange',()=>{
   downloads.clear();
   resourceState='downloadGuides';
   updateResourceButton();
+  readResources().catch(()=>{});
   downloadControl();
 });
 // Printing gives a clean sheet of the step, or of the original page being read. It is composed
@@ -420,6 +454,8 @@ function paper(element) {
   const copy=element.cloneNode(true);
   for (const item of [copy,...copy.querySelectorAll('[id]')]) item.removeAttribute('id');
   for (const button of copy.querySelectorAll('button')) button.replaceWith(button.textContent);
+  // Paper can't be tapped, so a link is plain words with its address, on a line of their own.
+  for (const link of copy.querySelectorAll('a')) link.replaceWith(box('printLink',link.textContent+' ('+link.href+')'));
   for (const picture of copy.querySelectorAll('img')) {
     picture.loading='eager';
     picture.decoding='sync';
@@ -435,9 +471,10 @@ function box(name,...content) {
 function printCredits() {
   const credits=el('attribution').cloneNode(true);
   for (const extra of credits.querySelectorAll('#videoLink,#modelDirectory,[hidden]')) extra.remove();
-  // Paper can't be tapped, so the address of a source or a licence follows its name.
-  for (const link of credits.querySelectorAll('a'))
-    link.replaceWith(link.textContent+(link.closest('#sourcePages') ? '' : ' ('+link.href+') '));
+  // Page numbers belong to the source named before them. Separators would be left alone on their lines.
+  for (const link of credits.querySelectorAll('#sourcePages a')) link.replaceWith(link.textContent);
+  for (const text of credits.querySelectorAll('#plateSource,#changes'))
+    for (const part of text.childNodes) part.textContent=part.textContent.replace(/^[\s.·]+/,'');
   return box('printCredits',paper(credits));
 }
 function printSheet() {
@@ -456,7 +493,8 @@ function printSheet() {
     const main=views.find(v=>['build','reference'].includes(v.dataset.kind)) ||
       views.find(v=>v.classList.contains('sheetPreview')) || views.find(v=>v.dataset.kind!=='parts');
     const close=views.filter(v=>v!==main && v.dataset.kind==='detail').map(v=>paper(v.lastElementChild));
-    const tray=views.find(v=>v.dataset.kind==='parts');
+    // A boxed drawing prints its parts itself.
+    const tray=!el('workshop').classList.contains('boxed') && views.find(v=>v.dataset.kind==='parts');
     if (tray) figure.append(box('printParts',paper(tray.lastElementChild)));
     if (main) figure.append(box('printPicture',paper(main.lastElementChild)));
     if (close.length) figure.append(box('printDetails',...close));
@@ -601,9 +639,9 @@ function showCourse() {
     const hide=item!==course;
     if (item.hidden!==hide) item.hidden=hide;
   }
-  const coreBuild=['driving-base','color-sorter','gyro-boy'].includes(guide);
-  el('workshop').classList.toggle('coreBuild',coreBuild);
   const info=supplements[section];
+  el('workshop').classList.toggle('boxed',!!info?.boxed);
+  el('workshop').classList.toggle('actionLines',!!info?.redrawn);
   el('chapters').hidden=!!info?.own;
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
@@ -680,7 +718,7 @@ function showCourse() {
     if (supplements[section]?.own) {
       el('seePage').hidden=true;
       // The last drawing in each Core Set sequence is a check of the finished assembly.
-      el('frameHint').hidden=coreBuild && position===route.length-1 || step.dataset.hint==='';
+      el('frameHint').hidden=info.boxed && position===route.length-1 || step.dataset.hint==='';
       el('frameHint').textContent=t('added');
       el('drawings').append(...ownAssembly(index+1,Number(step.dataset.step)));
     } else if(plate) {
@@ -1118,12 +1156,14 @@ function show() {
   el('sure').open=false;
   sure();
   el('wiring').textContent=t('wiring')+(guide==='quadcopter'?' · '+t('quadVirtual'):'');
+  // A guide in parts can list what each part plugs in. The rest show every port of the version.
+  const part=section.split('/')[1] || 'base', used=selected.partPorts?.[part];
+  const ports=[...'ABCD1234'].filter(port=>p.ports[port] && (used===undefined || used.includes(port)));
   // A module with its own preparation note has its own devices, not the ports of the main build.
-  el('guideWiring').hidden=!Object.keys(p.ports).length || (section!==guide && !!needs[section]);
+  el('guideWiring').hidden=!ports.length || (section!==guide && !!needs[section]);
   el('guideWiring').open=false;
   el('ports').replaceChildren();
-  for (const port of 'ABCD1234') {
-    if (!p.ports[port]) continue;
+  for (const port of ports) {
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
@@ -1137,7 +1177,9 @@ function show() {
       t(side<0 ? role || kind : side===0 ? 'wireLeft' : 'wireRight');
     const number=p.optionalParts[port];
     const device=number==='53787'?partCards[number].name[locale]:name;
-    box.append(pin,number ? partLine('span',device+' '+number+' · '+t('optional')) : node('span',name));
+    // Within one part, only what that part can do without is optional.
+    const optional=used===undefined || !!selected.partOptional?.[part]?.includes(port);
+    box.append(pin,number ? partLine('span',device+' '+number+(optional ? ' · '+t('optional') : '')) : node('span',name));
     el('ports').append(box);
   }
   showCourse();
@@ -1404,6 +1446,7 @@ if (typeof includedPages !== 'undefined') {
   book={sections,keys:new Set([...sections.keys()].map(k=>k.split('/')[0]))};
 }
 translate();
+readResources().catch(()=>{});
 // A link such as ?view=guides&robot=simple-sugo-standard opens one robot, or one version of it.
 let wanted;
 try { wanted=new URLSearchParams(parent.location.search).get('robot'); } catch {}
