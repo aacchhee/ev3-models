@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from labels import save
-from pictures import leads, plan, frames, stage, parts, draw, raster, g, triangles, joints
+from pictures import service, leads, plan, frames, stage, parts, draw, raster, g, triangles, joints
 
 # draw.step uses num for both printed numbers and its cable mesh names.
 # Reader numbers are external. Give each distinct mesh a new name instead.
@@ -37,7 +37,7 @@ def section(spec):
     drawing = Image.new('RGB', (w, h), 'white')
     for key in [*spec['through'], axle]:
         name, colour, pose = parts[key]
-        if key == axle:
+        if key == axle or key in spec.get('shift', []):
             pose = pose.copy()
             pose[:3,3] += offset
         highlight = key in (axle, 36)
@@ -102,6 +102,8 @@ def view(frame, eye, complete=False):
     step = frame.step
     name = step['id']
     split = 0 if complete or name in plan['checks'] else len(frame.before)
+    if name in service:
+        split = service[name][2]
     old = []
     for k, shift in zip(ids[:split], shifts):
         typ, colour, pose = parts[k]
@@ -110,12 +112,28 @@ def view(frame, eye, complete=False):
             pose[:3, 3] += shift
         old.append((typ, colour, pose))
     new = [(*parts[k], shifts[i]) for i,k in enumerate(ids) if i>=split]
+    if name == 'replace-cells':
+        # Split the actual 95646 shortcut into its case and removable AA lid.
+        case = next(i for i, key in enumerate(ids) if key == 75)
+        _, colour, at = old[case]
+        old[case] = ('99141c01', colour, at)
+        spec = plan['batteryMoves'][name]
+        lid = spec['lid']
+        if eye != step['eye']:
+            arrows, lid = spec['catches'], [0, 0, 0]
+        new.append(('99143', 71, at @ g.shift(0, 90, 0), lid))
+    if name == 'free-uprights':
+        # Each side gets its own view. Avoid projecting a far arrow through the EV3.
+        arrows = [(a, b) for a, b in arrows if (b[0] - a[0])*eye[0] > 0]
     routes = plan['routes']
+    if name == 'ease-cables':
+        routes = {k: dict(routes[k], points=plan['batteryPoses']['eased'][k]) for k in step['routes']}
     # A plug goes with its motor or sensor while that is pulled out.
     moved = dict(zip(ids, shifts))
     # Cables from earlier steps stay plugged in. Draw them faded like the earlier parts.
+    # The battery steps move the drive cables aside and then leave them out.
     shown = step.get('routes', [])
-    kept = [] if complete or name in plan['checks'] else earlier(frame)
+    kept = [] if complete or name in service or name in plan['checks'] else earlier(frame)
     for k in kept:
         old.append((draw.tube(None, leads.lead(routes[k], parts)), routes[k]['colour'], np.eye(4)))
     cables = [(leads.lead(routes[k], parts, (moved.get(routes[k]['from'], 0), 0)), routes[k]['colour'])
@@ -130,7 +148,8 @@ def view(frame, eye, complete=False):
     # For a push at the exposed end or a pull on a plug, include the
     # whole arrow in the frame, even where it extends past the parts.
     focus = None
-    if name in ('gear-seat', 'range'):
+    if name in ('gear-seat', 'range', 'slide-wheels', 'ease-cables', 'free-uprights', 'lift-uprights') or (
+            name == 'replace-cells' and eye != step['eye']):
         camera = draw.camera(eye)[:2]
         extent = [(triangles(k).reshape(-1, 3)+v) @ camera.T for k, v in zip(ids, shifts)]
         extent.append(np.array(arrows).reshape(-1, 3) @ camera.T)
@@ -179,7 +198,7 @@ def render(n, folder):
 
 def cover(folder):
     """The finished robot with its cables, seen from the cover's side."""
-    last = frames[-1]
+    last = next(f for f in frames if f.step['id'] == 'check-top')
     if {*stage(last)[0]} != {*plan['cover']['refs']}:
         raise ValueError('The cover and the last step show different parts')
     image, _ = view(replace(last, step={**last.step, 'tags': []}), plan['cover']['eye'])

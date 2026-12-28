@@ -21,6 +21,7 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 - [56 · Tool and touch sensor](#step-56)
 - [81 · Gyro and front sensors](#step-81)
 - [106 · Final checks](#step-106)
+- [109 · Change the batteries](#step-109)
 
 ## Motor frame and caster
 
@@ -875,6 +876,7 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 <img src="trays/range-plug.png" alt="1× 50 cm" width="106">
 
 1. Plug a 50 cm cable into the ultrasonic sensor before mounting.
+2. The clip on the plug faces away from the two pins.
 
 ![Step 91](../../studio/guides/lessons/cad/discovery-91.png)
 
@@ -1002,8 +1004,8 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 <img src="trays/colour-left-cable.png" alt="1× 25 cm" width="106">
 
-1. Reuse the touch lead if you have fitted one.
-2. Lead a 25 cm cable from the left sensor above the tyre to port 1.
+1. Reuse the touch cable if you have fitted one.
+2. Run a 25 cm cable from the left sensor above the tyre to port 1.
 3. Leave the right sensor on 3 and the touch sensor unplugged.
 
 ![Step 105](../../studio/guides/lessons/cad/discovery-105-d1.png)
@@ -1035,3 +1037,59 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 3. For driving, use 56 mm wheels and about 118 mm between tyre centres.
 
 ![Step 108](../../studio/guides/lessons/cad/discovery-108.png)
+
+## Change the batteries
+
+### Step 109
+
+1. Charge the rechargeable battery below ports 1–4 with the robot assembled.
+2. To change AA batteries, switch off the EV3.
+3. Leave all cables plugged in and ease the loops away from the four upright beams.
+
+![Step 109](../../studio/guides/lessons/cad/discovery-109.png)
+
+### Step 110
+
+1. Keep cables and extras fitted even where hidden.
+2. Slide each wheel out 12 mm with its axle and grey bush.
+3. Keep both axles in the red hubs.
+
+![Step 110](../../studio/guides/lessons/cad/discovery-110-d1.png)
+
+![Step 110](../../studio/guides/lessons/cad/discovery-110.png)
+
+### Step 111
+
+1. Pull both grey uprights on each side straight out until each clears its three pins.
+2. Leave the pins in the EV3 and the frame.
+
+![Step 111](../../studio/guides/lessons/cad/discovery-111-d1.png)
+
+![Step 111](../../studio/guides/lessons/cad/discovery-111.png)
+
+### Step 112
+
+1. Lift the four beams out between the EV3 and the cable loops.
+2. Keep the 11L pair by the wheels and the 13L pair by the caster.
+
+![Step 112](../../studio/guides/lessons/cad/discovery-112.png)
+
+### Step 113
+
+1. Lift the EV3 straight off all six pins with spacers and any gyro attached.
+2. Guide any cable in port 3 outwards, away from the case.
+3. Have a helper hold both sections on their sides, 5 cm apart, without pulling the cables.
+
+![Step 113](../../studio/guides/lessons/cad/discovery-113-d1.png)
+
+![Step 113](../../studio/guides/lessons/cad/discovery-113.png)
+
+### Step 114
+
+1. Press in both catches on the speaker side and lift off the cover.
+2. Fit the rechargeable battery or insert six AA batteries as marked and close the cover.
+3. Refit everything in reverse order and check that the wheels spin freely.
+
+![Step 114](../../studio/guides/lessons/cad/discovery-114-d1.png)
+
+![Step 114](../../studio/guides/lessons/cad/discovery-114.png)

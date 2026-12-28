@@ -144,3 +144,31 @@ class DiscoveryBuild(TestCase):
                                      ('step','trinn','шаг(?:у|ом)?','Schritt')):
                 for target in targets:
                     self.assertRegex(' '.join(actions), rf'{word} {positions[target]}\b')
+
+    def test_battery_chapter_keeps_the_build_and_kit_counts(self):
+        steps = self.plan['steps']
+        self.assertEqual(steps[107]['id'], 'check-top')
+        service = [s['id'] for s in steps[108:]]
+        self.assertEqual(service, list(self.plan['batteryMoves']))
+        self.assertEqual(self.plan['chapters'][service[0]]['title'][0], 'Change the batteries')
+        for step in steps[108:]:
+            self.assertEqual(step['refs'], [])
+            self.assertFalse(self.plan['trays'].get(step['id']))
+            self.assertIsNone(self.plan['printedStep'][step['id']])
+
+    def test_battery_moves_keep_both_drive_axles_and_all_leads(self):
+        moves = self.plan['batteryMoves']
+        self.assertEqual([key for key, move in moves.items() if move.get('off')], ['lift-uprights'])
+        self.assertCountEqual(moves['lift-uprights']['move'][0][0], [82, 86, 103, 123])
+        for side, mount, motor in [(0, 'fit-wheel-left', 6), (1, 'fit-wheel-right', 8)]:
+            unit, delta = moves['slide-wheels']['move'][side]
+            wheel = next(step for step in self.plan['steps'] if step['id'] == mount)
+            self.assertCountEqual(unit, wheel['join'])
+            self.assertEqual(delta, [30 if motor == 6 else -30, 0, 0])
+        unit, rise = moves['lift-ev3']['move'][0]
+        self.assertTrue({75, 79, 101, 125} <= set(unit))  # brick, gyro and spacers
+        self.assertEqual(rise, [0, -125, 0])
+        for pose in self.plan['batteryPoses'].values():
+            self.assertCountEqual(pose, sum(self.plan['trays'].values(), []))
+            for name, points in pose.items():
+                self.assertEqual(len(points), len(self.plan['routes'][name]['points']))

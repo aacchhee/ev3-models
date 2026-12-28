@@ -21,6 +21,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 - [56 · Vorderes Werkzeug und Berührungssensor](#schritt-56)
 - [81 · Gyrosensor und Frontsensoren](#schritt-81)
 - [106 · Abschlusskontrolle](#schritt-106)
+- [109 · Batterien wechseln](#schritt-109)
 
 ## Motorrahmen und Kugelrolle
 
@@ -875,6 +876,7 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 <img src="trays/range-plug.png" alt="1× 50 cm" width="106">
 
 1. Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.
+2. Der Clip am Stecker zeigt von den beiden Stiften weg.
 
 ![Schritt 91](../../studio/guides/lessons/cad/discovery-91.png)
 
@@ -1035,3 +1037,59 @@ Einen einzelnen Farbsensor montierst du rechts. An Eingang 1 kommt der Berührun
 3. Verwende zum Fahren 56 mm Raddurchmesser und etwa 118 mm Spurweite.
 
 ![Schritt 108](../../studio/guides/lessons/cad/discovery-108.png)
+
+## Batterien wechseln
+
+### Schritt 109
+
+1. Lade den Akku am fertigen Roboter unter den Anschlüssen 1–4.
+2. Schalte den EV3 zum Wechseln der AA-Batterien aus.
+3. Lass die Kabel eingesteckt und ziehe die Schlaufen vorsichtig von den vier senkrechten Balken weg.
+
+![Schritt 109](../../studio/guides/lessons/cad/discovery-109.png)
+
+### Schritt 110
+
+1. Lass Kabel und Anbauten montiert, auch wenn sie im Bild fehlen.
+2. Ziehe jedes Rad mit Achse und grauer Buchse 12 mm nach außen.
+3. Lass beide Achsen in den roten Naben.
+
+![Schritt 110](../../studio/guides/lessons/cad/discovery-110-d1.png)
+
+![Schritt 110](../../studio/guides/lessons/cad/discovery-110.png)
+
+### Schritt 111
+
+1. Ziehe auf jeder Seite die beiden senkrechten grauen Balken gerade nach außen, bis jeder von seinen drei Stiften frei ist.
+2. Lass die Stifte im EV3 und im Rahmen.
+
+![Schritt 111](../../studio/guides/lessons/cad/discovery-111-d1.png)
+
+![Schritt 111](../../studio/guides/lessons/cad/discovery-111.png)
+
+### Schritt 112
+
+1. Hebe die vier Balken zwischen EV3 und Kabelschlaufen heraus.
+2. Lege die beiden 11L-Balken zu den Rädern und die beiden 13L-Balken zur Kugelrolle.
+
+![Schritt 112](../../studio/guides/lessons/cad/discovery-112.png)
+
+### Schritt 113
+
+1. Hebe den EV3 mit Abstandshaltern und gegebenenfalls Gyrosensor gerade von den sechs Stiften ab.
+2. Führe ein angeschlossenes Kabel an Anschluss 3 vom Gehäuse weg.
+3. Lass jemanden die Teile seitlich mit 5 cm Abstand halten, ohne die Kabel zu spannen.
+
+![Schritt 113](../../studio/guides/lessons/cad/discovery-113-d1.png)
+
+![Schritt 113](../../studio/guides/lessons/cad/discovery-113.png)
+
+### Schritt 114
+
+1. Drücke beide Laschen auf der Lautsprecherseite ein und nimm den Deckel ab.
+2. Setze den Akku ein oder lege sechs AA-Batterien nach den Markierungen ein und schließe den Deckel.
+3. Baue alles in umgekehrter Reihenfolge zusammen und prüfe, ob die Räder frei drehen.
+
+![Schritt 114](../../studio/guides/lessons/cad/discovery-114-d1.png)
+
+![Schritt 114](../../studio/guides/lessons/cad/discovery-114.png)

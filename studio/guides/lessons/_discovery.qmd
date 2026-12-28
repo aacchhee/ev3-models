@@ -583,4 +583,40 @@
 
 ::::
 
+:::: {.chapter data-service="yes"}
+
+## [Change the batteries]{lang="en"} [Bytt batterier]{lang="nb"} [Замена батареек]{lang="ru"} [Batterien wechseln]{lang="de"} {#discovery-batteries}
+
+[[Charge the rechargeable battery below ports 1–4 with the robot assembled.<br>To change AA batteries, switch off the EV3.<br>Leave all cables plugged in and ease the loops away from the four upright beams.]{lang="en"}
+[Lad det oppladbare batteriet under port 1–4 mens roboten er ferdigbygd.<br>Slå av EV3 før du bytter AA-batterier.<br>La kablene stå i og trekk løkkene forsiktig bort fra de fire loddrette bjelkene.]{lang="nb"}
+[Заряжайте аккумулятор через гнездо под портами 1–4, не разбирая робота.<br>Перед заменой батареек AA выключите EV3.<br>Не отсоединяя кабели, отведите петли в стороны от четырёх вертикальных балок.]{lang="ru"}
+[Lade den Akku am fertigen Roboter unter den Anschlüssen 1–4.<br>Schalte den EV3 zum Wechseln der AA-Batterien aus.<br>Lass die Kabel eingesteckt und ziehe die Schlaufen vorsichtig von den vier senkrechten Balken weg.]{lang="de"}]{.step data-step="109" data-page="0"}
+
+[[Keep cables and extras fitted even where hidden.<br>Slide each wheel out 12 mm with its axle and grey bush.<br>Keep both axles in the red hubs.]{lang="en"}
+[La kabler og tilbehør sitte på selv der de er skjult.<br>Trekk hvert hjul 12 mm ut sammen med akslingen og den grå bøssingen.<br>La begge akslingene stå i de røde navene.]{lang="nb"}
+[Оставьте кабели и модули на месте, даже если они скрыты на рисунках.<br>Выдвиньте каждое колесо вместе с осью и серой втулкой на 12 мм.<br>Обе оси должны остаться в красных ступицах.]{lang="ru"}
+[Lass Kabel und Anbauten montiert, auch wenn sie im Bild fehlen.<br>Ziehe jedes Rad mit Achse und grauer Buchse 12 mm nach außen.<br>Lass beide Achsen in den roten Naben.]{lang="de"}]{.step data-step="110" data-page="0"}
+
+[[Pull both grey uprights on each side straight out until each clears its three pins.<br>Leave the pins in the EV3 and the frame.]{lang="en"}
+[Trekk de to loddrette grå bjelkene på hver side rett ut til hver bjelke er fri fra alle tre pinnene.<br>La pinnene sitte i EV3 og rammen.]{lang="nb"}
+[С каждой стороны потяните две вертикальные серые балки прямо на себя, пока каждая не сойдёт с трёх штифтов.<br>Оставьте штифты в блоке EV3 и раме.]{lang="ru"}
+[Ziehe auf jeder Seite die beiden senkrechten grauen Balken gerade nach außen, bis jeder von seinen drei Stiften frei ist.<br>Lass die Stifte im EV3 und im Rahmen.]{lang="de"}]{.step data-step="111" data-page="0"}
+
+[[Lift the four beams out between the EV3 and the cable loops.<br>Keep the 11L pair by the wheels and the 13L pair by the caster.]{lang="en"}
+[Løft de fire bjelkene ut mellom EV3 og kabelløkkene.<br>Legg de to 11L-bjelkene ved hjulene og de to 13L-bjelkene ved kulehjulet.]{lang="nb"}
+[Выньте четыре балки вверх между блоком EV3 и петлями кабелей.<br>Положите две балки 11L у колёс, а две балки 13L у шаровой опоры.]{lang="ru"}
+[Hebe die vier Balken zwischen EV3 und Kabelschlaufen heraus.<br>Lege die beiden 11L-Balken zu den Rädern und die beiden 13L-Balken zur Kugelrolle.]{lang="de"}]{.step data-step="112" data-page="0"}
+
+[[Lift the EV3 straight off all six pins with spacers and any gyro attached.<br>Guide any cable in port 3 outwards, away from the case.<br>Have a helper hold both sections on their sides, 5 cm apart, without pulling the cables.]{lang="en"}
+[Løft EV3 rett av de seks pinnene med avstandsstykkene og eventuell gyrosensor på.<br>Før en eventuell kabel i port 3 ut fra kabinettet.<br>Be noen holde delene på siden med 5 cm mellomrom uten å stramme kablene.]{lang="nb"}
+[Снимите EV3 с шести штифтов вместе с проставками и гироскопом, если он есть.<br>Отведите кабель порта 3 от корпуса, если он подключён.<br>Попросите помощника держать части на боку в 5 см друг от друга, не натягивая кабели.]{lang="ru"}
+[Hebe den EV3 mit Abstandshaltern und gegebenenfalls Gyrosensor gerade von den sechs Stiften ab.<br>Führe ein angeschlossenes Kabel an Anschluss 3 vom Gehäuse weg.<br>Lass jemanden die Teile seitlich mit 5 cm Abstand halten, ohne die Kabel zu spannen.]{lang="de"}]{.step data-step="113" data-page="0"}
+
+[[Press in both catches on the speaker side and lift off the cover.<br>Fit the rechargeable battery or insert six AA batteries as marked and close the cover.<br>Refit everything in reverse order and check that the wheels spin freely.]{lang="en"}
+[Trykk inn begge låsene på høyttalersiden og løft av lokket.<br>Sett inn det oppladbare batteriet eller legg i seks AA-batterier etter merkingen og lukk lokket.<br>Sett alt tilbake i omvendt rekkefølge og sjekk at hjulene går fritt.]{lang="nb"}
+[Нажмите на обе защёлки со стороны динамика и снимите крышку.<br>Установите аккумулятор или вставьте шесть батареек AA по меткам и закройте крышку.<br>Соберите всё в обратном порядке и проверьте, что колёса вращаются свободно.]{lang="ru"}
+[Drücke beide Laschen auf der Lautsprecherseite ein und nimm den Deckel ab.<br>Setze den Akku ein oder lege sechs AA-Batterien nach den Markierungen ein und schließe den Deckel.<br>Baue alles in umgekehrter Reihenfolge zusammen und prüfe, ob die Räder frei drehen.]{lang="de"}]{.step data-step="114" data-page="0"}
+
+::::
+
 :::::

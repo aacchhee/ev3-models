@@ -77,6 +77,9 @@ def test_cables(pictures, np):
                 raise ValueError(f'Cables {name} and {other} touch')
         fitted[name] = leads.solids(rings, plugs)
 
+    pictures.discovery_service.check_floor(pictures, fitted)
+    pictures.discovery_service.check_wires(pictures, fitted, scene_for)
+
     # Check the loose plugs before mounting, with the motor and sensor units pulled out as drawn.
     staged = set(routes) - fitted.keys()
     for frame in frames:
@@ -120,6 +123,7 @@ def mechanics():
     import pictures
     geometry.init(str(pictures.g.lib.zip.filename))
     test_pulls(pictures.parts, np)
+    pictures.discovery_service.check_path(pictures)
     test_gears(pictures)
     test_cables(pictures, np)
 

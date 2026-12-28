@@ -749,7 +749,8 @@ function showCourse() {
       el('toSteps').focus({preventScroll:true});
     };
     const plate=step.dataset.plate;
-    el('seePage').hidden=!!plate;
+    // A battery step usually has no page in the original.
+    el('seePage').hidden=!!plate || position>=built && !page;
     if (supplements[section]?.own) {
       el('seePage').hidden=true;
       // The last drawing in each Core Set sequence is a check of the finished assembly.

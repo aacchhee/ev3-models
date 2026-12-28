@@ -108,6 +108,12 @@
    "",
    "",
    "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
    ""
   ],
   "details": {
@@ -245,6 +251,22 @@
    "105": [
     "colour-left-cable",
     "complete"
+   ],
+   "110": [
+    "slide-wheels",
+    "section"
+   ],
+   "111": [
+    "free-uprights",
+    "reverse"
+   ],
+   "113": [
+    "lift-ev3",
+    "reverse"
+   ],
+   "114": [
+    "replace-cells",
+    "reverse"
    ]
   }
  },

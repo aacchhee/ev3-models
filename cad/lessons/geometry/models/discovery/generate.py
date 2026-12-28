@@ -85,12 +85,13 @@ def guide():
         step = frame.step
         key = step['id']
         printed = plan['printedStep'][key]
-        page = next(i for i, last in enumerate((7, 12, 13, 16, 19, 20), 3) if printed <= last)
+        page = next(i for i, last in enumerate((7, 12, 13, 16, 19, 20), 3) if printed <= last) if printed else 0
         if chapter := plan['chapters'].get(key):
             if n>1:
                 items.append('::::')
-            tab = chapter['tab']
-            items.append(f':::: {{.chapter data-tab="{tab}"}}')
+            tab = chapter.get('tab', 'Batteries')
+            attr = f'data-tab="{tab}"' if 'tab' in chapter else 'data-service="yes"'
+            items.append(f':::: {{.chapter {attr}}}')
             title = localized(chapter['title'], ' ')
             items.append(f'## {title} {{#discovery-{tab.lower()}}}')
         captions = localized(('<br>'.join(actions) for actions in step['text']), '\n')
