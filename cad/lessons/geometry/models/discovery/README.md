@@ -92,7 +92,7 @@ cover were compared with a fresh render at conversion before revising the drawin
   sweep use these stops. The common LDraw snapshot uses the final transform
   for each part in the tray.
 - The gear check samples a 90° period in 3° increments. The cable test measures
-  the flat cables as drawn, with both plugs in their sockets (`cad/leads.py`):
+  the flat cables as drawn, with both plugs in their sockets (`cad/keyed_leads.py`):
   length from tip to tip against the 25, 35 or 50 cm cable, bends, and the gap
   to the parts, the other plugs and the leads in place at the same time. It
   also checks the loose plugs in the motor and sensor mounting views. A real

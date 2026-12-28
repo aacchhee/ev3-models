@@ -103,10 +103,12 @@ class Guides(unittest.TestCase):
             model = json.loads((record.parent / "guide" / "model.json").read_text(encoding="utf-8"))
             parts = ["base", *model["modules"]]
             self.assertEqual(set(spec["partPorts"]), set(parts), record.parent.name)
-            # A step belongs to the base, or to the part that its "optional" number names.
+            # A step belongs to the base, or to the part that its "optional" number names. A section after
+            # the last part, such as Change the batteries, belongs to the base again.
             named = {part: set() for part in parts}
             for step in model["steps"]:
-                named[parts[step.get("optional", 0)]].update(re.findall(
+                optional = step.get("optional", 0)
+                named[parts[optional if optional < len(parts) else 0]].update(re.findall(
                     r"(?:\binto input|\bmotor to|\bConnect it to) ([A-D1-4])\b", step["text"][0]))
             self.assertTrue(named["base"], record.parent.name)
             for part in parts:
