@@ -55,9 +55,9 @@ def rows(plan):
 
 
 def wires(plan, parts, step):
-    """Cables to unplug in colour, all others pale."""
+    """Cables to unplug or move in colour, all others pale."""
     draw.PAL[907] = '97acbd'
-    bold = step.get('unplug', [])
+    bold = step.get('unplug', []) + step.get('move', [])
     out = []
     for name in step['cables']:
         key, route, _ = spec = lead(plan, parts, name)
@@ -66,7 +66,8 @@ def wires(plan, parts, step):
 
 
 def plugs(view, parts, dest, plan, W, H):
-    """Show plugs on their way out of the EV3. The arrows start at the sockets."""
+    """Show plugs on their way out of the EV3. The arrows start at the sockets. Others stay in, pale."""
+    draw.PAL[907] = '97acbd'
     draw.coloured.cache_clear()
     items, arrows, ends = [], [], []
     for i, key in enumerate(view['ports']):
@@ -78,9 +79,11 @@ def plugs(view, parts, dest, plan, W, H):
         # From the socket mouth to just before the tip of the housing.
         arrows.append((pose[:3, 3] + 4 * out, pose[:3, 3] + (view['pull'] - 27) * out))
         ends += [pose[:3, 3] - 12 * out, pose[:3, 3] + (view['pull'] + 40) * out]
+    stay = [(leads.register(f'stay{key}', (key, plan['routes'][key], parts), 1), 907, np.eye(4))
+            for key in view.get('stay', [])]
     flat = np.array(ends) @ draw.camera(view['eye']).T
     lo, hi = flat[:, :2].min(0) - view['margin'], flat[:, :2].max(0) + view['margin']
-    return draw.step(dest, None, list(parts.values()), items, view['eye'], boxparts=[],
+    return draw.step(dest, None, [*parts.values(), *stay], items, view['eye'], boxparts=[],
                      focus=(lo, hi), arrows=arrows, W=W, H=H, tags=view['tags'])
 
 

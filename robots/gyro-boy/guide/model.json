@@ -2188,10 +2188,10 @@
   },
   {
    "text": [
-    "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.\nSwitch off the EV3.\nUnplug A, C, D, 2 and 3 from it.",
-    "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3.\nTrekk ut A, C, D, 2 og 3 fra EV3.",
-    "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.\nВыключите EV3.\nОтсоедините от него A, C, D, 2 и 3.",
-    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus.\nZiehe A, C, D, 2 und 3 vom EV3 ab."
+    "Follow these steps only to change AA batteries.\nThe rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.\nSwitch off the EV3.\nUnplug A, C, D, 2 and 3 from it.",
+    "Følg disse trinnene bare når du skal bytte AA-batterier.\nDet oppladbare batteriet lades i den ferdige roboten. Er belteleddet fra trinn 101 i veien, klipser du det av og setter det på igjen etterpå.\nSlå av EV3.\nTrekk ut A, C, D, 2 og 3 fra EV3.",
+    "Эти шаги нужны только для замены батареек AA.\nАккумулятор заряжают прямо в готовом роботе. Если мешает звено гусеницы из шага 101, отстегните его, а после зарядки пристегните обратно.\nВыключите EV3.\nОтсоедините от него A, C, D, 2 и 3.",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln.\nDer Akku wird im fertigen Roboter geladen. Ist das Kettenglied aus Schritt 101 im Weg, klipse es ab und danach wieder an.\nSchalte den EV3 aus.\nZiehe A, C, D, 2 und 3 vom EV3 ab."
    ],
    "parts": "",
    "optional": 1,
@@ -2225,7 +2225,7 @@
     "Slide the EV3 off its two pins, towards the robot’s left.\nBring cables 1 and 4 along without pulling on them.\nLay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.",
     "Skyv EV3 av de to pinnene, mot venstre side av roboten.\nLa kablene 1 og 4 følge med uten å stramme dem.\nLegg EV3 med skjermen ned foran roboten, med portene 1 til 4 mot roboten.",
     "Сдвиньте EV3 с двух штифтов к левой стороне робота.\nКабели 1 и 4 перемещайте вместе с ним, не натягивая.\nПоложите EV3 экраном вниз перед роботом, портами 1–4 к роботу.",
-    "Schiebe den EV3 von den zwei Stiften, zur linken Seite des Roboters.\nFühre die Kabel 1 und 4 mit, ohne daran zu ziehen.\nLege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter."
+    "Schiebe den EV3 von den zwei Stiften, zur linken Seite des Roboters.\nFühre die Kabel 1 und 4 mit, ohne daran zu ziehen.\nLege den EV3 mit dem Bildschirm nach unten vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter."
    ],
    "parts": "",
    "optional": 1,

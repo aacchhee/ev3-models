@@ -2043,9 +2043,10 @@ These steps are our own. They add no parts.
 
 ![203 · +](../../../../../robots/gyro-boy/guide/203-d.webp)
 
-1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
-2. Switch off the EV3.
-3. Unplug A, C, D, 2 and 3 from it.
+1. Follow these steps only to change AA batteries.
+2. The rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.
+3. Switch off the EV3.
+4. Unplug A, C, D, 2 and 3 from it.
 
 ### 204
 

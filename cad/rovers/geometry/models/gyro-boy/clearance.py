@@ -459,10 +459,13 @@ def check_batteries(plan, parts):
             check_path(f'{name}, {key}', lead, still if key in follow and 'lift' not in step else view)
         check_crossings(paths)
 
-    # Only the last step names others: the build it returns to and the range to undo.
+    # The first step names the one that clips on the second tread link. The last one names
+    # the build it returns to and the range to undo.
     first, last = (batteries.number(plan, step['id']) for step in (section[0], section[-1]))
+    link = 1 + next(i for i, s in enumerate(plan['steps']) if s['id'] == 'tread-hinge')
+    named = {section[0]['id']: {link}, section[-1]['id']: {first-1, first, last-1}}
     for step in section:
-        expected = {first-1, first, last-1} if step is section[-1] else set()
+        expected = named.get(step['id'], set())
         for text in step['text']:
             if {int(n) for n in re.findall(r'\b\d{3}\b', ' '.join(text))} != expected:
                 raise ValueError(f"Check the step numbers at {step['id']}: {text}")

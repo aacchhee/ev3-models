@@ -21095,22 +21095,26 @@
     "id": "battery-cables",
     "text": [
      [
-      "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.",
+      "Follow these steps only to change AA batteries.",
+      "The rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.",
       "Switch off the EV3.",
       "Unplug A, C, D, 2 and 3 from it."
      ],
      [
-      "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.",
+      "Følg disse trinnene bare når du skal bytte AA-batterier.",
+      "Det oppladbare batteriet lades i den ferdige roboten. Er belteleddet fra trinn 101 i veien, klipser du det av og setter det på igjen etterpå.",
       "Slå av EV3.",
       "Trekk ut A, C, D, 2 og 3 fra EV3."
      ],
      [
-      "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.",
+      "Эти шаги нужны только для замены батареек AA.",
+      "Аккумулятор заряжают прямо в готовом роботе. Если мешает звено гусеницы из шага 101, отстегните его, а после зарядки пристегните обратно.",
       "Выключите EV3.",
       "Отсоедините от него A, C, D, 2 и 3."
      ],
      [
-      "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.",
+      "Folge diesen Schritten nur, um AA-Batterien zu wechseln.",
+      "Der Akku wird im fertigen Roboter geladen. Ist das Kettenglied aus Schritt 101 im Weg, klipse es ab und danach wieder an.",
       "Schalte den EV3 aus.",
       "Ziehe A, C, D, 2 und 3 vom EV3 ab."
      ]
@@ -21285,6 +21289,10 @@
         40,
         901
        ]
+      ],
+      "stay": [
+       "1",
+       "4"
       ]
      }
     ]
@@ -21336,7 +21344,37 @@
      "1",
      "4-aside"
     ],
-    "near": true
+    "near": true,
+    "move": [
+     "4-aside"
+    ],
+    "tags": [
+     [
+      "4",
+      [
+       -308,
+       -329,
+       -17
+      ],
+      40,
+      0,
+      902
+     ]
+    ],
+    "arrows": [
+     [
+      [
+       -210,
+       -321,
+       -128
+      ],
+      [
+       -278,
+       -313,
+       -113
+      ]
+     ]
+    ]
    },
    {
     "id": "battery-grey",
@@ -21412,7 +21450,7 @@
      [
       "Schiebe den EV3 von den zwei Stiften, zur linken Seite des Roboters.",
       "Führe die Kabel 1 und 4 mit, ohne daran zu ziehen.",
-      "Lege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter."
+      "Lege den EV3 mit dem Bildschirm nach unten vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter."
      ]
     ],
     "eye": [

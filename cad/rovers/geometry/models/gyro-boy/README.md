@@ -84,8 +84,8 @@ not help. Folded back, the link would lie in the first link and its pins.
 The link unclips forwards or downwards past all other parts, and then the way
 is free for at least 50 mm. Clip it on again after charging. Leads 2 and 3 pass
 4 mm from the middle of the plug, so push them aside first. The overview says
-both. The length of the real plug has not been measured. If it needs no more
-than 21 mm, the link can stay.
+both, and step 203 repeats what to do with the link. The length of the real
+plug has not been measured. If it needs no more than 21 mm, the link can stay.
 
 The motors and the frame between them cover the lid for AA cells. The last
 section, steps 203 to 208, is our own. It takes the white L beam and the grey
@@ -98,7 +98,8 @@ The section stands under batteries in plan.json, drawn by
 [batteries.py](batteries.py). In each step off names the placements that move,
 after the steps whose parts are already away, pull the drawn offset and to the
 place of the EV3 under places. The lid replaces the rechargeable battery there.
-Its routes hold the leads that are moved aside or travel with the EV3.
+Its routes hold the leads that are moved aside or travel with the EV3. Leads
+under unplug or move are drawn in colour, plugs under stay remain in the EV3.
 
 ## Checks with the EV3 off
 
