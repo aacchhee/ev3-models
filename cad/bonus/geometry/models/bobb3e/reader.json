@@ -50,15 +50,16 @@
     "95658-15": 2
    },
    "pictures": [
-    "steps/bobb3e-01.png"
+    "steps/bobb3e-01.png",
+    "steps/bobb3e-01a.png"
    ]
   },
   {
    "text": [
-    "Turn the model over. Push two long blue pins into each T beam, short end first. Fit the T beams from the middle, one after the other (small picture). Press the red blocks with their black pins on from behind, cross holes at the top.",
-    "Snu modellen. Skyv to lange blå pinner inn i hver T-bjelke, den korte enden først. Sett T-bjelkene på fra midten, én om gangen (lite bilde). Trykk de røde klossene med de svarte pinnene på bakfra, med krysshullene øverst.",
-    "Переверните модель. Вставьте в каждую Т-балку два длинных синих штифта коротким концом вперёд. Поставьте Т-балки со стороны середины, одну за другой (малый рисунок). Сзади прижмите красные блоки с чёрными штифтами, крестовые отверстия сверху.",
-    "Drehe das Modell um. Stecke in jeden T-Träger zwei lange blaue Stifte, das kurze Ende voran. Setze die T-Träger nacheinander von der Mitte aus an (kleines Bild). Drücke die roten Blöcke mit ihren schwarzen Stiften von hinten an, die Kreuzlöcher oben."
+    "Turn the model over. Push two long blue pins into each T beam, short end first. Fit the T beams from the middle, one after the other (first two small pictures). Press the red blocks with their black pins on from behind, cross holes at the top.",
+    "Snu modellen. Skyv to lange blå pinner inn i hver T-bjelke, den korte enden først. Sett T-bjelkene på fra midten, én om gangen (de to første små bildene). Trykk de røde klossene med de svarte pinnene på bakfra, med krysshullene øverst.",
+    "Переверните модель. Вставьте в каждую Т-балку два длинных синих штифта коротким концом вперёд. Поставьте Т-балки со стороны середины, одну за другой (первые два малых рисунка). Сзади прижмите красные блоки с чёрными штифтами, крестовые отверстия сверху.",
+    "Drehe das Modell um. Stecke in jeden T-Träger zwei lange blaue Stifte, das kurze Ende voran. Setze die T-Träger nacheinander von der Mitte aus an (die ersten zwei kleinen Bilder). Drücke die roten Blöcke mit ihren schwarzen Stiften von hinten an, die Kreuzlöcher oben."
    ],
    "pages": [
     3,
@@ -72,15 +73,17 @@
    },
    "pictures": [
     "steps/bobb3e-02.png",
-    "steps/bobb3e-02a.png"
+    "steps/bobb3e-02a.png",
+    "steps/bobb3e-02b.png",
+    "steps/bobb3e-02c.png"
    ]
   },
   {
    "text": [
-    "Build the right track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.",
-    "Bygg høyre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Lange blå pinner skal i 6 og 12 med den lange enden utover.",
-    "Соберите правую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте в 6 и 12 длинным концом наружу.",
-    "Baue die rechte Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Lange blaue Stifte kommen in 6 und 12, das lange Ende nach außen."
+    "Build the right track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Push long blue pins into 6 and 12 from inside, long end first.",
+    "Bygg høyre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Skyv lange blå pinner inn i 6 og 12 fra innsiden, den lange enden først.",
+    "Соберите правую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте изнутри в 6 и 12 длинным концом вперёд.",
+    "Baue die rechte Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Stecke lange blaue Stifte von innen in 6 und 12, das lange Ende voran."
    ],
    "pages": [
     4,
@@ -116,15 +119,16 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/bobb3e-04.png"
+    "steps/bobb3e-04.png",
+    "steps/bobb3e-04a.png"
    ]
   },
   {
    "text": [
-    "Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.",
-    "Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden til tannhjulene griper inn i hverandre. Navet i felgen peker utover.",
-    "Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3, пока шестерни не войдут в зацепление. Ступица обода направлена наружу.",
-    "Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen durch Loch 3, bis die Zahnräder ineinandergreifen. Die Nabe der Felge zeigt nach außen."
+    "Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside, up to its stop. Push the rim on against the 3-hole beam, hub outwards, then the half bush. Half a hole's width of axle sticks out.",
+    "Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden, helt til stoppen. Skyv felgen inntil 3-hullsbjelken med navet utover, så halvbøssingen. En halv hullbredde av akselen stikker ut.",
+    "Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3 до упора. Наденьте обод вплотную к балке на 3 отверстия, ступицей наружу, затем полувтулку. Ось выступает на половину ширины отверстия.",
+    "Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen bis zum Anschlag durch Loch 3. Schiebe die Felge bis an den 3er-Träger auf, die Nabe nach außen, dann die Halbbuchse. Die Achse steht eine halbe Lochbreite über."
    ],
    "pages": [
     6,
@@ -137,7 +141,9 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/bobb3e-05.png"
+    "steps/bobb3e-05.png",
+    "steps/bobb3e-05a.png",
+    "steps/bobb3e-05b.png"
    ]
   },
   {
@@ -157,15 +163,16 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/bobb3e-06.png"
+    "steps/bobb3e-06.png",
+    "steps/bobb3e-06a.png"
    ]
   },
   {
    "text": [
-    "Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.",
-    "Sett den andre felgen og en halvbøssing på 6L-akselen med navet utover. La akselen stikke ut like langt som ett hull er bredt. Den andre enden skal gjennom den bakre 3-hullsbjelken og inn i det siste hullet i den lange bjelken.",
-    "Наденьте второй обод и полувтулку на ось 6L ступицей наружу. Пусть ось выступает на ширину одного отверстия. Другой её конец проходит через заднюю балку на 3 отверстия в последнее отверстие длинной балки.",
-    "Stecke die zweite Felge und eine Halbbuchse auf die 6L-Achse, die Nabe nach außen. Lass die Achse eine Lochbreite überstehen. Ihr anderes Ende geht durch den hinteren 3er-Träger in das letzte Loch des langen Trägers."
+    "Put the second rim and a half bush on the 6L axle, hub outwards. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until the outer beam goes on.",
+    "Sett den andre felgen og en halvbøssing på 6L-akselen med navet utover. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom de siste hullene til felgen når 3-hullsbjelken. Hjulet er løst til den ytre bjelken kommer på.",
+    "Наденьте второй обод и полувтулку на ось 6L ступицей наружу. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через последние отверстия, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно, пока не встанет наружная балка.",
+    "Stecke die zweite Felge und eine Halbbuchse auf die 6L-Achse, die Nabe nach außen. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch die letzten Löcher, bis die Felge am 3er-Träger liegt. Das Rad bleibt lose, bis der äußere Träger daraufkommt."
    ],
    "pages": [
     8,
@@ -179,7 +186,9 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/bobb3e-07.png"
+    "steps/bobb3e-07.png",
+    "steps/bobb3e-07a.png",
+    "steps/bobb3e-07b.png"
    ]
   },
   {
@@ -213,7 +222,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-09.png"
+    "steps/bobb3e-09.png",
+    "steps/bobb3e-09a.png"
    ]
   },
   {
@@ -253,7 +263,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-11.png"
+    "steps/bobb3e-11.png",
+    "steps/bobb3e-11a.png"
    ]
   },
   {
@@ -275,7 +286,8 @@
     "4519-71": 4
    },
    "pictures": [
-    "steps/bobb3e-12.png"
+    "steps/bobb3e-12.png",
+    "steps/bobb3e-12a.png"
    ]
   },
   {
@@ -296,10 +308,10 @@
   },
   {
    "text": [
-    "Build the left track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.",
-    "Bygg venstre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Lange blå pinner skal i 6 og 12 med den lange enden utover.",
-    "Соберите левую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте в 6 и 12 длинным концом наружу.",
-    "Baue die linke Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Lange blaue Stifte kommen in 6 und 12, das lange Ende nach außen."
+    "Build the left track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Push long blue pins into 6 and 12 from inside, long end first.",
+    "Bygg venstre belte på bordet. Tell hullene fra enden med akselen. Svarte pinner skal i 2, 4, 10 og 14 på utsiden og i 7, 9 og 13 på innsiden. Skyv lange blå pinner inn i 6 og 12 fra innsiden, den lange enden først.",
+    "Соберите левую гусеницу на столе. Считайте отверстия от конца с осью. Чёрные штифты вставьте снаружи в 2, 4, 10 и 14, изнутри в 7, 9 и 13. Длинные синие штифты вставьте изнутри в 6 и 12 длинным концом вперёд.",
+    "Baue die linke Kette auf dem Tisch. Zähle die Löcher vom Ende mit der Achse aus. Schwarze Stifte kommen außen in 2, 4, 10 und 14 und innen in 7, 9 und 13. Stecke lange blaue Stifte von innen in 6 und 12, das lange Ende voran."
    ],
    "pages": [
     13,
@@ -335,15 +347,16 @@
     "43093-1": 1
    },
    "pictures": [
-    "steps/bobb3e-15.png"
+    "steps/bobb3e-15.png",
+    "steps/bobb3e-15a.png"
    ]
   },
   {
    "text": [
-    "Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.",
-    "Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden til tannhjulene griper inn i hverandre. Navet i felgen peker utover.",
-    "Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3, пока шестерни не войдут в зацепление. Ступица обода направлена наружу.",
-    "Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen durch Loch 3, bis die Zahnräder ineinandergreifen. Die Nabe der Felge zeigt nach außen."
+    "Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside, up to its stop. Push the rim on against the 3-hole beam, hub outwards, then the half bush. Half a hole's width of axle sticks out.",
+    "Skyv 20-tannshjulet på den korte enden av akselen med stopp. Skyv akselen gjennom hull 3 fra innsiden, helt til stoppen. Skyv felgen inntil 3-hullsbjelken med navet utover, så halvbøssingen. En halv hullbredde av akselen stikker ut.",
+    "Наденьте шестерню на 20 зубьев на короткий конец оси с упором. Изнутри проденьте ось через отверстие 3 до упора. Наденьте обод вплотную к балке на 3 отверстия, ступицей наружу, затем полувтулку. Ось выступает на половину ширины отверстия.",
+    "Stecke das 20er-Zahnrad auf das kurze Ende der Achse mit Anschlag. Schiebe die Achse von innen bis zum Anschlag durch Loch 3. Schiebe die Felge bis an den 3er-Träger auf, die Nabe nach außen, dann die Halbbuchse. Die Achse steht eine halbe Lochbreite über."
    ],
    "pages": [
     15,
@@ -356,7 +369,9 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/bobb3e-16.png"
+    "steps/bobb3e-16.png",
+    "steps/bobb3e-16a.png",
+    "steps/bobb3e-16b.png"
    ]
   },
   {
@@ -376,15 +391,16 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/bobb3e-17.png"
+    "steps/bobb3e-17.png",
+    "steps/bobb3e-17a.png"
    ]
   },
   {
    "text": [
-    "Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.",
-    "Sett den andre felgen og en halvbøssing på 6L-akselen med navet utover. La akselen stikke ut like langt som ett hull er bredt. Den andre enden skal gjennom den bakre 3-hullsbjelken og inn i det siste hullet i den lange bjelken.",
-    "Наденьте второй обод и полувтулку на ось 6L ступицей наружу. Пусть ось выступает на ширину одного отверстия. Другой её конец проходит через заднюю балку на 3 отверстия в последнее отверстие длинной балки.",
-    "Stecke die zweite Felge und eine Halbbuchse auf die 6L-Achse, die Nabe nach außen. Lass die Achse eine Lochbreite überstehen. Ihr anderes Ende geht durch den hinteren 3er-Träger in das letzte Loch des langen Trägers."
+    "Put the second rim and a half bush on the 6L axle, hub outwards. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until the outer beam goes on.",
+    "Sett den andre felgen og en halvbøssing på 6L-akselen med navet utover. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom de siste hullene til felgen når 3-hullsbjelken. Hjulet er løst til den ytre bjelken kommer på.",
+    "Наденьте второй обод и полувтулку на ось 6L ступицей наружу. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через последние отверстия, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно, пока не встанет наружная балка.",
+    "Stecke die zweite Felge und eine Halbbuchse auf die 6L-Achse, die Nabe nach außen. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch die letzten Löcher, bis die Felge am 3er-Träger liegt. Das Rad bleibt lose, bis der äußere Träger daraufkommt."
    ],
    "pages": [
     17,
@@ -398,7 +414,9 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/bobb3e-18.png"
+    "steps/bobb3e-18.png",
+    "steps/bobb3e-18a.png",
+    "steps/bobb3e-18b.png"
    ]
   },
   {
@@ -432,7 +450,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-20.png"
+    "steps/bobb3e-20.png",
+    "steps/bobb3e-20a.png"
    ]
   },
   {
@@ -472,7 +491,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-22.png"
+    "steps/bobb3e-22.png",
+    "steps/bobb3e-22a.png"
    ]
   },
   {
@@ -533,7 +553,8 @@
     "3673-71": 1
    },
    "pictures": [
-    "steps/bobb3e-25.png"
+    "steps/bobb3e-25.png",
+    "steps/bobb3e-25a.png"
    ]
   },
   {
@@ -552,15 +573,16 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/bobb3e-26.png"
+    "steps/bobb3e-26.png",
+    "steps/bobb3e-26a.png"
    ]
   },
   {
    "text": [
-    "Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.",
-    "Tell hullene i den bøyde bjelken nedenfra (lite bilde). På innsiden skal den blå akselpinnen i krysshull 1 og svarte pinner i 2 og 7. På utsiden skal en svart pinne i 5 og den lange blå i 3, den lange enden først.",
-    "Считайте отверстия изогнутой балки снизу (малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд.",
-    "Zähle die Löcher des gebogenen Trägers von unten (kleines Bild). Innen kommt der blaue Achsstift in Kreuzloch 1, schwarze Stifte kommen in 2 und 7. Außen kommt ein schwarzer Stift in 5 und der lange blaue mit dem langen Ende voran in 3."
+    "Count the holes of the bent beam from the bottom (first small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.",
+    "Tell hullene i den bøyde bjelken nedenfra (første lille bilde). På innsiden skal den blå akselpinnen i krysshull 1 og svarte pinner i 2 og 7. På utsiden skal en svart pinne i 5 og den lange blå i 3, den lange enden først.",
+    "Считайте отверстия изогнутой балки снизу (первый малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд.",
+    "Zähle die Löcher des gebogenen Trägers von unten (erstes kleines Bild). Innen kommt der blaue Achsstift in Kreuzloch 1, schwarze Stifte kommen in 2 und 7. Außen kommt ein schwarzer Stift in 5 und der lange blaue mit dem langen Ende voran in 3."
    ],
    "pages": [
     25,
@@ -575,7 +597,8 @@
    },
    "pictures": [
     "steps/bobb3e-27.png",
-    "steps/bobb3e-27a.png"
+    "steps/bobb3e-27a.png",
+    "steps/bobb3e-27b.png"
    ]
   },
   {
@@ -596,10 +619,10 @@
   },
   {
    "text": [
-    "Turn the model around. Press the small red block with its black pin onto the right motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.",
-    "Snu modellen. Trykk den lille røde klossen med den svarte pinnen bakfra på høyre motor ved siden av den første røde klossen (lite bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.",
-    "Поверните модель. Сзади прижмите маленький красный блок с чёрным штифтом к правому мотору рядом с первым красным блоком (малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.",
-    "Drehe das Modell um. Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den rechten Motor, neben den ersten roten Block (kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke."
+    "Turn the model around. Press the small red block with its black pin onto the right motor from behind, beside the first red block (first small picture). Then push the tan axle with stud through both blocks from outside.",
+    "Snu modellen. Trykk den lille røde klossen med den svarte pinnen bakfra på høyre motor ved siden av den første røde klossen (første lille bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.",
+    "Поверните модель. Сзади прижмите маленький красный блок с чёрным штифтом к правому мотору рядом с первым красным блоком (первый малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.",
+    "Drehe das Modell um. Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den rechten Motor, neben den ersten roten Block (erstes kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke."
    ],
    "pages": [
     27,
@@ -612,7 +635,8 @@
    },
    "pictures": [
     "steps/bobb3e-29.png",
-    "steps/bobb3e-29a.png"
+    "steps/bobb3e-29a.png",
+    "steps/bobb3e-29b.png"
    ]
   },
   {
@@ -653,7 +677,8 @@
     "3673-71": 1
    },
    "pictures": [
-    "steps/bobb3e-31.png"
+    "steps/bobb3e-31.png",
+    "steps/bobb3e-31a.png"
    ]
   },
   {
@@ -672,15 +697,16 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/bobb3e-32.png"
+    "steps/bobb3e-32.png",
+    "steps/bobb3e-32a.png"
    ]
   },
   {
    "text": [
-    "Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.",
-    "Tell hullene i den bøyde bjelken nedenfra (lite bilde). På innsiden skal den blå akselpinnen i krysshull 1 og svarte pinner i 2 og 7. På utsiden skal en svart pinne i 5 og den lange blå i 3, den lange enden først.",
-    "Считайте отверстия изогнутой балки снизу (малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд.",
-    "Zähle die Löcher des gebogenen Trägers von unten (kleines Bild). Innen kommt der blaue Achsstift in Kreuzloch 1, schwarze Stifte kommen in 2 und 7. Außen kommt ein schwarzer Stift in 5 und der lange blaue mit dem langen Ende voran in 3."
+    "Count the holes of the bent beam from the bottom (first small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.",
+    "Tell hullene i den bøyde bjelken nedenfra (første lille bilde). På innsiden skal den blå akselpinnen i krysshull 1 og svarte pinner i 2 og 7. På utsiden skal en svart pinne i 5 og den lange blå i 3, den lange enden først.",
+    "Считайте отверстия изогнутой балки снизу (первый малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд.",
+    "Zähle die Löcher des gebogenen Trägers von unten (erstes kleines Bild). Innen kommt der blaue Achsstift in Kreuzloch 1, schwarze Stifte kommen in 2 und 7. Außen kommt ein schwarzer Stift in 5 und der lange blaue mit dem langen Ende voran in 3."
    ],
    "pages": [
     31,
@@ -695,7 +721,8 @@
    },
    "pictures": [
     "steps/bobb3e-33.png",
-    "steps/bobb3e-33a.png"
+    "steps/bobb3e-33a.png",
+    "steps/bobb3e-33b.png"
    ]
   },
   {
@@ -716,10 +743,10 @@
   },
   {
    "text": [
-    "Press the small red block with its black pin onto the left motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.",
-    "Trykk den lille røde klossen med den svarte pinnen bakfra på venstre motor ved siden av den første røde klossen (lite bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.",
-    "Сзади прижмите маленький красный блок с чёрным штифтом к левому мотору рядом с первым красным блоком (малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.",
-    "Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den linken Motor, neben den ersten roten Block (kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke."
+    "Press the small red block with its black pin onto the left motor from behind, beside the first red block (first small picture). Then push the tan axle with stud through both blocks from outside.",
+    "Trykk den lille røde klossen med den svarte pinnen bakfra på venstre motor ved siden av den første røde klossen (første lille bilde). Skyv så den lysebrune akselen med knott utenfra gjennom begge klossene.",
+    "Сзади прижмите маленький красный блок с чёрным штифтом к левому мотору рядом с первым красным блоком (первый малый рисунок). Затем снаружи проденьте через оба блока бежевую ось с шипом.",
+    "Drücke den kleinen roten Block mit seinem schwarzen Stift von hinten an den linken Motor, neben den ersten roten Block (erstes kleines Bild). Schiebe dann die beige Achse mit Noppe von außen durch beide Blöcke."
    ],
    "pages": [
     33,
@@ -732,7 +759,8 @@
    },
    "pictures": [
     "steps/bobb3e-35.png",
-    "steps/bobb3e-35a.png"
+    "steps/bobb3e-35a.png",
+    "steps/bobb3e-35b.png"
    ]
   },
   {
@@ -775,10 +803,10 @@
   },
   {
    "text": [
-    "Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.",
-    "Hold EV3-klossen bak med skjermen ut og portene A til D øverst. Trykk den på de to blå pinnene øverst i tårnene. Ingen kabel må komme i klem.",
-    "Держите блок EV3 сзади экраном наружу, портами A–D вверх. Прижмите его к двум синим штифтам вверху стоек. Ни один кабель не должен быть зажат.",
-    "Halte den EV3-Stein hinten an, Display nach außen, Ports A bis D oben. Drücke ihn auf die zwei blauen Stifte oben an den Türmen. Klemme kein Kabel ein."
+    "Put the rechargeable battery or six AA batteries into the EV3. Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.",
+    "Sett det oppladbare batteriet eller seks AA-batterier i EV3. Hold EV3-klossen bak med skjermen ut og portene A til D øverst. Trykk den på de to blå pinnene øverst i tårnene. Ingen kabel må komme i klem.",
+    "Вставьте в EV3 аккумулятор или шесть батареек AA. Держите блок EV3 сзади экраном наружу, портами A–D вверх. Прижмите его к двум синим штифтам вверху стоек. Ни один кабель не должен быть зажат.",
+    "Setze den Akku oder sechs AA-Batterien in den EV3 ein. Halte den EV3-Stein hinten an, Display nach außen, Ports A bis D oben. Drücke ihn auf die zwei blauen Stifte oben an den Türmen. Klemme kein Kabel ein."
    ],
    "pages": [
     36,
@@ -788,15 +816,16 @@
     "95646-15": 1
    },
    "pictures": [
-    "steps/bobb3e-38.png"
+    "steps/bobb3e-38.png",
+    "steps/bobb3e-38a.png"
    ]
   },
   {
    "text": [
-    "The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture), the sensor lead into 4 at the bottom.",
-    "De røde pinnene låser EV3-klossen mellom tårnene. Sett fra skjermen skal venstre motor i B og høyre motor i C. Løftekabelen skal i A (lite bilde), sensorkabelen i 4 nederst.",
-    "Красные штифты закрепляют блок EV3 между стойками. Если смотреть со стороны экрана, левый мотор подключите к B, правый к C. Кабель подъёма подключите к A (малый рисунок), кабель датчика к 4 внизу.",
-    "Die roten Stifte halten den EV3-Stein zwischen den Türmen. Vom Display aus gesehen kommt der linke Motor an B und der rechte an C. Das Hubkabel kommt an A (kleines Bild), das Sensorkabel an 4 unten."
+    "The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture from above), the sensor lead into 4 at the bottom.",
+    "De røde pinnene låser EV3-klossen mellom tårnene. Sett fra skjermen skal venstre motor i B og høyre motor i C. Løftekabelen skal i A (lite bilde ovenfra), sensorkabelen i 4 nederst.",
+    "Красные штифты закрепляют блок EV3 между стойками. Если смотреть со стороны экрана, левый мотор подключите к B, правый к C. Кабель подъёма подключите к A (малый рисунок сверху), кабель датчика к 4 внизу.",
+    "Die roten Stifte halten den EV3-Stein zwischen den Türmen. Vom Display aus gesehen kommt der linke Motor an B und der rechte an C. Das Hubkabel kommt an A (kleines Bild von oben), das Sensorkabel an 4 unten."
    ],
    "pages": [
     37,
@@ -807,7 +836,8 @@
    },
    "pictures": [
     "steps/bobb3e-39.png",
-    "steps/bobb3e-39a.png"
+    "steps/bobb3e-39a.png",
+    "steps/bobb3e-39b.png"
    ]
   },
   {
@@ -827,7 +857,9 @@
     "64681-15": 1
    },
    "pictures": [
-    "steps/bobb3e-40.png"
+    "steps/bobb3e-40.png",
+    "steps/bobb3e-40a.png",
+    "steps/bobb3e-40b.png"
    ]
   },
   {
@@ -908,7 +940,8 @@
     "99008-19": 1
    },
    "pictures": [
-    "steps/bobb3e-44.png"
+    "steps/bobb3e-44.png",
+    "steps/bobb3e-44a.png"
    ]
   },
   {
@@ -927,15 +960,16 @@
     "6558-1": 2
    },
    "pictures": [
-    "steps/bobb3e-45.png"
+    "steps/bobb3e-45.png",
+    "steps/bobb3e-45a.png"
    ]
   },
   {
    "text": [
-    "Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (small picture). Then push the red pins through the blocks into the motor.",
-    "Snu enheten. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (lite bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.",
-    "Переверните узел. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (малый рисунок). Затем проденьте красные штифты через блоки в мотор.",
-    "Drehe die Einheit um. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor."
+    "Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.",
+    "Snu enheten. Skyv motoren inn på den lysebrune akselen og de to svarte pinnene med festeørene opp. Trykk de røde klossene med de blå akselpinnene ned i rammen (første lille bilde). Skyv så de røde pinnene gjennom klossene og inn i motoren.",
+    "Переверните узел. Наденьте мотор на бежевую ось и два чёрных штифта проушинами вверх. Вставьте в раму красные блоки с синими осевыми штифтами (первый малый рисунок). Затем проденьте красные штифты через блоки в мотор.",
+    "Drehe die Einheit um. Schiebe den Motor mit den Laschen nach oben auf die beige Achse und die zwei schwarzen Stifte. Drücke die roten Blöcke mit ihren blauen Achsstiften in den Rahmen (erstes kleines Bild). Schiebe dann die roten Stifte durch die Blöcke in den Motor."
    ],
    "pages": [
     44,
@@ -949,7 +983,10 @@
    },
    "pictures": [
     "steps/bobb3e-46.png",
-    "steps/bobb3e-46a.png"
+    "steps/bobb3e-46a.png",
+    "steps/bobb3e-46b.png",
+    "steps/bobb3e-46c.png",
+    "steps/bobb3e-46d.png"
    ]
   },
   {
@@ -968,7 +1005,9 @@
     "43093-1": 4
    },
    "pictures": [
-    "steps/bobb3e-47.png"
+    "steps/bobb3e-47.png",
+    "steps/bobb3e-47a.png",
+    "steps/bobb3e-47b.png"
    ]
   },
   {
@@ -987,7 +1026,8 @@
     "32525-4": 2
    },
    "pictures": [
-    "steps/bobb3e-48.png"
+    "steps/bobb3e-48.png",
+    "steps/bobb3e-48a.png"
    ]
   },
   {
@@ -1006,7 +1046,8 @@
     "43093-1": 2
    },
    "pictures": [
-    "steps/bobb3e-49.png"
+    "steps/bobb3e-49.png",
+    "steps/bobb3e-49a.png"
    ]
   },
   {
@@ -1025,7 +1066,8 @@
     "6536-4": 2
    },
    "pictures": [
-    "steps/bobb3e-50.png"
+    "steps/bobb3e-50.png",
+    "steps/bobb3e-50a.png"
    ]
   },
   {
@@ -1100,7 +1142,8 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/bobb3e-54.png"
+    "steps/bobb3e-54.png",
+    "steps/bobb3e-54a.png"
    ]
   },
   {
@@ -1135,7 +1178,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-56.png"
+    "steps/bobb3e-56.png",
+    "steps/bobb3e-56a.png"
    ]
   },
   {
@@ -1151,7 +1195,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-57.png"
+    "steps/bobb3e-57.png",
+    "steps/bobb3e-57a.png"
    ]
   },
   {
@@ -1172,7 +1217,9 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/bobb3e-58.png"
+    "steps/bobb3e-58.png",
+    "steps/bobb3e-58a.png",
+    "steps/bobb3e-58b.png"
    ]
   },
   {
@@ -1193,7 +1240,9 @@
     "6628-0": 1
    },
    "pictures": [
-    "steps/bobb3e-59.png"
+    "steps/bobb3e-59.png",
+    "steps/bobb3e-59a.png",
+    "steps/bobb3e-59b.png"
    ]
   },
   {
@@ -1234,7 +1283,8 @@
     "95654-15": 1
    },
    "pictures": [
-    "steps/bobb3e-61.png"
+    "steps/bobb3e-61.png",
+    "steps/bobb3e-61a.png"
    ]
   },
   {
@@ -1292,10 +1342,10 @@
   },
   {
    "text": [
-    "Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture).",
-    "Skyv 3L-akslene utenfra gjennom de øverste hullene og inn i de røde akselskjøtene. Skyv de lange blå pinnene gjennom de røde bjelkene og inn i T-bjelkene, den lange enden først. Sett kabelen fra port A i løftemotoren. Sett kabelen fra port 4 i sensoren (lite bilde).",
-    "Снаружи вставьте оси 3L через верхние отверстия в красные муфты. Длинные синие штифты вставьте длинным концом вперёд через красные балки в Т-балки. Кабель от порта A подключите к мотору подъёма. Кабель от порта 4 подключите к датчику (малый рисунок).",
-    "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Schiebe die langen blauen Stifte mit dem langen Ende voran durch die roten Träger in die T-Träger. Stecke das Kabel von Port A in den Hubmotor. Stecke das Kabel von Port 4 in den Sensor (kleines Bild)."
+    "Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture from behind).",
+    "Skyv 3L-akslene utenfra gjennom de øverste hullene og inn i de røde akselskjøtene. Skyv de lange blå pinnene gjennom de røde bjelkene og inn i T-bjelkene, den lange enden først. Sett kabelen fra port A i løftemotoren. Sett kabelen fra port 4 i sensoren (lite bilde bakfra).",
+    "Снаружи вставьте оси 3L через верхние отверстия в красные муфты. Длинные синие штифты вставьте длинным концом вперёд через красные балки в Т-балки. Кабель от порта A подключите к мотору подъёма. Кабель от порта 4 подключите к датчику (малый рисунок сзади).",
+    "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Schiebe die langen blauen Stifte mit dem langen Ende voran durch die roten Träger in die T-Träger. Stecke das Kabel von Port A in den Hubmotor. Stecke das Kabel von Port 4 in den Sensor (kleines Bild von hinten)."
    ],
    "pages": [
     60,
@@ -1307,7 +1357,10 @@
    },
    "pictures": [
     "steps/bobb3e-65.png",
-    "steps/bobb3e-65a.png"
+    "steps/bobb3e-65a.png",
+    "steps/bobb3e-65b.png",
+    "steps/bobb3e-65c.png",
+    "steps/bobb3e-65d.png"
    ]
   },
   {
@@ -1325,7 +1378,8 @@
     "60484-0": 2
    },
    "pictures": [
-    "steps/bobb3e-66.png"
+    "steps/bobb3e-66.png",
+    "steps/bobb3e-66a.png"
    ]
   },
   {
@@ -1362,7 +1416,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-68.png"
+    "steps/bobb3e-68.png",
+    "steps/bobb3e-68a.png"
    ]
   },
   {
@@ -1399,7 +1454,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-70.png"
+    "steps/bobb3e-70.png",
+    "steps/bobb3e-70a.png"
    ]
   },
   {
@@ -1600,7 +1656,8 @@
     "60483-0": 1
    },
    "pictures": [
-    "steps/bobb3e-80.png"
+    "steps/bobb3e-80.png",
+    "steps/bobb3e-80a.png"
    ]
   },
   {
@@ -1632,7 +1689,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/bobb3e-82.png"
+    "steps/bobb3e-82.png",
+    "steps/bobb3e-82a.png"
    ]
   },
   {
@@ -1674,6 +1732,120 @@
    "pictures": [
     "steps/bobb3e-84.png"
    ]
+  },
+  {
+   "text": [
+    "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot, from below. Switch off the EV3. Unplug cables A, B and C at the top. Lift the rear and unplug cable 4 below (small picture).",
+    "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten, nedenfra. Slå av EV3. Trekk ut kabel A, B og C øverst. Løft roboten bak, og trekk ut kabel 4 under (lite bilde).",
+    "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе, снизу. Выключите EV3. Отсоедините сверху кабели A, B и C. Приподнимите робота сзади и отсоедините снизу кабель 4 (малый рисунок).",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter von unten geladen. Schalte den EV3 aus. Ziehe oben die Kabel A, B und C ab. Hebe den Roboter hinten an und ziehe unten das Kabel 4 ab (kleines Bild)."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/bobb3e-85.png",
+    "steps/bobb3e-85a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Hold the EV3. Pull the two red pins out on each side. The white panels stay on.",
+    "Hold EV3-klossen. Trekk ut de to røde pinnene på hver side. De hvite panelene blir sittende.",
+    "Придерживайте блок EV3. С каждой стороны вытащите два красных штифта. Белые панели остаются на месте.",
+    "Halte den EV3-Stein fest. Ziehe auf jeder Seite die zwei roten Stifte heraus. Die weißen Platten bleiben dran."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/bobb3e-86.png",
+    "steps/bobb3e-86a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Pull the EV3 straight back off the two blue pins at the top of the towers.",
+    "Trekk EV3-klossen rett bakover av de to blå pinnene øverst i tårnene.",
+    "Снимите блок EV3 прямо назад с двух синих штифтов наверху стоек.",
+    "Ziehe den EV3-Stein gerade nach hinten von den zwei blauen Stiften oben an den Türmen."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/bobb3e-87.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.",
+    "Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.",
+    "Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
+    "Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/bobb3e-88.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Press the EV3 back onto the two blue pins, no cable may be pinched.",
+    "Trykk EV3-klossen på de to blå pinnene igjen, ingen kabel må komme i klem.",
+    "Снова прижмите блок EV3 к двум синим штифтам, не защемите кабели.",
+    "Drücke den EV3-Stein wieder auf die zwei blauen Stifte und klemme kein Kabel ein."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/bobb3e-89.png",
+    "steps/bobb3e-89a.png"
+   ],
+   "optional": 1
+  },
+  {
+   "text": [
+    "Push the four red pins in from outside. Plug the cables back in as in step 39.",
+    "Skyv de fire røde pinnene inn utenfra. Sett i kablene igjen som i trinn 39.",
+    "Вставьте снаружи четыре красных штифта. Подключите кабели, как в шаге 39.",
+    "Schiebe die vier roten Stifte von außen hinein. Stecke die Kabel wieder an wie in Schritt 39."
+   ],
+   "pages": [
+    71,
+    71
+   ],
+   "parts": {},
+   "pictures": [
+    "steps/bobb3e-90.png",
+    "steps/bobb3e-90a.png"
+   ],
+   "optional": 1
   }
+ ],
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
  ]
 }

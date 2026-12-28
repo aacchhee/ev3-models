@@ -13,7 +13,7 @@
 1 1 80 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 80 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
 0 STEP
-0 // 2 | PDF 3-3 | Turn the model over. Push two long blue pins into each T beam, short end first. Fit the T beams from the middle, one after the other (small picture). Press the red blocks with their black pins on from behind, cross holes at the top.
+0 // 2 | PDF 3-3 | Turn the model over. Push two long blue pins into each T beam, short end first. Fit the T beams from the middle, one after the other (first two small pictures). Press the red blocks with their black pins on from behind, cross holes at the top.
 1 0 40 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
 1 1 60 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 60 -60 -80 1 0 0 0 1 0 0 0 1 6558.dat
@@ -25,7 +25,7 @@
 1 4 40 -120 -220 1 0 0 0 1 0 0 0 1 6536.dat
 1 0 40 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
 0 STEP
-0 // 3 | PDF 4-4 | Build the right track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.
+0 // 3 | PDF 4-4 | Build the right track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Push long blue pins into 6 and 12 from inside, long end first.
 1 0 120 0 -140 0 1 0 -1 0 0 0 0 1 32278.dat
 1 0 130 0 -260 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 130 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
@@ -47,7 +47,7 @@
 1 0 100 0 -360 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 1 110 0 -200 -1 0 0 0 1 0 0 0 -1 43093.dat
 0 STEP
-0 // 5 | PDF 6-6 | Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.
+0 // 5 | PDF 6-6 | Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside, up to its stop. Push the rim on against the 3-hole beam, hub outwards, then the half bush. Half a hole's width of axle sticks out.
 1 0 100 0 -40 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 32269.dat
 1 72 147 0 -40 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 32209.dat
 1 0 160 0 -40 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 56145.dat
@@ -58,7 +58,7 @@
 1 1 180 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
 1 71 160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
 0 STEP
-0 // 7 | PDF 8-8 | Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.
+0 // 7 | PDF 8-8 | Put the second rim and a half bush on the 6L axle, hub outwards. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until the outer beam goes on.
 1 0 150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
 1 0 160 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 56145.dat
 1 14 185 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 32123b.dat
@@ -104,7 +104,7 @@
 0 STEP
 0 // 13 | PDF 12-12 | Turn the model upright with its rear towards you. Push the two right pins of the ladder into the right track. The L beams stand at the rear.
 0 STEP
-0 // 14 | PDF 13-13 | Build the left track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Long blue pins go into 6 and 12, long end outwards.
+0 // 14 | PDF 13-13 | Build the left track on the table. Count the holes from the end with the axle. Black pins go into 2, 4, 10 and 14 outside and into 7, 9 and 13 inside. Push long blue pins into 6 and 12 from inside, long end first.
 1 0 -120 0 -140 0 1 0 -1 0 0 0 0 1 32278.dat
 1 0 -130 0 -260 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -130 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
@@ -126,7 +126,7 @@
 1 0 -100 0 -360 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 1 -110 0 -200 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // 16 | PDF 15-15 | Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside until the gears mesh. The hub of the rim points outwards.
+0 // 16 | PDF 15-15 | Push the 20-tooth gear onto the short end of the axle with stop. Slide the axle through hole 3 from the inside, up to its stop. Push the rim on against the 3-hole beam, hub outwards, then the half bush. Half a hole's width of axle sticks out.
 1 0 -100 0 -40 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 32269.dat
 1 72 -147 0 -40 -1 0 0 0 0.987688 0.156434 0 0.156434 -0.987688 32209.dat
 1 0 -160 0 -40 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 56145.dat
@@ -137,7 +137,7 @@
 1 1 -180 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 71 -160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
 0 STEP
-0 // 18 | PDF 17-17 | Put the second rim and a half bush on the 6L axle, hub outwards. Let the axle stick out as far as one hole is wide. Its other end goes through the rear 3-hole beam into the last hole of the long beam.
+0 // 18 | PDF 17-17 | Put the second rim and a half bush on the 6L axle, hub outwards. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until the outer beam goes on.
 1 0 -150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
 1 0 -160 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 56145.dat
 1 14 -185 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 32123b.dat
@@ -259,7 +259,7 @@
 1 0 70 -200 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 70 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 27 | PDF 25-25 | Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+0 // 27 | PDF 25-25 | Count the holes of the bent beam from the bottom (first small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
 1 0 100 -220 -300 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 0 90 -180 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 90 -80 -300 1 0 0 0 1 0 0 0 1 2780.dat
@@ -271,7 +271,7 @@
 0 STEP
 0 // 28 | PDF 26-26 | Turn the model around, rear towards you. Push the right tower from outside onto the upright L beam of the ladder. Its two lowest pins go into the two upper holes of the L beam.
 0 STEP
-0 // 29 | PDF 27-27 | Turn the model around. Press the small red block with its black pin onto the right motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.
+0 // 29 | PDF 27-27 | Turn the model around. Press the small red block with its black pin onto the right motor from behind, beside the first red block (first small picture). Then push the tan axle with stud through both blocks from outside.
 1 4 80 -120 -220 1 0 0 0 1 0 0 0 1 6536.dat
 1 0 80 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
 1 28 61 -120 -220 1 0 0 0 1 0 0 0 1 6587.dat
@@ -296,7 +296,7 @@
 1 0 -70 -200 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -70 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 33 | PDF 31-31 | Count the holes of the bent beam from the bottom (small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+0 // 33 | PDF 31-31 | Count the holes of the bent beam from the bottom (first small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
 1 0 -100 -220 -300 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 0 -90 -180 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -90 -80 -300 1 0 0 0 1 0 0 0 1 2780.dat
@@ -308,7 +308,7 @@
 0 STEP
 0 // 34 | PDF 32-32 | Turn the model around, left side towards you. Push the left tower from outside onto the other L beam of the ladder in the same way.
 0 STEP
-0 // 35 | PDF 33-33 | Press the small red block with its black pin onto the left motor from behind, beside the first red block (small picture). Then push the tan axle with stud through both blocks from outside.
+0 // 35 | PDF 33-33 | Press the small red block with its black pin onto the left motor from behind, beside the first red block (first small picture). Then push the tan axle with stud through both blocks from outside.
 1 4 -80 -120 -220 1 0 0 0 1 0 0 0 1 6536.dat
 1 0 -80 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
 1 28 -61 -120 -220 -1 0 0 0 1 0 0 0 -1 6587.dat
@@ -317,10 +317,10 @@
 0 STEP
 0 // 37 | PDF 35-35 | Lay a third 25 cm lead from the top between the towers and out at the front between the motors. It joins port A and the lift motor. Lay a fourth one from below up behind the motors, for port 4 and the infrared sensor.
 0 STEP
-0 // 38 | PDF 36-36 | Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.
+0 // 38 | PDF 36-36 | Put the rechargeable battery or six AA batteries into the EV3. Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.
 1 15 0 -140 -400 1 0 0 0 0 -1 0 1 0 95646.dat
 0 STEP
-0 // 39 | PDF 37-37 | The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture), the sensor lead into 4 at the bottom.
+0 // 39 | PDF 37-37 | The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture from above), the sensor lead into 4 at the bottom.
 1 4 -100 -60 -360 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 -100 -220 -360 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 100 -60 -360 -1 0 0 0 1 0 0 0 -1 32054.dat
@@ -364,7 +364,7 @@
 1 0 -20 -178 -164 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
 1 0 20 -178 -164 0 0 -1 0.6 0.8 0 0.8 -0.6 0 2780.dat
 0 STEP
-0 // 46 | PDF 44-44 | Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (small picture). Then push the red pins through the blocks into the motor.
+0 // 46 | PDF 44-44 | Turn the unit over. Push the motor onto the tan axle and the two black pins, lugs up. Press the red blocks with their blue axle pins into the frame (first small picture). Then push the red pins through the blocks into the motor.
 1 15 0 -178 -164 1 0 0 0 0.8 0.6 0 -0.6 0.8 99455.dat
 1 4 -40 -168 -184 0 0 1 0.8 0.6 0 -0.6 0.8 0 6536.dat
 1 1 -40 -176 -178 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 43093.dat
@@ -467,7 +467,7 @@
 0 STEP
 0 // 64 | PDF 60-60 | Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams.
 0 STEP
-0 // 65 | PDF 60-60 | Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture).
+0 // 65 | PDF 60-60 | Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture from behind).
 1 71 -100 -220 -220 1 0 0 0 1 0 0 0 1 4519.dat
 1 1 -60 -100 -60 1 0 0 0 1 0 0 0 1 6558.dat
 1 71 100 -220 -220 1 0 0 0 1 0 0 0 1 4519.dat
@@ -577,3 +577,15 @@
 1 0 -110 -220 -160 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -110 -220 -100 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -120 -220 -220 0 -1 0 1 0 0 0 0 1 32271.dat
+0 STEP
+0 // 85 | PDF 71-71 | Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot, from below. Switch off the EV3. Unplug cables A, B and C at the top. Lift the rear and unplug cable 4 below (small picture).
+0 STEP
+0 // 86 | PDF 71-71 | Hold the EV3. Pull the two red pins out on each side. The white panels stay on.
+0 STEP
+0 // 87 | PDF 71-71 | Pull the EV3 straight back off the two blue pins at the top of the towers.
+0 STEP
+0 // 88 | PDF 71-71 | Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+0 STEP
+0 // 89 | PDF 71-71 | Press the EV3 back onto the two blue pins, no cable may be pinched.
+0 STEP
+0 // 90 | PDF 71-71 | Push the four red pins in from outside. Plug the cables back in as in step 39.
