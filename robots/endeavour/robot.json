@@ -4,6 +4,7 @@
     "endeavour"
   ],
   "guide": "illustrated",
+  "fitted": "A23",
   "model": "cad/lessons/geometry/models/endeavour/model.ldr",
   "plan": "cad/lessons/geometry/models/endeavour/plan.json"
 }
