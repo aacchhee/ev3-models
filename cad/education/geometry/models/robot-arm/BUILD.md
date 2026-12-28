@@ -3210,10 +3210,10 @@
 
 ![H25 · 196](../../../../../studio/guides/lessons/cad-tracked/robot-arm-196.png)
 
-**EN** · 1. Push the white beam and its two red feet back on, as in step 193.<br>2. Set the robot down on all eight feet.<br>3. Before the next test, start again at step 184.
+**EN** · 1. Push the white beam and its two red feet back on, as in step 194.<br>2. Set the robot down on all eight feet.<br>3. Before the next test, start again at step 184.
 
-**NB** · 1. Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 193.<br>2. Sett roboten ned på alle åtte føttene.<br>3. Før neste test begynner du igjen på trinn 184.
+**NB** · 1. Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 194.<br>2. Sett roboten ned på alle åtte føttene.<br>3. Før neste test begynner du igjen på trinn 184.
 
-**RU** · 1. Установите белую балку с двумя красными ножками обратно, как на шаге 193.<br>2. Поставьте робота на все восемь ножек.<br>3. Перед следующей проверкой начните снова с шага 184.
+**RU** · 1. Установите белую балку с двумя красными ножками обратно, как на шаге 194.<br>2. Поставьте робота на все восемь ножек.<br>3. Перед следующей проверкой начните снова с шага 184.
 
-**DE** · 1. Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 193.<br>2. Stell den Roboter auf alle acht Füße.<br>3. Beginne vor dem nächsten Test wieder bei Schritt 184.
+**DE** · 1. Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 194.<br>2. Stell den Roboter auf alle acht Füße.<br>3. Beginne vor dem nächsten Test wieder bei Schritt 184.
