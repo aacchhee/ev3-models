@@ -87,6 +87,16 @@ def framed(image):
     return box
 
 
+def earlier(frame):
+    """Cables plugged in at both ends before this step, on parts that the step shows and in ports it leaves alone."""
+    n = next(i for i, f in enumerate(frames) if f.step['id'] == frame.step['id'])
+    before = [k for f in frames[:n] for k in f.step.get('routes', [])]
+    routes = plan['routes']
+    taken = {routes[k]['port'] for k in frame.step.get('routes', []) if k not in before}
+    return [k for k in dict.fromkeys(before) if 'to' in routes[k] and routes[k]['port'] not in taken
+            and {routes[k]['from'], routes[k]['to'][0]} <= set(frame.before)]
+
+
 def view(frame, eye, complete=False):
     ids, shifts, joints, rings, arrows = stage(frame)
     step = frame.step
@@ -103,8 +113,13 @@ def view(frame, eye, complete=False):
     routes = plan['routes']
     # A plug goes with its motor or sensor while that is pulled out.
     moved = dict(zip(ids, shifts))
+    # Cables from earlier steps stay plugged in. Draw them faded like the earlier parts.
+    shown = step.get('routes', [])
+    kept = [] if complete or name in plan['checks'] else earlier(frame)
+    for k in kept:
+        old.append((draw.tube(None, leads.lead(routes[k], parts)), routes[k]['colour'], np.eye(4)))
     cables = [(leads.lead(routes[k], parts, (moved.get(routes[k]['from'], 0), 0)), routes[k]['colour'])
-              for k in step.get('routes', [])]
+              for k in shown if k not in kept]
     tags = []
     for key in step.get('tags', []):
         route = routes[key]

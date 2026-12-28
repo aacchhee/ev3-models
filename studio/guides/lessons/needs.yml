@@ -45,6 +45,8 @@ discovery:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   options:
     - ["If you fit one colour sensor (95650), mount it on the right. Input 1 is for touch (95648) or the left colour sensor.", "Hvis du bruker én fargesensor (95650), monterer du den til høyre. Bruk inngang 1 til trykksensoren (95648) eller venstre fargesensor.", "Если датчик цвета (95650) один, установите его справа. К входу 1 подключите датчик касания (95648) или левый датчик цвета.", "Einen einzelnen Farbsensor (95650) montierst du rechts. An Eingang 1 kommt der Berührungssensor (95648) oder der linke Farbsensor."]
+  details:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 discovery-dual:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
@@ -52,6 +54,7 @@ discovery-dual:
     - ["1 colour sensor (95650)", "1 fargesensor (95650)", "1 датчик цвета (95650)", "1 Farbsensor (95650)"]
   details:
     - ["Core 45544 and Home 31313 each include 1 colour sensor.", "Grunnsett 45544 og Home-sett 31313 har én fargesensor hver.", "В базовом наборе 45544 и домашнем 31313 по одному датчику цвета.", "Basis-Set 45544 und Home-Set 31313 enthalten je einen Farbsensor."]
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 domabot:
   devices:
     - ["LEGO NXT motors and sensors", "Motorer og sensorer fra LEGO NXT", "Моторы и датчики LEGO NXT", "Motoren und Sensoren von LEGO NXT"]

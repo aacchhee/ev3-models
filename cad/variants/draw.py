@@ -43,6 +43,7 @@ PAL = {
     904: "00875f",
     905: "b0306a",
     906: "27323b",
+    907: "8c6d00",
 }
 rgb = lambda c: np.array([int(PAL.get(c, "b4bbc7")[i : i + 2], 16) for i in (0, 2, 4)], float)
 PAD = 30

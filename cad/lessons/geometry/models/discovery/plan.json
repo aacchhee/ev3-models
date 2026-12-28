@@ -73,7 +73,7 @@
       "flat": {"2": [0.759, 0.208, -0.617]}
     },
     "touch": {
-      "colour": 905,
+      "colour": 907,
       "cm": 25,
       "port": "1",
       "points": [[-60, -234, -301], [-50, -248.2, -300.5], [-49.7, -227.3, -270.2], [37.7, -215.6, -231.3], [63, -225.5, -166.5], [71.5, -246.2, -59.5], [86.1, -253, -7.5], [13, -254.4, 85.9], [-39.1, -235.9, 50.6], [-3, -250, 49]],
@@ -82,7 +82,7 @@
       "flat": {"3": [0.198, 0.942, 0.271], "6": [-0.664, 0.439, 0.605]}
     },
     "touchStart": {
-      "colour": 905,
+      "colour": 907,
       "cm": 25,
       "port": "1",
       "points": [[-60, -234, -301], [-44.5, -216.6, -325.9], [-46, -213, -231], [-7.7, -227.7, -224.4], [42, -246, -218]],
@@ -111,12 +111,13 @@
       "colour": 904,
       "cm": 50,
       "port": "4",
-      "points": [[-60, -26, -241], [-60, -26, -205], [-37, -31, -172], [-8, -55, -154]],
+      "points": [[-60, -26, -241], [-60, -26, -195], [-28, -26, -135], [42, -20, -118], [88, -12, -150], [128, -8, -190]],
       "from": 63,
-      "flat": {"2": [0.683, -0.035, -0.73]}
+      "level": [0, 1, 0],
+      "flat": {"2": [0.88, 0, -0.47], "3": [0, 0, -1]}
     },
     "right": {
-      "colour": 901,
+      "colour": 903,
       "cm": 25,
       "port": "3",
       "points": [[-180, -79, -314], [-153.2, -79.7, -304.8], [-189.6, -124.9, -259.1], [-189.7, -154, -153.7], [-195.1, -201, 22.1], [-171.6, -211.3, 46.3], [-104, -225.8, 79.8], [-61, -243.6, 54.8], [-79, -250, 49]],
@@ -125,7 +126,7 @@
       "flat": {"3": [-0.757, 0.116, 0.643], "5": [-0.391, -0.031, 0.92]}
     },
     "left": {
-      "colour": 902,
+      "colour": 907,
       "cm": 25,
       "port": "1",
       "points": [[60, -79, -314], [88.1, -79.1, -297.2], [75.4, -145.1, -262.9], [103.8, -172.5, -173.7], [118.7, -198.8, -54.4], [79.9, -208.6, 29.4], [25.2, -222.1, 78.5], [-55.8, -208, 58.3], [-3, -250, 49]],
@@ -150,7 +151,7 @@
       "flat": {"5": [0.996, -0.021, -0.081]}
     },
     "touchLift": {
-      "colour": 905,
+      "colour": 907,
       "cm": 25,
       "port": "1",
       "points": [[-60, -349, -301], [-55.6, -352.9, -314], [-38, -326, -252], [14, -280, -243], [56.4, -256, -219.7], [107, -229, -192]],
@@ -158,7 +159,7 @@
       "flat": {"2": [-0.964, -0.263, -0.049]}
     },
     "touchLoose": {
-      "colour": 905,
+      "colour": 907,
       "cm": 25,
       "port": "1",
       "points": [[-60, -234, -301], [-55.2, -262.6, -300.3], [-37, -213, -259], [40, -211, -258], [81, -231, -198], [115.8, -239.3, -156.2], [145, -245, -119]],
@@ -980,7 +981,8 @@
       "eye": [0.72, -0.52, -1],
       "pull": [],
       "text": [["With tool and gyro hidden, add the range sensor next.", "For colour sensing without range, go to step 94.", "Without more sensors, go to step 106."], ["Verktøy og gyro er skjult mens du monterer avstandssensoren.", "For fargemåling uten avstandssensor går du til trinn 94.", "Uten flere sensorer går du til trinn 106."], ["При установке дальномера привод инструмента и гироскоп скрыты.", "Для датчиков цвета без дальномера перейдите к шагу 94.", "Без дополнительных датчиков перейдите к шагу 106."], ["Bei der Montage des Abstandssensors sind Werkzeug und Gyrosensor ausgeblendet.", "Für Farbsensoren ohne Abstandssensor gehe zu Schritt 94.", "Ohne weitere Sensoren gehe zu Schritt 106."]],
-      "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79]
+      "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79],
+      "routes": ["B", "C"]
     },
     {
       "id": "range-axle",
@@ -1017,9 +1019,9 @@
     {
       "id": "range-plug",
       "refs": [],
-      "eye": [0.64, -0.6, 1],
+      "eye": [0.5, 0.62, 1],
       "pull": [],
-      "text": [["Plug a 50 cm cable into the ultrasonic sensor before mounting."], ["Koble en kabel på 50 cm til ultralydsensoren før montering."], ["До установки подключите к дальномеру кабель 50 см."], ["Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor."]],
+      "text": [["Plug a 50 cm cable into the ultrasonic sensor before mounting.", "The clip on the plug faces away from the two pins."], ["Koble en kabel på 50 cm til ultralydsensoren før montering.", "Klipsen på pluggen vender bort fra de to pinnene."], ["До установки подключите к дальномеру кабель 50 см.", "Защёлка штекера находится с противоположной от штифтов стороны."], ["Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.", "Der Clip am Stecker zeigt von den beiden Stiften weg."]],
       "only": [63, 64, 65, 66, 60, 62, 61],
       "routes": ["rangeStart"]
     },
@@ -1040,7 +1042,7 @@
       "refs": [],
       "eye": [0.4, 0.9, 0.7],
       "pull": [],
-      "text": [["Pull up the slack and connect to port 4.", "Tuck the loop behind cable B, clear of the caster and floor.", "For range alone, go to step 106."], ["Trekk kabelen opp og koble den til port 4.", "Legg løkken bak kabel B, unna kulehjulet og gulvet.", "For bare avstand går du til trinn 106."], ["Подтяните кабель вверх и подключите к порту 4.", "Подложите петлю под кабель B, чтобы она не касалась шаровой опоры и пола.", "Только для дальномера перейдите к шагу 106."], ["Ziehe das Kabel hoch und stecke es in Anschluss 4.", "Schiebe die Schlaufe hinter Kabel B, weg von Kugelrolle und Boden.", "Nur für Abstand gehe zu Schritt 106."]],
+      "text": [["Pull up the slack and connect to port 4.", "Tuck the loop behind cable B, clear of the caster and floor.", "For range alone, go to step 106."], ["Trekk kabelen opp og koble den til port 4.", "Legg løkken bak kabel B, unna kulehjulet og gulvet.", "For bare avstand går du til trinn 106."], ["Подтяните кабель вверх и подключите к порту 4.", "Заведите петлю за кабель B, чтобы она не касалась шаровой опоры и пола.", "Только для дальномера перейдите к шагу 106."], ["Ziehe das Kabel hoch und stecke es in Anschluss 4.", "Schiebe die Schlaufe hinter Kabel B, weg von Kugelrolle und Boden.", "Nur für Abstand gehe zu Schritt 106."]],
       "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79],
       "routes": ["range"],
       "tags": ["range"]
@@ -1144,7 +1146,7 @@
       "refs": [],
       "eye": [1, -0.7, 0.65],
       "pull": [],
-      "text": [["Reuse the touch lead if you have fitted one.", "Lead a 25 cm cable from the left sensor above the tyre to port 1.", "Leave the right sensor on 3 and the touch sensor unplugged."], ["Bruk kabelen fra trykksensoren hvis du har koblet den til.", "Før en kabel på 25 cm fra venstre sensor over dekket til port 1.", "La høyre sensor stå på 3 og trykksensoren være frakoblet."], ["Если вы подключали датчик касания, используйте его кабель.", "Проложите кабель 25 см от левого датчика над шиной к порту 1.", "Оставьте правый датчик на 3, датчик касания отключённым."], ["Verwende das Kabel des Berührungssensors, falls vorhanden.", "Führe ein 25 cm langes Kabel vom linken Sensor über den Reifen zu Anschluss 1.", "Lass den rechten Sensor an 3 und den Berührungssensor ausgesteckt."]],
+      "text": [["Reuse the touch cable if you have fitted one.", "Run a 25 cm cable from the left sensor above the tyre to port 1.", "Leave the right sensor on 3 and the touch sensor unplugged."], ["Bruk kabelen fra trykksensoren hvis du har koblet den til.", "Før en kabel på 25 cm fra venstre sensor over dekket til port 1.", "La høyre sensor stå på 3 og trykksensoren være frakoblet."], ["Если вы подключали датчик касания, используйте его кабель.", "Проложите кабель 25 см от левого датчика над шиной к порту 1.", "Оставьте правый датчик на 3, датчик касания отключённым."], ["Verwende das Kabel des Berührungssensors, falls vorhanden.", "Führe ein 25 cm langes Kabel vom linken Sensor über den Reifen zu Anschluss 1.", "Lass den rechten Sensor an 3 und den Berührungssensor ausgesteckt."]],
       "away": [37, 36, 40, 42, 43, 45, 41, 44, 38, 39, 34, 35, 46, 68, 69, 70, 71, 33, 49, 32, 48, 31, 47, 54, 53, 52, 51, 55, 50, 149, 151, 152, 153, 148, 154, 77, 78, 80, 76, 79, 63, 64, 65, 66, 60, 62, 61],
       "routes": ["left", "right"],
       "tags": ["left", "right"]
@@ -1174,7 +1176,7 @@
       "pull": [],
       "text": [["Dual with all extras has 146 pieces, or 152 with touch mounted but unplugged.", "Keep cable loops away from gears, buttons and the display.", "For driving, use 56 mm wheels and about 118 mm between tyre centres."], ["Med to fargesensorer og alt tilbehør blir det 146 deler, eller 152 med montert, frakoblet trykksensor.", "Hold kabelløkker unna tannhjul, knapper og skjerm.", "For kjøring bruker du hjul på 56 mm og omtrent 118 mm mellom dekksentrene."], ["С двумя датчиками цвета и всеми модулями нужно 146 деталей, с установленным, но отключённым датчиком касания — 152.", "Уберите петли кабелей от шестерён, кнопок и экрана.", "Для движения задайте диаметр колёс 56 мм и около 118 мм между центрами шин."], ["Mit zwei Farbsensoren und allem Zubehör sind es 146 Teile, mit montiertem, ausgestecktem Berührungssensor 152.", "Halte Kabelschlaufen von Zahnrädern, Tasten und Bildschirm fern.", "Verwende zum Fahren 56 mm Raddurchmesser und etwa 118 mm Spurweite."]],
       "routes": ["B", "C", "A", "gyro", "range", "left", "right"],
-      "tags": ["left", "right", "range", "gyro"]
+      "tags": ["left", "right", "range", "gyro", "B", "C"]
     }
   ],
   "details": {

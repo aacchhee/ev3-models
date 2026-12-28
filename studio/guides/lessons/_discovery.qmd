@@ -485,10 +485,10 @@
 [Наденьте балку с тремя отверстиями спереди на короткие концы.]{lang="ru"}
 [Drücke den Dreilochbalken vorn auf die kurzen Enden.]{lang="de"}]{.step data-step="90" data-page="7"}
 
-[[Plug a 50 cm cable into the ultrasonic sensor before mounting.]{lang="en"}
-[Koble en kabel på 50 cm til ultralydsensoren før montering.]{lang="nb"}
-[До установки подключите к дальномеру кабель 50 см.]{lang="ru"}
-[Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.]{lang="de"}]{.step data-step="91" data-page="7"}
+[[Plug a 50 cm cable into the ultrasonic sensor before mounting.<br>The clip on the plug faces away from the two pins.]{lang="en"}
+[Koble en kabel på 50 cm til ultralydsensoren før montering.<br>Klipsen på pluggen vender bort fra de to pinnene.]{lang="nb"}
+[До установки подключите к дальномеру кабель 50 см.<br>Защёлка штекера находится с противоположной от штифтов стороны.]{lang="ru"}
+[Stecke vor der Montage ein 50 cm langes Kabel in den Ultraschallsensor.<br>Der Clip am Stecker zeigt von den beiden Stiften weg.]{lang="de"}]{.step data-step="91" data-page="7"}
 
 [[Feed the plug between the motors and pull it out below on the USB side.<br>Press both pins into holes 7 and 9 of the white beam.<br>The eyes face forward below it.]{lang="en"}
 [Før pluggen mellom motorene og trekk den ut under på USB-siden.<br>Trykk pinnene inn i hull 7 og 9 på den hvite bjelken.<br>Øynene peker fremover under bjelken.]{lang="nb"}
@@ -497,7 +497,7 @@
 
 [[Pull up the slack and connect to port 4.<br>Tuck the loop behind cable B, clear of the caster and floor.<br>For range alone, go to step 106.]{lang="en"}
 [Trekk kabelen opp og koble den til port 4.<br>Legg løkken bak kabel B, unna kulehjulet og gulvet.<br>For bare avstand går du til trinn 106.]{lang="nb"}
-[Подтяните кабель вверх и подключите к порту 4.<br>Подложите петлю под кабель B, чтобы она не касалась шаровой опоры и пола.<br>Только для дальномера перейдите к шагу 106.]{lang="ru"}
+[Подтяните кабель вверх и подключите к порту 4.<br>Заведите петлю за кабель B, чтобы она не касалась шаровой опоры и пола.<br>Только для дальномера перейдите к шагу 106.]{lang="ru"}
 [Ziehe das Kabel hoch und stecke es in Anschluss 4.<br>Schiebe die Schlaufe hinter Kabel B, weg von Kugelrolle und Boden.<br>Nur für Abstand gehe zu Schritt 106.]{lang="de"}]{.step data-step="93" data-page="7"}
 
 [[On the table, centre a 3L axle through the colour sensor.<br>Point the lens down and the socket up.]{lang="en"}
@@ -555,7 +555,7 @@
 [Установите второй датчик слева со стороны USB, если смотреть сзади.<br>Используйте первое и третье отверстия с этого края.<br>Оба объектива смотрят вниз.]{lang="ru"}
 [Setze von hinten gesehen den zweiten Sensor links an der USB-Seite ein.<br>Nimm das erste und dritte Loch von diesem Ende.<br>Beide Linsen zeigen nach unten.]{lang="de"}]{.step data-step="104" data-page="7"}
 
-[[Reuse the touch lead if you have fitted one.<br>Lead a 25 cm cable from the left sensor above the tyre to port 1.<br>Leave the right sensor on 3 and the touch sensor unplugged.]{lang="en"}
+[[Reuse the touch cable if you have fitted one.<br>Run a 25 cm cable from the left sensor above the tyre to port 1.<br>Leave the right sensor on 3 and the touch sensor unplugged.]{lang="en"}
 [Bruk kabelen fra trykksensoren hvis du har koblet den til.<br>Før en kabel på 25 cm fra venstre sensor over dekket til port 1.<br>La høyre sensor stå på 3 og trykksensoren være frakoblet.]{lang="nb"}
 [Если вы подключали датчик касания, используйте его кабель.<br>Проложите кабель 25 см от левого датчика над шиной к порту 1.<br>Оставьте правый датчик на 3, датчик касания отключённым.]{lang="ru"}
 [Verwende das Kabel des Berührungssensors, falls vorhanden.<br>Führe ein 25 cm langes Kabel vom linken Sensor über den Reifen zu Anschluss 1.<br>Lass den rechten Sensor an 3 und den Berührungssensor ausgesteckt.]{lang="de"}]{.step data-step="105" data-page="7"}
