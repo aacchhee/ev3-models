@@ -12,10 +12,10 @@
   "Die beiden festen Arme können ein aufrecht stehendes Rad schieben. Der Sensor darüber erkennt hohe Hindernisse. Probiere einen Stapel ab 40 mm Höhe und unter 70 mm Breite. Ein flach liegender Reifen kann unter den Armen durchrutschen. Der Sensor blickt über niedrige Gegenstände hinweg. Lass beim Anhalten Platz für Arme und Ladung."
  ],
  "before_you_start": [
-  "Fit the charged EV3 battery pack. Keep six AA batteries as a backup.\nSeen from behind, connect the left motor to B and the right motor to C with 25 cm cables.\nConnect the ultrasonic sensor to port 4 with a 35 cm cable.",
-  "Sett inn den oppladede EV3-batteripakken. Seks AA-batterier er et alternativ.\nSett bakfra kobler du venstre motor til B og høyre motor til C med kabler på 25 cm.\nKoble ultralydsensoren til port 4 med en kabel på 35 cm.",
-  "Установите заряженный аккумулятор EV3. Запасной вариант — шесть батареек AA.\nЕсли смотреть сзади, подключите левый мотор к B, правый к C кабелями по 25 см.\nПодключите ультразвуковой датчик к порту 4 кабелем 35 см.",
-  "Setze den geladenen EV3-Akku ein. Als Ersatz eignen sich sechs AA-Batterien.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C. Nimm dafür zwei 25-cm-Kabel.\nSchließe den Ultraschallsensor mit einem 35-cm-Kabel an Anschluss 4 an."
+  "Charge the rechargeable battery and fit it. Keep six AA batteries as a backup.\nSeen from behind, connect the left motor to B and the right motor to C with 25 cm cables.\nConnect the ultrasonic sensor to port 4 with a 35 cm cable.",
+  "Lad det oppladbare batteriet, og sett det inn. Seks AA-batterier er et alternativ.\nSett bakfra kobler du venstre motor til B og høyre motor til C med kabler på 25 cm.\nKoble ultralydsensoren til port 4 med en kabel på 35 cm.",
+  "Зарядите аккумулятор и установите его. На замену подойдут шесть батареек AA.\nЕсли смотреть сзади, подключите левый мотор к B, правый к C кабелями по 25 см.\nПодключите ультразвуковой датчик к порту 4 кабелем 35 см.",
+  "Lade den Akku und setze ihn ein. Als Ersatz eignen sich sechs AA-Batterien.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C. Nimm dafür zwei 25-cm-Kabel.\nSchließe den Ultraschallsensor mit einem 35-cm-Kabel an Anschluss 4 an."
  ],
  "pictures": [
   "front.png",

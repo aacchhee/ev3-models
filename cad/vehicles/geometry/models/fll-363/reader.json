@@ -3,10 +3,10 @@
  "steps": [
   {
    "text": [
-    "Hook in the charged EV3 pack and press until it clicks.\nFor backup power, use six AA cells under the flat lid instead.\nLay the EV3 screen up, with ports 1–4 facing forwards.",
-    "Hekt på den oppladede EV3-batteripakken og trykk til den klikker på plass.\nSom reserve kan du bruke seks AA-batterier under det flate dekselet.\nLegg EV3 med skjermen opp og portene 1–4 fremover.",
-    "Вставьте зацепы заряженного аккумулятора EV3 и нажмите до щелчка.\nЗапасной вариант — шесть батареек AA под плоской крышкой.\nПоложите EV3 экраном вверх, портами 1–4 вперёд.",
-    "Hänge den geladenen EV3-Akku ein und drücke ihn fest, bis er einrastet.\nAls Ersatz passen sechs AA-Batterien unter den flachen Deckel.\nLege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 nach vorn hin."
+    "Charge the rechargeable battery, then hook it in until it clicks.\nFor backup power, use six AA batteries under the AA lid instead.\nLay the EV3 screen up, with ports 1–4 facing forwards.",
+    "Lad det oppladbare batteriet, og hekt det inn til det klikker på plass.\nSom reserve kan du bruke seks AA-batterier under AA-lokket.\nLegg EV3-en med skjermen opp og portene 1–4 fremover.",
+    "Зарядите аккумулятор, зацепите его и нажмите до щелчка.\nНа замену подойдут шесть батареек AA под крышкой AA.\nПоложите EV3 экраном вверх, портами 1–4 вперёд.",
+    "Lade den Akku und hänge ihn ein, bis er einrastet.\nAls Ersatz passen sechs AA-Batterien unter den AA-Deckel.\nLege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 nach vorn hin."
    ],
    "parts": {
     "95646-15": 1
@@ -32,10 +32,10 @@
   },
   {
    "text": [
-    "From outside, fit a black pin in hole 7 from the front of each beam.\nHang each angle by hole 2 from the top, short leg forward.\nThe angles can swing until step 16.",
-    "Sett en svart pinne utenfra i hull 7 forfra på hver bjelke.\nHeng vinklene i hull 2 ovenfra med den korte armen fremover.\nVinklene kan svinge fram til trinn 16.",
-    "Снаружи вставьте чёрный штифт в 7-е отверстие каждой балки спереди.\nПодвесьте уголки за 2-е отверстие сверху коротким плечом вперёд.\nДо шага 16 уголки могут качаться.",
-    "Stecke von außen je einen schwarzen Stift in Loch 7 von vorn.\nHänge die Winkel an Loch 2 von oben ein, kurzer Schenkel nach vorn.\nDie Winkel können bis Schritt 16 schwenken."
+    "From outside, fit a black pin in hole 7 from the front of each beam.\nHang each white angle by hole 2 from the top, short leg forward.\nThe angles can swing until step 16.",
+    "Sett en svart pinne utenfra i hull 7 forfra på hver bjelke.\nHeng de hvite vinklene i hull 2 ovenfra med den korte armen fremover.\nVinklene kan svinge fram til trinn 16.",
+    "Снаружи вставьте чёрный штифт в 7-е отверстие каждой балки спереди.\nПодвесьте белые уголки за 2-е отверстие сверху коротким плечом вперёд.\nДо шага 16 уголки могут качаться.",
+    "Stecke von außen je einen schwarzen Stift in Loch 7 von vorn.\nHänge die weißen Winkel an Loch 2 von oben ein, kurzer Schenkel nach vorn.\nDie Winkel können bis Schritt 16 schwenken."
    ],
    "parts": {
     "2780-0": 2,
@@ -62,8 +62,8 @@
   {
    "text": [
     "Hold the EV3 with the battery side towards you.\nFind the two rows of three holes under ports 1–4.\nPress a grey block into the end holes of each row from the battery side.",
-    "Hold EV3-klossen med batterisiden mot deg.\nFinn de to radene med tre hull under portene 1–4.\nTrykk en grå kloss inn i endehullene på hver rad fra batterisiden.",
-    "Поверните блок EV3 отсеком для батареек к себе.\nНайдите два ряда по три отверстия под портами 1–4.\nСо стороны батареек вставьте серые соединители в крайние отверстия рядов.",
+    "Hold EV3-en med batterisiden mot deg.\nFinn de to radene med tre hull under portene 1–4.\nTrykk en grå kloss inn i endehullene på hver rad fra batterisiden.",
+    "Поверните EV3 отсеком для батареек к себе.\nНайдите два ряда по три отверстия под портами 1–4.\nСо стороны батареек вставьте серые соединители в крайние отверстия рядов.",
     "Halte den EV3 mit der Batterieseite zu dir.\nSuche die beiden Reihen mit je drei Löchern unter den Anschlüssen 1–4.\nDrücke von der Batterieseite je einen grauen Verbinder in die Endlöcher."
    ],
    "parts": {
@@ -78,7 +78,7 @@
     "Lay the bent beams on the table, short ends facing in.\nSlide each fork onto a long tip, twin holes facing in.\nPress a red 2L axle down through each fork and beam until flush.",
     "Legg de bøyde bjelkene på bordet med de korte endene mot hverandre.\nTre en gaffel på hver lange ende med hullparet innover.\nTrykk en rød 2L-aksel ned gjennom hver gaffel og bjelke til den er i flukt.",
     "Положите изогнутые балки на стол короткими концами друг к другу.\nНаденьте вилки на длинные концы парными отверстиями внутрь.\nСверху вдавите красную ось 2L заподлицо через каждую вилку и балку.",
-    "Lege die Winkelbalken auf den Tisch, die kurzen Enden zueinander.\nSchiebe je eine Gabel auf das lange Ende, das Lochpaar nach innen.\nDrücke von oben je eine rote 2L-Achse bündig durch Gabel und Balken."
+    "Lege die gebogenen Balken auf den Tisch, die kurzen Enden zueinander.\nSchiebe je eine Gabel auf das lange Ende, das Lochpaar nach innen.\nDrücke von oben je eine rote 2L-Achse bündig durch Gabel und Balken."
    ],
    "parts": {
     "6629-0": 2,
@@ -107,7 +107,7 @@
    "text": [
     "Lift the arms to reach the holes from below.\nAt each short tip, push a blue axle pin up, cross end first.\nPush a black pin up into hole 3 from each tip.",
     "Løft armene så du når hullene nedenfra.\nTrykk en blå akselpinne opp i hver korte spiss med kryssenden først.\nTrykk en svart pinne opp i hull 3 fra hver spiss.",
-    "Приподнимите лапы, чтобы добраться до отверстий снизу.\nСнизу вставьте в концы коротких плеч синие штифты крестовым концом вперёд.\nСнизу вставьте чёрный штифт в 3-е отверстие от каждого конца.",
+    "Приподнимите лапы, чтобы добраться до отверстий снизу.\nСнизу вставьте в концы коротких плеч синие осевые штифты крестовым концом вперёд.\nСнизу вставьте чёрный штифт в 3-е отверстие от каждого конца.",
     "Hebe die Arme an, damit du die Löcher von unten erreichst.\nSchiebe je einen blauen Achsstift ins kurze Ende, Kreuzende zuerst.\nStecke von unten je einen schwarzen Stift in Loch 3 vom Ende aus."
    ],
    "parts": {
@@ -134,10 +134,10 @@
   },
   {
    "text": [
-    "Check now that the EV3 pack or six AAs are in place.\nFit the scoop from the battery side, black arms first.\nPress hole 2 from each short tip onto the outer grey pin.",
-    "Sjekk nå at EV3-batteripakken eller seks AA-batterier er på plass.\nFør skuffen inn fra batterisiden med de svarte armene først.\nTrykk hull 2 fra hver korte spiss på den ytterste grå pinnen.",
-    "Проверьте, установлен ли аккумулятор EV3 или шесть батареек AA.\nПодведите лапы со стороны батареек чёрными балками вперёд.\nНаденьте 2-е отверстие от конца каждого короткого плеча на крайний серый штифт.",
-    "Prüfe jetzt, ob der EV3-Akku oder sechs AA-Batterien eingesetzt sind.\nSetze die Schaufel von der Batterieseite an, schwarze Arme zuerst.\nDrücke Loch 2 von jedem kurzen Ende auf den äußeren grauen Stift."
+    "Check now that the rechargeable battery or six AA batteries are in place.\nFit the scoop from the battery side, black arms first.\nPress hole 2 from each short tip onto the outer grey pin.",
+    "Sjekk nå at det oppladbare batteriet eller seks AA-batterier er på plass.\nFør skuffen inn fra batterisiden med de svarte armene først.\nTrykk hull 2 fra hver korte spiss på den ytterste grå pinnen.",
+    "Проверьте, установлен ли аккумулятор или шесть батареек AA.\nПодведите лапы со стороны батареек чёрными балками вперёд.\nНаденьте 2-е отверстие от конца каждого короткого плеча на крайний серый штифт.",
+    "Prüfe jetzt, ob der Akku oder sechs AA-Batterien eingesetzt sind.\nSetze die Schaufel von der Batterieseite an, schwarze Arme zuerst.\nDrücke Loch 2 von jedem kurzen Ende auf den äußeren grauen Stift."
    ],
    "parts": {},
    "pictures": [
@@ -147,7 +147,7 @@
   {
    "text": [
     "Turn the EV3 screen up and aim the red hubs at the scoop.\nSlide each motor on from outside using the end holes of its upper tab.\nSupport the loose motor backs until the beam holds them in step 16.",
-    "Snu EV3 med skjermen opp og rett de røde navene mot skuffen.\nSkyv motorene på utenfra med endehullene i de øvre festene.\nStøtt de løse motorendene bak til bjelken holder dem i trinn 16.",
+    "Snu EV3-en med skjermen opp og rett de røde navene mot skuffen.\nSkyv motorene på utenfra med endehullene i de øvre festene.\nStøtt de løse motorendene bak til bjelken holder dem i trinn 16.",
     "Поверните EV3 экраном вверх, красные ступицы направьте к лапам.\nНадвиньте моторы снаружи на штифты крайними отверстиями верхних креплений.\nПоддерживайте моторы сзади, пока их не закрепит балка на шаге 16.",
     "Drehe den EV3 mit dem Display nach oben und richte die roten Naben zur Schaufel.\nSchiebe die Motoren von außen mit den Endlöchern der oberen Laschen auf.\nStütze die losen Motorenden hinten, bis der Balken sie in Schritt 16 hält."
    ],
@@ -162,7 +162,7 @@
    "text": [
     "Find the two rows of three holes under ports A–D.\nPress a grey elbow into each row from below, using both end holes.\nAim the unused pair of pins at the nearest motor.",
     "Finn de to radene med tre hull under portene A–D.\nTrykk en grå vinkelkloss nedenfra inn i endehullene på hver rad.\nRett de to ledige pinnene mot nærmeste motor.",
-    "Найдите два ряда по три отверстия под портами A–D.\nСнизу вставьте по серому уголку в крайние отверстия каждого ряда.\nДва свободных штифта направьте к ближайшему мотору.",
+    "Найдите два ряда по три отверстия под портами A–D.\nСнизу вставьте по серому угловому соединителю в крайние отверстия каждого ряда.\nДва свободных штифта направьте к ближайшему мотору.",
     "Suche die beiden Reihen mit je drei Löchern unter den Anschlüssen A–D.\nDrücke von unten je einen grauen Winkelverbinder in die Endlöcher.\nRichte die beiden freien Stifte zum nächsten Motor."
    ],
    "parts": {
@@ -176,8 +176,8 @@
    "text": [
     "From behind, press a black pin into the lowest hole of each grey elbow.",
     "Trykk en svart pinne bakfra inn i det nederste hullet på hver grå vinkelkloss.",
-    "Вставьте сзади чёрный штифт в нижнее отверстие каждого серого уголка.",
-    "Stecke von hinten je einen schwarzen Stift ins unterste Loch der Winkel."
+    "Вставьте сзади чёрный штифт в нижнее отверстие каждого серого углового соединителя.",
+    "Stecke von hinten einen schwarzen Stift ins unterste Loch jedes grauen Winkelverbinders."
    ],
    "parts": {
     "2780-0": 2
@@ -191,7 +191,7 @@
     "Find the inner and middle holes below each motor socket.\nPush the long blue pins in from behind, short end first.",
     "Finn det innerste og det midterste hullet under hver motorkontakt.\nTrykk de lange blå pinnene inn bakfra med den korte enden først.",
     "Найдите внутреннее и среднее отверстия под разъёмом каждого мотора.\nВставьте длинные синие штифты сзади коротким концом вперёд.",
-    "Suche unter jeder Motorbuchse das innere und das mittlere Loch.\nStecke die langen blauen Stifte von hinten ein, kurzes Ende zuerst."
+    "Suche unter jedem Motoranschluss das innere und das mittlere Loch.\nStecke die langen blauen Stifte von hinten ein, kurzes Ende zuerst."
    ],
    "parts": {
     "6558-1": 4
@@ -202,10 +202,10 @@
   },
   {
    "text": [
-    "Slide the red 3L beams onto the blue pins from behind.\nPush up to the motors, leaving the inner holes free.",
-    "Skyv de røde 3L-bjelkene på de blå pinnene bakfra.\nSkyv dem helt inn til motorene med de innerste hullene frie.",
-    "Сзади наденьте красные балки 3L на синие штифты.\nСдвиньте балки до моторов, оставив внутренние отверстия свободными.",
-    "Schiebe die roten 3L-Balken von hinten auf die blauen Stifte.\nSchiebe sie bis an die Motoren und lass die inneren Löcher frei."
+    "Slide the red 3L beams onto the long blue pins from behind.\nPush up to the motors, leaving the inner holes free.",
+    "Skyv de røde 3L-bjelkene på de lange blå pinnene bakfra.\nSkyv dem helt inn til motorene med de innerste hullene frie.",
+    "Сзади наденьте красные балки 3L на длинные синие штифты.\nСдвиньте балки до моторов, оставив внутренние отверстия свободными.",
+    "Schiebe die roten 3L-Balken von hinten auf die langen blauen Stifte.\nSchiebe sie bis an die Motoren und lass die inneren Löcher frei."
    ],
    "parts": {
     "32523-4": 2
@@ -216,10 +216,10 @@
   },
   {
    "text": [
-    "From behind, line up holes 5 and 11 of the white 15L beam with the black pins.\nMatch the two holes at each end to the blue pins.\nPress evenly onto all six pins to secure the motors.",
-    "Hold den hvite 15L-bjelken bakfra med hull 5 og 11 mot de svarte pinnene.\nRett inn de to hullene i hver ende mot de blå pinnene.\nTrykk jevnt på alle seks pinnene for å feste motorene.",
-    "Подведите белую балку 15L сзади отверстиями 5 и 11 к чёрным штифтам.\nСовместите два отверстия на каждом конце с синими штифтами.\nРавномерно прижмите балку ко всем шести штифтам, чтобы закрепить моторы.",
-    "Richte Loch 5 und 11 des weißen 15L-Balkens von hinten auf die schwarzen Stifte aus.\nRichte die beiden Löcher an jedem Ende auf die blauen Stifte aus.\nDrücke den Balken gleichmäßig auf alle sechs Stifte, um die Motoren zu sichern."
+    "From behind, line up holes 5 and 11 of the white 15L beam with the black pins.\nMatch the two holes at each end to the long blue pins.\nPress evenly onto all six pins to secure the motors.",
+    "Hold den hvite 15L-bjelken bakfra med hull 5 og 11 mot de svarte pinnene.\nRett inn de to hullene i hver ende mot de lange blå pinnene.\nTrykk jevnt på alle seks pinnene for å feste motorene.",
+    "Подведите белую балку 15L сзади отверстиями 5 и 11 к чёрным штифтам.\nСовместите два отверстия на каждом конце с длинными синими штифтами.\nРавномерно прижмите балку ко всем шести штифтам, чтобы закрепить моторы.",
+    "Richte Loch 5 und 11 des weißen 15L-Balkens von hinten auf die schwarzen Stifte aus.\nRichte die beiden Löcher an jedem Ende auf die langen blauen Stifte aus.\nDrücke den Balken gleichmäßig auf alle sechs Stifte, um die Motoren zu sichern."
    ],
    "parts": {
     "32278-15": 1
@@ -232,7 +232,7 @@
    "text": [
     "Count from each end of the rear 15L beam.\nFrom behind, fit a blue axle pin in hole 4, round end first.\nPush a black pin into hole 6 from behind.",
     "Tell fra hver ende av den bakre 15L-bjelken.\nSett en blå akselpinne bakfra i hull 4 med den runde enden først.\nTrykk en svart pinne bakfra inn i hull 6.",
-    "Считайте от каждого конца задней балки 15L.\nСзади вставьте в отверстие 4 синий штифт круглым концом вперёд.\nСзади вставьте чёрный штифт в отверстие 6.",
+    "Считайте от каждого конца задней балки 15L.\nСзади вставьте в отверстие 4 синий осевой штифт круглым концом вперёд.\nСзади вставьте чёрный штифт в отверстие 6.",
     "Zähle von jedem Ende des hinteren 15L-Balkens aus.\nStecke von hinten je einen blauen Achsstift in Loch 4, rundes Ende zuerst.\nStecke von hinten einen schwarzen Stift in Loch 6."
    ],
    "parts": {
@@ -261,7 +261,7 @@
    "text": [
     "Press two black pins from behind into the lowest holes of the red angles.\nPress the ball holder on from behind, opening down.",
     "Trykk to svarte pinner bakfra inn i de nederste hullene i de røde vinklene.\nTrykk kuleholderen på bakfra med åpningen ned.",
-    "Вставьте сзади два чёрных штифта в самые нижние отверстия красных уголков.\nСзади наденьте держатель шара отверстием вниз.",
+    "Вставьте сзади два чёрных штифта в самые нижние отверстия красных уголков.\nСзади наденьте держатель шарика отверстием вниз.",
     "Drücke von hinten zwei schwarze Stifte in die untersten Löcher der roten Winkel.\nDrücke den Kugelhalter von hinten mit der Öffnung nach unten darauf."
    ],
    "parts": {
@@ -303,10 +303,10 @@
   },
   {
    "text": [
-    "Hold the sensor with its eyes towards you.\nSlide its tab onto both pins from the left.\nPress the second angle on from the left, long leg down at the back.",
-    "Hold sensoren med øynene mot deg.\nSkyv festet inn på begge pinnene fra venstre.\nTrykk den andre vinkelen på fra venstre med den lange armen ned bak.",
-    "Поверните датчик глазами к себе.\nСлева наденьте его крепление на оба штифта.\nСлева наденьте второй уголок длинным плечом вниз позади датчика.",
-    "Halte den Sensor mit den Augen zu dir.\nSchiebe seine Lasche von links auf beide Stifte.\nDrücke den zweiten Winkel von links auf, langer Schenkel hinten nach unten."
+    "Hold the sensor with its eyes towards you.\nSlide its tab onto both pins from the left.\nPress the second grey angle on from the left, long leg down at the back.",
+    "Hold sensoren med øynene mot deg.\nSkyv festet inn på begge pinnene fra venstre.\nTrykk den andre grå vinkelen på fra venstre med den lange armen ned bak.",
+    "Поверните датчик глазами к себе.\nСлева наденьте его крепление на оба штифта.\nСлева наденьте второй серый уголок длинным плечом вниз позади датчика.",
+    "Halte den Sensor mit den Augen zu dir.\nSchiebe seine Lasche von links auf beide Stifte.\nDrücke den zweiten grauen Winkel von links auf, langer Schenkel hinten nach unten."
    ],
    "parts": {
     "95652-15": 1,
@@ -347,10 +347,10 @@
   },
   {
    "text": [
-    "Press a white 3×5 angle onto each new block from outside.\nUse holes 1 and 3 of the long leg, counted from the top.\nThe short legs are at the bottom and point forward.",
-    "Trykk en hvit 3×5-vinkel utenfra på hver ny kloss.\nBruk hull 1 og 3 i den lange armen, telt ovenfra.\nDe korte armene er nederst og peker fremover.",
-    "Снаружи наденьте на каждый новый соединитель белый уголок 3×5.\nИспользуйте отверстия 1 и 3 длинного плеча, считая сверху.\nКороткие плечи находятся внизу и смотрят вперёд.",
-    "Drücke von außen je einen weißen 3×5-Winkel auf die neuen Verbinder.\nNimm die Löcher 1 und 3 des langen Schenkels, von oben gezählt.\nDie kurzen Schenkel liegen unten und zeigen nach vorn."
+    "Press a white 3×5 angle onto each new grey block from outside.\nUse holes 1 and 3 of the long leg, counted from the top.\nThe short legs are at the bottom and point forward.",
+    "Trykk en hvit 3×5-vinkel utenfra på hver ny grå kloss.\nBruk hull 1 og 3 i den lange armen, telt ovenfra.\nDe korte armene er nederst og peker fremover.",
+    "Снаружи наденьте на каждый новый серый соединитель белый уголок 3×5.\nИспользуйте отверстия 1 и 3 длинного плеча, считая сверху.\nКороткие плечи находятся внизу и смотрят вперёд.",
+    "Drücke von außen je einen weißen 3×5-Winkel auf die neuen grauen Verbinder.\nNimm die Löcher 1 und 3 des langen Schenkels, von oben gezählt.\nDie kurzen Schenkel liegen unten und zeigen nach vorn."
    ],
    "parts": {
     "32526-15": 2
@@ -361,10 +361,10 @@
   },
   {
    "text": [
-    "Lower the arch over the EV3 with the sensor facing the scoop.\nAlign the white feet with the top rows of side holes at the front.\nHold the loose arch until the pins secure it in step 27.",
-    "Senk buen over EV3-klossen med sensoren mot skuffen.\nRett inn de hvite føttene mot de øverste radene med sidehull foran.\nHold den løse buen til pinnene fester den i trinn 27.",
-    "Опустите арку на EV3 датчиком к лапам.\nСовместите белые опоры с верхними рядами боковых отверстий спереди.\nПридерживайте арку, пока не закрепите её штифтами на шаге 27.",
-    "Senke den Bogen über den EV3-Stein, der Sensor zeigt zur Schaufel.\nRichte die weißen Füße an den oberen seitlichen Lochreihen vorn aus.\nHalte den losen Bogen, bis die Stifte ihn in Schritt 27 sichern."
+    "Lower the arch over the EV3 with the sensor facing the scoop.\nAlign the short legs of the white angles with the top rows of side holes at the front.\nHold the loose arch until the pins secure it in step 27.",
+    "Senk buen over EV3-en med sensoren mot skuffen.\nRett inn de korte armene på de hvite vinklene mot de øverste radene med sidehull foran.\nHold den løse buen til pinnene fester den i trinn 27.",
+    "Опустите арку на EV3 датчиком к лапам.\nСовместите короткие плечи белых уголков с верхними рядами боковых отверстий спереди.\nПридерживайте арку, пока не закрепите её штифтами на шаге 27.",
+    "Senke den Bogen über den EV3, der Sensor zeigt zur Schaufel.\nRichte die kurzen Schenkel der weißen Winkel an den oberen seitlichen Lochreihen vorn aus.\nHalte den losen Bogen, bis die Stifte ihn in Schritt 27 sichern."
    ],
    "parts": {},
    "pictures": [
@@ -373,10 +373,10 @@
   },
   {
    "text": [
-    "Push the red pins in from outside, split end first.\nGo through both end holes of each white foot into the EV3.\nPress until the collars touch the feet.",
-    "Skyv de røde pinnene inn utenfra med den delte enden først.\nFør dem gjennom endehullene i hver hvit fot og inn i EV3-klossen.\nTrykk til kragene ligger mot føttene.",
-    "Вставьте красные штифты снаружи разрезным концом вперёд.\nПроведите их через крайние отверстия белых опор в блок EV3.\nНажмите до упора втулок в опоры.",
-    "Schiebe die roten Stifte von außen ein, geschlitztes Ende zuerst.\nFühre sie durch beide äußeren Löcher jedes weißen Fußes in den EV3.\nDrücke, bis die Anschläge an den Füßen anliegen."
+    "Push the red pins in from outside, split end first.\nGo through both end holes in each white angle’s short leg into the EV3.\nPress until the collars touch the white angles.",
+    "Skyv de røde pinnene inn utenfra med den delte enden først.\nFør dem gjennom endehullene i den korte armen på hver hvit vinkel og inn i EV3-en.\nTrykk til kragene ligger mot de hvite vinklene.",
+    "Вставьте красные штифты снаружи разрезным концом вперёд.\nПроведите их через крайние отверстия коротких плеч белых уголков в EV3.\nНажмите до упора буртиков в белые уголки.",
+    "Schiebe die roten Stifte von außen ein, geschlitztes Ende zuerst.\nFühre sie durch beide äußeren Löcher im kurzen Schenkel jedes weißen Winkels in den EV3.\nDrücke, bis die Anschläge an den weißen Winkeln anliegen."
    ],
    "parts": {
     "32054-4": 4
@@ -443,10 +443,10 @@
   },
   {
    "text": [
-    "Plug the 35 cm cable into the back of the sensor, latch up.\nLoop it above the wheel by the arch into port 4 from the front, latch up.\nSwitch off and turn both wheels by hand. Keep all leads clear.",
+    "Plug the 35 cm cable into the back of the sensor, latch up.\nLoop it above the wheel by the arch into port 4 from the front, latch up.\nSwitch off and turn both wheels by hand. Keep all cables clear.",
     "Sett kabelen på 35 cm inn bak på sensoren med låseklipsen opp.\nFør den over hjulet langs buen og inn i port 4 forfra med låseklipsen opp.\nSlå av strømmen og drei begge hjulene for hånd. Kablene må gå klar.",
-    "Вставьте кабель 35 см сзади в датчик защёлкой вверх.\nПроведите его над колесом вдоль арки и вставьте спереди в порт 4 защёлкой вверх.\nОтключите питание и прокрутите оба колеса рукой. Провода не должны их касаться.",
-    "Stecke das 35-cm-Kabel hinten in den Sensor, Rastnase oben.\nFühre es über dem Rad am Bogen entlang, von vorn in Buchse 4, Rastnase oben.\nSchalte den Strom aus und drehe beide Räder von Hand. Die Kabel müssen frei bleiben."
+    "Вставьте кабель 35 см сзади в датчик защёлкой вверх.\nПроведите его над колесом вдоль арки и вставьте спереди в порт 4 защёлкой вверх.\nОтключите питание и прокрутите оба колеса рукой. Кабели не должны их касаться.",
+    "Stecke das 35-cm-Kabel hinten in den Sensor, Rastnase oben.\nFühre es über dem Rad am Bogen entlang, von vorn in Anschluss 4, Rastnase oben.\nSchalte den Strom aus und drehe beide Räder von Hand. Die Kabel müssen frei bleiben."
    ],
    "parts": {},
    "pictures": [

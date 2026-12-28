@@ -17,10 +17,10 @@
 The two fixed arms can push an upright wheel. The sensor above them looks for tall obstacles.
 
 - Two fixed arms push a wheel that stands upright. They need no motor of their own.
-- The ultrasonic sensor sits high on a tower and looks over the arms. It can miss low objects.
+- The ultrasonic sensor sits high on an arch and looks over the arms. It can miss low objects.
 - It turns on the spot, because a steel ball holds up the back.
 
-Use the rechargeable EV3 pack. Charge it in place below ports 1–4. To change the six backup AA cells, remove the rear support, move both motors apart and lift off the scoop. Leave all leads connected.
+Use the rechargeable battery. Charge it in the EV3 below ports 1–4. To change the six backup AA batteries, remove the rear beam, move both motors apart and lift off the scoop. Leave all cables connected.
 
 Try a stack at least 40 mm high and under 70 mm wide. A flat tyre can slip under the arms.
 
@@ -37,10 +37,10 @@ Push things only forwards and turn gently. They slip out when the robot reverses
 De to faste armene kan skyve et stående hjul. Sensoren over dem ser etter høye hindringer.
 
 - To faste armer skyver et stående hjul. De trenger ingen egen motor.
-- Ultralydsensoren sitter høyt på et tårn og ser over armene. Den kan overse lave ting.
+- Ultralydsensoren sitter høyt på en bue og ser over armene. Den kan overse lave ting.
 - Den snur på stedet fordi en stålkule bærer bakenden.
 
-Bruk den oppladbare EV3-batteripakken. Lad den i klossen under portene 1–4. For å bytte de seks AA-batteriene tar du av bakstøtten, trekker motorene fra hverandre og løfter av skuffen. La alle kablene sitte i.
+Bruk det oppladbare batteriet. Lad det i EV3-en under portene 1–4. For å bytte de seks AA-batteriene tar du av den bakre bjelken, trekker motorene fra hverandre og løfter av skuffen. La alle kablene sitte i.
 
 Prøv en stabel som er minst 40 mm høy og under 70 mm bred. Et flattliggende dekk kan gli under armene.
 
@@ -57,10 +57,10 @@ Skyv ting bare forover, og sving forsiktig. De glir ut når roboten rygger.
 Две неподвижные лапы могут толкать стоящее колесо. Датчик над ними замечает высокие препятствия.
 
 - Две неподвижные лапы толкают стоящее колесо. Отдельный мотор им не нужен.
-- Ультразвуковой датчик стоит на высокой башне и смотрит поверх лап. Низкие предметы он может не заметить.
+- Ультразвуковой датчик стоит на высокой арке и смотрит поверх лап. Низкие предметы он может не заметить.
 - Он разворачивается на месте: сзади его держит стальной шарик.
 
-Используйте аккумулятор EV3. Заряжайте его на месте через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите заднюю опору, раздвиньте моторы и снимите лапы. Оставьте все кабели подключёнными.
+Используйте аккумулятор. Заряжайте его прямо в EV3 через гнездо под портами 1–4. Для замены шести запасных батареек AA снимите заднюю балку, раздвиньте моторы и снимите лапы. Оставьте все кабели подключёнными.
 
 Попробуйте стопку высотой от 40 мм и шириной меньше 70 мм. Лежащая плашмя шина может проскользнуть под лапами.
 
@@ -80,7 +80,7 @@ Die beiden festen Arme können ein aufrecht stehendes Rad schieben. Der Sensor d
 - Der Ultraschallsensor sitzt hoch auf einem Turm und schaut über die Arme. Niedrige Dinge kann er übersehen.
 - Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel.
 
-Nimm den EV3-Akku. Lade ihn eingebaut unter den Anschlüssen 1–4. Zum Wechseln der sechs AA-Ersatzbatterien nimm die hintere Stütze ab, ziehe die Motoren auseinander und hebe die Schaufel ab. Lass alle Kabel eingesteckt.
+Nimm den Akku. Lade ihn im EV3 unter den Anschlüssen 1–4. Zum Wechseln der sechs AA-Batterien nimm den hinteren Balken ab, ziehe die Motoren auseinander und hebe die Schaufel ab. Lass alle Kabel eingesteckt.
 
 Probiere einen Stapel ab 40 mm Höhe und unter 70 mm Breite. Ein flach liegender Reifen kann unter den Armen durchrutschen.
 
@@ -102,26 +102,26 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **EN**
 
-1. Hook in the charged EV3 pack and press until it clicks.
-2. For backup power, use six AA cells under the flat lid instead.
+1. Charge the rechargeable battery, then hook it in until it clicks.
+2. For backup power, use six AA batteries under the AA lid instead.
 3. Lay the EV3 screen up, with ports 1–4 facing forwards.
 
 **NB**
 
-1. Hekt på den oppladede EV3-batteripakken og trykk til den klikker på plass.
-2. Som reserve kan du bruke seks AA-batterier under det flate dekselet.
-3. Legg EV3 med skjermen opp og portene 1–4 fremover.
+1. Lad det oppladbare batteriet, og hekt det inn til det klikker på plass.
+2. Som reserve kan du bruke seks AA-batterier under AA-lokket.
+3. Legg EV3-en med skjermen opp og portene 1–4 fremover.
 
 **RU**
 
-1. Вставьте зацепы заряженного аккумулятора EV3 и нажмите до щелчка.
-2. Запасной вариант — шесть батареек AA под плоской крышкой.
+1. Зарядите аккумулятор, зацепите его и нажмите до щелчка.
+2. На замену подойдут шесть батареек AA под крышкой AA.
 3. Положите EV3 экраном вверх, портами 1–4 вперёд.
 
 **DE**
 
-1. Hänge den geladenen EV3-Akku ein und drücke ihn fest, bis er einrastet.
-2. Als Ersatz passen sechs AA-Batterien unter den flachen Deckel.
+1. Lade den Akku und hänge ihn ein, bis er einrastet.
+2. Als Ersatz passen sechs AA-Batterien unter den AA-Deckel.
 3. Lege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 nach vorn hin.
 
 ### 2 / 32
@@ -165,25 +165,25 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **EN**
 
 1. From outside, fit a black pin in hole 7 from the front of each beam.
-2. Hang each angle by hole 2 from the top, short leg forward.
+2. Hang each white angle by hole 2 from the top, short leg forward.
 3. The angles can swing until step 16.
 
 **NB**
 
 1. Sett en svart pinne utenfra i hull 7 forfra på hver bjelke.
-2. Heng vinklene i hull 2 ovenfra med den korte armen fremover.
+2. Heng de hvite vinklene i hull 2 ovenfra med den korte armen fremover.
 3. Vinklene kan svinge fram til trinn 16.
 
 **RU**
 
 1. Снаружи вставьте чёрный штифт в 7-е отверстие каждой балки спереди.
-2. Подвесьте уголки за 2-е отверстие сверху коротким плечом вперёд.
+2. Подвесьте белые уголки за 2-е отверстие сверху коротким плечом вперёд.
 3. До шага 16 уголки могут качаться.
 
 **DE**
 
 1. Stecke von außen je einen schwarzen Stift in Loch 7 von vorn.
-2. Hänge die Winkel an Loch 2 von oben ein, kurzer Schenkel nach vorn.
+2. Hänge die weißen Winkel an Loch 2 von oben ein, kurzer Schenkel nach vorn.
 3. Die Winkel können bis Schritt 16 schwenken.
 
 ### 4 / 32
@@ -226,13 +226,13 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **NB**
 
-1. Hold EV3-klossen med batterisiden mot deg.
+1. Hold EV3-en med batterisiden mot deg.
 2. Finn de to radene med tre hull under portene 1–4.
 3. Trykk en grå kloss inn i endehullene på hver rad fra batterisiden.
 
 **RU**
 
-1. Поверните блок EV3 отсеком для батареек к себе.
+1. Поверните EV3 отсеком для батареек к себе.
 2. Найдите два ряда по три отверстия под портами 1–4.
 3. Со стороны батареек вставьте серые соединители в крайние отверстия рядов.
 
@@ -272,7 +272,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **DE**
 
-1. Lege die Winkelbalken auf den Tisch, die kurzen Enden zueinander.
+1. Lege die gebogenen Balken auf den Tisch, die kurzen Enden zueinander.
 2. Schiebe je eine Gabel auf das lange Ende, das Lochpaar nach innen.
 3. Drücke von oben je eine rote 2L-Achse bündig durch Gabel und Balken.
 
@@ -324,7 +324,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **RU**
 
 1. Приподнимите лапы, чтобы добраться до отверстий снизу.
-2. Снизу вставьте в концы коротких плеч синие штифты крестовым концом вперёд.
+2. Снизу вставьте в концы коротких плеч синие осевые штифты крестовым концом вперёд.
 3. Снизу вставьте чёрный штифт в 3-е отверстие от каждого конца.
 
 **DE**
@@ -368,25 +368,25 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **EN**
 
-1. Check now that the EV3 pack or six AAs are in place.
+1. Check now that the rechargeable battery or six AA batteries are in place.
 2. Fit the scoop from the battery side, black arms first.
 3. Press hole 2 from each short tip onto the outer grey pin.
 
 **NB**
 
-1. Sjekk nå at EV3-batteripakken eller seks AA-batterier er på plass.
+1. Sjekk nå at det oppladbare batteriet eller seks AA-batterier er på plass.
 2. Før skuffen inn fra batterisiden med de svarte armene først.
 3. Trykk hull 2 fra hver korte spiss på den ytterste grå pinnen.
 
 **RU**
 
-1. Проверьте, установлен ли аккумулятор EV3 или шесть батареек AA.
+1. Проверьте, установлен ли аккумулятор или шесть батареек AA.
 2. Подведите лапы со стороны батареек чёрными балками вперёд.
 3. Наденьте 2-е отверстие от конца каждого короткого плеча на крайний серый штифт.
 
 **DE**
 
-1. Prüfe jetzt, ob der EV3-Akku oder sechs AA-Batterien eingesetzt sind.
+1. Prüfe jetzt, ob der Akku oder sechs AA-Batterien eingesetzt sind.
 2. Setze die Schaufel von der Batterieseite an, schwarze Arme zuerst.
 3. Drücke Loch 2 von jedem kurzen Ende auf den äußeren grauen Stift.
 
@@ -406,7 +406,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **NB**
 
-1. Snu EV3 med skjermen opp og rett de røde navene mot skuffen.
+1. Snu EV3-en med skjermen opp og rett de røde navene mot skuffen.
 2. Skyv motorene på utenfra med endehullene i de øvre festene.
 3. Støtt de løse motorendene bak til bjelken holder dem i trinn 16.
 
@@ -445,7 +445,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **RU**
 
 1. Найдите два ряда по три отверстия под портами A–D.
-2. Снизу вставьте по серому уголку в крайние отверстия каждого ряда.
+2. Снизу вставьте по серому угловому соединителю в крайние отверстия каждого ряда.
 3. Два свободных штифта направьте к ближайшему мотору.
 
 **DE**
@@ -472,11 +472,11 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **RU**
 
-1. Вставьте сзади чёрный штифт в нижнее отверстие каждого серого уголка.
+1. Вставьте сзади чёрный штифт в нижнее отверстие каждого серого углового соединителя.
 
 **DE**
 
-1. Stecke von hinten je einen schwarzen Stift ins unterste Loch der Winkel.
+1. Stecke von hinten einen schwarzen Stift ins unterste Loch jedes grauen Winkelverbinders.
 
 ### 14 / 32
 
@@ -503,7 +503,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **DE**
 
-1. Suche unter jeder Motorbuchse das innere und das mittlere Loch.
+1. Suche unter jedem Motoranschluss das innere und das mittlere Loch.
 2. Stecke die langen blauen Stifte von hinten ein, kurzes Ende zuerst.
 
 ### 15 / 32
@@ -516,22 +516,22 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **EN**
 
-1. Slide the red 3L beams onto the blue pins from behind.
+1. Slide the red 3L beams onto the long blue pins from behind.
 2. Push up to the motors, leaving the inner holes free.
 
 **NB**
 
-1. Skyv de røde 3L-bjelkene på de blå pinnene bakfra.
+1. Skyv de røde 3L-bjelkene på de lange blå pinnene bakfra.
 2. Skyv dem helt inn til motorene med de innerste hullene frie.
 
 **RU**
 
-1. Сзади наденьте красные балки 3L на синие штифты.
+1. Сзади наденьте красные балки 3L на длинные синие штифты.
 2. Сдвиньте балки до моторов, оставив внутренние отверстия свободными.
 
 **DE**
 
-1. Schiebe die roten 3L-Balken von hinten auf die blauen Stifte.
+1. Schiebe die roten 3L-Balken von hinten auf die langen blauen Stifte.
 2. Schiebe sie bis an die Motoren und lass die inneren Löcher frei.
 
 ### 16 / 32
@@ -545,25 +545,25 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **EN**
 
 1. From behind, line up holes 5 and 11 of the white 15L beam with the black pins.
-2. Match the two holes at each end to the blue pins.
+2. Match the two holes at each end to the long blue pins.
 3. Press evenly onto all six pins to secure the motors.
 
 **NB**
 
 1. Hold den hvite 15L-bjelken bakfra med hull 5 og 11 mot de svarte pinnene.
-2. Rett inn de to hullene i hver ende mot de blå pinnene.
+2. Rett inn de to hullene i hver ende mot de lange blå pinnene.
 3. Trykk jevnt på alle seks pinnene for å feste motorene.
 
 **RU**
 
 1. Подведите белую балку 15L сзади отверстиями 5 и 11 к чёрным штифтам.
-2. Совместите два отверстия на каждом конце с синими штифтами.
+2. Совместите два отверстия на каждом конце с длинными синими штифтами.
 3. Равномерно прижмите балку ко всем шести штифтам, чтобы закрепить моторы.
 
 **DE**
 
 1. Richte Loch 5 und 11 des weißen 15L-Balkens von hinten auf die schwarzen Stifte aus.
-2. Richte die beiden Löcher an jedem Ende auf die blauen Stifte aus.
+2. Richte die beiden Löcher an jedem Ende auf die langen blauen Stifte aus.
 3. Drücke den Balken gleichmäßig auf alle sechs Stifte, um die Motoren zu sichern.
 
 ### 17 / 32
@@ -590,7 +590,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **RU**
 
 1. Считайте от каждого конца задней балки 15L.
-2. Сзади вставьте в отверстие 4 синий штифт круглым концом вперёд.
+2. Сзади вставьте в отверстие 4 синий осевой штифт круглым концом вперёд.
 3. Сзади вставьте чёрный штифт в отверстие 6.
 
 **DE**
@@ -653,7 +653,7 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **RU**
 
 1. Вставьте сзади два чёрных штифта в самые нижние отверстия красных уголков.
-2. Сзади наденьте держатель шара отверстием вниз.
+2. Сзади наденьте держатель шарика отверстием вниз.
 
 **DE**
 
@@ -734,25 +734,25 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 1. Hold the sensor with its eyes towards you.
 2. Slide its tab onto both pins from the left.
-3. Press the second angle on from the left, long leg down at the back.
+3. Press the second grey angle on from the left, long leg down at the back.
 
 **NB**
 
 1. Hold sensoren med øynene mot deg.
 2. Skyv festet inn på begge pinnene fra venstre.
-3. Trykk den andre vinkelen på fra venstre med den lange armen ned bak.
+3. Trykk den andre grå vinkelen på fra venstre med den lange armen ned bak.
 
 **RU**
 
 1. Поверните датчик глазами к себе.
 2. Слева наденьте его крепление на оба штифта.
-3. Слева наденьте второй уголок длинным плечом вниз позади датчика.
+3. Слева наденьте второй серый уголок длинным плечом вниз позади датчика.
 
 **DE**
 
 1. Halte den Sensor mit den Augen zu dir.
 2. Schiebe seine Lasche von links auf beide Stifte.
-3. Drücke den zweiten Winkel von links auf, langer Schenkel hinten nach unten.
+3. Drücke den zweiten grauen Winkel von links auf, langer Schenkel hinten nach unten.
 
 ### 23 / 32
 
@@ -825,25 +825,25 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 
 **EN**
 
-1. Press a white 3×5 angle onto each new block from outside.
+1. Press a white 3×5 angle onto each new grey block from outside.
 2. Use holes 1 and 3 of the long leg, counted from the top.
 3. The short legs are at the bottom and point forward.
 
 **NB**
 
-1. Trykk en hvit 3×5-vinkel utenfra på hver ny kloss.
+1. Trykk en hvit 3×5-vinkel utenfra på hver ny grå kloss.
 2. Bruk hull 1 og 3 i den lange armen, telt ovenfra.
 3. De korte armene er nederst og peker fremover.
 
 **RU**
 
-1. Снаружи наденьте на каждый новый соединитель белый уголок 3×5.
+1. Снаружи наденьте на каждый новый серый соединитель белый уголок 3×5.
 2. Используйте отверстия 1 и 3 длинного плеча, считая сверху.
 3. Короткие плечи находятся внизу и смотрят вперёд.
 
 **DE**
 
-1. Drücke von außen je einen weißen 3×5-Winkel auf die neuen Verbinder.
+1. Drücke von außen je einen weißen 3×5-Winkel auf die neuen grauen Verbinder.
 2. Nimm die Löcher 1 und 3 des langen Schenkels, von oben gezählt.
 3. Die kurzen Schenkel liegen unten und zeigen nach vorn.
 
@@ -855,25 +855,25 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **EN**
 
 1. Lower the arch over the EV3 with the sensor facing the scoop.
-2. Align the white feet with the top rows of side holes at the front.
+2. Align the short legs of the white angles with the top rows of side holes at the front.
 3. Hold the loose arch until the pins secure it in step 27.
 
 **NB**
 
-1. Senk buen over EV3-klossen med sensoren mot skuffen.
-2. Rett inn de hvite føttene mot de øverste radene med sidehull foran.
+1. Senk buen over EV3-en med sensoren mot skuffen.
+2. Rett inn de korte armene på de hvite vinklene mot de øverste radene med sidehull foran.
 3. Hold den løse buen til pinnene fester den i trinn 27.
 
 **RU**
 
 1. Опустите арку на EV3 датчиком к лапам.
-2. Совместите белые опоры с верхними рядами боковых отверстий спереди.
+2. Совместите короткие плечи белых уголков с верхними рядами боковых отверстий спереди.
 3. Придерживайте арку, пока не закрепите её штифтами на шаге 27.
 
 **DE**
 
-1. Senke den Bogen über den EV3-Stein, der Sensor zeigt zur Schaufel.
-2. Richte die weißen Füße an den oberen seitlichen Lochreihen vorn aus.
+1. Senke den Bogen über den EV3, der Sensor zeigt zur Schaufel.
+2. Richte die kurzen Schenkel der weißen Winkel an den oberen seitlichen Lochreihen vorn aus.
 3. Halte den losen Bogen, bis die Stifte ihn in Schritt 27 sichern.
 
 ### 27 / 32
@@ -887,26 +887,26 @@ Schiebe Dinge nur vorwärts und lenke sanft. Beim Rückwärtsfahren rutschen sie
 **EN**
 
 1. Push the red pins in from outside, split end first.
-2. Go through both end holes of each white foot into the EV3.
-3. Press until the collars touch the feet.
+2. Go through both end holes in each white angle’s short leg into the EV3.
+3. Press until the collars touch the white angles.
 
 **NB**
 
 1. Skyv de røde pinnene inn utenfra med den delte enden først.
-2. Før dem gjennom endehullene i hver hvit fot og inn i EV3-klossen.
-3. Trykk til kragene ligger mot føttene.
+2. Før dem gjennom endehullene i den korte armen på hver hvit vinkel og inn i EV3-en.
+3. Trykk til kragene ligger mot de hvite vinklene.
 
 **RU**
 
 1. Вставьте красные штифты снаружи разрезным концом вперёд.
-2. Проведите их через крайние отверстия белых опор в блок EV3.
-3. Нажмите до упора втулок в опоры.
+2. Проведите их через крайние отверстия коротких плеч белых уголков в EV3.
+3. Нажмите до упора буртиков в белые уголки.
 
 **DE**
 
 1. Schiebe die roten Stifte von außen ein, geschlitztes Ende zuerst.
-2. Führe sie durch beide äußeren Löcher jedes weißen Fußes in den EV3.
-3. Drücke, bis die Anschläge an den Füßen anliegen.
+2. Führe sie durch beide äußeren Löcher im kurzen Schenkel jedes weißen Winkels in den EV3.
+3. Drücke, bis die Anschläge an den weißen Winkeln anliegen.
 
 ### 28 / 32
 
@@ -1048,7 +1048,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Plug the 35 cm cable into the back of the sensor, latch up.
 2. Loop it above the wheel by the arch into port 4 from the front, latch up.
-3. Switch off and turn both wheels by hand. Keep all leads clear.
+3. Switch off and turn both wheels by hand. Keep all cables clear.
 
 The real cables are black. The colours show their routes.
 
@@ -1064,14 +1064,14 @@ Kablene er svarte. Fargene viser hvor kablene skal gå.
 
 1. Вставьте кабель 35 см сзади в датчик защёлкой вверх.
 2. Проведите его над колесом вдоль арки и вставьте спереди в порт 4 защёлкой вверх.
-3. Отключите питание и прокрутите оба колеса рукой. Провода не должны их касаться.
+3. Отключите питание и прокрутите оба колеса рукой. Кабели не должны их касаться.
 
 Все кабели чёрные. Цвета показывают, как их проложить.
 
 **DE**
 
 1. Stecke das 35-cm-Kabel hinten in den Sensor, Rastnase oben.
-2. Führe es über dem Rad am Bogen entlang, von vorn in Buchse 4, Rastnase oben.
+2. Führe es über dem Rad am Bogen entlang, von vorn in Anschluss 4, Rastnase oben.
 3. Schalte den Strom aus und drehe beide Räder von Hand. Die Kabel müssen frei bleiben.
 
 Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
@@ -1090,7 +1090,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **NB**
 
-1. Slå av EV3-klossen.
+1. Slå av EV3-en.
 2. Koble bare fra laderen.
 3. Be en hjelper støtte begge motorene hele tiden.
 
@@ -1113,25 +1113,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Hold the EV3 with the underside towards you.
-2. Pull the white 15L beam and ball support straight back.
+2. Pull the white 15L beam and ball holder straight back.
 3. Leave all six pins on the robot.
 
 **NB**
 
-1. Hold EV3-klossen med undersiden mot deg.
+1. Hold EV3-en med undersiden mot deg.
 2. Trekk den hvite 15L-bjelken med kuleholderen rett bakover.
 3. La alle seks pinnene sitte i roboten.
 
 **RU**
 
-1. Держите блок EV3 нижней стороной к себе.
-2. Стяните белую балку 15L с шаровой опорой прямо назад.
+1. Держите EV3 нижней стороной к себе.
+2. Стяните белую балку 15L с держателем шарика прямо назад.
 3. Оставьте все шесть штифтов на роботе.
 
 **DE**
 
 1. Halte den EV3 mit der Unterseite zu dir.
-2. Ziehe den weißen 15L-Balken mit der Kugelstütze gerade nach hinten ab.
+2. Ziehe den weißen 15L-Balken mit dem Kugelhalter gerade nach hinten ab.
 3. Lass alle sechs Stifte am Roboter.
 
 ### 2.3
@@ -1145,17 +1145,17 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **NB**
 
-1. Trekk begge grå vinkler rett ut fra undersiden av EV3-klossen.
+1. Trekk begge de grå vinkelklossene rett ut fra undersiden av EV3-en.
 2. La de svarte pinnene sitte.
 
 **RU**
 
-1. Снимите оба серых уголка, потянув их прямо от дна блока EV3.
+1. Снимите оба серых угловых соединителя, потянув их прямо от дна EV3.
 2. Оставьте в них чёрные штифты.
 
 **DE**
 
-1. Ziehe beide grauen Winkel gerade von der Unterseite des EV3 ab.
+1. Ziehe beide grauen Winkelverbinder gerade von der Unterseite des EV3 ab.
 2. Lass die schwarzen Stifte stecken.
 
 ### 2.4
@@ -1164,20 +1164,20 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Keep each motor, wheel and white bracket together.
-2. Slide each unit out three hole spacings (24 mm) without pulling the leads.
+1. Keep each motor, wheel and white angle together.
+2. Slide each unit out three hole spacings (24 mm) without pulling the cables.
 3. Leave the black pins in the side beams.
 
 **NB**
 
-1. Hold hver motor sammen med hjulet og den hvite vinkelbjelken.
+1. Hold hver motor sammen med hjulet og den hvite vinkelen.
 2. Trekk hver enhet ut tre hullavstander (24 mm) med slakke kabler.
 3. La de svarte pinnene sitte i sidebjelkene.
 
 **RU**
 
 1. Держите каждый мотор вместе с колесом и белым уголком.
-2. Сдвиньте каждый узел на три шага (24 мм), не натягивая кабели.
+2. Сдвиньте каждый узел наружу на три шага отверстий (24 мм), не натягивая кабели.
 3. Оставьте чёрные штифты в боковых балках.
 
 **DE**
@@ -1202,8 +1202,8 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **RU**
 
-1. Возьмитесь за оба серых блока под портами 1–4.
-2. Потяните обе лапы вместе прямо от дна блока.
+1. Возьмитесь за оба серых соединителя под портами 1–4.
+2. Потяните обе лапы вместе прямо от дна EV3.
 
 **DE**
 
@@ -1216,13 +1216,13 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Press both tabs towards the middle of the pack or AA lid.
+1. Press both tabs towards the middle of the rechargeable battery or AA lid.
 2. Lift that edge first.
 3. Pull towards the tabs to free the hooks.
 
 **NB**
 
-1. Trykk begge flikene inn mot midten av batteripakken eller AA-lokket.
+1. Trykk begge flikene inn mot midten av det oppladbare batteriet eller AA-lokket.
 2. Løft denne kanten først.
 3. Trekk mot flikene for å løsne krokene.
 
@@ -1244,25 +1244,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Use the charged pack or fit six fresh AAs as marked + and −.
-2. Hook in the pack or AA lid.
+1. Charge the rechargeable battery or fit six new AA batteries as marked + and −.
+2. Hook in the rechargeable battery or AA lid.
 3. Press the other edge until both tabs click.
 
 **NB**
 
-1. Bruk den oppladede pakken eller sett inn seks nye AA etter merkene + og −.
-2. Hekt på pakken eller AA-lokket.
+1. Lad det oppladbare batteriet, eller sett inn seks nye AA-batterier etter merkene + og −.
+2. Hekt inn det oppladbare batteriet eller AA-lokket.
 3. Trykk på motsatt kant til begge flikene klikker på plass.
 
 **RU**
 
-1. Установите заряженный аккумулятор или шесть новых батареек AA по меткам + и −.
+1. Зарядите аккумулятор или вставьте шесть новых батареек AA по меткам + и −.
 2. Зацепите крючки аккумулятора или крышки AA.
 3. Нажмите на другой край до щелчка обеих защёлок.
 
 **DE**
 
-1. Nimm den geladenen Akku oder setze sechs neue AA-Zellen passend zu + und − ein.
+1. Lade den Akku oder setze sechs neue AA-Batterien passend zu + und − ein.
 2. Hänge den Akku oder den AA-Deckel ein.
 3. Drücke auf die andere Kante, bis beide Laschen einrasten.
 
@@ -1274,25 +1274,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Refit the units in reverse order, starting with the scoop.
 2. Align all four grey pins under ports 1–4.
-3. Press both blocks in evenly.
+3. Press both grey blocks in evenly.
 
 **NB**
 
 1. Monter enhetene i motsatt rekkefølge med skuffen først.
 2. Rett inn alle fire grå pinner under portene 1–4.
-3. Trykk begge klossene jevnt inn.
+3. Trykk begge de grå klossene jevnt inn.
 
 **RU**
 
 1. Соберите узлы в обратном порядке, начиная с лап.
 2. Совместите четыре серых штифта с отверстиями под портами 1–4.
-3. Равномерно вдавите оба блока.
+3. Равномерно вдавите оба серых соединителя.
 
 **DE**
 
 1. Baue die Einheiten in umgekehrter Reihenfolge wieder an, die Schaufel zuerst.
 2. Richte alle vier grauen Stifte unter den Anschlüssen 1–4 aus.
-3. Drücke beide Verbinder gleichmäßig ein.
+3. Drücke beide grauen Verbinder gleichmäßig ein.
 
 ### 2.9
 
@@ -1301,13 +1301,13 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **EN**
 
 1. Point both motor sockets towards the rear.
-2. Press hole 2 from the top of each white bracket onto its black pin.
+2. Press hole 2 from the top of each white angle onto its black pin.
 3. Keep supporting both motors.
 
 **NB**
 
-1. La begge motorportene vende bakover.
-2. Trykk hver hvite vinkelbjelke på sin svarte pinne i hull 2 ovenfra.
+1. La begge motorkontaktene vende bakover.
+2. Trykk hver hvite vinkel på sin svarte pinne i hull 2 ovenfra.
 3. Fortsett å støtte begge motorene.
 
 **RU**
@@ -1318,7 +1318,7 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **DE**
 
-1. Richte beide Motorbuchsen nach hinten.
+1. Richte beide Motoranschlüsse nach hinten.
 2. Drücke jeden weißen Winkel mit Loch 2 von oben auf seinen schwarzen Stift.
 3. Stütze weiterhin beide Motoren.
 
@@ -1334,17 +1334,17 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 **NB**
 
 1. La de to svarte pinnene peke bakover.
-2. Trykk de grå vinkelstykkene inn i de fire hullene under portene A–D.
+2. Trykk de grå vinkelklossene inn i de fire hullene under portene A–D.
 
 **RU**
 
 1. Направьте два чёрных штифта назад.
-2. Вставьте серые уголки в четыре отверстия под портами A–D.
+2. Вставьте серые угловые соединители в четыре отверстия под портами A–D.
 
 **DE**
 
 1. Richte die zwei schwarzen Stifte nach hinten.
-2. Drücke die grauen Winkel in die vier Löcher unter den Anschlüssen A–D.
+2. Drücke die grauen Winkelverbinder in die vier Löcher unter den Anschlüssen A–D.
 
 ### 2.11
 
@@ -1352,27 +1352,27 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 **EN**
 
-1. Line up holes 5 and 11 of the white beam with the black pins.
-2. Guide the blue pins into the two end holes on each side.
-3. Press evenly with the ball towards the floor.
+1. Line up holes 5 and 11 of the white 15L beam with the black pins.
+2. Guide the long blue pins into the two end holes on each side.
+3. Press evenly with the steel ball towards the floor.
 
 **NB**
 
-1. Rett inn hull 5 og 11 i den hvite bjelken mot de svarte pinnene.
-2. Før de blå pinnene inn i de to ytterste hullene på hver side.
-3. Trykk jevnt med kulen vendt mot gulvet.
+1. Rett inn hull 5 og 11 i den hvite 15L-bjelken mot de svarte pinnene.
+2. Før de lange blå pinnene inn i de to ytterste hullene på hver side.
+3. Trykk jevnt med stålkulen vendt mot gulvet.
 
 **RU**
 
-1. Совместите отверстия 5 и 11 белой балки с чёрными штифтами.
-2. Введите синие штифты в два крайних отверстия с каждой стороны.
-3. Равномерно прижмите балку шаром к полу.
+1. Совместите отверстия 5 и 11 белой балки 15L с чёрными штифтами.
+2. Введите длинные синие штифты в два крайних отверстия с каждой стороны.
+3. Равномерно прижмите балку стальным шариком к полу.
 
 **DE**
 
-1. Richte Loch 5 und 11 des weißen Balkens auf die schwarzen Stifte aus.
-2. Führe die blauen Stifte an jeder Seite in die beiden äußeren Löcher.
-3. Drücke den Balken gleichmäßig an, die Kugel zeigt zum Boden.
+1. Richte Loch 5 und 11 des weißen 15L-Balkens auf die schwarzen Stifte aus.
+2. Führe die langen blauen Stifte an jeder Seite in die beiden äußeren Löcher.
+3. Drücke den Balken gleichmäßig an, die Stahlkugel zeigt zum Boden.
 
 ### 2.12
 
@@ -1382,25 +1382,25 @@ Die Kabel sind schwarz. Die Farben zeigen den Verlauf.
 
 1. Check that the rear beam and both motors sit firmly.
 2. Keep all cables clear of the wheels and floor.
-3. Turn both wheels and the ball by hand.
+3. Turn both wheels and the steel ball by hand.
 
 **NB**
 
-1. Sjekk at bakbjelken og begge motorene sitter fast.
+1. Sjekk at den bakre bjelken og begge motorene sitter fast.
 2. Hold alle kabler unna hjulene og gulvet.
-3. Drei begge hjulene og kulen for hånd.
+3. Drei begge hjulene og stålkulen for hånd.
 
 **RU**
 
 1. Проверьте крепление задней балки и обоих моторов.
 2. Отведите кабели от колёс и пола.
-3. Прокрутите оба колеса и шар рукой.
+3. Прокрутите оба колеса и стальной шарик рукой.
 
 **DE**
 
 1. Prüfe den festen Sitz des hinteren Balkens und beider Motoren.
 2. Halte alle Kabel von Rädern und Boden fern.
-3. Drehe beide Räder und die Kugel von Hand.
+3. Drehe beide Räder und die Stahlkugel von Hand.
 
 Model inspired by Fllcasts. Drawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)
 

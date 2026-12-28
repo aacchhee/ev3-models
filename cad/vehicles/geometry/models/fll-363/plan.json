@@ -73,10 +73,10 @@
       "Die beiden festen Arme können ein aufrecht stehendes Rad schieben. Der Sensor darüber erkennt hohe Hindernisse. Probiere einen Stapel ab 40 mm Höhe und unter 70 mm Breite. Ein flach liegender Reifen kann unter den Armen durchrutschen. Der Sensor blickt über niedrige Gegenstände hinweg. Lass beim Anhalten Platz für Arme und Ladung."
     ],
     "before_you_start": [
-      "Fit the charged EV3 battery pack. Keep six AA batteries as a backup.\nSeen from behind, connect the left motor to B and the right motor to C with 25 cm cables.\nConnect the ultrasonic sensor to port 4 with a 35 cm cable.",
-      "Sett inn den oppladede EV3-batteripakken. Seks AA-batterier er et alternativ.\nSett bakfra kobler du venstre motor til B og høyre motor til C med kabler på 25 cm.\nKoble ultralydsensoren til port 4 med en kabel på 35 cm.",
-      "Установите заряженный аккумулятор EV3. Запасной вариант — шесть батареек AA.\nЕсли смотреть сзади, подключите левый мотор к B, правый к C кабелями по 25 см.\nПодключите ультразвуковой датчик к порту 4 кабелем 35 см.",
-      "Setze den geladenen EV3-Akku ein. Als Ersatz eignen sich sechs AA-Batterien.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C. Nimm dafür zwei 25-cm-Kabel.\nSchließe den Ultraschallsensor mit einem 35-cm-Kabel an Anschluss 4 an."
+      "Charge the rechargeable battery and fit it. Keep six AA batteries as a backup.\nSeen from behind, connect the left motor to B and the right motor to C with 25 cm cables.\nConnect the ultrasonic sensor to port 4 with a 35 cm cable.",
+      "Lad det oppladbare batteriet, og sett det inn. Seks AA-batterier er et alternativ.\nSett bakfra kobler du venstre motor til B og høyre motor til C med kabler på 25 cm.\nKoble ultralydsensoren til port 4 med en kabel på 35 cm.",
+      "Зарядите аккумулятор и установите его. На замену подойдут шесть батареек AA.\nЕсли смотреть сзади, подключите левый мотор к B, правый к C кабелями по 25 см.\nПодключите ультразвуковой датчик к порту 4 кабелем 35 см.",
+      "Lade den Akku und setze ihn ein. Als Ersatz eignen sich sechs AA-Batterien.\nVerbinde von hinten gesehen den linken Motor mit B und den rechten mit C. Nimm dafür zwei 25-cm-Kabel.\nSchließe den Ultraschallsensor mit einem 35-cm-Kabel an Anschluss 4 an."
     ],
     "pictures": [
       "front.png",
@@ -324,23 +324,23 @@
       ],
       "text": [
         [
-          "Hook in the charged EV3 pack and press until it clicks.",
-          "For backup power, use six AA cells under the flat lid instead.",
+          "Charge the rechargeable battery, then hook it in until it clicks.",
+          "For backup power, use six AA batteries under the AA lid instead.",
           "Lay the EV3 screen up, with ports 1–4 facing forwards."
         ],
         [
-          "Hekt på den oppladede EV3-batteripakken og trykk til den klikker på plass.",
-          "Som reserve kan du bruke seks AA-batterier under det flate dekselet.",
-          "Legg EV3 med skjermen opp og portene 1–4 fremover."
+          "Lad det oppladbare batteriet, og hekt det inn til det klikker på plass.",
+          "Som reserve kan du bruke seks AA-batterier under AA-lokket.",
+          "Legg EV3-en med skjermen opp og portene 1–4 fremover."
         ],
         [
-          "Вставьте зацепы заряженного аккумулятора EV3 и нажмите до щелчка.",
-          "Запасной вариант — шесть батареек AA под плоской крышкой.",
+          "Зарядите аккумулятор, зацепите его и нажмите до щелчка.",
+          "На замену подойдут шесть батареек AA под крышкой AA.",
           "Положите EV3 экраном вверх, портами 1–4 вперёд."
         ],
         [
-          "Hänge den geladenen EV3-Akku ein und drücke ihn fest, bis er einrastet.",
-          "Als Ersatz passen sechs AA-Batterien unter den flachen Deckel.",
+          "Lade den Akku und hänge ihn ein, bis er einrastet.",
+          "Als Ersatz passen sechs AA-Batterien unter den AA-Deckel.",
           "Lege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 nach vorn hin."
         ]
       ],
@@ -451,22 +451,22 @@
       "text": [
         [
           "From outside, fit a black pin in hole 7 from the front of each beam.",
-          "Hang each angle by hole 2 from the top, short leg forward.",
+          "Hang each white angle by hole 2 from the top, short leg forward.",
           "The angles can swing until step 16."
         ],
         [
           "Sett en svart pinne utenfra i hull 7 forfra på hver bjelke.",
-          "Heng vinklene i hull 2 ovenfra med den korte armen fremover.",
+          "Heng de hvite vinklene i hull 2 ovenfra med den korte armen fremover.",
           "Vinklene kan svinge fram til trinn 16."
         ],
         [
           "Снаружи вставьте чёрный штифт в 7-е отверстие каждой балки спереди.",
-          "Подвесьте уголки за 2-е отверстие сверху коротким плечом вперёд.",
+          "Подвесьте белые уголки за 2-е отверстие сверху коротким плечом вперёд.",
           "До шага 16 уголки могут качаться."
         ],
         [
           "Stecke von außen je einen schwarzen Stift in Loch 7 von vorn.",
-          "Hänge die Winkel an Loch 2 von oben ein, kurzer Schenkel nach vorn.",
+          "Hänge die weißen Winkel an Loch 2 von oben ein, kurzer Schenkel nach vorn.",
           "Die Winkel können bis Schritt 16 schwenken."
         ]
       ],
@@ -583,12 +583,12 @@
           "Press a grey block into the end holes of each row from the battery side."
         ],
         [
-          "Hold EV3-klossen med batterisiden mot deg.",
+          "Hold EV3-en med batterisiden mot deg.",
           "Finn de to radene med tre hull under portene 1–4.",
           "Trykk en grå kloss inn i endehullene på hver rad fra batterisiden."
         ],
         [
-          "Поверните блок EV3 отсеком для батареек к себе.",
+          "Поверните EV3 отсеком для батареек к себе.",
           "Найдите два ряда по три отверстия под портами 1–4.",
           "Со стороны батареек вставьте серые соединители в крайние отверстия рядов."
         ],
@@ -644,7 +644,7 @@
           "Сверху вдавите красную ось 2L заподлицо через каждую вилку и балку."
         ],
         [
-          "Lege die Winkelbalken auf den Tisch, die kurzen Enden zueinander.",
+          "Lege die gebogenen Balken auf den Tisch, die kurzen Enden zueinander.",
           "Schiebe je eine Gabel auf das lange Ende, das Lochpaar nach innen.",
           "Drücke von oben je eine rote 2L-Achse bündig durch Gabel und Balken."
         ]
@@ -756,7 +756,7 @@
         ],
         [
           "Приподнимите лапы, чтобы добраться до отверстий снизу.",
-          "Снизу вставьте в концы коротких плеч синие штифты крестовым концом вперёд.",
+          "Снизу вставьте в концы коротких плеч синие осевые штифты крестовым концом вперёд.",
           "Снизу вставьте чёрный штифт в 3-е отверстие от каждого конца."
         ],
         [
@@ -860,22 +860,22 @@
       "refs": [],
       "text": [
         [
-          "Check now that the EV3 pack or six AAs are in place.",
+          "Check now that the rechargeable battery or six AA batteries are in place.",
           "Fit the scoop from the battery side, black arms first.",
           "Press hole 2 from each short tip onto the outer grey pin."
         ],
         [
-          "Sjekk nå at EV3-batteripakken eller seks AA-batterier er på plass.",
+          "Sjekk nå at det oppladbare batteriet eller seks AA-batterier er på plass.",
           "Før skuffen inn fra batterisiden med de svarte armene først.",
           "Trykk hull 2 fra hver korte spiss på den ytterste grå pinnen."
         ],
         [
-          "Проверьте, установлен ли аккумулятор EV3 или шесть батареек AA.",
+          "Проверьте, установлен ли аккумулятор или шесть батареек AA.",
           "Подведите лапы со стороны батареек чёрными балками вперёд.",
           "Наденьте 2-е отверстие от конца каждого короткого плеча на крайний серый штифт."
         ],
         [
-          "Prüfe jetzt, ob der EV3-Akku oder sechs AA-Batterien eingesetzt sind.",
+          "Prüfe jetzt, ob der Akku oder sechs AA-Batterien eingesetzt sind.",
           "Setze die Schaufel von der Batterieseite an, schwarze Arme zuerst.",
           "Drücke Loch 2 von jedem kurzen Ende auf den äußeren grauen Stift."
         ]
@@ -942,7 +942,7 @@
           "Support the loose motor backs until the beam holds them in step 16."
         ],
         [
-          "Snu EV3 med skjermen opp og rett de røde navene mot skuffen.",
+          "Snu EV3-en med skjermen opp og rett de røde navene mot skuffen.",
           "Skyv motorene på utenfra med endehullene i de øvre festene.",
           "Støtt de løse motorendene bak til bjelken holder dem i trinn 16."
         ],
@@ -1004,7 +1004,7 @@
         ],
         [
           "Найдите два ряда по три отверстия под портами A–D.",
-          "Снизу вставьте по серому уголку в крайние отверстия каждого ряда.",
+          "Снизу вставьте по серому угловому соединителю в крайние отверстия каждого ряда.",
           "Два свободных штифта направьте к ближайшему мотору."
         ],
         [
@@ -1046,10 +1046,10 @@
           "Trykk en svart pinne bakfra inn i det nederste hullet på hver grå vinkelkloss."
         ],
         [
-          "Вставьте сзади чёрный штифт в нижнее отверстие каждого серого уголка."
+          "Вставьте сзади чёрный штифт в нижнее отверстие каждого серого углового соединителя."
         ],
         [
-          "Stecke von hinten je einen schwarzen Stift ins unterste Loch der Winkel."
+          "Stecke von hinten einen schwarzen Stift ins unterste Loch jedes grauen Winkelverbinders."
         ]
       ],
       "eye": [
@@ -1093,7 +1093,7 @@
           "Вставьте длинные синие штифты сзади коротким концом вперёд."
         ],
         [
-          "Suche unter jeder Motorbuchse das innere und das mittlere Loch.",
+          "Suche unter jedem Motoranschluss das innere und das mittlere Loch.",
           "Stecke die langen blauen Stifte von hinten ein, kurzes Ende zuerst."
         ]
       ],
@@ -1126,19 +1126,19 @@
       ],
       "text": [
         [
-          "Slide the red 3L beams onto the blue pins from behind.",
+          "Slide the red 3L beams onto the long blue pins from behind.",
           "Push up to the motors, leaving the inner holes free."
         ],
         [
-          "Skyv de røde 3L-bjelkene på de blå pinnene bakfra.",
+          "Skyv de røde 3L-bjelkene på de lange blå pinnene bakfra.",
           "Skyv dem helt inn til motorene med de innerste hullene frie."
         ],
         [
-          "Сзади наденьте красные балки 3L на синие штифты.",
+          "Сзади наденьте красные балки 3L на длинные синие штифты.",
           "Сдвиньте балки до моторов, оставив внутренние отверстия свободными."
         ],
         [
-          "Schiebe die roten 3L-Balken von hinten auf die blauen Stifte.",
+          "Schiebe die roten 3L-Balken von hinten auf die langen blauen Stifte.",
           "Schiebe sie bis an die Motoren und lass die inneren Löcher frei."
         ]
       ],
@@ -1169,22 +1169,22 @@
       "text": [
         [
           "From behind, line up holes 5 and 11 of the white 15L beam with the black pins.",
-          "Match the two holes at each end to the blue pins.",
+          "Match the two holes at each end to the long blue pins.",
           "Press evenly onto all six pins to secure the motors."
         ],
         [
           "Hold den hvite 15L-bjelken bakfra med hull 5 og 11 mot de svarte pinnene.",
-          "Rett inn de to hullene i hver ende mot de blå pinnene.",
+          "Rett inn de to hullene i hver ende mot de lange blå pinnene.",
           "Trykk jevnt på alle seks pinnene for å feste motorene."
         ],
         [
           "Подведите белую балку 15L сзади отверстиями 5 и 11 к чёрным штифтам.",
-          "Совместите два отверстия на каждом конце с синими штифтами.",
+          "Совместите два отверстия на каждом конце с длинными синими штифтами.",
           "Равномерно прижмите балку ко всем шести штифтам, чтобы закрепить моторы."
         ],
         [
           "Richte Loch 5 und 11 des weißen 15L-Balkens von hinten auf die schwarzen Stifte aus.",
-          "Richte die beiden Löcher an jedem Ende auf die blauen Stifte aus.",
+          "Richte die beiden Löcher an jedem Ende auf die langen blauen Stifte aus.",
           "Drücke den Balken gleichmäßig auf alle sechs Stifte, um die Motoren zu sichern."
         ]
       ],
@@ -1227,7 +1227,7 @@
         ],
         [
           "Считайте от каждого конца задней балки 15L.",
-          "Сзади вставьте в отверстие 4 синий штифт круглым концом вперёд.",
+          "Сзади вставьте в отверстие 4 синий осевой штифт круглым концом вперёд.",
           "Сзади вставьте чёрный штифт в отверстие 6."
         ],
         [
@@ -1322,7 +1322,7 @@
         ],
         [
           "Вставьте сзади два чёрных штифта в самые нижние отверстия красных уголков.",
-          "Сзади наденьте держатель шара отверстием вниз."
+          "Сзади наденьте держатель шарика отверстием вниз."
         ],
         [
           "Drücke von hinten zwei schwarze Stifte in die untersten Löcher der roten Winkel.",
@@ -1482,22 +1482,22 @@
         [
           "Hold the sensor with its eyes towards you.",
           "Slide its tab onto both pins from the left.",
-          "Press the second angle on from the left, long leg down at the back."
+          "Press the second grey angle on from the left, long leg down at the back."
         ],
         [
           "Hold sensoren med øynene mot deg.",
           "Skyv festet inn på begge pinnene fra venstre.",
-          "Trykk den andre vinkelen på fra venstre med den lange armen ned bak."
+          "Trykk den andre grå vinkelen på fra venstre med den lange armen ned bak."
         ],
         [
           "Поверните датчик глазами к себе.",
           "Слева наденьте его крепление на оба штифта.",
-          "Слева наденьте второй уголок длинным плечом вниз позади датчика."
+          "Слева наденьте второй серый уголок длинным плечом вниз позади датчика."
         ],
         [
           "Halte den Sensor mit den Augen zu dir.",
           "Schiebe seine Lasche von links auf beide Stifte.",
-          "Drücke den zweiten Winkel von links auf, langer Schenkel hinten nach unten."
+          "Drücke den zweiten grauen Winkel von links auf, langer Schenkel hinten nach unten."
         ]
       ],
       "eye": [
@@ -1689,22 +1689,22 @@
       ],
       "text": [
         [
-          "Press a white 3×5 angle onto each new block from outside.",
+          "Press a white 3×5 angle onto each new grey block from outside.",
           "Use holes 1 and 3 of the long leg, counted from the top.",
           "The short legs are at the bottom and point forward."
         ],
         [
-          "Trykk en hvit 3×5-vinkel utenfra på hver ny kloss.",
+          "Trykk en hvit 3×5-vinkel utenfra på hver ny grå kloss.",
           "Bruk hull 1 og 3 i den lange armen, telt ovenfra.",
           "De korte armene er nederst og peker fremover."
         ],
         [
-          "Снаружи наденьте на каждый новый соединитель белый уголок 3×5.",
+          "Снаружи наденьте на каждый новый серый соединитель белый уголок 3×5.",
           "Используйте отверстия 1 и 3 длинного плеча, считая сверху.",
           "Короткие плечи находятся внизу и смотрят вперёд."
         ],
         [
-          "Drücke von außen je einen weißen 3×5-Winkel auf die neuen Verbinder.",
+          "Drücke von außen je einen weißen 3×5-Winkel auf die neuen grauen Verbinder.",
           "Nimm die Löcher 1 und 3 des langen Schenkels, von oben gezählt.",
           "Die kurzen Schenkel liegen unten und zeigen nach vorn."
         ]
@@ -1756,22 +1756,22 @@
       "text": [
         [
           "Lower the arch over the EV3 with the sensor facing the scoop.",
-          "Align the white feet with the top rows of side holes at the front.",
+          "Align the short legs of the white angles with the top rows of side holes at the front.",
           "Hold the loose arch until the pins secure it in step 27."
         ],
         [
-          "Senk buen over EV3-klossen med sensoren mot skuffen.",
-          "Rett inn de hvite føttene mot de øverste radene med sidehull foran.",
+          "Senk buen over EV3-en med sensoren mot skuffen.",
+          "Rett inn de korte armene på de hvite vinklene mot de øverste radene med sidehull foran.",
           "Hold den løse buen til pinnene fester den i trinn 27."
         ],
         [
           "Опустите арку на EV3 датчиком к лапам.",
-          "Совместите белые опоры с верхними рядами боковых отверстий спереди.",
+          "Совместите короткие плечи белых уголков с верхними рядами боковых отверстий спереди.",
           "Придерживайте арку, пока не закрепите её штифтами на шаге 27."
         ],
         [
-          "Senke den Bogen über den EV3-Stein, der Sensor zeigt zur Schaufel.",
-          "Richte die weißen Füße an den oberen seitlichen Lochreihen vorn aus.",
+          "Senke den Bogen über den EV3, der Sensor zeigt zur Schaufel.",
+          "Richte die kurzen Schenkel der weißen Winkel an den oberen seitlichen Lochreihen vorn aus.",
           "Halte den losen Bogen, bis die Stifte ihn in Schritt 27 sichern."
         ]
       ],
@@ -1857,23 +1857,23 @@
       "text": [
         [
           "Push the red pins in from outside, split end first.",
-          "Go through both end holes of each white foot into the EV3.",
-          "Press until the collars touch the feet."
+          "Go through both end holes in each white angle’s short leg into the EV3.",
+          "Press until the collars touch the white angles."
         ],
         [
           "Skyv de røde pinnene inn utenfra med den delte enden først.",
-          "Før dem gjennom endehullene i hver hvit fot og inn i EV3-klossen.",
-          "Trykk til kragene ligger mot føttene."
+          "Før dem gjennom endehullene i den korte armen på hver hvit vinkel og inn i EV3-en.",
+          "Trykk til kragene ligger mot de hvite vinklene."
         ],
         [
           "Вставьте красные штифты снаружи разрезным концом вперёд.",
-          "Проведите их через крайние отверстия белых опор в блок EV3.",
-          "Нажмите до упора втулок в опоры."
+          "Проведите их через крайние отверстия коротких плеч белых уголков в EV3.",
+          "Нажмите до упора буртиков в белые уголки."
         ],
         [
           "Schiebe die roten Stifte von außen ein, geschlitztes Ende zuerst.",
-          "Führe sie durch beide äußeren Löcher jedes weißen Fußes in den EV3.",
-          "Drücke, bis die Anschläge an den Füßen anliegen."
+          "Führe sie durch beide äußeren Löcher im kurzen Schenkel jedes weißen Winkels in den EV3.",
+          "Drücke, bis die Anschläge an den weißen Winkeln anliegen."
         ]
       ],
       "eye": [
@@ -2185,7 +2185,7 @@
         [
           "Plug the 35 cm cable into the back of the sensor, latch up.",
           "Loop it above the wheel by the arch into port 4 from the front, latch up.",
-          "Switch off and turn both wheels by hand. Keep all leads clear."
+          "Switch off and turn both wheels by hand. Keep all cables clear."
         ],
         [
           "Sett kabelen på 35 cm inn bak på sensoren med låseklipsen opp.",
@@ -2195,11 +2195,11 @@
         [
           "Вставьте кабель 35 см сзади в датчик защёлкой вверх.",
           "Проведите его над колесом вдоль арки и вставьте спереди в порт 4 защёлкой вверх.",
-          "Отключите питание и прокрутите оба колеса рукой. Провода не должны их касаться."
+          "Отключите питание и прокрутите оба колеса рукой. Кабели не должны их касаться."
         ],
         [
           "Stecke das 35-cm-Kabel hinten in den Sensor, Rastnase oben.",
-          "Führe es über dem Rad am Bogen entlang, von vorn in Buchse 4, Rastnase oben.",
+          "Führe es über dem Rad am Bogen entlang, von vorn in Anschluss 4, Rastnase oben.",
           "Schalte den Strom aus und drehe beide Räder von Hand. Die Kabel müssen frei bleiben."
         ]
       ],
