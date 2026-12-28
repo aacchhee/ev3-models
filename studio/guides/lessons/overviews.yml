@@ -135,7 +135,7 @@ driving-base:
   - ["The attachments come off again, so you can try the next one.","Tilbehøret kan tas av igjen, så du kan prøve det neste.","Насадки легко снять и попробовать следующую.","Die Anbauteile gehen wieder ab, und du probierst das nächste."]
 puppy:
   - ["It stands up and sits down on motorised legs.","Den reiser seg og setter seg på bein med motorer.","Он встаёт и садится: в лапах работают моторы.","Er steht auf und setzt sich auf motorisierte Beine."]
-  - ["Press the touch sensor to pat it.","Trykk på berøringssensoren for å klappe den.","Нажмите на датчик касания, чтобы его погладить.","Drücke den Tastsensor, um ihn zu streicheln."]
+  - ["Press the touch sensor to pat it.","Trykk på trykksensoren for å klappe den.","Нажмите на датчик касания, чтобы его погладить.","Drücke den Berührungssensor, um ihn zu streicheln."]
   - ["Feed it coloured bricks. The colour sensor recognises them.","Mat den med fargede klosser. Fargesensoren kjenner dem igjen.","Кормите его цветными кубиками, датчик цвета их узнаёт.","Füttere ihn mit bunten Steinen. Der Farbsensor erkennt sie."]
 wytch3:
   - ["A witch on a broom rides on two tracks.","En heks på sopelime kjører på to belter.","Ведьма на метле едет на двух гусеницах.","Eine Hexe auf dem Besen fährt auf zwei Ketten."]
