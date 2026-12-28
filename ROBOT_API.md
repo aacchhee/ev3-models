@@ -118,9 +118,10 @@ calls `stop_all()` before reporting its result.
   speed on a differential chassis, with time, motor degrees or rotations.
   `drive_straight` and `drive_turn` use the effective wheel diameter.
   A signed `gear_ratio` is motor revolutions per forward wheel revolution.
-  The default is 1 except Triple Torque at +3 and Wytch3 at -1, whose
-  motors drive backwards on positive power. Frankenstein and Strange
-  Bot additionally reverse the left shaft for body-relative commands.
+  The default is 1, with +3 for Triple Torque and -1 for Wytch3 and for
+  Upright Rover, one core set, whose motors drive backwards on positive
+  power. Frankenstein and Strange Bot additionally reverse the left shaft
+  for body-relative commands.
   On tracks use an effective rolling diameter and measure turn slip.
 - Ready-made wheel moves and `mission()` use the sign of the configured
   gearing, including remote control, steering and sensor-triggered moves.

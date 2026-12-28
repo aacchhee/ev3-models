@@ -1,0 +1,90 @@
+{
+  "power": [
+    "Prefer the rechargeable pack. To charge it in place, switch off the EV3, rest the rover on its motors and plug in below ports 1–4. To change six backup AAs, move both motors and wheels back together.",
+    "Bruk helst det oppladbare batteriet. Lad det på roveren ved å slå av EV3-en, legge roveren på motorene og koble til laderen under portene 1–4. Flytt motorer og hjul bakover samlet for å bytte de seks AA-batteriene.",
+    "Лучше использовать аккумулятор. Чтобы зарядить его на ровере, выключите EV3, положите ровер на моторы и подключите зарядное устройство под портами 1–4. Для замены шести запасных батареек AA отодвиньте оба мотора с колёсами назад.",
+    "Nimm am besten den Akku. Um ihn am Rover zu laden, schalte den EV3 aus, lege den Rover auf die Motoren und schließe das Ladegerät unter den Anschlüssen 1–4 an. Schiebe zum Wechsel der sechs AA-Batterien beide Motoren samt Rädern zurück."
+  ],
+  "steps": [
+    {
+      "id": "support-rover",
+      "image": "battery/1.webp",
+      "text": [
+        "Switch off the EV3 and unplug the charger.\nSupport the rover upright with the motors facing you.\nLeave all three leads plugged in and the motor loops loose.",
+        "Slå av EV3-en og trekk ut laderen.\nStøtt roveren oppreist med motorene mot deg.\nLa alle tre kablene sitte i, med løse buer over motorene.",
+        "Выключите EV3 и отсоедините зарядное устройство.\nПодоприте ровер в вертикальном положении моторами к себе.\nОставьте все три кабеля подключёнными, с запасом над моторами.",
+        "Schalte den EV3 aus und ziehe das Ladegerät ab.\nStütze den Rover aufrecht mit den Motoren zu dir ab.\nLass alle drei Kabel eingesteckt und die Motorkabel locker."
+      ]
+    },
+    {
+      "id": "slide-left",
+      "image": "battery/2.webp",
+      "text": [
+        "Hold the EV3 steady from behind.\nSlide both motors, wheels and the left grey L beam together 1½ studs left.\nLeave the right grey L beam on the EV3.",
+        "Hold EV3-en stødig bakfra.\nSkyv begge motorene, hjulene og den venstre grå L-bjelken samlet 1½ knott mot venstre.\nLa den høyre grå L-bjelken sitte på EV3-en.",
+        "Глядя сзади, придерживайте EV3.\nСдвиньте оба мотора, колёса и левую серую Г-образную балку вместе на 1½ модуля влево.\nОставьте правую серую Г-образную балку на EV3.",
+        "Halte den EV3 von hinten fest.\nSchiebe beide Motoren samt Rädern und linkem grauem L-Balken 1½ Noppen nach links.\nLass den rechten grauen L-Balken am EV3."
+      ]
+    },
+    {
+      "id": "roll-back",
+      "image": "battery/3.webp",
+      "text": [
+        "Leave two pins on the left white beam and two on the right motor.\nOnce clear, roll both motors together 12 studs straight back (9.6 cm).\nSupport both halves and keep the leads loose.",
+        "La to pinner sitte på venstre hvite bjelke og to på høyre motor.\nNår pinnene er fri, rull motorene samlet 12 knotter rett bakover (9,6 cm).\nStøtt begge delene og hold kablene løse.",
+        "Оставьте по два штифта на левой белой балке и на правом моторе.\nКогда штифты выйдут, откатите оба мотора прямо назад на 12 модулей (9,6 см).\nПодоприте обе части и не натягивайте кабели.",
+        "Lass je zwei Stifte am linken weißen Balken und am rechten Motor.\nSind die Stifte frei, rolle beide Motoren zusammen 12 Noppen gerade zurück (9,6 cm).\nStütze beide Teile ab und lass die Kabel locker."
+      ]
+    },
+    {
+      "id": "release-back",
+      "image": "battery/4.webp",
+      "text": [
+        "Press both left tabs on the pack or flat lid inwards.\nLift the left edge and unhook the right.\nRemove any old AA cells.",
+        "Trykk inn begge klipsene til venstre på batteripakken eller lokket.\nLøft venstre kant og hekt av høyre side.\nTa ut eventuelle gamle AA-batterier.",
+        "Нажмите обе защёлки слева на аккумуляторе или крышке.\nПриподнимите левый край и выведите крючки справа из пазов.\nВыньте старые батарейки AA, если они есть.",
+        "Drücke beide linken Laschen am Akku oder Deckel nach innen.\nHebe die linke Kante an und hake die rechte aus.\nNimm alte AA-Batterien heraus, falls vorhanden."
+      ]
+    },
+    {
+      "id": "fit-power",
+      "image": "battery/5.webp",
+      "text": [
+        "Use the charged pack with an empty tray.\nOr fit six new matching AAs by the + and − marks and use the flat lid.\nHook in the right edge, then press left until both tabs click.",
+        "Bruk den oppladede batteripakken med tomt batterirom.\nEller sett inn seks nye, like AA-batterier etter + og − og bruk det flate lokket.\nHekt på høyre kant og trykk til venstre til begge klipsene klikker.",
+        "Для заряженного аккумулятора оставьте отсек пустым.\nИли вставьте шесть одинаковых новых батареек AA по меткам + и − и возьмите плоскую крышку.\nЗацепите правый край и нажмите слева до щелчка обеих защёлок.",
+        "Nutze den geladenen Akku bei leerem Fach.\nOder setze sechs neue, gleiche AA-Batterien nach + und − ein und nimm den flachen Deckel.\nHake den rechten Rand ein und drücke links, bis beide Laschen einrasten."
+      ]
+    },
+    {
+      "id": "roll-forward",
+      "image": "battery/6.webp",
+      "text": [
+        "Put everything back in reverse order.\nRoll the motors up to the EV3, still 1½ studs to the left.\nKeep the leads clear.",
+        "Sett alt tilbake i motsatt rekkefølge.\nRull motorene tilbake til EV3-en, fortsatt 1½ knott til venstre.\nHold kablene unna.",
+        "Соберите всё в обратном порядке.\nПодкатите моторы к EV3, сохраняя сдвиг на 1½ модуля влево.\nНе зажмите кабели.",
+        "Baue alles in umgekehrter Reihenfolge zusammen.\nRolle die Motoren zum EV3, noch 1½ Noppen nach links versetzt.\nHalte die Kabel frei."
+      ]
+    },
+    {
+      "id": "slide-right",
+      "image": "battery/7.webp",
+      "text": [
+        "On the left, line up the grey arm with both white beam pins.\nOn the right, line up both motor pins with the green rings.\nFrom behind, slide the motors right until all four pins click in.",
+        "Rett inn venstre grå arm mot begge pinnene på den hvite bjelken.\nRett begge motorpinnene til høyre mot de grønne ringene.\nSett bakfra, skyv motorene mot høyre til alle fire pinnene klikker på plass.",
+        "Слева совместите серое плечо с двумя штифтами белой балки.\nСправа совместите оба штифта мотора с зелёными кольцами.\nГлядя сзади, сдвиньте моторы вправо до щелчка всех четырёх штифтов.",
+        "Richte links den grauen Arm auf beide Stifte am weißen Balken aus.\nRichte rechts beide Motorstifte auf die grünen Ringe aus.\nSchiebe von hinten gesehen die Motoren nach rechts, bis alle vier Stifte einrasten."
+      ]
+    },
+    {
+      "id": "check-leads",
+      "image": "battery/8.webp",
+      "text": [
+        "Check from behind that B goes left, C right and 4 to the sensor.\nKeep the leads clear of wheels and floor.\nTurn both wheels by hand to check for rubbing.",
+        "Sjekk bakfra at B går til venstre motor, C til høyre og 4 til sensoren.\nHold kablene unna hjul og gulv.\nDrei begge hjulene for hånd og sjekk at ingenting subber.",
+        "Проверьте сзади, что B идёт к левому мотору, C к правому, а 4 к датчику.\nКабели не должны касаться колёс и пола.\nПрокрутите оба колеса рукой и проверьте, нет ли трения.",
+        "Prüfe von hinten, ob B zum linken Motor führt, C zum rechten und 4 zum Sensor.\nHalte die Kabel von Rädern und Boden fern.\nDrehe beide Räder von Hand und prüfe, ob etwas schleift."
+      ]
+    }
+  ]
+}

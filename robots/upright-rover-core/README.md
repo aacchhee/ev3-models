@@ -1,8 +1,20 @@
 # Upright Rover, one core set
 
-Work in progress
+Illustrated
+
+[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)
 
 [LDraw model](../../cad/variants/upright-rover-core/model.ldr)
+
+[Step plan](../../cad/variants/upright-rover-core/plan.json) · [Editing instructions](../../STEP-PLANS.md)
+
+[Python example, simulation and changing ports](PYTHON.md)
+
+Source · Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/377-space-explorer-lego-mindstorms-robot-for-exploring-the-space)
+
+[Python profiles](profile.json) · `upright-rover-core`
+
+[Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bupright-rover-core%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/upright-rover-core)
 
 [Step descriptions and parts](guide/model.json)
 
@@ -40,3 +52,14 @@ Work in progress
 [Step 30](guide/30.webp)
 [Step 31](guide/31.webp)
 [Step 32](guide/32.webp)
+
+## Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln
+
+[2.1](guide/33.webp)
+[2.2](guide/34.webp)
+[2.3](guide/35.webp)
+[2.4](guide/36.webp)
+[2.5](guide/37.webp)
+[2.6](guide/38.webp)
+[2.7](guide/39.webp)
+[2.8](guide/40.webp)

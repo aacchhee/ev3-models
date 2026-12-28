@@ -112,7 +112,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Twin-track Sled](robots/twin-track-sled) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-433/model.ldr) |
 | [Twin-track Sled, one core set](robots/twin-track-sled-core) | Work in progress | [LDraw](cad/variants/twin-track-sled-core/model.ldr) |
 | [Upright Rover](robots/upright-rover) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-377/model.ldr) |
-| [Upright Rover, one core set](robots/upright-rover-core) | Work in progress | [LDraw](cad/variants/upright-rover-core/model.ldr) |
+| [Upright Rover, one core set](robots/upright-rover-core) | Illustrated | [LDraw](cad/variants/upright-rover-core/model.ldr) |
 | [Volume Meter](robots/volume-meter) | Work in progress | [LDraw](cad/machines/geometry/models/fll-761/model.ldr) |
 | [WACK3M](robots/wack3m) | Red · incomplete steps | [LDraw](cad/bonus/geometry/models/wack3m/model.ldr) |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |

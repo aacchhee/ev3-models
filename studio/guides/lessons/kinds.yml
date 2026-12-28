@@ -2,7 +2,7 @@
 drive:
   name: [Driving robots, Kjøreroboter, Роботы на колёсах, Fahrroboter]
   cover: enterprise
-  robots: [driving-base, droidbot-2, cor3, droidbot-jr, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot, nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r]
+  robots: [driving-base, droidbot-2, cor3, droidbot-jr, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot, nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r, upright-rover-core]
 cars:
   name: [Cars and tracks, Biler og belter, Машины и гусеницы, Autos und Ketten]
   cover: rac3r
