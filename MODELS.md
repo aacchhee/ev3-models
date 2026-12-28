@@ -128,9 +128,10 @@ The [five lessons](examples/core.py) use these starting assumptions.
   continuous wheel feedback and fast motor updates. Normal lessons wait
   for motor actions to finish before reading sensors again.
 - **[Puppy](https://pybricks.com/ev3-micropython/examples/puppy.html).**
-  The short gestures assume a lying puppy with a raised head. The nod
-  converts five head degrees through the 72-to-1 gearing. No hard-stop
-  homing, speech, or full behavior simulation is attempted.
+  The short gestures assume a sitting puppy with a raised head, as in the last
+  two steps of its guide. The nod converts five head degrees through the
+  72-to-1 gearing. No hard-stop homing, speech, or full behavior simulation
+  is attempted.
 - **[Robot Arm H25](https://pybricks.com/ev3-micropython/examples/robot_arm.html).**
   With motor power off, set the empty gripper to the open pose with both
   crank pin pairs horizontal, set the links level with the yellow rings facing the colour sensor,

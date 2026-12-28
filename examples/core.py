@@ -21,7 +21,7 @@ def color_sorter(robot):
 
 @brick_lesson(robot=Puppy, max_iterations=10)
 def puppy(robot):
-    """One gesture per touch or new color. Start lying down with the head raised."""
+    """One gesture per touch or new color. Start sitting with the head raised."""
     last_touch = 0
     last_color = 0
     tick = 0

@@ -222,7 +222,7 @@ class Puppy(Robot):
 
     @command
     def stretch(self):
-        """Start lying down. Raise both legs a little and return."""
+        """Start sitting. Raise both legs a little and return."""
         self.drive(degrees=25, speed=-15)
         self.wait(0.3)
         self.drive(degrees=25, speed=15)
