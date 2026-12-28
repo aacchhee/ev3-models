@@ -44,7 +44,7 @@ Give the plan a local `source` filename, optional `additionalSources`, and an or
 | `pull`, `fixed` | Each pull pairs a list of IDs with an exploded-view offset in LDraw units. A zero vector leaves the group in place. A stationary new part used as a support can be listed in `fixed`. |
 | `eye`, `arrows`, `detail` | Camera direction, any explicit insertion arrows and a detail when needed. Use [rules 2.4–2.9](BUILDING-GUIDE-RULES.md#2-drawings) for the marks, depth and optional end view. |
 | `text` | Four lists of short actions in English, Norwegian Bokmål, Russian and German, in that order. Keep each translation beside the same action. |
-| `optional`, `routes`, `tags` | Reader option, named cables shown in this view and their labels. Check each option independently and in combination where supported. |
+| `optional`, `routes`, `fixedRoutes`, `tags` | Reader option, named cables shown in this view, those of them to fade because they stay as they are, and labels. Check each option independently and in combination where supported. |
 
 The named step is the point of reference for the entire revision. The array order supplies the current display number. Look up the ID in the plan to check what changes. Use the part IDs in the LDraw file to check where those pieces finish.
 
