@@ -6,7 +6,7 @@
 
 **EN** · A witch rides a motor broom on tracks. Start with loose pieces and build the chassis first, then the broom and the rider. Every joint has its own drawing.
 
-Home Set 31313 · 6 AA batteries · The infrared beacon with 2 AAA batteries, to steer the witch. The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye. Slide it on until it touches the red block. It then holds on 4 mm of the axle, like a half bush. We have not built this.
+Home Set 31313 · Rechargeable EV3 battery (95656, not in set 31313) or 6 AA batteries · The infrared beacon with 2 AAA batteries, to steer the witch. The figure uses 12 yellow half bushes (32123), the set has 11. Use a red bush for one eye. Slide it on until it touches the red block. It then holds on 4 mm of the axle, like a half bush. We have not built this.
 
 Earlier parts are pale and new parts have their full colour. A green circle marks a round hole and a green cross a cross-shaped hole. A green frame shows the same step from another side. The cables of the set are black. Their colours in the drawings tell the routes apart.
 
@@ -14,7 +14,7 @@ Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R c
 
 **NB** · En heks rir på en motorkost på belter. Begynn med løse deler. Bygg først understellet, så kosten og rytteren. Hver kobling har sin egen tegning.
 
-Home-sett 31313 · 6 AA-batterier · Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa. Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye. Skyv den inn til den berører den røde blokken. Da sitter den på 4 mm av akselen, som en halvbøssing. Vi har ikke bygd dette.
+Home-sett 31313 · Oppladbart EV3-batteri (95656, følger ikke med sett 31313) eller 6 AA-batterier · Fjernkontrollen (IR) med 2 AAA-batterier, til å styre heksa. Figuren har 12 gule halvbøssinger (32123), settet har 11. Bruk en rød bøssing til ett øye. Skyv den inn til den berører den røde blokken. Da sitter den på 4 mm av akselen, som en halvbøssing. Vi har ikke bygd dette.
 
 Tidligere deler er bleke, nye deler har full farge. En grønn sirkel viser et rundt hull og et grønt kryss et krysshull. En grønn ramme viser samme trinn fra en annen side. Kablene i settet er svarte. Fargene på tegningene skiller bare kablene fra hverandre.
 
@@ -22,7 +22,7 @@ Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-u
 
 **RU** · Ведьма летит на моторной метле с гусеницами. Начните с отдельных деталей. Сначала соберите шасси, затем метлу и фигурку. У каждого соединения есть свой рисунок.
 
-Домашний набор 31313 · 6 батареек AA · ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой. В модели 12 жёлтых полувтулок (32123), а в наборе 11. Для одного глаза возьмите красную втулку. Наденьте её до упора в красный блок. Она держится на 4 мм оси, как и полувтулка. Мы это ещё не собирали.
+Домашний набор 31313 · Аккумулятор EV3 (95656, в набор 31313 не входит) или 6 батареек AA · ИК-маяк с 2 батарейками AAA, чтобы управлять ведьмой. В модели 12 жёлтых полувтулок (32123), а в наборе 11. Для одного глаза возьмите красную втулку. Наденьте её до упора в красный блок. Она держится на 4 мм оси, как и полувтулка. Мы это ещё не собирали.
 
 Установленные детали бледные, новые цветные. Зелёный круг отмечает круглое отверстие, зелёный крест — крестовое. В зелёной рамке тот же шаг с другой стороны. Все кабели в наборе чёрные. Цвета на рисунках помогают их различать.
 
@@ -30,7 +30,7 @@ Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R-u
 
 **DE** · Eine Hexe reitet auf einem Motorbesen mit Ketten. Beginne mit losen Teilen. Baue zuerst das Fahrgestell, dann den Besen und die Reiterin. Jede Verbindung hat eine eigene Zeichnung.
 
-Home-Set 31313 · 6 AA-Batterien · Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern. Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge eine rote Buchse. Schiebe sie bis an den roten Block. Sie sitzt dann auf 4 mm der Achse, wie eine Halbbuchse. Wir haben das nicht gebaut.
+Home-Set 31313 · EV3-Akku (95656, nicht im Set 31313) oder 6 AA-Batterien · Die Infrarot-Fernsteuerung mit 2 AAA-Batterien, um die Hexe zu steuern. Das Modell braucht 12 gelbe Halbbuchsen (32123), das Set hat 11. Nimm für ein Auge eine rote Buchse. Schiebe sie bis an den roten Block. Sie sitzt dann auf 4 mm der Achse, wie eine Halbbuchse. Wir haben das nicht gebaut.
 
 Bereits verbaute Teile sind blass, neue Teile kräftig gezeichnet. Ein grüner Kreis zeigt ein rundes Loch, ein grünes Kreuz ein Kreuzloch. Ein grüner Rahmen zeigt denselben Schritt von einer anderen Seite. Die Kabel im Set sind schwarz. Die Farben in den Zeichnungen unterscheiden nur die Kabel.
 
@@ -238,23 +238,27 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ![9 · brick-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-brick-pins.png)
 
-4 × `2780-0`
+4 × `6558-1` · 2 × `32316-0`
 
 **EN**
 
-1. Set four black pins upright in the grey connectors.
+1. Set four long blue pins upright in the grey connectors, short end down.
+2. Press a black 5L beam onto the two pins at each end.
 
 **NB**
 
-1. Sett fire svarte pinner rett opp i de grå koblingene.
+1. Sett fire lange blå pinner rett opp i de grå koblingene, med den korte enden ned.
+2. Trykk en svart 5L-bjelke inn på de to pinnene i hver ende.
 
 **RU**
 
-1. Вставьте четыре чёрных штифта вертикально в серые соединители.
+1. Вставьте четыре длинных синих штифта вертикально в серые соединители, коротким концом вниз.
+2. На каждом конце наденьте чёрную балку 5L на два штифта.
 
 **DE**
 
-1. Stecke vier schwarze Stifte senkrecht in die grauen Verbinder.
+1. Stecke vier lange blaue Stifte senkrecht in die grauen Verbinder, das kurze Ende nach unten.
+2. Drücke an jedem Ende einen schwarzen 5L-Balken auf die zwei Stifte.
 
 ### 10 · [LEGO 13](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=13)
 
@@ -308,22 +312,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Put six AA batteries in the EV3 and close the lid.
+1. Put the rechargeable battery or six AA batteries into the EV3.
 2. On each side, push a black ball pin into the lowest hole of the column nearest ports A to D. The balls point outwards.
 
 **NB**
 
-1. Sett seks AA-batterier i EV3-en og lukk dekselet.
+1. Sett det oppladbare batteriet eller seks AA-batterier i EV3-en.
 2. Skyv en svart kulepinne inn i det nederste hullet i raden nærmest portene A til D på hver side. Kulene peker utover.
 
 **RU**
 
-1. Вставьте в EV3 шесть батареек AA и закройте крышку.
+1. Вставьте в EV3 аккумулятор или шесть батареек AA.
 2. С каждой стороны вставьте чёрный шаровой штифт в нижнее отверстие ряда, ближайшего к портам A–D. Шарики смотрят наружу.
 
 **DE**
 
-1. Setze sechs AA-Batterien in den EV3 ein und schließe den Deckel.
+1. Setze den Akku oder sechs AA-Batterien in den EV3 ein.
 2. Schiebe auf jeder Seite einen schwarzen Kugelstift in das unterste Loch der Reihe neben den Anschlüssen A bis D. Die Kugeln zeigen nach außen.
 
 ### 13 · [LEGO 14](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=14)
@@ -333,25 +337,25 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Turn ports A to D away from the red hubs.
-2. Lower the EV3 between the motors and press it onto the four black pins.
+2. Lower the EV3 between the motors and press it onto the four blue pins.
 3. The balls hold the steering links later.
 
 **NB**
 
 1. Vend portene A til D bort fra de røde navene.
-2. Senk EV3-en ned mellom motorene og trykk den på de fire svarte pinnene.
+2. Senk EV3-en ned mellom motorene og trykk den på de fire blå pinnene.
 3. Kulene holder styreleddene senere.
 
 **RU**
 
 1. Поверните порты A–D в сторону от красных ступиц.
-2. Опустите EV3 между моторами и наденьте его на четыре чёрных штифта.
+2. Опустите EV3 между моторами и наденьте его на четыре синих штифта.
 3. Позже на шарики наденутся рулевые тяги.
 
 **DE**
 
 1. Drehe die Anschlüsse A bis D von den roten Naben weg.
-2. Senke den EV3 zwischen die Motoren und drücke ihn auf die vier schwarzen Stifte.
+2. Senke den EV3 zwischen die Motoren und drücke ihn auf die vier blauen Stifte.
 3. Die Kugeln halten später die Lenkstangen.
 
 ## Tracks · Belter · Гусеницы · Ketten
@@ -1137,22 +1141,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Push a white tooth onto each axle end.
-2. Put a black pin in the lowest hole of each bent beam.
+2. Put a black pin in the lowest round hole of each bent beam.
 
 **NB**
 
 1. Skyv en hvit tann inn på hver akselende.
-2. Sett en svart pinne i det nederste hullet i hver bøyde bjelke.
+2. Sett en svart pinne i det nederste runde hullet i hver bøyde bjelke.
 
 **RU**
 
 1. Наденьте на каждый конец оси белый зубец.
-2. Вставьте чёрный штифт в нижнее отверстие каждой изогнутой балки.
+2. Вставьте чёрный штифт в нижнее круглое отверстие каждой изогнутой балки.
 
 **DE**
 
 1. Schiebe auf jedes Achsende einen weißen Zahn.
-2. Stecke einen schwarzen Stift in das unterste Loch jedes gebogenen Balkens.
+2. Stecke einen schwarzen Stift in das unterste runde Loch jedes gebogenen Balkens.
 
 ### 45 · [LEGO 29](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=29)
 
@@ -1163,22 +1167,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **EN**
 
 1. Put a blue pin in the cross-shaped end hole of each of the other two bent beams.
-2. Press the beams onto the outside, on the black pins.
+2. Press the beams onto the outside. Each black pin goes into the hole next to the blue pin.
 
 **NB**
 
 1. Sett en blå pinne i det kryssformede endehullet på hver av de to andre bøyde bjelkene.
-2. Trykk bjelkene på utsiden, inn på de svarte pinnene.
+2. Trykk bjelkene på utsiden. Hver svarte pinne går inn i hullet ved siden av den blå.
 
 **RU**
 
 1. Вставьте по синему штифту в крестовое крайнее отверстие двух других изогнутых балок.
-2. Наденьте балки снаружи на чёрные штифты.
+2. Наденьте балки снаружи. Каждый чёрный штифт входит в отверстие рядом с синим.
 
 **DE**
 
 1. Stecke je einen blauen Stift in das Kreuzloch am Ende der beiden anderen gebogenen Balken.
-2. Drücke die Balken von außen auf die schwarzen Stifte.
+2. Drücke die Balken von außen an. Jeder schwarze Stift kommt in das Loch neben dem blauen.
 
 ### 46 · [LEGO 30](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=30)
 
@@ -1208,53 +1212,45 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ![47 · mm-side-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-side-a.png)
 
-1 × `32054-4` · 1 × `3713-4` · 1 × `6587-28`
+2 × `32054-4`
 
 **EN**
 
-1. Push a red pin through the drive motor into the bent beam.
-2. Put a red bush on a brown 3L axle with stud.
-3. Push the axle into the hole next to the red pin.
+1. Push two red pins through the two round holes of the drive motor into the bent beam.
 
 **NB**
 
-1. Skyv en rød pinne gjennom drivmotoren og inn i den bøyde bjelken.
-2. Sett en rød bøssing på en brun 3L-aksel med knott.
-3. Skyv akselen inn i hullet ved siden av den røde pinnen.
+1. Skyv to røde pinner gjennom de to runde hullene i drivmotoren og inn i den bøyde bjelken.
 
 **RU**
 
-1. Вставьте красный штифт через приводной мотор в изогнутую балку.
-2. Наденьте красную втулку на коричневую ось 3L с выступом.
-3. Вставьте ось в отверстие рядом с красным штифтом.
+1. Вставьте два красных штифта через два круглых отверстия приводного мотора в изогнутую балку.
 
 **DE**
 
-1. Schiebe einen roten Stift durch den Antriebsmotor in den gebogenen Balken.
-2. Setze eine rote Buchse auf eine braune 3L-Achse mit Noppe.
-3. Schiebe die Achse in das Loch neben dem roten Stift.
+1. Schiebe zwei rote Stifte durch die beiden runden Löcher des Antriebsmotors in den gebogenen Balken.
 
 ### 48 · [LEGO 31](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=31)
 
 ![48 · mm-side-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-side-b.png)
 
-1 × `32054-4` · 1 × `6587-28` · 1 × `3713-4`
+2 × `32054-4`
 
 **EN**
 
-1. Do the same on the other side: first the red pin, then the axle with its bush.
+1. Do the same on the other side with two more red pins.
 
 **NB**
 
-1. Gjør det samme på den andre siden: først den røde pinnen, så akselen med bøssingen.
+1. Gjør det samme på den andre siden med to nye røde pinner.
 
 **RU**
 
-1. Сделайте то же с другой стороны: сначала красный штифт, затем ось с втулкой.
+1. Сделайте то же с другой стороны двумя другими красными штифтами.
 
 **DE**
 
-1. Mache dasselbe auf der anderen Seite: zuerst den roten Stift, dann die Achse mit der Buchse.
+1. Mache dasselbe auf der anderen Seite mit zwei weiteren roten Stiften.
 
 ### 49 · [LEGO 32](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=32)
 
@@ -1418,31 +1414,31 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ![55 · lead-4](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-4.png)
 
-1 × 25 cm · 4
+1 × 35 cm · 4
 
 **EN**
 
-1. Move the other cables aside and push one plug of a 25 cm cable into the infrared sensor.
-2. Lead it down past port D and under the frame to the other end.
-3. Push the other plug into input 4 until it clicks.
+1. Hold the other cables aside and push a 35 cm cable into the infrared sensor.
+2. Lead it down past port D and under the frame.
+3. Leave a loop under the medium motor and push the plug into input 4.
 
 **NB**
 
-1. Hold de andre kablene unna og skyv den ene pluggen på en 25 cm-kabel inn i infrarødsensoren.
-2. Før kabelen ned forbi port D og under rammen til den andre enden.
-3. Skyv den andre pluggen inn i inngang 4 til den klikker.
+1. Hold de andre kablene unna og skyv en 35 cm-kabel inn i infrarødsensoren.
+2. Før den ned forbi port D og under rammen.
+3. La det bli en løkke under den mellomstore motoren, og skyv pluggen inn i inngang 4.
 
 **RU**
 
-1. Отведите другие кабели и вставьте один разъём кабеля 25 см в инфракрасный датчик.
-2. Проведите кабель вниз мимо порта D и под рамой к другому концу.
-3. Вставьте другой разъём во вход 4 до щелчка.
+1. Отведите другие кабели и вставьте кабель 35 см в инфракрасный датчик.
+2. Проведите его вниз мимо порта D и под рамой.
+3. Оставьте петлю под средним мотором и вставьте разъём во вход 4.
 
 **DE**
 
-1. Halte die anderen Kabel beiseite und stecke ein Ende eines 25-cm-Kabels in den Infrarotsensor.
-2. Führe das Kabel an Anschluss D vorbei nach unten und unter dem Rahmen zum anderen Ende.
-3. Stecke das andere Ende in Eingang 4, bis es klickt.
+1. Halte die anderen Kabel beiseite und stecke ein 35-cm-Kabel in den Infrarotsensor.
+2. Führe es an Anschluss D vorbei nach unten und unter dem Rahmen hindurch.
+3. Lass unter dem mittleren Motor eine Schlaufe und stecke das andere Ende in Eingang 4.
 
 ## Broom · Kost · Метла · Besen
 
@@ -2450,22 +2446,22 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Push a black ball pin into the hole at the bend of each leg.
+1. Push a black ball pin into the long arm of each leg. Count the hole at the bend as 1 and use hole 3.
 2. The balls point outwards.
 
 **NB**
 
-1. Skyv en svart kulepinne inn i hullet ved bøyen på hvert bein.
+1. Skyv en svart kulepinne inn i den lange armen på hvert bein. Tell hullet i bøyen som nummer 1, og bruk hull 3.
 2. Kulene peker utover.
 
 **RU**
 
-1. Вставьте чёрный шаровой штифт в отверстие у изгиба каждой ноги.
+1. Вставьте чёрный шаровой штифт в длинное плечо каждой ноги. Отверстие на изгибе считайте первым, возьмите отверстие 3.
 2. Шарики смотрят наружу.
 
 **DE**
 
-1. Schiebe einen schwarzen Kugelstift in das Loch am Knick jedes Beins.
+1. Schiebe einen schwarzen Kugelstift in den langen Arm jedes Beins. Zähle das Loch am Knick als 1 und nimm Loch 3.
 2. Die Kugeln zeigen nach außen.
 
 ### 98 · [PDF 36](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=36)
@@ -3983,3 +3979,201 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drehe den roten Block nach vorn.
 2. Senke die Krempe über den Hut auf die beiden schwarzen Stifte der T-Balken.
+
+## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+### 158
+
+![158 · batteries-cables](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-cables.png)
+
+**EN**
+
+1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
+2. Switch off the EV3.
+3. Unplug cables A, B and C at the front. The picture leaves out the witch.
+
+**NB**
+
+1. Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.
+2. Slå av EV3-en.
+3. Trekk ut kabel A, B og C foran. Bildet viser ikke heksa.
+
+**RU**
+
+1. Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе.
+2. Выключите EV3.
+3. Отсоедините спереди кабели A, B и C. Ведьма на рисунке не показана.
+
+**DE**
+
+1. Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.
+2. Schalte den EV3 aus.
+3. Ziehe vorn die Kabel A, B und C ab. Das Bild zeigt die Hexe nicht.
+
+### 159
+
+![159 · batteries-cables-back](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-cables-back.png)
+
+**EN**
+
+1. Unplug cable 4 at the back of the EV3 and cable A at the medium motor.
+2. Leave all four cables lying where they are.
+
+**NB**
+
+1. Trekk ut kabel 4 bak på EV3-en og kabel A fra den mellomstore motoren.
+2. La alle de fire kablene ligge der de er.
+
+**RU**
+
+1. Отсоедините сзади кабель 4 от EV3 и кабель A от среднего мотора.
+2. Все четыре кабеля оставьте лежать на месте.
+
+**DE**
+
+1. Ziehe hinten das Kabel 4 vom EV3 und das Kabel A vom mittleren Motor ab.
+2. Lass alle vier Kabel liegen, wo sie sind.
+
+### 160
+
+![160 · batteries-links](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-links.png)
+
+**EN**
+
+1. On each side, pull the lower end of the steering link outwards off its ball.
+2. Leave the upper end in place.
+
+**NB**
+
+1. Trekk den nederste enden av styreleddet utover og av kulen på hver side.
+2. La den øverste enden sitte.
+
+**RU**
+
+1. С каждой стороны снимите нижний конец рулевой тяги с шарика, потянув его наружу.
+2. Верхний конец оставьте на месте.
+
+**DE**
+
+1. Ziehe auf jeder Seite das untere Ende der Lenkstange nach außen von der Kugel.
+2. Das obere Ende bleibt dran.
+
+### 161
+
+![161 · batteries-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-pins.png)
+
+**EN**
+
+1. Pull the two red pins out of the drive motor on each side.
+2. Hold the medium motor meanwhile.
+
+**NB**
+
+1. Trekk de to røde pinnene ut av drivmotoren på hver side.
+2. Hold den mellomstore motoren så lenge.
+
+**RU**
+
+1. С каждой стороны вытяните из приводного мотора два красных штифта.
+2. При этом придерживайте средний мотор.
+
+**DE**
+
+1. Ziehe auf jeder Seite die zwei roten Stifte aus dem Antriebsmotor.
+2. Halte dabei den mittleren Motor fest.
+
+### 162
+
+![162 · batteries-top](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-top.png)
+
+**EN**
+
+1. Lift the medium motor straight up, together with the broom and the witch.
+2. The drive motors and the tracks stay where they are.
+
+**NB**
+
+1. Løft den mellomstore motoren rett opp, sammen med kosten og heksa.
+2. Drivmotorene og beltene blir der de er.
+
+**RU**
+
+1. Снимите средний мотор вместе с метлой и ведьмой прямо вверх.
+2. Приводные моторы и гусеницы остаются на месте.
+
+**DE**
+
+1. Hebe den mittleren Motor mit dem Besen und der Hexe gerade nach oben ab.
+2. Die Antriebsmotoren und die Ketten bleiben, wo sie sind.
+
+### 163
+
+![163 · batteries-brick](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-brick.png)
+
+**EN**
+
+1. Lift the EV3 straight up off the four blue pins.
+2. The two 5L beams stay on the frame.
+
+**NB**
+
+1. Løft EV3-en rett opp fra de fire blå pinnene.
+2. De to 5L-bjelkene blir på rammen.
+
+**RU**
+
+1. Снимите EV3 с четырёх синих штифтов прямо вверх.
+2. Две балки 5L остаются на раме.
+
+**DE**
+
+1. Hebe den EV3 gerade nach oben von den vier blauen Stiften ab.
+2. Die zwei 5L-Balken bleiben auf dem Rahmen.
+
+### 164
+
+![164 · batteries-lid](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-lid.png)
+
+**EN**
+
+1. Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+
+**NB**
+
+1. Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+
+**RU**
+
+1. Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+
+**DE**
+
+1. Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+
+### 165
+
+![165 · batteries-back](../../../../../studio/guides/lessons/cad-tracked/wytch3-batteries-back.png)
+
+**EN**
+
+1. Put everything back in reverse order, from step 163 to step 158.
+2. Start with the EV3, ports A to D at the front. Then lower the broom and the witch.
+3. Compare the cables with step 55.
+
+**NB**
+
+1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 163 til trinn 158.
+2. Begynn med EV3-en, med port A til D foran. Senk så ned kosten med heksa.
+3. Sammenlign kablene med trinn 55.
+
+**RU**
+
+1. Соберите всё в обратном порядке, от шага 163 до шага 158.
+2. Сначала поставьте EV3 портами A–D вперёд. Затем опустите метлу с ведьмой.
+3. Сверьте кабели с шагом 55.
+
+**DE**
+
+1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 163 bis Schritt 158.
+2. Beginne mit dem EV3, Anschlüsse A bis D nach vorn. Senke dann den Besen mit der Hexe ab.
+3. Vergleiche die Kabel mit Schritt 55.

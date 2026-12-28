@@ -191,8 +191,8 @@ def cables():
             for target in [scene([mesh(own)]), *nearby]:
                 clear = distance(target, release_pad(pose)).min()
                 require(clear > .5, (name, own, 'No room for the latch', clear))
-            # A seated plug is 28 LDU deep in its socket.
-            approach = vertices + np.linspace(32 * pose[:3, 2], np.zeros(3), 33)[:, None, :]
+            # A seated plug is 28 LDU deep in its socket. Once it is out it can tip and turn.
+            approach = vertices + np.linspace(30 * pose[:3, 2], np.zeros(3), 31)[:, None, :]
             for target in nearby:
                 clear = distance(target, approach).min()
                 require(clear > .5, (name, own, 'Blocked plug', clear))

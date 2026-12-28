@@ -16,7 +16,8 @@ ROOT = HERE.parents[4]
 CAD = ROOT / 'cad'
 ART = ROOT / 'studio/guides/lessons/cad-tracked'
 sys.path[:0] = [str(CAD / 'variants/simple-sugo-standard'), str(CAD / 'variants'), str(CAD)]
-from step_plan import load, reader
+from battery_steps import load, outwards, unplugged
+from step_plan import reader
 from generate import select_steps
 
 LANGUAGES = ['EN', 'NB', 'RU', 'DE']
@@ -221,16 +222,18 @@ def render(plan, parts, frames, numbers, dest, cover):
             names = step.get('routes', [])
             fresh = [n for n in names if plan['routes'][n]['first'] == step['id']]
             # A new part that stays in place while others join it is as bright as they are.
+            hand = [*step.get('arrows', []), *unplugged(step, routes)]
             opts = dict(boxparts=tray(step, items), tags=step.get('tags', []), W=1280, H=1024,
                         fixed_count=len(step.get('fixed', [])),
-                        cables=[(*routes[name], name in fresh) for name in names])
+                        cables=[(*routes[name], name in fresh or name in step.get('unplug', {})) for name in names])
             print(number, step['id'], flush=True)
             if groups:
                 # A part lowered into a gap and then pushed sideways has hand-drawn arrows.
                 pull.joints = partial(grips, moulded=not step.get('arrows'))
-                image = draw.auto(scratch, number, earlier, groups, step['eye'],
-                                  hand=step.get('arrows', []), whole=step.get('whole', False),
-                                  view=not step.get('alone'), **opts)
+                with outwards(step):
+                    image = draw.auto(scratch, number, earlier, groups, step['eye'],
+                                      hand=hand, whole=step.get('whole', False),
+                                      view=not step.get('alone'), **opts)
                 print('Visibility', number, *draw.REPORT[number], flush=True)
                 if ('+ second view' in draw.REPORT[number]) != (step['id'] in plan['secondViews']):
                     print('Update secondViews for', step['id'], flush=True)
@@ -238,7 +241,7 @@ def render(plan, parts, frames, numbers, dest, cover):
                 image = draw.step(scratch, number, [], [(*item, (0, 0, 0)) for item in earlier],
                                   step['eye'], **opts)
             else:
-                image = draw.step(scratch, number, earlier, [], step['eye'], **opts)
+                image = draw.step(scratch, number, earlier, [], step['eye'], arrows=hand, **opts)
             if fresh:
                 lead_tray(image, [plan['routes'][name] for name in fresh])
                 for name in fresh:
@@ -433,7 +436,7 @@ def lesson(plan, data):
     for i, (step, spec) in enumerate(zip(data['steps'], plan['steps'], strict=True), 1):
         if str(i) in plan['chapters']:
             lines.extend(['    - title: ' + packed(plan['chapters'][str(i)]), '      steps:'])
-        hints = ['added'] * bool(spec['pull'])
+        hints = ['added'] * bool(spec['refs'] or spec.get('join'))
         if i == 1:
             hints.append('rings')
         if step['id'] in plan['secondViews']:
@@ -473,9 +476,9 @@ def manual(plan, data):
         if str(i) in plan['chapters']:
             lines += ['## ' + ' · '.join(plan['chapters'][str(i)]), '']
         page = plan['chassisPages'].get(step['id'])
-        source = (f'[LEGO {page}]({plan["chassisSource"]}#page={page})' if page else
-                  f'[PDF {step["page"]}]({data["source"]}#page={step["page"]})')
-        lines += [f'### {i} · {source}', '', f'![{i} · {step["id"]}]({step["pictures"][0]})', '']
+        source = (f' · [LEGO {page}]({plan["chassisSource"]}#page={page})' if page else
+                  f' · [PDF {step["page"]}]({data["source"]}#page={step["page"]})' if step['page'] else '')
+        lines += [f'### {i}{source}', '', f'![{i} · {step["id"]}]({step["pictures"][0]})', '']
         leads = [route for route in plan['routes'].values() if route['first'] == step['id']]
         parts = [f'{n} × `{name}`' for name, n in step['parts'].items()]
         parts += [f'1 × {route["cm"]} cm · {route["port"]}' for route in leads]
