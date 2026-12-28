@@ -37,12 +37,14 @@
 | [NXT Driving Base](../../robots/nxt-driving-base) | [Muhannad Al-Khodari](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | `nxt-driving-base` |
 | [NXT Rov3r](../../robots/nxt-rov3r) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | `nxt-rov3r` |
 | [NXTBot](../../robots/nxtbot) | [Tim, Team Cassapeia](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) | `nxtbot` |
+| [Passive Scoop](../../robots/passive-scoop) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/363-simple-catch-bot-lego-mindstorms-robot-for-catching-objects) | `passive-scoop` |
 | [PLOTT3R](../../robots/plott3r) | [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) · [YouTube](https://www.youtube.com/watch?v=ixobQ1VvOUk) | `plott3r` |
 | [Porter Robot](../../robots/porter) | [Young-jun Yi](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | `porter` |
 | [Puppy](../../robots/puppy) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=BJ0NgPahZOU) | `puppy` |
 | [Quadcopter](../../robots/quadcopter) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) | `quadcopter` |
 | [R3PTAR](../../robots/r3ptar) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) · [YouTube](https://www.youtube.com/watch?v=TA2F30RhipU) | `r3ptar` |
 | [RAC3R](../../robots/rac3r) | [Laurens Valk](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) | `rac3r` |
+| [Raised-load Cart](../../robots/raised-load-cart) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/360-inertia-bot-lego-mindstorms-robot-with-a-large-inertia-cargo) | `raised-load-cart` |
 | [ROBODOZ3R](../../robots/robodoz3r) | [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) · [YouTube](https://www.youtube.com/watch?v=zO1199WfaQQ) | `robodoz3r` |
 | [Robot Arm H25](../../robots/robot-arm) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=derDp3yYQyI) | `robot-arm` |
 | [Robot Educator](../../robots/driving-base) | [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) · [YouTube](https://www.youtube.com/watch?v=V-G9_qiH7Qc) | `driving-base` |
@@ -55,5 +57,6 @@
 | [SPIK3R](../../robots/spik3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=U1-bemOiQwo) | `spik3r` |
 | [TRACK3R](../../robots/track3r) | [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [YouTube](https://www.youtube.com/watch?v=gxCQ3Chke2U) | `track3r`, `track3r-ball`, `track3r-claw`, `track3r-hammer`, `track3r-spinner` |
 | [Triple Torque](../../robots/triple-torque) | [David Luders](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | `triple-torque` |
+| [Upright Rover, one core set](../../robots/upright-rover-core) | Brick Studio · [Fllcasts](https://www.fllcasts.com/materials/377-space-explorer-lego-mindstorms-robot-for-exploring-the-space) | `upright-rover-core` |
 | [WACK3M](../../robots/wack3m) | [Martyn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_WACK3M.pdf) · [YouTube](https://www.youtube.com/watch?v=Imvu4S8AM2w) | `wack3m` |
 | [Wytch3](../../robots/wytch3) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · [YouTube](https://www.youtube.com/watch?v=feP-9Xp7YA4) | `wytch3` |

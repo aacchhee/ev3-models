@@ -12,6 +12,8 @@ try { savedLanguage=localStorage.getItem('lesson-language'); } catch {}
 let locale = Object.keys(languages).indexOf(args.get('lang') || savedLanguage || (parent===window?navigator.language.split('-')[0]:'en'));
 if (locale < 0) locale = 0;
 const t = key => labels[key]?.[locale] || key;
+const moduleName = (item,key) => item.id==='driving-base' && key==='medium' ?
+  t('role-lift')+' · '+t(key) : t(key);
 const profileName = profile => labels[profile.id] ? t(profile.id) : profile.name;
 const embedded = parent !== window && args.has('app');
 const tabbed = parent !== window && !embedded;
@@ -30,7 +32,7 @@ function placeGuideNav() {
   const narrow=width<=700;
   const focused=document.activeElement;
   if (fits && nav.parentElement!==header) language.before(nav);
-  if (!fits && nav.parentElement!==el('detail')) el('intro').before(nav);
+  if (!fits && nav.parentElement!==el('detail')) el('place').before(nav);
   const module=el('module'), moduleHome=narrow ? nav : nav.querySelector('.guideChoice');
   if (module.parentElement!==moduleHome) moduleHome.append(module);
   const tools=el('guideTabs'), languageHome=narrow && detail && !tabbed && !embedded ? tools : header;
@@ -52,13 +54,32 @@ function placeGuideNav() {
     if (focused===menu && !narrow) el('scale').focus({preventScroll:true});
     if (narrow && controls.contains(focused)) menu.focus({preventScroll:true});
   }
-  if (changed) parent.postMessage({guide:'compact',active:fits},'*');
+  if (changed) {
+    // The site now hides or shows its own bar, so the next height is a new one.
+    measureAgain=true;
+    parent.postMessage({guide:'compact',active:fits},'*');
+  }
   if (focused!==document.activeElement && focused.getClientRects().length)
     focused.focus({preventScroll:true});
 }
-// Put words beside the drawing when the zoomed page is wide and low enough.
+// The address bar of a phone or tablet slides in and out and changes the window's height. The drawing keeps the
+// size that fits with the bar in view, so it never jumps. Turning the device or a much taller window measures again.
+let steadyWidth=0, steadyHeight=0, measureAgain=true;
+const touch=matchMedia('(pointer:coarse)');
+function steadyScreen() {
+  const slid=innerHeight-steadyHeight;
+  if (!measureAgain && touch.matches && innerWidth===steadyWidth && slid>=0 && slid<=130) return;
+  if (slid) measureAgain=false;
+  [steadyWidth,steadyHeight]=[innerWidth,innerHeight];
+  root.style.setProperty('--screen',innerHeight+'px');
+}
+// Put words beside the drawing when the zoomed page is wide and low enough. Past 150 % the words
+// would be too cramped there, so they go below and the drawing gets the whole width.
 function placeStep() {
-  root.classList.toggle('side',innerWidth>innerHeight && innerWidth*100/scale>=700);
+  steadyScreen();
+  const wide=innerWidth>steadyHeight && innerWidth>=700;
+  root.classList.toggle('wide',wide);
+  root.classList.toggle('side',wide && scale<=150 && innerWidth*100/scale>=700);
 }
 window.addEventListener('resize',()=>{ placeGuideNav(); placeStep(); });
 function sourceFor(key,index) {
@@ -118,6 +139,8 @@ function versionMark(id,withText=false) {
   return mark;
 }
 const progress = new Map();
+// A robot opens on its overview. Step 1 is the first thing to build.
+let introducing=true;
 // Captions and quantity labels stay as text even when a drawing is enlarged.
 function art(src,alt='') {
   const img=node('img','');
@@ -126,6 +149,16 @@ function art(src,alt='') {
   img.src=src;
   return img;
 }
+// A picture that never arrived, as offline before saving, says so in words where it would stand.
+for (const area of ['drawings','portrait']) el(area).addEventListener('error',({target})=>{
+  const frame=target.closest('.drawing,.sheetPreview,.portrait');
+  if (!frame) return;
+  // A part keeps its count and number, without a broken picture.
+  if (frame.dataset.kind==='parts') { target.style.visibility='hidden'; return; }
+  const words=node('span',t('unavailable'));
+  words.className='missing';
+  frame.lastElementChild.replaceWith(words);
+},true);
 function drawing(area,label,step,caption=t('step')+' '+step) {
   const button=node('button','');
   button.className='drawing';
@@ -137,7 +170,9 @@ function drawing(area,label,step,caption=t('step')+' '+step) {
   button.onclick=()=>{
     el('drawingTitle').textContent=name;
     el('detailScroll').replaceChildren(area.cloneNode(true));
-    setDetailZoom(false);
+    // In these plates the lengths are printed directly under the parts.
+    // Enlarge the tray on the first tap when the dialog is phone-sized.
+    setDetailZoom(label==='build' && !!button.closest('.boxed') && innerWidth<=480);
     el('largeDrawing').showModal();
   };
   return button;
@@ -149,7 +184,8 @@ function partTray(inventory,folder='cad',type='.png') {
     const [id,count='1']=entry.split(':');
     const number=folder==='cad'?id.split('_')[0].replace(/[gwrd]$/,''):id.split('-')[0];
     // A cable is chosen by its length, not by its part number.
-    const part=id.startsWith('933c01_')?t('plug'):{55804:'20 cm',11145:'25 cm',11146:'35 cm',11147:'50 cm'}[number]||number;
+    const cable={55804:20,11145:25,11146:35,11147:50}[number];
+    const part=id.startsWith('933c01_')?t('plug'):cable ? cable+' '+t('cm') : number;
     const item=node('span','');
     item.append(art('illustrations/'+folder+'/'+id+type),node('strong',count+'× '),node('small',part));
     // As in LEGO's parts overview: how long a beam or axle is stands in a small square.
@@ -188,8 +224,8 @@ function assembly(step) {
 }
 // Our own drawings have a parts tray, sometimes close-ups, and the build.
 const closeUps=(path,count)=>Array.from({length:count},(_,i)=>path+'-d'+(i ? i+1 : '')+'.webp');
-function ownAssembly(n) {
-  const [parts,detail]=supplements[section].own[n-1], path='illustrations/own/'+section+'/'+n;
+function ownAssembly(local,n) {
+  const [parts,detail]=supplements[section].own[local-1], path='illustrations/own/'+section+'/'+local;
   const views=parts ? [drawing(partTray(parts,'own/parts','.webp'),'parts',n)] : [];
   if (detail===1) views.push(drawing(plateView(closeUps(path,1)[0],t('detail')+' '+n),'detail',n));
   else if (detail) {
@@ -226,7 +262,6 @@ function showFrame(index,n,step,overview,last){
   const join=sequences[section][index].includes(n+'.1');
   const view=art(frameUrl(section,n),name);
   view.className='plate';
-  view.onerror=()=>{view.alt=t('unavailable');};
   const parts=trays[section][n];
   const hint=nested?t('moduleView'):join?t('fitModule'):'';
   const label=el('frameHint');
@@ -254,9 +289,11 @@ function showFrame(index,n,step,overview,last){
 function sourceId() {
   return guides.has(section) ? section : selected.id;
 }
-function sourceLink(page) {
+function sourceLink(page,extraPages) {
   const source=guides.get(sourceId());
   const link=el('link');
+  const pages=el('sourcePages');
+  pages.replaceChildren();
   link.hidden=!source;
   if (!source) {
     link.removeAttribute('href');
@@ -265,6 +302,20 @@ function sourceLink(page) {
   const url=new URL(source);
   if (!args.has('native') && page && /\.pdf$/i.test(url.pathname)) url.hash='page='+page;
   link.href=url.href;
+  // A single assembly can span several sheets of the original manual.
+  if (extraPages) for (const n of [page,...extraPages.split(' ')]) {
+    const label=t('page')+' '+n;
+    pages.append(' · ');
+    if (args.has('native')) pages.append(label);
+    else {
+      url.hash='page='+n;
+      const ref=node('a',label);
+      ref.href=url.href;
+      ref.target='_blank';
+      ref.rel='noopener noreferrer';
+      pages.append(ref);
+    }
+  }
 }
 function companionPage(page,open) {
   const available=page>0 && page<=pagesFor(section)?.length;
@@ -280,7 +331,6 @@ function companionPage(page,open) {
   const thumb=node('button','');
   thumb.className='sheetPreview';
   const picture=art(sourceFor(section,page-1),t('page')+' '+page);
-  picture.onerror=()=>{picture.alt=t('unavailable');};
   const view=crops[section]?.[page];
   if (view) {
     const {size:[w,h],boxes,tag,paper}=view;
@@ -319,12 +369,32 @@ function setDetailZoom(big) {
 }
 el('fitDetail').onclick=()=>setDetailZoom(!el('detailScroll').classList.contains('big'));
 el('closeDetail').onclick=()=>el('largeDrawing').close();
-let resourceState='downloadGuides';
+const megabytes=bytes=>(bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1})+' MB';
+// Whether the offline cache holds all these files. A new version of the site empties the old cache,
+// so this is read from the cache itself and not noted anywhere.
+async function stored(files) {
+  const worker=navigator.serviceWorker.controller;
+  if (worker.state!=='activated') await new Promise(done=>worker.addEventListener('statechange',done,{once:true}));
+  const have=new Set();
+  for (const name of await caches.keys())
+    for (const request of await (await caches.open(name)).keys()) have.add(request.url);
+  return worker===navigator.serviceWorker.controller && files.every(file=>have.has(new URL(file,location.href).href));
+}
+let resourceState='downloadGuides', resourceBytes=0;
 function updateResourceButton() {
   const button=el('downloadGuides');
   button.hidden=!tabbed || !navigator.serviceWorker?.controller;
   button.disabled=resourceState==='downloadingGuides' || resourceState==='guidesReady';
-  button.textContent=t(resourceState);
+  button.textContent=t(resourceState)+(resourceState==='downloadGuides' && resourceBytes ? ' · '+megabytes(resourceBytes) : '');
+}
+// The button says how much it fetches, or that everything is here already.
+async function readResources() {
+  if (!tabbed || !navigator.serviceWorker?.controller) return;
+  const files=await (await fetch('guide-resources.json')).json();
+  const size=await fetch('guide-resources-size.json');
+  if (size.ok) resourceBytes=await size.json();
+  if (await stored(files) && resourceState==='downloadGuides') resourceState='guidesReady';
+  updateResourceButton();
 }
 el('downloadGuides').onclick=async()=>{
   const controller=navigator.serviceWorker.controller;
@@ -352,51 +422,143 @@ el('downloadGuides').onclick=async()=>{
   updateResourceButton();
 };
 // On Pages the service worker stores each requested page. A teacher can
-// also prepare a whole manual before class without fetching the rest.
+// also prepare a whole robot, with every module and version, before class.
 const downloads=new Map();
 function downloadControl() {
-  const button=el('savePictures'),info=supplements[section];
-  button.hidden=!(info?.pages || info?.own) || !!(models[section] || pageViews[section]) || !tabbed || !navigator.serviceWorker?.controller;
+  const button=el('savePictures'),robot=offline[selected?.id];
+  button.hidden=!robot || !tabbed || !navigator.serviceWorker?.controller;
   if (button.hidden) return;
-  const state=downloads.get(section);
-  const amount=(info.bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
+  const id=selected.id,state=downloads.get(id);
+  // An earlier visit may have saved them all.
+  if (!state) stored(robot.files.map(file=>'illustrations/'+file)).then(all=>{
+    if (!all || downloads.has(id)) return;
+    downloads.set(id,{done:true});
+    if (selected?.id===id) downloadControl();
+  }).catch(()=>{});
   button.disabled=!!state && !state.failed;
   button.textContent=state?.done ? t('ready')+' ✓' :
-    state?.failed ? t('retryPictures') : state ? state.count+' / '+((info.own ? info.own.length : info.pages)+(sequences[section]?.flat().length||0)) :
-      t('savePictures')+' · '+amount+' MB';
+    state?.failed ? t('retryPictures') : state ? state.count+' / '+robot.files.length :
+      t('savePictures')+' · '+megabytes(robot.bytes);
 }
 el('savePictures').onclick=async()=>{
   const controller=navigator.serviceWorker.controller;
-  const id=section,info=supplements[id],state={count:0};
+  const id=selected.id,state={count:0};
   downloads.set(id,state);
   downloadControl();
   try {
-    const files=Array.from({length:info.pages},(_,i)=>sourceFor(id,i));
-    if (info.own) {
-      const path='illustrations/own/';
-      files.push(path+id+'/cover.webp',...new Set(info.own.flatMap(([parts,detail],i)=>[path+id+'/'+(i+1)+'.webp',
-        ...closeUps(path+id+'/'+(i+1),detail),...(parts ? parts.split(' ') : []).map(p=>path+'parts/'+p.split(':')[0]+'.webp')])));
-    }
-    for(const n of sequences[id]?.flat()||[]) files.push(frameUrl(id,n));
-    for(const file of files) {
+    for(const file of offline[id].files) {
       if (controller!==navigator.serviceWorker.controller) return;
-      const url=new URL(file,location.href);
+      const url=new URL('illustrations/'+file,location.href);
       const response=await fetch(url);
       if (!response.ok || !(await caches.match(url.href))) throw Error();
       await response.arrayBuffer();
       state.count++;
-      if(section===id) downloadControl();
+      if(selected?.id===id) downloadControl();
     }
+    if (controller!==navigator.serviceWorker.controller) return;
     state.done=true;
   } catch { state.failed=true; }
-  if(section===id) downloadControl();
+  if(selected?.id===id) downloadControl();
 };
 if (tabbed) navigator.serviceWorker?.addEventListener('controllerchange',()=>{
   downloads.clear();
   resourceState='downloadGuides';
   updateResourceButton();
+  readResources().catch(()=>{});
   downloadControl();
 });
+// Printing gives a clean sheet of the step, or of the original page being read. It is composed
+// only while the browser prints, so the screen layout, the zoom and the site around it play no part.
+function paper(element) {
+  const copy=element.cloneNode(true);
+  for (const item of [copy,...copy.querySelectorAll('[id]')]) item.removeAttribute('id');
+  for (const button of copy.querySelectorAll('button')) button.replaceWith(button.textContent);
+  // Paper can't be tapped, so a link is plain words with its address, on a line of their own.
+  for (const link of copy.querySelectorAll('a')) link.replaceWith(box('printLink',link.textContent+' ('+link.href+')'));
+  for (const picture of copy.querySelectorAll('img')) {
+    picture.loading='eager';
+    picture.decoding='sync';
+  }
+  return copy;
+}
+function box(name,...content) {
+  const part=node('div','');
+  part.className=name;
+  part.append(...content.filter(Boolean));
+  return part;
+}
+function printCredits() {
+  const credits=el('attribution').cloneNode(true);
+  for (const extra of credits.querySelectorAll('#videoLink,#modelDirectory,[hidden]')) extra.remove();
+  // Page numbers belong to the source named before them. Separators would be left alone on their lines.
+  for (const link of credits.querySelectorAll('#sourcePages a')) link.replaceWith(link.textContent);
+  for (const text of credits.querySelectorAll('#plateSource,#changes'))
+    for (const part of text.childNodes) part.textContent=part.textContent.replace(/^[\s.·]+/,'');
+  return box('printCredits',paper(credits));
+}
+function printSheet() {
+  el('printSheet')?.remove();
+  const paging=!el('reader').hidden;
+  const about=!el('about').hidden;
+  if (el('detail').hidden || el('instructions').hidden || !paging && !about && el('workshop').hidden) return;
+  const module=el('module'), steps=el('stepNumber');
+  const head=box('printHead',
+    node('h1',el('title').textContent+(module.hidden ? '' : ' · '+module.selectedOptions[0].text)),
+    node('b',about ? t('about') : paging ? t('page')+' '+current+' / '+pagesFor(section).length : steps.selectedOptions[0].text));
+  const figure=box('printFigure'), words=box('printWords');
+  if (about) {
+    const [picture]=el('portrait').children;
+    if (picture) figure.append(box('printPicture',paper(picture.firstElementChild)));
+    words.append(paper(el('summary')),paper(el('facts')));
+    if (!el('abilities').hidden) words.append(box('',...paper(el('abilities')).children));
+    if (!el('needs').hidden) {
+      const needs=paper(el('needs'));
+      for (const fold of needs.querySelectorAll('details')) fold.open=true;
+      words.append(box('printNotes',...needs.children));
+    }
+  }
+  else if (paging) figure.append(box('printPicture',paper(el('picture'))));
+  else {
+    // Our drawing of the build, else the author's page, else a close-up. The parts box stands above it.
+    const views=[...el('drawings').querySelectorAll('.drawing,.sheetPreview')];
+    const main=views.find(v=>['build','reference'].includes(v.dataset.kind)) ||
+      views.find(v=>v.classList.contains('sheetPreview')) || views.find(v=>v.dataset.kind!=='parts');
+    const close=views.filter(v=>v!==main && v.dataset.kind==='detail').map(v=>paper(v.lastElementChild));
+    // A boxed drawing prints its parts itself.
+    const tray=!el('workshop').classList.contains('boxed') && views.find(v=>v.dataset.kind==='parts');
+    if (tray) figure.append(box('printParts',paper(tray.lastElementChild)));
+    if (main) figure.append(box('printPicture',paper(main.lastElementChild)));
+    if (close.length) figure.append(box('printDetails',...close));
+    const chapter=el('guideContent').querySelector('.course:not([hidden]) .chapter:not([hidden])');
+    const step=chapter.querySelector('p:not([hidden]) .step');
+    words.append(box('printText',...[chapter.querySelector('h2'),step,!el('frameHint').hidden && el('frameHint')]
+      .map(part=>part && paper(part))));
+  }
+  // As on the screen, the ports come with the last building step, not with the batteries after it.
+  const last=paging ? current===pagesFor(section).length : !about && steps.selectedIndex===Number(steps.dataset.built)-1;
+  if (last && !el('guideWiring').hidden)
+    words.append(box('printPorts',node('h2',el('wiring').textContent),paper(el('ports'))));
+  const sheet=box('',head,box('printMain',figure,words),printCredits());
+  sheet.id='printSheet';
+  document.body.append(sheet);
+}
+let readAt=0;
+window.addEventListener('beforeprint',()=>{
+  readAt=scrollY;
+  printSheet();
+});
+window.addEventListener('afterprint',()=>{
+  el('printSheet')?.remove();
+  scrollTo(0,readAt);
+});
+// The button prints the guide alone, without the site around its frame. It waits for the pictures on the sheet
+// only, because a hidden one may never load. A picture that does not arrive holds it for a few seconds at most.
+for (const id of ['printStep','printPage']) el(id).onclick=async()=>{
+  printSheet();
+  const pictures=Array.from(el('printSheet')?.querySelectorAll('img') || [],img=>img.decode().catch(()=>{}));
+  await Promise.race([Promise.all(pictures),new Promise(done=>setTimeout(done,4000))]);
+  window.print();
+};
 function revealChapter() {
   const strip=el('chapters'), active=strip.querySelector('[aria-current]');
   if (!active || strip.scrollWidth<=strip.clientWidth) return;
@@ -454,15 +616,18 @@ function showCredits(course) {
   const link=el('link');
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course?.querySelector('[data-plate]');
+  const shareAlike=info?.license==='https://creativecommons.org/licenses/by-sa/4.0/';
   let credit;
   if (!course) credit=selected.author || selected.group;
+  else if (shareAlike) credit=info.credit[locale];
   else if (info?.designer) credit=info.designer+' · LEGO · '+t('redrawnGuide');
   else if (info?.own && !info.license) credit=t('ownCredit');
   else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
 
   // Copyright ends the original byline. Changes to the guide stay outside the link.
   let byline=credit;
-  if (info?.designer) byline=info.designer+' · LEGO';
+  if (shareAlike) byline=credit.split('. ')[0];
+  else if (info?.designer) byline=info.designer+' · LEGO';
   else if (credit.includes('©')) byline=credit.match(/^.*?©[^·]+/u)[0].trimEnd();
   else if (selected.kind==='video') byline=credit.split('. ')[0];
   el('creditText').textContent=link.hidden ? credit : '';
@@ -470,18 +635,26 @@ function showCredits(course) {
   link.title=t(selected.kind==='model' ? 'model' : 'originalVersion');
   // Only a regular link. No player, thumbnails or requests to the video host.
   const video=el('videoLink');
+  const demonstrator={'driving-base':'Brick UP','color-sorter':'Brick UP','gyro-boy':'Laurens Valk'}[selected.id];
+  video.textContent=demonstrator ? t('originalVersion')+' · '+demonstrator+' (YouTube)' : 'YouTube';
   video.hidden=!selected.youtube || guide!==selected.id;
   if (video.hidden) video.removeAttribute('href');
   else video.href=selected.youtube;
+  if (['robot-arm','cor3'].includes(guide)) video.textContent='YouTube · '+t('originalVersion');
   const changes=link.hidden ? '' : credit.slice(byline.length);
-  const rover=['discovery','endeavour','droidbot-2'].includes(section);
-  const addCredit=(redrawn||hasPlates) && !(rover ? credit.includes('LDraw.org') : credit.includes('LDraw'));
-  el('changes').textContent=changes+(addCredit ? ' · '+t(rover ? 'roverRedraw' : 'redraw') : '');
-  el('drawingTerms').hidden=!info?.own || !!info.license;
+  const rover=['discovery','enterprise','endeavour','droidbot-2'].includes(section);
+  const mechanism=['robot-arm','cor3','quadcopter'].includes(guide);
+  const addCredit=(redrawn||hasPlates) && (mechanism || !(rover ? credit.includes('LDraw.org') : credit.includes('LDraw')));
+  const redrawLabel=mechanism && info?.redrawn ? 'modelRedraw' : rover ? 'roverRedraw' : 'redraw';
+  el('changes').textContent=changes+(addCredit ? ' · '+t(redrawLabel) : '');
+  const armDrawing=guide==='robot-arm' && !!info?.redrawn;
+  el('drawingTerms').hidden=!armDrawing && (!info?.own || !!info.license);
+  el('drawingTerms').href=armDrawing ? 'https://creativecommons.org/licenses/by-sa/4.0/'
+                                     : 'https://github.com/aacchhee/ev3-models/blob/main/DRAWINGS.md';
   el('licence').hidden=!course || !!info && !info.license && !info.own;
-  el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
-  el('licence').textContent=info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
-  el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(section);
+  el('licence').href=shareAlike ? info.license : info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
+  el('licence').textContent=shareAlike ? 'CC BY-SA 4.0' : info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
+  el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(selected.id);
   el('cadSources').hidden=!models[section];
   if (models[section]) {
     el('description').href='https://ev3lessons.com/en/RobotDesigns.html#panel'+models[section][0];
@@ -489,6 +662,9 @@ function showCredits(course) {
   }
   el('description').textContent=t('description');
   el('originalPicture').textContent=t('originalPicture');
+  // Our drawings use LDraw parts. Guides with only the author's pages name just the author.
+  el('illustrator').hidden=!el('credits').textContent.includes('LDraw');
+  el('illustrator').textContent=t('illustrator');
 }
 function showCourse() {
   const course = courses.get(section);
@@ -496,7 +672,6 @@ function showCourse() {
   el('workshop').hidden = !course;
   el('toSteps').hidden = !course;
   showCredits(course);
-  el('detail').classList.remove('stepping');
   if (!course) return;
   // Translate a step only when it is shown. Chapter names also appear in the navigation.
   for (const item of courses.values()) {
@@ -504,7 +679,13 @@ function showCourse() {
     if (item.hidden!==hide) item.hidden=hide;
   }
   const info=supplements[section];
-  el('chapters').hidden=!!info?.own;
+  el('workshop').classList.toggle('boxed',!!info?.boxed);
+  el('workshop').classList.toggle('actionLines',!!info?.redrawn);
+  // Our own drawings share the screen with close-ups and parts lists. An author's page has it to itself.
+  el('workshop').classList.toggle('shared',!!(info?.own || pieces[section] || course.querySelector('[data-tray]')));
+  // An upright tablet keeps room for close-ups on every step of a guide that has some.
+  el('workshop').classList.toggle('withCloseUps',!!(info?.own?.some(([,detail])=>detail) ||
+    pieces[section]?.some((_,i)=>details[section+'-'+(i+1)])));
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
   // A single path covers every illustrated step, including separate modules.
@@ -513,35 +694,69 @@ function showCourse() {
     const numbers=sequences[section]?.[index];
     return (numbers?.length?numbers:[null]).map(frame=>({step,index,frame}));
   });
+  // Change the batteries comes after the last building step and has its own count.
+  const service=route.filter(r=>r.step.closest('[data-service]')).length, built=route.length-service;
+  const start=node('button','');
+  const zero=node('span','0'), startTitle=node('span',' · '+t('about'));
+  zero.className='chapterIndex';
+  start.append(zero,startTitle);
+  start.setAttribute('aria-label','0 · '+t('about'));
+  start.onclick=()=>{ introduce(); el('title').focus({preventScroll:true}); };
   const buttons = chapters.map((chapter,i)=>{
     for (const span of chapter.querySelectorAll('h2 span[lang]')) span.hidden=span.lang!==root.lang;
     const title=chapter.dataset.tab?t(chapter.dataset.tab):chapter.querySelector('h2 span:not([hidden])').textContent;
+    // A heading that only repeats its button leaves the room to the step.
+    chapter.querySelector('h2').classList.toggle('repeated',!chapter.dataset.tab);
     const button=node('button','');
-    const number=node('span',(i+1)+' · ');
+    const number=node('span',String(i+1));
     number.className='chapterIndex';
-    button.append(number,title);
+    button.append(number,node('span',' · '+title));
+    button.setAttribute('aria-label',(i+1)+' · '+title);
     button.onclick=()=>choose(route.findIndex(r=>r.step===chapter.querySelector('.step')),true);
     return button;
   });
-  el('chapters').replaceChildren(...buttons);
+  el('chapters').replaceChildren(start,...buttons);
   el('chapters').setAttribute('aria-label',el('title').textContent);
   const select=el('stepNumber');
   select.parentElement.hidden=route.length<2;
-  options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+(i+1)+' / '+route.length]));
+  // Module drawings carry their number in the complete build. Keep local progress too.
+  const numbers=route.map((r,i)=>info?.own ? Number(r.step.dataset.step) : i+1);
+  options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+numbers[i]+
+    (i>=built ? ' · '+(i+1-built)+'/'+service : (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+built)]));
+  numbers.forEach((n,i)=>select.options[i].dataset.number=n);
+  select.dataset.built=built;
   select.onchange=()=>choose(select.selectedIndex);
-  el('stepPrev').onclick=()=>choose(select.selectedIndex-1,false,true);
+  el('stepPrev').onclick=()=>select.selectedIndex ? choose(select.selectedIndex-1,false,true) : start.onclick();
   el('stepNext').onclick=()=>choose(select.selectedIndex+1,false,true);
+  // The overview holds what is true of the whole robot. No step repeats it.
+  function introduce() {
+    introducing=true;
+    closePages();
+    el('about').hidden=false;
+    el('workshop').hidden=true;
+    el('guideWiring').open=false;
+    for (const button of buttons) button.removeAttribute('aria-current');
+    start.setAttribute('aria-current','step');
+    revealChapter();
+    const at=progress.get(section) || 0, first=el('startBuild');
+    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t('startBuild');
+    first.onclick=()=>choose(at,true);
+    scrollTo(0,0);
+  }
   function choose(position,focus=false,move=false) {
     if (!route[position]) return;
+    const reading=move && scrollY>0;
+    introducing=false;
+    closePages();
+    el('about').hidden=true;
+    el('workshop').hidden=false;
+    start.removeAttribute('aria-current');
     const {step,index,frame}=route[position];
     for (const span of step.querySelectorAll('span[lang]')) span.hidden=span.lang!==root.lang;
     numberLines(step);
     progress.set(section,position);
-    el('guideWiring').open=position===route.length-1;
-    // The introduction has done its job once building starts.
-    el('detail').classList.toggle('stepping',position>0);
-    el('needs').hidden=position>0 || !el('partsList').childElementCount;
-    select.parentElement.style.setProperty('--done',(position+1)/route.length);
+    el('guideWiring').open=position===built-1;
+    select.parentElement.style.setProperty('--done',Math.min(1,(position+1)/built));
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
       chapter.hidden=chapter!==active;
@@ -554,10 +769,9 @@ function showCourse() {
       if (s.parentElement.hidden!==hide) s.parentElement.hidden=hide;
     }
     select.selectedIndex=position;
-    el('stepPrev').disabled=position===0;
     el('stepNext').disabled=position===route.length-1;
     const page=Number(step.dataset.page);
-    sourceLink(page);
+    sourceLink(page,step.dataset.extraPages);
     clearPreview();
     el('frameHint').hidden=true;
     el('summaryView').hidden=true;
@@ -571,12 +785,14 @@ function showCourse() {
       el('toSteps').focus({preventScroll:true});
     };
     const plate=step.dataset.plate;
-    el('seePage').hidden=!!plate;
+    // A battery step usually has no page in the original.
+    el('seePage').hidden=!!plate || position>=built && !page;
     if (supplements[section]?.own) {
       el('seePage').hidden=true;
-      el('frameHint').hidden=false;
-      el('frameHint').textContent=t('added');
-      el('drawings').append(...ownAssembly(index+1));
+      // The last drawing in each Core Set sequence is a check of the finished assembly.
+      el('frameHint').hidden=info.boxed && position===built-1 || step.dataset.hint==='';
+      el('frameHint').textContent=t(step.dataset.hint || 'added');
+      el('drawings').append(...ownAssembly(index+1,Number(step.dataset.step)));
     } else if(plate) {
       if (page>0 && page<=pagesFor(section)?.length) {
         // Our drawing explains the author's page. It never takes its place.
@@ -590,11 +806,23 @@ function showCourse() {
       const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector(':scope>span[lang]:not([hidden])').textContent);
       view.className='plate';
       // The hint says from which side the robot is seen and what the full colours mean. Empty: a cable is led on a loose part.
-      const hint=step.dataset.hint ?? 'added';
+      // Where the steps list their parts, one without a list adds none. Neither does a step that changes the batteries.
+      const bare=position>=built || !step.dataset.tray && course.querySelector('[data-tray]');
+      const hint=(step.dataset.hint ?? 'added').split(' ').filter(key=>key!=='added' || !bare).join(' ');
       el('frameHint').hidden=!hint;
       if (hint) el('frameHint').textContent=hint.split(' ').map(t).join(' ');
+      if (hint.split(' ').includes('benchGuide')) {
+        const link=node('a',t('benchGuide'));
+        link.href=el('modelDirectory').href.replace('/tree/','/blob/')+'/START.md';
+        link.target='_blank';
+        link.rel='noopener';
+        el('frameHint').textContent=hint.split(' ').filter(key=>key!=='benchGuide').map(t).join(' ');
+        el('frameHint').append(link);
+      }
       el('drawings').append(drawing(view,'build',index+1));
     } else if (pieces[section]) {
+      // Changing the batteries is ours, so it has no page in the author's manual.
+      el('seePage').hidden=!page;
       el('seePage').textContent=t('fullPage')+' '+page;
       el('seePage').onclick=openPage;
       // Steps that build a module on the table say so above the drawing.
@@ -622,9 +850,6 @@ function showCourse() {
       if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
     }
     el('toSteps').onclick=()=>{
-      closeOverview();
-      el('reader').hidden=true;
-      el('workshop').hidden=false;
       let start=steps.findIndex(s=>Number(s.dataset.page)===current);
       if (start<0) {
         const prior=Math.max(0,...steps.map(s=>Number(s.dataset.page)).filter(n=>n<=current));
@@ -632,19 +857,67 @@ function showCourse() {
       }
       choose(page===current ? position : route.findIndex(r=>r.index===Math.max(start,0)),true);
     };
-    // One drawing leads. Parts, close-ups and source pages support it.
+    // One drawing leads. Next come the close-ups and the parts, together in one box, then the words and the source pages.
     const views=[...el('drawings').children];
     const lead=views.find(v=>['build','reference'].includes(v.dataset.kind)) || views[0];
     lead?.classList.add('lead');
-    if (move && el('workshop').getBoundingClientRect().top<0) el('workshop').scrollIntoView();
+    const near=['detail','parts'].flatMap(kind=>views.filter(v=>v!==lead && v.dataset.kind===kind));
+    if (near.length) {
+      const row=node('div',''), strip=near[0].querySelector('.insets');
+      row.classList.toggle('pair',near.length>1);
+      // Three close-ups or more need the whole width of a narrow box.
+      row.classList.toggle('many',strip?.childElementCount>2);
+      row.append(...near);
+      const box=node('div','');
+      box.className='closeUps';
+      box.append(row);
+      lead.after(box);
+      fitCloseUps(strip);
+    }
     if (focus) {
       const heading=active.querySelector('h2');
       heading.tabIndex=-1;
       heading.focus({preventScroll:true});
-      el('workshop').scrollIntoView();
     }
+    // A photo has no height before it arrives. Until then the step is as tall as the screen, so the page can stay in place.
+    const picture=lead?.querySelector('img'), coming=(focus || reading) && picture && !picture.complete;
+    el('workshop').style.minHeight=coming ? '100dvh' : '';
+    if (coming) picture.addEventListener('load',()=>{ if (picture.isConnected) el('workshop').style.minHeight=''; },{once:true});
+    if (focus || reading) el('place').scrollIntoView();
   }
-  choose(progress.get(section)||0);
+  about(built);
+  if (introducing) introduce();
+  else choose(progress.get(section)||0);
+}
+// Two or more close-ups stand in as many columns as make them largest in the room beside the parts.
+let closeUpRoom;
+function fitCloseUps(strip) {
+  closeUpRoom?.disconnect();
+  if (!strip) return;
+  const pictures=[...strip.querySelectorAll('img')];
+  const fit=()=>{
+    const {clientWidth:w,clientHeight:h}=strip, widest=Math.max(...pictures.map(p=>p.naturalWidth/p.naturalHeight || 1));
+    const size=across=>Math.min(w/across/widest,h/Math.ceil(pictures.length/across));
+    const across=pictures.map((_,i)=>i+1).reduce((best,n)=>size(n)>size(best) ? n : best);
+    strip.style.setProperty('--across',across);
+  };
+  for (const picture of pictures) picture.addEventListener('load',fit,{once:true});
+  closeUpRoom=new ResizeObserver(fit);
+  closeUpRoom.observe(strip);
+}
+function about(steps) {
+  const whole=section===guide, own=supplements[section];
+  const shown=whole || own?.own || own?.cover ? section : guide;
+  const old=el('portrait').querySelector('img');
+  if (old?.src.startsWith('blob:')) URL.revokeObjectURL(old.src);
+  el('portrait').replaceChildren(...(hasPictures(shown) ? [cataloguePicture(shown,whole && version)] : []));
+  const facts=[whole && levels[guide] && t('level-'+levels[guide].level), t('steps').replace('#',steps), kitLabel(version)].filter(Boolean);
+  el('facts').replaceChildren(node('span',facts.join(' · ')),versionMark(version,true));
+  const rows=whole && (overviews[version] || overviews[guide]) || [];
+  el('abilities').hidden=!rows.length;
+  el('abilitiesTitle').textContent=t('abilities');
+  el('features').replaceChildren(...rows.map(row=>node('li',row[locale])));
+  el('needs').hidden=!el('partsList').childElementCount || (guide==='driving-base' && !whole);
 }
 // Frame a part of a page in CSS without altering the original page or its credits.
 function cutout(picture,w,h,[x,y,width,height]) {
@@ -660,7 +933,7 @@ function cutout(picture,w,h,[x,y,width,height]) {
   window.append(picture);
   return window;
 }
-function cataloguePicture(id) {
+function cataloguePicture(id,variant) {
   const wrapper=node('span','');
   wrapper.className='portrait';
   const picture=node('img','');
@@ -681,6 +954,8 @@ function cataloguePicture(id) {
     picture.src=sheets.has(id)||bundled.has(id)?'illustrations/covers/'+id+'.png':sourceFor(id,0);
     wrapper.append(picture);
   }
+  // Versions that share a guide can each have a picture of the finished robot.
+  if (portraits.includes(variant)) picture.src='illustrations/covers/'+variant+'.png';
   return wrapper;
 }
 let kind='';
@@ -706,10 +981,10 @@ function card(item,fitting) {
   button.onclick=()=>{
     selected=item;
     version=fitting.id;
-    options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
+    options('module',[[item.id,t(item.id==='quadcopter'?'quadAirframe':'base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,moduleName(item,k)])]);
     view(true);
     selectTab(el('buildTab'));
-    el('portrait').replaceChildren(...(ready ? [cataloguePicture(shown)] : []));
+    introducing=true;
     show();
     el('title').focus();
     scrollTo(0,0);
@@ -724,9 +999,9 @@ function drawCards() {
   const found=Object.fromEntries(Object.keys(kinds).map(id=>[id,{cards:[]}]));
   for (const item of items) {
     let profiles=item.profiles;
-    // Discovery shares one guide. Match a version name or kit number
+    // Match a version name or kit number
     // (e.g. 95650) on the same profile as the set and colour filters.
-    if (searching && item.id==='discovery') {
+    if (searching && ['discovery','enterprise','track3r'].includes(item.id)) {
       const matches=profiles.map(p=>[p.name,profileName(p),p.id,p.kit,...variants[p.id].name].join(' ').toLowerCase().split(/\s+/));
       const specific=term.filter(w=>matches.some(words=>words.includes(w)));
       profiles=profiles.filter((p,i)=>specific.every(w=>matches[i].includes(w)));
@@ -805,6 +1080,7 @@ function selectTab(active) {
     tab.tabIndex=tab===active ? 0 : -1;
     el(tab.getAttribute('aria-controls')).hidden=tab!==active;
   }
+  el('chapters').hidden=active!==el('buildTab');
   if (active===el('buildTab')) revealChapter();
 }
 for (const tab of tabs) {
@@ -828,11 +1104,12 @@ function showVersions() {
     const {name,about}=variants[p.id], button=node('button','');
     button.dataset.version=p.id;
     button.setAttribute('aria-pressed',String(p.id===version));
-    if (profiles.some(p=>p.guide)) button.append(cataloguePicture(p.guide || selected.id));
+    if (profiles.some(p=>p.guide || portraits.includes(p.id))) button.append(cataloguePicture(p.guide || selected.id,p.id));
     button.append(node('b',name[locale]),versionMark(p.id,true),node('span',about?.[locale] || ''),
       node('small',[p.id===version && '✓ '+t('variantNow'),kitLabel(p.id) || (p.kit!=='EV3' && p.kit)].filter(Boolean).join(' · ')));
     button.onclick=()=>{
       version=p.id;
+      introducing=true;
       show();
       selectTab(el('buildTab'));
       el('buildTab').focus();
@@ -885,7 +1162,8 @@ function showParts() {
   if (el('partCard').open) el('partCard').close();
   const list=el('partsList');
   list.replaceChildren();
-  const groups=Object.entries(needs[version] || needs[guide] || {});
+  // A module's note goes before the version's, and both before the guide's own.
+  const groups=Object.entries((section!==guide && needs[section]) || needs[version] || needs[guide] || needs[selected.id] || {});
   el('needsTitle').textContent=groups.length ? t('need-'+groups[0][0]) : '';
   for (const [group,rows] of groups) {
     const fold=group==='details';
@@ -903,7 +1181,8 @@ function showParts() {
 }
 function introduction(id) {
   const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
-  el('summary').textContent=(guide!==id && variants[guide]?.about || summary)[locale];
+  // A version with features of its own, or with its own drawings, says what it is in its own words.
+  el('summary').textContent=((guide!==id || version!==id && overviews[version]) && variants[version]?.about || summary)[locale];
   // Limits and motor directions of our own models belong beside the tasks, where the program is written.
   el('use').hidden=!use.length;
   el('useTitle').textContent=t('projectSetup');
@@ -913,7 +1192,11 @@ function introduction(id) {
     const li=node('li','');
     const brief=node('dl','');
     for (const [field,label] of [['setup','projectSetup'],['task','projectTask'],['check','projectCheck']]) {
-      brief.append(node('dt',t(label)),node('dd',activities[key][field][locale]));
+      // Show only the safe planning instructions for the unloaded arm of our own guide.
+      const paper=id==='robot-arm' && supplements[id]?.redrawn && (key==='grasp' || key==='transfer');
+      const body=paper ? t(field==='setup'?'armPaper':'armPaper-'+key+'-'+field)
+                       : activities[key][field][locale];
+      brief.append(node('dt',t(label)),node('dd',body));
     }
     li.append(node('h3',activities[key].name[locale]),brief);
     if (sources[key]) {
@@ -945,6 +1228,9 @@ function sure() {
 }
 const ticks={builtIt:['builtHolds','builtSame','builtMoves','builtRuns'],
   problem:['issueFit','issuePicture','issueParts','issueText','issueLoose']};
+// A display model is never powered, as its own steps say, so its report asks only about building.
+const powered=['builtMoves','builtRuns'];
+const displayOnly=()=>!!courses.get(guide)?.querySelector('[data-hint~="quadStatic"]');
 function openReport(kind) {
   const name=el('title').textContent;
   el('reportTitle').textContent=t(kind)+' · '+name;
@@ -954,8 +1240,11 @@ function openReport(kind) {
   const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
   el('reportStep').hidden=kind!=='problem' || !steps.options.length;
   el('reportStep').querySelector('span').textContent=t('step');
-  step.replaceChildren(...Array.from(steps.options,(_,i)=>new Option(i+1,i+1,false,i===steps.selectedIndex)));
-  el('reportTicks').replaceChildren(...ticks[kind].map(key=>{
+  // A report from the overview is about the overview, unless a step is chosen.
+  const overview=!el('about').hidden;
+  step.replaceChildren(new Option(t('about'),'',false,overview),...Array.from(steps.options,({dataset:{number}},i)=>
+    new Option(number,number,false,!overview && i===steps.selectedIndex)));
+  el('reportTicks').replaceChildren(...ticks[kind].filter(key=>!displayOnly() || !powered.includes(key)).map(key=>{
     const label=node('label',''), box=node('input','');
     box.type='checkbox';
     box.value=key;
@@ -965,8 +1254,8 @@ function openReport(kind) {
   // The title stays in English, so all reports sort together.
   const fill=()=>{
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
-    const at=el('reportStep').hidden ? '' : ' · step '+step.value;
-    const body=['**'+name+'**'+(at&&' · '+t('step')+' '+step.value),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
+    const at=el('reportStep').hidden ? '' : step.value ? ' · step '+step.value : ' · overview';
+    const body=['**'+name+'**'+(at&&' · '+(step.value ? t('step')+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
@@ -984,31 +1273,40 @@ function show() {
   const p = selected.profiles.find(p=>p.id===version);
   // Most versions share the robot's guide. A few have drawings of their own.
   guide = p.guide || selected.id;
-  el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(guide);
+  el('modelDirectory').href = 'https://github.com/aacchhee/ev3-models/tree/main/robots/' + encodeURIComponent(selected.id==='track3r' ? selected.id : guide);
   el('modelDirectory').querySelector('span').textContent=t('modelDirectory');
   section = p.guide || el('module').value;
   el('module').hidden = !selected.modules || !!p.guide;
   showVersions();
   el('title').textContent = p.guide ? profileName(selected.profiles[0])+' · '+variants[p.id].name[locale] : profileName(p);
-  if (selected.profiles.some(p=>p.guide)) el('portrait').replaceChildren(cataloguePicture(guide));
   introduction(selected.id);
   el('sure').open=false;
   sure();
-  el('guideWiring').hidden=!Object.keys(p.ports).length;
+  el('wiring').textContent=t('wiring')+(guide==='quadcopter'?' · '+t('quadVirtual'):'');
+  // A guide in parts can list what each part plugs in. The rest show every port of the version.
+  const part=section.split('/')[1] || 'base', used=selected.partPorts?.[part];
+  const ports=[...'ABCD1234'].filter(port=>p.ports[port] && (used===undefined || used.includes(port)));
+  // A module with its own preparation note has its own devices, not the ports of the main build.
+  el('guideWiring').hidden=!ports.length || (section!==guide && !!needs[section]);
   el('guideWiring').open=false;
   el('ports').replaceChildren();
-  for (const port of 'ABCD1234') {
-    if (!p.ports[port]) continue;
+  for (const port of ports) {
     const box = document.createElement('div'), pin = node('b',port);
     if (/\d/.test(port)) pin.className = 'sensor';
     const side=p.drive?.indexOf(port) ?? -1;
-    const role=p.roles?.[port] ?? p.ports[port];
-    const pair=(version==='discovery-dual' || version==='droidbot-2') && p.ports[port]==='color';
-    const name=pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
-      t(side<0 ? role : side===0 ? 'wireLeft' : 'wireRight');
+    const pair=['discovery-dual','enterprise-dual','droidbot-2'].includes(version) && p.ports[port]==='color';
+    const role=p.roles?.[port];
+    const kind=p.ports[port];
+    const roleName=role && labels['role-'+role]?.[locale];
+    const modelRole='port-'+version+'-'+port;
+    const name=labels[modelRole] ? t(kind)+' · '+t(modelRole) : pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
+      roleName ? (role===kind && role!=='touch' ? roleName : roleName+' · '+t(kind)) :
+      t(side<0 ? role || kind : side===0 ? 'wireLeft' : 'wireRight');
     const number=p.optionalParts[port];
     const device=number==='53787'?partCards[number].name[locale]:name;
-    box.append(pin,number ? partLine('span',device+' '+number+' · '+t('optional')) : node('span',name));
+    // Within one part, only what that part can do without is optional.
+    const optional=used===undefined || !!selected.partOptional?.[part]?.includes(port);
+    box.append(pin,number ? partLine('span',device+' '+number+(optional ? ' · '+t('optional') : '')) : node('span',name));
     el('ports').append(box);
   }
   showCourse();
@@ -1074,6 +1372,8 @@ function translate() {
   }
   el('overview').textContent=t('overview');
   el('toSteps').textContent=t('toSteps');
+  el('printStep').textContent=t('printStep');
+  el('printPage').textContent=t('printPage');
   el('stepNumber').setAttribute('aria-label',t('step'));
   el('stepPrev').textContent=t('stepBack');
   el('stepNext').textContent=t('stepForward');
@@ -1099,7 +1399,7 @@ function translate() {
     const portsOpen=el('guideWiring').open;
     const reading=!el('reader').hidden && courses.has(section);
     const page=current;
-    options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],el('module').value);
+    options('module',[[selected.id,t(selected.id==='quadcopter'?'quadAirframe':'base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,moduleName(selected,k)])],el('module').value);
     show();
     if (reading) {
       el('workshop').hidden=true;
@@ -1145,6 +1445,10 @@ function storedPack() {
   });
 }
 let thumbnails=[];
+function closePages() {
+  closeOverview();
+  el('reader').hidden=true;
+}
 function closeOverview() {
   el('thumbs').replaceChildren();
   el('thumbs').hidden=true;
@@ -1249,7 +1553,10 @@ el('clear').onclick=()=>{
   drawCards();
   el('find').focus();
 };
-el('module').onchange=show;
+el('module').onchange=()=>{
+  introducing=true;
+  show();
+};
 el('lang').onchange=()=>{
   locale=el('lang').selectedIndex;
   translate();
@@ -1273,6 +1580,7 @@ if (typeof includedPages !== 'undefined') {
   book={sections,keys:new Set([...sections.keys()].map(k=>k.split('/')[0]))};
 }
 translate();
+readResources().catch(()=>{});
 // A link such as ?view=guides&robot=simple-sugo-standard opens one robot, or one version of it.
 let wanted;
 try { wanted=new URLSearchParams(parent.location.search).get('robot'); } catch {}
@@ -1288,6 +1596,12 @@ storedPack().then(async file=>{
   }
 }).catch(()=>{});
 document.addEventListener('keydown',event=>{
+  // The keyboard shortcut prints the guide's own frame too.
+  if ((event.ctrlKey || event.metaKey) && !event.altKey && !event.shiftKey && event.code==='KeyP') {
+    event.preventDefault();
+    window.print();
+    return;
+  }
   if (el('largeDrawing').open || el('report').open || el('partCard').open) return;
   if (event.key==='Escape') {
     if (!el('zoomMenu').hidden && el('guideZoom').open) {
@@ -1312,6 +1626,10 @@ document.addEventListener('keydown',event=>{
     else if (embedded) el('back').click();
   }
   if (!selected || el('instructions').hidden || /INPUT|SELECT/.test(event.target.tagName)) return;
+  if (!el('about').hidden) {
+    if (event.key==='ArrowRight') el('startBuild').click();
+    return;
+  }
   const stepMode=!el('workshop').hidden;
   if (!stepMode && el('reader').hidden) return;
   if (event.key==='ArrowRight') el(stepMode?'stepNext':'next').click();

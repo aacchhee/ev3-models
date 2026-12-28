@@ -26,7 +26,7 @@ button:hover,a:hover{border-color:#6256c7;background:#f8f7ff}
 #more{border-radius:0 .65rem .65rem 0}
 .narrow-guide #zoomControls{position:absolute;z-index:5;inset:calc(100% + .3rem) 0 auto auto;width:10rem;padding:.35rem;border:1px solid #cbd4e3;
   border-radius:.85rem;background:white;box-shadow:0 .3rem 1rem #19284626}
-#zoomMenu{display:flex;align-items:center;justify-content:center;gap:.2rem;width:100%;min-height:2.8rem;padding-inline:.25rem;
+#zoomMenu{display:flex;align-items:center;justify-content:center;gap:.15rem;width:100%;min-height:2.8rem;padding-inline:.15rem;
   list-style:none;border:1px solid #cbd4e3;border-radius:.65rem;background:white;cursor:pointer;touch-action:manipulation;
   font-size:.9rem;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 #zoomMenu::-webkit-details-marker{display:none}
@@ -42,7 +42,7 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 .portrait>img{display:block;width:100%;height:11.4rem;object-fit:contain}
 .portrait .cutout{max-width:calc(11.4rem * var(--ratio))}
 #workshop{margin-top:1rem;padding:clamp(.7rem,3vw,1.4rem);background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
-#chapters{display:flex;gap:.36rem;overflow-x:auto;margin-bottom:.8rem;padding:.25rem .22rem .38rem}
+#chapters{display:flex;gap:.36rem;overflow-x:auto;padding:.25rem .22rem .38rem}
 #chapters button{flex:1 0 auto;font-weight:600;color:#364765;padding:.4rem .65rem;white-space:nowrap}
 #chapters [aria-current]{background:#146759;color:white;border-color:#146759}
 #guideContent{max-width:53rem;margin:auto;line-height:1.5}
@@ -55,19 +55,26 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 .numbered .line::before{content:counter(line) '.';left:0}
 .stepParts{display:block;margin-top:.4rem;color:#435b79;font-variant-numeric:tabular-nums}
 .sheets{display:none}
-#workshop .bar,.stepBar{margin:.9rem auto 0;max-width:53rem}
+#workshop .bar{margin:.9rem auto 0;max-width:53rem}
 .stepBar{display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;align-items:stretch;gap:.5rem;
-  padding:.5rem 0;background:white;border-top:1px solid #e3e8f1}
+  background:white;border-top:1px solid #e3e8f1}
 .stepBar button,#stepNumber{font-weight:650;padding:.5rem .7rem}
 #stepNumber{font-variant-numeric:tabular-nums;text-align:center;border-color:transparent;background:#f3f5fa}
 #stepNext{background:#5142be;color:white;border-color:#5142be}
 #stepNext:hover{background:#4034a0}
 #stepPrev{color:#413698}
 #references{margin-top:.2rem;justify-content:center}
-#references button{font-size:.93rem;color:#125a51;background:none;border-color:transparent;text-decoration:underline;text-underline-offset:.18em}
-#references button:hover{background:#eef8f6}
+#references button,#printPage{font-size:.93rem;color:#125a51;background:none;border-color:transparent;text-decoration:underline;text-underline-offset:.18em}
+#references button:hover,#printPage:hover{background:#eef8f6}
 #toSteps{color:#125a51;border-color:#9bcbc5}
-@media(min-height:30rem){.stepBar{position:sticky;bottom:0;z-index:2}}
+/* Back, Step and Next stay at the bottom of the window on every step, whatever the height of the drawing or the words.
+   Nothing around them may become a container, because a fixed bar would then follow that box instead of the window. */
+.stepBar{position:fixed;z-index:3;inset:auto 0 0;margin:0;
+  padding:.5rem max(calc(1.9rem / var(--zoom)),calc((100% - 117rem) / 2)) calc(.5rem + env(safe-area-inset-bottom,0px))}
+#detail{padding-bottom:calc(4.6rem + env(safe-area-inset-bottom,0px))}
+/* A swipe past the end stays in the guide. It would move the browser's address bar, and the window with it. */
+html{scroll-padding-bottom:4.8rem;overscroll-behavior:contain}
+.narrow-guide .stepBar{padding-inline:.65rem}
 #toSteps{margin-top:.8rem}
 #drawings{max-width:53rem;display:grid;margin:1rem auto 0;gap:.75rem;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
 #drawings:has(>:nth-child(3)){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}
@@ -107,7 +114,6 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 }
 @media(max-width:360px){#drawings:has(>:nth-child(3)){grid-template-columns:1fr}}
 #cards small{color:#48597a}
-h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
 #detail{max-width:64rem;margin:auto}
 #guideNav{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;
   padding:.45rem;background:white;border:1px solid #d9dfee;border-radius:.85rem;margin-bottom:.7rem}
@@ -142,10 +148,15 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 }
 /* WebKit scales rem lengths with the root. On narrow screens enlarge the content
    directly so navigation and the step buttons remain usable at every zoom. */
-:root:not(.narrow-guide){zoom:var(--zoom)}
+@media screen{:root:not(.narrow-guide){zoom:var(--zoom)}}
 .narrow-guide main{padding-inline:.65rem}
-.narrow-guide :is(#guideContent,#needs,#frameHint,#projects,#variants,#summary,#guideWiring,
-  #attribution,#cards,#pageDetail,#sheet,#largeDrawing),.narrow-guide #drawings>*{zoom:var(--zoom)}
+/* A phone shows the numbers of the sections and the name of the open one. */
+.narrow-guide #chapters button:not([aria-current]) span+span{display:none}
+.narrow-guide #chapters button{min-width:2.4rem;padding-inline:.3rem;font-size:.95rem}
+.narrow-guide #title{font-size:.95rem}
+.narrow-guide #place .guideTitle{max-width:48%}
+.narrow-guide :is(#guideContent,#about,#frameHint,#projects,#variants,#guideWiring,
+  #attribution,#cards,#pageDetail,#sheet),.narrow-guide #drawings>*{zoom:var(--zoom)}
 .narrow-guide body:has(#guideTabs>#lang) header{display:none}
 .narrow-guide #guideNav{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.3rem;padding:.25rem;margin-bottom:.3rem}
 .narrow-guide #guideNav:has(#guideTabs>#lang){column-gap:.2rem;padding-inline:.2rem}
@@ -164,15 +175,7 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 .narrow-guide #guideTabs>#lang option{color:#192846}
 .narrow-guide #guideZoom{width:3.85rem}
 .narrow-guide #results #guideZoom{width:3.85rem;justify-self:end}
-.narrow-guide #intro #portrait{display:none}
-.narrow-guide #detail #intro #title{font-size:1rem;letter-spacing:-.025em}
-#intro{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
-#portrait{flex:0 1 15rem;max-width:100%;margin:auto}
-#portrait:empty{display:none}
-#intro>div:last-child{flex:1 1 18rem;min-width:0}
-#intro h1{margin:0;line-height:1.15}
 .guideTitle{display:flex;align-items:center;position:relative;max-width:100%}
-#summary{font-size:1.12rem;margin:.55rem 0 1rem;max-width:58ch}
 #use{padding:.9rem 1rem;border-radius:1rem;background:#fdf3d0;color:#3b3312}
 #use h2{margin:0;font-size:1.1rem}
 #use p{margin:.45rem 0 0;max-width:80ch}
@@ -197,17 +200,6 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
   .guideChoice{flex:1 1 10rem;min-width:0;flex-wrap:nowrap}
   .guideChoice select{flex:1 1 5rem;padding-inline:.4rem}
   #guideNav #list,#guideNav [role=tab]{padding-inline:.5rem;font-size:.94rem}
-  #intro{gap:.65rem}
-  #intro>div:last-child{flex:1 1 10rem}
-  #intro h1{font-size:1.4rem}
-  #portrait{flex:0 0 min(7rem,32%);margin:0}
-  #portrait .portrait{height:6.6rem;padding:.25rem}
-  #portrait .portrait>img{height:6.1rem}
-  #portrait .cutout{max-width:calc(6.1rem * var(--ratio))}
-  #summary{font-size:.95rem;margin:.35rem 0 0}
-  #chapters{gap:.25rem}
-  #chapters button{flex-grow:0;font-size:.89rem;padding-inline:.34rem}
-  #chapters .chapterIndex{display:none}
 }
 #page{width:4.3rem;padding-inline:.35rem}
 #jump{width:100%;accent-color:#5142be;cursor:pointer}
@@ -248,6 +240,7 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 #guideWiring{margin-top:.35rem;border-bottom:1px solid #d9dfee}
 #wiring{cursor:pointer;color:#3f359c;font-size:.94rem;font-weight:600;min-height:2.75rem;padding:.65rem 0}
 #ports{display:flex;flex-wrap:wrap;gap:.45rem 1rem;font-size:.9rem;padding-bottom:.65rem}
+#guideWiring{container:guide / inline-size}
 #ports div{display:flex;gap:.4rem;align-items:center;max-width:100%}
 #ports div>span{min-width:0}
 /* Match badge and column widths to the scaled text, also when WebKit zooms only the content. */
@@ -284,6 +277,8 @@ h2{font-size:1.2rem;margin:0}
 .sheetPreview{cursor:zoom-in}
 .sheetPreview:only-child{grid-column:1/-1}
 #frameHint{margin:.5rem auto 0;max-width:53rem;color:#37516a}
+#frameHint a{display:block;width:fit-content;max-width:100%;box-sizing:border-box;margin:.6rem auto 0}
+#frameHint a:is(:hover,:focus-visible,:active){color:white;background:#4034a0;text-decoration-thickness:2px}
 #pageDetail{float:right;width:min(32%,20rem);margin:.4rem 0 .45rem .6rem}
 #pageDetail button{width:100%}
 #pageDetail img{max-height:35dvh}
@@ -306,7 +301,7 @@ h2{font-size:1.2rem;margin:0}
 #detailScroll.big :is(.inventory,.insets) img{height:auto;max-height:none}
 @media(min-height:34rem) and (min-width:44rem){
   header{position:sticky;top:0;z-index:4}
-  html:not(.tabbed){scroll-padding-top:4.4rem}
+  html:is(:not(.tabbed),.compact-guide){scroll-padding-top:4.4rem}
 }
 @media(max-width:650px){
   #drawings:has(>:nth-child(3)){grid-template-columns:minmax(0,1fr)}
@@ -315,10 +310,10 @@ h2{font-size:1.2rem;margin:0}
   .inventory img{height:4.4rem}
 }
 #compare{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}
-@media(min-height:34rem) and (min-width:44rem){html:not(.tabbed) body:not(.reading) #reader .bar{top:3.6rem}}
+@media(min-height:34rem) and (min-width:44rem){html:is(:not(.tabbed),.compact-guide) body:not(.reading) #reader .bar{top:3.6rem}}
 
 /* Mint is the next action, violet is the current place. The editor uses the same pair. */
-:root{--zoom:1;--screen:calc(100dvh / var(--zoom))}
+:root{--zoom:1;--screen:100dvh}
 #back{background:white;color:#172541}
 #chapters [aria-current],#guideNav [aria-selected=true]{background:#5142be;border-color:#5142be;color:white}
 #stepNext{background:#8be6cf;border-color:#8be6cf;color:#103a33}
@@ -328,22 +323,50 @@ h2{font-size:1.2rem;margin:0}
 
 /* Library: robots first, then plain rows for guides that live elsewhere. */
 
+/* The name shares one line with the sections of the guide, so the drawing gets the height. */
+#place{display:flex;align-items:center;gap:.2rem .7rem}
+#place .guideTitle{flex:0 1 auto;max-width:42%}
+#title{margin:0;font-size:1.2rem;line-height:1.2;letter-spacing:-.025em}
+#chapters{flex:1 1 0;min-width:0}
+
+/* The overview: the finished robot, what it can do and what it takes. */
+#about{margin-top:.4rem;padding:.7rem .7rem 0;background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
+#portrait:empty{display:none}
+#portrait .portrait{height:auto;padding:0;border-radius:0}
+/* Where the tabs stand above the name, the whole robot still ends above the Start button. */
+@media(min-height:30rem){.wide:not(.compact-guide) #portrait{--lead:clamp(11rem,calc(var(--screen) - 19.2rem),80rem)}}
+#portrait .portrait>img{height:var(--lead)}
+/* Where the words stand below, the picture is only as high as it needs. Zoom would leave an empty area above the robot. */
+html:not(.side) #portrait .portrait>img{height:auto;min-height:8rem;max-height:var(--lead)}
+#portrait .portrait .cutout{max-width:min(calc(var(--lead) * var(--ratio)),calc(var(--natural) * 2.5))}
+#aboutText>*{margin:0 0 .8rem}
+#summary{font-size:1.15rem;line-height:1.4;max-width:58ch}
+#facts{display:flex;flex-wrap:wrap;gap:.2rem 1rem;color:#37516a;font-size:.95rem}
+#abilities h2{font-size:1.1rem}
+#features{margin:.35rem 0 0;padding-inline-start:1.15em;max-width:58ch}
+#features li+li{margin-top:.3rem}
+#features li::marker{color:#5142be}
+#about .stepBar{grid-template-columns:1fr}
+/* Start stands where Next will be. */
+.side #about .stepBar{grid-template-columns:1fr 1fr}
+.side #startBuild{grid-column:2}
+#about .stepBar::before{display:none}
+#startBuild{background:#8be6cf;border-color:#8be6cf;color:#103a33}
+/* Like the step buttons, it keeps its size at any zoom, so the words stay in view above it. */
+.narrow-guide #about .stepBar{zoom:calc(1 / var(--zoom))}
+#startBuild:hover{background:#b3ffed;border-color:#8be6cf}
+.side #about{display:grid;grid-template-columns:minmax(0,1fr) clamp(calc(16rem / var(--zoom)),34%,calc(30rem / var(--zoom)));gap:0 calc(1.4rem / var(--zoom))}
+.side #about:not(:has(.portrait)){grid-template-columns:minmax(0,1fr)}
+.side #aboutText{align-self:center;padding-top:.3rem}
+@media(min-width:1600px){.side #aboutText{font-size:1.12rem}}
+.side #about:not(:has(.portrait)) #portrait{display:none}
+
 /* A step is one screen: the drawing leads, words and parts stay beside it. */
-#intro{flex-wrap:nowrap;gap:1rem}
-#portrait{flex:0 0 min(10rem,30%);margin:0}
-#portrait .portrait{height:7.4rem;padding:.3rem}
-#portrait .portrait>img{height:6.8rem}
-#portrait .cutout{max-width:calc(6.8rem * var(--ratio))}
-#summary{margin-bottom:0}
-.stepping:has(#projects[hidden]) #intro :is(#portrait,#summary),
-.stepping:has(#projects[hidden]) #portrait{display:none}
-.stepping:has(#projects[hidden]) #intro h1{font-size:1rem;letter-spacing:0;color:#475874}
-#detail{max-width:none;container:guide / inline-size}
+#detail{max-width:none}
 main:has(>#detail:not([hidden])){max-width:120rem}
 #workshop{margin-top:.6rem;padding:.7rem clamp(.7rem,2vw,1.2rem)}
-#chapters{margin-bottom:.4rem}
 #chapters button{flex-grow:0}
-#guideContent,#frameHint,#workshop .bar,.stepBar,#drawings{max-width:none}
+#guideContent,#frameHint,#workshop .bar,#drawings{max-width:none}
 #guideContent p{max-width:70ch}
 #frameHint{margin-top:.4rem;font-size:.92rem}
 #drawings,#drawings:has(>:nth-child(3)),#drawings:has(.sheetPreview.drawing){display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem}
@@ -357,7 +380,6 @@ main:has(>#detail:not([hidden])){max-width:120rem}
 #drawings .inventory>span{flex:0 0 auto;width:min(100%,4.6rem);text-align:center}
 #drawings .inventory img{height:3.6rem}
 #drawings .insets img{height:clamp(8rem,calc(var(--screen) * .2),13rem)}
-.stepBar{margin-top:.6rem}
 #needs{margin:.6rem 0;padding:.55rem .7rem;font-size:.94rem;line-height:1.35;border-radius:.65rem;background:#fdf3d0;color:#3b3312}
 #needs h2{margin:0;font-size:1rem}
 #partsList{max-width:70ch}
@@ -387,42 +409,80 @@ html:has(#partCard[open]){overflow:hidden}
 #partsList details[open] summary{padding-bottom:.25rem}
 
 /* .side is set by the reader, because media queries do not see the guide zoom. */
-.side #workshop{display:grid;grid-template-columns:minmax(0,1fr) clamp(13.5rem,21%,19rem);grid-template-rows:repeat(6,auto) minmax(0,1fr) auto;column-gap:1.1rem}
-.side #workshop>#chapters,.side #workshop>.stepBar{grid-column:1/-1}
-.side #workshop>.stepBar{grid-row:8;margin-inline:0}
-.side #workshop>:is(#guideContent,#needs,#frameHint,#references),.side #drawings>*{grid-column:2;margin-inline:0;min-width:0}
+.side #workshop{display:grid;grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),21%,calc(19rem / var(--zoom)));
+  grid-template-rows:auto auto auto auto minmax(0,1fr) auto;column-gap:calc(1.1rem / var(--zoom))}
+/* Close-ups, parts and words take the width that a drawing 1.4 times as wide as high leaves over. */
+.side #workshop.shared{grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),calc(100% - var(--lead) * 1.4 - 1.1rem / var(--zoom)),calc(30rem / var(--zoom)))}
+.side #workshop>:is(#guideContent,#frameHint,#references),.side #drawings>*{grid-column:2;margin-inline:0;min-width:0}
 .side #drawings,.side #drawings:has(>:nth-child(3)),.side #drawings:has(.sheetPreview.drawing){display:contents}
 .side #drawings>*{margin-top:.6rem;align-self:start}
-.side #drawings>.lead{grid-column:1;grid-row:2/8;margin-top:0;align-self:stretch}
+.side #drawings>.lead{grid-column:1;grid-row:1/6;margin-top:0;align-self:stretch}
+/* Close-ups fill the height that the parts and the words leave beside the drawing. */
+.side #workshop:has(.closeUps [data-kind=detail]){grid-template-rows:minmax(auto,1fr) auto auto auto auto auto}
+.side #drawings>.closeUps{grid-row:1;margin-top:0;align-self:stretch}
+.side #guideContent{grid-row:2}
+.side #frameHint{grid-row:3}
+.side #drawings>.sheetPreview:not(.lead){grid-row:4}
+.side #workshop>#references{grid-row:6}
 .side #workshop>#references{align-self:end;justify-content:flex-start}
 .side #workshop #references button{padding-inline:0}
 /* In a narrow window the drawing comes first, then the words. */
 html:not(.side) #workshop{display:flex;flex-direction:column}
 html:not(.side) #workshop>*{flex:none;width:100%}
-/* First the build, then the words, the parts and last the author's page. */
+/* First the build, then the close-ups and parts, the words and last the author's page. */
 html:not(.side) #drawings,html:not(.side) #drawings:has(>:nth-child(3)),html:not(.side) #drawings:has(.sheetPreview.drawing){display:contents}
 html:not(.side) #drawings>*{order:4;margin-top:.6rem;flex:none;width:100%}
 html:not(.side) #drawings>.lead{order:1}
-html:not(.side) #workshop>:is(#guideContent,#frameHint){order:2;margin-top:.6rem}
-html:not(.side) #drawings>.drawing:is([data-kind=parts],[data-kind=detail]){order:3}
-html:not(.side) #workshop>.stepBar{order:5}
+html:not(.side) #drawings>.closeUps{order:2}
+html:not(.side) #workshop>:is(#guideContent,#frameHint){order:3;margin-top:.6rem}
 html:not(.side) #workshop>#references{order:6}
-html:not(.side) #drawings .drawing[data-kind=parts]{grid-template:auto/auto minmax(0,1fr);align-items:center;padding-block:.3rem}
-/* At large zoom even one part and its square length label need a full row. */
-html:not(.side) #drawings .drawing[data-kind=parts]:has(>.inventory){display:flex;flex-wrap:wrap}
-html:not(.side) #drawings .drawing[data-kind=parts]>.inventory{flex:1 1 4.6rem;min-width:0}
-html:not(.side) #drawings .drawing[data-kind=parts] b{flex-direction:column;align-items:flex-start}
-html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
-@media(max-width:580px){
-  #portrait{flex-basis:min(6rem,28%)}
-  #portrait .portrait{height:5.2rem}
-  #portrait .portrait>img{height:4.6rem}
-  #portrait .cutout{max-width:calc(4.6rem * var(--ratio))}
-  .guideChoice{flex:1 1 auto}
-  #drawings .lead .plate{height:clamp(13rem,calc(var(--screen) - 33rem),30rem)}
+/* Close-ups and parts stand next to each other, or below each other in a narrow column. A close-up takes the room
+   it is given, so the box is as high as the parts need, or higher where the screen has room. */
+.closeUps{container:closeUps/inline-size;display:grid;min-width:0}
+.closeUps>div{display:grid;gap:.5rem;grid-template-rows:minmax(0,1fr) auto}
+.closeUps>div:not(:has([data-kind=detail])){grid-template-rows:auto}
+#drawings .closeUps .drawing{padding:.35rem .5rem .5rem;gap:.2rem;grid-template-rows:auto minmax(0,1fr)}
+.closeUps .drawing>b{min-height:1.5rem}
+.closeUps [data-kind=detail]>:is(.plate,.insets){height:0;min-height:max(100%,9rem);max-height:none}
+#drawings .closeUps .insets{gap:.4rem;grid-template-columns:repeat(var(--across,1),minmax(0,1fr));grid-auto-rows:minmax(0,1fr)}
+#drawings .closeUps .insets img{position:absolute;inset:0;height:100%;max-height:none}
+.closeUps .insets strong{z-index:1}
+#drawings .closeUps .inventory{align-content:start;align-self:start;gap:.35rem .5rem}
+#drawings .closeUps .inventory img{height:3.2rem;margin-bottom:.1rem}
+#drawings .closeUps .drawing{grid-column:auto}
+/* Beside a close-up, up to three parts make one column and more make two. A wide box saves height with up to three. */
+@container closeUps (min-width:17rem){
+  .closeUps>.pair:not(.many){grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr)}
+  #drawings .closeUps>.pair:not(.many) .inventory{display:grid;grid-template-columns:repeat(var(--columns,1),4.5rem)}
+  .closeUps .inventory:has(>:nth-child(4)){--columns:2}
 }
+@container closeUps (min-width:34rem){
+  .closeUps>.pair.pair{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr)}
+  #drawings .closeUps>.pair.pair .inventory{display:grid;grid-template-columns:repeat(var(--columns,1),4.5rem)}
+  .closeUps .inventory:has(>:nth-child(2)){--columns:2}
+  .closeUps .inventory:has(>:nth-child(3)){--columns:3}
+  .closeUps [data-kind=detail]>:is(.plate,.insets){min-height:max(100%,11rem)}
+}
+/* The words stay for a screen reader, and for the focus. */
+#guideContent .repeated{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:580px){
+  .guideChoice{flex:1 1 auto}
+}
+/* A parts box printed into a drawing is too small to read on a small screen. The tray repeats it there. */
+@media(min-height:30rem){:root:not(.narrow-guide) #workshop.boxed .drawing[data-kind=parts]{display:none}}
+/* Leave room for the numbered actions under the small steps on phones. */
+@media(max-width:42rem){
+  #workshop.actionLines #guideContent .lines{line-height:1.3}
+  #workshop.actionLines #guideContent .line{margin-top:.25rem}
+  #workshop.actionLines #guideContent h2{margin-top:.2rem}
+}
+/* The drawing dialog has its own enlargement button. It keeps its size at any zoom, so Close and Fit
+   stay in reach above the scrolling picture. */
+:root:not(.narrow-guide) #largeDrawing{zoom:calc(1 / var(--zoom))}
+#largeDrawing[open]{display:flex;flex-direction:column}
+#largeDrawing .bar{flex:none}
+#detailScroll{min-height:0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
-@media(max-height:29.99rem){.stepBar{position:relative}}
 
 /* How sure we are: a colour, a shape and words, so the colour is never alone. */
 .mark{display:inline-flex;align-items:center;gap:.4rem;font-size:.9rem;font-weight:600;color:#273653}
@@ -457,11 +517,11 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 #reportOpen{display:inline-block;text-decoration:none;background:#8be6cf;color:#103a33}
 #reportOpen:hover{background:#b3ffed}
 
-/* The drawing is what people build from, so it gets every bit of height that the buttons leave. */
+/* The drawing is what people build from, so it gets every bit of height that the buttons leave.
+   Viewport units grow with the zoom, so a zoomed drawing grows with the words. .wide is a window with room
+   for words beside the drawing at 100 %. */
 :root{--lead:clamp(15rem,calc(var(--screen) - 27rem),46rem)}
-:root.side{--lead:clamp(11rem,calc(var(--screen) - 16.8rem),80rem)}
-/* A row of chapters stands above the drawing in longer guides. */
-.side #detail:has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 20.6rem),80rem)}
+:root.wide{--lead:clamp(11rem,calc(var(--screen) - 16.8rem),80rem)}
 #drawings .lead .plate{height:var(--lead)}
 #drawings .lead.sheetPreview img{max-height:var(--lead)}
 /* A small drawing grows, but not until it blurs. */
@@ -474,8 +534,7 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 .side .panes.many{grid-template-columns:repeat(var(--across),minmax(0,1fr))}
 #drawings .lead.sheetPreview .many .cutout{max-width:calc((var(--lead) - 1rem) / var(--rows) * var(--ratio));background:white;outline:1px solid #d9dfee}
 .side #drawings .lead.sheetPreview .many .cutout{max-width:calc((var(--lead) - .6rem) / var(--down) * var(--ratio))}
-.side #workshop{padding:.5rem .7rem 0;margin-top:.4rem}
-.side #chapters{margin-bottom:.1rem;padding-block:.1rem .3rem}
+.side #workshop{padding:.5rem .7rem;margin-top:.4rem}
 .side #workshop>#references{margin-top:.6rem;gap:.1rem .8rem}
 #savePictures{font-size:.93rem}
 .side.compact-guide main{padding:.4rem .7rem}
@@ -486,30 +545,67 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 .side .panes:not(.many,.split){display:grid;align-items:center}
 .panes.split .cutout{flex:1 1 0;margin:0 auto}
 .panes.split .tag{flex:0 1 auto;align-self:flex-start;margin:0;width:min(26%,calc(var(--natural) * .8))}
-.side #workshop:has(>#chapters[hidden])>#drawings>.lead{grid-row:1/8}
 html:not(.side) #drawings .lead{order:-1}
-/* The first step keeps its introduction in two lines, because the drawing shows the robot already. */
-.side #detail:has(#projects[hidden]) #portrait{display:none}
-.side #detail:not(.stepping):has(#projects[hidden]) #intro>div:last-child{display:flex;align-items:baseline;gap:.2rem 1rem;flex-wrap:wrap}
-.side #detail:not(.stepping):has(#projects[hidden]) #intro h1{font-size:1.25rem}
-.side #detail:not(.stepping):has(#projects[hidden]) #summary{font-size:1rem;margin:0;max-width:none}
-.side #detail:not(.stepping){--lead:clamp(11rem,calc(var(--screen) - 18.2rem),80rem)}
-.side #detail:not(.stepping):has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 24.4rem),80rem)}
-#drawings .lead{position:relative;grid-template-rows:1fr}
-#drawings .lead>b{position:absolute;inset:.35rem .5rem auto;z-index:1}
-/* The assembly label must stay above the picture, including at phone zoom. */
-#drawings .lead:has(>.plate[src^="illustrations/own/simple-sugo-standard/"]){grid-template-rows:auto 1fr}
-#drawings .lead:has(>.plate[src^="illustrations/own/simple-sugo-standard/"])>b{position:static;overflow-wrap:anywhere}
-#drawings .lead:has(>.plate[src^="illustrations/assemblies/compact-bot-step-"]){grid-template-rows:auto 1fr}
-#drawings .lead:has(>.plate[src^="illustrations/assemblies/compact-bot-step-"])>b{position:static;overflow-wrap:anywhere}
-#drawings .lead:has(>.plate[src^="illustrations/assemblies/triple-torque-step-"]){grid-template-rows:auto 1fr}
-#drawings .lead:has(>.plate[src^="illustrations/assemblies/triple-torque-step-"])>b{position:static;overflow-wrap:anywhere}
-.side #drawings>.lead{align-self:start}
-/* Rover plates use the top corners for step numbers and insertion details. */
-#workshop:has(:is(#guide-discovery,#guide-endeavour,#guide-droidbot-2):not([hidden])) #drawings>.lead{
-  grid-template-rows:auto 1fr;gap:.25rem;
+/* The margins beside a drawing keep their size on a zoomed page, so zoom never makes it narrower. */
+:root:not(.narrow-guide) main{padding-inline:calc(1.15rem / var(--zoom))}
+:root:not(.narrow-guide) #workshop{padding-inline:calc(clamp(.7rem,2vw,1.2rem) / var(--zoom))}
+:root.side.compact-guide main,:root.side:not(.narrow-guide) #workshop{padding-inline:calc(.7rem / var(--zoom))}
+#drawings .lead{padding-inline:calc(.35rem / var(--zoom))}
+/* On an upright tablet the drawing is as high as its width allows, and leaves the rest to close-ups, parts and words.
+   A guide with close-ups keeps more room under the drawing, on every step, so the drawing keeps its size. So does a
+   step that gathers many kinds of parts. A zoomed computer is wide, and its drawing does not shrink. */
+@media(min-width:581px){
+  html:not(.side) .shared #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 27rem),46rem),calc(72vw / var(--zoom)))}
+  html:not(.wide) .shared:is(.withCloseUps,:has(.inventory>:nth-child(10))) #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 31.5rem),46rem),calc(72vw / var(--zoom)))}
 }
-#workshop:has(:is(#guide-discovery,#guide-endeavour,#guide-droidbot-2):not([hidden])) #drawings>.lead>b{position:static}
+/* Where such a screen is not very high, up to five kinds of parts stand in one row beside the close-ups. */
+@media(max-height:1150px){
+  @container closeUps (min-width:34rem){
+    html:not(.wide) .closeUps .inventory:has(>:nth-child(4)){--columns:4}
+    html:not(.wide) .closeUps .inventory:has(>:nth-child(5)){--columns:5}
+  }
+}
+/* Ten kinds of parts or more are shown smaller, more to a row. */
+#drawings .closeUps .inventory:has(>:nth-child(10)){gap:.35rem .5rem}
+#drawings .closeUps .inventory:has(>:nth-child(10))>span{width:4rem;font-size:.86rem}
+#drawings .closeUps .inventory:has(>:nth-child(10)) img{height:2.4rem}
+/* Beside the drawing, three close-ups or more and long parts lists get a wider column, or they are too small to read. */
+@media(min-height:30rem){
+  .side #workshop.shared:has(.closeUps>.many,.closeUps .inventory>:nth-child(10)){grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),40%,calc(32rem / var(--zoom)))}
+  .side .closeUps>.many [data-kind=detail]>.insets{min-height:max(100%,13rem)}
+}
+/* A phone held sideways: the drawing gets the height of the window, and the step buttons stay in
+   view. Beside the words they stand in the words' column, clear of the drawing. */
+@media(orientation:landscape) and (max-height:30rem){
+  #drawings{--lead:max(11rem,calc(var(--screen) - 5.5rem))}
+  .stepBar{padding-block:.25rem}
+  .side #workshop,.side #workshop.shared{grid-template-columns:minmax(0,1fr) 17rem;column-gap:.6rem}
+  .side .stepBar{left:auto;right:calc(1.85rem / var(--zoom));width:17.2rem;padding-inline:0}
+  .side.compact-guide .stepBar{right:calc(1.4rem / var(--zoom))}
+  .side #workshop>.stepBar{grid-template-columns:auto minmax(0,1fr) auto}
+  .side #about .stepBar{grid-template-columns:1fr}
+  .side #startBuild{grid-column:1}
+  .side .stepBar button,.side #stepNumber{min-width:2.75rem;padding:.35rem .2rem;font-size:.88rem}
+  /* The rows above the drawing stand closer, so more of it is on the first screen. */
+  .side main{padding-top:.25rem}
+  .side #guideNav{margin-bottom:.25rem;padding-block:.1rem}
+  .side #sure summary{height:2rem}
+  :root #workshop{margin-top:0;padding-top:0}
+  html:not(.side) #drawings>.lead{margin-top:0}
+}
+/* On an upright phone the drawing takes the whole width, and a tall one the height that is free. */
+@media(max-width:580px) and (orientation:portrait){
+  #drawings{--lead:max(13rem,calc(var(--screen) - 15rem))}
+  #workshop{padding-inline:.4rem}
+  #drawings .lead{padding-inline:0}
+  html:not(.side) #drawings .lead .plate{height:auto;min-height:10rem;max-height:var(--lead)}
+}
+/* Step numbers, part boxes and cut-aways are printed into the corners of drawings, so the label stands above. */
+#drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
+#drawings .lead>b{margin-inline:.15rem}
+.side #drawings>.lead{align-self:start}
+/* A missing picture. */
+.missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}
 
 /* The catalogue: kinds first, then one row of filters, then robots. */
 /* The kinds wrap into full rows, at any width, zoom or language. Nothing scrolls out of sight. */
@@ -543,6 +639,7 @@ h2+.grid{margin-top:0}
 .grid .mark{margin-left:auto}
 .grid small{color:#48597a;font-size:.92rem}
 #downloadGuides{display:block;margin:1.6rem auto 0;background:transparent;font-size:.95rem}
+#downloadGuides:disabled{opacity:.8}
 /* A shelf is one row: hide the cards that would start a second one. */
 @media(min-width:1240px){.short>:nth-child(n+7){display:none}}
 @media(max-width:1239.9px){.short{grid-template-columns:repeat(4,minmax(0,1fr))}.short>:nth-child(n+5){display:none}}
@@ -575,3 +672,64 @@ h2+.grid{margin-top:0}
 #moreRobots{display:inline-block;font-size:.94rem;color:#454593;text-underline-offset:.2em;background:none;border:0}
 #moreRobots:hover{text-decoration-thickness:2px}
 .grid button:has(.mark[data-colour=red]):not(:has(.portrait)) small{color:#9f2826;font-weight:600}
+
+/* Paper gets the sheet that reader.js composes. The picture takes all the room the words leave. */
+#printPage{display:block;margin-inline:auto}
+.reading #printPage{display:none}
+#printSheet{display:none}
+@media print{
+  @page{margin:10mm}
+  html:root{overflow:visible;background:white}
+  body{background:white}
+  body:has(>#printSheet)>:not(#printSheet){display:none!important}
+  #printSheet{display:flex;flex-direction:column;gap:3mm;min-height:calc(100vh - 1mm);
+    color:black;font-size:12pt;line-height:1.35;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  #printSheet h1{margin:0;font-size:17pt;line-height:1.2}
+  #printSheet h2{margin:0 0 1mm;font-size:13pt;letter-spacing:0}
+  #printSheet h3{margin:1.5mm 0 0;font-size:inherit}
+  #printSheet :is(p,ul,ol){margin:.5mm 0 0}
+  #printSheet :is(ul,ol){padding-inline-start:1.3em}
+  #printSheet .printNotes ol{list-style-type:upper-alpha}
+  #printSheet summary{list-style:none;font-weight:700}
+  .printHead{display:flex;justify-content:space-between;align-items:baseline;gap:5mm;padding-bottom:1.5mm;border-bottom:1.5px solid}
+  .printHead b{font-size:15pt;white-space:nowrap}
+  .printMain,.printFigure{flex:1 1 auto;display:flex;flex-direction:column;gap:3mm;min-width:0}
+  .printPicture{flex:1 1 0;min-height:24vh;position:relative;container-type:size}
+  #printSheet .printPicture>img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain}
+  /* The author's page, cut to its drawings as on the screen. */
+  #printSheet .panes{width:100%;height:100%;display:grid;place-content:center;place-items:center;gap:3mm;background:none!important}
+  #printSheet .cutout{margin:0;max-width:none;width:min(100cqw,100cqh * var(--ratio))}
+  #printSheet .panes.many{grid-template-columns:repeat(var(--across),auto)}
+  #printSheet .many .cutout{width:min((100cqw - 6mm) / var(--across),(100cqh - 6mm) / var(--down) * var(--ratio))}
+  #printSheet .panes.split{display:flex;align-items:center;justify-content:center}
+  #printSheet .split .cutout{flex:none;width:min(73cqw,100cqh * var(--ratio))}
+  #printSheet .split .tag{align-self:flex-start;width:min(24cqw,var(--natural))}
+  #printSheet .inventory{display:flex;flex-wrap:wrap;gap:2mm 6mm}
+  #printSheet .inventory>span{width:22mm;text-align:center}
+  #printSheet .inventory img{height:15mm;margin:0 auto}
+  .printDetails{display:flex;flex-wrap:wrap;justify-content:center;gap:4mm}
+  #printSheet .printDetails>*{flex:1 1 60mm;min-width:0}
+  #printSheet .insets{display:flex;justify-content:center;gap:4mm}
+  #printSheet .insets>span{flex:1 1 0;min-width:0}
+  #printSheet .printDetails img{width:100%;height:42mm;max-height:none;object-fit:contain}
+  .printWords:empty{display:none}
+  #printSheet p:has(>.mark){display:flex;flex-wrap:wrap;gap:0 3mm}
+  .printWords>*+*{margin-top:2.5mm}
+  .printNotes{columns:2;column-gap:7mm;font-size:10pt;line-height:1.25}
+  .printNotes :is(h2,h3){break-after:avoid}
+  #printSheet .printPorts>div{display:flex;flex-wrap:wrap;gap:2mm 7mm}
+  #printSheet .printPorts>div>div{display:flex;align-items:center;gap:2mm}
+  #printSheet .printPorts b{display:grid;place-items:center;width:7mm;height:7mm;border:1.5px solid;border-radius:1.5mm}
+  .printCredits{padding-top:1.5mm;border-top:1px solid #777;font-size:8pt;line-height:1.35;break-inside:avoid}
+}
+@media print and (orientation:landscape){
+  .printMain{flex-direction:row;gap:6mm}
+  .printFigure{flex:2 1 0}
+  .printWords{flex:1 1 0;min-width:0}
+  /* Long notes need the width, so that the credits below stay on the same sheet. */
+  .printMain:has(.printNotes)>.printFigure{flex-grow:1}
+  .printMain:has(.printNotes)>.printWords{flex-grow:1.6}
+  .printNotes{font-size:9.5pt}
+  .printPicture{min-height:34vh}
+  #printSheet .printDetails img{height:32mm}
+}

@@ -52,6 +52,14 @@ def sources():
         modules={"45544": base + "Ed-v1p1.pdf"})
     add("egg-decorator", "YouTube", "Filipp Sudanov",
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
+    # Independent designs have their own API and drawings. Link the inspiration
+    # without inheriting its profile, wiring or instruction licence.
+    for key in sorted(PROFILES):
+        record = ROOT / "robots" / key / "robot.json"
+        if record.exists():
+            inspiration = json.loads(record.read_text(encoding="utf8")).get("inspiration")
+            if inspiration:
+                add(key, "Brick Studio", "Brick Studio", entries[inspiration]["url"], "ownModel")
     return entries
 
 
@@ -85,8 +93,24 @@ def catalogue():
                     r"https://www\.youtube\.com/watch\?v=[a-zA-Z0-9_-]{11}", link):
                 raise ValueError(f"Check the YouTube link in {record}")
             entry["youtube"] = link
+        if "partPorts" in spec:  # A guide in parts. Each part lists what it plugs in itself.
+            used, optional = spec["partPorts"], spec.get("partOptional", {})
+            ports = entry["profiles"][0]["ports"]
+            if set(used) != {"base", *entry.get("modules", {})} or not set(optional) <= set(used) or any(
+                    not set(used[part]) <= set(ports) or not set(optional.get(part, "")) <= set(used[part])
+                    for part in used):
+                raise ValueError(f"Check the ports of each part in {record}")
+            entry.update(partPorts=used, partOptional=optional)
         for profile in entry["profiles"]:
+            if "fitted" in spec:  # Every drawn build has these devices. Only programs can do without them.
+                if not set(spec["fitted"]) <= set(profile["optional"]):
+                    raise ValueError(f"Check the fitted devices in {record}")
+                profile["fitted"] = spec["fitted"]
             cls = robot_for(profile["id"])
+            if roles := getattr(cls, "roles", None):
+                profile["roles"] = {str(port): name for name, port in roles.items()}
+                if set(profile["roles"]) != set(profile["ports"]):
+                    raise ValueError(f"Check named roles for {profile['id']}")
             if cls.chassis == "differential":
                 profile["drive"] = ["ABCD"[mask.bit_length()-1] for mask in cls()._ports]
             if profile["id"] == "simple-sugo-standard":

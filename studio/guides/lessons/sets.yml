@@ -3,6 +3,7 @@
 # under the same + extras filter. Reserve two for substantial use of two sets.
 # more = larger combinations, NXT or special parts. See needs.yml for the actual list.
 bobb3e: home
+color-sorter: core
 compact-bot: core-plus
 cor3: core
 cyberbot: more
@@ -11,6 +12,7 @@ discovery-range: core
 discovery-dual: core-colour
 domabot: more
 driving-bas3: home
+driving-base: core
 droidbot-2: core-colour
 droidbot-jr: home
 east3r-bunny: home
@@ -20,6 +22,7 @@ enterprise-range: home
 enterprise-dual: home-colour
 flipper-sumo: home
 four-wheel-sumo: more
+gyro-boy: core
 homi3: home
 im-possible-too: more
 nxt-camp-bot: more
@@ -28,6 +31,7 @@ nxt-rov3r: more
 nxtbot: more
 plott3r: home
 porter: home-plus
+puppy: core
 quadcopter: two
 rac3r: home
 robodoz3r: home
@@ -44,3 +48,6 @@ track3r-hammer: home
 track3r-spinner: home
 triple-torque: core-plus
 wytch3: home
+upright-rover-core: core
+raised-load-cart: core
+passive-scoop: core

@@ -5,6 +5,7 @@ const assert=require('node:assert/strict');
 const brothers='Sanjay Seshan & Arvind Seshan';
 const sahar='Ahmad Sahar, Tomafuwi Productions';
 const designs={
+  cor3:['Michael Buss Andersen','COR3.pdf'],
   enterprise:[brothers,'Enterprise.pdf'],
   discovery:[brothers,'discovery.pdf'],
   endeavour:[brothers,'Endeavour.lxf'],
@@ -15,6 +16,7 @@ const designs={
   sambot:['Anderson Harayashiki Moreira','SamBot.pdf'],
   seesaw:['Young-jun Yi, Funers','Seesaw.pdf'],
   'quadcopter-controller':[brothers,'Controller.pdf'],
+  quadcopter:[brothers,'Quadcopter.pdf'],
   'im-possible-too':['Stu Nicholls','impossible-too.pdf'],
   cyberbot:[brothers,'cyberbot.lxf'],
   nxtbot:['Tim, Team Cassapeia','NXTBot.lxf'],
@@ -22,7 +24,7 @@ const designs={
   'nxt-driving-base':['Muhannad Al-Khodari, roboticarena.net','NXTBase.pdf'],
   'four-wheel-sumo':['Sam Last','4WheelDriveSumoBot.lxf'],
   'flipper-sumo':['David Luders','Flipper.lxf'],
-  wytch3:[sahar,'wytch3.pdf#page=80'],
+  wytch3:[sahar,'wytch3.pdf'],
   'driving-bas3':[sahar,'DrivingBas3.pdf'],
   'nxt-rov3r':[sahar,'NXTRov3r.pdf'],
   'east3r-bunny':[sahar,'EAST3RBUNNY.pdf'],
@@ -49,6 +51,19 @@ function fields(file){
     Description:'Static reconstruction with parts from LDraw.org.',
     'LDraw terms':'https://library.ldraw.org/documentation/licenses-and-legal/legal-information'
   };
+  if(name.startsWith('puppy-')) return {
+    Copyright:'Original design by LEGO. Redrawn by Brick Studio.',
+    Source:'https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us',
+    Description:'Static reconstruction with parts from LDraw.org.',
+    'LDraw terms':'https://library.ldraw.org/documentation/licenses-and-legal/legal-information'
+  };
+  if(name.startsWith('track3r-step-') || /^track3r-[a-z]+-cover$/.test(name)) return {
+    Copyright:'Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0).',
+    License:'https://creativecommons.org/licenses/by-sa/4.0/',
+    Source:'https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf',
+    Description:'Regrouped steps and cable routes. Chassis and spinner adapted from Philippe Hurbain '+
+      '(https://library.ldraw.org/omr/sets/1018, https://creativecommons.org/licenses/by/2.0/).'
+  };
   if(name.startsWith('track3r-')) return {
     Copyright:'TRACK3R model by Philippe Hurbain [Philo]. Redrawn by Brick Studio.',
     License:'https://creativecommons.org/licenses/by/2.0/',
@@ -66,7 +81,7 @@ function fields(file){
     Copyright:'Brick Studio redraw under CC BY-NC-SA 4.0. Original guides (c) 2020 EV3Lessons.com.',
     License:'https://creativecommons.org/licenses/by-nc-sa/4.0/',
     Source:page ? source.split('#')[0]+'#page='+page : source,
-    Description:credit+'. Redrawn with parts from LDraw.org.'
+    Description:credit+(id==='wytch3' ? '. TRACK3R chassis model by Philippe Hurbain, CC BY 2.0' : '')+'. Redrawn with parts from LDraw.org.'
   };
 }
 function texts(file){

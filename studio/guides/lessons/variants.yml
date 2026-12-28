@@ -1,28 +1,28 @@
 # Versions of one robot, by profile id in catalogue.json. English, Norwegian Bokmål, Russian, German.
 track3r:
   name: ["Tracks only", "Bare belter", "Только гусеницы", "Nur Ketten"]
-  about: ["The tracked robot without a tool in front.", "Belteroboten uten verktøy foran.", "Гусеничный робот без инструмента спереди.", "Der Kettenroboter ohne Werkzeug vorne."]
+  about: ["The tracked robot without a tool in front.", "Belteroboten uten verktøy foran.", "Гусеничный робот без насадки спереди.", "Der Kettenroboter ohne Werkzeug vorne."]
 track3r-ball:
-  name: ["Ball shooter", "Ballskyter", "Пушка для шариков", "Ballschleuder"]
-  about: ["The medium motor shoots balls. See part 5 of the guide.", "Den mellomstore motoren skyter baller. Se del 5 i veiledningen.", "Средний мотор стреляет шариками. Смотрите часть 5 инструкции.", "Der mittlere Motor schießt Bälle ab. Siehe Teil 5 der Anleitung."]
+  name: ["Ball launcher", "Ballskyter", "Пушка для шариков", "Ballwerfer"]
+  about: ["A geared crank connects the motor to a sliding plunger.", "Et tannhjul med sveiv kobler motoren til et stempel.", "Кривошип на шестерне соединяет мотор с подвижным толкателем.", "Eine Kurbel am Zahnrad verbindet den Motor mit einem Stößel."]
 track3r-claw:
   name: ["Claw", "Klo", "Клешня", "Greifer"]
-  about: ["The medium motor opens and closes a claw. See part 5 of the guide.", "Den mellomstore motoren åpner og lukker en klo. Se del 5 i veiledningen.", "Средний мотор раскрывает и сжимает клешню. Смотрите часть 5 инструкции.", "Der mittlere Motor öffnet und schließt einen Greifer. Siehe Teil 5 der Anleitung."]
+  about: ["The medium motor opens and closes a claw.", "Den mellomstore motoren åpner og lukker en klo.", "Средний мотор раскрывает и сжимает клешню.", "Der mittlere Motor öffnet und schließt einen Greifer."]
 track3r-hammer:
   name: ["Hammer", "Hammer", "Молот", "Hammer"]
-  about: ["The medium motor swings a hammer. See part 5 of the guide.", "Den mellomstore motoren svinger en hammer. Se del 5 i veiledningen.", "Средний мотор машет молотом. Смотрите часть 5 инструкции.", "Der mittlere Motor schwingt einen Hammer. Siehe Teil 5 der Anleitung."]
+  about: ["The medium motor swings a hammer.", "Den mellomstore motoren svinger en hammer.", "Средний мотор машет молотом.", "Der mittlere Motor schwingt einen Hammer."]
 track3r-spinner:
-  name: ["Spinner", "Spinner", "Вертушка", "Kreisel"]
-  about: ["The medium motor turns two blades. See part 4 of the guide.", "Den mellomstore motoren snurrer to blader. Se del 4 i veiledningen.", "Средний мотор вращает две лопасти. Смотрите часть 4 инструкции.", "Der mittlere Motor dreht zwei Flügel. Siehe Teil 4 der Anleitung."]
+  name: ["Spinner", "Propell", "Вертушка", "Rotor"]
+  about: ["The medium motor turns two pairs of blades.", "Den mellomstore motoren driver to par blader.", "Средний мотор вращает две пары лопастей.", "Der mittlere Motor dreht zwei Flügelpaare."]
 enterprise:
   name: ["Basic", "Enkel", "Простая", "Einfach"]
-  about: ["Two driving motors. Add the sensors you have.", "To drivmotorer. Sett på de sensorene du har.", "Два ходовых мотора. Добавьте датчики, которые у вас есть.", "Zwei Fahrmotoren. Baue die Sensoren an, die du hast."]
+  about: ["A two-motor rover that can drive straight or turn on the spot.", "En robot med to motorer som kan kjøre rett frem eller snu på stedet.", "Робот с двумя моторами едет прямо и разворачивается на месте.", "Ein Fahrzeug mit zwei Motoren, das geradeaus fährt und sich auf der Stelle drehen kann."]
 enterprise-range:
-  name: ["Measures distance", "Måler avstand", "Измеряет расстояние", "Misst Abstand"]
-  about: ["For projects with the infrared sensor in port 4.", "For prosjekter med infrarød sensor i port 4.", "Для проектов с инфракрасным датчиком в порту 4.", "Für Projekte mit dem Infrarotsensor an Port 4."]
+  name: ["Obstacle detection", "Hindringsdeteksjon", "Обнаружение препятствий", "Hinderniserkennung"]
+  about: ["This rover stops when its infrared sensor detects an obstacle ahead.", "Roboten stopper når den infrarøde sensoren oppdager en hindring foran den.", "Робот останавливается, когда инфракрасный датчик замечает препятствие впереди.", "Der Roboter hält an, wenn sein Infrarotsensor vor ihm ein Hindernis erkennt."]
 enterprise-dual:
   name: ["Two colour sensors", "To fargesensorer", "Два датчика цвета", "Zwei Farbsensoren"]
-  about: ["Compares both sides of a line. The second colour sensor takes port 1 from the touch sensor.", "Sammenligner begge sider av en linje. Den andre fargesensoren tar port 1 fra trykksensoren.", "Сравнивает обе стороны линии. Второй датчик цвета занимает порт 1 вместо датчика касания.", "Vergleicht beide Seiten einer Linie. Der zweite Farbsensor nimmt dem Berührungssensor Port 1 weg."]
+  about: ["This rover uses two colour sensors to follow a wide dark line.", "Denne roboten følger en bred, mørk linje ved hjelp av to fargesensorer.", "Робот следует по широкой тёмной линии с помощью двух датчиков цвета.", "Mit zwei Farbsensoren folgt dieser Roboter einer breiten dunklen Linie."]
 discovery:
   name: ["Basic", "Enkel", "Простая", "Einfach"]
   about: ["Connect the left drive to B and the right drive to C. Leave all other ports free.", "Koble venstre drivmotor til B og høyre til C. La de andre portene stå ledige.", "Подключите левый мотор к B, правый к C. Оставьте остальные порты свободными.", "Schließe den linken Fahrmotor an B und den rechten an C an. Lass alle anderen Anschlüsse frei."]

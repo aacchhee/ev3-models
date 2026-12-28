@@ -1,0 +1,42 @@
+# Which batteries fit, for the overview. Languages: en, nb, ru, de.
+# Checked on the 3D models with tools/routine-check/battery.py. A new robot belongs in both or open.
+# both = the charger reaches the robot as it is, but the AA lid is covered. lift = the same, and the EV3 comes off on its own. open = the lid is free too.
+# under = both fit and no part is in the way, but the AA lid faces the table.
+# show = a model to look at, both fit and the lid is free.
+# aa = no room for the rechargeable battery. See "Batteries" in BUILDING-GUIDE-RULES.md.
+both:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
+    - ["6 AA batteries also fit, but some parts must come off to change them.", "6 AA-batterier passer også, men noen deler må av når du bytter dem.", "6 батареек AA тоже подходят, но для их замены придётся снять несколько деталей.", "6 AA-Batterien passen auch, aber zum Wechseln müssen einige Teile ab."]
+  robots: [cor3, homi3, wytch3, rac3r, bobb3e, sambot, discovery, endeavour, droidbot-2, compact-bot, color-sorter, gyro-boy, robot-arm, driving-base, puppy, droidbot-jr, enterprise, upright-rover-core, raised-load-cart, passive-scoop, cyberbot, seesaw, flipper-sumo]
+# lift = only the EV3 comes off for new AA batteries. Its cables and everything else stay on.
+lift:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
+    - ["6 AA batteries also fit. To change them, lift the EV3 off as shown in Change the batteries.", "6 AA-batterier passer også. Når du skal bytte dem, løfter du av EV3-en som vist i Bytt batterier.", "6 батареек AA тоже подходят. Для замены снимите блок EV3, как показано в разделе «Замена батареек».", "6 AA-Batterien passen auch. Zum Wechseln hebst du den EV3 ab, wie unter Batterien wechseln gezeigt."]
+  robots: [track3r, triple-torque]
+open:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
+    - ["6 AA batteries also fit. The battery lid stays free.", "6 AA-batterier passer også. Batterilokket er lett å komme til.", "6 батареек AA тоже подходят. Крышка батарейного отсека остаётся свободной.", "6 AA-Batterien passen auch. Der Batteriedeckel bleibt frei zugänglich."]
+  robots: [simple-sugo]
+under:
+  text:
+    - ["Best with the rechargeable battery. You charge it in the finished robot, through the socket below ports 1 to 4.", "Det oppladbare batteriet passer best. Du lader det i den ferdige roboten, i kontakten under port 1 til 4.", "Лучше всего подходит аккумулятор. Его можно заряжать прямо в роботе через гнездо под портами 1–4.", "Am besten passt der Akku. Du lädst ihn im fertigen Roboter, die Buchse liegt unter den Anschlüssen 1 bis 4."]
+    - ["6 AA batteries also fit. The lid is underneath: take out the pen and tip the robot on its side to change them.", "6 AA-batterier passer også. Lokket er på undersiden: Ta ut tusjen og legg roboten på siden når du bytter dem.", "6 батареек AA тоже подходят. Крышка находится снизу: для замены выньте фломастер и положите робота набок.", "6 AA-Batterien passen auch. Der Deckel liegt unten: Nimm zum Wechseln den Stift heraus und lege den Roboter auf die Seite."]
+  robots: [plott3r]
+show:
+  text:
+    - ["You can build it and show it without batteries. The program on the EV3 needs them. The rechargeable battery and 6 AA batteries both fit.", "Du kan bygge den og vise den fram uten batterier. Programmet på EV3 trenger dem. Både det oppladbare batteriet og 6 AA-batterier passer.", "Собрать и показывать модель можно без батареек. Они нужны для программы на EV3. Подходят и аккумулятор, и 6 батареек AA.", "Zum Bauen und Zeigen brauchst du keine Batterien. Das Programm auf dem EV3 braucht welche. Der Akku und 6 AA-Batterien passen beide."]
+  robots: [quadcopter]
+aa:
+  text:
+    - ["6 AA batteries. The rechargeable battery is too deep here.", "6 AA-batterier. Det oppladbare batteriet er for dypt her.", "6 батареек AA. Аккумулятор здесь слишком глубокий.", "6 AA-Batterien. Der Akku ist hier zu tief."]
+  robots: [porter, im-possible-too, robodoz3r]
+# What to do first on this robot before the charging plug goes in.
+charging:
+  driving-base: ["With the gyro sensor fitted, take off its mast before you plug in the charger.", "Er gyrosensoren montert, tar du av masten dens før du setter i laderen.", "Если установлен гироскоп, снимите его стойку, прежде чем подключать зарядку.", "Ist der Gyrosensor montiert, nimm seinen Mast ab, bevor du das Ladegerät einsteckst."]
+  gyro-boy: ["To charge, push cables 2 and 3 aside. If the hanging tread link from step 101 is in the way, unclip it. Clip it back on afterwards.", "Skyv kabel 2 og 3 til side når du skal lade. Er det hengende belteleddet fra trinn 101 i veien, klipser du det av. Klips det på igjen etterpå.", "Для зарядки отведите в сторону кабели 2 и 3. Если мешает свисающее звено гусеницы из шага 101, отстегните его. После зарядки пристегните его обратно.", "Schiebe zum Laden die Kabel 2 und 3 zur Seite. Ist das hängende Kettenglied aus Schritt 101 im Weg, klipse es ab. Klipse es danach wieder an."]
+  upright-rover-core: ["To charge the battery, switch off the EV3 and rest the rover on its motors.", "Slå av EV3-en og legg roveren på motorene når du skal lade batteriet.", "Для зарядки аккумулятора выключите EV3 и положите ровер на моторы.", "Schalte zum Laden des Akkus den EV3 aus und lege den Rover auf die Motoren."]
+# Added when the rechargeable battery fits and Home Set 31313 is the only base set.
+home: ["The rechargeable battery (95656) is not in set 31313.", "Det oppladbare batteriet (95656) følger ikke med sett 31313.", "Аккумулятор (95656) в набор 31313 не входит.", "Der Akku (95656) liegt dem Set 31313 nicht bei."]

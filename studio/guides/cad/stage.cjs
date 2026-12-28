@@ -48,7 +48,6 @@ module.exports=function stage(dist,supplements,models){
       }
       const file=id+'-s'+n+'.png';
       fs.copyFileSync('guides/lessons/cad-steps/'+file,steps+'/'+file);
-      supplements[id].bytes+=fs.statSync(steps+'/'+file).size;
     }
     assert.equal(refs.size,id==='triple-torque'?132:121);
   }

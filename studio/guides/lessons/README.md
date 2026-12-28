@@ -2,11 +2,15 @@
 
 For new or revised drawings, see [the step plan standard](../../../STEP-PLANS.md) and [guide rules](../../../BUILDING-GUIDE-RULES.md).
 
+## Overview
+
+Follow [the overview rules](../../../BUILDING-GUIDE-RULES.md#overview). Add three or four features for each profile to [overviews.yml](overviews.yml), one row per feature in English, Norwegian Bokmål, Russian and German. A version without rows of its own uses those of its robot. The picture is the catalogue picture, the summary comes from [projects.yml](projects.yml), and the difficulty and sets from their own files. A module shows its own cover when it has one. So does a version that shares the drawings of its robot, from `cad-covers/<version>.png`. A version with rows of its own takes its summary from `about` in [variants.yml](variants.yml).
+
 ## Preparation notes
 
-Follow [Sets and parts](../../../BUILDING-GUIDE-RULES.md#3-sets-and-parts). Keep [needs.yml](needs.yml) and [sets.yml](sets.yml) together. Use a short translated row for a simple kit. Group longer notes by purpose, with one row per item in English, Norwegian Bokmål, Russian and German. The heading translations live in [labels.yml](../labels.yml). Start with `base` for one set or `sets` for several. If no set is specified, start with `devices`. Follow the SamBot order of `devices`, `frame`, `wheels` and special assemblies, skipping unused groups. Say once that the parts are additional. In the list write “1 large motor”. Use `choose` for alternative combinations and `details` for secondary information only. A version can override the shared guide note using its profile ID.
+Follow [Sets and parts](../../../BUILDING-GUIDE-RULES.md#3-sets-and-parts). Keep [needs.yml](needs.yml) and [sets.yml](sets.yml) together. Use a short translated row for a simple kit. Group longer notes by purpose, with one row per item in English, Norwegian Bokmål, Russian and German. The heading translations live in [labels.yml](../labels.yml). Start with `base` for one set or `sets` for several. If no set is specified, start with `devices`. Follow the SamBot order of `devices`, `frame`, `wheels` and special assemblies, skipping unused groups. Say once that the parts are additional. In the list write “1 large motor”. Use `choose` for alternative combinations and `details` for secondary information only. A version can override the shared guide note using its profile ID. A separate module with its own motors and sensors can have a note under `guide/module`, for example `quadcopter/controller`. The reader then hides **Ports**, which belong to the main build.
 
-A missing motor, sensor, rim or axle is an extra part. Identify the part and its possible sources without telling people how to acquire it. Use `core-plus` or `home-plus` for a few extras. When the only extra is a colour sensor, use `core-colour` or `home-colour`. The filter groups these with extras and the card names the sensor. Count a second EV3 brick as another set, including a brick used in a controller. Test the version filters and language changes, then check the note disappears after the first step.
+A missing motor, sensor, rim or axle is an extra part. Identify the part and its possible sources without telling people how to acquire it. Use `core-plus` or `home-plus` for a few extras. When the only extra is a colour sensor, use `core-colour` or `home-colour`. The filter groups these with extras and the card names the sensor. Count a second EV3 brick as another set, including a brick used in a controller. Test the version filters and language changes, then check that the note stands on the overview and on no step.
 
 ## Part cards
 
@@ -17,6 +21,8 @@ Cover every identifiable optional part. For optional port entries, [stage.cjs](.
 ## Ports in the reader
 
 Follow [Reader and wiring](../../../BUILDING-GUIDE-RULES.md#reader-and-wiring). Put a **Ports** row below the instructions on Build when the version has ports. Builders can expand or collapse it on any step. Start collapsed, even for wiring actions. Automatically expand only on the final displayed step or final page of an original manual. Use the reader’s navigation order, including substeps. No step annotations or caption matching are needed. A language change on the same step keeps the builder’s choice. Check direct jumps, Back, Next, the original page viewer and a return from Projects or Versions.
+
+A guide built in parts, such as Robot Educator, lists what each part plugs in as `partPorts` in its `robots/<id>/robot.json`, with `base` for the main build. `partOptional` names the ports that part can do without. A part with no cable has an empty list and no **Ports** row.
 
 The build checks that the references resolve, bundles the small pictures and looks up each part in the [standard set inventories](../../../tools/routine-check/sets.json) staged by Brick Studio. **Found in** lists every matching set, regardless of the current model. A set can contain a part without containing enough of it for the build. Check the bill of materials separately. Never infer absence from an incomplete inventory.
 

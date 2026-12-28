@@ -47,18 +47,15 @@
       </div>
     </div>
   </nav>
-  <div id="intro">
-    <div id="portrait"></div>
-    <div>
-      <div class="guideTitle">
-        <h1 id="title" tabindex="-1"></h1>
-        <details id="sure" hidden>
-          <summary><b id="mark" class="mark"><span id="statusLabel"></span></b></summary>
-          <p id="why"></p>
-        </details>
-      </div>
-      <p id="summary"></p>
+  <div id="place">
+    <div class="guideTitle">
+      <h1 id="title" tabindex="-1"></h1>
+      <details id="sure" hidden>
+        <summary><b id="mark" class="mark"><span id="statusLabel"></span></b></summary>
+        <p id="why"></p>
+      </details>
     </div>
+    <nav id="chapters"></nav>
   </div>
   <dialog id="report" aria-labelledby="reportTitle">
     <div class="bar"><h2 id="reportTitle"></h2><button id="closeReport">×</button></div>
@@ -76,9 +73,17 @@
     <div id="versions"></div>
   </div>
   <div id="instructions" role="tabpanel" aria-labelledby="buildTab">
+  <section id="about" hidden aria-labelledby="title">
+    <div id="portrait"></div>
+    <div id="aboutText">
+      <p id="summary"></p>
+      <p id="facts"></p>
+      <section id="abilities" hidden aria-labelledby="abilitiesTitle"><h2 id="abilitiesTitle"></h2><ul id="features"></ul></section>
+      <section id="needs" hidden aria-labelledby="needsTitle"><h2 id="needsTitle"></h2><div id="partsList"></div></section>
+    </div>
+    <div class="stepBar"><button id="startBuild"></button></div>
+  </section>
   <section id="workshop" hidden>
-    <nav id="chapters"></nav>
-    <section id="needs" hidden aria-labelledby="needsTitle"><h2 id="needsTitle"></h2><div id="partsList"></div></section>
     <div id="guideContent"><!--QUARTO--></div>
     <p id="frameHint" hidden></p>
     <div id="drawings"></div>
@@ -91,6 +96,7 @@
       <button id="summaryView" hidden></button>
       <button id="seePage"></button>
       <button id="savePictures" hidden></button>
+      <button id="printStep" type="button"></button>
     </div>
   </section>
   <dialog id="largeDrawing" aria-labelledby="drawingTitle">
@@ -113,6 +119,7 @@
     <div id="thumbs" hidden></div>
     <div id="sheet"><img id="picture" alt=""></div>
     <input id="jump" type="range" min="1" value="1">
+    <button id="printPage" type="button"></button>
     <div id="lens"><p></p><div tabindex="0"><img alt=""></div></div>
   </div>
   <details id="guideWiring" hidden>
@@ -130,9 +137,10 @@
     </div>
   </dialog>
   <aside id="attribution">
-    <span id="credits"><span id="creditText"></span><a id="link" class="source" target="_blank" rel="noopener noreferrer"></a><span id="changes"></span></span>
+    <span id="credits"><span id="creditText"></span><a id="link" class="source" target="_blank" rel="noopener noreferrer"></a><span id="changes"></span><span id="sourcePages"></span></span>
     <a id="licence" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
     <a id="drawingTerms" hidden href="https://github.com/aacchhee/ev3-models/blob/main/DRAWINGS.md" target="_blank" rel="noopener noreferrer">Brick Studio · CC BY-SA 4.0</a>
+    <div id="illustrator" hidden></div>
     <div id="plateSource" hidden><a href="https://library.ldraw.org/omr/sets/1018" target="_blank" rel="noopener noreferrer">TRACK3R · Philippe Hurbain</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></div>
     <span id="cadSources"><a id="description" target="_blank" rel="noopener noreferrer"></a> <a id="originalPicture" target="_blank" rel="noopener noreferrer"></a></span>
     <a id="videoLink" target="_blank" rel="noopener noreferrer" hidden>YouTube</a>
