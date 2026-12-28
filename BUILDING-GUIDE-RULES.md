@@ -14,6 +14,9 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 5. The drawing carries the step. The text only says what the drawing can't show, such as which way a pin faces.
 6. Where the original author's manual exists, use it as the control: compare every step with its page.
 7. Good and complete photos stay. Redraw only where photos are unclear or too few.
+8. **Say which side a part goes in from**, the same way as the arrow in the picture: “Push the pin in from inside, long end first.” Don't describe how it ends up, such as “long end outwards”. That reads as the opposite of the arrow.
+9. **Say when something stays loose**, and which step locks it: “The wheel is still loose. Step 8 holds it.” Otherwise the builder looks for a mistake.
+10. **Say when to put the battery in**, at the last step where the battery side is still open. Parts and cables must not cover it before that.
 
 ## 2. Drawings
 1. Large, without empty margins. Wytch3's pages are the reference for size, LEGO's own manuals for style.
@@ -29,7 +32,7 @@ For the catalogue, pair a tested API with complete build instructions. Keep exis
 
    The same rule covers a part that slides along an axle, such as a wheel rim, gear or bush. If nothing in the picture stops it, add the cutaway and say how much axle stays visible beyond it, counted in holes: “One hole of the axle still sticks out.” When a neighbouring part does stop it, name that part: “Push the bush up to the beam.” If in doubt whether the depth is clear, add the cutaway.
 9. **Optional view from above.** When the builder could mistake the socket or its orientation, a small top-down view can show which one to use. Look straight into the opening and align a green cross with the arms of the actual axle socket. If the socket faces sideways, look along the axle instead. Keep the circle on the round opening in the main view. Omit the extra view when the main picture and cutaway already make the connection clear.
-10. **EV3 and NXT leads.** In new or revised wiring drawings, show the flat cable and the keyed plug with its offset latch. Show which way the latch faces, where the plug seats and how the cable leaves it. On a straight lead the two latches sit on [opposite faces along the same edge](https://philohome.com/nxtcables/nxtcable.htm). Use a close-up if the socket is hidden. Colour traces may distinguish leads. Explain that the colours identify routes and label the ports so the builder can follow the wires without relying on colour.
+10. **EV3 and NXT leads.** Draw every lead as a flat cable with real EV3 plugs, never as a round cord or with round plugs. Show the keyed plug with its offset latch. Show which way the latch faces, where the plug seats and how the cable leaves it. On a straight lead the two latches sit on [opposite faces along the same edge](https://philohome.com/nxtcables/nxtcable.htm). Use a close-up if the socket is hidden. Colour traces may distinguish leads. Explain that the colours identify routes and label the ports so the builder can follow the wires without relying on colour.
     Check the plug’s insertion path and room to release the latch. Check the cable’s width, thickness, bends, twist and slack through the permitted travel. Use the connector model’s cable exit as a reference and identify any estimated clearances. A simplified length symbol in the parts box is fine.
 
 ## 3. Sets and parts
@@ -55,7 +58,7 @@ Every guide opens on **0 · Overview**, so the builder sees which robot this is 
 4. Run `python tools/routine-check/battery.py cad/.../model.ldr` on the finished model. It checks the fit of both batteries, the charging plug and the way out.
 5. Say in the overview which batteries fit, that the robot can be charged as it is, and what to do when AA batteries are empty.
 6. When parts must come off to change AA batteries, add a last section **Change the batteries**. Take off as little as possible, in as few moves as possible, and keep the units together. Leave cables plugged in where they reach. Draw each move, then say that everything goes back in reverse order.
-7. The step that puts in the battery names the rechargeable battery first and AA batteries second.
+7. The step that puts in the battery (section 1, rule 10) names the rechargeable battery first and AA batteries second.
 
 ### Base set and extra parts
 
@@ -99,4 +102,6 @@ Every guide opens on **0 · Overview**, so the builder sees which robot this is 
 2. The auditor follows our steps and counts the parts. Parts boxes, total, 3D model and named sets must agree.
 3. The auditor reports steps with too much in them.
 4. Findings from real builds go back into the guide, and into other guides with the same parts.
-5. Whatever a script can check is checked by script first, and its findings are repaired before an audit starts. The auditor looks at what a script can't judge: pictures, texts, movement, and the comparison with the manual.
+5. Whatever a script can check is checked by script first, with [the routine check](tools/routine-check/README.md), and its findings are repaired before an audit starts. The auditor looks at what a script can't judge: pictures, texts, movement, and the comparison with the manual.
+6. **Fitting check.** Test on the 3D model that every new part and every finished unit has a free way in, along the arrow in its picture and past everything already built. If it doesn't, change the order of the steps.
+7. **No motor hangs on a single line of pins.** It would turn around them. Hold it at two places away from that line, or with a second beam. Check sensors, units and the EV3 the same way.
