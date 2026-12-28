@@ -9,7 +9,7 @@ STEPS = []
 DETAILS = {}  # Second pictures of a step.
 FOCUS = {}    # Units built on the table are drawn alone.
 PULL = {}     # Parts drawn back along their way in.
-ARROWS = {}   # Ways of the leads and turns that no straight pull shows.
+ARROWS = {}   # Ways and turns that no straight pull shows.
 ZOOM = {}     # Crops around the new parts, or around their joints alone.
 CLOSE = {}
 SECTIONS = {}  # How far an axle goes in.
@@ -249,10 +249,10 @@ def track(s, page, side):
         pin(190*s, 0, z)
     away((100*s, 0, 0), n)
     stage(page+4, outside,
-          "Put the second rim and a half bush on the 6L axle, hub outwards. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until the outer beam goes on.",
-          "Sett den andre felgen og en halvbøssing på 6L-akselen med navet utover. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom de siste hullene til felgen når 3-hullsbjelken. Hjulet er løst til den ytre bjelken kommer på.",
-          "Наденьте второй обод и полувтулку на ось 6L ступицей наружу. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через последние отверстия, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно, пока не встанет наружная балка.",
-          "Stecke die zweite Felge und eine Halbbuchse auf die 6L-Achse, die Nabe nach außen. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch die letzten Löcher, bis die Felge am 3er-Träger liegt. Das Rad bleibt lose, bis der äußere Träger daraufkommt.",
+          f"Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step {len(STEPS)+2}.",
+          f"Trykk 7-hullsbjelken med de to svarte pinnene på mellomstykkene. Sett den andre felgen med navet utover og en halvbøssing på 6L-akselen. Akselen stikker ut én hullbredde utenfor bøssingen. Skyv den andre enden gjennom de siste hullene til felgen når 3-hullsbjelken. Hjulet er løst til trinn {len(STEPS)+2}.",
+          f"Наденьте балку на 7 отверстий с двумя чёрными штифтами на соединители. Наденьте на ось 6L второй обод ступицей наружу и полувтулку. Ось выступает за втулку на ширину одного отверстия. Другой её конец проденьте через последние отверстия, пока обод не дойдёт до балки на 3 отверстия. Колесо держится свободно до шага {len(STEPS)+2}.",
+          f"Drücke den 7er-Träger mit seinen zwei schwarzen Stiften auf die Verbinder. Stecke die zweite Felge, die Nabe nach außen, und eine Halbbuchse auf die 6L-Achse. Die Achse steht eine Lochbreite über die Buchse hinaus. Schiebe das andere Ende durch die letzten Löcher, bis die Felge am 3er-Träger liegt. Das Rad bleibt bis Schritt {len(STEPS)+2} lose.",
           table)
     n = count()
     bar(15, 200*s, 0, -160)
@@ -409,10 +409,10 @@ def tower(s, page, side, dock, view):
     pin(70*s, -140, lift_z, across(s), 43093)
     away((-60*s, 0, 0), n)
     stage(page, [0.5*s, -0.6, 1],
-          f"Build the {side[0]} tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the long blue pins into holes 1 and 3 from the top, long end first. The blue axle pin goes into the cross hole at the bottom.",
-          f"Bygg {side[1]} tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv de lange blå pinnene inn i hull 1 og 3 ovenfra, den lange enden først. Den blå akselpinnen skal i krysshullet nederst.",
-          f"Соберите {side[2]} стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Длинные синие штифты вставьте в отверстия 1 и 3 сверху длинным концом вперёд. Синий осевой штифт вставьте в крестовое отверстие внизу.",
-          f"Baue den {side[3]} Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Die langen blauen Stifte kommen mit dem langen Ende voran in Loch 1 und 3 von oben. Der blaue Achsstift kommt in das Kreuzloch unten.", table)
+          f"Build the {side[0]} tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.",
+          f"Bygg {side[1]} tårn på bordet. Hold den lille L-bjelken på høykant med den korte armen øverst og bakover. Skyv pinnene inn fra innsiden. Lange blå pinner skal i hull 1 og 3, talt ovenfra, den lange enden først. En svart pinne skal i den korte armen og den blå akselpinnen i krysshullet.",
+          f"Соберите {side[2]} стойку на столе. Держите маленькую Г-образную балку вертикально, коротким плечом сверху назад. Вставляйте штифты изнутри. Длинные синие идут в отверстия 1 и 3, считая сверху, длинным концом вперёд. Чёрный штифт идёт в короткое плечо, а синий осевой в крестовое отверстие.",
+          f"Baue den {side[3]} Turm auf dem Tisch. Halte den kleinen L-Träger aufrecht, den kurzen Arm oben nach hinten. Stecke die Stifte von innen hinein. Lange blaue Stifte kommen in Loch 1 und 3, von oben gezählt, das lange Ende voran. Ein schwarzer Stift kommt in den kurzen Arm und der blaue Achsstift in das Kreuzloch.", table)
     n = count()
     bar(5, 60*s, -200, -260)
     put(32526, black, 60*s, -120, -300, 'Yxz')
@@ -455,10 +455,10 @@ def tower(s, page, side, dock, view):
     pin(60*s, -260, -310, 'zyX', 43093)
     away((-70*s, 0, 0), n)
     stage(page+3, outside,
-          "Count the holes of the bent beam from the bottom (first small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.",
-          "Tell hullene i den bøyde bjelken nedenfra (første lille bilde). På innsiden skal den blå akselpinnen i krysshull 1 og svarte pinner i 2 og 7. På utsiden skal en svart pinne i 5 og den lange blå i 3, den lange enden først.",
-          "Считайте отверстия изогнутой балки снизу (первый малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд.",
-          "Zähle die Löcher des gebogenen Trägers von unten (erstes kleines Bild). Innen kommt der blaue Achsstift in Kreuzloch 1, schwarze Stifte kommen in 2 und 7. Außen kommt ein schwarzer Stift in 5 und der lange blaue mit dem langen Ende voran in 3.", table)
+          "Count the holes of the bent beam from the bottom (first small picture). From inside, push the blue axle pin into cross hole 1 and black pins into 2 and 7. From outside, push a black pin into 5 and the long blue pin into 3, long end first. Press the beam and the red block with its blue axle pin onto the tower.",
+          "Tell hullene i den bøyde bjelken nedenfra (første lille bilde). Fra innsiden skyver du den blå akselpinnen inn i krysshull 1 og svarte pinner i 2 og 7. Fra utsiden skyver du en svart pinne inn i 5 og den lange blå i 3, den lange enden først. Trykk bjelken og den røde klossen med den blå akselpinnen på tårnet.",
+          "Считайте отверстия изогнутой балки снизу (первый малый рисунок). Изнутри вставьте синий осевой штифт в крестовое отверстие 1, чёрные штифты в 2 и 7. Снаружи вставьте чёрный штифт в 5, а длинный синий в 3 длинным концом вперёд. Прижмите к стойке балку и красный блок с синим осевым штифтом.",
+          "Zähle die Löcher des gebogenen Trägers von unten (erstes kleines Bild). Stecke von innen den blauen Achsstift in Kreuzloch 1 und schwarze Stifte in 2 und 7. Stecke von außen einen schwarzen Stift in 5 und den langen blauen in 3, das lange Ende voran. Drücke den Träger und den roten Block mit dem blauen Achsstift an den Turm.", table)
     away((110*s, 0, 0), base)
     crop(60)
     stage(page+4, view, *dock)
@@ -491,32 +491,28 @@ tower(-1, 28, ("left", "venstre", "левую", "linken", "левому"), (
     "Drehe das Modell mit der linken Seite zu dir. Schiebe den linken Turm genauso von außen an den anderen L-Träger der Leiter."),
     [-0.66, -0.37, -0.66])
 
-# Leads, EV3 and panels, LEGO pp. 34 to 40.
+# Cables, EV3 and panels, LEGO pp. 34 to 40.
 behind = [-0.7, -0.6, -1]
-drive = [((60*s, -60, -245), (58*s, -70, -285), (45*s, -200, -276), (x, -325, -290), (x, -340, -360), (x, -290, -381))
-         for s, x in ((-1, -30), (1, -2))]  # Sockets of the drive motors and ports B and C.
-for way in drive:
-    arrow(*way)
+look([0.35, -0.71, -0.61], 0)
 CABLES[len(STEPS)+1] = {'25 cm': 2}
 stage(34, [-0.25, -0.6, -1],
-      "Turn the rear of the model towards you. Plug a 25 cm lead into each drive motor and lead it up between the towers. Seen from the rear, the left lead goes to port B later and the right one to port C.",
-      "Snu baksiden av modellen mot deg. Sett en 25 cm-kabel i hver drivmotor og før den opp mellom tårnene. Sett bakfra skal den venstre kabelen senere i port B og den høyre i port C.",
-      "Поверните модель задней стороной к себе. Подключите к каждому приводному мотору кабель 25 см и выведите его вверх между стойками. Если смотреть сзади, левый кабель потом пойдёт в порт B, правый в порт C.",
-      "Drehe die Rückseite des Modells zu dir. Stecke in jeden Antriebsmotor ein 25-cm-Kabel und führe es zwischen den Türmen nach oben. Von hinten gesehen kommt das linke Kabel später an Port B, das rechte an Port C.")
-arrow((-58, -290, -381), (-55, -340, -350), (-25, -270, -276), (0, -130, -262), (0, -60, -210), (0, -50, -90), (0, -70, 0), (0, -100, 45))
-arrow((58, 4, -381), (52, 38, -350), (20, 28, -290), (5, -40, -278), (0, -200, -270), (0, -340, -290), (0, -410, -262))
+      "Turn the rear of the model towards you. Plug a 25 cm cable into each drive motor until it clicks. Lead each one up beside its own tower. Seen from the rear, the left one is for port B and the right one for port C.",
+      "Snu baksiden av modellen mot deg. Sett en 25 cm-kabel i hver drivmotor til den klikker. Før hver av dem opp langs sitt eget tårn. Sett bakfra er den venstre til port B og den høyre til port C.",
+      "Поверните модель задней стороной к себе. Подключите к каждому приводному мотору кабель 25 см до щелчка. Каждый выведите вверх вдоль своей стойки. Если смотреть сзади, левый предназначен для порта B, правый для порта C.",
+      "Drehe die Rückseite des Modells zu dir. Stecke in jeden Antriebsmotor ein 25-cm-Kabel, bis es klickt. Führe jedes an seinem eigenen Turm nach oben. Von hinten gesehen ist das linke für Port B und das rechte für Port C.")
+look([-0.6, -0.6, 1], 0)
 CABLES[len(STEPS)+1] = {'25 cm': 2}
 stage(35, [-0.25, -0.6, -1],
-      "Lay a third 25 cm lead from the top between the towers and out at the front between the motors. It joins port A and the lift motor. Lay a fourth one from below up behind the motors, for port 4 and the infrared sensor.",
-      "Legg en tredje 25 cm-kabel ovenfra mellom tårnene og ut foran mellom motorene. Den går fra port A til løftemotoren. Legg en fjerde nedenfra og opp bak motorene, til port 4 og den infrarøde sensoren.",
-      "Третий кабель 25 см проложите сверху между стойками и выведите спереди между моторами. Он соединит порт A и мотор подъёма. Четвёртый проложите снизу вверх позади моторов, он для порта 4 и инфракрасного датчика.",
-      "Lege ein drittes 25-cm-Kabel von oben zwischen den Türmen hindurch und vorn zwischen den Motoren heraus. Es verbindet Port A und den Hubmotor. Lege ein viertes von unten hinter den Motoren nach oben, für Port 4 und den Infrarotsensor.")
+      "Lay a 25 cm cable for port A down behind the motors and forwards between them. Its front end goes into the lift motor in step 65. Lay another one for port 4 up beside the right tower. Its upper end goes into the infrared sensor in step 65.",
+      "Legg en 25 cm-kabel til port A ned bak motorene og fremover mellom dem. Den fremre enden skal i løftemotoren i trinn 65. Legg en til for port 4 opp langs høyre tårn. Den øvre enden skal i den infrarøde sensoren i trinn 65.",
+      "Кабель 25 см для порта A проложите вниз позади моторов и вперёд между ними. Передний конец подключите к мотору подъёма в шаге 65. Ещё один, для порта 4, проложите вверх вдоль правой стойки. Верхний конец подключите к инфракрасному датчику в шаге 65.",
+      "Lege ein 25-cm-Kabel für Port A hinter den Motoren nach unten und zwischen ihnen nach vorn. Sein vorderes Ende kommt in Schritt 65 in den Hubmotor. Lege noch eines für Port 4 am rechten Turm nach oben. Sein oberes Ende kommt in Schritt 65 in den Infrarotsensor.")
 n = count()
 put(95646, white, 0, -140, -400, 'xzY')
 away((0, 0, -130), n)
-again([-0.74, -0.57, 0.35], zoom=60)
+again([-0.47, -0.57, 0.67], zoom=60)
 stage(36, behind,
-      "Put the rechargeable battery or six AA batteries into the EV3. Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.",
+      "Put the rechargeable battery or six AA batteries into the EV3. Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No cable may be pinched.",
       "Sett det oppladbare batteriet eller seks AA-batterier i EV3. Hold EV3-klossen bak med skjermen ut og portene A til D øverst. Trykk den på de to blå pinnene øverst i tårnene. Ingen kabel må komme i klem.",
       "Вставьте в EV3 аккумулятор или шесть батареек AA. Держите блок EV3 сзади экраном наружу, портами A–D вверх. Прижмите его к двум синим штифтам вверху стоек. Ни один кабель не должен быть зажат.",
       "Setze den Akku oder sechs AA-Batterien in den EV3 ein. Halte den EV3-Stein hinten an, Display nach außen, Ports A bis D oben. Drücke ihn auf die zwei blauen Stifte oben an den Türmen. Klemme kein Kabel ein.")
@@ -526,15 +522,14 @@ for s in sides:
         pin(100*s, y, -360, across(-s), 32054)
     away((90*s, 0, 0), n)
 screen = [-0.6, -0.45, -1]
-for way in (*drive, ((-45, -160, -276), (-58, -325, -290), (-58, -340, -360), (-58, -290, -381))):
-    arrow(*way, picture='a')
 look([-0.12, -1.1, -0.7], 0)
 again([0.6, -0.45, -1], zoom=60)
+look([0.5, 0.8, -1], 0)
 stage(37, screen,
-      "The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture from above), the sensor lead into 4 at the bottom.",
-      "De røde pinnene låser EV3-klossen mellom tårnene. Sett fra skjermen skal venstre motor i B og høyre motor i C. Løftekabelen skal i A (lite bilde ovenfra), sensorkabelen i 4 nederst.",
-      "Красные штифты закрепляют блок EV3 между стойками. Если смотреть со стороны экрана, левый мотор подключите к B, правый к C. Кабель подъёма подключите к A (малый рисунок сверху), кабель датчика к 4 внизу.",
-      "Die roten Stifte halten den EV3-Stein zwischen den Türmen. Vom Display aus gesehen kommt der linke Motor an B und der rechte an C. Das Hubkabel kommt an A (kleines Bild von oben), das Sensorkabel an 4 unten.")
+      "Push the four red pins in from outside, they lock the EV3 between the towers. Plug the lift cable into A. Seen from the screen, the left motor goes into B and the right one into C. Plug the sensor cable into port 4 at the bottom (last small picture).",
+      "Skyv de fire røde pinnene inn utenfra, de låser EV3-klossen mellom tårnene. Sett løftekabelen i A. Sett fra skjermen skal venstre motor i B og høyre motor i C. Sett sensorkabelen i port 4 nederst (siste lille bilde).",
+      "Вставьте снаружи четыре красных штифта, они закрепляют блок EV3 между стойками. Кабель подъёма подключите к A. Если смотреть со стороны экрана, левый мотор подключите к B, правый к C. Кабель датчика подключите к порту 4 внизу (последний малый рисунок).",
+      "Stecke die vier roten Stifte von außen hinein, sie halten den EV3-Stein zwischen den Türmen. Stecke das Hubkabel in A. Vom Display aus gesehen kommt der linke Motor an B und der rechte an C. Stecke das Sensorkabel in Port 4 unten (letztes kleines Bild).")
 for s in sides:
     n = count()
     put(64681 if s<0 else 64393, white, 100*s, -20, -400, 'zXY' if s>0 else 'ZxY')
@@ -776,15 +771,15 @@ shells(1, 52, ((
 away(slope(0, -90, 0), lid)
 again([-0.15, 0.82, -0.55, *upright], unit)
 stage(53, level(1, -0.7, 1),
-      "Press the cover onto the lift unit. Its four black pins go into the frame beside the large gear. The bent end of the long beam points to the rear, away from the motor.",
-      "Trykk dekselet på løfteenheten. De fire svarte pinnene skal inn i rammen ved det store tannhjulet. Den bøyde enden av den lange bjelken peker bakover, bort fra motoren.",
-      "Прижмите кожух к подъёмному узлу. Четыре его чёрных штифта входят в раму рядом с большой шестернёй. Изогнутый конец длинной балки смотрит назад, от мотора.",
-      "Drücke die Haube auf die Hubeinheit. Ihre vier schwarzen Stifte kommen neben dem großen Zahnrad in den Rahmen. Das gebogene Ende des langen Trägers zeigt nach hinten, weg vom Motor.", lift)
+      "Press the cover onto the lift unit. Its four black pins go into the frame beside the large gear. The black arm that points down belongs at the motor end.",
+      "Trykk dekselet på løfteenheten. De fire svarte pinnene skal i rammen ved siden av det store tannhjulet. Den svarte armen som peker ned, skal være ved motorenden.",
+      "Прижмите кожух к узлу подъёма. Четыре чёрных штифта входят в раму рядом с большой шестернёй. Чёрное плечо, направленное вниз, должно быть со стороны мотора.",
+      "Drücke die Abdeckung auf die Hubeinheit. Ihre vier schwarzen Stifte kommen neben dem großen Zahnrad in den Rahmen. Der schwarze Arm, der nach unten zeigt, gehört an das Motorende.", lift)
 for s, words in ((-1, (
-        "Build the left panel first. Push the black ball pin into the middle hole of its end. Push the blue axle pin into the tooth, axle end first, then into the outer lower hole at the corner. Turn the tooth inwards over the end.",
-        "Bygg venstre panel først. Skyv den svarte kulepinnen inn i det midterste hullet i enden. Skyv den blå akselpinnen inn i tannen, akselenden først, så inn i det ytre nedre hullet i hjørnet. Vri tannen innover foran enden.",
-        "Сначала соберите левую панель. Вставьте чёрный штифт с шаром в среднее отверстие её торца. Синий осевой штифт вставьте осевым концом в зуб, затем в наружное нижнее отверстие в углу. Поверните зуб внутрь вдоль торца.",
-        "Baue zuerst die linke Verkleidung. Stecke den schwarzen Kugelstift in das mittlere Loch am Ende. Stecke den blauen Achsstift mit dem Achsende in den Zahn, dann in das äußere untere Loch in der Ecke. Drehe den Zahn nach innen vor das Ende.")),
+        "Push the black ball pin into the middle hole at the end of the left panel. Push the blue axle pin into the tooth, axle end first, then into the outer lower hole at the corner. Turn the tooth inwards over the end. Press the panel down onto the two blue pins on the left.",
+        "Skyv den svarte kulepinnen inn i det midterste hullet i enden av venstre panel. Skyv den blå akselpinnen inn i tannen med akselenden først, så inn i det ytre nedre hullet i hjørnet. Vri tannen innover foran enden. Trykk panelet ned på de to blå pinnene til venstre.",
+        "Вставьте чёрный штифт с шаром в среднее отверстие на торце левой панели. Вставьте синий осевой штифт осевым концом в зуб, затем в наружное нижнее отверстие на углу. Поверните зуб внутрь, поперёк торца. Наденьте панель сверху на два синих штифта слева.",
+        "Stecke den schwarzen Kugelstift in das mittlere Loch am Ende der linken Verkleidung. Stecke den blauen Achsstift mit dem Achsende zuerst in den Zahn, dann in das äußere untere Loch an der Ecke. Drehe den Zahn nach innen vor das Ende. Drücke die Verkleidung auf die zwei blauen Stifte links.")),
         (1, (
         "Build the right panel as a mirror image and press it down onto the other two blue pins. Both teeth lean inwards.",
         "Bygg høyre panel som speilbilde og trykk det ned på de to andre blå pinnene. Begge tennene heller innover.",
@@ -872,8 +867,6 @@ for s in sides:
     pin(60*s, -100, -60, across(-s), 6558)
     away((110*s, 0, 0), n)
 section(count()-3, find(32316, -100, -180, lift_z), find(59443, -70, lift_y, lift_z), width=46, overhang=30)
-arrow((0, -20, 53), (0, -70, -13))  # Socket of the lift motor.
-arrow((-30, -300, -330), (-20, -385, -335), (0, -412, -300), (0, -412, -244), picture='c')
 half = count()-2
 for ids, side in (((half-1, half), 'a'), ((half+1, half+2), 'b')):  # The holes of one side each.
     s = -1 if side == 'a' else 1
@@ -882,10 +875,10 @@ for ids, side in (((half-1, half), 'a'), ((half+1, half+2), 'b')):  # The holes 
     DETAILS.setdefault(len(STEPS)+1, []).append(([0.89*s, -0.17, 0.42], range(half-2), ids[0]-1, ids[1]))
 look([-0.7, -0.5, -1], 0)
 stage(60, front,
-      "Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture from behind).",
-      "Skyv 3L-akslene utenfra gjennom de øverste hullene og inn i de røde akselskjøtene. Skyv de lange blå pinnene gjennom de røde bjelkene og inn i T-bjelkene, den lange enden først. Sett kabelen fra port A i løftemotoren. Sett kabelen fra port 4 i sensoren (lite bilde bakfra).",
-      "Снаружи вставьте оси 3L через верхние отверстия в красные муфты. Длинные синие штифты вставьте длинным концом вперёд через красные балки в Т-балки. Кабель от порта A подключите к мотору подъёма. Кабель от порта 4 подключите к датчику (малый рисунок сзади).",
-      "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Achsverbinder. Schiebe die langen blauen Stifte mit dem langen Ende voran durch die roten Träger in die T-Träger. Stecke das Kabel von Port A in den Hubmotor. Stecke das Kabel von Port 4 in den Sensor (kleines Bild von hinten).")
+      "Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture from behind).",
+      "Skyv 3L-akslene utenfra gjennom de øverste hullene inn i de røde hylsene. En hullbredde blir stikkende ut. Skyv de lange blå pinnene gjennom de røde bjelkene inn i T-bjelkene, den lange enden først. Sett kabel A i løftemotoren og kabel 4 i sensoren (lite bilde bakfra).",
+      "Снаружи проденьте оси 3L через верхние отверстия в красные муфты. Снаружи остаётся одна ширина отверстия. Длинные синие штифты вставьте длинным концом сквозь красные балки в Т-балки. Подключите кабель A к мотору подъёма, а кабель 4 к датчику (малый рисунок сзади).",
+      "Schiebe die 3L-Achsen von außen durch die obersten Löcher in die roten Muffen. Eine Lochbreite bleibt außen. Schiebe die langen blauen Stifte durch die roten Träger in die T-Träger, das lange Ende voran. Stecke Kabel A in den Hubmotor und Kabel 4 in den Sensor (kleines Bild von hinten).")
 for s in sides:
     n = count()
     put(60484, black, 80*s, -100, -60, 'zxy')
@@ -893,9 +886,9 @@ for s in sides:
 again([0.53, -0.37, 0.76], zoom=60)
 crop(60)
 stage(61, front,
-      "Press a T beam onto the three blue pins on each side, stem up. Keep both leads clear of the gears.",
+      "Press a T beam onto the three blue pins on each side, stem up. Keep both cables clear of the gears.",
       "Trykk en T-bjelke på de tre blå pinnene på hver side med stammen opp. Hold begge kablene unna tannhjulene.",
-      "С каждой стороны прижмите Т-балку к трём синим штифтам, ножкой вверх. Держите оба кабеля подальше от шестерён.",
+      "С каждой стороны наденьте на три синих штифта Т-балку ножкой вверх. Кабели не должны задевать шестерни.",
       "Drücke auf jeder Seite einen T-Träger auf die drei blauen Stifte, den Steg nach oben. Halte beide Kabel von den Zahnrädern fern.")
 
 
@@ -940,10 +933,10 @@ for s, words in ((1, ((
     # The panel is on top in the picture.
     stage(page, [0.07*s, -0.57, 0.82, -s, -1, 0], *words[0], len(STEPS)+1)
     away((0, 0, -80), base)
-    crop(100)
+    crop(70)
     # The way of the outer edge while the panel turns on the blue pin.
     arrow(*((s*(40+84*sin(radians(a))), head_y-40-84*cos(radians(a)), head_z-60) for a in (70, 50, 30, 10, -10)))
-    again([-0.08*s, 0.37, -0.92], zoom=100)  # The hole from below.
+    again([-0.08*s, 0.37, -0.92], zoom=70)  # The hole from below.
     stage(page, back, *words[1])
 
 
@@ -982,19 +975,19 @@ fork, forks = len(STEPS)+1, count()
 fork_y = (lift_y + free_y) // 2
 fork_z = lift_z + 15*20
 for s, page, words in ((-1, 66, ((
-        "Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first.",
-        "Bygg venstre side av gaffelrammen på bordet. Tell hullene i 7-hullsbjelken ovenfra. Svarte pinner skal i 1 og 7. Lange blå pinner skal i 2, 4 og 6, den lange enden først. Lysebrune pinner skal i 3 og 5, den korte enden først.",
-        "Соберите левую сторону каретки вил на столе. Считайте отверстия балки на 7 отверстий сверху. Чёрные штифты вставьте в 1 и 7. Длинные синие вставьте в 2, 4 и 6 длинным концом вперёд. Бежевые вставьте в 3 и 5 коротким концом вперёд.",
-        "Baue die linke Seite des Gabelrahmens auf dem Tisch. Zähle die Löcher des 7er-Trägers von oben. Schwarze Stifte kommen in 1 und 7. Lange blaue kommen mit dem langen Ende voran in 2, 4 und 6. Beige kommen mit dem kurzen Ende voran in 3 und 5."), (
+        "Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first. Press the 3-hole beam on at the top and the L beam below it.",
+        "Bygg venstre side av gaffelrammen på bordet. Tell hullene i 7-hullsbjelken ovenfra. Svarte pinner skal i 1 og 7. Lange blå pinner skal i 2, 4 og 6, den lange enden først. Lysebrune pinner skal i 3 og 5, den korte enden først. Trykk på 3-hullsbjelken øverst og L-bjelken under den.",
+        "Соберите левую сторону каретки вил на столе. Считайте отверстия балки на 7 отверстий сверху. Чёрные штифты вставьте в 1 и 7. Длинные синие вставьте в 2, 4 и 6 длинным концом вперёд. Бежевые вставьте в 3 и 5 коротким концом вперёд. Наденьте сверху балку на 3 отверстия, под ней Г-образную балку.",
+        "Baue die linke Seite des Gabelrahmens auf dem Tisch. Zähle die Löcher des 7er-Trägers von oben. Schwarze Stifte kommen in 1 und 7. Lange blaue kommen mit dem langen Ende voran in 2, 4 und 6. Beige kommen mit dem kurzen Ende voran in 3 und 5. Drücke oben den 3er-Träger auf und darunter den L-Träger."), (
         "Stand the second small grey frame on end. Push the three blue pins of the side into the three side holes of the frame. The foot of the L beam points forward.",
         "Sett den andre lille grå rammen på høykant. Skyv de tre blå pinnene inn i de tre hullene i siden av rammen. Foten på L-bjelken peker forover.",
         "Поставьте вторую малую серую раму вертикально. Вставьте три синих штифта боковины в три боковых отверстия рамы. Лапка Г-образной балки смотрит вперёд.",
         "Stelle den zweiten kleinen grauen Rahmen hochkant. Schiebe die drei blauen Stifte in die drei Löcher an der Seite des Rahmens. Der Fuß des L-Trägers zeigt nach vorn."))),
         (1, 67, ((
-        "Build the right side as a mirror image. The pins go into the same holes.",
-        "Bygg høyre side som speilbilde. Pinnene skal i de samme hullene.",
-        "Соберите правую сторону зеркально. Штифты вставьте в те же отверстия.",
-        "Baue die rechte Seite spiegelbildlich. Die Stifte kommen in dieselben Löcher."), (
+        "Build the right side as a mirror image. The pins and both small beams go in the same places.",
+        "Bygg høyre side som speilbilde. Pinnene og begge de små bjelkene skal på de samme stedene.",
+        "Соберите правую сторону зеркально. Штифты и обе маленькие балки ставятся на те же места.",
+        "Baue die rechte Seite spiegelbildlich. Die Stifte und beide kleinen Träger kommen an dieselben Stellen."), (
         "Turn the carriage around. Push the right side into the frame. The tan pins point outwards on both sides, both feet point forward.",
         "Snu gaffelrammen. Skyv høyre side inn i den grå rammen. De lysebrune pinnene peker utover på begge sider, begge føttene peker forover.",
         "Поверните каретку. Вставьте правую сторону в раму. Бежевые штифты с обеих сторон смотрят наружу, обе лапки вперёд.",
@@ -1074,10 +1067,10 @@ stage(68, [0.58, -0.57, 0.58],
 away((-100, 0, 0), forks)
 again([1, -0.6, 1], close=80)
 stage(69, [1, -0.6, 1],
-      "Hold the carriage at the front of the model, tines forward. Push its two right tan pins into the front holes of the two right links.",
-      "Hold gaffelrammen foran modellen med gaflene forover. Skyv de to høyre lysebrune pinnene inn i de fremste hullene i de to høyre stagene.",
-      "Держите каретку перед моделью зубцами вперёд. Вставьте два правых бежевых штифта в передние отверстия двух правых тяг.",
-      "Halte den Gabelrahmen vorn an das Modell, die Zinken nach vorn. Schiebe seine zwei rechten beigen Stifte in die vorderen Löcher der zwei rechten Stangen.")
+      f"Hold the carriage at the front of the model, tines forward. Push its two right tan pins into the front holes of the two right links. Keep holding it, the left side is loose until steps {len(STEPS)+2} and {len(STEPS)+3}.",
+      f"Hold gaffelrammen foran modellen med gaflene forover. Skyv de to høyre lysebrune pinnene inn i de fremste hullene i de to høyre stagene. Hold den fast, venstre side er løs til trinn {len(STEPS)+2} og {len(STEPS)+3}.",
+      f"Держите каретку перед моделью зубцами вперёд. Вставьте два правых бежевых штифта в передние отверстия двух правых тяг. Придерживайте её, левая сторона свободна до шагов {len(STEPS)+2} и {len(STEPS)+3}.",
+      f"Halte den Gabelrahmen vorn an das Modell, die Zinken nach vorn. Schiebe seine zwei rechten beigen Stifte in die vorderen Löcher der zwei rechten Stangen. Halte ihn weiter fest, die linke Seite ist bis Schritt {len(STEPS)+2} und {len(STEPS)+3} lose.")
 arm(-1, free_y, 70, (
     "Turn the model around, left side towards you. Join a 13-hole and a 5-hole beam as on the right, overlapping by two holes. Push the rear hole onto the grey pin of the left tower and the front hole onto the lower tan pin.",
     "Snu modellen med venstre side mot deg. Fest en 13-hullsbjelke og en 5-hullsbjelke sammen som på høyre side, med to hull overlapp. Skyv det bakre hullet inn på den grå pinnen i venstre tårn og det fremste på den nedre lysebrune pinnen.",
@@ -1093,7 +1086,7 @@ arm(-1, lift_y, 71, (
 # long white panels. On the model it slides free there once the four red pins are out.
 FINISHED, LAST = len(STEPS), len(STEPS)+6
 EXTRA = [(FINISHED+1, ['Change the batteries', 'Bytt batterier', 'Замена батареек', 'Batterien wechseln'])]
-OFF, GONE = {FINISHED+2, FINISHED+3}, []
+OFF, GONE = {FINISHED+1, FINISHED+2, FINISHED+3}, []
 LOCKS = [find(32054, 100*s, y, -360) for s in sides for y in (-60, -220)]
 BRICK = [find(95646, 0, -140, -400), *(find(64681 if s < 0 else 64393, 100*s, -20, -400) for s in sides),
          *(find(2780, 90*s, y, -400) for s in sides for y in (-60, -100))]
@@ -1101,31 +1094,28 @@ GONE.append((FINISHED+3, LAST-1, LOCKS))
 GONE.append((FINISHED+4, FINISHED+4, [n for n in range(1, count()+1) if n not in BRICK]))
 
 
-def locks():
+def locks(eye):
     """The red pins drawn out, on each side in the picture that shows it."""
     crop(100)
-    again([1, -0.4, -0.35], zoom=100)
+    again([-eye[0], *eye[1:]], zoom=100)
     for s, pins, picture in ((-1, LOCKS[:2], ''), (1, LOCKS[2:], 'a')):
         PULL[f'{len(STEPS)+1:02}{picture}'] = [(pins, (90*s, 0, 0))]
 
 
-for x in (-57, -29, -1):
-    arrow((x, -283, -382), (x, -350, -382))
-arrow((57, 3, -382), (57, 62, -382), picture='a')
 DETAILS[FINISHED+1] = [([0.5, 0.8, -1], range(count()), count(), count())]
 stage(71, [-0.4, -0.9, -1],
       "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot, from below. Switch off the EV3. Unplug cables A, B and C at the top. Lift the rear and unplug cable 4 below (small picture).",
       "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten, nedenfra. Slå av EV3. Trekk ut kabel A, B og C øverst. Løft roboten bak, og trekk ut kabel 4 under (lite bilde).",
       "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе, снизу. Выключите EV3. Отсоедините сверху кабели A, B и C. Приподнимите робота сзади и отсоедините снизу кабель 4 (малый рисунок).",
       "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter von unten geladen. Schalte den EV3 aus. Ziehe oben die Kabel A, B und C ab. Hebe den Roboter hinten an und ziehe unten das Kabel 4 ab (kleines Bild).")
-locks()
-stage(71, [-1, -0.4, -0.35],
+locks([-0.7, -0.45, -0.8])
+stage(71, [-0.7, -0.45, -0.8],
       "Hold the EV3. Pull the two red pins out on each side. The white panels stay on.",
       "Hold EV3-klossen. Trekk ut de to røde pinnene på hver side. De hvite panelene blir sittende.",
       "Придерживайте блок EV3. С каждой стороны вытащите два красных штифта. Белые панели остаются на месте.",
-      "Halte den EV3-Stein fest. Ziehe auf jeder Seite die zwei roten Stifte heraus. Die weißen Platten bleiben dran.")
+      "Halte den EV3-Stein fest. Ziehe auf jeder Seite die zwei roten Stifte heraus. Die weißen Verkleidungen bleiben dran.")
 PULL[f'{len(STEPS)+1:02}'] = [(BRICK, (0, 0, -130))]
-stage(71, behind,
+stage(71, [-1, -0.5, -0.5],
       "Pull the EV3 straight back off the two blue pins at the top of the towers.",
       "Trekk EV3-klossen rett bakover av de to blå pinnene øverst i tårnene.",
       "Снимите блок EV3 прямо назад с двух синих штифтов наверху стоек.",
@@ -1137,16 +1127,150 @@ stage(71, [0.6, -0.5, 1],
       "Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
       "Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.")
 PULL[f'{len(STEPS)+1:02}'] = [(BRICK, (0, 0, -130))]
-again([-0.74, -0.57, 0.35], zoom=60)
+again([-0.38, -0.74, 0.55], zoom=60)
 stage(71, behind,
       "Press the EV3 back onto the two blue pins, no cable may be pinched.",
       "Trykk EV3-klossen på de to blå pinnene igjen, ingen kabel må komme i klem.",
       "Снова прижмите блок EV3 к двум синим штифтам, не защемите кабели.",
       "Drücke den EV3-Stein wieder auf die zwei blauen Stifte und klemme kein Kabel ein.")
-locks()
-stage(71, [-1, -0.4, -0.35],
+locks([-0.95, -0.4, -0.5])
+look([-0.12, -1.1, -0.7], 0)
+look([0.5, 0.8, -1], 0)
+stage(71, [-0.95, -0.4, -0.5],
       "Push the four red pins in from outside. Plug the cables back in as in step 39.",
       "Skyv de fire røde pinnene inn utenfra. Sett i kablene igjen som i trinn 39.",
       "Вставьте снаружи четыре красных штифта. Подключите кабели, как в шаге 39.",
       "Schiebe die vier roten Stifte von außen hinein. Stecke die Kabel wieder an wie in Schritt 39.")
 assert len(STEPS) == LAST
+
+
+def SWEEP(step):
+    """The lift from 30° below to 60° above the drawn position, for the check of the cables."""
+    if step < 84:
+        return []
+    ends = [sum(len(done[3]) for done in STEPS[:n]) for n in range(LAST+1)]
+    added = lambda *steps: [i for n in steps for i in range(ends[n-1]+1, ends[n]+1)]
+    level, moves = (1, 0, 0, 0, 1, 0, 0, 0, 1), []
+
+    def turned(angle, y):
+        c, s = cos(radians(angle)), sin(radians(angle))
+        return lambda at, m: ([at[0], y+c*(at[1]-y)-s*(at[2]-lift_z), lift_z+s*(at[1]-y)+c*(at[2]-lift_z)],
+                              [*m[:3], *(c*a-s*b for a, b in zip(m[3:6], m[6:])), *(s*a+c*b for a, b in zip(m[3:6], m[6:]))])
+
+    for angle in (-30, -15, 15, 30, 45, 60):
+        (_, y, z), _ = turned(angle, lift_y)([0, lift_y, 80], level)
+        moves += [(i, turned(angle, free_y)) for i in added(71, 83)]
+        moves += [(i, turned(angle, lift_y)) for i in added(72, 84)]
+        moves += [(i, lambda at, m, y=y, z=z: ([at[0], at[1]+y-lift_y, at[2]+z-80], m)) for i in added(*range(73, 81))]
+    return moves
+
+
+# Ways of the flat cables from the device to the EV3 with their first step, see cables.py.
+LEADS = {
+    "B": dict(cm=25, device=1, brick=240, ways=[
+        (36, dict(ends="device", points=[(-60, -59, -230), (-70.9, -104.2, -221.7), (-70.2, -77.4, -270.1),
+            (-107, -138.2, -270.1), (-90.1, -190.7, -276.8), (-112.1, -242.7, -245), (-150.6, -312.9, -256.5),
+            (-61.9, -387.2, -297.9), (-30.1, -394, -364.8), (-29.6, -348.7, -377.3)],
+            flat={2: (0.17, -0.41, -0.89), 3: (-0.4, -0.44, -0.8), 4: (-0.78, -0.2, -0.6), 5: (-0.62, 0.72, -0.32),
+                  6: (-0.02, 0.54, -0.84), 7: (-0.81, 0.21, 0.55)},
+            level=[[0.0, -1.0, 0.0], [0.0, 0.0, -1.0]])),
+        (39, dict(ends="device brick", points=[(-60, -59, -230), (-69, -105.4, -221.8), (-63.1, -66.6, -266.5),
+            (-90.6, -150.8, -274.5), (-83.3, -191.9, -279.6), (-117.2, -260.1, -248.8), (-151, -301.5, -255.5),
+            (-86, -354.9, -331.2), (-38.1, -221.3, -406.3), (-29, -270, -382)],
+            flat={2: (0.17, -0.41, -0.89), 3: (-0.56, -0.44, -0.7), 4: (-0.71, -0.6, -0.37), 5: (-0.36, 0.91, -0.2),
+                  6: (-0.18, 0.74, -0.65), 7: (0.21, -0.24, -0.95)})),
+        (85, dict(ends="device", points=[(-60, -59, -230), (-73.6, -110.9, -228.7), (-64.3, -70.9, -265.8),
+            (-93.2, -149.9, -274.1), (-93.7, -189.5, -275.9), (-110.6, -238.8, -241.7), (-137.5, -310, -242),
+            (-53.4, -405.5, -323.9), (-29, -377.4, -379.5), (-27.8, -351.5, -402.2)],
+            flat={2: (0.93, 0.03, -0.38), 3: (-0.25, -0.82, -0.51), 4: (-0.5, -0.83, -0.23), 5: (-0.62, 0.72, -0.32),
+                  6: (-0.14, -0.53, -0.84), 7: (-0.77, -0.63, 0.06)},
+            level=[[0.0, -1.0, 0.0], [0.0, 0.0, -1.0]])),
+    ]),
+    "C": dict(cm=25, device=2, brick=240, ways=[
+        (36, dict(ends="device", points=[(60, -59, -230), (8, -74.5, -243.4), (78.6, -101, -271.7),
+            (85.9, -187.6, -268.6), (84.3, -218.2, -270.3), (90.5, -250.5, -269.4), (107.1, -340.3, -263.6),
+            (52.3, -421.7, -302.6), (-0.5, -401.2, -369.4), (-1, -345, -372)],
+            flat={2: (0.38, 0.31, 0.87), 3: (-0.28, 0.81, 0.51), 4: (-0.31, -0.18, 0.94), 5: (-0.32, 0.33, 0.89),
+                  6: (-0.12, -0.49, 0.86), 7: (-0.27, 0.62, 0.73)},
+            level=[[0.0, -1.0, 0.0], [0.0, 0.0, -1.0]])),
+        (39, dict(ends="device brick", points=[(60, -59, -230), (8, -74.5, -243.4), (78.6, -101, -271.7),
+            (85.9, -187.6, -268.6), (84.3, -218.2, -270.3), (90.5, -250.5, -269.4), (77.2, -312.9, -292.5),
+            (37.6, -380, -325.3), (64, -342, -347.8), (-1, -270, -382)],
+            flat={2: (0.23, 0.58, 0.79), 3: (-0.63, 0.1, 0.77), 4: (-0.81, 0.03, 0.59), 5: (-0.98, 0.17, 0.1),
+                  6: (-0.8, 0.06, 0.6), 7: (0.03, 0.26, 0.96)})),
+        (85, dict(ends="device", points=[(60, -59, -230), (-10.2, -60.9, -246.3), (81.2, -104.5, -275.5),
+            (99.9, -196.3, -264.7), (98.9, -256.8, -271.4), (98.4, -270.2, -270.8), (97.5, -352.6, -268.4),
+            (47.6, -414.3, -312.9), (11.4, -403.5, -370.5), (-31.2, -380.9, -428.9)],
+            flat={2: (0.38, 0.31, 0.87), 3: (-0.28, 0.81, 0.51), 4: (-0.94, -0.1, 0.32), 5: (-0.79, -0.39, 0.47),
+                  6: (-0.45, -0.85, 0.27), 7: (0.15, 0.42, 0.9)},
+            level=[[0.0, -1.0, 0.0], [0.0, 0.0, -1.0]])),
+    ]),
+    "A": dict(cm=25, device=271, brick=240, by=1, ways=[
+        (37, dict(ends="", points=[(-9.9, -46.9, 56.8), (-9.6, -51.4, 45.9), (-16.4, -68.4, -34),
+            (-2.3, -69.9, -79.5), (-1.5, -83.3, -129.5), (-2.3, -98, -158.5), (-3.8, -121, -188.9),
+            (2.8, -178.7, -245.2), (-2, -183.5, -263), (-0.8, -231.5, -280.8), (-3.4, -270.8, -312.1),
+            (-27.9, -295.6, -335.7), (-70.9, -319.6, -350.3), (-83.4, -331.8, -354.2)],
+            flat={2: (-0.04, -0.95, -0.31), 3: (-0.93, -0.29, 0.23), 4: (-0.68, 0.38, 0.63), 5: (-0.88, -0.21, 0.42),
+                  6: (-0.78, -0.53, -0.33), 7: (-0.85, -0.47, -0.23), 8: (-0.91, 0.05, 0.41),
+                  9: (-0.99, -0.13, -0.09), 10: (-0.42, 0.45, 0.79), 11: (-0.56, -0.49, 0.67)},
+            level=[[0, -1, 0], [0.0, 0.0, -1.0]])),
+        (39, dict(ends="brick", points=[(-6, -37.1, 50.6), (0.1, -40.5, 29.8), (-5.1, -41.7, -2.3),
+            (-7.2, -40.9, -36.7), (-1.4, -81.9, -128.2), (-1.3, -103.9, -160.4), (-0.1, -119.3, -182.3),
+            (1, -179.2, -247.3), (-1.7, -210.7, -279.1), (0.8, -233, -279.9), (-3.7, -271.3, -314),
+            (-27.8, -296.5, -336.4), (-64.2, -274.1, -394.3), (-57, -270, -382)],
+            flat={3: (0.89, -0.46, 0.01), 4: (-0.18, 0.16, 0.97), 5: (-0.74, -0.25, 0.62), 6: (-0.94, -0.09, 0.33),
+                  7: (-0.67, 0.18, 0.72), 8: (-0.86, -0.5, 0.09), 9: (-0.98, 0.12, -0.14), 10: (-0.65, 0.41, 0.64),
+                  11: (-0.87, -0.15, 0.47)},
+            level=[[0, -1, 0], [0.0, 0.0, -1.0]])),
+        (65, dict(ends="device brick", points=[(0, -76.4, -25.2), (-20.1, -71.9, -4.2), (-5.8, -43.8, -6.8),
+            (-8.2, -36.3, -35.4), (0.1, -83.1, -128.2), (-2, -101.6, -161.6), (-1.3, -119.7, -184.9),
+            (0.7, -179.4, -246.1), (-3.3, -208.6, -280.6), (-0.7, -232.3, -280.5), (-2.6, -271.1, -313.2),
+            (-25, -297.5, -335.3), (-63.1, -274.3, -392.8), (-57, -270, -382)],
+            flat={2: (-0.7, -0.64, 0.31), 3: (-0.51, -0.04, 0.86), 4: (-0.87, 0.12, 0.47), 5: (-0.69, 0.25, 0.68),
+                  6: (-0.72, -0.19, 0.66), 7: (-0.69, -0.43, -0.59), 8: (-0.98, 0.01, 0.18), 9: (-0.95, 0.32, 0.07),
+                  10: (-0.57, 0.69, 0.45), 11: (-0.46, 0.24, 0.85)})),
+        (85, dict(ends="device", points=[(0, -76.4, -25.2), (-8.4, -102.5, -10.7), (-5.9, -43.6, -7.2),
+            (-7.3, -36.5, -36.4), (1.7, -76.2, -102.6), (-2.9, -104.7, -170.1), (-1.9, -112.2, -177.1),
+            (-1.8, -163.2, -233.2), (-1.5, -192.1, -275.2), (-0.8, -231.5, -280.8), (-3.4, -270.8, -312.1),
+            (-27.9, -295.6, -335.7), (-61.5, -303, -347.3), (-99.8, -307.2, -322.8)],
+            flat={2: (-0.9, -0.43, -0.01), 3: (-0.77, -0.06, 0.63), 4: (-0.58, 0.33, 0.74), 5: (-0.87, -0.44, 0.21),
+                  6: (-0.34, 0.37, 0.86), 7: (-0.39, -0.31, -0.87), 8: (-0.97, -0.23, 0.07), 9: (-1, 0.07, 0.02),
+                  10: (-0.39, 0.63, 0.67)},
+            level=[[0, -1, 0], [0.0, 0.0, -1.0]])),
+    ]),
+    "4": dict(cm=25, device=328, brick=240, by=1, ways=[
+        (37, dict(ends="", points=[(-2.2, -441.7, -270.3), (3.6, -401.7, -273.1), (7.7, -384.6, -274.3),
+            (28.2, -327.5, -275.2), (44, -295.8, -280.8), (57, -249.2, -275.6), (47, -219.1, -276.7),
+            (40.7, -149.7, -277.2), (39.2, -121, -273.9), (40.7, -92.6, -272.9), (56.1, -20.6, -278.4),
+            (58.2, 4.2, -282.5), (56.8, 26.2, -314), (58, 29.1, -357.7), (79.3, 28.9, -390.3)],
+            flat={2: (-0.8, 0.22, 0.56), 3: (-0.55, -0.22, 0.81), 4: (0.02, 0.06, 1), 5: (-0.24, 0.86, 0.45),
+                  6: (-0.01, -0.2, 0.98), 7: (0.53, 0.62, 0.58), 8: (0.47, -0.72, 0.5), 9: (0.39, -0.68, 0.62),
+                  10: (0.53, 0.39, 0.75), 11: (0.43, -0.11, 0.9), 12: (0.38, 0.67, 0.65)},
+            level=[[0, 0, 1], [0, 0, -1]])),
+        (39, dict(ends="brick", points=[(-5.5, -427, -266.3), (-1.8, -419.8, -265.7), (15.1, -378.4, -271.3),
+            (31.5, -338.4, -273.4), (51.3, -291.3, -274.1), (58, -250.5, -274.8), (47.3, -220.2, -276.1),
+            (39, -154.2, -276.5), (42.8, -116, -277.8), (49.9, -71.6, -277.3), (55.8, -16.8, -276.4),
+            (60, 6.1, -284.4), (59.6, 26.8, -319.1), (32.8, -3.4, -378.4), (57, -10, -382)],
+            flat={2: (-0.9, 0.01, 0.45), 3: (-0.39, 0.4, 0.83), 4: (0.03, 0.03, 1), 5: (-0.24, 0.86, 0.45),
+                  6: (0.18, -0.57, 0.8), 7: (-0.14, 0.69, 0.71), 8: (0.08, -0.19, 0.98), 9: (0.62, 0.4, 0.67),
+                  10: (0.54, -0.37, 0.75), 11: (0.36, -0.14, 0.92), 12: (0.52, 0.2, 0.83)},
+            level=[[0, 0, 1], [0.0, 0.0, -1.0]])),
+        (65, dict(ends="device brick", points=[(0, -410, -232), (-6.5, -386.2, -228), (12, -370.4, -268.5),
+            (28.1, -334.3, -274.4), (50.4, -291.9, -275.3), (56.7, -249.3, -276.7), (46.7, -219.7, -277.1),
+            (43, -142.7, -277.4), (44.1, -113.3, -277.5), (52.9, -60.4, -277.3), (57.7, -12.6, -279.2),
+            (60.2, 9.5, -287.7), (60.8, 19.5, -327.7), (35.2, -2.7, -381.4), (57, -10, -382)],
+            flat={2: (0.65, 0.48, 0.6), 3: (-0.08, -0.16, 0.98), 4: (-0.01, 0.15, 0.99), 5: (-0.24, 0.69, 0.68),
+                  6: (0.32, -0.62, 0.72), 7: (-0.31, -0.11, 0.94), 8: (0.01, -0.89, 0.45), 9: (0.2, 0.73, 0.65),
+                  10: (0.57, -0.57, 0.6), 11: (0.43, -0.47, 0.77), 12: (0.41, -0.11, 0.9)})),
+        (85, dict(ends="device", points=[(0, -410, -232), (-6.9, -386.3, -227), (13.1, -371.5, -269.6),
+            (30.4, -329, -272.1), (54.3, -284.1, -269.3), (57.6, -240.1, -271.8), (47, -219.1, -276.7),
+            (40.7, -149.7, -277.2), (43.1, -113.8, -276.7), (48.3, -76.2, -277.6), (56.3, -17.2, -276.4),
+            (59, 11.2, -286.5), (56.8, 26.2, -314), (58, 29.1, -357.7), (79.3, 28.9, -390.3)],
+            flat={2: (0.64, 0.3, 0.71), 3: (-0.04, 0.04, 1), 4: (0.03, 0.03, 1), 5: (-0.24, 0.86, 0.45),
+                  6: (0.29, -0.69, 0.67), 7: (0.06, -0.54, 0.84), 8: (-0.02, -0.78, 0.63), 9: (0.6, 0.03, 0.8),
+                  10: (0.07, -0.51, 0.86), 11: (-0.08, -0.56, 0.82)},
+            level=[[0, -1, 0], [0, 0, -1]])),
+    ]),
+}
+for port, step, since in (("B", 90, 39), ("C", 90, 39), ("A", 90, 65), ("4", 90, 65)):  # The same way again.
+    LEADS[port]["ways"].append((step, dict(LEADS[port]["ways"])[since]))

@@ -33,13 +33,13 @@ def lifted(mark, solid):
     return centre + normal*float(np.max(buried)), normal, hole
 
 
-def look(library, rows, drawn, new, moved, eye, suggest=False, home=()):
+def look(library, rows, drawn, new, moved, eye, suggest=False, home=(), others=()):
     """Marks for the renderer and the holes, pins and new parts that this picture hides.
 
     rows hold the parts at their seats and drawn the same parts as the picture shows them.
     new are the indices of the parts added in this step, moved those of the units built before
     that go in now. Of these only the connecting pins have to show. The pins in home are pushed on
-    now and sit in their hole already, so their tips can't show.
+    now and sit in their hole already, so their tips can't show. others are triangles of more things in the picture.
     """
     shift = np.array([np.subtract(b[2], a[2]) for a, b in zip(rows, drawn)], float).reshape(-1, 3)
     found = list(joints(library, rows))
@@ -48,7 +48,7 @@ def look(library, rows, drawn, new, moved, eye, suggest=False, home=()):
               @ np.reshape(row[3], (3, 3)).T + np.array(row[2], float) for row in drawn]
     marks = [lifted(mark, solids[mark[2].row]) for mark in marks]
     pins = sight.tips(found, shift, set(range(len(rows))) - set(new) - set(home))
-    scene = sight.Sight(solids, new, marks, tips=pins)
+    scene = sight.Sight([*solids, *others], new, marks, tips=pins)
     names = [("part", i) for i in new] + [("pin", i) for i, *_ in pins[:len(scene.P) - len(new)]]
 
     def seat(hole):

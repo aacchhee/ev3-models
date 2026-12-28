@@ -249,6 +249,11 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,options={}){
   additions.arrows=arrows.map((_,i)=>areas[parts.length+2*i]+areas[parts.length+2*i+1]);
   additions.heads=arrows.map((_,i)=>areas[parts.length+2*i+1]);
   additions.scale=scale/ss;
+  // options.tags = [[text, point]] asks where these points are in the picture.
+  additions.tags=(options.tags||[]).map(([text,point])=>{
+    const [x,y]=rot(camera,point);
+    return [text,[(x-xmin)*scale/ss+6,(y-ymin)*scale/ss+6]];
+  });
   return additions;
 }
 module.exports={render,shape,rot,mul,add,diff,identity};

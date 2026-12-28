@@ -1222,7 +1222,7 @@ function show() {
     const kind=p.ports[port];
     const roleName=role && labels['role-'+role]?.[locale];
     const modelRole='port-'+version+'-'+port;
-    const name=labels[modelRole] ? t(side<0 ? kind : side===0 ? 'wireLeft' : 'wireRight')+' · '+t(modelRole) : pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
+    const name=labels[modelRole] ? t(kind)+' · '+t(modelRole) : pair ? t(port==='1' ? 'colourLeft' : 'colourRight') :
       roleName ? (role===kind && role!=='touch' ? roleName : roleName+' · '+t(kind)) :
       t(side<0 ? role || kind : side===0 ? 'wireLeft' : 'wireRight');
     const number=p.optionalParts[port];

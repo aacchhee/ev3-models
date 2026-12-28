@@ -63,6 +63,16 @@ def bends(centres, rings):
     return (arc[-1] + 2*HOUSING) / 25, .4/flat.max(), .4/abs(edge).max()
 
 
+def twist(centres, rings):
+    """How fast the cable turns about itself, in degrees per mm. Measured over 20 mm."""
+    arc = .4*np.r_[0, np.linalg.norm(np.diff(centres, axis=0), axis=1).cumsum()]
+    along, width = unit(np.gradient(centres, arc, axis=0)), unit(rings[:, 4] - rings[:, 13])
+    rate = np.degrees((np.gradient(width, arc, axis=0) * np.cross(along, width)).sum(1))
+    turned = np.r_[0, ((rate[1:] + rate[:-1]) / 2 * np.diff(arc)).cumsum()]
+    ends = np.minimum(arc + 20, arc[-1])
+    return float(abs(np.interp(ends, arc, turned) - np.interp(np.maximum(ends-20, 0), arc, turned)).max() / 20)
+
+
 def scene(triangles):
     import open3d as o3d
     corners = np.concatenate([np.reshape(t, (-1, 3)) for t in triangles]).astype(np.float32)
@@ -70,6 +80,13 @@ def scene(triangles):
     view.add_triangles(o3d.core.Tensor(corners), o3d.core.Tensor(
         np.arange(len(corners), dtype=np.uint32).reshape(-1, 3)))
     return view
+
+
+def seen(view, point, eye):
+    """Whether a camera on the side eye sees this point past the solids in view."""
+    import open3d as o3d
+    ray = np.r_[point, unit(np.array(eye[:3], float))].astype(np.float32)[None]
+    return bool(np.isinf(view.cast_rays(o3d.core.Tensor(ray))['t_hit'].numpy()[0]))
 
 
 def gap(view, rings):

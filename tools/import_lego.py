@@ -10,6 +10,9 @@ models, repo, drawn = map(Path, sys.argv[1:4])
 dest = repo/'studio/guides/own'
 exif = Image.Exif()
 exif[0x8298] = "Original design by LEGO. Redrawn by Brick Studio. Parts from LDraw.org, CC BY 2.0 and CC BY 4.0."
+CABLES = {'25 cm': '11145-0', '35 cm': '11146-0', '50 cm': '11147-0'}
+
+
 def save(src, dst):
     picture = Image.open(src)
     if picture.mode == 'RGBA': picture = Image.alpha_composite(Image.new('RGBA', picture.size, 'white'), picture)
@@ -35,6 +38,8 @@ for robot in sys.argv[4:]:
         links = sum(v for k, v in step['parts'].items() if k.startswith('53992k0'))
         assert links % 36 == 0, n
         step['parts'] = {k: v for k, v in step['parts'].items() if not k.startswith('53992k0')} | ({'53992-256': links//36} if links else {})
+        # The box shows a flat cable by its length.
+        step['parts'] |= {CABLES[length]: count for length, count in step.get('cables', {}).items()}
         for key in step['parts']:
             assert re.fullmatch(r'[0-9a-z]+-\d+', key), key
             if not (dest/'parts'/f'{key}.webp').is_file(): save(drawn/f'part-{key}.png', dest/'parts'/f'{key}.webp')

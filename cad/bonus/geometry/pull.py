@@ -134,6 +134,19 @@ def pull(library, rows, moves, names=None):
     return moved, arrows
 
 
+def outwards(library, rows, arrows):
+    """For parts that come off: each arrow as a line from its hole and an arrow away from the far side of these rows."""
+    corners = np.concatenate([library.triangles(f"{pid}.dat").reshape(-1, 3) @ np.reshape(matrix, (3, 3)).T + position
+                              for pid, _, position, matrix in rows])
+    lines = []
+    for end, hole in np.array(arrows):
+        way = (end-hole) / np.linalg.norm(end-hole)
+        near = corners[np.linalg.norm(np.cross(corners-end, way), axis=1) < 20]
+        start = end + way*(((near-end) @ way).max()+6)
+        lines += [[hole.tolist(), end.tolist()], [start.tolist(), (start+44*way).tolist()]]
+    return lines
+
+
 def main():
     from models.render import stages  # noqa: PLC0415 - only for the listing
     cli = argparse.ArgumentParser(description="List the joints that a step closes.")

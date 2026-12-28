@@ -58,7 +58,7 @@
 1 1 180 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
 1 71 160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
 0 STEP
-0 // 7 | PDF 8-8 | Put the second rim and a half bush on the 6L axle, hub outwards. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until the outer beam goes on.
+0 // 7 | PDF 8-8 | Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step 8.
 1 0 150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
 1 0 160 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 56145.dat
 1 14 185 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 32123b.dat
@@ -137,7 +137,7 @@
 1 1 -180 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 71 -160 0 -130 1 0 0 0 0 -1 0 1 0 32138.dat
 0 STEP
-0 // 18 | PDF 17-17 | Put the second rim and a half bush on the 6L axle, hub outwards. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until the outer beam goes on.
+0 // 18 | PDF 17-17 | Press the 7-hole beam with its two black pins onto the connectors. Put the second rim, hub outwards, and a half bush on the 6L axle. One hole's width of axle sticks out past the bush. Push the other end through the last holes until the rim meets the 3-hole beam. The wheel stays loose until step 19.
 1 0 -150 0 -280 1 0 0 0 0.987688 -0.156434 0 0.156434 0.987688 3706.dat
 1 0 -160 0 -280 0 0 1 0.156434 0.987688 0 -0.987688 0.156434 0 56145.dat
 1 14 -185 0 -280 0 0 -1 -0.156434 0.987688 0 0.987688 0.156434 0 32123b.dat
@@ -239,7 +239,7 @@
 1 256 160 0 -40 0 0 -1 0.866025 0.5 0 0.5 -0.866025 0 53992k02.dat
 1 256 160 0 -40 0 0 -1 0.5 0.866025 0 0.866025 -0.5 0 53992k02.dat
 0 STEP
-0 // 24 | PDF 22-22 | Build the right tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the long blue pins into holes 1 and 3 from the top, long end first. The blue axle pin goes into the cross hole at the bottom.
+0 // 24 | PDF 22-22 | Build the right tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
 1 0 80 -140 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 1 80 -200 -220 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 80 -160 -220 1 0 0 0 1 0 0 0 1 6558.dat
@@ -259,7 +259,7 @@
 1 0 70 -200 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 70 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 27 | PDF 25-25 | Count the holes of the bent beam from the bottom (first small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+0 // 27 | PDF 25-25 | Count the holes of the bent beam from the bottom (first small picture). From inside, push the blue axle pin into cross hole 1 and black pins into 2 and 7. From outside, push a black pin into 5 and the long blue pin into 3, long end first. Press the beam and the red block with its blue axle pin onto the tower.
 1 0 100 -220 -300 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 0 90 -180 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 90 -80 -300 1 0 0 0 1 0 0 0 1 2780.dat
@@ -276,7 +276,7 @@
 1 0 80 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
 1 28 61 -120 -220 1 0 0 0 1 0 0 0 1 6587.dat
 0 STEP
-0 // 30 | PDF 28-28 | Build the left tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the long blue pins into holes 1 and 3 from the top, long end first. The blue axle pin goes into the cross hole at the bottom.
+0 // 30 | PDF 28-28 | Build the left tower on the table. Hold the small L beam upright, its short arm at the top and to the rear. Push the pins in from inside. Long blue pins go into holes 1 and 3, counted from the top, long end first. A black pin goes into the short arm and the blue axle pin into the cross hole.
 1 0 -80 -140 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 1 -80 -200 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 -80 -160 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
@@ -296,7 +296,7 @@
 1 0 -70 -200 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -70 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // 33 | PDF 31-31 | Count the holes of the bent beam from the bottom (first small picture). Inside, the blue axle pin goes into cross hole 1 and black pins into 2 and 7. Outside, a black pin goes into 5 and the long blue pin into 3, long end first.
+0 // 33 | PDF 31-31 | Count the holes of the bent beam from the bottom (first small picture). From inside, push the blue axle pin into cross hole 1 and black pins into 2 and 7. From outside, push a black pin into 5 and the long blue pin into 3, long end first. Press the beam and the red block with its blue axle pin onto the tower.
 1 0 -100 -220 -300 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 0 -90 -180 -300 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -90 -80 -300 1 0 0 0 1 0 0 0 1 2780.dat
@@ -313,14 +313,14 @@
 1 0 -80 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
 1 28 -61 -120 -220 -1 0 0 0 1 0 0 0 -1 6587.dat
 0 STEP
-0 // 36 | PDF 34-34 | Turn the rear of the model towards you. Plug a 25 cm lead into each drive motor and lead it up between the towers. Seen from the rear, the left lead goes to port B later and the right one to port C.
+0 // 36 | PDF 34-34 | Turn the rear of the model towards you. Plug a 25 cm cable into each drive motor until it clicks. Lead each one up beside its own tower. Seen from the rear, the left one is for port B and the right one for port C.
 0 STEP
-0 // 37 | PDF 35-35 | Lay a third 25 cm lead from the top between the towers and out at the front between the motors. It joins port A and the lift motor. Lay a fourth one from below up behind the motors, for port 4 and the infrared sensor.
+0 // 37 | PDF 35-35 | Lay a 25 cm cable for port A down behind the motors and forwards between them. Its front end goes into the lift motor in step 65. Lay another one for port 4 up beside the right tower. Its upper end goes into the infrared sensor in step 65.
 0 STEP
-0 // 38 | PDF 36-36 | Put the rechargeable battery or six AA batteries into the EV3. Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No lead may be pinched.
+0 // 38 | PDF 36-36 | Put the rechargeable battery or six AA batteries into the EV3. Hold the EV3 at the rear, screen outwards and ports A to D at the top. Press it onto the two blue pins at the top of the towers. No cable may be pinched.
 1 15 0 -140 -400 1 0 0 0 0 -1 0 1 0 95646.dat
 0 STEP
-0 // 39 | PDF 37-37 | The red pins lock the EV3 between the towers. Seen from the screen, the left motor goes into B and the right one into C. The lift lead goes into A (small picture from above), the sensor lead into 4 at the bottom.
+0 // 39 | PDF 37-37 | Push the four red pins in from outside, they lock the EV3 between the towers. Plug the lift cable into A. Seen from the screen, the left motor goes into B and the right one into C. Plug the sensor cable into port 4 at the bottom (last small picture).
 1 4 -100 -60 -360 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 -100 -220 -360 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 100 -60 -360 -1 0 0 0 1 0 0 0 -1 32054.dat
@@ -431,9 +431,9 @@
 0 STEP
 0 // 56 | PDF 52-52 | Slide the pair on from the right. Press both sides together until no gap is left.
 0 STEP
-0 // 57 | PDF 53-53 | Press the cover onto the lift unit. Its four black pins go into the frame beside the large gear. The bent end of the long beam points to the rear, away from the motor.
+0 // 57 | PDF 53-53 | Press the cover onto the lift unit. Its four black pins go into the frame beside the large gear. The black arm that points down belongs at the motor end.
 0 STEP
-0 // 58 | PDF 54-54 | Build the left panel first. Push the black ball pin into the middle hole of its end. Push the blue axle pin into the tooth, axle end first, then into the outer lower hole at the corner. Turn the tooth inwards over the end.
+0 // 58 | PDF 54-54 | Push the black ball pin into the middle hole at the end of the left panel. Push the blue axle pin into the tooth, axle end first, then into the outer lower hole at the corner. Turn the tooth inwards over the end. Press the panel down onto the two blue pins on the left.
 1 15 -80 -104 -32 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 64681.dat
 1 0 -60 -114 -12 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 6628.dat
 1 1 -80 -98 -24 0 -0.34202 -0.939693 0.6 0.751754 -0.273616 0.8 -0.563816 0.205212 43093.dat
@@ -467,13 +467,13 @@
 0 STEP
 0 // 64 | PDF 60-60 | Turn the model around, front towards you. Lower the lift unit between the towers. The red joiners stand at the top holes of the towers, the red beams at the inner T beams.
 0 STEP
-0 // 65 | PDF 60-60 | Push the 3L axles from outside through the top holes into the red joiners. Push the long blue pins through the red beams into the T beams, long end first. Plug the lead from port A into the lift motor. Plug the one from port 4 into the sensor (small picture from behind).
+0 // 65 | PDF 60-60 | Push the 3L axles from outside through the top holes into the red joiners. One hole's width stays outside. Push the long blue pins through the red beams into the T beams, long end first. Plug cable A into the lift motor and cable 4 into the sensor (small picture from behind).
 1 71 -100 -220 -220 1 0 0 0 1 0 0 0 1 4519.dat
 1 1 -60 -100 -60 1 0 0 0 1 0 0 0 1 6558.dat
 1 71 100 -220 -220 1 0 0 0 1 0 0 0 1 4519.dat
 1 1 60 -100 -60 -1 0 0 0 1 0 0 0 -1 6558.dat
 0 STEP
-0 // 66 | PDF 61-61 | Press a T beam onto the three blue pins on each side, stem up. Keep both leads clear of the gears.
+0 // 66 | PDF 61-61 | Press a T beam onto the three blue pins on each side, stem up. Keep both cables clear of the gears.
 1 0 -80 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
 1 0 80 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
 0 STEP
@@ -507,7 +507,7 @@
 1 0 110 -220 -100 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 120 -220 -220 0 -1 0 1 0 0 0 0 1 32271.dat
 0 STEP
-0 // 73 | PDF 66-66 | Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first.
+0 // 73 | PDF 66-66 | Build the left side of the fork carriage on the table. Count the holes of the 7-hole beam from the top. Black pins go into 1 and 7. Long blue pins go into 2, 4 and 6, long end first. Tan pins go into 3 and 5, short end first. Press the 3-hole beam on at the top and the L beam below it.
 1 0 -60 -200 80 0 1 0 0 0 1 1 0 0 32524.dat
 1 1 -60 -240 80 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 -60 -200 80 -1 0 0 0 1 0 0 0 -1 6558.dat
@@ -522,7 +522,7 @@
 0 // 74 | PDF 66-66 | Stand the second small grey frame on end. Push the three blue pins of the side into the three side holes of the frame. The foot of the L beam points forward.
 1 71 0 -200 80 1 0 0 0 0 1 0 -1 0 64179.dat
 0 STEP
-0 // 75 | PDF 67-67 | Build the right side as a mirror image. The pins go into the same holes.
+0 // 75 | PDF 67-67 | Build the right side as a mirror image. The pins and both small beams go in the same places.
 1 0 60 -200 80 0 1 0 0 0 1 1 0 0 32524.dat
 1 1 60 -240 80 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 60 -200 80 1 0 0 0 1 0 0 0 1 6558.dat
@@ -564,7 +564,7 @@
 0 STEP
 0 // 81 | PDF 68-68 | Push the two free pins of each tine from outside into the foot of the carriage. Both tines lie level.
 0 STEP
-0 // 82 | PDF 69-69 | Hold the carriage at the front of the model, tines forward. Push its two right tan pins into the front holes of the two right links.
+0 // 82 | PDF 69-69 | Hold the carriage at the front of the model, tines forward. Push its two right tan pins into the front holes of the two right links. Keep holding it, the left side is loose until steps 83 and 84.
 0 STEP
 0 // 83 | PDF 70-70 | Turn the model around, left side towards you. Join a 13-hole and a 5-hole beam as on the right, overlapping by two holes. Push the rear hole onto the grey pin of the left tower and the front hole onto the lower tan pin.
 1 0 -100 -180 -40 0 1 0 -1 0 0 0 0 1 41239.dat

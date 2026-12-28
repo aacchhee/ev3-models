@@ -17,7 +17,7 @@ from render import stages
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.parent), str(HERE.parents[1])]
 import prepare
-from pull import Library, joints as seated, pull
+from pull import Library, joints as seated, outwards, pull
 
 PAGES = dict(zip("rac3r robodoz3r bobb3e dinor3x ev3d4 ev3meg kraz3 mr-b3am plott3r wack3m".split(),
                  [32, 63, 72, 125, 128, 118, 124, 88, 59, 123]))
@@ -115,7 +115,12 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     # SECTIONS = {step: [{"axis": n, "show": [n, ...], "eye": [x, y, z]}]} adds a small side section as the last
     # pictures of a step. It shows how far shaft #n goes in. See cutaway.py of the lesson models for the options.
     sections = source.get("SECTIONS", {})
-    joints = Library(library / "ldraw-library.zip") if library and (pulls or sections) else None
+    # LEADS draws the cables, see cables.py. SWEEP(step) gives the triangles of moving parts in their other positions.
+    leads = source.get("LEADS", {})
+    joints = Library(library / "ldraw-library.zip") if library and (pulls or sections or leads) else None
+    if leads and joints:
+        import cables as wiring  # Needs Open3D, like holes.
+        leads = wiring.Leads(joints, leads)
     notice = source.get("COPYRIGHT_NOTICE")
     credit = notice or "Design rights retained by the original designer. LEGO instructions (c) The LEGO Group."
     if site:
@@ -153,6 +158,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         raise ValueError(("cables", cables, site["cables"]))
     jobs, parts, starts, fresh, selections, faults = [], [], [], {}, {}, []
     needed, covered_by = {}, {}  # Holes, pins and parts to see in each step, and those a picture shows.
+    plugged = {}  # The plugs that go in or out in each picture.
     apart = set()  # The (pin, hole) pairs that some picture shows pulled apart.
 
     def scene(n, letter, pale, first, end):
@@ -179,8 +185,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             (new if i >= first or i+1 in bright else old).append((i+1, row))
         return [row for _,row in old+new], len(old), [i for i,_ in old+new]
 
-    def drawing(name, order, view, rows, prior, size, page):
-        """One job. Parts named in PULL move out along their way in and get arrows."""
+    def drawing(name, order, view, rows, prior, size, page, wired=True):
+        """One job. Parts named in PULL move out along their way in and get arrows. wired is off for a unit on the table."""
         label = Path(name).stem.removeprefix(robot+"-")
         n = int(re.match(r"\d+",label)[0])
         faint, vivid = [], []
@@ -195,13 +201,24 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             try:
                 rows, found = pull(joints, rows, [([order.index(i) for i in ids if i not in props], way)
                                                   for ids, way in pulls[label]], [f"#{i}" for i in order])
-                arrows = [a[::-1] for a in found]+arrows if n in off else found+arrows
+                arrows = found+arrows
+                if n in off:
+                    moved = [row for i,row in zip(order,rows) if any(i in ids for ids,_ in pulls[label])]
+                    arrows = outwards(joints, moved, found)+arrows[len(found):]
             except ValueError as fault:
                 faults.append(f"{label}: {fault}")
         if marked and n < min([first for first,_ in extras], default=n+1):  # The way back in later does not count.
             shown = dict(zip(order,rows))
             apart.update((a,b) for a,b in pairs if a in shown and b in shown and
                          math.dist(offset(shown[a],shown[b]),offset(parts[a-1],parts[b-1])) > .1)
+        cords = leads.picture(n, dict(zip(order,rows)), n in off, view) if leads and joints and wired else []
+        for _,row,new,*_ in cords:
+            (vivid if new else faint).append(row)
+        plugged[name] = [(n,lead,k) for lead,_,_,lines,*_ in cords for k in range(len(lines))]
+        tagged = []
+        for _,_,_,lines,tags,_ in cords:
+            past = sum(tag[2] >= 0 for tag in tagged)
+            tagged += [(*tag[:2], tag[2] if tag[2] < 0 else past+tag[2]) for tag in tags]
         marks = []
         # A step that takes parts off needs no marks: nothing goes into the holes.
         if joints and marked and n not in off and (not only or label in only or not draft):
@@ -215,7 +232,8 @@ def generate(robot, tmp, library, check, draft=None, only=()):
             marks, every, hidden, better = holes.look(
                 joints, seats, rows, [k for k in range(prior,len(rows)) if order[k] > first],
                 [k for k in range(prior,len(rows)) if order[k] <= first], view, bool(draft),
-                [k for k,i in enumerate(order) if parked.get(i, (0,))[0] == n])
+                [k for k,i in enumerate(order) if parked.get(i, (0,))[0] == n],
+                [solid for *_,solids in cords for solid in solids])
             named = {what: (what[0], order[what[1]], *what[2:]) for what in every}
             needed.setdefault(n, set()).update(named.values())
             covered_by.setdefault(n, set()).update(named[what] for what in every-hidden)
@@ -225,7 +243,9 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                 print(label, "hides", show(hidden), *(f"\n    {angle}° {side} hides {show(rest) or 'nothing'}"
                                                       for _,angle,side,rest in better[:4]))
         return [name, camera(view), [*rows[:prior],*faint,*rows[prior:],*vivid], prior+len(faint), size, page,
-                arrows, zoom.get(label, 0) or close.get(label, 0), marks, label in close]
+                [*arrows,*(line for *_,lines,_,_ in cords for line in lines)],
+                zoom.get(label, 0) or close.get(label, 0), marks, label in close,
+                len(plugged[name]), tagged]
 
     def loose(n, stuck):
         """One more picture of step n: the parts that its other pictures show put together already, pulled apart."""
@@ -247,7 +267,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         _, rows, moves, view = best
         pulls[label] = [([order[i] for i in ids],way) for ids,way in moves]
         fresh[n,label[2:]] = order
-        jobs.append(drawing(f"steps/{robot}-{label}.png",order,view,rows,0,900,steps[n-1][0]))
+        jobs.append(drawing(f"steps/{robot}-{label}.png",order,view,rows,0,900,steps[n-1][0],False))
         names[n].append(jobs[-1][0])
 
     # Every pin with the hole it ends up in, to see that each one is shown on its way in.
@@ -311,10 +331,16 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         missing = Counter(what[0] for what in needed[n]-covered_by[n] if what[0] != "part")
         if missing != Counter(unseen.get(n, {})):
             faults.append(f"step {n}: no picture shows {dict(missing)}, UNSEEN allows {unseen.get(n, {})}")
+    if leads and joints and not only:
+        faults.extend(leads.check([(n,row) for n,(_,rows) in enumerate(groups,1) for row in rows],len(steps),gone,
+                                  source.get("SWEEP")))
     if faults and not draft:
         raise ValueError("\n  ".join(["pictures", *faults]))
     x,y,z = eye
     done = [*parts,*([prop,colour,pos,[1,0,0,0,1,0,0,0,1]] for prop,(_,colour,pos,_) in props.items())]
+    if leads and joints:
+        built = min([first for first,_ in extras], default=len(steps)+1)-1
+        done += [row for _,row,*_ in leads.picture(built, dict(enumerate(parts,1)), True)]
     for label,view in (("reference",eye),("rear",[-x,y,-z]),("underside",[x,1.6,z])):
         jobs.append([f"{robot}-{label}.png",view,done,0,1200 if site else 1080,1])
     if draft:
@@ -329,14 +355,28 @@ def generate(robot, tmp, library, check, draft=None, only=()):
         prepare.BUILD = tmp
         # Only read the pinned parts cache. All intermediate data is unique to this run.
         (tmp / "ldraw-library.zip").write_bytes((library / "ldraw-library.zip").read_bytes())
-        prepare.geometry({r[0] for r in parts},prefix=robot+"-")
+        prepare.geometry({r[0] for r in parts} | ({"933c01"} if leads else set()),prefix=robot+"-")
         mesh = tmp / (robot+"-cad.json")
-        if props:
+        if props or leads:
             shapes = {f"{prop}.dat": turned(rings) for prop,(*_,rings) in props.items()}
+            shapes |= leads.shapes if leads else {}
             mesh.write_text(json.dumps(json.loads(mesh.read_text(encoding="utf8"))|shapes),encoding="utf8")
         data = dict(mesh=str(mesh),dest=str(tmp),author=author,url=url,jobs=jobs,
                     details=selections,credit=credit,outline=bool(site),draft=bool(draft))
         subprocess.run(["node",str(HERE / "bonus.cjs")],input=json.dumps(data),text=True,check=True)
+        if leads:
+            plugs = json.loads((tmp / "plugs.json").read_text(encoding="utf8"))
+            for name,(_,tags) in plugs.items():
+                if tags:
+                    wiring.annotate(tmp / name,tags)
+            best = Counter()
+            for name,(areas,_) in plugs.items():
+                for plug,area in zip(plugged[f"steps/{Path(name).name}"],areas,strict=True):
+                    best[plug] = max(best[plug],area)
+            if unseen := [f"step {n}, cable {lead}: {area}" for (n,lead,_),area in best.items() if area < 150]:
+                print("No picture shows a plug go in or out:",*unseen,sep="\n  ")
+                if not draft:
+                    raise ValueError("hidden plugs")
         if cuts:
             import sections as section  # Needs Open3D, like holes.
             for name,detail,page in cuts:
