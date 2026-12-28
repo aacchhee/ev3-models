@@ -44,8 +44,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/left-connectors.png" alt="1× 42003, 2× 2780, 1× 6536, 1× 43093" width="424">
 
-1. Stecke zwei schwarze Stifte in einen dunkelgrauen Verbinder mit 3 Löchern.
-2. Stecke einen blauen Achsstift mit dem Kreuzende in einen hellgrauen Verbinder mit 2 Löchern.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in einen dunkelgrauen Verbinder mit 3 Löchern.
+2. Stecke von derselben Seite einen blauen Achsstift mit dem Kreuzende voran in einen hellgrauen Verbinder mit 2 Löchern.
 
 ![Schritt 3](../../studio/guides/lessons/cad-tracked/endeavour-step-03.png)
 
@@ -53,7 +53,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 1. Drücke den dunklen Verbinder von oben auf den linken blauen Stift.
 2. Drücke den hellen Verbinder von unten auf den linken schwarzen Stift.
-3. Alle drei neuen Stifte zeigen zur Mitte des Rahmens.
+3. Halte den hellen Verbinder nach innen gerichtet, bis du ihn in Schritt 5 sicherst.
 
 ![Schritt 4](../../studio/guides/lessons/cad-tracked/endeavour-step-04.png)
 
@@ -61,8 +61,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/left-angle.png" alt="1× 32526" width="106">
 
-1. Drücke einen grauen L-Balken auf die drei Stifte.
-2. Der blaue Stift geht in das dritte Loch von oben.
+1. Richte das dritte Loch von oben im grauen L-Balken am blauen Stift aus.
+2. Drücke den Balken von der Rahmeninnenseite auf alle drei Stifte.
 
 ![Schritt 5](../../studio/guides/lessons/cad-tracked/endeavour-step-05.png)
 
@@ -70,14 +70,15 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/right-connectors.png" alt="1× 42003, 2× 2780, 1× 6536, 1× 43093" width="424">
 
-1. Baue die gleichen zwei Verbinder für die rechte Seite.
+1. Wiederhole Schritt 3 spiegelverkehrt für die rechte Seite.
+2. Stecke alle drei Stifte von deiner Seite aus ein, den blauen mit dem Kreuzende voran.
 
 ![Schritt 6](../../studio/guides/lessons/cad-tracked/endeavour-step-06.png)
 
 ### Schritt 7
 
-1. Setze sie genauso auf der rechten Seite an.
-2. Diese drei Stifte zeigen auch zur Mitte.
+1. Drücke rechts den dunklen Verbinder von oben und den hellen von unten auf die Stifte.
+2. Halte den hellen Verbinder nach innen gerichtet, bis du ihn in Schritt 8 sicherst.
 
 ![Schritt 7](../../studio/guides/lessons/cad-tracked/endeavour-step-07.png)
 
@@ -86,7 +87,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 <img src="trays/right-angle.png" alt="1× 32526" width="106">
 
 1. Schiebe den zweiten L-Balken von vorn direkt neben den ersten.
-2. Drücke ihn seitlich auf die drei Stifte.
+2. Drücke ihn nach rechts auf alle drei Stifte.
 3. Nimm bei Bedarf einen losen Balken zu Hilfe.
 
 ![Schritt 8](../../studio/guides/lessons/cad-tracked/endeavour-step-08.png)
@@ -97,7 +98,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 1. Schiebe den Farbsensor von vorne zwischen die L-Balken.
 2. Die Linse zeigt nach unten, die Kabelbuchse nach oben.
-3. Halte den Sensor bis zum nächsten Schritt fest.
+3. Halte den Sensor fest, während du in Schritt 10 den Stift einsetzt.
 
 ![Schritt 9](../../studio/guides/lessons/cad-tracked/endeavour-step-09.png)
 
@@ -107,6 +108,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 1. Stecke von links einen langen blauen Stift mit dem langen Ende zuerst ins unterste Loch.
 2. Schiebe ihn bis zum Bund hinein, sodass eine Noppe herausragt.
+3. Der Sensor kann noch kippen, bis ihn die Achse in Schritt 11 sichert.
 
 ![Schritt 10](../../studio/guides/lessons/cad-tracked/endeavour-step-10.png)
 
@@ -114,7 +116,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/colour-axle.png" alt="1× 4519 (3)" width="106">
 
-1. Schiebe die graue 3er-Achse durch das Loch über dem Stift.
+1. Schiebe die graue 3er-Achse von links durch das Loch über dem Stift.
 2. Richte beide Enden bündig mit den L-Balken aus.
 
 ![Schritt 11](../../studio/guides/lessons/cad-tracked/endeavour-step-11.png)
@@ -126,7 +128,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 <img src="trays/right-drive.png" alt="1× 95658, 2× 6558" width="212">
 
 1. Halte den rechten Motor mit der roten Nabe nach vorn an den Rahmen.
-2. Stecke zwei blaue Stifte mit dem langen Ende zuerst durch den oberen Block.
+2. Schiebe von rechts zwei blaue Stifte mit dem langen Ende voran durch den oberen Block.
 3. Nimm die Seitenlöcher 2 und 3 von vorn.
 
 ![Schritt 12](../../studio/guides/lessons/cad-tracked/endeavour-step-12.png)
@@ -144,7 +146,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/left-drive.png" alt="1× 95658" width="106">
 
-1. Schiebe den anderen großen Motor auf diese zwei Stifte.
+1. Schiebe den anderen großen Motor von links auf diese beiden Stifte.
 2. Die rote Nabe ist wieder vorne.
 
 ![Schritt 14](../../studio/guides/lessons/cad-tracked/endeavour-step-14.png)
@@ -155,7 +157,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 1. Schau von unten.
 2. Lege den großen Rahmen hinten quer mit den inneren Streben zwischen die Motorlaschen.
-3. Halte ihn bis zum nächsten Schritt fest.
+3. Halte den Rahmen fest, bis du ihn in Schritt 16 sicherst.
 
 ![Schritt 15](../../studio/guides/lessons/cad-tracked/endeavour-step-15.png)
 
@@ -164,7 +166,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 <img src="trays/frame-stops.png" alt="4× 32054" width="106">
 
 1. Stecke in jeden Motor von außen zwei rote Stifte mit Anschlag.
-2. Sie gehen durch die Lasche in die Querstrebe.
+2. Drücke jeden Stift durch die Lasche bis zum Anschlag in die Querstrebe.
 
 ![Schritt 16](../../studio/guides/lessons/cad-tracked/endeavour-step-16.png)
 
@@ -174,7 +176,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/touch-rail.png" alt="1× 32525 (11), 2× 2780" width="212">
 
-1. Stecke zwei schwarze Stifte in einen grauen Balken mit 11 Löchern.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in einen grauen Balken mit 11 Löchern.
 2. Nimm das dritte und fünfte Loch von einem Ende aus. Dieses Ende kommt nach vorne.
 
 ![Schritt 17](../../studio/guides/lessons/cad-tracked/endeavour-step-17.png)
@@ -192,7 +194,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/touch-tip.png" alt="1× 32062" width="106">
 
-1. Schiebe die rote 2er-Achse zur Hälfte in den Knopf.
+1. Schiebe die rote 2er-Achse von vorn bis zur Hälfte in den Knopf.
 2. Drücke ihn und prüfe, ob er zurückfedert.
 
 ![Schritt 19](../../studio/guides/lessons/cad-tracked/endeavour-step-19.png)
@@ -200,8 +202,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 ### Schritt 20
 
 1. Stelle den Roboter richtig herum hin.
-2. Drücke diese Gruppe an seine rechte Seite, mit dem Sensor nach innen.
-3. Die blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt.
+2. Richte das erste und dritte Loch des Balkens von hinten an den blauen Stiften aus.
+3. Drücke die Baugruppe von rechts auf die Stifte, mit dem Berührungssensor innen.
 
 ![Schritt 20](../../studio/guides/lessons/cad-tracked/endeavour-step-20.png)
 
@@ -209,7 +211,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/range-rail.png" alt="1× 32525 (11), 2× 2780" width="212">
 
-1. Stecke zwei schwarze Stifte in den zweiten Balken mit 11 Löchern.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in den zweiten Balken mit 11 Löchern.
 2. Nimm wieder das dritte und fünfte Loch vom vorderen Ende aus.
 
 ![Schritt 21](../../studio/guides/lessons/cad-tracked/endeavour-step-21.png)
@@ -234,8 +236,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 ### Schritt 24
 
-1. Drücke die Gruppe mit dem Ultraschallsensor an die linke Seite, mit dem Sensor nach innen.
-2. Die blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt.
+1. Richte das erste und dritte Loch des Balkens von hinten an den blauen Stiften aus.
+2. Drücke die Baugruppe von links auf die Stifte, mit dem Ultraschallsensor innen.
 
 ![Schritt 24](../../studio/guides/lessons/cad-tracked/endeavour-step-24.png)
 
@@ -245,7 +247,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/caster-beam.png" alt="1× 32316 (5), 2× 2780, 2× 6558" width="318">
 
-1. Stecke in jedes Endloch eines grauen Balkens mit 5 Löchern einen schwarzen Stift.
+1. Stecke von der abgewandten Seite aus je einen schwarzen Stift in die Endlöcher eines grauen Balkens mit 5 Löchern.
 2. Stecke von der anderen Seite zwei lange blaue Stifte mit dem kurzen Ende voran in das zweite und vierte Loch.
 
 ![Schritt 25](../../studio/guides/lessons/cad-tracked/endeavour-step-25.png)
@@ -261,8 +263,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/caster-socket.png" alt="1× 92911" width="106">
 
-1. Drücke die dunkelgraue Aufnahme auf die beiden blauen Stifte.
-2. Die Öffnung zeigt nach unten.
+1. Schiebe die dunkelgraue Aufnahme von hinten auf die blauen Stifte bis an den grauen Balken.
+2. Halte die Öffnung nach unten, bis der Balken in Schritt 28 die Aufnahme sichert.
 
 ![Schritt 27](../../studio/guides/lessons/cad-tracked/endeavour-step-27.png)
 
@@ -270,7 +272,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/caster-lock.png" alt="1× 32523" width="106">
 
-1. Drücke den schwarzen 3er-Balken auf die beiden Stiftenden.
+1. Drücke den schwarzen 3er-Balken von hinten auf die Stifte bis an die Aufnahme.
 
 ![Schritt 28](../../studio/guides/lessons/cad-tracked/endeavour-step-28.png)
 
@@ -287,7 +289,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 <img src="trays/wheel-axles.png" alt="2× 55013 (8), 2× 6590" width="212">
 
 1. Baue zwei solche Achsen.
-2. Schiebe eine graue Buchse auf eine 8er-Achse, bis zum Anschlag.
+2. Schiebe von der freien Seite jeder 8er-Achse eine graue Buchse bis zum Anschlag.
 
 ![Schritt 30](../../studio/guides/lessons/cad-tracked/endeavour-step-30.png)
 
@@ -304,7 +306,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/wheel-bushes.png" alt="2× 6590" width="106">
 
-1. Schiebe auf jede Achse eine zweite Buchse, dicht an die Felge.
+1. Schiebe auf jede Achse eine zweite Buchse bis an die Felge.
+2. Die Achse soll noch etwa 4 Löcher weit herausragen.
 
 ![Schritt 32](../../studio/guides/lessons/cad-tracked/endeavour-step-32.png)
 
@@ -339,9 +342,9 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/brick-brackets.png" alt="2× 2780, 2× 44809" width="212">
 
-1. Suche hinten oben an jedem großen Motor die drei Löcher in einer Reihe.
-2. Stecke einen schwarzen Stift in das mittlere.
-3. Drücke einen roten Winkelverbinder darauf, den oberen Arm nach vorne.
+1. Stecke von hinten je einen schwarzen Stift in das mittlere der drei oberen Löcher an jedem großen Motor.
+2. Drücke auf jeden Stift einen roten Winkelverbinder, den oberen Arm nach vorn.
+3. Die Verbinder können sich noch drehen, bis du in Schritt 40 den Stein aufsetzt.
 
 ![Schritt 36](../../studio/guides/lessons/cad-tracked/endeavour-step-36.png)
 
@@ -349,7 +352,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/upright-pins.png" alt="2× 2780" width="106">
 
-1. Stecke oben in jeden roten Verbinder einen schwarzen Stift.
+1. Stecke von oben je einen schwarzen Stift in die roten Verbinder.
 
 ![Schritt 37](../../studio/guides/lessons/cad-tracked/endeavour-step-37.png)
 
@@ -377,9 +380,9 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/ev3-brick.png" alt="1× 95646" width="106">
 
-1. Setze vor der Montage geladene Batterien ein.
-2. Senke die äußeren hinteren Löcher auf die beiden Stifte, Anschlüsse A bis D nach vorn.
-3. Prüfe, dass kein Kabel eingeklemmt ist.
+1. Setze den Akku oder ersatzweise 6 AA-Batterien ein.
+2. Halte die Motorstecker vorn und senke die äußeren hinteren Löcher auf die Stifte, Anschlüsse A–D nach vorn.
+3. Halte die Kabel frei und stütze den Stein, bis ihn die Seitenstütze in Schritt 44 hält.
 
 ![Schritt 40](../../studio/guides/lessons/cad-tracked/endeavour-step-40.png)
 
@@ -403,7 +406,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/left-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Stecke links zwei schwarze Stifte in die zwei vordersten Löcher der oberen Reihe am Stein.
+1. Stecke von links zwei schwarze Stifte in die beiden vordersten Löcher der oberen Reihe am Stein.
 2. Stecke das runde Ende eines blauen Achsstifts in das zweite Loch von hinten im langen Balken.
 
 ![Schritt 43](../../studio/guides/lessons/cad-tracked/endeavour-step-43.png)
@@ -421,7 +424,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/left-hanger-pins.png" alt="2× 2780" width="106">
 
-1. Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
+1. Stecke von links zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
 
 ![Schritt 45](../../studio/guides/lessons/cad-tracked/endeavour-step-45.png)
 
@@ -429,7 +432,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/right-brace-pins.png" alt="2× 2780, 1× 43093" width="212">
 
-1. Wiederhole Schritt 43 rechts mit zwei weiteren schwarzen Stiften und einem blauen Achsstift.
+1. Wiederhole Schritt 43 von rechts mit zwei schwarzen Stiften und einem blauen Achsstift, rundes Ende voran.
 
 ![Schritt 46](../../studio/guides/lessons/cad-tracked/endeavour-step-46.png)
 
@@ -446,7 +449,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/right-hanger-pins.png" alt="2× 2780" width="106">
 
-1. Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
+1. Stecke von rechts zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt.
 
 ![Schritt 48](../../studio/guides/lessons/cad-tracked/endeavour-step-48.png)
 
@@ -456,7 +459,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/medium-bracket.png" alt="1× 32526, 2× 2780" width="212">
 
-1. Stecke zwei schwarze Stifte in den weißen L-Balken.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in den weißen L-Balken.
 2. Nimm das erste und dritte Loch vom Ende des langen Arms aus.
 
 ![Schritt 49](../../studio/guides/lessons/cad-tracked/endeavour-step-49.png)
@@ -473,8 +476,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 ### Schritt 51
 
-1. Drücke diese Gruppe an den linken Winkelbalken, mit der roten Nabe nach vorne.
-2. Die Stifte gehen in die zwei oberen Löcher des kurzen Arms.
+1. Richte die beiden oberen Löcher des kurzen Arms an den Stiften des linken Winkelbalkens aus.
+2. Drücke die Baugruppe von links auf die Stifte, mit der roten Nabe nach vorn.
 
 ![Schritt 51](../../studio/guides/lessons/cad-tracked/endeavour-step-51.png)
 
@@ -497,7 +500,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/gyro-bracket.png" alt="1× 32009, 2× 2780" width="212">
 
-1. Stecke zwei schwarze Stifte in den dritten weißen Winkelbalken.
+1. Stecke von deiner Seite aus zwei schwarze Stifte in den dritten weißen Winkelbalken.
 2. Nimm das zweite und vierte Loch vom Ende des langen Arms aus.
 
 ![Schritt 54](../../studio/guides/lessons/cad-tracked/endeavour-step-54.png)
@@ -514,8 +517,8 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 ### Schritt 56
 
-1. Drücke diese Gruppe an den rechten Winkelbalken.
-2. Die Stifte gehen in das zweite und dritte Loch des kurzen Arms, von oben gezählt.
+1. Richte das zweite und dritte Loch von oben am kurzen Arm an den Stiften des rechten Winkelbalkens aus.
+2. Drücke die Baugruppe von rechts auf die Stifte.
 
 ![Schritt 56](../../studio/guides/lessons/cad-tracked/endeavour-step-56.png)
 
@@ -541,8 +544,9 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 ### Schritt 59
 
-1. Schalte den EV3 zum Batteriewechsel aus.
-2. Drücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein.
+1. Lade den Akku an der Buchse unter den Anschlüssen 1 bis 4, ohne etwas abzubauen.
+2. Schalte zum Wechseln der AA-Batterien den EV3 aus.
+3. Drücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein.
 
 ![Schritt 59](../../studio/guides/lessons/cad-tracked/endeavour-step-59.png)
 
@@ -555,15 +559,15 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 ### Schritt 61
 
-1. Ziehe beide weißen Seitenstützen nach außen.
+1. Stütze den Stein und ziehe beide weißen Seitenstützen nach außen.
 2. Lass den mittleren Motor und den Gyrosensor an den Stützen.
 
 ![Schritt 61](../../studio/guides/lessons/cad-tracked/endeavour-step-61.png)
 
 ### Schritt 62
 
-1. Hebe den Stein ab und wechsle die Batterien.
-2. Wiederhole die Schritte 40–42, um den EV3-Stein wieder aufzusetzen und die Antriebsmotoren und Sensoren anzuschließen.
-3. Drücke die Stützen wieder an und verbinde A und 2 erneut.
+1. Hebe den Stein gerade nach oben ab und wechsle alle 6 AA-Batterien.
+2. Setze den Stein wie in Schritt 40 auf und drücke die Seitenstützen wieder fest.
+3. Verbinde in umgekehrter Reihenfolge zuerst die Motoren (Schritte 42 und 53), dann die Sensoren (41 und 57).
 
 ![Schritt 62](../../studio/guides/lessons/cad-tracked/endeavour-step-62.png)

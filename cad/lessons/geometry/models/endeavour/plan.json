@@ -749,7 +749,19 @@
     1,
     -0.5,
     -0.72
-   ]
+   ],
+   "section": {
+    "shaft": 38,
+    "through": [
+     37
+    ],
+    "eye": "-z",
+    "size": [
+     95,
+     44
+    ],
+    "offset": -2
+   }
   }
  },
  "steps": [
@@ -905,20 +917,20 @@
    ],
    "text": [
     [
-     "Push two black pins into a dark grey 3-hole connector.",
-     "Push the cross end of a blue axle pin into a light grey 2-hole connector."
+     "Push two black pins into a dark grey 3-hole connector from the side facing you.",
+     "From the same side, push a blue axle pin into a light grey 2-hole connector, cross end first."
     ],
     [
-     "Skyv to svarte pinner inn i en mørkegrå kobling med 3 hull.",
-     "Skyv kryssenden av en blå akselpinne inn i en lysegrå kobling med 2 hull."
+     "Skyv to svarte pinner inn i en mørkegrå kobling med 3 hull fra siden som vender mot deg.",
+     "Skyv en blå akselpinne fra samme side inn i en lysegrå kobling med 2 hull, med kryssenden først."
     ],
     [
-     "Вставьте два чёрных штифта в тёмно-серый соединитель на 3 отверстия.",
-     "Вставьте синий штифт крестообразным концом в светло-серый соединитель на 2 отверстия."
+     "Вставьте со своей стороны два чёрных штифта в тёмно-серый соединитель на 3 отверстия.",
+     "С той же стороны вставьте синий штифт крестообразным концом в светло-серый соединитель на 2 отверстия."
     ],
     [
-     "Stecke zwei schwarze Stifte in einen dunkelgrauen Verbinder mit 3 Löchern.",
-     "Stecke einen blauen Achsstift mit dem Kreuzende in einen hellgrauen Verbinder mit 2 Löchern."
+     "Stecke von deiner Seite aus zwei schwarze Stifte in einen dunkelgrauen Verbinder mit 3 Löchern.",
+     "Stecke von derselben Seite einen blauen Achsstift mit dem Kreuzende voran in einen hellgrauen Verbinder mit 2 Löchern."
     ]
    ]
   },
@@ -966,22 +978,22 @@
     [
      "Press the dark connector down onto the left blue pin.",
      "Press the light connector up onto the left black pin.",
-     "All three new pins point to the middle of the frame."
+     "Hold the light connector facing inwards until step 5 secures it."
     ],
     [
      "Trykk den mørke koblingen ned på den venstre blå pinnen.",
      "Trykk den lyse koblingen opp på den venstre svarte pinnen.",
-     "Alle tre nye pinner peker inn mot midten av rammen."
+     "Hold den lyse koblingen vendt innover til du fester den i trinn 5."
     ],
     [
      "Наденьте тёмный соединитель сверху на левый синий штифт.",
      "Наденьте светлый соединитель снизу на левый чёрный штифт.",
-     "Все три новых штифта смотрят к середине рамы."
+     "Придерживайте светлый соединитель повёрнутым внутрь, пока не закрепите его на шаге 5."
     ],
     [
      "Drücke den dunklen Verbinder von oben auf den linken blauen Stift.",
      "Drücke den hellen Verbinder von unten auf den linken schwarzen Stift.",
-     "Alle drei neuen Stifte zeigen zur Mitte des Rahmens."
+     "Halte den hellen Verbinder nach innen gerichtet, bis du ihn in Schritt 5 sicherst."
     ]
    ]
   },
@@ -1009,20 +1021,20 @@
    ],
    "text": [
     [
-     "Press a grey L beam onto the three pins.",
-     "The blue pin goes into the third hole from the top."
+     "Line up the third hole from the top of a grey L beam with the blue pin.",
+     "Press the beam onto all three pins from inside the frame."
     ],
     [
-     "Trykk en grå L-bjelke på de tre pinnene.",
-     "Den blå pinnen går inn i det tredje hullet ovenfra."
+     "Rett inn det tredje hullet ovenfra i en grå L-bjelke mot den blå pinnen.",
+     "Trykk bjelken på alle tre pinnene fra innsiden av rammen."
     ],
     [
-     "Наденьте серую Г-образную балку на три штифта.",
-     "Синий штифт входит в третье отверстие сверху."
+     "Совместите третье отверстие сверху на серой Г-образной балке с синим штифтом.",
+     "Наденьте балку на все три штифта со стороны середины рамы."
     ],
     [
-     "Drücke einen grauen L-Balken auf die drei Stifte.",
-     "Der blaue Stift geht in das dritte Loch von oben."
+     "Richte das dritte Loch von oben im grauen L-Balken am blauen Stift aus.",
+     "Drücke den Balken von der Rahmeninnenseite auf alle drei Stifte."
     ]
    ]
   },
@@ -1077,16 +1089,20 @@
    ],
    "text": [
     [
-     "Make the same two connectors for the right side."
+     "Mirror step 3 for the right side.",
+     "Push all three pins in from the side facing you, cross end first on the blue one."
     ],
     [
-     "Lag de samme to koblingene til høyre side."
+     "Speilvend trinn 3 for høyre side.",
+     "Skyv alle tre pinnene inn fra siden som vender mot deg, den blå med kryssenden først."
     ],
     [
-     "Соберите такие же два соединителя для правой стороны."
+     "Для правой стороны повторите шаг 3 зеркально.",
+     "Вставьте все три штифта со своей стороны, синий — крестообразным концом вперёд."
     ],
     [
-     "Baue die gleichen zwei Verbinder für die rechte Seite."
+     "Wiederhole Schritt 3 spiegelverkehrt für die rechte Seite.",
+     "Stecke alle drei Stifte von deiner Seite aus ein, den blauen mit dem Kreuzende voran."
     ]
    ]
   },
@@ -1132,20 +1148,20 @@
    ],
    "text": [
     [
-     "Fit them on the right side in the same way.",
-     "These three pins also point to the middle."
+     "On the right, press the dark connector on from above and the light one from below.",
+     "Hold the light connector facing inwards until step 8 secures it."
     ],
     [
-     "Sett dem på høyre side på samme måte.",
-     "Disse tre pinnene peker også inn mot midten."
+     "På høyre side trykker du den mørke koblingen på ovenfra og den lyse nedenfra.",
+     "Hold den lyse koblingen vendt innover til du fester den i trinn 8."
     ],
     [
-     "Установите их справа таким же образом.",
-     "Эти три штифта тоже смотрят к середине."
+     "Справа наденьте тёмный соединитель сверху, а светлый снизу.",
+     "Придерживайте светлый соединитель повёрнутым внутрь, пока не закрепите его на шаге 8."
     ],
     [
-     "Setze sie genauso auf der rechten Seite an.",
-     "Diese drei Stifte zeigen auch zur Mitte."
+     "Drücke rechts den dunklen Verbinder von oben und den hellen von unten auf die Stifte.",
+     "Halte den hellen Verbinder nach innen gerichtet, bis du ihn in Schritt 8 sicherst."
     ]
    ]
   },
@@ -1174,22 +1190,22 @@
    "text": [
     [
      "Slide the second L beam straight in from the front, beside the first.",
-     "Press it sideways onto the three pins.",
+     "Press it to the right onto all three pins.",
      "Use a spare beam to push if needed."
     ],
     [
      "Skyv den andre L-bjelken rett inn forfra ved siden av den første.",
-     "Trykk den sidelengs på de tre pinnene.",
+     "Trykk den mot høyre på alle tre pinnene.",
      "Bruk en løs bjelke til å skyve med om nødvendig."
     ],
     [
      "Задвиньте вторую Г-образную балку спереди рядом с первой.",
-     "Сдвиньте её вбок на три штифта.",
+     "Сдвиньте её вправо на все три штифта.",
      "При необходимости надавите запасной балкой."
     ],
     [
      "Schiebe den zweiten L-Balken von vorn direkt neben den ersten.",
-     "Drücke ihn seitlich auf die drei Stifte.",
+     "Drücke ihn nach rechts auf alle drei Stifte.",
      "Nimm bei Bedarf einen losen Balken zu Hilfe."
     ]
    ]
@@ -1220,22 +1236,22 @@
     [
      "Slide the colour sensor in from the front, between the L beams.",
      "The lens points down, the cable socket up.",
-     "Hold the sensor there until the next step."
+     "Hold the sensor while you fit the pin in step 10."
     ],
     [
      "Skyv fargesensoren inn forfra, mellom L-bjelkene.",
      "Linsen peker ned og kabelkontakten opp.",
-     "Hold sensoren der til neste trinn."
+     "Hold sensoren mens du setter inn pinnen i trinn 10."
     ],
     [
      "Вдвиньте датчик цвета спереди между Г-образными балками.",
      "Линза смотрит вниз, гнездо кабеля вверх.",
-     "Придерживайте датчик до следующего шага."
+     "Придерживайте датчик, пока вставляете штифт на шаге 10."
     ],
     [
      "Schiebe den Farbsensor von vorne zwischen die L-Balken.",
      "Die Linse zeigt nach unten, die Kabelbuchse nach oben.",
-     "Halte den Sensor bis zum nächsten Schritt fest."
+     "Halte den Sensor fest, während du in Schritt 10 den Stift einsetzt."
     ]
    ]
   },
@@ -1264,19 +1280,23 @@
    "text": [
     [
      "From the left, insert a long blue pin into the lowest hole, long end first.",
-     "Stop at the collar with one stud still outside."
+     "Stop at the collar with one stud still outside.",
+     "The sensor can still pivot until the axle in step 11 locks it."
     ],
     [
      "Sett en lang blå pinne fra venstre inn i det nederste hullet med den lange enden først.",
-     "Stopp ved kragen slik at én tapp stikker ut."
+     "Stopp ved kragen slik at én tapp stikker ut.",
+     "Sensoren kan fortsatt vippe til akslingen i trinn 11 låser den."
     ],
     [
      "Слева вставьте длинный синий штифт в нижнее отверстие длинным концом вперёд.",
-     "Остановитесь у буртика, оставив снаружи одно деление."
+     "Остановитесь у буртика, оставив снаружи одно деление.",
+     "Датчик ещё может поворачиваться, пока его не закрепит ось на шаге 11."
     ],
     [
      "Stecke von links einen langen blauen Stift mit dem langen Ende zuerst ins unterste Loch.",
-     "Schiebe ihn bis zum Bund hinein, sodass eine Noppe herausragt."
+     "Schiebe ihn bis zum Bund hinein, sodass eine Noppe herausragt.",
+     "Der Sensor kann noch kippen, bis ihn die Achse in Schritt 11 sichert."
     ]
    ]
   },
@@ -1304,19 +1324,19 @@
    ],
    "text": [
     [
-     "Push the grey 3-stud axle through the hole above the pin.",
+     "From the left, push the grey 3-stud axle through the hole above the pin.",
      "Centre it so both ends sit flush with the L beams."
     ],
     [
-     "Skyv den grå 3-akslingen gjennom hullet over pinnen.",
+     "Skyv den grå 3-akslingen fra venstre gjennom hullet over pinnen.",
      "Sentrer den slik at begge endene flukter med L-bjelkene."
     ],
     [
-     "Проденьте серую ось длиной 3 в отверстие над штифтом.",
+     "Слева проденьте серую ось длиной 3 в отверстие над штифтом.",
      "Выровняйте концы оси заподлицо с Г-образными балками."
     ],
     [
-     "Schiebe die graue 3er-Achse durch das Loch über dem Stift.",
+     "Schiebe die graue 3er-Achse von links durch das Loch über dem Stift.",
      "Richte beide Enden bündig mit den L-Balken aus."
     ]
    ]
@@ -1370,22 +1390,22 @@
    "text": [
     [
      "Hold the right motor against the frame, red hub forward.",
-     "Insert two blue pins through its top block, long ends first.",
+     "From the right, push two blue pins through the top block, long ends first.",
      "Use side holes 2 and 3 from the front."
     ],
     [
      "Hold høyre motor mot rammen med det røde navet foran.",
-     "Skyv to blå pinner gjennom toppfestet med den lange enden først.",
+     "Skyv to blå pinner fra høyre gjennom toppfestet med den lange enden først.",
      "Bruk sidehull 2 og 3 forfra."
     ],
     [
      "Прижмите правый мотор к раме красной ступицей вперёд.",
-     "Вставьте два синих штифта в верхнее крепление длинными концами вперёд.",
+     "Справа вставьте два синих штифта в верхнее крепление длинными концами вперёд.",
      "Используйте боковые отверстия 2 и 3 спереди."
     ],
     [
      "Halte den rechten Motor mit der roten Nabe nach vorn an den Rahmen.",
-     "Stecke zwei blaue Stifte mit dem langen Ende zuerst durch den oberen Block.",
+     "Schiebe von rechts zwei blaue Stifte mit dem langen Ende voran durch den oberen Block.",
      "Nimm die Seitenlöcher 2 und 3 von vorn."
     ]
    ]
@@ -1459,19 +1479,19 @@
    ],
    "text": [
     [
-     "Slide the other large motor onto these two pins.",
+     "Slide the other large motor onto these two pins from the left.",
      "The red hub is at the front again."
     ],
     [
-     "Skyv den andre store motoren inn på de to pinnene.",
+     "Skyv den andre store motoren inn på de to pinnene fra venstre.",
      "Det røde navet er foran her også."
     ],
     [
-     "Наденьте второй большой мотор на эти два штифта.",
+     "Слева наденьте второй большой мотор на эти два штифта.",
      "Красная ступица снова спереди."
     ],
     [
-     "Schiebe den anderen großen Motor auf diese zwei Stifte.",
+     "Schiebe den anderen großen Motor von links auf diese beiden Stifte.",
      "Die rote Nabe ist wieder vorne."
     ]
    ]
@@ -1502,22 +1522,22 @@
     [
      "Look from underneath.",
      "Place the big frame across the back, its inner bars between the motor tabs.",
-     "Hold it for the next step."
+     "Hold the frame until you secure it in step 16."
     ],
     [
      "Se nedenfra.",
      "Legg den store rammen på tvers bak med tverrstengene mellom motorfestene.",
-     "Hold den til neste trinn."
+     "Hold rammen til du fester den i trinn 16."
     ],
     [
      "Посмотрите снизу.",
      "Поставьте большую раму поперёк сзади, перекладинами между проушинами моторов.",
-     "Придерживайте её до следующего шага."
+     "Придерживайте раму, пока не закрепите её на шаге 16."
     ],
     [
      "Schau von unten.",
      "Lege den großen Rahmen hinten quer mit den inneren Streben zwischen die Motorlaschen.",
-     "Halte ihn bis zum nächsten Schritt fest."
+     "Halte den Rahmen fest, bis du ihn in Schritt 16 sicherst."
     ]
    ]
   },
@@ -1561,19 +1581,19 @@
    "text": [
     [
      "Push two red pins with stops into each motor, from the outside.",
-     "They go through the ear and into the crossbar."
+     "Press through each tab into the crossbar up to the stop."
     ],
     [
      "Skyv to røde pinner med stopper inn i hver motor, utenfra.",
-     "De går gjennom øret og inn i tverrstykket."
+     "Trykk pinnene gjennom motorfestene og inn i tverrstangen helt til stopperen."
     ],
     [
      "Вставьте в каждый мотор снаружи по два красных штифта с упором.",
-     "Они проходят через проушину в перекладину."
+     "Проденьте каждый штифт через проушину в перекладину до упора."
     ],
     [
      "Stecke in jeden Motor von außen zwei rote Stifte mit Anschlag.",
-     "Sie gehen durch die Lasche in die Querstrebe."
+     "Drücke jeden Stift durch die Lasche bis zum Anschlag in die Querstrebe."
     ]
    ]
   },
@@ -1615,19 +1635,19 @@
    ],
    "text": [
     [
-     "Push two black pins into a grey 11-hole beam.",
+     "Push two black pins into a grey 11-hole beam from the side facing you.",
      "Use the third and fifth holes from one end. This end will be the front."
     ],
     [
-     "Skyv to svarte pinner inn i en grå bjelke med 11 hull.",
+     "Skyv to svarte pinner inn i en grå bjelke med 11 hull fra siden som vender mot deg.",
      "Bruk det tredje og femte hullet fra den ene enden. Denne enden blir foran."
     ],
     [
-     "Вставьте два чёрных штифта в серую балку на 11 отверстий.",
+     "Вставьте со своей стороны два чёрных штифта в серую балку на 11 отверстий.",
      "Используйте третье и пятое отверстия от одного конца. Этот конец будет передним."
     ],
     [
-     "Stecke zwei schwarze Stifte in einen grauen Balken mit 11 Löchern.",
+     "Stecke von deiner Seite aus zwei schwarze Stifte in einen grauen Balken mit 11 Löchern.",
      "Nimm das dritte und fünfte Loch von einem Ende aus. Dieses Ende kommt nach vorne."
     ]
    ]
@@ -1711,19 +1731,19 @@
    ],
    "text": [
     [
-     "Slide the red 2-stud axle halfway into the button.",
+     "From the front, push the red 2-stud axle halfway into the button.",
      "Press and release it to check that it springs back."
     ],
     [
-     "Skyv den røde 2-akslingen halvveis inn i knappen.",
+     "Skyv den røde 2-akslingen halvveis inn i knappen forfra.",
      "Trykk og slipp for å sjekke at knappen spretter ut igjen."
     ],
     [
-     "Вставьте красную ось длиной 2 в кнопку до половины.",
+     "Спереди вставьте красную ось длиной 2 в кнопку до половины.",
      "Нажмите и отпустите кнопку, проверьте её возврат."
     ],
     [
-     "Schiebe die rote 2er-Achse zur Hälfte in den Knopf.",
+     "Schiebe die rote 2er-Achse von vorn bis zur Hälfte in den Knopf.",
      "Drücke ihn und prüfe, ob er zurückfedert."
     ]
    ]
@@ -1764,23 +1784,23 @@
    "text": [
     [
      "Turn the robot the right way up.",
-     "Press this unit onto its right side, with the sensor on the inside.",
-     "The blue pins go into the first and third holes of the beam, counted from the back."
+     "Line up the first and third beam holes from the back with the blue pins.",
+     "Press the unit on from the right, with the touch sensor on the inside."
     ],
     [
      "Snu roboten riktig vei.",
-     "Trykk denne delen fast på høyre side, med sensoren på innsiden.",
-     "De blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra."
+     "Rett inn det første og tredje hullet bakfra i bjelken mot de blå pinnene.",
+     "Trykk delen på fra høyre med trykksensoren på innsiden."
     ],
     [
      "Переверните робота в обычное положение.",
-     "Прикрепите этот узел справа, датчиком внутрь.",
-     "Синие штифты входят в первое и третье отверстия балки, считая сзади."
+     "Совместите первое и третье отверстия балки, считая сзади, с синими штифтами.",
+     "Наденьте узел справа, датчиком касания внутрь."
     ],
     [
      "Stelle den Roboter richtig herum hin.",
-     "Drücke diese Gruppe an seine rechte Seite, mit dem Sensor nach innen.",
-     "Die blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt."
+     "Richte das erste und dritte Loch des Balkens von hinten an den blauen Stiften aus.",
+     "Drücke die Baugruppe von rechts auf die Stifte, mit dem Berührungssensor innen."
     ]
    ]
   },
@@ -1822,19 +1842,19 @@
    ],
    "text": [
     [
-     "Push two black pins into the second 11-hole beam.",
+     "Push two black pins into the second 11-hole beam from the side facing you.",
      "Again use the third and fifth holes from the front end."
     ],
     [
-     "Skyv to svarte pinner inn i den andre bjelken med 11 hull.",
+     "Skyv to svarte pinner inn i den andre bjelken med 11 hull fra siden som vender mot deg.",
      "Bruk det tredje og femte hullet fra enden foran her også."
     ],
     [
-     "Вставьте два чёрных штифта во вторую балку на 11 отверстий.",
+     "Вставьте со своей стороны два чёрных штифта во вторую балку на 11 отверстий.",
      "Снова используйте третье и пятое отверстия от переднего конца."
     ],
     [
-     "Stecke zwei schwarze Stifte in den zweiten Balken mit 11 Löchern.",
+     "Stecke von deiner Seite aus zwei schwarze Stifte in den zweiten Balken mit 11 Löchern.",
      "Nimm wieder das dritte und fünfte Loch vom vorderen Ende aus."
     ]
    ]
@@ -1943,20 +1963,20 @@
    ],
    "text": [
     [
-     "Press the unit with the ultrasonic sensor onto the left side, with the sensor on the inside.",
-     "The blue pins go into the first and third holes of the beam, counted from the back."
+     "Line up the first and third beam holes from the back with the blue pins.",
+     "Press the unit on from the left, with the ultrasonic sensor on the inside."
     ],
     [
-     "Trykk delen med ultralydsensoren fast på venstre side, med sensoren på innsiden.",
-     "De blå pinnene går inn i det første og tredje hullet i bjelken, regnet bakfra."
+     "Rett inn det første og tredje hullet bakfra i bjelken mot de blå pinnene.",
+     "Trykk delen på fra venstre med ultralydsensoren på innsiden."
     ],
     [
-     "Прикрепите узел с ультразвуковым датчиком слева, датчиком внутрь.",
-     "Синие штифты входят в первое и третье отверстия балки, считая сзади."
+     "Совместите первое и третье отверстия балки, считая сзади, с синими штифтами.",
+     "Наденьте узел слева, ультразвуковым датчиком внутрь."
     ],
     [
-     "Drücke die Gruppe mit dem Ultraschallsensor an die linke Seite, mit dem Sensor nach innen.",
-     "Die blauen Stifte gehen in das erste und dritte Loch des Balkens, von hinten gezählt."
+     "Richte das erste und dritte Loch des Balkens von hinten an den blauen Stiften aus.",
+     "Drücke die Baugruppe von links auf die Stifte, mit dem Ultraschallsensor innen."
     ]
    ]
   },
@@ -2011,19 +2031,19 @@
    ],
    "text": [
     [
-     "Push a black pin into each end hole of a grey 5-hole beam.",
+     "From the far side, push a black pin into each end hole of a grey 5-hole beam.",
      "From the other side, push two long blue pins into the second and fourth holes, short end first."
     ],
     [
-     "Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull.",
+     "Skyv en svart pinne inn i hvert endehull på en grå bjelke med 5 hull fra siden som vender fra deg.",
      "Skyv to lange blå pinner inn i det andre og fjerde hullet fra motsatt side, med den korte enden først."
     ],
     [
-     "Вставьте по чёрному штифту в крайние отверстия серой балки на 5 отверстий.",
+     "С дальней стороны вставьте по чёрному штифту в крайние отверстия серой балки на 5 отверстий.",
      "С другой стороны вставьте два длинных синих штифта коротким концом во второе и четвёртое отверстия."
     ],
     [
-     "Stecke in jedes Endloch eines grauen Balkens mit 5 Löchern einen schwarzen Stift.",
+     "Stecke von der abgewandten Seite aus je einen schwarzen Stift in die Endlöcher eines grauen Balkens mit 5 Löchern.",
      "Stecke von der anderen Seite zwei lange blaue Stifte mit dem kurzen Ende voran in das zweite und vierte Loch."
     ]
    ]
@@ -2102,20 +2122,20 @@
    ],
    "text": [
     [
-     "Press the dark grey socket onto the two blue pins.",
-     "The opening faces down."
+     "From the back, press the dark grey socket onto the blue pins up to the grey beam.",
+     "Keep the opening down until the beam in step 28 locks the socket in place."
     ],
     [
-     "Trykk den mørkegrå holderen på de to blå pinnene.",
-     "Åpningen vender ned."
+     "Trykk den mørkegrå holderen bakfra inn på de blå pinnene helt inntil den grå bjelken.",
+     "Hold åpningen ned til bjelken i trinn 28 låser holderen på plass."
     ],
     [
-     "Наденьте тёмно-серое гнездо на два синих штифта.",
-     "Отверстие направьте вниз."
+     "Сзади наденьте тёмно-серое гнездо на синие штифты вплотную к серой балке.",
+     "Направьте отверстие вниз и придерживайте гнездо, пока не закрепите его балкой на шаге 28."
     ],
     [
-     "Drücke die dunkelgraue Aufnahme auf die beiden blauen Stifte.",
-     "Die Öffnung zeigt nach unten."
+     "Schiebe die dunkelgraue Aufnahme von hinten auf die blauen Stifte bis an den grauen Balken.",
+     "Halte die Öffnung nach unten, bis der Balken in Schritt 28 die Aufnahme sichert."
     ]
    ]
   },
@@ -2143,16 +2163,16 @@
    ],
    "text": [
     [
-     "Push the black 3-hole beam onto the two pin ends."
+     "From the back, push the black 3-hole beam onto the pins up to the socket."
     ],
     [
-     "Trykk den svarte 3-hullsbjelken på de to pinneendene."
+     "Trykk den svarte 3-hullsbjelken bakfra inn på pinnene helt inntil holderen."
     ],
     [
-     "Наденьте чёрную балку на 3 отверстия на концы обоих штифтов."
+     "Сзади наденьте чёрную балку на 3 отверстия на штифты вплотную к гнезду."
     ],
     [
-     "Drücke den schwarzen 3er-Balken auf die beiden Stiftenden."
+     "Drücke den schwarzen 3er-Balken von hinten auf die Stifte bis an die Aufnahme."
     ]
    ]
   },
@@ -2236,19 +2256,19 @@
    "text": [
     [
      "Make two axles like this.",
-     "Slide a grey bush onto an axle that is 8 holes long, all the way to the stop."
+     "Slide a grey bush from the plain end of each 8-hole axle up to the stop."
     ],
     [
      "Lag to slike akslinger.",
-     "Skyv en grå bøssing inn på en aksling med lengde 8, helt til stopperen."
+     "Skyv en grå bøssing fra den frie enden av hver 8-aksling helt til stopperen."
     ],
     [
      "Соберите две такие оси.",
-     "Наденьте серую втулку на ось длиной 8 до упора."
+     "Наденьте серую втулку со свободного конца каждой оси длиной 8 и сдвиньте её до упора."
     ],
     [
      "Baue zwei solche Achsen.",
-     "Schiebe eine graue Buchse auf eine 8er-Achse, bis zum Anschlag."
+     "Schiebe von der freien Seite jeder 8er-Achse eine graue Buchse bis zum Anschlag."
     ]
    ]
   },
@@ -2344,16 +2364,20 @@
    ],
    "text": [
     [
-     "Slide a second bush onto each axle, close to the rim."
+     "Slide a second bush onto each axle until it touches the rim.",
+     "About 4 holes of axle should still stick out."
     ],
     [
-     "Skyv en bøssing til inn på hver aksling, tett inntil felgen."
+     "Skyv en bøssing til inn på hver aksling helt inntil felgen.",
+     "Omtrent 4 hull av akslingen skal fortsatt stikke ut."
     ],
     [
-     "Наденьте на каждую ось вторую втулку, вплотную к диску."
+     "Наденьте на каждую ось вторую втулку вплотную к диску.",
+     "Снаружи должно остаться около 4 делений оси."
     ],
     [
-     "Schiebe auf jede Achse eine zweite Buchse, dicht an die Felge."
+     "Schiebe auf jede Achse eine zweite Buchse bis an die Felge.",
+     "Die Achse soll noch etwa 4 Löcher weit herausragen."
     ]
    ]
   },
@@ -2563,24 +2587,24 @@
    ],
    "text": [
     [
-     "At the back of each large motor, find the three holes in a row near the top.",
-     "Push a black pin into the middle one.",
-     "Press a red corner connector onto it, with its upper arm pointing forward."
+     "From behind, push a black pin into the middle of the three top holes on each large motor.",
+     "Press a red corner connector onto each pin, upper arm forward.",
+     "The connectors can still turn until you fit the brick in step 40."
     ],
     [
-     "Finn de tre hullene på rad øverst bak på hver stor motor.",
-     "Skyv en svart pinne inn i det midterste.",
-     "Trykk en rød vinkelkobling på den, med den øvre armen framover."
+     "Skyv en svart pinne bakfra inn i det midterste av de tre øverste hullene på hver stor motor.",
+     "Trykk en rød vinkelkobling på hver pinne med den øvre armen framover.",
+     "Koblingene kan fortsatt vri seg til du setter på klossen i trinn 40."
     ],
     [
-     "Найдите сзади вверху на каждом большом моторе три отверстия в ряд.",
-     "В среднее вставьте чёрный штифт.",
-     "Наденьте на него красный угловой соединитель верхним плечом вперёд."
+     "Сзади вставьте чёрный штифт в среднее из трёх верхних отверстий каждого большого мотора.",
+     "Наденьте на каждый штифт красный угловой соединитель верхним плечом вперёд.",
+     "Соединители ещё могут поворачиваться, пока вы не установите блок на шаге 40."
     ],
     [
-     "Suche hinten oben an jedem großen Motor die drei Löcher in einer Reihe.",
-     "Stecke einen schwarzen Stift in das mittlere.",
-     "Drücke einen roten Winkelverbinder darauf, den oberen Arm nach vorne."
+     "Stecke von hinten je einen schwarzen Stift in das mittlere der drei oberen Löcher an jedem großen Motor.",
+     "Drücke auf jeden Stift einen roten Winkelverbinder, den oberen Arm nach vorn.",
+     "Die Verbinder können sich noch drehen, bis du in Schritt 40 den Stein aufsetzt."
     ]
    ]
   },
@@ -2610,16 +2634,16 @@
    ],
    "text": [
     [
-     "Push a black pin into the top of each red connector."
+     "From above, push a black pin into each red connector."
     ],
     [
-     "Skyv en svart pinne ned i toppen av hver rød kobling."
+     "Skyv en svart pinne ovenfra og ned i hver rød kobling."
     ],
     [
      "Вставьте сверху в каждый красный соединитель чёрный штифт."
     ],
     [
-     "Stecke oben in jeden roten Verbinder einen schwarzen Stift."
+     "Stecke von oben je einen schwarzen Stift in die roten Verbinder."
     ]
    ]
   },
@@ -2721,24 +2745,24 @@
    ],
    "text": [
     [
-     "Fit charged batteries before mounting the brick.",
-     "Lower its outer rear holes onto the two upright pins, ports A to D forward.",
-     "Check that no cable is trapped."
+     "Fit the rechargeable battery or, as a backup, 6 AA batteries.",
+     "Hold the motor plugs forward and lower the outer rear holes onto the pins, ports A–D forward.",
+     "Avoid pinching cables and support the brick until step 44 secures it."
     ],
     [
-     "Sett inn oppladede batterier før du fester klossen.",
-     "Senk de ytterste bakre hullene på de to pinnene med portene A til D fremover.",
-     "Sjekk at ingen kabel er i klem."
+     "Sett inn det oppladbare batteriet eller 6 AA-batterier som alternativ.",
+     "Hold motorpluggene foran klossen og senk de ytterste bakre hullene på pinnene med portene A–D framover.",
+     "Pass på at kablene ligger fritt og støtt klossen til sidestøtten i trinn 44 holder den."
     ],
     [
-     "Вставьте заряженные батарейки перед установкой блока.",
-     "Опустите блок крайними задними отверстиями на оба штифта, портами A–D вперёд.",
-     "Убедитесь, что кабели не зажаты."
+     "Установите аккумулятор или, если его нет, 6 батареек AA.",
+     "Отведите штекеры моторов вперёд и опустите блок крайними задними отверстиями на штифты, портами A–D вперёд.",
+     "Не зажимайте кабели и придерживайте блок, пока не закрепите его стойкой на шаге 44."
     ],
     [
-     "Setze vor der Montage geladene Batterien ein.",
-     "Senke die äußeren hinteren Löcher auf die beiden Stifte, Anschlüsse A bis D nach vorn.",
-     "Prüfe, dass kein Kabel eingeklemmt ist."
+     "Setze den Akku oder ersatzweise 6 AA-Batterien ein.",
+     "Halte die Motorstecker vorn und senke die äußeren hinteren Löcher auf die Stifte, Anschlüsse A–D nach vorn.",
+     "Halte die Kabel frei und stütze den Stein, bis ihn die Seitenstütze in Schritt 44 hält."
     ]
    ]
   },
@@ -2853,11 +2877,11 @@
    ],
    "text": [
     [
-     "On the left, push two black pins into the two front holes in the top row of the brick.",
+     "From the left, push two black pins into the two front holes in the top row of the brick.",
      "Push the round end of a blue axle pin into the long beam, in the second hole from the back."
     ],
     [
-     "Skyv to svarte pinner inn i de to forreste hullene i den øverste raden på venstre side av klossen.",
+     "Skyv to svarte pinner fra venstre inn i de to fremste hullene i øverste rad på klossen.",
      "Skyv den runde enden av en blå akselpinne inn i den lange bjelken, i det andre hullet bakfra."
     ],
     [
@@ -2865,7 +2889,7 @@
      "Вставьте синий штифт с осью круглым концом в длинную балку, во второе отверстие сзади."
     ],
     [
-     "Stecke links zwei schwarze Stifte in die zwei vordersten Löcher der oberen Reihe am Stein.",
+     "Stecke von links zwei schwarze Stifte in die beiden vordersten Löcher der oberen Reihe am Stein.",
      "Stecke das runde Ende eines blauen Achsstifts in das zweite Loch von hinten im langen Balken."
     ]
    ]
@@ -2937,16 +2961,16 @@
    ],
    "text": [
     [
-     "Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom."
+     "From the left, push two black pins into the fifth and sixth holes of the bent beam, counting from the bottom."
     ],
     [
-     "Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra."
+     "Skyv to svarte pinner fra venstre inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra."
     ],
     [
-     "Вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу."
+     "Слева вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу."
     ],
     [
-     "Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt."
+     "Stecke von links zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt."
     ]
    ]
   },
@@ -2987,16 +3011,16 @@
    ],
    "text": [
     [
-     "Repeat step 43 on the right with two more black pins and a blue axle pin."
+     "Repeat step 43 from the right with two black pins and a blue axle pin, round end first."
     ],
     [
-     "Gjenta trinn 43 på høyre side med to nye svarte pinner og en blå akselpinne."
+     "Gjenta trinn 43 fra høyre med to svarte pinner og en blå akselpinne med den runde enden først."
     ],
     [
-     "Повторите шаг 43 справа с двумя новыми чёрными штифтами и синим штифтом с осью."
+     "Повторите шаг 43 справа с двумя чёрными штифтами и синим штифтом, вставляя его круглым концом вперёд."
     ],
     [
-     "Wiederhole Schritt 43 rechts mit zwei weiteren schwarzen Stiften und einem blauen Achsstift."
+     "Wiederhole Schritt 43 von rechts mit zwei schwarzen Stiften und einem blauen Achsstift, rundes Ende voran."
     ]
    ]
   },
@@ -3067,16 +3091,16 @@
    ],
    "text": [
     [
-     "Push two black pins into the fifth and sixth holes of the bent beam, counted from the bottom."
+     "From the right, push two black pins into the fifth and sixth holes of the bent beam, counting from the bottom."
     ],
     [
-     "Skyv to svarte pinner inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra."
+     "Skyv to svarte pinner fra høyre inn i det femte og sjette hullet i den vinklede bjelken, regnet nedenfra."
     ],
     [
-     "Вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу."
+     "Справа вставьте два чёрных штифта в пятое и шестое отверстия изогнутой балки, считая снизу."
     ],
     [
-     "Stecke zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt."
+     "Stecke von rechts zwei schwarze Stifte in das fünfte und sechste Loch des Winkelbalkens, von unten gezählt."
     ]
    ]
   },
@@ -3118,19 +3142,19 @@
    ],
    "text": [
     [
-     "Push two black pins into the white L beam.",
+     "Push two black pins into the white L beam from the side facing you.",
      "Use the first and third holes from the end of the long arm."
     ],
     [
-     "Skyv to svarte pinner inn i den hvite L-bjelken.",
+     "Skyv to svarte pinner inn i den hvite L-bjelken fra siden som vender mot deg.",
      "Bruk det første og tredje hullet fra enden av den lange armen."
     ],
     [
-     "Вставьте два чёрных штифта в белую Г-образную балку.",
+     "Вставьте со своей стороны два чёрных штифта в белую Г-образную балку.",
      "Используйте первое и третье отверстия от конца длинного плеча."
     ],
     [
-     "Stecke zwei schwarze Stifte in den weißen L-Balken.",
+     "Stecke von deiner Seite aus zwei schwarze Stifte in den weißen L-Balken.",
      "Nimm das erste und dritte Loch vom Ende des langen Arms aus."
     ]
    ]
@@ -3220,20 +3244,20 @@
    ],
    "text": [
     [
-     "Press this unit onto the left bent beam, with the red hub at the front.",
-     "The pins go into the two upper holes of the short arm."
+     "Line up the top two holes of the short arm with the pins on the left bent beam.",
+     "Press the unit on from the left, red hub forward."
     ],
     [
-     "Trykk denne delen fast på den venstre vinklede bjelken, med det røde navet foran.",
-     "Pinnene går inn i de to øverste hullene i den korte armen."
+     "Rett inn de to øverste hullene i den korte armen mot pinnene på den venstre vinklede bjelken.",
+     "Trykk delen på fra venstre med det røde navet foran."
     ],
     [
-     "Прикрепите этот узел к левой изогнутой балке, красной ступицей вперёд.",
-     "Штифты входят в два верхних отверстия короткого плеча."
+     "Совместите два верхних отверстия короткого плеча со штифтами на левой изогнутой балке.",
+     "Наденьте узел слева, красной ступицей вперёд."
     ],
     [
-     "Drücke diese Gruppe an den linken Winkelbalken, mit der roten Nabe nach vorne.",
-     "Die Stifte gehen in die zwei oberen Löcher des kurzen Arms."
+     "Richte die beiden oberen Löcher des kurzen Arms an den Stiften des linken Winkelbalkens aus.",
+     "Drücke die Baugruppe von links auf die Stifte, mit der roten Nabe nach vorn."
     ]
    ]
   },
@@ -3328,19 +3352,19 @@
    ],
    "text": [
     [
-     "Push two black pins into the third white bent beam.",
+     "Push two black pins into the third white bent beam from the side facing you.",
      "Use the second and fourth holes from the end of the long arm."
     ],
     [
-     "Skyv to svarte pinner inn i den tredje hvite vinklede bjelken.",
+     "Skyv to svarte pinner inn i den tredje hvite vinklede bjelken fra siden som vender mot deg.",
      "Bruk det andre og fjerde hullet fra enden av den lange armen."
     ],
     [
-     "Вставьте два чёрных штифта в третью белую изогнутую балку.",
+     "Вставьте со своей стороны два чёрных штифта в третью белую изогнутую балку.",
      "Используйте второе и четвёртое отверстия от конца длинного плеча."
     ],
     [
-     "Stecke zwei schwarze Stifte in den dritten weißen Winkelbalken.",
+     "Stecke von deiner Seite aus zwei schwarze Stifte in den dritten weißen Winkelbalken.",
      "Nimm das zweite und vierte Loch vom Ende des langen Arms aus."
     ]
    ]
@@ -3426,20 +3450,20 @@
    ],
    "text": [
     [
-     "Press this unit onto the right bent beam.",
-     "The pins go into the second and third holes of the short arm, counted from the top."
+     "Line up the second and third holes from the top of the short arm with the pins on the right bent beam.",
+     "Press the unit on from the right."
     ],
     [
-     "Trykk denne delen fast på den høyre vinklede bjelken.",
-     "Pinnene går inn i det andre og tredje hullet i den korte armen, regnet ovenfra."
+     "Rett inn det andre og tredje hullet ovenfra i den korte armen mot pinnene på den høyre vinklede bjelken.",
+     "Trykk delen på fra høyre."
     ],
     [
-     "Прикрепите этот узел к правой изогнутой балке.",
-     "Штифты входят во второе и третье отверстия короткого плеча, считая сверху."
+     "Совместите второе и третье отверстия сверху на коротком плече со штифтами на правой изогнутой балке.",
+     "Наденьте узел справа."
     ],
     [
-     "Drücke diese Gruppe an den rechten Winkelbalken.",
-     "Die Stifte gehen in das zweite und dritte Loch des kurzen Arms, von oben gezählt."
+     "Richte das zweite und dritte Loch von oben am kurzen Arm an den Stiften des rechten Winkelbalkens aus.",
+     "Drücke die Baugruppe von rechts auf die Stifte."
     ]
    ]
   },
@@ -3527,19 +3551,23 @@
    ],
    "text": [
     [
-     "For a battery change, switch the EV3 off.",
+     "To charge the pack, use the socket below ports 1 to 4 without taking anything off.",
+     "To replace the AA batteries, switch off the EV3.",
      "Press the clips and unplug all four sensor cables from the brick."
     ],
     [
-     "Slå av EV3 før batteribytte.",
+     "Lad det oppladbare batteriet i kontakten under portene 1 til 4 uten å ta av noe.",
+     "Slå av EV3 før du bytter AA-batteriene.",
      "Trykk inn klipsene og trekk alle fire sensorkablene ut av klossen."
     ],
     [
-     "Перед заменой батареек выключите EV3.",
+     "Заряжайте аккумулятор через гнездо под портами 1–4, не разбирая робота.",
+     "Для замены батареек AA выключите EV3.",
      "Нажмите на защёлки и выньте четыре кабеля датчиков из блока."
     ],
     [
-     "Schalte den EV3 zum Batteriewechsel aus.",
+     "Lade den Akku an der Buchse unter den Anschlüssen 1 bis 4, ohne etwas abzubauen.",
+     "Schalte zum Wechseln der AA-Batterien den EV3 aus.",
      "Drücke die Laschen und ziehe alle vier Sensorkabel aus dem Stein."
     ]
    ]
@@ -3581,19 +3609,19 @@
    ],
    "text": [
     [
-     "Pull both white side braces outwards.",
+     "Support the brick as you pull the two white side braces outwards.",
      "Keep the medium motor and gyro on their braces."
     ],
     [
-     "Trekk begge de hvite sidestøttene utover.",
+     "Støtt klossen mens du trekker begge de hvite sidestøttene utover.",
      "La mellomstor motor og gyrosensor sitte på støttene."
     ],
     [
-     "Потяните обе белые боковые стойки в стороны.",
+     "Придерживая блок, потяните обе белые боковые стойки в стороны.",
      "Оставьте средний мотор и гироскоп на стойках."
     ],
     [
-     "Ziehe beide weißen Seitenstützen nach außen.",
+     "Stütze den Stein und ziehe beide weißen Seitenstützen nach außen.",
      "Lass den mittleren Motor und den Gyrosensor an den Stützen."
     ]
    ]
@@ -3625,24 +3653,24 @@
    ],
    "text": [
     [
-     "Lift the brick off and change the batteries.",
-     "Repeat steps 40–42 to refit the brick and reconnect the drive and sensors.",
-     "Press both braces back on, then reconnect A and 2."
+     "Lift the brick straight up and replace all 6 AA batteries.",
+     "Refit the brick as in step 40, then press both braces back onto their pins.",
+     "Reconnect in reverse order, motors (steps 42 and 53) then sensors (41 and 57)."
     ],
     [
-     "Løft av klossen og bytt batterier.",
-     "Gjenta trinn 40–42 for å montere klossen og koble til drivmotorer og sensorer.",
-     "Trykk begge støttene på plass og koble til A og 2 igjen."
+     "Løft klossen rett opp og bytt alle 6 AA-batteriene.",
+     "Sett på klossen som i trinn 40 og trykk begge sidestøttene tilbake på pinnene.",
+     "Koble til i omvendt rekkefølge, først motorene (trinn 42 og 53), så sensorene (41 og 57)."
     ],
     [
-     "Снимите блок и замените батарейки.",
-     "Повторите шаги 40–42 для установки блока и подключения ведущих моторов и датчиков.",
-     "Установите обе стойки и снова подключите A и 2."
+     "Поднимите блок прямо вверх и замените все 6 батареек AA.",
+     "Установите блок, как на шаге 40, и наденьте обе стойки обратно на штифты.",
+     "Подключите кабели в обратном порядке, сначала моторы (шаги 42 и 53), затем датчики (41 и 57)."
     ],
     [
-     "Hebe den Stein ab und wechsle die Batterien.",
-     "Wiederhole die Schritte 40–42, um den EV3-Stein wieder aufzusetzen und die Antriebsmotoren und Sensoren anzuschließen.",
-     "Drücke die Stützen wieder an und verbinde A und 2 erneut."
+     "Hebe den Stein gerade nach oben ab und wechsle alle 6 AA-Batterien.",
+     "Setze den Stein wie in Schritt 40 auf und drücke die Seitenstützen wieder fest.",
+     "Verbinde in umgekehrter Reihenfolge zuerst die Motoren (Schritte 42 und 53), dann die Sensoren (41 und 57)."
     ]
    ]
   }
