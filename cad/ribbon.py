@@ -23,14 +23,14 @@ def loose(points, level):
     return pose
 
 
-def cable(points, first, last, flat={}):
-    """Centreline and cross-sections of a cable between two plug poses."""
+def cable(points, first, last, flat={}, stub=6):
+    """Centreline and cross-sections of a cable between two plug poses. It leaves both plugs straight for stub LDU."""
     points = np.array(points, float)
     # Start and finish on the cable stubs of the moulded plugs.
     points[0], points[-1] = tail(first), tail(last)
     for i, j, end in ((0, 1, first), (-1, -2, last)):
         axis = end[:3, 2]
-        points[j] = points[i] + axis * max(6, (points[j] - points[i]) @ axis)
+        points[j] = points[i] + axis * max(stub, (points[j] - points[i]) @ axis)
     stations = np.r_[0, np.linalg.norm(np.diff(points, axis=0), axis=1).cumsum()]
     curve = CubicSpline(stations, points, bc_type=((1, first[:3, 2]), (1, -last[:3, 2])))
     sample = np.linspace(0, stations[-1], int(stations[-1] / 2) + 2)

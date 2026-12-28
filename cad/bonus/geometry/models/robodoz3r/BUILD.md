@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **355** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 118
+## 1 / 121
 
 [PDF 2–3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=2) · 4 × `2780:0` · 1 × `95646:15`
 
@@ -30,7 +30,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 1](steps/robodoz3r-01.png)
 
-## 2 / 118
+## 2 / 121
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=3) · 2 × `41239:0`
 
@@ -44,7 +44,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 2](steps/robodoz3r-02.png)
 
-## 3 / 118
+## 3 / 121
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=4) · 4 × `2780:0` · 4 × `6558:1`
 
@@ -58,7 +58,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 3](steps/robodoz3r-03.png)
 
-## 4 / 118
+## 4 / 121
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=4) · 2 × `32316:0`
 
@@ -72,7 +72,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 4](steps/robodoz3r-04.png)
 
-## 5 / 118
+## 5 / 121
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=5) · 2 × `32523:0`
 
@@ -86,21 +86,21 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 5](steps/robodoz3r-05.png)
 
-## 6 / 118
+## 6 / 121
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=5) · 1 × 25 cm · 2 × 35 cm
 
-**EN** · Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay A and B along the outside of the beam on the USB side, C along the speaker side, loose ends to the back.
+**EN** · Plug a 25 cm cable into port A. Plug a 35 cm cable into port B and another into port C. Lay A and B along the outside of the 13L beam on the USB side and C along the speaker side, loose ends to the back.
 
-**NB** · Sett en 25 cm kabel i port A. Sett en 35 cm kabel i port B og en til i port C. Legg A og B langs utsiden av bjelken på USB-siden og C langs høyttalersiden, med de løse endene bakover.
+**NB** · Sett en 25 cm kabel i port A. Sett en 35 cm kabel i port B og en til i port C. Legg A og B langs utsiden av 13L-bjelken på USB-siden og C langs høyttalersiden, med de løse endene bakover.
 
-**RU** · Подключите кабель 25 см к порту A. Подключите по кабелю 35 см к портам B и C. Проложите A и B снаружи вдоль балки со стороны USB, а C со стороны динамика, свободными концами назад.
+**RU** · Подключите кабель 25 см к порту A. Подключите по кабелю 35 см к портам B и C. Проложите A и B снаружи вдоль балки 13L со стороны USB, а C со стороны динамика, свободными концами назад.
 
-**DE** · Stecke ein 25-cm-Kabel in Anschluss A. Stecke je ein 35-cm-Kabel in Anschluss B und C. Lege A und B außen am Träger auf der USB-Seite entlang, C auf der Lautsprecherseite, die losen Enden nach hinten.
+**DE** · Stecke ein 25-cm-Kabel in Anschluss A. Stecke je ein 35-cm-Kabel in Anschluss B und C. Lege A und B außen am 13L-Träger auf der USB-Seite entlang und C auf der Lautsprecherseite, die losen Enden nach hinten.
 
 ![ROBODOZ3R · 6](steps/robodoz3r-06.png)
 
-## 7 / 118
+## 7 / 121
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=6) · 2 × `48989:71` · 1 × `99455:15`
 
@@ -116,7 +116,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 7a](steps/robodoz3r-07a.png)
 
-## 8 / 118
+## 8 / 121
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=6) · 2 × `32184:4` · 1 × `43093:1` · 1 × `4519:71`
 
@@ -132,7 +132,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 8a](steps/robodoz3r-08a.png)
 
-## 9 / 118
+## 9 / 121
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=7) · 2 × `32184:4` · 1 × `43093:1` · 2 × `4519:71`
 
@@ -150,7 +150,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 9b](steps/robodoz3r-09b.png)
 
-## 10 / 118
+## 10 / 121
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=7) · 2 × `43093:1` · 1 × `87408:0`
 
@@ -166,7 +166,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 10a](steps/robodoz3r-10a.png)
 
-## 11 / 118
+## 11 / 121
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=7) · 1 × `32270:0`
 
@@ -180,23 +180,23 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 11](steps/robodoz3r-11.png)
 
-## 12 / 118
+## 12 / 121
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=8) · 1 × `32073:71` · 1 × `6589:19`
 
-**EN** · Hold the tan gear against the far arm of the fork, teeth towards the black gear. Push a grey 5L axle through the fork and the gear until both ends stick out the same.
+**EN** · Lay the unit with the motor on your left and the red blocks below. Hold the tan gear against the far arm of the fork, teeth towards the black gear. Push a grey 5L axle through the fork and the gear until both ends stick out the same.
 
-**NB** · Hold det lysebrune tannhjulet inntil den bortre armen på gaffelen, med tennene mot det svarte hjulet. Skyv en grå 5L-aksel gjennom gaffelen og tannhjulet til begge endene stikker like langt ut.
+**NB** · Legg enheten med motoren til venstre for deg og de røde blokkene ned. Hold det lysebrune tannhjulet inntil den bortre armen på gaffelen, med tennene mot det svarte hjulet. Skyv en grå 5L-aksel gjennom gaffelen og tannhjulet til begge endene stikker like langt ut.
 
-**RU** · Прижмите бежевую шестерню к дальнему плечу вилки зубьями к чёрной шестерне. Проденьте серую ось 5L через вилку и шестерню, чтобы концы выступали одинаково.
+**RU** · Положите узел мотором влево от вас, красными блоками вниз. Прижмите бежевую шестерню к дальнему плечу вилки зубьями к чёрной шестерне. Проденьте серую ось 5L через вилку и шестерню, чтобы концы выступали одинаково.
 
-**DE** · Halte das beige Zahnrad an den hinteren Gabelarm, die Zähne zum schwarzen Zahnrad. Schiebe eine graue 5L-Achse durch Gabel und Zahnrad, bis beide Enden gleich weit herausstehen.
+**DE** · Lege die Einheit so, dass der Motor links von dir und die roten Blöcke unten sind. Halte das beige Zahnrad an den hinteren Gabelarm, die Zähne zum schwarzen Zahnrad. Schiebe eine graue 5L-Achse durch Gabel und Zahnrad, bis beide Enden gleich weit herausstehen.
 
 ![ROBODOZ3R · 12](steps/robodoz3r-12.png)
 
 ![ROBODOZ3R · 12a](steps/robodoz3r-12a.png)
 
-## 13 / 118
+## 13 / 121
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=8) · 2 × `2736:71` · 2 × `32184:4`
 
@@ -212,23 +212,37 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ![ROBODOZ3R · 13a](steps/robodoz3r-13a.png)
 
-## 14 / 118
+## 14 / 121
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=9)
 
-**EN** · Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the outer red blocks. Plug the cable from port A into the motor.
+**EN** · Set the lift motor on the robot, gears to the front. The two free black pins go into the middle of the outer red blocks.
 
-**NB** · Sett løftemotoren på roboten med tannhjulene foran. De to ledige svarte pinnene går inn i midten av de ytterste røde blokkene. Koble kabelen fra port A til motoren.
+**NB** · Sett løftemotoren på roboten med tannhjulene foran. De to ledige svarte pinnene går inn i midten av de ytterste røde blokkene.
 
-**RU** · Поставьте подъёмный мотор на робота шестернями вперёд. Два свободных чёрных штифта войдут в середину наружных красных блоков. Подключите к мотору кабель от порта A.
+**RU** · Поставьте подъёмный мотор на робота шестернями вперёд. Два свободных чёрных штифта войдут в середину наружных красных блоков.
 
-**DE** · Setze den Hubmotor auf den Roboter, die Zahnräder nach vorn. Die zwei freien schwarzen Stifte gehen in die Mitte der äußeren roten Blöcke. Stecke das Kabel von Anschluss A in den Motor.
+**DE** · Setze den Hubmotor auf den Roboter, die Zahnräder nach vorn. Die zwei freien schwarzen Stifte gehen in die Mitte der äußeren roten Blöcke.
 
 ![ROBODOZ3R · 14](steps/robodoz3r-14.png)
 
 ![ROBODOZ3R · 14a](steps/robodoz3r-14a.png)
 
-## 15 / 118
+## 15 / 121
+
+[PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=9)
+
+**EN** · Turn the back of the robot to you. Plug the loose end of cable A into the lift motor.
+
+**NB** · Snu baksiden av roboten mot deg. Sett den løse enden av kabel A i løftemotoren.
+
+**RU** · Поверните робота задней стороной к себе. Подключите свободный конец кабеля A к подъёмному мотору.
+
+**DE** · Drehe die Rückseite des Roboters zu dir. Stecke das lose Ende von Kabel A in den Hubmotor.
+
+![ROBODOZ3R · 15](steps/robodoz3r-15.png)
+
+## 16 / 121
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=10) · 1 × `2780:0` · 1 × `32348:0` · 2 × `43093:1` · 1 × `60484:0`
 
@@ -240,11 +254,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue den ersten Schildarm auf dem Tisch. Stecke in das Kreuzloch an jedem Ende des langen Trägers einen blauen Achsstift, Kreuzende zuerst. Stecke einen schwarzen Stift in das Loch neben dem vorderen blauen. Drücke den T-Träger mit den zwei Löchern seines Stiels auf.
 
-![ROBODOZ3R · 15](steps/robodoz3r-15.png)
+![ROBODOZ3R · 16](steps/robodoz3r-16.png)
 
-![ROBODOZ3R · 15a](steps/robodoz3r-15a.png)
+![ROBODOZ3R · 16a](steps/robodoz3r-16a.png)
 
-## 16 / 118
+## 17 / 121
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=10)
 
@@ -256,9 +270,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke den blauen Stift des Arms auf der Lautsprecherseite in den EV3: vordere Lochgruppe, oberstes Loch. Der Arm muss leicht schwingen.
 
-![ROBODOZ3R · 16](steps/robodoz3r-16.png)
+![ROBODOZ3R · 17](steps/robodoz3r-17.png)
 
-## 17 / 118
+## 18 / 121
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=11) · 2 × `2780:0` · 1 × `32271:0` · 2 × `6558:1`
 
@@ -270,9 +284,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue das Schild auf dem Tisch. Zähle die Löcher eines gebogenen 3×7-Trägers am langen Schenkel von oben. Stecke lange blaue Stifte in Loch 3 und 6, kurzes Ende zuerst. Stecke schwarze Stifte von der anderen Seite in Loch 4 und 5.
 
-![ROBODOZ3R · 17](steps/robodoz3r-17.png)
+![ROBODOZ3R · 18](steps/robodoz3r-18.png)
 
-## 18 / 118
+## 19 / 121
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=11) · 2 × `32271:0` · 2 × `6558:1`
 
@@ -284,9 +298,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe zwei weitere Träger auf die langen blauen Stifte. Stecke zwei neue lange blaue Stifte in Loch 2 und 5, kurzes Ende zuerst.
 
-![ROBODOZ3R · 18](steps/robodoz3r-18.png)
+![ROBODOZ3R · 19](steps/robodoz3r-19.png)
 
-## 19 / 118
+## 20 / 121
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=12) · 2 × `32271:0` · 2 × `6558:1`
 
@@ -298,9 +312,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe Träger 4 und 5 auf. Stecke zwei lange blaue Stifte in Loch 3 und 6.
 
-![ROBODOZ3R · 19](steps/robodoz3r-19.png)
+![ROBODOZ3R · 20](steps/robodoz3r-20.png)
 
-## 20 / 118
+## 21 / 121
 
 [PDF 12–13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=12) · 2 × `32271:0` · 2 × `6558:1`
 
@@ -312,9 +326,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe Träger 6 und 7 auf. Stecke zwei lange blaue Stifte in Loch 2 und 5.
 
-![ROBODOZ3R · 20](steps/robodoz3r-20.png)
+![ROBODOZ3R · 21](steps/robodoz3r-21.png)
 
-## 21 / 118
+## 22 / 121
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=13) · 2 × `32271:0` · 2 × `6558:1`
 
@@ -326,9 +340,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe Träger 8 und 9 auf. Stecke die letzten zwei langen blauen Stifte in Loch 3 und 6.
 
-![ROBODOZ3R · 21](steps/robodoz3r-21.png)
+![ROBODOZ3R · 22](steps/robodoz3r-22.png)
 
-## 22 / 118
+## 23 / 121
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=14) · 2 × `2780:0` · 2 × `32271:0`
 
@@ -340,9 +354,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe Träger 10 und 11 auf. Stecke zwei schwarze Stifte in Loch 4 und 5.
 
-![ROBODOZ3R · 22](steps/robodoz3r-22.png)
+![ROBODOZ3R · 23](steps/robodoz3r-23.png)
 
-## 23 / 118
+## 24 / 121
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=14) · 2 × `2736:71`
 
@@ -354,11 +368,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe das Schild auf die andere Seite. Stecke an beiden Enden einen grauen Kugelstift in das oberste Loch.
 
-![ROBODOZ3R · 23](steps/robodoz3r-23.png)
+![ROBODOZ3R · 24](steps/robodoz3r-24.png)
 
-![ROBODOZ3R · 23a](steps/robodoz3r-23a.png)
+![ROBODOZ3R · 24a](steps/robodoz3r-24a.png)
 
-## 24 / 118
+## 25 / 121
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=15)
 
@@ -370,11 +384,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Halte das Schild mit den Kugeln nach oben. Drücke seine zwei schwarzen Stifte in den T-Träger des Arms: in die zwei oberen der drei Löcher.
 
-![ROBODOZ3R · 24](steps/robodoz3r-24.png)
+![ROBODOZ3R · 25](steps/robodoz3r-25.png)
 
-![ROBODOZ3R · 24a](steps/robodoz3r-24a.png)
+![ROBODOZ3R · 25a](steps/robodoz3r-25a.png)
 
-## 25 / 118
+## 26 / 121
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=16) · 1 × `2780:0` · 1 × `32348:0` · 2 × `43093:1` · 1 × `60484:0`
 
@@ -386,11 +400,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue den zweiten Schildarm als Spiegelbild des ersten. Der T-Träger kommt mit den zwei Löchern seines Stiels auf die Stifte.
 
-![ROBODOZ3R · 25](steps/robodoz3r-25.png)
+![ROBODOZ3R · 26](steps/robodoz3r-26.png)
 
-![ROBODOZ3R · 25a](steps/robodoz3r-25a.png)
+![ROBODOZ3R · 26a](steps/robodoz3r-26a.png)
 
-## 26 / 118
+## 27 / 121
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=16)
 
@@ -402,9 +416,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Roboter um. Drücke den blauen Stift des Arms auf der USB-Seite in das gleiche Loch des EV3. Die zwei schwarzen Stifte des Schilds kommen in die zwei oberen Löcher des T-Trägers. Das Schild muss leicht schwingen.
 
-![ROBODOZ3R · 26](steps/robodoz3r-26.png)
+![ROBODOZ3R · 27](steps/robodoz3r-27.png)
 
-## 27 / 118
+## 28 / 121
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=17) · 2 × `32293:0`
 
@@ -416,9 +430,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Raste auf jeder Seite eine lange schwarze Stange auf die Kugel am Schild und auf die Kugel am roten Block. Drücke sie von außen auf. Beide roten Blöcke zeigen weiter gerade nach oben.
 
-![ROBODOZ3R · 27](steps/robodoz3r-27.png)
+![ROBODOZ3R · 28](steps/robodoz3r-28.png)
 
-## 28 / 118
+## 29 / 121
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=18) · 2 × `2780:0` · 1 × `32316:0` · 1 × `32524:0`
 
@@ -430,27 +444,27 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue einen Pfosten auf dem Tisch. Stecke schwarze Stifte in das oberste und das unterste Loch eines 5L-Trägers. Drücke den 7L-Träger auf: Loch 3 und 7 von oben.
 
-![ROBODOZ3R · 28](steps/robodoz3r-28.png)
-
-![ROBODOZ3R · 28a](steps/robodoz3r-28a.png)
-
-## 29 / 118
-
-[PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=18)
-
-**EN** · Turn the robot around. Press the post onto the grey pins of the lift motor on the speaker side.
-
-**NB** · Snu roboten. Trykk stolpen på de grå pinnene på løftemotoren på høyttalersiden.
-
-**RU** · Поверните робота. Наденьте стойку на серые штифты подъёмного мотора со стороны динамика.
-
-**DE** · Drehe den Roboter um. Drücke den Pfosten auf der Lautsprecherseite auf die grauen Stifte des Hubmotors.
-
 ![ROBODOZ3R · 29](steps/robodoz3r-29.png)
 
 ![ROBODOZ3R · 29a](steps/robodoz3r-29a.png)
 
-## 30 / 118
+## 30 / 121
+
+[PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=18)
+
+**EN** · Turn the robot around. On the speaker side, press holes 2 and 4 of the 5L beam onto the grey pins of the lift motor.
+
+**NB** · Snu roboten. Trykk hull 2 og 4 i 5L-bjelken på de grå pinnene på løftemotoren på høyttalersiden.
+
+**RU** · Поверните робота. Со стороны динамика наденьте балку 5L отверстиями 2 и 4 на серые штифты подъёмного мотора.
+
+**DE** · Drehe den Roboter um. Drücke auf der Lautsprecherseite den 5L-Träger mit Loch 2 und 4 auf die grauen Stifte des Hubmotors.
+
+![ROBODOZ3R · 30](steps/robodoz3r-30.png)
+
+![ROBODOZ3R · 30a](steps/robodoz3r-30a.png)
+
+## 31 / 121
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=19) · 1 × `32073:71` · 1 × `95654:15`
 
@@ -462,11 +476,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue den Sensorrahmen auf dem Tisch. Lege den Infrarotsensor auf den Kopf, die Rückseite zu dir. Schiebe eine graue 5L-Achse durch das mittlere Kreuzloch, bis beide Enden gleich weit herausstehen.
 
-![ROBODOZ3R · 30](steps/robodoz3r-30.png)
+![ROBODOZ3R · 31](steps/robodoz3r-31.png)
 
-![ROBODOZ3R · 30a](steps/robodoz3r-30a.png)
+![ROBODOZ3R · 31a](steps/robodoz3r-31a.png)
 
-## 31 / 118
+## 32 / 121
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=19) · 1 × `32184:4` · 1 × `44294:71`
 
@@ -478,11 +492,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe eine graue 7L-Achse durch das Endloch eines roten Blocks. Schiebe das andere Endloch auf die 5L-Achse. Die 7L-Achse liegt auf der Seite, die dir am nächsten ist.
 
-![ROBODOZ3R · 31](steps/robodoz3r-31.png)
+![ROBODOZ3R · 32](steps/robodoz3r-32.png)
 
-![ROBODOZ3R · 31a](steps/robodoz3r-31a.png)
+![ROBODOZ3R · 32a](steps/robodoz3r-32a.png)
 
-## 32 / 118
+## 33 / 121
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=20) · 1 × `32184:4`
 
@@ -494,9 +508,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe den zweiten roten Block von der anderen Seite auf beide Achsen. Jede Achse muss auf beiden Seiten gleich weit herausstehen.
 
-![ROBODOZ3R · 32](steps/robodoz3r-32.png)
+![ROBODOZ3R · 33](steps/robodoz3r-33.png)
 
-## 33 / 118
+## 34 / 121
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=20) · 4 × `32054:4` · 2 × `3713:4`
 
@@ -508,11 +522,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe auf jedes Ende der 7L-Achse eine rote Buchse. Stecke auf jedes der vier Achsenden einen roten Stift, hohles Ende zuerst.
 
-![ROBODOZ3R · 33](steps/robodoz3r-33.png)
+![ROBODOZ3R · 34](steps/robodoz3r-34.png)
 
-![ROBODOZ3R · 33a](steps/robodoz3r-33a.png)
+![ROBODOZ3R · 34a](steps/robodoz3r-34a.png)
 
-## 34 / 118
+## 35 / 121
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=21) · 2 × `2780:0` · 1 × `32009:0`
 
@@ -524,11 +538,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Sensor richtig herum, die Vorderseite zu dir. Zähle die Löcher eines doppelt gebogenen Trägers vom hinteren Ende: Ein schwarzer Stift kommt in Loch 4, ein anderer in das mittlere Loch des vorderen Schenkels. Schiebe Loch 2 auf den roten Stift der 5L-Achse.
 
-![ROBODOZ3R · 34](steps/robodoz3r-34.png)
+![ROBODOZ3R · 35](steps/robodoz3r-35.png)
 
-![ROBODOZ3R · 34a](steps/robodoz3r-34a.png)
+![ROBODOZ3R · 35a](steps/robodoz3r-35a.png)
 
-## 35 / 118
+## 36 / 121
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=21) · 1 × `32526:0` · 1 × `43093:1` · 1 × `6558:1`
 
@@ -540,9 +554,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke einen 3×5-Winkelträger auf den schwarzen Stift und die zwei roten Stifte, kurzer Schenkel nach unten. Stecke einen blauen Achsstift mit dem runden Ende in das Loch zwischen den roten Stiften. Stecke einen langen blauen Stift mit dem kurzen Ende in das unterste Loch.
 
-![ROBODOZ3R · 35](steps/robodoz3r-35.png)
+![ROBODOZ3R · 36](steps/robodoz3r-36.png)
 
-## 36 / 118
+## 37 / 121
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=22) · 2 × `2780:0` · 1 × `32009:0`
 
@@ -554,11 +568,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Sensor wieder um. Befestige den zweiten doppelt gebogenen Träger mit zwei schwarzen Stiften spiegelverkehrt.
 
-![ROBODOZ3R · 36](steps/robodoz3r-36.png)
+![ROBODOZ3R · 37](steps/robodoz3r-37.png)
 
-![ROBODOZ3R · 36a](steps/robodoz3r-36a.png)
+![ROBODOZ3R · 37a](steps/robodoz3r-37a.png)
 
-## 37 / 118
+## 38 / 121
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=22) · 1 × `32526:0` · 1 × `43093:1` · 1 × `6558:1`
 
@@ -570,23 +584,37 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Ergänze den zweiten 3×5-Winkelträger, den blauen Achsstift und den langen blauen Stift wie auf der ersten Seite.
 
-![ROBODOZ3R · 37](steps/robodoz3r-37.png)
-
-## 38 / 118
-
-[PDF 23–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=23) · 1 × 25 cm
-
-**EN** · Turn the back of the robot to you. Push the black pin at the front of the frame into the top hole of the post on the speaker side. Plug a 25 cm cable into the infrared sensor and into port 4.
-
-**NB** · Snu baksiden av roboten mot deg. Skyv den svarte pinnen foran på rammen inn i det øverste hullet i stolpen på høyttalersiden. Koble en 25 cm kabel fra IR-sensoren til port 4.
-
-**RU** · Поверните робота задней стороной к себе. Вставьте чёрный штифт спереди рамы в верхнее отверстие стойки со стороны динамика. Соедините ИК-датчик кабелем 25 см с портом 4.
-
-**DE** · Drehe die Rückseite des Roboters zu dir. Drücke den schwarzen Stift vorn am Rahmen in das oberste Loch des Pfostens auf der Lautsprecherseite. Verbinde den Infrarotsensor mit einem 25-cm-Kabel mit Anschluss 4.
-
 ![ROBODOZ3R · 38](steps/robodoz3r-38.png)
 
-## 39 / 118
+## 39 / 121
+
+[PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=23)
+
+**EN** · Turn the back of the robot to you. Push the black pin at the front of the frame into the top hole of the post on the speaker side. The frame hangs on this one pin and can turn until step 42.
+
+**NB** · Snu baksiden av roboten mot deg. Skyv den svarte pinnen foran på rammen inn i det øverste hullet i stolpen på høyttalersiden. Rammen henger i denne ene pinnen og kan dreie frem til trinn 42.
+
+**RU** · Поверните робота задней стороной к себе. Вставьте чёрный штифт спереди рамы в верхнее отверстие стойки со стороны динамика. Рама держится на одном этом штифте и может поворачиваться до шага 42.
+
+**DE** · Drehe die Rückseite des Roboters zu dir. Drücke den schwarzen Stift vorn am Rahmen in das oberste Loch des Pfostens auf der Lautsprecherseite. Der Rahmen hängt an diesem einen Stift und kann sich bis Schritt 42 drehen.
+
+![ROBODOZ3R · 39](steps/robodoz3r-39.png)
+
+## 40 / 121
+
+[PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=24) · 1 × 25 cm
+
+**EN** · Plug a 25 cm cable into the infrared sensor. Lead it straight down and plug it into port 4 on the speaker side.
+
+**NB** · Sett en 25 cm kabel i IR-sensoren. Før den rett ned, og sett den i port 4 på høyttalersiden.
+
+**RU** · Подключите к ИК-датчику кабель 25 см. Проведите его прямо вниз и подключите к порту 4 со стороны динамика.
+
+**DE** · Stecke ein 25-cm-Kabel in den Infrarotsensor. Führe es gerade nach unten und stecke es in Anschluss 4 auf der Lautsprecherseite.
+
+![ROBODOZ3R · 40](steps/robodoz3r-40.png)
+
+## 41 / 121
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=25) · 2 × `2780:0` · 1 × `32316:0` · 1 × `32524:0`
 
@@ -598,27 +626,27 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue den zweiten Pfosten als Spiegelbild des ersten. Der 7L-Träger kommt mit Loch 3 und 7 von oben auf die Stifte.
 
-![ROBODOZ3R · 39](steps/robodoz3r-39.png)
+![ROBODOZ3R · 41](steps/robodoz3r-41.png)
 
-![ROBODOZ3R · 39a](steps/robodoz3r-39a.png)
+![ROBODOZ3R · 41a](steps/robodoz3r-41a.png)
 
-## 40 / 118
+## 42 / 121
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=25)
 
-**EN** · Turn the robot around. Press the post onto the grey pins of the lift motor and onto the black pin of the sensor frame.
+**EN** · Turn the robot around. Press holes 2 and 4 of the 5L beam onto the grey pins of the lift motor. The top hole of the 7L beam goes onto the black pin of the sensor frame. Now the frame sits firmly.
 
-**NB** · Snu roboten. Trykk stolpen på de grå pinnene på løftemotoren og på den svarte pinnen på sensorrammen.
+**NB** · Snu roboten. Trykk hull 2 og 4 i 5L-bjelken på de grå pinnene på løftemotoren. Det øverste hullet i 7L-bjelken skal på den svarte pinnen på sensorrammen. Nå sitter rammen fast.
 
-**RU** · Поверните робота. Наденьте стойку на серые штифты подъёмного мотора и на чёрный штифт рамы датчика.
+**RU** · Поверните робота. Наденьте балку 5L отверстиями 2 и 4 на серые штифты подъёмного мотора. Верхнее отверстие балки 7L наденьте на чёрный штифт рамы датчика. Теперь рама держится прочно.
 
-**DE** · Drehe den Roboter um. Drücke den Pfosten auf die grauen Stifte des Hubmotors und auf den schwarzen Stift des Sensorrahmens.
+**DE** · Drehe den Roboter um. Drücke den 5L-Träger mit Loch 2 und 4 auf die grauen Stifte des Hubmotors. Das oberste Loch des 7L-Trägers kommt auf den schwarzen Stift des Sensorrahmens. Jetzt sitzt der Rahmen fest.
 
-![ROBODOZ3R · 40](steps/robodoz3r-40.png)
+![ROBODOZ3R · 42](steps/robodoz3r-42.png)
 
-![ROBODOZ3R · 40a](steps/robodoz3r-40a.png)
+![ROBODOZ3R · 42a](steps/robodoz3r-42a.png)
 
-## 41 / 118
+## 43 / 121
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=26) · 2 × `2780:0` · 1 × `32009:0` · 2 × `6558:1`
 
@@ -630,9 +658,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die Haube auf dem Tisch. Zähle die Löcher eines doppelt gebogenen Trägers vom hinteren Ende des langen Schenkels. Stecke lange blaue Stifte in Loch 3 und 6, kurzes Ende zuerst. Stecke schwarze Stifte von der anderen Seite in Loch 4 und 5.
 
-![ROBODOZ3R · 41](steps/robodoz3r-41.png)
+![ROBODOZ3R · 43](steps/robodoz3r-43.png)
 
-## 42 / 118
+## 44 / 121
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=26) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32184:4` · 1 × `42610:71` · 1 × `43093:1`
 
@@ -644,9 +672,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die erste Lampe. Stecke einen blauen Achsstift mit dem Kreuzende in das obere Endloch eines roten Blocks. Stecke eine rote 2L-Achse in das untere Endloch. Stecke einen schwarzen Stift in das mittlere Loch und eine graue Felge auf den Stift.
 
-![ROBODOZ3R · 42](steps/robodoz3r-42.png)
+![ROBODOZ3R · 44](steps/robodoz3r-44.png)
 
-## 43 / 118
+## 45 / 121
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=26)
 
@@ -658,9 +686,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke die Lampe an den Träger, auf der Seite mit den schwarzen Stiften. Die rote Achse kommt in das Kreuzloch unten, der blaue Stift in das dritte Loch von unten.
 
-![ROBODOZ3R · 43](steps/robodoz3r-43.png)
+![ROBODOZ3R · 45](steps/robodoz3r-45.png)
 
-## 44 / 118
+## 46 / 121
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=27) · 2 × `32009:0` · 2 × `6558:1`
 
@@ -672,9 +700,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe zwei weitere doppelt gebogene Träger auf. Stecke zwei lange blaue Stifte in Loch 2 und 5, kurzes Ende zuerst.
 
-![ROBODOZ3R · 44](steps/robodoz3r-44.png)
+![ROBODOZ3R · 46](steps/robodoz3r-46.png)
 
-## 45 / 118
+## 47 / 121
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=28) · 2 × `2780:0` · 2 × `32009:0`
 
@@ -686,9 +714,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe die letzten zwei doppelt gebogenen Träger auf. Stecke schwarze Stifte in Loch 4 und 6.
 
-![ROBODOZ3R · 45](steps/robodoz3r-45.png)
+![ROBODOZ3R · 47](steps/robodoz3r-47.png)
 
-## 46 / 118
+## 48 / 121
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=28) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32184:4` · 1 × `42610:71` · 1 × `43093:1`
 
@@ -700,9 +728,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die zweite Lampe als Spiegelbild der ersten.
 
-![ROBODOZ3R · 46](steps/robodoz3r-46.png)
+![ROBODOZ3R · 48](steps/robodoz3r-48.png)
 
-## 47 / 118
+## 49 / 121
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=28)
 
@@ -714,9 +742,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke die Lampe auf dieser Seite an die Haube, in die gleichen zwei Löcher.
 
-![ROBODOZ3R · 47](steps/robodoz3r-47.png)
+![ROBODOZ3R · 49](steps/robodoz3r-49.png)
 
-## 48 / 118
+## 50 / 121
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=29) · 1 × `64391:15` · 1 × `64683:15`
 
@@ -728,11 +756,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke auf jeder Seite eine weiße Verkleidung auf die schwarzen Stifte. Die glatte Seite ist oben, die Spitze zeigt zu den Lampen.
 
-![ROBODOZ3R · 48](steps/robodoz3r-48.png)
+![ROBODOZ3R · 50](steps/robodoz3r-50.png)
 
-![ROBODOZ3R · 48a](steps/robodoz3r-48a.png)
+![ROBODOZ3R · 50a](steps/robodoz3r-50a.png)
 
-## 49 / 118
+## 51 / 121
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=29) · 3 × `2780:0` · 1 × `42610:71` · 2 × `62462:71`
 
@@ -744,27 +772,27 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue das Auspuffrohr aus zwei grauen Hülsen, drei schwarzen Stiften und einer grauen Felge. Stecke es in das runde Loch der weißen Verkleidung auf dieser Seite.
 
-![ROBODOZ3R · 49](steps/robodoz3r-49.png)
+![ROBODOZ3R · 51](steps/robodoz3r-51.png)
 
-![ROBODOZ3R · 49a](steps/robodoz3r-49a.png)
+![ROBODOZ3R · 51a](steps/robodoz3r-51a.png)
 
-## 50 / 118
+## 52 / 121
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=30) · 2 × `6587:28`
 
-**EN** · Set the hood between the two posts from above. Push a dark tan 3L axle with stop through each post and the white panel into the hood.
+**EN** · Set the hood between the two posts from above. On each side, push a dark tan 3L axle with stop through the second hole of the post from the top, through the white panel and into the hood.
 
-**NB** · Sett panseret ned mellom de to stolpene ovenfra. Skyv en mørk beige 3L-aksel med stopp gjennom hver stolpe og det hvite panelet og inn i panseret.
+**NB** · Sett panseret ned mellom de to stolpene ovenfra. På hver side skyver du en mørk beige 3L-aksel med stopp gjennom det andre hullet ovenfra i stolpen, gjennom det hvite panelet og inn i panseret.
 
-**RU** · Опустите капот сверху между двумя стойками. С каждой стороны проденьте тёмно-бежевую ось 3L с упором через стойку и белую панель в капот.
+**RU** · Опустите капот сверху между двумя стойками. С каждой стороны проденьте тёмно-бежевую ось 3L с упором через второе сверху отверстие стойки, через белую панель и в капот.
 
-**DE** · Setze die Haube von oben zwischen die beiden Pfosten. Schiebe auf jeder Seite eine dunkelbeige 3L-Achse mit Anschlag durch den Pfosten und die weiße Verkleidung in die Haube.
+**DE** · Setze die Haube von oben zwischen die beiden Pfosten. Schiebe auf jeder Seite eine dunkelbeige 3L-Achse mit Anschlag durch das zweite Loch des Pfostens von oben, durch die weiße Verkleidung und in die Haube.
 
-![ROBODOZ3R · 50](steps/robodoz3r-50.png)
+![ROBODOZ3R · 52](steps/robodoz3r-52.png)
 
-![ROBODOZ3R · 50a](steps/robodoz3r-50a.png)
+![ROBODOZ3R · 52a](steps/robodoz3r-52a.png)
 
-## 51 / 118
+## 53 / 121
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=31) · 1 × `2780:0` · 1 × `32009:0` · 1 × `43093:1` · 1 × `87083:72`
 
@@ -776,9 +804,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die linke Stützrolle auf dem Tisch. Halte einen doppelt gebogenen Träger mit dem langen Schenkel nach unten. Zähle von unten und stecke alles von der Rückseite ein. Blauer Achsstift in Loch 1, Kreuzende zuerst. Schwarzer Stift in Loch 2. Dunkelgraue 4L-Achse mit Anschlag durch Loch 3.
 
-![ROBODOZ3R · 51](steps/robodoz3r-51.png)
+![ROBODOZ3R · 53](steps/robodoz3r-53.png)
 
-## 52 / 118
+## 54 / 121
 
 [PDF 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=31) · 2 × `32498:0` · 1 × `3713:4`
 
@@ -790,11 +818,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe ein großes Zahnrad, eine rote Buchse und ein zweites großes Zahnrad auf die Achse. Das letzte Zahnrad schließt bündig mit der Achse ab.
 
-![ROBODOZ3R · 52](steps/robodoz3r-52.png)
+![ROBODOZ3R · 54](steps/robodoz3r-54.png)
 
-![ROBODOZ3R · 52a](steps/robodoz3r-52a.png)
+![ROBODOZ3R · 54a](steps/robodoz3r-54a.png)
 
-## 53 / 118
+## 55 / 121
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=32)
 
@@ -806,9 +834,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Roboter um. Drücke die Rolle auf der Lautsprecherseite in den EV3: hintere Lochgruppe, schwarzer Stift in das oberste Loch, blauer Stift in das Loch darunter.
 
-![ROBODOZ3R · 53](steps/robodoz3r-53.png)
+![ROBODOZ3R · 55](steps/robodoz3r-55.png)
 
-## 54 / 118
+## 56 / 121
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=33) · 2 × `32291:4` · 1 × `32525:4` · 2 × `43093:1`
 
@@ -820,9 +848,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue den Querträger auf dem Tisch. Stecke in das zweite Loch von jedem Ende des roten 11L-Trägers einen blauen Achsstift, rundes Ende zuerst. Drücke auf jedes Kreuzende einen roten Block, die zwei Löcher unten.
 
-![ROBODOZ3R · 54](steps/robodoz3r-54.png)
+![ROBODOZ3R · 56](steps/robodoz3r-56.png)
 
-## 55 / 118
+## 57 / 121
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=34) · 4 × `2780:0`
 
@@ -834,9 +862,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stecke von außen zwei schwarze Stifte in jeden roten Block.
 
-![ROBODOZ3R · 55](steps/robodoz3r-55.png)
+![ROBODOZ3R · 57](steps/robodoz3r-57.png)
 
-## 56 / 118
+## 58 / 121
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=34) · 1 × `32034:4` · 2 × `43093:1` · 1 × `6558:1`
 
@@ -848,13 +876,13 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die Halterung auf dem Tisch. Stecke in jedes Ende des roten Achsverbinders einen blauen Achsstift, Kreuzende zuerst. Schiebe einen langen blauen Stift durch das mittlere Loch, bis beide Enden gleich weit herausstehen.
 
-![ROBODOZ3R · 56](steps/robodoz3r-56.png)
+![ROBODOZ3R · 58](steps/robodoz3r-58.png)
 
-![ROBODOZ3R · 56a](steps/robodoz3r-56a.png)
+![ROBODOZ3R · 58a](steps/robodoz3r-58a.png)
 
-![ROBODOZ3R · 56b](steps/robodoz3r-56b.png)
+![ROBODOZ3R · 58b](steps/robodoz3r-58b.png)
 
-## 57 / 118
+## 59 / 121
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=34) · 1 × `32140:0` · 1 × `32523:0`
 
@@ -866,9 +894,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke das mittlere Loch eines 3L-Trägers auf den vorderen blauen Stift. Drücke das Eckloch eines 2×4-Winkelträgers auf das hintere Ende des langen blauen Stifts. Der kurze Schenkel zeigt nach vorn, das Kreuzloch ist oben.
 
-![ROBODOZ3R · 57](steps/robodoz3r-57.png)
+![ROBODOZ3R · 59](steps/robodoz3r-59.png)
 
-## 58 / 118
+## 60 / 121
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=34) · 1 × `32140:0` · 1 × `42003:4` · 1 × `4519:71`
 
@@ -880,37 +908,39 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stelle einen roten Kreuzblock neben den Winkelträger, das Kreuzloch oben. Schiebe eine graue 3L-Achse durch beide Kreuzlöcher. Drücke den zweiten Winkelträger auf die Achse und den langen blauen Stift.
 
-![ROBODOZ3R · 58](steps/robodoz3r-58.png)
+![ROBODOZ3R · 60](steps/robodoz3r-60.png)
 
-## 59 / 118
+## 61 / 121
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=34)
 
-**EN** · Push the rear blue pin of the bracket into the middle hole of the red beam. The L beams point up.
+**EN** · Push the rear blue pin of the bracket into the middle hole of the red beam. The L beams point straight up. Only this pin holds the bracket, so it can still turn.
 
-**NB** · Skyv den bakre blå pinnen på festet inn i det midterste hullet i den røde bjelken. Vinkelbjelkene peker opp.
+**NB** · Skyv den bakre blå pinnen på festet inn i det midterste hullet i den røde bjelken. Vinkelbjelkene peker rett opp. Bare denne pinnen holder festet, så det kan fortsatt dreie.
 
-**RU** · Вставьте задний синий штифт скобы в среднее отверстие красной балки. Угловые балки смотрят вверх.
+**RU** · Вставьте задний синий штифт скобы в среднее отверстие красной балки. Угловые балки смотрят прямо вверх. Скоба держится только на этом штифте, поэтому может поворачиваться.
 
-**DE** · Drücke den hinteren blauen Stift der Halterung in das mittlere Loch des roten Trägers. Die Winkelträger zeigen nach oben.
+**DE** · Drücke den hinteren blauen Stift der Halterung in das mittlere Loch des roten Trägers. Die Winkelträger zeigen gerade nach oben. Nur dieser Stift hält die Halterung, sie lässt sich also noch drehen.
 
-![ROBODOZ3R · 59](steps/robodoz3r-59.png)
+![ROBODOZ3R · 61](steps/robodoz3r-61.png)
 
-## 60 / 118
+## 62 / 121
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=35)
 
-**EN** · Slide the crossbar in from behind, over the lift motor. Push its two black pins on the speaker side into the first two holes of the roller support. The end hole stays free.
+**EN** · Slide the crossbar in from behind, over the lift motor. Push its two black pins on the speaker side into the first two holes of the roller support, the end hole stays free. The USB side has no support until step 92.
 
-**NB** · Skyv tverrbjelken inn bakfra over løftemotoren. Skyv de to svarte pinnene på høyttalersiden inn i de to første hullene i rullestøtten. Det ytterste hullet skal stå fritt.
+**NB** · Skyv tverrbjelken inn bakfra over løftemotoren. Skyv de to svarte pinnene på høyttalersiden inn i de to første hullene i rullestøtten, det ytterste hullet skal stå fritt. USB-siden har ingen støtte før trinn 92.
 
-**RU** · Вдвиньте поперечину сзади над подъёмным мотором. Вставьте два её чёрных штифта со стороны динамика в первые два отверстия опоры ролика. Крайнее отверстие остаётся свободным.
+**RU** · Вдвиньте поперечину сзади над подъёмным мотором. Вставьте два её чёрных штифта со стороны динамика в первые два отверстия опоры ролика, крайнее отверстие остаётся свободным. Сторона USB остаётся без опоры до шага 92.
 
-**DE** · Schiebe den Querträger von hinten über den Hubmotor. Drücke seine zwei schwarzen Stifte auf der Lautsprecherseite in die ersten zwei Löcher der Rollenstütze. Das Endloch bleibt frei.
+**DE** · Schiebe den Querträger von hinten über den Hubmotor. Drücke seine zwei schwarzen Stifte auf der Lautsprecherseite in die ersten zwei Löcher der Rollenstütze, das Endloch bleibt frei. Die USB-Seite hat bis Schritt 92 keine Stütze.
 
-![ROBODOZ3R · 60](steps/robodoz3r-60.png)
+![ROBODOZ3R · 62](steps/robodoz3r-62.png)
 
-## 61 / 118
+![ROBODOZ3R · 62a](steps/robodoz3r-62a.png)
+
+## 63 / 121
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=35) · 1 × 25 cm
 
@@ -922,9 +952,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Lege die losen Enden der Kabel B und C über den roten Träger nach hinten. C liegt auf der Lautsprecherseite, B auf der USB-Seite. Stecke ein 25-cm-Kabel in Anschluss 1 und führe es hinter dem roten Träger nach oben.
 
-![ROBODOZ3R · 61](steps/robodoz3r-61.png)
+![ROBODOZ3R · 63](steps/robodoz3r-63.png)
 
-## 62 / 118
+## 64 / 121
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=36) · 1 × `64179:71` · 4 × `6558:1`
 
@@ -936,25 +966,25 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die Antriebseinheit auf dem Tisch. Stelle den grauen 5×7-Rahmen aufrecht. Stecke auf jeder Seite zwei lange blaue Stifte in das obere und das mittlere Loch, kurzes Ende zuerst.
 
-![ROBODOZ3R · 62](steps/robodoz3r-62.png)
+![ROBODOZ3R · 64](steps/robodoz3r-64.png)
 
-![ROBODOZ3R · 62a](steps/robodoz3r-62a.png)
+![ROBODOZ3R · 64a](steps/robodoz3r-64a.png)
 
-## 63 / 118
+## 65 / 121
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=36) · 1 × `95658:15`
 
-**EN** · Press a large motor onto the two blue pins on the right side. The red hub is at the bottom and points away from you.
+**EN** · Press a large motor onto the two blue pins on the right side. The cable socket points up. The red hub is at the bottom, on the far side of the frame.
 
-**NB** · Trykk en stor motor på de to blå pinnene på høyre side. Det røde navet er nederst og peker bort fra deg.
+**NB** · Trykk en stor motor på de to blå pinnene på høyre side. Kabelkontakten peker opp. Det røde navet er nederst, på den bortre siden av rammen.
 
-**RU** · Наденьте большой мотор на два синих штифта справа. Красная ступица находится внизу, дальше от вас.
+**RU** · Наденьте большой мотор на два синих штифта справа. Разъём кабеля смотрит вверх. Красная ступица находится внизу, с дальней стороны рамы.
 
-**DE** · Drücke einen großen Motor auf die zwei blauen Stifte rechts. Die rote Nabe ist unten auf der von dir abgewandten Seite.
+**DE** · Drücke einen großen Motor auf die zwei blauen Stifte rechts. Der Kabelanschluss zeigt nach oben. Die rote Nabe ist unten, auf der hinteren Seite des Rahmens.
 
-![ROBODOZ3R · 63](steps/robodoz3r-63.png)
+![ROBODOZ3R · 65](steps/robodoz3r-65.png)
 
-## 64 / 118
+## 66 / 121
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=37) · 1 × `95658:15`
 
@@ -966,9 +996,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke den zweiten großen Motor auf die zwei Stifte links.
 
-![ROBODOZ3R · 64](steps/robodoz3r-64.png)
+![ROBODOZ3R · 66](steps/robodoz3r-66.png)
 
-## 65 / 118
+## 67 / 121
 
 [PDF 37–38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=37) · 4 × `2780:0` · 2 × `32316:0`
 
@@ -980,9 +1010,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke auf jeder Seite einen 5L-Träger auf die Enden der blauen Stifte: Loch 1 und 3 von oben. Stecke schwarze Stifte in Loch 2 und 4.
 
-![ROBODOZ3R · 65](steps/robodoz3r-65.png)
+![ROBODOZ3R · 67](steps/robodoz3r-67.png)
 
-## 66 / 118
+## 68 / 121
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=38) · 1 × `64391:15` · 1 × `64683:15`
 
@@ -994,11 +1024,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke auf jeder Seite eine weiße Verkleidung auf die schwarzen Stifte. Die Spitze zeigt nach unten.
 
-![ROBODOZ3R · 66](steps/robodoz3r-66.png)
+![ROBODOZ3R · 68](steps/robodoz3r-68.png)
 
-![ROBODOZ3R · 66a](steps/robodoz3r-66a.png)
+![ROBODOZ3R · 68a](steps/robodoz3r-68a.png)
 
-## 67 / 118
+## 69 / 121
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=39) · 8 × `2780:0` · 2 × `40490:0`
 
@@ -1010,9 +1040,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stecke schwarze Stifte in die äußeren Löcher vor und hinter den Kabelanschlüssen beider Motoren. Drücke einen 9L-Träger auf die vier vorderen Stifte und einen auf die vier hinteren.
 
-![ROBODOZ3R · 67](steps/robodoz3r-67.png)
+![ROBODOZ3R · 69](steps/robodoz3r-69.png)
 
-## 68 / 118
+## 70 / 121
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=40) · 1 × `4519:71` · 1 × `6558:1` · 1 × `95648:15`
 
@@ -1024,11 +1054,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Lege den Berührungssensor auf den Kopf. Schiebe eine graue 3L-Achse durch das mittlere Kreuzloch. Schiebe einen langen blauen Stift durch das Loch, das am weitesten vom roten Knopf entfernt ist. Beide müssen auf beiden Seiten gleich weit herausstehen.
 
-![ROBODOZ3R · 68](steps/robodoz3r-68.png)
+![ROBODOZ3R · 70](steps/robodoz3r-70.png)
 
-![ROBODOZ3R · 68a](steps/robodoz3r-68a.png)
+![ROBODOZ3R · 70a](steps/robodoz3r-70a.png)
 
-## 69 / 118
+## 71 / 121
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=40) · 2 × `42003:4` · 2 × `43093:1`
 
@@ -1040,9 +1070,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke von jeder Seite einen roten Kreuzblock auf die Achse und den langen blauen Stift. Stecke in das Kreuzloch jedes Blocks einen blauen Achsstift, Kreuzende zuerst.
 
-![ROBODOZ3R · 69](steps/robodoz3r-69.png)
+![ROBODOZ3R · 71](steps/robodoz3r-71.png)
 
-## 70 / 118
+## 72 / 121
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=40)
 
@@ -1054,9 +1084,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Sensor richtig herum. Drücke seine zwei blauen Stifte in Loch 4 und 6 des hinteren 9L-Trägers. Der rote Knopf zeigt nach hinten.
 
-![ROBODOZ3R · 70](steps/robodoz3r-70.png)
+![ROBODOZ3R · 72](steps/robodoz3r-72.png)
 
-## 71 / 118
+## 73 / 121
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=41) · 2 × `32140:0` · 4 × `6558:1`
 
@@ -1068,29 +1098,29 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe die Einheit um. Setze in den Schlitz jedes Motors einen 2×4-Winkelträger, kurzer Schenkel nach vorn, Kreuzloch unten. Schiebe von außen je zwei lange blaue Stifte durch Motor und Träger, langes Ende zuerst.
 
-![ROBODOZ3R · 71](steps/robodoz3r-71.png)
+![ROBODOZ3R · 73](steps/robodoz3r-73.png)
 
-![ROBODOZ3R · 71a](steps/robodoz3r-71a.png)
+![ROBODOZ3R · 73a](steps/robodoz3r-73a.png)
 
-## 72 / 118
+## 74 / 121
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=41) · 2 × `32054:4` · 1 × `4519:71`
 
-**EN** · From outside, push a red pin through the short leg of each L beam. The hollow end stays outside. Push a grey 3L axle into the hollow end on the left side only. Two holes of it still stick out.
+**EN** · Turn the unit so that the red button points away from you. From outside, push a red pin through the short leg of each L beam, the hollow end stays outside. Push a grey 3L axle into the hollow end on your left only, two holes of it still stick out.
 
-**NB** · Skyv en rød pinne gjennom det korte beinet på hver vinkelbjelke fra utsiden. Den hule enden blir på utsiden. Skyv en grå 3L-aksel inn i den hule enden bare på venstre side. To hull av den stikker fortsatt ut.
+**NB** · Snu enheten slik at den røde knappen peker bort fra deg. Skyv en rød pinne gjennom det korte beinet på hver vinkelbjelke fra utsiden, den hule enden blir på utsiden. Skyv en grå 3L-aksel inn i den hule enden bare til venstre for deg, to hull av den stikker fortsatt ut.
 
-**RU** · Снаружи проденьте через короткое плечо каждой угловой балки красный штифт. Полый конец остаётся снаружи. Серую ось 3L вставьте в полый конец только слева. Снаружи остаётся длина в два отверстия.
+**RU** · Поверните блок так, чтобы красная кнопка смотрела от вас. Снаружи проденьте через короткое плечо каждой угловой балки красный штифт, полый конец остаётся снаружи. Серую ось 3L вставьте только в полый конец слева от вас, снаружи остаётся длина в два отверстия.
 
-**DE** · Schiebe von außen einen roten Stift durch den kurzen Schenkel jedes Winkelträgers. Das hohle Ende bleibt außen. Stecke eine graue 3L-Achse nur links in das hohle Ende. Zwei Löcher davon schauen noch heraus.
+**DE** · Drehe die Einheit so, dass der rote Knopf von dir weg zeigt. Schiebe von außen einen roten Stift durch den kurzen Schenkel jedes Winkelträgers, das hohle Ende bleibt außen. Stecke eine graue 3L-Achse nur in das hohle Ende links von dir, zwei Löcher davon schauen noch heraus.
 
-![ROBODOZ3R · 72](steps/robodoz3r-72.png)
+![ROBODOZ3R · 74](steps/robodoz3r-74.png)
 
-![ROBODOZ3R · 72a](steps/robodoz3r-72a.png)
+![ROBODOZ3R · 74a](steps/robodoz3r-74a.png)
 
-![ROBODOZ3R · 72b](steps/robodoz3r-72b.png)
+![ROBODOZ3R · 74b](steps/robodoz3r-74b.png)
 
-## 73 / 118
+## 75 / 121
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=42)
 
@@ -1102,9 +1132,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stelle die Antriebseinheit hinter den Roboter. Stecke das Kabel von Anschluss C in den Motor auf der Lautsprecherseite. Stecke das Kabel von Anschluss B in den Motor auf der USB-Seite. Stecke das Kabel von Anschluss 1 in den Berührungssensor.
 
-![ROBODOZ3R · 73](steps/robodoz3r-73.png)
+![ROBODOZ3R · 75](steps/robodoz3r-75.png)
 
-## 74 / 118
+![ROBODOZ3R · 75a](steps/robodoz3r-75a.png)
+
+## 76 / 121
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=42)
 
@@ -1116,9 +1148,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe die Antriebseinheit gerade an die Rückseite des Roboters. Hebe den Roboter etwas an, bis das freie Endloch der Rollenstütze vor dem roten Stift steht. Halte beide Teile zusammen.
 
-![ROBODOZ3R · 74](steps/robodoz3r-74.png)
+![ROBODOZ3R · 76](steps/robodoz3r-76.png)
 
-## 75 / 118
+## 77 / 121
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=42) · 1 × `4519:71`
 
@@ -1130,25 +1162,25 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe von außen eine graue 3L-Achse durch das freie Endloch der Rollenstütze in den roten Stift. Ein Loch davon schaut noch heraus. Jetzt hält die Antriebseinheit auf dieser Seite.
 
-![ROBODOZ3R · 75](steps/robodoz3r-75.png)
+![ROBODOZ3R · 77](steps/robodoz3r-77.png)
 
-![ROBODOZ3R · 75a](steps/robodoz3r-75a.png)
+![ROBODOZ3R · 77a](steps/robodoz3r-77a.png)
 
-## 76 / 118
+## 78 / 121
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=43) · 2 × `2780:0` · 1 × `40490:0`
 
-**EN** · Turn the robot around. Push black pins into holes 2 and 4 of a 9L beam. Press the beam onto the red pin and the three blue pins on the speaker side.
+**EN** · Turn the robot around. Count the holes of a 9L beam from the top and push black pins into holes 2 and 4. On the speaker side, press the beam onto the red pin at the top and the three blue pins below it.
 
-**NB** · Snu roboten. Skyv svarte pinner inn i hull 2 og 4 i en 9L-bjelke. Trykk bjelken på den røde pinnen og de tre blå pinnene på høyttalersiden.
+**NB** · Snu roboten. Tell hullene i en 9L-bjelke ovenfra, og skyv svarte pinner inn i hull 2 og 4. Trykk bjelken på den røde pinnen øverst og de tre blå pinnene under den på høyttalersiden.
 
-**RU** · Поверните робота. Вставьте чёрные штифты в отверстия 2 и 4 балки 9L. Наденьте балку на красный штифт и три синих со стороны динамика.
+**RU** · Поверните робота. Считайте отверстия балки 9L сверху и вставьте чёрные штифты в отверстия 2 и 4. Со стороны динамика наденьте балку на красный штифт вверху и три синих под ним.
 
-**DE** · Drehe den Roboter um. Stecke schwarze Stifte in Loch 2 und 4 eines 9L-Trägers. Drücke den Träger auf der Lautsprecherseite auf den roten Stift und die drei blauen Stifte.
+**DE** · Drehe den Roboter um. Zähle die Löcher eines 9L-Trägers von oben und stecke schwarze Stifte in Loch 2 und 4. Drücke den Träger auf der Lautsprecherseite auf den roten Stift oben und die drei blauen Stifte darunter.
 
-![ROBODOZ3R · 76](steps/robodoz3r-76.png)
+![ROBODOZ3R · 78](steps/robodoz3r-78.png)
 
-## 77 / 118
+## 79 / 121
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=44) · 3 × `2780:0` · 1 × `32278:0` · 1 × `6558:1`
 
@@ -1160,9 +1192,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue den linken Kettenrahmen auf dem Tisch. Zähle die Löcher eines 15L-Trägers von vorn und stecke die Stifte von der Innenseite ein. Langer blauer Stift in Loch 2, langes Ende zuerst. Schwarze Stifte in Loch 1, 8 und 9.
 
-![ROBODOZ3R · 77](steps/robodoz3r-77.png)
+![ROBODOZ3R · 79](steps/robodoz3r-79.png)
 
-## 78 / 118
+## 80 / 121
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=44) · 3 × `2780:0` · 2 × `32523:0`
 
@@ -1174,9 +1206,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stecke von der Außenseite schwarze Stifte in Loch 4, 13 und 15. Drücke einen 3L-Träger auf die zwei vorderen Stifte und einen auf die zwei hinteren.
 
-![ROBODOZ3R · 78](steps/robodoz3r-78.png)
+![ROBODOZ3R · 80](steps/robodoz3r-80.png)
 
-## 79 / 118
+## 81 / 121
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=45) · 1 × `2780:0` · 1 × `32073:71` · 1 × `60483:0`
 
@@ -1188,25 +1220,25 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die Brücke auf dem Tisch. Stecke einen schwarzen Stift in das runde Loch eines 2L-Trägers. Schiebe eine graue 5L-Achse durch das Kreuzloch, bis sie auf dieser Seite so weit heraussteht wie der Stift.
 
-![ROBODOZ3R · 79](steps/robodoz3r-79.png)
+![ROBODOZ3R · 81](steps/robodoz3r-81.png)
 
-![ROBODOZ3R · 79a](steps/robodoz3r-79a.png)
+![ROBODOZ3R · 81a](steps/robodoz3r-81a.png)
 
-## 80 / 118
+## 82 / 121
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=45) · 2 × `60483:0` · 1 × `6558:1`
 
-**EN** · Push the short end of a long blue pin into the round hole of a second 2L beam. Slide the beam onto the axle, long end of the pin outwards. Slide a third 2L beam onto the axle and the pin.
+**EN** · Push a long blue pin into the round hole of a second 2L beam, short end first. Slide this beam onto the axle, with the pin pointing away from the first 2L beam. Slide a third 2L beam onto the axle and the pin.
 
-**NB** · Skyv den korte enden av en lang blå pinne inn i det runde hullet i en ny 2L-bjelke. Skyv bjelken på akselen med den lange enden av pinnen utover. Skyv en tredje 2L-bjelke på akselen og pinnen.
+**NB** · Skyv en lang blå pinne inn i det runde hullet i en ny 2L-bjelke med den korte enden først. Skyv denne bjelken på akselen, med pinnen pekende bort fra den første 2L-bjelken. Skyv en tredje 2L-bjelke på akselen og pinnen.
 
-**RU** · Вставьте короткий конец длинного синего штифта в круглое отверстие второй балки 2L. Наденьте балку на ось длинным концом штифта наружу. Наденьте третью балку 2L на ось и штифт.
+**RU** · Вставьте длинный синий штифт коротким концом в круглое отверстие второй балки 2L. Наденьте эту балку на ось так, чтобы штифт смотрел от первой балки 2L. Наденьте третью балку 2L на ось и штифт.
 
-**DE** · Stecke das kurze Ende eines langen blauen Stifts in das runde Loch eines zweiten 2L-Trägers. Schiebe den Träger auf die Achse, das lange Ende des Stifts nach außen. Schiebe einen dritten 2L-Träger auf die Achse und den Stift.
+**DE** · Stecke einen langen blauen Stift in das runde Loch eines zweiten 2L-Trägers, kurzes Ende zuerst. Schiebe diesen Träger auf die Achse, der Stift zeigt vom ersten 2L-Träger weg. Schiebe einen dritten 2L-Träger auf die Achse und den Stift.
 
-![ROBODOZ3R · 80](steps/robodoz3r-80.png)
+![ROBODOZ3R · 82](steps/robodoz3r-82.png)
 
-## 81 / 118
+## 83 / 121
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=45)
 
@@ -1218,9 +1250,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stecke die Achse der Brücke in Loch 6 des 15L-Trägers und den schwarzen Stift in Loch 7.
 
-![ROBODOZ3R · 81](steps/robodoz3r-81.png)
+![ROBODOZ3R · 83](steps/robodoz3r-83.png)
 
-## 82 / 118
+## 84 / 121
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=45) · 1 × `32123b:14` · 1 × `32209:72` · 1 × `56145:0`
 
@@ -1232,11 +1264,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf. Die Achse schaut 3 mm heraus.
 
-![ROBODOZ3R · 82](steps/robodoz3r-82.png)
+![ROBODOZ3R · 84](steps/robodoz3r-84.png)
 
-![ROBODOZ3R · 82a](steps/robodoz3r-82a.png)
+![ROBODOZ3R · 84a](steps/robodoz3r-84a.png)
 
-## 83 / 118
+## 85 / 121
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=46) · 1 × `32123b:14` · 1 × `41239:0` · 1 × `55013:72` · 1 × `56145:0`
 
@@ -1248,11 +1280,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die äußere Schiene. Schiebe die dunkelgraue 8L-Achse mit Anschlag von außen durch das zweite Loch von hinten eines 13L-Trägers. Schiebe eine gelbe Halbbuchse und eine schwarze Felge auf. Hinter der Felge bleiben vier Löcher der Achse frei.
 
-![ROBODOZ3R · 83](steps/robodoz3r-83.png)
+![ROBODOZ3R · 85](steps/robodoz3r-85.png)
 
-![ROBODOZ3R · 83a](steps/robodoz3r-83a.png)
+![ROBODOZ3R · 85a](steps/robodoz3r-85a.png)
 
-## 84 / 118
+## 86 / 121
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=46)
 
@@ -1264,11 +1296,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke die äußere Schiene auf die vordere Achse, die Brücke und den langen blauen Stift. Die lange Achse kommt durch Loch 14 des 15L-Trägers. Beide Felgen müssen sich leicht drehen.
 
-![ROBODOZ3R · 84](steps/robodoz3r-84.png)
+![ROBODOZ3R · 86](steps/robodoz3r-86.png)
 
-![ROBODOZ3R · 84a](steps/robodoz3r-84a.png)
+![ROBODOZ3R · 86a](steps/robodoz3r-86a.png)
 
-## 85 / 118
+## 87 / 121
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=47)
 
@@ -1280,11 +1312,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke den Kettenrahmen an die Lautsprecherseite des Roboters. Die Stifte und die kurze Achse gehen in den EV3, die lange Achse in die rote Nabe des Motors.
 
-![ROBODOZ3R · 85](steps/robodoz3r-85.png)
+![ROBODOZ3R · 87](steps/robodoz3r-87.png)
 
-![ROBODOZ3R · 85a](steps/robodoz3r-85a.png)
+![ROBODOZ3R · 87a](steps/robodoz3r-87a.png)
 
-## 86 / 118
+## 88 / 121
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=48) · 36 × `53992k01:256`
 
@@ -1296,9 +1328,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Lege eine Gummikette um beide Felgen und über die zwei großen Zahnräder. Die breiten Rippen sind außen, die kleinen Zähne innen. Drehe sie einmal von Hand herum.
 
-![ROBODOZ3R · 86](steps/robodoz3r-86.png)
+![ROBODOZ3R · 88](steps/robodoz3r-88.png)
 
-## 87 / 118
+## 89 / 121
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=49) · 1 × `32140:0`
 
@@ -1310,9 +1342,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke einen 2×4-Winkelträger auf den 9L-Träger, der kurze Schenkel oben und nach hinten. Das Kreuzloch kommt auf die 3L-Achse.
 
-![ROBODOZ3R · 87](steps/robodoz3r-87.png)
+![ROBODOZ3R · 89](steps/robodoz3r-89.png)
 
-## 88 / 118
+## 90 / 121
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=50) · 1 × `2780:0` · 1 × `32009:0` · 1 × `43093:1` · 1 × `87083:72`
 
@@ -1324,9 +1356,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die rechte Stützrolle auf dem Tisch als Spiegelbild der linken. Von unten: blauer Achsstift in Loch 1, schwarzer Stift in Loch 2, dunkelgraue 4L-Achse mit Anschlag in Loch 3.
 
-![ROBODOZ3R · 88](steps/robodoz3r-88.png)
+![ROBODOZ3R · 90](steps/robodoz3r-90.png)
 
-## 89 / 118
+## 91 / 121
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=50) · 2 × `32498:0` · 1 × `3713:4`
 
@@ -1338,11 +1370,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe ein großes Zahnrad, eine rote Buchse und das letzte große Zahnrad auf. Das letzte Zahnrad schließt bündig mit der Achse ab.
 
-![ROBODOZ3R · 89](steps/robodoz3r-89.png)
+![ROBODOZ3R · 91](steps/robodoz3r-91.png)
 
-![ROBODOZ3R · 89a](steps/robodoz3r-89a.png)
+![ROBODOZ3R · 91a](steps/robodoz3r-91a.png)
 
-## 90 / 118
+## 92 / 121
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=51)
 
@@ -1354,23 +1386,23 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Roboter um. Drücke die Rolle auf die USB-Seite. Oben gehen die zwei schwarzen Stifte des Querträgers und die 3L-Achse in die Stütze. Unten gehen ihre eigenen zwei Stifte in die hinteren Löcher des EV3.
 
-![ROBODOZ3R · 90](steps/robodoz3r-90.png)
+![ROBODOZ3R · 92](steps/robodoz3r-92.png)
 
-## 91 / 118
+## 93 / 121
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=52) · 2 × `2780:0` · 1 × `40490:0`
 
-**EN** · Push black pins into holes 2 and 4 of a 9L beam. Press the beam onto the red pin and the three blue pins on the USB side.
+**EN** · Count the holes of a 9L beam from the top and push black pins into holes 2 and 4. On the USB side, press the beam onto the red pin at the top and the three blue pins below it.
 
-**NB** · Skyv svarte pinner inn i hull 2 og 4 i en 9L-bjelke. Trykk bjelken på den røde pinnen og de tre blå pinnene på USB-siden.
+**NB** · Tell hullene i en 9L-bjelke ovenfra, og skyv svarte pinner inn i hull 2 og 4. Trykk bjelken på den røde pinnen øverst og de tre blå pinnene under den på USB-siden.
 
-**RU** · Вставьте чёрные штифты в отверстия 2 и 4 балки 9L. Наденьте балку на красный штифт и три синих со стороны USB.
+**RU** · Считайте отверстия балки 9L сверху и вставьте чёрные штифты в отверстия 2 и 4. Со стороны USB наденьте балку на красный штифт вверху и три синих под ним.
 
-**DE** · Stecke schwarze Stifte in Loch 2 und 4 eines 9L-Trägers. Drücke den Träger auf der USB-Seite auf den roten Stift und die drei blauen Stifte.
+**DE** · Zähle die Löcher eines 9L-Trägers von oben und stecke schwarze Stifte in Loch 2 und 4. Drücke den Träger auf der USB-Seite auf den roten Stift oben und die drei blauen Stifte darunter.
 
-![ROBODOZ3R · 91](steps/robodoz3r-91.png)
+![ROBODOZ3R · 93](steps/robodoz3r-93.png)
 
-## 92 / 118
+## 94 / 121
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=53) · 3 × `2780:0` · 1 × `32278:0` · 1 × `6558:1`
 
@@ -1382,9 +1414,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue den rechten Kettenrahmen auf dem Tisch als Spiegelbild des linken. Stecke die Stifte von der Innenseite ein. Langer blauer Stift in Loch 2 von vorn, langes Ende zuerst. Schwarze Stifte in Loch 1, 8 und 9.
 
-![ROBODOZ3R · 92](steps/robodoz3r-92.png)
+![ROBODOZ3R · 94](steps/robodoz3r-94.png)
 
-## 93 / 118
+## 95 / 121
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=53) · 3 × `2780:0` · 2 × `32523:0`
 
@@ -1396,9 +1428,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stecke von der Außenseite schwarze Stifte in Loch 4, 13 und 15. Drücke die zwei 3L-Träger auf.
 
-![ROBODOZ3R · 93](steps/robodoz3r-93.png)
+![ROBODOZ3R · 95](steps/robodoz3r-95.png)
 
-## 94 / 118
+## 96 / 121
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=54) · 1 × `2780:0` · 1 × `32073:71` · 1 × `60483:0`
 
@@ -1410,25 +1442,25 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die zweite Brücke als Spiegelbild der ersten. Ein schwarzer Stift und eine graue 5L-Achse kommen in einen 2L-Träger und stehen auf einer Seite gleich weit heraus.
 
-![ROBODOZ3R · 94](steps/robodoz3r-94.png)
+![ROBODOZ3R · 96](steps/robodoz3r-96.png)
 
-![ROBODOZ3R · 94a](steps/robodoz3r-94a.png)
+![ROBODOZ3R · 96a](steps/robodoz3r-96a.png)
 
-## 95 / 118
+## 97 / 121
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=54) · 2 × `60483:0` · 1 × `6558:1`
 
-**EN** · Push the short end of a long blue pin into a 2L beam. Slide this beam and then the last 2L beam onto the axle.
+**EN** · Push a long blue pin into the round hole of a 2L beam, short end first. Slide this beam onto the axle, with the pin pointing away from the first 2L beam. Slide the last 2L beam onto the axle and the pin.
 
-**NB** · Skyv den korte enden av en lang blå pinne inn i en 2L-bjelke. Skyv denne bjelken og så den siste 2L-bjelken på akselen.
+**NB** · Skyv en lang blå pinne inn i det runde hullet i en 2L-bjelke med den korte enden først. Skyv denne bjelken på akselen, med pinnen pekende bort fra den første 2L-bjelken. Skyv den siste 2L-bjelken på akselen og pinnen.
 
-**RU** · Вставьте короткий конец длинного синего штифта в балку 2L. Наденьте на ось эту балку, а затем последнюю балку 2L.
+**RU** · Вставьте длинный синий штифт коротким концом в круглое отверстие балки 2L. Наденьте эту балку на ось так, чтобы штифт смотрел от первой балки 2L. Наденьте последнюю балку 2L на ось и штифт.
 
-**DE** · Stecke das kurze Ende eines langen blauen Stifts in einen 2L-Träger. Schiebe diesen Träger und dann den letzten 2L-Träger auf die Achse.
+**DE** · Stecke einen langen blauen Stift in das runde Loch eines 2L-Trägers, kurzes Ende zuerst. Schiebe diesen Träger auf die Achse, der Stift zeigt vom ersten 2L-Träger weg. Schiebe den letzten 2L-Träger auf die Achse und den Stift.
 
-![ROBODOZ3R · 95](steps/robodoz3r-95.png)
+![ROBODOZ3R · 97](steps/robodoz3r-97.png)
 
-## 96 / 118
+## 98 / 121
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=54)
 
@@ -1440,9 +1472,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stecke die Achse der Brücke in Loch 6 des 15L-Trägers und den schwarzen Stift in Loch 7, von vorn gezählt.
 
-![ROBODOZ3R · 96](steps/robodoz3r-96.png)
+![ROBODOZ3R · 98](steps/robodoz3r-98.png)
 
-## 97 / 118
+## 99 / 121
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=54) · 1 × `32123b:14` · 1 × `32209:72` · 1 × `56145:0`
 
@@ -1454,11 +1486,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Schiebe von der Innenseite die dunkelgraue Achse mit Anschlag durch Loch 3, bis der Anschlag den Träger berührt. Schiebe eine schwarze Felge und eine gelbe Halbbuchse auf. Die Achse schaut 3 mm heraus.
 
-![ROBODOZ3R · 97](steps/robodoz3r-97.png)
+![ROBODOZ3R · 99](steps/robodoz3r-99.png)
 
-![ROBODOZ3R · 97a](steps/robodoz3r-97a.png)
+![ROBODOZ3R · 99a](steps/robodoz3r-99a.png)
 
-## 98 / 118
+## 100 / 121
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=55) · 1 × `32123b:14` · 1 × `41239:0` · 1 × `55013:72` · 1 × `56145:0`
 
@@ -1470,11 +1502,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die zweite äußere Schiene als Spiegelbild der ersten. Hinter der Felge bleiben vier Löcher der Achse frei.
 
-![ROBODOZ3R · 98](steps/robodoz3r-98.png)
+![ROBODOZ3R · 100](steps/robodoz3r-100.png)
 
-![ROBODOZ3R · 98a](steps/robodoz3r-98a.png)
+![ROBODOZ3R · 100a](steps/robodoz3r-100a.png)
 
-## 99 / 118
+## 101 / 121
 
 [PDF 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=55)
 
@@ -1486,11 +1518,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke die Schiene auf die vordere Achse, die Brücke und den langen blauen Stift. Die lange Achse kommt durch Loch 14 des 15L-Trägers. Beide Felgen müssen sich leicht drehen.
 
-![ROBODOZ3R · 99](steps/robodoz3r-99.png)
+![ROBODOZ3R · 101](steps/robodoz3r-101.png)
 
-![ROBODOZ3R · 99a](steps/robodoz3r-99a.png)
+![ROBODOZ3R · 101a](steps/robodoz3r-101a.png)
 
-## 100 / 118
+## 102 / 121
 
 [PDF 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=56)
 
@@ -1502,11 +1534,11 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke den Rahmen an die USB-Seite. Die Stifte und die kurze Achse gehen in den EV3, die lange Achse in die rote Nabe des Motors.
 
-![ROBODOZ3R · 100](steps/robodoz3r-100.png)
+![ROBODOZ3R · 102](steps/robodoz3r-102.png)
 
-![ROBODOZ3R · 100a](steps/robodoz3r-100a.png)
+![ROBODOZ3R · 102a](steps/robodoz3r-102a.png)
 
-## 101 / 118
+## 103 / 121
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=57) · 36 × `53992k01:256`
 
@@ -1518,9 +1550,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Lege die zweite Kette um beide Felgen und über die zwei großen Zahnräder. Drehe sie einmal von Hand herum. Beide Ketten müssen flach auf dem Tisch liegen.
 
-![ROBODOZ3R · 101](steps/robodoz3r-101.png)
+![ROBODOZ3R · 103](steps/robodoz3r-103.png)
 
-## 102 / 118
+## 104 / 121
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=58) · 1 × `32140:0`
 
@@ -1532,9 +1564,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke den zweiten 2×4-Winkelträger auf dieser Seite auf den 9L-Träger, der kurze Schenkel oben und nach hinten.
 
-![ROBODOZ3R · 102](steps/robodoz3r-102.png)
+![ROBODOZ3R · 104](steps/robodoz3r-104.png)
 
-## 103 / 118
+## 105 / 121
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=59) · 1 × `2780:0` · 1 × `32140:0` · 1 × `43093:1` · 1 × `61070:15`
 
@@ -1546,9 +1578,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Stecke einen blauen Achsstift mit dem Kreuzende in das Kreuzloch eines 2×4-Winkelträgers. Stecke einen schwarzen Stift in das Loch daneben. Drücke eine gebogene weiße Abdeckung auf beide Stifte.
 
-![ROBODOZ3R · 103](steps/robodoz3r-103.png)
+![ROBODOZ3R · 105](steps/robodoz3r-105.png)
 
-## 104 / 118
+## 106 / 121
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=59)
 
@@ -1560,9 +1592,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drücke den Winkelträger auf der USB-Seite auf den oberen schwarzen Stift und den blauen Stift darunter. Der kurze Schenkel zeigt nach unten, die Abdeckung liegt hinter dem 9L-Träger.
 
-![ROBODOZ3R · 104](steps/robodoz3r-104.png)
+![ROBODOZ3R · 106](steps/robodoz3r-106.png)
 
-## 105 / 118
+## 107 / 121
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=60) · 1 × `2780:0` · 1 × `32140:0` · 1 × `43093:1` · 1 × `61071:15`
 
@@ -1574,9 +1606,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Baue die zweite Abdeckung als Spiegelbild der ersten.
 
-![ROBODOZ3R · 105](steps/robodoz3r-105.png)
+![ROBODOZ3R · 107](steps/robodoz3r-107.png)
 
-## 106 / 118
+## 108 / 121
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=60)
 
@@ -1588,9 +1620,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Roboter um. Drücke den Winkelträger auf der Lautsprecherseite auf die gleichen zwei Stifte.
 
-![ROBODOZ3R · 106](steps/robodoz3r-106.png)
+![ROBODOZ3R · 108](steps/robodoz3r-108.png)
 
-## 107 / 118
+## 109 / 121
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=61) · 2 × `41669:4`
 
@@ -1602,43 +1634,59 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe die Rückseite des Roboters zu dir. Drücke auf jeder Seite des Fahrerhauses einen roten Zahn auf den blauen Achsstift. Die Spitze zeigt nach vorn, die glatte Seite nach außen.
 
-![ROBODOZ3R · 107](steps/robodoz3r-107.png)
+![ROBODOZ3R · 109](steps/robodoz3r-109.png)
 
-## 108 / 118
+## 110 / 121
 
 [PDF 62–63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=62) · 1 × `72156:15`
 
-**EN** · Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures. The first shows B to the right motor and C to the left motor. The second shows A to the blade motor, 1 to the touch sensor and 4 to the infrared sensor. No cable may touch the blade links or the tracks. Original building instructions by Mark Crosbie and Philippe “Philo” Hurbain.
+**EN** · Turn the robot around: your ROBODOZ3R is ready, with the remote control beside it. Compare the cables with the small pictures: B and C in the first, A, 1 and 4 in the second. No cable may touch the blade links or the tracks. Original building instructions by Mark Crosbie and Philippe “Philo” Hurbain.
 
-**NB** · Snu roboten: ROBODOZ3R er ferdig, med fjernkontrollen ved siden av. Sammenlign kablene med de små bildene. Det første viser B til høyre motor og C til venstre motor. Det andre viser A til skjærmotoren, 1 til trykksensoren og 4 til IR-sensoren. Ingen kabel må ta borti skjærstengene eller beltene. Original byggeveiledning av Mark Crosbie og Philippe «Philo» Hurbain.
+**NB** · Snu roboten: ROBODOZ3R er ferdig, med fjernkontrollen ved siden av. Sammenlign kablene med de små bildene: B og C i det første, A, 1 og 4 i det andre. Ingen kabel må ta borti skjærstengene eller beltene. Original byggeveiledning av Mark Crosbie og Philippe «Philo» Hurbain.
 
-**RU** · Поверните робота: ROBODOZ3R готов, пульт лежит рядом. Сравните кабели с маленькими рисунками. На первом B идёт к правому мотору, C к левому. На втором A идёт к мотору отвала, 1 к датчику касания, 4 к ИК-датчику. Кабели не должны касаться тяг отвала и гусениц. Оригинальная инструкция: Mark Crosbie и Philippe «Philo» Hurbain.
+**RU** · Поверните робота: ROBODOZ3R готов, пульт лежит рядом. Сравните кабели с маленькими рисунками: B и C на первом, A, 1 и 4 на втором. Кабели не должны касаться тяг отвала и гусениц. Оригинальная инструкция: Mark Crosbie и Philippe «Philo» Hurbain.
 
-**DE** · Drehe den Roboter um: Dein ROBODOZ3R ist fertig, die Fernbedienung liegt daneben. Vergleiche die Kabel mit den kleinen Bildern. Das erste zeigt B zum rechten und C zum linken Motor. Das zweite zeigt A zum Schildmotor, 1 zum Berührungssensor und 4 zum Infrarotsensor. Kein Kabel darf die Schildstangen oder die Ketten berühren. Originalbauanleitung von Mark Crosbie und Philippe „Philo“ Hurbain.
+**DE** · Drehe den Roboter um: Dein ROBODOZ3R ist fertig, die Fernbedienung liegt daneben. Vergleiche die Kabel mit den kleinen Bildern: B und C im ersten, A, 1 und 4 im zweiten. Kein Kabel darf die Schildstangen oder die Ketten berühren. Originalbauanleitung von Mark Crosbie und Philippe „Philo“ Hurbain.
 
-![ROBODOZ3R · 108](steps/robodoz3r-108.png)
+![ROBODOZ3R · 110](steps/robodoz3r-110.png)
 
-![ROBODOZ3R · 108a](steps/robodoz3r-108a.png)
+![ROBODOZ3R · 110a](steps/robodoz3r-110a.png)
 
-![ROBODOZ3R · 108b](steps/robodoz3r-108b.png)
+![ROBODOZ3R · 110b](steps/robodoz3r-110b.png)
 
-## 109 / 118
+## 111 / 121
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
-**EN** · Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3. Unplug cables A, B and C at the front and cable 4 at the back. Draw B and C out to the back.
+**EN** · Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3. Unplug cables A, B and C from the front of the EV3 and cable 4 from the infrared sensor.
 
-**NB** · Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten. Slå av EV3. Trekk ut kabel A, B og C foran og kabel 4 bak. Dra B og C ut bakover.
+**NB** · Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten. Slå av EV3. Trekk ut kabel A, B og C foran på EV3 og kabel 4 fra IR-sensoren.
 
-**RU** · Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе. Выключите EV3. Отсоедините спереди кабели A, B и C, а сзади кабель 4. Вытяните B и C назад.
+**RU** · Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе. Выключите EV3. Отсоедините кабели A, B и C спереди от EV3 и кабель 4 от ИК-датчика.
 
-**DE** · Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen. Schalte den EV3 aus. Ziehe vorn die Kabel A, B und C und hinten das Kabel 4 ab. Ziehe B und C nach hinten heraus.
+**DE** · Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen. Schalte den EV3 aus. Ziehe die Kabel A, B und C vorn aus dem EV3 und Kabel 4 aus dem Infrarotsensor.
 
-![ROBODOZ3R · 109](steps/robodoz3r-109.png)
+![ROBODOZ3R · 111](steps/robodoz3r-111.png)
 
-![ROBODOZ3R · 109a](steps/robodoz3r-109a.png)
+![ROBODOZ3R · 111a](steps/robodoz3r-111a.png)
 
-## 110 / 118
+![ROBODOZ3R · 111b](steps/robodoz3r-111b.png)
+
+## 112 / 121
+
+[PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
+
+**EN** · Turn the back of the robot to you. Pull the loose ends of cables B and C out to the back over the red beam, one after the other. Leave them hanging from the large motors.
+
+**NB** · Snu baksiden av roboten mot deg. Trekk de løse endene av kabel B og C ut bakover over den røde bjelken, én om gangen. La dem henge i de store motorene.
+
+**RU** · Поверните робота задней стороной к себе. Вытяните свободные концы кабелей B и C назад над красной балкой, один за другим. Они остаются висеть на больших моторах.
+
+**DE** · Drehe die Rückseite des Roboters zu dir. Ziehe die losen Enden der Kabel B und C nacheinander über den roten Träger nach hinten heraus. Lass sie an den großen Motoren hängen.
+
+![ROBODOZ3R · 112](steps/robodoz3r-112.png)
+
+## 113 / 121
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
@@ -1650,9 +1698,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Ziehe auf der Lautsprecherseite die weiße Abdeckung, den 9L-Träger und den Winkelträger in einem Stück ab. Die Kette bleibt dran.
 
-![ROBODOZ3R · 110](steps/robodoz3r-110.png)
+![ROBODOZ3R · 113](steps/robodoz3r-113.png)
 
-## 111 / 118
+## 114 / 121
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
@@ -1664,9 +1712,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Drehe den Roboter um. Ziehe das gleiche Stück auf der USB-Seite ab.
 
-![ROBODOZ3R · 111](steps/robodoz3r-111.png)
+![ROBODOZ3R · 114](steps/robodoz3r-114.png)
 
-## 112 / 118
+## 115 / 121
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
@@ -1678,9 +1726,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Nimm auf dieser Seite die Gummikette von den Rädern.
 
-![ROBODOZ3R · 112](steps/robodoz3r-112.png)
+![ROBODOZ3R · 115](steps/robodoz3r-115.png)
 
-## 113 / 118
+## 116 / 121
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
@@ -1692,9 +1740,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Ziehe die Rollenstütze seitlich heraus.
 
-![ROBODOZ3R · 113](steps/robodoz3r-113.png)
+![ROBODOZ3R · 116](steps/robodoz3r-116.png)
 
-## 114 / 118
+## 117 / 121
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
@@ -1706,9 +1754,9 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Ziehe den roten Träger über dem EV3 um ein Loch zur USB-Seite. Seine zwei schwarzen Stifte müssen aus der Rollenstütze auf der Lautsprecherseite kommen.
 
-![ROBODOZ3R · 114](steps/robodoz3r-114.png)
+![ROBODOZ3R · 117](steps/robodoz3r-117.png)
 
-## 115 / 118
+## 118 / 121
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
 
@@ -1720,49 +1768,49 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 **DE** · Löse auf jeder Seite das obere Ende der schwarzen Stange von der Kugel. Ziehe es nach außen und lass die Stange herunterhängen.
 
-![ROBODOZ3R · 115](steps/robodoz3r-115.png)
-
-## 116 / 118
-
-[PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
-
-**EN** · Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3. The blade, the drive unit and the tracks stay where they are.
-
-**NB** · Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3. Skjæret, drivenheten og beltene blir der de er.
-
-**RU** · Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх. Отвал, привод и гусеницы остаются на месте.
-
-**DE** · Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab. Schild, Antriebseinheit und Ketten bleiben, wo sie sind.
-
-![ROBODOZ3R · 116](steps/robodoz3r-116.png)
-
-## 117 / 118
-
-[PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
-
-**EN** · Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
-
-**NB** · Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
-
-**RU** · Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
-
-**DE** · Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
-
-![ROBODOZ3R · 117](steps/robodoz3r-117.png)
-
-## 118 / 118
-
-[PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
-
-**EN** · Put everything back in reverse order, from step 116 to step 109. Start with the cab: it goes onto the four black pins at the corners. Compare the cables with step 108.
-
-**NB** · Sett alt på plass igjen i omvendt rekkefølge, fra trinn 116 til trinn 109. Begynn med førerhuset: Det skal ned på de fire svarte pinnene i hjørnene. Sammenlign kablene med trinn 108.
-
-**RU** · Соберите всё в обратном порядке, от шага 116 до шага 109. Начните с кабины: она надевается на четыре чёрных штифта по углам. Сверьте кабели с шагом 108.
-
-**DE** · Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 116 bis Schritt 109. Beginne mit dem Fahrerhaus: Es kommt auf die vier schwarzen Stifte an den Ecken. Vergleiche die Kabel mit Schritt 108.
-
 ![ROBODOZ3R · 118](steps/robodoz3r-118.png)
+
+## 119 / 121
+
+[PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
+
+**EN** · Hold the cab below the lift motor and hold the red beam with it. Lift both straight up off the EV3, with cable A. The blade, the drive unit and the tracks stay where they are.
+
+**NB** · Hold førerhuset under løftemotoren, og hold den røde bjelken sammen med det. Løft begge rett opp fra EV3, sammen med kabel A. Skjæret, drivenheten og beltene blir der de er.
+
+**RU** · Возьмите кабину под подъёмным мотором вместе с красной балкой. Снимите их с EV3 прямо вверх вместе с кабелем A. Отвал, привод и гусеницы остаются на месте.
+
+**DE** · Fasse das Fahrerhaus unter dem Hubmotor und halte den roten Träger mit fest. Hebe beides gerade nach oben vom EV3 ab, zusammen mit Kabel A. Schild, Antriebseinheit und Ketten bleiben, wo sie sind.
+
+![ROBODOZ3R · 119](steps/robodoz3r-119.png)
+
+## 120 / 121
+
+[PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
+
+**EN** · Now the battery lid is free. Press its two tabs on the speaker side and lift it off. Put in six new AA batteries, or the rechargeable battery, and close it.
+
+**NB** · Nå er batterilokket fritt. Trykk inn de to tappene på høyttalersiden, og løft det av. Sett i seks nye AA-batterier eller det oppladbare batteriet, og lukk igjen.
+
+**RU** · Теперь крышка батарейного отсека свободна. Нажмите на две её защёлки со стороны динамика и снимите её. Вставьте шесть новых батареек AA или аккумулятор и закройте отсек.
+
+**DE** · Jetzt ist der Batteriedeckel frei. Drücke seine zwei Laschen auf der Lautsprecherseite und nimm ihn ab. Setze sechs neue AA-Batterien oder den Akku ein und schließe das Fach.
+
+![ROBODOZ3R · 120](steps/robodoz3r-120.png)
+
+## 121 / 121
+
+[PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=63)
+
+**EN** · Put everything back in reverse order, from step 119 to step 111. Start with the cab: it goes onto the four black pins at the corners. Compare the cables with step 110.
+
+**NB** · Sett alt på plass igjen i omvendt rekkefølge, fra trinn 119 til trinn 111. Begynn med førerhuset: Det skal ned på de fire svarte pinnene i hjørnene. Sammenlign kablene med trinn 110.
+
+**RU** · Соберите всё в обратном порядке, от шага 119 до шага 111. Начните с кабины: она надевается на четыре чёрных штифта по углам. Сверьте кабели с шагом 110.
+
+**DE** · Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 119 bis Schritt 111. Beginne mit dem Fahrerhaus: Es kommt auf die vier schwarzen Stifte an den Ecken. Vergleiche die Kabel mit Schritt 110.
+
+![ROBODOZ3R · 121](steps/robodoz3r-121.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 

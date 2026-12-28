@@ -121,7 +121,7 @@ def generate(robot, tmp, library, check, draft=None, only=()):
     joints = Library(library / "ldraw-library.zip") if library and (pulls or sections or leads) else None
     if leads and joints:
         import cables as wiring  # Needs Open3D, like holes.
-        leads = wiring.Leads(joints, leads)
+        leads = wiring.Leads(joints, leads, pulls, poses)
     notice = source.get("COPYRIGHT_NOTICE")
     credit = notice or "Design rights retained by the original designer. LEGO instructions (c) The LEGO Group."
     if site:
@@ -214,12 +214,13 @@ def generate(robot, tmp, library, check, draft=None, only=()):
                          math.dist(offset(shown[a],shown[b]),offset(parts[a-1],parts[b-1])) > .1)
         cords = leads.picture(n, dict(zip(order,rows)), n in off, view) if leads and joints and wired else []
         for _,row,new,*_ in cords:
-            (vivid if new else faint).append(row)
+            (vivid if new or not prior else faint).append(row)
         plugged[name] = [(n,lead,k) for lead,_,_,lines,*_ in cords for k in range(len(lines))]
         tagged = []
         for _,_,_,lines,tags,_ in cords:
             past = sum(tag[2] >= 0 for tag in tagged)
-            tagged += [(*tag[:2], tag[2] if tag[2] < 0 else past+tag[2]) for tag in tags]
+            # The finished robot in full colour stays free of letters. The small pictures beside it name the ports.
+            tagged += [(*tag[:2], tag[2] if tag[2] < 0 else past+tag[2]) for tag in tags if prior or lines]
         marks = []
         # A step that takes parts off needs no marks: nothing goes into the holes.
         if joints and marked and n not in off and (not only or label in only or not draft):

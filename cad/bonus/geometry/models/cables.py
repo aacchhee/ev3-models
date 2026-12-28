@@ -7,6 +7,10 @@ Each way holds from its step on until the next one. It has
     points   control points of the centreline from the device to the EV3. A loose plug sits on its end of them
     flat     {point: [x, y, z]} direction of the width there, as in ribbon.py
     level    side of the latch of a loose plug, one direction or one for each end
+    until    last step whose parts are in its way, when the later ones are still on the table
+    named    True for port letters although nothing moves, to compare the cables
+    fold     True when a part close behind a plug makes the cable turn right there, more sharply than elsewhere
+    away     True when it belongs to a unit as drawn in its first step, moved by PULL and POSE
 A picture shows a cable when it shows part #by, the device when left out. In the step where a way begins the cable has
 its full colour, plugs that go in now are pulled out with an arrow, and these or a loose one carry the port letter.
 """
@@ -28,6 +32,7 @@ OUT = 46  # How far a plug is pulled out, in LDU.
 TIP = -19  # Local Z of the front of a plug.
 MOUTH = -2  # Where the front of the socket is on a seated plug.
 ENDS = "device", "brick"
+FOLD = 2.2  # Least bend over the flat of a cable that folds behind its plug, in mm. Elsewhere it is 3.5.
 TWIST = 5  # Degrees that a cable may turn about itself in 1 mm.
 
 
@@ -55,8 +60,9 @@ def frame(row):
 
 
 class Leads:
-    def __init__(self, library, table):
+    def __init__(self, library, table, pulls=None, poses=None):
         self.library, self.table = library, table
+        self.pulls, self.poses = pulls or {}, poses or {}
         self.shapes = {}  # LDraw lines of every different cable, for the renderer.
 
     @cache
@@ -91,7 +97,7 @@ class Leads:
             else:
                 pose = ribbon.loose(line, up)
             plugs.append(pose @ shifted(away))
-        return *ribbon.cable(points, *plugs, way.get("flat", {})), plugs
+        return *ribbon.cable(points, *plugs, way.get("flat", {}), 2 if way.get("fold") else 6), plugs
 
     def shape(self, rings, plugs):
         lines = [*ribbon.quads(rings), *(
@@ -118,8 +124,10 @@ class Leads:
                 continue
             old = self.way(name, n-1)[0] if new and n > 1 else None
             before = old["ends"] if old else ""
-            if off and new:
-                way, going = old, [end for end in ENDS if end in before and end not in way["ends"]]
+            if old and old.get("away") and before == way["ends"]:
+                new = False  # Its unit has only slid into place.
+            if off and new and (going := [end for end in ENDS if end in before and end not in way["ends"]]):
+                way = old | {"named": False}
             else:
                 going = [end for end in ENDS if new and end in way["ends"] and end not in before]
             if any(end in way["ends"] and lead[end] not in rows for end in ENDS):
@@ -134,12 +142,12 @@ class Leads:
             moved, tags = [end for end in ENDS if end in going], []
             for end, pose in zip(ENDS, plugs) if new else ():
                 if end not in going:
-                    if end == "device" or end in way["ends"]:
+                    if not way.get("named") and (end == "device" or end in way["ends"]):
                         continue
                     if eye is not None:
                         if others is None:
                             others = ribbon.scene([self.solid(row) for row in rows.values() if row[0]+".dat" not in self.shapes])
-                        if not ribbon.seen(others, pose[:3, 3], eye):
+                        if not ribbon.seen(others, pose[:3, 3]+18*pose[:3, 2], eye):
                             continue
                 tags.append((name, tuple((pose[:3, 3]+30*pose[:3, 2]).tolist()), moved.index(end) if end in going else -1))
             row = [self.shape(rings, plugs), 0, [0, 0, 0], [1, 0, 0, 0, 1, 0, 0, 0, 1]]
@@ -151,6 +159,21 @@ class Leads:
         for name, lead in self.table.items():
             for (first, way), after in zip(lead["ways"], [*(step for step, _ in lead["ways"][1:]), last+1]):
                 yield name, way, first, after-1
+
+    def placed(self, parts, way, step):
+        """The parts as a way finds them: in their seats, or as drawn in this step."""
+        if not way.get("away"):
+            return parts
+        found = []
+        for i, (since, (pid, col, at, turn)) in enumerate(parts, 1):
+            for ids, move in self.poses.get(f"{step:02}", []):
+                if i in ids:
+                    at, turn = move(at, turn)
+            for ids, shift in self.pulls.get(f"{step:02}", []):
+                if i in ids:
+                    at = [a+b for a, b in zip(at, shift)]
+            found.append((since, [pid, col, at, turn]))
+        return found
 
     def solid(self, row):
         return self.library.triangles(row[0]+".dat") @ np.reshape(row[3], (3, 3)).T + row[2]
@@ -182,17 +205,19 @@ class Leads:
         """
         faults = []
         drawn = {}
-        rows = {i: row for i, (_, row) in enumerate(parts, 1)}
         spans = list(self.spans(last))
         for k, (name, way, first, final) in enumerate(spans):
-            here = self.around(parts, name, first, final, gone, sweep)
+            now = self.placed(parts, way, first)
+            rows = {i: row for i, (_, row) in enumerate(now, 1)}
+            here = self.around(now, name, first, way.get("until", final), gone, sweep)
             centres, rings, plugs = self.curve(name, way, rows)
             length, flat, edge = ribbon.bends(centres, rings)
+            rest = ribbon.bends(centres[15:-15], rings[15:-15])[1] if way.get("fold") else flat
             free, twist = ribbon.gap(ribbon.scene(here), rings), ribbon.twist(centres, rings)
             text = (f"cable {name} from step {first}: {length:.1f} of {self.table[name]['cm']} cm, bends {flat:.1f} mm over "
                     f"the flat and {edge:.1f} mm on edge, twist {twist:.1f}° per mm, {free:.1f} mm from the parts")
             print(" ", text)
-            if length > self.table[name]["cm"] or flat < 3.5 or edge < 8 or twist > TWIST or free <= .5:
+            if length > self.table[name]["cm"] or flat < (FOLD if way.get("fold") else 3.5) or rest < 3.5 or edge < 8 or twist > TWIST or free <= .5:
                 faults.append(text)
             drawn[k] = rings, ribbon.scene(self.triangles(rings, plugs))
             for j in range(k):

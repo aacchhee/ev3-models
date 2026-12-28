@@ -4,7 +4,7 @@ step,page,parts_box,holes,note
 3,4,same,same,step 4; picture turned slightly
 4,4,same,same,step 5
 5,5,same,same,step 6
-6,5,same,same,step 7; three cables as lines
+6,5,same,same,"step 7; three cables, drawn in the way they lie in step 110"
 7,6,same,same,steps 1 and 2 joined
 8,6,two red blocks and an axle instead of one and a pin,outer hole of the blocks,"step 3; ours, see CREDITS.md"
 9,7,two red blocks and an axle instead of one and a pin,outer hole of the blocks,"step 4; ours, see CREDITS.md"
@@ -12,98 +12,100 @@ step,page,parts_box,holes,note
 11,7,same,same,step 6
 12,8,same,same,step 7; gear turned half a tooth so the teeth mesh
 13,8,same,same,step 8; cranks upright
-14,9,same,same,steps 8 and 9 joined; cable into port A
-15,10,same,same,"step 10, small yellow box; second picture from the inner side"
-16,10,same,same,step 10
-17,11,same,same,step 1
-18,11,same,same,steps 2 and 3 joined
-19,12,same,same,steps 4 and 5 joined
-20,12-13,same,same,steps 6 and 7 joined
-21,13,same,same,steps 8 and 9 joined
-22,14,same,same,steps 10 and 11 joined
-23,14,same,same,step 12
-24,15,same,same,steps 11 and 12 joined; second picture from the USB side
-25,16,same,same,"step 13, small yellow box; second picture from the inner side"
-26,16,same,same,step 13
-27,17,same,same,step 14
-28,18,a 5L beam and 2 pins instead of a 3L beam an L beam and 4 pins,one hole further out,"ours, see CREDITS.md; step 15, small yellow box; second picture from the inner side"
-29,18,same,same,step 15
-30,19,same,same,steps 1 and 2 joined
-31,19,same,same,step 3
-32,20,same,same,step 4
-33,20,same,same,steps 5 and 6 joined
-34,21,same,same,step 7
-35,21,same,same,steps 8 and 9 joined
-36,22,same,same,step 10
-37,22,same,same,step 11
-38,23-24,same,same,steps 16 and 17 joined; cable into port 4
-39,25,a 5L beam and 2 pins instead of a 3L beam an L beam and 4 pins,one hole further out,"ours, see CREDITS.md; step 18, small yellow box; second picture from the inner side"
-40,25,same,same,step 18
-41,26,same,same,step 1
-42,26,same,same,"step 2, small yellow box"
-43,26,same,same,step 2
-44,27,same,same,steps 3 and 4 joined
-45,28,same,same,step 5
-46,28,same,same,"step 6, small yellow box"
-47,28,same,same,step 6
-48,29,same,same,step 7; camera higher
-49,29,same,same,step 8
-50,30,same,same,steps 19 and 20 joined; hood lowered from above
-51,31,same,same,steps 1 and 2 joined
-52,31,same,same,steps 3 and 4 joined; picture turned slightly
-53,32,same,same,step 21
-54,33,same,same,steps 1 to 3 joined
-55,34,same,same,step 4
-56,34,part of the box,same,"step 5, small yellow box, pictures 1 and 2"
-57,34,part of the box,same,"step 5, small yellow box, picture 3"
-58,34,part of the box,same,"step 5, small yellow box, pictures 4 and 5"
-59,34,same,same,step 5
-60,35,same,same,step 22; seen more from the USB side so that the holes show
-61,35,same,same,"step 23; cable into port 1, cables B and C over the red beam"
-62,36,same,same,steps 1 and 2 joined
-63,36,same,same,step 3
-64,37,same,same,step 4
-65,37-38,same,same,steps 5 and 6 joined
-66,38,same,same,step 7
-67,39,same,same,steps 8 and 9 joined; camera higher
-68,40,part of the box,same,"step 10, small yellow box, pictures 1 and 2"
-69,40,part of the box,same,"step 10, small yellow box, pictures 3 and 4"
-70,40,same,same,step 10
-71,41,same,same,step 11
-72,41,one 3L axle less,same,step 12; the second axle follows in step 75
-73,42,same,same,"cable drawing beside step 24 with C, B and 1; cable 4 is in since step 38"
-74,42,same,same,step 24
-75,42,one 3L axle of page 41,same,step 24; the second axle goes in from outside before the robot is turned
-76,43,same,same,step 25
-77,44,same,same,step 1
-78,44,same,same,steps 2 and 3 joined
-79,45,part of the box,same,"step 4, small yellow box, first beam with pin and axle"
-80,45,part of the box,same,"step 4, small yellow box, the other two beams"
-81,45,same,same,step 4
-82,45,same,same,steps 5 and 6 joined
-83,46,same,same,"step 7, small yellow box"
-84,46,same,same,steps 7 and 8 joined
-85,47,same,same,step 26
-86,48,one belt,same,step 27; belt drawn as 36 treads; seen from the side
-87,49,same,same,step 28
-88,50,same,same,steps 1 and 2 joined
-89,50,same,same,steps 3 to 5 joined; picture turned slightly
-90,51,same,same,step 29
-91,52,same,same,step 30
-92,53,same,same,step 1
-93,53,same,same,steps 2 and 3 joined
-94,54,part of the box,same,"step 4, small yellow box, first beam with pin and axle"
-95,54,part of the box,same,"step 4, small yellow box, the other two beams"
-96,54,same,same,step 4
-97,54,same,same,steps 5 and 6 joined
-98,55,same,same,"step 7, small yellow box"
-99,55,same,same,steps 7 and 8 joined
-100,56,same,same,step 31
-101,57,one belt,same,step 32; belt drawn as 36 treads; seen from the side
-102,58,same,same,step 33
-103,59,same,same,"step 34, small yellow box; camera higher"
-104,59,same,same,step 34; camera higher
-105,60,same,same,"step 35, small yellow box; camera higher"
-106,60,same,same,"step 35; seen from the front left so that the arrow shows, camera higher"
-107,61,same,same,step 36
-108,62-63,same,same,step 37; the cable sheet of page 63 as two pictures
+14,9,same,same,"steps 8 and 9 joined, the motor"
+15,9,same,same,"step 9, the cable from port A into the lift motor"
+16,10,same,same,"step 10, small yellow box; second picture from the inner side"
+17,10,same,same,step 10
+18,11,same,same,step 1
+19,11,same,same,steps 2 and 3 joined
+20,12,same,same,steps 4 and 5 joined
+21,12-13,same,same,steps 6 and 7 joined
+22,13,same,same,steps 8 and 9 joined
+23,14,same,same,steps 10 and 11 joined
+24,14,same,same,step 12
+25,15,same,same,steps 11 and 12 joined; second picture from the USB side
+26,16,same,same,"step 13, small yellow box; second picture from the inner side"
+27,16,same,same,step 13
+28,17,same,same,step 14
+29,18,a 5L beam and 2 pins instead of a 3L beam an L beam and 4 pins,one hole further out,"ours, see CREDITS.md; step 15, small yellow box; second picture from the inner side"
+30,18,same,same,step 15
+31,19,same,same,steps 1 and 2 joined
+32,19,same,same,step 3
+33,20,same,same,step 4
+34,20,same,same,steps 5 and 6 joined
+35,21,same,same,step 7
+36,21,same,same,steps 8 and 9 joined
+37,22,same,same,step 10
+38,22,same,same,step 11
+39,23,same,same,step 16
+40,24,same,same,"step 17, the cable from the infrared sensor to port 4"
+41,25,a 5L beam and 2 pins instead of a 3L beam an L beam and 4 pins,one hole further out,"ours, see CREDITS.md; step 18, small yellow box; second picture from the inner side"
+42,25,same,same,step 18
+43,26,same,same,step 1
+44,26,same,same,"step 2, small yellow box"
+45,26,same,same,step 2
+46,27,same,same,steps 3 and 4 joined
+47,28,same,same,step 5
+48,28,same,same,"step 6, small yellow box"
+49,28,same,same,step 6
+50,29,same,same,step 7; camera higher
+51,29,same,same,step 8
+52,30,same,same,steps 19 and 20 joined; hood lowered from above
+53,31,same,same,steps 1 and 2 joined
+54,31,same,same,steps 3 and 4 joined; picture turned slightly
+55,32,same,same,step 21
+56,33,same,same,steps 1 to 3 joined
+57,34,same,same,step 4
+58,34,part of the box,same,"step 5, small yellow box, pictures 1 and 2"
+59,34,part of the box,same,"step 5, small yellow box, picture 3"
+60,34,part of the box,same,"step 5, small yellow box, pictures 4 and 5"
+61,34,same,same,step 5
+62,35,same,same,step 22; seen more from the USB side so that the holes show
+63,35,same,same,"step 23; cable into port 1, cables B and C over the red beam; seen from the rear left so that port 1 shows"
+64,36,same,same,steps 1 and 2 joined
+65,36,same,same,step 3
+66,37,same,same,step 4
+67,37-38,same,same,steps 5 and 6 joined
+68,38,same,same,step 7
+69,39,same,same,steps 8 and 9 joined; camera higher
+70,40,part of the box,same,"step 10, small yellow box, pictures 1 and 2"
+71,40,part of the box,same,"step 10, small yellow box, pictures 3 and 4"
+72,40,same,same,step 10
+73,41,same,same,step 11
+74,41,one 3L axle less,same,step 12; the second axle follows in step 77
+75,42,same,same,"cable drawing beside step 24 with C, B and 1; cable 4 is in since step 40; seen from behind and from the front"
+76,42,same,same,step 24
+77,42,one 3L axle of page 41,same,step 24; the second axle goes in from outside before the robot is turned
+78,43,same,same,step 25
+79,44,same,same,step 1
+80,44,same,same,steps 2 and 3 joined
+81,45,part of the box,same,"step 4, small yellow box, first beam with pin and axle"
+82,45,part of the box,same,"step 4, small yellow box, the other two beams"
+83,45,same,same,step 4
+84,45,same,same,steps 5 and 6 joined
+85,46,same,same,"step 7, small yellow box"
+86,46,same,same,steps 7 and 8 joined
+87,47,same,same,step 26
+88,48,one belt,same,step 27; belt drawn as 36 treads; seen from the side
+89,49,same,same,step 28
+90,50,same,same,steps 1 and 2 joined
+91,50,same,same,steps 3 to 5 joined; picture turned slightly
+92,51,same,same,step 29
+93,52,same,same,step 30
+94,53,same,same,step 1
+95,53,same,same,steps 2 and 3 joined
+96,54,part of the box,same,"step 4, small yellow box, first beam with pin and axle"
+97,54,part of the box,same,"step 4, small yellow box, the other two beams"
+98,54,same,same,step 4
+99,54,same,same,steps 5 and 6 joined
+100,55,same,same,"step 7, small yellow box"
+101,55,same,same,steps 7 and 8 joined
+102,56,same,same,step 31
+103,57,one belt,same,step 32; belt drawn as 36 treads; seen from the side
+104,58,same,same,step 33
+105,59,same,same,"step 34, small yellow box; camera higher"
+106,59,same,same,step 34; camera higher
+107,60,same,same,"step 35, small yellow box; camera higher"
+108,60,same,same,"step 35; seen from the front left so that the arrow shows, camera higher"
+109,61,same,same,step 36
+110,62-63,same,same,step 37; the cable sheet of page 63 as two pictures with port letters

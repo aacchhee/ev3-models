@@ -134,3 +134,6 @@ Source · [Mark Crosbie, Philippe “Philo” Hurbain](https://www.lego.com/cdn/
 [Step 116](guide/116.webp)
 [Step 117](guide/117.webp)
 [Step 118](guide/118.webp)
+[Step 119](guide/119.webp)
+[Step 120](guide/120.webp)
+[Step 121](guide/121.webp)
