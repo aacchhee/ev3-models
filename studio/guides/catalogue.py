@@ -99,8 +99,8 @@ def catalogue():
                     raise ValueError(f"Check the fitted devices in {record}")
                 profile["fitted"] = spec["fitted"]
             cls = robot_for(profile["id"])
-            if profile["id"] in ("driving-base", "color-sorter", "gyro-boy"):
-                profile["roles"] = {str(port): name for name, port in cls.roles.items()}
+            if roles := getattr(cls, "roles", None):
+                profile["roles"] = {str(port): name for name, port in roles.items()}
                 if set(profile["roles"]) != set(profile["ports"]):
                     raise ValueError(f"Check named roles for {profile['id']}")
             if cls.chassis == "differential":

@@ -610,7 +610,7 @@ function showCredits(course) {
   const addCredit=(redrawn||hasPlates) && (mechanism || !(rover ? credit.includes('LDraw.org') : credit.includes('LDraw')));
   const redrawLabel=mechanism && info?.redrawn ? 'modelRedraw' : rover ? 'roverRedraw' : 'redraw';
   el('changes').textContent=changes+(addCredit ? ' · '+t(redrawLabel) : '');
-  const armDrawing=guide==='robot-arm';
+  const armDrawing=guide==='robot-arm' && !!info?.redrawn;
   el('drawingTerms').hidden=!armDrawing && (!info?.own || !!info.license);
   el('drawingTerms').href=armDrawing ? 'https://creativecommons.org/licenses/by-sa/4.0/'
                                      : 'https://github.com/aacchhee/ev3-models/blob/main/DRAWINGS.md';
@@ -1067,8 +1067,8 @@ function introduction(id) {
     const li=node('li','');
     const brief=node('dl','');
     for (const [field,label] of [['setup','projectSetup'],['task','projectTask'],['check','projectCheck']]) {
-      // Show only the safe planning instructions for the unloaded arm.
-      const paper=id==='robot-arm' && (key==='grasp' || key==='transfer');
+      // Show only the safe planning instructions for the unloaded arm of our own guide.
+      const paper=id==='robot-arm' && supplements[id]?.redrawn && (key==='grasp' || key==='transfer');
       const body=paper ? t(field==='setup'?'armPaper':'armPaper-'+key+'-'+field)
                        : activities[key][field][locale];
       brief.append(node('dt',t(label)),node('dd',body));
