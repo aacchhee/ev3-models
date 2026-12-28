@@ -46,7 +46,7 @@ discovery:
   options:
     - ["Set 45544 has one colour sensor (95650). Mount it on the right.", "Sett 45544 har én fargesensor (95650). Monter den til høyre.", "В наборе 45544 один датчик цвета (95650). Установите его справа.", "Set 45544 enthält einen Farbsensor (95650). Montiere ihn rechts."]
     - ["A second colour sensor for the left side is not in the set. It comes from another 45544 or a 31313.", "En fargesensor til på venstre side følger ikke med settet. Den finnes i et annet 45544 eller et 31313.", "Второй датчик цвета, для левой стороны, в набор не входит. Он есть в другом наборе 45544 или в 31313.", "Ein zweiter Farbsensor für die linke Seite liegt dem Set nicht bei. Er stammt aus einem weiteren 45544 oder einem 31313."]
-    - ["Input 1 is for touch (95648) or the left colour sensor.", "Bruk inngang 1 til trykksensoren (95648) eller venstre fargesensor.", "К входу 1 подключите датчик касания (95648) или левый датчик цвета.", "An Eingang 1 kommt der Berührungssensor (95648) oder der linke Farbsensor."]
+    - ["Port 1 is for touch (95648) or the left colour sensor.", "Bruk port 1 til trykksensoren (95648) eller venstre fargesensor.", "К порту 1 подключите датчик касания (95648) или левый датчик цвета.", "An Anschluss 1 kommt der Berührungssensor (95648) oder der linke Farbsensor."]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 discovery-dual:
@@ -101,7 +101,7 @@ endeavour:
   cables:
     - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
-    - ["For the approach exercise, connect the touch sensor (95648) to 1 and the ultrasonic sensor (95652) to 4.", "For å kjøre mot en hindring kobler du trykksensoren (95648) til 1 og ultralydsensoren (95652) til 4.", "Для подъезда к препятствию подключите датчик касания (95648) к входу 1, а ультразвуковой датчик (95652) к входу 4.", "Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor (95648) mit Eingang 1 und den Ultraschallsensor (95652) mit Eingang 4."]
+    - ["For the approach exercise, connect the touch sensor (95648) to 1 and the ultrasonic sensor (95652) to 4.", "For å kjøre mot en hindring kobler du trykksensoren (95648) til 1 og ultralydsensoren (95652) til 4.", "Для подъезда к препятствию подключите датчик касания (95648) к порту 1, а ультразвуковой датчик (95652) к порту 4.", "Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor (95648) mit Anschluss 1 und den Ultraschallsensor (95652) mit Anschluss 4."]
 enterprise:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
