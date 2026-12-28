@@ -4454,6 +4454,7 @@ wytch3:
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 97
   cover: wytch3-cover
+  actionLines: true
   chapters:
     - title: ["Frame", "Ramme", "Рама", "Rahmen"]
       steps:

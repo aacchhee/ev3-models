@@ -71,7 +71,7 @@ python "$model/generate.py" --only blades-first,95-98 --output build/wytch3-prev
 python "$model/generate.py" --images
 python "$model/generate.py" --check --bundle build/wytch3
 python "$model/check_fit.py"
-python tools/routine-check/routine.py build/wytch3/model.ldr --library build/wytch3/library.zip --sets 31313
+python tools/routine-check/routine.py build/wytch3/models/wytch3/model.ldr --library build/wytch3/library.zip --sets 31313
 python -m studio.guides.catalogue
 python tools/inventory.py --check
 python -m unittest tests.test_wytch3 tests.test_ev3lessons

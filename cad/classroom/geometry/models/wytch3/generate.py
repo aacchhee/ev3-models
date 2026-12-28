@@ -424,7 +424,7 @@ def lesson(plan, data):
     """The chapters of the online reader. It adds the redraw credit and the licence itself."""
     bylines = [text.partition('EV3Lessons.com')[0] + 'EV3Lessons.com' for text in data['credit']]
     lines = ['wytch3:', '  credit: ' + packed(bylines), '  license: ' + data['license'],
-             '  pages: 97', '  cover: ' + data['cover'], '  chapters:']
+             '  pages: 97', '  cover: ' + data['cover'], '  actionLines: true', '  chapters:']
     for i, (step, spec) in enumerate(zip(data['steps'], plan['steps'], strict=True), 1):
         if str(i) in plan['chapters']:
             lines.extend(['    - title: ' + packed(plan['chapters'][str(i)]), '      steps:'])
@@ -482,9 +482,13 @@ def manual(plan, data):
 
 
 def bundle(where, plan, data, parts):
-    """Write the model with step marks and its reader for the shared checks."""
+    """Write the parts library and the stepped model with its reader for the shared checks.
+
+    The checks look for plan.json and joint-exceptions.json beside a model in a folder called models.
+    """
     from shutil import copyfile
-    where.mkdir(exist_ok=True, parents=True)
+    model = where / 'models' / HERE.name
+    model.mkdir(exist_ok=True, parents=True)
     lines = [line for line in (HERE / 'model.ldr').read_text(encoding='utf8').splitlines()[:4]]
     steps = []
     for spec, step, raw in zip(plan['steps'], data['steps'], reader(plan, parts)['steps'], strict=True):
@@ -493,15 +497,17 @@ def bundle(where, plan, data, parts):
         for key in spec['refs']:
             lines.extend([f'0 !BRICKSTUDIO ID {key}', parts[key]])
         picture = plate(spec) + '.png'
-        copyfile(ART / picture, where / picture)
+        copyfile(ART / picture, model / picture)
         tokens = (token.split(':') for token in raw['parts'].split())
         steps.append({**step, 'parts': {name: int(n) for name, n in tokens}, 'pictures': [picture]})
     # The checks read every part from one archive. Pass this one with --library.
     copyfile(ROOT / 'ldraw/used-parts.zip', where / 'library.zip')
     with ZipFile(where / 'library.zip', 'a') as archive:
         archive.write(HERE / (BELT + '.dat'), f'ldraw/parts/{BELT}.dat')
-    (where / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
-    (where / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
+    for name in ('plan.json', 'joint-exceptions.json'):
+        copyfile(HERE / name, model / name)
+    (model / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
+    (model / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
 
 
 def main():
