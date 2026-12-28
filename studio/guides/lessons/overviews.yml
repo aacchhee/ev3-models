@@ -3,7 +3,7 @@
 # Name what only this robot has. Check every row against its model, ports and guide.
 # Difficulty, step count, sets and extra parts come from their own files.
 cor3:
-  - ["You build three tools for the front and swap them: a collector, forks and a hook.","Du bygger tre verktøy til fronten og bytter mellom dem: en samler, en gaffel og en krok.","Спереди можно менять три насадки: сборщик, вилы и крюк. Вы построите все три.","Du baust drei Werkzeuge für vorn und tauschst sie: einen Sammler, eine Gabel und einen Haken."]
+  - ["You build three tools for the front and swap them: a collector, forks and a hook.","Du bygger tre verktøy til fronten og bytter mellom dem: en samler, gafler og en krok.","Вы соберёте три насадки для передней части и будете их менять: сборщик, вилки и крюк.","Du baust drei Werkzeuge für vorn und tauschst sie: einen Sammler, Gabeln und einen Haken."]
   - ["The medium motor tips the tool down and up again through gears.","Den mellomstore motoren vipper verktøyet ned og opp igjen med tannhjul.","Средний мотор через шестерни опускает и поднимает насадку.","Der mittlere Motor kippt das Werkzeug über Zahnräder nach unten und wieder hoch."]
   - ["Up front, one sensor feels walls and another reads the floor.","Foran kjenner én sensor vegger, og en annen leser gulvet.","Спереди один датчик чувствует стены, а другой смотрит на пол.","Vorn fühlt ein Sensor Wände, ein anderer liest den Boden."]
   - ["It turns on the spot, because a steel ball holds up the back.","Den snur på stedet fordi en stålkule bærer bakenden.","Он разворачивается на месте: сзади его держит стальной шарик.","Er dreht auf der Stelle, denn hinten trägt ihn eine Stahlkugel."]
@@ -144,7 +144,7 @@ wytch3:
 droidbot-jr:
   - ["The big handle makes it easy to carry.","Det store håndtaket gjør den lett å bære.","За большую ручку его удобно носить.","Am großen Griff trägst du ihn ganz leicht."]
   - ["The colour sensor sits underneath and reads the floor, such as a line to follow.","Fargesensoren sitter på undersiden og leser gulvet, for eksempel en linje å følge.","Датчик цвета стоит снизу и смотрит на пол, например на линию, по которой можно ехать.","Der Farbsensor sitzt unten und liest den Boden, zum Beispiel eine Linie, der er folgt."]
-  - ["An infrared sensor listens to the remote control.","En infrarød sensor følger fjernkontrollen.","ИК-датчик принимает команды с пульта.","Ein Infrarotsensor hört auf die Fernbedienung."]
+  - ["An infrared sensor listens to the remote control.","En infrarød sensor lytter til fjernkontrollen.","Инфракрасный датчик принимает команды с пульта.","Ein Infrarotsensor hört auf die Fernbedienung."]
 upright-rover-core:
   - ["The EV3 stands upright, so its screen faces forward.","EV3-klossen står på høykant, så skjermen vender forover.","Блок EV3 стоит вертикально, поэтому экран смотрит вперёд.","Der EV3 steht hochkant, darum zeigt sein Bildschirm nach vorn."]
   - ["The ultrasonic sensor in the short nose measures the distance straight ahead.","Ultralydsensoren i den korte nesen måler avstanden rett fram.","Ультразвуковой датчик на коротком носу измеряет расстояние прямо перед роботом.","Der Ultraschallsensor in der kurzen Nase misst den Abstand geradeaus."]
