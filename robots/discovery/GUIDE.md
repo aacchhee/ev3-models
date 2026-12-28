@@ -12,9 +12,20 @@ One 45544 covers the base and range versions.
 Dual needs a second colour sensor (95650) from another 45544 or 31313.
 With one sensor, fit it on the right. Use input 1 for touch or the left colour sensor.
 
+## 0 · Overview
+
 - **Basic** · Connect the left drive to B and the right drive to C. Leave all other ports free.
+
+  ![Basic](../../studio/guides/lessons/cad-covers/discovery.png)
+
 - **Measures distance** · Add the ultrasonic sensor in the centre and connect it to 4.
+
+  ![Measures distance](../../studio/guides/lessons/cad-covers/discovery-range.png)
+
 - **Two colour sensors** · Face both lenses down. Connect left to 1 and right to 3. Unplug the touch sensor.
+
+  ![Two colour sensors](../../studio/guides/lessons/cad-covers/discovery-dual.png)
+
 
 - [1 · Motor frame and caster](#step-1)
 - [25 · Brick and wheels](#step-25)
@@ -749,25 +760,29 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 ### Step 77
 
-<img src="trays/touch-plug.png" alt="1× 25 cm" width="106">
+<img src="trays/touch-plug.png" alt="2× 2780, 1× 25 cm" width="212">
 
-1. Plug a 25 cm cable into the touch sensor before mounting.
+1. From the button side, push a black pin into the round opening of each grey connector.
+2. Plug a 25 cm cable into the back of the touch sensor.
+
+![Step 77](../../studio/guides/lessons/cad/discovery-77-d1.png)
 
 ![Step 77](../../studio/guides/lessons/cad/discovery-77.png)
 
 ### Step 78
 
-1. Lower both connectors into the opening in the tool frame.
-2. Line up their holes with the front bar, button forward.
-3. Guide the free plug out on the USB side.
+1. Lower the touch sensor into the opening in the tool frame, button forward.
+2. Hold both pins just behind the front bar, level with its holes.
+3. Hold cables B and C back and guide the free plug out on the USB side.
+
+![Step 78](../../studio/guides/lessons/cad/discovery-78-d1.png)
 
 ![Step 78](../../studio/guides/lessons/cad/discovery-78.png)
 
 ### Step 79
 
-<img src="trays/touch-pins.png" alt="2× 2780" width="106">
-
-1. From the front, push both black pins through the frame into the connectors.
+1. Slide the touch sensor forward. Both pins go into the front bar from behind.
+2. Stop when the pin ends are level with the front of the bar.
 
 ![Step 79](../../studio/guides/lessons/cad/discovery-79-d1.png)
 
@@ -1076,7 +1091,7 @@ With one sensor, fit it on the right. Use input 1 for touch or the left colour s
 
 ### Step 113
 
-1. Lift the EV3 straight off all six pins with spacers and any gyro attached.
+1. Lift the EV3 straight off all six pins. Its red beams and any gyro stay on it.
 2. Guide any cable in port 3 outwards, away from the case.
 3. Have a helper hold both sections on their sides, 5 cm apart, without pulling the cables.
 

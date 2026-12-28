@@ -44,7 +44,9 @@ discovery:
   base:
     - ["Core Set 45544", "Grunnsett 45544", "Базовый набор 45544", "Basis-Set 45544"]
   options:
-    - ["If you fit one colour sensor (95650), mount it on the right. Input 1 is for touch (95648) or the left colour sensor.", "Hvis du bruker én fargesensor (95650), monterer du den til høyre. Bruk inngang 1 til trykksensoren (95648) eller venstre fargesensor.", "Если датчик цвета (95650) один, установите его справа. К входу 1 подключите датчик касания (95648) или левый датчик цвета.", "Einen einzelnen Farbsensor (95650) montierst du rechts. An Eingang 1 kommt der Berührungssensor (95648) oder der linke Farbsensor."]
+    - ["Set 45544 has one colour sensor (95650). Mount it on the right.", "Sett 45544 har én fargesensor (95650). Monter den til høyre.", "В наборе 45544 один датчик цвета (95650). Установите его справа.", "Set 45544 enthält einen Farbsensor (95650). Montiere ihn rechts."]
+    - ["A second colour sensor for the left side is not in the set. It comes from another 45544 or a 31313.", "En fargesensor til på venstre side følger ikke med settet. Den finnes i et annet 45544 eller et 31313.", "Второй датчик цвета, для левой стороны, в набор не входит. Он есть в другом наборе 45544 или в 31313.", "Ein zweiter Farbsensor für die linke Seite liegt dem Set nicht bei. Er stammt aus einem weiteren 45544 oder einem 31313."]
+    - ["Input 1 is for touch (95648) or the left colour sensor.", "Bruk inngang 1 til trykksensoren (95648) eller venstre fargesensor.", "К входу 1 подключите датчик касания (95648) или левый датчик цвета.", "An Eingang 1 kommt der Berührungssensor (95648) oder der linke Farbsensor."]
   cables:
     - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
 discovery-dual:

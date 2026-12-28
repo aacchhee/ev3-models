@@ -101,7 +101,7 @@ class DiscoveryBuild(TestCase):
         self.assertEqual([s['id'] for s in steps[first:first+5]], list(names))
         self.assertEqual([s['refs'] for s in steps[first:first+5]],
                          [[54], [51], [53,52], [], [55,50]])
-        stages = self.plan['shaftStages']
+        stages = self.plan['stages']
         offset = stages['gear-shaft']['end']
         self.assertEqual(offset, stages['gear-bushes']['held'])
         self.assertEqual(offset, stages['gear-seat']['push'])
@@ -118,6 +118,46 @@ class DiscoveryBuild(TestCase):
         self.assertAlmostEqual(x(48) - 10 - (x(51) - 90), 40)
         self.assertAlmostEqual(x(51) + 90 - (x(32) + 10), 40)
 
+    def test_touch_pins_go_into_the_connectors_on_the_table(self):
+        steps = {s['id']: s for s in self.plan['steps']}
+        order = [s['id'] for s in self.plan['steps']]
+        names = ['touch-axle', 'touch-ends', 'touch-plug', 'touch', 'touch-pins', 'touch-cable']
+        self.assertEqual(order[order.index('touch-axle'):][:6], names)
+        # The collar of 2780 is thicker than a hole, so no pin may enter the bar before its connector.
+        self.assertCountEqual(steps['touch-plug']['refs'], [148, 154])
+        self.assertTrue({152, 153} <= set(steps['touch-plug']['only']))
+        unit = steps['touch']['join']
+        self.assertCountEqual(unit, [148, 149, 151, 152, 153, 154])
+        self.assertEqual(steps['touch-pins']['refs'], [])
+        stages = self.plan['stages']
+        self.assertCountEqual(stages['touch']['parts'], unit)
+        self.assertCountEqual(stages['touch-pins']['parts'], unit)
+        rest = stages['touch']['end']
+        self.assertEqual(rest, stages['touch-pins']['push'])
+        self.assertEqual(rest, self.plan['details']['touch']['offset'])
+        self.assertEqual(steps['touch']['pull'][0][1][2], rest[2])
+
+        def z(k):
+            return float(self.parts[k].split()[4])
+        # The pins must clear the front bar, 20 LDU thick and with its middle 60 LDU before that of the frame.
+        back = z(34) - 60 + 10
+        for pin in (148, 154):
+            self.assertLess(z(pin) - 20, back)
+            self.assertGreaterEqual(z(pin) - 20 + rest[2], back)
+
+    def test_covers_follow_minimum_profiles(self):
+        frames = {f.step['id']: f for f in self.frames}
+        self.assertEqual(self.plan['portraits'].keys(), self.profiles.keys())
+        for name, photo in self.plan['portraits'].items():
+            version = self.profiles[name]
+            required = set(version['ports']) - set(version['optional'])
+            parts = frames[photo['frame']].before
+            self.assertEqual(len(parts), {'discovery': 92, 'discovery-range': 99, 'discovery-dual': 106}[name])
+            routes = [self.plan['routes'][key] for key in photo['routes']]
+            self.assertCountEqual((r['port'] for r in routes), required)
+            self.assertTrue(all(r['from'] in parts for r in routes))
+            self.assertTrue((ROOT/'studio/guides/lessons/cad-covers'/(name+'.png')).is_file())
+
     def test_cable_plugs_move_with_modules(self):
         steps = {s['id']: s for s in self.plan['steps']}
         routes = self.plan['routes']
@@ -130,6 +170,10 @@ class DiscoveryBuild(TestCase):
             after = routes[lead]
             self.assertEqual(before['points'][0], [a+b for a,b in zip(after['points'][0],shift)])
             self.assertEqual((before['cm'],before['port']), (after['cm'],after['port']))
+        # The sensor slides forward with its plug.
+        rest = self.plan['stages']['touch']['end']
+        self.assertEqual(routes['touchLoose']['points'][0],
+                         [a+b for a,b in zip(routes['touch']['points'][0], rest)])
         self.assertIn('touchLoose', steps['touch-pins']['routes'])
         self.assertCountEqual(steps['check-under']['routes'], steps['check-top']['routes'])
 

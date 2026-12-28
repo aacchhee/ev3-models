@@ -131,6 +131,9 @@ def verify():
     for file, text in reader_files().items():
         if file.read_text(encoding='utf-8') != text:
             raise ValueError(f'Stale file {file}')
+    for name in plan['portraits']:
+        if not (LESSONS/'cad-covers'/(name+'.png')).is_file():
+            raise ValueError(f'Missing cover for {name}')
     files = {p.name for p in (LESSONS/'cad').glob('discovery-*.png')}
     if files != expected():
         raise ValueError(f'Stale Discovery plate set {sorted(files ^ expected())}')

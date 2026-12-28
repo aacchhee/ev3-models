@@ -21,15 +21,14 @@ from native import raster
 import discovery_service
 
 plan, lines, frames = step_plan.load(HERE)
-# A shaft already counted at the first bearing moves again when the two
-# inner bushes are in position. Draw this second insertion using the
-# same part. The common plan keeps the final transform and the tray.
+# Two groups go home in two moves. The gear shaft waits for the two inner
+# bushes, the touch sensor stops behind the front bar. Draw the second move
+# with the same parts. The common plan keeps the final transform and the tray.
 for i, frame in enumerate(frames):
-    stage_spec = plan['shaftStages'].get(frame.step['id'], {})
+    stage_spec = plan['stages'].get(frame.step['id'], {})
     if 'push' in stage_spec:
-        before = frame.before.copy()
-        before.remove(51)
-        frames[i] = replace(frame, before=before, pull=[([51], stage_spec['push'])])
+        before = [k for k in frame.before if k not in stage_spec['parts']]
+        frames[i] = replace(frame, before=before, pull=[(stage_spec['parts'], stage_spec['push'])])
 draw.raster = raster
 rows, parts = {}, {}
 for k, line in lines.items():
@@ -97,11 +96,14 @@ def stage(frame):
         return ids, sh, local, rings, frame.step['arrows']
     if name == 'lift-ev3':
         local = [joint for joint in local if ids[joint[1]] == 75 and joint[0] < split]
-    advance = plan['shaftStages'].get(frame.step['id'])
+    advance = plan['stages'].get(frame.step['id'])
     if advance:
-        local = [joint for joint in local if ids[joint[0]] != 51 or ids[joint[1]] in advance['supports']]
+        # Mark only the holes that this move reaches.
+        group = advance['parts']
+        local = [joint for joint in local
+                 if ids[joint[0]] not in group or ids[joint[1]] in [*group, *advance['supports']]]
         if 'held' in advance:
-            sh[order[51]] = advance['held']
+            sh[[order[k] for k in group]] = advance['held']
     rings = socket_marks.marks(g.lib, [rows[i] for i in ids], sh, local)
     arrows = frame.step.get('arrows', []).copy()
     # Point along each occupied axis to the nearest open mouth. Ignore the
@@ -163,8 +165,10 @@ def visibility(frame, ids, sh, joints, rings):
         receivers = {b for a,b,*_ in joints if a in shafts and np.linalg.norm(sh[a]-sh[b])>.1}
         if not any(mark not in hidden and mark.row in receivers for _,_,mark in rings):
             raise ValueError(f"No outer opening shown for {h.part}")
-    if covered:
-        raise ValueError(f"Hidden pieces {sorted(ids[keys[i]] for i in covered)}")
+    # A slid unit starts with its pins right behind the holes. The section shows where they end.
+    missed = {ids[keys[i]] for i in covered} - set(detail.get('behind', []))
+    if missed:
+        raise ValueError(f"Hidden pieces {sorted(missed)}")
     return len(hidden), len(joint_tips)
 
 

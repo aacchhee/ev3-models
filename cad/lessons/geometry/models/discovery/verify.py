@@ -1,6 +1,7 @@
 """Replay Discovery's pulls, cable routes and inventory against the fitted CAD."""
 import argparse
 from collections import Counter
+from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
 from shutil import copyfile
@@ -9,6 +10,25 @@ import sys
 from tempfile import TemporaryDirectory
 
 from generate import HERE, ROOT, LESSONS, frames, lines, plan, plate_index
+
+
+def lesson_tool(name):
+    """The lesson guides' own connections.py and pull.py. Those of the shared renderer have the same names."""
+    spec = spec_from_file_location('lesson_'+name, ROOT/'cad/lessons/geometry'/(name+'.py'))
+    module = module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_collars(pictures):
+    """A collar or stop never passes a hole. Its small overlap can stay below the limit of the sweep."""
+    library = lesson_tool('connections').Library(pictures.g.lib.zip.filename)
+    stopped = lesson_tool('pull').stopped
+    for number, frame in enumerate(pictures.frames, 1):
+        ids, shifts, *_ = pictures.stage(frame)
+        for pin, hole in stopped(library, [pictures.rows[k] for k in ids], shifts):
+            raise ValueError(f'Step {number}, the collar of placement {ids[pin]} cannot pass {ids[hole]}')
+    print(f'{len(pictures.frames)} steps, every collar stays on the side its pin comes from')
 
 
 def test_pulls(parts, np):
@@ -22,23 +42,28 @@ def test_pulls(parts, np):
         old = step.get('only', mounted).copy()
         # The knob wheel is held in position before the first part of
         # the axle stroke. Hold the axle flush while placing the bushes.
-        stage = plan['shaftStages'].get(step['id'], {})
+        # The touch sensor goes down behind the front bar, then forward.
+        stage = plan['stages'].get(step['id'], {})
         offset = stage.get('end', stage.get('held'))
+        waiting = stage.get('parts', [])
         if 'push' in stage:
-            old.remove(51)
-            cases.append((number, [51], old, np.array(stage['push']), None))
+            old = [k for k in old if k not in waiting]
+            cases.append((number, waiting, old, np.array(stage['push']), None, waiting))
         for group, shift in frame.pull:
             if np.linalg.norm(shift) and step['id'] not in ('wheels', 'other-wheel', 'caster'):
                 delta = np.array(shift) - np.array(stage.get('end', [0, 0, 0]))
-                cases.append((number, group, old.copy(), delta, offset))
+                cases.append((number, group, old.copy(), delta, offset, waiting))
             old.extend(group)
         if 'only' not in step:
             mounted.extend(step['refs']+step.get('join', []))
+    # The touch sensor may also be added after the gyro, range and colour sensors.
+    late = [k for k in parts if k not in plan['stages']['touch']['parts']]
+    cases += [(n, group, late, *way) for n, group, _, *way in cases if 149 in group and len(group) == 6]
     total = 0
     for version in ('95646c01', '95646'):
         world = World([(key, 1, version if key == 75 else name, colour, pose)
                        for key, (name, colour, pose) in parts.items()])
-        for n, group, old, shift, offset in cases:
+        for n, group, old, shift, offset, waiting in cases:
             if version == '95646' and 75 not in group:
                 old = [j for j in old if j == 75]
             if not old:
@@ -47,7 +72,7 @@ def test_pulls(parts, np):
             scene = world
             if offset is not None:
                 from vox import shiftm
-                scene = World([(key, 1, name, colour, shiftm(pose, np.array(offset)) if key == 51 else pose)
+                scene = World([(key, 1, name, colour, shiftm(pose, np.array(offset)) if key in waiting else pose)
                                for key, (name, colour, pose) in parts.items() if key in old + group])
             volume, part, obstruction, at = scene.path(group, old, shift/travel, reach=travel)
             if volume > TOL:
@@ -91,6 +116,31 @@ def test_cables(pictures, np):
                 staged.remove(name)
     if staged:
         raise ValueError(f'Unused leads: {sorted(staged)}')
+    test_touch_path(pictures, np, scene_for, fitted)
+
+
+def test_touch_path(pictures, np, scene_for, fitted):
+    """The plug behind the touch sensor on the way down, then its whole cable on the way forward."""
+    leads, parts = pictures.leads, pictures.parts
+    frame = next(f for f in frames if f.step['id'] == 'touch')
+    unit, rest = plan['stages']['touch']['parts'], np.array(plan['stages']['touch']['end'])
+    robot = dict.fromkeys(frame.before, 0)
+    samples = lesson_tool('connections').Library(pictures.g.lib.zip.filename).samples(leads.PLUG)
+    plug = pictures.g.placed(samples, leads.seated(parts[149])).astype(np.float32)
+    body = scene_for(robot)
+    height = -frame.pull[0][1][1]
+    free = min(body.compute_distance((plug + rest + [0, -h, 0]).astype(np.float32)).numpy().min()
+               for h in range(0, height+1, 5)) * .4
+    if free <= .5:
+        raise ValueError(f'The plug behind the touch sensor comes within {free:.1f} mm of the robot')
+    earlier = [leads.scene(fitted[k]) for k in ('B', 'C', 'A')]
+    for back in np.linspace(1, 0, 5):
+        offset = back * rest
+        rings, _ = leads.check(f'touch slide {back:g}', plan['routes']['touchLoose'], parts,
+                               scene_for({**robot, **dict.fromkeys(unit, offset)}), (offset, 0))
+        if min(leads.gap(view, rings) for view in earlier) <= .5:
+            raise ValueError('The touch cable meets an earlier cable')
+    print(f'Touch sensor lowered behind the front bar, its plug {free:.1f} mm clear of the robot')
 
 
 def test_gears(pictures):
@@ -122,6 +172,7 @@ def mechanics():
     import geometry
     import pictures
     geometry.init(str(pictures.g.lib.zip.filename))
+    test_collars(pictures)
     test_pulls(pictures.parts, np)
     pictures.discovery_service.check_path(pictures)
     test_gears(pictures)

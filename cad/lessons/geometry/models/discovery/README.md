@@ -29,7 +29,7 @@ python cad/step_plan.py "$d" --step fit-wheel-left --output build/discovery/whee
 Repeat `--step` for additional stable IDs or use `--step cover`. Omit it for all drawings.
 The full command updates `studio/guides/lessons/_discovery.qmd`, the Discovery entries
 in `studio/guides/cad/{plates,step-parts}.json`, and the PNGs in
-`studio/guides/lessons/{cad,cad-covers}`. It removes superseded numbered Discovery pictures.
+`studio/guides/lessons/{cad,cad-covers}`, with one cover for each version. It removes superseded numbered Discovery pictures.
 `--reader-only` updates captions, indexes and the three cable trays without rebuilding
 the 3D views. In a scratch build, `--output` selects the lessons directory and the index
 files go to its sibling `cad` directory.
@@ -64,9 +64,12 @@ Cables are listed separately. Input 1 and its 25 cm lead serve either the touch
 switch or the left colour sensor.
 
 The source pages and model establish the geometry. The guide splits busy steps,
-builds the caster as a unit, inserts the touch pins from the front, and adds
+builds the caster as a unit, fits the touch pins on the table, and adds
 separate wiring, option and check views. The former 27 steps, 23 insets and
 cover were compared with a fresh render at conversion before revising the drawings.
+
+The plan's `portraits` give each version its own cover. They name the step that
+shows its smallest build, the cables of its program and the angle.
 
 ## What the checks measure
 
@@ -86,11 +89,21 @@ cover were compared with a fresh render at conversion before revising the drawin
   Centre it by eye, with both L-beams fully seated. On the drive wheels,
   the section shows the seated position before allowing slight end play.
 - At 67 hold knob wheel 54 against angle 48. At 68 advance axle 51 to the
-  far face of the wheel. The plan's `shaftStages` keeps the axle 100 LDU
+  far face of the wheel. The plan's `stages` keep the axle 100 LDU
   short of its final position while bushes 53 and 52 go in at 69. Step 70
   pushes it through both bushes and angle 32. The renderer and insertion
   sweep use these stops. The common LDraw snapshot uses the final transform
   for each part in the tray.
+- The touch pins sit in the two grey connectors from step 77. Their centre collar
+  has a radius of 8 LDU and the holes in the front bar have 6, so they can't go in
+  from the front. At 78 the sensor comes down with the pins 21 LDU behind their
+  final place. It has about 3 LDU (1 mm) of room there between the front bar and
+  the medium motor. At 79 it slides forward by that distance. The sweep repeats both
+  moves with every other option fitted. The loops of cables B and C bow a few
+  millimetres into the way down and have to be held back by hand.
+- `verify.py` also applies the collar rule of `cad/lessons/geometry/pull.py` to every
+  drawn step. A collar that has to pass a hole overlaps it so little that the sweep
+  alone can miss it.
 - The gear check samples a 90° period in 3° increments. The cable test measures
   the flat cables as drawn, with both plugs in their sockets (`cad/keyed_leads.py`):
   length from tip to tip against the 25, 35 or 50 cm cable, bends, and the gap
@@ -130,7 +143,7 @@ frame block the AA lid. The tyres prevent pulling off the two shorter
 uprights in one straight motion. Sliding the wheels out 12 mm first leaves
 about 11 mm of axle in each motor hub. Each upright can then clear its three
 pins and slide up between the brick and the cable loops. Leave the side pins,
-red spacers and any gyro on the EV3. With a helper holding the two sections
+red beams and any gyro on the EV3. With a helper holding the two sections
 5 cm apart, there is room to release the two catches and take off the lid.
 
 The plan's `batteryMoves` and `batteryPoses` describe the displacements and

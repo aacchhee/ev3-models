@@ -409,20 +409,20 @@
 [Наденьте соединители крестовыми гнёздами на концы оси.<br>Круглые отверстия смотрят вперёд.]{lang="ru"}
 [Stecke die Kreuzlöcher auf beide Achsenden.<br>Die runden Öffnungen zeigen nach vorn.]{lang="de"}]{.step data-step="76" data-page="6"}
 
-[[Plug a 25 cm cable into the touch sensor before mounting.]{lang="en"}
-[Koble en kabel på 25 cm til trykksensoren før montering.]{lang="nb"}
-[До установки подключите к датчику касания кабель 25 см.]{lang="ru"}
-[Stecke vor der Montage ein 25 cm langes Kabel in den Berührungssensor.]{lang="de"}]{.step data-step="77" data-page="6"}
+[[From the button side, push a black pin into the round opening of each grey connector.<br>Plug a 25 cm cable into the back of the touch sensor.]{lang="en"}
+[Skyv en svart pinne inn i den runde åpningen på hver grå kobling fra siden med knappen.<br>Koble en kabel på 25 cm til baksiden av trykksensoren.]{lang="nb"}
+[Со стороны кнопки вставьте по чёрному штифту в круглое отверстие каждого серого соединителя.<br>Подключите кабель 25 см к датчику касания сзади.]{lang="ru"}
+[Schiebe von der Seite mit dem Knopf je einen schwarzen Stift in die runde Öffnung jedes grauen Verbinders.<br>Stecke ein 25 cm langes Kabel hinten in den Berührungssensor.]{lang="de"}]{.step data-step="77" data-page="6"}
 
-[[Lower both connectors into the opening in the tool frame.<br>Line up their holes with the front bar, button forward.<br>Guide the free plug out on the USB side.]{lang="en"}
-[Senk begge koblingene ned i åpningen i verktøyrammen.<br>Rett hullene inn med tverrbjelken foran, med knappen fremover.<br>Før den frie pluggen ut på USB-siden.]{lang="nb"}
-[Опустите оба соединителя в проём рамы привода инструмента.<br>Совместите отверстия с передней перекладиной, кнопкой вперёд.<br>Выведите свободный штекер со стороны USB.]{lang="ru"}
-[Senke beide Verbinder in die Öffnung des Rahmens.<br>Richte die Löcher am vorderen Steg aus, mit dem Knopf nach vorn.<br>Führe den freien Stecker auf der USB-Seite heraus.]{lang="de"}]{.step data-step="78" data-page="6"}
+[[Lower the touch sensor into the opening in the tool frame, button forward.<br>Hold both pins just behind the front bar, level with its holes.<br>Hold cables B and C back and guide the free plug out on the USB side.]{lang="en"}
+[Senk trykksensoren ned i åpningen i verktøyrammen med knappen fremover.<br>Hold begge pinnene like bak tverrbjelken foran, på høyde med hullene.<br>Hold kablene B og C unna, og før den frie pluggen ut på USB-siden.]{lang="nb"}
+[Опустите датчик касания в проём рамы привода инструмента, кнопкой вперёд.<br>Держите оба штифта сразу за передней перекладиной, напротив её отверстий.<br>Отведите кабели B и C назад и выведите свободный штекер со стороны USB.]{lang="ru"}
+[Senke den Berührungssensor in die Öffnung des Rahmens, mit dem Knopf nach vorn.<br>Halte beide Stifte direkt hinter dem vorderen Steg, auf Höhe seiner Löcher.<br>Halte die Kabel B und C zurück und führe den freien Stecker auf der USB-Seite heraus.]{lang="de"}]{.step data-step="78" data-page="6"}
 
-[[From the front, push both black pins through the frame into the connectors.]{lang="en"}
-[Skyv begge svarte pinner forfra gjennom rammen og inn i koblingene.]{lang="nb"}
-[Спереди вставьте оба чёрных штифта через раму в соединители.]{lang="ru"}
-[Schiebe von vorn beide schwarzen Stifte durch den Rahmen in die Verbinder.]{lang="de"}]{.step data-step="79" data-page="6"}
+[[Slide the touch sensor forward. Both pins go into the front bar from behind.<br>Stop when the pin ends are level with the front of the bar.]{lang="en"}
+[Skyv trykksensoren fremover. Begge pinnene går inn i tverrbjelken bakfra.<br>Stopp når endene på pinnene er i flukt med forsiden av bjelken.]{lang="nb"}
+[Сдвиньте датчик касания вперёд. Оба штифта войдут в переднюю перекладину сзади.<br>Остановитесь, когда концы штифтов сравняются с передней стороной перекладины.]{lang="ru"}
+[Schiebe den Berührungssensor nach vorn. Beide Stifte gehen von hinten in den vorderen Steg.<br>Halte an, wenn die Enden der Stifte mit der Vorderseite des Stegs abschließen.]{lang="de"}]{.step data-step="79" data-page="6"}
 
 [[Run the cable beside the brick to port 1.<br>Press the button and let it spring back.]{lang="en"}
 [Før kabelen langs klossen til port 1.<br>Trykk inn knappen og la den sprette tilbake.]{lang="nb"}
@@ -607,10 +607,10 @@
 [Выньте четыре балки вверх между блоком EV3 и петлями кабелей.<br>Положите две балки 11L у колёс, а две балки 13L у шаровой опоры.]{lang="ru"}
 [Hebe die vier Balken zwischen EV3 und Kabelschlaufen heraus.<br>Lege die beiden 11L-Balken zu den Rädern und die beiden 13L-Balken zur Kugelrolle.]{lang="de"}]{.step data-step="112" data-page="0"}
 
-[[Lift the EV3 straight off all six pins with spacers and any gyro attached.<br>Guide any cable in port 3 outwards, away from the case.<br>Have a helper hold both sections on their sides, 5 cm apart, without pulling the cables.]{lang="en"}
-[Løft EV3 rett av de seks pinnene med avstandsstykkene og eventuell gyrosensor på.<br>Før en eventuell kabel i port 3 ut fra kabinettet.<br>Be noen holde delene på siden med 5 cm mellomrom uten å stramme kablene.]{lang="nb"}
-[Снимите EV3 с шести штифтов вместе с проставками и гироскопом, если он есть.<br>Отведите кабель порта 3 от корпуса, если он подключён.<br>Попросите помощника держать части на боку в 5 см друг от друга, не натягивая кабели.]{lang="ru"}
-[Hebe den EV3 mit Abstandshaltern und gegebenenfalls Gyrosensor gerade von den sechs Stiften ab.<br>Führe ein angeschlossenes Kabel an Anschluss 3 vom Gehäuse weg.<br>Lass jemanden die Teile seitlich mit 5 cm Abstand halten, ohne die Kabel zu spannen.]{lang="de"}]{.step data-step="113" data-page="0"}
+[[Lift the EV3 straight off all six pins. Its red beams and any gyro stay on it.<br>Guide any cable in port 3 outwards, away from the case.<br>Have a helper hold both sections on their sides, 5 cm apart, without pulling the cables.]{lang="en"}
+[Løft EV3 rett av de seks pinnene. De røde bjelkene og en eventuell gyrosensor blir sittende på.<br>Før en eventuell kabel i port 3 ut fra kabinettet.<br>Be noen holde delene på siden med 5 cm mellomrom uten å stramme kablene.]{lang="nb"}
+[Снимите EV3 с шести штифтов. Красные балки и гироскоп, если он есть, остаются на блоке.<br>Отведите кабель порта 3 от корпуса, если он подключён.<br>Попросите помощника держать части на боку в 5 см друг от друга, не натягивая кабели.]{lang="ru"}
+[Hebe den EV3 gerade von allen sechs Stiften ab. Die roten Balken und ein angebauter Gyrosensor bleiben dran.<br>Führe ein angeschlossenes Kabel an Anschluss 3 vom Gehäuse weg.<br>Lass jemanden die Teile seitlich mit 5 cm Abstand halten, ohne die Kabel zu spannen.]{lang="de"}]{.step data-step="113" data-page="0"}
 
 [[Press in both catches on the speaker side and lift off the cover.<br>Fit the rechargeable battery or insert six AA batteries as marked and close the cover.<br>Refit everything in reverse order and check that the wheels spin freely.]{lang="en"}
 [Trykk inn begge låsene på høyttalersiden og løft av lokket.<br>Sett inn det oppladbare batteriet eller legg i seks AA-batterier etter merkingen og lukk lokket.<br>Sett alt tilbake i omvendt rekkefølge og sjekk at hjulene går fritt.]{lang="nb"}

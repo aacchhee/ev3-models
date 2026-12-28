@@ -45,10 +45,10 @@ def section(spec):
             ref, m = next((p,m) for p,m in g.lib.refs(name+'.dat') if p == '99617c01.dat')
             name, pose, colour, highlight = ref[:-4], pose@m, 4, True
         surface, mask = raster([(name, colour, pose, highlight)], eye, w,h,box,2)
-        if axle in (7, 143, 136) and key in (6, 8, 145, 138):
+        if axle in (7, 143, 136) and key in (6, 8, 145, 138) or (axle, key) == (148, 34):
             # The straight side view would hide the two free axle ends
-            # behind the casing. Show only each pierced lug, bounded by
-            # its real LDraw socket extent.
+            # behind the casing, and the front bar in the side of its frame.
+            # Show only each pierced lug, bounded by its real LDraw socket extent.
             ends = next(h for a,b,_,_,h in joints() if a==axle and b==key)
             x = (ends @ draw.camera(eye).T)[:,0]
             horizontal = (np.arange(mask.shape[1])+.5)/(2*scale)+box[0]
@@ -133,7 +133,8 @@ def view(frame, eye, complete=False):
     # Cables from earlier steps stay plugged in. Draw them faded like the earlier parts.
     # The battery steps move the drive cables aside and then leave them out.
     shown = step.get('routes', [])
-    kept = [] if complete or name in service or name in plan['checks'] else earlier(frame)
+    # Both drive cables were plugged into the motors before. This step plugs in their other ends.
+    kept = [] if complete or name == 'base' or name in service or name in plan['checks'] else earlier(frame)
     for k in kept:
         old.append((draw.tube(None, leads.lead(routes[k], parts)), routes[k]['colour'], np.eye(4)))
     cables = [(leads.lead(routes[k], parts, (moved.get(routes[k]['from'], 0), 0)), routes[k]['colour'])
@@ -175,7 +176,11 @@ def render(n, folder):
     extras = []
     if options := plan['comparisons'].get(name):
         variant = replace(frame, step={**step, **options, 'tags':[]})
-        extras.append(view(variant, options['eye'], complete=True)[0])
+        seated = options.get('seated', False)
+        if seated:
+            # Turn the unit round with its new parts in place.
+            variant = replace(variant, pull=[(ids, [0, 0, 0]) for ids, _ in frame.pull])
+        extras.append(view(variant, options['eye'], complete=not seated)[0])
     if name in plan['otherEyes']:
         image, obscured = view(frame, plan['otherEyes'][name])
         hidden &= obscured
@@ -197,10 +202,10 @@ def render(n, folder):
 
 
 def cover(folder):
-    """The finished robot with its cables, seen from the cover's side."""
-    last = next(f for f in frames if f.step['id'] == 'check-top')
-    if {*stage(last)[0]} != {*plan['cover']['refs']}:
-        raise ValueError('The cover and the last step show different parts')
-    image, _ = view(replace(last, step={**last.step, 'tags': []}), plan['cover']['eye'])
-    image.thumbnail((720,720), Image.LANCZOS)
-    save(image, folder/'discovery.png')
+    """Each version with just the devices and cables that its program needs."""
+    steps = {f.step['id']: f for f in frames}
+    for name, spec in plan['portraits'].items():
+        frame = steps[spec['frame']]
+        step = {**frame.step, 'routes': spec['routes'], 'tags': []}
+        image, _ = view(replace(frame, step=step), spec['eye'], complete=True)
+        save(image, folder/(name+'.png'))
