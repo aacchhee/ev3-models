@@ -648,7 +648,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 1. Mache es auf der anderen Seite genauso, mit Buchse, Halbbuchse und Achse.
 2. Prüfe, ob sich die Felgen leicht drehen.
 
-## Small wheels and medium motor · Småhjul og medium motor · Малые колёса и средний мотор · Kleine Räder und mittlerer Motor
+## Small wheels and medium motor · Småhjul og mellomstor motor · Малые колёса и средний мотор · Kleine Räder und mittlerer Motor
 
 ### 26 · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=15)
 
@@ -1746,20 +1746,20 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 2. Stecke von derselben Seite einen schwarzen Stift in das nächste Loch.
 3. Baue einen zweiten spiegelverkehrt.
 
-### 68 · [PDF 57](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=57)
+### 68 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=58)
 
 ![68 · white-l](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-l.png)
 
 **EN**
 
 1. Hold cables 3 and 4 back, so that they come out behind the bent beam.
-2. Press its two pins into the middle and bottom holes at the front of the EV3.
+2. Press its two pins into the middle and bottom holes on the side of the EV3, at the front.
 3. Press the short arm onto the two pins on the robot.
 
 **NB**
 
 1. Hold kabel 3 og 4 bakover, så de kommer ut bak den bøyde bjelken.
-2. Trykk de to pinnene inn i det midterste og nederste hullet foran på EV3.
+2. Trykk de to pinnene inn i det midterste og nederste hullet på siden av EV3, foran.
 3. Trykk den korte armen på de to pinnene på roboten.
 
 **RU**
@@ -1771,10 +1771,10 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 **DE**
 
 1. Halte Kabel 3 und 4 zurück, damit sie hinter dem geknickten Balken herauskommen.
-2. Drücke seine zwei Stifte vorn am EV3 in das mittlere und untere Loch.
+2. Drücke seine zwei Stifte vorn an der Seite des EV3 in das mittlere und untere Loch.
 3. Drücke den kurzen Arm auf die zwei Stifte am Roboter.
 
-### 69 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=58)
+### 69 · [PDF 57](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=57)
 
 ![69 · white-r](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-r.png)
 

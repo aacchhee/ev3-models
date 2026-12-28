@@ -30,8 +30,8 @@ Colours in the cable drawings tell the routes apart and the badges name the EV3 
 | --- | ---: | ---: | ---: |
 | A, 25 cm | 24.9 cm | 0.7 mm | 59 mm |
 | 1, 25 cm | 24.8 cm | 2.8 mm | 61 mm |
-| 3, 35 cm | 34.2 cm | 0.5 mm | 30 mm |
-| 4, 35 cm | 34.8 cm | 1.1 mm | 51 mm |
+| 3, 35 cm | 34.8 cm | 0.7 mm | 30 mm |
+| 4, 35 cm | 34.8 cm | 0.9 mm | 51 mm |
 | B, 25 cm | 24.8 cm | 2.8 mm | 42 mm |
 | C, 25 cm | 24.8 cm | 2.8 mm | 42 mm |
 
@@ -43,7 +43,7 @@ The checks turn the drive wheels, the rear rims and the four small wheels.
 
 [Inventory by design and colour](stock.csv). The model has 148 solid placements and six cables. All fit one 31313. The four 13L beams of the set (41239) are the four long beams at the bottom.
 
-The rechargeable battery (95656) and six AA batteries both fit. 31313 comes without the rechargeable one, so the EV3 is drawn with the cover for AA batteries. The charging plug of the rechargeable battery reaches its socket on the finished robot. For AA batteries the EV3 has to come off, as steps 80–86 show. The way out of each part was checked on the model. No battery has been tried in a real robot.
+The rechargeable battery (95656) and six AA batteries both fit. The rechargeable one is 7 mm deeper than the lid, and cables 3 and 4 run below it with at least 1.6 mm to spare. 31313 comes without the rechargeable one, so the EV3 is drawn with the cover for AA batteries. The charging plug of the rechargeable battery reaches its socket on the finished robot. For AA batteries the EV3 has to come off, as steps 80–86 show. The way out of each part was checked on the model. No battery has been tried in a real robot.
 
 ## Recipe
 

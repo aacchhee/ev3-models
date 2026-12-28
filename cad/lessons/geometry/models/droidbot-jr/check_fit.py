@@ -18,7 +18,7 @@ sys.path.append(str(ROOT / 'tools/routine-check'))
 
 import count_guide
 import leads
-from assembly import lib, placed
+from assembly import lib, placed, shift
 from connections import reference
 from flat_cable import unit
 from pull import joints
@@ -44,6 +44,11 @@ def mesh(key):
 @cache
 def vertices(key):
     return np.unique(mesh(key).reshape(-1, 3), axis=0)
+
+
+def pack():
+    """The rechargeable battery in the EV3. It is deeper than the lid for AA batteries that the model shows."""
+    return placed(lib.triangles('95656.dat'), PARTS[BRICK][1] @ shift(0, 90, 0))
 
 
 def centre(key):
@@ -216,12 +221,14 @@ def cables():
         span = np.linspace(0, 1, 11)[:, None]
         broad = [rings[:, a, None] * (1 - span) + rings[:, b, None] * span for a, b in ((8, 9), (17, 0))]
         flat = np.concatenate([rings, *broad], axis=1).reshape(-1, 3)
-        # Parts are only ever added, so the last step with this lead holds them all.
-        present = seen[name][-1].assembled
+        # All parts that are there in any step with this lead. The battery steps take some off again.
+        present = {i for frame in seen[name] for i in frame.assembled}
         # The infrared unit is still held away from the robot, with its lead.
         away = np.array(route.get('shift', (0, 0, 0)), float)
         carried = STAGE[route['first']].step.get('join', []) if away.any() else []
         body_of = {i: mesh(i) + away if i in carried else mesh(i) for i in present}
+        if BRICK in present:
+            body_of['pack'] = pack()
         gap = distance(scene(body_of.values()), flat).min()
         require(gap > .5, (name, 'Lead touches the robot', gap))
         start = STAGE[route['first']]
@@ -260,6 +267,7 @@ def cables():
         gap = distance(body[a], points[b]).min()
         require(gap > .5, (a, b, 'Leads touch', gap))
     print(len(pairs), 'pairs of leads lie clear of each other')
+    print('All leads leave room for the rechargeable battery')
     # Parts fitted later slide past the leads that are plugged in at both ends.
     # A lead with a loose end is held aside, as the steps say.
     moves = 0

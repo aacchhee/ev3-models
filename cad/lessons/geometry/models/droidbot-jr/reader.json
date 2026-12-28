@@ -1120,14 +1120,14 @@
     },
     {
       "text": [
-        "Hold cables 3 and 4 back, so that they come out behind the bent beam.\nPress its two pins into the middle and bottom holes at the front of the EV3.\nPress the short arm onto the two pins on the robot.",
-        "Hold kabel 3 og 4 bakover, så de kommer ut bak den bøyde bjelken.\nTrykk de to pinnene inn i det midterste og nederste hullet foran på EV3.\nTrykk den korte armen på de to pinnene på roboten.",
+        "Hold cables 3 and 4 back, so that they come out behind the bent beam.\nPress its two pins into the middle and bottom holes on the side of the EV3, at the front.\nPress the short arm onto the two pins on the robot.",
+        "Hold kabel 3 og 4 bakover, så de kommer ut bak den bøyde bjelken.\nTrykk de to pinnene inn i det midterste og nederste hullet på siden av EV3, foran.\nTrykk den korte armen på de to pinnene på roboten.",
         "Отведите кабели 3 и 4 назад, чтобы они выходили за изогнутой балкой.\nВставьте её два штифта в среднее и нижнее отверстия спереди на боку EV3.\nКороткое плечо наденьте на два штифта робота.",
-        "Halte Kabel 3 und 4 zurück, damit sie hinter dem geknickten Balken herauskommen.\nDrücke seine zwei Stifte vorn am EV3 in das mittlere und untere Loch.\nDrücke den kurzen Arm auf die zwei Stifte am Roboter."
+        "Halte Kabel 3 und 4 zurück, damit sie hinter dem geknickten Balken herauskommen.\nDrücke seine zwei Stifte vorn an der Seite des EV3 in das mittlere und untere Loch.\nDrücke den kurzen Arm auf die zwei Stifte am Roboter."
       ],
       "parts": {},
       "id": "white-l",
-      "page": 57,
+      "page": 58,
       "pictures": [
         "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-l.png"
       ]
@@ -1141,7 +1141,7 @@
       ],
       "parts": {},
       "id": "white-r",
-      "page": 58,
+      "page": 57,
       "pictures": [
         "../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-r.png"
       ]
