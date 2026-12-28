@@ -40,13 +40,7 @@ def render(directory, plan, rows, frames, chosen, cover):
     fast.install()
     from connections import reference
 
-    tube = draw.tube
-
-    def cable(name,points):
-        # The input 1 plug has a short exposed barrel beside the frame.
-        tip = 13 if abs(points[0][0]-57)<.1 and abs(points[0][1]-23)<.1 else 24
-        return tube(name,points,plug=tip)
-    draw.tube = cable
+    draw.tube = insets.ribbon
     draw.PAL[28] = 'a38866'
     def placement(line):
         fields = line.split()
@@ -74,9 +68,11 @@ def render(directory, plan, rows, frames, chosen, cover):
         return pull
 
     def picture(file, number, old, groups, spec):
-        cables = [plan['routes'][name] for name in spec.get('routes', [])]
+        routes = [plan['routes'][name] for name in spec.get('routes', [])]
+        # Leads already in the EV3 travel with it into the frame.
+        offset = spec['pull'][0][1] if spec.get('id') == 'tilt' else [0, 0, 0]
         opts = dict(boxparts=[parts[i][:2] for i in spec.get('refs', [])] if number else [],
-                    tags=spec.get('tags', []), cables=[(wiring.route(r)+(spec['pull'][0][1] if spec.get('id')=='tilt' else np.zeros(3)),r['colour']) for r in cables])
+                    tags=spec.get('tags', []), cables=[(wiring.Lead(r).moved(offset), r['colour']) for r in routes])
         key = spec.get('id')
         if key == 'battery':
             details.battery(file, number, parts, spec)

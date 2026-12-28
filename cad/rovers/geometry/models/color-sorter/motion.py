@@ -306,127 +306,207 @@ def trial(parts):
           f'{stop-1}° the wrong way, {min(seen):.0%} of the round end in view from behind')
 
 
-def cables(parts,plan):
-    """Sample route lengths and clearance against the fixed and moving meshes."""
+def cables(parts,plan,frames):
+    """Check the flat leads at their real length against the parts, the plugs and each other."""
+    from itertools import combinations
     from open3d.core import Tensor
     from open3d.t.geometry import RaycastingScene
+    from flat_cable import surface
+    from manual import ruler_travel
+    from insets import PLUGGED
+    import wiring
+    from wiring import AXIS, Lead
 
-    def scene(ids):
+    def scene(*meshes):
         world = RaycastingScene(nthreads=1)
-        for i in ids:
-            name,t = parts[i]
-            v = placed(g._triangles(name+'.dat').reshape(-1,3),t)
-            world.add_triangles(v.astype('float32'),np.arange(len(v),dtype='uint32').reshape(-1,3))
+        for v in meshes:
+            v = v.reshape(-1,3).astype('float32')
+            world.add_triangles(v,np.arange(len(v),dtype='uint32').reshape(-1,3))
         return world
+
+    def solids(ids):
+        return scene(*(placed(g._triangles(parts[i][0]+'.dat').reshape(-1,3),parts[i][1]) for i in ids))
+
+    def gap(world,points,shifts=((0,0,0),)):
+        """Smallest distance in mm while the points move through every shift."""
+        points = np.asarray(points,float).reshape(-1,3)
+        return .4*min(float(world.compute_distance((points+v).astype('float32'),nthreads=1).numpy().min())
+                      for v in shifts)
+
+    def crosses(world,rings):
+        """Distances have no sign. Also look for a surface between neighbouring sections."""
+        rays = np.concatenate([rings[:-1],np.diff(rings,axis=0)],axis=2).reshape(-1,6)
+        return bool((world.cast_rays(rays.astype('float32'),nthreads=1)['t_hit'].numpy()<1).any())
+
+    def outline(rings):
+        """Close each section with points across its two flat faces."""
+        t = np.linspace(0,1,6)[1:-1,None]
+        return np.concatenate([rings,*(rings[:,i,None]*(1-t)+rings[:,j,None]*t for i,j in ((8,9),(17,0)))],axis=1)
+
+    def free(lead):
+        # The first and last 8 LDU stay in the moulded housings.
+        return outline(lead.rings)[4:-4]
+
+    def sample(mesh,spacing):
+        out = []
+        for a,b,c in mesh:
+            n = max(1,int(np.ceil(max(np.linalg.norm(b-a),np.linalg.norm(c-a),np.linalg.norm(c-b))/spacing)))
+            out.extend(a+(b-a)*i/n+(c-a)*j/n for i in range(n+1) for j in range(n+1-i))
+        return np.unique(np.round(out,1),axis=0)
+
+    shell = sample(g._triangles(wiring.PLUG).reshape(-1,3,3),2)
+    latch,body = shell[shell[:,1]>9],shell[shell[:,1]<=9]
+
+    def housing(pose,points=shell):
+        return placed(points,pose)
+
+    def path(end,length):
+        return np.linspace([0,0,0],np.asarray(end,float)*length,int(abs(length))+1)
 
     fixed = [*range(33,192),*range(233,240),*range(345,388)]
     moving = [i for i in range(192,345) if i not in fixed]
-    frame, tray = scene(fixed), scene(moving)
+    frame,tray = solids(fixed),solids(moving)
+    routes = plan['routes']
+    leads = {key:Lead(spec) for key,spec in routes.items()}
+    steps = {f.step['id']:f for f in frames}
+    table = max(placed(g._triangles(parts[i][0]+'.dat').reshape(-1,3),parts[i][1])[:,1].max() for i in fixed)
+
     # Incident rays stop at the top of the sensor where the colour is read.
     ray = Tensor(np.array([[-120,-200,-286,0,1,0]],dtype='float32'))
     first = frame.cast_rays(ray,nthreads=1)
-    if fixed[int(first['geometry_ids'].numpy()[0])] != 63:
+    seen = scene(*(surface(lead.rings) for lead in leads.values())).cast_rays(ray,nthreads=1)
+    if fixed[int(first['geometry_ids'].numpy()[0])]!=63 or seen['t_hit'].numpy()[0]<first['t_hit'].numpy()[0]:
         raise ValueError('Blocked sensor lens')
-    from wiring import centreline, route
-    from scipy.spatial import cKDTree
 
-    def closest(world,ids,line,radii,ports=()):
-        res = world.compute_closest_points(line.astype('float32'),nthreads=1)
-        d = np.linalg.norm(line-res['points'].numpy(),axis=1)
-        near = set(np.asarray(ids)[res['geometry_ids'].numpy()][d<radii])
-        if near-set(ports):
-            raise ValueError(('Cable',key,near-set(ports),line[np.argmin(d-radii)]))
+    def shape(key,lead):
+        """Length from nose to nose, and the bends over the faces and across the width."""
+        stock = routes[key]['stock']*10
+        flat,edge = (.4*r.min() for r in lead.bends())
+        spare = stock-lead.millimetres
+        if not (abs(spare)<.15 if key=='feeder' else 0<spare<12) or flat<3.5 or edge<8:
+            raise ValueError(('Length or bend',key,lead.millimetres,flat,edge))
+        return flat,edge
 
-    from wiring import AXIS, DOWN, SIDE, plug
+    around = {'one-free':solids([45,46,47]),'three-free':solids([45,46,47]),'one':solids(range(33,64))}
+    for key,lead in leads.items():
+        flat,edge = shape(key,lead)
+        if key in ('three','feeder'):
+            continue
+        world = around.get(key,frame)
+        clear = gap(world,free(lead))
+        if clear<=0 or crosses(world,lead.rings[4:-4]):
+            raise ValueError(('Lead meets a part',key,clear))
+        if not key.endswith('-free') and lead.rings[:,:,1].max()>table:
+            raise ValueError(('Lead below the table',key))
+        print(f'{key}: {lead.millimetres:.1f} of {routes[key]["stock"]*10} mm, bends {flat:.1f} mm flat and '
+              f'{edge:.1f} mm on edge, {clear:.2f} mm clear')
 
-    def clearance(world, line, radii, shifts):
-        # Rotating the fully supported frame and the two leads together
-        # preserves every gap. Test the installation before the rigid turn.
-        margin = np.inf
-        for v in shifts:
-            d = world.compute_distance((line+v).astype('float32'),nthreads=1).numpy()
-            margin = min(margin,min(d-radii))
-        if margin < 0:
-            raise ValueError(('Check plug and exposed wire',margin))
-        return .4*margin
+    # Slide every plug 24 mm along its socket past the parts of that step.
+    for name,ends in PLUGGED.items():
+        key = 'touch' if name=='touch-wire' else steps[name].step['routes'][-1]
+        if name in plan['leadTrays'] and plan['leadTrays'][name][0]!=routes[key]['stock']:
+            raise ValueError(('Wrong lead in the tray',name))
+        for end in ends:
+            host = routes[key]['device'] if end else wiring.BRICK
+            pose = leads[key].plugs[end]
+            near = [i for i in steps[name].assembled if i>32 and i!=host]
+            others = [leads[k] for k in steps[name].step['routes'] if k!=key and k!=key+'-free']
+            world = scene(*(placed(g._triangles(parts[i][0]+'.dat').reshape(-1,3),parts[i][1]) for i in near),
+                          *(surface(lead.rings) for lead in others))
+            slide = gap(world,housing(pose),path(pose[:3,2],60))
+            finger = gap(world,housing(pose,latch))
+            if slide<=0 or finger<3:
+                raise ValueError(('No room for the plug',name,slide,finger))
+            print(f'{name}, part {host}: plug passes with {slide:.1f} mm, {finger:.1f} mm beside the latch')
 
-    def entry():
-        world = scene(range(33,45))
-        delta = np.array(next(s for s in plan['steps'] if s['id']=='tilt')['pull'][0][1])
-        if not np.allclose(delta, -125*AXIS):
-            raise ValueError('Follow the input 3 lead into the frame')
-        steps = np.linspace(delta,[0,0,0],126)
-        envelope = []
-        for a,(w,h,l) in plug(plan['routes']['one']):
-            # Sample the exposed shell and offset latch at most 1 LDU apart.
-            for z in range(int(l)+1):
-                for x in range(int(w)+1):
-                    for y in range(int(h)+1):
-                        if x in (0,w) or y in (0,h) or z in (0,l):
-                            envelope.append(a + z*AXIS + (x-w/2)*SIDE + (y-h/2)*DOWN)
-        shell = clearance(world,np.array(envelope),0,steps)
-        line = centreline(route(plan['routes']['one']))
-        arc = np.r_[0,np.cumsum(np.linalg.norm(np.diff(line,axis=0),axis=1))]
-        if np.max(np.linalg.norm(np.cross(line[arc<=13]-line[0],AXIS),axis=1))>.1:
-            raise ValueError('Bent input plug')
-        bend = clearance(world,line[arc>=13],3.6,steps)
-        thru = centreline(route(plan['routes']['three']))
-        free = clearance(world,thru,8,steps)
-        # Turn the loose lead around the frame edge towards the colour
-        # sensor. The unseen tail is supported by hand outside the frame.
-        path = centreline(route(plan['routes']['colour']))
-        arc = np.r_[0,np.cumsum(np.linalg.norm(np.diff(path,axis=0),axis=1))]
-        path, arc = path[arc<=157], arc[arc<=157]
-        first = path[0]+arc[:,None]*AXIS
-        turn = np.vstack([first+q*(path-first) for q in np.linspace(0,1,33)])
-        clearance(world,turn,np.tile(np.where(arc<24,8.,3.6),33),[[0,0,0]])
-        print(f'Input 1 shell and latch {shell:.2f} mm, bend {bend:.2f} mm, input 3 {free:.2f} mm clear')
+    # The free plug of lead 3 goes first. The EV3 then follows along the same axis.
+    entry = solids(range(33,45))
+    delta = np.array(steps['tilt'].pull[0][1],float)
+    if not np.allclose(delta,-125*AXIS):
+        raise ValueError('Follow the input 3 lead into the frame')
+    straight = wiring.threading(routes['three'])
+    # Follow the free plug from above the frame until its cable lies in the opening.
+    exit_ = straight.centres[-1]
+    thread = gap(entry,housing(straight.plugs[1]),
+                 [AXIS*v for v in np.arange(-190-exit_[2],-80-exit_[2])/AXIS[2]])
+    slack = gap(entry,free(straight),path(delta/125,125))
+    seat,catch = (gap(entry,np.vstack([housing(leads[k].plugs[0],points) for k in ('one','three')]),
+                      path(delta/125,125)) for points in (body,latch))
+    bend = gap(entry,free(leads['one']),path(delta/125,125))
+    hung = leads['three'].moved(delta)
+    rest = gap(entry,free(hung))
+    if min(thread,slack,seat,catch,bend,rest)<=0 or crosses(entry,hung.rings) or hung.rings[:,:,1].max()>table:
+        raise ValueError(('EV3 does not pass the frame',thread,slack,seat,catch,bend,rest))
+    print(f'Into the frame: free plug 3 {thread:.2f} mm, housings of 1 and 3 {seat:.2f} mm, their latches '
+          f'{catch:.2f} mm, first bend of 1 {bend:.2f} mm clear')
+    # Turn lead 3 round the edge of the frame towards the colour sensor. Its far end is held by hand.
+    start,stop = (outline(lead.rings)[4:78] for lead in (straight,leads['colour']))
+    turn = gap(solids([i for i in steps['colour-wire'].assembled if 32<i!=45]),np.linspace(start,stop,33))
+    if turn<=0:
+        raise ValueError(('Lead 3 catches the frame',turn))
 
-    entry()
-    static = []
-    from manual import ruler_travel
+    # Later parts arrive past the leads that are already in place.
+    order = {f.step['id']:n for n,f in enumerate(frames)}
+    present = [('one','tilt','touch-wire'),('colour','colour-wire',None),('touch','touch-wire',None),
+               ('drive','drive-wire',None)]
+    nearest = np.inf,''
+    for n,f in enumerate(frames):
+        for ids,v in f.pull:
+            here = [k for k,a,b in present if order[a]<n and (b is None or n<order[b])]
+            ids = [i for i in ids if i>32]
+            rest = [i for i in f.assembled if i>32 and i not in ids]
+            if not here or not ids or not np.any(v) or not (45 in ids or 45 in rest):
+                continue
+            size = np.linalg.norm(v)
+            sign,world = (1,solids(rest)) if 45 in ids else (-1,solids(ids))
+            for k in here:
+                clear = gap(world,free(leads[k])[::2],sign*path(np.array(v,float)/size,size)[::2])
+                nearest = min(nearest,(clear,f'{f.step["id"]} past {k}'))
+    if nearest[0]<=0:
+        raise ValueError(('A part meets a lead on its way',nearest))
+    print(f'Parts arriving later stay {nearest[0]:.2f} mm from the leads, closest {nearest[1]}')
+
     limit = ruler_travel(parts[73][1][0,3],parts[256][1][0,3])
     travel = [*range(-360,46,9),30,39.4065,limit]
-    for key,nominal in [('touch',350),('colour',250),('drive',500),('feeder',350)]:
-        minimum = float('inf')
-        for dx in (travel if key=='feeder' else [0]):
-            dy = 0
-            if dx>37:
-                radius = 15/np.sin(np.pi/10)
-                dy = -np.sqrt(radius**2-(parts[234][1][0,3]+dx-300)**2)-parts[234][1][1,3]
-            line = centreline(route(plan['routes'][key],dx,dy))
-            arc = np.r_[0,np.cumsum(np.linalg.norm(np.diff(line,axis=0),axis=1))]
-            length = arc[-1]*.4
-            plug = 13 if key=='touch' else 24
-            radii = np.where((arc<plug)|(arc>arc[-1]-plug),8.,3.6)
-            port = {'touch':121,'colour':63,'drive':117,'feeder':192}[key]
-            closest(frame,fixed,line,radii,[45,port])
-            offsets = travel if key!='feeder' else [dx]
-            shifted = np.vstack([line-[off,dy,0] for off in offsets])
-            closest(tray,moving,shifted,np.tile(radii,len(offsets)),[port])
-            for other,samples,gauge in static:
-                gap,i=cKDTree(samples).query(line)
-                if np.min(gap-radii-gauge[i])<0:
-                    raise ValueError(('Leads meet',other,key,dx))
-            v=np.diff(line,axis=0)
-            u,w=v[1:],v[:-1]
-            norm=lambda a:np.linalg.norm(a,axis=1)
-            r=norm(u)*norm(w)*norm(u+w)/np.maximum(2*norm(np.cross(u,w)),1e-12)
-            minimum=min(minimum,min(r))
-            # The input 1 corner is constrained by the white frame.
-            # Check the rest separately from this short outlet bend.
-            if minimum < (10 if key=='touch' else 30) or (
-                    key=='touch' and min(r[arc[1:-1]>40])<20):
-                raise ValueError(('Tight bend',key,dx,minimum))
-            if key=='feeder':
-                if abs(350-length)>.15:
-                    raise ValueError(('Length changed',dx,length))
-            elif nominal-length<12:
-                raise ValueError(('Cable reserve',key,length))
-            else:
-                static.append((key,line,radii))
-        print(f'{key} cable {length:.1f} mm of {nominal} mm, minimum radius {minimum*.4:.1f} mm')
-    print(f'Moving loop at {len(travel)} positions, minimum radius {minimum*.4:.1f} mm')
+
+    def climb(dx):
+        if dx<=37:
+            return 0
+        radius = 15/np.sin(np.pi/10)
+        return -np.sqrt(radius**2-(parts[234][1][0,3]+dx-300)**2)-parts[234][1][1,3]
+
+    static = {k:leads[k] for k in ('touch','colour','drive')}
+    for a,b in combinations(static,2):
+        near = gap(scene(surface(static[a].rings)),outline(static[b].rings))
+        if near<4:
+            raise ValueError(('Leads meet',a,b,near))
+    for key,lead in static.items():
+        near = gap(tray,free(lead),[[-dx,-climb(dx),0] for dx in travel])
+        if near<4:
+            raise ValueError(('The feeder meets a lead',key,near))
+    fences = scene(*(surface(lead.rings) for lead in static.values()))
+    worst = np.full(6,np.inf)
+    former = None
+    for dx in sorted(travel):
+        dy = climb(dx)
+        lead = Lead(routes['feeder'],dx,dy)
+        points = free(lead)
+        flat,edge = shape('feeder',lead)
+        if crosses(frame,lead.rings[4:-4]) or crosses(tray,lead.rings[4:-4]-[dx,dy,0]):
+            raise ValueError(('Moving loop passes through a part',dx))
+        # The ends rest in their sockets. Report the loop beyond them on its own.
+        worst = np.minimum(worst,[flat,edge,gap(frame,points),gap(tray,points,[[-dx,-dy,0]]),
+                                  gap(fences,points),min(gap(frame,points[8:-8]),gap(tray,points[8:-8],[[-dx,-dy,0]]))])
+        # The whole ribbon follows the feeder smoothly, without a sudden turn.
+        stations = lead.rings[np.linspace(0,len(lead.rings)-1,101).astype(int)]
+        if former is not None and np.linalg.norm(stations-former,axis=-1).max()>12:
+            raise ValueError(('The loop jumps',dx))
+        former = stations
+    if worst[2:].min()<=0:
+        raise ValueError(('Moving loop',worst))
+    print(f'Moving loop at {len(travel)} positions: bends {worst[0]:.1f} mm flat and {worst[1]:.1f} mm on edge, '
+          f'{worst[2:4].min():.2f} mm clear at the plugs, {worst[5]:.1f} mm beyond them, '
+          f'{worst[4]:.1f} mm from other leads')
 
 
 def roll(parts,fixed):

@@ -59,15 +59,17 @@ The model check repeats these distances, both cam directions and the view from b
 
 ## Cable clearance
 
-The drawing uses 0.4 mm per LDraw unit. The input 1 socket opens beside the light grey 5 × 7 frame from step 16. The side detail in step 22 shows the housing in pale blue, an offset latch in orange and the strain relief in dark blue. These are clearance estimates for an exposed rectangular plug 9.6 mm wide, 8 mm high and 5.2 mm long. The latch projects 2 mm above it. The actual dimensions and bend limits need checking on the classroom lead.
+The drawing uses 0.4 mm per LDraw unit. Every lead is a flat cable, 6.4 × 2.4 mm, between two keyed 933c01 plugs with an offset latch. The plugs sit in the sockets of the LDraw parts. The section and the point where the cable leaves the plug follow the moulded cable stub of 933c01. The ribbon twists along its path so that it bends over its flat faces. The path between the plugs is an estimate for a real cable. The colours in the pictures only trace the black leads.
 
-Keep both leads supported and feed the free end of cable 3 through the opening first. The EV3 then slides along the same axis. The check samples the exposed shell, latch, strain relief and wire bend throughout that motion in 0.4 mm increments. In this model the closest gaps are 0.88 mm at the rectangular plug assembly and 0.54 mm at the bend. The test also checks the straight lead through the opening and its turn towards the colour sensor. Turning the frame over with the plugs and leads supported together preserves these relative clearances. Stop and lift the EV3 out if a wire or latch touches the frame. Never squeeze a plug or kink a cable to make it fit.
+Input 1 opens beside the light grey 5 × 7 frame from step 16. The side view in step 22 shows this plug with its latch and the first bend of the lead. Feed the free plug of lead 3 through the opening first. The EV3 then slides along the same axis. The check moves both plugs and leads through that motion in 0.4 mm steps. The housings stay 4.0 mm from the frame and the first bend of lead 1 stays 2.2 mm away. The tips of both latches come within 0.4 mm of it, and the latch of plug 1 within 0.2 mm. A plug that is not fully in will touch. Stop and lift the EV3 out if a plug, latch or cable touches the frame. Never squeeze a plug or kink a cable to make it fit.
 
-| Connection | Drawn length | Nominal length | Smallest sampled bend radius |
-| --- | ---: | ---: | ---: |
-| 1 | 326.3 mm | 350 mm | 4.4 mm at the socket |
-| 3 | 220.2 mm | 250 mm | 12.2 mm |
-| D | 486.3 mm | 500 mm | 14.1 mm |
-| A | 350.0 mm | 350 mm | 14.2 mm |
+| Lead | Drawn length | Real length | Smallest bend over the flat faces | Smallest bend across the width | Smallest gap to a part |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 1 to the touch sensor | 342 mm | 350 mm | 5.3 mm at the socket | 59 mm | 2.0 mm |
+| 3 to the colour sensor | 243 mm | 250 mm | 17.5 mm | 37 mm | 2.4 mm |
+| D to the large motor | 490 mm | 500 mm | 7.6 mm | 25 mm | 4.7 mm |
+| A to the medium motor | 350 mm | 350 mm | 8.6 mm | 59 mm | 5.5 mm |
 
-The fixed leads have extra length for the real connections. A has no spare length in this estimate. Its upper loop opens and closes through 49 sampled poses. Check real cable length, stiffness, slack and balance at both ends of travel. No program runs during the manual trials in steps 234–240 and 243. Before a powered lesson verify the switch click, braking distance, free gate return and discharge with a supervisor.
+Lengths run from nose to nose of the plugs. Each plug slides 24 mm out of its socket without touching a part, with at least 7 mm of room beside its latch. The loose leads of steps 20 to 33 are drawn at their full length. Later parts pass the fitted leads with at least 1.8 mm to spare. A has no spare length in this estimate. Its loop opens and closes through 49 sampled poses and stays at least 15 mm from the other leads.
+
+Check real cable length, stiffness, slack and balance at both ends of travel. No program runs during the manual trials in steps 234–240 and 243. Before a powered lesson verify the switch click, braking distance, free gate return and discharge with a supervisor.

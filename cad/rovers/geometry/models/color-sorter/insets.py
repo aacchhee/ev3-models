@@ -4,12 +4,18 @@ from PIL import Image, ImageDraw
 
 import draw
 from details import cut, pose, place, cam_turn, held_sample
+from flat_cable import surface
 import wiring
 
 # These pictures show a small area of the partly built feeder.
 CONTEXT = {'front-post-seat','back-post-seat','chute-seat','five-shaft','outlet-shaft',
            'outlet-shaft-seat','lower-close','slider','triangles','triangles-seat',
            'top-triangles','top-triangles-seat','hinges','seat-hinges'}
+
+
+# Ends of the newest lead that click in at each wiring step. The EV3 end is 0.
+PLUGGED = {'socket-one': [0], 'socket-three': [0], 'colour-wire': [1], 'touch-wire': [1],
+           'drive-wire': [0,1], 'feeder-wire': [0,1]}
 
 
 def context(parts, frames, num):
@@ -135,35 +141,125 @@ def detail(parts, ids, eye, centre, width, scale, keep):
     return Image.fromarray(pix.astype('uint8'))
 
 
+def ribbon(name, lead, end=None, pull=0, reach=None):
+    """Give the shared renderer a flat lead with its keyed plugs, in place of a round tube.
+
+    A close-up keeps one plug, drawn back along its socket, and the first stretch of cable.
+    """
+    rings, plugs = lead.rings, lead.plugs
+    if end is not None:
+        out = pull*plugs[end][:3,2]
+        rings = (rings[:reach] if end==0 else rings[-reach:]) + out
+        plugs = [draw.g.shift(*out) @ plugs[end]]
+    # Narrow facets keep the shading even where the ribbon turns.
+    after = np.roll(rings,-1,axis=1)
+    fine = np.stack([rings+(after-rings)*i/4 for i in range(4)],axis=2).reshape(len(rings),-1,3)
+    wire = surface(fine)
+    shell,inks = draw.coloured(wiring.PLUG)
+    # Clear housings, with the short cable stub in the colour of the lead.
+    inks = np.select([inks==16,inks==0],[47,16],inks)
+    # The renderer remembers a mesh by its name, so give each one its own.
+    name = f'{name}-{len(draw.TUBE)}'
+    draw.TUBE[name+'.dat'] = (np.concatenate([wire,*(draw.g.placed(shell,m) for m in plugs)]),
+                              np.concatenate([np.full(len(wire),16),*[inks]*len(plugs)]))
+    return name
+
+
+def connector(parts, plan, name, end, view):
+    """The keyed plug in front of its socket and clicked in, seen from the side of its latch."""
+    from treads import arrow
+    spec = plan['routes'][name]
+    lead = wiring.Lead(spec)
+    axes,seat = lead.plugs[end][:3,:3],lead.plugs[end][:3,3]
+    out = axes[:,2]
+    host = spec['device'] if end else wiring.BRICK
+    # Look from the same side as the main picture.
+    side = 1 if axes[:,0] @ view > 0 else -1
+    eye = axes @ [1.15*side,1.05,1.]
+    camera = draw.camera(eye)
+    w,h,scale = 400,340,4
+    card = Image.new('RGB',(2*w,h),'white')
+    for k,pull in enumerate((60,0)):
+        corner = (camera @ (seat+out*(8+.45*pull)))[:2]-np.array([w,h])/(2*scale)
+        # Follow the cable until it has left the picture, so that no cut end shows.
+        rings = lead.rings if end==0 else lead.rings[::-1]
+        seen = ((rings+out*pull) @ camera.T)[...,:2]-corner
+        inside = ((seen>-4)&(seen<np.array([w,h])/scale+4)).all(-1).any(-1)
+        reach = len(rings) if inside.all() else int(np.argmin(inside))+2
+        items = pose(parts,[host])
+        items.append((ribbon('plug',lead,end,pull,reach),spec['colour'],np.eye(4),True))
+        pix,_ = draw.raster(items,eye,w,h,(*corner,scale),2)
+        panel = Image.fromarray(pix.astype('uint8'))
+        if pull:
+            # From just before the nose of the plug into the middle of its socket.
+            start,stop = [((camera @ (seat+out*z))[:2]-corner)*scale for z in (pull-29,1)]
+            arrow(ImageDraw.Draw(panel),*start,*(stop-start))
+        card.paste(panel,(k*w,0))
+    ink = ImageDraw.Draw(card)
+    ink.line((w,14,w,h-14),fill=(193,215,209),width=3)
+    if end==0:
+        ink.rounded_rectangle((10,10,72,72),12,fill='#'+draw.PAL[spec['colour']])
+        ink.text((41,41),spec['port'],font=draw.F(44),fill='white',anchor='mm')
+    return card
+
+
+def connectors(parts, plan, spec):
+    """A card for each end of the newest lead that is plugged in at this step."""
+    name = 'touch' if spec['id']=='touch-wire' else spec['routes'][-1]
+    return [connector(parts,plan,name,end,spec['eye']) for end in PLUGGED[spec['id']]]
+
+
+def arrange(image, cards, strip=0):
+    """Put equally large plug cards under the picture, or beside it if the page stays larger on a phone.
+
+    A strip of this height still follows underneath.
+    """
+    image = image.convert('RGB')
+    busy = (np.asarray(image)<248).any(axis=2)
+    head,gap = 140,30
+    rows,cols = (np.flatnonzero(busy[head:].any(axis=k)) for k in (1,0))
+    view = image.crop((cols[0],head+rows[0],cols[-1]+1,head+rows[-1]+1))
+    w,h = view.size
+    row = sum(c.width+gap for c in cards)-gap,max(c.height for c in cards)
+    column = max(c.width for c in cards),sum(c.height+gap for c in cards)-gap
+    under = max(w,row[0]),head+h+gap+row[1]
+    beside = w+gap+column[0],max(head+h,column[1])
+    # The drawing area of the reader is half as wide again as it is high.
+    aside = max(beside[0]/1.5,beside[1]+strip)<max(under[0]/1.5,under[1]+strip)
+    size = beside if aside else under
+    page = Image.new('RGB',(size[0]+40,size[1]+40),'white')
+    page.paste(image.crop((0,0,image.width,head)),(0,0))
+    page.paste(view,(20 if aside else 20+(size[0]-w)//2,20+head))
+    ink = ImageDraw.Draw(page)
+    x,y = (20+w+gap,20+(size[1]-column[1])//2) if aside else (20+(size[0]-row[0])//2,20+head+h+gap)
+    for card in cards:
+        left,top = (x+(column[0]-card.width)//2,y) if aside else (x,y+(row[1]-card.height)//2)
+        page.paste(card,(left,top))
+        ink.rounded_rectangle((left-4,top-4,left+card.width+4,top+card.height+4),14,
+                              outline=(120,200,165),width=4)
+        x,y = (x,y+card.height+gap) if aside else (x+card.width+gap,y)
+    return page
+
+
 def wires(parts, plan, key):
     if key=='tilt':
-        # Side section through input 1, looking at the latch from the side.
-        # Use the same shell, latch and strain relief as the clearance test.
+        # Side view through input 1, looking at the latch and the first bend of the lead.
         eye = [1.,0.,0.]
         centre = np.array([57.,36.,-97.])
         cx,cy,_=draw.camera(eye)@centre
-        box=(cx-54,cy-30,9)
-        screen=draw.camera(eye)[:2]
-        def xy(world):
-            return tuple((screen@world-np.array(box[:2]))*box[2])
-        items=pose(parts,[44,45],highlight=[44])
-        pic,_=draw.raster(items,eye,970,540,box,2)
-        out=Image.fromarray(pic.astype('uint8'))
-        d=ImageDraw.Draw(out)
-        spec=plan['routes']['one']
-        path=wiring.centreline(wiring.route(spec))
-        d.line([xy(v) for v in path],fill='#'+draw.PAL[901],width=64,joint='curve')
-        from wiring import DOWN,AXIS
-        for i,(centre,(_,h,l)) in enumerate(wiring.plug(spec)):
-            points=[xy(centre+z*AXIS+y*DOWN) for y,z in
-                    ((-h/2,0),(-h/2,l),(h/2,l),(h/2,0),(-h/2,0))]
-            d.polygon(points,fill=['#aac8da','#e5a341','#476985'][i])
-            d.line(points,fill=draw.DARK,width=4)
-        return out
+        # Open the EV3 beside the socket to show the whole plug.
+        p,c,m=parts[45]
+        tri,colour=draw.coloured(p+'.dat')
+        draw.TUBE['open-input.dat']=cut(tri@m[:3,:3].T+m[:3,3],colour,centre+[12.6,0,0],np.array(eye))
+        items=pose(parts,[44],highlight=[44])+[('open-input',c,np.eye(4),False)]
+        lead=plan['routes']['one']
+        items.append((ribbon('first-bend',wiring.Lead(lead)),lead['colour'],np.eye(4),True))
+        pic,_=draw.raster(items,eye,970,540,(cx-54,cy-38,9),2)
+        return Image.fromarray(pic.astype('uint8'))
     items=pose(parts,list(range(33,183))+list(range(184,189)))
     for name in ['colour','touch']:
-        pts=plan['routes'][name]
-        items.append((draw.tube(name+'-routing',wiring.route(pts)),pts['colour'],np.eye(4),True))
+        spec=plan['routes'][name]
+        items.append((ribbon(name,wiring.Lead(spec)),spec['colour'],np.eye(4),True))
     return draw.straight(items,[.12,1,.45],660,324)
 
 
@@ -172,8 +268,7 @@ def loop(parts,plan,dx):
     spec=plan['routes']['feeder']
     motor=pose(parts,[i for i in range(192,345) if i not in range(233,240)],[dx,0,0],highlight=[192])
     base=pose(parts,range(33,192))
-    path=draw.tube('reach-'+str(dx),wiring.route(spec,dx))
-    items=base+motor+[(path,905,np.eye(4),True)]
+    items=base+motor+[(ribbon('reach',wiring.Lead(spec,dx)),spec['colour'],np.eye(4),True)]
     return draw.straight(items,[0,-.43,-1],690,448)
 
 
@@ -238,9 +333,8 @@ def elbow_face(parts, start):
 def console_wires(parts, plan, frame):
     items = pose(parts,frame.assembled,highlight=frame.step['join'])
     for name in ('colour','one'):
-        route = plan['routes'][name]
-        tube = draw.tube('console-'+name,wiring.route(route))
-        items.append((tube,route['colour'],np.eye(4),True))
+        spec = plan['routes'][name]
+        items.append((ribbon(name,wiring.Lead(spec)),spec['colour'],np.eye(4),True))
     return draw.straight(items,[.14,.94,.48],1210,558)
 
 
@@ -272,19 +366,20 @@ def gear_pair(parts):
 
 
 def through_frame(parts,plan):
-    """Lead 3 follows the tilted EV3 socket axis through the frame from step 16."""
+    """The free plug of lead 3 leads the way through the frame from step 16."""
     from treads import panel,arrow
-    frame=pose(parts,[44],highlight=[44])
     spec=plan['routes']['three']
-    lead=wiring.route(spec)-125*wiring.AXIS
-    cable=draw.tube('input-three',lead)
-    items=frame+[(cable,spec['colour'],np.eye(4),True)]
-    view,point=panel(items,[.8,-.5,1],[0,33,-100],3.25,780,536)
-    x,y=point(lead[-1])
-    delta=np.array(point(lead[-1]+38*wiring.AXIS))-[x,y]
+    lead=wiring.threading(spec)
+    # Move the free plug to just past the frame.
+    lead=lead.moved(-(spec['stock']*25-2*wiring.HOUSING-30)*wiring.AXIS)
+    items=pose(parts,[44],highlight=[44])+[(ribbon('free-end',lead),spec['colour'],np.eye(4),True)]
+    view,point=panel(items,[.8,-.5,1],[4,35,-100],2.8,600,440)
+    nose=lead.plugs[1][:3,3]+24*wiring.AXIS
+    x,y=point(nose)
+    delta=np.array(point(nose+30*wiring.AXIS))-[x,y]
     d=ImageDraw.Draw(view)
-    arrow(d,x+.2*delta[0],y+.2*delta[1],*delta)
-    d.text((683,405),'16',anchor='mm',font=draw.F(54),fill=draw.DARK)
+    arrow(d,x,y,*delta)
+    d.text((556,338),'16',anchor='mm',font=draw.F(54),fill=draw.DARK)
     return view
 
 
@@ -343,8 +438,12 @@ def additions(image,parts,frames,num,plan):
         pics.append(treads.bridge(parts,True))
     if key=='thread':
         pics.append(treads.underpass(parts))
-    if key=='socket-three':
-        pics.append(through_frame(parts,plan))
+    if key in PLUGGED:
+        cards = connectors(parts,plan,spec)
+        if key=='socket-three':
+            cards.append(through_frame(parts,plan))
+        # The two reach views of the moving lead come below step 232.
+        image = arrange(image,cards,470 if key=='feeder-wire' else 0)
     if key=='stop-seat':
         pics.append(cam_turn(parts,frames[num-1].assembled))
     if key=='load':

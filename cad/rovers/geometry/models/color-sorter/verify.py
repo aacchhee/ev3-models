@@ -364,7 +364,7 @@ def review(report, index):
     motion.feed(parts)
     motion.trial(parts)
     motion.guards(parts,frames)
-    motion.cables(parts,plan)
+    motion.cables(parts,plan,frames)
     print('Full geometry, motion and guide checks passed')
 
 

@@ -3,7 +3,6 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 import draw
-import wiring
 from details import pose
 from treads import panel, ring, arrow
 
