@@ -85,8 +85,8 @@ droidbot-2:
 droidbot-jr:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
-  alternatives:
-    - ["The guide shows 6 beams with 13 holes (41239). The set has 4. See step 46 for substitutes.", "Veiledningen viser 6 bjelker med 13 hull (41239). Settet har 4. Se alternativer i trinn 46.", "В инструкции 6 балок на 13 отверстий (41239), а в наборе 4. Замены показаны на шаге 46.", "Die Anleitung zeigt 6 Balken mit 13 Löchern (41239). Im Set sind 4. Schritt 46 zeigt den Ersatz."]
+    - ["6 AA batteries", "6 AA-batterier", "6 батареек AA", "6 AA-Batterien"]
+    - ["6 small stickers for the cables", "6 små klistrelapper til kablene", "6 маленьких наклеек для кабелей", "6 kleine Aufkleber für die Kabel"]
 east3r-bunny: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 endeavour:
   base:

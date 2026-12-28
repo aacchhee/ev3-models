@@ -4,5 +4,6 @@
     "droidbot-jr"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/droidbot-jr/model.ldr"
+  "model": "cad/lessons/geometry/models/droidbot-jr/model.ldr",
+  "plan": "cad/lessons/geometry/models/droidbot-jr/plan.json"
 }
