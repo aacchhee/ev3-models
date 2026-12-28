@@ -20,7 +20,8 @@
         "D": "large",
         "2": "gyro"
       },
-      "optional": "2"
+      "optional": "2",
+      "fitted": "2"
     }
   ]
 }

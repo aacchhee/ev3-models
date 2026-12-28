@@ -5,6 +5,7 @@
     "wytch3"
   ],
   "guide": "illustrated",
+  "fitted": "A",
   "model": "cad/classroom/geometry/models/wytch3/model.ldr",
   "plan": "cad/classroom/geometry/models/wytch3/plan.json"
 }

@@ -86,6 +86,10 @@ def catalogue():
                 raise ValueError(f"Check the YouTube link in {record}")
             entry["youtube"] = link
         for profile in entry["profiles"]:
+            if "fitted" in spec:  # Every drawn build has these devices. Only programs can do without them.
+                if not set(spec["fitted"]) <= set(profile["optional"]):
+                    raise ValueError(f"Check the fitted devices in {record}")
+                profile["fitted"] = spec["fitted"]
             cls = robot_for(profile["id"])
             if profile["id"] in ("driving-base", "color-sorter", "gyro-boy"):
                 profile["roles"] = {str(port): name for name, port in cls.roles.items()}

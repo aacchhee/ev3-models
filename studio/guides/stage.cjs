@@ -168,6 +168,8 @@ module.exports = function stage(dist) {
   for (const {profiles} of items) for (const profile of profiles) {
     profile.optionalParts={};
     for (const port of profile.optional) {
+      // A device that every drawn build has is optional only for programs.
+      if (profile.fitted?.includes(port)) continue;
       const device=profile.ports[port];
       const nxt=profile.kit==='NXT+EV3' && ['large','motor'].includes(device);
       const number=nxt?'53787':deviceNumbers[device];

@@ -17,6 +17,7 @@
         "4": "infrared"
       },
       "optional": "A",
+      "fitted": "A",
       "drive": [
         "C",
         "B"

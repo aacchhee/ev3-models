@@ -4,6 +4,7 @@
     "quadcopter"
   ],
   "guide": "illustrated",
+  "fitted": "2",
   "model": "cad/classroom/geometry/models/quadcopter/model.ldr",
   "plan": "cad/classroom/geometry/models/quadcopter/plan.json",
   "modules": {

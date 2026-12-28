@@ -18,6 +18,7 @@ Follow [section 3 of the guide rules](BUILDING-GUIDE-RULES.md#3-sets-and-parts) 
 - Keep the guide static. On Build, keep **Ports** collapsed on all earlier steps, including cabling, and open it automatically on the final step. Allow manual toggling throughout. Use the [reader rule](BUILDING-GUIDE-RULES.md#reader-and-wiring) without per-step flags. Read connected devices and configure actual assignments only in the coding workspace.
 - Link the design credit to the original source. Keep copyright, changes and applicable licences visible once. Omit internal names and file-format notes.
 - An optional `youtube` entry in `robots/<id>/robot.json` is one verified public `https://www.youtube.com/watch?v=…` link to that design. Prefer the designer’s own video. Skip uncertain matches, distinct variants and duplicate video sources. Never embed the player or preload external media. Regenerate the catalogue and inventory as above.
+- An optional `fitted` entry in `robots/<id>/robot.json` names the ports, such as `"A"`, whose device every drawn build has although programs can do without it. The guide then shows them without the word optional.
 
 ## Model lifecycle
 
