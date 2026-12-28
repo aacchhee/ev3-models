@@ -114,3 +114,4 @@ Source · [Laurens Valk](https://www.lego.com/cdn/product-assets/product.bi.addi
 [Step 96](guide/96.webp)
 [Step 97](guide/97.webp)
 [Step 98](guide/98.webp)
+[Step 99](guide/99.webp)
