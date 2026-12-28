@@ -84,6 +84,8 @@ class _Bound:
             if not inspect.isfunction(fn) or not (getattr(fn, "__brick_command__", False)
                                                  or getattr(fn, "__brick_method__", False)):
                 continue
+            if name in getattr(cls, "unavailable", ()):
+                continue
             if name in _REQUIRES and _REQUIRES[name] not in cls.sensor_roles:
                 continue
             if name in _DUAL and len(cls.sensor_roles.get("color", ())) < 2:

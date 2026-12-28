@@ -313,6 +313,18 @@ class Fork:
             self.tool(degrees)
 
 
+class RearSensor(Fork):
+    """The infrared sensor looks backwards, so forward travel can't stop at what it sees."""
+    unavailable = ("drive_until_obstacle", "drive_until_proximity")
+
+    @command
+    def drive_until_obstacle(self, *args, **kwargs):
+        raise ValueError("the infrared sensor on DroidBot Jr looks backwards. "
+                         "Reverse in short moves and read proximity() before each one")
+
+    drive_until_proximity = drive_until_obstacle
+
+
 class Competition(Route):
     @command
     def corner(self, degrees=90, angle=90):
@@ -527,7 +539,7 @@ _GROUPS = {
     Tracks: "tracker hammer spinner claw ball", Grab: "gripper", Storm: "storm",
     Snake: "snake", Scorpion: "scorpion", Explorer: "explore explorer-remote", Stickers: "cube white",
     Fork: "enterprise enterprise-range enterprise-dual discovery discovery-range discovery-dual "
-          "droidbot-2 droidbot-jr homi3 endeavour driving-bas3",
+          "droidbot-2 homi3 endeavour driving-bas3", RearSensor: "droidbot-jr",
     Carrier: "fll-track-tool",
     Bumper: "cyberbot domabot", Escape: "nxt-rov3r nxtbot",
     Route: "nxt-driving-base nxt-camp-bot fll-drive fll-tracks fll-reverse",

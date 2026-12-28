@@ -52,6 +52,15 @@ class DroidBotJrTests(TestCase):
         self.assertFalse(moves(simulate(lessons.droidbot_jr(), inputs={4: (33, [0])})[0]))
         self.assertEqual(moves(replay("droidbot-jr").events), moves(events))
 
+    def test_no_forward_travel_towards_the_rear_sensor(self):
+        robot = robot_for("droidbot-jr")
+        for name in ("drive_until_obstacle", "drive_until_proximity"):
+            self.assertNotIn(name, robot.api())
+            with self.assertRaisesRegex(ValueError, "looks backwards"):
+                simulate(snippet(robot, [f"r.{name}()"]))
+        self.assertTrue({"proximity", "obstacle_ahead", "drive_until_touch", "tool"} <= set(robot.api()))
+        self.assertIn("drive_until_obstacle", robot_for("enterprise-range").api())
+
     def test_tool_turns_only_the_medium_motor(self):
         events, status, _ = simulate(snippet(robot_for("droidbot-jr"), ["r.tool(-45)"]))
         self.assertEqual(status[-1], Result.DONE)

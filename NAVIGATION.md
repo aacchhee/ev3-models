@@ -74,7 +74,7 @@ still apply. Positive steering bends left. A pivot uses ±100, a spin ±200.
 | `obstacle_ahead()` | At most 25 relative or 200 mm by default. No echo is false |
 | `on_line(below=35)`, `at_intersection(below=35)` | One dark reading or both sensors dark |
 | `drive_until_touch()`, `drive_until_dark(35)`, `drive_until_color(5)` | Seek a pressed switch, light below 35 or red |
-| `drive_until_obstacle()`, `drive_until_proximity(25)`, `drive_until_distance(150)` | Shared approach or an explicit unit-specific threshold |
+| `drive_until_obstacle()`, `drive_until_proximity(25)`, `drive_until_distance(150)` | Shared approach or an explicit unit-specific threshold. Not on DroidBot Jr, whose infrared sensor looks backwards |
 | `drive_until_intersection()` | Seek two dark samples in the same polling pass |
 | `follow_line(seconds=2, speed=25, target=45, kp=2)` | Steer by gain times target minus light |
 | `follow_line_dual(seconds=2, speed=25, kp=2)` | Steer by gain times right minus left |
