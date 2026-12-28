@@ -43,6 +43,32 @@ def detail(details, steps, eye, start=None):
     views.append((eye, pale, first, end))
 
 
+def again(model, step, eye, zoom=0, close=0, source=''):
+    """Show a finished step of this model, its globals(), from one more side with the same way up.
+
+    source is the letter of the picture whose parts, pulls and arrows it repeats, the main one when left out.
+    zoom frames the coloured parts, close only the arrows and marks. See bonus.py.
+    """
+    steps, tables = model['STEPS'], [model[name] for name in ('PULL', 'ARROWS')]
+    count = lambda n: sum(len(done[3]) for done in steps[:n])
+    views = model['DETAILS'].setdefault(step, [])
+    old, new = f'{step:02}{source}', f'{step:02}'+'abcd'[len(views)]
+    for table in tables:
+        if old in table:
+            table[new] = list(table[old])
+    for name, margin in (('ZOOM', zoom), ('CLOSE', close)):
+        if margin:
+            model[name][new] = margin
+    main, *span = views['abcd'.index(source)] if source else (
+        steps[step-1][4], range(count(model['FOCUS'].get(step, 1)-1), count(step-1)), count(step-1), count(step))
+    views.append(([*eye[:3], *main[3:]], *span))
+
+
+def section(table, step, axis, *show, eye=(0, -1, 0), **options):
+    """Cut the parts #show open along axle #axis in the last picture of a finished step. The first lies behind."""
+    table.setdefault(step, []).append(dict(axis=axis, show=show, eye=list(eye), **options))
+
+
 # For 43093 the first letter gives the axle direction. The round pin faces the opposite way.
 black, blue, red, yellow, white, orange, grey, dark = 0, 1, 4, 14, 15, 25, 71, 72
 

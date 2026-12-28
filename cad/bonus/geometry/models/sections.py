@@ -29,7 +29,12 @@ FRAME = 0, 179, 104  # As in the lesson drawings.
 
 def draw(library, parts, detail, file, fields):
     """Save the framed section. parts are the rows of the whole model at their seats."""
-    small = cutaway(library, parts, detail)
+    # turn is the number of quarter turns to the left that stand an upright shaft on end.
+    small = np.rot90(cutaway(library, parts, detail), detail.get("turn", 0))
+    if detail.get("crop"):  # Cut off the empty paper, for a unit that sticks out past one end of the axle only.
+        ys, xs = np.nonzero((small < 250).any(2))
+        top, left = max(ys.min()-12, 0), max(xs.min()-12, 0)
+        small = small[top:ys.max()+13, left:xs.max()+13]
     panel = np.full((small.shape[0]+20, small.shape[1]+20, 3), 255, np.uint8)
     panel[10:-10, 10:-10] = small
     for edge in (panel[:4], panel[-4:], panel[:, :4], panel[:, -4:]):

@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 
 import numpy as np
+import open3d as o3d
 
 TOOLS = Path(__file__).resolve().parents[4] / "tools"
 sys.path[:0] = [str(TOOLS), str(TOOLS / "hole-marks")]
@@ -16,19 +17,37 @@ from pull import joints  # noqa: E402
 SHOWN = .35  # A mouth less free than this gets no mark, so that no slivers show from behind a part.
 
 
-def look(library, rows, drawn, new, moved, eye, suggest=False):
+def lifted(mark, solid):
+    """Raise a mark that a rim around the hole buries, as on the red motor hubs and the grey wheels."""
+    centre, normal, hole = mark
+    normal = np.asarray(normal, float)
+    samples = sight.Sight([solid], [], [mark]).R[0] + 4*normal
+    rays = np.concatenate([samples, np.broadcast_to(-normal, samples.shape)], 1).astype(np.float32)
+    scene = o3d.t.geometry.RaycastingScene()
+    scene.add_triangles(o3d.core.Tensor(solid.reshape(-1, 3).astype(np.float32)),
+                        o3d.core.Tensor(np.arange(len(solid)*3, dtype=np.uint32).reshape(-1, 3)))
+    height = 4.8 - scene.cast_rays(o3d.core.Tensor(rays))["t_hit"].numpy()
+    buried = height[(height > .8) & (height < 3)]
+    if len(buried) * 4 < len(samples):  # The checker wants three quarters of a ring.
+        return mark
+    return centre + normal*float(np.max(buried)), normal, hole
+
+
+def look(library, rows, drawn, new, moved, eye, suggest=False, home=()):
     """Marks for the renderer and the holes, pins and new parts that this picture hides.
 
     rows hold the parts at their seats and drawn the same parts as the picture shows them.
     new are the indices of the parts added in this step, moved those of the units built before
-    that go in now. Of these only the connecting pins have to show.
+    that go in now. Of these only the connecting pins have to show. The pins in home are pushed on
+    now and sit in their hole already, so their tips can't show.
     """
     shift = np.array([np.subtract(b[2], a[2]) for a, b in zip(rows, drawn)], float).reshape(-1, 3)
     found = list(joints(library, rows))
     marks = socket_marks.marks(library, rows, shift, found)
     solids = [np.asarray(library.triangles(row[0] + ".dat"), float).reshape(-1, 3, 3)
               @ np.reshape(row[3], (3, 3)).T + np.array(row[2], float) for row in drawn]
-    pins = sight.tips(found, shift, set(range(len(rows))) - set(new))
+    marks = [lifted(mark, solids[mark[2].row]) for mark in marks]
+    pins = sight.tips(found, shift, set(range(len(rows))) - set(new) - set(home))
     scene = sight.Sight(solids, new, marks, tips=pins)
     names = [("part", i) for i in new] + [("pin", i) for i, *_ in pins[:len(scene.P) - len(new)]]
 
