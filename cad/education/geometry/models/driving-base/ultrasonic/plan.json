@@ -186,7 +186,7 @@
       "id": "ultrasonic-under",
       "refs": [],
       "text": [
-        ["Turn the model over.", "Push the 25 cm lead into the ultrasonic sensor until it clicks.", "Run the loose end under the motors, clear of the ball."],
+        ["Turn the model over.", "Push the 25 cm cable into the ultrasonic sensor until it clicks.", "Run the loose end under the motors, clear of the ball."],
         ["Snu modellen.", "Trykk kabelen på 25 cm inn i ultralydsensoren til den klikker.", "Før den løse enden under motorene, unna kulen."],
         ["Переверните модель.", "Вставьте кабель длиной 25 см в ультразвуковой датчик до щелчка.", "Проведите свободный конец под моторами в обход шарика."],
         ["Drehe das Modell um.", "Stecke das 25 cm lange Kabel in den Ultraschallsensor, bis es klickt.", "Führe das lose Ende unter den Motoren entlang, mit Abstand zur Kugel."]
@@ -221,7 +221,7 @@
       "id": "ultrasonic-ready",
       "refs": [],
       "text": [
-        ["Keep both eyes clear.", "Roll by hand to check the lead clears the ball and floor.", "Remove this bracket before fitting the lift."],
+        ["Keep both eyes clear.", "Roll by hand to check the cable clears the ball and floor.", "Remove this bracket before fitting the lift."],
         ["Hold begge øynene fri.", "Trill for hånd og sjekk at kabelen går klar av kulen og gulvet.", "Ta av festet før du monterer løfteren."],
         ["Оба «глаза» датчика должны оставаться открытыми.", "Прокатите модель рукой и проверьте, что кабель не задевает шарик и пол.", "Перед установкой подъёмника снимите это крепление."],
         ["Halte beide Augen frei.", "Beim Schieben darf das Kabel weder Kugel noch Boden berühren.", "Entferne diese Halterung vor dem Einbau des Hebers."]

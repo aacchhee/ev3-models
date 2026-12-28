@@ -341,9 +341,9 @@
       "refs": [614],
       "text": [
         ["Push through both blocks.", "Leave one stud at the top."],
-        ["Skyv gjennom begge koblingene.", "La én modul stikke opp."],
-        ["Вставьте ось в обе детали.", "Оставьте одно деление сверху."],
-        ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Einheit frei."]
+        ["Skyv gjennom begge koblingene.", "La én knott stikke opp."],
+        ["Вставьте ось в обе детали.", "Оставьте сверху длину в один модуль."],
+        ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Noppe überstehen."]
       ],
       "eye": [1, -0.55, 0.75],
       "optional": 6,
@@ -433,7 +433,7 @@
       "text": [
         ["Fit the white angle over the top axle and both bracket pins."],
         ["Tre den hvite vinkelen på toppakselen og begge pinnene på festet."],
-        ["Наденьте белый уголок на верхнюю ось и оба штифта опоры."],
+        ["Наденьте белый уголок на верхнюю ось и оба штифта крепления."],
         ["Schiebe den weißen Winkel auf die obere Achse und beide Stifte der Halterung."]
       ],
       "eye": [1, -0.55, 0.75],
@@ -527,9 +527,9 @@
       "refs": [623, 624],
       "text": [
         ["Slide the second knob wheel onto the black axle.", "Leave one stud free at the tip."],
-        ["Tre det andre knasthjulet på den svarte akselen.", "La én modul stå fri ytterst."],
-        ["Наденьте вторую шестерню на чёрную ось.", "Оставьте одно деление на конце."],
-        ["Schiebe das zweite Knopfrad auf die schwarze Achse.", "Lass am Ende eine Einheit frei."]
+        ["Tre det andre knasthjulet på den svarte akselen.", "La én knott stå fri ytterst."],
+        ["Наденьте вторую шестерню на чёрную ось.", "Оставьте на конце длину в один модуль."],
+        ["Schiebe das zweite Knopfrad auf die schwarze Achse.", "Lass am Ende eine Noppe frei."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -613,9 +613,9 @@
       "refs": [626],
       "text": [
         ["Push through both blocks.", "Leave one stud at the top."],
-        ["Skyv gjennom begge koblingene.", "La én modul stikke opp."],
-        ["Вставьте ось в обе детали.", "Оставьте одно деление сверху."],
-        ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Einheit frei."]
+        ["Skyv gjennom begge koblingene.", "La én knott stikke opp."],
+        ["Вставьте ось в обе детали.", "Оставьте сверху длину в один модуль."],
+        ["Schiebe die Achse durch beide Verbinder.", "Lass oben eine Noppe überstehen."]
       ],
       "eye": [-1, -0.55, 0.75],
       "optional": 6,
@@ -705,7 +705,7 @@
       "text": [
         ["Slide the front hole over the black axle first.", "Fit the white angle over the top axle and both bracket pins."],
         ["Tre det fremste hullet på den svarte akselen først.", "Tre den hvite vinkelen på toppakselen og begge pinnene på festet."],
-        ["Сначала наденьте деталь передним отверстием на чёрную ось.", "Наденьте белый уголок на верхнюю ось и оба штифта опоры."],
+        ["Сначала наденьте деталь передним отверстием на чёрную ось.", "Наденьте белый уголок на верхнюю ось и оба штифта крепления."],
         ["Schiebe zuerst das vordere Loch über die schwarze Achse.", "Schiebe den weißen Winkel auf die obere Achse und beide Stifte der Halterung."]
       ],
       "eye": [-1, -0.55, 0.75],
@@ -722,7 +722,7 @@
       "id": "medium-left-bush",
       "refs": [632],
       "text": [
-        ["Add the other half bush.", "Turn the gears gently to check the mesh."],
+        ["Add the other half bush.", "Turn the knob wheels gently to check the mesh."],
         ["Sett på den andre halvforingen.", "Drei knasthjulene forsiktig og sjekk inngrepet."],
         ["Наденьте вторую полувтулку.", "Осторожно поверните шестерни и проверьте зацепление."],
         ["Stecke den zweiten halben Stopper auf.", "Drehe die Knopfräder vorsichtig und prüfe den Eingriff."]
@@ -741,10 +741,10 @@
       "id": "medium-06",
       "refs": [633],
       "text": [
-        ["Slide the short end onto the axle.", "Turn the gear gently until the long section points forward, parallel to the motor."],
-        ["Tre den korte enden på akselen.", "Drei drevet forsiktig til den lange armen peker fremover, parallelt med motoren."],
+        ["Slide the short end onto the axle.", "Turn the knob wheel gently until the long section points forward, parallel to the motor."],
+        ["Tre den korte enden på akselen.", "Drei knasthjulet forsiktig til den lange armen peker fremover, parallelt med motoren."],
         ["Наденьте короткое плечо на ось.", "Осторожно поверните шестерню, чтобы длинное плечо смотрело вперёд параллельно мотору."],
-        ["Schiebe das kurze Ende auf die Achse.", "Drehe das Zahnrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."]
+        ["Schiebe das kurze Ende auf die Achse.", "Drehe das Knopfrad vorsichtig, bis der lange Arm parallel zum Motor nach vorn zeigt."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,
@@ -863,7 +863,7 @@
       "id": "medium-plug",
       "refs": [],
       "text": [
-        ["Plug a 25 cm lead into the motor now.", "Leave room to press the plug tab.", "Keep the other end loose."],
+        ["Plug a 25 cm cable into the motor now.", "Leave room to press the plug tab.", "Keep the other end loose."],
         ["Sett en 25 cm kabel i motoren nå.", "La det være plass til å trykke på låsefliken.", "La den andre enden være løs."],
         ["Сейчас подключите кабель 25 см к мотору.", "Оставьте место, чтобы нажать на защёлку штекера.", "Оставьте другой конец свободным."],
         ["Stecke jetzt ein 25 cm langes Kabel in den Motor.", "Lass Platz zum Drücken der Rastnase.", "Lass das andere Ende frei."]
@@ -953,10 +953,10 @@
       "id": "medium-08",
       "refs": [],
       "text": [
-        ["With the EV3 off, bring the plug up behind the white brace.", "Connect it to A.", "Keep the lead clear of the wheel and gears."],
-        ["Slå av EV3 og før pluggen opp bak det hvite staget.", "Koble den til A.", "Hold kabelen unna hjulet og drevene."],
-        ["Выключите EV3 и поднимите штекер за белой распоркой.", "Вставьте его в порт A.", "Отведите кабель от колеса и шестерён."],
-        ["Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.", "Stecke ihn in A.", "Halte das Kabel von Rad und Zahnrädern fern."]
+        ["With the EV3 off, bring the plug up behind the white brace.", "Connect it to A.", "Keep the cable clear of the tyre and knob wheels."],
+        ["Slå av EV3 og før pluggen opp bak det hvite staget.", "Koble den til A.", "Hold kabelen unna dekket og knasthjulene."],
+        ["Выключите EV3 и поднимите штекер за белой распоркой.", "Вставьте его в порт A.", "Отведите кабель от шины и шестерён."],
+        ["Schalte den EV3 aus und führe den Stecker hinter der weißen Strebe nach oben.", "Stecke ihn in A.", "Halte das Kabel von Reifen und Knopfrädern fern."]
       ],
       "eye": [-1, -0.57, 0.85],
       "optional": 6,

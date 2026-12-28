@@ -58,10 +58,10 @@
       "id": "touch-01",
       "refs": [301, 302],
       "text": [
-        ["Use the left arm for touch.", "Slide the axle into the cross hole.", "Leave two studs free."],
-        ["Bruk venstre arm til trykksensoren.", "Tre akselen inn i krysshullet.", "La to moduler være frie."],
-        ["Для датчика касания нужен левый рычаг.", "Вставьте ось в крестовое отверстие.", "Оставьте два деления снаружи."],
-        ["Der Berührungssensor kommt auf den linken Arm.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Einheiten frei."]
+        ["Use the left arm for touch.", "Slide the axle into the cross hole.", "Leave two studs outside."],
+        ["Bruk venstre arm til trykksensoren.", "Tre akselen inn i krysshullet.", "La to knotter stikke ut."],
+        ["Для датчика касания нужен левый рычаг.", "Вставьте ось в крестовое отверстие.", "Оставьте снаружи длину в два модуля."],
+        ["Der Berührungssensor kommt auf den linken Arm.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Noppen überstehen."]
       ],
       "eye": [-1, -0.56, 0.84],
       "optional": 3,
@@ -114,8 +114,8 @@
       "refs": [304],
       "text": [
         ["Slide the lever onto the axle.", "Push its small pin into the sensor foot."],
-        ["Tre armen på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
-        ["Наденьте рычажок на ось.", "Вставьте его штифт в основание датчика."],
+        ["Tre spaken på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
+        ["Наденьте рычажок на ось.", "Вставьте его штифт в лапку датчика."],
         ["Schiebe den Hebel auf die Achse.", "Drücke den kleinen Stift in den Sensorfuß."]
       ],
       "eye": [-1, 0.75, 0.84],
@@ -138,7 +138,7 @@
       "id": "touch-plug",
       "refs": [],
       "text": [
-        ["Push the 25 cm lead into the touch sensor until it clicks.", "Lead the cable up.", "Keep the other end loose."],
+        ["Push the 25 cm cable into the touch sensor until it clicks.", "Run the cable upwards.", "Keep the other end loose."],
         ["Trykk kabelen på 25 cm inn i trykksensoren til den klikker.", "Før kabelen oppover.", "La den andre enden være løs."],
         ["Вставьте кабель длиной 25 см в датчик касания до щелчка.", "Направьте кабель вверх.", "Второй конец оставьте свободным."],
         ["Stecke das 25 cm lange Kabel in den Berührungssensor, bis es klickt.", "Führe das Kabel nach oben.", "Lass das andere Ende lose."]
@@ -152,9 +152,9 @@
       "id": "touch-03",
       "refs": [],
       "text": [
-        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the left axle, thick beam first.", "Keep the lead above the tyre."],
-        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på venstre aksel med den tykke bjelken først.", "Hold kabelen over dekket."],
-        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на левую ось толстой балкой вперёд.", "Держите кабель над шиной."],
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the left axle, thick beam first.", "Keep the cable above the tyre."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på venstre aksel med den tykke bjelken først.", "Hold kabelen over dekket."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте на левую ось толстой балкой вперёд.", "Держите кабель над шиной."],
         ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die linke Achse.", "Halte das Kabel über dem Reifen."]
       ],
       "eye": [-1, -0.32, 1],

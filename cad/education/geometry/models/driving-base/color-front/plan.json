@@ -58,9 +58,9 @@
       "id": "color-front-01",
       "refs": [101, 102],
       "text": [
-        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two studs free."],
+        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two studs outside."],
         ["Velg én stilling for dette fargesensorfestet.", "Tre akselen inn i krysshullet.", "La to knotter stikke ut."],
-        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестообразное отверстие.", "Оставьте снаружи длину в два модуля."],
+        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестовое отверстие.", "Оставьте снаружи длину в два модуля."],
         ["Wähle eine Position für diese Farbsensorhalterung.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Noppen überstehen."]
       ],
       "eye": [1, -0.56, 0.84],
@@ -114,8 +114,8 @@
       "refs": [104],
       "text": [
         ["Slide the lever onto the axle.", "Push its small pin into the sensor foot."],
-        ["Tre armen på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
-        ["Наденьте рычажок на ось.", "Вставьте его штифт в основание датчика."],
+        ["Tre spaken på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
+        ["Наденьте рычажок на ось.", "Вставьте его штифт в лапку датчика."],
         ["Schiebe den Hebel auf die Achse.", "Drücke den kleinen Stift in den Sensorfuß."]
       ],
       "eye": [1, 0.75, 0.84],
@@ -138,7 +138,7 @@
       "id": "color-front-plug",
       "refs": [],
       "text": [
-        ["Push the 25 cm lead into the colour sensor until it clicks.", "Lead the cable up.", "Keep the other end loose."],
+        ["Push the 25 cm cable into the colour sensor until it clicks.", "Run the cable upwards.", "Keep the other end loose."],
         ["Trykk kabelen på 25 cm inn i fargesensoren til den klikker.", "Før kabelen oppover.", "La den andre enden være løs."],
         ["Вставьте кабель длиной 25 см в датчик цвета до щелчка.", "Направьте кабель вверх.", "Второй конец оставьте свободным."],
         ["Stecke das 25 cm lange Kabel in den Farbsensor, bis es klickt.", "Führe das Kabel nach oben.", "Lass das andere Ende lose."]
@@ -152,9 +152,9 @@
       "id": "color-front-03",
       "refs": [],
       "text": [
-        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the right axle, thick beam first.", "Keep the lead above the tyre."],
-        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på høyre aksel med den tykke bjelken først.", "Hold kabelen over dekket."],
-        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на правую ось толстой балкой вперёд.", "Держите кабель над шиной."],
+        ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the right axle, thick beam first.", "Keep the cable above the tyre."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på høyre aksel med den tykke bjelken først.", "Hold kabelen over dekket."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте на правую ось толстой балкой вперёд.", "Держите кабель над шиной."],
         ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse.", "Halte das Kabel über dem Reifen."]
       ],
       "eye": [1, -0.32, 1],
@@ -173,10 +173,10 @@
       "id": "color-front-wire",
       "refs": [],
       "text": [
-        ["Run the loose end back above the tyre.", "Gyro already fitted? Pull its mast off, and refit it after this step.", "Plug the loose end into input 3."],
-        ["Før den løse enden bakover over dekket.", "Er gyroen montert? Trekk av masten, og sett den på igjen etter dette trinnet.", "Sett den løse enden i inngang 3."],
-        ["Проведите свободный конец назад над шиной.", "Гироскоп уже стоит? Снимите его стойку и верните её после этого шага.", "Подключите свободный конец ко входу 3."],
-        ["Führe das lose Ende über dem Reifen nach hinten.", "Ist der Gyrosensor schon montiert? Zieh seinen Mast ab und stecke ihn nach diesem Schritt wieder an.", "Stecke das lose Ende in Eingang 3."]
+        ["Gyro already fitted? Pull its mast off first.", "Run the loose end back above the tyre.", "Plug the loose end into input 3."],
+        ["Er gyroen montert? Trekk av masten først.", "Før den løse enden bakover over dekket.", "Sett den løse enden i inngang 3."],
+        ["Гироскоп уже стоит? Сначала снимите его стойку.", "Проведите свободный конец назад над шиной.", "Подключите свободный конец ко входу 3."],
+        ["Ist der Gyrosensor schon montiert? Zieh zuerst seinen Mast ab.", "Führe das lose Ende über dem Reifen nach hinten.", "Stecke das lose Ende in Eingang 3."]
       ],
       "eye": [1, -0.68, -1],
       "optional": 2,
@@ -195,10 +195,10 @@
       "id": "color-front-ready",
       "refs": [],
       "text": [
-        ["Leave the view ahead of the lens clear.", "The cable must clear the turning tyre.", "To unplug the sensor later, slide its mount off first."],
-        ["Hold området foran linsen åpent.", "Kabelen må ikke subbe mot dekket.", "Skal du koble fra sensoren senere, trekker du av holderen først."],
-        ["Не закрывайте обзор перед линзой.", "Кабель не должен задевать шину.", "Чтобы потом отсоединить датчик, сначала снимите его крепление с оси."],
-        ["Halte den Bereich vor der Linse frei.", "Das Kabel darf nicht am Reifen schleifen.", "Zieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst."]
+        ["Put the gyro mast back if you took it off.", "Keep the cable clear of the lens and the turning tyre.", "To unplug the sensor later, slide its mount off first."],
+        ["Sett gyromasten på igjen hvis du tok den av.", "Hold kabelen unna linsen og dekket.", "Skal du koble fra sensoren senere, trekker du av holderen først."],
+        ["Верните стойку гироскопа, если снимали её.", "Кабель не должен закрывать линзу и задевать шину.", "Чтобы потом отсоединить датчик, сначала снимите его крепление с оси."],
+        ["Stecke den Gyromast wieder an, falls du ihn abgezogen hast.", "Das Kabel darf weder die Linse verdecken noch am Reifen schleifen.", "Zieh zuerst die Halterung ab, wenn du das Kabel später vom Sensor löst."]
       ],
       "eye": [1, -0.46, 1],
       "optional": 2,

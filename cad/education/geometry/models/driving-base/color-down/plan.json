@@ -10,6 +10,7 @@
   "pdfSha256": "15f00147a91a2c3dc81634e339becb2ea81dceb6000bdd58697013ac278c2d0f",
   "sourcePages": {
     "color-down-lever": 3,
+    "color-down-plug": 6,
     "color-down-wire": 6,
     "color-down-ready": 7,
     "color-down-01": 2,
@@ -17,6 +18,23 @@
     "color-down-03": [5, 4]
   },
   "routes": {
+    "color-down-loose": {
+      "device": 203,
+      "port": "3",
+      "mm": 250,
+      "colour": 905,
+      "loose": "port",
+      "points": [
+        [139.3, -101.7, 169.5],
+        [132.6, -97.0, 110.9],
+        [127.9, -93.8, 68.5],
+        [130.6, -108.7, -61.7],
+        [146.5, -106.1, -143.8],
+        [166.4, -92.3, -209.0],
+        [192.0, -56.2, -279.2],
+        [195.1, -52.2, -286.9]
+      ]
+    },
     "color-down": {
       "device": 203,
       "port": "3",
@@ -39,9 +57,9 @@
       "id": "color-down-01",
       "refs": [201, 202],
       "text": [
-        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two studs free."],
+        ["Choose one position for this colour sensor mount.", "Slide the axle into the cross hole.", "Leave two studs outside."],
         ["Velg én stilling for dette fargesensorfestet.", "Tre akselen inn i krysshullet.", "La to knotter stikke ut."],
-        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестообразное отверстие.", "Оставьте снаружи длину в два модуля."],
+        ["Выберите одно положение крепления датчика цвета.", "Вставьте ось в крестовое отверстие.", "Оставьте снаружи длину в два модуля."],
         ["Wähle eine Position für diese Farbsensorhalterung.", "Schiebe die Achse ins Kreuzloch.", "Lass zwei Noppen überstehen."]
       ],
       "eye": [1, -0.56, 0.84],
@@ -95,8 +113,8 @@
       "refs": [204],
       "text": [
         ["Slide the lever onto the axle.", "Push its small pin into the sensor foot."],
-        ["Tre armen på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
-        ["Наденьте рычажок на ось.", "Вставьте его штифт в основание датчика."],
+        ["Tre spaken på akselen.", "Trykk den lille pinnen inn i sensorfoten."],
+        ["Наденьте рычажок на ось.", "Вставьте его штифт в лапку датчика."],
         ["Schiebe den Hebel auf die Achse.", "Drücke den kleinen Stift in den Sensorfuß."]
       ],
       "eye": [1, 0.24, -1],
@@ -120,8 +138,8 @@
       "refs": [],
       "text": [
         ["Align the holes in the thick beam, sensor foot and lever.", "Slide onto the right axle, thick beam first."],
-        ["Rett inn hullene i den tykke bjelken, sensorfoten og armen.", "Tre holderen på høyre aksel med den tykke bjelken først."],
-        ["Совместите отверстия в толстой балке, лапке датчика и рычаге.", "Наденьте на правую ось толстой балкой вперёд."],
+        ["Rett inn hullene i den tykke bjelken, sensorfoten og spaken.", "Tre holderen på høyre aksel med den tykke bjelken først."],
+        ["Совместите отверстия в толстой балке, лапке датчика и рычажке.", "Наденьте на правую ось толстой балкой вперёд."],
         ["Richte die Löcher in dickem Balken, Sensorfuß und Hebel aufeinander aus.", "Schiebe die Halterung mit dem dicken Balken zuerst auf die rechte Achse."]
       ],
       "eye": [1, -0.32, 1],
@@ -136,13 +154,26 @@
       ]
     },
     {
+      "id": "color-down-plug",
+      "refs": [],
+      "text": [
+        ["Push the 25 cm cable into the colour sensor until it clicks.", "Run it back above the tyre.", "Keep the other end loose."],
+        ["Trykk kabelen på 25 cm inn i fargesensoren til den klikker.", "Før den bakover over dekket.", "La den andre enden være løs."],
+        ["Вставьте кабель длиной 25 см в датчик цвета до щелчка.", "Проведите его назад над шиной.", "Второй конец оставьте свободным."],
+        ["Stecke das 25 cm lange Kabel in den Farbsensor, bis es klickt.", "Führe es über dem Reifen nach hinten.", "Lass das andere Ende lose."]
+      ],
+      "eye": [1, -0.68, -1],
+      "optional": 1,
+      "routes": ["color-down-loose"]
+    },
+    {
       "id": "color-down-wire",
       "refs": [],
       "text": [
-        ["Plug the 25 cm lead into the colour sensor and run it back above the tyre.", "Gyro already fitted? Pull its mast off, and refit it after this step.", "Plug the loose end into input 3."],
-        ["Koble kabelen på 25 cm til fargesensoren, og før den bakover over dekket.", "Er gyroen montert? Trekk av masten, og sett den på igjen etter dette trinnet.", "Sett den løse enden i inngang 3."],
-        ["Подключите кабель длиной 25 см к датчику цвета и проведите его назад над шиной.", "Гироскоп уже стоит? Снимите его стойку и верните её после этого шага.", "Подключите свободный конец ко входу 3."],
-        ["Stecke das 25 cm lange Kabel in den Farbsensor und führe es über dem Reifen nach hinten.", "Ist der Gyrosensor schon montiert? Zieh seinen Mast ab und stecke ihn nach diesem Schritt wieder an.", "Stecke das lose Ende in Eingang 3."]
+        ["Gyro already fitted? Pull its mast off first.", "Plug the loose end into input 3."],
+        ["Er gyroen montert? Trekk av masten først.", "Sett den løse enden i inngang 3."],
+        ["Гироскоп уже стоит? Сначала снимите его стойку.", "Подключите свободный конец ко входу 3."],
+        ["Ist der Gyrosensor schon montiert? Zieh zuerst seinen Mast ab.", "Stecke das lose Ende in Eingang 3."]
       ],
       "eye": [1, -0.68, -1],
       "optional": 1,
@@ -161,10 +192,10 @@
       "id": "color-down-ready",
       "refs": [],
       "text": [
-        ["Check that the lens sits about 9 mm above the floor.", "Tug both plugs lightly. They must stay in.", "The cable must clear the turning tyre."],
-        ["Sjekk at linsen er omtrent 9 mm over gulvet.", "Dra lett i begge pluggene. De skal sitte fast.", "Kabelen må ikke subbe mot dekket."],
-        ["Проверьте зазор под линзой, около 9 мм.", "Слегка потяните за оба штекера. Они должны держаться.", "Кабель не должен задевать шину."],
-        ["Prüfe den Abstand der Linse zum Boden, etwa 9 mm.", "Zieh leicht an beiden Steckern. Sie müssen halten.", "Das Kabel darf nicht am Reifen schleifen."]
+        ["Put the gyro mast back if you took it off.", "Check that the lens sits about 9 mm above the floor.", "The cable must clear the turning tyre."],
+        ["Sett gyromasten på igjen hvis du tok den av.", "Sjekk at linsen er omtrent 9 mm over gulvet.", "Kabelen må ikke subbe mot dekket."],
+        ["Верните стойку гироскопа, если снимали её.", "Проверьте зазор под линзой, около 9 мм.", "Кабель не должен задевать шину."],
+        ["Stecke den Gyromast wieder an, falls du ihn abgezogen hast.", "Prüfe den Abstand der Linse zum Boden, etwa 9 mm.", "Das Kabel darf nicht am Reifen schleifen."]
       ],
       "eye": [1, 0.18, 1],
       "optional": 1,
@@ -172,7 +203,8 @@
     }
   ],
   "illustrations": {
-    "color-down-wire": {"plugs": ["device", "port"]},
+    "color-down-plug": {"plugs": ["device"]},
+    "color-down-wire": {"plugs": ["port"]},
     "color-down-02": {"boxEye": [0.55, -0.45, -1]},
     "color-down-lever": {
       "mouths": [
@@ -193,6 +225,6 @@
     }
   },
   "leadTrays": {
-    "color-down-wire": [25, 1]
+    "color-down-plug": [25, 1]
   }
 }

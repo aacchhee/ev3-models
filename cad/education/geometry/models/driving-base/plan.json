@@ -173,7 +173,7 @@
       "id": "right-rail",
       "refs": [3],
       "text": [
-        ["Slide the bent rail on, tip down."],
+        ["Slide the bent beam on, tip down."],
         ["Tre på vinkelbjelken med spissen ned."],
         ["Наденьте изогнутую балку концом вниз."],
         ["Schiebe den Winkelbalken mit der Spitze nach unten auf."]
@@ -226,9 +226,9 @@
       "refs": [],
       "text": [
         ["Pass the axle out from the motor side.", "Leave one stud outside."],
-        ["Før akselen ut fra motorsiden.", "La én modul stikke ut."],
-        ["Проденьте ось со стороны мотора.", "Оставьте снаружи одно деление."],
-        ["Führe die Achse von der Motorseite nach außen.", "Lass eine Einheit überstehen."]
+        ["Før akselen ut fra motorsiden.", "La én knott stikke ut."],
+        ["Проденьте ось со стороны мотора.", "Оставьте снаружи длину в один модуль."],
+        ["Führe die Achse von der Motorseite nach außen.", "Lass eine Noppe überstehen."]
       ],
       "eye": [-1, -0.48, -0.76],
       "join": [4, 5],
@@ -257,7 +257,7 @@
       "id": "right-tip-pin",
       "refs": [6],
       "text": [
-        ["Insert the cross end in the tip of the grey rail."],
+        ["Insert the cross end in the tip of the grey beam."],
         ["Sett kryssenden i tuppen av den grå bjelken."],
         ["Вставьте крестовой конец в кончик серой балки."],
         ["Stecke das Kreuzende in die Spitze des grauen Balkens."]
@@ -328,7 +328,7 @@
         ["Feed the axle from inside until the stop touches the red hub."],
         ["Skyv akselen innenfra til stopperen møter det røde navet."],
         ["Вставьте ось изнутри до упора в красную ступицу."],
-        ["Schiebe die Achse von innen bis zum Anschlag an den roten Radanschluss."]
+        ["Schiebe die Achse von innen ein, bis der Anschlag die rote Nabe berührt."]
       ],
       "eye": [-1, -0.48, 0.79],
       "pull": [
@@ -495,9 +495,9 @@
       "refs": [25],
       "text": [
         ["Push to the centre stop.", "Two studs remain outside."],
-        ["Skyv til midtstoppen.", "To moduler stikker ut."],
-        ["Вставьте до упора посередине.", "Снаружи останутся два деления."],
-        ["Schiebe bis zum mittleren Anschlag.", "Zwei Einheiten bleiben frei."]
+        ["Skyv til midtstoppen.", "To knotter stikker ut."],
+        ["Вставьте до упора посередине.", "Снаружи останется длина в два модуля."],
+        ["Schiebe bis zum mittleren Anschlag.", "Zwei Noppen stehen über."]
       ],
       "eye": [-0.8, -0.58, -1],
       "pull": [
@@ -546,7 +546,7 @@
       "id": "left-rail",
       "refs": [28],
       "text": [
-        ["Slide the bent rail on, tip down."],
+        ["Slide the bent beam on, tip down."],
         ["Tre på vinkelbjelken med spissen ned."],
         ["Наденьте изогнутую балку концом вниз."],
         ["Schiebe den Winkelbalken mit der Spitze nach unten auf."]
@@ -564,7 +564,7 @@
       "id": "left-tip-pin",
       "refs": [31],
       "text": [
-        ["Insert the cross end in the tip of the grey rail."],
+        ["Insert the cross end in the tip of the grey beam."],
         ["Sett kryssenden i tuppen av den grå bjelken."],
         ["Вставьте крестовой конец в кончик серой балки."],
         ["Stecke das Kreuzende in die Spitze des grauen Balkens."]
@@ -636,9 +636,9 @@
       "refs": [],
       "text": [
         ["Pass the axle out from the motor side.", "Leave one stud outside."],
-        ["Før akselen ut fra motorsiden.", "La én modul stikke ut."],
-        ["Проденьте ось со стороны мотора.", "Оставьте снаружи одно деление."],
-        ["Führe die Achse von der Motorseite nach außen.", "Lass eine Einheit überstehen."]
+        ["Før akselen ut fra motorsiden.", "La én knott stikke ut."],
+        ["Проденьте ось со стороны мотора.", "Оставьте снаружи длину в один модуль."],
+        ["Führe die Achse von der Motorseite nach außen.", "Lass eine Noppe überstehen."]
       ],
       "eye": [1, -0.48, -0.76],
       "only": [26, 27, 28, 31, 32, 33, 34],
@@ -707,7 +707,7 @@
         ["Feed the axle from inside until the stop touches the red hub."],
         ["Skyv akselen innenfra til stopperen møter det røde navet."],
         ["Вставьте ось изнутри до упора в красную ступицу."],
-        ["Schiebe die Achse von innen bis zum Anschlag an den roten Radanschluss."]
+        ["Schiebe die Achse von innen ein, bis der Anschlag die rote Nabe berührt."]
       ],
       "eye": [1, -0.48, 0.79],
       "only": [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37],
@@ -916,9 +916,9 @@
       "refs": [48, 49, 50],
       "text": [
         ["Build the caster separately.", "Insert the grey axle and the long blue pin.", "Leave two studs of each sticking out."],
-        ["Bygg kulehjulet for seg.", "Sett inn den grå akselen og den lange blå pinnen.", "La begge stikke ut to moduler hver."],
-        ["Соберите опору отдельно.", "Вставьте серую ось и длинный синий штифт.", "Ось и штифт должны выступать на два деления каждый."],
-        ["Baue die Kugelrolle separat.", "Stecke die graue Achse und den langen blauen Stift ein.", "Lass beide jeweils zwei Einheiten überstehen."]
+        ["Bygg kulehjulet for seg.", "Sett inn den grå akselen og den lange blå pinnen.", "La begge stikke ut to knotter hver."],
+        ["Соберите шариковую опору отдельно.", "Вставьте серую ось и длинный синий штифт.", "Ось и штифт должны выступать на два модуля каждый."],
+        ["Baue die Kugelrolle separat.", "Stecke die graue Achse und den langen blauen Stift ein.", "Lass beide jeweils zwei Noppen überstehen."]
       ],
       "eye": [0.95, 0.45, -1],
       "only": [],
@@ -931,7 +931,20 @@
           [49, 50],
           [78, 0, 0]
         ]
-      ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 48,
+        "beam": 48,
+        "axle": 49,
+        "pins": [],
+        "hub": "",
+        "size": [470, 258],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [48]
+      }
     },
     {
       "id": "caster-left",
@@ -1278,10 +1291,10 @@
       "id": "driving-base-13",
       "refs": [73, 86],
       "text": [
-        ["Leave the EV3 off.", "Remove the AA cover and cells.", "Hook in the rechargeable pack and press the latch closed."],
-        ["La EV3 være avslått.", "Ta av dekselet og ta ut AA-batteriene.", "Hekt inn batteripakken og trykk låsen på plass."],
-        ["Выключите EV3.", "Снимите крышку и выньте пальчиковые батарейки.", "Заведите выступы аккумулятора в пазы и защёлкните его."],
-        ["Lass den EV3 aus.", "Entferne Deckel und AA-Batterien.", "Hake den Akku ein und drücke den Verschluss zu."]
+        ["Leave the EV3 off.", "Remove the AA cover and cells.", "Hook in the rechargeable pack until it clicks."],
+        ["La EV3 være avslått.", "Ta av dekselet og ta ut AA-batteriene.", "Hekt inn batteripakken til den klikker."],
+        ["Выключите EV3.", "Снимите крышку и выньте пальчиковые батарейки.", "Заведите аккумулятор в пазы до щелчка."],
+        ["Lass den EV3 aus.", "Entferne Deckel und AA-Batterien.", "Hake den Akku ein, bis er einrastet."]
       ],
       "eye": [0.73, 0.72, -1],
       "only": [],
@@ -1331,7 +1344,7 @@
       "text": [
         ["Start a separate white brace.", "Fit the blue cross end at the tip of the long leg.", "Put the black pin in the third hole from that tip."],
         ["Begynn på et løst hvitt stag.", "Sett den blå kryssenden ytterst på den lange armen.", "Sett den svarte pinnen i tredje hull fra samme ende."],
-        ["Соберите белую распорку отдельно.", "Вставьте синий крестообразный конец в крайнее отверстие длинного плеча.", "Вставьте чёрный штифт в третье отверстие от того же конца."],
+        ["Соберите белую распорку отдельно.", "Вставьте синий крестовой конец в крайнее отверстие длинного плеча.", "Вставьте чёрный штифт в третье отверстие от того же конца."],
         ["Baue eine weiße Strebe separat.", "Stecke das blaue Kreuzende in die Spitze des langen Schenkels.", "Stecke den schwarzen Stift von dort aus ins dritte Loch."]
       ],
       "eye": [-1, -0.42, -0.65],
@@ -1454,7 +1467,7 @@
       "text": [
         ["Start a separate white brace.", "Fit the blue cross end at the tip of the long leg.", "Put the black pin in the third hole from that tip."],
         ["Begynn på et løst hvitt stag.", "Sett den blå kryssenden ytterst på den lange armen.", "Sett den svarte pinnen i tredje hull fra samme ende."],
-        ["Соберите белую распорку отдельно.", "Вставьте синий крестообразный конец в крайнее отверстие длинного плеча.", "Вставьте чёрный штифт в третье отверстие от того же конца."],
+        ["Соберите белую распорку отдельно.", "Вставьте синий крестовой конец в крайнее отверстие длинного плеча.", "Вставьте чёрный штифт в третье отверстие от того же конца."],
         ["Baue eine weiße Strebe separat.", "Stecke das blaue Kreuzende in die Spitze des langen Schenkels.", "Stecke den schwarzen Stift von dort aus ins dritte Loch."]
       ],
       "eye": [1, -0.42, -0.65],
@@ -1575,7 +1588,7 @@
       "id": "left-cable",
       "refs": [],
       "text": [
-        ["Connect the left motor to B with a 35 cm lead.", "Loop it above the tyre and outside the brace."],
+        ["Connect the left motor to B with a 35 cm cable.", "Loop it above the tyre and outside the brace."],
         ["Koble venstre motor til B med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
         ["Подключите левый мотор к B кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
         ["Verbinde den linken Motor mit B über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
@@ -1596,7 +1609,7 @@
       "id": "right-cable",
       "refs": [],
       "text": [
-        ["Connect the right motor to C with a 35 cm lead.", "Loop it above the tyre and outside the brace."],
+        ["Connect the right motor to C with a 35 cm cable.", "Loop it above the tyre and outside the brace."],
         ["Koble høyre motor til C med en 35 cm kabel.", "Legg kabelen i en bue over dekket utenfor staget."],
         ["Подключите правый мотор к C кабелем 35 см.", "Проложите петлю над шиной снаружи распорки."],
         ["Verbinde den rechten Motor mit C über ein 35 cm langes Kabel.", "Lege die Schlaufe über den Reifen außen an der Strebe vorbei."]
@@ -1628,6 +1641,11 @@
   ],
   "options": ["color-down", "color-front", "touch", "gyro", "ultrasonic", "medium", "cuboid"],
   "illustrations": {
+    "driving-base-10": {
+      "shaftPair": [49, 50],
+      "sectionView": {"eye": [0, 1, 0], "up": [0, 0, -1]},
+      "fullInset": true
+    },
     "left-cable": {"plugs": ["device", "port"]},
     "right-cable": {"plugs": ["device", "port"], "plugEyes": {"device": [-1.15, 1.05, 1]}},
     "join-drives": {

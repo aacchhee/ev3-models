@@ -103,10 +103,10 @@
       "id": "gyro-shafts",
       "refs": [402, 403],
       "text": [
-        ["Insert one axle at each end.", "Leave two studs of each free."],
-        ["Sett en aksel i hver ende.", "La to moduler stikke ut på hver."],
-        ["Вставьте по оси в оба конца.", "Оставьте по два деления снаружи."],
-        ["Stecke eine Achse in jedes Ende.", "Lass jeweils zwei Einheiten frei."]
+        ["Insert one axle at each end.", "Leave two studs of each outside."],
+        ["Sett en aksel i hver ende.", "La to knotter stikke ut på hver."],
+        ["Вставьте по оси в оба конца.", "Оставьте снаружи по два модуля каждой оси."],
+        ["Stecke eine Achse in jedes Ende.", "Lass jeweils zwei Noppen überstehen."]
       ],
       "eye": [1, -0.44, -0.8],
       "optional": 4,
@@ -116,7 +116,20 @@
           [402, 403],
           [106, 0, 0]
         ]
-      ]
+      ],
+      "detail": {
+        "kind": "cutaway",
+        "motor": 401,
+        "beam": 401,
+        "axle": 402,
+        "pins": [],
+        "hub": "",
+        "size": [470, 258],
+        "offset": [0, 0],
+        "scale": 1,
+        "eye": [0, 0, 1],
+        "parts": [401]
+      }
     },
     {
       "id": "gyro-sensor",
@@ -299,7 +312,7 @@
       "id": "gyro-plug",
       "refs": [],
       "text": [
-        ["Push the 50 cm lead into input 2 until it clicks.", "Lead the cable out to the left.", "Keep the other end loose."],
+        ["Push the 50 cm cable into input 2 until it clicks.", "Run the cable out to the left.", "Keep the other end loose."],
         ["Trykk kabelen på 50 cm inn i inngang 2 til den klikker.", "Før kabelen ut til venstre.", "La den andre enden være løs."],
         ["Вставьте кабель длиной 50 см во вход 2 до щелчка.", "Выведите кабель влево.", "Второй конец оставьте свободным."],
         ["Stecke das 50 cm lange Kabel in Eingang 2, bis es klickt.", "Führe das Kabel nach links heraus.", "Lass das andere Ende lose."]
@@ -321,7 +334,7 @@
       "id": "gyro-04",
       "refs": [],
       "text": [
-        ["Hold the lead to the left.", "Push the red pins into the rear beam.", "Leave its centre empty."],
+        ["Hold the cable to the left.", "Push the red pins into the rear beam.", "Leave its centre empty."],
         ["Hold kabelen til venstre.", "Trykk de røde pinnene inn i den bakre bjelken.", "La midten stå åpen."],
         ["Держите кабель слева.", "Вставьте красные штифты в заднюю балку.", "Оставьте середину свободной."],
         ["Halte das Kabel links.", "Drücke die roten Stifte in den hinteren Balken.", "Lass die Mitte frei."]
@@ -378,6 +391,11 @@
     "gyro-plug": [50, 1]
   },
   "illustrations": {
+    "gyro-shafts": {
+      "shaftPair": [402, 403],
+      "sectionView": {"eye": [0, 0, -1], "up": [0, -1, 0]},
+      "fullInset": true
+    },
     "gyro-plug": {"plugs": ["port"]},
     "gyro-wire": {"plugs": ["device"]},
     "gyro-lock": {

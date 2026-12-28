@@ -51,7 +51,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 2 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=3)
 
-1. Slide the bent rail on, tip down.
+1. Slide the bent beam on, tip down.
 
 ![Robot Educator step 2](../../../../../robots/driving-base/guide/2.webp)
 
@@ -70,7 +70,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 5 · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=4)
 
-1. Insert the cross end in the tip of the grey rail.
+1. Insert the cross end in the tip of the grey beam.
 
 ![Robot Educator step 5](../../../../../robots/driving-base/guide/5.webp)
 
@@ -163,13 +163,13 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 19 · [PDF page 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=16)
 
-1. Slide the bent rail on, tip down.
+1. Slide the bent beam on, tip down.
 
 ![Robot Educator step 19](../../../../../robots/driving-base/guide/19.webp)
 
 ### 20 · [PDF page 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=16)
 
-1. Insert the cross end in the tip of the grey rail.
+1. Insert the cross end in the tip of the grey beam.
 
 ![Robot Educator step 20](../../../../../robots/driving-base/guide/20.webp)
 
@@ -379,7 +379,7 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 1. Leave the EV3 off.
 2. Remove the AA cover and cells.
-3. Hook in the rechargeable pack and press the latch closed.
+3. Hook in the rechargeable pack until it clicks.
 
 ![Robot Educator step 51](../../../../../robots/driving-base/guide/51.webp)
 
@@ -468,14 +468,14 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ### 63 · [PDF page 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=44)
 
-1. Connect the left motor to B with a 35 cm lead.
+1. Connect the left motor to B with a 35 cm cable.
 2. Loop it above the tyre and outside the brace.
 
 ![Robot Educator step 63](../../../../../robots/driving-base/guide/63.webp)
 
 ### 64 · [PDF page 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=45)
 
-1. Connect the right motor to C with a 35 cm lead.
+1. Connect the right motor to C with a 35 cm cable.
 2. Loop it above the tyre and outside the brace.
 
 ![Robot Educator step 64](../../../../../robots/driving-base/guide/64.webp)

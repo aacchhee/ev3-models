@@ -175,3 +175,4 @@ Source · [LEGO](https://assets.education.lego.com/v3/assets/blt293eea581807678a
 [Step 155](guide/155.webp)
 [Step 156](guide/156.webp)
 [Step 157](guide/157.webp)
+[Step 158](guide/158.webp)

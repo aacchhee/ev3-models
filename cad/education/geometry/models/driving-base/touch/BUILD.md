@@ -10,54 +10,54 @@ Original design by [LEGO Education](https://assets.education.lego.com/v3/assets/
 
 ## Assembly
 
-### 79 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=2)
+### 80 · [PDF page 2](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=2)
 
 1. Use the left arm for touch.
 2. Slide the axle into the cross hole.
-3. Leave two studs free.
-
-![Touch sensor step 79](../../../../../../robots/driving-base/guide/79.webp)
-
-### 80 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=3)
-
-1. Point the red button forwards.
+3. Leave two studs outside.
 
 ![Touch sensor step 80](../../../../../../robots/driving-base/guide/80.webp)
 
 ### 81 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=3)
 
-1. Slide the lever onto the axle.
-2. Push its small pin into the sensor foot.
+1. Point the red button forwards.
 
 ![Touch sensor step 81](../../../../../../robots/driving-base/guide/81.webp)
 
-### 82 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=6)
+### 82 · [PDF page 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=3)
 
-1. Push the 25 cm lead into the touch sensor until it clicks.
-2. Lead the cable up.
-3. Keep the other end loose.
+1. Slide the lever onto the axle.
+2. Push its small pin into the sensor foot.
 
 ![Touch sensor step 82](../../../../../../robots/driving-base/guide/82.webp)
 
-### 83 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=4)
+### 83 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=6)
 
-1. Align the holes in the thick beam, sensor foot and lever.
-2. Slide onto the left axle, thick beam first.
-3. Keep the lead above the tyre.
+1. Push the 25 cm cable into the touch sensor until it clicks.
+2. Run the cable upwards.
+3. Keep the other end loose.
 
 ![Touch sensor step 83](../../../../../../robots/driving-base/guide/83.webp)
 
-### 84 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=6)
+### 84 · [PDF page 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5) · [PDF page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=4)
+
+1. Align the holes in the thick beam, sensor foot and lever.
+2. Slide onto the left axle, thick beam first.
+3. Keep the cable above the tyre.
+
+![Touch sensor step 84](../../../../../../robots/driving-base/guide/84.webp)
+
+### 85 · [PDF page 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=6)
 
 1. Run the loose end back above the tyre.
 2. Plug the loose end into input 1.
 
-![Touch sensor step 84](../../../../../../robots/driving-base/guide/84.webp)
+![Touch sensor step 85](../../../../../../robots/driving-base/guide/85.webp)
 
-### 85 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=7)
+### 86 · [PDF page 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=7)
 
 1. Press the red button by hand. Does it spring back?
 2. To unplug the sensor later, slide its mount off first.
 3. For a flat wall test, remove the downward colour sensor.
 
-![Touch sensor step 85](../../../../../../robots/driving-base/guide/85.webp)
+![Touch sensor step 86](../../../../../../robots/driving-base/guide/86.webp)
