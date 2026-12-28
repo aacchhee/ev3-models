@@ -4,7 +4,7 @@ vehicles:
   cover: enterprise
   robots: [driving-base, droidbot-2, cor3, droidbot-jr, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot, nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r, upright-rover-core, raised-load-cart, passive-scoop, rac3r, track3r, simple-sugo, triple-torque, sambot, flipper-sumo, four-wheel-sumo]
 machines:
-  name: [Working machines, Arbeidsmaskiner, Рабочие машины, Maschinen]
+  name: [Working machines, Maskiner, Рабочие машины, Maschinen]
   cover: bobb3e
   robots: [bobb3e, robot-arm, gripp3r, driving-bas3, robodoz3r, color-sorter, plott3r, quadcopter, seesaw, mr-b3am, wack3m, sh3ll-game, el3ctric-guitar, egg-decorator]
 characters:
