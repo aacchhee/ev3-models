@@ -196,6 +196,8 @@
   "first-check": 109,
   "start-empty": 109,
   "watch-return": 109,
+  "watch-lift": 109,
+  "clear-path": 109,
   "target-shafts": 101,
   "target-rings": 101,
   "mount-target": 101,
@@ -1594,7 +1596,13 @@
     24,
     25
    ],
-   "whole": true
+   "whole": true,
+   "detail": {
+    "kind": "orientation",
+    "covered": [
+     7
+    ]
+   }
   },
   {
    "id": "stage-05",
@@ -4705,7 +4713,30 @@
     108,
     277,
     278
-   ]
+   ],
+   "detail": {
+    "kind": "orientation",
+    "context": {
+     "eye": [
+      -0.68,
+      -0.8,
+      -0.58
+     ],
+     "emphasis": [
+      50,
+      53
+     ],
+     "routes": [
+      "1"
+     ],
+     "centre": [
+      -120,
+      -130,
+      0
+     ],
+     "scale": 1.5
+    }
+   }
   },
   {
    "id": "deck-legs",
@@ -4998,6 +5029,10 @@
       91,
       111,
       112
+     ],
+     "size": [
+      860,
+      490
      ]
     }
    }
@@ -12279,23 +12314,23 @@
    "text": [
     [
      "Connect the gripper motor to A with the 50 cm lead.",
-     "Arch the slack high outside the wrist, above the other leads.",
-     "Fitted leads are grey. Keep the loop off links and gears."
+     "Arch the slack high outside the wrist, above the fitted leads shown in grey.",
+     "Keep the loop off links and gears."
     ],
     [
      "Koble klomotoren til A med 50 cm-kabelen.",
-     "Legg slakken i en høy bue utenfor håndleddet, over de andre kablene.",
-     "Tilkoblede kabler er grå. Hold buen unna armer og tannhjul."
+     "Legg slakken i en høy bue utenfor håndleddet, over de tilkoblede kablene som er vist i grått.",
+     "Hold buen unna armer og tannhjul."
     ],
     [
      "Подключи мотор захвата к A кабелем 50 см.",
-     "Уложи запас кабеля высокой дугой снаружи запястья над остальными проводами.",
-     "Серым показаны подключённые кабели. Держи петлю вдали от тяг и шестерён."
+     "Уложи запас кабеля высокой дугой снаружи запястья над уже подключёнными кабелями, показанными серым.",
+     "Держи петлю вдали от тяг и шестерён."
     ],
     [
      "Verbinde den Greifermotor über das 50-cm-Kabel mit A.",
-     "Lege den freien Bogen hoch außen am Handgelenk über die anderen Kabel.",
-     "Angeschlossene Kabel sind grau. Halte die Schlaufe von Hebeln und Zahnrädern fern."
+     "Lege den freien Bogen hoch außen am Handgelenk über die schon angeschlossenen, grau gezeigten Kabel.",
+     "Halte die Schlaufe von Hebeln und Zahnrädern fern."
     ]
    ],
    "routes": [
@@ -15057,24 +15092,24 @@
    "pull": [],
    "text": [
     [
-     "Adult only, EV3 off. Clear the space below the arm.",
-     "Ease your hand away from A to the side.",
-     "If the arm shifts, keep power off and restore the stand and spacer."
+     "With the EV3 off, an adult clears the space below the arm.",
+     "The adult eases their hand away from A to the side.",
+     "If the arm shifts, put the stand and spacer back with the EV3 still off."
     ],
     [
-     "Kun voksne, EV3 av. Rydd plassen under armen.",
-     "Trekk hånden rolig til siden fra A.",
-     "Ved bevegelse, la strømmen være av og sett støtten og mellomlegget tilbake."
+     "En voksen rydder plassen under armen mens EV3 er av.",
+     "Den voksne trekker hånden rolig til siden fra A.",
+     "Hvis armen beveger seg, sett tilbake støtten og mellomlegget mens EV3 fortsatt er av."
     ],
     [
-     "Только для взрослых, EV3 выключен. Освободите место под стрелой.",
-     "Медленно уберите руку с A в сторону.",
-     "При смещении оставьте питание выключенным и верните опору и прокладку."
+     "Взрослый освобождает место под стрелой при выключенном EV3.",
+     "Взрослый медленно убирает руку с A в сторону.",
+     "Если стрела сместилась, верните опору и прокладку, не включая EV3."
     ],
     [
-     "Nur für Erwachsene, EV3 aus. Halte den Bereich unter dem Arm frei.",
-     "Ziehe die Hand langsam seitlich von A weg.",
-     "Bewegt sich der Arm, lass den EV3 aus und setze Stütze und Einlage wieder ein."
+     "Ein Erwachsener räumt bei ausgeschaltetem EV3 den Platz unter dem Arm frei.",
+     "Der Erwachsene zieht die Hand langsam seitlich von A weg.",
+     "Bewegt sich der Arm, setze Stütze und Einlage bei ausgeschaltetem EV3 wieder ein."
     ]
    ],
    "routes": [
@@ -15198,24 +15233,118 @@
    "pull": [],
    "text": [
     [
-     "Learn the first moves. C swings the arm 10° away from the EV3 and back.",
-     "B lowers it 6°. A closes and reopens the empty jaws. B lifts it back to level.",
-     "Clear the jaws, swing area and space below the arm."
+     "When the test runs, C first swings the arm 10° away from the EV3.",
+     "C then swings it back to the switch.",
+     "Remember these moves, but do not start yet."
     ],
     [
-     "Lær de første bevegelsene. C svinger armen 10° bort fra EV3-klossen og tilbake.",
-     "B senker den 6°. A lukker og åpner den tomme kloen. B løfter den tilbake til vannrett.",
-     "Rydd kloen, svingområdet og plassen under armen."
+     "Når testen går, svinger C først armen 10° bort fra EV3-klossen.",
+     "Deretter svinger C den tilbake til bryteren.",
+     "Husk disse bevegelsene, men ikke start ennå."
     ],
     [
-     "Запомните первые движения. C поворачивает стрелу на 10° от блока EV3 и обратно.",
-     "B опускает её на 6°. A закрывает и открывает пустой захват. B поднимает её обратно в горизонталь.",
-     "Освободите захват, зону поворота и место под стрелой."
+     "Во время проверки C сначала поворачивает стрелу на 10° от блока EV3.",
+     "Затем C возвращает её к кнопке.",
+     "Запомните эти движения, но пока не запускайте программу."
     ],
     [
-     "Merke dir die ersten Bewegungen. C schwenkt den Arm 10° vom EV3 weg und zurück.",
-     "B senkt ihn um 6°. A schließt und öffnet den leeren Greifer. B hebt ihn zurück in die Waagerechte.",
-     "Räume Greifer, Schwenkbereich und Platz unter dem Arm frei."
+     "Im Test schwenkt C den Arm zuerst 10° vom EV3 weg.",
+     "Danach schwenkt C ihn zurück zum Taster.",
+     "Merke dir diese Bewegungen, aber starte noch nicht."
+    ]
+   ],
+   "routes": [
+    "C",
+    "1",
+    "A",
+    "B",
+    "3"
+   ],
+   "away": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "watch-lift",
+   "refs": [],
+   "eye": [
+    -1,
+    0,
+    0
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Next, B lowers the arm by 6°.",
+     "A closes the empty jaws, then opens them again.",
+     "B lifts the arm back to level."
+    ],
+    [
+     "Så senker B armen 6°.",
+     "A lukker den tomme kloen og åpner den igjen.",
+     "B løfter armen tilbake til vannrett."
+    ],
+    [
+     "Затем B опускает стрелу на 6°.",
+     "A закрывает пустой захват и снова открывает его.",
+     "B поднимает стрелу обратно в горизонтальное положение."
+    ],
+    [
+     "Dann senkt B den Arm um 6°.",
+     "A schließt den leeren Greifer und öffnet ihn wieder.",
+     "B hebt den Arm zurück in die Waagerechte."
+    ]
+   ],
+   "routes": [
+    "C",
+    "1",
+    "A",
+    "B",
+    "3"
+   ],
+   "away": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "clear-path",
+   "refs": [],
+   "eye": [
+    0,
+    -1,
+    -0.001
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Clear the jaws and the red area around and below the arm.",
+     "Check that the arm stays level without support.",
+     "Keep a finger ready at Back to stop a wrong move, rubbing or a stall."
+    ],
+    [
+     "Rydd kloen og det røde området rundt og under armen.",
+     "Sjekk at armen holder seg vannrett uten støtte.",
+     "Hold en finger klar ved Back for å stoppe feil bevegelse, gnissing eller stans."
+    ],
+    [
+     "Освободите захват и красную зону вокруг стрелы и под ней.",
+     "Проверьте, что стрела держится горизонтально без опоры.",
+     "Держите палец у Back, чтобы остановить неверное движение, трение или заедание."
+    ],
+    [
+     "Räume den Greifer und den roten Bereich um und unter dem Arm frei.",
+     "Prüfe, ob der Arm ohne Stütze waagerecht bleibt.",
+     "Halte einen Finger an Back bereit, um falsche Bewegung, Reiben oder Stocken zu stoppen."
     ]
    ],
    "routes": [
@@ -15238,31 +15367,31 @@
    "id": "start-empty",
    "refs": [],
    "eye": [
-    0.2,
-    -1,
-    0.56
+    0.62,
+    -0.62,
+    -1
    ],
    "pull": [],
    "text": [
     [
-     "Watch each first move. Press Back at once on wrong motion, rubbing or a stall.",
-     "Start only if the arm stays level unaided, the path is clear and Back is within reach.",
-     "An adult holds Enter to start File Navigation → PyRBF → RobotArm."
+     "If all is well in step 190, an adult holds Enter to start File Navigation → PyRBF → RobotArm.",
+     "Compare each first move with steps 188 and 189.",
+     "Press Back at once if anything differs."
     ],
     [
-     "Følg med på hver første bevegelse. Trykk straks Back ved feil vei, gnissing eller stans.",
-     "Start bare hvis armen holder seg vannrett selv, banen er fri og du trygt når Back.",
-     "En voksen holder Enter inne for å starte File Navigation → PyRBF → RobotArm."
+     "Hvis alt stemmer i trinn 190, holder en voksen Enter inne for å starte File Navigation → PyRBF → RobotArm.",
+     "Sammenlign hver første bevegelse med trinn 188 og 189.",
+     "Trykk straks Back hvis noe avviker."
     ],
     [
-     "Следите за каждым первым движением. Сразу нажмите Back, если оно идёт в другую сторону или механизм трётся либо заедает.",
-     "Запуск допустим, только если стрела сама держится горизонтально, путь свободен и до Back легко дотянуться.",
-     "Взрослый удерживает Enter для запуска File Navigation → PyRBF → RobotArm."
+     "Если на шаге 190 всё в порядке, взрослый удерживает Enter для запуска File Navigation → PyRBF → RobotArm.",
+     "Сравните первое движение каждого мотора с шагами 188 и 189.",
+     "Сразу нажмите Back, если что-то отличается."
     ],
     [
-     "Achte auf jede erste Bewegung. Drücke sofort Back bei falscher Richtung, Reiben oder Stocken.",
-     "Nur starten, wenn der Arm selbst waagerecht bleibt, der Weg frei und Back sicher erreichbar ist.",
-     "Ein Erwachsener hält Enter zum Start von File Navigation → PyRBF → RobotArm gedrückt."
+     "Passt in Schritt 190 alles, hält ein Erwachsener Enter zum Start von File Navigation → PyRBF → RobotArm gedrückt.",
+     "Vergleiche jede erste Bewegung mit Schritt 188 und 189.",
+     "Drücke sofort Back, wenn etwas abweicht."
     ]
    ],
    "routes": [

@@ -153,6 +153,12 @@ def section(ids, pieces, *, fit_support=False):
     return image
 
 
+def pointer_view(pieces, w, h):
+    """The seated pointer just touching the switch button."""
+    items = [(*pieces[i], True) for i in (36, 37, 39, 40, 41, 42)]
+    return draw.straight(items, [.36, -1, -.73], w, h)
+
+
 def orientation(pieces, n):
     im = Image.new("RGB", (1420, 720), "white")
     ImageDraw.Draw(im).text((36, 22), str(n), font=draw.F(84), fill=draw.DARK)
@@ -179,13 +185,17 @@ SPACER_TOP = -452
 
 def framed(plate, *views):
     """One row. Place wide, matched views on the same baseline."""
-    space = plate.width // len(views)
+    cells = [plate.width // len(views)] * len(views)
+    if max(view.width for view in views) > cells[0]-20:
+        # Views of different widths share the space left over.
+        spare = (plate.width - sum(view.width for view in views)) // len(views)
+        cells = [view.width+spare for view in views]
     sheet = Image.new("RGB", (plate.width, plate.height + max(v.height for v in views) + 32), "white")
     sheet.paste(plate)
     for i, view in enumerate(views):
-        if view.width > space-20:
+        if view.width > cells[i]-20:
             raise ValueError("Detail too wide")
-        x, y = space*i + (space-view.width)//2, plate.height+12
+        x, y = sum(cells[:i]) + (cells[i]-view.width)//2, plate.height+12
         sheet.paste(view, (x, y))
         ImageDraw.Draw(sheet).rounded_rectangle((x-5, y-5, x+view.width+5, y+view.height+5),
                                                 12, outline=EDGE, width=4)
@@ -486,11 +496,23 @@ def render(file, n, frame, plan, pieces):
     if name == "join-base":
         plugs = options.pop("tags")
         cables = options.pop("cables")
+        # Until both halves meet, the leads from step 43 hang from the moving half.
+        (_, offset), = frame.pull
+        hanging = [leads.moved(leads.route(plan["routes"][k], pieces, loose=True), offset) for k in step["routes"]]
+        options["cables"] = [(cable, 906) for cable in hanging]
+        options["tags"] = [(port, cable[2][:3, 3], 0, -72, 901)
+                           for port, cable in zip(step["routes"], hanging, strict=True)]
     eye = step["eye"]
     if "pairs" in step.get("detail", {}):
         im = paired_panels(file, n, frame, pieces, options, old)
     elif name == "set-pointer":
         im = orientation(pieces, n)
+    elif name == "watch-lift":
+        im = Image.new("RGB", (1370, 130), "white")
+        ImageDraw.Draw(im).text((36, 22), str(n), font=draw.F(84), fill=draw.DARK)
+    elif name == "clear-path":
+        from initial_pose import swept
+        im = swept(n, pieces, frame.assembled, [cable for cable, _ in options["cables"]], (1370, 980))
     elif name in ("finish", "set-level", "hands-free", "first-check", "send-only",
                   "watch-return", "start-empty", "power-off"):
         pieces_in_view = [(*pieces[i], (0, 0, 0)) for i in frame.assembled]
@@ -500,7 +522,12 @@ def render(file, n, frame, plan, pieces):
     elif groups:
         # For an axle that exits an enclosed stack, look along the axle
         # from the far end. An oblique return view points into the case.
-        selector = draw.plan
+        selector, marks = draw.plan, draw.marks
+        covered = step.get("detail", {}).get("covered", [])
+        if covered:
+            # An earlier part hides these holes. Its own ring marks the way in.
+            behind = {i for i, k in enumerate(k for k in frame.before if k not in fixed) if k in covered}
+            draw.marks = lambda rows, shifts: [m for m in marks(rows, shifts) if m[2].row not in behind]
         if "exitEye" in step.get("detail", {}):
             def end_view(sight, first):
                 far = step["detail"]["exitEye"]
@@ -514,7 +541,7 @@ def render(file, n, frame, plan, pieces):
             im = draw.auto(file, n, old, groups, eye, hand=step.get("arrows", []),
                            whole=step.get("whole", False), **options)
         finally:
-            draw.plan = selector
+            draw.plan, draw.marks = selector, marks
         print(n, name, draw.REPORT[n], flush=True)
     else:
         im = draw.step(file, n, old, [], eye, **options)
@@ -571,18 +598,21 @@ def render(file, n, frame, plan, pieces):
         # Focus the second view on both brace pins without clipping either tip.
         zoom = wrist_targets(file, {**step, "detail": detail["brace"]}, pieces, 552, 560)
         im.paste(zoom, (im.width-576, max(190, (im.height-560)//2)))
-    if name == "stage-13":
+    if name in ("stage-13", "lock-deck"):
         # The brick remains attached beyond the cropped working area.
         overview, _ = assembled_view(plan, pieces, name, detail["context"], 850, 480)
         im = framed(im, overview)
     if "home" in detail:
         # The pointer sets the shaft angle. Relate the keyed connector and
         # support to the fixed EV3 so a quarter-turn error is visible.
-        view, project = assembled_view(plan, pieces, name, detail["home"], 990, 490)
+        view, project = assembled_view(plan, pieces, name, detail["home"], *detail["home"].get("size", (990, 490)))
         x, y = project([-360, -130, -171])
         ImageDraw.Draw(view).text((x, max(y, 24)), "A–D", anchor="mm", font=draw.F(29),
                                   fill=draw.DARK, stroke_width=3, stroke_fill="white")
-        im = framed(im, view)
+        if name == "mount-drive":
+            im = framed(im, view, pointer_view(pieces, 420, view.height))
+        else:
+            im = framed(im, view)
     if "stand" in detail:
         # A padded bench support and a loose spacer, separate from the kit.
         side = dict(eye=[-1, 0, 0], emphasis=[162, 179])
@@ -649,13 +679,16 @@ def render(file, n, frame, plan, pieces):
             eye = [.14, -1, -.23] if pointer else [-1, -.24, -.4]
             views.append(draw.tick(draw.straight(scene, eye, 622, 350), right))
         im = framed(im, *views)
-    if name in ("set-level", "first-check", "send-only", "start-empty"):
+    if name in ("set-level", "first-check", "send-only", "clear-path", "start-empty"):
         from initial_pose import checks
         im = checks(im, name, pieces)
     if name == "watch-return":
         from initial_pose import first_moves
-        swing, dip, grip = first_moves(pieces)
-        im = framed(framed(im, swing, dip), grip)
+        im = framed(im, *first_moves(pieces, name))
+    if name == "watch-lift":
+        from initial_pose import first_moves
+        dip, grip, lift = first_moves(pieces, name)
+        im = framed(framed(im, dip, grip), lift)
     if name in ("base-leads", "join-base", "stage-29", "lead-a", "lead-3"):
         ends = {"base-leads": [0], "join-base": [1]}.get(name, [0, 1])
         im = framed(im, *(plug_view(port, end, plan["routes"][port], pieces)

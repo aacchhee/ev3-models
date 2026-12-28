@@ -51,6 +51,13 @@ def route(spec, pieces, loose=False):
     return points, first, last
 
 
+def moved(cable, offset):
+    """Carry a lead and both plugs along with a loose half."""
+    points, first, last = cable
+    shift = assembly.shift(*offset)
+    return points + offset, shift @ first, shift @ last
+
+
 def geometry(points, first, last):
     """Clamp the tangent at each end to the cable stub in the moulded plug."""
     stations = np.r_[0., np.cumsum(np.linalg.norm(np.diff(points, axis=0), axis=1))]

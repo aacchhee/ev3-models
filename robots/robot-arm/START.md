@@ -26,7 +26,7 @@ Wait for **Verified**. This checks the default wiring and reads the saved progra
 ### Empty check
 
 Keep everyone outside the swept area and away from gears. Allow for a drop when power releases. Only proceed if Back is safely reachable.
-Compare the first move of each motor with step 188.
+Compare the first move of each motor with steps 188 and 189.
 
 - **C** swings the arm 10° away from the EV3, then back to the switch.
 - **B** lowers the arm by 6°.
@@ -64,7 +64,7 @@ Vent på **Verified**. Verktøyet sjekker standardkoblingen og leser tilbake pro
 ### Test uten last
 
 Hold alle unna tannhjul og hele bevegelsesområdet. Deler kan falle når motorene slipper. Du må nå Back trygt.
-Sammenlign den første bevegelsen til hver motor med trinn 188.
+Sammenlign den første bevegelsen til hver motor med trinn 188 og 189.
 
 - **C** svinger armen 10° bort fra EV3-klossen og så tilbake til bryteren.
 - **B** senker armen 6°.
@@ -102,7 +102,7 @@ python -m examples.send_checked --usb robot-arm BRICK_ID
 ### Проверка без груза
 
 Освободите всю зону движения и держитесь подальше от шестерён. При отпускании моторов механизм может опуститься. Нужен безопасный доступ к Back.
-Сравните первое движение каждого мотора с шагом 188.
+Сравните первое движение каждого мотора с шагами 188 и 189.
 
 - **C** поворачивает стрелу на 10° от блока EV3, затем обратно к кнопке.
 - **B** опускает стрелу на 6°.
@@ -140,7 +140,7 @@ Warte auf **Verified**. Das Werkzeug prüft die Standardbelegung und liest die g
 ### Test ohne Last
 
 Halte den Bewegungsbereich frei und Abstand zu Zahnrädern. Beim Freigeben der Motoren können Teile absinken. Back muss sicher erreichbar sein.
-Vergleiche die erste Bewegung jedes Motors mit Schritt 188.
+Vergleiche die erste Bewegung jedes Motors mit Schritt 188 und 189.
 
 - **C** schwenkt den Arm 10° vom EV3 weg und dann zurück zum Taster.
 - **B** senkt den Arm um 6°.

@@ -24,10 +24,10 @@ LEADS = {
     '3': (35, 'Colour · Farge · Цвет · Farbe'),
 }
 START = (
-    'Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, jaw tips and arm pivots. For step 118, have an adult prepare a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer.',
-    'Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klospisser og ledd. Be en voksen gjøre klar en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm til trinn 118.',
-    'Возьми один набор 45544. Оставь EV3 выключенным. Держи пальцы подальше от шестерён, концов захвата и шарниров. Для шага 118 попроси взрослого подготовить устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм.',
-    'Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greiferspitzen und Gelenken fern. Für Schritt 118 bereitet ein Erwachsener eine stabile, etwa 157 mm hohe Stütze mit schmaler Polsterfläche (etwa 12 × 12 mm) und eine weiche, 16 mm dicke Einlage vor.',
+    'Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, jaw tips and arm pivots. An adult prepares a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer, sets them in place in step 118 and leads steps 183–192. A helper holds the gripper motor in steps 160–169 and removes the stand in step 183.',
+    'Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klospisser og ledd. En voksen lager en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm, setter dem på plass i trinn 118 og leder trinn 183–192. En hjelper holder klomotoren i trinn 160–169 og fjerner støtten i trinn 183.',
+    'Возьми один набор 45544. Оставь EV3 выключенным. Держи пальцы подальше от шестерён, концов захвата и шарниров. Взрослый готовит устойчивую опору высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм, ставит их на шаге 118 и руководит шагами 183–192. Помощник держит мотор захвата на шагах 160–169 и убирает опору на шаге 183.',
+    'Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greiferspitzen und Gelenken fern. Ein Erwachsener bereitet eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm), und eine weiche, 16 mm dicke Einlage vor, setzt beide in Schritt 118 ein und leitet die Schritte 183–192. Ein Helfer hält den Greifermotor in den Schritten 160–169 und entfernt die Stütze in Schritt 183.',
 )
 ADAPTATION = (
     'From here on, the LEGO pages are for comparison only. Brick Studio added the six-piece reflector and the empty-gripper exercise.',

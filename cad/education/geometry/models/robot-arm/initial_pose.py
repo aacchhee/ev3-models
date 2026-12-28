@@ -14,18 +14,25 @@ def checks(plate, step, pieces):
         'send-only': [
             ((7,), [.1, -1, .04], 'EV3'),
             ((7, 276), [0, -.15, -1], 'PC   •   USB')],
+        'clear-path': [
+            ((7,), [.1, -1, .04], 'EV3'),
+            ((191, 194, 200, 223, 232, *range(233, 249)), [1, -.15, -.21], 'A   •   0 kg')],
         'start-empty': [
             ((7,), [.1, -1, .04], 'EV3'),
-            ((191, 194, 200, 223, 232, *range(233, 249)), [1, -.15, -.21], 'A   •   0 kg')]
+            (('C',), None, 'C   •   10°')]
     }
     width, height = plate.size
-    out = Image.new('RGB', (width, height + 412 + (88 if step in ("send-only", "start-empty") else 0)), 'white')
+    out = Image.new('RGB', (width, height + 412 + (88 if step in ("send-only", "clear-path", "start-empty") else 0)), 'white')
     out.paste(plate)
     pen = ImageDraw.Draw(out)
     for i, (ids, eye, text) in enumerate(scenes[step]):
-        view = draw.straight([(*pieces[k], True) for k in ids], eye, width // 2 - 40, 314)
         if ids == (7,):
-            view = button_panel(pieces[7], back_only=step == 'send-only')
+            view = button_panel(pieces[7], back_only=step != 'start-empty')
+        elif ids == ('C',):
+            # The first move to expect once the program starts.
+            view = first_moves(pieces, 'watch-return', 402)[0]
+        else:
+            view = draw.straight([(*pieces[k], True) for k in ids], eye, width // 2 - 40, 314)
         x = i * (width // 2)
         out.paste(view, (x + 20, height + 10))
         pen.rounded_rectangle((x + 6, height + 4, x + width // 2 - 6, out.height - 12),
@@ -67,8 +74,54 @@ def closed(pieces, angle):
     return out
 
 
-def first_moves(pieces):
-    """Show which way each motor must move first. Pale is the start, full colour is after."""
+def turned(angle):
+    """The base swings about the vertical axis through the turntable."""
+    import assembly
+    return assembly.rotation(-angle, 'y', [0, 0, 0])
+
+
+ARM = [*range(111, 261), *range(279, 285)]
+ABOVE = [0, -1, 0], [0, 0, -1]
+
+
+def swept(number, pieces, shown, cables, size):
+    """Look down on the start pose. The red area must stay clear while the arm swings."""
+    import numpy as np
+    from scipy.spatial import ConvexHull
+
+    eye, up = ABOVE
+    w, h = size
+    items = [(*pieces[k], True) for k in shown]
+    items += [(draw.tube(f'swept{i}', cable), 906, np.eye(4), True) for i, cable in enumerate(cables)]
+    cam = draw.camera(eye, up)
+    points = []
+    for angle in range(0, 11, 2):
+        for k in ARM:
+            faces = draw.coloured(pieces[k][0] + '.dat')[0].reshape(-1, 3)
+            at = turned(angle) @ pieces[k][2]
+            points.append((faces @ at[:3, :3].T + at[:3, 3]) @ cam[:2].T)
+    points = np.concatenate(points)
+    edge = points[ConvexHull(points).vertices]
+    # A hand's width around every pose, with round corners.
+    ring = np.array([[np.cos(a), np.sin(a)] for a in np.linspace(0, 2*np.pi, 48, endpoint=False)])
+    edge = (edge[:, None] + 90*ring).reshape(-1, 2)
+    edge = edge[ConvexHull(edge).vertices]
+    lo, hi = draw.frame(items, eye, 0, up)
+    lo, hi = np.minimum(lo, edge.min(0)), np.maximum(hi, edge.max(0))
+    scale = min((w-40)/(hi[0]-lo[0]), (h-40)/(hi[1]-lo[1]))
+    corner = (lo+hi)/2 - np.array([w, h])/(2*scale)
+    out = Image.new('RGB', size, 'white')
+    pen = ImageDraw.Draw(out)
+    pen.polygon([tuple(p) for p in (edge-corner)*scale], fill=(255, 226, 220), outline=(211, 34, 34), width=5)
+    colour, covered = draw.raster(items, eye, w, h, (*corner, scale), 2, up)
+    alpha = covered.reshape(h, 2, w, 2).mean((1, 3))
+    out.paste(Image.fromarray(colour.astype('uint8')), (0, 0), Image.fromarray((255*alpha).astype('uint8')))
+    pen.text((36, 22), str(number), font=draw.F(84), fill=draw.DARK)
+    return out
+
+
+def first_moves(pieces, step, height=None):
+    """One panel for each move of the empty test. Pale is the start, full colour is after."""
     import assembly
     import numpy as np
 
@@ -76,7 +129,6 @@ def first_moves(pieces):
         joint = pieces[249][2][:, 3]
         return assembly.shift(*(assembly.rotation(angle, 'x', pieces[167][2][:3, 3]) @ joint - joint)[:3])
 
-    arm = [*range(111, 261), *range(279, 285)]
     links = [*range(160, 177), *range(178, 185), *range(186, 261), *range(279, 285)]
     lower, upper = [assembly.rotation(6, 'x', pieces[k][2][:3, 3]) for k in (167, 146)]
     if not np.allclose(upper @ pieces[250][2][:, 3], wrist(6) @ pieces[250][2][:, 3]):
@@ -87,31 +139,39 @@ def first_moves(pieces):
             return lower
         return wrist(6) if 186 <= i <= 250 else upper
 
-    swing = assembly.rotation(-10, 'y', [0, 0, 0])
     jaws = closed(pieces, 35)
     # Outer edge of both front fingers, just above the tips.
     tips = [(side, (pieces[k][2] @ [0, 0, 88, 1])[:3]) for side, k in ((1, 241), (-1, 233))]
     base = [k for k in pieces if 7 <= k <= 110 or k == 276]
-    # Motor, pale parts, moved parts, camera, up, size and the arrow paths of the first move.
-    scenes = [
-        ('C   •   10°', [*base, *arm], {k: swing @ pieces[k][2] for k in arm}, [0, -1, 0], [0, 0, -1],
-         (650, 520), [[assembly.rotation(-d, 'y', [0, 0, 0])[:3, :3] @ [0, -300, -372]
-                       for d in np.linspace(0, 10, 21)]]),
-        ('B   •   6°', links, {k: dipped(k) @ pieces[k][2] for k in links}, [-1, 0, 0], [0, -1, 0],
-         (650, 520), [[(wrist(d) @ [0, -430, -338, 1])[:3] for d in (0, 6)]]),
-        ('A', [194, 199, 200, 201, 208, 215, 223, 232, *range(233, 249)], jaws, [0, 0, -1], [0, -1, 0],
-         (650, 400), [[tip + [side*d, 0, 0] for d in (52, 14)] for side, tip in tips]),
-    ]
+    tower = [*base, *(k for k in ARM if k not in links)]
+    level = {k: pieces[k][2] for k in pieces}
+    away = {k: turned(10) @ level[k] for k in ARM}
+    down = {k: dipped(k) @ level[k] for k in links}
+    arc = [turned(d)[:3, :3] @ [0, -300, -372] for d in np.linspace(0, 10, 21)]
+    fall = [(wrist(d) @ [0, -430, -338, 1])[:3] for d in (0, 6)]
+    grip = [194, 199, 200, 201, 208, 215, 223, 232, *range(233, 249)]
+    side, front = ([-1, 0, 0], [0, -1, 0]), ([0, 0, -1], [0, -1, 0])
+    # Label, fixed parts, moving parts before and after, camera with up, height and arrow paths.
+    scenes = {
+        'watch-return': [
+            ('C   •   10°', base, ARM, level, away, ABOVE, 640, [arc]),
+            ('C   •   1  ON', base, ARM, away, level, ABOVE, 640, [arc[::-1]])],
+        'watch-lift': [
+            ('B   •   6°', tower, links, level, down, side, 660, [fall]),
+            ('A', grip, jaws, level, jaws, front, 660, [[tip + [s*d, 0, 0] for d in (52, 14)] for s, tip in tips]),
+            ('B   •   0°', tower, links, down, level, side, 660, [fall[::-1]])]
+    }
     views = []
-    for label, still, moved, eye, up, (w, h), arrows in scenes:
-        pale = [(*pieces[k], False) for k in still]
-        solid = [(*pieces[k][:2], m, True) for k, m in moved.items()]
+    for number, (label, still, moving, start, end, (eye, up), h, arrows) in enumerate(scenes[step], 1):
+        w, h = 650, height or h
+        pale = [(*pieces[k], False) for k in still] + [(*pieces[k][:2], start[k], False) for k in moving]
+        solid = [(*pieces[k][:2], end[k], True) for k in moving]
         cam = draw.camera(eye, up)
         lo, hi = draw.frame(pale + solid, eye, 0, up)
         ends = [cam @ p for path in arrows for p in path]
         lo = np.minimum(lo, np.min(ends, axis=0)[:2] - 6)
         hi = np.maximum(hi, np.max(ends, axis=0)[:2] + 6)
-        room = h - 70
+        room = h if height else h - 70
         scale = min((w-40)/(hi[0]-lo[0]), (room-30)/(hi[1]-lo[1]))
         corner = (lo+hi)/2 - np.array([w, room])/(2*scale)
         box = (*corner, scale)
@@ -123,9 +183,15 @@ def first_moves(pieces):
         pen = ImageDraw.Draw(view)
         for path in arrows:
             arrow(pen, [((cam @ p)[:2] - corner)*scale for p in path])
+        if height:
+            views.append(view)
+            continue
         out = Image.new('RGB', (w, h), 'white')
         out.paste(view)
-        ImageDraw.Draw(out).text((w//2, h-36), label, anchor='mm', font=draw.F(40), fill=draw.DARK)
+        pen = ImageDraw.Draw(out)
+        pen.text((w//2, h-36), label, anchor='mm', font=draw.F(40), fill=draw.DARK)
+        pen.ellipse((12, 12, 64, 64), fill=draw.DARK)
+        pen.text((38, 38), str(number), anchor='mm', font=draw.F(34), fill='white')
         views.append(out)
     return views
 

@@ -46,13 +46,16 @@ def chapter_lines(plan):
             yield f"          plate: robot-arm-{n:02}"
         if n >= 183:
             hint = "armTrace" if n < 186 else "armHalt"
-            yield f"          hint: armReady {hint} benchGuide"
+            # The panels of the lift and jaw moves leave out the leads.
+            close = "armViews " if key == "watch-lift" else ""
+            yield f"          hint: armReady {close}{hint} benchGuide"
         elif n >= 179:
-            yield "          hint: armTarget added"
+            # The last two close-ups show the arm without its five leads.
+            yield "          hint: armTarget added" + (" armViews" if n > 180 else "")
         elif key in ("base-leads", "join-base", "stage-29", "lead-a", "lead-3"):
             yield "          hint: armPorts"
         elif not any(any(offset) for _, offset in step.get("pull", [])):
-            yield '          hint: ""'
+            yield '          hint: ' + ("armViews" if step.get("away") else '""')
         elif step.get("draw") or step.get("away"):
             yield "          hint: added armViews"
         yield "          text: " + encoded(words)

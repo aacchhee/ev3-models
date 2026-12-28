@@ -2,13 +2,13 @@
 
 [LEGO Education](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [LDraw](../../../../../ldraw/AUTHORS.md)
 
-**EN** · Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, jaw tips and arm pivots. For step 118, have an adult prepare a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer.
+**EN** · Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0). Use one 45544 set. Leave the EV3 off. Keep fingers away from the gears, jaw tips and arm pivots. An adult prepares a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer, sets them in place in step 118 and leads steps 183–192. A helper holds the gripper motor in steps 160–169 and removes the stand in step 183.
 
-**NB** · Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klospisser og ledd. Be en voksen gjøre klar en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm til trinn 118.
+**NB** · Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Bruk ett 45544-sett. La EV3 være avslått. Hold fingrene unna tannhjul, klospisser og ledd. En voksen lager en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm, setter dem på plass i trinn 118 og leder trinn 183–192. En hjelper holder klomotoren i trinn 160–169 og fjerner støtten i trinn 183.
 
-**RU** · Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Возьми один набор 45544. Оставь EV3 выключенным. Держи пальцы подальше от шестерён, концов захвата и шарниров. Для шага 118 попроси взрослого подготовить устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм.
+**RU** · Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0). Возьми один набор 45544. Оставь EV3 выключенным. Держи пальцы подальше от шестерён, концов захвата и шарниров. Взрослый готовит устойчивую опору высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм, ставит их на шаге 118 и руководит шагами 183–192. Помощник держит мотор захвата на шагах 160–169 и убирает опору на шаге 183.
 
-**DE** · Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greiferspitzen und Gelenken fern. Für Schritt 118 bereitet ein Erwachsener eine stabile, etwa 157 mm hohe Stütze mit schmaler Polsterfläche (etwa 12 × 12 mm) und eine weiche, 16 mm dicke Einlage vor.
+**DE** · Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0). Nimm ein Set 45544. Lass den EV3 ausgeschaltet. Halte die Finger von Zahnrädern, Greiferspitzen und Gelenken fern. Ein Erwachsener bereitet eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm), und eine weiche, 16 mm dicke Einlage vor, setzt beide in Schritt 118 ein und leitet die Schritte 183–192. Ein Helfer hält den Greifermotor in den Schritten 160–169 und entfernt die Stütze in Schritt 183.
 
 ![Robot Arm H25](../../../../../studio/guides/lessons/cad-tracked/robot-arm-reference.png)
 
@@ -98,7 +98,7 @@
 
 <a id="step-1"></a>
 
-## 1 / 190 · [LEGO 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3)
+## 1 / 192 · [LEGO 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3)
 
 2 × `6587` · 2 × `57519`
 
@@ -114,7 +114,7 @@
 
 <a id="step-2"></a>
 
-## 2 / 190 · [LEGO 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3)
+## 2 / 192 · [LEGO 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3)
 
 2 × `57519`
 
@@ -130,7 +130,7 @@
 
 <a id="step-3"></a>
 
-## 3 / 190 · [LEGO 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=4)
+## 3 / 192 · [LEGO 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=4)
 
 1 × `99141c01` · 1 × `95656`
 
@@ -146,7 +146,7 @@
 
 <a id="step-4"></a>
 
-## 4 / 190 · [LEGO 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=5)
+## 4 / 192 · [LEGO 5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=5)
 
 2 × `2780`
 
@@ -162,7 +162,7 @@
 
 <a id="step-5"></a>
 
-## 5 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
+## 5 / 192 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
 1 × `32278` · 2 × `32054`
 
@@ -178,7 +178,7 @@
 
 <a id="step-6"></a>
 
-## 6 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
+## 6 / 192 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
 1 × `2780`
 
@@ -194,7 +194,7 @@
 
 <a id="step-7"></a>
 
-## 7 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
+## 7 / 192 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
 1 × `55615`
 
@@ -210,7 +210,7 @@
 
 <a id="step-8"></a>
 
-## 8 / 190 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
+## 8 / 192 · [LEGO 6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=6)
 
 1 × `32526`
 
@@ -226,7 +226,7 @@
 
 <a id="step-9"></a>
 
-## 9 / 190 · [LEGO 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=8)
+## 9 / 192 · [LEGO 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=8)
 
 ![H25 · 9](../../../../../studio/guides/lessons/cad-tracked/robot-arm-09.png)
 
@@ -240,7 +240,7 @@
 
 <a id="step-10"></a>
 
-## 10 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
+## 10 / 192 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
 1 × `32278` · 2 × `32054`
 
@@ -256,7 +256,7 @@
 
 <a id="step-11"></a>
 
-## 11 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
+## 11 / 192 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
 1 × `2780`
 
@@ -272,7 +272,7 @@
 
 <a id="step-12"></a>
 
-## 12 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
+## 12 / 192 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
 1 × `55615`
 
@@ -288,7 +288,7 @@
 
 <a id="step-13"></a>
 
-## 13 / 190 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
+## 13 / 192 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=7)
 
 1 × `32526`
 
@@ -304,7 +304,7 @@
 
 <a id="step-14"></a>
 
-## 14 / 190 · [LEGO 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=9)
+## 14 / 192 · [LEGO 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=9)
 
 ![H25 · 14](../../../../../studio/guides/lessons/cad-tracked/robot-arm-14.png)
 
@@ -318,7 +318,7 @@
 
 <a id="step-15"></a>
 
-## 15 / 190 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=10)
+## 15 / 192 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=10)
 
 2 × `6558` · 2 × `62462`
 
@@ -334,7 +334,7 @@
 
 <a id="step-16"></a>
 
-## 16 / 190 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=10)
+## 16 / 192 · [LEGO 10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=10)
 
 ![H25 · 16](../../../../../studio/guides/lessons/cad-tracked/robot-arm-16.png)
 
@@ -348,7 +348,7 @@
 
 <a id="step-17"></a>
 
-## 17 / 190 · [LEGO 11](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=11)
+## 17 / 192 · [LEGO 11](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=11)
 
 1 × `95658` · 1 × `48989`
 
@@ -364,7 +364,7 @@
 
 <a id="step-18"></a>
 
-## 18 / 190 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
+## 18 / 192 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
 
 1 × `3706` · 1 × `3713`
 
@@ -380,7 +380,7 @@
 
 <a id="step-19"></a>
 
-## 19 / 190 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
+## 19 / 192 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
 
 ![H25 · 19](../../../../../studio/guides/lessons/cad-tracked/robot-arm-19.png)
 
@@ -394,7 +394,7 @@
 
 <a id="step-20"></a>
 
-## 20 / 190 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
+## 20 / 192 · [LEGO 12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=12)
 
 1 × `32270`
 
@@ -410,7 +410,7 @@
 
 <a id="step-21"></a>
 
-## 21 / 190 · [LEGO 13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=13)
+## 21 / 192 · [LEGO 13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=13)
 
 1 × `6558`
 
@@ -426,7 +426,7 @@
 
 <a id="step-22"></a>
 
-## 22 / 190 · [LEGO 13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=13)
+## 22 / 192 · [LEGO 13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=13)
 
 1 × `32316`
 
@@ -442,7 +442,7 @@
 
 <a id="step-23"></a>
 
-## 23 / 190 · [LEGO 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=14)
+## 23 / 192 · [LEGO 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=14)
 
 1 × `32523`
 
@@ -458,7 +458,7 @@
 
 <a id="step-24"></a>
 
-## 24 / 190 · [LEGO 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=14)
+## 24 / 192 · [LEGO 14](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=14)
 
 1 × `6558`
 
@@ -474,7 +474,7 @@
 
 <a id="step-25"></a>
 
-## 25 / 190 · [LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=15)
+## 25 / 192 · [LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=15)
 
 1 × `3706` · 1 × `95648`
 
@@ -490,7 +490,7 @@
 
 <a id="step-26"></a>
 
-## 26 / 190 · [LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=15)
+## 26 / 192 · [LEGO 15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=15)
 
 ![H25 · 26](../../../../../studio/guides/lessons/cad-tracked/robot-arm-26.png)
 
@@ -504,7 +504,7 @@
 
 <a id="step-27"></a>
 
-## 27 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+## 27 / 192 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
 
 1 × `32009` · 1 × `55013`
 
@@ -520,7 +520,7 @@
 
 <a id="step-28"></a>
 
-## 28 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+## 28 / 192 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
 
 1 × `41669`
 
@@ -536,7 +536,7 @@
 
 <a id="step-29"></a>
 
-## 29 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+## 29 / 192 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
 
 1 × `3713`
 
@@ -552,7 +552,7 @@
 
 <a id="step-30"></a>
 
-## 30 / 190 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
+## 30 / 192 · [LEGO 16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=16)
 
 1 × `3713`
 
@@ -568,7 +568,7 @@
 
 <a id="step-31"></a>
 
-## 31 / 190 · [LEGO 17](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=17)
+## 31 / 192 · [LEGO 17](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=17)
 
 ![H25 · 31](../../../../../studio/guides/lessons/cad-tracked/robot-arm-31.png)
 
@@ -582,7 +582,7 @@
 
 <a id="step-32"></a>
 
-## 32 / 190 · [LEGO 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=18)
+## 32 / 192 · [LEGO 18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=18)
 
 1 × `32498`
 
@@ -598,7 +598,7 @@
 
 <a id="step-33"></a>
 
-## 33 / 190 · [LEGO 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=19)
+## 33 / 192 · [LEGO 19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=19)
 
 1 × `32013` · 1 × `4519`
 
@@ -614,7 +614,7 @@
 
 <a id="step-34"></a>
 
-## 34 / 190 · [LEGO 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=20)
+## 34 / 192 · [LEGO 20](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=20)
 
 1 × `32014`
 
@@ -630,7 +630,7 @@
 
 <a id="step-35"></a>
 
-## 35 / 190 · [LEGO 21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=21)
+## 35 / 192 · [LEGO 21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=21)
 
 2 × `32556`
 
@@ -646,7 +646,7 @@
 
 <a id="step-36"></a>
 
-## 36 / 190 · [LEGO 22](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=22)
+## 36 / 192 · [LEGO 22](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=22)
 
 2 × `64179`
 
@@ -662,7 +662,7 @@
 
 <a id="step-37"></a>
 
-## 37 / 190 · [LEGO 23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=23)
+## 37 / 192 · [LEGO 23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=23)
 
 2 × `6558` · 1 × `40490`
 
@@ -678,7 +678,7 @@
 
 <a id="step-38"></a>
 
-## 38 / 190 · [LEGO 23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=23)
+## 38 / 192 · [LEGO 23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=23)
 
 ![H25 · 38](../../../../../studio/guides/lessons/cad-tracked/robot-arm-38.png)
 
@@ -692,7 +692,7 @@
 
 <a id="step-39"></a>
 
-## 39 / 190 · [LEGO 24](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=24)
+## 39 / 192 · [LEGO 24](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=24)
 
 ![H25 · 39](../../../../../studio/guides/lessons/cad-tracked/robot-arm-39.png)
 
@@ -706,7 +706,7 @@
 
 <a id="step-40"></a>
 
-## 40 / 190 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
+## 40 / 192 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
 
 1 × `32140` · 1 × `43093` · 2 × `2780`
 
@@ -722,7 +722,7 @@
 
 <a id="step-41"></a>
 
-## 41 / 190 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
+## 41 / 192 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
 
 1 × `32140` · 1 × `43093` · 2 × `2780`
 
@@ -738,7 +738,7 @@
 
 <a id="step-42"></a>
 
-## 42 / 190 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
+## 42 / 192 · [LEGO 25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=25)
 
 ![H25 · 42](../../../../../studio/guides/lessons/cad-tracked/robot-arm-42.png)
 
@@ -752,7 +752,7 @@
 
 <a id="step-43"></a>
 
-## 43 / 190 · [LEGO 26](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=26)
+## 43 / 192 · [LEGO 26](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=26)
 
 25 cm → **C** · 25 cm → **1**
 
@@ -768,7 +768,7 @@
 
 <a id="step-44"></a>
 
-## 44 / 190 · [LEGO 26](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=26) · [LEGO 27](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=27)
+## 44 / 192 · [LEGO 26](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=26) · [LEGO 27](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=27)
 
 ![H25 · 44](../../../../../studio/guides/lessons/cad-tracked/robot-arm-44.png)
 
@@ -782,7 +782,7 @@
 
 <a id="step-45"></a>
 
-## 45 / 190 · [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=28)
+## 45 / 192 · [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=28)
 
 2 × `32009` · 4 × `32054`
 
@@ -798,7 +798,7 @@
 
 <a id="step-46"></a>
 
-## 46 / 190 · [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=28)
+## 46 / 192 · [LEGO 28](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=28)
 
 4 × `43093`
 
@@ -814,7 +814,7 @@
 
 <a id="step-47"></a>
 
-## 47 / 190 · [LEGO 29](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=29)
+## 47 / 192 · [LEGO 29](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=29)
 
 1 × `32524`
 
@@ -830,7 +830,7 @@
 
 <a id="step-48"></a>
 
-## 48 / 190 · [LEGO 30](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=30)
+## 48 / 192 · [LEGO 30](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=30)
 
 2 × `55615`
 
@@ -846,7 +846,7 @@
 
 <a id="step-49"></a>
 
-## 49 / 190 · [LEGO 31](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=31)
+## 49 / 192 · [LEGO 31](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=31)
 
 2 × `40490`
 
@@ -862,7 +862,7 @@
 
 <a id="step-50"></a>
 
-## 50 / 190 · [LEGO 32](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=32)
+## 50 / 192 · [LEGO 32](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=32)
 
 ![H25 · 50](../../../../../studio/guides/lessons/cad-tracked/robot-arm-50.png)
 
@@ -876,7 +876,7 @@
 
 <a id="step-51"></a>
 
-## 51 / 190 · [LEGO 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33)
+## 51 / 192 · [LEGO 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33)
 
 1 × `32525` · 4 × `2780`
 
@@ -892,7 +892,7 @@
 
 <a id="step-52"></a>
 
-## 52 / 190 · [LEGO 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33)
+## 52 / 192 · [LEGO 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33)
 
 1 × `87082`
 
@@ -908,7 +908,7 @@
 
 <a id="step-53"></a>
 
-## 53 / 190 · [LEGO 34](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=34)
+## 53 / 192 · [LEGO 34](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=34)
 
 2 × `48989`
 
@@ -924,7 +924,7 @@
 
 <a id="step-54"></a>
 
-## 54 / 190 · [LEGO 35](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=35)
+## 54 / 192 · [LEGO 35](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=35)
 
 2 × `6558`
 
@@ -940,7 +940,7 @@
 
 <a id="step-55"></a>
 
-## 55 / 190 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=36)
+## 55 / 192 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=36)
 
 1 × `99009` · 1 × `99010`
 
@@ -956,7 +956,7 @@
 
 <a id="step-56"></a>
 
-## 56 / 190 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=36)
+## 56 / 192 · [LEGO 36](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=36)
 
 ![H25 · 56](../../../../../studio/guides/lessons/cad-tracked/robot-arm-56.png)
 
@@ -970,7 +970,7 @@
 
 <a id="step-57"></a>
 
-## 57 / 190 · [LEGO 37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=37)
+## 57 / 192 · [LEGO 37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=37)
 
 1 × `32525`
 
@@ -986,7 +986,7 @@
 
 <a id="step-58"></a>
 
-## 58 / 190 · [LEGO 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=38)
+## 58 / 192 · [LEGO 38](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=38)
 
 2 × `6629`
 
@@ -1002,7 +1002,7 @@
 
 <a id="step-59"></a>
 
-## 59 / 190 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=39)
+## 59 / 192 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=39)
 
 2 × `32034` · 4 × `32062`
 
@@ -1018,7 +1018,7 @@
 
 <a id="step-60"></a>
 
-## 60 / 190 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=39)
+## 60 / 192 · [LEGO 39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=39)
 
 ![H25 · 60](../../../../../studio/guides/lessons/cad-tracked/robot-arm-60.png)
 
@@ -1032,7 +1032,7 @@
 
 <a id="step-61"></a>
 
-## 61 / 190 · [LEGO 40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=40)
+## 61 / 192 · [LEGO 40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=40)
 
 2 × `6558` · 2 × `2780`
 
@@ -1048,7 +1048,7 @@
 
 <a id="step-62"></a>
 
-## 62 / 190 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=41)
+## 62 / 192 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=41)
 
 2 × `6629` · 2 × `2780`
 
@@ -1064,7 +1064,7 @@
 
 <a id="step-63"></a>
 
-## 63 / 190 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=41)
+## 63 / 192 · [LEGO 41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=41)
 
 ![H25 · 63](../../../../../studio/guides/lessons/cad-tracked/robot-arm-63.png)
 
@@ -1078,7 +1078,7 @@
 
 <a id="step-64"></a>
 
-## 64 / 190 · [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=42)
+## 64 / 192 · [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=42)
 
 2 × `2780` · 1 × `32524`
 
@@ -1094,7 +1094,7 @@
 
 <a id="step-65"></a>
 
-## 65 / 190 · [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=42)
+## 65 / 192 · [LEGO 42](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=42)
 
 ![H25 · 65](../../../../../studio/guides/lessons/cad-tracked/robot-arm-65.png)
 
@@ -1108,7 +1108,7 @@
 
 <a id="step-66"></a>
 
-## 66 / 190 · [LEGO 43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=43)
+## 66 / 192 · [LEGO 43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=43)
 
 ![H25 · 66](../../../../../studio/guides/lessons/cad-tracked/robot-arm-66.png)
 
@@ -1122,7 +1122,7 @@
 
 <a id="step-67"></a>
 
-## 67 / 190 · [LEGO 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=44)
+## 67 / 192 · [LEGO 44](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=44)
 
 2 × `32054`
 
@@ -1138,7 +1138,7 @@
 
 <a id="step-68"></a>
 
-## 68 / 190 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=45)
+## 68 / 192 · [LEGO 45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=45)
 
 2 × `32526`
 
@@ -1154,7 +1154,7 @@
 
 <a id="step-69"></a>
 
-## 69 / 190 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=46)
+## 69 / 192 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=46)
 
 1 × `32013` · 1 × `6558`
 
@@ -1170,7 +1170,7 @@
 
 <a id="step-70"></a>
 
-## 70 / 190 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=46)
+## 70 / 192 · [LEGO 46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=46)
 
 ![H25 · 70](../../../../../studio/guides/lessons/cad-tracked/robot-arm-70.png)
 
@@ -1184,7 +1184,7 @@
 
 <a id="step-71"></a>
 
-## 71 / 190 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
+## 71 / 192 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
 
 1 × `32524` · 4 × `6558`
 
@@ -1200,7 +1200,7 @@
 
 <a id="step-72"></a>
 
-## 72 / 190 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
+## 72 / 192 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
 
 1 × `87082`
 
@@ -1216,7 +1216,7 @@
 
 <a id="step-73"></a>
 
-## 73 / 190 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
+## 73 / 192 · [LEGO 47](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=47)
 
 1 × `63869`
 
@@ -1232,7 +1232,7 @@
 
 <a id="step-74"></a>
 
-## 74 / 190 · [LEGO 48](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=48)
+## 74 / 192 · [LEGO 48](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=48)
 
 ![H25 · 74](../../../../../studio/guides/lessons/cad-tracked/robot-arm-74.png)
 
@@ -1246,7 +1246,7 @@
 
 <a id="step-75"></a>
 
-## 75 / 190 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=49)
+## 75 / 192 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=49)
 
 2 × `2780` · 1 × `32524`
 
@@ -1262,7 +1262,7 @@
 
 <a id="step-76"></a>
 
-## 76 / 190 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=49)
+## 76 / 192 · [LEGO 49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=49)
 
 ![H25 · 76](../../../../../studio/guides/lessons/cad-tracked/robot-arm-76.png)
 
@@ -1276,7 +1276,7 @@
 
 <a id="step-77"></a>
 
-## 77 / 190 · [LEGO 50](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=50)
+## 77 / 192 · [LEGO 50](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=50)
 
 2 × `60484`
 
@@ -1292,7 +1292,7 @@
 
 <a id="step-78"></a>
 
-## 78 / 190 · [LEGO 51](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=51)
+## 78 / 192 · [LEGO 51](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=51)
 
 ![H25 · 78](../../../../../studio/guides/lessons/cad-tracked/robot-arm-78.png)
 
@@ -1306,7 +1306,7 @@
 
 <a id="step-79"></a>
 
-## 79 / 190 · [LEGO 52](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=52)
+## 79 / 192 · [LEGO 52](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=52)
 
 1 × `95658` · 1 × `3737`
 
@@ -1322,7 +1322,7 @@
 
 <a id="step-80"></a>
 
-## 80 / 190 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
+## 80 / 192 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
 
 1 × `4519` · 1 × `32184`
 
@@ -1338,7 +1338,7 @@
 
 <a id="step-81"></a>
 
-## 81 / 190 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
+## 81 / 192 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
 
 ![H25 · 81](../../../../../studio/guides/lessons/cad-tracked/robot-arm-81.png)
 
@@ -1352,7 +1352,7 @@
 
 <a id="step-82"></a>
 
-## 82 / 190 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
+## 82 / 192 · [LEGO 53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=53)
 
 1 × `44294`
 
@@ -1368,7 +1368,7 @@
 
 <a id="step-83"></a>
 
-## 83 / 190 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=54)
+## 83 / 192 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=54)
 
 2 × `59443` · 2 × `4519`
 
@@ -1384,7 +1384,7 @@
 
 <a id="step-84"></a>
 
-## 84 / 190 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=54)
+## 84 / 192 · [LEGO 54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=54)
 
 ![H25 · 84](../../../../../studio/guides/lessons/cad-tracked/robot-arm-84.png)
 
@@ -1398,7 +1398,7 @@
 
 <a id="step-85"></a>
 
-## 85 / 190 · [LEGO 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=55)
+## 85 / 192 · [LEGO 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=55)
 
 2 × `40490` · 2 × `6558`
 
@@ -1414,7 +1414,7 @@
 
 <a id="step-86"></a>
 
-## 86 / 190 · [LEGO 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=55)
+## 86 / 192 · [LEGO 55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=55)
 
 ![H25 · 86](../../../../../studio/guides/lessons/cad-tracked/robot-arm-86.png)
 
@@ -1428,7 +1428,7 @@
 
 <a id="step-87"></a>
 
-## 87 / 190 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=56)
+## 87 / 192 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=56)
 
 2 × `32271` · 2 × `43093`
 
@@ -1444,7 +1444,7 @@
 
 <a id="step-88"></a>
 
-## 88 / 190 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=56)
+## 88 / 192 · [LEGO 56](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=56)
 
 ![H25 · 88](../../../../../studio/guides/lessons/cad-tracked/robot-arm-88.png)
 
@@ -1458,7 +1458,7 @@
 
 <a id="step-89"></a>
 
-## 89 / 190 · [LEGO 57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=57)
+## 89 / 192 · [LEGO 57](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=57)
 
 2 × `42003`
 
@@ -1474,7 +1474,7 @@
 
 <a id="step-90"></a>
 
-## 90 / 190 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
+## 90 / 192 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
 
 1 × `32271` · 1 × `4519` · 1 × `43093`
 
@@ -1490,7 +1490,7 @@
 
 <a id="step-91"></a>
 
-## 91 / 190 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
+## 91 / 192 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
 
 3 × `2780`
 
@@ -1506,7 +1506,7 @@
 
 <a id="step-92"></a>
 
-## 92 / 190 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
+## 92 / 192 · [LEGO 58](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58)
 
 1 × `32140`
 
@@ -1522,7 +1522,7 @@
 
 <a id="step-93"></a>
 
-## 93 / 190 · [LEGO 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=59)
+## 93 / 192 · [LEGO 59](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=59)
 
 ![H25 · 93](../../../../../studio/guides/lessons/cad-tracked/robot-arm-93.png)
 
@@ -1536,7 +1536,7 @@
 
 <a id="step-94"></a>
 
-## 94 / 190 · [LEGO 60](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=60)
+## 94 / 192 · [LEGO 60](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=60)
 
 1 × `10928`
 
@@ -1552,7 +1552,7 @@
 
 <a id="step-95"></a>
 
-## 95 / 190 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=61)
+## 95 / 192 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=61)
 
 1 × `32034` · 2 × `32062`
 
@@ -1568,7 +1568,7 @@
 
 <a id="step-96"></a>
 
-## 96 / 190 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=61)
+## 96 / 192 · [LEGO 61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=61)
 
 ![H25 · 96](../../../../../studio/guides/lessons/cad-tracked/robot-arm-96.png)
 
@@ -1582,7 +1582,7 @@
 
 <a id="step-97"></a>
 
-## 97 / 190 · [LEGO 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=62)
+## 97 / 192 · [LEGO 62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=62)
 
 ![H25 · 97](../../../../../studio/guides/lessons/cad-tracked/robot-arm-97.png)
 
@@ -1596,7 +1596,7 @@
 
 <a id="step-98"></a>
 
-## 98 / 190 · [LEGO 63](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=63)
+## 98 / 192 · [LEGO 63](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=63)
 
 4 × `32054`
 
@@ -1612,7 +1612,7 @@
 
 <a id="step-99"></a>
 
-## 99 / 190 · [LEGO 64](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=64)
+## 99 / 192 · [LEGO 64](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=64)
 
 1 × `41239` · 2 × `2780`
 
@@ -1628,7 +1628,7 @@
 
 <a id="step-100"></a>
 
-## 100 / 190 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=65)
+## 100 / 192 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=65)
 
 1 × `41239`
 
@@ -1644,7 +1644,7 @@
 
 <a id="step-101"></a>
 
-## 101 / 190 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=65)
+## 101 / 192 · [LEGO 65](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=65)
 
 1 × `32556`
 
@@ -1660,7 +1660,7 @@
 
 <a id="step-102"></a>
 
-## 102 / 190 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=66)
+## 102 / 192 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=66)
 
 1 × `32009` · 2 × `6558`
 
@@ -1676,7 +1676,7 @@
 
 <a id="step-103"></a>
 
-## 103 / 190 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=66)
+## 103 / 192 · [LEGO 66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=66)
 
 ![H25 · 103](../../../../../studio/guides/lessons/cad-tracked/robot-arm-103.png)
 
@@ -1690,7 +1690,7 @@
 
 <a id="step-104"></a>
 
-## 104 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+## 104 / 192 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
 
 1 × `3737` · 1 × `32073` · 1 × `32449`
 
@@ -1706,7 +1706,7 @@
 
 <a id="step-105"></a>
 
-## 105 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+## 105 / 192 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
 
 1 × `32449`
 
@@ -1722,7 +1722,7 @@
 
 <a id="step-106"></a>
 
-## 106 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+## 106 / 192 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
 
 2 × `32140` · 2 × `6558` · 2 × `2780`
 
@@ -1738,7 +1738,7 @@
 
 <a id="step-107"></a>
 
-## 107 / 190 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
+## 107 / 192 · [LEGO 67](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67)
 
 ![H25 · 107](../../../../../studio/guides/lessons/cad-tracked/robot-arm-107.png)
 
@@ -1752,7 +1752,7 @@
 
 <a id="step-108"></a>
 
-## 108 / 190 · [LEGO 68](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=68)
+## 108 / 192 · [LEGO 68](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=68)
 
 ![H25 · 108](../../../../../studio/guides/lessons/cad-tracked/robot-arm-108.png)
 
@@ -1766,7 +1766,7 @@
 
 <a id="step-109"></a>
 
-## 109 / 190 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=69)
+## 109 / 192 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=69)
 
 ![H25 · 109](../../../../../studio/guides/lessons/cad-tracked/robot-arm-109.png)
 
@@ -1780,7 +1780,7 @@
 
 <a id="step-110"></a>
 
-## 110 / 190 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=69)
+## 110 / 192 · [LEGO 69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=69)
 
 1 × `3649`
 
@@ -1796,7 +1796,7 @@
 
 <a id="step-111"></a>
 
-## 111 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+## 111 / 192 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
 
 1 × `41239` · 2 × `2780`
 
@@ -1812,7 +1812,7 @@
 
 <a id="step-112"></a>
 
-## 112 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+## 112 / 192 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
 
 1 × `32525`
 
@@ -1828,7 +1828,7 @@
 
 <a id="step-113"></a>
 
-## 113 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+## 113 / 192 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
 
 1 × `32556`
 
@@ -1844,7 +1844,7 @@
 
 <a id="step-114"></a>
 
-## 114 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+## 114 / 192 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
 
 1 × `60483` · 1 × `4519` · 1 × `6558`
 
@@ -1860,7 +1860,7 @@
 
 <a id="step-115"></a>
 
-## 115 / 190 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
+## 115 / 192 · [LEGO 70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=70)
 
 ![H25 · 115](../../../../../studio/guides/lessons/cad-tracked/robot-arm-115.png)
 
@@ -1874,7 +1874,7 @@
 
 <a id="step-116"></a>
 
-## 116 / 190 · [LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=71)
+## 116 / 192 · [LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=71)
 
 ![H25 · 116](../../../../../studio/guides/lessons/cad-tracked/robot-arm-116.png)
 
@@ -1888,7 +1888,7 @@
 
 <a id="step-117"></a>
 
-## 117 / 190 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=72)
+## 117 / 192 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=72)
 
 1 × `32034` · 1 × `4519`
 
@@ -1904,7 +1904,7 @@
 
 <a id="step-118"></a>
 
-## 118 / 190 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=72)
+## 118 / 192 · [LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=72)
 
 ![H25 · 118](../../../../../studio/guides/lessons/cad-tracked/robot-arm-118.png)
 
@@ -1918,7 +1918,7 @@
 
 <a id="step-119"></a>
 
-## 119 / 190 · [LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=73)
+## 119 / 192 · [LEGO 73](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=73)
 
 1 × `32184` · 1 × `32073`
 
@@ -1934,7 +1934,7 @@
 
 <a id="step-120"></a>
 
-## 120 / 190 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
+## 120 / 192 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
 
 1 × `6536`
 
@@ -1950,7 +1950,7 @@
 
 <a id="step-121"></a>
 
-## 121 / 190 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
+## 121 / 192 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
 
 1 × `40490`
 
@@ -1966,7 +1966,7 @@
 
 <a id="step-122"></a>
 
-## 122 / 190 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
+## 122 / 192 · [LEGO 74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=74)
 
 1 × `6536`
 
@@ -1982,7 +1982,7 @@
 
 <a id="step-123"></a>
 
-## 123 / 190 · [LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=75)
+## 123 / 192 · [LEGO 75](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=75)
 
 1 × `32184`
 
@@ -1998,7 +1998,7 @@
 
 <a id="step-124"></a>
 
-## 124 / 190 · [LEGO 76](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=76)
+## 124 / 192 · [LEGO 76](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=76)
 
 2 × `2780`
 
@@ -2014,7 +2014,7 @@
 
 <a id="step-125"></a>
 
-## 125 / 190 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
+## 125 / 192 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
 
 1 × `99773` · 2 × `4519`
 
@@ -2030,7 +2030,7 @@
 
 <a id="step-126"></a>
 
-## 126 / 190 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
+## 126 / 192 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
 
 2 × `32123a`
 
@@ -2046,7 +2046,7 @@
 
 <a id="step-127"></a>
 
-## 127 / 190 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
+## 127 / 192 · [LEGO 77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=77)
 
 ![H25 · 127](../../../../../studio/guides/lessons/cad-tracked/robot-arm-127.png)
 
@@ -2060,7 +2060,7 @@
 
 <a id="step-128"></a>
 
-## 128 / 190 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
+## 128 / 192 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
 
 1 × `32073` · 1 × `3648b`
 
@@ -2076,7 +2076,7 @@
 
 <a id="step-129"></a>
 
-## 129 / 190 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
+## 129 / 192 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
 
 ![H25 · 129](../../../../../studio/guides/lessons/cad-tracked/robot-arm-129.png)
 
@@ -2090,7 +2090,7 @@
 
 <a id="step-130"></a>
 
-## 130 / 190 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
+## 130 / 192 · [LEGO 78](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=78)
 
 1 × `6589`
 
@@ -2106,7 +2106,7 @@
 
 <a id="step-131"></a>
 
-## 131 / 190 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
+## 131 / 192 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
 
 1 × `32523` · 2 × `2780`
 
@@ -2122,7 +2122,7 @@
 
 <a id="step-132"></a>
 
-## 132 / 190 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
+## 132 / 192 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
 
 1 × `99455`
 
@@ -2138,7 +2138,7 @@
 
 <a id="step-133"></a>
 
-## 133 / 190 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
+## 133 / 192 · [LEGO 79](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=79)
 
 ![H25 · 133](../../../../../studio/guides/lessons/cad-tracked/robot-arm-133.png)
 
@@ -2152,7 +2152,7 @@
 
 <a id="step-134"></a>
 
-## 134 / 190 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=80)
+## 134 / 192 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=80)
 
 1 × `4519`
 
@@ -2168,7 +2168,7 @@
 
 <a id="step-135"></a>
 
-## 135 / 190 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=80)
+## 135 / 192 · [LEGO 80](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=80)
 
 1 × `32270`
 
@@ -2184,7 +2184,7 @@
 
 <a id="step-136"></a>
 
-## 136 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 136 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 1 × `32316` · 2 × `6558`
 
@@ -2200,7 +2200,7 @@
 
 <a id="step-137"></a>
 
-## 137 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 137 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 2 × `42003`
 
@@ -2216,7 +2216,7 @@
 
 <a id="step-138"></a>
 
-## 138 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 138 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 2 × `43093`
 
@@ -2232,7 +2232,7 @@
 
 <a id="step-139"></a>
 
-## 139 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 139 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 ![H25 · 139](../../../../../studio/guides/lessons/cad-tracked/robot-arm-139.png)
 
@@ -2246,7 +2246,7 @@
 
 <a id="step-140"></a>
 
-## 140 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 140 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 1 × `32316` · 2 × `6558`
 
@@ -2262,7 +2262,7 @@
 
 <a id="step-141"></a>
 
-## 141 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 141 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 2 × `42003`
 
@@ -2278,7 +2278,7 @@
 
 <a id="step-142"></a>
 
-## 142 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 142 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 2 × `43093`
 
@@ -2294,7 +2294,7 @@
 
 <a id="step-143"></a>
 
-## 143 / 190 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
+## 143 / 192 · [LEGO 81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=81)
 
 ![H25 · 143](../../../../../studio/guides/lessons/cad-tracked/robot-arm-143.png)
 
@@ -2308,7 +2308,7 @@
 
 <a id="step-144"></a>
 
-## 144 / 190 · [LEGO 82](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=82)
+## 144 / 192 · [LEGO 82](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=82)
 
 ![H25 · 144](../../../../../studio/guides/lessons/cad-tracked/robot-arm-144.png)
 
@@ -2322,7 +2322,7 @@
 
 <a id="step-145"></a>
 
-## 145 / 190 · [LEGO 83](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=83)
+## 145 / 192 · [LEGO 83](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=83)
 
 1 × `32073`
 
@@ -2338,7 +2338,7 @@
 
 <a id="step-146"></a>
 
-## 146 / 190 · [LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=84)
+## 146 / 192 · [LEGO 84](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=84)
 
 2 × `32123a`
 
@@ -2354,7 +2354,7 @@
 
 <a id="step-147"></a>
 
-## 147 / 190 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=85)
+## 147 / 192 · [LEGO 85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=85)
 
 1 × `99773`
 
@@ -2370,7 +2370,7 @@
 
 <a id="step-148"></a>
 
-## 148 / 190 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
+## 148 / 192 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
 
 2 × `32073` · 2 × `3713`
 
@@ -2386,7 +2386,7 @@
 
 <a id="step-149"></a>
 
-## 149 / 190 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
+## 149 / 192 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
 
 ![H25 · 149](../../../../../studio/guides/lessons/cad-tracked/robot-arm-149.png)
 
@@ -2400,7 +2400,7 @@
 
 <a id="step-150"></a>
 
-## 150 / 190 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
+## 150 / 192 · [LEGO 86](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=86)
 
 2 × `3713`
 
@@ -2416,7 +2416,7 @@
 
 <a id="step-151"></a>
 
-## 151 / 190 · [LEGO 87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=87)
+## 151 / 192 · [LEGO 87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=87)
 
 1 × `3648b`
 
@@ -2432,7 +2432,7 @@
 
 <a id="step-152"></a>
 
-## 152 / 190 · [LEGO 88](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=88)
+## 152 / 192 · [LEGO 88](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=88)
 
 2 × `3673`
 
@@ -2448,7 +2448,7 @@
 
 <a id="step-153"></a>
 
-## 153 / 190 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=89)
+## 153 / 192 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=89)
 
 2 × `32348`
 
@@ -2464,7 +2464,7 @@
 
 <a id="step-154"></a>
 
-## 154 / 190 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=89)
+## 154 / 192 · [LEGO 89](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=89)
 
 2 × `3673`
 
@@ -2480,7 +2480,7 @@
 
 <a id="step-155"></a>
 
-## 155 / 190 · [LEGO 90](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=90)
+## 155 / 192 · [LEGO 90](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=90)
 
 2 × `32523`
 
@@ -2496,7 +2496,7 @@
 
 <a id="step-156"></a>
 
-## 156 / 190 · [LEGO 91](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=91)
+## 156 / 192 · [LEGO 91](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=91)
 
 2 × `3673`
 
@@ -2512,7 +2512,7 @@
 
 <a id="step-157"></a>
 
-## 157 / 190 · [LEGO 92](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=92)
+## 157 / 192 · [LEGO 92](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=92)
 
 2 × `32348`
 
@@ -2528,7 +2528,7 @@
 
 <a id="step-158"></a>
 
-## 158 / 190 · [LEGO 92](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=92)
+## 158 / 192 · [LEGO 92](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=92)
 
 2 × `3673`
 
@@ -2544,7 +2544,7 @@
 
 <a id="step-159"></a>
 
-## 159 / 190 · [LEGO 93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=93)
+## 159 / 192 · [LEGO 93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=93)
 
 2 × `32523`
 
@@ -2560,7 +2560,7 @@
 
 <a id="step-160"></a>
 
-## 160 / 190 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=94)
+## 160 / 192 · [LEGO 94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=94)
 
 ![H25 · 160](../../../../../studio/guides/lessons/cad-tracked/robot-arm-160.png)
 
@@ -2574,23 +2574,23 @@
 
 <a id="step-161"></a>
 
-## 161 / 190 · [LEGO 95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=95)
+## 161 / 192 · [LEGO 95](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=95)
 
 50 cm → **A**
 
 ![H25 · 161](../../../../../studio/guides/lessons/cad-tracked/robot-arm-161.png)
 
-**EN** · 1. Connect the gripper motor to A with the 50 cm lead.<br>2. Arch the slack high outside the wrist, above the other leads.<br>3. Fitted leads are grey. Keep the loop off links and gears.
+**EN** · 1. Connect the gripper motor to A with the 50 cm lead.<br>2. Arch the slack high outside the wrist, above the fitted leads shown in grey.<br>3. Keep the loop off links and gears.
 
-**NB** · 1. Koble klomotoren til A med 50 cm-kabelen.<br>2. Legg slakken i en høy bue utenfor håndleddet, over de andre kablene.<br>3. Tilkoblede kabler er grå. Hold buen unna armer og tannhjul.
+**NB** · 1. Koble klomotoren til A med 50 cm-kabelen.<br>2. Legg slakken i en høy bue utenfor håndleddet, over de tilkoblede kablene som er vist i grått.<br>3. Hold buen unna armer og tannhjul.
 
-**RU** · 1. Подключи мотор захвата к A кабелем 50 см.<br>2. Уложи запас кабеля высокой дугой снаружи запястья над остальными проводами.<br>3. Серым показаны подключённые кабели. Держи петлю вдали от тяг и шестерён.
+**RU** · 1. Подключи мотор захвата к A кабелем 50 см.<br>2. Уложи запас кабеля высокой дугой снаружи запястья над уже подключёнными кабелями, показанными серым.<br>3. Держи петлю вдали от тяг и шестерён.
 
-**DE** · 1. Verbinde den Greifermotor über das 50-cm-Kabel mit A.<br>2. Lege den freien Bogen hoch außen am Handgelenk über die anderen Kabel.<br>3. Angeschlossene Kabel sind grau. Halte die Schlaufe von Hebeln und Zahnrädern fern.
+**DE** · 1. Verbinde den Greifermotor über das 50-cm-Kabel mit A.<br>2. Lege den freien Bogen hoch außen am Handgelenk über die schon angeschlossenen, grau gezeigten Kabel.<br>3. Halte die Schlaufe von Hebeln und Zahnrädern fern.
 
 <a id="step-162"></a>
 
-## 162 / 190 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
+## 162 / 192 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
 
 1 × `41239` · 2 × `2780`
 
@@ -2606,7 +2606,7 @@
 
 <a id="step-163"></a>
 
-## 163 / 190 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
+## 163 / 192 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
 
 1 × `41239`
 
@@ -2622,7 +2622,7 @@
 
 <a id="step-164"></a>
 
-## 164 / 190 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
+## 164 / 192 · [LEGO 96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=96)
 
 ![H25 · 164](../../../../../studio/guides/lessons/cad-tracked/robot-arm-164.png)
 
@@ -2636,7 +2636,7 @@
 
 <a id="step-165"></a>
 
-## 165 / 190 · [LEGO 97](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=97)
+## 165 / 192 · [LEGO 97](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=97)
 
 1 × `32525` · 2 × `2780`
 
@@ -2652,7 +2652,7 @@
 
 <a id="step-166"></a>
 
-## 166 / 190 · [LEGO 98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=98)
+## 166 / 192 · [LEGO 98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=98)
 
 1 × `41239`
 
@@ -2668,7 +2668,7 @@
 
 <a id="step-167"></a>
 
-## 167 / 190 · [LEGO 99](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=99)
+## 167 / 192 · [LEGO 99](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=99)
 
 1 × `48989`
 
@@ -2684,7 +2684,7 @@
 
 <a id="step-168"></a>
 
-## 168 / 190 · [LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=100)
+## 168 / 192 · [LEGO 100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=100)
 
 1 × `95650`
 
@@ -2700,7 +2700,7 @@
 
 <a id="step-169"></a>
 
-## 169 / 190 · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+## 169 / 192 · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
 
 ![H25 · 169](../../../../../studio/guides/lessons/cad-tracked/robot-arm-169.png)
 
@@ -2714,7 +2714,7 @@
 
 <a id="step-170"></a>
 
-## 170 / 190 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
+## 170 / 192 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
 
 1 × `32271` · 1 × `43093` · 3 × `2780`
 
@@ -2730,7 +2730,7 @@
 
 <a id="step-171"></a>
 
-## 171 / 190 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
+## 171 / 192 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
 
 1 × `32140`
 
@@ -2746,7 +2746,7 @@
 
 <a id="step-172"></a>
 
-## 172 / 190 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
+## 172 / 192 · [LEGO 102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=102)
 
 ![H25 · 172](../../../../../studio/guides/lessons/cad-tracked/robot-arm-172.png)
 
@@ -2760,7 +2760,7 @@
 
 <a id="step-173"></a>
 
-## 173 / 190 · [LEGO 103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=103)
+## 173 / 192 · [LEGO 103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=103)
 
 1 × `10928`
 
@@ -2776,7 +2776,7 @@
 
 <a id="step-174"></a>
 
-## 174 / 190 · [LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=104)
+## 174 / 192 · [LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=104)
 
 1 × `3649`
 
@@ -2792,7 +2792,7 @@
 
 <a id="step-175"></a>
 
-## 175 / 190 · [LEGO 105](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=105)
+## 175 / 192 · [LEGO 105](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=105)
 
 35 cm → **B**
 
@@ -2808,7 +2808,7 @@
 
 <a id="step-176"></a>
 
-## 176 / 190 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=106)
+## 176 / 192 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=106)
 
 1 × `64682` · 4 × `2780` · 1 × `64392`
 
@@ -2824,7 +2824,7 @@
 
 <a id="step-177"></a>
 
-## 177 / 190 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=106)
+## 177 / 192 · [LEGO 106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=106)
 
 ![H25 · 177](../../../../../studio/guides/lessons/cad-tracked/robot-arm-177.png)
 
@@ -2838,7 +2838,7 @@
 
 <a id="step-178"></a>
 
-## 178 / 190 · [LEGO 107](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=107)
+## 178 / 192 · [LEGO 107](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=107)
 
 35 cm → **3**
 
@@ -2854,7 +2854,7 @@
 
 <a id="step-179"></a>
 
-## 179 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+## 179 / 192 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
 
 **EN** · From here on, the LEGO pages are for comparison only. Brick Studio added the six-piece reflector and the empty-gripper exercise.
 
@@ -2878,7 +2878,7 @@
 
 <a id="step-180"></a>
 
-## 180 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+## 180 / 192 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
 
 2 × `32123a`
 
@@ -2894,7 +2894,7 @@
 
 <a id="step-181"></a>
 
-## 181 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+## 181 / 192 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
 
 ![H25 · 181](../../../../../studio/guides/lessons/cad-tracked/robot-arm-181.png)
 
@@ -2908,7 +2908,7 @@
 
 <a id="step-182"></a>
 
-## 182 / 190 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
+## 182 / 192 · Brick Studio · [LEGO 101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=101)
 
 1 × `60483`
 
@@ -2924,7 +2924,7 @@
 
 <a id="step-183"></a>
 
-## 183 / 190 · Brick Studio · [LEGO 108](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=108)
+## 183 / 192 · Brick Studio · [LEGO 108](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=108)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -2948,7 +2948,7 @@
 
 <a id="step-184"></a>
 
-## 184 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+## 184 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -2972,7 +2972,7 @@
 
 <a id="step-185"></a>
 
-## 185 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+## 185 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -2986,17 +2986,17 @@
 
 ![H25 · 185](../../../../../studio/guides/lessons/cad-tracked/robot-arm-185.png)
 
-**EN** · 1. Adult only, EV3 off. Clear the space below the arm.<br>2. Ease your hand away from A to the side.<br>3. If the arm shifts, keep power off and restore the stand and spacer.
+**EN** · 1. With the EV3 off, an adult clears the space below the arm.<br>2. The adult eases their hand away from A to the side.<br>3. If the arm shifts, put the stand and spacer back with the EV3 still off.
 
-**NB** · 1. Kun voksne, EV3 av. Rydd plassen under armen.<br>2. Trekk hånden rolig til siden fra A.<br>3. Ved bevegelse, la strømmen være av og sett støtten og mellomlegget tilbake.
+**NB** · 1. En voksen rydder plassen under armen mens EV3 er av.<br>2. Den voksne trekker hånden rolig til siden fra A.<br>3. Hvis armen beveger seg, sett tilbake støtten og mellomlegget mens EV3 fortsatt er av.
 
-**RU** · 1. Только для взрослых, EV3 выключен. Освободите место под стрелой.<br>2. Медленно уберите руку с A в сторону.<br>3. При смещении оставьте питание выключенным и верните опору и прокладку.
+**RU** · 1. Взрослый освобождает место под стрелой при выключенном EV3.<br>2. Взрослый медленно убирает руку с A в сторону.<br>3. Если стрела сместилась, верните опору и прокладку, не включая EV3.
 
-**DE** · 1. Nur für Erwachsene, EV3 aus. Halte den Bereich unter dem Arm frei.<br>2. Ziehe die Hand langsam seitlich von A weg.<br>3. Bewegt sich der Arm, lass den EV3 aus und setze Stütze und Einlage wieder ein.
+**DE** · 1. Ein Erwachsener räumt bei ausgeschaltetem EV3 den Platz unter dem Arm frei.<br>2. Der Erwachsene zieht die Hand langsam seitlich von A weg.<br>3. Bewegt sich der Arm, setze Stütze und Einlage bei ausgeschaltetem EV3 wieder ein.
 
 <a id="step-186"></a>
 
-## 186 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+## 186 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -3020,7 +3020,7 @@
 
 <a id="step-187"></a>
 
-## 187 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+## 187 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -3044,7 +3044,7 @@
 
 <a id="step-188"></a>
 
-## 188 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+## 188 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -3058,17 +3058,17 @@
 
 ![H25 · 188](../../../../../studio/guides/lessons/cad-tracked/robot-arm-188.png)
 
-**EN** · 1. Learn the first moves. C swings the arm 10° away from the EV3 and back.<br>2. B lowers it 6°. A closes and reopens the empty jaws. B lifts it back to level.<br>3. Clear the jaws, swing area and space below the arm.
+**EN** · 1. When the test runs, C first swings the arm 10° away from the EV3.<br>2. C then swings it back to the switch.<br>3. Remember these moves, but do not start yet.
 
-**NB** · 1. Lær de første bevegelsene. C svinger armen 10° bort fra EV3-klossen og tilbake.<br>2. B senker den 6°. A lukker og åpner den tomme kloen. B løfter den tilbake til vannrett.<br>3. Rydd kloen, svingområdet og plassen under armen.
+**NB** · 1. Når testen går, svinger C først armen 10° bort fra EV3-klossen.<br>2. Deretter svinger C den tilbake til bryteren.<br>3. Husk disse bevegelsene, men ikke start ennå.
 
-**RU** · 1. Запомните первые движения. C поворачивает стрелу на 10° от блока EV3 и обратно.<br>2. B опускает её на 6°. A закрывает и открывает пустой захват. B поднимает её обратно в горизонталь.<br>3. Освободите захват, зону поворота и место под стрелой.
+**RU** · 1. Во время проверки C сначала поворачивает стрелу на 10° от блока EV3.<br>2. Затем C возвращает её к кнопке.<br>3. Запомните эти движения, но пока не запускайте программу.
 
-**DE** · 1. Merke dir die ersten Bewegungen. C schwenkt den Arm 10° vom EV3 weg und zurück.<br>2. B senkt ihn um 6°. A schließt und öffnet den leeren Greifer. B hebt ihn zurück in die Waagerechte.<br>3. Räume Greifer, Schwenkbereich und Platz unter dem Arm frei.
+**DE** · 1. Im Test schwenkt C den Arm zuerst 10° vom EV3 weg.<br>2. Danach schwenkt C ihn zurück zum Taster.<br>3. Merke dir diese Bewegungen, aber starte noch nicht.
 
 <a id="step-189"></a>
 
-## 189 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+## 189 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -3082,17 +3082,17 @@
 
 ![H25 · 189](../../../../../studio/guides/lessons/cad-tracked/robot-arm-189.png)
 
-**EN** · 1. Watch each first move. Press Back at once on wrong motion, rubbing or a stall.<br>2. Start only if the arm stays level unaided, the path is clear and Back is within reach.<br>3. An adult holds Enter to start File Navigation → PyRBF → RobotArm.
+**EN** · 1. Next, B lowers the arm by 6°.<br>2. A closes the empty jaws, then opens them again.<br>3. B lifts the arm back to level.
 
-**NB** · 1. Følg med på hver første bevegelse. Trykk straks Back ved feil vei, gnissing eller stans.<br>2. Start bare hvis armen holder seg vannrett selv, banen er fri og du trygt når Back.<br>3. En voksen holder Enter inne for å starte File Navigation → PyRBF → RobotArm.
+**NB** · 1. Så senker B armen 6°.<br>2. A lukker den tomme kloen og åpner den igjen.<br>3. B løfter armen tilbake til vannrett.
 
-**RU** · 1. Следите за каждым первым движением. Сразу нажмите Back, если оно идёт в другую сторону или механизм трётся либо заедает.<br>2. Запуск допустим, только если стрела сама держится горизонтально, путь свободен и до Back легко дотянуться.<br>3. Взрослый удерживает Enter для запуска File Navigation → PyRBF → RobotArm.
+**RU** · 1. Затем B опускает стрелу на 6°.<br>2. A закрывает пустой захват и снова открывает его.<br>3. B поднимает стрелу обратно в горизонтальное положение.
 
-**DE** · 1. Achte auf jede erste Bewegung. Drücke sofort Back bei falscher Richtung, Reiben oder Stocken.<br>2. Nur starten, wenn der Arm selbst waagerecht bleibt, der Weg frei und Back sicher erreichbar ist.<br>3. Ein Erwachsener hält Enter zum Start von File Navigation → PyRBF → RobotArm gedrückt.
+**DE** · 1. Dann senkt B den Arm um 6°.<br>2. A schließt den leeren Greifer und öffnet ihn wieder.<br>3. B hebt den Arm zurück in die Waagerechte.
 
 <a id="step-190"></a>
 
-## 190 / 190 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+## 190 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
 
 [EV3 · START](../../../../../robots/robot-arm/START.md)
 
@@ -3105,6 +3105,54 @@
 **DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
 
 ![H25 · 190](../../../../../studio/guides/lessons/cad-tracked/robot-arm-190.png)
+
+**EN** · 1. Clear the jaws and the red area around and below the arm.<br>2. Check that the arm stays level without support.<br>3. Keep a finger ready at Back to stop a wrong move, rubbing or a stall.
+
+**NB** · 1. Rydd kloen og det røde området rundt og under armen.<br>2. Sjekk at armen holder seg vannrett uten støtte.<br>3. Hold en finger klar ved Back for å stoppe feil bevegelse, gnissing eller stans.
+
+**RU** · 1. Освободите захват и красную зону вокруг стрелы и под ней.<br>2. Проверьте, что стрела держится горизонтально без опоры.<br>3. Держите палец у Back, чтобы остановить неверное движение, трение или заедание.
+
+**DE** · 1. Räume den Greifer und den roten Bereich um und unter dem Arm frei.<br>2. Prüfe, ob der Arm ohne Stütze waagerecht bleibt.<br>3. Halte einen Finger an Back bereit, um falsche Bewegung, Reiben oder Stocken zu stoppen.
+
+<a id="step-191"></a>
+
+## 191 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Stock EV3. Back stops the program. Enter is read once. Releasing it does not stop motion. The arm can drop.
+
+**NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
+
+**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+
+**DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
+
+![H25 · 191](../../../../../studio/guides/lessons/cad-tracked/robot-arm-191.png)
+
+**EN** · 1. If all is well in step 190, an adult holds Enter to start File Navigation → PyRBF → RobotArm.<br>2. Compare each first move with steps 188 and 189.<br>3. Press Back at once if anything differs.
+
+**NB** · 1. Hvis alt stemmer i trinn 190, holder en voksen Enter inne for å starte File Navigation → PyRBF → RobotArm.<br>2. Sammenlign hver første bevegelse med trinn 188 og 189.<br>3. Trykk straks Back hvis noe avviker.
+
+**RU** · 1. Если на шаге 190 всё в порядке, взрослый удерживает Enter для запуска File Navigation → PyRBF → RobotArm.<br>2. Сравните первое движение каждого мотора с шагами 188 и 189.<br>3. Сразу нажмите Back, если что-то отличается.
+
+**DE** · 1. Passt in Schritt 190 alles, hält ein Erwachsener Enter zum Start von File Navigation → PyRBF → RobotArm gedrückt.<br>2. Vergleiche jede erste Bewegung mit Schritt 188 und 189.<br>3. Drücke sofort Back, wenn etwas abweicht.
+
+<a id="step-192"></a>
+
+## 192 / 192 · Brick Studio · [LEGO 109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=109)
+
+[EV3 · START](../../../../../robots/robot-arm/START.md)
+
+**EN** · Stock EV3. Back stops the program. Enter is read once. Releasing it does not stop motion. The arm can drop.
+
+**NB** · Original EV3. Back stopper programmet. Enter leses én gang. Å slippe den stopper ikke bevegelsen. Armen kan falle.
+
+**RU** · Штатная EV3. Back останавливает программу. Enter читается один раз. Отпускание не остановит движение. Стрела может упасть.
+
+**DE** · Original-EV3. Back stoppt das Programm. Enter wird einmal abgefragt. Loslassen stoppt die Bewegung nicht. Der Arm kann absinken.
+
+![H25 · 192](../../../../../studio/guides/lessons/cad-tracked/robot-arm-192.png)
 
 **EN** · 1. Stand clear as the motors release and the arm may drop.<br>2. Wait for everything to settle.<br>3. Switch off before touching or resetting the arm.
 

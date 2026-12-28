@@ -217,7 +217,15 @@ robodoz3r:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   power:
     - ["6 AA batteries. The rechargeable EV3 pack is too thick.", "6 AA-batterier. Den oppladbare EV3-batteripakken er for tykk.", "6 батареек AA. Аккумулятор EV3 слишком толстый.", "6 AA-Batterien. Der EV3-Akku ist zu dick."]
-robot-arm: ["Core Set 45544 with rechargeable pack. Power off. Keep fingers clear of gears, jaws and pivots. For step 118, have an adult prepare a stable padded stand about 157 mm high with a narrow top (about 12 × 12 mm) and a soft 16 mm spacer.", "Grunnsett 45544 med oppladbart batteri. Strøm av. Hold fingrene unna tannhjul, klo og ledd. Be en voksen gjøre klar en stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm), og et mykt mellomlegg på 16 mm til trinn 118.", "Базовый набор 45544 с аккумулятором. Питание выключено. Береги пальцы у шестерён, захвата и шарниров. Для шага 118 попроси взрослого подготовить устойчивую подставку высотой около 157 мм с мягким узким верхом (около 12 × 12 мм) и мягкую прокладку толщиной 16 мм.", "Basis-Set 45544 mit Akku. Strom aus. Finger weg von Zahnrädern, Greifer und Gelenken. Für Schritt 118 bereitet ein Erwachsener eine stabile, etwa 157 mm hohe Stütze mit schmaler Polsterfläche (etwa 12 × 12 mm) und eine weiche, 16 mm dicke Einlage vor."]
+robot-arm:
+  base:
+    - ["Core Set 45544 with rechargeable pack", "Grunnsett 45544 med oppladbart batteri", "Базовый набор 45544 с аккумулятором", "Basis-Set 45544 mit Akku"]
+    - ["Keep the power off and fingers clear of gears, jaws and pivots.", "La strømmen være av, og hold fingrene unna tannhjul, klo og ledd.", "Не включай питание и береги пальцы у шестерён, захвата и шарниров.", "Lass den Strom aus und halte die Finger von Zahnrädern, Greifer und Gelenken fern."]
+    - ["An adult places the stand in step 118 and leads steps 183–192.", "En voksen setter støtten på plass i trinn 118 og leder trinn 183–192.", "Взрослый ставит опору на шаге 118 и руководит шагами 183–192.", "Ein Erwachsener setzt die Stütze in Schritt 118 ein und leitet die Schritte 183–192."]
+    - ["A helper holds the gripper motor in steps 160–169 and removes the stand in step 183.", "En hjelper holder klomotoren i trinn 160–169 og fjerner støtten i trinn 183.", "Помощник держит мотор захвата на шагах 160–169 и убирает опору на шаге 183.", "Ein Helfer hält den Greifermotor in den Schritten 160–169 und entfernt die Stütze in Schritt 183."]
+  materials:
+    - ["A steady padded stand about 157 mm high with a narrow top (about 12 × 12 mm)", "En stødig, polstret støtte, ca. 157 mm høy med smal topp (ca. 12 × 12 mm)", "Устойчивая опора высотой около 157 мм с мягким узким верхом (около 12 × 12 мм)", "Eine stabile, gepolsterte Stütze, etwa 157 mm hoch mit schmaler Oberseite (etwa 12 × 12 mm)"]
+    - ["A soft spacer 16 mm thick", "Et mykt mellomlegg på 16 mm", "Мягкая прокладка толщиной 16 мм", "Eine weiche, 16 mm dicke Einlage"]
 roost3r: ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
 sambot:
   base:
