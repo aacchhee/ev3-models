@@ -2,7 +2,6 @@
 from argparse import ArgumentParser
 from collections import Counter
 from hashlib import sha256
-from itertools import combinations
 import json
 from pathlib import Path
 import sys
@@ -10,7 +9,6 @@ from xml.etree import ElementTree
 from zipfile import ZipFile
 
 import numpy as np
-import open3d as o3d
 from scipy.spatial import cKDTree
 import yaml
 
@@ -20,8 +18,7 @@ GUIDES = ROOT / "studio/guides"
 sys.path[:0] = [str(HERE.parent), str(ROOT / "cad"), str(ROOT / "tools/routine-check")]
 from buildsteps import piece, plug, rows
 from count_guide import norm, short
-from lesson import LessonLibrary, cable_path
-from sight import scene
+from lesson import LessonLibrary, check_leads, loose
 from step_plan import load
 
 # Device, plug at the device, plug at the brick. Count each lead only once.
@@ -95,11 +92,11 @@ def inventory(option, plan, parts, steps):
     print(option, total.total(), "parts and", len([1 for _, p, _ in CABLES.values() if p in parts]), "leads")
 
 
-def routes(parts, plan, solids):
+def routes(parts, plan, solids, shell):
     steps = {step["id"]: step for step in plan["steps"]}
     # Loose ends are shown before installation and again during battery
     # service. The same motor leads stay attached at their motor sockets.
-    paths = {"ready": {}, "loose": {}, "unplug": {}}
+    names = {"ready": [], "loose": [], "unplug": []}
     free = steps["route-cables"]["routes"]
     require(free == steps["fit-ev3"]["routes"], "Moved leads while lowering the brick")
     unplug = steps["release-ev3"]["off"]
@@ -111,7 +108,8 @@ def routes(parts, plan, solids):
             "Stationary gyro lead")
     if 36 in parts:
         require({31, 32, 36} <= set(lift[0]), "Gyro must stay with the brick")
-        require(np.allclose(plan["routes"]["lifted-2"], np.add(plan["routes"]["2"], lift[1])),
+        fixed, lifted = plan["routes"]["2"], plan["routes"]["lifted-2"]
+        require(lifted == {**fixed, "points": np.add(fixed["points"], lift[1]).tolist(), "moves": [lift[1]] * 2},
                 "Gyro lead must move with the brick")
     else:
         require(not {"2", "lifted-2"}.intersection(plan["routes"]), "Gyro lead on spacer build")
@@ -125,39 +123,21 @@ def routes(parts, plan, solids):
             name, _, pos, rotation = parts[ref]
             require(name == "933c01" and np.allclose(rotation, matrix, atol=.001)
                     and np.linalg.norm(np.subtract(pos, target)) < 4.5, f"Plug {ref} at {socket}")
-        for stage, group in paths.items():
-            if stage == "ready" or port == "2":
-                key, target = port, parts[end][2]
-            elif stage == "loose":
-                key = f"loose-{port}"
+        for stage, group in names.items():
+            key = port if stage == "ready" or port == "2" else f"{stage}-{port}"
+            route = plan["routes"][key]
+            group.append(key)
+            require(route["cm"] == 25 and route["plugs"] == [start, end][:1 if stage == "loose" and port != "2" else 2],
+                    f"Lead {key}")
+            if key == f"loose-{port}":
                 require(key in free and key in steps["batteries"]["routes"], f"Missing {key}")
-                name, _, target, turn = piece(plan["routeEnds"][key])
-                require(name == "933c01" and np.allclose(
-                    np.add(target, np.reshape(turn, (3, 3)) @ [0, 3, 17]),
-                    plan["routes"][key][-1]), f"Wrong loose end for {port}")
-            else:
-                key = f"unplug-{port}"
+                require(loose(plan["routeEnds"][key])[0] == "933c01", f"Wrong loose end for {port}")
+            elif key == f"unplug-{port}":
                 require(key in steps["release-ev3"]["routes"], f"Missing {key}")
                 shift = next(vector for ids, vector, *_ in unplug if end in ids)
-                target = np.add(parts[end][2], shift)
-            path = cable_path(plan["routes"][key])
-            for pos, point in ((parts[start][2], path[0]), (target, path[-1])):
-                require(np.linalg.norm(np.subtract(pos, point)) < 19, f"Cable end {key}")
-            length = .4 * np.linalg.norm(np.diff(path, axis=0), axis=1).sum()
-            require(length + 2*36*.4 < 250, f"Lead {key} too short")
-            group[port] = np.concatenate([np.linspace(a, b, 2 + int(np.linalg.norm(b-a)))
-                                          for a, b in zip(path, path[1:])])
-            if stage == "ready" or port != "2":
-                print(f"  {key} {length:.1f} mm between plug tails")
-    for stage, group in paths.items():
-        gap = min(cKDTree(x).query(y)[0].min() for x, y in combinations(group.values(), 2))
-        require(gap > 10, f"Cable bodies cross at {stage}")
-    samples = np.concatenate([a for group in paths.values() for a in group.values()])
-    world = scene(np.concatenate(list(solids.values())))
-    near = world.compute_closest_points(o3d.core.Tensor(samples.astype(np.float32)))
-    gap = np.linalg.norm(near["points"].numpy() - samples, axis=1).min()
-    require(gap > 5, "A cable hits a solid")
-    print(f"  Minimum centreline distance to parts {gap:.2f} LDU")
+                require(route["moves"] == [[0, 0, 0], shift], f"Lead {key} must follow its plug")
+    for group in names.values():
+        check_leads(group, plan, parts, list(solids.values()), shell)
 
 
 def drive(parts, solids):
@@ -216,10 +196,10 @@ def main():
         solids = {ref: library.triangles(name + ".dat") @ np.reshape(rotation, (3, 3)).T + pos
                   for ref, (name, _, pos, rotation) in parts.items() if name != "933c01"}
         drive(parts, solids)
-        routes(parts, plan, solids)
+        routes(parts, plan, solids, library.triangles("933c01.dat"))
         _, _, pos, rotation = parts[28]
         solids[28] = library.triangles("95646c01.dat") @ np.reshape(rotation, (3, 3)).T + pos
-        routes(parts, plan, solids)
+        routes(parts, plan, solids, library.triangles("933c01.dat"))
 
 
 if __name__ == "__main__":
