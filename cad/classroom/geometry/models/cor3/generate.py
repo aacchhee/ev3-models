@@ -714,7 +714,7 @@ def manual(plan, data):
     for lang, code in enumerate(['EN', 'NB', 'RU', 'DE']):
         lines += ['**' + code + '** · ' + data['intro'][lang], '', data['view'][lang], '', data['needs'][lang],
                   '', data['kitNote'][lang], '', data['power'][lang], '', data['recheck'][lang], '', data['gearSafety'][lang], '', data['credit'][lang], '']
-    lines += ['| Assembly | Pieces | With five leads | With leads, pack counted separately |', '|---|---:|---:|---:|',
+    lines += ['| Assembly | Pieces | With five leads | With leads, battery counted separately |', '|---|---:|---:|---:|',
               '| Base | 178 | 183 | 184 |', '| Base + [collector](collector.ldr) | 204 | 209 | 210 |',
               '| Base + [forks](fork.ldr) | 198 | 203 | 204 |', '| Base + [hook](hook.ldr) | 183 | 188 | 189 |', '']
     for i, step in enumerate(data['steps'], 1):

@@ -12,7 +12,7 @@ Power off. Choose one tool. Collector 99–115 · Forks 116–131 · Hook 132–
 
 One 45544 set covers any one tool with the base. Keeping all three tools assembled requires six extra half bushes (32123) and two 2×4 bent beams (32140).
 
-Use the 45544 rechargeable pack. Six AA batteries fit too. The EV3 and pack count as one assembled unit in the parts box. Counting the pack separately adds one to each total.
+Use the rechargeable battery of set 45544. Six AA batteries fit too. The EV3 and its battery count as one assembled unit in the parts box. Counting the battery separately adds one to each total.
 
 Collector +26 · Forks +20 · Hook +5. Keep hands away from gear teeth. After stopping, the motors release. Support the tool before switching off.
 
@@ -68,7 +68,7 @@ Für die Zahnradaufgabe schalte den EV3 aus und nimm das ganze Werkzeug ab. Dreh
 
 Originalentwurf von Michael Buss Andersen · © 2020 EV3Lessons.com. Anpassung von Brick Studio neu gezeichnet mit Teilen von LDraw.org (CC BY 2.0 und 4.0). CC BY-NC-SA 4.0.
 
-| Assembly | Pieces | With five leads | With leads, pack counted separately |
+| Assembly | Pieces | With five leads | With leads, battery counted separately |
 |---|---:|---:|---:|
 | Base | 178 | 183 | 184 |
 | Base + [collector](collector.ldr) | 204 | 209 | 210 |
