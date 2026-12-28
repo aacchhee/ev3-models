@@ -116,7 +116,7 @@
         "Drücke auf jeder Seite einen 13L-Balken auf die zwei blauen Stifte: viertes und sechstes Loch, von den Antriebsnaben gezählt."
       ],
       "parts": {
-        "41239-71": 2
+        "41239-0": 2
       },
       "id": "rails-in",
       "page": 8,
@@ -164,7 +164,7 @@
         "Drücke auf jeder Seite einen 5L-Balken auf die zwei Stifte."
       ],
       "parts": {
-        "32316-71": 2
+        "32316-0": 2
       },
       "id": "rail-5",
       "page": 10,
@@ -190,13 +190,13 @@
     },
     {
       "text": [
-        "Press a red L-beam onto the two rear pins on each side.\nThe short arm points up for now.",
-        "Trykk en rød L-bjelke på de to bakre pinnene på hver side.\nDen korte armen peker opp foreløpig.",
-        "С каждой стороны наденьте на два задних штифта красную Г-образную балку.\nКороткое плечо пока смотрит вверх.",
-        "Drücke auf jeder Seite einen roten L-Balken auf die zwei hinteren Stifte.\nDer kurze Arm zeigt vorerst nach oben."
+        "Press a black L-beam onto the two rear pins on each side.\nThe short arm points up for now.",
+        "Trykk en svart L-bjelke på de to bakre pinnene på hver side.\nDen korte armen peker opp foreløpig.",
+        "С каждой стороны наденьте на два задних штифта чёрную Г-образную балку.\nКороткое плечо пока смотрит вверх.",
+        "Drücke auf jeder Seite einen schwarzen L-Balken auf die zwei hinteren Stifte.\nDer kurze Arm zeigt vorerst nach oben."
       ],
       "parts": {
-        "32140-4": 2
+        "32140-0": 2
       },
       "id": "red-arms",
       "page": 12,
@@ -212,7 +212,7 @@
         "Drücke auf jeder Seite einen zweiten 13L-Balken auf die vier Stifte."
       ],
       "parts": {
-        "41239-71": 2
+        "41239-0": 2
       },
       "id": "rails-out",
       "page": 13,
@@ -222,14 +222,14 @@
     },
     {
       "text": [
-        "Push two blue axle pins into a black connector, cross ends first.\nMake four of these.",
-        "Skyv to blå akselpinner inn i en svart kobling, med kryssendene først.\nLag fire slike.",
-        "В чёрный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.\nСоберите четыре такие детали.",
-        "Stecke zwei blaue Achsstifte in einen schwarzen Verbinder, mit den Kreuzenden voran.\nBaue das viermal."
+        "Push two blue axle pins into a red connector, cross ends first.\nMake four of these.",
+        "Skyv to blå akselpinner inn i en rød kobling, med kryssendene først.\nLag fire slike.",
+        "В красный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.\nСоберите четыре такие детали.",
+        "Stecke zwei blaue Achsstifte in einen roten Verbinder, mit den Kreuzenden voran.\nBaue das viermal."
       ],
       "parts": {
         "43093-1": 8,
-        "32184-0": 4
+        "32184-4": 4
       },
       "id": "blocks",
       "page": 14,
@@ -239,10 +239,10 @@
     },
     {
       "text": [
-        "Press two black connectors onto the outer beam.\nUse the second and fourth hole from the drive hubs, and the third and fifth hole from the rear.",
-        "Trykk to svarte koblinger på den ytre bjelken.\nBruk andre og fjerde hull fra drivnavene, og tredje og femte hull bakfra.",
-        "Вставьте два чёрных соединителя во внешнюю балку.\nВозьмите второе и четвёртое отверстия от ступиц моторов, а также третье и пятое сзади.",
-        "Drücke zwei schwarze Verbinder an den äußeren Balken.\nNimm das zweite und vierte Loch von den Antriebsnaben sowie das dritte und fünfte Loch von hinten."
+        "Press two red connectors onto the outer beam.\nUse the second and fourth hole from the drive hubs, and the third and fifth hole from the rear.",
+        "Trykk to røde koblinger på den ytre bjelken.\nBruk andre og fjerde hull fra drivnavene, og tredje og femte hull bakfra.",
+        "Вставьте два красных соединителя во внешнюю балку.\nВозьмите второе и четвёртое отверстия от ступиц моторов, а также третье и пятое сзади.",
+        "Drücke zwei rote Verbinder an den äußeren Balken.\nNimm das zweite und vierte Loch von den Antriebsnaben sowie das dritte und fünfte Loch von hinten."
       ],
       "parts": {},
       "id": "blocks-join-r",
@@ -253,10 +253,10 @@
     },
     {
       "text": [
-        "Press the other two black connectors onto the outer beam on the other side, in the same holes.",
-        "Trykk de to andre svarte koblingene på den ytre bjelken på den andre siden, i de samme hullene.",
-        "Два других чёрных соединителя вставьте во внешнюю балку с другой стороны, в такие же отверстия.",
-        "Drücke die anderen zwei schwarzen Verbinder an den äußeren Balken auf der anderen Seite, in die gleichen Löcher."
+        "Press the other two red connectors onto the outer beam on the other side, in the same holes.",
+        "Trykk de to andre røde koblingene på den ytre bjelken på den andre siden, i de samme hullene.",
+        "Два других красных соединителя вставьте во внешнюю балку с другой стороны, в такие же отверстия.",
+        "Drücke die anderen zwei roten Verbinder an den äußeren Balken auf der anderen Seite, in die gleichen Löcher."
       ],
       "parts": {},
       "id": "blocks-join-l",
@@ -290,7 +290,7 @@
         "Drücke auf jede Seite einen 5L-Balken: erstes und drittes Loch, von der Kabelbuchse gezählt."
       ],
       "parts": {
-        "32316-71": 2
+        "32316-0": 2
       },
       "id": "colour-beams",
       "page": 31,
@@ -316,13 +316,13 @@
     },
     {
       "text": [
-        "Press a dark grey cross block onto the two black pins on each side.\nThe cross hole is farthest from the lens.",
-        "Trykk en mørkegrå kryssblokk på de to svarte pinnene på hver side.\nKrysshullet er lengst unna linsen.",
-        "С каждой стороны наденьте на два чёрных штифта тёмно-серый крестовый блок.\nКрестовое отверстие дальше всего от линзы.",
-        "Drücke auf jeder Seite einen dunkelgrauen Kreuzblock auf die zwei schwarzen Stifte.\nDas Kreuzloch ist am weitesten von der Linse entfernt."
+        "Press a red cross block onto the two black pins on each side.\nThe cross hole is farthest from the lens.",
+        "Trykk en rød kryssblokk på de to svarte pinnene på hver side.\nKrysshullet er lengst unna linsen.",
+        "С каждой стороны наденьте на два чёрных штифта красный крестовый блок.\nКрестовое отверстие дальше всего от линзы.",
+        "Drücke auf jeder Seite einen roten Kreuzblock auf die zwei schwarzen Stifte.\nDas Kreuzloch ist am weitesten von der Linse entfernt."
       ],
       "parts": {
-        "42003-72": 2
+        "42003-4": 2
       },
       "id": "colour-blocks",
       "page": 33,
@@ -379,13 +379,13 @@
     },
     {
       "text": [
-        "Put a grey rim on each end of the red tube.\nThe open sides point inwards.",
-        "Sett en grå felg på hver ende av det røde røret.\nDe åpne sidene vender innover.",
-        "К каждому концу красной трубки приставьте серый обод.\nОткрытые стороны смотрят внутрь.",
-        "Setze an jedes Ende des roten Rohrs eine graue Felge.\nDie offenen Seiten zeigen nach innen."
+        "Put a black rim on each end of the red tube.\nThe open sides point inwards.",
+        "Sett en svart felg på hver ende av det røde røret.\nDe åpne sidene vender innover.",
+        "К каждому концу красной трубки приставьте чёрный обод.\nОткрытые стороны смотрят внутрь.",
+        "Setze an jedes Ende des roten Rohrs eine schwarze Felge.\nDie offenen Seiten zeigen nach innen."
       ],
       "parts": {
-        "56145-71": 2
+        "56145-0": 2
       },
       "id": "rims",
       "page": 39,
@@ -395,10 +395,10 @@
     },
     {
       "text": [
-        "Lower the tube with both rims between the red beams, behind the colour sensor.\nHold it there until both axles are in.",
-        "Senk røret med begge felgene ned mellom de røde bjelkene, bak fargesensoren.\nHold det der til begge akslingene er på plass.",
-        "Опустите трубку с ободами между красными балками, за датчик цвета.\nДержите её там, пока не вставите обе оси.",
-        "Senke das Rohr mit beiden Felgen zwischen die roten Balken, hinter den Farbsensor.\nHalte es dort, bis beide Achsen sitzen."
+        "Lower the tube with both rims between the black beams, behind the colour sensor.\nHold it there until both axles are in.",
+        "Senk røret med begge felgene ned mellom de svarte bjelkene, bak fargesensoren.\nHold det der til begge akslingene er på plass.",
+        "Опустите трубку с ободами между чёрными балками, за датчик цвета.\nДержите её там, пока не вставите обе оси.",
+        "Senke das Rohr mit beiden Felgen zwischen die schwarzen Balken, hinter den Farbsensor.\nHalte es dort, bis beide Achsen sitzen."
       ],
       "parts": {},
       "id": "rims-join",
@@ -409,14 +409,14 @@
     },
     {
       "text": [
-        "Hold a grey bush against the middle of the rim, and a yellow half bush between it and the red beam.\nFrom outside, push a dark grey 5.5L axle through all of them until its stop touches the beam.",
-        "Hold en grå bøssing mot midten av felgen, og en gul halvbøssing mellom den og den røde bjelken.\nSkyv en mørkegrå 5,5L-aksling utenfra gjennom alt til stopperen treffer bjelken.",
-        "Приложите серую втулку к середине обода, а жёлтую полувтулку — между ней и красной балкой.\nСнаружи проденьте через них тёмно-серую ось 5,5L, пока упор не коснётся балки.",
-        "Halte eine graue Buchse an die Mitte der Felge und eine gelbe Halbbuchse zwischen sie und den roten Balken.\nSchiebe von außen eine dunkelgraue 5,5L-Achse durch alles, bis der Anschlag den Balken berührt."
+        "Hold a red bush against the middle of the rim, and a yellow half bush between it and the black beam.\nFrom outside, push a dark grey 5.5L axle through all of them until its stop touches the beam.",
+        "Hold en rød bøssing mot midten av felgen, og en gul halvbøssing mellom den og den svarte bjelken.\nSkyv en mørkegrå 5,5L-aksling utenfra gjennom alt til stopperen treffer bjelken.",
+        "Приложите красную втулку к середине обода, а жёлтую полувтулку — между ней и чёрной балкой.\nСнаружи проденьте через них тёмно-серую ось 5,5L, пока упор не коснётся балки.",
+        "Halte eine rote Buchse an die Mitte der Felge und eine gelbe Halbbuchse zwischen sie und den schwarzen Balken.\nSchiebe von außen eine dunkelgraue 5,5L-Achse durch alles, bis der Anschlag den Balken berührt."
       ],
       "parts": {
         "59426-72": 1,
-        "6590-71": 1,
+        "6590-4": 1,
         "32123a-14": 1
       },
       "id": "axle-r",
@@ -434,7 +434,7 @@
       ],
       "parts": {
         "59426-72": 1,
-        "6590-71": 1,
+        "6590-4": 1,
         "32123a-14": 1
       },
       "id": "axle-l",
@@ -445,10 +445,10 @@
     },
     {
       "text": [
-        "Turn the robot the right way up.\nPut a smooth grey pin into each black connector from above.",
-        "Snu roboten riktig vei.\nSett en glatt grå pinne i hver svart kobling ovenfra.",
-        "Переверните робота в нормальное положение.\nВ каждый чёрный соединитель вставьте сверху гладкий серый штифт.",
-        "Drehe den Roboter richtig herum.\nStecke von oben einen glatten grauen Stift in jeden schwarzen Verbinder."
+        "Turn the robot the right way up.\nPut a smooth grey pin into each red connector from above.",
+        "Snu roboten riktig vei.\nSett en glatt grå pinne i hver rød kobling ovenfra.",
+        "Переверните робота в нормальное положение.\nВ каждый красный соединитель вставьте сверху гладкий серый штифт.",
+        "Drehe den Roboter richtig herum.\nStecke von oben einen glatten grauen Stift in jeden roten Verbinder."
       ],
       "parts": {
         "3673-71": 4
@@ -611,7 +611,7 @@
         "Drücke einen 9L-Balken auf die vier blauen Stiftenden: Löcher 1, 3, 5 und 7 von hinten.\nStecke einen schwarzen Stift in Loch 2."
       ],
       "parts": {
-        "40490-71": 1,
+        "40490-0": 1,
         "2780-0": 1
       },
       "id": "side-beam-l",
@@ -660,7 +660,7 @@
         "Drücke einen 9L-Balken auf die drei blauen Stiftenden: Löcher 1, 3 und 6 von hinten.\nStecke einen schwarzen Stift in Loch 2."
       ],
       "parts": {
-        "40490-71": 1,
+        "40490-0": 1,
         "2780-0": 1
       },
       "id": "side-beam-r",
@@ -671,10 +671,10 @@
     },
     {
       "text": [
-        "Plug a 25 cm cable into the back of the medium motor.\nLay it out to the right.\nMark its free end with a sticker: A.",
-        "Sett en kabel på 25 cm bak i den mellomstore motoren.\nLegg den ut til høyre.\nMerk den løse enden med en lapp: A.",
-        "Подключите кабель 25 см сзади к среднему мотору.\nВыведите его вправо.\nПометьте свободный конец наклейкой: A.",
-        "Stecke ein 25-cm-Kabel hinten in den mittleren Motor.\nLege es nach rechts heraus.\nMarkiere das freie Ende mit einem Aufkleber: A."
+        "Plug a 25 cm cable into the back of the medium motor.\nLay it out to the right and mark its free end with a sticker: A.\nAll cables in the set are black. The colours only show the routes.",
+        "Sett en kabel på 25 cm bak i den mellomstore motoren.\nLegg den ut til høyre, og merk den løse enden med en klistrelapp: A.\nAlle kablene i settet er svarte. Fargene viser bare veien.",
+        "Подключите кабель 25 см сзади к среднему мотору.\nВыведите его вправо и пометьте свободный конец наклейкой: A.\nВсе кабели в наборе чёрные. Цвета только показывают их путь.",
+        "Stecke ein 25-cm-Kabel hinten in den mittleren Motor.\nLege es nach rechts heraus und markiere das freie Ende mit einem Aufkleber: A.\nAlle Kabel im Set sind schwarz. Die Farben zeigen nur den Verlauf."
       ],
       "parts": {},
       "id": "lead-a",
@@ -901,13 +901,13 @@
     },
     {
       "text": [
-        "Press a red L-beam onto each pair of pins, with its short arm.\nThe long arms stick out in front of ports 1 to 4.",
-        "Trykk en rød L-bjelke på hvert par pinner, med den korte armen.\nDe lange armene stikker ut foran port 1 til 4.",
-        "На каждую пару штифтов наденьте красную Г-образную балку коротким плечом.\nДлинные плечи выступают перед портами 1–4.",
-        "Drücke auf jedes Stiftpaar einen roten L-Balken, mit dem kurzen Arm.\nDie langen Arme ragen vor den Anschlüssen 1 bis 4 heraus."
+        "Press a black L-beam onto each pair of pins, with its short arm.\nThe long arms stick out in front of ports 1 to 4.",
+        "Trykk en svart L-bjelke på hvert par pinner, med den korte armen.\nDe lange armene stikker ut foran port 1 til 4.",
+        "На каждую пару штифтов наденьте чёрную Г-образную балку коротким плечом.\nДлинные плечи выступают перед портами 1–4.",
+        "Drücke auf jedes Stiftpaar einen schwarzen L-Balken, mit dem kurzen Arm.\nDie langen Arme ragen vor den Anschlüssen 1 bis 4 heraus."
       ],
       "parts": {
-        "32140-4": 2
+        "32140-0": 2
       },
       "id": "brick-arms",
       "page": 46,
@@ -917,10 +917,10 @@
     },
     {
       "text": [
-        "Turn the EV3 the right way up.\nFrom above, push a grey 3L axle into the end hole of each red beam, until it is level with the underside.",
-        "Snu EV3 riktig vei.\nSkyv en grå 3L-aksling ovenfra inn i endehullet på hver røde bjelke, til den er i flukt med undersiden.",
-        "Переверните EV3 обратно.\nСверху вставьте в крайнее отверстие каждой красной балки серую ось 3L вровень с нижней стороной.",
-        "Drehe den EV3 wieder richtig herum.\nSchiebe von oben in das Endloch jedes roten Balkens eine graue 3L-Achse, bis sie mit der Unterseite bündig ist."
+        "Turn the EV3 the right way up.\nFrom above, push a grey 3L axle into the end hole of each black beam, until it is level with the underside.",
+        "Snu EV3 riktig vei.\nSkyv en grå 3L-aksling ovenfra inn i endehullet på hver svarte bjelke, til den er i flukt med undersiden.",
+        "Переверните EV3 обратно.\nСверху вставьте в крайнее отверстие каждой чёрной балки серую ось 3L вровень с нижней стороной.",
+        "Drehe den EV3 wieder richtig herum.\nSchiebe von oben in das Endloch jedes schwarzen Balkens eine graue 3L-Achse, bis sie mit der Unterseite bündig ist."
       ],
       "parts": {
         "4519-71": 2
@@ -956,7 +956,7 @@
         "Drücke auf jeder Seite einen 11L-Balken auf die Stifte: unterstes Loch und drittes Loch von unten."
       ],
       "parts": {
-        "32525-71": 2
+        "32525-4": 2
       },
       "id": "uprights",
       "page": 48,
@@ -1022,7 +1022,7 @@
         "Verbinde beide Seiten mit einem 9L-Balken vorn und einem hinten."
       ],
       "parts": {
-        "40490-71": 2
+        "40490-0": 2
       },
       "id": "cross-beams",
       "page": 52,
@@ -1038,7 +1038,7 @@
         "Hänge auf jeder Seite einen 11L-Balken mit dem obersten Loch an den unteren langen blauen Stift.\nEr hängt gerade nach unten."
       ],
       "parts": {
-        "32525-71": 2
+        "32525-4": 2
       },
       "id": "low-uprights",
       "page": 53,
@@ -1094,15 +1094,15 @@
     },
     {
       "text": [
-        "Push a blue axle pin into the end hole of the long arm of a white bent beam, cross end first.\nPush a black pin into the next hole, from the same side.\nMake a second one as a mirror image.",
-        "Skyv en blå akselpinne inn i endehullet på den lange armen av en hvit, bøyd bjelke, med kryssenden først.\nSkyv en svart pinne inn i neste hull, fra samme side.\nLag en til, speilvendt.",
-        "В крайнее отверстие длинного плеча белой изогнутой балки вставьте синий штифт с осью крестовым концом вперёд.\nВ соседнее отверстие с той же стороны вставьте чёрный штифт.\nСоберите вторую такую же, но зеркально.",
-        "Stecke in das Endloch am langen Arm eines weißen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.\nStecke von derselben Seite einen schwarzen Stift in das nächste Loch.\nBaue einen zweiten spiegelverkehrt."
+        "Push a blue axle pin into the end hole of the long arm of a black bent beam, cross end first.\nPush a black pin into the next hole, from the same side.\nMake a second one as a mirror image.",
+        "Skyv en blå akselpinne inn i endehullet på den lange armen av en svart, bøyd bjelke, med kryssenden først.\nSkyv en svart pinne inn i neste hull, fra samme side.\nLag en til, speilvendt.",
+        "В крайнее отверстие длинного плеча чёрной изогнутой балки вставьте синий штифт с осью крестовым концом вперёд.\nВ соседнее отверстие с той же стороны вставьте чёрный штифт.\nСоберите вторую такую же, но зеркально.",
+        "Stecke in das Endloch am langen Arm eines schwarzen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.\nStecke von derselben Seite einen schwarzen Stift in das nächste Loch.\nBaue einen zweiten spiegelverkehrt."
       ],
       "parts": {
         "43093-1": 2,
         "2780-0": 2,
-        "32009-15": 2
+        "32009-0": 2
       },
       "id": "white-pins",
       "page": 57,
@@ -1112,10 +1112,10 @@
     },
     {
       "text": [
-        "Hold cables 3 and 4 back, so that they come out behind the white beam.\nPress its two pins into the middle and bottom holes at the front of the EV3.\nPress the short arm onto the two pins on the robot.",
-        "Hold kabel 3 og 4 bakover, så de kommer ut bak den hvite bjelken.\nTrykk de to pinnene inn i det midterste og nederste hullet foran på EV3.\nTrykk den korte armen på de to pinnene på roboten.",
-        "Отведите кабели 3 и 4 назад, чтобы они выходили за белой балкой.\nВставьте её два штифта в среднее и нижнее отверстия спереди на боку EV3.\nКороткое плечо наденьте на два штифта робота.",
-        "Halte Kabel 3 und 4 zurück, damit sie hinter dem weißen Balken herauskommen.\nDrücke seine zwei Stifte vorn am EV3 in das mittlere und untere Loch.\nDrücke den kurzen Arm auf die zwei Stifte am Roboter."
+        "Hold cables 3 and 4 back, so that they come out behind the bent beam.\nPress its two pins into the middle and bottom holes at the front of the EV3.\nPress the short arm onto the two pins on the robot.",
+        "Hold kabel 3 og 4 bakover, så de kommer ut bak den bøyde bjelken.\nTrykk de to pinnene inn i det midterste og nederste hullet foran på EV3.\nTrykk den korte armen på de to pinnene på roboten.",
+        "Отведите кабели 3 и 4 назад, чтобы они выходили за изогнутой балкой.\nВставьте её два штифта в среднее и нижнее отверстия спереди на боку EV3.\nКороткое плечо наденьте на два штифта робота.",
+        "Halte Kabel 3 und 4 zurück, damit sie hinter dem geknickten Balken herauskommen.\nDrücke seine zwei Stifte vorn am EV3 in das mittlere und untere Loch.\nDrücke den kurzen Arm auf die zwei Stifte am Roboter."
       ],
       "parts": {},
       "id": "white-l",
@@ -1126,10 +1126,10 @@
     },
     {
       "text": [
-        "Fit the second white beam in the same way on the right.\nCables A and 1 come out behind it.",
-        "Sett den andre hvite bjelken på samme måte på høyre side.\nKabel A og 1 kommer ut bak den.",
-        "Так же установите вторую белую балку справа.\nКабели A и 1 выходят за ней.",
-        "Baue den zweiten weißen Balken genauso rechts an.\nKabel A und 1 kommen dahinter heraus."
+        "Fit the second bent beam in the same way on the right.\nCables A and 1 come out behind it.",
+        "Sett den andre bøyde bjelken på samme måte på høyre side.\nKabel A og 1 kommer ut bak den.",
+        "Так же установите вторую изогнутую балку справа.\nКабели A и 1 выходят за ней.",
+        "Baue den zweiten geknickten Balken genauso rechts an.\nKabel A und 1 kommen dahinter heraus."
       ],
       "parts": {},
       "id": "white-r",
@@ -1196,10 +1196,10 @@
     },
     {
       "text": [
-        "Lead cable B from the left motor past the infrared sensor and plug it into port B.\nKeep it out of the sensor's view.",
-        "Før kabel B fra den venstre motoren forbi infrarødsensoren, og sett den i port B.\nHold den unna sensorens synsfelt.",
-        "Проведите кабель B от левого мотора мимо инфракрасного датчика и подключите к порту B.\nОн не должен закрывать датчик.",
-        "Führe Kabel B vom linken Motor am Infrarotsensor vorbei und stecke es in Anschluss B.\nEs darf den Sensor nicht verdecken."
+        "Lead cable B from the left motor past the infrared sensor and plug it into port B.\nIts loop passes beside and above the dark window of the sensor, never in front of it.",
+        "Før kabel B fra den venstre motoren forbi infrarødsensoren, og sett den i port B.\nSløyfen går ved siden av og over det mørke vinduet på sensoren, aldri foran det.",
+        "Проведите кабель B от левого мотора мимо инфракрасного датчика и подключите к порту B.\nПетля проходит сбоку от тёмного окна датчика и выше него, но не перед ним.",
+        "Führe Kabel B vom linken Motor am Infrarotsensor vorbei und stecke es in Anschluss B.\nDie Schlaufe verläuft neben und über dem dunklen Fenster des Sensors, nie davor."
       ],
       "parts": {},
       "id": "port-b",
@@ -1210,10 +1210,10 @@
     },
     {
       "text": [
-        "Lead cable C from the right motor past the infrared sensor and plug it into port C.\nCables B and C cross here.",
-        "Før kabel C fra den høyre motoren forbi infrarødsensoren, og sett den i port C.\nKabel B og C krysser hverandre her.",
-        "Проведите кабель C от правого мотора мимо инфракрасного датчика и подключите к порту C.\nКабели B и C здесь пересекаются.",
-        "Führe Kabel C vom rechten Motor am Infrarotsensor vorbei und stecke es in Anschluss C.\nKabel B und C kreuzen sich hier."
+        "Lead cable C from the right motor past the infrared sensor and plug it into port C.\nCables B and C cross above the sensor.",
+        "Før kabel C fra den høyre motoren forbi infrarødsensoren, og sett den i port C.\nKabel B og C krysser hverandre over sensoren.",
+        "Проведите кабель C от правого мотора мимо инфракрасного датчика и подключите к порту C.\nКабели B и C пересекаются над датчиком.",
+        "Führe Kabel C vom rechten Motor am Infrarotsensor vorbei und stecke es in Anschluss C.\nKabel B und C kreuzen sich über dem Sensor."
       ],
       "parts": {},
       "id": "port-c",
@@ -1224,14 +1224,14 @@
     },
     {
       "text": [
-        "Pull a tyre onto a grey rim.\nMake two wheels.",
-        "Sett et dekk på en grå felg.\nLag to hjul.",
-        "Наденьте на серый обод шину.\nСоберите два колеса.",
-        "Ziehe einen Reifen auf eine graue Felge.\nBaue zwei Räder."
+        "Pull a tyre onto a black rim.\nMake two wheels.",
+        "Sett et dekk på en svart felg.\nLag to hjul.",
+        "Наденьте на чёрный обод шину.\nСоберите два колеса.",
+        "Ziehe einen Reifen auf eine schwarze Felge.\nBaue zwei Räder."
       ],
       "parts": {
         "44309-0": 2,
-        "56145-71": 2
+        "56145-0": 2
       },
       "id": "tyres",
       "page": 59,

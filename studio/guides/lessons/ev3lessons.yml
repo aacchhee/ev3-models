@@ -984,7 +984,7 @@ droidbot-jr:
         - plate: droidbot-jr-red-arms
           page: 12
           hint: "added upsideDown"
-          text: ["Press a red L-beam onto the two rear pins on each side.\nThe short arm points up for now.", "Trykk en rød L-bjelke på de to bakre pinnene på hver side.\nDen korte armen peker opp foreløpig.", "С каждой стороны наденьте на два задних штифта красную Г-образную балку.\nКороткое плечо пока смотрит вверх.", "Drücke auf jeder Seite einen roten L-Balken auf die zwei hinteren Stifte.\nDer kurze Arm zeigt vorerst nach oben."]
+          text: ["Press a black L-beam onto the two rear pins on each side.\nThe short arm points up for now.", "Trykk en svart L-bjelke på de to bakre pinnene på hver side.\nDen korte armen peker opp foreløpig.", "С каждой стороны наденьте на два задних штифта чёрную Г-образную балку.\nКороткое плечо пока смотрит вверх.", "Drücke auf jeder Seite einen schwarzen L-Balken auf die zwei hinteren Stifte.\nDer kurze Arm zeigt vorerst nach oben."]
         - plate: droidbot-jr-rails-out
           page: 13
           hint: "added upsideDown"
@@ -992,15 +992,15 @@ droidbot-jr:
         - plate: droidbot-jr-blocks
           page: 14
           hint: "added upsideDown"
-          text: ["Push two blue axle pins into a black connector, cross ends first.\nMake four of these.", "Skyv to blå akselpinner inn i en svart kobling, med kryssendene først.\nLag fire slike.", "В чёрный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.\nСоберите четыре такие детали.", "Stecke zwei blaue Achsstifte in einen schwarzen Verbinder, mit den Kreuzenden voran.\nBaue das viermal."]
+          text: ["Push two blue axle pins into a red connector, cross ends first.\nMake four of these.", "Skyv to blå akselpinner inn i en rød kobling, med kryssendene først.\nLag fire slike.", "В красный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.\nСоберите четыре такие детали.", "Stecke zwei blaue Achsstifte in einen roten Verbinder, mit den Kreuzenden voran.\nBaue das viermal."]
         - plate: droidbot-jr-blocks-join-r
           page: 14
           hint: "added upsideDown"
-          text: ["Press two black connectors onto the outer beam.\nUse the second and fourth hole from the drive hubs, and the third and fifth hole from the rear.", "Trykk to svarte koblinger på den ytre bjelken.\nBruk andre og fjerde hull fra drivnavene, og tredje og femte hull bakfra.", "Вставьте два чёрных соединителя во внешнюю балку.\nВозьмите второе и четвёртое отверстия от ступиц моторов, а также третье и пятое сзади.", "Drücke zwei schwarze Verbinder an den äußeren Balken.\nNimm das zweite und vierte Loch von den Antriebsnaben sowie das dritte und fünfte Loch von hinten."]
+          text: ["Press two red connectors onto the outer beam.\nUse the second and fourth hole from the drive hubs, and the third and fifth hole from the rear.", "Trykk to røde koblinger på den ytre bjelken.\nBruk andre og fjerde hull fra drivnavene, og tredje og femte hull bakfra.", "Вставьте два красных соединителя во внешнюю балку.\nВозьмите второе и четвёртое отверстия от ступиц моторов, а также третье и пятое сзади.", "Drücke zwei rote Verbinder an den äußeren Balken.\nNimm das zweite und vierte Loch von den Antriebsnaben sowie das dritte und fünfte Loch von hinten."]
         - plate: droidbot-jr-blocks-join-l
           page: 14
           hint: "added upsideDown"
-          text: ["Press the other two black connectors onto the outer beam on the other side, in the same holes.", "Trykk de to andre svarte koblingene på den ytre bjelken på den andre siden, i de samme hullene.", "Два других чёрных соединителя вставьте во внешнюю балку с другой стороны, в такие же отверстия.", "Drücke die anderen zwei schwarzen Verbinder an den äußeren Balken auf der anderen Seite, in die gleichen Löcher."]
+          text: ["Press the other two red connectors onto the outer beam on the other side, in the same holes.", "Trykk de to andre røde koblingene på den ytre bjelken på den andre siden, i de samme hullene.", "Два других красных соединителя вставьте во внешнюю балку с другой стороны, в такие же отверстия.", "Drücke die anderen zwei roten Verbinder an den äußeren Balken auf der anderen Seite, in die gleichen Löcher."]
     - title: ["Colour sensor", "Fargesensor", "Датчик цвета", "Farbsensor"]
       steps:
         - plate: droidbot-jr-colour-pins
@@ -1018,7 +1018,7 @@ droidbot-jr:
         - plate: droidbot-jr-colour-blocks
           page: 33
           hint: "added upsideDown"
-          text: ["Press a dark grey cross block onto the two black pins on each side.\nThe cross hole is farthest from the lens.", "Trykk en mørkegrå kryssblokk på de to svarte pinnene på hver side.\nKrysshullet er lengst unna linsen.", "С каждой стороны наденьте на два чёрных штифта тёмно-серый крестовый блок.\nКрестовое отверстие дальше всего от линзы.", "Drücke auf jeder Seite einen dunkelgrauen Kreuzblock auf die zwei schwarzen Stifte.\nDas Kreuzloch ist am weitesten von der Linse entfernt."]
+          text: ["Press a red cross block onto the two black pins on each side.\nThe cross hole is farthest from the lens.", "Trykk en rød kryssblokk på de to svarte pinnene på hver side.\nKrysshullet er lengst unna linsen.", "С каждой стороны наденьте на два чёрных штифта красный крестовый блок.\nКрестовое отверстие дальше всего от линзы.", "Drücke auf jeder Seite einen roten Kreuzblock auf die zwei schwarzen Stifte.\nDas Kreuzloch ist am weitesten von der Linse entfernt."]
         - plate: droidbot-jr-colour-blue-pins
           page: 34
           hint: "added upsideDown"
@@ -1036,15 +1036,15 @@ droidbot-jr:
         - plate: droidbot-jr-rims
           page: 39
           hint: "added upsideDown"
-          text: ["Put a grey rim on each end of the red tube.\nThe open sides point inwards.", "Sett en grå felg på hver ende av det røde røret.\nDe åpne sidene vender innover.", "К каждому концу красной трубки приставьте серый обод.\nОткрытые стороны смотрят внутрь.", "Setze an jedes Ende des roten Rohrs eine graue Felge.\nDie offenen Seiten zeigen nach innen."]
+          text: ["Put a black rim on each end of the red tube.\nThe open sides point inwards.", "Sett en svart felg på hver ende av det røde røret.\nDe åpne sidene vender innover.", "К каждому концу красной трубки приставьте чёрный обод.\nОткрытые стороны смотрят внутрь.", "Setze an jedes Ende des roten Rohrs eine schwarze Felge.\nDie offenen Seiten zeigen nach innen."]
         - plate: droidbot-jr-rims-join
           page: 41
           hint: "added upsideDown"
-          text: ["Lower the tube with both rims between the red beams, behind the colour sensor.\nHold it there until both axles are in.", "Senk røret med begge felgene ned mellom de røde bjelkene, bak fargesensoren.\nHold det der til begge akslingene er på plass.", "Опустите трубку с ободами между красными балками, за датчик цвета.\nДержите её там, пока не вставите обе оси.", "Senke das Rohr mit beiden Felgen zwischen die roten Balken, hinter den Farbsensor.\nHalte es dort, bis beide Achsen sitzen."]
+          text: ["Lower the tube with both rims between the black beams, behind the colour sensor.\nHold it there until both axles are in.", "Senk røret med begge felgene ned mellom de svarte bjelkene, bak fargesensoren.\nHold det der til begge akslingene er på plass.", "Опустите трубку с ободами между чёрными балками, за датчик цвета.\nДержите её там, пока не вставите обе оси.", "Senke das Rohr mit beiden Felgen zwischen die schwarzen Balken, hinter den Farbsensor.\nHalte es dort, bis beide Achsen sitzen."]
         - plate: droidbot-jr-axle-r
           page: 38
           hint: "added upsideDown"
-          text: ["Hold a grey bush against the middle of the rim, and a yellow half bush between it and the red beam.\nFrom outside, push a dark grey 5.5L axle through all of them until its stop touches the beam.", "Hold en grå bøssing mot midten av felgen, og en gul halvbøssing mellom den og den røde bjelken.\nSkyv en mørkegrå 5,5L-aksling utenfra gjennom alt til stopperen treffer bjelken.", "Приложите серую втулку к середине обода, а жёлтую полувтулку — между ней и красной балкой.\nСнаружи проденьте через них тёмно-серую ось 5,5L, пока упор не коснётся балки.", "Halte eine graue Buchse an die Mitte der Felge und eine gelbe Halbbuchse zwischen sie und den roten Balken.\nSchiebe von außen eine dunkelgraue 5,5L-Achse durch alles, bis der Anschlag den Balken berührt."]
+          text: ["Hold a red bush against the middle of the rim, and a yellow half bush between it and the black beam.\nFrom outside, push a dark grey 5.5L axle through all of them until its stop touches the beam.", "Hold en rød bøssing mot midten av felgen, og en gul halvbøssing mellom den og den svarte bjelken.\nSkyv en mørkegrå 5,5L-aksling utenfra gjennom alt til stopperen treffer bjelken.", "Приложите красную втулку к середине обода, а жёлтую полувтулку — между ней и чёрной балкой.\nСнаружи проденьте через них тёмно-серую ось 5,5L, пока упор не коснётся балки.", "Halte eine rote Buchse an die Mitte der Felge und eine gelbe Halbbuchse zwischen sie und den schwarzen Balken.\nSchiebe von außen eine dunkelgraue 5,5L-Achse durch alles, bis der Anschlag den Balken berührt."]
         - plate: droidbot-jr-axle-l
           page: 42
           hint: "added upsideDown"
@@ -1054,7 +1054,7 @@ droidbot-jr:
         - plate: droidbot-jr-caster-pins
           page: 15
           hint: "added"
-          text: ["Turn the robot the right way up.\nPut a smooth grey pin into each black connector from above.", "Snu roboten riktig vei.\nSett en glatt grå pinne i hver svart kobling ovenfra.", "Переверните робота в нормальное положение.\nВ каждый чёрный соединитель вставьте сверху гладкий серый штифт.", "Drehe den Roboter richtig herum.\nStecke von oben einen glatten grauen Stift in jeden schwarzen Verbinder."]
+          text: ["Turn the robot the right way up.\nPut a smooth grey pin into each red connector from above.", "Snu roboten riktig vei.\nSett en glatt grå pinne i hver rød kobling ovenfra.", "Переверните робота в нормальное положение.\nВ каждый красный соединитель вставьте сверху гладкий серый штифт.", "Drehe den Roboter richtig herum.\nStecke von oben einen glatten grauen Stift in jeden roten Verbinder."]
         - plate: droidbot-jr-casters
           page: 16
           hint: "added"
@@ -1111,7 +1111,7 @@ droidbot-jr:
       steps:
         - plate: droidbot-jr-lead-a
           hint: ""
-          text: ["Plug a 25 cm cable into the back of the medium motor.\nLay it out to the right.\nMark its free end with a sticker: A.", "Sett en kabel på 25 cm bak i den mellomstore motoren.\nLegg den ut til høyre.\nMerk den løse enden med en lapp: A.", "Подключите кабель 25 см сзади к среднему мотору.\nВыведите его вправо.\nПометьте свободный конец наклейкой: A.", "Stecke ein 25-cm-Kabel hinten in den mittleren Motor.\nLege es nach rechts heraus.\nMarkiere das freie Ende mit einem Aufkleber: A."]
+          text: ["Plug a 25 cm cable into the back of the medium motor.\nLay it out to the right and mark its free end with a sticker: A.\nAll cables in the set are black. The colours only show the routes.", "Sett en kabel på 25 cm bak i den mellomstore motoren.\nLegg den ut til høyre, og merk den løse enden med en klistrelapp: A.\nAlle kablene i settet er svarte. Fargene viser bare veien.", "Подключите кабель 25 см сзади к среднему мотору.\nВыведите его вправо и пометьте свободный конец наклейкой: A.\nВсе кабели в наборе чёрные. Цвета только показывают их путь.", "Stecke ein 25-cm-Kabel hinten in den mittleren Motor.\nLege es nach rechts heraus und markiere das freie Ende mit einem Aufkleber: A.\nAlle Kabel im Set sind schwarz. Die Farben zeigen nur den Verlauf."]
         - plate: droidbot-jr-lead-1
           hint: ""
           text: ["Plug a 25 cm cable into the back of the touch sensor.\nLay it out to the right, in front of cable A.\nMark its free end: 1.", "Sett en kabel på 25 cm bak i trykksensoren.\nLegg den ut til høyre, foran kabel A.\nMerk den løse enden: 1.", "Подключите кабель 25 см сзади к датчику касания.\nВыведите его вправо, перед кабелем A.\nПометьте свободный конец: 1.", "Stecke ein 25-cm-Kabel hinten in den Berührungssensor.\nLege es nach rechts heraus, vor Kabel A.\nMarkiere das freie Ende: 1."]
@@ -1162,11 +1162,11 @@ droidbot-jr:
         - plate: droidbot-jr-brick-arms
           page: 46
           hint: "added upsideDown"
-          text: ["Press a red L-beam onto each pair of pins, with its short arm.\nThe long arms stick out in front of ports 1 to 4.", "Trykk en rød L-bjelke på hvert par pinner, med den korte armen.\nDe lange armene stikker ut foran port 1 til 4.", "На каждую пару штифтов наденьте красную Г-образную балку коротким плечом.\nДлинные плечи выступают перед портами 1–4.", "Drücke auf jedes Stiftpaar einen roten L-Balken, mit dem kurzen Arm.\nDie langen Arme ragen vor den Anschlüssen 1 bis 4 heraus."]
+          text: ["Press a black L-beam onto each pair of pins, with its short arm.\nThe long arms stick out in front of ports 1 to 4.", "Trykk en svart L-bjelke på hvert par pinner, med den korte armen.\nDe lange armene stikker ut foran port 1 til 4.", "На каждую пару штифтов наденьте чёрную Г-образную балку коротким плечом.\nДлинные плечи выступают перед портами 1–4.", "Drücke auf jedes Stiftpaar einen schwarzen L-Balken, mit dem kurzen Arm.\nDie langen Arme ragen vor den Anschlüssen 1 bis 4 heraus."]
         - plate: droidbot-jr-brick-axles
           page: 46
           hint: "added"
-          text: ["Turn the EV3 the right way up.\nFrom above, push a grey 3L axle into the end hole of each red beam, until it is level with the underside.", "Snu EV3 riktig vei.\nSkyv en grå 3L-aksling ovenfra inn i endehullet på hver røde bjelke, til den er i flukt med undersiden.", "Переверните EV3 обратно.\nСверху вставьте в крайнее отверстие каждой красной балки серую ось 3L вровень с нижней стороной.", "Drehe den EV3 wieder richtig herum.\nSchiebe von oben in das Endloch jedes roten Balkens eine graue 3L-Achse, bis sie mit der Unterseite bündig ist."]
+          text: ["Turn the EV3 the right way up.\nFrom above, push a grey 3L axle into the end hole of each black beam, until it is level with the underside.", "Snu EV3 riktig vei.\nSkyv en grå 3L-aksling ovenfra inn i endehullet på hver svarte bjelke, til den er i flukt med undersiden.", "Переверните EV3 обратно.\nСверху вставьте в крайнее отверстие каждой чёрной балки серую ось 3L вровень с нижней стороной.", "Drehe den EV3 wieder richtig herum.\nSchiebe von oben in das Endloch jedes schwarzen Balkens eine graue 3L-Achse, bis sie mit der Unterseite bündig ist."]
         - plate: droidbot-jr-side-long-pins
           page: 47
           hint: "added secondView"
@@ -1212,15 +1212,15 @@ droidbot-jr:
         - plate: droidbot-jr-white-pins
           page: 57
           hint: "added"
-          text: ["Push a blue axle pin into the end hole of the long arm of a white bent beam, cross end first.\nPush a black pin into the next hole, from the same side.\nMake a second one as a mirror image.", "Skyv en blå akselpinne inn i endehullet på den lange armen av en hvit, bøyd bjelke, med kryssenden først.\nSkyv en svart pinne inn i neste hull, fra samme side.\nLag en til, speilvendt.", "В крайнее отверстие длинного плеча белой изогнутой балки вставьте синий штифт с осью крестовым концом вперёд.\nВ соседнее отверстие с той же стороны вставьте чёрный штифт.\nСоберите вторую такую же, но зеркально.", "Stecke in das Endloch am langen Arm eines weißen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.\nStecke von derselben Seite einen schwarzen Stift in das nächste Loch.\nBaue einen zweiten spiegelverkehrt."]
+          text: ["Push a blue axle pin into the end hole of the long arm of a black bent beam, cross end first.\nPush a black pin into the next hole, from the same side.\nMake a second one as a mirror image.", "Skyv en blå akselpinne inn i endehullet på den lange armen av en svart, bøyd bjelke, med kryssenden først.\nSkyv en svart pinne inn i neste hull, fra samme side.\nLag en til, speilvendt.", "В крайнее отверстие длинного плеча чёрной изогнутой балки вставьте синий штифт с осью крестовым концом вперёд.\nВ соседнее отверстие с той же стороны вставьте чёрный штифт.\nСоберите вторую такую же, но зеркально.", "Stecke in das Endloch am langen Arm eines schwarzen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.\nStecke von derselben Seite einen schwarzen Stift in das nächste Loch.\nBaue einen zweiten spiegelverkehrt."]
         - plate: droidbot-jr-white-l
           page: 57
           hint: "added"
-          text: ["Hold cables 3 and 4 back, so that they come out behind the white beam.\nPress its two pins into the middle and bottom holes at the front of the EV3.\nPress the short arm onto the two pins on the robot.", "Hold kabel 3 og 4 bakover, så de kommer ut bak den hvite bjelken.\nTrykk de to pinnene inn i det midterste og nederste hullet foran på EV3.\nTrykk den korte armen på de to pinnene på roboten.", "Отведите кабели 3 и 4 назад, чтобы они выходили за белой балкой.\nВставьте её два штифта в среднее и нижнее отверстия спереди на боку EV3.\nКороткое плечо наденьте на два штифта робота.", "Halte Kabel 3 und 4 zurück, damit sie hinter dem weißen Balken herauskommen.\nDrücke seine zwei Stifte vorn am EV3 in das mittlere und untere Loch.\nDrücke den kurzen Arm auf die zwei Stifte am Roboter."]
+          text: ["Hold cables 3 and 4 back, so that they come out behind the bent beam.\nPress its two pins into the middle and bottom holes at the front of the EV3.\nPress the short arm onto the two pins on the robot.", "Hold kabel 3 og 4 bakover, så de kommer ut bak den bøyde bjelken.\nTrykk de to pinnene inn i det midterste og nederste hullet foran på EV3.\nTrykk den korte armen på de to pinnene på roboten.", "Отведите кабели 3 и 4 назад, чтобы они выходили за изогнутой балкой.\nВставьте её два штифта в среднее и нижнее отверстия спереди на боку EV3.\nКороткое плечо наденьте на два штифта робота.", "Halte Kabel 3 und 4 zurück, damit sie hinter dem geknickten Balken herauskommen.\nDrücke seine zwei Stifte vorn am EV3 in das mittlere und untere Loch.\nDrücke den kurzen Arm auf die zwei Stifte am Roboter."]
         - plate: droidbot-jr-white-r
           page: 58
           hint: "added"
-          text: ["Fit the second white beam in the same way on the right.\nCables A and 1 come out behind it.", "Sett den andre hvite bjelken på samme måte på høyre side.\nKabel A og 1 kommer ut bak den.", "Так же установите вторую белую балку справа.\nКабели A и 1 выходят за ней.", "Baue den zweiten weißen Balken genauso rechts an.\nKabel A und 1 kommen dahinter heraus."]
+          text: ["Fit the second bent beam in the same way on the right.\nCables A and 1 come out behind it.", "Sett den andre bøyde bjelken på samme måte på høyre side.\nKabel A og 1 kommer ut bak den.", "Так же установите вторую изогнутую балку справа.\nКабели A и 1 выходят за ней.", "Baue den zweiten geknickten Balken genauso rechts an.\nKabel A und 1 kommen dahinter heraus."]
     - title: ["Cables", "Kabler", "Кабели", "Kabel"]
       steps:
         - plate: droidbot-jr-port-a
@@ -1237,16 +1237,16 @@ droidbot-jr:
           text: ["Lead cable 4 from the infrared sensor forwards and plug it into port 4.", "Før kabel 4 fra infrarødsensoren forover, og sett den i port 4.", "Проведите кабель 4 от инфракрасного датчика вперёд и подключите к порту 4.", "Führe Kabel 4 vom Infrarotsensor nach vorn und stecke es in Anschluss 4."]
         - plate: droidbot-jr-port-b
           hint: ""
-          text: ["Lead cable B from the left motor past the infrared sensor and plug it into port B.\nKeep it out of the sensor's view.", "Før kabel B fra den venstre motoren forbi infrarødsensoren, og sett den i port B.\nHold den unna sensorens synsfelt.", "Проведите кабель B от левого мотора мимо инфракрасного датчика и подключите к порту B.\nОн не должен закрывать датчик.", "Führe Kabel B vom linken Motor am Infrarotsensor vorbei und stecke es in Anschluss B.\nEs darf den Sensor nicht verdecken."]
+          text: ["Lead cable B from the left motor past the infrared sensor and plug it into port B.\nIts loop passes beside and above the dark window of the sensor, never in front of it.", "Før kabel B fra den venstre motoren forbi infrarødsensoren, og sett den i port B.\nSløyfen går ved siden av og over det mørke vinduet på sensoren, aldri foran det.", "Проведите кабель B от левого мотора мимо инфракрасного датчика и подключите к порту B.\nПетля проходит сбоку от тёмного окна датчика и выше него, но не перед ним.", "Führe Kabel B vom linken Motor am Infrarotsensor vorbei und stecke es in Anschluss B.\nDie Schlaufe verläuft neben und über dem dunklen Fenster des Sensors, nie davor."]
         - plate: droidbot-jr-port-c
           hint: ""
-          text: ["Lead cable C from the right motor past the infrared sensor and plug it into port C.\nCables B and C cross here.", "Før kabel C fra den høyre motoren forbi infrarødsensoren, og sett den i port C.\nKabel B og C krysser hverandre her.", "Проведите кабель C от правого мотора мимо инфракрасного датчика и подключите к порту C.\nКабели B и C здесь пересекаются.", "Führe Kabel C vom rechten Motor am Infrarotsensor vorbei und stecke es in Anschluss C.\nKabel B und C kreuzen sich hier."]
+          text: ["Lead cable C from the right motor past the infrared sensor and plug it into port C.\nCables B and C cross above the sensor.", "Før kabel C fra den høyre motoren forbi infrarødsensoren, og sett den i port C.\nKabel B og C krysser hverandre over sensoren.", "Проведите кабель C от правого мотора мимо инфракрасного датчика и подключите к порту C.\nКабели B и C пересекаются над датчиком.", "Führe Kabel C vom rechten Motor am Infrarotsensor vorbei und stecke es in Anschluss C.\nKabel B und C kreuzen sich über dem Sensor."]
     - title: ["Drive wheels", "Drivhjul", "Ведущие колёса", "Antriebsräder"]
       steps:
         - plate: droidbot-jr-tyres
           page: 59
           hint: "added"
-          text: ["Pull a tyre onto a grey rim.\nMake two wheels.", "Sett et dekk på en grå felg.\nLag to hjul.", "Наденьте на серый обод шину.\nСоберите два колеса.", "Ziehe einen Reifen auf eine graue Felge.\nBaue zwei Räder."]
+          text: ["Pull a tyre onto a black rim.\nMake two wheels.", "Sett et dekk på en svart felg.\nLag to hjul.", "Наденьте на чёрный обод шину.\nСоберите два колеса.", "Ziehe einen Reifen auf eine schwarze Felge.\nBaue zwei Räder."]
         - plate: droidbot-jr-wheel-axles
           page: 61
           hint: "added"

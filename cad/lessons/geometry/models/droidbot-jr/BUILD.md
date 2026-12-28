@@ -138,7 +138,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![5 · rails-in](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rails-in.png)
 
-2 × `41239-71`
+2 × `41239-0`
 
 **EN**
 
@@ -212,7 +212,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![8 · rail-5](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rail-5.png)
 
-2 × `32316-71`
+2 × `32316-0`
 
 **EN**
 
@@ -256,33 +256,33 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![10 · red-arms](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-red-arms.png)
 
-2 × `32140-4`
+2 × `32140-0`
 
 **EN**
 
-1. Press a red L-beam onto the two rear pins on each side.
+1. Press a black L-beam onto the two rear pins on each side.
 2. The short arm points up for now.
 
 **NB**
 
-1. Trykk en rød L-bjelke på de to bakre pinnene på hver side.
+1. Trykk en svart L-bjelke på de to bakre pinnene på hver side.
 2. Den korte armen peker opp foreløpig.
 
 **RU**
 
-1. С каждой стороны наденьте на два задних штифта красную Г-образную балку.
+1. С каждой стороны наденьте на два задних штифта чёрную Г-образную балку.
 2. Короткое плечо пока смотрит вверх.
 
 **DE**
 
-1. Drücke auf jeder Seite einen roten L-Balken auf die zwei hinteren Stifte.
+1. Drücke auf jeder Seite einen schwarzen L-Balken auf die zwei hinteren Stifte.
 2. Der kurze Arm zeigt vorerst nach oben.
 
 ### 11 · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=13)
 
 ![11 · rails-out](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rails-out.png)
 
-2 × `41239-71`
+2 × `41239-0`
 
 **EN**
 
@@ -304,26 +304,26 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![12 · blocks](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-blocks.png)
 
-8 × `43093-1` · 4 × `32184-0`
+8 × `43093-1` · 4 × `32184-4`
 
 **EN**
 
-1. Push two blue axle pins into a black connector, cross ends first.
+1. Push two blue axle pins into a red connector, cross ends first.
 2. Make four of these.
 
 **NB**
 
-1. Skyv to blå akselpinner inn i en svart kobling, med kryssendene først.
+1. Skyv to blå akselpinner inn i en rød kobling, med kryssendene først.
 2. Lag fire slike.
 
 **RU**
 
-1. В чёрный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.
+1. В красный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.
 2. Соберите четыре такие детали.
 
 **DE**
 
-1. Stecke zwei blaue Achsstifte in einen schwarzen Verbinder, mit den Kreuzenden voran.
+1. Stecke zwei blaue Achsstifte in einen roten Verbinder, mit den Kreuzenden voran.
 2. Baue das viermal.
 
 ### 13 · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=14)
@@ -332,22 +332,22 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 **EN**
 
-1. Press two black connectors onto the outer beam.
+1. Press two red connectors onto the outer beam.
 2. Use the second and fourth hole from the drive hubs, and the third and fifth hole from the rear.
 
 **NB**
 
-1. Trykk to svarte koblinger på den ytre bjelken.
+1. Trykk to røde koblinger på den ytre bjelken.
 2. Bruk andre og fjerde hull fra drivnavene, og tredje og femte hull bakfra.
 
 **RU**
 
-1. Вставьте два чёрных соединителя во внешнюю балку.
+1. Вставьте два красных соединителя во внешнюю балку.
 2. Возьмите второе и четвёртое отверстия от ступиц моторов, а также третье и пятое сзади.
 
 **DE**
 
-1. Drücke zwei schwarze Verbinder an den äußeren Balken.
+1. Drücke zwei rote Verbinder an den äußeren Balken.
 2. Nimm das zweite und vierte Loch von den Antriebsnaben sowie das dritte und fünfte Loch von hinten.
 
 ### 14 · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=14)
@@ -356,19 +356,19 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 **EN**
 
-1. Press the other two black connectors onto the outer beam on the other side, in the same holes.
+1. Press the other two red connectors onto the outer beam on the other side, in the same holes.
 
 **NB**
 
-1. Trykk de to andre svarte koblingene på den ytre bjelken på den andre siden, i de samme hullene.
+1. Trykk de to andre røde koblingene på den ytre bjelken på den andre siden, i de samme hullene.
 
 **RU**
 
-1. Два других чёрных соединителя вставьте во внешнюю балку с другой стороны, в такие же отверстия.
+1. Два других красных соединителя вставьте во внешнюю балку с другой стороны, в такие же отверстия.
 
 **DE**
 
-1. Drücke die anderen zwei schwarzen Verbinder an den äußeren Balken auf der anderen Seite, in die gleichen Löcher.
+1. Drücke die anderen zwei roten Verbinder an den äußeren Balken auf der anderen Seite, in die gleichen Löcher.
 
 ## Colour sensor · Fargesensor · Датчик цвета · Farbsensor
 
@@ -406,7 +406,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![16 · colour-beams](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-beams.png)
 
-2 × `32316-71`
+2 × `32316-0`
 
 **EN**
 
@@ -450,26 +450,26 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![18 · colour-blocks](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-colour-blocks.png)
 
-2 × `42003-72`
+2 × `42003-4`
 
 **EN**
 
-1. Press a dark grey cross block onto the two black pins on each side.
+1. Press a red cross block onto the two black pins on each side.
 2. The cross hole is farthest from the lens.
 
 **NB**
 
-1. Trykk en mørkegrå kryssblokk på de to svarte pinnene på hver side.
+1. Trykk en rød kryssblokk på de to svarte pinnene på hver side.
 2. Krysshullet er lengst unna linsen.
 
 **RU**
 
-1. С каждой стороны наденьте на два чёрных штифта тёмно-серый крестовый блок.
+1. С каждой стороны наденьте на два чёрных штифта красный крестовый блок.
 2. Крестовое отверстие дальше всего от линзы.
 
 **DE**
 
-1. Drücke auf jeder Seite einen dunkelgrauen Kreuzblock auf die zwei schwarzen Stifte.
+1. Drücke auf jeder Seite einen roten Kreuzblock auf die zwei schwarzen Stifte.
 2. Das Kreuzloch ist am weitesten von der Linse entfernt.
 
 ### 19 · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=34)
@@ -550,26 +550,26 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![22 · rims](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-rims.png)
 
-2 × `56145-71`
+2 × `56145-0`
 
 **EN**
 
-1. Put a grey rim on each end of the red tube.
+1. Put a black rim on each end of the red tube.
 2. The open sides point inwards.
 
 **NB**
 
-1. Sett en grå felg på hver ende av det røde røret.
+1. Sett en svart felg på hver ende av det røde røret.
 2. De åpne sidene vender innover.
 
 **RU**
 
-1. К каждому концу красной трубки приставьте серый обод.
+1. К каждому концу красной трубки приставьте чёрный обод.
 2. Открытые стороны смотрят внутрь.
 
 **DE**
 
-1. Setze an jedes Ende des roten Rohrs eine graue Felge.
+1. Setze an jedes Ende des roten Rohrs eine schwarze Felge.
 2. Die offenen Seiten zeigen nach innen.
 
 ### 23 · [PDF 41](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=41)
@@ -578,55 +578,55 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 **EN**
 
-1. Lower the tube with both rims between the red beams, behind the colour sensor.
+1. Lower the tube with both rims between the black beams, behind the colour sensor.
 2. Hold it there until both axles are in.
 
 **NB**
 
-1. Senk røret med begge felgene ned mellom de røde bjelkene, bak fargesensoren.
+1. Senk røret med begge felgene ned mellom de svarte bjelkene, bak fargesensoren.
 2. Hold det der til begge akslingene er på plass.
 
 **RU**
 
-1. Опустите трубку с ободами между красными балками, за датчик цвета.
+1. Опустите трубку с ободами между чёрными балками, за датчик цвета.
 2. Держите её там, пока не вставите обе оси.
 
 **DE**
 
-1. Senke das Rohr mit beiden Felgen zwischen die roten Balken, hinter den Farbsensor.
+1. Senke das Rohr mit beiden Felgen zwischen die schwarzen Balken, hinter den Farbsensor.
 2. Halte es dort, bis beide Achsen sitzen.
 
 ### 24 · [PDF 38](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=38)
 
 ![24 · axle-r](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-axle-r.png)
 
-1 × `59426-72` · 1 × `6590-71` · 1 × `32123a-14`
+1 × `59426-72` · 1 × `6590-4` · 1 × `32123a-14`
 
 **EN**
 
-1. Hold a grey bush against the middle of the rim, and a yellow half bush between it and the red beam.
+1. Hold a red bush against the middle of the rim, and a yellow half bush between it and the black beam.
 2. From outside, push a dark grey 5.5L axle through all of them until its stop touches the beam.
 
 **NB**
 
-1. Hold en grå bøssing mot midten av felgen, og en gul halvbøssing mellom den og den røde bjelken.
+1. Hold en rød bøssing mot midten av felgen, og en gul halvbøssing mellom den og den svarte bjelken.
 2. Skyv en mørkegrå 5,5L-aksling utenfra gjennom alt til stopperen treffer bjelken.
 
 **RU**
 
-1. Приложите серую втулку к середине обода, а жёлтую полувтулку — между ней и красной балкой.
+1. Приложите красную втулку к середине обода, а жёлтую полувтулку — между ней и чёрной балкой.
 2. Снаружи проденьте через них тёмно-серую ось 5,5L, пока упор не коснётся балки.
 
 **DE**
 
-1. Halte eine graue Buchse an die Mitte der Felge und eine gelbe Halbbuchse zwischen sie und den roten Balken.
+1. Halte eine rote Buchse an die Mitte der Felge und eine gelbe Halbbuchse zwischen sie und den schwarzen Balken.
 2. Schiebe von außen eine dunkelgraue 5,5L-Achse durch alles, bis der Anschlag den Balken berührt.
 
 ### 25 · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=42)
 
 ![25 · axle-l](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-axle-l.png)
 
-1 × `59426-72` · 1 × `6590-71` · 1 × `32123a-14`
+1 × `59426-72` · 1 × `6590-4` · 1 × `32123a-14`
 
 **EN**
 
@@ -659,22 +659,22 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 **EN**
 
 1. Turn the robot the right way up.
-2. Put a smooth grey pin into each black connector from above.
+2. Put a smooth grey pin into each red connector from above.
 
 **NB**
 
 1. Snu roboten riktig vei.
-2. Sett en glatt grå pinne i hver svart kobling ovenfra.
+2. Sett en glatt grå pinne i hver rød kobling ovenfra.
 
 **RU**
 
 1. Переверните робота в нормальное положение.
-2. В каждый чёрный соединитель вставьте сверху гладкий серый штифт.
+2. В каждый красный соединитель вставьте сверху гладкий серый штифт.
 
 **DE**
 
 1. Drehe den Roboter richtig herum.
-2. Stecke von oben einen glatten grauen Stift in jeden schwarzen Verbinder.
+2. Stecke von oben einen glatten grauen Stift in jeden roten Verbinder.
 
 ### 27 · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=16)
 
@@ -902,7 +902,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![36 · side-beam-l](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-side-beam-l.png)
 
-1 × `40490-71` · 1 × `2780-0`
+1 × `40490-0` · 1 × `2780-0`
 
 **EN**
 
@@ -976,7 +976,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![39 · side-beam-r](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-side-beam-r.png)
 
-1 × `40490-71` · 1 × `2780-0`
+1 × `40490-0` · 1 × `2780-0`
 
 **EN**
 
@@ -1009,26 +1009,26 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 **EN**
 
 1. Plug a 25 cm cable into the back of the medium motor.
-2. Lay it out to the right.
-3. Mark its free end with a sticker: A.
+2. Lay it out to the right and mark its free end with a sticker: A.
+3. All cables in the set are black. The colours only show the routes.
 
 **NB**
 
 1. Sett en kabel på 25 cm bak i den mellomstore motoren.
-2. Legg den ut til høyre.
-3. Merk den løse enden med en lapp: A.
+2. Legg den ut til høyre, og merk den løse enden med en klistrelapp: A.
+3. Alle kablene i settet er svarte. Fargene viser bare veien.
 
 **RU**
 
 1. Подключите кабель 25 см сзади к среднему мотору.
-2. Выведите его вправо.
-3. Пометьте свободный конец наклейкой: A.
+2. Выведите его вправо и пометьте свободный конец наклейкой: A.
+3. Все кабели в наборе чёрные. Цвета только показывают их путь.
 
 **DE**
 
 1. Stecke ein 25-cm-Kabel hinten in den mittleren Motor.
-2. Lege es nach rechts heraus.
-3. Markiere das freie Ende mit einem Aufkleber: A.
+2. Lege es nach rechts heraus und markiere das freie Ende mit einem Aufkleber: A.
+3. Alle Kabel im Set sind schwarz. Die Farben zeigen nur den Verlauf.
 
 ### 41 · [LXF](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.lxf)
 
@@ -1416,26 +1416,26 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![55 · brick-arms](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-brick-arms.png)
 
-2 × `32140-4`
+2 × `32140-0`
 
 **EN**
 
-1. Press a red L-beam onto each pair of pins, with its short arm.
+1. Press a black L-beam onto each pair of pins, with its short arm.
 2. The long arms stick out in front of ports 1 to 4.
 
 **NB**
 
-1. Trykk en rød L-bjelke på hvert par pinner, med den korte armen.
+1. Trykk en svart L-bjelke på hvert par pinner, med den korte armen.
 2. De lange armene stikker ut foran port 1 til 4.
 
 **RU**
 
-1. На каждую пару штифтов наденьте красную Г-образную балку коротким плечом.
+1. На каждую пару штифтов наденьте чёрную Г-образную балку коротким плечом.
 2. Длинные плечи выступают перед портами 1–4.
 
 **DE**
 
-1. Drücke auf jedes Stiftpaar einen roten L-Balken, mit dem kurzen Arm.
+1. Drücke auf jedes Stiftpaar einen schwarzen L-Balken, mit dem kurzen Arm.
 2. Die langen Arme ragen vor den Anschlüssen 1 bis 4 heraus.
 
 ### 56 · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=46)
@@ -1447,22 +1447,22 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 **EN**
 
 1. Turn the EV3 the right way up.
-2. From above, push a grey 3L axle into the end hole of each red beam, until it is level with the underside.
+2. From above, push a grey 3L axle into the end hole of each black beam, until it is level with the underside.
 
 **NB**
 
 1. Snu EV3 riktig vei.
-2. Skyv en grå 3L-aksling ovenfra inn i endehullet på hver røde bjelke, til den er i flukt med undersiden.
+2. Skyv en grå 3L-aksling ovenfra inn i endehullet på hver svarte bjelke, til den er i flukt med undersiden.
 
 **RU**
 
 1. Переверните EV3 обратно.
-2. Сверху вставьте в крайнее отверстие каждой красной балки серую ось 3L вровень с нижней стороной.
+2. Сверху вставьте в крайнее отверстие каждой чёрной балки серую ось 3L вровень с нижней стороной.
 
 **DE**
 
 1. Drehe den EV3 wieder richtig herum.
-2. Schiebe von oben in das Endloch jedes roten Balkens eine graue 3L-Achse, bis sie mit der Unterseite bündig ist.
+2. Schiebe von oben in das Endloch jedes schwarzen Balkens eine graue 3L-Achse, bis sie mit der Unterseite bündig ist.
 
 ### 57 · [PDF 47](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=47)
 
@@ -1498,7 +1498,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![58 · uprights](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-uprights.png)
 
-2 × `32525-71`
+2 × `32525-4`
 
 **EN**
 
@@ -1594,7 +1594,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![62 · cross-beams](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-cross-beams.png)
 
-2 × `40490-71`
+2 × `40490-0`
 
 **EN**
 
@@ -1616,7 +1616,7 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![63 · low-uprights](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-low-uprights.png)
 
-2 × `32525-71`
+2 × `32525-4`
 
 **EN**
 
@@ -1720,29 +1720,29 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![67 · white-pins](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-white-pins.png)
 
-2 × `43093-1` · 2 × `2780-0` · 2 × `32009-15`
+2 × `43093-1` · 2 × `2780-0` · 2 × `32009-0`
 
 **EN**
 
-1. Push a blue axle pin into the end hole of the long arm of a white bent beam, cross end first.
+1. Push a blue axle pin into the end hole of the long arm of a black bent beam, cross end first.
 2. Push a black pin into the next hole, from the same side.
 3. Make a second one as a mirror image.
 
 **NB**
 
-1. Skyv en blå akselpinne inn i endehullet på den lange armen av en hvit, bøyd bjelke, med kryssenden først.
+1. Skyv en blå akselpinne inn i endehullet på den lange armen av en svart, bøyd bjelke, med kryssenden først.
 2. Skyv en svart pinne inn i neste hull, fra samme side.
 3. Lag en til, speilvendt.
 
 **RU**
 
-1. В крайнее отверстие длинного плеча белой изогнутой балки вставьте синий штифт с осью крестовым концом вперёд.
+1. В крайнее отверстие длинного плеча чёрной изогнутой балки вставьте синий штифт с осью крестовым концом вперёд.
 2. В соседнее отверстие с той же стороны вставьте чёрный штифт.
 3. Соберите вторую такую же, но зеркально.
 
 **DE**
 
-1. Stecke in das Endloch am langen Arm eines weißen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.
+1. Stecke in das Endloch am langen Arm eines schwarzen geknickten Balkens einen blauen Achsstift, das Kreuzende voran.
 2. Stecke von derselben Seite einen schwarzen Stift in das nächste Loch.
 3. Baue einen zweiten spiegelverkehrt.
 
@@ -1752,25 +1752,25 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 **EN**
 
-1. Hold cables 3 and 4 back, so that they come out behind the white beam.
+1. Hold cables 3 and 4 back, so that they come out behind the bent beam.
 2. Press its two pins into the middle and bottom holes at the front of the EV3.
 3. Press the short arm onto the two pins on the robot.
 
 **NB**
 
-1. Hold kabel 3 og 4 bakover, så de kommer ut bak den hvite bjelken.
+1. Hold kabel 3 og 4 bakover, så de kommer ut bak den bøyde bjelken.
 2. Trykk de to pinnene inn i det midterste og nederste hullet foran på EV3.
 3. Trykk den korte armen på de to pinnene på roboten.
 
 **RU**
 
-1. Отведите кабели 3 и 4 назад, чтобы они выходили за белой балкой.
+1. Отведите кабели 3 и 4 назад, чтобы они выходили за изогнутой балкой.
 2. Вставьте её два штифта в среднее и нижнее отверстия спереди на боку EV3.
 3. Короткое плечо наденьте на два штифта робота.
 
 **DE**
 
-1. Halte Kabel 3 und 4 zurück, damit sie hinter dem weißen Balken herauskommen.
+1. Halte Kabel 3 und 4 zurück, damit sie hinter dem geknickten Balken herauskommen.
 2. Drücke seine zwei Stifte vorn am EV3 in das mittlere und untere Loch.
 3. Drücke den kurzen Arm auf die zwei Stifte am Roboter.
 
@@ -1780,22 +1780,22 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 **EN**
 
-1. Fit the second white beam in the same way on the right.
+1. Fit the second bent beam in the same way on the right.
 2. Cables A and 1 come out behind it.
 
 **NB**
 
-1. Sett den andre hvite bjelken på samme måte på høyre side.
+1. Sett den andre bøyde bjelken på samme måte på høyre side.
 2. Kabel A og 1 kommer ut bak den.
 
 **RU**
 
-1. Так же установите вторую белую балку справа.
+1. Так же установите вторую изогнутую балку справа.
 2. Кабели A и 1 выходят за ней.
 
 **DE**
 
-1. Baue den zweiten weißen Balken genauso rechts an.
+1. Baue den zweiten geknickten Balken genauso rechts an.
 2. Kabel A und 1 kommen dahinter heraus.
 
 ## Cables · Kabler · Кабели · Kabel
@@ -1887,22 +1887,22 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 **EN**
 
 1. Lead cable B from the left motor past the infrared sensor and plug it into port B.
-2. Keep it out of the sensor's view.
+2. Its loop passes beside and above the dark window of the sensor, never in front of it.
 
 **NB**
 
 1. Før kabel B fra den venstre motoren forbi infrarødsensoren, og sett den i port B.
-2. Hold den unna sensorens synsfelt.
+2. Sløyfen går ved siden av og over det mørke vinduet på sensoren, aldri foran det.
 
 **RU**
 
 1. Проведите кабель B от левого мотора мимо инфракрасного датчика и подключите к порту B.
-2. Он не должен закрывать датчик.
+2. Петля проходит сбоку от тёмного окна датчика и выше него, но не перед ним.
 
 **DE**
 
 1. Führe Kabel B vom linken Motor am Infrarotsensor vorbei und stecke es in Anschluss B.
-2. Es darf den Sensor nicht verdecken.
+2. Die Schlaufe verläuft neben und über dem dunklen Fenster des Sensors, nie davor.
 
 ### 75 · [LXF](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.lxf)
 
@@ -1911,22 +1911,22 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 **EN**
 
 1. Lead cable C from the right motor past the infrared sensor and plug it into port C.
-2. Cables B and C cross here.
+2. Cables B and C cross above the sensor.
 
 **NB**
 
 1. Før kabel C fra den høyre motoren forbi infrarødsensoren, og sett den i port C.
-2. Kabel B og C krysser hverandre her.
+2. Kabel B og C krysser hverandre over sensoren.
 
 **RU**
 
 1. Проведите кабель C от правого мотора мимо инфракрасного датчика и подключите к порту C.
-2. Кабели B и C здесь пересекаются.
+2. Кабели B и C пересекаются над датчиком.
 
 **DE**
 
 1. Führe Kabel C vom rechten Motor am Infrarotsensor vorbei und stecke es in Anschluss C.
-2. Kabel B und C kreuzen sich hier.
+2. Kabel B und C kreuzen sich über dem Sensor.
 
 ## Drive wheels · Drivhjul · Ведущие колёса · Antriebsräder
 
@@ -1934,26 +1934,26 @@ Entwurf von Sanjay Seshan & Arvind Seshan · Bauanleitung von Anderson Harayashi
 
 ![76 · tyres](../../../../../studio/guides/lessons/cad-tracked/droidbot-jr-tyres.png)
 
-2 × `44309-0` · 2 × `56145-71`
+2 × `44309-0` · 2 × `56145-0`
 
 **EN**
 
-1. Pull a tyre onto a grey rim.
+1. Pull a tyre onto a black rim.
 2. Make two wheels.
 
 **NB**
 
-1. Sett et dekk på en grå felg.
+1. Sett et dekk på en svart felg.
 2. Lag to hjul.
 
 **RU**
 
-1. Наденьте на серый обод шину.
+1. Наденьте на чёрный обод шину.
 2. Соберите два колеса.
 
 **DE**
 
-1. Ziehe einen Reifen auf eine graue Felge.
+1. Ziehe einen Reifen auf eine schwarze Felge.
 2. Baue zwei Räder.
 
 ### 77 · [PDF 61](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=61)

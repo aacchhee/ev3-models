@@ -9,12 +9,14 @@ Build from the [numbered drawings](BUILD.md). The [authors' 63 pages](../../../.
 | 4–14 | 1–14 | Same motor frame, built upside down. |
 | 29–35 | 15–20 | Same colour sensor. It goes in here, while the frame still lies upside down. |
 | 37–42 | 21–25 | Same rear rims. The authors push the right axle in last, with its bush, half bush and rim held in the narrow gap. Here the two rims go onto the red tube first. The bush and half bush are held in each gap and the axle goes through from outside. |
-| 15–18, 43–44 | 26–30, 45, 65–66 | Same four small wheels, second frame and pins. The two black pins at the back go in with the infrared sensor. The red stop pins go in when the EV3 is on, as on page 55. |
-| 20–28 | 31–39 | Same medium motor, touch sensor and side beams. |
+| 15–18, 44 | 26–30, 65–66 | Same four small wheels, second frame and pins. The red stop pins go in when the EV3 is on, as on page 55. |
+| 20–28, 43 | 31–39 | Same medium motor, touch sensor and side beams. The black pin of page 43 goes into each side beam together with the beam, in steps 36 and 39. |
 | none | 40–44, 52, 70–75 | Six cables. The motor and sensor ends are plugged in before the EV3 covers them. |
-| none | 46–53 | Infrared sensor with its supports, after the digital model. |
+| none | 45–53 | Infrared sensor with its supports and the black pin in the back of each large motor, after the digital model. |
 | 45–54 | 54–64 | Same EV3 with its frame. Page 53 shows a 13L beam as the lower upright on each side. The digital model uses 11L beams with a black pin above, and so do we, because the Home Set has only four 13L beams. |
-| 57–62 | 67–69, 76–79 | Same white beams and drive wheels. |
+| 57–62 | 67–69, 76–79 | Same bent beams and drive wheels. |
+
+The authors' pages show some parts in other colours. The drawings and captions use the colours that the Home Set 31313 has in [LEGO's parts list](https://brickset.com/inventories/31313-1/rebrickable).
 
 ## Wiring and motion
 

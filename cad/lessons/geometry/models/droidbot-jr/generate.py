@@ -132,15 +132,20 @@ def drawing_views():
             bounds.append(box(name, *place.ravel().tolist()))
         low, high = (np.array(side) for side in zip(*bounds))
 
-        def owner(point):
-            gap = np.linalg.norm(np.maximum(0, np.maximum(low - point, point - high)), axis=1)
-            touching = np.flatnonzero(gap < gap.min() + .5)
+        def owner(point, rows):
+            rows = np.array(rows)
+            gap = np.linalg.norm(np.maximum(0, np.maximum(low[rows] - point, point - high[rows])), axis=1)
+            touching = rows[gap < gap.min() + .5]
             return min(touching, key=lambda i: np.prod(high[i] - low[i]))
 
         kept = []
         for start, end in arrows:
             start, end = np.array(start, float), np.array(end, float)
-            first, last = owner(start), owner(end)
+            # An arrow starts at a part that moves its way and ends at one that moves differently.
+            aimed = [i for i, offset in enumerate(way) if offset @ (start - end) > .99 * np.linalg.norm(offset)
+                     * np.linalg.norm(start - end) > 0]
+            first = owner(start, aimed)
+            last = owner(end, [i for i, offset in enumerate(way) if np.linalg.norm(offset - way[first]) > .1])
             if np.linalg.norm(end - start) > np.linalg.norm(way[first] - way[last]) + 1:
                 continue
             size = np.prod(high[first] - low[first])
@@ -217,15 +222,14 @@ def render(plan, parts, frames, numbers, dest, cover):
             for name in fresh:
                 if plan['routes'][name]['ends']:
                     image = frame_detail(image, connector_detail(plan['routes'][name], items))
-            detail = step.get('detail', {})
-            if detail.get('under'):
-                # The same leads from below, where they pass under the frame.
-                scene = [(*seen[i], False) for i in frame.before]
-                scene += [(draw.tube(f'under-{name}', routes[name][0]), routes[name][1], np.eye(4), name in fresh)
-                          for name in names]
-                image = frame_detail(image, draw.straight(scene, detail['eye'], 900, 640))
-            elif detail:
-                image = frame_detail(image, detail_picture(seen, detail))
+            if side := plan['sideViews'].get(step['id']):
+                # The new lead from another side, to show the gap to the parts around it.
+                scene = [(*seen[i], False) for i in side['parts']]
+                scene += [(draw.tube(f'side-{name}', routes[name][0]), routes[name][1], np.eye(4), name in fresh)
+                          for name in side['routes']]
+                image = frame_detail(image, draw.straight(scene, side['eye'], *side['size']))
+            if step.get('detail'):
+                image = frame_detail(image, detail_picture(seen, step['detail']))
             credit(image, dest / (plate(step) + '.png'))
 
 
@@ -479,8 +483,14 @@ def bundle(where, plan, data, parts):
         copyfile(ART / picture, model / picture)
         steps.append({**step, 'pictures': [picture]})
     copyfile(ROOT / 'ldraw/used-parts.zip', where / 'library.zip')
-    for name in ('plan.json', 'joint-exceptions.json'):
-        copyfile(HERE / name, model / name)
+    copyfile(HERE / 'plan.json', model / 'plan.json')
+    # The notes count the placements as model.ldr lists them. The stepped model has its own order.
+    saved, order = list(parts), [key for spec in plan['steps'] for key in spec['refs']]
+    notes = json.loads((HERE / 'joint-exceptions.json').read_text(encoding='utf8'))
+    for note in notes:
+        numbers = [order.index(saved[number - 1]) + 1 for number in note['placements']]
+        note['placements'] = sorted(numbers) if note['finding'] == 'overlap' else numbers
+    (model / 'joint-exceptions.json').write_text(json.dumps(notes, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
     (model / 'model.ldr').write_text('\n'.join(lines) + '\n', encoding='utf8')
     (model / 'reader.json').write_text(packed({**data, 'steps': steps}) + '\n', encoding='utf8')
 
