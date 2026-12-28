@@ -44,7 +44,10 @@ def chapter_lines(plan):
         else:
             yield f'        - page: {plan["pages"][key]}'
             yield f"          plate: robot-arm-{n:02}"
-        if n >= 183:
+        if "optional" in step:
+            # The beam comes off, the lid is free, the beam goes back on.
+            yield "          hint: " + {"battery-beam": "takeOff", "battery-back": "added"}.get(key, '""')
+        elif n >= 183:
             hint = "armTrace" if n < 186 else "armHalt"
             # The panels of the lift and jaw moves leave out the leads.
             close = "armViews " if key == "watch-lift" else ""
@@ -153,7 +156,9 @@ def main():
         else:
             KITS.write_text(text[:section.start()] + replacement + text[section.end():], encoding="utf8")
     export(plan, rows, ROOT / "build/verification/models/robot-arm")
-    print(f"{len(plan['steps'])} steps, {len(rows)} CAD placements, 282 kit pieces + 5 leads")
+    built = booklet.build_steps(plan)
+    print(f"{built} steps, {len(rows)} CAD placements, 282 kit pieces + 5 leads, "
+          f"{len(plan['steps'])-built} steps to change the batteries")
 
 
 if __name__ == "__main__":

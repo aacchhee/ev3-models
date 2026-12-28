@@ -10,7 +10,15 @@
   ],
   "boxed": true,
   "kit": 45544,
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "extra": [
+   [
+    "Change the batteries",
+    "Bytt batterier",
+    "Замена батареек",
+    "Batterien wechseln"
+   ]
+  ]
  },
  "manual": "https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us",
  "pages": {
@@ -214,7 +222,8 @@
   "52": "stage-15",
   "64": "stage-19",
   "73": "stage-22",
-  "96": "stage-27"
+  "96": "stage-27",
+  "battery": "battery-start"
  },
  "routes": {
   "C": {
@@ -971,19 +980,19 @@
    "text": [
     [
      "Keep the EV3 off throughout the build.",
-     "Click the rechargeable battery into the open battery bay."
+     "Click the rechargeable battery into the open bay, or put in six AA batteries and the lid."
     ],
     [
      "La EV3 være avslått under hele byggingen.",
-     "Klikk det oppladbare batteriet på plass i det åpne batterirommet."
+     "Klikk det oppladbare batteriet på plass i det åpne batterirommet, eller sett i seks AA-batterier og lokket."
     ],
     [
      "До конца сборки не включайте EV3.",
-     "Защёлкните аккумулятор в открытом отсеке."
+     "Защёлкните аккумулятор в открытом отсеке или вставьте шесть батареек AA и закройте крышку."
     ],
     [
      "Lass den EV3 beim Bauen ausgeschaltet.",
-     "Raste den Akku im offenen Batteriefach ein."
+     "Raste den Akku im offenen Batteriefach ein oder setze sechs AA-Batterien und den Deckel ein."
     ]
    ],
    "fixed": [
@@ -15464,6 +15473,229 @@
     5,
     6
    ]
+  },
+  {
+   "id": "battery-start",
+   "refs": [],
+   "eye": [
+    -0.6,
+    0.8,
+    0.6
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Follow these steps only to change AA batteries.",
+     "The rechargeable battery is charged in the finished robot.",
+     "Switch off the EV3 and leave every cable plugged in."
+    ],
+    [
+     "Følg disse trinnene bare når du skal bytte AA-batterier.",
+     "Det oppladbare batteriet lades i den ferdige roboten.",
+     "Slå av EV3, og la alle kablene stå i."
+    ],
+    [
+     "Эти шаги нужны только для замены батареек AA.",
+     "Аккумулятор заряжается прямо в готовом роботе.",
+     "Выключите EV3, но не отсоединяйте кабели."
+    ],
+    [
+     "Folge diesen Schritten nur, um AA-Batterien zu wechseln.",
+     "Der Akku wird im fertigen Roboter geladen.",
+     "Schalte den EV3 aus und lass alle Kabel stecken."
+    ]
+   ],
+   "routes": [
+    "C",
+    "1",
+    "A",
+    "B",
+    "3"
+   ],
+   "away": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "optional": 1
+  },
+  {
+   "id": "battery-beam",
+   "refs": [],
+   "eye": [
+    -0.6,
+    0.8,
+    0.6
+   ],
+   "pull": [],
+   "text": [
+    [
+     "With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.",
+     "A helper pulls the white beam straight off, together with its two red feet.",
+     "If a pin comes along, leave it in the beam."
+    ],
+    [
+     "Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.",
+     "En hjelper drar den hvite bjelken rett av sammen med de to røde føttene.",
+     "Hvis en pinne følger med, skal den bli sittende i bjelken."
+    ],
+    [
+     "При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.",
+     "Помощник без перекоса снимает белую балку вместе с двумя красными ножками.",
+     "Если вместе с балкой вышел штифт, оставьте его в ней."
+    ],
+    [
+     "Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.",
+     "Ein Helfer zieht den weißen Balken mit den beiden roten Füßen gerade ab.",
+     "Kommt ein Stift mit, lass ihn im Balken stecken."
+    ]
+   ],
+   "routes": [
+    "C",
+    "1",
+    "A",
+    "B",
+    "3"
+   ],
+   "away": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "optional": 1,
+   "spread": [
+    [
+     [
+      16,
+      17,
+      18
+     ],
+     [
+      0,
+      120,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "battery-lid",
+   "refs": [],
+   "eye": [
+    -0.6,
+    0.8,
+    0.6
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Now the battery lid is free.",
+     "Open it and put in six new AA batteries, or the rechargeable battery.",
+     "Close it."
+    ],
+    [
+     "Nå er batterilokket fritt.",
+     "Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.",
+     "Lukk igjen."
+    ],
+    [
+     "Теперь крышка батарейного отсека свободна.",
+     "Откройте её и вставьте шесть новых батареек AA или аккумулятор.",
+     "Закройте отсек."
+    ],
+    [
+     "Jetzt ist der Batteriedeckel frei.",
+     "Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein.",
+     "Schließe das Fach."
+    ]
+   ],
+   "routes": [
+    "C",
+    "1",
+    "A",
+    "B",
+    "3"
+   ],
+   "away": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    16,
+    17,
+    18
+   ],
+   "optional": 1
+  },
+  {
+   "id": "battery-back",
+   "refs": [],
+   "eye": [
+    -0.6,
+    0.8,
+    0.6
+   ],
+   "pull": [],
+   "text": [
+    [
+     "Push the white beam and its two red feet back on, as in step 193.",
+     "Set the robot down on all eight feet.",
+     "Before the next test, start again at step 184."
+    ],
+    [
+     "Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 193.",
+     "Sett roboten ned på alle åtte føttene.",
+     "Før neste test begynner du igjen på trinn 184."
+    ],
+    [
+     "Установите белую балку с двумя красными ножками обратно, как на шаге 193.",
+     "Поставьте робота на все восемь ножек.",
+     "Перед следующей проверкой начните снова с шага 184."
+    ],
+    [
+     "Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 193.",
+     "Stell den Roboter auf alle acht Füße.",
+     "Beginne vor dem nächsten Test wieder bei Schritt 184."
+    ]
+   ],
+   "routes": [
+    "C",
+    "1",
+    "A",
+    "B",
+    "3"
+   ],
+   "away": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "optional": 1,
+   "spread": [
+    [
+     [
+      16,
+      17,
+      18
+     ],
+     [
+      0,
+      120,
+      0
+     ]
+    ]
+   ]
   }
  ],
  "cover": {
@@ -15801,6 +16033,12 @@
    "Lukk armen",
    "Замыкание стрелы",
    "Arm schließen"
+  ],
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
   ]
  ],
  "loose": [

@@ -448,8 +448,43 @@ def wrist_targets(file, step, pieces, w=672, h=456):
     return view
 
 
+def battery(file, n, frame, plan, pieces):
+    """The extra section for AA batteries. The lid takes the place of the rechargeable battery.
+
+    `spread` holds the unit that comes off or goes back on, and its way out."""
+    step = frame.step
+    name = step["id"]
+    pieces = {**pieces, 276: ("99143", 71, pieces[7][2] @ assembly.shift(0, 90, 0))}
+    (unit, way), = step.get("spread", [([], [0, 0, 0])])
+    rest = [k for k in frame.before if k not in unit]
+    fresh = {"battery-start": rest, "battery-lid": [7, 276]}.get(name, [])
+    old = [pieces[k] for k in rest if k not in fresh]
+    new = [(*pieces[k], [0, 0, 0]) for k in fresh] + [(*pieces[k], way) for k in unit]
+    arrows, marks = [], []
+    if unit:
+        rows = [[p, c, m[:3, 3].tolist(), m[:3, :3].ravel().tolist()]
+                for p, c, m in (pieces[k] for k in rest + unit)]
+        moved = list(range(len(rest), len(rows)))
+        arrows = pull.pull(assembly.lib, rows, [(moved, way)])[1]
+        if name == "battery-beam":
+            arrows = [(b, a) for a, b in arrows]
+        else:
+            shifts = np.zeros((len(rows), 3))
+            shifts[moved] = way
+            marks = draw.marks(rows, shifts)
+    # Cables stay in place. Only the overview shows them in full.
+    colour = 906 if name == "battery-start" else 72
+    cables = [(leads.route(plan["routes"][port], pieces), colour) for port in step["routes"]]
+    im = draw.step(file, n, old, new, step["eye"], arrows=arrows, rings=marks, boxparts=[],
+                   cables=cables, W=1370, H=980)
+    save(im, file, plan, name)
+
+
 def render(file, n, frame, plan, pieces):
     step = frame.step
+    if "optional" in step:
+        battery(file, n, frame, plan, pieces)
+        return
     seated = pieces
     name = step["id"]
     if name in plan.get("tilt", {}):

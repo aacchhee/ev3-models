@@ -205,6 +205,21 @@ def travel(plan, pieces, model):
         print(f"{port} minimum spare {spare:.1f} mm, bend {radius:.1f} mm, max roll {roll:.1f}°")
 
 
+def battery(plan, pieces, model, fitted):
+    """All five leads stay plugged in while the beam, the lid and either battery go straight down."""
+    step, = [s for s in plan["steps"] if s["id"] == "battery-beam"]
+    (unit, way), = step["spread"]
+    bay = pieces[7][2] @ assembly.shift(0, 90, 0)
+    moving = [model[i].vertices for i in unit]
+    moving += [assembly.placed(draw.coloured(part)[0].reshape(-1, 3), bay) for part in ("99143.dat", "95656.dat")]
+    for points in moving:
+        lo, hi = np.minimum(points.min(0), points.min(0)+way), np.maximum(points.max(0), points.max(0)+way)
+        for port, cable in fitted.items():
+            require(not np.any(np.all((cable.vertices > lo) & (cable.vertices < hi), axis=1)),
+                    (port, "crosses the way to the battery"))
+    print("battery change: all five leads clear")
+
+
 def main():
     plan, rows, frames = step_plan.load(HERE)
     pieces = {i: (s.split()[-1][:-4], int(s.split()[1]), assembly.reference(s.split())[1])
@@ -224,6 +239,7 @@ def main():
         print(f"{port} {length:.1f}/{10*spec['cm']} mm, bend {radius:.1f} mm, "
               f"roll {roll:.1f}°, gap ≥{gap:.2f} LDU")
     travel(plan, pieces, model)
+    battery(plan, pieces, model, fitted)
 
 
 if __name__ == "__main__":

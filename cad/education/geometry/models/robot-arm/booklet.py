@@ -37,6 +37,11 @@ ADAPTATION = (
 )
 
 
+def build_steps(plan):
+    """The section on changing the batteries follows the build and is not counted in it."""
+    return sum('optional' not in step for step in plan['steps'])
+
+
 def tray(step, parts):
     result = Counter()
     for key in step['refs']:
@@ -82,8 +87,20 @@ def inventory(counts, leads):
     yield ''
 
 
+def drawing(n, step):
+    yield f'![H25 · {n}]({PICTURES}/robot-arm-{n:02d}.png)'
+    yield ''
+    for lang, actions in zip(LANG, step['text'], strict=True):
+        if actions == [step['id']]:
+            raise ValueError(f'Missing {lang} instructions for {step["id"]}')
+        lines = '<br>'.join(f'{i}. {action}' for i, action in enumerate(actions, 1))
+        yield f'**{lang}** · {lines}'
+        yield ''
+
+
 def guide(plan, parts):
     steps = plan['steps']
+    built = build_steps(plan)
     starts = set(plan['chapters'].values())
     leads = {}
     counts = Counter()
@@ -117,16 +134,22 @@ def guide(plan, parts):
     adapted = False
     for n, step in enumerate(steps, 1):
         key = step['id']
-        page = plan['pages'][key]
         yield f'<a id="step-{n}"></a>'
         yield ''
+        if 'optional' in step:
+            title = plan['reader']['extra'][step['optional']-1]
+            yield f'## {n} · ' + ' · '.join(title)
+            yield ''
+            yield from drawing(n, step)
+            continue
+        page = plan['pages'][key]
         sources = [plan['pages']['base-leads'], page] if key == 'join-base' else [page]
         links = ' · '.join(f'[LEGO {p}]({plan["manual"]}#page={p})' for p in sources)
         if key == 'target-shafts':
             adapted = True
         if adapted:
             links = f'Brick Studio · {links}'
-        yield f'## {n} / {len(steps)} · {links}'
+        yield f'## {n} / {built} · {links}'
         yield ''
         if key == 'target-shafts':
             for lang, note in zip(LANG, ADAPTATION, strict=True):
@@ -144,14 +167,7 @@ def guide(plan, parts):
         if take:
             yield ' · '.join(take)
             yield ''
-        yield f'![H25 · {n}]({PICTURES}/robot-arm-{n:02d}.png)'
-        yield ''
-        for lang, actions in zip(LANG, step['text'], strict=True):
-            if actions == [key]:
-                raise ValueError(f'Missing {lang} instructions for {key}')
-            lines = '<br>'.join(f'{i}. {action}' for i, action in enumerate(actions, 1))
-            yield f'**{lang}** · {lines}'
-            yield ''
+        yield from drawing(n, step)
 
 
 if __name__ == '__main__':

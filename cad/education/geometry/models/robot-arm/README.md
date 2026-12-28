@@ -14,6 +14,14 @@ Step 183 reuses the dimensions from step 118. The first detail omits the cables 
 
 At level the lens centrelines in step 169 pass above the white tip. Steps 179–182 add a raised yellow reflector. The sight details omit the near link and, in step 182, the near black side so that both lens paths are visible. The lower axle keys into the tip and the crosses of both black beams. The yellow half bushes grip the upper axle between the beams, keeping that axle in place through the round holes. The PDF links from step 179 onward are for comparison only. The reflector and the unloaded exercise are Brick Studio additions.
 
+## Changing the batteries
+
+Step 3 takes the rechargeable battery or six AA batteries. `model.ldr` holds the rechargeable battery, 95656. On the finished robot it can be charged and also leaves the bay with everything in place. Only the wider AA lid, 99143, is blocked, by white beam 16 of the skid under ports 1–4. Steps 193–196 follow the 192 build steps as a section of their own, marked `optional` in the plan and listed under `extra` in the reader data. They add no parts and do not count as build steps.
+
+The beam comes off with its two red feet, parts 17 and 18, in one straight pull. The two black pins and the grey corner connector stay on the robot, and all five cables stay plugged in. `spread` holds the beam and its way out. The drawings show the lid in place of the rechargeable battery. Six red feet remain, so an adult holds the robot while a helper works on the underside.
+
+`check_pulls.py` takes the beam straight off over 48 mm, then does the same with the lid and with the rechargeable battery. Only the pins and pegs that slide in the beam's own joints may rub. `check_routes.py` keeps all five cables out of both ways. Neither check can tell how hard the beam is to pull or how the robot feels in the hand.
+
 | Input | SHA-256 |
 |---|---|
 | H25 manual | `0dae4c7683606edede0ca7269e7c44324a68d711430b3c64bf021547b38de760` |

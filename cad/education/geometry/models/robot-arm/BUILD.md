@@ -12,7 +12,7 @@
 
 ![Robot Arm H25](../../../../../studio/guides/lessons/cad-tracked/robot-arm-reference.png)
 
-[1](#step-1) · [17](#step-17) · [51](#step-51) · [79](#step-79) · [99](#step-99) · [119](#step-119) · [162](#step-162)
+[1](#step-1) · [17](#step-17) · [51](#step-51) · [79](#step-79) · [99](#step-99) · [119](#step-119) · [162](#step-162) · [193](#step-193)
 
 | EV3 | Motor / Sensor | cm | Step · Trinn · Шаг · Schritt |
 |---|---|---:|---:|
@@ -136,13 +136,13 @@
 
 ![H25 · 3](../../../../../studio/guides/lessons/cad-tracked/robot-arm-03.png)
 
-**EN** · 1. Keep the EV3 off throughout the build.<br>2. Click the rechargeable battery into the open battery bay.
+**EN** · 1. Keep the EV3 off throughout the build.<br>2. Click the rechargeable battery into the open bay, or put in six AA batteries and the lid.
 
-**NB** · 1. La EV3 være avslått under hele byggingen.<br>2. Klikk det oppladbare batteriet på plass i det åpne batterirommet.
+**NB** · 1. La EV3 være avslått under hele byggingen.<br>2. Klikk det oppladbare batteriet på plass i det åpne batterirommet, eller sett i seks AA-batterier og lokket.
 
-**RU** · 1. До конца сборки не включайте EV3.<br>2. Защёлкните аккумулятор в открытом отсеке.
+**RU** · 1. До конца сборки не включайте EV3.<br>2. Защёлкните аккумулятор в открытом отсеке или вставьте шесть батареек AA и закройте крышку.
 
-**DE** · 1. Lass den EV3 beim Bauen ausgeschaltet.<br>2. Raste den Akku im offenen Batteriefach ein.
+**DE** · 1. Lass den EV3 beim Bauen ausgeschaltet.<br>2. Raste den Akku im offenen Batteriefach ein oder setze sechs AA-Batterien und den Deckel ein.
 
 <a id="step-4"></a>
 
@@ -3161,3 +3161,59 @@
 **RU** · 1. Держитесь в стороне, потому что при отпускании моторов стрела может упасть.<br>2. Дождитесь полной остановки.<br>3. Выключите питание, прежде чем касаться стрелы или возвращать её в исходное положение.
 
 **DE** · 1. Halte Abstand, denn beim Freigeben der Motoren kann der Arm absinken.<br>2. Warte, bis alles stillsteht.<br>3. Schalte aus, bevor du den Arm berührst oder zurückstellst.
+
+<a id="step-193"></a>
+
+## 193 · Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+![H25 · 193](../../../../../studio/guides/lessons/cad-tracked/robot-arm-193.png)
+
+**EN** · 1. Follow these steps only to change AA batteries.<br>2. The rechargeable battery is charged in the finished robot.<br>3. Switch off the EV3 and leave every cable plugged in.
+
+**NB** · 1. Følg disse trinnene bare når du skal bytte AA-batterier.<br>2. Det oppladbare batteriet lades i den ferdige roboten.<br>3. Slå av EV3, og la alle kablene stå i.
+
+**RU** · 1. Эти шаги нужны только для замены батареек AA.<br>2. Аккумулятор заряжается прямо в готовом роботе.<br>3. Выключите EV3, но не отсоединяйте кабели.
+
+**DE** · 1. Folge diesen Schritten nur, um AA-Batterien zu wechseln.<br>2. Der Akku wird im fertigen Roboter geladen.<br>3. Schalte den EV3 aus und lass alle Kabel stecken.
+
+<a id="step-194"></a>
+
+## 194 · Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+![H25 · 194](../../../../../studio/guides/lessons/cad-tracked/robot-arm-194.png)
+
+**EN** · 1. With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.<br>2. A helper pulls the white beam straight off, together with its two red feet.<br>3. If a pin comes along, leave it in the beam.
+
+**NB** · 1. Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.<br>2. En hjelper drar den hvite bjelken rett av sammen med de to røde føttene.<br>3. Hvis en pinne følger med, skal den bli sittende i bjelken.
+
+**RU** · 1. При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.<br>2. Помощник без перекоса снимает белую балку вместе с двумя красными ножками.<br>3. Если вместе с балкой вышел штифт, оставьте его в ней.
+
+**DE** · 1. Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.<br>2. Ein Helfer zieht den weißen Balken mit den beiden roten Füßen gerade ab.<br>3. Kommt ein Stift mit, lass ihn im Balken stecken.
+
+<a id="step-195"></a>
+
+## 195 · Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+![H25 · 195](../../../../../studio/guides/lessons/cad-tracked/robot-arm-195.png)
+
+**EN** · 1. Now the battery lid is free.<br>2. Open it and put in six new AA batteries, or the rechargeable battery.<br>3. Close it.
+
+**NB** · 1. Nå er batterilokket fritt.<br>2. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.<br>3. Lukk igjen.
+
+**RU** · 1. Теперь крышка батарейного отсека свободна.<br>2. Откройте её и вставьте шесть новых батареек AA или аккумулятор.<br>3. Закройте отсек.
+
+**DE** · 1. Jetzt ist der Batteriedeckel frei.<br>2. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein.<br>3. Schließe das Fach.
+
+<a id="step-196"></a>
+
+## 196 · Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
+
+![H25 · 196](../../../../../studio/guides/lessons/cad-tracked/robot-arm-196.png)
+
+**EN** · 1. Push the white beam and its two red feet back on, as in step 193.<br>2. Set the robot down on all eight feet.<br>3. Before the next test, start again at step 184.
+
+**NB** · 1. Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 193.<br>2. Sett roboten ned på alle åtte føttene.<br>3. Før neste test begynner du igjen på trinn 184.
+
+**RU** · 1. Установите белую балку с двумя красными ножками обратно, как на шаге 193.<br>2. Поставьте робота на все восемь ножек.<br>3. Перед следующей проверкой начните снова с шага 184.
+
+**DE** · 1. Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 193.<br>2. Stell den Roboter auf alle acht Füße.<br>3. Beginne vor dem nächsten Test wieder bei Schritt 184.

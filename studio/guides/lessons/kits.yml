@@ -800,7 +800,7 @@ robot-arm:
           text: ["Slide the lower sprockets on until each recessed hub is flush with the axle tip.\nStand both loads aside, studs up.", "Skyv de nedre kjedehjulene på til de innfelte navene er i flukt med akselendene.\nSett lastene til side med knottene opp.", "Наденьте нижние звёздочки так, чтобы концы осей были вровень с утопленными ступицами.\nОтставьте грузы выступами вверх.", "Schiebe die unteren Kettenräder auf, bis die Achsenden bündig mit den vertieften Naben sind.\nStell die Lasten mit den Noppen nach oben beiseite."]
         - page: 4
           plate: robot-arm-03
-          text: ["Keep the EV3 off throughout the build.\nClick the rechargeable battery into the open battery bay.", "La EV3 være avslått under hele byggingen.\nKlikk det oppladbare batteriet på plass i det åpne batterirommet.", "До конца сборки не включайте EV3.\nЗащёлкните аккумулятор в открытом отсеке.", "Lass den EV3 beim Bauen ausgeschaltet.\nRaste den Akku im offenen Batteriefach ein."]
+          text: ["Keep the EV3 off throughout the build.\nClick the rechargeable battery into the open bay, or put in six AA batteries and the lid.", "La EV3 være avslått under hele byggingen.\nKlikk det oppladbare batteriet på plass i det åpne batterirommet, eller sett i seks AA-batterier og lokket.", "До конца сборки не включайте EV3.\nЗащёлкните аккумулятор в открытом отсеке или вставьте шесть батареек AA и закройте крышку.", "Lass den EV3 beim Bauen ausgeschaltet.\nRaste den Akku im offenen Batteriefach ein oder setze sechs AA-Batterien und den Deckel ein."]
         - page: 5
           plate: robot-arm-04
           text: ["Insert the black pins underneath, near ports A and 1.", "Sett inn de svarte pinnene på undersiden, ved portene A og 1.", "Вставьте чёрные штифты снизу у портов A и 1.", "Stecke die schwarzen Stifte unten bei den Anschlüssen A und 1 ein."]
@@ -1406,6 +1406,20 @@ robot-arm:
         - plate: robot-arm-192
           hint: armReady armHalt benchGuide
           text: ["Stand clear as the motors release and the arm may drop.\nWait for everything to settle.\nSwitch off before touching or resetting the arm.", "Hold avstand når motorene slipper og armen kan falle.\nVent til alt står stille.\nSlå av før du berører eller stiller tilbake armen.", "Держитесь в стороне, потому что при отпускании моторов стрела может упасть.\nДождитесь полной остановки.\nВыключите питание, прежде чем касаться стрелы или возвращать её в исходное положение.", "Halte Abstand, denn beim Freigeben der Motoren kann der Arm absinken.\nWarte, bis alles stillsteht.\nSchalte aus, bevor du den Arm berührst oder zurückstellst."]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
+      steps:
+        - plate: robot-arm-193
+          hint: ""
+          text: ["Follow these steps only to change AA batteries.\nThe rechargeable battery is charged in the finished robot.\nSwitch off the EV3 and leave every cable plugged in.", "Følg disse trinnene bare når du skal bytte AA-batterier.\nDet oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3, og la alle kablene stå i.", "Эти шаги нужны только для замены батареек AA.\nАккумулятор заряжается прямо в готовом роботе.\nВыключите EV3, но не отсоединяйте кабели.", "Folge diesen Schritten nur, um AA-Batterien zu wechseln.\nDer Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus und lass alle Kabel stecken."]
+        - plate: robot-arm-194
+          hint: takeOff
+          text: ["With the gripper empty, an adult tips the robot and holds it by the EV3 and motor A until step 196.\nA helper pulls the white beam straight off, together with its two red feet.\nIf a pin comes along, leave it in the beam.", "Med tom klo vipper en voksen roboten og holder den i EV3 og motor A til trinn 196.\nEn hjelper drar den hvite bjelken rett av sammen med de to røde føttene.\nHvis en pinne følger med, skal den bli sittende i bjelken.", "При пустом захвате взрослый наклоняет робота и держит его за EV3 и мотор A до шага 196.\nПомощник без перекоса снимает белую балку вместе с двумя красными ножками.\nЕсли вместе с балкой вышел штифт, оставьте его в ней.", "Bei leerem Greifer kippt ein Erwachsener den Roboter und hält ihn bis Schritt 196 am EV3 und an Motor A.\nEin Helfer zieht den weißen Balken mit den beiden roten Füßen gerade ab.\nKommt ein Stift mit, lass ihn im Balken stecken."]
+        - plate: robot-arm-195
+          hint: ""
+          text: ["Now the battery lid is free.\nOpen it and put in six new AA batteries, or the rechargeable battery.\nClose it.", "Nå er batterilokket fritt.\nÅpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.\nLukk igjen.", "Теперь крышка батарейного отсека свободна.\nОткройте её и вставьте шесть новых батареек AA или аккумулятор.\nЗакройте отсек.", "Jetzt ist der Batteriedeckel frei.\nÖffne ihn und setze sechs neue AA-Batterien oder den Akku ein.\nSchließe das Fach."]
+        - plate: robot-arm-196
+          hint: added
+          text: ["Push the white beam and its two red feet back on, as in step 193.\nSet the robot down on all eight feet.\nBefore the next test, start again at step 184.", "Trykk den hvite bjelken med de to røde føttene på igjen, som i trinn 193.\nSett roboten ned på alle åtte føttene.\nFør neste test begynner du igjen på trinn 184.", "Установите белую балку с двумя красными ножками обратно, как на шаге 193.\nПоставьте робота на все восемь ножек.\nПеред следующей проверкой начните снова с шага 184.", "Drücke den weißen Balken mit den beiden roten Füßen wieder auf, wie in Schritt 193.\nStell den Roboter auf alle acht Füße.\nBeginne vor dem nächsten Test wieder bei Schritt 184."]
 
 track3r:
   credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
