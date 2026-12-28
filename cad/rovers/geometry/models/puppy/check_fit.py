@@ -22,7 +22,7 @@ from assembly import lib, placed
 from connections import reference
 from flat_cable import unit
 from pull import joints
-from step_plan import load
+from battery_steps import load
 
 PLAN, LINES, FRAMES = load(HERE)
 PARTS = {i: reference(line.split()) for i, line in LINES.items()}

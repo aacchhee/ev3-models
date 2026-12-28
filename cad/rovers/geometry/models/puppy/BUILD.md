@@ -170,19 +170,19 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Slide a 3 × 2 cross block onto the axle. Its row of three round holes is at the bottom.
+1. Slide a 3 × 2 cross block onto the axle, up against the triangle beams. Its row of three round holes is at the bottom.
 
 **NB**
 
-1. Skyv en 3 × 2 kryssblokk inn på akselen. Raden med tre runde hull er nederst.
+1. Skyv en 3 × 2 kryssblokk inn på akselen, helt inntil trekantbjelkene. Raden med tre runde hull er nederst.
 
 **RU**
 
-1. Наденьте на ось крестовой блок 3 × 2. Ряд из трёх круглых отверстий внизу.
+1. Наденьте на ось крестовой блок 3 × 2 вплотную к треугольным балкам. Ряд из трёх круглых отверстий внизу.
 
 **DE**
 
-1. Schiebe einen 3 × 2 Kreuzblock auf die Achse. Die Reihe mit drei runden Löchern ist unten.
+1. Schiebe einen 3 × 2 Kreuzblock auf die Achse, bis an die Dreiecksbalken. Die Reihe mit drei runden Löchern ist unten.
 
 ### 7 · [LEGO 7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=7)
 
@@ -878,19 +878,19 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Slide the dark grey ball socket onto the axle and the pin.
+1. Slide the dark grey ball socket onto the axle and the pin, up against the white beam.
 
 **NB**
 
-1. Skyv den mørkegrå kuleholderen inn på akselen og pinnen.
+1. Skyv den mørkegrå kuleholderen inn på akselen og pinnen, helt inntil den hvite bjelken.
 
 **RU**
 
-1. Наденьте тёмно-серый держатель шара на ось и штифт.
+1. Наденьте тёмно-серый держатель шара на ось и штифт вплотную к белой балке.
 
 **DE**
 
-1. Schiebe den dunkelgrauen Kugelhalter auf die Achse und den Stift.
+1. Schiebe den dunkelgrauen Kugelhalter auf die Achse und den Stift, bis an den weißen Balken.
 
 ### 36 · [LEGO 29](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=29)
 
@@ -3864,22 +3864,22 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Unplug cables 1 and 4 at the bottom.
+1. Unplug cables 1 and 4 at the bottom. Let them hang where they are.
 2. Leave every cable plugged in at its motor or sensor.
 
 **NB**
 
-1. Trekk ut kabel 1 og 4 nederst.
+1. Trekk ut kabel 1 og 4 nederst. La dem henge der de er.
 2. La hver kabel sitte i motoren eller sensoren sin.
 
 **RU**
 
-1. Отсоедините снизу кабели 1 и 4.
+1. Отсоедините снизу кабели 1 и 4. Пусть они висят на своём месте.
 2. От моторов и датчиков кабели не отсоединяйте.
 
 **DE**
 
-1. Ziehe unten die Kabel 1 und 4 ab.
+1. Ziehe unten die Kabel 1 und 4 ab. Lass sie an ihrem Platz hängen.
 2. An den Motoren und Sensoren bleiben alle Kabel stecken.
 
 ### 154
@@ -3928,23 +3928,27 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Hold the cables aside and hold the head still.
+1. Hold cables A, C and D aside and hold the head still.
 2. Pull the EV3 straight off the four red pins.
+3. Cables 1 and 4 stay on the 13L beams.
 
 **NB**
 
-1. Hold kablene til side, og hold hodet i ro.
+1. Hold kabel A, C og D til side, og hold hodet i ro.
 2. Trekk EV3-en rett av de fire røde pinnene.
+3. Kabel 1 og 4 blir liggende på 13L-bjelkene.
 
 **RU**
 
-1. Отведите кабели в сторону и придерживайте голову.
+1. Отведите в сторону кабели A, C и D и придерживайте голову.
 2. Снимите EV3 с четырёх красных штифтов, не наклоняя его.
+3. Кабели 1 и 4 остаются на балках 13L.
 
 **DE**
 
-1. Halte die Kabel zur Seite und den Kopf fest.
+1. Halte die Kabel A, C und D zur Seite und den Kopf fest.
 2. Ziehe den EV3 gerade von den vier roten Stiften ab.
+3. Die Kabel 1 und 4 bleiben auf den 13L-Balken liegen.
 
 ### 157
 
@@ -3952,23 +3956,27 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Now the battery lid is free. Press the two tabs beside the loudspeaker and take it off.
-2. Put in six new AA batteries and put the lid back on, or put in the rechargeable battery.
+1. Press the two tabs beside the loudspeaker and take the battery lid off.
+2. Put in six new AA batteries, or the rechargeable battery.
+3. Put the lid back on. The rechargeable battery needs no lid.
 
 **NB**
 
-1. Nå er batteridekselet fritt. Klem på de to tappene ved høyttaleren, og ta det av.
-2. Sett i seks nye AA-batterier og sett dekselet på igjen, eller sett i det oppladbare batteriet.
+1. Klem på de to tappene ved høyttaleren, og ta batteridekselet av.
+2. Sett i seks nye AA-batterier eller det oppladbare batteriet.
+3. Sett dekselet på igjen. Det oppladbare batteriet trenger ikke deksel.
 
 **RU**
 
-1. Теперь крышка батарейного отсека свободна. Нажмите на два язычка у динамика и снимите её.
-2. Вставьте шесть новых батареек AA и верните крышку на место или вставьте аккумулятор.
+1. Нажмите на два язычка у динамика и снимите крышку батарейного отсека.
+2. Вставьте шесть новых батареек AA или аккумулятор.
+3. Верните крышку на место. Аккумулятору крышка не нужна.
 
 **DE**
 
-1. Jetzt ist der Batteriedeckel frei. Drücke auf die zwei Laschen am Lautsprecher und nimm ihn ab.
-2. Setze sechs neue AA-Batterien ein und den Deckel wieder auf, oder setze den Akku ein.
+1. Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.
+2. Setze sechs neue AA-Batterien oder den Akku ein.
+3. Setze den Deckel wieder auf. Der Akku braucht keinen Deckel.
 
 ### 158
 
@@ -3976,27 +3984,27 @@ Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.o
 
 **EN**
 
-1. Put everything back in reverse order, from step 156 to step 152.
-2. Start with the EV3, ports A to D at the top.
-3. Step 159 shows where each cable goes.
+1. Lay cables 1 and 4 on the 13L beams, inside the black blocks, plugs down.
+2. Press the EV3 onto the red pins, ports A to D at the top.
+3. Put the rest back, from step 155 to step 152. Step 159 shows every cable.
 
 **NB**
 
-1. Sett alt på plass igjen i omvendt rekkefølge, fra trinn 156 til trinn 152.
-2. Begynn med EV3-en, med port A til D øverst.
-3. Trinn 159 viser hvor hver kabel skal.
+1. Legg kabel 1 og 4 på 13L-bjelkene, innenfor de svarte blokkene, med pluggene ned.
+2. Trykk EV3-en inn på de røde pinnene, med port A til D øverst.
+3. Sett resten på plass, fra trinn 155 til trinn 152. Trinn 159 viser alle kablene.
 
 **RU**
 
-1. Соберите всё в обратном порядке, от шага 156 до шага 152.
-2. Сначала поставьте EV3 портами A–D вверх.
-3. Шаг 159 показывает, куда идёт каждый кабель.
+1. Положите кабели 1 и 4 на балки 13L, с внутренней стороны чёрных блоков, разъёмами вниз.
+2. Наденьте EV3 на красные штифты портами A–D вверх.
+3. Верните остальное на место, от шага 155 до шага 152. На шаге 159 показаны все кабели.
 
 **DE**
 
-1. Setze alles in umgekehrter Reihenfolge wieder zusammen, von Schritt 156 bis Schritt 152.
-2. Beginne mit dem EV3, Anschlüsse A bis D oben.
-3. Schritt 159 zeigt, wohin jedes Kabel gehört.
+1. Lege die Kabel 1 und 4 auf die 13L-Balken, innen neben die schwarzen Blöcke, Stecker nach unten.
+2. Drücke den EV3 auf die roten Stifte, Anschlüsse A bis D oben.
+3. Setze den Rest wieder an, von Schritt 155 bis Schritt 152. Schritt 159 zeigt alle Kabel.
 
 ### 159
 

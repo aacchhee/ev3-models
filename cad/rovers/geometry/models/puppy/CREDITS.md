@@ -46,7 +46,7 @@ The checks turn the head 20 degrees up and down, the hind legs from sitting to a
 
 [Inventory by design and colour](stock.csv). The model has 294 solid placements and five cables. All fit one 45544. The bone uses 17 of the parts.
 
-The EV3 is drawn with the rechargeable battery 95656, as on LEGO's page 118. It is thicker than the lid for AA batteries, so cable 4 goes around the left 13L beam as in LEGO's pictures. The lid for six AA batteries fits too. The charging plug reaches its socket on the finished robot. For AA batteries the ears, two white beams and the EV3 have to come off, as steps 152–159 show. Step 157 draws the EV3 with this lid. LEGO's booklet has no such steps. The way out of each part was checked on the model. No battery has been changed in a real robot.
+The EV3 is drawn with the rechargeable battery 95656, as on LEGO's page 118. It is thicker than the lid for AA batteries, so cable 4 goes around the left 13L beam as in LEGO's pictures. The lid for six AA batteries fits too. The charging plug reaches its socket on the finished robot. For AA batteries the ears, two white beams and the EV3 have to come off, as steps 152–159 show. Step 157 draws the EV3 with this lid. Cables 1 and 4 stay on the 13L beams meanwhile. With the rechargeable battery in the EV3 the gap beside these beams is 8.4 × 8.4 mm in the model, and the LDraw plug measures 10 × 11 mm, so neither cable can be threaded through later. LEGO's booklet has no such steps. The way out of each part was checked on the model. No battery has been changed in a real robot.
 
 ## Recipe
 
