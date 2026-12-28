@@ -58,6 +58,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 3](steps/plott3r-03.png)
 
+![PLOTT3R (BANNER PRINT3R) · 3a](steps/plott3r-03a.png)
+
 ## 4 / 119
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=2) · 2 × `2780:0`
@@ -100,6 +102,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 6](steps/plott3r-06.png)
 
+![PLOTT3R (BANNER PRINT3R) · 6a](steps/plott3r-06a.png)
+
 ## 7 / 119
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=3) · 1 × `44309:0` · 1 × `56145:0`
@@ -113,6 +117,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Ziehe einen Reifen auf eine Felge. Schiebe das Rad auf der 7L-Achse bis an die Buchse. Die tiefe Seite der Felge zeigt zum Verbinder.
 
 ![PLOTT3R (BANNER PRINT3R) · 7](steps/plott3r-07.png)
+
+![PLOTT3R (BANNER PRINT3R) · 7a](steps/plott3r-07a.png)
 
 ## 8 / 119
 
@@ -141,6 +147,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Schiebe die letzte rote Buchse auf das lange Ende bis an das Rad.
 
 ![PLOTT3R (BANNER PRINT3R) · 9](steps/plott3r-09.png)
+
+![PLOTT3R (BANNER PRINT3R) · 9a](steps/plott3r-09a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 9b](steps/plott3r-09b.png)
 
 ## 10 / 119
 
@@ -226,6 +236,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 15](steps/plott3r-15.png)
 
+![PLOTT3R (BANNER PRINT3R) · 15a](steps/plott3r-15a.png)
+
 ## 16 / 119
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=6) · 1 × `44309:0` · 1 × `56145:0`
@@ -239,6 +251,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Ziehe einen Reifen auf eine Felge. Schiebe das Rad auf der 7L-Achse bis an die Buchse. Die tiefe Seite der Felge zeigt zum Verbinder.
 
 ![PLOTT3R (BANNER PRINT3R) · 16](steps/plott3r-16.png)
+
+![PLOTT3R (BANNER PRINT3R) · 16a](steps/plott3r-16a.png)
 
 ## 17 / 119
 
@@ -268,6 +282,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 18](steps/plott3r-18.png)
 
+![PLOTT3R (BANNER PRINT3R) · 18a](steps/plott3r-18a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 18b](steps/plott3r-18b.png)
+
 ## 19 / 119
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=7)
@@ -296,6 +314,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 20](steps/plott3r-20.png)
 
+![PLOTT3R (BANNER PRINT3R) · 20a](steps/plott3r-20a.png)
+
 ## 21 / 119
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=9) · 2 × `32498:0`
@@ -310,6 +330,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 21](steps/plott3r-21.png)
 
+![PLOTT3R (BANNER PRINT3R) · 21a](steps/plott3r-21a.png)
+
 ## 22 / 119
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=9) · 1 × `2780:0` · 1 × `32054:4` · 1 × `32316:0`
@@ -323,6 +345,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Stecke einen Träger mit 5 Löchern in das Endloch des Rahmens, neben die Schiene. Stecke von unten einen roten Stift nur halb in das zweite Loch vom freien Ende. Ganz hinein kommt er in Schritt 90.
 
 ![PLOTT3R (BANNER PRINT3R) · 22](steps/plott3r-22.png)
+
+![PLOTT3R (BANNER PRINT3R) · 22a](steps/plott3r-22a.png)
 
 ## 23 / 119
 
@@ -646,6 +670,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 45](steps/plott3r-45.png)
 
+![PLOTT3R (BANNER PRINT3R) · 45a](steps/plott3r-45a.png)
+
 ## 46 / 119
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=26) · 2 × `43093:1` · 1 × `48989:71` · 2 × `60483:0`
@@ -730,6 +756,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 51](steps/plott3r-51.png)
 
+![PLOTT3R (BANNER PRINT3R) · 51a](steps/plott3r-51a.png)
+
 ## 52 / 119
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=28) · 1 × `48989:71`
@@ -757,6 +785,12 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe das Modell um, die Zahnräder zu dir. Schiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern. Halte den Motor, bis sein Ständer sitzt.
 
 ![PLOTT3R (BANNER PRINT3R) · 53](steps/plott3r-53.png)
+
+![PLOTT3R (BANNER PRINT3R) · 53a](steps/plott3r-53a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 53b](steps/plott3r-53b.png)
+
+![PLOTT3R (BANNER PRINT3R) · 53c](steps/plott3r-53c.png)
 
 ## 54 / 119
 
@@ -814,6 +848,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 57](steps/plott3r-57.png)
 
+![PLOTT3R (BANNER PRINT3R) · 57a](steps/plott3r-57a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 57b](steps/plott3r-57b.png)
+
 ## 58 / 119
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 1 × `3673:71` · 1 × `95658:15`
@@ -841,6 +879,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Hänge einen grauen Doppelstift mit seinem Mittelloch daran, ein Ende nach oben, eines nach unten. Stecke das graue Rohr auf das obere Ende.
 
 ![PLOTT3R (BANNER PRINT3R) · 59](steps/plott3r-59.png)
+
+![PLOTT3R (BANNER PRINT3R) · 59a](steps/plott3r-59a.png)
 
 ## 60 / 119
 
@@ -940,6 +980,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 66](steps/plott3r-66.png)
 
+![PLOTT3R (BANNER PRINT3R) · 66a](steps/plott3r-66a.png)
+
 ## 67 / 119
 
 [PDF 34–35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=34)
@@ -953,6 +995,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe das Modell um, die Seite ohne Zahnräder zu dir. Drücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger. Halte den Motor, bis sein Ständer sitzt.
 
 ![PLOTT3R (BANNER PRINT3R) · 67](steps/plott3r-67.png)
+
+![PLOTT3R (BANNER PRINT3R) · 67a](steps/plott3r-67a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 67b](steps/plott3r-67b.png)
 
 ## 68 / 119
 
@@ -1010,6 +1056,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 71](steps/plott3r-71.png)
 
+![PLOTT3R (BANNER PRINT3R) · 71a](steps/plott3r-71a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 71b](steps/plott3r-71b.png)
+
 ## 72 / 119
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=37) · 4 × `2780:0` · 2 × `40490:0`
@@ -1065,6 +1115,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drücke die Brücke in beide großen Motoren, direkt über ihren Buchsen.
 
 ![PLOTT3R (BANNER PRINT3R) · 75](steps/plott3r-75.png)
+
+![PLOTT3R (BANNER PRINT3R) · 75a](steps/plott3r-75a.png)
 
 ## 76 / 119
 
@@ -1236,6 +1288,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 87](steps/plott3r-87.png)
 
+![PLOTT3R (BANNER PRINT3R) · 87a](steps/plott3r-87a.png)
+
 ## 88 / 119
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=40) · 1 × `64179:71`
@@ -1266,6 +1320,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 89](steps/plott3r-89.png)
 
+![PLOTT3R (BANNER PRINT3R) · 89a](steps/plott3r-89a.png)
+
 ## 90 / 119
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=42)
@@ -1279,6 +1335,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drücke die zwei roten Stifte unten ganz nach oben. Einer hält den kleinen Rahmen, der andere den großen Motor.
 
 ![PLOTT3R (BANNER PRINT3R) · 90](steps/plott3r-90.png)
+
+![PLOTT3R (BANNER PRINT3R) · 90a](steps/plott3r-90a.png)
 
 ## 91 / 119
 
@@ -1294,6 +1352,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 91](steps/plott3r-91.png)
 
+![PLOTT3R (BANNER PRINT3R) · 91a](steps/plott3r-91a.png)
+
 ## 92 / 119
 
 [PDF 44–45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=44)
@@ -1307,6 +1367,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe das Modell um. Drücke die zwei roten Stifte seitlich in den großen Motor auf der Zahnradseite, bis ihre Köpfe am Träger mit 13 Löchern anliegen.
 
 ![PLOTT3R (BANNER PRINT3R) · 92](steps/plott3r-92.png)
+
+![PLOTT3R (BANNER PRINT3R) · 92a](steps/plott3r-92a.png)
 
 ## 93 / 119
 
@@ -1322,6 +1384,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 93](steps/plott3r-93.png)
 
+![PLOTT3R (BANNER PRINT3R) · 93a](steps/plott3r-93a.png)
+
 ## 94 / 119
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32009:0` · 2 × `3713:4`
@@ -1335,6 +1399,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Schiebe auf jedes Ende eine rote Buchse. Schiebe einen doppelt gebogenen Arm mit seinem zweiten, runden Loch auf ein Ende, sodass er frei schwingt.
 
 ![PLOTT3R (BANNER PRINT3R) · 94](steps/plott3r-94.png)
+
+![PLOTT3R (BANNER PRINT3R) · 94a](steps/plott3r-94a.png)
 
 ## 95 / 119
 
@@ -1350,6 +1416,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 95](steps/plott3r-95.png)
 
+![PLOTT3R (BANNER PRINT3R) · 95a](steps/plott3r-95a.png)
+
 ## 96 / 119
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 1 × `32009:0` · 2 × `6536:4`
@@ -1364,6 +1432,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 96](steps/plott3r-96.png)
 
+![PLOTT3R (BANNER PRINT3R) · 96a](steps/plott3r-96a.png)
+
 ## 97 / 119
 
 [PDF 47–48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=47)
@@ -1377,6 +1447,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe das Modell um, die Zahnräder zu dir. Drücke die zwei roten Blöcke auf die freien grauen Stifte am vorderen roten Träger. Schwenke die Arme von Hand: Sie gehen gemeinsam auf und ab.
 
 ![PLOTT3R (BANNER PRINT3R) · 97](steps/plott3r-97.png)
+
+![PLOTT3R (BANNER PRINT3R) · 97a](steps/plott3r-97a.png)
 
 ## 98 / 119
 
@@ -1462,6 +1534,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ![PLOTT3R (BANNER PRINT3R) · 103](steps/plott3r-103.png)
 
+![PLOTT3R (BANNER PRINT3R) · 103a](steps/plott3r-103a.png)
+
 ## 104 / 119
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 2 × `41678:4` · 1 × `55013:72`
@@ -1503,6 +1577,8 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Verbinde beide Achsen auf jeder Seite mit einem roten Block, ganz an den grauen Stücken. Die Achsenden stehen 4 mm über.
 
 ![PLOTT3R (BANNER PRINT3R) · 106](steps/plott3r-106.png)
+
+![PLOTT3R (BANNER PRINT3R) · 106a](steps/plott3r-106a.png)
 
 ## 107 / 119
 
@@ -1615,6 +1691,10 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Drehe den EV3 mit dem Display nach oben um. Die Anschlüsse A bis D zeigen in dieselbe Richtung wie die Motorbuchsen. Drücke die Stifte in die drei unteren Löcher im geraden Teil jedes Beins, der blaue Stift oben.
 
 ![PLOTT3R (BANNER PRINT3R) · 114](steps/plott3r-114.png)
+
+![PLOTT3R (BANNER PRINT3R) · 114a](steps/plott3r-114a.png)
+
+![PLOTT3R (BANNER PRINT3R) · 114b](steps/plott3r-114b.png)
 
 ## 115 / 119
 

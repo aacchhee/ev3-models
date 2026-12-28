@@ -15,7 +15,8 @@ SITE = dict(title='BANNER PRINT3R', designer='Ralph Hempel',
           'большой мотор со стороны шестерён, подаёт бумагу', 'großer Motor auf der Zahnradseite, zieht das Papier ein']})
 CABLES = {}
 STEPS, FOCUS, DETAILS = [], {}, {}
-PULL, ARROWS, PARKED, ZOOM, PROPS = {}, {}, {}, {}, {}  # Labels and vectors as in bonus.py.
+PULL, ARROWS, PARKED, ZOOM, CLOSE, SECTIONS, PROPS = {}, {}, {}, {}, {}, {}, {}  # Labels and vectors as in bonus.py.
+MARKS = True  # A green ring or cross on every hole that takes a part.
 sides = (-1, 1)
 beam = {2: 60483, 3: 32523, 5: 32316, 7: 32524, 9: 40490, 11: 32525, 13: 41239, 15: 32278}
 tan = 19
@@ -1241,3 +1242,37 @@ stage(59, 59,
 DETAILS[len(STEPS)] = [(BACK, range(count()), count(), count())]
 for letter in ("", "a"):
     show(*range(1, count()+1), "pen", label=f"{len(STEPS)}{letter}")
+
+# Cameras a little further round than the booklet's, so that the holes and pins show.
+for step, eye in {
+        10: (.39,-.37,-.84), 19: (.35,-.57,-.74), 40: (.76,-.37,-.53), 44: (.58,-.57,-.58), 49: (.76,-.37,-.53),
+        56: (-.67,-.57,.47), 64: (.58,-.57,-.58), 70: (.67,-.57,-.47), 74: (.58,-.57,-.58), 75: (.58,-.57,-.58),
+        89: (-.53,-.37,.76), 105: (.47,-.74,-.47)}.items():
+    STEPS[step-1] = (*STEPS[step-1][:4], list(eye))
+# Holes that the main picture hides show their rings from another side.
+for step, *options in (
+        (7, (.95,-.17,-.25)), (9, (-.07,-.57,-.82)), (16, (.95,-.17,-.25)), (18, (-.07,-.57,-.82)),
+        (20, (.47,-.57,.67)), (45, (-.04,-.88,-.47), 0, 20), (53, (.35,-.57,.74), 0, 40), (57, (-.39,.37,.84), 0, 40),
+        (59, (-.66,.37,.66)), (67, (.33,-.88,-.33), 0, 40), (71, (-.39,.37,-.84), 0, 40), (90, (-.66,.37,.66), 0, 60),
+        (93, (-.35,-.57,-.74)), (95, (-.35,-.57,-.74)), (97, (-.47,-.74,.47), 0, 40), (114, (.07,-.57,-.82), 0, 40)):
+    again(globals(), step, *options)
+del ARROWS['20a']  # The main picture has the way in. The frames hide it here.
+# The same side as the main picture, closer, where the whole printer makes the rings small.
+for step in (53, 57, 67, 71, 75, 89, 91, 92, 114):
+    again(globals(), step, STEPS[step-1][4], close=40)
+ZOOM |= {'20': 60, '26': 60, '28': 60, '30': 60}
+# How far the axles go in. turn stands an upright axle on end, as in the step.
+section(SECTIONS, 3, 11, 4, 12)
+section(SECTIONS, 6, 15, 16, 17, 18, overhang=110, crop=True)
+section(SECTIONS, 9, 15, 19, 21, 16, 17, 18, 23, 24, width=90, overhang=110, crop=True)
+section(SECTIONS, 15, 37, 38, 39, 40, overhang=110, crop=True)
+section(SECTIONS, 18, 37, 41, 43, 38, 39, 40, 45, 46, width=90, overhang=110, crop=True)
+section(SECTIONS, 21, 15, 19, 7, 24, 50, width=90)
+section(SECTIONS, 51, 128, 124, 127, width=90)
+section(SECTIONS, 53, 11, 124, 4, 12, 127, 128, width=90, overhang=60, crop=True)
+section(SECTIONS, 66, 155, 142, 156, width=90)
+section(SECTIONS, 87, 208, 206, 192, 207, 204, eye=(0,0,-1), width=90, turn=1)
+section(SECTIONS, 94, 211, 216, 212, 214)
+section(SECTIONS, 96, 213, 220, 212, 215, 222)
+section(SECTIONS, 103, 245, 237, 238, 241, 242, 243, 244)
+section(SECTIONS, 106, 251, 249, 253, 254)

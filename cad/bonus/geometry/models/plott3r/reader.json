@@ -82,7 +82,8 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/plott3r-03.png"
+    "steps/plott3r-03.png",
+    "steps/plott3r-03a.png"
    ]
   },
   {
@@ -138,7 +139,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/plott3r-06.png"
+    "steps/plott3r-06.png",
+    "steps/plott3r-06a.png"
    ]
   },
   {
@@ -157,7 +159,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/plott3r-07.png"
+    "steps/plott3r-07.png",
+    "steps/plott3r-07a.png"
    ]
   },
   {
@@ -195,7 +198,9 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/plott3r-09.png"
+    "steps/plott3r-09.png",
+    "steps/plott3r-09a.png",
+    "steps/plott3r-09b.png"
    ]
   },
   {
@@ -304,7 +309,8 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/plott3r-15.png"
+    "steps/plott3r-15.png",
+    "steps/plott3r-15a.png"
    ]
   },
   {
@@ -323,7 +329,8 @@
     "56145-0": 1
    },
    "pictures": [
-    "steps/plott3r-16.png"
+    "steps/plott3r-16.png",
+    "steps/plott3r-16a.png"
    ]
   },
   {
@@ -361,7 +368,9 @@
     "3713-4": 1
    },
    "pictures": [
-    "steps/plott3r-18.png"
+    "steps/plott3r-18.png",
+    "steps/plott3r-18a.png",
+    "steps/plott3r-18b.png"
    ]
   },
   {
@@ -395,7 +404,8 @@
     "64178-71": 2
    },
    "pictures": [
-    "steps/plott3r-20.png"
+    "steps/plott3r-20.png",
+    "steps/plott3r-20a.png"
    ]
   },
   {
@@ -413,7 +423,8 @@
     "32498-0": 2
    },
    "pictures": [
-    "steps/plott3r-21.png"
+    "steps/plott3r-21.png",
+    "steps/plott3r-21a.png"
    ]
   },
   {
@@ -433,7 +444,8 @@
     "32316-0": 1
    },
    "pictures": [
-    "steps/plott3r-22.png"
+    "steps/plott3r-22.png",
+    "steps/plott3r-22a.png"
    ]
   },
   {
@@ -852,7 +864,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-45.png"
+    "steps/plott3r-45.png",
+    "steps/plott3r-45a.png"
    ]
   },
   {
@@ -965,7 +978,8 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/plott3r-51.png"
+    "steps/plott3r-51.png",
+    "steps/plott3r-51a.png"
    ]
   },
   {
@@ -999,7 +1013,10 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-53.png"
+    "steps/plott3r-53.png",
+    "steps/plott3r-53a.png",
+    "steps/plott3r-53b.png",
+    "steps/plott3r-53c.png"
    ]
   },
   {
@@ -1071,7 +1088,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-57.png"
+    "steps/plott3r-57.png",
+    "steps/plott3r-57a.png",
+    "steps/plott3r-57b.png"
    ]
   },
   {
@@ -1109,7 +1128,8 @@
     "87082-71": 1
    },
    "pictures": [
-    "steps/plott3r-59.png"
+    "steps/plott3r-59.png",
+    "steps/plott3r-59a.png"
    ]
   },
   {
@@ -1237,7 +1257,8 @@
     "32269-0": 1
    },
    "pictures": [
-    "steps/plott3r-66.png"
+    "steps/plott3r-66.png",
+    "steps/plott3r-66a.png"
    ]
   },
   {
@@ -1253,7 +1274,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-67.png"
+    "steps/plott3r-67.png",
+    "steps/plott3r-67a.png",
+    "steps/plott3r-67b.png"
    ]
   },
   {
@@ -1325,7 +1348,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-71.png"
+    "steps/plott3r-71.png",
+    "steps/plott3r-71a.png",
+    "steps/plott3r-71b.png"
    ]
   },
   {
@@ -1396,7 +1421,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-75.png"
+    "steps/plott3r-75.png",
+    "steps/plott3r-75a.png"
    ]
   },
   {
@@ -1623,7 +1649,8 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/plott3r-87.png"
+    "steps/plott3r-87.png",
+    "steps/plott3r-87a.png"
    ]
   },
   {
@@ -1658,7 +1685,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-89.png"
+    "steps/plott3r-89.png",
+    "steps/plott3r-89a.png"
    ]
   },
   {
@@ -1674,7 +1702,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-90.png"
+    "steps/plott3r-90.png",
+    "steps/plott3r-90a.png"
    ]
   },
   {
@@ -1692,7 +1721,8 @@
     "40490-0": 1
    },
    "pictures": [
-    "steps/plott3r-91.png"
+    "steps/plott3r-91.png",
+    "steps/plott3r-91a.png"
    ]
   },
   {
@@ -1708,7 +1738,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-92.png"
+    "steps/plott3r-92.png",
+    "steps/plott3r-92a.png"
    ]
   },
   {
@@ -1727,7 +1758,8 @@
     "32073-71": 2
    },
    "pictures": [
-    "steps/plott3r-93.png"
+    "steps/plott3r-93.png",
+    "steps/plott3r-93a.png"
    ]
   },
   {
@@ -1746,7 +1778,8 @@
     "3713-4": 2
    },
    "pictures": [
-    "steps/plott3r-94.png"
+    "steps/plott3r-94.png",
+    "steps/plott3r-94a.png"
    ]
   },
   {
@@ -1765,7 +1798,8 @@
     "32073-71": 2
    },
    "pictures": [
-    "steps/plott3r-95.png"
+    "steps/plott3r-95.png",
+    "steps/plott3r-95a.png"
    ]
   },
   {
@@ -1784,7 +1818,8 @@
     "6536-4": 2
    },
    "pictures": [
-    "steps/plott3r-96.png"
+    "steps/plott3r-96.png",
+    "steps/plott3r-96a.png"
    ]
   },
   {
@@ -1800,7 +1835,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-97.png"
+    "steps/plott3r-97.png",
+    "steps/plott3r-97a.png"
    ]
   },
   {
@@ -1914,7 +1950,8 @@
     "55013-72": 1
    },
    "pictures": [
-    "steps/plott3r-103.png"
+    "steps/plott3r-103.png",
+    "steps/plott3r-103a.png"
    ]
   },
   {
@@ -1970,7 +2007,8 @@
     "32184-4": 2
    },
    "pictures": [
-    "steps/plott3r-106.png"
+    "steps/plott3r-106.png",
+    "steps/plott3r-106a.png"
    ]
   },
   {
@@ -2109,7 +2147,9 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/plott3r-114.png"
+    "steps/plott3r-114.png",
+    "steps/plott3r-114a.png",
+    "steps/plott3r-114b.png"
    ]
   },
   {

@@ -27,7 +27,8 @@
     "Проденьте ось 4L с упором через средний блок, пока упор не коснётся его.\nС другой стороны придвиньте к блоку шестерню на 12 зубьев.",
     "Schiebe die 4L-Achse mit Anschlag durch den mittleren Block, bis der Anschlag anliegt.\nSchiebe auf der anderen Seite das Zahnrad mit 12 Zähnen bis an den Block."
    ],
-   "parts": "32270-0:1 87083-72:1"
+   "parts": "32270-0:1 87083-72:1",
+   "detail": 1
   },
   {
    "text": [
@@ -54,7 +55,8 @@
     "С другой стороны вставьте ось 5L, пока оси не встретятся.\nПо оси 7L придвиньте красную втулку вплотную к муфте.",
     "Schiebe die 5L-Achse von der anderen Seite ein, bis sich die Achsen berühren.\nSchiebe eine rote Buchse auf der 7L-Achse ganz an den Verbinder."
    ],
-   "parts": "32073-71:1 3713-4:1"
+   "parts": "32073-71:1 3713-4:1",
+   "detail": 1
   },
   {
    "text": [
@@ -63,7 +65,8 @@
     "Наденьте шину на обод.\nНаденьте колесо на ось 7L вплотную к втулке.\nГлубокая сторона обода обращена к муфте.",
     "Ziehe einen Reifen auf eine Felge.\nSchiebe das Rad auf der 7L-Achse bis an die Buchse.\nDie tiefe Seite der Felge zeigt zum Verbinder."
    ],
-   "parts": "44309-0:1 56145-0:1"
+   "parts": "44309-0:1 56145-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -81,7 +84,8 @@
     "На длинный конец наденьте последнюю красную втулку вплотную к колесу.",
     "Schiebe die letzte rote Buchse auf das lange Ende bis an das Rad."
    ],
-   "parts": "3713-4:1"
+   "parts": "3713-4:1",
+   "detail": 2
   },
   {
    "text": [
@@ -135,7 +139,8 @@
     "С другой стороны вставьте ось 5L, пока оси не встретятся.\nПо оси 7L придвиньте красную втулку вплотную к муфте.",
     "Schiebe die 5L-Achse von der anderen Seite ein, bis sich die Achsen berühren.\nSchiebe eine rote Buchse auf der 7L-Achse ganz an den Verbinder."
    ],
-   "parts": "32073-71:1 3713-4:1"
+   "parts": "32073-71:1 3713-4:1",
+   "detail": 1
   },
   {
    "text": [
@@ -144,7 +149,8 @@
     "Наденьте шину на обод.\nНаденьте колесо на ось 7L вплотную к втулке.\nГлубокая сторона обода обращена к муфте.",
     "Ziehe einen Reifen auf eine Felge.\nSchiebe das Rad auf der 7L-Achse bis an die Buchse.\nDie tiefe Seite der Felge zeigt zum Verbinder."
    ],
-   "parts": "44309-0:1 56145-0:1"
+   "parts": "44309-0:1 56145-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -162,7 +168,8 @@
     "На длинный конец наденьте последнюю красную втулку вплотную к колесу.",
     "Schiebe die letzte rote Buchse auf das lange Ende bis an das Rad."
    ],
-   "parts": "3713-4:1"
+   "parts": "3713-4:1",
+   "detail": 2
   },
   {
    "text": [
@@ -180,7 +187,8 @@
     "Поверните модель шестернёй к себе.\nС каждой стороны наденьте серую раму на концы обеих балок и поднимите её на чёрные штифты.",
     "Drehe das Modell um, das Zahnrad zu dir.\nSchiebe auf jeder Seite einen grauen Rahmen über die Enden beider Schienen und hebe ihn auf die schwarzen Stifte."
    ],
-   "parts": "64178-71:2"
+   "parts": "64178-71:2",
+   "detail": 1
   },
   {
    "text": [
@@ -189,7 +197,8 @@
     "Наденьте две шестерни на 36 зубьев на оси валиков вплотную к красным блокам.\nИх зубья входят в малую шестерню.\nПоверните её: оба валика крутятся в одну сторону.",
     "Schiebe die zwei Zahnräder mit 36 Zähnen auf die Walzenachsen bis an die roten Blöcke.\nIhre Zähne greifen in das kleine Zahnrad.\nDrehe es: Beide Walzen laufen gleich herum."
    ],
-   "parts": "32498-0:2"
+   "parts": "32498-0:2",
+   "detail": 1
   },
   {
    "text": [
@@ -198,7 +207,8 @@
     "Закрепите балку с 5 отверстиями в крайнем отверстии рамы рядом с балкой валиков.\nВо второе отверстие от её свободного конца вставьте снизу красный штифт только до половины.\nДо конца он входит на шаге 90.",
     "Stecke einen Träger mit 5 Löchern in das Endloch des Rahmens, neben die Schiene.\nStecke von unten einen roten Stift nur halb in das zweite Loch vom freien Ende.\nGanz hinein kommt er in Schritt 90."
    ],
-   "parts": "2780-0:1 32054-4:1 32316-0:1"
+   "parts": "2780-0:1 32054-4:1 32316-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -405,7 +415,8 @@
     "Наденьте поперечину на верхние балки рядом с красной балкой.\nСиние штифты входят в отверстия по обе стороны от среднего.",
     "Drücke die Querstrebe auf die oberen Träger, direkt neben den roten Träger.\nDie blauen Stifte kommen in die Löcher links und rechts vom Mittelloch."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -459,7 +470,8 @@
     "Приложите шестерню на 20 зубьев к ступице мотора.\nПроденьте через них ось 4L с упором, пока до упора не останется один шаг (8 мм).\nОстальное место в ступице нужно для оси подачи.",
     "Halte das Zahnrad mit 20 Zähnen an die Motornabe.\nSchiebe die 4L-Achse mit Anschlag durch beide, bis der Anschlag noch ein Loch (8 mm) vom Zahnrad entfernt ist.\nDen Rest der Nabe braucht die Einzugsachse."
    ],
-   "parts": "32269-0:1 87083-72:1"
+   "parts": "32269-0:1 87083-72:1",
+   "detail": 1
   },
   {
    "text": [
@@ -477,7 +489,8 @@
     "Поверните модель шестернями к себе.\nНаденьте мотор на ось малой шестерни, а серый блок вставьте в балки с 2 отверстиями.\nДержите мотор, пока не будет стойки.",
     "Drehe das Modell um, die Zahnräder zu dir.\nSchiebe den Motor auf die Achse des kleinen Zahnrads und den grauen Block in die Träger mit 2 Löchern.\nHalte den Motor, bis sein Ständer sitzt."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 3
   },
   {
    "text": [
@@ -513,7 +526,8 @@
     "Вставьте стойку в два отверстия наружной проушины сзади на моторе.\nТеперь мотор стоит на ней.",
     "Drücke den Ständer in die zwei Löcher der äußeren Lasche hinten am Motor.\nJetzt steht der Motor darauf."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 2
   },
   {
    "text": [
@@ -531,7 +545,8 @@
     "Наденьте на него средним отверстием серый двойной штифт, один конец вверх, другой вниз.\nНа верхний конец наденьте серую трубку.",
     "Hänge einen grauen Doppelstift mit seinem Mittelloch daran, ein Ende nach oben, eines nach unten.\nStecke das graue Rohr auf das obere Ende."
    ],
-   "parts": "62462-71:1 87082-71:1"
+   "parts": "62462-71:1 87082-71:1",
+   "detail": 1
   },
   {
    "text": [
@@ -594,7 +609,8 @@
     "Наденьте на ось шестерню на 20 зубьев.\nЭто ручка, чтобы поворачивать мотор.",
     "Schiebe ein Zahnrad mit 20 Zähnen auf die Achse.\nEs ist ein Griff zum Drehen des Motors."
    ],
-   "parts": "32269-0:1"
+   "parts": "32269-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -603,7 +619,8 @@
     "Поверните модель стороной без шестерён к себе.\nВставьте оба серых блока в нижние отверстия четырёх вертикальных балок.\nДержите мотор, пока не будет стойки.",
     "Drehe das Modell um, die Seite ohne Zahnräder zu dir.\nDrücke beide grauen Blöcke in die unteren Löcher der vier stehenden Träger.\nHalte den Motor, bis sein Ständer sitzt."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 2
   },
   {
    "text": [
@@ -639,7 +656,8 @@
     "Наденьте стойку сзади на второй мотор.",
     "Drücke den Ständer hinten an den zweiten Motor."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 2
   },
   {
    "text": [
@@ -675,7 +693,8 @@
     "Вставьте перемычку в оба больших мотора, прямо над разъёмами.",
     "Drücke die Brücke in beide großen Motoren, direkt über ihren Buchsen."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -784,7 +803,8 @@
     "Задвиньте шестерню на 36 зубьев под серый блок до зацепления с бежевой.\nПроденьте сверху ось 4L с упором через кривошип, шестерню на 20 зубьев, серый блок и большую шестерню.\nКривошип свободно вращается над балками.",
     "Schiebe das Zahnrad mit 36 Zähnen unter den grauen Block, bis es in das beige greift.\nSchiebe die 4L-Achse mit Anschlag von oben durch Kurbel, Zahnrad mit 20 Zähnen, grauen Block und großes Zahnrad.\nDie Kurbel dreht frei über den Trägern."
    ],
-   "parts": "32269-0:1 32498-0:1 87083-72:1"
+   "parts": "32269-0:1 32498-0:1 87083-72:1",
+   "detail": 1
   },
   {
    "text": [
@@ -803,7 +823,8 @@
     "Поверните модель шестернями к себе.\nВставьте два чёрных штифта в серый блок под красной балкой.\nМалая рама стоит на нижней балке с 9 отверстиями.",
     "Drehe das Modell um, die Zahnräder zu dir.\nDrücke die zwei schwarzen Stifte in den grauen Block unter dem roten Träger.\nDer kleine Rahmen steht auf dem unteren Träger mit 9 Löchern."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -812,7 +833,8 @@
     "Вдвиньте два нижних красных штифта вверх до конца.\nОдин фиксирует малую раму, другой большой мотор.",
     "Drücke die zwei roten Stifte unten ganz nach oben.\nEiner hält den kleinen Rahmen, der andere den großen Motor."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -821,7 +843,8 @@
     "Наденьте балку с 9 отверстиями на три вертикальных чёрных штифта: первым, четвёртым и шестым отверстиями от наружного конца.",
     "Drücke einen Träger mit 9 Löchern auf die drei stehenden schwarzen Stifte: erstes, viertes und sechstes Loch vom äußeren Ende."
    ],
-   "parts": "40490-0:1"
+   "parts": "40490-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -830,7 +853,8 @@
     "Поверните модель.\nВдвиньте два красных штифта вбок в большой мотор со стороны шестерён, пока их втулки не коснутся балки с 13 отверстиями.",
     "Drehe das Modell um.\nDrücke die zwei roten Stifte seitlich in den großen Motor auf der Zahnradseite, bis ihre Köpfe am Träger mit 13 Löchern anliegen."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -839,7 +863,8 @@
     "Соберите на столе направляющую для бумаги.\nВставьте две оси 5L в красный соединитель до упора.",
     "Baue die Papierführung auf dem Tisch.\nSchiebe zwei 5L-Achsen bis zum Anschlag in einen roten Verbinder."
    ],
-   "parts": "32034-4:1 32073-71:2"
+   "parts": "32034-4:1 32073-71:2",
+   "detail": 1
   },
   {
    "text": [
@@ -848,7 +873,8 @@
     "Наденьте на каждый конец по красной втулке.\nНа один конец наденьте рычаг с двойным изгибом вторым, круглым отверстием, чтобы он свободно качался.",
     "Schiebe auf jedes Ende eine rote Buchse.\nSchiebe einen doppelt gebogenen Arm mit seinem zweiten, runden Loch auf ein Ende, sodass er frei schwingt."
    ],
-   "parts": "32009-0:1 3713-4:2"
+   "parts": "32009-0:1 3713-4:2",
+   "detail": 1
   },
   {
    "text": [
@@ -857,7 +883,8 @@
     "Так же соедините ещё две оси 5L.\nПроденьте их через крестовое отверстие на дальнем конце рычага.",
     "Verbinde zwei weitere 5L-Achsen genauso.\nSchiebe sie durch das Kreuzloch am anderen Ende des Arms."
    ],
-   "parts": "32034-4:1 32073-71:2"
+   "parts": "32034-4:1 32073-71:2",
+   "detail": 1
   },
   {
    "text": [
@@ -866,7 +893,8 @@
     "Наденьте второй рычаг на обе оси параллельно первому.\nНа концы нижней оси наденьте по красному блоку круглым отверстием вертикально.",
     "Schiebe den zweiten Arm auf beide Achsen, parallel zum ersten.\nSchiebe auf jedes Ende der unteren Achse einen roten Block, das runde Loch senkrecht."
    ],
-   "parts": "32009-0:1 6536-4:2"
+   "parts": "32009-0:1 6536-4:2",
+   "detail": 1
   },
   {
    "text": [
@@ -875,7 +903,8 @@
     "Поверните модель шестернями к себе.\nНаденьте два красных блока на свободные серые штифты у передней красной балки.\nПокачайте рычаги рукой: они поднимаются и опускаются вместе.",
     "Drehe das Modell um, die Zahnräder zu dir.\nDrücke die zwei roten Blöcke auf die freien grauen Stifte am vorderen roten Träger.\nSchwenke die Arme von Hand: Sie gehen gemeinsam auf und ab."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -929,7 +958,8 @@
     "С одной стороны поставьте красные вилки вокруг крестовых отверстий красных блоков.\nПроденьте ось 8L с упором через два плоских красных блока, затем через всё на этой стороне.\nПлоские блоки стоят у того конца, где Т-образная балка.",
     "Setze auf einer Seite einen roten Gabelblock um das Kreuzloch jedes roten Blocks.\nSchiebe eine 8L-Achse mit Anschlag durch zwei flache rote Blöcke und dann durch alles auf dieser Seite.\nDie flachen Blöcke sitzen am Ende beim T-Stück."
    ],
-   "parts": "32184-4:2 41678-4:2 55013-72:1"
+   "parts": "32184-4:2 41678-4:2 55013-72:1",
+   "detail": 1
   },
   {
    "text": [
@@ -956,7 +986,8 @@
     "Соедините обе оси с каждой стороны красным блоком вплотную к серым половинам.\nКонцы осей выступают на 4 мм.",
     "Verbinde beide Achsen auf jeder Seite mit einem roten Block, ganz an den grauen Stücken.\nDie Achsenden stehen 4 mm über."
    ],
-   "parts": "32184-4:2"
+   "parts": "32184-4:2",
+   "detail": 1
   },
   {
    "text": [
@@ -1028,7 +1059,8 @@
     "Поверните EV3 экраном вверх.\nПорты A–D смотрят туда же, куда разъёмы моторов.\nВставьте штифты в три нижних отверстия прямой части каждой ноги, синий штифт сверху.",
     "Drehe den EV3 mit dem Display nach oben um.\nDie Anschlüsse A bis D zeigen in dieselbe Richtung wie die Motorbuchsen.\nDrücke die Stifte in die drei unteren Löcher im geraden Teil jedes Beins, der blaue Stift oben."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 2
   },
   {
    "text": [
