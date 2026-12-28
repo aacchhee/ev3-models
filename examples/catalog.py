@@ -3,6 +3,7 @@
 from dataclasses import dataclass
 from typing import Callable
 
+from classroom_vehicles import VEHICLES
 from examples import classroom as c, community, control, core, cube, interface as ui, robots as r
 from examples import ev3lessons as el
 from examples import builders, fllcasts
@@ -53,6 +54,9 @@ def balance_inputs(keys):
 
 
 DEMOS = {
+    **{module.MODEL.lesson: Demo(community.rover_lesson(module.MODEL.lesson, module.example),
+                                str(module.MODEL.kit), module.DESCRIPTION, module.INPUTS)
+       for module in VEHICLES},
     **dict(builders.cases(Demo)),
     **dict(fllcasts.cases(Demo)),
     "rac3r": Demo(sq.rac3r, BONUS, "Steer on A and recenter after travel", ir((1,))),

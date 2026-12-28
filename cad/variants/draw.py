@@ -4,6 +4,7 @@
 # has its own renderer for counted leads, fixed parts and axle sections.
 from pathlib import Path
 import sys
+import os
 
 sys.path.append(str(Path(__file__).resolve().parents[2] / 'tools'))
 import socket_marks
@@ -47,6 +48,7 @@ rgb = lambda c: np.array([int(PAL.get(c, "b4bbc7")[i : i + 2], 16) for i in (0, 
 PAD = 30
 SMALL = 56
 MODE = "rings"
+CUPS = False  # True also rings the cup that a loose steel ball goes into.
 INK = np.array([38, 50, 60.0])
 GREEN = (0, 179, 107)
 DARK = (24, 48, 43)
@@ -181,6 +183,14 @@ def raster(items, eye, W, H, box, ss, up=(0, -1, 0)):
     pale = ~newp
     grey = shade.mean(1)
     shade[pale] = np.stack([0.33 * grey + 156, 0.33 * grey + 163, 0.33 * grey + 171], 1)[pale]
+    if os.environ.get("EV3_NATIVE_PIXELS") == "1":
+        from native_pixels import pixels
+
+        light = np.isin(col, (15, 71, 7, 151, 135, 179, 383, 494)) & newp
+        img = pixels(d, id, ok, n, shade, own, newp, light, ss)
+        raster.z = np.where(ok, near - d, -1e9)[::ss, ::ss]
+        raster.new = ok[::ss, ::ss] & newp[id[::ss, ::ss]]
+        return img, ok
     img = np.where(ok[..., None], shade[id], 255.0)
     N = n[id]
     O = np.where(ok, own[id], -1)
@@ -237,6 +247,17 @@ def thumb(p, c, eye=(-0.55, -0.6, 0.8), px=110, long=150):
     W, H = int(w * s) + 8, int(h * s) + 8
     im, _ = raster(it, eye, W, H, (lo[0] - 4 / s, lo[1] - 4 / s, s), 3)
     return Image.fromarray(im.astype(np.uint8))
+
+
+def mark_latches(image, body):
+    """Trace both 40-LDU recesses in 11025s02 on an exposed EV3 shell."""
+    pen = ImageDraw.Draw(image)
+    for z in (-50, 50):
+        line = [tuple(step.project((body @ [x, y, z + dz, 1])[:3]))
+                for x, y, dz in [(89, 79, -20), (89, 79, 20), (80, 90, 20),
+                                 (80, 90, -20), (89, 79, -20)]]
+        pen.line(line, fill="white", width=9, joint="curve")
+        pen.line(line, fill=GREEN, width=5, joint="curve")
 
 
 def step(
@@ -368,6 +389,14 @@ def step(
 
     # rings mark the holes that take a new pin, axle or part; hidden mouths stay hidden
     seen = {}
+    # The 92911 socket has a 22.44 LDU inner lip at z=-10 in 92911s01.
+    # Show that larger opening only when a separate ball is moving into it.
+    if CUPS and any(p == "99948" and np.any(off) for p, _, _, off in new):
+        for p, _, m in placed_:
+            if p == "92911":
+                from collections import namedtuple
+                rim = namedtuple("Rim", "arm radius")(None, 22.44)
+                rings = [*rings, ((m @ [0, 0, -10, 1])[:3], -m[:3, 2], rim)]
     for c0, ax, hole in rings:
         seen.setdefault(hole, 0)
         n = np.array(ax) / np.linalg.norm(ax)
@@ -377,7 +406,7 @@ def step(
         if (cam @ n)[2] < 0.05:
             continue
         q = [
-            tuple(P(np.array(c0) + n * 0.8 + 9 * (np.cos(t) * e1 + np.sin(t) * e2)) * k)
+            tuple(P(np.array(c0) + n * 0.8 + getattr(hole, "radius", 9) * (np.cos(t) * e1 + np.sin(t) * e2)) * k)
             for t in np.linspace(0, 2 * np.pi, 49)
         ]
         zc = cam @ (np.array(c0) + n * 0.8)
@@ -407,6 +436,7 @@ def step(
             def mark(pen):
                 socket_marks.draw_cross(pen, points, GREEN, int(max(3, 1.1 * s) * k))
         seen[hole] = max(seen[hole], layer(mark, zf, lambda Y, X: np.ones(Y.shape, bool), 0.35))
+    step.project = P
     step.scale = s
     step.busy = NW.copy()
     for c0, ax, _ in rings:

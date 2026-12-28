@@ -8,6 +8,7 @@ from contextlib import contextmanager
 from types import MappingProxyType
 
 from builders import BUILDERS
+from classroom_vehicles import VEHICLE_MODELS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from examples.checked_motors import CheckedMotors
 from fllcasts import FLL_MODELS
@@ -498,9 +499,9 @@ EXAMPLE_PROFILES = {
 
 
 MODELS = {**EXAMPLE_MODELS, **STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS,
-          **BUILDERS}
+          **BUILDERS, **VEHICLE_MODELS}
 PROFILES = {**EXAMPLE_PROFILES, **STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS,
-            **BUILDERS}
+            **BUILDERS, **VEHICLE_MODELS}
 
 
 def robot_for(name, **settings):

@@ -52,6 +52,14 @@ def sources():
         modules={"45544": base + "Ed-v1p1.pdf"})
     add("egg-decorator", "YouTube", "Filipp Sudanov",
         "https://www.youtube.com/watch?v=1yc62Ku6-4I", "video")
+    # Independent designs have their own API and drawings. Link the inspiration
+    # without inheriting its profile, wiring or instruction licence.
+    for key in sorted(PROFILES):
+        record = ROOT / "robots" / key / "robot.json"
+        if record.exists():
+            inspiration = json.loads(record.read_text(encoding="utf8")).get("inspiration")
+            if inspiration:
+                add(key, "Brick Studio", "Brick Studio", entries[inspiration]["url"], "ownModel")
     return entries
 
 

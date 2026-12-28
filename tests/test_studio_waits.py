@@ -3,6 +3,7 @@
 from hashlib import sha256
 from unittest import TestCase
 
+from classroom_vehicles import VEHICLE_MODELS
 from examples.catalog import DEMOS
 from robot import Robot, brick_lesson, brick_method, command
 
@@ -40,6 +41,8 @@ class RoundTiming(TestCase):
         digest = sha256()
         warned = []
         for name, demo in sorted(DEMOS.items()):
+            if name in VEHICLE_MODELS:
+                continue  # These newer lessons have their own scenario tests.
             lesson = demo.lesson()
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             warned.extend(name for step in lesson.steps() if "Add a wait" in step)

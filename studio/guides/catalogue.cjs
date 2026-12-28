@@ -137,7 +137,8 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
   // Optional steps come last: 1, 2 … choose their heading in `extra`.
   // Our own drawings: one picture, a parts tray and any close-ups for every step.
   const closeUps=(n,count=0)=>Array.from({length:Number(count)},(_,i)=>n+'-d'+(i ? i+1 : '')+'.webp');
-  for (const [id,{credit,license,designer,boxed,extra,steps,modules}] of Object.entries(own)) {
+  for (const [id,{credit,license,designer,boxed,extra,steps,modules,leadSteps=[]}] of Object.entries(own)) {
+    assert.ok(leadSteps.every(n=>steps[n-1] && !steps[n-1].optional),id);
     const input='guides/own/'+id;
     const files=['cover.webp',...steps.flatMap(({detail},i)=>[(i+1)+'.webp',...closeUps(i+1,detail)])];
     assert.deepEqual(fs.readdirSync(input).sort(),['model.json',...files].sort(),id);
@@ -190,8 +191,8 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         const references=extraPages.length ? ' data-extra-pages="'+extraPages.join(' ')+'"' : '';
         if (key===id && optional && rows[i-1]?.optional!==optional)
           html.push('</div>'+chapter(extra[optional-1]));
-        // A step without new parts gets no hint about them.
-        const hint=parts ? '' : ' data-hint=""';
+        // A step without new parts gets no hint about them. One that leads cables says what their colours mean.
+        const hint=leadSteps.includes(number) ? ' data-hint="leadPaths"' : parts ? '' : ' data-hint=""';
         html.push('<p><span class="step" data-step="'+number+'" data-page="'+page+'"'+references+hint+'>'+translations(text)+'</span></p>');
       });
       html.push('</div></div>');

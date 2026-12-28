@@ -51,6 +51,14 @@ module.exports = function stage(dist) {
       assert.ok(items.some(item=>item.id===id),id);
       continue;
     }
+    // A design of ours in the catalogue links the robot that inspired it. Its profile comes from there.
+    const listed=items.find(item=>item.id===id);
+    if (listed) {
+      const [profile,...others]=listed.profiles;
+      assert.ok(listed.kind==='ownModel' && !others.length,id);
+      assert.deepEqual([profile.name,String(profile.kit),profile.lesson,profile.ports,profile.optional],[name,kit,lesson,ports,optional],id);
+      continue;
+    }
     assert.ok(/^[a-z][a-z-]+$/.test(id) && !Object.hasOwn(urls,id),id);
     items.push({id,group:'Brick Studio',author:'Brick Studio',kind:'ownModel',own:true,
       profiles:[{id,name,kit,lesson,ports,optional}]});
@@ -67,7 +75,7 @@ module.exports = function stage(dist) {
   assert.ok(! /<(?:script|link|img)\b[^>]*\s(?:src|href)="(?!data:)/i.test(html), "The guide must be self-contained");
   const courses = [...parts[2].matchAll(/<div id="guide-([\w\/-]+)" class="course"/g)].map(m=>m[1]);
   assert.ok(courses.length && new Set(courses).size===courses.length);
-  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).concat(Object.keys(own).filter(id=>!own[id].designer || own[id].variantOf)).sort());
+  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).concat(Object.keys(own).filter(id=>!Object.hasOwn(urls,id))).sort());
   const pieces=require('./cad/step-parts.json'), details={};
   for (const id of Object.keys(pieces)) {
     for (const [n,views] of Object.entries(require('./cad/plates.json')[id].details))
@@ -132,7 +140,8 @@ module.exports = function stage(dist) {
       introductions[id]={summary,projects,use};
     }
   }
-  assert.deepEqual(Object.keys(introductions).sort(),items.map(i=>i.id).sort());
+  // Our own designs bring their summary and projects with their steps.
+  assert.deepEqual(Object.keys(introductions).sort(),items.filter(i=>i.kind!=='ownModel').map(i=>i.id).sort());
   // A version of a robot can add projects of its own.
   for (const {variantOf,projects} of Object.values(own)) if (variantOf && projects) projects.forEach(key=>used.add(key));
 

@@ -9,8 +9,12 @@ def unit(vector):
     return vector / length
 
 
-def sweep(centres, first, last):
-    """Transport the wide axis along a sampled curve, sharing twist by arc length."""
+def sweep(centres, first, last, twist_near=None):
+    """Transport the wide axis along a sampled curve, sharing twist by arc length.
+
+    A cable takes the shortest twist to its other plug. While a unit moves, that twist can jump by a
+    full turn. Give one twist_near in radians, within half a turn of every pose, to keep the winding.
+    """
     centres = np.asarray(centres, float)
     tangent = unit(np.gradient(centres, axis=0))
     tangent[0] = first[:3, 2]
@@ -27,6 +31,8 @@ def sweep(centres, first, last):
     # its normal, putting the two catches on opposite faces of the ribbon.
     end = last[:3, 0]
     twist = np.arctan2(normal[-1] @ end, width[-1] @ end)
+    if twist_near is not None:
+        twist += 2 * np.pi * round((twist_near - twist) / (2 * np.pi))
     angle = (length * twist / length[-1])[:, None]
     width = np.cos(angle) * width + np.sin(angle) * normal
     normal = np.cross(tangent, width)

@@ -5,6 +5,7 @@ import inspect
 from types import MappingProxyType
 
 from behaviors import behavior_for
+from classroom_vehicles import CoreVehicle
 from guidance import Approach, Inputs, KINDS, Navigation, check_wiring
 from methods import wheel_method
 from model_base import Mechanism
@@ -119,6 +120,8 @@ class _Bound:
             raise ValueError(f"unavailable method {name}")
         signature = inspect.signature(getattr(cls, name))
         params = list(signature.parameters.values())[1:]
+        if name == "drive_straight" and issubclass(cls, CoreVehicle):
+            params = [param for param in params if param.name != "gyro"]
         if name in KINDS:
             params[0] = params[0].replace(default=cls.sensor_roles[KINDS[name]][0])
         return signature.replace(parameters=params)

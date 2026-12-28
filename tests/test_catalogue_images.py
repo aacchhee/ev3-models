@@ -3,6 +3,7 @@
 from hashlib import sha256
 from unittest import TestCase
 
+from classroom_vehicles import VEHICLE_MODELS
 from examples.catalog import DEMOS
 from logic import Block
 
@@ -17,6 +18,8 @@ class CatalogueImages(TestCase):
         digest = sha256()
         count = 0
         for name, demo in sorted(DEMOS.items()):
+            if name in VEHICLE_MODELS:
+                continue  # These newer lessons have their own scenario tests.
             lesson = demo.lesson()
             if any(isinstance(a, Block) and a.limit for a in lesson._actions):
                 continue

@@ -750,7 +750,7 @@ function showCourse() {
       el('seePage').hidden=true;
       // The last drawing in each Core Set sequence is a check of the finished assembly.
       el('frameHint').hidden=info.boxed && position===built-1 || step.dataset.hint==='';
-      el('frameHint').textContent=t('added');
+      el('frameHint').textContent=t(step.dataset.hint || 'added');
       el('drawings').append(...ownAssembly(index+1,Number(step.dataset.step)));
     } else if(plate) {
       if (page>0 && page<=pagesFor(section)?.length) {

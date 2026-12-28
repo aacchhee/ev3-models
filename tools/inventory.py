@@ -1,5 +1,6 @@
 """Build the model and source indexes from permanent robot folders."""
 import argparse
+from itertools import takewhile
 import json
 from pathlib import Path
 
@@ -38,7 +39,95 @@ def illustrated_steps(name, source, guide):
     return lines
 
 
+def vehicle_steps(source, guide):
+    """Show the same unboxed trays, leads and four captions in the repository."""
+    lengths = load(GUIDES / "lengths.json")
+    robot = guide["lesson"]
+    folder = ROOT / "robots" / robot
+    credits = Path(load(folder / "robot.json")["model"]).with_name("CREDITS.md")
+    service = load(folder / "battery.json")
+    guide = dict(guide, steps=[s for s in guide["steps"] if not s.get("optional")])
+    # Every feature is a line of its own in JSON notation, under the name of the robot.
+    rows = iter((GUIDES / "lessons/overviews.yml").read_text(encoding="utf8").splitlines())
+    features = []
+    if robot + ":" in rows:  # Reads on to that line.
+        features = [json.loads(row[4:]) for row in takewhile(lambda row: row.startswith("  - "), rows)]
+    if len(features) not in (3, 4) or not all(len(row) == 4 and all(row) for row in features):
+        raise ValueError("Check overview translations for " + robot)
+    # Use the same profile status as the reader, including before review.
+    for line in (GUIDES / "status.yml").read_text(encoding="utf8").splitlines():
+        if line.startswith("  colour: "):
+            colour = line.split(": ", 1)[1]
+        elif line.startswith("  text: "):
+            reason = line.split(": ", 1)[1]
+        elif line.startswith("  models: ") and robot in line.partition("[")[2].partition("]")[0].split(", "):
+            mark = {"red": "🔴", "yellow": "🟡", "green": "🟢"}[colour]
+            reasons = json.loads(reason)
+            break
+    else:
+        raise ValueError("Missing status for " + robot)
+    count = sum(int(item.split(":")[1]) for step in guide["steps"] for item in step["parts"].split())
+    level = "Easy · Lett · Легко · Leicht" if count <= 85 else "Medium · Middels · Средне · Mittel"
+    lines = ["# " + guide["name"], "", "## 0 · Overview · Oversikt · Обзор · Überblick", "",
+             "![EV3](guide/cover.webp)", "", f"**{level}** · {len(guide['steps'])} steps", "",
+             f"1 × LEGO MINDSTORMS Education EV3 · {guide['kit']} · "
+             "No extra parts · Ingen ekstra deler · Дополнительные детали не нужны · Keine Zusatzteile", "",
+             f"[Fllcasts]({source['url']}) · [CC BY-SA 4.0]({guide['license']}) · "
+             f"[LDraw](../../ldraw/AUTHORS.md) · [Credits](../../{credits.as_posix()})", ""]
+    languages = ("EN", "NB", "RU", "DE")
+    labels = (GUIDES / "labels.yml").read_text(encoding="utf8").splitlines()
+    wire_key = json.loads(next(row.split(": ", 1)[1] for row in labels if row.startswith("leadPaths: ")))
+    features_title = ("What it can do", "Dette kan den", "Что умеет робот", "Das kann er")
+    for i, lang in enumerate(languages):
+        lines.extend([f"{mark} **{lang}** · {reasons[i]}", "", f"**{features_title[i]}**", ""])
+        lines.extend([f"{guide['summary'][i]}", ""])
+        lines.extend("- " + feature[i] for feature in features)
+        lines.extend(["", service["power"][i], ""])
+        lines.extend(note[i] + "\n" for note in guide["use"])
+    lines.extend(["## 1 · Build · Bygg · Сборка · Bauen", ""])
+    for number, step in enumerate(guide["steps"], 1):
+        lines.extend([f"### {number} / {len(guide['steps'])}", ""])
+        if step["parts"]:
+            lines.append("<table><tr>")
+        for entry in step["parts"].split():
+            key, count = entry.split(":")
+            part = key.split("-")[0]
+            length = lengths.get(part)
+            badge = f'<br><img width="28" alt="{length}" src="../../studio/guides/length-{length}.svg">' if length else ""
+            label = {"11145": "25 cm", "11146": "35 cm"}.get(part, part)
+            lines.append(f'<td align="center"><img alt="{part}" width="88" '
+                         f'src="../../studio/guides/own/parts/{key}.webp"><br>'
+                         f'<strong>{count}×</strong>{badge}<br>{label}</td>')
+        if step["parts"]:
+            lines.append("</tr></table>")
+        lines.extend(["", f"![{number}](guide/{number}.webp)", ""])
+        for lang, caption, key in zip(languages, step["text"], wire_key, strict=True):
+            lines.extend([f"**{lang}**", ""])
+            lines.extend(f"{i}. {text}" for i, text in enumerate(caption.splitlines(), 1))
+            lines.append("")
+            if number in guide["leadSteps"]:
+                lines.extend([key, ""])
+    lines.extend(["## 2 · Change the batteries · Bytt batterier · Замена батарей · Batterien wechseln", ""])
+    for number, step in enumerate(service["steps"], 1):
+        lines.extend([f"### 2.{number}", ""])
+        if step.get("image"):
+            lines.extend([f"![2.{number}]({step['image']})", ""])
+        for lang, caption in zip(languages, step["text"], strict=True):
+            lines.extend([f"**{lang}**", ""])
+            lines.extend(f"{i}. {text}" for i, text in enumerate(caption.splitlines(), 1))
+            lines.append("")
+    for credit in guide["credit"]:
+        lines.extend([credit, ""])
+    return lines
+
+
 def documents():
+    for size in sorted(filter(None, set(load(GUIDES / "lengths.json").values()))):
+        yield GUIDES / f"length-{size}.svg", [
+            '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">',
+            '<rect x="1" y="1" width="30" height="30" fill="white" stroke="black" stroke-width="2"/>',
+            '<text x="16" y="22" text-anchor="middle" font-family="sans-serif" font-size="17" '
+            f'font-weight="bold" fill="#0657cc">{size}</text></svg>', ""]
     catalogue = {r["id"]: r for r in load(GUIDES / "catalogue.json")}
     records = {p.parent.name: load(p) for p in sorted((ROOT / "robots").glob("*/robot.json"))}
     wip = load(ROOT / "work-in-progress.json")
@@ -78,6 +167,8 @@ def documents():
                 page += [f"[Build notes](../../{path.parent.relative_to(ROOT)}/BUILD.md)", ""]
         if (folder / "PARTS.md").is_file():
             page += ["[Parts and cables](PARTS.md)", ""]
+        if (folder / "PYTHON.md").is_file():
+            page += ["[Python example, simulation and changing ports](PYTHON.md)", ""]
         if key in catalogue:
             source = catalogue[key]
             if source != load(folder / "profile.json") or r["api"] != [x["id"] for x in source["profiles"]]:
@@ -86,12 +177,17 @@ def documents():
             credit = f"[{source['author']}]({source['url']})"
             if "youtube" in source:
                 credit += f" · [YouTube]({source['youtube']})"
+            if r.get("inspiration"):
+                credit = f"Brick Studio · [Fllcasts]({source['url']})"
             sources.append(f"| [{name}](../../robots/{key}) | {credit} | {ids} |")
             page += [f"Source · {credit}", "", f"[Python profiles](profile.json) · {ids}",
                      "", f"[Report a problem]({URL}/issues/new?title=%5B{key}%5D%20&body={URL}/tree/main/robots/{key})", ""]
         guide = folder / "guide/model.json"
         if guide.exists():
             data = load(guide)
+            if r.get("inspiration"):
+                yield folder / "BUILD.md", vehicle_steps(catalogue[key], data)
+                page[4:4] = ["[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)", ""]
             if r.get("boxedGuide"):
                 if not data.get("boxed"):
                     raise ValueError(f"Expected a parts box on every picture for {key}")
@@ -103,7 +199,13 @@ def documents():
             for i, step in enumerate(data["steps"], 1):
                 if not (folder / f"guide/{i}.webp").exists():
                     raise ValueError(f"Missing step {i} for {key}")
-                page += [f"[Step {i}](guide/{i}.webp)"]
+                if data.get("leadSteps") and step.get("optional"):
+                    if not data["steps"][i-2].get("optional"):
+                        page += ["", "## " + " · ".join(data["extra"][0]), ""]
+                        start = i
+                    page += [f"[2.{i - start + 1}](guide/{i}.webp)"]
+                else:
+                    page += [f"[Step {i}](guide/{i}.webp)"]
             page += [""]
         elif key in wip:
             raise ValueError("Missing draft guide " + key)

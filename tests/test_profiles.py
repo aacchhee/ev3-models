@@ -7,6 +7,7 @@ from itertools import repeat
 from unittest import TestCase
 from unittest.mock import patch
 
+from classroom_vehicles import VEHICLE_MODELS
 from examples import profile as examples
 from examples.__main__ import main
 from examples.catalog import DEMOS
@@ -114,7 +115,7 @@ def fixture(cls, name):
 @patch("ev3libs.transport.ev.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
-        self.assertEqual(len(PROFILES), 207)
+        self.assertEqual(len(PROFILES.keys() - VEHICLE_MODELS.keys()), 207)
         for alias, model in PROFILES.items():
             with self.subTest(alias=alias):
                 demo = DEMOS[model.lesson]
