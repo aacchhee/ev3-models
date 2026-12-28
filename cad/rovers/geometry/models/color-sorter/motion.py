@@ -137,6 +137,94 @@ def insertion(parts, frames):
     print('Swept',len(checked),'actions. Hinge snap contacts',sorted(snaps))
 
 
+def batteries(parts, plan):
+    """Take the EV3 out for an AA change, the way it also goes back in, with its leads."""
+    from itertools import combinations
+    from scipy.spatial import cKDTree
+    from flat_cable import surface
+    import batteries as change
+    import wiring
+
+    def mesh(i, move=np.eye(4)):
+        return placed(g._triangles(parts[i][0]+'.dat').reshape(-1,3),move@parts[i][1])
+
+    rest = [i for i in parts if i>32 and i not in change.UNIT]
+    solid = scene(*map(mesh,rest))
+    aside = [np.array([x,0,0]) for x in np.arange(1.5,change.ASIDE+1,3)]
+    out = [np.array([x,0,0])-wiring.AXIS*v for x in (change.PINS,change.ASIDE) for v in np.arange(3,change.OUT+1,3)]
+
+    # Off the pins, then straight out. The same poses in reverse order are the way in.
+    limits = {n:g.bounds(*parts[n]) for n in rest}
+    for i in change.UNIT:
+        lo,hi = g.bounds(*parts[i])
+        for v in aside+out:
+            for n in rest:
+                a,b = limits[n]
+                if np.any(np.minimum(hi+v,b)-np.maximum(lo+v,a)<3):
+                    continue
+                hit = g.shared((parts[i][0],g.shift(*v)@parts[i][1]),parts[n])
+                if hit and hit[0]>=350:
+                    raise ValueError(('EV3 blocked',i,n,v.round(1).tolist(),hit))
+    shell = sample(g._triangles(wiring.PLUG).reshape(-1,3,3),4)
+    plugs = np.vstack([placed(shell,wiring.seated(45,port)) for port in wiring.PORTS])
+    seated = gap(scene(*(mesh(i) for i in rest if i<64)),plugs,[np.zeros(3),*aside,*out[::2]])
+
+    # The chute rolls along X. Seen that way the EV3 never reaches it, so it may stand anywhere.
+    y,z = (v.ravel() for v in np.meshgrid(np.arange(-420,111,2),np.arange(-640,161,2)))
+
+    def outlines(ids):
+        rays = np.column_stack([np.full(len(y),-2000),y,z,np.ones(len(y)),0*y,0*y]).astype('float32')
+        seen = np.isfinite(scene(*map(mesh,ids)).cast_rays(rays,nthreads=1)['t_hit'].numpy())
+        return np.column_stack([y,z])[seen]
+    tray = cKDTree(outlines([i for i in range(192,345) if not 233<=i<240]))
+    unit = outlines(change.UNIT)
+    chute = .4*min(tray.query(unit+v[1:])[0].min() for v in [np.zeros(3),*out[:len(out)//2]])
+    if seated<=0 or chute<3:
+        raise ValueError(('No room for the EV3',seated,chute))
+    print(f'EV3 out for the batteries: free after {change.PINS*.4:.1f} mm sideways, plugs {seated:.2f} mm, '
+          f'chute {chute:.1f} mm clear')
+
+    slack,nearest,apart = [],[],[]
+    for place,move in change.places().items():
+        world = scene(*map(mesh,rest),*(mesh(i,move) for i in change.UNIT))
+        leads = {k:lead for k,(lead,_) in change.leads(plan,place).items()}
+        for key,lead in leads.items():
+            spare = plan['routes'][key]['stock']*10-lead.millimetres
+            flat,edge = (.4*r.min() for r in lead.bends())
+            clear = gap(world,free(lead))
+            low = lead.rings[:,:,1].max()
+            if not -.15<spare<12 or flat<3.5 or edge<8 or clear<1 or crosses(world,lead.rings[4:-4]) or low>change.TABLE:
+                raise ValueError(('Lead',place,key,spare,flat,edge,clear,low))
+            slack.append(spare)
+            nearest.append(clear)
+        apart += [gap(scene(surface(a.rings)),outline(b.rings)) for a,b in combinations(leads.values(),2)]
+    if min(apart)<4:
+        raise ValueError(('Leads meet',apart))
+    print(f'Leads in {len(change.places())} poses of the EV3: {min(nearest):.1f} mm from the parts, '
+          f'{min(apart):.1f} mm from each other')
+
+    cords = scene(*(surface(lead.rings) for lead,_ in change.leads(plan,'table').values()))
+    # On its screen the EV3 rests on the table, clear of the robot, and nothing hangs over the lid.
+    move = change.places()['table']
+    unit = {i:(parts[i][0],move@parts[i][1]) for i in change.UNIT}
+    low = max(g.bounds(*part)[1][1] for part in unit.values())
+    room = gap(solid,np.vstack([sample(mesh(i,move).reshape(-1,3,3),12) for i in change.UNIT]))
+    if abs(low-change.TABLE)>1 or room<5:
+        raise ValueError(('EV3 on the table',low,room))
+    brick = unit[45][1]
+    for part,depth in (('99143',90),('95656',90)):
+        box = placed(sample(g._triangles(part+'.dat').reshape(-1,3,3),12),brick@g.shift(0,depth,0))
+        if gap(cords,box,[-v*np.eye(3)[1] for v in range(0,change.LID+1,10)])<3:
+            raise ValueError(('A lead in the way of the battery',part))
+        for up in range(3,change.LID+1,3):
+            lifted = part,brick@g.shift(0,depth+up,0)
+            for i in change.UNIT[1:]:
+                hit = g.shared(lifted,unit[i])
+                if hit and hit[0]>=350:
+                    raise ValueError(('Battery lid blocked',part,i,up,hit))
+    print(f'Battery lid free on the table, EV3 {room:.0f} mm from the robot')
+
+
 def drive(parts):
     """Fixed machine against the travelling hopper. The belt is checked separately."""
     fixed = list(range(33,192))
@@ -306,53 +394,59 @@ def trial(parts):
           f'{stop-1}° the wrong way, {min(seen):.0%} of the round end in view from behind')
 
 
+def scene(*meshes):
+    from open3d.t.geometry import RaycastingScene
+    world = RaycastingScene(nthreads=1)
+    for v in meshes:
+        v = v.reshape(-1,3).astype('float32')
+        world.add_triangles(v,np.arange(len(v),dtype='uint32').reshape(-1,3))
+    return world
+
+
+def gap(world,points,shifts=((0,0,0),)):
+    """Smallest distance in mm while the points move through every shift."""
+    points = np.asarray(points,float).reshape(-1,3)
+    return .4*min(float(world.compute_distance((points+v).astype('float32'),nthreads=1).numpy().min())
+                  for v in shifts)
+
+
+def crosses(world,rings):
+    """Distances have no sign. Also look for a surface between neighbouring sections."""
+    rays = np.concatenate([rings[:-1],np.diff(rings,axis=0)],axis=2).reshape(-1,6)
+    return bool((world.cast_rays(rays.astype('float32'),nthreads=1)['t_hit'].numpy()<1).any())
+
+
+def outline(rings):
+    """Close each section with points across its two flat faces."""
+    t = np.linspace(0,1,6)[1:-1,None]
+    return np.concatenate([rings,*(rings[:,i,None]*(1-t)+rings[:,j,None]*t for i,j in ((8,9),(17,0)))],axis=1)
+
+
+def free(lead):
+    # The first and last 8 LDU stay in the moulded housings.
+    return outline(lead.rings)[4:-4]
+
+
+def sample(mesh,spacing):
+    out = []
+    for a,b,c in mesh:
+        n = max(1,int(np.ceil(max(np.linalg.norm(b-a),np.linalg.norm(c-a),np.linalg.norm(c-b))/spacing)))
+        out.extend(a+(b-a)*i/n+(c-a)*j/n for i in range(n+1) for j in range(n+1-i))
+    return np.unique(np.round(out,1),axis=0)
+
+
 def cables(parts,plan,frames):
     """Check the flat leads at their real length against the parts, the plugs and each other."""
     from itertools import combinations
     from open3d.core import Tensor
-    from open3d.t.geometry import RaycastingScene
     from flat_cable import surface
     from manual import ruler_travel
     from insets import PLUGGED
     import wiring
     from wiring import AXIS, Lead
 
-    def scene(*meshes):
-        world = RaycastingScene(nthreads=1)
-        for v in meshes:
-            v = v.reshape(-1,3).astype('float32')
-            world.add_triangles(v,np.arange(len(v),dtype='uint32').reshape(-1,3))
-        return world
-
     def solids(ids):
         return scene(*(placed(g._triangles(parts[i][0]+'.dat').reshape(-1,3),parts[i][1]) for i in ids))
-
-    def gap(world,points,shifts=((0,0,0),)):
-        """Smallest distance in mm while the points move through every shift."""
-        points = np.asarray(points,float).reshape(-1,3)
-        return .4*min(float(world.compute_distance((points+v).astype('float32'),nthreads=1).numpy().min())
-                      for v in shifts)
-
-    def crosses(world,rings):
-        """Distances have no sign. Also look for a surface between neighbouring sections."""
-        rays = np.concatenate([rings[:-1],np.diff(rings,axis=0)],axis=2).reshape(-1,6)
-        return bool((world.cast_rays(rays.astype('float32'),nthreads=1)['t_hit'].numpy()<1).any())
-
-    def outline(rings):
-        """Close each section with points across its two flat faces."""
-        t = np.linspace(0,1,6)[1:-1,None]
-        return np.concatenate([rings,*(rings[:,i,None]*(1-t)+rings[:,j,None]*t for i,j in ((8,9),(17,0)))],axis=1)
-
-    def free(lead):
-        # The first and last 8 LDU stay in the moulded housings.
-        return outline(lead.rings)[4:-4]
-
-    def sample(mesh,spacing):
-        out = []
-        for a,b,c in mesh:
-            n = max(1,int(np.ceil(max(np.linalg.norm(b-a),np.linalg.norm(c-a),np.linalg.norm(c-b))/spacing)))
-            out.extend(a+(b-a)*i/n+(c-a)*j/n for i in range(n+1) for j in range(n+1-i))
-        return np.unique(np.round(out,1),axis=0)
 
     shell = sample(g._triangles(wiring.PLUG).reshape(-1,3,3),2)
     latch,body = shell[shell[:,1]>9],shell[shell[:,1]<=9]

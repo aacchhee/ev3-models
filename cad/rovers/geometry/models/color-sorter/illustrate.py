@@ -36,7 +36,7 @@ def render(directory, plan, rows, frames, chosen, cover):
     import numpy as np
     from PIL import Image
     import draw
-    import fast, details, fitting, wiring, insets, treads, trials
+    import fast, details, fitting, wiring, insets, treads, trials, batteries
     fast.install()
     from connections import reference
 
@@ -84,6 +84,8 @@ def render(directory, plan, rows, frames, chosen, cover):
             details.bins(parts, number, key=='return').save(file)
         elif key in ('direction-start','direction-belt','direction-gate'):
             trials.picture(parts, number, key).save(file)
+        elif key in batteries.VIEWS:
+            batteries.picture(base_parts, plan, number, spec).save(file)
         elif key == 'release':
             index = next(n for n, f in enumerate(frames, 1) if f.step['id'] == 'index')
             details.ready(parts, number, index).save(file)
@@ -197,8 +199,8 @@ def manual(plan, data):
         if str(n) in plan['chapters']:
             result.extend(['## '+plan['chapters'][str(n)][0], ''])
         pages = [row['page'], *row.get('extraPages', [])]
-        references = ' · '.join(f"[LEGO p. {i}]({plan['original']}#page={i})" for i in pages)
-        result.extend([f"### {n} · {references}", ''])
+        references = [f"[LEGO p. {i}]({plan['original']}#page={i})" for i in pages if i]
+        result.extend([' · '.join([f'### {n}', *references]), ''])
         for k,line in enumerate(row['text'][0].splitlines(),1):
             result.append(f'{k}. {line}')
         if row['parts']:

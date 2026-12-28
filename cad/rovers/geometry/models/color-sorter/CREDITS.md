@@ -57,6 +57,12 @@ The published [Pybricks example](https://pybricks.com/ev3-micropython/examples/c
 
 The model check repeats these distances, both directions of the black arm and the view from behind. It cannot establish the sign of a real motor or cable, the stopping distance, or free movement under power. Stop with Back at the first wrong move. Step 243 returns the carriage by hand with the power off. The touch sensor is never sought with a motor.
 
+## Battery change
+
+Steps 244–248 are an addition by Brick Studio for AA batteries. The rechargeable battery is charged through its own socket in the finished robot. Six AA batteries also fit, but the frame, both white arms and their pins cover the lid. The EV3 comes out in one piece with the upright and the brace on the touch sensor side. It slides sideways off the pins, which reach 8 mm into it, and then straight out along the axis of step 22. Only lead 3 has to be unplugged, because it runs through the light grey frame. The other three leads reach at their real length with the EV3 on its screen behind the robot. The counts above cover the build only.
+
+The model check moves the EV3 out in 1.2 mm steps, which is also its way back in. It is free after 9.6 mm sideways. The seated plugs keep the same 0.2 mm at the latch as in step 22, and the chute may stand anywhere on the belt. In all four poses the leads stay at least 1.6 mm from the parts and 6.5 mm from each other. The check cannot tell how tightly the pins hold or which half of a pin stays behind. Try this once with the actual parts.
+
 ## Cable clearance
 
 The drawing uses 0.4 mm per LDraw unit. Every lead is a flat cable, 6.4 × 2.4 mm, between two keyed 933c01 plugs with an offset latch. The plugs sit in the sockets of the LDraw parts. The section and the point where the cable leaves the plug follow the moulded cable stub of 933c01. The ribbon twists along its path so that it bends over its flat faces. The path between the plugs is an estimate for a real cable. The colours in the pictures only trace the black leads.

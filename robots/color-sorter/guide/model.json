@@ -10,6 +10,14 @@
  },
  "optional": "",
  "designer": "LEGO Education",
+ "extra": [
+  [
+   "Change the batteries",
+   "Bytt batterier",
+   "Замена батареек",
+   "Batterien wechseln"
+  ]
+ ],
  "credit": [
   "Original design by LEGO Education, © 2013 The LEGO Group. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0). Brick Studio changed the build order and cable paths and added the touch sensor limits, cup positions, motor angles and return checks.",
   "Originalmodell fra LEGO Education, © 2013 The LEGO Group. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0). Brick Studio endret byggerekkefølgen og kabelføringen og la til stoppgrenser ved trykksensoren, koppeplasser, motorvinkler og returkontroller.",
@@ -219,10 +227,10 @@
   },
   {
    "text": [
-    "Switch off the EV3.\nRemove the cover and any AA batteries.\nHook in the two tabs and swing the pack down until it clicks.",
-    "Slå av EV3.\nTa av dekselet og ta ut eventuelle AA-batterier.\nHekt fast begge tappene og vipp batteriet ned til det klikker.",
-    "Выключите EV3.\nСнимите крышку и выньте батарейки AA, если они есть.\nВставьте оба выступа и опустите аккумулятор до щелчка.",
-    "Schalte den EV3 aus.\nNimm die Abdeckung ab und entferne alle eingesetzten AA-Batterien.\nHänge beide Laschen ein und klappe den Akku bis zum Klicken herunter."
+    "Switch off the EV3, take off the battery lid and remove any old batteries.\nHook in the two tabs of the rechargeable battery and swing it down until it clicks.\nIf you do not have one, put in six AA batteries and close the lid.",
+    "Slå av EV3, ta av batterilokket og ta ut eventuelle gamle batterier.\nHekt fast begge tappene på det oppladbare batteriet og vipp det ned til det klikker.\nHar du ikke det, sett i seks AA-batterier og lukk lokket.",
+    "Выключите EV3, снимите крышку батарейного отсека и выньте старые батарейки, если они есть.\nВставьте оба выступа аккумулятора и опустите его до щелчка.\nЕсли аккумулятора нет, вставьте шесть батареек AA и закройте крышку.",
+    "Schalte den EV3 aus, nimm den Batteriedeckel ab und entferne alle alten Batterien.\nHänge beide Laschen des Akkus ein und klappe ihn bis zum Klicken herunter.\nSetze ohne Akku sechs AA-Batterien ein und schließe den Deckel."
    ],
    "parts": "95646c01-15:1 95656-71:1",
    "page": 8
@@ -2496,6 +2504,61 @@
    ],
    "parts": "",
    "page": 115
+  },
+  {
+   "text": [
+    "Follow these steps only to change AA batteries.\nThe rechargeable battery is charged in the finished robot.\nSwitch off the EV3 and unplug lead 3 from the colour sensor.",
+    "Følg disse trinnene bare når du skal bytte AA-batterier.\nDet oppladbare batteriet lades i den ferdige roboten.\nSlå av EV3 og trekk kabel 3 ut av fargesensoren.",
+    "Выполняйте эти шаги, только чтобы заменить батарейки AA.\nАккумулятор заряжается в собранном роботе.\nВыключите EV3 и отсоедините кабель 3 от датчика цвета.",
+    "Folge diesen Schritten nur, um AA-Batterien zu wechseln.\nDer Akku wird im fertigen Roboter geladen.\nSchalte den EV3 aus und ziehe Kabel 3 vom Farbsensor ab."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Hold the robot and slide the EV3 sideways towards the touch sensor until it is off the pins.\nThe upright and the brace on that side come off with it.\nLeave leads 1, A and D plugged in.",
+    "Hold i roboten og skyv EV3 sidelengs mot trykksensoren til den er fri fra pinnene.\nStolpen og støtten på den siden følger med.\nLa kablene 1, A og D stå i.",
+    "Придерживайте робота и сдвиньте EV3 вбок к датчику касания, пока он не сойдёт со штифтов.\nСтойка и раскос с этой стороны снимутся вместе с ним.\nКабели 1, A и D оставьте подключёнными.",
+    "Halte den Roboter fest und schiebe den EV3 seitlich zum Berührungssensor, bis er von den Stiften frei ist.\nStütze und Strebe auf dieser Seite kommen mit.\nLass die Kabel 1, A und D eingesteckt."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Lift the EV3 out backwards and upwards.\nLet lead 3 slide out through the light grey frame.",
+    "Løft EV3 ut bakover og oppover.\nLa kabel 3 gli ut gjennom den lysegrå rammen.",
+    "Выньте EV3 назад и вверх.\nДайте кабелю 3 выйти через светло-серую рамку.",
+    "Hebe den EV3 nach hinten oben heraus.\nLass Kabel 3 durch den hellgrauen Rahmen herausgleiten."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Lay the EV3 on its screen behind the robot.\nNow the battery lid is free.\nOpen it, put in six new AA batteries or the rechargeable battery, and close it.",
+    "Legg EV3 på skjermen bak roboten.\nNå er batterilokket fritt.\nÅpne det, sett i seks nye AA-batterier eller det oppladbare batteriet, og lukk igjen.",
+    "Положите EV3 экраном вниз позади робота.\nТеперь крышка батарейного отсека свободна.\nОткройте её, вставьте шесть новых батареек AA или аккумулятор и закройте отсек.",
+    "Lege den EV3 hinter dem Roboter auf das Display.\nJetzt ist der Batteriedeckel frei.\nÖffne ihn, setze sechs neue AA-Batterien oder den Akku ein und schließe das Fach."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
+  },
+  {
+   "text": [
+    "Feed lead 3 through the light grey frame first, as in step 21.\nThen put everything back in reverse order, from step 246 to step 244.\nCompare the leads with step 233.",
+    "Tre først kabel 3 gjennom den lysegrå rammen, som i trinn 21.\nSett så alt på plass i motsatt rekkefølge, fra trinn 246 til trinn 244.\nSammenlign kablene med trinn 233.",
+    "Сначала проденьте кабель 3 через светло-серую рамку, как в шаге 21.\nЗатем верните всё на место в обратном порядке, от шага 246 до шага 244.\nСравните кабели с шагом 233.",
+    "Fädle zuerst Kabel 3 durch den hellgrauen Rahmen, wie in Schritt 21.\nSetze dann alles in umgekehrter Reihenfolge wieder ein, von Schritt 246 bis Schritt 244.\nVergleiche die Kabel mit Schritt 233."
+   ],
+   "parts": "",
+   "optional": 1,
+   "page": 0
   }
  ]
 }

@@ -160,8 +160,8 @@ def pose(at, axis, width):
 class Lead:
     """One lead with the centre line, the sections of its ribbon and the poses of its plugs."""
 
-    def __init__(self, spec, dx=0, dy=0):
-        first = seated(BRICK, spec['port'])
+    def __init__(self, spec, dx=0, dy=0, brick=np.eye(4)):
+        first = brick @ seated(BRICK, spec['port'])
         move = g.shift(dx, dy, 0)
         last = move @ seated(spec['device']) if 'device' in spec else None
         if 'loop' in spec:

@@ -165,8 +165,11 @@ def ribbon(name, lead, end=None, pull=0, reach=None):
     return name
 
 
-def connector(parts, plan, name, end, view):
-    """The keyed plug in front of its socket and clicked in, seen from the side of its latch."""
+def connector(parts, plan, name, end, view, unplug=False):
+    """The keyed plug in front of its socket and clicked in, seen from the side of its latch.
+
+    To unplug a lead, the two views and the arrow are the other way round.
+    """
     from treads import arrow
     spec = plan['routes'][name]
     lead = wiring.Lead(spec)
@@ -179,7 +182,7 @@ def connector(parts, plan, name, end, view):
     camera = draw.camera(eye)
     w,h,scale = 400,340,4
     card = Image.new('RGB',(2*w,h),'white')
-    for k,pull in enumerate((60,0)):
+    for k,pull in enumerate((0,60) if unplug else (60,0)):
         corner = (camera @ (seat+out*(8+.45*pull)))[:2]-np.array([w,h])/(2*scale)
         # Follow the cable until it has left the picture, so that no cut end shows.
         rings = lead.rings if end==0 else lead.rings[::-1]
@@ -192,7 +195,7 @@ def connector(parts, plan, name, end, view):
         panel = Image.fromarray(pix.astype('uint8'))
         if pull:
             # From just before the nose of the plug into the middle of its socket.
-            start,stop = [((camera @ (seat+out*z))[:2]-corner)*scale for z in (pull-29,1)]
+            start,stop = [((camera @ (seat+out*z))[:2]-corner)*scale for z in ((1,pull-29) if unplug else (pull-29,1))]
             arrow(ImageDraw.Draw(panel),*start,*(stop-start))
         card.paste(panel,(k*w,0))
     ink = ImageDraw.Draw(card)

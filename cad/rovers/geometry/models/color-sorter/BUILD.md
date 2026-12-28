@@ -164,9 +164,9 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 
 ### 17 · [LEGO p. 8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=8)
 
-1. Switch off the EV3.
-2. Remove the cover and any AA batteries.
-3. Hook in the two tabs and swing the pack down until it clicks.
+1. Switch off the EV3, take off the battery lid and remove any old batteries.
+2. Hook in the two tabs of the rechargeable battery and swing it down until it clicks.
+3. If you do not have one, put in six AA batteries and close the lid.
 
 1 × `95646c01-15` · 1 × `95656-71`
 
@@ -2013,3 +2013,44 @@ Keep the feed gate empty during the hand checks and the motor test. The cup posi
 3. If there is no click before the 10 mm limit, stop and recheck step 235.
 
 ![Step 243](../../../../../robots/color-sorter/guide/243.webp)
+
+## Change the batteries
+
+### 244
+
+1. Follow these steps only to change AA batteries.
+2. The rechargeable battery is charged in the finished robot.
+3. Switch off the EV3 and unplug lead 3 from the colour sensor.
+
+![Step 244](../../../../../robots/color-sorter/guide/244.webp)
+
+### 245
+
+1. Hold the robot and slide the EV3 sideways towards the touch sensor until it is off the pins.
+2. The upright and the brace on that side come off with it.
+3. Leave leads 1, A and D plugged in.
+
+![Step 245](../../../../../robots/color-sorter/guide/245.webp)
+
+### 246
+
+1. Lift the EV3 out backwards and upwards.
+2. Let lead 3 slide out through the light grey frame.
+
+![Step 246](../../../../../robots/color-sorter/guide/246.webp)
+
+### 247
+
+1. Lay the EV3 on its screen behind the robot.
+2. Now the battery lid is free.
+3. Open it, put in six new AA batteries or the rechargeable battery, and close it.
+
+![Step 247](../../../../../robots/color-sorter/guide/247.webp)
+
+### 248
+
+1. Feed lead 3 through the light grey frame first, as in step 21.
+2. Then put everything back in reverse order, from step 246 to step 244.
+3. Compare the leads with step 233.
+
+![Step 248](../../../../../robots/color-sorter/guide/248.webp)

@@ -206,7 +206,8 @@ def references():
     links = {'socket-three':['console-front'],'belt-motor':['brace-seat'],
              'touch-wire':['console-front'],'route':['feet-lock'],'retainer':['retainer-seat'],
              'slider':['crank-seat','top-triangles-seat'],'lay-feeder':['close-loop'],
-             'find-index':['lay-feeder'],'return':['index'],'release':['return','index']}
+             'find-index':['lay-feeder'],'return':['index'],'release':['return','index'],
+             'battery-back':['socket-three','battery-out','battery-lead','loom']}
     for key,rows in text.items():
         for language,row in enumerate(rows):
             found = [int(n) for n in re.findall(word+r' (\d+)',row)]
@@ -291,6 +292,9 @@ def drawings(model):
     for frame, row in zip(frames, data['steps'], strict=True):
         key = frame.step['id']
         pages = [row['page'], *row.get('extraPages', [])]
+        # The battery section is not in the manual.
+        if frame.step.get('optional') and pages == [0]:
+            continue
         if len(set(pages)) != len(pages) or any(not 3<=i<=115 for i in pages):
             raise ValueError(('Check pages',key,pages))
     if plan['extraPages'] != {'drive-rollers-outer':[21],'return-rollers-outer':[46],
@@ -385,6 +389,7 @@ def review(report, index):
     motion.trial(parts)
     motion.guards(parts,frames)
     motion.cables(parts,plan,frames)
+    motion.batteries(parts,plan)
     print('Full geometry, motion and guide checks passed')
 
 
