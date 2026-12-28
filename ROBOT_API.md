@@ -48,7 +48,8 @@ and the [complete method implementations](behaviors.py).
 
 | Build | Try | What the brick does |
 |---|---|---|
-| `driving-base`, `robot-arm` | `lift_on_contact(30)`, `at_home()` | Test a switch or both home indicators |
+| `driving-base` | `lift(30)` | Raise and return the fitted lift |
+| `robot-arm` | `at_home()`, `mission()` | Read the switch and the elbow reference, or run the unloaded homing and linkage check |
 | `color-sorter` | `bin_number()`, `sort_if_home()` | Resolve a color to a slot and guard the feeder |
 | `gripp3r`, `track3r-claw` | `grip_on_contact()`, `engage()` | Act on contact or move the selected attachment |
 | `enterprise-dual`, `discovery-dual` | `follow_line_dual(2)`, `align_to_line()` | Steer on the two readings and square up |
@@ -117,8 +118,10 @@ calls `stop_all()` before reporting its result.
   speed on a differential chassis, with time, motor degrees or rotations.
   `drive_straight` and `drive_turn` use the effective wheel diameter.
   A signed `gear_ratio` is motor revolutions per forward wheel revolution.
-  The default is 1 except Triple Torque at +3. Frankenstein and Strange
-  Bot additionally reverse the left shaft for body-relative commands.
+  The default is 1, with +3 for Triple Torque and -1 for Wytch3 and for
+  Upright Rover, one core set, whose motors drive backwards on positive
+  power. Frankenstein and Strange Bot additionally reverse the left shaft
+  for body-relative commands.
   On tracks use an effective rolling diameter and measure turn slip.
 - Ready-made wheel moves and `mission()` use the sign of the configured
   gearing, including remote control, steering and sensor-triggered moves.
@@ -135,6 +138,56 @@ calls `stop_all()` before reporting its result.
   of its own and the caller's while-loop limits. A combined lesson still has
   one log schema and the existing step, loop, drive and row limits.
   The same original warnings apply to short drives and positioning.
+
+### Robot Arm H25
+
+Set the five sockets together. For example, this build moves the swivel to D,
+the base switch to input 4, and the elbow reference to input 2.
+
+```python
+from models import robot_for
+
+grip_motor, lift_motor, swivel_motor = "A", "B", "D"
+base_switch, elbow_reference = 4, 2
+Arm = robot_for("robot-arm", ports={"A": grip_motor, "B": lift_motor,
+                                  "C": swivel_motor, 1: base_switch,
+                                  3: elbow_reference})
+```
+
+For the default wiring, follow the [adult setup and stop check](robots/robot-arm/START.md).
+The program checks all three motor sizes on entry. A missing or wrong-size
+motor gives the same “No motor” fault. Trace the large motors by hand.
+The transfer command uses the default example only. Leave the unused output
+empty, including on remapped builds. The final stop covers all four outputs.
+
+The profile requires the medium gripper motor, both large motors, the touch
+switch and the colour sensor. `at_home()` checks the switch and 32% reflected
+light from the two yellow rings on the white bracket. Level the links by eye
+first. Reflected light alone cannot determine the angle. Set the mechanical start pose by hand as described in the [model
+notes](MODELS.md#education-core--45544-1). `index_arm()` records software zeros
+and confirms that all three encoders are accessible without moving the arm.
+Call `home_base()` from just clear of the switch. The catalog mission checks
+release first, then uses a 0.6-second seek and requires contact after braking.
+
+The axis commands are relative jogs. Base `swivel(degrees)` allows up to 30°
+per call through the 12-to-36 gear pair. Positive joint travel moves away from
+the switch at negative shaft speed. Lift `elbow(degrees)` allows up to 10° per
+call through the 8-to-40 gear pair. Positive joint travel lifts at negative
+shaft speed. Keep cumulative travel within 30° of base home and within 10° below level.
+Each jog stops with a fault if the motor does not turn or drops out. It does not
+compare the sign of the count or the direction of the joint. After a reversed base
+or swapped large motors the switch should stay pressed, so the mission ends before
+it uses the lift and gripper. Nothing on the robot detects a reversed lift. The
+jaws close first from the open pose whichever way A turns. Watch the first move of
+each motor as shown in the [adult check](robots/robot-arm/START.md).
+Never raise past level to seek a brighter reading. Stop if the 32% reference
+is absent there. The unloaded `lift_object()` check lowers the arm before
+closing and reopening the fingers, then returns to level. The underlying
+`empty_stroke(6)` checks only that the motors turn. Use it only after confirming
+the same start pose, empty fingers and full clearance. `grasp()` closes the empty
+gripper 35 motor degrees at positive
+speed, and `open_grip()` reverses that stroke. Use `mission()` for the full
+checked sequence.
 
 ## Limits of the offline evidence
 

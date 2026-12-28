@@ -15,35 +15,13 @@ def driving_base(robot):
 @brick_lesson(robot=ColorSorter)
 def color_sorter(robot):
     """One piece per run. The feeder must already be at its loading position."""
-    home = robot.pressed(1)
-    shade = robot.color(3)
-    slot = (0, 0, 1, 2, 3, 4, 0, 0)[shade]
-    robot.log(home, shade, slot)
-    if not home:
-        robot.show("Check belt home")
-    elif slot == 0:
-        robot.show("Unknown piece")
-    elif not robot.button(2):
-        robot.show("Enter to sort")
-    else:
-        if slot == 1:
-            robot.sort_bin(1)
-        elif slot == 2:
-            robot.sort_bin(2)
-        elif slot == 3:
-            robot.sort_bin(3)
-        else:
-            robot.sort_bin(4)
-        if robot.pressed(1):
-            robot.show("Sorted", slot)
-        else:
-            robot.show("Belt off home")
+    robot.sort_if_home()
     robot.wait(1)
 
 
 @brick_lesson(robot=Puppy, max_iterations=10)
 def puppy(robot):
-    """One gesture per touch or new color. Start lying down with the head raised."""
+    """One gesture per touch or new color. Start sitting with the head raised."""
     last_touch = 0
     last_color = 0
     tick = 0
@@ -70,42 +48,27 @@ def puppy(robot):
 
 @brick_lesson(robot=RobotArmH25)
 def robot_arm(robot):
-    """One empty pick-and-return cycle from the left or right of center."""
-    home = robot.pressed(1)
-    light = robot.reflection(3)
-    left = robot.button(5)
-    right = robot.button(4)
-    robot.log(home, light, left, right)
+    """One unloaded switch and linkage check from a manually indexed start."""
+    home = robot.pressed()
+    light = robot.reflection()
+    robot.log(home, light)
     if not home or light < 32:
         robot.show("Check arm home")
-    elif left == right:
-        robot.show("Choose left or right")
+    elif not robot.button(2):
+        robot.show("Restart holding Enter")
     else:
-        if left:
-            robot.swivel(160)
+        robot.index_arm()
+        robot.swivel(10)
+        if robot.pressed():
+            robot.show("Base switch stayed on")
         else:
-            robot.swivel(40)
-        robot.elbow(-40)
-        robot.grasp()
-        robot.elbow(40)
-        if robot.reflection(3) >= 32:
-            if left:
-                robot.swivel(-60)
-            else:
-                robot.swivel(60)
-            robot.elbow(-40)
-            robot.open_grip()
-            robot.elbow(40)
-            if robot.reflection(3) >= 32:
-                robot.swivel(-100)
-                if robot.pressed(1):
-                    robot.show("Returned")
-                else:
-                    robot.show("Check base")
+            robot.home_base()
+            robot.empty_stroke(6)
+            if robot.reflection() >= 32:
+                robot.show("Returned")
             else:
                 robot.show("Check elbow")
-        else:
-            robot.show("Check elbow")
+    robot.stop_all()
     robot.wait(1)
 
 
@@ -115,9 +78,9 @@ def gyro_boy(robot):
     tick = 0
     while tick < 12:
         tick += 1
-        rate = robot.gyro_rate(2)
-        color = robot.color(1)
-        mm = robot.distance_mm(4)
+        rate = robot.gyro_rate()
+        color = robot.color()
+        mm = robot.distance_mm()
         if color == 5 or mm == 2550:
             key = 0
             robot.led("red")

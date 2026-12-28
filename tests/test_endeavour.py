@@ -48,7 +48,7 @@ class Endeavour(unittest.TestCase):
 
     def test_roles_socket_order_and_lengths(self):
         profile = PROFILES["endeavour"]
-        routes = self.plan["routes"]
+        routes = {name: r for name, r in self.plan["routes"].items() if "port" in r}
         ends = Counter()
         for name, key, role, kind in (
             ("left", 29, "left_motor", "large"), ("right", 19, "right_motor", "large"),
@@ -63,6 +63,9 @@ class Endeavour(unittest.TestCase):
             ends.update([str(key), "1:"+lead["port"]])
         self.assertEqual(len(ends), 14)
         self.assertCountEqual(routes, self.frames["final-check"].step["routes"])
+        for name in ("touch", "colour", "range", "left", "right"):
+            loose = self.plan["routes"][name+"-loose"]
+            self.assertEqual([loose["device"], loose["cm"]], [routes[name]["device"], routes[name]["cm"]])
         plugs, unplugged, cables = Counter(), Counter(), Counter()
         for step in self.plan["steps"]:
             settings = self.plan["drawing"].get(step["id"], {})

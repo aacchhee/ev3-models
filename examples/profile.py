@@ -28,8 +28,7 @@ def crossing(robot):
 
 @brick_lesson(robot=robot_for("color-sorter"))
 def sort(robot):
-    if robot.button(2):
-        robot.sort_if_home()
+    robot.sort_if_home()
 
 
 @brick_lesson(robot=robot_for("bobb3e"))

@@ -4,6 +4,8 @@ A @command records literal actions. A @brick_method reads the brick at run time.
 Each family uses the logical wiring in its original lesson.
 """
 
+from guidance import _integer, _op, _predicate
+from logic import Compare, Expr
 from methods import wheel_method
 from model_base import rock, travel
 from robot import brick_method, command
@@ -15,9 +17,9 @@ def _axis(robot, port, degrees, limit):
 
 class Load:
     @brick_method
-    def lift_on_contact(self, degrees=45):
-        if self.pressed():
-            self.lift(degrees)
+    def lift_cycle(self):
+        """From the horizontal guide pose, raise once and return to the same angle."""
+        self.lift(45)
 
 
 class Sort:
@@ -25,24 +27,13 @@ class Sort:
     def bin_number(self):
         return (0, 0, 1, 2, 3, 4, 0, 0)[self.color()]
 
-    @brick_method
-    def sort_if_home(self):
-        if self.pressed():
-            slot = self.bin_number()
-            if slot == 1:
-                self.sort_bin(1)
-            elif slot == 2:
-                self.sort_bin(2)
-            elif slot == 3:
-                self.sort_bin(3)
-            elif slot == 4:
-                self.sort_bin(4)
-
 
 class Balance:
-    @brick_method
+    @_predicate
     def tipping(self, rate=15):
-        return abs(self.gyro_rate()) > rate
+        """Compare the magnitude in degrees per second to a nonnegative threshold."""
+        threshold = _integer(rate, 0, 32767, "rate")
+        return Compare(_op("abs", self._read("gyro_rate")), ">", Expr("int", threshold))
 
 
 class Pet:
@@ -60,10 +51,10 @@ class Arm:
         return self.pressed() and self.reflection() >= 32
 
     @brick_method
-    def lift_object(self, degrees=20):
+    def lift_object(self, degrees=6):
+        """From the manually indexed pose, make a small empty close-and-lift gesture."""
         if self.at_home():
-            self.grasp()
-            self.elbow(degrees)
+            self.empty_stroke(degrees)
 
 
 class Tracks:
@@ -151,6 +142,8 @@ class Aim:
 
 
 class Mixer:
+    """Log virtual requests in front, rear, left, right order. All outputs stay idle."""
+
     @brick_method
     def mix(self, thrust=20, pitch=0, roll=0):
         front = thrust - pitch
@@ -318,6 +311,18 @@ class Fork:
     def use_tool_on_enter(self, degrees=30):
         if self.button(2):
             self.tool(degrees)
+
+
+class RearSensor(Fork):
+    """The infrared sensor looks backwards, so forward travel can't stop at what it sees."""
+    unavailable = ("drive_until_obstacle", "drive_until_proximity")
+
+    @command
+    def drive_until_obstacle(self, *args, **kwargs):
+        raise ValueError("the infrared sensor on DroidBot Jr looks backwards. "
+                         "Reverse in short moves and read proximity() before each one")
+
+    drive_until_proximity = drive_until_obstacle
 
 
 class Competition(Route):
@@ -534,8 +539,8 @@ _GROUPS = {
     Tracks: "tracker hammer spinner claw ball", Grab: "gripper", Storm: "storm",
     Snake: "snake", Scorpion: "scorpion", Explorer: "explore explorer-remote", Stickers: "cube white",
     Fork: "enterprise enterprise-range enterprise-dual discovery discovery-range discovery-dual "
-          "droidbot-2 droidbot-jr homi3 endeavour driving-bas3",
-    Carrier: "cor3 fll-track-tool",
+          "droidbot-2 homi3 endeavour driving-bas3", RearSensor: "droidbot-jr",
+    Carrier: "fll-track-tool",
     Bumper: "cyberbot domabot", Escape: "nxt-rov3r nxtbot",
     Route: "nxt-driving-base nxt-camp-bot fll-drive fll-tracks fll-reverse",
     Aim: "sambot",

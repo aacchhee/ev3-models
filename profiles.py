@@ -5,6 +5,7 @@ import inspect
 from types import MappingProxyType
 
 from behaviors import behavior_for
+from classroom_vehicles import CoreVehicle
 from guidance import Approach, Inputs, KINDS, Navigation, check_wiring
 from methods import wheel_method
 from model_base import Mechanism
@@ -45,6 +46,8 @@ class _Bound:
 
     def _sensor_port(self, method, port, default=None):
         logical = super()._sensor_port(method, port, default)
+        if self.profile.lesson == "driving-base" and KINDS[method] != "gyro":
+            self._accessory("sensors")
         return int(self.connections[str(logical)])
 
     def _encoder_port(self, port):
@@ -82,6 +85,8 @@ class _Bound:
             if not inspect.isfunction(fn) or not (getattr(fn, "__brick_command__", False)
                                                  or getattr(fn, "__brick_method__", False)):
                 continue
+            if name in getattr(cls, "unavailable", ()):
+                continue
             if name in _REQUIRES and _REQUIRES[name] not in cls.sensor_roles:
                 continue
             if name in _DUAL and len(cls.sensor_roles.get("color", ())) < 2:
@@ -98,6 +103,9 @@ class _Bound:
                 continue
             if name == "home_motor" and "touch" not in cls.sensor_roles:
                 continue
+            if cls.profile.lesson == "driving-base" and name in ("lift", "lift_cycle"):
+                if cls.roles["lift"] not in cls.connections:
+                    continue
             if name == "check_linkage" and "A" not in cls.connections:
                 continue
             if name in ("tool", "use_tool_on_enter") and cls.profile.roles and "A" not in cls.connections:
@@ -112,6 +120,8 @@ class _Bound:
             raise ValueError(f"unavailable method {name}")
         signature = inspect.signature(getattr(cls, name))
         params = list(signature.parameters.values())[1:]
+        if name == "drive_straight" and issubclass(cls, CoreVehicle):
+            params = [param for param in params if param.name != "gyro"]
         if name in KINDS:
             params[0] = params[0].replace(default=cls.sensor_roles[KINDS[name]][0])
         return signature.replace(parameters=params)
@@ -196,19 +206,35 @@ def _wiring(model, ports):
 
 
 def configure(model, *, ports=None, wiring=None, wheel_diameter=None, track_width=None,
-              gear_ratio=None, **roles):
+              gear_ratio=None, roles=None, **named):
     """Return a subclass for one catalog entry. No discovery or device access."""
     from examples.catalog import DEMOS
 
     if model._bound_wiring:
         raise _bound_wiring_error(model)
-    if roles:
-        if ports is not None or wiring is not None:
+    if named:
+        if roles is not None or ports is not None or wiring is not None:
             raise ValueError("choose either named roles or a port map")
-        unknown = roles.keys() - model.roles.keys()
+        unknown = named.keys() - model.roles.keys()
         if unknown:
             raise ValueError(f"unknown role for {model.name}: {', '.join(sorted(unknown))}")
-        ports = {model.roles[role]: socket for role, socket in roles.items()}
+        ports = {model.roles[role]: socket for role, socket in named.items()}
+    if roles is not None:
+        layout = getattr(model.robot, "roles", {})
+        if ports is not None or wiring is not None or not layout:
+            raise ValueError("use one supported wiring layout at a time")
+        if not isinstance(roles, dict) or roles.keys() - layout.keys():
+            raise ValueError(f"choose hardware roles from {tuple(layout)}")
+        ports = {layout[role]: socket for role, socket in roles.items()}
+        if model.lesson == "driving-base":
+            # Named setups describe the fitted hardware. Keep the historic
+            # logical port map for programs that select individual add-ons.
+            for role, socket in layout.items():
+                if str(socket) in model.optional and role not in roles:
+                    ports[socket] = None
+            if roles.get("lift") and any(roles.get(key) for key in ("touch", "color", "ultrasonic")):
+                raise ValueError("remove front sensors before fitting the lift")
+
     if model.lesson == "simple-sugo-standard":
         from ev3lessons import STANDARD_SUGO, SumoWiring, sumo_class
 

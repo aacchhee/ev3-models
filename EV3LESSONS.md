@@ -34,8 +34,8 @@ Extra parts and substitutions matter, even for builds with a named kit.
 | Design and instructions | Lesson | What to inspect in the replay |
 |---|---|---|
 | [DroidBot 2.0](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf) · Seshan brothers | `droidbot-2` | 45544 plus a second EV3 color sensor. Follow a stripe with 1 left and 3 right. |
-| [COR3](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · Michael Buss Andersen | `cor3` | 45544. Enter moves the geared base briefly, dips medium A and returns. |
-| [DroidBot Jr](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) · Seshan brothers | `droidbot-jr` | 31313. The IR sensor on 4 looks backwards. Build it with our three extra steps, because the PDF omits it. Reverse in short moves and stop at relative proximity 25. |
+| [COR3](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · Michael Buss Andersen | `cor3` | 45544. Direct drive B/C, geared A, button 1 and colour 4. Set the empty tool 34° forward. Enter rolls 30°, dips 15° and returns if the button is clear. |
+| [DroidBot Jr](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) · Seshan brothers | `droidbot-jr` | 31313. The IR sensor on 4 looks backwards. The PDF omits it, so our steps take it from the authors' digital model. Reverse in short moves and stop at relative proximity 25. It has no `drive_until_obstacle()` or `drive_until_proximity()`, since both drive forwards. |
 | [HOMI3](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) · Markus Böge | `homi3` | 31313. Single color sensor on **1**. Compare five readings against a target of 45%. |
 | [Enterprise](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) · Seshan brothers | `enterprise` | 31313. Half-turn out and back. Add `-range` for IR or `-dual` for two color sensors. |
 | [Endeavour](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) · Seshan brothers | `endeavour` | 45544. Touch on 1, 200 mm or closer, or no echo on 4 ends the approach. |
@@ -105,6 +105,40 @@ socket for a logical port. For example, if `tool_motor="C"`, a lesson's
 `motor_to("A", 80)` still uses logical A for the tool. Its target and position
 check in the preview use A. The encoder zero and drive lines show physical C.
 
+### COR3 setup and stop checks
+
+Use the [illustrated adaptation](cad/classroom/geometry/models/cor3/BUILD.md).
+Face the tool from behind the brick. The two large motors drive the wheels
+directly. The medium motor lowers the empty tool through two equal-ratio
+gear pairs. Set all five roles in one place, for example with different sockets.
+
+```python
+from ev3lessons import Cor3Wiring
+from models import robot_for
+
+wiring = Cor3Wiring(left_motor="C", right_motor="D", tool_motor="B",
+                    bumper=3, floor_sensor=2)
+Rover = robot_for("cor3", ports=wiring.ports())
+```
+
+For the default wiring, follow the [adult setup and stop check](robots/cor3/START.md).
+The program checks all three motor sizes on entry. A missing or wrong-size
+motor gives the same “No motor” fault. Trace the large motors by hand.
+The transfer command uses the default example only.
+
+Compare the device types with `Rover.profile.wiring` before using the lesson.
+Reading the encoders alone cannot confirm the motor sizes. With power off, set
+the empty tool about 34° forward from vertical. Keep fingers away from the gears
+and leave room to roll in both directions. The test samples Enter once, checks
+all three encoders and reads the bumper. With the bumper free it logs the floor
+reading and turns both wheels 30° forward. It samples the bumper again before
+dipping the tool 15° and reversing the wheels 30°. Either contact ends the
+sequence. The two samples do not provide continuous collision protection.
+
+`attachment(degrees)` accepts a whole number from 1 to 15. It lowers the tool
+and reverses the same distance. After a fault, switch off and reset the pose
+by hand before retrying. The motors release at the end. Keep clear of the tool.
+
 ## NXT designs converted for the EV3
 
 **All seven conversions require an EV3 brick.** They target the chassis
@@ -154,8 +188,8 @@ elevated ring or a full competition round. Leave mechanisms empty.
 
 | Design and instructions | Lesson | What to inspect |
 |---|---|---|
-| [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) · Seshan brothers | `quadcopter` | 45544 plus two more large motors. A tabletop mixer experiment only. Brick buttons vary four logged requests while each opposite pair still sums to 40. No motor commands, flight control or [separate controller](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf) link. |
-| [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · Ahmad Sahar | `wytch3` | 31313 tracked base. IR on 4 selects a twirl or forward motion. |
+| [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) · Seshan brothers | `quadcopter` | Two 45544 sets cover the 185-piece display and optional 51-piece [controller](https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf). Keep both EV3s off and all cables out. Four large motors on the airframe, one medium on the separate controller. The virtual mixer logs requests only. |
+| [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · Ahmad Sahar | `wytch3` | 31313 tracked base. IR on 4 selects a twirl or a short ride forwards. C is on the witch's left, B on her right. By calculation she looks away from the motors' positive direction, so forward power is negative. A turns the broom blades. |
 | [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) · Young-jun Yi | `seesaw` | 45544 + 45560. Enter lets the rider on B push off, then the one on C. Raise both legs by hand first. By calculation they swing only from about 10° to 65° below level. |
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) · Young-jun Yi | `porter` | 31313. IR on 4 selects the leg crank on D or steering on A. |
 | [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) · Stu Nicholls | `im-possible-too` | 31313 plus expansion and additional Technic parts. Enter turns the single medium motor A by 240° and back, one step with each foot. The first 120° only lean the robot over (calculated). |
@@ -233,3 +267,34 @@ def test_flag(robot):
 Each move is relative to the current encoder position. The lesson checks the current
 and requested positions against −80° to +30° from upright and stops if either is outside
 that range. Use `move_flag()` for every powered flag move.
+
+The inspector can compare device types. A matching type cannot confirm
+orientation, gear ratios, travel limits or a centered linkage. All angles
+and thresholds are provisional. Bench validation is outstanding for every
+build.
+
+
+### Quadcopter on the desk
+
+Keep the blades stationary. Check the four large motor mounts, gear alignment and
+clearance by eye with the power off. The two external gear meshes give the small
+output shaft the same direction as the motor axle and five times its speed.
+The knob wheels turn the axis through 90°. Do not power or spin the assembly.
+
+The simulated buttons change pitch or roll. Roll shows the left and right
+requests. Pitch and neutral show the front and rear requests. The log keeps
+all four values for each sample. Each opposite pair of logged requests
+sums to twice the common setting. With 1–4 facing you, the default virtual labels
+are front A, rear B, left C and right D. The gyro is part of the model, but
+a program can leave out input 2. The mixer does not read it. No motor connection or controller link is needed.
+
+```python
+from ev3lessons import QuadcopterWiring
+from models import robot_for
+
+channels = QuadcopterWiring(front="D", rear="C", left="A", right="B", gyro=None)
+Display = robot_for("quadcopter", ports=channels.ports())
+```
+
+Use `mix(thrust=20, pitch=5, roll=-5)` inside a simulated lesson with
+`Display`. It logs 15, 25, 25 and 15 in front, rear, left, right order.

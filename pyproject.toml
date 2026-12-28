@@ -13,7 +13,7 @@ license-files = ["LICENSE", "NOTICE", "DRAWINGS.md"]
 dependencies = ["ev3-libs==1.1.1"]
 
 [tool.setuptools]
-packages = ["examples"]
+packages = ["classroom_vehicles", "examples"]
 py-modules = [
     "behaviors", "builders", "ev3lessons", "fllcasts", "guidance", "inspect_model",
     "model_base", "models", "profiles", "robotsquare"

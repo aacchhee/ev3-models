@@ -37,23 +37,86 @@ on A can be a gripper, a leg or a steering mechanism.
 | Name and class | Motor roles | Inputs | What the lesson demonstrates |
 |---|---|---|---|
 | `driving-base` · `DrivingBase` | B left, C right, optional A lift | Optional 1 touch, 2 gyro, 3 color, 4 ultrasonic | Straight segments and a 90° turn using wheel geometry. |
-| `color-sorter` · `ColorSorter` | A feeder, D belt | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
-| `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
+| `color-sorter` · `ColorSorter` | A medium feeder, D large conveyor | 1 home switch, 3 color | Identify one item, route blue, green, yellow or red to bins 1–4, return and check the switch. |
+| `gyro-boy` · `GyroBoy` | D left, A right, C arms | 1 color, 2 gyro, 3 rear touch button, 4 ultrasonic | Record decisions for a PC balance simulation. The brick lesson leaves every motor idle. |
 | `puppy` · `Puppy` | D left leg, A right leg, C head | 1 touch, 4 color | Stretch on a new pat and nod on a new colored treat. |
-| `robot-arm` · `RobotArmH25` | A gripper, B elbow, C base | 1 base switch, 3 reflected light | Choose left or right, perform one empty pick and return via the center. |
+| `robot-arm` · `RobotArmH25` | A medium gripper, B large lift, C large swivel | 1 base switch, 3 elbow reference | Check that the base switch releases and re-engages, then move the unloaded lift and gripper once. |
+
+Pass named connections at setup. Required roles default to the ports above.
+List only the fitted Robot Educator accessories or use `None` to omit them.
+The downward colour sensor projects about 4.5 mm beyond the touch button.
+Use a narrow target in front of the left button or remove that sensor
+before testing a wall stop. Check switch travel by hand with power off.
+The lift replaces all front sensors. The rear gyro can stay. Inspect the connected types with
+`class_name.profile.mismatches(devices)` before running a lesson. A scan
+cannot tell which wheel is on the left or which way a sensor faces.
+
+```python
+from models import robot_for
+
+Bare = robot_for("driving-base", roles=dict(left="B", right="C", lift=None,
+                 touch=None, gyro=None, color=None, ultrasonic=None))
+Sorter = robot_for("color-sorter", roles=dict(feeder="A", conveyor="D", index=1, color=3))
+Passive = robot_for("gyro-boy", roles=dict(left="D", right="A", arms="C",
+                    color=1, gyro=2, support=3, ultrasonic=4))
+```
 
 The [five lessons](examples/core.py) use these starting assumptions.
 
-- **Driving Base.** Start from [55.5 mm wheels and a 104 mm track](https://pybricks.com/ev3-micropython/examples/robot_educator_basic.html).
+- **Driving Base.** The nominal tyres are 56 mm across. Their centres are 300 LDraw units (120 mm) apart.
   Override `wheel_diameter` and `track_width` in metres for your build.
-  Use `touch` for the bumper, `gyro-square` for the gyro, `color` with
-  the forward-facing color sensor, `tune` with the downward-facing sensor
-  and `ultrasonic` for the medium-motor and cuboid exercise.
+  Choose either the downward or the forward colour sensor. For the cuboid
+  remove the front accessories and fit the lift. The port map lists the
+  alternatives. One program cannot use both the lift and front sensors. The two knob wheels give
+  a 1:1 ratio. Check the sign by hand first. Start with the long arms level
+  as shown in the final lift drawing. Use `lift_cycle()` for one 45° rise
+  and return. For a shorter stroke use `lift(30)`. Each call raises the forks
+  by 1 to 45 whole degrees, pauses and returns by the same amount. There is
+  no home sensor. With power off, check the level starting position before
+  each run and after any interruption. Stop if the mechanism catches.
+  The encoder must show the full rise both before and after the pause.
+  Any difference ends the run before the reverse command. Check that the
+  shaft returns to its initial reading and that the forks are level.
 - **[Color Sorter](https://pybricks.com/ev3-micropython/examples/color_sorter.html).**
   Start with the carriage on its switch and the feeder indexed by hand.
-  The example checks for Enter once after reading the color. The replay
-  simulates a held Enter. Missing references or an unknown color skip
-  movement. The bin offsets are illustrative motor degrees.
+  Check both motor types with the profile before starting. Hold one sample
+  over the sensor with Enter released. When the bin number appears, put
+  the sample in the chute. Clear both hands, then hold Enter. The example
+  checks Enter after eight seconds and checks the home switch again.
+  To cancel, leave Enter released. An unknown colour also skips movement. This is manual indexing. A pressed switch cannot establish
+  the feeder position. The direct bin command checks the switch before
+  travel, requires release before feeding and checks again between reverse
+  steps. The return covers at most the outbound angle, in 18° increments
+  followed by three 6° increments. An incorrect switch state ends the run.
+  The program also checks signed encoder travel at the end of each
+  stroke. It requires an exact whole-degree match, including the feeder
+  return and the final belt position. A discrepancy stops the sequence.
+  A switch cannot interrupt an individual increment. After any fault, switch
+  off and check both starting positions again. Check the cup by eye.
+  At step 122, while the crank is exposed and disconnected, turn it
+  halfway towards the yellow bushes and back down. After assembly, keep
+  hands out of the mechanism. With power off, verify the cam points down
+  and roll the empty carriage by hand as in steps 237 and 243. Stop at
+  the first switch click or when the horizontal distance between the two
+  marked centres reaches 10 mm (step 235), whichever comes first. Without a click,
+  leave the power off and check the linkage.
+  The nominal conveyor offsets from that click are 18°, 162°, 306° and
+  450° (6 mm initial offset, then 48 mm per bin at 120 mm per turn).
+  These estimates require calibration. Follow steps 240–242 to verify that
+  positive D moves away from the switch and positive A turns the cam towards
+  it. Start with the empty outlet 102 mm from the click. Run D for 36° at
+  10 %, then A for 10° at 10 % and back at −10 %. Stop if either turns the
+  wrong way. Check each bin empty before testing one sample. Stop and
+  re-index by hand after any fault.
+
+  For both mechanisms, check the encoder readings under supervision
+  with an empty mechanism first. The exact checks can stop a run even
+  for a one-degree difference. No physical tolerance is established.
+  The encoder measures shaft rotation. Inspect the linkage and belt
+  for slipping and check the actual end positions separately.
+  The starting angle and full stroke must fit within ±32767°. An out-of-range
+  reading or target ends the run. After checking the resting position by hand,
+  you can set a software zero with `reset_motor_angle` before the sequence.
 - **[Gyro Boy](https://pybricks.com/ev3-micropython/examples/gyro_boy.html).**
   Use the support stand. The sensor lesson logs angular rate, color,
   distance and a command every half second. Red or no echo requests
@@ -65,17 +128,29 @@ The [five lessons](examples/core.py) use these starting assumptions.
   continuous wheel feedback and fast motor updates. Normal lessons wait
   for motor actions to finish before reading sensors again.
 - **[Puppy](https://pybricks.com/ev3-micropython/examples/puppy.html).**
-  The short gestures assume a lying puppy with a raised head. The nod
-  converts five head degrees through the 72-to-1 gearing. No hard-stop
-  homing, speech, or full behavior simulation is attempted.
+  The short gestures assume a sitting puppy with a raised head, as in the last
+  two steps of its guide. The nod converts five head degrees through the
+  72-to-1 gearing. No hard-stop homing, speech, or full behavior simulation
+  is attempted.
 - **[Robot Arm H25](https://pybricks.com/ev3-micropython/examples/robot_arm.html).**
-  Start empty with the gripper open, the base switch pressed and the elbow
-  raised over its white reference. The example samples Left and Right
-  once. Exactly one selection and at least 32% reflection are required.
-  Recheck reflection before each return swivel. The example uses relative
-  moves with 3-to-1 base and 5-to-1 elbow transmission. The threshold,
-  directions and linkage limits still need bench validation. Motor
-  release can allow the arm to drop. Do not rely on it to hold a load.
+  With motor power off, set the empty gripper to the open pose with both
+  crank pin pairs horizontal, set the links level with the yellow rings facing the colour sensor,
+  and turn the base until its pointer presses the switch. Leave slack in
+  the cables and clear the base sweep, the space beneath the lift and the finger pinch areas.
+  Check the motor types against the profile before running the lesson.
+  A high reading alone cannot establish that the links are level. The
+  encoder checks alone cannot distinguish motor sizes. The lesson samples Enter
+  once and requires the switch and at least 32% reflected light. If the reading
+  at level is lower, stop and check the sensor and the reflector on the white beam. Never lift past
+  level to seek a brighter reading or bypass the interlock.
+  It checks all three motors before moving 10° away from the switch. If the switch
+  releases, the base seeks back at 10% speed for at most 0.6 seconds and checks
+  again after braking. Without confirmed contact the cycle ends before the other
+  axes move. The lift then lowers 6°, the empty grip closes partway and opens,
+  and the lift returns to level for another light reading. Completion brakes
+  the motors before release. The lift may settle once released. Keep the gripper
+  empty and hands clear throughout. The directions, clearance, switch travel,
+  reference reading and release behavior still need a supervised bench check.
 
 ## Home · 31313-1
 
@@ -186,7 +261,9 @@ device types with the Puppy profile using the existing two read requests.
 It never launches a program or changes modes. Optional attachments are
 marked with an asterisk. Missing optional devices are allowed. A wrong
 device on an optional port is reported. NXT touch is compatible in a
-touch position. The sorter profile accepts either EV3 motor size.
+touch position. For Color Sorter the profile requires a medium
+feeder and large conveyor. Check the profile against a fresh device scan
+before transfer. The stock individual motor opcode alone accepts either size.
 
 Device types cannot establish orientation, cable swaps between identical
 motors, sensor alignment, gearing or mechanism position. The inspector

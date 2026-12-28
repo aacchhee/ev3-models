@@ -3,6 +3,7 @@
 from hashlib import sha256
 from unittest import TestCase
 
+from classroom_vehicles import VEHICLE_MODELS
 from examples.catalog import DEMOS
 from robot import Robot, brick_lesson, brick_method, command
 
@@ -40,11 +41,14 @@ class RoundTiming(TestCase):
         digest = sha256()
         warned = []
         for name, demo in sorted(DEMOS.items()):
+            if name in VEHICLE_MODELS:
+                continue  # These newer lessons have their own scenario tests.
             lesson = demo.lesson()
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             warned.extend(name for step in lesson.steps() if "Add a wait" in step)
         # Compare every published model lesson, including motor loops, with the reference compiler.
-        self.assertEqual(digest.hexdigest(), "01dd5f84ebd1e8a7f6358fec9ed15adc8b2a94d1f731289e19a9e303db575fd1")
+        # TRACK3R starts the claw open and the hammer level above the motor.
+        self.assertEqual(digest.hexdigest(), "390b2eb9349579ea684d39ec2a990bdf0bde75346050c91e902bbebc5e35f3da")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
         self.assertEqual(warned, ["dinosaur", "droid", "tracker", "web"])

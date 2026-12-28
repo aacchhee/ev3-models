@@ -86,12 +86,12 @@ class Axes(TestCase):
     def test_homing_contact_recheck_timeout_and_missing_switch(self):
         for samples, expected, n in (([100, 100], Result.DONE, 0), ([0, 100, 100], Result.DONE, 1),
                                      ([0, 100, 0], Result.TARGET, 1), ([0]*21, Result.TARGET, 1)):
-            events, status, data = simulate(home(), inputs={4: (16, samples)})
+            events, status, data = simulate(home(), inputs={4: (16, samples)}, motor_types={0: 8})
             self.assertEqual(status[-1], expected)
             self.assertEqual(moves(events), [(8, 10, 400)]*n)
             self.assertEqual(data.complete, expected == Result.DONE)
             self.assertEqual([row[1] for row in data.rows], [0] if expected == Result.DONE else [])
-        events, status, data = simulate(home(), inputs={4: (29, [])})
+        events, status, data = simulate(home(), inputs={4: (29, [])}, motor_types={0: 8})
         self.assertEqual(status[2:], [4, Result.NO_TOUCH])
         self.assertFalse(moves(events))
 

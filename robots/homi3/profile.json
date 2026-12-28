@@ -17,6 +17,7 @@
         "1": "color"
       },
       "optional": "A",
+      "fitted": "A",
       "drive": [
         "B",
         "C"

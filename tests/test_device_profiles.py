@@ -14,6 +14,21 @@ from ev3libs.testing import ACTIVE, IDLE, RUNNING, STOPPED, fake_brick, simulate
 from vm_trace import trace
 
 
+@brick_lesson
+def mixed_motion(robot):
+    """Exercise the mixed-output runner on a synthetic test fixture."""
+    value = robot.distance_mm()
+    robot.log(value)
+    if value > 35:
+        robot.drive(0.1, speed=10)
+        value = robot.distance_mm()
+    if value <= 35:
+        robot.motor("A", degrees=30, speed=10)
+        robot.drive(0.2, speed=-20)
+        robot.motor("A", degrees=30, speed=-10)
+        robot.drive(0.2, speed=-20)
+
+
 class Devices(TestCase):
 
 
@@ -24,7 +39,7 @@ class Devices(TestCase):
             self.assertEqual(status[2:], [4, code])
             self.assertFalse(data.complete)
             self.assertEqual([event for event in events if event[0] in ("step", "sync", "time")], [])
-            self.assertIn(("stop", 0, 7, 0), events)
+            self.assertIn(("stop", 0, 6, 0), events)
 
 
 class MotorSafety(TestCase):
@@ -43,7 +58,7 @@ class MotorSafety(TestCase):
 
     def test_stalled_attachment_releases_entire_group_before_reporting(self):
         for lost, expected in ((None, Result.NO_ROTATION), (16, Result.LOST_MOTOR)):
-            events, status, log = simulate(c.ultrasonic(), inputs={4: (30, [34])},
+            events, status, log = simulate(mixed_motion(), inputs={4: (30, [34])},
                                            motor_types={0: 8}, lost_after_stop=lost,
                                            counts=lambda port, t: 0 if port == 0 else t)
             self.assertEqual(status[2:], [1, expected])
@@ -53,17 +68,17 @@ class MotorSafety(TestCase):
 
 
     def test_single_and_pair_have_separate_type_checks_and_masks(self):
-        events, status, _ = simulate(c.ultrasonic(), inputs={4: (30, [100, 35])}, motor_types={0: 8})
+        events, status, _ = simulate(mixed_motion(), inputs={4: (30, [100, 35])}, motor_types={0: 8})
         self.assertEqual(status[-1], Result.DONE)
         self.assertEqual([e[2] for e in events if e[0] in ("step", "sync", "stop")],
                          [6, 1, 6, 1, 6, 7])
         self.assertIn(("speeds", 0, 0, 0), events)
         for kind, expected in ((126, Result.NO_MOTOR), (8, Result.MIXED)):
-            _, status, _ = simulate(c.ultrasonic(), inputs={4: (30, [100])}, c=kind)
+            _, status, _ = simulate(mixed_motion(), inputs={4: (30, [100])}, c=kind)
             self.assertEqual(status[-1], expected)
 
     def test_motion_permission_and_busy_check_cover_all_ports(self):
-        for robot in (c.brake(), c.jog(), r.scorpion(), c.ultrasonic()):
+        for robot in (c.brake(), c.jog(), r.scorpion(), mixed_motion()):
             brick = fake_brick()
             with self.assertRaises(PermissionError):
                 robot.run_live(brick)
@@ -78,7 +93,7 @@ class MotorSafety(TestCase):
 
     @patch("runner.time.sleep")
     def test_mixed_lesson_uses_same_image_with_mocked_live_runner(self, _):
-        robot = c.ultrasonic()
+        robot = mixed_motion()
         quiet = IDLE + bytes(4)
         _, status, _ = simulate(robot, inputs={4: (30, [35])}, motor_types={0: 8})
         done = RUNNING + bytes([1, 0, 0, *status])

@@ -19,9 +19,7 @@
   "open-frame-drive": "Open-frame Drive",
   "open-rocker": "Open Rocker",
   "paddle-skiff": "Paddle Skiff",
-  "passive-scoop": "Passive Scoop",
   "perimeter-chassis": "Perimeter Chassis",
-  "raised-load-cart": "Raised-load Cart",
   "relay-rover": "Relay Rover",
   "rocking-gorilla": "Rocking Gorilla",
   "rocking-ice-bird": "Rocking Ice Bird",
@@ -44,6 +42,5 @@
   "twin-track-sled-core": "Twin-track Sled, one core set",
   "twin-trail": "Twin Trail",
   "upright-rover": "Upright Rover",
-  "upright-rover-core": "Upright Rover, one core set",
   "volume-meter": "Volume Meter"
 }

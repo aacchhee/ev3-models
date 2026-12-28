@@ -4,37 +4,217 @@ Command methods record bounded motor actions. Put all decisions that use
 live inputs inside the student's @brick_lesson function.
 """
 
+from contextlib import contextmanager
+from types import MappingProxyType
+
 from builders import BUILDERS
+from classroom_vehicles import VEHICLE_MODELS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
+from examples.checked_motors import CheckedMotors
 from fllcasts import FLL_MODELS
+from logic import Assign, Block, Compare, Expr, Log, Marker
 from model_base import BASE, KINDS, Mechanism, Model, travel
+from motion import Drive
 from robot import Robot, command
 from robotsquare import BONUS_MODELS
 from vehicle import TwoWheelVehicle
 
 
-class DrivingBase(TwoWheelVehicle):
-    """Robot Educator with optional motor A and sensors 1 through 4."""
+# Logical connections printed in the three LEGO Education manuals. Remap the
+# named roles once at setup. The compiler then translates all actions and reads.
+EDUCATOR = MappingProxyType(dict(left="B", right="C", lift="A", touch=1, gyro=2, color=3, ultrasonic=4))
+SORTER = MappingProxyType(dict(feeder="A", conveyor="D", index=1, color=3))
+GYRO_BOY = MappingProxyType(dict(left="D", right="A", arms="C", color=1, gyro=2, support=3, ultrasonic=4))
+ARM_GRIP, ARM_LIFT, ARM_BASE = "A", "B", "C"
+ARM_BASE_SWITCH, ARM_ELBOW_REFERENCE = 1, 3
+ARM_WIRING = {ARM_GRIP: "medium", ARM_LIFT: "large", ARM_BASE: "large",
+              str(ARM_BASE_SWITCH): "touch", str(ARM_ELBOW_REFERENCE): "color"}
 
-    def __init__(self, *, wheel_diameter=0.0555, track_width=0.104):
-        super().__init__("BC", wheel_diameter=wheel_diameter, track_width=track_width)
+
+class _EducationMotors:
+    def _angle_label(self, port):
+        return getattr(self, "connections", {}).get(port, port)
+
+    def _remember_angle(self, port, name, reach):
+        self._record(Assign(name, self._motor_angle(port), f"Remember motor {self._angle_label(port)} angle"))
+        # Check the highest planned reading before either motor moves.
+        # The lesson VM faults if the sum leaves its signed integer range.
+        start = Expr("var", name)
+        end = Expr("+", args=(start, reach))
+        self._record(Assign("axis.endpoint", end, f"Check motor {self._angle_label(port)} range"))
+        return start
+
+    def _check_angle(self, port, start, offset):
+        travelled = Expr("-", args=(self._motor_angle(port), start))
+        error = Expr("abs", args=(Expr("-", args=(travelled, offset)),))
+        valid = Expr("-", args=(Expr("int", 1), Expr("min", args=(Expr("int", 1), error))))
+        self._record(Assign("goal.result", valid, f"Check motor {self._angle_label(port)} travel"))
+        self._require_target()
+
+    def compile_with_ports(self):
+        """Tighten the compiler's generic EV3 output checks to the fitted sizes."""
+        image, ports = super().compile_with_ports()
+        mapping = getattr(self, "connections", {})
+        for role, size in self.motor_sizes.items():
+            logical = self.roles[role]
+            socket = mapping.get(logical) if mapping else logical
+            if socket in ports.devices:
+                ports.devices[socket] = KINDS[size]
+        return image, ports
+
+
+class DrivingBase(_EducationMotors, TwoWheelVehicle):
+    """Robot Educator with a choice of lift or sensor modules."""
+    roles = EDUCATOR
+    motor_sizes = {"left": "large", "right": "large", "lift": "medium"}
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("set the forks level by hand with power off")
+
+    def __init__(self, *, wheel_diameter=0.056, track_width=0.120):
+        super().__init__(self.roles["left"] + self.roles["right"],
+                         wheel_diameter=wheel_diameter, track_width=track_width)
+
+    def _accessory(self, position):
+        # The legacy port map lists alternatives. A single program must
+        # still be buildable, including commands in separate branches.
+        if getattr(self, "_front", position) != position:
+            raise ValueError("remove front sensors before fitting the lift")
+        self._front = position
+
+    def _sensor_port(self, method, port, default):
+        if method not in ("angle", "gyro_rate"):
+            self._accessory("sensors")
+        return super()._sensor_port(method, port, default)
+
+    def _encoder_port(self, port):
+        if port == self.roles["lift"]:
+            self._accessory("lift")
+        return super()._encoder_port(port)
+
+    def _wait_for(self, *args, **kwargs):
+        self._accessory("sensors")
+        return super()._wait_for(*args, **kwargs)
+
+    def _record(self, action):
+        if isinstance(action, Drive):
+            lift = self.roles["lift"]
+            socket = getattr(self, "connections", {lift: lift}).get(lift)
+            if socket and self._output(socket) in action.ports:
+                self._accessory("lift")
+        super()._record(action)
 
     @command
-    def lift(self, degrees=90):
-        self.motor("A", degrees=travel(degrees, 90), speed=15 if degrees > 0 else -15)
+    def lift(self, degrees=45):
+        """From level, lift through 1 to 45 degrees, pause and return to level."""
+        if type(degrees) is not int or not 1 <= degrees <= 45:
+            raise ValueError("lift from level by 1 to 45 whole degrees")
+        port = self.roles["lift"]
+        start = self._remember_angle(port, "lift.start", Expr("int", degrees))
+        self.motor(port, degrees=degrees, speed=15)
+        self._check_angle(port, start, Expr("int", degrees))
+        self.wait(0.3)
+        self._check_angle(port, start, Expr("int", degrees))
+        self.motor(port, degrees=degrees, speed=-15)
+        self._check_angle(port, start, Expr("int", 0))
 
 
-class ColorSorter(Mechanism):
+class ColorSorter(_EducationMotors, Mechanism):
+    roles = SORTER
+    motor_sizes = {"feeder": "medium", "conveyor": "large"}
+
+    def home_motor(self, *args, **kwargs):
+        raise ValueError("index the conveyor by hand at the first switch click")
+
+    # Approximate shaft angles from first switch contact. Check the empty
+    # carriage and feeder manually before using a sample.
+    bin_angles = (18, 162, 306, 450)
+
+    def _check_index(self, expected):
+        # Emit a fresh test on the brick. A mismatch terminates this run,
+        # including any later commands, without trying to find the switch.
+        socket = self._sensor_port("pressed", self.roles["index"], self.roles["index"])
+        closed = Expr("pressed", socket - 1)
+        valid = closed if expected else Expr("-", args=(Expr("int", 1), closed))
+        label = "Check first click" if expected else "Check switch released"
+        self._record(Assign("goal.result", valid, label))
+        self._require_target()
+
     @command
     def sort_bin(self, number):
         """From a manually indexed belt and feeder, deposit one piece and return."""
         if type(number) is not int or number not in (1, 2, 3, 4):
             raise ValueError("choose bin 1 to 4")
-        position = (10, 132, 360, 530)[number - 1]
-        self.motor("D", degrees=position, speed=20)
-        self.motor("A", degrees=180, speed=20)
-        self.motor("A", degrees=180, speed=-20)
-        self.motor("D", degrees=position, speed=-20)
+        position = self.bin_angles[number - 1]
+        self._sort(Expr("int", position), position // 18 + 2)
+
+    @contextmanager
+    def _unless(self, value, op, warning):
+        """Show a warning on failure, nesting the following actions in the else arm."""
+        step = len(self._actions) + 1
+        condition = Compare(value, op, Expr("int", 0))
+        self._record(Block("if", f"if {value} {op} 0", condition, has_else=True))
+        self.show(warning)
+        self._record(Marker("else", step))
+        yield
+        self._record(Marker("end", step))
+
+    @command
+    def sort_if_home(self):
+        """Scan once, wait for loading and confirmation, then recheck before travel."""
+        index, color = self.roles["index"], self.roles["color"]
+        home, shade, slot = (Expr("var", "sort." + key) for key in ("home", "shade", "slot"))
+        switch = Expr("pressed", self._sensor_port("pressed", index, index) - 1)
+        sample = Expr("color", self._sensor_port("color", color, color) - 1)
+        selection = Expr("lookup", (0, 0, 1, 2, 3, 4, 0, 0), (shade,))
+        self._record(Assign(home.value, switch, "Check belt home"))
+        self._record(Assign(shade.value, sample, "Scan one sample"))
+        self._record(Assign(slot.value, selection, "Choose a bin"))
+        self._record(Log((home.value, shade.value, slot.value)))
+        enter = Expr("button", 2)
+        with (self._unless(home, "==", "Check belt home"),
+              self._unless(slot, "==", "Unknown piece"),
+              self._unless(enter, "!=", "Release Enter")):
+            self.show("Load. Clear. Hold", slot)
+            self.wait(8)
+            with self._unless(enter, "==", "Sort cancelled"):
+                # One shared motion plan keeps all four guarded paths within
+                # the brick lesson action limit. Never rescan the empty sensor.
+                angles = Expr("lookup", (0, *self.bin_angles), (slot,))
+                self._sort(angles, max(self.bin_angles) // 18 + 2)
+                self.show("Home. Check cup", slot)
+
+    def _sort(self, position, limit):
+        self._check_index(True)
+        feeder, belt = self.roles["feeder"], self.roles["conveyor"]
+        start = self._remember_angle(belt, "belt.start", position)
+        feeder_start = self._remember_angle(feeder, "feeder.start", Expr("int", 180))
+        self.motor(belt, degrees=position, speed=20)
+        self._check_angle(belt, start, position)
+        self._check_index(False)
+        self._check_angle(feeder, feeder_start, Expr("int", 0))
+        self.motor(feeder, degrees=180, speed=20)
+        self._check_angle(feeder, feeder_start, Expr("int", 180))
+        self.motor(feeder, degrees=180, speed=-20)
+        self._check_angle(feeder, feeder_start, Expr("int", 0))
+
+        # Check against the original angle, so errors cannot accumulate
+        # across the 18° steps and final three 6° steps.
+        self._check_angle(belt, start, position)
+        remaining = Expr("var", "belt.remaining")
+        self._record(Assign(remaining.value, position, "Return angle left"))
+        loop = len(self._actions) + 1
+        self._record(Block("while", "Return in checked steps",
+                           Compare(remaining, ">", Expr("int", 0)), limit=limit))
+        self._check_index(False)
+        gap = Expr("-", args=(remaining, Expr("int", 18)))
+        stride = Expr("min", args=(Expr("int", 18), Expr("max", args=(Expr("int", 6), gap))))
+        self.motor(belt, degrees=stride, speed=-10)
+        decrement = Expr("-", args=(remaining, stride))
+        self._record(Assign(remaining.value, decrement, "Subtract checked return angle"))
+        self._check_angle(belt, start, remaining)
+        self._finish_loop(loop)
+        self._check_index(True)
 
 
 class Puppy(Robot):
@@ -43,7 +223,7 @@ class Puppy(Robot):
 
     @command
     def stretch(self):
-        """Start lying down. Raise both legs a little and return."""
+        """Start sitting. Raise both legs a little and return."""
         self.drive(degrees=25, speed=-15)
         self.wait(0.3)
         self.drive(degrees=25, speed=15)
@@ -55,31 +235,95 @@ class Puppy(Robot):
         self.motor("C", degrees=360, speed=-20)
 
 
-class RobotArmH25(Mechanism):
+class RobotArmH25(CheckedMotors, Mechanism):
+    _motor_families = tuple((port, family) for port, family in ARM_WIRING.items() if port in "ABCD")
+
+    def _sensor_port(self, method, port, default=None):
+        if method == "pressed":
+            default = ARM_BASE_SWITCH
+        elif method in ("reflection", "color", "rgb"):
+            default = ARM_ELBOW_REFERENCE
+        return super()._sensor_port(method, port, default)
+
+    @command
+    def index_arm(self):
+        """Read all three encoders at the manually set open, level and home pose."""
+        self.reset_motor_angle(ARM_GRIP)
+        self.reset_motor_angle(ARM_LIFT)
+        self.reset_motor_angle(ARM_BASE)
+
     @command
     def swivel(self, degrees):
-        """Positive is away from the base switch. The gear ratio is 3 to 1."""
-        self.motor("C", degrees=3 * travel(degrees, 160), speed=-15 if degrees > 0 else 15)
+        """Positive moves away from home. Limit each jog to 30 joint degrees.
+
+        Start at the switch. Track the angle between calls, staying within
+        0 to 30 degrees from home. The per-call check cannot track travel.
+        """
+        self.motor(ARM_BASE, degrees=3 * travel(degrees, 30), speed=-10 if degrees > 0 else 10)
+
+    @command
+    def home_base(self):
+        """From just clear of the switch, seek toward it and confirm contact."""
+        self.home_motor(ARM_BASE, touch=ARM_BASE_SWITCH, speed=10, timeout=0.6)
 
     @command
     def elbow(self, degrees):
-        """Positive lifts the arm. The gear ratio is 5 to 1."""
-        self.motor("B", degrees=5 * travel(degrees, 40), speed=-15 if degrees > 0 else 15)
+        """Positive lifts. Limit each jog to 10 joint degrees.
+
+        Set level first. Track the angle between calls, staying between level
+        and 10 degrees below it. The per-call check cannot track travel.
+        """
+        self.motor(ARM_LIFT, degrees=5 * travel(degrees, 10), speed=-10 if degrees > 0 else 10)
+
+    @command
+    def empty_stroke(self, degrees=6):
+        """Start level. Lower first, then return without lifting above the reference."""
+        if type(degrees) is not int or not 1 <= degrees <= 10:
+            raise ValueError("lower the arm by 1 to 10 whole degrees")
+        self.index_arm()
+        self.elbow(-degrees)
+        self.grasp()
+        self.open_grip()
+        self.elbow(degrees)
 
     @command
     def grasp(self):
-        self.motor("A", degrees=90, speed=15)
+        """From the aligned open pose, close the empty fingers by 35 motor degrees."""
+        self.motor(ARM_GRIP, degrees=35, speed=10)
 
     @command
     def open_grip(self):
-        self.motor("A", degrees=90, speed=-15)
+        """Undo one grasp stroke."""
+        self.motor(ARM_GRIP, degrees=35, speed=-10)
 
 
 class GyroBoy(Mechanism):
     """Sensor and decision exercises only. The balance model runs on the PC."""
+    roles = GYRO_BOY
+
+    def _sensor_port(self, method, port, default):
+        # The unconfigured lesson also uses the colour sensor on the right arm.
+        if port is None and method in ("color", "rgb", "reflection"):
+            return self.roles["color"]
+        if port is None and method == "pressed":
+            return self.roles["support"]
+        return super()._sensor_port(method, port, default)
+
+    @command
+    def wait_for_touch(self, port=None, *, timeout=5):
+        super().wait_for_touch(self.roles["support"] if port is None else port, timeout=timeout)
+
+    @command
+    def wait_for_reflection(self, port=None, *, below, timeout=5):
+        super().wait_for_reflection(self.roles["color"] if port is None else port,
+                                    below=below, timeout=timeout)
 
     def motor(self, *args, **kwargs):
         raise ValueError("Gyro Boy is a sensing and simulation exercise")
+
+    @command
+    def stop_all(self):
+        raise ValueError("Gyro Boy leaves all outputs idle")
 
     @command
     def obstacle(self):
@@ -88,6 +332,8 @@ class GyroBoy(Mechanism):
 
 
 class Track3r(Robot):
+    tool_motor = "A"
+
     @command
     def engage(self):
         self.led("orange")
@@ -99,11 +345,6 @@ class Track3r(Robot):
     @command
     def held(self):
         self.wait(0.1)
-
-    @command
-    def hammer(self):
-        self.motor("A", degrees=45, speed=20)
-        self.motor("A", degrees=45, speed=-20)
 
 
 class Gripp3r(Robot):
@@ -156,6 +397,18 @@ class Spik3r(Mechanism):
 
 
 TRACKS = {"A": "medium", **BASE, "4": "infrared"}
+
+
+def _tracked_build(robot, lesson, title):
+    wiring = TRACKS.copy()
+    roles = dict(tool_motor=robot.tool_motor, left_motor="B", right_motor="C", infrared="4")
+    optional = robot.tool_motor if robot is Track3r else ""
+    if lesson == "spinner":
+        # Mission 5 adds the colour sensor to the four-blade spinner.
+        roles["color"] = optional = "3"
+        wiring[optional] = "color"
+    return Model(31313, title, robot, lesson, wiring, optional, roles)
+
 LEGS = {"A": "large", "C": "medium", "D": "large"}
 BODY = {"A": "medium", "B": "large", "D": "large", "4": "infrared"}
 
@@ -164,13 +417,12 @@ STANDARD_MODELS = {
                           {"A": "medium", **BASE, "1": "touch", "2": "gyro",
                            "3": "color", "4": "ultrasonic"}, "A1234"),
     "color-sorter": Model(45544, "Color Sorter", ColorSorter, "color-sorter",
-                          {"A": "motor", "D": "motor", "1": "touch", "3": "color"}),
+                          {"A": "medium", "D": "large", "1": "touch", "3": "color"}),
     "gyro-boy": Model(45544, "Gyro Boy", GyroBoy, "gyro-boy",
-                      {**LEGS, "1": "color", "2": "gyro", "4": "ultrasonic"}),
+                      {**LEGS, "1": "color", "2": "gyro", "3": "touch", "4": "ultrasonic"}),
     "puppy": Model(45544, "Puppy", Puppy, "puppy", {**LEGS, "1": "touch", "4": "color"}),
-    "robot-arm": Model(45544, "Robot Arm H25", RobotArmH25, "robot-arm",
-                       {"A": "medium", **BASE, "1": "touch", "3": "color"}),
-    "track3r": Model(31313, "TRACK3R", Track3r, "tracker", TRACKS, "A"),
+    "robot-arm": Model(45544, "Robot Arm H25", RobotArmH25, "robot-arm", ARM_WIRING),
+    "track3r": _tracked_build(Track3r, "tracker", "TRACK3R"),
     "gripp3r": Model(31313, "GRIPP3R", Gripp3r, "gripper", {**TRACKS, "1": "touch"}),
     "ev3rstorm": Model(31313, "EV3RSTORM", Ev3rstorm, "storm",
                        {**TRACKS, "1": "touch", "3": "color"}),
@@ -181,39 +433,42 @@ STANDARD_MODELS = {
 
 class Hammer(Track3r):
     @command
+    def hammer(self):
+        """Swing from the level parked position and return before polling again."""
+        self.motor(self.tool_motor, degrees=175, speed=15)
+        self.motor(self.tool_motor, degrees=175, speed=-15)
+
+    @command
     def engage(self):
         self.hammer()
 
 
-class _OtherAttachment(Track3r):
-    def hammer(self):
-        raise ValueError("fit the hammer attachment for this command")
-
-
-class BallArm(_OtherAttachment):
+class BallArm(Track3r):
     @command
     def engage(self):
-        self.motor("A", rotations=3, speed=25)
+        self.motor(self.tool_motor, rotations=3, speed=25)
 
 
-class Claw(_OtherAttachment):
+class Claw(Track3r):
+    """Start in the open position shown in the guide. One stroke per beacon cycle."""
+
     @command
     def engage(self):
-        self.motor("A", degrees=75, speed=-20)
+        self.motor(self.tool_motor, degrees=10, speed=20)
 
     @command
     def release(self):
-        self.motor("A", degrees=75, speed=20)
+        self.motor(self.tool_motor, degrees=10, speed=-20)
 
 
-class Spinner(_OtherAttachment):
+class Spinner(Track3r):
     @command
     def engage(self):
         self.held()
 
     @command
     def held(self):
-        self.motor("A", seconds=0.2, speed=15)
+        self.motor(self.tool_motor, seconds=0.2, speed=15)
 
 
 class Explor3r(Robot):
@@ -250,15 +505,15 @@ EXAMPLE_PROFILES = {
     "balanc3r-remote": Model("EV3", "BALANC3R remote", Balanc3r, "balance-remote",
                               EXAMPLE_MODELS["balanc3r"].wiring),
     "mindcub3r-white": Model("EV3", "MINDCUB3R white", MindCub3r, "white", {"3": "color"}),
-    **{f"track3r-{key}": Model(31313, f"TRACK3R {key}", cls, key, TRACKS)
+    **{f"track3r-{key}": _tracked_build(cls, key, f"TRACK3R {key}")
        for key, cls in (("ball", BallArm), ("claw", Claw), ("hammer", Hammer), ("spinner", Spinner))},
 }
 
 
 MODELS = {**EXAMPLE_MODELS, **STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS,
-          **BUILDERS}
+          **BUILDERS, **VEHICLE_MODELS}
 PROFILES = {**EXAMPLE_PROFILES, **STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS,
-            **BUILDERS}
+            **BUILDERS, **VEHICLE_MODELS}
 
 
 def robot_for(name, **settings):

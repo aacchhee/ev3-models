@@ -3,10 +3,13 @@
 from dataclasses import dataclass
 from typing import Callable
 
+from classroom_vehicles import VEHICLES
 from examples import classroom as c, community, control, core, cube, interface as ui, robots as r
 from examples import ev3lessons as el
 from examples import builders, fllcasts
 from examples import robotsquare as sq
+from examples.encoder_samples import sorter_travel
+from models import ARM_BASE_SWITCH, ARM_ELBOW_REFERENCE
 from robot import Robot
 
 
@@ -17,6 +20,7 @@ class Demo:
     description: str
     inputs: dict | None = None
     buttons: tuple = ()
+    encoder_travel: tuple[tuple[int, str, int], ...] = ()
 
 
 # Remote codes run through movement, idle, a held beacon, its release and a spin.
@@ -50,6 +54,9 @@ def balance_inputs(keys):
 
 
 DEMOS = {
+    **{module.MODEL.lesson: Demo(community.rover_lesson(module.MODEL.lesson, module.example),
+                                str(module.MODEL.kit), module.DESCRIPTION, module.INPUTS)
+       for module in VEHICLES},
     **dict(builders.cases(Demo)),
     **dict(fllcasts.cases(Demo)),
     "rac3r": Demo(sq.rac3r, BONUS, "Steer on A and recenter after travel", ir((1,))),
@@ -76,7 +83,8 @@ DEMOS = {
     "discovery-dual": Demo(community.discovery_dual, DISCOVERY, "Core base with two color sensors",
                            stripe()),
     "droidbot-2": Demo(el.droidbot_2, EV3L, "Compare the two stripe edges", stripe()),
-    "cor3": Demo(el.cor3, EV3L, "Move, dip the tool and reverse", buttons=(2,)),
+    "cor3": Demo(el.cor3, EV3L, "Check the bumper, roll, dip and return",
+                 {1: (16, (0, 0)), 4: (29, (44,))}, (2,)),
     "droidbot-jr": Demo(el.droidbot_jr, EV3L, "Reverse and stop for a nearby object", ir((70, 50, 25))),
     "homi3": Demo(el.homi3, EV3L, "Follow an edge using port 1", {1: (29, (45, 30, 10, 50, 80))}),
     "endeavour": Demo(el.endeavour, EV3L, "Stop on range or bumper",
@@ -111,22 +119,24 @@ DEMOS = {
     "east3r-bunny": Demo(el.east3r_bunny, EV3L, "Twitch and flex on Enter", buttons=(2,)),
     "driving-base": Demo(core.driving_base, "45544", "Drive 20 cm, turn left, drive 10 cm"),
     "color-sorter": Demo(core.color_sorter, "45544", "Route a yellow piece and check the belt",
-                         {1: (16, (100, 100)), 3: (29, (4,))}, (2,)),
+                         {1: (16, (100,) * 2 + (0,) * 20 + (100,)), 3: (29, (4,))}, (0, 2),
+                         encoder_travel=sorter_travel(306)),
     "gyro-boy": Demo(core.gyro_boy, "45544", "Sensor decisions and PC-only balancing",
                      {1: (29, (5, 3, 3, 4, 2, 6, 3, 3, 3, 5, 5, 0)),
                       2: (32, (0, 3, 2, -2, -3, 0, 1, 1, -1, 0, 0, 0)),
                       4: (30, (500, 400, 310, 300, 300, 280, 250, 249, 200, 120, 400, 2550))}),
     "puppy": Demo(core.puppy, "45544", "React to a pat and a colored treat",
                   {1: (16, TOUCH), 4: (29, (0, 0, 0, 0, 5, 5, 0, 0, 0, 0))}),
-    "robot-arm": Demo(core.robot_arm, "45544", "Pick from the right and return by the center",
-                      {1: (16, (100, 100)), 3: (29, (50, 50, 50))}, (0, 4)),
+    "robot-arm": Demo(core.robot_arm, "45544", "Check the base switch and move the empty arm once",
+                      {ARM_BASE_SWITCH: (16, (100, 0, 0, 100, 100)),
+                       ARM_ELBOW_REFERENCE: (29, (50, 50))}, (2,)),
     "hammer": Demo(r.hammer, "31313", "TRACK3R hammer on the beacon edge", ir()),
     "color": Demo(c.color, ED + "color.py", "Identify colors on the LCD", {3: (29, (1, 5, 3, 6))}),
     "square": Demo(c.square, ED + "square.py", "Timed sides and measured turns"),
     "gyro-square": Demo(c.square_gyro, ED + "square-gyro.py", "Turn until the gyro changes by 90 degrees",
                         {2: (32, tuple(-90*i - d for i in range(4) for d in (0, 40, 90)))}),
     "touch": Demo(c.touch, ED + "touch.py", "Back away from a bumper hit", {1: (16, (0, 0, 100))}),
-    "ultrasonic": Demo(c.ultrasonic, ED + "ultrasonic.py", "Retrieve a block with motor A",
+    "ultrasonic": Demo(c.ultrasonic, ED + "ultrasonic.py", "Approach a block with the front range sensor",
                        {4: (30, (180, 75, 36, 35))}),
     "distance-motor": Demo(c.distance_motor, "platform/brickpi3-motor-and-sensor.py",
                            "Select motor direction at 500 mm", {1: (30, (501, 500, 499, 70, 740, 2550))}),

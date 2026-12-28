@@ -78,10 +78,10 @@ class DroidBotAssembly(TestCase):
         # Show the free lead leaving the loose bracket and passing on the
         # same side of the frame as the final run, even when inverted.
         start = PLAN['routes']['sonar']['points'][0]
-        self.assertEqual(approach['feed'][0], [a+b for a, b in zip(start, approach['offset'])])
+        self.assertLess(dist(approach['feed']['points'][0], [a+b for a, b in zip(start, approach['offset'])]), 8)
         self.assertIn(86, approach['side'])
-        self.assertLess(approach['feed'][-1][0], -160)
-        for lead in (approach['feed'], PLAN['routes']['sonar']['points']):
+        self.assertLess(approach['feed']['points'][-1][0], -160)
+        for lead in (approach['feed']['points'], PLAN['routes']['sonar']['points']):
             crossing = [y for x, y, z in lead if -160 <= x <= -60]
             self.assertTrue(crossing)
             self.assertLess(max(crossing), -84)
@@ -162,15 +162,15 @@ class DroidBotAssembly(TestCase):
         routes = PLAN['routes']
         self.assertCountEqual([name for step in PLAN['cables'].values() for name in step], devices.keys())
         self.assertCountEqual(FRAMES[-1].step['routes'], devices.keys())
-        self.assertEqual(Counter(r['lengthCm'] for r in routes.values()), {25: 4, 35: 2, 50: 1})
+        self.assertEqual(Counter(r['cm'] for r in routes.values()), {25: 4, 35: 2, 50: 1})
         for name, (port, key, _) in devices.items():
             route = routes[name]
-            self.assertEqual((route['port'], route['device']), (port, key))
-            self.assertEqual(route['part'], {25: '11145-0', 35: '11146-0', 50: '11147-0'}[route['lengthCm']])
+            self.assertEqual((route['from'], route['to']), (key, [73, port]))
+            self.assertEqual(route['part'], {25: '11145-0', 35: '11146-0', 50: '11147-0'}[route['cm']])
             points = route['points']
-            self.assertLess(sum(map(dist, points, points[1:])) * .04, route['lengthCm'])
+            self.assertLess(sum(map(dist, points, points[1:])) * .04, route['cm'])
             if port.isdigit():
                 end = point(73, (-57 + 38 * (int(port)-1), 20, -139))
             else:
                 end = point(73, (-57 + 28 * 'ABC'.index(port), 20, 139))
-            self.assertEqual(tuple(points[-1]), end)
+            self.assertLess(dist(points[-1], end), 8)

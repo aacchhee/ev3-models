@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+import re
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -33,7 +34,9 @@ class Guides(unittest.TestCase):
         self.assertEqual(len(external), 143)
         self.assertTrue(public.isdisjoint(r["id"] for r in external))
         self.assertEqual(public | {r["id"] for r in external}, {r["id"] for r in rows})
-        self.assertEqual(len({r["id"] for r in rows}), 196)
+        originals = {r["id"] for r in rows if r["kind"] == "ownModel"}
+        self.assertEqual(originals, {r["id"] for r in catalogue() if r["group"] == "Brick Studio"})
+        self.assertEqual(len({r["id"] for r in rows} - originals), 196)
 
     def test_partial_public_picture_sequence_cannot_replace_local_work(self):
         self.assertEqual(sum(map(len, sequences().values())), 54)
@@ -93,3 +96,29 @@ class Guides(unittest.TestCase):
                     for part in step["parts"].split():
                         self.assertRegex(part, r"^[0-9a-z]+-[0-9]+:[1-9][0-9]*$")
                         self.assertGreater((HERE / "own" / "parts" / (part.split(":")[0] + ".webp")).stat().st_size, 0)
+
+    def test_each_part_of_a_guide_lists_the_ports_its_captions_plug_in(self):
+        for record in sorted((HERE.parents[1] / "robots").glob("*/robot.json")):
+            spec = json.loads(record.read_text(encoding="utf-8"))
+            if "partPorts" not in spec:
+                continue
+            model = json.loads((record.parent / "guide" / "model.json").read_text(encoding="utf-8"))
+            parts = ["base", *model["modules"]]
+            self.assertEqual(set(spec["partPorts"]), set(parts), record.parent.name)
+            # A step belongs to the base, or to the part that its "optional" number names. A section after
+            # the last part, such as Change the batteries, belongs to the base again.
+            named = {part: set() for part in parts}
+            for step in model["steps"]:
+                optional = step.get("optional", 0)
+                named[parts[optional if optional < len(parts) else 0]].update(re.findall(
+                    r"\b(?:into|to) port ([A-D1-4])\b", step["text"][0]))
+            self.assertTrue(named["base"], record.parent.name)
+            for part in parts:
+                with self.subTest(guide=record.parent.name, part=part):
+                    used = set(spec["partPorts"][part])
+                    optional = set(spec.get("partOptional", {}).get(part, ""))
+                    self.assertLessEqual(used, set(model["ports"]))
+                    self.assertLessEqual(optional, used)
+                    # A part that plugs something in sits on the base and shares its ports.
+                    # One with no cable stands apart and has none.
+                    self.assertEqual(used - optional, named["base"] | named[part] if named[part] else set())
