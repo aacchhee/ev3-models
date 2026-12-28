@@ -144,7 +144,7 @@ wytch3:
 droidbot-jr:
   - ["The big handle makes it easy to carry.","Det store håndtaket gjør den lett å bære.","За большую ручку его удобно носить.","Am großen Griff trägst du ihn ganz leicht."]
   - ["The colour sensor sits underneath and reads the floor, such as a line to follow.","Fargesensoren sitter på undersiden og leser gulvet, for eksempel en linje å følge.","Датчик цвета стоит снизу и смотрит на пол, например на линию, по которой можно ехать.","Der Farbsensor sitzt unten und liest den Boden, zum Beispiel eine Linie, der er folgt."]
-  - ["An infrared sensor listens to the remote control.","En infrarød sensor lytter til fjernkontrollen.","Инфракрасный датчик принимает команды с пульта.","Ein Infrarotsensor hört auf die Fernbedienung."]
+  - ["The infrared sensor at the back measures how close an obstacle is.","Infrarødsensoren bak måler hvor nær en hindring er.","Инфракрасный датчик сзади измеряет, насколько близко препятствие.","Der Infrarotsensor hinten misst, wie nah ein Hindernis ist."]
 upright-rover-core:
   - ["The EV3 stands upright, so its screen faces forward.","EV3-klossen står på høykant, så skjermen vender forover.","Блок EV3 стоит вертикально, поэтому экран смотрит вперёд.","Der EV3 steht hochkant, darum zeigt sein Bildschirm nach vorn."]
   - ["The ultrasonic sensor in the short nose measures the distance straight ahead.","Ultralydsensoren i den korte nesen måler avstanden rett fram.","Ультразвуковой датчик на коротком носу измеряет расстояние прямо перед роботом.","Der Ultraschallsensor in der kurzen Nase misst den Abstand geradeaus."]
