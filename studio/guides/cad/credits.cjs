@@ -51,6 +51,12 @@ function fields(file){
     Description:'Static reconstruction with parts from LDraw.org.',
     'LDraw terms':'https://library.ldraw.org/documentation/licenses-and-legal/legal-information'
   };
+  if(name.startsWith('puppy-')) return {
+    Copyright:'Original design by LEGO. Redrawn by Brick Studio.',
+    Source:'https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us',
+    Description:'Static reconstruction with parts from LDraw.org.',
+    'LDraw terms':'https://library.ldraw.org/documentation/licenses-and-legal/legal-information'
+  };
   if(name.startsWith('track3r-')) return {
     Copyright:'TRACK3R model by Philippe Hurbain [Philo]. Redrawn by Brick Studio.',
     License:'https://creativecommons.org/licenses/by/2.0/',

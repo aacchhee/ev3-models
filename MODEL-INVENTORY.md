@@ -71,7 +71,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Perimeter Chassis](robots/perimeter-chassis) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-741/model.ldr) |
 | [PLOTT3R](robots/plott3r) | Illustrated | [LDraw](cad/bonus/geometry/models/plott3r/model.ldr) |
 | [Porter Robot](robots/porter) | Illustrated | [LDraw](cad/classroom/geometry/models/porter/model.ldr) |
-| [Puppy](robots/puppy) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/puppy/model.ldr) |
+| [Puppy](robots/puppy) | Illustrated | [LDraw](cad/rovers/geometry/models/puppy/model.ldr) |
 | [Quadcopter](robots/quadcopter) | Illustrated | [LDraw](cad/classroom/geometry/models/quadcopter/model.ldr) |
 | [R3PTAR](robots/r3ptar) | Red · incomplete steps | [LDraw](cad/rovers/geometry/models/r3ptar/model.ldr) |
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
