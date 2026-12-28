@@ -6747,7 +6747,7 @@
 ## 138 · Наклонный блок EV3
 
 1. Выключите EV3 и снимите крышку батарейного отсека.
-2. Вставьте аккумулятор и защёлкните его.
+2. Зацепите аккумулятор за край отсека и нажмите до щелчка.
 3. Или вставьте шесть батареек AA и закройте крышку.
 
 :::
@@ -9962,9 +9962,9 @@
 
 ## 203 · Change the batteries
 
-1. Follow these steps only to change AA batteries.
-2. Charge the rechargeable battery in the finished robot. For the plug, push cables 2 and 3 aside and unclip the hanging tread link if needed.
-3. Switch off the EV3. Unplug A, C, D, 2 and 3 from it.
+1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
+2. Switch off the EV3.
+3. Unplug A, C, D, 2 and 3 from it.
 
 :::
 
@@ -9972,9 +9972,9 @@
 
 ## 203 · Bytt batterier
 
-1. Følg disse trinnene bare når du skal bytte AA-batterier.
-2. Det oppladbare batteriet lader du i den ferdige roboten. Skyv kablene 2 og 3 til side for pluggen, og klikk av belteleddet som henger ned, hvis det er i veien.
-3. Slå av EV3. Trekk ut A, C, D, 2 og 3 fra EV3.
+1. Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.
+2. Slå av EV3.
+3. Trekk ut A, C, D, 2 og 3 fra EV3.
 
 :::
 
@@ -9982,9 +9982,9 @@
 
 ## 203 · Замена батареек
 
-1. Эти шаги нужны только для замены батареек AA.
-2. Аккумулятор заряжайте прямо в готовом роботе. Чтобы вставить штекер, отведите кабели 2 и 3 в стороны и при необходимости снимите висящее звено гусеницы.
-3. Выключите EV3. Отсоедините от него A, C, D, 2 и 3.
+1. Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.
+2. Выключите EV3.
+3. Отсоедините от него A, C, D, 2 и 3.
 
 :::
 
@@ -9992,9 +9992,9 @@
 
 ## 203 · Batterien wechseln
 
-1. Folge diesen Schritten nur, um AA-Batterien zu wechseln.
-2. Lade den Akku im fertigen Roboter. Schiebe für den Stecker die Kabel 2 und 3 zur Seite und klipse das hängende Kettenglied ab, falls es stört.
-3. Schalte den EV3 aus. Ziehe A, C, D, 2 und 3 vom EV3 ab.
+1. Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.
+2. Schalte den EV3 aus.
+3. Ziehe A, C, D, 2 und 3 vom EV3 ab.
 
 :::
 
@@ -10116,6 +10116,7 @@
 
 1. Slide the EV3 off its two pins, towards the robot’s left.
 2. Bring cables 1 and 4 along without pulling on them.
+3. Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.
 
 :::
 
@@ -10125,6 +10126,7 @@
 
 1. Skyv EV3 av de to pinnene, mot venstre side av roboten.
 2. La kablene 1 og 4 følge med uten å stramme dem.
+3. Legg EV3 med skjermen ned foran roboten, med portene 1 til 4 mot roboten.
 
 :::
 
@@ -10134,6 +10136,7 @@
 
 1. Сдвиньте EV3 с двух штифтов к левой стороне робота.
 2. Кабели 1 и 4 перемещайте вместе с ним, не натягивая.
+3. Положите EV3 экраном вниз перед роботом, портами 1–4 к роботу.
 
 :::
 
@@ -10143,6 +10146,7 @@
 
 1. Schiebe den EV3 von den zwei Stiften, zur linken Seite des Roboters.
 2. Führe die Kabel 1 und 4 mit, ohne daran zu ziehen.
+3. Lege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter.
 
 :::
 
@@ -10160,8 +10164,9 @@
 
 ## 207 · Change the batteries
 
-1. Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.
-2. Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+1. Now the battery lid is free. Take it off.
+2. Put in six new AA batteries, or the rechargeable battery.
+3. With AA batteries, put the lid back on.
 
 :::
 
@@ -10169,8 +10174,9 @@
 
 ## 207 · Bytt batterier
 
-1. Legg EV3 med skjermen ned foran roboten, med portene 1 til 4 mot roboten.
-2. Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.
+1. Nå er batterilokket fritt. Ta det av.
+2. Sett i seks nye AA-batterier eller det oppladbare batteriet.
+3. Med AA-batterier setter du lokket på igjen.
 
 :::
 
@@ -10178,8 +10184,9 @@
 
 ## 207 · Замена батареек
 
-1. Положите EV3 экраном вниз перед роботом, портами 1–4 к роботу.
-2. Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.
+1. Теперь крышка батарейного отсека свободна. Снимите её.
+2. Вставьте шесть новых батареек AA или аккумулятор.
+3. С батарейками AA верните крышку на место.
 
 :::
 
@@ -10187,8 +10194,9 @@
 
 ## 207 · Batterien wechseln
 
-1. Lege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter.
-2. Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.
+1. Jetzt ist der Batteriedeckel frei. Nimm ihn ab.
+2. Setze sechs neue AA-Batterien oder den Akku ein.
+3. Bei AA-Batterien setzt du den Deckel wieder auf.
 
 :::
 

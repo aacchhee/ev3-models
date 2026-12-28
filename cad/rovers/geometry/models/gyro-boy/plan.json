@@ -15931,7 +15931,7 @@
     ],
     [
      "Выключите EV3 и снимите крышку батарейного отсека.",
-     "Вставьте аккумулятор и защёлкните его.",
+     "Зацепите аккумулятор за край отсека и нажмите до щелчка.",
      "Или вставьте шесть батареек AA и закройте крышку."
     ],
     [
@@ -21095,24 +21095,24 @@
     "id": "battery-cables",
     "text": [
      [
-      "Follow these steps only to change AA batteries.",
-      "Charge the rechargeable battery in the finished robot. For the plug, push cables 2 and 3 aside and unclip the hanging tread link if needed.",
-      "Switch off the EV3. Unplug A, C, D, 2 and 3 from it."
+      "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.",
+      "Switch off the EV3.",
+      "Unplug A, C, D, 2 and 3 from it."
      ],
      [
-      "Følg disse trinnene bare når du skal bytte AA-batterier.",
-      "Det oppladbare batteriet lader du i den ferdige roboten. Skyv kablene 2 og 3 til side for pluggen, og klikk av belteleddet som henger ned, hvis det er i veien.",
-      "Slå av EV3. Trekk ut A, C, D, 2 og 3 fra EV3."
+      "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten.",
+      "Slå av EV3.",
+      "Trekk ut A, C, D, 2 og 3 fra EV3."
      ],
      [
-      "Эти шаги нужны только для замены батареек AA.",
-      "Аккумулятор заряжайте прямо в готовом роботе. Чтобы вставить штекер, отведите кабели 2 и 3 в стороны и при необходимости снимите висящее звено гусеницы.",
-      "Выключите EV3. Отсоедините от него A, C, D, 2 и 3."
+      "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжают прямо в готовом роботе.",
+      "Выключите EV3.",
+      "Отсоедините от него A, C, D, 2 и 3."
      ],
      [
-      "Folge diesen Schritten nur, um AA-Batterien zu wechseln.",
-      "Lade den Akku im fertigen Roboter. Schiebe für den Stecker die Kabel 2 und 3 zur Seite und klipse das hängende Kettenglied ab, falls es stört.",
-      "Schalte den EV3 aus. Ziehe A, C, D, 2 und 3 vom EV3 ab."
+      "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen.",
+      "Schalte den EV3 aus.",
+      "Ziehe A, C, D, 2 und 3 vom EV3 ab."
      ]
     ],
     "eye": [
@@ -21396,19 +21396,23 @@
     "text": [
      [
       "Slide the EV3 off its two pins, towards the robot’s left.",
-      "Bring cables 1 and 4 along without pulling on them."
+      "Bring cables 1 and 4 along without pulling on them.",
+      "Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot."
      ],
      [
       "Skyv EV3 av de to pinnene, mot venstre side av roboten.",
-      "La kablene 1 og 4 følge med uten å stramme dem."
+      "La kablene 1 og 4 følge med uten å stramme dem.",
+      "Legg EV3 med skjermen ned foran roboten, med portene 1 til 4 mot roboten."
      ],
      [
       "Сдвиньте EV3 с двух штифтов к левой стороне робота.",
-      "Кабели 1 и 4 перемещайте вместе с ним, не натягивая."
+      "Кабели 1 и 4 перемещайте вместе с ним, не натягивая.",
+      "Положите EV3 экраном вниз перед роботом, портами 1–4 к роботу."
      ],
      [
       "Schiebe den EV3 von den zwei Stiften, zur linken Seite des Roboters.",
-      "Führe die Kabel 1 und 4 mit, ohne daran zu ziehen."
+      "Führe die Kabel 1 und 4 mit, ohne daran zu ziehen.",
+      "Lege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter."
      ]
     ],
     "eye": [
@@ -21448,20 +21452,24 @@
     "id": "battery-lid",
     "text": [
      [
-      "Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.",
-      "Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it."
+      "Now the battery lid is free. Take it off.",
+      "Put in six new AA batteries, or the rechargeable battery.",
+      "With AA batteries, put the lid back on."
      ],
      [
-      "Legg EV3 med skjermen ned foran roboten, med portene 1 til 4 mot roboten.",
-      "Nå er batterilokket fritt. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen."
+      "Nå er batterilokket fritt. Ta det av.",
+      "Sett i seks nye AA-batterier eller det oppladbare batteriet.",
+      "Med AA-batterier setter du lokket på igjen."
      ],
      [
-      "Положите EV3 экраном вниз перед роботом, портами 1–4 к роботу.",
-      "Теперь крышка батарейного отсека свободна. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек."
+      "Теперь крышка батарейного отсека свободна. Снимите её.",
+      "Вставьте шесть новых батареек AA или аккумулятор.",
+      "С батарейками AA верните крышку на место."
      ],
      [
-      "Lege den EV3 auf das Display vor den Roboter, die Anschlüsse 1 bis 4 zum Roboter.",
-      "Jetzt ist der Batteriedeckel frei. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach."
+      "Jetzt ist der Batteriedeckel frei. Nimm ihn ab.",
+      "Setze sechs neue AA-Batterien oder den Akku ein.",
+      "Bei AA-Batterien setzt du den Deckel wieder auf."
      ]
     ],
     "eye": [

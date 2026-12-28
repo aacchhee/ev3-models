@@ -74,13 +74,18 @@ balance check.
 
 ## Change the batteries
 
-The rechargeable battery is charged in the finished robot. Its socket is under
-ports 1 to 4. Leads 2 and 3 pass 4 mm from the middle of the plug, so push them
-aside. The second tread link hangs in front of the socket. With 21 to 23 mm
-free the plug meets the clip of the link in every position of its hinge, and
-swinging the link does not help. It unclips forwards or downwards past all
-other parts, and then the way is clear for at least 50 mm. The length of the
-real plug has not been measured.
+The rechargeable battery is charged in the finished robot, with one exception
+to the rule that the way in front of the socket stays free for 30 mm and 8 mm
+wide. The second tread link from step 101 hangs in it, as in LEGO's guide. At
+the drawn angle 21 mm is free, and 22 mm when the link hangs straight down.
+Behind that the plug meets the clip of the link on its hinge, so swinging does
+not help. Folded back, the link would lie in the first link and its pins.
+
+The link unclips forwards or downwards past all other parts, and then the way
+is free for at least 50 mm. Clip it on again after charging. Leads 2 and 3 pass
+4 mm from the middle of the plug, so push them aside first. The overview says
+both. The length of the real plug has not been measured. If it needs no more
+than 21 mm, the link can stay.
 
 The motors and the frame between them cover the lid for AA cells. The last
 section, steps 203 to 208, is our own. It takes the white L beam and the grey

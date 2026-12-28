@@ -2043,9 +2043,9 @@ These steps are our own. They add no parts.
 
 ![203 · +](../../../../../robots/gyro-boy/guide/203-d.webp)
 
-1. Follow these steps only to change AA batteries.
-2. Charge the rechargeable battery in the finished robot. For the plug, push cables 2 and 3 aside and unclip the hanging tread link if needed.
-3. Switch off the EV3. Unplug A, C, D, 2 and 3 from it.
+1. Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot.
+2. Switch off the EV3.
+3. Unplug A, C, D, 2 and 3 from it.
 
 ### 204
 
@@ -2069,13 +2069,15 @@ These steps are our own. They add no parts.
 
 1. Slide the EV3 off its two pins, towards the robot’s left.
 2. Bring cables 1 and 4 along without pulling on them.
+3. Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.
 
 ### 207
 
 ![207](../../../../../robots/gyro-boy/guide/207.webp)
 
-1. Lay the EV3 on its screen in front of the robot, ports 1 to 4 towards the robot.
-2. Now the battery lid is free. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+1. Now the battery lid is free. Take it off.
+2. Put in six new AA batteries, or the rechargeable battery.
+3. With AA batteries, put the lid back on.
 
 ### 208
 
