@@ -393,7 +393,7 @@ def packed(value):
 
 def lesson(plan, data):
     """The chapters of the online reader. The page numbers refer to LEGO's manual."""
-    lines = ['puppy:', '  credit: ' + packed(data['credit']), '  cover: ' + data['cover'],
+    lines = ['puppy:', '  credit: ' + packed(data['credit']), '  license: ' + data['license'], '  cover: ' + data['cover'],
              '  actionLines: true', '  chapters:']
     for i, (step, spec) in enumerate(zip(data['steps'], plan['steps'], strict=True), 1):
         if str(i) in plan['chapters']:

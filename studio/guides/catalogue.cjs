@@ -74,7 +74,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         supplements[id]={sourceOnly:true};
         continue;
       }
-      if (license) assert.equal(license,'https://creativecommons.org/licenses/by-nc-sa/4.0/');
+      if (license) assert.match(license,/^https:\/\/creativecommons\.org\/licenses\/by(-nc)?-sa\/4\.0\/$/);
       // Every picture under illustrations/ that this guide shows, for saving offline.
       const pictures=new Set();
       for (let page=1;page<=pages;page++) {

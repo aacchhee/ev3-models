@@ -541,7 +541,7 @@ function showCredits(course) {
   const link=el('link');
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course?.querySelector('[data-plate]');
-  const shareAlike=info?.own && info.license==='https://creativecommons.org/licenses/by-sa/4.0/';
+  const shareAlike=info?.license==='https://creativecommons.org/licenses/by-sa/4.0/';
   let credit;
   if (!course) credit=selected.author || selected.group;
   else if (shareAlike) credit=info.credit[locale];

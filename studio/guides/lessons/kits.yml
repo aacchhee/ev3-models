@@ -158,6 +158,7 @@ gyro-boy:
 
 puppy:
   credit: ["Original design by LEGO. Redrawn by Brick Studio with parts from LDraw.org (CC BY 2.0 and 4.0).", "Originaldesign av LEGO. Tegnet på nytt av Brick Studio med deler fra LDraw.org (CC BY 2.0 og 4.0).", "Оригинальная модель LEGO. Заново нарисовано Brick Studio с деталями LDraw.org (CC BY 2.0 и 4.0).", "Originalentwurf von LEGO. Neu gezeichnet von Brick Studio mit Teilen von LDraw.org (CC BY 2.0 und 4.0)."]
+  license: https://creativecommons.org/licenses/by-sa/4.0/
   cover: puppy-cover
   actionLines: true
   chapters:
