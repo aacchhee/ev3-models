@@ -103,6 +103,9 @@ def pegs(design):
     return result
 
 
+PLACED = 0  # The first rows of a step are parts from earlier steps.
+
+
 def joints(library, rows, loose=pull.joints):
     """Add moulded pins, so that their holes and arrows are drawn like those of separate pins."""
     yield from loose(library, rows)
@@ -118,7 +121,7 @@ def joints(library, rows, loose=pull.joints):
             for k, other in enumerate(rows):
                 for start, end in assembly.placed(np.array(library.holes(other[0] + '.dat')).reshape(-1, 3), poses[k]).reshape(-1, 2, 3):
                     low, high = sorted(((start - a) @ axis, (end - a) @ axis))
-                    if k != i and np.linalg.norm(np.cross(start - a, axis)) < 1 and np.linalg.norm(
+                    if k != i and max(i, k) >= PLACED and np.linalg.norm(np.cross(start - a, axis)) < 1 and np.linalg.norm(
                             np.cross(end - a, axis)) < 1 and min(high, length) - max(low, 0) > 3:
                         yield i, k, axis, (a, b), (start, end)
 
@@ -135,7 +138,9 @@ def cable_parts(step):
     return result
 
 def plate(index, temp):
+    global PLACED
     frame = frames[index-1]
+    PLACED = len(frame.before)
     step = frame.step
     if step.get('routes'):
         return wiring(step)
