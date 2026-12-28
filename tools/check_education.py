@@ -161,6 +161,10 @@ def check(key, checks):
             for ref in action["refs"]:
                 fields = parts[ref].split()
                 expected[f"{fields[14][:-4]}-{fields[1]}"] += 1
+            # A pack inside the EV3 part and the loose leads belong in the tray but are not separate model parts.
+            for entry in plan.get("trayExtras", {}).get(sid, "").split():
+                code, quantity = entry.split(":")
+                expected[code] += int(quantity)
             if tray != expected:
                 raise ValueError((key, number, sid, "tray", tray - expected, expected - tray))
         print(label, len(frames), "steps,", len(parts), "pieces,", seats, "stop contacts,", collars, "pin approaches")
