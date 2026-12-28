@@ -380,8 +380,16 @@ def frame_detail(image, picture):
     import numpy as np
     if draw.inset(image, picture, np.any(np.asarray(image) < 248, axis=2)):
         return image
-    # Reserve space below the plate when nothing else is free.
+    # Reserve space when nothing else is free: beside a tall plate, otherwise below it.
     w, h = image.size
+    if h + picture.height > 1.2 * w:
+        page = Image.new('RGB', (w + picture.width + 40, max(h, picture.height + 140)), 'white')
+        page.paste(image, (0, (page.height - h) // 2 if h < page.height - 200 else 0))
+        x, y = w + 16, (page.height - picture.height) // 2
+        page.paste(picture, (x, y))
+        ImageDraw.Draw(page).rounded_rectangle((x - 4, y - 4, x + picture.width + 4, y + picture.height + 4), 12,
+                                               outline=(120, 200, 165), width=4)
+        return page
     page = Image.new('RGB', (max(w, picture.width + 40), h + picture.height + 32), 'white')
     page.paste(image, ((page.width - w) // 2, 0))
     x = (page.width - picture.width) // 2

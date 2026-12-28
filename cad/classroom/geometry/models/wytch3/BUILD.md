@@ -480,19 +480,19 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Push the gear axle into the free hole in the middle of the 13L beam.
+1. Push the gear axle into the marked hole of the 13L beam. It is right beside the middle hole.
 
 **NB**
 
-1. Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.
+1. Skyv tannhjulsakselen inn i det merkede hullet i 13L-bjelken. Det er rett ved siden av det midterste hullet.
 
 **RU**
 
-1. Вставьте ось с шестернями в свободное отверстие посередине балки 13L.
+1. Вставьте ось с шестернями в отмеченное отверстие балки 13L. Оно сразу рядом со средним.
 
 **DE**
 
-1. Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens.
+1. Schiebe die Achse mit den Zahnrädern in das markierte Loch des 13L-Balkens. Es liegt direkt neben dem mittleren Loch.
 
 ### 19 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
@@ -762,19 +762,19 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 **EN**
 
-1. Push the gear axle into the free hole in the middle of the 13L beam.
+1. Push the gear axle into the marked hole of the 13L beam. It is right beside the middle hole.
 
 **NB**
 
-1. Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.
+1. Skyv tannhjulsakselen inn i det merkede hullet i 13L-bjelken. Det er rett ved siden av det midterste hullet.
 
 **RU**
 
-1. Вставьте ось с шестернями в свободное отверстие посередине балки 13L.
+1. Вставьте ось с шестернями в отмеченное отверстие балки 13L. Оно сразу рядом со средним.
 
 **DE**
 
-1. Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens.
+1. Schiebe die Achse mit den Zahnrädern in das markierte Loch des 13L-Balkens. Es liegt direkt neben dem mittleren Loch.
 
 ### 30 · [LEGO 18](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=18)
 
@@ -904,7 +904,7 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 **DE**
 
 1. Stecke ein Ende eines 25-cm-Kabels in den großen Motor neben Anschluss D. Alle Kabel sind schwarz, die Farben zeigen nur den Verlauf.
-2. Lege das Kabel in einer Schlaufe neben die Kette und stecke das andere Ende in Anschluss B, bis es klickt.
+2. Lege das Kabel in einer Schlaufe frei von der Kette und stecke das andere Ende in Anschluss B, bis es klickt.
 
 ### 35 · [LEGO 21](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=21)
 
@@ -1164,33 +1164,59 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ### 45 · [LEGO 31](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=31)
 
-![45 · mm-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-pins.png)
+![45 · mm-side-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-side-a.png)
 
-2 × `32054-4` · 2 × `3713-4` · 2 × `6587-28`
+1 × `32054-4` · 1 × `3713-4` · 1 × `6587-28`
 
 **EN**
 
-1. On each side, push a red pin through the drive motor into the bent beam.
-2. Put a red bush on a brown 3L axle with stud and push it into the hole next to it.
+1. Push a red pin through the drive motor into the bent beam.
+2. Put a red bush on a brown 3L axle with stud.
+3. Push the axle into the hole next to the red pin.
 
 **NB**
 
-1. Skyv en rød pinne gjennom drivmotoren og inn i den bøyde bjelken på hver side.
-2. Sett en rød bøssing på en brun 3L-aksel med knott og skyv den inn i hullet ved siden av.
+1. Skyv en rød pinne gjennom drivmotoren og inn i den bøyde bjelken.
+2. Sett en rød bøssing på en brun 3L-aksel med knott.
+3. Skyv akselen inn i hullet ved siden av den røde pinnen.
 
 **RU**
 
-1. С каждой стороны вставьте красный штифт через приводной мотор в изогнутую балку.
-2. Наденьте красную втулку на коричневую ось 3L с выступом и вставьте её в соседнее отверстие.
+1. Вставьте красный штифт через приводной мотор в изогнутую балку.
+2. Наденьте красную втулку на коричневую ось 3L с выступом.
+3. Вставьте ось в отверстие рядом с красным штифтом.
 
 **DE**
 
-1. Schiebe auf jeder Seite einen roten Stift durch den Antriebsmotor in den gebogenen Balken.
-2. Setze eine rote Buchse auf eine braune 3L-Achse mit Noppe und schiebe sie in das Loch daneben.
+1. Schiebe einen roten Stift durch den Antriebsmotor in den gebogenen Balken.
+2. Setze eine rote Buchse auf eine braune 3L-Achse mit Noppe.
+3. Schiebe die Achse in das Loch neben dem roten Stift.
 
-### 46 · [LEGO 32](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=32)
+### 46 · [LEGO 31](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=31)
 
-![46 · lead-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-a.png)
+![46 · mm-side-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-mm-side-b.png)
+
+1 × `32054-4` · 1 × `6587-28` · 1 × `3713-4`
+
+**EN**
+
+1. Do the same on the other side: first the red pin, then the axle with its bush.
+
+**NB**
+
+1. Gjør det samme på den andre siden: først den røde pinnen, så akselen med bøssingen.
+
+**RU**
+
+1. Сделайте то же с другой стороны: сначала красный штифт, затем ось с втулкой.
+
+**DE**
+
+1. Mache dasselbe auf der anderen Seite: zuerst den roten Stift, dann die Achse mit der Buchse.
+
+### 47 · [LEGO 32](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=32)
+
+![47 · lead-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-a.png)
 
 1 × 35 cm · A
 
@@ -1220,9 +1246,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Infrared sensor · Infrarødsensor · Инфракрасный датчик · Infrarotsensor
 
-### 47 · [LEGO 37](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=37)
+### 48 · [LEGO 37](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=37)
 
-![47 · ir-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-first.png)
+![48 · ir-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-first.png)
 
 1 × `4519-71` · 2 × `6558-1` · 1 × `32140-0`
 
@@ -1246,9 +1272,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe eine 3L-Achse in das Kreuzloch eines 2 × 4 L-Balkens.
 2. Stecke lange blaue Stifte in das Loch daneben und in das Eckloch.
 
-### 48 · [LEGO 38](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=38)
+### 49 · [LEGO 38](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=38)
 
-![48 · ir-sensor](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-sensor.png)
+![49 · ir-sensor](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-sensor.png)
 
 1 × `74695-0` · 1 × `95654-15`
 
@@ -1272,9 +1298,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Drücke einen 2L-Balken auf den Stift in der Ecke.
 2. Schiebe den Infrarotsensor auf die Achse und den anderen blauen Stift.
 
-### 49 · [LEGO 38](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=38)
+### 50 · [LEGO 38](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=38)
 
-![49 · ir-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-close.png)
+![50 · ir-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-close.png)
 
 1 × `32140-0` · 1 × `32073-71`
 
@@ -1298,9 +1324,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Drücke den zweiten L-Balken auf die Achse und beide Stifte.
 2. Schiebe eine 5L-Achse durch beide kurzen Arme und den 2L-Balken.
 
-### 50 · [LEGO 39](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=39)
+### 51 · [LEGO 39](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=39)
 
-![50 · ir-blocks](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-blocks.png)
+![51 · ir-blocks](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-blocks.png)
 
 2 × `42003-4`
 
@@ -1320,9 +1346,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe auf jedes Achsende einen roten 3L-Kreuzblock. Beide zeigen nach unten.
 
-### 51 · [LEGO 39](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=39)
+### 52 · [LEGO 39](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=39)
 
-![51 · ir-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-mount.png)
+![52 · ir-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-ir-mount.png)
 
 2 × `32054-4`
 
@@ -1346,9 +1372,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Halte den Sensor vor die Anschlüsse A bis D, nach außen gerichtet.
 2. Schiebe durch das unterste Loch jedes Kreuzblocks einen roten Stift in den Rahmen.
 
-### 52 · [LEGO 40](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=40)
+### 53 · [LEGO 40](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=40)
 
-![52 · lead-4](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-4.png)
+![53 · lead-4](../../../../../studio/guides/lessons/cad-tracked/wytch3-lead-4.png)
 
 1 × 25 cm · 4
 
@@ -1378,9 +1404,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Broom · Kost · Метла · Besen
 
-### 53 · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=4)
+### 54 · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=4)
 
-![53 · pulley](../../../../../studio/guides/lessons/cad-tracked/wytch3-pulley.png)
+![54 · pulley](../../../../../studio/guides/lessons/cad-tracked/wytch3-pulley.png)
 
 1 × `32062-4` · 1 × `4185a-71` · 4 × `2780-0`
 
@@ -1404,9 +1430,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe die kurze 2L-Achse in den Motor und eine graue Riemenscheibe darauf.
 2. Stecke in jede Seite des Motors zwei schwarze Stifte.
 
-### 54 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+### 55 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![54 · blades-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-first.png)
+![55 · blades-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-first.png)
 
 2 × `98568p02-4` · 2 × `32123b-14` · 1 × `4185a-71`
 
@@ -1430,9 +1456,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe die Achsenden von zwei Klingen durch gegenüberliegende Löcher einer grauen Riemenscheibe.
 2. Sichere jede mit einer gelben Halbbuchse. Die roten Zacken zeigen nach außen.
 
-### 55 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+### 56 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![55 · blades-second](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-second.png)
+![56 · blades-second](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-second.png)
 
 2 × `98568p02-4` · 2 × `32123b-14`
 
@@ -1452,9 +1478,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Setze zwei weitere Klingen mit Halbbuchsen einander gegenüber ein.
 
-### 56 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+### 57 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![56 · blades-third](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-third.png)
+![57 · blades-third](../../../../../studio/guides/lessons/cad-tracked/wytch3-blades-third.png)
 
 2 × `98568p02-4` · 2 × `32123b-14`
 
@@ -1478,9 +1504,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Setze die letzten beiden Klingen mit Halbbuchsen ein.
 2. Alle sechs sind rundum in dieselbe Richtung gedreht.
 
-### 57 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+### 58 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![57 · bearing](../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing.png)
+![58 · bearing](../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing.png)
 
 2 × `87082-71` · 1 × `87083-72` · 1 × `4185a-71`
 
@@ -1504,9 +1530,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe eine 4L-Achse mit Anschlag durch zwei graue Stiftblöcke.
 2. Setze eine graue Riemenscheibe bis an den ersten Block auf.
 
-### 58 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+### 59 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![58 · band](../../../../../studio/guides/lessons/cad-tracked/wytch3-band.png)
+![59 · band](../../../../../studio/guides/lessons/cad-tracked/wytch3-band.png)
 
 1 × `belt4544143-4`
 
@@ -1526,9 +1552,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Lege den roten Gummiring in die Rille dieser Riemenscheibe und lass ihn herunterhängen.
 
-### 59 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+### 60 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![59 · blade-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-blade-join.png)
+![60 · blade-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-blade-join.png)
 
 **EN**
 
@@ -1546,35 +1572,35 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe das Klingenrad auf das Achsende. Die gelben Halbbuchsen zeigen zum roten Gummiring.
 
-### 60 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
+### 61 · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=6)
 
-![60 · bearing-beams](../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing-beams.png)
+![61 · bearing-beams](../../../../../studio/guides/lessons/cad-tracked/wytch3-bearing-beams.png)
 
 2 × `32523-0` · 2 × `2780-0`
 
 **EN**
 
-1. Press a 3L beam onto both pins of the block next to the pulley.
+1. Press a 3L beam onto each of the two pins of the block next to the pulley.
 2. Put a black pin in the middle hole of each beam.
 
 **NB**
 
-1. Trykk en 3L-bjelke inn på hver pinne på blokken ved remskiven.
+1. Trykk en 3L-bjelke inn på hver av de to pinnene på blokken ved remskiven.
 2. Sett en svart pinne i det midterste hullet i hver bjelke.
 
 **RU**
 
-1. Наденьте по балке 3L на оба штифта блока рядом со шкивом.
+1. Наденьте на каждый из двух штифтов блока рядом со шкивом балку 3L.
 2. Вставьте чёрный штифт в среднее отверстие каждой балки.
 
 **DE**
 
-1. Drücke auf beide Stifte des Blocks neben der Riemenscheibe je einen 3L-Balken.
+1. Drücke auf jeden der beiden Stifte des Blocks neben der Riemenscheibe einen 3L-Balken.
 2. Stecke in das mittlere Loch jedes Balkens einen schwarzen Stift.
 
-### 61 · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=7)
+### 62 · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=7)
 
-![61 · handle-start](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-start.png)
+![62 · handle-start](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-start.png)
 
 2 × `6558-1` · 1 × `60484-0` · 1 × `32278-0`
 
@@ -1598,9 +1624,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe zwei lange blaue Stifte durch die letzten beiden Löcher eines 15L-Balkens.
 2. Drücke einen T-Balken darauf. Sein Steg zeigt nach unten.
 
-### 62 · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
+### 63 · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
 
-![62 · handle-bearing](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-bearing.png)
+![63 · handle-bearing](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-bearing.png)
 
 1 × `60484-0`
 
@@ -1624,9 +1650,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke den freien Block der Klingeneinheit in das Endloch des T-Balkens.
 2. Drücke den zweiten T-Balken von der anderen Seite auf.
 
-### 63 · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
+### 64 · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=8)
 
-![63 · handle-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-pins.png)
+![64 · handle-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-pins.png)
 
 4 × `2780-0`
 
@@ -1646,9 +1672,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Stecke auf jeder Seite zwei weitere schwarze Stifte ein: einen in den 3L-Balken und einen in den T-Balken.
 
-### 64 · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=9)
+### 65 · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=9)
 
-![64 · handle-angle](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-angle.png)
+![65 · handle-angle](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-angle.png)
 
 1 × `32526-0`
 
@@ -1668,9 +1694,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drücke einen L-Balken auf die drei Stifte dieser Seite. Der lange Arm zeigt nach unten.
 
-### 65 · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=10)
+### 66 · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=10)
 
-![65 · broom-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-mount.png)
+![66 · broom-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-mount.png)
 
 **EN**
 
@@ -1692,9 +1718,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe den Besen über den mittleren Motor. Der L-Balken sitzt auf den zwei schwarzen Stiften.
 2. Lege den roten Gummiring über die Riemenscheibe am Motor.
 
-### 66 · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=10)
+### 67 · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=10)
 
-![66 · broom-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-lock.png)
+![67 · broom-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-broom-lock.png)
 
 1 × `32526-0`
 
@@ -1720,9 +1746,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Broom handle · Kosteskaft · Черенок метлы · Besenstiel
 
-### 67 · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=12)
+### 68 · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=12)
 
-![67 · stick-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first.png)
+![68 · stick-first](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first.png)
 
 2 × `6558-1` · 1 × `32524-0`
 
@@ -1742,9 +1768,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Stecke in jedes Endloch eines 7L-Balkens einen langen blauen Stift, bis er hinten bündig ist.
 
-### 68 · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=13)
+### 69 · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=13)
 
-![68 · stick-first-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first-join.png)
+![69 · stick-first-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-first-join.png)
 
 1 × `6558-1`
 
@@ -1768,9 +1794,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke beide Stifte in den Besenstiel, in die Löcher 3 und 9, von den Klingen aus gezählt.
 2. Stecke einen weiteren langen blauen Stift in das letzte Loch des Stiels. Er steht auf beiden Seiten gleich weit vor.
 
-### 69 · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=14)
+### 70 · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=14)
 
-![69 · stick-second](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-second.png)
+![70 · stick-second](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-second.png)
 
 1 × `32524-0`
 
@@ -1790,9 +1816,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drücke einen weiteren 7L-Balken von der anderen Seite auf dieselben zwei Stifte.
 
-### 70 · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=16)
+### 71 · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=16)
 
-![70 · stick-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long.png)
+![71 · stick-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long.png)
 
 3 × `6558-1` · 2 × `32278-0`
 
@@ -1816,9 +1842,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke lange blaue Stifte in die Löcher 1, 7 und 15 eines 15L-Balkens, bis sie hinten bündig sind.
 2. Drücke einen weiteren 15L-Balken auf die Stifte in den Löchern 7 und 15. Er steht am Ende vor.
 
-### 71 · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=17)
+### 72 · [PDF 17](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=17)
 
-![71 · stick-long-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long-join.png)
+![72 · stick-long-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-long-join.png)
 
 **EN**
 
@@ -1836,9 +1862,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drücke diese Einheit seitlich auf den Stiel. Die beiden inneren 15L-Balken stoßen aneinander.
 
-### 72 · [PDF 19](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=19)
+### 73 · [PDF 19](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=19)
 
-![72 · stick-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-close.png)
+![73 · stick-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-stick-close.png)
 
 1 × `32278-0`
 
@@ -1860,9 +1886,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Back · Rygg · Спина · Rücken
 
-### 73 · [PDF 21](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=21)
+### 74 · [PDF 21](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=21)
 
-![73 · spine-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-pins.png)
+![74 · spine-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-pins.png)
 
 2 × `6558-1` · 1 × `32009-0`
 
@@ -1886,9 +1912,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe zwei lange blaue Stifte durch den langen Arm eines doppelt gebogenen Balkens: letztes Loch und drittes vom Ende.
 2. Sie stehen auf beiden Seiten gleich weit vor.
 
-### 74 · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=22)
+### 75 · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=22)
 
-![74 · spine-rails](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-rails.png)
+![75 · spine-rails](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-rails.png)
 
 2 × `40490-0`
 
@@ -1908,9 +1934,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drücke auf jeder Seite einen 9L-Balken auf beide Stifte. Die anderen Enden zeigen vom Knick weg.
 
-### 75 · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=22)
+### 76 · [PDF 22](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=22)
 
-![75 · spine-side](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-side.png)
+![76 · spine-side](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-side.png)
 
 2 × `2780-0` · 1 × `32271-0`
 
@@ -1938,9 +1964,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 2. Drücke einen 3 × 7 Winkelbalken darauf.
 3. Stecke einen weiteren schwarzen Stift nach innen in das Endloch des kurzen Arms.
 
-### 76 · [PDF 23](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=23)
+### 77 · [PDF 23](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=23)
 
-![76 · spine-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-mount.png)
+![77 · spine-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-mount.png)
 
 **EN**
 
@@ -1962,9 +1988,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke den freien Stift in den 7L-Balken am Stiel, in das zweite Loch von dessen vorderem Ende.
 2. Das gebogene obere Ende des Rückens zeigt nach vorn.
 
-### 77 · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=24)
+### 78 · [PDF 24](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=24)
 
-![77 · spine-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-lock.png)
+![78 · spine-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-spine-lock.png)
 
 2 × `2780-0` · 1 × `32271-0`
 
@@ -1990,9 +2016,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Legs · Bein · Ноги · Beine
 
-### 78 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
+### 79 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
 
-![78 · leg-a-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-pins.png)
+![79 · leg-a-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-pins.png)
 
 5 × `2780-0` · 1 × `32316-0`
 
@@ -2016,9 +2042,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke vier schwarze Stifte auf einer Seite in einen 5L-Balken. Lass das mittlere Loch frei.
 2. Stecke einen fünften schwarzen Stift von der anderen Seite in das mittlere Loch.
 
-### 79 · [PDF 28](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=28)
+### 80 · [PDF 28](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=28)
 
-![79 · leg-a-bend](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-bend.png)
+![80 · leg-a-bend](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-bend.png)
 
 1 × `32140-0` · 1 × `32009-0` · 1 × `4519-71`
 
@@ -2042,9 +2068,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Drücke einen L-Balken auf zwei Stifte und den kurzen Arm eines doppelt gebogenen Balkens auf die anderen beiden.
 2. Schiebe von außen eine 3L-Achse bündig in das Kreuzloch.
 
-### 80 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
+### 81 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
 
-![80 · leg-a-ankle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-ankle.png)
+![81 · leg-a-ankle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-ankle.png)
 
 2 × `43093-1` · 1 × `6536-4` · 1 × `42003-4`
 
@@ -2068,9 +2094,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke in jedes runde Loch eines roten 3L-Kreuzblocks einen blauen Stift, je einen von jeder Seite, rundes Ende voran.
 2. Drücke einen roten 2L-Kreuzblock auf den mittleren Stift.
 
-### 81 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
+### 82 · [PDF 26](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=26)
 
-![81 · leg-a-toe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-toe.png)
+![82 · leg-a-toe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-toe.png)
 
 2 × `43093-1` · 1 × `41669-4` · 1 × `32291-4`
 
@@ -2094,9 +2120,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke zwei blaue Stifte mit dem runden Ende voran in einen roten 2 × 2 Kreuzblock.
 2. Schiebe wie gezeigt einen roten Zahn auf einen davon.
 
-### 82 · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=27)
+### 83 · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=27)
 
-![82 · leg-a-shoe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe.png)
+![83 · leg-a-shoe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe.png)
 
 **EN**
 
@@ -2114,9 +2140,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe den freien blauen Stift von unten in das Kreuzloch des 3L-Blocks.
 
-### 83 · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=27)
+### 84 · [PDF 27](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=27)
 
-![83 · leg-a-shoe-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe-axle.png)
+![84 · leg-a-shoe-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-shoe-axle.png)
 
 1 × `32062-4`
 
@@ -2136,9 +2162,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe von der Ferse eine rote 2L-Achse bündig durch die beiden kleinen roten Blöcke.
 
-### 84 · [PDF 28](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=28)
+### 85 · [PDF 28](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=28)
 
-![84 · leg-a-foot](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-foot.png)
+![85 · leg-a-foot](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-foot.png)
 
 **EN**
 
@@ -2156,9 +2182,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Stecke den letzten blauen Stift in das Ende des langen Arms. Der Zahn zeigt in dieselbe Richtung wie der L-Balken.
 
-### 85 · [PDF 29](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=29)
+### 86 · [PDF 29](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=29)
 
-![85 · leg-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-mount.png)
+![86 · leg-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-a-mount.png)
 
 **EN**
 
@@ -2180,9 +2206,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe die 3L-Achse in das unterste Loch des Rückens und den schwarzen Stift in den Besenstiel.
 2. Der rote Zahn zeigt nach vorn.
 
-### 86 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
+### 87 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
 
-![86 · leg-b-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-pins.png)
+![87 · leg-b-pins](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-pins.png)
 
 5 × `2780-0` · 1 × `32316-0`
 
@@ -2210,9 +2236,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 2. Stecke vier schwarze Stifte auf einer Seite in einen 5L-Balken. Lass das mittlere Loch frei.
 3. Stecke einen fünften schwarzen Stift von der anderen Seite in das mittlere Loch.
 
-### 87 · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=33)
+### 88 · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=33)
 
-![87 · leg-b-bend](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-bend.png)
+![88 · leg-b-bend](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-bend.png)
 
 1 × `32140-0` · 1 × `32009-0` · 1 × `4519-71`
 
@@ -2236,9 +2262,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Drücke einen L-Balken auf zwei Stifte und den kurzen Arm eines doppelt gebogenen Balkens auf die anderen beiden.
 2. Schiebe von außen eine 3L-Achse bündig in das Kreuzloch.
 
-### 88 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
+### 89 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
 
-![88 · leg-b-ankle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-ankle.png)
+![89 · leg-b-ankle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-ankle.png)
 
 2 × `43093-1` · 1 × `6536-4` · 1 × `42003-4`
 
@@ -2262,9 +2288,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke in jedes runde Loch eines roten 3L-Kreuzblocks einen blauen Stift, je einen von jeder Seite, rundes Ende voran.
 2. Drücke einen roten 2L-Kreuzblock auf den mittleren Stift.
 
-### 89 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
+### 90 · [PDF 31](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=31)
 
-![89 · leg-b-toe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-toe.png)
+![90 · leg-b-toe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-toe.png)
 
 2 × `43093-1` · 1 × `41669-4` · 1 × `32291-4`
 
@@ -2288,9 +2314,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke zwei blaue Stifte mit dem runden Ende voran in einen roten 2 × 2 Kreuzblock.
 2. Schiebe wie gezeigt einen roten Zahn auf einen davon.
 
-### 90 · [PDF 32](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=32)
+### 91 · [PDF 32](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=32)
 
-![90 · leg-b-shoe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe.png)
+![91 · leg-b-shoe](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe.png)
 
 **EN**
 
@@ -2308,9 +2334,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe den freien blauen Stift von unten in das Kreuzloch des 3L-Blocks.
 
-### 91 · [PDF 32](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=32)
+### 92 · [PDF 32](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=32)
 
-![91 · leg-b-shoe-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe-axle.png)
+![92 · leg-b-shoe-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-shoe-axle.png)
 
 1 × `32062-4`
 
@@ -2330,9 +2356,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe von der Ferse eine rote 2L-Achse bündig durch die beiden kleinen roten Blöcke.
 
-### 92 · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=33)
+### 93 · [PDF 33](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=33)
 
-![92 · leg-b-foot](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-foot.png)
+![93 · leg-b-foot](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-foot.png)
 
 **EN**
 
@@ -2350,9 +2376,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Stecke den letzten blauen Stift in das Ende des langen Arms. Der Zahn zeigt in dieselbe Richtung wie der L-Balken.
 
-### 93 · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=34)
+### 94 · [PDF 34](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=34)
 
-![93 · leg-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-mount.png)
+![94 · leg-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-leg-b-mount.png)
 
 **EN**
 
@@ -2374,9 +2400,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe die 3L-Achse in das unterste Loch des Rückens und den schwarzen Stift in den Besenstiel.
 2. Der rote Zahn zeigt nach vorn.
 
-### 94 · [PDF 35](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=35)
+### 95 · [PDF 35](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=35)
 
-![94 · link-pins-top](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-pins-top.png)
+![95 · link-pins-top](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-pins-top.png)
 
 2 × `6628-0`
 
@@ -2400,9 +2426,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe einen schwarzen Kugelstift in das Loch am Knick jedes Beins.
 2. Die Kugeln zeigen nach außen.
 
-### 95 · [PDF 36](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=36)
+### 96 · [PDF 36](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=36)
 
-![95 · link-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-a.png)
+![96 · link-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-a.png)
 
 1 × `32293-0`
 
@@ -2426,9 +2452,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Halte das Motorkabel beiseite.
 2. Drücke die Enden einer 9L-Lenkstange auf die beiden Kugeln, bis sie einrasten.
 
-### 96 · [PDF 39](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=39)
+### 97 · [PDF 39](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=39)
 
-![96 · link-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-b.png)
+![97 · link-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-link-b.png)
 
 1 × `32293-0`
 
@@ -2448,9 +2474,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Befestige die zweite Lenkstange auf der anderen Seite genauso.
 
-### 97 · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=42)
+### 98 · [PDF 42](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=42)
 
-![97 · thighs](../../../../../studio/guides/lessons/cad-tracked/wytch3-thighs.png)
+![98 · thighs](../../../../../studio/guides/lessons/cad-tracked/wytch3-thighs.png)
 
 2 × `2780-0` · 1 × `64391-15` · 1 × `64683-15`
 
@@ -2476,113 +2502,121 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Chest and arms · Bryst og armer · Туловище и руки · Brust und Arme
 
-### 98 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
+### 99 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
 
-![98 · chest-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a.png)
+![99 · chest-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a.png)
 
-2 × `6558-1` · 1 × `61070-15` · 1 × `60483-0` · 1 × `32316-0`
-
-**EN**
-
-1. Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.
-2. Press a curved white panel onto one pin and a 2L beam onto the other.
-
-**NB**
-
-1. Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.
-2. Trykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.
-
-**RU**
-
-1. Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.
-2. Наденьте на один штифт изогнутую белую панель, на другой — балку 2L.
-
-**DE**
-
-1. Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.
-2. Drücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken.
-
-### 99 · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=46)
-
-![99 · chest-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a-mount.png)
-
-1 × `32062-4` · 1 × `2780-0`
+1 × `6558-1` · 1 × `2780-0` · 1 × `60483-0` · 1 × `32316-0`
 
 **EN**
 
-1. Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.
-2. Put a red 2L axle in the cross hole and a black pin in the hole next to it.
+1. Push a long blue pin through hole 2 of a 5L beam. It sticks out equally on both sides.
+2. Push a black pin into hole 4 from one side.
+3. Press the round hole of a 2L beam onto the blue pin from the other side.
 
 **NB**
 
-1. Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.
-2. Sett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.
+1. Skyv en lang blå pinne gjennom hull 2 på en 5L-bjelke. Den stikker like langt ut på begge sider.
+2. Skyv en svart pinne inn i hull 4 fra én side.
+3. Trykk det runde hullet på en 2L-bjelke inn på den blå pinnen fra motsatt side.
 
 **RU**
 
-1. Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.
-2. Вставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.
+1. Вставьте длинный синий штифт в отверстие 2 балки 5L. Он выступает одинаково с обеих сторон.
+2. С одной стороны вставьте чёрный штифт в отверстие 4.
+3. С другой стороны наденьте на синий штифт балку 2L круглым отверстием.
 
 **DE**
 
-1. Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.
-2. Stecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben.
+1. Schiebe einen langen blauen Stift durch Loch 2 eines 5L-Balkens. Er steht auf beiden Seiten gleich weit vor.
+2. Schiebe von einer Seite einen schwarzen Stift in Loch 4.
+3. Drücke von der anderen Seite einen 2L-Balken mit dem runden Loch auf den blauen Stift.
 
-### 100 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
+### 100 · [PDF 46](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=46)
 
-![100 · chest-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b.png)
+![100 · chest-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-a-mount.png)
 
-2 × `6558-1` · 1 × `61071-15` · 1 × `60483-0` · 1 × `32316-0`
+1 × `32062-4`
 
 **EN**
 
-1. Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.
-2. Press a curved white panel onto one pin and a 2L beam onto the other.
+1. Push both pins into the 9L beam of the back, into holes 6 and 8 counted from below.
+2. Push a red 2L axle into the cross hole of the 2L beam.
 
 **NB**
 
-1. Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.
-2. Trykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.
+1. Skyv begge pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.
+2. Skyv en rød 2L-aksel inn i krysshullet på 2L-bjelken.
 
 **RU**
 
-1. Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.
-2. Наденьте на один штифт изогнутую белую панель, на другой — балку 2L.
+1. Вставьте оба штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.
+2. Вставьте красную ось 2L в крестовое отверстие балки 2L.
 
 **DE**
 
-1. Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.
-2. Drücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken.
+1. Stecke beide Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.
+2. Schiebe eine rote 2L-Achse in das Kreuzloch des 2L-Balkens.
 
-### 101 · [PDF 47](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=47)
+### 101 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
 
-![101 · chest-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b-mount.png)
+![101 · chest-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b.png)
 
-1 × `32062-4` · 1 × `2780-0`
+1 × `6558-1` · 1 × `2780-0` · 1 × `60483-0` · 1 × `32316-0`
 
 **EN**
 
-1. Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.
-2. Put a red 2L axle in the cross hole and a black pin in the hole next to it.
+1. Push a long blue pin through hole 2 of a 5L beam. It sticks out equally on both sides.
+2. Push a black pin into hole 4 from one side.
+3. Press the round hole of a 2L beam onto the blue pin from the other side.
 
 **NB**
 
-1. Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.
-2. Sett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.
+1. Skyv en lang blå pinne gjennom hull 2 på en 5L-bjelke. Den stikker like langt ut på begge sider.
+2. Skyv en svart pinne inn i hull 4 fra én side.
+3. Trykk det runde hullet på en 2L-bjelke inn på den blå pinnen fra motsatt side.
 
 **RU**
 
-1. Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.
-2. Вставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.
+1. Вставьте длинный синий штифт в отверстие 2 балки 5L. Он выступает одинаково с обеих сторон.
+2. С одной стороны вставьте чёрный штифт в отверстие 4.
+3. С другой стороны наденьте на синий штифт балку 2L круглым отверстием.
 
 **DE**
 
-1. Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.
-2. Stecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben.
+1. Schiebe einen langen blauen Stift durch Loch 2 eines 5L-Balkens. Er steht auf beiden Seiten gleich weit vor.
+2. Schiebe von einer Seite einen schwarzen Stift in Loch 4.
+3. Drücke von der anderen Seite einen 2L-Balken mit dem runden Loch auf den blauen Stift.
 
-### 102 · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=49)
+### 102 · [PDF 47](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=47)
 
-![102 · arm-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a.png)
+![102 · chest-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-chest-b-mount.png)
+
+1 × `32062-4`
+
+**EN**
+
+1. Push both pins into the 9L beam of the back, into holes 6 and 8 counted from below.
+2. Push a red 2L axle into the cross hole of the 2L beam.
+
+**NB**
+
+1. Skyv begge pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.
+2. Skyv en rød 2L-aksel inn i krysshullet på 2L-bjelken.
+
+**RU**
+
+1. Вставьте оба штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.
+2. Вставьте красную ось 2L в крестовое отверстие балки 2L.
+
+**DE**
+
+1. Stecke beide Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.
+2. Schiebe eine rote 2L-Achse in das Kreuzloch des 2L-Balkens.
+
+### 103 · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=49)
+
+![103 · arm-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a.png)
 
 2 × `2780-0` · 1 × `32316-0` · 1 × `32271-0`
 
@@ -2605,32 +2639,32 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Stecke zwei schwarze Stifte in die letzten beiden Löcher am kurzen Arm eines 3 × 7 Winkelbalkens.
 2. Drücke einen 5L-Balken darauf. Er verlängert den Arm.
-
-### 103 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
-
-![103 · arm-a-hand](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-hand.png)
-
-1 × `92907-71`
-
-**EN**
-
-1. Slide a grey fork over the end of the 5L beam. This is the hand.
-
-**NB**
-
-1. Skyv en grå gaffel inn over enden av 5L-bjelken. Dette er hånden.
-
-**RU**
-
-1. Наденьте серую вилку на конец балки 5L. Это кисть.
-
-**DE**
-
-1. Schiebe eine graue Gabel über das Ende des 5L-Balkens. Das ist die Hand.
 
 ### 104 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
 
-![104 · arm-a-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-lock.png)
+![104 · arm-a-hand](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-hand.png)
+
+1 × `92907-71`
+
+**EN**
+
+1. Slide a grey fork over the end of the 5L beam. This is the hand.
+
+**NB**
+
+1. Skyv en grå gaffel inn over enden av 5L-bjelken. Dette er hånden.
+
+**RU**
+
+1. Наденьте серую вилку на конец балки 5L. Это кисть.
+
+**DE**
+
+1. Schiebe eine graue Gabel über das Ende des 5L-Balkens. Das ist die Hand.
+
+### 105 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+
+![105 · arm-a-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-lock.png)
 
 1 × `32062-4`
 
@@ -2650,29 +2684,59 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken.
 
-### 105 · [PDF 51](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=51)
+### 106 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
 
-![105 · arm-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-mount.png)
+![106 · arm-a-panel](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-panel.png)
+
+1 × `2780-0` · 1 × `61070-15`
 
 **EN**
 
-1. Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.
+1. Push a black pin into the second hole of the long arm, on the side of the hand.
+2. Press the curved white panel onto it by its marked hole. It can still turn.
 
 **NB**
 
-1. Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.
+1. Skyv en svart pinne inn i det andre hullet på den lange armen, på samme side som hånden.
+2. Trykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.
 
 **RU**
 
-1. Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.
+1. Вставьте чёрный штифт во второе отверстие длинного плеча со стороны кисти.
+2. Наденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.
 
 **DE**
 
-1. Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn.
+1. Schiebe einen schwarzen Stift in das zweite Loch des langen Arms, auf der Seite der Hand.
+2. Drücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen.
 
-### 106 · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=49)
+### 107 · [PDF 51](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=51)
 
-![106 · arm-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b.png)
+![107 · arm-a-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-a-mount.png)
+
+**EN**
+
+1. Press the arm onto the red axle at the shoulder. The hand points to the front.
+2. Turn the white panel so that it lies in front of the back without touching it.
+
+**NB**
+
+1. Trykk armen inn på den røde akselen ved skulderen. Hånden peker fremover.
+2. Drei det hvite panelet slik at det ligger foran ryggen uten å berøre den.
+
+**RU**
+
+1. Наденьте руку на красную ось у плеча. Кисть смотрит вперёд.
+2. Поверните белую панель так, чтобы она была перед спиной и не касалась её.
+
+**DE**
+
+1. Drücke den Arm auf die rote Achse an der Schulter. Die Hand zeigt nach vorn.
+2. Drehe das weiße Paneel so, dass es vor dem Rücken liegt, ohne ihn zu berühren.
+
+### 108 · [PDF 49](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=49)
+
+![108 · arm-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b.png)
 
 2 × `2780-0` · 1 × `32316-0` · 1 × `32271-0`
 
@@ -2696,9 +2760,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke zwei schwarze Stifte in die letzten beiden Löcher am kurzen Arm eines 3 × 7 Winkelbalkens.
 2. Drücke einen 5L-Balken darauf. Er verlängert den Arm.
 
-### 107 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+### 109 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
 
-![107 · arm-b-hand](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-hand.png)
+![109 · arm-b-hand](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-hand.png)
 
 1 × `92907-71`
 
@@ -2718,9 +2782,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe eine graue Gabel über das Ende des 5L-Balkens. Das ist die Hand.
 
-### 108 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
+### 110 · [PDF 50](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=50)
 
-![108 · arm-b-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-lock.png)
+![110 · arm-b-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-lock.png)
 
 1 × `32062-4`
 
@@ -2740,29 +2804,59 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken.
 
-### 109 · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
+### 111 · [PDF 45](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=45)
 
-![109 · arm-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-mount.png)
+![111 · arm-b-panel](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-panel.png)
+
+1 × `2780-0` · 1 × `61071-15`
 
 **EN**
 
-1. Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.
+1. Push a black pin into the second hole of the long arm, on the side of the hand.
+2. Press the curved white panel onto it by its marked hole. It can still turn.
 
 **NB**
 
-1. Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.
+1. Skyv en svart pinne inn i det andre hullet på den lange armen, på samme side som hånden.
+2. Trykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.
 
 **RU**
 
-1. Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.
+1. Вставьте чёрный штифт во второе отверстие длинного плеча со стороны кисти.
+2. Наденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.
 
 **DE**
 
-1. Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn.
+1. Schiebe einen schwarzen Stift in das zweite Loch des langen Arms, auf der Seite der Hand.
+2. Drücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen.
 
-### 110 · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
+### 112 · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
 
-![110 · wrist-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-wrist-axle.png)
+![112 · arm-b-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-arm-b-mount.png)
+
+**EN**
+
+1. Press the arm onto the red axle at the shoulder. The hand points to the front.
+2. Turn the white panel so that it lies in front of the back without touching it.
+
+**NB**
+
+1. Trykk armen inn på den røde akselen ved skulderen. Hånden peker fremover.
+2. Drei det hvite panelet slik at det ligger foran ryggen uten å berøre den.
+
+**RU**
+
+1. Наденьте руку на красную ось у плеча. Кисть смотрит вперёд.
+2. Поверните белую панель так, чтобы она была перед спиной и не касалась её.
+
+**DE**
+
+1. Drücke den Arm auf die rote Achse an der Schulter. Die Hand zeigt nach vorn.
+2. Drehe das weiße Paneel so, dass es vor dem Rücken liegt, ohne ihn zu berühren.
+
+### 113 · [PDF 52](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=52)
+
+![113 · wrist-axle](../../../../../studio/guides/lessons/cad-tracked/wytch3-wrist-axle.png)
 
 1 × `60485-71`
 
@@ -2782,9 +2876,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe eine 9L-Achse durch beide Hände und den Besenstiel. Sie steht auf beiden Seiten gleich weit vor.
 
-### 111 · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=55)
+### 114 · [PDF 55](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=55)
 
-![111 · handle-panels](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-panels.png)
+![114 · handle-panels](../../../../../studio/guides/lessons/cad-tracked/wytch3-handle-panels.png)
 
 2 × `2780-0` · 1 × `64681-15` · 1 × `64393-15`
 
@@ -2810,9 +2904,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Cloak · Kappe · Плащ · Umhang
 
-### 112 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+### 115 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
 
-![112 · cloak-start](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-start.png)
+![115 · cloak-start](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-start.png)
 
 2 × `6558-1` · 1 × `42003-4`
 
@@ -2832,9 +2926,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe zwei lange blaue Stifte durch die runden Löcher eines roten 3L-Kreuzblocks. Sie stehen auf beiden Seiten gleich weit vor.
 
-### 113 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+### 116 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
 
-![113 · cloak-red](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-red.png)
+![116 · cloak-red](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-red.png)
 
 1 × `32525-4` · 1 × `6558-1`
 
@@ -2858,9 +2952,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Drücke die Löcher 4 und 5 eines roten 11L-Balkens auf beide Stifte.
 2. Stecke von der Seite des Blocks einen langen blauen Stift in Loch 1, außen bündig.
 
-### 114 · [PDF 57](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=57)
+### 117 · [PDF 57](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=57)
 
-![114 · cloak-centre](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-centre.png)
+![117 · cloak-centre](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-centre.png)
 
 2 × `6558-1` · 1 × `32525-4`
 
@@ -2880,9 +2974,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe lange blaue Stifte durch die Löcher 9 und 11 eines zweiten roten 11L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.
 
-### 115 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+### 118 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
 
-![115 · cloak-inner](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-inner.png)
+![118 · cloak-inner](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-inner.png)
 
 2 × `40490-0`
 
@@ -2902,9 +2996,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drücke auf jeder Seite die Löcher 6 und 8 eines schwarzen 9L-Balkens auf die Stifte.
 
-### 116 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+### 119 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
 
-![116 · cloak-outer-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-a.png)
+![119 · cloak-outer-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-a.png)
 
 1 × `40490-0` · 2 × `6558-1`
 
@@ -2928,9 +3022,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Lege einen weiteren 9L-Balken an diese Seite, Löcher 5 und 7 über Löcher 7 und 9 des ersten.
 2. Schiebe lange blaue Stifte durch beide. Sie stehen außen vor.
 
-### 117 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
+### 120 · [PDF 58](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=58)
 
-![117 · cloak-outer-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-b.png)
+![120 · cloak-outer-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-outer-b.png)
 
 1 × `40490-0` · 2 × `6558-1`
 
@@ -2950,9 +3044,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Mach dasselbe mit dem letzten 9L-Balken auf der anderen Seite.
 
-### 118 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+### 121 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
 
-![118 · cloak-tops](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-tops.png)
+![121 · cloak-tops](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-tops.png)
 
 1 × `64393-15` · 1 × `64681-15`
 
@@ -2976,39 +3070,61 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Drücke auf jeder Seite ein langes weißes Paneel auf die zwei Stifte.
 2. Die Spitzen zeigen zum freien Ende des roten Balkens.
 
-### 119 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+### 122 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
 
-![119 · cloak-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-join.png)
+![122 · cloak-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-join.png)
 
-1 × `6558-1` · 1 × `2780-0` · 1 × `64393-15`
+1 × `6558-1`
 
 **EN**
 
-1. Lay the two red beams side by side so that three holes overlap.
-2. Push a long blue pin through hole 11 of the first beam into the second. Put a black pin in hole 10.
-3. Press a long white panel onto both.
+1. Lay the two red beams side by side so that their last three holes overlap.
+2. Push a long blue pin through hole 11 of the beam with the red cross block and into the other beam.
 
 **NB**
 
-1. Legg de to røde bjelkene side om side slik at tre hull overlapper.
-2. Skyv en lang blå pinne gjennom hull 11 på den første bjelken og inn i den andre. Sett en svart pinne i hull 10.
-3. Trykk et langt hvitt panel inn på begge.
+1. Legg de to røde bjelkene side om side slik at de tre siste hullene overlapper.
+2. Skyv en lang blå pinne gjennom hull 11 på bjelken med den røde kryssblokken og inn i den andre bjelken.
 
 **RU**
 
-1. Приложите две красные балки бок о бок, чтобы совпали три отверстия.
-2. Вставьте длинный синий штифт через отверстие 11 первой балки во вторую. Чёрный штифт вставьте в отверстие 10.
-3. Наденьте на оба длинную белую панель.
+1. Приложите две красные балки бок о бок, чтобы совпали три крайних отверстия.
+2. Вставьте длинный синий штифт через отверстие 11 балки с красным крестовым блоком в другую балку.
 
 **DE**
 
-1. Lege die beiden roten Balken so nebeneinander, dass sich drei Löcher überdecken.
-2. Schiebe einen langen blauen Stift durch Loch 11 des ersten Balkens in den zweiten. Stecke einen schwarzen Stift in Loch 10.
-3. Drücke ein langes weißes Paneel auf beide.
+1. Lege die beiden roten Balken so nebeneinander, dass sich ihre letzten drei Löcher überdecken.
+2. Schiebe einen langen blauen Stift durch Loch 11 des Balkens mit dem roten Kreuzblock in den anderen Balken.
 
-### 120 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+### 123 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
 
-![120 · cloak-lid](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-lid.png)
+![123 · cloak-low](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-low.png)
+
+1 × `2780-0` · 1 × `64393-15`
+
+**EN**
+
+1. Push a black pin into hole 10, next to the blue pin.
+2. Press a long white panel onto both pins.
+
+**NB**
+
+1. Skyv en svart pinne inn i hull 10, ved siden av den blå pinnen.
+2. Trykk et langt hvitt panel inn på begge pinnene.
+
+**RU**
+
+1. Вставьте чёрный штифт в отверстие 10, рядом с синим.
+2. Наденьте на оба штифта длинную белую панель.
+
+**DE**
+
+1. Schiebe einen schwarzen Stift in Loch 10 neben dem blauen Stift.
+2. Drücke ein langes weißes Paneel auf beide Stifte.
+
+### 124 · [PDF 59](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=59)
+
+![124 · cloak-lid](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-lid.png)
 
 1 × `6558-1` · 1 × `2780-0` · 1 × `64681-15` · 1 × `32525-4`
 
@@ -3036,33 +3152,37 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 2. Schiebe einen schwarzen Stift in Loch 11.
 3. Drücke das letzte lange weiße Paneel auf beide.
 
-### 121 · [PDF 60](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=60)
+### 125 · [PDF 60](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=60)
 
-![121 · cloak-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-mount.png)
+![125 · cloak-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-mount.png)
 
 **EN**
 
-1. Push the front blue pin of the cloak through the back, just below its bent top.
-2. The white panels hang over the broom.
+1. Hold the cloak with its tail raised.
+2. Push its front blue pin through the back, just below the bent top.
+3. Lower the tail. The white panels now hang over the broom.
 
 **NB**
 
-1. Skyv den fremste blå pinnen på kappen gjennom ryggen, rett under den bøyde toppen.
-2. De hvite panelene henger over kosten.
+1. Hold kappen med halen løftet.
+2. Skyv den fremste blå pinnen gjennom ryggen, rett under den bøyde toppen.
+3. Senk halen. De hvite panelene henger nå over kosten.
 
 **RU**
 
-1. Вставьте передний синий штифт плаща в спину сразу под её изогнутым верхом.
-2. Белые панели свисают над метлой.
+1. Держите плащ задним концом вверх.
+2. Вставьте его передний синий штифт в спину сразу под изогнутым верхом.
+3. Опустите задний конец. Белые панели теперь свисают над метлой.
 
 **DE**
 
-1. Stecke den vorderen blauen Stift des Umhangs durch den Rücken, direkt unter dessen gebogenem Ende.
-2. Die weißen Paneele hängen über dem Besen.
+1. Halte den Umhang mit angehobenem hinteren Ende.
+2. Stecke seinen vorderen blauen Stift durch den Rücken, direkt unter dem gebogenen oberen Ende.
+3. Senke das hintere Ende. Die weißen Paneele hängen nun über dem Besen.
 
-### 122 · [PDF 61](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=61)
+### 126 · [PDF 61](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=61)
 
-![122 · cloak-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-close.png)
+![126 · cloak-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-cloak-close.png)
 
 **EN**
 
@@ -3086,9 +3206,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Head · Hode · Голова · Kopf
 
-### 123 · [PDF 63](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=63)
+### 127 · [PDF 63](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=63)
 
-![123 · head-block](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-block.png)
+![127 · head-block](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-block.png)
 
 3 × `6558-1` · 1 × `4519-71` · 1 × `63869-71`
 
@@ -3112,9 +3232,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe drei lange blaue Stifte durch einen grauen Kreuzblock. Sie stehen auf beiden Seiten gleich weit vor.
 2. Schiebe eine 3L-Achse mittig durch das Kreuzloch.
 
-### 124 · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=64)
+### 128 · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=64)
 
-![124 · head-cheeks](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-cheeks.png)
+![128 · head-cheeks](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-cheeks.png)
 
 2 × `42003-4`
 
@@ -3138,35 +3258,35 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Drücke auf jeder Seite einen roten 3L-Kreuzblock auf die zwei unteren Stifte.
 2. Das Ende mit dem Kreuzloch ist unten.
 
-### 125 · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=64)
+### 129 · [PDF 64](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=64)
 
-![125 · head-temple](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-temple.png)
+![129 · head-temple](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-temple.png)
 
 1 × `42003-4` · 1 × `6558-1`
 
 **EN**
 
 1. Press a third red 3L cross block onto the upper pin on one side, pointing backwards.
-2. Push a long blue pin through its free round hole until it is level outside.
+2. From the inside, push the short end of a long blue pin into its free round hole until it is level outside.
 
 **NB**
 
 1. Trykk en tredje rød 3L-kryssblokk inn på den øverste pinnen på den ene siden, vendt bakover.
-2. Skyv en lang blå pinne gjennom det frie runde hullet til den er i flukt med utsiden.
+2. Skyv den korte enden av en lang blå pinne inn i det frie runde hullet fra innsiden, til den er i flukt med utsiden.
 
 **RU**
 
 1. Наденьте третий красный крестовой блок 3L на верхний штифт с одной стороны, концом назад.
-2. Вставьте длинный синий штифт в его свободное круглое отверстие заподлицо снаружи.
+2. Изнутри вставьте длинный синий штифт коротким концом в его свободное круглое отверстие заподлицо с внешней стороной.
 
 **DE**
 
 1. Drücke einen dritten roten 3L-Kreuzblock auf einer Seite auf den oberen Stift, nach hinten gerichtet.
-2. Schiebe einen langen blauen Stift durch sein freies rundes Loch, bis er außen bündig ist.
+2. Schiebe einen langen blauen Stift mit dem kurzen Ende von innen in das freie runde Loch, bis er außen bündig ist.
 
-### 126 · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
+### 130 · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
 
-![126 · head-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-mount.png)
+![130 · head-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-mount.png)
 
 **EN**
 
@@ -3184,9 +3304,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Stecke diesen Stift durch das dritte Loch von oben im Rücken. Die graue Achse steht vorn senkrecht.
 
-### 127 · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
+### 131 · [PDF 65](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=65)
 
-![127 · head-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-lock.png)
+![131 · head-lock](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-lock.png)
 
 1 × `42003-4`
 
@@ -3206,9 +3326,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drücke den vierten roten 3L-Kreuzblock auf die zwei freien Stifte der anderen Seite.
 
-### 128 · [PDF 68](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=68)
+### 132 · [PDF 68](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=68)
 
-![128 · head-teeth](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-teeth.png)
+![132 · head-teeth](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-teeth.png)
 
 2 × `32062-4` · 2 × `41669-4`
 
@@ -3232,9 +3352,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe eine rote 2L-Achse in das untere Kreuzloch jeder Wange.
 2. Schiebe auf jede Achse einen roten Zahn mit der Spitze nach oben.
 
-### 129 · [PDF 70](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=70)
+### 133 · [PDF 70](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=70)
 
-![129 · head-nose](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-nose.png)
+![133 · head-nose](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-nose.png)
 
 1 × `41669-4` · 1 × `32192-4`
 
@@ -3258,9 +3378,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe oben auf die graue Achse einen roten Zahn mit der Spitze nach vorn. Das ist die Nase.
 2. Schiebe unten einen roten Winkelverbinder als Kinn auf.
 
-### 130 · [PDF 73](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=73)
+### 134 · [PDF 73](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=73)
 
-![130 · head-sockets](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-sockets.png)
+![134 · head-sockets](../../../../../studio/guides/lessons/cad-tracked/wytch3-head-sockets.png)
 
 2 × `32039-71` · 2 × `4519-71`
 
@@ -3284,9 +3404,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Halte auf jeder Seite einen grauen Verbinder über das hintere Kreuzloch, das lange Ende nach vorn.
 2. Schiebe durch jeden Verbinder eine 3L-Achse nach unten in den roten Block.
 
-### 131 · [PDF 75](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=75)
+### 135 · [PDF 75](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=75)
 
-![131 · eyes](../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes.png)
+![135 · eyes](../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes.png)
 
 2 × `4519-71` · 2 × `32123b-14` · 1 × `32184-4`
 
@@ -3310,9 +3430,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher eines roten 3L-Blocks.
 2. Stecke vorn auf jede Achse eine gelbe Halbbuchse. Das sind die Augen.
 
-### 132 · [PDF 76](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=76)
+### 136 · [PDF 76](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=76)
 
-![132 · eyes-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes-join.png)
+![136 · eyes-join](../../../../../studio/guides/lessons/cad-tracked/wytch3-eyes-join.png)
 
 **EN**
 
@@ -3330,9 +3450,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Schiebe beide Achsen in die grauen Verbinder. Die Augen schauen nach vorn.
 
-### 133 · [PDF 78](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=78)
+### 137 · [PDF 78](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=78)
 
-![133 · brow](../../../../../studio/guides/lessons/cad-tracked/wytch3-brow.png)
+![137 · brow](../../../../../studio/guides/lessons/cad-tracked/wytch3-brow.png)
 
 1 × `2780-0` · 1 × `6536-4`
 
@@ -3356,9 +3476,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke von oben einen schwarzen Stift in das mittlere Loch.
 2. Drücke einen roten 2L-Kreuzblock darauf, nach hinten gerichtet.
 
-### 134 · [PDF 81](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=81)
+### 138 · [PDF 81](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=81)
 
-![134 · ears](../../../../../studio/guides/lessons/cad-tracked/wytch3-ears.png)
+![138 · ears](../../../../../studio/guides/lessons/cad-tracked/wytch3-ears.png)
 
 2 × `32184-4` · 2 × `43093-1`
 
@@ -3384,9 +3504,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 ## Hat crown · Hattepull · Тулья шляпы · Hutkrone
 
-### 135 · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=83)
+### 139 · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=83)
 
-![135 · crown-half-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-a.png)
+![139 · crown-half-a](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-a.png)
 
 2 × `2780-0` · 1 × `64683-15` · 1 × `64391-15`
 
@@ -3410,9 +3530,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke zwei schwarze Stifte in die äußeren Löcher der Reihe innen in einem kleinen weißen Paneel.
 2. Drücke das spiegelbildliche Paneel Rücken an Rücken darauf.
 
-### 136 · [PDF 84](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=84)
+### 140 · [PDF 84](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=84)
 
-![136 · crown-ribs](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-ribs.png)
+![140 · crown-ribs](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-ribs.png)
 
 2 × `32524-0` · 2 × `6558-1`
 
@@ -3436,9 +3556,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schiebe durch das Endloch von zwei 7L-Balken je einen langen blauen Stift.
 2. Stecke die Stifte in die runden Ecklöcher innen in der weißen Hälfte. Die Balken lehnen oben aneinander.
 
-### 137 · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=83)
+### 141 · [PDF 83](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=83)
 
-![137 · crown-half-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-b.png)
+![141 · crown-half-b](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-half-b.png)
 
 2 × `2780-0` · 1 × `64391-15` · 1 × `64683-15`
 
@@ -3458,9 +3578,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Baue die zweite Hälfte genauso mit den letzten beiden kleinen weißen Paneelen.
 
-### 138 · [PDF 85](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=85)
+### 142 · [PDF 85](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=85)
 
-![138 · crown-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-close.png)
+![142 · crown-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-close.png)
 
 **EN**
 
@@ -3478,9 +3598,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Drücke die zweite Hälfte auf beide blauen Stifte, bis sich die weißen Kanten berühren.
 
-### 139 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
+### 143 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
 
-![139 · crown-sides](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-sides.png)
+![143 · crown-sides](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-sides.png)
 
 4 × `2780-0` · 2 × `32140-0`
 
@@ -3504,9 +3624,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Schau von unten in den Hut. Stecke auf jeder geschlossenen Seite zwei schwarze Stifte in die Löcher an der Naht.
 2. Drücke auf jedes Paar den kurzen Arm eines L-Balkens. Der lange Arm zeigt nach außen.
 
-### 140 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
+### 144 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
 
-![140 · crown-front](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-front.png)
+![144 · crown-front](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-front.png)
 
 3 × `2780-0` · 1 × `60484-0`
 
@@ -3534,9 +3654,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 2. Drücke einen T-Balken darauf, Steg nach außen.
 3. Stecke von oben einen schwarzen Stift in das Endloch des Stegs.
 
-### 141 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
+### 145 · [PDF 86](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=86)
 
-![141 · crown-rear](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-rear.png)
+![145 · crown-rear](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-rear.png)
 
 3 × `2780-0` · 1 × `60484-0`
 
@@ -3556,31 +3676,35 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 
 1. Befestige den zweiten T-Balken genauso auf der gegenüberliegenden Seite.
 
-### 142 · [PDF 88](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=88)
+### 146 · [PDF 88](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=88)
 
-![142 · crown-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-mount.png)
+![146 · crown-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-crown-mount.png)
 
 **EN**
 
 1. Lower the hat onto the two blue pins on the head. One T beam points to the front.
+2. If the hat touches the back, tilt the head back a little.
 
 **NB**
 
 1. Senk hatten ned på de to blå pinnene på hodet. Den ene T-bjelken peker fremover.
+2. Hvis hatten berører ryggen, vipp hodet litt bakover.
 
 **RU**
 
 1. Опустите шляпу на два синих штифта на голове. Одна Т-образная балка смотрит вперёд.
+2. Если шляпа касается спины, немного наклоните голову назад.
 
 **DE**
 
 1. Senke den Hut auf die beiden blauen Stifte am Kopf. Ein T-Balken zeigt nach vorn.
+2. Wenn der Hut den Rücken berührt, neige den Kopf etwas nach hinten.
 
 ## Hat brim · Hattebrem · Поля шляпы · Hutkrempe
 
-### 143 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+### 147 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
 
-![143 · brim-a-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-long.png)
+![147 · brim-a-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-long.png)
 
 3 × `2780-0` · 1 × `32523-0` · 1 × `32524-0`
 
@@ -3604,9 +3728,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke schwarze Stifte in die Löcher 1, 4 und 6 eines 7L-Balkens.
 2. Drücke einen 3L-Balken auf die Stifte in den Löchern 4 und 6.
 
-### 144 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+### 148 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
 
-![144 · brim-a-short](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-short.png)
+![148 · brim-a-short](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-short.png)
 
 3 × `2780-0` · 1 × `6536-4` · 1 × `32316-0`
 
@@ -3630,9 +3754,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke schwarze Stifte in die Löcher 1, 2 und 4 eines 5L-Balkens.
 2. Drücke das runde Loch eines roten 2L-Kreuzblocks auf den Stift in Loch 4. Er liegt über Loch 3.
 
-### 145 · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=92)
+### 149 · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=92)
 
-![145 · brim-a-corner](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-corner.png)
+![149 · brim-a-corner](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-a-corner.png)
 
 1 × `32526-0`
 
@@ -3656,9 +3780,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Lege beide Balken im rechten Winkel hin, Stifte nach oben.
 2. Drücke einen 3 × 5 L-Balken auf die drei freien Stifte.
 
-### 146 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
+### 150 · [PDF 90](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=90)
 
-![146 · brim-b-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-long.png)
+![150 · brim-b-long](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-long.png)
 
 3 × `2780-0` · 1 × `32523-0` · 1 × `32524-0`
 
@@ -3686,9 +3810,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 2. Stecke schwarze Stifte in die Löcher 1, 4 und 6 eines 7L-Balkens.
 3. Drücke einen 3L-Balken auf die Stifte in den Löchern 4 und 6.
 
-### 147 · [PDF 91](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=91)
+### 151 · [PDF 91](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=91)
 
-![147 · brim-b-short](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-short.png)
+![151 · brim-b-short](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-short.png)
 
 3 × `2780-0` · 1 × `43093-1` · 1 × `60483-0` · 1 × `32316-0`
 
@@ -3712,9 +3836,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Stecke schwarze Stifte in die Löcher 1, 2 und 4 eines 5L-Balkens und einen blauen in Loch 3, rundes Ende nach unten.
 2. Drücke einen 2L-Balken auf die Stifte in den Löchern 3 und 4.
 
-### 148 · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=92)
+### 152 · [PDF 92](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=92)
 
-![148 · brim-b-corner](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-corner.png)
+![152 · brim-b-corner](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-b-corner.png)
 
 1 × `32526-0`
 
@@ -3738,9 +3862,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 1. Lege beide Balken im rechten Winkel hin, Stifte nach oben.
 2. Drücke einen 3 × 5 L-Balken auf die drei freien Stifte.
 
-### 149 · [PDF 93](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=93)
+### 153 · [PDF 93](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=93)
 
-![149 · brim-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-close.png)
+![153 · brim-close](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-close.png)
 
 4 × `2780-0` · 2 × `32523-0`
 
@@ -3768,9 +3892,9 @@ Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com. TRACK3R
 2. Stecke in jedes der vier freien Enden einen schwarzen Stift.
 3. Drücke auf jedes Paar einen 3L-Balken.
 
-### 150 · [PDF 94](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=94)
+### 154 · [PDF 94](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=94)
 
-![150 · brim-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-mount.png)
+![154 · brim-mount](../../../../../studio/guides/lessons/cad-tracked/wytch3-brim-mount.png)
 
 **EN**
 

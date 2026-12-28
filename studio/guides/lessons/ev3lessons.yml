@@ -4513,7 +4513,7 @@ wytch3:
           text: ["Fit a red bush in the middle of a 5L axle.\nPush a large gear against it from each side.", "Sett en rød bøssing midt på en 5L-aksel.\nSkyv et stort tannhjul inn mot den fra hver side.", "Наденьте на середину оси 5L красную втулку.\nПридвиньте к ней с каждой стороны большую шестерню.", "Setze eine rote Buchse auf die Mitte einer 5L-Achse.\nSchiebe von jeder Seite ein großes Zahnrad dagegen."]
         - plate: wytch3-track-left-gear-join
           hint: "added"
-          text: ["Push the gear axle into the free hole in the middle of the 13L beam.", "Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.", "Вставьте ось с шестернями в свободное отверстие посередине балки 13L.", "Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens."]
+          text: ["Push the gear axle into the marked hole of the 13L beam. It is right beside the middle hole.", "Skyv tannhjulsakselen inn i det merkede hullet i 13L-bjelken. Det er rett ved siden av det midterste hullet.", "Вставьте ось с шестернями в отмеченное отверстие балки 13L. Оно сразу рядом со средним.", "Schiebe die Achse mit den Zahnrädern in das markierte Loch des 13L-Balkens. Es liegt direkt neben dem mittleren Loch."]
         - plate: wytch3-track-left-rear-rim
           hint: "added secondView"
           text: ["Push a 5L axle through the free end hole from behind.\nFit the other rim with its spokes towards you and a yellow half bush.", "Skyv en 5L-aksel gjennom det ledige endehullet bakfra.\nSett på den andre felgen med eikene mot deg og en gul halvbøssing.", "Вставьте сзади в свободное крайнее отверстие ось 5L.\nНаденьте второй обод спицами к себе и жёлтую полувтулку.", "Schiebe eine 5L-Achse von hinten durch das freie Endloch.\nStecke die zweite Felge mit den Speichen zu dir und eine gelbe Halbbuchse auf."]
@@ -4546,7 +4546,7 @@ wytch3:
           text: ["Fit a red bush in the middle of a 5L axle.\nPush a large gear against it from each side.", "Sett en rød bøssing midt på en 5L-aksel.\nSkyv et stort tannhjul inn mot den fra hver side.", "Наденьте на середину оси 5L красную втулку.\nПридвиньте к ней с каждой стороны большую шестерню.", "Setze eine rote Buchse auf die Mitte einer 5L-Achse.\nSchiebe von jeder Seite ein großes Zahnrad dagegen."]
         - plate: wytch3-track-right-gear-join
           hint: "added"
-          text: ["Push the gear axle into the free hole in the middle of the 13L beam.", "Skyv tannhjulsakselen inn i det ledige hullet midt på 13L-bjelken.", "Вставьте ось с шестернями в свободное отверстие посередине балки 13L.", "Schiebe die Achse mit den Zahnrädern in das freie Loch in der Mitte des 13L-Balkens."]
+          text: ["Push the gear axle into the marked hole of the 13L beam. It is right beside the middle hole.", "Skyv tannhjulsakselen inn i det merkede hullet i 13L-bjelken. Det er rett ved siden av det midterste hullet.", "Вставьте ось с шестернями в отмеченное отверстие балки 13L. Оно сразу рядом со средним.", "Schiebe die Achse mit den Zahnrädern in das markierte Loch des 13L-Balkens. Es liegt direkt neben dem mittleren Loch."]
         - plate: wytch3-track-right-rear-rim
           hint: "added secondView"
           text: ["Push a 5L axle through the free end hole from behind.\nFit the other rim with its spokes towards you and a yellow half bush.", "Skyv en 5L-aksel gjennom det ledige endehullet bakfra.\nSett på den andre felgen med eikene mot deg og en gul halvbøssing.", "Вставьте сзади в свободное крайнее отверстие ось 5L.\nНаденьте второй обод спицами к себе и жёлтую полувтулку.", "Schiebe eine 5L-Achse von hinten durch das freie Endloch.\nStecke die zweite Felge mit den Speichen zu dir und eine gelbe Halbbuchse auf."]
@@ -4563,7 +4563,7 @@ wytch3:
       steps:
         - plate: wytch3-lead-b
           hint: ""
-          text: ["Push one plug of a 25 cm cable into the large motor beside port D. All cables are black, colours only show the routes.\nLoop the cable clear of the track and push the other plug into port B until it clicks.", "Sett den ene pluggen på en 25 cm-kabel i den store motoren ved port D. Alle kablene er svarte, fargene viser bare hvor de går.\nLegg kabelen i en løkke unna beltet og skyv den andre pluggen inn i port B til den klikker.", "Вставьте один разъём кабеля 25 см в большой мотор рядом с портом D. Все кабели чёрные, цвета только показывают их путь.\nУложите кабель петлёй в стороне от гусеницы и вставьте другой разъём в порт B до щелчка.", "Stecke ein Ende eines 25-cm-Kabels in den großen Motor neben Anschluss D. Alle Kabel sind schwarz, die Farben zeigen nur den Verlauf.\nLege das Kabel in einer Schlaufe neben die Kette und stecke das andere Ende in Anschluss B, bis es klickt."]
+          text: ["Push one plug of a 25 cm cable into the large motor beside port D. All cables are black, colours only show the routes.\nLoop the cable clear of the track and push the other plug into port B until it clicks.", "Sett den ene pluggen på en 25 cm-kabel i den store motoren ved port D. Alle kablene er svarte, fargene viser bare hvor de går.\nLegg kabelen i en løkke unna beltet og skyv den andre pluggen inn i port B til den klikker.", "Вставьте один разъём кабеля 25 см в большой мотор рядом с портом D. Все кабели чёрные, цвета только показывают их путь.\nУложите кабель петлёй в стороне от гусеницы и вставьте другой разъём в порт B до щелчка.", "Stecke ein Ende eines 25-cm-Kabels in den großen Motor neben Anschluss D. Alle Kabel sind schwarz, die Farben zeigen nur den Verlauf.\nLege das Kabel in einer Schlaufe frei von der Kette und stecke das andere Ende in Anschluss B, bis es klickt."]
         - plate: wytch3-lead-c
           hint: ""
           text: ["Push one plug of another 25 cm cable into the large motor beside port A.\nLoop it low in front of the frame, clear of the track, and push the other plug into port C until it clicks.", "Sett den ene pluggen på en ny 25 cm-kabel i den store motoren ved port A.\nLegg den i en lav løkke foran rammen, unna beltet, og skyv den andre pluggen inn i port C til den klikker.", "Вставьте один разъём второго кабеля 25 см в большой мотор рядом с портом A.\nУложите его низкой петлёй перед рамой в стороне от гусеницы и вставьте другой разъём в порт C до щелчка.", "Stecke ein Ende eines weiteren 25-cm-Kabels in den großen Motor neben Anschluss A.\nLege es in einer tiefen Schlaufe vor den Rahmen, frei von der Kette, und stecke das andere Ende in Anschluss C, bis es klickt."]
@@ -4596,9 +4596,12 @@ wytch3:
         - plate: wytch3-mm-mount
           hint: "added"
           text: ["Lower the motor behind the EV3, above the red hubs.\nHold it there. The next pins lock it.", "Senk motoren ned bak EV3-en, over de røde navene.\nHold den der. De neste pinnene låser den.", "Опустите мотор позади EV3 над красными ступицами.\nПридержите его. Следующие штифты закрепят его.", "Senke den Motor hinter dem EV3 über den roten Naben ab.\nHalte ihn fest. Die nächsten Stifte sichern ihn."]
-        - plate: wytch3-mm-pins
+        - plate: wytch3-mm-side-a
           hint: "added secondView"
-          text: ["On each side, push a red pin through the drive motor into the bent beam.\nPut a red bush on a brown 3L axle with stud and push it into the hole next to it.", "Skyv en rød pinne gjennom drivmotoren og inn i den bøyde bjelken på hver side.\nSett en rød bøssing på en brun 3L-aksel med knott og skyv den inn i hullet ved siden av.", "С каждой стороны вставьте красный штифт через приводной мотор в изогнутую балку.\nНаденьте красную втулку на коричневую ось 3L с выступом и вставьте её в соседнее отверстие.", "Schiebe auf jeder Seite einen roten Stift durch den Antriebsmotor in den gebogenen Balken.\nSetze eine rote Buchse auf eine braune 3L-Achse mit Noppe und schiebe sie in das Loch daneben."]
+          text: ["Push a red pin through the drive motor into the bent beam.\nPut a red bush on a brown 3L axle with stud.\nPush the axle into the hole next to the red pin.", "Skyv en rød pinne gjennom drivmotoren og inn i den bøyde bjelken.\nSett en rød bøssing på en brun 3L-aksel med knott.\nSkyv akselen inn i hullet ved siden av den røde pinnen.", "Вставьте красный штифт через приводной мотор в изогнутую балку.\nНаденьте красную втулку на коричневую ось 3L с выступом.\nВставьте ось в отверстие рядом с красным штифтом.", "Schiebe einen roten Stift durch den Antriebsmotor in den gebogenen Balken.\nSetze eine rote Buchse auf eine braune 3L-Achse mit Noppe.\nSchiebe die Achse in das Loch neben dem roten Stift."]
+        - plate: wytch3-mm-side-b
+          hint: "added secondView"
+          text: ["Do the same on the other side: first the red pin, then the axle with its bush.", "Gjør det samme på den andre siden: først den røde pinnen, så akselen med bøssingen.", "Сделайте то же с другой стороны: сначала красный штифт, затем ось с втулкой.", "Mache dasselbe auf der anderen Seite: zuerst den roten Stift, dann die Achse mit der Buchse."]
         - plate: wytch3-lead-a
           hint: ""
           text: ["Push one plug of a 35 cm cable into the back of the medium motor.\nLead it down past the EV3 beside port A and under the frame.\nBring it up again and push the plug into port A until it clicks.", "Sett den ene pluggen på en 35 cm-kabel bak i den mellomstore motoren.\nFør den ned langs EV3-en på siden ved port A og videre under rammen.\nTa den opp i den andre enden og skyv pluggen inn i port A til den klikker.", "Вставьте один разъём кабеля 35 см сзади в средний мотор.\nПроведите кабель вниз вдоль EV3 со стороны порта A и дальше под рамой.\nПоднимите его с другого конца и вставьте разъём в порт A до щелчка.", "Stecke ein Ende eines 35-cm-Kabels hinten in den mittleren Motor.\nFühre es auf der Seite von Anschluss A am EV3 hinab und unter dem Rahmen hindurch.\nFühre es am anderen Ende hoch und stecke es in Anschluss A, bis es klickt."]
@@ -4655,7 +4658,7 @@ wytch3:
         - plate: wytch3-bearing-beams
           page: 6
           hint: "added"
-          text: ["Press a 3L beam onto both pins of the block next to the pulley.\nPut a black pin in the middle hole of each beam.", "Trykk en 3L-bjelke inn på hver pinne på blokken ved remskiven.\nSett en svart pinne i det midterste hullet i hver bjelke.", "Наденьте по балке 3L на оба штифта блока рядом со шкивом.\nВставьте чёрный штифт в среднее отверстие каждой балки.", "Drücke auf beide Stifte des Blocks neben der Riemenscheibe je einen 3L-Balken.\nStecke in das mittlere Loch jedes Balkens einen schwarzen Stift."]
+          text: ["Press a 3L beam onto each of the two pins of the block next to the pulley.\nPut a black pin in the middle hole of each beam.", "Trykk en 3L-bjelke inn på hver av de to pinnene på blokken ved remskiven.\nSett en svart pinne i det midterste hullet i hver bjelke.", "Наденьте на каждый из двух штифтов блока рядом со шкивом балку 3L.\nВставьте чёрный штифт в среднее отверстие каждой балки.", "Drücke auf jeden der beiden Stifte des Blocks neben der Riemenscheibe einen 3L-Balken.\nStecke in das mittlere Loch jedes Balkens einen schwarzen Stift."]
         - plate: wytch3-handle-start
           page: 7
           hint: "added"
@@ -4815,19 +4818,19 @@ wytch3:
         - plate: wytch3-chest-a
           page: 45
           hint: "added"
-          text: ["Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.\nPress a curved white panel onto one pin and a 2L beam onto the other.", "Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.\nTrykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.", "Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.\nНаденьте на один штифт изогнутую белую панель, на другой — балку 2L.", "Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.\nDrücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken."]
+          text: ["Push a long blue pin through hole 2 of a 5L beam. It sticks out equally on both sides.\nPush a black pin into hole 4 from one side.\nPress the round hole of a 2L beam onto the blue pin from the other side.", "Skyv en lang blå pinne gjennom hull 2 på en 5L-bjelke. Den stikker like langt ut på begge sider.\nSkyv en svart pinne inn i hull 4 fra én side.\nTrykk det runde hullet på en 2L-bjelke inn på den blå pinnen fra motsatt side.", "Вставьте длинный синий штифт в отверстие 2 балки 5L. Он выступает одинаково с обеих сторон.\nС одной стороны вставьте чёрный штифт в отверстие 4.\nС другой стороны наденьте на синий штифт балку 2L круглым отверстием.", "Schiebe einen langen blauen Stift durch Loch 2 eines 5L-Balkens. Er steht auf beiden Seiten gleich weit vor.\nSchiebe von einer Seite einen schwarzen Stift in Loch 4.\nDrücke von der anderen Seite einen 2L-Balken mit dem runden Loch auf den blauen Stift."]
         - plate: wytch3-chest-a-mount
           page: 46
           hint: "added"
-          text: ["Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.\nPut a red 2L axle in the cross hole and a black pin in the hole next to it.", "Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.\nSett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.", "Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.\nВставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.", "Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.\nStecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben."]
+          text: ["Push both pins into the 9L beam of the back, into holes 6 and 8 counted from below.\nPush a red 2L axle into the cross hole of the 2L beam.", "Skyv begge pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.\nSkyv en rød 2L-aksel inn i krysshullet på 2L-bjelken.", "Вставьте оба штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.\nВставьте красную ось 2L в крестовое отверстие балки 2L.", "Stecke beide Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.\nSchiebe eine rote 2L-Achse in das Kreuzloch des 2L-Balkens."]
         - plate: wytch3-chest-b
           page: 45
           hint: "added"
-          text: ["Push long blue pins into holes 2 and 4 of a 5L beam. They stick out equally on both sides.\nPress a curved white panel onto one pin and a 2L beam onto the other.", "Skyv lange blå pinner inn i hull 2 og 4 på en 5L-bjelke. De stikker like langt ut på begge sider.\nTrykk et buet hvitt panel inn på den ene pinnen og en 2L-bjelke inn på den andre.", "Вставьте длинные синие штифты в отверстия 2 и 4 балки 5L. Они выступают одинаково с обеих сторон.\nНаденьте на один штифт изогнутую белую панель, на другой — балку 2L.", "Stecke lange blaue Stifte in die Löcher 2 und 4 eines 5L-Balkens. Sie stehen auf beiden Seiten gleich weit vor.\nDrücke auf einen Stift ein gewölbtes weißes Paneel und auf den anderen einen 2L-Balken."]
+          text: ["Push a long blue pin through hole 2 of a 5L beam. It sticks out equally on both sides.\nPush a black pin into hole 4 from one side.\nPress the round hole of a 2L beam onto the blue pin from the other side.", "Skyv en lang blå pinne gjennom hull 2 på en 5L-bjelke. Den stikker like langt ut på begge sider.\nSkyv en svart pinne inn i hull 4 fra én side.\nTrykk det runde hullet på en 2L-bjelke inn på den blå pinnen fra motsatt side.", "Вставьте длинный синий штифт в отверстие 2 балки 5L. Он выступает одинаково с обеих сторон.\nС одной стороны вставьте чёрный штифт в отверстие 4.\nС другой стороны наденьте на синий штифт балку 2L круглым отверстием.", "Schiebe einen langen blauen Stift durch Loch 2 eines 5L-Balkens. Er steht auf beiden Seiten gleich weit vor.\nSchiebe von einer Seite einen schwarzen Stift in Loch 4.\nDrücke von der anderen Seite einen 2L-Balken mit dem runden Loch auf den blauen Stift."]
         - plate: wytch3-chest-b-mount
           page: 47
           hint: "added"
-          text: ["Push both blue pins into the 9L beam of the back, into holes 6 and 8 counted from below.\nPut a red 2L axle in the cross hole and a black pin in the hole next to it.", "Skyv begge de blå pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.\nSett en rød 2L-aksel i krysshullet og en svart pinne i hullet ved siden av.", "Вставьте оба синих штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.\nВставьте красную ось 2L в крестовое отверстие и чёрный штифт в соседнее.", "Stecke beide blauen Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.\nStecke eine rote 2L-Achse in das Kreuzloch und einen schwarzen Stift in das Loch daneben."]
+          text: ["Push both pins into the 9L beam of the back, into holes 6 and 8 counted from below.\nPush a red 2L axle into the cross hole of the 2L beam.", "Skyv begge pinnene inn i 9L-bjelken i ryggen, i hull 6 og 8 talt nedenfra.\nSkyv en rød 2L-aksel inn i krysshullet på 2L-bjelken.", "Вставьте оба штифта в балку 9L спины, в отверстия 6 и 8, считая снизу.\nВставьте красную ось 2L в крестовое отверстие балки 2L.", "Stecke beide Stifte in den 9L-Balken des Rückens, in die Löcher 6 und 8 von unten.\nSchiebe eine rote 2L-Achse in das Kreuzloch des 2L-Balkens."]
         - plate: wytch3-arm-a
           page: 49
           hint: "added"
@@ -4840,10 +4843,14 @@ wytch3:
           page: 50
           hint: "added"
           text: ["Lock the hand with a red 2L axle through the fork and the beam.", "Lås hånden med en rød 2L-aksel gjennom gaffelen og bjelken.", "Закрепите кисть красной осью 2L через вилку и балку.", "Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken."]
+        - plate: wytch3-arm-a-panel
+          page: 45
+          hint: "added"
+          text: ["Push a black pin into the second hole of the long arm, on the side of the hand.\nPress the curved white panel onto it by its marked hole. It can still turn.", "Skyv en svart pinne inn i det andre hullet på den lange armen, på samme side som hånden.\nTrykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.", "Вставьте чёрный штифт во второе отверстие длинного плеча со стороны кисти.\nНаденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.", "Schiebe einen schwarzen Stift in das zweite Loch des langen Arms, auf der Seite der Hand.\nDrücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen."]
         - plate: wytch3-arm-a-mount
           page: 51
           hint: "added"
-          text: ["Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.", "Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.", "Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.", "Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn."]
+          text: ["Press the arm onto the red axle at the shoulder. The hand points to the front.\nTurn the white panel so that it lies in front of the back without touching it.", "Trykk armen inn på den røde akselen ved skulderen. Hånden peker fremover.\nDrei det hvite panelet slik at det ligger foran ryggen uten å berøre den.", "Наденьте руку на красную ось у плеча. Кисть смотрит вперёд.\nПоверните белую панель так, чтобы она была перед спиной и не касалась её.", "Drücke den Arm auf die rote Achse an der Schulter. Die Hand zeigt nach vorn.\nDrehe das weiße Paneel so, dass es vor dem Rücken liegt, ohne ihn zu berühren."]
         - plate: wytch3-arm-b
           page: 49
           hint: "added"
@@ -4856,10 +4863,14 @@ wytch3:
           page: 50
           hint: "added"
           text: ["Lock the hand with a red 2L axle through the fork and the beam.", "Lås hånden med en rød 2L-aksel gjennom gaffelen og bjelken.", "Закрепите кисть красной осью 2L через вилку и балку.", "Sichere die Hand mit einer roten 2L-Achse durch Gabel und Balken."]
+        - plate: wytch3-arm-b-panel
+          page: 45
+          hint: "added"
+          text: ["Push a black pin into the second hole of the long arm, on the side of the hand.\nPress the curved white panel onto it by its marked hole. It can still turn.", "Skyv en svart pinne inn i det andre hullet på den lange armen, på samme side som hånden.\nTrykk det buede hvite panelet inn på den med det merkede hullet. Panelet kan fortsatt dreies.", "Вставьте чёрный штифт во второе отверстие длинного плеча со стороны кисти.\nНаденьте на него изогнутую белую панель отмеченным отверстием. Панель ещё можно поворачивать.", "Schiebe einen schwarzen Stift in das zweite Loch des langen Arms, auf der Seite der Hand.\nDrücke das gewölbte weiße Paneel mit dem markierten Loch darauf. Es lässt sich noch drehen."]
         - plate: wytch3-arm-b-mount
           page: 52
           hint: "added"
-          text: ["Press the arm onto the red axle and the black pin at the shoulder. The hand points to the front.", "Trykk armen inn på den røde akselen og den svarte pinnen ved skulderen. Hånden peker fremover.", "Наденьте руку на красную ось и чёрный штифт у плеча. Кисть смотрит вперёд.", "Drücke den Arm auf die rote Achse und den schwarzen Stift an der Schulter. Die Hand zeigt nach vorn."]
+          text: ["Press the arm onto the red axle at the shoulder. The hand points to the front.\nTurn the white panel so that it lies in front of the back without touching it.", "Trykk armen inn på den røde akselen ved skulderen. Hånden peker fremover.\nDrei det hvite panelet slik at det ligger foran ryggen uten å berøre den.", "Наденьте руку на красную ось у плеча. Кисть смотрит вперёд.\nПоверните белую панель так, чтобы она была перед спиной и не касалась её.", "Drücke den Arm auf die rote Achse an der Schulter. Die Hand zeigt nach vorn.\nDrehe das weiße Paneel so, dass es vor dem Rücken liegt, ohne ihn zu berühren."]
         - plate: wytch3-wrist-axle
           page: 52
           hint: "added"
@@ -4901,7 +4912,11 @@ wytch3:
         - plate: wytch3-cloak-join
           page: 59
           hint: "added"
-          text: ["Lay the two red beams side by side so that three holes overlap.\nPush a long blue pin through hole 11 of the first beam into the second. Put a black pin in hole 10.\nPress a long white panel onto both.", "Legg de to røde bjelkene side om side slik at tre hull overlapper.\nSkyv en lang blå pinne gjennom hull 11 på den første bjelken og inn i den andre. Sett en svart pinne i hull 10.\nTrykk et langt hvitt panel inn på begge.", "Приложите две красные балки бок о бок, чтобы совпали три отверстия.\nВставьте длинный синий штифт через отверстие 11 первой балки во вторую. Чёрный штифт вставьте в отверстие 10.\nНаденьте на оба длинную белую панель.", "Lege die beiden roten Balken so nebeneinander, dass sich drei Löcher überdecken.\nSchiebe einen langen blauen Stift durch Loch 11 des ersten Balkens in den zweiten. Stecke einen schwarzen Stift in Loch 10.\nDrücke ein langes weißes Paneel auf beide."]
+          text: ["Lay the two red beams side by side so that their last three holes overlap.\nPush a long blue pin through hole 11 of the beam with the red cross block and into the other beam.", "Legg de to røde bjelkene side om side slik at de tre siste hullene overlapper.\nSkyv en lang blå pinne gjennom hull 11 på bjelken med den røde kryssblokken og inn i den andre bjelken.", "Приложите две красные балки бок о бок, чтобы совпали три крайних отверстия.\nВставьте длинный синий штифт через отверстие 11 балки с красным крестовым блоком в другую балку.", "Lege die beiden roten Balken so nebeneinander, dass sich ihre letzten drei Löcher überdecken.\nSchiebe einen langen blauen Stift durch Loch 11 des Balkens mit dem roten Kreuzblock in den anderen Balken."]
+        - plate: wytch3-cloak-low
+          page: 59
+          hint: "added"
+          text: ["Push a black pin into hole 10, next to the blue pin.\nPress a long white panel onto both pins.", "Skyv en svart pinne inn i hull 10, ved siden av den blå pinnen.\nTrykk et langt hvitt panel inn på begge pinnene.", "Вставьте чёрный штифт в отверстие 10, рядом с синим.\nНаденьте на оба штифта длинную белую панель.", "Schiebe einen schwarzen Stift in Loch 10 neben dem blauen Stift.\nDrücke ein langes weißes Paneel auf beide Stifte."]
         - plate: wytch3-cloak-lid
           page: 59
           hint: "added"
@@ -4909,7 +4924,7 @@ wytch3:
         - plate: wytch3-cloak-mount
           page: 60
           hint: "added"
-          text: ["Push the front blue pin of the cloak through the back, just below its bent top.\nThe white panels hang over the broom.", "Skyv den fremste blå pinnen på kappen gjennom ryggen, rett under den bøyde toppen.\nDe hvite panelene henger over kosten.", "Вставьте передний синий штифт плаща в спину сразу под её изогнутым верхом.\nБелые панели свисают над метлой.", "Stecke den vorderen blauen Stift des Umhangs durch den Rücken, direkt unter dessen gebogenem Ende.\nDie weißen Paneele hängen über dem Besen."]
+          text: ["Hold the cloak with its tail raised.\nPush its front blue pin through the back, just below the bent top.\nLower the tail. The white panels now hang over the broom.", "Hold kappen med halen løftet.\nSkyv den fremste blå pinnen gjennom ryggen, rett under den bøyde toppen.\nSenk halen. De hvite panelene henger nå over kosten.", "Держите плащ задним концом вверх.\nВставьте его передний синий штифт в спину сразу под изогнутым верхом.\nОпустите задний конец. Белые панели теперь свисают над метлой.", "Halte den Umhang mit angehobenem hinteren Ende.\nStecke seinen vorderen blauen Stift durch den Rücken, direkt unter dem gebogenen oberen Ende.\nSenke das hintere Ende. Die weißen Paneele hängen nun über dem Besen."]
         - plate: wytch3-cloak-close
           page: 61
           hint: "added secondView"
@@ -4927,7 +4942,7 @@ wytch3:
         - plate: wytch3-head-temple
           page: 64
           hint: "added"
-          text: ["Press a third red 3L cross block onto the upper pin on one side, pointing backwards.\nPush a long blue pin through its free round hole until it is level outside.", "Trykk en tredje rød 3L-kryssblokk inn på den øverste pinnen på den ene siden, vendt bakover.\nSkyv en lang blå pinne gjennom det frie runde hullet til den er i flukt med utsiden.", "Наденьте третий красный крестовой блок 3L на верхний штифт с одной стороны, концом назад.\nВставьте длинный синий штифт в его свободное круглое отверстие заподлицо снаружи.", "Drücke einen dritten roten 3L-Kreuzblock auf einer Seite auf den oberen Stift, nach hinten gerichtet.\nSchiebe einen langen blauen Stift durch sein freies rundes Loch, bis er außen bündig ist."]
+          text: ["Press a third red 3L cross block onto the upper pin on one side, pointing backwards.\nFrom the inside, push the short end of a long blue pin into its free round hole until it is level outside.", "Trykk en tredje rød 3L-kryssblokk inn på den øverste pinnen på den ene siden, vendt bakover.\nSkyv den korte enden av en lang blå pinne inn i det frie runde hullet fra innsiden, til den er i flukt med utsiden.", "Наденьте третий красный крестовой блок 3L на верхний штифт с одной стороны, концом назад.\nИзнутри вставьте длинный синий штифт коротким концом в его свободное круглое отверстие заподлицо с внешней стороной.", "Drücke einen dritten roten 3L-Kreuzblock auf einer Seite auf den oberen Stift, nach hinten gerichtet.\nSchiebe einen langen blauen Stift mit dem kurzen Ende von innen in das freie runde Loch, bis er außen bündig ist."]
         - plate: wytch3-head-mount
           page: 65
           hint: "added"
@@ -4980,7 +4995,7 @@ wytch3:
           text: ["Build the second half in the same way with the last two small white panels.", "Bygg den andre halvdelen på samme måte med de to siste små hvite panelene.", "Соберите вторую половину так же из двух последних малых белых панелей.", "Baue die zweite Hälfte genauso mit den letzten beiden kleinen weißen Paneelen."]
         - plate: wytch3-crown-close
           page: 85
-          hint: "added"
+          hint: "added secondView"
           text: ["Press the second half onto both blue pins until the white edges meet.", "Trykk den andre halvdelen inn på begge de blå pinnene til de hvite kantene møtes.", "Наденьте вторую половину на оба синих штифта, пока белые края не сойдутся.", "Drücke die zweite Hälfte auf beide blauen Stifte, bis sich die weißen Kanten berühren."]
         - plate: wytch3-crown-sides
           page: 86
@@ -4997,7 +5012,7 @@ wytch3:
         - plate: wytch3-crown-mount
           page: 88
           hint: "added secondView"
-          text: ["Lower the hat onto the two blue pins on the head. One T beam points to the front.", "Senk hatten ned på de to blå pinnene på hodet. Den ene T-bjelken peker fremover.", "Опустите шляпу на два синих штифта на голове. Одна Т-образная балка смотрит вперёд.", "Senke den Hut auf die beiden blauen Stifte am Kopf. Ein T-Balken zeigt nach vorn."]
+          text: ["Lower the hat onto the two blue pins on the head. One T beam points to the front.\nIf the hat touches the back, tilt the head back a little.", "Senk hatten ned på de to blå pinnene på hodet. Den ene T-bjelken peker fremover.\nHvis hatten berører ryggen, vipp hodet litt bakover.", "Опустите шляпу на два синих штифта на голове. Одна Т-образная балка смотрит вперёд.\nЕсли шляпа касается спины, немного наклоните голову назад.", "Senke den Hut auf die beiden blauen Stifte am Kopf. Ein T-Balken zeigt nach vorn.\nWenn der Hut den Rücken berührt, neige den Kopf etwas nach hinten."]
     - title: ["Hat brim", "Hattebrem", "Поля шляпы", "Hutkrempe"]
       steps:
         - plate: wytch3-brim-a-long
@@ -5022,7 +5037,7 @@ wytch3:
           text: ["Put black pins in holes 1, 2 and 4 of a 5L beam and a blue pin in hole 3, round end down.\nPress a 2L beam onto the pins in holes 3 and 4.", "Sett svarte pinner i hull 1, 2 og 4 på en 5L-bjelke og en blå pinne i hull 3, med den runde enden ned.\nTrykk en 2L-bjelke inn på pinnene i hull 3 og 4.", "Вставьте чёрные штифты в отверстия 1, 2 и 4 балки 5L, а синий — в отверстие 3 круглым концом вниз.\nНаденьте балку 2L на штифты в отверстиях 3 и 4.", "Stecke schwarze Stifte in die Löcher 1, 2 und 4 eines 5L-Balkens und einen blauen in Loch 3, rundes Ende nach unten.\nDrücke einen 2L-Balken auf die Stifte in den Löchern 3 und 4."]
         - plate: wytch3-brim-b-corner
           page: 92
-          hint: "added"
+          hint: "added secondView"
           text: ["Lay both beams at a right angle, pins up.\nPress a 3 × 5 L beam onto the three free pins.", "Legg begge bjelkene i rett vinkel med pinnene opp.\nTrykk en 3 × 5 L-bjelke inn på de tre frie pinnene.", "Положите обе балки под прямым углом штифтами вверх.\nНаденьте Г-образную балку 3 × 5 на три свободных штифта.", "Lege beide Balken im rechten Winkel hin, Stifte nach oben.\nDrücke einen 3 × 5 L-Balken auf die drei freien Stifte."]
         - plate: wytch3-brim-close
           page: 93
