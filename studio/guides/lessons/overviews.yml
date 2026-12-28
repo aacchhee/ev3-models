@@ -75,7 +75,7 @@ compact-bot:
   - ["Add a gyro and it can measure its turns.","Med en gyro kan den måle svingene sine.","С гироскопом он может измерять свои повороты.","Mit einem Gyro kann er seine Drehungen messen."]
 triple-torque:
   - ["One large motor lifts two forks to tip the opponent.","En stor motor løfter to gafler og vipper motstanderen.","Большой мотор поднимает две вилы и опрокидывает соперника.","Ein großer Motor hebt zwei Zinken und kippt den Gegner."]
-  - ["Gears make the wheels turn three times as fast as the motors.","Tannhjul får hjulene til å gå tre ganger så fort som motorene.","Благодаря шестерням колёса крутятся втрое быстрее моторов.","Zahnräder drehen die Räder dreimal so schnell wie die Motoren."]
+  - ["Gears make the wheels three times slower than the motors, but stronger.","Tannhjul gjør hjulene tre ganger langsommere enn motorene, men sterkere.","Благодаря шестерням колёса крутятся втрое медленнее моторов, зато сильнее.","Zahnräder machen die Räder dreimal langsamer als die Motoren, aber stärker."]
   - ["Two colour sensors watch the white edge on both sides.","To fargesensorer følger med på den hvite kanten på begge sider.","Два датчика цвета следят за белым краем с обеих сторон.","Zwei Farbsensoren achten auf beiden Seiten auf den weißen Rand."]
   - ["The ultrasonic sensor looks for the opponent straight ahead.","Ultralydsensoren leter etter motstanderen rett foran.","Ультразвуковой датчик ищет соперника прямо впереди.","Der Ultraschallsensor sucht den Gegner direkt voraus."]
 color-sorter:
