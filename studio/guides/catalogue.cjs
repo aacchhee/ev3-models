@@ -75,21 +75,18 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         continue;
       }
       if (license) assert.equal(license,'https://creativecommons.org/licenses/by-nc-sa/4.0/');
-      // Save each of these redrawn guides separately, including its source sheets.
-      const pictures=['robot-arm','cor3','quadcopter','quadcopter/controller'].includes(id) ? new Set() : null;
-      let bytes=0;
+      // Every picture under illustrations/ that this guide shows, for saving offline.
+      const pictures=new Set();
       for (let page=1;page<=pages;page++) {
         const path='ev3lessons/'+id+'/'+page+'.webp';
-        const input='guides/lessons/'+path;
-        bytes+=fs.statSync(input).size;
         fs.mkdirSync(art+'/ev3lessons/'+id,{recursive:true});
-        fs.copyFileSync(input,art+'/'+path);
-        pictures?.add(path);
+        fs.copyFileSync('guides/lessons/'+path,art+'/'+path);
+        pictures.add(path);
       }
-      supplements[id]={pages,bytes,credit,license};
+      supplements[id]={pages,credit,license};
       if (lesson.cover) {
         supplements[id].cover=plateName(lesson.cover);
-        pictures?.add('assemblies/'+lesson.cover+'.png');
+        pictures.add('assemblies/'+lesson.cover+'.png');
       }
       html.push('<div id="guide-'+id+'" class="course" hidden>');
       if (lesson.actionLines===true) {
@@ -102,7 +99,6 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
           page+' #drawings .lead>b{position:static}'+
           page+' .stepBar{position:relative}'+
           '@media(max-width:42rem){'+
-          page+' #drawings .lead .plate{height:clamp(12rem,calc(var(--screen) - 35rem),29rem)}'+
           page+' #guideContent .lines{line-height:1.3}'+
           page+' #guideContent .line{margin-top:.25rem}'+
           page+' #guideContent h2{margin-top:.2rem}'+
@@ -129,10 +125,10 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
           for (const part of tray?.split(' ')||[]) {
             assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
             assert.ok((plate || (ref > 0 && ref <= pages)) && fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0,id);
-            pictures?.add('own/parts/'+part.split(':')[0]+'.webp');
+            pictures.add('own/parts/'+part.split(':')[0]+'.webp');
           }
           const figure=(plate?' data-plate="'+plateName(plate)+'"':'')+(tray?' data-tray="'+tray+'"':'')+(hint==null?'':' data-hint="'+hint+'"');
-          if (plate) pictures?.add('assemblies/'+plate+'.png');
+          if (plate) pictures.add('assemblies/'+plate+'.png');
           const inventory=parts?'<small class="stepParts">'+escapeText(parts)+'</small>':'';
           const authored=lesson.actionLines===true;
           const lined=authored?' data-lined="yes"':'';
@@ -140,11 +136,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         }
         html.push('</div>');
       }
-      if (pictures) {
-        supplements[id].pictures=[...pictures];
-        supplements[id].bytes=[...pictures].reduce((sum,file)=>sum+fs.statSync(
-          (file.startsWith('own/parts/') ? 'guides/' : art+'/')+file).size,0);
-      }
+      supplements[id].pictures=[...pictures];
       html.push('</div>');
     }
   }
@@ -175,9 +167,9 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       assert.ok(rows.length,key);
       const output=art+'/own/'+key;
       fs.mkdirSync(output,{recursive:true});
-      let bytes=0;
+      const pictures=new Set();
       function copy(from,to) {
-        bytes+=fs.statSync(input+'/'+from).size;
+        pictures.add('own/'+key+'/'+to);
         fs.copyFileSync(input+'/'+from,output+'/'+to);
       }
       // The last frame of each Educator option shows that completed assembly.
@@ -189,20 +181,23 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         for (const part of parts ? parts.split(' ') : []) {
           assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,key);
           assert.ok(fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0);
+          if (!boxed) pictures.add('own/parts/'+part.split(':')[0]+'.webp');
         }
         return [boxed ? '' : parts,Number(detail||0)];
       });
-      supplements[key]={pages:0,bytes,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,own:trays};
+      supplements[key]={pages:0,credit:Array.isArray(credit) ? credit : Array(4).fill(credit),license,designer,own:trays,pictures:[...pictures]};
       const title=key===id ? ['Build','Bygg','Сборка','Bauen'] : extra[rows[0].optional-1];
       html.push('<div id="guide-'+key+'" class="course" hidden><div class="chapter"><h2>'+translations(title)+'</h2>');
-      rows.forEach(({text,optional,page=0,extraPages=[],number},i)=>{
+      rows.forEach(({text,optional,page=0,extraPages=[],number,parts},i)=>{
         assert.ok(Number.isInteger(page) && page>=0,key);
         assert.ok(Array.isArray(extraPages) && extraPages.every(n=>Number.isInteger(n) && n>0 && page>0),key);
         assert.equal(new Set([page,...extraPages]).size,extraPages.length+1,key);
         const references=extraPages.length ? ' data-extra-pages="'+extraPages.join(' ')+'"' : '';
         if (!modules && optional && rows[i-1]?.optional!==optional)
           html.push('</div><div class="chapter"><h2>'+translations(extra[optional-1])+'</h2>');
-        html.push('<p><span class="step" data-step="'+number+'" data-page="'+page+'"'+references+'>'+translations(text)+'</span></p>');
+        // A step without new parts gets no hint about them.
+        const hint=parts ? '' : ' data-hint=""';
+        html.push('<p><span class="step" data-step="'+number+'" data-page="'+page+'"'+references+hint+'>'+translations(text)+'</span></p>');
       });
       html.push('</div></div>');
     }

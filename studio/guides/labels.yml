@@ -1,5 +1,7 @@
 # Columns are English, Norwegian Bokmål, Russian and German.
 savePictures: [Save pictures offline, Lagre bilder uten nett, Сохранить рисунки офлайн, Bilder offline speichern]
+printStep: [Print this step, Skriv ut trinnet, Напечатать этот шаг, Schritt drucken]
+printPage: [Print this page, Skriv ut siden, Напечатать эту страницу, Seite drucken]
 retryPictures: [Could not save all pictures. Try again, Fikk ikke lagret alle bildene. Prøv igjen, Не все рисунки сохранены. Повторить, Nicht alle Bilder gespeichert. Erneut versuchen]
 downloadGuides: [Download guides for offline use, Last ned veiledninger for bruk uten nett, Скачать инструкции для работы офлайн, Anleitungen zur Offline-Nutzung laden]
 downloadingGuides: [Downloading guides…, Laster ned veiledninger…, Скачивание инструкций…, Anleitungen werden geladen…]

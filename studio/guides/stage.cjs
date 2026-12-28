@@ -245,12 +245,23 @@ module.exports = function stage(dist) {
   }
   // Beams and axles that show their length in the parts box (lengths.py).
   const lengths=Object.fromEntries(Object.entries(require('./lengths.json')).filter(([,size])=>size));
+  // One tap saves every module and drawn version of a robot for offline use, with the card pictures that lead there.
+  // Guides without a save button of their own come with the download in the catalogue.
+  const offline={};
+  for (const {id,modules={},profiles} of items) {
+    const sections=[...new Set([id,...Object.keys(modules).map(key=>id+'/'+key),...profiles.flatMap(p=>p.guide||[])])];
+    if (models[id] || pageViews[id] || !sections.some(section=>supplements[section]?.pictures.length)) continue;
+    const files=new Set(sections.flatMap(section=>[...supplements[section]?.pictures||[],
+      ...fs.existsSync(posters+'/'+section+'.png') ? ['covers/'+section+'.png'] : []]));
+    offline[id]={files:[...files], bytes:[...files].reduce((sum,file)=>sum+fs.statSync(dist+'/illustrations/'+file).size,0)};
+  }
+  for (const guide of Object.values(supplements)) delete guide.pictures;
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(inventory.map(({id})=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths,partCards,partAliases,offline}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);
