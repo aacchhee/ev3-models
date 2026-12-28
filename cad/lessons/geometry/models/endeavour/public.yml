@@ -117,11 +117,11 @@
         - plate: endeavour-step-29
           tray: 99948-494:1
           hint: fromBehind
-          text: ["Press the steel ball into the socket from below until it clicks.", "Trykk stålkulen inn i holderen nedenfra til den klikker på plass.", "Вдавите стальной шарик снизу в гнездо до щелчка.", "Drücke die Stahlkugel von unten in die Fassung, bis sie einrastet."]
+          text: ["Press the steel ball into the socket from below until it clicks.", "Trykk stålkulen inn i holderen nedenfra til den klikker på plass.", "Вдавите стальной шарик снизу в гнездо до щелчка.", "Drücke die Stahlkugel von unten in die Aufnahme, bis sie einrastet."]
         - plate: endeavour-step-30
           tray: 55013-72:2 6590-71:2
           hint: moduleView
-          text: ["Make two axles like this.\nSlide a grey bush from the plain end of each 8-hole axle up to the stop.", "Lag to slike akslinger.\nSkyv en grå bøssing fra den frie enden av hver 8-aksling helt til stopperen.", "Соберите две такие оси.\nНаденьте серую втулку со свободного конца каждой оси длиной 8 и сдвиньте её до упора.", "Baue zwei solche Achsen.\nSchiebe von der freien Seite jeder 8er-Achse eine graue Buchse bis zum Anschlag."]
+          text: ["Make two axles like this.\nSlide a grey bush from the plain end of each 8-stud axle up to the stop.", "Lag to slike akslinger.\nSkyv en grå bøssing fra den frie enden av hver 8-aksling helt til stopperen.", "Соберите две такие оси.\nНаденьте серую втулку со свободного конца каждой оси длиной 8 и сдвиньте её до упора.", "Baue zwei solche Achsen.\nSchiebe von der freien Seite jeder 8er-Achse eine graue Buchse bis zum Anschlag."]
         - plate: endeavour-step-31
           tray: 56908-71:2
           hint: moduleView

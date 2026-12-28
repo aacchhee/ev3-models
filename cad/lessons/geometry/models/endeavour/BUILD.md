@@ -782,7 +782,7 @@
 
 **DE**
 
-1. Drücke die Stahlkugel von unten in die Fassung, bis sie einrastet.
+1. Drücke die Stahlkugel von unten in die Aufnahme, bis sie einrastet.
 
 99948-494 × 1
 
@@ -793,7 +793,7 @@
 **EN**
 
 1. Make two axles like this.
-2. Slide a grey bush from the plain end of each 8-hole axle up to the stop.
+2. Slide a grey bush from the plain end of each 8-stud axle up to the stop.
 
 **NB**
 

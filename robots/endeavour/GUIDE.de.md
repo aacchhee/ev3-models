@@ -280,7 +280,7 @@ Für die Anfahrt an ein Hindernis verbindest du den Berührungssensor mit Eingan
 
 <img src="trays/caster-ball.png" alt="1× 99948" width="106">
 
-1. Drücke die Stahlkugel von unten in die Fassung, bis sie einrastet.
+1. Drücke die Stahlkugel von unten in die Aufnahme, bis sie einrastet.
 
 ![Schritt 29](../../studio/guides/lessons/cad-tracked/endeavour-step-29.png)
 

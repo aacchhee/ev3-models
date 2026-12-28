@@ -289,7 +289,7 @@ For the approach exercise, connect the touch sensor to 1 and the ultrasonic sens
 <img src="trays/wheel-axles.png" alt="2× 55013 (8), 2× 6590" width="212">
 
 1. Make two axles like this.
-2. Slide a grey bush from the plain end of each 8-hole axle up to the stop.
+2. Slide a grey bush from the plain end of each 8-stud axle up to the stop.
 
 ![Step 30](../../studio/guides/lessons/cad-tracked/endeavour-step-30.png)
 
