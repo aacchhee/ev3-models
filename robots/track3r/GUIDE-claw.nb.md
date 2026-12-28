@@ -2,7 +2,7 @@
 
 [English](GUIDE-claw.md) · [Norsk bokmål](GUIDE-claw.nb.md) · [Русский](GUIDE-claw.ru.md) · [Deutsch](GUIDE-claw.de.md)
 
-[Bare belter](GUIDE.nb.md) · [Ballskyter](GUIDE-ball.nb.md) · [Klo](GUIDE-claw.nb.md) · [Hammer](GUIDE-hammer.nb.md) · [Spinner](GUIDE-spinner.nb.md)
+[Bare belter](GUIDE.nb.md) · [Ballskyter](GUIDE-ball.nb.md) · [Klo](GUIDE-claw.nb.md) · [Hammer](GUIDE-hammer.nb.md) · [Propell](GUIDE-spinner.nb.md)
 
 Den mellomstore motoren åpner og lukker en klo.
 
@@ -20,6 +20,8 @@ Originalmodell av LEGO. Tegnet på nytt av Brick Studio etter TRACK3R-modellen t
 
 Home-sett 31313
 
+Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.
+
 Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.
 
 - [1 · Understell](#trinn-1)
@@ -30,7 +32,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 - [70 · Bakre infrarøde sensor](#trinn-70)
 - [79 · Verktøymotor](#trinn-79)
 - [111 · Feste for klo](#trinn-111)
-- [118 · To gripere](#trinn-118)
+- [118 · To kjever](#trinn-118)
 - [132 · Ledd og stag](#trinn-132)
 - [148 · Bytt batterier](#trinn-148)
 
@@ -147,7 +149,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 <img src="trays/track3r-step-11.png" alt="2× 32054" width="106">
 
-*Sett bakfra. Grønn ramme: samme trinn sett bakfra.*
+*Sett nedenfra og bakfra. Grønn ramme: samme trinn sett ovenfra.*
 
 1. Trykk de røde tappene utover fra innsiden av rammen.
 
@@ -181,7 +183,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 <img src="trays/track3r-step-14.png" alt="2× 32054" width="106">
 
-*Sett bakfra. Grønn ramme: samme trinn sett bakfra.*
+*Sett nedenfra og bakfra. Grønn ramme: samme trinn sett ovenfra.*
 
 1. Trykk de røde tappene utover fra innsiden av rammen.
 
@@ -375,7 +377,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
-1. Senk hjulet i endehullet med gul bøssing opp.
+1. Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.
 2. Hold de to løse akselendene til bjelken fester dem i trinn 33.
 
 ![Trinn 32](../../studio/guides/lessons/cad-tracked/track3r-step-32.png)
@@ -589,7 +591,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
-1. Senk hjulet i endehullet med gul bøssing opp.
+1. Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.
 2. Hold de to løse akselendene til bjelken fester dem i trinn 53.
 
 ![Trinn 52](../../studio/guides/lessons/cad-tracked/track3r-step-52.png)
@@ -670,7 +672,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 1. Kryss kablene bak klossen.
 2. Legg løkkene høyt mellom beltene.
-3. Hold ledningene unna gulvet og begge hjulene.
+3. Hold kablene unna gulvet og begge hjulene.
 
 ![Trinn 59](../../studio/guides/lessons/cad-tracked/track3r-step-59.png)
 
@@ -890,7 +892,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg.*
 
-1. Hold motoren med føttene opp så du ser undersiden.
+1. Se motoren nedenfra, med føttene ned.
 2. Sett akselen i de midtre hullene fra din side.
 3. Sentrer akselen.
 
@@ -954,7 +956,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
-1. Snu motoren med føttene ned.
+1. Se nå motoren ovenfra.
 2. Sett en svart tapp oppå hver røde kloss.
 
 ![Trinn 85](../../studio/guides/lessons/cad-tracked/track3r-step-86.png)
@@ -1114,7 +1116,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg.*
 
-1. Sett den svarte tappen i den frie enden fra din side.
+1. Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.
 2. Sett den blå tappen ved siden av med den runde enden først.
 
 ![Trinn 100](../../studio/guides/lessons/cad-tracked/track3r-step-101.png)
@@ -1156,7 +1158,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg.*
 
-1. Sett den svarte tappen i den frie enden fra din side.
+1. Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.
 2. Sett den blå tappen ved siden av med den runde enden først.
 
 ![Trinn 104](../../studio/guides/lessons/cad-tracked/track3r-step-105.png)
@@ -1298,7 +1300,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 ![Trinn 117](../../studio/guides/lessons/cad-tracked/track3r-step-149.png)
 
-## To gripere
+## To kjever
 
 ### Trinn 118
 
@@ -1472,7 +1474,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 1. Skyv den lange kryssenden på den lysebrune akselen inn forfra.
 2. Stopp når den korte enden er i flukt med den svarte bjelken.
-3. Sjekk at griperen svinger fritt.
+3. Sjekk at kjeven svinger fritt.
 
 ![Trinn 133](../../studio/guides/lessons/cad-tracked/track3r-step-165.png)
 
@@ -1494,7 +1496,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 1. Skyv den lange kryssenden på den lysebrune akselen inn forfra.
 2. Stopp når den korte enden er i flukt med den svarte bjelken.
-3. Sjekk at griperen svinger fritt.
+3. Sjekk at kjeven svinger fritt.
 
 ![Trinn 135](../../studio/guides/lessons/cad-tracked/track3r-step-167.png)
 
@@ -1597,8 +1599,8 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 *Sett forfra. Robotens venstre side er til høyre på bildet.*
 
 1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
-2. Stopp hvis kjevene skraper eller sitter fast.
-3. Still tilbake til 5° mot høyre bare med EV3 og senderen av.
+2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
+3. Still tilbake til 5° mot høyre bare med EV3 og fjernkontrollen av.
 
 ![Trinn 145](../../studio/guides/lessons/cad-tracked/track3r-step-177.png)
 
@@ -1614,11 +1616,11 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 ### Trinn 147
 
-*Sett forfra.*
+*Sett forfra. Robotens venstre side er til høyre på bildet.*
 
 1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
-2. Trykk på den øvre grå senderknappen for å dreie A 10° med klokken.
-3. Trykk raskt igjen for å åpne. Programmet sjekker bare ti ganger.
+2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
+3. Trykk igjen med en gang for å åpne. Programmet slutter etter omtrent ett sekund uten signal.
 
 ![Trinn 147](../../studio/guides/lessons/cad-tracked/track3r-step-179.png)
 
@@ -1628,25 +1630,25 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett bakfra.*
 
-1. Slå av EV3 for AA-bytte.
-2. La alle kabler og verktøy sitte på. Verktøyene er skjult på bildene.
-3. Løsne løkkene, også for A og 3 hvis de er i bruk.
+1. Slå av EV3 for å bytte AA-batterier.
+2. La alle kablene og kloen sitte på. Kloen er skjult på bildene.
+3. Løsne løkkene på kabel A, B, C og 4.
 
 ![Trinn 148](../../studio/guides/lessons/cad-tracked/track3r-step-260.png)
 
 ### Trinn 149
 
-*Sett forfra. Grønn ramme: samme trinn sett forfra.*
+*Sett nedenfra og forfra. Grønn ramme: samme trinn sett ovenfra.*
 
-1. Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.
-2. Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene.
-3. Stopp hvis en kabel strammes.
+1. Be en hjelper holde bjelkene nede.
+2. Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.
+3. Det lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel.
 
 ![Trinn 149](../../studio/guides/lessons/cad-tracked/track3r-step-261.png)
 
 ### Trinn 150
 
-*Sett forfra.*
+*Sett nedenfra og forfra.*
 
 1. Løsne begge låsene på lokket mens hjelperen holder EV3.
 2. Bytt alle seks AA-batteriene etter merkene + og −.

@@ -185,6 +185,238 @@
       "hammer-park"
     ]
   },
+  "captions": {
+    "base": {
+      "battery-stop": [
+        [
+          "Switch off the EV3 to change AA batteries.",
+          "Leave all cables plugged in.",
+          "Loosen the loops of cables B, C and 4."
+        ],
+        [
+          "Slå av EV3 for å bytte AA-batterier.",
+          "La alle kablene sitte i.",
+          "Løsne løkkene på kabel B, C og 4."
+        ],
+        [
+          "Для замены батареек AA выключите EV3.",
+          "Не отключайте кабели.",
+          "Ослабьте петли кабелей B, C и 4."
+        ],
+        [
+          "Schalte den EV3 zum Wechseln der AA-Batterien aus.",
+          "Lass alle Kabel stecken.",
+          "Lockere die Schlaufen der Kabel B, C und 4."
+        ]
+      ],
+      "battery-lift": [
+        [
+          "Have a helper hold the beams down.",
+          "Lift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.",
+          "Skip the small picture marked A and 3. This robot has no such cables."
+        ],
+        [
+          "Be en hjelper holde bjelkene nede.",
+          "Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.",
+          "Hopp over det lille bildet merket A og 3. Denne roboten har ikke de kablene."
+        ],
+        [
+          "Попросите помощника прижать балки.",
+          "Поднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.",
+          "Рисунок с метками A и 3 не для этой версии. У неё нет таких кабелей."
+        ],
+        [
+          "Lass jemanden die Balken unten halten.",
+          "Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.",
+          "Das kleine Bild mit A und 3 gilt hier nicht. Dieser Roboter hat diese Kabel nicht."
+        ]
+      ]
+    },
+    "spinner": {
+      "battery-stop": [
+        [
+          "Switch off the EV3 to change AA batteries.",
+          "Leave all cables and the spinner attached. The pictures hide the spinner.",
+          "Loosen the loops of cables A, B, C and 4, and of 3 for Mission 5."
+        ],
+        [
+          "Slå av EV3 for å bytte AA-batterier.",
+          "La alle kablene og propellen sitte på. Propellen er skjult på bildene.",
+          "Løsne løkkene på kabel A, B, C og 4, og på 3 for oppdrag 5."
+        ],
+        [
+          "Для замены батареек AA выключите EV3.",
+          "Не снимайте кабели и вертушку. На рисунках она скрыта.",
+          "Ослабьте петли кабелей A, B, C и 4, а для миссии 5 и кабеля 3."
+        ],
+        [
+          "Schalte den EV3 zum Wechseln der AA-Batterien aus.",
+          "Lass alle Kabel und den Rotor dran. Er ist hier ausgeblendet.",
+          "Lockere die Schlaufen der Kabel A, B, C und 4, bei Mission 5 auch von 3."
+        ]
+      ],
+      "battery-lift": [
+        [
+          "Have a helper hold the beams down.",
+          "Lift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.",
+          "Cable 3 in the small picture is only for Mission 5."
+        ],
+        [
+          "Be en hjelper holde bjelkene nede.",
+          "Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.",
+          "Kabel 3 på det lille bildet er bare for oppdrag 5."
+        ],
+        [
+          "Попросите помощника прижать балки.",
+          "Поднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.",
+          "Кабель 3 на малом рисунке нужен только для миссии 5."
+        ],
+        [
+          "Lass jemanden die Balken unten halten.",
+          "Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.",
+          "Kabel 3 im kleinen Bild gibt es nur bei Mission 5."
+        ]
+      ]
+    },
+    "claw": {
+      "battery-stop": [
+        [
+          "Switch off the EV3 to change AA batteries.",
+          "Leave all cables and the claw attached. The pictures hide the claw.",
+          "Loosen the loops of cables A, B, C and 4."
+        ],
+        [
+          "Slå av EV3 for å bytte AA-batterier.",
+          "La alle kablene og kloen sitte på. Kloen er skjult på bildene.",
+          "Løsne løkkene på kabel A, B, C og 4."
+        ],
+        [
+          "Для замены батареек AA выключите EV3.",
+          "Не снимайте кабели и клешню. На рисунках она скрыта.",
+          "Ослабьте петли кабелей A, B, C и 4."
+        ],
+        [
+          "Schalte den EV3 zum Wechseln der AA-Batterien aus.",
+          "Lass alle Kabel und den Greifer dran. Er ist hier ausgeblendet.",
+          "Lockere die Schlaufen der Kabel A, B, C und 4."
+        ]
+      ],
+      "battery-lift": [
+        [
+          "Have a helper hold the beams down.",
+          "Lift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.",
+          "The small picture also shows a cable 3. This robot does not have one."
+        ],
+        [
+          "Be en hjelper holde bjelkene nede.",
+          "Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.",
+          "Det lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel."
+        ],
+        [
+          "Попросите помощника прижать балки.",
+          "Поднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.",
+          "На малом рисунке есть и кабель 3. У этой версии его нет."
+        ],
+        [
+          "Lass jemanden die Balken unten halten.",
+          "Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.",
+          "Das kleine Bild zeigt auch ein Kabel 3. Dieser Roboter hat keins."
+        ]
+      ]
+    },
+    "ball": {
+      "battery-stop": [
+        [
+          "Switch off the EV3 and empty the magazine as in step 222.",
+          "Leave all cables and the launcher attached. The pictures hide the launcher.",
+          "Loosen the loops of cables A, B, C and 4."
+        ],
+        [
+          "Slå av EV3 og tøm magasinet som i trinn 222.",
+          "La alle kablene og ballskyteren sitte på. Ballskyteren er skjult på bildene.",
+          "Løsne løkkene på kabel A, B, C og 4."
+        ],
+        [
+          "Выключите EV3 и опустошите магазин, как на шаге 222.",
+          "Не снимайте кабели и пушку для шариков. На рисунках она скрыта.",
+          "Ослабьте петли кабелей A, B, C и 4."
+        ],
+        [
+          "Schalte den EV3 aus und leere das Magazin wie in Schritt 222.",
+          "Lass alle Kabel und den Ballwerfer dran. Er ist hier ausgeblendet.",
+          "Lockere die Schlaufen der Kabel A, B, C und 4."
+        ]
+      ],
+      "battery-lift": [
+        [
+          "Have a helper hold the beams down.",
+          "Lift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.",
+          "The small picture also shows a cable 3. This robot does not have one."
+        ],
+        [
+          "Be en hjelper holde bjelkene nede.",
+          "Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.",
+          "Det lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel."
+        ],
+        [
+          "Попросите помощника прижать балки.",
+          "Поднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.",
+          "На малом рисунке есть и кабель 3. У этой версии его нет."
+        ],
+        [
+          "Lass jemanden die Balken unten halten.",
+          "Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.",
+          "Das kleine Bild zeigt auch ein Kabel 3. Dieser Roboter hat keins."
+        ]
+      ]
+    },
+    "hammer": {
+      "battery-stop": [
+        [
+          "Switch off the EV3 to change AA batteries.",
+          "Leave all cables and the hammer attached. The pictures hide the hammer.",
+          "Loosen the loops of cables A, B, C and 4."
+        ],
+        [
+          "Slå av EV3 for å bytte AA-batterier.",
+          "La alle kablene og hammeren sitte på. Hammeren er skjult på bildene.",
+          "Løsne løkkene på kabel A, B, C og 4."
+        ],
+        [
+          "Для замены батареек AA выключите EV3.",
+          "Не снимайте кабели и молот. На рисунках он скрыт.",
+          "Ослабьте петли кабелей A, B, C и 4."
+        ],
+        [
+          "Schalte den EV3 zum Wechseln der AA-Batterien aus.",
+          "Lass alle Kabel und den Hammer dran. Er ist hier ausgeblendet.",
+          "Lockere die Schlaufen der Kabel A, B, C und 4."
+        ]
+      ],
+      "battery-lift": [
+        [
+          "Have a helper hold the beams down.",
+          "Lift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.",
+          "The small picture also shows a cable 3. This robot does not have one."
+        ],
+        [
+          "Be en hjelper holde bjelkene nede.",
+          "Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.",
+          "Det lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel."
+        ],
+        [
+          "Попросите помощника прижать балки.",
+          "Поднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.",
+          "На малом рисунке есть и кабель 3. У этой версии его нет."
+        ],
+        [
+          "Lass jemanden die Balken unten halten.",
+          "Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.",
+          "Das kleine Bild zeigt auch ein Kabel 3. Dieser Roboter hat keins."
+        ]
+      ]
+    }
+  },
   "held": {
     "colour-port": [
       [
@@ -2228,7 +2460,7 @@
         ],
         [
           "Опустите опоры мотора по обе стороны правого края рамы.",
-          "Поверните красный вал вперёд.",
+          "Поверните красную ступицу вперёд.",
           "Придерживайте мотор до крепления двумя штифтами на шаге 11."
         ],
         [
@@ -2374,7 +2606,7 @@
         [
           "Вставьте синие штифты сверху коротким концом вперёд.",
           "Используйте крайние отверстия.",
-          "Оставьте сверху две единицы длины."
+          "Сверху штифты должны выступать на два модуля."
         ],
         [
           "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.",
@@ -2434,7 +2666,7 @@
         ],
         [
           "Опустите опоры мотора по обе стороны левого края рамы.",
-          "Оба красных вала должны быть с одного конца.",
+          "Обе красные ступицы должны быть с одного конца.",
           "Придерживайте мотор до крепления двумя штифтами на шаге 14."
         ],
         [
@@ -2574,7 +2806,7 @@
         ],
         [
           "Опустите балки крайними отверстиями на штифты.",
-          "Над каждым отверстием оставьте одну единицу длины."
+          "Над каждым отверстием штифт должен выступать на один модуль."
         ],
         [
           "Setze die Balken von oben mit den Endlöchern auf die Stifte.",
@@ -3540,7 +3772,7 @@
         ],
         [
           "Наденьте полувтулку на ближний конец оси.",
-          "Оставьте за полувтулкой один выступ длины оси."
+          "За полувтулкой ось должна выступать на один модуль."
         ],
         [
           "Schiebe die Halbbuchse auf das nähere Achsende.",
@@ -3657,19 +3889,19 @@
       ],
       "text": [
         [
-          "Lower the wheel into the end hole, yellow bush up.",
+          "Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.",
           "Hold both loose axle tips until the rail locks them in step 33."
         ],
         [
-          "Senk hjulet i endehullet med gul bøssing opp.",
+          "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.",
           "Hold de to løse akselendene til bjelken fester dem i trinn 33."
         ],
         [
-          "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.",
+          "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.",
           "Придерживайте концы обеих осей до установки балки на шаге 33."
         ],
         [
-          "Setze das Rad von oben ins Endloch, gelbe Buchse oben.",
+          "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.",
           "Halte beide losen Achsenden bis zum Balken in Schritt 33 fest."
         ]
       ],
@@ -5091,7 +5323,7 @@
         ],
         [
           "Наденьте полувтулку на ближний конец оси.",
-          "Оставьте за полувтулкой один выступ длины оси."
+          "За полувтулкой ось должна выступать на один модуль."
         ],
         [
           "Schiebe die Halbbuchse auf das nähere Achsende.",
@@ -5208,19 +5440,19 @@
       ],
       "text": [
         [
-          "Lower the wheel into the end hole, yellow bush up.",
+          "Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.",
           "Hold both loose axle tips until the rail locks them in step 53."
         ],
         [
-          "Senk hjulet i endehullet med gul bøssing opp.",
+          "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.",
           "Hold de to løse akselendene til bjelken fester dem i trinn 53."
         ],
         [
-          "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.",
+          "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.",
           "Придерживайте концы обеих осей до установки балки на шаге 53."
         ],
         [
-          "Setze das Rad von oben ins Endloch, gelbe Buchse oben.",
+          "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.",
           "Halte beide losen Achsenden bis zum Balken in Schritt 53 fest."
         ]
       ],
@@ -5790,8 +6022,8 @@
       ],
       "text": [
         [
-          "Colours trace the black leads.",
-          "Connect C to the right motor from behind with a 25 cm lead.",
+          "Colours trace the black cables.",
+          "Connect C to the right motor from behind with a 25 cm cable.",
           "Both latches face up."
         ],
         [
@@ -5811,7 +6043,7 @@
         ]
       ],
       "chapter": [
-        "Drive leads",
+        "Drive cables",
         "Drivkabler",
         "Кабели привода",
         "Antriebskabel"
@@ -5886,7 +6118,7 @@
       ],
       "text": [
         [
-          "Connect B to the left motor from behind with a 25 cm lead.",
+          "Connect B to the left motor from behind with a 25 cm cable.",
           "Both latches face up.",
           "Keep this loop clear of the belt and floor."
         ],
@@ -5974,19 +6206,19 @@
       ],
       "text": [
         [
-          "Cross the two leads behind the brick.",
+          "Cross the two cables behind the brick.",
           "Tuck the loops high between the tracks.",
-          "Keep the leads clear of the floor and both wheels."
+          "Keep the cables clear of the floor and both wheels."
         ],
         [
           "Kryss kablene bak klossen.",
           "Legg løkkene høyt mellom beltene.",
-          "Hold ledningene unna gulvet og begge hjulene."
+          "Hold kablene unna gulvet og begge hjulene."
         ],
         [
           "Перекрестите кабели за блоком.",
           "Поднимите петли между гусеницами.",
-          "Провода не должны касаться пола и колёс."
+          "Кабели не должны касаться пола и колёс."
         ],
         [
           "Kreuze die Kabel hinter dem Stein.",
@@ -7013,7 +7245,7 @@
       ],
       "text": [
         [
-          "Plug a 25 cm lead into the sensor opposite the lens, latch up.",
+          "Plug a 25 cm cable into the sensor opposite the lens, latch up.",
           "Leave the other end free for port 4 in step 78."
         ],
         [
@@ -7074,7 +7306,7 @@
       "text": [
         [
           "Face the black lens backwards.",
-          "Lift the loose cable over the drive leads.",
+          "Lift the loose cable over the drive cables.",
           "Push both pins into the frame from behind."
         ],
         [
@@ -7084,7 +7316,7 @@
         ],
         [
           "Направьте чёрную линзу назад.",
-          "Поднимите свободный кабель над проводами привода.",
+          "Поднимите свободный кабель над кабелями привода.",
           "Вставьте оба штифта сзади в раму."
         ],
         [
@@ -7169,7 +7401,7 @@
       ],
       "text": [
         [
-          "Run the lead along the left edge of the brick.",
+          "Run the cable along the left edge of the brick.",
           "Click it into port 4 from the front, latch up.",
           "Keep the charging socket under ports 1–4 clear."
         ],
@@ -7283,22 +7515,22 @@
       ],
       "text": [
         [
-          "Hold the motor feet up to see the underside.",
+          "Look at the motor from below, with its feet hanging down.",
           "Insert the axle from your side through the middle holes.",
           "Centre the axle."
         ],
         [
-          "Hold motoren med føttene opp så du ser undersiden.",
+          "Se motoren nedenfra, med føttene ned.",
           "Sett akselen i de midtre hullene fra din side.",
           "Sentrer akselen."
         ],
         [
-          "Поверните мотор опорами вверх, чтобы видеть его снизу.",
+          "Посмотрите на мотор снизу. Опоры направлены вниз.",
           "Вставьте ось со своей стороны в средние отверстия.",
           "Выровняйте концы оси."
         ],
         [
-          "Halte den Motor mit den Füßen nach oben wie in der Ansicht von unten.",
+          "Schau von unten auf den Motor. Die Füße zeigen nach unten.",
           "Stecke die Achse von deiner Seite durch die mittleren Löcher.",
           "Zentriere die Achse."
         ]
@@ -7693,19 +7925,19 @@
       ],
       "text": [
         [
-          "Turn the motor feet down.",
+          "Now look at the motor from above.",
           "Fit one black pin on top of each red block."
         ],
         [
-          "Snu motoren med føttene ned.",
+          "Se nå motoren ovenfra.",
           "Sett en svart tapp oppå hver røde kloss."
         ],
         [
-          "Поверните мотор опорами вниз.",
+          "Теперь посмотрите на мотор сверху.",
           "Вставьте сверху чёрный штифт в каждый красный соединитель."
         ],
         [
-          "Drehe den Motor mit den Füßen nach unten.",
+          "Schau jetzt von oben auf den Motor.",
           "Setze von oben einen schwarzen Stift in jeden roten Verbinder."
         ]
       ],
@@ -8861,19 +9093,19 @@
       ],
       "text": [
         [
-          "Fit the black pin in the free end from your side.",
+          "Fit the black pin from your side in the free end of the back beam, on the left in the picture.",
           "Push the blue pin in beside it, round end first."
         ],
         [
-          "Sett den svarte tappen i den frie enden fra din side.",
+          "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.",
           "Sett den blå tappen ved siden av med den runde enden først."
         ],
         [
-          "Вставьте чёрный штифт со своей стороны в свободный конец.",
+          "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, слева на рисунке.",
           "Рядом вставьте синий штифт круглым концом вперёд."
         ],
         [
-          "Stecke den schwarzen Stift von deiner Seite ins freie Ende.",
+          "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild links.",
           "Stecke den blauen Stift daneben mit dem runden Ende voran ein."
         ]
       ],
@@ -9110,19 +9342,19 @@
       ],
       "text": [
         [
-          "Fit the black pin in the free end from your side.",
+          "Fit the black pin from your side in the free end of the back beam, on the right in the picture.",
           "Push the blue pin in beside it, round end first."
         ],
         [
-          "Sett den svarte tappen i den frie enden fra din side.",
+          "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.",
           "Sett den blå tappen ved siden av med den runde enden først."
         ],
         [
-          "Вставьте чёрный штифт со своей стороны в свободный конец.",
+          "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, справа на рисунке.",
           "Рядом вставьте синий штифт круглым концом вперёд."
         ],
         [
-          "Stecke den schwarzen Stift von deiner Seite ins freie Ende.",
+          "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild rechts.",
           "Stecke den blauen Stift daneben mit dem runden Ende voran ein."
         ]
       ],
@@ -9258,7 +9490,7 @@
       "text": [
         [
           "Lower both arms just inside the large motors.",
-          "Keep the sensor lead clear of the arms.",
+          "Keep the sensor cable clear of the arms.",
           "Hold both loose arms level for the pins in steps 107 and 108."
         ],
         [
@@ -9267,8 +9499,8 @@
           "Hold de løse armene vannrett til tappene er på i trinn 107 og 108."
         ],
         [
-          "Опустите обе балки с внутренней стороны больших моторов.",
-          "Не зажмите кабель датчика балками.",
+          "Опустите оба рычага с внутренней стороны больших моторов.",
+          "Не зажмите кабель датчика рычагами.",
           "Держите рычаги ровно до крепления штифтами на шагах 107 и 108."
         ],
         [
@@ -9432,7 +9664,7 @@
         ],
         [
           "Вставьте красные штифты снаружи.",
-          "Выберите отверстия ближе к красным валам."
+          "Выберите отверстия ближе к красным ступицам."
         ],
         [
           "Drücke beide roten Stifte von außen ein.",
@@ -10603,16 +10835,16 @@
       "text": [
         [
           "Align the centre axle with the red motor hub.",
-          "Push in from the front. Leave a 1 mm gap between the rotor and the motor case.",
+          "Push in from the front. Leave a 1 mm gap between the spinner and the motor case.",
           "Keep clear of the blades during use."
         ],
         [
           "Rett inn midtakselen mot det røde motornavet.",
-          "Trykk inn forfra. La det være 1 mm mellom rotoren og motorhuset.",
+          "Trykk inn forfra. La det være 1 mm mellom propellen og motorhuset.",
           "Hold avstand til bladene under bruk."
         ],
         [
-          "Совместите центральную ось с красным валом мотора.",
+          "Совместите центральную ось с красной ступицей мотора.",
           "Вставьте спереди. Оставьте зазор 1 мм между вертушкой и корпусом мотора.",
           "Во время работы держитесь подальше от лопастей."
         ],
@@ -10714,7 +10946,7 @@
       ],
       "text": [
         [
-          "With power off, turn the rotor once by hand.",
+          "With power off, turn the spinner once by hand.",
           "Check the tips clear the tracks and level floor.",
           "Mission 1 ends here (AA change in step 142)."
         ],
@@ -10726,10 +10958,10 @@
         [
           "При выключенном питании прокрутите вертушку рукой на один оборот.",
           "Концы не должны задевать гусеницы и ровный пол.",
-          "Конец задания 1 (замена батареек AA на шаге 142)."
+          "Здесь заканчивается миссия 1 (замена батареек AA на шаге 142)."
         ],
         [
-          "Drehe den Rotor bei ausgeschaltetem Gerät einmal von Hand.",
+          "Drehe den Rotor bei ausgeschaltetem EV3 einmal von Hand.",
           "Prüfe den Abstand der Spitzen zu Ketten und ebenem Boden.",
           "Mission 1 endet hier (AA-Wechsel in Schritt 142)."
         ]
@@ -11279,7 +11511,7 @@
       ],
       "text": [
         [
-          "Plug the 35 cm lead in from above, latch facing forwards.",
+          "Plug the 35 cm cable in from above, latch facing forwards.",
           "The other end goes to port 3 in step 137."
         ],
         [
@@ -11347,7 +11579,7 @@
           "Plug into port 3 from the front, latch towards the screen."
         ],
         [
-          "Drei rotoren til de svarte armene er vannrette.",
+          "Drei propellen til de svarte armene er vannrette.",
           "Vipp roboten opp så du ser undersiden.",
           "Sett pluggen i port 3 forfra med klipset mot skjermen."
         ],
@@ -11512,7 +11744,7 @@
       "text": [
         [
           "Keep the loop on the left, clear of the charging socket.",
-          "With the lens down, check the lead clears the rotor and tracks.",
+          "With the lens down, check the cable clears the spinner and tracks.",
           "Check that no cable touches the floor."
         ],
         [
@@ -11522,7 +11754,7 @@
         ],
         [
           "Уложите петлю слева в стороне от гнезда зарядки.",
-          "При линзе внизу кабель не должен задевать лопасти и гусеницы.",
+          "При линзе внизу кабель не должен задевать вертушку и гусеницы.",
           "Убедитесь, что кабели не касаются пола."
         ],
         [
@@ -11614,22 +11846,22 @@
       "text": [
         [
           "Set the red slider to channel 1 for the example program.",
-          "Aim the remote at the rear sensor.",
+          "Hold the remote behind the robot, black end towards the rear sensor.",
           "Keep hands clear of the spinning arms."
         ],
         [
           "Sett den røde bryteren på kanal 1 for eksempelprogrammet.",
-          "Rett fjernkontrollen mot sensoren bak.",
+          "Hold fjernkontrollen bak roboten med den svarte enden mot sensoren.",
           "Hold hendene unna de roterende armene."
         ],
         [
           "Для примера программы установите красный ползунок на канал 1.",
-          "Направьте пульт на задний датчик.",
+          "Держите пульт позади робота чёрным торцом к заднему датчику.",
           "Держите руки подальше от вращающихся лопастей."
         ],
         [
           "Stelle den roten Schieber für das Beispielprogramm auf Kanal 1.",
-          "Richte die Fernbedienung auf den hinteren Sensor.",
+          "Halte die Fernbedienung hinter den Roboter, das schwarze Ende zum hinteren Sensor.",
           "Halte die Hände von den drehenden Armen fern."
         ]
       ],
@@ -11671,7 +11903,7 @@
       "chapter": [
         "Claw carrier",
         "Feste for klo",
-        "Основание захвата",
+        "Основание клешни",
         "Greiferhalter"
       ],
       "only": [],
@@ -12044,7 +12276,7 @@
       ],
       "chapter": [
         "Two jaws",
-        "To gripere",
+        "To kjever",
         "Две губки",
         "Zwei Greifbacken"
       ],
@@ -12195,7 +12427,7 @@
         ],
         [
           "Вставьте ось со своей стороны в короткий конец.",
-          "Сзади оставьте одну единицу длины."
+          "Сзади ось должна выступать на один модуль."
         ],
         [
           "Schiebe die Achse von deiner Seite durchs kurze Ende.",
@@ -12619,7 +12851,7 @@
         ],
         [
           "Вставьте ось со своей стороны в короткий конец.",
-          "Сзади оставьте одну единицу длины."
+          "Сзади ось должна выступать на один модуль."
         ],
         [
           "Schiebe die Achse von deiner Seite durchs kurze Ende.",
@@ -12887,15 +13119,15 @@
           "Придерживайте губку до установки оси на шаге 133."
         ],
         [
-          "Führe die Backe von vorn an die obere Ecke.",
+          "Führe die Greifbacke von vorn an die obere Ecke.",
           "Der schwarze Stift zeigt zu dir.",
-          "Halte die lose Backe bis zur Achse in Schritt 133 fest."
+          "Halte die lose Greifbacke bis zur Achse in Schritt 133 fest."
         ]
       ],
       "chapter": [
         "Pivots and linkage",
         "Ledd og stag",
-        "Шарниры и тяги",
+        "Шарниры и звенья",
         "Gelenke und Gestänge"
       ],
       "only": [
@@ -12972,7 +13204,7 @@
         [
           "Skyv den lange kryssenden på den lysebrune akselen inn forfra.",
           "Stopp når den korte enden er i flukt med den svarte bjelken.",
-          "Sjekk at griperen svinger fritt."
+          "Sjekk at kjeven svinger fritt."
         ],
         [
           "Вставьте бежевую ось спереди длинным крестовым концом вперёд.",
@@ -12982,7 +13214,7 @@
         [
           "Schiebe das lange Kreuzende der beigen Achse von vorne ein.",
           "Das kurze Ende soll bündig mit dem schwarzen Balken sein.",
-          "Prüfe, ob sich die Backe frei bewegen lässt."
+          "Prüfe, ob sich die Greifbacke frei bewegen lässt."
         ]
       ],
       "only": [
@@ -13061,9 +13293,9 @@
           "Придерживайте губку до установки оси на шаге 135."
         ],
         [
-          "Führe die Backe von vorn an die obere Ecke.",
+          "Führe die Greifbacke von vorn an die obere Ecke.",
           "Der schwarze Stift zeigt zu dir.",
-          "Halte die lose Backe bis zur Achse in Schritt 135 fest."
+          "Halte die lose Greifbacke bis zur Achse in Schritt 135 fest."
         ]
       ],
       "only": [
@@ -13151,7 +13383,7 @@
         [
           "Skyv den lange kryssenden på den lysebrune akselen inn forfra.",
           "Stopp når den korte enden er i flukt med den svarte bjelken.",
-          "Sjekk at griperen svinger fritt."
+          "Sjekk at kjeven svinger fritt."
         ],
         [
           "Вставьте бежевую ось спереди длинным крестовым концом вперёд.",
@@ -13161,7 +13393,7 @@
         [
           "Schiebe das lange Kreuzende der beigen Achse von vorne ein.",
           "Das kurze Ende soll bündig mit dem schwarzen Balken sein.",
-          "Prüfe, ob sich die Backe frei bewegen lässt."
+          "Prüfe, ob sich die Greifbacke frei bewegen lässt."
         ]
       ],
       "only": [
@@ -13949,23 +14181,23 @@
       "text": [
         [
           "On level ground with power off, turn the top peg by hand from 5° to 15°.",
-          "Stop if the jaws scrape or stick.",
-          "Reset to 5° right of vertical only with EV3 and beacon off."
+          "If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.",
+          "Reset to 5° right of vertical only with the EV3 and the remote off."
         ],
         [
           "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.",
-          "Stopp hvis kjevene skraper eller sitter fast.",
-          "Still tilbake til 5° mot høyre bare med EV3 og senderen av."
+          "Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.",
+          "Still tilbake til 5° mot høyre bare med EV3 og fjernkontrollen av."
         ],
         [
           "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.",
-          "При трении или заедании остановитесь.",
-          "Возвращайте штифт на 5° вправо только при выключенных EV3 и маяке."
+          "Если губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.",
+          "Возвращайте штифт на 5° вправо только при выключенных EV3 и пульте."
         ],
         [
-          "Auf ebenem Boden ohne Strom den oberen Stift von Hand von 5° auf 15° drehen.",
-          "Bei Schleifen oder Klemmen stoppen.",
-          "Nur bei ausgeschaltetem EV3 und Sender auf 5° rechts zurückstellen."
+          "Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.",
+          "Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.",
+          "Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° rechts zurück."
         ]
       ],
       "routes": [
@@ -14025,23 +14257,23 @@
       "text": [
         [
           "Start the program with the top peg at 5° and fingers clear.",
-          "Press the top grey beacon button to turn A 10° clockwise.",
-          "Press again quickly to reopen. The program checks only ten times."
+          "Press the top grey button on the remote at once. A turns 10° clockwise.",
+          "Press again right away to reopen. The program ends after about one second without a signal."
         ],
         [
           "Start programmet med øvre tapp på 5°. Hold fingrene unna.",
-          "Trykk på den øvre grå senderknappen for å dreie A 10° med klokken.",
-          "Trykk raskt igjen for å åpne. Programmet sjekker bare ti ganger."
+          "Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.",
+          "Trykk igjen med en gang for å åpne. Programmet slutter etter omtrent ett sekund uten signal."
         ],
         [
           "Уберите пальцы. Запустите программу с верхним штифтом на 5°.",
-          "Нажмите верхнюю серую кнопку маяка для поворота A на 10° по часовой стрелке.",
-          "Сразу нажмите снова, чтобы раскрыть захват. Программа проверяет сигнал всего десять раз."
+          "Сразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.",
+          "Тут же нажмите снова, чтобы раскрыть клешню. Без сигнала программа закончится примерно через секунду."
         ],
         [
           "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.",
-          "Drücke die obere graue Sendertaste. A dreht sich 10° im Uhrzeigersinn.",
-          "Drücke zum Öffnen gleich nochmal. Das Programm prüft das Signal nur zehnmal."
+          "Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.",
+          "Drücke zum Öffnen gleich nochmal. Ohne Signal endet das Programm nach etwa einer Sekunde."
         ]
       ],
       "routes": [
@@ -14088,8 +14320,8 @@
       ],
       "chapter": [
         "Ball launcher · crank",
-        "Ballkaster · sveiv",
-        "Мячемёт · кривошип",
+        "Ballskyter · sveiv",
+        "Пушка для шариков · кривошип",
         "Ballwerfer · Kurbel"
       ],
       "only": [],
@@ -16431,7 +16663,7 @@
           "Stop at any resistance."
         ],
         [
-          "Drei den lysebrune akselen tre runder for hånd med tom skyter.",
+          "Drei den lysebrune akselen tre runder for hånd med tom ballskyter.",
           "Sjekk at løpet vipper og stempelet glir fritt.",
           "Stopp ved motstand."
         ],
@@ -16685,7 +16917,7 @@
           "Вставьте ось и оба штифта одновременно спереди."
         ],
         [
-          "Richte bei ausgeschaltetem Gerät die hellbraune Achse am Motorkreuzloch aus.",
+          "Richte bei ausgeschaltetem EV3 die beige Achse am Motorkreuzloch aus.",
           "Drücke Achse und beide Stifte gleichzeitig von vorn ein."
         ]
       ],
@@ -16836,7 +17068,7 @@
           "Never aim at eyes or faces."
         ],
         [
-          "Slå av EV3 før du legger kuler i magasinet.",
+          "Slå av EV3 før du legger baller i magasinet.",
           "Sikt bare mot et tomt målområde, unna mennesker og dyr.",
           "Sikt aldri mot øyne eller ansikt."
         ],
@@ -17118,24 +17350,24 @@
       ],
       "text": [
         [
-          "Keep hands clear of the barrel and gears.",
-          "Leave the EV3 off with balls in the magazine.",
-          "Test programs only with an empty magazine and the cap on."
+          "Leave the EV3 off while there are balls in the magazine. Keep hands clear of the barrel and gears.",
+          "To empty it, pull off the cap and tip the balls out of the top opening into a box.",
+          "Run programs only with an empty magazine and the cap back on."
         ],
         [
-          "Hold hendene unna løpet og tannhjulene.",
-          "La EV3 være av når det er kuler i magasinet.",
-          "Test programmer bare med tomt magasin og lokket på."
+          "La EV3 være av så lenge det er baller i magasinet. Hold hendene unna løpet og tannhjulene.",
+          "Tøm det slik: Trekk av lokket og la ballene rulle ut av åpningen på toppen, ned i en eske.",
+          "Kjør programmer bare med tomt magasin og lokket på igjen."
         ],
         [
-          "Держите руки подальше от ствола и шестерён.",
-          "Не включайте EV3, пока в магазине есть шарики.",
-          "Проверяйте программы только с пустым магазином и крышкой на месте."
+          "Не включайте EV3, пока в магазине есть шарики. Держите руки подальше от ствола и шестерён.",
+          "Чтобы опустошить магазин, снимите крышку и высыпьте шарики через верхнее отверстие в коробку.",
+          "Запускайте программы только с пустым магазином и надетой крышкой."
         ],
         [
-          "Halte die Hände von Lauf und Zahnrädern fern.",
-          "Lass den EV3 bei gefülltem Magazin ausgeschaltet.",
-          "Teste Programme nur mit leerem Magazin und aufgesetztem Deckel."
+          "Lass den EV3 aus, solange Kugeln im Magazin sind. Halte die Hände von Lauf und Zahnrädern fern.",
+          "Zum Leeren ziehst du den Deckel ab und kippst die Kugeln aus der oberen Öffnung in eine Schachtel.",
+          "Starte Programme nur mit leerem Magazin und wieder aufgesetztem Deckel."
         ]
       ],
       "routes": [
@@ -17184,7 +17416,7 @@
       "chapter": [
         "Hammer arm",
         "Hammerarm",
-        "Рычаг молотка",
+        "Рычаг молота",
         "Hammerarm"
       ],
       "only": [],
@@ -17365,7 +17597,7 @@
         [
           "Наденьте кулачковую шестерню с дальней стороны.",
           "Наденьте красную втулку со своей стороны.",
-          "Оставьте с каждого конца по одной единице длины."
+          "С каждого конца ось должна выступать на один модуль."
         ],
         [
           "Stecke das Noppenrad von der Rückseite auf.",
@@ -18152,7 +18384,7 @@
       "chapter": [
         "Hammer gearbox",
         "Girkasse til hammeren",
-        "Передача молотка",
+        "Передача молота",
         "Hammergetriebe"
       ],
       "only": [],
@@ -18404,7 +18636,7 @@
         ],
         [
           "Schiebe das freie Ende von der roten Buchse aus auf die Achse.",
-          "Drehe die hellbraune Achse, bis eine Noppe zwischen zwei andere greift.",
+          "Drehe die beige Achse, bis eine Noppe zwischen zwei andere greift.",
           "Halte Verbinder und Räder bis zur Befestigung in Schritt 129 fest."
         ]
       ],
@@ -18844,9 +19076,9 @@
           "The next elbow stops it sliding off."
         ],
         [
-          "Skyv blokken inn på den frie akselenden gjennom det øvre hullet.",
-          "Hold den løse blokken loddrett til trinn 135.",
-          "Den neste vinkelen hindrer blokken i å gli av."
+          "Skyv klossen inn på den frie akselenden gjennom det øvre hullet.",
+          "Hold den løse klossen loddrett til trinn 135.",
+          "Den neste vinkelen hindrer klossen i å gli av."
         ],
         [
           "Наденьте блок верхним отверстием на свободный конец оси.",
@@ -19293,7 +19525,7 @@
           "Det andre panelet holder det på plass fra trinn 143."
         ],
         [
-          "Наденьте колесо на длинный конец, оставив одну единицу длины.",
+          "Наденьте колесо на длинный конец. Оставьте свободным один модуль.",
           "На шаге 143 колесо удержит вторая панель."
         ],
         [
@@ -19476,7 +19708,7 @@
         ],
         [
           "Drücke die zweite Verkleidung auf den freien blauen Stift.",
-          "Halte die drehbaren Seiten bis Schritt 144 gerade.",
+          "Halte die drehbaren Verkleidungen bis Schritt 144 gerade.",
           "Prüfe den freien Lauf des Rads."
         ]
       ],
@@ -19553,7 +19785,7 @@
           "Убедитесь, что колесо по-прежнему свободно вращается."
         ],
         [
-          "Drücke die Seiten mit dem Rad oben von hinten auf alle vier Stifte.",
+          "Drücke die Verkleidungen mit dem Rad oben von hinten auf alle vier Stifte.",
           "Prüfe, ob das Rad noch frei dreht."
         ]
       ],
@@ -19836,7 +20068,7 @@
       "text": [
         [
           "With power off, swing the hammer up, forward and back by hand.",
-          "Stop if the gears bind or the head touches a lead."
+          "Stop if the gears bind or the head touches a cable."
         ],
         [
           "Med strømmen av, sving hammeren opp, fram og tilbake for hånd.",
@@ -19848,7 +20080,7 @@
         ],
         [
           "Schwenke den Hammer stromlos von Hand hoch, vor und zurück.",
-          "Halte an, wenn das Getriebe klemmt oder der Kopf ein Kabel berührt."
+          "Halte an, wenn das Getriebe klemmt oder der Hammerkopf ein Kabel berührt."
         ]
       ],
       "routes": [
@@ -19881,7 +20113,7 @@
         [
           "Перед пуском установите рычаг горизонтально над мотором.",
           "Не подносите руки к траектории бойка.",
-          "Со стороны вала медленно поверните A на 175° по часовой и обратно."
+          "Глядя на ступицу мотора, медленно поверните A на 175° по часовой стрелке и обратно."
         ],
         [
           "Lege den Arm vor jedem Start waagerecht über den Motor.",
@@ -19907,7 +20139,7 @@
       "text": [
         [
           "Switch off the EV3 for AA changes.",
-          "Leave all leads and tools attached. These views hide the tools.",
+          "Leave all cables and tools attached. These views hide the tools.",
           "Loosen the loops, including A and 3 if fitted."
         ],
         [
@@ -20135,7 +20367,7 @@
         [
           "Have a helper hold the beams down. The inset shows A and 3 if fitted.",
           "Lift only the EV3 straight up about 7 cm, with cable loops to the sides.",
-          "Stop if any lead pulls tight."
+          "Stop if any cable pulls tight."
         ],
         [
           "Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.",

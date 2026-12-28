@@ -1,14 +1,14 @@
-# TRACK3R · Ball shooter
+# TRACK3R · Ball launcher
 
 [English](GUIDE-ball.md) · [Norsk bokmål](GUIDE-ball.nb.md) · [Русский](GUIDE-ball.ru.md) · [Deutsch](GUIDE-ball.de.md)
 
-[Tracks only](GUIDE.md) · [Ball shooter](GUIDE-ball.md) · [Claw](GUIDE-claw.md) · [Hammer](GUIDE-hammer.md) · [Spinner](GUIDE-spinner.md)
+[Tracks only](GUIDE.md) · [Ball launcher](GUIDE-ball.md) · [Claw](GUIDE-claw.md) · [Hammer](GUIDE-hammer.md) · [Spinner](GUIDE-spinner.md)
 
 A geared crank connects the motor to a sliding plunger.
 
 ## 0 · Overview
 
-![TRACK3R · Ball shooter](../../studio/guides/lessons/cad-tracked/track3r-ball-cover.png)
+![TRACK3R · Ball launcher](../../studio/guides/lessons/cad-tracked/track3r-ball-cover.png)
 
 Original design by LEGO. Redrawn by Brick Studio from Philippe Hurbain’s TRACK3R model (CC BY 2.0) and the LEGO guide, with parts from LDraw.org (CC BY 2.0 and 4.0).
 
@@ -20,12 +20,14 @@ Original design by LEGO. Redrawn by Brick Studio from Philippe Hurbain’s TRACK
 
 Home Set 31313
 
-Remote control uses the infrared beacon (72156) from the set and two AAA batteries.
+Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing shows them in full colour or leaves them out.
+
+Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.
 
 - [1 · Chassis](#step-1)
 - [17 · Left track](#step-17)
 - [37 · Right track](#step-37)
-- [57 · Drive leads](#step-57)
+- [57 · Drive cables](#step-57)
 - [60 · Side panels](#step-60)
 - [70 · Rear infrared sensor](#step-70)
 - [79 · Tool motor](#step-79)
@@ -148,7 +150,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 <img src="trays/track3r-step-11.png" alt="2× 32054" width="106">
 
-*Seen from behind. Green frame: the same step seen from behind.*
+*Seen from below, from behind. Green frame: the same step seen from above.*
 
 1. Press the red pins outwards from inside the frame.
 
@@ -182,7 +184,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 <img src="trays/track3r-step-14.png" alt="2× 32054" width="106">
 
-*Seen from behind. Green frame: the same step seen from behind.*
+*Seen from below, from behind. Green frame: the same step seen from above.*
 
 1. Press the red pins outwards from inside the frame.
 
@@ -376,7 +378,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Build this part separately. Green frame: the same step seen from the front.*
 
-1. Lower the wheel into the end hole, yellow bush up.
+1. Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.
 2. Hold both loose axle tips until the rail locks them in step 33.
 
 ![Step 32](../../studio/guides/lessons/cad-tracked/track3r-step-32.png)
@@ -590,7 +592,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Build this part separately. Green frame: the same step seen from the front.*
 
-1. Lower the wheel into the end hole, yellow bush up.
+1. Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.
 2. Hold both loose axle tips until the rail locks them in step 53.
 
 ![Step 52](../../studio/guides/lessons/cad-tracked/track3r-step-52.png)
@@ -639,7 +641,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 ![Step 56](../../studio/guides/lessons/cad-tracked/track3r-step-56.png)
 
-## Drive leads
+## Drive cables
 
 ### Step 57
 
@@ -647,8 +649,8 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from behind.*
 
-1. Colours trace the black leads.
-2. Connect C to the right motor from behind with a 25 cm lead.
+1. Colours trace the black cables.
+2. Connect C to the right motor from behind with a 25 cm cable.
 3. Both latches face up.
 
 ![Step 57](../../studio/guides/lessons/cad-tracked/track3r-step-57.png)
@@ -659,7 +661,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from behind.*
 
-1. Connect B to the left motor from behind with a 25 cm lead.
+1. Connect B to the left motor from behind with a 25 cm cable.
 2. Both latches face up.
 3. Keep this loop clear of the belt and floor.
 
@@ -669,9 +671,9 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from behind.*
 
-1. Cross the two leads behind the brick.
+1. Cross the two cables behind the brick.
 2. Tuck the loops high between the tracks.
-3. Keep the leads clear of the floor and both wheels.
+3. Keep the cables clear of the floor and both wheels.
 
 ![Step 59](../../studio/guides/lessons/cad-tracked/track3r-step-59.png)
 
@@ -858,7 +860,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Build this part separately. Green frame: the same step seen from the front.*
 
-1. Plug a 25 cm lead into the sensor opposite the lens, latch up.
+1. Plug a 25 cm cable into the sensor opposite the lens, latch up.
 2. Leave the other end free for port 4 in step 78.
 
 ![Step 76](../../studio/guides/lessons/cad-tracked/track3r-step-76.png)
@@ -868,7 +870,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 *Seen from behind. Green frame: the same step seen from below.*
 
 1. Face the black lens backwards.
-2. Lift the loose cable over the drive leads.
+2. Lift the loose cable over the drive cables.
 3. Push both pins into the frame from behind.
 
 ![Step 77](../../studio/guides/lessons/cad-tracked/track3r-step-77.png)
@@ -877,7 +879,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from the front. The robot's left side is on the right in the picture. Green frame: the same step seen from the front.*
 
-1. Run the lead along the left edge of the brick.
+1. Run the cable along the left edge of the brick.
 2. Click it into port 4 from the front, latch up.
 3. Keep the charging socket under ports 1–4 clear.
 
@@ -891,7 +893,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Build this part separately.*
 
-1. Hold the motor feet up to see the underside.
+1. Look at the motor from below, with its feet hanging down.
 2. Insert the axle from your side through the middle holes.
 3. Centre the axle.
 
@@ -955,7 +957,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Build this part separately. Green frame: the same step seen from the front.*
 
-1. Turn the motor feet down.
+1. Now look at the motor from above.
 2. Fit one black pin on top of each red block.
 
 ![Step 85](../../studio/guides/lessons/cad-tracked/track3r-step-86.png)
@@ -1115,7 +1117,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Build this part separately.*
 
-1. Fit the black pin in the free end from your side.
+1. Fit the black pin from your side in the free end of the back beam, on the left in the picture.
 2. Push the blue pin in beside it, round end first.
 
 ![Step 100](../../studio/guides/lessons/cad-tracked/track3r-step-101.png)
@@ -1157,7 +1159,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Build this part separately.*
 
-1. Fit the black pin in the free end from your side.
+1. Fit the black pin from your side in the free end of the back beam, on the right in the picture.
 2. Push the blue pin in beside it, round end first.
 
 ![Step 104](../../studio/guides/lessons/cad-tracked/track3r-step-105.png)
@@ -1176,7 +1178,7 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 *Seen from the front. Green frame: the same step seen from the front.*
 
 1. Lower both arms just inside the large motors.
-2. Keep the sensor lead clear of the arms.
+2. Keep the sensor cable clear of the arms.
 3. Hold both loose arms level for the pins in steps 107 and 108.
 
 ![Step 106](../../studio/guides/lessons/cad-tracked/track3r-step-107.png)
@@ -1684,9 +1686,9 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from the front.*
 
-1. Keep hands clear of the barrel and gears.
-2. Leave the EV3 off with balls in the magazine.
-3. Test programs only with an empty magazine and the cap on.
+1. Leave the EV3 off while there are balls in the magazine. Keep hands clear of the barrel and gears.
+2. To empty it, pull off the cap and tip the balls out of the top opening into a box.
+3. Run programs only with an empty magazine and the cap back on.
 
 ![Step 153](../../studio/guides/lessons/cad-tracked/track3r-step-222.png)
 
@@ -1696,25 +1698,25 @@ Remote control uses the infrared beacon (72156) from the set and two AAA batteri
 
 *Seen from behind.*
 
-1. Switch off the EV3 for AA changes.
-2. Leave all leads and tools attached. These views hide the tools.
-3. Loosen the loops, including A and 3 if fitted.
+1. Switch off the EV3 and empty the magazine as in step 153.
+2. Leave all cables and the launcher attached. The pictures hide the launcher.
+3. Loosen the loops of cables A, B, C and 4.
 
 ![Step 154](../../studio/guides/lessons/cad-tracked/track3r-step-260.png)
 
 ### Step 155
 
-*Seen from the front. Green frame: the same step seen from the front.*
+*Seen from below, from the front. Green frame: the same step seen from above.*
 
-1. Have a helper hold the beams down. The inset shows A and 3 if fitted.
-2. Lift only the EV3 straight up about 7 cm, with cable loops to the sides.
-3. Stop if any lead pulls tight.
+1. Have a helper hold the beams down.
+2. Lift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.
+3. The small picture also shows a cable 3. This robot does not have one.
 
 ![Step 155](../../studio/guides/lessons/cad-tracked/track3r-step-261.png)
 
 ### Step 156
 
-*Seen from the front.*
+*Seen from below, from the front.*
 
 1. With a helper supporting the EV3, release both lid tabs.
 2. Replace all six AA cells, matching the + and − marks.

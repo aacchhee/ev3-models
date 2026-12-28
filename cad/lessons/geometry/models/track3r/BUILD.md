@@ -19,31 +19,31 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 ![track3r](../../../../../studio/guides/lessons/cad-tracked/track3r-base-cover.png)
 
-[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive leads](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [79 · Tracks only](#base-check) → [260 · Change the batteries](#battery-stop)
+[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive cables](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [79 · Tracks only](#base-check) → [260 · Change the batteries](#battery-stop)
 
 ### track3r-spinner
 
 ![track3r-spinner](../../../../../studio/guides/lessons/cad-tracked/track3r-spinner-cover.png)
 
-[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive leads](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [112 · Spinner](#spinner-arms) → [128 · Optional mission 5 · colour sensor](#colour-axle) → [260 · Change the batteries](#battery-stop)
+[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive cables](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [112 · Spinner](#spinner-arms) → [128 · Optional mission 5 · colour sensor](#colour-axle) → [260 · Change the batteries](#battery-stop)
 
 ### track3r-claw
 
 ![track3r-claw](../../../../../studio/guides/lessons/cad-tracked/track3r-claw-cover.png)
 
-[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive leads](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [143 · Claw carrier](#claw-bar) → [150 · Two jaws](#jaw-1-pins) → [164 · Pivots and linkage](#claw-swing-1) → [260 · Change the batteries](#battery-stop)
+[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive cables](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [143 · Claw carrier](#claw-bar) → [150 · Two jaws](#jaw-1-pins) → [164 · Pivots and linkage](#claw-swing-1) → [260 · Change the batteries](#battery-stop)
 
 ### track3r-ball
 
 ![track3r-ball](../../../../../studio/guides/lessons/cad-tracked/track3r-ball-cover.png)
 
-[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive leads](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [180 · Ball launcher · crank](#ball-rail) → [188 · Barrel and plunger](#ball-forks) → [202 · Motor bracket](#ball-block-0) → [214 · Magazine and safe loading](#ball-magazine) → [260 · Change the batteries](#battery-stop)
+[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive cables](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [180 · Ball launcher · crank](#ball-rail) → [188 · Barrel and plunger](#ball-forks) → [202 · Motor bracket](#ball-block-0) → [214 · Magazine and safe loading](#ball-magazine) → [260 · Change the batteries](#battery-stop)
 
 ### track3r-hammer
 
 ![track3r-hammer](../../../../../studio/guides/lessons/cad-tracked/track3r-hammer-cover.png)
 
-[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive leads](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [223 · Hammer arm](#hammer-pins) → [236 · Hammer gearbox](#hammer-bridge) → [248 · Hammer head](#hammer-shoes-0) → [260 · Change the batteries](#battery-stop)
+[1 · Chassis](#central-frames) → [17 · Left track](#left-rail) → [37 · Right track](#right-rail) → [57 · Drive cables](#lead-c) → [60 · Side panels](#left-shell) → [70 · Rear infrared sensor](#ir-bracket) → [80 · Tool motor](#tool-support) → [223 · Hammer arm](#hammer-pins) → [236 · Hammer gearbox](#hammer-bridge) → [248 · Hammer head](#hammer-shoes-0) → [260 · Change the batteries](#battery-stop)
 
 <a id="central-frames"></a>
 
@@ -308,7 +308,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Опустите опоры мотора по обе стороны правого края рамы.
-2. Поверните красный вал вперёд.
+2. Поверните красную ступицу вперёд.
 3. Придерживайте мотор до крепления двумя штифтами на шаге 11.
 
 **DE**
@@ -365,7 +365,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Вставьте синие штифты сверху коротким концом вперёд.
 2. Используйте крайние отверстия.
-3. Оставьте сверху две единицы длины.
+3. Сверху штифты должны выступать на два модуля.
 
 **DE**
 
@@ -396,7 +396,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Опустите опоры мотора по обе стороны левого края рамы.
-2. Оба красных вала должны быть с одного конца.
+2. Обе красные ступицы должны быть с одного конца.
 3. Придерживайте мотор до крепления двумя штифтами на шаге 14.
 
 **DE**
@@ -450,7 +450,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Опустите балки крайними отверстиями на штифты.
-2. Над каждым отверстием оставьте одну единицу длины.
+2. Над каждым отверстием штифт должен выступать на один модуль.
 
 **DE**
 
@@ -866,7 +866,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Наденьте полувтулку на ближний конец оси.
-2. Оставьте за полувтулкой один выступ длины оси.
+2. За полувтулкой ось должна выступать на один модуль.
 
 **DE**
 
@@ -903,22 +903,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Lower the wheel into the end hole, yellow bush up.
+1. Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.
 2. Hold both loose axle tips until the rail locks them in step 33.
 
 **NB**
 
-1. Senk hjulet i endehullet med gul bøssing opp.
+1. Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.
 2. Hold de to løse akselendene til bjelken fester dem i trinn 33.
 
 **RU**
 
-1. Опустите колесо в крайнее отверстие жёлтой втулкой вверх.
+1. Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.
 2. Придерживайте концы обеих осей до установки балки на шаге 33.
 
 **DE**
 
-1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+1. Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.
 2. Halte beide losen Achsenden bis zum Balken in Schritt 33 fest.
 
 ### 33 · LEGO p. 15
@@ -1414,7 +1414,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Наденьте полувтулку на ближний конец оси.
-2. Оставьте за полувтулкой один выступ длины оси.
+2. За полувтулкой ось должна выступать на один модуль.
 
 **DE**
 
@@ -1451,22 +1451,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Lower the wheel into the end hole, yellow bush up.
+1. Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.
 2. Hold both loose axle tips until the rail locks them in step 53.
 
 **NB**
 
-1. Senk hjulet i endehullet med gul bøssing opp.
+1. Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.
 2. Hold de to løse akselendene til bjelken fester dem i trinn 53.
 
 **RU**
 
-1. Опустите колесо в крайнее отверстие жёлтой втулкой вверх.
+1. Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.
 2. Придерживайте концы обеих осей до установки балки на шаге 53.
 
 **DE**
 
-1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+1. Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.
 2. Halte beide losen Achsenden bis zum Balken in Schritt 53 fest.
 
 ### 53 · LEGO p. 15
@@ -1587,7 +1587,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 <a id="lead-c"></a>
 
-## Drive leads · Drivkabler · Кабели привода · Antriebskabel
+## Drive cables · Drivkabler · Кабели привода · Antriebskabel
 
 ### 57 · LEGO p. 17
 
@@ -1599,8 +1599,8 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Colours trace the black leads.
-2. Connect C to the right motor from behind with a 25 cm lead.
+1. Colours trace the black cables.
+2. Connect C to the right motor from behind with a 25 cm cable.
 3. Both latches face up.
 
 **NB**
@@ -1631,7 +1631,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Connect B to the left motor from behind with a 25 cm lead.
+1. Connect B to the left motor from behind with a 25 cm cable.
 2. Both latches face up.
 3. Keep this loop clear of the belt and floor.
 
@@ -1659,21 +1659,21 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Cross the two leads behind the brick.
+1. Cross the two cables behind the brick.
 2. Tuck the loops high between the tracks.
-3. Keep the leads clear of the floor and both wheels.
+3. Keep the cables clear of the floor and both wheels.
 
 **NB**
 
 1. Kryss kablene bak klossen.
 2. Legg løkkene høyt mellom beltene.
-3. Hold ledningene unna gulvet og begge hjulene.
+3. Hold kablene unna gulvet og begge hjulene.
 
 **RU**
 
 1. Перекрестите кабели за блоком.
 2. Поднимите петли между гусеницами.
-3. Провода не должны касаться пола и колёс.
+3. Кабели не должны касаться пола и колёс.
 
 **DE**
 
@@ -2143,7 +2143,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Plug a 25 cm lead into the sensor opposite the lens, latch up.
+1. Plug a 25 cm cable into the sensor opposite the lens, latch up.
 2. Leave the other end free for port 4 in step 78.
 
 **NB**
@@ -2168,7 +2168,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Face the black lens backwards.
-2. Lift the loose cable over the drive leads.
+2. Lift the loose cable over the drive cables.
 3. Push both pins into the frame from behind.
 
 **NB**
@@ -2180,7 +2180,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Направьте чёрную линзу назад.
-2. Поднимите свободный кабель над проводами привода.
+2. Поднимите свободный кабель над кабелями привода.
 3. Вставьте оба штифта сзади в раму.
 
 **DE**
@@ -2195,7 +2195,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Run the lead along the left edge of the brick.
+1. Run the cable along the left edge of the brick.
 2. Click it into port 4 from the front, latch up.
 3. Keep the charging socket under ports 1–4 clear.
 
@@ -2263,25 +2263,25 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Hold the motor feet up to see the underside.
+1. Look at the motor from below, with its feet hanging down.
 2. Insert the axle from your side through the middle holes.
 3. Centre the axle.
 
 **NB**
 
-1. Hold motoren med føttene opp så du ser undersiden.
+1. Se motoren nedenfra, med føttene ned.
 2. Sett akselen i de midtre hullene fra din side.
 3. Sentrer akselen.
 
 **RU**
 
-1. Поверните мотор опорами вверх, чтобы видеть его снизу.
+1. Посмотрите на мотор снизу. Опоры направлены вниз.
 2. Вставьте ось со своей стороны в средние отверстия.
 3. Выровняйте концы оси.
 
 **DE**
 
-1. Halte den Motor mit den Füßen nach oben wie in der Ansicht von unten.
+1. Schau von unten auf den Motor. Die Füße zeigen nach unten.
 2. Stecke die Achse von deiner Seite durch die mittleren Löcher.
 3. Zentriere die Achse.
 
@@ -2423,22 +2423,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Turn the motor feet down.
+1. Now look at the motor from above.
 2. Fit one black pin on top of each red block.
 
 **NB**
 
-1. Snu motoren med føttene ned.
+1. Se nå motoren ovenfra.
 2. Sett en svart tapp oppå hver røde kloss.
 
 **RU**
 
-1. Поверните мотор опорами вниз.
+1. Теперь посмотрите на мотор сверху.
 2. Вставьте сверху чёрный штифт в каждый красный соединитель.
 
 **DE**
 
-1. Drehe den Motor mit den Füßen nach unten.
+1. Schau jetzt von oben auf den Motor.
 2. Setze von oben einen schwarzen Stift in jeden roten Verbinder.
 
 ### 87 · LEGO p. 22
@@ -2827,22 +2827,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Fit the black pin in the free end from your side.
+1. Fit the black pin from your side in the free end of the back beam, on the left in the picture.
 2. Push the blue pin in beside it, round end first.
 
 **NB**
 
-1. Sett den svarte tappen i den frie enden fra din side.
+1. Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.
 2. Sett den blå tappen ved siden av med den runde enden først.
 
 **RU**
 
-1. Вставьте чёрный штифт со своей стороны в свободный конец.
+1. Вставьте чёрный штифт со своей стороны в свободный конец задней балки, слева на рисунке.
 2. Рядом вставьте синий штифт круглым концом вперёд.
 
 **DE**
 
-1. Stecke den schwarzen Stift von deiner Seite ins freie Ende.
+1. Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild links.
 2. Stecke den blauen Stift daneben mit dem runden Ende voran ein.
 
 ### 102
@@ -2935,22 +2935,22 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Fit the black pin in the free end from your side.
+1. Fit the black pin from your side in the free end of the back beam, on the right in the picture.
 2. Push the blue pin in beside it, round end first.
 
 **NB**
 
-1. Sett den svarte tappen i den frie enden fra din side.
+1. Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.
 2. Sett den blå tappen ved siden av med den runde enden først.
 
 **RU**
 
-1. Вставьте чёрный штифт со своей стороны в свободный конец.
+1. Вставьте чёрный штифт со своей стороны в свободный конец задней балки, справа на рисунке.
 2. Рядом вставьте синий штифт круглым концом вперёд.
 
 **DE**
 
-1. Stecke den schwarzen Stift von deiner Seite ins freie Ende.
+1. Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild rechts.
 2. Stecke den blauen Stift daneben mit dem runden Ende voran ein.
 
 ### 106
@@ -2984,7 +2984,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Lower both arms just inside the large motors.
-2. Keep the sensor lead clear of the arms.
+2. Keep the sensor cable clear of the arms.
 3. Hold both loose arms level for the pins in steps 107 and 108.
 
 **NB**
@@ -2995,8 +2995,8 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **RU**
 
-1. Опустите обе балки с внутренней стороны больших моторов.
-2. Не зажмите кабель датчика балками.
+1. Опустите оба рычага с внутренней стороны больших моторов.
+2. Не зажмите кабель датчика рычагами.
 3. Держите рычаги ровно до крепления штифтами на шагах 107 и 108.
 
 **DE**
@@ -3026,7 +3026,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Вставьте красные штифты снаружи.
-2. Выберите отверстия ближе к красным валам.
+2. Выберите отверстия ближе к красным ступицам.
 
 **DE**
 
@@ -3496,18 +3496,18 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Align the centre axle with the red motor hub.
-2. Push in from the front. Leave a 1 mm gap between the rotor and the motor case.
+2. Push in from the front. Leave a 1 mm gap between the spinner and the motor case.
 3. Keep clear of the blades during use.
 
 **NB**
 
 1. Rett inn midtakselen mot det røde motornavet.
-2. Trykk inn forfra. La det være 1 mm mellom rotoren og motorhuset.
+2. Trykk inn forfra. La det være 1 mm mellom propellen og motorhuset.
 3. Hold avstand til bladene under bruk.
 
 **RU**
 
-1. Совместите центральную ось с красным валом мотора.
+1. Совместите центральную ось с красной ступицей мотора.
 2. Вставьте спереди. Оставьте зазор 1 мм между вертушкой и корпусом мотора.
 3. Во время работы держитесь подальше от лопастей.
 
@@ -3523,7 +3523,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. With power off, turn the rotor once by hand.
+1. With power off, turn the spinner once by hand.
 2. Check the tips clear the tracks and level floor.
 3. Mission 1 ends here (AA change in step 142).
 
@@ -3537,11 +3537,11 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. При выключенном питании прокрутите вертушку рукой на один оборот.
 2. Концы не должны задевать гусеницы и ровный пол.
-3. Конец задания 1 (замена батареек AA на шаге 142).
+3. Здесь заканчивается миссия 1 (замена батареек AA на шаге 142).
 
 **DE**
 
-1. Drehe den Rotor bei ausgeschaltetem Gerät einmal von Hand.
+1. Drehe den Rotor bei ausgeschaltetem EV3 einmal von Hand.
 2. Prüfe den Abstand der Spitzen zu Ketten und ebenem Boden.
 3. Mission 1 endet hier (AA-Wechsel in Schritt 142).
 
@@ -3791,7 +3791,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Plug the 35 cm lead in from above, latch facing forwards.
+1. Plug the 35 cm cable in from above, latch facing forwards.
 2. The other end goes to port 3 in step 137.
 
 **NB**
@@ -3821,7 +3821,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **NB**
 
-1. Drei rotoren til de svarte armene er vannrette.
+1. Drei propellen til de svarte armene er vannrette.
 2. Vipp roboten opp så du ser undersiden.
 3. Sett pluggen i port 3 forfra med klipset mot skjermen.
 
@@ -3872,7 +3872,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Keep the loop on the left, clear of the charging socket.
-2. With the lens down, check the lead clears the rotor and tracks.
+2. With the lens down, check the cable clears the spinner and tracks.
 3. Check that no cable touches the floor.
 
 **NB**
@@ -3884,7 +3884,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Уложите петлю слева в стороне от гнезда зарядки.
-2. При линзе внизу кабель не должен задевать лопасти и гусеницы.
+2. При линзе внизу кабель не должен задевать вертушку и гусеницы.
 3. Убедитесь, что кабели не касаются пола.
 
 **DE**
@@ -3932,30 +3932,30 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Set the red slider to channel 1 for the example program.
-2. Aim the remote at the rear sensor.
+2. Hold the remote behind the robot, black end towards the rear sensor.
 3. Keep hands clear of the spinning arms.
 
 **NB**
 
 1. Sett den røde bryteren på kanal 1 for eksempelprogrammet.
-2. Rett fjernkontrollen mot sensoren bak.
+2. Hold fjernkontrollen bak roboten med den svarte enden mot sensoren.
 3. Hold hendene unna de roterende armene.
 
 **RU**
 
 1. Для примера программы установите красный ползунок на канал 1.
-2. Направьте пульт на задний датчик.
+2. Держите пульт позади робота чёрным торцом к заднему датчику.
 3. Держите руки подальше от вращающихся лопастей.
 
 **DE**
 
 1. Stelle den roten Schieber für das Beispielprogramm auf Kanal 1.
-2. Richte die Fernbedienung auf den hinteren Sensor.
+2. Halte die Fernbedienung hinter den Roboter, das schwarze Ende zum hinteren Sensor.
 3. Halte die Hände von den drehenden Armen fern.
 
 <a id="claw-bar"></a>
 
-## Claw carrier · Feste for klo · Основание захвата · Greiferhalter
+## Claw carrier · Feste for klo · Основание клешни · Greiferhalter
 
 ### 143 · LEGO p. 55
 
@@ -4139,7 +4139,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 <a id="jaw-1-pins"></a>
 
-## Two jaws · To gripere · Две губки · Zwei Greifbacken
+## Two jaws · To kjever · Две губки · Zwei Greifbacken
 
 ### 150 · LEGO p. 58
 
@@ -4250,7 +4250,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Вставьте ось со своей стороны в короткий конец.
-2. Сзади оставьте одну единицу длины.
+2. Сзади ось должна выступать на один модуль.
 
 **DE**
 
@@ -4442,7 +4442,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **RU**
 
 1. Вставьте ось со своей стороны в короткий конец.
-2. Сзади оставьте одну единицу длины.
+2. Сзади ось должна выступать на один модуль.
 
 **DE**
 
@@ -4527,7 +4527,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 <a id="claw-swing-1"></a>
 
-## Pivots and linkage · Ledd og stag · Шарниры и тяги · Gelenke und Gestänge
+## Pivots and linkage · Ledd og stag · Шарниры и звенья · Gelenke und Gestänge
 
 ### 164 · LEGO p. 60
 
@@ -4553,9 +4553,9 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **DE**
 
-1. Führe die Backe von vorn an die obere Ecke.
+1. Führe die Greifbacke von vorn an die obere Ecke.
 2. Der schwarze Stift zeigt zu dir.
-3. Halte die lose Backe bis zur Achse in Schritt 133 fest.
+3. Halte die lose Greifbacke bis zur Achse in Schritt 133 fest.
 
 ### 165 · LEGO p. 60
 
@@ -4575,7 +4575,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Skyv den lange kryssenden på den lysebrune akselen inn forfra.
 2. Stopp når den korte enden er i flukt med den svarte bjelken.
-3. Sjekk at griperen svinger fritt.
+3. Sjekk at kjeven svinger fritt.
 
 **RU**
 
@@ -4587,7 +4587,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Schiebe das lange Kreuzende der beigen Achse von vorne ein.
 2. Das kurze Ende soll bündig mit dem schwarzen Balken sein.
-3. Prüfe, ob sich die Backe frei bewegen lässt.
+3. Prüfe, ob sich die Greifbacke frei bewegen lässt.
 
 ### 166 · LEGO p. 62
 
@@ -4613,9 +4613,9 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **DE**
 
-1. Führe die Backe von vorn an die obere Ecke.
+1. Führe die Greifbacke von vorn an die obere Ecke.
 2. Der schwarze Stift zeigt zu dir.
-3. Halte die lose Backe bis zur Achse in Schritt 135 fest.
+3. Halte die lose Greifbacke bis zur Achse in Schritt 135 fest.
 
 ### 167 · LEGO p. 62
 
@@ -4635,7 +4635,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Skyv den lange kryssenden på den lysebrune akselen inn forfra.
 2. Stopp når den korte enden er i flukt med den svarte bjelken.
-3. Sjekk at griperen svinger fritt.
+3. Sjekk at kjeven svinger fritt.
 
 **RU**
 
@@ -4647,7 +4647,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Schiebe das lange Kreuzende der beigen Achse von vorne ein.
 2. Das kurze Ende soll bündig mit dem schwarzen Balken sein.
-3. Prüfe, ob sich die Backe frei bewegen lässt.
+3. Prüfe, ob sich die Greifbacke frei bewegen lässt.
 
 ### 168 · LEGO p. 63
 
@@ -4896,26 +4896,26 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. On level ground with power off, turn the top peg by hand from 5° to 15°.
-2. Stop if the jaws scrape or stick.
-3. Reset to 5° right of vertical only with EV3 and beacon off.
+2. If a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.
+3. Reset to 5° right of vertical only with the EV3 and the remote off.
 
 **NB**
 
 1. På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.
-2. Stopp hvis kjevene skraper eller sitter fast.
-3. Still tilbake til 5° mot høyre bare med EV3 og senderen av.
+2. Skraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.
+3. Still tilbake til 5° mot høyre bare med EV3 og fjernkontrollen av.
 
 **RU**
 
 1. На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.
-2. При трении или заедании остановитесь.
-3. Возвращайте штифт на 5° вправо только при выключенных EV3 и маяке.
+2. Если губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.
+3. Возвращайте штифт на 5° вправо только при выключенных EV3 и пульте.
 
 **DE**
 
-1. Auf ebenem Boden ohne Strom den oberen Stift von Hand von 5° auf 15° drehen.
-2. Bei Schleifen oder Klemmen stoppen.
-3. Nur bei ausgeschaltetem EV3 und Sender auf 5° rechts zurückstellen.
+1. Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.
+2. Schleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.
+3. Stelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° rechts zurück.
 
 ### 178 · LEGO p. 90
 
@@ -4952,30 +4952,30 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Start the program with the top peg at 5° and fingers clear.
-2. Press the top grey beacon button to turn A 10° clockwise.
-3. Press again quickly to reopen. The program checks only ten times.
+2. Press the top grey button on the remote at once. A turns 10° clockwise.
+3. Press again right away to reopen. The program ends after about one second without a signal.
 
 **NB**
 
 1. Start programmet med øvre tapp på 5°. Hold fingrene unna.
-2. Trykk på den øvre grå senderknappen for å dreie A 10° med klokken.
-3. Trykk raskt igjen for å åpne. Programmet sjekker bare ti ganger.
+2. Trykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.
+3. Trykk igjen med en gang for å åpne. Programmet slutter etter omtrent ett sekund uten signal.
 
 **RU**
 
 1. Уберите пальцы. Запустите программу с верхним штифтом на 5°.
-2. Нажмите верхнюю серую кнопку маяка для поворота A на 10° по часовой стрелке.
-3. Сразу нажмите снова, чтобы раскрыть захват. Программа проверяет сигнал всего десять раз.
+2. Сразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.
+3. Тут же нажмите снова, чтобы раскрыть клешню. Без сигнала программа закончится примерно через секунду.
 
 **DE**
 
 1. Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.
-2. Drücke die obere graue Sendertaste. A dreht sich 10° im Uhrzeigersinn.
-3. Drücke zum Öffnen gleich nochmal. Das Programm prüft das Signal nur zehnmal.
+2. Drücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.
+3. Drücke zum Öffnen gleich nochmal. Ohne Signal endet das Programm nach etwa einer Sekunde.
 
 <a id="ball-rail"></a>
 
-## Ball launcher · crank · Ballkaster · sveiv · Мячемёт · кривошип · Ballwerfer · Kurbel
+## Ball launcher · crank · Ballskyter · sveiv · Пушка для шариков · кривошип · Ballwerfer · Kurbel
 
 ### 180 · LEGO p. 40
 
@@ -5909,7 +5909,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **NB**
 
-1. Drei den lysebrune akselen tre runder for hånd med tom skyter.
+1. Drei den lysebrune akselen tre runder for hånd med tom ballskyter.
 2. Sjekk at løpet vipper og stempelet glir fritt.
 3. Stopp ved motstand.
 
@@ -6010,7 +6010,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **DE**
 
-1. Richte bei ausgeschaltetem Gerät die hellbraune Achse am Motorkreuzloch aus.
+1. Richte bei ausgeschaltetem EV3 die beige Achse am Motorkreuzloch aus.
 2. Drücke Achse und beide Stifte gleichzeitig von vorn ein.
 
 ### 217 · LEGO p. 49
@@ -6025,7 +6025,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **NB**
 
-1. Slå av EV3 før du legger kuler i magasinet.
+1. Slå av EV3 før du legger baller i magasinet.
 2. Sikt bare mot et tomt målområde, unna mennesker og dyr.
 3. Sikt aldri mot øyne eller ansikt.
 
@@ -6159,31 +6159,31 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **EN**
 
-1. Keep hands clear of the barrel and gears.
-2. Leave the EV3 off with balls in the magazine.
-3. Test programs only with an empty magazine and the cap on.
+1. Leave the EV3 off while there are balls in the magazine. Keep hands clear of the barrel and gears.
+2. To empty it, pull off the cap and tip the balls out of the top opening into a box.
+3. Run programs only with an empty magazine and the cap back on.
 
 **NB**
 
-1. Hold hendene unna løpet og tannhjulene.
-2. La EV3 være av når det er kuler i magasinet.
-3. Test programmer bare med tomt magasin og lokket på.
+1. La EV3 være av så lenge det er baller i magasinet. Hold hendene unna løpet og tannhjulene.
+2. Tøm det slik: Trekk av lokket og la ballene rulle ut av åpningen på toppen, ned i en eske.
+3. Kjør programmer bare med tomt magasin og lokket på igjen.
 
 **RU**
 
-1. Держите руки подальше от ствола и шестерён.
-2. Не включайте EV3, пока в магазине есть шарики.
-3. Проверяйте программы только с пустым магазином и крышкой на месте.
+1. Не включайте EV3, пока в магазине есть шарики. Держите руки подальше от ствола и шестерён.
+2. Чтобы опустошить магазин, снимите крышку и высыпьте шарики через верхнее отверстие в коробку.
+3. Запускайте программы только с пустым магазином и надетой крышкой.
 
 **DE**
 
-1. Halte die Hände von Lauf und Zahnrädern fern.
-2. Lass den EV3 bei gefülltem Magazin ausgeschaltet.
-3. Teste Programme nur mit leerem Magazin und aufgesetztem Deckel.
+1. Lass den EV3 aus, solange Kugeln im Magazin sind. Halte die Hände von Lauf und Zahnrädern fern.
+2. Zum Leeren ziehst du den Deckel ab und kippst die Kugeln aus der oberen Öffnung in eine Schachtel.
+3. Starte Programme nur mit leerem Magazin und wieder aufgesetztem Deckel.
 
 <a id="hammer-pins"></a>
 
-## Hammer arm · Hammerarm · Рычаг молотка · Hammerarm
+## Hammer arm · Hammerarm · Рычаг молота · Hammerarm
 
 ### 223 · LEGO p. 70
 
@@ -6297,7 +6297,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Наденьте кулачковую шестерню с дальней стороны.
 2. Наденьте красную втулку со своей стороны.
-3. Оставьте с каждого конца по одной единице длины.
+3. С каждого конца ось должна выступать на один модуль.
 
 **DE**
 
@@ -6543,7 +6543,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 <a id="hammer-bridge"></a>
 
-## Hammer gearbox · Girkasse til hammeren · Передача молотка · Hammergetriebe
+## Hammer gearbox · Girkasse til hammeren · Передача молота · Hammergetriebe
 
 ### 236 · LEGO p. 75
 
@@ -6670,7 +6670,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **DE**
 
 1. Schiebe das freie Ende von der roten Buchse aus auf die Achse.
-2. Drehe die hellbraune Achse, bis eine Noppe zwischen zwei andere greift.
+2. Drehe die beige Achse, bis eine Noppe zwischen zwei andere greift.
 3. Halte Verbinder und Räder bis zur Befestigung in Schritt 129 fest.
 
 ### 241 · LEGO p. 76
@@ -6793,9 +6793,9 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **NB**
 
-1. Skyv blokken inn på den frie akselenden gjennom det øvre hullet.
-2. Hold den løse blokken loddrett til trinn 135.
-3. Den neste vinkelen hindrer blokken i å gli av.
+1. Skyv klossen inn på den frie akselenden gjennom det øvre hullet.
+2. Hold den løse klossen loddrett til trinn 135.
+3. Den neste vinkelen hindrer klossen i å gli av.
 
 **RU**
 
@@ -6977,7 +6977,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **RU**
 
-1. Наденьте колесо на длинный конец, оставив одну единицу длины.
+1. Наденьте колесо на длинный конец. Оставьте свободным один модуль.
 2. На шаге 143 колесо удержит вторая панель.
 
 **DE**
@@ -7058,7 +7058,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **DE**
 
 1. Drücke die zweite Verkleidung auf den freien blauen Stift.
-2. Halte die drehbaren Seiten bis Schritt 144 gerade.
+2. Halte die drehbaren Verkleidungen bis Schritt 144 gerade.
 3. Prüfe den freien Lauf des Rads.
 
 ### 256 · LEGO p. 80
@@ -7082,7 +7082,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 **DE**
 
-1. Drücke die Seiten mit dem Rad oben von hinten auf alle vier Stifte.
+1. Drücke die Verkleidungen mit dem Rad oben von hinten auf alle vier Stifte.
 2. Prüfe, ob das Rad noch frei dreht.
 
 ### 257 · LEGO p. 81
@@ -7120,7 +7120,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. With power off, swing the hammer up, forward and back by hand.
-2. Stop if the gears bind or the head touches a lead.
+2. Stop if the gears bind or the head touches a cable.
 
 **NB**
 
@@ -7135,7 +7135,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **DE**
 
 1. Schwenke den Hammer stromlos von Hand hoch, vor und zurück.
-2. Halte an, wenn das Getriebe klemmt oder der Kopf ein Kabel berührt.
+2. Halte an, wenn das Getriebe klemmt oder der Hammerkopf ein Kabel berührt.
 
 ### 259 · LEGO p. 82
 
@@ -7157,7 +7157,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Перед пуском установите рычаг горизонтально над мотором.
 2. Не подносите руки к траектории бойка.
-3. Со стороны вала медленно поверните A на 175° по часовой и обратно.
+3. Глядя на ступицу мотора, медленно поверните A на 175° по часовой стрелке и обратно.
 
 **DE**
 
@@ -7176,7 +7176,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 **EN**
 
 1. Switch off the EV3 for AA changes.
-2. Leave all leads and tools attached. These views hide the tools.
+2. Leave all cables and tools attached. These views hide the tools.
 3. Loosen the loops, including A and 3 if fitted.
 
 **NB**
@@ -7205,7 +7205,7 @@ Wähle ein Modell und folge seinen Links der Reihe nach. Helle Teile sind bereit
 
 1. Have a helper hold the beams down. The inset shows A and 3 if fitted.
 2. Lift only the EV3 straight up about 7 cm, with cable loops to the sides.
-3. Stop if any lead pulls tight.
+3. Stop if any cable pulls tight.
 
 **NB**
 

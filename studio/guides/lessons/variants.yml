@@ -1,10 +1,10 @@
 # Versions of one robot, by profile id in catalogue.json. English, Norwegian Bokmål, Russian, German.
 track3r:
   name: ["Tracks only", "Bare belter", "Только гусеницы", "Nur Ketten"]
-  about: ["The tracked robot without a tool in front.", "Belteroboten uten verktøy foran.", "Гусеничный робот без инструмента спереди.", "Der Kettenroboter ohne Werkzeug vorne."]
+  about: ["The tracked robot without a tool in front.", "Belteroboten uten verktøy foran.", "Гусеничный робот без насадки спереди.", "Der Kettenroboter ohne Werkzeug vorne."]
 track3r-ball:
-  name: ["Ball shooter", "Ballskyter", "Пушка для шариков", "Ballschleuder"]
-  about: ["A geared crank connects the motor to a sliding plunger.", "Et tannhjul med sveiv kobler motoren til et stempel.", "Кривошип на шестерне соединяет мотор с подвижным толкателем.", "Eine Kurbel am Zahnrad verbindet den Motor mit einem Schieber."]
+  name: ["Ball launcher", "Ballskyter", "Пушка для шариков", "Ballwerfer"]
+  about: ["A geared crank connects the motor to a sliding plunger.", "Et tannhjul med sveiv kobler motoren til et stempel.", "Кривошип на шестерне соединяет мотор с подвижным толкателем.", "Eine Kurbel am Zahnrad verbindet den Motor mit einem Stößel."]
 track3r-claw:
   name: ["Claw", "Klo", "Клешня", "Greifer"]
   about: ["The medium motor opens and closes a claw.", "Den mellomstore motoren åpner og lukker en klo.", "Средний мотор раскрывает и сжимает клешню.", "Der mittlere Motor öffnet und schließt einen Greifer."]
@@ -12,7 +12,7 @@ track3r-hammer:
   name: ["Hammer", "Hammer", "Молот", "Hammer"]
   about: ["The medium motor swings a hammer.", "Den mellomstore motoren svinger en hammer.", "Средний мотор машет молотом.", "Der mittlere Motor schwingt einen Hammer."]
 track3r-spinner:
-  name: ["Spinner", "Spinner", "Вертушка", "Kreisel"]
+  name: ["Spinner", "Propell", "Вертушка", "Rotor"]
   about: ["The medium motor turns two pairs of blades.", "Den mellomstore motoren driver to par blader.", "Средний мотор вращает две пары лопастей.", "Der mittlere Motor dreht zwei Flügelpaare."]
 enterprise:
   name: ["Basic", "Enkel", "Простая", "Einfach"]

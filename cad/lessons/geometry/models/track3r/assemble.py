@@ -77,11 +77,14 @@ def service_rows(pose, step, parts):
                 row[0] = "95646"
 
 
-def captions(step, selected):
-    if step["id"] != "battery-return":
-        return step["text"]
+def captions(step, selected, own):
+    """The words of one guide. The plan keeps those of a single build under captions."""
     # Numbers in the individual guides differ from the shared plate numbers.
     at = {s["id"]: n for n, s in enumerate(selected, 1)}
+    if step["id"] in own:
+        return [[line.replace("222", str(at.get("ball-check"))) for line in text] for text in own[step["id"]]]
+    if step["id"] != "battery-return":
+        return step["text"]
     check = at["tool-check"] if "tool-check" in at else at["base-check"]
     rows = [[line.replace("261", str(at["battery-lift"]))
                  .replace("260", str(at["battery-stop"])).replace("79", str(check))
@@ -90,11 +93,22 @@ def captions(step, selected):
         extra = at["colour-route"]
         labels = [f"Compare the cables with step {check} for Mission 1 or {extra} for Mission 5.",
                   f"Sammenlign kablene med trinn {check} for oppdrag 1 eller {extra} for oppdrag 5.",
-                  f"Сверьте кабели с шагом {check} для задания 1 или {extra} для задания 5.",
+                  f"Сверьте кабели с шагом {check} для миссии 1 или {extra} для миссии 5.",
                   f"Vergleiche die Kabel bei Mission 1 mit Schritt {check}, bei Mission 5 mit Schritt {extra}."]
         for row, label in zip(rows, labels, strict=True):
             row[-1] = label
     return rows
+
+
+def views(plan, step):
+    """Say from where the robot is seen, also when the drawing looks up at its underside."""
+    hints = b.side(plan["front"], step, step["eye"])
+    second = [b.other(plan["front"], step["eye"], step["second"])] if "second" in step else []
+    if "only" not in step and not step.get("flip") and step["eye"][1] > .3:
+        hints = [{"fromFront": "belowFront", "fromBehind": "belowBehind"}.get(h, h) for h in hints]
+        if second:
+            second = ["secondBelow" if step["second"][1] > .2 else "secondAbove"]
+    return hints, second
 
 
 def project(folder=HERE):
@@ -168,7 +182,7 @@ def texts(plan, variants, parts, jobs, output, check):
             order.append(f"0 // {n} {name}")
             for ref in step["refs"]:
                 order += [f"0 !BRICKSTUDIO ID {ref}", lines[ref]]
-            text = captions(step, choice["steps"])
+            text = captions(step, choice["steps"], plan["captions"][key])
             reader.append({"id": name, "text": text,
                            **({"optional": step["optional"]} if "optional" in step else {}),
                            "parts": {k: int(v) for k, v in (t.split(":") for t in got.split())},
@@ -176,14 +190,13 @@ def texts(plan, variants, parts, jobs, output, check):
             if "chapter" in step:
                 headings.append(f"[{n} · {step['chapter'][0]}](#{name})")
                 public += ["    - title: " + q(step["chapter"]), "      steps:"]
-            hints = b.side(plan["front"], step, step["eye"])
+            hints, second = views(plan, step)
             # The cables stay connected during the lift, including those in full colour.
             if step.get("off") and name != "battery-lift":
                 hints.insert(0, "takeOff")
             if "only" in step:
                 hints.insert(0, "moduleView")
-            if "second" in step:
-                hints.append(b.other(plan["front"], step["eye"], step["second"]))
+            hints += second
             public.append(f"        - plate: {plate}")
             if "page" in step:
                 public.append(f"          page: {step['page']}")

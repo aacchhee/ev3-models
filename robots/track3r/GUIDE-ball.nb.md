@@ -2,7 +2,7 @@
 
 [English](GUIDE-ball.md) · [Norsk bokmål](GUIDE-ball.nb.md) · [Русский](GUIDE-ball.ru.md) · [Deutsch](GUIDE-ball.de.md)
 
-[Bare belter](GUIDE.nb.md) · [Ballskyter](GUIDE-ball.nb.md) · [Klo](GUIDE-claw.nb.md) · [Hammer](GUIDE-hammer.nb.md) · [Spinner](GUIDE-spinner.nb.md)
+[Bare belter](GUIDE.nb.md) · [Ballskyter](GUIDE-ball.nb.md) · [Klo](GUIDE-claw.nb.md) · [Hammer](GUIDE-hammer.nb.md) · [Propell](GUIDE-spinner.nb.md)
 
 Et tannhjul med sveiv kobler motoren til et stempel.
 
@@ -20,6 +20,8 @@ Originalmodell av LEGO. Tegnet på nytt av Brick Studio etter TRACK3R-modellen t
 
 Home-sett 31313
 
+Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.
+
 Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.
 
 - [1 · Understell](#trinn-1)
@@ -29,7 +31,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 - [60 · Sidepaneler](#trinn-60)
 - [70 · Bakre infrarøde sensor](#trinn-70)
 - [79 · Verktøymotor](#trinn-79)
-- [111 · Ballkaster · sveiv](#trinn-111)
+- [111 · Ballskyter · sveiv](#trinn-111)
 - [119 · Løp og stempel](#trinn-119)
 - [133 · Motorfeste](#trinn-133)
 - [145 · Magasin og trygg lading](#trinn-145)
@@ -148,7 +150,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 <img src="trays/track3r-step-11.png" alt="2× 32054" width="106">
 
-*Sett bakfra. Grønn ramme: samme trinn sett bakfra.*
+*Sett nedenfra og bakfra. Grønn ramme: samme trinn sett ovenfra.*
 
 1. Trykk de røde tappene utover fra innsiden av rammen.
 
@@ -182,7 +184,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 <img src="trays/track3r-step-14.png" alt="2× 32054" width="106">
 
-*Sett bakfra. Grønn ramme: samme trinn sett bakfra.*
+*Sett nedenfra og bakfra. Grønn ramme: samme trinn sett ovenfra.*
 
 1. Trykk de røde tappene utover fra innsiden av rammen.
 
@@ -376,7 +378,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
-1. Senk hjulet i endehullet med gul bøssing opp.
+1. Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.
 2. Hold de to løse akselendene til bjelken fester dem i trinn 33.
 
 ![Trinn 32](../../studio/guides/lessons/cad-tracked/track3r-step-32.png)
@@ -590,7 +592,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
-1. Senk hjulet i endehullet med gul bøssing opp.
+1. Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.
 2. Hold de to løse akselendene til bjelken fester dem i trinn 53.
 
 ![Trinn 52](../../studio/guides/lessons/cad-tracked/track3r-step-52.png)
@@ -671,7 +673,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 1. Kryss kablene bak klossen.
 2. Legg løkkene høyt mellom beltene.
-3. Hold ledningene unna gulvet og begge hjulene.
+3. Hold kablene unna gulvet og begge hjulene.
 
 ![Trinn 59](../../studio/guides/lessons/cad-tracked/track3r-step-59.png)
 
@@ -891,7 +893,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg.*
 
-1. Hold motoren med føttene opp så du ser undersiden.
+1. Se motoren nedenfra, med føttene ned.
 2. Sett akselen i de midtre hullene fra din side.
 3. Sentrer akselen.
 
@@ -955,7 +957,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg. Grønn ramme: samme trinn sett forfra.*
 
-1. Snu motoren med føttene ned.
+1. Se nå motoren ovenfra.
 2. Sett en svart tapp oppå hver røde kloss.
 
 ![Trinn 85](../../studio/guides/lessons/cad-tracked/track3r-step-86.png)
@@ -1115,7 +1117,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg.*
 
-1. Sett den svarte tappen i den frie enden fra din side.
+1. Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.
 2. Sett den blå tappen ved siden av med den runde enden først.
 
 ![Trinn 100](../../studio/guides/lessons/cad-tracked/track3r-step-101.png)
@@ -1157,7 +1159,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg.*
 
-1. Sett den svarte tappen i den frie enden fra din side.
+1. Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.
 2. Sett den blå tappen ved siden av med den runde enden først.
 
 ![Trinn 104](../../studio/guides/lessons/cad-tracked/track3r-step-105.png)
@@ -1224,7 +1226,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 ![Trinn 110](../../studio/guides/lessons/cad-tracked/track3r-step-111.png)
 
-## Ballkaster · sveiv
+## Ballskyter · sveiv
 
 ### Trinn 111
 
@@ -1587,7 +1589,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Bygg denne delen for seg.*
 
-1. Drei den lysebrune akselen tre runder for hånd med tom skyter.
+1. Drei den lysebrune akselen tre runder for hånd med tom ballskyter.
 2. Sjekk at løpet vipper og stempelet glir fritt.
 3. Stopp ved motstand.
 
@@ -1631,7 +1633,7 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett forfra.*
 
-1. Slå av EV3 før du legger kuler i magasinet.
+1. Slå av EV3 før du legger baller i magasinet.
 2. Sikt bare mot et tomt målområde, unna mennesker og dyr.
 3. Sikt aldri mot øyne eller ansikt.
 
@@ -1684,9 +1686,9 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett forfra.*
 
-1. Hold hendene unna løpet og tannhjulene.
-2. La EV3 være av når det er kuler i magasinet.
-3. Test programmer bare med tomt magasin og lokket på.
+1. La EV3 være av så lenge det er baller i magasinet. Hold hendene unna løpet og tannhjulene.
+2. Tøm det slik: Trekk av lokket og la ballene rulle ut av åpningen på toppen, ned i en eske.
+3. Kjør programmer bare med tomt magasin og lokket på igjen.
 
 ![Trinn 153](../../studio/guides/lessons/cad-tracked/track3r-step-222.png)
 
@@ -1696,25 +1698,25 @@ Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-
 
 *Sett bakfra.*
 
-1. Slå av EV3 for AA-bytte.
-2. La alle kabler og verktøy sitte på. Verktøyene er skjult på bildene.
-3. Løsne løkkene, også for A og 3 hvis de er i bruk.
+1. Slå av EV3 og tøm magasinet som i trinn 153.
+2. La alle kablene og ballskyteren sitte på. Ballskyteren er skjult på bildene.
+3. Løsne løkkene på kabel A, B, C og 4.
 
 ![Trinn 154](../../studio/guides/lessons/cad-tracked/track3r-step-260.png)
 
 ### Trinn 155
 
-*Sett forfra. Grønn ramme: samme trinn sett forfra.*
+*Sett nedenfra og forfra. Grønn ramme: samme trinn sett ovenfra.*
 
-1. Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.
-2. Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene.
-3. Stopp hvis en kabel strammes.
+1. Be en hjelper holde bjelkene nede.
+2. Løft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.
+3. Det lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel.
 
 ![Trinn 155](../../studio/guides/lessons/cad-tracked/track3r-step-261.png)
 
 ### Trinn 156
 
-*Sett forfra.*
+*Sett nedenfra og forfra.*
 
 1. Løsne begge låsene på lokket mens hjelperen holder EV3.
 2. Bytt alle seks AA-batteriene etter merkene + og −.

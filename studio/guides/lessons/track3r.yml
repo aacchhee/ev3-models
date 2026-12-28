@@ -55,31 +55,31 @@ track3r:
           page: 7
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красный вал вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
+          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красную ступицу вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
         - plate: track3r-step-11
           page: 7
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-12
           page: 8
           tray: 6558-1:4
           hint: "fromFront"
-          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nОставьте сверху две единицы длины.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
+          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nСверху штифты должны выступать на два модуля.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
         - plate: track3r-step-13
           page: 9
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОба красных вала должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
+          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОбе красные ступицы должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
         - plate: track3r-step-14
           page: 9
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием оставьте одну единицу длины.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -154,7 +154,7 @@ track3r:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-31
           page: 14
           tray: 56145-0:1
@@ -163,7 +163,7 @@ track3r:
         - plate: track3r-step-32
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
         - plate: track3r-step-33
           page: 15
           tray: 41239-0:1
@@ -252,7 +252,7 @@ track3r:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-51
           page: 14
           tray: 56145-0:1
@@ -261,7 +261,7 @@ track3r:
         - plate: track3r-step-52
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
         - plate: track3r-step-53
           page: 15
           tray: 41239-0:1
@@ -281,22 +281,22 @@ track3r:
           page: 16
           hint: "fromFront mirrored secondBelow"
           text: ["Guide the end axle into the red hub from the right.\nGuide the centre axle and pin into the motor foot.\nTurn the belt by hand to check it runs freely.", "Før endeakselen inn i det røde navet fra høyre.\nFør midtakselen og tappen inn i motorfestet.\nDrei beltet for hånd og sjekk at det går fritt.", "Вставьте крайнюю ось в красную ступицу справа.\nНаправьте среднюю ось и штифт в опору мотора.\nПрокрутите гусеницу рукой и проверьте свободный ход.", "Führe die Endachse von rechts in die rote Nabe.\nFühre Mittelachse und Stift in den Motorfuß.\nPrüfe von Hand, ob die Kette frei läuft."]
-    - title: ["Drive leads", "Drivkabler", "Кабели привода", "Antriebskabel"]
+    - title: ["Drive cables", "Drivkabler", "Кабели привода", "Antriebskabel"]
       steps:
         - plate: track3r-step-57
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Colours trace the black leads.\nConnect C to the right motor from behind with a 25 cm lead.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
+          text: ["Colours trace the black cables.\nConnect C to the right motor from behind with a 25 cm cable.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
         - plate: track3r-step-58
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Connect B to the left motor from behind with a 25 cm lead.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
+          text: ["Connect B to the left motor from behind with a 25 cm cable.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
         - plate: track3r-step-59
           page: 17
           hint: "fromBehind"
-          text: ["Cross the two leads behind the brick.\nTuck the loops high between the tracks.\nKeep the leads clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold ledningene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nПровода не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
+          text: ["Cross the two cables behind the brick.\nTuck the loops high between the tracks.\nKeep the cables clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold kablene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nКабели не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
     - title: ["Side panels", "Sidepaneler", "Боковые панели", "Seitenverkleidung"]
       steps:
         - plate: track3r-step-60
@@ -383,15 +383,15 @@ track3r:
           page: 35
           tray: 11145-0:1
           hint: "moduleView secondFront"
-          text: ["Plug a 25 cm lead into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
+          text: ["Plug a 25 cm cable into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
         - plate: track3r-step-77
           page: 34
           hint: "fromBehind secondBelow"
-          text: ["Face the black lens backwards.\nLift the loose cable over the drive leads.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над проводами привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
+          text: ["Face the black lens backwards.\nLift the loose cable over the drive cables.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над кабелями привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
         - plate: track3r-step-78
           page: 35
           hint: "fromFront mirrored secondFront"
-          text: ["Run the lead along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
+          text: ["Run the cable along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
     - title: ["Tracks only", "Bare belter", "Только гусеницы", "Nur Ketten"]
       steps:
         - plate: track3r-step-79
@@ -403,14 +403,14 @@ track3r:
         - plate: track3r-step-260
           optional: 1
           hint: "fromBehind"
-          text: ["Switch off the EV3 for AA changes.\nLeave all leads and tools attached. These views hide the tools.\nLoosen the loops, including A and 3 if fitted.", "Slå av EV3 for AA-bytte.\nLa alle kabler og verktøy sitte på. Verktøyene er skjult på bildene.\nLøsne løkkene, også for A og 3 hvis de er i bruk.", "Для замены батареек AA выключите EV3.\nНе снимайте насадки и кабели. На рисунках насадки скрыты.\nОслабьте петли кабелей, в том числе A и 3, если они подключены.", "Schalte den EV3 zum AA-Wechsel aus.\nLass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.\nLockere die Schlaufen, auch an A und 3, falls belegt."]
+          text: ["Switch off the EV3 to change AA batteries.\nLeave all cables plugged in.\nLoosen the loops of cables B, C and 4.", "Slå av EV3 for å bytte AA-batterier.\nLa alle kablene sitte i.\nLøsne løkkene på kabel B, C og 4.", "Для замены батареек AA выключите EV3.\nНе отключайте кабели.\nОслабьте петли кабелей B, C и 4.", "Schalte den EV3 zum Wechseln der AA-Batterien aus.\nLass alle Kabel stecken.\nLockere die Schlaufen der Kabel B, C und 4."]
         - plate: track3r-step-261
           optional: 1
-          hint: "fromFront secondFront"
-          text: ["Have a helper hold the beams down. The inset shows A and 3 if fitted.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides.\nStop if any lead pulls tight.", "Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene.\nStopp hvis en kabel strammes.", "Попросите помощника прижать балки. Вставка для тех, у кого подключены A или 3.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны.\nОстановитесь, если кабель натянется.", "Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.\nHalte an, sobald ein Kabel spannt."]
+          hint: "belowFront secondAbove"
+          text: ["Have a helper hold the beams down.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.\nSkip the small picture marked A and 3. This robot has no such cables.", "Be en hjelper holde bjelkene nede.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.\nHopp over det lille bildet merket A og 3. Denne roboten har ikke de kablene.", "Попросите помощника прижать балки.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.\nРисунок с метками A и 3 не для этой версии. У неё нет таких кабелей.", "Lass jemanden die Balken unten halten.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.\nDas kleine Bild mit A und 3 gilt hier nicht. Dieser Roboter hat diese Kabel nicht."]
         - plate: track3r-step-262
           optional: 1
-          hint: "fromFront"
+          hint: "belowFront"
           text: ["With a helper supporting the EV3, release both lid tabs.\nReplace all six AA cells, matching the + and − marks.\nClick the lid back on from below.", "Løsne begge låsene på lokket mens hjelperen holder EV3.\nBytt alle seks AA-batteriene etter merkene + og −.\nKlikk lokket på nedenfra.", "Пока помощник держит EV3, отожмите обе защёлки крышки.\nЗамените шесть батареек AA по меткам + и −.\nЗащёлкните крышку снизу.", "Löse beide Deckellaschen, während jemand den EV3 hält.\nWechsle alle sechs AA-Batterien nach den Zeichen + und −.\nDrücke den Deckel von unten wieder fest."]
         - plate: track3r-step-263
           optional: 1
@@ -473,31 +473,31 @@ track3r-spinner:
           page: 7
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красный вал вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
+          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красную ступицу вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
         - plate: track3r-step-11
           page: 7
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-12
           page: 8
           tray: 6558-1:4
           hint: "fromFront"
-          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nОставьте сверху две единицы длины.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
+          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nСверху штифты должны выступать на два модуля.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
         - plate: track3r-step-13
           page: 9
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОба красных вала должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
+          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОбе красные ступицы должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
         - plate: track3r-step-14
           page: 9
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием оставьте одну единицу длины.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -572,7 +572,7 @@ track3r-spinner:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-31
           page: 14
           tray: 56145-0:1
@@ -581,7 +581,7 @@ track3r-spinner:
         - plate: track3r-step-32
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
         - plate: track3r-step-33
           page: 15
           tray: 41239-0:1
@@ -670,7 +670,7 @@ track3r-spinner:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-51
           page: 14
           tray: 56145-0:1
@@ -679,7 +679,7 @@ track3r-spinner:
         - plate: track3r-step-52
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
         - plate: track3r-step-53
           page: 15
           tray: 41239-0:1
@@ -699,22 +699,22 @@ track3r-spinner:
           page: 16
           hint: "fromFront mirrored secondBelow"
           text: ["Guide the end axle into the red hub from the right.\nGuide the centre axle and pin into the motor foot.\nTurn the belt by hand to check it runs freely.", "Før endeakselen inn i det røde navet fra høyre.\nFør midtakselen og tappen inn i motorfestet.\nDrei beltet for hånd og sjekk at det går fritt.", "Вставьте крайнюю ось в красную ступицу справа.\nНаправьте среднюю ось и штифт в опору мотора.\nПрокрутите гусеницу рукой и проверьте свободный ход.", "Führe die Endachse von rechts in die rote Nabe.\nFühre Mittelachse und Stift in den Motorfuß.\nPrüfe von Hand, ob die Kette frei läuft."]
-    - title: ["Drive leads", "Drivkabler", "Кабели привода", "Antriebskabel"]
+    - title: ["Drive cables", "Drivkabler", "Кабели привода", "Antriebskabel"]
       steps:
         - plate: track3r-step-57
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Colours trace the black leads.\nConnect C to the right motor from behind with a 25 cm lead.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
+          text: ["Colours trace the black cables.\nConnect C to the right motor from behind with a 25 cm cable.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
         - plate: track3r-step-58
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Connect B to the left motor from behind with a 25 cm lead.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
+          text: ["Connect B to the left motor from behind with a 25 cm cable.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
         - plate: track3r-step-59
           page: 17
           hint: "fromBehind"
-          text: ["Cross the two leads behind the brick.\nTuck the loops high between the tracks.\nKeep the leads clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold ledningene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nПровода не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
+          text: ["Cross the two cables behind the brick.\nTuck the loops high between the tracks.\nKeep the cables clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold kablene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nКабели не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
     - title: ["Side panels", "Sidepaneler", "Боковые панели", "Seitenverkleidung"]
       steps:
         - plate: track3r-step-60
@@ -801,22 +801,22 @@ track3r-spinner:
           page: 35
           tray: 11145-0:1
           hint: "moduleView secondFront"
-          text: ["Plug a 25 cm lead into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
+          text: ["Plug a 25 cm cable into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
         - plate: track3r-step-77
           page: 34
           hint: "fromBehind secondBelow"
-          text: ["Face the black lens backwards.\nLift the loose cable over the drive leads.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над проводами привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
+          text: ["Face the black lens backwards.\nLift the loose cable over the drive cables.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над кабелями привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
         - plate: track3r-step-78
           page: 35
           hint: "fromFront mirrored secondFront"
-          text: ["Run the lead along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
+          text: ["Run the cable along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
     - title: ["Tool motor", "Verktøymotor", "Мотор насадки", "Werkzeugmotor"]
       steps:
         - plate: track3r-step-80
           page: 21
           tray: 99455-15:1 32073-71:1
           hint: "moduleView"
-          text: ["Hold the motor feet up to see the underside.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Hold motoren med føttene opp så du ser undersiden.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Поверните мотор опорами вверх, чтобы видеть его снизу.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Halte den Motor mit den Füßen nach oben wie in der Ansicht von unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
+          text: ["Look at the motor from below, with its feet hanging down.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Se motoren nedenfra, med føttene ned.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Посмотрите на мотор снизу. Опоры направлены вниз.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Schau von unten auf den Motor. Die Füße zeigen nach unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
         - plate: track3r-step-81
           page: 21
           tray: 32034-4:2
@@ -846,7 +846,7 @@ track3r-spinner:
           page: 22
           tray: 2780-0:4
           hint: "moduleView secondFront"
-          text: ["Turn the motor feet down.\nFit one black pin on top of each red block.", "Snu motoren med føttene ned.\nSett en svart tapp oppå hver røde kloss.", "Поверните мотор опорами вниз.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Drehe den Motor mit den Füßen nach unten.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
+          text: ["Now look at the motor from above.\nFit one black pin on top of each red block.", "Se nå motoren ovenfra.\nSett en svart tapp oppå hver røde kloss.", "Теперь посмотрите на мотор сверху.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Schau jetzt von oben auf den Motor.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
         - plate: track3r-step-87
           page: 22
           tray: 44294-71:1
@@ -917,7 +917,7 @@ track3r-spinner:
         - plate: track3r-step-101
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the left in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, слева на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild links.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-102
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
@@ -932,19 +932,19 @@ track3r-spinner:
         - plate: track3r-step-105
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the right in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, справа на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild rechts.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-106
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
         - plate: track3r-step-107
           page: 25
           hint: "fromFront secondFront"
-          text: ["Lower both arms just inside the large motors.\nKeep the sensor lead clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите обе балки с внутренней стороны больших моторов.\nНе зажмите кабель датчика балками.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
+          text: ["Lower both arms just inside the large motors.\nKeep the sensor cable clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите оба рычага с внутренней стороны больших моторов.\nНе зажмите кабель датчика рычагами.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
         - plate: track3r-step-108
           page: 25
           tray: 32054-4:2
           hint: "fromFront secondFront"
-          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным валам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
+          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным ступицам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
         - plate: track3r-step-109
           page: 26
           tray: 32054-4:2
@@ -1034,11 +1034,11 @@ track3r-spinner:
         - plate: track3r-step-126
           page: 31
           hint: "fromFront secondFront"
-          text: ["Align the centre axle with the red motor hub.\nPush in from the front. Leave a 1 mm gap between the rotor and the motor case.\nKeep clear of the blades during use.", "Rett inn midtakselen mot det røde motornavet.\nTrykk inn forfra. La det være 1 mm mellom rotoren og motorhuset.\nHold avstand til bladene under bruk.", "Совместите центральную ось с красным валом мотора.\nВставьте спереди. Оставьте зазор 1 мм между вертушкой и корпусом мотора.\nВо время работы держитесь подальше от лопастей.", "Richte die Mittelachse auf die rote Motornabe aus.\nDrücke den Rotor von vorn ein. Lass 1 mm Luft zwischen Rotor und Motorgehäuse.\nHalte im Betrieb Abstand zu den Blättern."]
+          text: ["Align the centre axle with the red motor hub.\nPush in from the front. Leave a 1 mm gap between the spinner and the motor case.\nKeep clear of the blades during use.", "Rett inn midtakselen mot det røde motornavet.\nTrykk inn forfra. La det være 1 mm mellom propellen og motorhuset.\nHold avstand til bladene under bruk.", "Совместите центральную ось с красной ступицей мотора.\nВставьте спереди. Оставьте зазор 1 мм между вертушкой и корпусом мотора.\nВо время работы держитесь подальше от лопастей.", "Richte die Mittelachse auf die rote Motornabe aus.\nDrücke den Rotor von vorn ein. Lass 1 mm Luft zwischen Rotor und Motorgehäuse.\nHalte im Betrieb Abstand zu den Blättern."]
         - plate: track3r-step-127
           page: 31
           hint: "fromFront"
-          text: ["With power off, turn the rotor once by hand.\nCheck the tips clear the tracks and level floor.\nMission 1 ends here (AA change in step 142).", "Drei propellen én runde for hånd med strømmen av.\nSjekk at spissene går klar av beltene og det flate gulvet.\nOppdrag 1 slutter her (AA-bytte i trinn 142).", "При выключенном питании прокрутите вертушку рукой на один оборот.\nКонцы не должны задевать гусеницы и ровный пол.\nКонец задания 1 (замена батареек AA на шаге 142).", "Drehe den Rotor bei ausgeschaltetem Gerät einmal von Hand.\nPrüfe den Abstand der Spitzen zu Ketten und ebenem Boden.\nMission 1 endet hier (AA-Wechsel in Schritt 142)."]
+          text: ["With power off, turn the spinner once by hand.\nCheck the tips clear the tracks and level floor.\nMission 1 ends here (AA change in step 142).", "Drei propellen én runde for hånd med strømmen av.\nSjekk at spissene går klar av beltene og det flate gulvet.\nOppdrag 1 slutter her (AA-bytte i trinn 142).", "При выключенном питании прокрутите вертушку рукой на один оборот.\nКонцы не должны задевать гусеницы и ровный пол.\nЗдесь заканчивается миссия 1 (замена батареек AA на шаге 142).", "Drehe den Rotor bei ausgeschaltetem EV3 einmal von Hand.\nPrüfe den Abstand der Spitzen zu Ketten und ebenem Boden.\nMission 1 endet hier (AA-Wechsel in Schritt 142)."]
     - title: ["Optional mission 5 · colour sensor", "Valgfritt oppdrag 5 · fargesensor", "Дополнительная миссия 5 · датчик цвета", "Optionale Mission 5 · Farbsensor"]
       steps:
         - plate: track3r-step-128
@@ -1088,19 +1088,19 @@ track3r-spinner:
           page: 88
           tray: 11146-0:1
           hint: "moduleView secondFront"
-          text: ["Plug the 35 cm lead in from above, latch facing forwards.\nThe other end goes to port 3 in step 137.", "Sett kabelen på 35 cm inn ovenfra med klipset fremover.\nDen andre enden skal i port 3 i trinn 137.", "Вставьте кабель 35 см сверху защёлкой вперёд.\nВторой конец подключите к порту 3 на шаге 137.", "Stecke das 35-cm-Kabel von oben ein, Rastnase nach vorn.\nDas freie Ende gehört in Schritt 137 an Anschluss 3."]
+          text: ["Plug the 35 cm cable in from above, latch facing forwards.\nThe other end goes to port 3 in step 137.", "Sett kabelen på 35 cm inn ovenfra med klipset fremover.\nDen andre enden skal i port 3 i trinn 137.", "Вставьте кабель 35 см сверху защёлкой вперёд.\nВторой конец подключите к порту 3 на шаге 137.", "Stecke das 35-cm-Kabel von oben ein, Rastnase nach vorn.\nDas freie Ende gehört in Schritt 137 an Anschluss 3."]
         - plate: track3r-step-138
           page: 88
-          hint: "fromFront secondFront"
-          text: ["Turn the spinner until its black arms are horizontal.\nTip the robot up to see underneath.\nPlug into port 3 from the front, latch towards the screen.", "Drei rotoren til de svarte armene er vannrette.\nVipp roboten opp så du ser undersiden.\nSett pluggen i port 3 forfra med klipset mot skjermen.", "Поверните вертушку так, чтобы её чёрные рычаги были горизонтальны.\nПриподнимите робот, чтобы видеть его снизу.\nВставьте штекер спереди в порт 3 защёлкой к экрану.", "Drehe den Rotor, bis die schwarzen Arme waagerecht stehen.\nKippe den Roboter hoch, bis du die Unterseite siehst.\nStecke den Stecker von vorn in Anschluss 3, Rastnase zum Display."]
+          hint: "belowFront secondBelow"
+          text: ["Turn the spinner until its black arms are horizontal.\nTip the robot up to see underneath.\nPlug into port 3 from the front, latch towards the screen.", "Drei propellen til de svarte armene er vannrette.\nVipp roboten opp så du ser undersiden.\nSett pluggen i port 3 forfra med klipset mot skjermen.", "Поверните вертушку так, чтобы её чёрные рычаги были горизонтальны.\nПриподнимите робот, чтобы видеть его снизу.\nВставьте штекер спереди в порт 3 защёлкой к экрану.", "Drehe den Rotor, bis die schwarzen Arme waagerecht stehen.\nKippe den Roboter hoch, bis du die Unterseite siehst.\nStecke den Stecker von vorn in Anschluss 3, Rastnase zum Display."]
         - plate: track3r-step-139
           page: 88
-          hint: "fromFront secondFront"
+          hint: "belowFront secondBelow"
           text: ["Keep the loop below the motor between the tracks.\nSlide the feet under the front edge.\nPush both pins into the frame from the front.", "Hold løkken under motoren mellom beltene.\nSkyv føttene inn under forkanten.\nTrykk begge tappene inn i rammen forfra.", "Удерживайте петлю под мотором между гусеницами.\nЗаведите опоры под передний край.\nВставьте оба штифта в раму спереди.", "Halte die Schlaufe unter dem Motor zwischen den Ketten.\nSchiebe die Füße unter die Vorderkante.\nDrücke beide Stifte von vorn in den Rahmen."]
         - plate: track3r-step-140
           page: 89
           hint: "fromFront sameSide upsideDown"
-          text: ["Keep the loop on the left, clear of the charging socket.\nWith the lens down, check the lead clears the rotor and tracks.\nCheck that no cable touches the floor.", "Hold løkken til venstre, unna ladekontakten.\nMed linsen ned skal kabelen gå klar av propell og belter.\nSjekk at ingen kabler berører gulvet.", "Уложите петлю слева в стороне от гнезда зарядки.\nПри линзе внизу кабель не должен задевать лопасти и гусеницы.\nУбедитесь, что кабели не касаются пола.", "Halte die Schlaufe links neben der Ladebuchse frei.\nPrüfe bei Linse nach unten den Abstand zu Rotor und Ketten.\nKein Kabel darf den Boden berühren."]
+          text: ["Keep the loop on the left, clear of the charging socket.\nWith the lens down, check the cable clears the spinner and tracks.\nCheck that no cable touches the floor.", "Hold løkken til venstre, unna ladekontakten.\nMed linsen ned skal kabelen gå klar av propell og belter.\nSjekk at ingen kabler berører gulvet.", "Уложите петлю слева в стороне от гнезда зарядки.\nПри линзе внизу кабель не должен задевать вертушку и гусеницы.\nУбедитесь, что кабели не касаются пола.", "Halte die Schlaufe links neben der Ladebuchse frei.\nPrüfe bei Linse nach unten den Abstand zu Rotor und Ketten.\nKein Kabel darf den Boden berühren."]
         - plate: track3r-step-141
           page: 90
           tray: 72156-15:1
@@ -1109,25 +1109,25 @@ track3r-spinner:
         - plate: track3r-step-142
           page: 90
           hint: "fromFront"
-          text: ["Set the red slider to channel 1 for the example program.\nAim the remote at the rear sensor.\nKeep hands clear of the spinning arms.", "Sett den røde bryteren på kanal 1 for eksempelprogrammet.\nRett fjernkontrollen mot sensoren bak.\nHold hendene unna de roterende armene.", "Для примера программы установите красный ползунок на канал 1.\nНаправьте пульт на задний датчик.\nДержите руки подальше от вращающихся лопастей.", "Stelle den roten Schieber für das Beispielprogramm auf Kanal 1.\nRichte die Fernbedienung auf den hinteren Sensor.\nHalte die Hände von den drehenden Armen fern."]
+          text: ["Set the red slider to channel 1 for the example program.\nHold the remote behind the robot, black end towards the rear sensor.\nKeep hands clear of the spinning arms.", "Sett den røde bryteren på kanal 1 for eksempelprogrammet.\nHold fjernkontrollen bak roboten med den svarte enden mot sensoren.\nHold hendene unna de roterende armene.", "Для примера программы установите красный ползунок на канал 1.\nДержите пульт позади робота чёрным торцом к заднему датчику.\nДержите руки подальше от вращающихся лопастей.", "Stelle den roten Schieber für das Beispielprogramm auf Kanal 1.\nHalte die Fernbedienung hinter den Roboter, das schwarze Ende zum hinteren Sensor.\nHalte die Hände von den drehenden Armen fern."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: track3r-step-260
           optional: 1
           hint: "fromBehind"
-          text: ["Switch off the EV3 for AA changes.\nLeave all leads and tools attached. These views hide the tools.\nLoosen the loops, including A and 3 if fitted.", "Slå av EV3 for AA-bytte.\nLa alle kabler og verktøy sitte på. Verktøyene er skjult på bildene.\nLøsne løkkene, også for A og 3 hvis de er i bruk.", "Для замены батареек AA выключите EV3.\nНе снимайте насадки и кабели. На рисунках насадки скрыты.\nОслабьте петли кабелей, в том числе A и 3, если они подключены.", "Schalte den EV3 zum AA-Wechsel aus.\nLass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.\nLockere die Schlaufen, auch an A und 3, falls belegt."]
+          text: ["Switch off the EV3 to change AA batteries.\nLeave all cables and the spinner attached. The pictures hide the spinner.\nLoosen the loops of cables A, B, C and 4, and of 3 for Mission 5.", "Slå av EV3 for å bytte AA-batterier.\nLa alle kablene og propellen sitte på. Propellen er skjult på bildene.\nLøsne løkkene på kabel A, B, C og 4, og på 3 for oppdrag 5.", "Для замены батареек AA выключите EV3.\nНе снимайте кабели и вертушку. На рисунках она скрыта.\nОслабьте петли кабелей A, B, C и 4, а для миссии 5 и кабеля 3.", "Schalte den EV3 zum Wechseln der AA-Batterien aus.\nLass alle Kabel und den Rotor dran. Er ist hier ausgeblendet.\nLockere die Schlaufen der Kabel A, B, C und 4, bei Mission 5 auch von 3."]
         - plate: track3r-step-261
           optional: 1
-          hint: "fromFront secondFront"
-          text: ["Have a helper hold the beams down. The inset shows A and 3 if fitted.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides.\nStop if any lead pulls tight.", "Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene.\nStopp hvis en kabel strammes.", "Попросите помощника прижать балки. Вставка для тех, у кого подключены A или 3.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны.\nОстановитесь, если кабель натянется.", "Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.\nHalte an, sobald ein Kabel spannt."]
+          hint: "belowFront secondAbove"
+          text: ["Have a helper hold the beams down.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.\nCable 3 in the small picture is only for Mission 5.", "Be en hjelper holde bjelkene nede.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.\nKabel 3 på det lille bildet er bare for oppdrag 5.", "Попросите помощника прижать балки.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.\nКабель 3 на малом рисунке нужен только для миссии 5.", "Lass jemanden die Balken unten halten.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.\nKabel 3 im kleinen Bild gibt es nur bei Mission 5."]
         - plate: track3r-step-262
           optional: 1
-          hint: "fromFront"
+          hint: "belowFront"
           text: ["With a helper supporting the EV3, release both lid tabs.\nReplace all six AA cells, matching the + and − marks.\nClick the lid back on from below.", "Løsne begge låsene på lokket mens hjelperen holder EV3.\nBytt alle seks AA-batteriene etter merkene + og −.\nKlikk lokket på nedenfra.", "Пока помощник держит EV3, отожмите обе защёлки крышки.\nЗамените шесть батареек AA по меткам + и −.\nЗащёлкните крышку снизу.", "Löse beide Deckellaschen, während jemand den EV3 hält.\nWechsle alle sechs AA-Batterien nach den Zeichen + und −.\nDrücke den Deckel von unten wieder fest."]
         - plate: track3r-step-263
           optional: 1
           hint: "fromFront secondBelow"
-          text: ["Reverse steps 143 and 142 with cables clear of the battery.\nPress the EV3 down onto all four pins.\nCompare the cables with step 110 for Mission 1 or 139 for Mission 5.", "Gjør trinn 143 og 142 i omvendt rekkefølge med kablene unna batteriet.\nTrykk EV3 ned på alle fire tappene.\nSammenlign kablene med trinn 110 for oppdrag 1 eller 139 for oppdrag 5.", "Повторите шаги 143 и 142 в обратном порядке, кабели в стороне.\nПрижмите EV3 сверху ко всем четырём штифтам.\nСверьте кабели с шагом 110 для задания 1 или 139 для задания 5.", "Mache Schritt 143 und 142 rückgängig, Kabel weg vom Akku.\nDrücke den EV3 von oben auf alle vier Stifte.\nVergleiche die Kabel bei Mission 1 mit Schritt 110, bei Mission 5 mit Schritt 139."]
+          text: ["Reverse steps 143 and 142 with cables clear of the battery.\nPress the EV3 down onto all four pins.\nCompare the cables with step 110 for Mission 1 or 139 for Mission 5.", "Gjør trinn 143 og 142 i omvendt rekkefølge med kablene unna batteriet.\nTrykk EV3 ned på alle fire tappene.\nSammenlign kablene med trinn 110 for oppdrag 1 eller 139 for oppdrag 5.", "Повторите шаги 143 и 142 в обратном порядке, кабели в стороне.\nПрижмите EV3 сверху ко всем четырём штифтам.\nСверьте кабели с шагом 110 для миссии 1 или 139 для миссии 5.", "Mache Schritt 143 und 142 rückgängig, Kabel weg vom Akku.\nDrücke den EV3 von oben auf alle vier Stifte.\nVergleiche die Kabel bei Mission 1 mit Schritt 110, bei Mission 5 mit Schritt 139."]
 track3r-claw:
   credit: ["Original design by LEGO. Redrawn by Brick Studio from Philippe Hurbain’s TRACK3R model (CC BY 2.0) and the LEGO guide, with parts from LDraw.org (CC BY 2.0 and 4.0).", "Originalmodell av LEGO. Tegnet på nytt av Brick Studio etter TRACK3R-modellen til Philippe Hurbain (CC BY 2.0) og LEGO-veiledningen, med deler fra LDraw.org (CC BY 2.0 og 4.0).", "Модель LEGO. Новые рисунки Brick Studio по модели TRACK3R Филиппа Юрбена (CC BY 2.0) и инструкции LEGO, с деталями LDraw.org (CC BY 2.0 и 4.0).", "Originalentwurf von LEGO. Von Brick Studio nach dem TRACK3R-Modell von Philippe Hurbain (CC BY 2.0) und der LEGO-Anleitung neu gezeichnet, mit Teilen von LDraw.org (CC BY 2.0 und 4.0)."]
   extra: [["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]]
@@ -1185,31 +1185,31 @@ track3r-claw:
           page: 7
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красный вал вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
+          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красную ступицу вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
         - plate: track3r-step-11
           page: 7
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-12
           page: 8
           tray: 6558-1:4
           hint: "fromFront"
-          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nОставьте сверху две единицы длины.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
+          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nСверху штифты должны выступать на два модуля.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
         - plate: track3r-step-13
           page: 9
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОба красных вала должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
+          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОбе красные ступицы должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
         - plate: track3r-step-14
           page: 9
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием оставьте одну единицу длины.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -1284,7 +1284,7 @@ track3r-claw:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-31
           page: 14
           tray: 56145-0:1
@@ -1293,7 +1293,7 @@ track3r-claw:
         - plate: track3r-step-32
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
         - plate: track3r-step-33
           page: 15
           tray: 41239-0:1
@@ -1382,7 +1382,7 @@ track3r-claw:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-51
           page: 14
           tray: 56145-0:1
@@ -1391,7 +1391,7 @@ track3r-claw:
         - plate: track3r-step-52
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
         - plate: track3r-step-53
           page: 15
           tray: 41239-0:1
@@ -1411,22 +1411,22 @@ track3r-claw:
           page: 16
           hint: "fromFront mirrored secondBelow"
           text: ["Guide the end axle into the red hub from the right.\nGuide the centre axle and pin into the motor foot.\nTurn the belt by hand to check it runs freely.", "Før endeakselen inn i det røde navet fra høyre.\nFør midtakselen og tappen inn i motorfestet.\nDrei beltet for hånd og sjekk at det går fritt.", "Вставьте крайнюю ось в красную ступицу справа.\nНаправьте среднюю ось и штифт в опору мотора.\nПрокрутите гусеницу рукой и проверьте свободный ход.", "Führe die Endachse von rechts in die rote Nabe.\nFühre Mittelachse und Stift in den Motorfuß.\nPrüfe von Hand, ob die Kette frei läuft."]
-    - title: ["Drive leads", "Drivkabler", "Кабели привода", "Antriebskabel"]
+    - title: ["Drive cables", "Drivkabler", "Кабели привода", "Antriebskabel"]
       steps:
         - plate: track3r-step-57
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Colours trace the black leads.\nConnect C to the right motor from behind with a 25 cm lead.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
+          text: ["Colours trace the black cables.\nConnect C to the right motor from behind with a 25 cm cable.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
         - plate: track3r-step-58
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Connect B to the left motor from behind with a 25 cm lead.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
+          text: ["Connect B to the left motor from behind with a 25 cm cable.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
         - plate: track3r-step-59
           page: 17
           hint: "fromBehind"
-          text: ["Cross the two leads behind the brick.\nTuck the loops high between the tracks.\nKeep the leads clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold ledningene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nПровода не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
+          text: ["Cross the two cables behind the brick.\nTuck the loops high between the tracks.\nKeep the cables clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold kablene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nКабели не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
     - title: ["Side panels", "Sidepaneler", "Боковые панели", "Seitenverkleidung"]
       steps:
         - plate: track3r-step-60
@@ -1513,22 +1513,22 @@ track3r-claw:
           page: 35
           tray: 11145-0:1
           hint: "moduleView secondFront"
-          text: ["Plug a 25 cm lead into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
+          text: ["Plug a 25 cm cable into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
         - plate: track3r-step-77
           page: 34
           hint: "fromBehind secondBelow"
-          text: ["Face the black lens backwards.\nLift the loose cable over the drive leads.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над проводами привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
+          text: ["Face the black lens backwards.\nLift the loose cable over the drive cables.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над кабелями привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
         - plate: track3r-step-78
           page: 35
           hint: "fromFront mirrored secondFront"
-          text: ["Run the lead along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
+          text: ["Run the cable along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
     - title: ["Tool motor", "Verktøymotor", "Мотор насадки", "Werkzeugmotor"]
       steps:
         - plate: track3r-step-80
           page: 21
           tray: 99455-15:1 32073-71:1
           hint: "moduleView"
-          text: ["Hold the motor feet up to see the underside.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Hold motoren med føttene opp så du ser undersiden.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Поверните мотор опорами вверх, чтобы видеть его снизу.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Halte den Motor mit den Füßen nach oben wie in der Ansicht von unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
+          text: ["Look at the motor from below, with its feet hanging down.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Se motoren nedenfra, med føttene ned.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Посмотрите на мотор снизу. Опоры направлены вниз.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Schau von unten auf den Motor. Die Füße zeigen nach unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
         - plate: track3r-step-81
           page: 21
           tray: 32034-4:2
@@ -1558,7 +1558,7 @@ track3r-claw:
           page: 22
           tray: 2780-0:4
           hint: "moduleView secondFront"
-          text: ["Turn the motor feet down.\nFit one black pin on top of each red block.", "Snu motoren med føttene ned.\nSett en svart tapp oppå hver røde kloss.", "Поверните мотор опорами вниз.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Drehe den Motor mit den Füßen nach unten.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
+          text: ["Now look at the motor from above.\nFit one black pin on top of each red block.", "Se nå motoren ovenfra.\nSett en svart tapp oppå hver røde kloss.", "Теперь посмотрите на мотор сверху.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Schau jetzt von oben auf den Motor.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
         - plate: track3r-step-87
           page: 22
           tray: 44294-71:1
@@ -1629,7 +1629,7 @@ track3r-claw:
         - plate: track3r-step-101
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the left in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, слева на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild links.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-102
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
@@ -1644,19 +1644,19 @@ track3r-claw:
         - plate: track3r-step-105
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the right in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, справа на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild rechts.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-106
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
         - plate: track3r-step-107
           page: 25
           hint: "fromFront secondFront"
-          text: ["Lower both arms just inside the large motors.\nKeep the sensor lead clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите обе балки с внутренней стороны больших моторов.\nНе зажмите кабель датчика балками.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
+          text: ["Lower both arms just inside the large motors.\nKeep the sensor cable clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите оба рычага с внутренней стороны больших моторов.\nНе зажмите кабель датчика рычагами.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
         - plate: track3r-step-108
           page: 25
           tray: 32054-4:2
           hint: "fromFront secondFront"
-          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным валам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
+          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным ступицам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
         - plate: track3r-step-109
           page: 26
           tray: 32054-4:2
@@ -1671,7 +1671,7 @@ track3r-claw:
           page: 27
           hint: "fromFront"
           text: ["Keep all loops clear of the tracks.\nKeep the charging socket below ports 1–4 clear.", "Hold alle løkker unna beltene.\nHold ladekontakten under portene 1–4 fri.", "Отведите все петли кабелей от гусениц.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Halte alle Schlaufen von den Ketten fern.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
-    - title: ["Claw carrier", "Feste for klo", "Основание захвата", "Greiferhalter"]
+    - title: ["Claw carrier", "Feste for klo", "Основание клешни", "Greiferhalter"]
       steps:
         - plate: track3r-step-143
           page: 55
@@ -1708,7 +1708,7 @@ track3r-claw:
           tray: 32316-0:1
           hint: "moduleView secondBelow"
           text: ["Press the beam onto both pins from the front.\nLeave the centre and both ends free.", "Trykk bjelken på begge tappene forfra.\nLa midten og begge ender stå ledige.", "Наденьте балку спереди на оба штифта.\nОставьте свободными середину и оба конца.", "Drücke den Balken von vorn auf beide Stifte.\nLass die Mitte und beide Enden frei."]
-    - title: ["Two jaws", "To gripere", "Две губки", "Zwei Greifbacken"]
+    - title: ["Two jaws", "To kjever", "Две губки", "Zwei Greifbacken"]
       steps:
         - plate: track3r-step-150
           page: 58
@@ -1729,7 +1729,7 @@ track3r-claw:
           page: 59
           tray: 32073-71:1
           hint: "moduleView"
-          text: ["Push the axle through the short tip from your side.\nLeave one stud sticking out at the back.", "Skyv akselen gjennom kortenden fra din side.\nLa én knott stikke ut bak.", "Вставьте ось со своей стороны в короткий конец.\nСзади оставьте одну единицу длины.", "Schiebe die Achse von deiner Seite durchs kurze Ende.\nLass hinten eine Noppe herausragen."]
+          text: ["Push the axle through the short tip from your side.\nLeave one stud sticking out at the back.", "Skyv akselen gjennom kortenden fra din side.\nLa én knott stikke ut bak.", "Вставьте ось со своей стороны в короткий конец.\nСзади ось должна выступать на один модуль.", "Schiebe die Achse von deiner Seite durchs kurze Ende.\nLass hinten eine Noppe herausragen."]
         - plate: track3r-step-154
           page: 59
           tray: 41669-4:1 3713-4:1
@@ -1764,7 +1764,7 @@ track3r-claw:
           page: 61
           tray: 32073-71:1
           hint: "moduleView"
-          text: ["Push the axle through the short tip from your side.\nLeave one stud sticking out at the back.", "Skyv akselen gjennom kortenden fra din side.\nLa én knott stikke ut bak.", "Вставьте ось со своей стороны в короткий конец.\nСзади оставьте одну единицу длины.", "Schiebe die Achse von deiner Seite durchs kurze Ende.\nLass hinten eine Noppe herausragen."]
+          text: ["Push the axle through the short tip from your side.\nLeave one stud sticking out at the back.", "Skyv akselen gjennom kortenden fra din side.\nLa én knott stikke ut bak.", "Вставьте ось со своей стороны в короткий конец.\nСзади ось должна выступать на один модуль.", "Schiebe die Achse von deiner Seite durchs kurze Ende.\nLass hinten eine Noppe herausragen."]
         - plate: track3r-step-161
           page: 61
           tray: 41669-4:1 3713-4:1
@@ -1780,26 +1780,26 @@ track3r-claw:
           tray: 41669-4:1
           hint: "moduleView secondBehind"
           text: ["Fit the second tooth from the front, parallel to the first.", "Sett den andre tannen på forfra, parallelt med den første.", "Наденьте второй зуб спереди параллельно первому.", "Stecke den zweiten Zahn von vorn parallel zum ersten auf."]
-    - title: ["Pivots and linkage", "Ledd og stag", "Шарниры и тяги", "Gelenke und Gestänge"]
+    - title: ["Pivots and linkage", "Ledd og stag", "Шарниры и звенья", "Gelenke und Gestänge"]
       steps:
         - plate: track3r-step-164
           page: 60
           hint: "moduleView"
-          text: ["Bring the jaw to the upper corner from the front.\nKeep the black pin towards you.\nHold the loose jaw until the axle secures it in step 133.", "Før kjeven mot øvre hjørne forfra.\nLa den svarte tappen peke mot deg.\nHold den løse kjeven til akselen fester den i trinn 133.", "Подведите губку спереди к верхнему углу.\nЧёрный штифт направьте к себе.\nПридерживайте губку до установки оси на шаге 133.", "Führe die Backe von vorn an die obere Ecke.\nDer schwarze Stift zeigt zu dir.\nHalte die lose Backe bis zur Achse in Schritt 133 fest."]
+          text: ["Bring the jaw to the upper corner from the front.\nKeep the black pin towards you.\nHold the loose jaw until the axle secures it in step 133.", "Før kjeven mot øvre hjørne forfra.\nLa den svarte tappen peke mot deg.\nHold den løse kjeven til akselen fester den i trinn 133.", "Подведите губку спереди к верхнему углу.\nЧёрный штифт направьте к себе.\nПридерживайте губку до установки оси на шаге 133.", "Führe die Greifbacke von vorn an die obere Ecke.\nDer schwarze Stift zeigt zu dir.\nHalte die lose Greifbacke bis zur Achse in Schritt 133 fest."]
         - plate: track3r-step-165
           page: 60
           tray: 99008-19:1
           hint: "moduleView"
-          text: ["Push the long cross end of the tan axle in from the front.\nStop when the short end is flush with the black beam.\nCheck the jaw swings freely.", "Skyv den lange kryssenden på den lysebrune akselen inn forfra.\nStopp når den korte enden er i flukt med den svarte bjelken.\nSjekk at griperen svinger fritt.", "Вставьте бежевую ось спереди длинным крестовым концом вперёд.\nКороткий конец должен быть вровень с чёрной балкой.\nПроверьте свободный ход губки.", "Schiebe das lange Kreuzende der beigen Achse von vorne ein.\nDas kurze Ende soll bündig mit dem schwarzen Balken sein.\nPrüfe, ob sich die Backe frei bewegen lässt."]
+          text: ["Push the long cross end of the tan axle in from the front.\nStop when the short end is flush with the black beam.\nCheck the jaw swings freely.", "Skyv den lange kryssenden på den lysebrune akselen inn forfra.\nStopp når den korte enden er i flukt med den svarte bjelken.\nSjekk at kjeven svinger fritt.", "Вставьте бежевую ось спереди длинным крестовым концом вперёд.\nКороткий конец должен быть вровень с чёрной балкой.\nПроверьте свободный ход губки.", "Schiebe das lange Kreuzende der beigen Achse von vorne ein.\nDas kurze Ende soll bündig mit dem schwarzen Balken sein.\nPrüfe, ob sich die Greifbacke frei bewegen lässt."]
         - plate: track3r-step-166
           page: 62
           hint: "moduleView"
-          text: ["Bring the jaw to the upper corner from the front.\nKeep the black pin towards you.\nHold the loose jaw until the axle secures it in step 135.", "Før kjeven mot øvre hjørne forfra.\nLa den svarte tappen peke mot deg.\nHold den løse kjeven til akselen fester den i trinn 135.", "Подведите губку спереди к верхнему углу.\nЧёрный штифт направьте к себе.\nПридерживайте губку до установки оси на шаге 135.", "Führe die Backe von vorn an die obere Ecke.\nDer schwarze Stift zeigt zu dir.\nHalte die lose Backe bis zur Achse in Schritt 135 fest."]
+          text: ["Bring the jaw to the upper corner from the front.\nKeep the black pin towards you.\nHold the loose jaw until the axle secures it in step 135.", "Før kjeven mot øvre hjørne forfra.\nLa den svarte tappen peke mot deg.\nHold den løse kjeven til akselen fester den i trinn 135.", "Подведите губку спереди к верхнему углу.\nЧёрный штифт направьте к себе.\nПридерживайте губку до установки оси на шаге 135.", "Führe die Greifbacke von vorn an die obere Ecke.\nDer schwarze Stift zeigt zu dir.\nHalte die lose Greifbacke bis zur Achse in Schritt 135 fest."]
         - plate: track3r-step-167
           page: 62
           tray: 99008-19:1
           hint: "moduleView"
-          text: ["Push the long cross end of the tan axle in from the front.\nStop when the short end is flush with the black beam.\nCheck the jaw swings freely.", "Skyv den lange kryssenden på den lysebrune akselen inn forfra.\nStopp når den korte enden er i flukt med den svarte bjelken.\nSjekk at griperen svinger fritt.", "Вставьте бежевую ось спереди длинным крестовым концом вперёд.\nКороткий конец должен быть вровень с чёрной балкой.\nПроверьте свободный ход губки.", "Schiebe das lange Kreuzende der beigen Achse von vorne ein.\nDas kurze Ende soll bündig mit dem schwarzen Balken sein.\nPrüfe, ob sich die Backe frei bewegen lässt."]
+          text: ["Push the long cross end of the tan axle in from the front.\nStop when the short end is flush with the black beam.\nCheck the jaw swings freely.", "Skyv den lange kryssenden på den lysebrune akselen inn forfra.\nStopp når den korte enden er i flukt med den svarte bjelken.\nSjekk at kjeven svinger fritt.", "Вставьте бежевую ось спереди длинным крестовым концом вперёд.\nКороткий конец должен быть вровень с чёрной балкой.\nПроверьте свободный ход губки.", "Schiebe das lange Kreuzende der beigen Achse von vorne ein.\nDas kurze Ende soll bündig mit dem schwarzen Balken sein.\nPrüfe, ob sich die Greifbacke frei bewegen lässt."]
         - plate: track3r-step-168
           page: 63
           tray: 99008-19:1 4185a-71:1
@@ -1846,28 +1846,28 @@ track3r-claw:
         - plate: track3r-step-177
           page: 66
           hint: "fromFront mirrored"
-          text: ["On level ground with power off, turn the top peg by hand from 5° to 15°.\nStop if the jaws scrape or stick.\nReset to 5° right of vertical only with EV3 and beacon off.", "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.\nStopp hvis kjevene skraper eller sitter fast.\nStill tilbake til 5° mot høyre bare med EV3 og senderen av.", "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.\nПри трении или заедании остановитесь.\nВозвращайте штифт на 5° вправо только при выключенных EV3 и маяке.", "Auf ebenem Boden ohne Strom den oberen Stift von Hand von 5° auf 15° drehen.\nBei Schleifen oder Klemmen stoppen.\nNur bei ausgeschaltetem EV3 und Sender auf 5° rechts zurückstellen."]
+          text: ["On level ground with power off, turn the top peg by hand from 5° to 15°.\nIf a jaw scrapes or sticks, press all pins of the arms and the claw fully in. Run no program until both jaws move freely.\nReset to 5° right of vertical only with the EV3 and the remote off.", "På flatt gulv med strømmen av, drei øverste tapp fra 5° til 15° for hånd.\nSkraper en kjeve, eller sitter den fast? Trykk alle tappene i armene og kloen helt inn. Kjør ikke noe program før begge går fritt.\nStill tilbake til 5° mot høyre bare med EV3 og fjernkontrollen av.", "На ровном полу без питания поверните верхний штифт рукой с 5° до 15°.\nЕсли губка трётся или заедает, вдавите до упора все штифты рычагов и клешни. Не запускайте программу, пока обе губки не ходят свободно.\nВозвращайте штифт на 5° вправо только при выключенных EV3 и пульте.", "Drehe den oberen Stift auf ebenem Boden ohne Strom von Hand von 5° auf 15°.\nSchleift oder klemmt eine Greifbacke? Drücke alle Stifte der Arme und des Greifers ganz ein. Starte kein Programm, bis beide frei laufen.\nStelle nur bei ausgeschaltetem EV3 und ausgeschalteter Fernbedienung auf 5° rechts zurück."]
         - plate: track3r-step-178
           page: 90
           hint: "fromBehind"
           text: ["Fit two AAA cells in the remote as shown.\nSet the red slider to channel 1 for the example program.\nAim at the rear infrared sensor.", "Sett to AAA-batterier i fjernkontrollen som vist.\nSett den røde bryteren på kanal 1 for eksempelprogrammet.\nSikt mot den bakre infrarøde sensoren.", "Вставьте в пульт две батарейки AAA, как показано.\nДля примера программы установите красный ползунок на канал 1.\nНаправьте пульт на задний ИК-датчик.", "Lege wie abgebildet zwei AAA-Batterien in die Fernbedienung.\nStelle den roten Schieber für das Beispielprogramm auf Kanal 1.\nZiele auf den hinteren Infrarotsensor."]
         - plate: track3r-step-179
           page: 66
-          hint: "fromFront"
-          text: ["Start the program with the top peg at 5° and fingers clear.\nPress the top grey beacon button to turn A 10° clockwise.\nPress again quickly to reopen. The program checks only ten times.", "Start programmet med øvre tapp på 5°. Hold fingrene unna.\nTrykk på den øvre grå senderknappen for å dreie A 10° med klokken.\nTrykk raskt igjen for å åpne. Programmet sjekker bare ti ganger.", "Уберите пальцы. Запустите программу с верхним штифтом на 5°.\nНажмите верхнюю серую кнопку маяка для поворота A на 10° по часовой стрелке.\nСразу нажмите снова, чтобы раскрыть захват. Программа проверяет сигнал всего десять раз.", "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.\nDrücke die obere graue Sendertaste. A dreht sich 10° im Uhrzeigersinn.\nDrücke zum Öffnen gleich nochmal. Das Programm prüft das Signal nur zehnmal."]
+          hint: "fromFront mirrored"
+          text: ["Start the program with the top peg at 5° and fingers clear.\nPress the top grey button on the remote at once. A turns 10° clockwise.\nPress again right away to reopen. The program ends after about one second without a signal.", "Start programmet med øvre tapp på 5°. Hold fingrene unna.\nTrykk straks på den øvre grå knappen på fjernkontrollen. A dreier 10° med klokken.\nTrykk igjen med en gang for å åpne. Programmet slutter etter omtrent ett sekund uten signal.", "Уберите пальцы. Запустите программу с верхним штифтом на 5°.\nСразу нажмите верхнюю серую кнопку пульта. A повернётся на 10° по часовой стрелке.\nТут же нажмите снова, чтобы раскрыть клешню. Без сигнала программа закончится примерно через секунду.", "Halte die Finger fern. Starte das Programm mit dem oberen Stift bei 5°.\nDrücke sofort die obere graue Taste der Fernbedienung. A dreht sich 10° im Uhrzeigersinn.\nDrücke zum Öffnen gleich nochmal. Ohne Signal endet das Programm nach etwa einer Sekunde."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: track3r-step-260
           optional: 1
           hint: "fromBehind"
-          text: ["Switch off the EV3 for AA changes.\nLeave all leads and tools attached. These views hide the tools.\nLoosen the loops, including A and 3 if fitted.", "Slå av EV3 for AA-bytte.\nLa alle kabler og verktøy sitte på. Verktøyene er skjult på bildene.\nLøsne løkkene, også for A og 3 hvis de er i bruk.", "Для замены батареек AA выключите EV3.\nНе снимайте насадки и кабели. На рисунках насадки скрыты.\nОслабьте петли кабелей, в том числе A и 3, если они подключены.", "Schalte den EV3 zum AA-Wechsel aus.\nLass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.\nLockere die Schlaufen, auch an A und 3, falls belegt."]
+          text: ["Switch off the EV3 to change AA batteries.\nLeave all cables and the claw attached. The pictures hide the claw.\nLoosen the loops of cables A, B, C and 4.", "Slå av EV3 for å bytte AA-batterier.\nLa alle kablene og kloen sitte på. Kloen er skjult på bildene.\nLøsne løkkene på kabel A, B, C og 4.", "Для замены батареек AA выключите EV3.\nНе снимайте кабели и клешню. На рисунках она скрыта.\nОслабьте петли кабелей A, B, C и 4.", "Schalte den EV3 zum Wechseln der AA-Batterien aus.\nLass alle Kabel und den Greifer dran. Er ist hier ausgeblendet.\nLockere die Schlaufen der Kabel A, B, C und 4."]
         - plate: track3r-step-261
           optional: 1
-          hint: "fromFront secondFront"
-          text: ["Have a helper hold the beams down. The inset shows A and 3 if fitted.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides.\nStop if any lead pulls tight.", "Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene.\nStopp hvis en kabel strammes.", "Попросите помощника прижать балки. Вставка для тех, у кого подключены A или 3.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны.\nОстановитесь, если кабель натянется.", "Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.\nHalte an, sobald ein Kabel spannt."]
+          hint: "belowFront secondAbove"
+          text: ["Have a helper hold the beams down.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.\nThe small picture also shows a cable 3. This robot does not have one.", "Be en hjelper holde bjelkene nede.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.\nDet lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel.", "Попросите помощника прижать балки.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.\nНа малом рисунке есть и кабель 3. У этой версии его нет.", "Lass jemanden die Balken unten halten.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.\nDas kleine Bild zeigt auch ein Kabel 3. Dieser Roboter hat keins."]
         - plate: track3r-step-262
           optional: 1
-          hint: "fromFront"
+          hint: "belowFront"
           text: ["With a helper supporting the EV3, release both lid tabs.\nReplace all six AA cells, matching the + and − marks.\nClick the lid back on from below.", "Løsne begge låsene på lokket mens hjelperen holder EV3.\nBytt alle seks AA-batteriene etter merkene + og −.\nKlikk lokket på nedenfra.", "Пока помощник держит EV3, отожмите обе защёлки крышки.\nЗамените шесть батареек AA по меткам + и −.\nЗащёлкните крышку снизу.", "Löse beide Deckellaschen, während jemand den EV3 hält.\nWechsle alle sechs AA-Batterien nach den Zeichen + und −.\nDrücke den Deckel von unten wieder fest."]
         - plate: track3r-step-263
           optional: 1
@@ -1930,31 +1930,31 @@ track3r-ball:
           page: 7
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красный вал вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
+          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красную ступицу вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
         - plate: track3r-step-11
           page: 7
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-12
           page: 8
           tray: 6558-1:4
           hint: "fromFront"
-          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nОставьте сверху две единицы длины.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
+          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nСверху штифты должны выступать на два модуля.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
         - plate: track3r-step-13
           page: 9
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОба красных вала должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
+          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОбе красные ступицы должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
         - plate: track3r-step-14
           page: 9
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием оставьте одну единицу длины.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -2029,7 +2029,7 @@ track3r-ball:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-31
           page: 14
           tray: 56145-0:1
@@ -2038,7 +2038,7 @@ track3r-ball:
         - plate: track3r-step-32
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
         - plate: track3r-step-33
           page: 15
           tray: 41239-0:1
@@ -2127,7 +2127,7 @@ track3r-ball:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-51
           page: 14
           tray: 56145-0:1
@@ -2136,7 +2136,7 @@ track3r-ball:
         - plate: track3r-step-52
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
         - plate: track3r-step-53
           page: 15
           tray: 41239-0:1
@@ -2156,22 +2156,22 @@ track3r-ball:
           page: 16
           hint: "fromFront mirrored secondBelow"
           text: ["Guide the end axle into the red hub from the right.\nGuide the centre axle and pin into the motor foot.\nTurn the belt by hand to check it runs freely.", "Før endeakselen inn i det røde navet fra høyre.\nFør midtakselen og tappen inn i motorfestet.\nDrei beltet for hånd og sjekk at det går fritt.", "Вставьте крайнюю ось в красную ступицу справа.\nНаправьте среднюю ось и штифт в опору мотора.\nПрокрутите гусеницу рукой и проверьте свободный ход.", "Führe die Endachse von rechts in die rote Nabe.\nFühre Mittelachse und Stift in den Motorfuß.\nPrüfe von Hand, ob die Kette frei läuft."]
-    - title: ["Drive leads", "Drivkabler", "Кабели привода", "Antriebskabel"]
+    - title: ["Drive cables", "Drivkabler", "Кабели привода", "Antriebskabel"]
       steps:
         - plate: track3r-step-57
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Colours trace the black leads.\nConnect C to the right motor from behind with a 25 cm lead.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
+          text: ["Colours trace the black cables.\nConnect C to the right motor from behind with a 25 cm cable.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
         - plate: track3r-step-58
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Connect B to the left motor from behind with a 25 cm lead.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
+          text: ["Connect B to the left motor from behind with a 25 cm cable.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
         - plate: track3r-step-59
           page: 17
           hint: "fromBehind"
-          text: ["Cross the two leads behind the brick.\nTuck the loops high between the tracks.\nKeep the leads clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold ledningene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nПровода не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
+          text: ["Cross the two cables behind the brick.\nTuck the loops high between the tracks.\nKeep the cables clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold kablene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nКабели не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
     - title: ["Side panels", "Sidepaneler", "Боковые панели", "Seitenverkleidung"]
       steps:
         - plate: track3r-step-60
@@ -2258,22 +2258,22 @@ track3r-ball:
           page: 35
           tray: 11145-0:1
           hint: "moduleView secondFront"
-          text: ["Plug a 25 cm lead into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
+          text: ["Plug a 25 cm cable into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
         - plate: track3r-step-77
           page: 34
           hint: "fromBehind secondBelow"
-          text: ["Face the black lens backwards.\nLift the loose cable over the drive leads.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над проводами привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
+          text: ["Face the black lens backwards.\nLift the loose cable over the drive cables.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над кабелями привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
         - plate: track3r-step-78
           page: 35
           hint: "fromFront mirrored secondFront"
-          text: ["Run the lead along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
+          text: ["Run the cable along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
     - title: ["Tool motor", "Verktøymotor", "Мотор насадки", "Werkzeugmotor"]
       steps:
         - plate: track3r-step-80
           page: 21
           tray: 99455-15:1 32073-71:1
           hint: "moduleView"
-          text: ["Hold the motor feet up to see the underside.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Hold motoren med føttene opp så du ser undersiden.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Поверните мотор опорами вверх, чтобы видеть его снизу.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Halte den Motor mit den Füßen nach oben wie in der Ansicht von unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
+          text: ["Look at the motor from below, with its feet hanging down.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Se motoren nedenfra, med føttene ned.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Посмотрите на мотор снизу. Опоры направлены вниз.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Schau von unten auf den Motor. Die Füße zeigen nach unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
         - plate: track3r-step-81
           page: 21
           tray: 32034-4:2
@@ -2303,7 +2303,7 @@ track3r-ball:
           page: 22
           tray: 2780-0:4
           hint: "moduleView secondFront"
-          text: ["Turn the motor feet down.\nFit one black pin on top of each red block.", "Snu motoren med føttene ned.\nSett en svart tapp oppå hver røde kloss.", "Поверните мотор опорами вниз.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Drehe den Motor mit den Füßen nach unten.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
+          text: ["Now look at the motor from above.\nFit one black pin on top of each red block.", "Se nå motoren ovenfra.\nSett en svart tapp oppå hver røde kloss.", "Теперь посмотрите на мотор сверху.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Schau jetzt von oben auf den Motor.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
         - plate: track3r-step-87
           page: 22
           tray: 44294-71:1
@@ -2374,7 +2374,7 @@ track3r-ball:
         - plate: track3r-step-101
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the left in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, слева на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild links.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-102
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
@@ -2389,19 +2389,19 @@ track3r-ball:
         - plate: track3r-step-105
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the right in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, справа на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild rechts.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-106
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
         - plate: track3r-step-107
           page: 25
           hint: "fromFront secondFront"
-          text: ["Lower both arms just inside the large motors.\nKeep the sensor lead clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите обе балки с внутренней стороны больших моторов.\nНе зажмите кабель датчика балками.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
+          text: ["Lower both arms just inside the large motors.\nKeep the sensor cable clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите оба рычага с внутренней стороны больших моторов.\nНе зажмите кабель датчика рычагами.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
         - plate: track3r-step-108
           page: 25
           tray: 32054-4:2
           hint: "fromFront secondFront"
-          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным валам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
+          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным ступицам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
         - plate: track3r-step-109
           page: 26
           tray: 32054-4:2
@@ -2416,7 +2416,7 @@ track3r-ball:
           page: 27
           hint: "fromFront"
           text: ["Keep all loops clear of the tracks.\nKeep the charging socket below ports 1–4 clear.", "Hold alle løkker unna beltene.\nHold ladekontakten under portene 1–4 fri.", "Отведите все петли кабелей от гусениц.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Halte alle Schlaufen von den Ketten fern.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
-    - title: ["Ball launcher · crank", "Ballkaster · sveiv", "Мячемёт · кривошип", "Ballwerfer · Kurbel"]
+    - title: ["Ball launcher · crank", "Ballskyter · sveiv", "Пушка для шариков · кривошип", "Ballwerfer · Kurbel"]
       steps:
         - plate: track3r-step-180
           page: 40
@@ -2583,7 +2583,7 @@ track3r-ball:
         - plate: track3r-step-213
           page: 48
           hint: "moduleView"
-          text: ["Turn the tan axle three times by hand with the launcher empty.\nCheck that the barrel rocks and the plunger slides freely.\nStop at any resistance.", "Drei den lysebrune akselen tre runder for hånd med tom skyter.\nSjekk at løpet vipper og stempelet glir fritt.\nStopp ved motstand.", "Без шариков поверните бежевую ось рукой на три оборота.\nСтвол должен качаться, а толкатель свободно скользить.\nПри сопротивлении остановитесь.", "Drehe die beige Achse bei leerem Werfer dreimal von Hand.\nPrüfe, ob der Lauf kippt und der Stößel frei gleitet.\nHalte bei Widerstand sofort an."]
+          text: ["Turn the tan axle three times by hand with the launcher empty.\nCheck that the barrel rocks and the plunger slides freely.\nStop at any resistance.", "Drei den lysebrune akselen tre runder for hånd med tom ballskyter.\nSjekk at løpet vipper og stempelet glir fritt.\nStopp ved motstand.", "Без шариков поверните бежевую ось рукой на три оборота.\nСтвол должен качаться, а толкатель свободно скользить.\nПри сопротивлении остановитесь.", "Drehe die beige Achse bei leerem Werfer dreimal von Hand.\nPrüfe, ob der Lauf kippt und der Stößel frei gleitet.\nHalte bei Widerstand sofort an."]
     - title: ["Magazine and safe loading", "Magasin og trygg lading", "Магазин и безопасная загрузка", "Magazin und sicheres Laden"]
       steps:
         - plate: track3r-step-214
@@ -2599,11 +2599,11 @@ track3r-ball:
         - plate: track3r-step-216
           page: 50
           hint: "fromFront secondBehind"
-          text: ["With power off, align the tan axle with the motor cross socket.\nPress the axle and both pins in together from the front.", "Med strømmen av, rett den lysebrune akselen mot motorens krysshull.\nTrykk akselen og begge tappene inn samtidig forfra.", "При выключенном питании совместите бежевую ось с крестовым гнездом мотора.\nВставьте ось и оба штифта одновременно спереди.", "Richte bei ausgeschaltetem Gerät die hellbraune Achse am Motorkreuzloch aus.\nDrücke Achse und beide Stifte gleichzeitig von vorn ein."]
+          text: ["With power off, align the tan axle with the motor cross socket.\nPress the axle and both pins in together from the front.", "Med strømmen av, rett den lysebrune akselen mot motorens krysshull.\nTrykk akselen og begge tappene inn samtidig forfra.", "При выключенном питании совместите бежевую ось с крестовым гнездом мотора.\nВставьте ось и оба штифта одновременно спереди.", "Richte bei ausgeschaltetem EV3 die beige Achse am Motorkreuzloch aus.\nDrücke Achse und beide Stifte gleichzeitig von vorn ein."]
         - plate: track3r-step-217
           page: 49
           hint: "fromFront"
-          text: ["Switch off the EV3 before loading the magazine.\nAim only at an empty target area, away from people and animals.\nNever aim at eyes or faces.", "Slå av EV3 før du legger kuler i magasinet.\nSikt bare mot et tomt målområde, unna mennesker og dyr.\nSikt aldri mot øyne eller ansikt.", "Перед зарядкой магазина выключите EV3.\nНаправляйте ствол только на свободную мишень вдали от людей и животных.\nНикогда не направляйте ствол в глаза или лицо.", "Schalte den EV3 vor dem Befüllen des Magazins aus.\nZiele nur auf einen freien Zielbereich, fern von Menschen und Tieren.\nZiele niemals auf Augen oder Gesicht."]
+          text: ["Switch off the EV3 before loading the magazine.\nAim only at an empty target area, away from people and animals.\nNever aim at eyes or faces.", "Slå av EV3 før du legger baller i magasinet.\nSikt bare mot et tomt målområde, unna mennesker og dyr.\nSikt aldri mot øyne eller ansikt.", "Перед зарядкой магазина выключите EV3.\nНаправляйте ствол только на свободную мишень вдали от людей и животных.\nНикогда не направляйте ствол в глаза или лицо.", "Schalte den EV3 vor dem Befüllen des Magazins aus.\nZiele nur auf einen freien Zielbereich, fern von Menschen und Tieren.\nZiele niemals auf Augen oder Gesicht."]
         - plate: track3r-step-218
           page: 49
           tray: 54821-4:1
@@ -2626,20 +2626,20 @@ track3r-ball:
         - plate: track3r-step-222
           page: 51
           hint: "fromFront"
-          text: ["Keep hands clear of the barrel and gears.\nLeave the EV3 off with balls in the magazine.\nTest programs only with an empty magazine and the cap on.", "Hold hendene unna løpet og tannhjulene.\nLa EV3 være av når det er kuler i magasinet.\nTest programmer bare med tomt magasin og lokket på.", "Держите руки подальше от ствола и шестерён.\nНе включайте EV3, пока в магазине есть шарики.\nПроверяйте программы только с пустым магазином и крышкой на месте.", "Halte die Hände von Lauf und Zahnrädern fern.\nLass den EV3 bei gefülltem Magazin ausgeschaltet.\nTeste Programme nur mit leerem Magazin und aufgesetztem Deckel."]
+          text: ["Leave the EV3 off while there are balls in the magazine. Keep hands clear of the barrel and gears.\nTo empty it, pull off the cap and tip the balls out of the top opening into a box.\nRun programs only with an empty magazine and the cap back on.", "La EV3 være av så lenge det er baller i magasinet. Hold hendene unna løpet og tannhjulene.\nTøm det slik: Trekk av lokket og la ballene rulle ut av åpningen på toppen, ned i en eske.\nKjør programmer bare med tomt magasin og lokket på igjen.", "Не включайте EV3, пока в магазине есть шарики. Держите руки подальше от ствола и шестерён.\nЧтобы опустошить магазин, снимите крышку и высыпьте шарики через верхнее отверстие в коробку.\nЗапускайте программы только с пустым магазином и надетой крышкой.", "Lass den EV3 aus, solange Kugeln im Magazin sind. Halte die Hände von Lauf und Zahnrädern fern.\nZum Leeren ziehst du den Deckel ab und kippst die Kugeln aus der oberen Öffnung in eine Schachtel.\nStarte Programme nur mit leerem Magazin und wieder aufgesetztem Deckel."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: track3r-step-260
           optional: 1
           hint: "fromBehind"
-          text: ["Switch off the EV3 for AA changes.\nLeave all leads and tools attached. These views hide the tools.\nLoosen the loops, including A and 3 if fitted.", "Slå av EV3 for AA-bytte.\nLa alle kabler og verktøy sitte på. Verktøyene er skjult på bildene.\nLøsne løkkene, også for A og 3 hvis de er i bruk.", "Для замены батареек AA выключите EV3.\nНе снимайте насадки и кабели. На рисунках насадки скрыты.\nОслабьте петли кабелей, в том числе A и 3, если они подключены.", "Schalte den EV3 zum AA-Wechsel aus.\nLass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.\nLockere die Schlaufen, auch an A und 3, falls belegt."]
+          text: ["Switch off the EV3 and empty the magazine as in step 153.\nLeave all cables and the launcher attached. The pictures hide the launcher.\nLoosen the loops of cables A, B, C and 4.", "Slå av EV3 og tøm magasinet som i trinn 153.\nLa alle kablene og ballskyteren sitte på. Ballskyteren er skjult på bildene.\nLøsne løkkene på kabel A, B, C og 4.", "Выключите EV3 и опустошите магазин, как на шаге 153.\nНе снимайте кабели и пушку для шариков. На рисунках она скрыта.\nОслабьте петли кабелей A, B, C и 4.", "Schalte den EV3 aus und leere das Magazin wie in Schritt 153.\nLass alle Kabel und den Ballwerfer dran. Er ist hier ausgeblendet.\nLockere die Schlaufen der Kabel A, B, C und 4."]
         - plate: track3r-step-261
           optional: 1
-          hint: "fromFront secondFront"
-          text: ["Have a helper hold the beams down. The inset shows A and 3 if fitted.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides.\nStop if any lead pulls tight.", "Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene.\nStopp hvis en kabel strammes.", "Попросите помощника прижать балки. Вставка для тех, у кого подключены A или 3.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны.\nОстановитесь, если кабель натянется.", "Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.\nHalte an, sobald ein Kabel spannt."]
+          hint: "belowFront secondAbove"
+          text: ["Have a helper hold the beams down.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.\nThe small picture also shows a cable 3. This robot does not have one.", "Be en hjelper holde bjelkene nede.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.\nDet lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel.", "Попросите помощника прижать балки.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.\nНа малом рисунке есть и кабель 3. У этой версии его нет.", "Lass jemanden die Balken unten halten.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.\nDas kleine Bild zeigt auch ein Kabel 3. Dieser Roboter hat keins."]
         - plate: track3r-step-262
           optional: 1
-          hint: "fromFront"
+          hint: "belowFront"
           text: ["With a helper supporting the EV3, release both lid tabs.\nReplace all six AA cells, matching the + and − marks.\nClick the lid back on from below.", "Løsne begge låsene på lokket mens hjelperen holder EV3.\nBytt alle seks AA-batteriene etter merkene + og −.\nKlikk lokket på nedenfra.", "Пока помощник держит EV3, отожмите обе защёлки крышки.\nЗамените шесть батареек AA по меткам + и −.\nЗащёлкните крышку снизу.", "Löse beide Deckellaschen, während jemand den EV3 hält.\nWechsle alle sechs AA-Batterien nach den Zeichen + und −.\nDrücke den Deckel von unten wieder fest."]
         - plate: track3r-step-263
           optional: 1
@@ -2702,31 +2702,31 @@ track3r-hammer:
           page: 7
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красный вал вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
+          text: ["Lower the motor feet around the right frame edge.\nPoint the red hub towards the front.\nHold the loose motor until both pins lock it in step 11.", "Senk motorfestene ned rundt høyre rammekant.\nLa det røde navet peke fremover.\nHold motoren til begge tappene fester den i trinn 11.", "Опустите опоры мотора по обе стороны правого края рамы.\nПоверните красную ступицу вперёд.\nПридерживайте мотор до крепления двумя штифтами на шаге 11.", "Senke die Motorfüße über den rechten Rahmenrand.\nDie rote Nabe zeigt nach vorn.\nHalte den losen Motor, bis beide Stifte in Schritt 11 greifen."]
         - plate: track3r-step-11
           page: 7
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-12
           page: 8
           tray: 6558-1:4
           hint: "fromFront"
-          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nОставьте сверху две единицы длины.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
+          text: ["Push the blue pins down, short ends first.\nUse the outer holes.\nLeave two studs pointing up.", "Trykk de blå tappene ned med kortenden først.\nBruk de ytterste hullene.\nLa to knotter stikke opp.", "Вставьте синие штифты сверху коротким концом вперёд.\nИспользуйте крайние отверстия.\nСверху штифты должны выступать на два модуля.", "Drücke die blauen Stifte mit dem kurzen Ende voran nach unten.\nNimm die äußeren Löcher.\nLass zwei Noppen nach oben ragen."]
         - plate: track3r-step-13
           page: 9
           tray: 95658-15:1
           hint: "fromFront mirrored"
-          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОба красных вала должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
+          text: ["Lower the motor feet around the left frame edge.\nKeep both red hubs at the same end.\nHold the loose motor until both pins lock it in step 14.", "Senk motorfestene ned rundt venstre rammekant.\nBegge røde nav skal være i samme ende.\nHold motoren til begge tappene fester den i trinn 14.", "Опустите опоры мотора по обе стороны левого края рамы.\nОбе красные ступицы должны быть с одного конца.\nПридерживайте мотор до крепления двумя штифтами на шаге 14.", "Senke die Motorfüße über den linken Rahmenrand.\nBeide roten Naben gehören ans gleiche Ende.\nHalte den losen Motor, bis beide Stifte in Schritt 14 greifen."]
         - plate: track3r-step-14
           page: 9
           tray: 32054-4:2
-          hint: "fromBehind secondBehind"
+          hint: "belowBehind secondAbove"
           text: ["Press the red pins outwards from inside the frame.", "Trykk de røde tappene utover fra innsiden av rammen.", "Вставьте красные штифты изнутри рамы наружу.", "Drücke die roten Stifte von innen nach außen."]
         - plate: track3r-step-15
           tray: 32316-0:2
           hint: "fromFront"
-          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием оставьте одну единицу длины.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
+          text: ["Lower the beams onto the pins by their end holes.\nLeave one stud showing above each hole.", "Senk bjelkene på tappene med endehullene først.\nLa én knott stikke opp av hvert hull.", "Опустите балки крайними отверстиями на штифты.\nНад каждым отверстием штифт должен выступать на один модуль.", "Setze die Balken von oben mit den Endlöchern auf die Stifte.\nLass jeweils eine Noppe herausragen."]
         - plate: track3r-step-16
           page: 10
           tray: 95646-15:1
@@ -2801,7 +2801,7 @@ track3r-hammer:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-31
           page: 14
           tray: 56145-0:1
@@ -2810,7 +2810,7 @@ track3r-hammer:
         - plate: track3r-step-32
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 33.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 33.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 33.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 33 fest."]
         - plate: track3r-step-33
           page: 15
           tray: 41239-0:1
@@ -2899,7 +2899,7 @@ track3r-hammer:
           page: 14
           tray: 32073-71:1 32123b-14:1
           hint: "moduleView"
-          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nОставьте за полувтулкой один выступ длины оси.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
+          text: ["Slide the half bush onto the near end of the axle.\nLeave one stud of axle beyond the half bush.", "Skyv halvbøssingen på nærmeste akselende.\nLa én knott av akselen stikke ut forbi halvbøssingen.", "Наденьте полувтулку на ближний конец оси.\nЗа полувтулкой ось должна выступать на один модуль.", "Schiebe die Halbbuchse auf das nähere Achsende.\nLass die Achse eine Noppe über die Halbbuchse hinausragen."]
         - plate: track3r-step-51
           page: 14
           tray: 56145-0:1
@@ -2908,7 +2908,7 @@ track3r-hammer:
         - plate: track3r-step-52
           page: 14
           hint: "moduleView secondFront"
-          text: ["Lower the wheel into the end hole, yellow bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i endehullet med gul bøssing opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в крайнее отверстие жёлтой втулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins Endloch, gelbe Buchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
+          text: ["Lower the wheel into the ringed middle hole of the short beam, yellow half bush up.\nHold both loose axle tips until the rail locks them in step 53.", "Senk hjulet i det merkede midthullet i kortbjelken, med den gule halvbøssingen opp.\nHold de to løse akselendene til bjelken fester dem i trinn 53.", "Опустите колесо в отмеченное среднее отверстие короткой балки, жёлтой полувтулкой вверх.\nПридерживайте концы обеих осей до установки балки на шаге 53.", "Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.\nHalte beide losen Achsenden bis zum Balken in Schritt 53 fest."]
         - plate: track3r-step-53
           page: 15
           tray: 41239-0:1
@@ -2928,22 +2928,22 @@ track3r-hammer:
           page: 16
           hint: "fromFront mirrored secondBelow"
           text: ["Guide the end axle into the red hub from the right.\nGuide the centre axle and pin into the motor foot.\nTurn the belt by hand to check it runs freely.", "Før endeakselen inn i det røde navet fra høyre.\nFør midtakselen og tappen inn i motorfestet.\nDrei beltet for hånd og sjekk at det går fritt.", "Вставьте крайнюю ось в красную ступицу справа.\nНаправьте среднюю ось и штифт в опору мотора.\nПрокрутите гусеницу рукой и проверьте свободный ход.", "Führe die Endachse von rechts in die rote Nabe.\nFühre Mittelachse und Stift in den Motorfuß.\nPrüfe von Hand, ob die Kette frei läuft."]
-    - title: ["Drive leads", "Drivkabler", "Кабели привода", "Antriebskabel"]
+    - title: ["Drive cables", "Drivkabler", "Кабели привода", "Antriebskabel"]
       steps:
         - plate: track3r-step-57
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Colours trace the black leads.\nConnect C to the right motor from behind with a 25 cm lead.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
+          text: ["Colours trace the black cables.\nConnect C to the right motor from behind with a 25 cm cable.\nBoth latches face up.", "Fargene viser veien for de svarte kablene.\nKoble C til høyre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.", "Цветом показан путь чёрных кабелей.\nСоедините C с правым мотором сзади кабелем 25 см.\nОбе защёлки сверху.", "Die Farben zeigen den Verlauf der schwarzen Kabel.\nVerbinde C von hinten mit dem rechten Motor (25 cm).\nBeide Rastnasen zeigen nach oben."]
         - plate: track3r-step-58
           page: 17
           tray: 11145-0:1
           hint: "fromBehind"
-          text: ["Connect B to the left motor from behind with a 25 cm lead.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
+          text: ["Connect B to the left motor from behind with a 25 cm cable.\nBoth latches face up.\nKeep this loop clear of the belt and floor.", "Koble B til venstre motor bakfra med en 25 cm kabel.\nBegge klipsene peker opp.\nHold løkken unna beltet og gulvet.", "Соедините B с левым мотором сзади кабелем 25 см.\nОбе защёлки сверху.\nПетля не должна касаться гусеницы и пола.", "Verbinde B von hinten mit dem linken Motor (25 cm).\nBeide Rastnasen zeigen nach oben.\nHalte die Schlaufe von Kette und Boden fern."]
         - plate: track3r-step-59
           page: 17
           hint: "fromBehind"
-          text: ["Cross the two leads behind the brick.\nTuck the loops high between the tracks.\nKeep the leads clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold ledningene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nПровода не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
+          text: ["Cross the two cables behind the brick.\nTuck the loops high between the tracks.\nKeep the cables clear of the floor and both wheels.", "Kryss kablene bak klossen.\nLegg løkkene høyt mellom beltene.\nHold kablene unna gulvet og begge hjulene.", "Перекрестите кабели за блоком.\nПоднимите петли между гусеницами.\nКабели не должны касаться пола и колёс.", "Kreuze die Kabel hinter dem Stein.\nSchiebe die Schlaufen zwischen den Ketten hoch.\nHalte die Kabel vom Boden und von beiden Rädern fern."]
     - title: ["Side panels", "Sidepaneler", "Боковые панели", "Seitenverkleidung"]
       steps:
         - plate: track3r-step-60
@@ -3030,22 +3030,22 @@ track3r-hammer:
           page: 35
           tray: 11145-0:1
           hint: "moduleView secondFront"
-          text: ["Plug a 25 cm lead into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
+          text: ["Plug a 25 cm cable into the sensor opposite the lens, latch up.\nLeave the other end free for port 4 in step 78.", "Sett en 25 cm kabel inn på motsatt side av linsen, klips opp.\nLa den andre enden være fri til port 4 i trinn 78.", "Подключите кабель 25 см со стороны напротив линзы, защёлкой вверх.\nВторой конец подключите к порту 4 на шаге 78.", "Stecke ein 25-cm-Kabel gegenüber der Linse ein, Rastnase oben.\nDas freie Ende kommt in Schritt 78 an Anschluss 4."]
         - plate: track3r-step-77
           page: 34
           hint: "fromBehind secondBelow"
-          text: ["Face the black lens backwards.\nLift the loose cable over the drive leads.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над проводами привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
+          text: ["Face the black lens backwards.\nLift the loose cable over the drive cables.\nPush both pins into the frame from behind.", "Vend den svarte linsen bakover.\nLøft den løse kabelen over drivkablene.\nTrykk begge tappene inn i rammen bakfra.", "Направьте чёрную линзу назад.\nПоднимите свободный кабель над кабелями привода.\nВставьте оба штифта сзади в раму.", "Richte die schwarze Linse nach hinten.\nHebe das lose Kabel über die Antriebskabel.\nDrücke beide Stifte von hinten in den Rahmen."]
         - plate: track3r-step-78
           page: 35
           hint: "fromFront mirrored secondFront"
-          text: ["Run the lead along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
+          text: ["Run the cable along the left edge of the brick.\nClick it into port 4 from the front, latch up.\nKeep the charging socket under ports 1–4 clear.", "Legg kabelen langs venstre kant av klossen.\nSett den i port 4 forfra med klipset opp.\nHold ladekontakten under portene 1–4 fri.", "Проложите кабель вдоль левого края блока.\nПодключите его спереди к порту 4 защёлкой вверх.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Führe das Kabel am linken Rand des Steins entlang.\nStecke es von vorn in Anschluss 4, Rastnase oben.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
     - title: ["Tool motor", "Verktøymotor", "Мотор насадки", "Werkzeugmotor"]
       steps:
         - plate: track3r-step-80
           page: 21
           tray: 99455-15:1 32073-71:1
           hint: "moduleView"
-          text: ["Hold the motor feet up to see the underside.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Hold motoren med føttene opp så du ser undersiden.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Поверните мотор опорами вверх, чтобы видеть его снизу.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Halte den Motor mit den Füßen nach oben wie in der Ansicht von unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
+          text: ["Look at the motor from below, with its feet hanging down.\nInsert the axle from your side through the middle holes.\nCentre the axle.", "Se motoren nedenfra, med føttene ned.\nSett akselen i de midtre hullene fra din side.\nSentrer akselen.", "Посмотрите на мотор снизу. Опоры направлены вниз.\nВставьте ось со своей стороны в средние отверстия.\nВыровняйте концы оси.", "Schau von unten auf den Motor. Die Füße zeigen nach unten.\nStecke die Achse von deiner Seite durch die mittleren Löcher.\nZentriere die Achse."]
         - plate: track3r-step-81
           page: 21
           tray: 32034-4:2
@@ -3075,7 +3075,7 @@ track3r-hammer:
           page: 22
           tray: 2780-0:4
           hint: "moduleView secondFront"
-          text: ["Turn the motor feet down.\nFit one black pin on top of each red block.", "Snu motoren med føttene ned.\nSett en svart tapp oppå hver røde kloss.", "Поверните мотор опорами вниз.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Drehe den Motor mit den Füßen nach unten.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
+          text: ["Now look at the motor from above.\nFit one black pin on top of each red block.", "Se nå motoren ovenfra.\nSett en svart tapp oppå hver røde kloss.", "Теперь посмотрите на мотор сверху.\nВставьте сверху чёрный штифт в каждый красный соединитель.", "Schau jetzt von oben auf den Motor.\nSetze von oben einen schwarzen Stift in jeden roten Verbinder."]
         - plate: track3r-step-87
           page: 22
           tray: 44294-71:1
@@ -3146,7 +3146,7 @@ track3r-hammer:
         - plate: track3r-step-101
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the left in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til venstre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, слева на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild links.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-102
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
@@ -3161,19 +3161,19 @@ track3r-hammer:
         - plate: track3r-step-105
           tray: 43093-1:1 2780-0:1
           hint: "moduleView"
-          text: ["Fit the black pin in the free end from your side.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen i den frie enden fra din side.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
+          text: ["Fit the black pin from your side in the free end of the back beam, on the right in the picture.\nPush the blue pin in beside it, round end first.", "Sett den svarte tappen fra din side i den frie enden av den bakerste bjelken, til høyre på bildet.\nSett den blå tappen ved siden av med den runde enden først.", "Вставьте чёрный штифт со своей стороны в свободный конец задней балки, справа на рисунке.\nРядом вставьте синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild rechts.\nStecke den blauen Stift daneben mit dem runden Ende voran ein."]
         - plate: track3r-step-106
           hint: "moduleView secondFront"
           text: ["Push both pins outwards through the last two holes of the bent arm.\nKeep the extension level.", "Trykk begge tappene utover gjennom de to siste hullene i vinkelbjelken.\nHold forlengelsen vannrett.", "Вставьте оба штифта изнутри в два последних отверстия угловой балки.\nПродолжение должно идти горизонтально.", "Drücke beide Stifte von innen durch die letzten zwei Löcher des Winkelarms.\nDie Verlängerung bleibt waagerecht."]
         - plate: track3r-step-107
           page: 25
           hint: "fromFront secondFront"
-          text: ["Lower both arms just inside the large motors.\nKeep the sensor lead clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите обе балки с внутренней стороны больших моторов.\nНе зажмите кабель датчика балками.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
+          text: ["Lower both arms just inside the large motors.\nKeep the sensor cable clear of the arms.\nHold both loose arms level for the pins in steps 107 and 108.", "Senk begge armene rett innenfor de store motorene.\nHold sensorkabelen unna armene.\nHold de løse armene vannrett til tappene er på i trinn 107 og 108.", "Опустите оба рычага с внутренней стороны больших моторов.\nНе зажмите кабель датчика рычагами.\nДержите рычаги ровно до крепления штифтами на шагах 107 и 108.", "Senke beide Arme an den Innenseiten der großen Motoren ab.\nHalte das Sensorkabel von den Armen fern.\nHalte beide losen Arme für die Stifte in Schritt 107 und 108 waagerecht."]
         - plate: track3r-step-108
           page: 25
           tray: 32054-4:2
           hint: "fromFront secondFront"
-          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным валам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
+          text: ["Push both red pins in from outside.\nUse the motor holes nearest the red hubs.", "Trykk begge røde tappene inn fra utsiden.\nBruk motorhullene nærmest de røde navene.", "Вставьте красные штифты снаружи.\nВыберите отверстия ближе к красным ступицам.", "Drücke beide roten Stifte von außen ein.\nNutze die Motorlöcher nahe den roten Naben."]
         - plate: track3r-step-109
           page: 26
           tray: 32054-4:2
@@ -3188,7 +3188,7 @@ track3r-hammer:
           page: 27
           hint: "fromFront"
           text: ["Keep all loops clear of the tracks.\nKeep the charging socket below ports 1–4 clear.", "Hold alle løkker unna beltene.\nHold ladekontakten under portene 1–4 fri.", "Отведите все петли кабелей от гусениц.\nОставьте доступ к гнезду зарядки под портами 1–4.", "Halte alle Schlaufen von den Ketten fern.\nLass die Ladebuchse unter den Anschlüssen 1–4 frei."]
-    - title: ["Hammer arm", "Hammerarm", "Рычаг молотка", "Hammerarm"]
+    - title: ["Hammer arm", "Hammerarm", "Рычаг молота", "Hammerarm"]
       steps:
         - plate: track3r-step-223
           page: 70
@@ -3209,7 +3209,7 @@ track3r-hammer:
           page: 71
           tray: 32072-0:1 3713-4:1
           hint: "moduleView secondBehind"
-          text: ["Fit the knob gear on the far side.\nPress the red bush on from your side.\nLeave one stud free at each end.", "Sett knotthjulet på fra baksiden.\nTrykk den røde bøssingen på fra din side.\nLa én knott stå fri i hver ende.", "Наденьте кулачковую шестерню с дальней стороны.\nНаденьте красную втулку со своей стороны.\nОставьте с каждого конца по одной единице длины.", "Stecke das Noppenrad von der Rückseite auf.\nDrücke die rote Buchse von deiner Seite auf.\nLass an jedem Ende eine Noppe frei."]
+          text: ["Fit the knob gear on the far side.\nPress the red bush on from your side.\nLeave one stud free at each end.", "Sett knotthjulet på fra baksiden.\nTrykk den røde bøssingen på fra din side.\nLa én knott stå fri i hver ende.", "Наденьте кулачковую шестерню с дальней стороны.\nНаденьте красную втулку со своей стороны.\nС каждого конца ось должна выступать на один модуль.", "Stecke das Noppenrad von der Rückseite auf.\nDrücke die rote Buchse von deiner Seite auf.\nLass an jedem Ende eine Noppe frei."]
         - plate: track3r-step-227
           page: 72
           tray: 32316-0:2
@@ -3254,7 +3254,7 @@ track3r-hammer:
           tray: 2780-0:2
           hint: "moduleView"
           text: ["Fit the black pins in the lower holes from the hammerhead side.", "Sett de svarte tappene i de nedre hullene fra hodesiden.", "Вставьте чёрные штифты в нижние отверстия со стороны бойка.", "Stecke die schwarzen Stifte vom Hammerkopf aus in die unteren Löcher."]
-    - title: ["Hammer gearbox", "Girkasse til hammeren", "Передача молотка", "Hammergetriebe"]
+    - title: ["Hammer gearbox", "Girkasse til hammeren", "Передача молота", "Hammergetriebe"]
       steps:
         - plate: track3r-step-236
           page: 75
@@ -3278,7 +3278,7 @@ track3r-hammer:
         - plate: track3r-step-240
           page: 75
           hint: "moduleView secondFront"
-          text: ["Slide the free end over the pivot from the red bush side.\nTurn the tan axle so a knob enters the gap between two others.\nHold the loose block and gears until step 129 secures them.", "Skyv den frie enden på akselen fra den røde bøssingen.\nDrei den lysebrune akselen så en knott går inn mellom to andre.\nHold den løse klossen og hjulene til trinn 129 fester dem.", "Наденьте свободный конец на ось со стороны красной втулки.\nПоверните бежевую ось, чтобы выступ попал между двумя другими.\nПридерживайте блок и шестерни до крепления на шаге 129.", "Schiebe das freie Ende von der roten Buchse aus auf die Achse.\nDrehe die hellbraune Achse, bis eine Noppe zwischen zwei andere greift.\nHalte Verbinder und Räder bis zur Befestigung in Schritt 129 fest."]
+          text: ["Slide the free end over the pivot from the red bush side.\nTurn the tan axle so a knob enters the gap between two others.\nHold the loose block and gears until step 129 secures them.", "Skyv den frie enden på akselen fra den røde bøssingen.\nDrei den lysebrune akselen så en knott går inn mellom to andre.\nHold den løse klossen og hjulene til trinn 129 fester dem.", "Наденьте свободный конец на ось со стороны красной втулки.\nПоверните бежевую ось, чтобы выступ попал между двумя другими.\nПридерживайте блок и шестерни до крепления на шаге 129.", "Schiebe das freie Ende von der roten Buchse aus auf die Achse.\nDrehe die beige Achse, bis eine Noppe zwischen zwei andere greift.\nHalte Verbinder und Räder bis zur Befestigung in Schritt 129 fest."]
         - plate: track3r-step-241
           page: 76
           tray: 63869-71:1
@@ -3303,7 +3303,7 @@ track3r-hammer:
           page: 77
           tray: 48989-71:1
           hint: "moduleView"
-          text: ["Slide the upper hole of the block onto the free axle end.\nHold the loose block upright until step 135.\nThe next elbow stops it sliding off.", "Skyv blokken inn på den frie akselenden gjennom det øvre hullet.\nHold den løse blokken loddrett til trinn 135.\nDen neste vinkelen hindrer blokken i å gli av.", "Наденьте блок верхним отверстием на свободный конец оси.\nПридерживайте блок вертикально до шага 135.\nСледующий уголок не даст блоку соскользнуть.", "Schiebe den Block mit dem oberen Loch auf das freie Achsende.\nHalte den losen Block bis Schritt 135 senkrecht.\nDer nächste Winkel verhindert, dass der Block abrutscht."]
+          text: ["Slide the upper hole of the block onto the free axle end.\nHold the loose block upright until step 135.\nThe next elbow stops it sliding off.", "Skyv klossen inn på den frie akselenden gjennom det øvre hullet.\nHold den løse klossen loddrett til trinn 135.\nDen neste vinkelen hindrer klossen i å gli av.", "Наденьте блок верхним отверстием на свободный конец оси.\nПридерживайте блок вертикально до шага 135.\nСледующий уголок не даст блоку соскользнуть.", "Schiebe den Block mit dem oberen Loch auf das freie Achsende.\nHalte den losen Block bis Schritt 135 senkrecht.\nDer nächste Winkel verhindert, dass der Block abrutscht."]
         - plate: track3r-step-246
           page: 77
           tray: 32039-71:1
@@ -3338,7 +3338,7 @@ track3r-hammer:
         - plate: track3r-step-252
           page: 79
           hint: "moduleView secondBelow"
-          text: ["Slide the wheel onto the long end, leaving one stud free.\nThe other panel keeps it in place from step 143.", "Skyv hjulet på langenden med én knott fri.\nDet andre panelet holder det på plass fra trinn 143.", "Наденьте колесо на длинный конец, оставив одну единицу длины.\nНа шаге 143 колесо удержит вторая панель.", "Schiebe das Rad aufs lange Ende, eine Noppe bleibt frei.\nDie zweite Verkleidung hält es ab Schritt 143 fest."]
+          text: ["Slide the wheel onto the long end, leaving one stud free.\nThe other panel keeps it in place from step 143.", "Skyv hjulet på langenden med én knott fri.\nDet andre panelet holder det på plass fra trinn 143.", "Наденьте колесо на длинный конец. Оставьте свободным один модуль.\nНа шаге 143 колесо удержит вторая панель.", "Schiebe das Rad aufs lange Ende, eine Noppe bleibt frei.\nDie zweite Verkleidung hält es ab Schritt 143 fest."]
         - plate: track3r-step-253
           page: 79
           tray: 32184-4:1 43093-1:2
@@ -3352,11 +3352,11 @@ track3r-hammer:
         - plate: track3r-step-255
           page: 79
           hint: "moduleView secondBehind"
-          text: ["Press the other panel onto the exposed blue pin.\nHold the swivelling panels straight until step 144.\nCheck the wheel spins freely.", "Trykk det andre panelet på den frie blå tappen.\nHold de løse panelene rette til de festes i trinn 144.\nSjekk at hjulet dreier fritt.", "Наденьте вторую панель на выступающий синий штифт.\nПридерживайте панели от поворота до крепления на шаге 144.\nПроверьте свободный ход колеса.", "Drücke die zweite Verkleidung auf den freien blauen Stift.\nHalte die drehbaren Seiten bis Schritt 144 gerade.\nPrüfe den freien Lauf des Rads."]
+          text: ["Press the other panel onto the exposed blue pin.\nHold the swivelling panels straight until step 144.\nCheck the wheel spins freely.", "Trykk det andre panelet på den frie blå tappen.\nHold de løse panelene rette til de festes i trinn 144.\nSjekk at hjulet dreier fritt.", "Наденьте вторую панель на выступающий синий штифт.\nПридерживайте панели от поворота до крепления на шаге 144.\nПроверьте свободный ход колеса.", "Drücke die zweite Verkleidung auf den freien blauen Stift.\nHalte die drehbaren Verkleidungen bis Schritt 144 gerade.\nPrüfe den freien Lauf des Rads."]
         - plate: track3r-step-256
           page: 80
           hint: "moduleView secondFront"
-          text: ["With the wheel up, press the panels onto all four pins from behind.\nCheck that the wheel still turns freely.", "Med hjulet opp, trykk panelene på alle fire tappene bakfra.\nSjekk at hjulet fortsatt går fritt.", "Наденьте панели сзади на четыре штифта колесом вверх.\nУбедитесь, что колесо по-прежнему свободно вращается.", "Drücke die Seiten mit dem Rad oben von hinten auf alle vier Stifte.\nPrüfe, ob das Rad noch frei dreht."]
+          text: ["With the wheel up, press the panels onto all four pins from behind.\nCheck that the wheel still turns freely.", "Med hjulet opp, trykk panelene på alle fire tappene bakfra.\nSjekk at hjulet fortsatt går fritt.", "Наденьте панели сзади на четыре штифта колесом вверх.\nУбедитесь, что колесо по-прежнему свободно вращается.", "Drücke die Verkleidungen mit dem Rad oben von hinten auf alle vier Stifte.\nPrüfe, ob das Rad noch frei dreht."]
         - plate: track3r-step-257
           page: 81
           hint: "fromFront secondBelow"
@@ -3364,24 +3364,24 @@ track3r-hammer:
         - plate: track3r-step-258
           page: 82
           hint: "fromFront"
-          text: ["With power off, swing the hammer up, forward and back by hand.\nStop if the gears bind or the head touches a lead.", "Med strømmen av, sving hammeren opp, fram og tilbake for hånd.\nStopp hvis tannhjulene kiler seg eller hodet berører en kabel.", "Без питания проведите молот рукой вверх, вперёд и назад.\nОстановитесь при заедании шестерён или касании кабеля.", "Schwenke den Hammer stromlos von Hand hoch, vor und zurück.\nHalte an, wenn das Getriebe klemmt oder der Kopf ein Kabel berührt."]
+          text: ["With power off, swing the hammer up, forward and back by hand.\nStop if the gears bind or the head touches a cable.", "Med strømmen av, sving hammeren opp, fram og tilbake for hånd.\nStopp hvis tannhjulene kiler seg eller hodet berører en kabel.", "Без питания проведите молот рукой вверх, вперёд и назад.\nОстановитесь при заедании шестерён или касании кабеля.", "Schwenke den Hammer stromlos von Hand hoch, vor und zurück.\nHalte an, wenn das Getriebe klemmt oder der Hammerkopf ein Kabel berührt."]
         - plate: track3r-step-259
           page: 82
           hint: "fromFront"
-          text: ["Park the arm level above the motor before each run.\nKeep hands clear of the full swing.\nFacing the motor output, test A slowly 175° clockwise and back.", "Legg armen vannrett over motoren før hver kjøring.\nHold hendene unna hele svingen.\nSett mot motorakselen, test A sakte 175° med klokken og tilbake.", "Перед пуском установите рычаг горизонтально над мотором.\nНе подносите руки к траектории бойка.\nСо стороны вала медленно поверните A на 175° по часовой и обратно.", "Lege den Arm vor jedem Start waagerecht über den Motor.\nHalte die Hände aus dem gesamten Schwenkbereich.\nBlick auf die Motorwelle, A langsam 175° im Uhrzeigersinn und zurück."]
+          text: ["Park the arm level above the motor before each run.\nKeep hands clear of the full swing.\nFacing the motor output, test A slowly 175° clockwise and back.", "Legg armen vannrett over motoren før hver kjøring.\nHold hendene unna hele svingen.\nSett mot motorakselen, test A sakte 175° med klokken og tilbake.", "Перед пуском установите рычаг горизонтально над мотором.\nНе подносите руки к траектории бойка.\nГлядя на ступицу мотора, медленно поверните A на 175° по часовой стрелке и обратно.", "Lege den Arm vor jedem Start waagerecht über den Motor.\nHalte die Hände aus dem gesamten Schwenkbereich.\nBlick auf die Motorwelle, A langsam 175° im Uhrzeigersinn und zurück."]
     - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
       steps:
         - plate: track3r-step-260
           optional: 1
           hint: "fromBehind"
-          text: ["Switch off the EV3 for AA changes.\nLeave all leads and tools attached. These views hide the tools.\nLoosen the loops, including A and 3 if fitted.", "Slå av EV3 for AA-bytte.\nLa alle kabler og verktøy sitte på. Verktøyene er skjult på bildene.\nLøsne løkkene, også for A og 3 hvis de er i bruk.", "Для замены батареек AA выключите EV3.\nНе снимайте насадки и кабели. На рисунках насадки скрыты.\nОслабьте петли кабелей, в том числе A и 3, если они подключены.", "Schalte den EV3 zum AA-Wechsel aus.\nLass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.\nLockere die Schlaufen, auch an A und 3, falls belegt."]
+          text: ["Switch off the EV3 to change AA batteries.\nLeave all cables and the hammer attached. The pictures hide the hammer.\nLoosen the loops of cables A, B, C and 4.", "Slå av EV3 for å bytte AA-batterier.\nLa alle kablene og hammeren sitte på. Hammeren er skjult på bildene.\nLøsne løkkene på kabel A, B, C og 4.", "Для замены батареек AA выключите EV3.\nНе снимайте кабели и молот. На рисунках он скрыт.\nОслабьте петли кабелей A, B, C и 4.", "Schalte den EV3 zum Wechseln der AA-Batterien aus.\nLass alle Kabel und den Hammer dran. Er ist hier ausgeblendet.\nLockere die Schlaufen der Kabel A, B, C und 4."]
         - plate: track3r-step-261
           optional: 1
-          hint: "fromFront secondFront"
-          text: ["Have a helper hold the beams down. The inset shows A and 3 if fitted.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides.\nStop if any lead pulls tight.", "Be en hjelper holde bjelkene nede. Det lille bildet viser A og 3 hvis de er i bruk.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene.\nStopp hvis en kabel strammes.", "Попросите помощника прижать балки. Вставка для тех, у кого подключены A или 3.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны.\nОстановитесь, если кабель натянется.", "Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.\nHalte an, sobald ein Kabel spannt."]
+          hint: "belowFront secondAbove"
+          text: ["Have a helper hold the beams down.\nLift only the EV3 straight up about 7 cm, with cable loops to the sides. Stop if any cable pulls tight.\nThe small picture also shows a cable 3. This robot does not have one.", "Be en hjelper holde bjelkene nede.\nLøft bare EV3 rett opp ca. 7 cm med kabelløkkene ut til sidene. Stopp hvis en kabel strammes.\nDet lille bildet viser også en kabel 3. Denne roboten har ingen slik kabel.", "Попросите помощника прижать балки.\nПоднимите только EV3 на 7 см прямо вверх, отведя петли кабелей в стороны. Остановитесь, если кабель натянется.\nНа малом рисунке есть и кабель 3. У этой версии его нет.", "Lass jemanden die Balken unten halten.\nHebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.\nDas kleine Bild zeigt auch ein Kabel 3. Dieser Roboter hat keins."]
         - plate: track3r-step-262
           optional: 1
-          hint: "fromFront"
+          hint: "belowFront"
           text: ["With a helper supporting the EV3, release both lid tabs.\nReplace all six AA cells, matching the + and − marks.\nClick the lid back on from below.", "Løsne begge låsene på lokket mens hjelperen holder EV3.\nBytt alle seks AA-batteriene etter merkene + og −.\nKlikk lokket på nedenfra.", "Пока помощник держит EV3, отожмите обе защёлки крышки.\nЗамените шесть батареек AA по меткам + и −.\nЗащёлкните крышку снизу.", "Löse beide Deckellaschen, während jemand den EV3 hält.\nWechsle alle sechs AA-Batterien nach den Zeichen + und −.\nDrücke den Deckel von unten wieder fest."]
         - plate: track3r-step-263
           optional: 1

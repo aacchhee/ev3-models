@@ -1,14 +1,14 @@
-# TRACK3R · Kreisel
+# TRACK3R · Rotor
 
 [English](GUIDE-spinner.md) · [Norsk bokmål](GUIDE-spinner.nb.md) · [Русский](GUIDE-spinner.ru.md) · [Deutsch](GUIDE-spinner.de.md)
 
-[Nur Ketten](GUIDE.de.md) · [Ballschleuder](GUIDE-ball.de.md) · [Greifer](GUIDE-claw.de.md) · [Hammer](GUIDE-hammer.de.md) · [Kreisel](GUIDE-spinner.de.md)
+[Nur Ketten](GUIDE.de.md) · [Ballwerfer](GUIDE-ball.de.md) · [Greifer](GUIDE-claw.de.md) · [Hammer](GUIDE-hammer.de.md) · [Rotor](GUIDE-spinner.de.md)
 
 Der mittlere Motor dreht zwei Flügelpaare.
 
 ## 0 · Überblick
 
-![TRACK3R · Kreisel](../../studio/guides/lessons/cad-tracked/track3r-spinner-cover.png)
+![TRACK3R · Rotor](../../studio/guides/lessons/cad-tracked/track3r-spinner-cover.png)
 
 Originalentwurf von LEGO. Von Brick Studio nach dem TRACK3R-Modell von Philippe Hurbain (CC BY 2.0) und der LEGO-Anleitung neu gezeichnet, mit Teilen von LDraw.org (CC BY 2.0 und 4.0).
 
@@ -22,7 +22,9 @@ Home-Set 31313
 
 Für Mission 1 ist der Roboter in Schritt 126 fertig. Für Mission 5 baust du bis Schritt 141 weiter, mit einem Farbsensor (95650) aus dem Set.
 
-Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien.
+Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt.
+
+Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien.
 
 - [1 · Fahrgestell](#schritt-1)
 - [17 · Linke Kette](#schritt-17)
@@ -148,7 +150,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 <img src="trays/track3r-step-11.png" alt="2× 32054" width="106">
 
-*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+*Von unten und von hinten gesehen. Grüner Rahmen: derselbe Schritt von oben gesehen.*
 
 1. Drücke die roten Stifte von innen nach außen.
 
@@ -182,7 +184,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 <img src="trays/track3r-step-14.png" alt="2× 32054" width="106">
 
-*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+*Von unten und von hinten gesehen. Grüner Rahmen: derselbe Schritt von oben gesehen.*
 
 1. Drücke die roten Stifte von innen nach außen.
 
@@ -376,7 +378,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
-1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+1. Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.
 2. Halte beide losen Achsenden bis zum Balken in Schritt 33 fest.
 
 ![Schritt 32](../../studio/guides/lessons/cad-tracked/track3r-step-32.png)
@@ -590,7 +592,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
-1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+1. Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.
 2. Halte beide losen Achsenden bis zum Balken in Schritt 53 fest.
 
 ![Schritt 52](../../studio/guides/lessons/cad-tracked/track3r-step-52.png)
@@ -891,7 +893,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat.*
 
-1. Halte den Motor mit den Füßen nach oben wie in der Ansicht von unten.
+1. Schau von unten auf den Motor. Die Füße zeigen nach unten.
 2. Stecke die Achse von deiner Seite durch die mittleren Löcher.
 3. Zentriere die Achse.
 
@@ -955,7 +957,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
-1. Drehe den Motor mit den Füßen nach unten.
+1. Schau jetzt von oben auf den Motor.
 2. Setze von oben einen schwarzen Stift in jeden roten Verbinder.
 
 ![Schritt 85](../../studio/guides/lessons/cad-tracked/track3r-step-86.png)
@@ -1115,7 +1117,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat.*
 
-1. Stecke den schwarzen Stift von deiner Seite ins freie Ende.
+1. Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild links.
 2. Stecke den blauen Stift daneben mit dem runden Ende voran ein.
 
 ![Schritt 100](../../studio/guides/lessons/cad-tracked/track3r-step-101.png)
@@ -1157,7 +1159,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat.*
 
-1. Stecke den schwarzen Stift von deiner Seite ins freie Ende.
+1. Stecke den schwarzen Stift von deiner Seite ins freie Ende des hinteren Balkens, im Bild rechts.
 2. Stecke den blauen Stift daneben mit dem runden Ende voran ein.
 
 ![Schritt 104](../../studio/guides/lessons/cad-tracked/track3r-step-105.png)
@@ -1388,7 +1390,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von vorn gesehen.*
 
-1. Drehe den Rotor bei ausgeschaltetem Gerät einmal von Hand.
+1. Drehe den Rotor bei ausgeschaltetem EV3 einmal von Hand.
 2. Prüfe den Abstand der Spitzen zu Ketten und ebenem Boden.
 3. Mission 1 endet hier (AA-Wechsel in Schritt 142).
 
@@ -1501,7 +1503,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 ### Schritt 137
 
-*Von vorn gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+*Von unten und von vorn gesehen. Grüner Rahmen: derselbe Schritt von unten gesehen.*
 
 1. Drehe den Rotor, bis die schwarzen Arme waagerecht stehen.
 2. Kippe den Roboter hoch, bis du die Unterseite siehst.
@@ -1511,7 +1513,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 ### Schritt 138
 
-*Von vorn gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+*Von unten und von vorn gesehen. Grüner Rahmen: derselbe Schritt von unten gesehen.*
 
 1. Halte die Schlaufe unter dem Motor zwischen den Ketten.
 2. Schiebe die Füße unter die Vorderkante.
@@ -1546,7 +1548,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 *Von vorn gesehen.*
 
 1. Stelle den roten Schieber für das Beispielprogramm auf Kanal 1.
-2. Richte die Fernbedienung auf den hinteren Sensor.
+2. Halte die Fernbedienung hinter den Roboter, das schwarze Ende zum hinteren Sensor.
 3. Halte die Hände von den drehenden Armen fern.
 
 ![Schritt 141](../../studio/guides/lessons/cad-tracked/track3r-step-142.png)
@@ -1557,25 +1559,25 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von hinten gesehen.*
 
-1. Schalte den EV3 zum AA-Wechsel aus.
-2. Lass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.
-3. Lockere die Schlaufen, auch an A und 3, falls belegt.
+1. Schalte den EV3 zum Wechseln der AA-Batterien aus.
+2. Lass alle Kabel und den Rotor dran. Er ist hier ausgeblendet.
+3. Lockere die Schlaufen der Kabel A, B, C und 4, bei Mission 5 auch von 3.
 
 ![Schritt 142](../../studio/guides/lessons/cad-tracked/track3r-step-260.png)
 
 ### Schritt 143
 
-*Von vorn gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+*Von unten und von vorn gesehen. Grüner Rahmen: derselbe Schritt von oben gesehen.*
 
-1. Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.
-2. Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.
-3. Halte an, sobald ein Kabel spannt.
+1. Lass jemanden die Balken unten halten.
+2. Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.
+3. Kabel 3 im kleinen Bild gibt es nur bei Mission 5.
 
 ![Schritt 143](../../studio/guides/lessons/cad-tracked/track3r-step-261.png)
 
 ### Schritt 144
 
-*Von vorn gesehen.*
+*Von unten und von vorn gesehen.*
 
 1. Löse beide Deckellaschen, während jemand den EV3 hält.
 2. Wechsle alle sechs AA-Batterien nach den Zeichen + und −.

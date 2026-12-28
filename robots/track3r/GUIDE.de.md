@@ -2,7 +2,7 @@
 
 [English](GUIDE.md) · [Norsk bokmål](GUIDE.nb.md) · [Русский](GUIDE.ru.md) · [Deutsch](GUIDE.de.md)
 
-[Nur Ketten](GUIDE.de.md) · [Ballschleuder](GUIDE-ball.de.md) · [Greifer](GUIDE-claw.de.md) · [Hammer](GUIDE-hammer.de.md) · [Kreisel](GUIDE-spinner.de.md)
+[Nur Ketten](GUIDE.de.md) · [Ballwerfer](GUIDE-ball.de.md) · [Greifer](GUIDE-claw.de.md) · [Hammer](GUIDE-hammer.de.md) · [Rotor](GUIDE-spinner.de.md)
 
 Der Kettenroboter ohne Werkzeug vorne.
 
@@ -20,7 +20,9 @@ Originalentwurf von LEGO. Von Brick Studio nach dem TRACK3R-Modell von Philippe 
 
 Home-Set 31313
 
-Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien.
+Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt.
+
+Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien.
 
 - [1 · Fahrgestell](#schritt-1)
 - [17 · Linke Kette](#schritt-17)
@@ -144,7 +146,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 <img src="trays/track3r-step-11.png" alt="2× 32054" width="106">
 
-*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+*Von unten und von hinten gesehen. Grüner Rahmen: derselbe Schritt von oben gesehen.*
 
 1. Drücke die roten Stifte von innen nach außen.
 
@@ -178,7 +180,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 <img src="trays/track3r-step-14.png" alt="2× 32054" width="106">
 
-*Von hinten gesehen. Grüner Rahmen: derselbe Schritt von hinten gesehen.*
+*Von unten und von hinten gesehen. Grüner Rahmen: derselbe Schritt von oben gesehen.*
 
 1. Drücke die roten Stifte von innen nach außen.
 
@@ -372,7 +374,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
-1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+1. Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.
 2. Halte beide losen Achsenden bis zum Balken in Schritt 33 fest.
 
 ![Schritt 32](../../studio/guides/lessons/cad-tracked/track3r-step-32.png)
@@ -586,7 +588,7 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Baue diese Baugruppe separat. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
 
-1. Setze das Rad von oben ins Endloch, gelbe Buchse oben.
+1. Setze das Rad von oben ins markierte mittlere Loch des kurzen Balkens, gelbe Halbbuchse oben.
 2. Halte beide losen Achsenden bis zum Balken in Schritt 53 fest.
 
 ![Schritt 52](../../studio/guides/lessons/cad-tracked/track3r-step-52.png)
@@ -897,25 +899,25 @@ Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zw
 
 *Von hinten gesehen.*
 
-1. Schalte den EV3 zum AA-Wechsel aus.
-2. Lass alle Kabel und Werkzeuge dran. Die Werkzeuge sind hier ausgeblendet.
-3. Lockere die Schlaufen, auch an A und 3, falls belegt.
+1. Schalte den EV3 zum Wechseln der AA-Batterien aus.
+2. Lass alle Kabel stecken.
+3. Lockere die Schlaufen der Kabel B, C und 4.
 
 ![Schritt 80](../../studio/guides/lessons/cad-tracked/track3r-step-260.png)
 
 ### Schritt 81
 
-*Von vorn gesehen. Grüner Rahmen: derselbe Schritt von vorn gesehen.*
+*Von unten und von vorn gesehen. Grüner Rahmen: derselbe Schritt von oben gesehen.*
 
-1. Lass jemanden die Balken unten halten. Das Detail zeigt A und 3, falls belegt.
-2. Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten.
-3. Halte an, sobald ein Kabel spannt.
+1. Lass jemanden die Balken unten halten.
+2. Hebe nur den EV3 etwa 7 cm gerade an, mit den Kabelschlaufen an den Seiten. Halte an, sobald ein Kabel spannt.
+3. Das kleine Bild mit A und 3 gilt hier nicht. Dieser Roboter hat diese Kabel nicht.
 
 ![Schritt 81](../../studio/guides/lessons/cad-tracked/track3r-step-261.png)
 
 ### Schritt 82
 
-*Von vorn gesehen.*
+*Von unten und von vorn gesehen.*
 
 1. Löse beide Deckellaschen, während jemand den EV3 hält.
 2. Wechsle alle sechs AA-Batterien nach den Zeichen + und −.

@@ -267,15 +267,19 @@ simple-sugo: ["The author's robot needs one core set, 45544, plus a second colou
 track3r:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
+  cables:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing shows them in full colour or leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если на рисунке они яркие или их нет.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt."]
   code:
-    - ["Remote control uses the infrared beacon (72156) from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.", "Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.", "Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien."]
+    - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.", "Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.", "Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien."]
 track3r-spinner:
   base:
     - ["Home Set 31313", "Home-sett 31313", "Домашний набор 31313", "Home-Set 31313"]
   options:
     - ["Mission 1 is ready at step 126. For Mission 5, go on to step 141 and add one colour sensor (95650) from the set.", "Roboten for oppdrag 1 er ferdig i trinn 126. Til oppdrag 5 fortsetter du til trinn 141 med én fargesensor (95650) fra settet.", "Робот для миссии 1 готов на шаге 126. Для миссии 5 продолжайте до шага 141. Для этого нужен один датчик цвета (95650) из набора.", "Für Mission 1 ist der Roboter in Schritt 126 fertig. Für Mission 5 baust du bis Schritt 141 weiter, mit einem Farbsensor (95650) aus dem Set."]
+  cables:
+    - ["Coloured lines show black cables. Leave earlier cables plugged in, even where a drawing shows them in full colour or leaves them out.", "Fargede linjer viser svarte kabler. La kablene du har koblet til før, stå i, også når tegningen viser dem i full farge eller ikke viser dem.", "Цветные линии показывают чёрные кабели. Не отключайте уже подключённые кабели, даже если на рисунке они яркие или их нет.", "Farbige Linien zeigen schwarze Kabel. Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie kräftig zeigt oder weglässt."]
   code:
-    - ["Remote control uses the infrared beacon (72156) from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.", "Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.", "Für die Fernsteuerung brauchst du den Infrarotsender (72156) aus dem Set und zwei AAA-Batterien."]
+    - ["Remote control uses the infrared remote (72156), also called the beacon, from the set and two AAA batteries.", "Fjernstyring krever den infrarøde fjernkontrollen (72156) fra settet og to AAA-batterier.", "Для дистанционного управления нужны инфракрасный пульт (72156) из набора и две батарейки AAA.", "Für die Fernsteuerung brauchst du die Fernbedienung (72156, auch Infrarotsender genannt) aus dem Set und zwei AAA-Batterien."]
 simple-sugo-standard:
   base:
     - ["Core Set 45544 covers the base and flag.", "Grunnsett 45544 holder til basen og flagget.", "Базового набора 45544 хватит для основы и флага.", "Basis-Set 45544 reicht für Grundmodell und Flagge."]
