@@ -77,6 +77,7 @@ def main():
         except ValueError as exc:
             errors.append(f'{n} {label}: {exc}')
             continue
+        basic = moved
         arrows.extend(step.get('arrows', []))
         if not arrows and not any(n == k for lead in table.values() for k, _ in lead['ways']):
             errors.append(f'{n} {label}: no arrows')
@@ -85,6 +86,8 @@ def main():
         unseen = None
         split = count + len(step['refs'])
         for eye, name in zip(angles, row['pictures']):
+            count = len(frame.before)
+            moved = list(basic)
             routes = {}
             for port, lead in table.items():
                 device = lead['device']
@@ -112,6 +115,17 @@ def main():
                 lines.extend(paths)
                 tracking.extend((n, port, k) for k in range(len(paths)))
             plugs[name] = tracking
+            if 120 in order:
+                ev3 = order.index(120)
+                body = moved[ev3]
+                moved[ev3] = ["99141c01", *body[1:]]
+                _, _, (x, y, z), rot = body
+                backup = label == "battery" and name.endswith('a.png')
+                power = ["99143" if backup else "95656", 71,
+                         [x, y + (185 if label == "battery" else 90), z], rot]
+                moved.insert(ev3+1, power)
+                if ev3 < count:
+                    count += 1
             jobs.append([name, eye, moved[:count]+faded+moved[count:]+fresh, count+len(faded),
                          1200, page, arrows+lines, step.get('closeup', 0), marks,
                          bool(step.get('closeup')), len(lines), tags])
@@ -128,7 +142,7 @@ def main():
     if opts.images:
         with TemporaryDirectory() as temp:
             prepare.BUILD = Path(temp)
-            prepare.geometry({row[0] for row in parts.values()} | {'933c01'})
+            prepare.geometry({row[0] for row in parts.values()} | {'933c01','99141c01','99143','95656'})
             mesh = prepare.BUILD / 'cad.json'
             mesh.write_text(json.dumps(json.loads(mesh.read_text()) | leads.shapes))
             job = dict(mesh=str(prepare.BUILD / 'cad.json'), dest=str(out), author='LEGO',
