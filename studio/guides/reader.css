@@ -355,6 +355,15 @@ html:not(.side) #portrait .portrait>img{height:auto;min-height:8rem;max-height:v
 /* Like the step buttons, it keeps its size at any zoom, so the words stay in view above it. */
 .narrow-guide #about .stepBar{zoom:calc(1 / var(--zoom))}
 #startBuild:hover{background:#b3ffed;border-color:#8be6cf}
+/* With only short notes of ours, the original guide is the main button and stands first. The notes get a plain one. */
+#originalGuide{display:flex;align-items:center;justify-content:center;padding:.5rem .7rem;border:1px solid #8be6cf;
+  background:#8be6cf;color:#103a33;font-weight:650;text-align:center;text-decoration:none}
+#originalGuide:hover{background:#b3ffed;border-color:#8be6cf}
+.narrow-guide #originalGuide{padding:.35rem .2rem;font-size:.94rem}
+#about .stepBar:has(#originalGuide:not([hidden])){grid-template-columns:repeat(2,minmax(0,1fr))}
+#about .stepBar:has(#originalGuide:not([hidden])) #startBuild{grid-column:2;background:white;border-color:#cbd4e3;color:#413698}
+#about .stepBar:has(#originalGuide:not([hidden])) #startBuild:hover{background:#f8f7ff;border-color:#6256c7}
+#shortNotes{padding:.5rem .75rem;border-left:.3rem solid #7d8ba5;border-radius:.4rem;background:#eef2f8;font-weight:600}
 .side #about{display:grid;grid-template-columns:minmax(0,1fr) clamp(calc(16rem / var(--zoom)),34%,calc(30rem / var(--zoom)));gap:0 calc(1.4rem / var(--zoom))}
 .side #about:not(:has(.portrait)){grid-template-columns:minmax(0,1fr)}
 .side #aboutText{align-self:center;padding-top:.3rem}
@@ -602,7 +611,7 @@ html:not(.side) #drawings .lead{order:-1}
   .side #workshop>.stepBar{grid-template-columns:auto minmax(0,1fr) auto}
   .side #about .stepBar{grid-template-columns:1fr}
   .side #startBuild{grid-column:1}
-  .side .stepBar button,.side #stepNumber{min-width:2.75rem;padding:.35rem .2rem;font-size:.88rem}
+  .side .stepBar button,.side #stepNumber,.side #originalGuide{min-width:2.75rem;padding:.35rem .2rem;font-size:.88rem}
   /* The rows above the drawing stand closer, so more of it is on the first screen. */
   .side main{padding-top:.25rem}
   .side #guideNav{margin-bottom:.25rem;padding-block:.1rem}

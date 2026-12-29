@@ -272,6 +272,10 @@ module.exports = function stage(dist) {
   for (const item of items) for (const p of item.profiles) {
     if (!illustrated.includes(p.guide || item.id)) assert.equal(status[p.id],'incomplete',p.id);
   }
+  // "incomplete" says that we have only short notes. So there are no pictures of ours, and there is an original to lead to.
+  for (const item of items) for (const p of item.profiles)
+    assert.ok(status[p.id]!=='incomplete' || urls[item.id] && !illustrated.includes(p.guide || item.id),
+      'Not only short notes, or no original guide: '+p.id);
   for (const item of items) for (const p of item.profiles)
     assert.ok(!finished(p.id) || overviews[p.id] || overviews[p.guide || item.id],'Write an overview for '+p.id);
   for (const item of items)

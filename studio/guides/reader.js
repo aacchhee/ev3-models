@@ -129,6 +129,8 @@ const markOf=id=>t(colourOf(id));
 // The four marks, best first.
 const COLOURS=['green','yellow','red','white'];
 const rank=id=>-COLOURS.indexOf(colourOf(id));
+// A version with only short notes of ours is built from the original guide.
+const onlyNotes=()=>status[version]==='incomplete';
 function versionMark(id,withText=false) {
   const mark=node('span',withText ? markOf(id) : '');
   mark.className='mark';
@@ -520,6 +522,7 @@ function printSheet() {
       warning.className='warning';
       words.append(warning);
     }
+    if (!el('shortNotes').hidden) words.append(paper(el('shortNotes')));
     if (!el('abilities').hidden) words.append(box('',...paper(el('abilities')).children));
     if (!el('needs').hidden) {
       const needs=paper(el('needs'));
@@ -737,7 +740,7 @@ function showCourse() {
   select.parentElement.hidden=route.length<2;
   // Module drawings carry their number in the complete build. Keep local progress too.
   const numbers=route.map((r,i)=>info?.own ? Number(r.step.dataset.step) : i+1);
-  options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+numbers[i]+
+  options('stepNumber',route.map((r,i)=>[String(i),t(onlyNotes() ? 'note' : 'step')+' '+numbers[i]+
     (i>=built ? ' · '+(i+1-built)+'/'+service : (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+built)]));
   numbers.forEach((n,i)=>select.options[i].dataset.number=n);
   select.dataset.built=built;
@@ -756,8 +759,14 @@ function showCourse() {
     start.setAttribute('aria-current','step');
     revealChapter();
     const at=progress.get(section) || 0, first=el('startBuild');
-    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t('startBuild');
+    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t(onlyNotes() ? 'showNotes' : 'startBuild');
     first.onclick=()=>choose(at,true);
+    // With only short notes of ours, the original guide is the first and main button.
+    const original=el('originalGuide'), source=onlyNotes() && guides.get(sourceId());
+    original.hidden=!source;
+    original.textContent=t('openOriginal');
+    if (source) original.href=source;
+    else original.removeAttribute('href');
     scrollTo(0,0);
   }
   function choose(position,focus=false,move=false) {
@@ -948,11 +957,14 @@ function about(steps) {
   const old=el('portrait').querySelector('img');
   if (old?.src.startsWith('blob:')) URL.revokeObjectURL(old.src);
   el('portrait').replaceChildren(...(hasPictures(shown) ? [cataloguePicture(shown,whole && version)] : []));
-  const facts=[whole && levels[guide] && t('level-'+levels[guide].level), t('steps').replace('#',steps), kitLabel(version)].filter(Boolean);
+  const count=t(onlyNotes() ? 'notes' : 'steps').replace('#',steps);
+  const facts=[whole && levels[guide] && t('level-'+levels[guide].level), count, kitLabel(version)].filter(Boolean);
   const unchecked=colourOf(version)==='red';
   el('facts').replaceChildren(node('span',facts.join(' · ')),...unchecked ? [] : [versionMark(version,true)]);
   el('unchecked').hidden=!unchecked;
   el('unchecked').textContent=t('unchecked');
+  el('shortNotes').hidden=!onlyNotes();
+  el('shortNotes').textContent=onlyNotes() ? reasons[status[version]].text[locale] : '';
   const rows=whole && (overviews[version] || overviews[guide]) || [];
   el('abilities').hidden=!rows.length;
   el('abilitiesTitle').textContent=t('abilities');
@@ -1282,9 +1294,10 @@ function openReport(kind) {
   el('closeReport').setAttribute('aria-label',t('close'));
   const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
   el('reportStep').hidden=kind!=='problem' || !steps.options.length;
-  el('reportStep').querySelector('span').textContent=t('step');
   // A report from the overview is about the overview, unless a step is chosen.
   const overview=!el('about').hidden;
+  const word=t(onlyNotes() ? 'note' : 'step');
+  el('reportStep').querySelector('span').textContent=word;
   step.replaceChildren(new Option(t('about'),'',false,overview),...Array.from(steps.options,({dataset:{number}},i)=>
     new Option(number,number,false,!overview && i===steps.selectedIndex)));
   el('reportTicks').replaceChildren(...ticks[kind].filter(key=>!displayOnly() || !powered.includes(key)).map(key=>{
@@ -1298,7 +1311,7 @@ function openReport(kind) {
   const fill=()=>{
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
     const at=el('reportStep').hidden ? '' : step.value ? ' · step '+step.value : ' · overview';
-    const body=['**'+name+'**'+(at&&' · '+(step.value ? t('step')+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
+    const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
@@ -1535,7 +1548,7 @@ el('focus').onclick=()=>{
 el('jump').oninput=()=>turn(Number(el('jump').value));
 el('back').hidden=!embedded;
 el('back').onclick=()=>parent.postMessage({guide:'close'},'*');
-if (args.has('native')) el('link').onclick=e=>{
+if (args.has('native')) for (const id of ['link','originalGuide']) el(id).onclick=e=>{
   e.preventDefault();
   parent.postMessage({guide:'source',id:sourceId()},'*');
 };
