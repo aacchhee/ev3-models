@@ -638,6 +638,13 @@ html:not(.side) #drawings .lead{order:-1}
 @media(min-width:581px) and (orientation:portrait){
   html:not(.wide) #drawings .lead.drawing.sheetPreview>img{height:var(--lead)}
 }
+/* The author's slides are 4 wide and 3 high. Where drawings of ours take turns with them, pages and drawings are as high
+   as a slide where that is less than --lead, as on an upright tablet or a zoomed computer. So the box keeps its size and
+   the words stay as high up as under a slide. */
+@media(min-width:581px) and (min-height:30rem){
+  .slides #drawings .lead{container-type:inline-size}
+  html:root .slides #drawings .lead>img{height:min(var(--lead),75cqw)}
+}
 /* A missing picture. */
 .missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}
 
