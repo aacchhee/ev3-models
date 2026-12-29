@@ -3,6 +3,7 @@
 # under the same + extras filter. Reserve two for substantial use of two sets.
 # more = larger combinations, NXT or special parts. See needs.yml for the actual list.
 bobb3e: home
+kraz3: home
 color-sorter: core
 compact-bot: core-plus
 cor3: core

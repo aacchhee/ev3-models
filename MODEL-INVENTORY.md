@@ -50,7 +50,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | [LDraw](cad/classroom/geometry/models/homi3/model.ldr) |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
-| [KRAZ3](robots/kraz3) | Original guide only | [LDraw](cad/kraz3/geometry/models/kraz3/model.ldr) |
+| [KRAZ3](robots/kraz3) | Illustrated | [LDraw](cad/bonus/geometry/models/kraz3/model.ldr) |
 | [Locking Frame Carrier](robots/locking-frame-carrier) | Work in progress | [LDraw](cad/vehicles/geometry/models/fll-975/model.ldr) |
 | [Long Frame](robots/long-frame) | Work in progress | [LDraw](cad/chassis/geometry/models/fll-406/model.ldr) |
 | [Low Tower Crane](robots/low-tower-crane) | Work in progress | [LDraw](cad/machines/geometry/models/fll-576/model.ldr) |

@@ -617,7 +617,7 @@ robots:
     summary: ["This rolling robot can follow a stripe and watch for obstacles ahead.","Denne roboten kan følge en stripe og se etter hindringer foran seg.","Этот робот едет по полосе и замечает преграды впереди.","Dieser Roboter folgt einem Streifen und achtet auf Hindernisse."]
     projects: ["line","freeze","warehouse"]
   - models: ["kraz3"]
-    summary: ["A playful tracked robot can wag and react to colours and touch.","En leken belterobot kan logre og reagere på farger og berøring.","Игривый гусеничный робот виляет хвостом, реагирует на цвета и касания.","Dieser verspielte Kettenroboter kann wedeln und auf Farben und Berührungen reagieren."]
+    summary: ["KRAZ3 nods and reacts to colours and touch.","KRAZ3 nikker og reagerer på farger og berøring.","KRAZ3 качает головой, реагирует на цвета и касания.","KRAZ3 nickt und reagiert auf Farben und Berührungen."]
     projects: ["pet","ir","dance"]
   - models: ["mr-b3am"]
     summary: ["A motor feeds a beam past a sensor to estimate its length.","En motor mater en bjelke forbi en sensor for å anslå lengden.","Мотор протягивает балку мимо датчика для оценки длины.","Ein Motor führt einen Balken am Sensor vorbei, um seine Länge zu schätzen."]

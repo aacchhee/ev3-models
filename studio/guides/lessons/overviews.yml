@@ -39,6 +39,11 @@ bobb3e:
   - ["Linked arms keep the forks almost level on the way up.","Doble armer holder gaflene nesten vannrette på vei opp.","Двойные рычаги держат вилы почти ровно при подъёме.","Doppelte Arme halten die Gabel beim Heben fast waagerecht."]
   - ["Rubber tracks let it turn on the spot.","Gummibelter lar den snu på stedet.","На резиновых гусеницах он разворачивается на месте.","Auf Gummiketten dreht er auf der Stelle."]
   - ["The infrared sensor on top listens to the remote control.","Den infrarøde sensoren på toppen følger fjernkontrollen.","ИК-датчик наверху принимает команды пульта.","Der Infrarotsensor oben hört auf die Fernbedienung."]
+kraz3:
+  - ["Two large motors drive the tracks so KRAZ3 can turn on the spot.", "To store motorer driver beltene så KRAZ3 kan snu på stedet.", "Два больших мотора приводят в движение гусеницы, и KRAZ3 разворачивается на месте.", "Zwei große Motoren treiben die Ketten an, damit sich KRAZ3 auf der Stelle drehen kann."]
+  - ["The medium motor makes the head nod and the hands wave in turn.", "Den mellomstore motoren får hodet til å nikke og hendene til å vinke etter tur.", "Средний мотор заставляет голову кивать, а руки махать по очереди.", "Der mittlere Motor lässt den Kopf nicken und die Hände abwechselnd winken."]
+  - ["A touch sensor in one hand feels a high five.", "En trykksensor i den ene hånden merker når du gir roboten en high five.", "Датчик касания в ладони чувствует, когда вы даёте роботу пять.", "Ein Berührungssensor in einer Hand spürt, wenn du einschlägst."]
+  - ["The colour sensor between the tracks reads the floor.", "Fargesensoren mellom beltene leser av fargen på gulvet.", "Датчик цвета между гусеницами определяет цвет пола.", "Der Farbsensor zwischen den Ketten erkennt die Farbe des Bodens."]
 robodoz3r:
   - ["A motor lifts the big blade and lowers it to the floor.","En motor løfter det store skjæret og senker det mot gulvet.","Мотор поднимает большой отвал и опускает его к полу.","Ein Motor hebt das große Schild und senkt es auf den Boden."]
   - ["Tracks and gear wheels give it a real bulldozer look.","Belter og tannhjul får den til å ligne en ekte bulldoser.","С гусеницами и большими шестернями он похож на настоящий бульдозер.","Mit Ketten und Zahnrädern sieht er aus wie eine echte Planierraupe."]
