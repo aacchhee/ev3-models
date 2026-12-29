@@ -160,6 +160,9 @@ def pegs(design):
 
 
 PLACED = 0  # The first rows of a step are parts from earlier steps.
+# Here a hole or a pin end would cover an arrowhead, so the plan places the arrows in the open gaps.
+OPEN_GAPS = {'fit-1', 'fit-268'}
+PLANNED = False
 
 
 def joints(library, rows, loose=pull.joints):
@@ -215,7 +218,8 @@ def pulled(library, rows, moves, shifted=pull.pull):
             point = np.array(rows[-1][2])
             direction = np.reshape(rows[-1][3], (3, 3))[:, 0]
             return rows, [[(point - 14*direction).tolist(), point.tolist()]]
-        return shifted(library, rows, moves)
+        moved, arrows = shifted(library, rows, moves)
+        return moved, [] if PLANNED else arrows
     finally:
         pull.joints = joints
 
@@ -269,10 +273,11 @@ def plate(index, temp):
 
 
 def assembly_step(index, temp):
-    global PLACED
+    global PLACED, PLANNED
     frame = frames[index-1]
     PLACED = len(frame.before)
     step = frame.step
+    PLANNED = step['id'] in OPEN_GAPS
     if step.get('routes'):
         return wiring(step)
     if step['id'] == 'fit-152':
