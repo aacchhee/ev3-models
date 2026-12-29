@@ -360,6 +360,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 23a](steps/ev3meg-23a.png)
 
+![EV3MEG · 23b](steps/ev3meg-23b.png)
+
 ## 24 / 156
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=23) · 1 × `32123a:14` · 1 × `44309:0` · 1 × `55013:72` · 1 × `56145:0`
@@ -391,6 +393,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 ![EV3MEG · 25](steps/ev3meg-25.png)
 
 ![EV3MEG · 25a](steps/ev3meg-25a.png)
+
+![EV3MEG · 25b](steps/ev3meg-25b.png)
 
 ## 26 / 156
 
@@ -864,6 +868,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 56](steps/ev3meg-56.png)
 
+![EV3MEG · 56a](steps/ev3meg-56a.png)
+
 ## 57 / 156
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=46) · 1 × `32009:0` · 1 × `6558:1` · 1 × `87083:72`
@@ -877,8 +883,6 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 **DE** · Baue die hintere Stütze spiegelbildlich auf dem Tisch. Schiebe die 4L-Achse mit Anschlag durch das dritte Loch von unten. Stecke von der Gegenseite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 2.
 
 ![EV3MEG · 57](steps/ev3meg-57.png)
-
-![EV3MEG · 57a](steps/ev3meg-57a.png)
 
 ## 58 / 156
 
@@ -987,6 +991,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 ![EV3MEG · 64](steps/ev3meg-64.png)
 
 ![EV3MEG · 64a](steps/ev3meg-64a.png)
+
+![EV3MEG · 64b](steps/ev3meg-64b.png)
 
 ## 65 / 156
 
@@ -1140,6 +1146,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 74a](steps/ev3meg-74a.png)
 
+![EV3MEG · 74b](steps/ev3meg-74b.png)
+
 ## 75 / 156
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=62) · 1 × `32525:4` · 4 × `6558:1`
@@ -1264,8 +1272,6 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 82a](steps/ev3meg-82a.png)
 
-![EV3MEG · 82b](steps/ev3meg-82b.png)
-
 ## 83 / 156
 
 [PDF 65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=65) · 2 × `60483:0`
@@ -1361,6 +1367,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 ![EV3MEG · 88b](steps/ev3meg-88b.png)
 
 ![EV3MEG · 88c](steps/ev3meg-88c.png)
+
+![EV3MEG · 88d](steps/ev3meg-88d.png)
 
 ## 89 / 156
 
@@ -1618,8 +1626,6 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 105](steps/ev3meg-105.png)
 
-![EV3MEG · 105a](steps/ev3meg-105a.png)
-
 ## 106 / 156
 
 [PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=80)
@@ -1635,6 +1641,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 ![EV3MEG · 106](steps/ev3meg-106.png)
 
 ![EV3MEG · 106a](steps/ev3meg-106a.png)
+
+![EV3MEG · 106b](steps/ev3meg-106b.png)
 
 ## 107 / 156
 

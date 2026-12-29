@@ -226,7 +226,7 @@
     "Schau den Rahmen von hinten an.\nStelle den Motor senkrecht, Buchse nach oben, Zahnrad nach außen.\nDrücke ihn von innen auf die zwei roten und zwei schwarzen Stifte der hinteren Stütze."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -246,7 +246,7 @@
     "Schiebe die Achse von außen durch das freie Loch 14 des 15L-Trägers und durch die rote Motornabe.\nDrehe die Nabe etwas, bis die Achse hineingleitet."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -542,7 +542,8 @@
     "Снаружи проденьте ось через балку 9L, мотор и красный блок в свободную половину красного соединителя.\nМалая шестерня зацепляется с большой над ней.\nПоверните одну большую шестерню рукой, другая должна вращаться вместе с ней.",
     "Schiebe die Achse von außen durch den 9L-Träger, den Motor und den roten Block in die freie Hälfte des roten Verbinders.\nDas kleine Zahnrad greift in das große darüber.\nDrehe ein großes Zahnrad von Hand, das andere muss mitlaufen."
    ],
-   "parts": ""
+   "parts": "",
+   "detail": 1
   },
   {
    "text": [
@@ -551,8 +552,7 @@
     "На столе соберите заднюю стойку зеркально первой.\nВставьте ось 4L с упором в третье отверстие снизу.\nС другой стороны вставьте длинный синий штифт во второе отверстие коротким концом вперёд.",
     "Baue die hintere Stütze spiegelbildlich auf dem Tisch.\nSchiebe die 4L-Achse mit Anschlag durch das dritte Loch von unten.\nStecke von der Gegenseite einen langen blauen Stift mit dem kurzen Ende zuerst in Loch 2."
    ],
-   "parts": "32009-0:1 6558-1:1 87083-72:1",
-   "detail": 1
+   "parts": "32009-0:1 6558-1:1 87083-72:1"
   },
   {
    "text": [
@@ -620,7 +620,7 @@
     "Drücke die Stütze von außen an den zweiten Motor.\nDie zwei roten Stifte gehen durch den Motor in den grauen Rahmen, die zwei schwarzen in den 9L-Träger.\nDie Achse des Zahnrads kommt in das zweite Loch vom oberen Ende."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -716,7 +716,7 @@
     "Schiebe die Achse von außen durch das freie Loch 14 des 15L-Trägers und durch die rote Motornabe.\nDrehe die Nabe etwas, bis die Achse hineingleitet."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [
@@ -794,7 +794,7 @@
     "Lege den mittleren Motor auf den Tisch, die zwei Laschen nach oben.\nSetze einen langen roten Block dazwischen.\nSchiebe zwei graue 3L-Achsen durch die Laschen und die Endlöcher des Blocks, auf beiden Seiten steht gleich viel heraus."
    ],
    "parts": "32184-4:1 4519-71:2 99455-15:1",
-   "detail": 2
+   "detail": 1
   },
   {
    "text": [
@@ -851,7 +851,7 @@
     "Drehe die Rückseite des Roboters zu dir.\nSenke den Motor zwischen die zwei großen Motoren, rote Nabe nach unten.\nDie Nabe kommt auf die 7L-Achse, die zwei langen blauen Stifte des Getriebes in die runden Löcher daneben."
    ],
    "parts": "",
-   "detail": 3
+   "detail": 4
   },
   {
    "text": [
@@ -1011,8 +1011,7 @@
     "Соберите вторую стойку зеркально первой.\nНа внутренний конец её оси 3L наденьте до середины длинный красный соединитель.\nСнизу вставьте в среднее отверстие соединителя чёрный штифт.",
     "Baue die zweite Stütze spiegelbildlich zur ersten.\nSchiebe einen langen roten Verbinder halb auf das innere Ende ihrer 3L-Achse.\nStecke von unten einen schwarzen Stift in das mittlere Loch des Verbinders."
    ],
-   "parts": "2780-0:2 32013-4:1 32034-4:1 32271-0:1 43093-1:1 4519-71:1 6558-1:1",
-   "detail": 1
+   "parts": "2780-0:2 32013-4:1 32034-4:1 32271-0:1 43093-1:1 4519-71:1 6558-1:1"
   },
   {
    "text": [
@@ -1022,7 +1021,7 @@
     "Drücke die Stütze an den vorderen Halsträger, in die zwei Löcher hinter dem Knick.\nDer rote Verbinder nimmt dabei die Achse der ersten Stütze auf."
    ],
    "parts": "",
-   "detail": 1
+   "detail": 2
   },
   {
    "text": [

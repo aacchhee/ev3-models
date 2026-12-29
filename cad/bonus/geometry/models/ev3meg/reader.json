@@ -480,7 +480,8 @@
    "parts": {},
    "pictures": [
     "steps/ev3meg-23.png",
-    "steps/ev3meg-23a.png"
+    "steps/ev3meg-23a.png",
+    "steps/ev3meg-23b.png"
    ]
   },
   {
@@ -519,7 +520,8 @@
    "parts": {},
    "pictures": [
     "steps/ev3meg-25.png",
-    "steps/ev3meg-25a.png"
+    "steps/ev3meg-25a.png",
+    "steps/ev3meg-25b.png"
    ]
   },
   {
@@ -1105,7 +1107,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/ev3meg-56.png"
+    "steps/ev3meg-56.png",
+    "steps/ev3meg-56a.png"
    ]
   },
   {
@@ -1125,8 +1128,7 @@
     "87083-72": 1
    },
    "pictures": [
-    "steps/ev3meg-57.png",
-    "steps/ev3meg-57a.png"
+    "steps/ev3meg-57.png"
    ]
   },
   {
@@ -1261,7 +1263,8 @@
    "parts": {},
    "pictures": [
     "steps/ev3meg-64.png",
-    "steps/ev3meg-64a.png"
+    "steps/ev3meg-64a.png",
+    "steps/ev3meg-64b.png"
    ]
   },
   {
@@ -1457,7 +1460,8 @@
    "parts": {},
    "pictures": [
     "steps/ev3meg-74.png",
-    "steps/ev3meg-74a.png"
+    "steps/ev3meg-74a.png",
+    "steps/ev3meg-74b.png"
    ]
   },
   {
@@ -1611,8 +1615,7 @@
    },
    "pictures": [
     "steps/ev3meg-82.png",
-    "steps/ev3meg-82a.png",
-    "steps/ev3meg-82b.png"
+    "steps/ev3meg-82a.png"
    ]
   },
   {
@@ -1727,7 +1730,8 @@
     "steps/ev3meg-88.png",
     "steps/ev3meg-88a.png",
     "steps/ev3meg-88b.png",
-    "steps/ev3meg-88c.png"
+    "steps/ev3meg-88c.png",
+    "steps/ev3meg-88d.png"
    ]
   },
   {
@@ -2058,8 +2062,7 @@
     "6558-1": 1
    },
    "pictures": [
-    "steps/ev3meg-105.png",
-    "steps/ev3meg-105a.png"
+    "steps/ev3meg-105.png"
    ]
   },
   {
@@ -2076,7 +2079,8 @@
    "parts": {},
    "pictures": [
     "steps/ev3meg-106.png",
-    "steps/ev3meg-106a.png"
+    "steps/ev3meg-106a.png",
+    "steps/ev3meg-106b.png"
    ]
   },
   {
