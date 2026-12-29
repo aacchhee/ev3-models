@@ -1410,27 +1410,29 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=70)
 
-**EN** · The tray blocks a straight push. Lean the guide towards the gears. Start the red pin in hole 9 of the 13L beam.
+**EN** · Move the tray tip half a hole away from the wheels. Lean the guide towards the gears. Slide the red pin nearly one hole into the 13L beam, in hole 9 from the top.
 
-**NB** · Rampen er i veien for å skyve rett inn. Len føringen mot tannhjulene. Start den røde pinnen i hull 9 i 13L-bjelken.
+**NB** · Flytt enden av rampen et halvt hull bort fra hjulene. Len føringen mot tannhjulene. Skyv den røde pinnen nesten ett hull inn i hull 9 fra toppen av 13L-bjelken.
 
-**RU** · Надеть прямо мешает лоток. Наклоните направляющую к шестерням. Вставьте кончик красного штифта в отверстие 9 балки 13L.
+**RU** · Отведите край лотка от колёс на полшага между отверстиями. Наклоните направляющую к шестерням. Вставьте красный штифт почти на толщину балки в девятое сверху отверстие балки 13L.
 
-**DE** · Die Rutsche ist einem geraden Schieben im Weg. Neige die Führung zu den Zahnrädern. Setze den roten Stift in Loch 9 des 13L-Trägers an.
+**DE** · Bewege das Ende der Rutsche ein halbes Loch von den Rädern weg. Neige die Führung zu den Zahnrädern. Schiebe den roten Stift fast eine Lochbreite in das neunte Loch von oben am 13L-Träger.
 
 ![MR. B3AM (MR-B3AM) · 96](steps/mr-b3am-96.png)
+
+![MR. B3AM (MR-B3AM) · 96a](steps/mr-b3am-96a.png)
 
 ## 97 / 131
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=70)
 
-**EN** · Turn the guide upright. Press the two black pins into the grey frame.
+**EN** · Keep the tray tilted and turn the guide upright around the red pin. Press the two black pins into the grey frame. Let the tray swing back as the pins slide in.
 
-**NB** · Vri føringen opp så den står rett. Trykk de to svarte pinnene inn i den grå rammen.
+**NB** · Hold rampen på skrå og drei føringen opp rundt den røde pinnen. Trykk begge svarte pinner inn i den grå rammen. La rampen svinge tilbake mens pinnene glir inn.
 
-**RU** · Поверните направляющую вертикально. Вставьте два чёрных штифта в серую раму.
+**RU** · Удерживая лоток под наклоном, поверните направляющую вокруг красного штифта до вертикали. Вдавите два чёрных штифта в серую раму. По мере их ввода дайте лотку вернуться на место.
 
-**DE** · Drehe die Führung aufrecht. Drücke die beiden schwarzen Stifte in den grauen Rahmen.
+**DE** · Halte die Rutsche geneigt und drehe die Führung um den roten Stift in die Senkrechte. Drücke die beiden schwarzen Stifte in den grauen Rahmen. Lass die Rutsche dabei zurückschwenken.
 
 ![MR. B3AM (MR-B3AM) · 97](steps/mr-b3am-97.png)
 

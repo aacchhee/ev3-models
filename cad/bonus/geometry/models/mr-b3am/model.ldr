@@ -68,59 +68,59 @@
 0 STEP
 0 // 8 | PDF 8-8 | Turn the wall around. Push four 8L axles with stop through it: two through the red blocks, two through the long frame straight below. The stops touch the wall.
 0 !BRICKSTUDIO ID 25
-1 72 -25 -80 -60 1 0 0 0 1 0 0 0 1 55013.dat
+1 72 -25 -80 -60 1 0 0 0 0.9961947 -0.08715574 0 0.08715574 0.9961947 55013.dat
 0 !BRICKSTUDIO ID 26
-1 72 -25 -80 60 1 0 0 0 1 0 0 0 1 55013.dat
+1 72 -25 -80 60 1 0 0 0 0.9961947 -0.08715574 0 0.08715574 0.9961947 55013.dat
 0 !BRICKSTUDIO ID 27
-1 72 -25 -200 -60 1 0 0 0 1 0 0 0 1 55013.dat
+1 72 -25 -200 -60 1 0 0 0 0.9961947 -0.08715574 0 0.08715574 0.9961947 55013.dat
 0 !BRICKSTUDIO ID 28
-1 72 -25 -200 60 1 0 0 0 1 0 0 0 1 55013.dat
+1 72 -25 -200 60 1 0 0 0 0.9961947 -0.08715574 0 0.08715574 0.9961947 55013.dat
 0 STEP
 0 // 9 | PDF 8-8 | Turn the wall back. Slide a yellow half bush onto each axle, up to the wall.
 0 !BRICKSTUDIO ID 29
-1 14 25 -80 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 25 -80 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 !BRICKSTUDIO ID 30
-1 14 25 -80 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 25 -80 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 !BRICKSTUDIO ID 31
-1 14 25 -200 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 25 -200 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 !BRICKSTUDIO ID 32
-1 14 25 -200 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 25 -200 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 STEP
 0 // 10 | PDF 9-9 | Pull a tyre onto each of the four rims. Slide a wheel onto each axle, up to the half bush. The open side of the rim faces away from the wall.
 0 !BRICKSTUDIO ID 33
-1 0 0 -80 -60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 0 -80 -60 0 0 -1 -0.08715574 0.9961947 0 0.9961947 0.08715574 0 56145.dat
 0 !BRICKSTUDIO ID 34
-1 0 0 -80 -60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 0 -80 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 44309.dat
 0 !BRICKSTUDIO ID 35
-1 0 0 -80 60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 0 -80 60 0 0 -1 -0.08715574 0.9961947 0 0.9961947 0.08715574 0 56145.dat
 0 !BRICKSTUDIO ID 36
-1 0 0 -80 60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 0 -80 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 44309.dat
 0 !BRICKSTUDIO ID 37
-1 0 0 -200 -60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 0 -200 -60 0 0 -1 -0.08715574 0.9961947 0 0.9961947 0.08715574 0 56145.dat
 0 !BRICKSTUDIO ID 38
-1 0 0 -200 -60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 0 -200 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 44309.dat
 0 !BRICKSTUDIO ID 39
-1 0 0 -200 60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 0 -200 60 0 0 -1 -0.08715574 0.9961947 0 0.9961947 0.08715574 0 56145.dat
 0 !BRICKSTUDIO ID 40
-1 0 0 -200 60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 0 -200 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 44309.dat
 0 STEP
 0 // 11 | PDF 10-10 | Slide a red bush and then a yellow half bush onto each axle, up to the wheel. All four wheels must turn easily.
 0 !BRICKSTUDIO ID 41
-1 4 -10 -80 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -10 -80 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 3713.dat
 0 !BRICKSTUDIO ID 42
-1 14 -25 -80 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -25 -80 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 !BRICKSTUDIO ID 43
-1 4 -10 -80 60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -10 -80 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 3713.dat
 0 !BRICKSTUDIO ID 44
-1 14 -25 -80 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -25 -80 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 !BRICKSTUDIO ID 45
-1 4 -10 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -10 -200 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 3713.dat
 0 !BRICKSTUDIO ID 46
-1 14 -25 -200 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -25 -200 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 !BRICKSTUDIO ID 47
-1 4 -10 -200 60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -10 -200 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 3713.dat
 0 !BRICKSTUDIO ID 48
-1 14 -25 -200 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -25 -200 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32123b.dat
 0 STEP
 0 // 12 | PDF 11-11 | Build the second wall on the table. Push three long blue pins into the second long grey frame, into the three holes between the posts, short end first.
 0 !BRICKSTUDIO ID 49
@@ -180,13 +180,13 @@
 0 STEP
 0 // 18 | PDF 17-17 | Press a black gear with 36 teeth onto each axle, up to the red beam. Turn the wheels by hand, nothing may rub.
 0 !BRICKSTUDIO ID 71
-1 0 -80 -80 -60 0 0 1 0 1 0 -1 0 0 32498.dat
+1 0 -80 -80 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32498.dat
 0 !BRICKSTUDIO ID 72
-1 0 -80 -80 60 0 0 1 0 1 0 -1 0 0 32498.dat
+1 0 -80 -80 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32498.dat
 0 !BRICKSTUDIO ID 73
-1 0 -80 -200 -60 0 0 1 0 1 0 -1 0 0 32498.dat
+1 0 -80 -200 -60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32498.dat
 0 !BRICKSTUDIO ID 74
-1 0 -80 -200 60 0 0 1 0 1 0 -1 0 0 32498.dat
+1 0 -80 -200 60 0 0 1 0.08715574 0.9961947 0 -0.9961947 0.08715574 0 32498.dat
 0 STEP
 0 // 19 | PDF 18-18 | Take a 15L beam. Push black pins into holes 5 and 9 from below, counted from one end.
 0 !BRICKSTUDIO ID 75
@@ -762,9 +762,9 @@
 0 !BRICKSTUDIO ID 284
 1 0 -20 -140 -100 0 1 0 1 0 0 0 0 -1 60483.dat
 0 STEP
-0 // 96 | PDF 70-70 | The tray blocks a straight push. Lean the guide towards the gears. Start the red pin in hole 9 of the 13L beam.
+0 // 96 | PDF 70-70 | Move the tray tip half a hole away from the wheels. Lean the guide towards the gears. Slide the red pin nearly one hole into the 13L beam, in hole 9 from the top.
 0 STEP
-0 // 97 | PDF 70-70 | Turn the guide upright. Press the two black pins into the grey frame.
+0 // 97 | PDF 70-70 | Keep the tray tilted and turn the guide upright around the red pin. Press the two black pins into the grey frame. Let the tray swing back as the pins slide in.
 0 STEP
 0 // 98 | PDF 71-71 | Build the other guide as a mirror image. The 3L axle and the tan 4L axle go into the grey connector as before, the tan one with its short ribbed end first.
 0 !BRICKSTUDIO ID 285

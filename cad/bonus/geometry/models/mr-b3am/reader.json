@@ -1819,10 +1819,10 @@
   },
   {
    "text": [
-    "The tray blocks a straight push. Lean the guide towards the gears. Start the red pin in hole 9 of the 13L beam.",
-    "Rampen er i veien for å skyve rett inn. Len føringen mot tannhjulene. Start den røde pinnen i hull 9 i 13L-bjelken.",
-    "Надеть прямо мешает лоток. Наклоните направляющую к шестерням. Вставьте кончик красного штифта в отверстие 9 балки 13L.",
-    "Die Rutsche ist einem geraden Schieben im Weg. Neige die Führung zu den Zahnrädern. Setze den roten Stift in Loch 9 des 13L-Trägers an."
+    "Move the tray tip half a hole away from the wheels. Lean the guide towards the gears. Slide the red pin nearly one hole into the 13L beam, in hole 9 from the top.",
+    "Flytt enden av rampen et halvt hull bort fra hjulene. Len føringen mot tannhjulene. Skyv den røde pinnen nesten ett hull inn i hull 9 fra toppen av 13L-bjelken.",
+    "Отведите край лотка от колёс на полшага между отверстиями. Наклоните направляющую к шестерням. Вставьте красный штифт почти на толщину балки в девятое сверху отверстие балки 13L.",
+    "Bewege das Ende der Rutsche ein halbes Loch von den Rädern weg. Neige die Führung zu den Zahnrädern. Schiebe den roten Stift fast eine Lochbreite in das neunte Loch von oben am 13L-Träger."
    ],
    "pages": [
     70,
@@ -1830,15 +1830,16 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/mr-b3am-96.png"
+    "steps/mr-b3am-96.png",
+    "steps/mr-b3am-96a.png"
    ]
   },
   {
    "text": [
-    "Turn the guide upright. Press the two black pins into the grey frame.",
-    "Vri føringen opp så den står rett. Trykk de to svarte pinnene inn i den grå rammen.",
-    "Поверните направляющую вертикально. Вставьте два чёрных штифта в серую раму.",
-    "Drehe die Führung aufrecht. Drücke die beiden schwarzen Stifte in den grauen Rahmen."
+    "Keep the tray tilted and turn the guide upright around the red pin. Press the two black pins into the grey frame. Let the tray swing back as the pins slide in.",
+    "Hold rampen på skrå og drei føringen opp rundt den røde pinnen. Trykk begge svarte pinner inn i den grå rammen. La rampen svinge tilbake mens pinnene glir inn.",
+    "Удерживая лоток под наклоном, поверните направляющую вокруг красного штифта до вертикали. Вдавите два чёрных штифта в серую раму. По мере их ввода дайте лотку вернуться на место.",
+    "Halte die Rutsche geneigt und drehe die Führung um den roten Stift in die Senkrechte. Drücke die beiden schwarzen Stifte in den grauen Rahmen. Lass die Rutsche dabei zurückschwenken."
    ],
    "pages": [
     70,
