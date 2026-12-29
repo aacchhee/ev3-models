@@ -1302,16 +1302,23 @@ const ticks={builtIt:['builtHolds','builtSame','builtMoves','builtRuns'],
 // A display model is never powered, as its own steps say, so its report asks only about building.
 const powered=['builtMoves','builtRuns'];
 const displayOnly=()=>!!courses.get(guide)?.querySelector('[data-hint~="quadStatic"]');
+// What the reader wrote stays here until it has arrived, also when the form is closed meanwhile. Every kind of
+// report on every guide has its own place, so an answer never reaches another report.
+const unsent=new Map();
+let openKey;
+const newId=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>n.toString(16).padStart(2,'0')).join('');
 function openReport(kind) {
+  const key=openKey=[kind,version,section].join(' '), kept=unsent.get(key) || {};
   const name=el('title').textContent;
   el('reportTitle').textContent=t(kind)+' · '+name;
   el('reportHelp').textContent=t(REPORTS ? 'reportAccount' : 'reportHelp');
   el('reportDirect').hidden=!REPORTS;
   el('reportDirect').querySelector('label').textContent=t('reportNote');
-  el('reportNote').value='';
+  el('reportNote').value=kept.note || '';
   el('reportPublic').textContent=t('reportPublic');
   el('reportSend').textContent=t('reportSend');
-  el('reportState').replaceChildren();
+  el('reportState').textContent=kept.word ? t(kept.word) : '';
+  el('reportForm').disabled=kept.word==='reportSending';
   el('reportOpen').textContent=t('reportOpen');
   el('closeReport').setAttribute('aria-label',t('close'));
   const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
@@ -1322,56 +1329,76 @@ function openReport(kind) {
   el('reportStep').querySelector('span').textContent=word;
   step.replaceChildren(new Option(t('about'),'',false,overview),...Array.from(steps.options,({dataset:{number}},i)=>
     new Option(number,number,false,!overview && i===steps.selectedIndex)));
+  if (kept.step!=null) step.value=kept.step;
   el('reportTicks').replaceChildren(...ticks[kind].filter(key=>!displayOnly() || !powered.includes(key)).map(key=>{
     const label=node('label',''), box=node('input','');
     box.type='checkbox';
     box.value=key;
+    box.checked=!!kept.ticks?.includes(key);
     label.append(box,' '+t(key));
     return label;
   }));
   // The title stays in English, so all reports sort together.
+  let id=kept.id || newId();
   const fill=()=>{
+    const note=el('reportNote').value.trim();
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
     const at=el('reportStep').hidden ? '' : step.value ? (onlyNotes() ? ' · note ' : ' · step ')+step.value : ' · overview';
-    const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
+    const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,...note ? ['',note] : [],'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
     url.searchParams.set('body',body);
     el('reportOpen').href=url.href;
-    el('reportSend').disabled=!el('reportNote').value.trim() && !el('reportTicks').querySelector(':checked');
+    el('reportSend').disabled=!note && !el('reportTicks').querySelector(':checked');
   };
-  el('reportSend').onclick=()=>sendReport(kind);
-  el('report').oninput=fill;
+  el('reportSend').onclick=()=>sendReport(kind,key,id);
+  el('report').oninput=()=>{
+    // Other words make another report. The same words sent again keep their number, so they never become two issues.
+    id=newId();
+    unsent.set(key,{note:el('reportNote').value});
+    fill();
+  };
   fill();
   el('report').showModal();
 }
-// Whatever happens, the words stay in the form until the report has arrived.
-async function sendReport(kind) {
-  const button=el('reportSend'), state=el('reportState'), step=el('reportStep');
-  button.disabled=true;
-  state.textContent=t('reportSending');
-  let answer, result={};
+async function sendReport(kind,key,id) {
+  const form=el('reportForm'), state=el('reportState'), chosen=el('reportStep').hidden ? '' : el('reportStep').querySelector('select').value;
+  const report={id,kind:kind==='builtIt' ? 'built' : 'problem',folder:el('modelDirectory').href.split('/').at(-1),robot:version,guide:section,
+    unit:onlyNotes() ? 'note' : 'step',step:Number(chosen) || null,
+    ticks:[...el('reportTicks').querySelectorAll(':checked')].map(box=>box.value),note:el('reportNote').value.trim(),
+    edition:editions[guide],label:colourOf(version),
+    // The apps show the guide in a closed frame without an address of its own.
+    from:self.origin==='null' || args.has('native') ? 'app' : 'website'};
+  // The form may show another report by the time there is something to say about this one.
+  const say=(word,...link)=>{
+    if (openKey!==key) return;
+    state.replaceChildren(t(word)+(link.length ? ' ' : ''),...link);
+    form.disabled=word==='reportSending' || word==='reportSent';
+  };
+  const keep=word=>{
+    unsent.set(key,{id,note:report.note,ticks:report.ticks,step:chosen,word});
+    say(word);
+  };
+  keep('reportSending');
+  let answer, url;
   try {
-    answer=await fetch(REPORTS,{method:'POST',referrerPolicy:'no-referrer',credentials:'omit',body:JSON.stringify({
-      kind:kind==='builtIt' ? 'built' : 'problem',robot:version,guide:section,step:Number(!step.hidden && step.querySelector('select').value) || null,
-      ticks:[...el('reportTicks').querySelectorAll(':checked')].map(box=>box.value),note:el('reportNote').value.trim(),
-      edition:editions[guide],label:colourOf(version),
-      // The apps show the guide in a closed frame without an address of its own.
-      from:self.origin==='null' || args.has('native') ? 'app' : 'website'})});
-    result=await answer.json();
+    answer=await fetch(REPORTS,{method:'POST',referrerPolicy:'no-referrer',credentials:'omit',signal:AbortSignal.timeout(20000),body:JSON.stringify(report)});
+    ({url}=await answer.json());
   } catch {}
-  if (!answer?.ok) {
-    button.disabled=false;
-    state.textContent=t(answer?.status===429 ? 'reportBusy' : 'reportFailed');
+  // A page of a hotel or school network can answer instead of the service.
+  if (!answer?.ok || !String(url).startsWith('https://github.com/')) {
+    keep(answer?.status===429 ? 'reportBusy' : answer && !answer.ok ? 'reportTrouble' : 'reportFailed');
+    // Switching the form off took the focus from Send.
+    if (openKey===key && el('report').open && [document.body,el('report'),el('reportSend')].includes(document.activeElement)) el('reportSend').focus();
     return;
   }
-  el('report').oninput=null;
+  unsent.delete(key);
   const link=node('a',t('reportSee'));
-  link.href=result.url;
+  link.href=url;
   link.target='_blank';
   link.rel='noopener noreferrer';
-  state.replaceChildren(t('reportSent')+' ',link);
+  say('reportSent',link);
 }
 for (const kind of Object.keys(ticks)) el(kind).onclick=()=>openReport(kind);
 el('closeReport').onclick=()=>el('report').close();

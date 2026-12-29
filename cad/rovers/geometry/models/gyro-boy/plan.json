@@ -2964,10 +2964,11 @@
     0.46,
     -0.55
    ],
-   "pull": 62,
+   "pull": 54,
+   "tail": 22,
    "margin": [
-    22,
-    20
+    12,
+    10
    ],
    "ends": [
     {
@@ -20396,6 +20397,13 @@
    ]
   }
  ],
+ "separate": {
+  "right-wheel": 2,
+  "left-wheel": 2,
+  "colour-hand-seat": 2,
+  "range-hand-seat": 2,
+  "arm-lead": 2
+ },
  "widths": {
   "shaft-right": 1450,
   "shaft-left": 1450,

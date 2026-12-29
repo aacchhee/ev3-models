@@ -157,6 +157,9 @@ mv cad/rovers/geometry/models/gyro-boy/manual.html build/gyro-boy/
 
 Compare the scratch output in build/gyro-boy before replacing the three text
 files here and model.json, cover.webp, N.webp and N-d.webp in robots/gyro-boy/guide.
+Where separate in the plan names a step, its close-up has two pictures, N-d.webp
+and N-d2.webp. Step 203 has one for each row of ports. Keep to two, since the
+reader draws every step smaller once one step has three.
 The selected-step command writes only its requested plates. To verify the
 saved reader, parts trays and connected components, run
 

@@ -26,7 +26,7 @@ Wait for **Verified**. This checks the default wiring and reads the saved progra
 ### Empty check
 
 Keep everyone outside the swept area and away from gears. Allow for a drop when power releases. Only proceed if Back is safely reachable.
-Expect a 30° wheel roll, a 15° tool dip and return, then 30° in reverse if the bumper stays clear.
+If the bumper stays clear, expect a 30° wheel roll, a 15° tool dip and return, then 30° in reverse.
 The program does not notice a wheel or tool motor that turns the wrong way. Watch the first movement of each.
 
 For wrong motion, rubbing or a stall press **Back** immediately. The firmware stops the program. The example does not poll Back. Stay clear until everything settles. Power off before returning the arm to the start mark.
@@ -100,7 +100,7 @@ python -m examples.send_checked --usb cor3 BRICK_ID
 **Nur für Erwachsene.** Verwende die Originalfirmware von LEGO EV3. Bei Fehlern oder unsicherem Stopp schalte aus und überspringe den Motortest.
 
 1. Verfolge bei ausgeschaltetem EV3 jedes Kabel. Der Scan prüft die Typen, kann die beiden großen Motoren aber nicht unterscheiden. **A mittel Werkzeug · B groß auf der Tasterseite · C groß auf der Farbseite · 1 Stoßfänger · 4 Bodenfarbe**. Der Stoßfänger sitzt auf der Tasterseite, der Farbsensor auf der Farbseite. Lass D vor dem Einschalten und beim Start frei.
-2. Schritte 112 / 128 / 136. Leeres Werkzeug auf die Startmarke stellen, 34° nach vorn aus der Senkrechten. Ebene Fläche vorne und hinten freihalten. Nur zwei Tasterabfragen.
+2. Schritte 112 / 128 / 136. Leeres Werkzeug auf die Startmarke stellen, 34° nach vorn aus der Senkrechten. Ebene Fläche vorne und hinten freihalten. Der Stoßfänger wird nur zweimal abgefragt.
 3. Schalte ein und öffne **Brick Apps → Port View**. Prüfe die Anschlüsse. Drücke **Back**, die kleine Taste links unter dem Bildschirm. Das Menü muss ohne Bewegung wieder erscheinen. Das prüft nur die Taste.
 
 ### Übertragen ohne Start
@@ -119,7 +119,7 @@ Warte auf **Verified**. Das Werkzeug prüft die Standardbelegung und liest die g
 ### Test ohne Last
 
 Halte den Bewegungsbereich frei und Abstand zu Zahnrädern. Beim Freigeben der Motoren können Teile absinken. Back muss sicher erreichbar sein.
-Bei freiem Taster rollen die Räder 30° vor, das Werkzeug senkt sich um 15° und kehrt zurück, die Räder rollen 30° zurück.
+Bei freiem Stoßfänger rollen die Räder 30° vor, das Werkzeug senkt sich um 15° und kehrt zurück, die Räder rollen 30° zurück.
 Das Programm bemerkt nicht, wenn ein Rad oder der Werkzeugmotor falsch herum dreht. Beobachte die erste Bewegung jedes Motors.
 
 Drücke bei falscher Richtung, Reiben oder Blockieren sofort **Back**. Die Firmware beendet das Programm. Das Beispiel fragt Back nicht ab. Warte, bis alles stillsteht. Schalte aus, bevor du den Arm auf die Startmarke zurückstellst.

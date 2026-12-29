@@ -522,7 +522,10 @@ html:not(.side) #workshop>#references{order:6}
 .side #workshop>#feedback{grid-column:2;grid-row:5;align-self:end;min-width:0}
 .side #workshop>#feedback button{flex:1 1 auto}
 #report{width:min(94vw,30rem);max-height:95dvh;border:0;border-radius:1rem;padding:1rem;color:#192846}
+/* A zoomed page zooms the window with it, so its height shrinks by as much and it scrolls. */
+:root:not(.narrow-guide) #report{max-height:calc(95dvh / var(--zoom))}
 #report::backdrop{background:#0f1938b8}
+#reportForm{min-width:0;margin:0;padding:0;border:0}
 #report h2{flex:1;margin:0;font-size:1.2rem;line-height:1.25}
 #closeReport{font-size:1.35rem;line-height:1}
 #report label{display:flex;align-items:center;gap:.6rem;min-height:2.75rem}
@@ -646,6 +649,16 @@ html:not(.side) #drawings .lead{order:-1}
   html:not(.wide) #drawings .lead.sheetPreview>img{height:var(--lead)}
   html:not(.wide) #drawings .lead.sheetPreview>.panes{min-height:var(--lead);align-content:center}
   html:not(.wide) #drawings .lead.sheetPreview>.panes:not(.many,.split){display:grid;align-items:center}
+}
+/* HOMI3's pages, a window of drawing beside a parts list, get one height on zoomed screens too. It leaves room for the
+   words, which need more as they grow: on an upright tablet from about 175 %, on a computer where they stand below. */
+@media screen and (min-width:581px) and (min-height:30rem){
+  html:not(.wide) #workshop:not(.shared,.slides) #drawings:has(>.lead.sheetPreview>.panes:not(.many)){
+    --lead:calc(max(15rem,min(calc(var(--screen) - 27rem),46rem,calc(8.4rem + var(--screen) * .68 / var(--zoom)))) / var(--zoom))}
+  html.wide:not(.side) #workshop:not(.shared,.slides) #drawings:has(>.lead.sheetPreview>.panes:not(.many)){
+    --lead:calc(max(15rem,min(calc(var(--screen) * .56),calc(var(--screen) - 20rem - 1.6rem * var(--zoom)))) / var(--zoom))}
+  html.wide:not(.side) #workshop:not(.shared,.slides) .lead.sheetPreview>.panes:not(.many){min-height:var(--lead);align-content:center}
+  html.wide:not(.side) #workshop:not(.shared,.slides) .lead.sheetPreview>.panes:not(.many,.split){display:grid;align-items:center}
 }
 /* The author's slides are 4 wide and 3 high. Where a guide is made of them, alone or in turns with drawings of ours,
    pages and drawings are as high as a slide where that is less than --lead, as on an upright tablet or a zoomed

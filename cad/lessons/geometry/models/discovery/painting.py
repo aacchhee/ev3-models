@@ -62,21 +62,27 @@ def section(spec):
 
 
 def orientation(spec, ids, shifts):
-    panels = Image.new('RGB', (1050,540), 'white')
+    """Right and wrong way round, side by side. `gap` brings the turned part closer to its
+    place than the step does, `width` narrows each view to match."""
+    w = spec.get('width', 504)
+    panels = Image.new('RGB', (2*w+42,540), 'white')
     for col, degrees in enumerate((0, spec['degrees'])):
         items = []
         for key in spec['refs']:
             name, colour, pose = parts[key]
             pose = pose.copy()
-            pose[:3,3] += shifts[ids.index(key)]
+            shift = np.array(shifts[ids.index(key)], dtype=float)
+            if key in spec['turn'] and 'gap' in spec:
+                shift *= spec['gap']/np.linalg.norm(shift)
+            pose[:3,3] += shift
             if key in spec['turn']:
                 v = triangles(key).reshape(-1,3)
-                centre = (v.min(axis=0)+v.max(axis=0))/2+shifts[ids.index(key)]
+                centre = (v.min(axis=0)+v.max(axis=0))/2+shift
                 pose = g.rotation(degrees,spec['axis'],centre) @ pose
             items.append((name, colour, pose, True))
-        panel = draw.straight(items, spec['eye'], 504, 447)
-        panels.paste(panel, (10+col*525,82))
-        draw.tick(panels, not col, (232+col*525,15))
+        panel = draw.straight(items, spec['eye'], w, 447)
+        panels.paste(panel, (10+col*(w+21),82))
+        draw.tick(panels, not col, (w//2-20+col*(w+21),15))
     return trim(panels)
 
 
