@@ -1604,28 +1604,6 @@ ev3meg:
         - page: 87
           text: ["Build each arm from the fingertips back to the shoulder. Attach both with the fingers curving inwards.", "Bygg hver arm fra fingertuppene til skulderen. Fest begge med fingrene bøyd innover.", "Соберите руки от кончиков пальцев к плечам. Установите обе руки, направив изгибы пальцев внутрь.", "Baue jeden Arm von den Fingerspitzen zur Schulter. Befestige beide mit den Fingern nach innen gebogen."]
 
-kraz3:
-  credit: ["Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313", "Marc-André Bazergui · LEGO · 31313"]
-  chapters:
-    - title: ["Triangular tracks", "Trekantede belter", "Треугольные гусеницы", "Dreieckige Ketten"]
-      steps:
-        - page: 2
-          text: ["Put the red and blue pins into the small sensor mount. Join it to the upright pair of drive motors.", "Sett de røde og blå pinnene i det lille sensorfestet. Fest det til de to stående drivmotorene.", "Вставьте красные и синие штифты в маленькое крепление датчика. Прикрепите его к двум вертикальным моторам.", "Stecke die roten und blauen Stifte in den kleinen Sensorhalter. Verbinde ihn mit dem stehenden Motorpaar."]
-        - page: 15
-          text: ["Fit the wheels to the first black frame. Add the high wheel at the top to form a triangle.", "Sett hjulene på den første svarte rammen. Monter det øverste hjulet slik at hjulene danner en trekant.", "Поставьте колёса на первую чёрную раму. Добавьте верхнее колесо, чтобы получился треугольник.", "Montiere die Räder am ersten schwarzen Rahmen. Setze das obere Rad so auf, dass die Räder ein Dreieck bilden."]
-        - page: 30
-          text: ["Build the opposite triangle. Fit the treads and attach one triangle to each motor with the red rails low.", "Bygg den motsatte trekanten. Legg på beltene og fest én trekant til hver motor med de røde listene nederst.", "Соберите второй треугольник. Наденьте гусеницы и прикрепите узлы к моторам красными планками вниз.", "Baue das zweite Dreieck. Lege die Ketten auf und befestige je ein Dreieck mit der roten Leiste unten an jedem Motor."]
-    - title: ["Moving head", "Bevegelig hode", "Подвижная голова", "Beweglicher Kopf"]
-      steps:
-        - page: 51
-          text: ["Build the grey frame above the drive motors. Fit the neck joint and its two white side panels.", "Bygg den grå rammen over drivmotorene. Fest halsleddet og de to hvite sideplatene.", "Соберите серую раму над моторами. Установите шарнир шеи и две белые боковые панели.", "Baue den grauen Rahmen über den Antriebsmotoren. Befestige das Halsgelenk und die beiden weißen Seitenplatten."]
-        - page: 78
-          text: ["Assemble the head around the infrared eyes. Add the red spines and attach the head to the neck.", "Bygg hodet rundt IR-øynene. Sett på de røde piggene og fest hodet til halsen.", "Соберите голову вокруг ИК-датчика. Добавьте красные шипы и закрепите голову на шее.", "Baue den Kopf um die Infrarotaugen. Setze die roten Stacheln auf und stecke den Kopf an den Hals."]
-        - page: 93
-          text: ["Trace each coloured cable to its socket. Fit the white panels to the brick before attaching it to the body.", "Følg hver farget kabel til kontakten. Fest de hvite platene på klossen før du monterer den på kroppen.", "Проследите каждый цветной кабель до разъёма. Установите белые панели на блок, затем закрепите его на корпусе.", "Folge jedem farbigen Kabel bis zur Buchse. Bringe die weißen Platten am Stein an, bevor du ihn am Körper befestigst."]
-        - page: 99
-          text: ["Add the long side arms. Build the separate beacon frame last, with two red blades pointing up.", "Fest de lange armene på sidene. Bygg den løse rammen til senderen til slutt med to røde blader opp.", "Добавьте длинные боковые рычаги. Напоследок соберите отдельную рамку маяка с двумя красными лопастями вверх.", "Bringe die langen Seitenarme an. Baue zuletzt den separaten Rahmen der Fernsteuerung mit zwei roten Blättern nach oben."]
-
 mr-b3am:
   credit: ["Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313", "Kenneth R. Madsen · LEGO · 31313"]
   chapters:
