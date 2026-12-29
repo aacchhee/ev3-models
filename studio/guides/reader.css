@@ -634,10 +634,10 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
 #drawings .lead>b{margin-inline:.15rem}
 .side #drawings>.lead{align-self:start}
-/* Some pages of a photo guide have a drawing of ours in their place. An upright tablet gives the other pages the
-   same height, so the box keeps its size. Phones keep these pages without a label line. */
+/* In a guide with drawings of ours, an upright tablet gives a whole page the height of a drawing, so the box keeps
+   its size. Where only some pages of a photo guide have a drawing of ours, phones show the others without that line. */
 @media(min-width:581px){
-  html:not(.wide) #drawings .lead.paged img{height:var(--lead)}
+  html:not(.wide) #drawings .lead.drawing.sheetPreview>img{height:var(--lead)}
 }
 /* A missing picture. */
 .missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}

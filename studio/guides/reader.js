@@ -875,9 +875,10 @@ function showCourse() {
       // A counted tray can accompany an unaltered page of the original manual.
       const [thumb]=companionPage(page,openPage);
       // In a guide that also has drawings of ours, the page has a line above it as they do, so it stands in the same place.
-      if (thumb && (course.querySelector('[data-plate]') || pageViews[section])) {
+      const mixed=Object.keys(pageViews[section]||{}).length>0;
+      if (thumb && (course.querySelector('[data-plate]') || mixed)) {
         thumb.classList.add('drawing');
-        thumb.classList.toggle('paged',!!pageViews[section]);
+        thumb.classList.toggle('paged',mixed);
         thumb.prepend(node('b',t('original')+' · '+page));
       }
       el('drawings').append(...thumb ? [thumb] : []);
