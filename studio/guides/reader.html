@@ -59,15 +59,17 @@
   </div>
   <dialog id="report" aria-labelledby="reportTitle">
     <div class="bar"><h2 id="reportTitle"></h2><button id="closeReport">×</button></div>
-    <label id="reportStep"><span></span> <select></select></label>
-    <div id="reportTicks"></div>
-    <div id="reportDirect" hidden>
-      <label for="reportNote"></label>
-      <textarea id="reportNote" rows="3" maxlength="300" aria-describedby="reportPublic"></textarea>
-      <p id="reportPublic"></p>
-      <button id="reportSend" type="button"></button>
-      <p id="reportState" role="status"></p>
-    </div>
+    <fieldset id="reportForm">
+      <label id="reportStep"><span></span> <select></select></label>
+      <div id="reportTicks"></div>
+      <div id="reportDirect" hidden>
+        <label for="reportNote"></label>
+        <textarea id="reportNote" rows="3" maxlength="300" aria-describedby="reportPublic"></textarea>
+        <p id="reportPublic"></p>
+        <button id="reportSend" type="button"></button>
+        <p id="reportState" role="status"></p>
+      </div>
+    </fieldset>
     <p id="reportHelp"></p>
     <a id="reportOpen" target="_blank" rel="noopener noreferrer"></a>
   </dialog>
