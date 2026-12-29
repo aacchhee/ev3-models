@@ -1,0 +1,464 @@
+  credit: ["Design by David Luders · © 2020 EV3Lessons.com · Redrawn by Brick Studio · Core Set adaptation with two larger wheels, a lower rear support, a new fork hinge, equal gears and ultrasound · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0", "Design av David Luders · © 2020 EV3Lessons.com · Tegnet på nytt av Brick Studio · Tilpasset grunnsettet med to større hjul, lavere støtte bak, nytt gaffelledd, like tannhjul og ultralyd · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0", "Модель Дэвида Людерса · © 2020 EV3Lessons.com · Перерисовано Brick Studio · Для базового набора изменены два колеса, задняя опора и шарнир вилки, установлены одинаковые шестерни и ультразвуковой датчик · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0", "Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick Studio · Für das Basis-Set mit zwei größeren Rädern, tieferer Heckstütze, neuem Gabelgelenk, gleichen Zahnrädern und Ultraschall · LDraw.org (CC BY 2.0 / 4.0) · CC BY-NC-SA 4.0"]
+  license: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  pages: 1
+  extra: [["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]]
+  chapters:
+    - title: ["Centre beam", "Midtbjelke", "Центральная балка", "Mittelbalken"]
+      steps:
+        - plate: flipper-sumo-core-step-01
+          tray: 99455-15:1
+          hint: fromFront added rings
+          text: ["Take the medium motor. Its red hub faces the front.", "Ta den mellomstore motoren. Det røde navet vender fremover.", "Возьмите средний мотор. Красная ступица смотрит вперёд.", "Nimm den mittleren Motor. Die rote Nabe zeigt nach vorn."]
+        - plate: flipper-sumo-core-step-02
+          tray: 41239-0:1
+          hint: fromFront
+          text: ["Slide one end of the 13-hole beam up between the lower tabs.\nHold the end hole in line with the cross socket until you fit the axle in step 3.", "Skyv én ende av bjelken med 13 hull opp mellom de nedre festene.\nHold endehullet på linje med krysshullet til du setter inn akselen i trinn 3.", "Заведите конец балки с 13 отверстиями снизу между выступами мотора.\nСовместите крайнее отверстие с крестовым и держите балку до установки оси в шаге 3.", "Schiebe ein Ende des 13-Loch-Balkens von unten zwischen die Laschen.\nHalte das Endloch vor dem Kreuzloch, bis du in Schritt 3 die Achse einsetzt."]
+        - plate: flipper-sumo-core-step-03
+          tray: 4519-71:1
+          hint: fromFront mirrored
+          text: ["From the robot’s left, push the 3L axle through both tabs and the beam until flush.\nKeep the beam level until the pin in step 4 stops it swinging.", "Skyv 3L-akselen fra robotens venstre side gjennom festene og bjelken til endene er i flukt.\nHold bjelken vannrett til tappen i trinn 4 låser den.", "С левой стороны робота вставьте ось 3L через оба выступа и балку заподлицо.\nДержите балку горизонтально до фиксации штифтом в шаге 4.", "Schiebe die 3L-Achse von der linken Roboterseite bündig durch beide Laschen und den Balken.\nHalte den Balken waagerecht, bis der Stift in Schritt 4 ihn sichert."]
+        - plate: flipper-sumo-core-step-04
+          tray: 6558-1:1
+          hint: fromFront mirrored
+          text: ["From the robot’s right, push the long end of the blue pin in beside the axle.\nStop at the collar.", "Skyv den lange enden av den blå tappen inn ved siden av akselen fra robotens høyre side.\nStopp ved kragen.", "С правой стороны робота вставьте синий штифт длинным концом в отверстие рядом с осью.\nПродвиньте его до буртика.", "Stecke den blauen Stift von der rechten Roboterseite mit dem langen Ende voran neben die Achse.\nSchiebe ihn bis zum Bund hinein."]
+        - plate: flipper-sumo-core-step-05
+          tray: 6558-1:2
+          hint: fromBehind
+          text: ["Count from the free end of the beam.\nFrom the robot’s left, push the long ends into holes 3 and 4 up to the collars.", "Tell fra den frie enden av bjelken.\nSkyv de lange endene inn fra robotens venstre side i hull 3 og 4 helt til kragene.", "Считайте от свободного конца балки.\nС левой стороны робота вставьте штифты длинными концами в отверстия 3 и 4 до буртиков.", "Zähle vom freien Balkenende aus.\nSchiebe die langen Enden von der linken Roboterseite bis zum Bund in Loch 3 und 4."]
+        - plate: flipper-sumo-core-step-06
+          tray: 42003-4:1
+          hint: fromBehind
+          text: ["Point the red connector’s cross socket towards the motor.\nPress the connector onto both pins from outside.", "Vend krysshullet på den røde koblingen mot motoren.\nTrykk koblingen på begge tappene fra utsiden.", "Направьте конец красного соединителя с крестовым отверстием к мотору.\nСнаружи наденьте соединитель на оба штифта.", "Richte das Kreuzloch des roten Verbinders zum Motor aus.\nDrücke den Verbinder von außen auf beide Stifte."]
+        - plate: flipper-sumo-core-step-07
+          tray: 42003-4:1
+          hint: fromBehind
+          text: ["Point the red connector’s cross socket towards the motor.\nPress the connector onto both pins from outside.", "Vend krysshullet på den røde koblingen mot motoren.\nTrykk koblingen på begge tappene fra utsiden.", "Направьте конец красного соединителя с крестовым отверстием к мотору.\nСнаружи наденьте соединитель на оба штифта.", "Richte das Kreuzloch des roten Verbinders zum Motor aus.\nDrücke den Verbinder von außen auf beide Stifte."]
+        - plate: flipper-sumo-core-step-08
+          tray: 32062-4:2
+          hint: fromBehind
+          text: ["From below, push the 2L axles into the red connectors.\nLeave half of each axle above the connector.", "Skyv 2L-akslene inn i de røde koblingene nedenfra.\nLa halve akselen stikke opp på hver side.", "Вставьте оси 2L снизу в красные соединители.\nСверху должна выступать половина каждой оси.", "Schiebe die 2L-Achsen von unten in die roten Verbinder.\nJede Achse ragt zur Hälfte nach oben heraus."]
+        - plate: flipper-sumo-core-step-09
+          tray: 60483-0:2
+          hint: fromBehind
+          text: ["Point the black connectors’ round holes towards the motor.\nPress them down onto the axle tips.", "Rett de runde hullene i de svarte koblingene mot motoren.\nTrykk koblingene ned på akselspissene.", "Направьте круглые отверстия чёрных соединителей к мотору.\nСверху наденьте соединители на концы осей.", "Richte die runden Löcher der schwarzen Verbinder zum Motor aus.\nDrücke die Verbinder von oben auf die Achsenden."]
+        - plate: flipper-sumo-core-step-10
+          tray: 2780-0:2
+          hint: fromFront
+          text: ["Push one black pin up into each round hole.", "Skyv en svart tapp opp i hvert rundt hull.", "Вставьте снизу по чёрному штифту в каждое круглое отверстие.", "Stecke von unten je einen schwarzen Stift in die runden Löcher."]
+        - plate: flipper-sumo-core-step-11
+          tray: 32316-0:1
+          hint: fromBehind
+          text: ["From below, press the end hole of a 5-hole beam onto this pin.\nSwing it out at a right angle to the long beam.", "Trykk endehullet på en bjelke med 5 hull opp på denne tappen.\nSving den ut i rett vinkel mot den lange bjelken.", "Снизу наденьте балку с 5 отверстиями крайним отверстием на этот штифт.\nПоверните её наружу под прямым углом к длинной балке.", "Drücke einen 5-Loch-Balken von unten mit dem Endloch auf diesen Stift.\nSchwenke ihn im rechten Winkel zum langen Balken nach außen."]
+        - plate: flipper-sumo-core-step-12
+          tray: 2780-0:1
+          hint: fromBehind
+          text: ["Push a black pin down through the second hole from the free end.", "Trykk en svart tapp ned i det andre hullet fra den frie enden.", "Вставьте сверху чёрный штифт во второе отверстие от свободного конца.", "Drücke einen schwarzen Stift von oben ins zweite Loch vom freien Ende."]
+        - plate: flipper-sumo-core-step-13
+          tray: 32184-4:1
+          hint: fromBehind
+          text: ["From above, press the red block’s centre hole onto the pin.\nKeep the block parallel to the long beam.\nThe block and short beam can still turn until the axles go in at step 24.", "Trykk den røde klossen ned på tappen gjennom det midterste hullet.\nHold klossen parallelt med den lange bjelken.\nKlossen og den korte bjelken kan vri seg til du setter inn akslene i trinn 24.", "Сверху наденьте красный блок средним отверстием на штифт.\nПоставьте блок параллельно длинной балке.\nБлок и короткая балка могут повернуться до установки осей в шаге 24.", "Drücke den roten Block von oben mit dem mittleren Loch auf den Stift.\nRichte den Block parallel zum langen Balken aus.\nBlock und kurzer Balken bleiben bis zum Einsetzen der Achsen in Schritt 24 drehbar."]
+        - plate: flipper-sumo-core-step-14
+          tray: 32316-0:1
+          hint: fromBehind
+          text: ["From below, press the end hole of a 5-hole beam onto this pin.\nSwing it out at a right angle to the long beam.", "Trykk endehullet på en bjelke med 5 hull opp på denne tappen.\nSving den ut i rett vinkel mot den lange bjelken.", "Снизу наденьте балку с 5 отверстиями крайним отверстием на этот штифт.\nПоверните её наружу под прямым углом к длинной балке.", "Drücke einen 5-Loch-Balken von unten mit dem Endloch auf diesen Stift.\nSchwenke ihn im rechten Winkel zum langen Balken nach außen."]
+        - plate: flipper-sumo-core-step-15
+          tray: 2780-0:1
+          hint: fromBehind
+          text: ["Push a black pin down through the second hole from the free end.", "Trykk en svart tapp ned i det andre hullet fra den frie enden.", "Вставьте сверху чёрный штифт во второе отверстие от свободного конца.", "Drücke einen schwarzen Stift von oben ins zweite Loch vom freien Ende."]
+        - plate: flipper-sumo-core-step-16
+          tray: 32184-4:1
+          hint: fromBehind
+          text: ["From above, press the red block’s centre hole onto the pin.\nKeep the block parallel to the long beam.\nThe block and short beam can still turn until the axles go in at step 25.", "Trykk den røde klossen ned på tappen gjennom det midterste hullet.\nHold klossen parallelt med den lange bjelken.\nKlossen og den korte bjelken kan vri seg til du setter inn akslene i trinn 25.", "Сверху наденьте красный блок средним отверстием на штифт.\nПоставьте блок параллельно длинной балке.\nБлок и короткая балка могут повернуться до установки осей в шаге 25.", "Drücke den roten Block von oben mit dem mittleren Loch auf den Stift.\nRichte den Block parallel zum langen Balken aus.\nBlock und kurzer Balken bleiben bis zum Einsetzen der Achsen in Schritt 25 drehbar."]
+        - plate: flipper-sumo-core-step-17
+          tray: 11145-0:1
+          hint: fromBehind secondBehind
+          text: ["From behind, click a flat 25 cm cable into the motor, latch up.\nLeave the free end behind the motor for port A in step 93.\nColours mark the cable routes. Loose ends are shortened in the drawings.", "Klikk en flat kabel på 25 cm inn i motoren bakfra med låsetappen opp.\nLa den løse enden ligge bak motoren til du kobler den til A i trinn 93.\nFargene viser kabelføringen. Løse ender er tegnet kortere.", "Вставьте плоский кабель 25 см в мотор сзади до щелчка, защёлкой вверх.\nОставьте свободный конец за мотором для порта A в шаге 93.\nЦвета обозначают пути кабелей. Свободные концы на рисунках укорочены.", "Stecke ein flaches 25-cm-Kabel von hinten in den Motor, bis die Lasche oben einrastet.\nLege das freie Ende für Anschluss A in Schritt 93 hinter den Motor.\nFarben markieren die Kabelwege. Freie Enden sind verkürzt gezeichnet."]
+    - title: ["Drive motors", "Drivmotorer", "Ходовые моторы", "Antriebsmotoren"]
+      steps:
+        - plate: flipper-sumo-core-step-18
+          tray: 64179-71:1
+          hint: moduleView
+          text: ["On the table, lay a frame flat.", "Legg en ramme flatt på bordet.", "Положите рамку плашмя на стол.", "Lege einen Rahmen flach auf den Tisch."]
+        - plate: flipper-sumo-core-step-19
+          tray: 43093-1:1 2780-0:1
+          hint: moduleView
+          text: ["From outside, fit the black pin in the middle hole of a short side.\nIn the hole to its right in this picture, push the blue pin in from outside, round end first.", "Sett den svarte tappen utenfra i det midterste hullet på en kortside.\nSett den blå tappen inn utenfra i hullet til høyre på bildet, med den runde enden først.", "Снаружи вставьте чёрный штифт в среднее отверстие короткой стороны.\nВ отверстие справа на рисунке вставьте снаружи синий штифт круглым концом вперёд.", "Stecke den schwarzen Stift von außen ins mittlere Loch einer kurzen Seite.\nStecke den blauen Stift von außen ins Loch rechts daneben im Bild, rundes Ende voran."]
+        - plate: flipper-sumo-core-step-20
+          tray: 2780-0:1 43093-1:1
+          hint: moduleView
+          text: ["From outside, fit the black pin in the middle hole of the opposite short side.\nPush the blue pin in from outside, round end first, opposite the first blue pin.", "Sett den svarte tappen utenfra i det midterste hullet på motsatt kortside.\nSkyv den blå tappen inn utenfra med den runde enden først, rett overfor den første blå.", "Снаружи вставьте чёрный штифт в среднее отверстие противоположной короткой стороны.\nНапротив первого синего штифта вставьте второй снаружи круглым концом вперёд.", "Stecke den schwarzen Stift von außen ins mittlere Loch der anderen kurzen Seite.\nStecke den blauen Stift gegenüber dem ersten blauen von außen ein, rundes Ende voran."]
+        - plate: flipper-sumo-core-step-21
+          tray: 95658-15:1
+          hint: moduleView
+          text: ["Match the blue pin to the cross socket and the black pin to the hole nearer the hub.\nPress the motor onto both pins from outside, wheel socket facing out.", "Rett inn den blå tappen mot krysshullet og den svarte mot hullet nærmest navet.\nTrykk motoren på begge tappene utenfra med hullet for hjulakselen vendt ut.", "Совместите синий штифт с крестовым отверстием, а чёрный с отверстием ближе к ступице.\nНаденьте мотор снаружи на оба штифта отверстием для оси колеса наружу.", "Der blaue Stift passt ins Kreuzloch, der schwarze ins Loch näher an der Nabe.\nDrücke den Motor von außen auf beide Stifte, das Loch für die Radachse nach außen."]
+        - plate: flipper-sumo-core-step-22
+          tray: 95658-15:1
+          hint: moduleView
+          text: ["Match the blue pin to the cross socket and the black pin to the hole nearer the hub.\nPress the motor onto both pins from outside, wheel socket facing out.\nBefore step 23, check the right angles between the short beams and red blocks.", "Rett inn den blå tappen mot krysshullet og den svarte mot hullet nærmest navet.\nTrykk motoren på begge tappene utenfra med hullet for hjulakselen vendt ut.\nFør trinn 23 må du sjekke at de korte bjelkene står i rett vinkel mot de røde klossene.", "Совместите синий штифт с крестовым отверстием, а чёрный с отверстием ближе к ступице.\nНаденьте мотор снаружи на оба штифта отверстием для оси колеса наружу.\nПеред шагом 23 проверьте прямые углы между короткими балками и красными блоками.", "Der blaue Stift passt ins Kreuzloch, der schwarze ins Loch näher an der Nabe.\nDrücke den Motor von außen auf beide Stifte, das Loch für die Radachse nach außen.\nPrüfe vor Schritt 23 die rechten Winkel zwischen den kurzen Balken und den roten Blöcken."]
+        - plate: flipper-sumo-core-step-23
+          hint: fromBehind secondBelow
+          text: ["Lower the pair over the medium motor with all hubs at the front and cable A between the motors.\nNest each red block between the tabs under a large motor.\nHold motors and blocks together until the axles in steps 24 and 25 lock both sides.", "Senk paret over den mellomstore motoren med alle røde nav foran og kabel A mellom motorene.\nLegg hver røde kloss mellom festene under en stor motor.\nHold motorer og klosser sammen til akslene i trinn 24 og 25 låser begge sider.", "Опустите пару на средний мотор. Все красные ступицы впереди, кабель A между моторами.\nЗаведите каждый красный блок между выступами под большим мотором.\nДержите моторы и блоки вместе, пока не закрепите обе стороны осями в шагах 24 и 25.", "Senke das Paar über den mittleren Motor, rote Naben vorn und Kabel A zwischen den Motoren.\nJeder rote Block liegt zwischen den Laschen unter einem großen Motor.\nHalte Motoren und Blöcke zusammen, bis die Achsen in Schritt 24 und 25 beide Seiten sichern."]
+        - plate: flipper-sumo-core-step-24
+          tray: 4519-71:2
+          hint: fromBehind
+          text: ["Hold the short beam at a right angle to the red block under this motor.\nFrom outside, push two 3L axles through the tabs and block until flush.", "Hold den korte bjelken i rett vinkel mot den røde klossen under denne motoren.\nSkyv to 3L-aksler utenfra gjennom festene og klossen til endene er i flukt.", "Удерживайте короткую балку под прямым углом к красному блоку под этим мотором.\nСнаружи вставьте две оси 3L через выступы и блок заподлицо.", "Halte den kurzen Balken im rechten Winkel zum roten Block unter diesem Motor.\nSchiebe zwei 3L-Achsen von außen bündig durch die Laschen und den Block."]
+        - plate: flipper-sumo-core-step-25
+          tray: 4519-71:2
+          hint: fromBehind
+          text: ["Hold the short beam at a right angle to the red block under this motor.\nFrom outside, push two 3L axles through the tabs and block until flush.", "Hold den korte bjelken i rett vinkel mot den røde klossen under denne motoren.\nSkyv to 3L-aksler utenfra gjennom festene og klossen til endene er i flukt.", "Удерживайте короткую балку под прямым углом к красному блоку под этим мотором.\nСнаружи вставьте две оси 3L через выступы и блок заподлицо.", "Halte den kurzen Balken im rechten Winkel zum roten Block unter diesem Motor.\nSchiebe zwei 3L-Achsen von außen bündig durch die Laschen und den Block."]
+        - plate: flipper-sumo-core-step-26
+          tray: 2780-0:1
+          hint: fromFront mirrored
+          text: ["From the front, push a black pin into the outer hole on the robot’s right.", "Trykk en svart tapp inn forfra i det ytterste hullet på robotens høyre side.", "Спереди вставьте чёрный штифт в крайнее отверстие с правой стороны робота.", "Stecke einen schwarzen Stift von vorn ins äußere Loch auf der rechten Roboterseite."]
+        - plate: flipper-sumo-core-step-27
+          tray: 64179-71:1
+          hint: fromFront
+          text: ["Stand the second frame up over the medium motor hub.\nPress it onto the black pin from the front.\nHold it upright until the pin in step 28 locks it.", "Sett den andre rammen på høykant rundt navet på den mellomstore motoren.\nTrykk den på den svarte tappen forfra.\nHold den loddrett til tappen i trinn 28 låser den.", "Поставьте вторую рамку вертикально вокруг ступицы среднего мотора.\nСпереди наденьте её на чёрный штифт.\nДержите рамку вертикально до фиксации штифтом в шаге 28.", "Stelle den zweiten Rahmen hochkant um die Nabe des mittleren Motors.\nDrücke ihn von vorn auf den schwarzen Stift.\nHalte ihn senkrecht, bis ihn der Stift in Schritt 28 sichert."]
+        - plate: flipper-sumo-core-step-28
+          tray: 6558-1:1
+          hint: fromFront
+          text: ["From the front, push the long end of the blue pin through both frames.", "Skyv den lange enden av den blå tappen gjennom begge rammene forfra.", "Спереди вставьте синий штифт длинным концом через обе рамки.", "Schiebe das lange Ende des blauen Stifts von vorn durch beide Rahmen."]
+        - plate: flipper-sumo-core-step-29
+          tray: 32054-4:1
+          hint: fromFront
+          text: ["From outside, push the red pin’s narrow end through the upright frame into the medium motor.", "Skyv den smale enden utenfra gjennom den stående rammen og inn i den mellomstore motoren.", "Снаружи вставьте красный штифт узким концом через вертикальную рамку в средний мотор.", "Schiebe das dünne Ende von außen durch den stehenden Rahmen in den mittleren Motor."]
+        - plate: flipper-sumo-core-step-30
+          tray: 32054-4:1
+          hint: fromFront
+          text: ["From outside, push the red pin’s narrow end through the upright frame into the medium motor.", "Skyv den smale enden utenfra gjennom den stående rammen og inn i den mellomstore motoren.", "Снаружи вставьте красный штифт узким концом через вертикальную рамку в средний мотор.", "Schiebe das dünne Ende von außen durch den stehenden Rahmen in den mittleren Motor."]
+    - title: ["Edge sensor", "Kantsensor", "Датчик края", "Randsensor"]
+      steps:
+        - plate: flipper-sumo-core-step-31
+          tray: 2780-0:1
+          hint: fromFront
+          text: ["From the front, fit a black pin in the bottom hole below the blue pin.", "Sett en svart tapp inn forfra i det nederste hullet under den blå.", "Спереди вставьте чёрный штифт в нижнее отверстие под синим.", "Stecke von vorn einen schwarzen Stift ins unterste Loch unter dem blauen Stift."]
+        - plate: flipper-sumo-core-step-32
+          tray: 32316-0:1
+          hint: fromFront
+          text: ["From the front, press the ends of the 5-hole beam onto the two pins.", "Trykk endene av bjelken med 5 hull på de to tappene forfra.", "Спереди наденьте балку с 5 отверстиями крайними отверстиями на два штифта.", "Drücke die Enden des 5-Loch-Balkens von vorn auf die beiden Stifte."]
+        - plate: flipper-sumo-core-step-33
+          tray: 6558-1:1 43093-1:1
+          hint: fromFront
+          text: ["From the front, push the long end of the 3L pin through the middle hole into the frame.\nOne hole higher, push the short pin in from the front, round end first.", "Skyv den lange enden av 3L-tappen forfra gjennom det midterste hullet og inn i rammen.\nSett den korte tappen inn forfra ett hull høyere, med den runde enden først.", "Спереди вставьте штифт 3L длинным концом через среднее отверстие в рамку.\nНа одно отверстие выше вставьте спереди короткий штифт круглым концом вперёд.", "Schiebe das lange Ende des 3L-Stifts von vorn durch das mittlere Loch in den Rahmen.\nStecke den kurzen Stift ein Loch höher von vorn ein, mit dem runden Ende voran."]
+        - plate: flipper-sumo-core-step-34
+          tray: 95650-15:1
+          hint: fromFront
+          text: ["From the front, press the colour sensor onto both pins, lens down.", "Trykk fargesensoren på begge tappene forfra med linsen ned.", "Спереди наденьте датчик цвета на оба штифта линзой вниз.", "Drücke den Farbsensor von vorn mit der Linse nach unten auf beide Stifte."]
+        - plate: flipper-sumo-core-step-35
+          tray: 11145-0:1
+          hint: fromFront secondLeft
+          text: ["From above, click a 25 cm cable into the sensor, latch facing out.\nKeep the free end above the wheel hub for port 3 in step 98.", "Klikk en kabel på 25 cm ned i sensoren med låsetappen ut.\nHold den løse enden over hjulnavet til du kobler den til port 3 i trinn 98.", "Сверху вставьте кабель 25 см в датчик до щелчка, защёлкой наружу.\nОставьте свободный конец над ступицей колеса для порта 3 в шаге 98.", "Stecke ein 25-cm-Kabel von oben in den Sensor, bis die Lasche außen einrastet.\nLege das freie Ende für Anschluss 3 in Schritt 98 über die Radnabe."]
+    - title: ["Lifting fork", "Løftegaffel", "Подъёмная вилка", "Hubgabel"]
+      steps:
+        - plate: flipper-sumo-core-step-36
+          tray: 99773-71:1
+          hint: moduleView
+          text: ["Take a thin triangle. Point its tip forwards.", "Ta en tynn trekant med spissen fremover.", "Возьмите тонкий треугольник остриём вперёд.", "Nimm ein dünnes Dreieck mit der Spitze nach vorn."]
+        - plate: flipper-sumo-core-step-37
+          tray: 4519-71:2
+          hint: moduleView
+          text: ["Push two 3L axles through the end crosses.\nStop flush on this side.", "Skyv to 3L-aksler gjennom krysshullene i endene.\nStopp i flukt med denne siden.", "Вставьте две оси 3L в крайние крестовые отверстия.\nВыровняйте концы с этой стороны.", "Schiebe zwei 3L-Achsen durch die äußeren Kreuzlöcher.\nSchließe sie auf dieser Seite bündig ab."]
+        - plate: flipper-sumo-core-step-38
+          tray: 32123a-71:2
+          hint: moduleView
+          text: ["Slide a half bush onto each axle up to the triangle.", "Skyv en halv bøssing på hver aksel helt inn til trekanten.", "Наденьте по полувтулке на каждую ось до треугольника.", "Schiebe je eine halbe Buchse bis zum Dreieck auf die Achsen."]
+        - plate: flipper-sumo-core-step-39
+          tray: 42003-4:1 6536-71:1
+          hint: moduleView
+          text: ["Slide both blocks up to the half bushes.\nPoint the round holes towards each other.", "Skyv begge klossene inn til de halve bøssingene.\nLa rundhullene vende mot hverandre.", "Сдвиньте оба блока до полувтулок.\nНаправьте концы с круглыми отверстиями друг к другу.", "Schiebe beide Verbinder bis an die halben Buchsen.\nDie Enden mit den runden Löchern zeigen zueinander."]
+        - plate: flipper-sumo-core-step-40
+          tray: 32123a-71:2
+          hint: moduleView
+          text: ["Slide a half bush onto each axle up to the block.", "Skyv en halv bøssing på hver aksel inn til klossen.", "Наденьте по полувтулке на каждую ось до блока.", "Schiebe je eine halbe Buchse bis zum Verbinder auf die Achsen."]
+        - plate: flipper-sumo-core-step-41
+          tray: 99773-71:1
+          hint: moduleView
+          text: ["Line up the two tips.\nPress the second triangle onto both axles until flush.", "Rett inn spissene.\nTrykk den andre trekanten inn på begge akslene i flukt med endene.", "Совместите вершины.\nНаденьте второй треугольник заподлицо с концами обеих осей.", "Richte beide Spitzen gleich aus.\nDrücke das zweite Dreieck bündig auf beide Achsen."]
+        - plate: flipper-sumo-core-step-42
+          tray: 2780-0:2
+          hint: moduleView
+          text: ["From behind, push a black pin into each outer round hole.\nLeave the middle hole open.", "Sett en svart pinne bakfra i hvert av de ytre rundhullene.\nLa det midterste hullet stå åpent.", "Сзади вставьте чёрные штифты в крайние круглые отверстия.\nОставьте среднее отверстие свободным.", "Stecke von hinten je einen schwarzen Stift in die äußeren runden Löcher.\nLass die Mitte frei."]
+        - plate: flipper-sumo-core-step-43
+          tray: 4519-71:1
+          hint: moduleView
+          text: ["Slide a 3L axle in from behind.\nHold its end level with the pins until step 44.", "Skyv inn en 3L-aksel bakfra.\nHold enden på linje med pinnene til trinn 44.", "Вставьте ось 3L сзади.\nДо шага 44 держите её конец на уровне штифтов.", "Schiebe eine 3L-Achse von hinten ein.\nHalte das Ende bis Schritt 44 auf Höhe der Stifte."]
+        - plate: flipper-sumo-core-step-44
+          tray: 32123a-14:1
+          hint: moduleView
+          text: ["From the front, slide a half bush up to the red block.", "Skyv en halv bøssing inn forfra til den røde klossen.", "Спереди наденьте полувтулку до красного блока.", "Schiebe von vorn eine halbe Buchse bis zum roten Verbinder."]
+        - plate: flipper-sumo-core-step-45
+          tray: 6589-19:1
+          hint: moduleView
+          text: ["Slide the 12-tooth gear onto the axle, smooth side first.\nStop at the half bush.", "Skyv tannhjulet med 12 tenner på akselen med den glatte siden først.\nStopp ved den halve bøssingen.", "Наденьте шестерню с 12 зубьями гладкой стороной вперёд.\nСдвиньте до полувтулки.", "Schiebe das Zahnrad mit 12 Zähnen mit der glatten Seite voran auf die Achse.\nSchiebe es bis zur halben Buchse."]
+        - plate: flipper-sumo-core-step-46
+          tray: 6589-19:1
+          hint: moduleView
+          text: ["Slide the other 12-tooth gear between the tips.\nRest its smooth back against the first triangle.\nHold the teeth together until step 47.", "Skyv det andre tannhjulet med 12 tenner inn mellom spissene.\nLegg den glatte siden mot den første trekanten.\nHold tennene i inngrep til trinn 47.", "Вставьте вторую шестерню с 12 зубьями между вершинами.\nПрижмите гладкой стороной к первому треугольнику.\nУдерживайте зубья в зацеплении до шага 47.", "Schiebe das zweite Zahnrad mit 12 Zähnen zwischen die Spitzen.\nLege die glatte Seite an das erste Dreieck.\nHalte die Zähne bis Schritt 47 im Eingriff."]
+        - plate: flipper-sumo-core-step-47
+          tray: 32073-71:1
+          hint: moduleView
+          text: ["Slide a 5L axle through both tips and the gear.\nLeave one stud on each side.", "Skyv en 5L-aksel gjennom begge spissene og tannhjulet.\nLa én knott stikke ut på hver side.", "Проденьте ось 5L через обе вершины и шестерню.\nОставьте по одному делению с каждой стороны.", "Schiebe eine 5L-Achse durch beide Spitzen und das Zahnrad.\nLass auf beiden Seiten eine Noppe frei."]
+        - plate: flipper-sumo-core-step-48
+          tray: 32271-0:2
+          hint: moduleView secondFront
+          text: ["Press the short ends of both bent beams onto the axle from opposite sides.\nPoint both long ends forwards and down.\nLeave a little play so the axle turns.", "Trykk de korte endene av begge vinkelbjelkene inn fra hver sin side.\nPek de lange endene frem og ned.\nLa det være litt klaring så akselen kan rotere.", "С двух сторон наденьте короткие концы изогнутых балок на ось.\nНаправьте длинные концы вперёд и вниз.\nОставьте зазор для вращения оси.", "Drücke die kurzen Enden beider Winkelbalken von beiden Seiten auf die Achse.\nRichte die langen Enden nach vorn und unten.\nLass der Achse etwas Spiel."]
+        - plate: flipper-sumo-core-step-49
+          tray: 32073-71:1
+          hint: moduleView
+          text: ["Push a 5L axle through both fork tips until flush.\nTurn the input axle to check the lift.", "Skyv en 5L-aksel gjennom begge gaffelspissene til den er i flukt.\nDrei drivakselen for å prøve løftet.", "Проденьте ось 5L заподлицо через концы вилки.\nПоверните ведущую ось и проверьте подъём.", "Schiebe eine 5L-Achse bündig durch beide Gabelspitzen.\nDrehe die Antriebsachse zur Probe."]
+        - plate: flipper-sumo-core-step-50
+          hint: fromFront secondBelow
+          text: ["Hold the chassis up. Aim the pins above and below the red hub.\nTurn the fork slightly to line up the axle.\nPress the fork into the motor from the front.", "Hold understellet oppe. Sikt på hullene over og under det røde navet.\nVri gaffelen litt for å rette inn akselen.\nTrykk gaffelen inn i motoren forfra.", "Поднимите шасси и совместите штифты с отверстиями над и под красной ступицей.\nЧуть поверните вилку, чтобы совместить ось с гнездом.\nПрижмите вилку к мотору спереди.", "Halte das Fahrgestell hoch und richte die Stifte über und unter der roten Nabe aus.\nDrehe die Gabel leicht, bis die Achse passt.\nDrücke die Gabel von vorn in den Motor."]
+    - title: ["Rear support", "Bakstøtte", "Задняя опора", "Heckstütze"]
+      steps:
+        - plate: flipper-sumo-core-step-51
+          tray: 2780-0:2
+          hint: fromBehind
+          text: ["From behind, fit black pins in the two outer holes below the motor socket.\nLeave the middle hole free.", "Sett svarte tapper inn bakfra i de to ytterste hullene under motorkontakten.\nLa det midterste hullet stå tomt.", "Сзади вставьте чёрные штифты в два крайних отверстия под разъёмом мотора.\nОставьте среднее отверстие свободным.", "Stecke schwarze Stifte von hinten in die beiden äußeren Löcher unter der Motorbuchse.\nDas mittlere Loch bleibt frei."]
+        - plate: flipper-sumo-core-step-52
+          tray: 2780-0:2
+          hint: fromBehind
+          text: ["From behind, fit black pins in the two outer holes below the motor socket.\nLeave the middle hole free.", "Sett svarte tapper inn bakfra i de to ytterste hullene under motorkontakten.\nLa det midterste hullet stå tomt.", "Сзади вставьте чёрные штифты в два крайних отверстия под разъёмом мотора.\nОставьте среднее отверстие свободным.", "Stecke schwarze Stifte von hinten in die beiden äußeren Löcher unter der Motorbuchse.\nDas mittlere Loch bleibt frei."]
+        - plate: flipper-sumo-core-step-53
+          tray: 32525-4:1
+          hint: fromBehind
+          text: ["Lift cable A above the row of pins.\nFrom behind, press the red 11-hole beam onto all four pins.", "Løft kabel A over raden med tapper.\nTrykk den røde bjelken med 11 hull på alle fire tappene bakfra.", "Поднимите кабель A над рядом штифтов.\nСзади наденьте красную балку с 11 отверстиями на все четыре штифта.", "Hebe Kabel A über die Stiftreihe.\nDrücke den roten 11-Loch-Balken von hinten auf alle vier Stifte."]
+        - plate: flipper-sumo-core-step-54
+          tray: 4519-71:1 6558-1:1
+          hint: fromBehind
+          text: ["Centre a 3L axle in the second hole from the rear.\nFrom the same side, push a blue pin into the last hole, long end first.\nHold both until step 56.", "Sentrer en 3L-aksel i det nest bakerste hullet.\nSkyv en blå pinne inn i det siste hullet fra samme side, lang ende først.\nHold begge til trinn 56.", "Установите ось 3L по центру второго отверстия сзади.\nС той же стороны вставьте синий штифт в последнее отверстие длинным концом вперёд.\nПридерживайте обе детали до шага 56.", "Schiebe eine 3L-Achse mittig in das zweite Loch von hinten.\nStecke von derselben Seite einen blauen Stift mit dem langen Ende zuerst ins letzte Loch.\nHalte beide bis Schritt 56."]
+        - plate: flipper-sumo-core-step-55
+          tray: 32140-0:1
+          hint: fromBehind
+          text: ["Slide the cross hole over the axle and the next hole over the pin.\nPoint the short end down.", "Skyv krysshullet over akselen og neste hull over pinnen.\nLa den korte enden peke ned.", "Наденьте балку крестовым отверстием на ось и соседним на штифт.\nНаправьте короткий конец вниз.", "Schiebe das Kreuzloch auf die Achse und das nächste Loch auf den Stift.\nDas kurze Ende zeigt nach unten."]
+        - plate: flipper-sumo-core-step-56
+          tray: 32140-0:1
+          hint: fromBehind
+          text: ["Slide the cross hole over the axle and the next hole over the pin.\nPoint the short end down.", "Skyv krysshullet over akselen og neste hull over pinnen.\nLa den korte enden peke ned.", "Наденьте балку крестовым отверстием на ось и соседним на штифт.\nНаправьте короткий конец вниз.", "Schiebe das Kreuzloch auf die Achse und das nächste Loch auf den Stift.\nDas kurze Ende zeigt nach unten."]
+        - plate: flipper-sumo-core-step-57
+          tray: 32073-71:1
+          hint: fromBehind
+          text: ["Slide a 5L axle through the two bottom holes.\nLeave one stud on each side and hold it until step 61.", "Skyv en 5L-aksel gjennom de to nederste hullene.\nLa én knott stikke ut på hver side og hold akselen til trinn 61.", "Вставьте ось 5L в оба нижних отверстия.\nОставьте по одному делению с обеих сторон и держите ось до шага 61.", "Schiebe eine 5L-Achse durch beide unteren Löcher.\nLass je eine Noppe frei und halte die Achse bis Schritt 61."]
+        - plate: flipper-sumo-core-step-58
+          tray: 4185a-71:1
+          hint: fromBehind
+          text: ["From outside, slide a pulley up to the bent beam.", "Skyv en trinse inn utenfra til vinkelbjelken.", "Снаружи наденьте шкив до изогнутой балки.", "Schiebe von außen eine Riemenscheibe bis zum Winkelbalken."]
+        - plate: flipper-sumo-core-step-59
+          tray: 32123a-14:1
+          hint: fromBehind
+          text: ["Fit a half bush flush with the end.\nLeave the roller free to turn.", "Sett en halv bøssing i flukt med enden.\nSjekk at trinsen kan rotere.", "Установите полувтулку заподлицо с концом оси.\nШкив должен свободно вращаться.", "Stecke eine halbe Buchse bündig auf das Ende.\nDie Rolle muss sich frei drehen."]
+        - plate: flipper-sumo-core-step-60
+          tray: 4185a-71:1
+          hint: fromBehind
+          text: ["From outside, slide a pulley up to the bent beam.", "Skyv en trinse inn utenfra til vinkelbjelken.", "Снаружи наденьте шкив до изогнутой балки.", "Schiebe von außen eine Riemenscheibe bis zum Winkelbalken."]
+        - plate: flipper-sumo-core-step-61
+          tray: 32123a-14:1
+          hint: fromBehind
+          text: ["Fit a half bush flush with the end.\nLeave the roller free to turn.", "Sett en halv bøssing i flukt med enden.\nSjekk at trinsen kan rotere.", "Установите полувтулку заподлицо с концом оси.\nШкив должен свободно вращаться.", "Stecke eine halbe Buchse bündig auf das Ende.\nDie Rolle muss sich frei drehen."]
+    - title: ["EV3 brick", "EV3-kloss", "Модуль EV3", "EV3-Stein"]
+      steps:
+        - plate: flipper-sumo-core-step-62
+          tray: 43093-1:2
+          hint: fromBehind
+          text: ["From behind, push the round ends into the middle holes above the motor sockets.", "Trykk de runde endene inn bakfra i de midterste hullene over motorkontaktene.", "Сзади вставьте круглые концы в средние отверстия над разъёмами моторов.", "Drücke die runden Enden von hinten in die mittleren Löcher über den Motorbuchsen."]
+        - plate: flipper-sumo-core-step-63
+          tray: 42003-4:2
+          hint: fromBehind
+          text: ["Point the red connectors inwards with the round holes facing up.\nFrom behind, press them onto the cross ends.\nKeep them level until the beam in step 67 joins them.", "Vend de røde koblingene innover med de runde hullene opp.\nTrykk dem på kryssendene bakfra.\nHold dem vannrett til bjelken i trinn 67 binder dem sammen.", "Направьте красные соединители к центру круглыми отверстиями вверх.\nСзади наденьте их на крестовые концы.\nДержите их горизонтально, пока не соедините балкой в шаге 67.", "Richte die roten Verbinder nach innen, die runden Löcher nach oben.\nDrücke sie von hinten auf die Kreuzenden.\nHalte sie waagerecht, bis der Balken in Schritt 67 sie verbindet."]
+        - plate: flipper-sumo-core-step-64
+          tray: 6558-1:2
+          hint: fromBehind
+          text: ["Support the red connector from below.\nPush two long pins down into it, short ends first.", "Støtt den røde koblingen nedenfra.\nTrykk to lange tapper ned i den med de korte endene først.", "Поддерживайте красный соединитель снизу.\nСверху вставьте в него два длинных штифта короткими концами вперёд.", "Stütze den roten Verbinder von unten ab.\nDrücke zwei lange Stifte von oben mit den kurzen Enden voran hinein."]
+        - plate: flipper-sumo-core-step-65
+          tray: 6558-1:2
+          hint: fromBehind
+          text: ["Support the red connector from below.\nPush two long pins down into it, short ends first.", "Støtt den røde koblingen nedenfra.\nTrykk to lange tapper ned i den med de korte endene først.", "Поддерживайте красный соединитель снизу.\nСверху вставьте в него два длинных штифта короткими концами вперёд.", "Stütze den roten Verbinder von unten ab.\nDrücke zwei lange Stifte von oben mit den kurzen Enden voran hinein."]
+        - plate: flipper-sumo-core-step-66
+          tray: 6558-1:2
+          hint: fromFront
+          text: ["Press the short ends into the top of the upright frame.\nLeave the centre hole empty.", "Trykk de korte endene ned i den stående rammen.\nLa hullet i midten stå tomt.", "Вставьте короткие концы сверху в вертикальную рамку.\nОставьте центральное отверстие свободным.", "Drücke die kurzen Enden oben in den stehenden Rahmen.\nLass das mittlere Loch frei."]
+        - plate: flipper-sumo-core-step-67
+          tray: 32524-0:1
+          hint: fromBehind
+          text: ["Press the 7-hole beam down over all four pins to join the rear supports.\nLeave one stud of each pin above the beam.", "Trykk bjelken med 7 hull ned på alle fire tappene for å koble de bakre støttene sammen.\nLa hver tapp stikke én knott over bjelken.", "Соедините задние опоры, надев сверху балку с 7 отверстиями на все четыре штифта.\nКаждый штифт должен выступать над балкой на одно деление.", "Drücke den 7-Loch-Balken von oben auf alle vier Stifte, um die hinteren Stützen zu verbinden.\nJeder Stift soll eine Noppe überstehen."]
+        - plate: flipper-sumo-core-step-68
+          tray: 32523-0:1
+          hint: fromFront
+          text: ["Press the 3-hole beam down onto the front pins.\nKeep the centre hole empty.", "Trykk bjelken med 3 hull ned på de fremre tappene.\nLa hullet i midten stå tomt.", "Сверху наденьте балку с 3 отверстиями на передние штифты.\nОставьте среднее отверстие свободным.", "Drücke den 3-Loch-Balken von oben auf die vorderen Stifte.\nLass das mittlere Loch frei."]
+        - plate: flipper-sumo-core-step-69
+          tray: 95646-15:1
+          hint: fromFront secondBelow
+          text: ["Fit the rechargeable pack or 6 AA cells and their flat cover.\nFace the numbered ports towards the fork.\nKeep the cables clear and press down onto all six pins.", "Sett inn batteripakken eller 6 AA-batterier med flatt lokk.\nRett portene med tall mot gaffelen.\nHold kablene unna og trykk klossen ned på alle seks tappene.", "Установите аккумулятор или 6 батареек AA с плоской крышкой.\nНаправьте порты с цифрами к вилке.\nОтведите кабели и прижмите модуль ко всем шести штифтам.", "Setze den Akku oder 6 AA-Batterien mit dem flachen Deckel ein.\nDie nummerierten Anschlüsse zeigen zur Gabel.\nHalte die Kabel frei und drücke den Stein auf alle sechs Stifte."]
+        - plate: flipper-sumo-core-step-70
+          tray: 2780-0:3
+          hint: fromFront
+          text: ["From outside, fit three black pins in the vertical row near the front of the EV3.", "Sett tre svarte tapper inn utenfra i den loddrette raden nær fronten på EV3-klossen.", "Снаружи вставьте три чёрных штифта в вертикальный ряд у переднего края модуля EV3.", "Stecke drei schwarze Stifte von außen in die senkrechte Reihe vorn am EV3-Stein."]
+        - plate: flipper-sumo-core-step-71
+          tray: 32009-0:1
+          hint: fromFront
+          text: ["From outside, press the double bend onto all three pins, long leg up.\nLeave the lower end free so the EV3 can lift off.", "Trykk den dobbeltbøyde bjelken på de tre tappene utenfra med den lange armen opp.\nLa den nedre enden være løs så EV3-klossen kan løftes av.", "Снаружи наденьте балку с двумя изгибами на три штифта длинным плечом вверх.\nОставьте нижний конец свободным, чтобы можно было снять модуль EV3.", "Drücke den doppelt gebogenen Balken von außen auf alle drei Stifte, langer Schenkel nach oben.\nLass das untere Ende frei, damit du den EV3-Stein abheben kannst."]
+        - plate: flipper-sumo-core-step-72
+          tray: 2780-0:3
+          hint: fromFront
+          text: ["From outside, fit three black pins in the vertical row near the front of the EV3.", "Sett tre svarte tapper inn utenfra i den loddrette raden nær fronten på EV3-klossen.", "Снаружи вставьте три чёрных штифта в вертикальный ряд у переднего края модуля EV3.", "Stecke drei schwarze Stifte von außen in die senkrechte Reihe vorn am EV3-Stein."]
+        - plate: flipper-sumo-core-step-73
+          tray: 32009-0:1
+          hint: fromFront
+          text: ["From outside, press the double bend onto all three pins, long leg up.\nLeave the lower end free so the EV3 can lift off.", "Trykk den dobbeltbøyde bjelken på de tre tappene utenfra med den lange armen opp.\nLa den nedre enden være løs så EV3-klossen kan løftes av.", "Снаружи наденьте балку с двумя изгибами на три штифта длинным плечом вверх.\nОставьте нижний конец свободным, чтобы можно было снять модуль EV3.", "Drücke den doppelt gebogenen Balken von außen auf alle drei Stifte, langer Schenkel nach oben.\nLass das untere Ende frei, damit du den EV3-Stein abheben kannst."]
+        - plate: flipper-sumo-core-step-74
+          tray: 6587-28:1
+          hint: fromFront mirrored
+          text: ["On the robot’s right, find the black beam beside the USB and SD slots.\nFrom outside, push the plain end of the studded 3L axle through the top cross hole.", "Finn den svarte bjelken ved USB- og SD-portene på robotens høyre side.\nSkyv 3L-akselen utenfra gjennom det øverste krysshullet med enden uten knott først.", "Справа на роботе найдите чёрную балку у разъёмов USB и SD.\nСнаружи вставьте ось 3L концом без выступа в верхнее крестовое отверстие.", "Suche rechts am Roboter den schwarzen Balken neben den USB- und SD-Anschlüssen.\nSchiebe die 3L-Achse von außen mit dem Ende ohne Noppe durch das oberste Kreuzloch."]
+        - plate: flipper-sumo-core-step-75
+          tray: 95652-15:1
+          hint: fromBehind
+          text: ["Point the ultrasonic sensor’s eyes straight ahead.\nFrom the robot’s left, slide the centre cross socket onto the axle.\nSlide until the tab touches the beam. About 7 mm of axle sticks out.", "Rett øynene på ultralydsensoren rett frem.\nSkyv det midterste krysshullet inn på akselen fra robotens venstre side.\nSkyv til festet berører bjelken. Omtrent 7 mm av akselen skal stikke ut.", "Направьте оба глаза ультразвукового датчика прямо вперёд.\nС левой стороны робота наденьте датчик центральным крестовым гнездом на ось.\nСдвиньте датчик до упора в балку. Конец оси должен выступать примерно на 7 мм.", "Richte beide Augen des Ultraschallsensors gerade nach vorn.\nSchiebe das mittlere Kreuzloch von der linken Roboterseite auf die Achse.\nSchiebe die Lasche bis an den Balken. Etwa 7 mm der Achse stehen über."]
+    - title: ["Drive wheels", "Drivhjul", "Ведущие колёса", "Antriebsräder"]
+      steps:
+        - plate: flipper-sumo-core-step-76
+          tray: 44294-71:1
+          hint: fromFront mirrored
+          text: ["From outside, slide a 7L axle into the centre of the red hub on the robot’s left.\nLeave 40 mm sticking out.", "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens venstre side.\nLa 40 mm stikke ut.", "Снаружи вставьте ось 7L в центр левой красной ступицы.\nСнаружи оставьте 40 мм.", "Schiebe eine 7L-Achse von außen in die Mitte der linken roten Nabe.\nLass 40 mm herausragen."]
+        - plate: flipper-sumo-core-step-77
+          tray: 3713-71:2
+          hint: fromFront
+          text: ["From outside, slide two full bushes up to the red hub.", "Skyv to hele bøssinger inn utenfra til det røde navet.", "Снаружи наденьте две полные втулки до красной ступицы.", "Schiebe von außen zwei ganze Buchsen bis zur roten Nabe."]
+        - plate: flipper-sumo-core-step-78
+          tray: 56908-71:1
+          hint: moduleView
+          text: ["Take a grey rim. Find the side with the cross hole.", "Ta en grå felg og finn siden med krysshullet.", "Возьмите серый обод и найдите сторону с крестовым отверстием.", "Nimm eine graue Felge und suche die Seite mit dem Kreuzloch."]
+        - plate: flipper-sumo-core-step-79
+          tray: 41897-0:1
+          hint: moduleView
+          text: ["Stretch a tyre over the rim.\nSeat both edges evenly.", "Tre et dekk på felgen.\nSjekk at begge kantene sitter jevnt.", "Натяните шину на обод.\nРасправьте оба края шины.", "Ziehe einen Reifen über die Felge.\nBeide Ränder sollen gleichmäßig sitzen."]
+        - plate: flipper-sumo-core-step-80
+          hint: fromFront secondFront
+          text: ["Slide the wheel onto the axle, cross hole first.\nStop at the bushes. One stud of axle stays free.\nCheck from outside. You should see thin spokes.", "Skyv hjulet inn på akselen med krysshullet først.\nStopp ved bøssingene. La én knott av akselen være fri.\nSe fra utsiden. Du skal se tynne eiker.", "Наденьте колесо на ось крестовым отверстием вперёд.\nСдвиньте до втулок. Оставьте одно деление оси свободным.\nСнаружи должны быть видны тонкие спицы.", "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.\nHalte an den Buchsen an. Eine Noppe der Achse bleibt frei.\nVon außen siehst du schmale Speichen."]
+        - plate: flipper-sumo-core-step-81
+          tray: 3713-71:1
+          hint: fromFront
+          text: ["Slide a full bush flush with the end.\nTurn the wheel and check that the tyre runs clear.", "Sett en hel bøssing i flukt med enden.\nDrei hjulet og sjekk at dekket går fritt.", "Наденьте полную втулку заподлицо с концом оси.\nПоверните колесо и убедитесь, что шина ничего не задевает.", "Schiebe eine ganze Buchse bündig auf das Ende.\nDrehe das Rad und prüfe, ob der Reifen frei läuft."]
+        - plate: flipper-sumo-core-step-82
+          tray: 44294-71:1
+          hint: fromFront mirrored
+          text: ["From outside, slide a 7L axle into the centre of the red hub on the robot’s right.\nLeave 40 mm sticking out.", "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens høyre side.\nLa 40 mm stikke ut.", "Снаружи вставьте ось 7L в центр правой красной ступицы.\nСнаружи оставьте 40 мм.", "Schiebe eine 7L-Achse von außen in die Mitte der rechten roten Nabe.\nLass 40 mm herausragen."]
+        - plate: flipper-sumo-core-step-83
+          tray: 3713-71:2
+          hint: fromFront
+          text: ["From outside, slide two full bushes up to the red hub.", "Skyv to hele bøssinger inn utenfra til det røde navet.", "Снаружи наденьте две полные втулки до красной ступицы.", "Schiebe von außen zwei ganze Buchsen bis zur roten Nabe."]
+        - plate: flipper-sumo-core-step-84
+          tray: 56908-71:1
+          hint: moduleView
+          text: ["Take a grey rim. Find the side with the cross hole.", "Ta en grå felg og finn siden med krysshullet.", "Возьмите серый обод и найдите сторону с крестовым отверстием.", "Nimm eine graue Felge und suche die Seite mit dem Kreuzloch."]
+        - plate: flipper-sumo-core-step-85
+          tray: 41897-0:1
+          hint: moduleView
+          text: ["Stretch a tyre over the rim.\nSeat both edges evenly.", "Tre et dekk på felgen.\nSjekk at begge kantene sitter jevnt.", "Натяните шину на обод.\nРасправьте оба края шины.", "Ziehe einen Reifen über die Felge.\nBeide Ränder sollen gleichmäßig sitzen."]
+        - plate: flipper-sumo-core-step-86
+          hint: fromFront secondFront
+          text: ["Slide the wheel onto the axle, cross hole first.\nStop at the bushes. One stud of axle stays free.\nCheck from outside. You should see thin spokes.", "Skyv hjulet inn på akselen med krysshullet først.\nStopp ved bøssingene. La én knott av akselen være fri.\nSe fra utsiden. Du skal se tynne eiker.", "Наденьте колесо на ось крестовым отверстием вперёд.\nСдвиньте до втулок. Оставьте одно деление оси свободным.\nСнаружи должны быть видны тонкие спицы.", "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.\nHalte an den Buchsen an. Eine Noppe der Achse bleibt frei.\nVon außen siehst du schmale Speichen."]
+        - plate: flipper-sumo-core-step-87
+          tray: 3713-71:1
+          hint: fromFront
+          text: ["Slide a full bush flush with the end.\nTurn the wheel and check that the tyre runs clear.", "Sett en hel bøssing i flukt med enden.\nDrei hjulet og sjekk at dekket går fritt.", "Наденьте полную втулку заподлицо с концом оси.\nПоверните колесо и убедитесь, что шина ничего не задевает.", "Schiebe eine ganze Buchse bündig auf das Ende.\nDrehe das Rad und prüfe, ob der Reifen frei läuft."]
+    - title: ["Front rail", "Frontbjelke", "Передняя балка", "Frontleiste"]
+      steps:
+        - plate: flipper-sumo-core-step-88
+          tray: 40490-0:1
+          hint: fromFront mirrored
+          text: ["From the robot’s right, slide the 9-hole beam across the top of the front frame.\nLeave two holes beyond the frame on each side.\nHold it there until the pins in step 89 secure it.", "Skyv bjelken med 9 hull fra robotens høyre side på tvers øverst på frontrammen.\nLa to hull stikke ut på hver side av rammen.\nHold bjelken på plass til tappene i trinn 89 fester den.", "С правой стороны робота задвиньте балку с 9 отверстиями вдоль верхнего края передней рамки.\nЗа рамку с каждой стороны должны выступать два отверстия.\nДержите балку, пока не закрепите её штифтами в шаге 89.", "Schiebe den 9-Loch-Balken von der rechten Roboterseite quer oben an den vorderen Rahmen.\nAuf jeder Seite stehen zwei Löcher über den Rahmen hinaus.\nHalte den Balken fest, bis ihn die Stifte in Schritt 89 sichern."]
+        - plate: flipper-sumo-core-step-89
+          tray: 6558-1:2
+          hint: fromFront
+          text: ["Count three holes from each end.\nFrom the front, push the long ends of the blue pins through the beam into the frame.", "Tell tre hull fra hver ende.\nSkyv de lange endene av de blå tappene forfra gjennom bjelken og inn i rammen.", "Отсчитайте по три отверстия от каждого конца.\nСпереди вставьте синие штифты длинными концами через балку в рамку.", "Zähle von jedem Ende drei Löcher ab.\nSchiebe die langen Enden der blauen Stifte von vorn durch den Balken in den Rahmen."]
+        - plate: flipper-sumo-core-step-90
+          tray: 2780-0:2
+          hint: fromFront
+          text: ["From the front, fit a black pin in the next hole outside each blue pin.", "Sett en svart tapp inn forfra i hullet rett utenfor hver blå tapp.", "Спереди вставьте по чёрному штифту рядом с каждым синим ближе к краю.", "Stecke von vorn je einen schwarzen Stift direkt außen neben den blauen."]
+        - plate: flipper-sumo-core-step-91
+          tray: 42003-4:2
+          hint: fromFront
+          text: ["Point both red connectors’ cross sockets inwards to clear the cable.\nFrom the front, press the connectors onto the pin pairs.", "Vend krysshullene på de røde koblingene innover for å gi plass til kabelen.\nTrykk koblingene på tappeparene forfra.", "Направьте крестовые отверстия красных соединителей к центру, чтобы оставить место для кабеля.\nСпереди наденьте соединители на пары штифтов.", "Richte die Kreuzlöcher der roten Verbinder nach innen, damit das Kabel Platz hat.\nDrücke die Verbinder von vorn auf die Stiftpaare."]
+        - plate: flipper-sumo-core-step-92
+          tray: 32062-4:2
+          hint: fromFront
+          text: ["Push a 2L axle down into each cross socket.\nLeave half of each axle above the beam.", "Skyv en 2L-aksel ned i hvert krysshull.\nLa halve lengden av hver aksel stikke opp.", "Вставьте сверху ось 2L в каждое крестообразное гнездо.\nОставьте половину каждой оси сверху.", "Schiebe je eine 2L-Achse von oben in die Kreuzlöcher.\nJede Achse steht zur Hälfte nach oben heraus."]
+    - title: ["Cables", "Kabler", "Кабели", "Kabel"]
+      steps:
+        - plate: flipper-sumo-core-step-93
+          hint: fromBehind secondBehind
+          text: ["Follow the medium motor cable over the red rear beam.\nLoop it behind the EV3 and plug it into A from the rear, latch up.", "Følg kabelen fra den mellomstore motoren over den røde bakbjelken.\nLag en løkke bak EV3-klossen og sett pluggen inn i A bakfra med låsetappen opp.", "Проведите кабель среднего мотора над задней красной балкой.\nСделайте петлю за модулем EV3 и вставьте штекер сзади в A защёлкой вверх.", "Führe das Kabel des mittleren Motors über den roten Heckbalken.\nLege eine Schlaufe hinter dem EV3 und stecke den Stecker von hinten in A, Lasche nach oben."]
+        - plate: flipper-sumo-core-step-94
+          tray: 11145-0:1
+          hint: fromBehind secondBehind
+          text: ["From behind, click a 25 cm cable into the left drive motor, latch up.\nThe free end goes to B in step 95.", "Klikk en kabel på 25 cm inn i venstre drivmotor bakfra med låsetappen opp.\nKoble den løse enden til B i trinn 95.", "Сзади вставьте кабель 25 см в левый ходовой мотор защёлкой вверх до щелчка.\nСвободный конец подключите к порту B в шаге 95.", "Stecke ein 25-cm-Kabel von hinten in den linken Antriebsmotor, bis die Lasche oben einrastet.\nDas freie Ende kommt in Schritt 95 in Anschluss B."]
+        - plate: flipper-sumo-core-step-95
+          hint: fromBehind secondBehind
+          text: ["Loop the left motor cable up to B.\nPlug it in from behind with the latch up.", "Legg kabelen fra venstre motor i en løkke opp til B.\nSett pluggen inn bakfra med låsetappen opp.", "Поднимите кабель левого мотора петлёй к порту B.\nВставьте штекер сзади защёлкой вверх.", "Führe das Kabel des linken Motors in einer Schlaufe nach oben zu B.\nStecke den Stecker von hinten mit der Lasche nach oben ein."]
+        - plate: flipper-sumo-core-step-96
+          tray: 11145-0:1
+          hint: fromBehind secondBehind
+          text: ["From behind, click a 25 cm cable into the right drive motor, latch up.\nThe free end goes to C in step 97.", "Klikk en kabel på 25 cm inn i høyre drivmotor bakfra med låsetappen opp.\nKoble den løse enden til C i trinn 97.", "Сзади вставьте кабель 25 см в правый ходовой мотор защёлкой вверх до щелчка.\nСвободный конец подключите к порту C в шаге 97.", "Stecke ein 25-cm-Kabel von hinten in den rechten Antriebsmotor, bis die Lasche oben einrastet.\nDas freie Ende kommt in Schritt 97 in Anschluss C."]
+        - plate: flipper-sumo-core-step-97
+          hint: fromBehind secondBehind
+          text: ["Bring the right motor cable behind the other loops to C.\nPlug it in from behind with the latch up.", "Før kabelen fra høyre motor bak de andre løkkene til C.\nSett pluggen inn bakfra med låsetappen opp.", "Проведите кабель правого мотора за остальными петлями к порту C.\nВставьте штекер сзади защёлкой вверх.", "Führe das Kabel des rechten Motors hinter den anderen Schlaufen zu C.\nStecke den Stecker von hinten mit der Lasche nach oben ein."]
+        - plate: flipper-sumo-core-step-98
+          hint: fromFront secondFront
+          text: ["From the front, click the colour sensor cable into 3, latch up.\nKeep the loop above the tyres and fork.", "Klikk kabelen fra fargesensoren inn i 3 forfra med låsetappen opp.\nHold løkken over dekkene og gaffelen.", "Спереди вставьте кабель датчика цвета в порт 3 до щелчка, защёлкой вверх.\nРасположите петлю над шинами и вилкой.", "Stecke das Kabel des Farbsensors von vorn in Anschluss 3, bis die Lasche oben einrastet.\nDie Schlaufe bleibt über Reifen und Gabel."]
+        - plate: flipper-sumo-core-step-99
+          tray: 11146-0:1
+          hint: fromBehind secondBehind
+          text: ["From behind, click a 35 cm cable into the ultrasonic sensor, latch up.\nThe free end goes to 4 in step 100.", "Klikk en kabel på 35 cm inn i ultralydsensoren bakfra med låsetappen opp.\nKoble den løse enden til 4 i trinn 100.", "Сзади вставьте кабель 35 см в ультразвуковой датчик защёлкой вверх до щелчка.\nСвободный конец подключите к порту 4 в шаге 100.", "Stecke ein 35-cm-Kabel von hinten in den Ultraschallsensor, bis die Lasche oben einrastet.\nDas freie Ende kommt in Schritt 100 in Anschluss 4."]
+        - plate: flipper-sumo-core-step-100
+          hint: fromFront secondFront
+          text: ["Bring the cable around the outside, below the eyes.\nClick it into 4 from the front with the latch up.", "Før kabelen rundt utsiden, under øynene.\nKlikk den inn i 4 forfra med låsetappen opp.", "Проведите кабель снаружи ниже глаз датчика.\nСпереди вставьте штекер в порт 4 защёлкой вверх до щелчка.", "Führe das Kabel außen unter den Augen entlang.\nStecke den Stecker von vorn in Anschluss 4, bis die Lasche oben einrastet."]
+        - plate: flipper-sumo-core-step-101
+          page: 1
+          hint: fromFront
+          text: ["Lower the fork until both tips touch the floor.\nKeep cable loops clear of the wheels and the 15° lift.\nUse a dark mat with a bright edge on the floor.", "Senk gaffelen til begge spissene berører gulvet.\nHold kablene unna hjulene og gaffelens løft på 15°.\nBruk en mørk matte med lys kant på gulvet.", "Опустите вилку до касания пола обоими концами.\nУберите кабели от колёс и оставьте место для подъёма на 15°.\nПоложите на пол тёмный коврик со светлым краем.", "Senke die Gabel, bis beide Spitzen den Boden berühren.\nHalte die Kabel von den Rädern und dem Gabelhub von 15° fern.\nLege eine dunkle Matte mit hellem Rand auf den Boden."]
+    - title: ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"]
+      steps:
+        - plate: flipper-sumo-core-step-102
+          hint: fromFront
+          optional: 1
+          text: ["Charge the pack in place below the numbered ports.\nAA change → find a helper, switch off and go to 107 with all cables connected.\nUse 103–106 only for cables that pull tight.", "Lad batteripakken på plass under portene med tall.\nBytte AA-batterier → finn en hjelper, slå av og gå til 107 med alle kablene tilkoblet.\nBruk 103–106 bare for kabler som strammes.", "Заряжайте аккумулятор на месте под пронумерованными портами.\nЗамена батареек AA → позовите помощника, выключите EV3 и перейдите к шагу 107, не отсоединяя кабели.\nШаги 103–106 нужны только для натянутых кабелей.", "Lade den eingebauten Akku unter den nummerierten Anschlüssen.\nAA-Wechsel → hol dir einen Helfer, schalte den EV3 aus und gehe mit allen Kabeln angeschlossen zu 107.\nNutze 103–106 nur für Kabel, die spannen."]
+        - plate: flipper-sumo-core-step-103
+          hint: fromFront
+          optional: 1
+          text: ["Only if 3 pulls tight, press its latch and unplug it at the EV3.\nLeave 4 connected at both ends.", "Bare hvis kabel 3 strammes, trykk inn låsetappen og trekk pluggen ut av EV3.\nLa kabel 4 være koblet til i begge ender.", "Если кабель 3 натянут, нажмите на защёлку и выньте штекер из EV3.\nОставьте оба конца кабеля 4 подключёнными.", "Nur wenn Kabel 3 spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.\nLass Kabel 4 an beiden Enden eingesteckt."]
+        - plate: flipper-sumo-core-step-104
+          hint: fromBehind
+          optional: 1
+          text: ["Only if C pulls tight, press its latch and unplug it at the EV3.\nLeave the other end in the right drive motor.", "Bare hvis kabel C strammes, trykk inn låsetappen og trekk pluggen ut av EV3.\nLa den andre enden sitte i høyre drivmotor.", "Если кабель C натянут, нажмите на защёлку и выньте штекер из EV3.\nОставьте другой конец в разъёме правого ходового мотора.", "Nur wenn Kabel C spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.\nLass das andere Ende in der Buchse des rechten Fahrmotors."]
+        - plate: flipper-sumo-core-step-105
+          hint: fromBehind
+          optional: 1
+          text: ["Only if B pulls tight, press its latch and unplug it at the EV3.\nLeave the other end in the left drive motor.", "Bare hvis kabel B strammes, trykk inn låsetappen og trekk pluggen ut av EV3.\nLa den andre enden sitte i venstre drivmotor.", "Если кабель B натянут, нажмите на защёлку и выньте штекер из EV3.\nОставьте другой конец в разъёме левого ходового мотора.", "Nur wenn Kabel B spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.\nLass das andere Ende in der Buchse des linken Fahrmotors."]
+        - plate: flipper-sumo-core-step-106
+          hint: fromBehind
+          optional: 1
+          text: ["Only if A pulls tight, press its latch and unplug it at the EV3.\nLeave the other end in the fork motor.", "Bare hvis kabel A strammes, trykk inn låsetappen og trekk pluggen ut av EV3.\nLa den andre enden sitte i gaffelmotoren.", "Если кабель A натянут, нажмите на защёлку и выньте штекер из EV3.\nОставьте другой конец в разъёме мотора вилки.", "Nur wenn Kabel A spannt, drücke die Lasche und ziehe den Stecker am EV3 ab.\nLass das andere Ende in der Buchse des Gabelmotors."]
+        - plate: flipper-sumo-core-step-107
+          hint: fromFront
+          optional: 1
+          text: ["Put a box or book at least 3 cm high on the table.\nTurn the robot upside down. Lay the EV3 on the box, screen down.\nLet the ultrasonic sensor and its cable hang over the edge.", "Legg en eske eller bok som er minst 3 cm høy på bordet.\nSnu roboten opp ned. Legg EV3 på esken med skjermen ned.\nLa ultralydsensoren og kabelen dens henge utenfor kanten.", "Положите на стол коробку или книгу толщиной не меньше 3 см.\nПереверните робота. Положите EV3 на коробку экраном вниз.\nУльтразвуковой датчик и его кабель должны свисать за край.", "Lege eine Schachtel oder ein Buch auf den Tisch, mindestens 3 cm hoch.\nDrehe den Roboter um. Lege den EV3 mit dem Display nach unten darauf.\nLass den Ultraschallsensor und sein Kabel über die Kante hängen."]
+        - plate: flipper-sumo-core-step-108
+          hint: fromFront
+          optional: 1
+          text: ["Keep a hand on the EV3 and the cables free.\nThe helper lifts the chassis with its six pins straight up 7 cm and holds it until 111.\nIf a cable tightens, lower the chassis. Unplug only that cable (103–106) and try again.", "Hold en hånd på EV3 og kablene fri.\nHjelperen løfter understellet med de seks tappene 7 cm rett opp og holder det til 111.\nStrammes en kabel? Senk understellet. Løsne bare den pluggen (103–106) og prøv igjen.", "Придерживайте EV3 рукой и не прижимайте кабели.\nПомощник поднимает шасси с шестью штифтами прямо вверх на 7 см и держит до шага 111.\nКабель натянулся? Опустите шасси. Отсоедините только этот штекер (103–106) и повторите.", "Halte den EV3 mit einer Hand fest und die Kabel frei.\nDer Helfer hebt das Fahrgestell mit den sechs Stiften 7 cm gerade an und hält es bis 111.\nSpannt ein Kabel, senkt das Fahrgestell. Löst nur diesen Stecker (103–106) und versucht es erneut."]
+        - plate: flipper-sumo-core-step-109
+          hint: fromLeft
+          optional: 1
+          text: ["Press both catches. Lift the lid about 5 cm, clear of the black side beams.\nSlide the lid out sideways between the EV3 and the chassis.\nTake out all six old AA cells.", "Trykk inn begge låsene. Løft lokket ca. 5 cm forbi de svarte sidebjelkene.\nSkyv lokket sidelengs ut mellom EV3 og understellet.\nTa ut alle seks gamle AA-batteriene.", "Нажмите на обе защёлки. Поднимите крышку на 5 см, выше чёрных боковых балок.\nВыдвиньте крышку вбок между EV3 и шасси.\nВыньте все шесть старых батареек AA.", "Drücke beide Rasten. Hebe den Deckel etwa 5 cm an, bis er über den Seitenbalken liegt.\nSchiebe den Deckel seitlich zwischen EV3 und Fahrgestell heraus.\nNimm alle sechs alten AA-Zellen heraus."]
+        - plate: flipper-sumo-core-step-110
+          hint: fromLeft
+          optional: 1
+          text: ["Slide the pack in sideways with its socket at the numbered ports.\nOr fit six new AA cells matching + and − and slide the lid in from the side.\nPress down until both catches click.", "Skyv batteripakken inn fra siden med kontakten ved portene med tall.\nEller sett i seks nye AA-batterier etter + og − og skyv lokket inn fra siden.\nTrykk ned til begge låsene klikker.", "Вдвиньте аккумулятор сбоку, разъёмом к портам с цифрами.\nИли вставьте шесть новых батареек AA по знакам + и − и вдвиньте крышку сбоку.\nНажмите до щелчка обеих защёлок.", "Schiebe den Akku seitlich ein. Die Ladebuchse zeigt zu den nummerierten Anschlüssen.\nOder setze sechs neue AA-Zellen nach + und − ein und schiebe den Deckel seitlich ein.\nDrücke nach unten, bis beide Rasten einrasten."]
+        - plate: flipper-sumo-core-step-111
+          hint: fromFront
+          optional: 1
+          text: ["Keep the cables clear of all six pins.\nLower the pins into the holes with the numbered ports facing the fork.\nPress the chassis and EV3 together.", "Hold kablene unna alle seks tappene.\nSenk tappene i hullene med de nummererte portene mot gaffelen.\nTrykk understellet og EV3 sammen.", "Отведите кабели от всех шести штифтов.\nОпустите штифты в отверстия, направив порты с цифрами к вилке.\nПрижмите шасси к EV3.", "Haltet die Kabel von allen sechs Stiften fern.\nSenkt die Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.\nDrückt Fahrgestell und EV3 zusammen."]
+        - plate: flipper-sumo-core-step-112
+          hint: fromFront
+          optional: 1
+          text: ["Stand the robot on its wheels.\nRefit only loose plugs, latches up. A–C go in from the back, 3 from the front.\nCheck all five cables against step 101.", "Sett roboten på hjulene.\nSett inn bare løse plugger med låsetappen opp. A–C bakfra, 3 forfra.\nSjekk alle fem kablene mot trinn 101.", "Поставьте робота на колёса.\nВставьте только снятые штекеры защёлкой вверх. A–C сзади, 3 спереди.\nСверьте все пять кабелей с шагом 101.", "Stellt den Roboter auf die Räder.\nSteckt nur lose Stecker mit der Lasche nach oben ein. A–C von hinten, 3 von vorn.\nVergleicht alle fünf Kabel mit Schritt 101."]
