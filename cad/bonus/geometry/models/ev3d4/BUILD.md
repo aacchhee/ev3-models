@@ -16,7 +16,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **435** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
-## 1 / 156
+## 1 / 161
 
 [PDF 2](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=2) · 6 × `2780:0` · 1 × `64179:71`
 
@@ -24,13 +24,15 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Legg den grå rammen flatt. Tell hullene på hver langside fra samme kortside. Sett svarte pinner i hull 1 og 5 ovenfra og i hull 2 utenfra.
 
-**RU** · Положите серую раму плашмя. Считайте отверстия на обеих длинных сторонах от одной и той же короткой стороны. Вставьте чёрные штифты в отверстия 1 и 5 сверху, а в отверстие 2 — снаружи.
+**RU** · Положите серую раму плашмя. Считайте отверстия на обеих длинных сторонах от одной и той же короткой стороны. Вставьте чёрные штифты в отверстия 1 и 5 сверху, а в отверстие 2 вставьте снаружи.
 
 **DE** · Lege den grauen Rahmen flach hin. Zähle die Löcher jeder langen Seite von derselben kurzen Seite aus. Stecke schwarze Stifte von oben in die Löcher 1 und 5 und von außen in Loch 2.
 
 ![EV3D4 · 1](steps/ev3d4-01.png)
 
-## 2 / 156
+![EV3D4 · 1a](steps/ev3d4-01a.png)
+
+## 2 / 161
 
 [PDF 3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=3) · 4 × `87082:71`
 
@@ -44,7 +46,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 2](steps/ev3d4-02.png)
 
-## 3 / 156
+![EV3D4 · 2a](steps/ev3d4-02a.png)
+
+## 3 / 161
 
 [PDF 4](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=4) · 2 × `2780:0` · 2 × `32054:4` · 2 × `32525:4`
 
@@ -58,7 +62,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 3](steps/ev3d4-03.png)
 
-## 4 / 156
+![EV3D4 · 3a](steps/ev3d4-03a.png)
+
+## 4 / 161
 
 [PDF 5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=5) · 2 × `6558:1` · 1 × `99455:15`
 
@@ -72,7 +78,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 4](steps/ev3d4-04.png)
 
-## 5 / 156
+## 5 / 161
 
 [PDF 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=6) · 2 × `2780:0` · 2 × `48989:71`
 
@@ -86,7 +92,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 5](steps/ev3d4-05.png)
 
-## 6 / 156
+![EV3D4 · 5a](steps/ev3d4-05a.png)
+
+## 6 / 161
 
 [PDF 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=7) · 4 × `2780:0` · 2 × `32526:0`
 
@@ -100,7 +108,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 6](steps/ev3d4-06.png)
 
-## 7 / 156
+![EV3D4 · 6a](steps/ev3d4-06a.png)
+
+## 7 / 161
 
 [PDF 8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=8) · 2 × `32556:19` · 2 × `6558:1`
 
@@ -114,7 +124,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 7](steps/ev3d4-07.png)
 
-## 8 / 156
+## 8 / 161
 
 [PDF 9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=9) · 2 × `32316:0`
 
@@ -128,7 +138,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 8](steps/ev3d4-08.png)
 
-## 9 / 156
+![EV3D4 · 8a](steps/ev3d4-08a.png)
+
+## 9 / 161
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=10) · 1 × `40490:0` · 1 × `64393:15` · 1 × `64681:15` · 2 × `6558:1`
 
@@ -142,7 +154,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 9](steps/ev3d4-09.png)
 
-## 10 / 156
+## 10 / 161
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=10) · 6 × `2780:0` · 1 × `32523:0` · 2 × `32526:0`
 
@@ -156,7 +168,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 10](steps/ev3d4-10.png)
 
-## 11 / 156
+## 11 / 161
 
 [PDF 10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=10)
 
@@ -170,7 +182,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 11](steps/ev3d4-11.png)
 
-## 12 / 156
+## 12 / 161
 
 [PDF 11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=11) · 2 × `32348:0`
 
@@ -184,7 +196,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 12](steps/ev3d4-12.png)
 
-## 13 / 156
+## 13 / 161
 
 [PDF 12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=12) · 1 × 25 cm
 
@@ -198,7 +210,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 13](steps/ev3d4-13.png)
 
-## 14 / 156
+## 14 / 161
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=13) · 1 × `32271:0` · 2 × `4519:71` · 3 × `6558:1`
 
@@ -212,7 +224,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 14](steps/ev3d4-14.png)
 
-## 15 / 156
+## 15 / 161
 
 [PDF 14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=14) · 2 × `3713:4` · 2 × `98347:15`
 
@@ -226,7 +238,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 15](steps/ev3d4-15.png)
 
-## 16 / 156
+![EV3D4 · 15a](steps/ev3d4-15a.png)
+
+![EV3D4 · 15b](steps/ev3d4-15b.png)
+
+## 16 / 161
 
 [PDF 15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=15) · 2 × `42003:4` · 2 × `98347:15`
 
@@ -240,7 +256,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 16](steps/ev3d4-16.png)
 
-## 17 / 156
+![EV3D4 · 16a](steps/ev3d4-16a.png)
+
+## 17 / 161
 
 [PDF 16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=16) · 1 × `64391:15` · 1 × `64683:15`
 
@@ -254,7 +272,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 17](steps/ev3d4-17.png)
 
-## 18 / 156
+![EV3D4 · 17a](steps/ev3d4-17a.png)
+
+## 18 / 161
 
 [PDF 17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=17) · 2 × `6587:19`
 
@@ -268,7 +288,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 18](steps/ev3d4-18.png)
 
-## 19 / 156
+![EV3D4 · 18a](steps/ev3d4-18a.png)
+
+## 19 / 161
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=18) · 1 × `32184:4` · 2 × `4519:71`
 
@@ -282,7 +304,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 19](steps/ev3d4-19.png)
 
-## 20 / 156
+## 20 / 161
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=19) · 2 × `32034:4` · 1 × `87082:71`
 
@@ -296,7 +318,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 20](steps/ev3d4-20.png)
 
-## 21 / 156
+![EV3D4 · 20a](steps/ev3d4-20a.png)
+
+![EV3D4 · 20b](steps/ev3d4-20b.png)
+
+## 21 / 161
 
 [PDF 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=20) · 1 × `60483:0` · 2 × `6536:4` · 1 × `6558:1`
 
@@ -310,7 +336,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 21](steps/ev3d4-21.png)
 
-## 22 / 156
+![EV3D4 · 21a](steps/ev3d4-21a.png)
+
+![EV3D4 · 21b](steps/ev3d4-21b.png)
+
+## 22 / 161
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=21) · 2 × `43093:1`
 
@@ -324,7 +354,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 22](steps/ev3d4-22.png)
 
-## 23 / 156
+![EV3D4 · 22a](steps/ev3d4-22a.png)
+
+## 23 / 161
 
 [PDF 22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=22)
 
@@ -338,7 +370,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 23](steps/ev3d4-23.png)
 
-## 24 / 156
+![EV3D4 · 23a](steps/ev3d4-23a.png)
+
+## 24 / 161
 
 [PDF 23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=23) · 1 × `32184:4`
 
@@ -352,7 +386,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 24](steps/ev3d4-24.png)
 
-## 25 / 156
+![EV3D4 · 24a](steps/ev3d4-24a.png)
+
+## 25 / 161
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=24) · 1 × `32062:4` · 1 × `3673:71` · 1 × `42610:71` · 1 × `92907:71`
 
@@ -366,7 +402,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 25](steps/ev3d4-25.png)
 
-## 26 / 156
+![EV3D4 · 25a](steps/ev3d4-25a.png)
+
+![EV3D4 · 25b](steps/ev3d4-25b.png)
+
+## 26 / 161
 
 [PDF 24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=24)
 
@@ -380,7 +420,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 26](steps/ev3d4-26.png)
 
-## 27 / 156
+![EV3D4 · 26a](steps/ev3d4-26a.png)
+
+## 27 / 161
 
 [PDF 25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=25) · 1 × `3706:0` · 1 × `42003:4`
 
@@ -394,7 +436,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 27](steps/ev3d4-27.png)
 
-## 28 / 156
+![EV3D4 · 27a](steps/ev3d4-27a.png)
+
+## 28 / 161
 
 [PDF 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=26) · 2 × `32123b:14` · 1 × `42003:4`
 
@@ -408,7 +452,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 28](steps/ev3d4-28.png)
 
-## 29 / 156
+![EV3D4 · 28a](steps/ev3d4-28a.png)
+
+## 29 / 161
 
 [PDF 27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=27) · 2 × `32039:71` · 2 × `32062:4` · 2 × `43093:1`
 
@@ -422,7 +468,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 29](steps/ev3d4-29.png)
 
-## 30 / 156
+![EV3D4 · 29a](steps/ev3d4-29a.png)
+
+![EV3D4 · 29b](steps/ev3d4-29b.png)
+
+## 30 / 161
 
 [PDF 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=28) · 2 × `32138:71`
 
@@ -436,7 +486,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 30](steps/ev3d4-30.png)
 
-## 31 / 156
+![EV3D4 · 30a](steps/ev3d4-30a.png)
+
+![EV3D4 · 30b](steps/ev3d4-30b.png)
+
+## 31 / 161
 
 [PDF 29](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=29) · 2 × `32140:0`
 
@@ -450,7 +504,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 31](steps/ev3d4-31.png)
 
-## 32 / 156
+![EV3D4 · 31a](steps/ev3d4-31a.png)
+
+## 32 / 161
 
 [PDF 30–31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=30)
 
@@ -458,27 +514,31 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Hold foten foran de røde bjelkene. Trykk de ledige hullene i de to L-bjelkene på de nederste pinnene, de røde i hull 2 og de svarte i hull 3 ovenfra. Kabelen blir liggende mellom L-bjelkene.
 
-**RU** · Держите стопу перед красными балками. Наденьте свободные отверстия двух Г-образных балок на нижние штифты: красные входят в отверстие 2, чёрные — в отверстие 3 сверху. Кабель остаётся между Г-образными балками.
+**RU** · Держите стопу перед красными балками. Наденьте свободные отверстия двух Г-образных балок на нижние штифты: красные входят в отверстие 2, чёрные входят в отверстие 3 сверху. Кабель остаётся между Г-образными балками.
 
 **DE** · Halte den Fuß vor die roten Träger. Drücke die freien Löcher der zwei L-Träger auf die unteren Stifte, die roten in Loch 2 und die schwarzen in Loch 3 von oben. Das Kabel bleibt zwischen den L-Trägern.
 
 ![EV3D4 · 32](steps/ev3d4-32.png)
 
-## 33 / 156
+![EV3D4 · 32a](steps/ev3d4-32a.png)
+
+## 33 / 161
 
 [PDF 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=32) · 1 × `43093:1` · 2 × `6558:1` · 1 × `95658:15`
 
-**EN** · Build the left leg. Stand a large motor up, red hub down, white back towards you. Three holes lie above the hub: push a long blue pin, long end first, into the top hole and a blue axle pin, cross end first, into the middle hole, both from the left. Push a long blue pin, short end first, into the bottom hole from the right.
+**EN** · Stand the left motor hub down, back towards you. From the left, fit a long blue pin at the top, long end first, and an axle pin in the middle, cross first. From the right, fit a long blue pin below, short end first.
 
-**NB** · Bygg det venstre beinet. Sett en stor motor på høykant med det røde navet ned og den hvite baksiden mot deg. Tre hull ligger over navet: skyv en lang blå pinne, den lange enden først, inn i det øverste hullet og en blå akselpinne, kryssenden først, inn i det midterste, begge fra venstre. Skyv en lang blå pinne, den korte enden først, inn i det nederste hullet fra høyre.
+**NB** · Sett venstre motor med navet ned og baksiden mot deg. Fra venstre setter du en lang blå pinne øverst, lang ende først, og en akselpinne i midten, kryssenden først. Sett inn en lang blå pinne nederst fra høyre, kort ende først.
 
-**RU** · Соберите левую ногу. Поставьте большой мотор красной ступицей вниз, белой задней стороной к себе. Над ступицей есть три отверстия: слева вставьте в верхнее длинный синий штифт длинным концом, а в среднее — синий осевой штифт крестовым концом. Справа вставьте в нижнее отверстие длинный синий штифт коротким концом.
+**RU** · Поставьте левый мотор ступицей вниз, задней стороной к себе. Слева вставьте вверху длинный синий штифт длинным концом, в середине осевой штифт крестовым концом. Справа вставьте внизу длинный синий штифт коротким концом.
 
-**DE** · Baue das linke Bein. Stelle einen großen Motor auf, die rote Nabe unten, die weiße Rückseite zu dir. Über der Nabe liegen drei Löcher: Schiebe von links einen langen blauen Stift, langes Ende zuerst, in das obere und einen blauen Achsstift, Kreuzende zuerst, in das mittlere Loch. Schiebe von rechts einen langen blauen Stift, kurzes Ende zuerst, in das untere Loch.
+**DE** · Stelle den linken Motor mit der Nabe nach unten und der Rückseite zu dir. Stecke von links oben einen langen blauen Stift mit dem langen Ende und mittig einen Achsstift mit dem Kreuzende ein. Stecke unten von rechts einen langen blauen Stift mit dem kurzen Ende ein.
 
 ![EV3D4 · 33](steps/ev3d4-33.png)
 
-## 34 / 156
+![EV3D4 · 33a](steps/ev3d4-33a.png)
+
+## 34 / 161
 
 [PDF 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=33) · 1 × `2780:0` · 2 × `32523:0`
 
@@ -492,7 +552,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 34](steps/ev3d4-34.png)
 
-## 35 / 156
+![EV3D4 · 34a](steps/ev3d4-34a.png)
+
+## 35 / 161
 
 [PDF 34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=34) · 1 × `32013:4` · 1 × `32523:0` · 1 × `43093:1` · 1 × `48989:71`
 
@@ -506,7 +568,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 35](steps/ev3d4-35.png)
 
-## 36 / 156
+![EV3D4 · 35a](steps/ev3d4-35a.png)
+
+## 36 / 161
 
 [PDF 35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=35) · 1 × `32123b:14` · 1 × `32184:4` · 1 × `87083:72`
 
@@ -520,7 +584,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 36](steps/ev3d4-36.png)
 
-## 37 / 156
+![EV3D4 · 36a](steps/ev3d4-36a.png)
+
+## 37 / 161
 
 [PDF 36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=36) · 2 × `43093:1`
 
@@ -534,7 +600,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 37](steps/ev3d4-37.png)
 
-## 38 / 156
+## 38 / 161
 
 [PDF 37](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=37) · 1 × `2815:0` · 1 × `4185a:71`
 
@@ -548,7 +614,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 38](steps/ev3d4-38.png)
 
-## 39 / 156
+![EV3D4 · 38a](steps/ev3d4-38a.png)
+
+## 39 / 161
 
 [PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=38) · 3 × `2780:0` · 1 × `64683:15`
 
@@ -562,7 +630,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 39](steps/ev3d4-39.png)
 
-## 40 / 156
+![EV3D4 · 39a](steps/ev3d4-39a.png)
+
+## 40 / 161
 
 [PDF 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=39) · 1 × `41678:4`
 
@@ -576,7 +646,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 40](steps/ev3d4-40.png)
 
-## 41 / 156
+## 41 / 161
 
 [PDF 40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=40) · 1 × `32140:0` · 1 × `99008:19`
 
@@ -590,7 +660,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 41](steps/ev3d4-41.png)
 
-## 42 / 156
+## 42 / 161
 
 [PDF 41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=41) · 1 × `32013:4` · 1 × `32073:71`
 
@@ -604,7 +674,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 42](steps/ev3d4-42.png)
 
-## 43 / 156
+![EV3D4 · 42a](steps/ev3d4-42a.png)
+
+## 43 / 161
 
 [PDF 42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=42) · 1 × `32072:0` · 1 × `3713:4` · 1 × `42610:71` · 1 × `60483:0`
 
@@ -618,7 +690,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 43](steps/ev3d4-43.png)
 
-## 44 / 156
+![EV3D4 · 43a](steps/ev3d4-43a.png)
+
+![EV3D4 · 43b](steps/ev3d4-43b.png)
+
+## 44 / 161
 
 [PDF 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=43)
 
@@ -632,21 +708,25 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 44](steps/ev3d4-44.png)
 
-## 45 / 156
+![EV3D4 · 44a](steps/ev3d4-44a.png)
+
+## 45 / 161
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=44) · 1 × `32073:71` · 1 × `32271:0` · 1 × `41669:15` · 3 × `60483:0` · 1 × `6558:1`
 
-**EN** · Build the lower arm on the table. Push a grey 5L axle into the cross hole of the short arm of a long bent beam, and a long blue pin, short end first, into the hole beside it. Slide three 2L beams on, cross holes on the axle. Push a white tooth onto the axle, its tip up.
+**EN** · On the short arm, fit a 5L axle in the cross hole and a long blue pin beside it, short end first. Fit three 2L beams, cross holes on the axle. Add the white tooth, tip up.
 
-**NB** · Bygg den nederste armen på bordet. Skyv en grå 5L-aksel inn i krysshullet i den korte armen på en lang bøyd bjelke, og en lang blå pinne, den korte enden først, inn i hullet ved siden av. Skyv på tre 2L-bjelker med krysshullene på akselen. Skyv en hvit tann på akselen, med spissen opp.
+**NB** · Sett en 5L-aksel i krysshullet på den korte armen og en lang blå pinne ved siden av, kort ende først. Tre på tre 2L-bjelker med krysshullene på akselen. Sett på den hvite tannen, spiss opp.
 
-**RU** · Соберите нижний рычаг на столе. Вставьте серую ось 5L в крестовое отверстие короткого плеча длинной изогнутой балки, а в соседнее отверстие — длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Наденьте на ось белый зуб остриём вверх.
+**RU** · В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Добавьте белый зуб остриём вверх.
 
-**DE** · Baue den unteren Arm auf dem Tisch. Schiebe eine graue 5L-Achse in das Kreuzloch am kurzen Arm eines langen gebogenen Trägers und einen langen blauen Stift, kurzes Ende zuerst, in das Loch daneben. Schiebe drei 2L-Träger auf, die Kreuzlöcher auf der Achse. Schiebe einen weißen Zahn auf die Achse, die Spitze nach oben.
+**DE** · Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein. Stecke drei 2L-Träger mit den Kreuzlöchern auf die Achse, dann den weißen Zahn mit der Spitze nach oben.
 
 ![EV3D4 · 45](steps/ev3d4-45.png)
 
-## 46 / 156
+![EV3D4 · 45a](steps/ev3d4-45a.png)
+
+## 46 / 161
 
 [PDF 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=44)
 
@@ -654,13 +734,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Drei modellen litt, og skyv armen på fra høyre. Endehullet i den lange delen går på den grå 5L-akselen, hull 3 på den svarte pinnen. 2L-bjelkene går foran motoren.
 
-**RU** · Немного поверните модель и наденьте рычаг справа. Крайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 — на чёрный штифт. Балки 2L проходят перед мотором.
+**RU** · Немного поверните модель и наденьте рычаг справа. Крайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 наденьте на чёрный штифт. Балки 2L проходят перед мотором.
 
 **DE** · Drehe das Modell ein wenig und schiebe den Arm von rechts an. Das Endloch des langen Arms kommt auf die graue 5L-Achse, Loch 3 auf den schwarzen Stift. Die 2L-Träger liegen vor dem Motor.
 
 ![EV3D4 · 46](steps/ev3d4-46.png)
 
-## 47 / 156
+## 47 / 161
 
 [PDF 45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=45) · 1 × `41669:4`
 
@@ -674,7 +754,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 47](steps/ev3d4-47.png)
 
-## 48 / 156
+![EV3D4 · 47a](steps/ev3d4-47a.png)
+
+## 48 / 161
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=46) · 1 × 25 cm
 
@@ -688,7 +770,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 48](steps/ev3d4-48.png)
 
-## 49 / 156
+## 49 / 161
 
 [PDF 47](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=47) · 1 × `32009:0` · 2 × `6558:1`
 
@@ -702,35 +784,39 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 49](steps/ev3d4-49.png)
 
-## 50 / 156
+## 50 / 161
 
 [PDF 48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=48) · 2 × `2780:0` · 2 × `4519:71` · 1 × `6558:1`
 
-**EN** · Work from the right. Put a black pin into the red connector at the top and another into hole 6 of the bent beam, counted from the bottom. Put a long blue pin, short end first, into the last but one hole at the top. Push a 3L axle into the last hole, level with the far side, and one halfway through the lowest hole.
+**EN** · From the right, put black pins in the red connector and hole 6 from below. Fit a long blue pin one hole below the top, short end first. Insert 3L axles flush at the top and halfway at the bottom.
 
-**NB** · Arbeid fra høyre. Sett en svart pinne i den røde koblingen øverst og en i hull 6 i den bøyde bjelken, talt nedenfra. Sett en lang blå pinne, den korte enden først, i det nest siste hullet øverst. Skyv en 3L-aksel inn i det siste hullet, jevnt med den andre siden, og en halvveis gjennom det nederste hullet.
+**NB** · Sett svarte pinner fra høyre i den røde koblingen og hull 6 nedenfra. Sett en lang blå pinne i nest øverste hull, kort ende først. Skyv en 3L-aksel jevnt med baksiden øverst og en halvveis inn nederst.
 
-**RU** · Работайте справа. Вставьте чёрный штифт в красный соединитель наверху и ещё один в отверстие 6 изогнутой балки, считая снизу. В предпоследнее отверстие наверху вставьте длинный синий штифт коротким концом. Вставьте ось 3L в последнее отверстие вровень с дальней стороной, а ещё одну — до середины в самое нижнее.
+**RU** · Справа вставьте чёрные штифты в красный соединитель и в отверстие 6 снизу. Во второе отверстие сверху вставьте длинный синий штифт коротким концом. Вставьте оси 3L вверху вровень с дальней стороной и внизу до середины.
 
-**DE** · Arbeite von rechts. Stecke einen schwarzen Stift in den roten Verbinder oben und einen in Loch 6 des gebogenen Trägers, von unten gezählt. Stecke einen langen blauen Stift, kurzes Ende zuerst, in das vorletzte Loch oben. Schiebe eine 3L-Achse in das letzte Loch, bündig mit der anderen Seite, und eine zur Hälfte durch das unterste Loch.
+**DE** · Stecke von rechts schwarze Stifte in den roten Verbinder und Loch 6 von unten. Setze im zweiten Loch von oben einen langen blauen Stift mit dem kurzen Ende ein. Schiebe die 3L-Achsen oben hinten bündig und unten halb ein.
 
 ![EV3D4 · 50](steps/ev3d4-50.png)
 
-## 51 / 156
+![EV3D4 · 50a](steps/ev3d4-50a.png)
+
+## 51 / 161
 
 [PDF 49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=49) · 2 × `2780:0` · 1 × `32348:0`
 
-**EN** · Press a short bent beam onto the long blue pin, the axle and the black pin, with holes 2, 3 and 4. Hole 4 is the bend. Put two black pins into holes 5 and 6.
+**EN** · Fit holes 2 to 4 of a short bent beam over the blue pin, axle and black pin. Hole 4 is the bend. Fit black pins in the next two holes past the bend.
 
-**NB** · Trykk en kort bøyd bjelke på den lange blå pinnen, akselen og den svarte pinnen, med hull 2, 3 og 4. Hull 4 er i bøyen. Sett to svarte pinner i hull 5 og 6.
+**NB** · Sett hull 2 til 4 på en kort bøyd bjelke over den blå pinnen, akselen og den svarte pinnen. Hull 4 er i bøyen. Sett svarte pinner i de to neste hullene etter bøyen.
 
-**RU** · Наденьте короткую изогнутую балку на длинный синий штифт, ось и чёрный штифт отверстиями 2, 3 и 4. Отверстие 4 находится на изгибе. Вставьте два чёрных штифта в отверстия 5 и 6.
+**RU** · Наденьте короткую изогнутую балку отверстиями 2–4 на синий штифт, ось и чёрный штифт. Отверстие 4 на изгибе. Вставьте чёрные штифты в два следующих отверстия за изгибом.
 
-**DE** · Drücke einen kurzen gebogenen Träger mit den Löchern 2, 3 und 4 auf den langen blauen Stift, die Achse und den schwarzen Stift. Loch 4 liegt am Knick. Stecke zwei schwarze Stifte in die Löcher 5 und 6.
+**DE** · Setze den kurzen gebogenen Träger mit Loch 2 bis 4 auf den blauen Stift, die Achse und den schwarzen Stift. Loch 4 liegt am Knick. Stecke schwarze Stifte in die nächsten zwei Löcher nach dem Knick.
 
 ![EV3D4 · 51](steps/ev3d4-51.png)
 
-## 52 / 156
+![EV3D4 · 51a](steps/ev3d4-51a.png)
+
+## 52 / 161
 
 [PDF 50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=50) · 1 × `3713:4` · 1 × `6536:4`
 
@@ -744,7 +830,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 52](steps/ev3d4-52.png)
 
-## 53 / 156
+![EV3D4 · 52a](steps/ev3d4-52a.png)
+
+![EV3D4 · 52b](steps/ev3d4-52b.png)
+
+## 53 / 161
 
 [PDF 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=51) · 1 × `2736:71` · 1 × `2780:0` · 1 × `42003:4`
 
@@ -758,7 +848,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 53](steps/ev3d4-53.png)
 
-## 54 / 156
+## 54 / 161
 
 [PDF 52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=52) · 1 × `2780:0` · 1 × `32316:0` · 1 × `6558:1`
 
@@ -772,7 +862,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 54](steps/ev3d4-54.png)
 
-## 55 / 156
+## 55 / 161
 
 [PDF 53](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=53) · 1 × `32316:0`
 
@@ -786,21 +876,23 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 55](steps/ev3d4-55.png)
 
-## 56 / 156
+## 56 / 161
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=54) · 1 × `32009:0` · 1 × `32271:0` · 1 × `32523:0` · 2 × `43093:1` · 1 × `6558:1`
 
-**EN** · On the table, put a blue axle pin, cross end first, into the end hole of the long arm of a double bent beam and a long blue pin, short end first, into hole 3. Press a 3L beam onto both and put a blue axle pin, round end first, into its middle hole. Press the short arm of a long bent beam onto the long pin and the cross end.
+**EN** · On the long arm, fit a blue axle pin in hole 1, cross first, and a long blue pin in hole 3, short end first. Add the 3L beam and a blue axle pin in its middle, round end first. Press the bent beam’s short arm onto both pins.
 
-**NB** · Sett på bordet en blå akselpinne, kryssenden først, i endehullet i den lange armen på en dobbeltbøyd bjelke og en lang blå pinne, den korte enden først, i hull 3. Trykk en 3L-bjelke på begge, og sett en blå akselpinne, den runde enden først, i midthullet. Trykk den korte armen på en lang bøyd bjelke på den lange pinnen og kryssenden.
+**NB** · På den lange armen setter du en blå akselpinne i hull 1, kryssenden først, og en lang blå pinne i hull 3, kort ende først. Sett på 3L-bjelken med en blå akselpinne i midten, rund ende først. Trykk den korte armen på den bøyde bjelken på begge pinnene.
 
-**RU** · На столе вставьте синий осевой штифт крестовым концом в крайнее отверстие длинного плеча дважды изогнутой балки, а в отверстие 3 — длинный синий штифт коротким концом. Наденьте на оба балку 3L и вставьте в её среднее отверстие синий осевой штифт круглым концом. Наденьте на длинный штифт и крестовый конец короткое плечо длинной изогнутой балки.
+**RU** · На длинном плече вставьте в отверстие 1 синий осевой штифт крестовым концом, в 3 длинный синий штифт коротким концом. Наденьте балку 3L и вставьте в середину синий осевой штифт круглым концом. Наденьте короткое плечо изогнутой балки на оба штифта.
 
-**DE** · Stecke auf dem Tisch einen blauen Achsstift, Kreuzende zuerst, in das Endloch am langen Arm eines doppelt gebogenen Trägers und einen langen blauen Stift, kurzes Ende zuerst, in Loch 3. Drücke einen 3L-Träger auf beide und stecke einen blauen Achsstift, rundes Ende zuerst, in sein Mittelloch. Drücke den kurzen Arm eines langen gebogenen Trägers auf den langen Stift und das Kreuzende.
+**DE** · Stecke am langen Arm den blauen Achsstift mit dem Kreuzende in Loch 1 und den langen blauen Stift mit dem kurzen Ende in Loch 3. Setze den 3L-Träger auf und stecke mittig einen blauen Achsstift mit dem runden Ende ein. Drücke den kurzen Arm des gebogenen Trägers auf beide Stifte.
 
 ![EV3D4 · 56](steps/ev3d4-56.png)
 
-## 57 / 156
+![EV3D4 · 56a](steps/ev3d4-56a.png)
+
+## 57 / 161
 
 [PDF 54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=54)
 
@@ -814,7 +906,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 57](steps/ev3d4-57.png)
 
-## 58 / 156
+![EV3D4 · 57a](steps/ev3d4-57a.png)
+
+## 58 / 161
 
 [PDF 55–56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=55)
 
@@ -828,21 +922,27 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 58](steps/ev3d4-58.png)
 
-## 59 / 156
+![EV3D4 · 58a](steps/ev3d4-58a.png)
+
+![EV3D4 · 58b](steps/ev3d4-58b.png)
+
+## 59 / 161
 
 [PDF 57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=57) · 1 × `43093:1` · 2 × `6558:1` · 1 × `95658:15`
 
-**EN** · Build the right leg. Stand a large motor up, red hub down, white back towards you. Three holes lie above the hub: push a long blue pin, long end first, into the top hole and a blue axle pin, cross end first, into the middle hole, both from the right. Push a long blue pin, short end first, into the bottom hole from the left.
+**EN** · Stand the right motor hub down, back towards you. From the right, fit a long blue pin at the top, long end first, and an axle pin in the middle, cross first. From the left, fit a long blue pin below, short end first.
 
-**NB** · Bygg det høyre beinet. Sett en stor motor på høykant med det røde navet ned og den hvite baksiden mot deg. Tre hull ligger over navet: skyv en lang blå pinne, den lange enden først, inn i det øverste hullet og en blå akselpinne, kryssenden først, inn i det midterste, begge fra høyre. Skyv en lang blå pinne, den korte enden først, inn i det nederste hullet fra venstre.
+**NB** · Sett høyre motor med navet ned og baksiden mot deg. Fra høyre setter du en lang blå pinne øverst, lang ende først, og en akselpinne i midten, kryssenden først. Sett inn en lang blå pinne nederst fra venstre, kort ende først.
 
-**RU** · Соберите правую ногу. Поставьте большой мотор красной ступицей вниз, белой задней стороной к себе. Над ступицей есть три отверстия: справа вставьте в верхнее длинный синий штифт длинным концом, а в среднее — синий осевой штифт крестовым концом. Слева вставьте в нижнее отверстие длинный синий штифт коротким концом.
+**RU** · Поставьте правый мотор ступицей вниз, задней стороной к себе. Справа вставьте вверху длинный синий штифт длинным концом, в середине осевой штифт крестовым концом. Слева вставьте внизу длинный синий штифт коротким концом.
 
-**DE** · Baue das rechte Bein. Stelle einen großen Motor auf, die rote Nabe unten, die weiße Rückseite zu dir. Über der Nabe liegen drei Löcher: Schiebe von rechts einen langen blauen Stift, langes Ende zuerst, in das obere und einen blauen Achsstift, Kreuzende zuerst, in das mittlere Loch. Schiebe von links einen langen blauen Stift, kurzes Ende zuerst, in das untere Loch.
+**DE** · Stelle den rechten Motor mit der Nabe nach unten und der Rückseite zu dir. Stecke von rechts oben einen langen blauen Stift mit dem langen Ende und mittig einen Achsstift mit dem Kreuzende ein. Stecke unten von links einen langen blauen Stift mit dem kurzen Ende ein.
 
 ![EV3D4 · 59](steps/ev3d4-59.png)
 
-## 60 / 156
+![EV3D4 · 59a](steps/ev3d4-59a.png)
+
+## 60 / 161
 
 [PDF 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=58) · 1 × `2780:0` · 2 × `32523:0`
 
@@ -856,7 +956,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 60](steps/ev3d4-60.png)
 
-## 61 / 156
+![EV3D4 · 60a](steps/ev3d4-60a.png)
+
+## 61 / 161
 
 [PDF 59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=59) · 1 × `32013:4` · 1 × `32523:0` · 1 × `43093:1` · 1 × `48989:71`
 
@@ -870,7 +972,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 61](steps/ev3d4-61.png)
 
-## 62 / 156
+![EV3D4 · 61a](steps/ev3d4-61a.png)
+
+## 62 / 161
 
 [PDF 60](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=60) · 1 × `32123b:14` · 1 × `32184:4` · 1 × `87083:72`
 
@@ -884,7 +988,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 62](steps/ev3d4-62.png)
 
-## 63 / 156
+![EV3D4 · 62a](steps/ev3d4-62a.png)
+
+## 63 / 161
 
 [PDF 61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=61) · 2 × `43093:1`
 
@@ -898,7 +1004,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 63](steps/ev3d4-63.png)
 
-## 64 / 156
+## 64 / 161
 
 [PDF 62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=62) · 1 × `2815:0` · 1 × `4185a:71`
 
@@ -912,7 +1018,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 64](steps/ev3d4-64.png)
 
-## 65 / 156
+![EV3D4 · 64a](steps/ev3d4-64a.png)
+
+## 65 / 161
 
 [PDF 63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=63) · 3 × `2780:0` · 1 × `64391:15`
 
@@ -926,7 +1034,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 65](steps/ev3d4-65.png)
 
-## 66 / 156
+![EV3D4 · 65a](steps/ev3d4-65a.png)
+
+## 66 / 161
 
 [PDF 64](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=64) · 1 × `41678:4`
 
@@ -940,7 +1050,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 66](steps/ev3d4-66.png)
 
-## 67 / 156
+## 67 / 161
 
 [PDF 65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=65) · 1 × `32140:0` · 1 × `99008:19`
 
@@ -954,7 +1064,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 67](steps/ev3d4-67.png)
 
-## 68 / 156
+## 68 / 161
 
 [PDF 66](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=66) · 1 × `32013:4` · 1 × `32073:71`
 
@@ -968,7 +1078,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 68](steps/ev3d4-68.png)
 
-## 69 / 156
+![EV3D4 · 68a](steps/ev3d4-68a.png)
+
+## 69 / 161
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=67) · 1 × `32072:0` · 1 × `3713:4` · 1 × `42610:71` · 1 × `60483:0`
 
@@ -982,7 +1094,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 69](steps/ev3d4-69.png)
 
-## 70 / 156
+![EV3D4 · 69a](steps/ev3d4-69a.png)
+
+![EV3D4 · 69b](steps/ev3d4-69b.png)
+
+## 70 / 161
 
 [PDF 68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=68)
 
@@ -996,21 +1112,25 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 70](steps/ev3d4-70.png)
 
-## 71 / 156
+![EV3D4 · 70a](steps/ev3d4-70a.png)
+
+## 71 / 161
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=69) · 1 × `32073:71` · 1 × `32271:0` · 1 × `41669:15` · 3 × `60483:0` · 1 × `6558:1`
 
-**EN** · Build the lower arm on the table. Push a grey 5L axle into the cross hole of the short arm of a long bent beam, and a long blue pin, short end first, into the hole beside it. Slide three 2L beams on, cross holes on the axle. Push a white tooth onto the axle, its tip up.
+**EN** · On the short arm, fit a 5L axle in the cross hole and a long blue pin beside it, short end first. Fit three 2L beams, cross holes on the axle. Add the white tooth, tip up.
 
-**NB** · Bygg den nederste armen på bordet. Skyv en grå 5L-aksel inn i krysshullet i den korte armen på en lang bøyd bjelke, og en lang blå pinne, den korte enden først, inn i hullet ved siden av. Skyv på tre 2L-bjelker med krysshullene på akselen. Skyv en hvit tann på akselen, med spissen opp.
+**NB** · Sett en 5L-aksel i krysshullet på den korte armen og en lang blå pinne ved siden av, kort ende først. Tre på tre 2L-bjelker med krysshullene på akselen. Sett på den hvite tannen, spiss opp.
 
-**RU** · Соберите нижний рычаг на столе. Вставьте серую ось 5L в крестовое отверстие короткого плеча длинной изогнутой балки, а в соседнее отверстие — длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Наденьте на ось белый зуб остриём вверх.
+**RU** · В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Добавьте белый зуб остриём вверх.
 
-**DE** · Baue den unteren Arm auf dem Tisch. Schiebe eine graue 5L-Achse in das Kreuzloch am kurzen Arm eines langen gebogenen Trägers und einen langen blauen Stift, kurzes Ende zuerst, in das Loch daneben. Schiebe drei 2L-Träger auf, die Kreuzlöcher auf der Achse. Schiebe einen weißen Zahn auf die Achse, die Spitze nach oben.
+**DE** · Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein. Stecke drei 2L-Träger mit den Kreuzlöchern auf die Achse, dann den weißen Zahn mit der Spitze nach oben.
 
 ![EV3D4 · 71](steps/ev3d4-71.png)
 
-## 72 / 156
+![EV3D4 · 71a](steps/ev3d4-71a.png)
+
+## 72 / 161
 
 [PDF 69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=69)
 
@@ -1018,13 +1138,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Drei modellen litt, og skyv armen på fra venstre. Endehullet i den lange delen går på den grå 5L-akselen, hull 3 på den svarte pinnen. 2L-bjelkene går foran motoren.
 
-**RU** · Немного поверните модель и наденьте рычаг слева. Крайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 — на чёрный штифт. Балки 2L проходят перед мотором.
+**RU** · Немного поверните модель и наденьте рычаг слева. Крайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 наденьте на чёрный штифт. Балки 2L проходят перед мотором.
 
 **DE** · Drehe das Modell ein wenig und schiebe den Arm von links an. Das Endloch des langen Arms kommt auf die graue 5L-Achse, Loch 3 auf den schwarzen Stift. Die 2L-Träger liegen vor dem Motor.
 
 ![EV3D4 · 72](steps/ev3d4-72.png)
 
-## 73 / 156
+## 73 / 161
 
 [PDF 70](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=70) · 1 × `41669:4`
 
@@ -1038,7 +1158,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 73](steps/ev3d4-73.png)
 
-## 74 / 156
+![EV3D4 · 73a](steps/ev3d4-73a.png)
+
+## 74 / 161
 
 [PDF 71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=71) · 1 × 25 cm
 
@@ -1052,7 +1174,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 74](steps/ev3d4-74.png)
 
-## 75 / 156
+## 75 / 161
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=72) · 1 × `32009:0` · 2 × `6558:1`
 
@@ -1066,35 +1188,39 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 75](steps/ev3d4-75.png)
 
-## 76 / 156
+## 76 / 161
 
 [PDF 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=73) · 2 × `2780:0` · 2 × `4519:71` · 1 × `6558:1`
 
-**EN** · Work from the left. Put a black pin into the red connector at the top and another into hole 6 of the bent beam, counted from the bottom. Put a long blue pin, short end first, into the last but one hole at the top. Push a 3L axle into the last hole, level with the far side, and one halfway through the lowest hole.
+**EN** · From the left, put black pins in the red connector and hole 6 from below. Fit a long blue pin one hole below the top, short end first. Insert 3L axles flush at the top and halfway at the bottom.
 
-**NB** · Arbeid fra venstre. Sett en svart pinne i den røde koblingen øverst og en i hull 6 i den bøyde bjelken, talt nedenfra. Sett en lang blå pinne, den korte enden først, i det nest siste hullet øverst. Skyv en 3L-aksel inn i det siste hullet, jevnt med den andre siden, og en halvveis gjennom det nederste hullet.
+**NB** · Sett svarte pinner fra venstre i den røde koblingen og hull 6 nedenfra. Sett en lang blå pinne i nest øverste hull, kort ende først. Skyv en 3L-aksel jevnt med baksiden øverst og en halvveis inn nederst.
 
-**RU** · Работайте слева. Вставьте чёрный штифт в красный соединитель наверху и ещё один в отверстие 6 изогнутой балки, считая снизу. В предпоследнее отверстие наверху вставьте длинный синий штифт коротким концом. Вставьте ось 3L в последнее отверстие вровень с дальней стороной, а ещё одну — до середины в самое нижнее.
+**RU** · Слева вставьте чёрные штифты в красный соединитель и в отверстие 6 снизу. Во второе отверстие сверху вставьте длинный синий штифт коротким концом. Вставьте оси 3L вверху вровень с дальней стороной и внизу до середины.
 
-**DE** · Arbeite von links. Stecke einen schwarzen Stift in den roten Verbinder oben und einen in Loch 6 des gebogenen Trägers, von unten gezählt. Stecke einen langen blauen Stift, kurzes Ende zuerst, in das vorletzte Loch oben. Schiebe eine 3L-Achse in das letzte Loch, bündig mit der anderen Seite, und eine zur Hälfte durch das unterste Loch.
+**DE** · Stecke von links schwarze Stifte in den roten Verbinder und Loch 6 von unten. Setze im zweiten Loch von oben einen langen blauen Stift mit dem kurzen Ende ein. Schiebe die 3L-Achsen oben hinten bündig und unten halb ein.
 
 ![EV3D4 · 76](steps/ev3d4-76.png)
 
-## 77 / 156
+![EV3D4 · 76a](steps/ev3d4-76a.png)
+
+## 77 / 161
 
 [PDF 74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=74) · 2 × `2780:0` · 1 × `32348:0`
 
-**EN** · Press a short bent beam onto the long blue pin, the axle and the black pin, with holes 2, 3 and 4. Hole 4 is the bend. Put two black pins into holes 5 and 6.
+**EN** · Fit holes 2 to 4 of a short bent beam over the blue pin, axle and black pin. Hole 4 is the bend. Fit black pins in the next two holes past the bend.
 
-**NB** · Trykk en kort bøyd bjelke på den lange blå pinnen, akselen og den svarte pinnen, med hull 2, 3 og 4. Hull 4 er i bøyen. Sett to svarte pinner i hull 5 og 6.
+**NB** · Sett hull 2 til 4 på en kort bøyd bjelke over den blå pinnen, akselen og den svarte pinnen. Hull 4 er i bøyen. Sett svarte pinner i de to neste hullene etter bøyen.
 
-**RU** · Наденьте короткую изогнутую балку на длинный синий штифт, ось и чёрный штифт отверстиями 2, 3 и 4. Отверстие 4 находится на изгибе. Вставьте два чёрных штифта в отверстия 5 и 6.
+**RU** · Наденьте короткую изогнутую балку отверстиями 2–4 на синий штифт, ось и чёрный штифт. Отверстие 4 на изгибе. Вставьте чёрные штифты в два следующих отверстия за изгибом.
 
-**DE** · Drücke einen kurzen gebogenen Träger mit den Löchern 2, 3 und 4 auf den langen blauen Stift, die Achse und den schwarzen Stift. Loch 4 liegt am Knick. Stecke zwei schwarze Stifte in die Löcher 5 und 6.
+**DE** · Setze den kurzen gebogenen Träger mit Loch 2 bis 4 auf den blauen Stift, die Achse und den schwarzen Stift. Loch 4 liegt am Knick. Stecke schwarze Stifte in die nächsten zwei Löcher nach dem Knick.
 
 ![EV3D4 · 77](steps/ev3d4-77.png)
 
-## 78 / 156
+![EV3D4 · 77a](steps/ev3d4-77a.png)
+
+## 78 / 161
 
 [PDF 75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=75) · 1 × `3713:4` · 1 × `6536:4`
 
@@ -1108,7 +1234,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 78](steps/ev3d4-78.png)
 
-## 79 / 156
+![EV3D4 · 78a](steps/ev3d4-78a.png)
+
+![EV3D4 · 78b](steps/ev3d4-78b.png)
+
+## 79 / 161
 
 [PDF 76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=76) · 1 × `2736:71` · 1 × `2780:0` · 1 × `42003:4`
 
@@ -1122,7 +1252,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 79](steps/ev3d4-79.png)
 
-## 80 / 156
+## 80 / 161
 
 [PDF 77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=77) · 1 × `2780:0` · 1 × `32316:0` · 1 × `6558:1`
 
@@ -1136,7 +1266,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 80](steps/ev3d4-80.png)
 
-## 81 / 156
+## 81 / 161
 
 [PDF 78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=78) · 1 × `32316:0`
 
@@ -1150,21 +1280,23 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 81](steps/ev3d4-81.png)
 
-## 82 / 156
+## 82 / 161
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=79) · 1 × `32009:0` · 1 × `32271:0` · 1 × `32523:0` · 2 × `43093:1` · 1 × `6558:1`
 
-**EN** · On the table, put a blue axle pin, cross end first, into the end hole of the long arm of a double bent beam and a long blue pin, short end first, into hole 3. Press a 3L beam onto both and put a blue axle pin, round end first, into its middle hole. Press the short arm of a long bent beam onto the long pin and the cross end.
+**EN** · On the long arm, fit a blue axle pin in hole 1, cross first, and a long blue pin in hole 3, short end first. Add the 3L beam and a blue axle pin in its middle, round end first. Press the bent beam’s short arm onto both pins.
 
-**NB** · Sett på bordet en blå akselpinne, kryssenden først, i endehullet i den lange armen på en dobbeltbøyd bjelke og en lang blå pinne, den korte enden først, i hull 3. Trykk en 3L-bjelke på begge, og sett en blå akselpinne, den runde enden først, i midthullet. Trykk den korte armen på en lang bøyd bjelke på den lange pinnen og kryssenden.
+**NB** · På den lange armen setter du en blå akselpinne i hull 1, kryssenden først, og en lang blå pinne i hull 3, kort ende først. Sett på 3L-bjelken med en blå akselpinne i midten, rund ende først. Trykk den korte armen på den bøyde bjelken på begge pinnene.
 
-**RU** · На столе вставьте синий осевой штифт крестовым концом в крайнее отверстие длинного плеча дважды изогнутой балки, а в отверстие 3 — длинный синий штифт коротким концом. Наденьте на оба балку 3L и вставьте в её среднее отверстие синий осевой штифт круглым концом. Наденьте на длинный штифт и крестовый конец короткое плечо длинной изогнутой балки.
+**RU** · На длинном плече вставьте в отверстие 1 синий осевой штифт крестовым концом, в 3 длинный синий штифт коротким концом. Наденьте балку 3L и вставьте в середину синий осевой штифт круглым концом. Наденьте короткое плечо изогнутой балки на оба штифта.
 
-**DE** · Stecke auf dem Tisch einen blauen Achsstift, Kreuzende zuerst, in das Endloch am langen Arm eines doppelt gebogenen Trägers und einen langen blauen Stift, kurzes Ende zuerst, in Loch 3. Drücke einen 3L-Träger auf beide und stecke einen blauen Achsstift, rundes Ende zuerst, in sein Mittelloch. Drücke den kurzen Arm eines langen gebogenen Trägers auf den langen Stift und das Kreuzende.
+**DE** · Stecke am langen Arm den blauen Achsstift mit dem Kreuzende in Loch 1 und den langen blauen Stift mit dem kurzen Ende in Loch 3. Setze den 3L-Träger auf und stecke mittig einen blauen Achsstift mit dem runden Ende ein. Drücke den kurzen Arm des gebogenen Trägers auf beide Stifte.
 
 ![EV3D4 · 82](steps/ev3d4-82.png)
 
-## 83 / 156
+![EV3D4 · 82a](steps/ev3d4-82a.png)
+
+## 83 / 161
 
 [PDF 79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=79)
 
@@ -1178,7 +1310,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 83](steps/ev3d4-83.png)
 
-## 84 / 156
+![EV3D4 · 83a](steps/ev3d4-83a.png)
+
+## 84 / 161
 
 [PDF 80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=80)
 
@@ -1192,7 +1326,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 84](steps/ev3d4-84.png)
 
-## 85 / 156
+![EV3D4 · 84a](steps/ev3d4-84a.png)
+
+## 85 / 161
 
 [PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=81) · 2 × `32054:4` · 1 × `41239:0`
 
@@ -1206,21 +1342,21 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 85](steps/ev3d4-85.png)
 
-## 86 / 156
+## 86 / 161
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=82) · 1 × `95646:15`
 
-**EN** · Press the EV3 from the front onto the two grey pins at the top and the row of four grey and two blue pins below, the screen up. Check first that the three cable ends lie above it.
+**EN** · Fit the rechargeable pack or six AA cells. Keep all three plugs above the EV3. Press it onto the two top pins and six lower pins, screen up.
 
-**NB** · Trykk EV3 forfra på de to grå pinnene øverst og raden med fire grå og to blå pinner under, med skjermen øverst. Sjekk først at de tre kabelendene ligger over den.
+**NB** · Sett i batteripakken eller seks AA-batterier. Hold alle tre pluggene over EV3. Trykk EV3 på to pinner øverst og seks nederst, med skjermen opp.
 
-**RU** · Спереди наденьте EV3 на два серых штифта вверху и на ряд из четырёх серых и двух синих штифтов внизу, экраном вверх. Сначала проверьте, что три конца кабелей лежат над ним.
+**RU** · Вставьте аккумулятор или шесть батареек AA. Держите три штекера над EV3. Наденьте EV3 экраном вверх на два верхних и шесть нижних штифтов.
 
-**DE** · Drücke den EV3 von vorn auf die zwei grauen Stifte oben und die Reihe aus vier grauen und zwei blauen Stiften unten, das Display oben. Prüfe vorher, dass die drei Kabelenden darüber liegen.
+**DE** · Setze den Akku oder sechs AA-Batterien ein. Halte alle drei Stecker über dem EV3. Drücke ihn mit dem Display nach oben auf zwei obere und sechs untere Stifte.
 
 ![EV3D4 · 86](steps/ev3d4-86.png)
 
-## 87 / 156
+## 87 / 161
 
 [PDF 82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=82)
 
@@ -1228,13 +1364,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Koble kabelen fra den mellomstore motoren til port A. Koble kabelen fra det venstre beinet til port B og kabelen fra det høyre beinet til port C, når du ser på skjermen. Port D er tom.
 
-**RU** · Подключите кабель среднего мотора к порту A. Если смотреть на экран, кабель левой ноги подключите к порту B, а кабель правой ноги — к порту C. Порт D остаётся пустым.
+**RU** · Подключите кабель среднего мотора к порту A. Если смотреть на экран, кабель левой ноги подключите к порту B, а кабель правой ноги подключите к порту C. Порт D остаётся пустым.
 
 **DE** · Stecke das Kabel des mittleren Motors in Anschluss A. Stecke das Kabel des linken Beins in Anschluss B und das Kabel des rechten Beins in Anschluss C, wenn du auf das Display schaust. Anschluss D bleibt leer.
 
 ![EV3D4 · 87](steps/ev3d4-87.png)
 
-## 88 / 156
+## 88 / 161
 
 [PDF 83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=83) · 1 × `4519:71` · 2 × `6558:1` · 1 × `95654:15`
 
@@ -1248,7 +1384,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 88](steps/ev3d4-88.png)
 
-## 89 / 156
+## 89 / 161
 
 [PDF 84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=84) · 1 × `42003:4` · 2 × `6536:4` · 1 × `6558:1`
 
@@ -1256,13 +1392,15 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Skyv en lang blå pinne, den korte enden først, gjennom midthullet i en rød blokk med to runde hull. Skyv det runde hullet i en liten rød kryssblokk på den lange enden. Trykk dette paret fra venstre på den øverste blå pinnen, og en ny liten rød kryssblokk på den nederste.
 
-**RU** · Вставьте длинный синий штифт коротким концом в среднее отверстие красного блока с двумя круглыми отверстиями. Наденьте на длинный конец маленький красный переходник круглым отверстием. Наденьте эту пару слева на верхний синий штифт, а второй маленький красный переходник — на нижний.
+**RU** · Вставьте длинный синий штифт коротким концом в среднее отверстие красного блока с двумя круглыми отверстиями. Наденьте на длинный конец маленький красный переходник круглым отверстием. Наденьте эту пару слева на верхний синий штифт, а второй маленький красный переходник наденьте на нижний.
 
 **DE** · Schiebe einen langen blauen Stift, kurzes Ende zuerst, in das mittlere Loch eines roten Blocks mit zwei runden Löchern. Schiebe das runde Loch eines kleinen roten Kreuzblocks auf das lange Ende. Drücke dieses Paar von links auf den oberen blauen Stift und einen zweiten kleinen roten Kreuzblock auf den unteren.
 
 ![EV3D4 · 89](steps/ev3d4-89.png)
 
-## 90 / 156
+![EV3D4 · 89a](steps/ev3d4-89a.png)
+
+## 90 / 161
 
 [PDF 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=85) · 1 × `42003:4` · 1 × `6536:4`
 
@@ -1276,7 +1414,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 90](steps/ev3d4-90.png)
 
-## 91 / 156
+## 91 / 161
 
 [PDF 86](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=86) · 2 × `43093:1`
 
@@ -1290,7 +1428,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 91](steps/ev3d4-91.png)
 
-## 92 / 156
+## 92 / 161
 
 [PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=87) · 1 × `32062:4` · 1 × `41678:4` · 1 × `4519:71` · 1 × `95648:15`
 
@@ -1304,7 +1442,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 92](steps/ev3d4-92.png)
 
-## 93 / 156
+![EV3D4 · 92a](steps/ev3d4-92a.png)
+
+## 93 / 161
 
 [PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=87) · 1 × `32054:4` · 1 × `32192:4` · 1 × `3713:4` · 1 × `4519:71`
 
@@ -1312,13 +1452,17 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Skyv en rød vinkelkobling på den innerste enden av 3L-akselen og en rød bøssing på den ytterste. Skyv en rød pinne med stopp inn i det runde hullet i koblingen, men bare til enden er i flukt. Skyv en grå 3L-aksel inn i stoppen.
 
-**RU** · Наденьте на внутренний конец оси 3L красный угловой соединитель, а на внешний — красную втулку. Вставьте в круглое отверстие соединителя красный штифт с упором, но так, чтобы его конец не выступал с другой стороны. В его упор вставьте серую ось 3L.
+**RU** · Наденьте на внутренний конец оси 3L красный угловой соединитель, а на внешний наденьте красную втулку. Вставьте в круглое отверстие соединителя красный штифт с упором, но так, чтобы его конец не выступал с другой стороны. В его упор вставьте серую ось 3L.
 
 **DE** · Schiebe einen roten Winkelverbinder auf das innere Ende der 3L-Achse und eine rote Buchse auf das äußere. Schiebe einen roten Stift mit Anschlag in das runde Loch des Verbinders, aber nur bis sein Ende bündig ist. Schiebe eine graue 3L-Achse in seinen Anschlag.
 
 ![EV3D4 · 93](steps/ev3d4-93.png)
 
-## 94 / 156
+![EV3D4 · 93a](steps/ev3d4-93a.png)
+
+![EV3D4 · 93b](steps/ev3d4-93b.png)
+
+## 94 / 161
 
 [PDF 87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=87)
 
@@ -1332,7 +1476,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 94](steps/ev3d4-94.png)
 
-## 95 / 156
+## 95 / 161
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=88) · 1 × `32062:4` · 1 × `41678:4` · 1 × `4519:71` · 1 × `95650:15`
 
@@ -1346,7 +1490,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 95](steps/ev3d4-95.png)
 
-## 96 / 156
+![EV3D4 · 95a](steps/ev3d4-95a.png)
+
+![EV3D4 · 95b](steps/ev3d4-95b.png)
+
+## 96 / 161
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=88) · 1 × `32054:4` · 1 × `32192:4` · 1 × `3713:4` · 1 × `4519:71`
 
@@ -1354,13 +1502,17 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Skyv en rød vinkelkobling på den innerste enden av 3L-akselen og en rød bøssing på den ytterste. Skyv en rød pinne med stopp inn i det runde hullet i koblingen, men bare til enden er i flukt. Skyv en grå 3L-aksel inn i stoppen.
 
-**RU** · Наденьте на внутренний конец оси 3L красный угловой соединитель, а на внешний — красную втулку. Вставьте в круглое отверстие соединителя красный штифт с упором, но так, чтобы его конец не выступал с другой стороны. В его упор вставьте серую ось 3L.
+**RU** · Наденьте на внутренний конец оси 3L красный угловой соединитель, а на внешний наденьте красную втулку. Вставьте в круглое отверстие соединителя красный штифт с упором, но так, чтобы его конец не выступал с другой стороны. В его упор вставьте серую ось 3L.
 
 **DE** · Schiebe einen roten Winkelverbinder auf das innere Ende der 3L-Achse und eine rote Buchse auf das äußere. Schiebe einen roten Stift mit Anschlag in das runde Loch des Verbinders, aber nur bis sein Ende bündig ist. Schiebe eine graue 3L-Achse in seinen Anschlag.
 
 ![EV3D4 · 96](steps/ev3d4-96.png)
 
-## 97 / 156
+![EV3D4 · 96a](steps/ev3d4-96a.png)
+
+![EV3D4 · 96b](steps/ev3d4-96b.png)
+
+## 97 / 161
 
 [PDF 88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=88)
 
@@ -1374,7 +1526,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 97](steps/ev3d4-97.png)
 
-## 98 / 156
+![EV3D4 · 97a](steps/ev3d4-97a.png)
+
+## 98 / 161
 
 [PDF 89](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=89) · 4 × `43093:1` · 1 × `64179:71` · 2 × `6558:1`
 
@@ -1388,7 +1542,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 98](steps/ev3d4-98.png)
 
-## 99 / 156
+![EV3D4 · 98a](steps/ev3d4-98a.png)
+
+## 99 / 161
 
 [PDF 89](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=89) · 2 × `32054:4` · 2 × `32184:4` · 1 × `32523:0`
 
@@ -1402,7 +1558,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 99](steps/ev3d4-99.png)
 
-## 100 / 156
+![EV3D4 · 99a](steps/ev3d4-99a.png)
+
+## 100 / 161
 
 [PDF 89](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=89)
 
@@ -1416,7 +1574,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 100](steps/ev3d4-100.png)
 
-## 101 / 156
+## 101 / 161
 
 [PDF 90](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=90) · 2 × `2780:0` · 2 × `60484:0` · 1 × `6587:19`
 
@@ -1430,7 +1588,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 101](steps/ev3d4-101.png)
 
-## 102 / 156
+![EV3D4 · 101a](steps/ev3d4-101a.png)
+
+## 102 / 161
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=91) · 1 × `32184:4` · 1 × `32209:72` · 2 × `42003:4` · 1 × `6558:1`
 
@@ -1444,21 +1604,23 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 102](steps/ev3d4-102.png)
 
-## 103 / 156
+## 103 / 161
 
 [PDF 91](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=91) · 2 × `32054:4` · 1 × `32525:4` · 2 × `43093:1` · 2 × `6558:1`
 
-**EN** · Push a blue axle pin, cross end first, from above into the cross hole of each red block with two round holes. Lower a red 11L beam over the axle onto both pins, with holes 5, 6 and 7. Put long blue pins, short end up, into holes 1 and 11 and red pins with stop from below into holes 2 and 10.
+**EN** · Insert blue axle pins cross first into both red blocks from above. Fit the 11L beam over both pins and the axle at holes 5 to 7. Fit long blue pins long end first in holes 1 and 11, red stop pins from below in 2 and 10.
 
-**NB** · Skyv en blå akselpinne, kryssenden først, ovenfra inn i krysshullet i hver røde blokk med to runde hull. Senk en rød 11L-bjelke over akselen og ned på begge pinnene, med hull 5, 6 og 7. Sett lange blå pinner, den korte enden opp, i hull 1 og 11 og røde pinner med stopp nedenfra i hull 2 og 10.
+**NB** · Sett blå akselpinner ovenfra i de røde blokkene, kryssenden først. Tre 11L-bjelken på pinnene og akselen med hull 5 til 7. Sett lange blå pinner med lang ende først i hull 1 og 11 og røde stoppinner nedenfra i 2 og 10.
 
-**RU** · Сверху вставьте в крестовое отверстие каждого красного блока с двумя круглыми отверстиями синий осевой штифт крестовым концом. Опустите красную балку 11L на ось и оба штифта отверстиями 5, 6 и 7. В отверстия 1 и 11 вставьте сверху длинные синие штифты длинным концом вниз, а в отверстия 2 и 10 — снизу красные штифты с упором.
+**RU** · Вставьте синие осевые штифты сверху в красные блоки крестовым концом. Наденьте балку 11L отверстиями 5–7 на штифты и ось. Вставьте длинные синие штифты длинным концом в отверстия 1 и 11, красные с упором снизу в 2 и 10.
 
-**DE** · Schiebe von oben in das Kreuzloch jedes roten Blocks mit zwei runden Löchern einen blauen Achsstift, Kreuzende zuerst. Senke einen roten 11L-Träger mit den Löchern 5, 6 und 7 über die Achse auf beide Stifte. Stecke lange blaue Stifte, kurzes Ende oben, in die Löcher 1 und 11 und rote Stifte mit Anschlag von unten in die Löcher 2 und 10.
+**DE** · Stecke blaue Achsstifte von oben mit dem Kreuzende in beide roten Blöcke. Setze Loch 5 bis 7 des 11L-Trägers auf die Stifte und die Achse. Stecke lange blaue Stifte mit dem langen Ende in Loch 1 und 11 und rote Stoppstifte von unten in 2 und 10.
 
 ![EV3D4 · 103](steps/ev3d4-103.png)
 
-## 104 / 156
+![EV3D4 · 103a](steps/ev3d4-103a.png)
+
+## 104 / 161
 
 [PDF 91–92](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=91)
 
@@ -1472,7 +1634,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 104](steps/ev3d4-104.png)
 
-## 105 / 156
+![EV3D4 · 104a](steps/ev3d4-104a.png)
+
+## 105 / 161
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=93) · 1 × `32209:72` · 1 × `32316:0` · 1 × `32498:0` · 1 × `48989:71` · 1 × `6558:1`
 
@@ -1486,7 +1650,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 105](steps/ev3d4-105.png)
 
-## 106 / 156
+![EV3D4 · 105a](steps/ev3d4-105a.png)
+
+## 106 / 161
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=93) · 1 × `32270:0` · 1 × `87083:72`
 
@@ -1500,7 +1666,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 106](steps/ev3d4-106.png)
 
-## 107 / 156
+## 107 / 161
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=93)
 
@@ -1514,7 +1680,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 107](steps/ev3d4-107.png)
 
-## 108 / 156
+![EV3D4 · 107a](steps/ev3d4-107a.png)
+
+## 108 / 161
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=94) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32192:4` · 1 × `41669:4`
 
@@ -1528,7 +1696,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 108](steps/ev3d4-108.png)
 
-## 109 / 156
+![EV3D4 · 108a](steps/ev3d4-108a.png)
+
+![EV3D4 · 108b](steps/ev3d4-108b.png)
+
+## 109 / 161
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=94) · 2 × `2780:0` · 2 × `32009:0` · 1 × `4519:71`
 
@@ -1542,7 +1714,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 109](steps/ev3d4-109.png)
 
-## 110 / 156
+![EV3D4 · 109a](steps/ev3d4-109a.png)
+
+## 110 / 161
 
 [PDF 94](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=94)
 
@@ -1556,7 +1730,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 110](steps/ev3d4-110.png)
 
-## 111 / 156
+![EV3D4 · 110a](steps/ev3d4-110a.png)
+
+![EV3D4 · 110b](steps/ev3d4-110b.png)
+
+## 111 / 161
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=95) · 1 × `2780:0` · 1 × `32062:4` · 1 × `32192:4` · 1 × `41669:4`
 
@@ -1570,7 +1748,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 111](steps/ev3d4-111.png)
 
-## 112 / 156
+![EV3D4 · 111a](steps/ev3d4-111a.png)
+
+![EV3D4 · 111b](steps/ev3d4-111b.png)
+
+## 112 / 161
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=95) · 2 × `2780:0` · 2 × `32009:0` · 1 × `4519:71`
 
@@ -1584,7 +1766,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 112](steps/ev3d4-112.png)
 
-## 113 / 156
+![EV3D4 · 112a](steps/ev3d4-112a.png)
+
+## 113 / 161
 
 [PDF 95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=95)
 
@@ -1598,21 +1782,23 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 113](steps/ev3d4-113.png)
 
-## 114 / 156
+![EV3D4 · 113a](steps/ev3d4-113a.png)
+
+## 114 / 161
 
 [PDF 96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=96) · 2 × `48989:71` · 2 × `60484:0` · 1 × `61070:15` · 1 × `61071:15`
 
-**EN** · Turn the head around, the sockets of the sensors towards you. Press a T beam onto the red and the blue pin at each end of the crossbeam, its crossbar on the outside. Press a grey block with four pins into both ends of the crossbar. Press a curved white cover onto the block, its long side towards you.
+**EN** · Face the sensor sockets. Fit a T beam over the red and blue pins at each end, crossbar outside. Press a grey block into both ends of each crossbar. Add the white covers, long sides towards you.
 
-**NB** · Snu hodet med kontaktene på sensorene mot deg. Trykk en T-bjelke på den røde og den blå pinnen i hver ende av tverrbjelken, med tverrstykket ytterst. Trykk en grå blokk med fire pinner i begge endene av tverrstykket. Trykk et buet hvitt deksel på blokken, med den lange siden mot deg.
+**NB** · Snu sensorkontaktene mot deg. Sett en T-bjelke på rød og blå pinne i hver ende, tverrstykket ytterst. Trykk en grå blokk i begge ender av hvert tverrstykke. Sett på de hvite dekslene med langsiden mot deg.
 
-**RU** · Поверните голову разъёмами датчиков к себе. С каждого конца поперечной балки наденьте на красный и синий штифты Т-образную балку перекладиной наружу. Вставьте в оба конца перекладины серый блок с четырьмя штифтами. Наденьте на блок изогнутую белую крышку длинной стороной к себе.
+**RU** · Поверните разъёмы к себе. По краям поставьте на красный и синий штифты Т-балки перекладинами наружу. На концы каждой перекладины наденьте серый блок, затем белую крышку длинной стороной к себе.
 
-**DE** · Drehe den Kopf um, die Buchsen der Sensoren zu dir. Drücke an jedem Ende des Querträgers einen T-Träger auf den roten und den blauen Stift, den Querbalken außen. Drücke einen grauen Block mit vier Stiften in beide Enden des Querbalkens. Drücke eine gebogene weiße Abdeckung auf den Block, die lange Seite zu dir.
+**DE** · Drehe die Buchsen zu dir. Setze außen je einen T-Träger auf Rot und Blau, Querbalken nach außen. Drücke je einen grauen Block in beide Enden des Querbalkens. Setze die weißen Abdeckungen mit der langen Seite zu dir auf.
 
 ![EV3D4 · 114](steps/ev3d4-114.png)
 
-## 115 / 156
+## 115 / 161
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=97) · 1 × `32140:0` · 1 × `64391:15` · 1 × `64683:15` · 2 × `6558:1`
 
@@ -1626,7 +1812,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 115](steps/ev3d4-115.png)
 
-## 116 / 156
+![EV3D4 · 115a](steps/ev3d4-115a.png)
+
+## 116 / 161
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=97) · 4 × `2780:0` · 1 × `32523:0` · 1 × `32524:0`
 
@@ -1634,13 +1822,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Sett to svarte pinner i den tykke enden av hvert panel, en nær L-bjelken og en i det ytre hjørnet. Trykk en 7L-bjelke på de to ytterste pinnene og en 3L-bjelke på de to innerste.
 
-**RU** · Вставьте в толстый конец каждой панели два чёрных штифта: один рядом с Г-образной балкой, другой в наружный угол. Наденьте на два наружных штифта балку 7L, а на два внутренних — балку 3L.
+**RU** · Вставьте в толстый конец каждой панели два чёрных штифта: один рядом с Г-образной балкой, другой в наружный угол. Наденьте на два наружных штифта балку 7L, а на два внутренних наденьте балку 3L.
 
 **DE** · Stecke in das dicke Ende jeder Verkleidung zwei schwarze Stifte, einen neben dem L-Träger und einen in die äußere Ecke. Drücke auf die zwei äußeren Stifte einen 7L-Träger und auf die zwei inneren einen 3L-Träger.
 
 ![EV3D4 · 116](steps/ev3d4-116.png)
 
-## 117 / 156
+## 117 / 161
 
 [PDF 97](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=97) · 1 × `48989:71`
 
@@ -1654,7 +1842,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 117](steps/ev3d4-117.png)
 
-## 118 / 156
+![EV3D4 · 117a](steps/ev3d4-117a.png)
+
+## 118 / 161
 
 [PDF 98](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=98) · 2 × 35 cm
 
@@ -1662,13 +1852,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Koble en 35 cm-kabel til trykksensoren og en til fargesensoren. Før begge kablene ned bak hodet, mellom hodet og nakkevernet.
 
-**RU** · Подключите один кабель 35 см к датчику касания, другой — к датчику цвета. Проведите оба кабеля вниз позади головы, между головой и защитой шеи.
+**RU** · Подключите один кабель 35 см к датчику касания, другой подключите к датчику цвета. Проведите оба кабеля вниз позади головы, между головой и защитой шеи.
 
 **DE** · Stecke ein 35-cm-Kabel in den Berührungssensor und eines in den Farbsensor. Führe beide Kabel hinter dem Kopf nach unten, zwischen Kopf und Nackenschutz.
 
 ![EV3D4 · 118](steps/ev3d4-118.png)
 
-## 119 / 156
+## 119 / 161
 
 [PDF 99](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=99) · 1 × 50 cm
 
@@ -1682,7 +1872,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 119](steps/ev3d4-119.png)
 
-## 120 / 156
+## 120 / 161
 
 [PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=100) · 1 × `32138:71` · 1 × `3713:4` · 1 × `4519:71` · 1 × `64393:15` · 1 × `64681:15`
 
@@ -1690,13 +1880,15 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Bygg kronen på bordet. Skyv en grå dobbeltpinne og, i hullet ved siden av, en grå 3L-aksel inn i siden på et langt hvitt panel. Skyv en rød bøssing på akselen, og trykk deretter på det speilvendte panelet.
 
-**RU** · Соберите гребень на столе. Вставьте в боковую сторону длинной белой панели серый двойной штифт, а в соседнее отверстие — серую ось 3L. Наденьте на ось красную втулку, затем наденьте зеркальную панель.
+**RU** · Соберите гребень на столе. Вставьте в боковую сторону длинной белой панели серый двойной штифт, а в соседнее отверстие вставьте серую ось 3L. Наденьте на ось красную втулку, затем наденьте зеркальную панель.
 
 **DE** · Baue den Kamm auf dem Tisch. Schiebe einen grauen Doppelstift und in das Loch daneben eine graue 3L-Achse in die Seite einer langen weißen Verkleidung. Schiebe eine rote Buchse auf die Achse und drücke dann die spiegelbildliche Verkleidung auf.
 
 ![EV3D4 · 120](steps/ev3d4-120.png)
 
-## 121 / 156
+![EV3D4 · 120a](steps/ev3d4-120a.png)
+
+## 121 / 161
 
 [PDF 100](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=100) · 2 × `41669:15` · 2 × `43093:1` · 2 × `6628:0`
 
@@ -1710,7 +1902,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 121](steps/ev3d4-121.png)
 
-## 122 / 156
+![EV3D4 · 121a](steps/ev3d4-121a.png)
+
+## 122 / 161
 
 [PDF 100–101](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=100)
 
@@ -1724,7 +1918,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 122](steps/ev3d4-122.png)
 
-## 123 / 156
+## 123 / 161
 
 [PDF 102](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=102)
 
@@ -1732,13 +1926,17 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Sett hodet på nakken. Den mørke akselen går inn i det røde navet på den mellomstore motoren, den blå og de grå pinnene i hullene på linje med det. Før de tre sensorkablene ned bak ryggen.
 
-**RU** · Установите голову на шею. Тёмная ось входит в красную ступицу среднего мотора, синий и серые штифты — в отверстия в ряд с ней. Проведите три кабеля датчиков вниз позади спины.
+**RU** · Установите голову на шею. Тёмная ось входит в красную ступицу среднего мотора, синий и серые штифты входят в отверстия в ряд с ней. Проведите три кабеля датчиков вниз позади спины.
 
 **DE** · Setze den Kopf auf den Hals. Die dunkle Achse kommt in die rote Nabe des mittleren Motors, der blaue und die grauen Stifte in die Löcher in einer Reihe mit ihr. Führe die drei Sensorkabel hinter dem Rücken nach unten.
 
 ![EV3D4 · 123](steps/ev3d4-123.png)
 
-## 124 / 156
+![EV3D4 · 123a](steps/ev3d4-123a.png)
+
+![EV3D4 · 123b](steps/ev3d4-123b.png)
+
+## 124 / 161
 
 [PDF 103](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=103)
 
@@ -1752,21 +1950,21 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 124](steps/ev3d4-124.png)
 
-## 125 / 156
+## 125 / 161
 
 [PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
 
-**EN** · Compare the finished robot with the picture. Tuck the cables in behind the back, so that no wheel and no knob wheel catches them. Turn the head by hand to check that the sensor cables are long enough.
+**EN** · Keep the wires clear of the wheels. Turn the head gently about 7° each way. Stop if a wire pulls tight.
 
-**NB** · Sammenlign den ferdige roboten med bildet. Legg kablene bak ryggen, slik at ingen hjul eller knotthjul tar tak i dem. Drei hodet for hånd for å sjekke at sensorkablene er lange nok.
+**NB** · Hold kablene unna hjulene. Drei hodet forsiktig ca. 7° hver vei. Stopp hvis en kabel strammes.
 
-**RU** · Сравните готового робота с рисунком. Уберите кабели за спину, чтобы их не зацепило ни одно колесо. Поверните голову рукой и проверьте, что кабели датчиков достаточно длинные.
+**RU** · Отведите провода от колёс. Осторожно поверните голову примерно на 7° в каждую сторону. Если провод натянулся, остановитесь.
 
-**DE** · Vergleiche den fertigen Roboter mit dem Bild. Lege die Kabel hinter den Rücken, sodass kein Rad und kein Knaufrad sie erfasst. Drehe den Kopf von Hand und prüfe, dass die Sensorkabel lang genug sind.
+**DE** · Halte die Kabel von den Rädern fern. Drehe den Kopf vorsichtig etwa 7° nach jeder Seite. Halte an, wenn ein Kabel spannt.
 
 ![EV3D4 · 125](steps/ev3d4-125.png)
 
-## 126 / 156
+## 126 / 161
 
 [PDF 105](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=105) · 4 × `2780:0` · 1 × `72156:15`
 
@@ -1780,7 +1978,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 126](steps/ev3d4-126.png)
 
-## 127 / 156
+![EV3D4 · 126a](steps/ev3d4-126a.png)
+
+## 127 / 161
 
 [PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=106) · 2 × `32123b:14` · 2 × `32291:4` · 2 × `55013:72` · 2 × `62462:71`
 
@@ -1794,7 +1994,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 127](steps/ev3d4-127.png)
 
-## 128 / 156
+![EV3D4 · 127a](steps/ev3d4-127a.png)
+
+## 128 / 161
 
 [PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=106) · 4 × `32123b:14` · 2 × `4716:71`
 
@@ -1808,7 +2010,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 128](steps/ev3d4-128.png)
 
-## 129 / 156
+![EV3D4 · 128a](steps/ev3d4-128a.png)
+
+![EV3D4 · 128b](steps/ev3d4-128b.png)
+
+## 129 / 161
 
 [PDF 106](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=106)
 
@@ -1822,35 +2028,43 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 129](steps/ev3d4-129.png)
 
-## 130 / 156
+![EV3D4 · 129a](steps/ev3d4-129a.png)
+
+## 130 / 161
 
 [PDF 107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=107) · 1 × `41669:4` · 2 × `48989:71` · 1 × `55013:72` · 1 × `63869:71`
 
-**EN** · Build the left side panel on the table. Press a grey block with four pins into the end holes of a second one, crosswise. Press a grey T block onto its two lower pins. Push a dark 8L axle with stop from the front through the cross hole of the T block and slide a red tooth on, its tip outwards.
+**EN** · For the left panel, join two grey four-pin blocks crosswise at the end holes. Fit a grey T block on the two lower pins. Insert an 8L stop axle from the front and add the red tooth, tip out.
 
-**NB** · Bygg sidepanelet til venstre på bordet. Trykk en grå blokk med fire pinner på tvers inn i endehullene på en til. Trykk en grå T-blokk på de to nederste pinnene. Skyv en mørk 8L-aksel med stopp forfra gjennom krysshullet i T-blokken, og skyv på en rød tann med spissen utover.
+**NB** · For panelet til venstre setter du to grå blokker med fire pinner på tvers i endehullene. Sett en grå T-blokk på de to nederste pinnene. Før en 8L-aksel med stopp inn forfra og sett på den røde tannen med spissen ut.
 
-**RU** · Соберите на столе боковую панель, которая стоит слева. Вставьте серый блок с четырьмя штифтами поперёк в крайние отверстия второго такого же. Наденьте на два нижних штифта серый Т-образный блок. Проденьте спереди тёмную ось 8L с упором через крестовое отверстие Т-образного блока и наденьте красный зуб остриём наружу.
+**RU** · Для панели слева соедините два серых блока с четырьмя штифтами крест-накрест через крайние отверстия. Наденьте серый Т-блок на два нижних штифта. Вставьте спереди ось 8L с упором и наденьте красный зуб остриём наружу.
 
-**DE** · Baue auf dem Tisch die Seite, die links sitzt. Drücke einen grauen Block mit vier Stiften quer in die Endlöcher eines zweiten. Drücke einen grauen T-Block auf die zwei unteren Stifte. Schiebe eine dunkle 8L-Achse mit Anschlag von vorn durch das Kreuzloch des T-Blocks und schiebe einen roten Zahn auf, die Spitze nach außen.
+**DE** · Verbinde für die Seite links zwei graue Vierstiftblöcke quer an den Endlöchern. Setze den grauen T-Block auf die beiden unteren Stifte. Schiebe die 8L-Achse mit Anschlag von vorn ein und stecke den roten Zahn mit der Spitze nach außen auf.
 
 ![EV3D4 · 130](steps/ev3d4-130.png)
 
-## 131 / 156
+![EV3D4 · 130a](steps/ev3d4-130a.png)
+
+## 131 / 161
 
 [PDF 107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=107) · 1 × `2780:0` · 1 × `32269:0` · 1 × `32498:0` · 1 × `64681:15`
 
-**EN** · Slide the black gear with 20 teeth onto the axle, up to the red tooth. Press a long white panel onto the two outer pins of the grey block, the tip to the front. Put a black pin into the lower hole of its thick end. Slide the black gear with 36 teeth only onto the end of the axle for now.
+**EN** · Slide the 20-tooth gear up to the red tooth. Fit the white panel on the outer pins, tip forward. Put a black pin low in the thick end. Start the 36-tooth gear on the axle.
 
-**NB** · Skyv det svarte tannhjulet med 20 tenner på akselen, inntil den røde tannen. Trykk et langt hvitt panel på de to ytterste pinnene på den grå blokken, med spissen fremover. Sett en svart pinne i det nederste hullet i den tykke enden. Skyv det svarte tannhjulet med 36 tenner foreløpig bare på enden av akselen.
+**NB** · Skyv tannhjulet med 20 tenner til den røde tannen. Sett panelet på de ytre pinnene, spissen fram. Sett en svart pinne nederst i den tykke enden. Tre hjulet med 36 tenner så vidt på akselen.
 
-**RU** · Наденьте на ось чёрную шестерню на 20 зубьев вплотную к красному зубу. Наденьте длинную белую панель на два наружных штифта серого блока, острым концом вперёд. В нижнее отверстие её толстого конца вставьте чёрный штифт. Чёрную шестерню на 36 зубьев пока наденьте только на конец оси.
+**RU** · Сдвиньте шестерню с 20 зубьями до красного зуба. Наденьте панель на крайние штифты остриём вперёд. Внизу толстого конца вставьте чёрный штифт. Насадите шестерню с 36 зубьями на кончик оси.
 
-**DE** · Schiebe das schwarze Zahnrad mit 20 Zähnen auf die Achse, bis an den roten Zahn. Drücke eine lange weiße Verkleidung auf die zwei äußeren Stifte des grauen Blocks, die Spitze nach vorn. Stecke einen schwarzen Stift in das untere Loch ihres dicken Endes. Schiebe das schwarze Zahnrad mit 36 Zähnen vorerst nur auf das Ende der Achse.
+**DE** · Schiebe das Zahnrad mit 20 Zähnen bis zum roten Zahn. Setze die Verkleidung auf die äußeren Stifte, Spitze nach vorn. Stecke unten am dicken Ende einen schwarzen Stift ein. Setze das Rad mit 36 Zähnen auf die Achsspitze.
 
 ![EV3D4 · 131](steps/ev3d4-131.png)
 
-## 132 / 156
+![EV3D4 · 131a](steps/ev3d4-131a.png)
+
+![EV3D4 · 131b](steps/ev3d4-131b.png)
+
+## 132 / 161
 
 [PDF 107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=107)
 
@@ -1864,35 +2078,41 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 132](steps/ev3d4-132.png)
 
-## 133 / 156
+## 133 / 161
 
 [PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=108) · 1 × `41669:4` · 2 × `48989:71` · 1 × `55013:72` · 1 × `63869:71`
 
-**EN** · Build the right side panel on the table. Press a grey block with four pins into the end holes of a second one, crosswise. Press a grey T block onto its two lower pins. Push a dark 8L axle with stop from the front through the cross hole of the T block and slide a red tooth on, its tip outwards.
+**EN** · For the right panel, join two grey four-pin blocks crosswise at the end holes. Fit a grey T block on the two lower pins. Insert an 8L stop axle from the front and add the red tooth, tip out.
 
-**NB** · Bygg sidepanelet til høyre på bordet. Trykk en grå blokk med fire pinner på tvers inn i endehullene på en til. Trykk en grå T-blokk på de to nederste pinnene. Skyv en mørk 8L-aksel med stopp forfra gjennom krysshullet i T-blokken, og skyv på en rød tann med spissen utover.
+**NB** · For panelet til høyre setter du to grå blokker med fire pinner på tvers i endehullene. Sett en grå T-blokk på de to nederste pinnene. Før en 8L-aksel med stopp inn forfra og sett på den røde tannen med spissen ut.
 
-**RU** · Соберите на столе боковую панель, которая стоит справа. Вставьте серый блок с четырьмя штифтами поперёк в крайние отверстия второго такого же. Наденьте на два нижних штифта серый Т-образный блок. Проденьте спереди тёмную ось 8L с упором через крестовое отверстие Т-образного блока и наденьте красный зуб остриём наружу.
+**RU** · Для панели справа соедините два серых блока с четырьмя штифтами крест-накрест через крайние отверстия. Наденьте серый Т-блок на два нижних штифта. Вставьте спереди ось 8L с упором и наденьте красный зуб остриём наружу.
 
-**DE** · Baue auf dem Tisch die Seite, die rechts sitzt. Drücke einen grauen Block mit vier Stiften quer in die Endlöcher eines zweiten. Drücke einen grauen T-Block auf die zwei unteren Stifte. Schiebe eine dunkle 8L-Achse mit Anschlag von vorn durch das Kreuzloch des T-Blocks und schiebe einen roten Zahn auf, die Spitze nach außen.
+**DE** · Verbinde für die Seite rechts zwei graue Vierstiftblöcke quer an den Endlöchern. Setze den grauen T-Block auf die beiden unteren Stifte. Schiebe die 8L-Achse mit Anschlag von vorn ein und stecke den roten Zahn mit der Spitze nach außen auf.
 
 ![EV3D4 · 133](steps/ev3d4-133.png)
 
-## 134 / 156
+![EV3D4 · 133a](steps/ev3d4-133a.png)
+
+## 134 / 161
 
 [PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=108) · 1 × `2780:0` · 1 × `32269:0` · 1 × `32498:0` · 1 × `64393:15`
 
-**EN** · Slide the black gear with 20 teeth onto the axle, up to the red tooth. Press a long white panel onto the two outer pins of the grey block, the tip to the front. Put a black pin into the lower hole of its thick end. Slide the black gear with 36 teeth only onto the end of the axle for now.
+**EN** · Slide the 20-tooth gear up to the red tooth. Fit the white panel on the outer pins, tip forward. Put a black pin low in the thick end. Start the 36-tooth gear on the axle.
 
-**NB** · Skyv det svarte tannhjulet med 20 tenner på akselen, inntil den røde tannen. Trykk et langt hvitt panel på de to ytterste pinnene på den grå blokken, med spissen fremover. Sett en svart pinne i det nederste hullet i den tykke enden. Skyv det svarte tannhjulet med 36 tenner foreløpig bare på enden av akselen.
+**NB** · Skyv tannhjulet med 20 tenner til den røde tannen. Sett panelet på de ytre pinnene, spissen fram. Sett en svart pinne nederst i den tykke enden. Tre hjulet med 36 tenner så vidt på akselen.
 
-**RU** · Наденьте на ось чёрную шестерню на 20 зубьев вплотную к красному зубу. Наденьте длинную белую панель на два наружных штифта серого блока, острым концом вперёд. В нижнее отверстие её толстого конца вставьте чёрный штифт. Чёрную шестерню на 36 зубьев пока наденьте только на конец оси.
+**RU** · Сдвиньте шестерню с 20 зубьями до красного зуба. Наденьте панель на крайние штифты остриём вперёд. Внизу толстого конца вставьте чёрный штифт. Насадите шестерню с 36 зубьями на кончик оси.
 
-**DE** · Schiebe das schwarze Zahnrad mit 20 Zähnen auf die Achse, bis an den roten Zahn. Drücke eine lange weiße Verkleidung auf die zwei äußeren Stifte des grauen Blocks, die Spitze nach vorn. Stecke einen schwarzen Stift in das untere Loch ihres dicken Endes. Schiebe das schwarze Zahnrad mit 36 Zähnen vorerst nur auf das Ende der Achse.
+**DE** · Schiebe das Zahnrad mit 20 Zähnen bis zum roten Zahn. Setze die Verkleidung auf die äußeren Stifte, Spitze nach vorn. Stecke unten am dicken Ende einen schwarzen Stift ein. Setze das Rad mit 36 Zähnen auf die Achsspitze.
 
 ![EV3D4 · 134](steps/ev3d4-134.png)
 
-## 135 / 156
+![EV3D4 · 134a](steps/ev3d4-134a.png)
+
+![EV3D4 · 134b](steps/ev3d4-134b.png)
+
+## 135 / 161
 
 [PDF 108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=108)
 
@@ -1906,7 +2126,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 135](steps/ev3d4-135.png)
 
-## 136 / 156
+## 136 / 161
 
 [PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=109) · 2 × `2780:0` · 1 × `32072:0` · 1 × `40490:0` · 1 × `43093:1` · 2 × `6628:0`
 
@@ -1914,13 +2134,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Bygg bakbjelken på bordet. Sett svarte pinner i hull 1 og 9 i en 9L-bjelke og svarte kulepinner i hull 4 og 6. Sett en blå akselpinne, den runde enden først, i midthullet, og skyv et svart knotthjul på kryssenden.
 
-**RU** · Соберите заднюю балку на столе. Вставьте в отверстия 1 и 9 балки 9L чёрные штифты, а в отверстия 4 и 6 — чёрные шаровые штифты. В среднее отверстие вставьте синий осевой штифт круглым концом и наденьте на его крестовый конец чёрное кулачковое колесо.
+**RU** · Соберите заднюю балку на столе. Вставьте в отверстия 1 и 9 балки 9L чёрные штифты, а в отверстия 4 и 6 вставьте чёрные шаровые штифты. В среднее отверстие вставьте синий осевой штифт круглым концом и наденьте на его крестовый конец чёрное кулачковое колесо.
 
 **DE** · Baue den hinteren Träger auf dem Tisch. Stecke schwarze Stifte in die Löcher 1 und 9 eines 9L-Trägers und schwarze Kugelstifte in die Löcher 4 und 6. Stecke einen blauen Achsstift, rundes Ende zuerst, in das Mittelloch und schiebe ein schwarzes Knaufrad auf das Kreuzende.
 
 ![EV3D4 · 136](steps/ev3d4-136.png)
 
-## 137 / 156
+## 137 / 161
 
 [PDF 109](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=109)
 
@@ -1934,7 +2154,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 137](steps/ev3d4-137.png)
 
-## 138 / 156
+## 138 / 161
 
 [PDF 110](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=110)
 
@@ -1942,13 +2162,13 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Skyv begge de store tannhjulene fremover. Ett hull i hvert tannhjul går på pinnen i panelet over akselen, et annet på pinnen i bakbjelken under den. Slik holdes bakbjelken fast.
 
-**RU** · Сдвиньте обе большие шестерни вперёд. Одно отверстие каждой шестерни садится на штифт панели над осью, другое — на штифт задней балки под ней. Так задняя балка закреплена.
+**RU** · Сдвиньте обе большие шестерни вперёд. Одно отверстие каждой шестерни садится на штифт панели над осью, другое садится на штифт задней балки под ней. Так задняя балка закреплена.
 
 **DE** · Schiebe beide großen Zahnräder nach vorn. Ein Loch jedes Zahnrads kommt auf den Stift der Verkleidung über der Achse, ein anderes auf den Stift des hinteren Trägers darunter. So hält der hintere Träger.
 
 ![EV3D4 · 138](steps/ev3d4-138.png)
 
-## 139 / 156
+## 139 / 161
 
 [PDF 111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=111) · 2 × `56145:0`
 
@@ -1962,7 +2182,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 139](steps/ev3d4-139.png)
 
-## 140 / 156
+![EV3D4 · 139a](steps/ev3d4-139a.png)
+
+![EV3D4 · 139b](steps/ev3d4-139b.png)
+
+## 140 / 161
 
 [PDF 112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=112) · 2 × `3648b:72`
 
@@ -1976,7 +2200,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 140](steps/ev3d4-140.png)
 
-## 141 / 156
+## 141 / 161
 
 [PDF 113](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=113) · 1 × `2780:0` · 1 × `32271:0`
 
@@ -1990,7 +2214,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 141](steps/ev3d4-141.png)
 
-## 142 / 156
+## 142 / 161
 
 [PDF 114](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=114) · 1 × `32316:0`
 
@@ -2004,7 +2228,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 142](steps/ev3d4-142.png)
 
-## 143 / 156
+## 143 / 161
 
 [PDF 115](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=115) · 1 × `32073:71` · 2 × `32184:4` · 1 × `42610:71` · 1 × `4519:71`
 
@@ -2012,27 +2236,31 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Hold en liten grå felg mellom to røde 3L-kryssblokker. Skyv en grå 3L-aksel gjennom den ene enden av blokkene og felgen, og en grå 5L-aksel gjennom den andre enden. Skyv 5L-akselen inn i endehullet i den korte armen.
 
-**RU** · Поместите маленький серый диск колеса между двумя красными переходниками 3L. Проденьте серую ось 3L через один конец переходников и диск, а серую ось 5L — через другой конец. Вставьте ось 5L в крайнее отверстие короткого плеча.
+**RU** · Поместите маленький серый диск колеса между двумя красными переходниками 3L. Проденьте серую ось 3L через один конец переходников и диск, а серую ось 5L проденьте через другой конец. Вставьте ось 5L в крайнее отверстие короткого плеча.
 
 **DE** · Halte eine kleine graue Felge zwischen zwei rote 3L-Kreuzblöcke. Schiebe eine graue 3L-Achse durch ein Ende der Blöcke und die Felge und eine graue 5L-Achse durch das andere Ende. Schiebe die 5L-Achse in das Endloch des kurzen Arms.
 
 ![EV3D4 · 143](steps/ev3d4-143.png)
 
-## 144 / 156
+![EV3D4 · 143a](steps/ev3d4-143a.png)
+
+## 144 / 161
 
 [PDF 116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=116) · 1 × `32034:4` · 1 × `43093:1` · 1 × `6558:1` · 1 × `87082:71`
 
-**EN** · Push a blue axle pin, cross end first, into the left end of a straight red connector. Press a grey pin with a hole across onto its round end. Push a long blue pin, long end first, through the round hole of the connector and press all of it into the 5L beam, the grey pin into the middle hole.
+**EN** · Fit the blue axle pin into the red connector from the left, cross first. Add the grey pin. Push the long blue pin through, long end first. Press both into the 5L beam, grey in the middle.
 
-**NB** · Skyv en blå akselpinne, kryssenden først, inn i venstre ende av en rett rød kobling. Trykk en grå pinne med hull på tvers på den runde enden. Skyv en lang blå pinne, den lange enden først, gjennom det runde hullet i koblingen, og trykk alt inn i 5L-bjelken, med den grå pinnen i midthullet.
+**NB** · Sett den blå akselpinnen inn fra venstre i den røde koblingen, kryssenden først. Sett på den grå pinnen. Skyv den lange blå pinnen gjennom, lang ende først. Trykk begge i 5L-bjelken, grå i midten.
 
-**RU** · Вставьте синий осевой штифт крестовым концом в левый конец прямого красного соединителя. Наденьте на его круглый конец поперёк серый штифт с отверстием. Проденьте через круглое отверстие соединителя длинный синий штифт длинным концом и вставьте всё в балку 5L, серый штифт — в среднее отверстие.
+**RU** · Вставьте синий осевой штифт слева в красный соединитель крестом вперёд. Наденьте серый штифт. Вставьте длинный синий штифт длинным концом. Вдавите оба в балку 5L, серый в середину.
 
-**DE** · Schiebe einen blauen Achsstift, Kreuzende zuerst, in das linke Ende eines geraden roten Verbinders. Drücke quer auf sein rundes Ende einen grauen Stift mit Loch. Schiebe einen langen blauen Stift, langes Ende zuerst, durch das runde Loch des Verbinders und drücke alles in den 5L-Träger, den grauen Stift in das Mittelloch.
+**DE** · Stecke den blauen Achsstift links mit dem Kreuzende in den roten Verbinder. Setze den grauen Stift auf. Schiebe den langen blauen Stift mit dem langen Ende durch. Drücke beide in den 5L-Träger, grau in die Mitte.
 
 ![EV3D4 · 144](steps/ev3d4-144.png)
 
-## 145 / 156
+![EV3D4 · 144a](steps/ev3d4-144a.png)
+
+## 145 / 161
 
 [PDF 117](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=117) · 1 × `2780:0` · 2 × `32073:71` · 1 × `32184:4`
 
@@ -2046,21 +2274,31 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 145](steps/ev3d4-145.png)
 
-## 146 / 156
+![EV3D4 · 145a](steps/ev3d4-145a.png)
+
+![EV3D4 · 145b](steps/ev3d4-145b.png)
+
+## 146 / 161
 
 [PDF 118](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=118) · 2 × `2780:0` · 1 × `32034:4` · 1 × `32184:4` · 2 × `4519:71`
 
-**EN** · Put a black pin into the middle of a red 3L cross block from above and grey 3L axles into its ends. Push the axles from the far side into holes 2 and 4 of the long bent beam. Push a straight red connector with a black pin underneath onto the left axle, inside the grip.
+**EN** · Fit a black pin in the centre of the red 3L block from above, 3L axles at both ends. Slide them into holes 2 and 4 from behind. Inside the grip, fit the red connector on the left axle, black pin below.
 
-**NB** · Sett en svart pinne midt i en rød 3L-kryssblokk ovenfra og grå 3L-aksler i endene. Skyv akslene inn i hull 2 og 4 i den lange bøyde bjelken fra den andre siden. Skyv en rett rød kobling med en svart pinne på undersiden på den venstre akselen, inne i grepet.
+**NB** · Sett en svart pinne ovenfra midt i den røde 3L-blokken og 3L-aksler i endene. Skyv akslene inn bakfra i hull 2 og 4. Sett den røde koblingen på venstre aksel inni grepet, svart pinne ned.
 
-**RU** · Вставьте сверху чёрный штифт в середину красного переходника 3L, а в его концы — серые оси 3L. С дальней стороны вставьте оси в отверстия 2 и 4 длинной изогнутой балки. Внутри рукоятки наденьте на левую ось прямой красный соединитель с чёрным штифтом снизу.
+**RU** · В середину красного блока 3L вставьте сверху чёрный штифт, по краям оси 3L. Введите оси сзади в отверстия 2 и 4. Внутри рукоятки наденьте на левую ось красный соединитель чёрным штифтом вниз.
 
-**DE** · Stecke von oben einen schwarzen Stift in die Mitte eines roten 3L-Kreuzblocks und graue 3L-Achsen in seine Enden. Schiebe die Achsen von der fernen Seite in die Löcher 2 und 4 des langen gebogenen Trägers. Schiebe innen im Griff einen geraden roten Verbinder mit einem schwarzen Stift an der Unterseite auf die linke Achse.
+**DE** · Stecke von oben einen schwarzen Stift mittig in den roten 3L-Block und 3L-Achsen in die Enden. Schiebe sie von hinten in Loch 2 und 4. Setze innen links den roten Verbinder auf die Achse, schwarzer Stift unten.
 
 ![EV3D4 · 146](steps/ev3d4-146.png)
 
-## 147 / 156
+![EV3D4 · 146a](steps/ev3d4-146a.png)
+
+![EV3D4 · 146b](steps/ev3d4-146b.png)
+
+![EV3D4 · 146c](steps/ev3d4-146c.png)
+
+## 147 / 161
 
 [PDF 119](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=119) · 2 × `2736:71` · 1 × `32498:0`
 
@@ -2074,7 +2312,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 147](steps/ev3d4-147.png)
 
-## 148 / 156
+![EV3D4 · 147a](steps/ev3d4-147a.png)
+
+## 148 / 161
 
 [PDF 120](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=120) · 1 × `2780:0` · 1 × `32316:0`
 
@@ -2088,7 +2328,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 148](steps/ev3d4-148.png)
 
-## 149 / 156
+![EV3D4 · 148a](steps/ev3d4-148a.png)
+
+## 149 / 161
 
 [PDF 121](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=121) · 1 × `32271:0`
 
@@ -2102,7 +2344,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 149](steps/ev3d4-149.png)
 
-## 150 / 156
+![EV3D4 · 149a](steps/ev3d4-149a.png)
+
+## 150 / 161
 
 [PDF 122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=122) · 1 × `2780:0` · 1 × `32184:4` · 2 × `4519:71`
 
@@ -2116,7 +2360,11 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 150](steps/ev3d4-150.png)
 
-## 151 / 156
+![EV3D4 · 150a](steps/ev3d4-150a.png)
+
+![EV3D4 · 150b](steps/ev3d4-150b.png)
+
+## 151 / 161
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=123)
 
@@ -2130,7 +2378,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 151](steps/ev3d4-151.png)
 
-## 152 / 156
+![EV3D4 · 151a](steps/ev3d4-151a.png)
+
+## 152 / 161
 
 [PDF 124](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=124) · 1 × `32123b:14` · 1 × `44294:71`
 
@@ -2144,7 +2394,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 152](steps/ev3d4-152.png)
 
-## 153 / 156
+![EV3D4 · 152a](steps/ev3d4-152a.png)
+
+## 153 / 161
 
 [PDF 125](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=125) · 1 × `56145:0`
 
@@ -2158,7 +2410,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 153](steps/ev3d4-153.png)
 
-## 154 / 156
+![EV3D4 · 153a](steps/ev3d4-153a.png)
+
+## 154 / 161
 
 [PDF 126](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=126) · 1 × `32269:0` · 1 × `4185a:71`
 
@@ -2172,7 +2426,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 154](steps/ev3d4-154.png)
 
-## 155 / 156
+![EV3D4 · 154a](steps/ev3d4-154a.png)
+
+## 155 / 161
 
 [PDF 127](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=127) · 1 × `32198a:19` · 1 × `32270:0` · 1 × `6589:19`
 
@@ -2186,7 +2442,9 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 155](steps/ev3d4-155.png)
 
-## 156 / 156
+![EV3D4 · 155a](steps/ev3d4-155a.png)
+
+## 156 / 161
 
 [PDF 128](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=128)
 
@@ -2199,6 +2457,76 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 **DE** · Drehe die Steuerung wieder um und vergleiche sie mit dem Bild. Die Tasten bleiben zwischen den beiden Verkleidungen frei.
 
 ![EV3D4 · 156](steps/ev3d4-156.png)
+
+## 157 / 161
+
+[PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
+
+**EN** · Switch off the EV3. Press each latch and unplug cables 1, 3 and 4 at the bottom of the EV3.
+
+**NB** · Slå av EV3. Trykk på låsetappene og trekk ut kablene 1, 3 og 4 nederst på EV3.
+
+**RU** · Выключите EV3. Нажмите на защёлки и выньте штекеры из портов 1, 3 и 4 внизу блока.
+
+**DE** · Schalte den EV3 aus. Drücke die Laschen und ziehe die Stecker unten aus den Anschlüssen 1, 3 und 4.
+
+![EV3D4 · 157](steps/ev3d4-157.png)
+
+## 158 / 161
+
+[PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
+
+**EN** · Release the latches on A, B and C. Pull the motor plugs out of the EV3 and lay them to the sides.
+
+**NB** · Trykk på låsetappene på A, B og C. Trekk motorpluggene ut av EV3 og legg dem til siden.
+
+**RU** · Нажмите на защёлки штекеров A, B и C. Выньте их из блока EV3 и отведите в стороны.
+
+**DE** · Drücke die Laschen an A, B und C. Ziehe die Motorstecker aus dem EV3 und lege sie zur Seite.
+
+![EV3D4 · 158](steps/ev3d4-158.png)
+
+## 159 / 161
+
+[PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
+
+**EN** · Lay the robot on its back. Hold the frame and lift the EV3 straight off all eight pins. Leave the pins in the frame.
+
+**NB** · Legg roboten på ryggen. Hold rammen og løft EV3 rett av alle åtte pinnene. La pinnene sitte i rammen.
+
+**RU** · Положите робота на спину. Придерживайте раму и снимите EV3 со всех восьми штифтов. Оставьте штифты в раме.
+
+**DE** · Lege den Roboter auf den Rücken. Halte den Rahmen fest und hebe den EV3 gerade von allen acht Stiften ab. Lass die Stifte im Rahmen.
+
+![EV3D4 · 159](steps/ev3d4-159.png)
+
+## 160 / 161
+
+[PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
+
+**EN** · With the rechargeable pack, plug the charger in below ports 1 to 4. Unplug it after charging and put the EV3 back as in steps 86, 87 and 124.
+
+**NB** · Har du oppladbart batteri, kobler du laderen til under port 1 til 4. Trekk den ut etter lading og sett EV3 på igjen som i trinn 86, 87 og 124.
+
+**RU** · Если стоит аккумулятор, подключите зарядку под портами 1–4. После зарядки отключите её и установите EV3 по шагам 86, 87 и 124.
+
+**DE** · Beim Akku steckst du den Ladestecker unter den Anschlüssen 1 bis 4 ein. Ziehe es danach ab und folge den Schritten 86, 87 und 124.
+
+![EV3D4 · 160](steps/ev3d4-160.png)
+
+## 161 / 161
+
+[PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
+
+**EN** · For AA cells, open the lid and replace all six. Snap the lid shut. Refit the EV3 and cables as in steps 86, 87 and 124.
+
+**NB** · Bruker du AA-batterier, åpner du lokket og bytter alle seks. Lukk lokket. Sett EV3 og kablene på igjen som i trinn 86, 87 og 124.
+
+**RU** · Если у вас батарейки AA, откройте крышку и замените все шесть. Закройте крышку. Верните блок и кабели на место по шагам 86, 87 и 124.
+
+**DE** · Für AA-Batterien öffnest du den Deckel und tauschst alle sechs aus. Schließe den Deckel. Setze den EV3 und die Kabel wie in den Schritten 86, 87 und 124 ein.
+
+![EV3D4 · 161](steps/ev3d4-161.png)
 
 ## Inventory · Deleliste · Детали · Teileliste
 

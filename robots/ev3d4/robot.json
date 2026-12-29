@@ -4,6 +4,7 @@
   "api": [
     "ev3d4"
   ],
-  "guide": "incomplete",
+  "guide": "illustrated",
+  "fitted": "A13",
   "model": "cad/bonus/geometry/models/ev3d4/model.ldr"
 }

@@ -202,7 +202,7 @@ BELOW = [-.5, .62, -.6, 0, 1, 0]
 stage(2, 2, EYE, """
 Lay the grey frame flat. Count the holes of each long side from the same short end. Put black pins into holes 1 and 5 from above and into hole 2 from outside.
 Legg den grå rammen flatt. Tell hullene på hver langside fra samme kortside. Sett svarte pinner i hull 1 og 5 ovenfra og i hull 2 utenfra.
-Положите серую раму плашмя. Считайте отверстия на обеих длинных сторонах от одной и той же короткой стороны. Вставьте чёрные штифты в отверстия 1 и 5 сверху, а в отверстие 2 — снаружи.
+Положите серую раму плашмя. Считайте отверстия на обеих длинных сторонах от одной и той же короткой стороны. Вставьте чёрные штифты в отверстия 1 и 5 сверху, а в отверстие 2 вставьте снаружи.
 Lege den grauen Rahmen flach hin. Zähle die Löcher jeder langen Seite von derselben kurzen Seite aus. Stecke schwarze Stifte von oben in die Löcher 1 und 5 und von außen in Loch 2.
 """)
 put(64179, GREY, 0, 0, 0)
@@ -545,7 +545,7 @@ use(ROBOT)
 stage(30, 31, CHEST, """
 Hold the foot in front of the red beams. Press the free holes of the two L beams onto the lower pins, the red ones in hole 2 and the black ones in hole 3 from the top. The cable stays between the L beams.
 Hold foten foran de røde bjelkene. Trykk de ledige hullene i de to L-bjelkene på de nederste pinnene, de røde i hull 2 og de svarte i hull 3 ovenfra. Kabelen blir liggende mellom L-bjelkene.
-Держите стопу перед красными балками. Наденьте свободные отверстия двух Г-образных балок на нижние штифты: красные входят в отверстие 2, чёрные — в отверстие 3 сверху. Кабель остаётся между Г-образными балками.
+Держите стопу перед красными балками. Наденьте свободные отверстия двух Г-образных балок на нижние штифты: красные входят в отверстие 2, чёрные входят в отверстие 3 сверху. Кабель остаётся между Г-образными балками.
 Halte den Fuß vor die roten Träger. Drücke die freien Löcher der zwei L-Träger auf die unteren Stifte, die roten in Loch 2 und die schwarzen in Loch 3 von oben. Das Kabel bleibt zwischen den L-Trägern.
 """)
 use(SPINE)
@@ -573,10 +573,10 @@ def leg(s, more):
     begin()
     first = home
     step(32, BACK, """
-Build the [left|right] leg. Stand a large motor up, red hub down, white back towards you. Three holes lie above the hub: push a long blue pin, long end first, into the top hole and a blue axle pin, cross end first, into the middle hole, both from the [left|right]. Push a long blue pin, short end first, into the bottom hole from the [right|left].
-Bygg det [venstre|høyre] beinet. Sett en stor motor på høykant med det røde navet ned og den hvite baksiden mot deg. Tre hull ligger over navet: skyv en lang blå pinne, den lange enden først, inn i det øverste hullet og en blå akselpinne, kryssenden først, inn i det midterste, begge fra [venstre|høyre]. Skyv en lang blå pinne, den korte enden først, inn i det nederste hullet fra [høyre|venstre].
-Соберите [левую|правую] ногу. Поставьте большой мотор красной ступицей вниз, белой задней стороной к себе. Над ступицей есть три отверстия: [слева|справа] вставьте в верхнее длинный синий штифт длинным концом, а в среднее — синий осевой штифт крестовым концом. [Справа|Слева] вставьте в нижнее отверстие длинный синий штифт коротким концом.
-Baue das [linke|rechte] Bein. Stelle einen großen Motor auf, die rote Nabe unten, die weiße Rückseite zu dir. Über der Nabe liegen drei Löcher: Schiebe von [links|rechts] einen langen blauen Stift, langes Ende zuerst, in das obere und einen blauen Achsstift, Kreuzende zuerst, in das mittlere Loch. Schiebe von [rechts|links] einen langen blauen Stift, kurzes Ende zuerst, in das untere Loch.
+Stand the [left|right] motor hub down, back towards you. From the [left|right], fit a long blue pin at the top, long end first, and an axle pin in the middle, cross first. From the [right|left], fit a long blue pin below, short end first.
+Sett [venstre|høyre] motor med navet ned og baksiden mot deg. Fra [venstre|høyre] setter du en lang blå pinne øverst, lang ende først, og en akselpinne i midten, kryssenden først. Sett inn en lang blå pinne nederst fra [høyre|venstre], kort ende først.
+Поставьте [левый|правый] мотор ступицей вниз, задней стороной к себе. [Слева|Справа] вставьте вверху длинный синий штифт длинным концом, в середине осевой штифт крестовым концом. [Справа|Слева] вставьте внизу длинный синий штифт коротким концом.
+Stelle den [linken|rechten] Motor mit der Nabe nach unten und der Rückseite zu dir. Stecke von [links|rechts] oben einen langen blauen Stift mit dem langen Ende und mittig einen Achsstift mit dem Kreuzende ein. Stecke unten von [rechts|links] einen langen blauen Stift mit dem kurzen Ende ein.
 """)
     put(95658, WHITE, X, 0, 0, 'xZ')
     way(x=-80*s)
@@ -711,10 +711,10 @@ Drehe den Motor um, die Buchse zu dir. Schiebe die Radeinheit von [links|rechts]
     dock(x=130*s, start=wheel)
     # Pages 44-54. The arm around the wheel and the two bent beams of the shoulder.
     step(44, ARM, """
-Build the lower arm on the table. Push a grey 5L axle into the cross hole of the short arm of a long bent beam, and a long blue pin, short end first, into the hole beside it. Slide three 2L beams on, cross holes on the axle. Push a white tooth onto the axle, its tip up.
-Bygg den nederste armen på bordet. Skyv en grå 5L-aksel inn i krysshullet i den korte armen på en lang bøyd bjelke, og en lang blå pinne, den korte enden først, inn i hullet ved siden av. Skyv på tre 2L-bjelker med krysshullene på akselen. Skyv en hvit tann på akselen, med spissen opp.
-Соберите нижний рычаг на столе. Вставьте серую ось 5L в крестовое отверстие короткого плеча длинной изогнутой балки, а в соседнее отверстие — длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Наденьте на ось белый зуб остриём вверх.
-Baue den unteren Arm auf dem Tisch. Schiebe eine graue 5L-Achse in das Kreuzloch am kurzen Arm eines langen gebogenen Trägers und einen langen blauen Stift, kurzes Ende zuerst, in das Loch daneben. Schiebe drei 2L-Träger auf, die Kreuzlöcher auf der Achse. Schiebe einen weißen Zahn auf die Achse, die Spitze nach oben.
+On the short arm, fit a 5L axle in the cross hole and a long blue pin beside it, short end first. Fit three 2L beams, cross holes on the axle. Add the white tooth, tip up.
+Sett en 5L-aksel i krysshullet på den korte armen og en lang blå pinne ved siden av, kort ende først. Tre på tre 2L-bjelker med krysshullene på akselen. Sett på den hvite tannen, spiss opp.
+В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Добавьте белый зуб остриём вверх.
+Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein. Stecke drei 2L-Träger mit den Kreuzlöchern auf die Achse, dann den weißen Zahn mit der Spitze nach oben.
 """, True)
     use(WHEEL)
     put(32271, BLACK, X-40*s, -60, 80, 'yx')
@@ -729,7 +729,7 @@ Baue den unteren Arm auf dem Tisch. Schiebe eine graue 5L-Achse in das Kreuzloch
     step(44, ARM, """
 Turn the model a little and push the arm on from the [right|left]. The end hole of the long arm goes onto the grey 5L axle, hole 3 onto the black pin. The 2L beams pass in front of the motor.
 Drei modellen litt, og skyv armen på fra [høyre|venstre]. Endehullet i den lange delen går på den grå 5L-akselen, hull 3 på den svarte pinnen. 2L-bjelkene går foran motoren.
-Немного поверните модель и наденьте рычаг [справа|слева]. Крайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 — на чёрный штифт. Балки 2L проходят перед мотором.
+Немного поверните модель и наденьте рычаг [справа|слева]. Крайнее отверстие длинного плеча садится на серую ось 5L, отверстие 3 наденьте на чёрный штифт. Балки 2L проходят перед мотором.
 Drehe das Modell ein wenig und schiebe den Arm von [rechts|links] an. Das Endloch des langen Arms kommt auf die graue 5L-Achse, Loch 3 auf den schwarzen Stift. Die 2L-Träger liegen vor dem Motor.
 """)
     dock(x=-120*s)
@@ -761,10 +761,10 @@ Setze den langen Arm eines doppelt gebogenen Trägers in den Schlitz vorn am Mot
     for y in (-180, -140):
         pin(X-20*s, y, 0, out, 6558)
     step(48, INSIDE, """
-Work from the [right|left]. Put a black pin into the red connector at the top and another into hole 6 of the bent beam, counted from the bottom. Put a long blue pin, short end first, into the last but one hole at the top. Push a 3L axle into the last hole, level with the far side, and one halfway through the lowest hole.
-Arbeid fra [høyre|venstre]. Sett en svart pinne i den røde koblingen øverst og en i hull 6 i den bøyde bjelken, talt nedenfra. Sett en lang blå pinne, den korte enden først, i det nest siste hullet øverst. Skyv en 3L-aksel inn i det siste hullet, jevnt med den andre siden, og en halvveis gjennom det nederste hullet.
-Работайте [справа|слева]. Вставьте чёрный штифт в красный соединитель наверху и ещё один в отверстие 6 изогнутой балки, считая снизу. В предпоследнее отверстие наверху вставьте длинный синий штифт коротким концом. Вставьте ось 3L в последнее отверстие вровень с дальней стороной, а ещё одну — до середины в самое нижнее.
-Arbeite von [rechts|links]. Stecke einen schwarzen Stift in den roten Verbinder oben und einen in Loch 6 des gebogenen Trägers, von unten gezählt. Stecke einen langen blauen Stift, kurzes Ende zuerst, in das vorletzte Loch oben. Schiebe eine 3L-Achse in das letzte Loch, bündig mit der anderen Seite, und eine zur Hälfte durch das unterste Loch.
+From the [right|left], put black pins in the red connector and hole 6 from below. Fit a long blue pin one hole below the top, short end first. Insert 3L axles flush at the top and halfway at the bottom.
+Sett svarte pinner fra [høyre|venstre] i den røde koblingen og hull 6 nedenfra. Sett en lang blå pinne i nest øverste hull, kort ende først. Skyv en 3L-aksel jevnt med baksiden øverst og en halvveis inn nederst.
+[Справа|Слева] вставьте чёрные штифты в красный соединитель и в отверстие 6 снизу. Во второе отверстие сверху вставьте длинный синий штифт коротким концом. Вставьте оси 3L вверху вровень с дальней стороной и внизу до середины.
+Stecke von [rechts|links] schwarze Stifte in den roten Verbinder und Loch 6 von unten. Setze im zweiten Loch von oben einen langen blauen Stift mit dem kurzen Ende ein. Schiebe die 3L-Achsen oben hinten bündig und unten halb ein.
 """)
     way(x=-80*s)
     pin(X-10*s, -280, 100)
@@ -773,10 +773,10 @@ Arbeite von [rechts|links]. Stecke einen schwarzen Stift in den roten Verbinder 
     put(4519, GREY, X-20*s, -280, 80)
     put(4519, GREY, X, -120, 0)
     step(49, TOP, """
-Press a short bent beam onto the long blue pin, the axle and the black pin, with holes 2, 3 and 4. Hole 4 is the bend. Put two black pins into holes 5 and 6.
-Trykk en kort bøyd bjelke på den lange blå pinnen, akselen og den svarte pinnen, med hull 2, 3 og 4. Hull 4 er i bøyen. Sett to svarte pinner i hull 5 og 6.
-Наденьте короткую изогнутую балку на длинный синий штифт, ось и чёрный штифт отверстиями 2, 3 и 4. Отверстие 4 находится на изгибе. Вставьте два чёрных штифта в отверстия 5 и 6.
-Drücke einen kurzen gebogenen Träger mit den Löchern 2, 3 und 4 auf den langen blauen Stift, die Achse und den schwarzen Stift. Loch 4 liegt am Knick. Stecke zwei schwarze Stifte in die Löcher 5 und 6.
+Fit holes 2 to 4 of a short bent beam over the blue pin, axle and black pin. Hole 4 is the bend. Fit black pins in the next two holes past the bend.
+Sett hull 2 til 4 på en kort bøyd bjelke over den blå pinnen, akselen og den svarte pinnen. Hull 4 er i bøyen. Sett svarte pinner i de to neste hullene etter bøyen.
+Наденьте короткую изогнутую балку отверстиями 2–4 на синий штифт, ось и чёрный штифт. Отверстие 4 на изгибе. Вставьте чёрные штифты в два следующих отверстия за изгибом.
+Setze den kurzen gebogenen Träger mit Loch 2 bis 4 auf den blauen Stift, die Achse und den schwarzen Stift. Loch 4 liegt am Knick. Stecke schwarze Stifte in die nächsten zwei Löcher nach dem Knick.
 """)
     way(x=-70*s)
     put(32348, BLACK, X-20*s, -280, 40, 'yX')
@@ -827,10 +827,10 @@ Drücke einen zweiten 5L-Träger auf diese zwei Stifte.
     way(x=-80*s)
     beam(5, X-60*s, -20, -40, 'zx')
     step(54, INSIDE, """
-On the table, put a blue axle pin, cross end first, into the end hole of the long arm of a double bent beam and a long blue pin, short end first, into hole 3. Press a 3L beam onto both and put a blue axle pin, round end first, into its middle hole. Press the short arm of a long bent beam onto the long pin and the cross end.
-Sett på bordet en blå akselpinne, kryssenden først, i endehullet i den lange armen på en dobbeltbøyd bjelke og en lang blå pinne, den korte enden først, i hull 3. Trykk en 3L-bjelke på begge, og sett en blå akselpinne, den runde enden først, i midthullet. Trykk den korte armen på en lang bøyd bjelke på den lange pinnen og kryssenden.
-На столе вставьте синий осевой штифт крестовым концом в крайнее отверстие длинного плеча дважды изогнутой балки, а в отверстие 3 — длинный синий штифт коротким концом. Наденьте на оба балку 3L и вставьте в её среднее отверстие синий осевой штифт круглым концом. Наденьте на длинный штифт и крестовый конец короткое плечо длинной изогнутой балки.
-Stecke auf dem Tisch einen blauen Achsstift, Kreuzende zuerst, in das Endloch am langen Arm eines doppelt gebogenen Trägers und einen langen blauen Stift, kurzes Ende zuerst, in Loch 3. Drücke einen 3L-Träger auf beide und stecke einen blauen Achsstift, rundes Ende zuerst, in sein Mittelloch. Drücke den kurzen Arm eines langen gebogenen Trägers auf den langen Stift und das Kreuzende.
+On the long arm, fit a blue axle pin in hole 1, cross first, and a long blue pin in hole 3, short end first. Add the 3L beam and a blue axle pin in its middle, round end first. Press the bent beam’s short arm onto both pins.
+På den lange armen setter du en blå akselpinne i hull 1, kryssenden først, og en lang blå pinne i hull 3, kort ende først. Sett på 3L-bjelken med en blå akselpinne i midten, rund ende først. Trykk den korte armen på den bøyde bjelken på begge pinnene.
+На длинном плече вставьте в отверстие 1 синий осевой штифт крестовым концом, в 3 длинный синий штифт коротким концом. Наденьте балку 3L и вставьте в середину синий осевой штифт круглым концом. Наденьте короткое плечо изогнутой балки на оба штифта.
+Stecke am langen Arm den blauen Achsstift mit dem Kreuzende in Loch 1 und den langen blauen Stift mit dem kurzen Ende in Loch 3. Setze den 3L-Träger auf und stecke mittig einen blauen Achsstift mit dem runden Ende ein. Drücke den kurzen Arm des gebogenen Trägers auf beide Stifte.
 """, True)
     put(32009, BLACK, X-40*s, -280, 0, 'zX')
     way(x=-50*s)
@@ -885,10 +885,10 @@ way(y=50)
 beam(13, 0, -100, -20, 'zy')
 use(ROBOT)
 stage(82, 82, OTHER, """
-Press the EV3 from the front onto the two grey pins at the top and the row of four grey and two blue pins below, the screen up. Check first that the three cable ends lie above it.
-Trykk EV3 forfra på de to grå pinnene øverst og raden med fire grå og to blå pinner under, med skjermen øverst. Sjekk først at de tre kabelendene ligger over den.
-Спереди наденьте EV3 на два серых штифта вверху и на ряд из четырёх серых и двух синих штифтов внизу, экраном вверх. Сначала проверьте, что три конца кабелей лежат над ним.
-Drücke den EV3 von vorn auf die zwei grauen Stifte oben und die Reihe aus vier grauen und zwei blauen Stiften unten, das Display oben. Prüfe vorher, dass die drei Kabelenden darüber liegen.
+Fit the rechargeable pack or six AA cells. Keep all three plugs above the EV3. Press it onto the two top pins and six lower pins, screen up.
+Sett i batteripakken eller seks AA-batterier. Hold alle tre pluggene over EV3. Trykk EV3 på to pinner øverst og seks nederst, med skjermen opp.
+Вставьте аккумулятор или шесть батареек AA. Держите три штекера над EV3. Наденьте EV3 экраном вверх на два верхних и шесть нижних штифтов.
+Setze den Akku oder sechs AA-Batterien ein. Halte alle drei Stecker über dem EV3. Drücke ihn mit dem Display nach oben auf zwei obere und sechs untere Stifte.
 """)
 use(SPINE)
 put(95646, WHITE, 0, 120, 60, 'xY')
@@ -901,7 +901,7 @@ use(ROBOT)
 stage(82, 82, [-.35, -.75, -.55], """
 Plug the cable of the medium motor into port A. Plug the cable of the left leg into port B and the cable of the right leg into port C, seen facing the screen. Port D stays empty.
 Koble kabelen fra den mellomstore motoren til port A. Koble kabelen fra det venstre beinet til port B og kabelen fra det høyre beinet til port C, når du ser på skjermen. Port D er tom.
-Подключите кабель среднего мотора к порту A. Если смотреть на экран, кабель левой ноги подключите к порту B, а кабель правой ноги — к порту C. Порт D остаётся пустым.
+Подключите кабель среднего мотора к порту A. Если смотреть на экран, кабель левой ноги подключите к порту B, а кабель правой ноги подключите к порту C. Порт D остаётся пустым.
 Stecke das Kabel des mittleren Motors in Anschluss A. Stecke das Kabel des linken Beins in Anschluss B und das Kabel des rechten Beins in Anschluss C, wenn du auf das Display schaust. Anschluss D bleibt leer.
 """)
 use(SPINE)
@@ -932,7 +932,7 @@ for z in (-20, 20):
 stage(84, 84, FACE, """
 Push a long blue pin, short end first, through the middle hole of a red block with two round holes. Slide the round hole of a small red cross block onto the long end. Press this pair from the left onto the upper blue pin, and a second small red cross block onto the lower one.
 Skyv en lang blå pinne, den korte enden først, gjennom midthullet i en rød blokk med to runde hull. Skyv det runde hullet i en liten rød kryssblokk på den lange enden. Trykk dette paret fra venstre på den øverste blå pinnen, og en ny liten rød kryssblokk på den nederste.
-Вставьте длинный синий штифт коротким концом в среднее отверстие красного блока с двумя круглыми отверстиями. Наденьте на длинный конец маленький красный переходник круглым отверстием. Наденьте эту пару слева на верхний синий штифт, а второй маленький красный переходник — на нижний.
+Вставьте длинный синий штифт коротким концом в среднее отверстие красного блока с двумя круглыми отверстиями. Наденьте на длинный конец маленький красный переходник круглым отверстием. Наденьте эту пару слева на верхний синий штифт, а второй маленький красный переходник наденьте на нижний.
 Schiebe einen langen blauen Stift, kurzes Ende zuerst, in das mittlere Loch eines roten Blocks mit zwei runden Löchern. Schiebe das runde Loch eines kleinen roten Kreuzblocks auf das lange Ende. Drücke dieses Paar von links auf den oberen blauen Stift und einen zweiten kleinen roten Kreuzblock auf den unteren.
 """)
 way(x=-80)
@@ -987,7 +987,7 @@ Bereite den {0} auf dem Tisch vor. Halte einen roten Gabelblock über seinen Fu�
     stage(page, page, FACE, said(s, """
 Push a red angle connector onto the inner end of the 3L axle and a red bush onto the outer end. Push a red pin with stop into the round hole of the connector, but only until its end is flush. Push a grey 3L axle into its stop.
 Skyv en rød vinkelkobling på den innerste enden av 3L-akselen og en rød bøssing på den ytterste. Skyv en rød pinne med stopp inn i det runde hullet i koblingen, men bare til enden er i flukt. Skyv en grå 3L-aksel inn i stoppen.
-Наденьте на внутренний конец оси 3L красный угловой соединитель, а на внешний — красную втулку. Вставьте в круглое отверстие соединителя красный штифт с упором, но так, чтобы его конец не выступал с другой стороны. В его упор вставьте серую ось 3L.
+Наденьте на внутренний конец оси 3L красный угловой соединитель, а на внешний наденьте красную втулку. Вставьте в круглое отверстие соединителя красный штифт с упором, но так, чтобы его конец не выступал с другой стороны. В его упор вставьте серую ось 3L.
 Schiebe einen roten Winkelverbinder auf das innere Ende der 3L-Achse und eine rote Buchse auf das äußere. Schiebe einen roten Stift mit Anschlag in das runde Loch des Verbinders, aber nur bis sein Ende bündig ist. Schiebe eine graue 3L-Achse in seinen Anschlag.
 """), table=True)
     way(x=-60*D*s, z=-60*D)
@@ -1073,10 +1073,10 @@ for s in SIDES:
     way(x=(60 if s > 0 else -140))
     put(42003, RED, 20*s, 20, 60, 'yZ')
 stage(91, 91, REAR, """
-Push a blue axle pin, cross end first, from above into the cross hole of each red block with two round holes. Lower a red 11L beam over the axle onto both pins, with holes 5, 6 and 7. Put long blue pins, short end up, into holes 1 and 11 and red pins with stop from below into holes 2 and 10.
-Skyv en blå akselpinne, kryssenden først, ovenfra inn i krysshullet i hver røde blokk med to runde hull. Senk en rød 11L-bjelke over akselen og ned på begge pinnene, med hull 5, 6 og 7. Sett lange blå pinner, den korte enden opp, i hull 1 og 11 og røde pinner med stopp nedenfra i hull 2 og 10.
-Сверху вставьте в крестовое отверстие каждого красного блока с двумя круглыми отверстиями синий осевой штифт крестовым концом. Опустите красную балку 11L на ось и оба штифта отверстиями 5, 6 и 7. В отверстия 1 и 11 вставьте сверху длинные синие штифты длинным концом вниз, а в отверстия 2 и 10 — снизу красные штифты с упором.
-Schiebe von oben in das Kreuzloch jedes roten Blocks mit zwei runden Löchern einen blauen Achsstift, Kreuzende zuerst. Senke einen roten 11L-Träger mit den Löchern 5, 6 und 7 über die Achse auf beide Stifte. Stecke lange blaue Stifte, kurzes Ende oben, in die Löcher 1 und 11 und rote Stifte mit Anschlag von unten in die Löcher 2 und 10.
+Insert blue axle pins cross first into both red blocks from above. Fit the 11L beam over both pins and the axle at holes 5 to 7. Fit long blue pins long end first in holes 1 and 11, red stop pins from below in 2 and 10.
+Sett blå akselpinner ovenfra i de røde blokkene, kryssenden først. Tre 11L-bjelken på pinnene og akselen med hull 5 til 7. Sett lange blå pinner med lang ende først i hull 1 og 11 og røde stoppinner nedenfra i 2 og 10.
+Вставьте синие осевые штифты сверху в красные блоки крестовым концом. Наденьте балку 11L отверстиями 5–7 на штифты и ось. Вставьте длинные синие штифты длинным концом в отверстия 1 и 11, красные с упором снизу в 2 и 10.
+Stecke blaue Achsstifte von oben mit dem Kreuzende in beide roten Blöcke. Setze Loch 5 bis 7 des 11L-Trägers auf die Stifte und die Achse. Stecke lange blaue Stifte mit dem langen Ende in Loch 1 und 11 und rote Stoppstifte von unten in 2 und 10.
 """, table=True)
 way(y=-80)
 for s in SIDES:
@@ -1167,10 +1167,10 @@ Drücke die Kieferseite auf den Kopf. Die graue Achse kommt in das Kreuzloch des
 """.strip().replace('{}', '%s') % {-1: ('left', 'venstre', 'левого', 'linken'), 1: ('right', 'høyre', 'правого', 'rechten')}[s])
     dock(y=120)
 stage(96, 96, REAR, """
-Turn the head around, the sockets of the sensors towards you. Press a T beam onto the red and the blue pin at each end of the crossbeam, its crossbar on the outside. Press a grey block with four pins into both ends of the crossbar. Press a curved white cover onto the block, its long side towards you.
-Snu hodet med kontaktene på sensorene mot deg. Trykk en T-bjelke på den røde og den blå pinnen i hver ende av tverrbjelken, med tverrstykket ytterst. Trykk en grå blokk med fire pinner i begge endene av tverrstykket. Trykk et buet hvitt deksel på blokken, med den lange siden mot deg.
-Поверните голову разъёмами датчиков к себе. С каждого конца поперечной балки наденьте на красный и синий штифты Т-образную балку перекладиной наружу. Вставьте в оба конца перекладины серый блок с четырьмя штифтами. Наденьте на блок изогнутую белую крышку длинной стороной к себе.
-Drehe den Kopf um, die Buchsen der Sensoren zu dir. Drücke an jedem Ende des Querträgers einen T-Träger auf den roten und den blauen Stift, den Querbalken außen. Drücke einen grauen Block mit vier Stiften in beide Enden des Querbalkens. Drücke eine gebogene weiße Abdeckung auf den Block, die lange Seite zu dir.
+Face the sensor sockets. Fit a T beam over the red and blue pins at each end, crossbar outside. Press a grey block into both ends of each crossbar. Add the white covers, long sides towards you.
+Snu sensorkontaktene mot deg. Sett en T-bjelke på rød og blå pinne i hver ende, tverrstykket ytterst. Trykk en grå blokk i begge ender av hvert tverrstykke. Sett på de hvite dekslene med langsiden mot deg.
+Поверните разъёмы к себе. По краям поставьте на красный и синий штифты Т-балки перекладинами наружу. На концы каждой перекладины наденьте серый блок, затем белую крышку длинной стороной к себе.
+Drehe die Buchsen zu dir. Setze außen je einen T-Träger auf Rot und Blau, Querbalken nach außen. Drücke je einen grauen Block in beide Enden des Querbalkens. Setze die weißen Abdeckungen mit der langen Seite zu dir auf.
 """)
 for s in SIDES:
     way(y=-60)
@@ -1197,7 +1197,7 @@ UNDERNECK = [.35, .75, .55, 0, -.55, .8]
 stage(97, 97, UNDERNECK, """
 Put two black pins into the thick end of each panel, one near the L beam and one in the outer corner. Press a 7L beam onto the two outer pins and a 3L beam onto the two inner pins.
 Sett to svarte pinner i den tykke enden av hvert panel, en nær L-bjelken og en i det ytre hjørnet. Trykk en 7L-bjelke på de to ytterste pinnene og en 3L-bjelke på de to innerste.
-Вставьте в толстый конец каждой панели два чёрных штифта: один рядом с Г-образной балкой, другой в наружный угол. Наденьте на два наружных штифта балку 7L, а на два внутренних — балку 3L.
+Вставьте в толстый конец каждой панели два чёрных штифта: один рядом с Г-образной балкой, другой в наружный угол. Наденьте на два наружных штифта балку 7L, а на два внутренних наденьте балку 3L.
 Stecke in das dicke Ende jeder Verkleidung zwei schwarze Stifte, einen neben dem L-Träger und einen in die äußere Ecke. Drücke auf die zwei äußeren Stifte einen 7L-Träger und auf die zwei inneren einen 3L-Träger.
 """, table=True)
 way(y=50)
@@ -1219,7 +1219,7 @@ SOCKETS = [.3, -.78, .55]
 stage(98, 98, SOCKETS, """
 Plug a 35 cm cable into the touch sensor and another into the colour sensor. Lead both cables down behind the head, between the head and the neck guard.
 Koble en 35 cm-kabel til trykksensoren og en til fargesensoren. Før begge kablene ned bak hodet, mellom hodet og nakkevernet.
-Подключите один кабель 35 см к датчику касания, другой — к датчику цвета. Проведите оба кабеля вниз позади головы, между головой и защитой шеи.
+Подключите один кабель 35 см к датчику касания, другой подключите к датчику цвета. Проведите оба кабеля вниз позади головы, между головой и защитой шеи.
 Stecke ein 35-cm-Kabel in den Berührungssensor und eines in den Farbsensor. Führe beide Kabel hinter dem Kopf nach unten, zwischen Kopf und Nackenschutz.
 """)
 CABLES[len(STEPS)] = {'35 cm': 2}
@@ -1236,7 +1236,7 @@ arrow((0, 60, 120), (0, -40, 128), (0, -62, 100), (0, -52, 65), (0, -42, 34))
 stage(100, 100, CROWN, """
 Build the crown on the table. Push a grey double pin and, in the hole beside it, a grey 3L axle into the side of a long white panel. Slide a red bush onto the axle, then press on the mirror-image panel.
 Bygg kronen på bordet. Skyv en grå dobbeltpinne og, i hullet ved siden av, en grå 3L-aksel inn i siden på et langt hvitt panel. Skyv en rød bøssing på akselen, og trykk deretter på det speilvendte panelet.
-Соберите гребень на столе. Вставьте в боковую сторону длинной белой панели серый двойной штифт, а в соседнее отверстие — серую ось 3L. Наденьте на ось красную втулку, затем наденьте зеркальную панель.
+Соберите гребень на столе. Вставьте в боковую сторону длинной белой панели серый двойной штифт, а в соседнее отверстие вставьте серую ось 3L. Наденьте на ось красную втулку, затем наденьте зеркальную панель.
 Baue den Kamm auf dem Tisch. Schiebe einen grauen Doppelstift und in das Loch daneben eine graue 3L-Achse in die Seite einer langen weißen Verkleidung. Schiebe eine rote Buchse auf die Achse und drücke dann die spiegelbildliche Verkleidung auf.
 """, table=True)
 put(64393, WHITE, -20, -80, 130, 'yx')
@@ -1272,7 +1272,7 @@ use(ROBOT)
 stage(102, 102, [.85, -.35, -.4], """
 Set the head on the neck. The dark axle goes into the red hub of the medium motor, the blue pin and the grey pins into the holes in line with it. Lead the three sensor cables down behind the back.
 Sett hodet på nakken. Den mørke akselen går inn i det røde navet på den mellomstore motoren, den blå og de grå pinnene i hullene på linje med det. Før de tre sensorkablene ned bak ryggen.
-Установите голову на шею. Тёмная ось входит в красную ступицу среднего мотора, синий и серые штифты — в отверстия в ряд с ней. Проведите три кабеля датчиков вниз позади спины.
+Установите голову на шею. Тёмная ось входит в красную ступицу среднего мотора, синий и серые штифты входят в отверстия в ряд с ней. Проведите три кабеля датчиков вниз позади спины.
 Setze den Kopf auf den Hals. Die dunkle Achse kommt in die rote Nabe des mittleren Motors, der blaue und die grauen Stifte in die Löcher in einer Reihe mit ihr. Führe die drei Sensorkabel hinter dem Rücken nach unten.
 """)
 use(HEAD)
@@ -1289,10 +1289,10 @@ for x in (-42, 14, 42):
     arrow((x*.6, 20, 245), (x*.8, 60, 262), (x, 85, 250), (x, 85, 206))
 use(ROBOT)
 stage(104, 104, [.5, -.2, .87], """
-Compare the finished robot with the picture. Tuck the cables in behind the back, so that no wheel and no knob wheel catches them. Turn the head by hand to check that the sensor cables are long enough.
-Sammenlign den ferdige roboten med bildet. Legg kablene bak ryggen, slik at ingen hjul eller knotthjul tar tak i dem. Drei hodet for hånd for å sjekke at sensorkablene er lange nok.
-Сравните готового робота с рисунком. Уберите кабели за спину, чтобы их не зацепило ни одно колесо. Поверните голову рукой и проверьте, что кабели датчиков достаточно длинные.
-Vergleiche den fertigen Roboter mit dem Bild. Lege die Kabel hinter den Rücken, sodass kein Rad und kein Knaufrad sie erfasst. Drehe den Kopf von Hand und prüfe, dass die Sensorkabel lang genug sind.
+Keep the wires clear of the wheels. Turn the head gently about 7° each way. Stop if a wire pulls tight.
+Hold kablene unna hjulene. Drei hodet forsiktig ca. 7° hver vei. Stopp hvis en kabel strammes.
+Отведите провода от колёс. Осторожно поверните голову примерно на 7° в каждую сторону. Если провод натянулся, остановитесь.
+Halte die Kabel von den Rädern fern. Drehe den Kopf vorsichtig etwa 7° nach jeder Seite. Halte an, wenn ein Kabel spannt.
 """)
 move(since(1))
 
@@ -1363,10 +1363,10 @@ for s in (1, -1):
     X = 80*s
     a, b, c, d = {1: ('left', 'venstre', 'слева', 'links'), -1: ('right', 'høyre', 'справа', 'rechts')}[s]
     stage(page, page, EYES, f"""
-Build the {a} side panel on the table. Press a grey block with four pins into the end holes of a second one, crosswise. Press a grey T block onto its two lower pins. Push a dark 8L axle with stop from the front through the cross hole of the T block and slide a red tooth on, its tip outwards.
-Bygg sidepanelet til {b} på bordet. Trykk en grå blokk med fire pinner på tvers inn i endehullene på en til. Trykk en grå T-blokk på de to nederste pinnene. Skyv en mørk 8L-aksel med stopp forfra gjennom krysshullet i T-blokken, og skyv på en rød tann med spissen utover.
-Соберите на столе боковую панель, которая стоит {c}. Вставьте серый блок с четырьмя штифтами поперёк в крайние отверстия второго такого же. Наденьте на два нижних штифта серый Т-образный блок. Проденьте спереди тёмную ось 8L с упором через крестовое отверстие Т-образного блока и наденьте красный зуб остриём наружу.
-Baue auf dem Tisch die Seite, die {d} sitzt. Drücke einen grauen Block mit vier Stiften quer in die Endlöcher eines zweiten. Drücke einen grauen T-Block auf die zwei unteren Stifte. Schiebe eine dunkle 8L-Achse mit Anschlag von vorn durch das Kreuzloch des T-Blocks und schiebe einen roten Zahn auf, die Spitze nach außen.
+For the {a} panel, join two grey four-pin blocks crosswise at the end holes. Fit a grey T block on the two lower pins. Insert an 8L stop axle from the front and add the red tooth, tip out.
+For panelet til {b} setter du to grå blokker med fire pinner på tvers i endehullene. Sett en grå T-blokk på de to nederste pinnene. Før en 8L-aksel med stopp inn forfra og sett på den røde tannen med spissen ut.
+Для панели {c} соедините два серых блока с четырьмя штифтами крест-накрест через крайние отверстия. Наденьте серый Т-блок на два нижних штифта. Вставьте спереди ось 8L с упором и наденьте красный зуб остриём наружу.
+Verbinde für die Seite {d} zwei graue Vierstiftblöcke quer an den Endlöchern. Setze den grauen T-Block auf die beiden unteren Stifte. Schiebe die 8L-Achse mit Anschlag von vorn ein und stecke den roten Zahn mit der Spitze nach außen auf.
 """, table=True)
     put(48989, GREY, 60*s, 0, 20, 'yz')
     way(y=60)
@@ -1378,10 +1378,10 @@ Baue auf dem Tisch die Seite, die {d} sitzt. Drücke einen grauen Block mit vier
     way(y=110, z=60)
     put(41669, RED, X, 40, 40, 'Yz' if s > 0 else 'yz')
     stage(page, page, EYES, """
-Slide the black gear with 20 teeth onto the axle, up to the red tooth. Press a long white panel onto the two outer pins of the grey block, the tip to the front. Put a black pin into the lower hole of its thick end. Slide the black gear with 36 teeth only onto the end of the axle for now.
-Skyv det svarte tannhjulet med 20 tenner på akselen, inntil den røde tannen. Trykk et langt hvitt panel på de to ytterste pinnene på den grå blokken, med spissen fremover. Sett en svart pinne i det nederste hullet i den tykke enden. Skyv det svarte tannhjulet med 36 tenner foreløpig bare på enden av akselen.
-Наденьте на ось чёрную шестерню на 20 зубьев вплотную к красному зубу. Наденьте длинную белую панель на два наружных штифта серого блока, острым концом вперёд. В нижнее отверстие её толстого конца вставьте чёрный штифт. Чёрную шестерню на 36 зубьев пока наденьте только на конец оси.
-Schiebe das schwarze Zahnrad mit 20 Zähnen auf die Achse, bis an den roten Zahn. Drücke eine lange weiße Verkleidung auf die zwei äußeren Stifte des grauen Blocks, die Spitze nach vorn. Stecke einen schwarzen Stift in das untere Loch ihres dicken Endes. Schiebe das schwarze Zahnrad mit 36 Zähnen vorerst nur auf das Ende der Achse.
+Slide the 20-tooth gear up to the red tooth. Fit the white panel on the outer pins, tip forward. Put a black pin low in the thick end. Start the 36-tooth gear on the axle.
+Skyv tannhjulet med 20 tenner til den røde tannen. Sett panelet på de ytre pinnene, spissen fram. Sett en svart pinne nederst i den tykke enden. Tre hjulet med 36 tenner så vidt på akselen.
+Сдвиньте шестерню с 20 зубьями до красного зуба. Наденьте панель на крайние штифты остриём вперёд. Внизу толстого конца вставьте чёрный штифт. Насадите шестерню с 36 зубьями на кончик оси.
+Schiebe das Zahnrad mit 20 Zähnen bis zum roten Zahn. Setze die Verkleidung auf die äußeren Stifte, Spitze nach vorn. Stecke unten am dicken Ende einen schwarzen Stift ein. Setze das Rad mit 36 Zähnen auf die Achsspitze.
 """, table=True)
     way(z=150)
     put(32269, BLACK, X, 40, 60)
@@ -1402,7 +1402,7 @@ Drücke die zwei inneren Stifte des grauen Blocks von {d} in die Seite der Fernb
 stage(109, 109, LEFT, """
 Build the rear beam on the table. Put black pins into holes 1 and 9 of a 9L beam and black ball pins into holes 4 and 6. Put a blue axle pin, round end first, into the middle hole and push a black knob wheel onto its cross end.
 Bygg bakbjelken på bordet. Sett svarte pinner i hull 1 og 9 i en 9L-bjelke og svarte kulepinner i hull 4 og 6. Sett en blå akselpinne, den runde enden først, i midthullet, og skyv et svart knotthjul på kryssenden.
-Соберите заднюю балку на столе. Вставьте в отверстия 1 и 9 балки 9L чёрные штифты, а в отверстия 4 и 6 — чёрные шаровые штифты. В среднее отверстие вставьте синий осевой штифт круглым концом и наденьте на его крестовый конец чёрное кулачковое колесо.
+Соберите заднюю балку на столе. Вставьте в отверстия 1 и 9 балки 9L чёрные штифты, а в отверстия 4 и 6 вставьте чёрные шаровые штифты. В среднее отверстие вставьте синий осевой штифт круглым концом и наденьте на его крестовый конец чёрное кулачковое колесо.
 Baue den hinteren Träger auf dem Tisch. Stecke schwarze Stifte in die Löcher 1 und 9 eines 9L-Trägers und schwarze Kugelstifte in die Löcher 4 und 6. Stecke einen blauen Achsstift, rundes Ende zuerst, in das Mittelloch und schiebe ein schwarzes Knaufrad auf das Kreuzende.
 """, table=True)
 beam(9, 0, 60, 80, 'yz')
@@ -1425,7 +1425,7 @@ for s in SIDES:
 stage(110, 110, LEFT, """
 Push both large gears forward. A hole of each gear goes onto the pin of the panel above the axle, another onto the pin of the rear beam below it. This holds the rear beam.
 Skyv begge de store tannhjulene fremover. Ett hull i hvert tannhjul går på pinnen i panelet over akselen, et annet på pinnen i bakbjelken under den. Slik holdes bakbjelken fast.
-Сдвиньте обе большие шестерни вперёд. Одно отверстие каждой шестерни садится на штифт панели над осью, другое — на штифт задней балки под ней. Так задняя балка закреплена.
+Сдвиньте обе большие шестерни вперёд. Одно отверстие каждой шестерни садится на штифт панели над осью, другое садится на штифт задней балки под ней. Так задняя балка закреплена.
 Schiebe beide großen Zahnräder nach vorn. Ein Loch jedes Zahnrads kommt auf den Stift der Verkleidung über der Achse, ein anderes auf den Stift des hinteren Trägers darunter. So hält der hintere Träger.
 """)
 push(gears, z=60)
@@ -1474,30 +1474,30 @@ beam(5, 20, 60, -40, 'yx')
 stage(115, 115, LEFT, """
 Hold a small grey wheel hub between two red 3L cross blocks. Push a grey 3L axle through one end of the blocks and the hub, and a grey 5L axle through the other end. Push the 5L axle into the end hole of the short arm.
 Hold en liten grå felg mellom to røde 3L-kryssblokker. Skyv en grå 3L-aksel gjennom den ene enden av blokkene og felgen, og en grå 5L-aksel gjennom den andre enden. Skyv 5L-akselen inn i endehullet i den korte armen.
-Поместите маленький серый диск колеса между двумя красными переходниками 3L. Проденьте серую ось 3L через один конец переходников и диск, а серую ось 5L — через другой конец. Вставьте ось 5L в крайнее отверстие короткого плеча.
+Поместите маленький серый диск колеса между двумя красными переходниками 3L. Проденьте серую ось 3L через один конец переходников и диск, а серую ось 5L проденьте через другой конец. Вставьте ось 5L в крайнее отверстие короткого плеча.
 Halte eine kleine graue Felge zwischen zwei rote 3L-Kreuzblöcke. Schiebe eine graue 3L-Achse durch ein Ende der Blöcke und die Felge und eine graue 5L-Achse durch das andere Ende. Schiebe die 5L-Achse in das Endloch des kurzen Arms.
 """)
 TILT = 53.130102354
 way(x=-60)
 put(32184, RED, 20, 104, -68, 'xy', TILT)
 way(x=-90)
-put(42610, GREY, 0, 116, -52, 'zy')
+put(42610, GREY, 0, 116, -52, 'zy', TILT)
 way(x=-120)
 put(32184, RED, -20, 104, -68, 'xy', TILT)
 way(x=-216)
-put(32073, GREY, 0, 92, -84)
+put(32073, GREY, 0, 92, -84, 'xy', TILT)
 way(x=-196)
-put(4519, GREY, 0, 116, -52)
+put(4519, GREY, 0, 116, -52, 'xy', TILT)
 stage(116, 116, LEFT, """
-Push a blue axle pin, cross end first, into the left end of a straight red connector. Press a grey pin with a hole across onto its round end. Push a long blue pin, long end first, through the round hole of the connector and press all of it into the 5L beam, the grey pin into the middle hole.
-Skyv en blå akselpinne, kryssenden først, inn i venstre ende av en rett rød kobling. Trykk en grå pinne med hull på tvers på den runde enden. Skyv en lang blå pinne, den lange enden først, gjennom det runde hullet i koblingen, og trykk alt inn i 5L-bjelken, med den grå pinnen i midthullet.
-Вставьте синий осевой штифт крестовым концом в левый конец прямого красного соединителя. Наденьте на его круглый конец поперёк серый штифт с отверстием. Проденьте через круглое отверстие соединителя длинный синий штифт длинным концом и вставьте всё в балку 5L, серый штифт — в среднее отверстие.
-Schiebe einen blauen Achsstift, Kreuzende zuerst, in das linke Ende eines geraden roten Verbinders. Drücke quer auf sein rundes Ende einen grauen Stift mit Loch. Schiebe einen langen blauen Stift, langes Ende zuerst, durch das runde Loch des Verbinders und drücke alles in den 5L-Träger, den grauen Stift in das Mittelloch.
+Fit the blue axle pin into the red connector from the left, cross first. Add the grey pin. Push the long blue pin through, long end first. Press both into the 5L beam, grey in the middle.
+Sett den blå akselpinnen inn fra venstre i den røde koblingen, kryssenden først. Sett på den grå pinnen. Skyv den lange blå pinnen gjennom, lang ende først. Trykk begge i 5L-bjelken, grå i midten.
+Вставьте синий осевой штифт слева в красный соединитель крестом вперёд. Наденьте серый штифт. Вставьте длинный синий штифт длинным концом. Вдавите оба в балку 5L, серый в середину.
+Stecke den blauen Achsstift links mit dem Kreuzende in den roten Verbinder. Setze den grauen Stift auf. Schiebe den langen blauen Stift mit dem langen Ende durch. Drücke beide in den 5L-Träger, grau in die Mitte.
 """)
 way(x=-70)
 put(32034, RED, 0, 60, -80, 'xy')
 pin(0, 60, -50, 'Zx', 43093)
-pin(0, 60, -40, 'xy', 87082)
+pin(0, 60, -40, 'xz', 87082)
 way(x=-140)
 pin(0, 60, -80, 'xy', 6558)
 stage(117, 117, LEFT, """
@@ -1513,10 +1513,10 @@ for z in (20, -20):
 way(x=-90, y=50)
 pin(0, 70, 0, 'yx')
 stage(118, 118, LEFT, """
-Put a black pin into the middle of a red 3L cross block from above and grey 3L axles into its ends. Push the axles from the far side into holes 2 and 4 of the long bent beam. Push a straight red connector with a black pin underneath onto the left axle, inside the grip.
-Sett en svart pinne midt i en rød 3L-kryssblokk ovenfra og grå 3L-aksler i endene. Skyv akslene inn i hull 2 og 4 i den lange bøyde bjelken fra den andre siden. Skyv en rett rød kobling med en svart pinne på undersiden på den venstre akselen, inne i grepet.
-Вставьте сверху чёрный штифт в середину красного переходника 3L, а в его концы — серые оси 3L. С дальней стороны вставьте оси в отверстия 2 и 4 длинной изогнутой балки. Внутри рукоятки наденьте на левую ось прямой красный соединитель с чёрным штифтом снизу.
-Stecke von oben einen schwarzen Stift in die Mitte eines roten 3L-Kreuzblocks und graue 3L-Achsen in seine Enden. Schiebe die Achsen von der fernen Seite in die Löcher 2 und 4 des langen gebogenen Trägers. Schiebe innen im Griff einen geraden roten Verbinder mit einem schwarzen Stift an der Unterseite auf die linke Achse.
+Fit a black pin in the centre of the red 3L block from above, 3L axles at both ends. Slide them into holes 2 and 4 from behind. Inside the grip, fit the red connector on the left axle, black pin below.
+Sett en svart pinne ovenfra midt i den røde 3L-blokken og 3L-aksler i endene. Skyv akslene inn bakfra i hull 2 og 4. Sett den røde koblingen på venstre aksel inni grepet, svart pinne ned.
+В середину красного блока 3L вставьте сверху чёрный штифт, по краям оси 3L. Введите оси сзади в отверстия 2 и 4. Внутри рукоятки наденьте на левую ось красный соединитель чёрным штифтом вниз.
+Stecke von oben einen schwarzen Stift mittig in den roten 3L-Block und 3L-Achsen in die Enden. Schiebe sie von hinten in Loch 2 und 4. Setze innen links den roten Verbinder auf die Achse, schwarzer Stift unten.
 """)
 
 
@@ -1626,3 +1626,236 @@ Snu kontrolleren riktig vei, og sammenlign den med bildet. Knappene er frie mell
 Drehe die Steuerung wieder um und vergleiche sie mit dem Bild. Die Tasten bleiben zwischen den beiden Verkleidungen frei.
 """)
 move(since(beacon))
+
+MARKS = True
+
+# Complementary views of the receiving holes and exposed pin ends.
+from assembly import again, section
+CLOSE, SECTIONS = {}, {}
+again(globals(), 1, [0.53, -0.37, 0.76], close=65)
+again(globals(), 2, [0.56, 0.62, 0.56], close=65)
+again(globals(), 3, [0.53, -0.37, 0.76], close=65)
+again(globals(), 5, [-0.35, -0.57, 0.74], close=65)
+again(globals(), 6, [0.53, -0.37, 0.76], close=65)
+again(globals(), 8, [0.7, -0.17, 0.7], close=65)
+again(globals(), 15, [0.47, -0.57, -0.67], close=65)
+again(globals(), 16, [0.58, -0.57, -0.58], close=65)
+again(globals(), 17, [0.08, 0.37, -0.92], close=65)
+again(globals(), 22, [0.33, 0.82, 0.47], close=65)
+again(globals(), 23, [0.08, 0.37, -0.92], close=65)
+again(globals(), 25, [0.33, 0.82, -0.47], close=65)
+again(globals(), 26, [0.55, 0.82, -0.15], close=65)
+again(globals(), 29, [0.74, -0.57, -0.35], close=65)
+again(globals(), 30, [0.82, -0.57, -0.07], close=65)
+again(globals(), 31, [0.9, -0.37, -0.24], close=65)
+again(globals(), 32, [0.76, -0.37, -0.53], close=65)
+again(globals(), 33, [-0.39, -0.37, 0.84], close=65)
+again(globals(), 34, [-0.39, -0.37, 0.84], close=65)
+again(globals(), 35, [-0.17, -0.74, 0.65], close=65)
+again(globals(), 36, [-0.39, -0.37, 0.84], close=65)
+again(globals(), 38, [-0.39, -0.37, 0.84], close=65)
+again(globals(), 39, [-0.24, 0.37, 0.9], close=65)
+again(globals(), 42, [0.35, -0.57, 0.74], close=65)
+again(globals(), 43, [-0.39, -0.37, 0.84], close=65)
+again(globals(), 44, [-0.35, -0.57, -0.74], close=65)
+again(globals(), 50, [0.7, -0.17, -0.7], close=65)
+again(globals(), 52, [0.56, -0.17, -0.81], close=65)
+again(globals(), 57, [-0.35, -0.57, -0.74], close=65)
+again(globals(), 58, [-0.35, -0.57, -0.74], close=65)
+again(globals(), 59, [0.39, -0.37, 0.84], close=65)
+again(globals(), 60, [0.39, -0.37, 0.84], close=65)
+again(globals(), 61, [0.17, -0.74, 0.65], close=65)
+again(globals(), 62, [0.39, -0.37, 0.84], close=65)
+again(globals(), 64, [0.39, -0.37, 0.84], close=65)
+again(globals(), 65, [0.24, 0.37, 0.9], close=65)
+again(globals(), 68, [-0.35, -0.57, 0.74], close=65)
+again(globals(), 69, [0.39, -0.37, 0.84], close=65)
+again(globals(), 70, [0.35, -0.57, -0.74], close=65)
+again(globals(), 76, [-0.7, -0.17, -0.7], close=65)
+again(globals(), 78, [-0.53, -0.37, -0.76], close=65)
+again(globals(), 83, [0.35, -0.57, -0.74], close=65)
+again(globals(), 84, [0.35, -0.57, -0.74], close=65)
+again(globals(), 93, [0.9, -0.37, 0.24], close=65)
+again(globals(), 95, [0.65, 0.62, -0.45], close=65)
+again(globals(), 96, [0.82, -0.57, -0.07], close=65)
+again(globals(), 97, [-0.33, 0.62, -0.71], close=65)
+again(globals(), 98, [-0.33, 0.62, -0.71], close=65)
+again(globals(), 99, [0.33, 0.62, -0.71], close=65)
+again(globals(), 104, [0.33, 0.82, 0.47], close=65)
+again(globals(), 107, [0.56, -0.17, -0.81], close=65)
+again(globals(), 108, [-0.76, 0.37, -0.53], close=65)
+again(globals(), 110, [0.53, 0.37, -0.76], close=65)
+again(globals(), 110, [0.74, -0.57, -0.35], close=65)
+again(globals(), 111, [0.76, 0.37, -0.53], close=65)
+again(globals(), 113, [0.74, -0.57, -0.35], close=65)
+again(globals(), 115, [-0.38, -0.74, -0.55], close=65)
+again(globals(), 121, [0.09, -0.17, 0.98], close=65)
+again(globals(), 123, [0.12, -0.88, -0.45], close=65)
+again(globals(), 126, [0.35, -0.57, 0.74], close=65)
+again(globals(), 128, [-0.76, -0.37, 0.53], close=65)
+again(globals(), 129, [-0.58, -0.57, 0.58], close=65)
+again(globals(), 131, [-0.38, -0.74, 0.55], close=65)
+again(globals(), 134, [0.38, -0.74, 0.55], close=65)
+again(globals(), 139, [-0.74, -0.57, -0.35], close=65)
+again(globals(), 146, [0.35, -0.57, 0.74], close=65)
+again(globals(), 147, [-0.76, -0.37, 0.53], close=65)
+again(globals(), 151, [-0.89, -0.17, -0.42], close=65)
+section(SECTIONS, 15, 57, 53, 60, 62, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 27, 58, 53, 88, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 28, 58, 53, 88, 90, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 18, 69, 64, 67, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 24, 69, 64, 67, 83, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 20, 72, 71, 75, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 21, 72, 71, 75, 79, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 25, 87, 84, 86, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 29, 89, 53, 88, 90, 91, 92, 94, 97, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 30, 95, 94, 99, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 43, 129, 128, 130, 131, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 45, 129, 128, 130, 131, 134, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 47, 129, 128, 130, 131, 134, 141, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 51, 148, 142, 150, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 56, 148, 142, 150, 162, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 52, 149, 142, 153, 154, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 69, 194, 193, 195, 196, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 71, 194, 193, 195, 196, 199, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 73, 194, 193, 195, 196, 199, 206, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 77, 213, 207, 215, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 82, 213, 207, 215, 227, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 78, 214, 207, 218, 219, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 93, 238, 237, 253, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 96, 238, 237, 253, 261, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 92, 251, 249, 250, eye=[0, 0.626, -0.3289], width=64)
+section(SECTIONS, 95, 259, 257, 258, eye=[0, -0.626, 0.3289], width=64)
+section(SECTIONS, 101, 281, 242, 277, 280, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 103, 283, 282, 289, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 120, 283, 282, 289, 338, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 105, 296, 282, 294, 295, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 108, 302, 301, 303, eye=[0, 0.626, -0.3289], width=64)
+section(SECTIONS, 109, 306, 243, 305, 309, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 111, 311, 310, 312, eye=[0, -0.626, 0.3289], width=64)
+section(SECTIONS, 112, 315, 245, 314, 318, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 127, 356, 353, 354, 355, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 128, 356, 353, 354, 355, 361, 362, 363, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 130, 370, 369, 371, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 131, 370, 369, 371, 372, 375, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 139, 370, 369, 371, 372, 375, 393, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 133, 379, 378, 380, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 134, 379, 378, 380, 381, 384, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 143, 402, 396, 399, 401, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 149, 402, 396, 399, 401, 423, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 145, 409, 396, 408, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 148, 410, 396, 398, 408, 421, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 146, 413, 396, 412, 416, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 150, 425, 416, 423, 424, eye=[0, -1.0, 0], width=64)
+section(SECTIONS, 152, 428, 404, 429, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 153, 428, 404, 429, 430, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 154, 428, 404, 429, 430, 431, 432, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 155, 428, 404, 429, 430, 431, 432, 433, 434, 435, eye=[-1.0, 0, 0], width=64)
+
+# Build the collars before sliding them over the two axles.
+DETAILS[20] = [([.68, -.68, -.42], [], 73, 76)]
+PULL['20a'] = [([75], (-60, 0, 0)), ([76], (60, 0, 0))]
+DETAILS[21] = [([.75, -.46, -.58], [], 76, 80)]
+PULL['21a'] = [([77], (80, 0, 0)), ([79], (-60, 0, 0)), ([80], (135, 0, 0))]
+DETAILS[89] = [([.67, -.44, -.62], [], 240, 243)]
+PULL['89a'] = [([243], (-75, 0, 0)), ([242], (75, 0, 0))]
+
+DETAILS[117] = [([-.61, -.74, .28], list(range(324, 335)), 335, 336)]
+PULL['117a'] = [([336], (0, -70.8184, 37.21224))]
+
+# The EV3 keeps all eight seats. Take it off to clear the middle foot.
+apart = 0
+begin(1)
+use(ROBOT)
+EXTRA = [(157, ['Change the batteries', 'Bytt batterier', 'Замена батареек', 'Batterien wechseln'])]
+OFF = set(range(157, 162))
+ASIDE = range(126, 157)
+GONE = [(160, 161, [*range(1, 236), *range(237, 436)])]
+LID = {'161': (236, 90)}
+stage(104, 104, [.42, -.12, -.95], """
+Switch off the EV3. Press each latch and unplug cables 1, 3 and 4 at the bottom of the EV3.
+Slå av EV3. Trykk på låsetappene og trekk ut kablene 1, 3 og 4 nederst på EV3.
+Выключите EV3. Нажмите на защёлки и выньте штекеры из портов 1, 3 и 4 внизу блока.
+Schalte den EV3 aus. Drücke die Laschen und ziehe die Stecker unten aus den Anschlüssen 1, 3 und 4.
+""")
+CLOSE['157'] = 85
+stage(104, 104, [-.55, -.75, -.45], """
+Release the latches on A, B and C. Pull the motor plugs out of the EV3 and lay them to the sides.
+Trykk på låsetappene på A, B og C. Trekk motorpluggene ut av EV3 og legg dem til siden.
+Нажмите на защёлки штекеров A, B и C. Выньте их из блока EV3 и отведите в стороны.
+Drücke die Laschen an A, B und C. Ziehe die Motorstecker aus dem EV3 und lege sie zur Seite.
+""")
+CLOSE['158'] = 85
+stage(104, 104, [.92, -.35, -.38], """
+Lay the robot on its back. Hold the frame and lift the EV3 straight off all eight pins. Leave the pins in the frame.
+Legg roboten på ryggen. Hold rammen og løft EV3 rett av alle åtte pinnene. La pinnene sitte i rammen.
+Положите робота на спину. Придерживайте раму и снимите EV3 со всех восьми штифтов. Оставьте штифты в раме.
+Lege den Roboter auf den Rücken. Halte den Rahmen fest und hebe den EV3 gerade von allen acht Stiften ab. Lass die Stifte im Rahmen.
+""")
+use(SPINE)
+carry([236], y=165)
+for x, z in ((-40, -60), (40, -60), (-60, 180), (60, 180)):
+    arrow((x, 52, z), (x, 195, z))
+use(ROBOT)
+stage(104, 104, [.42, .94, .3], """
+With the rechargeable pack, plug the charger in below ports 1 to 4. Unplug it after charging and put the EV3 back as in steps 86, 87 and 124.
+Har du oppladbart batteri, kobler du laderen til under port 1 til 4. Trekk den ut etter lading og sett EV3 på igjen som i trinn 86, 87 og 124.
+Если стоит аккумулятор, подключите зарядку под портами 1–4. После зарядки отключите её и установите EV3 по шагам 86, 87 и 124.
+Beim Akku steckst du den Ladestecker unter den Anschlüssen 1 bis 4 ein. Ziehe es danach ab und folge den Schritten 86, 87 und 124.
+""")
+move([236])
+use(SPINE)
+arrow((0, 40, 258), (0, 40, 171))
+use(ROBOT)
+stage(104, 104, [-.7, .4, .32], """
+For AA cells, open the lid and replace all six. Snap the lid shut. Refit the EV3 and cables as in steps 86, 87 and 124.
+Bruker du AA-batterier, åpner du lokket og bytter alle seks. Lukk lokket. Sett EV3 og kablene på igjen som i trinn 86, 87 og 124.
+Если у вас батарейки AA, откройте крышку и замените все шесть. Закройте крышку. Верните блок и кабели на место по шагам 86, 87 и 124.
+Für AA-Batterien öffnest du den Deckel und tauschst alle sechs aus. Schließe den Deckel. Setze den EV3 und die Kabel wie in den Schritten 86, 87 und 124 ein.
+""")
+move([236])
+
+# Plug order and cable routes, from the device to the brick.
+for step in (13, 48, 74, 87, 118, 119, 124):
+    for key in list(ARROWS):
+        if key.rstrip('abcd') == str(step):
+            del ARROWS[key]
+
+LEADS = {
+    "A": dict(device=18, brick=236, cm=25, ways=[
+        (13, {'ends': 'device', 'points': [[0.0, -100.01, 231.04], [0.0, -86.34, 223.85], [-1.54, -67.08, 232.58], [3.76, -83.63, 264.08], [-39.21, -123.12, 275.92], [-86.87, -187.55, 234.69], [-122.33, -217.39, 172.22], [-98.41, -270.27, 164.24], [-100.24, -335.18, 224.91], [-83.77, -348.78, 235.85]], 'fold': True, 'level': [-0.7191, -0.6219, 0.31]}),
+        (87, {'ends': 'device brick', 'points': [[0.0, -100.01, 231.04], [0.0, -86.34, 223.85], [-1.54, -67.08, 232.58], [3.76, -83.63, 264.08], [-39.21, -123.12, 275.92], [-86.87, -187.55, 234.69], [-122.33, -217.39, 172.22], [-98.41, -270.27, 164.24], [-106.79, -325.49, 212.88], [-71.24, -356.51, 230.49], [-57.0, -359.15, 204.54], [-57.0, -344.04, 196.59]], 'fold': True}),
+        (158, {'ends': 'device', 'points': [[0.0, -100.01, 231.04], [0.0, -86.34, 223.85], [-1.54, -67.08, 232.58], [3.76, -83.63, 264.08], [-39.21, -123.12, 275.92], [-86.87, -187.55, 234.69], [-122.33, -217.39, 172.22], [-98.41, -270.27, 164.24], [-100.24, -335.18, 224.91], [-83.77, -348.78, 235.85]], 'fold': True, 'level': [-0.7191, -0.6219, 0.31]}),
+    ]),
+    "B": dict(device=103, brick=236, cm=25, ways=[
+        (48, {'fold': True, 'ends': 'device', 'points': [[-140.0, -216.84, 227.13], [-140.0, -218.64, 226.27], [-185.18, -209.35, 178.06], [-186.53, -163.25, 125.67], [-164.15, -260.03, 60.9], [-133.77, -320.83, 58.51], [-61.26, -372.73, 130.18], [-50.01, -376.28, 151.08]], 'flat': {'2': [0.7761, 0.63, 0.0291]}, 'level': [0.6536, 0.7212, -0.2294]}),
+        (87, {'fold': True, 'ends': 'device brick', 'points': [[-140.0, -216.84, 227.13], [-140.0, -218.64, 226.27], [-185.18, -209.35, 178.06], [-186.53, -163.25, 125.67], [-164.15, -260.03, 60.9], [-133.77, -320.83, 58.51], [-72.9, -365.32, 113.52], [-44.25, -373.19, 165.14], [-29.0, -345.81, 197.52], [-29.0, -344.04, 196.59]], 'flat': {'2': [0.7761, 0.63, 0.0291]}}),
+        (158, {'fold': True, 'ends': 'device', 'points': [[-140.0, -216.84, 227.13], [-140.0, -218.64, 226.27], [-185.18, -209.35, 178.06], [-186.53, -163.25, 125.67], [-164.15, -260.03, 60.9], [-133.77, -320.83, 58.51], [-61.26, -372.73, 130.18], [-50.01, -376.28, 151.08]], 'flat': {'2': [0.7761, 0.63, 0.0291]}, 'level': [0.6536, 0.7212, -0.2294]}),
+    ]),
+    "C": dict(device=168, brick=236, cm=25, ways=[
+        (74, {'fold': True, 'ends': 'device', 'points': [[140.0, -216.84, 227.13], [140.0, -218.64, 226.27], [183.16, -213.14, 177.34], [185.66, -188.46, 121.74], [172.69, -260.22, 59.11], [131.03, -319.84, 55.13], [22.2, -381.25, 131.75], [6.05, -380.05, 149.46]], 'flat': {'2': [0.7677, -0.6404, 0.0213]}, 'level': [-0.3016, 0.8924, -0.3357]}),
+        (87, {'fold': True, 'ends': 'device brick', 'points': [[140.0, -216.84, 227.13], [140.0, -218.64, 226.27], [183.16, -213.14, 177.34], [185.66, -188.46, 121.74], [172.69, -260.22, 59.11], [131.03, -319.84, 55.13], [62.38, -370.5, 104.27], [-0.6, -371.81, 171.44], [-1.0, -345.81, 197.52], [-1.0, -344.04, 196.59]], 'flat': {'2': [0.7677, -0.6404, 0.0213]}}),
+        (158, {'fold': True, 'ends': 'device', 'points': [[140.0, -216.84, 227.13], [140.0, -218.64, 226.27], [183.16, -213.14, 177.34], [185.66, -188.46, 121.74], [172.69, -260.22, 59.11], [131.03, -319.84, 55.13], [22.2, -381.25, 131.75], [6.05, -380.05, 149.46]], 'flat': {'2': [0.7677, -0.6404, 0.0213]}, 'level': [-0.3016, 0.8924, -0.3357]}),
+    ]),
+    "1": dict(device=249, brick=236, cm=35, ways=[
+        (118, {'fold': True, 'ends': 'device', 'points': [[-44.24, -408.16, 336.84], [-29.09, -401.11, 350.26], [-23.29, -377.83, 374.95], [-58.25, -347.74, 374.32], [-92.96, -279.1, 423.3], [-123.41, -183.03, 438.46], [-92.37, -106.37, 350.51], [-54.13, -36.05, 254.2], [-57.0, -31.17, 80.72], [-57.11, -40.76, 58.72]], 'flat': {}, 'level': [-0.0383, 0.9161, -0.3991]}),
+        (124, {'fold': True, 'ends': 'device brick', 'points': [[-44.24, -408.16, 336.84], [-29.09, -401.11, 350.26], [-23.29, -377.83, 374.95], [-58.25, -347.74, 374.32], [-92.96, -279.1, 423.3], [-123.41, -183.03, 438.46], [-92.37, -106.37, 350.51], [-54.13, -36.05, 254.2], [-56, -21, 129.41], [-57, -63, 49], [-57, -89.09, 62.63]], 'flat': {'8': [0.9975, 0.056, -0.0431]}}),
+        (157, {'fold': True, 'ends': 'device', 'points': [[-44.24, -408.16, 336.84], [-29.09, -401.11, 350.26], [-23.29, -377.83, 374.95], [-58.25, -347.74, 374.32], [-92.96, -279.1, 423.3], [-123.41, -183.03, 438.46], [-92.37, -106.37, 350.51], [-54.13, -36.05, 254.2], [-57.0, -31.17, 80.72], [-57.11, -40.76, 58.72]], 'flat': {}, 'level': [-0.0383, 0.9161, -0.3991]}),
+    ]),
+    "3": dict(device=257, brick=236, cm=35, ways=[
+        (118, {'ends': 'device', 'points': [[44.24, -408.16, 336.84], [29.09, -401.11, 350.26], [23.29, -377.83, 374.95], [58.25, -347.74, 374.32], [92.96, -279.1, 423.3], [123.41, -183.03, 438.46], [92.37, -106.37, 350.51], [54.13, -36.05, 254.2], [39.36, -29.48, 96.12], [31.95, -39.85, 75.78]], 'fold': True, 'level': [0.5375, 0.6557, -0.5302]}),
+        (124, {'ends': 'device brick', 'points': [[44.24, -408.16, 336.84], [29.09, -401.11, 350.26], [23.29, -377.83, 374.95], [58.25, -347.74, 374.32], [92.96, -279.1, 423.3], [123.41, -183.03, 438.46], [92.37, -106.37, 350.51], [54.13, -36.05, 254.2], [48.43, -18.94, 129.41], [19.0, -79.26, 57.47], [19.0, -89.09, 62.63]], 'fold': True}),
+        (157, {'ends': 'device', 'points': [[44.24, -408.16, 336.84], [29.09, -401.11, 350.26], [23.29, -377.83, 374.95], [58.25, -347.74, 374.32], [92.96, -279.1, 423.3], [123.41, -183.03, 438.46], [92.37, -106.37, 350.51], [54.13, -36.05, 254.2], [39.36, -29.48, 96.12], [31.95, -39.85, 75.78]], 'fold': True, 'level': [0.5375, 0.6557, -0.5302]}),
+    ]),
+    "4": dict(device=237, brick=236, cm=50, ways=[
+        (119, {'ends': 'device', 'points': [[0.0, -416.69, 320.62], [0.0, -412.93, 327.76], [-14.22, -404.65, 357.36], [-16.26, -403.47, 373.53], [-10.3, -405.75, 386.77], [-3.33, -364.28, 462.03], [-51.51, -291.16, 567.22], [33.03, -143.55, 571.72], [70.29, -113.37, 403.88], [69.96, -119.5, 291.26], [36.08, -95.18, 241.8], [8.49, -66.26, 194.49], [50.5, -36.64, 169.73], [76.09, -60.45, 140.61], [61.51, -37.66, 88.14], [57.22, -38.37, 64.54]], 'fold': True, 'level': [-0.0078, 0.9996, -0.0287]}),
+        (124, {'ends': 'device brick', 'points': [[0.0, -416.69, 320.62], [0.0, -412.93, 327.76], [-14.22, -404.65, 357.36], [-16.26, -403.47, 373.53], [-10.3, -405.75, 386.77], [-3.33, -364.28, 462.03], [-51.51, -291.16, 567.22], [33.03, -143.55, 571.72], [70.29, -113.37, 403.88], [69.96, -119.5, 291.26], [36.08, -95.18, 241.8], [8.49, -66.26, 194.49], [50.5, -36.64, 169.73], [76.09, -60.45, 140.61], [60.22, -37.96, 80.88], [57.0, -57.19, 45.87], [57.0, -89.09, 62.63]], 'fold': True}),
+        (157, {'ends': 'device', 'points': [[0.0, -416.69, 320.62], [0.0, -412.93, 327.76], [-14.22, -404.65, 357.36], [-16.26, -403.47, 373.53], [-10.3, -405.75, 386.77], [-3.33, -364.28, 462.03], [-51.51, -291.16, 567.22], [33.03, -143.55, 571.72], [70.29, -113.37, 403.88], [69.96, -119.5, 291.26], [36.08, -95.18, 241.8], [8.49, -66.26, 194.49], [50.5, -36.64, 169.73], [76.09, -60.45, 140.61], [61.51, -37.66, 88.14], [57.22, -38.37, 64.54]], 'fold': True, 'level': [-0.0078, 0.9996, -0.0287]}),
+    ]),
+}
+
+# See both bearing holes and the two grey pins past the free cable ends.
+again(globals(), 58, [.53, -.37, -.76], close=72)
+again(globals(), 123, [.66, -.37, -.66], close=72)
+
+STEPS[86] = (*STEPS[86][:4], [.2, -.8, -.58, *STEPS[86][4][3:]])
