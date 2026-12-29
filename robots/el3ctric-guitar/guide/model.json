@@ -486,7 +486,7 @@
   },
   {
    "text": [
-    "Slide a red block onto the pivot against the cams.\nPoint it away from the red axle.",
+    "Slide a red block onto the dark grey axle against the cams.\nPoint it away from the red axle.",
     "Tre en rød kloss på akselen inntil kammene.\nLa den peke bort fra den røde akselen.",
     "Наденьте красный блок на ось до кулачков.\nНаправьте его от красной оси.",
     "Schiebe einen roten Block auf die Achse bis an die Nocken.\nDrehe ihn von der roten Achse weg."
@@ -505,10 +505,10 @@
   },
   {
    "text": [
-    "Slide the pivot through the top grey hole.\nThe cams rest on the red button.",
-    "Skyv akselen gjennom det øverste grå hullet.\nKammene hviler på den røde knappen.",
-    "Вставьте ось в верхнее серое отверстие.\nКулачки лежат на красной кнопке.",
-    "Schiebe die Achse durch das oberste graue Loch.\nDie Nocken liegen auf dem roten Knopf."
+    "Slide the dark grey axle through the top grey hole.\nThe cams rest on the red button.\nHold the axle there until step 55.",
+    "Skyv akselen gjennom det øverste grå hullet.\nKammene hviler på den røde knappen.\nHold akselen der til trinn 55.",
+    "Вставьте ось в верхнее серое отверстие.\nКулачки лежат на красной кнопке.\nПридерживайте ось до шага 55.",
+    "Schiebe die Achse durch das oberste graue Loch.\nDie Nocken liegen auf dem roten Knopf.\nHalte die Achse dort bis Schritt 55 fest."
    ],
    "parts": ""
   },
@@ -1581,10 +1581,10 @@
   },
   {
    "text": [
-    "Fit a red 11L beam on a rear pin.\nLean it slightly back.",
-    "Sett en rød 11L-bjelke på en bakre pinne.\nVipp den litt bakover.",
-    "Наденьте красную балку 11L на задний штифт.\nСлегка отклоните её назад.",
-    "Drücke einen roten 11L-Träger auf einen hinteren Stift.\nNeige ihn leicht nach hinten."
+    "Fit a red 11L beam on a rear pin.\nLean it slightly back.\nIt can still tip until step 178.",
+    "Sett en rød 11L-bjelke på en bakre pinne.\nVipp den litt bakover.\nDen kan vippe til trinn 178.",
+    "Наденьте красную балку 11L на задний штифт.\nСлегка отклоните её назад.\nДо шага 178 она ещё качается.",
+    "Drücke einen roten 11L-Träger auf einen hinteren Stift.\nNeige ihn leicht nach hinten.\nBis Schritt 178 kann er noch kippen."
    ],
    "parts": "32525-4:1"
   },

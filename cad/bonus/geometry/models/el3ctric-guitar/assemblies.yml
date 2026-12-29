@@ -104,11 +104,11 @@ el3ctric-guitar:
       - plate: el3ctric-guitar-51
         text: ["Push the dark grey 4L axle through the centres up to its stop.", "Skyv den mørkegrå 4L-akselen gjennom midthullene helt til stopperen.", "Проденьте тёмно-серую ось 4L через центры до упора.", "Schiebe die dunkelgraue 4L-Achse bis zum Anschlag durch die Mitte."]
       - plate: el3ctric-guitar-52
-        text: ["Slide a red block onto the pivot against the cams. Point it away from the red axle.", "Tre en rød kloss på akselen inntil kammene. La den peke bort fra den røde akselen.", "Наденьте красный блок на ось до кулачков. Направьте его от красной оси.", "Schiebe einen roten Block auf die Achse bis an die Nocken. Drehe ihn von der roten Achse weg."]
+        text: ["Slide a red block onto the dark grey axle against the cams. Point it away from the red axle.", "Tre en rød kloss på akselen inntil kammene. La den peke bort fra den røde akselen.", "Наденьте красный блок на ось до кулачков. Направьте его от красной оси.", "Schiebe einen roten Block auf die Achse bis an die Nocken. Drehe ihn von der roten Achse weg."]
       - plate: el3ctric-guitar-53
         text: ["Insert a 5L axle from the side without cams. Stop when its tip is flush with the red block.", "Sett en 5L-aksel inn fra siden uten kammer. Stopp når spissen er i flukt med den røde klossen.", "Вставьте ось 5L со стороны без кулачков. Остановитесь, когда конец будет вровень с красным блоком.", "Schiebe eine 5L-Achse von der Seite ohne Nocken ein. Halte an, wenn die Spitze bündig mit dem roten Block ist."]
       - plate: el3ctric-guitar-54
-        text: ["Slide the pivot through the top grey hole. The cams rest on the red button.", "Skyv akselen gjennom det øverste grå hullet. Kammene hviler på den røde knappen.", "Вставьте ось в верхнее серое отверстие. Кулачки лежат на красной кнопке.", "Schiebe die Achse durch das oberste graue Loch. Die Nocken liegen auf dem roten Knopf."]
+        text: ["Slide the dark grey axle through the top grey hole. The cams rest on the red button. Hold the axle there until step 55.", "Skyv akselen gjennom det øverste grå hullet. Kammene hviler på den røde knappen. Hold akselen der til trinn 55.", "Вставьте ось в верхнее серое отверстие. Кулачки лежат на красной кнопке. Придерживайте ось до шага 55.", "Schiebe die Achse durch das oberste graue Loch. Die Nocken liegen auf dem roten Knopf. Halte die Achse dort bis Schritt 55 fest."]
       - plate: el3ctric-guitar-55
         text: ["Slide the second red block over both axles up to the grey block.", "Tre den andre røde klossen på begge akslene helt inn til den grå blokken.", "Наденьте второй красный блок на обе оси до серого блока.", "Schiebe den zweiten roten Block auf beide Achsen bis zum grauen Block."]
       - plate: el3ctric-guitar-56
@@ -342,7 +342,7 @@ el3ctric-guitar:
       - plate: el3ctric-guitar-170
         text: ["Fit the matching upright on the two front pins.", "Fest den andre stolpen på de to fremre pinnene.", "Наденьте вторую стойку на два передних штифта.", "Drücke die zweite Stütze auf die zwei vorderen Stifte."]
       - plate: el3ctric-guitar-171
-        text: ["Fit a red 11L beam on a rear pin. Lean it slightly back.", "Sett en rød 11L-bjelke på en bakre pinne. Vipp den litt bakover.", "Наденьте красную балку 11L на задний штифт. Слегка отклоните её назад.", "Drücke einen roten 11L-Träger auf einen hinteren Stift. Neige ihn leicht nach hinten."]
+        text: ["Fit a red 11L beam on a rear pin. Lean it slightly back. It can still tip until step 178.", "Sett en rød 11L-bjelke på en bakre pinne. Vipp den litt bakover. Den kan vippe til trinn 178.", "Наденьте красную балку 11L на задний штифт. Слегка отклоните её назад. До шага 178 она ещё качается.", "Drücke einen roten 11L-Träger auf einen hinteren Stift. Neige ihn leicht nach hinten. Bis Schritt 178 kann er noch kippen."]
       - plate: el3ctric-guitar-172
         text: ["Count down from the top. Insert two black pins from inside in holes 1 and 6.", "Tell fra toppen. Sett to svarte pinner innenfra i hull 1 og 6.", "Считайте сверху. Вставьте два чёрных штифта изнутри в отверстия 1 и 6.", "Zähle von oben. Stecke zwei schwarze Stifte von innen in Loch 1 und 6."]
       - plate: el3ctric-guitar-173

@@ -2533,7 +2533,7 @@
    ],
    "text": [
     [
-     "Slide a red block onto the pivot against the cams.",
+     "Slide a red block onto the dark grey axle against the cams.",
      "Point it away from the red axle."
     ],
     [
@@ -2640,20 +2640,24 @@
    "refs": [],
    "text": [
     [
-     "Slide the pivot through the top grey hole.",
-     "The cams rest on the red button."
+     "Slide the dark grey axle through the top grey hole.",
+     "The cams rest on the red button.",
+     "Hold the axle there until step 55."
     ],
     [
      "Skyv akselen gjennom det øverste grå hullet.",
-     "Kammene hviler på den røde knappen."
+     "Kammene hviler på den røde knappen.",
+     "Hold akselen der til trinn 55."
     ],
     [
      "Вставьте ось в верхнее серое отверстие.",
-     "Кулачки лежат на красной кнопке."
+     "Кулачки лежат на красной кнопке.",
+     "Придерживайте ось до шага 55."
     ],
     [
      "Schiebe die Achse durch das oberste graue Loch.",
-     "Die Nocken liegen auf dem roten Knopf."
+     "Die Nocken liegen auf dem roten Knopf.",
+     "Halte die Achse dort bis Schritt 55 fest."
     ]
    ],
    "eye": [
@@ -9395,19 +9399,23 @@
    "text": [
     [
      "Fit a red 11L beam on a rear pin.",
-     "Lean it slightly back."
+     "Lean it slightly back.",
+     "It can still tip until step 178."
     ],
     [
      "Sett en rød 11L-bjelke på en bakre pinne.",
-     "Vipp den litt bakover."
+     "Vipp den litt bakover.",
+     "Den kan vippe til trinn 178."
     ],
     [
      "Наденьте красную балку 11L на задний штифт.",
-     "Слегка отклоните её назад."
+     "Слегка отклоните её назад.",
+     "До шага 178 она ещё качается."
     ],
     [
      "Drücke einen roten 11L-Träger auf einen hinteren Stift.",
-     "Neige ihn leicht nach hinten."
+     "Neige ihn leicht nach hinten.",
+     "Bis Schritt 178 kann er noch kippen."
     ]
    ],
    "eye": [
@@ -12161,6 +12169,12 @@
       94,
       95,
       96
+     ],
+     "close": [
+      75,
+      75,
+      22,
+      66
      ]
     }
    ]

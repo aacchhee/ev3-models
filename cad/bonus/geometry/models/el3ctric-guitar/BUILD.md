@@ -754,7 +754,7 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=13) · 1 × `32184:4`
 
-**EN** · Slide a red block onto the pivot against the cams. Point it away from the red axle.
+**EN** · Slide a red block onto the dark grey axle against the cams. Point it away from the red axle.
 
 **NB** · Tre en rød kloss på akselen inntil kammene. La den peke bort fra den røde akselen.
 
@@ -784,13 +784,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=13)
 
-**EN** · Slide the pivot through the top grey hole. The cams rest on the red button.
+**EN** · Slide the dark grey axle through the top grey hole. The cams rest on the red button. Hold the axle there until step 55.
 
-**NB** · Skyv akselen gjennom det øverste grå hullet. Kammene hviler på den røde knappen.
+**NB** · Skyv akselen gjennom det øverste grå hullet. Kammene hviler på den røde knappen. Hold akselen der til trinn 55.
 
-**RU** · Вставьте ось в верхнее серое отверстие. Кулачки лежат на красной кнопке.
+**RU** · Вставьте ось в верхнее серое отверстие. Кулачки лежат на красной кнопке. Придерживайте ось до шага 55.
 
-**DE** · Schiebe die Achse durch das oberste graue Loch. Die Nocken liegen auf dem roten Knopf.
+**DE** · Schiebe die Achse durch das oberste graue Loch. Die Nocken liegen auf dem roten Knopf. Halte die Achse dort bis Schritt 55 fest.
 
 ![EL3CTRIC GUITAR · 54](steps/el3ctric-guitar-54.png)
 
@@ -2472,13 +2472,13 @@ LEGO MINDSTORMS EV3 · 31313 · Daniele Benedettelli · [PDF](https://www.lego.c
 
 [PDF 46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=46) · 1 × `32525:4`
 
-**EN** · Fit a red 11L beam on a rear pin. Lean it slightly back.
+**EN** · Fit a red 11L beam on a rear pin. Lean it slightly back. It can still tip until step 178.
 
-**NB** · Sett en rød 11L-bjelke på en bakre pinne. Vipp den litt bakover.
+**NB** · Sett en rød 11L-bjelke på en bakre pinne. Vipp den litt bakover. Den kan vippe til trinn 178.
 
-**RU** · Наденьте красную балку 11L на задний штифт. Слегка отклоните её назад.
+**RU** · Наденьте красную балку 11L на задний штифт. Слегка отклоните её назад. До шага 178 она ещё качается.
 
-**DE** · Drücke einen roten 11L-Träger auf einen hinteren Stift. Neige ihn leicht nach hinten.
+**DE** · Drücke einen roten 11L-Träger auf einen hinteren Stift. Neige ihn leicht nach hinten. Bis Schritt 178 kann er noch kippen.
 
 ![EL3CTRIC GUITAR · 171](steps/el3ctric-guitar-171.png)
 
