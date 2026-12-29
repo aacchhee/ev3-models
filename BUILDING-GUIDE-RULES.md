@@ -4,7 +4,7 @@ Use the [step plan standard](STEP-PLANS.md) for the source of every new or conve
 
 Use this standard when writing, drawing and independently reviewing every guide and variant. The requirements for new drawings apply to our own artwork. Keep clear, complete and properly credited original pages and photos.
 
-For the catalogue, pair a tested API with complete build instructions. Keep existing API entries with incomplete steps red. Our drafts awaiting an API have individual links under Work in progress. Proprietary references share one links page. See [the repository workflow](AGENTS.md).
+For the catalogue, pair a tested API with complete build instructions. Existing API entries without steps of ours stay in the catalogue with a white mark. Our drafts awaiting an API have individual links under Work in progress. Proprietary references share one links page. See [the repository workflow](AGENTS.md).
 
 ## 1. Steps
 1. Every robot has complete step-by-step instructions. We make them where they are missing.
@@ -91,10 +91,14 @@ Every guide opens on **0 · Overview**, so the builder sees which robot this is 
 
 ## 4. Names and colour marks
 1. Robots and their projects have names, not numbers, in all four languages (English, Norwegian, Russian, German).
-2. **Green** means the version follows the official manual without deviations or someone has successfully built it with real bricks using our instructions. Compare the parts, attachment points, orientation, order and wiring page by page for the first route. For the second, record which version and options the builder used. Use the built reason when confirmed.
-3. **Yellow** means the instructions are ours, complete, and nobody has built this version from them yet. All applicable automated checks and independent audits of the current instructions must have passed without errors. A changed assembly sequence is our own instruction even when it uses the original illustrations.
-4. **Red** means neither rule is met. Use red for incomplete guides, missing checks on our unbuilt instructions, unresolved errors or uncertain evidence. Correct and recheck the affected steps before clearing a warning. A simulation, a test of an isolated motor or a build of another version cannot establish a successful build of this one.
-5. Rate each version separately in [status.yml](studio/guides/status.yml), including versions that share pictures. The catalogue shows and opens the best matching version, green before yellow before red. The Versions tab shows each version's own mark and text. Filters apply to one version at a time. A colour never waives the API, complete guide or review requirements for publication.
+2. Every version has one mark. Each mark has its own symbol, and its meaning opens with a tap, so that nobody needs to see the colour:
+   - **Green** ✓ · built with real bricks. Somebody built this version from our current steps and told us. This is the only way to green. A guide that follows LEGO's or the author's manual exactly, a clean audit, a simulation, a test of one motor or a build of another version is not enough. Record who built it, when, which version and options, and what they tried. A change to a part, its place or the order takes the green mark away. A renumbered step or a clearer picture or sentence does not.
+   - **Yellow** ~ · checked, not built yet. The steps are drawn and complete. All automated checks and an independent audit of the current version have passed without open errors.
+   - **Red** ? · not checked yet. The steps are there, but a check or a fix is still missing. The guide opens with one short warning.
+   - **White** ↗ · original guide only. We have a program, and people build from LEGO's or the author's own guide, also when the reader shows the author's pages with our notes.
+3. When in doubt use the lower mark. Correct and recheck the affected steps before raising it. A report from a user is a reason to ask and to check. Only we change a mark.
+4. Every guide asks for a report at its last building step, a green one too. A real build can find faults that no check on a screen finds.
+5. Rate each version separately in [status.yml](studio/guides/status.yml), including versions that share pictures. The catalogue shows and opens the best matching version in the order above. The Versions tab shows each version's own mark and text. Filters apply to one version at a time. Keep overviews of progress and evidence out of the website. A mark never waives the API, complete guide or review requirements for publication.
 6. Credits, in all four languages:
    - Guides we redrew: the copyright line says "Redrawn by Brick Studio". The original designer, the link to the original and the LDraw credit stay beside it, for example "Original design by LEGO. Redrawn by Brick Studio, with parts from LDraw.org (CC BY 2.0 and 4.0)".
    - Robots of our own design: "Drawn by Brick Studio", with the LDraw credit. "Model inspired by Fllcasts" stays where it is used.

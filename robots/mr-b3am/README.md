@@ -1,6 +1,6 @@
 # MR B3AM
 
-Red · incomplete steps
+Original guide only
 
 Source · [Kenneth R. Madsen](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf) · [YouTube](https://www.youtube.com/watch?v=cHqcVDHtjHk)
 

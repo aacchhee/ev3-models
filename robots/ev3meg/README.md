@@ -1,6 +1,6 @@
 # EV3MEG
 
-Red · incomplete steps
+Original guide only
 
 Source · [Martijn Boogaarts](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf) · [YouTube](https://www.youtube.com/watch?v=2YFsItxF64U)
 

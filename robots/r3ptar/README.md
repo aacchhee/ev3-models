@@ -1,6 +1,6 @@
 # R3PTAR
 
-Red · incomplete steps
+Original guide only
 
 Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) · [YouTube](https://www.youtube.com/watch?v=TA2F30RhipU)
 

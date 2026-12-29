@@ -1,6 +1,6 @@
 # DomaBot
 
-Red · incomplete steps
+Original guide only
 
 Source · [Damien Kee](https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/)
 

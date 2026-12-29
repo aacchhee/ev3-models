@@ -1,6 +1,6 @@
 # GRIPP3R
 
-Red · incomplete steps
+Original guide only
 
 Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf) · [YouTube](https://www.youtube.com/watch?v=Sw4kAmHrsZ0)
 

@@ -1,6 +1,6 @@
 # EV3RSTORM
 
-Red · incomplete steps
+Original guide only
 
 Source · [LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) · [YouTube](https://www.youtube.com/watch?v=1daurLuLv8Y)
 

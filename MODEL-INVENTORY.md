@@ -4,35 +4,35 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 
 | Robot | Instructions | CAD |
 |---|---|---|
-| [BALANC3R](robots/balanc3r) | Red · incomplete steps | — |
+| [BALANC3R](robots/balanc3r) | Original guide only | — |
 | [BOBB3E](robots/bobb3e) | Illustrated | [LDraw](cad/bonus/geometry/models/bobb3e/model.ldr) |
 | [Color Sorter](robots/color-sorter) | Illustrated | [LDraw](cad/rovers/geometry/models/color-sorter/model.ldr) |
 | [Compact Bot](robots/compact-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/compact-bot/model.ldr) |
 | [COR3](robots/cor3) | Illustrated | [LDraw](cad/classroom/geometry/models/cor3/model.ldr) |
 | [CyberBot](robots/cyberbot) | Illustrated | [LDraw](cad/lessons/geometry/models/cyberbot/model.ldr) |
-| [DINOR3X](robots/dinor3x) | Red · incomplete steps | — |
+| [DINOR3X](robots/dinor3x) | Original guide only | — |
 | [Discovery](robots/discovery) | Illustrated | [LDraw](cad/lessons/geometry/models/discovery/assembly.ldr) |
-| [DomaBot](robots/domabot) | Red · incomplete steps | — |
+| [DomaBot](robots/domabot) | Original guide only | — |
 | [Driving Bas3](robots/driving-bas3) | Illustrated | — |
 | [DroidBot 2.0](robots/droidbot-2) | Illustrated | [LDraw](cad/classroom/geometry/models/droidbot-2/model.ldr) |
 | [DroidBot Jr](robots/droidbot-jr) | Illustrated | [LDraw](cad/lessons/geometry/models/droidbot-jr/model.ldr) |
 | [East3r Bunny](robots/east3r-bunny) | Illustrated | — |
-| [Egg Decorator](robots/egg-decorator) | Red · incomplete steps | — |
-| [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Red · incomplete steps | — |
+| [Egg Decorator](robots/egg-decorator) | Original guide only | — |
+| [EL3CTRIC GUITAR](robots/el3ctric-guitar) | Original guide only | — |
 | [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
-| [EV3D4](robots/ev3d4) | Red · incomplete steps | — |
-| [EV3MEG](robots/ev3meg) | Red · incomplete steps | — |
-| [EV3RSTORM](robots/ev3rstorm) | Red · incomplete steps | — |
-| [EXPLOR3R](robots/explor3r) | Red · incomplete steps | — |
+| [EV3D4](robots/ev3d4) | Original guide only | — |
+| [EV3MEG](robots/ev3meg) | Original guide only | — |
+| [EV3RSTORM](robots/ev3rstorm) | Original guide only | — |
+| [EXPLOR3R](robots/explor3r) | Original guide only | — |
 | [Flipper Sumo](robots/flipper-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/flipper-sumo/model.ldr) |
 | [Four-wheel Sumo](robots/four-wheel-sumo) | Illustrated | [LDraw](cad/lessons/geometry/models/four-wheel-sumo/model.ldr) |
-| [GRIPP3R](robots/gripp3r) | Red · incomplete steps | — |
+| [GRIPP3R](robots/gripp3r) | Original guide only | — |
 | [Gyro Boy](robots/gyro-boy) | Illustrated | [LDraw](cad/rovers/geometry/models/gyro-boy/model.ldr) |
 | [HOMI3](robots/homi3) | Illustrated | — |
 | [I'm Possible Too](robots/im-possible-too) | Illustrated | [LDraw](cad/lessons/geometry/models/im-possible-too/model.ldr) |
-| [KRAZ3](robots/kraz3) | Red · incomplete steps | — |
-| [MR B3AM](robots/mr-b3am) | Red · incomplete steps | — |
+| [KRAZ3](robots/kraz3) | Original guide only | — |
+| [MR B3AM](robots/mr-b3am) | Original guide only | — |
 | [NXT Camp Bot](robots/nxt-camp-bot) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-camp-bot/model.ldr) |
 | [NXT Driving Base](robots/nxt-driving-base) | Illustrated | [LDraw](cad/lessons/geometry/models/nxt-driving-base/model.ldr) |
 | [NXT Rov3r](robots/nxt-rov3r) | Illustrated | — |
@@ -42,7 +42,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Porter Robot](robots/porter) | Illustrated | — |
 | [Puppy](robots/puppy) | Illustrated | [LDraw](cad/rovers/geometry/models/puppy/model.ldr) |
 | [Quadcopter](robots/quadcopter) | Illustrated | [LDraw](cad/classroom/geometry/models/quadcopter/model.ldr) |
-| [R3PTAR](robots/r3ptar) | Red · incomplete steps | — |
+| [R3PTAR](robots/r3ptar) | Original guide only | — |
 | [RAC3R](robots/rac3r) | Illustrated | [LDraw](cad/bonus/geometry/models/rac3r/model.ldr) |
 | [Raised-load Cart](robots/raised-load-cart) | Illustrated | [LDraw](cad/vehicles/geometry/models/fll-360/model.ldr) |
 | [ROBODOZ3R](robots/robodoz3r) | Illustrated | [LDraw](cad/bonus/geometry/models/robodoz3r/model.ldr) |
@@ -51,14 +51,14 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Roost3r](robots/roost3r) | Illustrated | — |
 | [SamBot](robots/sambot) | Illustrated | [LDraw](cad/lessons/geometry/models/sambot/model.ldr) |
 | [Seesaw](robots/seesaw) | Illustrated | [LDraw](cad/lessons/geometry/models/seesaw/model.ldr) |
-| [SH3LL Game](robots/sh3ll-game) | Red · incomplete steps | — |
+| [SH3LL Game](robots/sh3ll-game) | Original guide only | — |
 | [Simple SuGo Bot](robots/simple-sugo) | Illustrated | — |
 | [Simple SuGO with standard parts](robots/simple-sugo-standard) | Illustrated | [LDraw](cad/variants/simple-sugo-standard/model.ldr) |
-| [SPIK3R](robots/spik3r) | Red · incomplete steps | — |
+| [SPIK3R](robots/spik3r) | Original guide only | — |
 | [TRACK3R](robots/track3r) | Illustrated | [LDraw](cad/lessons/geometry/models/track3r/model.ldr) |
 | [Triple Torque](robots/triple-torque) | Illustrated | [LDraw](cad/lessons/geometry/models/triple-torque/model.ldr) |
 | [Upright Rover, one core set](robots/upright-rover-core) | Illustrated | [LDraw](cad/variants/upright-rover-core/model.ldr) |
-| [WACK3M](robots/wack3m) | Red · incomplete steps | — |
+| [WACK3M](robots/wack3m) | Original guide only | — |
 | [Wytch3](robots/wytch3) | Illustrated | [LDraw](cad/classroom/geometry/models/wytch3/model.ldr) |
 
 [Work in progress](https://github.com/aacchhee/ev3-models/tree/development/robots) · [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)

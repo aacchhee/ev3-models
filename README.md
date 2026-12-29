@@ -43,7 +43,7 @@ also holds drafts. Reports link to the permanent main folder and identify
 the variant and step when available. See [the workflow](AGENTS.md).
 
 A new catalogue entry needs a Python API and complete instructions. Existing
-API entries awaiting steps carry a red warning. [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)
+API entries without steps of ours carry a white mark. People build them from the original guide. [More proprietary robots](https://aacchhee.github.io/brickstudio/editor/proprietary.html)
 lists external designs and a separate group of our own works in progress.
 
 Our original drawings use [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
