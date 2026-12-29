@@ -570,6 +570,8 @@ LEGO MINDSTORMS EV3 · 31313 · Martyn Boogaarts · [PDF](https://www.lego.com/c
 
 ![EV3MEG · 37a](steps/ev3meg-37a.png)
 
+![EV3MEG · 37b](steps/ev3meg-37b.png)
+
 ## 38 / 156
 
 [PDF 30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf#page=30) · 2 × `2780:0` · 2 × `6558:1`

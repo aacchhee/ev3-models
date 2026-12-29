@@ -1726,7 +1726,7 @@ section(SECTIONS, 24, 58, 1, 38, 43, 56, 59, eye=[0, -1.0, 0], width=64)
 section(SECTIONS, 35, 82, 78, 80, 83, eye=[-1.0, 0, 0], width=64)
 section(SECTIONS, 36, 82, 78, 80, 83, 85, eye=[-1.0, 0, 0], width=64)
 section(SECTIONS, 82, 82, 78, 80, 83, 85, 195, eye=[-1.0, 0, 0], width=64)
-section(SECTIONS, 37, 86, 80, 85, eye=[-1.0, 0, 0], width=64)
+section(SECTIONS, 37, 86, 80, 84, 85, eye=[-1.0, 0, 0], width=64)
 section(SECTIONS, 39, 86, 80, 85, 94, eye=[-1.0, 0, 0], width=64)
 section(SECTIONS, 42, 86, 80, 85, 94, 102, eye=[-1.0, 0, 0], width=64)
 section(SECTIONS, 41, 100, 78, 91, 92, 93, 94, 95, 96, 99, eye=[-1.0, 0, 0], width=64)
@@ -1866,3 +1866,7 @@ for n in (115, 153):
     STEPS[n-1] = (*STEPS[n-1][:4], [.32, .86, -.44])
 STEPS[151] = (*STEPS[151][:4], [-.48, -.7, .85])
 CLOSE.update({'154': 70, '154a': 70})
+
+# Show the second gear's cross under the 7L beam, isolating the socket and axle.
+DETAILS[37] = [([.8, -.82, .4], [83], 85, 86)]
+PULL["37a"] = [([86], (0, -110, 0))]
