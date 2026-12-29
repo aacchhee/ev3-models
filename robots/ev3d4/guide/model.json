@@ -131,7 +131,8 @@
     "Поставьте модель вертикально, красными балками вниз.\nПодключите кабель 25 см к среднему мотору снизу.\nПроведите его вверх перед серой рамой, свободный конец остаётся сверху.",
     "Stelle das Modell auf, die roten Träger nach unten.\nStecke ein 25-cm-Kabel von unten in den mittleren Motor.\nFühre es vor dem grauen Rahmen nach oben, das freie Ende bleibt oben."
    ],
-   "parts": "11145-0:1"
+   "parts": "11145-0:1",
+   "detail": 1
   },
   {
    "text": [
@@ -443,7 +444,7 @@
     "On the short arm, fit a 5L axle in the cross hole and a long blue pin beside it, short end first.\nFit three 2L beams, cross holes on the axle.\nAdd the white tooth, tip up.",
     "Sett en 5L-aksel i krysshullet på den korte armen og en lang blå pinne ved siden av, kort ende først.\nTre på tre 2L-bjelker med krysshullene på akselen.\nSett på den hvite tannen, spiss opp.",
     "В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом.\nНаденьте три балки 2L крестовыми отверстиями на ось.\nДобавьте белый зуб остриём вверх.",
-    "Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein.\nStecke drei 2L-Träger mit den Kreuzlöchern auf die Achse, dann den weißen Zahn mit der Spitze nach oben."
+    "Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein.\nStecke drei 2L-Träger mit den Kreuzlöchern auf die Achse.\nSetze den weißen Zahn mit der Spitze nach oben auf."
    ],
    "parts": "32073-71:1 32271-0:1 41669-15:1 60483-0:3 6558-1:1",
    "detail": 1
@@ -694,7 +695,7 @@
     "On the short arm, fit a 5L axle in the cross hole and a long blue pin beside it, short end first.\nFit three 2L beams, cross holes on the axle.\nAdd the white tooth, tip up.",
     "Sett en 5L-aksel i krysshullet på den korte armen og en lang blå pinne ved siden av, kort ende først.\nTre på tre 2L-bjelker med krysshullene på akselen.\nSett på den hvite tannen, spiss opp.",
     "В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом.\nНаденьте три балки 2L крестовыми отверстиями на ось.\nДобавьте белый зуб остриём вверх.",
-    "Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein.\nStecke drei 2L-Träger mit den Kreuzlöchern auf die Achse, dann den weißen Zahn mit der Spitze nach oben."
+    "Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein.\nStecke drei 2L-Träger mit den Kreuzlöchern auf die Achse.\nSetze den weißen Zahn mit der Spitze nach oben auf."
    ],
    "parts": "32073-71:1 32271-0:1 41669-15:1 60483-0:3 6558-1:1",
    "detail": 1
@@ -1031,7 +1032,8 @@
     "Приложите маленькую чёрную шестерню к балке, чтобы она вошла в зацепление с большой.\nСо стороны шестерён проденьте тёмно-серую ось 4L с упором через шестерню, отверстие 4 балки и серый блок до упора.",
     "Halte das kleine schwarze Zahnrad an den Träger, sodass es in das große greift.\nSchiebe von der Zahnradseite eine dunkelgraue 4L-Achse mit Anschlag durch das Zahnrad, Loch 4 des Trägers und den grauen Block, bis zum Anschlag."
    ],
-   "parts": "32270-0:1 87083-72:1"
+   "parts": "32270-0:1 87083-72:1",
+   "detail": 1
   },
   {
    "text": [
@@ -1107,7 +1109,7 @@
    "text": [
     "Face the sensor sockets.\nFit a T beam over the red and blue pins at each end, crossbar outside.\nPress a grey block into both ends of each crossbar.\nAdd the white covers, long sides towards you.",
     "Snu sensorkontaktene mot deg.\nSett en T-bjelke på rød og blå pinne i hver ende, tverrstykket ytterst.\nTrykk en grå blokk i begge ender av hvert tverrstykke.\nSett på de hvite dekslene med langsiden mot deg.",
-    "Поверните разъёмы к себе.\nПо краям поставьте на красный и синий штифты Т-балки перекладинами наружу.\nНа концы каждой перекладины наденьте серый блок, затем белую крышку длинной стороной к себе.",
+    "Поверните разъёмы к себе.\nПо краям поставьте на красный и синий штифты Т-балки перекладинами наружу.\nНа концы каждой перекладины наденьте серый блок.\nДобавьте белую крышку длинной стороной к себе.",
     "Drehe die Buchsen zu dir.\nSetze außen je einen T-Träger auf Rot und Blau, Querbalken nach außen.\nDrücke je einen grauen Block in beide Enden des Querbalkens.\nSetze die weißen Abdeckungen mit der langen Seite zu dir auf."
    ],
    "parts": "48989-71:2 60484-0:2 61070-15:1 61071-15:1"
@@ -1210,7 +1212,7 @@
   {
    "text": [
     "Keep the wires clear of the wheels.\nTurn the head gently about 7° each way.\nStop if a wire pulls tight.",
-    "Hold kablene unna hjulene.\nDrei hodet forsiktig ca.\n7° hver vei.\nStopp hvis en kabel strammes.",
+    "Hold kablene unna hjulene.\nDrei hodet forsiktig omtrent 7° hver vei.\nStopp hvis en kabel strammes.",
     "Отведите провода от колёс.\nОсторожно поверните голову примерно на 7° в каждую сторону.\nЕсли провод натянулся, остановитесь.",
     "Halte die Kabel von den Rädern fern.\nDrehe den Kopf vorsichtig etwa 7° nach jeder Seite.\nHalte an, wenn ein Kabel spannt."
    ],
@@ -1529,12 +1531,13 @@
   },
   {
    "text": [
-    "Release the latches on A, B and C.\nPull the motor plugs out of the EV3 and lay them to the sides.",
-    "Trykk på låsetappene på A, B og C.\nTrekk motorpluggene ut av EV3 og legg dem til siden.",
-    "Нажмите на защёлки штекеров A, B и C.\nВыньте их из блока EV3 и отведите в стороны.",
-    "Drücke die Laschen an A, B und C.\nZiehe die Motorstecker aus dem EV3 und lege sie zur Seite."
+    "The close-up hides the head.\nRelease the latches on A, B and C.\nPull the motor plugs out of the EV3 and lay them to the sides.",
+    "Nærbildet skjuler hodet.\nTrykk på låsetappene på A, B og C.\nTrekk motorpluggene ut av EV3 og legg dem til siden.",
+    "На крупном плане голова скрыта.\nНажмите на защёлки штекеров A, B и C.\nВыньте их из блока EV3 и отведите в стороны.",
+    "Die Nahansicht blendet den Kopf aus.\nDrücke die Laschen an A, B und C.\nZiehe die Motorstecker aus dem EV3 und lege sie zur Seite."
    ],
    "parts": "",
+   "detail": 1,
    "optional": 1
   },
   {
@@ -1552,7 +1555,7 @@
     "With the rechargeable pack, plug the charger in below ports 1 to 4.\nUnplug it after charging and put the EV3 back as in steps 86, 87 and 124.",
     "Har du oppladbart batteri, kobler du laderen til under port 1 til 4.\nTrekk den ut etter lading og sett EV3 på igjen som i trinn 86, 87 og 124.",
     "Если стоит аккумулятор, подключите зарядку под портами 1–4.\nПосле зарядки отключите её и установите EV3 по шагам 86, 87 и 124.",
-    "Beim Akku steckst du den Ladestecker unter den Anschlüssen 1 bis 4 ein.\nZiehe es danach ab und folge den Schritten 86, 87 und 124."
+    "Beim Akku steckst du den Ladestecker unter den Anschlüssen 1 bis 4 ein.\nZiehe ihn danach ab und setze den EV3 wieder ein wie in den Schritten 86, 87 und 124."
    ],
    "parts": "",
    "optional": 1
@@ -1561,7 +1564,7 @@
    "text": [
     "For AA cells, open the lid and replace all six.\nSnap the lid shut.\nRefit the EV3 and cables as in steps 86, 87 and 124.",
     "Bruker du AA-batterier, åpner du lokket og bytter alle seks.\nLukk lokket.\nSett EV3 og kablene på igjen som i trinn 86, 87 og 124.",
-    "Если у вас батарейки AA, откройте крышку и замените все шесть.\nЗакройте крышку.\nВерните блок и кабели на место по шагам 86, 87 и 124.",
+    "Если у вас батарейки AA, откройте крышку и замените все шесть.\nЗакройте крышку.\nВерните EV3 и кабели на место по шагам 86, 87 и 124.",
     "Für AA-Batterien öffnest du den Deckel und tauschst alle sechs aus.\nSchließe den Deckel.\nSetze den EV3 und die Kabel wie in den Schritten 86, 87 und 124 ein."
    ],
    "parts": "",

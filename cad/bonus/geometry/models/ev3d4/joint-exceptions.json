@@ -39,15 +39,6 @@
     "model": "ev3d4/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      405,
-      406
-    ],
-    "reason": "The round end of the blue axle pin sits in the round eye of 87082, as PDF page 116 shows. The flagged line is the grey pin's own stem axis, which crosses this hollow eye."
-  },
-  {
-    "model": "ev3d4/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
       406,
       405
     ],

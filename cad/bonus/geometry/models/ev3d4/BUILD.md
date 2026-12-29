@@ -210,6 +210,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 13](steps/ev3d4-13.png)
 
+![EV3D4 · 13a](steps/ev3d4-13a.png)
+
 ## 14 / 161
 
 [PDF 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=13) · 1 × `32271:0` · 2 × `4519:71` · 3 × `6558:1`
@@ -720,7 +722,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **RU** · В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Добавьте белый зуб остриём вверх.
 
-**DE** · Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein. Stecke drei 2L-Träger mit den Kreuzlöchern auf die Achse, dann den weißen Zahn mit der Spitze nach oben.
+**DE** · Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein. Stecke drei 2L-Träger mit den Kreuzlöchern auf die Achse. Setze den weißen Zahn mit der Spitze nach oben auf.
 
 ![EV3D4 · 45](steps/ev3d4-45.png)
 
@@ -1124,7 +1126,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **RU** · В крестовое отверстие короткого плеча вставьте ось 5L, рядом длинный синий штифт коротким концом. Наденьте три балки 2L крестовыми отверстиями на ось. Добавьте белый зуб остриём вверх.
 
-**DE** · Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein. Stecke drei 2L-Träger mit den Kreuzlöchern auf die Achse, dann den weißen Zahn mit der Spitze nach oben.
+**DE** · Setze am kurzen Arm eine 5L-Achse ins Kreuzloch und daneben einen langen blauen Stift mit dem kurzen Ende ein. Stecke drei 2L-Träger mit den Kreuzlöchern auf die Achse. Setze den weißen Zahn mit der Spitze nach oben auf.
 
 ![EV3D4 · 71](steps/ev3d4-71.png)
 
@@ -1666,6 +1668,8 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 ![EV3D4 · 106](steps/ev3d4-106.png)
 
+![EV3D4 · 106a](steps/ev3d4-106a.png)
+
 ## 107 / 161
 
 [PDF 93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=93)
@@ -1792,7 +1796,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Snu sensorkontaktene mot deg. Sett en T-bjelke på rød og blå pinne i hver ende, tverrstykket ytterst. Trykk en grå blokk i begge ender av hvert tverrstykke. Sett på de hvite dekslene med langsiden mot deg.
 
-**RU** · Поверните разъёмы к себе. По краям поставьте на красный и синий штифты Т-балки перекладинами наружу. На концы каждой перекладины наденьте серый блок, затем белую крышку длинной стороной к себе.
+**RU** · Поверните разъёмы к себе. По краям поставьте на красный и синий штифты Т-балки перекладинами наружу. На концы каждой перекладины наденьте серый блок. Добавьте белую крышку длинной стороной к себе.
 
 **DE** · Drehe die Buchsen zu dir. Setze außen je einen T-Träger auf Rot und Blau, Querbalken nach außen. Drücke je einen grauen Block in beide Enden des Querbalkens. Setze die weißen Abdeckungen mit der langen Seite zu dir auf.
 
@@ -1956,7 +1960,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **EN** · Keep the wires clear of the wheels. Turn the head gently about 7° each way. Stop if a wire pulls tight.
 
-**NB** · Hold kablene unna hjulene. Drei hodet forsiktig ca. 7° hver vei. Stopp hvis en kabel strammes.
+**NB** · Hold kablene unna hjulene. Drei hodet forsiktig omtrent 7° hver vei. Stopp hvis en kabel strammes.
 
 **RU** · Отведите провода от колёс. Осторожно поверните голову примерно на 7° в каждую сторону. Если провод натянулся, остановитесь.
 
@@ -2476,15 +2480,17 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 [PDF 104](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3D4.pdf#page=104)
 
-**EN** · Release the latches on A, B and C. Pull the motor plugs out of the EV3 and lay them to the sides.
+**EN** · The close-up hides the head. Release the latches on A, B and C. Pull the motor plugs out of the EV3 and lay them to the sides.
 
-**NB** · Trykk på låsetappene på A, B og C. Trekk motorpluggene ut av EV3 og legg dem til siden.
+**NB** · Nærbildet skjuler hodet. Trykk på låsetappene på A, B og C. Trekk motorpluggene ut av EV3 og legg dem til siden.
 
-**RU** · Нажмите на защёлки штекеров A, B и C. Выньте их из блока EV3 и отведите в стороны.
+**RU** · На крупном плане голова скрыта. Нажмите на защёлки штекеров A, B и C. Выньте их из блока EV3 и отведите в стороны.
 
-**DE** · Drücke die Laschen an A, B und C. Ziehe die Motorstecker aus dem EV3 und lege sie zur Seite.
+**DE** · Die Nahansicht blendet den Kopf aus. Drücke die Laschen an A, B und C. Ziehe die Motorstecker aus dem EV3 und lege sie zur Seite.
 
 ![EV3D4 · 158](steps/ev3d4-158.png)
+
+![EV3D4 · 158a](steps/ev3d4-158a.png)
 
 ## 159 / 161
 
@@ -2510,7 +2516,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **RU** · Если стоит аккумулятор, подключите зарядку под портами 1–4. После зарядки отключите её и установите EV3 по шагам 86, 87 и 124.
 
-**DE** · Beim Akku steckst du den Ladestecker unter den Anschlüssen 1 bis 4 ein. Ziehe es danach ab und folge den Schritten 86, 87 und 124.
+**DE** · Beim Akku steckst du den Ladestecker unter den Anschlüssen 1 bis 4 ein. Ziehe ihn danach ab und setze den EV3 wieder ein wie in den Schritten 86, 87 und 124.
 
 ![EV3D4 · 160](steps/ev3d4-160.png)
 
@@ -2522,7 +2528,7 @@ LEGO MINDSTORMS EV3 · 31313 · Vassilis Chryssanthakopoulos · [PDF](https://ww
 
 **NB** · Bruker du AA-batterier, åpner du lokket og bytter alle seks. Lukk lokket. Sett EV3 og kablene på igjen som i trinn 86, 87 og 124.
 
-**RU** · Если у вас батарейки AA, откройте крышку и замените все шесть. Закройте крышку. Верните блок и кабели на место по шагам 86, 87 и 124.
+**RU** · Если у вас батарейки AA, откройте крышку и замените все шесть. Закройте крышку. Верните EV3 и кабели на место по шагам 86, 87 и 124.
 
 **DE** · Für AA-Batterien öffnest du den Deckel und tauschst alle sechs aus. Schließe den Deckel. Setze den EV3 und die Kabel wie in den Schritten 86, 87 und 124 ein.
 
