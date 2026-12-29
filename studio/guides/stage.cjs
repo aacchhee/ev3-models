@@ -171,6 +171,9 @@ module.exports = function stage(dist) {
   const sets=Object.fromEntries(Object.entries(yaml.parse(get('lessons/sets.yml'))).map(([id,list])=>[id,list.split(' ')]));
   for (const [id,list] of Object.entries(sets))
     assert.ok(items.some(item=>item.profiles.some(p=>p.id===id)) && list.every(set=>Object.hasOwn(labels,'short-'+set)),id);
+  // A card without a checked parts list shows the set number of the original guide, and the set filter knows these two.
+  for (const {profiles} of items) for (const {id,kit} of profiles)
+    assert.ok(sets[id] || !/^\d+$/.test(kit) || ['31313','45544'].includes(String(kit)),'Add '+id+' to sets.yml');
   const versions=items.filter(item=>item.profiles.length>1).flatMap(item=>item.profiles.map(p=>p.id));
   for (const id of versions) assert.ok(translated(variants[id]?.name) && (!variants[id].about || translated(variants[id].about)),id);
   assert.equal(Object.keys(variants).length,versions.length);

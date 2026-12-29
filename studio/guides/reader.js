@@ -996,8 +996,9 @@ const filters=['kit','level','colour'].map(el);
 // Keep the precise part on each card and group it with the matching set's extras.
 const setFilter=kit=>kit.replace(/-colour$/, '-plus');
 const kitLabel=id=>sets[id]?.map(kit=>t('short-'+kit)).join(' / ');
-// Without a checked parts list, the set number of the original guide has to do.
+// Without a checked parts list, the set number of the original guide has to do, on the card and in the filter.
 const setOf=p=>kitLabel(p.id) || (/^\d+$/.test(p.kit) ? 'LEGO '+p.kit : '');
+const setsOf=p=>sets[p.id]?.map(setFilter) || {31313:['home'],45544:['core']}[p.kit] || [];
 // One card: the robot, how hard it is and which set it takes. The mark says how sure we are of the guide.
 function card(item,fitting) {
   const shown=fitting.guide || item.id, ready=hasPictures(shown);
@@ -1038,7 +1039,7 @@ function drawCards() {
       const specific=term.filter(w=>matches.some(words=>words.includes(w)));
       profiles=profiles.filter((p,i)=>specific.every(w=>matches[i].includes(w)));
     }
-    const fitting=profiles.filter(p=>(!set || sets[p.id]?.some(kit=>setFilter(kit)===set)) &&
+    const fitting=profiles.filter(p=>(!set || setsOf(p).includes(set)) &&
       (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.id)===colour))
       .sort((a,b)=>rank(b.id)-rank(a.id))[0];
     if (!fitting) continue;
