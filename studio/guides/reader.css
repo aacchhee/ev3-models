@@ -569,9 +569,10 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .closeUps .inventory:has(>:nth-child(10)){gap:.35rem .5rem}
 #drawings .closeUps .inventory:has(>:nth-child(10))>span{width:4rem;font-size:.86rem}
 #drawings .closeUps .inventory:has(>:nth-child(10)) img{height:2.4rem}
-/* Beside the drawing, three close-ups or more and long parts lists get a wider column, or they are too small to read. */
+/* A guide with three close-ups or a long parts list in a step gets a wider column beside the drawing, on every step.
+   Otherwise they are too small to read, and the drawing would change its size from step to step. */
 @media(min-height:30rem){
-  .side #workshop.shared:has(.closeUps>.many,.closeUps .inventory>:nth-child(10)){grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),40%,calc(32rem / var(--zoom)))}
+  .side #workshop.shared.crowded{grid-template-columns:minmax(0,1fr) clamp(calc(13.5rem / var(--zoom)),34%,calc(30rem / var(--zoom)))}
   .side .closeUps>.many [data-kind=detail]>.insets{min-height:max(100%,13rem)}
 }
 /* A phone held sideways: the drawing gets the height of the window, and the step buttons stay in
