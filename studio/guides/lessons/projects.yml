@@ -12,6 +12,21 @@ sources:
   balance: ["Robotsquare","https://robotsquare.com/2014/07/01/tutorial-ev3-self-balancing-robot/"]
 
 activities:
+  card-skip:
+    name: ["Skip a turn", "Stå over en tur", "Пропуск хода", "Eine Runde aussetzen"]
+    setup: ["Centre the chute and load two cards.", "Rett opp kortsjakten og legg i to kort.", "Выровняйте лоток и вложите две карты.", "Stelle die Rutsche gerade und lege zwei Karten ein."]
+    task: ["Hold the touch sensor through the first turn and pause. Release it as the chute turns back.", "Hold trykksensoren inne gjennom første dreining og pausen. Slipp den når kortsjakten dreier tilbake.", "Удерживайте датчик касания во время первого поворота и паузы. Отпустите его, когда лоток начнёт поворачиваться обратно.", "Halte den Berührungssensor bei der ersten Drehung und in der Pause gedrückt. Lass ihn los, wenn die Rutsche zurückschwenkt."]
+    check: ["Only the second player gets a card.", "Bare den andre spilleren får et kort.", "Карту получает только второй игрок.", "Nur der zweite Spieler bekommt eine Karte."]
+  card-light:
+    name: ["Light under a card", "Lys under et kort", "Свет под картой", "Licht unter einer Karte"]
+    setup: ["Try one light card and one dark card.", "Prøv ett lyst og ett mørkt kort.", "Возьмите одну светлую и одну тёмную карту.", "Probiere eine helle und eine dunkle Karte."]
+    task: ["Run the program twice with one card at a time. Note the first light reading on the screen.", "Kjør programmet to ganger med ett kort om gangen. Skriv ned den første lysverdien på skjermen.", "Запустите программу дважды, с одной картой за раз. Запишите первое показание датчика на экране.", "Starte das Programm zweimal mit je einer Karte. Notiere den ersten Lichtwert auf dem Display."]
+    check: ["Which card reflects more light?", "Hvilket kort reflekterer mest lys?", "Какая карта отражает больше света?", "Welche Karte reflektiert mehr Licht?"]
+  card-pair:
+    name: ["Deal to two players", "Del ut til to spillere", "Раздача двум игрокам", "Zwei Spieler bedienen"]
+    setup: ["Point the chute straight ahead. Put two cards on the tyres.", "Rett kortsjakten fremover. Legg to kort på dekkene.", "Направьте лоток прямо. Положите две карты на шины.", "Stelle die Rutsche gerade. Lege zwei Karten auf die Reifen."]
+    task: ["Press the centre button. Aim up to 8° each way and feed once on each side.", "Trykk på midtknappen. Drei opptil 8° hver vei og mat ut ett kort på hver side.", "Нажмите центральную кнопку. Поверните лоток на угол до 8° в каждую сторону и выдайте по карте.", "Drücke die mittlere Taste. Schwenke höchstens 8° zu jeder Seite und gib jeweils eine Karte aus."]
+    check: ["The chute stops in the middle. Both cable loops stay loose.", "Kortsjakten stopper i midten. Begge kabelbuene har slakk.", "Лоток остановился посередине. Обе петли кабелей остались свободными.", "Die Rutsche hält in der Mitte. Beide Kabelschlaufen bleiben locker."]
   initial:
     name: ["First letter","Forbokstaven","Первая буква","Der Anfangsbuchstabe"]
     setup: ["Mark a start and sketch the first letter of your name on paper.","Merk starten med tape og tegn forbokstaven din på papir.","Отметьте старт и нарисуйте первую букву своего имени.","Markiere den Start. Skizziere den ersten Buchstaben deines Namens."]
@@ -643,6 +658,12 @@ robots:
   - models: ["egg-decorator"]
     summary: ["A pen travels along a turning egg to draw repeating patterns.","En penn beveger seg langs et roterende egg og tegner mønstre.","Перо рисует повторяющиеся узоры на вращающемся яйце.","Ein Stift zeichnet wiederkehrende Muster auf ein rotierendes Ei."]
     projects: ["egg","spiral","cycle"]
+  - models: ["ev3ram-card-dispenser"]
+    summary: ["Turn the chute and deal two cards.", "Drei kortsjakten og del ut to kort.", "Поверните лоток и раздайте две карты.", "Schwenke die Rutsche und gib zwei Karten aus."]
+    projects: ["card-pair", "card-skip", "card-light"]
+    use:
+      - ["C turns the chute. D feeds the cards. Use 1 for colour and 2 for touch.", "C dreier kortsjakten. D mater ut kortene. Bruk 1 til farge og 2 til trykk.", "C поворачивает лоток. D подаёт карты. Подключите датчик цвета к 1 и касания к 2.", "C schwenkt die Rutsche. D gibt die Karten aus. Nimm 1 für Farbe und 2 für Berührung."]
+      - ["Centre the chute before each run. Turn it at most 8° each way to keep the leads clear.", "Rett opp kortsjakten før hver kjøring. Drei høyst 8° hver vei for å holde kablene fri.", "Перед запуском выровняйте лоток. Поворачивайте его не более чем на 8° в каждую сторону, чтобы не задеть кабели.", "Richte die Rutsche vor jedem Start mittig aus. Schwenke sie höchstens 8° zu jeder Seite, damit die Kabel frei bleiben."]
   - models: ["egg-decorator-core"]
     summary: ["Draw stripes, waves, zigzags or dots on an egg.", "Tegn striper, bølger, sikksakk eller prikker på et egg.", "Украсьте яйцо полосками, волнами, зигзагами или точками.", "Zeichne Streifen, Wellen, Zickzack oder Punkte auf ein Ei."]
     projects: ["egg","spiral","cycle"]

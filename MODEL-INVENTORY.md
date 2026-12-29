@@ -33,7 +33,7 @@ See the [step plan standard](STEP-PLANS.md), [guide rules](BUILDING-GUIDE-RULES.
 | [Endeavour](robots/endeavour) | Illustrated | [LDraw](cad/lessons/geometry/models/endeavour/model.ldr) |
 | [Enterprise](robots/enterprise) | Illustrated | [LDraw](cad/lessons/geometry/models/enterprise/assembly.ldr) |
 | [EV3 Candy Machine](robots/ev3ram-candy-machine) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-candy-machine/model.ldr) |
-| [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
+| [EV3 Card Dispenser](robots/ev3ram-card-dispenser) | Illustrated | [LDraw](cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr) |
 | [EV3 Card Shuffler](robots/ev3ram-card-shuffler) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-card-shuffler/model.ldr) |
 | [EV3 Clock 2.0](robots/ev3ram-clock-2) | Candidate | [LDraw](cad/licensed/geometry/models/ev3ram-clock-2/model.ldr) |
 | [EV3D4](robots/ev3d4) | Original guide only | [LDraw](cad/ev3d4/geometry/models/ev3d4/model.ldr) |

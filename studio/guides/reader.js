@@ -632,19 +632,21 @@ function showCredits(course) {
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course?.querySelector('[data-plate]');
   const shareAlike=info?.license==='https://creativecommons.org/licenses/by-sa/4.0/';
+  // Licensed adaptations supply copyright and translated changes in their own credits.
+  const legoDesigner=info?.designer && info.license!=='https://creativecommons.org/licenses/by-nc-sa/4.0/';
   let credit;
   if (!course) credit=selected.author || selected.group;
   else if (shareAlike) credit=info.credit[locale];
-  else if (info?.designer) credit=info.designer+' · LEGO · '+t('redrawnGuide');
+  else if (legoDesigner) credit=info.designer+' · LEGO · '+t('redrawnGuide');
   else if (info?.own && !info.license) credit=t('ownCredit');
   else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
 
   // Copyright ends the original byline. Changes to the guide stay outside the link.
   let byline=credit;
   if (shareAlike) byline=credit.split('. ')[0];
-  else if (info?.designer) byline=info.designer+' · LEGO';
+  else if (legoDesigner) byline=info.designer+' · LEGO';
   else if (credit.includes('©')) byline=credit.match(/^.*?©[^·]+/u)[0].trimEnd();
-  else if (selected.kind==='video') byline=credit.split('. ')[0];
+  else if (info?.designer || selected.kind==='video') byline=credit.split('. ')[0];
   el('creditText').textContent=link.hidden ? credit : '';
   link.textContent=link.hidden ? '' : byline;
   link.title=t(selected.kind==='model' ? 'model' : 'originalVersion');

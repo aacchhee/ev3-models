@@ -1,7 +1,13 @@
 """A finite offline challenge for each additional build."""
 
-from builders import EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
+from builders import CardDispenser, EggDecorator, EggDecoratorCore, FormulaEV3, LavaR3x, Sk3tchBot, Snatch3r
 from robot import brick_lesson
+
+
+@brick_lesson(robot=CardDispenser)
+def deal(r):
+    if r.button(2):
+        r.deal_pair()
 
 
 @brick_lesson(robot=EggDecoratorCore)
@@ -69,6 +75,8 @@ def walk(r):
 
 
 def cases(demo):
+    yield "ev3ram-card-dispenser", demo(deal, "https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-card-dispenser/",
+                                       "Feed two cards and centre the chute", buttons=(2,))
     book = "https://robotsquare.com/books/ev3discovery/"
     yield "egg-decorator-core", demo(three_dots, "https://www.youtube.com/watch?v=1yc62Ku6-4I",
                                       "Draw three dots one eighth of a turn apart", buttons=(2,))

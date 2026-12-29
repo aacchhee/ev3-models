@@ -6,6 +6,29 @@ from robot import Robot, _PORTS, brick_method, command
 from robotsquare import Rac3r
 
 
+DISPENSER_PORTS = {"base": "C", "rollers": "D", "card": "1", "skip": "2"}
+
+
+class CardDispenser(Mechanism):
+    """Centre the chute by hand before the first deal."""
+
+    @command
+    def feed_card(self):
+        self.motor(DISPENSER_PORTS["rollers"], degrees=245, speed=-10)
+
+    @command
+    def deal_pair(self, spread=8):
+        """Move out and back to the same home position with each pair."""
+        angle = travel(spread, 8)
+        turning = DISPENSER_PORTS["base"]
+        for side in (-5, 5):
+            self.motor(turning, degrees=angle, speed=side)
+            self.wait(.3)
+            self.feed_card()
+            self.motor(turning, degrees=angle, speed=-side)
+            self.wait(.3)
+
+
 CORE_PORTS = {"egg": "A", "pen": "B", "arm": "C"}
 
 
@@ -151,6 +174,10 @@ class LavaR3x(Mechanism):
 
 
 BUILDERS = {
+    "ev3ram-card-dispenser": Model(31313, "EV3 Card Dispenser", CardDispenser,
+                                    "ev3ram-card-dispenser",
+                                    {"C": "large", "D": "large", "1": "color", "2": "touch"},
+                                    roles=DISPENSER_PORTS),
     "egg-decorator-core": Model(45544, "Egg Decorator Core", EggDecoratorCore,
                                 "egg-decorator-core", {"A": "large", "B": "medium", "C": "large"},
                                 roles=CORE_PORTS),

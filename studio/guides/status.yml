@@ -85,3 +85,7 @@ incomplete:
   colour: white
   text: ["We have a program and only short notes for this robot. Build it from the original guide.", "Vi har et program og bare korte notater til denne roboten. Bygg den etter originalveiledningen.", "Для этого робота у нас есть программа и только короткие подсказки. Собирайте по оригинальной инструкции.", "Für diesen Roboter haben wir ein Programm und nur kurze Hinweise. Baue ihn nach der Originalanleitung."]
   models: [balanc3r, balanc3r-remote, dinor3x, domabot, egg-decorator, el3ctric-guitar, ev3d4, ev3meg, ev3rstorm, explor3r, explor3r-remote, gripp3r, kraz3, mr-b3am, r3ptar, sh3ll-game, spik3r, wack3m]
+dispenser-drawings:
+  colour: red
+  text: ["We redrew the dispenser and raised the colour sensor to make room for its plug. Nobody has built this version from these steps yet.", "Vi tegnet kortutdeleren på nytt og hevet fargesensoren for å få plass til pluggen. Ingen har bygd denne versjonen etter disse trinnene ennå.", "Мы перерисовали раздатчик карт и подняли датчик цвета, чтобы поместился штекер. По этим шагам эту версию ещё не собирали.", "Wir haben den Kartengeber neu gezeichnet und den Farbsensor höher gesetzt, damit der Stecker Platz hat. Noch hat niemand diese Version nach diesen Schritten gebaut."]
+  models: [ev3ram-card-dispenser]
