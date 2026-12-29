@@ -2,7 +2,7 @@
 
 [EV3 Robots and More](https://ev3robotsandmore-en.jimdofree.com/ev3-projects/lego-mindstorms-ev3-clock-2-0/) · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [LDraw](../../../../../ldraw/AUTHORS.md)
 
-Design by EV3 Robots and More. Redrawn by Brick Studio. Bracket moved one hole left, longer pins and four feet added. CC BY-NC-SA 4.0. LDraw.org (CC BY 2.0, 4.0).
+Design © 2017 EV3 Robots and More. Redrawn by Brick Studio with the bracket one hole further left, longer pins and four feet. [Credits and changes](CREDITS.md).
 
 The files listed in [SOURCES.md](SOURCES.md) describe the original draft. The current build uses the numbered placements in model.ldr and the assembly order, camera directions and cable paths in plan.json. A single motor or switch can have two moving pieces in the geometry. The two plugs belong to one cable.
 

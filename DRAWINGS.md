@@ -12,6 +12,7 @@ This grant covers our original contributions only. A drawing credit does not tra
 | --- | --- |
 | Original Brick Studio drawings | CC BY-SA 4.0, title, illustrator, source link and change history |
 | [EV3Lessons adaptations](studio/guides/lessons/README.md), including the standard-parts SuGO adaptation | Original designer and source, changes, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
+| EV3 Robots and More adaptations, [EV3 Candy Machine](cad/licensed/geometry/models/ev3ram-candy-machine/CREDITS.md) and [EV3 Clock 2.0](cad/licensed/geometry/models/ev3ram-clock-2/CREDITS.md) | © 2017 EV3 Robots and More, source and changes. Design, CAD, drawings and captions are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 | [TRACK3R chassis](cad/lessons/geometry/models/track3r/CREDITS.md) | Philippe Hurbain, source and CC BY 2.0 |
 | [LDraw parts](ldraw/AUTHORS.md) | Contributor credits and applicable CC BY 2.0 or 4.0 terms |
 | External manuals and other third-party sources | Their own terms. A link grants no additional rights. |

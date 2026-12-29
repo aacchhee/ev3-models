@@ -635,14 +635,14 @@ function showCredits(course) {
   let credit;
   if (!course) credit=selected.author || selected.group;
   else if (shareAlike) credit=info.credit[locale];
-  else if (info?.designer) credit=info.designer+' · LEGO · '+t('redrawnGuide');
+  else if (info?.designer && !info.license) credit=info.designer+' · LEGO · '+t('redrawnGuide');
   else if (info?.own && !info.license) credit=t('ownCredit');
   else credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
 
   // Copyright ends the original byline. Changes to the guide stay outside the link.
   let byline=credit;
   if (shareAlike) byline=credit.split('. ')[0];
-  else if (info?.designer) byline=info.designer+' · LEGO';
+  else if (info?.designer && !info.license) byline=info.designer+' · LEGO';
   else if (credit.includes('©')) byline=credit.match(/^.*?©[^·]+/u)[0].trimEnd();
   else if (selected.kind==='video') byline=credit.split('. ')[0];
   el('creditText').textContent=link.hidden ? credit : '';

@@ -200,6 +200,10 @@ def documents():
                              "[patterns.py](patterns.py) · [PATTERNS.md](PATTERNS.md)", ""]
                 yield folder / "BUILD.md", illustrated_steps(name, catalogue[key], data) + files
                 page[4:4] = ["[Illustrated building instructions · EN / NB / RU / DE](BUILD.md)", ""]
+                if model and "/by-nc-sa/" in data.get("license", "") and (credits := (ROOT / model).with_name("CREDITS.md")).is_file():
+                    page += [f"Design, CAD, drawings and captions · {data['designer']} · [CC BY-NC-SA 4.0]({data['license']}) · "
+                             f"[Credits and changes](../../{credits.relative_to(ROOT)})", "",
+                             "This is the designer's licence. The GPL of this repository covers only the programs.", ""]
             page += ["[Step descriptions and parts](guide/model.json)", ""]
             if (folder / "guide/cover.webp").exists():
                 page += ["![Model](guide/cover.webp)", ""]
