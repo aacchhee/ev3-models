@@ -502,6 +502,8 @@ html:not(.side) #workshop>#references{order:6}
 #why{position:absolute;z-index:3;inset:100% auto auto 0;width:min(100%,26rem);margin:0;padding:.6rem .75rem;
   border:1px solid #cbd4e3;border-radius:.65rem;background:white;box-shadow:0 .3rem 1rem #19284626;font-size:.9rem}
 #sure:not([open]) #why{display:none}
+/* On a phone the name leaves little width. The explanation of the mark takes enough for whole words. */
+.narrow-guide #why{min-width:min(90vw,20rem)}
 #modelDirectory{display:inline-flex;align-items:center;gap:.3rem;vertical-align:bottom}
 #modelDirectory svg{flex:none}
 #feedback{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .55rem;margin-top:.9rem;padding:.65rem .8rem;border-radius:.85rem;background:#e6f5f0}
