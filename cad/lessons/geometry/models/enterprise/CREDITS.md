@@ -61,7 +61,7 @@ maps the printed steps to the new instructions.
 | Printed | New | Change |
 |---|---|---|
 | 1–3 | 1–11, 17 | Join the motors and large frame upside down. Separate both red pin pairs and their blue axle pins. Isolate the four hidden frame openings above the sections. Build the rear beam and left upright on the table. |
-| 4–6 | 12–16, 19–30 | Prepare the left brace before fitting the upright and EV3. Support the EV3 until step 20. Build each side brace separately, feeding each long blue pin to its collar before adding the bent beam. Show the four simultaneous connections and the second upright. |
+| 4–6 | 12–16, 19–30 | Prepare the left bent support before fitting the upright and EV3. Support the EV3 until step 20. Build each bent support separately, feeding each long blue pin to its collar before adding the bent beam. Show the four simultaneous connections and the second upright. |
 | 7–8, 10–12 | 31–46 | Make both red pivots before adding the rollers. Show the short axle in the round hole of 32013, its free cross socket and the long connector. Fit each bare rim, stopped axle and bush to its L-beam before joining it to the upright and long connector. |
 | 9, 16–17 | 47–56 | Install the small front frame first, then each rail and its bracket while the drive wheels are out of the way. |
 | 13–15 | 57–66 | Fit one complete drive wheel at a time. Show the axle depth, which rim face goes out and where the bushes stop. |

@@ -185,7 +185,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/bend-left.png" alt="1× 32009" width="106">
 
 1. Drehe den Balken um.
-2. Drücke den Winkelbalken von links auf beide Stifte.
+2. Drücke den gebogenen Balken von links auf beide Stifte.
 3. Lass das Endloch frei.
 
 ![Schritt 15](../../studio/guides/lessons/cad/enterprise-15.png)
@@ -194,7 +194,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/brace-pins-left.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Drehe die Stütze um.
+1. Drehe die gebogene Stütze um.
 2. Stecke das blaue Kreuzende oben ein und einen schwarzen Stift zwei Löcher tiefer.
 3. Lege diese Stütze für Schritt 20 bereit.
 
@@ -224,7 +224,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/mount-brick.png" alt="1× 95646" width="106">
 
-1. Setze von oben den Akku oder sechs AA-Zellen mit Deckel ein.
+1. Setze von oben den Akku oder sechs AA-Batterien mit Deckel ein.
 2. Lass den EV3 bis Ende von Schritt 20 mit Display oben halten.
 3. Schiebe ihn von rechts auf beide Stifte, Anschlüsse 1–4 nach vorn.
 
@@ -232,7 +232,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 20
 
-1. Richte die Stütze aus 16 an je zwei Löchern an EV3 und Motor aus.
+1. Richte die gebogene Stütze aus 16 an je zwei Löchern an EV3 und Motor aus.
 2. Drücke alle vier von links gleichzeitig hinein.
 3. Lass den EV3 los, wenn alle vier Stifte sitzen.
 
@@ -307,7 +307,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/bend-right.png" alt="1× 32009" width="106">
 
 1. Drehe den Balken um.
-2. Drücke den Winkelbalken von rechts auf beide Stifte.
+2. Drücke den gebogenen Balken von rechts auf beide Stifte.
 3. Lass das Endloch frei.
 
 ![Schritt 28](../../studio/guides/lessons/cad/enterprise-28.png)
@@ -316,7 +316,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/brace-pins-right.png" alt="1× 43093, 1× 2780" width="212">
 
-1. Drehe die Stütze um.
+1. Drehe die gebogene Stütze um.
 2. Stecke das blaue Kreuzende oben ein und einen schwarzen Stift zwei Löcher tiefer.
 3. Lege diese Stütze für Schritt 30 bereit.
 
@@ -654,7 +654,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/cap-right.png" alt="1× 32123a" width="106">
 
-1. Setze eine gelbe Halbbuchse in die Vertiefung.
+1. Setze eine gelbe Halbbuchse in die tiefe Öffnung.
 2. Lass etwas Spiel, damit das Rad nicht schleift.
 
 ![Schritt 61](../../studio/guides/lessons/cad/enterprise-61-d1.png)
@@ -702,7 +702,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/cap-left.png" alt="1× 32123a" width="106">
 
-1. Setze eine gelbe Halbbuchse in die Vertiefung.
+1. Setze eine gelbe Halbbuchse in die tiefe Öffnung.
 2. Lass etwas Spiel, damit das Rad nicht schleift.
 
 ![Schritt 66](../../studio/guides/lessons/cad/enterprise-66-d1.png)
@@ -727,7 +727,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 <img src="trays/drive-right.png" alt="1× 25 cm" width="106">
 
-1. Kreuze die Kabel hinter dem Stein.
+1. Kreuze die Kabel hinter dem EV3.
 2. Verbinde den rechten Motor mit C, beide Stecker von hinten.
 3. Lege beide Kabel in Schlaufen fern von Rollen und Rädern.
 
@@ -919,7 +919,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 1. Ohne Berührungssensor → Infrarot 90, Farbe 95 oder Abschluss 101.
 2. Bei zwei Farbsensoren baue den Berührungssensor nur bis Schritt 88.
-3. Stecke zwei Stifte in den kurzen Arm, einen ins Eckloch.
+3. Stecke zwei Stifte in den kurzen Schenkel, einen ins Eckloch.
 
 ![Schritt 85](../../studio/guides/lessons/cad/enterprise-85.png)
 
@@ -973,7 +973,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 <img src="trays/range-block.png" alt="1× 32140, 2× 2780" width="212">
 
 1. Ohne Infrarotsensor → Farbe 95 oder Abschluss 101.
-2. Stecke zwei Stifte in den kurzen Arm, einen ins Eckloch.
+2. Stecke zwei Stifte in den kurzen Schenkel, einen ins Eckloch.
 
 ![Schritt 90](../../studio/guides/lessons/cad/enterprise-90.png)
 
@@ -1180,9 +1180,9 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 110
 
-1. Nimm die alten AA-Zellen heraus (nach Akkueinbau → 112).
+1. Nimm die alten AA-Batterien heraus (nach Akkueinbau → 112).
 2. Setze den Akku von oben statt des Deckels ein.
-3. Oder setze sechs neue AA-Zellen von oben nach + und − ein.
+3. Oder setze sechs neue AA-Batterien von oben nach + und − ein.
 
 ![Schritt 110](../../studio/guides/lessons/cad/enterprise-110.png)
 
@@ -1225,7 +1225,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 115
 
-1. Setze die Stütze samt Infrarotsensor, falls vorhanden, von links an.
+1. Setze die gebogene Stütze samt Infrarotsensor, falls vorhanden, von links an.
 2. Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.
 3. Prüfe, ob sich die linke Rolle frei dreht.
 
@@ -1233,7 +1233,7 @@ Der optionale Gyrosensor (99380) stammt aus Set 45544. Die Schritte zeigen die e
 
 ### Schritt 116
 
-1. Setze die Stütze samt Berührungssensor, falls vorhanden, von rechts an.
+1. Setze die gebogene Stütze samt Berührungssensor, falls vorhanden, von rechts an.
 2. Drücke gleichzeitig zwei Stifte in den EV3 und zwei in den Motor.
 3. Prüfe, ob sich die rechte Rolle frei dreht.
 
