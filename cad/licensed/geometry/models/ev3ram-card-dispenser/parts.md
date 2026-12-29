@@ -1,15 +1,15 @@
-# EV3 Card Dispenser · 317 installed items
+# EV3 Card Dispenser · 316 installed items
 
 [LEGO 31313 inventory, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47). Count by physical unit. The colour code records the CAD appearance. Factory-assembled motors and sensors are single items regardless of casing colour. The element column gives the stock reference.
 
-313 rigid pieces and four leads. The original inventory counts 318 items, including 89 black pins (2780). The adapted build uses 88 of those pins. Keep the shaft hole clear throughout. See [the source comparison](SOURCES.md). The original LXF supplies cable lengths. Its flexible cable paths are absent from the MPD.
+312 rigid pieces and four leads. The original inventory counts 318 items, including 89 black pins (2780). The adapted build leaves out the centre pin and uses a black pin at the raised colour sensor instead. Keep the shaft hole clear throughout. See [the source comparison](SOURCES.md). The original LXF supplies cable lengths. Its flexible cable paths are absent from the MPD.
 
 | Design | CAD colour | Element | Need | 31313 | Extra |
 |---|---|---:|---:|---:|---:|
 | 11145 | Black (0) | 6024581 | 2 | 4 | 0 |
 | 11146 | Black (0) | 6024583 | 1 | 2 | 0 |
 | 11147 | Black (0) | 6024585 | 1 | 1 | 0 |
-| 2780 | Black (0) | 4121715 | 88 | 95 | 0 |
+| 2780 | Black (0) | 4121715 | 89 | 95 | 0 |
 | 32013 | Red (4) | 4254606 | 3 | 4 | 0 |
 | 32034 | Red (4) | 4234429 | 2 | 6 | 0 |
 | 32054 | Red (4) | 4140806 | 4 | 10 | 0 |
@@ -32,13 +32,12 @@
 | 41669 | Red (4) | 4185661 | 2 | 6 | 0 |
 | 41669 | White (15) | 4173941 | 4 | 4 | 0 |
 | 42003 | Red (4) | 4175442 | 6 | 14 | 0 |
-| 43093 | Blue (1) | 4206482 | 28 | 28 | 0 |
+| 43093 | Blue (1) | 4206482 | 27 | 28 | 0 |
 | 44309 | Black (0) | 4184286 | 2 | 4 | 0 |
-| 4519 | Light grey (71) | 4211815 | 4 | 22 | 0 |
+| 4519 | Light grey (71) | 4211815 | 5 | 22 | 0 |
 | 48989 | Light grey (71) | 4225033 | 4 | 12 | 0 |
 | 55013 | Dark grey (72) | 4499858 | 1 | 6 | 0 |
 | 56145 | Black (0) | 4299389 | 2 | 4 | 0 |
-| 60483 | Black (0) | 6006140 | 1 | 10 | 0 |
 | 60484 | Black (0) | 4552347 | 2 | 4 | 0 |
 | 61070 | White (15) | 6015596 | 1 | 1 | 0 |
 | 61071 | White (15) | 6015597 | 1 | 1 | 0 |
@@ -50,7 +49,7 @@
 | 64681 | White (15) | 4558802 | 2 | 3 | 0 |
 | 64683 | White (15) | 4547581 | 2 | 3 | 0 |
 | 6536 | Red (4) | 4188298 | 4 | 8 | 0 |
-| 6558 | Blue (1) | 4514553 | 37 | 38 | 0 |
+| 6558 | Blue (1) | 4514553 | 36 | 38 | 0 |
 | 6575 | Black (0) | 4143187 | 2 | 2 | 0 |
 | 6587 | Dark tan (28) | 6031821 | 2 | 4 | 0 |
 | 6590 | Red (4) | 4227155 | 1 | 9 | 0 |

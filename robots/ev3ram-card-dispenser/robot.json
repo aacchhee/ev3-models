@@ -1,5 +1,9 @@
 {
   "name": "EV3 Card Dispenser",
-  "guide": "candidate",
-  "model": "cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/licensed/geometry/models/ev3ram-card-dispenser/model.ldr",
+  "api": [
+    "ev3ram-card-dispenser"
+  ],
+  "boxedGuide": true
 }
