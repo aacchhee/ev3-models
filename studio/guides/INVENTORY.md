@@ -18,6 +18,7 @@
 | [DroidBot Jr](../../robots/droidbot-jr) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) | `droidbot-jr` |
 | [East3r Bunny](../../robots/east3r-bunny) | [Ahmad Sahar](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) | `east3r-bunny` |
 | [Egg Decorator](../../robots/egg-decorator) | [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) | `egg-decorator` |
+| [Egg Decorator Core](../../robots/egg-decorator-core) | [Filipp Sudanov](https://www.youtube.com/watch?v=1yc62Ku6-4I) | `egg-decorator-core` |
 | [EL3CTRIC GUITAR](../../robots/el3ctric-guitar) | [Daniele Benedettelli](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · [YouTube](https://www.youtube.com/watch?v=lEtl3NJTLMQ) | `el3ctric-guitar` |
 | [Endeavour](../../robots/endeavour) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) | `endeavour` |
 | [Enterprise](../../robots/enterprise) | [Seshan brothers](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | `enterprise`, `enterprise-range`, `enterprise-dual` |
