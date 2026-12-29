@@ -1739,10 +1739,10 @@
   },
   {
    "text": [
-    "Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.",
-    "Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, åpen ende først.",
-    "Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт открытым концом.",
-    "Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem offenen Ende auf."
+    "Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.",
+    "Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, bred ende først.",
+    "Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт широким концом.",
+    "Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem breiten Ende auf."
    ],
    "pages": [
     67,
@@ -1755,7 +1755,8 @@
    },
    "pictures": [
     "steps/mr-b3am-92.png",
-    "steps/mr-b3am-92a.png"
+    "steps/mr-b3am-92a.png",
+    "steps/mr-b3am-92b.png"
    ]
   },
   {
@@ -1792,7 +1793,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/mr-b3am-94.png"
+    "steps/mr-b3am-94.png",
+    "steps/mr-b3am-94a.png"
    ]
   },
   {
@@ -1871,10 +1873,10 @@
   },
   {
    "text": [
-    "Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.",
-    "Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, åpen ende først.",
-    "Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт открытым концом.",
-    "Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem offenen Ende auf."
+    "Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.",
+    "Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, bred ende først.",
+    "Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт широким концом.",
+    "Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem breiten Ende auf."
    ],
    "pages": [
     72,
@@ -1887,7 +1889,8 @@
    },
    "pictures": [
     "steps/mr-b3am-99.png",
-    "steps/mr-b3am-99a.png"
+    "steps/mr-b3am-99a.png",
+    "steps/mr-b3am-99b.png"
    ]
   },
   {
@@ -1924,7 +1927,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/mr-b3am-101.png"
+    "steps/mr-b3am-101.png",
+    "steps/mr-b3am-101a.png"
    ]
   },
   {
@@ -2112,7 +2116,8 @@
     "3706-0": 1
    },
    "pictures": [
-    "steps/mr-b3am-111.png"
+    "steps/mr-b3am-111.png",
+    "steps/mr-b3am-111a.png"
    ]
   },
   {
@@ -2204,7 +2209,8 @@
    ],
    "parts": {},
    "pictures": [
-    "steps/mr-b3am-116.png"
+    "steps/mr-b3am-116.png",
+    "steps/mr-b3am-116a.png"
    ]
   },
   {

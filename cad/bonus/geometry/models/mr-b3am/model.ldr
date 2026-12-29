@@ -459,7 +459,7 @@
 1 71 -100 -140 -80 0 0 -1 0 1 0 1 0 0 4519.dat
 1 19 -50 -140 -100 -1 0 0 0 1 0 0 0 -1 99008.dat
 0 STEP
-0 // 92 | PDF 67-67 | Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.
+0 // 92 | PDF 67-67 | Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.
 1 0 -100 -140 -80 0 0 1 -1 0 0 0 -1 0 32140.dat
 1 0 -40 -140 -70 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 -40 -160 -70 0 0 -1 0 1 0 1 0 0 2780.dat
@@ -487,7 +487,7 @@
 1 71 -100 -140 80 0 0 -1 0 1 0 1 0 0 4519.dat
 1 19 -50 -140 100 -1 0 0 0 1 0 0 0 -1 99008.dat
 0 STEP
-0 // 99 | PDF 72-72 | Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.
+0 // 99 | PDF 72-72 | Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.
 1 0 -100 -140 80 0 0 1 -1 0 0 0 -1 0 32140.dat
 1 0 -40 -140 70 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 -40 -160 70 0 0 -1 0 1 0 1 0 0 2780.dat

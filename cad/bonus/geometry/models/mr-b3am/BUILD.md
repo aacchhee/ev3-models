@@ -1348,17 +1348,19 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 67](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=67) · 2 × `2780:0` · 1 × `32054:4` · 1 × `32140:0`
 
-**EN** · Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.
+**EN** · Fit two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.
 
-**NB** · Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, åpen ende først.
+**NB** · Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, bred ende først.
 
-**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт открытым концом.
+**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт широким концом.
 
-**DE** · Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem offenen Ende auf.
+**DE** · Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem breiten Ende auf.
 
 ![MR. B3AM (MR-B3AM) · 92](steps/mr-b3am-92.png)
 
 ![MR. B3AM (MR-B3AM) · 92a](steps/mr-b3am-92a.png)
+
+![MR. B3AM (MR-B3AM) · 92b](steps/mr-b3am-92b.png)
 
 ## 93 / 131
 
@@ -1387,6 +1389,8 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 **DE** · Schiebe den gebogenen Träger mit Loch 3, von unten gezählt, auf die beige Achse. Die Achse geht weiter durch das obere Kreuzloch des roten Blocks.
 
 ![MR. B3AM (MR-B3AM) · 94](steps/mr-b3am-94.png)
+
+![MR. B3AM (MR-B3AM) · 94a](steps/mr-b3am-94a.png)
 
 ## 95 / 131
 
@@ -1452,17 +1456,19 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 [PDF 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=72) · 2 × `2780:0` · 1 × `32054:4` · 1 × `32140:0`
 
-**EN** · Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, open end first.
+**EN** · Put two black pins in the short arm of the L beam. Fit the beam on the 3L axle, short arm up. Push the red pin onto the axle, wide end first.
 
-**NB** · Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, åpen ende først.
+**NB** · Sett to svarte pinner i den korte armen. Sett vinkelbjelken på 3L-akselen, kort arm opp. Trykk den røde pinnen på akselen, bred ende først.
 
-**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт открытым концом.
+**RU** · Вставьте два чёрных штифта в короткое плечо угловой балки. Наденьте её на ось 3L коротким плечом вверх, затем красный штифт широким концом.
 
-**DE** · Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem offenen Ende auf.
+**DE** · Setze zwei schwarze Stifte in den kurzen Arm. Stecke den Winkelträger auf die 3L-Achse, kurzer Arm oben. Stecke den roten Stift mit dem breiten Ende auf.
 
 ![MR. B3AM (MR-B3AM) · 99](steps/mr-b3am-99.png)
 
 ![MR. B3AM (MR-B3AM) · 99a](steps/mr-b3am-99a.png)
+
+![MR. B3AM (MR-B3AM) · 99b](steps/mr-b3am-99b.png)
 
 ## 100 / 131
 
@@ -1491,6 +1497,8 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 **DE** · Schiebe den gebogenen Träger mit Loch 3 von unten auf die beige Achse und dahinter das obere Kreuzloch des roten Blocks.
 
 ![MR. B3AM (MR-B3AM) · 101](steps/mr-b3am-101.png)
+
+![MR. B3AM (MR-B3AM) · 101a](steps/mr-b3am-101a.png)
 
 ## 102 / 131
 
@@ -1638,6 +1646,8 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 
 ![MR. B3AM (MR-B3AM) · 111](steps/mr-b3am-111.png)
 
+![MR. B3AM (MR-B3AM) · 111a](steps/mr-b3am-111a.png)
+
 ## 112 / 131
 
 [PDF 81](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=81) · 4 × `2780:0` · 1 × `32184:4`
@@ -1707,6 +1717,8 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth R. Madsen · [PDF](https://www.lego.com/
 **DE** · Drehe den Fuß um und schiebe ihn von unten an den Sockel. Die drei freien blauen Stifte gehen in die runden Löcher der drei roten Blöcke.
 
 ![MR. B3AM (MR-B3AM) · 116](steps/mr-b3am-116.png)
+
+![MR. B3AM (MR-B3AM) · 116a](steps/mr-b3am-116a.png)
 
 ## 117 / 131
 
