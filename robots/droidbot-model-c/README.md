@@ -18,6 +18,10 @@ Source · [Sanjay and Arvind Seshan / FLL Tutorials](https://flltutorials.com/en
 
 [Report a problem](https://github.com/aacchhee/ev3-models/issues/new?title=%5Bdroidbot-model-c%5D%20&body=https://github.com/aacchhee/ev3-models/tree/main/robots/droidbot-model-c)
 
+Design, CAD, drawings and captions · Sanjay and Arvind Seshan / FLL Tutorials · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) · [Credits and changes](../../cad/licensed/geometry/models/droidbot-model-c/CREDITS.md)
+
+This is the designer's licence. The GPL of this repository covers only the programs.
+
 [Step descriptions and parts](guide/model.json)
 
 ![Model](guide/cover.webp)
