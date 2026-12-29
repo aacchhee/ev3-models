@@ -20,7 +20,18 @@ if __name__ == '__main__':
     fork_views.HERE = service_views.HERE = HERE
     original = fork_views.lift
     fork_views.lift = equal_gears
-    if '--service' in sys.argv:
+    if '--plates' in sys.argv:
+        # Centre both marks over the part, clear of the reader's detail numbers.
+        # These settings apply only in this Core drawing process.
+        drawings = service_views.drawings
+        def centred(sign):
+            lines, ink = sign
+            return [[(x + 165, y - 9) for x, y in line] for line in lines], ink
+        drawings.TICK, drawings.CROSS = map(centred, (drawings.TICK, drawings.CROSS))
+        sys.argv.remove('--plates')
+        sys.argv.insert(1, HERE.name)
+        drawings.main()
+    elif '--service' in sys.argv:
         sys.argv.remove('--service')
         service_views.main()
     else:

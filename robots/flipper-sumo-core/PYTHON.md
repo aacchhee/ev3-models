@@ -4,9 +4,22 @@ Use the Core version with the fork down. Put it on a dark mat with a broad, brig
 
 ## Try it in Brick Studio
 
-Open Python, replace the example with the lesson below and switch to Blocks. Select Simulate. Set reflected light to 20 and distance to 800 mm. Press the centre button within five seconds. Set the distance to 200 mm, then to 50 mm. The robot should turn, approach, lift and lower. Try again with light at 60. It should reverse and turn away even if something is close.
+Open Python, replace the example with the lesson below and switch to Blocks. If the virtual brick panel is closed, select **Simulate** once to open it and let the run finish.
 
-The program reads both sensors before each short move. It stops after one lift, one retreat, a reading below 30 mm, or 15 moves. Without a button press it times out with the motors still. Use the Home Set 31313 version for remote control.
+Choose a preview length of 30 seconds. **Before each run**, set the brick button, reflection on port 3 and distance on port 4. Then select **Simulate** and let the program stop by itself. The preview uses the values it had at the start. Try each row as a separate run.
+
+| Brick button | Reflection on 3 | Distance on 4 | What to watch for |
+|---|---:|---:|---|
+| Center | 20% | 800 mm | The wheels turn in opposite directions 15 times. |
+| Center | 20% | 200 mm | Both wheels drive forward in 15 short moves. |
+| Center | 20% | 50 mm | Motor A lifts the fork once and lowers it. |
+| Center | 60% | 50 mm | The bright edge takes priority. The robot backs up and turns away. |
+| Center | 20% | 29 mm | The object is too close. The motors stay still. |
+| None | 20% | 800 mm | The robot waits five seconds without moving. |
+
+## On the mat
+
+Press the centre button within five seconds of starting the program. The program reads both sensors before each short move. It stops after one lift, one retreat, a reading below 30 mm, or 15 moves. Without a button press it times out with the motors still. Use the Home Set 31313 version for remote control.
 
 The wheels are 56 mm across and 136 mm apart. A 35° move covers about 17 mm. Reversing 70° covers about 34 mm. A 36° spin of each wheel turns the chassis about 15°, and 364° turns it about 150°. These estimates assume no slip. The colour sensor is higher than on the Home build. Check that your mat reads below 60 and its border at least 60 before driving. Adjust the threshold to suit the surface.
 

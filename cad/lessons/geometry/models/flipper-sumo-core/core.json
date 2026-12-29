@@ -1510,8 +1510,8 @@
           "La 40 mm stikke ut."
         ],
         [
-          "Снаружр вставьте ось 7L в центр левой красной ступрцы.",
-          "Снаружр оставьте 40 мм."
+          "Снаружи вставьте ось 7L в центр левой красной ступицы.",
+          "Снаружи оставьте 40 мм."
         ],
         [
           "Schiebe eine 7L-Achse von außen in die Mitte der linken roten Nabe.",
@@ -1852,8 +1852,8 @@
           "La 40 mm stikke ut."
         ],
         [
-          "Снаружр вставьте ось 7L в центр правой красной ступрцы.",
-          "Снаружр оставьте 40 мм."
+          "Снаружи вставьте ось 7L в центр правой красной ступицы.",
+          "Снаружи оставьте 40 мм."
         ],
         [
           "Schiebe eine 7L-Achse von außen in die Mitte der rechten roten Nabe.",
@@ -2511,6 +2511,106 @@
         ]
       ],
       "optional": 1
+    },
+    "reseat-brick": {
+      "id": "reseat-brick",
+      "sourceStep": "check",
+      "refs": [],
+      "eye": [
+        0.65,
+        0.27,
+        1
+      ],
+      "text": [
+        [
+          "Keep the cables clear of all six pins.",
+          "Lower the pins into the holes with the numbered ports facing the fork.",
+          "Press the chassis and EV3 together."
+        ],
+        [
+          "Hold kablene unna alle seks tappene.",
+          "Senk tappene i hullene med de nummererte portene mot gaffelen.",
+          "Trykk understellet og EV3 sammen."
+        ],
+        [
+          "Отведите кабели от всех шести штифтов.",
+          "Опустите штифты в отверстия, направив порты с цифрами к вилке.",
+          "Прижмите шасси к EV3."
+        ],
+        [
+          "Haltet die Kabel von allen sechs Stiften fern.",
+          "Senkt die Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.",
+          "Drückt Fahrgestell und EV3 zusammen."
+        ]
+      ],
+      "optional": 1
     }
+  },
+  "finish": {
+    "id": "restore-leads",
+    "sourceStep": "check",
+    "refs": [],
+    "eye": [
+      0.88,
+      -1.12,
+      1
+    ],
+    "text": [
+      [
+        "Stand the robot on its wheels.",
+        "Refit only loose plugs, latches up. A–C go in from the back, 3 from the front.",
+        "Check all five cables against step 101."
+      ],
+      [
+        "Sett roboten på hjulene.",
+        "Sett inn bare løse plugger med låsetappen opp. A–C bakfra, 3 forfra.",
+        "Sjekk alle fem kablene mot trinn 101."
+      ],
+      [
+        "Поставьте робота на колёса.",
+        "Вставьте только снятые штекеры защёлкой вверх. A–C сзади, 3 спереди.",
+        "Сверьте все пять кабелей с шагом 101."
+      ],
+      [
+        "Stellt den Roboter auf die Räder.",
+        "Steckt nur lose Stecker mit der Lasche nach oben ein. A–C von hinten, 3 von vorn.",
+        "Vergleicht alle fünf Kabel mit Schritt 101."
+      ]
+    ],
+    "routes": [
+      "A",
+      "B",
+      "C",
+      "3",
+      "4"
+    ],
+    "tags": {
+      "A": [
+        -272,
+        -258,
+        -58
+      ],
+      "B": [
+        -331,
+        -253,
+        89
+      ],
+      "C": [
+        -320,
+        -260,
+        -5
+      ],
+      "3": [
+        203,
+        -157,
+        113
+      ],
+      "4": [
+        106,
+        -230,
+        -144
+      ]
+    },
+    "optional": 1
   }
 }

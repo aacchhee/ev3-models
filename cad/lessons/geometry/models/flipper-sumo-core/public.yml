@@ -318,7 +318,7 @@
         - plate: flipper-sumo-core-step-76
           tray: 44294-71:1
           hint: fromFront mirrored
-          text: ["From outside, slide a 7L axle into the centre of the red hub on the robot’s left.\nLeave 40 mm sticking out.", "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens venstre side.\nLa 40 mm stikke ut.", "Снаружр вставьте ось 7L в центр левой красной ступрцы.\nСнаружр оставьте 40 мм.", "Schiebe eine 7L-Achse von außen in die Mitte der linken roten Nabe.\nLass 40 mm herausragen."]
+          text: ["From outside, slide a 7L axle into the centre of the red hub on the robot’s left.\nLeave 40 mm sticking out.", "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens venstre side.\nLa 40 mm stikke ut.", "Снаружи вставьте ось 7L в центр левой красной ступицы.\nСнаружи оставьте 40 мм.", "Schiebe eine 7L-Achse von außen in die Mitte der linken roten Nabe.\nLass 40 mm herausragen."]
         - plate: flipper-sumo-core-step-77
           tray: 3713-71:2
           hint: fromFront
@@ -341,7 +341,7 @@
         - plate: flipper-sumo-core-step-82
           tray: 44294-71:1
           hint: fromFront mirrored
-          text: ["From outside, slide a 7L axle into the centre of the red hub on the robot’s right.\nLeave 40 mm sticking out.", "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens høyre side.\nLa 40 mm stikke ut.", "Снаружр вставьте ось 7L в центр правой красной ступрцы.\nСнаружр оставьте 40 мм.", "Schiebe eine 7L-Achse von außen in die Mitte der rechten roten Nabe.\nLass 40 mm herausragen."]
+          text: ["From outside, slide a 7L axle into the centre of the red hub on the robot’s right.\nLeave 40 mm sticking out.", "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens høyre side.\nLa 40 mm stikke ut.", "Снаружи вставьте ось 7L в центр правой красной ступицы.\nСнаружи оставьте 40 мм.", "Schiebe eine 7L-Achse von außen in die Mitte der rechten roten Nabe.\nLass 40 mm herausragen."]
         - plate: flipper-sumo-core-step-83
           tray: 3713-71:2
           hint: fromFront
@@ -457,4 +457,8 @@
         - plate: flipper-sumo-core-step-111
           hint: fromFront
           optional: 1
-          text: ["Keep cables clear. Lower all six pins into their holes, numbered ports towards the fork.\nPress together. Stand the robot upright.\nRefit loose plugs, latches up. A–C from behind, 3 from the front. Check 101.", "Hold kablene unna. Senk alle seks tappene i hullene, portene med tall mot gaffelen.\nTrykk delene sammen. Sett roboten på hjulene.\nSett inn løse plugger med låsetappen opp. A–C bakfra, 3 forfra. Sjekk mot 101.", "Уберите кабели в сторону. Опустите шесть штифтов в отверстия, порты с цифрами к вилке.\nСоедините до упора. Поставьте робота на колёса.\nПодключите снятые штекеры защёлкой вверх. A–C сзади, 3 спереди. Сверьтесь с шагом 101.", "Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.\nDrückt die Teile zusammen. Stellt den Roboter auf die Räder.\nStecke lose Stecker mit Lasche oben ein. A–C von hinten, 3 von vorn. Prüfe wie in 101."]
+          text: ["Keep the cables clear of all six pins.\nLower the pins into the holes with the numbered ports facing the fork.\nPress the chassis and EV3 together.", "Hold kablene unna alle seks tappene.\nSenk tappene i hullene med de nummererte portene mot gaffelen.\nTrykk understellet og EV3 sammen.", "Отведите кабели от всех шести штифтов.\nОпустите штифты в отверстия, направив порты с цифрами к вилке.\nПрижмите шасси к EV3.", "Haltet die Kabel von allen sechs Stiften fern.\nSenkt die Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.\nDrückt Fahrgestell und EV3 zusammen."]
+        - plate: flipper-sumo-core-step-112
+          hint: fromFront
+          optional: 1
+          text: ["Stand the robot on its wheels.\nRefit only loose plugs, latches up. A–C go in from the back, 3 from the front.\nCheck all five cables against step 101.", "Sett roboten på hjulene.\nSett inn bare løse plugger med låsetappen opp. A–C bakfra, 3 forfra.\nSjekk alle fem kablene mot trinn 101.", "Поставьте робота на колёса.\nВставьте только снятые штекеры защёлкой вверх. A–C сзади, 3 спереди.\nСверьте все пять кабелей с шагом 101.", "Stellt den Roboter auf die Räder.\nSteckt nur lose Stecker mit der Lasche nach oben ein. A–C von hinten, 3 von vorn.\nVergleicht alle fünf Kabel mit Schritt 101."]

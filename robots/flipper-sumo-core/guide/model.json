@@ -18,10 +18,10 @@
   "projects": [],
   "use": [
     [
-      "Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–111 with a helper. Leave cable 4 connected.",
-      "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–111 med en hjelper. La kabel 4 stå i.",
-      "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–111 вдвоём. Оставьте кабель 4 подключённым.",
-      "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–111 zu zweit. Lasst Kabel 4 angeschlossen."
+      "Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.",
+      "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.",
+      "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.",
+      "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."
     ],
     [
       "For remote control, build the Home Set 31313 version.",
@@ -47,10 +47,10 @@
     ]
   ],
   "power": [
-    "Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–111 with a helper. Leave cable 4 connected.",
-    "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–111 med en hjelper. La kabel 4 stå i.",
-    "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–111 вдвоём. Оставьте кабель 4 подключённым.",
-    "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–111 zu zweit. Lasst Kabel 4 angeschlossen."
+    "Use the rechargeable pack first. You can charge it in place. For 6 AA cells, follow steps 102–112 with a helper. Leave cable 4 connected.",
+    "Bruk helst batteripakken. Du kan lade den på plass. For 6 AA-batterier følger du trinn 102–112 med en hjelper. La kabel 4 stå i.",
+    "Лучше взять аккумулятор. Его можно заряжать на месте. Для 6 батареек AA выполните шаги 102–112 вдвоём. Оставьте кабель 4 подключённым.",
+    "Nimm am besten den Akku. Du kannst ihn im Modell laden. Für 6 AA-Batterien macht ihr die Schritte 102–112 zu zweit. Lasst Kabel 4 angeschlossen."
   ],
   "steps": [
     {
@@ -764,7 +764,7 @@
       "text": [
         "From outside, slide a 7L axle into the centre of the red hub on the robot’s left.\nLeave 40 mm sticking out.",
         "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens venstre side.\nLa 40 mm stikke ut.",
-        "Снаружр вставьте ось 7L в центр левой красной ступрцы.\nСнаружр оставьте 40 мм.",
+        "Снаружи вставьте ось 7L в центр левой красной ступицы.\nСнаружи оставьте 40 мм.",
         "Schiebe eine 7L-Achse von außen in die Mitte der linken roten Nabe.\nLass 40 mm herausragen."
       ],
       "parts": "44294-71:1",
@@ -821,7 +821,7 @@
       "text": [
         "From outside, slide a 7L axle into the centre of the red hub on the robot’s right.\nLeave 40 mm sticking out.",
         "Skyv en 7L-aksel utenfra inn i midten av det røde navet på robotens høyre side.\nLa 40 mm stikke ut.",
-        "Снаружр вставьте ось 7L в центр правой красной ступрцы.\nСнаружр оставьте 40 мм.",
+        "Снаружи вставьте ось 7L в центр правой красной ступицы.\nСнаружи оставьте 40 мм.",
         "Schiebe eine 7L-Achse von außen in die Mitte der rechten roten Nabe.\nLass 40 mm herausragen."
       ],
       "parts": "44294-71:1",
@@ -1105,14 +1105,24 @@
     },
     {
       "text": [
-        "Keep cables clear. Lower all six pins into their holes, numbered ports towards the fork.\nPress together. Stand the robot upright.\nRefit loose plugs, latches up. A–C from behind, 3 from the front. Check 101.",
-        "Hold kablene unna. Senk alle seks tappene i hullene, portene med tall mot gaffelen.\nTrykk delene sammen. Sett roboten på hjulene.\nSett inn løse plugger med låsetappen opp. A–C bakfra, 3 forfra. Sjekk mot 101.",
-        "Уберите кабели в сторону. Опустите шесть штифтов в отверстия, порты с цифрами к вилке.\nСоедините до упора. Поставьте робота на колёса.\nПодключите снятые штекеры защёлкой вверх. A–C сзади, 3 спереди. Сверьтесь с шагом 101.",
-        "Halte Kabel frei. Senkt alle sechs Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.\nDrückt die Teile zusammen. Stellt den Roboter auf die Räder.\nStecke lose Stecker mit Lasche oben ein. A–C von hinten, 3 von vorn. Prüfe wie in 101."
+        "Keep the cables clear of all six pins.\nLower the pins into the holes with the numbered ports facing the fork.\nPress the chassis and EV3 together.",
+        "Hold kablene unna alle seks tappene.\nSenk tappene i hullene med de nummererte portene mot gaffelen.\nTrykk understellet og EV3 sammen.",
+        "Отведите кабели от всех шести штифтов.\nОпустите штифты в отверстия, направив порты с цифрами к вилке.\nПрижмите шасси к EV3.",
+        "Haltet die Kabel von allen sechs Stiften fern.\nSenkt die Stifte in die Löcher, die nummerierten Anschlüsse zur Gabel.\nDrückt Fahrgestell und EV3 zusammen."
       ],
       "parts": "",
       "optional": 1,
       "detail": 1
+    },
+    {
+      "text": [
+        "Stand the robot on its wheels.\nRefit only loose plugs, latches up. A–C go in from the back, 3 from the front.\nCheck all five cables against step 101.",
+        "Sett roboten på hjulene.\nSett inn bare løse plugger med låsetappen opp. A–C bakfra, 3 forfra.\nSjekk alle fem kablene mot trinn 101.",
+        "Поставьте робота на колёса.\nВставьте только снятые штекеры защёлкой вверх. A–C сзади, 3 спереди.\nСверьте все пять кабелей с шагом 101.",
+        "Stellt den Roboter auf die Räder.\nSteckt nur lose Stecker mit der Lasche nach oben ein. A–C von hinten, 3 von vorn.\nVergleicht alle fünf Kabel mit Schritt 101."
+      ],
+      "parts": "",
+      "optional": 1
     }
   ]
 }

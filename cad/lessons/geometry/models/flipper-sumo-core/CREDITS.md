@@ -6,7 +6,7 @@
 
 ## Changes for one Core Set
 
-The [Home guide](../flipper-sumo/CREDITS.md) explains the revised assembly order, front rail, raised EV3, wiring and original ports. This build keeps the EV3 one hole higher. It uses the same first 35 drawings. Steps 36–101 show the new fork, supports, sensor, wheels and finished chassis. Steps 102–111 show battery service on this chassis.
+The [Home guide](../flipper-sumo/CREDITS.md) explains the revised assembly order, front rail, raised EV3, wiring and original ports. This build keeps the EV3 one hole higher. It uses the same first 35 drawings. Steps 36–101 show the new fork, supports, sensor, wheels and finished chassis. Steps 102–112 show battery service on this chassis.
 
 * Replace the double joint with two triangles on short axles. Use two 12-tooth bevel gears. Align the teeth before closing the pivot and leave a little play. The new fork starts 8.41° lower and rises about 14 mm at the tip for 15° of motor travel. The equal gears give less lifting torque than the original reduction.
 * Fit one 56 × 28 mm tyre per side, with the rim’s cross socket facing the motor. Two bushes locate each wheel and a third retains it. The wheel centres are 136 mm apart. The axle rises 6.4 mm. Move the rear rollers two holes back and one down on the bent beams.
@@ -29,12 +29,19 @@ Use the drawing environment in [cad/README.md](../../../../README.md). Edit the 
 model=cad/lessons/geometry/models/flipper-sumo-core
 python "$model/generate.py"
 python tools/prepare_drawings.py
-python "$model/../buildsteps.py" flipper-sumo-core --output build/core --draw build/lib --only cover,36-101
+python "$model/finish_views.py" --plates --output build/core --draw build/lib --only cover,36-101,112
 python "$model/finish_views.py" --output build/core --draw build/lib
 python "$model/finish_views.py" --service --output build/core --draw build/lib
 python "$model/export.py"
 python "$model/../buildsteps.py" flipper-sumo-core --check
 python "$model/export.py" --check
 ```
+
+For a partial rebuild, start with the complete output above. Pass the changed plate
+numbers to `--only` (for example `--only 45,46,76,80,82,86,112`). For step 111
+run the service command with `--only 111`. Repeat the export and both checks.
+The Core plate command centres the orientation marks above the gears and wheels.
+Use Python 3.12, NumPy 2.3.5, Pillow 13.0.0, Open3D CPU 0.19.0, Node.js 24.22.3
+and the pinned LDraw 2026-11 archive.
 
 Keep the flipper-sumo-core entry in studio/guides/lessons/ev3lessons.yml in sync with public.yml. Run tools/inventory.py after updating the guide.
