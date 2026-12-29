@@ -58,3 +58,17 @@ def lesson(robot: ClassroomRobot):
             robot.drive(degrees=36, speed=10, turn=200)
         robot.wait(0.05)
 ```
+
+## Changing ports in the Python API
+
+Keep the wiring in step 101 for the Brick Studio lesson above. In a separate Python program using this repository, you can assign the ports by role. For example, put the fork on D, the left and right wheels on C and A, the colour sensor on 1 and the ultrasonic sensor on 2.
+
+```python
+from examples.catalog import DEMOS
+
+ports = dict(flipper_motor="D", left_motor="C", right_motor="A",
+             edge_sensor=1, ultrasonic=2)
+lesson = DEMOS["flipper-sumo-core"].lesson(**ports)
+```
+
+This prepares the lesson with those assignments. It does not start the motors. Give each device its own port and match the assignments to the cables.

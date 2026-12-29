@@ -40,7 +40,8 @@ python "$model/export.py" --check
 For a partial rebuild, start with the complete output above. Pass the changed plate
 numbers to `--only` (for example `--only 45,46,76,80,82,86,112`). For step 111
 run the service command with `--only 111`. Repeat the export and both checks.
-The Core plate command centres the orientation marks above the gears and wheels.
+The Core plate command places the orientation marks above the gears and wheels,
+clear of the detail numbers even with enlarged text.
 Use Python 3.12, NumPy 2.3.5, Pillow 13.0.0, Open3D CPU 0.19.0, Node.js 24.22.3
 and the pinned LDraw 2026-11 archive.
 

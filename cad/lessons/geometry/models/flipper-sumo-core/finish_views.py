@@ -1,6 +1,7 @@
 """Use the same accessory views as the Home guide, with the 1:1 gear train."""
 from pathlib import Path
 import sys
+from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.with_name('flipper-sumo')), str(HERE.parent), str(HERE.parents[4]/'cad')]
@@ -21,16 +22,29 @@ if __name__ == '__main__':
     original = fork_views.lift
     fork_views.lift = equal_gears
     if '--plates' in sys.argv:
-        # Centre both marks over the part, clear of the reader's detail numbers.
-        # These settings apply only in this Core drawing process.
+        # Three details share a row on the wheel steps. Allow extra space
+        # for the number over each picture when the reader enlarges the text.
         drawings = service_views.drawings
-        def centred(sign):
-            lines, ink = sign
-            return [[(x + 165, y - 9) for x, y in line] for line in lines], ink
-        drawings.TICK, drawings.CROSS = map(centred, (drawings.TICK, drawings.CROSS))
+        original_compare = drawings.compare
+        plan, _, _ = service_views.load(HERE)
+        wheels = {f"{HERE.name}-step-{n:02}-right"
+                  for n, step in enumerate(plan["steps"], 1)
+                  if step["id"] in ("wheel-inner-left", "wheel-inner-right")}
+
+        def compare(right, wrong):
+            shift = 235 if right.stem in wheels else 165
+
+            def shifted(sign):
+                lines, ink = sign
+                return [[(x + shift, y - 9) for x, y in line] for line in lines], ink
+
+            with patch.multiple(drawings, TICK=shifted(drawings.TICK), CROSS=shifted(drawings.CROSS)):
+                return original_compare(right, wrong)
+
         sys.argv.remove('--plates')
         sys.argv.insert(1, HERE.name)
-        drawings.main()
+        with patch.object(drawings, "compare", compare):
+            drawings.main()
     elif '--service' in sys.argv:
         sys.argv.remove('--service')
         service_views.main()

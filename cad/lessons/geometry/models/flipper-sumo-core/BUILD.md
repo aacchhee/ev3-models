@@ -12,7 +12,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Base set** · Core Set 45544
 
-**Cables** · Use 25 cm for A, B, C and 3, and 35 cm for 4. Colours show the paths of the black cables. The drawings leave out spare loops.
+**Cables** · Use 25 cm for A, B, C and 3, and 35 cm for 4. Colours show the paths of the black cables. The drawings leave out spare loops. Some close-ups in 109–111 show only cable 4. Leave the other cables connected unless they pull tight.
 
 **For the programs** · For remote control, build the Home Set 31313 version.
 
@@ -20,7 +20,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Startsett** · Grunnsett 45544
 
-**Kabler** · Bruk 25 cm til A, B, C og 3 og 35 cm til 4. Fargene viser hvor de svarte kablene går. Ekstra løkker er utelatt.
+**Kabler** · Bruk 25 cm til A, B, C og 3 og 35 cm til 4. Fargene viser hvor de svarte kablene går. Ekstra løkker er utelatt. Noen nærbilder i trinn 109–111 viser bare kabel 4. La de andre kablene stå i med mindre de strammes.
 
 **Til programmene** · Bygg versjonen for Home-sett 31313 for å bruke fjernkontroll.
 
@@ -28,7 +28,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Основной набор** · Базовый набор 45544
 
-**Кабели** · Возьмите кабели 25 см для A, B, C и 3 и 35 см для 4. Цветные линии показывают путь чёрных кабелей без лишних петель.
+**Кабели** · Возьмите кабели 25 см для A, B, C и 3 и 35 см для 4. Цветные линии показывают путь чёрных кабелей без лишних петель. На некоторых крупных планах в шагах 109–111 показан только кабель 4. Отсоединяйте остальные кабели лишь при натяжении.
 
 **Для программ** · Для управления с пульта соберите модель из домашнего набора 31313.
 
@@ -36,7 +36,7 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 **Ausgangsset** · Basis-Set 45544
 
-**Kabel** · Nimm 25 cm für A, B, C und 3 und 35 cm für 4. Die Farben zeigen den Verlauf der schwarzen Kabel. Lose Schlaufen sind nicht abgebildet.
+**Kabel** · Nimm 25 cm für A, B, C und 3 und 35 cm für 4. Die Farben zeigen den Verlauf der schwarzen Kabel. Lose Schlaufen sind nicht abgebildet. Einige Nahansichten in Schritt 109–111 zeigen nur Kabel 4. Lasst die anderen Kabel angeschlossen, solange sie nicht spannen.
 
 **Für die Programme** · Für die Fernbedienung baue die Version für das Home-Set 31313.
 
