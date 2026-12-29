@@ -1144,6 +1144,7 @@ mount(52, 52,
       "Поверните модель стороной без шестерён к себе. Поставьте каретку на красные балки так, чтобы балки с 13 отверстиями были между ними. Защёлкните свободный конец тяги на шарике кривошипа.",
       "Drehe das Modell, die Seite ohne Zahnräder zu dir. Setze den Schlitten auf die roten Träger, seine Träger mit 13 Löchern dazwischen. Raste das freie Ende der Stange auf der Kugel der Kurbel ein.",
       (0, -110, 0), SOCKETS)
+CARRIAGE_ON = len(STEPS)
 pull(0, -110, 0, ["pen"])
 for x in (-130, 10):
     arrow((x, -196, -20), (x, -112, -20))
@@ -1166,6 +1167,7 @@ stage(53, 53,
       "Sett det oppladbare batteriet eller seks AA-batterier i EV3. På høyttalersiden skyver du tre svarte pinner inn i den ytterste kolonnen i hver ende. Skyv en lang blå pinne inn i øverste rad, to hull lenger inn, den korte enden først.",
       "Вставьте в EV3 аккумулятор или шесть батареек AA. Со стороны динамика вставьте по три чёрных штифта в крайний столбец с каждого конца. В верхний ряд, на два отверстия ближе к середине, вставьте коротким концом длинный синий штифт.",
       "Setze den Akku oder sechs AA-Batterien in den EV3 ein. Stecke auf der Lautsprecherseite an jedem Ende drei schwarze Stifte in die äußere Spalte. Stecke in die obere Reihe, zwei Löcher weiter innen, je einen langen blauen Stift, kurzes Ende zuerst.")
+block = count()+1
 put(95646, white, -340, 40, -160, 'XyZ')
 pull(0, 0, 0)
 for s in sides:
@@ -1226,6 +1228,7 @@ stage(58, 58,
       f"Schiebe einen höchstens 5,5 cm breiten Papierstreifen unter der Stange der Papierführung durch, über beide Walzen und unter den Stift. Drehe den Griff aus Schritt {HANDLE}, bis das graue Rohr ganz unten ist. Schiebe den Filzstift hoch oder runter, bis die Spitze das Papier gerade berührt.", BACK)
 ZOOM[str(len(STEPS))] = 90
 show(*range(rod, rod+5), handle-1, handle, "pen")
+PEN_SET = len(STEPS)
 PROPS["paper"] = len(STEPS), 15, (0, 0, 0), [(-68, -56, -230), (68, -55, 230)]
 arrow((0, -57, 330), (0, -57, 240))
 arrow((slide-30, -330, 0), (slide-30, -270, 0))
@@ -1240,6 +1243,54 @@ stage(59, 59,
 DETAILS[len(STEPS)] = [(BACK, range(count()), count(), count())]
 for letter in ("", "a"):
     show(*range(1, count()+1), "pen", "paper", label=f"{len(STEPS)}{letter}")
+
+# Change the batteries: our own steps, with the fewest parts to take off. The lid is underneath and nothing covers it.
+# The carriage only lies on the red beams, so it comes off before the printer is tipped.
+FINISHED, LAST = len(STEPS), len(STEPS)+5
+EXTRA = [(FINISHED+1, ["Change the batteries", "Bytt batterier", "Замена батареек", "Batterien wechseln"])]
+CARRIAGE, LINK = range(carriage, block), block-1  # The link hangs on the carriage.
+GONE = [(FINISHED+2, LAST, ["pen", "paper"]), (FINISHED+4, FINISHED+4, CARRIAGE)]
+stage(59, 59,
+      "Follow these steps only to change AA batteries. The rechargeable battery is charged in the finished robot. Switch off the EV3, all cables stay plugged in. Pull the pen straight up and take out the paper.",
+      "Følg disse trinnene bare når du skal bytte AA-batterier. Det oppladbare batteriet lades i den ferdige roboten. Slå av EV3, alle kablene blir sittende. Trekk tusjen rett opp og ta ut papiret.",
+      "Эти шаги нужны только для замены батареек AA. Аккумулятор заряжается прямо в готовом роботе. Выключите EV3, все кабели остаются подключёнными. Вытяните фломастер прямо вверх и уберите бумагу.",
+      "Folge diesen Schritten nur, um AA-Batterien zu wechseln. Der Akku wird im fertigen Roboter geladen. Schalte den EV3 aus, alle Kabel bleiben stecken. Ziehe den Stift gerade nach oben heraus und nimm das Papier heraus.", BACK)
+pull(0, -150, 0, ["pen"])
+pull(0, 0, 170, ["paper"])
+arrow((slide, -134, 0), (slide, -236, 0))
+arrow((0, -57, 240), (0, -57, 330))
+stage(59, 59,
+      "Turn the side without gears towards you. Unsnap the end of the short link from the ball of the crank, straight up.",
+      "Snu siden uten tannhjul mot deg. Løft enden av det korte staget rett opp av kulen på sveiven.",
+      "Поверните робота стороной без шестерён к себе. Снимите конец короткой тяги с шарика кривошипа, потянув прямо вверх.",
+      "Drehe die Seite ohne Zahnräder zu dir. Ziehe das Ende der kurzen Stange gerade nach oben von der Kugel der Kurbel.", SOCKETS)
+show(LINK, *range(crank[0], crank[0]+5))
+arrow((140, -146, 0), (140, -226, 0))
+stage(59, 59,
+      "Lift the pen carriage with its link straight up off the red beams. Nothing else holds it.",
+      "Løft pennevognen med staget rett opp fra de røde bjelkene. Ingenting annet holder den.",
+      "Снимите каретку вместе с тягой с красных балок прямо вверх. Больше её ничего не держит.",
+      "Hebe den Stiftschlitten mit seiner Stange gerade von den roten Trägern ab. Sonst hält ihn nichts.", SOCKETS)
+pull(0, -150, 0, CARRIAGE)
+for x in (-130, 10):
+    arrow((x, -136, -20), (x, -220, -20))
+stage(59, 59,
+      "Tip the robot onto its gear side, so that the EV3 is on top, and hold it. Now the battery lid faces you. Open it and put in six new AA batteries, or the rechargeable battery. Close it.",
+      "Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst, og hold den. Nå vender batterilokket mot deg. Åpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet. Lukk igjen.",
+      "Положите робота на сторону с шестернями, чтобы EV3 был сверху, и придерживайте его. Теперь крышка батарейного отсека обращена к вам. Откройте её и вставьте шесть новых батареек AA или аккумулятор. Закройте отсек.",
+      "Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist, und halte ihn fest. Jetzt zeigt der Batteriedeckel zu dir. Öffne ihn und setze sechs neue AA-Batterien oder den Akku ein. Schließe das Fach.",
+      [.25, .85, -.45, 1, 0, 0])
+show(block)
+stage(59, 59,
+      f"Put everything back in reverse order. Stand the robot on its feet. Set the carriage on the red beams and snap the link onto the crank, as in step {CARRIAGE_ON}. Slide in the paper and set the pen as in step {PEN_SET}.",
+      f"Sett alt på plass igjen i omvendt rekkefølge. Still roboten på beina. Sett vognen på de røde bjelkene og klikk staget på sveiven, som i trinn {CARRIAGE_ON}. Skyv inn papiret og still tusjen som i trinn {PEN_SET}.",
+      f"Соберите всё в обратном порядке. Поставьте робота на ноги. Поставьте каретку на красные балки и защёлкните тягу на кривошипе, как в шаге {CARRIAGE_ON}. Вставьте бумагу и отрегулируйте фломастер, как в шаге {PEN_SET}.",
+      f"Setze alles in umgekehrter Reihenfolge wieder zusammen. Stelle den Roboter auf die Füße. Setze den Schlitten auf die roten Träger und raste die Stange auf der Kurbel ein, wie in Schritt {CARRIAGE_ON}. Schiebe das Papier ein und stelle den Stift ein wie in Schritt {PEN_SET}.", SOCKETS)
+pull(0, -110, 0, CARRIAGE)
+for x in (-130, 10):
+    arrow((x, -196, -20), (x, -112, -20))
+arrow((140, -236, 0), (140, -156, 0))
+assert len(STEPS) == LAST
 
 # Cameras a little further round than the booklet's, so that the holes and pins show.
 for step, eye in {
@@ -1277,6 +1328,7 @@ for step, red, held in ((22, 53, 51), (24, 61, 58)):  # The red pins sit only ha
 section(SECTIONS, 23, 55, 54, parked=True)
 section(SECTIONS, 51, 128, 124, 127, width=90)
 section(SECTIONS, 53, 11, 54, 124, 4, 12, 127, 128, width=90, overhang=60, crop=True)
+section(SECTIONS, 65, 155, 142, width=90)
 section(SECTIONS, 66, 155, 142, 156, width=90)
 section(SECTIONS, 76, 181, 180, 182)
 section(SECTIONS, 87, 208, 206, 192, 207, 204, eye=(0,0,-1), width=90, turn=1)

@@ -295,7 +295,7 @@
 0 STEP
 0 // 61 | PDF 34-34 | Push the rear blue pin of the bracket into the middle hole of the red beam. The L beams point straight up. Only this pin holds the bracket, so it can still turn.
 0 STEP
-0 // 62 | PDF 35-35 | Slide the crossbar in from behind, over the lift motor. Push its two black pins on the speaker side into the first two holes of the roller support, the end hole stays free. The USB side has no support until step 92.
+0 // 62 | PDF 35-35 | Slide the crossbar in from behind, over the lift motor. Push its two black pins on the speaker side into the first two holes of the roller support, the end hole stays free. The USB side has no support until step 92. Cable 4 ends up in front of its red beam and goes back over it to the sensor.
 0 STEP
 0 // 63 | PDF 35-35 | Lay the loose ends of cables B and C over the red beam to the back. C lies on the speaker side, B on the USB side. Plug a 25 cm cable into port 1 and lead it up behind the red beam.
 0 STEP
