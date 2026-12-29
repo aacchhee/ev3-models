@@ -129,6 +129,8 @@ const markOf=id=>t(colourOf(id));
 // The four marks, best first.
 const COLOURS=['green','yellow','red','white'];
 const rank=id=>-COLOURS.indexOf(colourOf(id));
+// A version with only short notes of ours is built from the original guide.
+const onlyNotes=()=>status[version]==='incomplete';
 function versionMark(id,withText=false) {
   const mark=node('span',withText ? markOf(id) : '');
   mark.className='mark';
@@ -511,7 +513,16 @@ function printSheet() {
   if (about) {
     const [picture]=el('portrait').children;
     if (picture) figure.append(box('printPicture',paper(picture.firstElementChild)));
-    words.append(paper(el('summary')),paper(el('facts')));
+    const facts=paper(el('facts'));
+    words.append(paper(el('summary')),facts);
+    // On the screen the mark of a guide that is not checked stands beside its name. Paper gets it with the facts.
+    if (!el('unchecked').hidden) {
+      facts.append(versionMark(version,true));
+      const warning=paper(el('unchecked'));
+      warning.className='warning';
+      words.append(warning);
+    }
+    if (!el('shortNotes').hidden) words.append(paper(el('shortNotes')));
     if (!el('abilities').hidden) words.append(box('',...paper(el('abilities')).children));
     if (!el('needs').hidden) {
       const needs=paper(el('needs'));
@@ -729,7 +740,7 @@ function showCourse() {
   select.parentElement.hidden=route.length<2;
   // Module drawings carry their number in the complete build. Keep local progress too.
   const numbers=route.map((r,i)=>info?.own ? Number(r.step.dataset.step) : i+1);
-  options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+numbers[i]+
+  options('stepNumber',route.map((r,i)=>[String(i),t(onlyNotes() ? 'note' : 'step')+' '+numbers[i]+
     (i>=built ? ' · '+(i+1-built)+'/'+service : (numbers[i]===i+1 ? ' / ' : ' · '+(i+1)+'/')+built)]));
   numbers.forEach((n,i)=>select.options[i].dataset.number=n);
   select.dataset.built=built;
@@ -748,8 +759,14 @@ function showCourse() {
     start.setAttribute('aria-current','step');
     revealChapter();
     const at=progress.get(section) || 0, first=el('startBuild');
-    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t('startBuild');
+    first.textContent=at ? t('continueBuild')+' · '+select.options[at].text : t(onlyNotes() ? 'showNotes' : 'startBuild');
     first.onclick=()=>choose(at,true);
+    // With only short notes of ours, the original guide is the first and main button.
+    const original=el('originalGuide'), source=onlyNotes() && guides.get(sourceId());
+    original.hidden=!source;
+    original.textContent=t('openOriginal');
+    if (source) original.href=source;
+    else original.removeAttribute('href');
     scrollTo(0,0);
   }
   function choose(position,focus=false,move=false) {
@@ -857,9 +874,11 @@ function showCourse() {
     } else {
       // A counted tray can accompany an unaltered page of the original manual.
       const [thumb]=companionPage(page,openPage);
-      // Between our own drawings the page has a line above it as they do, so it stands in the same place.
-      if (thumb && course.querySelector('[data-plate]')) {
+      // In a guide that also has drawings of ours, the page has a line above it as they do, so it stands in the same place.
+      const mixed=Object.keys(pageViews[section]||{}).length>0;
+      if (thumb && (course.querySelector('[data-plate]') || mixed)) {
         thumb.classList.add('drawing');
+        thumb.classList.toggle('paged',mixed);
         thumb.prepend(node('b',t('original')+' · '+page));
       }
       el('drawings').append(...thumb ? [thumb] : []);
@@ -926,8 +945,12 @@ function askForReport() {
   const box=el('feedback'), steps=el('stepNumber');
   const done=!el('workshop').hidden && !el('instructions').hidden && steps.selectedIndex===steps.dataset.built-1;
   box.classList.toggle('done',done);
-  if (done) el('references').before(box);
-  else el('attribution').before(box);
+  // Moving an element takes the focus from it, so a box that is in its place stays, and a moved one gets it back.
+  const next=el(done ? 'references' : 'attribution');
+  if (box.nextElementSibling===next) return;
+  const focused=box.contains(document.activeElement) && document.activeElement;
+  next.before(box);
+  if (focused) focused.focus({preventScroll:true});
 }
 function about(steps) {
   const whole=section===guide, own=supplements[section];
@@ -935,11 +958,14 @@ function about(steps) {
   const old=el('portrait').querySelector('img');
   if (old?.src.startsWith('blob:')) URL.revokeObjectURL(old.src);
   el('portrait').replaceChildren(...(hasPictures(shown) ? [cataloguePicture(shown,whole && version)] : []));
-  const facts=[whole && levels[guide] && t('level-'+levels[guide].level), t('steps').replace('#',steps), kitLabel(version)].filter(Boolean);
+  const count=t(onlyNotes() ? 'notes' : 'steps').replace('#',steps);
+  const facts=[whole && levels[guide] && t('level-'+levels[guide].level), count, kitLabel(version)].filter(Boolean);
   const unchecked=colourOf(version)==='red';
   el('facts').replaceChildren(node('span',facts.join(' · ')),...unchecked ? [] : [versionMark(version,true)]);
   el('unchecked').hidden=!unchecked;
   el('unchecked').textContent=t('unchecked');
+  el('shortNotes').hidden=!onlyNotes();
+  el('shortNotes').textContent=onlyNotes() ? reasons[status[version]].text[locale] : '';
   const rows=whole && (overviews[version] || overviews[guide]) || [];
   el('abilities').hidden=!rows.length;
   el('abilitiesTitle').textContent=t('abilities');
@@ -992,8 +1018,9 @@ const filters=['kit','level','colour'].map(el);
 // Keep the precise part on each card and group it with the matching set's extras.
 const setFilter=kit=>kit.replace(/-colour$/, '-plus');
 const kitLabel=id=>sets[id]?.map(kit=>t('short-'+kit)).join(' / ');
-// Without a checked parts list, the set number of the original guide has to do.
+// Without a checked parts list, the set number of the original guide has to do, on the card and in the filter.
 const setOf=p=>kitLabel(p.id) || (/^\d+$/.test(p.kit) ? 'LEGO '+p.kit : '');
+const setsOf=p=>sets[p.id]?.map(setFilter) || {31313:['home'],45544:['core']}[p.kit] || [];
 // One card: the robot, how hard it is and which set it takes. The mark says how sure we are of the guide.
 function card(item,fitting) {
   const shown=fitting.guide || item.id, ready=hasPictures(shown);
@@ -1034,7 +1061,7 @@ function drawCards() {
       const specific=term.filter(w=>matches.some(words=>words.includes(w)));
       profiles=profiles.filter((p,i)=>specific.every(w=>matches[i].includes(w)));
     }
-    const fitting=profiles.filter(p=>(!set || sets[p.id]?.some(kit=>setFilter(kit)===set)) &&
+    const fitting=profiles.filter(p=>(!set || setsOf(p).includes(set)) &&
       (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.id)===colour))
       .sort((a,b)=>rank(b.id)-rank(a.id))[0];
     if (!fitting) continue;
@@ -1268,9 +1295,10 @@ function openReport(kind) {
   el('closeReport').setAttribute('aria-label',t('close'));
   const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
   el('reportStep').hidden=kind!=='problem' || !steps.options.length;
-  el('reportStep').querySelector('span').textContent=t('step');
   // A report from the overview is about the overview, unless a step is chosen.
   const overview=!el('about').hidden;
+  const word=t(onlyNotes() ? 'note' : 'step');
+  el('reportStep').querySelector('span').textContent=word;
   step.replaceChildren(new Option(t('about'),'',false,overview),...Array.from(steps.options,({dataset:{number}},i)=>
     new Option(number,number,false,!overview && i===steps.selectedIndex)));
   el('reportTicks').replaceChildren(...ticks[kind].filter(key=>!displayOnly() || !powered.includes(key)).map(key=>{
@@ -1284,7 +1312,7 @@ function openReport(kind) {
   const fill=()=>{
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
     const at=el('reportStep').hidden ? '' : step.value ? ' · step '+step.value : ' · overview';
-    const body=['**'+name+'**'+(at&&' · '+(step.value ? t('step')+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
+    const body=['**'+name+'**'+(at&&' · '+(step.value ? word+' '+step.value : t('about'))),'',...rows,'',t('reportPhoto'),'',el('modelDirectory').href,'',
       '`'+(version===section ? section : version+' · '+section)+' · '+editions[guide]+' · '+colourOf(version)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-models/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
@@ -1521,7 +1549,7 @@ el('focus').onclick=()=>{
 el('jump').oninput=()=>turn(Number(el('jump').value));
 el('back').hidden=!embedded;
 el('back').onclick=()=>parent.postMessage({guide:'close'},'*');
-if (args.has('native')) el('link').onclick=e=>{
+if (args.has('native')) for (const id of ['link','originalGuide']) el(id).onclick=e=>{
   e.preventDefault();
   parent.postMessage({guide:'source',id:sourceId()},'*');
 };

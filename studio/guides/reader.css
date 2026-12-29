@@ -355,6 +355,15 @@ html:not(.side) #portrait .portrait>img{height:auto;min-height:8rem;max-height:v
 /* Like the step buttons, it keeps its size at any zoom, so the words stay in view above it. */
 .narrow-guide #about .stepBar{zoom:calc(1 / var(--zoom))}
 #startBuild:hover{background:#b3ffed;border-color:#8be6cf}
+/* With only short notes of ours, the original guide is the main button and stands first. The notes get a plain one. */
+#originalGuide{display:flex;align-items:center;justify-content:center;padding:.5rem .7rem;border:1px solid #8be6cf;
+  background:#8be6cf;color:#103a33;font-weight:650;text-align:center;text-decoration:none}
+#originalGuide:hover{background:#b3ffed;border-color:#8be6cf}
+.narrow-guide #originalGuide{padding:.35rem .2rem;font-size:.94rem}
+#about .stepBar:has(#originalGuide:not([hidden])){grid-template-columns:repeat(2,minmax(0,1fr))}
+#about .stepBar:has(#originalGuide:not([hidden])) #startBuild{grid-column:2;background:white;border-color:#cbd4e3;color:#413698}
+#about .stepBar:has(#originalGuide:not([hidden])) #startBuild:hover{background:#f8f7ff;border-color:#6256c7}
+#shortNotes{padding:.5rem .75rem;border-left:.3rem solid #7d8ba5;border-radius:.4rem;background:#eef2f8;font-weight:600}
 .side #about{display:grid;grid-template-columns:minmax(0,1fr) clamp(calc(16rem / var(--zoom)),34%,calc(30rem / var(--zoom)));gap:0 calc(1.4rem / var(--zoom))}
 .side #about:not(:has(.portrait)){grid-template-columns:minmax(0,1fr)}
 .side #aboutText{align-self:center;padding-top:.3rem}
@@ -502,6 +511,8 @@ html:not(.side) #workshop>#references{order:6}
 #why{position:absolute;z-index:3;inset:100% auto auto 0;width:min(100%,26rem);margin:0;padding:.6rem .75rem;
   border:1px solid #cbd4e3;border-radius:.65rem;background:white;box-shadow:0 .3rem 1rem #19284626;font-size:.9rem}
 #sure:not([open]) #why{display:none}
+/* On a phone the name leaves little width. The explanation of the mark takes enough for whole words. */
+.narrow-guide #why{min-width:min(90vw,20rem)}
 #modelDirectory{display:inline-flex;align-items:center;gap:.3rem;vertical-align:bottom}
 #modelDirectory svg{flex:none}
 #feedback{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .55rem;margin-top:.9rem;padding:.65rem .8rem;border-radius:.85rem;background:#e6f5f0}
@@ -558,11 +569,11 @@ html:not(.side) #drawings .lead{order:-1}
 :root.side.compact-guide main,:root.side:not(.narrow-guide) #workshop{padding-inline:calc(.7rem / var(--zoom))}
 #drawings .lead{padding-inline:calc(.35rem / var(--zoom))}
 /* On an upright tablet the drawing is as high as its width allows, and leaves the rest to close-ups, parts and words.
-   A guide with close-ups keeps more room under the drawing, on every step, so the drawing keeps its size. So does a
-   step that gathers many kinds of parts. A zoomed computer is wide, and its drawing does not shrink. */
+   A guide with close-ups keeps more room under the drawing, on every step, so the drawing keeps its size. A zoomed
+   computer is wide, and its drawing does not shrink. */
 @media(min-width:581px){
   html:not(.side) .shared #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 27rem),46rem),calc(72vw / var(--zoom)))}
-  html:not(.wide) .shared:is(.withCloseUps,:has(.inventory>:nth-child(10))) #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 31.5rem),46rem),calc(72vw / var(--zoom)))}
+  html:not(.wide) .shared.withCloseUps #drawings{--lead:min(clamp(15rem,calc(var(--screen) - 31.5rem),46rem),calc(72vw / var(--zoom)))}
 }
 /* Where such a screen is not very high, up to five kinds of parts stand in one row beside the close-ups. */
 @media(max-height:1150px){
@@ -575,6 +586,14 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .closeUps .inventory:has(>:nth-child(10)){gap:.35rem .5rem}
 #drawings .closeUps .inventory:has(>:nth-child(10))>span{width:4rem;font-size:.86rem}
 #drawings .closeUps .inventory:has(>:nth-child(10)) img{height:2.4rem}
+/* On an upright tablet a step that gathers many kinds of parts does not shrink the drawing. Its parts stand closer. */
+@media(min-width:581px) and (orientation:portrait){
+  html:not(.wide) #drawings .closeUps .inventory:has(>:nth-child(10)){gap:.15rem .35rem;line-height:1.2}
+  html:not(.wide) #drawings .closeUps .inventory:has(>:nth-child(10))>span{position:relative;width:3.6rem;font-size:.8rem}
+  html:not(.wide) #drawings .closeUps .inventory:has(>:nth-child(10)) img{height:2.2rem;margin:0 auto}
+  /* A length stands in a corner of its part's picture, which saves a line. */
+  html:not(.wide) #drawings .closeUps .inventory:has(>:nth-child(10)) .length{position:absolute;left:0;top:0;width:1.9em;margin:0}
+}
 /* A guide with three close-ups or a long parts list in a step gets a wider column beside the drawing, on every step.
    Otherwise they are too small to read, and the drawing would change its size from step to step. */
 @media(min-height:30rem){
@@ -592,13 +611,15 @@ html:not(.side) #drawings .lead{order:-1}
   .side #workshop>.stepBar{grid-template-columns:auto minmax(0,1fr) auto}
   .side #about .stepBar{grid-template-columns:1fr}
   .side #startBuild{grid-column:1}
-  .side .stepBar button,.side #stepNumber{min-width:2.75rem;padding:.35rem .2rem;font-size:.88rem}
+  .side .stepBar button,.side #stepNumber,.side #originalGuide{min-width:2.75rem;padding:.35rem .2rem;font-size:.88rem}
   /* The rows above the drawing stand closer, so more of it is on the first screen. */
   .side main{padding-top:.25rem}
   .side #guideNav{margin-bottom:.25rem;padding-block:.1rem}
   .side #sure summary{height:2rem}
   :root #workshop{margin-top:0;padding-top:0}
   html:not(.side) #drawings>.lead{margin-top:0}
+  #drawings .lead.paged{gap:0}
+  #drawings .lead.paged>b{display:none}
 }
 /* On an upright phone the drawing takes the whole width, and a tall one the height that is free. */
 @media(max-width:580px) and (orientation:portrait){
@@ -606,11 +627,18 @@ html:not(.side) #drawings .lead{order:-1}
   #workshop{padding-inline:.4rem}
   #drawings .lead{padding-inline:0}
   html:not(.side) #drawings .lead .plate{height:auto;min-height:10rem;max-height:var(--lead)}
+  #drawings .lead.paged{gap:0}
+  #drawings .lead.paged>b{display:none}
 }
 /* Step numbers, part boxes and cut-aways are printed into the corners of drawings, so the label stands above. */
 #drawings .lead{grid-template-rows:auto 1fr;gap:.18rem}
 #drawings .lead>b{margin-inline:.15rem}
 .side #drawings>.lead{align-self:start}
+/* In a guide with drawings of ours, an upright tablet gives a whole page the height of a drawing, so the box keeps
+   its size. Where only some pages of a photo guide have a drawing of ours, phones show the others without that line. */
+@media(min-width:581px) and (orientation:portrait){
+  html:not(.wide) #drawings .lead.drawing.sheetPreview>img{height:var(--lead)}
+}
 /* A missing picture. */
 .missing{display:grid;place-items:center;min-height:8rem;padding:1rem;text-align:center;color:#435b79}
 
@@ -713,6 +741,10 @@ h2+.grid{margin-top:0}
   #printSheet .inventory{display:flex;flex-wrap:wrap;gap:2mm 6mm}
   #printSheet .inventory>span{width:22mm;text-align:center}
   #printSheet .inventory img{height:15mm;margin:0 auto}
+  /* Very many kinds of parts stand closer, so the step stays on one sheet. */
+  #printSheet .inventory:has(>:nth-child(10)){gap:1mm 3mm;font-size:9pt;line-height:1.2}
+  #printSheet .inventory:has(>:nth-child(10))>span{width:16mm}
+  #printSheet .inventory:has(>:nth-child(10)) img{height:10mm}
   .printDetails{display:flex;flex-wrap:wrap;justify-content:center;gap:4mm}
   #printSheet .printDetails>*{flex:1 1 60mm;min-width:0}
   #printSheet .insets{display:flex;justify-content:center;gap:4mm}
@@ -720,6 +752,7 @@ h2+.grid{margin-top:0}
   #printSheet .printDetails img{width:100%;height:42mm;max-height:none;object-fit:contain}
   .printWords:empty{display:none}
   #printSheet p:has(>.mark){display:flex;flex-wrap:wrap;gap:0 3mm}
+  #printSheet .warning{padding:1mm 3mm;border-left:1.2mm solid #c43a31;font-weight:700}
   .printWords>*+*{margin-top:2.5mm}
   .printNotes{columns:2;column-gap:7mm;font-size:10pt;line-height:1.25}
   .printNotes :is(h2,h3){break-after:avoid}
