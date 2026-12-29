@@ -34,11 +34,19 @@ class Library(LessonLibrary):
         return self.cords[part] if part in self.cords else super().triangles(part)
 
     @cache
+    def holes(self, part):
+        holes = super().holes(part)
+        # The 24-tooth gear uses faces for its central cross. See tools/socket_marks.py.
+        if part == "3648b.dat":
+            return [*holes, (np.array([0., 0., -9.625]), np.array([0., 0., 9.625]))]
+        return holes
+
+    @cache
     def pin_axes(self, part):
         """The block with four pegs has moulded pins too, so that the holes for them are marked."""
-        if part == "48989.dat":
+        if part in {"48989.dat", "32138.dat"}:
             return [placed(np.array([[0, 0, 0], [0, -20, 0]]), transform)
-                    for name, transform in self.refs(part) if name == "connect.dat"]
+                    for name, transform in self.refs(part) if name in {"connect.dat", "confric.dat"}]
         return super().pin_axes(part)
 
 
