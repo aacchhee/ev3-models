@@ -9973,7 +9973,7 @@
 ## 203 · Change the batteries
 
 1. Follow these steps only to change AA batteries.
-2. The rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.
+2. The rechargeable battery is charged in the finished robot, as the overview explains.
 3. Switch off the EV3.
 4. Unplug A, C, D, 2 and 3 from it.
 
@@ -9984,7 +9984,7 @@
 ## 203 · Bytt batterier
 
 1. Følg disse trinnene bare når du skal bytte AA-batterier.
-2. Det oppladbare batteriet lades i den ferdige roboten. Er belteleddet fra trinn 101 i veien, klipser du det av og setter det på igjen etterpå.
+2. Det oppladbare batteriet lades i den ferdige roboten, slik oversikten forklarer.
 3. Slå av EV3.
 4. Trekk ut A, C, D, 2 og 3 fra EV3.
 
@@ -9995,7 +9995,7 @@
 ## 203 · Замена батареек
 
 1. Эти шаги нужны только для замены батареек AA.
-2. Аккумулятор заряжают прямо в готовом роботе. Если мешает звено гусеницы из шага 101, отстегните его, а после зарядки пристегните обратно.
+2. Аккумулятор заряжают прямо в готовом роботе, как описано в обзоре.
 3. Выключите EV3.
 4. Отсоедините от него A, C, D, 2 и 3.
 
@@ -10006,7 +10006,7 @@
 ## 203 · Batterien wechseln
 
 1. Folge diesen Schritten nur, um AA-Batterien zu wechseln.
-2. Der Akku wird im fertigen Roboter geladen. Ist das Kettenglied aus Schritt 101 im Weg, klipse es ab und danach wieder an.
+2. Der Akku wird im fertigen Roboter geladen, wie im Überblick erklärt.
 3. Schalte den EV3 aus.
 4. Ziehe A, C, D, 2 und 3 vom EV3 ab.
 

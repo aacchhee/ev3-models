@@ -5,6 +5,9 @@ Build the stand separately. Count 48 pieces for the stand and 235 for the robot,
 including the pack. Reserve four 25 cm, two 35 cm and one 50 cm cable.
 The drawings use coloured lines to distinguish the black cables.
 From step 66 a helper holds the robot upright while you work.
+Charge the pack in the finished robot, through the socket below ports 1 to 4.
+Push cables 2 and 3 aside first. If the hanging tread link from step 101 is
+in the way, unclip it and clip it back on afterwards.
 
 ![Gyro Boy](../../../../../robots/gyro-boy/guide/cover.webp)
 
@@ -2056,7 +2059,7 @@ These steps are our own. They add no parts.
 ![203 · +2](../../../../../robots/gyro-boy/guide/203-d2.webp)
 
 1. Follow these steps only to change AA batteries.
-2. The rechargeable battery is charged in the finished robot. If the tread link from step 101 is in the way, unclip it and clip it back on afterwards.
+2. The rechargeable battery is charged in the finished robot, as the overview explains.
 3. Switch off the EV3.
 4. Unplug A, C, D, 2 and 3 from it.
 
