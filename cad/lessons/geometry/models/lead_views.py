@@ -1,4 +1,7 @@
-"""Draw lesson steps and covers with flat cables, their open sockets and the marks of every hole. See README.md."""
+"""Draw lesson steps and covers with flat cables, their open sockets and the marks of every hole.
+
+The README.md of each model that uses it, such as nxtbot, has the commands.
+"""
 import argparse
 import json
 from pathlib import Path
