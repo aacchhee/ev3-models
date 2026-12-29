@@ -333,7 +333,7 @@
           text: ["Stretch a tyre over the rim.\nSeat both edges evenly.", "Tre et dekk på felgen.\nSjekk at begge kantene sitter jevnt.", "Натяните шину на обод.\nРасправьте оба края шины.", "Ziehe einen Reifen über die Felge.\nBeide Ränder sollen gleichmäßig sitzen."]
         - plate: flipper-sumo-core-step-80
           hint: fromFront secondFront
-          text: ["Slide the wheel onto the axle, cross hole first.\nStop at the bushes. One stud of axle stays free.", "Skyv hjulet inn på akselen med krysshullet først.\nStopp ved bøssingene. La én knott av akselen være fri.", "Наденьте колесо на ось крестовым отверстием вперёд.\nСдвиньте до втулок. Оставьте одно деление оси свободным.", "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.\nHalte an den Buchsen an. Eine Noppe der Achse bleibt frei."]
+          text: ["Slide the wheel onto the axle, cross hole first.\nStop at the bushes. One stud of axle stays free.\nCheck from outside. You should see thin spokes.", "Skyv hjulet inn på akselen med krysshullet først.\nStopp ved bøssingene. La én knott av akselen være fri.\nSe fra utsiden. Du skal se tynne eiker.", "Наденьте колесо на ось крестовым отверстием вперёд.\nСдвиньте до втулок. Оставьте одно деление оси свободным.\nСнаружи должны быть видны тонкие спицы.", "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.\nHalte an den Buchsen an. Eine Noppe der Achse bleibt frei.\nVon außen siehst du schmale Speichen."]
         - plate: flipper-sumo-core-step-81
           tray: 3713-71:1
           hint: fromFront
@@ -356,7 +356,7 @@
           text: ["Stretch a tyre over the rim.\nSeat both edges evenly.", "Tre et dekk på felgen.\nSjekk at begge kantene sitter jevnt.", "Натяните шину на обод.\nРасправьте оба края шины.", "Ziehe einen Reifen über die Felge.\nBeide Ränder sollen gleichmäßig sitzen."]
         - plate: flipper-sumo-core-step-86
           hint: fromFront secondFront
-          text: ["Slide the wheel onto the axle, cross hole first.\nStop at the bushes. One stud of axle stays free.", "Skyv hjulet inn på akselen med krysshullet først.\nStopp ved bøssingene. La én knott av akselen være fri.", "Наденьте колесо на ось крестовым отверстием вперёд.\nСдвиньте до втулок. Оставьте одно деление оси свободным.", "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.\nHalte an den Buchsen an. Eine Noppe der Achse bleibt frei."]
+          text: ["Slide the wheel onto the axle, cross hole first.\nStop at the bushes. One stud of axle stays free.\nCheck from outside. You should see thin spokes.", "Skyv hjulet inn på akselen med krysshullet først.\nStopp ved bøssingene. La én knott av akselen være fri.\nSe fra utsiden. Du skal se tynne eiker.", "Наденьте колесо на ось крестовым отверстием вперёд.\nСдвиньте до втулок. Оставьте одно деление оси свободным.\nСнаружи должны быть видны тонкие спицы.", "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.\nHalte an den Buchsen an. Eine Noppe der Achse bleibt frei.\nVon außen siehst du schmale Speichen."]
         - plate: flipper-sumo-core-step-87
           tray: 3713-71:1
           hint: fromFront

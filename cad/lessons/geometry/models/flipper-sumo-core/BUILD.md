@@ -2228,21 +2228,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Slide the wheel onto the axle, cross hole first.
 2. Stop at the bushes. One stud of axle stays free.
+3. Check from outside. You should see thin spokes.
 
 **NB**
 
 1. Skyv hjulet inn på akselen med krysshullet først.
 2. Stopp ved bøssingene. La én knott av akselen være fri.
+3. Se fra utsiden. Du skal se tynne eiker.
 
 **RU**
 
 1. Наденьте колесо на ось крестовым отверстием вперёд.
 2. Сдвиньте до втулок. Оставьте одно деление оси свободным.
+3. Снаружи должны быть видны тонкие спицы.
 
 **DE**
 
 1. Schiebe das Rad mit dem Kreuzloch voran auf die Achse.
 2. Halte an den Buchsen an. Eine Noppe der Achse bleibt frei.
+3. Von außen siehst du schmale Speichen.
 
 ### 81 / 111
 
@@ -2384,21 +2388,25 @@ Entwurf von David Luders · © 2020 EV3Lessons.com · Neu gezeichnet von Brick S
 
 1. Slide the wheel onto the axle, cross hole first.
 2. Stop at the bushes. One stud of axle stays free.
+3. Check from outside. You should see thin spokes.
 
 **NB**
 
 1. Skyv hjulet inn på akselen med krysshullet først.
 2. Stopp ved bøssingene. La én knott av akselen være fri.
+3. Se fra utsiden. Du skal se tynne eiker.
 
 **RU**
 
 1. Наденьте колесо на ось крестовым отверстием вперёд.
 2. Сдвиньте до втулок. Оставьте одно деление оси свободным.
+3. Снаружи должны быть видны тонкие спицы.
 
 **DE**
 
 1. Schiebe das Rad mit dem Kreuzloch voran auf die Achse.
 2. Halte an den Buchsen an. Eine Noppe der Achse bleibt frei.
+3. Von außen siehst du schmale Speichen.
 
 ### 87 / 111
 

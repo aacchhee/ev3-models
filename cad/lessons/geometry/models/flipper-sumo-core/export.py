@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
 LESSONS = ROOT / "studio/guides/lessons"
 ROBOT = ROOT / "robots" / HERE.name
-sys.path.insert(0, str(ROOT / "tools"))
+sys.path[:0] = [str(ROOT / "tools"), str(ROOT)]
 from rover_parts import describe, used_parts
 
 
@@ -28,7 +28,7 @@ def pictures(rgb):
         stripe = np.flatnonzero((grey | white).all(axis=1) & (grey.sum(axis=1) > 40))
         if not len(stripe):
             continue
-        start = stripe[0]
+        start = stripe[-3]
         yield from pictures(view[:start].swapaxes(0, axis))
         panels = view[start+18:]
         ink = np.flatnonzero((panels < 255).any(axis=(0, 2)))

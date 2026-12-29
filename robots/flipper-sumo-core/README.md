@@ -10,6 +10,8 @@ Illustrated
 
 [Parts and cables](PARTS.md)
 
+[Python example, simulation and changing ports](PYTHON.md)
+
 Source · [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf)
 
 [Python profiles](profile.json) · `flipper-sumo-core`
@@ -121,16 +123,13 @@ Source · [David Luders](https://ev3lessons.com/RobotDesigns/instructions/Flippe
 [Step 99](guide/99.webp)
 [Step 100](guide/100.webp)
 [Step 101](guide/101.webp)
-
-## Change the batteries · Bytt batterier · Замена батареек · Batterien wechseln
-
-[2.1](guide/102.webp)
-[2.2](guide/103.webp)
-[2.3](guide/104.webp)
-[2.4](guide/105.webp)
-[2.5](guide/106.webp)
-[2.6](guide/107.webp)
-[2.7](guide/108.webp)
-[2.8](guide/109.webp)
-[2.9](guide/110.webp)
-[2.10](guide/111.webp)
+[Step 102](guide/102.webp)
+[Step 103](guide/103.webp)
+[Step 104](guide/104.webp)
+[Step 105](guide/105.webp)
+[Step 106](guide/106.webp)
+[Step 107](guide/107.webp)
+[Step 108](guide/108.webp)
+[Step 109](guide/109.webp)
+[Step 110](guide/110.webp)
+[Step 111](guide/111.webp)

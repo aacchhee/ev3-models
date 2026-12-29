@@ -4511,9 +4511,9 @@
     136
    ],
    "eye": [
-    0.61,
-    -0.54,
-    1
+    0.24,
+    -0.18,
+    -1
    ],
    "only": [],
    "pull": [
@@ -4600,8 +4600,8 @@
    "sourceStep": "21",
    "refs": [],
    "eye": [
-    0.52,
-    -0.46,
+    0.76,
+    -0.56,
     1
    ],
    "join": [
@@ -4617,7 +4617,7 @@
      [
       0,
       0,
-      225
+      200
      ]
     ]
    ],
@@ -4628,19 +4628,23 @@
    "text": [
     [
      "Slide the wheel onto the axle, cross hole first.",
-     "Stop at the bushes. One stud of axle stays free."
+     "Stop at the bushes. One stud of axle stays free.",
+     "Check from outside. You should see thin spokes."
     ],
     [
      "Skyv hjulet inn på akselen med krysshullet først.",
-     "Stopp ved bøssingene. La én knott av akselen være fri."
+     "Stopp ved bøssingene. La én knott av akselen være fri.",
+     "Se fra utsiden. Du skal se tynne eiker."
     ],
     [
      "Наденьте колесо на ось крестовым отверстием вперёд.",
-     "Сдвиньте до втулок. Оставьте одно деление оси свободным."
+     "Сдвиньте до втулок. Оставьте одно деление оси свободным.",
+     "Снаружи должны быть видны тонкие спицы."
     ],
     [
      "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.",
-     "Halte an den Buchsen an. Eine Noppe der Achse bleibt frei."
+     "Halte an den Buchsen an. Eine Noppe der Achse bleibt frei.",
+     "Von außen siehst du schmale Speichen."
     ]
    ],
    "routes": [
@@ -4648,15 +4652,14 @@
     "3-loose"
    ],
    "second": [
-    0.742404,
-    -0.573576,
-    -0.346189
+    0.74,
+    -0.48,
+    -0.69
    ],
    "fixedRoutes": [
     "A-loose",
     "3-loose"
-   ],
-   "secondWhole": true
+   ]
   },
   {
    "id": "wheel-stop-left",
@@ -4850,9 +4853,9 @@
     135
    ],
    "eye": [
-    0.61,
-    -0.54,
-    -1
+    0.24,
+    -0.18,
+    1
    ],
    "only": [],
    "pull": [
@@ -4939,8 +4942,8 @@
    "sourceStep": "34",
    "refs": [],
    "eye": [
-    0.52,
-    -0.46,
+    0.76,
+    -0.56,
     -1
    ],
    "join": [
@@ -4956,7 +4959,7 @@
      [
       0,
       0,
-      -225
+      -200
      ]
     ]
    ],
@@ -4967,19 +4970,23 @@
    "text": [
     [
      "Slide the wheel onto the axle, cross hole first.",
-     "Stop at the bushes. One stud of axle stays free."
+     "Stop at the bushes. One stud of axle stays free.",
+     "Check from outside. You should see thin spokes."
     ],
     [
      "Skyv hjulet inn på akselen med krysshullet først.",
-     "Stopp ved bøssingene. La én knott av akselen være fri."
+     "Stopp ved bøssingene. La én knott av akselen være fri.",
+     "Se fra utsiden. Du skal se tynne eiker."
     ],
     [
      "Наденьте колесо на ось крестовым отверстием вперёд.",
-     "Сдвиньте до втулок. Оставьте одно деление оси свободным."
+     "Сдвиньте до втулок. Оставьте одно деление оси свободным.",
+     "Снаружи должны быть видны тонкие спицы."
     ],
     [
      "Schiebe das Rad mit dem Kreuzloch voran auf die Achse.",
-     "Halte an den Buchsen an. Eine Noppe der Achse bleibt frei."
+     "Halte an den Buchsen an. Eine Noppe der Achse bleibt frei.",
+     "Von außen siehst du schmale Speichen."
     ]
    ],
    "routes": [
@@ -4987,15 +4994,14 @@
     "3-loose"
    ],
    "second": [
-    0.742404,
-    -0.573576,
-    0.346189
+    0.74,
+    -0.48,
+    0.69
    ],
    "fixedRoutes": [
     "A-loose",
     "3-loose"
-   ],
-   "secondWhole": true
+   ]
   },
   {
    "id": "wheel-stop-right",

@@ -9,7 +9,7 @@ HERE = Path(__file__).resolve().parent
 HOME = HERE.with_name("flipper-sumo")
 ROOT = HERE.parents[4]
 ROBOT = ROOT / "robots" / HERE.name
-sys.path[:0] = [str(HOME), str(HERE.parent), str(ROOT / "cad")]
+sys.path[:0] = [str(HOME), str(HERE.parent), str(ROOT / "cad"), str(ROOT)]
 from step_plan import part_rows, load
 
 
