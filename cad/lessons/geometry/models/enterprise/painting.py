@@ -293,10 +293,14 @@ def connections(frame):
             ink.rounded_rectangle((590, 10, 660, 80), 12, fill='#' + draw.PAL[route['colour']])
             ink.text((625, 45), port, font=draw.F(48), fill='white', anchor='mm')
         panels.append(framed(panel))
+    if count := plan['separate'].get(key):
+        if count != len(panels):
+            raise ValueError(f'{key} has {len(panels)} close-ups')
+        return panels
     full = Image.new('RGB', (sum(p.width for p in panels), panels[0].height), 'white')
     for i, panel in enumerate(panels):
         full.paste(panel, (i*panel.width, 0))
-    return full
+    return [full]
 
 
 def render(n, folder):
@@ -322,7 +326,7 @@ def render(n, folder):
             shown = {(sub[h.row], h.centre) for _,_,h in stage(local)[3] if h not in unmarked}
             hidden = {h for h in hidden if (main[h.row], h.centre) not in shown}
     if name in plan['plugs']:
-        extras.append(connections(frame))
+        extras.extend(connections(frame))
     if options := plan['comparisons'].get(name):
         variant = replace(frame, step={**step, **options, 'tags':[]}, before=frame.assembled)
         extras.append(view(variant, options['eye'], complete=True)[0])
