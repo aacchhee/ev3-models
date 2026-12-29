@@ -174,3 +174,7 @@ four-wheel-sumo:
   - ["Each motor turns both wheels on its side through three gears.", "Hver motor driver begge hjulene på sin side via tre tannhjul.", "Каждый мотор через три шестерни вращает оба колеса на своей стороне.", "Jeder Motor treibt über drei Zahnräder beide Räder seiner Seite an."]
   - ["The ultrasonic sensor looks ahead for the other robot.", "Ultralydsensoren ser etter den andre roboten foran seg.", "Ультразвуковой датчик ищет соперника впереди.", "Der Ultraschallsensor sucht vorne nach dem anderen Roboter."]
   - ["The colour sensor looks down for the line at the edge of the ring.", "Fargesensoren ser ned etter streken langs kanten av ringen.", "Датчик цвета смотрит вниз и замечает линию на краю ринга.", "Der Farbsensor erkennt die Linie am Rand des Rings unter dem Roboter."]
+nxt-driving-base:
+  - ["Each NXT motor drives one big wheel.", "Hver NXT-motor driver ett stort hjul.", "Каждый мотор NXT вращает одно большое колесо.", "Jeder NXT-Motor treibt ein großes Rad an."]
+  - ["Run the wheels in opposite directions to turn on the spot.", "Kjør hjulene hver sin vei for å snu på stedet.", "Вращайте колёса в разные стороны, чтобы развернуться на месте.", "Drehen sich die Räder in entgegengesetzte Richtungen, wendet der Roboter auf der Stelle."]
+  - ["Two small rollers support the back as it moves.", "To små ruller støtter roboten bak når den kjører.", "Сзади робот опирается на два маленьких ролика.", "Zwei kleine Rollen stützen den Roboter beim Fahren hinten ab."]

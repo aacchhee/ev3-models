@@ -1,4 +1,4 @@
-"""Generate the reference assembly with the standard library."""
+"""Write assembly.ldr, the finished robot. plan.json counts its parts from 1. Needs only the standard library."""
 from collections import Counter
 from pathlib import Path
 from functools import partial
@@ -7,9 +7,9 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from assembly import part as add, black, blue, yellow, grey, dark, outer_bearing
 
-light, tan = 151, 19  # Housings and axle pins as the PDF colours them
-rows = ['0 NXT Driving Base - static reference',
-        '0 Name: model.ldr', '0 Author: Brick Studio, after Muhannad Al-Khodari / roboticarena.net',
+light, white, tan = 151, 15, 19  # Housings and axle pins as the PDF colours them
+rows = ['0 NXT Driving Base - finished robot',
+        '0 Name: assembly.ldr', '0 Author: Brick Studio, after Muhannad Al-Khodari / roboticarena.net',
         '0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.',
         '0 https://creativecommons.org/licenses/by-nc-sa/4.0/',
         '0 https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf',
@@ -66,13 +66,16 @@ for s in (-1,1):
 
 stage('Page 19 - wheels and retaining levers')
 for s in (-1,1):
-    part(56145, grey, s*150, 0, 0, 'Zyx' if s == 1 else 'zyX')
-    part(55976, black, s*150, 0, 0, 'Zyx')
-    # End cross hole on the axle. The left peg points forwards and the right peg backwards, as drawn.
-    part('33299b', grey, s*178, 0, 0, 'yxZ' if s == 1 else 'yXz')
+    # 2 mm between hub and beam keep the tyre 1.2 mm off the yellow half bush.
+    part(56145, grey, s*155, 0, 0, 'Zyx' if s == 1 else 'zyX')
+    part(55976, black, s*155, 0, 0, 'Zyx')
+    # The end cross hole is level with the end of the axle and the lever touches the rim.
+    # The left peg points forwards and the right peg backwards, as drawn.
+    part('33299b', grey, s*180, 0, 0, 'yxZ' if s == 1 else 'yXz')
 
-stage('Page 20 - NXT, motor ports forward, cables omitted')
-part(53788, light, 0, -110, -40)
+# Page 20 has an NXT brick. The EV3 brick sits on the same four pins, here with its rechargeable battery.
+stage('EV3 brick, ports A to D forward')
+part('95646c01', white, 0, -200, -80)
 
 stage('Pages 21-24 - rear rollers')
 for s in (-1,1):
@@ -83,16 +86,16 @@ for s in (-1,1):
     part(3749, tan, s*110, 40, -200, 'xyz' if s == 1 else 'XyZ')
     part('4185a', grey, s*115, 40, -200, 'Zyx')
 
-# The two hubs are part of the motor shortcuts. Four plug ends are omitted.
-# Page 25, by part family. The 4L upright axles and 8L wheel axles are distinct.
+# The two hubs are part of the motor shortcuts. The cables are in plan.json.
+# Page 25 by part family, with the EV3 brick instead of the NXT. The 4L upright axles and 8L wheel axles are distinct.
 expected = Counter({
-    '3749': 2, '43093': 2, '6558': 2, '32123a': 4, '3705': 2, '53788': 1,
+    '3749': 2, '43093': 2, '6558': 2, '32123a': 4, '3705': 2, '95646c01': 1,
     '59443': 2, '55976': 2, '32034': 1, '3707': 2, '2780': 26, '33299b': 2,
     '56145': 2, '4185a': 2, '4519': 4, '6629': 4, '53787': 2, '40490': 1,
     '32009': 2, '32523': 2, '32140': 2, '32526': 2, '32209': 2,
 })
 parts = [row.split() for row in rows if row.startswith('1 ')]
-counts = Counter(fields[-1][:-4] for fields in parts)
+counts = Counter(fields[-1].removesuffix('.dat') for fields in parts)
 assert counts == expected, (expected-counts, counts-expected)
 # Check the three upper motor holes and separate transverse bridge, pages 1, 9 and 10.
 for pid, depth in [('2780', -20), ('3705', -40), ('32123a', -40),
@@ -100,5 +103,5 @@ for pid, depth in [('2780', -20), ('3705', -40), ('32123a', -40),
     actual = [int(p[4]) for p in parts if p[-1] == pid+'.dat' and p[3] == '-40'
               and (pid != '2780' or abs(int(p[2])) == 70)]
     assert actual == [depth] * (2 if pid == '2780' else expected[pid]), (pid,actual)
-Path(__file__).with_name('model.ldr').write_text('\n'.join(rows) + '\n', encoding='utf-8', newline='\n')
+Path(__file__).with_name('assembly.ldr').write_text('\n'.join(rows) + '\n', encoding='utf-8', newline='\n')
 print(sum(row.startswith('1 ') for row in rows), 'part placements')

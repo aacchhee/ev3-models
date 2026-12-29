@@ -1,4 +1,4 @@
-"""Draw the public plates of Seesaw and NXT Driving Base: earlier parts pale, new parts in colour with a violet outline.
+"""Draw the public plates of Seesaw: earlier parts pale, new parts in colour with a violet outline.
 
 Usage: python3 -B plates.py FOLDER_WITH_LDRAW_ZIP [NAME ...]
 Writes to lessons/cad-tracked and names every new part that can hardly be seen.
@@ -12,8 +12,6 @@ PLATES = {
     "seesaw-linkage-p5": ("seesaw", (1, 46), (47, 58), 0, [1, -.45, .75]),
     # The gap between the two riders is drawn shorter than in the model.
     "seesaw-riders-p8": ("seesaw", (1, 74), (75, 148), -220, [.9, -.35, -.5]),
-    # Page 24 of the author hides the new part. This is the right side, seen slightly from below.
-    "nxt-driving-base-rollers-p24": ("nxt-driving-base", (1, 68), (69, 73), 0, [1, .3, -.7]),
 }
 
 

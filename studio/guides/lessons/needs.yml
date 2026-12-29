@@ -192,15 +192,18 @@ nxt-camp-bot:
     - ["Use the EV3 brick in place of the NXT brick.", "Bruk EV3-klossen i stedet for NXT-klossen.", "Используйте блок EV3 вместо блока NXT.", "Verwende den EV3-Stein anstelle des NXT-Steins."]
 nxt-driving-base:
   base:
-    - ["LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797", "LEGO NXT Education 9797"]
-  fit:
-    - ["Large EV3 motors do not fit the frame.", "Store EV3-motorer passer ikke i rammen.", "Большие моторы EV3 не помещаются в раму.", "Große EV3-Motoren passen nicht in den Rahmen."]
+    - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
+  devices:
+    - ["2 NXT motors (53787). Large EV3 motors do not fit.", "2 NXT-motorer (53787). Store EV3-motorer passer ikke.", "2 мотора NXT (53787). Большие моторы EV3 не подходят.", "2 NXT-Motoren (53787). Große EV3-Motoren passen nicht."]
+  frame:
+    - ["2 axles with a stop, 5½ holes long (32209)", "2 akslinger med stopper, 5½ hull lange (32209)", "2 оси с упором длиной 5½ отверстий (32209)", "2 Achsen mit Anschlag, 5½ Löcher lang (32209)"]
+  wheels:
+    - ["2 rims (56145) and 2 big tyres (55976)", "2 felger (56145) og 2 store dekk (55976)", "2 диска (56145) и 2 большие шины (55976)", "2 Felgen (56145) und 2 große Reifen (55976)"]
+  start:
+    - ["Left and right are the robot's own, seen from behind.", "Venstre og høyre er robotens egne, sett bakfra.", "Лево и право указаны для самого робота, если смотреть сзади.", "Links und rechts gelten für den Roboter selbst, von hinten gesehen."]
   cables:
-    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
-  code:
-    - ["Fit the EV3 brick in place of the NXT brick in steps 35–36.", "Monter EV3-klossen i stedet for NXT-klossen i trinn 35–36.", "На шагах 35–36 установите блок EV3 вместо блока NXT.", "Setze in den Schritten 35–36 den EV3-Stein anstelle des NXT-Steins ein."]
-  details:
-    - ["The last page of the original PDF lists the parts.", "Delelisten står på siste side i den originale PDF-en.", "Список деталей есть на последней странице исходного PDF.", "Die Teileliste steht auf der letzten Seite der Original-PDF."]
+    - ["Use two 35 cm cables from set 45544. Plug the left motor into B and the right motor into C.", "Bruk to kabler på 35 cm fra sett 45544. Koble venstre motor til B og høyre motor til C.", "Возьмите два кабеля по 35 см из набора 45544. Подключите левый мотор к B, правый к C.", "Nimm zwei 35 cm lange Kabel aus Set 45544. Schließe den linken Motor an B und den rechten an C an."]
+    - ["Coloured lines show black cables. The sign on a cable names its port.", "Fargede linjer viser svarte kabler. Skiltet på en kabel viser porten.", "Цветные линии показывают чёрные кабели. Знак на кабеле называет его порт.", "Farbige Linien zeigen schwarze Kabel. Das Schild am Kabel nennt den Anschluss."]
 nxt-rov3r:
   devices:
     - ["LEGO NXT motors and sensors", "Motorer og sensorer fra LEGO NXT", "Моторы и датчики LEGO NXT", "Motoren und Sensoren von LEGO NXT"]
