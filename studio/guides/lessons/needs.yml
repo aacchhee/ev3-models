@@ -35,9 +35,15 @@ cyberbot:
   base:
     - ["Core Set 45544 + the parts below", "Grunnsett 45544 + delene nedenfor", "Базовый набор 45544 + детали ниже", "Basis-Set 45544 + folgende Teile"]
   devices:
-    - ["3 NXT motors. Large EV3 motors do not fit.", "3 NXT-motorer. Store EV3-motorer passer ikke.", "3 мотора NXT. Большие моторы EV3 не подходят.", "3 NXT-Motoren. Große EV3-Motoren passen nicht."]
+    - ["3 NXT motors (53787). Large EV3 motors do not fit.", "3 NXT-motorer (53787). Store EV3-motorer passer ikke.", "3 мотора NXT (53787). Большие моторы EV3 не подходят.", "3 NXT-Motoren (53787). Große EV3-Motoren passen nicht."]
   alternatives:
     - ["Steps 51 and 54 show alternatives for 2 beams and the large tyres.", "Trinn 51 og 54 viser alternativer til 2 bjelker og de store dekkene.", "Замены для 2 балок и больших шин показаны на шагах 51 и 54.", "Die Schritte 51 und 54 zeigen Ersatz für 2 Balken und die großen Reifen."]
+  start:
+    - ["Left and right are the robot's own, seen from behind.", "Venstre og høyre er robotens egne, sett bakfra.", "Лево и право указаны для самого робота, если смотреть сзади.", "Links und rechts gelten für den Roboter selbst, von hinten gesehen."]
+  cables:
+    - ["All cables are in set 45544: 25 cm for A, 1 and 4, 35 cm for B and C, 50 cm for the colour sensor.", "Alle kablene ligger i sett 45544: 25 cm til A, 1 og 4, 35 cm til B og C, 50 cm til fargesensoren.", "Все кабели есть в наборе 45544: 25 см для A, 1 и 4, 35 см для B и C, 50 см для датчика цвета.", "Alle Kabel sind im Set 45544: 25 cm für A, 1 und 4, 35 cm für B und C, 50 cm für den Farbsensor."]
+    - ["Coloured lines show black cables. The sign on a cable names its port.", "Fargede linjer viser svarte kabler. Skiltet på en kabel viser porten.", "Цветные линии показывают чёрные кабели. Знак на кабеле называет его порт.", "Farbige Linien zeigen schwarze Kabel. Das Schild am Kabel nennt den Anschluss."]
+    - ["Leave earlier cables plugged in, even where a drawing leaves them out.", "La kablene du har koblet til før, stå i, også når tegningen ikke viser dem.", "Не отключайте уже подключённые кабели, даже если их нет на рисунке.", "Lass schon angeschlossene Kabel stecken, auch wenn eine Zeichnung sie weglässt."]
   code:
     - ["Use the EV3 brick, ultrasonic sensor and colour sensor. The touch sensor can be NXT or EV3.", "Bruk EV3-klossen, ultralydsensoren og fargesensoren fra EV3. Trykksensoren kan være fra NXT eller EV3.", "Используйте блок, ультразвуковой датчик и датчик цвета EV3. Датчик касания подойдёт от NXT или EV3.", "Verwende EV3-Stein, EV3-Ultraschallsensor und EV3-Farbsensor. Der Berührungssensor kann von NXT oder EV3 sein."]
 discovery:

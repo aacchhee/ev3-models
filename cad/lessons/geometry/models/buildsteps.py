@@ -14,6 +14,7 @@ MODEL/author.ldr   the author's placements, converted from the LXF. Part numbers
                    and the building order goes into order.ldr and STEPS.md, so model.ldr and BUILD.md stay as they are.
 MODEL/plan.json    {"fix": {"57": ["why", "1 1 170 ..."]}   optional: our correction of a row that cannot be built as the author placed it.
                                                           For another part the reason must say "instead of",
+                   "without": {"19": "why"}              optional: parts of the author that our version leaves out,
                    "add": [["why", "1 1 170 ..."]]       optional: parts of ours that the author's file lacks. Their numbers go on after his,
                    "finished": 37                        optional: the last step of the author's robot. The steps after it swap parts
                                   for an option of ours. They go into option.ldr, and the author's picture stands at this step.
@@ -134,11 +135,15 @@ def tray(parts, cables={}):
     return " ".join(f"{k}:{n}" for k, n in count.items())
 
 
-def check(plan, total):
+# Cables and sections of a legacy plan. The model's own script draws them.
+LEADS = {"routes", "fixedRoutes", "tags", "sockets", "detail", "carried", "pale"}
+
+
+def check(plan, total, without=()):
     done, loose = [], set()
     for n, step in enumerate(plan, 1):
         refs, join, only = step["refs"], step.get("join", []), step.get("only")
-        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone"}
+        extra = set(step) - {"chapter", "refs", "only", "join", "away", "draw", "cables", "eye", "pull", "slide", "plugs", "plugPull", "arrows", "text", "note", "below", "unplug", "off", "back", "again", "turned", "page", "own", "stay", "flip", "side", "alone"} - LEADS
         assert not extra, (n, extra)
         assert not set(refs) & set(done) and len(set(refs)) == len(refs), (n, "part used twice", sorted(set(refs) & set(done)))
         assert set(join) <= loose, (n, "joins parts that are not in a separate group", sorted(set(join)-loose))
@@ -158,7 +163,8 @@ def check(plan, total):
         eye = step.get("eye", [1, 0, 1])
         assert len(eye) == 3 and (eye[0] or eye[2]) and all(map(math.isfinite, eye)), (n, "eye")
     assert not loose, ("separate groups that never join", sorted(loose))
-    assert sorted(done) == list(range(1, total+1)), ("missing", sorted(set(range(1, total+1))-set(done)))
+    used = sorted(set(range(1, total+1))-set(without))
+    assert sorted(done) == used, ("missing", sorted(set(used)-set(done)))
     assert "chapter" in plan[0]
 
 
@@ -503,11 +509,13 @@ def main():
             assert (line.split()[14] == lines[int(ref)-1].split()[14] or "instead of" in why) and line != lines[int(ref)-1], ref
             lines[int(ref)-1] = line
             notes.append(f"0 // Changed by Brick Studio, part {ref} of the author's file: {why}")
+        without = {int(ref): why for ref, why in book.get("without", {}).items()}
+        notes += [f"0 // Left out by Brick Studio, part {ref} of the author's file: {why}" for ref, why in without.items()]
         for why, line in book.get("add", []):
             lines.append(line)
             notes.append(f"0 // Added by Brick Studio, part {len(lines)}: {why}")
         parts = [piece(line) for line in lines]
-        check(plan, len(parts))
+        check(plan, len(parts), without)
         ours = source.name == "model.ldr"
         model, build_file = ("order.ldr", "STEPS.md") if ours else ("model.ldr", "BUILD.md")
         head = [line for line in source.read_text(encoding="utf-8-sig").splitlines() if line.startswith("0") and not (ours and re.match(r"0 (STEP|//)", line))]
@@ -602,7 +610,7 @@ def main():
         return views
 
     sights = texts()
-    print(f"{a.model}: {len(plan)} steps, {len(parts)} parts, all used once")
+    print(f"{a.model}: {len(plan)} steps, {len(parts)-(0 if stable else len(without))} parts, all used once")
     if not a.draw: return
     wanted = None
     if a.only:
@@ -756,6 +764,7 @@ def draw(jobs, plan, parts, sights, known, library, folder, source, routes=None)
         if detail := plan[n-1].get("detail"):
             from cutaway import cutaway
             panels.append(framed(cutaway(library, parts, detail)))
+        panels += [framed(p) for p in plan[n-1].get("panels", [])]
         if panels: beside(folder/file, panels)
         for path in small.values(): path.unlink(missing_ok=True)
         own = {*plan[n-1]["refs"], *(f"plug {w}" for w in plan[n-1].get("plugs", []))} if len(plan[n-1]["refs"]) < 20 else ()

@@ -6,23 +6,23 @@
 
 **EN**
 
-1. Left and right are the robot's own, seen from behind.
-2. Turn the underside of the grey 5 by 7 frame towards you. Push a black pin into each of the two middle holes of each long side.
+1. Turn the underside of the grey 5 by 7 frame towards you.
+2. Push a black pin into each of the two middle holes of each long side.
 
 **NB**
 
-1. Høyre og venstre er robotens egne, sett bakfra.
-2. Vend undersiden av den grå 5 x 7-rammen mot deg. Skyv en svart pinne inn i hvert av de to midterste hullene på hver langside.
+1. Vend undersiden av den grå 5 x 7-rammen mot deg.
+2. Skyv en svart pinne inn i hvert av de to midterste hullene på hver langside.
 
 **RU**
 
-1. Лево и право указаны для самого робота, если смотреть сзади.
-2. Поверните серую раму 5 на 7 нижней стороной к себе. В два средних отверстия каждой длинной стороны вставьте по чёрному штифту.
+1. Поверните серую раму 5 на 7 нижней стороной к себе.
+2. В два средних отверстия каждой длинной стороны вставьте по чёрному штифту.
 
 **DE**
 
-1. Links und rechts gelten vom Roboter aus, von hinten gesehen.
-2. Drehe die Unterseite des grauen 5x7-Rahmens zu dir. Stecke in die zwei mittleren Löcher jeder Längsseite je einen schwarzen Stift.
+1. Drehe die Unterseite des grauen 5x7-Rahmens zu dir.
+2. Stecke in die zwei mittleren Löcher jeder Längsseite je einen schwarzen Stift.
 
 64179-71 × 1 2780-0 × 4
 
@@ -429,18 +429,22 @@
 **EN**
 
 1. Press the bottom hole of a grey 9-hole beam onto the front blue pin.
+2. The beam is still loose. Step 36 holds it.
 
 **NB**
 
 1. Trykk det nederste hullet i en grå 9-hulls bjelke på den fremre blå pinnen.
+2. Bjelken er fortsatt løs. Trinn 36 holder den fast.
 
 **RU**
 
 1. На передний синий штифт наденьте нижним отверстием серую балку на 9 отверстий.
+2. Балка пока не закреплена. Её закрепит шаг 36.
 
 **DE**
 
 1. Drücke einen grauen Balken mit 9 Löchern mit dem untersten Loch auf den vorderen blauen Stift.
+2. Der Balken ist noch lose. Schritt 36 hält ihn fest.
 
 40490-71 × 1
 
@@ -689,28 +693,28 @@
 **EN**
 
 1. Seen from behind, the touch sensor goes on the left pegs and the ultrasonic sensor on the right pegs.
-2. The three holes of each sensor are on top, the orange parts face forwards.
-3. An EV3 touch or ultrasonic sensor fits here too (calculated, not built). Our program reads only the EV3 ultrasonic sensor, but both kinds of touch sensor.
+2. The three holes of each sensor are on top. The button and the eyes face forwards.
+3. An NXT touch sensor fits here too (calculated, not built).
 
 **NB**
 
 1. Sett bakfra skal trykksensoren på de venstre tappene og ultralydsensoren på de høyre.
-2. De tre hullene på hver sensor er øverst, og de oransje delene vender fremover.
-3. En trykk- eller ultralydsensor fra EV3 passer også her (beregnet, ikke bygget). Programmet vårt leser bare ultralydsensoren fra EV3, men begge typer trykksensor.
+2. De tre hullene på hver sensor er øverst. Knappen og øynene vender fremover.
+3. En trykksensor fra NXT passer også her (beregnet, ikke bygget).
 
 **RU**
 
 1. Если смотреть сзади, датчик касания садится на левые штыри, а ультразвуковой датчик на правые.
-2. Три отверстия каждого датчика сверху, оранжевые детали смотрят вперёд.
-3. Датчики касания и ультразвука EV3 тоже подходят (рассчитано, но не собрано). Наша программа читает только ультразвуковой датчик EV3, а датчик касания подойдёт любой: NXT или EV3.
+2. Три отверстия каждого датчика сверху. Кнопка и глаза смотрят вперёд.
+3. Датчик касания NXT тоже подходит (рассчитано, но не собрано).
 
 **DE**
 
 1. Von hinten gesehen kommt der Berührungssensor auf die linken Zapfen und der Ultraschallsensor auf die rechten.
-2. Die drei Löcher jedes Sensors sind oben, die orangen Teile zeigen nach vorn.
-3. Ein Berührungs- oder Ultraschallsensor des EV3 passt auch hier (berechnet, nicht gebaut). Unser Programm liest nur den Ultraschallsensor des EV3, aber beide Arten von Berührungssensoren.
+2. Die drei Löcher jedes Sensors sind oben. Der Knopf und die Augen zeigen nach vorn.
+3. Ein Berührungssensor des NXT passt auch hier (berechnet, nicht gebaut).
 
-53793-151 × 1 53792-151 × 1
+95648-15 × 1 95652-15 × 1
 
 ![27](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-27.png)
 
@@ -718,21 +722,25 @@
 
 **EN**
 
-1. First plug a 35 cm cable into the back of each sensor, on the robot there is no room to do it.
+1. First plug a 25 cm cable into the back of each sensor, on the robot there is no room to do it.
+2. The latch of each plug faces down.
 
 **NB**
 
-1. Sett først en kabel på 35 cm inn bak i hver sensor, for på roboten er det ikke plass til det.
+1. Sett først en kabel på 25 cm inn bak i hver sensor, for på roboten er det ikke plass til det.
+2. Låsetappen på hver plugg vender ned.
 
 **RU**
 
-1. Сначала вставьте сзади в каждый датчик кабель 35 см: на роботе для этого не хватит места.
+1. Сначала вставьте сзади в каждый датчик кабель 25 см: на роботе для этого не хватит места.
+2. Защёлка каждого штекера смотрит вниз.
 
 **DE**
 
-1. Stecke zuerst hinten in jeden Sensor ein 35-cm-Kabel, am Roboter ist dafür kein Platz mehr.
+1. Stecke zuerst hinten in jeden Sensor ein 25-cm-Kabel, am Roboter ist dafür kein Platz mehr.
+2. Die Rastnase jedes Steckers zeigt nach unten.
 
-11146-0 × 2
+11145-0 × 2
 
 ![28](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-28.png)
 
@@ -784,35 +792,35 @@
 
 ![30](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-30.png)
 
-## Brick · Kloss · Блок · Stein
+## EV3 brick · EV3-kloss · Блок EV3 · EV3-Stein
 
 ### 31 / 74
 
 **EN**
 
-1. Put charged batteries in the brick first. In the finished robot you cannot open the lid without taking the brick out.
-2. The edge with the letters A, B and C is the front.
-3. An EV3 brick fits too (calculated, not built). It has no hole for the lower black pin of the next steps: leave that pin out on both sides.
+1. Put the rechargeable battery or six AA batteries into the EV3 brick now.
+2. On the finished robot, the lid only opens after you take the EV3 brick out.
+3. The edge with the letters A to D is the front.
 
 **NB**
 
-1. Sett ladede batterier i klossen først. På den ferdige roboten får du ikke opp lokket uten å ta ut klossen.
-2. Kanten med bokstavene A, B og C er foran.
-3. En EV3-kloss passer også (beregnet, ikke bygget). Den har ikke hull til den nederste svarte pinnen i de neste trinnene: Utelat den pinnen på begge sider.
+1. Sett det oppladbare batteriet eller seks AA-batterier i EV3-klossen nå.
+2. På den ferdige roboten får du ikke opp lokket uten å ta ut EV3-klossen.
+3. Kanten med bokstavene A til D er foran.
 
 **RU**
 
-1. Сначала вставьте в блок заряженные батареи. В готовом роботе крышку не открыть, не сняв блок.
-2. Край с буквами A, B и C передний.
-3. Блок EV3 тоже подходит (рассчитано, но не собрано). В нём нет отверстия для нижнего чёрного штифта из следующих шагов: не ставьте этот штифт ни с одной стороны.
+1. Сейчас вставьте в блок EV3 аккумулятор или шесть батареек AA.
+2. В готовом роботе крышку не открыть, не сняв блок EV3.
+3. Край с буквами от A до D передний.
 
 **DE**
 
-1. Lege zuerst geladene Batterien in den Stein. Am fertigen Roboter lässt sich der Deckel nur öffnen, wenn du den Stein ausbaust.
-2. Die Kante mit den Buchstaben A, B und C ist vorn.
-3. Ein EV3-Stein passt auch (berechnet, nicht gebaut). Er hat kein Loch für den unteren schwarzen Stift der nächsten Schritte: Lass diesen Stift auf beiden Seiten weg.
+1. Setze jetzt den Akku oder sechs AA-Batterien in den EV3-Stein ein.
+2. Am fertigen Roboter lässt sich der Deckel nur öffnen, wenn du den EV3-Stein ausbaust.
+3. Die Kante mit den Buchstaben A bis D ist vorn.
 
-53788-151 × 1
+95646c01-15 × 1
 
 ![31](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-31.png)
 
@@ -820,21 +828,21 @@
 
 **EN**
 
-1. On the right side, push the round end of a blue axle pin into the third top hole from the back and a black pin two holes below it.
+1. On the right side, push the round end of a blue axle pin into the third top hole from the back.
 
 **NB**
 
-1. På høyre side skyver du den runde enden av en blå akselpinne inn i det tredje hullet bakfra i den øverste raden, og en svart pinne to hull under.
+1. På høyre side skyver du den runde enden av en blå akselpinne inn i det tredje hullet bakfra i den øverste raden.
 
 **RU**
 
-1. Справа вставьте круглым концом синий штифт с осью в третье сзади верхнее отверстие, а чёрный штифт на два отверстия ниже.
+1. Справа вставьте круглым концом синий штифт с осью в третье сзади верхнее отверстие.
 
 **DE**
 
-1. Stecke rechts einen blauen Achsstift mit dem runden Ende in das dritte obere Loch von hinten und zwei Löcher darunter einen schwarzen Stift.
+1. Stecke rechts einen blauen Achsstift mit dem runden Ende in das dritte obere Loch von hinten.
 
-43093-1 × 1 2780-0 × 1
+43093-1 × 1
 
 ![32](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-32.png)
 
@@ -842,19 +850,19 @@
 
 **EN**
 
-1. Push another black pin into the second top hole from the front.
+1. Push a black pin into the second top hole from the front.
 
 **NB**
 
-1. Skyv en svart pinne til inn i det andre hullet forfra i den øverste raden.
+1. Skyv en svart pinne inn i det andre hullet forfra i den øverste raden.
 
 **RU**
 
-1. Ещё один чёрный штифт вставьте во второе спереди верхнее отверстие.
+1. Чёрный штифт вставьте во второе спереди верхнее отверстие.
 
 **DE**
 
-1. Ein weiterer schwarzer Stift kommt in das zweite obere Loch von vorn.
+1. Stecke einen schwarzen Stift in das zweite obere Loch von vorn.
 
 2780-0 × 1
 
@@ -878,7 +886,7 @@
 
 1. Mache links dasselbe.
 
-43093-1 × 1 2780-0 × 2
+43093-1 × 1 2780-0 × 1
 
 ![34](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-34.png)
 
@@ -886,23 +894,27 @@
 
 **EN**
 
-1. Plug a 35 cm cable into the back of each drive motor and lay both forwards over the frame.
-2. Lay the two sensor cables to the back.
+1. Plug a 35 cm cable into the back of each drive motor, with the latch up.
+2. Lead both cables through the gap between the motors and forwards over the frame.
+3. Lay the two sensor cables on top of them, to the back.
 
 **NB**
 
-1. Sett en kabel på 35 cm inn bak i hver drivmotor og legg begge fremover over rammen.
-2. Legg de to sensorkablene bakover.
+1. Sett en kabel på 35 cm inn bak i hver drivmotor, med låsetappen opp.
+2. Før begge kablene gjennom åpningen mellom motorene og fremover over rammen.
+3. Legg de to sensorkablene oppå dem, bakover.
 
 **RU**
 
-1. Вставьте сзади в каждый ведущий мотор кабель 35 см и проложите оба вперёд поверх рамы.
-2. Два кабеля датчиков проложите назад.
+1. Вставьте сзади в каждый ведущий мотор кабель 35 см защёлкой вверх.
+2. Проведите оба кабеля через промежуток между моторами и вперёд поверх рамы.
+3. Сверху на них положите два кабеля датчиков, назад.
 
 **DE**
 
-1. Stecke hinten in jeden Fahrmotor ein 35-cm-Kabel und lege beide nach vorn über den Rahmen.
-2. Lege die beiden Sensorkabel nach hinten.
+1. Stecke hinten in jeden Fahrmotor ein 35-cm-Kabel, die Rastnase nach oben.
+2. Führe beide Kabel durch die Lücke zwischen den Motoren und nach vorn über den Rahmen.
+3. Lege die beiden Sensorkabel darauf, nach hinten.
 
 11146-0 × 2
 
@@ -912,23 +924,23 @@
 
 **EN**
 
-1. Hold the brick above the motors and slide it to the right onto the bent beam and the 9-hole beam.
-2. All pins must go in.
+1. Hold the EV3 brick above the motors and slide it to the right onto the bent beam and the 9-hole beam.
+2. Both pins must go in. All cables lie under the EV3 brick, none is pinched.
 
 **NB**
 
-1. Hold klossen over motorene og skyv den mot høyre inn på den vinklede bjelken og 9-hulls bjelken.
-2. Alle pinnene skal inn.
+1. Hold EV3-klossen over motorene og skyv den mot høyre inn på den vinklede bjelken og 9-hulls bjelken.
+2. Begge pinnene skal inn. Alle kablene ligger under EV3-klossen, og ingen er klemt.
 
 **RU**
 
-1. Держите блок над моторами и сдвиньте его вправо к изогнутой балке и балке на 9 отверстий.
-2. Все штифты должны войти.
+1. Держите блок EV3 над моторами и сдвиньте его вправо к изогнутой балке и балке на 9 отверстий.
+2. Оба штифта должны войти. Все кабели лежат под блоком EV3 и не зажаты.
 
 **DE**
 
-1. Halte den Stein über die Motoren und schiebe ihn nach rechts an den geknickten Balken und den Balken mit 9 Löchern.
-2. Alle Stifte müssen hinein.
+1. Halte den EV3-Stein über die Motoren und schiebe ihn nach rechts an den geknickten Balken und den Balken mit 9 Löchern.
+2. Beide Stifte müssen hinein. Alle Kabel liegen unter dem EV3-Stein, keines ist eingeklemmt.
 
 
 
@@ -938,23 +950,23 @@
 
 **EN**
 
-1. Keep holding the brick and close the left side like the right one.
-2. The dark grey bent beam goes on the two blue axle pins, the rear blue pin and the lower black pin.
+1. Keep holding the EV3 brick and close the left side like the right one.
+2. The dark grey bent beam goes on the two blue axle pins and the rear blue pin.
 
 **NB**
 
-1. Fortsett å holde klossen, og lukk venstre side på samme måte som den høyre.
-2. Den mørkegrå vinklede bjelken går på de to blå akselpinnene, den bakre blå pinnen og den nederste svarte pinnen.
+1. Fortsett å holde EV3-klossen, og lukk venstre side på samme måte som den høyre.
+2. Den mørkegrå vinklede bjelken går på de to blå akselpinnene og den bakre blå pinnen.
 
 **RU**
 
-1. Продолжайте держать блок и закройте левую сторону так же, как правую.
-2. Тёмно-серая изогнутая балка садится на два синих штифта с осью, задний синий штифт и нижний чёрный штифт.
+1. Продолжайте держать блок EV3 и закройте левую сторону так же, как правую.
+2. Тёмно-серая изогнутая балка садится на два синих штифта с осью и задний синий штифт.
 
 **DE**
 
-1. Halte den Stein weiter fest und schließe die linke Seite wie die rechte.
-2. Der dunkelgraue geknickte Balken kommt auf die beiden blauen Achsstifte, den hinteren blauen Stift und den unteren schwarzen Stift.
+1. Halte den EV3-Stein weiter fest und schließe die linke Seite wie die rechte.
+2. Der dunkelgraue geknickte Balken kommt auf die beiden blauen Achsstifte und den hinteren blauen Stift.
 
 32009-72 × 1
 
@@ -1114,21 +1126,25 @@
 
 **EN**
 
-1. Plug a 20 or 25 cm cable into the socket under the motor and lead it up behind the motor, between the two bent beams.
+1. Plug a 25 cm cable into the socket under the motor, with the latch to the back.
+2. Lead it up behind the motor, between the two bent beams.
 
 **NB**
 
-1. Sett en kabel på 20 eller 25 cm i kontakten under motoren, og før den opp bak motoren, mellom de to vinklede bjelkene.
+1. Sett en kabel på 25 cm i kontakten under motoren, med låsetappen bakover.
+2. Før den opp bak motoren, mellom de to vinklede bjelkene.
 
 **RU**
 
-1. Вставьте кабель 20 или 25 см в разъём снизу мотора и выведите его вверх за мотором, между двумя изогнутыми балками.
+1. Вставьте кабель 25 см в разъём снизу мотора защёлкой назад.
+2. Выведите его вверх за мотором, между двумя изогнутыми балками.
 
 **DE**
 
-1. Stecke ein 20- oder 25-cm-Kabel in die Buchse unten am Motor und führe es hinter dem Motor nach oben, zwischen den beiden geknickten Balken.
+1. Stecke ein 25-cm-Kabel in die Buchse unten am Motor, die Rastnase nach hinten.
+2. Führe es hinter dem Motor nach oben, zwischen den beiden geknickten Balken.
 
-55804-0 × 1
+11145-0 × 1
 
 ![44](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-44.png)
 
@@ -1184,19 +1200,19 @@
 
 **EN**
 
-1. Plug the short cable into A.
+1. Plug the cable of the front motor into A.
 
 **NB**
 
-1. Sett den korte kabelen i port A.
+1. Sett kabelen fra frontmotoren i port A.
 
 **RU**
 
-1. Подключите короткий кабель к порту A.
+1. Подключите кабель переднего мотора к порту A.
 
 **DE**
 
-1. Stecke das kurze Kabel in Anschluss A.
+1. Stecke das Kabel des vorderen Motors in Anschluss A.
 
 
 
@@ -1381,7 +1397,7 @@
 **RU**
 
 1. Соберите два колеса: наденьте каждую большую шину на серый диск.
-2. Нет больших шин (55976)? Подойдут и два колеса из базового набора 45544 (обод 56908, шина 41897; рассчитано, не проверено).
+2. Нет больших шин (55976)? Подойдут и два колеса из базового набора 45544: диск 56908, шина 41897 (рассчитано, не проверено).
 
 **DE**
 
@@ -1448,19 +1464,19 @@
 
 **EN**
 
-1. Then plug in the sensor cables at the back of the brick: the touch sensor into 1, the ultrasonic sensor into 4.
+1. Then plug in the sensor cables at the back of the EV3 brick: the touch sensor into 1, the ultrasonic sensor into 4.
 
 **NB**
 
-1. Koble så til sensorkablene bak på klossen: trykksensoren til 1, ultralydsensoren til 4.
+1. Koble så til sensorkablene bak på EV3-klossen: trykksensoren til 1, ultralydsensoren til 4.
 
 **RU**
 
-1. Затем подключите кабели датчиков сзади к блоку: датчик касания к 1, ультразвуковой датчик к 4.
+1. Затем подключите кабели датчиков сзади к блоку EV3: датчик касания к 1, ультразвуковой датчик к 4.
 
 **DE**
 
-1. Stecke dann die Sensorkabel hinten in den Stein: den Berührungssensor in 1, den Ultraschallsensor in 4.
+1. Stecke dann die Sensorkabel hinten in den EV3-Stein: den Berührungssensor in 1, den Ultraschallsensor in 4.
 
 
 
@@ -1492,27 +1508,27 @@
 
 **EN**
 
-1. Leave the power off and turn both big wheels, the small rear wheel and the orange hub of the front motor by hand: nothing may rub and no cable may touch them.
-2. Press the orange button: it must spring back.
-3. It only feels things about 3 to 4 cm high, because the front motor sticks out further above them.
+1. With the power off, turn both big wheels, the small rear wheel and the orange hub by hand. Nothing may rub or touch a cable.
+2. Press the red button: it must spring back.
+3. It only feels low things in front of the left side, about 3 to 4 cm high. The front motor and the ultrasonic sensor stick out further.
 
 **NB**
 
-1. La strømmen være av, og drei begge de store hjulene, det lille bakhjulet og det oransje navet på frontmotoren for hånd: Ingenting må gnisse, og ingen kabel må komme borti dem.
-2. Trykk på den oransje knappen: Den skal sprette tilbake.
-3. Den merker bare ting som er omtrent 3 til 4 cm høye, for over dem stikker frontmotoren lenger frem.
+1. Med strømmen av dreier du begge de store hjulene, det lille bakhjulet og det oransje navet for hånd. Ingenting må gnisse eller komme borti en kabel.
+2. Trykk på den røde knappen: Den skal sprette tilbake.
+3. Den merker bare lave ting foran venstre side, omtrent 3 til 4 cm høye. Frontmotoren og ultralydsensoren stikker lenger frem.
 
 **RU**
 
-1. Не включая питание, поверните рукой оба больших колеса, маленькое заднее колесо и оранжевую ступицу переднего мотора: ничто не должно тереться или задевать кабели.
-2. Нажмите оранжевую кнопку: она должна вернуться сама.
-3. Она чувствует только предметы высотой примерно 3–4 см, потому что над ними дальше выступает передний мотор.
+1. При выключенном питании поверните рукой оба больших колеса, маленькое заднее колесо и оранжевую ступицу. Ничто не должно тереться или задевать кабель.
+2. Нажмите красную кнопку: она должна вернуться сама.
+3. Она чувствует только низкие предметы перед левой стороной, высотой примерно 3–4 см. Передний мотор и ультразвуковой датчик выступают дальше.
 
 **DE**
 
-1. Lass den Strom aus und drehe die beiden großen Räder, das kleine Hinterrad und die orange Nabe des vorderen Motors von Hand: Nichts darf reiben und kein Kabel darf sie berühren.
-2. Drücke den orangen Knopf: Er muss zurückspringen.
-3. Er spürt nur Dinge, die etwa 3 bis 4 cm hoch sind, weil darüber der vordere Motor weiter vorsteht.
+1. Drehe bei ausgeschaltetem Strom beide großen Räder, das kleine Hinterrad und die orange Nabe von Hand. Nichts darf reiben oder ein Kabel berühren.
+2. Drücke den roten Knopf: Er muss zurückspringen.
+3. Er spürt nur niedrige Dinge vor der linken Seite, etwa 3 bis 4 cm hoch. Der vordere Motor und der Ultraschallsensor stehen weiter vor.
 
 
 
@@ -1526,25 +1542,25 @@
 
 1. With this module the robot can see marks on the floor. The example program and the tasks Follow the line and Count the stripes need it.
 2. Do the task Park at 15 cm first: the module covers part of the ultrasonic sensor.
-3. Unplug the short cable from A and from the front motor.
+3. Unplug the cable of the front motor from A and from the motor.
 
 **NB**
 
 1. Med denne modulen kan roboten se merker på gulvet. Eksempelprogrammet og oppgavene Følg linja og Tell stripene trenger den.
 2. Gjør oppgaven Parker på 15 cm først, for modulen dekker en del av ultralydsensoren.
-3. Trekk den korte kabelen ut av A og ut av frontmotoren.
+3. Trekk kabelen til frontmotoren ut av A og ut av motoren.
 
 **RU**
 
 1. С этим модулем робот видит разметку на полу. Он нужен для примера программы и для заданий «Езда по линии» и «Посчитай полоски».
 2. Задание «Парковка в 15 см» выполните до установки: модуль частично закрывает ультразвуковой датчик.
-3. Отсоедините короткий кабель от A и от переднего мотора.
+3. Отсоедините кабель переднего мотора от A и от мотора.
 
 **DE**
 
 1. Mit diesem Modul sieht der Roboter Markierungen auf dem Boden. Das Beispielprogramm und die Aufgaben „Der Linie nach“ und „Streifen zählen“ brauchen es.
 2. Löse zuerst die Aufgabe „Parken bei 15 cm“, denn das Modul verdeckt einen Teil des Ultraschallsensors.
-3. Ziehe das kurze Kabel aus A und aus dem vorderen Motor.
+3. Ziehe das Kabel des vorderen Motors aus A und aus dem Motor.
 
 
 
@@ -1629,24 +1645,24 @@
 **EN**
 
 1. Slide on the colour sensor with its first and third holes, lens down, then the second L-beam.
-2. For the program on this site use the EV3 colour sensor. It goes on the same two pins (calculated, not built).
+2. The cable socket is on top.
 
 **NB**
 
 1. Sett på fargesensoren med det første og tredje hullet, linsen ned, og så den andre L-bjelken.
-2. Til programmet på denne siden bruker du fargesensoren til EV3. Den går på de samme to pinnene (beregnet, ikke bygget).
+2. Kabelkontakten er øverst.
 
 **RU**
 
 1. Наденьте датчик цвета первым и третьим отверстиями, линзой вниз, а затем вторую Г-образную балку.
-2. Для программы на этом сайте возьмите датчик цвета EV3. Он садится на те же два штифта (рассчитано, но не собрано).
+2. Разъём для кабеля сверху.
 
 **DE**
 
 1. Schiebe den Farbsensor mit dem ersten und dritten Loch darauf, Linse nach unten, dann den zweiten L-Balken.
-2. Für das Programm auf dieser Seite nimm den Farbsensor des EV3. Er passt auf dieselben zwei Stifte (berechnet, nicht gebaut).
+2. Die Kabelbuchse ist oben.
 
-64892-151 × 1 32526-72 × 1
+95650-15 × 1 32526-72 × 1
 
 ![64](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-64.png)
 
@@ -1732,21 +1748,29 @@
 
 **EN**
 
-1. Plug a 35 or 50 cm cable into the top of the sensor, lead it under the brick to the back and plug it into 3.
+1. Plug a 50 cm cable into the top of the sensor, with the latch to the front.
+2. Lead it under the EV3 brick to the back and plug it into 3.
+3. Leave the spare length in a loose loop behind the EV3 brick, clear of the wheels.
 
 **NB**
 
-1. Sett en kabel på 35 eller 50 cm i toppen av sensoren, før den under klossen og bakover, og koble den til 3.
+1. Sett en kabel på 50 cm i toppen av sensoren, med låsetappen fremover.
+2. Før den under EV3-klossen og bakover, og koble den til 3.
+3. La resten ligge i en løs løkke bak EV3-klossen, klar av hjulene.
 
 **RU**
 
-1. Подключите сверху к датчику кабель 35 или 50 см, проведите его под блоком назад и вставьте в 3.
+1. Вставьте сверху в датчик кабель 50 см защёлкой вперёд.
+2. Проведите его под блоком EV3 назад и подключите к 3.
+3. Лишнюю длину оставьте свободной петлёй за блоком EV3, подальше от колёс.
 
 **DE**
 
-1. Stecke oben in den Sensor ein 35- oder 50-cm-Kabel, führe es unter dem Stein nach hinten und stecke es in 3.
+1. Stecke oben in den Sensor ein 50-cm-Kabel, die Rastnase nach vorn.
+2. Führe es unter dem EV3-Stein nach hinten und stecke es in 3.
+3. Lass die übrige Länge als lose Schlaufe hinter dem EV3-Stein, weg von den Rädern.
 
-11146-0 × 1
+11147-0 × 1
 
 ![68](../../../../../studio/guides/lessons/cad-tracked/cyberbot-step-68.png)
 
@@ -1754,22 +1778,22 @@
 
 **EN**
 
-1. The colour sensor now covers part of the ultrasonic sensor and sticks out further than the orange button.
+1. The colour sensor now covers part of the ultrasonic sensor and sticks out further than the red button.
 2. Press the button by hand to test the program.
 
 **NB**
 
-1. Fargesensoren dekker nå en del av ultralydsensoren og stikker lenger frem enn den oransje knappen.
+1. Fargesensoren dekker nå en del av ultralydsensoren og stikker lenger frem enn den røde knappen.
 2. Trykk på knappen med hånden når du tester programmet.
 
 **RU**
 
-1. Теперь датчик цвета частично закрывает ультразвуковой датчик и выступает дальше оранжевой кнопки.
+1. Теперь датчик цвета частично закрывает ультразвуковой датчик и выступает дальше красной кнопки.
 2. При проверке программы нажимайте кнопку рукой.
 
 **DE**
 
-1. Der Farbsensor verdeckt jetzt einen Teil des Ultraschallsensors und ragt weiter vor als der orange Knopf.
+1. Der Farbsensor verdeckt jetzt einen Teil des Ultraschallsensors und ragt weiter vor als der rote Knopf.
 2. Drücke den Knopf zum Testen des Programms mit der Hand.
 
 
@@ -1782,27 +1806,27 @@
 
 **EN**
 
-1. Switch off. To charge the pack, plug the charger in below ports 1–4 without taking anything off.
-2. Leave the colour sensor or front motor in place.
-3. To change batteries, support the frame and pull the left wheel, axle and both bushes out together.
+1. Switch off the EV3 brick. Press the latches and unplug cables 1 and 4 at the EV3 brick.
+2. Support the frame and pull the left wheel, axle and both bushes out together.
+3. The colour sensor or front motor stays on.
 
 **NB**
 
-1. Slå av. Lad batteripakken via kontakten under portene 1–4 uten å ta av noe.
-2. La fargesensoren eller frontmotoren sitte på.
-3. Ved batteribytte støtter du rammen og trekker ut venstre hjul sammen med akslingen og begge bøssingene.
+1. Slå av EV3-klossen. Trykk på låsetappene og trekk kabel 1 og 4 ut av EV3-klossen.
+2. Støtt rammen og trekk ut venstre hjul sammen med akslingen og begge bøssingene.
+3. Fargesensoren eller frontmotoren blir sittende.
 
 **RU**
 
-1. Выключите робот. Для зарядки аккумулятора подключите зарядное устройство под портами 1–4, ничего не снимая.
-2. Оставьте датчик цвета или передний мотор на месте.
-3. Для замены батареек поддерживайте раму и вытяните левое колесо вместе с осью и обеими втулками.
+1. Выключите блок EV3. Нажмите на защёлки и отсоедините от блока EV3 кабели 1 и 4.
+2. Поддерживая раму, вытяните левое колесо вместе с осью и обеими втулками.
+3. Датчик цвета или передний мотор остаётся на месте.
 
 **DE**
 
-1. Schalte den Roboter aus. Schließe das Ladegerät unter den Anschlüssen 1–4 an, um den Akku ohne Ausbau zu laden.
-2. Lass den Farbsensor oder den vorderen Motor montiert.
-3. Stütze zum Batteriewechsel den Rahmen und ziehe das linke Rad samt Achse und beiden Buchsen heraus.
+1. Schalte den EV3-Stein aus. Drücke die Rastnasen und ziehe die Kabel 1 und 4 aus dem EV3-Stein.
+2. Stütze den Rahmen und ziehe das linke Rad samt Achse und beiden Buchsen heraus.
+3. Der Farbsensor oder der vordere Motor bleibt dran.
 
 
 
@@ -1812,25 +1836,25 @@
 
 **EN**
 
-1. Have someone hold the brick and the handle.
+1. Have someone hold the EV3 brick and the handle.
 2. Pull the left upright and the dark bent beam off together to the left. Keep them joined.
 3. Pull the straight 9-hole beam off the same way. Leave the blue pins in place.
 
 **NB**
 
-1. Få noen til å holde klossen og håndtaket.
+1. Få noen til å holde EV3-klossen og håndtaket.
 2. Trekk den venstre stolpen og den mørke vinklede bjelken av mot venstre. La dem sitte sammen.
 3. Trekk av den rette 9-hulls bjelken samme vei. La de blå pinnene sitte.
 
 **RU**
 
-1. Попросите помощника придержать блок и ручку.
+1. Попросите помощника придержать блок EV3 и ручку.
 2. Снимите левую стойку вместе с тёмной изогнутой балкой, потянув влево. Не разъединяйте их.
 3. Так же снимите прямую балку на 9 отверстий. Оставьте синие штифты на месте.
 
 **DE**
 
-1. Lass dir den Baustein und den Griff festhalten.
+1. Lass dir den EV3-Stein und den Griff festhalten.
 2. Ziehe die linke Stütze zusammen mit dem dunklen geknickten Balken nach links ab. Lass beide zusammen.
 3. Ziehe den geraden Balken mit 9 Löchern ebenso ab. Lass die blauen Stifte stecken.
 
@@ -1842,27 +1866,23 @@
 
 **EN**
 
-1. Free the cable loops and keep them clear of the pins.
-2. Slide the brick with its pins about 10 cm to the left until the battery clears the motor.
-3. If a cable tightens, stop, press its latch and unplug it at the brick.
+1. Slide the EV3 brick with its pins about 10 cm to the left until the battery clears the motor.
+2. The other cables stay plugged in, they are long enough. Keep them clear of the pins.
 
 **NB**
 
-1. Løsne kabelløkkene og hold dem unna pinnene.
-2. Skyv klossen med pinnene ca. 10 cm mot venstre til batteriet er helt forbi motoren.
-3. Hvis en kabel strammes, stopp, trykk inn låsetappen og trekk pluggen ut av klossen.
+1. Skyv EV3-klossen med pinnene ca. 10 cm mot venstre til batteriet er helt forbi motoren.
+2. De andre kablene blir stående i, de er lange nok. Hold dem unna pinnene.
 
 **RU**
 
-1. Освободите петли кабелей и отведите их от штифтов.
-2. Сдвиньте блок со штифтами примерно на 10 см влево, чтобы мотор не мешал снять батарею.
-3. Если кабель натянется, остановитесь, нажмите на защёлку и выньте штекер из блока.
+1. Сдвиньте блок EV3 со штифтами примерно на 10 см влево, чтобы мотор не мешал снять батарею.
+2. Остальные кабели не отсоединяйте, их длины хватит. Следите, чтобы они не цеплялись за штифты.
 
 **DE**
 
-1. Löse die Kabelschlaufen und halte sie von den Stiften fern.
-2. Schiebe den Baustein samt Stiften etwa 10 cm nach links, bis der Motor das Batteriefach freigibt.
-3. Strafft sich ein Kabel, halte an, drücke die Rastnase und ziehe den Stecker am Baustein ab.
+1. Schiebe den EV3-Stein samt Stiften etwa 10 cm nach links, bis der Motor das Batteriefach freigibt.
+2. Die anderen Kabel bleiben stecken, sie sind lang genug. Halte sie von den Stiften fern.
 
 
 
@@ -1872,27 +1892,27 @@
 
 **EN**
 
-1. Hold the brick. The picture shows the AA lid under the NXT.
-2. Unclip the pack or lid. Fit a charged pack for your NXT or EV3.
-3. For backup, fit six matching AA cells. Follow the + and − marks and close the lid.
+1. Hold the EV3 brick and turn its underside to you. The picture shows the lid for AA batteries.
+2. Press the two catches and take off the lid or the rechargeable battery.
+3. Fit the charged battery, or six new AA batteries by the + and − marks, and close the lid.
 
 **NB**
 
-1. Støtt klossen. Bildet viser AA-dekselet under NXT-klossen.
-2. Løsne låsetappene og løft av pakken eller dekselet. Sett inn en oppladet batteripakke til NXT eller EV3.
-3. Som reserve kan du i stedet sette inn seks like AA-batterier. Følg merkene + og − og klikk dekselet på plass.
+1. Hold EV3-klossen og vend undersiden mot deg. Bildet viser lokket til AA-batterier.
+2. Trykk på de to låsene og ta av lokket eller det oppladbare batteriet.
+3. Sett inn det ladede batteriet, eller seks nye AA-batterier etter merkene + og −, og lukk lokket.
 
 **RU**
 
-1. Придерживайте блок. На рисунке показана крышка отсека AA снизу блока NXT.
-2. Отожмите защёлки и снимите аккумулятор или крышку. Установите заряженный аккумулятор для вашего блока NXT или EV3.
-3. Запасной вариант — шесть одинаковых батареек AA. Установите их по меткам + и − и защёлкните крышку.
+1. Придерживая блок EV3, поверните его нижней стороной к себе. На рисунке показана крышка для батареек AA.
+2. Нажмите на две защёлки и снимите крышку или аккумулятор.
+3. Вставьте заряженный аккумулятор или шесть новых батареек AA по меткам + и − и закройте крышку.
 
 **DE**
 
-1. Stütze den Baustein. Das Bild zeigt den AA-Deckel unter dem NXT.
-2. Löse die Rastnasen am Akku oder Deckel. Setze einen geladenen Akku für deinen NXT oder EV3 ein.
-3. Als Ersatz passen sechs gleiche AA-Batterien. Beachte + und − und schließe den Deckel.
+1. Halte den EV3-Stein und drehe seine Unterseite zu dir. Das Bild zeigt den Deckel für AA-Batterien.
+2. Drücke die beiden Rasten und nimm den Deckel oder den Akku ab.
+3. Setze den geladenen Akku oder sechs neue AA-Batterien nach den Zeichen + und − ein und schließe den Deckel.
 
 
 
@@ -1902,27 +1922,27 @@
 
 **EN**
 
-1. Keep cables clear and slide the brick in from the left. Omit lower black pins on EV3.
-2. Support the brick and refit beams and wheel in reverse order.
-3. Reconnect loose plugs to the same ports and check that the wheels turn freely.
+1. Keep the cables clear and slide the EV3 brick in from the left.
+2. Support the EV3 brick and put the beams and the wheel back in reverse order.
+3. Plug the touch sensor into 1 and the ultrasonic sensor into 4. Check that the wheels turn freely.
 
 **NB**
 
-1. Hold kablene unna og skyv klossen inn igjen fra venstre. EV3-klossen har ingen nedre svarte pinner.
-2. Fortsett å støtte klossen og sett på bjelkene og hjulet i omvendt rekkefølge.
-3. Koble løse plugger til de samme portene og sjekk at hjulene går fritt.
+1. Hold kablene unna og skyv EV3-klossen inn igjen fra venstre.
+2. Støtt EV3-klossen og sett på bjelkene og hjulet i omvendt rekkefølge.
+3. Koble trykksensoren til 1 og ultralydsensoren til 4. Sjekk at hjulene går fritt.
 
 **RU**
 
-1. Отведите кабели и вставьте блок слева. У EV3 нет нижних чёрных штифтов.
-2. Придерживая блок, верните балки и колесо на место в обратном порядке.
-3. Подсоедините снятые штекеры к прежним портам и проверьте, свободно ли вращаются колёса.
+1. Отведите кабели и вставьте блок EV3 слева.
+2. Придерживая блок EV3, верните балки и колесо на место в обратном порядке.
+3. Подключите датчик касания к 1, а ультразвуковой датчик к 4. Проверьте, свободно ли вращаются колёса.
 
 **DE**
 
-1. Halte die Kabel frei und schiebe den Baustein von links ein. Beim EV3 fehlen die unteren schwarzen Stifte.
-2. Stütze den Baustein und montiere Balken und Rad in umgekehrter Reihenfolge.
-3. Schließe lose Stecker wie zuvor an und prüfe, ob die Räder frei drehen.
+1. Halte die Kabel frei und schiebe den EV3-Stein von links ein.
+2. Stütze den EV3-Stein und baue Balken und Rad in umgekehrter Reihenfolge wieder an.
+3. Stecke den Berührungssensor in 1 und den Ultraschallsensor in 4. Prüfe, ob die Räder frei drehen.
 
 
 

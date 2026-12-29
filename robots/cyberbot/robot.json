@@ -4,5 +4,6 @@
     "cyberbot"
   ],
   "guide": "illustrated",
-  "model": "cad/lessons/geometry/models/cyberbot/model.ldr"
+  "model": "cad/lessons/geometry/models/cyberbot/model.ldr",
+  "fitted": "4"
 }
