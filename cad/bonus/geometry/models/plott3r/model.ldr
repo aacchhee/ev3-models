@@ -521,6 +521,8 @@
 0 STEP
 0 // 122 | PDF 59-59 | Lift the pen carriage with its link straight up off the red beams. Nothing else holds it.
 0 STEP
-0 // 123 | PDF 59-59 | Tip the robot onto its gear side, so that the EV3 is on top, and hold it. Now the battery lid faces you. Open it and put in six new AA batteries, or the rechargeable battery. Close it.
+0 // 123 | PDF 59-59 | Tip the robot onto its gear side, so that the EV3 is on top. It does not stand like this by itself. Hold it until step 125.
 0 STEP
-0 // 124 | PDF 59-59 | Put everything back in reverse order. Stand the robot on its feet. Set the carriage on the red beams and snap the link onto the crank, as in step 109. Slide in the paper and set the pen as in step 118.
+0 // 124 | PDF 59-59 | Press the two tabs beside the loudspeaker and take the battery lid off. Put in six new AA batteries, or the rechargeable battery. Put the lid back on. The rechargeable battery needs no lid.
+0 STEP
+0 // 125 | PDF 59-59 | Put everything back in reverse order. Stand the robot on its feet. Set the carriage on the red beams and snap the link onto the crank, as in step 109. Slide in the paper and set the pen as in step 118.

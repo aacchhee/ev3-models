@@ -140,3 +140,4 @@ Source · [Ralph Hempel](https://www.lego.com/cdn/product-assets/product.bi.addi
 [Step 122](guide/122.webp)
 [Step 123](guide/123.webp)
 [Step 124](guide/124.webp)
+[Step 125](guide/125.webp)

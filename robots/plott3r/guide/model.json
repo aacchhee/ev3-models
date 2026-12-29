@@ -1156,12 +1156,24 @@
   },
   {
    "text": [
-    "Tip the robot onto its gear side, so that the EV3 is on top, and hold it.\nNow the battery lid faces you.\nOpen it and put in six new AA batteries, or the rechargeable battery.\nClose it.",
-    "Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst, og hold den.\nNå vender batterilokket mot deg.\nÅpne det, og sett i seks nye AA-batterier eller det oppladbare batteriet.\nLukk igjen.",
-    "Положите робота на сторону с шестернями, чтобы EV3 был сверху, и придерживайте его.\nТеперь крышка батарейного отсека обращена к вам.\nОткройте её и вставьте шесть новых батареек AA или аккумулятор.\nЗакройте отсек.",
-    "Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist, und halte ihn fest.\nJetzt zeigt der Batteriedeckel zu dir.\nÖffne ihn und setze sechs neue AA-Batterien oder den Akku ein.\nSchließe das Fach."
+    "Tip the robot onto its gear side, so that the EV3 is on top.\nIt does not stand like this by itself.\nHold it until step 125.",
+    "Vipp roboten over på siden med tannhjulene, slik at EV3 er øverst.\nDen står ikke støtt slik.\nHold den til trinn 125.",
+    "Положите робота на сторону с шестернями, чтобы EV3 был сверху.\nСам он так не стоит.\nПридерживайте его до шага 125.",
+    "Kippe den Roboter auf die Seite mit den Zahnrädern, sodass der EV3 oben ist.\nSo steht er nicht von allein.\nHalte ihn bis Schritt 125 fest."
    ],
    "parts": "",
+   "detail": 1,
+   "optional": 1
+  },
+  {
+   "text": [
+    "Press the two tabs beside the loudspeaker and take the battery lid off.\nPut in six new AA batteries, or the rechargeable battery.\nPut the lid back on.\nThe rechargeable battery needs no lid.",
+    "Klem på de to tappene ved høyttaleren, og ta batterilokket av.\nSett i seks nye AA-batterier eller det oppladbare batteriet.\nSett lokket på igjen.\nDet oppladbare batteriet trenger ikke lokk.",
+    "Нажмите на два язычка у динамика и снимите крышку батарейного отсека.\nВставьте шесть новых батареек AA или аккумулятор.\nВерните крышку на место.\nАккумулятору крышка не нужна.",
+    "Drücke auf die zwei Laschen am Lautsprecher und nimm den Batteriedeckel ab.\nSetze sechs neue AA-Batterien oder den Akku ein.\nSetze den Deckel wieder auf.\nDer Akku braucht keinen Deckel."
+   ],
+   "parts": "",
+   "detail": 1,
    "optional": 1
   },
   {
