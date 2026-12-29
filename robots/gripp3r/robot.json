@@ -4,6 +4,6 @@
   "api": [
     "gripp3r"
   ],
-  "guide": "incomplete",
-  "model": "cad/rovers/geometry/models/gripp3r/model.ldr"
+  "guide": "illustrated",
+  "model": "cad/bonus/geometry/models/gripp3r/model.ldr"
 }
